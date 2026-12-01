@@ -318,6 +318,7 @@ function Header({
                     <div className="flex-1 min-w-0">
                       <div className={`text-sm font-medium truncate ${translationId === t.id ? 'text-primary dark:text-blue-400' : 'dark:text-gray-200'}`}>{t.name}</div>
                       <div className="text-xs text-gray-400 dark:text-gray-500">{t.description}</div>
+                      {t.greekSource && <div className="text-xs text-gray-500 dark:text-gray-400">NT Greek: {t.greekSource}</div>}
                     </div>
                     {translationId === t.id && <span className="text-primary text-sm">✓</span>}
                   </button>
@@ -462,6 +463,7 @@ function Header({
                             </div>
                             <div className="text-sm text-gray-700 dark:text-gray-300 truncate">{translationOption.name}</div>
                             <div className="text-xs text-gray-500 dark:text-gray-400">{translationOption.description}</div>
+                            {translationOption.greekSource && <div className="text-xs text-gray-500 dark:text-gray-400">NT Greek: {translationOption.greekSource}</div>}
                           </div>
                           {!isPrimary && <span className="text-primary">→</span>}
                         </div>

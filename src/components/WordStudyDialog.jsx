@@ -4,6 +4,7 @@ import GreekWordForm from './GreekWordForm'
 import { TextualAdditionBracket } from './VerseText'
 import { textualAdditionRanges } from '../data/textualAdditions'
 import { greekWordLinkTranslations } from '../data/originalLanguages'
+import { getTranslationById } from '../data/translations'
 import { NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
 import { UKRK_DISPLAY_ABBR, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
 
@@ -96,6 +97,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
           <option value="BSB">BSB</option><option value="LSV">LSV</option><option value="KJV">KJV</option><option value="SYNO-W">Russian Synodal</option>
           {data.sourceId === 'N1904' && <option value="UKRK">Ukrainian ({UKRK_DISPLAY_ABBR})</option>}
         </select></label>
+        {data.sourceId === 'N1904' && <p className="text-xs mt-2 text-gray-600 dark:text-gray-300">Greek shown: Nestle 1904 (critical text). {comparisonAbbr} NT: {getTranslationById(comparisonTranslationId)?.greekSource}. Differences between textual editions can leave some words without a match.</p>}
         <p className="text-sm mt-2">{comparisonTranslationId === 'SYNO-W' ? (data.sourceId === 'N1904' ? 'Выделены проверенные соответствия русских и греческих слов. Слова без точного соответствия остаются без выделения.' : 'Синодальный перевод показан для контекста. Точные связи русских слов с еврейским или арамейским оригиналом пока не установлены.') : <>{comparisonAbbr} wording appears with each verse. {data.sourceId === 'WLC-OSHB' ? 'The Hebrew/Aramaic word is highlighted; an exact translated word match is not available.' : <>Highlighted phrases use installed translation links; a phrase may include more than one translated word.{comparisonTranslationId === 'LSV' && ' LSV phrase links are partial.'}</>}</>}</p>
       </>}
       {data.groups.length > 1 && <div className="flex flex-wrap gap-2 mt-3">{data.groups.map((item, index) => <button key={item.lemma} className="border rounded px-3 py-2" aria-pressed={selected === index} onClick={() => { setSelected(index); setLimit(40) }}>{item.lemma}</button>)}</div>}

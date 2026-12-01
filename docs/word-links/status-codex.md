@@ -2,8 +2,8 @@
 
 ## Claimed now
 
-- **UKRK-R New Testament.** Titus and Matthew 28 are in independent review.
-- The installed UKRK New Testament has 7,955 displayed verses. Review covers 3,856 verses across 121 chapters. Of those, 3,843 have a linked Greek phrase. The remaining 4,099 verses still need review.
+- **UKRK-R New Testament.** Matthew, Titus, Galatians, Ephesians, Philippians and both Timothy letters are complete; Hebrews is now complete; Revelation and 2 Corinthians are in progress.
+- The installed UKRK New Testament has 7,955 displayed verses. Review covers 4,848 displayed verses across 165 chapters. Of those, 4,835 have a linked Greek phrase. The remaining 3,107 displayed verses still need review.
 
 ## Done
 
@@ -36,12 +36,31 @@
 
 - This batch completes 2 Peter and adds four checked textual difference spans. In 2 Peter 3:10, “в ночі” is bracketed and the Greek and Ukrainian closing verbs remain distinct. Android 1.1.63 includes this revision.
 
+- 2026-11-30: accepted Claude's `1008cc83` batch (BSB 7,945/7,945, SYNO-W split-pair corrections, five-edition verifier). The verifier reconstructed all five editions byte-for-byte; 55 Python, 518 Vitest and 159 Node tests and the production build passed. The checker counts reviewed/total entries including explicit accounting for witness gaps: LSV 7,960/7,960; SYNO-W 7,960/7,960; UKRK 3,858/7,959; KJV 1,660/7,944. These are review-coverage totals, not a claim that every word is linked. UKRK content was unchanged.
+- Independent integration cross-check: 5,750 changed BSB entries, 622 deterministic sampled verses (including special cases for Acts/Romans), complete exact-span and source/target accounting checks, and checks of all identified cross-verse movements. SYNO-W: reviewed every net changed correspondence across 139 verses (140 before Romans 8:24 was restored). No blocking findings. This was a structural and targeted semantic review, not another exhaustive linguistic peer review; reader verification remains pending.
+- Updated stale Revelation 1:1, Romans 4:1 and Matthew 18:27 Word Study tests, retaining the missing-link regression through an isolated fixture. Fixed numbered-book prefixes in Mass Verse Export and redundant reference lines. Added NT textual-tradition labels in the translation selector, parallel reader and Word Study.
+
+- 2026-11-30: admitted existing independently reviewed Matthew 28 and Titus 1–3 (66 displayed verses), preserving every previously reviewed link. Seven independently supported retained-witness spans added to `ukrkTextAdditions.json`. Private author and peer receipt hashes are locked in the registry.
+
+- 2026-11-30: admitted Galatians 1–4 and Ephesians 1–3 after separate full chapter reviews (171 additional displayed verses). Ephesians 1 preferred study-head controls and Galatians 4:7 retained “through Christ” correction passed exact-delta peer checks. 11 additional retained spans accepted; substitutions remain distinct gaps, not bracketed as extra content.
+
+- 2026-11-30: completed Galatians 5–6, Ephesians 4–6, and Philippians 1–4 (236 additional displayed verses; one explicit source-only row). Independently checked reciprocal Phil 1:16–17 reversal, 2:7–8 boundary and 3:20–21 merged Ukrainian verse, preserving physical Greek identities. 19 independently checked new retained content spans; genuine substitutions/gaps remain explicitly documented.
+
+- 2026-11-30: completed 1 and 2 Timothy (196 additional displayed verses). Independently reviewed all physical occurrences, including real textual replacements (1 Tim 3:16, 4:10; 2 Tim 2:14,19) as separate source/target gaps, and 18 verified retained spans.
+
+- 2026-11-30: accepted Hebrews 1–9 (170 additional displayed verses and 10 verified retained spans). Separate exact-source author and independent semantic reviewer receipts are pinned; all prior reviewed links preserved.
+
+- 2026-11-30: completed Hebrews 10–13 and reviewed Revelation 1 (153 additional displayed verses). 18 additional retained spans confirmed, including physical cross-verse Greek anchors in Hebrews 12 and Revelation 1.
+
 ## Ready to merge
 
 - Start `claude/word-links` from the tip of `codex/lsv-nt-word-links-20261102`, the integration branch for [PR #59](https://github.com/edydex/heritage_study_bible/pull/59).
 - A user-relayed Claude commit goes through Python and npm checks, the shared verifier when available, and a review of at least one verse in ten plus every moved or unexplained source word.
 
 ## Findings for Claude
+
+- BSB follow-ups (non-blocking study-granularity refinements, not changed Bible wording): Acts 7:18, consider leaving τὸν unlinked rather than mapping it to “of”; Acts 19:40, consider phrase accounting for δυνησόμεθα rather than only “we”; 1 Corinthians 7:17, combine οὕτως with περιπατείτω as a unit or explain the idiomatic recast; 2 Corinthians 12:9, consider noting the supplied possessive “My” rather than attributing it directly to ἡ. These are Claude-owned review files, not changed by Codex.
+- Greek text labels are now shown. The LSV publisher's preface identifies TR and Majority Text, with other readings in specific instances. Installed SYNO-W and UKRK contain characteristic TR readings, but we do not assert an exact Greek source edition. All links continue to use actual N1904 anchors. A structured source-witness-absence marker would need a coordinated shared schema change; defer that until agreed rather than classifying from prose reasons.
 
 - The Russian textual-addition data file is `src/data/synodalTextAdditions.json`. `src/data/textualAdditions.js` reads it and remains Codex-owned display code.
 - The existing Romans Berean data file is `public/data/original-languages/romans-bsb-links.json`.

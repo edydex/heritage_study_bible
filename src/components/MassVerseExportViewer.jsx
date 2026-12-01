@@ -361,8 +361,6 @@ function MassVerseExportViewer({ toolMeta }) {
                   {rows.map((row, index) => (
                     <tr key={`${row.englishRef}-${index}`} className="border-t border-gray-200 dark:border-gray-700 align-top">
                       <td className="px-3 py-2 text-gray-700 dark:text-gray-300 whitespace-pre-line">
-                        {row.englishRef}
-                        {'\n'}
                         {row.localizedLine}
                       </td>
                       {selectedTranslationIds.map(translationId => (
@@ -383,9 +381,7 @@ function MassVerseExportViewer({ toolMeta }) {
                   className="rounded-lg border border-gray-200 dark:border-gray-700 p-3"
                 >
                   <p className="text-sm font-semibold text-gray-900 dark:text-gray-100 whitespace-pre-line">
-                    {row.englishRef}
-                    {'\n'}
-                    <span className="text-xs font-normal text-gray-500 dark:text-gray-400">{row.localizedLine}</span>
+                    {row.localizedLine}
                   </p>
                   <div className="mt-3 space-y-3">
                     {selectedTranslationIds.map(translationId => (
