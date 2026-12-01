@@ -2,8 +2,8 @@
 
 ## Claimed now
 
-- **UKRK-R New Testament.** Matthew, Titus, Galatians, Ephesians, Philippians and both Timothy letters are complete; Hebrews is now complete; 2 Corinthians is complete; Revelation is complete; 1 Corinthians and Luke are in progress.
-- The installed UKRK New Testament has 7,955 displayed verses. Review covers 5,692 displayed verses across 208 chapters. Of those, 5,679 have a linked Greek phrase. The remaining 2,263 displayed verses still need review.
+- **UKRK-R New Testament.** Matthew, Titus, Galatians, Ephesians, Philippians and both Timothy letters are complete; Hebrews is now complete; 2 Corinthians is complete; Revelation and 1 Corinthians are complete. Only Luke and John remain; Luke 1–6 and 9–10 are reviewed.
+- The installed UKRK New Testament has 7,955 displayed verses. Review covers 6,331 displayed verses across 223 chapters. Of those, 6,318 have a linked Greek phrase. The remaining 1,624 displayed verses still need review.
 
 ## Done
 
@@ -61,6 +61,8 @@
 - 2026-11-30: reviewed 1 Corinthians 1–6 and Revelation 14–16 (173 displayed verses). 24 retained spans independently checked, including the additional clause at 1 Corinthians 6:20.
 
 - 2026-12-01: completed Revelation 17–22 and reviewed 1 Corinthians 7–9 (206 displayed verses). 25 retained spans independently verified; the Revelation 22:14 replacement remains an explicit bilingual gap, not an insertion.
+
+- 2026-12-01: completed 1 Corinthians 10–16 and reviewed Luke 1–6 and 9–10 (639 displayed verses). Independently verified 43 new retained spans and six already-marked literal ranges preserved without duplication. All physical boundary moves in Luke 1 and 6 kept exact.
 
 ## Ready to merge
 
