@@ -985,16 +985,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0,
             1
           ],
-          "reason": "Actual coordinates and says now. Russian instead introduces the resulting instruction with итак."
-        },
+          "targetPhrases": [
+            {
+              "text": "Итак",
+              "occurrence": 0
+            }
+          ],
+          "note": "καὶ νῦν \"and now\" introducing the instruction is rendered \"итак\", as in Acts 7:34 and 22:16."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             9
@@ -1008,13 +1014,7 @@
           "reason": "The actual relative introduces the passive naming predicate. Russian uses a directly attached participle."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Итак",
-          "occurrence": 0,
-          "reason": "Russian uses a consequential opening. Actual gives coordination and now."
-        }
-      ]
+      "unmappedTarget": []
     },
     "10:6": {
       "sourceText": "οὗτος ξενίζεται παρά τινι Σίμωνι βυρσεῖ, ᾧ ἐστιν οἰκία παρὰ θάλασσαν.",
@@ -2561,15 +2561,21 @@
               "note": "Actual second ordinal in the repeated-voice expression."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative καί is rendered \"then\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual gives coordination at the start. Russian uses a temporal resumption."
-        },
         {
           "tokens": [
             8
@@ -2578,11 +2584,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian supplies this separately written element in the local construction. The actual Greek has no separate written counterpart."
-        },
         {
           "text": "был",
           "occurrence": 0,
@@ -3236,15 +3237,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Между тем",
+              "occurrence": 0
+            }
+          ],
+          "note": "Transitional δέ is rendered \"meanwhile\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The actual transition is implicit in the Russian temporal framing."
-        },
         {
           "tokens": [
             12
@@ -3270,11 +3277,6 @@
           "text": "ему",
           "occurrence": 0,
           "reason": "Retained Scrivener writes the addressed pronoun here. Actual has no independently written addressed pronoun in this clause."
-        },
-        {
-          "text": "Между тем",
-          "occurrence": 0,
-          "reason": "Russian supplies this separately written element in the local construction. The actual Greek has no separate written counterpart."
         },
         {
           "text": "как",
@@ -6070,6 +6072,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "что",
+              "occurrence": 1
+            }
+          ],
+          "note": "The article of the substantival participle is rendered by the relative \"что\"."
         }
       ],
       "unmappedSource": [
@@ -6089,7 +6103,6 @@
         {
           "tokens": [
             15,
-            20,
             24
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
@@ -6114,11 +6127,6 @@
         {
           "text": "чтобы",
           "occurrence": 0,
-          "reason": "Russian supplies this separately written element in the local construction. The actual Greek has no separate written counterpart."
-        },
-        {
-          "text": "что",
-          "occurrence": 1,
           "reason": "Russian supplies this separately written element in the local construction. The actual Greek has no separate written counterpart."
         }
       ]

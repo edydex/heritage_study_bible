@@ -3563,22 +3563,34 @@
               "note": "Actual negative in the exception construction."
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             1,
             2
           ],
-          "reason": "Actual resumes with paired discourse particles. Russian shifts the narrative with a temporal connective."
+          "targetPhrases": [
+            {
+              "text": "Между тем",
+              "occurrence": 0
+            }
+          ],
+          "note": "The resumptive μὲν οὖν is rendered \"meanwhile\", as in Acts 8:4."
         },
         {
-          "tokens": [
+          "sourceTokens": [
             9
           ],
-          "reason": "Actual locates the persecution with reference to Stephen using ἐπί. Russian explicitly states after Stephen, adding temporal sequencing to the relationship."
-        },
+          "targetPhrases": [
+            {
+              "text": "после",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπὶ Στεφάνῳ \"over Stephen\" is rendered temporally \"after Stephen\"."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             0,
@@ -3589,18 +3601,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "после",
-          "occurrence": 0,
-          "reason": "Russian explicitly gives a temporal after relation to Stephen. Actual gives ἐπί with Stephen in the persecution description."
-        },
-        {
-          "text": "Между тем",
-          "occurrence": 0,
-          "reason": "Russian supplies this separately written element in the local construction. No separate counterpart is written in the actual Greek."
-        }
-      ]
+      "unmappedTarget": []
     },
     "11:20": {
       "sourceText": "Ἦσαν δέ τινες ἐξ αὐτῶν ἄνδρες Κύπριοι καὶ Κυρηναῖοι, οἵτινες ἐλθόντες εἰς Ἀντιόχειαν ἐλάλουν καὶ πρὸς τοὺς Ἕλληνας, εὐαγγελιζόμενοι τὸν Κύριον Ἰησοῦν.",
@@ -4603,11 +4604,11 @@
               "occurrence": 0
             }
           ],
-          "note": "The next actual verse begins the continuing narrative with this conjunction.",
           "sourceReference": {
             "chapter": 11,
             "verse": 26
-          }
+          },
+          "note": "The next actual verse begins the continuing narrative with this conjunction."
         },
         {
           "sourceTokens": [
@@ -4619,11 +4620,11 @@
               "occurrence": 0
             }
           ],
-          "note": "The actual finding participle is in Greek11:26; Russian places this action at the end of11:25.",
           "sourceReference": {
             "chapter": 11,
             "verse": 26
-          }
+          },
+          "note": "The actual finding participle is in Greek11:26; Russian places this action at the end of11:25."
         },
         {
           "sourceTokens": [
@@ -4635,11 +4636,11 @@
               "occurrence": 0
             }
           ],
-          "note": "The actual bringing verb is in Greek11:26; Russian places it at the end of11:25.",
           "sourceReference": {
             "chapter": 11,
             "verse": 26
-          }
+          },
+          "note": "The actual bringing verb is in Greek11:26; Russian places it at the end of11:25."
         },
         {
           "sourceTokens": [
@@ -4651,11 +4652,11 @@
               "occurrence": 1
             }
           ],
-          "note": "The actual direction preposition before Antioch is in Greek11:26.",
           "sourceReference": {
             "chapter": 11,
             "verse": 26
-          }
+          },
+          "note": "The actual direction preposition before Antioch is in Greek11:26."
         },
         {
           "sourceTokens": [
@@ -4667,11 +4668,11 @@
               "occurrence": 0
             }
           ],
-          "note": "The actual Antioch destination is in Greek11:26.",
           "sourceReference": {
             "chapter": 11,
             "verse": 26
-          }
+          },
+          "note": "The actual Antioch destination is in Greek11:26."
         }
       ],
       "unmappedSource": [],

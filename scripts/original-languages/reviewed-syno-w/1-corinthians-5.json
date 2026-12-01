@@ -564,22 +564,34 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             1,
             2
           ],
-          "reason": "Actual particle and explanatory connective are recast as a Russian contrasting opener."
+          "targetPhrases": [
+            {
+              "text": "А",
+              "occurrence": 0
+            }
+          ],
+          "note": "μὲν γάρ is rendered by \"а\" (as μὲν γάρ → же in Heb 7:18); the logic shifts."
         },
         {
-          "tokens": [
+          "sourceTokens": [
             16
           ],
-          "reason": "Actual demonstrative is expressed with the earlier such in Russian, without a separate this."
-        },
+          "targetPhrases": [
+            {
+              "text": "дело",
+              "occurrence": 0
+            }
+          ],
+          "note": "The object τοῦτο \"this (thing)\" is rendered by the noun \"дело\"; οὕτως owns такое."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             4,
@@ -591,11 +603,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "А",
-          "occurrence": 0,
-          "reason": "Russian adds its own contrasting opener before the subject."
-        },
-        {
           "text": "у вас",
           "occurrence": 0,
           "reason": "Russian supplies the setting of the presence expression. Actual Greek uses present and in spirit alone."
@@ -604,11 +611,6 @@
           "text": "у вас",
           "occurrence": 1,
           "reason": "Russian repeats the setting under the as-if clause with no separate actual recipient phrase."
-        },
-        {
-          "text": "дело",
-          "occurrence": 0,
-          "reason": "Russian makes the object of doing a noun. Actual Greek gives the demonstrative this."
         }
       ]
     },
