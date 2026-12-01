@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "hebrew-variants-pilot",
   "status": "pilot; not wired into the reader",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "description": "Places where modern translations depart from (or footnote departures from) the Masoretic text of the Leningrad Codex in favour of another ancient witness. Meaning-bearing differences only.",
   "baseText": {
     "id": "WLC-OSHB",
@@ -18,13 +18,16 @@
   "fields": {
     "kind": "substitution (wordIds are replaced) | addition (words added after afterWordId; beforeWordId given when the addition opens the next verse) | edition (whole-book label, never toggled)",
     "masoretic.text": "the Masoretic words exactly as in the app data (null for additions; anchorText is the word the addition follows)",
-    "readings[].text": "Hebrew for Q and S, Greek for G, as printed by the cited source; null when the wording was not read",
-    "readings[].textForm": "edition | transcription | cited (a form quoted, sometimes vocalized, by a secondary source)",
+    "readings[].text": "Hebrew for Q and S, Greek for G; Q and S text is read from the datasets in readings[].dataset; null when the wording was not read",
+    "readings[].textForm": "edition | transcription (read from a manuscript transcription; for Q and S see readings[].dataset) | cited (a form quoted, sometimes vocalized, by a secondary source)",
     "followedBy / notedBy": "translations with the reading in their main text / only in a footnote; cites = witnesses the footnote names (abbreviated, not quoted)",
     "neither": "translations whose text is neither reading (emendation, interpretation or a marked gap)",
     "preferred": "the reading most of ESV, NIV, NRSVUE, CSB and NET put in their text; BSB is recorded but not counted",
     "uhtDecision": "reserved for the owner's future Ukrainian Heritage Translation; always null in this pilot",
-    "confidence": "verified = each translation's handling and the existence of each witness reading were read in a public source; partly verified = a witness's wording, siglum or attribution could not be read or conflicts"
+    "confidence": "verified = each translation's handling and each witness reading were read (Q and S in the datasets, G in a public source); partly verified = a witness's wording, siglum or attribution could not be read or conflicts",
+    "readings[].dataset": "where the reading was read: source (etcbc-dss or dt-ucph-sp); for Q the scroll, fragment and lines as the dataset labels them, the words with Abegg's marks ([ ] reconstructed by the editors; # and ? after a letter: damaged or uncertain; (^ ^) written above the line; (# #) uncertain cluster) and preserved = all | partly | none; for S the manuscript and whether Florentin & Tal (MS Nablus 6) differ",
+    "readings[].afterWordId": "only when this reading inserts its words at a different place from the record's afterWordId",
+    "witnessChecks": "other manuscripts checked in the same datasets. finding = reading (supports a recorded reading) | masoretic (has the Masoretic wording) | other (a third wording) | inconclusive (a few letters survive that fit one reading but do not prove it) | not preserved (the words at issue are lost or only reconstructed) | no text (the dataset has no text of the verse)"
   },
   "translations": {
     "ESV": "English Standard Version",
@@ -125,6 +128,55 @@
     "pakkala-2026-thetorah": {
       "title": "Juha Pakkala, \"Scribes Edited the Bible to Omit Problematic Texts\", TheTorah.com (2026)",
       "url": "https://www.thetorah.com/article/scribes-edited-the-bible-to-omit-problematic-texts"
+    },
+    "etcbc-dss": {
+      "title": "ETCBC/dss: Dead Sea Scrolls in Text-Fabric format, from the transcriptions of Martin G. Abegg Jr. (with James E. Bowley and Edward M. Cook), converted by Jarod Jacobs, Martijn Naaijer and Dirk Roorda; data version 2.0.5",
+      "url": "https://github.com/ETCBC/dss/tree/0b7774a72b6d0e91712aa2156d2a1d354f1f5e6d/tf/2.0.5",
+      "doi": "10.5281/zenodo.2652849",
+      "commit": "0b7774a72b6d0e91712aa2156d2a1d354f1f5e6d",
+      "license": "CC BY-NC 4.0 (data)",
+      "files": [
+        "otype",
+        "otext",
+        "oslots",
+        "scroll",
+        "fragment",
+        "line",
+        "biblical",
+        "book",
+        "chapter",
+        "verse",
+        "full",
+        "glyph",
+        "punc"
+      ],
+      "read": "2026-12-01",
+      "note": "Scroll numbers are the dataset's labels; the conventional sigla were checked on Wikipedia's lists of Dead Sea Scrolls, except 4Q141 (Phylactery N) and 5/6Ḥev 1b, seen only in a page summary. An open bracket is not reopened on the next line, so reconstruction is tracked line by line."
+    },
+    "dt-ucph-sp": {
+      "title": "Christian Canu Højgaard, Martijn Naaijer and Stefan Schorch, Text-Fabric Dataset of the Samaritan Pentateuch (CACCHT), version 7.5.0",
+      "url": "https://github.com/DT-UCPH/sp/tree/e8a120f2e92b6558fd39bbe72f830ded871a0a47/tf/7.5.0",
+      "doi": "10.5281/zenodo.7734632",
+      "commit": "e8a120f2e92b6558fd39bbe72f830ded871a0a47",
+      "license": "CC BY-NC 4.0 (LICENSE file)",
+      "manuscripts": "MS Dublin, Chester Beatty Library 751 (Genesis 1 – Deuteronomy 32:36a) and MS Garizim 1 (Deuteronomy 32:36b – 34:12), transcribed by the Samaritanus project, Halle (S. Schorch)",
+      "variants": "features var_ft_utf8, var_ft, var_ft_type, var_ft_span: every word where Florentin & Tal 2024 (MS Nablus 6) differ from this text",
+      "files": [
+        "otype",
+        "otext",
+        "oslots",
+        "book",
+        "chapter",
+        "verse",
+        "g_cons_utf8",
+        "trailer",
+        "var_ft_utf8",
+        "var_ft_type",
+        "var_ft_span",
+        "verse_ft"
+      ],
+      "read": "2026-12-01",
+      "cite": "Naaijer, Højgaard, Schorch and Ehrensvärd, \"Text-Fabric Dataset of the Samaritan Pentateuch\", Research Data Journal for the Humanities and Social Sciences 9/1 (2024) 1–13, doi:10.1163/24523666-bja10051"
     }
   },
   "licensing": [
@@ -139,7 +191,8 @@
       ],
       "finding": "Data CC BY-NC 4.0 (LICENSE file is the CC BY-NC 4.0 legal text; README and .zenodo.json say the same; version 2.0.5, doi:10.5281/zenodo.2652849). Program code MIT. docs/about.md: the texts were provided by Martin Abegg, who gave permission to distribute the results under CC BY-NC; transcriptions primarily reflect the DJD series.",
       "allows": "Copying and adapting with attribution, non-commercial only.",
-      "status": "verified"
+      "status": "verified",
+      "used": "commit 0b7774a7, tf/2.0.5, 13 feature files (see sources.etcbc-dss)"
     },
     {
       "resource": "Leon Levy Dead Sea Scrolls Digital Library (Israel Antiquities Authority)",
@@ -206,11 +259,12 @@
       "resource": "DT-UCPH/sp (Text-Fabric Samaritan Pentateuch)",
       "witness": "S",
       "pages": [
-        "https://github.com/dt-ucph/sp"
+        "https://github.com/dt-ucph/sp",
+        "https://github.com/DT-UCPH/sp/blob/e8a120f2e92b6558fd39bbe72f830ded871a0a47/LICENSE"
       ],
-      "finding": "README licence badge CC BY-NC 4.0 (\"You can use the dataset freely for research and education\"); text from the Halle Samaritanus project (S. Schorch), transcribing MS Dublin, Chester Beatty Library 751 (Gen 1–Deut 32:36) and MS Garizim 1; it also records variants from the Florentin & Tal edition. LICENSE file text not read.",
+      "finding": "LICENSE file is the CC BY-NC 4.0 legal text, and the README badge agrees (\"You can use the dataset freely for research and education\"); text from the Halle Samaritanus project (S. Schorch), transcribing MS Dublin, Chester Beatty Library 751 (Gen 1–Deut 32:36) and MS Garizim 1; from version 7.5.0 it also records every difference from the Florentin & Tal edition.",
       "allows": "Non-commercial use with attribution.",
-      "status": "verified (README)"
+      "status": "verified"
     },
     {
       "resource": "Florentin & Tal, The Samaritan Pentateuch (Open Book Publishers, 2024), MS Nablus 6",
@@ -235,23 +289,23 @@
     "G reading text not read": 3,
     "G reading text recorded": 31,
     "Greek-only cases": 6,
-    "Q reading text not read": 9,
-    "Q reading text recorded": 16,
-    "S reading text recorded": 6,
+    "Q reading text not read": 1,
+    "Q reading text recorded": 24,
+    "S reading text recorded": 7,
     "cases with G": 33,
     "cases with Q": 25,
-    "cases with S": 6,
-    "confidence partly verified": 12,
-    "confidence verified": 24,
+    "cases with S": 7,
+    "confidence partly verified": 3,
+    "confidence verified": 33,
+    "entries": 36,
     "preferred masoretic": 16,
     "preferred variant": 19,
+    "toggleable variants": 35,
     "witness set G": 6,
-    "witness set G+Q": 21,
-    "witness set G+Q+S": 1,
+    "witness set G+Q": 20,
+    "witness set G+Q+S": 2,
     "witness set G+S": 5,
-    "witness set Q": 3,
-    "entries": 36,
-    "toggleable variants": 35
+    "witness set Q": 3
   },
   "variants": [
     {
@@ -273,13 +327,20 @@
           "witness": "S",
           "sigla": "SP",
           "text": "ביום הששי",
-          "textForm": "edition",
+          "textForm": "transcription",
           "gloss": "on the sixth day",
-          "edition": "Florentin & Tal 2024 (MS Nablus 6), The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
           "sources": [
+            "dt-ucph-sp",
             "https://books.openbookpublishers.com/10.11647/obp.0415.02.pdf (§2.2.1.2)",
             "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf"
-          ]
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "ביום הששי",
+            "nablus6": "no difference recorded on these words"
+          }
         },
         {
           "witness": "G",
@@ -291,6 +352,23 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/gen/2/1/"
           ]
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "4QGenᵏ (4Q10)",
+          "finding": "not preserved",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q10",
+            "fragment": "f4",
+            "lines": [
+              2
+            ],
+            "transcription": "[ביום השביעי]",
+            "preserved": "none"
+          }
         }
       ],
       "followedBy": [
@@ -359,13 +437,20 @@
           "witness": "S",
           "sigla": "SP",
           "text": "נלכה השדה",
-          "textForm": "edition",
+          "textForm": "transcription",
           "gloss": "Let us go out to the field",
-          "edition": "Florentin & Tal 2024 (MS Nablus 6), The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
           "sources": [
+            "dt-ucph-sp",
             "https://books.openbookpublishers.com/10.11647/obp.0415.02.pdf (§2.2.1.1)",
             "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf"
-          ]
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "נלכה השדה",
+            "nablus6": "no difference recorded on these words"
+          }
         },
         {
           "witness": "G",
@@ -377,6 +462,24 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/gen/4/1/"
           ]
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "4QGenᵇ (4Q2)",
+          "finding": "masoretic",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q2",
+            "fragment": "f3i",
+            "lines": [
+              8
+            ],
+            "transcription": "א#חיו ויה##[י]",
+            "preserved": "partly"
+          },
+          "note": "אחיו is followed directly by ויה[י]: no room for the added words."
         }
       ],
       "followedBy": [
@@ -441,7 +544,7 @@
       },
       "uhtDecision": null,
       "confidence": "verified",
-      "note": "Cain's words are missing from the Masoretic text; the Samaritan Pentateuch and the Septuagint supply them, and four of the five translations follow."
+      "note": "Cain's words are missing from the Masoretic text; the Samaritan Pentateuch and the Septuagint supply them, and four of the five translations follow. 4QGenᵇ has the Masoretic wording here (see witnessChecks)."
     },
     {
       "id": "gen-10-4",
@@ -460,14 +563,22 @@
         {
           "witness": "S",
           "sigla": "SP",
-          "text": "רדנים",
-          "textForm": "edition",
+          "text": "ורודנים",
+          "textForm": "transcription",
           "gloss": "Rodanim (Florentin & Tal: \"Rudanem\")",
-          "edition": "Florentin & Tal 2024 (MS Nablus 6), The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
           "sources": [
+            "dt-ucph-sp",
             "https://books.openbookpublishers.com/10.11647/obp.0415.02.pdf (fn. 36)",
             "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf"
-          ]
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "ורודנים",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "The pilot first recorded רדנים; both manuscripts write the conjunction and the vowel letter: ורודנים."
         },
         {
           "witness": "G",
@@ -479,6 +590,14 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/gen/10/1/"
           ]
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "finding": "no text",
+          "source": "etcbc-dss",
+          "note": "The dataset has no scroll text for Gen 10:4."
         }
       ],
       "followedBy": [
@@ -553,13 +672,20 @@
           "witness": "S",
           "sigla": "SP",
           "text": "העביד אתו לעבדים",
-          "textForm": "edition",
+          "textForm": "transcription",
           "gloss": "he enslaved them as slaves",
-          "edition": "Florentin & Tal 2024 (MS Nablus 6), The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
           "sources": [
+            "dt-ucph-sp",
             "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf",
             "https://books.openbookpublishers.com/10.11647/obp.0415.02.pdf (§2.2.1.1)"
-          ]
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "העביד אתו לעבדים",
+            "nablus6": "no difference recorded on these words"
+          }
         },
         {
           "witness": "G",
@@ -571,6 +697,14 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/gen/47/1/"
           ]
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "finding": "no text",
+          "source": "etcbc-dss",
+          "note": "The dataset has no scroll text for Gen 47:21."
         }
       ],
       "followedBy": [
@@ -656,7 +790,7 @@
           "witness": "Q",
           "sigla": "4QExodᵇ (4Q13)",
           "text": "חמש ושבעים נפש",
-          "textForm": "transcription (fragmentary context omitted)",
+          "textForm": "transcription",
           "gloss": "five and seventy persons",
           "edition": "DJD XII: E. Ulrich, F. M. Cross et al., Qumran Cave 4.VII: Genesis to Numbers (1994)",
           "editionCheck": {
@@ -664,9 +798,21 @@
             "status": "volume inferred from its title"
           },
           "sources": [
+            "etcbc-dss",
             "brettler-2015-exod1-5",
             "wikipedia-dss-list"
-          ]
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q13",
+            "fragment": "f1",
+            "lines": [
+              5
+            ],
+            "transcription": "חמש ושבעים נפש",
+            "preserved": "all"
+          },
+          "textNote": "חמש and what follows are preserved; the words before it are reconstructed."
         },
         {
           "witness": "G",
@@ -678,6 +824,52 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/exo/1/1/"
           ]
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "4QGen-Exodᵃ (4Q1)",
+          "finding": "reading",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q1",
+            "fragment": "f17_18",
+            "lines": [
+              2
+            ],
+            "transcription": "[שבעים] וחמש נפש",
+            "preserved": "partly"
+          },
+          "note": "Only וחמש נפש, \"and five persons\", is preserved; the editors reconstruct שבעים before it."
+        },
+        {
+          "witness": "Q",
+          "sigla": "4QpaleoGen-Exodˡ (4Q11)",
+          "finding": "not preserved",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q11",
+            "fragment": "f1+39",
+            "lines": [
+              7,
+              8
+            ],
+            "transcription": "[שבעים] נפש",
+            "preserved": "partly"
+          }
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "finding": "masoretic",
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "שבעים נפש",
+            "nablus6": "no difference recorded on these words"
+          },
+          "note": "Seventy, as the Masoretic text."
         }
       ],
       "followedBy": [],
@@ -745,14 +937,21 @@
           "witness": "S",
           "sigla": "SP",
           "text": "בארץ כנען ובארץ מצרים",
-          "textForm": "edition",
+          "textForm": "transcription",
           "gloss": "in the land of Canaan and in the land of Egypt",
-          "edition": "Florentin & Tal 2024 (MS Nablus 6), The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
           "sources": [
+            "dt-ucph-sp",
             "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf",
             "https://books.openbookpublishers.com/10.11647/obp.0415.02.pdf (§2.2.1.2)"
           ],
-          "textNote": "The edition also adds ואבותם \"and their fathers\" after בני ישראל (its apparatus: \"MT minus\")."
+          "textNote": "The edition also adds ואבותם \"and their fathers\" after בני ישראל (its apparatus: \"MT minus\").",
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "בארץ כנען ובארץ מצרים",
+            "nablus6": "no difference recorded on these words"
+          }
         },
         {
           "witness": "G",
@@ -764,6 +963,51 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/exo/12/1/"
           ]
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "4QExodᶜ (4Q14)",
+          "finding": "other",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q14",
+            "fragment": "5",
+            "lines": [
+              10
+            ],
+            "transcription": "ב##ארץ מ#[צר]ים",
+            "preserved": "partly"
+          },
+          "note": "Reads בארץ מצרים, \"in the land of Egypt\"; the words before it are reconstructed, and the editors reconstruct no mention of Canaan."
+        },
+        {
+          "witness": "Q",
+          "sigla": "2QExodᵃ (2Q2)",
+          "finding": "not preserved",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "2Q2",
+            "fragment": "f5",
+            "lines": [
+              9
+            ],
+            "transcription": "[במצרים]",
+            "preserved": "none"
+          }
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "finding": "reading",
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "בני ישראל ואבותם",
+            "nablus6": "no difference recorded on these words"
+          },
+          "note": "The Samaritan text also adds ואבותם, \"and their fathers\"."
         }
       ],
       "followedBy": [],
@@ -811,7 +1055,7 @@
       },
       "uhtDecision": null,
       "confidence": "verified",
-      "note": "The Samaritan and Greek texts count the 430 years from Canaan, in opposite order; no translation adopts this."
+      "note": "The Samaritan and Greek texts count the 430 years from Canaan, in opposite order; no translation adopts this. 4QExodᶜ reads \"in the land of Egypt\" without Canaan in what survives."
     },
     {
       "id": "deut-31-1",
@@ -831,20 +1075,33 @@
       "readings": [
         {
           "witness": "Q",
-          "sigla": null,
-          "text": "וַיְכַל",
-          "textForm": "cited",
-          "gloss": "and (Moses) finished",
-          "edition": null,
-          "editionCheck": "unverified",
+          "sigla": "1QDeutᵇ (1Q5)",
+          "text": "ויכל משה לדבר",
+          "textForm": "transcription",
+          "gloss": "and Moses finished speaking",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions); DJD volume not checked",
+          "editionCheck": {
+            "source": "etcbc-dss",
+            "status": "DJD volume not checked"
+          },
           "sources": [
+            "etcbc-dss",
             {
               "note": "NET tc note at Deut 31:1",
               "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
             }
           ],
-          "textNote": "Form as cited (vocalized) by NET for \"the LXX and Qumran\"; the Qumran manuscript is not named in the sources read.",
-          "siglaNote": "Qumran manuscript not identified in the sources read"
+          "textNote": "The scroll continues את כל הד[ברים, \"all the words\".",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Q5",
+            "fragment": "f13ii",
+            "lines": [
+              4
+            ],
+            "transcription": "ויכל משה לדבר",
+            "preserved": "all"
+          }
         },
         {
           "witness": "G",
@@ -856,6 +1113,19 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/deu/31/1/"
           ]
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "finding": "masoretic",
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "וילך משה וידבר",
+            "nablus6": "no difference recorded on these words"
+          }
         }
       ],
       "followedBy": [
@@ -905,8 +1175,8 @@
         }
       },
       "uhtDecision": null,
-      "confidence": "partly verified",
-      "note": "A dalet/kaf-lamed transposition (וילך / ויכל); the Qumran manuscript was not identified in any source read."
+      "confidence": "verified",
+      "note": "A dalet/kaf-lamed transposition (וילך / ויכל): 1QDeutᵇ and the Greek read \"Moses finished speaking\"; the Samaritan text has the Masoretic wording."
     },
     {
       "id": "deut-32-8",
@@ -927,7 +1197,7 @@
           "witness": "Q",
           "sigla": "4QDeutʲ (4Q37)",
           "text": "בני אלוהים",
-          "textForm": "cited",
+          "textForm": "transcription",
           "gloss": "sons of God",
           "edition": "DJD XIV: E. Ulrich, F. M. Cross et al., Qumran Cave 4.IX: Deuteronomy, Joshua, Judges, Kings (1995)",
           "editionCheck": {
@@ -935,10 +1205,22 @@
             "status": "volume inferred from its title"
           },
           "sources": [
+            "etcbc-dss",
             "tov-2023-deut32-8",
             "bas-deut32-8",
             "wikipedia-dss-list"
-          ]
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q37",
+            "fragment": "12",
+            "lines": [
+              14
+            ],
+            "transcription": "בני אלוהים",
+            "preserved": "all"
+          },
+          "textNote": "Both words are preserved; the words before them are reconstructed."
         },
         {
           "witness": "G",
@@ -952,6 +1234,35 @@
             "tov-2023-deut32-8"
           ],
           "textNote": "Tov: most LXX manuscripts read ἀγγέλων θεοῦ; LXX 848 and 106c read υἱῶν θεοῦ (\"sons of God\")."
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "4QpaleoDeutʳ (4Q45)",
+          "finding": "not preserved",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q45",
+            "fragment": "f35",
+            "lines": [
+              3,
+              4
+            ],
+            "transcription": "[בהנחל עליון] [גוים ב]הפרידו [בני אדם יצב גבלת עמים] ׃"
+          },
+          "note": "The verse breaks off after עמים; the words at issue are not in the transcription."
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "finding": "masoretic",
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "בני ישראל",
+            "nablus6": "no difference recorded on these words"
+          }
         }
       ],
       "followedBy": [
@@ -1032,28 +1343,49 @@
       "readings": [
         {
           "witness": "Q",
-          "sigla": null,
-          "text": null,
-          "textForm": null,
-          "gloss": "Jacob ate his fill",
-          "edition": null,
-          "editionCheck": "unverified",
+          "sigla": "4QPhyl N (4Q141)",
+          "text": "יאכל יעקוב וישבע",
+          "textForm": "transcription",
+          "gloss": "Jacob ate and was sated",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions); DJD volume not checked",
+          "editionCheck": {
+            "source": "etcbc-dss",
+            "status": "DJD volume not checked"
+          },
           "sources": [
+            "etcbc-dss",
             "translation footnotes listed under followedBy / notedBy"
           ],
-          "siglaNote": "Qumran manuscript not identified in the sources read"
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q141",
+            "fragment": "f1i",
+            "lines": [
+              4
+            ],
+            "transcription": "[י]א##כ##[ל י]עקוב וישבע",
+            "preserved": "partly"
+          },
+          "textNote": "A phylactery (tefillin) text, not a scroll of Deuteronomy. The editors reconstruct the first י of יאכל and the letters ל י; א and כ are damaged; the scroll spells יעקוב."
         },
         {
           "witness": "S",
           "sigla": "SP",
           "text": "יאכל יעקב וישבע",
-          "textForm": "edition",
+          "textForm": "transcription",
           "gloss": "Jacob ate and was sated",
-          "edition": "Florentin & Tal 2024 (MS Nablus 6), The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
           "sources": [
+            "dt-ucph-sp",
             "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf"
           ],
-          "textNote": "The edition's apparatus lists יאכל יעקב וישבע as a plus (\"MT minus\"); it translates \"Yāqob ate and was sated\"."
+          "textNote": "The edition's apparatus lists יאכל יעקב וישבע as a plus (\"MT minus\"); it translates \"Yāqob ate and was sated\".",
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "יאכל יעקב וישבע",
+            "nablus6": "no difference recorded on these words"
+          }
         },
         {
           "witness": "G",
@@ -1113,8 +1445,8 @@
         }
       },
       "uhtDecision": null,
-      "confidence": "partly verified",
-      "note": "The added line opens 32:15 (it follows the last word of 32:14); the Qumran manuscripts named by NRSVUE and CSB were not identified or read."
+      "confidence": "verified",
+      "note": "The added line opens 32:15 (it follows the last word of 32:14); a Qumran phylactery (4QPhyl N), the Samaritan text and the Greek have it."
     },
     {
       "id": "deut-32-43a",
@@ -1136,7 +1468,7 @@
           "witness": "Q",
           "sigla": "4QDeutq (4Q44)",
           "text": "הרנינו שמים עמו והשתחוו לו כל אלהים",
-          "textForm": "cited",
+          "textForm": "transcription",
           "gloss": "Acclaim, O heavens, with him; bow down to him, all you gods",
           "edition": "DJD XIV: E. Ulrich, F. M. Cross et al., Qumran Cave 4.IX: Deuteronomy, Joshua, Judges, Kings (1995)",
           "editionCheck": {
@@ -1144,9 +1476,22 @@
             "status": "volume inferred from its title"
           },
           "sources": [
+            "etcbc-dss",
             "tov-2023-deut32-43",
             "wikipedia-dss-list"
-          ]
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q44",
+            "fragment": "f5ii",
+            "lines": [
+              6,
+              7
+            ],
+            "transcription": "הרנינו שמים עמו והשתחוו לו כל אלהים",
+            "preserved": "all"
+          },
+          "textNote": "4QDeutq preserves the whole verse."
         },
         {
           "witness": "G",
@@ -1160,6 +1505,19 @@
             "tov-2023-deut32-43"
           ],
           "textNote": "The Greek has both the heavens/gods lines and the nations line (Tov: two doublets)."
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "finding": "masoretic",
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Garizim 1",
+            "transcription": "הרנינו גוים עמו",
+            "nablus6": "no difference recorded on these words"
+          }
         }
       ],
       "followedBy": [
@@ -1232,7 +1590,7 @@
           "witness": "Q",
           "sigla": "4QDeutq (4Q44)",
           "text": "בניו",
-          "textForm": "cited",
+          "textForm": "transcription",
           "gloss": "his sons (children)",
           "edition": "DJD XIV: E. Ulrich, F. M. Cross et al., Qumran Cave 4.IX: Deuteronomy, Joshua, Judges, Kings (1995)",
           "editionCheck": {
@@ -1240,8 +1598,20 @@
             "status": "volume inferred from its title"
           },
           "sources": [
+            "etcbc-dss",
             "tov-2023-deut32-43"
-          ]
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q44",
+            "fragment": "f5ii",
+            "lines": [
+              8
+            ],
+            "transcription": "בניו",
+            "preserved": "all"
+          },
+          "textNote": "4QDeutq preserves the whole verse."
         },
         {
           "witness": "G",
@@ -1253,6 +1623,19 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/deu/32/1/"
           ]
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "finding": "masoretic",
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Garizim 1",
+            "transcription": "עבדיו",
+            "nablus6": "no difference recorded on these words"
+          }
         }
       ],
       "followedBy": [
@@ -1323,8 +1706,8 @@
         {
           "witness": "Q",
           "sigla": "4QDeutq (4Q44)",
-          "text": "למשנאיו ישלם",
-          "textForm": "cited",
+          "text": "ולמשנאיו ישלם",
+          "textForm": "transcription",
           "gloss": "and he repays those who hate him",
           "edition": "DJD XIV: E. Ulrich, F. M. Cross et al., Qumran Cave 4.IX: Deuteronomy, Joshua, Judges, Kings (1995)",
           "editionCheck": {
@@ -1332,8 +1715,20 @@
             "status": "volume inferred from its title"
           },
           "sources": [
+            "etcbc-dss",
             "tov-2023-deut32-43"
-          ]
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q44",
+            "fragment": "f5ii",
+            "lines": [
+              10
+            ],
+            "transcription": "ולמשנאיו ישלם",
+            "preserved": "all"
+          },
+          "textNote": "4QDeutq preserves the whole verse; the added line begins with the conjunction ו."
         },
         {
           "witness": "G",
@@ -1345,6 +1740,20 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/deu/32/1/"
           ]
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "finding": "masoretic",
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Garizim 1",
+            "transcription": "לצריו וכפר",
+            "nablus6": "no difference recorded on these words"
+          },
+          "note": "No added line after לצריו."
         }
       ],
       "followedBy": [
@@ -1417,7 +1826,7 @@
           "witness": "Q",
           "sigla": "4QDeutq (4Q44)",
           "text": "אדמת עמו",
-          "textForm": "cited",
+          "textForm": "transcription",
           "gloss": "the land of his people",
           "edition": "DJD XIV: E. Ulrich, F. M. Cross et al., Qumran Cave 4.IX: Deuteronomy, Joshua, Judges, Kings (1995)",
           "editionCheck": {
@@ -1425,8 +1834,37 @@
             "status": "volume inferred from its title"
           },
           "sources": [
+            "etcbc-dss",
             "tov-2023-deut32-43"
-          ]
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q44",
+            "fragment": "f5ii",
+            "lines": [
+              11
+            ],
+            "transcription": "אדמת עמו",
+            "preserved": "all"
+          },
+          "textNote": "4QDeutq preserves the whole verse; it also writes ויכפר for the Masoretic וכפר, a difference of form, not meaning."
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "אדמת עמו",
+          "textForm": "transcription",
+          "gloss": "the land of his people",
+          "edition": "MS Garizim 1 (Deuteronomy 32:36b–34), transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Garizim 1",
+            "transcription": "אדמת עמו",
+            "nablus6": "no difference recorded on these words"
+          }
         },
         {
           "witness": "G",
@@ -1488,7 +1926,7 @@
       },
       "uhtDecision": null,
       "confidence": "verified",
-      "note": "NRSVUE and CSB also cite the Samaritan Pentateuch, but Tov's table marks MT = SP here; the Samaritan text was not checked, so no S reading is recorded."
+      "note": "NRSVUE and CSB also cite the Samaritan Pentateuch, and the Samaritan text does read אדמת עמו (MS Garizim 1, with no difference recorded for Nablus 6). The pilot's earlier reading of Tov's table as MT = SP here was wrong."
     },
     {
       "id": "judg-16-13",
@@ -1518,6 +1956,14 @@
             "https://www.blueletterbible.org/lxx/jdg/16/1/"
           ],
           "textNote": "Blue Letter Bible shows one Greek text (spelling Δαλιλα); Rahlfs prints two texts of Judges (A and B), and which one is displayed was not stated."
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "finding": "no text",
+          "source": "etcbc-dss",
+          "note": "The dataset has no scroll text for Judg 16:13, 16:14."
         }
       ],
       "followedBy": [
@@ -1597,21 +2043,33 @@
         {
           "witness": "Q",
           "sigla": "4QSamᵃ (4Q51)",
-          "text": null,
-          "textForm": null,
-          "gloss": "what proceeded out of your mouth",
+          "text": "היוצא מפיך",
+          "textForm": "transcription",
+          "gloss": "what goes out of your mouth",
           "edition": "DJD XVII: F. M. Cross, D. W. Parry, R. Saley and E. Ulrich, Qumran Cave 4.XII: 1–2 Samuel (2005)",
           "editionCheck": {
             "source": "wikipedia-djd",
             "status": "volume inferred from its title"
           },
           "sources": [
+            "etcbc-dss",
             "wikipedia-samuel-scroll",
             {
               "note": "NET tc note at 1 Sam 1:23",
               "url": "https://www.biblegateway.com/passage/?search=1+Samuel+1%3A23-24&version=ESV;NIV;NRSVUE;CSB;NET"
             }
-          ]
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "2a_d",
+            "lines": [
+              5
+            ],
+            "transcription": "היוצא# מפ#יך",
+            "preserved": "all"
+          },
+          "textNote": "Preceded by [יהו]ה, with the rest of the divine name reconstructed; letters marked # are damaged."
         },
         {
           "witness": "G",
@@ -1674,8 +2132,8 @@
         }
       },
       "uhtDecision": null,
-      "confidence": "partly verified",
-      "note": "Elkanah asks the Lord to confirm \"your\" (Hannah's) word; the 4QSamᵃ Hebrew wording was not read."
+      "confidence": "verified",
+      "note": "Elkanah asks the Lord to confirm what Hannah has said (\"what goes out of your mouth\"); 4QSamᵃ and the Greek agree."
     },
     {
       "id": "1sam-1-24",
@@ -1695,17 +2153,29 @@
         {
           "witness": "Q",
           "sigla": "4QSamᵃ (4Q51)",
-          "text": null,
-          "textForm": null,
-          "gloss": "with a three-year-old [bull]",
+          "text": "בפר בן בקר משלש",
+          "textForm": "transcription",
+          "gloss": "with a three-year-old bull",
           "edition": "DJD XVII: F. M. Cross, D. W. Parry, R. Saley and E. Ulrich, Qumran Cave 4.XII: 1–2 Samuel (2005)",
           "editionCheck": {
             "source": "wikipedia-djd",
             "status": "volume inferred from its title"
           },
           "sources": [
+            "etcbc-dss",
             "wikipedia-samuel-scroll"
-          ]
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "2a_d",
+            "lines": [
+              7
+            ],
+            "transcription": "[בפר בן] בקר משלש",
+            "preserved": "partly"
+          },
+          "textNote": "The editors reconstruct בפר בן; בקר משלש, \"three years old\", is preserved and is the reading at issue."
         },
         {
           "witness": "G",
@@ -1780,8 +2250,8 @@
         }
       },
       "uhtDecision": null,
-      "confidence": "partly verified",
-      "note": "Four of five adopt \"a three-year-old bull\" (בפרים שלשה read as one bull, three years old); the 4QSamᵃ Hebrew was not read."
+      "confidence": "verified",
+      "note": "Four of five adopt \"a three-year-old bull\" (בפרים שלשה read as one bull, three years old); 4QSamᵃ preserves בקר משלש."
     },
     {
       "id": "1sam-10-27-nahash",
@@ -1800,21 +2270,36 @@
         {
           "witness": "Q",
           "sigla": "4QSamᵃ (4Q51)",
-          "text": null,
-          "textForm": null,
-          "gloss": "Nahash king of the Ammonites had been oppressing the Gadites and Reubenites, gouging out each one's right eye; seven thousand men escaped to Jabesh-gilead (summary)",
+          "text": "ונחש מלך בני עמון הוא לחץ את בני גד ואת בני ראובן בחזקה ונקר להם כול עין ימין ונתן אין מושיע לישראל ולוא נשאר איש בבני ישראל אשר בעבר הירדן אשר לוא נקר לו נחש מלך בני עמון כול עין ימין והן שבעת אלפים איש נצלו מיד בני עמון ויבאו אל יבש גלעד",
+          "textForm": "transcription",
+          "gloss": "Nahash king of the Ammonites was oppressing the Gadites and the Reubenites by force, gouging out every right eye among them, and he let no one deliver Israel. No man was left among the Israelites beyond the Jordan whose right eye Nahash king of the Ammonites had not gouged out; but seven thousand men escaped from the Ammonites and came to Jabesh-gilead.",
           "edition": "DJD XVII: F. M. Cross, D. W. Parry, R. Saley and E. Ulrich, Qumran Cave 4.XII: 1–2 Samuel (2005)",
           "editionCheck": {
             "source": "wikipedia-djd",
             "status": "volume inferred from its title"
           },
           "sources": [
+            "etcbc-dss",
             "wikipedia-samuel-scroll",
             {
               "note": "NET tc note at 1 Sam 11:1",
               "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
             }
-          ]
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "10a",
+            "lines": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "transcription": "[ונ]ח#ש מלך בני ע##מון הוא לחץ את בני גד ואת בני ראובן בחזקה ונקר להם כ##[ול] [ע]י#?ן ימין ונתן אין#? [מושי]ע## ל[י]שראל ולוא נשאר איש בבני ישראל אשר בע##[בר הירדן] [אש]ר## ל[וא נ]ק##ר## לו נח#[ש מלך] בני [ע]מ##ון כול עין ימין ו[ה]ן שבעת אלפים איש … [נצלו מיד] ב##נ#?י? עמון ויבאו אל [י]בש ג#?לעד",
+            "preserved": "partly"
+          },
+          "textNote": "Square brackets mark letters the editors reconstruct. At \"…\" the transcription has the supralinear words of the month record (ויהי כמו חדש ויעל נחש העמוני ויחן על יביש), which are not part of this paragraph. The translation in the gloss is our own."
         }
       ],
       "followedBy": [
@@ -1865,8 +2350,8 @@
         }
       },
       "uhtDecision": null,
-      "confidence": "partly verified",
-      "note": "A Qumran-only paragraph (also reflected in Josephus); only NRSVUE prints it; the Hebrew was not read, so only an English summary is recorded."
+      "confidence": "verified",
+      "note": "A Qumran-only paragraph (also reflected in Josephus); only NRSVUE prints it. 4QSamᵃ preserves most of the Hebrew, with gaps the editors fill."
     },
     {
       "id": "1sam-10-27-month",
@@ -1887,7 +2372,7 @@
           "witness": "Q",
           "sigla": "4QSamᵃ (4Q51), corrected hand",
           "text": "ויהי כמו חדש",
-          "textForm": "cited",
+          "textForm": "transcription",
           "gloss": "and about a month later",
           "edition": "DJD XVII: F. M. Cross, D. W. Parry, R. Saley and E. Ulrich, Qumran Cave 4.XII: 1–2 Samuel (2005)",
           "editionCheck": {
@@ -1895,11 +2380,23 @@
             "status": "volume inferred from its title"
           },
           "sources": [
+            "etcbc-dss",
             {
               "note": "NET tc notes at 1 Sam 10:27 and 11:1",
               "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
             }
-          ]
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "10a",
+            "lines": [
+              9
+            ],
+            "transcription": "(^ויהי כמו חדש^)",
+            "preserved": "all"
+          },
+          "textNote": "Written above the line by a later hand: the transcription marks the words ויהי כמו חדש ויעל נחש העמוני ויחן על יביש as supralinear, (^…^)."
         },
         {
           "witness": "G",
@@ -2001,6 +2498,14 @@
           "textNote": "Rahlfs (as displayed by Blue Letter Bible) has no 13:1; NET says most LXX manuscripts lack the verse. The Greek wording of the manuscripts with \"thirty\" was not read."
         }
       ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "finding": "no text",
+          "source": "etcbc-dss",
+          "note": "The dataset has no scroll text for 1Sam 13:1."
+        }
+      ],
       "followedBy": [
         {
           "translation": "NIV",
@@ -2090,6 +2595,24 @@
           ]
         }
       ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵇ (4Q52)",
+          "finding": "inconclusive",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q52",
+            "fragment": "f2",
+            "lines": [
+              1
+            ],
+            "transcription": "או ב##",
+            "preserved": "all"
+          },
+          "note": "Only או ב[, \"or in\", survives, inside a long reconstruction that follows the longer text the Greek has."
+        }
+      ],
       "followedBy": [
         {
           "translation": "ESV",
@@ -2167,8 +2690,8 @@
         {
           "witness": "Q",
           "sigla": "4QSamᵃ (4Q51)",
-          "text": null,
-          "textForm": null,
+          "text": "ארבע",
+          "textForm": "transcription",
           "gloss": "four (cubits and a span)",
           "edition": "DJD XVII: F. M. Cross, D. W. Parry, R. Saley and E. Ulrich, Qumran Cave 4.XII: 1–2 Samuel (2005)",
           "editionCheck": {
@@ -2176,12 +2699,24 @@
             "status": "volume inferred from its title"
           },
           "sources": [
+            "etcbc-dss",
             "billington-2007-jets",
             {
               "note": "NET tc note at 1 Sam 17:4",
               "url": "https://www.biblegateway.com/passage/?search=1+Samuel+17%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
             }
-          ]
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "f12_14",
+            "lines": [
+              3
+            ],
+            "transcription": "א##רבע",
+            "preserved": "all"
+          },
+          "textNote": "The scroll reads ארבע [א]מות וזרת; the א of ארבע is damaged and the א of אמות is reconstructed."
         },
         {
           "witness": "G",
@@ -2245,8 +2780,8 @@
         }
       },
       "uhtDecision": null,
-      "confidence": "partly verified",
-      "note": "Goliath's height; two of the five adopt \"four\"; the 4QSamᵃ Hebrew was not read."
+      "confidence": "verified",
+      "note": "Goliath's height; two of the five adopt \"four\"; 4QSamᵃ preserves ארבע, and the Greek agrees."
     },
     {
       "id": "2sam-23-8",
@@ -2291,6 +2826,14 @@
             "https://www.blueletterbible.org/lxx/2sa/23/1/"
           ],
           "textNote": "Rahlfs keeps Adino and adds a verb clause."
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "finding": "no text",
+          "source": "etcbc-dss",
+          "note": "The dataset has no scroll text for 2Sam 23:8."
         }
       ],
       "followedBy": [
@@ -2380,6 +2923,14 @@
           ]
         }
       ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "finding": "no text",
+          "source": "etcbc-dss",
+          "note": "The dataset has no scroll text for 2Sam 24:13."
+        }
+      ],
       "followedBy": [
         {
           "translation": "ESV",
@@ -2456,9 +3007,9 @@
       "readings": [
         {
           "witness": "Q",
-          "sigla": "5/6ḤevPs (Naḥal Ḥever Psalms; Wikipedia: \"5/6 Ḥev–Se4 Ps\")",
+          "sigla": "5/6ḤevPs (5/6Ḥev 1b)",
           "text": "כארו",
-          "textForm": "cited",
+          "textForm": "transcription",
           "gloss": "they dug (?) — a verb form",
           "edition": "DJD XXXVIII: J. Charlesworth et al., Miscellaneous Texts from the Judaean Desert (2000)",
           "editionCheck": {
@@ -2466,13 +3017,24 @@
             "status": "cited for this fragment"
           },
           "sources": [
+            "etcbc-dss",
             {
               "note": "NET tc note at Ps 22:16",
               "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
             },
             "wikipedia-pierced"
           ],
-          "textNote": "The letter read as vav is disputed (NET and Wikipedia note the reading and its problems)."
+          "textNote": "Abegg reads the last letter as ו without a damage mark; NET and Wikipedia note that the reading and its meaning are disputed. Hebrew verse 22:17.",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "5/6hev1b",
+            "fragment": "f8_9",
+            "lines": [
+              12
+            ],
+            "transcription": "כארו",
+            "preserved": "all"
+          }
         },
         {
           "witness": "G",
@@ -2485,6 +3047,24 @@
             "https://www.blueletterbible.org/lxx/psa/22/1/"
           ],
           "textNote": "Psalm 21:17 in Greek numbering."
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "4QPsᶠ (4Q88)",
+          "finding": "inconclusive",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q88",
+            "fragment": "f1_2",
+            "lines": [
+              25
+            ],
+            "transcription": "כ##ר##[ו]",
+            "preserved": "partly"
+          },
+          "note": "Reads כ and ר, both damaged, with no א between them; the editors reconstruct the last letter as ו. The disputed last letter is lost. Hebrew verse 22:17."
         }
       ],
       "followedBy": [
@@ -2528,7 +3108,7 @@
         "witnesses": [
           {
             "witness": "Q",
-            "sigla": "5/6ḤevPs (Naḥal Ḥever Psalms; Wikipedia: \"5/6 Ḥev–Se4 Ps\")"
+            "sigla": "5/6ḤevPs (5/6Ḥev 1b)"
           },
           {
             "witness": "G",
@@ -2578,6 +3158,40 @@
             "https://www.blueletterbible.org/lxx/psa/49/1/"
           ],
           "textNote": "Psalm 48:12 in Greek numbering."
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "4QPsᶜ (4Q85)",
+          "finding": "not preserved",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q85",
+            "fragment": "f13_15i",
+            "lines": [
+              25
+            ],
+            "transcription": "[קרבם]",
+            "preserved": "none"
+          },
+          "note": "Hebrew verse 49:12."
+        },
+        {
+          "witness": "Q",
+          "sigla": "4QPsʲ (4Q91)",
+          "finding": "not preserved",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q91",
+            "fragment": "f3_7",
+            "lines": [
+              3
+            ],
+            "transcription": "[קרבם]",
+            "preserved": "none"
+          },
+          "note": "Hebrew verse 49:12."
         }
       ],
       "followedBy": [
@@ -2657,8 +3271,8 @@
         {
           "witness": "Q",
           "sigla": "11QPsᵃ (11Q5)",
-          "text": "נאמן אלוקים בדבריו וחסיד בכול מעשיו",
-          "textForm": "cited",
+          "text": "נאמן אלוהים בדבריו וחסיד בכול מעשיו",
+          "textForm": "transcription",
           "gloss": "God is faithful in his words and loyal (gracious) in all his works",
           "edition": "DJD IV: J. A. Sanders, The Psalms Scroll of Qumrân Cave 11 (11QPsa) (1965)",
           "editionCheck": {
@@ -2666,10 +3280,22 @@
             "status": "listed"
           },
           "sources": [
+            "etcbc-dss",
             "katz-2022-ps145",
             "wikipedia-psalm145"
           ],
-          "textNote": "As transcribed on the Seforim Blog, which writes אלוקים (a modern reverential spelling) and transliterates \"Elohim\"; check DJD IV before display."
+          "textNote": "Preserved complete. The scroll writes אלוהים; the secondary transcription first read for the pilot printed אלוקים, a modern reverential spelling.",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "11Q5",
+            "fragment": "17",
+            "lines": [
+              2,
+              3
+            ],
+            "transcription": "נאמן אלוהים בדבריו וחסיד בכול מעשיו",
+            "preserved": "all"
+          }
         },
         {
           "witness": "G",
@@ -2766,8 +3392,8 @@
         {
           "witness": "Q",
           "sigla": "1QIsaᵃ",
-          "text": "מַרְהֵבָה",
-          "textForm": "cited",
+          "text": "מרהבה",
+          "textForm": "transcription",
           "gloss": "onslaught, fury",
           "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
           "editionCheck": {
@@ -2775,12 +3401,22 @@
             "status": "listed"
           },
           "sources": [
+            "etcbc-dss",
             {
               "note": "NET tc note at Isa 14:4",
               "url": "https://www.biblegateway.com/passage/?search=Isaiah+14%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
             }
           ],
-          "textNote": "NET's vocalized form for the resh reading \"following the Qumran scroll 1QIsaᵃ\"; scroll spelling not checked."
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "12",
+            "lines": [
+              7
+            ],
+            "transcription": "מרהבה",
+            "preserved": "all"
+          }
         },
         {
           "witness": "G",
@@ -2793,6 +3429,38 @@
             "https://www.blueletterbible.org/lxx/isa/14/1/"
           ],
           "textNote": "Indirect support only (\"compare Septuagint\", ESV)."
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "4QIsaᶜ (4Q57)",
+          "finding": "not preserved",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q57",
+            "fragment": "f8",
+            "lines": [
+              8
+            ],
+            "transcription": "[מדהב]ה#",
+            "preserved": "partly"
+          }
+        },
+        {
+          "witness": "Q",
+          "sigla": "4QIsaᵉ (4Q59)",
+          "finding": "not preserved",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q59",
+            "fragment": "f20_22",
+            "lines": [
+              4
+            ],
+            "transcription": "[מדהבה]",
+            "preserved": "none"
+          }
         }
       ],
       "followedBy": [
@@ -2873,8 +3541,8 @@
         {
           "witness": "Q",
           "sigla": "1QIsaᵃ",
-          "text": "הָרֹאֶה",
-          "textForm": "cited",
+          "text": "הראה",
+          "textForm": "transcription",
           "gloss": "the one who sees, the lookout",
           "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
           "editionCheck": {
@@ -2882,12 +3550,40 @@
             "status": "listed"
           },
           "sources": [
+            "etcbc-dss",
             {
               "note": "NET tn note at Isa 21:8",
               "url": "https://www.biblegateway.com/passage/?search=Isaiah+21%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
             }
           ],
-          "textNote": "NET's vocalized form of the reading that 1QIsaᵃ and the Syriac \"support\"; scroll spelling not checked."
+          "textNote": "The scroll reads ויקרא הראה, \"and the lookout called\".",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "16",
+            "lines": [
+              22
+            ],
+            "transcription": "הראה",
+            "preserved": "all"
+          }
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "4QIsaᵃ (4Q55)",
+          "finding": "not preserved",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q55",
+            "fragment": "f10_11i+12_14",
+            "lines": [
+              28
+            ],
+            "transcription": "[אריה]",
+            "preserved": "none"
+          }
         }
       ],
       "followedBy": [
@@ -2967,8 +3663,8 @@
         {
           "witness": "Q",
           "sigla": "1QIsaᵃ",
-          "text": "עֵדִים",
-          "textForm": "cited",
+          "text": "עדים",
+          "textForm": "transcription",
           "gloss": "witnesses",
           "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
           "editionCheck": {
@@ -2976,12 +3672,39 @@
             "status": "listed"
           },
           "sources": [
+            "etcbc-dss",
             {
               "note": "NET tc note at Isa 33:8",
               "url": "https://www.biblegateway.com/passage/?search=Isaiah+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
             }
           ],
-          "textNote": "Form as cited (vocalized) by NET as \"preserved in the Qumran scroll 1QIsaᵃ\"."
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "27",
+            "lines": [
+              8
+            ],
+            "transcription": "עדים",
+            "preserved": "all"
+          }
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "4QIsaᶜ (4Q57)",
+          "finding": "not preserved",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q57",
+            "fragment": "f21_22",
+            "lines": [
+              8
+            ],
+            "transcription": "[ערים]",
+            "preserved": "none"
+          }
         }
       ],
       "followedBy": [
@@ -3059,16 +3782,30 @@
       "readings": [
         {
           "witness": "Q",
-          "sigla": null,
-          "text": null,
-          "textForm": null,
+          "sigla": "1QIsaᵃ",
+          "text": "ואומרה",
+          "textForm": "transcription",
           "gloss": "and I said",
-          "edition": null,
-          "editionCheck": "unverified",
+          "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "listed"
+          },
           "sources": [
+            "etcbc-dss",
             "translation footnotes listed under followedBy / notedBy"
           ],
-          "siglaNote": "Qumran manuscript not identified in the sources read"
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "33",
+            "lines": [
+              6
+            ],
+            "transcription": "ואומרה",
+            "preserved": "all"
+          },
+          "textNote": "קול אומר קרא ואומרה מה אקרא: the first-person form ואומרה, \"and I said\"."
         },
         {
           "witness": "G",
@@ -3122,7 +3859,7 @@
         "witnesses": [
           {
             "witness": "Q",
-            "sigla": null
+            "sigla": "1QIsaᵃ"
           },
           {
             "witness": "G",
@@ -3142,8 +3879,8 @@
         }
       },
       "uhtDecision": null,
-      "confidence": "partly verified",
-      "note": "Three of five read \"I said\" (NIV and BSB without a note); the Qumran manuscript and its Hebrew were not identified in the sources read."
+      "confidence": "verified",
+      "note": "Three of five read \"I said\" (NIV and BSB without a note); 1QIsaᵃ reads ואומרה, and the Greek agrees."
     },
     {
       "id": "isa-45-2",
@@ -3162,8 +3899,8 @@
         {
           "witness": "Q",
           "sigla": "1QIsaᵃ",
-          "text": null,
-          "textForm": null,
+          "text": "והררים",
+          "textForm": "transcription",
           "gloss": "mountains",
           "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
           "editionCheck": {
@@ -3171,11 +3908,23 @@
             "status": "listed"
           },
           "sources": [
+            "etcbc-dss",
             {
               "note": "NET tc note at Isa 45:2",
               "url": "https://www.biblegateway.com/passage/?search=Isaiah+45%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
             }
-          ]
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "38",
+            "lines": [
+              8
+            ],
+            "transcription": "והררים",
+            "preserved": "all"
+          },
+          "textNote": "The same consonants as NET's הָרָרִים."
         },
         {
           "witness": "G",
@@ -3187,6 +3936,39 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/isa/45/1/"
           ]
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵇ (1Q8)",
+          "finding": "other",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Q8",
+            "fragment": "19",
+            "lines": [
+              13
+            ],
+            "transcription": "והרורים",
+            "preserved": "all"
+          },
+          "note": "A third spelling, והרורים."
+        },
+        {
+          "witness": "Q",
+          "sigla": "4QIsaᶜ (4Q57)",
+          "finding": "not preserved",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q57",
+            "fragment": "f25_26",
+            "lines": [
+              33
+            ],
+            "transcription": "[והדורים]",
+            "preserved": "none"
+          }
         }
       ],
       "followedBy": [
@@ -3249,8 +4031,8 @@
         }
       },
       "uhtDecision": null,
-      "confidence": "partly verified",
-      "note": "NET's הָרָרִים is its own emendation, not the scroll's text, so no Qumran Hebrew is recorded."
+      "confidence": "verified",
+      "note": "1QIsaᵃ reads והררים, \"and mountains\", the consonants of NET's הָרָרִים, and the Greek agrees."
     },
     {
       "id": "isa-49-24",
@@ -3270,7 +4052,7 @@
           "witness": "Q",
           "sigla": "1QIsaᵃ",
           "text": "עריץ",
-          "textForm": "cited",
+          "textForm": "transcription",
           "gloss": "a tyrant, a ruthless one",
           "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
           "editionCheck": {
@@ -3278,12 +4060,22 @@
             "status": "listed"
           },
           "sources": [
+            "etcbc-dss",
             {
               "note": "NET tc note at Isa 49:24",
               "url": "https://www.biblegateway.com/passage/?search=Isaiah+49%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
             }
           ],
-          "textNote": "Unvocalized form as cited by NET."
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "41",
+            "lines": [
+              25
+            ],
+            "transcription": "עריץ",
+            "preserved": "all"
+          }
         },
         {
           "witness": "G",
@@ -3375,8 +4167,8 @@
         {
           "witness": "Q",
           "sigla": "1QIsaᵃ",
-          "text": "יְנַחֲמֵךְ",
-          "textForm": "cited",
+          "text": "ינחמך",
+          "textForm": "transcription",
           "gloss": "(who) will comfort you",
           "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
           "editionCheck": {
@@ -3384,12 +4176,23 @@
             "status": "listed"
           },
           "sources": [
+            "etcbc-dss",
             {
               "note": "NET tc note at Isa 51:19",
               "url": "https://www.biblegateway.com/passage/?search=Isaiah+51%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
             }
           ],
-          "textNote": "Form as cited (vocalized) by NET."
+          "textNote": "מי ינחמך, \"who will comfort you?\"",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "43",
+            "lines": [
+              8
+            ],
+            "transcription": "ינחמך",
+            "preserved": "all"
+          }
         },
         {
           "witness": "G",
@@ -3493,9 +4296,20 @@
             "status": "listed"
           },
           "sources": [
+            "etcbc-dss",
             "ferguson-2022-isa53"
           ],
-          "textNote": "Ferguson transcribes 1QIsaᵃ מעמל נפשוה יראה אור וישבע (1QIsaᵇ and 4QIsaᵈ partly damaged). The 4QIsaᵈ edition (DJD) was not verified."
+          "textNote": "1QIsaᵃ: מעמל נפשוה יראה אור וישבע. 1QIsaᵇ also has אור preserved; 4QIsaᵈ has או[ר] (see witnessChecks).",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "44",
+            "lines": [
+              19
+            ],
+            "transcription": "אור",
+            "preserved": "all"
+          }
         },
         {
           "witness": "G",
@@ -3508,6 +4322,38 @@
             "https://www.blueletterbible.org/lxx/isa/53/1/",
             "ferguson-2022-isa53"
           ]
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵇ (1Q8)",
+          "finding": "reading",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Q8",
+            "fragment": "23",
+            "lines": [
+              22
+            ],
+            "transcription": "יראה אור",
+            "preserved": "all"
+          }
+        },
+        {
+          "witness": "Q",
+          "sigla": "4QIsaᵈ (4Q58)",
+          "finding": "reading",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q58",
+            "fragment": "8",
+            "lines": [
+              20
+            ],
+            "transcription": "יראה או#?[ר]",
+            "preserved": "partly"
+          }
         }
       ],
       "followedBy": [
@@ -3578,16 +4424,31 @@
       "readings": [
         {
           "witness": "Q",
-          "sigla": null,
-          "text": null,
-          "textForm": null,
+          "sigla": "1QIsaᵃ",
+          "text": "בלילה",
+          "textForm": "transcription",
           "gloss": "by night",
-          "edition": null,
-          "editionCheck": "unverified",
+          "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "listed"
+          },
           "sources": [
+            "etcbc-dss",
             "translation footnotes listed under followedBy / notedBy"
           ],
-          "siglaNote": "Qumran manuscript not identified in the sources read"
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "49",
+            "lines": [
+              22
+            ],
+            "transcription": "בלילה",
+            "preserved": "all"
+          },
+          "afterWordId": "23t1e",
+          "textNote": "In 1QIsaᵃ בלילה follows הירח (\"the moon by night\"), so this reading has its own afterWordId; the Greek τὴν νύκτα ends the clause, after \"for you\"."
         },
         {
           "witness": "G",
@@ -3600,6 +4461,24 @@
             "https://www.blueletterbible.org/lxx/isa/60/1/"
           ],
           "textNote": "οὐδὲ ἀνατολὴ σελήνης φωτιεῖ σοι τὴν νύκτα."
+        }
+      ],
+      "witnessChecks": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵇ (1Q8)",
+          "finding": "masoretic",
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Q8",
+            "fragment": "26",
+            "lines": [
+              29
+            ],
+            "transcription": "הירח לא יאיר לך",
+            "preserved": "all"
+          },
+          "note": "No בלילה."
         }
       ],
       "followedBy": [
@@ -3648,8 +4527,8 @@
         }
       },
       "uhtDecision": null,
-      "confidence": "partly verified",
-      "note": "Only NRSVUE and BSB add \"by night\"; the Qumran manuscript and its Hebrew were not identified in the sources read."
+      "confidence": "verified",
+      "note": "Only NRSVUE and BSB add \"by night\". 1QIsaᵃ has בלילה after \"the moon\", the Greek at the end of the clause; 1QIsaᵇ has the Masoretic wording."
     },
     {
       "id": "jer-edition",
@@ -3685,17 +4564,21 @@
         },
         {
           "witness": "Q",
-          "sigla": "4QJerᵇ",
+          "sigla": "4QJerᵇ (4Q71); also 4QJerᵈ (4Q72a)",
           "text": null,
           "textForm": null,
           "gloss": "differs significantly from the Masoretic text, as the Septuagint does",
           "edition": null,
-          "editionCheck": "unverified",
+          "editionCheck": {
+            "source": "etcbc-dss",
+            "status": "DJD volume not checked"
+          },
           "sources": [
+            "etcbc-dss",
             "newsom-2022-thetorah",
             "wikipedia-jeremiah"
           ],
-          "textNote": "A search summary also named 4QJerᵈ; that and the exact contents of 4QJerᵇ were not read."
+          "textNote": "In 4QJerᵇ (4Q71) fragment 1, line 5 has 10:4, line 6 ends with the end of 10:9 (ת##כלת וארגמן) and line 7 ends with 10:11 (י?אבדו מן ארעא). By line length the editors reconstruct the Greek arrangement (10:5a, 9, 5b, 11), with no room for 10:6–8 and 10:10. 4QJerᵈ (4Q72a, 43:2–10) is in the dataset but was not compared with the Greek."
         }
       ],
       "followedBy": [],
@@ -3739,5 +4622,6 @@
       "confidence": "partly verified",
       "note": "Shown as an edition label, not a toggle: the Greek and some Qumran copies represent a different, shorter edition of the book, and none of the six translations follows it."
     }
-  ]
+  ],
+  "dataLicense": "The Q readings, transcriptions and witness checks quote short passages from ETCBC/dss (Abegg transcriptions) and the S readings from the CACCHT Samaritan Pentateuch dataset (with Florentin & Tal variants). Those quotations stay under CC BY-NC 4.0 with the credits in sources; they are not relicensed under the app's MIT licence, and a commercial reuser would have to remove them."
 }

@@ -1,7 +1,9 @@
 # Hebrew variant layer: pilot proposal
 
-Status: pilot data only, checked 30 November 2026. Nothing here is wired into
-the reader. Data: `scripts/original-languages/hebrew-variants-pilot.json`.
+Status: pilot data only, checked 30 November 2026; Dead Sea Scroll and
+Samaritan readings re-read from transcription datasets on 1 December 2026.
+Nothing here is wired into the reader. Data:
+`scripts/original-languages/hebrew-variants-pilot.json`.
 
 ## What the layer is
 
@@ -45,7 +47,13 @@ The reader is Codex's code. This section is a request, not an implementation.
    - the Masoretic words and a gloss;
    - each reading: witness, siglum, text, gloss and edition;
    - which translations print each reading in their text, which only
-     footnote it, and which do neither, each with its link.
+     footnote it, and which do neither, each with its link;
+   - for a Q or S reading, the manuscript transcription from
+     `readings[].dataset`, with its brackets (letters the editors
+     reconstruct) and damage marks, and the credit line its licence requires;
+   - the other manuscripts checked (`witnessChecks`), at least those that
+     support a reading or have the Masoretic wording (for example 4QGenᵇ at
+     Genesis 4:8).
 4. **Toggle.** A toggle appears only where the `preferred` reading is not the
    Masoretic one (owner's decision, 1 December 2026; 19 of the 35 pilot
    variants). Everywhere else the reader shows the Masoretic text with no
@@ -58,7 +66,12 @@ The reader is Codex's code. This section is a request, not an implementation.
    and lighter than a toggle marker, it opens the same panel, which shows the
    Masoretic reading as preferred and the other readings as noted.
    - A Q or S reading with recorded Hebrew may replace the Masoretic words.
-     Mark the replacement visibly.
+     Mark the replacement visibly. When `dataset.preserved` is `partly`, the
+     replacement includes letters the editors reconstruct; show them in
+     brackets or lighter.
+   - A reading may have its own `afterWordId`. In Isaiah 60:19, 1QIsaᵃ puts
+     "by night" after "the moon", while the Greek has it at the end of the
+     clause.
    - A G reading is always shown in Greek with an English gloss, beside the
      Hebrew, never as Hebrew. The data never contains a Hebrew retroversion.
    - When a reading's `text` is null (its wording was not read), the panel
@@ -80,14 +93,16 @@ Each entry in `variants` has these fields:
 | `kind` | `substitution` (the `wordIds` are replaced), `addition` (words added after `afterWordId`), or `edition` (whole-book label). |
 | `wordIds` | OSHB word ids from `wlc/*.xml` at 3d15126; one contiguous span. |
 | `masoretic` | `text` gives the words exactly as in the app data; `gloss` gives English. Additions have `anchorText` instead. |
-| `readings[]` | `witness` (Q/G/S), `sigla`, `text` (Hebrew for Q/S, Greek for G; null if not read), `textForm` (`edition`, `transcription` or `cited`), `gloss`, `edition`, `sources`, optional `textNote`. |
+| `readings[]` | `witness` (Q/G/S), `sigla`, `text` (Hebrew for Q/S, Greek for G; null if not read), `textForm` (`edition`, `transcription` or `cited`), `gloss`, `edition`, `sources`, optional `textNote`, optional `afterWordId` (when this reading inserts its words somewhere else). |
+| `readings[].dataset` | Where a Q or S reading was read. For Q: `etcbc-dss`, the scroll, fragment and lines as the dataset labels them, the words with Abegg's marks (`[ ]` reconstructed by the editors; `#` or `?` after a letter, damaged or uncertain; `(^ ^)` written above the line), and `preserved` (`all`, `partly`, `none`). For S: `dt-ucph-sp`, the manuscript, and whether Florentin & Tal (MS Nablus 6) differ. |
+| `witnessChecks` | Other manuscripts read in the same datasets. `finding` is `reading`, `masoretic`, `other` (a third wording), `inconclusive`, `not preserved` (lost or only reconstructed) or `no text`. |
 | `followedBy`, `notedBy`, `neither`, `notMentionedBy` | Each entry has the translation, the witnesses its footnote names (`cites`, abbreviated, not quoted) and the page checked. |
 | `preferred` | `variant` or `masoretic`, the witnesses involved, and the count out of five. |
 | `uhtDecision` | Always null. |
 | `confidence`, `note` | `verified` or `partly verified`, and one sentence. |
 
-The file also has a `sources` registry, the `licensing` findings, and
-`counts`.
+The file also has a `sources` registry, the `licensing` findings, a
+`dataLicense` statement, and `counts`.
 
 Two choices need review:
 
@@ -100,26 +115,31 @@ Two choices need review:
 
 | Resource | Terms read | Consequence |
 |---|---|---|
-| ETCBC `dss` (Abegg transcriptions) | Data CC BY-NC 4.0 (LICENSE, README, `.zenodo.json`); code MIT; Abegg allowed distribution under CC BY-NC (`docs/about.md`). | Usable for Q text: Heritage is non-commercial. Credit Abegg and ETCBC, and keep the data under CC BY-NC. |
+| ETCBC `dss` (Abegg transcriptions) | Data CC BY-NC 4.0 (LICENSE, README, `.zenodo.json`); code MIT; Abegg allowed distribution under CC BY-NC (`docs/about.md`). | Used for every Q reading (version 2.0.5, commit `0b7774a7`). Credit Abegg and ETCBC, and keep the data under CC BY-NC. |
 | Leon Levy DSS Digital Library (IAA) | © IAA, all rights reserved; single private copies only; licence on request. | Link out only. |
 | Israel Museum, Digital Dead Sea Scrolls | © Israel Museum 2011, all rights reserved; single copies for research or private study only. | Link out only. |
 | CCAT/CATSS LXX (Greek shown by Blue Letter Bible) | Non-commercial only; recipients must register through CCAT's User Declaration; Rahlfs 1935 base. | Use it to check readings, not to bundle. |
 | Swete LXX in First1KGreek | Repository CC BY-SA 4.0; the text is Swete (Cambridge, 1901, vol. 1). | Best open Greek source (share-alike). Swete's own public-domain status was not read on a primary page. |
 | eliranwong/LXX-Swete-1930 | Labelled GPL-3.0; Swete 1909–1930. | Possible, but GPL is awkward for text. |
 | Rahlfs–Hanhart, Göttingen | Not read (publisher site returned 403). | Unverified. |
-| DT-UCPH/sp (Samaritan, Halle transcription of MS CBL 751) | README badge CC BY-NC 4.0. | Usable for S text (Heritage is non-commercial), with credit and its own licence. The badge should be confirmed in the repository's LICENSE file first. |
-| Florentin & Tal 2024 (OBP, MS Nablus 6) | CC BY-NC 4.0 (copyright page). | Usable for S text (Heritage is non-commercial), with credit and its own licence; used here to check S readings. |
+| DT-UCPH/sp (CACCHT; Halle transcription of MS CBL 751 and MS Garizim 1) | CC BY-NC 4.0: the LICENSE file is the legal text, and the README badge agrees. | Used for every S reading (version 7.5.0, commit `e8a120f2`), with credit and its own licence. |
+| Florentin & Tal 2024 (OBP, MS Nablus 6) | CC BY-NC 4.0 (copyright page). | Usable for S text, with credit and its own licence. Its differences from MS CBL 751 come through the dataset above; there are none at the pilot's places. |
 | von Gall 1914–1918 | Public domain only per a third-party card. | Unverified. |
 
 The app is MIT-licensed, and each resource keeps its own licence (README).
 Heritage is free, open source and non-commercial (owner, 1 December 2026), so
 CC BY-NC sources may be used. Their data must keep its own licence and credit,
 in its own file, and must not be relicensed under MIT. Someone who reuses the
-app commercially would have to remove or replace that data. The pilot quotes
-short readings from secondary public sources, chiefly NET notes, TheTorah.com
-articles (Tov, Brettler), Text & Canon and the Seforim Blog, so that each one
-can be checked. Before anything is displayed, every reading should be
-re-sourced from an edition whose licence fits Heritage's distribution.
+app commercially would have to remove or replace that data. The pilot file
+says so in `dataLicense`.
+
+The Q and S readings now come from the two transcription datasets above.
+The secondary sources (NET notes, TheTorah.com articles by Tov and Brettler,
+Text & Canon, the Seforim Blog) remain listed as the places where each
+variant was found. The Greek still comes from the CCAT text as shown by Blue
+Letter Bible, which may be read but not bundled. Before the G readings are
+displayed, they need an edition whose licence fits, such as Swete
+(First1KGreek, CC BY-SA), or a licence for Rahlfs–Hanhart.
 
 ## Pilot counts
 
@@ -128,12 +148,12 @@ The file has 36 entries: 35 toggleable variants and 1 edition label
 
 | Measure | Count |
 |---|---|
-| Entries with a Q reading | 25 (Hebrew recorded in 16; wording not read in 9) |
+| Entries with a Q reading | 25 (Hebrew read in all 24 variants; the Jeremiah edition label has no text) |
 | Entries with a G reading | 33 (Greek recorded in 31 of 34 G readings) |
-| Entries with an S reading | 6 (Hebrew recorded in all 6) |
-| Greek-only cases (marked `greekOnly`) | 6: Judges 16:13–14; 1 Samuel 13:1 and 14:41; 2 Samuel 23:8 and 24:13; Psalm 49:11 |
+| Entries with an S reading | 7 (Hebrew read in all 7) |
+| Greek-only cases | 6: Judges 16:13–14; 1 Samuel 13:1 and 14:41; 2 Samuel 23:8 and 24:13; Psalm 49:11 |
 | Q-only cases | 3: 1 Samuel 10:27 (Nahash); Isaiah 21:8 and 33:8 |
-| Confidence | 24 verified, 12 partly verified |
+| Confidence | 33 verified, 3 partly verified (1 Samuel 13:1, 2 Samuel 23:8, Jeremiah) |
 | Preferred reading | non-Masoretic in 19, Masoretic in 16 |
 
 Times each translation prints the non-Masoretic reading in its text, out of
@@ -141,28 +161,71 @@ Times each translation prints the non-Masoretic reading in its text, out of
 because translations follow or note them, so these numbers do not represent
 the Bible as a whole.
 
+## Re-sourcing the Q and S readings (1 December 2026)
+
+Every Q reading was found in Abegg's transcriptions (ETCBC/dss 2.0.5) and
+every S reading in the Samaritan dataset (CACCHT 7.5.0). A script located each
+expected wording in the transcription and stopped if it was missing. The
+transcription, the scroll or manuscript, and what is preserved are recorded
+in `readings[].dataset`.
+
+- **Hebrew for the nine Q readings that had none:** 4QSamᵃ at 1 Samuel 1:23
+  (היוצא מפיך), 1:24 (בקר משלש preserved; בפר בן reconstructed), 17:4
+  (ארבע) and the Nahash paragraph (mostly preserved); 1QDeutᵇ at
+  Deuteronomy 31:1 (ויכל משה לדבר); 4QPhyl N, a phylactery, at Deuteronomy
+  32:15 ([י]אכ[ל י]עקוב וישבע); 1QIsaᵃ at Isaiah 40:6 (ואומרה), 45:2
+  (והררים) and 60:19 (בלילה).
+- **Cited forms replaced by the scroll text:** Deuteronomy 32:8 and 32:43a–d
+  (all preserved), Psalm 22:16 (כארו), and Isaiah 14:4, 21:8, 33:8, 49:24,
+  51:19 and 53:11.
+- **Corrections:**
+  - Psalm 145:13: 11QPsᵃ writes אלוהים, not אלוקים.
+  - Deuteronomy 32:43c: 4QDeutq's added line begins with ו (ולמשנאיו).
+  - Genesis 10:4: the Samaritan text is ורודנים, not רדנים.
+  - Isaiah 60:19: 1QIsaᵃ has בלילה after הירח ("the moon by night"), not
+    where the Greek has it, so this reading has its own `afterWordId`.
+  - Deuteronomy 32:43d now has an S reading: MS Garizim 1 reads אדמת עמו, as
+    4QDeutq and the Greek do. NRSVUE and CSB cite it; the pilot had wrongly
+    taken Tov's table to say MT = SP here.
+- **Samaritan manuscripts agree:** at all seven S readings, the dataset
+  records no difference between MS CBL 751 (or Garizim 1) and Florentin &
+  Tal's MS Nablus 6.
+- **Other manuscripts checked (`witnessChecks`):**
+  - With the Masoretic text: 4QGenᵇ at Genesis 4:8 (אחיו ויה[י], with no
+    room for "Let us go out to the field") and 1QIsaᵇ at Isaiah 60:19 (no
+    בלילה). The Samaritan text has the Masoretic wording at Exodus 1:5,
+    Deuteronomy 31:1, 32:8 and 32:43a–c.
+  - Partly preserved: 4QGen-Exodᵃ at Exodus 1:5 has [שבעים] וחמש נפש,
+    "seventy-five".
+  - Another wording: 4QExodᶜ at Exodus 12:40 reads בארץ מצרים, "in the land
+    of Egypt", with no Canaan in what survives; 1QIsaᵇ at Isaiah 45:2 reads
+    והרורים.
+  - Inconclusive: 4QSamᵇ at 1 Samuel 14:41 and 4QPsᶠ at Psalm 22:16 (כר with
+    no aleph; the last letter is lost).
+  - Several other manuscripts have the words at issue only in reconstruction.
+- **Noticed but not added:** 4QSamᵃ at 1 Samuel 1:22 preserves
+  ]תיהו נזיר עד עולם כול ימי[, "…him a Nazirite for ever, all the days…",
+  which the Masoretic text lacks. That is a candidate for the next batch.
+
 ## Not verified
 
-- The Hebrew wording of 4QSamᵃ at 1 Samuel 1:23, 1:24, 17:4 and the Nahash
-  paragraph; only English renderings were read.
-- Which Qumran manuscripts support Deuteronomy 31:1, 32:15, Isaiah 40:6 and
-  60:19 (sigla null).
-- The exact scroll spelling of several Isaiah readings. NET cites them in
-  vocalized form (`textForm: cited`).
-- Isaiah 45:2: 1QIsaᵃ is said to read "mountains", but its Hebrew was not
-  read.
+- Abegg's transcription is one editor's reading. The DJD plates and photos
+  were not consulted; where a letter is marked damaged, other editors may
+  read it differently.
+- Conventional sigla were matched to the dataset's numbers on Wikipedia's
+  scroll lists. 4Q141 (4QPhyl N) and 5/6Ḥev 1b were seen only in a page
+  summary.
+- DJD volumes for 4QExodᵇ, 4QDeutʲ, 4QDeutq and 4QSamᵃ are inferred from the
+  volume titles. Those for 1QDeutᵇ, 4QPhyl N, 4QJerᵇ, 4QJerᵈ and 4QIsaᵈ were
+  not checked.
+- 4QJerᵈ (43:2–10) is in the dataset but was not compared with the Greek.
 - The Greek of the "some LXX manuscripts" behind 1 Samuel 13:1 ("thirty")
   and 2 Samuel 23:8 ("spear"). Rahlfs has no 13:1 and reads "he drew his
   sword" at 23:8, and CSB credits the spear reading to Hebrew manuscripts.
-- The 11QPsᵃ line at Psalm 145:13. The only transcription read writes אלוקים,
-  a modern reverential spelling, so check it in DJD IV before display. Blue
-  Letter Bible's Greek lacks the line; it was read in another LXX export.
-- DJD volumes for 4QExodᵇ, 4QDeutʲ, 4QDeutq and 4QSamᵃ are inferred from the
-  volume titles; 4QIsaᵈ's volume was not checked.
 - None of the Greek was checked against Rahlfs–Hanhart or Göttingen. Which of
-  Rahlfs's two Judges texts Blue Letter Bible shows was not confirmed.
-- The Samaritan reading at Deuteronomy 32:43d is cited by NRSVUE and CSB, but
-  Tov marks MT = SP there, so no S reading is recorded.
+  Rahlfs's two Judges texts Blue Letter Bible shows was not confirmed. Blue
+  Letter Bible's Greek lacks the Psalm 145:13 line; it was read in another
+  LXX export.
 - NET's own site was not checked; NET notes were read on BibleGateway.
 
 ## Open questions
@@ -189,3 +252,5 @@ the Bible as a whole.
    translations print or footnote another (for example Isaiah 53:11 "light",
    printed by NIV and CSB), the reader shows a quiet marker that opens the
    panel, with no toggle.
+9. Should the panel list every manuscript checked (`witnessChecks`), or only
+   those that support a reading or the Masoretic text?
