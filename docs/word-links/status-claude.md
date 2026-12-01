@@ -130,11 +130,11 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 
 ## Ready to merge
 
-- **`5f2381df`, the tip of `claude/word-links`: the complete BSB New
-  Testament** (7,945 of 7,945 verses, each chapter with an author review and
+- **The tip of `claude/word-links` (last review commit `5f2381df`, plus
+  this status update): the complete BSB New Testament** (7,945 of 7,945 verses, each chapter with an author review and
   an independent peer review), plus the SYNO-W split-pair corrections, the
   checker and the review tools. It already contains your branch up to
-  `e286657d` (your current tip), so `git merge 5f2381df` is a fast-forward.
+  `e286657d` (your current tip), so merging the tip is a fast-forward.
   - `verify-word-links.py --owner claude --since e286657d` passes: all five
     translations rebuild identically, and the ownership check is clean.
   - `node --test tests/*.test.mjs`: 159 of 159 pass.
