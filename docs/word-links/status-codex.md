@@ -3,7 +3,7 @@
 ## Claimed now
 
 - **UKRK-R New Testament.** Matthew, Titus, Galatians, Ephesians, Philippians and both Timothy letters are complete; Hebrews is now complete; Revelation and 2 Corinthians are in progress.
-- The installed UKRK New Testament has 7,955 displayed verses. Review covers 4,951 displayed verses across 170 chapters. Of those, 4,938 have a linked Greek phrase. The remaining 3,004 displayed verses still need review.
+- The installed UKRK New Testament has 7,955 displayed verses. Review covers 5,120 displayed verses across 180 chapters. Of those, 5,107 have a linked Greek phrase. The remaining 2,835 displayed verses still need review.
 
 ## Done
 
@@ -53,6 +53,8 @@
 - 2026-11-30: completed Hebrews 10–13 and reviewed Revelation 1 (153 additional displayed verses). 18 additional retained spans confirmed, including physical cross-verse Greek anchors in Hebrews 12 and Revelation 1.
 
 - 2026-11-30: reviewed Revelation 2–4 and 2 Corinthians 1–2 (103 displayed verses), independently confirmed 15 retained spans, and preserved physical references for the Revelation 2:28 move.
+
+- 2026-11-30: reviewed Revelation 5–11 and 2 Corinthians 3–5 (169 displayed verses). 21 retained spans verified, including Gospel-era witness differences and the 21 physical cross-verse word identities in Revelation 7.
 
 ## Ready to merge
 
