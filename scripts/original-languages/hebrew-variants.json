@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "id": "hebrew-variants-pilot",
-  "status": "pilot; not wired into the reader",
+  "id": "hebrew-variants",
+  "status": "pilot (35 places) plus reviewed packs; not wired into the reader",
   "checked": "2026-12-01",
   "description": "Places where modern translations depart from (or footnote departures from) the Masoretic text of the Leningrad Codex in favour of another ancient witness. Meaning-bearing differences only.",
   "baseText": {
@@ -16,7 +16,7 @@
     "S": "Samaritan Pentateuch (Hebrew)"
   },
   "fields": {
-    "kind": "substitution (wordIds are replaced) | addition (words added after afterWordId; beforeWordId given when the addition opens the next verse) | edition (whole-book label, never toggled)",
+    "kind": "substitution (wordIds are replaced) | addition (words added after afterWordId; beforeWordId given when the addition opens the next verse) | omission (the witness lacks the wordIds; its reading has lacks: true) | edition (whole-book label, never toggled)",
     "masoretic.text": "the Masoretic words exactly as in the app data (null for additions; anchorText is the word the addition follows)",
     "readings[].text": "Hebrew for Q and S, Greek for G; Q and S text is read from the datasets in readings[].dataset; null when the wording was not read",
     "readings[].textForm": "edition | transcription (read from a manuscript transcription; for Q and S see readings[].dataset) | cited (a form quoted, sometimes vocalized, by a secondary source)",
@@ -27,7 +27,11 @@
     "confidence": "verified = each translation's handling and each witness reading were read (Q and S in the datasets, G in a public source); partly verified = a witness's wording, siglum or attribution could not be read or conflicts",
     "readings[].dataset": "where the reading was read: source (etcbc-dss or dt-ucph-sp); for Q the scroll, fragment and lines as the dataset labels them, the words with Abegg's marks ([ ] reconstructed by the editors; # and ? after a letter: damaged or uncertain; (^ ^) written above the line; (# #) uncertain cluster) and preserved = all | partly | none; for S the manuscript and whether Florentin & Tal (MS Nablus 6) differ",
     "readings[].afterWordId": "only when this reading inserts its words at a different place from the record's afterWordId",
-    "witnessChecks": "other manuscripts checked in the same datasets. finding = reading (supports a recorded reading) | masoretic (has the Masoretic wording) | other (a third wording) | inconclusive (a few letters survive that fit one reading but do not prove it) | not preserved (the words at issue are lost or only reconstructed) | no text (the dataset has no text of the verse)"
+    "witnessChecks": "other manuscripts checked in the same datasets. finding = reading (supports a recorded reading) | masoretic (has the Masoretic wording) | other (a third wording) | inconclusive (a few letters survive that fit one reading but do not prove it) | not preserved (the words at issue are lost or only reconstructed) | no text (the dataset has no text of the verse)",
+    "readings[].license": "the licence of the quoted reading text (see dataLicense)",
+    "readings[].sweteRef": "G readings from Swete: the Swete verse the Greek was copied from (Septuagint numbering)",
+    "review": "for records from review packs: the pack and its review notes (author and independent peer review)",
+    "dropped": "verses a review pack examined and left out, with the reason (spelling, name form, rendering)"
   },
   "translations": {
     "ESV": "English Standard Version",
@@ -177,6 +181,24 @@
       ],
       "read": "2026-12-01",
       "cite": "Naaijer, Højgaard, Schorch and Ehrensvärd, \"Text-Fabric Dataset of the Samaritan Pentateuch\", Research Data Journal for the Humanities and Social Sciences 9/1 (2024) 1–13, doi:10.1163/24523666-bja10051"
+    },
+    "swete-first1k": {
+      "title": "H. B. Swete, The Old Testament in Greek according to the Septuagint (Cambridge), as digitized in OpenGreekAndLatin/First1KGreek (tlg0527)",
+      "url": "https://github.com/OpenGreekAndLatin/First1KGreek/tree/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "license": "CC BY-SA 4.0 (repository)",
+      "note": "A manuscript edition: mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking; not a reconstructed Old Greek text. Verse numbers are Swete's (Septuagint numbering).",
+      "read": "2026-12-01"
+    },
+    "bsb-ebible": {
+      "title": "Berean Standard Bible, USFM edition with footnotes (eBible.org engbsb_usfm.zip)",
+      "url": "https://ebible.org/Scriptures/engbsb_usfm.zip",
+      "license": "public domain"
+    },
+    "biblegateway-survey": {
+      "title": "BibleGateway five-version chapter pages (ESV, NIV, NRSVUE, CSB, NET), read once per chapter at the site's robots.txt crawl delay (15 s), December 2026",
+      "url": "https://www.biblegateway.com/passage/?search=Genesis+1&version=ESV;NIV;NRSVUE;CSB;NET",
+      "note": "Used to find the places and to read each translation's handling. Only facts are kept: which translation prints or notes which witness, with at most a few words of a footnote."
     }
   },
   "licensing": [
@@ -233,7 +255,8 @@
       ],
       "finding": "Repository licence CC BY-SA 4.0; the Genesis record names Swete, Cambridge University Press, 1901 (vol. 1). Swete's printed edition being public domain is stated only indirectly (archive.org scans listed as a \"public domain source\" in eliranwong/LXX-Swete-1930).",
       "allows": "Copying and adapting, including commercially, with attribution and share-alike.",
-      "status": "verified (licence); Swete public-domain status not checked on a primary page"
+      "status": "verified (licence); Swete public-domain status not checked on a primary page",
+      "used": "commit ed91552c, all 119 files of data/tlg0527 (see sources.swete-first1k)"
     },
     {
       "resource": "eliranwong/LXX-Swete-1930",
@@ -286,26 +309,30 @@
     }
   ],
   "counts": {
-    "G reading text not read": 3,
-    "G reading text recorded": 31,
-    "Greek-only cases": 6,
+    "G reading text not read": 6,
+    "G reading text recorded": 50,
+    "Greek-only cases": 18,
     "Q reading text not read": 1,
     "Q reading text recorded": 24,
-    "S reading text recorded": 7,
-    "cases with G": 33,
+    "S reading text recorded": 19,
+    "cases with G": 55,
     "cases with Q": 25,
-    "cases with S": 7,
-    "confidence partly verified": 3,
-    "confidence verified": 33,
-    "entries": 36,
-    "preferred masoretic": 16,
-    "preferred variant": 19,
-    "toggleable variants": 35,
-    "witness set G": 6,
+    "cases with S": 19,
+    "confidence partly verified": 10,
+    "confidence verified": 50,
+    "dropped verses": 7,
+    "entries": 60,
+    "from pack 01": 24,
+    "from pilot": 36,
+    "preferred masoretic": 35,
+    "preferred variant": 24,
+    "toggleable variants": 59,
+    "witness set G": 18,
     "witness set G+Q": 20,
     "witness set G+Q+S": 2,
-    "witness set G+S": 5,
-    "witness set Q": 3
+    "witness set G+S": 15,
+    "witness set Q": 3,
+    "witness set S": 2
   },
   "variants": [
     {
@@ -340,7 +367,8 @@
             "manuscript": "MS Dublin, Chester Beatty Library 751",
             "transcription": "ביום הששי",
             "nablus6": "no difference recorded on these words"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -351,7 +379,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/gen/2/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -450,7 +479,8 @@
             "manuscript": "MS Dublin, Chester Beatty Library 751",
             "transcription": "נלכה השדה",
             "nablus6": "no difference recorded on these words"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -461,7 +491,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/gen/4/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -578,7 +609,8 @@
             "transcription": "ורודנים",
             "nablus6": "no difference recorded on these words"
           },
-          "textNote": "The pilot first recorded רדנים; both manuscripts write the conjunction and the vowel letter: ורודנים."
+          "textNote": "The pilot first recorded רדנים; both manuscripts write the conjunction and the vowel letter: ורודנים.",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -589,7 +621,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/gen/10/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -685,7 +718,8 @@
             "manuscript": "MS Dublin, Chester Beatty Library 751",
             "transcription": "העביד אתו לעבדים",
             "nablus6": "no difference recorded on these words"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -696,7 +730,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/gen/47/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -812,7 +847,8 @@
             "transcription": "חמש ושבעים נפש",
             "preserved": "all"
           },
-          "textNote": "חמש and what follows are preserved; the words before it are reconstructed."
+          "textNote": "חמש and what follows are preserved; the words before it are reconstructed.",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -823,7 +859,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/exo/1/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -951,7 +988,8 @@
             "manuscript": "MS Dublin, Chester Beatty Library 751",
             "transcription": "בארץ כנען ובארץ מצרים",
             "nablus6": "no difference recorded on these words"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -962,7 +1000,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/exo/12/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -1101,7 +1140,8 @@
             ],
             "transcription": "ויכל משה לדבר",
             "preserved": "all"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -1112,7 +1152,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/deu/31/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -1220,7 +1261,8 @@
             "transcription": "בני אלוהים",
             "preserved": "all"
           },
-          "textNote": "Both words are preserved; the words before them are reconstructed."
+          "textNote": "Both words are preserved; the words before them are reconstructed.",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -1233,7 +1275,8 @@
             "https://www.blueletterbible.org/lxx/deu/32/1/",
             "tov-2023-deut32-8"
           ],
-          "textNote": "Tov: most LXX manuscripts read ἀγγέλων θεοῦ; LXX 848 and 106c read υἱῶν θεοῦ (\"sons of God\")."
+          "textNote": "Tov: most LXX manuscripts read ἀγγέλων θεοῦ; LXX 848 and 106c read υἱῶν θεοῦ (\"sons of God\").",
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -1366,7 +1409,8 @@
             "transcription": "[י]א##כ##[ל י]עקוב וישבע",
             "preserved": "partly"
           },
-          "textNote": "A phylactery (tefillin) text, not a scroll of Deuteronomy. The editors reconstruct the first י of יאכל and the letters ל י; א and כ are damaged; the scroll spells יעקוב."
+          "textNote": "A phylactery (tefillin) text, not a scroll of Deuteronomy. The editors reconstruct the first י of יאכל and the letters ל י; א and כ are damaged; the scroll spells יעקוב.",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "S",
@@ -1385,7 +1429,8 @@
             "manuscript": "MS Dublin, Chester Beatty Library 751",
             "transcription": "יאכל יעקב וישבע",
             "nablus6": "no difference recorded on these words"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -1396,7 +1441,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/deu/32/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "followedBy": [
@@ -1491,7 +1537,8 @@
             "transcription": "הרנינו שמים עמו והשתחוו לו כל אלהים",
             "preserved": "all"
           },
-          "textNote": "4QDeutq preserves the whole verse."
+          "textNote": "4QDeutq preserves the whole verse.",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -1504,7 +1551,8 @@
             "https://www.blueletterbible.org/lxx/deu/32/1/",
             "tov-2023-deut32-43"
           ],
-          "textNote": "The Greek has both the heavens/gods lines and the nations line (Tov: two doublets)."
+          "textNote": "The Greek has both the heavens/gods lines and the nations line (Tov: two doublets).",
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -1611,7 +1659,8 @@
             "transcription": "בניו",
             "preserved": "all"
           },
-          "textNote": "4QDeutq preserves the whole verse."
+          "textNote": "4QDeutq preserves the whole verse.",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -1622,7 +1671,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/deu/32/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -1728,7 +1778,8 @@
             "transcription": "ולמשנאיו ישלם",
             "preserved": "all"
           },
-          "textNote": "4QDeutq preserves the whole verse; the added line begins with the conjunction ו."
+          "textNote": "4QDeutq preserves the whole verse; the added line begins with the conjunction ו.",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -1739,7 +1790,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/deu/32/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -1847,7 +1899,8 @@
             "transcription": "אדמת עמו",
             "preserved": "all"
           },
-          "textNote": "4QDeutq preserves the whole verse; it also writes ויכפר for the Masoretic וכפר, a difference of form, not meaning."
+          "textNote": "4QDeutq preserves the whole verse; it also writes ויכפר for the Masoretic וכפר, a difference of form, not meaning.",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "S",
@@ -1864,7 +1917,8 @@
             "manuscript": "MS Garizim 1",
             "transcription": "אדמת עמו",
             "nablus6": "no difference recorded on these words"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -1875,7 +1929,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/deu/32/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "followedBy": [
@@ -1955,7 +2010,8 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/jdg/16/1/"
           ],
-          "textNote": "Blue Letter Bible shows one Greek text (spelling Δαλιλα); Rahlfs prints two texts of Judges (A and B), and which one is displayed was not stated."
+          "textNote": "Blue Letter Bible shows one Greek text (spelling Δαλιλα); Rahlfs prints two texts of Judges (A and B), and which one is displayed was not stated.",
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -2069,7 +2125,8 @@
             "transcription": "היוצא# מפ#יך",
             "preserved": "all"
           },
-          "textNote": "Preceded by [יהו]ה, with the rest of the divine name reconstructed; letters marked # are damaged."
+          "textNote": "Preceded by [יהו]ה, with the rest of the divine name reconstructed; letters marked # are damaged.",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -2080,7 +2137,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/1sa/1/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "followedBy": [
@@ -2175,7 +2233,8 @@
             "transcription": "[בפר בן] בקר משלש",
             "preserved": "partly"
           },
-          "textNote": "The editors reconstruct בפר בן; בקר משלש, \"three years old\", is preserved and is the reading at issue."
+          "textNote": "The editors reconstruct בפר בן; בקר משלש, \"three years old\", is preserved and is the reading at issue.",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -2186,7 +2245,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/1sa/1/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "followedBy": [
@@ -2299,7 +2359,8 @@
             "transcription": "[ונ]ח#ש מלך בני ע##מון הוא לחץ את בני גד ואת בני ראובן בחזקה ונקר להם כ##[ול] [ע]י#?ן ימין ונתן אין#? [מושי]ע## ל[י]שראל ולוא נשאר איש בבני ישראל אשר בע##[בר הירדן] [אש]ר## ל[וא נ]ק##ר## לו נח#[ש מלך] בני [ע]מ##ון כול עין ימין ו[ה]ן שבעת אלפים איש … [נצלו מיד] ב##נ#?י? עמון ויבאו אל [י]בש ג#?לעד",
             "preserved": "partly"
           },
-          "textNote": "Square brackets mark letters the editors reconstruct. At \"…\" the transcription has the supralinear words of the month record (ויהי כמו חדש ויעל נחש העמוני ויחן על יביש), which are not part of this paragraph. The translation in the gloss is our own."
+          "textNote": "Square brackets mark letters the editors reconstruct. At \"…\" the transcription has the supralinear words of the month record (ויהי כמו חדש ויעל נחש העמוני ויחן על יביש), which are not part of this paragraph. The translation in the gloss is our own.",
+          "license": "CC BY-NC 4.0"
         }
       ],
       "followedBy": [
@@ -2396,7 +2457,8 @@
             "transcription": "(^ויהי כמו חדש^)",
             "preserved": "all"
           },
-          "textNote": "Written above the line by a later hand: the transcription marks the words ויהי כמו חדש ויעל נחש העמוני ויחן על יביש as supralinear, (^…^)."
+          "textNote": "Written above the line by a later hand: the transcription marks the words ויהי כמו חדש ויעל נחש העמוני ויחן על יביש as supralinear, (^…^).",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -2408,7 +2470,8 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/1sa/11/1/"
           ],
-          "textNote": "Printed at 1 Kingdoms 11:1."
+          "textNote": "Printed at 1 Kingdoms 11:1.",
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "followedBy": [
@@ -2592,7 +2655,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/1sa/14/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -2716,7 +2780,8 @@
             "transcription": "א##רבע",
             "preserved": "all"
           },
-          "textNote": "The scroll reads ארבע [א]מות וזרת; the א of ארבע is damaged and the א of אמות is reconstructed."
+          "textNote": "The scroll reads ארבע [א]מות וזרת; the א of ארבע is damaged and the א of אמות is reconstructed.",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -2728,7 +2793,8 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/1sa/17/1/",
             "hutton-2023-goliath"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "followedBy": [
@@ -2825,7 +2891,8 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/2sa/23/1/"
           ],
-          "textNote": "Rahlfs keeps Adino and adds a verb clause."
+          "textNote": "Rahlfs keeps Adino and adds a verb clause.",
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -2920,7 +2987,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/2sa/24/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -3034,7 +3102,8 @@
             ],
             "transcription": "כארו",
             "preserved": "all"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -3046,7 +3115,8 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/psa/22/1/"
           ],
-          "textNote": "Psalm 21:17 in Greek numbering."
+          "textNote": "Psalm 21:17 in Greek numbering.",
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -3157,7 +3227,8 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/psa/49/1/"
           ],
-          "textNote": "Psalm 48:12 in Greek numbering."
+          "textNote": "Psalm 48:12 in Greek numbering.",
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -3295,7 +3366,8 @@
             ],
             "transcription": "נאמן אלוהים בדבריו וחסיד בכול מעשיו",
             "preserved": "all"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -3309,7 +3381,8 @@
             "brenton-ps144",
             "wikipedia-psalm145"
           ],
-          "textNote": "The CCAT text displayed by Blue Letter Bible lacks this line; Wikipedia's table reads ἐν πᾶσι τοῖς λόγοις."
+          "textNote": "The CCAT text displayed by Blue Letter Bible lacks this line; Wikipedia's table reads ἐν πᾶσι τοῖς λόγοις.",
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "followedBy": [
@@ -3416,7 +3489,8 @@
             ],
             "transcription": "מרהבה",
             "preserved": "all"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -3428,7 +3502,8 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/isa/14/1/"
           ],
-          "textNote": "Indirect support only (\"compare Septuagint\", ESV)."
+          "textNote": "Indirect support only (\"compare Septuagint\", ESV).",
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -3566,7 +3641,8 @@
             ],
             "transcription": "הראה",
             "preserved": "all"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         }
       ],
       "witnessChecks": [
@@ -3687,7 +3763,8 @@
             ],
             "transcription": "עדים",
             "preserved": "all"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         }
       ],
       "witnessChecks": [
@@ -3805,7 +3882,8 @@
             "transcription": "ואומרה",
             "preserved": "all"
           },
-          "textNote": "קול אומר קרא ואומרה מה אקרא: the first-person form ואומרה, \"and I said\"."
+          "textNote": "קול אומר קרא ואומרה מה אקרא: the first-person form ואומרה, \"and I said\".",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -3816,7 +3894,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/isa/40/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "followedBy": [
@@ -3924,7 +4003,8 @@
             "transcription": "והררים",
             "preserved": "all"
           },
-          "textNote": "The same consonants as NET's הָרָרִים."
+          "textNote": "The same consonants as NET's הָרָרִים.",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -3935,7 +4015,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/isa/45/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -4075,7 +4156,8 @@
             ],
             "transcription": "עריץ",
             "preserved": "all"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -4087,7 +4169,8 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/isa/49/1/"
           ],
-          "textNote": "Indirect support only (\"see also Septuagint\", NIV): καὶ ἐὰν αἰχμαλωτεύσῃ τις ἀδίκως σωθήσεται."
+          "textNote": "Indirect support only (\"see also Septuagint\", NIV): καὶ ἐὰν αἰχμαλωτεύσῃ τις ἀδίκως σωθήσεται.",
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "followedBy": [
@@ -4192,7 +4275,8 @@
             ],
             "transcription": "ינחמך",
             "preserved": "all"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -4203,7 +4287,8 @@
           "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
           "sources": [
             "https://www.blueletterbible.org/lxx/isa/51/1/"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "followedBy": [
@@ -4309,7 +4394,8 @@
             ],
             "transcription": "אור",
             "preserved": "all"
-          }
+          },
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -4321,7 +4407,8 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/isa/53/1/",
             "ferguson-2022-isa53"
-          ]
+          ],
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -4448,7 +4535,8 @@
             "preserved": "all"
           },
           "afterWordId": "23t1e",
-          "textNote": "In 1QIsaᵃ בלילה follows הירח (\"the moon by night\"), so this reading has its own afterWordId; the Greek τὴν νύκτα ends the clause, after \"for you\"."
+          "textNote": "In 1QIsaᵃ בלילה follows הירח (\"the moon by night\"), so this reading has its own afterWordId; the Greek τὴν νύκτα ends the clause, after \"for you\".",
+          "license": "CC BY-NC 4.0"
         },
         {
           "witness": "G",
@@ -4460,7 +4548,8 @@
           "sources": [
             "https://www.blueletterbible.org/lxx/isa/60/1/"
           ],
-          "textNote": "οὐδὲ ἀνατολὴ σελήνης φωτιεῖ σοι τὴν νύκτα."
+          "textNote": "οὐδὲ ἀνατολὴ σελήνης φωτιεῖ σοι τὴν νύκτα.",
+          "license": "not for bundling (CCAT text as shown by Blue Letter Bible); replace from Swete before display"
         }
       ],
       "witnessChecks": [
@@ -4621,7 +4710,2250 @@
       "uhtDecision": null,
       "confidence": "partly verified",
       "note": "Shown as an edition label, not a toggle: the Greek and some Qumran copies represent a different, shorter edition of the book, and none of the six translations follows it."
+    },
+    {
+      "id": "gen-4-15",
+      "ref": "Genesis 4:15",
+      "osisRef": "Gen.4.15",
+      "kind": "substitution",
+      "wordIds": [
+        "012ee"
+      ],
+      "masoretic": {
+        "text": "לָכֵן֙",
+        "gloss": "therefore (\"very well\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Οὐχ οὕτως",
+          "textForm": "edition",
+          "gloss": "Not so",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 4:15",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Reads \"not so\" where the Hebrew has \"therefore\". The Samaritan text has the Masoretic word (לכן).",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+4%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Septuagint, Vulgate, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+4%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+4%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX, Vulgate, Syriac",
+          "url": "https://biblehub.com/bsb/genesis/4.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+4%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+4%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek reads \"Not so\" for the Hebrew \"therefore\"; ESV (with no footnote), NIV and NRSVUE print it, while CSB notes it and NET keeps the Hebrew.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-7-14",
+      "ref": "Genesis 7:14",
+      "osisRef": "Gen.7.14",
+      "kind": "omission",
+      "wordIds": [
+        "018yT",
+        "01YE4",
+        "01gwY",
+        "01um2"
+      ],
+      "masoretic": {
+        "text": "כֹּ֖ל צִפּ֥וֹר כָּל־כָּנָֽף׃",
+        "gloss": "every bird, every winged creature",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks \"every bird, every winged creature\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete's verse ends καὶ πᾶν πετεινὸν κατὰ γένος, \"and every bird after its kind\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+7%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+7%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+7%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+7%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+7%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/7.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek lacks the closing \"every bird, every winged creature\"; only NRSVUE follows it, and the Samaritan text has the Masoretic wording.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-9-10",
+      "ref": "Genesis 9:10",
+      "osisRef": "Gen.9.10",
+      "kind": "omission",
+      "wordIds": [
+        "01S9D",
+        "01PJd",
+        "01nWN"
+      ],
+      "masoretic": {
+        "text": "לְכֹ֖ל חַיַּ֥ת הָאָֽרֶץ׃",
+        "gloss": "to every animal of the earth",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks \"to every animal of the earth\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete's verse ends ἀπὸ πάντων τῶν ἐξελθόντων ἐκ τῆς κιβωτοῦ, \"of all that came out of the ark\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+9%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+9%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+9%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+9%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+9%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/9.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek lacks the closing \"to every animal of the earth\" and only NRSVUE follows it; BSB's compressed ending makes its handling less clear.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-10-23",
+      "ref": "Genesis 10:23",
+      "osisRef": "Gen.10.23",
+      "kind": "substitution",
+      "wordIds": [
+        "017ET"
+      ],
+      "masoretic": {
+        "text": "וָמַֽשׁ׃",
+        "gloss": "and Mash",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ Μόσοχ",
+          "textForm": "edition",
+          "gloss": "and Mosoch (Meshech)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 10:23",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Septuagint; 1 Chron. 1:17",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+10%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX; 1 Chr 1:17",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+10%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX; 1 Chronicles 1:17",
+          "url": "https://biblehub.com/bsb/genesis/10.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+10%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+10%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+10%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek names a different son, Meshech (as 1 Chronicles 1:17 does), for Mash; only NIV prints it, and the Samaritan ומשא is a spelling of Mash.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-14-14",
+      "ref": "Genesis 14:14",
+      "osisRef": "Gen.14.14",
+      "kind": "substitution",
+      "wordIds": [
+        "01EVf"
+      ],
+      "masoretic": {
+        "text": "וַיָּ֨רֶק",
+        "gloss": "and he emptied out (led out)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "וידק",
+          "textForm": "transcription",
+          "gloss": "and he mustered",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "וידק",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "Dalet for resh. The Greek ἠρίθμησεν, \"he counted\", is not recorded as a reading: it could render either Hebrew word.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Sam",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Smr",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/14.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "A dalet/resh difference: the Samaritan \"he mustered\" for the Hebrew \"he emptied out\"; CSB and NET follow it, and NIV \"called out\" and BSB \"mobilized\" (no notes) were counted as the Hebrew.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-14-22",
+      "ref": "Genesis 14:22",
+      "osisRef": "Gen.14.22",
+      "kind": "omission",
+      "wordIds": [
+        "01Sw9"
+      ],
+      "masoretic": {
+        "text": "יְהוָה֙",
+        "gloss": "the LORD (YHWH)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks \"the LORD\": \"to God the Most High\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete has πρὸς τὸν θεὸν τὸν ὕψιστον with no word for the divine name."
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "האלהים",
+          "textForm": "transcription",
+          "gloss": "God",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "האלהים",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "The Samaritan has \"God\" in place of the divine name (\"to God, God Most High\"); no translation cites it.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+14%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/14.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has no \"LORD\" before \"God Most High\" and the Samaritan has \"God\" there; only NRSVUE prints \"God Most High\" alone.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-19-17",
+      "ref": "Genesis 19:17",
+      "osisRef": "Gen.19.17",
+      "kind": "substitution",
+      "wordIds": [
+        "01LNG"
+      ],
+      "masoretic": {
+        "text": "וַיֹּ֙אמֶר֙",
+        "gloss": "and he said",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ εἶπαν",
+          "textForm": "edition",
+          "gloss": "and they said",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 19:17",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+19%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX, Vulgate, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+19%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+19%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+19%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+19%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/19.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has the plural \"they said\" for the Hebrew \"he said\"; NRSVUE and NET print it, CSB notes it, and the Samaritan has the Masoretic wording.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-21-9",
+      "ref": "Genesis 21:9",
+      "osisRef": "Gen.21.9",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "016vQ",
+      "masoretic": {
+        "text": null,
+        "anchorText": "מְצַחֵֽק׃",
+        "gloss": "playing / mocking (no object)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "μετὰ Ἰσαὰκ τοῦ υἱοῦ ἑαυτῆς",
+          "textForm": "edition",
+          "gloss": "with Isaac her son",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 21:9",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+21%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX, Vulgate",
+          "url": "https://biblehub.com/bsb/genesis/21.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+21%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+21%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+21%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+21%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek adds \"with Isaac her son\" after the verb; NRSVUE prints it and BSB prints \"her son\", and the Samaritan has the Masoretic wording.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-21-13",
+      "ref": "Genesis 21:13",
+      "osisRef": "Gen.21.13",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "01Zje",
+      "masoretic": {
+        "text": null,
+        "anchorText": "לְג֣וֹי",
+        "gloss": "into a nation (no \"great\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "גדול",
+          "textForm": "transcription",
+          "gloss": "great",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "גדול",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "μέγα",
+          "textForm": "edition",
+          "gloss": "great",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 21:13",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NET",
+          "cites": "Smr, LXX, Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+21%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+21%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+21%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+21%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+21%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/21.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan and Greek read \"a great nation\" and only NET prints it; both also say \"this slave woman\", which no translation prints.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-22-13",
+      "ref": "Genesis 22:13",
+      "osisRef": "Gen.22.13",
+      "kind": "substitution",
+      "wordIds": [
+        "01rFn"
+      ],
+      "masoretic": {
+        "text": "אַחַ֕ר",
+        "gloss": "behind (him)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "אחד",
+          "textForm": "transcription",
+          "gloss": "one (a ram)",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "אחד",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "εἷς",
+          "textForm": "edition",
+          "gloss": "one (a ram)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 22:13",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "MT mss, Samaritan Pentateuch, Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+22%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+22%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Hb mss, Sam, LXX, Syr, Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+22%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "Hebrew mss, LXX, Syriac, Smr",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+22%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "Hebrew mss, SP, LXX, Syriac",
+          "url": "https://biblehub.com/bsb/genesis/22.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+22%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "S",
+            "sigla": "SP"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "A dalet/resh difference, \"one ram\" for \"a ram behind\", also in some Hebrew manuscripts; NIV, CSB and NRSVUE print it, but NRSVUE has no footnote and was judged from its wording alone.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-27-5",
+      "ref": "Genesis 27:5",
+      "osisRef": "Gen.27.5",
+      "kind": "substitution",
+      "wordIds": [
+        "01fNQ"
+      ],
+      "masoretic": {
+        "text": "לְהָבִֽיא׃",
+        "gloss": "to bring (it)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τῷ πατρὶ αὐτοῦ",
+          "textForm": "edition",
+          "gloss": "for his father",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 27:5",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete has no word for \"to bring\": θηρεῦσαι θήραν τῷ πατρὶ αὐτοῦ, \"to hunt game for his father\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+27%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+27%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+27%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+27%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+27%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/27.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"for his father\" where the Hebrew has \"to bring\"; NRSVUE prints it, and NET notes it as a Greek addition.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-36-2",
+      "ref": "Genesis 36:2",
+      "osisRef": "Gen.36.2",
+      "kind": "substitution",
+      "wordIds": [
+        "01Jpi"
+      ],
+      "masoretic": {
+        "text": "בַּת־",
+        "gloss": "daughter of (Zibeon)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "בן",
+          "textForm": "transcription",
+          "gloss": "son of (Zibeon)",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "בן",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τοῦ υἱοῦ",
+          "textForm": "edition",
+          "gloss": "the son (of Sebegon)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 36:2",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Samaritan, Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Sam, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/36.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan and Greek make Anah the son, not the daughter, of Zibeon; only NRSVUE prints it, and 4QGen-Exodᵃ and the Sdeir scroll have these words only in reconstruction.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-36-14",
+      "ref": "Genesis 36:14",
+      "osisRef": "Gen.36.14",
+      "kind": "substitution",
+      "wordIds": [
+        "01qEw"
+      ],
+      "masoretic": {
+        "text": "בַּת־",
+        "gloss": "daughter of (Zibeon)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "בן",
+          "textForm": "transcription",
+          "gloss": "son of (Zibeon)",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "בן",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τοῦ υἱοῦ",
+          "textForm": "edition",
+          "gloss": "the son (of Sebegon)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 36:14",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Samaritan, Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Sam, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/36.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "As in 36:2, the Samaritan and Greek read \"Anah son of Zibeon\"; only NRSVUE prints it, ESV's note at 36:2 covers this verse, and the Sdeir scroll has these words only in reconstruction.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-36-39",
+      "ref": "Genesis 36:39",
+      "osisRef": "Gen.36.39",
+      "kind": "substitution",
+      "wordIds": [
+        "01Znf"
+      ],
+      "masoretic": {
+        "text": "הֲדַ֔ר",
+        "gloss": "Hadar",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "הדד",
+          "textForm": "transcription",
+          "gloss": "Hadad",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "הדד",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "MT mss, Samaritan Pentateuch, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A39&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Hebrew mss, Smr, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A39&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "MT mss, SP, Syriac",
+          "url": "https://biblehub.com/bsb/genesis/36.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Hb mss, Sam, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A39&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A39&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+36%3A39&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "A dalet/resh difference, Hadad for Hadar (as in 1 Chronicles 1:50), also in some Hebrew manuscripts; NIV and NET print it, and the Greek has a third form, Ἁρὰθ \"son of Barath\", which no translation follows.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-37-36",
+      "ref": "Genesis 37:36",
+      "osisRef": "Gen.37.36",
+      "kind": "substitution",
+      "wordIds": [
+        "0136t"
+      ],
+      "masoretic": {
+        "text": "וְהַ֨מְּדָנִ֔ים",
+        "gloss": "and the Medanites",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "והמדינים",
+          "textForm": "transcription",
+          "gloss": "and the Midianites",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "והמדינים",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "οἱ δὲ Μαδιηναῖοι",
+          "textForm": "edition",
+          "gloss": "and the Midianites",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 37:35",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete prints this verse as the end of 37:35.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Samaritan Pentateuch, Septuagint, Vulgate, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX, Vulgate, Smr, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+37%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/37.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "S",
+            "sigla": "SP"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Hebrew \"Medanites\" lacks one letter of \"Midianites\" (the name in 37:28), which the Samaritan and Greek read; all five print \"Midianites\", three with no footnote.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-38-5",
+      "ref": "Genesis 38:5",
+      "osisRef": "Gen.38.5",
+      "kind": "substitution",
+      "wordIds": [
+        "01y4A"
+      ],
+      "masoretic": {
+        "text": "וְהָיָ֥ה",
+        "gloss": "and he (or: it) was",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "αὕτη δὲ ἦν",
+          "textForm": "edition",
+          "gloss": "and she was",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 38:5",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+38%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+38%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+38%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+38%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+38%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/38.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"she was in Chezib\" for the Hebrew \"he (or: it) was in Chezib\"; only NRSVUE prints it and CSB notes it.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-41-22",
+      "ref": "Genesis 41:22",
+      "osisRef": "Gen.41.22",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "018d5",
+      "beforeWordId": "01VwN",
+      "masoretic": {
+        "text": null,
+        "anchorText": "וָאֵ֖רֶא",
+        "gloss": "(no words between \"and I awoke\" at the end of 41:21 and \"I saw in my dream\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐκοιμήθην",
+          "textForm": "edition",
+          "gloss": "I fell asleep (again)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 41:21",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete ends 41:21 with ἐξεγερθεὶς δὲ ἐκοιμήθην, \"having woken, I fell asleep\", and 41:22 has πάλιν, \"again\", after ἴδον.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/41.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has Pharaoh fall asleep again before the second dream; only NRSVUE prints \"I fell asleep a second time\", and the Samaritan has the Masoretic wording.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-41-48",
+      "ref": "Genesis 41:48",
+      "osisRef": "Gen.41.48",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "01Xur",
+      "masoretic": {
+        "text": null,
+        "anchorText": "הָיוּ֙",
+        "gloss": "(the seven years) which were (in the land of Egypt)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "השבע",
+          "textForm": "transcription",
+          "gloss": "the plenty",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "השבע",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "The Samaritan also has the verb in the singular (היה): \"in which the plenty was\".",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἡ εὐθηνία",
+          "textForm": "edition",
+          "gloss": "the plenty",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 41:48",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: ἐν οἶς ἢh ἡ εὐθηνία, \"in which there was the plenty\"; the digitized ἢh stands where ἦν is expected.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A48&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A48&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A48&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A48&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A48&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/41.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Samaritan and Greek read \"the seven years in which there was plenty\"; only NRSVUE prints it, and NIV's \"years of abundance\" and the \"excess food\" of CSB, NET and BSB, none with a footnote, were counted as free renderings of the Hebrew.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-41-56",
+      "ref": "Genesis 41:56",
+      "osisRef": "Gen.41.56",
+      "kind": "substitution",
+      "wordIds": [
+        "01wEQ",
+        "01epy",
+        "01TEN"
+      ],
+      "masoretic": {
+        "text": "כָּל־אֲשֶׁ֤ר בָּהֶם֙",
+        "gloss": "all that was in them",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "πάντας τοὺς σιτοβολῶνας",
+          "textForm": "edition",
+          "gloss": "all the granaries",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 41:56",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "כל אשר בהם בר",
+          "textForm": "transcription",
+          "gloss": "all in which there was grain",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "כל אשר בהם בר",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "The Samaritan adds בר, \"grain\"; no translation cites it.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Vg; compare Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A56&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A56&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A56&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A56&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+41%3A56&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/41.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek has \"all the granaries\" for the Hebrew \"all that was in them\" and the Samaritan adds \"grain\"; NRSVUE and NET print \"storehouses\" from the Greek, while ESV, NIV, CSB and BSB print the same word with no footnote and were counted as a free rendering of the Hebrew.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-46-13",
+      "ref": "Genesis 46:13",
+      "osisRef": "Gen.46.13",
+      "kind": "substitution",
+      "wordIds": [
+        "01c2w"
+      ],
+      "masoretic": {
+        "text": "וְי֥וֹב",
+        "gloss": "and Iob (Yob)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "ישוב",
+          "textForm": "transcription",
+          "gloss": "Jashub",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "ישוב",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "Without \"and\".",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ Ἰασοὺφ",
+          "textForm": "edition",
+          "gloss": "and Iasouph (Jashub)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 46:13",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "NIV and BSB credit only some Septuagint manuscripts; Swete prints this form.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Samaritan Pentateuch, some Septuagint mss",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+46%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Compare Sam Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+46%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Sam, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+46%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Smr, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+46%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "BSB",
+          "cites": "SP, some LXX mss",
+          "url": "https://biblehub.com/bsb/genesis/46.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+46%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "S",
+            "sigla": "SP"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Jashub (Samaritan, Greek; as in Numbers 26:24 per the notes) is a different name from the Hebrew Iob, and four of the five print it; the Puvah/Puah notes are a spelling of one name and are not recorded.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-49-4",
+      "ref": "Genesis 49:4",
+      "osisRef": "Gen.49.4",
+      "kind": "substitution",
+      "wordIds": [
+        "01vns"
+      ],
+      "masoretic": {
+        "text": "עָלָֽה׃",
+        "gloss": "he went up",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "οὗ ἀνέβης",
+          "textForm": "edition",
+          "gloss": "where you went up",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 49:4",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: τότε ἐμίανας τὴν στρωμνὴν οὗ ἀνέβης, \"then you defiled the couch where you went up\" (the digitized verse repeats this clause).",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr, Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/49.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek has \"you went up\" for the Hebrew \"he went up\"; NRSVUE prints it and CSB notes it, while NIV and BSB, which join \"onto my couch\" to \"you went up\" with no note, were counted as the Hebrew, and 4QGen-Exodᵃ has the word only in reconstruction.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-49-10",
+      "ref": "Genesis 49:10",
+      "osisRef": "Gen.49.10",
+      "kind": "substitution",
+      "wordIds": [
+        "01qXR"
+      ],
+      "masoretic": {
+        "text": "שילה",
+        "gloss": "Shiloh (written šylh)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τὰ ἀποκείμενα αὐτῶ",
+          "textForm": "edition",
+          "gloss": "the things laid up for him",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 49:10",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete prints αὐτῶ without the iota subscript. The Greek reads the letters as \"what is his\".",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "שלה",
+          "textForm": "transcription",
+          "gloss": "šlh, written without y; can be read \"whose it is\"",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "שלה",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "Alone this is a spelling difference; NET's note says the Samaritan reflects the reading \"to whom it belongs\". The pack has no Samaritan reading tradition to confirm it.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "ancient versions; Smr, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [
+        {
+          "translation": "ESV",
+          "cites": "revocalized \"tribute comes to him\"; notes LXX, Syr, Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "revocalized \"tribute comes to him\"",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/49.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          },
+          {
+            "witness": "S",
+            "sigla": "SP"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 0,
+          "neither": 2,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "A different vocalization of the same word: the Greek (and, per NET, the Samaritan spelling שלה) read it as \"what is his\", and NIV, CSB and NET print \"he to whom it belongs\", while ESV and NRSVUE revocalize to \"tribute\" and BSB keeps \"Shiloh\".",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-49-20",
+      "ref": "Genesis 49:20",
+      "osisRef": "Gen.49.20",
+      "kind": "substitution",
+      "wordIds": [
+        "01vN3"
+      ],
+      "masoretic": {
+        "text": "מֵאָשֵׁ֖ר",
+        "gloss": "from Asher",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Ἀσήρ",
+          "textForm": "edition",
+          "gloss": "Asher (without \"from\")",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 49:20",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "The Greek reads the m of \"from\" with the end of 49:19, where Swete has αὐτῶν κατὰ πόδας, \"at their heels\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Vg Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+49%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/49.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "A word-division difference: the Greek reads the m of \"from Asher\" as \"their\" at the end of 49:19 (\"at their heels\"); NRSVUE and CSB note it, but \"Asher's food\" is ordinary English for the Hebrew \"from Asher, his food\", so all five count as the Masoretic text.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
+    },
+    {
+      "id": "gen-50-16",
+      "ref": "Genesis 50:16",
+      "osisRef": "Gen.50.16",
+      "kind": "substitution",
+      "wordIds": [
+        "01Fsv"
+      ],
+      "masoretic": {
+        "text": "וַיְצַוּ֕וּ",
+        "gloss": "and they sent a command",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ παρεγένοντο",
+          "textForm": "edition",
+          "gloss": "and they came",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Genesis 50:16",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+50%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+50%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+50%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+50%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+50%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/50.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"they came to Joseph\" for the Hebrew \"they sent a command to Joseph\"; only NRSVUE prints it, and 4Q12a has the verse only in reconstruction.",
+      "review": {
+        "pack": "01",
+        "notes": "docs/hebrew-variants/reviews/pack-01.md"
+      }
     }
   ],
-  "dataLicense": "The Q readings, transcriptions and witness checks quote short passages from ETCBC/dss (Abegg transcriptions) and the S readings from the CACCHT Samaritan Pentateuch dataset (with Florentin & Tal variants). Those quotations stay under CC BY-NC 4.0 with the credits in sources; they are not relicensed under the app's MIT licence, and a commercial reuser would have to remove them."
+  "dataLicense": "Each reading carries its own `license`. Q readings and their transcriptions quote ETCBC/dss (Abegg) and S readings the CACCHT Samaritan dataset: CC BY-NC 4.0. G readings from Swete (First1KGreek) are CC BY-SA 4.0. These quotations keep their own licences and credits; they are not relicensed under the app's MIT licence, and CC BY-NC and CC BY-SA material is not combined under one licence. A commercial reuser would have to remove the CC BY-NC readings. The pilot's G readings come from the CCAT text and must be replaced from Swete before display.",
+  "dropped": [
+    {
+      "ref": "Genesis 14:10",
+      "reason": "CSB's note (Sam, LXX against \"fell there\") has no different reading behind it in the pack: the Samaritan ויפלו שם and Swete's ἐνέπεσαν ἐκεῖ both say \"fell there\". Both witnesses also read \"king of Sodom and king of Gomorrah\", but every translation's \"kings\" fits the Hebrew too and none notes it.",
+      "pack": "01"
+    },
+    {
+      "ref": "Genesis 21:7",
+      "reason": "The Samaritan adds לו, \"(borne) him (a son)\", which CSB notes; \"for his old age\" already makes Abraham the father, so the meaning does not change, and all six English versions say \"him\" as idiom.",
+      "pack": "01"
+    },
+    {
+      "ref": "Genesis 29:17",
+      "reason": "The Greek ἀσθενεῖς, \"weak\", interprets the same Hebrew word; NRSVUE's note is about the meaning of the Hebrew, not a different text (the Samaritan agrees with the Hebrew).",
+      "pack": "01"
+    },
+    {
+      "ref": "Genesis 37:3",
+      "reason": "The Greek ποικίλον, \"many-coloured\", interprets the same uncertain Hebrew word (the Samaritan has it too); the ESV, NRSVUE and NET notes are about meaning.",
+      "pack": "01"
+    },
+    {
+      "ref": "Genesis 41:34",
+      "reason": "All five say a fifth of the \"produce\" or \"harvest\" as a rendering of the Hebrew \"take a fifth of the land\"; the Greek \"all the produce\" makes the same sense explicit (BSB says only \"See LXX\"), and the Samaritan jussive in NET's note does not change the meaning. 4Q9 has the key words only in reconstruction.",
+      "pack": "01"
+    },
+    {
+      "ref": "Genesis 46:16",
+      "reason": "Ziphion/Zephon (Samaritan צפון, Greek Σαφῶν; NIV and NET print Zephon) is another spelling of the same man's name; BSB's Arodi note is a name form.",
+      "pack": "01"
+    },
+    {
+      "ref": "Genesis 46:23",
+      "reason": "Hushim/Hashum (Greek Ἁσόμ; NRSVUE prints Hashum) is another form of the same name; the Samaritan has the Hebrew form.",
+      "pack": "01"
+    }
+  ]
 }

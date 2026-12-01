@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Re-check the Q and S readings of the Hebrew variant pilot against the transcription datasets.
+"""Re-check the Q and S readings of the Hebrew variant layer against the transcription datasets.
 
 The datasets are not bundled (CC BY-NC 4.0). Fetch the feature files named in the pilot's
-sources.etcbc-dss.files and sources.dt-ucph-sp.files, at the commits given there, into two
+sources.etcbc-dss.files and sources.dt-ucph-sp.files of hebrew-variants.json, at the commits given there, into two
 folders, then run:
 
     python3 -I scripts/original-languages/check-hebrew-variant-witnesses.py DSS_TF_DIR SP_TF_DIR
@@ -19,7 +19,7 @@ import re
 import sys
 from pathlib import Path
 
-PILOT = Path(__file__).with_name('hebrew-variants-pilot.json')
+LAYER = Path(__file__).with_name('hebrew-variants.json')
 HEB = re.compile('[א-ת]')
 
 
@@ -156,7 +156,7 @@ def check_s(sp, v, ds, label):
 
 def main():
     dss_dir, sp_dir = sys.argv[1:3]
-    pilot = json.loads(PILOT.read_text(encoding='utf-8'))
+    pilot = json.loads(LAYER.read_text(encoding='utf-8'))
     lines, sp = load_dss(dss_dir), load_sp(sp_dir)
     n = 0
     for v in pilot['variants']:

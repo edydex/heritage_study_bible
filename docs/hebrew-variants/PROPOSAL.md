@@ -3,7 +3,8 @@
 Status: pilot data only, checked 30 November 2026; Dead Sea Scroll and
 Samaritan readings re-read from transcription datasets on 1 December 2026.
 Nothing here is wired into the reader. Data:
-`scripts/original-languages/hebrew-variants-pilot.json`.
+`scripts/original-languages/hebrew-variants.json` (the pilot's 36 entries plus
+reviewed packs; it was `hebrew-variants-pilot.json`).
 
 ## What the layer is
 
@@ -99,6 +100,9 @@ Each entry in `variants` has these fields:
 | `followedBy`, `notedBy`, `neither`, `notMentionedBy` | Each entry has the translation, the witnesses its footnote names (`cites`, abbreviated, not quoted) and the page checked. |
 | `preferred` | `variant` or `masoretic`, the witnesses involved, and the count out of five. |
 | `uhtDecision` | Always null. |
+| `kind: omission` | The witness lacks the `wordIds`; its reading has `lacks: true` and no text. |
+| `readings[].license`, `sweteRef` | The licence of the quoted reading text (see `dataLicense`); for Swete's Greek, the Swete verse it was copied from. |
+| `review`, `dropped` | Records from review packs name their pack and notes (`docs/hebrew-variants/reviews/`); verses a pack left out are listed in `dropped` with the reason. |
 | `confidence`, `note` | `verified` or `partly verified`, and one sentence. |
 
 The file also has a `sources` registry, the `licensing` findings, a
@@ -225,6 +229,43 @@ word ids, the Q and S text from the two datasets, the Greek from Swete
 (First1KGreek, CC BY-SA 4.0, commit `ed91552c`), what the five translations
 do, and the preferred reading. The recall check reads all five translations
 for about 40 random chapters and counts variant places that BSB's notes miss.
+
+## Review packs (from 1 December 2026)
+
+**Finding the places.** Because the BSB notes reach only about a third of
+them, every Old Testament chapter is read once on BibleGateway's five-version
+page, at the site's robots.txt crawl delay (one page per 15 seconds). A script
+parses each footnote that names the Dead Sea Scrolls, the Septuagint or the
+Samaritan Pentateuch, classifies it from each translation's conventions
+(NRSVUE "Gk: Heb …", CSB "LXX; MT …", ESV "Hebrew; Septuagint …"), and keeps
+the verse text of all five translations for those verses. Only facts go into
+the repository; the pages and footnote texts stay outside it. A verse where at
+least one of the five, or BSB, prints another witness's reading is reviewed in
+full; verses where they only footnote one get a quiet marker later.
+
+**Reviewing.** Packs of about 30 verses, each with an author review and an
+independent peer review. Every verse's pack shows the five translations'
+wording and footnotes, BSB and its notes, the Hebrew words with OSHB ids,
+Swete's Greek with neighbouring verses, the scroll transcriptions and the
+Samaritan text, so reviewers judge from the data, not from memory.
+`vmerge.py` (outside the repository) then checks every word id, Hebrew word,
+Greek quotation and Samaritan reading against the data and recomputes the
+count of the five. Two rules came out of pack 01:
+
+- **Idiom is not evidence.** A translation counts as printing the variant only
+  when its wording could not come from a natural rendering of the Masoretic
+  text (Genesis 49:20 "Asher's food" counts as the Masoretic text).
+- **Names.** A different name (different consonants: Iob/Jashub,
+  Medanites/Midianites) is a record; a spelling of the same name
+  (Puvah/Puah, Hushim/Hashum) is dropped.
+
+**Pack 01, Genesis (31 verses):** 24 records, 7 verses dropped (name
+spellings, and the Greek rendering the same Hebrew its own way). Most of the
+five print the other reading in 5 places: Genesis 4:15 (Greek "Not so"),
+22:13 ("one ram"), 37:36 (Midianites), 46:13 (Jashub) and 49:10 (the Shiloh
+line, a different vocalization). The peer changed 4 records, all by the
+idiom rule; 41:56 and 49:20 moved from the variant to the Masoretic reading.
+Notes: `docs/hebrew-variants/reviews/pack-01.md`.
 
 ## Re-sourcing the Q and S readings (1 December 2026)
 

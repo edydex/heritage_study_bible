@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parents[2]
 BSB_DIR = ROOT / 'public/data/translations/BSB'
 OUT_DIR = ROOT / 'public/data/translations/BSB-footnotes'
 FIRST_PASS = ROOT / 'scripts/original-languages/hebrew-variants-first-pass.json'
-PILOT = ROOT / 'scripts/original-languages/hebrew-variants-pilot.json'
+LAYER = ROOT / 'scripts/original-languages/hebrew-variants.json'
 SOURCE_URL = 'https://ebible.org/Scriptures/engbsb_usfm.zip'
 
 MARK = '\ue000'
@@ -280,7 +280,7 @@ def main():
         (OUT_DIR / f'{slug}.json').write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n')
 
     # ---------------------------------------------------------------- first pass
-    pilot = json.loads(PILOT.read_text())
+    pilot = json.loads(LAYER.read_text())
     pilot_by_ref = {}
     for v in pilot['variants']:
         m = re.match(r'^(.*?) (\d+):(\d+)', v['ref'])
@@ -305,6 +305,12 @@ def main():
                                        'ref': f'{key[0]} {key[1]}:{key[2]}', 'bsbNotes': []})
         ent['status'] = 'reviewed'
         ent['reviewed'] = ids
+    for d in pilot.get('dropped', []):
+        m = re.match(r'^(.*?) (\d+):(\d+)', d['ref'])
+        key = (m.group(1), int(m.group(2)), int(m.group(3)))
+        if key in entries and entries[key]['status'] == 'bsb-note':
+            entries[key]['status'] = 'dropped'
+            entries[key]['dropped'] = d['reason']
     book_order = {b: i for i, b in enumerate(order)}
     ordered = [entries[k] for k in sorted(entries, key=lambda k: (book_order[k[0]], k[1], k[2]))]
     for ent in ordered:
@@ -312,7 +318,8 @@ def main():
         ent['bsbPrintsVariant'] = 'variant' in follows
     counts = {
         'entries': len(ordered),
-        'reviewed (pilot)': sum(1 for e in ordered if e['status'] == 'reviewed'),
+        'reviewed': sum(1 for e in ordered if e['status'] == 'reviewed'),
+        'dropped in review': sum(1 for e in ordered if e['status'] == 'dropped'),
         'bsb-note only': sum(1 for e in ordered if e['status'] == 'bsb-note'),
         'BSB prints the variant': sum(1 for e in ordered if e['bsbPrintsVariant']),
         'notes': sum(len(e['bsbNotes']) for e in ordered),
@@ -325,15 +332,16 @@ def main():
     fp = {
         'schemaVersion': 1,
         'id': 'hebrew-variants-first-pass',
-        'status': 'first pass; not reviewed except where status is reviewed',
+        'status': 'first pass; not reviewed except where status is reviewed or dropped',
         'description': ('Every Old Testament verse where a Berean Standard Bible footnote names the Dead Sea '
                         'Scrolls (DSS), the Septuagint (LXX) or the Samaritan Pentateuch (SP), plus the '
-                        "pilot's reviewed places. A bsb-note entry gets a quiet marker and BSB's note, never a "
+                        "places reviewed in hebrew-variants.json. A bsb-note entry gets a quiet marker and BSB's note, never a "
                         'toggle; review turns it into a full record in the variant layer.'),
         'source': {'url': SOURCE_URL, 'zipSha256': sha, 'license': 'public domain (Berean Standard Bible)'},
         'fields': {
             'ref': "the app's English verse numbering",
-            'status': 'bsb-note (BSB footnote only, not reviewed) | reviewed (see reviewed: pilot record ids)',
+            'status': ('bsb-note (BSB footnote only, not reviewed) | reviewed (see reviewed: record ids in '
+                       'hebrew-variants.json) | dropped (a review pack left it out; see dropped)'),
             'bsbNotes[].text': 'the BSB footnote, verbatim (public domain)',
             'bsbNotes[].offset': "character offset in the app's BSB verse text after which BSB prints the note",
             'bsbNotes[].bsbFollows': ('variant (BSB prints the reading of the witnesses its note lists first) | '

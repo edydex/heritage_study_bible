@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
  "id": "hebrew-variants-first-pass",
- "status": "first pass; not reviewed except where status is reviewed",
- "description": "Every Old Testament verse where a Berean Standard Bible footnote names the Dead Sea Scrolls (DSS), the Septuagint (LXX) or the Samaritan Pentateuch (SP), plus the pilot's reviewed places. A bsb-note entry gets a quiet marker and BSB's note, never a toggle; review turns it into a full record in the variant layer.",
+ "status": "first pass; not reviewed except where status is reviewed or dropped",
+ "description": "Every Old Testament verse where a Berean Standard Bible footnote names the Dead Sea Scrolls (DSS), the Septuagint (LXX) or the Samaritan Pentateuch (SP), plus the places reviewed in hebrew-variants.json. A bsb-note entry gets a quiet marker and BSB's note, never a toggle; review turns it into a full record in the variant layer.",
  "source": {
   "url": "https://ebible.org/Scriptures/engbsb_usfm.zip",
   "zipSha256": "75ca91d5a5c69ca4cbdeabdb03ea1a458db20cf3966abe15d86df086acf7fbc4",
@@ -10,7 +10,7 @@
  },
  "fields": {
   "ref": "the app's English verse numbering",
-  "status": "bsb-note (BSB footnote only, not reviewed) | reviewed (see reviewed: pilot record ids)",
+  "status": "bsb-note (BSB footnote only, not reviewed) | reviewed (see reviewed: record ids in hebrew-variants.json) | dropped (a review pack left it out; see dropped)",
   "bsbNotes[].text": "the BSB footnote, verbatim (public domain)",
   "bsbNotes[].offset": "character offset in the app's BSB verse text after which BSB prints the note",
   "bsbNotes[].bsbFollows": "variant (BSB prints the reading of the witnesses its note lists first) | masoretic (BSB prints the Hebrew and notes another reading) | other (BSB follows a witness outside Q, G and S) | unclear (sort in review)",
@@ -18,9 +18,10 @@
   "bsbPrintsVariant": "any note on the verse has bsbFollows = variant"
  },
  "counts": {
-  "entries": 498,
-  "reviewed (pilot)": 31,
-  "bsb-note only": 467,
+  "entries": 516,
+  "reviewed": 55,
+  "dropped in review": 2,
+  "bsb-note only": 459,
   "BSB prints the variant": 230,
   "notes": 512,
   "notes by bsbFollows": {
@@ -93,7 +94,7 @@
   {
    "id": "genesis-4-15",
    "ref": "Genesis 4:15",
-   "status": "bsb-note",
+   "status": "reviewed",
    "bsbNotes": [
     {
      "text": "LXX, Vulgate, and Syriac; Hebrew “Very well!” or “Therefore:”",
@@ -108,6 +109,9 @@
       "Vulgate"
      ]
     }
+   ],
+   "reviewed": [
+    "gen-4-15"
    ],
    "bsbPrintsVariant": true
   },
@@ -186,6 +190,26 @@
    "bsbPrintsVariant": false
   },
   {
+   "id": "genesis-7-14",
+   "ref": "Genesis 7:14",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-7-14"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-9-10",
+   "ref": "Genesis 9:10",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-9-10"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
    "id": "genesis-10-4",
    "ref": "Genesis 10:4",
    "status": "reviewed",
@@ -212,7 +236,7 @@
   {
    "id": "genesis-10-23",
    "ref": "Genesis 10:23",
-   "status": "bsb-note",
+   "status": "reviewed",
    "bsbNotes": [
     {
      "text": "Hebrew; LXX and 1 Chronicles 1:17 Meshech",
@@ -224,6 +248,9 @@
      ],
      "otherWitnesses": []
     }
+   ],
+   "reviewed": [
+    "gen-10-23"
    ],
    "bsbPrintsVariant": false
   },
@@ -264,9 +291,39 @@
    "bsbPrintsVariant": false
   },
   {
+   "id": "genesis-14-14",
+   "ref": "Genesis 14:14",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-14-14"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-14-22",
+   "ref": "Genesis 14:22",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-14-22"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-19-17",
+   "ref": "Genesis 19:17",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-19-17"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
    "id": "genesis-21-9",
    "ref": "Genesis 21:9",
-   "status": "bsb-note",
+   "status": "reviewed",
    "bsbNotes": [
     {
      "text": "LXX and Vulgate; Hebrew lacks her son",
@@ -281,7 +338,20 @@
      ]
     }
    ],
+   "reviewed": [
+    "gen-21-9"
+   ],
    "bsbPrintsVariant": true
+  },
+  {
+   "id": "genesis-21-13",
+   "ref": "Genesis 21:13",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-21-13"
+   ],
+   "bsbPrintsVariant": false
   },
   {
    "id": "genesis-21-16",
@@ -304,7 +374,7 @@
   {
    "id": "genesis-22-13",
    "ref": "Genesis 22:13",
-   "status": "bsb-note",
+   "status": "reviewed",
    "bsbNotes": [
     {
      "text": "Most MT manuscripts; other Hebrew manuscripts, SP, LXX, and Syriac saw one ram",
@@ -320,6 +390,19 @@
       "Hebrew manuscripts"
      ]
     }
+   ],
+   "reviewed": [
+    "gen-22-13"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-27-5",
+   "ref": "Genesis 27:5",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-27-5"
    ],
    "bsbPrintsVariant": false
   },
@@ -338,6 +421,26 @@
      ],
      "otherWitnesses": []
     }
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-36-2",
+   "ref": "Genesis 36:2",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-36-2"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-36-14",
+   "ref": "Genesis 36:14",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-36-14"
    ],
    "bsbPrintsVariant": false
   },
@@ -362,7 +465,7 @@
   {
    "id": "genesis-36-39",
    "ref": "Genesis 36:39",
-   "status": "bsb-note",
+   "status": "reviewed",
    "bsbNotes": [
     {
      "text": "Some MT manuscripts, SP, and Syriac (see also 1 Chronicles 1:50); other MT manuscripts Hadar",
@@ -378,12 +481,45 @@
      ]
     }
    ],
+   "reviewed": [
+    "gen-36-39"
+   ],
    "bsbPrintsVariant": true
+  },
+  {
+   "id": "genesis-37-36",
+   "ref": "Genesis 37:36",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-37-36"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-38-5",
+   "ref": "Genesis 38:5",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-38-5"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-41-22",
+   "ref": "Genesis 41:22",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-41-22"
+   ],
+   "bsbPrintsVariant": false
   },
   {
    "id": "genesis-41-34",
    "ref": "Genesis 41:34",
-   "status": "bsb-note",
+   "status": "dropped",
    "bsbNotes": [
     {
      "text": "See LXX; MT a fifth from the land",
@@ -396,7 +532,28 @@
      "otherWitnesses": []
     }
    ],
+   "dropped": "All five say a fifth of the \"produce\" or \"harvest\" as a rendering of the Hebrew \"take a fifth of the land\"; the Greek \"all the produce\" makes the same sense explicit (BSB says only \"See LXX\"), and the Samaritan jussive in NET's note does not change the meaning. 4Q9 has the key words only in reconstruction.",
    "bsbPrintsVariant": true
+  },
+  {
+   "id": "genesis-41-48",
+   "ref": "Genesis 41:48",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-41-48"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-41-56",
+   "ref": "Genesis 41:56",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-41-56"
+   ],
+   "bsbPrintsVariant": false
   },
   {
    "id": "genesis-44-4",
@@ -419,7 +576,7 @@
   {
    "id": "genesis-46-13",
    "ref": "Genesis 46:13",
-   "status": "bsb-note",
+   "status": "reviewed",
    "bsbNotes": [
     {
      "text": "Hebrew; SP and Syriac Puah; see 1 Chronicles 7:1.",
@@ -445,12 +602,15 @@
      "otherWitnesses": []
     }
    ],
+   "reviewed": [
+    "gen-46-13"
+   ],
    "bsbPrintsVariant": false
   },
   {
    "id": "genesis-46-16",
    "ref": "Genesis 46:16",
-   "status": "bsb-note",
+   "status": "dropped",
    "bsbNotes": [
     {
      "text": "SP and LXX Zephon; see also Numbers 26:15.",
@@ -464,6 +624,7 @@
      "otherWitnesses": []
     }
    ],
+   "dropped": "Ziphion/Zephon (Samaritan צפון, Greek Σαφῶν; NIV and NET print Zephon) is another spelling of the same man's name; BSB's Arodi note is a name form.",
    "bsbPrintsVariant": false
   },
   {
@@ -533,6 +694,46 @@
      ],
      "otherWitnesses": []
     }
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-49-4",
+   "ref": "Genesis 49:4",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-49-4"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-49-10",
+   "ref": "Genesis 49:10",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-49-10"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-49-20",
+   "ref": "Genesis 49:20",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-49-20"
+   ],
+   "bsbPrintsVariant": false
+  },
+  {
+   "id": "genesis-50-16",
+   "ref": "Genesis 50:16",
+   "bsbNotes": [],
+   "status": "reviewed",
+   "reviewed": [
+    "gen-50-16"
    ],
    "bsbPrintsVariant": false
   },
