@@ -276,6 +276,15 @@ as in pack 01: wording without a note counts as the variant only when no
 Hebrew word or context could give it. Notes:
 `docs/hebrew-variants/reviews/pack-02.md`.
 
+**Pack 04, Joshua and Judges (39 verses):** 33 records, 8 verses dropped.
+Most of the five print the other reading in 9 places, among them Judges 18:30
+("Moses" for "Manasseh", all five) and 14:15 (all five). Swete's Judges is
+mainly Codex Vaticanus here; readings found only in Alexandrinus, which the
+digitization pastes into some entries from Swete's apparatus, have no Greek
+text and quote the apparatus. The peer counted Joshua 19:29 "Mahalab" as
+following the Greek, because the name is built on the Greek's letters (the
+Genesis 49:10 rule). Notes: `docs/hebrew-variants/reviews/pack-04.md`.
+
 ## Re-sourcing the Q and S readings (1 December 2026)
 
 Every Q reading was found in Abegg's transcriptions (ETCBC/dss 2.0.5) and
