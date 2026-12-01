@@ -2,8 +2,8 @@
 
 ## Claimed now
 
-- **UKRK-R New Testament.** Matthew and Titus are complete; authoring Galatians 1–4 and resuming saved Ephesians drafts.
-- The installed UKRK New Testament has 7,955 displayed verses. Review covers 3,922 displayed verses across 125 chapters. Of those, 3,909 have a linked Greek phrase. The remaining 4,033 displayed verses still need review.
+- **UKRK-R New Testament.** Matthew and Titus are complete; Galatians 1–4 and Ephesians 1–3 accepted; Galatians 5–6 and Ephesians 4–6 at author/peer checkpoints.
+- The installed UKRK New Testament has 7,955 displayed verses. Review covers 4,093 displayed verses across 132 chapters. Of those, 4,080 have a linked Greek phrase. The remaining 3,862 displayed verses still need review.
 
 ## Done
 
@@ -41,6 +41,8 @@
 - Updated stale Revelation 1:1, Romans 4:1 and Matthew 18:27 Word Study tests, retaining the missing-link regression through an isolated fixture. Fixed numbered-book prefixes in Mass Verse Export and redundant reference lines. Added NT textual-tradition labels in the translation selector, parallel reader and Word Study.
 
 - 2026-11-30: admitted existing independently reviewed Matthew 28 and Titus 1–3 (66 displayed verses), preserving every previously reviewed link. Seven independently supported retained-witness spans added to `ukrkTextAdditions.json`. Private author and peer receipt hashes are locked in the registry.
+
+- 2026-11-30: admitted Galatians 1–4 and Ephesians 1–3 after separate full chapter reviews (171 additional displayed verses). Ephesians 1 preferred study-head controls and Galatians 4:7 retained “through Christ” correction passed exact-delta peer checks. 11 additional retained spans accepted; substitutions remain distinct gaps, not bracketed as extra content.
 
 ## Ready to merge
 
