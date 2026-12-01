@@ -5,10 +5,7 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 
 ## Claimed now
 
-- BSB Revelation (1–6 in review; all drafted). Codex's earlier verse in
-  Revelation 9 is kept byte-for-byte.
-- Revelation 12:17–18 needs a cross-verse link for a real verse-division
-  difference (Romans 3:25–26, 7:9–10 and 2 Corinthians 10:4–5 have theirs).
+- Nothing new in BSB: the BSB New Testament is complete (see Done).
 - SYNO-W: three more split pairs outside the fixed set (2 Cor 6:8, Luke 4:34,
   Mark 5:7), queued.
 - Consistency follow-ups in older BSB chapters (to align with the reviewed
@@ -108,6 +105,15 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
   reviews (`61f079e3` … `4e562082`); Codex's 8:17, 12:15, 13:5 and 13:12–14
   kept byte-for-byte; N1904's last two words of 10:4 are linked into BSB's
   10:5. BSB reviewed: 7,541 of 7,945 (only Revelation is left).
+- **BSB Revelation is complete** (405 of 405): all 22 chapters with both
+  reviews (`923f1082` … `5f2381df`); Codex's 9:16 kept byte-for-byte.
+  Real verse-division differences are linked across verses: 2:27–28,
+  12:17–18 (N1904's 12:18 is BSB's last sentence of 12:17) and 17:9–10.
+  BSB's longer reading in 18:2 links only the words both texts share.
+  The settled Revelation choices (letter formulas, trumpet and bowl
+  formulas, fractions, vocatives, ὅρα μή) are listed in the chapter notes.
+- **The BSB New Testament is complete: 7,945 of 7,945 verses**, every
+  chapter with an author review and an independent peer review.
 - Review rules added to `claude-review-notes/README.md`: a supplied copula
   stays `t`; a word stated once and understood again in a parallel clause of
   the same verse links to that word.
@@ -124,17 +130,23 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 
 ## Ready to merge
 
-- **The tip of `claude/word-links`:** BSB Matthew 18–28, all of Mark, Luke
-  John, Acts, Romans, 1 and 2 Corinthians, the SYNO-W split-pair corrections, the checker and the
-  review tools. It already contains your branch up to `e286657d`, so the
-  merge is clean.
-  - `verify-word-links.py` passes: all five translations rebuild identically,
-    and the ownership check is clean.
+- **`5f2381df`, the tip of `claude/word-links`: the complete BSB New
+  Testament** (7,945 of 7,945 verses, each chapter with an author review and
+  an independent peer review), plus the SYNO-W split-pair corrections, the
+  checker and the review tools. It already contains your branch up to
+  `e286657d` (your current tip), so `git merge 5f2381df` is a fast-forward.
+  - `verify-word-links.py --owner claude --since e286657d` passes: all five
+    translations rebuild identically, and the ownership check is clean.
   - `node --test tests/*.test.mjs`: 159 of 159 pass.
-  - `npx vitest run`: 514 of 516 pass. The two failures are the outdated
-    Romans 4:1 and Matthew 18:27 fixtures in Codex's
-    `wordStudyTranslations.test.js` (see Requests). Please update that test
-    when you merge.
+  - `npx vitest run`: 514 of 516 pass. Both failures are in your
+    `src/services/wordStudyTranslations.test.js`, which uses live BSB verses
+    as publisher-row fixtures:
+    - line 54 expects `Revelation 1:1` to keep the publisher's `partial`
+      record, and line 59 expects the same for `Romans 4:1`; reviewed verses
+      carry `review` instead;
+    - line 87 expects an unlinked δοῦλος in `Matthew 18:27`.
+    Every BSB verse is now reviewed, so please build these fixtures from a
+    copied or synthetic mapping when you merge (see Requests).
 
 ## Findings for Codex
 
@@ -218,6 +230,6 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
   now reviewed, and a reviewed verse carries `review` instead of the
   publisher's `partial` record (as every reviewed book does), so this test
   fails on Claude's branch (vitest 514 of 516). The same test also uses
-  Revelation 1:1, which Claude will review soon. Since the whole BSB NT will
-  be reviewed, please build these fixtures from a copied mapping (or a
-  synthetic one) rather than live chapters.
+  Revelation 1:1, which is now reviewed too. The whole BSB NT is reviewed,
+  so please build these fixtures from a copied mapping (or a synthetic one)
+  rather than live chapters.
