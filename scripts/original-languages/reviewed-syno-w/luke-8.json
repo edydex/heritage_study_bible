@@ -1694,15 +1694,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "бы значила",
+              "occurrence": 0
+            }
+          ],
+          "note": "The optative copula εἴη \"might be\" is rendered \"бы значила\" \"would mean\", as ἐστιν → означает in Matt 13:22."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Actual copular optative asks what the parable could be. Russian explicitly requests its meaning."
-        },
         {
           "tokens": [
             3,
@@ -1712,11 +1718,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "бы значила",
-          "occurrence": 0,
-          "reason": "Russian gives the modal meaning question. Actual has an optative copula with the question pronoun, without an explicit meaning verb."
-        },
         {
           "text": "у",
           "occurrence": 0,
@@ -8730,15 +8731,33 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            25
+          ],
+          "targetPhrases": [
+            {
+              "text": "к нему",
+              "occurrence": 0
+            }
+          ],
+          "note": "The possessive αὐτοῦ \"his (house)\" is rendered by the Russian \"к нему в дом\" \"into his house\"."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "который",
+              "occurrence": 0
+            }
+          ],
+          "note": "The demonstrative subject οὗτος \"this man\" is rendered by the relative который."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            25
-          ],
-          "reason": "Actual possessive marks the house as his. Russian separately describes going to him, with the house unnamed as his by an independent possessive."
-        },
         {
           "tokens": [
             4
@@ -8753,12 +8772,6 @@
         },
         {
           "tokens": [
-            8
-          ],
-          "reason": "Actual has an overt demonstrative in the main clause. Russian uses a relative pronoun for that man."
-        },
-        {
-          "tokens": [
             10,
             16,
             23
@@ -8766,18 +8779,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "к нему",
-          "occurrence": 0,
-          "reason": "Russian states the person as a destination and then the house. Actual gives the movement into the house and marks ownership within the house phrase."
-        },
-        {
-          "text": "который",
-          "occurrence": 0,
-          "reason": "Russian makes the second identification relative. Actual writes the demonstrative as subject of a continuing clause."
-        }
-      ]
+      "unmappedTarget": []
     },
     "8:42": {
       "sourceText": "ὅτι θυγάτηρ μονογενὴς ἦν αὐτῷ ὡς ἐτῶν δώδεκα καὶ αὐτὴ ἀπέθνῃσκεν. Ἐν δὲ τῷ ὑπάγειν αὐτὸν οἱ ὄχλοι συνέπνιγον αὐτόν.",
@@ -9127,23 +9129,11 @@
               ],
               "targetPhrases": [
                 {
-                  "text": "ни",
+                  "text": "ни одним",
                   "occurrence": 0
                 }
               ],
-              "note": "Actual negative quantifier denotes nobody."
-            },
-            {
-              "sourceTokens": [
-                13
-              ],
-              "targetPhrases": [
-                {
-                  "text": "одним",
-                  "occurrence": 0
-                }
-              ],
-              "note": "Actual quantifier denotes the absent healer."
+              "note": "οὐδενός \"no one\" is rendered \"ни одним\"."
             },
             {
               "sourceTokens": [
@@ -9158,15 +9148,26 @@
               "note": "Actual verbal negator marks the ability verb."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "страдавшая",
+              "occurrence": 0
+            }
+          ],
+          "note": "οὖσα ἐν ῥύσει \"being in a flow\" is rendered \"страдавшая кровотечением\" \"suffering from a flow\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            2,
             3
           ],
-          "reason": "Actual combines being and a locative preposition for the medical condition. Russian adds a predicate of suffering."
+          "reason": "The preposition ἐν has no Russian word; Russian uses the instrumental кровотечением."
         },
         {
           "tokens": [
@@ -9182,11 +9183,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "страдавшая",
-          "occurrence": 0,
-          "reason": "Russian explicitly describes suffering. Both Greek witnesses describe existing in a state and specify the flow of blood separately."
-        },
         {
           "text": "издержав на врачей все имение",
           "occurrence": 0,

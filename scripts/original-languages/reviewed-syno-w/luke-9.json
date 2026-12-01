@@ -858,15 +858,26 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "если",
+              "occurrence": 0
+            }
+          ],
+          "note": "The indefinite ἄν (\"whoever\") is rendered conditionally \"если\", as in Matt 10:14."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1,
-            2
+            1
           ],
-          "reason": "Actual indefinite relative refers to people who may not receive the addressees. Russian uses an overt conditional with an indefinite location."
+          "reason": "The relative ὅσοι \"as many as\" (people) has no Russian word; Russian generalizes over places with где."
         },
         {
           "tokens": [
@@ -879,9 +890,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "если где",
+          "text": "где",
           "occurrence": 0,
-          "reason": "Russian states the conditional as if somewhere. Actual introduces the people by an indefinite relative."
+          "reason": "Russian generalizes over places (\"anywhere\"), where the Greek relative ὅσοι generalizes over people."
         },
         {
           "text": "и",
@@ -4074,22 +4085,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             2
           ],
-          "reason": "Actual expresses a separate rebuking participle before ordering. Russian gives the strict manner of the order without a distinct rebuking predicate."
+          "targetPhrases": [
+            {
+              "text": "строго",
+              "occurrence": 0
+            }
+          ],
+          "note": "The participle ἐπιτιμήσας \"sternly warning\" is rendered by the adverb строго with приказал."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "строго",
-          "occurrence": 0,
-          "reason": "Russian specifies the manner of ordering rather than adding a separate rebuking verb."
-        },
         {
           "text": "о",
           "occurrence": 0,
@@ -4931,15 +4942,21 @@
             }
           ],
           "note": "Actual finite nonactive verb asks what benefit comes to the person. Russian expresses that same benefit through a noun and dative person."
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "повредить себе",
+              "occurrence": 0
+            }
+          ],
+          "note": "The passive ζημιωθείς \"having suffered loss\" is rendered actively \"повредить себе\" \"to harm himself\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "Actual passive names the person sustaining damage or loss. Russian has an active damaging action and explicitly names the same person as its reflexive object."
-        },
         {
           "tokens": [
             5
@@ -4947,13 +4964,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "повредить себе",
-          "occurrence": 0,
-          "reason": "Russian names doing harm to oneself. Actual has the passive subject as the person who undergoes harm or loss."
-        }
-      ]
+      "unmappedTarget": []
     },
     "9:26": {
       "sourceText": "ὃς γὰρ ἂν ἐπαισχυνθῇ με καὶ τοὺς ἐμοὺς λόγους, τοῦτον ὁ Υἱὸς τοῦ ἀνθρώπου ἐπαισχυνθήσεται, ὅταν ἔλθῃ ἐν τῇ δόξῃ αὐτοῦ καὶ τοῦ Πατρὸς καὶ τῶν ἁγίων ἀγγέλων.",
@@ -7224,7 +7235,7 @@
           "tokens": [
             19
           ],
-          "reason": "Actual separately negates the reported content with nothing. Russian gives the negative under the verb and uses an about-phrase for the content."
+          "reason": "οὐδέν \"nothing\" has no Russian word; Russian keeps the single negation никому не and introduces the object clause with the correlative о том."
         },
         {
           "tokens": [
@@ -7237,12 +7248,12 @@
       ],
       "unmappedTarget": [
         {
-          "text": "сей",
+          "text": "о том",
           "occurrence": 0,
-          "reason": "Exact Russian states this grammatical element overtly without a separately written actual Greek word."
+          "reason": "Russian supplies the correlative \"about that\" as the antecedent of что, as in Mark 9:9; it does not render οὐδέν \"nothing\"."
         },
         {
-          "text": "о том",
+          "text": "сей",
           "occurrence": 0,
           "reason": "Exact Russian states this grammatical element overtly without a separately written actual Greek word."
         }
@@ -8406,15 +8417,21 @@
               "occurrence": 2
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "стал бить",
+              "occurrence": 0
+            }
+          ],
+          "note": "συνεσπάραξεν \"convulsed (him)\" is rendered \"стал бить\" \"began to beat (him)\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "Actual specifies causing the boy to convulse. Russian explicitly gives starting to strike him."
-        },
         {
           "tokens": [
             6,
@@ -8428,11 +8445,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "стал бить",
-          "occurrence": 0,
-          "reason": "Russian gives beginning to strike. Both compared Greek texts specifically name the convulsing action."
-        },
         {
           "text": "Когда",
           "occurrence": 0,
@@ -9335,6 +9347,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "пред",
+              "occurrence": 0
+            }
+          ],
+          "note": "παρ’ ἑαυτῷ \"beside himself\" is rendered \"пред Собою\" \"in front of himself\"."
         }
       ],
       "unmappedSource": [
@@ -9343,12 +9367,6 @@
             3
           ],
           "reason": "Actual gives knowing with οἶδα. Printed TR and Russian give seeing."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "Actual says beside himself, whereas Russian specifies in front of himself."
         },
         {
           "tokens": [
@@ -9364,11 +9382,6 @@
           "text": "видя",
           "occurrence": 0,
           "reason": "Russian and printed TR give seeing. Actual uses the knowing participle."
-        },
-        {
-          "text": "пред",
-          "occurrence": 0,
-          "reason": "Russian places the child in front of him. Actual παρά with the dative has the child at his side."
         }
       ]
     },

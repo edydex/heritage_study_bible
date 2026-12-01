@@ -1147,6 +1147,18 @@
               "note": "Actual adjective is the lexical head, with its actual separate negative retained."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            27
+          ],
+          "targetPhrases": [
+            {
+              "text": "я",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula is zero in Russian; its subject is expressed by я."
         }
       ],
       "unmappedSource": [
@@ -1155,12 +1167,6 @@
             1
           ],
           "reason": "Actual transition before the travel sentence is implicit in Russian."
-        },
-        {
-          "tokens": [
-            27
-          ],
-          "reason": "Actual first-person copula is implicit beside the Russian adjective."
         },
         {
           "tokens": [
@@ -1180,11 +1186,6 @@
         },
         {
           "text": "когда",
-          "occurrence": 0,
-          "reason": "Exact Russian states this grammatical constituent overtly without a separately written actual Greek word."
-        },
-        {
-          "text": "я",
           "occurrence": 0,
           "reason": "Exact Russian states this grammatical constituent overtly without a separately written actual Greek word."
         },
@@ -1446,10 +1447,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "у",
+              "text": "в подчинении",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "ὑπ’ \"under\" (myself) is rendered \"в подчинении\" \"in subjection\", as in Matt 8:9."
         },
         {
           "sourceTokens": [
@@ -1457,7 +1459,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "себя",
+              "text": "у себя",
               "occurrence": 0
             }
           ]
@@ -1687,6 +1689,18 @@
               "note": "Actual authority noun remains the lexical basis with its placing participle."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί is rendered by но, placed before the participle clause, as in Matt 8:9."
         }
       ],
       "unmappedSource": [
@@ -1698,29 +1712,12 @@
         },
         {
           "tokens": [
-            12
-          ],
-          "reason": "Actual joins the next saying with additive καί where Russian uses a contrasting transition."
-        },
-        {
-          "tokens": [
             24
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "но",
-          "occurrence": 0,
-          "reason": "Russian adds a contrast after the first authority clause. Actual uses a participle there and then additive coordination."
-        },
-        {
-          "text": "в подчинении",
-          "occurrence": 0,
-          "reason": "Russian explicitly spells out the status of the soldiers in the second relation. Actual uses under myself, with no second authority or subjection noun."
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:9": {
       "sourceText": "ἀκούσας δὲ ταῦτα ὁ Ἰησοῦς ἐθαύμασεν αὐτόν, καὶ στραφεὶς τῷ ἀκολουθοῦντι αὐτῷ ὄχλῳ εἶπεν Λέγω ὑμῖν, οὐδὲ ἐν τῷ Ἰσραὴλ τοσαύτην πίστιν εὗρον.",
@@ -5822,15 +5819,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "воздали славу",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐδικαίωσαν τὸν Θεόν \"they declared God righteous\" is rendered \"воздали славу Богу\" \"gave glory to God\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Actual active δικαιόω describes acknowledging God as right. Russian describes giving glory to God. The same people and recipient are retained without equating the two predicates."
-        },
         {
           "tokens": [
             2,
@@ -5842,11 +5845,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "воздали славу",
-          "occurrence": 0,
-          "reason": "Russian gives glory as the action. Actual expresses acknowledging or declaring right and separately names God as object."
-        },
         {
           "text": "Его",
           "occurrence": 0,
@@ -8056,6 +8054,18 @@
             }
           ],
           "note": "Actual articular subject stands without a noun in the answering clause. Russian resumes the speaker with a pronoun."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Обратившись",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀποκριθείς \"answering\" is rendered \"Обратившись\" \"turning\" (to him)."
         }
       ],
       "unmappedSource": [
@@ -8064,12 +8074,6 @@
             0
           ],
           "reason": "Actual initial conjunction is implicit in Russian."
-        },
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual answering participle names the response, whereas Russian describes turning to the person. The separate saying verb remains linked."
         },
         {
           "tokens": [
@@ -8085,11 +8089,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Обратившись",
-          "occurrence": 0,
-          "reason": "Russian describes turning toward the addressee. Neither Greek witness names a turning act here. Actual names a response."
-        },
         {
           "text": "Я",
           "occurrence": 0,

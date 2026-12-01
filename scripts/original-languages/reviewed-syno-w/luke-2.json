@@ -2406,6 +2406,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            23
+          ],
+          "targetPhrases": [
+            {
+              "text": "что",
+              "occurrence": 0
+            }
+          ],
+          "note": "τὸ ῥῆμα \"the thing\" that has happened is rendered by что \"what\" of the indirect question."
         }
       ],
       "unmappedSource": [
@@ -2425,15 +2437,9 @@
         },
         {
           "tokens": [
-            23
-          ],
-          "reason": "Actual what happened is a participle qualifying the noun matter or saying. Russian gives a finite what-happened clause."
-        },
-        {
-          "tokens": [
             24
           ],
-          "reason": "Actual demonstrative modifies the noun. Russian replaces it with a finite what clause."
+          "reason": "Actual demonstrative modifies the noun; Russian has no word for it in the what-clause."
         },
         {
           "tokens": [
@@ -2448,11 +2454,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "что",
-          "occurrence": 0,
-          "reason": "Russian supplies a relative in the clause of what happened."
-        },
         {
           "text": "там",
           "occurrence": 0,
@@ -5204,23 +5205,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             2
           ],
-          "reason": "Actual ἀποκάλυψιν names revelation or disclosure as the purpose. Russian names enlightenment. Actual light φῶς remains separately linked to свет."
+          "targetPhrases": [
+            {
+              "text": "просвещению",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀποκάλυψιν \"revelation\" for the nations is rendered \"просвещению\" \"enlightenment\"."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "просвещению",
-          "occurrence": 0,
-          "reason": "Russian names enlightenment as the purpose of the light. Actual Greek names revelation or disclosure. The purpose preposition and light remain separately linked."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "2:33": {
       "sourceText": "καὶ ἦν ὁ πατὴρ αὐτοῦ καὶ ἡ μήτηρ θαυμάζοντες ἐπὶ τοῖς λαλουμένοις περὶ αὐτοῦ.",
@@ -5613,6 +5613,18 @@
             }
           ],
           "note": "One actual preposition governs coordinated falling and rising. Russian repeats the same relation before each."
+        },
+        {
+          "sourceTokens": [
+            24
+          ],
+          "targetPhrases": [
+            {
+              "text": "предмет",
+              "occurrence": 0
+            }
+          ],
+          "note": "σημεῖον \"a sign\" spoken against is rendered \"предмет\" \"an object\" of disputes."
         }
       ],
       "unmappedSource": [
@@ -5624,25 +5636,13 @@
         },
         {
           "tokens": [
-            24
-          ],
-          "reason": "Actual noun names a sign. Russian gives a generic object as the thing spoken against."
-        },
-        {
-          "tokens": [
             8,
             20
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "предмет",
-          "occurrence": 0,
-          "reason": "Russian states an object of contradiction. Actual specifies a sign as the entity."
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:35": {
       "sourceText": "—καὶ σοῦ δὲ αὐτῆς τὴν ψυχὴν διελεύσεται ῥομφαία—, ὅπως ἂν ἀποκαλυφθῶσιν ἐκ πολλῶν καρδιῶν διαλογισμοί.",
@@ -6014,7 +6014,7 @@
                   "occurrence": 0
                 }
               ],
-              "note": "Select the actual advancing head."
+              "note": "προβεβηκυῖα \"advanced\" is rendered \"достигшая\" \"having reached\"."
             },
             {
               "sourceTokens": [
@@ -6026,11 +6026,11 @@
                   "occurrence": 0
                 }
               ],
-              "note": "Select the written many qualification of the days."
+              "note": "πολλαῖς \"many\" is rendered \"глубокой\" \"deep\"."
             },
             {
               "sourceTokens": [
-                10
+                12
               ],
               "targetPhrases": [
                 {
@@ -6038,7 +6038,7 @@
                   "occurrence": 0
                 }
               ],
-              "note": "Select the actual age-advancing head of the idiom."
+              "note": "ἡμέραις \"days\" is rendered by старости \"old age\"."
             }
           ]
         }
@@ -6247,7 +6247,7 @@
           "tokens": [
             3
           ],
-          "reason": "Actual until gives a temporal extent. Russian gives the age qualification of the widow."
+          "reason": "N1904 ἕως \"until\" (eighty-four years) is not rendered; Russian \"лет восьмидесяти четырех\" gives her approximate age, following TR ὡς \"about\" (KJV \"of about fourscore and four years\")."
         },
         {
           "tokens": [
