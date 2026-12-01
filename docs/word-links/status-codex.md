@@ -2,8 +2,8 @@
 
 ## Claimed now
 
-- **UKRK-R New Testament.** Titus and Matthew 28 are in independent review.
-- The installed UKRK New Testament has 7,955 displayed verses. Review covers 3,856 verses across 121 chapters. Of those, 3,843 have a linked Greek phrase. The remaining 4,099 verses still need review.
+- **UKRK-R New Testament.** Matthew and Titus are complete; authoring Galatians 1–4 and resuming saved Ephesians drafts.
+- The installed UKRK New Testament has 7,955 displayed verses. Review covers 3,922 displayed verses across 125 chapters. Of those, 3,909 have a linked Greek phrase. The remaining 4,033 displayed verses still need review.
 
 ## Done
 
@@ -39,6 +39,8 @@
 - 2026-11-30: accepted Claude's `1008cc83` batch (BSB 7,945/7,945, SYNO-W split-pair corrections, five-edition verifier). The verifier reconstructed all five editions byte-for-byte; 55 Python, 518 Vitest and 159 Node tests and the production build passed. The checker counts reviewed/total entries including explicit accounting for witness gaps: LSV 7,960/7,960; SYNO-W 7,960/7,960; UKRK 3,858/7,959; KJV 1,660/7,944. These are review-coverage totals, not a claim that every word is linked. UKRK content was unchanged.
 - Independent integration cross-check: 5,750 changed BSB entries, 622 deterministic sampled verses (including special cases for Acts/Romans), complete exact-span and source/target accounting checks, and checks of all identified cross-verse movements. SYNO-W: reviewed every net changed correspondence across 139 verses (140 before Romans 8:24 was restored). No blocking findings. This was a structural and targeted semantic review, not another exhaustive linguistic peer review; reader verification remains pending.
 - Updated stale Revelation 1:1, Romans 4:1 and Matthew 18:27 Word Study tests, retaining the missing-link regression through an isolated fixture. Fixed numbered-book prefixes in Mass Verse Export and redundant reference lines. Added NT textual-tradition labels in the translation selector, parallel reader and Word Study.
+
+- 2026-11-30: admitted existing independently reviewed Matthew 28 and Titus 1–3 (66 displayed verses), preserving every previously reviewed link. Seven independently supported retained-witness spans added to `ukrkTextAdditions.json`. Private author and peer receipt hashes are locked in the registry.
 
 ## Ready to merge
 
