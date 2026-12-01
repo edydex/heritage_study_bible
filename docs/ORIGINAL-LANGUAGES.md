@@ -25,6 +25,8 @@ npx vitest run src/data/hebrewOriginal.test.js
 
 ## Greek New Testament word links and occurrences
 
+The Greek comparison always uses Nestle 1904, not the underlying Greek text of every translation. The translation selector and Word Study identify the NT textual tradition: BSB (critical-text tradition), KJV (Textus Receptus), LSV ([publisher's preface](https://www.lsvbible.com/the-preface-to-the-literal-standard-version): TR and Majority Text, with occasional other readings), SYNO-W and UKRK-R (TR readings evidenced in the installed texts; their precise Greek source editions are unconfirmed). See Matthew 6:13, Acts 8:37, 1 John 5:7, Revelation 8:7 and 22:19 for examples. These are context labels, not a claim that either edition agrees with every reading of a named Greek corpus. The N1904 word anchors remain unchanged.
+
 With BSB, LSV, KJV or reviewed Russian Synodal and Ukrainian Kulish/Pulyui passages compared with Original languages or with each other, the Greek New Testament offers
 **Word links**. Each distinct checked correspondence has its own tint within a
 verse, plus a shared background texture: diagonal strokes, dots, horizontal or

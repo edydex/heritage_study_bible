@@ -287,6 +287,10 @@ function ParallelBibleChapter({
       {(original || canLink) && <div className="mb-4 rounded-lg border border-gray-200 p-3 text-sm text-gray-600 dark:border-gray-700 dark:text-gray-300">
         <div className="font-semibold text-gray-900 dark:text-gray-100">{original ? 'Original languages' : 'Word links'} · {hebrew ? 'Hebrew / Aramaic' : 'Greek New Testament'}</div>
         <p><a className="underline" href={source.url} target="_blank" rel="noreferrer">{source.title}</a>.</p>
+        {source.id === 'N1904' && <div className="text-xs mt-1">
+          <div>Greek comparison: Nestle 1904 (critical text).</div>
+          {[primaryTranslationId, secondaryTranslationId].filter(id => id !== 'ORIGINAL').map(id => <div key={id}>{translationDisplayAbbr(id)} NT: {getTranslationById(id)?.greekSource}</div>)}
+        </div>}
         {separateOriginal && <p className="mt-2">This chapter uses separate columns because the verse numbers have no checked alignment yet. Tap or hold an original word to study it.</p>}
         {hebrew && <details className="mt-2 text-xs"><summary>Source and verse numbering</summary><p className="mt-1">WLC 4.20 as maintained by OSHB. Written readings appear in the text; traditional read-aloud alternatives (qere) are listed separately. Hebrew and Aramaic labels follow source morphology. Original source references are retained where numbering differs. Nehemiah 7:68 is absent from this witness.</p><p className="mt-1">Original work of the Open Scriptures Hebrew Bible available at <a className="underline" href="https://github.com/openscriptures/morphhb">github.com/openscriptures/morphhb</a>. WLC text is public domain; metadata is <a className="underline" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Adapted for BSB verse numbering and separate reading notes.</p></details>}
         {hebrew && !separateOriginal && <HebrewHeading heading={secondaryChapter?.superscription} chapter={secondaryChapter?.number} bookName={bookName} />}

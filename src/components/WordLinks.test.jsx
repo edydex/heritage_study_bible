@@ -105,6 +105,8 @@ describe('parallel word links', () => {
 it('shows original words independently when verse numbering has no checked alignment', async () => {
   const { container } = render(<ParallelBibleChapter {...props} primaryTranslationId="UKRK" />)
   expect(screen.getByText(/verse numbers have no checked alignment/)).toBeInTheDocument()
+  expect(screen.getByText('Greek comparison: Nestle 1904 (critical text).')).toBeInTheDocument()
+  expect(screen.getByText('UKRK-R NT: Textus Receptus readings (exact edition unconfirmed)')).toBeInTheDocument()
   expect(screen.getByRole('region', { name: 'UKRK-R chapter text' })).toHaveTextContent(first.targetText)
   const originalColumn = screen.getByRole('region', { name: 'Original chapter text' })
   expect(originalColumn).toHaveTextContent(first.sourceText)

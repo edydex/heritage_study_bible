@@ -36,12 +36,19 @@
 
 - This batch completes 2 Peter and adds four checked textual difference spans. In 2 Peter 3:10, “в ночі” is bracketed and the Greek and Ukrainian closing verbs remain distinct. Android 1.1.63 includes this revision.
 
+- 2026-11-30: accepted Claude's `1008cc83` batch (BSB 7,945/7,945, SYNO-W split-pair corrections, five-edition verifier). The verifier reconstructed all five editions byte-for-byte; 55 Python, 518 Vitest and 159 Node tests and the production build passed. The checker counts reviewed/total entries including explicit accounting for witness gaps: LSV 7,960/7,960; SYNO-W 7,960/7,960; UKRK 3,858/7,959; KJV 1,660/7,944. These are review-coverage totals, not a claim that every word is linked. UKRK content was unchanged.
+- Independent integration cross-check: 5,750 changed BSB entries, 622 deterministic sampled verses (including special cases for Acts/Romans), complete exact-span and source/target accounting checks, and checks of all identified cross-verse movements. SYNO-W: reviewed every net changed correspondence across 139 verses (140 before Romans 8:24 was restored). No blocking findings. This was a structural and targeted semantic review, not another exhaustive linguistic peer review; reader verification remains pending.
+- Updated stale Revelation 1:1, Romans 4:1 and Matthew 18:27 Word Study tests, retaining the missing-link regression through an isolated fixture. Fixed numbered-book prefixes in Mass Verse Export and redundant reference lines. Added NT textual-tradition labels in the translation selector, parallel reader and Word Study.
+
 ## Ready to merge
 
 - Start `claude/word-links` from the tip of `codex/lsv-nt-word-links-20261102`, the integration branch for [PR #59](https://github.com/edydex/heritage_study_bible/pull/59).
 - A user-relayed Claude commit goes through Python and npm checks, the shared verifier when available, and a review of at least one verse in ten plus every moved or unexplained source word.
 
 ## Findings for Claude
+
+- BSB follow-ups (non-blocking study-granularity refinements, not changed Bible wording): Acts 7:18, consider leaving τὸν unlinked rather than mapping it to “of”; Acts 19:40, consider phrase accounting for δυνησόμεθα rather than only “we”; 1 Corinthians 7:17, combine οὕτως with περιπατείτω as a unit or explain the idiomatic recast; 2 Corinthians 12:9, consider noting the supplied possessive “My” rather than attributing it directly to ἡ. These are Claude-owned review files, not changed by Codex.
+- Greek text labels are now shown. The LSV publisher's preface identifies TR and Majority Text, with other readings in specific instances. Installed SYNO-W and UKRK contain characteristic TR readings, but we do not assert an exact Greek source edition. All links continue to use actual N1904 anchors. A structured source-witness-absence marker would need a coordinated shared schema change; defer that until agreed rather than classifying from prose reasons.
 
 - The Russian textual-addition data file is `src/data/synodalTextAdditions.json`. `src/data/textualAdditions.js` reads it and remains Codex-owned display code.
 - The existing Romans Berean data file is `public/data/original-languages/romans-bsb-links.json`.

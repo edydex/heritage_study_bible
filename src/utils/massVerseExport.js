@@ -1,5 +1,5 @@
 import { bibleBooks } from '../data/bible-books.js'
-import { resolveBookAliasPrefix } from './parseBibleReference.js'
+import { getNumberedBookReferenceChoices, resolveBookAliasPrefix } from './parseBibleReference.js'
 import { localizeBookName } from './localizedBookNames.js'
 import { translationDisplayAbbr, translationDisplayText } from './translationDisplay.js'
 import {
@@ -280,11 +280,24 @@ function parseNumericPart({
   return null
 }
 
+function resolveExportBookPrefix(input) {
+  const aliasMatch = resolveBookAliasPrefix(input)
+  if (aliasMatch) return aliasMatch
+
+  // Use the same unique numbered-book prefixes as Bible search, while leaving
+  // the remainder intact for export-specific verse ranges and shorthand.
+  const prefix = input.match(/^[1-3]\s*[a-z]+(?=\s*[.\d])/i)?.[0]
+  if (!prefix) return null
+  const choices = getNumberedBookReferenceChoices(prefix)
+  if (choices.length !== 1) return null
+  return { book: choices[0].book, rest: input.slice(prefix.length).trim() }
+}
+
 function parseReferenceChunk(chunk, context, bibleData, translationId) {
   const normalized = String(chunk || '').trim().replace(/\s+/g, ' ')
   if (!normalized) return null
 
-  const aliasMatch = resolveBookAliasPrefix(normalized)
+  const aliasMatch = resolveExportBookPrefix(normalized)
   const explicitBook = Boolean(aliasMatch?.book)
   const bookName = explicitBook ? aliasMatch.book : context?.book || null
   const numericPart = explicitBook ? aliasMatch.rest : normalized
@@ -463,7 +476,7 @@ export function buildMassExportRows(entries, translationIds, translationDataById
 
     return {
       ...entry,
-      localizedLine: translationIds.map(id => localizedReference(entry, id)).join(' • '),
+      localizedLine: translationIds.map(id => localizedReference(entry, id)).join('\n'),
       translationCells,
     }
   })
@@ -474,7 +487,7 @@ export function formatMassExportPlain(rows, translationIds) {
 
   return rows
     .map(row => {
-      const sections = [`${row.englishRef}`, `${row.localizedLine}`]
+      const sections = []
       for (const translationId of translationIds) {
         const verseLines = row.translationCells[translationId] || ['[Verse unavailable]']
         sections.push(localizedReference(row, translationId))
@@ -492,7 +505,7 @@ export function formatMassExportMarkdown(rows, translationIds) {
   const separator = ['---', ...translationIds.map(() => '---')].join(' | ')
 
   const body = rows.map(row => {
-    const refCell = escapeMarkdownCell(`${row.englishRef}\n${row.localizedLine}`)
+    const refCell = escapeMarkdownCell(row.localizedLine)
     const translationCells = translationIds.map(translationId => {
       const lines = row.translationCells[translationId] || ['[Verse unavailable]']
       return escapeMarkdownCell(lines.join('\n'))
