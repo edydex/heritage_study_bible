@@ -1960,16 +1960,36 @@
             }
           ],
           "note": "Russian makes the first-person singular subject overt."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             8,
             9
           ],
-          "reason": "Actual intensive pronoun and demonstrative name this very thing as the object of doing. Russian instead adds an adverbial of exact performance."
-        },
+          "targetPhrases": [
+            {
+              "text": "в точности",
+              "occurrence": 0
+            }
+          ],
+          "note": "The emphatic αὐτὸ τοῦτο \"this very thing\" is rendered by the adverb \"в точности\" (exactly), since что already renders the object ὅ.",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                8
+              ],
+              "targetPhrases": [
+                {
+                  "text": "в точности",
+                  "occurrence": 0
+                }
+              ],
+              "note": "The intensive αὐτό carries the emphasis that в точности renders."
+            }
+          ]
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             1
@@ -1977,13 +1997,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "в точности",
-          "occurrence": 0,
-          "reason": "Russian modifies the performance with exactness rather than expressing the actual emphatic demonstrative object."
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:11": {
       "sourceText": "Ὅτε δὲ ἦλθεν Κηφᾶς εἰς Ἀντιόχειαν, κατὰ πρόσωπον αὐτῷ ἀντέστην, ὅτι κατεγνωσμένος ἦν.",
