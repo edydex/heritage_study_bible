@@ -14,7 +14,7 @@ test('legacy PST event opens a dedicated page and supports reload, back and phon
   await expect(page).toHaveURL(/calendar\/events\/1\?date=2026-09-24&community=event-test/)
   await expect(page.getByRole('heading', { name: 'Prayer Retreat', exact: true })).toBeVisible()
   await expect(page.getByText(event.description)).toBeVisible()
-  await expect(page.getByText('Retreat center', { exact: true })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Retreat center' })).toBeVisible()
   await expect(page.getByRole('link', { name: 'Registration or event website' })).toHaveAttribute('href', event.url)
   await page.reload()
   await expect(page.getByRole('heading', { name: 'Prayer Retreat', exact: true })).toBeVisible()
