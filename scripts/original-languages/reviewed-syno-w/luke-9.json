@@ -3929,22 +3929,34 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual main speech verb says spoke. Russian names the act specifically as asking."
         },
         {
-          "tokens": [
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "спросил",
+              "occurrence": 0
+            }
+          ],
+          "note": "εἶπεν \"said\", introducing a question, is rendered \"asked\"."
+        },
+        {
+          "sourceTokens": [
             7,
             8
           ],
-          "reason": "Actual asks who you say I am. Russian names the act as considering."
-        },
+          "targetPhrases": [
+            {
+              "text": "почитаете",
+              "occurrence": 0
+            }
+          ],
+          "note": "The \"say ... to be\" construction is rendered by one verb of considering, as in Mark 8:29."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             10,
@@ -3961,16 +3973,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "спросил",
-          "occurrence": 0,
-          "reason": "Russian specifies asking as the introductory speech act, where both Greek witnesses have the ordinary saying verb."
-        },
-        {
-          "text": "почитаете",
-          "occurrence": 0,
-          "reason": "Russian uses considering in the identity question. Actual gives the overt saying and being construction."
-        },
         {
           "text": "Он",
           "occurrence": 0,
