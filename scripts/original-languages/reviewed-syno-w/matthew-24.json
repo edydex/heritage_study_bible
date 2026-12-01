@@ -372,12 +372,17 @@
         {
           "tokens": [
             0,
-            2,
+            2
+          ],
+          "reason": "Printed TR reads ὁ δὲ Ἰησοῦς εἶπεν without the answering participle (KJV \"And Jesus said\"), and Russian follows it with the name."
+        },
+        {
+          "tokens": [
             5,
             19,
             20
           ],
-          "reason": "Russian names the responding subject, asks the first question without the actual negative, and recasts the final negative relative as an affirmative separate sentence."
+          "reason": "Russian asks the first question without the negative and recasts the final negative relative as the positive sentence \"все будет разрушено\"."
         }
       ],
       "unmappedTarget": [
@@ -6303,6 +6308,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "выходили замуж",
+              "occurrence": 0
+            }
+          ],
+          "note": "γαμίζοντες \"giving in marriage\" is rendered from the bride's side, \"выходили замуж\" \"were getting married\"."
         }
       ],
       "unmappedSource": [
@@ -6316,12 +6333,6 @@
         },
         {
           "tokens": [
-            16
-          ],
-          "reason": "Actual active voice gives people in marriage. Exact Russian predicates the participant entering marriage."
-        },
-        {
-          "tokens": [
             4,
             7,
             9,
@@ -6331,11 +6342,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "выходили замуж",
-          "occurrence": 0,
-          "reason": "Russian names those getting married as the participants. Actual has the active giving-in-marriage verb."
-        },
         {
           "text": "того",
           "occurrence": 0,

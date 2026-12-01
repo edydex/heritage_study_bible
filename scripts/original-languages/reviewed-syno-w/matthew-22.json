@@ -65,17 +65,28 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "продолжая",
+              "occurrence": 0
+            }
+          ],
+          "note": "The participle ἀποκριθείς, which Synodal renders \"продолжая речь\" in 11:25, and πάλιν \"again\" are rendered together by \"продолжая\" \"continuing\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
             0,
-            1,
-            4,
             6
           ],
-          "reason": "Greek writes an opening connector, replying, again, and in. Russian introduces speech as continuing and marks its mode by case."
+          "reason": "Greek writes an opening connector and the preposition in; Russian starts without a connector and marks the mode of speaking by case."
         },
         {
           "tokens": [
@@ -84,13 +95,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "продолжая",
-          "occurrence": 0,
-          "reason": "Russian makes the continuation grammatically explicit. Actual has again, with a separate replying participle."
-        }
-      ]
+      "unmappedTarget": []
     },
     "22:2": {
       "sourceText": "Ὡμοιώθη ἡ βασιλεία τῶν οὐρανῶν ἀνθρώπῳ βασιλεῖ, ὅστις ἐποίησεν γάμους τῷ υἱῷ αὐτοῦ.",
@@ -2606,12 +2611,28 @@
         },
         {
           "sourceTokens": [
-            25
+            25,
+            26
           ],
           "targetPhrases": [
             {
               "text": "заботишься",
               "occurrence": 0
+            }
+          ],
+          "note": "The impersonal μέλει σοι \"it concerns you\" is rendered personally \"заботишься\" \"you care\", as in Mark 12:14.",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                25
+              ],
+              "targetPhrases": [
+                {
+                  "text": "заботишься",
+                  "occurrence": 0
+                }
+              ],
+              "note": "The impersonal verb μέλει is the lexical head."
             }
           ]
         },
@@ -2718,22 +2739,38 @@
               "note": "Actual truth noun."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "справедлив",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀληθής \"true, truthful\" is rendered \"справедлив\" \"just\", as in Mark 12:14."
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "Ты",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula εἶ is zero in Russian, and its second-person subject survives only in Ты, as in Mark 12:14."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            13,
-            14
-          ],
-          "reason": "Actual calls the addressee truthful or genuine. Exact Russian calls him just, leaving the separate copula implicit."
-        },
-        {
-          "tokens": [
-            26,
             34
           ],
-          "reason": "Russian omits the separate dative of caring and recasts face of people as any face."
+          "reason": "Russian recasts \"the face of people\" as \"any face\", so ἀνθρώπων has no Russian word."
         },
         {
           "tokens": [
@@ -2747,22 +2784,12 @@
       ],
       "unmappedTarget": [
         {
-          "text": "справедлив",
-          "occurrence": 0,
-          "reason": "Russian predicates justice. Actual predicates truthfulness at this position."
-        },
-        {
           "text": "к",
           "occurrence": 0,
           "reason": "Russian expresses this grammatical constituent separately in the local construction. No separate Greek word corresponds."
         },
         {
           "text": "мы",
-          "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately in the local construction. No separate Greek word corresponds."
-        },
-        {
-          "text": "Ты",
           "occurrence": 0,
           "reason": "Russian expresses this grammatical constituent separately in the local construction. No separate Greek word corresponds."
         },
@@ -6377,22 +6404,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             6
           ],
-          "reason": "Actual names Spirit. Russian frames the means as inspiration."
+          "targetPhrases": [
+            {
+              "text": "вдохновению",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν Πνεύματι \"in the Spirit\" is rendered \"по вдохновению\" \"by inspiration\", the Spirit named by the inspiration he gives."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "вдохновению",
-          "occurrence": 0,
-          "reason": "Russian names inspiration. Actual names Spirit without a separate inspiration noun."
-        },
         {
           "text": "когда",
           "occurrence": 0,

@@ -1537,15 +1537,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "сказал",
+              "occurrence": 0
+            }
+          ],
+          "note": "συνέταξεν \"directed\" is rendered by the more general \"сказал\" \"said\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "Actual appoints or commands. Russian has the more general said."
-        },
         {
           "tokens": [
             4,
@@ -1554,13 +1560,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "сказал",
-          "occurrence": 0,
-          "reason": "Russian gives saying, while Greek specifically names directing or appointing."
-        }
-      ]
+      "unmappedTarget": []
     },
     "27:11": {
       "sourceText": "Ὁ δὲ Ἰησοῦς ἐστάθη ἔμπροσθεν τοῦ ἡγεμόνος· καὶ ἐπηρώτησεν αὐτὸν ὁ ἡγεμὼν λέγων Σὺ εἶ ὁ Βασιλεὺς τῶν Ἰουδαίων; ὁ δὲ Ἰησοῦς ἔφη Σὺ λέγεις.",
@@ -5164,11 +5164,16 @@
       "unmappedSource": [
         {
           "tokens": [
+            3
+          ],
+          "reason": "ἄνθρωπον \"a man\" has no Russian word of its own: Russian names him by the nationality noun \"Киринеянина\" alone, as ἀνθρώπῳ before a title is left unrendered in 13:52, 18:23 and 20:1."
+        },
+        {
+          "tokens": [
             1,
-            3,
             9
           ],
-          "reason": "Russian leaves the narrative transition implicit, uses the named nationality as a substantive, and gives an infinitive without a purpose connector."
+          "reason": "Russian leaves the narrative transition implicit and gives an infinitive without a purpose connector."
         },
         {
           "tokens": [
@@ -5179,12 +5184,12 @@
       ],
       "unmappedTarget": [
         {
-          "text": "они",
+          "text": "одного",
           "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately. It has no separate actual Greek word."
+          "reason": "Russian adds the indefinite \"одного\" \"a certain\"; neither N1904 nor printed TR has τις here (KJV \"a man of Cyrene\")."
         },
         {
-          "text": "одного",
+          "text": "они",
           "occurrence": 0,
           "reason": "Russian expresses this grammatical constituent separately. It has no separate actual Greek word."
         }
@@ -6557,15 +6562,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "Он",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula ἐστιν is zero in Russian, and its third-person subject survives only in Он, as in Heb 5:13."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Actual gives indicative is in a separate assertion. Russian uses the zero copula in the conditional."
-        },
         {
           "tokens": [
             12
@@ -6581,11 +6592,6 @@
         },
         {
           "text": "а",
-          "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately. It has no separate actual Greek word."
-        },
-        {
-          "text": "Он",
           "occurrence": 0,
           "reason": "Russian expresses this grammatical constituent separately. It has no separate actual Greek word."
         },
@@ -9897,15 +9903,26 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "следует",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"Which is after the Preparation\" is rendered \"which follows Friday\", the copula becoming \"следует\" \"follows\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1,
-            4
+            1
           ],
-          "reason": "Russian omits the initial transition and gives follows instead of copula."
+          "reason": "Russian omits the initial transition."
         },
         {
           "tokens": [
@@ -9920,11 +9937,6 @@
       "unmappedTarget": [
         {
           "text": "На",
-          "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately. It has no separate actual Greek word."
-        },
-        {
-          "text": "следует",
           "occurrence": 0,
           "reason": "Russian expresses this grammatical constituent separately. It has no separate actual Greek word."
         }
