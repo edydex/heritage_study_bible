@@ -59,7 +59,7 @@ it('keeps a temporary connection failure distinct from expired membership', asyn
   expect(screen.queryByRole('button', { name: 'Sign in again' })).not.toBeInTheDocument()
   expect(screen.queryByRole('button', { name: 'check your church sign-in in Community Home' })).not.toBeInTheDocument()
   mocks.request.mockResolvedValue({ events: [], timeZone: 'UTC', authenticated: true })
-  fireEvent.click(screen.getByRole('button', { name: 'Refresh' }))
+  fireEvent.click(screen.getByRole('button', { name: 'Try again' }))
   await waitFor(() => expect(screen.queryByText('Could not reach the Community server.')).not.toBeInTheDocument())
   expect(mocks.join).not.toHaveBeenCalled()
 })
