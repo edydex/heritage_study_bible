@@ -151,9 +151,10 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
   - `verify-word-links.py --owner claude --since e286657d` passes: all five
     translations rebuild identically, and the ownership check is clean.
   - `node --test tests/*.test.mjs`: 159 of 159. `npx vitest run`: 518 of 518.
-- **Second batch, `claude/hebrew-uxlc` (`9f669520`): the Hebrew base text
-  corrected from UXLC 2.6** (owner's request, 2026-11-30). It is built on top
-  of the BSB batch above, so merge that first.
+- **Separate batch, `claude/hebrew-uxlc` (`8b83f054`): the Hebrew base text
+  corrected from UXLC 2.6** (owner's request, 2026-11-30), plus a 36-entry
+  variant-layer pilot and proposal (`docs/hebrew-variants/`, for the owner's
+  decision). It is built on the BSB batch `1008cc83`, which you have merged.
   - The OSHB words, ids, lemmas and morphology stay as pinned. The written
     text of 4,982 words is corrected from the Unicode/XML Leningrad Codex 2.6
     (tanach.us): accents, vowels, maqqef and 5 consonants. The generator also
