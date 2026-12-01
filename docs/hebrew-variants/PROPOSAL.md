@@ -191,8 +191,22 @@ BSB USFM (`engbsb_usfm.zip`, sha256 `75ca91d5…`) and writes two things:
 
 The BSB notes reach 28 of the pilot's 31 verses. The three without a BSB note
 are Genesis 2:2, Deuteronomy 32:15 and Isaiah 40:6, where BSB prints "I said"
-without a note. So the first pass is a strong start but not complete; the
-review adds a recall check (below).
+without a note. But the pilot's places were chosen because they are well
+known, so this overstates coverage.
+
+**Recall check (1 December 2026).** 40 random Old Testament chapters were read
+on BibleGateway's five-version pages (ESV, NIV, NRSVUE, CSB, NET). In 32
+verses at least one of the five prints a Dead Sea Scroll, Septuagint or
+Samaritan reading in its text; the BSB notes cover 9 of them (about 30%).
+Another 47 verses have such a reading only in a footnote, mostly NET's
+text-critical notes; the BSB notes cover 3. The pages were cut at about
+40,000 characters, so most NRSVUE, CSB and NET rows came from the fetch
+tool's summary, not the page text; the numbers are an estimate, not a count.
+Scaled to the whole Old Testament, that suggests roughly 700–800 verses where
+at least one of the five prints another witness's reading, so the BSB first
+pass is about a third of the layer. Of the pilot's 19 places where the
+majority prints the other reading, NRSVUE prints 16 and BSB notes all 19, so
+BSB and NRSVUE together would have found all of them.
 
 **Display (a request to Codex):**
 
