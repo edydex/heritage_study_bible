@@ -30,8 +30,8 @@ id.
 
 The reader is Codex's code. This section is a request, not an implementation.
 
-1. **Marker.** Where a variant has a toggle (item 4), put a superscript
-   witness letter after the last affected word:
+1. **Marker.** Put a superscript witness letter after the last affected word
+   (a quiet one where there is no toggle; see item 4):
    Q, G or S, combined when several witnesses agree (for example `QG`). For an
    addition, put it after `afterWordId`. When the addition opens the next verse,
    put it at the start of that verse (`beforeWordId`; Deuteronomy 32:15,
@@ -53,8 +53,10 @@ The reader is Codex's code. This section is a request, not an implementation.
    its default is the `preferred` reading: the reading most of ESV, NIV,
    NRSVUE, CSB and NET print in their text. BSB is shown but not counted.
    Records whose preferred reading is Masoretic (16 in the pilot) stay in the
-   data, because a recount or a `uhtDecision` can change them; they get no
-   toggle (see open question 8).
+   data, because a recount or a `uhtDecision` can change them. They get no
+   toggle, only a quiet marker (owner's decision, 1 December 2026): smaller
+   and lighter than a toggle marker, it opens the same panel, which shows the
+   Masoretic reading as preferred and the other readings as noted.
    - A Q or S reading with recorded Hebrew may replace the Masoretic words.
      Mark the replacement visibly.
    - A G reading is always shown in Greek with an English gloss, beside the
@@ -183,7 +185,7 @@ the Bible as a whole.
    in the panel?
 7. How should Ukrainian Heritage Translation decisions be recorded and
    reviewed (`uhtDecision`)?
-8. Where the Masoretic reading is preferred but translations footnote another
-   (for example Isaiah 53:11 "light", printed by NIV and CSB), should the
-   reader show nothing, or a quiet marker that opens the panel without a
-   toggle?
+8. Answered 1 December 2026: where the Masoretic reading is preferred but
+   translations print or footnote another (for example Isaiah 53:11 "light",
+   printed by NIV and CSB), the reader shows a quiet marker that opens the
+   panel, with no toggle.
