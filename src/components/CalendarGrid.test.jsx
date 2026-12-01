@@ -71,3 +71,11 @@ it('keeps loaded months while paging, shows one loading notice over the days, an
     clock.mockRestore()
   }
 })
+
+it('sizes the month heading by every month of the year in the chosen language, without reading them aloud', () => {
+  const { container } = render(<CalendarGrid month="2026-12" onMonthChange={vi.fn()} locale="ru-RU" />)
+  expect(screen.getByRole('heading', { level: 3 })).toHaveAccessibleName('декабрь 2026 г.')
+  const sizes = [...container.querySelectorAll('.church-calendar__month-size')]
+  expect(sizes.map(size => size.getAttribute('aria-hidden'))).toEqual(Array(12).fill('true'))
+  expect(sizes.map(size => size.textContent)).toContain('сентябрь 2026 г.')
+})
