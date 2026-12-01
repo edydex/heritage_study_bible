@@ -295,6 +295,9 @@ Genesis 49:10 rule). Notes: `docs/hebrew-variants/reviews/pack-04.md`.
 Later packs, with the places where most of the five print the other reading
 (notes in `docs/hebrew-variants/reviews/pack-NN.md`):
 
+- **Pack 05, Ruth 2 to 1 Samuel 10:** 39 records, 2 dropped; 11 places, among
+  them Ruth 4:4 ("you"), 1 Samuel 3:13 (all five) and three places in 2:33.
+
 - **Pack 06, 1 Samuel 12–20:** 35 records, 2 dropped; 10 places, among them
   12:11 (Barak) and 13:20 ("sickle"), both printed by all five. 15:5
   ("ambush") is not a variant: the Masoretic form itself reads "lay in wait".
