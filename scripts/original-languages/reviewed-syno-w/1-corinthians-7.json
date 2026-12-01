@@ -2913,17 +2913,6 @@
       "groups": [
         {
           "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "и",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -3101,6 +3090,12 @@
         },
         {
           "tokens": [
+            14
+          ],
+          "reason": "Actual καί opens the closing sentence; Russian begins that sentence with Так and no conjunction."
+        },
+        {
+          "tokens": [
             5,
             10,
             17
@@ -3118,6 +3113,11 @@
           "text": "Господь",
           "occurrence": 0,
           "reason": "Printed TR names Lord for calling; actual N1904 names God."
+        },
+        {
+          "text": "и",
+          "occurrence": 0,
+          "reason": "Russian joins the two each-as clauses, which have no conjunction in N1904 or printed TR."
         }
       ]
     },
