@@ -794,10 +794,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "чтобы",
+              "occurrence": 0
+            },
+            {
               "text": "не",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "μή \"lest\" is rendered \"чтобы … не\"."
         },
         {
           "sourceTokens": [
@@ -856,6 +861,7 @@
         },
         {
           "sourceTokens": [
+            19,
             20
           ],
           "targetPhrases": [
@@ -863,7 +869,8 @@
               "text": "тщетным",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The idiom εἰς κενόν \"in vain\" is rendered by the predicate adjective."
         },
         {
           "sourceTokens": [
@@ -948,12 +955,6 @@
         },
         {
           "tokens": [
-            19
-          ],
-          "reason": "The actual result predicate has a preposition. Russian uses a predicate adjective in the instrumental."
-        },
-        {
-          "tokens": [
             9,
             16,
             22
@@ -966,11 +967,6 @@
           "text": "о",
           "occurrence": 0,
           "reason": "The actual knowing verb takes a direct object. Russian makes the topic overt."
-        },
-        {
-          "text": "чтобы",
-          "occurrence": 0,
-          "reason": "Russian gives the later apprehension clause an overt conjunction. Actual Greek gives the negative with the indefinite manner word."
         },
         {
           "text": "не",
@@ -1607,23 +1603,22 @@
             }
           ],
           "note": "The actual first-person plural live verb is expressed by a Russian adjective with the same overt subject."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             3
           ],
-          "reason": "The actual ἐάν introduces a conditional standing clause. Russian expresses that subordinate clause with a temporal connector."
+          "targetPhrases": [
+            {
+              "text": "когда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Conditional ἐάν \"if\" is rendered temporally \"when\"."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "когда",
-          "occurrence": 0,
-          "reason": "Russian marks the clause as temporal. Both compared Greek printings use the conditional connector ἐάν."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "3:9": {
       "sourceText": "τίνα γὰρ εὐχαριστίαν δυνάμεθα τῷ Θεῷ ἀνταποδοῦναι περὶ ὑμῶν ἐπὶ πάσῃ τῇ χαρᾷ ᾗ χαίρομεν δι’ ὑμᾶς ἔμπροσθεν τοῦ Θεοῦ ἡμῶν,",

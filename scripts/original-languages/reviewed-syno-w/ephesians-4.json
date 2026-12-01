@@ -3381,16 +3381,36 @@
             }
           ],
           "note": "Actual aorist passive were taught, while Russian expresses learning by the same people as a reflexive verb."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0,
             1
           ],
-          "reason": "The actual conditional if indeed introduces the hearing clause. Synodal makes it causal."
-        },
+          "targetPhrases": [
+            {
+              "text": "потому что",
+              "occurrence": 0
+            }
+          ],
+          "note": "εἴ γε \"if indeed\", a condition taken as true, is rendered causally \"because\".",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                0
+              ],
+              "targetPhrases": [
+                {
+                  "text": "потому что",
+                  "occurrence": 0
+                }
+              ],
+              "note": "The conditional εἰ heads the unit."
+            }
+          ]
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             9
@@ -3405,11 +3425,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "потому что",
-          "occurrence": 0,
-          "reason": "Russian explicitly gives a causal relation, while both compared Greek texts have a conditional phrase."
-        },
         {
           "text": "о",
           "occurrence": 0,

@@ -268,11 +268,11 @@
               "occurrence": 0
             }
           ],
-          "note": "The first actual adjective in 3:3 is displayed at the end of Russian 3:2.",
           "sourceReference": {
             "chapter": 3,
             "verse": 3
-          }
+          },
+          "note": "The first actual adjective in 3:3 is displayed at the end of Russian 3:2."
         }
       ],
       "unmappedSource": [
@@ -2255,15 +2255,26 @@
             }
           ],
           "note": "The actual participle is expressed as the finite modal of the same things."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Притом же",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί adding a second ground is rendered \"moreover\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            0,
             1
           ],
-          "reason": "The Greek links this clause with and that. Russian gives it an independent transitional opening."
+          "reason": "Russian makes the clause independent, so ὅτι \"that\" has no Russian word."
         },
         {
           "tokens": [
@@ -2278,13 +2289,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Притом же",
-          "occurrence": 0,
-          "reason": "Russian gives an explicitly additive transition with a particle. Greek coordinates the content with καὶ ὅτι."
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:16": {
       "sourceText": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν, πρὸς ἐλεγμόν, πρὸς ἐπανόρθωσιν, πρὸς παιδείαν τὴν ἐν δικαιοσύνῃ,",

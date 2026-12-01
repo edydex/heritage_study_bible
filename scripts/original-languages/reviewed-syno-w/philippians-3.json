@@ -1879,16 +1879,36 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0,
             1
           ],
-          "reason": "Actual Greek is conditional and tentative, if somehow. Russian introduces a plain purpose clause."
-        },
+          "targetPhrases": [
+            {
+              "text": "чтобы",
+              "occurrence": 0
+            }
+          ],
+          "note": "εἴ πως \"if somehow\", expressing a hope, is rendered as plain purpose.",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                0
+              ],
+              "targetPhrases": [
+                {
+                  "text": "чтобы",
+                  "occurrence": 0
+                }
+              ],
+              "note": "The conditional εἰ heads the unit."
+            }
+          ]
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             3
@@ -1909,13 +1929,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "чтобы",
-          "occurrence": 0,
-          "reason": "Russian uses a purpose connector where the actual Greek has εἴ πως."
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:12": {
       "sourceText": "οὐχ ὅτι ἤδη ἔλαβον ἢ ἤδη τετελείωμαι, διώκω δὲ εἰ καὶ καταλάβω, ἐφ’ ᾧ καὶ κατελήμφθην ὑπὸ Χριστοῦ Ἰησοῦ.",
@@ -3452,15 +3466,21 @@
             }
           ],
           "note": "Actual first-person plural waiting predicate supplies the overt Russian subject."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "же",
+              "occurrence": 0
+            }
+          ],
+          "note": "Explanatory γάρ is rendered by the transitional particle же."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Greek has an explanatory conjunction. Russian uses a transitional particle."
-        },
         {
           "tokens": [
             6
@@ -3475,11 +3495,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "же",
-          "occurrence": 0,
-          "reason": "Russian uses a transitional particle in place of the Greek explanatory connector."
-        },
         {
           "text": "нашего",
           "occurrence": 0,

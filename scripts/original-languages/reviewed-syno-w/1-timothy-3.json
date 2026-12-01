@@ -258,15 +258,21 @@
             }
           ],
           "note": "Actual κόσμιος names orderly or respectable behavior. Russian expresses that quality in благочинен."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Но",
+              "occurrence": 0
+            }
+          ],
+          "note": "Inferential οὖν is rendered adversatively."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The actual connective οὖν is inferential. Russian opens this verse with an adversative."
-        },
         {
           "tokens": [
             2
@@ -275,11 +281,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Но",
-          "occurrence": 0,
-          "reason": "Russian writes an adversative where both retained Greek printings have an inferential connective."
-        },
         {
           "text": "честен",
           "occurrence": 0,
@@ -633,26 +634,47 @@
           ],
           "targetPhrases": [
             {
-              "text": "будет ли пещись",
+              "text": "будет",
+              "occurrence": 0
+            },
+            {
+              "text": "пещись",
               "occurrence": 0
             }
           ],
-          "note": "Actual future nonactive third-singular provides the Russian future and caring predicate; Russian makes the question overt with ли."
+          "note": "Actual future nonactive third-singular provides the Russian future caring predicate."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "ибо",
+              "occurrence": 0
+            }
+          ],
+          "note": "δέ opening the parenthesis is rendered as explanatory \"for\"."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "ли",
+              "occurrence": 0
+            }
+          ],
+          "note": "The rhetorical \"how will he care?\" is rendered as a yes-no question with ли."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            0,
-            1
+            0
           ],
-          "reason": "The actual conditional and connective open a question. Russian gives an explanatory introduction with a correlative construction."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "The actual interrogative asks how the care will happen. Russian instead asks whether with ли."
+          "reason": "The conditional εἰ is absorbed in the Russian generalizing relative clause кто … тот."
         },
         {
           "tokens": [
@@ -662,11 +684,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "ибо",
-          "occurrence": 0,
-          "reason": "Russian adds a causal or explanatory connective to the correlative sentence."
-        },
         {
           "text": "тот",
           "occurrence": 0,

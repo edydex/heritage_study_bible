@@ -4256,15 +4256,21 @@
               "note": "Actual honor/value noun belongs to the negated phrase."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "только",
+              "occurrence": 0
+            }
+          ],
+          "note": "μέν without a following δέ implies that the wisdom is only apparent, which Russian states with \"только\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "The Greek contrast particle is not separately expressed by the Russian restrictive adverb."
-        },
         {
           "tokens": [
             8
@@ -4278,13 +4284,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "только",
-          "occurrence": 0,
-          "reason": "The Russian restriction is supplied. The printed Greek has μέν and does not have a word meaning only here."
-        }
-      ]
+      "unmappedTarget": []
     }
   }
 }
