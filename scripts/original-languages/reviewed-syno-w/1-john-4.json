@@ -1329,6 +1329,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "По",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐκ τούτου \"from this\" is rendered \"по сему\", \"by this\"."
         }
       ],
       "unmappedSource": [
@@ -1338,12 +1350,6 @@
             13
           ],
           "reason": "Actual copulas are implicit in the Russian origin predicates."
-        },
-        {
-          "tokens": [
-            20
-          ],
-          "reason": "The Greek source preposition is expressed with Russian evidential по."
         },
         {
           "tokens": [
@@ -1364,11 +1370,6 @@
           "text": "тот",
           "occurrence": 0,
           "reason": "Russian supplies a correlative before its second listening predicate."
-        },
-        {
-          "text": "По",
-          "occurrence": 0,
-          "reason": "Russian marks the evidence with по. Greek uses a source preposition."
         }
       ]
     },
@@ -1906,15 +1907,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "к",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν ἡμῖν \"in our case\" is rendered as the direction of the love, \"toward us\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual ἐν places love in or among us. Russian uses an explicit direction toward us."
-        },
         {
           "tokens": [
             3,
@@ -1928,11 +1935,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "к",
-          "occurrence": 0,
-          "reason": "Russian expresses direction toward us. Actual Greek uses ἐν."
-        },
         {
           "text": "мы",
           "occurrence": 0,
@@ -3375,15 +3377,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "к",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν ἡμῖν is rendered as the direction of the love, \"toward us\", as in 4:9."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "Actual ἐν is relationally in or among. Russian expresses direction toward us."
-        },
         {
           "tokens": [
             32
@@ -3404,11 +3412,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "к",
-          "occurrence": 0,
-          "reason": "Russian writes direction toward us where actual Greek has ἐν."
-        },
         {
           "text": "в нее",
           "occurrence": 0,
@@ -3588,28 +3591,72 @@
               "note": "Select the actual completion verb."
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0,
             1
           ],
-          "reason": "The actual opening in-this expression is deictic. Russian instead uses an explicit degree expression."
+          "targetPhrases": [
+            {
+              "text": "до того",
+              "occurrence": 0
+            }
+          ],
+          "note": "Ἐν τούτῳ, pointing ahead to the ἵνα clause, is rendered as the degree correlative \"до того\".",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                1
+              ],
+              "targetPhrases": [
+                {
+                  "text": "того",
+                  "occurrence": 0
+                }
+              ],
+              "note": "The demonstrative pointing to the ἵνα clause."
+            }
+          ]
         },
         {
-          "tokens": [
+          "sourceTokens": [
             5
           ],
-          "reason": "Greek has with us. Russian writes in us in the completion clause."
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "μεθ’ ἡμῶν \"with us\" is rendered \"in us\"."
         },
         {
-          "tokens": [
+          "sourceTokens": [
             7
           ],
-          "reason": "Actual Greek introduces confidence with a purpose conjunction. Russian gives it as the resulting degree clause."
+          "targetPhrases": [
+            {
+              "text": "что",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ἵνα clause is rendered as the result clause of до того."
         },
+        {
+          "sourceTokens": [
+            21
+          ],
+          "targetPhrases": [
+            {
+              "text": "поступаем",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"We are\" (as he is) is rendered as conduct, \"we act\"."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             18
@@ -3630,12 +3677,6 @@
         },
         {
           "tokens": [
-            21
-          ],
-          "reason": "Actual first-person plural being is replaced by a Russian doing or conduct predicate."
-        },
-        {
-          "tokens": [
             3,
             11,
             13,
@@ -3646,29 +3687,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "до того",
-          "occurrence": 0,
-          "reason": "Russian introduces degree. The actual opening has in this."
-        },
-        {
-          "text": "в",
-          "occurrence": 0,
-          "reason": "Russian writes in us. Greek has with us."
-        },
-        {
-          "text": "что",
-          "occurrence": 0,
-          "reason": "Russian gives a result clause under the degree expression. Greek writes a purpose conjunction."
-        },
-        {
           "text": "мы",
           "occurrence": 0,
           "reason": "Russian explicitly writes the subject of having confidence. Actual written we belongs to the later comparison."
-        },
-        {
-          "text": "поступаем",
-          "occurrence": 0,
-          "reason": "Russian predicates conduct where actual Greek predicates being."
         }
       ]
     },

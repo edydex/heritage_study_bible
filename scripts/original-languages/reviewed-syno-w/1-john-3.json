@@ -475,48 +475,50 @@
             }
           ],
           "note": "The Greek temporal adverb includes the negative expressed separately in Russian."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             4
           ],
-          "reason": "Russian has a zero copula in the initial statement of present status."
+          "targetPhrases": [
+            {
+              "text": "мы",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula ἐσμεν has a zero copula in Russian; its first person plural survives in мы."
         },
         {
-          "tokens": [
+          "sourceTokens": [
             5
           ],
-          "reason": "Greek coordinates with an additive connector. Russian uses an adversative marker."
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "Additive καί is rendered adversatively, \"but\"."
         },
         {
-          "tokens": [
+          "sourceTokens": [
             12
           ],
-          "reason": "Both compared Greek witnesses use a conditional particle. Russian expresses the introduction with when."
+          "targetPhrases": [
+            {
+              "text": "когда",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐάν with the subjunctive here has the sense \"when\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "мы",
-          "occurrence": 0,
-          "reason": "Russian explicitly writes the subject of its initial nominal clause."
-        },
-        {
-          "text": "но",
-          "occurrence": 0,
-          "reason": "Russian marks contrast with an adversative. Greek uses addition."
-        },
         {
           "text": "только",
           "occurrence": 0,
-          "reason": "Russian adds a limiting particle to the knowledge statement."
-        },
-        {
-          "text": "когда",
-          "occurrence": 0,
-          "reason": "Russian expresses the subordinate event temporally. Actual N1904 introduces it conditionally."
+          "reason": "Russian только follows printed TR οἴδαμεν δέ \"but we know\"; N1904 has no connective here."
         },
         {
           "text": "Он",
@@ -3511,6 +3513,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "Additive καί is rendered adversatively, \"but\"."
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 1
+            }
+          ],
+          "note": "\"Having need\" is rendered \"in need\", as Luke 3:11 renders ἔχων by у."
         }
       ],
       "unmappedSource": [
@@ -3519,18 +3545,6 @@
             2
           ],
           "reason": "The actual indefinite particle contributes to the general relative without a separately written Russian counterpart."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Greek links the having and seeing predicates by an additive. Russian introduces contrast."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "Greek gives the brother an actual having participle with need. Russian uses the locative in need."
         },
         {
           "tokens": [
@@ -3555,16 +3569,6 @@
           "text": "в",
           "occurrence": 0,
           "reason": "Russian puts the world noun after a location preposition. It is genitive in the actual worldly means phrase."
-        },
-        {
-          "text": "но",
-          "occurrence": 0,
-          "reason": "Russian uses contrast before seeing. The actual connective is additive."
-        },
-        {
-          "text": "в",
-          "occurrence": 1,
-          "reason": "Russian uses a preposition with need, instead of the source participle having."
         }
       ]
     },

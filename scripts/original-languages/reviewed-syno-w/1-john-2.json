@@ -1000,6 +1000,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "из",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν τούτῳ \"by this\" is rendered \"из сего\", as in 1 John 2:3."
+        },
+        {
+          "sourceTokens": [
+            21
+          ],
+          "targetPhrases": [
+            {
+              "text": "мы",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula ἐσμεν has a zero copula in Russian; its first person plural survives in мы."
         }
       ],
       "unmappedSource": [
@@ -1011,18 +1035,6 @@
         },
         {
           "tokens": [
-            15
-          ],
-          "reason": "The evidential expression has actual in this, where Russian uses from this."
-        },
-        {
-          "tokens": [
-            21
-          ],
-          "reason": "The actual first-person plural copula is implicit in the Russian present-tense locative clause."
-        },
-        {
-          "tokens": [
             5,
             10,
             12
@@ -1030,18 +1042,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "из",
-          "occurrence": 0,
-          "reason": "Russian expresses an evidential origin. Greek writes in."
-        },
-        {
-          "text": "мы",
-          "occurrence": 0,
-          "reason": "Russian expresses the subject of its present locative clause as a pronoun."
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:6": {
       "sourceText": "ὁ λέγων ἐν αὐτῷ μένειν ὀφείλει καθὼς ἐκεῖνος περιεπάτησεν καὶ αὐτὸς οὕτως περιπατεῖν.",
@@ -4134,21 +4135,33 @@
               "note": "Select the final actual first-person pronoun."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "и через то",
+              "occurrence": 0
+            }
+          ],
+          "note": "Purpose ἵνα is rendered as a consequence, \"and thereby\"."
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "открылось",
+              "occurrence": 0
+            }
+          ],
+          "note": "The personal passive \"they might be made manifest\" is rendered impersonally, \"it was revealed\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "The actual purpose marker introduces being made evident. Russian recasts this as a consequence after the added departure clause."
-        },
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "Actual N1904 gives a third-person plural passive of being made visible. Russian uses an impersonal singular disclosure clause."
-        },
         {
           "tokens": [
             22
@@ -4181,16 +4194,6 @@
           "text": "они вышли",
           "occurrence": 0,
           "reason": "Russian repeats the earlier departure. The actual Greek does not repeat the departure verb here."
-        },
-        {
-          "text": "и через то",
-          "occurrence": 0,
-          "reason": "Russian makes the connection to the disclosure clause consequential."
-        },
-        {
-          "text": "открылось",
-          "occurrence": 0,
-          "reason": "Russian uses a singular impersonal disclosure predicate. The Greek makes the people the plural grammatical subject of its passive predicate."
         }
       ]
     },
@@ -4274,15 +4277,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Впрочем",
+              "occurrence": 0
+            }
+          ],
+          "note": "Clause-opening καί is rendered adversatively, \"however\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual καί opens the clause additively. The Russian opens with an adversative transition."
-        },
         {
           "tokens": [
             9
@@ -4297,11 +4306,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Впрочем",
-          "occurrence": 0,
-          "reason": "Russian uses an adversative transition. Actual Greek has additive καί."
-        },
         {
           "text": "все",
           "occurrence": 0,
@@ -6047,28 +6051,46 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0,
             1
           ],
-          "reason": "The actual opening combines and and now. Russian uses an inference marker in this position."
+          "targetPhrases": [
+            {
+              "text": "Итак",
+              "occurrence": 0
+            }
+          ],
+          "note": "Καὶ νῦν \"and now\" is rendered as the inference \"итак\", as in Acts 7:34."
         },
         {
-          "tokens": [
+          "sourceTokens": [
             7
           ],
-          "reason": "Actual N1904 prints if. The printed TR and Russian use when."
+          "targetPhrases": [
+            {
+              "text": "когда",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐάν with the subjunctive has the sense \"when\"; printed TR reads ὅταν."
         },
         {
-          "tokens": [
+          "sourceTokens": [
             14
           ],
-          "reason": "Greek gives the source or separation relation after the shame verb. Russian uses before in the presence of the person."
-        },
+          "targetPhrases": [
+            {
+              "text": "пред",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀπ’ αὐτοῦ \"(shrink) from him\" is rendered \"before Him\"."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             17
@@ -6078,24 +6100,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "Итак",
-          "occurrence": 0,
-          "reason": "Russian opens with an inference marker. Both compared Greek witnesses write and now."
-        },
-        {
-          "text": "когда",
-          "occurrence": 0,
-          "reason": "The Russian when corresponds to the printed TR. Actual N1904 prints if."
-        },
-        {
           "text": "Он",
           "occurrence": 0,
           "reason": "Russian expresses the participant in the appearing verb as a pronoun."
-        },
-        {
-          "text": "пред",
-          "occurrence": 0,
-          "reason": "Russian places the shame before him, using a different relation than the actual Greek from."
         }
       ]
     },
