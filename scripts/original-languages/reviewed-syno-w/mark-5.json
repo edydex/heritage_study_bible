@@ -811,6 +811,19 @@
             }
           ],
           "note": "The actually printed preposition and all form the temporal expression throughout."
+        },
+        {
+          "sourceTokens": [
+            16,
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "бился о",
+              "occurrence": 0
+            }
+          ],
+          "note": "κατακόπτων ἑαυτόν \"cutting himself\" (with stones) is rendered by the reflexive \"бился о\" \"beat himself against\" (the stones)."
         }
       ],
       "unmappedSource": [
@@ -834,13 +847,6 @@
         },
         {
           "tokens": [
-            16,
-            17
-          ],
-          "reason": "Actual verb and reflexive describe cutting himself with stones. Russian describes striking himself against stones."
-        },
-        {
-          "tokens": [
             7,
             11
           ],
@@ -852,11 +858,6 @@
           "text": "он",
           "occurrence": 0,
           "reason": "Russian gives an overt subject."
-        },
-        {
-          "text": "бился о",
-          "occurrence": 0,
-          "reason": "Russian depicts the impact against stones. Actual Greek has a cutting predicate with the stones in the dative."
         }
       ]
     },
@@ -2359,18 +2360,6 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "свиней",
-              "occurrence": 0
-            }
-          ],
-          "note": "Actual αὐτούς resumes the same animal object. Russian names it overtly as printed TR does."
         }
       ],
       "unmappedSource": [
@@ -2388,6 +2377,12 @@
             19
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
+        },
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "N1904 has the pronoun αὐτούς \"them\"; Russian свиней follows printed TR τοὺς χοίρους (KJV \"they that fed the swine\")."
         }
       ],
       "unmappedTarget": [
@@ -2395,6 +2390,11 @@
           "text": "жители",
           "occurrence": 0,
           "reason": "Russian supplies an overt subject for the plural coming to see."
+        },
+        {
+          "text": "свиней",
+          "occurrence": 0,
+          "reason": "Russian names the swine as printed TR τοὺς χοίρους does, where N1904 has the pronoun αὐτούς."
         }
       ]
     },
@@ -4272,9 +4272,21 @@
                   "occurrence": 0
                 }
               ],
-              "note": "Select the actual flow noun."
+              "note": "ῥύσει \"flow\" is the head of the compound."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "страдала",
+              "occurrence": 0
+            }
+          ],
+          "note": "οὖσα ἐν ῥύσει \"being in a flow\" is rendered \"страдала кровотечением\" \"suffered from a flow\", as in Luke 8:43."
         }
       ],
       "unmappedSource": [
@@ -4286,10 +4298,9 @@
         },
         {
           "tokens": [
-            2,
             3
           ],
-          "reason": "Actual being with a condition is rendered by a Russian finite suffering construction."
+          "reason": "The preposition ἐν has no Russian word; Russian uses the instrumental кровотечением."
         }
       ],
       "unmappedTarget": [
@@ -4299,9 +4310,9 @@
           "reason": "Printed TR gives a singular indefinite word with woman. Actual N1904 lacks it."
         },
         {
-          "text": "которая страдала",
+          "text": "которая",
           "occurrence": 0,
-          "reason": "Russian adds a finite relative condition clause. Actual N1904 has being with a prepositional condition phrase."
+          "reason": "Russian turns the participle into a relative clause."
         }
       ]
     },
