@@ -1736,6 +1736,42 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί joining \"is one\" and \"has many members\" is rendered contrastively."
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 0
+            }
+          ],
+          "note": "Transitional δέ is rendered by и."
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "хотя",
+              "occurrence": 0
+            }
+          ],
+          "note": "The concessive participle \"being (many)\" is rendered by a хотя clause with zero copula."
         }
       ],
       "unmappedSource": [
@@ -1744,24 +1780,6 @@
             5
           ],
           "reason": "First actual copula is omitted in Russian."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "Actual conjunction is additive. Russian uses but to contrast the one body with many members."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "Actual transition follows all. Russian introduces this part with an additive coordinator."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "The being participle is implicit in the concessive Russian nominal phrase."
         },
         {
           "tokens": [
@@ -1775,24 +1793,19 @@
       ],
       "unmappedTarget": [
         {
-          "text": "но",
+          "text": "их",
           "occurrence": 0,
-          "reason": "Russian contrasts one body and its many members explicitly."
+          "reason": "Russian adds a resumptive pronoun inside the concessive clause."
         },
         {
           "text": "и",
-          "occurrence": 0,
-          "reason": "Russian introduces the all-members clause with and; there is a transition δέ in actual Greek."
+          "occurrence": 1,
+          "reason": "Russian adds an emphatic particle inside the concessive clause."
         },
         {
           "text": "одного",
           "occurrence": 0,
           "reason": "Printed TR repeats the one adjective with the body genitive. Actual N1904 does not."
-        },
-        {
-          "text": "хотя их и",
-          "occurrence": 0,
-          "reason": "Russian expresses an overt concessive subordinate frame and pronoun for the actual participial clause."
         }
       ]
     },
@@ -2312,28 +2325,57 @@
             }
           ],
           "note": "Actual second negation in the outcome is the first plain Russian negative there."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "я",
+              "occurrence": 1
+            }
+          ],
+          "note": "Zero copula of \"I am not a hand\"; its first person survives in я."
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "к",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐκ \"of (the body)\" is rendered by к after принадлежать."
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "к",
+              "occurrence": 1
+            }
+          ],
+          "note": "ἐκ \"of (the body)\" is rendered by к after принадлежать."
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "неужели",
+              "occurrence": 0
+            }
+          ],
+          "note": "The outer negation that denies the conclusion is rendered as a rhetorical question expecting denial."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "Actual first-person copula with the body member is omitted in Russian."
-        },
-        {
-          "tokens": [
-            10,
-            18
-          ],
-          "reason": "The two actual ἐκ origins become Russian goal-marked complements under belong."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "Actual opening interrogative negative introduces the whole outcome question. Russian marks rhetorical surprise instead."
-        },
         {
           "tokens": [
             2,
@@ -2350,29 +2392,9 @@
           "reason": "Russian names each first-person subject overtly."
         },
         {
-          "text": "к",
-          "occurrence": 0,
-          "reason": "Russian introduces the group belonging to with к. Greek predicate uses ἐκ."
-        },
-        {
-          "text": "я",
-          "occurrence": 1,
-          "reason": "Russian names each first-person subject overtly."
-        },
-        {
-          "text": "к",
-          "occurrence": 1,
-          "reason": "Russian introduces the group belonging to with к. Greek predicate uses ἐκ."
-        },
-        {
           "text": "то",
           "occurrence": 0,
           "reason": "Russian gives a consequent marker."
-        },
-        {
-          "text": "неужели",
-          "occurrence": 0,
-          "reason": "Russian marks the rhetorical question with a separate particle."
         },
         {
           "text": "она",
@@ -2544,28 +2566,57 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "я",
+              "occurrence": 1
+            }
+          ],
+          "note": "Zero copula of \"I am not an eye\"; its first person survives in я."
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "к",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐκ \"of (the body)\" is rendered by к after принадлежать."
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "к",
+              "occurrence": 1
+            }
+          ],
+          "note": "ἐκ \"of (the body)\" is rendered by к after принадлежать."
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "неужели",
+              "occurrence": 0
+            }
+          ],
+          "note": "The outer negation that denies the conclusion is rendered as a rhetorical question expecting denial."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual first-person copula with the body member is omitted in Russian."
-        },
-        {
-          "tokens": [
-            11,
-            19
-          ],
-          "reason": "The two actual ἐκ origins become Russian goal-marked complements under belong."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "Actual opening interrogative negative introduces the whole outcome question. Russian marks rhetorical surprise instead."
-        },
         {
           "tokens": [
             3,
@@ -2582,29 +2633,9 @@
           "reason": "Russian names each first-person subject overtly."
         },
         {
-          "text": "к",
-          "occurrence": 0,
-          "reason": "Russian introduces the group belonging to with к. Greek predicate uses ἐκ."
-        },
-        {
-          "text": "я",
-          "occurrence": 1,
-          "reason": "Russian names each first-person subject overtly."
-        },
-        {
-          "text": "к",
-          "occurrence": 1,
-          "reason": "Russian introduces the group belonging to with к. Greek predicate uses ἐκ."
-        },
-        {
           "text": "то",
           "occurrence": 0,
           "reason": "Russian gives a consequent marker."
-        },
-        {
-          "text": "неужели",
-          "occurrence": 0,
-          "reason": "Russian marks the rhetorical question with a separate particle."
         },
         {
           "text": "оно",
@@ -4334,40 +4365,41 @@
             }
           ],
           "note": "Actual individually is expressed with a Russian adverb."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "И",
+              "occurrence": 0
+            }
+          ],
+          "note": "Transitional δέ is rendered by и."
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "а",
+              "occurrence": 0
+            }
+          ],
+          "note": "Additive καί is rendered contrastively by а."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1
-          ],
-          "reason": "Actual δέ makes a transition. Russian introduces the clause additively."
-        },
-        {
-          "tokens": [
             2
           ],
           "reason": "Actual second-person copula is omitted in both Russian nominal predications."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual additive joins the second predication. Russian uses an adversative."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "И",
-          "occurrence": 0,
-          "reason": "Russian introduces the participants using and."
-        },
-        {
-          "text": "а",
-          "occurrence": 0,
-          "reason": "Russian contrasts the second predication with the first."
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:28": {
       "sourceText": "Καὶ οὓς μὲν ἔθετο ὁ Θεὸς ἐν τῇ ἐκκλησίᾳ πρῶτον ἀποστόλους, δεύτερον προφήτας, τρίτον διδασκάλους, ἔπειτα δυνάμεις, ἔπειτα χαρίσματα ἰαμάτων, ἀντιλήμψεις, κυβερνήσεις, γένη γλωσσῶν.",
