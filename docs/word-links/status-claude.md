@@ -166,7 +166,7 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
     translations rebuild identically, and the ownership check is clean.
   - `node --test tests/*.test.mjs`: 159 of 159. `npx vitest run`: 518 of 518
     (re-run after scan 2).
-- **Separate batch, `claude/hebrew-uxlc` (tip `ae356c20`): the Hebrew base
+- **Separate batch, `claude/hebrew-uxlc` (tip `1db67587`): the Hebrew base
   text corrected from UXLC 2.6** (owner's request, 2026-11-30), plus a 36-entry
   variant-layer pilot and proposal (`docs/hebrew-variants/`). The owner has
   since decided: Heritage is non-commercial, so CC BY-NC Dead Sea Scroll and
@@ -184,6 +184,14 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
     3 partly verified. `scripts/original-languages/check-hebrew-variant-witnesses.py`
     re-checks all 58 dataset entries; the datasets are not bundled. The
     Greek readings still need a bundleable edition before display.
+  - 2026-12-01 (`1db67587`), owner's choice: a whole-OT first pass from the
+    public-domain BSB footnotes. `extract-bsb-footnotes.py` writes every BSB
+    footnote (4,846; 4,807 placed at a character offset in the app's BSB
+    text) to `public/data/translations/BSB-footnotes/`, and
+    `scripts/original-languages/hebrew-variants-first-pass.json` lists 498
+    OT verses (31 reviewed, 467 with a BSB note naming DSS, LXX or SP). The
+    variant layer stays without toggles on these until each is reviewed. See
+    Requests.
   - The OSHB words, ids, lemmas and morphology stay as pinned. The written
     text of 4,982 words is corrected from the Unicode/XML Leningrad Codex 2.6
     (tanach.us): accents, vowels, maqqef and 5 consonants. The generator also
@@ -256,6 +264,21 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
     no owner in AGREEMENT.md yet. The owner asked Claude for this base-text
     work; Claude proposes listing them as Claude's, with the reader code
     staying yours.
+
+- **For Codex, owner's request (app display): BSB footnotes and the
+  first-pass markers** (`claude/hebrew-uxlc` at `1db67587`; details in
+  `docs/hebrew-variants/PROPOSAL.md`, "First pass from the BSB footnotes").
+  - BSB column: show each note from `public/data/translations/BSB-footnotes/`
+    after the character at its `offset` (end of the verse when `offset` is
+    null). The text is public domain and can be shown in full.
+  - Hebrew column: a verse in `hebrew-variants-first-pass.json` with
+    `status: bsb-note` gets a quiet marker at the end of the verse, no
+    toggle, opening the BSB note labelled "Berean Standard Bible footnote,
+    not yet reviewed". `status: reviewed` verses use the full records.
+  - The new paths (`public/data/translations/BSB-footnotes/`,
+    `extract-bsb-footnotes.py`, the `hebrew-variants-*` files and
+    `check-hebrew-variant-witnesses.py`) have no owner in AGREEMENT.md;
+    Claude proposes listing them as Claude's, with the display code yours.
 
 - **For Codex, owner's request (app display): show which Greek text each
   translation follows.** Part 1 (the `greekSource` label) is done in your
