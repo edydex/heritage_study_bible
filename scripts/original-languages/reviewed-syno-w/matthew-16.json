@@ -4004,6 +4004,30 @@
             }
           ],
           "note": "Actual double negative emphatically denies this prospective event."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "милостив",
+              "occurrence": 0
+            }
+          ],
+          "note": "The verbless wish ἵλεώς σοι (\"[God be] merciful to you\") is rendered as a request that Jesus be merciful to himself."
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "Себе",
+              "occurrence": 0
+            }
+          ],
+          "note": "σοι is rendered reflexively, since Russian makes Jesus the one showing mercy."
         }
       ],
       "unmappedSource": [
@@ -4015,13 +4039,6 @@
         },
         {
           "tokens": [
-            9,
-            10
-          ],
-          "reason": "Actual idiom invokes mercy on the addressee to avert the event. God is understood as the one showing mercy, without an overt written actor."
-        },
-        {
-          "tokens": [
             3
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
@@ -4029,9 +4046,14 @@
       ],
       "unmappedTarget": [
         {
-          "text": "будь милостив к Себе",
+          "text": "будь",
           "occurrence": 0,
-          "reason": "Russian uses a direct imperative asking the addressee to show mercy to himself. Actual ἵλεώς σοι gives him as recipient of invoked mercy without that imperative or reflexive role."
+          "reason": "Russian supplies an imperative copula; actual ἵλεώς σοι is verbless."
+        },
+        {
+          "text": "к",
+          "occurrence": 0,
+          "reason": "Russian needs a preposition after милостив for the actual dative σοι."
         }
       ]
     },

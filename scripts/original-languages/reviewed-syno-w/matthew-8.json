@@ -3405,22 +3405,22 @@
             }
           ],
           "note": "Russian marks the same open range of places with two particles."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0
           ],
-          "reason": "Actual uses καί. Exact Russian makes the sequence explicit with then."
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative καί is rendered \"then\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian supplies this local grammatical element. Actual Greek has no separate counterpart at this position."
-        },
         {
           "text": "я",
           "occurrence": 0,
@@ -4387,22 +4387,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0
           ],
-          "reason": "Actual additive opens the sentence. Russian instead gives then."
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative καί is rendered \"then\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian supplies this local grammatical element. Actual Greek has no separate counterpart at this position."
-        },
         {
           "text": "к Нему",
           "occurrence": 0,
@@ -5802,15 +5802,20 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "И",
+              "occurrence": 1
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual δέ marks narrative transition. Russian begins the sequence with another additive."
-        },
         {
           "tokens": [
             9,
@@ -5826,11 +5831,6 @@
         {
           "text": "Он",
           "occurrence": 0,
-          "reason": "Russian supplies this local grammatical element. Actual Greek has no separate counterpart at this position."
-        },
-        {
-          "text": "И",
-          "occurrence": 1,
           "reason": "Russian supplies this local grammatical element. Actual Greek has no separate counterpart at this position."
         },
         {
