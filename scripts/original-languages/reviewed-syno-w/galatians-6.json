@@ -194,10 +194,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "чтобы",
+              "occurrence": 0
+            },
+            {
               "text": "не",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "μή \"lest\" is rendered \"чтобы … не\"."
         },
         {
           "sourceTokens": [
@@ -255,11 +260,6 @@
           "text": "за",
           "occurrence": 0,
           "reason": "Russian supplies the preposition with watching. The source reflexive object is accusative."
-        },
-        {
-          "text": "чтобы",
-          "occurrence": 0,
-          "reason": "Russian supplies a conjunction introducing the negative passive infinitive."
         }
       ]
     },
@@ -1586,15 +1586,26 @@
             }
           ],
           "note": "Actual first-person singular aorist of writing has an overt subject in Russian."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "как много",
+              "occurrence": 0
+            }
+          ],
+          "note": "πηλίκοις \"how large\" (letters) is rendered as the amount written, \"как много\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1,
             3
           ],
-          "reason": "Actual dative adjective and writing noun describe the size of the written letters. Russian instead describes how much was written."
+          "reason": "The letters noun has no Russian word; Russian turns the size of the letters into the amount written."
         },
         {
           "tokens": [
@@ -1603,13 +1614,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "как много",
-          "occurrence": 0,
-          "reason": "Russian gives the quantity of writing. Actual πηλίκοις modifies the dative letters noun and expresses size."
-        }
-      ]
+      "unmappedTarget": []
     },
     "6:12": {
       "sourceText": "Ὅσοι θέλουσιν εὐπροσωπῆσαι ἐν σαρκί, οὗτοι ἀναγκάζουσιν ὑμᾶς περιτέμνεσθαι, μόνον ἵνα τῷ σταυρῷ τοῦ Χριστοῦ μὴ διώκωνται.",
@@ -1746,6 +1751,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "хвалиться",
+              "occurrence": 0
+            }
+          ],
+          "note": "εὐπροσωπῆσαι \"to make a good showing\" is rendered \"хвалиться\" (to boast)."
         }
       ],
       "unmappedSource": [
@@ -1754,12 +1771,6 @@
             0
           ],
           "reason": "Actual correlative pronoun introduces the people who want to make a good showing. Russian expresses this through its substantival participle."
-        },
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual active infinitive means to make a good appearance or impression. Russian describes boasting."
         },
         {
           "tokens": [
@@ -1776,11 +1787,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "хвалиться",
-          "occurrence": 0,
-          "reason": "Russian names boasting. Actual εὐπροσωπῆσαι is making a good impression or showing."
-        },
         {
           "text": "для того",
           "occurrence": 0,
@@ -2197,15 +2203,21 @@
               "note": "Actual relative pronoun."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "желаю",
+              "occurrence": 0
+            }
+          ],
+          "note": "The optative μὴ γένοιτο \"may it never be\" is rendered as the speaker's wish, \"не желаю\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "Actual third-singular optative with negation gives an emphatic repudiation. Russian instead makes wishing an explicit first-person predicate."
-        },
         {
           "tokens": [
             7
@@ -2221,11 +2233,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "желаю",
-          "occurrence": 0,
-          "reason": "Russian explicitly names first-person wishing. Actual γένοιτο expresses the repudiated event rather than a wish verb."
-        },
         {
           "text": "для",
           "occurrence": 0,

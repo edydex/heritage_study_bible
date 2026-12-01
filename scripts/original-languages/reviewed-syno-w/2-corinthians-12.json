@@ -2484,6 +2484,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "оказались",
+              "occurrence": 0
+            }
+          ],
+          "note": "κατειργάσθη \"were performed\" is rendered \"оказались\" (proved evident)."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "перед",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν ὑμῖν \"among you\" is rendered \"перед вами\" (before you)."
         }
       ],
       "unmappedSource": [
@@ -2492,18 +2516,6 @@
             1
           ],
           "reason": "Actual first-member particle is not separately rendered in Russian."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual passive event says the signs were wrought. Russian expresses that they appeared or proved evident, a different predicate."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "Actual marks the addressees as the group among whom the signs were wrought. Russian marks them as witnesses before whom they appeared."
         },
         {
           "tokens": [
@@ -2526,18 +2538,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "оказались",
-          "occurrence": 0,
-          "reason": "Russian gives appeared or proved evident. Actual passive states were wrought or performed."
-        },
-        {
-          "text": "перед",
-          "occurrence": 0,
-          "reason": "Russian places the signs before the addressees. Actual places the event among them."
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:13": {
       "sourceText": "τί γάρ ἐστιν ὃ ἡσσώθητε ὑπὲρ τὰς λοιπὰς ἐκκλησίας, εἰ μὴ ὅτι αὐτὸς ἐγὼ οὐ κατενάρκησα ὑμῶν; χαρίσασθέ μοι τὴν ἀδικίαν ταύτην.",
@@ -3393,6 +3394,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "вас",
+              "occurrence": 1
+            }
+          ],
+          "note": "The object ὑμᾶς is rendered as the source, \"с вас\"."
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "брал",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἔλαβον \"I caught (you)\" is rendered as taking from you."
         }
       ],
       "unmappedSource": [
@@ -3401,18 +3426,6 @@
             1
           ],
           "reason": "Actual opens with a transition connector. Russian adds no separate corresponding word."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "Actual gives the addressees as those caught or taken. Exact Russian says taking from them, with the addressees as the source."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "Actual writes taking or catching the people themselves. Russian describes taking from those people."
         }
       ],
       "unmappedTarget": [
@@ -3427,9 +3440,9 @@
           "reason": "Russian intensifies its subject without a separately written actual emphatic reflexive."
         },
         {
-          "text": "брал с вас",
+          "text": "с",
           "occurrence": 0,
-          "reason": "Russian describes taking from the addressees. Actual makes those addressees the thing caught."
+          "reason": "Russian marks the addressees as the source of the taking."
         }
       ]
     },
