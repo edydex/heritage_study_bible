@@ -2,8 +2,8 @@
 
 ## Claimed now
 
-- **UKRK-R New Testament.** Matthew, Titus, Galatians, Ephesians, Philippians and both Timothy letters are complete; now authoring and reviewing Hebrews.
-- The installed UKRK New Testament has 7,955 displayed verses. Review covers 4,525 displayed verses across 151 chapters. Of those, 4,512 have a linked Greek phrase. The remaining 3,430 displayed verses still need review.
+- **UKRK-R New Testament.** Matthew, Titus, Galatians, Ephesians, Philippians and both Timothy letters are complete; now finishing Hebrews and authoring Revelation.
+- The installed UKRK New Testament has 7,955 displayed verses. Review covers 4,695 displayed verses across 160 chapters. Of those, 4,682 have a linked Greek phrase. The remaining 3,260 displayed verses still need review.
 
 ## Done
 
@@ -47,6 +47,8 @@
 - 2026-11-30: completed Galatians 5–6, Ephesians 4–6, and Philippians 1–4 (236 additional displayed verses; one explicit source-only row). Independently checked reciprocal Phil 1:16–17 reversal, 2:7–8 boundary and 3:20–21 merged Ukrainian verse, preserving physical Greek identities. 19 independently checked new retained content spans; genuine substitutions/gaps remain explicitly documented.
 
 - 2026-11-30: completed 1 and 2 Timothy (196 additional displayed verses). Independently reviewed all physical occurrences, including real textual replacements (1 Tim 3:16, 4:10; 2 Tim 2:14,19) as separate source/target gaps, and 18 verified retained spans.
+
+- 2026-11-30: accepted Hebrews 1–9 (170 additional displayed verses and 10 verified retained spans). Separate exact-source author and independent semantic reviewer receipts are pinned; all prior reviewed links preserved.
 
 ## Ready to merge
 
