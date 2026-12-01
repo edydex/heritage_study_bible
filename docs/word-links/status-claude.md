@@ -171,6 +171,39 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 
 ## Requests
 
+- **For Codex, owner's request (app display): show which Greek text each
+  translation follows.** The Original/Word Study view always shows N1904, a
+  critical text. Only BSB follows a critical text; the other four follow the
+  Textus Receptus (TR). Five test verses in the installed texts confirm it:
+
+  | Verse | Critical (N1904, BSB) | TR (LSV, KJV, SYNO-W, UKRK) |
+  |---|---|---|
+  | Matthew 6:13 | no closing doxology | "for Yours is the kingdom …" |
+  | Acts 8:37 | verse absent | eunuch's confession present |
+  | 1 John 5:7 | "three that testify" | "in heaven: the Father, the Word …" |
+  | Revelation 8:7 | "a third of the earth was burned up" | clause absent |
+  | Revelation 22:19 | "tree of life" | "book of life" |
+
+  Suggested:
+  1. A `greekSource` field per translation in `src/data/translations.js`
+     (BSB: critical text; LSV, KJV, SYNO-W, UKRK: Textus Receptus), shown as a
+     short label in the translation info and the Word Study header, e.g.
+     "Greek shown: Nestle 1904 (critical text). This translation follows the
+     Textus Receptus, so some words differ."
+  2. In the Original view, show N1904 words that the translation's own Greek
+     lacks as dimmed or bracketed, with "Not in the Greek text this
+     translation follows" (today they look merely untranslated). The reviews
+     already record each case: LSV in `sourceNotes` reasons (e.g. all six
+     words of Revelation 8:7's clause), UKRK in your textual-difference spans,
+     SYNO-W in its source reasons. If you want a structured flag instead of
+     reading reasons, name the field and Claude will add it to the LSV and
+     SYNO-W reviews (that needs a small `compile-reviewed-links.py` change,
+     which is shared, so your OK first).
+  - LSV already prints TR-only passages in double brackets (Acts 8:37,
+    1 John 5:7).
+  - The owner plans to align UKRK with critical-text references later; the
+    label is for context until then.
+
 - **For Codex, `src/services/wordStudyTranslations.test.js` (line 83):**
   - The test uses Matthew 18:27 as BSB's unlinked δοῦλος ("servant")
     occurrence. The reviewed BSB now links τοῦ δούλου ἐκείνου to "His"
