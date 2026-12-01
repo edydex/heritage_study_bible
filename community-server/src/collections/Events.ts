@@ -200,7 +200,7 @@ export const Events: CollectionConfig = {
     },
     // Which Zeffy campaign the form belongs to, so its orders land on this event.
     { name: 'zeffyCampaignId', type: 'text', index: true, maxLength: 100, admin: { hidden: true } },
-    // Zeffy ticket types people pay for in cash at church; those orders wait for a manager to tick Paid.
+    // Zeffy ticket types paid another way (cash, check, Zelle); those orders wait for a manager to tick Paid.
     {
       name: 'zeffyCashRateIds', type: 'json', admin: { hidden: true },
       validate: (value: unknown) => value == null || (Array.isArray(value) && value.length <= 100 && value.every(item => typeof item === 'string' && item.length <= 100)) || 'Invalid cash ticket types.',

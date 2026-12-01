@@ -62,7 +62,7 @@ export type ZeffyCampaign = { id: string; title?: string; url?: string; type?: s
 /** Payment notes we write ourselves; anything else was typed by a church manager and is kept. */
 export const ZEFFY_NOTES = {
   card: 'Paid on Zeffy',
-  cash: 'Pays cash at church',
+  cash: 'Pays another way (cash, check or Zelle)',
   pending: 'Zeffy payment still processing',
   free: 'No payment needed',
   refunded: 'Refunded on Zeffy',

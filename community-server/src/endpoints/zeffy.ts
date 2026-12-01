@@ -134,7 +134,7 @@ export async function zeffyCampaignsResponse(req: PayloadRequest, options: Optio
   } catch (error) { return failure(req, error, 'Zeffy campaigns failed') }
 }
 
-/** One form's ticket types, to choose which ones are paid in cash at church. */
+/** One form's ticket types, to choose which ones are paid outside Zeffy (cash, check, Zelle). */
 export async function zeffyCampaignResponse(req: PayloadRequest, options: Options = {}) {
   try {
     const { denied, apiKey } = await apiKeyFor(req)

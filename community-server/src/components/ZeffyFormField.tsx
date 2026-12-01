@@ -18,7 +18,7 @@ async function getJson(path: string) {
 }
 
 // An event's Zeffy form: pick one of the church's forms (or paste a link), and mark
-// which ticket types are paid in cash at church. Orders then land in Sign-ups.
+// which ticket types are paid another way (cash, check, Zelle). Orders then land in Sign-ups.
 export default function ZeffyFormField({ path, readOnly }: TextFieldClientProps) {
   const t = useWorkspaceText()
   const { value: url, setValue: setUrl } = useField<string | null>({ path })
@@ -100,8 +100,8 @@ export default function ZeffyFormField({ path, readOnly }: TextFieldClientProps)
         {!form.embedUrl && ` · ${t('Zeffy cannot show this kind of form inside a page, so the event page links to it instead.')}`}
       </p>}
       {form && connected && rates && rates.some(rate => !rate.addOn) && <fieldset className="heritage-registration-settings__body">
-        <h4>{t('Paid in cash at church')}</h4>
-        <p className="heritage-registration-settings__hint">{t('Tick the ticket types people pay for in cash. Those sign-ups stay unpaid until you tick Paid; card orders arrive already paid.')}</p>
+        <h4>{t('Paid outside Zeffy')}</h4>
+        <p className="heritage-registration-settings__hint">{t('Tick the ticket types people pay for another way, such as cash, check or Zelle. Those sign-ups stay unpaid until you tick Paid; card orders arrive already paid.')}</p>
         {rates.filter(rate => !rate.addOn).map(rate => <label key={rate.id} className="heritage-registration-settings__inline">
           <input type="checkbox" disabled={readOnly} checked={Array.isArray(cashIds) && cashIds.includes(rate.id)} onChange={event => toggleCash(rate.id, event.target.checked)} />
           {rate.title} · {rate.amount ? formatMoney(rate.amount, rate.currency) : t('Free')}
