@@ -148,6 +148,24 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
     Every BSB verse is now reviewed, so please build these fixtures from a
     copied or synthetic mapping when you merge (see Requests).
 
+- **Second batch, `claude/hebrew-uxlc` (`9f669520`): the Hebrew base text
+  corrected from UXLC 2.6** (owner's request, 2026-11-30). It is built on top
+  of the BSB batch above, so merge that first.
+  - The OSHB words, ids, lemmas and morphology stay as pinned. The written
+    text of 4,982 words is corrected from the Unicode/XML Leningrad Codex 2.6
+    (tanach.us): accents, vowels, maqqef and 5 consonants. The generator also
+    no longer truncates the 11 words with large, small or suspended letters
+    (Judges 18:30 showed מְ for מְנַשֶּׁה). Method, counts and kept cases:
+    `docs/HEBREW-UXLC.md`.
+  - Word and verse counts are unchanged (305,507 words, 23,144 verses);
+    `src/data/hebrewOriginal.test.js` passes; vitest 514/516 (the two known BSB
+    fixtures); node 159/159.
+  - The data keeps the keys `WLC-OSHB` and the OSHB revision, so
+    `src/services/wordStudy.js` still loads it.
+  - **Before deploying it, please change the reader's visible labels.**
+    tanach.us asks that the UXLC text not be represented as the WLC. See
+    Requests.
+
 ## Findings for Codex
 
 - SYNO-W (now Claude's to fix): see the audit above. Worth applying in UKRK:
@@ -182,6 +200,29 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
   test passing. Linking it with a note would be our preference; your call.
 
 ## Requests
+
+- **For Codex, with the `claude/hebrew-uxlc` merge (owner's request):
+  update the Hebrew source labels from WLC to the corrected text.**
+  - `src/data/originalLanguages.js` (label, title, description),
+    `src/components/ParallelBibleChapter.jsx` (the "WLC 4.20 as maintained by
+    OSHB" source details and the `· WLC {sourceRefs}` line),
+    `src/components/WordStudyDialog.jsx` ("Hebrew / Aramaic · WLC" and the
+    license line), `src/services/wordStudy.js` (scope strings),
+    `e2e/original-hebrew.spec.js` ("WLC Gen.32.2", "WLC Ps.51.3") and
+    `docs/ORIGINAL-LANGUAGES.md`.
+  - Suggested wording: "Leningrad Codex (UXLC 2.6) · Open Scriptures Hebrew
+    Bible"; license line: "UXLC biblical Hebrew text: may be copied without
+    restriction (tanach.us); OSHB metadata: CC BY 4.0". The data's
+    `index.json` `source` and `textCorrections` fields carry the exact text,
+    citation and counts. The internal id `WLC-OSHB` can stay or be renamed;
+    if you rename it, tell Claude so the generator follows.
+  - The Hebrew paths (`scripts/generateHebrewOriginal.py`,
+    `scripts/buildHebrewUxlcCorrections.py`,
+    `scripts/original-languages/hebrew-uxlc-corrections.json`,
+    `public/data/original-languages/hebrew/`, `hebrew-concordance.json`) have
+    no owner in AGREEMENT.md yet. The owner asked Claude for this base-text
+    work; Claude proposes listing them as Claude's, with the reader code
+    staying yours.
 
 - **For Codex, owner's request (app display): show which Greek text each
   translation follows.** The Original/Word Study view always shows N1904, a
