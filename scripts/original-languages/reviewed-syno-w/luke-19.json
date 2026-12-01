@@ -117,10 +117,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "человек",
+              "text": "некто",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The presentational ἀνήρ \"a man\" named Zacchaeus is rendered by the indefinite некто, as in Luke 23:50."
         },
         {
           "sourceTokens": [
@@ -208,9 +209,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "некто",
+          "text": "человек",
           "occurrence": 0,
-          "reason": "Russian makes this local frame explicit without a separately printed actual Greek word."
+          "reason": "Russian supplies a head noun for богатый; the Greek says καὶ αὐτὸς πλούσιος \"and he rich\" without a noun."
         }
       ]
     },
@@ -1796,7 +1797,7 @@
               "occurrence": 0
             }
           ],
-          "note": "Actual about-to/intended occurrence predicate is rendered by Russian должно. It remains the actual mello lexeme, not an impersonally necessary dei word."
+          "note": "μέλλει \"is about to\" (appear) is rendered \"должно\" \"is to\"."
         }
       ],
       "unmappedSource": [
@@ -2866,10 +2867,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "управление",
+              "text": "в управление",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "ἐξουσίαν \"authority\" is rendered \"в управление\" \"into (your) management\"."
         },
         {
           "sourceTokens": [
@@ -2908,30 +2910,44 @@
             }
           ],
           "note": "Actual second-person becoming form gives the explicit Russian subject and past being wording; no independent Greek personal pronoun is printed."
+        },
+        {
+          "sourceTokens": [
+            11,
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "возьми",
+              "occurrence": 0
+            }
+          ],
+          "note": "The periphrastic imperative ἴσθι … ἔχων \"be having\" (authority) is rendered \"возьми\" \"take\" (into management).",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                13
+              ],
+              "targetPhrases": [
+                {
+                  "text": "возьми",
+                  "occurrence": 0
+                }
+              ],
+              "note": "ἔχων \"having\" is the lexical head."
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            11,
-            13,
             14
           ],
-          "reason": "Actual commands be-having authority over cities; Russian commands taking cities into management. The be/have imperative frame and over relation are not given an invented Greek taking verb."
+          "reason": "ἐπάνω \"over\" has no Russian word; the cities become the object of возьми."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "возьми",
-          "occurrence": 0,
-          "reason": "Russian taking-command frame differs from actual be-having; the real authority noun owns управление separately."
-        },
-        {
-          "text": "в",
-          "occurrence": 1,
-          "reason": "Russian uses into management with the taking imperative; actual has be-having authority over cities."
-        }
-      ]
+      "unmappedTarget": []
     },
     "19:18": {
       "sourceText": "καὶ ἦλθεν ὁ δεύτερος λέγων Ἡ μνᾶ σου, κύριε, ἐποίησεν πέντε μνᾶς.",
@@ -4602,7 +4618,19 @@
               "occurrence": 0
             }
           ],
-          "note": "Actual is the slaughter/slay compound in this command, rendered by Russian избейте; no generic Greek beating verb is substituted."
+          "note": "κατασφάξατε \"slaughter\" is rendered \"избейте\" \"slay\"."
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "которые",
+              "occurrence": 0
+            }
+          ],
+          "note": "The article of the participle τοὺς μὴ θελήσαντας \"those who did not want\" is rendered by the relative которые."
         }
       ],
       "unmappedSource": [
@@ -4610,22 +4638,16 @@
           "tokens": [
             16
           ],
-          "reason": "Actual repeats the enemies as an accusative object of slaying. Russian leaves that second object implicit; the earlier тех remains its real demonstrative."
+          "reason": "Actual repeats the enemies as an accusative object of slaying. Russian leaves that second object implicit."
         },
         {
           "tokens": [
-            1,
-            5
+            1
           ],
-          "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
+          "reason": "This printed Greek article is unexpressed in the local Russian noun phrase."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "которые",
-          "occurrence": 0,
-          "reason": "Russian makes this local frame explicit without a separately printed actual Greek word."
-        },
         {
           "text": "чтобы",
           "occurrence": 0,
