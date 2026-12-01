@@ -2500,22 +2500,34 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             1,
             3
           ],
-          "reason": "Actual imperative says make paths for the feet. Russian directs the hearers to walk."
+          "targetPhrases": [
+            {
+              "text": "ходите",
+              "occurrence": 0
+            }
+          ],
+          "note": "τροχιὰς … ποιεῖτε \"make paths\" (straight, for your feet) is rendered \"walk\" (straight)."
         },
         {
-          "tokens": [
+          "sourceTokens": [
             12
           ],
-          "reason": "Actual aorist passive subjunctive is to be healed. Russian describes becoming corrected or straightened."
-        },
+          "targetPhrases": [
+            {
+              "text": "исправилось",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἰαθῇ \"be healed\" is rendered \"be set right\"."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             4,
@@ -2524,18 +2536,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "ходите",
-          "occurrence": 0,
-          "reason": "Russian uses a walking imperative rather than actual making paths."
-        },
-        {
-          "text": "исправилось",
-          "occurrence": 0,
-          "reason": "Russian describes becoming corrected. Actual Greek uses the healing verb."
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:14": {
       "sourceText": "Εἰρήνην διώκετε μετὰ πάντων, καὶ τὸν ἁγιασμόν, οὗ χωρὶς οὐδεὶς ὄψεται τὸν Κύριον,",
@@ -3279,6 +3280,31 @@
             }
           ],
           "note": "Actual second-person plural perfect has present force as a state of knowing."
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "переменить мыслей",
+              "occurrence": 0
+            }
+          ],
+          "note": "μετανοίας \"of repentance, change of mind\" is rendered as the verb phrase \"to change the mind\"."
+        },
+        {
+          "sourceTokens": [
+            12,
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "мог",
+              "occurrence": 0
+            }
+          ],
+          "note": "τόπον … εὗρεν \"found (no) place\", that is, opportunity, is rendered \"could (not)\"."
         }
       ],
       "unmappedSource": [
@@ -3287,14 +3313,6 @@
             3
           ],
           "reason": "Actual even intensifies the temporal connector without a separate Russian word."
-        },
-        {
-          "tokens": [
-            10,
-            12,
-            14
-          ],
-          "reason": "Actual Greek says he found no place for a change of mind. Russian supplies another person and a different ability predicate."
         },
         {
           "tokens": [
@@ -3321,9 +3339,9 @@
           "reason": "Russian states the person rejected overtly."
         },
         {
-          "text": "мог переменить мыслей отца",
+          "text": "отца",
           "occurrence": 0,
-          "reason": "Russian specifies inability to change the father’s mind. Actual Greek supplies neither that possessor nor an ability verb."
+          "reason": "Russian specifies whose mind is meant, the father’s; neither Greek text names him."
         },
         {
           "text": "и",

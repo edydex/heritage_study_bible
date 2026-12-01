@@ -916,15 +916,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "найти",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἔχωσι \"they might have\" (grounds) to accuse is rendered \"to find\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "Actual says have grounds or opportunity to accuse. Russian describes finding something for the accusation."
-        },
         {
           "tokens": [
             9,
@@ -936,9 +942,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "найти что-нибудь",
+          "text": "что-нибудь",
           "occurrence": 0,
-          "reason": "Russian gives a predicate of finding an indefinite thing. Actual has a present subjunctive of having."
+          "reason": "Russian supplies an indefinite object for найти; the Greek has no object, only the infinitive κατηγορεῖν after ἔχωσι."
         },
         {
           "text": "к",
@@ -5568,13 +5574,24 @@
             }
           ],
           "note": "Single actual negative indefinite gives both Russian negative-concord positions."
+        },
+        {
+          "sourceTokens": [
+            26
+          ],
+          "targetPhrases": [
+            {
+              "text": "так",
+              "occurrence": 0
+            }
+          ],
+          "note": "ταῦτα \"these things\", which resumes the \"as\" clause, is rendered by the correlative \"so\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            14,
-            26
+            14
           ],
           "reason": "The printed Greek constituent is implicit in the corresponding Russian construction."
         },
@@ -5607,11 +5624,6 @@
         {
           "text": "что",
           "occurrence": 1,
-          "reason": "Russian states this grammatical constituent separately. There is no separately printed counterpart at this position."
-        },
-        {
-          "text": "так",
-          "occurrence": 0,
           "reason": "Russian states this grammatical constituent separately. There is no separately printed counterpart at this position."
         },
         {
@@ -8729,28 +8741,45 @@
             }
           ],
           "note": "The actual neuter genitive pronoun refers back to what was spoken as falsehood. Russian spells out the noun rather than repeating a pronoun."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Ваш",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὑμεῖς \"you\", the subject of \"are from the father\", becomes the possessor \"your\" of the father."
+        },
+        {
+          "sourceTokens": [
+            42
+          ],
+          "targetPhrases": [
+            {
+              "text": "он",
+              "occurrence": 1
+            }
+          ],
+          "note": "The copula ἐστίν has a zero copula in Russian; its third person survives in он."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            0,
             1,
             6
           ],
-          "reason": "Actual addresses you as the subject of an origin clause from the father. Russian recasts the father as the subject of a zero-copula predicate."
+          "reason": "The origin phrase \"are from\" has no Russian counterpart; Russian recasts the father as the subject of a zero-copula predicate."
         },
         {
           "tokens": [
             36
           ],
           "reason": "Actual gives a source relation from what is one’s own. Russian makes that the direct object of speaking."
-        },
-        {
-          "tokens": [
-            42
-          ],
-          "reason": "The printed Greek constituent is implicit in the corresponding Russian construction."
         },
         {
           "tokens": [
@@ -8768,11 +8797,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "Ваш",
-          "occurrence": 0,
-          "reason": "Russian gives a separate possessor on father. Actual describes the addressees as originating from the father and has no written possessor on this noun."
-        },
-        {
           "text": "вы",
           "occurrence": 0,
           "reason": "Russian states this grammatical constituent separately. There is no separately printed counterpart at this position."
@@ -8780,11 +8804,6 @@
         {
           "text": "он",
           "occurrence": 0,
-          "reason": "Russian states this grammatical constituent separately. There is no separately printed counterpart at this position."
-        },
-        {
-          "text": "он",
-          "occurrence": 1,
           "reason": "Russian states this grammatical constituent separately. There is no separately printed counterpart at this position."
         }
       ]
