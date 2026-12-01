@@ -3293,21 +3293,38 @@
             }
           ],
           "note": "Actual first-person imperfect having/holding predicate gives Russian keeping with its explicit subject; no independent Greek I pronoun is printed."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "третий",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὁ ἕτερος \"the other\" servant is rendered \"третий\", the third to report."
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "завернув",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀποκειμένην \"laid away\" (in a cloth) is rendered \"wrapped\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            0,
-            2
+            0
           ],
-          "reason": "Russian supplies finite-clause coordination and calls the next servant third, while actual writes another rather than an ordinal third adjective."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "Actual describes the mina being laid away or stored; Russian names the wrapping action. Storage state and wrapping are not forced into one verb lookup."
+          "reason": "Russian omits the opening coordinator; its и joins the coming and the saying."
         },
         {
           "tokens": [
@@ -3319,19 +3336,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "третий",
-          "occurrence": 0,
-          "reason": "Actual has another, not a third ordinal adjective."
-        },
-        {
           "text": "и",
           "occurrence": 0,
           "reason": "Russian makes this local frame explicit without a separately printed actual Greek word."
-        },
-        {
-          "text": "завернув",
-          "occurrence": 0,
-          "reason": "Russian names wrapping in the cloth, while actual has the stored/laid-away participle."
         }
       ]
     },
@@ -3964,21 +3971,31 @@
           ],
           "targetPhrases": [
             {
+              "text": "чтобы",
+              "occurrence": 0
+            },
+            {
               "text": "я",
               "occurrence": 0
             }
           ],
-          "note": "Actual conjunction-I crasis supplies the explicit Russian subject; the conjunction is implicit in the Russian subordinate framing."
-        }
-      ],
-      "unmappedSource": [
+          "note": "κἀγώ \"and I\" is rendered \"чтобы я\", its καί read as purpose."
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             8,
             9
           ],
-          "reason": "Actual gives the money onto a banking table; Russian gives it into turnover/business activity. The explicit table/bank noun is not converted into a turnover noun."
-        },
+          "targetPhrases": [
+            {
+              "text": "в оборот",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπὶ τράπεζαν \"on the (bankers') table\" is rendered idiomatically \"в оборот\", into circulation."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             14
@@ -3992,18 +4009,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "в оборот",
-          "occurrence": 0,
-          "reason": "Russian business-circulation phrase differs from the actual banking table destination noun."
-        },
-        {
-          "text": "чтобы",
-          "occurrence": 0,
-          "reason": "Russian makes this local frame explicit without a separately printed actual Greek word."
-        }
-      ]
+      "unmappedTarget": []
     },
     "19:24": {
       "sourceText": "καὶ τοῖς παρεστῶσιν εἶπεν Ἄρατε ἀπ’ αὐτοῦ τὴν μνᾶν καὶ δότε τῷ τὰς δέκα μνᾶς ἔχοντι.",
@@ -7053,6 +7059,18 @@
             }
           ],
           "note": "Actual knowing form is aorist active indicative second singular, not a Greek subjunctive inferred from Russian conditional wording."
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "что",
+              "occurrence": 0
+            }
+          ],
+          "note": "The substantivizing article τά \"the things (for peace)\" is rendered \"что\"."
         }
       ],
       "unmappedSource": [
@@ -7064,8 +7082,7 @@
         },
         {
           "tokens": [
-            5,
-            10
+            5
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
@@ -7087,9 +7104,9 @@
           "reason": "Printed TR writes an additional emphatic constituent; actual has no separate counterpart of this at-least word here."
         },
         {
-          "text": "что служит",
+          "text": "служит",
           "occurrence": 0,
-          "reason": "Russian expands the nominal peace-related expression into a relative plus finite serving/contributing frame; no actual Greek serving verb is printed."
+          "reason": "Russian expands the nominal peace-related expression with a finite serving verb; no actual Greek serving verb is printed."
         },
         {
           "text": "и",

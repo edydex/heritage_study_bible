@@ -2938,17 +2938,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "не",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
@@ -3001,15 +2990,42 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative δέ is rendered \"тогда\"."
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "не",
+              "occurrence": 0
+            },
+            {
+              "text": "ли",
+              "occurrence": 0
+            }
+          ],
+          "note": "The question negator οὐχ is rendered by the Russian negative question \"не ... ли\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            0,
-            1
+            0
           ],
-          "reason": "Actual begins with a replying participle and connective. Russian gives a time transition and the main saying predicate."
+          "reason": "Actual replying participle has no separate Russian counterpart beside the main saying verb."
         },
         {
           "tokens": [
@@ -3020,18 +3036,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian expresses this local grammatical element without a separate written actual Greek counterpart."
-        },
-        {
-          "text": "ли",
-          "occurrence": 0,
-          "reason": "Russian expresses this local grammatical element without a separate written actual Greek counterpart."
-        }
-      ]
+      "unmappedTarget": []
     },
     "17:18": {
       "sourceText": "οὐχ εὑρέθησαν ὑποστρέψαντες δοῦναι δόξαν τῷ Θεῷ εἰ μὴ ὁ ἀλλογενὴς οὗτος;",
