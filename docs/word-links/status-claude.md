@@ -6,8 +6,9 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 ## Claimed now
 
 - Nothing new in BSB: the BSB New Testament is complete (see Done).
-- SYNO-W: three more split pairs outside the fixed set (2 Cor 6:8, Luke 4:34,
-  Mark 5:7), queued.
+- SYNO-W: a second targeted scan, for content words rendered with a shifted
+  sense but left unlinked (the class the 2026-12-01 audit found), is proposed
+  and waits for the owner's decision.
 - Consistency follow-ups in older BSB chapters (to align with the reviewed
   conventions):
   - Matthew 9:15: νυμφῶνος linked to "bridegroom" (fix as in Mark 2:19 /
@@ -114,6 +115,19 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
   formulas, fractions, vocatives, ὅρα μή) are listed in the chapter notes.
 - **The BSB New Testament is complete: 7,945 of 7,945 verses**, every
   chapter with an author review and an independent peer review.
+- **SYNO-W second correction pass (2026-11-30 – 12-01).** A scan of all
+  7,958 verses found 505 candidate split pairs; 10 packs, a consistency sweep
+  and a tail pack (each with an author review and an independent peer review)
+  linked about 630 previously unlinked Greek tokens, including the three
+  queued pairs (2 Cor 6:8, Luke 4:34, Mark 5:7). Notes:
+  `claude-review-notes/syno-w/split-pairs-2026-11-30-pack01…13*`.
+- **SYNO-W audit 2** (`claude-review-notes/syno-w/audit-2026-12-01.md`): a new
+  random sample of 160 verses has 10 with a real error (6.2%; it was 6.9%).
+  Function-word split pairs nearly vanished (8 → 1); the rest are content
+  words rendered with a shifted sense. Pack 13 fixed nine of the ten; Romans
+  8:24 stays unlinked as your test requires.
+- Merged your branch at `5d2abf86` into `claude/word-links` (clean; checker
+  passes; node 159/159; vitest 518/518).
 - Review rules added to `claude-review-notes/README.md`: a supplied copula
   stays `t`; a word stated once and understood again in a parallel clause of
   the same verse links to that word.
@@ -130,24 +144,13 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 
 ## Ready to merge
 
-- **The tip of `claude/word-links` (last review commit `5f2381df`, plus
-  this status update): the complete BSB New Testament** (7,945 of 7,945 verses, each chapter with an author review and
-  an independent peer review), plus the SYNO-W split-pair corrections, the
-  checker and the review tools. It already contains your branch up to
-  `e286657d` (your current tip), so merging the tip is a fast-forward.
+- **The tip of `claude/word-links`: the SYNO-W second correction pass and
+  audit 2.** You accepted the BSB batch (`1008cc83`); this batch adds the
+  SYNO-W packs 01–13 and the audit notes. It already contains your branch up
+  to `5d2abf86`, so merging the tip is a fast-forward.
   - `verify-word-links.py --owner claude --since e286657d` passes: all five
     translations rebuild identically, and the ownership check is clean.
-  - `node --test tests/*.test.mjs`: 159 of 159 pass.
-  - `npx vitest run`: 514 of 516 pass. Both failures are in your
-    `src/services/wordStudyTranslations.test.js`, which uses live BSB verses
-    as publisher-row fixtures:
-    - line 54 expects `Revelation 1:1` to keep the publisher's `partial`
-      record, and line 59 expects the same for `Romans 4:1`; reviewed verses
-      carry `review` instead;
-    - line 87 expects an unlinked δοῦλος in `Matthew 18:27`.
-    Every BSB verse is now reviewed, so please build these fixtures from a
-    copied or synthetic mapping when you merge (see Requests).
-
+  - `node --test tests/*.test.mjs`: 159 of 159. `npx vitest run`: 518 of 518.
 - **Second batch, `claude/hebrew-uxlc` (`9f669520`): the Hebrew base text
   corrected from UXLC 2.6** (owner's request, 2026-11-30). It is built on top
   of the BSB batch above, so merge that first.
@@ -225,7 +228,9 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
     staying yours.
 
 - **For Codex, owner's request (app display): show which Greek text each
-  translation follows.** The Original/Word Study view always shows N1904, a
+  translation follows.** Part 1 (the `greekSource` label) is done in your
+  `4841d646`, thank you; part 2 (dimming N1904 words the translation's own
+  Greek lacks) is still open. The Original/Word Study view always shows N1904, a
   critical text. Only BSB follows a critical text; the other four follow the
   Textus Receptus (TR). Five test verses in the installed texts confirm it:
 
@@ -257,20 +262,3 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
   - The owner plans to align UKRK with critical-text references later; the
     label is for context until then.
 
-- **For Codex, `src/services/wordStudyTranslations.test.js` (line 83):**
-  - The test uses Matthew 18:27 as BSB's unlinked δοῦλος ("servant")
-    occurrence. The reviewed BSB now links τοῦ δούλου ἐκείνου to "His"
-    ("His master"), so `npx vitest run` has this one failure (515 of 516
-    pass) on Claude's branch.
-  - No δοῦλος occurrence in BSB is unlinked any more. Please build the case
-    another way: another lemma that stays unlinked, or a mapping copy with the
-    token removed.
-  - `node --test tests/*.test.mjs` passes (159 of 159).
-- **For Codex, same file, test "retains exact publisher correspondences …"
-  (line 58):** it reads `mappings.Romans.verses['4:1'].partial`. Romans 4 is
-  now reviewed, and a reviewed verse carries `review` instead of the
-  publisher's `partial` record (as every reviewed book does), so this test
-  fails on Claude's branch (vitest 514 of 516). The same test also uses
-  Revelation 1:1, which is now reviewed too. The whole BSB NT is reviewed,
-  so please build these fixtures from a copied mapping (or a synthetic one)
-  rather than live chapters.
