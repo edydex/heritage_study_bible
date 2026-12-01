@@ -2518,6 +2518,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "означает",
+              "occurrence": 0
+            }
+          ],
+          "note": "The explanatory copula of the parable interpretation is rendered \"signifies\"."
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "Additive καί is rendered contrastively by но."
         }
       ],
       "unmappedSource": [
@@ -2526,18 +2550,6 @@
             1
           ],
           "reason": "The initial contrast or transition marker is implicit in Russian."
-        },
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual Greek identifies the people; Russian gives the seed as the grammatical subject of means."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "The actual additive links the next hearing clause. Russian recasts it as a contrast with relative."
         },
         {
           "tokens": [
@@ -2559,16 +2571,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "означает",
-          "occurrence": 0,
-          "reason": "Russian names the relation of the seed to the people with a meaning verb. Actual Greek uses an identifying copula."
-        },
-        {
-          "text": "но к которым",
-          "occurrence": 0,
-          "reason": "Russian creates a relative before the following hearing clause. Actual Greek uses an additive."
-        },
-        {
           "text": "в сердцах",
           "occurrence": 0,
           "reason": "Printed TR gives the hearts noun and its location phrase. Actual Greek gives into them."
@@ -2577,6 +2579,11 @@
           "text": "Посеянное",
           "occurrence": 0,
           "reason": "Russian recasts the introductory clause as the seed means those. Actual Greek directly identifies the people."
+        },
+        {
+          "text": "к которым",
+          "occurrence": 0,
+          "reason": "Russian turns the next clause into a relative \"to whom\"; the Greek has no word for it."
         }
       ]
     },
@@ -3229,15 +3236,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "Additive καί is rendered contrastively by но."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual Greek joins the clause additively. Russian uses an adversative before a relative."
-        },
         {
           "tokens": [
             5
@@ -3265,11 +3278,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "но в которых",
-          "occurrence": 0,
-          "reason": "Russian expressly resumes the hearers in an adversative relative."
-        },
-        {
           "text": "сего",
           "occurrence": 0,
           "reason": "Printed TR specifies this age with a demonstrative. Actual N1904 gives age alone."
@@ -3283,6 +3291,11 @@
           "text": "оно",
           "occurrence": 0,
           "reason": "Russian states the separate singular subject of fruitlessness."
+        },
+        {
+          "text": "в которых",
+          "occurrence": 0,
+          "reason": "Russian resumes the hearers with a relative \"in whom\"; the Greek has no word for it."
         }
       ]
     },
@@ -3876,14 +3889,16 @@
         },
         {
           "sourceTokens": [
-            15
+            15,
+            16
           ],
           "targetPhrases": [
             {
               "text": "наружу",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The idiom εἰς φανερόν \"into the open\" is rendered by the single adverb наружу."
         },
         {
           "sourceTokens": [
@@ -3945,6 +3960,19 @@
             }
           ],
           "note": "Actual neither gives the negative coordination expressed by the Russian conjunction and negative concord."
+        },
+        {
+          "sourceTokens": [
+            12,
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "что не",
+              "occurrence": 1
+            }
+          ],
+          "note": "As in the first clause, ἀλλ’ ἵνα \"but that\" after the negative becomes a Russian negative relative."
         }
       ],
       "unmappedSource": [
@@ -3953,33 +3981,9 @@
             1
           ],
           "reason": "The actual explanatory connector is implicit in Russian."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "Actual Greek expressly contrasts the concealed state with coming to light. Russian uses a negative relative."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "Actual Greek expresses purpose or result directly. Russian instead uses a negative relative continuation."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "Actual adjective manifest is substantival after into. Russian gives a directional adverb for going out."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "что не",
-          "occurrence": 1,
-          "reason": "Russian adds a relative and verbal negation before the last finite predicate."
-        }
-      ]
+      "unmappedTarget": []
     },
     "4:23": {
       "sourceText": "εἴ τις ἔχει ὦτα ἀκούειν, ἀκουέτω.",

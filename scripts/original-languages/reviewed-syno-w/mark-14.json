@@ -8753,15 +8753,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative καί is rendered \"Тогда\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual additive introduces the response. Russian chooses a time transition."
-        },
         {
           "tokens": [
             1
@@ -8776,11 +8782,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian explicitly states the next time sequence."
-        },
         {
           "text": "вы",
           "occurrence": 0,
@@ -9048,23 +9049,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0
           ],
-          "reason": "Actual additive introduces the abandonment. Russian gives a temporal transition."
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative καί is rendered \"Тогда\"."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian states the sequence explicitly."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "14:51": {
       "sourceText": "Καὶ νεανίσκος τις συνηκολούθει αὐτῷ περιβεβλημένος σινδόνα ἐπὶ γυμνοῦ, καὶ κρατοῦσιν αὐτόν·",
@@ -10606,15 +10606,21 @@
             }
           ],
           "note": "Actual compound testifying against expands to the Russian verb and its preposition. The same genitive party remains separately linked."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative καί is rendered \"Тогда\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual additive introduces the questioning. Russian gives a temporal transition."
-        },
         {
           "tokens": [
             9
@@ -10630,11 +10636,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian states a temporal transition overtly."
-        },
         {
           "text": "и",
           "occurrence": 0,
@@ -11202,6 +11203,18 @@
             }
           ],
           "note": "Actual first-person plural subject of having need becomes the Russian dative experiencer of the elliptical need question."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative δέ is rendered \"Тогда\"."
         }
       ],
       "unmappedSource": [
@@ -11213,12 +11226,6 @@
         },
         {
           "tokens": [
-            1
-          ],
-          "reason": "Actual discourse transition is contrasted with overt Russian temporal sequence."
-        },
-        {
-          "tokens": [
             0,
             4
           ],
@@ -11226,11 +11233,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian states the sequence overtly."
-        },
         {
           "text": "на",
           "occurrence": 0,
@@ -12881,27 +12883,45 @@
             }
           ],
           "note": "Actual finite active saying with Jesus as subject becomes Russian passive attributive with Jesus as agent and the same words as what was said."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative καί is rendered \"Тогда\"."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "во",
+              "occurrence": 0
+            }
+          ],
+          "note": "In the idiom ἐκ δευτέρου \"a second time\", ἐκ is rendered by \"во (второй раз)\"."
+        },
+        {
+          "sourceTokens": [
+            26
+          ],
+          "targetPhrases": [
+            {
+              "text": "начал",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπιβαλών, taken in the sense \"setting to\", is rendered \"начал (плакать)\" \"began (to weep)\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual initial additive is implicit."
-        },
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual immediacy is unexpressed. Russian gives its time transition instead."
-        },
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual preposition belongs to the temporal ordinal idiom. Russian marks the second occurrence with its own ordinal phrase."
-        },
         {
           "tokens": [
             12
@@ -12916,30 +12936,20 @@
         },
         {
           "tokens": [
-            26
-          ],
-          "reason": "Actual separate preceding participle ἐπιβαλὼν is idiomatic in this setting. Russian expresses the onset of weeping without rendering a separate act."
-        },
-        {
-          "tokens": [
             8,
             10,
             15
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
+        },
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "εὐθύς \"immediately\" has no Russian word; TR lacks it here."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian states a temporal transition."
-        },
-        {
-          "text": "во",
-          "occurrence": 0,
-          "reason": "Russian uses this preposition in its temporal ordinal phrase. Actual Greek has a differently marked ἐκ idiom."
-        },
         {
           "text": "раз",
           "occurrence": 0,
@@ -12949,11 +12959,6 @@
           "text": "от",
           "occurrence": 0,
           "reason": "Actual person denied is bare accusative. Russian makes this a prepositional complement."
-        },
-        {
-          "text": "начал",
-          "occurrence": 0,
-          "reason": "Russian expresses the onset of weeping with a finite auxiliary. The actual imperfect of weeping is linked separately from the preceding Greek participle."
         }
       ]
     }

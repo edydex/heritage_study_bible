@@ -4976,17 +4976,6 @@
       "groups": [
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "не",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -5259,15 +5248,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "и не",
+              "occurrence": 0
+            }
+          ],
+          "note": "After \"no one who has left\", ἐὰν μή \"unless (he receives)\" is rendered \"и не (получил бы)\" \"and would not receive\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual conditional marker introduces the exception after the preceding no-one phrase. Russian carries it through the coordinated negative."
-        },
         {
           "tokens": [
             6,
@@ -5278,11 +5274,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "и",
-          "occurrence": 0,
-          "reason": "Russian coordinates leaving with the not-receiving expression. Actual Greek gives a negative conditional."
-        },
         {
           "text": "и отцов",
           "occurrence": 0,
@@ -6328,15 +6319,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative καί is rendered \"Тогда\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual introductory conjunction is recast as a time transition."
-        },
         {
           "tokens": [
             10,
@@ -6353,11 +6350,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian supplies a time transition."
-        },
         {
           "text": "к",
           "occurrence": 0,
@@ -8845,6 +8837,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "заставляли",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπετίμων \"rebuked, sternly told (him to be silent)\" is rendered \"заставляли (молчать)\" \"tried to make (him be silent)\"."
         }
       ],
       "unmappedSource": [
@@ -8856,18 +8860,12 @@
         },
         {
           "tokens": [
-            1,
             4
           ],
-          "reason": "Actual rebuking introduces the speaking-restraint clause. Russian has an explicit coercing verb with the mute infinitive."
+          "reason": "ἵνα with the subjunctive is rendered by the infinitive молчать, with no separate Russian word."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "заставляли",
-          "occurrence": 0,
-          "reason": "Russian gives a coercing action. Actual ἐπετίμων gives rebuke."
-        },
         {
           "text": "стал",
           "occurrence": 0,

@@ -2151,17 +2151,33 @@
             }
           ],
           "note": "The actual modal particle and relative construction give a conditional context. Russian gives an overt conditional conjunction."
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "примет",
+              "occurrence": 0
+            }
+          ],
+          "note": "The same verb \"receive\"; Russian gives it the personal subject of TR (ὅσοι ἂν μὴ δέξωνται) instead of N1904's \"place\"."
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "от",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὑποκάτω \"(the dust) under (your feet)\" is rendered as separation \"от (ног)\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1,
-            3,
-            5
-          ],
-          "reason": "Actual the place which is the singular receiving subject. Russian gives a personal indefinite receiving subject, supported by the personal plural construction of printed TR."
-        },
         {
           "tokens": [
             13,
@@ -2172,22 +2188,13 @@
         },
         {
           "tokens": [
-            16
+            1,
+            3
           ],
-          "reason": "Actual ὑποκάτω locates the dust beneath their feet. Russian gives separation from their feet."
+          "reason": "N1904 ὃς ἂν τόπος makes \"whatever place\" the subject; Russian follows TR ὅσοι ἄν \"whoever\" with a personal subject."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "кто",
-          "occurrence": 0,
-          "reason": "Russian makes a person the receiving subject where actual Greek names the place."
-        },
-        {
-          "text": "примет",
-          "occurrence": 0,
-          "reason": "The singular Russian agent is indefinite personal. Actual singular receiving goes with the place."
-        },
         {
           "text": "то",
           "occurrence": 0,
@@ -2204,9 +2211,9 @@
           "reason": "The full comparison with Sodom and Gomorrah is printed in TR and Russian. Actual N1904 has no corresponding speech."
         },
         {
-          "text": "от",
+          "text": "кто",
           "occurrence": 0,
-          "reason": "Russian gives separation from their feet. Actual ὑποκάτω locates the dust beneath them."
+          "reason": "Russian follows TR ὅσοι \"whoever\", a personal subject, where N1904 names the place (ὃς ... τόπος)."
         }
       ]
     },
@@ -7407,21 +7414,33 @@
             }
           ],
           "note": "Actual repeated dining-group noun becomes a Russian distributive plural."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative καί is rendered \"Тогда\"."
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "рассадить",
+              "occurrence": 0
+            }
+          ],
+          "note": "TR has the active ἀνακλῖναι \"to seat\"; N1904's passive ἀνακλιθῆναι names the same seating."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual additive is recast as an overt time connector."
-        },
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "Actual passive infinitive presents all as sitting down or being seated. Russian gives an active causative with the command recipients as seaters."
-        },
         {
           "tokens": [
             8
@@ -7429,18 +7448,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian supplies a time sequence."
-        },
-        {
-          "text": "рассадить",
-          "occurrence": 0,
-          "reason": "Russian uses a causative, with all as its object. The actual infinitive is passive."
-        }
-      ]
+      "unmappedTarget": []
     },
     "6:40": {
       "sourceText": "καὶ ἀνέπεσαν πρασιαὶ πρασιαὶ κατὰ ἑκατὸν καὶ κατὰ πεντήκοντα.",

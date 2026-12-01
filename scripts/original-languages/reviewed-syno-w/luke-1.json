@@ -4911,6 +4911,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "же",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί introducing the second naming clause is rendered by же."
         }
       ],
       "unmappedSource": [
@@ -4922,25 +4934,13 @@
         },
         {
           "tokens": [
-            10
-          ],
-          "reason": "Actual additive introduces the second naming clause. The Russian uses a different discourse particle."
-        },
-        {
-          "tokens": [
             11,
             13
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "же",
-          "occurrence": 0,
-          "reason": "Russian adds the contrast marker before the second naming."
-        }
-      ]
+      "unmappedTarget": []
     },
     "1:28": {
       "sourceText": "καὶ εἰσελθὼν πρὸς αὐτὴν εἶπεν Χαῖρε, κεχαριτωμένη, ὁ Κύριος μετὰ σοῦ.",
@@ -6791,15 +6791,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative δέ is rendered \"Тогда\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual discourse connector is conveyed by a Russian time transition."
-        },
         {
           "tokens": [
             4,
@@ -6809,13 +6815,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian explicitly sequences the reply."
-        }
-      ]
+      "unmappedTarget": []
     },
     "1:39": {
       "sourceText": "Ἀναστᾶσα δὲ Μαριὰμ ἐν ταῖς ἡμέραις ταύταις ἐπορεύθη εἰς τὴν ὀρεινὴν μετὰ σπουδῆς εἰς πόλιν Ἰούδα,",
@@ -9487,15 +9487,21 @@
             }
           ],
           "note": "Actual compound gives rejoicing with the second dative woman. Russian expands the together element as a preposition."
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "над",
+              "occurrence": 0
+            }
+          ],
+          "note": "μετ’ αὐτῆς \"(showed mercy) with her\" is rendered \"над нею\" \"upon her\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "Actual genitive relational phrase uses with. Russian renders mercy toward the woman by a differently marked preposition."
-        },
         {
           "tokens": [
             2,
@@ -9505,13 +9511,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "над",
-          "occurrence": 0,
-          "reason": "Russian specifies the person toward whom mercy was magnified. Actual names her with μετά."
-        }
-      ]
+      "unmappedTarget": []
     },
     "1:59": {
       "sourceText": "Καὶ ἐγένετο ἐν τῇ ἡμέρᾳ τῇ ὀγδόῃ ἦλθον περιτεμεῖν τὸ παιδίον, καὶ ἐκάλουν αὐτὸ ἐπὶ τῷ ὀνόματι τοῦ πατρὸς αὐτοῦ Ζαχαρίαν.",

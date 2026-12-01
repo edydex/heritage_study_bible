@@ -3853,6 +3853,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "одержимый",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν \"in (the power of)\" an unclean spirit is rendered by the participle \"possessed (by)\"."
         }
       ],
       "unmappedSource": [
@@ -3870,24 +3882,12 @@
         },
         {
           "tokens": [
-            8
-          ],
-          "reason": "Actual ἐν introduces the spirit in a prepositional construction. Russian gives a possessive-state participle with the spirit in instrumental."
-        },
-        {
-          "tokens": [
             4
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "одержимый",
-          "occurrence": 0,
-          "reason": "Russian makes the condition explicit with a participle. Greek introduces the spirit directly with ἐν."
-        }
-      ]
+      "unmappedTarget": []
     },
     "1:24": {
       "sourceText": "λέγων Τί ἡμῖν καὶ σοί, Ἰησοῦ Ναζαρηνέ; ἦλθες ἀπολέσαι ἡμᾶς. οἶδά σε τίς εἶ, ὁ Ἅγιος τοῦ Θεοῦ.",
@@ -5687,6 +5687,30 @@
               "note": "Open the actual condition modifier."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "что",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὅτι, causal here (\"because\"), is construed as \"что\" \"that\"."
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "Он",
+              "occurrence": 1
+            }
+          ],
+          "note": "αὐτόν \"him\", whom the demons knew, becomes the subject of the clause \"что Он Христос\"."
         }
       ],
       "unmappedSource": [
@@ -5695,18 +5719,6 @@
             7
           ],
           "reason": "The Greek connector before casting out is implicit in Russian punctuation."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "The actual connector introduces why the demons were silenced. Russian makes the clause content under speaking."
-        },
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "Actual Greek says that the demons knew him. Russian recasts the personal object as an explicit identification clause."
         },
         {
           "tokens": [
@@ -5722,19 +5734,19 @@
           "reason": "Russian makes the healing subject overt."
         },
         {
-          "text": "что",
-          "occurrence": 0,
-          "reason": "Russian introduces the knowledge as speech content. Actual Greek has an explanatory connective."
-        },
-        {
           "text": "они",
           "occurrence": 0,
           "reason": "Russian gives the overt subject of the actual plural knowing verb."
         },
         {
-          "text": "что Он Христос",
+          "text": "что",
+          "occurrence": 1,
+          "reason": "Russian follows manuscripts that add Χριστὸν εἶναι (\"to be the Christ\"); N1904 and TR end with αὐτόν."
+        },
+        {
+          "text": "Христос",
           "occurrence": 0,
-          "reason": "Russian supplies the explicit identity clause. Neither compared Greek verse names Christ in that clause."
+          "reason": "Russian follows manuscripts that add Χριστὸν εἶναι (\"to be the Christ\"); N1904 and TR end with αὐτόν."
         }
       ]
     },
