@@ -167,7 +167,9 @@ Every Q reading was found in Abegg's transcriptions (ETCBC/dss 2.0.5) and
 every S reading in the Samaritan dataset (CACCHT 7.5.0). A script located each
 expected wording in the transcription and stopped if it was missing. The
 transcription, the scroll or manuscript, and what is preserved are recorded
-in `readings[].dataset`.
+in `readings[].dataset`. `scripts/original-languages/check-hebrew-variant-witnesses.py`
+re-checks all 58 dataset entries against the two datasets. The datasets are
+not bundled; the script's header says which files to fetch.
 
 - **Hebrew for the nine Q readings that had none:** 4QSamᵃ at 1 Samuel 1:23
   (היוצא מפיך), 1:24 (בקר משלש preserved; בפר בן reconstructed), 17:4
