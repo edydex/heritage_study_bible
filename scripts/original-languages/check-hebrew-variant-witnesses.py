@@ -146,9 +146,17 @@ SP_BOOKS = {'Genesis': 'Genesis', 'Exodus': 'Exodus', 'Leviticus': 'Leviticus', 
             'Deuteronomy': 'Deuteronomy'}
 
 
+OSIS_SP = {'Gen': 'Genesis', 'Exod': 'Exodus', 'Lev': 'Leviticus', 'Num': 'Numbers', 'Deut': 'Deuteronomy'}
+
+
 def check_s(sp, v, ds, label):
-    m = re.match(r'(\w+) (\d+):(\d+)', v['ref'])
-    key = f'{SP_BOOKS[m.group(1)]} {m.group(2)}:{m.group(3)}'
+    # the Samaritan dataset uses Hebrew verse numbers: use hebrewRef when the record has one
+    if v.get('hebrewRef'):
+        b, c, n = v['hebrewRef'].split('.')
+        key = f'{OSIS_SP[b]} {c}:{n}'
+    else:
+        m = re.match(r'(\w+) (\d+):(\d+)', v['ref'])
+        key = f'{SP_BOOKS[m.group(1)]} {m.group(2)}:{m.group(3)}'
     verse = ' '.join(unshin(sp[key]).split())
     if f' {ds["transcription"]} ' not in f' {verse} ':
         raise SystemExit(f'{label}: {ds["transcription"]!r} not in SP {key}: {verse}')

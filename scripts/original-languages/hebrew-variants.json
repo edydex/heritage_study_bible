@@ -309,30 +309,31 @@
     }
   ],
   "counts": {
-    "G reading text not read": 6,
-    "G reading text recorded": 50,
-    "Greek-only cases": 18,
+    "G reading text not read": 9,
+    "G reading text recorded": 70,
+    "Greek-only cases": 31,
     "Q reading text not read": 1,
-    "Q reading text recorded": 24,
-    "S reading text recorded": 19,
-    "cases with G": 55,
-    "cases with Q": 25,
-    "cases with S": 19,
-    "confidence partly verified": 10,
-    "confidence verified": 50,
-    "dropped verses": 7,
-    "entries": 60,
+    "Q reading text recorded": 28,
+    "S reading text recorded": 32,
+    "cases with G": 78,
+    "cases with Q": 29,
+    "cases with S": 32,
+    "confidence partly verified": 18,
+    "confidence verified": 68,
+    "dropped verses": 15,
+    "entries": 86,
     "from pack 01": 24,
+    "from pack 02": 26,
     "from pilot": 36,
-    "preferred masoretic": 35,
-    "preferred variant": 24,
-    "toggleable variants": 59,
-    "witness set G": 18,
+    "preferred masoretic": 56,
+    "preferred variant": 29,
+    "toggleable variants": 85,
+    "witness set G": 31,
     "witness set G+Q": 20,
-    "witness set G+Q+S": 2,
-    "witness set G+S": 15,
+    "witness set G+Q+S": 6,
+    "witness set G+S": 21,
     "witness set Q": 3,
-    "witness set S": 2
+    "witness set S": 5
   },
   "variants": [
     {
@@ -6916,6 +6917,2492 @@
         "pack": "01",
         "notes": "docs/hebrew-variants/reviews/pack-01.md"
       }
+    },
+    {
+      "id": "exod-1-22",
+      "ref": "Exodus 1:22",
+      "osisRef": "Exod.1.22",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "02ecS",
+      "masoretic": {
+        "text": null,
+        "anchorText": "הַיִּלּ֗וֹד",
+        "gloss": "(every son) that is born, with no \"to the Hebrews\"",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "לעברים",
+          "textForm": "transcription",
+          "gloss": "to the Hebrews",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "לעברים",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τοῖς Ἑβραίοις",
+          "textForm": "edition",
+          "gloss": "to the Hebrews",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Exodus 1:22",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Samaritan, Septuagint, Targum",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "SP, LXX, Targum Yonaton",
+          "url": "https://biblehub.com/bsb/exodus/1.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Samaritan and the Greek add \"to the Hebrews\", which ESV and NRSVUE print with a note; CSB (\"born to the Hebrews\") and NIV (\"Every Hebrew boy\") add it with no note, and since \"Hebrew\" can come from the context (the Hebrew midwives and women of 1:15-16) both are counted as the Hebrew (otherwise 4 of 5); 4Q1 has the place only in reconstruction.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "exod-3-19",
+      "ref": "Exodus 3:19",
+      "osisRef": "Exod.3.19",
+      "kind": "substitution",
+      "wordIds": [
+        "02bmu"
+      ],
+      "masoretic": {
+        "text": "וְלֹ֖א",
+        "gloss": "and not (by a mighty hand)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QExodᵇ (4Q13)",
+          "text": "כי אם",
+          "textForm": "transcription",
+          "gloss": "except (by a mighty hand)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q13",
+            "fragment": "f3ii+5_6i",
+            "lines": [
+              12
+            ],
+            "transcription": "כי אם",
+            "preserved": "all"
+          },
+          "textNote": "4Q13 reads [ל]לכת כי אם ביד חזקה; 4Q1 and 4Q11 have these words only in reconstruction.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐὰν μὴ",
+          "textForm": "edition",
+          "gloss": "unless (with a mighty hand)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Exodus 3:19",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "הלוא",
+          "textForm": "transcription",
+          "gloss": "is it not (by a mighty hand)?",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "הלוא",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "A third reading, which no translation notes.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+3%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+3%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+3%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+3%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+3%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/exodus/3.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "4QExodᵇ and the Greek read \"except by a mighty hand\" for \"and not by a mighty hand\"; ESV follows the Greek with a note, but NIV and NRSVUE print \"unless/except\" with no note and BSB calls \"except\" the literal Hebrew, so they are counted as the Hebrew (if NIV and NRSVUE counted, the variant would have 3 of 5).",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "exod-5-5",
+      "ref": "Exodus 5:5",
+      "osisRef": "Exod.5.5",
+      "kind": "substitution",
+      "wordIds": [
+        "02BBm"
+      ],
+      "masoretic": {
+        "text": "עַ֣ם",
+        "gloss": "the people (of the land are now many)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "מעם",
+          "textForm": "transcription",
+          "gloss": "more than the people (of the land)",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "מעם",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Samaritan",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/exodus/5.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan makes the Israelites \"more numerous than the people of the land\"; NRSVUE prints it and ESV notes it, and 4QExodᵇ (4Q13) has עם without the extra letter, as in the Hebrew.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "exod-5-9",
+      "ref": "Exodus 5:9",
+      "osisRef": "Exod.5.9",
+      "kind": "substitution",
+      "wordIds": [
+        "02pmF"
+      ],
+      "masoretic": {
+        "text": "וְיַעֲשׂוּ־",
+        "gloss": "and let them work (at it)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QExodᵇ (4Q13)",
+          "text": "וישעו",
+          "textForm": "transcription",
+          "gloss": "and let them pay attention (to it)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q13",
+            "fragment": "f6ii",
+            "lines": [
+              8
+            ],
+            "transcription": "ו#?ישעו",
+            "preserved": "all"
+          },
+          "textNote": "4Q13 reads וישעו בה; 4Q14 has only וי[ and 4Q1 has the word only in reconstruction.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "וישעו",
+          "textForm": "transcription",
+          "gloss": "and let them pay attention (to it)",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "וישעו",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ μεριμνάτωσαν",
+          "textForm": "edition",
+          "gloss": "and let them be concerned (with these things)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Exodus 5:9",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete continues ταῦτα, \"these things\", and uses the same verb for \"pay no attention\" later in the verse.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/exodus/5.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "4QExodᵇ, the Samaritan and the Greek read \"let them pay attention to it\" (the verb of the next clause) for \"let them work at it\"; only NRSVUE prints it, and CSB's \"occupied with it\" is taken as the Hebrew.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "exod-5-13",
+      "ref": "Exodus 5:13",
+      "osisRef": "Exod.5.13",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "02ESe",
+      "masoretic": {
+        "text": null,
+        "anchorText": "הַתֶּֽבֶן׃",
+        "gloss": "(as when there was) the straw, with no \"given to you\"",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QExodᶜ (4Q14)",
+          "text": "נתן לכם",
+          "textForm": "transcription",
+          "gloss": "was given to you",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q14",
+            "fragment": "f1b",
+            "lines": [
+              5
+            ],
+            "transcription": "[נת]ן לכ[ם]",
+            "preserved": "partly"
+          },
+          "textNote": "In 4Q14 only the last letter of נתן and the first two of לכם survive; 4Q1 has נ before a reconstruction.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "נתן לכם",
+          "textForm": "transcription",
+          "gloss": "was given to you",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "נתן לכם",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐδίδοτο ὑμῖν",
+          "textForm": "edition",
+          "gloss": "was given to you",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Exodus 5:13",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+5%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/exodus/5.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "4QExodᶜ (partly preserved), the Samaritan and the Greek add \"given to you\"; only NRSVUE prints it, and CSB's and BSB's \"when straw was provided\" is counted as idiom for the Hebrew.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "exod-8-3",
+      "ref": "Exodus 8:3",
+      "hebrewRef": "Exod.7.28",
+      "osisRef": "Exod.8.3",
+      "kind": "substitution",
+      "wordIds": [
+        "02eip"
+      ],
+      "masoretic": {
+        "text": "וּבְעַמֶּ֔ךָ",
+        "gloss": "and into (or on) your people",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ τοῦ λαοῦ σου",
+          "textForm": "edition",
+          "gloss": "and (into the houses) of your people",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Exodus 8:3",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ ἐπὶ τοὺς οἴκους τῶν θεραπόντων σου καὶ τοῦ λαοῦ σου.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/exodus/8.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek makes \"your people\" depend on \"the houses\" (\"the houses of your servants and of your people\"); NRSVUE prints it, but it may be the Greek's reading of the same Hebrew, and the \"houses of your servants and your people\" of ESV, CSB, NET and BSB (no note) is counted as the Hebrew.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "exod-8-23",
+      "ref": "Exodus 8:23",
+      "hebrewRef": "Exod.8.19",
+      "osisRef": "Exod.8.23",
+      "kind": "substitution",
+      "wordIds": [
+        "02PZV"
+      ],
+      "masoretic": {
+        "text": "פְדֻ֔ת",
+        "gloss": "redemption",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "διαστολὴν",
+          "textForm": "edition",
+          "gloss": "a distinction",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Exodus 8:23",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Septuagint and Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX and Vulgate",
+          "url": "https://biblehub.com/bsb/exodus/8.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "For the Hebrew \"I will set redemption\" the Greek reads \"I will put a distinction\"; all five print \"distinction\" or \"division\" (NET with no witness note in the pack), the Samaritan has the Hebrew word, and 4Q11 preserves only a final ת before בין.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "exod-8-24",
+      "ref": "Exodus 8:24",
+      "hebrewRef": "Exod.8.20",
+      "osisRef": "Exod.8.24",
+      "kind": "substitution",
+      "wordIds": [
+        "025aX",
+        "02U87",
+        "02NqP",
+        "02mnj"
+      ],
+      "masoretic": {
+        "text": "וּבְכָל־אֶ֧רֶץ מִצְרַ֛יִם תִּשָּׁחֵ֥ת",
+        "gloss": "and in all the land of Egypt the land was ruined",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "בכל ארץ מצרים ותשחת",
+          "textForm": "transcription",
+          "gloss": "into all the land of Egypt, and (the land) was ruined",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "בכל ארץ מצרים ותשחת",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ εἰς πᾶσαν τὴν γῆν Αἰγύπτου· καὶ ἐξωλεθρεύθη",
+          "textForm": "edition",
+          "gloss": "and into all the land of Egypt; and (the land) was destroyed",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Exodus 8:24",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX, Smr, Peshitta",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+8%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/exodus/8.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan and the Greek put \"and\" before \"the land was ruined\", so the flies come \"into all the land of Egypt\"; NET notes this, and all five keep the Hebrew.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "exod-14-20",
+      "ref": "Exodus 14:20",
+      "osisRef": "Exod.14.20",
+      "kind": "substitution",
+      "wordIds": [
+        "02Sk2",
+        "02RFY",
+        "023DM"
+      ],
+      "masoretic": {
+        "text": "וַיָּ֖אֶר אֶת־הַלָּ֑יְלָה",
+        "gloss": "and it lit up the night",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ διῆλθεν ἡ νύξ",
+          "textForm": "edition",
+          "gloss": "and the night passed",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Exodus 14:20",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete also has σκότος καὶ γνόφος, \"darkness and gloom\", where the Hebrew has \"the cloud and the darkness\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+14%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+14%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/exodus/14.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+14%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+14%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+14%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek reads \"and the night passed\" for \"and it lit up the night\"; ESV, NET and BSB note it, all five keep the Hebrew (NIV's darkness-and-light paraphrase interprets it), and 4Q11 has ויאר only in reconstruction.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "exod-14-25",
+      "ref": "Exodus 14:25",
+      "osisRef": "Exod.14.25",
+      "kind": "substitution",
+      "wordIds": [
+        "028Ad"
+      ],
+      "masoretic": {
+        "text": "וַיָּ֗סַר",
+        "gloss": "and he removed (or turned aside)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "ויאסר",
+          "textForm": "transcription",
+          "gloss": "and he bound",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "ויאסר",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "Florentin & Tal (MS Nablus 6) differ in this verse only on other words (מרכבתו, וינחגהו), not on ויאסר.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ συνέδησεν",
+          "textForm": "edition",
+          "gloss": "and he bound together",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Exodus 14:25",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "compare Samaritan, Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+14%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Samaritan Pentateuch, Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+14%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+14%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX, Smr, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+14%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Sam, LXX, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+14%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "SP, LXX, Syriac",
+          "url": "https://biblehub.com/bsb/exodus/14.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "S",
+            "sigla": "SP"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan and the Greek read \"he bound\" (אסר) for \"he removed\" (סור); ESV (\"clogging\"), NRSVUE (\"clogged\"), NIV and NET (\"jammed\") follow that sense, while CSB (\"swerve\") and BSB (\"wobble\") keep the Hebrew and note it.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "exod-20-18",
+      "ref": "Exodus 20:18",
+      "osisRef": "Exod.20.18",
+      "kind": "substitution",
+      "wordIds": [
+        "02Ayf",
+        "02XSV"
+      ],
+      "masoretic": {
+        "text": "וַיַּ֤רְא הָעָם֙",
+        "gloss": "and the people saw",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "ויראו כל העם",
+          "textForm": "transcription",
+          "gloss": "and all the people were afraid",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "ויראו כל העם",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "The letters of ויראו could also be read \"and they saw\"; the translations' notes take it as \"were afraid\".",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "φοβηθέντες δὲ πᾶς ὁ λαὸς",
+          "textForm": "edition",
+          "gloss": "and all the people, being afraid",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Exodus 20:18",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Samaritan, Septuagint, Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A18&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A18&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Sam, LXX, Syr, Tg, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A18&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A18&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A18&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/exodus/20.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan and the Greek read \"were afraid\" for \"saw\" (the same letters וירא read from \"fear\" rather than \"see\", a different vocalization); ESV and NRSVUE print it, CSB notes it, and the \"trembled with fear\" of NIV and NET (NET after \"when the people saw it\") is counted as the Hebrew.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "exod-23-25",
+      "ref": "Exodus 23:25",
+      "osisRef": "Exod.23.25",
+      "kind": "substitution",
+      "wordIds": [
+        "02kds"
+      ],
+      "masoretic": {
+        "text": "וּבֵרַ֥ךְ",
+        "gloss": "and he will bless",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ εὐλογήσω",
+          "textForm": "edition",
+          "gloss": "and I will bless",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Exodus 23:25",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete also adds \"and your wine\", which no translation prints.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+23%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+23%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+23%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+23%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX and Vulgate",
+          "url": "https://biblehub.com/bsb/exodus/23.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+23%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek reads \"I will bless\", matching the speaker, for \"he will bless\"; only NRSVUE prints it, ESV, CSB, NET and BSB note it, and the Samaritan has the Hebrew wording.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "exod-39-24",
+      "ref": "Exodus 39:24",
+      "osisRef": "Exod.39.24",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "02ANL",
+      "masoretic": {
+        "text": null,
+        "anchorText": "שָׁנִ֑י",
+        "gloss": "(scarlet yarn,) twisted, with no \"linen\"",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "ושש",
+          "textForm": "transcription",
+          "gloss": "and fine linen",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "ושש",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ βύσσου",
+          "textForm": "edition",
+          "gloss": "and fine linen",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Exodus 36:32",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "The Greek of these chapters is in another order; this verse is Swete's Exodus 36:32 (καὶ βύσσου κεκλωσμένης).",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+39%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Sam, LXX, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+39%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX, Smr",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+39%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+39%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+39%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/exodus/39.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Samaritan and the Greek add \"and fine linen\" before \"twisted\"; NRSVUE prints it with a note, while ESV, NIV, NET and BSB also say \"linen\" with no text-critical note and NET explains the Hebrew \"twisted\" as twisted linen, so they are counted as the Hebrew (otherwise 4 of 5); 4Q17 has ושש only in reconstruction.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "lev-7-21",
+      "ref": "Leviticus 7:21",
+      "osisRef": "Lev.7.21",
+      "kind": "substitution",
+      "wordIds": [
+        "035Ve"
+      ],
+      "masoretic": {
+        "text": "שֶׁ֣קֶץ",
+        "gloss": "detestable thing",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "שרץ",
+          "textForm": "transcription",
+          "gloss": "swarming creature",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "שרץ",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "a few Hebrew mss, Samaritan Pentateuch, Syriac, Targum",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+7%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Some Hb mss, Sam, Syr, Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+7%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+7%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+7%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+7%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/leviticus/7.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan reads \"swarming creature\" (as in 5:2) for \"detestable thing\"; NIV prints it and CSB notes it, NRSVUE's \"any unclean creature\" is counted as the Hebrew, 4Q26b reads שק[ץ] with the Hebrew, and so does the Greek (Swete's Leviticus 7:11, βδελύγματος, \"abomination\").",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "lev-9-19",
+      "ref": "Leviticus 9:19",
+      "osisRef": "Lev.9.19",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "03Lva",
+      "masoretic": {
+        "text": null,
+        "anchorText": "וְהַכְּלָיֹ֔ת",
+        "gloss": "(and the kidneys), with no \"and the fat on them\"",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ τὸ στέαρ τὸ ἐπ’ αὐτῶν",
+          "textForm": "edition",
+          "gloss": "and the fat on them",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Leviticus 9:19",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete also reads \"the fat covering the belly\" and \"the two kidneys\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+9%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+9%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+9%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+9%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+9%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/leviticus/9.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek adds \"and the fat on them\" after the kidneys (and \"two\" before them); only NRSVUE prints it, and the others' \"fat covering the entrails\" is ordinary English for the Hebrew \"the covering\". The Samaritan has the Hebrew wording.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "lev-14-31",
+      "ref": "Leviticus 14:31",
+      "osisRef": "Lev.14.31",
+      "kind": "omission",
+      "wordIds": [
+        "03R2m",
+        "03ryM",
+        "03evQ",
+        "03jkP"
+      ],
+      "masoretic": {
+        "text": "אֵ֣ת אֲשֶׁר־תַּשִּׂ֞יג יָד֗וֹ",
+        "gloss": "such as he can afford",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks \"such as he can afford\", which already ends 14:30)",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete's 14:30 ends καθότι εὗρεν αὐτοῦ ἡ χείρ, \"as his hand found\", and 14:31 begins τὴν μίαν περὶ ἁμαρτίας."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+14%3A31&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+14%3A31&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX and Syriac",
+          "url": "https://biblehub.com/bsb/leviticus/14.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+14%3A31&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+14%3A31&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+14%3A31&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek lacks the Hebrew's repetition of \"such as he can afford\" from the end of 14:30; ESV and NRSVUE follow it with a note, CSB keeps the words, and NIV and NET leave them out with no note, which may be English style, so they are counted as the Hebrew (otherwise 4 of 5).",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "lev-15-3a",
+      "ref": "Leviticus 15:3",
+      "osisRef": "Lev.15.3",
+      "kind": "substitution",
+      "wordIds": [
+        "03vZL"
+      ],
+      "masoretic": {
+        "text": "תִּהְיֶ֥ה",
+        "gloss": "shall be (his uncleanness)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὁ νόμος",
+          "textForm": "edition",
+          "gloss": "the law (of his uncleanness)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Leviticus 15:3",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ οὗτος ὁ νόμος τῆς ἀκαθαρσίας αὐτοῦ, \"and this is the law of his uncleanness\", with no verb for \"shall be\"; compare the Hebrew's own זאת תורת, \"this is the law of\", in 15:32.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+15%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+15%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+15%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+15%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+15%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/leviticus/15.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek reads \"this is the law of his uncleanness\" for \"this shall be his uncleanness\"; NET's note gives it, and ESV's \"this is the law of his uncleanness\" has no note and can come from the chapter's own \"this is the law\" (15:32), so it is counted as the Hebrew (otherwise 1 of 5). The Samaritan has תהיה, and 11QpaleoLevᵃ preserves its last letters (…יה).",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "lev-15-3b",
+      "ref": "Leviticus 15:3",
+      "osisRef": "Lev.15.3",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "03yWu",
+      "masoretic": {
+        "text": null,
+        "anchorText": "מִזּוֹב֔וֹ",
+        "gloss": "(or his body is blocked by his discharge,) with no \"he is unclean all the days …\"",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "טמא הוא כל ימי זב בשרו או החתים בשרו מזובו",
+          "textForm": "transcription",
+          "gloss": "he is unclean, all the days that his body flows or his body is blocked by his discharge",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "טמא הוא כל ימי זב בשרו או החתים בשרו מזובו",
+            "nablus6": [
+              {
+                "w": 468319,
+                "sp": "זב",
+                "ft": "זוב",
+                "type": "plene_defective",
+                "span": 1
+              }
+            ]
+          },
+          "textNote": "Florentin & Tal (MS Nablus 6) write זוב for זב.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "Q",
+          "sigla": "11QpaleoLevᵃ",
+          "text": "בו כל ימי זב",
+          "textForm": "transcription",
+          "gloss": "in him, all the days of (his) flow",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "11Q1",
+            "fragment": "fGi",
+            "lines": [
+              8,
+              9
+            ],
+            "transcription": "בו כל ימי ז [ב]",
+            "preserved": "partly"
+          },
+          "afterWordId": "03xmE",
+          "textNote": "Only בו כל ימי ז survives; the editors reconstruct the verse's Hebrew wording before it, so the plus follows \"his uncleanness\".",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐν αὐτῷ· πᾶσαι αἱ ἡμέραι ῥύσεως σώματος αὐτοῦ ᾗ συνέστηκεν τὸ σῶμα αὐτοῦ διὰ τῆς ῥύσεως ἀκαθαρσία αὐτοῦ ἐστίν",
+          "textForm": "edition",
+          "gloss": "in him; all the days of the flow of his body, by which his body is blocked by the flow, it is his uncleanness",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Leviticus 15:3",
+          "sources": [
+            "swete-first1k"
+          ],
+          "afterWordId": "03xmE",
+          "textNote": "In Swete the plus follows \"this is his uncleanness\" at the end of the Hebrew verse.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Sam",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+15%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS, Sam, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+15%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Smr, LXX, 11QpaleoLev",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+15%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+15%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+15%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/leviticus/15.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "11QpaleoLevᵃ"
+          },
+          {
+            "witness": "S",
+            "sigla": "SP"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan, the Greek and 11QpaleoLevᵃ have a longer text (\"he is unclean all the days his body flows or is blocked\"), which NET explains as lost from the Hebrew by a scribal skip; NRSVUE, CSB and NET print it.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "lev-18-17",
+      "ref": "Leviticus 18:17",
+      "osisRef": "Lev.18.17",
+      "kind": "substitution",
+      "wordIds": [
+        "03WgV",
+        "03cVd"
+      ],
+      "masoretic": {
+        "text": "שַׁאֲרָ֥ה הֵ֖נָּה",
+        "gloss": "they are (her) kin",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "οἰκεῖαι γάρ σού εἰσιν",
+          "textForm": "edition",
+          "gloss": "for they are your kin",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Leviticus 18:17",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+18%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+18%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+18%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+18%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+18%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/leviticus/18.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek reads \"they are your kin\" for the Hebrew \"they are (her) kin\"; only NRSVUE prints it and NET notes it (NET's other note, on the Greek \"their nakedness\", is about English number and is not recorded).",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "lev-20-10",
+      "ref": "Leviticus 20:10",
+      "osisRef": "Lev.20.10",
+      "kind": "omission",
+      "wordIds": [
+        "03SiU",
+        "03bU3",
+        "03JaA",
+        "031ae",
+        "03ubD"
+      ],
+      "masoretic": {
+        "text": "אִ֔ישׁ אֲשֶׁ֥ר יִנְאַ֖ף אֶת־אֵ֣שֶׁת",
+        "gloss": "(with the wife of) a man, who commits adultery with the wife of",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX (minuscule mss)",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks the repetition: \"a man who commits adultery with the wife of his neighbour\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "NET follows some late Greek (minuscule) manuscripts, which the pack does not contain; Swete keeps both clauses, the second introduced by ἢ, \"or\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX minuscule mss",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+20%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+20%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+20%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+20%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Leviticus+20%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/leviticus/20.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Hebrew repeats \"a man who commits adultery with the wife of\", and NET follows a few Greek manuscripts without the repetition (Swete keeps it); ESV and NRSVUE also give one clause with no note, which may be English style, so they are counted as the Hebrew (otherwise 3 of 5).",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "num-2-14",
+      "ref": "Numbers 2:14",
+      "osisRef": "Num.2.14",
+      "kind": "substitution",
+      "wordIds": [
+        "04cgg"
+      ],
+      "masoretic": {
+        "text": "רְעוּאֵֽל׃",
+        "gloss": "Reuel",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "דעואל",
+          "textForm": "transcription",
+          "gloss": "Deuel",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "דעואל",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Masoretic mss, Samaritan Pentateuch, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+2%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Heb mss Sam Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+2%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Some Hb mss, Sam, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+2%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Hebrew mss, Smr, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+2%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "MT mss, SP, Vulgate",
+          "url": "https://biblehub.com/bsb/numbers/2.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+2%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "S",
+            "sigla": "SP"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan (with many Hebrew manuscripts and the Vulgate) reads Deuel, the name in 1:14, for Reuel, a different consonant (ד for ר); four of the five and BSB print Deuel, and the Greek Ῥαγουήλ agrees with the Hebrew.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "num-9-16",
+      "ref": "Numbers 9:16",
+      "osisRef": "Num.9.16",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "04u8J",
+      "masoretic": {
+        "text": null,
+        "anchorText": "יְכַסֶּ֑נּוּ",
+        "gloss": "(the cloud covered it), with no \"by day\"",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἡμέρας",
+          "textForm": "edition",
+          "gloss": "by day",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Numbers 9:16",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+9%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+9%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Greek, Syriac, Tg. Ps.-J., Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+9%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX, Syriac, Vulgate",
+          "url": "https://biblehub.com/bsb/numbers/9.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX, Vg, Syr, Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+9%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+9%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek adds \"by day\", balancing \"by night\"; ESV, NRSVUE and NET print it, CSB notes it, and the Samaritan has the Hebrew wording.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "num-21-14",
+      "ref": "Numbers 21:14",
+      "osisRef": "Num.21.14",
+      "kind": "substitution",
+      "wordIds": [
+        "0474y"
+      ],
+      "masoretic": {
+        "text": "וָהֵ֣ב",
+        "gloss": "Waheb",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Ζωὸβ",
+          "textForm": "edition",
+          "gloss": "Zoob (NIV: Zahab)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Numbers 21:14",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete reads τὴν Ζωὸβ ἐφλόγισεν, \"(he) set Zoob on fire\", with a verb where the Hebrew has \"in Suphah\"; no translation prints the verb.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "Smr, Greek, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/numbers/21.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has the name Zoob, with Ζ where the Hebrew has ו, which NIV prints as Zahab; NET notes the Greek, and the Samaritan has the Hebrew letters (את והב בסופה).",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "num-21-28",
+      "ref": "Numbers 21:28",
+      "osisRef": "Num.21.28",
+      "kind": "substitution",
+      "wordIds": [
+        "04pf3"
+      ],
+      "masoretic": {
+        "text": "בַּעֲלֵ֖י",
+        "gloss": "the lords of (the heights of Arnon)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(it) swallowed (the heights of Arnon)",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete's digitized verse ends καὶ κατέφαγεν ἕως Μωάβ, with a comma and no words for this line, so the Greek behind \"swallowed\" was not found in the pack data."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "Greek",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/numbers/21.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "ESV and NRSVUE print \"swallowed\" from the Greek for \"the lords of\"; NET mentions it with an emendation, the Samaritan has the Hebrew בעלי, and the Greek words could not be read in Swete's digitized text.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "num-21-30a",
+      "ref": "Numbers 21:30",
+      "osisRef": "Num.21.30",
+      "kind": "substitution",
+      "wordIds": [
+        "04VET"
+      ],
+      "masoretic": {
+        "text": "וַנִּירָ֛ם",
+        "gloss": "we shot at them",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ τὸ σπέρμα αὐτῶν",
+          "textForm": "edition",
+          "gloss": "and their offspring (perished)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Numbers 21:30",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "Greek",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/numbers/21.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "For the Hebrew \"we shot at them\" the Greek reads \"and their offspring (perished)\", the same letters ונירם read as a noun with \"their\" (a different vocalization); only NRSVUE prints it, NET notes it, and the Samaritan has the Hebrew ונירם.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
+    },
+    {
+      "id": "num-21-30b",
+      "ref": "Numbers 21:30",
+      "osisRef": "Num.21.30",
+      "kind": "substitution",
+      "wordIds": [
+        "04zV6"
+      ],
+      "masoretic": {
+        "text": "אֲשֶׁ֖רׄ",
+        "gloss": "which (its last letter marked with an extraordinary point)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "אש",
+          "textForm": "transcription",
+          "gloss": "fire",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "אש",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "Followed by על, \"upon (Medeba)\", for עד.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "πῦρ",
+          "textForm": "edition",
+          "gloss": "fire",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Numbers 21:30",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ αἱ γυναῖκες ἔτι προσεξέκαυσαν πῦρ ἐπὶ Μωάβ, \"and the women further kindled fire against Moab\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "compare Samaritan, Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "compare Sam Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "Smr, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/numbers/21.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+21%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan and the Greek read \"fire\" (אש) for \"which\" (אשר, whose ר has an extraordinary point); ESV and NRSVUE print \"fire spread\", NET notes it, and BSB gives it as an alternative rendering without naming a witness.",
+      "review": {
+        "pack": "02",
+        "notes": "docs/hebrew-variants/reviews/pack-02.md"
+      }
     }
   ],
   "dataLicense": "Each reading carries its own `license`. Q readings and their transcriptions quote ETCBC/dss (Abegg) and S readings the CACCHT Samaritan dataset: CC BY-NC 4.0. G readings from Swete (First1KGreek) are CC BY-SA 4.0. These quotations keep their own licences and credits; they are not relicensed under the app's MIT licence, and CC BY-NC and CC BY-SA material is not combined under one licence. A commercial reuser would have to remove the CC BY-NC readings. The pilot's G readings come from the CCAT text and must be replaced from Swete before display.",
@@ -6954,6 +9441,46 @@
       "ref": "Genesis 46:23",
       "reason": "Hushim/Hashum (Greek Ἁσόμ; NRSVUE prints Hashum) is another form of the same name; the Samaritan has the Hebrew form.",
       "pack": "01"
+    },
+    {
+      "ref": "Exodus 3:1",
+      "reason": "NRSVUE's note is about word order (\"Mount Horeb, the mountain of God\" for \"the mountain of God, to Horeb\"); its text keeps \"the mountain of God\", so the meaning is the Hebrew's. Swete's εἰς τὸ ὄρος Χωρήβ (digitized Χωπήβ) lacks \"of God\", but no translation prints or notes that.",
+      "pack": "02"
+    },
+    {
+      "ref": "Exodus 13:19",
+      "reason": "The Samaritan adds \"Joseph\" as the subject of \"had made swear\", the man the Hebrew \"he\" already means; ESV cites it, the others say \"Joseph\" as idiom, and Swete has no name. As in pack 01 (Genesis 21:7, 37:36), a name for a pronoun with the same referent is not recorded.",
+      "pack": "02"
+    },
+    {
+      "ref": "Exodus 23:2",
+      "reason": "The Greek κρίσιν, \"judgment\", supplies the object that the Hebrew \"to pervert\" implies; all six say \"pervert justice\" as idiom, so NRSVUE's note marks no difference of meaning. The Samaritan has the Hebrew wording.",
+      "pack": "02"
+    },
+    {
+      "ref": "Exodus 27:15",
+      "reason": "The Samaritan אמה and the Greek πηχῶν, \"cubits\", supply the unit the Hebrew leaves implicit after 27:14; all six say \"fifteen cubits\" (or feet), so NRSVUE's note marks no difference of meaning.",
+      "pack": "02"
+    },
+    {
+      "ref": "Exodus 34:19",
+      "reason": "The Greek τὰ ἀρσενικά, \"the males\", interprets the obscure Hebrew תִּזָּכָר, which NIV, NET and BSB also render \"male\" with no textual note; ESV and NRSVUE call the Hebrew uncertain rather than citing a different text, so their notes and CSB's mark no difference in meaning. Swete also lacks \"your livestock\", and the Samaritan has תזכיר, another form; no translation notes either.",
+      "pack": "02"
+    },
+    {
+      "ref": "Leviticus 5:13",
+      "reason": "The Greek \"the remainder\" names what the Hebrew \"it\" refers to; all six print \"the rest\" or \"the remainder\", five with no note, so ESV's note marks no difference of meaning.",
+      "pack": "02"
+    },
+    {
+      "ref": "Leviticus 6:15",
+      "reason": "The Samaritan המזבחה adds the ending \"to\" to the Hebrew המזבח, as the Hebrew itself has in 5:12; every translation says \"on the altar\", so NET's note marks no difference of meaning.",
+      "pack": "02"
+    },
+    {
+      "ref": "Numbers 21:13",
+      "reason": "The Greek lacks \"which is\" before \"in the wilderness\"; the meaning is the same, and CSB, NET and BSB print NRSVUE's wording with no note.",
+      "pack": "02"
     }
   ]
 }

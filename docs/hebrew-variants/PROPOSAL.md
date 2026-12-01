@@ -267,6 +267,15 @@ line, a different vocalization). The peer changed 4 records, all by the
 idiom rule; 41:56 and 49:20 moved from the variant to the Masoretic reading.
 Notes: `docs/hebrew-variants/reviews/pack-01.md`.
 
+**Pack 02, Exodus to Numbers 21 (32 verses):** 26 records, 8 verses dropped.
+Most of the five print the other reading in 5 places: Exodus 8:23
+("distinction"), 14:25 ("bound"), Leviticus 15:3 (the longer text, also in
+11QpaleoLevᵃ), Numbers 2:14 (Deuel) and 9:16 ("by day"). The peer moved
+Exodus 1:22 to the Masoretic reading by the idiom rule, applied the same way
+as in pack 01: wording without a note counts as the variant only when no
+Hebrew word or context could give it. Notes:
+`docs/hebrew-variants/reviews/pack-02.md`.
+
 ## Re-sourcing the Q and S readings (1 December 2026)
 
 Every Q reading was found in Abegg's transcriptions (ETCBC/dss 2.0.5) and
