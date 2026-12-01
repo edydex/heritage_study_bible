@@ -309,32 +309,33 @@
     }
   ],
   "counts": {
-    "G reading text not read": 23,
-    "G reading text recorded": 90,
-    "Greek-only cases": 63,
+    "G reading text not read": 29,
+    "G reading text recorded": 113,
+    "Greek-only cases": 79,
     "Q reading text not read": 1,
-    "Q reading text recorded": 29,
-    "S reading text recorded": 32,
-    "cases with G": 111,
-    "cases with Q": 30,
-    "cases with S": 32,
-    "confidence partly verified": 33,
-    "confidence verified": 86,
-    "dropped verses": 23,
-    "entries": 119,
+    "Q reading text recorded": 35,
+    "S reading text recorded": 46,
+    "cases with G": 140,
+    "cases with Q": 36,
+    "cases with S": 46,
+    "confidence partly verified": 45,
+    "confidence verified": 106,
+    "dropped verses": 29,
+    "entries": 151,
     "from pack 01": 24,
     "from pack 02": 26,
+    "from pack 03": 32,
     "from pack 04": 33,
     "from pilot": 36,
-    "preferred masoretic": 80,
-    "preferred variant": 38,
-    "toggleable variants": 118,
-    "witness set G": 63,
-    "witness set G+Q": 21,
-    "witness set G+Q+S": 6,
-    "witness set G+S": 21,
+    "preferred masoretic": 108,
+    "preferred variant": 42,
+    "toggleable variants": 150,
+    "witness set G": 79,
+    "witness set G+Q": 23,
+    "witness set G+Q+S": 10,
+    "witness set G+S": 28,
     "witness set Q": 3,
-    "witness set S": 5
+    "witness set S": 8
   },
   "variants": [
     {
@@ -12189,6 +12190,3008 @@
         "pack": "04",
         "notes": "docs/hebrew-variants/reviews/pack-04.md"
       }
+    },
+    {
+      "id": "num-24-17",
+      "ref": "Numbers 24:17",
+      "osisRef": "Num.24.17",
+      "kind": "substitution",
+      "wordIds": [
+        "04o7G"
+      ],
+      "masoretic": {
+        "text": "וְקַרְקַ֖ר",
+        "gloss": "and (he will) tear down",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "וקדקד",
+          "textForm": "transcription",
+          "gloss": "and the skull (crown of the head) of",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "וקדקד",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "The Samaritan line ends מחץ פתי מואב וקדקד כל בני שת, \"crush the forehead of Moab and the skull of all the sons of Sheth\". Swete has a verb here, καὶ προνομεύσει, \"and will plunder\", as the Hebrew has a verb.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Samaritan Pentateuch",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+24%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Smr",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+24%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Sam",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+24%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+24%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+24%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/numbers/24.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Samaritan reads \"the skull of\" (קדקד, as in Jeremiah 48:45 per the NIV and NET notes) for the Hebrew verb \"tear down\" (קרקר); NIV and NET print it, and NRSVUE's \"heads\", with no footnote, was counted as the MT (if it counted, 3 of 5 and the variant would be preferred).",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "num-26-1",
+      "ref": "Numbers 26:1",
+      "osisRef": "Num.26.1",
+      "kind": "omission",
+      "wordIds": [
+        "04v1s",
+        "04Hhz"
+      ],
+      "masoretic": {
+        "text": "בֶּן־אַהֲרֹ֥ן",
+        "gloss": "son of Aaron",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks \"son of Aaron\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete: καὶ πρὸς Ἐλεαζὰρ τὸν ἱερέα, \"and to Eleazar the priest\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk OL",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/numbers/26.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek lacks \"son of Aaron\" after Eleazar and only NRSVUE follows it; the words are in Hebrew 26:1 (the English verse also takes in Hebrew 25:19), 4Q27 has them only in reconstruction, and the Samaritan text has them.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "num-26-23",
+      "ref": "Numbers 26:23",
+      "osisRef": "Num.26.23",
+      "kind": "substitution",
+      "wordIds": [
+        "04fUh"
+      ],
+      "masoretic": {
+        "text": "הַפּוּנִֽי׃",
+        "gloss": "the Punite (clan)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QNumᵇ (4Q27)",
+          "text": "הפואי",
+          "textForm": "transcription",
+          "gloss": "the Puite (clan)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q27",
+            "fragment": "f33ii_40",
+            "lines": [
+              22
+            ],
+            "transcription": "[הפו]א##י?",
+            "preserved": "partly"
+          },
+          "textNote": "4Q27 preserves the last two letters, א and י (both damaged, the י uncertain); הפו and the father's name before it (לפואה) are reconstructed.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "הפואי",
+          "textForm": "transcription",
+          "gloss": "the Puite (clan)",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "הפואי",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "The Samaritan also writes the father's name לפואה, Puah, for לְפֻוָּה, Puvah: a spelling of the same name, not recorded (as at Genesis 46:13).",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὁ Φουαεί",
+          "textForm": "edition",
+          "gloss": "the Phouaite (Puite)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Numbers 26:19",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "The Greek census is in another order: Swete has the Issachar clans at 26:19, τῷ Φουά, δῆμος ὁ Φουαεί.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Samaritan Pentateuch, Septuagint, Vulgate, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Sam, LXX, Vg, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "SP, LXX, Vulgate, Syriac",
+          "url": "https://biblehub.com/bsb/numbers/26.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The clan name Puite (Samaritan and 4QNumᵇ הפואי, Greek Φουαεί) for the Hebrew Punite (הַפּוּנִי): nun is a different consonant, so it is recorded, as Shupham at 26:39, while the father's name Puvah/Puah is a spelling of one name (Genesis 46:13) and is not; NIV and NET print Puite, CSB and BSB note it.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "num-26-39",
+      "ref": "Numbers 26:39",
+      "osisRef": "Num.26.39",
+      "kind": "substitution",
+      "wordIds": [
+        "04q7b"
+      ],
+      "masoretic": {
+        "text": "לִשְׁפוּפָ֕ם",
+        "gloss": "of Shephupham",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "לשופם",
+          "textForm": "transcription",
+          "gloss": "of Shupham",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "לשופם",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τῷ Σωφάν",
+          "textForm": "edition",
+          "gloss": "of Sophan (Shupham)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Numbers 26:43",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "The Greek census is in another order: Swete has the Benjamin clans at 26:42–43, with Σωφάν (one p-sound, like Shupham) and no Hupham.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "a few MT mss, Samaritan Pentateuch, Vulgate, Syriac; see Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A39&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Some Hb mss, Sam, LXX, Syr, Tg, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A39&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "a few MT mss, Smr, ancient versions",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A39&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "a few MT mss, SP, Vulgate, Syriac; see LXX",
+          "url": "https://biblehub.com/bsb/numbers/26.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A39&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+26%3A39&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "S",
+            "sigla": "SP"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Shupham (Samaritan, a few Hebrew manuscripts, the Greek Σωφάν) for the Hebrew Shephupham: the same man, but a consonant differs (as Hadar/Hadad and Mash/Meshech in pack 01), and the MT's own clan name in this verse is השופמי, Shuphamite; three of the five print Shupham.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "num-31-6",
+      "ref": "Numbers 31:6",
+      "osisRef": "Num.31.6",
+      "kind": "omission",
+      "wordIds": [
+        "04eqw"
+      ],
+      "masoretic": {
+        "text": "לַצָּבָ֔א",
+        "gloss": "to the war (the second time, after \"the priest\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks the second \"to the war\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete: καὶ Φινεὲς υἱὸν Ἐλεαζὰρ υἱοῦ Ἀαρὼν τοῦ ἱερέως· καὶ τὰ ἅγια, with nothing for \"to the war\" after \"the priest\"; it also adds \"son of Aaron\", which no translation notes."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+31%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+31%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+31%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+31%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+31%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/numbers/31.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek lacks the Hebrew's second \"to the war\" (with Phinehas); only NRSVUE cites it, and the others' single \"to war\" was counted as English style for the MT. 4Q27 has the words only in reconstruction; the Samaritan has them.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "num-32-17",
+      "ref": "Numbers 32:17",
+      "osisRef": "Num.32.17",
+      "kind": "substitution",
+      "wordIds": [
+        "04HvU"
+      ],
+      "masoretic": {
+        "text": "חֻשִׁ֗ים",
+        "gloss": "hurrying (quickly)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "προφυλακὴν",
+          "textForm": "edition",
+          "gloss": "as an advance guard (vanguard)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Numbers 32:17",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ ἡμεῖς ἐνοπλισάμενοι προφυλακὴν πρότεροι τῶν υἱῶν Ἰσραήλ, \"we, armed, as an advance guard before the sons of Israel\". NET's note suggests the Greek read חֲמֻשִׁים, \"in battle array\", for חֻשִׁים.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+32%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+32%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "Greek, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+32%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/numbers/32.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+32%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+32%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek has \"as an advance guard\" (perhaps חֲמֻשִׁים, \"in battle array\") for the Hebrew \"hurrying\"; NIV and NRSVUE print it, and NET's \"armed readiness\" was counted as the MT (if it counted, 3 of 5 and the variant would be preferred). 4Q27 has the word only in reconstruction.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "num-33-8",
+      "ref": "Numbers 33:8",
+      "osisRef": "Num.33.8",
+      "kind": "substitution",
+      "wordIds": [
+        "04wMH"
+      ],
+      "masoretic": {
+        "text": "מִפְּנֵ֣י",
+        "gloss": "from before (Hahiroth)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "מפי",
+          "textForm": "transcription",
+          "gloss": "from Pi-(hahiroth)",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "מפי",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "The Samaritan reads ויסעו מפי החירת, \"they set out from Pi-hahiroth\", the name as in 33:7.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "many MT mss, Samaritan Pentateuch, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Heb mss Sam Syr OL Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Some Hb mss, Sam, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "medieval Hebrew mss, Smr, Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "Some Hebrew mss, SP, Vulgate",
+          "url": "https://biblehub.com/bsb/numbers/33.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Numbers+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "S",
+            "sigla": "SP"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "\"From Pi-hahiroth\" (Samaritan and many Hebrew manuscripts) for \"from before Hahiroth\"; four of the five print it. The Greek ἀπέναντι Εἱρὼθ, \"opposite Hiroth\", agrees with the MT, and 4Q23 has the words only in reconstruction.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-2-30",
+      "ref": "Deuteronomy 2:30",
+      "osisRef": "Deut.2.30",
+      "kind": "substitution",
+      "wordIds": [
+        "05Z1J"
+      ],
+      "masoretic": {
+        "text": "אֱלֹהֶ֜יךָ",
+        "gloss": "your God",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὁ θεὸς ἡμῶν",
+          "textForm": "edition",
+          "gloss": "our God",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 2:30",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+2%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+2%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+2%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+2%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+2%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/2.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"the Lord our God\" for \"the LORD your God\"; only NET prints it. The Samaritan has אלהיך, as the MT, and 4Q30 and 4Q31 have the word only in reconstruction.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-2-37",
+      "ref": "Deuteronomy 2:37",
+      "osisRef": "Deut.2.37",
+      "kind": "substitution",
+      "wordIds": [
+        "057vQ",
+        "05JoL"
+      ],
+      "masoretic": {
+        "text": "וְכֹ֥ל אֲשֶׁר־",
+        "gloss": "and all that (whatever the LORD our God commanded)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καθότι",
+          "textForm": "edition",
+          "gloss": "just as (the Lord our God commanded us)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 2:37",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+2%3A37&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+2%3A37&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+2%3A37&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+2%3A37&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+2%3A37&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/2.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek \"just as the Lord our God commanded\" for \"and all that the LORD our God commanded\" (the places they did not approach); only NRSVUE cites it, and NIV's similar wording, with no note, was counted as the MT. Not recorded: the Samaritan צונו and Greek ἡμῖν, \"commanded us\", which ESV's \"forbidden us\" matches with no note.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-9-16",
+      "ref": "Deuteronomy 9:16",
+      "osisRef": "Deut.9.16",
+      "kind": "omission",
+      "wordIds": [
+        "05v9T"
+      ],
+      "masoretic": {
+        "text": "עֵ֖גֶל",
+        "gloss": "a calf (a molten calf)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks \"calf\": \"a molten image\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete: καὶ ἐποιήσατε ὑμῖν ἑαυτοῖς χωνευτόν, \"and you made yourselves a molten (image)\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+9%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+9%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+9%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+9%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+9%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/9.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"a molten image\" without \"calf\"; only NRSVUE follows it, and the Samaritan has עגל.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-9-24",
+      "ref": "Deuteronomy 9:24",
+      "osisRef": "Deut.9.24",
+      "kind": "substitution",
+      "wordIds": [
+        "05Vfx"
+      ],
+      "masoretic": {
+        "text": "דַּעְתִּ֥י",
+        "gloss": "(since the day) I knew (you)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "דעתו",
+          "textForm": "transcription",
+          "gloss": "(since the day) he knew (you)",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "דעתו",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐγνώσθη",
+          "textForm": "edition",
+          "gloss": "(since the day) he became known (to you)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 9:24",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: ἀπὸ τῆς ἡμέρας ἧς ἐγνώσθη ὑμῖν, \"from the day he was made known to you\": third person, as the Samaritan, but passive.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+9%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Sam, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+9%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+9%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+9%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+9%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/9.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan and the Greek make the LORD the one who has known Israel (\"since he knew you\"), where the Hebrew has Moses (\"since I knew you\"); NRSVUE prints it and CSB notes it.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-11-14",
+      "ref": "Deuteronomy 11:14",
+      "osisRef": "Deut.11.14",
+      "kind": "substitution",
+      "wordIds": [
+        "05yqG"
+      ],
+      "masoretic": {
+        "text": "וְנָתַתִּ֧י",
+        "gloss": "and I will give",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "8QMez (8Q4)",
+          "text": "ונתן",
+          "textForm": "transcription",
+          "gloss": "and he will give",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "8Q4",
+            "fragment": "f1",
+            "lines": [
+              33
+            ],
+            "transcription": "ונתן",
+            "preserved": "all"
+          },
+          "textNote": "A mezuzah text, not a scroll of Deuteronomy. 8Q3, 4Q130, Mur4 and Xhev/se5 read ונתתי, as the MT; 4Q128 and 4Q136 have the word only in reconstruction.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "ונתן",
+          "textForm": "transcription",
+          "gloss": "and he will give",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "ונתן",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ δώσει",
+          "textForm": "edition",
+          "gloss": "and he will give",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 11:14",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Samaritan, Septuagint, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "DSS, Sam, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "SP, LXX, Vulgate",
+          "url": "https://biblehub.com/bsb/deuteronomy/11.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "\"He will give\" (a mezuzah from Qumran, the Samaritan and the Greek) for \"I will give\"; ESV and NRSVUE print it, and most of the other Qumran phylacteries and mezuzot have the MT's ונתתי.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-11-15",
+      "ref": "Deuteronomy 11:15",
+      "osisRef": "Deut.11.15",
+      "kind": "substitution",
+      "wordIds": [
+        "05Dut"
+      ],
+      "masoretic": {
+        "text": "וְנָתַתִּ֛י",
+        "gloss": "and I will give",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "8QMez (8Q4)",
+          "text": "ונתן",
+          "textForm": "transcription",
+          "gloss": "and he will give",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "8Q4",
+            "fragment": "f1",
+            "lines": [
+              34
+            ],
+            "transcription": "ו?נתן",
+            "preserved": "all"
+          },
+          "textNote": "A mezuzah text; its first letter is marked uncertain. 4Q128 also reads ונתן (first letter damaged). 8Q3, 4Q130, Mur4 and Xhev/se5 read ונתתי, as the MT.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "ונתן",
+          "textForm": "transcription",
+          "gloss": "and he will give",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "ונתן",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ δώσει",
+          "textForm": "edition",
+          "gloss": "and he will give",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 11:15",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Samaritan, Septuagint, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "DSS, Sam, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "SP, LXX, Vulgate",
+          "url": "https://biblehub.com/bsb/deuteronomy/11.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The same reading as 11:14, \"he will give\" for \"I will give\"; ESV and NRSVUE print it.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-11-30a",
+      "ref": "Deuteronomy 11:30",
+      "osisRef": "Deut.11.30",
+      "kind": "substitution",
+      "wordIds": [
+        "05tL1"
+      ],
+      "masoretic": {
+        "text": "אֵלוֹנֵ֥י",
+        "gloss": "the oaks (terebinths) of",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "אלון",
+          "textForm": "transcription",
+          "gloss": "the oak of",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "אלון",
+            "nablus6": "no difference recorded on these words"
+          },
+          "textNote": "The Samaritan also spells the name מורא and adds מול שכם (see deut-11-30b).",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τῆς δρυὸς",
+          "textForm": "edition",
+          "gloss": "the oak",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 11:30",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete continues τῆς ὑψηλῆς, \"the high (oak)\", where the Hebrew has the name Moreh.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "many Greek texts",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "SP, LXX, Syriac",
+          "url": "https://biblehub.com/bsb/deuteronomy/11.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Sam, LXX, Syr, Aq, Sym",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "S",
+            "sigla": "SP"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "\"The oak of Moreh\" (singular, as in Genesis 12:6 per the notes) for \"the oaks of Moreh\"; ESV, NRSVUE and NET print it. 1Q4, 4Q45 and 1Q5 have the word only in reconstruction.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-11-30b",
+      "ref": "Deuteronomy 11:30",
+      "osisRef": "Deut.11.30",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "05jNR",
+      "masoretic": {
+        "text": null,
+        "anchorText": "מֹרֶֽה׃",
+        "gloss": "(nothing after \"Moreh\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "מול שכם",
+          "textForm": "transcription",
+          "gloss": "opposite Shechem",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "מול שכם",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "Smr",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+11%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/11.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan adds \"opposite Shechem\" after \"Moreh\", which NET's note explains as a clarification; no translation prints it.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-18-1",
+      "ref": "Deuteronomy 18:1",
+      "osisRef": "Deut.18.1",
+      "kind": "substitution",
+      "wordIds": [
+        "05oQp"
+      ],
+      "masoretic": {
+        "text": "וְנַחֲלָת֖וֹ",
+        "gloss": "and his inheritance",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὁ κλῆρος αὐτῶν",
+          "textForm": "edition",
+          "gloss": "their portion (inheritance)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 18:1",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καρπώματα κυρίου ὁ κλῆρος αὐτῶν, φάγονται αὐτά, \"the offerings of the Lord are their portion; they shall eat them\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+18%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+18%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+18%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+18%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+18%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/18.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek \"their portion\" for \"his inheritance\"; only CSB cites it, while ESV, NIV and BSB also say \"their inheritance\" with no note, which can render \"his\" (the tribe's) and was counted as the MT. 4Q30 has the word only in reconstruction; the Samaritan = MT.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-29-10",
+      "ref": "Deuteronomy 29:10",
+      "hebrewRef": "Deut.29.9",
+      "osisRef": "Deut.29.10",
+      "kind": "substitution",
+      "wordIds": [
+        "055sa",
+        "05XfJ"
+      ],
+      "masoretic": {
+        "text": "רָאשֵׁיכֶ֣ם שִׁבְטֵיכֶ֗ם",
+        "gloss": "your heads, your tribes",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "οἱ ἀρχίφυλοι ὑμῶν",
+          "textForm": "edition",
+          "gloss": "your tribal heads (the heads of your tribes)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 29:10",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete's list goes on καὶ ἡ γερουσία ὑμῶν καὶ οἱ κριταὶ ὑμῶν, adding \"your judges\", which no translation notes.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+29%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+29%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX, Syriac",
+          "url": "https://biblehub.com/bsb/deuteronomy/29.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+29%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+29%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+29%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek \"the heads of your tribes\" for \"your heads, your tribes\"; ESV and NRSVUE print it with a note, and NET's identical wording with no note was counted as the MT (if it counted, 3 of 5). 1Q5 has the words only in reconstruction; the Samaritan = MT.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-30-16",
+      "ref": "Deuteronomy 30:16",
+      "osisRef": "Deut.30.16",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "05PE6",
+      "beforeWordId": "05kuL",
+      "masoretic": {
+        "text": null,
+        "anchorText": "אֲשֶׁ֨ר",
+        "gloss": "(the verse opens \"which I command you today\", with no \"If you obey…\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐὰν εἰσακούσῃς τὰς ἐντολὰς κυρίου τοῦ θεοῦ σου",
+          "textForm": "edition",
+          "gloss": "If you obey the commandments of the Lord your God",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 30:16",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "The Greek goes on ἃς ἐγὼ ἐντέλλομαί σοι σήμερον, \"which I command you today\", so the verse becomes a condition (\"… then you will live\").",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+30%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+30%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+30%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX mss",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+30%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+30%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/30.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek opens the verse with \"If you obey the commandments of the Lord your God\"; ESV and NRSVUE print it, CSB (twice) and NET note it, and the Samaritan has the Masoretic wording.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-31-23a",
+      "ref": "Deuteronomy 31:23",
+      "osisRef": "Deut.31.23",
+      "kind": "substitution",
+      "wordIds": [
+        "05msx"
+      ],
+      "masoretic": {
+        "text": "נִשְׁבַּ֣עְתִּי",
+        "gloss": "I swore",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὤμοσεν Κύριος",
+          "textForm": "edition",
+          "gloss": "the Lord swore",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 31:23",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/31.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"the land the Lord swore to them\" for \"the land I swore to them\"; NET notes it but keeps the MT (the pack header's \"printed by NET\" is wrong), and the Samaritan = MT.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-31-23b",
+      "ref": "Deuteronomy 31:23",
+      "osisRef": "Deut.31.23",
+      "kind": "substitution",
+      "wordIds": [
+        "056nd",
+        "05cnD"
+      ],
+      "masoretic": {
+        "text": "וְאָנֹכִ֖י אֶֽהְיֶ֥ה",
+        "gloss": "and I will be",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ αὐτὸς ἔσται",
+          "textForm": "edition",
+          "gloss": "and he will be",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 31:23",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/31.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek \"and he will be with you\" for \"and I will be with you\", the second half of the same third-person wording as deut-31-23a; only NET notes it.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-32-13",
+      "ref": "Deuteronomy 32:13",
+      "osisRef": "Deut.32.13",
+      "kind": "substitution",
+      "wordIds": [
+        "05k6M"
+      ],
+      "masoretic": {
+        "text": "וַיֹּאכַ֖ל",
+        "gloss": "and he (Israel) ate",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "יאכלהו",
+          "textForm": "transcription",
+          "gloss": "he fed him (made him eat)",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "יאכלהו",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "he fed them",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete's digitized text has ἀνεβίβασεν αὐτοὺς γενήματα ἀγρῶν (with \"on the strength of the land\" at the end of 32:12) and no verb for eating, so the Greek that NRSVUE cites was not read."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Syr Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/32.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Samaritan (and, per NRSVUE, the Greek) has \"he fed him\" for \"he ate\"; only NRSVUE cites it. NIV's and BSB's \"fed him\" and CSB's \"made him … eat\", with no note, were counted as the MT, since the letters ויאכל can also be read \"he fed\" and the LORD is the subject of the verbs around it (if NIV and CSB counted, 3 of 5). Swete's digitized text has no verb here.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-32-31",
+      "ref": "Deuteronomy 32:31",
+      "osisRef": "Deut.32.31",
+      "kind": "substitution",
+      "wordIds": [
+        "05m9g"
+      ],
+      "masoretic": {
+        "text": "פְּלִילִֽים׃",
+        "gloss": "judges (assessors)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ανοητοι",
+          "textForm": "edition",
+          "gloss": "without understanding (fools)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 32:31",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete's digitized text prints this word without accents.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A31&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/deuteronomy/32.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A31&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A31&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A31&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A31&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek \"our enemies are without understanding\" for \"our enemies are judges\" (\"as even our enemies concede\"); only NRSVUE prints it, and the Samaritan = MT.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-32-35a",
+      "ref": "Deuteronomy 32:35",
+      "osisRef": "Deut.32.35",
+      "kind": "substitution",
+      "wordIds": [
+        "05fqY"
+      ],
+      "masoretic": {
+        "text": "לִ֤י",
+        "gloss": "to me (belong)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "ליום",
+          "textForm": "transcription",
+          "gloss": "for the day (of vengeance)",
+          "edition": "MS Dublin, Chester Beatty Library 751, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Dublin, Chester Beatty Library 751",
+            "transcription": "ליום",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐν ἡμέρᾳ",
+          "textForm": "edition",
+          "gloss": "in the day (of vengeance)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 32:35",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A35&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A35&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A35&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A35&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A35&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/32.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "\"For the day of vengeance\" (Samaritan, Greek) for \"Vengeance is mine\"; only NRSVUE prints it. 4Q45 has לי followed by a damaged letter, which does not settle whether it read ליום.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-32-35b",
+      "ref": "Deuteronomy 32:35",
+      "osisRef": "Deut.32.35",
+      "kind": "substitution",
+      "wordIds": [
+        "05DHb"
+      ],
+      "masoretic": {
+        "text": "וְשִׁלֵּ֔ם",
+        "gloss": "and recompense",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "I will repay",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete's digitized verse reads ἐν ἡμέρᾳ ἐκδικήσεω ὅταν σφαλῇ ὁ ποὺς, with no verb for \"I will repay\" (and the word for vengeance cut short), so the Greek that ESV and CSB cite was not read."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/deuteronomy/32.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A35&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A35&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A35&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A35&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A35&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek \"I will repay\" for \"and recompense\" (BSB notes Romans 12:19 and Hebrews 10:30); BSB prints it, ESV and CSB note it, and NIV's \"I will repay\", with no note, was counted as the MT; the Swete text lacks the verb, and the Samaritan = MT.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-32-44",
+      "ref": "Deuteronomy 32:44",
+      "osisRef": "Deut.32.44",
+      "kind": "substitution",
+      "wordIds": [
+        "05x4P"
+      ],
+      "masoretic": {
+        "text": "וְהוֹשֵׁ֥עַ",
+        "gloss": "and Hoshea",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "ויהושע",
+          "textForm": "transcription",
+          "gloss": "and Joshua",
+          "edition": "MS Garizim 1, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Garizim 1",
+            "transcription": "ויהושע",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ησοῦς",
+          "textForm": "edition",
+          "gloss": "Iesous (Joshua)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 32:44",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete's digitized text reads αὐτὸς καὶ ησοῦς ὁ τοῦ Ναυή, evidently Ἰησοῦς with its first letter lost. The Greek verse also opens with a repeat of 31:22 and has \"this law\" for \"this song\"; no translation notes those.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A44&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A44&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A44&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A44&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A44&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX, Syriac, Vulgate",
+          "url": "https://biblehub.com/bsb/deuteronomy/32.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "S",
+            "sigla": "SP"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE",
+            "CSB",
+            "NIV",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Joshua (Samaritan ויהושע, Greek) for Hoshea, the same man's earlier name (Numbers 13:16 per CSB); a different name, not a spelling, and all five print Joshua (ESV, NRSVUE and CSB with a note; without NIV and NET it is still 3 of 5).",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-33-2a",
+      "ref": "Deuteronomy 33:2",
+      "osisRef": "Deut.33.2",
+      "kind": "substitution",
+      "wordIds": [
+        "05QFW"
+      ],
+      "masoretic": {
+        "text": "לָ֔מוֹ",
+        "gloss": "to (upon) them (him)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἡμῖν",
+          "textForm": "edition",
+          "gloss": "to (upon) us",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 33:2",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr Vg; compare Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX, Syriac, Vulgate",
+          "url": "https://biblehub.com/bsb/deuteronomy/33.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "\"Dawned upon us\" (Greek) for \"upon them\"; ESV and NRSVUE print it, NET notes it, the Samaritan has למו, and 4Q39 has the word only in reconstruction.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-33-2b",
+      "ref": "Deuteronomy 33:2",
+      "osisRef": "Deut.33.2",
+      "kind": "substitution",
+      "wordIds": [
+        "059ax",
+        "058xQ"
+      ],
+      "masoretic": {
+        "text": "וְאָתָ֖ה מֵרִבְבֹ֣ת",
+        "gloss": "and he came from the myriads (of holiness)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "ואתו מרבבות",
+          "textForm": "transcription",
+          "gloss": "and with him, from myriads (of holy ones)",
+          "edition": "MS Garizim 1, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Garizim 1",
+            "transcription": "ואתו מרבבות",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "σὺν μυριάσιν",
+          "textForm": "edition",
+          "gloss": "with myriads",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 33:2",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "The Greek has no verb \"came\" here (κατέσπευσεν ἐξ ὄρους Φαρᾶν σὺν μυριάσιν). CSB's note gives the Greek as \"with ten thousands from Kadesh\"; Swete has no word for Kadesh.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Cn; compare Gk Sam Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/33.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Samaritan \"and with him\" (ואתו) and the Greek \"with myriads\" for \"and he came from myriads\"; NRSVUE prints \"With him were myriads\" as a conjecture based on them, and the others keep \"came\".",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-33-3",
+      "ref": "Deuteronomy 33:3",
+      "osisRef": "Deut.33.3",
+      "kind": "substitution",
+      "wordIds": [
+        "05dj6"
+      ],
+      "masoretic": {
+        "text": "עַמִּ֔ים",
+        "gloss": "peoples",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τοῦ λαοῦ αὐτοῦ",
+          "textForm": "edition",
+          "gloss": "his people",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 33:3",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ ἐφείσατο τοῦ λαοῦ αὐτοῦ, \"and he spared his people\"; \"spared\" for \"loves\" is noted by no one.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/33.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "\"His people\" (Greek) for \"peoples\"; only ESV prints it, and the Samaritan has עמים. Not recorded: the Greek's οἱ ἡγιασμένοι, \"the holy ones\", without \"his\", which only NET's note mentions; the holy ones are God's either way, so the meaning does not change.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-33-8",
+      "ref": "Deuteronomy 33:8",
+      "osisRef": "Deut.33.8",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "056vN",
+      "masoretic": {
+        "text": null,
+        "anchorText": "אָמַ֔ר",
+        "gloss": "(no \"Give to Levi\" after \"he said\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QDeutʰ (4Q35)",
+          "text": "הבו ללוי",
+          "textForm": "transcription",
+          "gloss": "Give to Levi",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q35",
+            "fragment": "f11_15",
+            "lines": [
+              1
+            ],
+            "transcription": "הבו לל#ו#?[י]",
+            "preserved": "partly"
+          },
+          "textNote": "הבו is preserved; in ללוי the second ל and the ו are damaged and the י is reconstructed. 4Q45 has the verse's opening only in reconstruction.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Δότε Λευεὶ",
+          "textForm": "edition",
+          "gloss": "Give to Levi",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 33:8",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete goes on δήλους αὐτοῦ, \"his Urim\", for \"your Thummim\"; no translation notes that.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, LXX",
+          "url": "https://biblehub.com/bsb/deuteronomy/33.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "DSS, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "4QDeutʰ and the Greek add \"Give to Levi\" before \"your Thummim\"; ESV and NRSVUE print it (the pack's script took NRSVUE as only noting it), CSB notes it, and the Samaritan has no plus.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-33-12",
+      "ref": "Deuteronomy 33:12",
+      "osisRef": "Deut.33.12",
+      "kind": "substitution",
+      "wordIds": [
+        "05Ub9"
+      ],
+      "masoretic": {
+        "text": "עָלָ֑יו",
+        "gloss": "upon (beside) him",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QDeutʰ (4Q35)",
+          "text": "אל",
+          "textForm": "transcription",
+          "gloss": "God (El), or the preposition \"to\"",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q35",
+            "fragment": "f11_15",
+            "lines": [
+              5
+            ],
+            "transcription": "אל",
+            "preserved": "all"
+          },
+          "textNote": "4Q35 reads ישכן לבטח אל מחופף עליו, \"dwells securely; God (is) sheltering him\"; אל could also be \"to\", written for \"upon\".",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὁ θεὸς",
+          "textForm": "edition",
+          "gloss": "God",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 33:12",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: κατασκηνώσει πεποιθώς, καὶ ὁ θεὸς σκιάζει ἐπ’ αὐτῷ, \"he will dwell confidently, and God shelters him\". CSB's note gives \"the Most High\". The Samaritan lacks the word (ישכן לבטח וחופף עליו).",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/deuteronomy/33.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek (and probably 4QDeutʰ) has \"God\" where the Hebrew has \"upon him\", making God the one who shelters Benjamin; ESV (\"the High God\") prints it with a note and CSB notes it. NRSVUE's \"the Most High\", with no witness note, was counted as the MT (if it counted, 2 of 5).",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-33-17",
+      "ref": "Deuteronomy 33:17",
+      "osisRef": "Deut.33.17",
+      "kind": "substitution",
+      "wordIds": [
+        "054cc"
+      ],
+      "masoretic": {
+        "text": "שׁוֹר֜וֹ",
+        "gloss": "his bull (his firstborn bull)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QDeutᵇ (1Q5)",
+          "text": "שור",
+          "textForm": "transcription",
+          "gloss": "a bull",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Q5",
+            "fragment": "f20",
+            "lines": [
+              4
+            ],
+            "transcription": "ש#[ו]ר#",
+            "preserved": "partly"
+          },
+          "textNote": "1Q5 reads בכור שור הדר לו (ש and ר damaged, the middle ו reconstructed). 4Q35 reads בכור שורו, as the MT.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "שור",
+          "textForm": "transcription",
+          "gloss": "a bull",
+          "edition": "MS Garizim 1, transcribed by the Samaritanus project (Halle; S. Schorch), in the CACCHT dataset 7.5.0; Florentin & Tal 2024 (MS Nablus 6) checked through the dataset's var_ft features",
+          "sources": [
+            "dt-ucph-sp"
+          ],
+          "dataset": {
+            "source": "dt-ucph-sp",
+            "manuscript": "MS Garizim 1",
+            "transcription": "שור",
+            "nablus6": "no difference recorded on these words"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ταύρου",
+          "textForm": "edition",
+          "gloss": "of a bull",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Deuteronomy 33:17",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Septuagint, Samaritan",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Some DSS, Sam, LXX, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/33.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "\"A firstborn bull\" (1QDeutᵇ, Samaritan, Greek) for \"his firstborn bull\"; ESV and NRSVUE print it, and NIV's recast \"he is like a firstborn bull\" was counted as the MT (if it counted, 3 of 5). 4QDeutʰ has the MT's שורו.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
+    },
+    {
+      "id": "deut-33-28",
+      "ref": "Deuteronomy 33:28",
+      "osisRef": "Deut.33.28",
+      "kind": "omission",
+      "wordIds": [
+        "05hZ5"
+      ],
+      "masoretic": {
+        "text": "עֵ֣ין",
+        "gloss": "the spring of (Jacob)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks \"the spring of\": \"Jacob alone\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete: μόνος ἐπὶ γῆς Ἰακώβ, \"alone on a land, Jacob\", with no word for \"spring\"; the digitized Greek also has nothing for the verse's opening \"Israel dwells in safety\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+33%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/33.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek has no \"spring of\" (\"Jacob alone\"); NIV follows it with a note, while ESV's and CSB's \"Jacob lived/lives\" and NRSVUE's \"Jacob's abode\", with no notes, were taken as renderings of the Hebrew word as \"dwell\" (if ESV and CSB counted, 3 of 5). 4Q29 has the verse only in reconstruction.",
+      "review": {
+        "pack": "03",
+        "notes": "docs/hebrew-variants/reviews/pack-03.md"
+      }
     }
   ],
   "dataLicense": "Each reading carries its own `license`. Q readings and their transcriptions quote ETCBC/dss (Abegg) and S readings the CACCHT Samaritan dataset: CC BY-NC 4.0. G readings from Swete (First1KGreek) are CC BY-SA 4.0. These quotations keep their own licences and credits; they are not relicensed under the app's MIT licence, and CC BY-NC and CC BY-SA material is not combined under one licence. A commercial reuser would have to remove the CC BY-NC readings. The pilot's G readings come from the CCAT text and must be replaced from Swete before display.",
@@ -12307,6 +15310,36 @@
       "ref": "Judges 20:9",
       "reason": "The Greek ἀναβησόμεθα, \"we will go up\", supplies the verb that the Hebrew \"against it by lot\" implies; all six supply one, ESV and NIV \"go up\" with no note, so NRSVUE's note marks no difference of meaning (same class as Exodus 23:2 in pack 02).",
       "pack": "04"
+    },
+    {
+      "ref": "Numbers 26:17",
+      "reason": "Arodi (Samaritan לארודי; Swete 26:26 Ἀροδεί; NIV prints Arodi) is a form of the same man's name Arod, as with the Arodi note at Genesis 46:16 in pack 01.",
+      "pack": "03"
+    },
+    {
+      "ref": "Numbers 26:40",
+      "reason": "The Samaritan has לארד, \"of Ard\", before \"the clan of the Ardites\", which NIV and BSB print with a note and ESV, NRSVUE, CSB and NET supply with none; after \"the sons of Bela were Ard and Naaman\" it adds no meaning (as Genesis 21:7, Exodus 13:19). The Samaritan also lacks that opening clause, which no translation notes. NET's Greek Ἀδάρ (Swete 26:44) has the same letters as Ard in another order: a form of the same name.",
+      "pack": "03"
+    },
+    {
+      "ref": "Deuteronomy 21:23",
+      "reason": "The Greek \"everyone who hangs on a tree\" (Swete, filed under 21:21) only makes explicit what the verse already says (\"his body … on the tree\"); BSB marks it as the Greek (Galatians 3:13), but NIV, NRSVUE, CSB and NET also say \"on a tree/pole\" with no note (as Genesis 21:7, Exodus 23:2).",
+      "pack": "03"
+    },
+    {
+      "ref": "Deuteronomy 28:22",
+      "reason": "\"Drought\" (ḥōreb) for \"sword\" (ḥereb) is a different vocalization of the same letters, and no Q, G or S text in the data has it: the Samaritan has the same letters, ובחרב, 4Q30 and 4Q34 have the word only in reconstruction, and Swete's list (ἐν ἀπορίᾳ … καὶ τῇ ὤχρᾳ) has no word for this item at all. NRSVUE cites \"Gk Syr Tg\", which cannot be checked here; ESV, NIV and CSB print \"drought\" with no note, and BSB with the note \"Or sword\", as a reading of the Hebrew letters; NET prints \"sword\". With no witness reading behind it, it is dropped like a reading found only in the Syriac or Targum.",
+      "pack": "03"
+    },
+    {
+      "ref": "Deuteronomy 32:26",
+      "reason": "The Greek Διασπερῶ αὐτούς, \"I will scatter them\", interprets the rare Hebrew אַפְאֵיהֶם (NRSVUE: \"Meaning of Heb uncertain\"; its own \"make an end of them\" is not the Greek either); NIV's \"scatter\" was taken as that interpretation. The Samaritan אפי הם (Nablus 6 אפיהם) is the same letters without an aleph, noted by no one.",
+      "pack": "03"
+    },
+    {
+      "ref": "Deuteronomy 33:25",
+      "reason": "The Greek ἡ ἰσχύς σου, \"your strength\", is the usual interpretation of the rare Hebrew דָּבְאֶךָ, and all six print \"strength\" (NRSVUE: \"Meaning of Heb uncertain\"). The Samaritan רביך and the Greek \"his sandal\" for \"your bolts\" are noted by no one.",
+      "pack": "03"
     }
   ]
 }

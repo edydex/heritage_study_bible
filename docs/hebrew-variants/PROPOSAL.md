@@ -276,6 +276,13 @@ as in pack 01: wording without a note counts as the variant only when no
 Hebrew word or context could give it. Notes:
 `docs/hebrew-variants/reviews/pack-02.md`.
 
+**Pack 03, Numbers 24 to Deuteronomy (34 verses):** 32 records, 6 verses
+dropped. Most of the five print the other reading in 4 places: Numbers 26:39
+(Shupham), 33:8 (Pi-hahiroth), Deuteronomy 11:30 ("oak") and 32:44 (Joshua for
+Hoshea, all five). The peer dropped Deuteronomy 28:22 ("drought" for "sword"):
+it is the same letters with other vowels, and no Q, G or S text in the data
+reads "drought". Notes: `docs/hebrew-variants/reviews/pack-03.md`.
+
 **Pack 04, Joshua and Judges (39 verses):** 33 records, 8 verses dropped.
 Most of the five print the other reading in 9 places, among them Judges 18:30
 ("Moses" for "Manasseh", all five) and 14:15 (all five). Swete's Judges is
