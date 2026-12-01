@@ -727,6 +727,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            22
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 1
+            }
+          ],
+          "note": "οὐδέ (\"neither\") is rendered \"и\" (\"also\"), the negation being understood from the first clause."
         }
       ],
       "unmappedSource": [
@@ -738,25 +750,13 @@
         },
         {
           "tokens": [
-            22
-          ],
-          "reason": "Actual repeats its negative with nor. Russian gives a positive connective and carries the negative inside each conditional."
-        },
-        {
-          "tokens": [
             7,
             19
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "и",
-          "occurrence": 1,
-          "reason": "Russian expresses this grammatical constituent separately. No separate actual Greek word corresponds."
-        }
-      ]
+      "unmappedTarget": []
     },
     "15:5": {
       "sourceText": "ἐγώ εἰμι ἡ ἄμπελος, ὑμεῖς τὰ κλήματα. ὁ μένων ἐν ἐμοὶ κἀγὼ ἐν αὐτῷ, οὗτος φέρει καρπὸν πολύν, ὅτι χωρὶς ἐμοῦ οὐ δύνασθε ποιεῖν οὐδέν.",
@@ -2469,15 +2469,21 @@
               "note": "Actual negative indefinite gives the negation."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "как если",
+              "occurrence": 0
+            }
+          ],
+          "note": "Epexegetic ἵνα (\"that someone lay down\") is rendered \"как если\" (\"as when\")."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual introduces the illustrative clause with the subordinate purpose marker. Russian uses an explicit comparative and conditional."
-        },
         {
           "tokens": [
             7,
@@ -2486,13 +2492,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "как если",
-          "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately. No separate actual Greek word corresponds."
-        }
-      ]
+      "unmappedTarget": []
     },
     "15:14": {
       "sourceText": "ὑμεῖς φίλοι μού ἐστε, ἐὰν ποιῆτε ὃ ἐγὼ ἐντέλλομαι ὑμῖν.",

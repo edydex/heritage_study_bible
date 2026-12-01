@@ -610,15 +610,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "Distributive κατά (\"house by house\") is rendered \"в (дома)\" with the plural."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual distributes the entry from house to house. Russian uses a direct destination preposition."
-        },
         {
           "tokens": [
             3,
@@ -627,13 +633,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "в",
-          "occurrence": 0,
-          "reason": "Russian gives entering into houses. Actual writes κατά for the distribution among houses."
-        }
-      ]
+      "unmappedTarget": []
     },
     "8:4": {
       "sourceText": "Οἱ μὲν οὖν διασπαρέντες διῆλθον εὐαγγελιζόμενοι τὸν λόγον.",
@@ -3780,15 +3780,21 @@
             }
           ],
           "note": "Actual if-then particles mark the uncertain outcome after the petition. Russian expresses it with a possibility phrase."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀπό after \"repent\" is rendered by в, the preposition покаяться governs."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual marks departure from wickedness. Russian describes repenting of a sin with a different prepositional frame."
-        },
         {
           "tokens": [
             10
@@ -3806,11 +3812,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "в",
-          "occurrence": 0,
-          "reason": "Russian names the fault with в. Actual uses ἀπό after repent."
-        },
         {
           "text": "Богу",
           "occurrence": 0,
@@ -6953,6 +6954,18 @@
             }
           ],
           "note": "Actual went on his way. Russian uses continuing in the travel predicate with the same traveler."
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 1
+            }
+          ],
+          "note": "Explanatory γάρ is rendered by coordinating и."
         }
       ],
       "unmappedSource": [
@@ -6964,10 +6977,9 @@
         },
         {
           "tokens": [
-            19,
             22
           ],
-          "reason": "Actual uses an explanatory connector and gives his way with an explicit possessor. Russian uses a conjunction and leaves the path possessor implicit."
+          "reason": "Russian leaves the possessor of путь implicit."
         },
         {
           "tokens": [
@@ -6993,11 +7005,6 @@
         {
           "text": "они",
           "occurrence": 0,
-          "reason": "Russian gives this grammatical element explicitly without a separate actual Greek word at this position."
-        },
-        {
-          "text": "и",
-          "occurrence": 1,
           "reason": "Russian gives this grammatical element explicitly without a separate actual Greek word at this position."
         }
       ]

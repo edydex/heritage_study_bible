@@ -1669,22 +1669,44 @@
             }
           ],
           "note": "Actual uses a singular passive, it was agreed by or for you. Russian makes the same agreeing parties the plural subject."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "это",
+              "occurrence": 0
+            }
+          ],
+          "note": "Τί ὅτι (\"why is it that\") is rendered \"что это\"."
+        },
+        {
+          "sourceTokens": [
+            21
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπί \"at (the door)\" is rendered \"в (двери)\" after входят."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            3,
-            6
+            3
           ],
-          "reason": "Russian marks the addressee by case and writes its own form of the question."
+          "reason": "πρός is expressed by the Russian dative ей."
         },
         {
           "tokens": [
-            15,
-            21
+            15
           ],
-          "reason": "Actual says that the feet of the buriers are at the door. Russian describes the buriers entering."
+          "reason": "Actual says the buriers' feet are at the door; Russian describes the buriers entering and has no noun for feet."
         },
         {
           "tokens": [
@@ -1705,14 +1727,9 @@
           "reason": "Printed TR supplies the speech verb. Actual gives Peter and his addressee without a separate finite saying verb."
         },
         {
-          "text": "входят в",
+          "text": "входят",
           "occurrence": 0,
-          "reason": "Exact Russian specifies the buriers entering. The written Greek speaks of their feet at the door."
-        },
-        {
-          "text": "это",
-          "occurrence": 0,
-          "reason": "Synodal expresses this grammatical element separately in this construction. No separate actual Greek word corresponds."
+          "reason": "Russian recasts \"their feet are at the door\" with a verb of entering; the Greek clause has no verb."
         }
       ]
     },
@@ -5004,11 +5021,11 @@
               "occurrence": 0
             }
           ],
-          "note": "The actual saying participle starts 5:28. Synodal closes its introduction in 5:27.",
           "sourceReference": {
             "chapter": 5,
             "verse": 28
-          }
+          },
+          "note": "The actual saying participle starts 5:28. Synodal closes its introduction in 5:27."
         }
       ],
       "unmappedSource": [
@@ -7622,11 +7639,11 @@
               "occurrence": 0
             }
           ],
-          "note": "Actual prints a passive form of persuasion or compliance at the end of 5:39. Russian uses the active-looking compliance wording with the same participants.",
           "sourceReference": {
             "chapter": 5,
             "verse": 39
-          }
+          },
+          "note": "Actual prints a passive form of persuasion or compliance at the end of 5:39. Russian uses the active-looking compliance wording with the same participants."
         },
         {
           "sourceTokens": [
@@ -7638,11 +7655,11 @@
               "occurrence": 0
             }
           ],
-          "note": "Actual has the pronoun for the same person at the end of 5:39.",
           "sourceReference": {
             "chapter": 5,
             "verse": 39
-          }
+          },
+          "note": "Actual has the pronoun for the same person at the end of 5:39."
         }
       ],
       "unmappedSource": [
@@ -7797,16 +7814,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             1,
             2
           ],
-          "reason": "Actual uses two consecutive discourse markers with the subject. Russian writes a single transition."
-        },
+          "targetPhrases": [
+            {
+              "text": "же",
+              "occurrence": 0
+            }
+          ],
+          "note": "The transitional μὲν οὖν is rendered by же."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             6
@@ -7826,11 +7849,6 @@
           "text": "Господа Иисуса",
           "occurrence": 0,
           "reason": "Exact Russian spells out Lord Jesus after name. The printed TR here gives his, while actual gives the name without a separate title, name or possessive."
-        },
-        {
-          "text": "же",
-          "occurrence": 0,
-          "reason": "Synodal expresses this grammatical element separately in this construction. No separate actual Greek word corresponds."
         }
       ]
     },

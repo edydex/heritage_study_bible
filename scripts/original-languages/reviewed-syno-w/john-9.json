@@ -1467,7 +1467,7 @@
             7,
             8
           ],
-          "reason": "Actual explicitly gives a negative correction followed by but inside the second speech. Russian gives a contrast between the speakers."
+          "reason": "N1904's correction Οὐχί, ἀλλά has no Russian counterpart; Russian follows TR, which reads ἄλλοι δὲ ὅτι here."
         }
       ],
       "unmappedTarget": [
@@ -1484,7 +1484,7 @@
         {
           "text": "а",
           "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately. There is no separately printed counterpart at this position."
+          "reason": "Russian follows TR δέ (ἄλλοι δὲ ὅτι), which N1904 lacks."
         },
         {
           "text": "на",
@@ -7082,15 +7082,21 @@
               "note": "Actual seeing participle in the negative construction."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "а",
+              "occurrence": 0
+            }
+          ],
+          "note": "Additive καί joining the two outcomes is rendered contrastively by а."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "Actual coordinates the two outcomes with an additive. Russian gives a contrast between them."
-        },
         {
           "tokens": [
             2,
@@ -7101,13 +7107,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "а",
-          "occurrence": 0,
-          "reason": "Russian uses a contrastive connector for the second outcome. Actual uses additive καί."
-        }
-      ]
+      "unmappedTarget": []
     },
     "9:40": {
       "sourceText": "ἤκουσαν ἐκ τῶν Φαρισαίων ταῦτα οἱ μετ’ αὐτοῦ ὄντες, καὶ εἶπαν αὐτῷ Μὴ καὶ ἡμεῖς τυφλοί ἐσμεν;",
@@ -7475,15 +7475,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "как",
+              "occurrence": 0
+            }
+          ],
+          "note": "Logical νῦν (\"as it is\") after the unreal condition is rendered causally \"как\" (\"since\")."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "Actual introduces the contrast with the explicit time adverb now. Russian gives a causal connector."
-        },
         {
           "tokens": [
             2,
@@ -7493,11 +7499,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "как",
-          "occurrence": 0,
-          "reason": "Russian supplies the causal connector with saying. Actual has the time adverb now."
-        },
         {
           "text": "бы",
           "occurrence": 0,

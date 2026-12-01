@@ -1297,15 +1297,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "же",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί opening the astonished question is rendered by же after Как."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual opening conjunction is expressed by the Russian discourse particle."
-        },
         {
           "tokens": [
             8
@@ -1319,13 +1325,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "же",
-          "occurrence": 0,
-          "reason": "Russian puts a discourse particle alongside the question adverb; actual begins with καί."
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:9": {
       "sourceText": "Πάρθοι καὶ Μῆδοι καὶ Ἐλαμεῖται, καὶ οἱ κατοικοῦντες τὴν Μεσοποταμίαν, Ἰουδαίαν τε καὶ Καππαδοκίαν, Πόντον καὶ τὴν Ἀσίαν,",
@@ -1653,11 +1653,11 @@
               "occurrence": 0
             }
           ],
-          "note": "Printed actual Greek 2:11 begins this identity phrase, while Russian completes 2:10 with it.",
           "sourceReference": {
             "chapter": 2,
             "verse": 11
-          }
+          },
+          "note": "Printed actual Greek 2:11 begins this identity phrase, while Russian completes 2:10 with it."
         },
         {
           "sourceTokens": [
@@ -1669,11 +1669,11 @@
               "occurrence": 3
             }
           ],
-          "note": "Printed actual Greek 2:11 begins this identity phrase, while Russian completes 2:10 with it.",
           "sourceReference": {
             "chapter": 2,
             "verse": 11
-          }
+          },
+          "note": "Printed actual Greek 2:11 begins this identity phrase, while Russian completes 2:10 with it."
         },
         {
           "sourceTokens": [
@@ -1685,11 +1685,11 @@
               "occurrence": 0
             }
           ],
-          "note": "Printed actual Greek 2:11 begins this identity phrase, while Russian completes 2:10 with it.",
           "sourceReference": {
             "chapter": 2,
             "verse": 11
-          }
+          },
+          "note": "Printed actual Greek 2:11 begins this identity phrase, while Russian completes 2:10 with it."
         }
       ],
       "unmappedSource": [
@@ -1976,24 +1976,23 @@
             }
           ],
           "note": "Actual one toward another renders the same mutual address."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             10,
             12
           ],
-          "reason": "The actual wants-to-be construction asks what it is or means. Russian uses a separate meaning predicate."
+          "targetPhrases": [
+            {
+              "text": "значит",
+              "occurrence": 0
+            }
+          ],
+          "note": "The idiom θέλει ... εἶναι (\"wants to be\") means \"signifies\"."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "значит",
-          "occurrence": 0,
-          "reason": "Russian asks for meaning with an explicit predicate. Actual expresses the question by θέλει and the infinitive of being."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "2:13": {
       "sourceText": "ἕτεροι δὲ διαχλευάζοντες ἔλεγον ὅτι Γλεύκους μεμεστωμένοι εἰσίν.",
@@ -4323,15 +4322,21 @@
             }
           ],
           "note": "Actual masculine genitive pronoun refers in context to death, which becomes the Russian dative personified holder."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "узы",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὠδῖνας \"pangs\" is rendered \"bonds\", the other sense of the Hebrew חֶבְלֵי מָוֶת behind the phrase."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "The actual and printed TR have birth pangs or pains of death; Russian uses bonds imagery."
-        },
         {
           "tokens": [
             15
@@ -4352,11 +4357,6 @@
           "text": "но",
           "occurrence": 0,
           "reason": "Russian introduces the raised clause as contrast, while actual uses the continuing relative."
-        },
-        {
-          "text": "узы",
-          "occurrence": 0,
-          "reason": "The Russian bonds image has no separately matching noun in actual Greek, which uses ὠδῖνας."
         }
       ]
     },
@@ -5072,15 +5072,21 @@
             }
           ],
           "note": "The actual make-known predicate is rendered by the Russian causing-to-know construction."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "пред",
+              "occurrence": 0
+            }
+          ],
+          "note": "μετά \"with (your presence)\" is rendered \"пред (лицом)\" (\"before your face\")."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual with expresses presence with the face. Russian expresses position in front of the face."
-        },
         {
           "tokens": [
             8
@@ -5089,11 +5095,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "пред",
-          "occurrence": 0,
-          "reason": "Russian states presence before the addressee. Actual relates the face phrase with μετά."
-        },
         {
           "text": "Ты",
           "occurrence": 0,
@@ -6115,15 +6116,21 @@
             }
           ],
           "note": "Actual passive participle gives the entire Russian auxiliary and elevated predicate."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 0
+            }
+          ],
+          "note": "Postpositive τε joining the two participles is rendered by и before the second."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual combines the two participles with a postpositive connector in the promise phrase. Russian places its conjunction between the participles."
-        },
         {
           "tokens": [
             21
@@ -6147,11 +6154,6 @@
           "text": "Он",
           "occurrence": 0,
           "reason": "Russian supplies the continuing third-person subject."
-        },
-        {
-          "text": "и",
-          "occurrence": 0,
-          "reason": "Russian explicitly joins the two participles. Actual has postpositive τε in the promise phrase."
         },
         {
           "text": "ныне",
