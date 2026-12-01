@@ -2,8 +2,8 @@
 
 ## Claimed now
 
-- **UKRK-R New Testament.** Matthew, Titus, Galatians, Ephesians, Philippians and both Timothy letters are complete; Hebrews is now complete; 2 Corinthians is complete; Revelation and 1 Corinthians are complete. Only Luke and John remain; Luke 1–10, 12 and 16–18 are reviewed.
-- The installed UKRK New Testament has 7,955 displayed verses. Review covers 6,607 displayed verses across 229 chapters. Of those, 6,593 have a linked Greek phrase. The remaining 1,348 displayed verses still need review.
+- **UKRK-R New Testament.** Matthew, Titus, Galatians, Ephesians, Philippians and both Timothy letters are complete; Hebrews is now complete; 2 Corinthians is complete; Revelation and 1 Corinthians are complete. Only Luke and John remain; Luke 1–18 are reviewed.
+- The installed UKRK New Testament has 7,955 displayed verses. Review covers 6,763 displayed verses across 233 chapters. Of those, 6,749 have a linked Greek phrase. The remaining 1,192 displayed verses still need review.
 
 ## Done
 
@@ -65,6 +65,8 @@
 - 2026-12-01: completed 1 Corinthians 10–16 and reviewed Luke 1–6 and 9–10 (639 displayed verses). Independently verified 43 new retained spans and six already-marked literal ranges preserved without duplication. All physical boundary moves in Luke 1 and 6 kept exact.
 
 - 2026-11-30 (Pacific): independently reviewed Luke 7–8, 12 and 16–18 (276 additional displayed verses). Twenty newly checked retained wording spans and five existing ranges preserved. Luke 17:36 is explicitly source-absent.
+
+- 2026-11-30 (Pacific): reviewed Luke 11 and 13–15 (156 additional displayed verses), with eight new retained spans and six previously marked equivalent ranges preserved. Luke 14:30 λέγοντες links to the end of Ukrainian 14:29.
 
 ## Ready to merge
 
