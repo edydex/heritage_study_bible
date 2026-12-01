@@ -161,6 +161,57 @@ Times each translation prints the non-Masoretic reading in its text, out of
 because translations follow or note them, so these numbers do not represent
 the Bible as a whole.
 
+## First pass from the BSB footnotes (1 December 2026)
+
+The owner chose to reach the whole Old Testament first through the Berean
+Standard Bible's footnotes, which are public domain and can be shown word for
+word. `scripts/original-languages/extract-bsb-footnotes.py` reads eBible.org's
+BSB USFM (`engbsb_usfm.zip`, sha256 `75ca91d5…`) and writes two things:
+
+- **Every BSB footnote** in `public/data/translations/BSB-footnotes/<book>.json`:
+  4,846 notes. 4,810 stand in verses, of which 4,807 are placed at a character
+  offset in the app's BSB verse text (2 of them in the neighbouring verse,
+  where the verse division differs) and 3 could not be placed. The other 36
+  stand in psalm titles, which the app does not show. Each note keeps the
+  word before it and the witnesses it names.
+- **The variant first pass** in
+  `scripts/original-languages/hebrew-variants-first-pass.json`: 498 verses.
+  31 are the pilot's reviewed verses; 467 have a BSB note naming the Dead Sea
+  Scrolls (DSS), the Septuagint (LXX) or the Samaritan Pentateuch (SP). Of the
+  512 notes:
+  - in 236, BSB prints the reading of the witnesses its note lists first;
+  - in 255, BSB prints the Hebrew and the note gives another reading;
+  - in 4, BSB follows a witness outside Q, G and S;
+  - 17 are unclear (for example "Or X; see also LXX", which may be a
+    different sense rather than a different text).
+
+  The script leaves out 13 notes (name forms such as "Eloth is a variant of
+  Elath", and explanations such as "That is, Heliopolis, as in LXX") and
+  lists them in `leftOut`.
+
+The BSB notes reach 28 of the pilot's 31 verses. The three without a BSB note
+are Genesis 2:2, Deuteronomy 32:15 and Isaiah 40:6, where BSB prints "I said"
+without a note. So the first pass is a strong start but not complete; the
+review adds a recall check (below).
+
+**Display (a request to Codex):**
+
+1. **BSB column.** Show each footnote after the character at its `offset`,
+   as a small marker that opens the note. Notes with `offset: null` can sit at
+   the end of the verse.
+2. **Hebrew column.** A first-pass verse with `status: bsb-note` gets a quiet
+   marker at the end of the verse, with no toggle. It opens a panel with the
+   BSB note verbatim, labelled "Berean Standard Bible footnote, not yet
+   reviewed". A verse with `status: reviewed` uses its full record instead:
+   word markers, and a toggle where the preferred reading is not Masoretic.
+
+**Review.** Each `bsb-note` verse becomes a full record, in packs of about 40
+with an author review and an independent peer review. Each record gets the
+word ids, the Q and S text from the two datasets, the Greek from Swete
+(First1KGreek, CC BY-SA 4.0, commit `ed91552c`), what the five translations
+do, and the preferred reading. The recall check reads all five translations
+for about 40 random chapters and counts variant places that BSB's notes miss.
+
 ## Re-sourcing the Q and S readings (1 December 2026)
 
 Every Q reading was found in Abegg's transcriptions (ETCBC/dss 2.0.5) and
