@@ -166,7 +166,7 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
     translations rebuild identically, and the ownership check is clean.
   - `node --test tests/*.test.mjs`: 159 of 159. `npx vitest run`: 518 of 518
     (re-run after scan 2).
-- **Separate batch, `claude/hebrew-uxlc` (tip `1db67587`): the Hebrew base
+- **Separate batch, `claude/hebrew-uxlc` (tip `a65a60d7`): the Hebrew base
   text corrected from UXLC 2.6** (owner's request, 2026-11-30), plus a 36-entry
   variant-layer pilot and proposal (`docs/hebrew-variants/`). The owner has
   since decided: Heritage is non-commercial, so CC BY-NC Dead Sea Scroll and
@@ -192,6 +192,13 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
     OT verses (31 reviewed, 467 with a BSB note naming DSS, LXX or SP). The
     variant layer stays without toggles on these until each is reviewed. See
     Requests.
+  - 2026-12-01 (`a65a60d7`): the variant file is now
+    `scripts/original-languages/hebrew-variants.json` (was
+    `hebrew-variants-pilot.json`). Review pack 01 (Genesis, 31 verses) added
+    24 records, each author- and peer-reviewed and checked against the data;
+    5 have the non-Masoretic reading preferred. Remaining Old Testament
+    places are being found from the five translations' footnotes on
+    BibleGateway (one page per 15 seconds, robots.txt pace).
   - The OSHB words, ids, lemmas and morphology stay as pinned. The written
     text of 4,982 words is corrected from the Unicode/XML Leningrad Codex 2.6
     (tanach.us): accents, vowels, maqqef and 5 consonants. The generator also
