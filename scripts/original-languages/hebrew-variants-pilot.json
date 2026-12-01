@@ -1,0 +1,3743 @@
+{
+  "schemaVersion": 1,
+  "id": "hebrew-variants-pilot",
+  "status": "pilot; not wired into the reader",
+  "checked": "2026-11-30",
+  "description": "Places where modern translations depart from (or footnote departures from) the Masoretic text of the Leningrad Codex in favour of another ancient witness. Meaning-bearing differences only.",
+  "baseText": {
+    "id": "WLC-OSHB",
+    "oshbRevision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "corrections": "UXLC 2.6",
+    "doc": "docs/HEBREW-UXLC.md"
+  },
+  "witnesses": {
+    "Q": "Dead Sea Scrolls: Hebrew manuscripts from Qumran and other Judean Desert sites",
+    "G": "Septuagint (Old Greek); text is Greek, never retroverted Hebrew",
+    "S": "Samaritan Pentateuch (Hebrew)"
+  },
+  "fields": {
+    "kind": "substitution (wordIds are replaced) | addition (words added after afterWordId; beforeWordId given when the addition opens the next verse) | edition (whole-book label, never toggled)",
+    "masoretic.text": "the Masoretic words exactly as in the app data (null for additions; anchorText is the word the addition follows)",
+    "readings[].text": "Hebrew for Q and S, Greek for G, as printed by the cited source; null when the wording was not read",
+    "readings[].textForm": "edition | transcription | cited (a form quoted, sometimes vocalized, by a secondary source)",
+    "followedBy / notedBy": "translations with the reading in their main text / only in a footnote; cites = witnesses the footnote names (abbreviated, not quoted)",
+    "neither": "translations whose text is neither reading (emendation, interpretation or a marked gap)",
+    "preferred": "the reading most of ESV, NIV, NRSVUE, CSB and NET put in their text; BSB is recorded but not counted",
+    "uhtDecision": "reserved for the owner's future Ukrainian Heritage Translation; always null in this pilot",
+    "confidence": "verified = each translation's handling and the existence of each witness reading were read in a public source; partly verified = a witness's wording, siglum or attribution could not be read or conflicts"
+  },
+  "translations": {
+    "ESV": "English Standard Version",
+    "NIV": "New International Version (2011)",
+    "NRSVUE": "New Revised Standard Version Updated Edition",
+    "CSB": "Christian Standard Bible",
+    "NET": "NET Bible (notes as shown on BibleGateway)",
+    "BSB": "Berean Standard Bible (Bible Hub chapter pages)",
+    "checkedAt": "biblegateway.com five-version pages and biblehub.com/bsb, 2026-11-30"
+  },
+  "sources": {
+    "blb-lxx": {
+      "title": "Septuagint (LXX), Greek text credited to the CCAT (University of Pennsylvania) Septuagint files, as displayed by Blue Letter Bible",
+      "url": "https://www.blueletterbible.org/lxx/gen/1/1/",
+      "basis": "CCAT/CATSS text based on Rahlfs, Septuaginta (1935), adapted towards the Göttingen editions (CCAT lxxmorph readme)"
+    },
+    "ccat-readme": {
+      "title": "CCAT lxxmorph 0-readme.txt",
+      "url": "https://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/0-readme.txt"
+    },
+    "florentin-tal-2024": {
+      "title": "Moshe Florentin and Abraham Tal, The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text (Open Book Publishers, 2024), doi:10.11647/OBP.0415",
+      "url": "https://doi.org/10.11647/OBP.0415",
+      "license": "CC BY-NC 4.0 (copyright page)",
+      "parts": {
+        "introduction §2.2": "https://books.openbookpublishers.com/10.11647/obp.0415.02.pdf",
+        "text": "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf"
+      }
+    },
+    "tov-2023-deut32-8": {
+      "title": "Emanuel Tov, \"The Sons of Israel or God? – Deuteronomy 32:8\", TheTorah.com (2023)",
+      "url": "https://thetorah.com/article/the-sons-of-israel-or-god-deuteronomy-32-8"
+    },
+    "tov-2023-deut32-43": {
+      "title": "Emanuel Tov, \"Acclaim, O Nations – Deuteronomy 32:43\", TheTorah.com (2023); table MT / LXX (Hebrew reconstruction) / 4QDeutq",
+      "url": "https://www.thetorah.com/article/acclaim-o-nations-deuteronomy-32-43"
+    },
+    "bas-deut32-8": {
+      "title": "Biblical Archaeology Society library sidebar \"Deuteronomy 32:8\" (view attributed to Hendel); Hebrew printed in a legacy font transliteration",
+      "url": "https://library.biblicalarchaeology.org/sidebar/deuteronomy-328/"
+    },
+    "brettler-2015-exod1-5": {
+      "title": "Marc Zvi Brettler, \"All of Jacob's Descendants Numbered Seventy-Five – The Opening of Exodus in the Dead Sea Scrolls\", TheTorah.com (2015)",
+      "url": "https://www.thetorah.com/article/all-of-jacobs-descendants-numbered-seventy-five-the-opening-of-exodus-in-the-dead-sea-scrolls"
+    },
+    "ferguson-2022-isa53": {
+      "title": "Anthony Ferguson, \"Part 5: The Servant Who Sees Light after Anguish\", Text & Canon Institute (16 April 2022)",
+      "url": "https://textandcanon.org/part-5-the-servant-who-sees-light-after-anguish/"
+    },
+    "katz-2022-ps145": {
+      "title": "Ben Zion Katz, \"The Missing Nun Verse in Ashrei\", The Seforim Blog (February 2022); transcription of an 11QPsa photograph from the 1993 Library of Congress exhibition catalogue",
+      "url": "https://seforimblog.com/2022/02/the-missing-nun-verse-in-ashrei/"
+    },
+    "bibelkommentare-lxx-ps144": {
+      "title": "Septuaginta (LXX), Psalm 144, print export from bibelkommentare.de (edition not stated)",
+      "url": "https://www.bibelkommentare.de/bibel/lxx/export/psalm/144"
+    },
+    "brenton-ps144": {
+      "title": "Brenton, The Septuagint in English (1851), Psalm 144 at eBible.org (verse 13a)",
+      "url": "https://ebible.org/study/content/texts/eng-Brenton/PS144.html"
+    },
+    "wikipedia-psalm145": {
+      "title": "Wikipedia, \"Psalm 145\" (11QPsa nun line; Greek 13α)",
+      "url": "https://en.wikipedia.org/wiki/Psalm_145"
+    },
+    "hutton-2023-goliath": {
+      "title": "Jeremy M. Hutton, \"Why Is David and Goliath's Story 40% Longer in the MT Than in the LXX?\", TheTorah.com (2023)",
+      "url": "https://thetorah.com/article/why-is-david-and-goliaths-story-40-longer-in-the-mt-than-in-the-lxx"
+    },
+    "billington-2007-jets": {
+      "title": "Clyde E. Billington, \"Goliath and the Exodus Giants: How Tall Were They?\", JETS 50/3 (2007) 489–508",
+      "url": "https://etsjets.org/wp-content/uploads/2010/06/files_JETS-PDFs_50_50-3_JETS_50-3_489-508_Billington.pdf"
+    },
+    "wikipedia-samuel-scroll": {
+      "title": "Wikipedia, \"Samuel Scroll\" (4QSama readings at 1 Sam 1:23, 1:24; Nahash passage)",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Scroll"
+    },
+    "wikipedia-pierced": {
+      "title": "Wikipedia, \"They have pierced my hands and my feet\" (Naḥal Ḥever fragment כארו; cites DJD XXXVIII)",
+      "url": "https://en.wikipedia.org/wiki/They_have_pierced_my_hands_and_my_feet"
+    },
+    "wikipedia-djd": {
+      "title": "Wikipedia, \"Discoveries in the Judaean Desert\" (list of volumes)",
+      "url": "https://en.wikipedia.org/wiki/Discoveries_in_the_Judaean_Desert"
+    },
+    "wikipedia-dss-list": {
+      "title": "Wikipedia, \"List of the Dead Sea Scrolls\" (contents of 4Q13, 4Q37, 4Q44, 4Q51)",
+      "url": "https://en.wikipedia.org/wiki/List_of_the_Dead_Sea_Scrolls"
+    },
+    "wikipedia-jeremiah": {
+      "title": "Wikipedia, \"Book of Jeremiah\" (Greek about one eighth shorter, arranged differently; both versions among the Dead Sea Scrolls; citing Blenkinsopp 1996)",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Jeremiah"
+    },
+    "newsom-2022-thetorah": {
+      "title": "Carol A. Newsom, \"There Was Never One Version of the Bible\", TheTorah.com (2022)",
+      "url": "https://www.thetorah.com/article/there-was-never-one-version-of-the-bible"
+    },
+    "pakkala-2026-thetorah": {
+      "title": "Juha Pakkala, \"Scribes Edited the Bible to Omit Problematic Texts\", TheTorah.com (2026)",
+      "url": "https://www.thetorah.com/article/scribes-edited-the-bible-to-omit-problematic-texts"
+    }
+  },
+  "licensing": [
+    {
+      "resource": "ETCBC/dss (Text-Fabric Dead Sea Scrolls, Abegg transcriptions)",
+      "witness": "Q",
+      "pages": [
+        "https://github.com/ETCBC/dss",
+        "https://raw.githubusercontent.com/ETCBC/dss/master/LICENSE",
+        "https://raw.githubusercontent.com/ETCBC/dss/master/.zenodo.json",
+        "https://raw.githubusercontent.com/ETCBC/dss/master/docs/about.md"
+      ],
+      "finding": "Data CC BY-NC 4.0 (LICENSE file is the CC BY-NC 4.0 legal text; README and .zenodo.json say the same; version 2.0.5, doi:10.5281/zenodo.2652849). Program code MIT. docs/about.md: the texts were provided by Martin Abegg, who gave permission to distribute the results under CC BY-NC; transcriptions primarily reflect the DJD series.",
+      "allows": "Copying and adapting with attribution, non-commercial only.",
+      "status": "verified"
+    },
+    {
+      "resource": "Leon Levy Dead Sea Scrolls Digital Library (Israel Antiquities Authority)",
+      "witness": "Q",
+      "pages": [
+        "https://www.deadseascrolls.org.il/terms"
+      ],
+      "finding": "Website, text and images © Israel Antiquities Authority, all rights reserved; no reproduction, display, modification or distribution except single copies for private use without the IAA's prior written permission; licensing on request.",
+      "allows": "Viewing and linking only; no images or transcriptions in the app without a licence.",
+      "status": "verified"
+    },
+    {
+      "resource": "The Digital Dead Sea Scrolls, Israel Museum, Jerusalem",
+      "witness": "Q",
+      "pages": [
+        "http://dss.collections.imj.org.il/terms_pg"
+      ],
+      "finding": "Website, text and photos © The Israel Museum, Jerusalem, 2011, all rights reserved; nothing may be downloaded, copied or reproduced without permission except single copies for research or private study; image reproduction needs prior permission or a licence.",
+      "allows": "Viewing and linking only.",
+      "status": "verified"
+    },
+    {
+      "resource": "CCAT/CATSS Septuagint (LXXM), the Greek shown by Blue Letter Bible",
+      "witness": "G",
+      "pages": [
+        "https://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/0-readme.txt"
+      ],
+      "finding": "Not to be used, directly or indirectly, for commercial purposes without prior written consent; people given copies must register with CCAT through its User Declaration; use in publications must be acknowledged. Base text Rahlfs (1935), adapted towards the Göttingen editions.",
+      "allows": "Reading and checking; not a text to bundle.",
+      "status": "verified"
+    },
+    {
+      "resource": "Swete, The Old Testament in Greek (Cambridge), digital text in OpenGreekAndLatin/First1KGreek (tlg0527)",
+      "witness": "G",
+      "pages": [
+        "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/license.md",
+        "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0527/tlg001/__cts__.xml"
+      ],
+      "finding": "Repository licence CC BY-SA 4.0; the Genesis record names Swete, Cambridge University Press, 1901 (vol. 1). Swete's printed edition being public domain is stated only indirectly (archive.org scans listed as a \"public domain source\" in eliranwong/LXX-Swete-1930).",
+      "allows": "Copying and adapting, including commercially, with attribution and share-alike.",
+      "status": "verified (licence); Swete public-domain status not checked on a primary page"
+    },
+    {
+      "resource": "eliranwong/LXX-Swete-1930",
+      "witness": "G",
+      "pages": [
+        "https://github.com/eliranwong/LXX-Swete-1930"
+      ],
+      "finding": "Repository labelled GPL-3.0; README: Swete's text (1909–1930 editions), supplied by Pasquale Amicarelli, with archive.org scans listed as the public-domain source. LICENSE text not read.",
+      "allows": "GPL-3.0 terms (awkward for text data).",
+      "status": "partly verified"
+    },
+    {
+      "resource": "Rahlfs–Hanhart Septuaginta (Deutsche Bibelgesellschaft) and the Göttingen Septuaginta",
+      "witness": "G",
+      "pages": [
+        "https://www.die-bibel.de/en/en/online-bibles/septuagint-lxx/read-the-bible-text/bibel/text/lesen/stelle/1/40001/49999/"
+      ],
+      "finding": "Terms not read (the publisher's online Bible returned HTTP 403).",
+      "allows": "unverified",
+      "status": "unverified"
+    },
+    {
+      "resource": "DT-UCPH/sp (Text-Fabric Samaritan Pentateuch)",
+      "witness": "S",
+      "pages": [
+        "https://github.com/dt-ucph/sp"
+      ],
+      "finding": "README licence badge CC BY-NC 4.0 (\"You can use the dataset freely for research and education\"); text from the Halle Samaritanus project (S. Schorch), transcribing MS Dublin, Chester Beatty Library 751 (Gen 1–Deut 32:36) and MS Garizim 1; it also records variants from the Florentin & Tal edition. LICENSE file text not read.",
+      "allows": "Non-commercial use with attribution.",
+      "status": "verified (README)"
+    },
+    {
+      "resource": "Florentin & Tal, The Samaritan Pentateuch (Open Book Publishers, 2024), MS Nablus 6",
+      "witness": "S",
+      "pages": [
+        "https://books.openbookpublishers.com/10.11647/obp.0415.01.pdf"
+      ],
+      "finding": "Copyright page: © 2024 Moshe Florentin and Abraham Tal, CC BY-NC 4.0 (share, copy, distribute; adapt for non-commercial purposes; attribution required).",
+      "allows": "Non-commercial use with attribution.",
+      "status": "verified"
+    },
+    {
+      "resource": "von Gall, Der hebräische Pentateuch der Samaritaner (1914–1918)",
+      "witness": "S",
+      "pages": [],
+      "finding": "Public-domain status was seen only in a third-party dataset card; no digital text or primary page checked.",
+      "allows": "unverified",
+      "status": "unverified"
+    }
+  ],
+  "counts": {
+    "G reading text not read": 3,
+    "G reading text recorded": 31,
+    "Greek-only cases": 6,
+    "Q reading text not read": 9,
+    "Q reading text recorded": 16,
+    "S reading text recorded": 6,
+    "cases with G": 33,
+    "cases with Q": 25,
+    "cases with S": 6,
+    "confidence partly verified": 12,
+    "confidence verified": 24,
+    "preferred masoretic": 16,
+    "preferred variant": 19,
+    "witness set G": 6,
+    "witness set G+Q": 21,
+    "witness set G+Q+S": 1,
+    "witness set G+S": 5,
+    "witness set Q": 3,
+    "entries": 36,
+    "toggleable variants": 35
+  },
+  "variants": [
+    {
+      "id": "gen-2-2",
+      "ref": "Genesis 2:2",
+      "osisRef": "Gen.2.2",
+      "kind": "substitution",
+      "wordIds": [
+        "01Nq4",
+        "01rZH"
+      ],
+      "masoretic": {
+        "text": "בַּיּ֣וֹם הַשְּׁבִיעִ֔י",
+        "gloss": "on the seventh day (God finished his work)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "ביום הששי",
+          "textForm": "edition",
+          "gloss": "on the sixth day",
+          "edition": "Florentin & Tal 2024 (MS Nablus 6), The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text",
+          "sources": [
+            "https://books.openbookpublishers.com/10.11647/obp.0415.02.pdf (§2.2.1.2)",
+            "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf"
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐν τῇ ἡμέρᾳ τῇ ἕκτῃ",
+          "textForm": "edition",
+          "gloss": "on the sixth day",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/gen/2/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+2%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Sam, LXX, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+2%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+2%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+2%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+2%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/genesis/2.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Only NRSVUE adopts \"sixth day\"; the Samaritan edition explains the change as removing a clash with Exodus 20:11."
+    },
+    {
+      "id": "gen-4-8",
+      "ref": "Genesis 4:8",
+      "osisRef": "Gen.4.8",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "01QTj",
+      "masoretic": {
+        "text": null,
+        "anchorText": "אָחִ֑יו",
+        "gloss": "(Cain spoke to Abel) his brother — no words are reported",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "נלכה השדה",
+          "textForm": "edition",
+          "gloss": "Let us go out to the field",
+          "edition": "Florentin & Tal 2024 (MS Nablus 6), The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text",
+          "sources": [
+            "https://books.openbookpublishers.com/10.11647/obp.0415.02.pdf (§2.2.1.1)",
+            "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf"
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "διέλθωμεν εἰς τὸ πεδίον",
+          "textForm": "edition",
+          "gloss": "Let us go through into the plain",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/gen/4/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Samaritan Pentateuch, Septuagint, Vulgate, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+4%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+4%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Sam, LXX, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+4%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Smr, LXX, Vulgate, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+4%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "SP, LXX, Syriac, Vulgate",
+          "url": "https://biblehub.com/bsb/genesis/4.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Samaritan, Septuagint, Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+4%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "S",
+            "sigla": "SP"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Cain's words are missing from the Masoretic text; the Samaritan Pentateuch and the Septuagint supply them, and four of the five translations follow."
+    },
+    {
+      "id": "gen-10-4",
+      "ref": "Genesis 10:4",
+      "osisRef": "Gen.10.4",
+      "kind": "substitution",
+      "wordIds": [
+        "01WDj"
+      ],
+      "masoretic": {
+        "text": "וְדֹדָנִֽים",
+        "gloss": "and Dodanim",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "רדנים",
+          "textForm": "edition",
+          "gloss": "Rodanim (Florentin & Tal: \"Rudanem\")",
+          "edition": "Florentin & Tal 2024 (MS Nablus 6), The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text",
+          "sources": [
+            "https://books.openbookpublishers.com/10.11647/obp.0415.02.pdf (fn. 36)",
+            "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf"
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Ῥόδιοι",
+          "textForm": "edition",
+          "gloss": "Rhodians",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/gen/10/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "some MT mss, Samaritan Pentateuch; see Septuagint and 1 Chr 1:7",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+10%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Heb mss Sam Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+10%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "SP, some MT mss; see LXX and 1 Chr 1:7",
+          "url": "https://biblehub.com/bsb/genesis/10.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "some Hb mss, LXX; 1 Chr 1:7",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+10%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "most MT mss vs 1 Chr 1:7 only; no ancient version named",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+10%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+10%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "A dalet/resh difference that changes the people named; some Masoretic manuscripts and 1 Chronicles 1:7 also read Rodanim, so this is not only a versional reading."
+    },
+    {
+      "id": "gen-47-21",
+      "ref": "Genesis 47:21",
+      "osisRef": "Gen.47.21",
+      "kind": "substitution",
+      "wordIds": [
+        "01iCc",
+        "01jGC",
+        "01evN"
+      ],
+      "masoretic": {
+        "text": "הֶעֱבִ֥יר אֹת֖וֹ לֶעָרִ֑ים",
+        "gloss": "he removed them to the cities",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "העביד אתו לעבדים",
+          "textForm": "edition",
+          "gloss": "he enslaved them as slaves",
+          "edition": "Florentin & Tal 2024 (MS Nablus 6), The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text",
+          "sources": [
+            "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf",
+            "https://books.openbookpublishers.com/10.11647/obp.0415.02.pdf (§2.2.1.1)"
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "κατεδουλώσατο αὐτῷ εἰς παῖδας",
+          "textForm": "edition",
+          "gloss": "he enslaved them to himself as servants",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/gen/47/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Samaritan, Septuagint, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+47%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Samaritan Pentateuch, Septuagint; see Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+47%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Sam Gk; compare Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+47%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Sam, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+47%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Smr, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Genesis+47%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "SP, LXX, Vulgate",
+          "url": "https://biblehub.com/bsb/genesis/47.htm"
+        }
+      ],
+      "notedBy": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "S",
+            "sigla": "SP"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "All six translations follow the Samaritan and Greek reading (dalet/resh: העביד for העביר, לעבדים for לערים)."
+    },
+    {
+      "id": "exod-1-5",
+      "ref": "Exodus 1:5",
+      "osisRef": "Exod.1.5",
+      "kind": "substitution",
+      "wordIds": [
+        "02v6U",
+        "025SS"
+      ],
+      "masoretic": {
+        "text": "שִׁבְעִ֣ים נָ֑פֶשׁ",
+        "gloss": "seventy persons",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QExodᵇ (4Q13)",
+          "text": "חמש ושבעים נפש",
+          "textForm": "transcription (fragmentary context omitted)",
+          "gloss": "five and seventy persons",
+          "edition": "DJD XII: E. Ulrich, F. M. Cross et al., Qumran Cave 4.VII: Genesis to Numbers (1994)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "volume inferred from its title"
+          },
+          "sources": [
+            "brettler-2015-exod1-5",
+            "wikipedia-dss-list"
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "πέντε καὶ ἑβδομήκοντα",
+          "textForm": "edition",
+          "gloss": "seventy-five",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/exo/1/1/"
+          ]
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls, Septuagint; Acts 7:14",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, DSS; Acts 7:14",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Greek; two Qumran manuscripts (study note)",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, LXX; Acts 7:14",
+          "url": "https://biblehub.com/bsb/exodus/1.htm"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+1%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "No translation adopts seventy-five, but four footnote it; Acts 7:14 has the same number."
+    },
+    {
+      "id": "exod-12-40",
+      "ref": "Exodus 12:40",
+      "osisRef": "Exod.12.40",
+      "kind": "substitution",
+      "wordIds": [
+        "02qKh"
+      ],
+      "masoretic": {
+        "text": "בְּמִצְרָ֑יִם",
+        "gloss": "in Egypt",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "בארץ כנען ובארץ מצרים",
+          "textForm": "edition",
+          "gloss": "in the land of Canaan and in the land of Egypt",
+          "edition": "Florentin & Tal 2024 (MS Nablus 6), The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text",
+          "sources": [
+            "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf",
+            "https://books.openbookpublishers.com/10.11647/obp.0415.02.pdf (§2.2.1.2)"
+          ],
+          "textNote": "The edition also adds ואבותם \"and their fathers\" after בני ישראל (its apparatus: \"MT minus\")."
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐν γῇ Αἰγύπτῳ καὶ ἐν γῇ Χανααν",
+          "textForm": "edition",
+          "gloss": "in the land of Egypt and in the land of Canaan",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/exo/12/1/"
+          ]
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Samaritan Pentateuch, Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12%3A40&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Sam",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12%3A40&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "SP (Canaan and Egypt); LXX (Egypt and Canaan)",
+          "url": "https://biblehub.com/bsb/exodus/12.htm"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12%3A40&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12%3A40&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Exodus+12%3A40&version=ESV;NIV;NRSVUE;CSB;NET",
+          "remark": "a study note discusses Canaan without naming a witness"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Samaritan and Greek texts count the 430 years from Canaan, in opposite order; no translation adopts this."
+    },
+    {
+      "id": "deut-31-1",
+      "ref": "Deuteronomy 31:1",
+      "osisRef": "Deut.31.1",
+      "kind": "substitution",
+      "wordIds": [
+        "05PwH",
+        "053qA",
+        "05J84"
+      ],
+      "masoretic": {
+        "text": "וַיֵּ֖לֶךְ מֹשֶׁ֑ה וַיְדַבֵּ֛ר",
+        "gloss": "Moses went and spoke",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": null,
+          "text": "וַיְכַל",
+          "textForm": "cited",
+          "gloss": "and (Moses) finished",
+          "edition": null,
+          "editionCheck": "unverified",
+          "sources": [
+            {
+              "note": "NET tc note at Deut 31:1",
+              "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ],
+          "textNote": "Form as cited (vocalized) by NET for \"the LXX and Qumran\"; the Qumran manuscript is not named in the sources read.",
+          "siglaNote": "Qumran manuscript not identified in the sources read"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ συνετέλεσεν Μωυσῆς λαλῶν",
+          "textForm": "edition",
+          "gloss": "and Moses finished speaking",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/deu/31/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, LXX",
+          "url": "https://biblehub.com/bsb/deuteronomy/31.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX and Qumran",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+31%3A1&version=ESV;NIV;NRSVUE;CSB;NET",
+          "remark": "its footnote on this verse concerns \"all\" (Some Hb mss, DSS, LXX, Syr, Vg), not \"finished\""
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "A dalet/kaf-lamed transposition (וילך / ויכל); the Qumran manuscript was not identified in any source read."
+    },
+    {
+      "id": "deut-32-8",
+      "ref": "Deuteronomy 32:8",
+      "osisRef": "Deut.32.8",
+      "kind": "substitution",
+      "wordIds": [
+        "05K67",
+        "05hVg"
+      ],
+      "masoretic": {
+        "text": "בְּנֵ֥י יִשְׂרָאֵֽל",
+        "gloss": "the sons of Israel",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QDeutʲ (4Q37)",
+          "text": "בני אלוהים",
+          "textForm": "cited",
+          "gloss": "sons of God",
+          "edition": "DJD XIV: E. Ulrich, F. M. Cross et al., Qumran Cave 4.IX: Deuteronomy, Joshua, Judges, Kings (1995)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "volume inferred from its title"
+          },
+          "sources": [
+            "tov-2023-deut32-8",
+            "bas-deut32-8",
+            "wikipedia-dss-list"
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἀγγέλων θεοῦ",
+          "textForm": "edition",
+          "gloss": "angels of God",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/deu/32/1/",
+            "tov-2023-deut32-8"
+          ],
+          "textNote": "Tov: most LXX manuscripts read ἀγγέλων θεοῦ; LXX 848 and 106c read υἱῶν θεοῦ (\"sons of God\")."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "compare Dead Sea Scroll, Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms; compare Gk Tg — rendered \"the gods\"",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Qumran fragment; LXX — rendered \"the heavenly assembly\"",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS; LXX",
+          "url": "https://biblehub.com/bsb/deuteronomy/32.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls; see Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "one DSS (sons of God); LXX (angels of God)",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "4QDeutʲ (4Q37)"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Qumran reading \"sons of God\" is the one three of the five follow, each with its own wording; the Greek has \"angels of God\" in most manuscripts."
+    },
+    {
+      "id": "deut-32-15",
+      "ref": "Deuteronomy 32:15",
+      "osisRef": "Deut.32.15",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "05Z7E",
+      "afterWordRef": "Deut.32.14",
+      "beforeWordId": "0529M",
+      "beforeWordRef": "Deut.32.15",
+      "masoretic": {
+        "text": null,
+        "anchorText": "חָֽמֶר",
+        "gloss": "(no line before \"Jeshurun grew fat\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": null,
+          "text": null,
+          "textForm": null,
+          "gloss": "Jacob ate his fill",
+          "edition": null,
+          "editionCheck": "unverified",
+          "sources": [
+            "translation footnotes listed under followedBy / notedBy"
+          ],
+          "siglaNote": "Qumran manuscript not identified in the sources read"
+        },
+        {
+          "witness": "S",
+          "sigla": "SP",
+          "text": "יאכל יעקב וישבע",
+          "textForm": "edition",
+          "gloss": "Jacob ate and was sated",
+          "edition": "Florentin & Tal 2024 (MS Nablus 6), The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text",
+          "sources": [
+            "https://books.openbookpublishers.com/10.11647/obp.0415.07.pdf"
+          ],
+          "textNote": "The edition's apparatus lists יאכל יעקב וישבע as a plus (\"MT minus\"); it translates \"Yāqob ate and was sated\"."
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ ἔφαγεν Ιακωβ καὶ ἐνεπλήσθη",
+          "textForm": "edition",
+          "gloss": "and Jacob ate and was filled",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/deu/32/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q mss Sam Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "DSS, Sam, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A15&version=ESV;NIV;NRSVUE;CSB;NET",
+          "remark": "its notes concern \"Jeshurun\" and the person of \"you\""
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/32.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The added line opens 32:15 (it follows the last word of 32:14); the Qumran manuscripts named by NRSVUE and CSB were not identified or read."
+    },
+    {
+      "id": "deut-32-43a",
+      "ref": "Deuteronomy 32:43",
+      "osisRef": "Deut.32.43",
+      "kind": "substitution",
+      "wordIds": [
+        "05w7w",
+        "059mv",
+        "05nRN"
+      ],
+      "masoretic": {
+        "text": "הַרְנִ֤ינוּ גוֹיִם֙ עַמּ֔וֹ",
+        "gloss": "Acclaim, O nations, his people",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QDeutq (4Q44)",
+          "text": "הרנינו שמים עמו והשתחוו לו כל אלהים",
+          "textForm": "cited",
+          "gloss": "Acclaim, O heavens, with him; bow down to him, all you gods",
+          "edition": "DJD XIV: E. Ulrich, F. M. Cross et al., Qumran Cave 4.IX: Deuteronomy, Joshua, Judges, Kings (1995)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "volume inferred from its title"
+          },
+          "sources": [
+            "tov-2023-deut32-43",
+            "wikipedia-dss-list"
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "εὐφράνθητε οὐρανοί ἅμα αὐτῷ καὶ προσκυνησάτωσαν αὐτῷ πάντες υἱοὶ θεοῦ εὐφράνθητε ἔθνη μετὰ τοῦ λαοῦ αὐτοῦ καὶ ἐνισχυσάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ",
+          "textForm": "edition",
+          "gloss": "Rejoice, O heavens, with him, and let all the sons of God worship him; rejoice, O nations, with his people, and let all the angels of God be strong in him",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/deu/32/1/",
+            "tov-2023-deut32-43"
+          ],
+          "textNote": "The Greek has both the heavens/gods lines and the nations line (Tov: two doublets)."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Septuagint; \"Masoretic Text lacks bow down to him, all gods\"",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS and LXX; keeps the MT nations line as well",
+          "url": "https://biblehub.com/bsb/deuteronomy/32.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls; see Septuagint (\"let all the angels worship him\")",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX; DSS",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "First of four separate differences in 32:43 (split so each can be toggled); Hebrews 1:6 quotes the Greek line."
+    },
+    {
+      "id": "deut-32-43b",
+      "ref": "Deuteronomy 32:43",
+      "osisRef": "Deut.32.43",
+      "kind": "substitution",
+      "wordIds": [
+        "05n6v"
+      ],
+      "masoretic": {
+        "text": "עֲבָדָ֖יו",
+        "gloss": "his servants",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QDeutq (4Q44)",
+          "text": "בניו",
+          "textForm": "cited",
+          "gloss": "his sons (children)",
+          "edition": "DJD XIV: E. Ulrich, F. M. Cross et al., Qumran Cave 4.IX: Deuteronomy, Joshua, Judges, Kings (1995)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "volume inferred from its title"
+          },
+          "sources": [
+            "tov-2023-deut32-43"
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τῶν υἱῶν αὐτοῦ",
+          "textForm": "edition",
+          "gloss": "of his sons",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/deu/32/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS and LXX",
+          "url": "https://biblehub.com/bsb/deuteronomy/32.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "DSS, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "\"The blood of his children\" against the Masoretic \"of his servants\"."
+    },
+    {
+      "id": "deut-32-43c",
+      "ref": "Deuteronomy 32:43",
+      "osisRef": "Deut.32.43",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "059J8",
+      "masoretic": {
+        "text": null,
+        "anchorText": "לְצָרָ֔יו",
+        "gloss": "(no line after \"he takes vengeance on his adversaries\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QDeutq (4Q44)",
+          "text": "למשנאיו ישלם",
+          "textForm": "cited",
+          "gloss": "and he repays those who hate him",
+          "edition": "DJD XIV: E. Ulrich, F. M. Cross et al., Qumran Cave 4.IX: Deuteronomy, Joshua, Judges, Kings (1995)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "volume inferred from its title"
+          },
+          "sources": [
+            "tov-2023-deut32-43"
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ τοῖς μισοῦσιν ἀνταποδώσει",
+          "textForm": "edition",
+          "gloss": "and he will repay those who hate (him)",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/deu/32/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX and Vulgate",
+          "url": "https://biblehub.com/bsb/deuteronomy/32.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "DSS, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "An added half-line, parallel to 32:41."
+    },
+    {
+      "id": "deut-32-43d",
+      "ref": "Deuteronomy 32:43",
+      "osisRef": "Deut.32.43",
+      "kind": "substitution",
+      "wordIds": [
+        "05kwx",
+        "05CFi"
+      ],
+      "masoretic": {
+        "text": "אַדְמָת֖וֹ עַמּֽוֹ",
+        "gloss": "his land, his people",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QDeutq (4Q44)",
+          "text": "אדמת עמו",
+          "textForm": "cited",
+          "gloss": "the land of his people",
+          "edition": "DJD XIV: E. Ulrich, F. M. Cross et al., Qumran Cave 4.IX: Deuteronomy, Joshua, Judges, Kings (1995)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "volume inferred from its title"
+          },
+          "sources": [
+            "tov-2023-deut32-43"
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τὴν γῆν τοῦ λαοῦ αὐτοῦ",
+          "textForm": "edition",
+          "gloss": "the land of his people",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/deu/32/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Sam Gk Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "DSS, Sam, LXX, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+32%3A43&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/deuteronomy/32.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "NRSVUE and CSB also cite the Samaritan Pentateuch, but Tov's table marks MT = SP here; the Samaritan text was not checked, so no S reading is recorded."
+    },
+    {
+      "id": "judg-16-13",
+      "ref": "Judges 16:13–14",
+      "osisRef": "Judg.16.13",
+      "kind": "addition",
+      "greekOnly": true,
+      "wordIds": [],
+      "afterWordId": "07B98",
+      "beforeWordId": "07tji",
+      "beforeWordRef": "Judg.16.14",
+      "masoretic": {
+        "text": null,
+        "anchorText": "הַמַּסָּֽכֶת",
+        "gloss": "(Samson's answer breaks off after \"with the web\"; 16:14 continues \"and she fastened it with the pin\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ ἐγκρούσῃς ἐν τῷ πασσάλῳ εἰς τὸν τοῖχον καὶ ἔσομαι ἀσθενὴς ὡς εἷς τῶν ἀνθρώπων. καὶ ἐκοίμισεν αὐτὸν Δαλιλα καὶ ἐδιάσατο τοὺς ἑπτὰ βοστρύχους τῆς κεφαλῆς αὐτοῦ μετὰ τῆς ἐκτάσεως",
+          "textForm": "edition",
+          "gloss": "and fasten it with the pin into the wall, I shall be weak like any man. And Delilah put him to sleep and wove the seven locks of his head into the web",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/jdg/16/1/"
+          ],
+          "textNote": "Blue Letter Bible shows one Greek text (spelling Δαλιλα); Rahlfs prints two texts of Judges (A and B), and which one is displayed was not stated."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "compare Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Judges+16%3A13-14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint manuscripts",
+          "url": "https://www.biblegateway.com/passage/?search=Judges+16%3A13-14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "compare Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Judges+16%3A13-14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "ancient Greek version",
+          "url": "https://www.biblegateway.com/passage/?search=Judges+16%3A13-14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "see LXX and Vulgate (notes on both verses)",
+          "url": "https://biblehub.com/bsb/judges/16.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Judges+16%3A13-14&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Greek-only: the words lost in the Hebrew between 16:13 and 16:14 (homoioteleuton) are restored by four of the five."
+    },
+    {
+      "id": "1sam-1-23",
+      "ref": "1 Samuel 1:23",
+      "osisRef": "1Sam.1.23",
+      "kind": "substitution",
+      "wordIds": [
+        "09MC8"
+      ],
+      "masoretic": {
+        "text": "דְּבָר֑וֹ",
+        "gloss": "his word",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": null,
+          "textForm": null,
+          "gloss": "what proceeded out of your mouth",
+          "edition": "DJD XVII: F. M. Cross, D. W. Parry, R. Saley and E. Ulrich, Qumran Cave 4.XII: 1–2 Samuel (2005)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "volume inferred from its title"
+          },
+          "sources": [
+            "wikipedia-samuel-scroll",
+            {
+              "note": "NET tc note at 1 Sam 1:23",
+              "url": "https://www.biblegateway.com/passage/?search=1+Samuel+1%3A23-24&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τὸ ἐξελθὸν ἐκ τοῦ στόματός σου",
+          "textForm": "edition",
+          "gloss": "what has gone out of your mouth",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/1sa/1/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Syr — \"your word\"",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+1%3A23-24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS, LXX, Syr — \"your word\"",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+1%3A23-24&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls, Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+1%3A23-24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX and Qumran",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+1%3A23-24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, LXX, Syriac",
+          "url": "https://biblehub.com/bsb/1_samuel/1.htm"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+1%3A23-24&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Elkanah asks the Lord to confirm \"your\" (Hannah's) word; the 4QSamᵃ Hebrew wording was not read."
+    },
+    {
+      "id": "1sam-1-24",
+      "ref": "1 Samuel 1:24",
+      "osisRef": "1Sam.1.24",
+      "kind": "substitution",
+      "wordIds": [
+        "09mP3",
+        "09V8b"
+      ],
+      "masoretic": {
+        "text": "בְּפָרִ֤ים שְׁלֹשָׁה֙",
+        "gloss": "with three bulls",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": null,
+          "textForm": null,
+          "gloss": "with a three-year-old [bull]",
+          "edition": "DJD XVII: F. M. Cross, D. W. Parry, R. Saley and E. Ulrich, Qumran Cave 4.XII: 1–2 Samuel (2005)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "volume inferred from its title"
+          },
+          "sources": [
+            "wikipedia-samuel-scroll"
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐν μόσχῳ τριετίζοντι",
+          "textForm": "edition",
+          "gloss": "with a three-year-old calf",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/1sa/1/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+1%3A23-24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls, Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+1%3A23-24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+1%3A23-24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS, LXX, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+1%3A23-24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, LXX, Syriac",
+          "url": "https://biblehub.com/bsb/1_samuel/1.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+1%3A23-24&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "4QSamᵃ (4Q51)"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Four of five adopt \"a three-year-old bull\" (בפרים שלשה read as one bull, three years old); the 4QSamᵃ Hebrew was not read."
+    },
+    {
+      "id": "1sam-10-27-nahash",
+      "ref": "1 Samuel 10:27",
+      "osisRef": "1Sam.10.27",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "09LbJ",
+      "masoretic": {
+        "text": null,
+        "anchorText": "כְּמַחֲרִֽישׁ",
+        "gloss": "(no account of Nahash before 11:1)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": null,
+          "textForm": null,
+          "gloss": "Nahash king of the Ammonites had been oppressing the Gadites and Reubenites, gouging out each one's right eye; seven thousand men escaped to Jabesh-gilead (summary)",
+          "edition": "DJD XVII: F. M. Cross, D. W. Parry, R. Saley and E. Ulrich, Qumran Cave 4.XII: 1–2 Samuel (2005)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "volume inferred from its title"
+          },
+          "sources": [
+            "wikipedia-samuel-scroll",
+            {
+              "note": "NET tc note at 1 Sam 11:1",
+              "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls (the paragraph in a footnote at 11:1)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "4QSamᵃ and Josephus",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "one DSS manuscript",
+          "url": "https://biblehub.com/bsb/1_samuel/10.htm"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "A Qumran-only paragraph (also reflected in Josephus); only NRSVUE prints it; the Hebrew was not read, so only an English summary is recorded."
+    },
+    {
+      "id": "1sam-10-27-month",
+      "ref": "1 Samuel 10:27–11:1",
+      "osisRef": "1Sam.10.27",
+      "kind": "substitution",
+      "wordIds": [
+        "09bJB",
+        "09LbJ"
+      ],
+      "masoretic": {
+        "text": "וַיְהִ֖י כְּמַחֲרִֽישׁ",
+        "gloss": "but he was like one keeping silent",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51), corrected hand",
+          "text": "ויהי כמו חדש",
+          "textForm": "cited",
+          "gloss": "and about a month later",
+          "edition": "DJD XVII: F. M. Cross, D. W. Parry, R. Saley and E. Ulrich, Qumran Cave 4.XII: 1–2 Samuel (2005)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "volume inferred from its title"
+          },
+          "sources": [
+            {
+              "note": "NET tc notes at 1 Sam 10:27 and 11:1",
+              "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ ἐγενήθη ὡς μετὰ μῆνα",
+          "textForm": "edition",
+          "gloss": "and it happened after about a month",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/1sa/11/1/"
+          ],
+          "textNote": "Printed at 1 Kingdoms 11:1."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk — adds \"About a month later\" at 11:1",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls (end of the footnote at 11:1)",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX; corrected hand of a Qumran ms",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS and LXX",
+          "url": "https://biblehub.com/bsb/1_samuel/11.htm"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+10%3A27-11%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "כמחריש / כמו חדש: NET treats the Greek as a replacement of MT's last words, while NRSVUE keeps \"But he held his peace\" and adds \"About a month later\"."
+    },
+    {
+      "id": "1sam-13-1",
+      "ref": "1 Samuel 13:1",
+      "osisRef": "1Sam.13.1",
+      "kind": "substitution",
+      "greekOnly": true,
+      "wordIds": [
+        "096sJ",
+        "09t4v"
+      ],
+      "masoretic": {
+        "text": "בֶּן־שָׁנָ֖ה",
+        "gloss": "a son of a year (one year old)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some (late) Greek manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "thirty (years old)",
+          "edition": null,
+          "sources": [
+            {
+              "note": "NET tc note at 1 Sam 13:1",
+              "url": "https://www.biblegateway.com/passage/?search=1+Samuel+13%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+            },
+            {
+              "note": "NIV, CSB and BSB footnotes",
+              "url": "https://www.biblegateway.com/passage/?search=1+Samuel+13%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ],
+          "textNote": "Rahlfs (as displayed by Blue Letter Bible) has no 13:1; NET says most LXX manuscripts lack the verse. The Greek wording of the manuscripts with \"thirty\" was not read."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "a few late manuscripts of the Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+13%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "some LXX mss",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+13%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "a few Greek mss — \"[thirty]\"",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+13%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "a few late LXX manuscripts",
+          "url": "https://biblehub.com/bsb/1_samuel/13.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "some Greek manuscripts: thirty; text reads \"Saul lived for one year\"",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+13%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [
+        {
+          "translation": "NRSVUE",
+          "cites": "marks a gap: \"Saul was . . . years old\"",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+13%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "some (late) Greek manuscripts"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 1,
+          "neither": 1,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Greek-only and weak (a few late manuscripts); the reign length that follows (forty-two / forty) is a conjecture and is not part of this record."
+    },
+    {
+      "id": "1sam-14-41",
+      "ref": "1 Samuel 14:41",
+      "osisRef": "1Sam.14.41",
+      "kind": "substitution",
+      "greekOnly": true,
+      "wordIds": [
+        "093zR",
+        "09Bet"
+      ],
+      "masoretic": {
+        "text": "הָ֣בָה תָמִ֑ים",
+        "gloss": "give (a) perfect (lot) / give Thummim",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τί ὅτι οὐκ ἀπεκρίθης τῷ δούλῳ σου σήμερον εἰ ἐν ἐμοὶ ἢ ἐν Ιωναθαν τῷ υἱῷ μου ἡ ἀδικία κύριε ὁ θεὸς Ισραηλ δὸς δήλους καὶ ἐὰν τάδε εἴπῃς ἐν τῷ λαῷ σου Ισραηλ δὸς δὴ ὁσιότητα",
+          "textForm": "edition",
+          "gloss": "Why have you not answered your servant today? If the guilt is in me or in my son Jonathan, O Lord God of Israel, give Urim (\"clear ones\"); and if you say it is in your people Israel, give Thummim (\"holiness\")",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/1sa/14/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Vulgate and Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+14%3A41&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+14%3A41&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk OL",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+14%3A41&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+14%3A41&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+14%3A41&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX and Vulgate",
+          "url": "https://biblehub.com/bsb/1_samuel/14.htm"
+        }
+      ],
+      "notedBy": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Greek-only; all five and BSB print the longer Urim-and-Thummim prayer."
+    },
+    {
+      "id": "1sam-17-4",
+      "ref": "1 Samuel 17:4",
+      "osisRef": "1Sam.17.4",
+      "kind": "substitution",
+      "wordIds": [
+        "09vyW"
+      ],
+      "masoretic": {
+        "text": "שֵׁ֥שׁ",
+        "gloss": "six (cubits and a span)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": null,
+          "textForm": null,
+          "gloss": "four (cubits and a span)",
+          "edition": "DJD XVII: F. M. Cross, D. W. Parry, R. Saley and E. Ulrich, Qumran Cave 4.XII: 1–2 Samuel (2005)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "volume inferred from its title"
+          },
+          "sources": [
+            "billington-2007-jets",
+            {
+              "note": "NET tc note at 1 Sam 17:4",
+              "url": "https://www.biblegateway.com/passage/?search=1+Samuel+17%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τεσσάρων πήχεων καὶ σπιθαμῆς",
+          "textForm": "edition",
+          "gloss": "four cubits and a span",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/1sa/17/1/",
+            "hutton-2023-goliath"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+17%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX, a Qumran manuscript, Josephus — \"close to seven feet\"",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+17%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Dead Sea Scroll, Josephus",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+17%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+17%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX, DSS, Josephus",
+          "url": "https://biblehub.com/bsb/1_samuel/17.htm"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+17%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Goliath's height; two of the five adopt \"four\"; the 4QSamᵃ Hebrew was not read."
+    },
+    {
+      "id": "2sam-23-8",
+      "ref": "2 Samuel 23:8",
+      "osisRef": "2Sam.23.8",
+      "kind": "substitution",
+      "greekOnly": true,
+      "wordIds": [
+        "108Qr",
+        "10mR9",
+        "10ZAQ"
+      ],
+      "masoretic": {
+        "text": "ה֚וּא עֲדִינ֣וֹ העצנו",
+        "gloss": "he was Adino the Eznite (written העצנו, read הָעֶצְנִי)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "he raised (wielded) his spear",
+          "edition": null,
+          "sources": [
+            {
+              "note": "NIV, NET and BSB footnotes",
+              "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ],
+          "textNote": "The Greek of these manuscripts was not read. NET's Hebrew for this reading follows 1 Chronicles 11:11, which is a parallel in the Masoretic text, not a witness."
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Αδινων ὁ Ασωναῖος οὗτος ἐσπάσατο τὴν ῥομφαίαν αὐτοῦ",
+          "textForm": "edition",
+          "gloss": "Adinon the Asonite: he drew his sword",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/2sa/23/1/"
+          ],
+          "textNote": "Rahlfs keeps Adino and adds a verb clause."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "compare 1 Chr 11:11; meaning of the Hebrew uncertain (no ancient witness named)",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint manuscripts; 1 Chr 11:11",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "meaning of Heb uncertain (no witness named)",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "attributes the spear reading to \"some Hb mss\" and Adino to other Hb mss and the LXX",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "some LXX mss; 1 Chr 11:11",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "some LXX manuscripts; 1 Chr 11:11",
+          "url": "https://biblehub.com/bsb/2_samuel/23.htm"
+        }
+      ],
+      "notedBy": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "some LXX manuscripts"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "All five print \"spear\", but they disagree on the witness (CSB reverses it) and the Greek they cite was not read; the verse also has a qere/ketiv the app already shows."
+    },
+    {
+      "id": "2sam-24-13",
+      "ref": "2 Samuel 24:13",
+      "osisRef": "2Sam.24.13",
+      "kind": "substitution",
+      "greekOnly": true,
+      "wordIds": [
+        "10yuH"
+      ],
+      "masoretic": {
+        "text": "שֶֽׁבַע",
+        "gloss": "seven (years of famine)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τρία ἔτη",
+          "textForm": "edition",
+          "gloss": "three years",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/2sa/24/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "compare 1 Chr 21:12, Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Septuagint; 1 Chr 21:12",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX; 1 Chr 21:12",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX; 1 Chr 21:12",
+          "url": "https://biblehub.com/bsb/2_samuel/24.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX; 1 Chr 21:12",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Greek-only (with the parallel 1 Chronicles 21:12); NRSVUE now keeps \"seven\", although NET's note lists NRSV among versions with \"three\"."
+    },
+    {
+      "id": "ps-22-16",
+      "ref": "Psalm 22:16",
+      "hebrewRef": "Psalm 22:17",
+      "osisRef": "Ps.22.17",
+      "kind": "substitution",
+      "wordIds": [
+        "19dCM"
+      ],
+      "masoretic": {
+        "text": "כָּ֝אֲרִ֗י",
+        "gloss": "like a lion (my hands and my feet)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "5/6ḤevPs (Naḥal Ḥever Psalms; Wikipedia: \"5/6 Ḥev–Se4 Ps\")",
+          "text": "כארו",
+          "textForm": "cited",
+          "gloss": "they dug (?) — a verb form",
+          "edition": "DJD XXXVIII: J. Charlesworth et al., Miscellaneous Texts from the Judaean Desert (2000)",
+          "editionCheck": {
+            "source": "wikipedia-pierced",
+            "status": "cited for this fragment"
+          },
+          "sources": [
+            {
+              "note": "NET tc note at Ps 22:16",
+              "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+            },
+            "wikipedia-pierced"
+          ],
+          "textNote": "The letter read as vav is disputed (NET and Wikipedia note the reading and its problems)."
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὤρυξαν",
+          "textForm": "edition",
+          "gloss": "they dug",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/psa/22/1/"
+          ],
+          "textNote": "Psalm 21:17 in Greek numbering."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "some Hebrew manuscripts, Septuagint, Vulgate, Syriac — \"pierced\"",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls, some MT mss, Septuagint, Syriac — \"pierce\"",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "some Hb mss, LXX, Syr — \"pierced\"",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, LXX, Vulgate, Syriac — \"pierced\"",
+          "url": "https://biblehub.com/bsb/psalms/22.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [
+        {
+          "translation": "NRSVUE",
+          "cites": "\"they bound\"; meaning of Heb uncertain",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "\"like a lion they pin\"; keeps the lion and supposes a verb",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+22%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "5/6ḤevPs (Naḥal Ḥever Psalms; Wikipedia: \"5/6 Ḥev–Se4 Ps\")"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 0,
+          "neither": 2,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Three of five translate the verb reading as \"pierced\"; \"dug\" is the literal sense of the Greek and of the proposed Hebrew root."
+    },
+    {
+      "id": "ps-49-11",
+      "ref": "Psalm 49:11",
+      "hebrewRef": "Psalm 49:12",
+      "osisRef": "Ps.49.12",
+      "kind": "substitution",
+      "greekOnly": true,
+      "wordIds": [
+        "19fZ4"
+      ],
+      "masoretic": {
+        "text": "קִרְבָּ֤ם",
+        "gloss": "their inward part (inner thought)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "οἱ τάφοι αὐτῶν",
+          "textForm": "edition",
+          "gloss": "their graves",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/psa/49/1/"
+          ],
+          "textNote": "Psalm 48:12 in Greek numbering."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Syriac, Targum",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+49%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+49%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr; compare Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+49%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr, Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+49%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "emendation \"following the lead of several ancient versions\"",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+49%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX, Syriac, Targum",
+          "url": "https://biblehub.com/bsb/psalms/49.htm"
+        }
+      ],
+      "notedBy": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Greek-only among Q/G/S (with Syriac and Targum); all five read \"graves\"."
+    },
+    {
+      "id": "ps-145-13",
+      "ref": "Psalm 145:13",
+      "osisRef": "Ps.145.13",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "19tHU",
+      "masoretic": {
+        "text": null,
+        "anchorText": "וָדֽוֹר",
+        "gloss": "(no nun line in the acrostic)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "11QPsᵃ (11Q5)",
+          "text": "נאמן אלוקים בדבריו וחסיד בכול מעשיו",
+          "textForm": "cited",
+          "gloss": "God is faithful in his words and loyal (gracious) in all his works",
+          "edition": "DJD IV: J. A. Sanders, The Psalms Scroll of Qumrân Cave 11 (11QPsa) (1965)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "listed"
+          },
+          "sources": [
+            "katz-2022-ps145",
+            "wikipedia-psalm145"
+          ],
+          "textNote": "As transcribed on the Seforim Blog, which writes אלוקים (a modern reverential spelling) and transliterates \"Elohim\"; check DJD IV before display."
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "πιστὸς κύριος ἐν τοῖς λόγοις αὐτοῦ καὶ ὅσιος ἐν πᾶσι τοῖς ἔργοις αὐτοῦ",
+          "textForm": "edition",
+          "gloss": "The Lord is faithful in his words and holy in all his works",
+          "edition": "Greek text read in the bibelkommentare.de LXX print export (edition not stated); Psalm 144:13(a) in Greek numbering",
+          "sources": [
+            "bibelkommentare-lxx-ps144",
+            "brenton-ps144",
+            "wikipedia-psalm145"
+          ],
+          "textNote": "The CCAT text displayed by Blue Letter Bible lacks this line; Wikipedia's table reads ἐν πᾶσι τοῖς λόγοις."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "one Hebrew manuscript, Septuagint, Syriac; compare Dead Sea Scroll — in brackets",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+145%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "one MT manuscript, Dead Sea Scrolls, Syriac; see Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+145%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+145%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "one Hb ms, DSS, LXX, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+145%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "one MT manuscript, LXX, Syriac, DSS",
+          "url": "https://biblehub.com/bsb/psalms/145.htm"
+        }
+      ],
+      "notedBy": [],
+      "notMentionedBy": [
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Psalm+145%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "11QPsᵃ (11Q5)"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The missing nun line of the acrostic; four of five print it (ESV in brackets)."
+    },
+    {
+      "id": "isa-14-4",
+      "ref": "Isaiah 14:4",
+      "osisRef": "Isa.14.4",
+      "kind": "substitution",
+      "wordIds": [
+        "23KjQ"
+      ],
+      "masoretic": {
+        "text": "מַדְהֵבָֽה",
+        "gloss": "(meaning uncertain; \"golden city\"?)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "מַרְהֵבָה",
+          "textForm": "cited",
+          "gloss": "onslaught, fury",
+          "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "listed"
+          },
+          "sources": [
+            {
+              "note": "NET tc note at Isa 14:4",
+              "url": "https://www.biblegateway.com/passage/?search=Isaiah+14%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ],
+          "textNote": "NET's vocalized form for the resh reading \"following the Qumran scroll 1QIsaᵃ\"; scroll spelling not checked."
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὁ ἐπισπουδαστής",
+          "textForm": "edition",
+          "gloss": "the one who hurries (others) on",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/isa/14/1/"
+          ],
+          "textNote": "Indirect support only (\"compare Septuagint\", ESV)."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll; compare Septuagint, Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+14%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls, Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+14%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms; compare Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+14%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+14%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, LXX, Syriac",
+          "url": "https://biblehub.com/bsb/isaiah/14.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [
+        {
+          "translation": "NET",
+          "cites": "\"Hostility\"; its note discusses the 1QIsaᵃ emendation without saying which it follows",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+14%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "1QIsaᵃ"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 0,
+          "neither": 1,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "A dalet/resh difference (מדהבה / מרהבה)."
+    },
+    {
+      "id": "isa-21-8",
+      "ref": "Isaiah 21:8",
+      "osisRef": "Isa.21.8",
+      "kind": "substitution",
+      "wordIds": [
+        "23Ywk"
+      ],
+      "masoretic": {
+        "text": "אַרְיֵ֑ה",
+        "gloss": "a lion",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "הָרֹאֶה",
+          "textForm": "cited",
+          "gloss": "the one who sees, the lookout",
+          "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "listed"
+          },
+          "sources": [
+            {
+              "note": "NET tn note at Isa 21:8",
+              "url": "https://www.biblegateway.com/passage/?search=Isaiah+21%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ],
+          "textNote": "NET's vocalized form of the reading that 1QIsaᵃ and the Syriac \"support\"; scroll spelling not checked."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+21%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+21%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+21%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+21%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "1QIsaᵃ, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+21%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, Syriac",
+          "url": "https://biblehub.com/bsb/isaiah/21.htm"
+        }
+      ],
+      "notedBy": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "1QIsaᵃ"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Qumran-only among Q/G/S (the Greek reads differently); all five follow it."
+    },
+    {
+      "id": "isa-33-8",
+      "ref": "Isaiah 33:8",
+      "osisRef": "Isa.33.8",
+      "kind": "substitution",
+      "wordIds": [
+        "23P5i"
+      ],
+      "masoretic": {
+        "text": "עָרִ֔ים",
+        "gloss": "cities",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "עֵדִים",
+          "textForm": "cited",
+          "gloss": "witnesses",
+          "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "listed"
+          },
+          "sources": [
+            {
+              "note": "NET tc note at Isa 33:8",
+              "url": "https://www.biblegateway.com/passage/?search=Isaiah+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ],
+          "textNote": "Form as cited (vocalized) by NET as \"preserved in the Qumran scroll 1QIsaᵃ\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms — rendered \"oaths\"",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "1QIsaᵃ",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS",
+          "url": "https://biblehub.com/bsb/isaiah/33.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+33%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "1QIsaᵃ"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "A dalet/resh difference (ערים / עדים); Qumran-only."
+    },
+    {
+      "id": "isa-40-6",
+      "ref": "Isaiah 40:6",
+      "osisRef": "Isa.40.6",
+      "kind": "substitution",
+      "wordIds": [
+        "23Pk7"
+      ],
+      "masoretic": {
+        "text": "וְאָמַ֖ר",
+        "gloss": "and (one) said",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": null,
+          "text": null,
+          "textForm": null,
+          "gloss": "and I said",
+          "edition": null,
+          "editionCheck": "unverified",
+          "sources": [
+            "translation footnotes listed under followedBy / notedBy"
+          ],
+          "siglaNote": "Qumran manuscript not identified in the sources read"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ εἶπα",
+          "textForm": "edition",
+          "gloss": "and I said",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/isa/40/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "\"Revocalization based on\" Dead Sea Scroll, Septuagint, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+40%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "no footnote",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+40%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+40%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "no footnote",
+          "url": "https://biblehub.com/bsb/isaiah/40.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "DSS, LXX, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+40%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+40%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": null
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Three of five read \"I said\" (NIV and BSB without a note); the Qumran manuscript and its Hebrew were not identified in the sources read."
+    },
+    {
+      "id": "isa-45-2",
+      "ref": "Isaiah 45:2",
+      "osisRef": "Isa.45.2",
+      "kind": "substitution",
+      "wordIds": [
+        "23iYN"
+      ],
+      "masoretic": {
+        "text": "וַהֲדוּרִ֖ים",
+        "gloss": "and the swellings / uneven places (meaning uncertain)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": null,
+          "textForm": null,
+          "gloss": "mountains",
+          "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "listed"
+          },
+          "sources": [
+            {
+              "note": "NET tc note at Isa 45:2",
+              "url": "https://www.biblegateway.com/passage/?search=Isaiah+45%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ]
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὄρη",
+          "textForm": "edition",
+          "gloss": "mountains",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/isa/45/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls, Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+45%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+45%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "1QIsaᵃ and the LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+45%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS and LXX",
+          "url": "https://biblehub.com/bsb/isaiah/45.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+45%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+45%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "1QIsaᵃ"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "NET's הָרָרִים is its own emendation, not the scroll's text, so no Qumran Hebrew is recorded."
+    },
+    {
+      "id": "isa-49-24",
+      "ref": "Isaiah 49:24",
+      "osisRef": "Isa.49.24",
+      "kind": "substitution",
+      "wordIds": [
+        "236i2"
+      ],
+      "masoretic": {
+        "text": "צַדִּ֖יק",
+        "gloss": "a righteous one",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "עריץ",
+          "textForm": "cited",
+          "gloss": "a tyrant, a ruthless one",
+          "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "listed"
+          },
+          "sources": [
+            {
+              "note": "NET tc note at Isa 49:24",
+              "url": "https://www.biblegateway.com/passage/?search=Isaiah+49%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ],
+          "textNote": "Unvocalized form as cited by NET."
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἀδίκως",
+          "textForm": "edition",
+          "gloss": "unjustly",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/isa/49/1/"
+          ],
+          "textNote": "Indirect support only (\"see also Septuagint\", NIV): καὶ ἐὰν αἰχμαλωτεύσῃ τις ἀδίκως σωθήσεται."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls, Vulgate, Syriac; see Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "1QIsaᵃ",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+49%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, Syriac, Vulgate",
+          "url": "https://biblehub.com/bsb/isaiah/49.htm"
+        }
+      ],
+      "notedBy": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "1QIsaᵃ"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "All five follow 1QIsaᵃ, matching \"tyrant\" in 49:25."
+    },
+    {
+      "id": "isa-51-19",
+      "ref": "Isaiah 51:19",
+      "osisRef": "Isa.51.19",
+      "kind": "substitution",
+      "wordIds": [
+        "23PxA"
+      ],
+      "masoretic": {
+        "text": "אֲנַחֲמֵֽךְ",
+        "gloss": "(who / how) shall I comfort you",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "יְנַחֲמֵךְ",
+          "textForm": "cited",
+          "gloss": "(who) will comfort you",
+          "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "listed"
+          },
+          "sources": [
+            {
+              "note": "NET tc note at Isa 51:19",
+              "url": "https://www.biblegateway.com/passage/?search=Isaiah+51%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+            }
+          ],
+          "textNote": "Form as cited (vocalized) by NET."
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τίς σε παρακαλέσει",
+          "textForm": "edition",
+          "gloss": "who will comfort you?",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/isa/51/1/"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Septuagint, Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+51%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls, Septuagint, Vulgate, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+51%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+51%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "1QIsaᵃ",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+51%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, LXX, Syriac, Vulgate",
+          "url": "https://biblehub.com/bsb/isaiah/51.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "DSS, LXX, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+51%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "1QIsaᵃ"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "First person (\"I\") against third person (\"he will comfort\")."
+    },
+    {
+      "id": "isa-53-11",
+      "ref": "Isaiah 53:11",
+      "osisRef": "Isa.53.11",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "23EFM",
+      "masoretic": {
+        "text": null,
+        "anchorText": "יִרְאֶ֣ה",
+        "gloss": "he shall see (no object)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ; also 1QIsaᵇ, 4QIsaᵈ",
+          "text": "אור",
+          "textForm": "transcription",
+          "gloss": "light",
+          "edition": "DJD XXXII: E. Ulrich and P. W. Flint, Qumran Cave 1.II: The Isaiah Scrolls (2010)",
+          "editionCheck": {
+            "source": "wikipedia-djd",
+            "status": "listed"
+          },
+          "sources": [
+            "ferguson-2022-isa53"
+          ],
+          "textNote": "Ferguson transcribes 1QIsaᵃ מעמל נפשוה יראה אור וישבע (1QIsaᵇ and 4QIsaᵈ partly damaged). The 4QIsaᵈ edition (DJD) was not verified."
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "δεῖξαι αὐτῷ φῶς",
+          "textForm": "edition",
+          "gloss": "to show him light",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/isa/53/1/",
+            "ferguson-2022-isa53"
+          ]
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls; see Septuagint — \"the light of life\"",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS; see LXX — \"the light of life\"",
+          "url": "https://biblehub.com/bsb/isaiah/53.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53%3A11&version=ESV;NIV;NRSVUE;CSB;NET",
+          "remark": "no note on BibleGateway; netbible.org not checked"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Three Qumran manuscripts and the Greek add \"light\"; only two of the five (NIV, CSB) print it, and NRSVUE has no note."
+    },
+    {
+      "id": "isa-60-19",
+      "ref": "Isaiah 60:19",
+      "osisRef": "Isa.60.19",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "23xj7",
+      "masoretic": {
+        "text": null,
+        "anchorText": "לָ֑ךְ",
+        "gloss": "(the moon will not shine) for you",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": null,
+          "text": null,
+          "textForm": null,
+          "gloss": "by night",
+          "edition": null,
+          "editionCheck": "unverified",
+          "sources": [
+            "translation footnotes listed under followedBy / notedBy"
+          ],
+          "siglaNote": "Qumran manuscript not identified in the sources read"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τὴν νύκτα",
+          "textForm": "edition",
+          "gloss": "(by) night",
+          "edition": "Rahlfs, Septuaginta (1935), as the CCAT electronic text displayed by Blue Letter Bible; not checked against Rahlfs–Hanhart (2006) or the Göttingen edition",
+          "sources": [
+            "https://www.blueletterbible.org/lxx/isa/60/1/"
+          ],
+          "textNote": "οὐδὲ ἀνατολὴ σελήνης φωτιεῖ σοι τὴν νύκτα."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk OL Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+60%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, LXX, Targum Yonatan — \"your night\"",
+          "url": "https://biblehub.com/bsb/isaiah/60.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Septuagint, Targum",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+60%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+60%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+60%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+60%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Only NRSVUE and BSB add \"by night\"; the Qumran manuscript and its Hebrew were not identified in the sources read."
+    },
+    {
+      "id": "jer-edition",
+      "ref": "Jeremiah (whole book)",
+      "osisRef": "Jer",
+      "kind": "edition",
+      "toggle": false,
+      "example": {
+        "ref": "Jeremiah 33:14–26",
+        "firstWordId": "24hiY",
+        "lastWordId": "24BXC",
+        "masoretic": "present in the Masoretic text",
+        "greek": "no Greek text for 33:14–26 (Blue Letter Bible, Greek 40:13 is followed by nothing for Hebrew 33:14–26)"
+      },
+      "wordIds": [],
+      "masoretic": {
+        "text": null,
+        "gloss": "the longer Masoretic edition of Jeremiah"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "a shorter edition, about one eighth shorter, with the material arranged differently; 33:14–26 absent",
+          "edition": null,
+          "sources": [
+            "https://www.blueletterbible.org/lxx/jer/33/1/",
+            "wikipedia-jeremiah",
+            "pakkala-2026-thetorah"
+          ]
+        },
+        {
+          "witness": "Q",
+          "sigla": "4QJerᵇ",
+          "text": null,
+          "textForm": null,
+          "gloss": "differs significantly from the Masoretic text, as the Septuagint does",
+          "edition": null,
+          "editionCheck": "unverified",
+          "sources": [
+            "newsom-2022-thetorah",
+            "wikipedia-jeremiah"
+          ],
+          "textNote": "A search summary also named 4QJerᵈ; that and the exact contents of 4QJerᵇ were not read."
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+33%3A13-26&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+33%3A13-26&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+33%3A13-26&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+33%3A13-26&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Jeremiah+33%3A13-26&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/jeremiah/33.htm"
+        }
+      ],
+      "relatedNotes": {
+        "ref": "Jeremiah 27:1",
+        "remark": "NIV, CSB, NET and BSB footnote that the Septuagint (most manuscripts) lacks this verse; all six read \"Zedekiah\" with a few Hebrew manuscripts and the Syriac.",
+        "urls": [
+          "https://www.biblegateway.com/passage/?search=Jeremiah+27%3A1&version=ESV;NIV;NRSVUE;CSB;NET",
+          "https://biblehub.com/bsb/jeremiah/27.htm"
+        ]
+      },
+      "preferred": null,
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Shown as an edition label, not a toggle: the Greek and some Qumran copies represent a different, shorter edition of the book, and none of the six translations follows it."
+    }
+  ]
+}
