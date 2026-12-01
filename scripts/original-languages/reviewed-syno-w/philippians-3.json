@@ -1356,18 +1356,24 @@
             }
           ],
           "note": "Russian introduces the predicative rubbish noun with за. The actual Greek noun is accusative plural."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0,
             1,
             2,
             3
           ],
-          "reason": "The opening Greek contrast and emphatic particles are condensed in the Russian transition."
-        },
+          "targetPhrases": [
+            {
+              "text": "Да",
+              "occurrence": 0
+            }
+          ],
+          "note": "The emphatic ἀλλὰ μὲν οὖν γε \"yea rather\" is rendered by the affirmative Да (KJV \"Yea doubtless\"), as μενοῦνγε → Напротив in Rom 10:18."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             8
@@ -1385,11 +1391,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Да",
-          "occurrence": 0,
-          "reason": "Russian supplies an affirmative particle in its opening transition."
-        },
         {
           "text": "от",
           "occurrence": 0,
@@ -3589,10 +3590,23 @@
           ],
           "targetPhrases": [
             {
+              "text": "действует",
+              "occurrence": 0
+            }
+          ],
+          "note": "The noun ἐνέργειαν \"working\" is rendered by the verb \"works\" in the relative clause."
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
               "text": "силою",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The articular infinitive \"being able\" is rendered by the noun \"power\", so Russian swaps the parts of speech of the two words (KJV \"the working whereby he is able\")."
         },
         {
           "sourceTokens": [
@@ -3680,13 +3694,7 @@
           "tokens": [
             13
           ],
-          "reason": "Greek expresses the relation by κατά with working. Russian uses the instrumental силою."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "The actual infinitive expresses ability. Russian has a working predicate in a relative clause."
+          "reason": "Greek expresses the relation by κατά. Russian uses the instrumental case of силою."
         },
         {
           "tokens": [
@@ -3711,11 +3719,6 @@
           "text": "которою",
           "occurrence": 0,
           "reason": "Russian supplies a relative to introduce the working clause."
-        },
-        {
-          "text": "действует",
-          "occurrence": 0,
-          "reason": "Russian expresses a working predicate. The actual working noun is already linked to the instrumental силою."
         }
       ]
     }

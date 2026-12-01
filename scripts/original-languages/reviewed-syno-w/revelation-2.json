@@ -1290,15 +1290,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "в тебе",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"You have this\" is rendered as a quality \"in you\", with хорошо added as an evaluation."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual has a second-person verb of having this. Russian says that this is good in the addressee."
-        },
         {
           "tokens": [
             5,
@@ -1309,9 +1315,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "в тебе хорошо",
+          "text": "хорошо",
           "occurrence": 0,
-          "reason": "Russian evaluates the following action as good in the addressee. Actual says that the addressee has this."
+          "reason": "Russian adds the evaluation \"good\"; the Greek, like TR (KJV \"this thou hast\"), says only that the addressee has this."
         },
         {
           "text": "ты",

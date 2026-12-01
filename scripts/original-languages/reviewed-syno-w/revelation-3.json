@@ -1042,21 +1042,33 @@
             }
           ],
           "note": "Actual has in the second person. Russian renders the same possession with an existential."
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "человек",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὀνόματα \"names\" in its sense \"persons\" is rendered \"people\", as ὀνομάτων → человек in Acts 1:15."
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "они",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula is zero in Russian; its third-person plural survives in они, as in Rev 16:6."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "Actual writes names. Russian names people directly."
-        },
-        {
-          "tokens": [
-            20
-          ],
-          "reason": "Russian has a predicate adjective without the copula."
-        },
         {
           "tokens": [
             9
@@ -1066,17 +1078,7 @@
       ],
       "unmappedTarget": [
         {
-          "text": "человек",
-          "occurrence": 0,
-          "reason": "Russian specifies people, where actual uses names referring to those people."
-        },
-        {
           "text": "одеждах",
-          "occurrence": 0,
-          "reason": "Russian renders this grammatical constituent separately. No separate actual occurrence corresponds."
-        },
-        {
-          "text": "они",
           "occurrence": 0,
           "reason": "Russian renders this grammatical constituent separately. No separate actual occurrence corresponds."
         }
@@ -2364,15 +2366,26 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "сделаю",
+              "occurrence": 0
+            }
+          ],
+          "note": "διδῶ \"I give (some) of\" the synagogue is rendered \"I will make (it so) that\"; TR has the same verb, which the KJV also renders \"I will make\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1,
             11
           ],
-          "reason": "Actual says give from and uses the being infinitive in the self-designation. Russian says will make and uses nominal predication."
+          "reason": "The infinitive \"to be\" has no Russian verb in the verbless \"что они Иудеи\"."
         },
         {
           "tokens": [
@@ -2385,11 +2398,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "сделаю",
-          "occurrence": 0,
-          "reason": "Russian states I will make. Actual writes giving in this first clause; the second occurrence independently matches make."
-        },
         {
           "text": "Я",
           "occurrence": 0,
