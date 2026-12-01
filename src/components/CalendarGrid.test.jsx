@@ -48,3 +48,34 @@ it('opens the same event details from the middle day of a multi-day event', asyn
     clock.mockRestore()
   }
 })
+
+it('keeps loaded months while paging, shows one loading notice over the days, and has no Refresh button', async () => {
+  const clock = vi.spyOn(Date, 'now').mockReturnValue(Date.parse('2026-10-01T12:00:00Z'))
+  try {
+    let finish
+    const load = vi.fn(path => path.includes('from=2026-11-01') ? new Promise(resolve => { finish = resolve }) : Promise.resolve({ events: [], timeZone: 'UTC', authenticated: false }))
+    render(<CalendarBrowser load={load} />)
+    expect(await screen.findByRole('heading', { name: 'October 2026' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Refresh' })).not.toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: 'Next month' }))
+    expect(screen.getByRole('status')).toHaveTextContent('Loading…')
+    expect(screen.getByText('UTC')).toHaveTextContent(/^UTC$/)
+    finish({ events: [], timeZone: 'UTC', authenticated: false })
+    await screen.findByRole('heading', { name: 'November 2026' })
+    await vi.waitFor(() => expect(screen.queryByText('Loading…')).not.toBeInTheDocument())
+    fireEvent.click(screen.getByRole('button', { name: 'Previous month' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Next month' }))
+    expect(screen.queryByText('Loading…')).not.toBeInTheDocument()
+    expect(load).toHaveBeenCalledTimes(2)
+  } finally {
+    clock.mockRestore()
+  }
+})
+
+it('sizes the month heading by every month of the year in the chosen language, without reading them aloud', () => {
+  const { container } = render(<CalendarGrid month="2026-12" onMonthChange={vi.fn()} locale="ru-RU" />)
+  expect(screen.getByRole('heading', { level: 3 })).toHaveAccessibleName('декабрь 2026 г.')
+  const sizes = [...container.querySelectorAll('.church-calendar__month-size')]
+  expect(sizes.map(size => size.getAttribute('aria-hidden'))).toEqual(Array(12).fill('true'))
+  expect(sizes.map(size => size.textContent)).toContain('сентябрь 2026 г.')
+})
