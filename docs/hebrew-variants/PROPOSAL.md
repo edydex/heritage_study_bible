@@ -292,6 +292,13 @@ text and quote the apparatus. The peer counted Joshua 19:29 "Mahalab" as
 following the Greek, because the name is built on the Greek's letters (the
 Genesis 49:10 rule). Notes: `docs/hebrew-variants/reviews/pack-04.md`.
 
+Later packs, with the places where most of the five print the other reading
+(notes in `docs/hebrew-variants/reviews/pack-NN.md`):
+
+- **Pack 06, 1 Samuel 12–20:** 35 records, 2 dropped; 10 places, among them
+  12:11 (Barak) and 13:20 ("sickle"), both printed by all five. 15:5
+  ("ambush") is not a variant: the Masoretic form itself reads "lay in wait".
+
 ## Re-sourcing the Q and S readings (1 December 2026)
 
 Every Q reading was found in Abegg's transcriptions (ETCBC/dss 2.0.5) and
