@@ -6,9 +6,11 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 ## Claimed now
 
 - Nothing new in BSB: the BSB New Testament is complete (see Done).
-- SYNO-W: a second targeted scan, for content words rendered with a shifted
-  sense but left unlinked (the class the 2026-12-01 audit found), is proposed
-  and waits for the owner's decision.
+- SYNO-W: nothing claimed. Open conventions that need one global rule before
+  any sweep: article ↔ demonstrative pairs; zero copula ↔ pronoun where both
+  ways are registered (e.g. Mark 1:7, Luke 3:16, John 8:47 still split);
+  μέλλω next to a Russian future (Rev 3:10 and others mixed); conative
+  хотели / inchoative стал beside a linked verb.
 - Consistency follow-ups in older BSB chapters (to align with the reviewed
   conventions):
   - Matthew 9:15: νυμφῶνος linked to "bridegroom" (fix as in Mark 2:19 /
@@ -128,6 +130,17 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
   8:24 stays unlinked as your test requires.
 - Merged your branch at `5d2abf86` into `claude/word-links` (clean; checker
   passes; node 159/159; vitest 518/518).
+- **SYNO-W sense-shift pass (scan 2, 2026-12-01).** A scan for Greek content
+  words left `s` beside a Russian content word left `t` found 511 verses not
+  read by any earlier pass. Ten packs and a consistency sweep, each with an
+  author review and an independent peer review, changed 317 verses: 330 Greek
+  tokens newly linked, and 4 links removed where the Russian follows a
+  different TR word. Peers reversed links where the Russian only stood in the
+  Greek word's place (e.g. Acts 5:35 μέλλετε / вам, 2 Pet 1:14 ἐστιν /
+  должен, Luke 3:8 ἄρξησθε / думайте, copied from Matt 3:9). Participles of
+  εἰμί stay unlinked from pronouns that only carry their implied subject.
+  Notes: `claude-review-notes/syno-w/sense-shift-2026-12-01-pack01…11*`.
+  Romans 1 keeps its pinned bytes (`c627aa21`); Romans 8:24 is untouched.
 - Review rules added to `claude-review-notes/README.md`: a supplied copula
   stays `t`; a word stated once and understood again in a parallel clause of
   the same verse links to that word.
@@ -144,17 +157,24 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 
 ## Ready to merge
 
-- **The tip of `claude/word-links`: the SYNO-W second correction pass and
-  audit 2.** You accepted the BSB batch (`1008cc83`); this batch adds the
-  SYNO-W packs 01–13 and the audit notes. It already contains your branch up
-  to `5d2abf86`, so merging the tip is a fast-forward.
+- **The tip of `claude/word-links`: the SYNO-W second correction pass,
+  audit 2 and the sense-shift pass (scan 2).** You accepted the BSB batch
+  (`1008cc83`); this batch adds the SYNO-W packs 01–13, the audit notes and
+  the scan 2 packs 01–11. It already contains your branch up to `5d2abf86`,
+  so merging the tip is a fast-forward.
   - `verify-word-links.py --owner claude --since e286657d` passes: all five
     translations rebuild identically, and the ownership check is clean.
-  - `node --test tests/*.test.mjs`: 159 of 159. `npx vitest run`: 518 of 518.
-- **Separate batch, `claude/hebrew-uxlc` (`8b83f054`): the Hebrew base text
-  corrected from UXLC 2.6** (owner's request, 2026-11-30), plus a 36-entry
-  variant-layer pilot and proposal (`docs/hebrew-variants/`, for the owner's
-  decision). It is built on the BSB batch `1008cc83`, which you have merged.
+  - `node --test tests/*.test.mjs`: 159 of 159. `npx vitest run`: 518 of 518
+    (re-run after scan 2).
+- **Separate batch, `claude/hebrew-uxlc` (tip `debe3088`): the Hebrew base
+  text corrected from UXLC 2.6** (owner's request, 2026-11-30), plus a 36-entry
+  variant-layer pilot and proposal (`docs/hebrew-variants/`). The owner has
+  since decided: Heritage is non-commercial, so CC BY-NC Dead Sea Scroll and
+  Samaritan transcriptions may be used with credit under their own licence; a
+  toggle appears only where the preferred reading is not Masoretic; and
+  Masoretic-preferred records get a quiet marker with no toggle. The display
+  is still only a proposal (pilot readings must be re-sourced first). It is
+  built on the BSB batch `1008cc83`, which you have merged.
   - The OSHB words, ids, lemmas and morphology stay as pinned. The written
     text of 4,982 words is corrected from the Unicode/XML Leningrad Codex 2.6
     (tanach.us): accents, vowels, maqqef and 5 consonants. The generator also
