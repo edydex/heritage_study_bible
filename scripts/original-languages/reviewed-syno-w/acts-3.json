@@ -698,15 +698,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "сказали",
+              "occurrence": 0
+            }
+          ],
+          "note": "Singular εἶπεν (Peter, with John) is rendered plural, with Peter and John as joint subject."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Actual has singular speech by Peter with John accompanying him. Synodal attributes the reply to both participants."
-        },
         {
           "tokens": [
             1
@@ -720,13 +726,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "сказали",
-          "occurrence": 0,
-          "reason": "Russian plural speech attributes the reply to both participants. Actual uses a singular speech verb with Peter as subject."
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:5": {
       "sourceText": "ὁ δὲ ἐπεῖχεν αὐτοῖς προσδοκῶν τι παρ’ αὐτῶν λαβεῖν.",
@@ -1239,6 +1239,18 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "колени",
+              "occurrence": 0
+            }
+          ],
+          "note": "σφυδρά \"ankles\" is rendered \"knees\"."
         }
       ],
       "unmappedSource": [
@@ -1250,12 +1262,6 @@
         },
         {
           "tokens": [
-            16
-          ],
-          "reason": "Actual names ankles. Russian instead names knees."
-        },
-        {
-          "tokens": [
             3,
             11,
             15
@@ -1264,11 +1270,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "колени",
-          "occurrence": 0,
-          "reason": "Russian names knees, where the Greek noun is ankles."
-        },
         {
           "text": "за",
           "occurrence": 0,
@@ -3388,16 +3389,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0,
             1
           ],
-          "reason": "Actual gives and now. Russian recasts the transition as nevertheless."
-        },
+          "targetPhrases": [
+            {
+              "text": "Впрочем",
+              "occurrence": 0
+            }
+          ],
+          "note": "Transitional καὶ νῦν \"and now\" is rendered \"nevertheless\", as καὶ νῦν → Итак in Acts 22:16."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             10
@@ -3406,11 +3413,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Впрочем",
-          "occurrence": 0,
-          "reason": "Russian supplies the contrasting transition rather than the time adverb with a conjunction."
-        },
         {
           "text": "я",
           "occurrence": 0,
@@ -3575,7 +3577,7 @@
         {
           "text": "Своих",
           "occurrence": 0,
-          "reason": "Russian applies the possessive to prophets where the actual possessive attaches to Christ."
+          "reason": "Russian follows the printed TR, which has αὐτοῦ after \"the prophets\" (KJV \"all his prophets\"); N1904 attaches it to Christ."
         },
         {
           "text": "как",

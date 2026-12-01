@@ -317,6 +317,33 @@
             }
           ],
           "note": "Actual heaven noun is genitive under its source relation. Russian uses a relational adjective."
+        },
+        {
+          "sourceTokens": [
+            2,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "Оттого",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν τούτῳ \"in this\" is taken causally, \"for this reason\", as ἐν τούτῳ → Посему in Acts 24:16.",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                3
+              ],
+              "targetPhrases": [
+                {
+                  "text": "Оттого",
+                  "occurrence": 0
+                }
+              ],
+              "note": "The demonstrative τούτῳ is the head of the phrase."
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -324,14 +351,7 @@
           "tokens": [
             1
           ],
-          "reason": "Actual γάρ follows an additive and gives an explanation. Russian uses a causal demonstrative adverb."
-        },
-        {
-          "tokens": [
-            2,
-            3
-          ],
-          "reason": "Actual in this locates the groaning in the stated circumstance. Russian expresses a cause instead."
+          "reason": "The explanatory γάρ has no separate Russian word; Russian joins the clause with Оттого … и."
         },
         {
           "tokens": [
@@ -347,13 +367,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Оттого",
-          "occurrence": 0,
-          "reason": "Russian gives an explicit reason from that. Actual text says in this with an explanatory connective."
-        }
-      ]
+      "unmappedTarget": []
     },
     "5:3": {
       "sourceText": "εἴ γε καὶ ἐνδυσάμενοι οὐ γυμνοὶ εὑρεθησόμεθα.",
@@ -2870,6 +2884,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "теперь",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἰδού \"behold\", presenting the new state, is rendered \"now\", in contrast with the passing of the old."
         }
       ],
       "unmappedSource": [
@@ -2878,12 +2904,6 @@
             1
           ],
           "reason": "Actual introduces a condition. Russian uses a correlative personal construction."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "Actual is a behold or notice marker. Russian uses an explicit temporal adverb."
         },
         {
           "tokens": [
@@ -2903,11 +2923,6 @@
           "text": "тот",
           "occurrence": 0,
           "reason": "Russian gives the correlate after its personal relative."
-        },
-        {
-          "text": "теперь",
-          "occurrence": 0,
-          "reason": "Russian states the timing overtly. Actual has a presentational marker and a perfect."
         },
         {
           "text": "все",

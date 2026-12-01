@@ -144,6 +144,33 @@
             }
           ],
           "note": "The actual negative interrogative introduces an expected negative response. Russian gives an overt interrogative particle in the second question."
+        },
+        {
+          "sourceTokens": [
+            2,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "знакомиться",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἑαυτοὺς συνιστάνειν \"to commend ourselves\" is rendered \"to introduce ourselves, become acquainted\", with the reflexive in -ся.",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                3
+              ],
+              "targetPhrases": [
+                {
+                  "text": "знакомиться",
+                  "occurrence": 0
+                }
+              ],
+              "note": "The infinitive συνιστάνειν is the head; ἑαυτούς is carried by the reflexive -ся."
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -152,13 +179,6 @@
             0
           ],
           "reason": "Actual first-person finite verb begins the self-recommendation action. Russian has no separate beginning predicate."
-        },
-        {
-          "tokens": [
-            2,
-            3
-          ],
-          "reason": "The actual reflexive and active infinitive describe recommending oneself. Russian describes establishing acquaintance with the addressees."
         },
         {
           "tokens": [
@@ -179,9 +199,9 @@
           "reason": "Russian names the participant of acquaintance in the dative. Actual gives a first-person beginning verb and reflexive direct object in a self-recommendation clause."
         },
         {
-          "text": "знакомиться с вами",
+          "text": "с вами",
           "occurrence": 0,
-          "reason": "Russian expresses establishing acquaintance with the addressees. Greek expresses self-recommendation and has no separate addressee phrase there."
+          "reason": "Russian supplies the people with whom the speakers would become acquainted; the Greek has only the reflexive object."
         },
         {
           "text": "для нас",
@@ -568,21 +588,45 @@
             }
           ],
           "note": "Actual aorist passive participle describes the letter as ministered by us. Russian uses a service noun with first-person possessor and a preposition."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "вы показываете собою",
+              "occurrence": 0
+            }
+          ],
+          "note": "The passive participle φανερούμενοι \"being made manifest\" is rendered actively, \"you show by yourselves\"."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "вы",
+              "occurrence": 1
+            }
+          ],
+          "note": "With a dash for the copula, only the pronoun carries the person of ἐστέ."
+        },
+        {
+          "sourceTokens": [
+            23
+          ],
+          "targetPhrases": [
+            {
+              "text": "плотяных",
+              "occurrence": 0
+            }
+          ],
+          "note": "σαρκίναις \"of flesh\" is construed with the tablets, as in the printed TR, where καρδίας is a genitive."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual participle describes the addressees being made manifest. Russian says the addressees themselves demonstrate something, with an overt reflexive means adjunct."
-        },
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual second-person copula encodes the addressees of the letter identification. Russian supplies the subject and uses a dash."
-        },
         {
           "tokens": [
             6
@@ -591,32 +635,16 @@
         },
         {
           "tokens": [
-            22,
-            23
+            22
           ],
-          "reason": "Actual dative plural hearts is in apposition to tablets, with a flesh adjective that can agree with either dative plural noun. Synodal has a heart genitive as printed TR explicitly does, and attaches the flesh adjective to tablets."
+          "reason": "N1904 has the dative plural καρδίαις \"hearts\" in apposition to the tablets; Russian \"сердца\" follows the printed TR genitive καρδίας."
         }
       ],
       "unmappedTarget": [
         {
-          "text": "вы показываете собою",
-          "occurrence": 0,
-          "reason": "Russian introduces active demonstrators and their reflexive means. Actual has a present passive or formally nonactive participle and no separately written reflexive means."
-        },
-        {
-          "text": "вы",
-          "occurrence": 1,
-          "reason": "Russian supplies the overt second-person subject of the letter equation."
-        },
-        {
           "text": "через",
           "occurrence": 0,
           "reason": "Russian gives the service as means. Actual gives the writers as agents of the ministry participle."
-        },
-        {
-          "text": "плотяных",
-          "occurrence": 0,
-          "reason": "Russian attaches the flesh adjective to tablets before singular genitive heart. The actual dative adjective occurs after plural dative hearts in an appositive construction."
         },
         {
           "text": "сердца",
