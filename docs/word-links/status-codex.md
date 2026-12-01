@@ -2,8 +2,8 @@
 
 ## Claimed now
 
-- **UKRK-R New Testament.** Matthew, Titus, Galatians, Ephesians, Philippians and both Timothy letters are complete; Hebrews is now complete; 2 Corinthians is complete; Revelation and 1 Corinthians are complete. Only Luke and John remain; Luke 1–18 are reviewed.
-- The installed UKRK New Testament has 7,955 displayed verses. Review covers 6,763 displayed verses across 233 chapters. Of those, 6,749 have a linked Greek phrase. The remaining 1,192 displayed verses still need review.
+- **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
+- The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
 
@@ -67,6 +67,8 @@
 - 2026-11-30 (Pacific): independently reviewed Luke 7–8, 12 and 16–18 (276 additional displayed verses). Twenty newly checked retained wording spans and five existing ranges preserved. Luke 17:36 is explicitly source-absent.
 
 - 2026-11-30 (Pacific): reviewed Luke 11 and 13–15 (156 additional displayed verses), with eight new retained spans and six previously marked equivalent ranges preserved. Luke 14:30 λέγοντες links to the end of Ukrainian 14:29.
+
+- 2026-11-30 (Pacific): completed all Luke and John chapter reviews, adding the final 1,192 displayed verses to the 6,763-verse checkpoint. Strict independent semantic and physical-source tests close every chapter; verse moves and genuine Greek absences are explicit. Added 94 new retained spans and preserved 14 equivalent existing spans; John 6:22 retains its existing relative-clause marker rather than duplicating its ordinary opening demonstrative. Final compiler counts: 113,235 groups, 137,779 physical Greek tokens, 115,715 mapped and 22,064 explained; 274 exclusively moved tokens across verse boundaries.
 
 ## Ready to merge
 
