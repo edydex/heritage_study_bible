@@ -30,7 +30,8 @@ id.
 
 The reader is Codex's code. This section is a request, not an implementation.
 
-1. **Marker.** Put a superscript witness letter after the last affected word:
+1. **Marker.** Where a variant has a toggle (item 4), put a superscript
+   witness letter after the last affected word:
    Q, G or S, combined when several witnesses agree (for example `QG`). For an
    addition, put it after `afterWordId`. When the addition opens the next verse,
    put it at the start of that verse (`beforeWordId`; Deuteronomy 32:15,
@@ -45,9 +46,15 @@ The reader is Codex's code. This section is a request, not an implementation.
    - each reading: witness, siglum, text, gloss and edition;
    - which translations print each reading in their text, which only
      footnote it, and which do neither, each with its link.
-4. **Toggle.** Each variant has its own toggle. Its default is the `preferred`
-   reading: the reading most of ESV, NIV, NRSVUE, CSB and NET print in their
-   text. BSB is shown but not counted.
+4. **Toggle.** A toggle appears only where the `preferred` reading is not the
+   Masoretic one (owner's decision, 1 December 2026; 19 of the 35 pilot
+   variants). Everywhere else the reader shows the Masoretic text with no
+   toggle, which is nearly all of the Old Testament. Where there is a toggle,
+   its default is the `preferred` reading: the reading most of ESV, NIV,
+   NRSVUE, CSB and NET print in their text. BSB is shown but not counted.
+   Records whose preferred reading is Masoretic (16 in the pilot) stay in the
+   data, because a recount or a `uhtDecision` can change them; they get no
+   toggle (see open question 8).
    - A Q or S reading with recorded Hebrew may replace the Masoretic words.
      Mark the replacement visibly.
    - A G reading is always shown in Greek with an English gloss, beside the
@@ -91,22 +98,26 @@ Two choices need review:
 
 | Resource | Terms read | Consequence |
 |---|---|---|
-| ETCBC `dss` (Abegg transcriptions) | Data CC BY-NC 4.0 (LICENSE, README, `.zenodo.json`); code MIT; Abegg allowed distribution under CC BY-NC (`docs/about.md`). | Q text can come from here only if Heritage's use is non-commercial, with attribution. |
+| ETCBC `dss` (Abegg transcriptions) | Data CC BY-NC 4.0 (LICENSE, README, `.zenodo.json`); code MIT; Abegg allowed distribution under CC BY-NC (`docs/about.md`). | Usable for Q text: Heritage is non-commercial. Credit Abegg and ETCBC, and keep the data under CC BY-NC. |
 | Leon Levy DSS Digital Library (IAA) | © IAA, all rights reserved; single private copies only; licence on request. | Link out only. |
 | Israel Museum, Digital Dead Sea Scrolls | © Israel Museum 2011, all rights reserved; single copies for research or private study only. | Link out only. |
 | CCAT/CATSS LXX (Greek shown by Blue Letter Bible) | Non-commercial only; recipients must register through CCAT's User Declaration; Rahlfs 1935 base. | Use it to check readings, not to bundle. |
 | Swete LXX in First1KGreek | Repository CC BY-SA 4.0; the text is Swete (Cambridge, 1901, vol. 1). | Best open Greek source (share-alike). Swete's own public-domain status was not read on a primary page. |
 | eliranwong/LXX-Swete-1930 | Labelled GPL-3.0; Swete 1909–1930. | Possible, but GPL is awkward for text. |
 | Rahlfs–Hanhart, Göttingen | Not read (publisher site returned 403). | Unverified. |
-| DT-UCPH/sp (Samaritan, Halle transcription of MS CBL 751) | README badge CC BY-NC 4.0. | Non-commercial only. |
-| Florentin & Tal 2024 (OBP, MS Nablus 6) | CC BY-NC 4.0 (copyright page). | Non-commercial only; used here to check S readings. |
+| DT-UCPH/sp (Samaritan, Halle transcription of MS CBL 751) | README badge CC BY-NC 4.0. | Usable for S text (Heritage is non-commercial), with credit and its own licence. The badge should be confirmed in the repository's LICENSE file first. |
+| Florentin & Tal 2024 (OBP, MS Nablus 6) | CC BY-NC 4.0 (copyright page). | Usable for S text (Heritage is non-commercial), with credit and its own licence; used here to check S readings. |
 | von Gall 1914–1918 | Public domain only per a third-party card. | Unverified. |
 
-The app is MIT-licensed, and each resource keeps its own licence (README). The
-pilot quotes short readings from secondary public sources, chiefly NET notes,
-TheTorah.com articles (Tov, Brettler), Text & Canon and the Seforim Blog, so
-that each one can be checked. Before anything is displayed, every reading should
-be re-sourced from an edition whose licence fits Heritage's distribution.
+The app is MIT-licensed, and each resource keeps its own licence (README).
+Heritage is free, open source and non-commercial (owner, 1 December 2026), so
+CC BY-NC sources may be used. Their data must keep its own licence and credit,
+in its own file, and must not be relicensed under MIT. Someone who reuses the
+app commercially would have to remove or replace that data. The pilot quotes
+short readings from secondary public sources, chiefly NET notes, TheTorah.com
+articles (Tov, Brettler), Text & Canon and the Seforim Blog, so that each one
+can be checked. Before anything is displayed, every reading should be
+re-sourced from an edition whose licence fits Heritage's distribution.
 
 ## Pilot counts
 
@@ -154,9 +165,9 @@ the Bible as a whole.
 
 ## Open questions
 
-1. Is Heritage's distribution non-commercial? CC BY-NC sources (ETCBC `dss`,
-   Florentin & Tal, DT-UCPH `sp`) can be used only if it is. Otherwise Q and S
-   text needs permission or another source.
+1. Answered 1 December 2026: Heritage's distribution is non-commercial (free,
+   open source, code under MIT). CC BY-NC sources (ETCBC `dss`, Florentin & Tal,
+   DT-UCPH `sp`) may be used, each with credit and its own licence.
 2. Should the default count only the five translations, as now, or include
    BSB? How should a tie be decided? The pilot has none; Masoretic is
    suggested.
@@ -172,3 +183,7 @@ the Bible as a whole.
    in the panel?
 7. How should Ukrainian Heritage Translation decisions be recorded and
    reviewed (`uhtDecision`)?
+8. Where the Masoretic reading is preferred but translations footnote another
+   (for example Isaiah 53:11 "light", printed by NIV and CSB), should the
+   reader show nothing, or a quiet marker that opens the panel without a
+   toggle?
