@@ -5800,24 +5800,48 @@
                   "occurrence": 0
                 }
               ],
-              "note": "Select the actual falsehood noun inside the expression."
+              "note": "The noun ψεῦδος \"lie\" is the lexical head of неложно."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Впрочем",
+              "occurrence": 0
+            }
+          ],
+          "note": "The opening καί is rendered adversatively, \"however\"."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "вы",
+              "occurrence": 0
+            }
+          ],
+          "note": "The fronted ὑμεῖς is rendered as the subject of the relative clause \"which you received\"."
+        },
+        {
+          "sourceTokens": [
+            30
+          ],
+          "targetPhrases": [
+            {
+              "text": "оно",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula of \"it is true\" has no Russian verb; its subject is written as оно."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual Greek opens with additive καί. Russian writes an adversative transition."
-        },
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The initial actual nominative you is a fronted address. Russian supplies its own first explicit subject inside the relative clause."
-        },
         {
           "tokens": [
             22
@@ -5832,16 +5856,10 @@
         },
         {
           "tokens": [
-            30
-          ],
-          "reason": "The first copula is implicit in the Russian adjective predicate."
-        },
-        {
-          "tokens": [
             35,
             36
           ],
-          "reason": "Greek introduces abiding with another additive and comparison marker. Russian recasts it with a relative content phrase."
+          "reason": "The καί and the comparative καθώς \"as\" (it taught you) have no Russian words; Russian recasts the comparison as the relative clause \"то, чему оно научило вас\"."
         },
         {
           "tokens": [
@@ -5852,16 +5870,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Впрочем",
-          "occurrence": 0,
-          "reason": "Russian uses an adversative opening where the actual Greek uses addition."
-        },
-        {
-          "text": "вы",
-          "occurrence": 0,
-          "reason": "Russian explicitly writes the subject inside the relative clause of receiving."
-        },
         {
           "text": "вы",
           "occurrence": 1,
@@ -5874,18 +5882,13 @@
         },
         {
           "text": "оно",
-          "occurrence": 0,
-          "reason": "Russian writes a subject for the adjective clauses, referring to the anointing."
+          "occurrence": 1,
+          "reason": "Russian supplies a subject for the final third-person singular teaching verb."
         },
         {
           "text": "то, чему",
           "occurrence": 0,
-          "reason": "Russian supplies a correlative and relative complement in the final teaching clause."
-        },
-        {
-          "text": "оно",
-          "occurrence": 1,
-          "reason": "Russian supplies a subject for the final third-person singular teaching verb."
+          "reason": "Russian supplies a correlative and a relative object, resumed by в том, in place of the comparison."
         }
       ]
     },

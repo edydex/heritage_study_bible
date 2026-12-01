@@ -2107,6 +2107,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "состоит в",
+              "occurrence": 0
+            }
+          ],
+          "note": "The identifying copula \"is\" (the testimony, that …) is rendered \"consists in\"."
         }
       ],
       "unmappedSource": [
@@ -2115,12 +2127,6 @@
             0
           ],
           "reason": "The initial additive is implicit in Russian."
-        },
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual Greek identifies this as the testimony. Russian uses consists to introduce its content."
         },
         {
           "tokens": [
@@ -2140,9 +2146,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "состоит в том",
+          "text": "том",
           "occurrence": 0,
-          "reason": "Russian states contents by a consists-in-that phrase. Greek uses a copula and demonstrative."
+          "reason": "Russian supplies the correlative pronoun for the что clause."
         }
       ]
     },
@@ -2650,6 +2656,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "когда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Conditional ἐάν \"if\" is rendered temporally \"when\"."
         }
       ],
       "unmappedSource": [
@@ -2658,12 +2676,6 @@
             2
           ],
           "reason": "Russian has no separately written copula in the presentational clause."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "The actual particle is conditional. Russian introduces its request as a when clause."
         },
         {
           "tokens": [
@@ -2678,11 +2690,6 @@
           "text": "мы",
           "occurrence": 0,
           "reason": "Russian supplies the subject of the actual first-person plural having verb."
-        },
-        {
-          "text": "когда",
-          "occurrence": 0,
-          "reason": "Russian renders the request condition temporally. Actual Greek has if."
         },
         {
           "text": "Он",
@@ -2837,21 +2844,37 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "когда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Conditional ἐάν \"if\" is rendered temporally \"when\"."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "бы",
+              "occurrence": 0
+            },
+            {
+              "text": "ни",
+              "occurrence": 0
+            }
+          ],
+          "note": "The indefinite ἐάν of ὃ ἐάν \"whatever\" is rendered by the particles бы … ни, as in Gal 5:10."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual Greek introduces the knowledge clause conditionally. Russian uses when."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "The local indefiniteness of the request relative is expressed by the Russian particles."
-        },
         {
           "tokens": [
             14,
@@ -2868,11 +2891,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "когда",
-          "occurrence": 0,
-          "reason": "Russian introduces the knowing clause temporally where actual Greek has if."
-        },
-        {
           "text": "мы",
           "occurrence": 0,
           "reason": "Russian supplies the subject of the first knowing verb."
@@ -2888,9 +2906,9 @@
           "reason": "Russian names the scope explicitly before its relative. Greek begins the scope with the relative itself."
         },
         {
-          "text": "бы мы ни",
-          "occurrence": 0,
-          "reason": "Russian supplies the indefinite conditional frame and an overt subject for requesting."
+          "text": "мы",
+          "occurrence": 1,
+          "reason": "Russian supplies the subject of the requesting verb."
         },
         {
           "text": "и то",
@@ -4050,21 +4068,38 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "да будем",
+              "occurrence": 0
+            }
+          ],
+          "note": "The indicative ἐσμέν \"we are\" is rendered as a second purpose clause, \"that we may be\"."
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "истинном",
+              "occurrence": 0
+            }
+          ],
+          "note": "The substantival \"the true one\" is rendered as an adjective on Сыне, merging the two ἐν phrases."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            17
+            18
           ],
-          "reason": "The actual indicative means we are. Russian extends the preceding purpose or result into a we may be clause."
-        },
-        {
-          "tokens": [
-            18,
-            20
-          ],
-          "reason": "Greek states in the true one and then in his Son. Russian uses only one location phrase and puts true with the Son noun."
+          "reason": "Russian merges the two ἐν phrases and writes only one в."
         },
         {
           "tokens": [
@@ -4088,16 +4123,6 @@
           "text": "Бога",
           "occurrence": 0,
           "reason": "Russian names God in the substantival true-one expression. Greek gives the article and adjective, without a God noun there."
-        },
-        {
-          "text": "да будем",
-          "occurrence": 0,
-          "reason": "Russian introduces a purpose or result clause. The actual Greek states we are independently."
-        },
-        {
-          "text": "истинном",
-          "occurrence": 0,
-          "reason": "Russian directly modifies the Son. Actual Greek has a separate substantivized true-one expression before in his Son."
         }
       ]
     },

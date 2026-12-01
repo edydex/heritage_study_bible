@@ -245,6 +245,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "ходили",
+              "occurrence": 0
+            }
+          ],
+          "note": "The passive participle \"being led away\" (to the idols) is rendered by active \"went\"."
         }
       ],
       "unmappedSource": [
@@ -254,12 +266,6 @@
             8
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "Actual N1904 passive being led away describes direction imposed on the people. Russian adds an intransitive going verb. Its distinct passive leading expression is already linked to the preceding actual verb."
         }
       ],
       "unmappedTarget": [
@@ -272,11 +278,6 @@
           "text": "так",
           "occurrence": 0,
           "reason": "Russian supplies a manner correlate."
-        },
-        {
-          "text": "ходили",
-          "occurrence": 0,
-          "reason": "Russian explicitly has the people go, while the local actual Greek participle says they were led away. The separate earlier leading verb keeps its own direct correspondence."
         }
       ]
     },
@@ -3613,6 +3614,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "попечения",
+              "occurrence": 0
+            }
+          ],
+          "note": "τιμήν \"honor\" is rendered \"care\"."
         }
       ],
       "unmappedSource": [
@@ -3621,18 +3634,6 @@
             4
           ],
           "reason": "Actual being infinitive is omitted after the Russian seeming predicate."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Actual noun is honor; Russian names care instead."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "Actual have governs modesty. Russian explicitly gives a covering predicate in the next numbered verse."
         },
         {
           "tokens": [
@@ -3657,11 +3658,6 @@
           "text": "о",
           "occurrence": 0,
           "reason": "Russian adds a topic marker for the recipients. Actual demonstrative is dative."
-        },
-        {
-          "text": "попечения",
-          "occurrence": 0,
-          "reason": "Russian uses care or attention, where actual has honor."
         }
       ],
       "sourceMoved": [
@@ -3671,13 +3667,14 @@
             13,
             14,
             15,
-            16
+            16,
+            17
           ],
           "targetReference": {
             "chapter": 12,
             "verse": 24
           },
-          "reason": "The Greek closing clause of 23 begins the Russian verse 24. Exact positive and matching participants or degree use these physical anchors."
+          "reason": "The closing Greek clause of 12:23 is rendered at the start of Russian 12:24."
         }
       ]
     },
@@ -3896,16 +3893,49 @@
             "verse": 23
           },
           "note": "The second actual greater degree in 23 is carried to the Russian next verse."
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "покрываются",
+              "occurrence": 0
+            }
+          ],
+          "sourceReference": {
+            "chapter": 12,
+            "verse": 23
+          },
+          "note": "ἔχει \"have\" (greater decorum) in 23 is rendered \"are covered\" (more decorously)."
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "внушив",
+              "occurrence": 0
+            }
+          ],
+          "note": "δούς \"giving\" is rendered \"instilling\"."
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "попечение",
+              "occurrence": 0
+            }
+          ],
+          "note": "τιμήν \"honor\" is rendered \"care\", as in 12:23."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            16,
-            17
-          ],
-          "reason": "Actual gives greater honor to the deficient part. Russian depicts inspiring greater care."
-        },
         {
           "tokens": [
             0,
@@ -3918,29 +3948,14 @@
       ],
       "unmappedTarget": [
         {
-          "text": "покрываются",
-          "occurrence": 0,
-          "reason": "Russian gives an explicit act of covering. Actual 23 has the unpresentable parts have greater modesty."
-        },
-        {
           "text": "в том",
           "occurrence": 0,
           "reason": "Russian adds an explicit reference to the kind of need. Actual does not include a demonstrative here."
         },
         {
-          "text": "внушив",
-          "occurrence": 0,
-          "reason": "Russian names inspiring care. Greek actual uses giving honor."
-        },
-        {
           "text": "о",
           "occurrence": 0,
           "reason": "Russian names the topic of care using о. Actual deficient part is dative."
-        },
-        {
-          "text": "попечение",
-          "occurrence": 0,
-          "reason": "Russian names care. Actual Greek uses the honor noun."
         }
       ]
     },
