@@ -166,15 +166,24 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
     translations rebuild identically, and the ownership check is clean.
   - `node --test tests/*.test.mjs`: 159 of 159. `npx vitest run`: 518 of 518
     (re-run after scan 2).
-- **Separate batch, `claude/hebrew-uxlc` (tip `debe3088`): the Hebrew base
+- **Separate batch, `claude/hebrew-uxlc` (tip `ae356c20`): the Hebrew base
   text corrected from UXLC 2.6** (owner's request, 2026-11-30), plus a 36-entry
   variant-layer pilot and proposal (`docs/hebrew-variants/`). The owner has
   since decided: Heritage is non-commercial, so CC BY-NC Dead Sea Scroll and
   Samaritan transcriptions may be used with credit under their own licence; a
   toggle appears only where the preferred reading is not Masoretic; and
   Masoretic-preferred records get a quiet marker with no toggle. The display
-  is still only a proposal (pilot readings must be re-sourced first). It is
-  built on the BSB batch `1008cc83`, which you have merged.
+  is still only a proposal. It is built on the BSB batch `1008cc83`, which you
+  have merged.
+  - 2026-12-01 (`ba084f52`): every Dead Sea Scroll reading is now read from
+    Abegg's transcriptions (ETCBC/dss 2.0.5) and every Samaritan reading from
+    the CACCHT dataset (7.5.0), with the scroll, lines and reconstruction
+    marks recorded (`readings[].dataset`). Nine readings gained Hebrew, four
+    were corrected, and Deut 32:43d gained a Samaritan reading. Other
+    manuscripts checked are in `witnessChecks`. Confidence: 33 verified,
+    3 partly verified. `scripts/original-languages/check-hebrew-variant-witnesses.py`
+    re-checks all 58 dataset entries; the datasets are not bundled. The
+    Greek readings still need a bundleable edition before display.
   - The OSHB words, ids, lemmas and morphology stay as pinned. The written
     text of 4,982 words is corrected from the Unicode/XML Leningrad Codex 2.6
     (tanach.us): accents, vowels, maqqef and 5 consonants. The generator also
