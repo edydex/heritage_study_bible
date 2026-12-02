@@ -79,3 +79,16 @@ it('sizes the month heading by every month of the year in the chosen language, w
   expect(sizes.map(size => size.getAttribute('aria-hidden'))).toEqual(Array(12).fill('true'))
   expect(sizes.map(size => size.textContent)).toContain('сентябрь 2026 г.')
 })
+
+it('shows a repeating event marked "show with one-time events" in their colour and under their filter', () => {
+  const base = { startsAt: '2026-12-05T17:45:00Z', endsAt: '2026-12-05T21:00:00Z', timeZone: 'America/Los_Angeles', date: '2026-12-05', recurring: true }
+  const events = [{ ...base, id: 1, instanceId: '1:a', title: 'Bible School', showWithEvents: true }, { ...base, id: 2, instanceId: '2:a', title: 'Prayer', date: '2026-12-02', startsAt: '2026-12-02T18:00:00Z', endsAt: '2026-12-02T19:00:00Z' }]
+  render(<CalendarGrid month="2026-12" onMonthChange={vi.fn()} events={events} timeZone="America/Los_Angeles" onEventSelect={vi.fn()} />)
+  expect(screen.getByRole('button', { name: /Bible School/ })).not.toHaveAttribute('data-recurring')
+  expect(screen.getByRole('button', { name: /Prayer/ })).toHaveAttribute('data-recurring', 'true')
+  fireEvent.click(screen.getByRole('checkbox', { name: 'Recurring' }))
+  expect(screen.getByRole('button', { name: /Bible School/ })).toBeInTheDocument()
+  expect(screen.queryByRole('button', { name: /Prayer/ })).not.toBeInTheDocument()
+  fireEvent.click(screen.getByRole('checkbox', { name: 'Events' }))
+  expect(screen.queryByRole('button', { name: /Bible School/ })).not.toBeInTheDocument()
+})
