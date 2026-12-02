@@ -42,6 +42,8 @@ export const Events: CollectionConfig = {
   hooks: {
     // An event's files go with it, from the disk too (the database alone would leave them behind).
     beforeDelete: [async ({ id, req }) => {
+      // Focused configurations (some tests) run without event files.
+      if (!req.payload.collections?.['event-files']) return
       await req.payload.delete({ collection: 'event-files', where: { event: { equals: id } }, overrideAccess: true, req })
     }],
     beforeValidate: [prepareCalendarEvent],
