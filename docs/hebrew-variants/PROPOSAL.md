@@ -311,6 +311,11 @@ Later packs, with the places where most of the five print the other reading
   ("heap of ruins", from Greek manuscripts outside our data), 13:12 and 17:1
   (other vowels, read by Swete's Greek). Swete's 3 Kingdoms is reordered;
   each record names the Swete verse used.
+- **Pack 11, 1 Kings 21 to 1 Chronicles 1:** 19 records, 18 dropped (qere
+  notes, and names differing only in vowel letters); 6 places, among them
+  2 Kings 20:12 (Merodach-baladan, all five). 2 Kings 19:26 is dropped: its
+  only scroll is 1QIsaᵃ at the parallel Isaiah 37:27, which witnesses Isaiah,
+  not Kings.
 
 ## Re-sourcing the Q and S readings (1 December 2026)
 
