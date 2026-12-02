@@ -17,16 +17,19 @@ export function OccurrenceText({ text, translationId, ranges = [], additions = [
     if (previous && start <= previous[1]) previous[1] = Math.max(previous[1], end)
     else merged.push([start, end])
   }
-  const points = [...new Set([0, text.length, ...merged.flat(), ...additions.flat()])].sort((a, b) => a - b)
+  const points = [...new Set([0, text.length, ...merged.flat(), ...additions.flatMap(([start, end]) => [start, end])])].sort((a, b) => a - b)
   return <span className="whitespace-pre-wrap" dir="auto">{points.slice(0, -1).map((start, index) => {
     const end = points[index + 1]
     const value = display.slice(start, end)
+    // A quoted verse shows both brackets, even inside a longer marked passage.
+    const opening = additions.find(([at]) => at === start)
+    const closing = additions.find(([, at]) => at === end)
     return <Fragment key={start}>
-      {additions.some(([opening]) => opening === start) && <TextualAdditionBracket opening translationId={translationId} />}
+      {opening && <TextualAdditionBracket opening translationId={translationId} range={opening} />}
       {merged.some(([from, to]) => start >= from && end <= to)
         ? <mark className="font-semibold underline decoration-2 bg-gray-200 text-gray-900 dark:bg-gray-600 dark:text-white">{value}</mark>
         : value}
-      {additions.some(([, closing]) => closing === end) && <TextualAdditionBracket translationId={translationId} />}
+      {closing && <TextualAdditionBracket translationId={translationId} range={closing} />}
     </Fragment>
   })}</span>
 }

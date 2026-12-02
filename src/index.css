@@ -352,3 +352,20 @@ html.capacitor-android header.sticky.top-0 {
 .reader-content .song-lyrics { font-size: inherit; }
 .reader-note [aria-labelledby="timeline-details-title"] > p,
 .reader-note [data-prophecy-context] > div { font-size: inherit; }
+
+/* A passage opened from a public link (/john/3/16). Distinct from the
+   reader's own highlight colours, which still win (they are utilities), and
+   clear of the sticky header. */
+@layer components {
+  [data-linked-passage] {
+    scroll-margin-top: 6rem;
+    background-color: rgb(254 243 199 / .75);
+    box-shadow: inset 3px 0 0 rgb(217 119 6 / .7);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  .dark [data-linked-passage] {
+    background-color: rgb(120 53 15 / .35);
+    box-shadow: inset 3px 0 0 rgb(251 191 36 / .6);
+  }
+}

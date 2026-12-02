@@ -1,4 +1,5 @@
 import { parseCommunitySongMemberRoute } from './communitySongLinks.js'
+import { isPassageLinkPath } from './passageLinks.js'
 
 const HERITAGE_WEB_HOST = 'heritage.faith'
 const PLAN_NOTES_HOST = 'plannotes.heritage.faith'
@@ -13,6 +14,8 @@ function isSupportedRoute(route) {
   }
   return pathname === '/community/callback'
     || pathname === '/reading-plan-join'
+    // Public verse links, e.g. /john/7/53-8:11?t=KJV,BSB
+    || isPassageLinkPath(pathname)
 }
 
 export function getNativeRouteFromUrl(value) {

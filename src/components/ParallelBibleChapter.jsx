@@ -3,9 +3,9 @@ import { interactiveWordRanges } from '../services/wordStudy'
 import WordStudyDialog from './WordStudyDialog'
 import { getTranslationById, loadTranslation } from '../data/translations'
 import { useEffect, useLayoutEffect, useMemo, useRef, useCallback, useState } from 'react'
-import VerseText from './VerseText'
+import VerseText, { TextualAdditionNotes } from './VerseText'
 import BibleChapter from './BibleChapter'
-import { textualAdditionLabels, textualAdditionRanges } from '../data/textualAdditions'
+import { textualAdditionRanges } from '../data/textualAdditions'
 import VerseNumber from './VerseNumber'
 import { loadGreekWordLinks, greekWordLinkTranslations, originalSourceForBook, originalVerseLanguage, visibleVerseText } from '../data/originalLanguages'
 import { chapterWordAnchors } from '../services/parallelWordAnchors'
@@ -59,6 +59,7 @@ function ParallelBibleChapter({
   isBookmarked,
   isVerseHighlighted,
   getVerseHighlightColor,
+  isVerseInLinkedPassage,
   getTextHighlights,
   notes = [],
   onBookmarkToggle,
@@ -300,10 +301,6 @@ function ParallelBibleChapter({
           {russianChapter && alignment && <p className="mt-1 text-xs" data-russian-link-coverage="true">Russian Synodal: {reviewedVerseCount(russianChapter, russianLinks)} of {russianChapter.verses.length} verses in this chapter have reviewed word links.</p>}
           {ukrainianChapter && alignment && <p className="mt-1 text-xs">{UKRK_DISPLAY_ABBR}: {reviewedUkrainianVerses} of {ukrainianChapter.verses.length} verses have reviewed word links.</p>}
           {original && ukrainianReferencesDiffer && <p className="mt-1 text-xs">Both editions keep their own verse numbers. Select a word to see its linked verse in the other column.</p>}
-          {[['SYNO-W', russianChapter], ['UKRK', ukrainianChapter]].map(([id, chapter]) =>
-            chapter?.verses.some(verse => textualAdditionRanges(id, bookName, chapter.number, verse.number, verse.text).length > 0)
-              && <p key={id} lang={textualAdditionLabels[id].lang} className="mt-1 text-xs">[[…]] — {textualAdditionLabels[id].note}</p>
-          )}
           {showWordLinks && <details className="mt-1 text-xs"><summary className="cursor-pointer">How word links work</summary><p className="mt-1">Each checked match has a distinct color and pattern combination, shared across both columns. Nearby matches favor contrasting colors and textures; words translated together share one combination. B&W mode uses underline patterns. Uncertain matches and differing source readings remain uncolored. Hold a word, or press Shift+Enter, for word study.</p><p className="mt-1">BSB links use Berean’s published translation tables and checked repairs. LSV, KJV, Russian Synodal and {UKRK_DISPLAY_ABBR} use reviewed phrase correspondences; a phrase can include several words. Uncolored words can still be studied without implying an exact translation match.</p></details>}
           {selectionMode && showWordLinks && <p className="mt-1 text-xs">Word links pause while selecting verses.</p>}
         </> : !separateOriginal && <p className="mt-1 text-xs">{hebrew ? 'Tap a Hebrew or Aramaic word, then choose Study word (or hold it), to find its source lemma throughout the Old Testament, including inflected forms. Strong’s identifiers follow OSHB. English phrase links are not installed.' : 'Word links are available in reviewed Greek New Testament passages. Tap a word, then choose Study word (or hold it), for occurrences.'}</p>}
@@ -386,6 +383,7 @@ function ParallelBibleChapter({
             <div
               key={rowNumber}
               id={`verse-${primaryChapter.number}-${verseNumber}`}
+              data-linked-passage={isVerseInLinkedPassage?.(primaryChapter.number, verseNumber) ? '' : undefined}
               ref={(element) => setRowRef(rowNumber, element)}
               role={selectionMode && !primaryJoinedWith ? 'button' : undefined}
               tabIndex={selectionMode && !primaryJoinedWith ? 0 : undefined}
@@ -490,6 +488,7 @@ function ParallelBibleChapter({
           )
         })}
       </div>}
+      <TextualAdditionNotes bookName={bookName} chapters={[[primaryTranslationId, primaryChapter], [secondaryTranslationId, secondaryChapter]]} />
       <div className="reader-chapter-end-spacer" aria-hidden="true" />
     </div>
   )

@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useRef, useCallback } from 'react'
-import VerseText from './VerseText'
+import VerseText, { TextualAdditionNotes } from './VerseText'
 import { textualAdditionRanges } from '../data/textualAdditions'
 import VerseNumber from './VerseNumber'
 import { getVerseLayout } from '../utils/verseLayout'
@@ -14,6 +14,7 @@ function BibleChapter({
   isBookmarked,
   isVerseHighlighted,
   getVerseHighlightColor,
+  isVerseInLinkedPassage,
   getTextHighlights,
   notes = [],
   translationId,
@@ -106,6 +107,7 @@ function BibleChapter({
               <div
                 key={verse.number}
                 id={`verse-${chapter.number}-${verse.number}`}
+                data-linked-passage={isVerseInLinkedPassage?.(chapter.number, verse.number) ? '' : undefined}
                 ref={(el) => setVerseRef(verse.number, el)}
                 role={selectionMode ? 'button' : undefined}
                 tabIndex={selectionMode ? 0 : undefined}
@@ -185,6 +187,7 @@ function BibleChapter({
                   && <span className="block h-3 sm:h-4" aria-hidden="true" />}
                 <span
                   id={`verse-${chapter.number}-${verse.number}`}
+                  data-linked-passage={isVerseInLinkedPassage?.(chapter.number, verse.number) ? '' : undefined}
                   ref={(el) => setVerseRef(verse.number, el)}
                   role={selectionMode ? 'button' : undefined}
                   tabIndex={selectionMode ? 0 : undefined}
@@ -238,6 +241,7 @@ function BibleChapter({
           })}
         </div>
       )}
+      <TextualAdditionNotes bookName={bookName} chapters={[[translationId, chapter]]} />
       <div className="reader-chapter-end-spacer" aria-hidden="true" />
     </div>
   )

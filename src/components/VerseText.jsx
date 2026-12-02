@@ -1,7 +1,7 @@
 import { Fragment, useEffect, useRef } from 'react'
 import { splitParagraphText } from '../utils/verseLayout'
 import { getTextHighlightClasses } from '../utils/highlightColors'
-import { textualAdditionLabels } from '../data/textualAdditions'
+import { textualAdditionLabels, textualAdditionNote, textualAdditionNotesForChapter } from '../data/textualAdditions'
 import { translationDisplayText } from '../utils/translationDisplay'
 
 function WordLink({ link, activeWordLink, onWordLink, onWordTap, children }) {
@@ -47,12 +47,24 @@ function WordLink({ link, activeWordLink, onWordLink, onWordTap, children }) {
   >{children}</span>
 }
 
-export function TextualAdditionBracket({ opening, translationId }) {
+export function TextualAdditionBracket({ opening, translationId, range }) {
   const label = textualAdditionLabels[translationId]
-  return <span data-selection-ignore data-textual-addition={opening ? 'start' : 'end'} title={label?.note} lang={label?.lang} className="select-none text-amber-800 dark:text-amber-300">
-    {opening && label && <span data-textual-addition-explanation className="sr-only">{label.note} </span>}
+  const note = textualAdditionNote(translationId, range)
+  return <span data-selection-ignore data-textual-addition={opening ? 'start' : 'end'} title={note} lang={label?.lang} className="select-none text-amber-800 dark:text-amber-300">
+    {opening && note && <span data-textual-addition-explanation className="sr-only">{note} </span>}
     <span aria-hidden="true">{opening ? '[[' : ']]'}</span>
   </span>
+}
+
+/** Visible note under a chapter: tooltips on [[ ]] do not work on phones. */
+export function TextualAdditionNotes({ bookName, chapters }) {
+  const rows = chapters.flatMap(([translationId, chapter]) => textualAdditionNotesForChapter(translationId, bookName, chapter)
+    .map(note => ({ translationId, note })))
+  const unique = rows.filter((row, index) => rows.findIndex(other => other.note === row.note) === index)
+  if (!unique.length) return null
+  return <div data-textual-addition-notes className="mt-4 border-t border-gray-200 pt-2 text-xs text-gray-500 dark:border-gray-700 dark:text-gray-400">
+    {unique.map(({ translationId, note }) => <p key={note} lang={textualAdditionLabels[translationId]?.lang}>[[…]] — {note}</p>)}
+  </div>
 }
 
 function renderHighlightedText(text, startOffset, highlights, keyPrefix, wordLinks, activeWordLink, onWordLink, onWordTap, additions, translationId) {
@@ -96,10 +108,13 @@ function renderHighlightedText(text, startOffset, highlights, keyPrefix, wordLin
     const renderedWord = link
       ? <WordLink key={`${keyPrefix}-w${index}`} link={link} activeWordLink={activeWordLink} onWordLink={onWordLink} onWordTap={onWordTap}>{rendered}</WordLink>
       : rendered
+    // A bracket may open in an earlier verse or close in a later one.
+    const opening = additions.find(([at, , meta]) => at === startOffset + start && meta?.open !== false)
+    const closing = additions.find(([, at, meta]) => at === startOffset + end && meta?.close !== false)
     return <Fragment key={`${keyPrefix}-${index}`}>
-      {additions.some(([opening]) => opening === startOffset + start) && <TextualAdditionBracket opening translationId={translationId} />}
+      {opening && <TextualAdditionBracket opening translationId={translationId} range={opening} />}
       {renderedWord}
-      {additions.some(([, closing]) => closing === startOffset + end) && <TextualAdditionBracket translationId={translationId} />}
+      {closing && <TextualAdditionBracket translationId={translationId} range={closing} />}
     </Fragment>
   })
 }
@@ -134,8 +149,14 @@ function ParagraphMarker({ editorial = false }) {
   )
 }
 
-export default function VerseText({ text, translationId, layout = null, highlights = [], additions = [], wordLinks = [], activeWordLink = null, onWordLink, onWordTap }) {
-  const { startsParagraph, segments } = splitParagraphText(translationDisplayText(translationId, text))
+export default function VerseText({ text, translationId, layout = null, highlights = [], additions: rawAdditions = [], wordLinks = [], activeWordLink = null, onWordLink, onWordTap }) {
+  const display = translationDisplayText(translationId, text)
+  const { startsParagraph, segments } = splitParagraphText(display)
+  // Textual marks use raw offsets; the leading ¶ is not rendered as text.
+  const lead = startsParagraph ? display.match(/^\s*¶\s*/)[0].length : 0
+  const additions = lead
+    ? rawAdditions.map(([start, end, meta]) => [Math.max(0, start - lead), end - lead, meta])
+    : rawAdditions
   const showLeadingMarker = startsParagraph || Boolean(layout?.breakBefore)
   let currentOffset = 0
 
