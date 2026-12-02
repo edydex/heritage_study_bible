@@ -1,6 +1,6 @@
 # Review pack 01: Genesis (31 verses)
 
-Verses where at least one of ESV, NIV, NRSVUE, CSB or NET prints a Dead Sea Scroll, Septuagint or Samaritan reading, found from the BibleGateway footnote survey and the BSB notes. Author review, then an independent peer review; `vmerge.py` checked every word id, Hebrew word, Greek quotation (Swete) and Samaritan reading against the data. Records: `scripts/original-languages/hebrew-variants.json` (review.pack = 01).
+Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.json` (review.pack = 01).
 
 ## Author review
 
@@ -44,4 +44,12 @@ Verses where at least one of ESV, NIV, NRSVUE, CSB or NET prints a Dead Sea Scro
 - **gen-41-56 (Genesis 41:56)**: ESV, NIV and CSB print "storehouses" with no footnote. That can be a free rendering of the Hebrew "all that was in them", so under "when unsure, count it as the MT" they moved to notMentionedBy, and BSB went with them. NRSVUE and NET stay in followedBy: their notes say they follow the Greek. The count is now 2 of 5, so **preferred changes from variant to masoretic**. The note was rewritten.
 - **gen-41-48 (Genesis 41:48)**: NIV's "years of abundance" has no footnote and can come from the context of the Hebrew, so it moved from followedBy to notMentionedBy. CSB, NET and BSB ("excess food … during the seven years") moved from neither to notMentionedBy: they rephrase the Hebrew and do not print a third reading. The count is now 1 of 5 (masoretic, as before). The note was rewritten.
 - **gen-49-4 (Genesis 49:4)**: NIV and BSB join "onto my couch" to "you went up". That can be a smoothing of the Hebrew's change of person rather than a third reading, so they moved from neither to notMentionedBy (unsure, counted as the MT). The count is now 1 of 5 (masoretic, as before). The note was rewritten.
+No other changes.
+
+## Sweep for the rules settled after this pack
+
+- gen-19-17: NRSVUE and NET moved from followedBy to notedBy ("they said" for "he said" is a number change in the same, third, person: pronoun rule, Jeremiah 14:3). Now 0 of 5, still masoretic; note rewritten.
+- gen-38-5: NRSVUE moved from followedBy to notedBy ("she was" for "he was" stays in the third person: pronoun rule, as Ezekiel 12:12). Now 0 of 5, still masoretic; note rewritten.
+- gen-41-56: NRSVUE and NET moved from followedBy to notedBy. All five print "storehouses", three with no note, and the context can give it (wording printed alike is counted alike; the brief cites this verse for the letters-not-idiom rule). Now 0 of 5, still masoretic; note rewritten.
+- gen-49-4: NIV and BSB moved from notMentionedBy to followedBy. Their unnoted "you went up … onto my couch" prints the second person for the Hebrew "he went up" (pronoun rule: a change of person counts with or without a note). Now 2 of 5, still masoretic; note rewritten.
 No other changes.

@@ -1,6 +1,6 @@
 # Review pack 04: Joshua and Judges (39 verses)
 
-Same method as pack 01. Swete's Judges is mainly Codex Vaticanus here; readings found only in Alexandrinus (pasted into some entries from Swete's apparatus) have no Greek text and quote the apparatus in textNote. Records: `scripts/original-languages/hebrew-variants.json` (review.pack = 04).
+Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.json` (review.pack = 04).
 
 ## Author review
 
@@ -54,4 +54,9 @@ Same method as pack 01. Swete's Judges is mainly Codex Vaticanus here; readings 
 
 - **josh-19-29 (Joshua 19:29)**: ESV, NRSVUE and CSB moved from neither to followedBy, so the count is now 3 of 5 and **preferred changes from masoretic to variant**. Their "Mahalab/Mahaleb" is built on the letters behind the Greek ἀπὸ Λὲβ (λ before β, against the Hebrew חבל) and not on the Masoretic letters. At Genesis 49:10 the translations that read the witness's letters in their own way (NIV, CSB and NET "he to whom it belongs" for the Greek "what is laid up for him") were followedBy; only ESV's and NRSVUE's "tribute", a revocalization of the Masoretic letters, was neither. The author's comparison with "tribute" therefore points the wrong way. NRSVUE's "Cn" does not drop it, because NRSVUE names the Greek behind its reading. Cites: ESV "compare Septuagint", NRSVUE "Cn, compare Gk", CSB no note. Confidence stays partly verified. The note was rewritten.
 - **judg-18-17 (Judges 18:17), removed and moved to dropped**: NRSVUE's note ("Heb teraphim and the cast metal") is about where the cast metal stands in the list. The same four objects in another order do not change the meaning (Exodus 3:1 in pack 02). NRSVUE's resulting three objects ("the idol of cast metal, the ephod, and the teraphim") match NIV's unnoted "the idol, the ephod and the household gods", which the author also counted as the Hebrew (the Exodus 34:19 rule). No Greek in the pack has that order.
+No other changes.
+
+## Sweep for the rules settled after this pack
+
+- judg-19-2: NET moved from notMentionedBy to followedBy. Its unnoted "got angry" is NRSVUE's noted "became angry with him"; one noted against one unnoted does not decide, and judged by its own wording the Hebrew verb cannot give it, because a sense of the Masoretic word counts only when the pack shows it (pack 09 rule as restated, Hosea 13:10). Now 2 of 5, still masoretic; note rewritten.
 No other changes.

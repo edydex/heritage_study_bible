@@ -58,3 +58,11 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
 - **1sam-2-11b (1 Samuel 2:11), removed**: the Q omission rests on NET's note alone. In the dataset, 4QSamᵃ has only a damaged trace and a reconstructed gap on line 37 and nothing of 2:12–13, so the data cannot show the omission (no witness text, no record). 1sam-2-11a was renamed 1sam-2-11, and its note now says why the omission is not recorded.
 - **1sam-2-20b (1 Samuel 2:20)**: the Q gloss is now "lent, dedicated (which [you or she] lent to the LORD)" instead of "the one she lent". The ending ת of השאילת is reconstructed, and as written it is second person, so the gloss should not name Hannah. The textNote already says so. The counts are unchanged (4 of 5, variant).
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- ruth-4-4: ESV moved from notMentionedBy to followedBy. Its unnoted "But if you will not" is a change of person from the Masoretic "he" (pronoun rule: a change of person counts with or without a note). Now 4 of 5, variant as before; confidence raised to verified; note rewritten.
+- 1sam-1-28: NRSVUE moved from neither to notMentionedBy and BSB from neither to notedBy. "They worshiped" for "he worshiped" stays in the third person (pronoun rule, Jeremiah 14:3). Now 0 of 5 with no neither, still masoretic; note rewritten.
+- 1sam-2-17: NIV and BSB moved from followedBy to notedBy. Their "they" for "the men" keeps the same person and referent, as NRSVUE's unnoted "they" and NET's noted "they" do (pronoun rule; the noted/unnoted split is gone). Now 0 of 5, still masoretic; confidence raised to verified; note rewritten.
+- 1sam-5-4: ESV, NIV and BSB moved from notMentionedBy to followedBy. Their unnoted "the trunk of Dagon", "his body" and "the torso" are the words NRSVUE, NET and CSB print with notes saying the Hebrew lacks them, and the Hebrew "only Dagon was left" cannot give them (wording printed alike is counted alike, pack 09 rule). Now 5 of 5, variant as before; confidence raised to verified; note rewritten.
+No other changes.

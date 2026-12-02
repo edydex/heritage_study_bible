@@ -56,3 +56,12 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
   - Deuteronomy 21:23: the Greek "on a tree" (Swete 21:21) adds what the verse already says.
   - Deuteronomy 32:26: the Greek "scatter" gives a sense for a rare word. NRSVUE's note says "Meaning of Heb uncertain", as at 33:25, and NET's list of versions printing "scatter" includes KJV and ASV, which translate the Hebrew.
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- num-24-17: NRSVUE moved from notMentionedBy to followedBy. Its unnoted "the heads of all the Shethites" is the noun NET prints with its note ("the heads of all the sons of Sheth") and NIV with its note as "skulls"; the pack gives the Hebrew verb only the sense "shatter, devastate" (wording printed alike is counted alike, pack 09 rule). Now 3 of 5, so **preferred changes from masoretic to variant** (S); note rewritten, still partly verified.
+- deut-18-1: CSB moved from followedBy to notedBy. "Their inheritance" for "his" stays in the third person (pronoun rule), and ESV, NIV and BSB print the same words with no note (pack 09 rule). Now 0 of 5, still masoretic; confidence raised to verified; note rewritten.
+- deut-29-10: NET moved from notMentionedBy to followedBy. Its unnoted "the heads of your tribes" is the wording ESV and NRSVUE (and BSB) print with notes saying the Hebrew is "your heads, your tribes" (pack 09 rule). Now 3 of 5, so **preferred changes from masoretic to variant** (G); note rewritten, still partly verified.
+- deut-32-13: NRSVUE moved from followedBy to notedBy. NIV and BSB print its "fed him" with no note and CSB "made him … eat", and the letters ויאכל can be read "he fed" (pack 09 rule: a note does not count when most print the same words with none). Now 0 of 5, still masoretic; note rewritten.
+- deut-33-28: ESV and CSB moved from notMentionedBy to followedBy. "Jacob lived alone" and "Jacob lives untroubled" leave out "the spring of" with no note, and nothing in the pack gives "dwell" as a sense of the Hebrew word (omission rules: an unnoted omission of content counts as following). Now 3 of 5, so **preferred changes from masoretic to variant** (G, an omission with null text); note rewritten, still partly verified.
+No other changes.

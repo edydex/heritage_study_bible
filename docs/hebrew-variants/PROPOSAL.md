@@ -409,6 +409,11 @@ Later packs, with the places where most of the five print the other reading
   of content (a name, a place, a measure) counts as following the witness; a
   translation printing both readings counts as neither. Packs 01–19 are to be
   swept for these rules with the pronoun rule.
+- **Sweep of packs 01–05 (2 December 2026):** the pronoun, omission and
+  "printed alike, counted alike" rules applied to Genesis–1 Samuel 10, with the
+  full footnotes of the second crawl: 17 records changed; Numbers 24:17,
+  Deuteronomy 29:10 and 33:28 now prefer the other witness. Each pack's review
+  file ends with a "Sweep" section.
 - **Data fixes (2 December 2026):** the Swete index had lost text after
   self-closing `<note/>` tags (100 verses recovered, 63 of them in Jeremiah;
   no merged record depended on them) and had read an English file for Isaiah.

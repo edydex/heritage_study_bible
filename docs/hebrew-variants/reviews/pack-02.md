@@ -50,3 +50,10 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
 - **lev-7-21 (Leviticus 7:21)**: the note adds that the Greek agrees with the Hebrew: Swete's Leviticus 7:11, which is this verse, has βδελύγματος, "abomination". The pack had mapped the wrong Swete verse. The counts are unchanged.
 - **Exodus 34:19 (dropped)**: kept as dropped, with a fuller reason. NIV, NET and BSB give "male" for the Hebrew with no textual note, so ESV's, NRSVUE's and CSB's "male" marks no difference of meaning (the Genesis 37:3 rule). Swete's other difference, the lack of "your livestock", is noted by no one.
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- exod-1-22: ESV, NRSVUE and BSB moved from followedBy to notedBy; CSB stays notMentionedBy. All print "Hebrew(s)", which the context gives (the author brief names this verse as such a case); under the pack 09 rule wording printed alike is counted alike, so all five count as the Hebrew (as Isaiah 18:7). Now 0 of 5 (was 2), still masoretic; note rewritten. (The sweep agent had counted CSB as following, giving 3 of 5; corrected at merge for consistency with the brief and Isaiah 18:7.)
+- exod-3-19: ESV moved from followedBy to notedBy. ESV, NIV and NRSVUE all print "unless/except", only ESV with a note, and BSB's note calls "except" the literal Hebrew (pack 09 rule). Now 0 of 5, still masoretic; note rewritten.
+- exod-39-24: NRSVUE moved from followedBy to notedBy. ESV, NIV and NRSVUE all print "fine twisted (twined) linen", only NRSVUE with a note, and NET's note gives "twisted linen" as a sense of the Hebrew word (pack 09 rule). Now 0 of 5, still masoretic; note rewritten.
+No other changes.
