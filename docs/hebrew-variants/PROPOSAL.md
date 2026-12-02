@@ -375,6 +375,12 @@ Later packs, with the places where most of the five print the other reading
   the first review (2 of 5). An unnoted omission that leaves out content counts
   as following the witness; one that leaves out only a repetition is English
   style.
+- **Pack 26, Ezekiel 43 to Daniel 9:** 28 records, 8 dropped; 7 places, all in
+  Ezekiel, among them 44:7 ("you broke"), 45:5 ("cities to live in") and 47:13
+  ("these" for the non-word gēh), all five. Daniel's Greek readings name their
+  text: "LXX (Theodotion)", the Greek Daniel the church read, or "LXX (Old
+  Greek)", which Swete prints from the Chigi manuscript. No Daniel place in this
+  pack reaches 3 of 5.
 - **Omission rules (settled in packs 20–25):** a witness lacking a repeated
   clause is recorded when a translation prints the shorter text with a note; an
   unnoted omission of a repetition counts as English style; an unnoted omission
