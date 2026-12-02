@@ -319,6 +319,8 @@ Later packs, with the places where most of the five print the other reading
   2 Kings 20:12 (Merodach-baladan, all five). 2 Kings 19:26 is dropped: its
   only scroll is 1QIsaᵃ at the parallel Isaiah 37:27, which witnesses Isaiah,
   not Kings.
+- **Pack 13, 1 Chronicles 15–29:** 16 records, 10 dropped; 7 places, among them
+  18:6 ("garrison") and 24:23 ("Hebron"), both printed by all five.
 
 ## Re-sourcing the Q and S readings (1 December 2026)
 
