@@ -333,6 +333,17 @@ Later packs, with the places where most of the five print the other reading
   places, mostly names and numbers (2 Chronicles 36:9 "eighteen", Ezra 8:5
   Zattu, 8:10 Bani, 8:17 "his brothers"). Swete's 2 Esdras lacks Ezra 8:5 and
   part of Nehemiah 12; 1 Esdras is a separate book and not used as a witness.
+- **Pronoun rule (settled after pack 16):** a pronoun made clearer in the same
+  person counts as the Masoretic text; a change of person (me → him, them → us,
+  he → you) counts as following the other witness for every translation that
+  prints it. Packs 01–15 are to be swept for this rule.
+- **Pack 16, Esther and Job:** 29 records, 5 dropped; 9 places, all in Job, among
+  them 19:28 and 22:17 (changes of person, all five).
+- **Pack 17, Psalms 10–69:** 29 records, 5 dropped; 10 places, among them 19:4
+  and 28:8 (all five).
+- **Pack 18, Psalm 71 to Proverbs 1:** 33 records, 2 dropped; 6 places, among
+  them 145:12 (two places, "your" for "his", all five) and 144:2 ("peoples",
+  11QPsᵃ).
 
 ## Re-sourcing the Q and S readings (1 December 2026)
 
