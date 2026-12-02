@@ -136,7 +136,7 @@ def check_q(lines, ds, text, label):
     want = letters(text if text else tr)
     if letters(tr) != want:
         raise SystemExit(f'{label}: transcription letters {letters(tr)} != text letters {want}')
-    hay = letters(joined) if tr.startswith('(^') else letters(strip_supra(joined))
+    hay = letters(joined) if '(^' in tr else letters(strip_supra(joined))  # keep letters written above the line when the reading uses them
     for part in tr.split('…') if '…' in ds['transcription'] else [tr]:
         if letters(part) not in hay:
             raise SystemExit(f'{label}: {part!r} not on {keys}')

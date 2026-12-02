@@ -351,6 +351,12 @@ Later packs, with the places where most of the five print the other reading
   them Ecclesiastes 2:25 ("apart from him") and 8:10 ("praised"), both all five,
   and Isaiah 19:18 ("City of the Sun", 1QIsaᵃ and 4QIsaᵇ). NRSVUE's "vanity" at
   Ecclesiastes 9:2 rests on the Syriac and is not recorded.
+- **Pack 21, Isaiah 27 to Jeremiah 9:** 31 records, 5 dropped; 12 places, among
+  them Isaiah 36:5 ("you say"), 37:27 ("scorched") and 54:9 ("like the days of
+  Noah"), all five, from 1QIsaᵃ. At 34:13 ("abode") and 48:10 ("tested") the
+  translations print words a known sense of the Masoretic word can give, mostly
+  without a note, so they count as the Masoretic text; the scroll readings stay as
+  notes.
 - **Pack 22, Jeremiah 11–33:** 29 records, 5 dropped; 14 places, among them
   22:23 ("groan"), 23:33 and 32:12 ("cousin", all five). Greek Jeremiah has
   another chapter order; each record names its Swete verse.
