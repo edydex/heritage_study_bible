@@ -309,19 +309,19 @@
     }
   ],
   "counts": {
-    "G reading text not read": 181,
-    "G reading text recorded": 647,
-    "Greek-only cases": 699,
-    "Q reading text not read": 13,
-    "Q reading text recorded": 117,
+    "G reading text not read": 186,
+    "G reading text recorded": 653,
+    "Greek-only cases": 704,
+    "Q reading text not read": 14,
+    "Q reading text recorded": 129,
     "S reading text recorded": 46,
-    "cases with G": 818,
-    "cases with Q": 129,
+    "cases with G": 829,
+    "cases with Q": 142,
     "cases with S": 46,
-    "confidence partly verified": 258,
-    "confidence verified": 606,
-    "dropped verses": 181,
-    "entries": 864,
+    "confidence partly verified": 265,
+    "confidence verified": 617,
+    "dropped verses": 183,
+    "entries": 882,
     "from pack 01": 24,
     "from pack 02": 26,
     "from pack 03": 32,
@@ -352,15 +352,16 @@
     "from pack 28": 26,
     "from pack 29": 24,
     "from pack 30": 15,
+    "from pack 32": 18,
     "from pilot": 36,
-    "preferred masoretic": 582,
-    "preferred variant": 281,
-    "toggleable variants": 863,
-    "witness set G": 699,
-    "witness set G+Q": 81,
+    "preferred masoretic": 597,
+    "preferred variant": 284,
+    "toggleable variants": 881,
+    "witness set G": 704,
+    "witness set G+Q": 87,
     "witness set G+Q+S": 10,
     "witness set G+S": 28,
-    "witness set Q": 38,
+    "witness set Q": 45,
     "witness set S": 8
   },
   "variants": [
@@ -76972,6 +76973,1662 @@
         "pack": "30",
         "notes": "docs/hebrew-variants/reviews/pack-30.md"
       }
+    },
+    {
+      "id": "2sam-1-12",
+      "ref": "2 Samuel 1:12",
+      "osisRef": "2Sam.1.12",
+      "kind": "substitution",
+      "wordIds": [
+        "10CQo"
+      ],
+      "masoretic": {
+        "text": "נָפְל֖וּ",
+        "gloss": "they had fallen (by the sword)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": "נכו",
+          "textForm": "transcription",
+          "gloss": "they were struck down (by the sword)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "f51",
+            "lines": [
+              4
+            ],
+            "transcription": "נכו#?",
+            "preserved": "all"
+          },
+          "textNote": "4QSamᵃ: כי נכו בחר[ב], \"for they were struck down by the sword\"; the vav of נכו is marked damaged. Most of the verse before it is the editors' reconstruction.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐπλήγησαν",
+          "textForm": "edition",
+          "gloss": "they were struck",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "2 Samuel 1:12",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: ὅτι ἐπλήγησαν ἐν ῥομφαίᾳ, \"for they were struck by the sword\". Swete also has \"the people of Judah\" for \"the people of the LORD\", which no translation prints or notes.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+1%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+1%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+1%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+1%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+1%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/1.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "4QSamᵃ (נכו) and the Greek (ἐπλήγησαν) have \"they were struck down\" by the sword where the Masoretic text has \"they had fallen\"; only NRSVUE prints it, with a note: 1 of 5 (CSB's \"those who died by the sword\" renders \"fallen\").",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "2sam-5-10",
+      "ref": "2 Samuel 5:10",
+      "osisRef": "2Sam.5.10",
+      "kind": "omission",
+      "wordIds": [
+        "108e9"
+      ],
+      "masoretic": {
+        "text": "אֱלֹהֵ֥י",
+        "gloss": "God (in \"the LORD God of hosts\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": null,
+          "textForm": null,
+          "gloss": "(\"the LORD of hosts\", with no \"God\")",
+          "edition": null,
+          "sources": [
+            "etcbc-dss"
+          ],
+          "lacks": true,
+          "textNote": "4QSamᵃ, these words preserved: ויהוה צבא#ות עמ#ו, \"and the LORD of hosts (was) with him\", with no אלהי."
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(\"the Lord Almighty\", with no \"God\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete 2 Samuel 5:10: καὶ Κύριος Παντοκράτωρ μετ’ αὐτοῦ, with no θεός."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+5%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "4QSama, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+5%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+5%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+5%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+5%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/5.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "4QSamᵃ and the Greek have \"the LORD of hosts\" without \"God\"; NRSVUE prints the shorter title with a note, NET notes it (as a harmonization with the common phrase), and ESV, NIV, CSB and BSB keep \"the LORD God of hosts\": 1 of 5.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "2sam-13-21",
+      "ref": "2 Samuel 13:21",
+      "osisRef": "2Sam.13.21",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "10B8N",
+      "masoretic": {
+        "text": null,
+        "anchorText": "מְאֹֽד׃",
+        "gloss": "(he was very angry), and the verse ends",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": "אהבו כי בכורו",
+          "textForm": "transcription",
+          "gloss": "(because) he loved him, for (he was) his firstborn",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "f102ii+103_106i+107_109a_b",
+            "lines": [
+              13
+            ],
+            "transcription": "[אה]בו כי בכור[ו]",
+            "preserved": "partly"
+          },
+          "textNote": "4QSamᵃ preserves only the end of the plus, [אה]בו כי בכור[ו], on a line whose start (with the Masoretic מאד) is reconstructed; the plus's first words, ולוא עצב את רוח אמנון בנו כי, \"and he did not grieve the spirit of Amnon his son, for\", are the editors' reconstruction (they match the Greek), so the text runs only from the first to the last preserved letter.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ οὐκ ἐλύπησεν τὸ πνεῦμα Ἀμνὼν τοῦ υἱοῦ αὐτοῦ, ὅτι ἠγάπα αὐτόν, ὅτι πρωτότοκος αὐτοῦ ἦν",
+          "textForm": "edition",
+          "gloss": "and he did not grieve the spirit of Amnon his son, because he loved him, for he was his firstborn",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "2 Samuel 13:21",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+13%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+13%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, DSS",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+13%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX, Old Latin",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+13%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS and LXX",
+          "url": "https://biblehub.com/bsb/2_samuel/13.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+13%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek, and 4QSamᵃ in the last words it preserves, add that David would not grieve (punish) his son Amnon because he loved him as his firstborn; NRSVUE prints the plus with a note, ESV, CSB, NET and BSB note it, and NIV has no note: 1 of 5.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "2sam-23-1",
+      "ref": "2 Samuel 23:1",
+      "osisRef": "2Sam.23.1",
+      "kind": "substitution",
+      "wordIds": [
+        "10UxC",
+        "10BkJ"
+      ],
+      "masoretic": {
+        "text": "הֻ֣קַם עָ֔ל",
+        "gloss": "(who) was raised on high",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": "הקים אל",
+          "textForm": "transcription",
+          "gloss": "(whom) God raised up",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "f155_158",
+            "lines": [
+              24
+            ],
+            "transcription": "הקי(#ם#) אל",
+            "preserved": "all"
+          },
+          "textNote": "4QSamᵃ: הגבר הקים אל משיח [אלו]הי יע[קב], \"the man whom God raised up, the anointed of the God of Jacob\"; the final mem of הקים is marked (# #) in the transcription. Swete has ὃν ἀνέστησεν Κύριος ἐπὶ χριστὸν θεοῦ Ἰακώβ, \"whom the Lord raised up as anointed of the God of Jacob\": an active verb with a divine subject, as in the scroll, though with \"the Lord\" where the scroll has אל and ἐπὶ where the Hebrew has עָל. No translation cites or prints the Greek (NRSVUE cites only the scroll), so it is not a reading here.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/23.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "4QSamᵃ has \"the man whom God raised up\" (הקים אל) for \"the man raised on high\" (הֻקַם עָל); only NRSVUE prints it (\"whom God exalted\"), with a note: 1 of 5. The Greek's \"whom the Lord raised up\", cited by no one, is described in the textNote. Partly verified because NIV's unnoted \"exalted by the Most High\" is counted as the Masoretic עָל read as a title of God (\"the High One\"), not the scroll's אל; with NIV it would be 2 of 5.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "2sam-24-16a",
+      "ref": "2 Samuel 24:16",
+      "osisRef": "2Sam.24.16",
+      "kind": "substitution",
+      "wordIds": [
+        "10w3U"
+      ],
+      "masoretic": {
+        "text": "הָיָ֔ה",
+        "gloss": "was (by the threshing floor)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": "עומד",
+          "textForm": "transcription",
+          "gloss": "(was) standing (by the threshing floor)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "f164_165",
+            "lines": [
+              1
+            ],
+            "transcription": "עומד",
+            "preserved": "all"
+          },
+          "textNote": "4QSamᵃ: [ומלאך י]הוה עומד עם [גרן אר]נא, \"and the angel of the LORD (was) standing by the threshing floor of Araunah\", with עומד in place of היה. Swete has ἦν, \"was\", with the Hebrew.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/24.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "4QSamᵃ has the angel of the LORD \"standing\" (עומד) by the threshing floor where the Masoretic text has \"was\" (הָיָה); NRSVUE prints \"was standing\" with a note (\"MT lacks standing\"), and the others print \"was\": 1 of 5.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "2sam-24-16b",
+      "ref": "2 Samuel 24:16",
+      "osisRef": "2Sam.24.16",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "1073K",
+      "masoretic": {
+        "text": null,
+        "anchorText": "הַיְבֻסִֽי׃",
+        "gloss": "(the threshing floor of Araunah) the Jebusite, and the verse ends",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": "וישא דויד את עיניו וירא את מלאך יהוה עומד בין הארץ ובין השמים וחרבו שלופה בידו נטואה על ירושלים ויפלו הזקנים על פניהם מתכסים בשקים",
+          "textForm": "transcription",
+          "gloss": "David lifted up his eyes and saw the angel of the LORD standing between the earth and the heavens, with his sword drawn in his hand, stretched out over Jerusalem; and the elders fell on their faces, covered in sackcloth",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "f164_165",
+            "lines": [
+              1,
+              2,
+              3
+            ],
+            "transcription": "וי(#ש#)א## [דו]י?ד## [את] [עיניו וירא את מלאך יהוה עומד בין] ה##ארץ ובין? ה##[ש]מ##[י]ם וחר[ב]ו#? ש#לופה בידו נטוא#[ה] [על ירושלים ויפלו הזקנים ע]ל [פנ]י?הם מתכ##[סים ב]ש##ק##ים",
+            "preserved": "partly"
+          },
+          "textNote": "4QSamᵃ preserves וישא [דו]יד, then הארץ ובין ה[ש]מ[י]ם וחר[ב]ו שלופה בידו נטוא[ה], and [ע]ל [פנ]יהם מתכ[סים ב]שקים; the rest (את עיניו וירא את מלאך יהוה עומד בין, and על ירושלים ויפלו הזקנים) is the editors' reconstruction (NRSVUE's note compares 1 Chronicles 21:16). The text runs from the first to the last preserved letter of the plus. Swete's 24:16 ends with Ὀρνὰ τοῦ Ἰεβουσαίου and its 24:17 goes on with David speaking: the Greek has no plus.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/24.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "4QSamᵃ has a plus at the end of the verse, of which it preserves \"David lifted up …\", \"… the earth and the heavens, and his sword drawn in his hand, stretched out …\" and \"… on their faces, covered in sackcloth\"; the editors fill the gaps (that David saw the angel standing, \"over Jerusalem\", and that the elders fell), and NRSVUE's note compares 1 Chronicles 21:16. Only NRSVUE prints the plus, with a note: 1 of 5. The Greek lacks it.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "1kgs-1-8a",
+      "ref": "1 Kings 1:8",
+      "osisRef": "1Kgs.1.8",
+      "kind": "substitution",
+      "wordIds": [
+        "11iy2"
+      ],
+      "masoretic": {
+        "text": "וְשִׁמְעִ֣י",
+        "gloss": "and Shimei",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "and Shammah",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete 1 Kings 1:8 has καὶ Σεμεεὶ καὶ Ῥησεὶ, \"and Semei and Rhesei\", with the Hebrew; the Lucianic Greek that NRSVUE cites is not in the pack."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Lucianic",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/1_kings/1.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "NRSVUE prints \"Shammah\" for \"Shimei\" (a different name, with other consonants), crediting the Lucianic Greek; Swete has the Hebrew names and the others print Shimei: 1 of 5, partly verified because the Lucianic text is not in the data.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "1kgs-1-8b",
+      "ref": "1 Kings 1:8",
+      "osisRef": "1Kgs.1.8",
+      "kind": "substitution",
+      "wordIds": [
+        "11zQ2"
+      ],
+      "masoretic": {
+        "text": "וְרֵעִ֔י",
+        "gloss": "and Rei (a name)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "and his companions",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete 1 Kings 1:8 has καὶ Ῥησεὶ, the name, with the Hebrew; the Lucianic Greek that NRSVUE cites is not in the pack."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Lucianic",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/1_kings/1.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "NRSVUE prints \"and his companions\" (Shammah's, see 1kgs-1-8a) for the name Rei, crediting the Lucianic Greek; Swete and the others have the name: 1 of 5, partly verified because the Lucianic text is not in the data.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "2kgs-15-10",
+      "ref": "2 Kings 15:10",
+      "osisRef": "2Kgs.15.10",
+      "kind": "substitution",
+      "wordIds": [
+        "125WT",
+        "126vQ"
+      ],
+      "masoretic": {
+        "text": "קָֽבָלְ־עָ֖ם",
+        "gloss": "before the people (Aramaic qāḇāl ʿām)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "in Ibleam",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete 2 Kings 15:10 has ἐπάταξαν αὐτὸν Κεβλαάμ, \"they struck him (at) Keblaam\": the Hebrew letters קבלעם read as one place name, not \"Ibleam\". NRSVUE and NET credit \"in Ibleam\" to the Lucianic Greek, and NIV, CSB and BSB to some Septuagint manuscripts; that text is not in the pack."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+15%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Lucianic",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+15%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Lucian's Greek",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+15%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint manuscripts",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+15%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Some LXX mss",
+          "url": "https://www.biblegateway.com/passage/?search=2+Kings+15%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "some LXX manuscripts",
+          "url": "https://biblehub.com/bsb/2_kings/15.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "some LXX manuscripts"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Some Greek manuscripts (the Lucianic text) have Shallum strike Zechariah \"in Ibleam\" where the Hebrew has the Aramaic \"before the people\"; NRSVUE and NET print it with notes and ESV with none (a place name the Hebrew letters cannot give), while NIV, CSB and BSB print the Hebrew and note it: 3 of 5, variant preferred. Partly verified: the Lucianic Greek is not in the data, and Swete reads Keblaam, the Hebrew letters as a name.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "1chr-11-22",
+      "ref": "1 Chronicles 11:22",
+      "osisRef": "1Chr.11.22",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "13Rvo",
+      "masoretic": {
+        "text": null,
+        "anchorText": "שְׁנֵ֤י",
+        "gloss": "(he struck down the) two ariels (champions) of Moab, with no \"sons\"",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "sons (of Ariel)",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete 1 Chronicles 11:22 has τοὺς δύο ἀριὴλ Μωάβ, \"the two ariel of Moab\", with the Hebrew; NRSVUE credits \"sons of\" to the Lucianic Greek, which is not in the pack. (At the parallel 2 Samuel 23:20 Swete itself has υἱοὺς; a parallel is not a witness here.)"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Lucianic",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+11%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+11%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+11%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "BSB",
+          "cites": "an \"Or\" note, no witness",
+          "url": "https://biblehub.com/bsb/1_chronicles/11.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+11%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+11%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "some LXX manuscripts"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Lucianic Greek has Benaiah strike \"the two sons of Ariel of Moab\" where the Hebrew has \"the two ariels (champions) of Moab\"; NRSVUE prints it with a note and CSB and NET the same words with none (counted with it, as at 2 Samuel 23:20), ESV and NIV keep the Hebrew, and BSB offers \"sons of Ariel\" in an \"Or\" note: 3 of 5, variant preferred. Partly verified: the Lucianic text is not in the data and Swete has the Hebrew.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "job-5-5",
+      "ref": "Job 5:5",
+      "osisRef": "Job.5.5",
+      "kind": "substitution",
+      "wordIds": [
+        "187gm"
+      ],
+      "masoretic": {
+        "text": "קְצִיר֨וֹ׀",
+        "gloss": "his harvest (whose harvest the hungry eat)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐκεῖνοι συνήγαγον",
+          "textForm": "edition",
+          "gloss": "(what) they gathered",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Job 5:5",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: ἃ γὰρ ἐκεῖνοι συνήγαγον, \"for what they gathered\", where the Hebrew has \"whose harvest\". NET's note says some commentators follow the Greek and read קָצְרוּ, \"(what) they reaped\", which points back to the sons of 5:4.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Job+5%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Job+5%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Job+5%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Job+5%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Job+5%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/job/5.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek has \"what they gathered\" where the Hebrew has \"his harvest\" (NET: other vowels, \"they reaped\"); only NET notes it and no one prints it: 0 of 5 (NRSVUE's \"their harvest\" is its plural for the fool, the same person). Partly verified: that the Greek reads other vowels rather than paraphrasing rests on NET's note. Not recorded: \"the thirsty\" for \"snare\", which all six print and ESV and NRSVUE credit to Aquila, Symmachus, the Syriac and the Vulgate (not Q, G or S; Swete has \"may their strength be drained\"), and the Greek's \"the righteous\" and \"from evils\", which NET treats as the Greek's own interpretation.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "ps-17-11",
+      "ref": "Psalms 17:11",
+      "osisRef": "Ps.17.11",
+      "kind": "substitution",
+      "wordIds": [
+        "19124"
+      ],
+      "masoretic": {
+        "text": "אַ֭שֻּׁרֵינוּ",
+        "gloss": "our steps",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "11QPsᶜ (11Q7)",
+          "text": "גרשוני",
+          "textForm": "transcription",
+          "gloss": "they have driven me out",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "11Q7",
+            "fragment": "f8",
+            "lines": [
+              2
+            ],
+            "transcription": "גרשוני",
+            "preserved": "all"
+          },
+          "textNote": "11QPsᶜ (11Q7): גרשוני עתה סבב[וני], \"they have driven me out; now they surround me\"; the rest of the verse is the editors' reconstruction.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐκβάλλοντές με",
+          "textForm": "edition",
+          "gloss": "driving me out",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Psalms 16:11",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete Psalm 16:11 (Greek numbering): ἐκβάλλοντές με νυνὶ περιεκύκλωσάν με, \"driving me out, now they have surrounded me\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+17%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+17%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+17%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+17%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+17%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/psalms/17.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "11QPsᶜ (גרשוני) and the Greek (ἐκβάλλοντές με) have \"they have driven me out\" where the Masoretic text has \"our steps\"; only NRSVUE prints it (\"They flush me out\"), with a note: 1 of 5. NIV's \"tracked me down\", CSB's \"advance against me\" and NET's \"attack me\" render \"our steps\" (the singular \"me\" is the same person), so they count as the Masoretic text.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "ps-119-40",
+      "ref": "Psalms 119:40",
+      "osisRef": "Ps.119.40",
+      "kind": "substitution",
+      "wordIds": [
+        "19uPT"
+      ],
+      "masoretic": {
+        "text": "חַיֵּֽנִי׃",
+        "gloss": "give me life",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "11QPsᵃ (11Q5)",
+          "text": "חונני",
+          "textForm": "transcription",
+          "gloss": "be gracious to me",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "11Q5",
+            "fragment": "8",
+            "lines": [
+              4
+            ],
+            "transcription": "חונני",
+            "preserved": "all"
+          },
+          "textNote": "11QPsᵃ: בצדקתכה חונני, \"in your righteousness be gracious to me\". 4Q89 has the Masoretic חיני (its last letter marked damaged). Swete 118:40 has ζῆσόν με, \"give me life\", with the Hebrew.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A40&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A40&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A40&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A40&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A40&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/psalms/119.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "11QPsᵃ has \"be gracious to me\" (חונני) where the Masoretic text has \"give me life\" (חַיֵּנִי); only NRSVUE prints it, with a note: 1 of 5. 4Q89 and Swete have the Masoretic verb.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "ps-119-119",
+      "ref": "Psalms 119:119",
+      "osisRef": "Ps.119.119",
+      "kind": "substitution",
+      "wordIds": [
+        "19aNs"
+      ],
+      "masoretic": {
+        "text": "הִשְׁבַּ֥תָּ",
+        "gloss": "you remove, put an end to (all the wicked of the earth, as dross)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "11QPsᵃ (11Q5)",
+          "text": "חשבתי",
+          "textForm": "transcription",
+          "gloss": "I counted (all the wicked of the earth as dross)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "11Q5",
+            "fragment": "11",
+            "lines": [
+              15
+            ],
+            "transcription": "חשבתי",
+            "preserved": "all"
+          },
+          "textNote": "11QPsᵃ: סיגים חשבתי כול רשעי ארץ, \"as dross I counted all the wicked of the earth\". 5Q5 has the verb only in the editors' reconstruction ([סגים השבת כ]ל).",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐλογισάμην",
+          "textForm": "edition",
+          "gloss": "I counted",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Psalms 118:119",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete 118:119: παραβαίνοντας ἐλογισάμην πάντας τοὺς ἁμαρτωλοὺς τῆς γῆς, \"I counted all the sinners of the earth as transgressors\"; the Greek's \"transgressors\" for \"dross\" is printed by no one.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A119&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Hb mss, DSS, LXX, Aq, Sym, Jer",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A119&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A119&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A119&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A119&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/psalms/119.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "11QPsᵃ (חשבתי) and the Greek (ἐλογισάμην) have \"I counted (as dross)\" where the Masoretic text has \"you remove\" (הִשְׁבַּתָּ), another letter and another person; NRSVUE prints \"I count as dross\" with a note, CSB notes the reading (as \"you count\"), and the others print \"you discard/remove\": 1 of 5.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "ps-119-156",
+      "ref": "Psalms 119:156",
+      "osisRef": "Ps.119.156",
+      "kind": "substitution",
+      "wordIds": [
+        "19ciP"
+      ],
+      "masoretic": {
+        "text": "חַיֵּֽנִי׃",
+        "gloss": "give me life",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "11QPsᵃ (11Q5)",
+          "text": "חונני",
+          "textForm": "transcription",
+          "gloss": "be gracious to me",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "11Q5",
+            "fragment": "13",
+            "lines": [
+              7
+            ],
+            "transcription": "חונני",
+            "preserved": "all"
+          },
+          "textNote": "11QPsᵃ: רחמיכה רבים יהוה כמשפטיכה חונני. Swete 118:156 has ζῆσόν με, \"give me life\", with the Hebrew.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A156&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A156&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A156&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A156&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A156&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/psalms/119.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "11QPsᵃ has \"be gracious to me\" (חונני) where the Masoretic text has \"give me life\" (חַיֵּנִי); only NRSVUE prints it, with a note: 1 of 5.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "ps-119-159",
+      "ref": "Psalms 119:159",
+      "osisRef": "Ps.119.159",
+      "kind": "substitution",
+      "wordIds": [
+        "192C4"
+      ],
+      "masoretic": {
+        "text": "חַיֵּֽנִי׃",
+        "gloss": "give me life",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "11QPsᵃ (11Q5)",
+          "text": "חונני",
+          "textForm": "transcription",
+          "gloss": "be gracious to me",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "11Q5",
+            "fragment": "13",
+            "lines": [
+              11
+            ],
+            "transcription": "חונני",
+            "preserved": "all"
+          },
+          "textNote": "11QPsᵃ: כאמרתכה חונני, \"according to your word be gracious to me\"; its \"your word\" for \"your steadfast love\" is printed and noted by no one and is not recorded. Swete 118:159 has ἐν τῷ ἐλέει σου ζῆσόν με with the Hebrew.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A159&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A159&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A159&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A159&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+119%3A159&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/psalms/119.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "11QPsᵃ has \"be gracious to me\" (חונני) where the Masoretic text has \"give me life\" (חַיֵּנִי); only NRSVUE prints it, with a note, keeping \"your steadfast love\" where the scroll has \"your word\": 1 of 5.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "ps-138-1",
+      "ref": "Psalms 138:1",
+      "osisRef": "Ps.138.1",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "19YVp",
+      "masoretic": {
+        "text": null,
+        "anchorText": "אוֹדְךָ֥",
+        "gloss": "I give you thanks, with no name for the one addressed",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "11QPsᵃ (11Q5)",
+          "text": "יהוה",
+          "textForm": "transcription",
+          "gloss": "O LORD",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "11Q5",
+            "fragment": "21",
+            "lines": [
+              2
+            ],
+            "transcription": "יהוה",
+            "preserved": "all"
+          },
+          "textNote": "11QPsᵃ: לדויד אודכה יהוה בכול לבי, \"Of David. I thank you, O LORD, with all my heart\". Later in the line the scribe has יהוה again before אלוהים, marked {{ }} in the transcription (נגד {{ יהוה }} אלוהים); that word is not this reading. NRSVUE cites \"Q mss\", but the pack has only 11QPsᵃ for this verse.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Κύριε",
+          "textForm": "edition",
+          "gloss": "O Lord",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Psalms 137:1",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete 137:1: Ἐξομολογήσομαί σοι, Κύριε, ἐν ὅλῃ καρδίᾳ μου. The Greek also adds \"for you have heard the words of my mouth\", which no translation prints or notes.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+138%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+138%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q mss Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+138%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+138%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+138%3A1&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/psalms/138.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "11QPsᵃ (11Q5)"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "11QPsᵃ and the Greek add the vocative \"O LORD\" after \"I give you thanks\"; NRSVUE prints it with a note, and ESV (with NRSVUE's exact words) and NIV print it with none, counted as following because the Hebrew has no word for it (letters rule and the pack 09 rule, as Isaiah 37:20; at Psalm 25:21 NIV's printed vocative also counts as following the Greek): 3 of 5, variant preferred. CSB, NET and BSB have no vocative. Partly verified: if the vocative were taken as English naming the one addressed, ESV, NIV and NRSVUE would all count as the Masoretic text (0 of 5).",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
+    },
+    {
+      "id": "ps-139-11",
+      "ref": "Psalms 139:11",
+      "osisRef": "Ps.139.11",
+      "kind": "substitution",
+      "wordIds": [
+        "19go9"
+      ],
+      "masoretic": {
+        "text": "א֣וֹר",
+        "gloss": "light (\"and night is light around me\": the light around me becomes night)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "11QPsᵃ (11Q5)",
+          "text": "אזור",
+          "textForm": "transcription",
+          "gloss": "girds, wraps (around me)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "11Q5",
+            "fragment": "20",
+            "lines": [
+              3
+            ],
+            "transcription": "אז{{ ו }}ר",
+            "preserved": "all"
+          },
+          "textNote": "11QPsᵃ: ולילה אז{{ ו }}ר בעדי. The transcription writes the word as אז{{ ו }}ר: the letters אזר, with a vav between the zayin and the resh set in double braces {{ }}. The text here includes that vav (אזור); without it the word is אזר. Either way the scroll has a zayin that the Masoretic אוֹר, \"light\", lacks, from the root אזר, \"gird\": \"and night girds (wraps) around me\". Swete 138:11 has καὶ νὺξ φωτισμὸς, \"and night (is) light\", with the Hebrew.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+139%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+139%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+139%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+139%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Psalms+139%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/psalms/139.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "11QPsᵃ has \"and night girds (wraps) around me\" (אז{{ו}}ר, with a zayin, for אוֹר) where the Masoretic text has \"and night is light around me\"; only NRSVUE prints it (\"night wraps itself around me\"), with a note: 1 of 5.",
+      "review": {
+        "pack": "32",
+        "notes": "docs/hebrew-variants/reviews/pack-32.md"
+      }
     }
   ],
   "dataLicense": "Each reading carries its own `license`. Q readings and their transcriptions quote ETCBC/dss (Abegg) and S readings the CACCHT Samaritan dataset: CC BY-NC 4.0. G readings from Swete (First1KGreek) are CC BY-SA 4.0. These quotations keep their own licences and credits; they are not relicensed under the app's MIT licence, and CC BY-NC and CC BY-SA material is not combined under one licence. A commercial reuser would have to remove the CC BY-NC readings. The pilot's G readings come from the CCAT text and must be replaced from Swete before display.",
@@ -77880,6 +79537,16 @@
       "ref": "Habakkuk 3:14",
       "reason": "NRSVUE's note ('Gk Vg Syr: Meaning of Heb uncertain') stands on a line whose 'his warriors' all five print with no note for the rare פְּרָזָו (MurXII preserves פרזו); Swete's δυναστῶν, 'rulers', is the Greek's sense for that word, and its ἐν ἐκστάσει for 'with his shafts' is printed by no one (Psalm 37:35, Ezekiel 21:15).",
       "pack": "28"
+    },
+    {
+      "ref": "2 Samuel 5:8",
+      "reason": "4QSamᵃ's שנאה נפש דויד, \"David's soul hated (them)\", has the sense of the Masoretic qere שְׂנֻאֵי נֶפֶשׁ דָּוִד, \"hated by David's soul\", which ESV, CSB and BSB print as the Hebrew; NRSVUE's \"those whom David hates\" says the same, so its note (against \"those who hate David\", the sense of the ketiv שנאו) marks the qere/ketiv the app already shows (2 Samuel 1:8 rule). CSB's note on \"who despise David\" (Swete τοὺς μισοῦντας τὴν ψυχὴν Δαυείδ) is the ketiv's sense, and NET's tc note calls the difference minor. Not recorded: Swete's ἐν παραξιφίδι, \"with a dagger\", for \"the water shaft\" (NET's tn note: the Greek did not understand the word; a Greek guess at an obscure word, pack 24), and Swete's \"house of the Lord\" for \"the house\" and 4QSamᵃ's order \"the blind and the lame\", noted by no one.",
+      "pack": "32"
+    },
+    {
+      "ref": "2 Kings 25:4",
+      "reason": "NRSVUE prints \"the king with all the soldiers fled by night\", noting that the Hebrew lacks \"the king\" and \"fled\" and crediting the Lucianic Greek, which is not in the data. \"Fled\" supplies the verb the Hebrew implies, which all six supply (Judges 16:2); Swete's ἐξῆλθον \"went out\" is the same kind of supplied verb. \"The king\" names the one the Hebrew singular וַיֵּלֶךְ \"and he went\" at the end of the verse already means (CSB names him there with no note, and Swete's 25:5 has the Chaldean army pursue the king): a subject the Hebrew implies, which is not recorded (Exodus 13:19, 2 Chronicles 3:1). Even as a record it would be 0 of 5, since a supplied subject counts as the Masoretic text (pronoun rule, Job 24:2). Swete has no king.",
+      "pack": "32"
     }
   ]
 }

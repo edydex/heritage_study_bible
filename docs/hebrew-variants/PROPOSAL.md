@@ -399,6 +399,10 @@ Later packs, with the places where most of the five print the other reading
   places from 1QIsaᵃ: 27:7 ("slayers"), 44:4 ("like grass") and 45:8 ("let
   salvation sprout"). The first crawl missed these because NRSVUE writes "Q ms"
   in lower case.
+- **Pack 32, 2 Samuel to Psalms (18 verses found by the second crawl):** 18
+  records, 2 dropped; 3 places: 2 Kings 15:10 ("at Ibleam"), 1 Chronicles 11:22
+  ("sons of Ariel"), both from Greek manuscripts outside Swete, and Psalm 138:1
+  ("O LORD", 11QPsᵃ and the Greek).
 - **Omission rules (settled in packs 20–25):** a witness lacking a repeated
   clause is recorded when a translation prints the shorter text with a note; an
   unnoted omission of a repetition counts as English style; an unnoted omission
