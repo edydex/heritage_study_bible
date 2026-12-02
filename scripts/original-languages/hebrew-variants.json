@@ -309,19 +309,19 @@
     }
   ],
   "counts": {
-    "G reading text not read": 179,
-    "G reading text recorded": 644,
+    "G reading text not read": 181,
+    "G reading text recorded": 647,
     "Greek-only cases": 699,
-    "Q reading text not read": 11,
-    "Q reading text recorded": 104,
+    "Q reading text not read": 13,
+    "Q reading text recorded": 117,
     "S reading text recorded": 46,
-    "cases with G": 813,
-    "cases with Q": 114,
+    "cases with G": 818,
+    "cases with Q": 129,
     "cases with S": 46,
-    "confidence partly verified": 254,
-    "confidence verified": 595,
+    "confidence partly verified": 258,
+    "confidence verified": 606,
     "dropped verses": 181,
-    "entries": 849,
+    "entries": 864,
     "from pack 01": 24,
     "from pack 02": 26,
     "from pack 03": 32,
@@ -351,15 +351,16 @@
     "from pack 27": 27,
     "from pack 28": 26,
     "from pack 29": 24,
+    "from pack 30": 15,
     "from pilot": 36,
-    "preferred masoretic": 570,
-    "preferred variant": 278,
-    "toggleable variants": 848,
+    "preferred masoretic": 582,
+    "preferred variant": 281,
+    "toggleable variants": 863,
     "witness set G": 699,
-    "witness set G+Q": 76,
+    "witness set G+Q": 81,
     "witness set G+Q+S": 10,
     "witness set G+S": 28,
-    "witness set Q": 28,
+    "witness set Q": 38,
     "witness set S": 8
   },
   "variants": [
@@ -75548,6 +75549,1428 @@
       "review": {
         "pack": "28",
         "notes": "docs/hebrew-variants/reviews/pack-28.md"
+      }
+    },
+    {
+      "id": "isa-8-2",
+      "ref": "Isaiah 8:2",
+      "osisRef": "Isa.8.2",
+      "kind": "substitution",
+      "wordIds": [
+        "23U6p"
+      ],
+      "masoretic": {
+        "text": "וְאָעִ֣ידָה",
+        "gloss": "and I will have (it) attested, I will take as witnesses (first person)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "והעד",
+          "textForm": "transcription",
+          "gloss": "and have (it) attested, call as witnesses (a command)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "7",
+            "lines": [
+              19
+            ],
+            "transcription": "והעד",
+            "preserved": "all"
+          },
+          "textNote": "4QIsaᵉ (4Q59) has ואעידה with the Masoretic text, all preserved (CSB's \"one DSS ms\"); 1QIsaᵇ (1Q8) has the verse only in reconstruction.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ποίησον",
+          "textForm": "edition",
+          "gloss": "make (me witnesses), a command",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Isaiah 8:2",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ μάρτυράς μοι ποίησον πιστοὺς ἀνθρώπους, \"and make me faithful men (as) witnesses\", continuing the commands of 8:1.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Vg; DSS, LXX, Syr, Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "1QIsaa",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/8.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "1QIsaᵃ (והעד) and Swete (ποίησον) have a command, \"have it attested / make witnesses\", where the Masoretic text has the first person \"and I will have it attested\"; only NRSVUE prints the command, while CSB and NET keep the first person and note it (CSB's past \"I have appointed\", which it credits to the Vulgate, is still the first person, as NIV's unnoted \"So I called in\" and NRSVUE's own gloss of the Masoretic text, so the tense is not a witness reading here): 1 of 5.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-9-17",
+      "ref": "Isaiah 9:17",
+      "hebrewRef": "Isa.9.16",
+      "osisRef": "Isa.9.17",
+      "kind": "substitution",
+      "wordIds": [
+        "23R76"
+      ],
+      "masoretic": {
+        "text": "יִשְׂמַ֣ח׀",
+        "gloss": "(does not) rejoice over (their young men)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "יחמול",
+          "textForm": "transcription",
+          "gloss": "(does not) spare, have pity on",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "9",
+            "lines": [
+              5
+            ],
+            "transcription": "יחמ(^ו^)ל",
+            "preserved": "all"
+          },
+          "textNote": "The vav is written above the line. The pesher 4Q163 (frag 4–7 i, lines 7–8) quotes the verse, but the verb is lost: its preserved words stop at על כן and resume at מנותו לוא ירחם.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "DSS",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "1QIsaa",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/9.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "1QIsaᵃ has לוא יחמול, \"he does not spare\", for \"he does not rejoice over\" (their young men); only NRSVUE prints \"did not have pity on\", and CSB and NET note it: 1 of 5; Swete has οὐκ εὐφρανθήσεται, \"will not rejoice\", with the Masoretic text.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-11-6",
+      "ref": "Isaiah 11:6",
+      "osisRef": "Isa.11.6",
+      "kind": "substitution",
+      "wordIds": [
+        "23Wuu"
+      ],
+      "masoretic": {
+        "text": "וּמְרִיא֙",
+        "gloss": "and the fatling (a third animal)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "ימרו",
+          "textForm": "transcription",
+          "gloss": "(they) will feed, graze (a verb in place of the third animal)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "10",
+            "lines": [
+              24
+            ],
+            "transcription": "ימרו",
+            "preserved": "all"
+          },
+          "textNote": "4QIsaᶜ (4Q57) has ומריא with the Masoretic text (its first letter uncertain).",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "βοσκηθήσονται",
+          "textForm": "edition",
+          "gloss": "(they) will feed, in place of \"and the fatling\"",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Isaiah 11:6",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ μοσχάριον καὶ ταῦρος καὶ λέων ἄμα βοσκηθήσονται, \"and calf and bull and lion will feed together\". The verb after ἄμα \"together\" is the Greek's order for \"will feed together\" (word order is not recorded); the Greek also names a bull, which may answer to the fatling, so it has three animals as well as the verb. NIV (\"lion will feed\") and NRSVUE cite the Greek for the verb in place of the fatling; BSB quotes the whole Greek line.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "1QIsaa",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/isaiah/11.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+11%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "1QIsaᵃ has the verb ימרו, \"(they) will feed\", where the Masoretic text has \"and the fatling\", and Swete has the verb too (ἄμα βοσκηθήσονται, \"will feed together\", in the Greek's order) while also naming a bull; NRSVUE (\"the calf and the lion will feed together\") and NET (\"will graze together\") print the verb, and NIV and BSB keep the fatling and note the Greek: 2 of 5.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-14-30",
+      "ref": "Isaiah 14:30",
+      "osisRef": "Isa.14.30",
+      "kind": "substitution",
+      "wordIds": [
+        "23xv7"
+      ],
+      "masoretic": {
+        "text": "יַהֲרֹֽג׃",
+        "gloss": "he (or it) will kill (your remnant)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "אהרוג",
+          "textForm": "transcription",
+          "gloss": "I will kill",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "13",
+            "lines": [
+              3
+            ],
+            "transcription": "אהרוג",
+            "preserved": "all"
+          },
+          "textNote": "4Q68 and the pesher 4Q163 (frag 8–10, line 14) have the verb only in reconstruction.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+14%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+14%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+14%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+14%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+14%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/14.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "1QIsaᵃ has the first person אהרוג, \"I will kill (your remnant)\", matching \"I will kill your root\" earlier in the verse, where the Masoretic text has \"he/it will kill\"; only NRSVUE prints it (a change of person), CSB's and BSB's \"will be slain\" is a voice recast of the Masoretic text, and Swete's ἀνελεῖ (printed ἀυελεῖ), \"he will destroy\", has the third person: 1 of 5.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-27-7",
+      "ref": "Isaiah 27:7",
+      "osisRef": "Isa.27.7",
+      "kind": "substitution",
+      "wordIds": [
+        "23KQd"
+      ],
+      "masoretic": {
+        "text": "הֲרֻגָ֖יו",
+        "gloss": "his slain (those slain by him)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "הורגיו",
+          "textForm": "transcription",
+          "gloss": "his slayers, those who killed him",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "21",
+            "lines": [
+              16
+            ],
+            "transcription": "הורגיו",
+            "preserved": "all"
+          },
+          "textNote": "Swete's free line καὶ ὡς αὐτὸς ἀνεῖλεν, οὕτως ἀναιρεθήσεται, \"and as he killed, so will he be killed\", is cited by no one.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+27%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+27%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+27%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/27.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+27%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+27%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "1QIsaᵃ"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "1QIsaᵃ has הורגיו, \"his slayers\": the Masoretic letters הרגיו read with other vowels, the scroll's vav writing the active participle, for הֲרֻגָיו, \"his slain\"; ESV (\"as their slayers were slain\") and NIV (\"as those were killed who killed her\") print it with no note and NRSVUE (\"as their killers were killed\") with one, and no note in the pack gives \"slayers\" as a sense of the Masoretic word (NRSVUE glosses it \"his slain ones\"), so the vowels rule counts the unnoted copies, as Isaiah 49:17 \"builders\" and Hosea 13:10: 3 of 5; BSB (\"those who slayed her\") also follows, CSB (\"those killed by the LORD\") keeps the Masoretic text, and NET's \"like their enemies\" fits either reading and is counted as the MT (partly verified for that reason; it does not change the preferred reading).",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-35-8",
+      "ref": "Isaiah 35:8",
+      "osisRef": "Isa.35.8",
+      "kind": "omission",
+      "wordIds": [
+        "23Epq"
+      ],
+      "masoretic": {
+        "text": "וָדֶ֗רֶךְ",
+        "gloss": "and a way (the first of two \"way\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": null,
+          "textForm": null,
+          "gloss": "(has \"highway\" and then \"the Way of Holiness\", with no \"and a way\")",
+          "edition": null,
+          "sources": [
+            "etcbc-dss"
+          ],
+          "lacks": true,
+          "textNote": "1QIsaᵃ, all preserved: יהיה שמה שמה מסולל ודרך הקודש יקראו לה, with one ודרך (and שמה written twice)."
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(has \"a clean way, and it will be called a holy way\": two ways for the Hebrew's three nouns)",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete Isaiah 35:8: ἔσται ἐκεῖ ὁδὸς καθαρά, καὶ ὁδὸς ἁγία κληθήσεται."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+35%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "1QIsaa",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+35%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+35%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+35%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+35%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/35.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "1QIsaᵃ and Swete have no \"and a way\" where the Masoretic text has \"a highway and a way, and the Way of Holiness\"; NRSVUE and NET print the shorter text with notes, ESV, NIV and BSB also leave out \"and a way\" but with no note (a repeated word left out, English style), and CSB keeps both: 2 of 5.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-37-28",
+      "ref": "Isaiah 37:28",
+      "osisRef": "Isa.37.28",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "2328S",
+      "beforeWordId": "23cLf",
+      "masoretic": {
+        "text": null,
+        "anchorText": "וְשִׁבְתְּךָ֛",
+        "gloss": "(the verse opens) your sitting down; no \"rising up\"",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "קומכה",
+          "textForm": "transcription",
+          "gloss": "your rising up",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "31",
+            "lines": [
+              6
+            ],
+            "transcription": "קומכה",
+            "preserved": "all"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(\"your rising up\", as NRSVUE cites the Greek)",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete has νῦν δὲ τὴν ἀνάπαυσίν σου καὶ τὴν ἔξοδόν σου καὶ τὴν εἴσοδόν σου ἐγὼ ἐπίσταμαι, \"your rest and your going out and your coming in I know\", with no \"rising up\", and its apparatus for these verses (pasted into the 37:36 entry) has nothing on it."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+37%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+37%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+37%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+37%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+37%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/37.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "1QIsaᵃ opens the verse with קומכה, \"your rising up\", before \"your sitting down\"; only NRSVUE prints it: 1 of 5; partly verified because the Greek that NRSVUE also cites is not in Swete (NET's note on this verse is about another place, the last clause \"and your raging against me\", which the Greek lacks and all five print).",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-40-12",
+      "ref": "Isaiah 40:12",
+      "osisRef": "Isa.40.12",
+      "kind": "substitution",
+      "wordIds": [
+        "23CCe"
+      ],
+      "masoretic": {
+        "text": "מַ֗יִם",
+        "gloss": "waters",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "מי ים",
+          "textForm": "transcription",
+          "gloss": "the waters of the sea",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "33",
+            "lines": [
+              12
+            ],
+            "transcription": "מי ים",
+            "preserved": "all"
+          },
+          "textNote": "The pesher 4Q165 (frag 1–2, line 3) quotes the verse, but this word is only in reconstruction.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+40%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "1QIsaa",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+40%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+40%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+40%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+40%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/40.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "1QIsaᵃ has מי ים, \"the waters of the sea\", for מַיִם, \"waters\" (one more yod, written as two words); only NRSVUE prints it, and NET notes it: 1 of 5; Swete has τὸ ὕδωρ, \"the water\", with the Masoretic text.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-44-4",
+      "ref": "Isaiah 44:4",
+      "osisRef": "Isa.44.4",
+      "kind": "substitution",
+      "wordIds": [
+        "23T1Q"
+      ],
+      "masoretic": {
+        "text": "בְּבֵ֣ין",
+        "gloss": "among, in the midst of (the grass)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "כבין",
+          "textForm": "transcription",
+          "gloss": "like, as among (or: like a bayin tree)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "37",
+            "lines": [
+              9
+            ],
+            "transcription": "כבין",
+            "preserved": "all"
+          },
+          "textNote": "4QIsaᶜ (4Q57) has the verse only in reconstruction.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὡς ἀνὰ μέσον",
+          "textForm": "edition",
+          "gloss": "as among (\"like grass among water\")",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Isaiah 44:4",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ ἀνατελοῦσιν ὡς ἀνὰ μέσον ὕδατος χόρτος, \"and they will spring up like grass among water\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "1QIsaa",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Some Hb mss, DSS, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/44.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "1QIsaᵃ"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "1QIsaᵃ (כבין) and Swete (ὡς ἀνὰ μέσον) read \"like, as among\" for \"among\" (kaph for bet); NRSVUE (\"like a green tamarisk\") and NET (\"like a tree in the grass\") print it with notes and NIV (\"like grass in a meadow\", the Greek's simile) with none, which \"among the grass\" cannot give, while ESV, CSB (with a note) and BSB keep \"among the grass\": 3 of 5; partly verified because NIV, counted by its wording alone, decides the preferred reading.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-44-16",
+      "ref": "Isaiah 44:16",
+      "osisRef": "Isa.44.16",
+      "kind": "substitution",
+      "wordIds": [
+        "23NTN"
+      ],
+      "masoretic": {
+        "text": "רָאִ֥יתִי",
+        "gloss": "I have seen, I see (the fire)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "נגד",
+          "textForm": "transcription",
+          "gloss": "before, facing (the fire)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "37",
+            "lines": [
+              22
+            ],
+            "transcription": "נגד",
+            "preserved": "all"
+          },
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+44%3A16&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/44.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "1QIsaᵃ has נגד אור, \"(I am warm) before the fire\", for ראיתי אור, \"I have seen the fire\"; only NRSVUE prints \"warm by the fire\": 1 of 5; NET's \"as I look at the fire\" renders the Masoretic verb, and Swete has καὶ εἶδον πῦρ, \"and I saw fire\", with it.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-45-8",
+      "ref": "Isaiah 45:8",
+      "osisRef": "Isa.45.8",
+      "kind": "substitution",
+      "wordIds": [
+        "23Qaz"
+      ],
+      "masoretic": {
+        "text": "וְיִפְרוּ־",
+        "gloss": "and let them bear fruit (of salvation), that they may bring forth (salvation)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "ויפרח",
+          "textForm": "transcription",
+          "gloss": "and (salvation) sprouts, blossoms",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "38",
+            "lines": [
+              14
+            ],
+            "transcription": "ויפרח",
+            "preserved": "all"
+          },
+          "textNote": "1QIsaᵃ also has האמר לארץ, \"who says to the earth\", for \"let the earth open\", which no one notes; 1QIsaᵇ (1Q8) and 4QIsaᶜ (4Q57) have the word only in reconstruction. Swete's ἀνατειλάτω ἡ γῆ καὶ βλαστησάτω ἔλεος, \"let the earth spring up and let mercy sprout\", is cited by no one.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+45%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+45%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+45%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/45.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+45%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+45%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "1QIsaᵃ"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "1QIsaᵃ has the singular ויפרח, \"and (salvation) sprouts\", for וְיִפְרוּ, \"and let them bear fruit\" (NRSVUE's note: \"that they may bring forth salvation\"); NIV (\"let salvation spring up\") and CSB (\"so that salvation will sprout\") make salvation the subject of a sprouting verb with no note, as NRSVUE (\"that salvation may spring up\") does with one, and no note in the pack gives \"sprout\" as a sense of פָּרָה (ESV keeps \"may bear fruit\"), so the letters rule counts them, as Hosea 13:10 (the Isaiah 34:13 treatment needs a note giving the Masoretic word that sense, and NIV prints the scroll's wording with no note at 27:7 and 44:4 here, CSB at 37:20 in pack 21): 3 of 5; BSB (\"that salvation may sprout\") also follows; NET's \"so salvation may grow\" is counted as English for \"be fruitful\" (when unsure, the MT; with NET, 4 of 5), and the record is partly verified for that reason.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-52-6",
+      "ref": "Isaiah 52:6",
+      "osisRef": "Isa.52.6",
+      "kind": "omission",
+      "wordIds": [
+        "23gBT"
+      ],
+      "masoretic": {
+        "text": "לָכֵן֙",
+        "gloss": "therefore (the second time)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": null,
+          "textForm": null,
+          "gloss": "(has \"therefore\" only once)",
+          "edition": null,
+          "sources": [
+            "etcbc-dss"
+          ],
+          "lacks": true,
+          "textNote": "1QIsaᵃ, all preserved: לכן ידע עמיא שמי ביום ההואה, with no second לכן; 4QIsaᵈ (4Q58) has these words only in reconstruction. Swete also has no second \"therefore\" (διὰ τοῦτο γνώσεται ὁ λαός μου τὸ ὄνομά μου ἐν τῇ ἡμέρᾳ ἐκείνῃ), which no one cites."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Syr Vg Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+52%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/52.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "1QIsaᵃ has \"therefore\" once, where the Masoretic text repeats it before \"in that day\"; only NRSVUE prints it once, with a note (a repetition left out with a note, as Isaiah 8:9b): 1 of 5.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-53-9",
+      "ref": "Isaiah 53:9",
+      "osisRef": "Isa.53.9",
+      "kind": "substitution",
+      "wordIds": [
+        "23s59"
+      ],
+      "masoretic": {
+        "text": "בְּמֹתָ֑יו",
+        "gloss": "in his death (literally \"deaths\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "בומתו",
+          "textForm": "transcription",
+          "gloss": "his tomb, his burial mound",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "44",
+            "lines": [
+              16
+            ],
+            "transcription": "בומתו",
+            "preserved": "all"
+          },
+          "textNote": "1QIsaᵇ (1Q8) and 4QIsaᵈ (4Q58) have the word only in reconstruction.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+53%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/53.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "1QIsaᵃ has בומתו, \"his tomb\", for בְּמֹתָיו, \"in his death\"; only NRSVUE prints \"and his tomb with the rich\": 1 of 5; NET's unnoted \"he ended up in a rich man's tomb\" is counted as English for the Masoretic \"with a rich man in his death\" after the line about his grave (NET notes the scroll elsewhere in this pack when it follows it), and Swete has ἀντὶ τοῦ θανάτου, \"for (his) death\", with the Masoretic text.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-56-12",
+      "ref": "Isaiah 56:12",
+      "osisRef": "Isa.56.12",
+      "kind": "substitution",
+      "wordIds": [
+        "23PB5"
+      ],
+      "masoretic": {
+        "text": "אֶקְחָה־",
+        "gloss": "let me get (wine)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "ונקח",
+          "textForm": "transcription",
+          "gloss": "and let us get (wine)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "46",
+            "lines": [
+              26
+            ],
+            "transcription": "ונקח",
+            "preserved": "all"
+          },
+          "textNote": "1QIsaᵇ (1Q8) has אקח with the Masoretic text, all preserved. Swete has no verse 56:12.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Syr Vg Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+56%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+56%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+56%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+56%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+56%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/56.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "1QIsaᵃ has ונקח, \"and let us get (wine)\", for \"let me get\"; NRSVUE prints \"let us get\" with a note, but a change of number in the same (first) person counts as the Masoretic text under the pronoun rule (as Jeremiah 14:3 and Ezekiel 23:44), and the other four print \"me/I\": 0 of 5; kept because the scroll's letters differ and NRSVUE notes them.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
+      }
+    },
+    {
+      "id": "isa-66-15",
+      "ref": "Isaiah 66:15",
+      "osisRef": "Isa.66.15",
+      "kind": "substitution",
+      "wordIds": [
+        "23HjT"
+      ],
+      "masoretic": {
+        "text": "וְכַסּוּפָ֖ה",
+        "gloss": "and like the whirlwind (his chariots)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "1QIsaᵃ",
+          "text": "ובסופה",
+          "textForm": "transcription",
+          "gloss": "and in a whirlwind",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "1Qisaa",
+            "fragment": "54",
+            "lines": [
+              2
+            ],
+            "transcription": "ובסופה",
+            "preserved": "all"
+          },
+          "textNote": "1QIsaᵇ (1Q8) has the word only in reconstruction.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+66%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+66%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+66%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+66%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Isaiah+66%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/isaiah/66.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "1QIsaᵃ has ובסופה, \"and in a whirlwind\" (bet for kaph), for \"and like the whirlwind\" (his chariots); only NRSVUE prints \"in a whirlwind\": 1 of 5; Swete has ὡς καταιγὶς, \"like a storm\", with the Masoretic text.",
+      "review": {
+        "pack": "30",
+        "notes": "docs/hebrew-variants/reviews/pack-30.md"
       }
     }
   ],

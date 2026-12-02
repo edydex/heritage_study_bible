@@ -395,6 +395,10 @@ Later packs, with the places where most of the five print the other reading
   2:16, Zechariah 5:6 ("their iniquity"), 14:5 ("with him", all five) and 14:6
   ("cold and frost"). Zephaniah 1:5 "Milcom" is not recorded: it is other vowels
   on the letters of "their king", and Swete reads "their king".
+- **Pack 30, Isaiah (15 verses found by the second crawl):** 15 records; 3
+  places from 1QIsaᵃ: 27:7 ("slayers"), 44:4 ("like grass") and 45:8 ("let
+  salvation sprout"). The first crawl missed these because NRSVUE writes "Q ms"
+  in lower case.
 - **Omission rules (settled in packs 20–25):** a witness lacking a repeated
   clause is recorded when a translation prints the shorter text with a note; an
   unnoted omission of a repetition counts as English style; an unnoted omission
