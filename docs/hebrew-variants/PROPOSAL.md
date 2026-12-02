@@ -385,6 +385,12 @@ Later packs, with the places where most of the five print the other reading
   Hosea, among them 13:10 and 13:14 ("where", the Greek ποῦ that 1 Corinthians
   15:55 quotes, for the Hebrew "I will be"), 2:6 and 7:14 ("they cut
   themselves"). No Daniel place reaches 3 of 5.
+- **Pack 28, Joel to Habakkuk:** 26 records, 5 dropped; 8 places, among them
+  Micah 4:13 and Nahum 3:9 (changes of person, all five) and Micah 6:9 ("fear
+  your name": the Hebrew letters with the vowels the Greek reads). The
+  Habakkuk Pesher (1QpHab) is in the scroll data's non-biblical part; its
+  readings at Habakkuk 1:5, 2:5 ("wealth"), 2:16 ("stagger") and 2:17 are cited
+  by column and line.
 - **Pack 29, Zephaniah to Malachi:** 24 records, 1 dropped; 4 places: Haggai
   2:16, Zechariah 5:6 ("their iniquity"), 14:5 ("with him", all five) and 14:6
   ("cold and frost"). Zephaniah 1:5 "Milcom" is not recorded: it is other vowels
