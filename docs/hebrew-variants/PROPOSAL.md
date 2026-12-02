@@ -368,6 +368,13 @@ Later packs, with the places where most of the five print the other reading
   ("you shall be", 11QEzek and the Greek), 7:24 ("their holy places"), 8:2 ("a
   man" for "fire") and 29:7 ("crushed"), all five. A Greek guess at an obscure
   Hebrew word, with no other letters behind it, is not recorded (21:15, 23:24).
+- **Pack 25, Ezekiel 30–42:** 38 records, 6 dropped; 18 places, most of them in
+  the temple vision: "cubits" for "reeds" (42:16–18), "south" for "east" (40:44,
+  42:10) and the fourteen-cubit width (40:48), all five. Ezekiel 40:8, which
+  repeats a measurement and which the Greek lacks, was added to the pack after
+  the first review (2 of 5). An unnoted omission that leaves out content counts
+  as following the witness; one that leaves out only a repetition is English
+  style.
 - **Data fixes (2 December 2026):** the Swete index had lost text after
   self-closing `<note/>` tags (100 verses recovered, 63 of them in Jeremiah;
   no merged record depended on them) and had read an English file for Isaiah.
