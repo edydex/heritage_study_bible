@@ -360,6 +360,10 @@ Later packs, with the places where most of the five print the other reading
 - **Pack 22, Jeremiah 11–33:** 29 records, 5 dropped; 14 places, among them
   22:23 ("groan"), 23:33 and 32:12 ("cousin", all five). Greek Jeremiah has
   another chapter order; each record names its Swete verse.
+- **Pack 23, Jeremiah 38 to Ezekiel 1:** 27 records, 6 dropped; 9 places, among
+  them Jeremiah 49:1 and 49:3 ("Milcom", the Ammonite god, for "their king") and
+  38:23 ("will be burned": the Greek passive leaves out the king's own part), all
+  five. Memphis for Noph is the same city and is not recorded.
 - **Data fixes (2 December 2026):** the Swete index had lost text after
   self-closing `<note/>` tags (100 verses recovered, 63 of them in Jeremiah;
   no merged record depended on them) and had read an English file for Isaiah.
