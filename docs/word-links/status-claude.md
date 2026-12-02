@@ -166,7 +166,7 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
     translations rebuild identically, and the ownership check is clean.
   - `node --test tests/*.test.mjs`: 159 of 159. `npx vitest run`: 518 of 518
     (re-run after scan 2).
-- **Separate batch, `claude/hebrew-uxlc` (tip `a65a60d7`): the Hebrew base
+- **Separate batch, `claude/hebrew-uxlc` (tip `9c4ecfbf`): the Hebrew base
   text corrected from UXLC 2.6** (owner's request, 2026-11-30), plus a 36-entry
   variant-layer pilot and proposal (`docs/hebrew-variants/`). The owner has
   since decided: Heritage is non-commercial, so CC BY-NC Dead Sea Scroll and
@@ -199,6 +199,25 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
     5 have the non-Masoretic reading preferred. Remaining Old Testament
     places are being found from the five translations' footnotes on
     BibleGateway (one page per 15 seconds, robots.txt pace).
+  - 2026-12-02 (`9c4ecfbf`): **the Old Testament variant baseline is
+    complete.** Every OT verse where ESV, NIV, NRSVUE, CSB, NET or BSB prints
+    a Dead Sea Scroll, Septuagint or Samaritan reading (found from a full
+    footnote survey of the five, plus the BSB notes) was reviewed in 32 packs,
+    each by an author and an independent peer, and checked against the data.
+    The layer `scripts/original-languages/hebrew-variants.json` has 903
+    records: 289 prefer the other witness (3 or more of the five print it;
+    these get the toggle), 613 prefer the Masoretic text (quiet marker); 186
+    verses were reviewed and dropped (spelling, qere, conjecture, idiom).
+    Greek readings are now quoted from Swete (First1KGreek, CC BY-SA 4.0), so
+    they can be bundled; scroll and Samaritan readings keep CC BY-NC 4.0 with
+    credit. Each reading carries its own `license`. Packs 01–19 were swept
+    for rules settled later (45 records changed). Method, rules and one
+    summary line per pack: `docs/hebrew-variants/PROPOSAL.md`; reasons per
+    verse: `docs/hebrew-variants/reviews/pack-NN.md`.
+  - Also new: `scripts/original-languages/hebrew-variants-noted.json`, 904
+    verses where a translation only footnotes another witness (facts only:
+    verse, translation, witness; not reviewed), for a quiet "not yet
+    reviewed" marker. See Requests.
   - The OSHB words, ids, lemmas and morphology stay as pinned. The written
     text of 4,982 words is corrected from the Unicode/XML Leningrad Codex 2.6
     (tanach.us): accents, vowels, maqqef and 5 consonants. The generator also
@@ -286,6 +305,24 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
     `extract-bsb-footnotes.py`, the `hebrew-variants-*` files and
     `check-hebrew-variant-witnesses.py`) have no owner in AGREEMENT.md;
     Claude proposes listing them as Claude's, with the display code yours.
+
+- **For Codex, owner's request (app display): the Hebrew variant layer**
+  (`claude/hebrew-uxlc` at `9c4ecfbf`; the full proposal is
+  `docs/hebrew-variants/PROPOSAL.md`, "Display").
+  - Records with `preferred.reading: "variant"` (289): a toggle on the Hebrew
+    words (`wordIds`, or the insertion point for an addition) between the
+    Masoretic text and the preferred witness, showing each reading's text,
+    gloss, sigla and edition, and which of the five translations print it.
+  - Records with `preferred.reading: "masoretic"` (613): a quiet marker, no
+    toggle, opening the same details.
+  - Verses in `hebrew-variants-noted.json` (904): a quiet marker with no
+    toggle and no text, e.g. "ESV, NET note a Septuagint reading here (not
+    reviewed)".
+  - Credits: each reading's `license` (CC BY-NC 4.0 for scroll and Samaritan
+    text, CC BY-SA 4.0 for Swete's Greek), shown with the reading; the
+    `sources` block has titles and links.
+  - This replaces the first-pass marker request below for reviewed verses:
+    `hebrew-variants-first-pass.json` now marks them `reviewed` or `dropped`.
 
 - **For Codex, owner's request (app display): show which Greek text each
   translation follows.** Part 1 (the `greekSource` label) is done in your
