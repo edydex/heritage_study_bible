@@ -309,19 +309,19 @@
     }
   ],
   "counts": {
-    "G reading text not read": 74,
-    "G reading text recorded": 250,
-    "Greek-only cases": 231,
+    "G reading text not read": 93,
+    "G reading text recorded": 261,
+    "Greek-only cases": 257,
     "Q reading text not read": 7,
-    "Q reading text recorded": 59,
+    "Q reading text recorded": 62,
     "S reading text recorded": 46,
-    "cases with G": 321,
-    "cases with Q": 66,
+    "cases with G": 349,
+    "cases with Q": 69,
     "cases with S": 46,
-    "confidence partly verified": 107,
-    "confidence verified": 226,
-    "dropped verses": 67,
-    "entries": 333,
+    "confidence partly verified": 125,
+    "confidence verified": 237,
+    "dropped verses": 74,
+    "entries": 362,
     "from pack 01": 24,
     "from pack 02": 26,
     "from pack 03": 32,
@@ -330,17 +330,18 @@
     "from pack 06": 35,
     "from pack 07": 30,
     "from pack 08": 29,
+    "from pack 09": 29,
     "from pack 10": 30,
     "from pack 11": 19,
     "from pilot": 36,
-    "preferred masoretic": 231,
-    "preferred variant": 101,
-    "toggleable variants": 332,
-    "witness set G": 231,
-    "witness set G+Q": 52,
+    "preferred masoretic": 253,
+    "preferred variant": 108,
+    "toggleable variants": 361,
+    "witness set G": 257,
+    "witness set G+Q": 54,
     "witness set G+Q+S": 10,
     "witness set G+S": 28,
-    "witness set Q": 4,
+    "witness set Q": 5,
     "witness set S": 8
   },
   "variants": [
@@ -31169,6 +31170,2486 @@
         "pack": "11",
         "notes": "docs/hebrew-variants/reviews/pack-11.md"
       }
+    },
+    {
+      "id": "2sam-21-6",
+      "ref": "2 Samuel 21:6",
+      "osisRef": "2Sam.21.6",
+      "kind": "substitution",
+      "wordIds": [
+        "10eEP",
+        "10KTK",
+        "10cFs",
+        "10Aox"
+      ],
+      "masoretic": {
+        "text": "בְּגִבְעַ֥ת שָׁא֖וּל בְּחִ֣יר יְהוָ֑ה",
+        "gloss": "at Gibeah of Saul, the chosen of the LORD",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐν Γαβαὼν Σαοὺλ ἐκλεκτοὺς Κυρίου",
+          "textForm": "edition",
+          "gloss": "in Gibeon of Saul, chosen ones of the Lord",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "2 Samuel 21:6",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete (Codex Vaticanus) has Gibeon for Gibeah but keeps \"Saul\" and \"chosen of the Lord\" (here plural, the seven men), with no \"mountain\".",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX (other MSS)",
+          "text": null,
+          "textForm": null,
+          "gloss": "at Gibeon on the mountain of the LORD",
+          "edition": null,
+          "sources": [],
+          "textNote": "The wording NET quotes from the LXX and NRSVUE prints is not in Swete; NET compares 21:9, where Swete has ἐν τῷ ὄρει ἔναντι Κυρίου, \"on the mountain before the Lord\". 4QSamᵃ has these words only in the editors' reconstruction."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+21%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+21%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+21%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+21%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+21%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/21.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek has Gibeon (a different place and name) for Gibeah, and the wording NET quotes from the LXX, \"at Gibeon on the mountain of the LORD\", also replaces \"Saul, the chosen of the LORD\"; NRSVUE prints it (no note in the pack, counted by its wording), NET notes it, and Swete has Gibeon but not the mountain. Not recorded: 4QSamᵃ's preserved ונתתם לנ[ו] \"and you shall give us\" at the start of the verse, noted by no one.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-21-8",
+      "ref": "2 Samuel 21:8",
+      "osisRef": "2Sam.21.8",
+      "kind": "substitution",
+      "wordIds": [
+        "10nAY"
+      ],
+      "masoretic": {
+        "text": "מִיכַ֣ל",
+        "gloss": "Michal",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "Merab",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete (Codex Vaticanus) reads Μιχὸλ, \"Michal\", as the Hebrew; the notes credit Merab to some Greek manuscripts (with two Hebrew manuscripts and the Syriac). 4QSamᵃ preserves חמ]שת בנ?י? but has the name only in the editors' reconstruction ([מרב בת שאול])."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "2 Heb mss, Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+21%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "2 Heb mss, some Septuagint mss, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+21%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Heb mss Syr; compare Gk",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+21%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Some Hb mss, LXX, Syr, Tg",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+21%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "2 Heb mss, some LXX mss",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+21%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "2 Heb mss, some LXX mss, Syriac",
+          "url": "https://biblehub.com/bsb/2_samuel/21.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "some LXX manuscripts"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "All five print Merab, Saul's daughter whom 1 Samuel 18:19 gives to Adriel, where the Hebrew has Michal (different consonants, so a different name); the notes credit Merab to two Hebrew manuscripts and some Greek manuscripts, but Swete has Michal and 4QSamᵃ has the name only in reconstruction.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-22-3",
+      "ref": "2 Samuel 22:3",
+      "osisRef": "2Sam.22.3",
+      "kind": "substitution",
+      "wordIds": [
+        "10nLz"
+      ],
+      "masoretic": {
+        "text": "אֱלֹהֵ֥י",
+        "gloss": "the God of (my rock)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὁ θεός μου",
+          "textForm": "edition",
+          "gloss": "my God",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "2 Samuel 22:3",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint; Ps 18:2",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX; Ps 18:2",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX; Ps 18:2",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/22.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "A different vocalization of the same letters: the Greek, with Psalm 18:2, reads אלהי as \"my God\" where the Masoretic vowels make it \"the God of (my rock)\"; all five print \"my God\", ESV, CSB and NET with notes, NIV and NRSVUE with none (NET's note names both as following the Greek).",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-22-12",
+      "ref": "2 Samuel 22:12",
+      "osisRef": "2Sam.22.12",
+      "kind": "substitution",
+      "wordIds": [
+        "102yh"
+      ],
+      "masoretic": {
+        "text": "חַֽשְׁרַת־",
+        "gloss": "a gathering (mass) of (waters)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "σκότος",
+          "textForm": "edition",
+          "gloss": "darkness (of waters)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "2 Samuel 22:12",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: ἡ σκηνὴ αὐτοῦ σκότος ὑδάτων, \"his tent, darkness of waters\" (the second σκότος in the verse). The Greek also has \"his hiding place\" (ἀποκρυφῆς αὐτοῦ) in the first line, which no translation prints.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Septuagint; Ps 18:11",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/22.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"darkness of waters\" where the Hebrew has the rare חַשְׁרַת \"gathering, mass (of waters)\", a different letter; NIV prints \"dark rain clouds\" with a note, and the others keep \"a gathering of water\" (NET's \"thick rain clouds\" counted as the MT; its tc note compares Psalm 18:11 on another phrase and names no witness).",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-22-33a",
+      "ref": "2 Samuel 22:33",
+      "osisRef": "2Sam.22.33",
+      "kind": "substitution",
+      "wordIds": [
+        "1047G"
+      ],
+      "masoretic": {
+        "text": "מָעוּזִּ֖י",
+        "gloss": "my strong refuge (fortress)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": "מאזרני",
+          "textForm": "transcription",
+          "gloss": "who girds me (with strength)",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "f155_158",
+            "lines": [
+              11
+            ],
+            "transcription": "מאזרני",
+            "preserved": "all"
+          },
+          "textNote": "4QSamᵃ: [ה]א##ל מאזרני ח[יל, \"God who girds me with strength\".",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὁ κραταιῶν με",
+          "textForm": "edition",
+          "gloss": "who strengthens me",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "2 Samuel 22:33",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: ὁ ἰσχυρὸς ὁ κραταιῶν με δυνάμει, \"the Mighty one who strengthens me with power\": a participle with \"me\", as in the scroll, but \"strengthens\", not \"girds\"; NIV and CSB credit the scroll's wording to some Greek manuscripts.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "DSS, some Septuagint mss, Vg, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "DSS, some LXX mss, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "4QSama",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/22.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "4QSamᵃ has \"God who girds me with strength\" and the Greek \"who strengthens me\", where the Hebrew has \"God is my strong refuge\"; NIV and NRSVUE print the scroll's reading, CSB and NET note it.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-22-33b",
+      "ref": "2 Samuel 22:33",
+      "osisRef": "2Sam.22.33",
+      "kind": "substitution",
+      "wordIds": [
+        "10TMj"
+      ],
+      "masoretic": {
+        "text": "וַיַּתֵּ֥ר",
+        "gloss": "and he set free (the blameless, my way); obscure",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "and he made (my way blameless)",
+          "edition": null,
+          "sources": [],
+          "textNote": "CSB credits \"makes my way perfect\" to some LXX manuscripts and the Syriac; Swete has καὶ ἐξετίναξεν, \"and he shook out\", which renders the Masoretic verb. 4QSamᵃ has this line only in the editors' reconstruction ([ויתן תמים דרכי])."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Some LXX mss, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/22.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Some Greek manuscripts, as CSB reports, have \"he made (my way blameless)\" where the Hebrew has the obscure \"he set free\"; CSB prints it with a note and ESV (\"has made my way blameless\") with none, counted with CSB because the wording is the same; the others render the Hebrew verb. \"My way\" is the Masoretic qere, not a variant.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-22-36",
+      "ref": "2 Samuel 22:36",
+      "osisRef": "2Sam.22.36",
+      "kind": "substitution",
+      "wordIds": [
+        "10en1"
+      ],
+      "masoretic": {
+        "text": "וַעֲנֹתְךָ֖",
+        "gloss": "and your answering (condescension, gentleness)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": "ועזרתך",
+          "textForm": "transcription",
+          "gloss": "and your help",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "f155_158",
+            "lines": [
+              13
+            ],
+            "transcription": "ועזרתך",
+            "preserved": "all"
+          },
+          "textNote": "4QSamᵃ: [ותתן לי מגן] ישעך ועזרתך תרבני, \"(the shield of) your salvation, and your help makes me great\". Swete has ἡ ὑπακοή σου, \"your hearing\", which renders the Hebrew.",
+          "license": "CC BY-NC 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Dead Sea Scrolls",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/22.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "4QSamᵃ has \"and your help\" (עזרתך) where the Hebrew has \"and your answering\" (ענתך); NIV prints \"your help\" citing the scroll, but NRSVUE and CSB print the same words with no note and NET \"your willingness to help\" (BSB's note gives \"help\" as a sense of the Hebrew; CSB's note is on the Greek \"humility\"), so NIV counts as the MT (the 1 Samuel 23:7 rule) and the count is 0 of 5.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-23-20",
+      "ref": "2 Samuel 23:20",
+      "osisRef": "2Sam.23.20",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "10cRM",
+      "masoretic": {
+        "text": null,
+        "anchorText": "שְׁנֵ֤י",
+        "gloss": "(he struck down the) two ariels (champions) of Moab, with no \"sons\"",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "υἱοὺς",
+          "textForm": "edition",
+          "gloss": "sons (of Ariel)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "2 Samuel 23:20",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: τοὺς δύο υἱοὺς Ἀριὴλ τοῦ Μωάβ, \"the two sons of Ariel of Moab\". Swete's apparatus (digitized inside the 23:34 entry) says Codex Alexandrinus omits from τους δυο υιους to και επαταξε.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "BSB",
+          "cites": "an \"Or\" note, no witness",
+          "url": "https://biblehub.com/bsb/2_samuel/23.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek has Benaiah strike \"the two sons of Ariel of Moab\" where the Hebrew has \"the two ariels (champions) of Moab\"; NRSVUE and CSB print \"sons of\" with notes and NET the same words with none (counted with them), ESV and NIV keep the Hebrew, and BSB offers \"sons of Ariel\" in an \"Or\" note.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-23-27",
+      "ref": "2 Samuel 23:27",
+      "osisRef": "2Sam.23.27",
+      "kind": "substitution",
+      "wordIds": [
+        "10E8w"
+      ],
+      "masoretic": {
+        "text": "מְבֻנַּ֖י",
+        "gloss": "Mebunnai",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "Sibbecai",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete (Codex Vaticanus) has ἐκ τῶν υἱῶν τοῦ Ἀνωθείτου, \"of the sons of the Anathothite\", reading the letters of Mebunnai as \"from the sons of\"; its apparatus (digitized inside the 23:34 entry) gives Codex Alexandrinus Ἀσωθείτου. The Sibbecai form NIV and BSB cite is not in the pack."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint mss; 21:18; 1 Chr 11:29",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A27&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "BSB",
+          "cites": "some LXX mss",
+          "url": "https://biblehub.com/bsb/2_samuel/23.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A27&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A27&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A27&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A27&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Some Greek manuscripts, as NIV and BSB report, have Sibbecai (as 2 Samuel 21:18 and 1 Chronicles 11:29) for Mebunnai, different consonants and so a different name; NIV prints it, and Swete has a third wording.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-23-33a",
+      "ref": "2 Samuel 23:33",
+      "osisRef": "2Sam.23.33",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "10G2S",
+      "beforeWordId": "105V3",
+      "masoretic": {
+        "text": null,
+        "anchorText": "שַׁמָּה֙",
+        "gloss": "Jonathan, Shammah (two names in the list, with no \"son of\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "son of (Shammah)",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete's 23:32 ends υἱοὶ Ἀσάν, Ἰωναθάν· and its 23:33 begins Σαμνὰν ὁ Ἁρωδείτης, with no \"son of\" between them; the notes credit it to some Greek manuscripts (with 1 Chronicles 11:34)."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint mss; 1 Chr 11:34",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "Some LXX mss; 1 Ch 11:34",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "some LXX mss; 1 Chr 11:34",
+          "url": "https://biblehub.com/bsb/2_samuel/23.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "some LXX manuscripts"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Some Greek manuscripts, with 1 Chronicles 11:34, make Jonathan \"son of Shammah\" where the Hebrew lists Jonathan and Shammah as two of the Thirty; NIV, NRSVUE, CSB (at the end of 23:32) and NET (no note in the pack) print it, and Swete lacks it.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-23-33b",
+      "ref": "2 Samuel 23:33",
+      "osisRef": "2Sam.23.33",
+      "kind": "substitution",
+      "wordIds": [
+        "10mYk"
+      ],
+      "masoretic": {
+        "text": "שָׁרָ֖ר",
+        "gloss": "Sharar",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "Sacar",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete has Ἀμνὰν υἱὸς Ἀραὶ, \"Amnan son of Arai\"; the Sacar form NIV and BSB cite (as 1 Chronicles 11:35) is not in the pack."
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint mss; 1 Chr 11:35",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "some LXX mss; 1 Chr 11:35",
+          "url": "https://biblehub.com/bsb/2_samuel/23.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Some Greek manuscripts, as NIV and BSB report, name Ahiam's father Sacar (as 1 Chronicles 11:35) instead of Sharar, a different consonant; all five print Sharar.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-23-36",
+      "ref": "2 Samuel 23:36",
+      "osisRef": "2Sam.23.36",
+      "kind": "substitution",
+      "wordIds": [
+        "10vJY",
+        "10qdD"
+      ],
+      "masoretic": {
+        "text": "בָּנִ֖י הַגָּדִֽי׃",
+        "gloss": "Bani the Gadite",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "υἱὸς Γαλααδδεί",
+          "textForm": "edition",
+          "gloss": "son of Galaaddi",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "2 Samuel 23:36",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete reads the letters of Bani as \"son (of)\" and has Galaaddi, not Hagri.",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "the son of Hagri",
+          "edition": null,
+          "sources": [],
+          "textNote": "NIV's wording, which it credits to some Septuagint manuscripts (with 1 Chronicles 11:38); not in the pack."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint mss; 1 Chr 11:38",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+23%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/23.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "NIV prints \"the son of Hagri\" (as 1 Chronicles 11:38) for \"Bani the Gadite\", crediting some Greek manuscripts; Hagri differs from Haggadi by a consonant (resh for dalet), and Swete has \"son of Galaaddi\", which reads Bani as \"son of\" but has no Hagri.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-24-2",
+      "ref": "2 Samuel 24:2",
+      "osisRef": "2Sam.24.2",
+      "kind": "substitution",
+      "wordIds": [
+        "101wx"
+      ],
+      "masoretic": {
+        "text": "שַׂר־",
+        "gloss": "the commander of (the army)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX (other MSS)",
+          "text": null,
+          "textForm": null,
+          "gloss": "and the commanders of (the army)",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete has πρὸς Ἰωὰβ ἄρχοντα τῆς ἰσχύος τὸν μετ’ αὐτοῦ, \"to Joab, commander of the force, who was with him\", as the Hebrew; Joab and the commanders go out together in its 24:4."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Septuagint; v. 4; 1 Chr 21:2",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Cn; compare 1 Chr 21.2 Gk",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/2_samuel/24.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "ESV, NIV and BSB credit the Greek with \"to Joab and the commanders of the army with him\" for \"to Joab the commander of the army\"; NIV prints it and NRSVUE prints the same as a conjecture compared with 1 Chronicles 21:2, while Swete has the Hebrew's wording.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-24-5",
+      "ref": "2 Samuel 24:5",
+      "osisRef": "2Sam.24.5",
+      "kind": "substitution",
+      "wordIds": [
+        "103eG",
+        "10ZD6",
+        "10eAx"
+      ],
+      "masoretic": {
+        "text": "וַיַּחֲנ֣וּ בַעֲרוֹעֵ֗ר יְמִ֥ין",
+        "gloss": "and they encamped in Aroer, south of (the city)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "and they began from Aroer and from (the city)",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete has καὶ παρενέβαλον ἐν Ἀροὴλ ἐκ δεξιῶν τῆς πὸλεως, \"and they encamped in Aroel, on the right of the city\", as the Hebrew; NRSVUE credits the other wording to Greek manuscripts."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk mss",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/24.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "ESV and NRSVUE print \"they began from Aroer and from the city\" from Greek manuscripts, where the Hebrew has \"they encamped in Aroer, south of the city\"; Swete has the Hebrew's wording. Not recorded: Swete's \"Gad and Eliezer\" for \"Gad and Jazer\", noted by no one.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-24-6a",
+      "ref": "2 Samuel 24:6",
+      "osisRef": "2Sam.24.6",
+      "kind": "substitution",
+      "wordIds": [
+        "10VgD",
+        "10Jos"
+      ],
+      "masoretic": {
+        "text": "תַּחְתִּ֖ים חָדְשִׁ֑י",
+        "gloss": "Tahtim-hodshi (a place name, obscure)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX (other MSS)",
+          "text": null,
+          "textForm": null,
+          "gloss": "(the land of) the Hittites, (to) Kadesh",
+          "edition": null,
+          "sources": [],
+          "textNote": "ESV and NRSVUE print \"to Kadesh in the land of the Hittites\"; CSB prints \"to the land of the Hittites\", as BSB's note gives the Greek, with no Kadesh. Swete has εἰς τὴν Φαβαςὼν ἥ ἐστιν Ναδασαί, \"to Phabason, which is Nadasai\", a third form of the Hebrew names."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "BSB",
+          "cites": "some LXX mss",
+          "url": "https://biblehub.com/bsb/2_samuel/24.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX (other MSS)"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Greek manuscripts have the land of the Hittites (in ESV and NRSVUE also Kadesh) where the Hebrew has the obscure Tahtim-hodshi; ESV, NRSVUE and CSB print it, CSB without Kadesh, BSB notes it, and Swete has another form of the Hebrew names.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-24-6b",
+      "ref": "2 Samuel 24:6",
+      "osisRef": "2Sam.24.6",
+      "kind": "substitution",
+      "wordIds": [
+        "10KHG",
+        "10iBr"
+      ],
+      "masoretic": {
+        "text": "יַּ֔עַן וְסָבִ֖יב",
+        "gloss": "Jaan, and around (to Sidon)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX (other MSS)",
+          "text": null,
+          "textForm": null,
+          "gloss": "and from Dan they went around (to Sidon)",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete has καὶ παρεγένοντο εἰς Δὰν Εἰδὰν καὶ Οὐδάν, καὶ ἐκύκλωσαν εἰς Σιδῶνα, \"and they came to Dan Eidan and Oudan, and circled to Sidon\", close to the Hebrew's names; ESV credits its wording to the Septuagint, and NRSVUE calls its own a conjecture compared with the Greek."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Cn; compare Gk",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/2_samuel/24.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "ESV (crediting the Septuagint) and NRSVUE (as a conjecture compared with the Greek) print \"and from Dan they went around to Sidon\" for \"to Dan-jaan and around to Sidon\"; the others keep Dan-jaan, and Swete's wording is closer to the Hebrew.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "2sam-24-17",
+      "ref": "2 Samuel 24:17",
+      "osisRef": "2Sam.24.17",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "10YPb",
+      "masoretic": {
+        "text": null,
+        "anchorText": "וְאָנֹכִ֣י",
+        "gloss": "and I (have done wrong), with no \"the shepherd\"",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QSamᵃ (4Q51)",
+          "text": "הרעה",
+          "textForm": "transcription",
+          "gloss": "the shepherd",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q51",
+            "fragment": "f164_165",
+            "lines": [
+              4
+            ],
+            "transcription": "הרע#ה",
+            "preserved": "all"
+          },
+          "textNote": "4QSamᵃ: וא]נ#?כי הרע#ה הר#עתי, \"and I, the shepherd, have done evil\"; its verb הרעתי \"I have done evil\", for הֶעֱוֵיתִי \"I have done wrong\", is close in meaning and is not recorded separately.",
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "the shepherd",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete reads Ἰδοὺ ἐγώ εἰμι ἠδίκησα, καὶ οὖτοι τὰ πρόβατα, \"Behold, I am (the one), I did wrong, and these sheep\", with no second clause and no word for \"shepherd\"; NIV, NRSVUE, CSB and BSB credit \"shepherd\" to the Greek."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "DSS, Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, LXX",
+          "url": "https://biblehub.com/bsb/2_samuel/24.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+24%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "4QSamᵃ (and, by the notes, the Greek) has David say \"I, the shepherd, have done evil\"; NIV and NRSVUE print \"the shepherd\", CSB notes it, and Swete's text lacks it.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "1kgs-1-25",
+      "ref": "1 Kings 1:25",
+      "osisRef": "1Kgs.1.25",
+      "kind": "substitution",
+      "wordIds": [
+        "111Su"
+      ],
+      "masoretic": {
+        "text": "וּלְשָׂרֵ֤י",
+        "gloss": "and the commanders of (the army)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX (other MSS)",
+          "text": null,
+          "textForm": null,
+          "gloss": "and Joab the commander of (the army)",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete has καὶ τοὺς ἄρχοντας τῆς δυνάμεως, \"and the commanders of the force\", as the Hebrew; its 1:19 names Ἰωὰβ τὸν ἄρχοντα τῆς δυνάμεως, \"Joab the commander of the force\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/1_kings/1.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "ESV, NRSVUE and BSB credit the Greek with \"Joab the commander of the army\" (as in 1:19) where the Hebrew has \"the commanders of the army\"; NRSVUE prints it, and Swete has the Hebrew's wording here.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "1kgs-1-48",
+      "ref": "1 Kings 1:48",
+      "osisRef": "1Kgs.1.48",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "11wNS",
+      "masoretic": {
+        "text": null,
+        "anchorText": "הַיּ֛וֹם",
+        "gloss": "(who has given today) one sitting (on my throne)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐκ τοῦ σπέρματός μου",
+          "textForm": "edition",
+          "gloss": "(one) of my offspring",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Kings 1:48",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A48&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A48&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/1_kings/1.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A48&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A48&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+1%3A48&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has David bless God for giving \"one of my offspring\" to sit on his throne; NRSVUE prints it, ESV and BSB note it.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "1kgs-2-5a",
+      "ref": "1 Kings 2:5",
+      "osisRef": "1Kgs.2.5",
+      "kind": "substitution",
+      "wordIds": [
+        "119fJ",
+        "11rMg"
+      ],
+      "masoretic": {
+        "text": "דְּמֵ֣י מִלְחָמָ֗ה",
+        "gloss": "the blood of war (put on his belt; the second \"blood of war\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "innocent blood",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete's digitized verse runs from ἐν εἰρήνῃ straight to αὐτοῦ τῇ ἐν τῇ ὀσφύι αὐτοῦ, with no words for this clause, so the Greek ESV, NRSVUE and BSB cite is not in the pack."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/1_kings/2.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "By the notes, the Greek has Joab put \"innocent blood\" on the belt where the Hebrew repeats \"the blood of war\"; NRSVUE prints it, ESV and BSB note it. Not recorded: ESV's \"avenging\" for \"placing\" (citing the Septuagint), because NRSVUE, CSB and BSB print \"retaliating\" or \"avenge\" with no note and Swete's ἔταξεν \"set\" is the Hebrew's verb.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "1kgs-2-5b",
+      "ref": "1 Kings 2:5",
+      "osisRef": "1Kgs.2.5",
+      "kind": "substitution",
+      "wordIds": [
+        "11F5j"
+      ],
+      "masoretic": {
+        "text": "בְּמָתְנָ֔יו",
+        "gloss": "on his waist (loins)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX (other MSS)",
+          "text": null,
+          "textForm": null,
+          "gloss": "on my waist",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete has ἐν τῇ ὀσφύι αὐτοῦ, \"on his loins\", as the Hebrew (αὐτοῦ \"his\" also at the sandal and the foot); the notes credit \"my\" to the Greek (CSB adds the Old Latin)."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Old Lat",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/1_kings/2.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "By the notes, the Greek has David say Joab put the blood on \"my\" waist, where the Hebrew has \"his\"; NRSVUE prints it, and ESV, CSB and BSB note it, each with one note that also covers \"my feet\" (1kgs-2-5c); Swete has \"his\". No note marks the words between the two places.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "1kgs-2-5c",
+      "ref": "1 Kings 2:5",
+      "osisRef": "1Kgs.2.5",
+      "kind": "substitution",
+      "wordIds": [
+        "11e65"
+      ],
+      "masoretic": {
+        "text": "בְּרַגְלָֽיו׃",
+        "gloss": "on his feet",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX (other MSS)",
+          "text": null,
+          "textForm": null,
+          "gloss": "on my feet",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete has τῷ ἐν τῷ ποδὶ αὐτοῦ, \"that is on his foot\", as the Hebrew; the notes credit \"my\" to the Greek (CSB adds the Old Latin)."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Old Lat",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/1_kings/2.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "By the notes, the Greek has David say Joab put the blood on the sandals on \"my\" feet, where the Hebrew has \"his\"; NRSVUE prints it, and ESV, CSB and BSB note it (the same notes as at \"my waist\", 1kgs-2-5b); Swete has \"his\".",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "1kgs-2-22",
+      "ref": "1 Kings 2:22",
+      "osisRef": "1Kgs.2.22",
+      "kind": "substitution",
+      "wordIds": [
+        "11MnD",
+        "112B3",
+        "11eAA",
+        "11usA"
+      ],
+      "masoretic": {
+        "text": "וְלוֹ֙ וּלְאֶבְיָתָ֣ר הַכֹּהֵ֔ן וּלְיוֹאָ֖ב",
+        "gloss": "and for him and for Abiathar the priest and for Joab",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ αὐτῷ Ἀβιαθὰρ ὁ ἱερεὺς καὶ αὐτῷ Ἰωὰβ",
+          "textForm": "edition",
+          "gloss": "and on his side are Abiathar the priest and Joab",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Kings 2:22",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete continues ὁ υἱὸς Σαρουίας ὁ ἀρχιστράτηγος ἑταῖρος, \"son of Zeruiah, the commander-in-chief, (his) companion\", a plus no translation prints.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX, Vg, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+2%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/1_kings/2.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek makes Abiathar and Joab Adonijah's supporters (\"and on his side are Abiathar the priest and Joab\") where the Hebrew has Solomon say \"ask the kingdom ... for him and for Abiathar ... and for Joab\"; ESV and NRSVUE (no note in the pack) print it, and CSB notes it.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "1kgs-4-19",
+      "ref": "1 Kings 4:19",
+      "osisRef": "1Kgs.4.19",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "11pY9",
+      "masoretic": {
+        "text": null,
+        "anchorText": "בָּאָֽרֶץ׃",
+        "gloss": "(one governor who was) in the land",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Ἰούδα",
+          "textForm": "edition",
+          "gloss": "(in the land) of Judah",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Kings 4:18",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "The Greek orders this list differently (Swete's 4:19 is Jehoshaphat in Issachar, the Hebrew 4:17); Swete's 4:18, the Hebrew 4:19, ends καὶ νασὲφ εἷς ἐν γῇ Ἰούδα, \"and one officer in the land of Judah\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "some LXX mss",
+          "url": "https://biblehub.com/bsb/1_kings/4.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek ends the list of Solomon's districts with \"one officer in the land of Judah\" where the Hebrew has \"one governor who was in the land\"; CSB prints it.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "1kgs-4-24",
+      "ref": "1 Kings 4:24",
+      "hebrewRef": "1Kgs.5.4",
+      "osisRef": "1Kgs.4.24",
+      "kind": "omission",
+      "wordIds": [
+        "11dta",
+        "11vv9",
+        "11bPu",
+        "11t52",
+        "112qG",
+        "11naz",
+        "11QW6"
+      ],
+      "masoretic": {
+        "text": "מִתִּפְסַח֙ וְעַד־עַזָּ֔ה בְּכָל־מַלְכֵ֖י עֵ֣בֶר הַנָּהָ֑ר",
+        "gloss": "from Tiphsah to Gaza, over all the kings beyond the River",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks \"from Tiphsah ... beyond the River\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete's 4:24 (the Hebrew 5:4): ὅτι ἦν ἄρχων πέραν τοῦ ποταμοῦ, καὶ ἦν αὐτῷ εἰρήνη, \"for he was ruler beyond the river, and he had peace\". Swete's added section after 2:46 has a similar line, 2:46f ἀπὸ Ῥαφεὶ ἔως Γάζης, ἐν πᾶσιν τοῖς βασιλεῦσιν πέραν τοῦ ποταμοῦ."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/1_kings/4.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek at this place lacks \"from Tiphsah to Gaza, over all the kings beyond the River\"; NRSVUE follows it, and Swete has a similar line in its added section after 2:46.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "1kgs-4-26",
+      "ref": "1 Kings 4:26",
+      "hebrewRef": "1Kgs.5.6",
+      "osisRef": "1Kgs.4.26",
+      "kind": "substitution",
+      "wordIds": [
+        "11f6y"
+      ],
+      "masoretic": {
+        "text": "אַרְבָּעִ֥ים",
+        "gloss": "forty (thousand stalls)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "four (thousand)",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete (Codex Vaticanus) has no verse at this place; the same sentence stands in its added section as 2:46i, καὶ ἦσαν τῷ Σαλωμὼν τεσσεράκοντα χιλάδες τοκάδες ἵπποι εἰς ἅρματα, \"forty thousand brood mares for chariots\", the Hebrew number. Swete's 10:29 (the Hebrew 10:26, which ESV cites) has τέσσαρες χιλιάδες θήλειαι ἵπποι εἰς ἅρματα, \"four thousand mares for chariots\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint mss; 2 Chr 9:25",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A26&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "some Greek mss; 2 Chr 9:25",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A26&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "some LXX mss; 2 Chr 9:25",
+          "url": "https://biblehub.com/bsb/1_kings/4.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "one Heb ms; Septuagint of 10:26",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A26&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A26&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+4%3A26&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Some Greek manuscripts, with 2 Chronicles 9:25, give Solomon 4,000 stalls rather than 40,000; NIV and NET print 4,000, ESV notes it, and Swete has 40,000 in its parallel at 2:46i (4,000 only at its 10:29).",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "1kgs-5-3",
+      "ref": "1 Kings 5:3",
+      "hebrewRef": "1Kgs.5.17",
+      "osisRef": "1Kgs.5.3",
+      "kind": "omission",
+      "wordIds": [
+        "11oYz"
+      ],
+      "masoretic": {
+        "text": "יְהוָה֙",
+        "gloss": "the LORD (subject of \"put them under his feet\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks \"the LORD\": \"until he put them\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete's 5:3 (the Hebrew 5:17): ἕως τοῦ δοῦναι αὐτοὺς ὑπὸ τὰ ἴχνη τῶν ποδῶν αὐτοῦ, \"until (he) put them under the soles of his feet\", with no subject. Swete's apparatus (digitized inside the 5:9 entry) gives Codex Alexandrinus as adding \"the Lord\": \"δουναι]+ κݲνݲ Α\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/1_kings/5.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek (Codex Vaticanus) has no subject for \"until he put them under his feet\", where the Hebrew names the LORD; NRSVUE follows it. Not recorded: NRSVUE's \"his feet\" (Gk Tg Vg), which is the Masoretic ketiv that all six print, and the Greek \"my God\" for \"his God\", noted by no one.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "1kgs-5-11a",
+      "ref": "1 Kings 5:11",
+      "hebrewRef": "1Kgs.5.25",
+      "osisRef": "1Kgs.5.11",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "11LXw",
+      "masoretic": {
+        "text": null,
+        "anchorText": "וְעֶשְׂרִ֥ים",
+        "gloss": "and twenty (cors of oil), with no \"thousand\"",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "χιλιάδας",
+          "textForm": "edition",
+          "gloss": "thousand",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Kings 5:11",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ εἴκοσι χιλιάδας βαὶθ ελαίου κεκομμένου, \"and twenty thousand baths of beaten oil\" (χιλιάδας also stands earlier in the verse, for the wheat).",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Septuagint; 2 Chr 2:10",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Greek; 2 Chr 2:10",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX; 2 Chr 2:10",
+          "url": "https://biblehub.com/bsb/1_kings/5.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"twenty thousand\" (baths) of oil where the Hebrew has \"twenty\" (cors); ESV, NIV, CSB and NET print the larger number (CSB and NET as 120,000 gallons), and NRSVUE keeps twenty.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
+    },
+    {
+      "id": "1kgs-5-11b",
+      "ref": "1 Kings 5:11",
+      "hebrewRef": "1Kgs.5.25",
+      "osisRef": "1Kgs.5.11",
+      "kind": "substitution",
+      "wordIds": [
+        "11una"
+      ],
+      "masoretic": {
+        "text": "כֹּ֖ר",
+        "gloss": "cors (a dry measure)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "βαὶθ",
+          "textForm": "edition",
+          "gloss": "baths (a liquid measure)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Kings 5:11",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Septuagint; 2 Chr 2:10",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Greek; 2 Chr 2:10",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX; 2 Chr 2:10",
+          "url": "https://biblehub.com/bsb/1_kings/5.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+5%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek measures the oil in baths where the Hebrew has cors; NIV prints baths and CSB and NET convert baths to gallons, while ESV (which takes \"thousand\" from the Greek) and NRSVUE keep cors.",
+      "review": {
+        "pack": "09",
+        "notes": "docs/hebrew-variants/reviews/pack-09.md"
+      }
     }
   ],
   "dataLicense": "Each reading carries its own `license`. Q readings and their transcriptions quote ETCBC/dss (Abegg) and S readings the CACCHT Samaritan dataset: CC BY-NC 4.0. G readings from Swete (First1KGreek) are CC BY-SA 4.0. These quotations keep their own licences and credits; they are not relicensed under the app's MIT licence, and CC BY-NC and CC BY-SA material is not combined under one licence. A commercial reuser would have to remove the CC BY-NC readings. The pilot's G readings come from the CCAT text and must be replaced from Swete before display.",
@@ -31507,6 +33988,41 @@
       "ref": "1 Chronicles 1:50",
       "reason": "Pai (פָּעִי) and Pau, which NIV prints from Hebrew and some Greek manuscripts (Genesis 36:39 has פָּעוּ in the Masoretic text, a parallel), differ only in yod and vav: a spelling of the same name. Swete has a third form, Φόγωρ.",
       "pack": "11"
+    },
+    {
+      "ref": "2 Samuel 21:20",
+      "reason": "NRSVUE's note marks \"the giants\", its rendering of הָרָפָה \"the Raphah\", which ESV and CSB print with no note (\"giants\", \"the giant\"); Swete's 21:20 has ἐτέχθη τῷ Ῥαφά, \"born to Rapha\", the Hebrew's name, so the Greek is no different text here (the Exodus 34:19 rule). Not recorded: Swete's ἀνὴρ Μαδών, \"a man of Madon\", which reads the ketiv מדין \"stature\" as a name, noted by no one.",
+      "pack": "09"
+    },
+    {
+      "ref": "2 Samuel 21:22",
+      "reason": "As at 21:20: NRSVUE's \"giants\" for \"the Raphah\" is printed by ESV and CSB with no note, and Swete has both ἀπόγονοι τῶν γιγάντων \"descendants of the giants\" and τῷ Ῥαφὰ, a double rendering of the one Hebrew word (the Exodus 34:19 rule).",
+      "pack": "09"
+    },
+    {
+      "ref": "2 Samuel 22:34",
+      "reason": "CSB's note concerns \"my feet\": the Greek τοὺς πόδας μου agrees with the Masoretic qere \"my feet\", which all six print; only the ketiv רגליו \"his feet\" differs (the 2 Samuel 1:8 rule). 4QSamᵃ has the word only in reconstruction.",
+      "pack": "09"
+    },
+    {
+      "ref": "2 Samuel 22:46",
+      "reason": "\"Come trembling\" is printed by all six, by ESV, NRSVUE, CSB and NET with no note, so the notes of NIV and BSB crediting some Greek manuscripts and the Vulgate mark no difference of meaning: the Masoretic וְיַחְגְּרוּ can itself be read so (the 2 Samuel 3:18 rule). No witness text in the data reads another verb: Swete has σθαλοῦσιν (for σφαλοῦσιν, \"they will stumble\"), not \"tremble\", and 4QSamᵃ has the Masoretic verb (לא יחגרו ממסרותם, with \"not\" and \"from their bonds\", noted by no one).",
+      "pack": "09"
+    },
+    {
+      "ref": "2 Samuel 23:18",
+      "reason": "NET follows the Masoretic qere \"the three\", which the Greek ἐν τοῖς τρισίν also has, against the ketiv השלשי; NIV, CSB and BSB print \"the Three\" too. ESV's and NRSVUE's \"thirty\" comes from two Hebrew manuscripts and the Syriac (BSB's note), not from Q, G or S.",
+      "pack": "09"
+    },
+    {
+      "ref": "2 Samuel 23:32",
+      "reason": "CSB's \"son of\" at the end of this verse is the same place as the \"son of Shammah\" that NIV, NRSVUE and NET print at the start of 23:33; it is recorded there (2sam-23-33a), anchored after Jonathan in this verse. BSB's note on Jashen is a name form with no witness.",
+      "pack": "09"
+    },
+    {
+      "ref": "2 Samuel 24:23",
+      "reason": "NIV's \"Your Majesty\" is the vocative reading of the Masoretic הַמֶּלֶךְ, which ESV, NRSVUE and CSB print as \"O king\" or \"Your Majesty\" with no note, so NIV's note (some Hebrew manuscripts and the Septuagint, against \"King Araunah\") marks two readings of the same Hebrew. Swete's τὰ πάντα ἔδωκεν Ὀρνὰ τῷ βασιλεῖ has no word for it at all, which no translation follows; NET's \"the servant of my lord the king\" has no witness in the pack.",
+      "pack": "09"
     }
   ]
 }

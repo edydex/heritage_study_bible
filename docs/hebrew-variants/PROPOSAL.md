@@ -307,6 +307,9 @@ Later packs, with the places where most of the five print the other reading
 - **Pack 08, 2 Samuel 9–20:** 29 records, 3 dropped; 14 places, among them
   12:14 ("the LORD" without "the enemies of", all five) and 13:39 ("the
   spirit of the king", from 4QSamᵃ).
+- **Pack 09, 2 Samuel 21 to 1 Kings 5:** 29 records, 7 dropped; 7 places,
+  among them 2 Samuel 21:8 (Merab, all five) and 22:3 ("my God", all five;
+  Swete reads it).
 - **Pack 10, 1 Kings 6–20:** 30 records, 5 dropped; 8 places, among them 9:8
   ("heap of ruins", from Greek manuscripts outside our data), 13:12 and 17:1
   (other vowels, read by Swete's Greek). Swete's 3 Kingdoms is reordered;
