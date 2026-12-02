@@ -325,6 +325,10 @@ Later packs, with the places where most of the five print the other reading
   from the Masoretic text of 2 Kings, and no witness in the data reads it here.
 - **Pack 13, 1 Chronicles 15–29:** 16 records, 10 dropped; 7 places, among them
   18:6 ("garrison") and 24:23 ("Hebron"), both printed by all five.
+- **Pack 15, 2 Chronicles 34 to Nehemiah 12:** 19 records, 11 dropped; 10
+  places, mostly names and numbers (2 Chronicles 36:9 "eighteen", Ezra 8:5
+  Zattu, 8:10 Bani, 8:17 "his brothers"). Swete's 2 Esdras lacks Ezra 8:5 and
+  part of Nehemiah 12; 1 Esdras is a separate book and not used as a witness.
 
 ## Re-sourcing the Q and S readings (1 December 2026)
 
