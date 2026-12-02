@@ -304,6 +304,9 @@ Later packs, with the places where most of the five print the other reading
 - **Pack 07, 1 Samuel 21 to 2 Samuel 8:** 30 records, 8 dropped; 10 places,
   among them 2 Samuel 7:16, 8:12 and 8:13 (all five). NRSVUE's "Ishbaal" is
   recorded at each of its five places; it is the only one of the five to print it.
+- **Pack 08, 2 Samuel 9–20:** 29 records, 3 dropped; 14 places, among them
+  12:14 ("the LORD" without "the enemies of", all five) and 13:39 ("the
+  spirit of the king", from 4QSamᵃ).
 
 ## Re-sourcing the Q and S readings (1 December 2026)
 
