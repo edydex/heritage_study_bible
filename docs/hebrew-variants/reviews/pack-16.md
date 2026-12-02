@@ -108,3 +108,10 @@ The author had split these cases: noted wording counted as the variant, the same
   - Job 33:16a: "reveals the mind".
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- esth-6-9a: NRSVUE moved from followedBy to notMentionedBy and NET from followedBy to notedBy (cites "LXX"). "Let him clothe" for "let them clothe" is a change of number in the same, third, person, which the pronoun rule counts as the MT even when the subject changes (Ezekiel 12:12, Zechariah 10:11). Now 0 of 5 (was 2), still masoretic; kept as a record because NET notes a real other text; note rewritten.
+- esth-6-9b: the same move for the second verb ("let him make him ride"): NRSVUE to notMentionedBy, NET to notedBy (pronoun rule). Now 0 of 5 (was 2), still masoretic; note rewritten.
+- Job 35:15 (dropped): reason updated for the new notes (new-notes rule). The second crawl shows ESV and NIV notes crediting "transgression/wickedness" to Theodotion, Symmachus and the Vulgate and calling the Hebrew word uncertain; they name no other Hebrew, so the verse stays dropped as a Greek sense for an obscure word (Hosea 5:11).
+No other changes.

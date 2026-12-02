@@ -109,3 +109,7 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
   - 27:9: "wines".
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+No other changes.

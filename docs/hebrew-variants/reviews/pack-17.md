@@ -106,3 +106,11 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
   - Places noted by no one: Swete's "my wounds" at 69:26, "your king" at 20:9, "the beauty of the field" at 50:11, and the lack of "and keep him alive" at 41:2.
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- ps-18-13: CSB moved from followedBy to notMentionedBy. It prints the shorter line with no note on this omission (its only note is on "from heaven"), and an unnoted omission of a repetition ("hailstones and coals of fire", repeated from verse 12) counts as English style (omission rules, as 2 Samuel 17:28b and Nehemiah 9:22). Now 3 of 5 (was 4), variant as before; note rewritten.
+- ps-38-19: NRSVUE stays in followedBy and now cites "Q ms" (new-notes rule: its note "Q ms: MT my living foes" is only in the second crawl). Still 3 of 5, variant; note rewritten.
+- ps-69-10: ESV moved from notMentionedBy to neither. Its "wept and humbled my soul" prints the Hebrew verb together with NRSVUE's noted "humbled my soul with fasting", and no note in the pack gives "humbled" for the Hebrew (both readings printed → neither, Jeremiah 41:9; wording printed alike is counted alike). Now 1 of 5 with 1 neither (was 1 of 5), still masoretic; note rewritten, still partly verified.
+- ps-37-20: **removed and dropped** (commentary-scroll rule; no witness text, no record). 4Q171 (4QpPsᵃ) is now in the data, and frag f1+3_4iii line 5 preserves ו אוהבי יהוה כ יקר כורים: the resh of the Masoretic כיקר, not the dalet of NET's quoted כיקוד, and כורים (the Masoretic כרים with a vav), with commentary about flocks. So the null Q reading cannot be given text, and no Q, G or S text in the data reads NET's "like the burning of an oven". It was masoretic (NET only, 1 of 5), so no preferred reading changes. The scroll's "those who love" for "enemies" is noted by no one.
+No other changes.

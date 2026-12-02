@@ -412,9 +412,10 @@ Later packs, with the places where most of the five print the other reading
   of content (a name, a place, a measure) counts as following the witness; a
   translation printing both readings counts as neither. Packs 01–19 are to be
   swept for these rules with the pronoun rule.
-- **Sweep of packs 01–10 (2 December 2026):** the pronoun, omission and
-  "printed alike, counted alike" rules applied to Genesis–1 Kings 20, with the
-  full footnotes of the second crawl. 26 records changed; Numbers 24:17,
+- **Sweep of packs 01–10 and 16–19 (2 December 2026):** the pronoun, omission
+  and "printed alike, counted alike" rules applied to Genesis–1 Kings 20 and
+  Esther–Proverbs, with the full footnotes of the second crawl. 34 records
+  changed; Psalm 37:20 is now dropped (4QpPsᵃ reads the Masoretic letters); Numbers 24:17,
   Deuteronomy 29:10, 33:28 and 1 Samuel 15:18 now prefer the other witness.
   Greek cited from manuscripts outside Swete now has one label, "some LXX
   manuscripts". Each pack's review file ends with a "Sweep" section.

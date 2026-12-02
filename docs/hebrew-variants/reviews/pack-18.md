@@ -78,3 +78,10 @@ There are 33 records (the author's 33, less 97:7, with 145:12 split in two) and 
     - NRSVUE's passive at 109:15, a voice recast.
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- ps-119-37b: NRSVUE stays in followedBy and now cites "Q ms" (new-notes rule: its note "Q ms: MT give me life", on this word, is only in the second crawl). Still 1 of 5, masoretic; note rewritten. The note does not cover "according to your word" (ps-119-37a), where NRSVUE still has no note.
+- ps-144-2: NRSVUE stays in followedBy and now cites "Q ms Heb mss Syr Aquila Jerome" (new-notes rule: its note is only in the second crawl). Still 4 of 5, variant; note rewritten.
+- ps-145-5b (checked, unchanged): NRSVUE's "Q ms Gk Vg: MT On the glorious" was already in the first crawl (classified "unknown") and is cited on ps-145-5a. It marks "They will recount the glorious splendor" for "On the glorious splendor … and the words of", the place of ps-145-5a; NRSVUE's text keeps "I will meditate", as the Hebrew and 11QPsᵃ (אשיח) have, so it does not belong to ps-145-5b, where NRSVUE stays notMentionedBy.
+No other changes.
