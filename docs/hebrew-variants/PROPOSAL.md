@@ -424,6 +424,19 @@ Later packs, with the places where most of the five print the other reading
   NRSVUE's lower-case "Q ms" footnotes had been dropped by the first crawl; a
   second crawl keeps every footnote, and the places it adds go into extra packs.
 
+## Note-only verses (2 December 2026)
+
+`scripts/original-languages/hebrew-variants-noted.json` lists 904 Old Testament
+verses where one or more of the five translations footnote a Q, G or S reading
+that none of them prints, and that have no reviewed record. It keeps facts only
+(verse, translation, witnesses), no footnote text. A note counts when it names a
+witness and is a textual note (for NET, a "tc" note); notes that only mention a
+Greek word or the Dead Sea as a place are left out. These verses were not
+reviewed: a note may concern spelling or a name form. Display proposal: a quiet
+marker with no toggle, "ESV, NET note a Septuagint reading here (not reviewed)".
+Counts: NET 687, CSB 171, NIV 54, ESV 48, NRSVUE 22; Septuagint 832, Samaritan
+116, Dead Sea Scrolls 86.
+
 ## Re-sourcing the Q and S readings (1 December 2026)
 
 Every Q reading was found in Abegg's transcriptions (ETCBC/dss 2.0.5) and
