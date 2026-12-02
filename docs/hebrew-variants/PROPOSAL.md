@@ -375,6 +375,12 @@ Later packs, with the places where most of the five print the other reading
   the first review (2 of 5). An unnoted omission that leaves out content counts
   as following the witness; one that leaves out only a repetition is English
   style.
+- **Omission rules (settled in packs 20–25):** a witness lacking a repeated
+  clause is recorded when a translation prints the shorter text with a note; an
+  unnoted omission of a repetition counts as English style; an unnoted omission
+  of content (a name, a place, a measure) counts as following the witness; a
+  translation printing both readings counts as neither. Packs 01–19 are to be
+  swept for these rules with the pronoun rule.
 - **Data fixes (2 December 2026):** the Swete index had lost text after
   self-closing `<note/>` tags (100 verses recovered, 63 of them in Jeremiah;
   no merged record depended on them) and had read an English file for Isaiah.
