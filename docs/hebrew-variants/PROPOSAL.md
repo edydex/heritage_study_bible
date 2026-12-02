@@ -314,7 +314,7 @@ Later packs, with the places where most of the five print the other reading
   ("heap of ruins", from Greek manuscripts outside our data), 13:12 and 17:1
   (other vowels, read by Swete's Greek). Swete's 3 Kingdoms is reordered;
   each record names the Swete verse used.
-- **Pack 11, 1 Kings 21 to 1 Chronicles 1:** 19 records, 18 dropped (qere
+- **Pack 11, 1 Kings 21 to 1 Chronicles 1:** 20 records, 17 dropped (qere
   notes, and names differing only in vowel letters); 6 places, among them
   2 Kings 20:12 (Merodach-baladan, all five). 2 Kings 19:26 is dropped: its
   only scroll is 1QIsaᵃ at the parallel Isaiah 37:27, which witnesses Isaiah,
@@ -325,7 +325,7 @@ Later packs, with the places where most of the five print the other reading
   from the Masoretic text of 2 Kings, and no witness in the data reads it here.
 - **Pack 13, 1 Chronicles 15–29:** 16 records, 10 dropped; 7 places, among them
   18:6 ("garrison") and 24:23 ("Hebron"), both printed by all five.
-- **Pack 14, 2 Chronicles 1–33:** 20 records, 11 dropped; 12 places, among
+- **Pack 14, 2 Chronicles 1–33:** 21 records, 10 dropped; 13 places, among
   them 8:16, 9:4, 10:14, 20:1, 22:6 and 26:5, each printed by all five. The
   peer moved 6:26 and 24:25 to the Masoretic reading: the Hebrew vowels or a
   collective plural can give the unnoted wording.
@@ -412,13 +412,18 @@ Later packs, with the places where most of the five print the other reading
   of content (a name, a place, a measure) counts as following the witness; a
   translation printing both readings counts as neither. Packs 01–19 are to be
   swept for these rules with the pronoun rule.
-- **Sweep of packs 01–10 and 16–19 (2 December 2026):** the pronoun, omission
-  and "printed alike, counted alike" rules applied to Genesis–1 Kings 20 and
-  Esther–Proverbs, with the full footnotes of the second crawl. 34 records
-  changed; Psalm 37:20 is now dropped (4QpPsᵃ reads the Masoretic letters); Numbers 24:17,
-  Deuteronomy 29:10, 33:28 and 1 Samuel 15:18 now prefer the other witness.
-  Greek cited from manuscripts outside Swete now has one label, "some LXX
-  manuscripts". Each pack's review file ends with a "Sweep" section.
+- **Sweep of packs 01–19 (2 December 2026):** the pronoun, omission and
+  "printed alike, counted alike" rules applied to Genesis–Proverbs, with the
+  full footnotes of the second crawl. 45 records changed. Six places now prefer
+  the other witness (Numbers 24:17, Deuteronomy 29:10 and 33:28, 1 Samuel
+  15:18, and two restored from the dropped list as changes of person: 2 Kings
+  18:29 "my hand", 2 Chronicles 25:19 "I have struck"); 2 Kings 10:16 moves
+  back to the Masoretic text (a change of number in the third person). Psalm
+  37:20 is now dropped: 4QpPsᵃ, now in the data, reads the Masoretic letters.
+  Greek cited from manuscripts outside Swete has one label, "some LXX
+  manuscripts". Each pack's review file ends with a "Sweep" section. Left for
+  later: 1 Chronicles 16:19 ("they" for "you", noted by NIV at 16:20) is in no
+  pack.
 - **Data fixes (2 December 2026):** the Swete index had lost text after
   self-closing `<note/>` tags (100 verses recovered, 63 of them in Jeremiah;
   no merged record depended on them) and had read an English file for Isaiah.

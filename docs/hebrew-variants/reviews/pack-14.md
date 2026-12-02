@@ -70,3 +70,10 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
   - No missed places found. Greek differences no translation notes are not recorded: Swete's Gibeon for Gibeah at 13:2, "our yoke" at 10:14, "the Lord" at 26:5 and 32:31, "lung" at 18:33, and the order of grain, oil and wine at 32:28.
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- 2chr-6-26: ESV and CSB moved from followedBy to notedBy. All five print afflict/punish, three with no note, and the record already holds that the Masoretic vowels of תַעֲנֵם can give it; when the MT can give wording printed alike, all count as the MT, and two notes against three unnoted copies do not count (wording printed alike is counted alike, pack 09 rule, as Hosea 10:5 in pack 27). Now 0 of 5, still masoretic; still partly verified; note rewritten.
+- 2chr-24-25: ESV, NRSVUE and BSB moved from followedBy to notedBy. ESV and NRSVUE print "the son of Jehoiada" with notes and NIV and NET the same with none, and the record already holds that the Hebrew plural can give "son" with Zechariah as its one referent (1 Chronicles 3:22); so all four count as the MT (wording printed alike is counted alike, the treatment pack 27 gave Hosea 10:5 by this verse). Now 0 of 5, still masoretic; still partly verified; note rewritten.
+- 2chr-25-19 (2 Chronicles 25:19): **restored as a record** from the dropped list (pronoun rule). The drop rested on the same boaster and deed (as 2 Kings 18:29, itself restored in the pack 11 sweep), but "I have struck Edom" for the Hebrew "you have struck Edom" is a change of person, which the pronoun rule counts with or without a note, as at Job 19:28 inside a quotation. ESV (no note), NRSVUE and CSB (notes) print "I", and BSB with no note; NIV and NET keep the second person. Swete has ἐπάταξας with the Hebrew, so the G reading is "some LXX manuscripts" with null text. 3 of 5, **variant preferred**; partly verified.
+No other changes.

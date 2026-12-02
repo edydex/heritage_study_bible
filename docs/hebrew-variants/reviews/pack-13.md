@@ -53,3 +53,9 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
   - No missed places found. The unnoted differences are not recorded: "out of Egypt" at 17:5 (supplied from 2 Samuel 7:6, not in Swete), "the chief/first" at 24:23 (from 23:19, not in Swete), and the Greek names Ἐλιωήλ (15:18) and Λαιβαζάθ (27:6), which no translation notes.
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- 1chr-16-38: NRSVUE and CSB moved from followedBy to notedBy. "His sixty-eight brothers" for "their" is a number change in the same, third, person, which counts as the MT for every translation, note or no note (pronoun rule, as Zechariah 10:11); ESV's, NIV's and BSB's remarks now give the same ground. Now 0 of 5, still masoretic; confidence raised to verified (the split between noted and unnoted copies that made it uncertain no longer matters); note rewritten.
+- 1chr-27-24: NET stays in followedBy, now with cites "emends to בְּסֵפֶר (no witness named)": the second crawl shows its tc note, missed by the first, which reads "in the scroll", the letters behind the Greek ἐν βιβλίῳ (new-notes rule). NET's "scroll" no longer counts by its wording alone, so confidence is raised to verified; ESV's unnoted "in the chronicles" stays the MT (it drops only the repeated "number of", English style under the omission rules). Still 3 of 5, variant; note rewritten.
+No other changes.

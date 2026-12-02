@@ -66,3 +66,13 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
   - 2kgs-10-1 keeps both G readings. The null "of the city" is the reading ESV and NRSVUE print, and Swete's Σαμαρείας shows what the pack's Greek actually has.
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- 2kgs-1-12: NRSVUE moved from followedBy to notedBy ("answered him" for "them" is a number change in the same, third, person: pronoun rule, as Jeremiah 14:3 and Zechariah 10:11). Now 0 of 5, still masoretic; note rewritten.
+- 2kgs-10-1: NRSVUE stays in followedBy, now with cites "Lucianic Vg": the second crawl shows its note "Lucianic Vg: Heb of Jezreel", which the first crawl had dropped (new-notes rule); the unnoted remark is removed. The null G reading keeps the sigla "some LXX manuscripts", with the Lucianic detail added to its textNote. Still 2 of 5, masoretic; note rewritten.
+- 2kgs-10-16: ESV, NRSVUE, NET and BSB moved from followedBy to notedBy, and NIV and CSB from followedBy to notMentionedBy. "He had him ride" for "they made him ride" is a change of number in the third person, which counts as the MT for every translation (pronoun rule, Zechariah 10:11 in pack 29). Now 0 of 5, so **preferred changes from variant to masoretic**; note rewritten.
+- 2kgs-11-2: NRSVUE moved from followedBy to notedBy ("she hid him" for "they hid him" stays in the third person: pronoun rule). Now 0 of 5, still masoretic; note rewritten.
+- 2kgs-18-29 (2 Kings 18:29): **restored as a record** from the dropped list (pronoun rule). The drop rested on the same referent (the Joshua 2:4 rule), but "out of my hand" for the Hebrew "out of his hand" (yod for vav) is a change of person, which the pronoun rule counts with or without a note, as at Job 19:28 inside a quotation. All five print "my" (only NET with a note, crediting many Hebrew manuscripts, the LXX, Syriac, Targum and Vulgate), and BSB as well. Swete has ἐκ χειρὸς αὐτοῦ with the Hebrew, so the G reading is "some LXX manuscripts" with null text. 5 of 5, **variant preferred**; partly verified.
+- 2 Kings 19:26 (dropped, not a record): the drop reason now also mentions NRSVUE's note, missed by the first crawl, which marks its "east wind" as a conjecture ("Cn") comparing a scroll of Isaiah 37:27; the drop stands.
+No other changes.

@@ -66,3 +66,8 @@ There are 19 records (the same 19 as the author's, one of them changed) and 11 d
   - **No missed places found.** These are noted by no one and not recorded: Swete's lack of the second Malchijah (Ezra 10:25), its "our God" (Ezra 4:2), "this city" (Ezra 5:4), "no other" (Nehemiah 2:1), its lack of "king of Heshbon" (Nehemiah 9:22) and its lack of "son of Haggedolim" (Nehemiah 11:14).
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- neh-11-14: NIV, NET and BSB moved from followedBy to notedBy. "His associates/colleagues" for "their brothers" is a number change in the same, third, person, which counts as the MT for every translation (pronoun rule, as 1 Chronicles 16:38 in the pack 13 sweep). Now 0 of 5, still masoretic; note rewritten.
+No other changes.

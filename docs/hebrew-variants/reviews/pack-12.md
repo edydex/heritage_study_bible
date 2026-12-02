@@ -62,3 +62,8 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
   - No missed places found. Swete's lack of Hara (5:26), its forms of names (Σωλά, Ἰδαέρ, Σωβάρ) and the Greek "go, you and your people" at 12:18 are noted by no translation.
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- 1chr-6-28: NRSVUE stays in followedBy, its cites now "Gk, Syr; Lucianic Syr": the second crawl shows a second NRSVUE note, "Lucianic Syr: Heb Vashni, and Abijah", on the reading "the second" that this record treats as part of the plus (new-notes rule). The null G reading keeps the sigla "some LXX manuscripts", with the Lucianic detail added to its textNote and to the note. Still 5 of 5, variant.
+No other changes.
