@@ -347,6 +347,10 @@ Later packs, with the places where most of the five print the other reading
 - **Pack 19, Proverbs 3–28:** 27 records, 6 dropped; 4 places: 7:22 (the Greek
   "stag" for "fool", all five), 13:11, 13:15 and 21:6. Greek Proverbs
   paraphrases freely; its own wording for the same Hebrew is not recorded.
+- **Pack 20, Proverbs 31 to Isaiah 23:** 30 records, 5 dropped; 14 places, among
+  them Ecclesiastes 2:25 ("apart from him") and 8:10 ("praised"), both all five,
+  and Isaiah 19:18 ("City of the Sun", 1QIsaᵃ and 4QIsaᵇ). NRSVUE's "vanity" at
+  Ecclesiastes 9:2 rests on the Syriac and is not recorded.
 - **Pack 22, Jeremiah 11–33:** 29 records, 5 dropped; 14 places, among them
   22:23 ("groan"), 23:33 and 32:12 ("cousin", all five). Greek Jeremiah has
   another chapter order; each record names its Swete verse.
