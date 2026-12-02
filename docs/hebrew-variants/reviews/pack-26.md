@@ -88,3 +88,8 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
 - **No other missed places.** Not recorded: 46:22, ESV's, NRSVUE's and NET's unnoted lack of the dotted last word מְהֻקְצָעוֹת, which Swete also lacks (it repeats "corners", so English style); 43:11, ESV's unnoted "all its laws" for the last "all its design", which matches neither the Hebrew nor Swete's "all my ordinances"; 44:7, "by/with all your abominations" (NRSVUE, CSB, NET, unnoted), a sense of אֶל like Swete's ἐν; Daniel 5:3, Theodotion's lack of "house" in "the temple, the house of God" (NET's translator's note; NIV's unnoted "the temple of God" leaves out a repeating word, English style); Daniel 7:2, Theodotion's lack of "in my vision by night", printed by no one.
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- Greek sigla "LXX (other MSS)" and "LXX (some MSS)" changed to the layer's one form, "some LXX manuscripts" (1 places); no count changes.
+No other changes.

@@ -67,3 +67,10 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
   - No missed places found. Greek differences that no translation notes are not recorded: fourteen cubits at 7:15, the feast plus at 8:65, and Naamah's absence at 14:31.
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- 1kgs-11-24b: CSB moved from neither to notedBy (cites "LXX"). Its only departure from the Hebrew is the singular of the three verbs ("He went … lived … became king" for "they"), a change of number in the same person, which counts as the MT with its note (pronoun rule, as Jeremiah 14:3 and Ezekiel 12:12); it prints nothing of the Greek's "seized Damascus". Now 0 of 5 with 5 MT (was 0 of 5 with 1 neither), still masoretic; note rewritten.
+- 1kgs-11-33a: NRSVUE moved from followedBy to notedBy. Its "he has forsaken me" for the Hebrew "they have forsaken me" is a change of number in the same (third) person (pronoun rule, as Genesis 19:17 and Ezekiel 12:12). Now 0 of 5 (was 1), still masoretic; the record stays because the notes name a real other text; note rewritten.
+- 1kgs-11-33b: NRSVUE moved from followedBy to notedBy for its "he has not walked", for the same reason. Now 0 of 5 (was 1), still masoretic; note rewritten.
+No other changes.

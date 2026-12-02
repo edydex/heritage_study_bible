@@ -318,8 +318,8 @@
     "cases with G": 845,
     "cases with Q": 161,
     "cases with S": 46,
-    "confidence partly verified": 267,
-    "confidence verified": 635,
+    "confidence partly verified": 266,
+    "confidence verified": 636,
     "dropped verses": 187,
     "entries": 902,
     "from pack 01": 24,
@@ -355,8 +355,8 @@
     "from pack 31": 20,
     "from pack 32": 18,
     "from pilot": 36,
-    "preferred masoretic": 614,
-    "preferred variant": 287,
+    "preferred masoretic": 613,
+    "preferred variant": 288,
     "toggleable variants": 901,
     "witness set G": 705,
     "witness set G+Q": 102,
@@ -10459,7 +10459,7 @@
         },
         {
           "witness": "G",
-          "sigla": "LXX (other MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "Hobab",
@@ -10535,7 +10535,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (some MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "(lacks \"of Judah\")",
@@ -11123,7 +11123,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (some MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "and the company (one)",
@@ -11709,7 +11709,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (some MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "Moses",
@@ -11756,7 +11756,7 @@
         "witnesses": [
           {
             "witness": "G",
-            "sigla": "LXX (some MSS)"
+            "sigla": "some LXX manuscripts"
           }
         ],
         "count": {
@@ -12041,7 +12041,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (some MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "from the west of (Geba)",
@@ -12090,7 +12090,7 @@
         "witnesses": [
           {
             "witness": "G",
-            "sigla": "LXX (some MSS)"
+            "sigla": "some LXX manuscripts"
           }
         ],
         "count": {
@@ -16006,7 +16006,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (Lucianic recension)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "three (thousand chariots)",
@@ -16054,7 +16054,7 @@
         "witnesses": [
           {
             "witness": "G",
-            "sigla": "LXX (Lucianic recension)"
+            "sigla": "some LXX manuscripts"
           }
         ],
         "count": {
@@ -17304,9 +17304,21 @@
       ],
       "followedBy": [
         {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+15%3A18&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+15%3A18&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
           "translation": "NET",
           "cites": "LXX, Syriac, Targum",
           "url": "https://www.biblegateway.com/passage/?search=1+Samuel+15%3A18&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/1_samuel/15.htm"
         }
       ],
       "notedBy": [],
@@ -17317,37 +17329,33 @@
           "url": "https://www.biblegateway.com/passage/?search=1+Samuel+15%3A18&version=ESV;NIV;NRSVUE;CSB;NET"
         },
         {
-          "translation": "NIV",
-          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+15%3A18&version=ESV;NIV;NRSVUE;CSB;NET"
-        },
-        {
           "translation": "NRSVUE",
           "url": "https://www.biblegateway.com/passage/?search=1+Samuel+15%3A18&version=ESV;NIV;NRSVUE;CSB;NET"
-        },
-        {
-          "translation": "CSB",
-          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+15%3A18&version=ESV;NIV;NRSVUE;CSB;NET"
-        },
-        {
-          "translation": "BSB",
-          "url": "https://biblehub.com/bsb/1_samuel/15.htm"
         }
       ],
       "preferred": {
-        "reading": "masoretic",
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
         "count": {
-          "variantInText": 1,
-          "masoreticInText": 4,
+          "variantInText": 3,
+          "masoreticInText": 2,
           "neither": 0,
           "of": 5,
           "variantTranslations": [
+            "NIV",
+            "CSB",
             "NET"
           ]
         }
       },
       "uhtDecision": null,
-      "confidence": "partly verified",
-      "note": "NET prints the Greek second person (\"until you have destroyed them\"); NIV's, CSB's and BSB's \"until you have wiped them out\" have no note and were counted as the MT, since \"they\" refers to Saul's army (with them it would be 3 of 5).",
+      "confidence": "verified",
+      "note": "The Hebrew suffix is third person plural (\"until they have consumed them\"); NET prints the Greek second person \"until you have destroyed them\" with a note, and NIV, CSB and BSB print \"you\" with none, which is a change of person and counts as following the Greek (pronoun rule): 3 of 5. ESV and NRSVUE keep the third person (\"until they are consumed\").",
       "review": {
         "pack": "06",
         "notes": "docs/hebrew-variants/reviews/pack-06.md"
@@ -17463,7 +17471,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (Lucianic recension)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "in years (\"advanced in years\")",
@@ -17511,7 +17519,7 @@
         "witnesses": [
           {
             "witness": "G",
-            "sigla": "LXX (Lucianic recension)"
+            "sigla": "some LXX manuscripts"
           }
         ],
         "count": {
@@ -18906,6 +18914,10 @@
           "url": "https://www.biblegateway.com/passage/?search=1+Samuel+30%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
         },
         {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+30%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
           "translation": "NRSVUE",
           "cites": "Gk",
           "url": "https://www.biblegateway.com/passage/?search=1+Samuel+30%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
@@ -18928,12 +18940,7 @@
       ],
       "notedBy": [],
       "neither": [],
-      "notMentionedBy": [
-        {
-          "translation": "NIV",
-          "url": "https://www.biblegateway.com/passage/?search=1+Samuel+30%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
-        }
-      ],
+      "notMentionedBy": [],
       "preferred": {
         "reading": "variant",
         "witnesses": [
@@ -18943,12 +18950,13 @@
           }
         ],
         "count": {
-          "variantInText": 4,
-          "masoreticInText": 1,
+          "variantInText": 5,
+          "masoreticInText": 0,
           "neither": 0,
           "of": 5,
           "variantTranslations": [
             "ESV",
+            "NIV",
             "NRSVUE",
             "CSB",
             "NET"
@@ -18957,7 +18965,7 @@
       },
       "uhtDecision": null,
       "confidence": "verified",
-      "note": "The Greek adds \"and all\" to the women taken captive at Ziklag; ESV, NRSVUE, CSB and NET print it with notes, and NIV's unnoted \"everyone else\" was counted as the MT, since verse 3 names the sons and daughters.",
+      "note": "The Greek adds \"and all\" to the women taken captive at Ziklag; ESV, NRSVUE, CSB and NET print it with notes saying the Hebrew lacks it, and NIV prints the same plus (\"and everyone else in it\") with none, so it counts with them (wording printed alike is counted alike).",
       "review": {
         "pack": "07",
         "notes": "docs/hebrew-variants/reviews/pack-07.md"
@@ -19134,7 +19142,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (some MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "Ishbaal (\"man of Baal\")",
@@ -19214,7 +19222,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (some MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "Ishbaal (\"man of Baal\")",
@@ -19291,7 +19299,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (some MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "Ishbaal (\"man of Baal\")",
@@ -19368,7 +19376,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (some MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "(and for) Ishbaal (\"man of Baal\")",
@@ -19445,7 +19453,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (some MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "Ishbaal (\"man of Baal\")",
@@ -28441,14 +28449,14 @@
         }
       ],
       "followedBy": [],
-      "notedBy": [],
-      "neither": [
+      "notedBy": [
         {
           "translation": "CSB",
-          "cites": "\"He went … lived … became king\": the Hebrew verbs in the singular (LXX)",
+          "cites": "LXX",
           "url": "https://www.biblegateway.com/passage/?search=1+Kings+11%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
         }
       ],
+      "neither": [],
       "notMentionedBy": [
         {
           "translation": "ESV",
@@ -28475,15 +28483,15 @@
         "reading": "masoretic",
         "count": {
           "variantInText": 0,
-          "masoreticInText": 4,
-          "neither": 1,
+          "masoreticInText": 5,
+          "neither": 0,
           "of": 5,
           "variantTranslations": []
         }
       },
       "uhtDecision": null,
       "confidence": "verified",
-      "note": "The Greek has Rezon himself seize Damascus where the Hebrew has them go to Damascus, settle there and reign (or make him king); CSB keeps the Hebrew's three verbs but puts them in the singular, crediting the LXX, so it is counted as neither (as 1 Samuel 12:3), and the others print \"they\".",
+      "note": "The Greek has Rezon himself seize Damascus where the Hebrew has them go to Damascus, settle there and reign (or make him king); CSB keeps the Hebrew's three verbs but in the singular (\"He went … lived … became king\"), crediting the LXX, which is a change of number in the same person and so counts as the MT with a note (pronoun rule); the others print \"they\". 0 of 5.",
       "review": {
         "pack": "10",
         "notes": "docs/hebrew-variants/reviews/pack-10.md"
@@ -28518,13 +28526,7 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "followedBy": [
-        {
-          "translation": "NRSVUE",
-          "cites": "Gk Syr Vg",
-          "url": "https://www.biblegateway.com/passage/?search=1+Kings+11%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
-        }
-      ],
+      "followedBy": [],
       "notedBy": [
         {
           "translation": "ESV",
@@ -28534,6 +28536,11 @@
         {
           "translation": "NIV",
           "cites": "Septuagint, Vulgate, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+11%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr Vg",
           "url": "https://www.biblegateway.com/passage/?search=1+Kings+11%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
         },
         {
@@ -28557,18 +28564,16 @@
       "preferred": {
         "reading": "masoretic",
         "count": {
-          "variantInText": 1,
-          "masoreticInText": 4,
+          "variantInText": 0,
+          "masoreticInText": 5,
           "neither": 0,
           "of": 5,
-          "variantTranslations": [
-            "NRSVUE"
-          ]
+          "variantTranslations": []
         }
       },
       "uhtDecision": null,
       "confidence": "verified",
-      "note": "The Greek blames Solomon alone, \"he has forsaken me\", where the Hebrew says \"they have forsaken me\"; only NRSVUE prints it, and ESV, NIV, NET and BSB note it.",
+      "note": "The Greek blames Solomon alone, \"he has forsaken me\", where the Hebrew says \"they have forsaken me\"; NRSVUE prints \"he\" and ESV, NIV, NET and BSB note it. \"He\" for \"they\" is a change of number in the same (third) person, so by the pronoun rule NRSVUE counts as the MT, with its note: 0 of 5. The record stays because the notes name a real other text.",
       "review": {
         "pack": "10",
         "notes": "docs/hebrew-variants/reviews/pack-10.md"
@@ -28602,17 +28607,16 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "followedBy": [
-        {
-          "translation": "NRSVUE",
-          "cites": "Gk Syr Vg",
-          "url": "https://www.biblegateway.com/passage/?search=1+Kings+11%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
-        }
-      ],
+      "followedBy": [],
       "notedBy": [
         {
           "translation": "ESV",
           "cites": "Septuagint, Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=1+Kings+11%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr Vg",
           "url": "https://www.biblegateway.com/passage/?search=1+Kings+11%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
         },
         {
@@ -28639,18 +28643,16 @@
       "preferred": {
         "reading": "masoretic",
         "count": {
-          "variantInText": 1,
-          "masoreticInText": 4,
+          "variantInText": 0,
+          "masoreticInText": 5,
           "neither": 0,
           "of": 5,
-          "variantTranslations": [
-            "NRSVUE"
-          ]
+          "variantTranslations": []
         }
       },
       "uhtDecision": null,
       "confidence": "verified",
-      "note": "The verse's second plural, \"they have not walked in my ways\", is also singular in the Greek; NRSVUE prints \"he\", ESV and BSB note both places (\"twice in this verse\"), and the single notes of NIV and NET stand at the first.",
+      "note": "The verse's second plural, \"they have not walked in my ways\", is also singular in the Greek; NRSVUE prints \"he\", and ESV and BSB note both places (\"twice in this verse\"), while the single notes of NIV and NET stand at the first. As at 11:33a, a change of number in the same person counts as the MT (pronoun rule), so NRSVUE is in notedBy: 0 of 5.",
       "review": {
         "pack": "10",
         "notes": "docs/hebrew-variants/reviews/pack-10.md"
@@ -31223,7 +31225,7 @@
         },
         {
           "witness": "G",
-          "sigla": "LXX (other MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "at Gibeon on the mountain of the LORD",
@@ -31773,16 +31775,17 @@
           "translation": "NIV",
           "cites": "Dead Sea Scrolls",
           "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
         }
       ],
       "neither": [],
       "notMentionedBy": [
         {
           "translation": "ESV",
-          "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
-        },
-        {
-          "translation": "NRSVUE",
           "url": "https://www.biblegateway.com/passage/?search=2+Samuel+22%3A36&version=ESV;NIV;NRSVUE;CSB;NET"
         },
         {
@@ -31810,7 +31813,7 @@
       },
       "uhtDecision": null,
       "confidence": "verified",
-      "note": "4QSamᵃ has \"and your help\" (עזרתך) where the Hebrew has \"and your answering\" (ענתך); NIV prints \"your help\" citing the scroll, but NRSVUE and CSB print the same words with no note and NET \"your willingness to help\" (BSB's note gives \"help\" as a sense of the Hebrew; CSB's note is on the Greek \"humility\"), so NIV counts as the MT (the 1 Samuel 23:7 rule) and the count is 0 of 5.",
+      "note": "4QSamᵃ has \"and your help\" (עזרתך) where the Hebrew has \"and your answering\" (ענתך); NIV and NRSVUE print \"your help\" with notes citing the scroll, CSB prints the same words with a note only on the Greek \"humility\", NET has \"your willingness to help\" with no note, and BSB's \"Or\" note gives \"your help\" as a rendering of the Hebrew. \"Help\" is a sense of the Masoretic word that the pack shows, so all five count as the MT (wording printed alike is counted alike), with NIV and NRSVUE noting the scroll: 0 of 5. Counted as a two-against-two split instead, it would be 2 of 5, still masoretic.",
       "review": {
         "pack": "09",
         "notes": "docs/hebrew-variants/reviews/pack-09.md"
@@ -32256,7 +32259,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (other MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "and the commanders of (the army)",
@@ -32418,7 +32421,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (other MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "(the land of) the Hittites, (to) Kadesh",
@@ -32467,7 +32470,7 @@
         "witnesses": [
           {
             "witness": "G",
-            "sigla": "LXX (other MSS)"
+            "sigla": "some LXX manuscripts"
           }
         ],
         "count": {
@@ -32507,7 +32510,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (other MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "and from Dan they went around (to Sidon)",
@@ -32689,7 +32692,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (other MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "and Joab the commander of (the army)",
@@ -32930,7 +32933,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (other MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "on my waist",
@@ -33010,7 +33013,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (other MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "on my feet",
@@ -67565,7 +67568,7 @@
       "readings": [
         {
           "witness": "G",
-          "sigla": "LXX (other MSS)",
+          "sigla": "some LXX manuscripts",
           "text": null,
           "textForm": null,
           "gloss": "(lacks \"to the house of his god\")",
@@ -80560,96 +80563,6 @@
   "dataLicense": "Each reading carries its own `license`. Q readings and their transcriptions quote ETCBC/dss (Abegg) and S readings the CACCHT Samaritan dataset: CC BY-NC 4.0. G readings from Swete (First1KGreek) are CC BY-SA 4.0. These quotations keep their own licences and credits; they are not relicensed under the app's MIT licence, and CC BY-NC and CC BY-SA material is not combined under one licence. A commercial reuser would have to remove the CC BY-NC readings. The pilot's G readings come from the CCAT text and must be replaced from Swete before display.",
   "dropped": [
     {
-      "ref": "1 Samuel 17:8",
-      "reason": "NRSVUE's \"Gk: Meaning of Heb uncertain\" uses the Greek ἐκλέξασθε, \"choose\", to interpret the rare בְּרוּ, which all six render \"choose\": the Greek interprets the same Hebrew. Not recorded: the Greek \"Hebrews\" for \"servants\" and \"against us\", noted by no one. 4QSamᵃ preserves nothing at these words.",
-      "pack": "06"
-    },
-    {
-      "ref": "1 Samuel 20:23",
-      "reason": "The Greek μάρτυς, \"witness\", makes explicit what \"the LORD is between you and me\" implies; CSB prints it with a note, but NIV, NET and BSB also say \"witness\" with no note (as Deuteronomy 21:23, Exodus 23:2). The Hebrew of 20:42 uses the same phrase without \"witness\", and Swete adds μάρτυς there too.",
-      "pack": "06"
-    },
-    {
-      "ref": "1 Samuel 22:22",
-      "reason": "The Greek ἐγώ εἰμι αἴτιος, \"I am responsible\", gives a sense for the obscure סַבֹּתִי, \"I have turned (brought about)\", rather than another word: NIV and BSB print \"responsible\" and ESV \"I have occasioned the death\" with no note, so the notes of NRSVUE, CSB and NET mark no difference of meaning (the Exodus 34:19 rule). Not recorded: the Greek \"Doeg the Syrian\" for \"the Edomite\", noted by no one.",
-      "pack": "07"
-    },
-    {
-      "ref": "1 Samuel 24:10",
-      "reason": "The Greek καὶ ἐφεισάμην, \"and I spared\" (Swete 24:11), and the Hebrew \"and it spared\", with \"my eye\" understood, have the same agent; NIV, NET and BSB print \"I spared / had pity\" with no note, so the notes of ESV, NRSVUE and CSB mark no difference of meaning (the Exodus 34:19 and Joshua 2:4 rules). Not recorded: the Greek \"I did not wish to kill you\" for \"some said to kill you\", noted by no one.",
-      "pack": "07"
-    },
-    {
-      "ref": "2 Samuel 1:6",
-      "reason": "NET leaves out \"who told him\" following the Syriac and one Greek manuscript, which the pack does not have; Swete keeps the phrase (digitized τὸ παιδάριον τὸ αὐτῷ, with the participle lost), the words repeat verse 5, and NIV, CSB and BSB also leave them out with no note (the Judges 13:23 rule).",
-      "pack": "07"
-    },
-    {
-      "ref": "2 Samuel 1:8",
-      "reason": "The Greek καὶ εἶπα \"and I said\" agrees with the Masoretic qere; only the ketiv has \"and he said\", all six print \"I said/answered\", and the app already shows the qere/ketiv.",
-      "pack": "07"
-    },
-    {
-      "ref": "2 Samuel 2:29",
-      "reason": "\"All morning\" (NIV and BSB citing the Greek; ESV, NRSVUE and CSB with no note) is an interpretation of the obscure Hebrew \"the Bithron\"; the Greek ὅλην τὴν παρατείνουσαν, \"the whole stretch\", renders the same word and does not say \"morning\" (the Exodus 34:19 rule). Not recorded: the Greek εἰς δυσμὰς \"westward\" for \"through the Arabah\" and εἰς τὴν παρεμβολήν \"to the camp\" for Mahanaim, noted by no one.",
-      "pack": "07"
-    },
-    {
-      "ref": "2 Samuel 3:18",
-      "reason": "The Greek σώσω, \"I will save\", is what all six print; ESV, NIV, NRSVUE, CSB and BSB do so with no note, rendering the Hebrew הוֹשִׁיעַ in the Lord's own words, so NET's note marks no difference of meaning (the Exodus 34:19 rule).",
-      "pack": "07"
-    },
-    {
-      "ref": "2 Samuel 8:8",
-      "reason": "Tebah (NIV and NET print it; NIV, CSB and BSB credit some Greek manuscripts, which the pack lacks) has the consonants of the Hebrew Betah in another order: a form of the same name, not a different one (Numbers 26:40, Ard/Adar). Swete has a third form, Μασβὰκ, noted by no one, and 4QSamᵃ has the name only in reconstruction.",
-      "pack": "07"
-    },
-    {
-      "ref": "2 Samuel 8:18",
-      "reason": "The Greek αὐλάρχαι, \"court officials\", interprets the Hebrew \"priests\" rather than reading another word; NIV's and BSB's notes give \"chief officials\" as another sense of the Hebrew (\"Or\", \"possibly\"), and only CSB prints it as the Greek reading.",
-      "pack": "07"
-    },
-    {
-      "ref": "2 Samuel 13:25",
-      "reason": "4Q51 reads ויפצר, \"and he pressed\", the Hebrew ויפרץ with two letters in the other order (צר for רץ). ESV and NRSVUE (\"pressed\") and NIV, CSB and BSB (\"urged\") give the Hebrew verb that sense with no note, so the transposed form does not change the meaning (as Tebah/Betah at 2 Samuel 8:8). NET says its \"pressed\" follows the scroll, but that is ESV's and NRSVUE's unnoted wording (2 Samuel 3:18), and Swete's καὶ ἐβιάσατο fits either verb.",
-      "pack": "08"
-    },
-    {
-      "ref": "2 Samuel 15:31",
-      "reason": "4Q51 reads ולדויד, \"and to David\" (the lamed preserved), for the Hebrew וְדָוִד הִגִּיד; it makes explicit what all six translations already read from the Hebrew (\"David was told\"), and Swete's ἀνηγγέλη Δαυείδ is the same. NET says it follows the scroll, but its \"David had been told\" is NIV's unnoted wording, so no difference of meaning reaches the English (as with supplied words at Exodus 23:2).",
-      "pack": "08"
-    },
-    {
-      "ref": "2 Samuel 19:6",
-      "reason": "NET's note that the Lucianic Greek and the Syriac lack \"today\" cannot be placed: the verse has \"today\" three times, NET does not say which, Swete has σήμερον at all three, and NET prints the word. NIV and NRSVUE leave out the second \"today\" and CSB and BSB the third, all with no note, so as at 2 Samuel 1:6 there is no place to record. 4Q51's לו \"if\" agrees with the Masoretic qere, which all six print, so it is not a variant.",
-      "pack": "08"
-    },
-    {
-      "ref": "1 Kings 6:4",
-      "reason": "NRSVUE's note (Greek; meaning of the Hebrew uncertain) stands on \"windows with recessed frames\", the same words ESV prints with no note; the Greek θυρίδας παρακυπτομένας κρυπτάς (Swete 6:9) interprets the rare Hebrew terms, and no translation prints a different text (the Exodus 34:19 rule).",
-      "pack": "10"
-    },
-    {
-      "ref": "1 Kings 6:6",
-      "reason": "ESV and NRSVUE print \"the lowest story\" from the Greek ἡ πλευρὰ ἡ ὑποκάτω (Swete 6:11, \"the lower side\") for the Hebrew \"the lowest structure\", but NIV, CSB and BSB say \"lowest floor/chamber\" with no note and NET's \"bottom floor of the extension\" renders the Hebrew word; the Hebrew \"structure\" carries the same meaning, so the notes mark no difference (the Exodus 34:19 rule).",
-      "pack": "10"
-    },
-    {
-      "ref": "1 Kings 8:7",
-      "reason": "All six say the cherubim spread their wings \"over\" the place of the ark; CSB's note (LXX against the MT's \"toward\") marks a sense the Hebrew אֶל־ can itself carry, and 4QKgs (4Q54) preserves אל מקום with the Hebrew.",
-      "pack": "10"
-    },
-    {
-      "ref": "1 Kings 12:28",
-      "reason": "All six say \"to the people\"; the notes of NRSVUE and BSB (Greek against the Hebrew \"to them\") mark only the pronoun's referent (the Exodus 1:22 rule). The Greek's added \"and he went\" is noted by no one.",
-      "pack": "10"
-    },
-    {
-      "ref": "1 Kings 12:31",
-      "reason": "All six print a plural (temples, houses, shrines on the high places); the Hebrew singular בֵּית בָּמוֹת can be read as a collective, so the notes of NRSVUE and NET citing the Greek plural mark no different text. 6Q4 has בית only in reconstruction.",
-      "pack": "10"
-    },
-    {
       "ref": "1 Kings 21:21",
       "reason": "CSB (and BSB) print \"This is what the LORD says\" before God's words, citing the LXX, but Swete has no such words: the verse is Swete's 1 Kings 20:21 (Swete has chapters 20 and 21 in the other order) and begins ἰδοὺ ἐγὼ ἐπάγω ἐπὶ σὲ κακά. The words only make explicit who is speaking, which the context gives (BSB's note points to verses 17 and 23), and NIV (\"He says\") and NET (\"The Lord says\") supply a speaker with no note (the Judges 16:2 rule). As a record it would have no Greek text.",
       "pack": "11"
@@ -80738,41 +80651,6 @@
       "ref": "1 Chronicles 1:50",
       "reason": "Pai (פָּעִי) and Pau, which NIV prints from Hebrew and some Greek manuscripts (Genesis 36:39 has פָּעוּ in the Masoretic text, a parallel), differ only in yod and vav: a spelling of the same name. Swete has a third form, Φόγωρ.",
       "pack": "11"
-    },
-    {
-      "ref": "2 Samuel 21:20",
-      "reason": "NRSVUE's note marks \"the giants\", its rendering of הָרָפָה \"the Raphah\", which ESV and CSB print with no note (\"giants\", \"the giant\"); Swete's 21:20 has ἐτέχθη τῷ Ῥαφά, \"born to Rapha\", the Hebrew's name, so the Greek is no different text here (the Exodus 34:19 rule). Not recorded: Swete's ἀνὴρ Μαδών, \"a man of Madon\", which reads the ketiv מדין \"stature\" as a name, noted by no one.",
-      "pack": "09"
-    },
-    {
-      "ref": "2 Samuel 21:22",
-      "reason": "As at 21:20: NRSVUE's \"giants\" for \"the Raphah\" is printed by ESV and CSB with no note, and Swete has both ἀπόγονοι τῶν γιγάντων \"descendants of the giants\" and τῷ Ῥαφὰ, a double rendering of the one Hebrew word (the Exodus 34:19 rule).",
-      "pack": "09"
-    },
-    {
-      "ref": "2 Samuel 22:34",
-      "reason": "CSB's note concerns \"my feet\": the Greek τοὺς πόδας μου agrees with the Masoretic qere \"my feet\", which all six print; only the ketiv רגליו \"his feet\" differs (the 2 Samuel 1:8 rule). 4QSamᵃ has the word only in reconstruction.",
-      "pack": "09"
-    },
-    {
-      "ref": "2 Samuel 22:46",
-      "reason": "\"Come trembling\" is printed by all six, by ESV, NRSVUE, CSB and NET with no note, so the notes of NIV and BSB crediting some Greek manuscripts and the Vulgate mark no difference of meaning: the Masoretic וְיַחְגְּרוּ can itself be read so (the 2 Samuel 3:18 rule). No witness text in the data reads another verb: Swete has σθαλοῦσιν (for σφαλοῦσιν, \"they will stumble\"), not \"tremble\", and 4QSamᵃ has the Masoretic verb (לא יחגרו ממסרותם, with \"not\" and \"from their bonds\", noted by no one).",
-      "pack": "09"
-    },
-    {
-      "ref": "2 Samuel 23:18",
-      "reason": "NET follows the Masoretic qere \"the three\", which the Greek ἐν τοῖς τρισίν also has, against the ketiv השלשי; NIV, CSB and BSB print \"the Three\" too. ESV's and NRSVUE's \"thirty\" comes from two Hebrew manuscripts and the Syriac (BSB's note), not from Q, G or S.",
-      "pack": "09"
-    },
-    {
-      "ref": "2 Samuel 23:32",
-      "reason": "CSB's \"son of\" at the end of this verse is the same place as the \"son of Shammah\" that NIV, NRSVUE and NET print at the start of 23:33; it is recorded there (2sam-23-33a), anchored after Jonathan in this verse. BSB's note on Jashen is a name form with no witness.",
-      "pack": "09"
-    },
-    {
-      "ref": "2 Samuel 24:23",
-      "reason": "NIV's \"Your Majesty\" is the vocative reading of the Masoretic הַמֶּלֶךְ, which ESV, NRSVUE and CSB print as \"O king\" or \"Your Majesty\" with no note, so NIV's note (some Hebrew manuscripts and the Septuagint, against \"King Araunah\") marks two readings of the same Hebrew. Swete's τὰ πάντα ἔδωκεν Ὀρνὰ τῷ βασιλεῖ has no word for it at all, which no translation follows; NET's \"the servant of my lord the king\" has no witness in the pack.",
-      "pack": "09"
     },
     {
       "ref": "1 Chronicles 16:3",
@@ -81235,46 +81113,6 @@
       "pack": "25"
     },
     {
-      "ref": "Ezekiel 43:3",
-      "reason": "\"When he came\" (all five; NRSVUE, CSB and NET notes) rests on a few Hebrew manuscripts, Theodotion's version and the Vulgate (CSB, NET, BSB); Swete's Greek has the first person εἰσεπορευόμην, as the Hebrew, and CSB says the LXX reads \"I\", so no Q, G or S text in the data reads \"he\". NRSVUE's other note (\"Gk: Heb Like the vision\") marks only the Greek's lack of the opening \"like the appearance of\", which leaves the comparison the same; ESV, NIV and CSB give the same English with no note. Swete's \"to anoint the city\" and \"the vision of the chariot\" are noted by no one.",
-      "pack": "26"
-    },
-    {
-      "ref": "Ezekiel 43:13",
-      "reason": "ESV, NIV, NRSVUE and BSB print \"the height of the altar\" for גַּב with no note, though each notes Greek readings elsewhere in this pack, so \"height\" is their sense of the Hebrew word (a raised part, \"elevation\"); NET prints the same word saying it follows the LXX, and CSB prints \"base\" and notes the LXX \"height\". The same English is counted the same way: most print \"height\" with no note, so NET's note does not count as following (the pack 09 rule, as Psalm 23:6 and Isaiah 22:3), and with \"height\" a sense of גַּב, Swete's τὸ ὕψος is not another text, since no note names other Hebrew letters (Ezekiel 17:9, 23:24). NRSVUE's \"high\" in \"one cubit high\" (Gk) is a dimension all five supply (Exodus 23:2; NIV and CSB \"deep\", as Swete's βάθους). Uncertain: if \"height\" needs the Greek, ESV, NIV, NRSVUE and NET follow it by the letters rule, 4 of 5, variant.",
-      "pack": "26"
-    },
-    {
-      "ref": "Ezekiel 44:6",
-      "reason": "The Greek's \"the rebellious house\" (πρὸς τὸν οἶκον τὸν παραπικραίνοντα), which ESV and NRSVUE print with notes (\"Hebrew lacks house\") and NET notes, supplies the noun the Hebrew \"to Rebellion\" implies, the house of Israel named in the same line; NIV (\"rebellious Israel\"), CSB (\"the rebellious people\") and BSB supply a people with no note (Exodus 23:2, Judges 16:2). Uncertain: as a record, 2 of 5.",
-      "pack": "26"
-    },
-    {
-      "ref": "Ezekiel 45:13",
-      "reason": "CSB's note (LXX, Vg; MT \"and you are to give\") is on the barley clause, where the Hebrew has the verb \"and you shall give a sixth\" and Swete the noun καὶ τὸ ἕκτον, \"and the sixth\"; the amount is the same, and ESV, NIV, NRSVUE, NET and BSB also print \"a sixth of an ephah\" with no note. Swete's κόρου \"cor\" for the barley \"homer\" is noted by no one.",
-      "pack": "26"
-    },
-    {
-      "ref": "Ezekiel 46:22",
-      "reason": "\"Small courts\" (ESV, NRSVUE, NET) is the Greek's (αὐλὴ μικρὰ) and Syriac's sense of the obscure קְטֻרוֹת; the notes say the meaning of the Hebrew is uncertain and name no other Hebrew word, and NIV, CSB and BSB print \"enclosed courts\" (Jeremiah 13:18).",
-      "pack": "26"
-    },
-    {
-      "ref": "Ezekiel 48:1",
-      "reason": "The Greek's \"as far as\" (ἕως) between \"the east side\" and \"the west (sea)\", which ESV and NRSVUE note, supplies what the Hebrew list implies; NIV, CSB and NET print the same \"to\" with no note (Judges 16:2). Swete's αὐλῆς τοῦ Αἰλάμ for Hazar-enan is noted by no one.",
-      "pack": "26"
-    },
-    {
-      "ref": "Ezekiel 48:34",
-      "reason": "ESV's and NRSVUE's \"three gates\" without \"their\" (one Hebrew manuscript, Syriac, the Greek πύλαι τρεῖς) is how all six print it, NIV, CSB, NET and BSB with no note; the suffix changes no meaning.",
-      "pack": "26"
-    },
-    {
-      "ref": "Daniel 2:43",
-      "reason": "NET's note is on the conjunction before \"as you saw\": the qere ודי (with most Hebrew manuscripts, the LXX, the Vulgate, and 4Q112's preserved ודי) against the ketiv די; a conjunction changes no meaning, and qere readings stay out (2 Kings 19:31). BSB's note (\"Aramaic the seed of men\") is a literal rendering.",
-      "pack": "26"
-    },
-    {
       "ref": "Hosea 5:11",
       "reason": "NRSVUE's \"vanity\" is the Greek's sense (ὀπίσω τῶν ματαίων) for the obscure צָו; its note only says the meaning of the Hebrew is uncertain and names no other Hebrew, and the Greek shows no other letters, so it is not a different text (Psalm 37:35, Ezekiel 21:15). NIV's \"idols\", CSB's \"what is worthless\" and NET's and BSB's \"worthless idols\" are senses given with no witness note. Swete's active \"Ephraim oppressed his adversary, trampled judgment\" is printed by no one, and NET's notes are on the sense of the participles. Uncertain: if the Greek were taken to read another word, NRSVUE, NIV, CSB and NET would make it 4 of 5.",
       "pack": "27"
@@ -81425,6 +81263,36 @@
       "pack": "03"
     },
     {
+      "ref": "Ruth 3:14",
+      "reason": "CSB prints \"a woman\" for \"the woman\" citing the LXX (anarthrous γυνή), but NIV, NET and BSB also print \"a woman\" with no note, so the note marks no difference of meaning (the Exodus 34:19 rule); the woman is Ruth either way. 2Q17 preserves יודע כי באה הגרן, with no word for \"the woman\", which no translation notes; the Greek \"Boaz said\" only names the speaker.",
+      "pack": "05"
+    },
+    {
+      "ref": "1 Samuel 1:20",
+      "reason": "NET follows the Greek order (\"she conceived, and at the time of days she bore a son\") for the Hebrew \"at the turn of the days Hannah conceived and bore a son\": the same events in another order (the Judges 18:17 rule), and the others' \"in due time … conceived and bore\" fits both. The Greek's lack of \"Hannah\" and its \"Lord God of hosts\" are noted by no one.",
+      "pack": "05"
+    },
+    {
+      "ref": "Deuteronomy 1:7",
+      "reason": "NRSVUE's note marks only the conjunction before \"the Negeb\": 4QDeutʰ (4Q35, preserved בנגב) and the Samaritan read \"in the Negeb\" where the Hebrew has \"and in the Negeb\", in a list of regions whose items stay the same; NRSVUE's list with commas is ordinary English for the Hebrew, as NIV's and CSB's unnoted lists show, so the note marks no difference of meaning (as Judges 18:17 and the conjunction drops at 1 Chronicles 5:24). NET's note on \"rift valley\" names no witness.",
+      "pack": "31"
+    },
+    {
+      "ref": "Judges 16:14",
+      "reason": "The plus that ESV, NIV, NRSVUE, NET and BSB print (\"So while he slept, Delilah took the seven locks … into the web\") is already recorded as judg-16-13 (Judges 16:13–14, ending at beforeWordId 07tji); CSB prints the Hebrew. Not recorded: the Greek's \"into the wall\" after \"with the pin\" and \"from the wall\" at the end, which NET's note calls an interpretive addition and no one prints.",
+      "pack": "31"
+    },
+    {
+      "ref": "1 Samuel 5:9",
+      "reason": "NRSVUE's \"to Gath\" (4QSamᵃ גתה, preserved: אחרי סבו גתה) names the destination given in 5:8, where pack 05 left NRSVUE's same plus unrecorded as repeating the destination the Hebrew has named (1sam-5-8 note); CSB also supplies \"the city of Gath\" with no note. NIV's \"Or with tumors in the groin (see Septuagint)\" gives a sense for עפלים, not another text, and the Greek plus about the Gittites making seats is noted by no one.",
+      "pack": "31"
+    },
+    {
+      "ref": "1 Samuel 11:1",
+      "reason": "\"About a month later\" (NRSVUE, with CSB's, NET's and BSB's notes) is already recorded as 1sam-10-27-month (1 Samuel 10:27–11:1), and the Nahash paragraph in NIV's and NET's notes as 1sam-10-27-nahash. Not recorded: 4QSamᵃ's \"Nahash, king of [the Ammonites]\" (only a damaged מ preserved) and Swete's \"Nahash the Ammonite\" in the men's address, noted by no one.",
+      "pack": "31"
+    },
+    {
       "ref": "Joshua 2:4",
       "reason": "The Greek αὐτούς, \"them\", refers to the same two men as the Hebrew singular suffix (\"him\", i.e. each of them); ESV, NIV, CSB and BSB also say \"hidden them\" with no note, so NRSVUE's \"hid them\" marks no difference of meaning (cf. Genesis 21:7). XJoshua has the word only in reconstruction.",
       "pack": "04"
@@ -81465,34 +81333,169 @@
       "pack": "04"
     },
     {
-      "ref": "Ruth 3:14",
-      "reason": "CSB prints \"a woman\" for \"the woman\" citing the LXX (anarthrous γυνή), but NIV, NET and BSB also print \"a woman\" with no note, so the note marks no difference of meaning (the Exodus 34:19 rule); the woman is Ruth either way. 2Q17 preserves יודע כי באה הגרן, with no word for \"the woman\", which no translation notes; the Greek \"Boaz said\" only names the speaker.",
-      "pack": "05"
+      "ref": "1 Samuel 17:8",
+      "reason": "NRSVUE's \"Gk: Meaning of Heb uncertain\" uses the Greek ἐκλέξασθε, \"choose\", to interpret the rare בְּרוּ, which all six render \"choose\": the Greek interprets the same Hebrew. Not recorded: the Greek \"Hebrews\" for \"servants\" and \"against us\", noted by no one. 4QSamᵃ preserves nothing at these words.",
+      "pack": "06"
     },
     {
-      "ref": "1 Samuel 1:20",
-      "reason": "NET follows the Greek order (\"she conceived, and at the time of days she bore a son\") for the Hebrew \"at the turn of the days Hannah conceived and bore a son\": the same events in another order (the Judges 18:17 rule), and the others' \"in due time … conceived and bore\" fits both. The Greek's lack of \"Hannah\" and its \"Lord God of hosts\" are noted by no one.",
-      "pack": "05"
+      "ref": "1 Samuel 20:23",
+      "reason": "The Greek μάρτυς, \"witness\", makes explicit what \"the LORD is between you and me\" implies; CSB prints it with a note, but NIV, NET and BSB also say \"witness\" with no note (as Deuteronomy 21:23, Exodus 23:2). The Hebrew of 20:42 uses the same phrase without \"witness\", and Swete adds μάρτυς there too.",
+      "pack": "06"
     },
     {
-      "ref": "Deuteronomy 1:7",
-      "reason": "NRSVUE's note marks only the conjunction before \"the Negeb\": 4QDeutʰ (4Q35, preserved בנגב) and the Samaritan read \"in the Negeb\" where the Hebrew has \"and in the Negeb\", in a list of regions whose items stay the same; NRSVUE's list with commas is ordinary English for the Hebrew, as NIV's and CSB's unnoted lists show, so the note marks no difference of meaning (as Judges 18:17 and the conjunction drops at 1 Chronicles 5:24). NET's note on \"rift valley\" names no witness.",
-      "pack": "31"
+      "ref": "1 Samuel 22:22",
+      "reason": "The Greek ἐγώ εἰμι αἴτιος, \"I am responsible\", gives a sense for the obscure סַבֹּתִי, \"I have turned (brought about)\", rather than another word: NIV and BSB print \"responsible\" and ESV \"I have occasioned the death\" with no note, so the notes of NRSVUE, CSB and NET mark no difference of meaning (the Exodus 34:19 rule). Not recorded: the Greek \"Doeg the Syrian\" for \"the Edomite\", noted by no one.",
+      "pack": "07"
     },
     {
-      "ref": "Judges 16:14",
-      "reason": "The plus that ESV, NIV, NRSVUE, NET and BSB print (\"So while he slept, Delilah took the seven locks … into the web\") is already recorded as judg-16-13 (Judges 16:13–14, ending at beforeWordId 07tji); CSB prints the Hebrew. Not recorded: the Greek's \"into the wall\" after \"with the pin\" and \"from the wall\" at the end, which NET's note calls an interpretive addition and no one prints.",
-      "pack": "31"
+      "ref": "1 Samuel 24:10",
+      "reason": "The Greek καὶ ἐφεισάμην, \"and I spared\" (Swete 24:11), and the Hebrew \"and it spared\", with \"my eye\" understood, have the same agent; NIV, NET and BSB print \"I spared / had pity\" with no note, so the notes of ESV, NRSVUE and CSB mark no difference of meaning (the Exodus 34:19 and Joshua 2:4 rules). Not recorded: the Greek \"I did not wish to kill you\" for \"some said to kill you\", noted by no one.",
+      "pack": "07"
     },
     {
-      "ref": "1 Samuel 5:9",
-      "reason": "NRSVUE's \"to Gath\" (4QSamᵃ גתה, preserved: אחרי סבו גתה) names the destination given in 5:8, where pack 05 left NRSVUE's same plus unrecorded as repeating the destination the Hebrew has named (1sam-5-8 note); CSB also supplies \"the city of Gath\" with no note. NIV's \"Or with tumors in the groin (see Septuagint)\" gives a sense for עפלים, not another text, and the Greek plus about the Gittites making seats is noted by no one.",
-      "pack": "31"
+      "ref": "2 Samuel 1:6",
+      "reason": "NET leaves out \"who told him\" following the Syriac and one Greek manuscript, which the pack does not have; Swete keeps the phrase (digitized τὸ παιδάριον τὸ αὐτῷ, with the participle lost), the words repeat verse 5, and NIV, CSB and BSB also leave them out with no note (the Judges 13:23 rule).",
+      "pack": "07"
     },
     {
-      "ref": "1 Samuel 11:1",
-      "reason": "\"About a month later\" (NRSVUE, with CSB's, NET's and BSB's notes) is already recorded as 1sam-10-27-month (1 Samuel 10:27–11:1), and the Nahash paragraph in NIV's and NET's notes as 1sam-10-27-nahash. Not recorded: 4QSamᵃ's \"Nahash, king of [the Ammonites]\" (only a damaged מ preserved) and Swete's \"Nahash the Ammonite\" in the men's address, noted by no one.",
-      "pack": "31"
+      "ref": "2 Samuel 1:8",
+      "reason": "The Greek καὶ εἶπα \"and I said\" agrees with the Masoretic qere; only the ketiv has \"and he said\", all six print \"I said/answered\", and the app already shows the qere/ketiv.",
+      "pack": "07"
+    },
+    {
+      "ref": "2 Samuel 2:29",
+      "reason": "\"All morning\" (NIV and BSB citing the Greek; ESV, NRSVUE and CSB with no note) is an interpretation of the obscure Hebrew \"the Bithron\"; the Greek ὅλην τὴν παρατείνουσαν, \"the whole stretch\", renders the same word and does not say \"morning\" (the Exodus 34:19 rule). Not recorded: the Greek εἰς δυσμὰς \"westward\" for \"through the Arabah\" and εἰς τὴν παρεμβολήν \"to the camp\" for Mahanaim, noted by no one.",
+      "pack": "07"
+    },
+    {
+      "ref": "2 Samuel 3:18",
+      "reason": "The Greek σώσω, \"I will save\", is what all six print; ESV, NIV, NRSVUE, CSB and BSB do so with no note, rendering the Hebrew הוֹשִׁיעַ in the Lord's own words, so NET's note marks no difference of meaning (the Exodus 34:19 rule).",
+      "pack": "07"
+    },
+    {
+      "ref": "2 Samuel 8:8",
+      "reason": "Tebah (NIV and NET print it; NIV, CSB and BSB credit some Greek manuscripts, which the pack lacks) has the consonants of the Hebrew Betah in another order: a form of the same name, not a different one (Numbers 26:40, Ard/Adar). Swete has a third form, Μασβὰκ, noted by no one, and 4QSamᵃ has the name only in reconstruction.",
+      "pack": "07"
+    },
+    {
+      "ref": "2 Samuel 8:18",
+      "reason": "The Greek αὐλάρχαι, \"court officials\", interprets the Hebrew \"priests\" rather than reading another word; NIV's and BSB's notes give \"chief officials\" as another sense of the Hebrew (\"Or\", \"possibly\"), and only CSB prints it as the Greek reading.",
+      "pack": "07"
+    },
+    {
+      "ref": "2 Samuel 13:25",
+      "reason": "4Q51 reads ויפצר, \"and he pressed\", the Hebrew ויפרץ with two letters in the other order (צר for רץ). ESV and NRSVUE (\"pressed\") and NIV, CSB and BSB (\"urged\") give the Hebrew verb that sense with no note, so the transposed form does not change the meaning (as Tebah/Betah at 2 Samuel 8:8). NET says its \"pressed\" follows the scroll, but that is ESV's and NRSVUE's unnoted wording (2 Samuel 3:18), and Swete's καὶ ἐβιάσατο fits either verb.",
+      "pack": "08"
+    },
+    {
+      "ref": "2 Samuel 15:31",
+      "reason": "4Q51 reads ולדויד, \"and to David\" (the lamed preserved), for the Hebrew וְדָוִד הִגִּיד; it makes explicit what all six translations already read from the Hebrew (\"David was told\"), and Swete's ἀνηγγέλη Δαυείδ is the same. NET says it follows the scroll, but its \"David had been told\" is NIV's unnoted wording, so no difference of meaning reaches the English (as with supplied words at Exodus 23:2).",
+      "pack": "08"
+    },
+    {
+      "ref": "2 Samuel 19:6",
+      "reason": "NET's note that the Lucianic Greek and the Syriac lack \"today\" cannot be placed: the verse has \"today\" three times, NET does not say which, Swete has σήμερον at all three, and NET prints the word. NIV and NRSVUE leave out the second \"today\" and CSB and BSB the third, all with no note, so as at 2 Samuel 1:6 there is no place to record. 4Q51's לו \"if\" agrees with the Masoretic qere, which all six print, so it is not a variant.",
+      "pack": "08"
+    },
+    {
+      "ref": "2 Samuel 21:20",
+      "reason": "NRSVUE's note marks \"the giants\", its rendering of הָרָפָה \"the Raphah\", which ESV and CSB print with no note (\"giants\", \"the giant\"); Swete's 21:20 has ἐτέχθη τῷ Ῥαφά, \"born to Rapha\", the Hebrew's name, so the Greek is no different text here (the Exodus 34:19 rule). Not recorded: Swete's ἀνὴρ Μαδών, \"a man of Madon\", which reads the ketiv מדין \"stature\" as a name, noted by no one.",
+      "pack": "09"
+    },
+    {
+      "ref": "2 Samuel 21:22",
+      "reason": "As at 21:20: NRSVUE's \"giants\" for \"the Raphah\" is printed by ESV and CSB with no note, and Swete has both ἀπόγονοι τῶν γιγάντων \"descendants of the giants\" and τῷ Ῥαφὰ, a double rendering of the one Hebrew word (the Exodus 34:19 rule).",
+      "pack": "09"
+    },
+    {
+      "ref": "2 Samuel 22:34",
+      "reason": "CSB's note concerns \"my feet\": the Greek τοὺς πόδας μου agrees with the Masoretic qere \"my feet\", which all six print; only the ketiv רגליו \"his feet\" differs (the 2 Samuel 1:8 rule). 4QSamᵃ has the word only in reconstruction.",
+      "pack": "09"
+    },
+    {
+      "ref": "2 Samuel 22:46",
+      "reason": "\"Come trembling\" is printed by all six, by ESV, NRSVUE, CSB and NET with no note, so the notes of NIV and BSB crediting some Greek manuscripts and the Vulgate mark no difference of meaning: the Masoretic וְיַחְגְּרוּ can itself be read so (the 2 Samuel 3:18 rule). No witness text in the data reads another verb: Swete has σθαλοῦσιν (for σφαλοῦσιν, \"they will stumble\"), not \"tremble\", and 4QSamᵃ has the Masoretic verb (לא יחגרו ממסרותם, with \"not\" and \"from their bonds\", noted by no one).",
+      "pack": "09"
+    },
+    {
+      "ref": "2 Samuel 23:18",
+      "reason": "NET follows the Masoretic qere \"the three\", which the Greek ἐν τοῖς τρισίν also has, against the ketiv השלשי; NIV, CSB and BSB print \"the Three\" too. ESV's and NRSVUE's \"thirty\" comes from two Hebrew manuscripts and the Syriac (BSB's note), not from Q, G or S.",
+      "pack": "09"
+    },
+    {
+      "ref": "2 Samuel 23:32",
+      "reason": "CSB's \"son of\" at the end of this verse is the same place as the \"son of Shammah\" that NIV, NRSVUE and NET print at the start of 23:33; it is recorded there (2sam-23-33a), anchored after Jonathan in this verse. BSB's note on Jashen is a name form with no witness.",
+      "pack": "09"
+    },
+    {
+      "ref": "2 Samuel 24:23",
+      "reason": "NIV's \"Your Majesty\" is the vocative reading of the Masoretic הַמֶּלֶךְ, which ESV, NRSVUE and CSB print as \"O king\" or \"Your Majesty\" with no note, so NIV's note (some Hebrew manuscripts and the Septuagint, against \"King Araunah\") marks two readings of the same Hebrew. Swete's τὰ πάντα ἔδωκεν Ὀρνὰ τῷ βασιλεῖ has no word for it at all, which no translation follows; NET's \"the servant of my lord the king\" has no witness in the pack.",
+      "pack": "09"
+    },
+    {
+      "ref": "1 Kings 6:4",
+      "reason": "NRSVUE's note (Greek; meaning of the Hebrew uncertain) stands on \"windows with recessed frames\", the same words ESV prints with no note; the Greek θυρίδας παρακυπτομένας κρυπτάς (Swete 6:9) interprets the rare Hebrew terms, and no translation prints a different text (the Exodus 34:19 rule).",
+      "pack": "10"
+    },
+    {
+      "ref": "1 Kings 6:6",
+      "reason": "ESV and NRSVUE print \"the lowest story\" from the Greek ἡ πλευρὰ ἡ ὑποκάτω (Swete 6:11, \"the lower side\") for the Hebrew \"the lowest structure\", but NIV, CSB and BSB say \"lowest floor/chamber\" with no note and NET's \"bottom floor of the extension\" renders the Hebrew word; the Hebrew \"structure\" carries the same meaning, so the notes mark no difference (the Exodus 34:19 rule).",
+      "pack": "10"
+    },
+    {
+      "ref": "1 Kings 8:7",
+      "reason": "All six say the cherubim spread their wings \"over\" the place of the ark; CSB's note (LXX against the MT's \"toward\") marks a sense the Hebrew אֶל־ can itself carry, and 4QKgs (4Q54) preserves אל מקום with the Hebrew.",
+      "pack": "10"
+    },
+    {
+      "ref": "1 Kings 12:28",
+      "reason": "All six say \"to the people\"; the notes of NRSVUE and BSB (Greek against the Hebrew \"to them\") mark only the pronoun's referent (the Exodus 1:22 rule). The Greek's added \"and he went\" is noted by no one.",
+      "pack": "10"
+    },
+    {
+      "ref": "1 Kings 12:31",
+      "reason": "All six print a plural (temples, houses, shrines on the high places); the Hebrew singular בֵּית בָּמוֹת can be read as a collective, so the notes of NRSVUE and NET citing the Greek plural mark no different text. 6Q4 has בית only in reconstruction.",
+      "pack": "10"
+    },
+    {
+      "ref": "Ezekiel 43:3",
+      "reason": "\"When he came\" (all five; NRSVUE, CSB and NET notes) rests on a few Hebrew manuscripts, Theodotion's version and the Vulgate (CSB, NET, BSB); Swete's Greek has the first person εἰσεπορευόμην, as the Hebrew, and CSB says the LXX reads \"I\", so no Q, G or S text in the data reads \"he\". NRSVUE's other note (\"Gk: Heb Like the vision\") marks only the Greek's lack of the opening \"like the appearance of\", which leaves the comparison the same; ESV, NIV and CSB give the same English with no note. Swete's \"to anoint the city\" and \"the vision of the chariot\" are noted by no one.",
+      "pack": "26"
+    },
+    {
+      "ref": "Ezekiel 43:13",
+      "reason": "ESV, NIV, NRSVUE and BSB print \"the height of the altar\" for גַּב with no note, though each notes Greek readings elsewhere in this pack, so \"height\" is their sense of the Hebrew word (a raised part, \"elevation\"); NET prints the same word saying it follows the LXX, and CSB prints \"base\" and notes the LXX \"height\". The same English is counted the same way: most print \"height\" with no note, so NET's note does not count as following (the pack 09 rule, as Psalm 23:6 and Isaiah 22:3), and with \"height\" a sense of גַּב, Swete's τὸ ὕψος is not another text, since no note names other Hebrew letters (Ezekiel 17:9, 23:24). NRSVUE's \"high\" in \"one cubit high\" (Gk) is a dimension all five supply (Exodus 23:2; NIV and CSB \"deep\", as Swete's βάθους). Uncertain: if \"height\" needs the Greek, ESV, NIV, NRSVUE and NET follow it by the letters rule, 4 of 5, variant.",
+      "pack": "26"
+    },
+    {
+      "ref": "Ezekiel 44:6",
+      "reason": "The Greek's \"the rebellious house\" (πρὸς τὸν οἶκον τὸν παραπικραίνοντα), which ESV and NRSVUE print with notes (\"Hebrew lacks house\") and NET notes, supplies the noun the Hebrew \"to Rebellion\" implies, the house of Israel named in the same line; NIV (\"rebellious Israel\"), CSB (\"the rebellious people\") and BSB supply a people with no note (Exodus 23:2, Judges 16:2). Uncertain: as a record, 2 of 5.",
+      "pack": "26"
+    },
+    {
+      "ref": "Ezekiel 45:13",
+      "reason": "CSB's note (LXX, Vg; MT \"and you are to give\") is on the barley clause, where the Hebrew has the verb \"and you shall give a sixth\" and Swete the noun καὶ τὸ ἕκτον, \"and the sixth\"; the amount is the same, and ESV, NIV, NRSVUE, NET and BSB also print \"a sixth of an ephah\" with no note. Swete's κόρου \"cor\" for the barley \"homer\" is noted by no one.",
+      "pack": "26"
+    },
+    {
+      "ref": "Ezekiel 46:22",
+      "reason": "\"Small courts\" (ESV, NRSVUE, NET) is the Greek's (αὐλὴ μικρὰ) and Syriac's sense of the obscure קְטֻרוֹת; the notes say the meaning of the Hebrew is uncertain and name no other Hebrew word, and NIV, CSB and BSB print \"enclosed courts\" (Jeremiah 13:18).",
+      "pack": "26"
+    },
+    {
+      "ref": "Ezekiel 48:1",
+      "reason": "The Greek's \"as far as\" (ἕως) between \"the east side\" and \"the west (sea)\", which ESV and NRSVUE note, supplies what the Hebrew list implies; NIV, CSB and NET print the same \"to\" with no note (Judges 16:2). Swete's αὐλῆς τοῦ Αἰλάμ for Hazar-enan is noted by no one.",
+      "pack": "26"
+    },
+    {
+      "ref": "Ezekiel 48:34",
+      "reason": "ESV's and NRSVUE's \"three gates\" without \"their\" (one Hebrew manuscript, Syriac, the Greek πύλαι τρεῖς) is how all six print it, NIV, CSB, NET and BSB with no note; the suffix changes no meaning.",
+      "pack": "26"
+    },
+    {
+      "ref": "Daniel 2:43",
+      "reason": "NET's note is on the conjunction before \"as you saw\": the qere ודי (with most Hebrew manuscripts, the LXX, the Vulgate, and 4Q112's preserved ודי) against the ketiv די; a conjunction changes no meaning, and qere readings stay out (2 Kings 19:31). BSB's note (\"Aramaic the seed of men\") is a literal rendering.",
+      "pack": "26"
     }
   ]
 }

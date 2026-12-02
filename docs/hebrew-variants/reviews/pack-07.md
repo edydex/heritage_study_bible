@@ -50,3 +50,10 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
 - **1sam-22-14 (1 Samuel 22:14)**: wordIds narrowed from וְסָר אֶל־ to וְסָר. The Greek καὶ ἄρχων replaces only that word, and it has παντὸς "all" for אֶל־, which no translation follows, so the textNote now says this. The letters rule was checked and kept: unnoted "captain/leader" cannot come from the Hebrew verb, so the count stays 4 of 5 (variant). The gloss and note were adjusted.
 - **Checked, no change**: the five Ishbaal records (2 Samuel 2:8, 2:10, 2:12, 2:15, 3:8) are treated alike. Each is kept under the names rule (בעל for בשת), with G text null because Swete has Ish-bosheth (Mephibosheth at 3:8), NRSVUE only, masoretic, partly verified, as Judges 1:16a "Hobab" in pack 04. 2 Samuel 8:3 "Euphrates" is the Masoretic qere, which the app shows separately, so it is not a Q/G/S variant. 2 Samuel 6:5 stays as two records because the translations split between "might" and "songs". The drops of 2 Samuel 1:6, 1:8, 2:29 and 8:18 stand.
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- 1sam-24-10 (1 Samuel 24:10): the sweep proposed restoring it as a record under the pronoun rule; kept dropped at merge. "And it (my eye) spared you" and "I spared you" have the same agent, and ordinary English gives the first person from the Hebrew idiom; the pronoun rule counts a change of person only where the Hebrew cannot give the English.
+- 1sam-30-2: NIV moved from notMentionedBy to followedBy. Its unnoted "and everyone else in it" is the plus that ESV, NRSVUE, CSB and NET print with notes saying the Hebrew lacks it, so it is not a word the Hebrew supplies (wording printed alike is counted alike, pack 09 rule, as 2 Samuel 23:20). Now 5 of 5 (was 4), variant as before; note rewritten.
+- Greek sigla "LXX (other MSS)" and "LXX (some MSS)" changed to the layer's one form, "some LXX manuscripts" (5 places); no count changes.
+No other changes.

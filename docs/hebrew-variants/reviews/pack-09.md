@@ -59,3 +59,9 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
   - 1 Kings 2:5's "avenging" stays unrecorded: Swete's ἔταξεν is the Hebrew's verb, and NRSVUE, CSB and BSB print "retaliating/avenge" with no note.
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- 2sam-22-36: NRSVUE moved from notMentionedBy to notedBy (cites "Q ms"). The second crawl shows its note "Q ms: MT your answering" at this word, which the first crawl had dropped (new-notes rule). Its "your help" is the wording NIV prints with a scroll note, CSB with a note only on the Greek "humility", and NET as "your willingness to help" with none, and BSB's "Or" note gives "your help" as a rendering of the Hebrew; since the pack shows "help" as a sense of the Masoretic word, all five still count as the MT (wording printed alike is counted alike). Still 0 of 5, masoretic; note rewritten. 2sam-22-33a and 2sam-22-33b are unchanged: NRSVUE's "Q ms Gk Syr Vg: MT God is my strong refuge" belongs to 22:33a ("my refuge"), where NRSVUE already counts as following with those cites, and not to 22:33b ("he set free"), where NRSVUE's "has opened wide my path" has no note.
+- Greek sigla "LXX (other MSS)" and "LXX (some MSS)" changed to the layer's one form, "some LXX manuscripts" (8 places); no count changes.
+No other changes.

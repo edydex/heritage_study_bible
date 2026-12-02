@@ -59,4 +59,5 @@ No other changes.
 ## Sweep for the rules settled after this pack
 
 - judg-19-2: NET moved from notMentionedBy to followedBy. Its unnoted "got angry" is NRSVUE's noted "became angry with him"; one noted against one unnoted does not decide, and judged by its own wording the Hebrew verb cannot give it, because a sense of the Masoretic word counts only when the pack shows it (pack 09 rule as restated, Hosea 13:10). Now 2 of 5, still masoretic; note rewritten.
+- Greek sigla "LXX (other MSS)" and "LXX (some MSS)" changed to the layer's one form, "some LXX manuscripts" (7 places); no count changes.
 No other changes.

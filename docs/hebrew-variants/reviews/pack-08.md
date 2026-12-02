@@ -63,3 +63,7 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
 
 No other changes.
 - **2 Samuel 15:8** (added at merge): the note now says 4QSamᶜ (4Q53) agrees with the Masoretic text; verse 9 follows the divine name on the same preserved line, with no "in Hebron".
+
+## Sweep for the rules settled after this pack
+
+No other changes.

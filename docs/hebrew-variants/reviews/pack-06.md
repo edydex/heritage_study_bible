@@ -63,3 +63,10 @@ Same method as pack 01. Records: `scripts/original-languages/hebrew-variants.jso
     - NET's 13:5 plus, which repeats the verse and is not in Swete
 
 No other changes.
+
+## Sweep for the rules settled after this pack
+
+- 1sam-15-18: NIV, CSB and BSB moved from notMentionedBy to followedBy. Their unnoted "until you have wiped out/annihilated them" prints the second person for the Hebrew third person plural suffix ("until they have consumed them"), which NET's note names (pronoun rule: a change of person counts with or without a note). Now 3 of 5, so **preferred changes from masoretic to variant** (G, LXX); confidence raised to verified; note rewritten.
+- 1sam-13-5a: G sigla changed from "LXX (Lucianic recension)" to "some LXX manuscripts" in the reading and in preferred.witnesses, the form the layer settled on in packs 10–11 for Greek manuscripts outside the pack (as 2 Samuel 10:18 and 15:7 in pack 08); the textNote still names the Lucianic Greek. Counts unchanged (3 of 5, variant).
+- 1sam-17-12: the same sigla change (reading and preferred.witnesses); the textNote still names the Lucianic recension. Counts unchanged (3 of 5, variant).
+No other changes.
