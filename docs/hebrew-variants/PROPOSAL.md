@@ -344,6 +344,9 @@ Later packs, with the places where most of the five print the other reading
 - **Pack 18, Psalm 71 to Proverbs 1:** 33 records, 2 dropped; 6 places, among
   them 145:12 (two places, "your" for "his", all five) and 144:2 ("peoples",
   11QPsᵃ).
+- **Pack 19, Proverbs 3–28:** 27 records, 6 dropped; 4 places: 7:22 (the Greek
+  "stag" for "fool", all five), 13:11, 13:15 and 21:6. Greek Proverbs
+  paraphrases freely; its own wording for the same Hebrew is not recorded.
 
 ## Re-sourcing the Q and S readings (1 December 2026)
 
