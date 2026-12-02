@@ -347,6 +347,14 @@ Later packs, with the places where most of the five print the other reading
 - **Pack 19, Proverbs 3–28:** 27 records, 6 dropped; 4 places: 7:22 (the Greek
   "stag" for "fool", all five), 13:11, 13:15 and 21:6. Greek Proverbs
   paraphrases freely; its own wording for the same Hebrew is not recorded.
+- **Pack 22, Jeremiah 11–33:** 29 records, 5 dropped; 14 places, among them
+  22:23 ("groan"), 23:33 and 32:12 ("cousin", all five). Greek Jeremiah has
+  another chapter order; each record names its Swete verse.
+- **Data fixes (2 December 2026):** the Swete index had lost text after
+  self-closing `<note/>` tags (100 verses recovered, 63 of them in Jeremiah;
+  no merged record depended on them) and had read an English file for Isaiah.
+  NRSVUE's lower-case "Q ms" footnotes had been dropped by the first crawl; a
+  second crawl keeps every footnote, and the places it adds go into extra packs.
 
 ## Re-sourcing the Q and S readings (1 December 2026)
 
