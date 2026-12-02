@@ -364,6 +364,10 @@ Later packs, with the places where most of the five print the other reading
   them Jeremiah 49:1 and 49:3 ("Milcom", the Ammonite god, for "their king") and
   38:23 ("will be burned": the Greek passive leaves out the king's own part), all
   five. Memphis for Noph is the same city and is not recorded.
+- **Pack 24, Ezekiel 5–29:** 32 records, 6 dropped; 10 places, among them 5:15
+  ("you shall be", 11QEzek and the Greek), 7:24 ("their holy places"), 8:2 ("a
+  man" for "fire") and 29:7 ("crushed"), all five. A Greek guess at an obscure
+  Hebrew word, with no other letters behind it, is not recorded (21:15, 23:24).
 - **Data fixes (2 December 2026):** the Swete index had lost text after
   self-closing `<note/>` tags (100 verses recovered, 63 of them in Jeremiah;
   no merged record depended on them) and had read an English file for Isaiah.

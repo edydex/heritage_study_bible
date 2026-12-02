@@ -309,19 +309,19 @@
     }
   ],
   "counts": {
-    "G reading text not read": 153,
-    "G reading text recorded": 492,
-    "Greek-only cases": 533,
+    "G reading text not read": 160,
+    "G reading text recorded": 517,
+    "Greek-only cases": 563,
     "Q reading text not read": 11,
-    "Q reading text recorded": 95,
+    "Q reading text recorded": 97,
     "S reading text recorded": 46,
-    "cases with G": 639,
-    "cases with Q": 105,
+    "cases with G": 671,
+    "cases with Q": 107,
     "cases with S": 46,
-    "confidence partly verified": 216,
-    "confidence verified": 458,
-    "dropped verses": 154,
-    "entries": 674,
+    "confidence partly verified": 224,
+    "confidence verified": 482,
+    "dropped verses": 160,
+    "entries": 706,
     "from pack 01": 24,
     "from pack 02": 26,
     "from pack 03": 32,
@@ -345,12 +345,13 @@
     "from pack 21": 31,
     "from pack 22": 29,
     "from pack 23": 27,
+    "from pack 24": 32,
     "from pilot": 36,
-    "preferred masoretic": 452,
-    "preferred variant": 221,
-    "toggleable variants": 673,
-    "witness set G": 533,
-    "witness set G+Q": 68,
+    "preferred masoretic": 474,
+    "preferred variant": 231,
+    "toggleable variants": 705,
+    "witness set G": 563,
+    "witness set G+Q": 70,
     "witness set G+Q+S": 10,
     "witness set G+S": 28,
     "witness set Q": 27,
@@ -60566,6 +60567,2729 @@
         "pack": "23",
         "notes": "docs/hebrew-variants/reviews/pack-23.md"
       }
+    },
+    {
+      "id": "ezek-5-15a",
+      "ref": "Ezekiel 5:15",
+      "osisRef": "Ezek.5.15",
+      "kind": "substitution",
+      "wordIds": [
+        "265Xt"
+      ],
+      "masoretic": {
+        "text": "וְֽהָ֨יְתָ֜ה",
+        "gloss": "and it (she) shall be",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "11QEzek (11Q4)",
+          "text": "והית",
+          "textForm": "transcription",
+          "gloss": "and you shall be",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "11Q4",
+            "fragment": "f3b+6",
+            "lines": [
+              5
+            ],
+            "transcription": "והית",
+            "preserved": "all"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ ἔσῃ",
+          "textForm": "edition",
+          "gloss": "and you shall be",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 5:15",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Dead Sea Scroll, Septuagint, Syriac, Vulgate, Targum",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+5%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+5%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms Gk Syr Vg Tg",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+5%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "DSS, LXX, Syr, Tg, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+5%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "versions, Dead Sea Scrolls (11QEzek)",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+5%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "DSS, LXX, Syriac, Vulgate",
+          "url": "https://biblehub.com/bsb/ezekiel/5.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "Q",
+            "sigla": "11QEzek (11Q4)"
+          },
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "11QEzek and the Greek have \"you shall be\" for the Masoretic \"it (she) shall be\", a change of person, so all five and BSB count as printing it (NIV with no note, pronoun rule); NET's note adds that the Masoretic letters could also be read as \"you\".",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-5-15b",
+      "ref": "Ezekiel 5:15",
+      "osisRef": "Ezek.5.15",
+      "kind": "omission",
+      "wordIds": [
+        "26hFh",
+        "263it"
+      ],
+      "masoretic": {
+        "text": "מוּסָ֣ר וּמְשַׁמָּ֔ה",
+        "gloss": "a warning (discipline) and a horror (devastation)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "no words for these two terms",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete has only two terms, στενακτὴ καὶ δηλαιστὴ, where the Hebrew has four; NET identifies the missing pair as \"discipline and devastation\"."
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "Old Greek",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+5%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+5%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+5%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+5%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+5%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/5.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Only NET's translator's note says the Old Greek lacks \"discipline and devastation\", and all six print them; which two of the four terms the Greek lacks is NET's reading of a shorter list, and 11Q4 has מוסר and the start of ומשמה with the Masoretic text.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-7-13a",
+      "ref": "Ezekiel 7:13",
+      "osisRef": "Ezek.7.13",
+      "kind": "substitution",
+      "wordIds": [
+        "26Csn",
+        "26R9z",
+        "26tn3"
+      ],
+      "masoretic": {
+        "text": "הַמּוֹכֵ֗ר אֶל־הַמִּמְכָּר֙",
+        "gloss": "the seller to what was sold (the seller shall not return to it)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ὁ κτώμενος πρὸς τὸν πωλοῦντα",
+          "textForm": "edition",
+          "gloss": "the buyer to the seller (the buyer shall no longer return to the seller)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 7:13",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/7.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"the buyer shall no longer return to the seller\" for \"the seller shall not return to what was sold\"; only NET follows it (\"The customer will no longer pay the seller\"), and NRSVUE prints the Masoretic line, so its \"Gk: Meaning of Heb uncertain\" note belongs elsewhere in the verse: 1 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-7-13b",
+      "ref": "Ezekiel 7:13",
+      "osisRef": "Ezek.7.13",
+      "kind": "omission",
+      "wordIds": [
+        "26yip",
+        "26yhX",
+        "26Rr8",
+        "26q3q",
+        "26zBj",
+        "26mM8",
+        "26Boi"
+      ],
+      "masoretic": {
+        "text": "כִּֽי־חָז֤וֹן אֶל־כָּל־הֲמוֹנָהּ֙ לֹ֣א יָשׁ֔וּב",
+        "gloss": "for the vision concerning all her multitude shall not turn back",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "no words for this line",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete 7:13 goes from οὐκέτι μὴ ἐπιστρέψῃ straight to καὶ ἄνθρωπος, with nothing for this line, and nothing either for \"while they are still alive\" unless οὐκέτι renders וְעוֹד."
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/7.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "NET's note says the Greek lost this line because both lines end \"shall not return\"; all six print it, and the exact extent of the Greek minus is uncertain (see textNote).",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-7-23",
+      "ref": "Ezekiel 7:23",
+      "osisRef": "Ezek.7.23",
+      "kind": "substitution",
+      "wordIds": [
+        "26uQX"
+      ],
+      "masoretic": {
+        "text": "הָֽרַתּ֑וֹק",
+        "gloss": "the chain",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "φυρμόν",
+          "textForm": "edition",
+          "gloss": "confusion (NET: \"carnage\")",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 7:23",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ ποιήσουσι φυρμόν, \"and they will make confusion\", ending the sentence of 7:22; NET takes the noun to reflect another Hebrew word (bet for resh) and the verb's person as the Greek's own rendering.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A23&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/7.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"confusion\" for the rare \"the chain\", which NET's note takes as another word; all six print \"chain\", and NET adds Greenberg's remark that the versions are guessing: 0 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-7-24",
+      "ref": "Ezekiel 7:24",
+      "osisRef": "Ezek.7.24",
+      "kind": "substitution",
+      "wordIds": [
+        "26fns"
+      ],
+      "masoretic": {
+        "text": "מְקַֽדְשֵׁיהֶֽם׃",
+        "gloss": "those who sanctify them",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τὰ ἅγια αὐτῶν",
+          "textForm": "edition",
+          "gloss": "their holy things (holy places)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 7:24",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "revocalization, compare Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+7%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/7.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek's \"their holy places\" reads the same letters with other vowels (a noun for the Masoretic participle \"those who sanctify them\"); all five and BSB print it, ESV with a note and the others with none (vowels rule): 5 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-8-2a",
+      "ref": "Ezekiel 8:2",
+      "osisRef": "Ezek.8.2",
+      "kind": "substitution",
+      "wordIds": [
+        "26NzX"
+      ],
+      "masoretic": {
+        "text": "אֵ֔שׁ",
+        "gloss": "fire",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἀνδρός",
+          "textForm": "edition",
+          "gloss": "of a man",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 8:1",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete's 8:1 entry runs on into verse 2: καὶ ἰδοὺ ὁμοίωμα ἀνδρός, \"and behold, a likeness of a man\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "revocalization, compare Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/8.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"a man\" for \"fire\", the same consonants with other vowels (ESV: \"by revocalization\"); all five and BSB print \"man\", NIV and BSB with no note (vowels rule): 5 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-8-2b",
+      "ref": "Ezekiel 8:2",
+      "osisRef": "Ezek.8.2",
+      "kind": "substitution",
+      "wordIds": [
+        "2617r"
+      ],
+      "masoretic": {
+        "text": "מִמַּרְאֵ֥ה",
+        "gloss": "from the appearance of (from what appeared to be)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἀπὸ",
+          "textForm": "edition",
+          "gloss": "from (with no \"appearance of\")",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 8:1",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete (in the 8:1 entry): ἀπὸ τῆς ὀσφύος αὐτοῦ καὶ ἕως κάτω πῦρ, \"from his loins and downward, fire\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/8.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek lacks \"what appeared to be\" before \"his waist\"; NET's note mentions it, but NET, like BSB, moves the words to \"fire\" (\"something like fire\", after Block) rather than leaving them out, which is the Hebrew's words in another order, and the other four keep them: 0 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-8-2c",
+      "ref": "Ezekiel 8:2",
+      "osisRef": "Ezek.8.2",
+      "kind": "omission",
+      "wordIds": [
+        "26dcf",
+        "26KEb"
+      ],
+      "masoretic": {
+        "text": "כְּמַרְאֵה־זֹ֖הַר",
+        "gloss": "like the appearance of brightness",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "one comparison only (\"like the appearance of amber\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete (in the 8:1 entry) ends ὑπεράνω ὡς ὅρασις ἠλέκτρου, \"above, like the appearance of amber\", one comparison where the Hebrew has two."
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+8%3A2&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/8.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "NET's note says the Greek lacks \"like a brightness\", and all six keep it (NIV and BSB fold it into \"as bright as\"); the Greek's single comparison could instead lack \"brightness, like the gleam of\", so the span follows NET.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-11-15",
+      "ref": "Ezekiel 11:15",
+      "osisRef": "Ezek.11.15",
+      "kind": "substitution",
+      "wordIds": [
+        "26NJs",
+        "26AjX"
+      ],
+      "masoretic": {
+        "text": "אַנְשֵׁ֣י גְאֻלָּתֶ֔ךָ",
+        "gloss": "the men of your redemption (your kinsmen)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "οἱ ἄνδρες τῆς αἰχμαλωσίας σου",
+          "textForm": "edition",
+          "gloss": "the men of your captivity (your fellow exiles)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 11:15",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+11%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+11%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/11.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+11%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX and Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+11%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+11%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek's \"your captivity\" reads the letters of \"your redemption\" as \"your exile\", with the aleph as a vowel letter (NET); NRSVUE prints \"your fellow exiles\" with a note and NIV and BSB with none (vowels rule), CSB and NET note it, and ESV keeps \"kinsmen\": 2 of 5. Not recorded: the Greek's single \"your brothers\" (a repetition left out).",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-12-12",
+      "ref": "Ezekiel 12:12",
+      "osisRef": "Ezek.12.12",
+      "kind": "substitution",
+      "wordIds": [
+        "26uiW"
+      ],
+      "masoretic": {
+        "text": "יַחְתְּר֖וּ",
+        "gloss": "they will dig through",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "διορύξει",
+          "textForm": "edition",
+          "gloss": "he will dig through",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 12:12",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+12%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+12%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX and Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+12%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+12%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+12%3A12&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/12.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"he (the prince) will dig\" for \"they will dig\"; NRSVUE and NET print \"he\" with notes and CSB notes it, but a change of number in the third person counts as the Hebrew (pronoun rule, Jeremiah 14:3), and NIV's \"a hole will be dug\" is a voice recast: 0 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-13-20",
+      "ref": "Ezekiel 13:20",
+      "osisRef": "Ezek.13.20",
+      "kind": "omission",
+      "wordIds": [
+        "26g9e"
+      ],
+      "masoretic": {
+        "text": "לְפֹ֣רְח֔וֹת",
+        "gloss": "for birds (like birds), the first of two",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "no \"like birds\" here",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete: ἐφʼ ἃ ὑμεῖς συστρέφετε ἐκεῖ ψυχάς, \"on which you gather souls there\", with no birds; the second לְפֹרְחֹת, at the end of the verse, is εἰς διασκορπισμόν."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+13%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+13%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+13%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+13%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+13%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/13.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek lacks the first \"like birds\", which the Hebrew repeats at the end of the verse; only NRSVUE leaves it out, with a note: 1 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-16-6",
+      "ref": "Ezekiel 16:6",
+      "osisRef": "Ezek.16.6",
+      "kind": "omission",
+      "wordIds": [
+        "26owL",
+        "26QQs",
+        "262bu",
+        "26Cj3"
+      ],
+      "masoretic": {
+        "text": "וָאֹ֥מַר לָ֖ךְ בְּדָמַ֥יִךְ חֲיִֽי׃",
+        "gloss": "and I said to you in your blood, \"Live!\" (the repetition)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "the sentence once only",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete has the sentence once: καὶ εἶπά σοι Ἐκ τοῦ αἵματός σου ζωή, \"and I said to you, From your blood, life\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "A few Hebrew mss, Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+16%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+16%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Some Hb mss, LXX, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+16%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "medieval Hebrew mss, Old Greek, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+16%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+16%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/16.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek (with a few Hebrew manuscripts and the Syriac) has the sentence once; NIV leaves out the repetition with a note, and NRSVUE prints the sentence once and, in its note on the next words (16:7, \"Gk Syr\"), names a Hebrew \"Live!\" that it does not print, so it counts as following; CSB and NET note the Greek, and ESV and BSB print the sentence twice: 2 of 5. Partly verified because NRSVUE's note stands at 16:7.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-16-7",
+      "ref": "Ezekiel 16:7",
+      "osisRef": "Ezek.16.7",
+      "kind": "substitution",
+      "wordIds": [
+        "26SKp"
+      ],
+      "masoretic": {
+        "text": "רְבָבָ֗ה",
+        "gloss": "a myriad (I made you numerous)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "πληθύνου",
+          "textForm": "edition",
+          "gloss": "multiply! (grow!)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 16:7",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+16%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+16%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+16%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+16%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+16%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/16.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has the command \"Multiply!\" for \"a myriad\"; NRSVUE prints \"and grow up\" inside the spoken \"Live!\" with a note, CSB notes it, and the others print \"I made you thrive/flourish/grow\": 1 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-18-17",
+      "ref": "Ezekiel 18:17",
+      "osisRef": "Ezek.18.17",
+      "kind": "substitution",
+      "wordIds": [
+        "26L3T"
+      ],
+      "masoretic": {
+        "text": "מֵעָנִ֞י",
+        "gloss": "from the poor",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἀπʼ ἀδικίας",
+          "textForm": "edition",
+          "gloss": "from injustice (iniquity)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 18:17",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+18%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+18%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+18%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/ezekiel/18.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+18%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+18%3A17&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"from iniquity\" for \"from the poor\"; ESV, NRSVUE and NET print it with notes, and NIV, CSB and BSB keep \"the poor\" (BSB with a note): 3 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-21-20a",
+      "ref": "Ezekiel 21:20",
+      "hebrewRef": "Ezek.21.25",
+      "osisRef": "Ezek.21.20",
+      "kind": "substitution",
+      "wordIds": [
+        "26cfF"
+      ],
+      "masoretic": {
+        "text": "בִירוּשָׁלִַ֖ם",
+        "gloss": "in Jerusalem",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ ἐπὶ Ἰερουσαλὴμ",
+          "textForm": "edition",
+          "gloss": "and to Jerusalem",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 21:20",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete numbers this chapter as the English (Hebrew 21:25 is Swete 21:20, whose entry has a stray ²⁵): καὶ ἐπὶ τὴν Ἰουδαίαν καὶ ἐπὶ Ἰερουσαλὴμ ἐν μέσῳ αὐτῆς, \"and to Judea and to Jerusalem in its midst\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+21%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+21%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+21%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+21%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+21%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/21.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek makes Jerusalem a second goal (\"and to Jerusalem\") where the Hebrew has \"Judah, in Jerusalem\"; only NRSVUE prints it with a note. NET's note credits the Greek only with \"in it\" for \"fortified\" (21:20b), so its \"Judah with Jerusalem in it\" reads the Hebrew preposition as \"with\", and NIV's unnoted \"Judah and fortified Jerusalem\" is counted as English for the Hebrew (one noted, one unnoted, so the pack 09 rule does not decide; when unsure, the MT): 1 of 5, or 2 with NIV.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-21-20b",
+      "ref": "Ezekiel 21:20",
+      "hebrewRef": "Ezek.21.25",
+      "osisRef": "Ezek.21.20",
+      "kind": "substitution",
+      "wordIds": [
+        "26UXY"
+      ],
+      "masoretic": {
+        "text": "בְּצוּרָֽה׃",
+        "gloss": "fortified",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐν μέσῳ αὐτῆς",
+          "textForm": "edition",
+          "gloss": "in its midst",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 21:20",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+21%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+21%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+21%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+21%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+21%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/21.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"in its midst\" for \"fortified\"; only NET prints it (\"with Jerusalem in it\"), and the others, NRSVUE included, keep \"fortified\": 1 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-22-4",
+      "ref": "Ezekiel 22:4",
+      "osisRef": "Ezek.22.4",
+      "kind": "substitution",
+      "wordIds": [
+        "26ytA"
+      ],
+      "masoretic": {
+        "text": "עַד־",
+        "gloss": "up to (you have come up to your years)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καιρὸν",
+          "textForm": "edition",
+          "gloss": "the time (of your years)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 22:4",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ ἤγαγες καιρὸν ἐτῶν σου, \"and you brought on the time of your years\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Some Hebrew mss, Septuagint, Syriac, Vulgate, Targum",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A4&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/22.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek has \"the time of your years\" for \"up to your years\"; ESV prints \"the appointed time of your years has come\" with a note and NRSVUE with none (letters rule), and NIV's and NET's \"the end of your years has come\" is counted as English for the Hebrew, like BSB's \"have come to the end of your years\": 2 of 5 (unsure; 4 of 5 if \"end\" renders \"time\").",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-22-24",
+      "ref": "Ezekiel 22:24",
+      "osisRef": "Ezek.22.24",
+      "kind": "substitution",
+      "wordIds": [
+        "26HRn"
+      ],
+      "masoretic": {
+        "text": "מְטֹהָרָ֖ה",
+        "gloss": "cleansed",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "βρεχομένη",
+          "textForm": "edition",
+          "gloss": "rained on (drenched)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 22:24",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: Σὺ εἶ γῆ ἡ οὐ βρεχομένη, \"you are a land that is not rained on\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/22.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"not rained on\" for \"not cleansed\" (NET: other vowels and a lost mem); only NET prints it (\"receives no rain\"): 1 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-22-25a",
+      "ref": "Ezekiel 22:25",
+      "osisRef": "Ezek.22.25",
+      "kind": "substitution",
+      "wordIds": [
+        "26PYm"
+      ],
+      "masoretic": {
+        "text": "קֶ֤שֶׁר",
+        "gloss": "a conspiracy (of)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἧς",
+          "textForm": "edition",
+          "gloss": "whose (the land's)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 22:25",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete 22:25 begins ἧς οἱ ἀφηγούμενοι ἐν μέσῳ αὐτῆς, \"whose leaders in her midst\", continuing 22:24.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/22.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek opens the verse \"whose leaders\", with no \"conspiracy\"; NRSVUE and NET print \"Its/Her princes ... are like\" with notes, CSB notes it, and ESV, NIV and BSB keep \"conspiracy\": 2 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-22-25b",
+      "ref": "Ezekiel 22:25",
+      "osisRef": "Ezek.22.25",
+      "kind": "substitution",
+      "wordIds": [
+        "26CnX"
+      ],
+      "masoretic": {
+        "text": "נְבִיאֶ֙יהָ֙",
+        "gloss": "her prophets",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "οἱ ἀφηγούμενοι",
+          "textForm": "edition",
+          "gloss": "the leaders (princes)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 22:25",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete uses the same word for the \"prince of Israel\" in 21:25 (ἀφηγούμενε τοῦ Ἰσραήλ).",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/ezekiel/22.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+22%3A25&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"leaders\" (princes) for \"prophets\", who come later in verse 28; NIV, NRSVUE and NET print \"princes\" with notes, as does BSB, and ESV and CSB keep \"prophets\" (CSB with a note): 3 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-23-44",
+      "ref": "Ezekiel 23:44",
+      "osisRef": "Ezek.23.44",
+      "kind": "substitution",
+      "wordIds": [
+        "26DHK"
+      ],
+      "masoretic": {
+        "text": "וַיָּב֣וֹא",
+        "gloss": "and he (one) went in",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "Q",
+          "sigla": "4QEzekᵃ (4Q73)",
+          "text": "ויבאו",
+          "textForm": "transcription",
+          "gloss": "and they went in",
+          "edition": "Martin G. Abegg Jr.'s transcription in ETCBC/dss 2.0.5 (Abegg's transcriptions primarily reflect the DJD editions)",
+          "sources": [
+            "etcbc-dss"
+          ],
+          "dataset": {
+            "source": "etcbc-dss",
+            "scroll": "4Q73",
+            "fragment": "f3ii",
+            "lines": [
+              1
+            ],
+            "transcription": "ויבאו",
+            "preserved": "all"
+          },
+          "license": "CC BY-NC 4.0"
+        },
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ εἰσεπορεύοντο",
+          "textForm": "edition",
+          "gloss": "and they went in",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 23:44",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "NRSVUE names only the Qumran manuscript; Swete has plurals throughout the verse.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Q ms",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+23%3A44&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+23%3A44&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+23%3A44&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+23%3A44&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+23%3A44&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/23.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 5,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "4QEzekᵃ (and the Greek) have \"they went in\" for the Masoretic \"he went in\"; all six print \"they\", NRSVUE with a note, but a change of number in the third person counts as the Hebrew (pronoun rule, Jeremiah 14:3): 0 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-24-10",
+      "ref": "Ezekiel 24:10",
+      "osisRef": "Ezek.24.10",
+      "kind": "substitution",
+      "wordIds": [
+        "265XE",
+        "26VhT"
+      ],
+      "masoretic": {
+        "text": "וְהַרְקַח֙ הַמֶּרְקָחָ֔ה",
+        "gloss": "and mix the spice mixture (mix in the spices)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ ἐλαττωθῇ ὁ ζωμὸς",
+          "textForm": "edition",
+          "gloss": "and the broth may be reduced",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 24:10",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+24%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Some Hb mss, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+24%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+24%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+24%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+24%3A10&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/24.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"and the broth may be reduced\" for \"mix in the spices\"; only NRSVUE prints it (\"boil down the broth\"), and CSB notes it with some Hebrew manuscripts: 1 of 5. Not recorded: the Greek's first-person verbs and its lack of \"let the bones be burned\", noted by no one.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-25-8",
+      "ref": "Ezekiel 25:8",
+      "osisRef": "Ezek.25.8",
+      "kind": "omission",
+      "wordIds": [
+        "26awA"
+      ],
+      "masoretic": {
+        "text": "וְשֵׂעִ֔יר",
+        "gloss": "and Seir",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "Moab alone",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete: Ἀνθʼ ὧν εἶπεν Μωάβ, \"Because Moab said\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk OL",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+25%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+25%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/ezekiel/25.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+25%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+25%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+25%3A8&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has Moab alone; NRSVUE leaves out \"and Seir\" with a note, ESV and BSB note it, and NIV, CSB and NET keep it: 1 of 5. Not recorded: the Greek's \"the house of Israel and Judah\", noted by no one.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-26-20",
+      "ref": "Ezekiel 26:20",
+      "osisRef": "Ezek.26.20",
+      "kind": "substitution",
+      "wordIds": [
+        "269wJ",
+        "26gj3"
+      ],
+      "masoretic": {
+        "text": "וְנָתַתִּ֥י צְבִ֖י",
+        "gloss": "and I will give beauty (glory)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "μηδὲ ἀναστῇς",
+          "textForm": "edition",
+          "gloss": "nor rise up (stand)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 26:20",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+26%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+26%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+26%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [
+        {
+          "translation": "CSB",
+          "cites": "\"or display your splendor\"",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+26%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "\"or set in splendor\"",
+          "url": "https://biblehub.com/bsb/ezekiel/26.htm"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+26%3A20&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 1,
+          "neither": 1,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"nor rise up\" for \"and I will give beauty\"; NIV (\"or take your place\"), NRSVUE (\"or have a place\") and NET (\"or stand\") print it with notes, ESV keeps \"I will set beauty\", and CSB and BSB read the verb as \"you\" (\"display your splendor\", \"set in splendor\"), which is neither: 3 of 5. Not recorded: \"among ruins\" for \"like ruins\" (ESV, NRSVUE, NET), from other Hebrew manuscripts and the Syriac; the Greek has \"like\".",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-27-15",
+      "ref": "Ezekiel 27:15",
+      "osisRef": "Ezek.27.15",
+      "kind": "substitution",
+      "wordIds": [
+        "26DKw"
+      ],
+      "masoretic": {
+        "text": "דְדָן֙",
+        "gloss": "Dedan",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Ῥοδίων",
+          "textForm": "edition",
+          "gloss": "of the Rhodians (Rhodes)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 27:15",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete's 27:15 entry has a scrap of apparatus pasted between υἱοὶ and the main text Ῥοδίων ἔμποροι, \"(the sons) of the Rhodians, merchants\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+27%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+27%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+27%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+27%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/ezekiel/27.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+27%3A15&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has Rhodes (resh for dalet, another name) for Dedan; NIV and NRSVUE print it with notes, ESV, CSB and BSB note it, and NET keeps \"Dedanites\": 2 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-27-19",
+      "ref": "Ezekiel 27:19",
+      "osisRef": "Ezek.27.19",
+      "kind": "substitution",
+      "wordIds": [
+        "26VKr"
+      ],
+      "masoretic": {
+        "text": "וְיָוָן֙",
+        "gloss": "and Javan (Greece)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ οἶνον",
+          "textForm": "edition",
+          "gloss": "and wine",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 27:18",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete's verse 19 begins inside the 27:18 entry: (19) καὶ οἶνον εἰς τὴν ἀγοράν σου ἔδανκαν (a slip for ἔδωκαν), \"and they gave wine for your market\", with nothing for \"Dan\"; ἐξ Ἀσὴλ goes with the iron in Swete 27:19.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+27%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+27%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX; an emendation",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+27%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "probable reading, no witness named",
+          "url": "https://biblehub.com/bsb/ezekiel/27.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+27%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+27%3A19&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek has \"wine\" where the Hebrew has \"and Javan\"; ESV, NIV and NET print \"casks of wine\" (an emendation of the line whose \"wine\" NET credits to the Greek), ESV and NIV with no witness note (letters rule), and NRSVUE and CSB keep \"Vedan and Javan\": 3 of 5, resting on the unnoted ESV and NIV. Not recorded: \"casks\" and \"Izal\", conjecture and spelling.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-28-14a",
+      "ref": "Ezekiel 28:14",
+      "osisRef": "Ezek.28.14",
+      "kind": "substitution",
+      "wordIds": [
+        "26AR8"
+      ],
+      "masoretic": {
+        "text": "אַ֨תְּ־",
+        "gloss": "you (feminine form)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "μετὰ",
+          "textForm": "edition",
+          "gloss": "with",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 28:14",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: σὺ μετὰ τοῦ χερούβ, \"you (were) with the cherub\": the same letters read as \"with\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+28%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+28%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+28%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+28%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+28%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/28.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek reads the letters of \"you\" with other vowels as \"with\"; only NET prints it (\"I placed you there with an anointed guardian cherub\"), and the others make the king the cherub: 1 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-28-14b",
+      "ref": "Ezekiel 28:14",
+      "osisRef": "Ezek.28.14",
+      "kind": "omission",
+      "wordIds": [
+        "26SDe",
+        "26byL"
+      ],
+      "masoretic": {
+        "text": "מִמְשַׁ֖ח הַסּוֹכֵ֑ךְ",
+        "gloss": "anointed, the guardian (covering)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "no \"anointed guardian\"",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete: σὺ μετὰ τοῦ χερούβ, ἔθηκά σε, with no word for \"anointed\" or \"guardian\"."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+28%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+28%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+28%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+28%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+28%3A14&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/28.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has no \"anointed guardian\"; only NRSVUE leaves it out (\"You were a cherub\"), with a note: 1 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-29-6",
+      "ref": "Ezekiel 29:6",
+      "osisRef": "Ezek.29.6",
+      "kind": "substitution",
+      "wordIds": [
+        "26fkK"
+      ],
+      "masoretic": {
+        "text": "הֱיוֹתָ֛ם",
+        "gloss": "their being (because they were)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἐγενλθης",
+          "textForm": "edition",
+          "gloss": "you were (became)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 29:6",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete's digitized ἐγενλθης is a slip for ἐγενήθης, \"you became\": ἀνθʼ ὧν ἐγενήθης ῥάβδος καλαμίνη, \"because you were a staff of reed\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/29.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 3,
+          "masoreticInText": 2,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"you were a staff of reed\" for \"they were\"; NRSVUE prints \"you\" with a note and ESV, NIV and BSB with none (a change of person, pronoun rule), CSB notes it, and NET keeps \"they\": 3 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-29-7",
+      "ref": "Ezekiel 29:7",
+      "osisRef": "Ezek.29.7",
+      "kind": "substitution",
+      "wordIds": [
+        "26Awt"
+      ],
+      "masoretic": {
+        "text": "וְהַעֲמַדְתָּ֥",
+        "gloss": "and you made (all their loins) stand",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ συνέκλασας",
+          "textForm": "edition",
+          "gloss": "and you crushed (broke)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 29:7",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ συνέκλασας αὐτῶν πᾶσαν ὀσφύν, \"and you crushed all their loins\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Syriac, see Septuagint, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "emendation, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A7&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "Syriac, see LXX, Vulgate",
+          "url": "https://biblehub.com/bsb/ezekiel/29.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "For \"you made their loins stand\" the five print \"made them shake / give way / be unsteady\" or \"were wrenched\", an emendation with two letters switched that NET says the Greek's \"you crushed\" supports and CSB credits to the Greek, so all count as following the Greek's text though not its word (ESV and NRSVUE with no note, letters rule): 5 of 5. Not recorded: the Greek's \"with their hand\" (NET's note), which makes explicit the owner of \"the hand\" in the read Hebrew.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
+    },
+    {
+      "id": "ezek-29-9",
+      "ref": "Ezekiel 29:9",
+      "osisRef": "Ezek.29.9",
+      "kind": "substitution",
+      "wordIds": [
+        "26npT"
+      ],
+      "masoretic": {
+        "text": "אָמַ֛ר",
+        "gloss": "he said",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τοῦ λέγειν σε",
+          "textForm": "edition",
+          "gloss": "(because of) your saying",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "Ezekiel 29:9",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk Syr Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/ezekiel/29.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=Ezekiel+29%3A9&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"because you said\" for \"because he said\"; ESV, NIV, NRSVUE and CSB print \"you\" (NRSVUE and CSB with notes; a change of person, pronoun rule), and NET keeps \"he\": 4 of 5.",
+      "review": {
+        "pack": "24",
+        "notes": "docs/hebrew-variants/reviews/pack-24.md"
+      }
     }
   ],
   "dataLicense": "Each reading carries its own `license`. Q readings and their transcriptions quote ETCBC/dss (Abegg) and S readings the CACCHT Samaritan dataset: CC BY-NC 4.0. G readings from Swete (First1KGreek) are CC BY-SA 4.0. These quotations keep their own licences and credits; they are not relicensed under the app's MIT licence, and CC BY-NC and CC BY-SA material is not combined under one licence. A commercial reuser would have to remove the CC BY-NC readings. The pilot's G readings come from the CCAT text and must be replaced from Swete before display.",
@@ -61339,6 +64063,36 @@
       "ref": "Lamentations 5:5",
       "reason": "NRSVUE credits 'With a yoke' to Symmachus only; Swete 5:5 (ἐπὶ τὸν τράχηλον ἡμῶν ἐδιώχθημεν) has the Hebrew sense, and 5Q6 has these words only in reconstruction, so no Q, G or S reading is behind it.",
       "pack": "23"
+    },
+    {
+      "ref": "Ezekiel 16:50",
+      "reason": "BSB credits \"as you have seen\" to a few Hebrew manuscripts and the LXX, and NIV prints it with no note, but it is the same letters with other vowels (this chapter writes \"you did\" עשיתי with the final yod in 16:43, 16:47 and 16:51), and Swete has καθὼς εἶδον, \"as I saw\", so no Q, G or S text in the data reads it (2 Chronicles 35:21, Deuteronomy 28:22). As a record it would be 1 of 5 (NIV).",
+      "pack": "24"
+    },
+    {
+      "ref": "Ezekiel 16:53",
+      "reason": "CSB's \"I will also restore your fortunes\" (LXX, Vg) repeats the verb that the Hebrew \"and the fortunes of your fortunes\" takes from the start of the verse, as Swete's καὶ ἀποστρέψω does; ESV and NRSVUE print the same words with no note, so CSB's note marks no difference of meaning (Exodus 23:2, Jeremiah 16:7).",
+      "pack": "24"
+    },
+    {
+      "ref": "Ezekiel 17:9",
+      "reason": "NRSVUE's \"cause its fruit to rot\" (Gk; meaning of the Hebrew uncertain) is the Greek's sense, ὁ καρπὸς σαπήσεται, \"the fruit will rot\", for the rare יְקוֹסֵס, and NET prints \"rot\" with no note; a Greek sense for a rare word is not a different text (1 Chronicles 16:3, Psalm 37:35). ESV, NIV, CSB and BSB print \"cut off/strip\". As a record it would be 2 of 5 (NRSVUE, NET).",
+      "pack": "24"
+    },
+    {
+      "ref": "Ezekiel 19:7",
+      "reason": "NIV's \"He broke down their strongholds\" follows the Targum (its note: \"Targum (see Septuagint)\"), as do NRSVUE, CSB, NET and BSB with no witness note; Swete's καὶ ἐνέμετο τῷ θράσει αὐτοῦ, \"and he ranged in his insolence\", is a third wording that no one prints, and \"strongholds\" has no Q, G or S support (Isaiah 27:8). ESV keeps \"widows\".",
+      "pack": "24"
+    },
+    {
+      "ref": "Ezekiel 21:15",
+      "reason": "NIV's \"the sword for slaughter\" (Septuagint; the Hebrew word uncertain) takes the Greek's sense, παραδέδονται εἰς σφάγια ῥομφαίας, \"they are handed over to the slaughter of the sword\", for the obscure אִבְחַת; CSB, NET and BSB print \"slaughter\" with no witness note, ESV \"glittering\" and NRSVUE \"point\". A Greek sense for an obscure word is not a different text (1 Chronicles 16:3, 2 Chronicles 9:11). As a record it would be 3 of 5 (NIV, CSB, NET).",
+      "pack": "24"
+    },
+    {
+      "ref": "Ezekiel 23:24",
+      "reason": "ESV and NRSVUE print the Greek's \"from the north\" (ἀπὸ βορρᾶ) for the obscure הֹצֶן, but their notes, like CSB's, only call the Hebrew uncertain or obscure and set the Greek against no other Hebrew wording, so the Greek gives its own sense here rather than another text (Psalm 37:35, 1 Kings 6:4). NIV, CSB, NET and BSB print \"weapons\". As a record it would be 2 of 5.",
+      "pack": "24"
     }
   ]
 }
