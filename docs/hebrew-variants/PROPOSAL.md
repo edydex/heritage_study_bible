@@ -325,6 +325,10 @@ Later packs, with the places where most of the five print the other reading
   from the Masoretic text of 2 Kings, and no witness in the data reads it here.
 - **Pack 13, 1 Chronicles 15–29:** 16 records, 10 dropped; 7 places, among them
   18:6 ("garrison") and 24:23 ("Hebron"), both printed by all five.
+- **Pack 14, 2 Chronicles 1–33:** 20 records, 11 dropped; 12 places, among
+  them 8:16, 9:4, 10:14, 20:1, 22:6 and 26:5, each printed by all five. The
+  peer moved 6:26 and 24:25 to the Masoretic reading: the Hebrew vowels or a
+  collective plural can give the unnoted wording.
 - **Pack 15, 2 Chronicles 34 to Nehemiah 12:** 19 records, 11 dropped; 10
   places, mostly names and numbers (2 Chronicles 36:9 "eighteen", Ezra 8:5
   Zattu, 8:10 Bani, 8:17 "his brothers"). Swete's 2 Esdras lacks Ezra 8:5 and
