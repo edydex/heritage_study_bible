@@ -309,19 +309,19 @@
     }
   ],
   "counts": {
-    "G reading text not read": 97,
-    "G reading text recorded": 273,
-    "Greek-only cases": 273,
+    "G reading text not read": 108,
+    "G reading text recorded": 284,
+    "Greek-only cases": 295,
     "Q reading text not read": 7,
     "Q reading text recorded": 62,
     "S reading text recorded": 46,
-    "cases with G": 365,
+    "cases with G": 387,
     "cases with Q": 69,
     "cases with S": 46,
-    "confidence partly verified": 129,
-    "confidence verified": 249,
-    "dropped verses": 84,
-    "entries": 378,
+    "confidence partly verified": 140,
+    "confidence verified": 260,
+    "dropped verses": 93,
+    "entries": 400,
     "from pack 01": 24,
     "from pack 02": 26,
     "from pack 03": 32,
@@ -333,12 +333,13 @@
     "from pack 09": 29,
     "from pack 10": 30,
     "from pack 11": 19,
+    "from pack 12": 22,
     "from pack 13": 16,
     "from pilot": 36,
-    "preferred masoretic": 262,
-    "preferred variant": 115,
-    "toggleable variants": 377,
-    "witness set G": 273,
+    "preferred masoretic": 278,
+    "preferred variant": 121,
+    "toggleable variants": 399,
+    "witness set G": 295,
     "witness set G+Q": 54,
     "witness set G+Q+S": 10,
     "witness set G+S": 28,
@@ -35022,6 +35023,1865 @@
         "pack": "13",
         "notes": "docs/hebrew-variants/reviews/pack-13.md"
       }
+    },
+    {
+      "id": "1chr-2-6",
+      "ref": "1 Chronicles 2:6",
+      "osisRef": "1Chr.2.6",
+      "kind": "substitution",
+      "wordIds": [
+        "1389r"
+      ],
+      "masoretic": {
+        "text": "וָדָ֖רַע",
+        "gloss": "and Dara",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "and Darda",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete's main text has καὶ Δάρα, the Hebrew form; the Darda that the notes credit to some Greek manuscripts (with Hebrew manuscripts and the Syriac) is not in the pack."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Hebrew mss, some Septuagint mss, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Heb mss, Gk, Vg, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "Hb mss, LXX, Syr, Tg, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "Hebrew mss, some LXX mss, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "Hebrew mss, some LXX mss, Syriac",
+          "url": "https://biblehub.com/bsb/1_chronicles/2.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A6&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Darda (a second dalet, a full consonant, so a different name form; 1 Kings 4:31 per the notes) for the Hebrew Dara: NIV and NRSVUE print it, CSB, NET and BSB note it, and Swete's Greek has Dara, so the Greek manuscripts cited are not in the pack.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-2-11",
+      "ref": "1 Chronicles 2:11",
+      "osisRef": "1Chr.2.11",
+      "kind": "substitution",
+      "wordIds": [
+        "13UXS",
+        "13YQ8"
+      ],
+      "masoretic": {
+        "text": "שַׂלְמָ֔א וְשַׂלְמָ֖א",
+        "gloss": "Salma, and Salma",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Σαλμών, καὶ Σαλμὼν",
+          "textForm": "edition",
+          "gloss": "Salmon, and Salmon",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Chronicles 2:11",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint; compare Ruth 4:21",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Septuagint; see Ruth 4:21",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX; see Ruth 4:20–21",
+          "url": "https://biblehub.com/bsb/1_chronicles/2.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A11&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Salmon (Greek Σαλμών, with a final nun, as in Ruth 4:21 per the notes) for the Hebrew Salma, twice in the verse: a different full consonant, so a different name form, as at Ruth 4:20; ESV and NIV print it, NET notes it, and NRSVUE and CSB keep Salma.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-2-24",
+      "ref": "1 Chronicles 2:24",
+      "osisRef": "1Chr.2.24",
+      "kind": "substitution",
+      "wordIds": [
+        "13G2d"
+      ],
+      "masoretic": {
+        "text": "בְּכָלֵ֣ב",
+        "gloss": "in Caleb(-ephrathah), the place where Hezron died",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "ἦλθεν Χαλὲβ",
+          "textForm": "edition",
+          "gloss": "Caleb went (in to Ephratha)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Chronicles 2:24",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ μετὰ τὸ ἀποθανεῖν Ἑσερὼν ἦλθεν Χαλὲβ εἰς Ἐφράθα· καὶ ἡ γυνὴ Ἐσερὼν Ἀβιά, \"after Hezron died, Caleb went in to Ephratha; and the wife of Hezron (was) Abia\". εἰς Ἐφράθα renders the same אֶפְרָתָה, so the Greek replaces only בְּכָלֵב, \"in Caleb\". The Greek keeps the name Abijah, so ESV's and NET's \"the wife of Hezron his father\" does not come from it.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "LXX, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "see also LXX",
+          "url": "https://biblehub.com/bsb/1_chronicles/2.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A24&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "After Hezron's death the Greek has Caleb go in to Ephrathah (his wife, verse 19 per NET) where the Hebrew has Hezron die in a place Caleb-ephrathah; ESV and NET print it, CSB and BSB note it. ESV's and NET's \"his father\" for Abijah (NET: a restored vav) has no Q, G or S text behind it and is not recorded.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-2-42",
+      "ref": "1 Chronicles 2:42",
+      "osisRef": "1Chr.2.42",
+      "kind": "substitution",
+      "wordIds": [
+        "13P1s"
+      ],
+      "masoretic": {
+        "text": "מֵישָׁ֥ע",
+        "gloss": "Mesha (Caleb's firstborn)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Μαρεισὰ",
+          "textForm": "edition",
+          "gloss": "Mareisa (Mareshah)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Chronicles 2:42",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: Μαρεισὰ ὁ πρωτότοκος αὐτοῦ, οὗτος πατὴρ Ζείφ· καὶ υἱοὶ Μαρεισὰ πατρὸς Χεβρών. A pasted apparatus scrap in Swete 2:51 gives Alexandrinus's Μαρισος for the first Μαρεισά.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A42&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/1_chronicles/2.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A42&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A42&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A42&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+2%3A42&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek names Caleb's firstborn Mareshah, the name the Hebrew gives later in the verse, for the Hebrew Mesha: different consonants, so a different name; only ESV prints it and BSB notes it.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-3-5",
+      "ref": "1 Chronicles 3:5",
+      "osisRef": "1Chr.3.5",
+      "kind": "substitution",
+      "wordIds": [
+        "13Ci2",
+        "13TD8"
+      ],
+      "masoretic": {
+        "text": "לְבַת־שׁ֖וּעַ",
+        "gloss": "by Bath-shua",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τῇ Βηρσάβεε",
+          "textForm": "edition",
+          "gloss": "by Bersabee (Bathsheba)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Chronicles 3:5",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "one Hebrew ms, Vulgate; see Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+3%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "one Hebrew ms, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+3%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "one Hebrew ms, Vulgate; see LXX",
+          "url": "https://biblehub.com/bsb/1_chronicles/3.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+3%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+3%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+3%3A5&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Bathsheba (Greek Βηρσάβεε, with the bet of -sheba) for the Hebrew Bath-shua (vav in its place): a different full consonant, so a different name form; NIV and NET print it, and ESV, NRSVUE and CSB keep Bath-shua. Not recorded: Shimea/Shammua (a spelling, from 2 Samuel 5:14) and Ammiel/Eliam (the 2 Samuel 11:3 parallel, no witness).",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-3-21",
+      "ref": "1 Chronicles 3:21",
+      "osisRef": "1Chr.3.21",
+      "kind": "substitution",
+      "wordIds": [
+        "13mY8",
+        "13Hod",
+        "13LbG",
+        "13jJf",
+        "13zJw",
+        "13Sho",
+        "138zu",
+        "136TZ"
+      ],
+      "masoretic": {
+        "text": "בְּנֵ֤י רְפָיָה֙ בְּנֵ֣י אַרְנָ֔ן בְּנֵ֥י עֹבַדְיָ֖ה בְּנֵ֥י שְׁכַנְיָֽה׃",
+        "gloss": "the sons of Rephaiah, the sons of Arnan, the sons of Obadiah, the sons of Shecaniah",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Ῥαφὰλ υἱὸς αὐτοῦ, Ὀρνὰ υἱὸς αὐτοῦ, Ἀβδειὰ υἱὸς αὐτοῦ, Σεχενιὰ υἱὸς αὐτοῦ",
+          "textForm": "edition",
+          "gloss": "Raphal his son, Orna his son, Abdia his son, Sechenia his son",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Chronicles 3:21",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete begins the line Φαλλετί, καὶ Ἰσαβὰ υἱὸς αὐτοῦ, so the Greek also has \"his son\" after Jeshaiah and makes one line of descent; ESV and NRSVUE print \"his son\" with the four later names only.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint; compare Syriac, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+3%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+3%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+3%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+3%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+3%3A21&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/1_chronicles/3.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek has \"his son\" after each name, one generation after another, where the Hebrew has \"the sons of\" before each, four families; ESV prints it with a note and NRSVUE with none (its wording is built on the Greek's), CSB notes it, and NIV, NET and BSB keep \"the sons of\".",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-4-3",
+      "ref": "1 Chronicles 4:3",
+      "osisRef": "1Chr.4.3",
+      "kind": "substitution",
+      "wordIds": [
+        "13DK9"
+      ],
+      "masoretic": {
+        "text": "אֲבִ֣י",
+        "gloss": "(these were) the father of (Etam)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "υἱοὶ",
+          "textForm": "edition",
+          "gloss": "(these were the) sons of (Etam)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Chronicles 4:3",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ οὗτοι υἱοὶ Αἰτὰν, \"and these (are the) sons of Aitan\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint; compare Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint mss; see Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk; compare Vg",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A3&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX; see Vulgate",
+          "url": "https://biblehub.com/bsb/1_chronicles/4.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "\"These were the sons of Etam\" (Greek υἱοὶ) for the Hebrew \"these were the father of Etam\": all five print it, NET with no note, since \"father of\" cannot give \"sons\". Not recorded: Swete's forms of the names (Ἀζραήλ, Ῥαγμά, Ἰαβάς, Ἑσηλεββών), noted by no one.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-4-13",
+      "ref": "1 Chronicles 4:13",
+      "osisRef": "1Chr.4.13",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "13pa7",
+      "masoretic": {
+        "text": null,
+        "anchorText": "חֲתַֽת׃",
+        "gloss": "(the sons of Othniel:) Hathath, and no second name",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "and Meonothai",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete's 4:13 ends καὶ υἱοὶ Γοθονιήλ- Ἀθάθ, as the Hebrew does, and its 4:14 begins καὶ Μαναθεὶ ἐγέννησεν, as the Hebrew 4:14 does; the Greek manuscripts with \"and Meonothai\" in 4:13 are not in the pack."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint mss, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Vg",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "cites": "some LXX mss, Vulgate",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A13&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "Vulgate, some LXX",
+          "url": "https://biblehub.com/bsb/1_chronicles/4.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "some LXX manuscripts"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "All five add Meonothai as a second son of Othniel, from some Greek manuscripts and the Vulgate (NET: lost from the Hebrew by haplography, as the name opens 4:14); Swete's Greek lacks it as the Hebrew does, so the Greek text is not in the pack.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-4-22",
+      "ref": "1 Chronicles 4:22",
+      "osisRef": "1Chr.4.22",
+      "kind": "substitution",
+      "wordIds": [
+        "136qW",
+        "13Zjx"
+      ],
+      "masoretic": {
+        "text": "וְיָשֻׁ֣בִי לָ֑חֶם",
+        "gloss": "and Jashubi-lehem (a place)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ ἀπέστρεψεν αὐτοὺς",
+          "textForm": "edition",
+          "gloss": "and he turned them back",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Chronicles 4:22",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: οἳ κατῴκησαν ἐν Μωάβ· καὶ ἀπέστρεψεν αὐτοὺς ἁβεδηρεὶν ἀθουκιείν, \"who settled in Moab; and he turned them back\", followed by what looks like a transliteration of \"and the records are ancient\". It has a verb of returning where the Hebrew has the name, and no Lehem.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [],
+      "notedBy": [],
+      "neither": [
+        {
+          "translation": "ESV",
+          "cites": "\"returned to Lehem\"; Vulgate, compare Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "\"returned to Lehem\"; Vg, compare Gk",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "\"returned to Lehem\", no note",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A22&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/1_chronicles/4.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 0,
+          "masoreticInText": 2,
+          "neither": 3,
+          "of": 5,
+          "variantTranslations": []
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "The Greek has \"he turned them back\" where the Hebrew has the place Jashubi-lehem; ESV, NRSVUE and CSB print \"returned to Lehem\", which ESV's and NRSVUE's notes credit to the Vulgate and only compare with the Greek, so they are counted as neither, while NIV, NET and BSB keep Jashubi-lehem.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-4-33",
+      "ref": "1 Chronicles 4:33",
+      "osisRef": "1Chr.4.33",
+      "kind": "substitution",
+      "wordIds": [
+        "13b2r"
+      ],
+      "masoretic": {
+        "text": "בָּ֑עַל",
+        "gloss": "Baal",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Βάλατ",
+          "textForm": "edition",
+          "gloss": "Balat (Baalath)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Chronicles 4:33",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete's main text has ἕως Βάλατ, the form NIV, NET and BSB credit to some Greek manuscripts.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint mss; see Joshua 19:8",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "some LXX mss",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "some LXX mss; see Joshua 19:8",
+          "url": "https://biblehub.com/bsb/1_chronicles/4.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+4%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Baalath (Greek Βάλατ, with a final t, as at Joshua 19:8 per the notes) for the Hebrew Baal: a different full consonant, so a different name form; only NIV prints it, and NET and BSB note it.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-6-26",
+      "ref": "1 Chronicles 6:26",
+      "hebrewRef": "1Chr.6.11",
+      "osisRef": "1Chr.6.26",
+      "kind": "omission",
+      "wordIds": [
+        "13dS2"
+      ],
+      "masoretic": {
+        "text": "אֶלְקָנָ֔ה",
+        "gloss": "Elkanah (named a second time, before Zophai)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks the second \"Elkanah\": \"Elkanah his son, Zophai his son\")",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete 6:25–26: καὶ υἱοὶ Ἐλκανά· Ἀμεσσεὶ καὶ Ἀλειμώθ, Ἐλκανὰ υἱὸς αὐτοῦ, Σουφεὶ υἱὸς αὐτοῦ, with Elkanah once, as Ahimoth's son. Its υἱὸς αὐτοῦ, \"his son\", agrees with the written בנו (the read text has בְּנֵי, \"the sons of\"), so the second Elkanah is the only difference from the written Hebrew."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "some Hebrew mss, Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A26&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "some Hebrew mss, LXX, Syriac",
+          "url": "https://biblehub.com/bsb/1_chronicles/6.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A26&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A26&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A26&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A26&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek names Elkanah once (\"Elkanah his son, Zophai his son\") where the written Hebrew repeats him (\"Elkanah his son, Elkanah, Zophai his son\"; the read text, which NIV's note gives, has \"Elkanah. The sons of Elkanah:\"). NIV follows the Greek with a note; ESV, NRSVUE, CSB and NET also name him once with no note, counted as English style for the repeated name (Leviticus 14:31, 2 Kings 18:17), otherwise 5 of 5.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-6-27",
+      "ref": "1 Chronicles 6:27",
+      "hebrewRef": "1Chr.6.12",
+      "osisRef": "1Chr.6.27",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "13W9D",
+      "masoretic": {
+        "text": null,
+        "anchorText": "בְנֽוֹ׃",
+        "gloss": "(Elkanah) his son, where the line ends",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "and Samuel his son",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete's 6:27 ends Ἐλκανὰ υἱὸς αὐτοῦ, as the Hebrew does, and 6:28 begins υἱοὶ Σαμουήλ; the Greek manuscripts with \"Samuel his son\" are not in the pack."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint mss",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A27&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk mss",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A27&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "some LXX mss",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A27&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "some LXX mss",
+          "url": "https://biblehub.com/bsb/1_chronicles/6.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A27&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A27&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "Some Greek manuscripts end the line with \"Samuel his son\", leading into \"the sons of Samuel\" in the next verse; NIV and NRSVUE print it, NET and BSB note it, and Swete lacks it as the Hebrew does.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-6-28",
+      "ref": "1 Chronicles 6:28",
+      "hebrewRef": "1Chr.6.13",
+      "osisRef": "1Chr.6.28",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "13uxn",
+      "masoretic": {
+        "text": null,
+        "anchorText": "הַבְּכֹ֥ר",
+        "gloss": "the firstborn (no name given), then Vashni (or \"and the second\")",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "Joel (the firstborn), so that the next word reads \"and the second (Abijah)\"",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete has ὁ πρωτότοκος Σανεὶ καὶ Ἀβιά, \"the firstborn Sanei and Abia\": the Hebrew wording, with Vashni as a name and no Joel. Joel is credited to some Greek manuscripts and the Syriac (compare 6:33 and 1 Samuel 8:2 per the notes)."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint mss, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk, Syr",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "some LXX mss, Syr, Arabic",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A28&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "Syriac, some LXX mss",
+          "url": "https://biblehub.com/bsb/1_chronicles/6.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "some LXX manuscripts"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "All five name Samuel's firstborn Joel and so read the Hebrew וַשְׁנִי \"Vashni\" as \"and the second\", with some Greek manuscripts and the Syriac; Swete has Vashni (Σανεί) and no Joel, so the Greek text is not in the pack, and the reading of וַשְׁנִי goes with the plus rather than being a record of its own.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-6-59",
+      "ref": "1 Chronicles 6:59",
+      "hebrewRef": "1Chr.6.44",
+      "osisRef": "1Chr.6.59",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "13wvJ",
+      "masoretic": {
+        "text": null,
+        "anchorText": "מִגְרָשֶׁ֔יהָ",
+        "gloss": "(Ashan and its pasturelands,) then Beth-shemesh, with no town between",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "καὶ τὴν Αττὰν καὶ τὰ περσπόρια αὐτῆς",
+          "textForm": "edition",
+          "gloss": "and Attan (Juttah) and its pasturelands",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Chronicles 6:59",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: καὶ τὴν Ἀσὰν καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Αττὰν καὶ τὰ περσπόρια αὐτῆς, καὶ τὴν Βασάμυς (περσπόρια is the digitization's misprint for περισπόρια); NET calls the added town Juttah.",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "Syriac; see Septuagint, Joshua 21:16",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A59&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "Syriac; Joshua 21:16",
+          "url": "https://biblehub.com/bsb/1_chronicles/6.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX, Syriac",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A59&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A59&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A59&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A59&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek adds a town with its pasturelands between Ashan and Beth-shemesh (Αττάν, which NET identifies as Juttah, as in Joshua 21:16); only NIV prints it and NET notes it.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-6-60",
+      "ref": "1 Chronicles 6:60",
+      "hebrewRef": "1Chr.6.45",
+      "osisRef": "1Chr.6.60",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "13jVW",
+      "masoretic": {
+        "text": null,
+        "anchorText": "בִנְיָמִ֗ן",
+        "gloss": "(from the tribe of) Benjamin: Geba first, no Gibeon",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "Gibeon (and its pasturelands)",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete's list begins καὶ τὴν Γάβαι καὶ τά περισπόρια αὐτῆς, \"and Gabai (Geba) and its pasturelands\", with no Gibeon; the Greek that ESV and BSB cite is not in the pack."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint, Syriac; compare Joshua 21:17",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A60&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A60&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX, Syriac; Joshua 21:17",
+          "url": "https://biblehub.com/bsb/1_chronicles/6.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A60&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A60&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A60&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "ESV and NIV add Gibeon to Benjamin's towns, as in Joshua 21:17, with the Greek and Syriac per ESV's and BSB's notes; Swete's Greek lacks it as the Hebrew does, so the Greek text is not in the pack.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-6-77",
+      "ref": "1 Chronicles 6:77",
+      "hebrewRef": "1Chr.6.62",
+      "osisRef": "1Chr.6.77",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "13ckn",
+      "masoretic": {
+        "text": null,
+        "anchorText": "זְבוּלֻ֔ן",
+        "gloss": "(from the tribe of) Zebulun: Rimmono first",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "Jokneam and its pasturelands, Kartah and its pasturelands",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete: ἐκ φυλῆς Ζαβουλὼν τὴν Ῥεμμὼν καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Θαχχειὰ καὶ τὰ περισπόρια αὐτῆς, with no Jokneam or Kartah; the Greek that NIV, NET and BSB cite is not in the pack."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "see Septuagint, Joshua 21:34",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A77&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A77&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX; see Joshua 21:34",
+          "url": "https://biblehub.com/bsb/1_chronicles/6.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A77&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A77&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+6%3A77&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "NIV adds Jokneam and Kartah before Rimmono, as in Joshua 21:34, crediting the Greek, and NET and BSB note them; Swete's Greek lacks them as the Hebrew does, so the Greek text is not in the pack.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-8-29",
+      "ref": "1 Chronicles 8:29",
+      "osisRef": "1Chr.8.29",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "13Lzj",
+      "masoretic": {
+        "text": null,
+        "anchorText": "גִבְע֑וֹן",
+        "gloss": "the father of Gibeon (no name given)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "Jeiel",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete: καὶ ἐν Γαβαὼν κατῴκησεν πατὴρ Γαβαών, \"and in Gibeon lived the father of Gibeon\", with no name, as the Hebrew. The name is placed after \"the father of Gibeon\", where the Hebrew of 9:35 has it (written יעואל, read יְעִיאֵל)."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+8%3A29&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint mss; see 9:35",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+8%3A29&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+8%3A29&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX; 1Ch 9:35",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+8%3A29&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "some LXX mss; see 9:35",
+          "url": "https://biblehub.com/bsb/1_chronicles/8.htm"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "some LXX mss",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+8%3A29&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "some LXX manuscripts"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "ESV, NIV, NRSVUE and CSB name the father of Gibeon Jeiel, as 9:35 does, from some Greek manuscripts (ESV and NRSVUE with no note in the pack, a name counted as printed); NET notes it, and Swete's Greek has no name, as the Hebrew.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-8-30",
+      "ref": "1 Chronicles 8:30",
+      "osisRef": "1Chr.8.30",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "13Yts",
+      "masoretic": {
+        "text": null,
+        "anchorText": "וּבַ֥עַל",
+        "gloss": "(Kish, Baal,) then Nadab, with no Ner",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "and Ner",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete: καὶ Σοὺρ καὶ Κεὶς καὶ Βααλακαὶμ καὶ Ἀδὰδ, with no Ner; at 9:36 both the Hebrew and Swete (Νήρ) have him."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "some Septuagint mss; see 9:36",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+8%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "some LXX mss",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+8%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "some LXX mss; see 9:36",
+          "url": "https://biblehub.com/bsb/1_chronicles/8.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+8%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+8%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+8%3A30&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "NIV adds Ner to the sons of Gibeon's father, as 9:36 has him, from some Greek manuscripts, and NET and BSB note it; Swete's Greek lacks him as the Hebrew does.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-9-41",
+      "ref": "1 Chronicles 9:41",
+      "osisRef": "1Chr.9.41",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "13iGP",
+      "masoretic": {
+        "text": null,
+        "anchorText": "וְתַחְרֵֽעַ׃",
+        "gloss": "Pithon, Melech and Tahrea, with no Ahaz",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "some LXX manuscripts",
+          "text": null,
+          "textForm": null,
+          "gloss": "and Ahaz",
+          "edition": null,
+          "sources": [],
+          "textNote": "Swete's 9:41 ends Φαιθὼν καὶ Μάλαχ καὶ Θαράχ, with no Ahaz, and Ἀχάζ opens 9:42 as in the Hebrew. CSB lists the LXX first; NIV and BSB credit the Vulgate and Syriac and refer to the Septuagint. The Hebrew of 8:35 ends with וְאָחָז."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+9%3A41&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "cites": "Vulgate, Syriac; see Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+9%3A41&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+9%3A41&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX, Syr, Tg, Vg, Arabic",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+9%3A41&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+9%3A41&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "Vulgate, Syriac; see LXX",
+          "url": "https://biblehub.com/bsb/1_chronicles/9.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "some LXX manuscripts"
+          }
+        ],
+        "count": {
+          "variantInText": 5,
+          "masoreticInText": 0,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB",
+            "NET"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "All five add Ahaz as a fourth son of Micah, as 8:35 has him and 9:42 assumes, crediting the Greek with the Vulgate and Syriac; Swete's 9:41 lacks him as the Hebrew does, so the Greek text is not in the pack.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-9-42",
+      "ref": "1 Chronicles 9:42",
+      "osisRef": "1Chr.9.42",
+      "kind": "substitution",
+      "wordIds": [
+        "13EcU",
+        "13Yth"
+      ],
+      "masoretic": {
+        "text": "יַעְרָ֔ה וְיַעְרָ֗ה",
+        "gloss": "Jarah, and Jarah",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "Ἰάδα, καὶ Ἰάδα",
+          "textForm": "edition",
+          "gloss": "Jada, and Jada (Jadah)",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Chronicles 9:42",
+          "sources": [
+            "swete-first1k"
+          ],
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "NIV",
+          "cites": "some Hebrew mss, Septuagint; see 8:36",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+9%3A42&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "NET",
+          "cites": "some Hebrew mss, LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+9%3A42&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "some Hebrew mss, LXX",
+          "url": "https://biblehub.com/bsb/1_chronicles/9.htm"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "ESV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+9%3A42&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+9%3A42&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+9%3A42&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 1,
+          "masoreticInText": 4,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "NIV"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "Jadah (Greek Ἰάδα, with dalet) for the Hebrew Jarah (resh), twice: a different full consonant, so a different name form (8:36 has Jehoaddah per the notes); only NIV prints it, and NET and BSB note it.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-11-34",
+      "ref": "1 Chronicles 11:34",
+      "osisRef": "1Chr.11.34",
+      "kind": "omission",
+      "wordIds": [
+        "13FGW"
+      ],
+      "masoretic": {
+        "text": "בְּנֵ֗י",
+        "gloss": "the sons of (Hashem the Gizonite)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": null,
+          "textForm": null,
+          "gloss": "(lacks \"the sons of\": Hashem the Gizonite, one man)",
+          "edition": null,
+          "sources": [],
+          "lacks": true,
+          "textNote": "Swete reads Βενναίας ὁ Σομολογεννουνείν, \"Bennaias the Somologennounite\", one man whose garbled name may take in the letters of \"the sons of Hashem\"; it does not show the shorter text that CSB credits to the LXX."
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "compare Septuagint, 2 Samuel 23:32",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+11%3A34&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "compare Gk",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+11%3A34&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "notedBy": [
+        {
+          "translation": "CSB",
+          "cites": "LXX; 2Sm 23:32",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+11%3A34&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+11%3A34&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+11%3A34&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "url": "https://biblehub.com/bsb/1_chronicles/11.htm"
+        }
+      ],
+      "preferred": {
+        "reading": "masoretic",
+        "count": {
+          "variantInText": 2,
+          "masoreticInText": 3,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NRSVUE"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "partly verified",
+      "note": "ESV and NRSVUE print one warrior, \"Hashem the Gizonite\", without \"the sons of\", comparing the Greek, and CSB notes that the LXX lacks the words; Swete has a single garbled name instead, so the shorter text is not in the pack. Not recorded: Jashen and Shammah (NET, BSB), names from the 2 Samuel 23:32–33 parallel, not a witness.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
+    },
+    {
+      "id": "1chr-12-33",
+      "ref": "1 Chronicles 12:33",
+      "hebrewRef": "1Chr.12.34",
+      "osisRef": "1Chr.12.33",
+      "kind": "addition",
+      "wordIds": [],
+      "afterWordId": "13e3V",
+      "masoretic": {
+        "text": null,
+        "anchorText": "וְלַעֲדֹ֖ר",
+        "gloss": "and to help (no one named)",
+        "source": "public/data/original-languages/hebrew (UXLC-corrected OSHB words); ids from OSHB wlc/*.xml @ 3d15126"
+      },
+      "readings": [
+        {
+          "witness": "G",
+          "sigla": "LXX",
+          "text": "τῷ Δαυεὶδ",
+          "textForm": "edition",
+          "gloss": "(to help) David",
+          "edition": "Swete, The Old Testament in Greek (Cambridge), as digitized in First1KGreek (tlg0527); mainly Codex Vaticanus, with Alexandrinus or Sinaiticus where Vaticanus is lacking",
+          "sweteRef": "1 Chronicles 12:33",
+          "sources": [
+            "swete-first1k"
+          ],
+          "textNote": "Swete: βοηθῆσαι τῷ Δαυεὶδ οὐ χεροκένως, \"to help David, not empty-handed\".",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "followedBy": [
+        {
+          "translation": "ESV",
+          "cites": "Septuagint",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+12%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NIV",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+12%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "NRSVUE",
+          "cites": "Gk",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+12%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "CSB",
+          "cites": "LXX",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+12%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        },
+        {
+          "translation": "BSB",
+          "cites": "LXX",
+          "url": "https://biblehub.com/bsb/1_chronicles/12.htm"
+        }
+      ],
+      "notedBy": [],
+      "neither": [],
+      "notMentionedBy": [
+        {
+          "translation": "NET",
+          "url": "https://www.biblegateway.com/passage/?search=1+Chronicles+12%3A33&version=ESV;NIV;NRSVUE;CSB;NET"
+        }
+      ],
+      "preferred": {
+        "reading": "variant",
+        "witnesses": [
+          {
+            "witness": "G",
+            "sigla": "LXX"
+          }
+        ],
+        "count": {
+          "variantInText": 4,
+          "masoreticInText": 1,
+          "neither": 0,
+          "of": 5,
+          "variantTranslations": [
+            "ESV",
+            "NIV",
+            "NRSVUE",
+            "CSB"
+          ]
+        }
+      },
+      "uhtDecision": null,
+      "confidence": "verified",
+      "note": "The Greek names David as the one Zebulun's troops came to help; ESV, NRSVUE and CSB print it with notes and NIV with the same words and no note (counted alike), while NET has no \"David\". Not recorded: the Greek \"not empty-handed\" for \"without a double heart\", noted by no one.",
+      "review": {
+        "pack": "12",
+        "notes": "docs/hebrew-variants/reviews/pack-12.md"
+      }
     }
   ],
   "dataLicense": "Each reading carries its own `license`. Q readings and their transcriptions quote ETCBC/dss (Abegg) and S readings the CACCHT Samaritan dataset: CC BY-NC 4.0. G readings from Swete (First1KGreek) are CC BY-SA 4.0. These quotations keep their own licences and credits; they are not relicensed under the app's MIT licence, and CC BY-NC and CC BY-SA material is not combined under one licence. A commercial reuser would have to remove the CC BY-NC readings. The pilot's G readings come from the CCAT text and must be replaced from Swete before display.",
@@ -35445,6 +37305,51 @@
       "ref": "1 Chronicles 29:22",
       "reason": "CSB's note (LXX, Tg, Vg; MT omits \"him\") is on a pronoun that all six supply after \"anointed\" (the Judges 16:2 rule); Swete's ἔχρσαν αὐτὸν (so digitized, for ἔχρισαν) only makes it explicit. The Greek's εἰς βασιλέα \"as king\" for לְנָגִיד and its lack of \"a second time\" are noted by no one.",
       "pack": "13"
+    },
+    {
+      "ref": "1 Chronicles 2:50",
+      "reason": "The Greek υἱοὶ, \"sons of\" Hur, for the Hebrew singular בֶּן־ before a list of three names: all six print \"the sons of Hur\", ESV and BSB citing the Greek and the others with no note. A singular \"son of\" before a list is ordinary in these genealogies and is rendered \"sons\" with no note by all five at 3:21 (וּבֶן־חֲנַנְיָה), where Swete also has υἱοὶ, so the Greek renders the same Hebrew and the notes mark no difference of meaning (2 Samuel 3:18). BSB's Ephrathah/Ephrath note is a spelling, and Swete's Σωβάρ for Shobal is noted by no one.",
+      "pack": "12"
+    },
+    {
+      "ref": "1 Chronicles 3:22",
+      "reason": "CSB's \"The son of Shecaniah: Shemaiah\" (LXX υἱὸς for the Hebrew \"sons of\") is the wording ESV and NRSVUE also print with no note: with one name following, \"son\" is ordinary English for the Hebrew plural (2 Samuel 3:18). Swete also has υἱὸς before the five sons of Shemaiah, so the singular is the Greek's own rendering, and it keeps \"six\" (ἕξ); NIV and NET print \"descendants\".",
+      "pack": "12"
+    },
+    {
+      "ref": "1 Chronicles 5:6",
+      "reason": "All six print the familiar \"Tiglath-pileser\" (the form of the king's name in 2 Kings, a parallel and not a witness) for the Hebrew Tilgath-pilneser; only CSB credits it to the LXX, and BSB calls the Hebrew form a variant spelling. Swete's αλγαβανάσαρ (first letter lost in the digitization) keeps the Hebrew's l-g order and its n, so no Q, G or S text in the data has the shorter form, and an l/g transposition alone is a form of the same name (2 Samuel 8:8). ESV, NIV, NRSVUE and NET print the familiar form with no note, so it is counted as the English form of the same king's name (when unsure, the MT), and CSB, printing the same words, with them; its note then marks no difference in the English (2 Samuel 3:18). If the familiar form were counted as following CSB's Greek (n is a full consonant, as Adoniram at 1 Kings 12:18), this would be a 5-of-5 record with null G text. Unlike 2 Kings 20:12 (Merodach, 5 of 5), where Swete itself reads the familiar form, no Greek in the data lacks the n here.",
+      "pack": "12"
+    },
+    {
+      "ref": "1 Chronicles 5:24",
+      "reason": "\"And Epher\" (Hebrew) for \"Epher\" (Greek Ὄφερ, with no καί): Swete lacks the conjunction, but a bare \"and\" before the first name of the list changes nothing in the meaning, unlike the repeated words recorded as omissions at Leviticus 14:31 and 2 Kings 18:17. All six print the list without \"and\", ESV and NRSVUE noting the Hebrew and NIV, CSB and NET with no note. Swete's forms of the names (Σεεί, Ἐσδριήλ, Ἰελειήλ) are noted by no one.",
+      "pack": "12"
+    },
+    {
+      "ref": "1 Chronicles 5:26",
+      "reason": "As at 5:6: all six print Tiglath-pileser for the Hebrew Tilgath-pilneser, only CSB citing the LXX. Swete's main text Θαγναφαμάσαρ is garbled (no l, and μ where the Hebrew has its n), and the Alexandrinus form Θαγλαθφαλνασαρ in a pasted apparatus scrap keeps the n, so no Greek in the data has the shorter form; the familiar English form is counted as the same king's name and CSB's note marks no difference in the English. Swete's Φαλώχ for Pul and its lack of Hara are noted by no one.",
+      "pack": "12"
+    },
+    {
+      "ref": "1 Chronicles 7:13",
+      "reason": "Shillem (NIV prints it; NIV, NET and BSB credit some Hebrew and Greek manuscripts, with Genesis 46:24 and Numbers 26:49) differs from the Hebrew Shallum only in the vowel letter vav: a spelling of the same name. Swete has a third form, Σαλωμών, noted by no one; Jahziel/Jahzeel (BSB) is also a spelling.",
+      "pack": "12"
+    },
+    {
+      "ref": "1 Chronicles 7:25",
+      "reason": "\"Resheph his son\": all six print \"his son\" after Resheph, as after every other name in the line; NIV and BSB credit it to some Greek manuscripts, but ESV, NRSVUE, CSB and NET supply it with no note, so it makes explicit what the list implies (Exodus 23:2, Judges 16:2). Swete does not have it either: it reads Σάραφ καὶ Θάλεες υἱοὶ αὐτοῦ, \"Saraph and Thalees his sons\".",
+      "pack": "12"
+    },
+    {
+      "ref": "1 Chronicles 11:20",
+      "reason": "Three notes, none a Q, G or S difference of meaning: (a) Abishai for the Hebrew Abshai (NRSVUE, Greek Ἀβεισά) is a spelling (yod only); (b) \"won a name\" against the Hebrew \"did not attain\" (NRSVUE citing the Greek) is the Masoretic qere וְלוֹ for the written ולא, which all six print and the Greek ὀνομαστὸς agrees with, and the app already shows the qere (2 Samuel 1:8); (c) ESV's and NRSVUE's \"chief of the Thirty\" has only the Syriac behind it (BSB), and Swete has τῶν τριῶν, \"the three\".",
+      "pack": "12"
+    },
+    {
+      "ref": "1 Chronicles 12:18",
+      "reason": "\"And he said\" (Greek καὶ εἶπεν) before Amasai's words: all six print it, only NRSVUE with a note, so it makes explicit what the speech implies (Judges 16:2). The Greek \"Go, you and your people\" for \"Yours, David, and with you\" is noted by no one, and \"the Thirty\" is the written Hebrew (read \"the officers\"), which the Greek τριάκοντα agrees with.",
+      "pack": "12"
     }
   ]
 }
