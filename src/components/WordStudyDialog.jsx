@@ -3,7 +3,7 @@ import { studyWord, sourceVerseWords, loadOccurrenceTranslations, occurrenceKey 
 import GreekWordForm from './GreekWordForm'
 import { TextualAdditionBracket } from './VerseText'
 import { textualAdditionRanges } from '../data/textualAdditions'
-import { greekWordLinkTranslations } from '../data/originalLanguages'
+import { greekWordLinkTranslations, HEBREW_SOURCE_EDITION, HEBREW_SOURCE_LICENSE } from '../data/originalLanguages'
 import { getTranslationById } from '../data/translations'
 import { NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
 import { UKRK_DISPLAY_ABBR, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
@@ -134,7 +134,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
               {translation.status === 'matched' && translation.missingCount > 0 && <p className="text-xs mt-1 text-gray-600 dark:text-gray-300">Some occurrences in this verse have no checked translation match.</p>}
             </div>}
             <p className={`mt-2 ${showTranslation ? 'text-sm text-gray-600 dark:text-gray-300' : ''}`}>
-              {showTranslation && <span className="block text-xs mb-1">{data.sourceId === 'N1904' ? 'Greek · N1904' : 'Hebrew / Aramaic · WLC'}</span>}
+              {showTranslation && <span className="block text-xs mb-1">{data.sourceId === 'N1904' ? 'Greek · N1904' : `Hebrew / Aramaic · ${HEBREW_SOURCE_EDITION}`}</span>}
               <OccurrenceText text={row.text} translationId={data.sourceId} ranges={row.ranges} additions={textualAdditionRanges(
                 data.sourceId, row.book, row.chapter, row.verse, row.text
               )} />
@@ -143,7 +143,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
         })}</ul>
         {group.results.length > limit && <button className="border rounded px-3 py-2 mt-3" onClick={() => setLimit(value => value + 40)}>Show more</button>}
       </>}
-      {data.kind === 'lemma' && <p className="text-xs mt-4">{data.sourceId === 'WLC-OSHB' ? 'Original work of the Open Scriptures Hebrew Bible · CC BY 4.0; WLC text · public domain. Source homograph identifiers and Hebrew/Aramaic distinctions are retained. Written readings are indexed; qere alternatives remain separate.' : 'N1904 morphology: Ulrik Sandborg-Petersen, building on Maurice A. Robinson · Biblical Humanities · CC0. BSB word correspondences: Berean translation tables · public domain. Different textual readings remain unlinked.'}</p>}
+      {data.kind === 'lemma' && <p className="text-xs mt-4">{data.sourceId === 'WLC-OSHB' ? `${HEBREW_SOURCE_LICENSE}. Original work of the Open Scriptures Hebrew Bible. Source homograph identifiers and Hebrew/Aramaic distinctions are retained. Written readings are indexed and qere alternatives remain separate.` : 'N1904 morphology: Ulrik Sandborg-Petersen, building on Maurice A. Robinson · Biblical Humanities · CC0. BSB word correspondences: Berean translation tables · public domain. Different textual readings remain unlinked.'}</p>}
     </>}
   </dialog>
 }

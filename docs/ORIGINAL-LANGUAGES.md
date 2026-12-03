@@ -1,22 +1,31 @@
 # Original languages in parallel reading
 
-Choose **Original languages** in the Parallel Bible selector. The reader names the actual source witness: **Westminster Leningrad Codex / Open Scriptures Hebrew Bible** for Hebrew and Aramaic, and **Nestle 1904** for the Greek New Testament. These are named textual editions, not a claim to possess the authors' lost physical manuscripts. The Septuagint is an ancient Greek translation of the Old Testament and can be a separate named option later.
+Choose **Original languages** in the Parallel Bible selector. The reader names the actual source witness: **Leningrad Codex (UXLC 2.6) · Open Scriptures Hebrew Bible** for Hebrew and Aramaic, and **Nestle 1904** for the Greek New Testament. These are named textual editions, not a claim to possess the authors' lost physical manuscripts. The Septuagint is an ancient Greek translation of the Old Testament and can be a separate named option later.
 
 The NT package contains 27 books, 260 chapters and 7,943 verse records. The OT package contains all 39 books and 23,144 mapped verse records, with Hebrew/Aramaic language labels from OSHB morphology and right-to-left display. The exact written reading remains in the verse; traditional read-aloud alternatives (**qere**) appear separately, never concatenated as though both were spoken text. Pointing and cantillation are preserved without Unicode normalization; morphological slashes are display separators and are removed.
 
 ## Hebrew and Aramaic source
 
-Pinned source: [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f/wlc), commit `3d15126fb1ef74867fc1434be1942e837932691f`. The XML identifies WLC 4.20. WLC text is public domain; OSHB metadata is CC BY 4.0. **Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb**. Our adaptation removes morphology slashes, separates reading notes, labels languages and maps references for BSB comparison. The source license is retained in `scripts/original-languages/OSHB-LICENSE.md`.
+The displayed text uses the [Unicode/XML Leningrad Codex (UXLC 2.6)](https://tanach.us/) corrections on the word IDs, lemmas, and morphology of [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f/wlc), pinned at `3d15126fb1ef74867fc1434be1942e837932691f`. UXLC biblical Hebrew text: may be copied without restriction (tanach.us); OSHB metadata: CC BY 4.0.
+
+Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. Our adaptation removes morphology slashes, applies written-text corrections while retaining OSHB word identities, separates reading notes, labels languages, and maps references for BSB comparison. See [Hebrew text corrections](./HEBREW-UXLC.md) for the edition and correction process. The OSHB license is in `scripts/original-languages/OSHB-LICENSE.md`.
+
+In parallel mode, witness markers open the Hebrew reading details and their
+source and licence credits. A preferred alternate reading can be switched
+back to the Masoretic wording for that passage. Greek quotations display in
+Greek beside the Hebrew. BSB markers open the publisher's public-domain
+footnotes. See the [Hebrew variant proposal](./hebrew-variants/PROPOSAL.md) for
+the witnesses and scoring rules.
 
 The generator validates the pinned, unmodified source and records every source-file hash. It accounts for all **305,507 written source words** exactly once across mapped verses and separate headings. The 269 verse records containing Aramaic include mixed Hebrew/Aramaic boundaries, such as Daniel 2:4 and Genesis 31:47. Mixed verses retain both labels.
 
-OSHB's VerseMap supplies full WLC-to-KJV mappings; BSB's different partial boundaries are explicitly handled rather than assuming KJV numbering is identical. Full merge cases are 1 Samuel 20:42, 1 Kings 22:43, 1 Chronicles 12:4 and Numbers 26:1. BSB keeps WLC's full boundaries at 1 Kings 18:33–34, 20:2–3 and 22:21–22. Isaiah 63:19 / 64:1 splits before source word `23sJ1` (לוּא); Psalm 13:5–6 splits before אָשִׁירָה. Source references remain visible. Hebrew title verses in 63 Psalms are displayed separately, not folded into English verse 1. Where a title and body share one source verse, the witness's complete verse is preserved.
+OSHB's VerseMap supplies the source-to-KJV mappings. The reader accounts for BSB's different partial boundaries. Full merge cases are 1 Samuel 20:42, 1 Kings 22:43, 1 Chronicles 12:4 and Numbers 26:1. BSB keeps the full source boundaries at 1 Kings 18:33–34, 20:2–3 and 22:21–22. Isaiah 63:19 / 64:1 splits before source word `23sJ1` (לוּא); Psalm 13:5–6 splits before אָשִׁירָה. Source references remain visible. Hebrew title verses in 63 Psalms are displayed separately, not folded into English verse 1. Where a title and body share one source verse, the witness's complete verse is preserved.
 
-**Nehemiah 7:68 is absent from this WLC witness.** The parallel shows that absence; it does not copy Hebrew from Ezra or invent a replacement. Other source verses are checked against the app's BSB chapter/verse reference set. This reference mapping supports comparison, not word-level Hebrew-to-English equivalence. Primary editions marked with Western numbering (including SYNO-W) use the same mapped references. UKRK-R and the original text use independent columns in chapters with unchecked numbering. The reader shows both sets of references and lets you study Greek, Hebrew, and Aramaic words directly. Checked UKRK-R chapters keep their existing parallel word links.
+**Nehemiah 7:68 is absent from the installed Leningrad Codex text.** The parallel shows that absence; it does not copy Hebrew from Ezra or invent a replacement. Other source verses are checked against the app's BSB chapter/verse reference set. This reference mapping supports comparison, not word-level Hebrew-to-English equivalence. Primary editions marked with Western numbering (including SYNO-W) use the same mapped references. UKRK-R and the original text use independent columns in chapters with unchecked numbering. The reader shows both sets of references and lets you study Greek, Hebrew, and Aramaic words directly. Checked UKRK-R chapters keep their existing parallel word links.
 
 OT books load individually when opened, so enabling Genesis does not fetch the entire Hebrew Bible. Failed source loading leaves the primary text readable and does not substitute Greek. The APK bundles the static source files for offline use.
 
-To reproduce from an unmodified pinned OSHB clone:
+To reproduce the corrected text from the pinned OSHB clone and committed correction table:
 
 ```sh
 python3 scripts/generateHebrewOriginal.py --oshb /path/to/morphhb

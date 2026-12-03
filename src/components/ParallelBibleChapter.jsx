@@ -1,13 +1,16 @@
 import { useHeritageAudio } from './audio/AudioProvider'
 import { interactiveWordRanges } from '../services/wordStudy'
 import WordStudyDialog from './WordStudyDialog'
+import { HebrewVariantDialog, HebrewVariantMarker, HebrewVariantVerseText } from './HebrewVariantReading'
+import { loadHebrewVariantIndex } from '../data/hebrewVariants'
 import { getTranslationById, loadTranslation } from '../data/translations'
 import { useEffect, useLayoutEffect, useMemo, useRef, useCallback, useState } from 'react'
 import VerseText, { TextualAdditionNotes } from './VerseText'
 import BibleChapter from './BibleChapter'
 import { textualAdditionRanges } from '../data/textualAdditions'
+import { useBsbFootnotes } from '../data/bsbFootnotes'
 import VerseNumber from './VerseNumber'
-import { loadGreekWordLinks, greekWordLinkTranslations, originalSourceForBook, originalVerseLanguage, visibleVerseText } from '../data/originalLanguages'
+import { loadGreekWordLinks, greekWordLinkTranslations, originalSourceForBook, originalVerseLanguage, visibleVerseText, HEBREW_SOURCE_EDITION, HEBREW_SOURCE_TITLE, HEBREW_SOURCE_LICENSE } from '../data/originalLanguages'
 import { chapterWordAnchors } from '../services/parallelWordAnchors'
 import { getVerseLayout } from '../utils/verseLayout'
 import { getParallelVerseHighlightClasses } from '../utils/highlightColors'
@@ -34,7 +37,7 @@ function HebrewHeading({ heading, chapter, bookName }) {
 function HebrewVerseNotes({ verse }) {
   return (
     <div className="px-2 pb-2 text-xs text-gray-500 dark:text-gray-400" onClick={event => event.stopPropagation()}>
-      <span>{originalVerseLanguage(verse)} · WLC {verse.sourceRefs?.join(', ')}</span>
+      <span>{originalVerseLanguage(verse)} · {HEBREW_SOURCE_EDITION} {verse.sourceRefs?.join(', ')}</span>
       {verse.variants?.length > 0 && <details className="mt-1"><summary>Readings (qere)</summary><p className="mt-1">{verse.variants.map((variant, i) => <span key={i} className="block">Written: <bdi dir="rtl" className="text-base">{variant.written}</bdi> · Read: <bdi dir="rtl" className="text-base">{variant.reading}</bdi></span>)}</p></details>}
     </div>
   )
@@ -85,8 +88,42 @@ function ParallelBibleChapter({
   const [linkRetry, setLinkRetry] = useState(0)
   const original = secondaryTranslationId === 'ORIGINAL'
   const primaryOriginal = primaryTranslationId === 'ORIGINAL'
+  const { notesByVerse: bsbFootnotes, error: bsbFootnoteError, retry: retryBsbFootnotes } = useBsbFootnotes(
+    bookName, primaryTranslationId === 'BSB' || secondaryTranslationId === 'BSB',
+  )
+  const bsbNotesFor = (translation, chapter, verse) =>
+    translation === 'BSB' && !selectionMode ? bsbFootnotes.get(`${chapter}:${verse}`) : undefined
   const source = originalSourceForBook(bookName)
   const hebrew = original && source.id === 'WLC-OSHB'
+  const [hebrewVariants, setHebrewVariants] = useState(null)
+  const [hebrewVariantError, setHebrewVariantError] = useState(false)
+  const [hebrewVariantRetry, setHebrewVariantRetry] = useState(0)
+  const [openHebrewVariant, setOpenHebrewVariant] = useState(null)
+  const [hebrewChoices, setHebrewChoices] = useState({})
+  useEffect(() => {
+    if (!hebrew) return
+    let cancelled = false
+    setHebrewVariantError(false)
+    loadHebrewVariantIndex().then(index => {
+      if (!cancelled) setHebrewVariants(index)
+    }).catch(() => {
+      if (!cancelled) setHebrewVariantError(true)
+    })
+    return () => { cancelled = true }
+  }, [hebrew, hebrewVariantRetry])
+  useEffect(() => {
+    setOpenHebrewVariant(null)
+    setHebrewChoices({})
+  }, [bookName, secondaryChapter?.number, hebrew, selectionMode])
+
+  const hebrewChapterVariants = hebrew && !selectionMode && hebrewVariants?.chapters.get(`${bookName} ${secondaryChapter?.number}`)
+  const hebrewEdition = hebrew && !selectionMode && hebrewVariants?.editions.get(bookName)
+  const SecondaryVerseText = hebrew ? HebrewVariantVerseText : VerseText
+  const variantProps = verseNumber => hebrew ? {
+    entries: hebrewChapterVariants?.get(verseNumber),
+    choices: hebrewChoices,
+    onOpen: setOpenHebrewVariant,
+  } : {}
   const linkTranslations = [...greekWordLinkTranslations, 'ORIGINAL']
   const canLink = source.id === 'N1904'
     && linkTranslations.includes(primaryTranslationId) && linkTranslations.includes(secondaryTranslationId)
@@ -285,6 +322,9 @@ function ParallelBibleChapter({
         if (heldStudyClick.current) { heldStudyClick.current = false; event.preventDefault(); event.stopPropagation() }
       }}
     >
+      {bsbFootnoteError && <p role="status" className="mb-2 px-2 text-sm text-gray-600 dark:text-gray-300">
+        BSB footnotes could not load. <button type="button" className="underline" onClick={retryBsbFootnotes}>Retry footnotes</button>
+      </p>}
       {(original || canLink) && <div className="mb-4 rounded-lg border border-gray-200 p-3 text-sm text-gray-600 dark:border-gray-700 dark:text-gray-300">
         <div className="font-semibold text-gray-900 dark:text-gray-100">{original ? 'Original languages' : 'Word links'} · {hebrew ? 'Hebrew / Aramaic' : 'Greek New Testament'}</div>
         <p><a className="underline" href={source.url} target="_blank" rel="noreferrer">{source.title}</a>.</p>
@@ -293,7 +333,15 @@ function ParallelBibleChapter({
           {[primaryTranslationId, secondaryTranslationId].filter(id => id !== 'ORIGINAL').map(id => <div key={id}>{translationDisplayAbbr(id)} NT: {getTranslationById(id)?.greekSource}</div>)}
         </div>}
         {separateOriginal && <p className="mt-2">This chapter uses separate columns because the verse numbers have no checked alignment yet. Tap or hold an original word to study it.</p>}
-        {hebrew && <details className="mt-2 text-xs"><summary>Source and verse numbering</summary><p className="mt-1">WLC 4.20 as maintained by OSHB. Written readings appear in the text; traditional read-aloud alternatives (qere) are listed separately. Hebrew and Aramaic labels follow source morphology. Original source references are retained where numbering differs. Nehemiah 7:68 is absent from this witness.</p><p className="mt-1">Original work of the Open Scriptures Hebrew Bible available at <a className="underline" href="https://github.com/openscriptures/morphhb">github.com/openscriptures/morphhb</a>. WLC text is public domain; metadata is <a className="underline" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Adapted for BSB verse numbering and separate reading notes.</p></details>}
+        {hebrew && <details className="mt-2 text-xs">
+          <summary>Source and verse numbering</summary>
+          <p className="mt-1">{HEBREW_SOURCE_TITLE}. Written readings appear in the text. Traditional read-aloud alternatives (qere) are listed separately. Hebrew and Aramaic labels follow source morphology. Original source references are retained where numbering differs. Nehemiah 7:68 is absent from this witness.</p>
+          <p className="mt-1">{HEBREW_SOURCE_LICENSE}. <a className="underline" href="https://github.com/openscriptures/morphhb">Open Scriptures Hebrew Bible</a>.</p>
+        </details>}
+        {hebrewEdition && <HebrewVariantMarker detail={hebrewEdition} chapterEdition onOpen={setOpenHebrewVariant} />}
+        {hebrew && hebrewVariantError && <p role="status" className="mt-2 text-xs">
+          Hebrew variant notes could not load. <button type="button" className="underline" onClick={() => setHebrewVariantRetry(value => value + 1)}>Retry variant notes</button>
+        </p>}
         {hebrew && !separateOriginal && <HebrewHeading heading={secondaryChapter?.superscription} chapter={secondaryChapter?.number} bookName={bookName} />}
         {canLink && !separateOriginal ? <>
           <label className="mt-2 flex items-center gap-2"><input type="checkbox" checked={showWordLinks} onChange={event => setShowWordLinks(event.target.checked)} /> Word links</label>
@@ -309,6 +357,13 @@ function ParallelBibleChapter({
       </div>}
       {heldMessage && <div role="region" aria-label="Selected word match" className="word-match-bar sticky top-16 z-20 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-900 p-3 mb-3 shadow-sm flex flex-wrap items-center justify-between gap-2"><span role="status">{heldMessage}</span>{activeWord?.notes?.length > 0 && <details className="w-full text-sm"><summary>Reading note</summary>{activeWord.notes.map((note, index) => <p key={index} className="mt-1">{note}</p>)}</details>}<div className="flex flex-wrap items-center gap-2">{activeWord?.counterparts?.filter(ref => ref.chapter !== activeWord.chapter || ref.verse !== activeWord.verse).map(ref => <button key={`${ref.translationId}:${ref.chapter}:${ref.verse}`} className="rounded border px-3 py-2 text-sm" onClick={() => showCounterpart(ref)}>Show {ref.translationId === 'ORIGINAL' ? 'Original' : translationDisplayAbbr(ref.translationId)} {ref.chapter}:{ref.verse}</button>)}<button className="rounded border px-3 py-2 text-sm font-semibold" onClick={() => setStudy(activeWord)}>Study word</button><button className="rounded px-3 py-2" aria-label="Clear word match" onClick={() => { setActiveWord(null); setStudy(null) }}>✕</button></div></div>}
       {study && !linksLoading && <WordStudyDialog word={study} onClose={() => setStudy(null)} onNavigate={onOccurrenceNavigate} navigateToOriginal={separateOriginal} />}
+      {hebrew && !selectionMode && openHebrewVariant && <HebrewVariantDialog
+        detail={openHebrewVariant}
+        sources={hebrewVariants.sources}
+        choice={hebrewChoices[openHebrewVariant.record.id]}
+        onChoose={(id, choice) => { setActiveWord(null); setHebrewChoices(current => ({ ...current, [id]: choice })) }}
+        onClose={() => setOpenHebrewVariant(null)}
+      />}
       {separateOriginal ? <div className="grid grid-cols-2 gap-2 sm:gap-4">
         <section aria-label={`${translationDisplayAbbr(primaryTranslationId)} chapter text`} className="min-w-0 [overflow-wrap:anywhere]">
           <h3 className="mb-2 px-2 font-semibold">{translationDisplayAbbr(primaryTranslationId)}</h3>
@@ -331,7 +386,7 @@ function ParallelBibleChapter({
                   lang={hebrew ? verse.languages?.length === 1 ? verse.languages[0] : 'he' : 'grc'}
                   data-verse-content data-book={bookName} data-chapter={secondaryChapter.number}
                   data-verse={verse.number} data-translation={secondaryTranslationId}>
-                  <VerseText text={verse.text} translationId={secondaryTranslationId} wordLinks={getWords('secondary', verse.number)}
+                  <SecondaryVerseText text={verse.text} {...variantProps(verse.number)} translationId={secondaryTranslationId} wordLinks={getWords('secondary', verse.number)}
                     activeWordLink={activeWord?.id} onWordLink={studyWord} onWordTap={selectWord} />
                 </p>
               </div>
@@ -417,7 +472,7 @@ function ParallelBibleChapter({
                     data-verse={verseNumber}
                     data-translation={primaryTranslationId}
                   >
-                    {primaryVerse ? <VerseText text={primaryVerse.text} layout={primaryLayout} highlights={primaryHighlights} additions={primaryAdditions} translationId={primaryTranslationId} wordLinks={primaryWords} activeWordLink={activeWord?.id} onWordLink={studyWord} onWordTap={selectWord} /> : <MissingVerse translationId={primaryTranslationId} joinedWith={primaryJoinedWith} />}
+                    {primaryVerse ? <VerseText text={primaryVerse.text} layout={primaryLayout} highlights={primaryHighlights} additions={primaryAdditions} translationId={primaryTranslationId} footnotes={bsbNotesFor(primaryTranslationId, primaryChapter.number, verseNumber)} wordLinks={primaryWords} activeWordLink={activeWord?.id} onWordLink={studyWord} onWordTap={selectWord} /> : <MissingVerse translationId={primaryTranslationId} joinedWith={primaryJoinedWith} />}
                   </p>
                 </div>
 
@@ -434,7 +489,7 @@ function ParallelBibleChapter({
                     dir={original ? source.direction : undefined}
                     lang={hebrew ? secondaryVerse?.languages?.length === 1 ? secondaryVerse.languages[0] : 'he' : original ? 'grc' : undefined}
                   >
-                    {secondaryVerse ? <VerseText text={secondaryVerse.text} layout={secondaryLayout} highlights={secondaryHighlights} additions={secondaryAdditions} translationId={secondaryTranslationId} wordLinks={secondaryWords} activeWordLink={activeWord?.id} onWordLink={studyWord} onWordTap={selectWord} /> : <MissingVerse translationId={secondaryTranslationId} joinedWith={secondaryJoinedWith} />}
+                    {secondaryVerse ? <SecondaryVerseText text={secondaryVerse.text} {...variantProps(secondaryNumber)} layout={secondaryLayout} highlights={secondaryHighlights} additions={secondaryAdditions} translationId={secondaryTranslationId} footnotes={bsbNotesFor(secondaryTranslationId, secondaryChapter.number, secondaryNumber)} wordLinks={secondaryWords} activeWordLink={activeWord?.id} onWordLink={studyWord} onWordTap={selectWord} /> : <MissingVerse translationId={secondaryTranslationId} joinedWith={secondaryJoinedWith} />}
                   </p>
                 </div>
               </div>
@@ -453,13 +508,13 @@ function ParallelBibleChapter({
                       data-verse={verseNumber}
                       data-translation={primaryTranslationId}
                     >
-                      {primaryVerse ? <VerseText text={primaryVerse.text} layout={primaryLayout} highlights={primaryHighlights} additions={primaryAdditions} translationId={primaryTranslationId} wordLinks={primaryWords} activeWordLink={activeWord?.id} onWordLink={studyWord} onWordTap={selectWord} /> : <MissingVerse translationId={primaryTranslationId} joinedWith={primaryJoinedWith} />}
+                      {primaryVerse ? <VerseText text={primaryVerse.text} layout={primaryLayout} highlights={primaryHighlights} additions={primaryAdditions} translationId={primaryTranslationId} footnotes={bsbNotesFor(primaryTranslationId, primaryChapter.number, verseNumber)} wordLinks={primaryWords} activeWordLink={activeWord?.id} onWordLink={studyWord} onWordTap={selectWord} /> : <MissingVerse translationId={primaryTranslationId} joinedWith={primaryJoinedWith} />}
                     </p>
                   </div>
                 </div>
 
                 <div className="rounded-md bg-white/70 dark:bg-black p-2 cursor-pointer" onClick={selectionMode ? undefined : () => handleVerseClick(rowNumber)}>
-                  <div className="text-[11px] uppercase tracking-wide text-gray-600 dark:text-gray-400 font-semibold mb-1">{original ? hebrew ? `${originalVerseLanguage(secondaryVerse)} · WLC / OSHB` : source.label : translationDisplayAbbr(secondaryTranslationId)}</div>
+                  <div className="text-[11px] uppercase tracking-wide text-gray-600 dark:text-gray-400 font-semibold mb-1">{original ? hebrew ? `${originalVerseLanguage(secondaryVerse)} · ${HEBREW_SOURCE_EDITION}` : source.label : translationDisplayAbbr(secondaryTranslationId)}</div>
                   <div className="flex items-start gap-2">
                     <VerseNumber number={secondaryNumber} label={secondaryVerse?.numberLabel} bookmarked={bookmarked} selectionMode={selectionMode || Boolean(primaryJoinedWith)} textSize={textSize} onToggle={() => onBookmarkToggle(primaryChapter.number, verseNumber, primaryVerse?.text || secondaryVerse?.text || '')} />
                     <p
@@ -473,7 +528,7 @@ function ParallelBibleChapter({
                       dir={original ? source.direction : undefined}
                       lang={hebrew ? secondaryVerse?.languages?.length === 1 ? secondaryVerse.languages[0] : 'he' : original ? 'grc' : undefined}
                     >
-                      {secondaryVerse ? <VerseText text={secondaryVerse.text} layout={secondaryLayout} highlights={secondaryHighlights} additions={secondaryAdditions} translationId={secondaryTranslationId} wordLinks={secondaryWords} activeWordLink={activeWord?.id} onWordLink={studyWord} onWordTap={selectWord} /> : <MissingVerse translationId={secondaryTranslationId} joinedWith={secondaryJoinedWith} />}
+                      {secondaryVerse ? <SecondaryVerseText text={secondaryVerse.text} {...variantProps(secondaryNumber)} layout={secondaryLayout} highlights={secondaryHighlights} additions={secondaryAdditions} translationId={secondaryTranslationId} footnotes={bsbNotesFor(secondaryTranslationId, secondaryChapter.number, secondaryNumber)} wordLinks={secondaryWords} activeWordLink={activeWord?.id} onWordLink={studyWord} onWordTap={selectWord} /> : <MissingVerse translationId={secondaryTranslationId} joinedWith={secondaryJoinedWith} />}
                     </p>
                   </div>
                 </div>

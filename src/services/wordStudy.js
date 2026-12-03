@@ -1,5 +1,5 @@
 import { loadTranslation } from '../data/translations'
-import { hebrewOriginalBooks, visibleVerseText, verseWordLinks, loadGreekWordLinks, greekWordLinkTranslations } from '../data/originalLanguages'
+import { hebrewOriginalBooks, visibleVerseText, verseWordLinks, loadGreekWordLinks, greekWordLinkTranslations, HEBREW_SOURCE_TITLE, originalSourceForBook } from '../data/originalLanguages'
 import { occurrenceWordAnchors } from './parallelWordAnchors'
 import { translationDisplayText } from '../utils/translationDisplay'
 
@@ -136,7 +136,7 @@ export async function studyWord(word) {
   if (word.translationId === 'ORIGINAL' && hebrewOriginalBooks[word.book]) {
     const data = await loadHebrewConcordance()
     const ids = hebrewLemmaIds(data, word)
-    if (ids.length) return { kind: 'lemma', sourceId: 'WLC-OSHB', scope: 'Hebrew / Aramaic Old Testament · WLC / OSHB',
+    if (ids.length) return { kind: 'lemma', sourceId: 'WLC-OSHB', scope: `Hebrew / Aramaic Old Testament · ${HEBREW_SOURCE_TITLE}`,
       groups: ids.map(id => ({ ...data.lemmas[id], results: hebrewOccurrences(data, id) })) }
   }
   if ((word.translationId === 'ORIGINAL' && !hebrewOriginalBooks[word.book]) || word.sourceRange) {
@@ -154,7 +154,8 @@ export async function studyWord(word) {
       .map(match => [match.index, match.index + match[0].length])
     if (ranges.length) results.push({ book: book.name, chapter: chapter.number, verse: verse.number, text: visibleVerseText(verse.text), count: ranges.length, ranges })
   }
-  return { kind: 'form', sourceId: word.translationId === 'ORIGINAL' ? 'WLC-OSHB' : word.translationId, scope: word.translationId === 'ORIGINAL' ? `${word.book} · WLC / OSHB` : word.translationId,
+  const originalSource = word.translationId === 'ORIGINAL' ? originalSourceForBook(word.book) : null
+  return { kind: 'form', sourceId: originalSource?.id || word.translationId, scope: originalSource ? `${word.book} · ${originalSource.title}` : word.translationId,
     groups: [{ lemma: word.word, strongs: [], results }] }
 }
 

@@ -1,9 +1,14 @@
 import { splitParagraphText } from '../utils/verseLayout'
 
+export const HEBREW_SOURCE_EDITION = 'UXLC 2.6'
+export const HEBREW_SOURCE_TITLE = `Leningrad Codex (${HEBREW_SOURCE_EDITION}) · Open Scriptures Hebrew Bible`
+export const HEBREW_SOURCE_LICENSE = 'UXLC biblical Hebrew text: may be copied without restriction (tanach.us); OSHB metadata: CC BY 4.0'
+export const HEBREW_SOURCE_URL = 'https://tanach.us/'
+
 export const originalLanguages = {
   id: 'ORIGINAL', abbr: 'Original', name: 'Original languages', language: 'Original languages',
-  description: 'Hebrew/Aramaic · WLC/OSHB; Greek · Nestle 1904. Source lemma concordances and reviewed translation word links.',
-  license: 'Public domain / CC0; OSHB metadata CC BY 4.0', parallelOnly: true,
+  description: `Hebrew/Aramaic · ${HEBREW_SOURCE_TITLE}. Greek · Nestle 1904. Source lemma concordances and reviewed translation word links.`,
+  license: `${HEBREW_SOURCE_LICENSE}. Greek text: public domain. Greek morphology: CC0.`, parallelOnly: true,
 }
 
 const translationLinks = new Map()
@@ -161,9 +166,9 @@ export const hebrewOriginalBooks = {
 
 export function originalSourceForBook(book) {
   return hebrewOriginalBooks[book] ? {
-    id: 'WLC-OSHB', label: 'Hebrew / Aramaic · WLC / OSHB',
-    title: 'Westminster Leningrad Codex · Open Scriptures Hebrew Bible',
-    url: 'https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f/wlc',
+    id: 'WLC-OSHB', label: `Hebrew / Aramaic · ${HEBREW_SOURCE_EDITION}`,
+    title: HEBREW_SOURCE_TITLE,
+    url: HEBREW_SOURCE_URL,
     direction: 'rtl',
   } : { id: 'N1904', label: 'Greek · Nestle 1904', title: 'Nestle 1904 · Biblical Humanities',
     url: 'https://github.com/biblicalhumanities/Nestle1904/tree/713f28a3b7d4d66132f5aa809fa223fe79762e5d/morph', direction: 'ltr' }

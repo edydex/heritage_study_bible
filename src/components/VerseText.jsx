@@ -3,6 +3,8 @@ import { splitParagraphText } from '../utils/verseLayout'
 import { getTextHighlightClasses } from '../utils/highlightColors'
 import { textualAdditionLabels, textualAdditionNote, textualAdditionNotesForChapter } from '../data/textualAdditions'
 import { translationDisplayText } from '../utils/translationDisplay'
+import { getSelectableVerseText } from '../utils/textSelection'
+import BsbFootnote from './BsbFootnote'
 
 function WordLink({ link, activeWordLink, onWordLink, onWordTap, children }) {
   const gesture = useRef(null), suppressClick = useRef(false)
@@ -67,7 +69,7 @@ export function TextualAdditionNotes({ bookName, chapters }) {
   </div>
 }
 
-function renderHighlightedText(text, startOffset, highlights, keyPrefix, wordLinks, activeWordLink, onWordLink, onWordTap, additions, translationId) {
+function renderHighlightedText(text, startOffset, highlights, keyPrefix, wordLinks, activeWordLink, onWordLink, onWordTap, additions, translationId, inserts, concealedRanges) {
   const boundaries = new Set([0, text.length])
   const annotations = [...highlights, ...wordLinks]
   annotations.forEach(highlight => {
@@ -78,9 +80,12 @@ function renderHighlightedText(text, startOffset, highlights, keyPrefix, wordLin
       boundaries.add(end)
     }
   })
-  for (const [start, end] of additions) {
+  for (const [start, end] of [...additions, ...concealedRanges]) {
     if (start > startOffset && start < startOffset + text.length) boundaries.add(start - startOffset)
     if (end > startOffset && end < startOffset + text.length) boundaries.add(end - startOffset)
+  }
+  for (const offset of inserts.keys()) {
+    if (offset > startOffset && offset < startOffset + text.length) boundaries.add(offset - startOffset)
   }
   const points = [...boundaries].sort((a, b) => a - b)
   return points.slice(0, -1).map((start, index) => {
@@ -105,9 +110,12 @@ function renderHighlightedText(text, startOffset, highlights, keyPrefix, wordLin
         : <mark key={`${keyPrefix}-h${index}`} data-highlight-color={highlight.color || 'yellow'} className={`rounded-sm px-0 ${getTextHighlightClasses(highlight.color)}`}>{value}</mark>
       : <span key={`${keyPrefix}-t${index}`}>{value}</span>
     const link = wordLinks.find(item => item.startOffset < startOffset + end && item.endOffset > startOffset + start)
-    const renderedWord = link
-      ? <WordLink key={`${keyPrefix}-w${index}`} link={link} activeWordLink={activeWordLink} onWordLink={onWordLink} onWordTap={onWordTap}>{rendered}</WordLink>
-      : rendered
+    const concealed = concealedRanges.some(([from, to]) => from <= startOffset + start && to >= startOffset + end)
+    let renderedWord = rendered
+    if (concealed) renderedWord = <span hidden>{value}</span>
+    else if (link) {
+      renderedWord = <WordLink key={`${keyPrefix}-w${index}`} link={link} activeWordLink={activeWordLink} onWordLink={onWordLink} onWordTap={onWordTap}>{rendered}</WordLink>
+    }
     // A bracket may open in an earlier verse or close in a later one.
     const opening = additions.find(([at, , meta]) => at === startOffset + start && meta?.open !== false)
     const closing = additions.find(([, at, meta]) => at === startOffset + end && meta?.close !== false)
@@ -115,16 +123,17 @@ function renderHighlightedText(text, startOffset, highlights, keyPrefix, wordLin
       {opening && <TextualAdditionBracket opening translationId={translationId} range={opening} />}
       {renderedWord}
       {closing && <TextualAdditionBracket translationId={translationId} range={closing} />}
+      {inserts.get(startOffset + end)}
     </Fragment>
   })
 }
 
-function renderFormattedLine(line, keyPrefix, startOffset, highlights, wordLinks, activeWordLink, onWordLink, onWordTap, additions, translationId) {
+function renderFormattedLine(line, keyPrefix, startOffset, highlights, wordLinks, activeWordLink, onWordLink, onWordTap, additions, translationId, inserts, concealedRanges) {
   let cursor = startOffset
   return line.split(/(<b>.*?<\/b>)/g).map((part, index) => {
     const match = part.match(/^<b>(.*?)<\/b>$/)
     const value = match ? match[1] : part
-    const rendered = renderHighlightedText(value, cursor, highlights, `${keyPrefix}-${index}`, wordLinks, activeWordLink, onWordLink, onWordTap, additions, translationId)
+    const rendered = renderHighlightedText(value, cursor, highlights, `${keyPrefix}-${index}`, wordLinks, activeWordLink, onWordLink, onWordTap, additions, translationId, inserts, concealedRanges)
     cursor += value.length
     if (match) {
       return <strong key={`${keyPrefix}-b${index}`} className="font-bold">{rendered}</strong>
@@ -149,7 +158,7 @@ function ParagraphMarker({ editorial = false }) {
   )
 }
 
-export default function VerseText({ text, translationId, layout = null, highlights = [], additions: rawAdditions = [], wordLinks = [], activeWordLink = null, onWordLink, onWordTap }) {
+export default function VerseText({ text, translationId, layout = null, highlights = [], additions: rawAdditions = [], wordLinks = [], activeWordLink = null, onWordLink, onWordTap, inlineInserts = [], footnotes = [], concealedRanges = [] }) {
   const display = translationDisplayText(translationId, text)
   const { startsParagraph, segments } = splitParagraphText(display)
   // Textual marks use raw offsets; the leading ¶ is not rendered as text.
@@ -157,12 +166,26 @@ export default function VerseText({ text, translationId, layout = null, highligh
   const additions = lead
     ? rawAdditions.map(([start, end, meta]) => [Math.max(0, start - lead), end - lead, meta])
     : rawAdditions
+  const inserts = new Map()
+  const addInsert = (offset, key, content) => {
+    if (!inserts.has(offset)) inserts.set(offset, [])
+    inserts.get(offset).push(<Fragment key={key}>{content}</Fragment>)
+  }
+  for (const { offset, key, content } of inlineInserts) addInsert(offset, key, content)
+  footnotes.forEach((note, index) => {
+    // The extraction tool records the number of Unicode characters before
+    // the marker. Convert that raw prefix to our visible UTF-16 offsets.
+    const prefix = note.offset == null ? display : Array.from(display).slice(0, note.offset).join('')
+    const offset = getSelectableVerseText(prefix).length
+    addInsert(offset, `footnote-${note.chapter}-${note.verse}-${note.text}-${index}`, <BsbFootnote note={note} />)
+  })
   const showLeadingMarker = startsParagraph || Boolean(layout?.breakBefore)
   let currentOffset = 0
 
   return (
     <>
       {showLeadingMarker && <ParagraphMarker editorial={!startsParagraph && layout?.editorialBreak === true} />}
+      {inserts.get(0)}
       {segments.map((segment, segmentIndex) => {
         const lines = segment.replace(/\s*\|\|\s*/g, '\n').split('\n')
         if (segmentIndex > 0) currentOffset += 1
@@ -183,7 +206,8 @@ export default function VerseText({ text, translationId, layout = null, highligh
                 return (
                   <span key={`line-${lineIndex}`}>
                     {lineIndex > 0 && <><br /><span data-selection-ignore className="inline-block w-4" /></>}
-                    {renderFormattedLine(line, `${segmentIndex}-${lineIndex}`, lineOffset, highlights, wordLinks, activeWordLink, onWordLink, onWordTap, additions, translationId)}
+                    {(lineIndex > 0 || segmentIndex > 0) && inserts.get(lineOffset)}
+                    {renderFormattedLine(line, `${segmentIndex}-${lineIndex}`, lineOffset, highlights, wordLinks, activeWordLink, onWordLink, onWordTap, additions, translationId, inserts, concealedRanges)}
                   </span>
                 )
               })()

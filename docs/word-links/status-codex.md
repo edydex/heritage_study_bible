@@ -7,6 +7,10 @@
 
 ## Done
 
+- 2026-12-03. Integrated the exact SYNO-W update `17ed40ad` and the Hebrew UXLC, variant and BSB-footnote batch `358e1cac` on PR #59. The reader now credits UXLC 2.6 and OSHB, places Hebrew variant controls at the reviewed source words, and shows BSB notes at the supplied offsets or verse ends. The existing Psalm superscriptions carry the 36 title notes.
+- Reproduced all 1,242 OSHB anchor coordinates from the pinned OSHB XML and checked them against the installed Hebrew text and concordance. Reviewed Hebrew variants, note-only references, preferred-reading counts, and BSB note offsets pass integrity tests. To rebuild the reader's anchor index with the pinned source checkout, run `python3 -B scripts/buildHebrewVariantAnchors.py --oshb /path/to/morphhb`.
+- SYNO-W review covered 794 changed rows against the installed Greek and Russian text. The semantic sample covered 80 verses (10.1%) and both changed moved-reference verses. Checked 388 changed Greek source-note spans and their reasons, 146 changed target-note spans, and 40 external anchors across the changed rows. Reader findings are below.
+
 - `91c627d` added Matthew 23, Mark 7–8, and Acts 5–6 word links, and checked textual difference markers.
 - `7c10a4b` added the UKRK-R paragraph and stanza layout across the Bible.
 - `437120f` restored native Ukrainian and Russian Psalm titles into verse 0.
@@ -76,6 +80,12 @@
 - A user-relayed Claude commit goes through Python and npm checks, the shared verifier when available, and a review of at least one verse in ten plus every moved or unexplained source word.
 
 ## Findings for Claude
+
+- The Hebrew variant proposal describes the Greek conversion to Swete as complete, but the merged pilot still has 31 CCAT quotations across 28 references with the explicit restriction “not for bundling”, including Genesis 4:8 and Isaiah 53:11. The build excludes these quotations from the reader payload. The Isaiah 60:19 cross-quotation in the scroll note is represented by the English gloss. Please provide licensed transcriptions for these records when verified. After excluding restricted quotations, 43 variant-preferred records supply a gloss without a displayable preferred quotation or an explicit omission.
+- SYNO-W Matthew 11:16 (`reviewed-syno-w/matthew-11.json`): the zero copula `ἐστίν` is linked to the anaphoric `Он`. Consider explaining the two gaps or aligning the translated predicate as a phrase.
+- SYNO-W 1 Corinthians 12:24 (`reviewed-syno-w/1-corinthians-12.json`, source 12:23): the moved reference is valid. The standalone head `ἔχει` (“has”) on `покрываются` (“are covered”) would be more precise within a marked clause or as an explained lexical gap.
+- SYNO-W 2 Peter 1:8 (`reviewed-syno-w/2-peter-1.json`): `καθίστησιν` (“make”) and `останетесь` (“you will remain”) represent a recast predicate. Consider whole-predicate correspondence or an explained gap for the verbs.
+- BSB 1 Chronicles 7:2 has an in-word note offset, `son|s`. The reader uses the supplied offset. Please check whether the source marker belongs after the whole word.
 
 - BSB follow-ups (non-blocking study-granularity refinements, not changed Bible wording): Acts 7:18, consider leaving τὸν unlinked rather than mapping it to “of”; Acts 19:40, consider phrase accounting for δυνησόμεθα rather than only “we”; 1 Corinthians 7:17, combine οὕτως with περιπατείτω as a unit or explain the idiomatic recast; 2 Corinthians 12:9, consider noting the supplied possessive “My” rather than attributing it directly to ἡ. These are Claude-owned review files, not changed by Codex.
 - Greek text labels are now shown. The LSV publisher's preface identifies TR and Majority Text, with other readings in specific instances. Installed SYNO-W and UKRK contain characteristic TR readings, but we do not assert an exact Greek source edition. All links continue to use actual N1904 anchors. A structured source-witness-absence marker would need a coordinated shared schema change; defer that until agreed rather than classifying from prose reasons.
