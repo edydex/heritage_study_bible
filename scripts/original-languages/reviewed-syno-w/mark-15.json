@@ -1001,15 +1001,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative δέ is rendered \"Тогда\" (\"at that time\")."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual discourse transition is expressed by a Russian time adverb."
-        },
         {
           "tokens": [
             2,
@@ -1020,11 +1026,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian gives the temporal transition explicitly."
-        },
         {
           "text": "некто",
           "occurrence": 0,
@@ -1911,6 +1912,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "же",
+              "occurrence": 0
+            }
+          ],
+          "note": "γάρ in the indignant question (\"why, what evil...?\") is rendered by the particle же."
         }
       ],
       "unmappedSource": [
@@ -1922,23 +1935,12 @@
         },
         {
           "tokens": [
-            6
-          ],
-          "reason": "Actual explanatory γάρ is represented by an interrogative connective in Russian."
-        },
-        {
-          "tokens": [
             0
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "же",
-          "occurrence": 0,
-          "reason": "Russian gives a question particle. The actual conjunction signals explanation."
-        },
         {
           "text": "Он",
           "occurrence": 0,
@@ -2093,21 +2095,33 @@
             }
           ],
           "note": "Actual sufficient or fitting adjective with doing and a dative party forms an idiom of gratifying that party."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative δέ is rendered \"Тогда\"."
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "на",
+              "occurrence": 0
+            }
+          ],
+          "note": "Purpose ἵνα with the subjunctive is rendered by на with the verbal noun распятие."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual connective is expressed as temporal sequence in Russian."
-        },
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "Actual purpose connector introduces the passive crucifixion predicate. Russian nominalizes the event under a preposition."
-        },
         {
           "tokens": [
             0,
@@ -2119,18 +2133,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian states the sequence overtly."
-        },
-        {
-          "text": "на",
-          "occurrence": 0,
-          "reason": "Russian introduces the purpose noun with a preposition."
-        }
-      ]
+      "unmappedTarget": []
     },
     "15:16": {
       "sourceText": "Οἱ δὲ στρατιῶται ἀπήγαγον αὐτὸν ἔσω τῆς αὐλῆς, ὅ ἐστιν Πραιτώριον, καὶ συνκαλοῦσιν ὅλην τὴν σπεῖραν.",
@@ -5292,19 +5295,19 @@
           "tokens": [
             3
           ],
-          "reason": "Actual conjunction connects the running and filling participles. Russian gives those as a sequence of finite predicates."
+          "reason": "καί joins running and filling, which Russian lists without a conjunction; the Russian и follows TR τε before \"placing\"."
         }
       ],
       "unmappedTarget": [
         {
-          "text": "и",
-          "occurrence": 0,
-          "reason": "Russian coordinates the now finite filling with the subsequent participial action. The actual additive sits earlier."
-        },
-        {
           "text": "на",
           "occurrence": 0,
           "reason": "Russian gives a preposition with the stick. Actual Greek gives the instrumental or positional party in dative."
+        },
+        {
+          "text": "и",
+          "occurrence": 0,
+          "reason": "Russian follows TR περιθείς τε \"and placing\"; N1904 has no connective before περιθείς."
         }
       ]
     },
@@ -6744,6 +6747,18 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "что",
+              "occurrence": 0
+            }
+          ],
+          "note": "After a verb of wondering, εἰ \"if\" has the sense \"that\" and is rendered \"что\"."
         }
       ],
       "unmappedSource": [
@@ -6755,12 +6770,6 @@
         },
         {
           "tokens": [
-            4
-          ],
-          "reason": "Actual first εἰ gives whether in the wondering. Russian gives an asserted fact introduced by that."
-        },
-        {
-          "tokens": [
             0,
             9
           ],
@@ -6768,11 +6777,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "что",
-          "occurrence": 0,
-          "reason": "Russian explicitly reports the death as the object of surprise. Actual Greek uses an interrogative particle."
-        },
         {
           "text": "Он",
           "occurrence": 0,
@@ -7109,6 +7113,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐκ πέτρας \"(hewn) out of rock\" is rendered as location, \"в скале\"."
         }
       ],
       "unmappedSource": [
@@ -7117,12 +7133,6 @@
             0
           ],
           "reason": "Actual initial connective is implicit."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "Actual Greek describes the rock as the material from which the tomb was cut. Russian expressly marks location in the rock."
         },
         {
           "tokens": [
@@ -7143,11 +7153,6 @@
           "text": "и",
           "occurrence": 0,
           "reason": "Printed TR adds the connective between buying and taking down. Actual Greek has adjacent participles."
-        },
-        {
-          "text": "в",
-          "occurrence": 0,
-          "reason": "Russian locates the cutting in the rock. Actual Greek gives a material relation."
         }
       ]
     },

@@ -1643,6 +1643,18 @@
             }
           ],
           "note": "The actual present copula carries first-person plural; Russian writes the subject of the same creation identification explicitly with no overt copula."
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "нам исполнять",
+              "occurrence": 0
+            }
+          ],
+          "note": "περιπατήσωμεν \"we should walk (in them)\" is rendered \"for us to carry out\", with its subject as the dative нам."
         }
       ],
       "unmappedSource": [
@@ -1650,10 +1662,9 @@
           "tokens": [
             15,
             16,
-            17,
-            18
+            17
           ],
-          "reason": "Actual purpose clause states that we should walk in those works. Russian compresses it into a dative participant and distinct performing infinitive."
+          "reason": "ἵνα has no separate word because Russian uses a dative with an infinitive, and ἐν αὐτοῖς \"in them\" has none because которые already names the works."
         },
         {
           "tokens": [
@@ -1662,13 +1673,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "нам исполнять",
-          "occurrence": 0,
-          "reason": "The translation expands what God prepared into something for us to perform. The Greek has a separate purpose clause with first-person plural walk in them."
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:11": {
       "sourceText": "Διὸ μνημονεύετε ὅτι ποτὲ ὑμεῖς τὰ ἔθνη ἐν σαρκί, οἱ λεγόμενοι ἀκροβυστία ὑπὸ τῆς λεγομένης περιτομῆς ἐν σαρκὶ χειροποιήτου,",
@@ -2636,11 +2641,11 @@
               "occurrence": 0
             }
           ],
-          "note": "The first written hostility noun belongs to actual 2:14 and is physically rendered in Russian 2:15.",
           "sourceReference": {
             "chapter": 2,
             "verse": 14
-          }
+          },
+          "note": "The first written hostility noun belongs to actual 2:14 and is physically rendered in Russian 2:15."
         },
         {
           "sourceTokens": [
@@ -2652,11 +2657,11 @@
               "occurrence": 0
             }
           ],
-          "note": "Actual 2:14 dative flesh noun after ἐν is rendered by Russian instrumental in 2:15.",
           "sourceReference": {
             "chapter": 2,
             "verse": 14
-          }
+          },
+          "note": "Actual 2:14 dative flesh noun after ἐν is rendered by Russian instrumental in 2:15."
         },
         {
           "sourceTokens": [
@@ -2668,11 +2673,11 @@
               "occurrence": 0
             }
           ],
-          "note": "The actual 2:14 genitive pronoun supplies the Russian possessive at the next verse.",
           "sourceReference": {
             "chapter": 2,
             "verse": 14
-          }
+          },
+          "note": "The actual 2:14 genitive pronoun supplies the Russian possessive at the next verse."
         },
         {
           "sourceTokens": [
@@ -3445,15 +3450,21 @@
             }
           ],
           "note": "The actual genitive adjective is substantival (Mounce, exact verse). Russian expresses the cornerstone with adjective plus noun. No independent stone noun is written."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "имея",
+              "occurrence": 0
+            }
+          ],
+          "note": "The genitive absolute ὄντος \"being (the cornerstone)\" is turned into \"having (Christ as the cornerstone)\", with the believers as its subject."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "The actual being participle makes Christ the genitive subject of the cornerstone description. Russian changes that construction to having Christ as the cornerstone."
-        },
         {
           "tokens": [
             2,
@@ -3462,13 +3473,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "имея",
-          "occurrence": 0,
-          "reason": "Russian makes the people described by the preceding clause the subject of having; the actual being participle has a different subject."
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:21": {
       "sourceText": "ἐν ᾧ πᾶσα οἰκοδομὴ συναρμολογουμένη αὔξει εἰς ναὸν ἅγιον ἐν Κυρίῳ,",

@@ -1657,6 +1657,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "из",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν \"among\" (in both texts) is rendered partitively \"из\"."
+        },
+        {
+          "sourceTokens": [
+            22
+          ],
+          "targetPhrases": [
+            {
+              "text": "из",
+              "occurrence": 1
+            }
+          ],
+          "note": "διά \"through (my mouth)\" is rendered \"из (уст)\" \"from\", as in Matt 4:4."
         }
       ],
       "unmappedSource": [
@@ -1675,16 +1699,9 @@
         },
         {
           "tokens": [
-            17,
             18
           ],
-          "reason": "Actual writes among you, second person plural. Russian and printed TR express first-person selection from among us."
-        },
-        {
-          "tokens": [
-            22
-          ],
-          "reason": "Actual gives hearing through my mouth as an intermediary expression. Russian explicitly says from my mouth instead."
+          "reason": "Actual writes ὑμῖν \"you\"; Russian нас follows TR ἡμῖν \"us\"."
         },
         {
           "tokens": [
@@ -1699,19 +1716,14 @@
       ],
       "unmappedTarget": [
         {
-          "text": "из нас",
+          "text": "нас",
           "occurrence": 0,
-          "reason": "Russian gives from among us. Actual has among you, with a different explicit person and local relation."
+          "reason": "Russian follows TR ἡμῖν \"us\"; N1904 has ὑμῖν \"you\"."
         },
         {
           "text": "меня",
           "occurrence": 0,
           "reason": "Russian spells out me as the selected person. Actual and printed TR leave that object implicit in the mouth construction."
-        },
-        {
-          "text": "из",
-          "occurrence": 1,
-          "reason": "Russian writes from my mouth. Actual writes through my mouth, a distinct explicit relation."
         },
         {
           "text": "По",
@@ -3522,6 +3534,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "между",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐφ’ \"over\" (whom) is rendered \"among\" (whom) to fit the new verb."
+        },
+        {
+          "sourceTokens": [
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "возвестится",
+              "occurrence": 0
+            }
+          ],
+          "note": "The perfect passive ἐπικέκληται \"has been called\" (over them) is rendered as the future \"will be proclaimed\" (among them)."
         }
       ],
       "unmappedSource": [
@@ -3530,18 +3566,6 @@
             1
           ],
           "reason": "The actual modal particle is expressed through the Russian subjunctive-purpose construction without a separate word."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "Actual name-called-over-whom relation uses over/upon. Russian explicitly writes among whom."
-        },
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "Actual writes a name having been called or named over the people. Russian writes a future proclamation, a distinct lexical predicate."
         },
         {
           "tokens": [
@@ -3562,16 +3586,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "между",
-          "occurrence": 0,
-          "reason": "Russian gives among whom, whereas actual gives over/upon whom."
-        },
-        {
-          "text": "возвестится",
-          "occurrence": 0,
-          "reason": "Russian writes a future proclamation. Actual gives a perfect passive naming/calling predicate."
-        },
         {
           "text": "все",
           "occurrence": 1,
@@ -7079,15 +7093,21 @@
             }
           ],
           "note": "Actual take-along compound is rendered by Russian take without a separate accompaniment phrase."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀπό \"(departed) from Pamphylia\" is rendered as the place of departure, \"в Памфилии\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual explicitly gives from Pamphylia, whereas Russian gives in Pamphylia."
-        },
         {
           "tokens": [
             18
@@ -7103,11 +7123,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "в",
-          "occurrence": 0,
-          "reason": "Russian places the departure in Pamphylia. Actual explicitly writes from Pamphylia."
-        },
         {
           "text": "на которое они были посланы",
           "occurrence": 0,

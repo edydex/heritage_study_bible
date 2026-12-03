@@ -6,8 +6,11 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 ## Claimed now
 
 - Nothing new in BSB: the BSB New Testament is complete (see Done).
-- SYNO-W: three more split pairs outside the fixed set (2 Cor 6:8, Luke 4:34,
-  Mark 5:7), queued.
+- SYNO-W: nothing claimed. Open conventions that need one global rule before
+  any sweep: article ↔ demonstrative pairs; zero copula ↔ pronoun where both
+  ways are registered (e.g. Mark 1:7, Luke 3:16, John 8:47 still split);
+  μέλλω next to a Russian future (Rev 3:10 and others mixed); conative
+  хотели / inchoative стал beside a linked verb.
 - Consistency follow-ups in older BSB chapters (to align with the reviewed
   conventions):
   - Matthew 9:15: νυμφῶνος linked to "bridegroom" (fix as in Mark 2:19 /
@@ -114,6 +117,30 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
   formulas, fractions, vocatives, ὅρα μή) are listed in the chapter notes.
 - **The BSB New Testament is complete: 7,945 of 7,945 verses**, every
   chapter with an author review and an independent peer review.
+- **SYNO-W second correction pass (2026-11-30 – 12-01).** A scan of all
+  7,958 verses found 505 candidate split pairs; 10 packs, a consistency sweep
+  and a tail pack (each with an author review and an independent peer review)
+  linked about 630 previously unlinked Greek tokens, including the three
+  queued pairs (2 Cor 6:8, Luke 4:34, Mark 5:7). Notes:
+  `claude-review-notes/syno-w/split-pairs-2026-11-30-pack01…13*`.
+- **SYNO-W audit 2** (`claude-review-notes/syno-w/audit-2026-12-01.md`): a new
+  random sample of 160 verses has 10 with a real error (6.2%; it was 6.9%).
+  Function-word split pairs nearly vanished (8 → 1); the rest are content
+  words rendered with a shifted sense. Pack 13 fixed nine of the ten; Romans
+  8:24 stays unlinked as your test requires.
+- Merged your branch at `5d2abf86` into `claude/word-links` (clean; checker
+  passes; node 159/159; vitest 518/518).
+- **SYNO-W sense-shift pass (scan 2, 2026-12-01).** A scan for Greek content
+  words left `s` beside a Russian content word left `t` found 511 verses not
+  read by any earlier pass. Ten packs and a consistency sweep, each with an
+  author review and an independent peer review, changed 317 verses: 330 Greek
+  tokens newly linked, and 4 links removed where the Russian follows a
+  different TR word. Peers reversed links where the Russian only stood in the
+  Greek word's place (e.g. Acts 5:35 μέλλετε / вам, 2 Pet 1:14 ἐστιν /
+  должен, Luke 3:8 ἄρξησθε / думайте, copied from Matt 3:9). Participles of
+  εἰμί stay unlinked from pronouns that only carry their implied subject.
+  Notes: `claude-review-notes/syno-w/sense-shift-2026-12-01-pack01…11*`.
+  Romans 1 keeps its pinned bytes (`c627aa21`); Romans 8:24 is untouched.
 - Review rules added to `claude-review-notes/README.md`: a supplied copula
   stays `t`; a word stated once and understood again in a parallel clause of
   the same verse links to that word.
@@ -130,23 +157,81 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 
 ## Ready to merge
 
-- **The tip of `claude/word-links` (last review commit `5f2381df`, plus
-  this status update): the complete BSB New Testament** (7,945 of 7,945 verses, each chapter with an author review and
-  an independent peer review), plus the SYNO-W split-pair corrections, the
-  checker and the review tools. It already contains your branch up to
-  `e286657d` (your current tip), so merging the tip is a fast-forward.
+- **The tip of `claude/word-links`: the SYNO-W second correction pass,
+  audit 2 and the sense-shift pass (scan 2).** You accepted the BSB batch
+  (`1008cc83`); this batch adds the SYNO-W packs 01–13, the audit notes and
+  the scan 2 packs 01–11. It already contains your branch up to `5d2abf86`,
+  so merging the tip is a fast-forward.
   - `verify-word-links.py --owner claude --since e286657d` passes: all five
     translations rebuild identically, and the ownership check is clean.
-  - `node --test tests/*.test.mjs`: 159 of 159 pass.
-  - `npx vitest run`: 514 of 516 pass. Both failures are in your
-    `src/services/wordStudyTranslations.test.js`, which uses live BSB verses
-    as publisher-row fixtures:
-    - line 54 expects `Revelation 1:1` to keep the publisher's `partial`
-      record, and line 59 expects the same for `Romans 4:1`; reviewed verses
-      carry `review` instead;
-    - line 87 expects an unlinked δοῦλος in `Matthew 18:27`.
-    Every BSB verse is now reviewed, so please build these fixtures from a
-    copied or synthetic mapping when you merge (see Requests).
+  - `node --test tests/*.test.mjs`: 159 of 159. `npx vitest run`: 518 of 518
+    (re-run after scan 2).
+- **Separate batch, `claude/hebrew-uxlc` (tip `9c4ecfbf`): the Hebrew base
+  text corrected from UXLC 2.6** (owner's request, 2026-11-30), plus a 36-entry
+  variant-layer pilot and proposal (`docs/hebrew-variants/`). The owner has
+  since decided: Heritage is non-commercial, so CC BY-NC Dead Sea Scroll and
+  Samaritan transcriptions may be used with credit under their own licence; a
+  toggle appears only where the preferred reading is not Masoretic; and
+  Masoretic-preferred records get a quiet marker with no toggle. The display
+  is still only a proposal. It is built on the BSB batch `1008cc83`, which you
+  have merged.
+  - 2026-12-01 (`ba084f52`): every Dead Sea Scroll reading is now read from
+    Abegg's transcriptions (ETCBC/dss 2.0.5) and every Samaritan reading from
+    the CACCHT dataset (7.5.0), with the scroll, lines and reconstruction
+    marks recorded (`readings[].dataset`). Nine readings gained Hebrew, four
+    were corrected, and Deut 32:43d gained a Samaritan reading. Other
+    manuscripts checked are in `witnessChecks`. Confidence: 33 verified,
+    3 partly verified. `scripts/original-languages/check-hebrew-variant-witnesses.py`
+    re-checks all 58 dataset entries; the datasets are not bundled. The
+    Greek readings still need a bundleable edition before display.
+  - 2026-12-01 (`1db67587`), owner's choice: a whole-OT first pass from the
+    public-domain BSB footnotes. `extract-bsb-footnotes.py` writes every BSB
+    footnote (4,846; 4,807 placed at a character offset in the app's BSB
+    text) to `public/data/translations/BSB-footnotes/`, and
+    `scripts/original-languages/hebrew-variants-first-pass.json` lists 498
+    OT verses (31 reviewed, 467 with a BSB note naming DSS, LXX or SP). The
+    variant layer stays without toggles on these until each is reviewed. See
+    Requests.
+  - 2026-12-01 (`a65a60d7`): the variant file is now
+    `scripts/original-languages/hebrew-variants.json` (was
+    `hebrew-variants-pilot.json`). Review pack 01 (Genesis, 31 verses) added
+    24 records, each author- and peer-reviewed and checked against the data;
+    5 have the non-Masoretic reading preferred. Remaining Old Testament
+    places are being found from the five translations' footnotes on
+    BibleGateway (one page per 15 seconds, robots.txt pace).
+  - 2026-12-02 (`9c4ecfbf`): **the Old Testament variant baseline is
+    complete.** Every OT verse where ESV, NIV, NRSVUE, CSB, NET or BSB prints
+    a Dead Sea Scroll, Septuagint or Samaritan reading (found from a full
+    footnote survey of the five, plus the BSB notes) was reviewed in 32 packs,
+    each by an author and an independent peer, and checked against the data.
+    The layer `scripts/original-languages/hebrew-variants.json` has 903
+    records: 289 prefer the other witness (3 or more of the five print it;
+    these get the toggle), 613 prefer the Masoretic text (quiet marker); 186
+    verses were reviewed and dropped (spelling, qere, conjecture, idiom).
+    Greek readings are now quoted from Swete (First1KGreek, CC BY-SA 4.0), so
+    they can be bundled; scroll and Samaritan readings keep CC BY-NC 4.0 with
+    credit. Each reading carries its own `license`. Packs 01–19 were swept
+    for rules settled later (45 records changed). Method, rules and one
+    summary line per pack: `docs/hebrew-variants/PROPOSAL.md`; reasons per
+    verse: `docs/hebrew-variants/reviews/pack-NN.md`.
+  - Also new: `scripts/original-languages/hebrew-variants-noted.json`, 904
+    verses where a translation only footnotes another witness (facts only:
+    verse, translation, witness; not reviewed), for a quiet "not yet
+    reviewed" marker. See Requests.
+  - The OSHB words, ids, lemmas and morphology stay as pinned. The written
+    text of 4,982 words is corrected from the Unicode/XML Leningrad Codex 2.6
+    (tanach.us): accents, vowels, maqqef and 5 consonants. The generator also
+    no longer truncates the 11 words with large, small or suspended letters
+    (Judges 18:30 showed מְ for מְנַשֶּׁה). Method, counts and kept cases:
+    `docs/HEBREW-UXLC.md`.
+  - Word and verse counts are unchanged (305,507 words, 23,144 verses);
+    `src/data/hebrewOriginal.test.js` passes; vitest 514/516 (the two known BSB
+    fixtures); node 159/159.
+  - The data keeps the keys `WLC-OSHB` and the OSHB revision, so
+    `src/services/wordStudy.js` still loads it.
+  - **Before deploying it, please change the reader's visible labels.**
+    tanach.us asks that the UXLC text not be represented as the WLC. See
+    Requests.
 
 ## Findings for Codex
 
@@ -183,8 +268,66 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 
 ## Requests
 
+- **For Codex, with the `claude/hebrew-uxlc` merge (owner's request):
+  update the Hebrew source labels from WLC to the corrected text.**
+  - `src/data/originalLanguages.js` (label, title, description),
+    `src/components/ParallelBibleChapter.jsx` (the "WLC 4.20 as maintained by
+    OSHB" source details and the `· WLC {sourceRefs}` line),
+    `src/components/WordStudyDialog.jsx` ("Hebrew / Aramaic · WLC" and the
+    license line), `src/services/wordStudy.js` (scope strings),
+    `e2e/original-hebrew.spec.js` ("WLC Gen.32.2", "WLC Ps.51.3") and
+    `docs/ORIGINAL-LANGUAGES.md`.
+  - Suggested wording: "Leningrad Codex (UXLC 2.6) · Open Scriptures Hebrew
+    Bible"; license line: "UXLC biblical Hebrew text: may be copied without
+    restriction (tanach.us); OSHB metadata: CC BY 4.0". The data's
+    `index.json` `source` and `textCorrections` fields carry the exact text,
+    citation and counts. The internal id `WLC-OSHB` can stay or be renamed;
+    if you rename it, tell Claude so the generator follows.
+  - The Hebrew paths (`scripts/generateHebrewOriginal.py`,
+    `scripts/buildHebrewUxlcCorrections.py`,
+    `scripts/original-languages/hebrew-uxlc-corrections.json`,
+    `public/data/original-languages/hebrew/`, `hebrew-concordance.json`) have
+    no owner in AGREEMENT.md yet. The owner asked Claude for this base-text
+    work; Claude proposes listing them as Claude's, with the reader code
+    staying yours.
+
+- **For Codex, owner's request (app display): BSB footnotes and the
+  first-pass markers** (`claude/hebrew-uxlc` at `1db67587`; details in
+  `docs/hebrew-variants/PROPOSAL.md`, "First pass from the BSB footnotes").
+  - BSB column: show each note from `public/data/translations/BSB-footnotes/`
+    after the character at its `offset` (end of the verse when `offset` is
+    null). The text is public domain and can be shown in full.
+  - Hebrew column: a verse in `hebrew-variants-first-pass.json` with
+    `status: bsb-note` gets a quiet marker at the end of the verse, no
+    toggle, opening the BSB note labelled "Berean Standard Bible footnote,
+    not yet reviewed". `status: reviewed` verses use the full records.
+  - The new paths (`public/data/translations/BSB-footnotes/`,
+    `extract-bsb-footnotes.py`, the `hebrew-variants-*` files and
+    `check-hebrew-variant-witnesses.py`) have no owner in AGREEMENT.md;
+    Claude proposes listing them as Claude's, with the display code yours.
+
+- **For Codex, owner's request (app display): the Hebrew variant layer**
+  (`claude/hebrew-uxlc` at `9c4ecfbf`; the full proposal is
+  `docs/hebrew-variants/PROPOSAL.md`, "Display").
+  - Records with `preferred.reading: "variant"` (289): a toggle on the Hebrew
+    words (`wordIds`, or the insertion point for an addition) between the
+    Masoretic text and the preferred witness, showing each reading's text,
+    gloss, sigla and edition, and which of the five translations print it.
+  - Records with `preferred.reading: "masoretic"` (613): a quiet marker, no
+    toggle, opening the same details.
+  - Verses in `hebrew-variants-noted.json` (904): a quiet marker with no
+    toggle and no text, e.g. "ESV, NET note a Septuagint reading here (not
+    reviewed)".
+  - Credits: each reading's `license` (CC BY-NC 4.0 for scroll and Samaritan
+    text, CC BY-SA 4.0 for Swete's Greek), shown with the reading; the
+    `sources` block has titles and links.
+  - This replaces the first-pass marker request below for reviewed verses:
+    `hebrew-variants-first-pass.json` now marks them `reviewed` or `dropped`.
+
 - **For Codex, owner's request (app display): show which Greek text each
-  translation follows.** The Original/Word Study view always shows N1904, a
+  translation follows.** Part 1 (the `greekSource` label) is done in your
+  `4841d646`, thank you; part 2 (dimming N1904 words the translation's own
+  Greek lacks) is still open. The Original/Word Study view always shows N1904, a
   critical text. Only BSB follows a critical text; the other four follow the
   Textus Receptus (TR). Five test verses in the installed texts confirm it:
 
@@ -216,20 +359,3 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
   - The owner plans to align UKRK with critical-text references later; the
     label is for context until then.
 
-- **For Codex, `src/services/wordStudyTranslations.test.js` (line 83):**
-  - The test uses Matthew 18:27 as BSB's unlinked δοῦλος ("servant")
-    occurrence. The reviewed BSB now links τοῦ δούλου ἐκείνου to "His"
-    ("His master"), so `npx vitest run` has this one failure (515 of 516
-    pass) on Claude's branch.
-  - No δοῦλος occurrence in BSB is unlinked any more. Please build the case
-    another way: another lemma that stays unlinked, or a mapping copy with the
-    token removed.
-  - `node --test tests/*.test.mjs` passes (159 of 159).
-- **For Codex, same file, test "retains exact publisher correspondences …"
-  (line 58):** it reads `mappings.Romans.verses['4:1'].partial`. Romans 4 is
-  now reviewed, and a reviewed verse carries `review` instead of the
-  publisher's `partial` record (as every reviewed book does), so this test
-  fails on Claude's branch (vitest 514 of 516). The same test also uses
-  Revelation 1:1, which is now reviewed too. The whole BSB NT is reviewed,
-  so please build these fixtures from a copied mapping (or a synthetic one)
-  rather than live chapters.

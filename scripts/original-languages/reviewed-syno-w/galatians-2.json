@@ -407,6 +407,18 @@
             }
           ],
           "note": "Actual present active subjunctive of running is expressed as exerting oneself in Russian; the overt subject realizes the verb’s first-person ending."
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 1
+            }
+          ],
+          "note": "δέ before the private presentation is rendered by additive и."
         }
       ],
       "unmappedSource": [
@@ -430,12 +442,6 @@
         },
         {
           "tokens": [
-            16
-          ],
-          "reason": "Actual δέ frames the separate or private presentation. Russian uses an additive word in that slot."
-        },
-        {
-          "tokens": [
             7,
             12,
             17
@@ -448,11 +454,6 @@
           "text": "там",
           "occurrence": 0,
           "reason": "Russian supplies a location. Actual αὐτοῖς denotes the people to whom the speaker presented something."
-        },
-        {
-          "text": "и",
-          "occurrence": 1,
-          "reason": "Russian supplies additive coordination before особо."
         }
       ]
     },
@@ -1177,26 +1178,38 @@
             }
           ],
           "note": "Actual verb in this context expresses adding or contributing. Russian divides the same predicate over its verb and more wording."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀπό \"from (those reputed)\" is rendered \"в знаменитых\" (in the eminent)."
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "И",
+              "occurrence": 1
+            }
+          ],
+          "note": "Explanatory γάρ is rendered by additive и."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            0
-          ],
-          "reason": "Actual ἀπό begins an expression from people of standing. Russian instead expresses the matter as being in those people."
-        },
-        {
-          "tokens": [
             4
           ],
           "reason": "Actual infinitive of being is unexpressed after the Russian adjective. Russian changes the first reputed-to-be-something construction."
-        },
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "The actual explanatory connector introduces the renewed clause; Russian instead supplies an additive connection."
         },
         {
           "tokens": [
@@ -1208,11 +1221,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "в",
-          "occurrence": 0,
-          "reason": "Russian supplies the locative in-people frame. Actual ἀπό expresses origin or source."
-        },
         {
           "text": "бы ни",
           "occurrence": 0,
@@ -1227,11 +1235,6 @@
           "text": "на",
           "occurrence": 0,
           "reason": "Russian adds на inside its expression for regarding a face. The Greek face noun is a direct object."
-        },
-        {
-          "text": "И",
-          "occurrence": 1,
-          "reason": "Russian adds coordination before the renewed statement."
         },
         {
           "text": "на",
@@ -1957,16 +1960,36 @@
             }
           ],
           "note": "Russian makes the first-person singular subject overt."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             8,
             9
           ],
-          "reason": "Actual intensive pronoun and demonstrative name this very thing as the object of doing. Russian instead adds an adverbial of exact performance."
-        },
+          "targetPhrases": [
+            {
+              "text": "в точности",
+              "occurrence": 0
+            }
+          ],
+          "note": "The emphatic αὐτὸ τοῦτο \"this very thing\" is rendered by the adverb \"в точности\" (exactly), since что already renders the object ὅ.",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                8
+              ],
+              "targetPhrases": [
+                {
+                  "text": "в точности",
+                  "occurrence": 0
+                }
+              ],
+              "note": "The intensive αὐτό carries the emphasis that в точности renders."
+            }
+          ]
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             1
@@ -1974,13 +1997,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "в точности",
-          "occurrence": 0,
-          "reason": "Russian modifies the performance with exactness rather than expressing the actual emphatic demonstrative object."
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:11": {
       "sourceText": "Ὅτε δὲ ἦλθεν Κηφᾶς εἰς Ἀντιόχειαν, κατὰ πρόσωπον αὐτῷ ἀντέστην, ὅτι κατεγνωσμένος ἦν.",
@@ -4347,15 +4364,21 @@
               "note": "Actual law noun."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "а",
+              "occurrence": 0
+            }
+          ],
+          "note": "Explanatory γάρ is rendered as a transition, \"а\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual γάρ expresses explanation. Russian uses a contrastive connective before its condition."
-        },
         {
           "tokens": [
             2,
@@ -4364,13 +4387,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "а",
-          "occurrence": 0,
-          "reason": "Russian marks a transition before if, where actual γάρ gives the reason."
-        }
-      ]
+      "unmappedTarget": []
     }
   }
 }

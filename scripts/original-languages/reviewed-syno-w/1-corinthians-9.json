@@ -2751,15 +2751,21 @@
             }
           ],
           "note": "Actual good and rather form one comparative adjective."
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "для",
+              "occurrence": 1
+            }
+          ],
+          "note": "ἐν ἐμοί \"in my case\" is rendered \"for me\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "Actual ἐν with first person gives in my case. Russian writes for me."
-        },
         {
           "tokens": [
             24
@@ -2778,11 +2784,6 @@
           "text": "для того",
           "occurrence": 0,
           "reason": "Russian supplies the demonstrative of purpose before its first subordinate clause."
-        },
-        {
-          "text": "для",
-          "occurrence": 1,
-          "reason": "Russian expresses the affected party as for me; actual preposition is ἐν."
         },
         {
           "text": "чтобы",
@@ -4060,15 +4061,21 @@
             }
           ],
           "note": "Actual second becoming has an overt Russian subject."
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "по крайней мере",
+              "occurrence": 0
+            }
+          ],
+          "note": "πάντως \"by all means\" is rendered in its sense \"at any rate, at least\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "Actual πάντως means by all means or assuredly. Russian instead gives an explicitly minimal qualification."
-        },
         {
           "tokens": [
             1,
@@ -4079,11 +4086,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "по крайней мере",
-          "occurrence": 0,
-          "reason": "Russian gives the lower extent. The actual adverb gives emphatic manner or assurance."
-        },
         {
           "text": "как",
           "occurrence": 0,
@@ -4707,27 +4709,38 @@
             }
           ],
           "note": "Actual manner adverb of uncertainty becomes a Russian directional phrase."
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            9,
-            10
-          ],
-          "reason": "Actual second comparison has its own negative before the air-beating phrase. Russian attaches negative to its preceding manner word and makes the following clause purposive."
-        }
-      ],
-      "unmappedTarget": [
-        {
-          "text": "не",
-          "occurrence": 1,
-          "reason": "Russian relocates the negation before its second manner marker. Actual negates the air-beating comparison directly."
         },
         {
-          "text": "чтобы только",
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "чтобы",
+              "occurrence": 0
+            }
+          ],
+          "note": "The comparison \"as one beating\" is rendered as a result clause \"so as to beat\"."
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "не",
+              "occurrence": 1
+            }
+          ],
+          "note": "The negation of the comparison is placed before так, as не#0 in the first clause."
+        }
+      ],
+      "unmappedSource": [],
+      "unmappedTarget": [
+        {
+          "text": "только",
           "occurrence": 0,
-          "reason": "Russian recasts the last participle as a limiting purpose clause."
+          "reason": "Russian adds a limiting \"only\" to the air-beating clause."
         }
       ]
     },

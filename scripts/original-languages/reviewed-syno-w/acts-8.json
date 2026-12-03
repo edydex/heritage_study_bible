@@ -610,15 +610,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "Distributive κατά (\"house by house\") is rendered \"в (дома)\" with the plural."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual distributes the entry from house to house. Russian uses a direct destination preposition."
-        },
         {
           "tokens": [
             3,
@@ -627,13 +633,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "в",
-          "occurrence": 0,
-          "reason": "Russian gives entering into houses. Actual writes κατά for the distribution among houses."
-        }
-      ]
+      "unmappedTarget": []
     },
     "8:4": {
       "sourceText": "Οἱ μὲν οὖν διασπαρέντες διῆλθον εὐαγγελιζόμενοι τὸν λόγον.",
@@ -1479,19 +1479,43 @@
             {
               "text": "Находился",
               "occurrence": 0
+            },
+            {
+              "text": "перед тем",
+              "occurrence": 0
             }
           ],
-          "note": "Actual describes the man as already present. Russian gives his presence in the corresponding main clause."
-        }
-      ],
-      "unmappedSource": [
+          "note": "προϋπῆρχεν \"was there before\" is split into \"was present\" and \"before that\", which Russian, like the KJV \"beforetime\", attaches to the magic."
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             16,
             17
           ],
-          "reason": "Actual explicitly says claiming himself to be someone great. Russian recasts claiming to be as presenting oneself as someone."
-        },
+          "targetPhrases": [
+            {
+              "text": "выдавая",
+              "occurrence": 0
+            }
+          ],
+          "note": "λέγων εἶναι \"claiming to be\" (someone great) is rendered \"passing himself off as\", as in 5:36.",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                16
+              ],
+              "targetPhrases": [
+                {
+                  "text": "выдавая",
+                  "occurrence": 0
+                }
+              ],
+              "note": "The actual speaking participle carries the claim."
+            }
+          ]
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             7,
@@ -1502,16 +1526,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "перед тем",
-          "occurrence": 0,
-          "reason": "Russian expressly places the practicing of magic earlier. Greek encodes prior presence within the main predicate rather than attaching a separate adverb to the magic participle."
-        },
-        {
-          "text": "выдавая",
-          "occurrence": 0,
-          "reason": "Russian frames the claim as giving himself out as someone. Actual uses a saying participle and being infinitive."
-        },
         {
           "text": "который",
           "occurrence": 0,
@@ -3780,15 +3794,21 @@
             }
           ],
           "note": "Actual if-then particles mark the uncertain outcome after the petition. Russian expresses it with a possibility phrase."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀπό after \"repent\" is rendered by в, the preposition покаяться governs."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual marks departure from wickedness. Russian describes repenting of a sin with a different prepositional frame."
-        },
         {
           "tokens": [
             10
@@ -3806,11 +3826,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "в",
-          "occurrence": 0,
-          "reason": "Russian names the fault with в. Actual uses ἀπό after repent."
-        },
         {
           "text": "Богу",
           "occurrence": 0,
@@ -3909,29 +3924,34 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            0,
-            9
-          ],
-          "reason": "Actual gives being in the gall and bond frame. Russian distinguishes being full of gall from being in bonds."
-        }
-      ],
-      "unmappedTarget": [
-        {
-          "text": "исполненного",
-          "occurrence": 0,
-          "reason": "Russian gives fullness of the gall. Actual does not print a filling predicate."
         },
         {
-          "text": "в",
-          "occurrence": 0,
-          "reason": "Russian gives this grammatical element explicitly without a separate actual Greek word at this position."
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "The one εἰς governs both nouns; Russian renders it only before the bonds and construes the gall with исполненного."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "исполненного",
+              "occurrence": 0
+            }
+          ],
+          "note": "The participle ὄντα \"being\" (in the gall) is rendered \"filled with\" (the gall)."
         }
-      ]
+      ],
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "8:24": {
       "sourceText": "ἀποκριθεὶς δὲ ὁ Σίμων εἶπεν Δεήθητε ὑμεῖς ὑπὲρ ἐμοῦ πρὸς τὸν Κύριον, ὅπως μηδὲν ἐπέλθῃ ἐπ’ ἐμὲ ὧν εἰρήκατε.",
@@ -5916,15 +5936,21 @@
               "occurrence": 3
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "совершился",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἤρθη \"was taken away\" is rendered \"was accomplished\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "Actual says judgment was taken away. Russian says judgment came to pass, retaining the prior judgment noun."
-        },
         {
           "tokens": [
             1,
@@ -5937,11 +5963,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "совершился",
-          "occurrence": 0,
-          "reason": "Russian gives the occurrence of judgment. Actual has the aorist passive of taking up or away."
-        },
         {
           "text": "Его",
           "occurrence": 0,
@@ -6953,6 +6974,18 @@
             }
           ],
           "note": "Actual went on his way. Russian uses continuing in the travel predicate with the same traveler."
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 1
+            }
+          ],
+          "note": "Explanatory γάρ is rendered by coordinating и."
         }
       ],
       "unmappedSource": [
@@ -6964,10 +6997,9 @@
         },
         {
           "tokens": [
-            19,
             22
           ],
-          "reason": "Actual uses an explanatory connector and gives his way with an explicit possessor. Russian uses a conjunction and leaves the path possessor implicit."
+          "reason": "Russian leaves the possessor of путь implicit."
         },
         {
           "tokens": [
@@ -6993,11 +7025,6 @@
         {
           "text": "они",
           "occurrence": 0,
-          "reason": "Russian gives this grammatical element explicitly without a separate actual Greek word at this position."
-        },
-        {
-          "text": "и",
-          "occurrence": 1,
           "reason": "Russian gives this grammatical element explicitly without a separate actual Greek word at this position."
         }
       ]

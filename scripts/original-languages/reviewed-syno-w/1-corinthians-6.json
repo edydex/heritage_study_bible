@@ -351,21 +351,33 @@
             }
           ],
           "note": "Actual judicial matter or case becomes a Russian judging action and a generic case noun."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Разве",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἤ introducing the rhetorical question is rendered \"разве\", as in Rom 7:1."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "же",
+              "occurrence": 0
+            }
+          ],
+          "note": "The transitional καί is rendered by postpositive \"же\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual or introduces the question. Russian uses a question particle instead."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "Actual additive conjunction transitions to the condition; Russian uses the postpositive contrast."
-        },
         {
           "tokens": [
             11
@@ -382,16 +394,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Разве",
-          "occurrence": 0,
-          "reason": "Russian supplies an interrogative particle after discarding the actual coordinator."
-        },
-        {
-          "text": "же",
-          "occurrence": 0,
-          "reason": "Russian states its transition with же."
-        },
         {
           "text": "то",
           "occurrence": 0,
@@ -586,16 +588,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             1,
             2
           ],
-          "reason": "The actual postpositive contrast/inference is not separately expressed in Russian."
-        },
+          "targetPhrases": [
+            {
+              "text": "А",
+              "occurrence": 0
+            }
+          ],
+          "note": "Resumptive μὲν οὖν is rendered by \"а\"."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             11
@@ -611,11 +619,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "А",
-          "occurrence": 0,
-          "reason": "Russian supplies a contrastive connector."
-        },
         {
           "text": "вы",
           "occurrence": 0,
@@ -800,15 +803,21 @@
             }
           ],
           "note": "Actual negative construction gives not a single person."
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "неужели",
+              "occurrence": 0
+            }
+          ],
+          "note": "οὕτως \"so\" opening the indignant question (\"is it so that …\") is rendered \"can it really be\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "Actual οὕτως means thus or in this way. Russian supplies an interrogative particle."
-        },
         {
           "tokens": [
             16
@@ -816,13 +825,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "неужели",
-          "occurrence": 0,
-          "reason": "Russian marks a surprised question; actual Greek begins with a manner adverb."
-        }
-      ]
+      "unmappedTarget": []
     },
     "6:6": {
       "sourceText": "ἀλλὰ ἀδελφὸς μετὰ ἀδελφοῦ κρίνεται, καὶ τοῦτο ἐπὶ ἀπίστων;",
@@ -1131,22 +1134,27 @@
             }
           ],
           "note": "Actual middle/passive being deprived is expressed with a Russian periphrasis."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             1,
             2
           ],
-          "reason": "Actual transition particles are absorbed into the Russian sentence opener."
+          "targetPhrases": [
+            {
+              "text": "И",
+              "occurrence": 0
+            }
+          ],
+          "note": "Resumptive μὲν οὖν is rendered by \"и\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "И то",
+          "text": "то",
           "occurrence": 0,
-          "reason": "Russian introduces the previous situation as its overt subject."
+          "reason": "Russian supplies the correlative antecedent of the что-clause."
         },
         {
           "text": "бы вам",

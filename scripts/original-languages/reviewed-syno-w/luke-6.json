@@ -1792,10 +1792,15 @@
       "unmappedSource": [
         {
           "tokens": [
-            4,
+            4
+          ],
+          "reason": "Directed speech preposition is expressed by addressee case."
+        },
+        {
+          "tokens": [
             8
           ],
-          "reason": "Directed speech preposition is expressed by addressee case. Actual εἰ opens the question, which Russian phrases as what."
+          "reason": "Actual εἰ opens the question; Russian что follows the printed TR τί instead."
         },
         {
           "tokens": [
@@ -7979,16 +7984,33 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "из",
+              "occurrence": 0
+            }
+          ],
+          "note": "The speck \"in\" the eye is rendered as taken \"out of\" it."
+        },
+        {
+          "sourceTokens": [
+            40
+          ],
+          "targetPhrases": [
+            {
+              "text": "из",
+              "occurrence": 2
+            }
+          ],
+          "note": "Again ἐν \"in\" the eye is rendered \"из\" with the verb of taking out."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            12,
-            40
-          ],
-          "reason": "These two actual ἐν phrases locate the speck in an eye. Russian marks the eyes as source of removal, while the separate actual ἐκ with the beam has its own link."
-        },
         {
           "tokens": [
             3,
@@ -8027,16 +8049,6 @@
           "text": "как",
           "occurrence": 1,
           "reason": "Russian introduces the final infinitive with a manner marker not present as a separate Greek word."
-        },
-        {
-          "text": "из",
-          "occurrence": 0,
-          "reason": "Russian gives the source of taking the speck out, while actual ἐν locates the speck in the eye."
-        },
-        {
-          "text": "из",
-          "occurrence": 2,
-          "reason": "Russian again gives the source of removal, while this actual ἐν still locates the speck in the eye."
         }
       ]
     },
@@ -9295,17 +9307,28 @@
             }
           ],
           "note": "The actual accusative subject of the passive construction is the house, resumed in the Russian causal clause."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Он",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula is zero in Russian; its subject is expressed by Он."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1,
             7,
             16,
             24
           ],
-          "reason": "The present comparison copula and local connective occurrences are implicit or rearranged by Russian."
+          "reason": "The local connective occurrences are implicit or rearranged by Russian."
         },
         {
           "tokens": [
@@ -9324,11 +9347,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Он",
-          "occurrence": 0,
-          "reason": "Russian supplies the comparison subject; the later Russian house pronoun remains separate."
-        },
         {
           "text": "почему",
           "occurrence": 0,

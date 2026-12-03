@@ -1883,6 +1883,18 @@
             }
           ],
           "note": "Actual useful adjective becomes the noun of use in the added Russian result wording."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "к",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπ’ (οὐδὲν χρήσιμον) \"to (no) use\" keeps its preposition as к (пользе), with the negative moved to нимало не, parallel to ἐπὶ καταστροφῇ → к расстройству."
         }
       ],
       "unmappedSource": [
@@ -1891,12 +1903,6 @@
             5
           ],
           "reason": "Actual N1904 gives God. The complete printed TR and Russian give Lord in this place."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "The actual ἐπί joins the negative useful phrase to the preceding action. Russian supplies a more explicit clause."
         },
         {
           "tokens": [
@@ -1921,11 +1927,6 @@
           "text": "служит",
           "occurrence": 0,
           "reason": "Russian supplies a finite predicate where Greek directly gives the purpose or result expressions."
-        },
-        {
-          "text": "к",
-          "occurrence": 0,
-          "reason": "Russian expresses usefulness with its own preposition; actual Greek has the preposition over the whole nothing-useful expression."
         },
         {
           "text": "а",
@@ -2469,15 +2470,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "от",
+              "occurrence": 0
+            }
+          ],
+          "note": "περί \"concerning\" the truth is rendered \"от\" after отступили \"departed from\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual περί marks the matter with respect to which they went astray. Russian gives a source relation."
-        },
         {
           "tokens": [
             2,
@@ -2487,11 +2494,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "от",
-          "occurrence": 0,
-          "reason": "Russian gives truth as the point departed from. Greek uses the relation περί."
-        },
         {
           "text": "что",
           "occurrence": 0,
@@ -3955,28 +3957,70 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "чтобы",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί adding the second hoped-for outcome is rendered as purpose."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "они",
+              "occurrence": 0
+            },
+            {
+              "text": "освободились",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀνανήψωσιν \"come to their senses\" (and so escape the snare) is rendered \"be freed\"."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "уловил",
+              "occurrence": 0
+            },
+            {
+              "text": "их",
+              "occurrence": 0
+            }
+          ],
+          "note": "The passive \"captured alive\" is rendered actively, with the captured people as the object их."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "который",
+              "occurrence": 0
+            }
+          ],
+          "note": "The agent αὐτοῦ \"by him\" (the devil) becomes the relative subject который."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            0
+            8
           ],
-          "reason": "Actual Greek coordinates the recovery clause. Russian gives a second finite purpose clause after the preceding verse."
-        },
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual ἀνανήψωσιν refers to coming to their senses in the expression out of the snare. Russian instead names their release."
-        },
-        {
-          "tokens": [
-            7,
-            8,
-            9
-          ],
-          "reason": "Actual captured-alive passive has an explicit personal agent with ὑπό. Russian introduces an active captor with a relative and states the captured people overtly as its object."
+          "reason": "ὑπό has no Russian word, because Russian makes the agent the subject of an active verb."
         },
         {
           "tokens": [
@@ -3987,23 +4031,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "чтобы они",
-          "occurrence": 0,
-          "reason": "Russian introduces the second clause with a finite purpose marker and overt subject."
-        },
-        {
-          "text": "освободились",
-          "occurrence": 0,
-          "reason": "Russian describes release from the snare. Actual Greek describes coming to their senses in the out-of construction."
-        },
-        {
-          "text": "который уловил их",
-          "occurrence": 0,
-          "reason": "Russian gives an active capture clause, with the captor as relative subject and the captured people as overt object. The actual Greek uses a passive participle plus an agent phrase."
-        }
-      ]
+      "unmappedTarget": []
     }
   }
 }

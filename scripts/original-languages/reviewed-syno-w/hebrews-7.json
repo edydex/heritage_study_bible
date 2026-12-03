@@ -199,15 +199,21 @@
             }
           ],
           "note": "Actual article forms the participial participant description. Russian renders it with a relative pronoun and a finite predicate."
+        },
+        {
+          "sourceTokens": [
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "после",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀπό \"from\" the slaughter is rendered temporally, \"after\" the defeat."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "Actual ἀπό marks where the return is from. Russian places the return after the defeat."
-        },
         {
           "tokens": [
             2,
@@ -219,13 +225,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "после",
-          "occurrence": 0,
-          "reason": "Russian gives temporal succession where actual ἀπό marks the source of the return."
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:2": {
       "sourceText": "ᾧ καὶ δεκάτην ἀπὸ πάντων ἐμέρισεν Ἀβραάμ, πρῶτον μὲν ἑρμηνευόμενος βασιλεὺς δικαιοσύνης, ἔπειτα δὲ καὶ βασιλεὺς Σαλήμ, ὅ ἐστιν βασιλεὺς εἰρήνης,",
@@ -2757,15 +2757,21 @@
               "note": "Actual evident adjective supplies the visible clarity."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "из того, что",
+              "occurrence": 0
+            }
+          ],
+          "note": "εἰ \"since\" (a real condition) is rendered \"from the fact that\", the ground of what is evident."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual εἰ introduces a condition. Russian states the rising as the overt evidence itself."
-        },
         {
           "tokens": [
             7
@@ -2778,11 +2784,6 @@
           "text": "это",
           "occurrence": 0,
           "reason": "Russian makes the apparent matter explicit with a demonstrative."
-        },
-        {
-          "text": "из того, что",
-          "occurrence": 0,
-          "reason": "Russian says that the indication comes from the stated fact. Actual clause uses a condition marker."
         }
       ]
     },
@@ -3715,27 +3716,45 @@
             "chapter": 7,
             "verse": 20
           }
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "потому что",
+              "occurrence": 0
+            }
+          ],
+          "note": "διά \"through\" the one speaking is rendered as the ground, \"because\" it is said."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "сказано",
+              "occurrence": 0
+            }
+          ],
+          "note": "The active participle \"the one who says\" is rendered by the impersonal passive \"it is said\", as in Heb 1:7."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "о",
+              "occurrence": 0
+            }
+          ],
+          "note": "πρός is read as \"concerning\" him, as Heb 1:7 renders it \"Об\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "Actual διά gives the mediation of the one speaking. Russian introduces a causal clause."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "Actual active genitive participle gives the speaker as mediator. Russian has an impersonal passive saying predicate."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual πρός introduces the addressee. Russian uses an about-phrase."
-        },
         {
           "tokens": [
             5
@@ -3744,21 +3763,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "потому что",
-          "occurrence": 0,
-          "reason": "Russian gives a causal connector in place of through the one speaking."
-        },
-        {
-          "text": "сказано",
-          "occurrence": 0,
-          "reason": "Russian gives an impersonal passive. Actual Greek explicitly uses a speaker participle."
-        },
-        {
-          "text": "о",
-          "occurrence": 0,
-          "reason": "Russian treats the person as the subject of the statement. The actual preposition addresses him."
-        },
         {
           "text": "по чину Мелхиседека",
           "occurrence": 0,
@@ -4495,6 +4499,18 @@
             }
           ],
           "note": "Actual comparative adjective is expressed by a Russian comparative adverb."
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "превознесенный",
+              "occurrence": 0
+            }
+          ],
+          "note": "γενόμενος \"having become (higher than the heavens)\" is rendered \"exalted\"."
         }
       ],
       "unmappedSource": [
@@ -4506,25 +4522,13 @@
         },
         {
           "tokens": [
-            17
-          ],
-          "reason": "Actual aorist nonactive participle of becoming supports the higher state. Russian uses a participle of exaltation."
-        },
-        {
-          "tokens": [
             11,
             15
           ],
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "превознесенный",
-          "occurrence": 0,
-          "reason": "Russian describes the higher state with a passive participle of exalting. Actual Greek has a degree adjective with a becoming participle."
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:27": {
       "sourceText": "ὃς οὐκ ἔχει καθ’ ἡμέραν ἀνάγκην, ὥσπερ οἱ ἀρχιερεῖς, πρότερον ὑπὲρ τῶν ἰδίων ἁμαρτιῶν θυσίας ἀναφέρειν, ἔπειτα τῶν τοῦ λαοῦ· τοῦτο γὰρ ἐποίησεν ἐφάπαξ ἑαυτὸν ἀνενέγκας.",

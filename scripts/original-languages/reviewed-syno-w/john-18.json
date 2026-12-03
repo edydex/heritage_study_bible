@@ -3057,15 +3057,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "за",
+              "occurrence": 0
+            }
+          ],
+          "note": "πρός \"at (the door)\" is rendered \"за (дверями)\" (\"outside the doors\")."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "Actual locates the standing at the door; Russian uses an outside/beyond-door frame. The changed preposition is not assigned a guessed literal equivalent."
-        },
         {
           "tokens": [
             0,
@@ -3081,11 +3087,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "за",
-          "occurrence": 0,
-          "reason": "Russian beyond-door location uses a different preposition from actual at-the-door."
-        },
         {
           "text": "который был",
           "occurrence": 0,
@@ -7476,7 +7477,19 @@
               "occurrence": 0
             }
           ],
-          "note": "Actual first-person reply copula carries the explicit Russian first Я under a zero copula. The sole independent Greek I at17 remains bound to the second Russian Я in the following born-for-this clause; no extra independent pronoun is imported from printed TR."
+          "note": "The zero copula εἰμι is rendered by its subject, the first Я; ἐγώ (17) is linked to the second Я."
+        },
+        {
+          "sourceTokens": [
+            33
+          ],
+          "targetPhrases": [
+            {
+              "text": "кто",
+              "occurrence": 0
+            }
+          ],
+          "note": "The article of ὁ ὤν \"the one who is\" is rendered by the relative кто, as in John 8:47."
         }
       ],
       "unmappedSource": [
@@ -7504,7 +7517,6 @@
             10,
             26,
             30,
-            33,
             36,
             40
           ],
@@ -7514,11 +7526,6 @@
       "unmappedTarget": [
         {
           "text": "о",
-          "occurrence": 0,
-          "reason": "Russian explicitly supplies this grammatical element without a separately written local Greek word."
-        },
-        {
-          "text": "кто",
           "occurrence": 0,
           "reason": "Russian explicitly supplies this grammatical element without a separately written local Greek word."
         }

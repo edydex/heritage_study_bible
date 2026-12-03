@@ -304,15 +304,21 @@
             }
           ],
           "note": "Actual adjective describes the man as affected by dropsy. Russian spells out the affliction using a participle and the name of the disease."
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "предстал",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἦν \"was\" (before Him) is rendered as an event, \"предстал\" \"appeared, stood before\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "Actual imperfect copula states the man’s presence before him. Russian depicts his appearance at that position as an event."
-        },
         {
           "tokens": [
             3
@@ -320,13 +326,7 @@
           "reason": "Actual indefinite pronoun qualifies the man. Russian introduces him without a separate indefinite word."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "предстал",
-          "occurrence": 0,
-          "reason": "Russian depicts the man appearing before him. Actual uses the imperfect copula to state his presence."
-        }
-      ]
+      "unmappedTarget": []
     },
     "14:3": {
       "sourceText": "καὶ ἀποκριθεὶς ὁ Ἰησοῦς εἶπεν πρὸς τοὺς νομικοὺς καὶ Φαρισαίους λέγων Ἔξεστιν τῷ σαββάτῳ θεραπεῦσαι ἢ οὔ;",
@@ -1467,7 +1467,7 @@
           "tokens": [
             14
           ],
-          "reason": "Actual ἄρξῃ is tagged future middle indicative in both raw fields and predicates beginning to occupy the last place. Russian predicates having to occupy it."
+          "reason": "ἄρξῃ \"you will begin\" (to occupy) has no Russian counterpart; Russian replaces it with \"должен будешь\" \"you will have to\", a different meaning."
         },
         {
           "tokens": [
@@ -3625,18 +3625,6 @@
               ],
               "targetPhrases": [
                 {
-                  "text": "я",
-                  "occurrence": 0
-                }
-              ],
-              "note": "Actual first-person marrying predicate."
-            },
-            {
-              "sourceTokens": [
-                4
-              ],
-              "targetPhrases": [
-                {
                   "text": "женился",
                   "occurrence": 0
                 }
@@ -3671,6 +3659,18 @@
               "note": "Actual demonstrative in the causal expression."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Третий",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἕτερος \"another\" is rendered as the ordinal \"Третий\" \"the third\" guest, as ὁ ἕτερος → третий in Luke 19:20."
         }
       ],
       "unmappedSource": [
@@ -3679,21 +3679,9 @@
             0
           ],
           "reason": "Russian introduces the new speaker without the conjunction."
-        },
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual says another, as in the preceding verse. Russian designates him as the third speaker."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Третий",
-          "occurrence": 0,
-          "reason": "Russian counts the speaker as third. Actual writes the indefinite other without an ordinal."
-        }
-      ]
+      "unmappedTarget": []
     },
     "14:21": {
       "sourceText": "καὶ παραγενόμενος ὁ δοῦλος ἀπήγγειλεν τῷ κυρίῳ αὐτοῦ ταῦτα. τότε ὀργισθεὶς ὁ οἰκοδεσπότης εἶπεν τῷ δούλῳ αὐτοῦ Ἔξελθε ταχέως εἰς τὰς πλατείας καὶ ῥύμας τῆς πόλεως, καὶ τοὺς πτωχοὺς καὶ ἀναπήρους καὶ τυφλοὺς καὶ χωλοὺς εἰσάγαγε ὧδε.",
@@ -6469,6 +6457,18 @@
               "note": "Actual interrogative word."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "исправить",
+              "occurrence": 0
+            }
+          ],
+          "note": "The passive ἀρτυθήσεται \"will it be seasoned\" is rendered actively, \"исправить\" \"to restore\"."
         }
       ],
       "unmappedSource": [
@@ -6486,12 +6486,6 @@
         },
         {
           "tokens": [
-            12
-          ],
-          "reason": "Actual asks by what the salt will be seasoned. Russian asks how to restore the same salt, a broader process, in an active infinitival construction."
-        },
-        {
-          "tokens": [
             2,
             7
           ],
@@ -6499,11 +6493,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "исправить",
-          "occurrence": 0,
-          "reason": "Russian asks how to restore the ineffective salt. Actual asks how it will be seasoned."
-        },
         {
           "text": "вещь",
           "occurrence": 0,

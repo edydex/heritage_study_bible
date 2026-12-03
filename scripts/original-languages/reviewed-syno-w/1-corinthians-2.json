@@ -368,22 +368,22 @@
             }
           ],
           "note": "Actual if-not becomes one word of exception."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             12
           ],
-          "reason": "Actual demonstrative specifies this same person as crucified. Russian uses an emphatic adverbial connective."
+          "targetPhrases": [
+            {
+              "text": "притом",
+              "occurrence": 0
+            }
+          ],
+          "note": "Emphatic καὶ τοῦτον \"and him at that\" is rendered \"и притом\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "притом",
-          "occurrence": 0,
-          "reason": "Synodal uses an additive emphatic word. Actual Greek explicitly resumes the same person with τοῦτον."
-        },
         {
           "text": "я",
           "occurrence": 0,
@@ -2717,6 +2717,30 @@
             }
           ],
           "note": "Actual third-person passive is expressed by an impersonal obligation with a judging infinitive."
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "почитает",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"It is folly to him\" is rendered \"he considers it folly\", so the copula becomes a verb of judging."
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "что",
+              "occurrence": 0
+            }
+          ],
+          "note": "The article of τὰ τοῦ Πνεύματος \"the things of the Spirit\" is rendered by the relative \"что\"."
         }
       ],
       "unmappedSource": [
@@ -2728,13 +2752,6 @@
         },
         {
           "tokens": [
-            13
-          ],
-          "reason": "Actual ἐστίν is a copula: folly to him. Russian makes the same person agent of an explicit judging action."
-        },
-        {
-          "tokens": [
-            5,
             6,
             8
           ],
@@ -2743,14 +2760,19 @@
       ],
       "unmappedTarget": [
         {
-          "text": "того, что от",
+          "text": "того",
           "occurrence": 0,
-          "reason": "Russian expands the actual article plus genitive with a demonstrative, relative, and source preposition."
+          "reason": "Russian supplies the correlative antecedent of что."
         },
         {
-          "text": "почитает это",
+          "text": "от",
           "occurrence": 0,
-          "reason": "Russian expands the earlier predication by overt judging and a direct demonstrative object."
+          "reason": "Russian supplies a source preposition for the actual genitive."
+        },
+        {
+          "text": "это",
+          "occurrence": 0,
+          "reason": "Russian supplies a direct demonstrative object for почитает."
         },
         {
           "text": "о сем",
@@ -3019,29 +3041,34 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual subject relative connects the knower with the distinct instructing action. Russian introduces a purpose clause."
         },
         {
-          "tokens": [
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "чтобы",
+              "occurrence": 0
+            }
+          ],
+          "note": "The relative ὅς with a future verb has final force and is rendered as a purpose clause."
+        },
+        {
+          "sourceTokens": [
             6
           ],
-          "reason": "Actual συμβιβάσει means will instruct in this construction. Russian asks whether one might judge."
+          "targetPhrases": [
+            {
+              "text": "мог судить",
+              "occurrence": 0
+            }
+          ],
+          "note": "συμβιβάσει \"will instruct\" is rendered \"could judge\"."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "чтобы мог судить",
-          "occurrence": 0,
-          "reason": "Russian expresses possibility of judging in a purpose clause. Actual Greek has a subject-relative and future instructing verb."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     }
   }
 }

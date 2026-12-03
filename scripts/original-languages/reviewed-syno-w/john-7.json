@@ -1003,15 +1003,21 @@
             }
           ],
           "note": "The written temporal negator is expressed in two Russian words."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "На это",
+              "occurrence": 0
+            }
+          ],
+          "note": "Resumptive οὖν introducing the reply is rendered \"на это\" (\"to this\"), as in John 6:34."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The actual inference particle is implicit in the Russian response wording."
-        },
         {
           "tokens": [
             17,
@@ -1031,11 +1037,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "На это",
-          "occurrence": 0,
-          "reason": "Russian supplies a response frame. Actual has only the inference particle at the response."
-        },
         {
           "text": "для",
           "occurrence": 0,
@@ -3393,15 +3394,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "в Тебе",
+              "occurrence": 0
+            }
+          ],
+          "note": "δαιμόνιον ἔχεις \"you have a demon\" is rendered \"бес в Тебе\" \"a demon is in You\", as in John 8:48."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "Actual makes the addressee the subject of a verb of having. Russian makes the demon the subject of an interrogative locative."
-        },
         {
           "tokens": [
             1
@@ -3410,11 +3417,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "в Тебе",
-          "occurrence": 0,
-          "reason": "Russian predicates the demon’s location. The actual Greek assigns the addressee as subject of having."
-        },
         {
           "text": "не",
           "occurrence": 0,
@@ -3529,15 +3531,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "продолжая речь",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀπεκρίθη \"answered\" is rendered \"continuing his speech\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual gives a finite verb of answering. Russian frames the saying as a continuation of speech."
-        },
         {
           "tokens": [
             2
@@ -3545,13 +3553,7 @@
           "reason": "The printed Greek constituent is implicit in the corresponding Russian construction."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "продолжая речь",
-          "occurrence": 0,
-          "reason": "Russian describes continuing the speech. Actual gives a finite verb of answering."
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:22": {
       "sourceText": "διὰ τοῦτο Μωϋσῆς δέδωκεν ὑμῖν τὴν περιτομήν, —οὐχ ὅτι ἐκ τοῦ Μωϋσέως ἐστὶν ἀλλ’ ἐκ τῶν πατέρων,— καὶ ἐν σαββάτῳ περιτέμνετε ἄνθρωπον.",
@@ -3721,6 +3723,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "оно",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula ἐστίν has a zero copula in Russian; its subject \"it\" survives in оно."
         }
       ],
       "unmappedSource": [
@@ -3728,10 +3742,9 @@
           "tokens": [
             0,
             1,
-            8,
-            12
+            8
           ],
-          "reason": "Actual opens with for this reason and has a not-that parenthesis with an explicit copula. Russian begins directly with Moses and marks a concessive parenthesis."
+          "reason": "Actual opens with for this reason and has a not-that parenthesis. Russian begins directly with Moses and marks a concessive parenthesis."
         },
         {
           "tokens": [
@@ -3745,11 +3758,6 @@
       "unmappedTarget": [
         {
           "text": "хотя",
-          "occurrence": 0,
-          "reason": "Russian separately states this grammatical constituent. There is no separately printed counterpart here."
-        },
-        {
-          "text": "оно",
           "occurrence": 0,
           "reason": "Russian separately states this grammatical constituent. There is no separately printed counterpart here."
         }
@@ -4190,10 +4198,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Тот",
+              "text": "это",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "οὗτος \"this (man)\", the subject, is rendered это, as in Acts 9:21 and John 6:42."
         },
         {
           "sourceTokens": [
@@ -4256,9 +4265,9 @@
           "reason": "Russian separately states this grammatical constituent. There is no separately printed counterpart here."
         },
         {
-          "text": "это",
+          "text": "Тот",
           "occurrence": 0,
-          "reason": "Russian separately states this grammatical constituent. There is no separately printed counterpart here."
+          "reason": "Russian supplies Тот as the head of the relative clause \"Которого ищут убить\"."
         }
       ]
     },
@@ -5258,15 +5267,21 @@
             }
           ],
           "note": "Actual not yet is written as two Russian words."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "И",
+              "occurrence": 0
+            }
+          ],
+          "note": "Resumptive οὖν is rendered by и."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The printed Greek constituent is implicit in the corresponding Russian construction."
-        },
         {
           "tokens": [
             9,
@@ -5275,13 +5290,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "И",
-          "occurrence": 0,
-          "reason": "Russian separately states this grammatical constituent. There is no separately printed counterpart here."
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:31": {
       "sourceText": "Ἐκ τοῦ ὄχλου δὲ πολλοὶ ἐπίστευσαν εἰς αὐτόν, καὶ ἔλεγον Ὁ Χριστὸς ὅταν ἔλθῃ, μὴ πλείονα σημεῖα ποιήσει ὧν οὗτος ἐποίησεν;",
@@ -5855,15 +5864,21 @@
             }
           ],
           "note": "Actual first-person present copula becomes an infinitive and its dative subject in Russian."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "же",
+              "occurrence": 0
+            }
+          ],
+          "note": "Resumptive οὖν is rendered by narrative же."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The printed Greek constituent is implicit in the corresponding Russian construction."
-        },
         {
           "tokens": [
             2,
@@ -5873,11 +5888,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "же",
-          "occurrence": 0,
-          "reason": "Russian separately states this grammatical constituent. There is no separately printed counterpart here."
-        },
         {
           "text": "им",
           "occurrence": 0,
@@ -6529,15 +6539,21 @@
             }
           ],
           "note": "The repeated actual first-person copula is present in form. Russian gives a future at this position too."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "значат",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐστιν \"is\" in \"what is this saying\" is rendered \"mean\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual asks what this saying is with an ordinary copula. Russian explicitly asks what these words mean."
-        },
         {
           "tokens": [
             2
@@ -6546,11 +6562,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "значат",
-          "occurrence": 0,
-          "reason": "Russian explicitly predicates meaning. Actual has the interrogative with a copula."
-        },
         {
           "text": "Он",
           "occurrence": 0,

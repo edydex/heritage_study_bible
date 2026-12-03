@@ -674,22 +674,22 @@
             }
           ],
           "note": "Actual accusative hope noun is expressed as a second Russian finite predicate."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             1
           ],
-          "reason": "Actual gives an explanatory connector. Russian gives a contrastive transition."
+          "targetPhrases": [
+            {
+              "text": "а",
+              "occurrence": 0
+            }
+          ],
+          "note": "Explanatory γάρ is rendered as a transition, \"а\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "а",
-          "occurrence": 0,
-          "reason": "Russian supplies contrastive transition. Actual Greek has explanatory γάρ."
-        },
         {
           "text": "и",
           "occurrence": 0,
@@ -1563,6 +1563,18 @@
             }
           ],
           "note": "The actual aorist form is conventionally used to introduce a wish, expressed by a Russian interjection and particle."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "удалены были",
+              "occurrence": 0
+            }
+          ],
+          "note": "Middle ἀποκόψονται \"would cut themselves off\" is rendered as a passive, \"were removed\"."
         }
       ],
       "unmappedSource": [
@@ -1574,24 +1586,12 @@
         },
         {
           "tokens": [
-            2
-          ],
-          "reason": "Actual future middle of cutting off has the disturbing people as its grammatical middle subject. Russian makes them patients of being removed."
-        },
-        {
-          "tokens": [
             3
           ],
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "удалены были",
-          "occurrence": 0,
-          "reason": "Russian has a passive removal predicate. Actual Greek prints future middle ἀποκόψονται of cutting off."
-        }
-      ]
+      "unmappedTarget": []
     },
     "5:13": {
       "sourceText": "Ὑμεῖς γὰρ ἐπ’ ἐλευθερίᾳ ἐκλήθητε, ἀδελφοί· μόνον μὴ τὴν ἐλευθερίαν εἰς ἀφορμὴν τῇ σαρκί, ἀλλὰ διὰ τῆς ἀγάπης δουλεύετε ἀλλήλοις.",

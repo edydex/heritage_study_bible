@@ -397,6 +397,18 @@
             }
           ],
           "note": "Russian has one subordinating word where Greek uses an apparent-content expression."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 0
+            }
+          ],
+          "note": "μηδέ \"nor\" is rendered \"и\" under the initial negative не."
         }
       ],
       "unmappedSource": [
@@ -421,12 +433,6 @@
         },
         {
           "tokens": [
-            9
-          ],
-          "reason": "The Greek negative coordinator is replaced by a positive conjunction under the initial Russian negative."
-        },
-        {
-          "tokens": [
             21
           ],
           "reason": "Actual διά introduces the apparent intermediary or source. Russian expresses the same people with the instrumental нами."
@@ -447,11 +453,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "и",
-          "occurrence": 0,
-          "reason": "Russian connects the two initial infinitives with a positive conjunction. Actual Greek has a negative coordinator."
-        },
         {
           "text": "посланного",
           "occurrence": 0,
@@ -1338,15 +1339,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "будет взят",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐκ μέσου γένηται \"comes out of the midst\" is rendered as a passive, \"is taken from the midst\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "Actual Greek has a verb of coming to be in the out-of-the-midst expression. Russian names a passive removal."
-        },
         {
           "tokens": [
             0,
@@ -1363,9 +1370,9 @@
           "reason": "Russian gives an overt predicate and preparation for the time clause. No corresponding completion verb is printed in either Greek witness."
         },
         {
-          "text": "не будет взят",
-          "occurrence": 0,
-          "reason": "Russian expressly names a passive taking away. The actual Greek has a different coming-to-be predicate."
+          "text": "не",
+          "occurrence": 1,
+          "reason": "Russian adds the conventional negative with пока; the Greek verb is affirmative."
         }
       ]
     },
@@ -1890,15 +1897,21 @@
             }
           ],
           "note": "The Greek passive infinitive is expressed by a Russian noun for salvation."
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "своего",
+              "occurrence": 0
+            }
+          ],
+          "note": "The accusative subject of σωθῆναι, \"that they be saved\", is rendered as the reflexive possessor of спасения."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "Actual accusative is the subject of being saved. Russian expresses a reflexive possessive on the salvation noun."
-        },
         {
           "tokens": [
             5,
@@ -1914,11 +1927,6 @@
           "text": "они",
           "occurrence": 0,
           "reason": "Russian supplies the explicit subject of the actual third-person plural receiving verb."
-        },
-        {
-          "text": "своего",
-          "occurrence": 0,
-          "reason": "Russian gives reflexive possession where the actual Greek gives an accusative subject of the infinitive."
         }
       ]
     },

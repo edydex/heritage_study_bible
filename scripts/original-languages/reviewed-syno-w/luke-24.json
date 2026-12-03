@@ -508,25 +508,30 @@
             }
           ],
           "note": "Actual clothing noun is singular; Russian uses a plural. Printed TR also writes the plural clothing expression."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "вдруг",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative ἰδού introducing the sudden appearance is rendered \"вдруг\", as in Acts 1:10."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
             1,
-            8,
-            9
+            8
           ],
-          "reason": "Russian omits the actual it-happened frame, second additive conjunction and behold introducer."
+          "reason": "Russian omits the actual it-happened frame and the second additive conjunction."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "вдруг",
-          "occurrence": 0,
-          "reason": "Russian adds a suddenness adverb; the actual introducer says behold, not a lexical suddenly adverb."
-        }
-      ]
+      "unmappedTarget": []
     },
     "24:5": {
       "sourceText": "ἐμφόβων δὲ γενομένων αὐτῶν καὶ κλινουσῶν τὰ πρόσωπα εἰς τὴν γῆν, εἶπαν πρὸς αὐτάς Τί ζητεῖτε τὸν ζῶντα μετὰ τῶν νεκρῶν;",
@@ -2657,7 +2662,7 @@
               "occurrence": 0
             }
           ],
-          "note": "Actual interrogative what/kinds in the words-question becomes Russian about-what; actual nominative interrogative is retained."
+          "note": "Τίνες \"what\" in the question about the words is rendered \"о чем\" \"about what\"."
         },
         {
           "sourceTokens": [
@@ -2728,7 +2733,7 @@
         {
           "text": "отчего вы",
           "occurrence": 0,
-          "reason": "Russian adds a why-question and second-plural subject in place of the actual third-plural stopped narration. The same sadness adjective remains linked with its actual form."
+          "reason": "отчего \"why\" is a Russian addition, and вы is the subject of printed TR ἐστε \"you are\" (KJV \"and are sad\"), where N1904 narrates ἐστάθησαν \"they stood still\"."
         }
       ]
     },
@@ -4575,15 +4580,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "так",
+              "occurrence": 0
+            }
+          ],
+          "note": "ταῦτα \"these things\", the object of παθεῖν, is rendered by the adverb \"так\" \"thus\", as in Luke 18:11."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual these-things object is not an adverb of manner."
-        },
         {
           "tokens": [
             4,
@@ -4592,13 +4603,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "так",
-          "occurrence": 0,
-          "reason": "Russian gives manner thus where actual Greek gives the demonstrative things; no houtōs is printed."
-        }
-      ]
+      "unmappedTarget": []
     },
     "24:27": {
       "sourceText": "καὶ ἀρξάμενος ἀπὸ Μωϋσέως καὶ ἀπὸ πάντων τῶν προφητῶν διερμήνευσεν αὐτοῖς ἐν πάσαις ταῖς γραφαῖς τὰ περὶ ἑαυτοῦ.",
@@ -5153,6 +5158,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 0
+            }
+          ],
+          "note": "The purpose article τοῦ with the infinitive is rendered by coordination, \"и остался\"."
         }
       ],
       "unmappedSource": [
@@ -5165,19 +5182,12 @@
         },
         {
           "tokens": [
-            14,
-            18
+            14
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "и",
-          "occurrence": 0,
-          "reason": "Russian supplies coordination for actual entered-to-remain infinitival construction; actual article is not a conjunction."
-        }
-      ]
+      "unmappedTarget": []
     },
     "24:30": {
       "sourceText": "καὶ ἐγένετο ἐν τῷ κατακλιθῆναι αὐτὸν μετ’ αὐτῶν λαβὼν τὸν ἄρτον εὐλόγησεν καὶ κλάσας ἐπεδίδου αὐτοῖς·",
@@ -5491,15 +5501,21 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "для",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀπ’ \"from\" (vanished from them) is rendered \"для\" (invisible to them)."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "Actual from-them separation preposition differs from Russian for-them affected experiencers; the same personal referent remains separately linked with its actual genitive form."
-        },
         {
           "tokens": [
             3
@@ -5507,13 +5523,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "для",
-          "occurrence": 0,
-          "reason": "Russian gives for-them where actual Greek says from-them; no identical prepositional relation is claimed."
-        }
-      ]
+      "unmappedTarget": []
     },
     "24:32": {
       "sourceText": "καὶ εἶπαν πρὸς ἀλλήλους Οὐχὶ ἡ καρδία ἡμῶν καιομένη ἦν ἐν ἡμῖν, ὡς ἐλάλει ἡμῖν ἐν τῇ ὁδῷ, ὡς διήνοιγεν ἡμῖν τὰς γραφάς;",

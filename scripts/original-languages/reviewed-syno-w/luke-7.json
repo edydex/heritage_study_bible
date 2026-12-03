@@ -658,6 +658,18 @@
             }
           ],
           "note": "Actual plural article stands without a noun as the subject of coming and requesting, rendered with a pronoun."
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "он",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula is zero in Russian; its subject is expressed by он."
         }
       ],
       "unmappedSource": [
@@ -669,23 +681,12 @@
         },
         {
           "tokens": [
-            12
-          ],
-          "reason": "Actual finite copula is not separately expressed in Russian."
-        },
-        {
-          "tokens": [
             4
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "он",
-          "occurrence": 0,
-          "reason": "Exact Russian states this grammatical constituent overtly without a separately written actual Greek word."
-        },
         {
           "text": "чтобы",
           "occurrence": 0,
@@ -1146,6 +1147,18 @@
               "note": "Actual adjective is the lexical head, with its actual separate negative retained."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            27
+          ],
+          "targetPhrases": [
+            {
+              "text": "я",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula is zero in Russian; its subject is expressed by я."
         }
       ],
       "unmappedSource": [
@@ -1154,12 +1167,6 @@
             1
           ],
           "reason": "Actual transition before the travel sentence is implicit in Russian."
-        },
-        {
-          "tokens": [
-            27
-          ],
-          "reason": "Actual first-person copula is implicit beside the Russian adjective."
         },
         {
           "tokens": [
@@ -1179,11 +1186,6 @@
         },
         {
           "text": "когда",
-          "occurrence": 0,
-          "reason": "Exact Russian states this grammatical constituent overtly without a separately written actual Greek word."
-        },
-        {
-          "text": "я",
           "occurrence": 0,
           "reason": "Exact Russian states this grammatical constituent overtly without a separately written actual Greek word."
         },
@@ -1445,10 +1447,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "у",
+              "text": "в подчинении",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "ὑπ’ \"under\" (myself) is rendered \"в подчинении\" \"in subjection\", as in Matt 8:9."
         },
         {
           "sourceTokens": [
@@ -1456,7 +1459,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "себя",
+              "text": "у себя",
               "occurrence": 0
             }
           ]
@@ -1686,6 +1689,18 @@
               "note": "Actual authority noun remains the lexical basis with its placing participle."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί is rendered by но, placed before the participle clause, as in Matt 8:9."
         }
       ],
       "unmappedSource": [
@@ -1697,29 +1712,12 @@
         },
         {
           "tokens": [
-            12
-          ],
-          "reason": "Actual joins the next saying with additive καί where Russian uses a contrasting transition."
-        },
-        {
-          "tokens": [
             24
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "но",
-          "occurrence": 0,
-          "reason": "Russian adds a contrast after the first authority clause. Actual uses a participle there and then additive coordination."
-        },
-        {
-          "text": "в подчинении",
-          "occurrence": 0,
-          "reason": "Russian explicitly spells out the status of the soldiers in the second relation. Actual uses under myself, with no second authority or subjection noun."
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:9": {
       "sourceText": "ἀκούσας δὲ ταῦτα ὁ Ἰησοῦς ἐθαύμασεν αὐτόν, καὶ στραφεὶς τῷ ἀκολουθοῦντι αὐτῷ ὄχλῳ εἶπεν Λέγω ὑμῖν, οὐδὲ ἐν τῷ Ἰσραὴλ τοσαύτην πίστιν εὗρον.",
@@ -2526,15 +2524,33 @@
             }
           ],
           "note": "Actual third singular passive names the dead man as patient. Russian uses an impersonal plural with the same person carried out."
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "а",
+              "occurrence": 0
+            }
+          ],
+          "note": "Additive καί is rendered contrastively."
+        },
+        {
+          "sourceTokens": [
+            25
+          ],
+          "targetPhrases": [
+            {
+              "text": "шло",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"Was with her\" is rendered \"went with her\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            25
-          ],
-          "reason": "Actual being verb locates the crowd in her company. Russian explicitly states that the crowd was walking."
-        },
         {
           "tokens": [
             7
@@ -2549,12 +2565,6 @@
         },
         {
           "tokens": [
-            16
-          ],
-          "reason": "Actual additive introduces the widow detail. Russian uses a contrasting connective."
-        },
-        {
-          "tokens": [
             3,
             5,
             13,
@@ -2564,16 +2574,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "шло",
-          "occurrence": 0,
-          "reason": "Russian describes the crowd as walking. Both compared Greek texts say the crowd was with her."
-        },
-        {
-          "text": "а",
-          "occurrence": 0,
-          "reason": "Russian uses a contrast before the widow detail. Actual has additive coordination."
-        },
         {
           "text": "Он",
           "occurrence": 0,
@@ -5819,15 +5819,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "воздали славу",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐδικαίωσαν τὸν Θεόν \"they declared God righteous\" is rendered \"воздали славу Богу\" \"gave glory to God\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Actual active δικαιόω describes acknowledging God as right. Russian describes giving glory to God. The same people and recipient are retained without equating the two predicates."
-        },
         {
           "tokens": [
             2,
@@ -5839,11 +5845,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "воздали славу",
-          "occurrence": 0,
-          "reason": "Russian gives glory as the action. Actual expresses acknowledging or declaring right and separately names God as object."
-        },
         {
           "text": "Его",
           "occurrence": 0,
@@ -6350,21 +6351,33 @@
             }
           ],
           "note": "Actual lamenting verb expresses the mournful singing without a separate song noun."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Они",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula εἰσιν is zero in Russian, and its third-person subject survives only in Они, as in Matt 11:16."
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "улице",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀγορᾷ \"marketplace\" is rendered \"улице\" \"street\", the public place where the children sit, as in Matt 11:16."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual finite copula is implicit in the Russian predication."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual and printed TR name a marketplace. Russian gives a general street."
-        },
         {
           "tokens": [
             7
@@ -6380,11 +6393,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "улице",
-          "occurrence": 0,
-          "reason": "Russian gives a general street, while the actual and printed TR name a marketplace."
-        },
-        {
           "text": "и",
           "occurrence": 0,
           "reason": "Printed TR explicitly adds conjunction before the saying predicate. Actual has the relative element at this point."
@@ -6393,11 +6401,6 @@
           "text": "вам",
           "occurrence": 1,
           "reason": "Printed TR repeats the addressee of lamenting. Actual writes the addressee of playing only."
-        },
-        {
-          "text": "Они",
-          "occurrence": 0,
-          "reason": "Exact Russian states this grammatical constituent overtly without a separately written actual Greek word."
         },
         {
           "text": "мы",
@@ -6577,15 +6580,21 @@
             }
           ],
           "note": "Actual second connective and negation are expressed with Russian negative concord."
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "в нем",
+              "occurrence": 0
+            }
+          ],
+          "note": "δαιμόνιον ἔχει \"he has a demon\" is rendered \"в нем бес\" \"a demon is in him\", as in John 8:48."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "Actual gives the man having a demon as the subject of a possession verb. Russian gives the demon being in him as a locative expression."
-        },
         {
           "tokens": [
             3
@@ -6593,13 +6602,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "в нем",
-          "occurrence": 0,
-          "reason": "Russian locates the demon in him. Actual expresses this through having, without a separate local pronoun."
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:34": {
       "sourceText": "ἐλήλυθεν ὁ Υἱὸς τοῦ ἀνθρώπου ἐσθίων καὶ πίνων, καὶ λέγετε Ἰδοὺ ἄνθρωπος φάγος καὶ οἰνοπότης, φίλος τελωνῶν καὶ ἁμαρτωλῶν.",
@@ -8053,6 +8056,18 @@
             }
           ],
           "note": "Actual articular subject stands without a noun in the answering clause. Russian resumes the speaker with a pronoun."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Обратившись",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀποκριθείς \"answering\" is rendered \"Обратившись\" \"turning\" (to him)."
         }
       ],
       "unmappedSource": [
@@ -8061,12 +8076,6 @@
             0
           ],
           "reason": "Actual initial conjunction is implicit in Russian."
-        },
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual answering participle names the response, whereas Russian describes turning to the person. The separate saying verb remains linked."
         },
         {
           "tokens": [
@@ -8082,11 +8091,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Обратившись",
-          "occurrence": 0,
-          "reason": "Russian describes turning toward the addressee. Neither Greek witness names a turning act here. Actual names a response."
-        },
         {
           "text": "Я",
           "occurrence": 0,
@@ -9842,6 +9846,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "с",
+              "occurrence": 0
+            }
+          ],
+          "note": "εἰς \"into (peace)\" is rendered \"с (миром)\", \"with (peace)\"."
         }
       ],
       "unmappedSource": [
@@ -9853,12 +9869,6 @@
         },
         {
           "tokens": [
-            11
-          ],
-          "reason": "Actual εἰς with peace gives the state of departure, literally into peace. Russian uses a comitative expression."
-        },
-        {
-          "tokens": [
             3,
             5
           ],
@@ -9866,11 +9876,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "с",
-          "occurrence": 0,
-          "reason": "Russian expresses peace as accompanying the departure. Actual has εἰς."
-        },
         {
           "text": "Он",
           "occurrence": 0,

@@ -268,11 +268,11 @@
               "occurrence": 0
             }
           ],
-          "note": "The first actual adjective in 3:3 is displayed at the end of Russian 3:2.",
           "sourceReference": {
             "chapter": 3,
             "verse": 3
-          }
+          },
+          "note": "The first actual adjective in 3:3 is displayed at the end of Russian 3:2."
         }
       ],
       "unmappedSource": [
@@ -1060,6 +1060,18 @@
               "note": "The actual noun of manner supplies the lexical content."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "невежды",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀδόκιμοι \"disqualified, failing the test\" is rendered with the sense \"ignorant\"."
         }
       ],
       "unmappedSource": [
@@ -1071,12 +1083,6 @@
         },
         {
           "tokens": [
-            18
-          ],
-          "reason": "Actual ἀδόκιμοι names failing the test or disqualification. Russian uses a noun of ignorance."
-        },
-        {
-          "tokens": [
             12,
             16,
             20
@@ -1084,13 +1090,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "невежды",
-          "occurrence": 0,
-          "reason": "Russian describes lack of knowledge. Both Greek cells instead describe failing approval with respect to faith."
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:9": {
       "sourceText": "ἀλλ’ οὐ προκόψουσιν ἐπὶ πλεῖον· ἡ γὰρ ἄνοια αὐτῶν ἔκδηλος ἔσται πᾶσιν, ὡς καὶ ἡ ἐκείνων ἐγένετο.",
@@ -1989,8 +1989,13 @@
             {
               "text": "чему",
               "occurrence": 0
+            },
+            {
+              "text": "что",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The relative οἷς serves both verbs; Russian repeats it for the second clause."
         },
         {
           "sourceTokens": [
@@ -2046,15 +2051,21 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "тебе вверено",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπιστώθης \"you were assured (of)\" is rendered \"was entrusted to you\", with the addressee in the dative."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual second-person passive means being assured or convinced of the learned things. Russian instead gives an impersonal phrase for entrusting something to the addressee."
-        },
         {
           "tokens": [
             9
@@ -2067,11 +2078,6 @@
           "text": "том",
           "occurrence": 0,
           "reason": "Russian gives a correlative before the first relative."
-        },
-        {
-          "text": "что тебе вверено",
-          "occurrence": 0,
-          "reason": "Russian states what was entrusted to the addressee. The Greek predicate describes the addressee as convinced."
         },
         {
           "text": "ты",
@@ -2255,15 +2261,26 @@
             }
           ],
           "note": "The actual participle is expressed as the finite modal of the same things."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Притом же",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί adding a second ground is rendered \"moreover\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            0,
             1
           ],
-          "reason": "The Greek links this clause with and that. Russian gives it an independent transitional opening."
+          "reason": "Russian makes the clause independent, so ὅτι \"that\" has no Russian word."
         },
         {
           "tokens": [
@@ -2278,13 +2295,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Притом же",
-          "occurrence": 0,
-          "reason": "Russian gives an explicitly additive transition with a particle. Greek coordinates the content with καὶ ὅτι."
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:16": {
       "sourceText": "πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν, πρὸς ἐλεγμόν, πρὸς ἐπανόρθωσιν, πρὸς παιδείαν τὴν ἐν δικαιοσύνῃ,",

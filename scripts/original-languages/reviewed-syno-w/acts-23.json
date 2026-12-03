@@ -4733,21 +4733,33 @@
               "note": "Actual second-person pronoun supplies the Russian possessor; apo remains the source relation alternative."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Но",
+              "occurrence": 0
+            }
+          ],
+          "note": "Inferential οὖν is rendered adversatively \"но\"; the logic shifts."
+        },
+        {
+          "sourceTokens": [
+            32
+          ],
+          "targetPhrases": [
+            {
+              "text": "распоряжения",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπαγγελία \"promise, assent\" (in both texts) is rendered \"распоряжение\" (instruction); the sense shifts."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual therefore inference differs from Russian adversative but; no de particle is substituted."
-        },
-        {
-          "tokens": [
-            32
-          ],
-          "reason": "Actual epangelia names the expected assent/promise/announcement; Russian names a directive/order, a distinct speech-act label."
-        },
         {
           "tokens": [
             29
@@ -4755,18 +4767,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Но",
-          "occurrence": 0,
-          "reason": "Russian introduces contrast rather than the actual oun inference."
-        },
-        {
-          "text": "распоряжения",
-          "occurrence": 0,
-          "reason": "Russian names the expected directive; actual head is epangelia assent/promise, not epitagē/order. Both Greek witnesses have epangelia."
-        }
-      ]
+      "unmappedTarget": []
     },
     "23:22": {
       "sourceText": "ὁ μὲν οὖν χιλίαρχος ἀπέλυσε τὸν νεανίσκον, παραγγείλας μηδενὶ ἐκλαλῆσαι ὅτι ταῦτα ἐνεφάνισας πρὸς ἐμέ.",
@@ -5586,13 +5587,9 @@
             {
               "text": "человека",
               "occurrence": 0
-            },
-            {
-              "text": "его",
-              "occurrence": 0
             }
           ],
-          "note": "One actual accusative man is the object of rescuing and the patient described by the intervening seizure/killing participles. Russian repeats that same person as man and him when making the participial description finite; printed TR additionally writes auton after rescuing, absent in N1904."
+          "note": "ἄνδρα, the object of rescuing in Greek, becomes the object of схватили when Russian makes the participial description finite."
         },
         {
           "sourceTokens": [
@@ -5657,6 +5654,18 @@
             }
           ],
           "note": "Actual third-singular being predicate supplies Russian explicit subject under a zero copula."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "готовы были",
+              "occurrence": 0
+            }
+          ],
+          "note": "μέλλοντα \"about to (be killed)\" is rendered \"were ready (to kill)\" as Russian makes the clause active."
         }
       ],
       "unmappedSource": [
@@ -5670,12 +5679,6 @@
         },
         {
           "tokens": [
-            8
-          ],
-          "reason": "Actual prospective participle describes the man about to be killed; Russian readiness predicate describes the intending agents, a changed subject/role frame."
-        },
-        {
-          "tokens": [
             0,
             5,
             14
@@ -5685,9 +5688,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "готовы были",
+          "text": "его",
           "occurrence": 0,
-          "reason": "Russian names the Jews’ readiness, whereas the actual prospective participle describes the man’s impending killing; no Greek readiness adjective is written."
+          "reason": "Russian его renders the αὐτόν that printed TR adds after ἐξειλόμην (KJV \"rescued him\"); N1904 has no pronoun here."
         }
       ]
     },

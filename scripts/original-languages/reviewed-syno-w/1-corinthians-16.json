@@ -1200,7 +1200,7 @@
           "tokens": [
             9
           ],
-          "reason": "Actual second explanatory connector is rendered as a contrasting transition."
+          "reason": "Actual explanatory γάρ \"for\" is not rendered; Russian а follows printed TR δέ here."
         },
         {
           "tokens": [
@@ -1218,7 +1218,7 @@
         {
           "text": "а",
           "occurrence": 0,
-          "reason": "Russian makes the contrasting turn explicit. Actual uses γάρ in this clause."
+          "reason": "Russian follows printed TR ἐλπίζω δέ \"but I hope\"; N1904 has explanatory γάρ."
         }
       ]
     },
@@ -1406,23 +1406,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             6
           ],
-          "reason": "Actual ἐνεργής gives effectiveness or activity. Russian says wide."
+          "targetPhrases": [
+            {
+              "text": "широкая",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐνεργής \"effective\" is rendered \"wide\"."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "широкая",
-          "occurrence": 0,
-          "reason": "Russian gives a distinct width adjective. Actual Greek calls the opening effective."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "16:10": {
       "sourceText": "Ἐὰν δὲ ἔλθῃ Τιμόθεος, βλέπετε ἵνα ἀφόβως γένηται πρὸς ὑμᾶς· τὸ γὰρ ἔργον Κυρίου ἐργάζεται ὡς κἀγώ·",
@@ -2135,15 +2134,21 @@
             }
           ],
           "note": "Actual be in a suitable opportunity is Russian impersonal time-suitability."
+        },
+        {
+          "sourceTokens": [
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "Additive καί is rendered contrastively by но."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "Actual additive continues the explanation. Russian switches to a contrast."
-        },
         {
           "tokens": [
             20
@@ -2163,11 +2168,6 @@
           "text": "он",
           "occurrence": 0,
           "reason": "Russian gives the subject of coming openly."
-        },
-        {
-          "text": "но",
-          "occurrence": 0,
-          "reason": "Russian marks contrast where actual Greek continues additively."
         },
         {
           "text": "он",

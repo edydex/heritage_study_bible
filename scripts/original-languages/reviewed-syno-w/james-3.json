@@ -907,6 +907,19 @@
             }
           ],
           "note": "Actual adjective qualifies the amount or size of the combustible material."
+        },
+        {
+          "sourceTokens": [
+            8,
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "много делает",
+              "occurrence": 0
+            }
+          ],
+          "note": "μεγάλα αὐχεῖ \"boasts of great things\" (printed TR one word, μεγαλαυχεῖ) is rendered \"does much\"."
         }
       ],
       "unmappedSource": [
@@ -915,13 +928,6 @@
             6
           ],
           "reason": "Russian omits the actual copula in its nominal clause."
-        },
-        {
-          "tokens": [
-            8,
-            9
-          ],
-          "reason": "Actual great things and boasts form the boasting predicate. Printed TR has the compound boast verb μεγαλαυχεῖ; Russian expresses doing much."
         },
         {
           "tokens": [
@@ -937,11 +943,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "много делает",
-          "occurrence": 0,
-          "reason": "Russian presents doing much, where the actual clause has boasts of great things."
-        },
         {
           "text": "небольшой",
           "occurrence": 1,
@@ -2191,17 +2192,33 @@
             }
           ],
           "note": "Actual οὔτε continues with a negative coordinate. Russian expresses the negation after its expanded second subject."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
-            11,
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "соленую",
+              "occurrence": 0
+            }
+          ],
+          "note": "N1904's subject ἁλυκόν \"salt (water)\" is rendered as a description of the water poured out, as in printed TR (οὐδεμία πηγὴ ἁλυκὸν καὶ γλυκὺ ποιῆσαι ὕδωρ)."
+        },
+        {
+          "sourceTokens": [
             13
           ],
-          "reason": "In N1904 the salt description has the subject role with the producing infinitive. Russian gives an explicit one-spring subject and describes salty and sweet water as what it pours."
+          "targetPhrases": [
+            {
+              "text": "изливать",
+              "occurrence": 0
+            }
+          ],
+          "note": "ποιῆσαι \"to produce\" (water) is rendered \"to pour out\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "Также",
@@ -2222,11 +2239,6 @@
           "text": "может",
           "occurrence": 1,
           "reason": "Russian repeats the modal from the first clause; N1904 does not repeat the verb of ability."
-        },
-        {
-          "text": "изливать соленую",
-          "occurrence": 0,
-          "reason": "Russian makes both qualities describe the outflow of one spring. The actual phrase has salt in the producing subject slot."
         },
         {
           "text": "и",
@@ -2373,6 +2385,18 @@
             }
           ],
           "note": "The actual genitive wisdom noun is expressed by an adjective modifying meekness."
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "на самом деле",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"His works\" are rendered adverbially, \"in actual deed\", with это as the object of докажи."
         }
       ],
       "unmappedSource": [
@@ -2384,10 +2408,9 @@
         },
         {
           "tokens": [
-            12,
             13
           ],
-          "reason": "Actual works and their individual possessor are the object of showing. Russian supplies a demonstrative object and uses an adverbial phrase."
+          "reason": "The possessor of the works has no Russian counterpart once the works become the adverb на самом деле."
         },
         {
           "tokens": [
@@ -2407,11 +2430,6 @@
           "text": "это",
           "occurrence": 0,
           "reason": "The Russian demonstrative is the object of докажи; Greek instead names one’s works."
-        },
-        {
-          "text": "на самом деле",
-          "occurrence": 0,
-          "reason": "Russian supplies an adverbial actuality phrase; Greek names the person’s works as the object of showing."
         }
       ]
     },
@@ -3166,15 +3184,26 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "хранят",
+              "occurrence": 0
+            }
+          ],
+          "note": "ποιοῦσιν \"who make\" (peace) is rendered \"who keep\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            6,
-            7
+            6
           ],
-          "reason": "Actual dative article and active participle describe the people making peace. Russian uses its own relative construction with a verb of keeping or preserving."
+          "reason": "The dative article of the participle has no Russian counterpart of its own; Russian builds the relative frame у тех, которые."
         }
       ],
       "unmappedTarget": [
@@ -3192,11 +3221,6 @@
           "text": "которые",
           "occurrence": 0,
           "reason": "Russian specifies a relative pronoun in the peace-keeping clause; no relative pronoun is printed in the actual Greek participial phrase."
-        },
-        {
-          "text": "хранят",
-          "occurrence": 0,
-          "reason": "Russian uses a verb of keeping or preserving peace. The actual participle denotes doing or making peace."
         }
       ]
     }
