@@ -11,6 +11,14 @@ const descriptions = {
   private: 'Available only in the church workspace. Public links are withdrawn.',
   archived: 'Removed from the active library and public pages. Choose another option to restore it.',
 }
+// Who can see a song at each level: the explainer behind the ⓘ.
+const LEVELS: Array<[string, boolean, boolean, boolean]> = [
+  ['Published', true, true, true],
+  ['Members', false, true, true],
+  ['Unlisted', false, false, true],
+  ['Private', false, false, false],
+]
+
 export default function SongPublicationField({ path, readOnly }: SelectFieldClientProps) {
   const t = useWorkspaceText()
   const { id } = useDocumentInfo()
@@ -28,6 +36,15 @@ export default function SongPublicationField({ path, readOnly }: SelectFieldClie
       {(['published', 'members', 'unlisted', 'private', 'archived'] as const).map(value => <option key={value} value={value}>{t(value[0].toUpperCase() + value.slice(1))}</option>)}
     </select>
     <p>{t(descriptions[choice])}</p>
+    <details className="heritage-song-publication__help">
+      <summary aria-label={t('What the levels mean')} title={t('What the levels mean')}>i</summary>
+      <table>
+        <thead><tr><th>{t('Level')}</th><th>{t('Website songbook')}</th><th>{t('libre.church (signed in)')}</th><th>{t('Song page link')}</th></tr></thead>
+        <tbody>{LEVELS.map(([level, ...cells]) => <tr key={level}><th scope="row">{t(level)}</th>
+          {cells.map((yes, index) => <td key={index} aria-label={t(yes ? 'Yes' : 'No')}>{yes ? '✓' : '—'}</td>)}</tr>)}</tbody>
+      </table>
+      <p>{t('Song pages ask search engines not to index them. New songs start as Members.')}</p>
+    </details>
     <small>{t('Save to apply. Files and internal notes stay private.')}</small>
     {id && choice !== 'private' && choice !== 'archived' && typeof slug === 'string' && slug && <a href={`/songs/${encodeURIComponent(slug)}`} target="_blank" rel="noreferrer">{t('Open song link')} ↗</a>}
     {showError && <p role="alert">{errorMessage}</p>}
