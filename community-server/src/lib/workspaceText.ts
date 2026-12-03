@@ -602,6 +602,8 @@ export const russianWorkspaceText: Readonly<Record<string, string>> = {
   "Sermon prepared": "Проповедь подготовлена",
   "Existing result recovered": "Предыдущий результат восстановлен",
   "Private": "Личная",
+  "Members": "Для членов церкви",
+  "Listed for signed-in church members in libre.church. Anyone with the song’s link can open it, to share with a home group; it is not in the website songbook, and search engines are asked not to index it.": "Видна членам церкви, вошедшим в libre.church. По ссылке песню может открыть любой — например, для домашней группы; в песеннике на сайте её нет, а поисковым системам предложено её не индексировать.",
   "record ·": "запись ·",
   "written section": "раздел текста",
   "written sections": "разделов текста",
