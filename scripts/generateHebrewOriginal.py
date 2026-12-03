@@ -1,12 +1,26 @@
 #!/usr/bin/env python3
-"""Import a pinned WLC/OSHB witness, preserving readings and explicit BSB refs."""
+"""Import a pinned OSHB witness with UXLC text corrections, preserving readings and explicit BSB refs.
+
+Words, ids, lemmas and morphology come from the pinned Open Scriptures Hebrew
+Bible (WLC 4.20). Written text is corrected word by word from the Unicode/XML
+Leningrad Codex (UXLC, tanach.us) using scripts/original-languages/
+hebrew-uxlc-corrections.json, built by scripts/buildHebrewUxlcCorrections.py.
+"""
 import argparse, collections, hashlib, json, subprocess, xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REVISION = '3d15126fb1ef74867fc1434be1942e837932691f'
+CORRECTIONS = ROOT/'scripts/original-languages/hebrew-uxlc-corrections.json'
 NS = '{http://www.bibletechnologies.net/2003/OSIS/namespace}'
 CODES = 'Gen Exod Lev Num Deut Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Ezra Neh Esth Job Ps Prov Eccl Song Isa Jer Lam Ezek Dan Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal'.split()
 sha = lambda data: hashlib.sha256(data).hexdigest()
+
+def full_text(element):
+    """A word's whole text, including nested large, small or suspended letters."""
+    out = element.text or ''
+    for child in element:
+        out += full_text(child) + (child.tail or '')
+    return out
 
 def source_units(verse):
     """Only direct written words; qere is a separate reading, never duplicated."""
@@ -14,7 +28,7 @@ def source_units(verse):
     for child in verse:
         tag = child.tag.removeprefix(NS)
         if tag == 'w':
-            units.append({'text': (child.text or '').replace('/', ''), 'id': child.get('id'), 'lemma': child.get('lemma'), 'language': 'arc' if (child.get('morph') or '').startswith('A') else 'he', 'variants': []})
+            units.append({'text': full_text(child).replace('/', ''), 'id': child.get('id'), 'lemma': child.get('lemma'), 'language': 'arc' if (child.get('morph') or '').startswith('A') else 'he', 'variants': []})
         elif tag == 'seg' and units:
             # Maqqef/punctuation stays with its preceding word. Paragraph letters
             # are structure marks, not words to append to the Scripture text.
@@ -23,7 +37,7 @@ def source_units(verse):
         elif tag == 'note' and child.get('type') == 'variant' and units:
             for reading in child.findall(f'{NS}rdg'):
                 if reading.get('type') == 'x-qere':
-                    text = ' '.join((w.text or '').replace('/', '') for w in reading.findall(f'{NS}w'))
+                    text = ' '.join(full_text(w).replace('/', '') for w in reading.findall(f'{NS}w'))
                     if text: units[-1]['variants'].append({'written': units[-1]['text'], 'reading': text})
     if not units: raise ValueError('Empty source verse')
     return units
@@ -66,6 +80,26 @@ def concordance_verse(parts, lemmas, lemma_ids):
     if any(ord(char) > 0xffff for char in text): raise ValueError('Review UTF-16 offsets before indexing non-BMP source text')
     return {'text': text, 'words': words, 'sourceRefs': rendered['sourceRefs']}
 
+def apply_corrections(sources, corrections):
+    """Replace a word's written text with the UXLC text, checking the OSHB text first."""
+    by_id = {row['id']: row for row in corrections['corrections']}
+    if len(by_id) != len(corrections['corrections']): raise ValueError('Duplicate correction id')
+    applied = set()
+    for units in sources.values():
+        for unit in units:
+            row = by_id.get(unit['id'])
+            if not row: continue
+            old, new = row['wlc'], row['uxlc']
+            if unit['text'] != old: raise ValueError(f"Correction {row['id']} expects {old}, source has {unit['text']}")
+            unit['text'] = new
+            for variant in unit['variants']:
+                suffix = old[len(variant['written']):] if old.startswith(variant['written']) else None
+                if suffix is None or not new.endswith(suffix): raise ValueError('Qere anchor changed '+row['id'])
+                variant['written'] = new[:len(new)-len(suffix)] if suffix else new
+            applied.add(row['id'])
+    if applied != set(by_id): raise ValueError(f'Unapplied corrections: {sorted(set(by_id)-applied)[:5]}')
+    return len(applied)
+
 def generate(source):
     if subprocess.check_output(['git', '-C', str(source), 'rev-parse', 'HEAD'], text=True).strip() != REVISION:
         raise ValueError('OSHB revision differs from the reviewed source')
@@ -83,6 +117,9 @@ def generate(source):
             if not ref: continue
             if ref in sources: raise ValueError('Duplicate source verse')
             order[ref] = len(order); sources[ref] = source_units(verse)
+    corrections = json.loads(CORRECTIONS.read_text(encoding='utf-8'))
+    if corrections['oshb']['revision'] != REVISION: raise ValueError('Corrections were built for another OSHB revision')
+    corrected = apply_corrections(sources, corrections)
     mapped = collections.defaultdict(list)
     for ref, units in sources.items():
         # BSB 1Kgs18:33–34,20:2–3,22:21–22 keep the WLC boundaries, unlike KJV.
@@ -110,10 +147,16 @@ def generate(source):
         parts.sort(key=lambda part: order.get(part[0], 0))
     index = json.loads((ROOT/'public/data/translations/BSB/index.json').read_text())['books'][:39]
     expected = set(); missing = []; records = 0; languages = collections.Counter(); out = ROOT/'public/data/original-languages/hebrew'; out.mkdir(exist_ok=True)
-    source_metadata = {'id': 'WLC-OSHB', 'name': 'Westminster Leningrad Codex · Open Scriptures Hebrew Bible', 'edition': 'WLC 4.20 as maintained by OSHB', 'revision': REVISION,
-      'url': f'https://github.com/openscriptures/morphhb/tree/{REVISION}/wlc', 'license': 'WLC text: public domain; OSHB metadata: CC BY 4.0', 'licenseUrl': 'https://creativecommons.org/licenses/by/4.0/',
-      'attribution': 'Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb',
-      'adaptation': 'Direct written readings, separate qere notes, morphology-based language labels, and explicit BSB reference mapping. No Unicode normalization.',
+    uxlc = corrections['uxlc']
+    text_corrections = {'source': f"{uxlc['name']} {uxlc['version']} (build {uxlc['build']}, {uxlc['date']})", 'url': uxlc['url'],
+      'license': uxlc['license'], 'citation': uxlc['citation'], 'appliedWords': corrected, 'counts': corrections['counts'],
+      'policy': corrections['policy'], 'file': 'scripts/original-languages/hebrew-uxlc-corrections.json', 'sha256': sha(CORRECTIONS.read_bytes())}
+    # The id and revision stay the OSHB keys the reader already uses; the names describe the corrected text.
+    source_metadata = {'id': 'WLC-OSHB', 'name': 'Leningrad Codex (UXLC) · Open Scriptures Hebrew Bible', 'edition': f"Leningrad Codex text as corrected in UXLC {uxlc['version']}, on OSHB's WLC 4.20 words, lemmas and morphology", 'revision': REVISION,
+      'url': f'https://github.com/openscriptures/morphhb/tree/{REVISION}/wlc', 'license': 'UXLC biblical Hebrew text: may be copied without restriction; OSHB metadata: CC BY 4.0', 'licenseUrl': 'https://creativecommons.org/licenses/by/4.0/',
+      'attribution': 'Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. Text corrections: ' + uxlc['citation'],
+      'adaptation': 'UXLC written-text corrections applied by OSHB word id; direct written readings, separate qere notes, morphology-based language labels, and explicit BSB reference mapping. No Unicode normalization.',
+      'textCorrections': text_corrections,
       'files': {p: sha((source/p).read_bytes()) for p in paths}}
     output_index = {'schemaVersion': 1, 'source': source_metadata, 'books': [], 'missing': missing}
     lemmas, lemma_ids, concordance_books = [], {}, []
@@ -149,8 +192,9 @@ def generate(source):
     output_index['counts']={'sourceVerses':len(sources),'displayedVerses':records,'superscriptionChapters':len(superscriptions),'languages':dict(languages),'sourceWords':len(original)}
     (out/'index.json').write_text(json.dumps(output_index,ensure_ascii=False,indent=2)+'\n')
     concordance = {'schemaVersion': 1, 'sourceId': 'WLC-OSHB', 'revision': REVISION,
-                  'license': 'WLC text: public domain; OSHB metadata: CC BY 4.0',
+                  'license': source_metadata['license'],
                   'attribution': source_metadata['attribution'], 'sourceFiles': source_metadata['files'],
+                  'textCorrections': text_corrections,
                   'counts': {'words': len(original), 'lemmas': len(lemmas), 'books': len(concordance_books)},
                   'method': 'Written source words and exact OSHB lemma identifiers, separated by Hebrew/Aramaic language. Attached prefix codes omitted when a lexical identifier exists. Homograph suffixes retained. Qere readings remain separate and are not indexed as written words.',
                   'lemmas': lemmas, 'books': concordance_books}
