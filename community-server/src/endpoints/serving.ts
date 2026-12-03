@@ -10,6 +10,7 @@ import {
 } from '@/lib/serving'
 import { sendServingEmail, servingDeclineContent, servingEmailEnabled, servingRequestContent } from '@/lib/servingEmail'
 import { SERVING_SYSTEM_WRITE } from '@/lib/servingHooks'
+import { ledTeamIds } from '@/lib/servingLeaders'
 import { parseServingLinkToken, servingLinkUrl } from '@/lib/servingLinks'
 import { transactionDatabase } from '@/lib/syncDatabase'
 import { findGroup, groupsLedBy, saveGroupWeek } from '@/lib/homeGroupStore'
@@ -82,6 +83,17 @@ async function manager(req: PayloadRequest) {
   const access = await communityRequestAccess(req.payload, req.headers, communityId)
   if (!access.manager) throw new ServingError('Sign in as a church owner, administrator or leader.', access.authenticated ? 403 : 401)
   return { communityId, user: access.user as { id: number; preferredLanguage?: string | null } }
+}
+
+/** Managers schedule every team (`teams` null); a team leader only the teams they lead. */
+async function scheduler(req: PayloadRequest) {
+  const communityId = await getConfiguredCommunityId(req.payload)
+  if (!communityId) throw new ServingError('Church settings are unavailable.', 503)
+  const access = await communityRequestAccess(req.payload, req.headers, communityId)
+  if (access.manager) return { communityId, user: access.user as { id: number; preferredLanguage?: string | null }, teams: null as number[] | null }
+  const teams = access.user ? await ledTeamIds(req, access.user.id, communityId) : []
+  if (!teams.length) throw new ServingError('Sign in as a church owner, administrator, leader or team leader.', access.authenticated ? 403 : 401)
+  return { communityId, user: access.user as { id: number; preferredLanguage?: string | null }, teams }
 }
 
 async function churchPerson(req: PayloadRequest, communityId: number, value: unknown) {
@@ -239,17 +251,18 @@ export const servingEndpoints: Endpoint[] = [
       where: { and: [{ id: { equals: id } }, { person: { equals: person.id } }] } })
   }),
 
-  // Managers: email everyone on one service who has not been asked yet.
+  // Managers and team leaders: email everyone (on their teams) on one service who has not been asked yet.
   { path: '/community/serving/send', method: 'post', handler: async req => {
     try {
-      const { communityId, user } = await manager(req)
+      const { communityId, user, teams: ledTeams } = await scheduler(req)
       const body = await readBody(req)
       const key = parseServiceKey(body.service)
       const event = key ? (await findAll<EventRecord>(req, 'events', { and: [{ id: { equals: key.eventId } }, { community: { equals: communityId } }] }))[0] : null
       const service = event && key ? serviceOn(event, key.date) : null
       if (!event || !service) throw new ServingError('This service is not on the calendar.', 404)
       const rows = await findAll<AssignmentRecord>(req, 'serving-assignments', { and: [{ event: { equals: event.id } },
-        { date: { equals: service.date } }, { status: { equals: 'pending' } }, { requestedAt: { exists: false } }] }, ['id'])
+        { date: { equals: service.date } }, { status: { equals: 'pending' } }, { requestedAt: { exists: false } },
+        ...(ledTeams ? [{ team: { in: ledTeams } }] : [])] }, ['id'])
       const personIds = [...new Set(rows.map(row => refId(row.person)))] as number[]
       const teamIds = [...new Set(rows.map(row => refId(row.team)))] as number[]
       const [people, teams, church] = await Promise.all([
@@ -274,7 +287,8 @@ export const servingEndpoints: Endpoint[] = [
           services: [{ title: event.title, when: formatServiceTime(service.startsAt, service.timeZone, language), location: event.location, roles }],
         }))
         if (!ok) { failed.push({ personId: person.id, name: person.fullName }); continue }
-        await markRequested(req, [{ person: { equals: person.id } }, { event: { equals: event.id } }, { date: { equals: service.date } }])
+        await markRequested(req, [{ person: { equals: person.id } }, { event: { equals: event.id } }, { date: { equals: service.date } },
+          ...(ledTeams ? [{ team: { in: ledTeams } }] : [])])
         sent.push(person.fullName)
       }
       return json(req, { emailEnabled: emailOn, sent, withoutEmail, failed })
@@ -285,12 +299,21 @@ export const servingEndpoints: Endpoint[] = [
   // a service counts as asking them.
   { path: '/community/serving/link', method: 'post', handler: async req => {
     try {
-      const { communityId } = await manager(req)
+      const { communityId, teams: ledTeams } = await scheduler(req)
       const body = await readBody(req)
       const person = await churchPerson(req, communityId, body.personId)
+      // A team leader shares links only with people on, or scheduled for, the teams they lead.
+      if (ledTeams) {
+        const [onTeam, scheduled] = await Promise.all([
+          req.payload.count({ collection: 'teams', overrideAccess: true, req, where: { and: [{ id: { in: ledTeams } }, { members: { in: [person.id] } }] } }),
+          req.payload.count({ collection: 'serving-assignments', overrideAccess: true, req, where: { and: [{ team: { in: ledTeams } }, { person: { equals: person.id } }] } }),
+        ])
+        if (!onTeam.totalDocs && !scheduled.totalDocs) throw new ServingError('This person is not on your teams.', 403)
+      }
       const version = (await linkVersion(req, person.id))?.version ?? 1
       const key = parseServiceKey(body.service)
-      if (key) await markRequested(req, [{ person: { equals: person.id } }, { event: { equals: key.eventId } }, { date: { equals: key.date } }])
+      if (key) await markRequested(req, [{ person: { equals: person.id } }, { event: { equals: key.eventId } }, { date: { equals: key.date } },
+        ...(ledTeams ? [{ team: { in: ledTeams } }] : [])])
       return json(req, { name: person.fullName, url: servingLinkUrl(person.id, version) })
     } catch (error) { return failure(req, error, 'Serving link failed') }
   } },
