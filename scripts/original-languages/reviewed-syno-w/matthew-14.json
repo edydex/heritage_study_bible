@@ -277,6 +277,30 @@
             }
           ],
           "note": "The actual for this causal phrase becomes the single Russian consequence word."
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "делаются",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐνεργοῦσιν \"are at work\" is rendered as the passive \"are done\"."
+        },
+        {
+          "sourceTokens": [
+            22
+          ],
+          "targetPhrases": [
+            {
+              "text": "им",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν αὐτῷ \"in him\" is rendered as the agent \"by him\"."
         }
       ],
       "unmappedSource": [
@@ -288,11 +312,9 @@
         },
         {
           "tokens": [
-            20,
-            21,
-            22
+            21
           ],
-          "reason": "Actual says the powers are at work in him. Russian makes miracles passive with him as their agent."
+          "reason": "Actual ἐν has no separate Russian word; Russian uses the instrumental им."
         },
         {
           "tokens": [
@@ -305,16 +327,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "им",
-          "occurrence": 0,
-          "reason": "Russian describes him as the performer of the miracles, while actual ἐν αὐτῷ describes the person in whom the powers operate."
-        },
-        {
-          "text": "делаются",
-          "occurrence": 0,
-          "reason": "Exact Russian gives passive miracles being done. Actual describes the powers working in the person."
-        },
         {
           "text": "при",
           "occurrence": 0,
@@ -881,16 +893,22 @@
             }
           ],
           "note": "Actual genitive/dative absolute narrative shape expresses the birthday taking place; printed TR uses a more explicit celebration verb in this construction."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             10,
             12
           ],
-          "reason": "Actual specifies dancing in the midst, without an explicit assembly word or a preposition meaning before."
-        },
+          "targetPhrases": [
+            {
+              "text": "перед собранием",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν τῷ μέσῳ \"in the midst\" (of the guests) is rendered \"before the assembly\"."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             3,
@@ -903,11 +921,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "перед собранием",
-          "occurrence": 0,
-          "reason": "Exact Russian names an assembly as the audience in front of which she danced. The two Greek witnesses give her position in the midst."
-        },
         {
           "text": "Во время",
           "occurrence": 0,
@@ -3779,15 +3792,21 @@
               "note": "Actual evening noun supplies the primary local time."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 0
+            }
+          ],
+          "note": "δέ is rendered \"и\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "Actual transition δέ opens the evening clause. Russian gives coordinating и."
-        },
         {
           "tokens": [
             2,
@@ -3799,11 +3818,6 @@
       "unmappedTarget": [
         {
           "text": "Он",
-          "occurrence": 0,
-          "reason": "Exact Russian expresses this local element independently. The installed Greek construction has no separate equivalent word."
-        },
-        {
-          "text": "и",
           "occurrence": 0,
           "reason": "Exact Russian expresses this local element independently. The installed Greek construction has no separate equivalent word."
         }

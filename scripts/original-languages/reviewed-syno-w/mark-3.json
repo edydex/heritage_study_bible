@@ -4063,15 +4063,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "пришел",
+              "occurrence": 0
+            }
+          ],
+          "note": "The idiom τέλος ἔχει \"he has an end\" is rendered \"пришел конец\" \"the end has come\", as ἔχει → приходит к (концу) in Luke 22:37."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "Actual Greek makes Satan the subject of has an end. Russian makes the end the subject of a coming predicate."
-        },
         {
           "tokens": [
             2
@@ -4081,14 +4087,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "пришел",
-          "occurrence": 0,
-          "reason": "Russian predicates coming of the end. Actual Greek predicates having of Satan."
-        },
-        {
           "text": "его",
           "occurrence": 0,
-          "reason": "Russian turns the actual subject of having into an explicit possessor of the end noun."
+          "reason": "Russian makes Satan, the subject of ἔχει, the possessor of the end; Greek has no possessive here."
         }
       ]
     },
@@ -4767,26 +4768,26 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             4
           ],
-          "reason": "Actual Greek predicates having the spirit of the unstated person. Russian makes the spirit the subject of a prepositional existence clause."
+          "targetPhrases": [
+            {
+              "text": "в Нем",
+              "occurrence": 0
+            }
+          ],
+          "note": "Πνεῦμα ἀκάθαρτον ἔχει \"he has an unclean spirit\" is rendered \"в Нем нечистый дух\" (\"an unclean spirit is in Him\"), as in John 8:48."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "Сие сказал Он",
           "occurrence": 0,
           "reason": "Russian explicitly introduces the reason with a reporting clause. Greek begins directly with because."
-        },
-        {
-          "text": "в Нем",
-          "occurrence": 0,
-          "reason": "Russian locates the spirit in him. Actual Greek makes him the implicit subject of having."
         }
       ]
     },

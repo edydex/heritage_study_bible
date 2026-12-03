@@ -372,12 +372,17 @@
         {
           "tokens": [
             0,
-            2,
+            2
+          ],
+          "reason": "Printed TR reads ὁ δὲ Ἰησοῦς εἶπεν without the answering participle (KJV \"And Jesus said\"), and Russian follows it with the name."
+        },
+        {
+          "tokens": [
             5,
             19,
             20
           ],
-          "reason": "Russian names the responding subject, asks the first question without the actual negative, and recasts the final negative relative as an affirmative separate sentence."
+          "reason": "Russian asks the first question without the negative and recasts the final negative relative as the positive sentence \"все будет разрушено\"."
         }
       ],
       "unmappedTarget": [
@@ -6072,7 +6077,7 @@
           "tokens": [
             1
           ],
-          "reason": "Actual gives for. Russian introduces the comparison with but."
+          "reason": "Actual γάρ \"for\" has no Russian counterpart; Russian но follows printed TR δέ."
         },
         {
           "tokens": [
@@ -6089,7 +6094,7 @@
         {
           "text": "но",
           "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately in the local construction. No separate Greek word corresponds."
+          "reason": "Russian но follows printed TR δέ (ὥσπερ δέ); actual N1904 has γάρ."
         },
         {
           "text": "было",
@@ -6104,7 +6109,7 @@
         {
           "text": "и",
           "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately in the local construction. No separate Greek word corresponds."
+          "reason": "Russian и \"also\" follows printed TR καί (οὕτως ἔσται καί); actual N1904 lacks it."
         },
         {
           "text": "в",
@@ -6303,6 +6308,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "выходили замуж",
+              "occurrence": 0
+            }
+          ],
+          "note": "γαμίζοντες \"giving in marriage\" is rendered from the bride's side, \"выходили замуж\" \"were getting married\"."
         }
       ],
       "unmappedSource": [
@@ -6316,12 +6333,6 @@
         },
         {
           "tokens": [
-            16
-          ],
-          "reason": "Actual active voice gives people in marriage. Exact Russian predicates the participant entering marriage."
-        },
-        {
-          "tokens": [
             4,
             7,
             9,
@@ -6331,11 +6342,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "выходили замуж",
-          "occurrence": 0,
-          "reason": "Russian names those getting married as the participants. Actual has the active giving-in-marriage verb."
-        },
         {
           "text": "того",
           "occurrence": 0,
@@ -8102,15 +8108,20 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 1
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual gives a distinct transition before eating. Russian gives an additive."
-        },
         {
           "tokens": [
             3,
@@ -8119,13 +8130,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "и",
-          "occurrence": 1,
-          "reason": "Russian expresses this grammatical constituent separately in the local construction. No separate Greek word corresponds."
-        }
-      ]
+      "unmappedTarget": []
     },
     "24:50": {
       "sourceText": "ἥξει ὁ κύριος τοῦ δούλου ἐκείνου ἐν ἡμέρᾳ ᾗ οὐ προσδοκᾷ καὶ ἐν ὥρᾳ ᾗ οὐ γινώσκει,",

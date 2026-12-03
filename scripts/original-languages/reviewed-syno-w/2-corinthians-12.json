@@ -408,15 +408,21 @@
             }
           ],
           "note": "Actual passive participle describes what happened to the man under the knowing clause. Russian expresses it as a finite passive."
+        },
+        {
+          "sourceTokens": [
+            23
+          ],
+          "targetPhrases": [
+            {
+              "text": "который",
+              "occurrence": 0
+            }
+          ],
+          "note": "τὸν τοιοῦτον \"such a one\", taking up the man after the parenthesis, is rendered by the relative \"который\" placed before it."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            23
-          ],
-          "reason": "Actual resumes such a man after the parenthesis. Russian uses the earlier relative for the same person without a separate demonstrative."
-        },
         {
           "tokens": [
             14,
@@ -426,13 +432,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "который",
-          "occurrence": 0,
-          "reason": "Russian introduces an overt relative resuming the man. Actual uses a passive participle and later repeats a demonstrative."
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:3": {
       "sourceText": "καὶ οἶδα τὸν τοιοῦτον ἄνθρωπον —εἴτε ἐν σώματι εἴτε χωρὶς τοῦ σώματος οὐκ οἶδα, ὁ Θεὸς οἶδεν,—",
@@ -1061,17 +1061,6 @@
         },
         {
           "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "не",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             13
           ],
           "targetPhrases": [
@@ -1179,53 +1168,66 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             1
           ],
-          "reason": "Actual supplies an explanatory conjunction before the first condition. Russian opens with a transition."
+          "targetPhrases": [
+            {
+              "text": "Впрочем",
+              "occurrence": 0
+            }
+          ],
+          "note": "Explanatory γάρ is rendered as the transition \"впрочем\"."
         },
         {
-          "tokens": [
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "чтобы",
+              "occurrence": 0
+            },
+            {
+              "text": "не",
+              "occurrence": 1
+            }
+          ],
+          "note": "μή \"lest\" is rendered \"чтобы ... не\"."
+        },
+        {
+          "sourceTokens": [
             14
           ],
-          "reason": "Actual directed toward me follows the verb of considering. Russian gives the topic by о."
+          "targetPhrases": [
+            {
+              "text": "о",
+              "occurrence": 0
+            }
+          ],
+          "note": "εἰς \"(credit) to me\" is rendered \"(think) about me\"."
         },
         {
-          "tokens": [
+          "sourceTokens": [
             20
           ],
-          "reason": "Actual makes the speaker the person seen as a direct object. Russian gives his characteristics as seen in him."
+          "targetPhrases": [
+            {
+              "text": "во мне",
+              "occurrence": 0
+            }
+          ],
+          "note": "The object \"(sees) me\" is rendered \"(sees) in me\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "Впрочем",
-          "occurrence": 0,
-          "reason": "Russian begins with its transition. Actual gives a reason connector."
-        },
         {
           "text": "я",
           "occurrence": 0,
           "reason": "Russian states the first-person subject of refraining overtly."
-        },
-        {
-          "text": "чтобы",
-          "occurrence": 0,
-          "reason": "Russian makes the prevention of an increased estimate a subordinate purpose clause."
-        },
-        {
-          "text": "о",
-          "occurrence": 0,
-          "reason": "Russian gives a topical relation to the person estimated. Actual gives the relation by εἰς."
-        },
-        {
-          "text": "во мне",
-          "occurrence": 0,
-          "reason": "Russian marks a sphere in which traits are seen. Actual gives me as what is seen."
         }
       ]
     },
@@ -1552,15 +1554,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "удалил его",
+              "occurrence": 0
+            }
+          ],
+          "note": "The intransitive ἀποστῇ \"that it depart\" is rendered transitively, \"that (He) remove it\", with the Lord as subject."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual intransitive subjunctive asks that the thing depart. Exact Russian asks the Lord to remove it, making the thing an object."
-        },
         {
           "tokens": [
             3
@@ -1569,11 +1577,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "удалил его",
-          "occurrence": 0,
-          "reason": "Russian gives the addressed Lord an active removal predicate and an overt third-person object. Actual gives the matter itself as the subject of departing."
-        },
         {
           "text": "я",
           "occurrence": 0,
@@ -2308,6 +2311,30 @@
             }
           ],
           "note": "Actual nonactive commendation makes the speaker the patient. Russian makes him the object of commending by the same specified other participants."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "бы надлежало",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὤφειλον \"I ought (to be commended)\" is rendered as the commenders' obligation, \"it would have been fitting for you (to praise me)\"."
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "я",
+              "occurrence": 0
+            }
+          ],
+          "note": "With no Russian copula, only the pronoun carries the person of εἰμι."
         }
       ],
       "unmappedSource": [
@@ -2319,21 +2346,9 @@
         },
         {
           "tokens": [
-            7
-          ],
-          "reason": "Actual ought is first person with the speaker as grammatical subject, who ought to receive commendation. Russian puts obligation on the people doing the commending."
-        },
-        {
-          "tokens": [
             8
           ],
           "reason": "Actual agent is introduced by under/by. Russian uses a bare dative with its obligation predicate."
-        },
-        {
-          "tokens": [
-            20
-          ],
-          "reason": "Actual explicit copula is implicit in the ordinary Russian nominal concession."
         },
         {
           "tokens": [
@@ -2359,11 +2374,6 @@
           "reason": "Russian gives the effect of being compelled as a separate prepositional expression."
         },
         {
-          "text": "бы надлежало",
-          "occurrence": 0,
-          "reason": "Russian expresses obligation of the active people commending. Actual frames the speaker as one under obligation to be commended."
-        },
-        {
           "text": "у меня",
           "occurrence": 0,
           "reason": "Russian names a possessor of the lack. Actual gives the simple first-person predicate."
@@ -2372,11 +2382,6 @@
           "text": "против",
           "occurrence": 0,
           "reason": "Russian introduces the comparison by preposition. Actual gives a bare genitive."
-        },
-        {
-          "text": "я",
-          "occurrence": 0,
-          "reason": "Russian writes the speaker overtly in the final concession. Actual gives the subject through its copula."
         }
       ]
     },
@@ -2482,6 +2487,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "оказались",
+              "occurrence": 0
+            }
+          ],
+          "note": "κατειργάσθη \"were performed\" is rendered \"оказались\" (proved evident)."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "перед",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν ὑμῖν \"among you\" is rendered \"перед вами\" (before you)."
         }
       ],
       "unmappedSource": [
@@ -2490,18 +2519,6 @@
             1
           ],
           "reason": "Actual first-member particle is not separately rendered in Russian."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual passive event says the signs were wrought. Russian expresses that they appeared or proved evident, a different predicate."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "Actual marks the addressees as the group among whom the signs were wrought. Russian marks them as witnesses before whom they appeared."
         },
         {
           "tokens": [
@@ -2524,18 +2541,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "оказались",
-          "occurrence": 0,
-          "reason": "Russian gives appeared or proved evident. Actual passive states were wrought or performed."
-        },
-        {
-          "text": "перед",
-          "occurrence": 0,
-          "reason": "Russian places the signs before the addressees. Actual places the event among them."
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:13": {
       "sourceText": "τί γάρ ἐστιν ὃ ἡσσώθητε ὑπὲρ τὰς λοιπὰς ἐκκλησίας, εἰ μὴ ὅτι αὐτὸς ἐγὼ οὐ κατενάρκησα ὑμῶν; χαρίσασθέ μοι τὴν ἀδικίαν ταύτην.",
@@ -2723,6 +2729,18 @@
             }
           ],
           "note": "Actual genitive identifies the addressees affected by being a burden. Russian expresses the same affected people as a dative."
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "перед",
+              "occurrence": 0
+            }
+          ],
+          "note": "Comparative ὑπέρ \"beyond\" is rendered \"перед\" \"compared with\"."
         }
       ],
       "unmappedSource": [
@@ -2740,12 +2758,6 @@
         },
         {
           "tokens": [
-            5
-          ],
-          "reason": "Actual introduces others as standard of comparison. Russian uses перед with the comparison."
-        },
-        {
-          "tokens": [
             6,
             19
           ],
@@ -2757,11 +2769,6 @@
           "text": "у вас",
           "occurrence": 0,
           "reason": "Russian makes the addressees the explicit possessors of the lack. Actual makes them subject of the finite disadvantaged verb."
-        },
-        {
-          "text": "перед",
-          "occurrence": 0,
-          "reason": "Russian marks comparison by its own preposition."
         },
         {
           "text": "того",
@@ -3390,6 +3397,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "вас",
+              "occurrence": 1
+            }
+          ],
+          "note": "The object ὑμᾶς is rendered as the source, \"с вас\"."
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "брал",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἔλαβον \"I caught (you)\" is rendered as taking from you."
         }
       ],
       "unmappedSource": [
@@ -3398,18 +3429,6 @@
             1
           ],
           "reason": "Actual opens with a transition connector. Russian adds no separate corresponding word."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "Actual gives the addressees as those caught or taken. Exact Russian says taking from them, with the addressees as the source."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "Actual writes taking or catching the people themselves. Russian describes taking from those people."
         }
       ],
       "unmappedTarget": [
@@ -3424,9 +3443,9 @@
           "reason": "Russian intensifies its subject without a separately written actual emphatic reflexive."
         },
         {
-          "text": "брал с вас",
+          "text": "с",
           "occurrence": 0,
-          "reason": "Russian describes taking from the addressees. Actual makes those addressees the thing caught."
+          "reason": "Russian marks the addressees as the source of the taking."
         }
       ]
     },
@@ -4419,17 +4438,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "не",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -4652,6 +4660,58 @@
             }
           ],
           "note": "Actual single perfect active compound identifies those who sinned beforehand. Russian writes the previous timing separately."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "чтобы",
+              "occurrence": 0
+            },
+            {
+              "text": "не",
+              "occurrence": 0
+            }
+          ],
+          "note": "μή \"lest\" after the fear of 12:20 is rendered \"чтобы ... не\"."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "у",
+              "occurrence": 0
+            }
+          ],
+          "note": "πρός \"before (you)\" is rendered \"у (вас)\"."
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "которые",
+              "occurrence": 0
+            }
+          ],
+          "note": "The article of the participles is rendered by the relative pronoun."
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπί \"over\" is rendered by в after покаяться."
         }
       ],
       "unmappedSource": [
@@ -4663,18 +4723,6 @@
         },
         {
           "tokens": [
-            9
-          ],
-          "reason": "Actual marks that the lowering occurs toward or with the addressees. Russian places it among them with у."
-        },
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "Actual marks the matters over which there was no repentance. Russian gives its distinct case and preposition."
-        },
-        {
-          "tokens": [
             22
           ],
           "reason": "Actual conjunction joins the impurity and sexual misconduct nouns. Russian lists them with punctuation only."
@@ -4682,7 +4730,6 @@
         {
           "tokens": [
             6,
-            14,
             20
           ],
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
@@ -4690,19 +4737,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "чтобы",
-          "occurrence": 0,
-          "reason": "Russian extends the previous fear with an explicit purpose-like connector."
-        },
-        {
           "text": "когда",
           "occurrence": 0,
           "reason": "Russian makes the temporal relation of the coming explicit. Actual gives the participle in a genitive absolute."
-        },
-        {
-          "text": "у",
-          "occurrence": 0,
-          "reason": "Russian introduces the location with the addressees by its own preposition."
         },
         {
           "text": "чтобы",
@@ -4718,16 +4755,6 @@
           "text": "мне",
           "occurrence": 0,
           "reason": "Russian states the first-person person of lamenting as a dative. Actual marks person by inflection."
-        },
-        {
-          "text": "которые",
-          "occurrence": 0,
-          "reason": "Russian uses a relative subject with the verbs of sinning and repenting. Actual gives the articular participial group."
-        },
-        {
-          "text": "в",
-          "occurrence": 0,
-          "reason": "Russian takes the matters of repentance with its own preposition. Actual gives ἐπί."
         }
       ]
     }

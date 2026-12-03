@@ -878,24 +878,33 @@
             }
           ],
           "note": "Actual preposition places the activity amid blows. Russian gives the same conditions in a prepositional phrase under blows."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
-            4,
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             5
           ],
-          "reason": "Actual phrase names unrest or upheavals. Russian names expulsions, for which neither compared Greek witness has a separate term here."
+          "targetPhrases": [
+            {
+              "text": "изгнаниях",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀκαταστασίαι \"unsettled conditions, upheavals\" is rendered \"expulsions\", being driven from place to place."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "в изгнаниях",
-          "occurrence": 0,
-          "reason": "Russian identifies expulsions. The actual printed noun describes turmoil or instability."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "6:6": {
       "sourceText": "ἐν ἁγνότητι, ἐν γνώσει, ἐν μακροθυμίᾳ, ἐν χρηστότητι, ἐν Πνεύματι Ἁγίῳ, ἐν ἀγάπῃ ἀνυποκρίτῳ,",
@@ -1043,23 +1052,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             3
           ],
-          "reason": "Actual dative γνώσει means knowledge. Both Greek witnesses use that noun. Russian gives prudence or discretion in its list."
+          "targetPhrases": [
+            {
+              "text": "благоразумии",
+              "occurrence": 0
+            }
+          ],
+          "note": "γνώσει \"knowledge\" is rendered \"prudence\"; both Greek texts have this noun."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "благоразумии",
-          "occurrence": 0,
-          "reason": "Russian names prudence or discretion. The actual noun is knowledge."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "6:7": {
       "sourceText": "ἐν λόγῳ ἀληθείας, ἐν δυνάμει Θεοῦ· διὰ τῶν ὅπλων τῆς δικαιοσύνης τῶν δεξιῶν καὶ ἀριστερῶν,",
@@ -1312,49 +1320,67 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
-            0,
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "διά of attendant circumstances \"through (honour)\" is rendered \"in\"."
+        },
+        {
+          "sourceTokens": [
             4
           ],
-          "reason": "Actual repeated διά gives circumstances through honor and through disrepute. Russian uses two circumstantial prepositions."
+          "targetPhrases": [
+            {
+              "text": "при",
+              "occurrence": 0
+            }
+          ],
+          "note": "διά of attendant circumstances \"through (ill report)\" is rendered \"amid\"."
         },
         {
-          "tokens": [
+          "sourceTokens": [
             8
           ],
-          "reason": "Actual as introduces the apparent role. Russian supplies a separate judging predicate."
+          "targetPhrases": [
+            {
+              "text": "почитают",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὡς \"as (deceivers)\" is rendered \"(we are) regarded (as deceivers)\", as in 6:9."
         },
         {
-          "tokens": [
+          "sourceTokens": [
             10
           ],
-          "reason": "Actual additive conjunction connects the contrasting qualities. Russian uses но."
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί joining the contrasted pair is rendered \"но\", as in 6:9."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "в",
+          "text": "нас",
           "occurrence": 0,
-          "reason": "Russian gives the first circumstance with a locative preposition."
+          "reason": "Russian gives the affected group explicitly. Actual ὡς clause has no personal pronoun."
         },
         {
-          "text": "при",
+          "text": "мы",
           "occurrence": 0,
-          "reason": "Russian gives the second circumstance with a different preposition."
-        },
-        {
-          "text": "нас почитают",
-          "occurrence": 0,
-          "reason": "Russian expressly says people regard us as. Actual introduces its predicate with as."
-        },
-        {
-          "text": "но мы",
-          "occurrence": 0,
-          "reason": "Russian gives the adversative and overt subject."
+          "reason": "Russian gives the subject of being true expressly."
         }
       ]
     },
@@ -1438,30 +1464,75 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί joining the contrasted pair is rendered \"но\"."
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "почитают",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὡς \"as (dying)\" is rendered \"(we are) regarded (as dead)\"."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 1
+            }
+          ],
+          "note": "καί joining the contrasted pair is rendered \"но\"."
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 2
+            }
+          ],
+          "note": "καί joining the contrasted pair is rendered \"но\"."
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "умираем",
+              "occurrence": 0
+            }
+          ],
+          "note": "The passive \"being put to death\" is rendered \"dying\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
             0,
-            4,
             9
           ],
           "reason": "Actual repeated as marks each side of the apparent contrasts. Russian recasts the list as finite clauses."
-        },
-        {
-          "tokens": [
-            2,
-            6,
-            11
-          ],
-          "reason": "Actual positive conjunctions link the contrasted clauses. Russian uses но."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "Actual passive participle is being put to death. Russian uses the intransitive dying predicate."
         }
       ],
       "unmappedTarget": [
@@ -1481,19 +1552,9 @@
           "reason": "Russian gives the final subject of dying expressly."
         },
         {
-          "text": "но",
-          "occurrence": 0,
-          "reason": "Russian uses contrastive coordination for the actual additive contrast."
-        },
-        {
           "text": "нас",
           "occurrence": 0,
           "reason": "Russian gives the affected group explicitly. Actual participle encodes the participant without a personal pronoun."
-        },
-        {
-          "text": "но",
-          "occurrence": 1,
-          "reason": "Russian uses contrastive coordination for the actual additive contrast."
         },
         {
           "text": "нас",
@@ -1501,24 +1562,9 @@
           "reason": "Russian gives the affected group explicitly. Actual participle encodes the participant without a personal pronoun."
         },
         {
-          "text": "но",
-          "occurrence": 2,
-          "reason": "Russian uses contrastive coordination for the actual additive contrast."
-        },
-        {
           "text": "нас",
           "occurrence": 2,
           "reason": "Russian gives the affected group explicitly. Actual participle encodes the participant without a personal pronoun."
-        },
-        {
-          "text": "почитают",
-          "occurrence": 0,
-          "reason": "Russian states a predicate of considering. Actual gives a present active participle of dying under as."
-        },
-        {
-          "text": "умираем",
-          "occurrence": 0,
-          "reason": "Russian gives dying. Actual has the passive of causing death."
         }
       ]
     },
@@ -1659,6 +1705,18 @@
             }
           ],
           "note": "Actual negative adjective is realized by Russian negative concord."
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 1
+            }
+          ],
+          "note": "καί joining the contrasted pair is rendered \"но\"."
         }
       ],
       "unmappedSource": [
@@ -1669,12 +1727,6 @@
             10
           ],
           "reason": "Actual repeated as frames each first predicate. Russian uses finite or nominal clauses."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "Actual additive coordinator joins having nothing and possessing all. Russian uses adversative но."
         }
       ],
       "unmappedTarget": [
@@ -1682,11 +1734,6 @@
           "text": "нас",
           "occurrence": 0,
           "reason": "Russian makes the affected group explicit in the active upset clause."
-        },
-        {
-          "text": "но",
-          "occurrence": 1,
-          "reason": "Russian makes the final contrast explicit."
         },
         {
           "text": "мы",
@@ -2212,7 +2259,7 @@
           "studyHeads": [
             {
               "sourceTokens": [
-                2
+                1
               ],
               "targetPhrases": [
                 {
@@ -2220,7 +2267,7 @@
                   "occurrence": 0
                 }
               ],
-              "note": "Actual yoking participle gives the distinctive action."
+              "note": "The imperative of becoming is carried by the Russian imperative verb."
             },
             {
               "sourceTokens": [
@@ -2232,18 +2279,24 @@
                   "occurrence": 0
                 }
               ],
-              "note": "Yoking is encoded in the actual verb."
+              "note": "The participle \"unequally yoked\" supplies the foreign-yoke image."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "с",
+              "occurrence": 1
+            }
+          ],
+          "note": "καί joining the two parties of the fellowship is rendered \"with\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Actual positive conjunction joins the two dative parties. Russian uses an instrumental with."
-        },
         {
           "tokens": [
             10
@@ -2256,11 +2309,6 @@
           "text": "с",
           "occurrence": 0,
           "reason": "Russian uses a preposition with unbelievers, corresponding to an actual dative."
-        },
-        {
-          "text": "с",
-          "occurrence": 1,
-          "reason": "Russian uses with for the second party in fellowship. Actual joins the two datives with καί."
         },
         {
           "text": "у",
@@ -2382,6 +2430,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "между",
+              "occurrence": 0
+            },
+            {
+              "text": "и",
+              "occurrence": 0
+            }
+          ],
+          "note": "The relation \"Christ with (πρός) Belial\" is rendered \"between Christ and Belial\"."
         }
       ],
       "unmappedSource": [
@@ -2390,26 +2454,9 @@
             1
           ],
           "reason": "Actual transition is not independently expressed."
-        },
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "Actual πρός links the second party of agreement with the first. Russian gives the two-party frame between and."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "между",
-          "occurrence": 0,
-          "reason": "Russian places both parties under an explicit between expression. Actual Greek gives Christ genitive and the other party under πρός."
-        },
-        {
-          "text": "и",
-          "occurrence": 0,
-          "reason": "Russian coordinative and joins the parties under between. Actual gives the other party its own preposition."
-        }
-      ]
+      "unmappedTarget": []
     },
     "6:16": {
       "sourceText": "τίς δὲ συνκατάθεσις ναῷ Θεοῦ μετὰ εἰδώλων; ἡμεῖς γὰρ ναὸς Θεοῦ ἐσμεν ζῶντος· καθὼς εἶπεν ὁ Θεὸς ὅτι Ἐνοικήσω ἐν αὐτοῖς καὶ ἐνπεριπατήσω, καὶ ἔσομαι αὐτῶν Θεός, καὶ αὐτοὶ ἔσονταί μου λαός.",

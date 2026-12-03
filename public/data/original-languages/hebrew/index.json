@@ -2,14 +2,48 @@
   "schemaVersion": 1,
   "source": {
     "id": "WLC-OSHB",
-    "name": "Westminster Leningrad Codex · Open Scriptures Hebrew Bible",
-    "edition": "WLC 4.20 as maintained by OSHB",
+    "name": "Leningrad Codex (UXLC) · Open Scriptures Hebrew Bible",
+    "edition": "Leningrad Codex text as corrected in UXLC UXLC 2.6, on OSHB's WLC 4.20 words, lemmas and morphology",
     "revision": "3d15126fb1ef74867fc1434be1942e837932691f",
     "url": "https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f/wlc",
-    "license": "WLC text: public domain; OSHB metadata: CC BY 4.0",
+    "license": "UXLC biblical Hebrew text: may be copied without restriction; OSHB metadata: CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb",
-    "adaptation": "Direct written readings, separate qere notes, morphology-based language labels, and explicit BSB reference mapping. No Unicode normalization.",
+    "attribution": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. Text corrections: Unicode/XML Leningrad Codex: UXLC 2.6 (27.7), Tanach.us Inc., West Redding, CT, USA.",
+    "adaptation": "UXLC written-text corrections applied by OSHB word id; direct written readings, separate qere notes, morphology-based language labels, and explicit BSB reference mapping. No Unicode normalization.",
+    "textCorrections": {
+      "source": "Unicode/XML Leningrad Codex UXLC 2.6 (build 27.7, 19 Oct 2026)",
+      "url": "https://tanach.us",
+      "license": "All biblical Hebrew text, in any format, may be viewed or copied without restriction (tanach.us License page).",
+      "citation": "Unicode/XML Leningrad Codex: UXLC 2.6 (27.7), Tanach.us Inc., West Redding, CT, USA.",
+      "appliedWords": 4982,
+      "counts": {
+        "corrections": 4982,
+        "accents": 4535,
+        "consonants": 5,
+        "maqqef": 62,
+        "vowels": 364,
+        "vowels+maqqef": 16,
+        "keptVerses": 53,
+        "qereDifferences": 88
+      },
+      "policy": {
+        "applied": [
+          "accents",
+          "vowels",
+          "maqqef",
+          "consonants"
+        ],
+        "keptAsOshb": [
+          "combining grapheme joiner and zero-width joiner placement",
+          "no space before paseq",
+          "verses with two accent systems (Decalogue)",
+          "verses whose word division differs"
+        ],
+        "qere": "not changed; differences are listed under qereDifferences for review"
+      },
+      "file": "scripts/original-languages/hebrew-uxlc-corrections.json",
+      "sha256": "2552672d87fe033d3704f4897e77ffd4e3ef0c7d67c631a4f735701ca8080079"
+    },
     "files": {
       "wlc/Gen.xml": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
       "wlc/Exod.xml": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
@@ -59,235 +93,235 @@
       "name": "Genesis",
       "file": "genesis.json",
       "chapters": 50,
-      "sha256": "2988dee06fe2faab2d37ff6009e4ac6f45490cf31116e040152d0a9d17aeb909"
+      "sha256": "ea851f0e77bb92cd27b69a04e1bf38c07573db565d977848efa5bbdbe5e7c6fe"
     },
     {
       "name": "Exodus",
       "file": "exodus.json",
       "chapters": 40,
-      "sha256": "eccf7ae0ac0dd17cb4d40268cd20714243f708df02bd62f7a5c932f34d38ea54"
+      "sha256": "2e6076a5f9fffbf9909e81bd3cc8afae6120e530336b68b05244b7c8eac67542"
     },
     {
       "name": "Leviticus",
       "file": "leviticus.json",
       "chapters": 27,
-      "sha256": "448c3a71f25c48288db492d3e06b352d496853774537b0776343ccb1d8f47305"
+      "sha256": "7444548ef5a838a197e3e1e72a0619a669c40728436b77bba6b7a769404d17d9"
     },
     {
       "name": "Numbers",
       "file": "numbers.json",
       "chapters": 36,
-      "sha256": "1f8e037c26825fad1af1bcd2c5e3fc3b42abc5e8d33f98360074ece9584a4ead"
+      "sha256": "b6890ec8d5b81db1807466cb4814ce75d5eb7e992a1fc2b4418bb25e9ff01575"
     },
     {
       "name": "Deuteronomy",
       "file": "deuteronomy.json",
       "chapters": 34,
-      "sha256": "1dc8f8e272278c669c02490f69b191bcb954dc887bbf1e0b97efe84a53171bf1"
+      "sha256": "265e73a820a1d2642fa25606fecce19bfb8a70e336a808f50ad5d6749c6ea154"
     },
     {
       "name": "Joshua",
       "file": "joshua.json",
       "chapters": 24,
-      "sha256": "ab0d8663d9c30f61a0ef0a53c80a51ada108d2c1efd49ccbabd303d3ecdc0256"
+      "sha256": "15ab0f290759ea77b15a2955521080122774d51318132a71da4153ec079127ca"
     },
     {
       "name": "Judges",
       "file": "judges.json",
       "chapters": 21,
-      "sha256": "d147dea752190e6b98860e4437f08278ddc91bc5a18d8507ac668aab5fcb994d"
+      "sha256": "1f08fd2bcee928348c34767c8dac7e265ddb4ca1d75cfbef719eb05819fe5438"
     },
     {
       "name": "Ruth",
       "file": "ruth.json",
       "chapters": 4,
-      "sha256": "cf3593aaea2962ca6336b9e64d730b27aa6e3669c170609c9e349b2fc7873719"
+      "sha256": "54ca896bd6163563bcce4612d3391f0c5015f3d42e65e19019989473c2d2803b"
     },
     {
       "name": "1 Samuel",
       "file": "1-samuel.json",
       "chapters": 31,
-      "sha256": "f6255f9083a63438abff08721e6b504954c8b3590790d66033f6ff4d358a7a19"
+      "sha256": "fe8f0dd4730c4f64d0f4266365a34ed314b9117b4cd29869171d3627ea46655a"
     },
     {
       "name": "2 Samuel",
       "file": "2-samuel.json",
       "chapters": 24,
-      "sha256": "5cdb3a2f8e3dbb4c8ef7bce775a98e466548268dd00c5a8d88954bce3cd2c218"
+      "sha256": "212a171619636635115f6a3e2ab9437fad342c7e30a6b7f8d5854e2188896788"
     },
     {
       "name": "1 Kings",
       "file": "1-kings.json",
       "chapters": 22,
-      "sha256": "0d06566fab6b264980e58727dd3501804409b0fe1acf404b3e72f97ad2294f89"
+      "sha256": "fc2f1be44e15d751cd8036d7b2b32eea175836a2c7175f821b573d043d8b3358"
     },
     {
       "name": "2 Kings",
       "file": "2-kings.json",
       "chapters": 25,
-      "sha256": "67aeb789562180fd4f4aa3cafb255ca0537b60ae428436b9d4fa3d36d4a53b90"
+      "sha256": "d39fca54e1b857c2099db831ab66dc8179162d9331a525eeaee097f925560590"
     },
     {
       "name": "1 Chronicles",
       "file": "1-chronicles.json",
       "chapters": 29,
-      "sha256": "4bb04a100a126adc9147ca663e839aa5b03c051ba626f45f52c5d9862a271962"
+      "sha256": "72913e34c7a1da7c1ac3130dff8d48b26f15ec6c7362ac98fe60567d04f83d6a"
     },
     {
       "name": "2 Chronicles",
       "file": "2-chronicles.json",
       "chapters": 36,
-      "sha256": "5d001245645119848efa7a3a6bbb732025a619e283ed496b4206e9558bccce09"
+      "sha256": "83c812571331164a43db942d9b35c3e60737e788c5095bdae6fe9ca2a61c686b"
     },
     {
       "name": "Ezra",
       "file": "ezra.json",
       "chapters": 10,
-      "sha256": "4f4f841b165360aaae43d7337f6aaeafb76f578f19f9a270d43e1e6e204ec3c1"
+      "sha256": "e5079ef75ea6dd50ee4e6c4536b145f3ce48106d5fa3390b6d3d7f1f3a0a6fac"
     },
     {
       "name": "Nehemiah",
       "file": "nehemiah.json",
       "chapters": 13,
-      "sha256": "f37dc3e5606379e2ee0f18cef3cfa7299dc41bc131a926685c7eba0e2fb47668"
+      "sha256": "d8b62800e99fcf67b240a26a31f09049c18b4024206d3cf750661b08fc43af0e"
     },
     {
       "name": "Esther",
       "file": "esther.json",
       "chapters": 10,
-      "sha256": "32063ae9149523cf71f6fff960816362892809fc11348e7e53fe010595f44d24"
+      "sha256": "4c898a35d57d9677cacecc8a6bfcfb936564cd4232b302be06f51708bc336993"
     },
     {
       "name": "Job",
       "file": "job.json",
       "chapters": 42,
-      "sha256": "2e6d2fc3d27a10020ac10375d96a17e41f1838214dd556f6b314f4d20f636930"
+      "sha256": "d2ba65af32e9cf6238b7a0f20276b7ad67a95d197d5d12934cd7d13b55104f1b"
     },
     {
       "name": "Psalms",
       "file": "psalms.json",
       "chapters": 150,
-      "sha256": "86d1c006af8615fb60be4e5dd6c69d6607a827044bc93c614587ae2f83b5564f"
+      "sha256": "9972a977696f7e9daaa532fb9278ebdd02d38849ab1d7c3b6ec566cdc95f0ee6"
     },
     {
       "name": "Proverbs",
       "file": "proverbs.json",
       "chapters": 31,
-      "sha256": "28f621069f9ee4c9748ff9117a83676b4c1f7192beaeef50e406e5cd601c7506"
+      "sha256": "f896ef9fb243af5ca43bce34f2e6abec3f26227e28400a064a73265fb8345a7e"
     },
     {
       "name": "Ecclesiastes",
       "file": "ecclesiastes.json",
       "chapters": 12,
-      "sha256": "59c9b97fc7920e1c9cc4f59c57dbcf8d91eabfa4cd37fe87b2cbe33a2449c2c0"
+      "sha256": "907f9798069d408117ff05e829efda6aa0e2985f5ac7d6bab9fa49aedc08b4db"
     },
     {
       "name": "Song of Solomon",
       "file": "song-of-solomon.json",
       "chapters": 8,
-      "sha256": "e67673fc758dec9fc6fc0aa238f243e18787d294a1d8ed1de9fb468850305fee"
+      "sha256": "627714c90839a3dfa871d1d06811e01dbe61ca4dc922585a6af51abb9fd8f1ef"
     },
     {
       "name": "Isaiah",
       "file": "isaiah.json",
       "chapters": 66,
-      "sha256": "29402fd1b571800ce7e76ee9506a17a59c947b95b227926f822a18487b48049c"
+      "sha256": "25606c509d83a42e1258409e080e7ce340d10708e900c6a14f3a3eaa11fd3771"
     },
     {
       "name": "Jeremiah",
       "file": "jeremiah.json",
       "chapters": 52,
-      "sha256": "193f48be2382a7b0ec7ebc08d0f3dc84503ef92a1fc6443388872bdb6a7ed8e8"
+      "sha256": "86358bf27c7180b7a70cb35a81c7ea552774c336a037f2db8ddd8e8ead3c9f18"
     },
     {
       "name": "Lamentations",
       "file": "lamentations.json",
       "chapters": 5,
-      "sha256": "095c5b2802ea578ecb493e1de2e1299530c419d00346cc402960d93fea686a19"
+      "sha256": "173c31fc04a2ff72c1f199766e5a4933ac2529334dc70f06c9a43dc5cf15eff1"
     },
     {
       "name": "Ezekiel",
       "file": "ezekiel.json",
       "chapters": 48,
-      "sha256": "b0c38bac4cddec07f03d5d703992402fc5a4e949ad90b86c1a90e20f7d8226ba"
+      "sha256": "a126cec1eecae7e51382d81d1123fb95007980f07275d1c5e9ccdc7366c9441c"
     },
     {
       "name": "Daniel",
       "file": "daniel.json",
       "chapters": 12,
-      "sha256": "c87fe36303653cdb338ca4c9fb3afb432a766eb6372e0db808a5d3c23893e58f"
+      "sha256": "ebb9dfda8711480457df685c5aa9dae28fbb39d5c5c803d84a3fdf87f6cfbdb6"
     },
     {
       "name": "Hosea",
       "file": "hosea.json",
       "chapters": 14,
-      "sha256": "006d1bdb1fe21871b442746fe17db8643c7f5c8cb581df7d4cb041f39b4cef6b"
+      "sha256": "66812e3a3cc32b9bf4fe5f2a0e09dfd6b0b192dd223116f3de3ab5deefb0c751"
     },
     {
       "name": "Joel",
       "file": "joel.json",
       "chapters": 3,
-      "sha256": "2a7fb5ea33452cedec1a7ab241c749e3b5756862f0e2b65fb5342f0c2d5abafc"
+      "sha256": "dc096bc89a7d54a8ff931fcd3a7f9bc82cda634ed580417b11c9b56c636783cc"
     },
     {
       "name": "Amos",
       "file": "amos.json",
       "chapters": 9,
-      "sha256": "a4889790407aa59e46ba83704903d8f53f62ef3c9772241e15a9a7c88c4cbe1a"
+      "sha256": "b69ab51a45aaf37a0eb7250675c986fe4cbef163d95e59e0cec5057a75d39582"
     },
     {
       "name": "Obadiah",
       "file": "obadiah.json",
       "chapters": 1,
-      "sha256": "f8933df9aabf9c0d69ced4716919ed388beec3760614f749594b8a9a4d9893af"
+      "sha256": "439ba86c0f1d3f97c44742c4499c489e41e29c9f32e3e5dbdf0c07a9dd226f02"
     },
     {
       "name": "Jonah",
       "file": "jonah.json",
       "chapters": 4,
-      "sha256": "6e3564dd002ba55132705b60a5d76f539e8127db9108d4b6e1c451ceada77ac9"
+      "sha256": "9a3b8749fe75f13493ebac38779ee21d34132993214342cfba507fe9d98cf35e"
     },
     {
       "name": "Micah",
       "file": "micah.json",
       "chapters": 7,
-      "sha256": "78a96526e815693a31409b63485119a703e1eec41a7285c8802787d1df8862cd"
+      "sha256": "bab140c89674934f196a4936849018b7e610cc3985ff3d2f0bdffd2d195dad98"
     },
     {
       "name": "Nahum",
       "file": "nahum.json",
       "chapters": 3,
-      "sha256": "02a2900e2d530436fdc315e75f260aff778b20c5c2bf20580bdcc62e8e7e648b"
+      "sha256": "bcace32b4775b9f8f89457a74a5d72f735ebfd3b202584dc920bc33d5829089e"
     },
     {
       "name": "Habakkuk",
       "file": "habakkuk.json",
       "chapters": 3,
-      "sha256": "527cada8b54a6940a7eedb0cffa5f11bd236d116b64420e7ad4e792089875422"
+      "sha256": "bc12871724d422eac840174b12360953de13a002f40a21e19bed9c086d686310"
     },
     {
       "name": "Zephaniah",
       "file": "zephaniah.json",
       "chapters": 3,
-      "sha256": "78335fc6d38046b6b16575cf252879a7d32fd651a40ba487fe257f1119cdbb85"
+      "sha256": "87ae9bb424198b345a8e51c73f1cc7787e27a3ff028ffa1ed3cf579be90378b0"
     },
     {
       "name": "Haggai",
       "file": "haggai.json",
       "chapters": 2,
-      "sha256": "e60d976d3d65dc2e12d783851188d79f7c9805fe11d1fae63762609325fe7846"
+      "sha256": "65e47141beadd65d5b2f12310e374e2bee655859f1e998f909772506953bef7e"
     },
     {
       "name": "Zechariah",
       "file": "zechariah.json",
       "chapters": 14,
-      "sha256": "7bcf5c5df80a2e22679c7168a8e62be3e1b50abdb8debaeb0940385383284cf7"
+      "sha256": "02dffb81dc16d630bc7ff5338347175c0baeb69e301c1cb2962628cdc914d0a9"
     },
     {
       "name": "Malachi",
       "file": "malachi.json",
       "chapters": 4,
-      "sha256": "4cf7fdfaaa93e36bd1aed61e41dff48bf171525c1efdb1712792635fcb504a47"
+      "sha256": "8760411581f7899246e33f25ed659109d0b9d9be79262f56db101eec0f3eb6d5"
     }
   ],
   "missing": [

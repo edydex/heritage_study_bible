@@ -32,6 +32,7 @@ import { getVerseTextWithPsalmSuperscription, withPsalmSuperscriptionVerse } fro
 import { toggleVerseInSelection } from './utils/verseSelection'
 import { captureBibleTextSelection, clearBrowserTextSelection, combineBibleTextSelections, resolveTextAnchor, textSelectionMatchesAnnotation } from './utils/textSelection'
 import { DEFAULT_HIGHLIGHT_COLOR, normalizeHighlightColor } from './utils/highlightColors'
+import { isPassageLinkPath, isVerseInPassage, parseLinkTranslations, parsePassageLink } from './utils/passageLinks.js'
 import {
   DEFAULT_ADVANCED_SETTINGS,
   DEFAULT_VOLUME_SCROLL_ANIMATION_MS,
@@ -503,7 +504,9 @@ function ScrollToTopOnRouteChange() {
   useLayoutEffect(() => {
     // Verse navigation and the book reader own their scroll after text renders.
     // Delayed route resets must not undo a book's audio-paragraph destination.
-    if (location.state?.scrollToVerse || location.pathname.startsWith('/resources/books/')) return
+    // Public passage links (/john/3/16) scroll to their verse once it renders.
+    if (location.state?.scrollToVerse || location.pathname.startsWith('/resources/books/')
+      || isPassageLinkPath(location.pathname)) return
     forceScrollTop()
     const raf1 = window.requestAnimationFrame(() => forceScrollTop())
     const raf2 = window.requestAnimationFrame(() => window.requestAnimationFrame(() => forceScrollTop()))
@@ -1006,10 +1009,12 @@ function AboutPage() {
 }
 
 function BibleStudyApp({ onReaderReady, verseStacking }) {
-  const { bookSlug, chapterNum } = useParams()
+  const { bookSlug, chapterNum, verseSpec } = useParams()
   const navigate = useNavigate()
   const location = useLocation()
-  
+  // A public link may name the translations: /john/3/16?t=KJV,BSB
+  const [initialLinkTranslations] = useState(() => parseLinkTranslations(location.search))
+
   // Parse URL params into book and chapter
   const urlBook = slugToBook(bookSlug)
   const urlChapter = chapterNum ? parseInt(chapterNum, 10) : null
@@ -1087,6 +1092,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   
   // Translation state
   const [translationId, setTranslationId] = useState(() => {
+    if (initialLinkTranslations) return initialLinkTranslations.primary
     try {
       const saved = localStorage.getItem('heritage-translation')
       const migrated = localStorage.getItem('heritage-default-translation-v2') === 'done'
@@ -1102,8 +1108,9 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   const [translationLoading, setTranslationLoading] = useState(false)
   const [translationLoadError, setTranslationLoadError] = useState('')
   const [translationReloadToken, setTranslationReloadToken] = useState(0)
-  const [parallelMode, setParallelMode] = useState(false)
+  const [parallelMode, setParallelMode] = useState(() => Boolean(initialLinkTranslations?.secondary))
   const [parallelTranslationId, setParallelTranslationId] = useState(() => {
+    if (initialLinkTranslations?.secondary) return initialLinkTranslations.secondary
     try {
       const saved = localStorage.getItem('heritage-parallel-translation')
       if (saved && parallelTranslations.some(t => t.id === saved)) return saved
@@ -1970,20 +1977,20 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   }
 
   // Store the destination with the route, so the chapter reset cannot race it.
-  const navigateToVerse = (book, chapter, verse) => {
+  const navigateToVerse = (book, chapter, verse, column) => {
     const targetBook = book || currentBook
     setSearchResults(null)
     setShowBookmarkManager(false)
     setShowGoToPassageButton(false)
     navigate(`/${bookToSlug(targetBook)}/${chapter}`, {
-      replace: true, state: { scrollToVerse: { book: targetBook, chapter: Number(chapter), verse: Number(verse) } },
+      replace: true, state: { scrollToVerse: { book: targetBook, chapter: Number(chapter), verse: Number(verse), column } },
     })
   }
 
   useLayoutEffect(() => {
     const target = location.state?.scrollToVerse
     if (location.state?.audioTranslation && location.state.audioTranslation !== translationId) return
-    if (!target || target.book !== currentBook || target.chapter !== currentChapter || !bibleData || translationLoading) return
+    if (!target || target.column === 'ORIGINAL' || target.book !== currentBook || target.chapter !== currentChapter || !bibleData || translationLoading) return
     const element = bibleContainerRef.current?.querySelector(`#verse-${target.chapter}-${target.verse}`)
     if (!element) return
     let highlightTimer
@@ -1994,6 +2001,59 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
     })
     return () => { cancelAnimationFrame(frame); clearTimeout(highlightTimer); element.classList.remove('bg-yellow-100') }
   }, [location.key, location.state, currentBook, currentChapter, bibleData, translationLoading, translationId, parallelMode, showBookmarkManager])
+
+  // Public passage links: /john/7/53-8:11?t=KJV,BSB. The passage stays marked
+  // while the reader is inside it (so 8:1–11 is marked after "next chapter").
+  const [linkedPassage, setLinkedPassage] = useState(() => (
+    verseSpec ? parsePassageLink(bookSlug, chapterNum, verseSpec) : null
+  ))
+  // Editing the hash by hand keeps location.key ("default"), so watch the route too.
+  const linkRouteKey = `${location.key}|${location.pathname}|${location.search}`
+  const linkedScrollKeyRef = useRef(verseSpec ? linkRouteKey : null)
+  useEffect(() => {
+    const linked = parseLinkTranslations(location.search)
+    if (linked) {
+      setTranslationId(linked.primary)
+      if (linked.secondary) setParallelTranslationId(linked.secondary)
+      setParallelMode(Boolean(linked.secondary))
+    }
+    if (!verseSpec) return
+    setLinkedPassage(parsePassageLink(bookSlug, chapterNum, verseSpec))
+    linkedScrollKeyRef.current = linkRouteKey
+  }, [linkRouteKey]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => {
+    if (!linkedPassage) return
+    if (linkedPassage.book !== currentBook
+      || currentChapter < linkedPassage.startChapter || currentChapter > linkedPassage.endChapter) {
+      setLinkedPassage(null)
+    }
+  }, [linkedPassage, currentBook, currentChapter])
+
+  const parallelReady = !parallelMode || (!parallelLoading && Boolean(parallelBibleData))
+  useLayoutEffect(() => {
+    const passage = linkedPassage
+    if (!passage || linkedScrollKeyRef.current !== linkRouteKey) return
+    if (!bibleData || translationLoading || !parallelReady) return
+    if (passage.book !== currentBook || passage.startChapter !== currentChapter) return
+    const element = bibleContainerRef.current?.querySelector(`#verse-${passage.startChapter}-${passage.startVerse}`)
+    if (!element) return
+    const scroll = () => {
+      if (element.isConnected) element.scrollIntoView({ behavior: 'instant', block: 'start' })
+    }
+    // The chapter is in the DOM now; scroll at once, then again once layout
+    // settles (web fonts can reflow the chapter after the first scroll).
+    linkedScrollKeyRef.current = null
+    scroll()
+    const frame = requestAnimationFrame(scroll)
+    const timer = setTimeout(scroll, 250)
+    document.fonts?.ready?.then(scroll)
+    return () => { cancelAnimationFrame(frame); clearTimeout(timer) }
+  }, [linkRouteKey, linkedPassage, currentBook, currentChapter, bibleData, translationLoading, parallelReady])
+
+  const isVerseInLinkedPassage = useCallback((chapter, verse) => (
+    isVerseInPassage(linkedPassage, currentBook, chapter, verse)
+  ), [linkedPassage, currentBook])
 
   // Navigate to book and chapter
   const handleNavigate = (bookName, chapter) => {
@@ -2159,6 +2219,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
                         bookName={currentBook}
                         primaryChapter={currentChapterData}
                         onOccurrenceNavigate={navigateToVerse}
+                        originalScrollTarget={location.state?.scrollToVerse?.column === 'ORIGINAL' ? location.state.scrollToVerse : null}
                         secondaryChapter={secondaryChapterData}
                         primaryTranslationId={translationId}
                         secondaryTranslationId={parallelTranslationId}
@@ -2170,6 +2231,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
                         isBookmarked={(verse) => isBookmarked(currentBook, currentChapter, verse)}
                         isVerseHighlighted={(ch, verse) => isHighlighted(currentBook, ch, verse)}
                         getVerseHighlightColor={(ch, verse) => getVerseHighlightColor(currentBook, ch, verse)}
+                        isVerseInLinkedPassage={isVerseInLinkedPassage}
                         getTextHighlights={(ch, verse, selectedTranslationId, verseText) =>
                           getVisibleTextHighlights(currentBook, ch, verse, selectedTranslationId, verseText)
                         }
@@ -2193,6 +2255,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
                         isBookmarked={(verse) => isBookmarked(currentBook, currentChapter, verse)}
                         isVerseHighlighted={(ch, verse) => isHighlighted(currentBook, ch, verse)}
                         getVerseHighlightColor={(ch, verse) => getVerseHighlightColor(currentBook, ch, verse)}
+                        isVerseInLinkedPassage={isVerseInLinkedPassage}
                         getTextHighlights={(ch, verse, selectedTranslationId, verseText) =>
                           getVisibleTextHighlights(currentBook, ch, verse, selectedTranslationId, verseText)
                         }
@@ -2516,6 +2579,7 @@ function App() {
           <Route path="/community" element={<CommunityHomePage />} />
           <Route path="/community/calendar" element={<CommunityCalendarPage />} />
           <Route path="/community/calendar/events/:eventId" element={<CommunityCalendarPage />} />
+          <Route path="/:bookSlug/:chapterNum/:verseSpec" element={<BibleStudyApp verseStacking={verseStacking} onReaderReady={setReaderReady} />} />
           <Route path="/:bookSlug/:chapterNum" element={<BibleStudyApp verseStacking={verseStacking} onReaderReady={setReaderReady} />} />
           <Route path="/:bookSlug" element={<BibleStudyApp verseStacking={verseStacking} onReaderReady={setReaderReady} />} />
           <Route path="/" element={<HomeRedirect />} />

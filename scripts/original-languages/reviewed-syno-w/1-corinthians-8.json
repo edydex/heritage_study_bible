@@ -379,6 +379,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "дано знание",
+              "occurrence": 0
+            }
+          ],
+          "note": "Synodal renders the perfect passive \"has been known (by God)\" interpretively as knowledge given to him; no Greek witness has a verb of giving here."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "от",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὑπό marking the agent of the passive is rendered by от, the Synodal agent marker (as Mark 1:9), here naming the giver."
         }
       ],
       "unmappedSource": [
@@ -390,35 +414,12 @@
         },
         {
           "tokens": [
-            7
-          ],
-          "reason": "Actual perfect passive states the person has been known by God. Russian makes knowledge the object given to the person."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Actual agent of knowing is marked by ὑπό. Russian marks the source of the different giving construction."
-        },
-        {
-          "tokens": [
             4
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "дано знание",
-          "occurrence": 0,
-          "reason": "Russian states that knowledge is given to the person, whereas actual Greek states that the person is known."
-        },
-        {
-          "text": "от",
-          "occurrence": 0,
-          "reason": "Russian expresses source in that giving expression. Actual marks the agent of knowing."
-        }
-      ]
+      "unmappedTarget": []
     },
     "8:4": {
       "sourceText": "Περὶ τῆς βρώσεως οὖν τῶν εἰδωλοθύτων οἴδαμεν ὅτι οὐδὲν εἴδωλον ἐν κόσμῳ, καὶ ὅτι οὐδεὶς Θεὸς εἰ μὴ εἷς.",
@@ -822,23 +823,22 @@
               "occurrence": 1
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             12
           ],
-          "reason": "Actual as indeed introduces comparison or confirmation. Russian states a reason with так как."
+          "targetPhrases": [
+            {
+              "text": "так как",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὥσπερ \"just as\" is rendered causally \"since\"."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "так как",
-          "occurrence": 0,
-          "reason": "Russian gives an explicitly causal connector rather than the actual comparative."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "8:6": {
       "sourceText": "ἀλλ’ ἡμῖν εἷς Θεὸς ὁ Πατήρ, ἐξ οὗ τὰ πάντα καὶ ἡμεῖς εἰς αὐτόν, καὶ εἷς Κύριος Ἰησοῦς Χριστός, δι’ οὗ τὰ πάντα καὶ ἡμεῖς δι’ αὐτοῦ.",
@@ -1303,6 +1303,18 @@
             }
           ],
           "note": "Russian places the same sacrificial-food description in its explicit object and again in the comparison. The actual adjective denotes the compared sacrificial food once."
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "такое",
+              "occurrence": 0
+            }
+          ],
+          "note": "The anaphoric article of \"the knowledge\" (just described) is rendered by a demonstrative."
         }
       ],
       "unmappedSource": [
@@ -1320,7 +1332,6 @@
         },
         {
           "tokens": [
-            4,
             8,
             12,
             18
@@ -1329,11 +1340,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "такое",
-          "occurrence": 0,
-          "reason": "Russian supplies a demonstrative for the knowledge."
-        },
         {
           "text": "и",
           "occurrence": 0,
@@ -1867,15 +1873,33 @@
             }
           ],
           "note": "Actual question marker gives Russian negative and interrogative particles."
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "как",
+              "occurrence": 0
+            }
+          ],
+          "note": "The circumstantial participle \"being (weak)\" is rendered \"as (one weak)\", with no copula."
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "расположит",
+              "occurrence": 0
+            }
+          ],
+          "note": "The passive οἰκοδομηθήσεται \"will be built up\" (emboldened) is rendered with the conscience as active subject, \"will dispose\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "Actual being participle qualifies the weak possessor. Russian uses a prepositional qualification with no copula."
-        },
         {
           "tokens": [
             18
@@ -1890,12 +1914,6 @@
             20
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "Actual future passive makes the conscience the patient that is built up or encouraged. Russian makes the conscience the causer of encouragement toward another participant."
         }
       ],
       "unmappedTarget": [
@@ -1910,19 +1928,9 @@
           "reason": "Russian supplies its consequent correlate."
         },
         {
-          "text": "как",
-          "occurrence": 0,
-          "reason": "Russian introduces a weak-person qualification with как; Greek has a genitive participial phrase."
-        },
-        {
           "text": "и его",
           "occurrence": 0,
           "reason": "Russian supplies an emphatic particle and overt object of influence. Actual passive has the conscience as its subject and does not supply a second possessor."
-        },
-        {
-          "text": "расположит",
-          "occurrence": 0,
-          "reason": "Russian puts the conscience in the role of causing the person to eat. Actual N1904 describes the conscience itself as being encouraged."
         }
       ]
     },
@@ -2028,6 +2036,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "от",
+              "occurrence": 0
+            }
+          ],
+          "note": "Instrumental ἐν (\"by\") is rendered causally; TR reads ἐπί \"because of\"."
         }
       ],
       "unmappedSource": [
@@ -2036,12 +2056,6 @@
             1
           ],
           "reason": "Actual explanatory γάρ differs from Russian and. Printed TR has καί."
-        },
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "Actual ἐν locates the ruin in the knowledge phrase. Russian names its source with от."
         },
         {
           "tokens": [
@@ -2057,11 +2071,6 @@
           "text": "И",
           "occurrence": 0,
           "reason": "Russian agrees with the printed TR additive connector. Actual N1904 has explanatory γάρ."
-        },
-        {
-          "text": "от",
-          "occurrence": 0,
-          "reason": "Russian uses a causal-source preposition. Actual has ἐν."
         }
       ]
     },

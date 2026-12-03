@@ -106,6 +106,12 @@ test('Matthew keeps the speakers’ words linked to their physical Greek verse',
 })
 
 test('an unreviewed Russian numeric word stays studyable without a guessed Greek link', async ({ page }) => {
+  await page.route('**/data/original-languages/syno-w-word-links/john.json', async route => {
+    const response = await route.fetch()
+    const links = await response.json()
+    links.verses = Object.fromEntries(Object.entries(links.verses).filter(([ref]) => !ref.startsWith('21:')))
+    await route.fulfill({ response, json: links })
+  })
   await compare(page, 'SYNO-W', 'john/21')
   await expect(page.locator('[data-russian-link-coverage]')).toContainText('0 of 25')
   const number = token(page, '21-11', 'SYNO-W', /^153$/)
@@ -145,6 +151,11 @@ test.describe('Russian touch hold', () => {
 })
 
 test('Synodal shows double brackets only around checked portions in the normal reader', async ({ page }) => {
+  const scriptureText = verse => verse.evaluate(node => {
+    const copy = node.cloneNode(true)
+    copy.querySelectorAll('[data-textual-addition-explanation]').forEach(explanation => explanation.remove())
+    return copy.textContent
+  })
   await page.addInitScript(() => {
     localStorage.setItem('heritage-translation', 'SYNO-W')
     localStorage.setItem('heritage-default-translation-v2', 'done')
@@ -153,17 +164,18 @@ test('Synodal shows double brackets only around checked portions in the normal r
   const verse = page.locator('#verse-6-13 [data-verse-content]:visible')
   await expect(verse).toContainText('от лукавого.')
   await expect(verse.locator('[data-textual-addition] [aria-hidden]')).toHaveText(['[[', ']]'])
-  const visibleText = await verse.evaluate(node => {
-    const copy = node.cloneNode(true)
-    copy.querySelectorAll('[data-textual-addition-explanation]').forEach(explanation => explanation.remove())
-    return copy.textContent
-  })
-  expect(visibleText).toMatch(/от лукавого\. \[\[Ибо Твое есть Царство и сила и слава во веки\. Аминь\.\]\]$/)
+  expect(await scriptureText(verse)).toMatch(/от лукавого\. \[\[Ибо Твое есть Царство и сила и слава во веки\. Аминь\.\]\]$/)
 
   await page.goto('/#/john/5')
+  const waiting = page.locator('#verse-5-3 [data-verse-content]:visible')
   const pool = page.locator('#verse-5-4 [data-verse-content]:visible')
-  await expect(pool).toContainText('по временам сходил в купальню')
-  await expect(pool.locator('[data-textual-addition]')).toHaveCount(0)
+  await expect(waiting.locator('[data-textual-addition] [aria-hidden]')).toHaveText(['[['])
+  await expect(pool.locator('[data-textual-addition] [aria-hidden]')).toHaveText([']]'])
+  expect(await scriptureText(waiting)).toMatch(/иссохших, \[\[ожидающих движения воды,$/)
+  expect(await scriptureText(pool)).toMatch(/^ибо Ангел Господень по временам сходил в купальню.+одержим болезнью\.\]\]$/)
+  const next = page.locator('#verse-5-5 [data-verse-content]:visible')
+  await expect(next).toBeVisible()
+  await expect(next.locator('[data-textual-addition]')).toHaveCount(0)
 })
 
 test('a bracketed Synodal verse remains studyable as a Russian word form', async ({ page }) => {

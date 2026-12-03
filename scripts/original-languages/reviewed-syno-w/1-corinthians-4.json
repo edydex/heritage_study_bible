@@ -361,6 +361,19 @@
             }
           ],
           "note": "Actual not even becomes split Russian reinforcement and negation."
+        },
+        {
+          "sourceTokens": [
+            11,
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "люди",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὑπὸ ἀνθρωπίνης ἡμέρας \"by a human day\" (a human court) is rendered as the agents \"people\"."
         }
       ],
       "unmappedSource": [
@@ -375,11 +388,9 @@
         },
         {
           "tokens": [
-            10,
-            11,
-            12
+            10
           ],
-          "reason": "Actual by a human day is a separate agent expression. Russian writes other people judging without a day."
+          "reason": "The agentive preposition is absorbed into the Russian active clause, as with ὑφ’ ὑμῶν."
         },
         {
           "tokens": [
@@ -400,9 +411,14 @@
           "reason": "Russian makes the judged person prepositional in its active recast. The actual passive subject is implicit in the verbal ending."
         },
         {
-          "text": "как судят другие люди",
+          "text": "как судят",
           "occurrence": 0,
-          "reason": "Russian explicitly writes a distinct human judging predicate and people. Actual Greek has the prepositional agency phrase by a human day."
+          "reason": "Russian repeats the comparison frame and the judging verb for the second agent."
+        },
+        {
+          "text": "другие",
+          "occurrence": 0,
+          "reason": "Russian adds \"other\" to set these judges apart from вы; the Greek has only \"human\"."
         },
         {
           "text": "я",
@@ -1144,6 +1160,30 @@
               "note": "Select the actual other designation in the directional comparison."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "от",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν \"in (us)\", i.e. by our example, is rendered \"от (нас)\" \"from\"."
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 1
+            }
+          ],
+          "note": "The second ἵνα is rendered by и, joining its clause to the first purpose clause (as Luke 20:14)."
         }
       ],
       "unmappedSource": [
@@ -1152,18 +1192,6 @@
             1
           ],
           "reason": "The initial contrastive connector is implicit."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "Actual in us differs from Russian from us in the learning construction."
-        },
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "Actual second purpose connector is coordinated under the first Russian purpose clause."
         },
         {
           "tokens": [
@@ -1176,11 +1204,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "от",
-          "occurrence": 0,
-          "reason": "Russian expresses the exemplars as source with от. Actual uses ἐν."
-        },
-        {
           "text": "мудрствовать",
           "occurrence": 0,
           "reason": "The printed TR adds φρονεῖν; actual N1904 does not name a thinking predicate after this negation."
@@ -1189,11 +1212,6 @@
           "text": "того",
           "occurrence": 0,
           "reason": "Russian supplies a demonstrative antecedent before what is written."
-        },
-        {
-          "text": "и",
-          "occurrence": 1,
-          "reason": "Russian joins the two purpose expressions; actual repeats ἵνα."
         }
       ]
     },
@@ -1801,15 +1819,21 @@
             }
           ],
           "note": "Actual first-person plural is expressed with overt subject."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "судил быть",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἀπέδειξεν \"exhibited\" (us as last) is rendered \"decreed (us) to be\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Actual ἀπέδειξεν means exhibited or put on display in the spectacle construction. Russian uses a judgment or decree to be."
-        },
         {
           "tokens": [
             16
@@ -1826,11 +1850,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "судил быть",
-          "occurrence": 0,
-          "reason": "Russian expresses adjudging a role. Actual Greek expresses bringing into view or putting on display."
-        },
         {
           "text": "что",
           "occurrence": 0,

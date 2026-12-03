@@ -1023,15 +1023,21 @@
             }
           ],
           "note": "Actual boasting noun is rendered as a finite verb in the Russian relative clause."
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπί \"over\" his house is rendered \"в доме\", \"in the house\", as Moses is \"in\" the house in 3:5."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "Actual ἐπί with accusative house describes the Son over the house. Russian uses a locative in the house."
-        },
         {
           "tokens": [
             10
@@ -1049,11 +1055,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "в",
-          "occurrence": 0,
-          "reason": "Russian uses a locative preposition. Actual ἐπί has an accusative complement here."
-        },
         {
           "text": "же",
           "occurrence": 0,
@@ -1470,11 +1471,11 @@
               "occurrence": 0
             }
           ],
-          "note": "Actual forty at N1904 3:10 corresponds to the close of Russian 3:9.",
           "sourceReference": {
             "chapter": 3,
             "verse": 10
-          }
+          },
+          "note": "Actual forty at N1904 3:10 corresponds to the close of Russian 3:9."
         },
         {
           "sourceTokens": [
@@ -1486,11 +1487,11 @@
               "occurrence": 0
             }
           ],
-          "note": "Actual years at N1904 3:10 corresponds to the close of Russian 3:9.",
           "sourceReference": {
             "chapter": 3,
             "verse": 10
-          }
+          },
+          "note": "Actual years at N1904 3:10 corresponds to the close of Russian 3:9."
         }
       ],
       "unmappedSource": [
@@ -1830,15 +1831,21 @@
             }
           ],
           "note": "Actual εἰ opens the oath formula whose suppressed consequence gives negative force. Russian expresses the content as a direct negative subordinate statement."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Посему",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὡς introducing the oath (\"so I swore\") is rendered as the inference \"therefore\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual ὡς introduces the oath with an as relation. Russian opens with an inferential marker."
-        },
         {
           "tokens": [
             3,
@@ -1848,11 +1855,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Посему",
-          "occurrence": 0,
-          "reason": "Russian opens with an inference; actual local ὡς is comparative or connective."
-        },
         {
           "text": "Я",
           "occurrence": 0,
@@ -2394,15 +2396,21 @@
             }
           ],
           "note": "Actual beginning noun is expressed by a Russian adjectival participle modifying the stated life."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "жизнь",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὑποστάσεως \"of (our) confidence\", literally \"substance\", is rendered \"life\", with ἀρχήν as its modifier начатую."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "Actual genitive ὑπόστασις here denotes confidence, assurance, or resolve. Russian names life in the phrase about keeping what was begun."
-        },
         {
           "tokens": [
             12
@@ -2418,13 +2426,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "жизнь",
-          "occurrence": 0,
-          "reason": "Russian names life. Actual Greek speaks of the beginning of ὑπόστασις and does not use a life noun."
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:15": {
       "sourceText": "ἐν τῷ λέγεσθαι Σήμερον ἐὰν τῆς φωνῆς αὐτοῦ ἀκούσητε, Μὴ σκληρύνητε τὰς καρδίας ὑμῶν ὡς ἐν τῷ παραπικρασμῷ.",
@@ -2722,6 +2724,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "не",
+              "occurrence": 0
+            }
+          ],
+          "note": "Following the TR punctuation, Russian reads οὐ πάντες as the statement \"not all\", where N1904 asks \"was it not all?\"."
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "с",
+              "occurrence": 0
+            }
+          ],
+          "note": "διά \"through\" Moses, their leader, is rendered \"с Моисеем\", \"with Moses\"."
         }
       ],
       "unmappedSource": [
@@ -2729,19 +2755,7 @@
           "tokens": [
             0
           ],
-          "reason": "Actual Greek uses interrogative τίνες, who, while Russian gives an affirmative indefinite subject some."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual negative occurs in a question about all who left. Russian states not all as a declarative."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "Actual διά marks Moses as means or leader of the departure. Russian expresses accompaniment."
+          "reason": "N1904 accents interrogative τίνες \"who?\"; Russian некоторые follows the printed TR indefinite τινές \"some\"."
         },
         {
           "tokens": [
@@ -2754,22 +2768,12 @@
         {
           "text": "некоторые",
           "occurrence": 0,
-          "reason": "Russian gives an affirmative indefinite subject. Actual N1904 marks the word interrogative in both fields."
+          "reason": "Russian follows the printed TR indefinite τινές \"some\"; N1904 has interrogative τίνες \"who?\"."
         },
         {
           "text": "из",
           "occurrence": 0,
           "reason": "Russian supplies a preposition framing the hearers as the group some are drawn from."
-        },
-        {
-          "text": "не",
-          "occurrence": 0,
-          "reason": "Russian makes a negative declarative statement about all. Actual Greek has the negative in a question."
-        },
-        {
-          "text": "с",
-          "occurrence": 0,
-          "reason": "Russian presents Moses with a preposition of accompaniment. Actual διά marks the means or intermediary."
         }
       ]
     },
@@ -2902,15 +2906,21 @@
             }
           ],
           "note": "The one actual interrogative negative becomes two Russian words."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "согревших",
+              "occurrence": 0
+            }
+          ],
+          "note": "The Russian text misprints согрешивших \"those who sinned\" as согревших."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual Greek has the aorist active participle of sinning. Installed, native, VPL and USFM Russian print согревших, literally those having warmed."
-        },
         {
           "tokens": [
             6,
@@ -2921,11 +2931,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "согревших",
-          "occurrence": 0,
-          "reason": "Exact Synodal wording is согревших. Actual Greek prints those who sinned; no correspondence to being warmed is asserted."
-        },
         {
           "text": "На",
           "occurrence": 0,

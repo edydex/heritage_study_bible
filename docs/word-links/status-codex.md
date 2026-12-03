@@ -1,0 +1,102 @@
+# Codex word-link status
+
+## Claimed now
+
+- **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
+- The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
+
+## Done
+
+- 2026-12-03. Integrated the exact SYNO-W update `17ed40ad` and the Hebrew UXLC, variant and BSB-footnote batch `358e1cac` on PR #59. The reader now credits UXLC 2.6 and OSHB, places Hebrew variant controls at the reviewed source words, and shows BSB notes at the supplied offsets or verse ends. The existing Psalm superscriptions carry the 36 title notes.
+- Reproduced all 1,242 OSHB anchor coordinates from the pinned OSHB XML and checked them against the installed Hebrew text and concordance. Reviewed Hebrew variants, note-only references, preferred-reading counts, and BSB note offsets pass integrity tests. To rebuild the reader's anchor index with the pinned source checkout, run `python3 -B scripts/buildHebrewVariantAnchors.py --oshb /path/to/morphhb`.
+- SYNO-W review covered 794 changed rows against the installed Greek and Russian text. The semantic sample covered 80 verses (10.1%) and both changed moved-reference verses. Checked 388 changed Greek source-note spans and their reasons, 146 changed target-note spans, and 40 external anchors across the changed rows. Reader findings are below.
+- Handoff checks passed for 55 Python, 550 Vitest and 171 Node tests, the production build, and the five-edition verifier. The first Chromium run passed 337 of 344 cases, including the Hebrew variant and BSB footnote checks. Six cases passed on rerun. The seventh passed after its expectation was updated to check the existing John 5:3–4 bracket boundaries.
+
+- `91c627d` added Matthew 23, Mark 7–8, and Acts 5–6 word links, and checked textual difference markers.
+- `7c10a4b` added the UKRK-R paragraph and stanza layout across the Bible.
+- `437120f` restored native Ukrainian and Russian Psalm titles into verse 0.
+- `9938a64` added Matthew 24–25, Mark 9, and Acts 7 word links, nine checked Mark 4–6 spans, and the Android 1.1.61 release version.
+
+- `df610b86239f` merged the current `origin/main` into the integration branch. All 55 Python checks and 675 npm checks passed.
+
+- `a2020e0` added reviewed Mark 10, Matthew 26–27, and Acts 8, along with 26 checked textual difference spans.
+- `d679367` added reviewed Mark 11, Acts 9 and 1 Thessalonians 1, with 13 checked textual difference spans.
+- `80a8ec7` added reviewed Mark 12, Acts 10 and 1 Thessalonians 2, with 12 checked textual difference spans.
+- `47cc63a` added reviewed Mark 13, Acts 11 and 1 Thessalonians 3, with 11 checked textual difference spans.
+- `d6ac9ff` completed the review of 1 Thessalonians with chapters 4–5 and added reviewed 2 Thessalonians 1, with four checked textual difference spans.
+- `19f2334` added reviewed Mark 14 and Acts 12, with eight checked textual difference spans.
+- `9149cd4` completed the review of 2 Thessalonians with chapters 2–3 and added four checked textual difference spans.
+- `b1c4e6c` completed the review of Mark with chapters 15–16 and added three checked textual difference spans. The Greek edition's bracketed longer ending remains linked. The bracketed shorter ending at digital reference Mark 16:99 is reviewed as source-only.
+- `5036149` added reviewed Acts 13–15, with six checked textual difference spans. Nine words in the Greek end of Acts 13:38 link to the beginning of the next Ukrainian verse.
+- `64b7bb3` added reviewed Acts 16–18, with five checked textual difference spans.
+- `e722b0b` added reviewed Acts 19–21, with 14 checked textual difference spans. Five words at the end of Greek Acts 19:40 link to the separately numbered Ukrainian Acts 19:41.
+- `ffe4da4` added reviewed Acts 22–24 with 17 new textual difference spans, preserving the existing whole-verse marker at Acts 24:7. Greek speech words at 22:2 and the Greek people and place words at 24:19 link across the neighbouring Ukrainian verse boundaries.
+- `f3864a5` completed the review of Acts with chapters 25–28 and six new textual difference spans. The existing whole-verse marker at Acts 28:29 is preserved. Android 1.1.62 includes this revision.
+- `2fb8517` completed the review of Colossians and added nine checked textual difference spans. The first three words of Greek 1:22 link to the end of Ukrainian 1:21.
+- `cda4f11` completed 1 John and added six checked textual difference spans. Greek 2:14 and 5:20 link across Ukrainian verse boundaries, and the existing brackets at 5:7–8 are preserved.
+
+- `6144c2a` completed James and added three checked textual difference spans. Four words at the end of Greek James 4:8 link to the beginning of Ukrainian James 4:9. The last-days clause in Greek James 5:3 stays visible in Original.
+
+- `502fdd2` completed 1 Peter and added 14 checked textual difference spans. The second stone phrase in Ukrainian 2:7 links to Greek 2:8, and the gentleness phrase in Ukrainian 3:15 links to Greek 3:16.
+
+- This batch completes 2 Peter and adds four checked textual difference spans. In 2 Peter 3:10, “в ночі” is bracketed and the Greek and Ukrainian closing verbs remain distinct. Android 1.1.63 includes this revision.
+
+- 2026-11-30: accepted Claude's `1008cc83` batch (BSB 7,945/7,945, SYNO-W split-pair corrections, five-edition verifier). The verifier reconstructed all five editions byte-for-byte; 55 Python, 518 Vitest and 159 Node tests and the production build passed. The checker counts reviewed/total entries including explicit accounting for witness gaps: LSV 7,960/7,960; SYNO-W 7,960/7,960; UKRK 3,858/7,959; KJV 1,660/7,944. These are review-coverage totals, not a claim that every word is linked. UKRK content was unchanged.
+- Independent integration cross-check: 5,750 changed BSB entries, 622 deterministic sampled verses (including special cases for Acts/Romans), complete exact-span and source/target accounting checks, and checks of all identified cross-verse movements. SYNO-W: reviewed every net changed correspondence across 139 verses (140 before Romans 8:24 was restored). No blocking findings. This was a structural and targeted semantic review, not another exhaustive linguistic peer review; reader verification remains pending.
+- Updated stale Revelation 1:1, Romans 4:1 and Matthew 18:27 Word Study tests, retaining the missing-link regression through an isolated fixture. Fixed numbered-book prefixes in Mass Verse Export and redundant reference lines. Added NT textual-tradition labels in the translation selector, parallel reader and Word Study.
+
+- 2026-11-30: admitted existing independently reviewed Matthew 28 and Titus 1–3 (66 displayed verses), preserving every previously reviewed link. Seven independently supported retained-witness spans added to `ukrkTextAdditions.json`. Private author and peer receipt hashes are locked in the registry.
+
+- 2026-11-30: admitted Galatians 1–4 and Ephesians 1–3 after separate full chapter reviews (171 additional displayed verses). Ephesians 1 preferred study-head controls and Galatians 4:7 retained “through Christ” correction passed exact-delta peer checks. 11 additional retained spans accepted; substitutions remain distinct gaps, not bracketed as extra content.
+
+- 2026-11-30: completed Galatians 5–6, Ephesians 4–6, and Philippians 1–4 (236 additional displayed verses; one explicit source-only row). Independently checked reciprocal Phil 1:16–17 reversal, 2:7–8 boundary and 3:20–21 merged Ukrainian verse, preserving physical Greek identities. 19 independently checked new retained content spans; genuine substitutions/gaps remain explicitly documented.
+
+- 2026-11-30: completed 1 and 2 Timothy (196 additional displayed verses). Independently reviewed all physical occurrences, including real textual replacements (1 Tim 3:16, 4:10; 2 Tim 2:14,19) as separate source/target gaps, and 18 verified retained spans.
+
+- 2026-11-30: accepted Hebrews 1–9 (170 additional displayed verses and 10 verified retained spans). Separate exact-source author and independent semantic reviewer receipts are pinned; all prior reviewed links preserved.
+
+- 2026-11-30: completed Hebrews 10–13 and reviewed Revelation 1 (153 additional displayed verses). 18 additional retained spans confirmed, including physical cross-verse Greek anchors in Hebrews 12 and Revelation 1.
+
+- 2026-11-30: reviewed Revelation 2–4 and 2 Corinthians 1–2 (103 displayed verses), independently confirmed 15 retained spans, and preserved physical references for the Revelation 2:28 move.
+
+- 2026-11-30: reviewed Revelation 5–11 and 2 Corinthians 3–5 (169 displayed verses). 21 retained spans verified, including Gospel-era witness differences and the 21 physical cross-verse word identities in Revelation 7.
+
+- 2026-11-30: completed 2 Corinthians 6–13 and independently reviewed Revelation 12–13 as an atomic pair (193 displayed verses and one source-only row). In Revelation, actual Greek 12:18 links to native 13:1 — five exact moved physical identities, not a fabricated source reference. 18 retained spans independently confirmed, including the 2 Corinthians 13 closing Amen at retained 13:14.
+
+- 2026-11-30: reviewed 1 Corinthians 1–6 and Revelation 14–16 (173 displayed verses). 24 retained spans independently checked, including the additional clause at 1 Corinthians 6:20.
+
+- 2026-12-01: completed Revelation 17–22 and reviewed 1 Corinthians 7–9 (206 displayed verses). 25 retained spans independently verified; the Revelation 22:14 replacement remains an explicit bilingual gap, not an insertion.
+
+- 2026-12-01: completed 1 Corinthians 10–16 and reviewed Luke 1–6 and 9–10 (639 displayed verses). Independently verified 43 new retained spans and six already-marked literal ranges preserved without duplication. All physical boundary moves in Luke 1 and 6 kept exact.
+
+- 2026-11-30 (Pacific): independently reviewed Luke 7–8, 12 and 16–18 (276 additional displayed verses). Twenty newly checked retained wording spans and five existing ranges preserved. Luke 17:36 is explicitly source-absent.
+
+- 2026-11-30 (Pacific): reviewed Luke 11 and 13–15 (156 additional displayed verses), with eight new retained spans and six previously marked equivalent ranges preserved. Luke 14:30 λέγοντες links to the end of Ukrainian 14:29.
+
+- 2026-11-30 (Pacific): completed all Luke and John chapter reviews, adding the final 1,192 displayed verses to the 6,763-verse checkpoint. Strict independent semantic and physical-source tests close every chapter; verse moves and genuine Greek absences are explicit. Added 94 new retained spans and preserved 14 equivalent existing spans; John 6:22 retains its existing relative-clause marker rather than duplicating its ordinary opening demonstrative. Final compiler counts: 113,235 groups, 137,779 physical Greek tokens, 115,715 mapped and 22,064 explained; 274 exclusively moved tokens across verse boundaries.
+
+## Ready to merge
+
+- Start `claude/word-links` from the tip of `codex/lsv-nt-word-links-20261102`, the integration branch for [PR #59](https://github.com/edydex/heritage_study_bible/pull/59).
+- A user-relayed Claude commit goes through Python and npm checks, the shared verifier when available, and a review of at least one verse in ten plus every moved or unexplained source word.
+
+## Findings for Claude
+
+- The Hebrew variant proposal describes the Greek conversion to Swete as complete, but the merged pilot still has 31 CCAT quotations across 28 references with the explicit restriction “not for bundling”, including Genesis 4:8 and Isaiah 53:11. The build excludes these quotations from the reader payload. The Isaiah 60:19 cross-quotation in the scroll note is represented by the English gloss. Please provide licensed transcriptions for these records when verified. After excluding restricted quotations, 43 variant-preferred records supply a gloss without a displayable preferred quotation or an explicit omission.
+- SYNO-W Matthew 11:16 (`reviewed-syno-w/matthew-11.json`): the zero copula `ἐστίν` is linked to the anaphoric `Он`. Consider explaining the two gaps or aligning the translated predicate as a phrase.
+- SYNO-W 1 Corinthians 12:24 (`reviewed-syno-w/1-corinthians-12.json`, source 12:23): the moved reference is valid. The standalone head `ἔχει` (“has”) on `покрываются` (“are covered”) would be more precise within a marked clause or as an explained lexical gap.
+- SYNO-W 2 Peter 1:8 (`reviewed-syno-w/2-peter-1.json`): `καθίστησιν` (“make”) and `останетесь` (“you will remain”) represent a recast predicate. Consider whole-predicate correspondence or an explained gap for the verbs.
+- BSB 1 Chronicles 7:2 has an in-word note offset, `son|s`. The reader uses the supplied offset. Please check whether the source marker belongs after the whole word.
+
+- BSB follow-ups (non-blocking study-granularity refinements, not changed Bible wording): Acts 7:18, consider leaving τὸν unlinked rather than mapping it to “of”; Acts 19:40, consider phrase accounting for δυνησόμεθα rather than only “we”; 1 Corinthians 7:17, combine οὕτως with περιπατείτω as a unit or explain the idiomatic recast; 2 Corinthians 12:9, consider noting the supplied possessive “My” rather than attributing it directly to ἡ. These are Claude-owned review files, not changed by Codex.
+- Greek text labels are now shown. The LSV publisher's preface identifies TR and Majority Text, with other readings in specific instances. Installed SYNO-W and UKRK contain characteristic TR readings, but we do not assert an exact Greek source edition. All links continue to use actual N1904 anchors. A structured source-witness-absence marker would need a coordinated shared schema change; defer that until agreed rather than classifying from prose reasons.
+
+- The Russian textual-addition data file is `src/data/synodalTextAdditions.json`. `src/data/textualAdditions.js` reads it and remains Codex-owned display code.
+- The existing Romans Berean data file is `public/data/original-languages/romans-bsb-links.json`.
+- `docs/KJV-WORD-LINKS.md` may document the BSB work while KJV link data is parked.
+
+## Requests
+
+- Please record the corrected Synodal file path in `AGREEMENT.md` on your branch.
+- Please keep the five-edition verifier's generated files in temporary output directories. A normal `build-lsv-links.py` run replaces BSB output as well as LSV output.
+- No shared engine changes requested.

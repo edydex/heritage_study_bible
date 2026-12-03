@@ -1300,15 +1300,21 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "а",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί is rendered contrastively \"а\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual connects the two propositions with καί. Russian uses an adversative conjunction."
-        },
         {
           "tokens": [
             0,
@@ -1319,13 +1325,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "а",
-          "occurrence": 0,
-          "reason": "Russian contrasts the propositions explicitly. Actual gives an additive connective."
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:7": {
       "sourceText": "μὴ θαυμάσῃς ὅτι εἶπόν σοι Δεῖ ὑμᾶς γεννηθῆναι ἄνωθεν.",
@@ -2146,6 +2146,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "а",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί is rendered contrastively \"а\"."
         }
       ],
       "unmappedSource": [
@@ -2154,12 +2166,6 @@
             4
           ],
           "reason": "Actual first content connector marks the quotation. Russian expresses it by punctuation."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "Actual adds the response with καί. Russian explicitly contrasts the hearers’ response."
         },
         {
           "tokens": [
@@ -2176,11 +2182,6 @@
         },
         {
           "text": "о том",
-          "occurrence": 0,
-          "reason": "Russian states this constituent explicitly in its local grammatical construction. It has no separate written counterpart at this position."
-        },
-        {
-          "text": "а",
           "occurrence": 0,
           "reason": "Russian states this constituent explicitly in its local grammatical construction. It has no separate written counterpart at this position."
         },
@@ -3688,15 +3689,21 @@
             }
           ],
           "note": "Actual ordinary copula occurs in the identifying construction; Russian expresses it with consists."
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί is rendered contrastively \"но\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "Actual connects the arrival of light and the reaction with καί. Russian explicitly contrasts them."
-        },
         {
           "tokens": [
             3,
@@ -3710,13 +3717,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "но",
-          "occurrence": 0,
-          "reason": "Russian makes contrast explicit where actual has an additive."
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:20": {
       "sourceText": "πᾶς γὰρ ὁ φαῦλα πράσσων μισεῖ τὸ φῶς καὶ οὐκ ἔρχεται πρὸς τὸ φῶς, ἵνα μὴ ἐλεγχθῇ τὰ ἔργα αὐτοῦ·",

@@ -3872,16 +3872,27 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "При сем",
+              "occurrence": 0
+            }
+          ],
+          "note": "The participle ἀποκριθείς \"answering\" is rendered \"При сем\" \"at this\", as ἀποκριθέντες → \"На это\" in Luke 17:37 and 20:39."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            0,
             1,
             9
           ],
-          "reason": "Actual has a responding participle and connector and later copula; exact Russian conveys transition in its own phrase and omits the copula."
+          "reason": "The connective δέ has no Russian word, and the copula is zero after я."
         },
         {
           "tokens": [
@@ -3892,14 +3903,14 @@
       ],
       "unmappedTarget": [
         {
-          "text": "При сем и",
-          "occurrence": 0,
-          "reason": "Russian gives a narrative transition in place of the Greek explicit response."
-        },
-        {
           "text": "Иисус",
           "occurrence": 0,
           "reason": "Russian renders this grammatical constituent explicitly. No separate actual Greek word corresponds."
+        },
+        {
+          "text": "и",
+          "occurrence": 0,
+          "reason": "Russian adds \"also\": Judas asks as the other disciples did in 26:22."
         }
       ]
     },
@@ -4713,15 +4724,21 @@
               "note": "Actual adverb gives now."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "вино",
+              "occurrence": 0
+            }
+          ],
+          "note": "The pronoun αὐτό \"it\" (the fruit of the vine) is rendered by the noun \"вино\" \"wine\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "Actual uses a pronoun for the drink in the second clause. Russian separately names the wine."
-        },
         {
           "tokens": [
             10,
@@ -4738,11 +4755,6 @@
           "text": "что",
           "occurrence": 0,
           "reason": "Printed TR explicitly uses the content conjunction. Actual continues directly with the negative."
-        },
-        {
-          "text": "вино",
-          "occurrence": 0,
-          "reason": "Russian names wine explicitly; actual has the pronoun with new."
         }
       ]
     },
@@ -5147,15 +5159,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "εἰς \"into\" Galilee is rendered with the locative \"в Галилее\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual has movement into Galilee. Russian uses the place of being ahead in a locative."
-        },
         {
           "tokens": [
             2,
@@ -5164,13 +5182,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "в",
-          "occurrence": 0,
-          "reason": "Russian uses a locative with Galilee where the actual preposition marks direction."
-        }
-      ]
+      "unmappedTarget": []
     },
     "26:33": {
       "sourceText": "ἀποκριθεὶς δὲ ὁ Πέτρος εἶπεν αὐτῷ Εἰ πάντες σκανδαλισθήσονται ἐν σοί, ἐγὼ οὐδέποτε σκανδαλισθήσομαι.",
@@ -5910,12 +5922,28 @@
         },
         {
           "sourceTokens": [
-            16
+            16,
+            17
           ],
           "targetPhrases": [
             {
               "text": "пока",
               "occurrence": 0
+            }
+          ],
+          "note": "ἕως οὗ \"until\" is rendered by the single conjunction пока.",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                16
+              ],
+              "targetPhrases": [
+                {
+                  "text": "пока",
+                  "occurrence": 0
+                }
+              ],
+              "note": "The until word heads the group."
             }
           ]
         },
@@ -5954,12 +5982,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "Actual uses an explicit relative with the time connective. Russian uses one connective."
-        },
         {
           "tokens": [
             4,
@@ -6158,17 +6180,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "скорбит",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -6281,15 +6292,36 @@
               "note": "Actual death noun supplies the limit."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "скорбит",
+              "occurrence": 0
+            }
+          ],
+          "note": "The adjective περίλυπος \"very sorrowful\" with its copula is rendered by the verb \"скорбит\" \"grieves\", as in Mark 14:34.",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                3
+              ],
+              "targetPhrases": [
+                {
+                  "text": "скорбит",
+                  "occurrence": 0
+                }
+              ],
+              "note": "The adjective is the lexical head."
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "Actual has the copula with the adjective, Russian uses one finite verb."
-        },
         {
           "tokens": [
             5
@@ -7175,17 +7207,6 @@
         },
         {
           "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "не",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15
           ],
           "targetPhrases": [
@@ -7202,17 +7223,6 @@
           "targetPhrases": [
             {
               "text": "пить",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            17
-          ],
-          "targetPhrases": [
-            {
-              "text": "будет",
               "occurrence": 0
             }
           ]
@@ -7238,15 +7248,38 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13,
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "чтобы",
+              "occurrence": 0
+            },
+            {
+              "text": "не",
+              "occurrence": 1
+            }
+          ],
+          "note": "ἐὰν μή \"unless\" is rendered \"чтобы ... не\" \"without (My drinking)\"."
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "да будет",
+              "occurrence": 0
+            }
+          ],
+          "note": "The third-person imperative is rendered with да."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "Actual expresses unless. Russian expresses the consequent need using чтобы with the ensuing negative."
-        },
         {
           "tokens": [
             18
@@ -7266,17 +7299,7 @@
           "reason": "Printed TR specifies the person the cup would pass. Actual leave that object unstated."
         },
         {
-          "text": "чтобы",
-          "occurrence": 0,
-          "reason": "Russian renders this grammatical constituent explicitly. No separate actual Greek word corresponds."
-        },
-        {
           "text": "Мне",
-          "occurrence": 0,
-          "reason": "Russian renders this grammatical constituent explicitly. No separate actual Greek word corresponds."
-        },
-        {
-          "text": "да",
           "occurrence": 0,
           "reason": "Russian renders this grammatical constituent explicitly. No separate actual Greek word corresponds."
         }
@@ -10141,12 +10164,28 @@
         },
         {
           "sourceTokens": [
+            5,
             6
           ],
           "targetPhrases": [
             {
               "text": "издали",
               "occurrence": 0
+            }
+          ],
+          "note": "ἀπὸ μακρόθεν \"from afar\" is rendered by the single adverb издали.",
+          "studyHeads": [
+            {
+              "sourceTokens": [
+                6
+              ],
+              "targetPhrases": [
+                {
+                  "text": "издали",
+                  "occurrence": 0
+                }
+              ],
+              "note": "The distance adverb heads the group."
             }
           ]
         },
@@ -10273,12 +10312,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual writes from with afar; Russian expresses it in one adverb."
-        },
         {
           "tokens": [
             0,
@@ -13040,15 +13073,21 @@
             }
           ],
           "note": "Actual says immediately; Russian describes the onset as sudden."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "клясться",
+              "occurrence": 0
+            }
+          ],
+          "note": "καταθεματίζειν \"to call down curses (on oneself)\" is rendered \"клясться\" \"to swear\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual invokes a curse. Russian names oath-taking at that position."
-        },
         {
           "tokens": [
             8
@@ -13057,11 +13096,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "клясться",
-          "occurrence": 0,
-          "reason": "Russian says to swear. Actual separates cursing from taking an oath."
-        },
         {
           "text": "он",
           "occurrence": 0,

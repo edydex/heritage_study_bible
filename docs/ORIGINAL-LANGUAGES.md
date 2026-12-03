@@ -1,22 +1,31 @@
 # Original languages in parallel reading
 
-Choose **Original languages** in the Parallel Bible selector. The reader names the actual source witness: **Westminster Leningrad Codex / Open Scriptures Hebrew Bible** for Hebrew and Aramaic, and **Nestle 1904** for the Greek New Testament. These are named textual editions, not a claim to possess the authors' lost physical manuscripts. The Septuagint is an ancient Greek translation of the Old Testament and can be a separate named option later.
+Choose **Original languages** in the Parallel Bible selector. The reader names the actual source witness: **Leningrad Codex (UXLC 2.6) · Open Scriptures Hebrew Bible** for Hebrew and Aramaic, and **Nestle 1904** for the Greek New Testament. These are named textual editions, not a claim to possess the authors' lost physical manuscripts. The Septuagint is an ancient Greek translation of the Old Testament and can be a separate named option later.
 
 The NT package contains 27 books, 260 chapters and 7,943 verse records. The OT package contains all 39 books and 23,144 mapped verse records, with Hebrew/Aramaic language labels from OSHB morphology and right-to-left display. The exact written reading remains in the verse; traditional read-aloud alternatives (**qere**) appear separately, never concatenated as though both were spoken text. Pointing and cantillation are preserved without Unicode normalization; morphological slashes are display separators and are removed.
 
 ## Hebrew and Aramaic source
 
-Pinned source: [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f/wlc), commit `3d15126fb1ef74867fc1434be1942e837932691f`. The XML identifies WLC 4.20. WLC text is public domain; OSHB metadata is CC BY 4.0. **Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb**. Our adaptation removes morphology slashes, separates reading notes, labels languages and maps references for BSB comparison. The source license is retained in `scripts/original-languages/OSHB-LICENSE.md`.
+The displayed text uses the [Unicode/XML Leningrad Codex (UXLC 2.6)](https://tanach.us/) corrections on the word IDs, lemmas, and morphology of [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb/tree/3d15126fb1ef74867fc1434be1942e837932691f/wlc), pinned at `3d15126fb1ef74867fc1434be1942e837932691f`. UXLC biblical Hebrew text: may be copied without restriction (tanach.us); OSHB metadata: CC BY 4.0.
+
+Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb. Our adaptation removes morphology slashes, applies written-text corrections while retaining OSHB word identities, separates reading notes, labels languages, and maps references for BSB comparison. See [Hebrew text corrections](./HEBREW-UXLC.md) for the edition and correction process. The OSHB license is in `scripts/original-languages/OSHB-LICENSE.md`.
+
+In parallel mode, witness markers open the Hebrew reading details and their
+source and licence credits. A preferred alternate reading can be switched
+back to the Masoretic wording for that passage. Greek quotations display in
+Greek beside the Hebrew. BSB markers open the publisher's public-domain
+footnotes. See the [Hebrew variant proposal](./hebrew-variants/PROPOSAL.md) for
+the witnesses and scoring rules.
 
 The generator validates the pinned, unmodified source and records every source-file hash. It accounts for all **305,507 written source words** exactly once across mapped verses and separate headings. The 269 verse records containing Aramaic include mixed Hebrew/Aramaic boundaries, such as Daniel 2:4 and Genesis 31:47. Mixed verses retain both labels.
 
-OSHB's VerseMap supplies full WLC-to-KJV mappings; BSB's different partial boundaries are explicitly handled rather than assuming KJV numbering is identical. Full merge cases are 1 Samuel 20:42, 1 Kings 22:43, 1 Chronicles 12:4 and Numbers 26:1. BSB keeps WLC's full boundaries at 1 Kings 18:33–34, 20:2–3 and 22:21–22. Isaiah 63:19 / 64:1 splits before source word `23sJ1` (לוּא); Psalm 13:5–6 splits before אָשִׁירָה. Source references remain visible. Hebrew title verses in 63 Psalms are displayed separately, not folded into English verse 1. Where a title and body share one source verse, the witness's complete verse is preserved.
+OSHB's VerseMap supplies the source-to-KJV mappings. The reader accounts for BSB's different partial boundaries. Full merge cases are 1 Samuel 20:42, 1 Kings 22:43, 1 Chronicles 12:4 and Numbers 26:1. BSB keeps the full source boundaries at 1 Kings 18:33–34, 20:2–3 and 22:21–22. Isaiah 63:19 / 64:1 splits before source word `23sJ1` (לוּא); Psalm 13:5–6 splits before אָשִׁירָה. Source references remain visible. Hebrew title verses in 63 Psalms are displayed separately, not folded into English verse 1. Where a title and body share one source verse, the witness's complete verse is preserved.
 
-**Nehemiah 7:68 is absent from this WLC witness.** The parallel shows that absence; it does not copy Hebrew from Ezra or invent a replacement. Other source verses are checked against the app's BSB chapter/verse reference set. This reference mapping supports comparison, not word-level Hebrew-to-English equivalence. Primary editions marked with Western numbering (including SYNO-W) use the same mapped references. With a different numbering system such as UKRK, the primary text remains visible but the source column is left empty with an explanation; no unverified mapping is implied.
+**Nehemiah 7:68 is absent from the installed Leningrad Codex text.** The parallel shows that absence; it does not copy Hebrew from Ezra or invent a replacement. Other source verses are checked against the app's BSB chapter/verse reference set. This reference mapping supports comparison, not word-level Hebrew-to-English equivalence. Primary editions marked with Western numbering (including SYNO-W) use the same mapped references. UKRK-R and the original text use independent columns in chapters with unchecked numbering. The reader shows both sets of references and lets you study Greek, Hebrew, and Aramaic words directly. Checked UKRK-R chapters keep their existing parallel word links.
 
 OT books load individually when opened, so enabling Genesis does not fetch the entire Hebrew Bible. Failed source loading leaves the primary text readable and does not substitute Greek. The APK bundles the static source files for offline use.
 
-To reproduce from an unmodified pinned OSHB clone:
+To reproduce the corrected text from the pinned OSHB clone and committed correction table:
 
 ```sh
 python3 scripts/generateHebrewOriginal.py --oshb /path/to/morphhb
@@ -25,7 +34,9 @@ npx vitest run src/data/hebrewOriginal.test.js
 
 ## Greek New Testament word links and occurrences
 
-With BSB, LSV, KJV or reviewed Russian Synodal passages compared with Original languages—or with each other—the Greek New Testament offers
+The Greek comparison always uses Nestle 1904, not the underlying Greek text of every translation. The translation selector and Word Study identify the NT textual tradition: BSB (critical-text tradition), KJV (Textus Receptus), LSV ([publisher's preface](https://www.lsvbible.com/the-preface-to-the-literal-standard-version): TR and Majority Text, with occasional other readings), SYNO-W and UKRK-R (TR readings evidenced in the installed texts; their precise Greek source editions are unconfirmed). See Matthew 6:13, Acts 8:37, 1 John 5:7, Revelation 8:7 and 22:19 for examples. These are context labels, not a claim that either edition agrees with every reading of a named Greek corpus. The N1904 word anchors remain unchanged.
+
+With BSB, LSV, KJV or reviewed Russian Synodal and Ukrainian Kulish/Pulyui passages compared with Original languages or with each other, the Greek New Testament offers
 **Word links**. Each distinct checked correspondence has its own tint within a
 verse, plus a shared background texture: diagonal strokes, dots, horizontal or
 vertical lines, crosshatching, grids or rings. Nearby matches favor different
@@ -42,6 +53,39 @@ new study dialog. A reading note explains documented witness or grammar differen
 If links are still loading, the reader keeps the tapped or held word and shows
 the loading state. Its match and requested study resolve when the links arrive.
 **Clear word match** also cancels a study requested during loading.
+
+UKRK-R uses the Ukrainian edition credited to Kulish, Nechui-Levytsky and Pulyui
+and catalogued as 1905 by [eBible.org](https://ebible.org/find/details.php?id=ukr1871).
+Heritage displays selected historical uses of consonant-adjacent `ї` as `і`.
+The [Zhelekhivka spelling convention](https://esu.com.ua/article-18996) used this
+letter for the vowel `і` after soft consonants. The display keeps `ї` where it
+represents `йі`, including after vowels and apostrophes. The installed source,
+verse numbering, original word links and annotation offsets keep their `UKRK`
+identifiers and source text. Greek comparison is available in chapters with
+checked Ukrainian verse references. Select a word to follow an exact link across
+verse numbers. Word Study shows Ukrainian context where the source reference has
+a checked counterpart.
+
+The eBible Ukrainian USFM has paragraph markers at chapter starts only. The
+1912 Vienna printing begins each numbered verse on a new line in the sampled
+chapters. UKRK-R uses editorial reading breaks from the published Berean
+Standard Bible paragraph, section, and stanza layout across all 66 books.
+The layout generator transfers breaks at existing Ukrainian verse starts and
+uses reviewed reference windows where the numbering differs. The reader labels
+the resulting marks as editorial. [Berean publisher USFM](https://bereanbible.com/bsb_usfm.zip)
+
+The Psalm reader displays leading titles from the bundled Ukrainian and Russian
+sources in verse 0. The [Ukrainian Psalm 51](https://ebible.org/ukr1871/PSA051.htm)
+source has the title and prayer together in verse 1. The
+[Russian Synodal Psalm 50](https://ebible.org/russyn/PSA050.htm) source gives
+the title verses 1–2, which become verse 0 in Western Psalm 51. In Ukrainian
+Psalm 60 the two title rows also move to verse 0. Parallel comparison matches
+its body verses 3–14 with Western verses 1–12 and displays both editions'
+references. Russian Psalm 87 displays its combined first body row as 1–2.
+In Western Psalms 116 and 147, an internal “Аллилуия” remains where its native
+section begins. The imported text files retain the exact source wording and
+numbering. The exact title in the bundled edition determines whether it has a
+verse 0.
 
 For verse-boundary differences, **Show Original / BSB / LSV / KJV / SYNO-W** identifies the
 actual matching reference rather than forcing a same-number pairing. Greek words use the source's

@@ -1439,23 +1439,56 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "иное",
+              "occurrence": 0
+            }
+          ],
+          "note": "The plural ἄλλα \"others\" is rendered by the singular \"иное\", as printed TR reads ἄλλο."
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "взошел",
+              "occurrence": 0
+            }
+          ],
+          "note": "The participle ἀναβαίνοντα \"coming up\" is rendered by the finite \"взошел\" in a relative clause on \"плод\"."
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "вырос",
+              "occurrence": 0
+            }
+          ],
+          "note": "The neuter plural αὐξανόμενα \"growing\" is rendered \"вырос\" with \"плод\" as subject, as printed TR has αὐξάνοντα agreeing with καρπόν (KJV \"fruit that sprang up and increased\")."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Actual other is plural with the collective singular predicate; Russian gives the singular seed description, as does printed TR."
-        },
-        {
-          "tokens": [
-            11,
-            12,
-            13
-          ],
-          "reason": "Both actual growing participles are nominative neuter plural, consistent with the earlier plural seed expression. Russian gives the fruit a singular relative clause for the two processes."
-        },
         {
           "tokens": [
             16,
@@ -1463,7 +1496,7 @@
             19,
             22
           ],
-          "reason": "Russian gives the unmarked yield numbers and distributes the seed references. Several Greek prepositions and one coordination are implicit."
+          "reason": "The prepositions εἰς, ἐν, ἐν have no Russian word because Russian \"иное\" follows printed TR ἕν \"one\" (KJV \"some thirty, and some sixty\"), and the καί before the sixty is not rendered."
         },
         {
           "tokens": [
@@ -1475,29 +1508,24 @@
       ],
       "unmappedTarget": [
         {
-          "text": "иное",
+          "text": "который",
           "occurrence": 0,
-          "reason": "Russian has a singular seed expression, versus actual plural others."
-        },
-        {
-          "text": "который взошел и вырос",
-          "occurrence": 0,
-          "reason": "Russian makes fruit the subject of these verbs. The actual participles are tagged nominative neuter plural, distinct from accusative masculine singular fruit."
+          "reason": "Russian turns the participles into a relative clause on \"плод\"."
         },
         {
           "text": "иное",
           "occurrence": 1,
-          "reason": "Russian distributes one seed reference with each yield number. Actual Greek gives the numerical series without these overt references."
+          "reason": "Russian follows printed TR ἕν \"one\" (KJV \"some\"), where N1904 has the preposition εἰς."
         },
         {
           "text": "иное",
           "occurrence": 2,
-          "reason": "Russian distributes one seed reference with each yield number. Actual Greek gives the numerical series without these overt references."
+          "reason": "Russian follows printed TR ἕν \"one\" (KJV \"some\"), where N1904 has the preposition ἐν."
         },
         {
           "text": "иное",
           "occurrence": 3,
-          "reason": "Russian distributes one seed reference with each yield number. Actual Greek gives the numerical series without these overt references."
+          "reason": "Russian follows printed TR ἕν \"one\" (KJV \"some\"), where N1904 has the preposition ἐν."
         }
       ]
     },
@@ -1904,15 +1932,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "тайны",
+              "occurrence": 0
+            }
+          ],
+          "note": "The singular μυστήριον \"mystery\" is rendered in the plural \"тайны\" (TR also singular, KJV \"the mystery\")."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual mystery is singular. Russian speaks of mysteries in the plural."
-        },
         {
           "tokens": [
             4,
@@ -1925,11 +1959,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "тайны",
-          "occurrence": 0,
-          "reason": "Russian gives plural mysteries. Both compared Greek texts have singular."
-        },
         {
           "text": "знать",
           "occurrence": 0,
@@ -2096,21 +2125,38 @@
             }
           ],
           "note": "Actual negative apprehension construction is expressed by the Russian negative directive frame."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "своими глазами",
+              "occurrence": 0
+            }
+          ],
+          "note": "The intensifying participle βλέποντες \"seeing\" is rendered \"своими глазами\" \"with their own eyes\", as βλέποντες → очами in Acts 28:26."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "своими ушами",
+              "occurrence": 0
+            }
+          ],
+          "note": "The intensifying participle ἀκούοντες \"hearing\" is rendered \"своими ушами\" \"with their own ears\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1
+            6
           ],
-          "reason": "The actual circumstantial looking participle is not repeated as looking in Russian. Russian expresses visual means."
-        },
-        {
-          "tokens": [
-            6,
-            7
-          ],
-          "reason": "The actual conjunction and hearing participle introducing the hearing clause are implicit in Russian, which expresses hearing means."
+          "reason": "The conjunction before the hearing clause has no Russian word."
         }
       ],
       "unmappedTarget": [
@@ -2118,16 +2164,6 @@
           "text": "они",
           "occurrence": 0,
           "reason": "Russian gives an overt plural subject."
-        },
-        {
-          "text": "своими глазами",
-          "occurrence": 0,
-          "reason": "Russian states the means of the looking. Actual Greek repeats a participial looking verb."
-        },
-        {
-          "text": "своими ушами",
-          "occurrence": 0,
-          "reason": "Russian states the means of hearing. Actual Greek repeats a participial hearing verb."
         },
         {
           "text": "грехи",
@@ -2518,6 +2554,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "означает",
+              "occurrence": 0
+            }
+          ],
+          "note": "The explanatory copula of the parable interpretation is rendered \"signifies\"."
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "Additive καί is rendered contrastively by но."
         }
       ],
       "unmappedSource": [
@@ -2526,18 +2586,6 @@
             1
           ],
           "reason": "The initial contrast or transition marker is implicit in Russian."
-        },
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual Greek identifies the people; Russian gives the seed as the grammatical subject of means."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "The actual additive links the next hearing clause. Russian recasts it as a contrast with relative."
         },
         {
           "tokens": [
@@ -2559,16 +2607,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "означает",
-          "occurrence": 0,
-          "reason": "Russian names the relation of the seed to the people with a meaning verb. Actual Greek uses an identifying copula."
-        },
-        {
-          "text": "но к которым",
-          "occurrence": 0,
-          "reason": "Russian creates a relative before the following hearing clause. Actual Greek uses an additive."
-        },
-        {
           "text": "в сердцах",
           "occurrence": 0,
           "reason": "Printed TR gives the hearts noun and its location phrase. Actual Greek gives into them."
@@ -2577,6 +2615,11 @@
           "text": "Посеянное",
           "occurrence": 0,
           "reason": "Russian recasts the introductory clause as the seed means those. Actual Greek directly identifies the people."
+        },
+        {
+          "text": "к которым",
+          "occurrence": 0,
+          "reason": "Russian turns the next clause into a relative \"to whom\"; the Greek has no word for it."
         }
       ]
     },
@@ -2748,15 +2791,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "означает",
+              "occurrence": 0
+            }
+          ],
+          "note": "The explanatory copula of the parable interpretation is rendered \"signifies\", as in Mark 4:15."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual Greek identifies people as the sown ones. Russian uses an explicit meaning relation."
-        },
         {
           "tokens": [
             4,
@@ -2771,11 +2820,6 @@
           "text": "месте",
           "occurrence": 0,
           "reason": "Russian supplies the place noun. Actual Greek has the rocky adjective substantivized."
-        },
-        {
-          "text": "означает",
-          "occurrence": 0,
-          "reason": "Russian uses a meaning predicate to link the seed and people. Actual Greek uses an identifying copula."
         }
       ]
     },
@@ -3052,6 +3096,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "означает",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula of οὗτοί εἰσιν οἱ … ἀκούσαντες, which equates the sown ones with the hearers, is rendered \"signifies\", as in Matt 13:22."
         }
       ],
       "unmappedSource": [
@@ -3060,10 +3116,9 @@
             0,
             1,
             2,
-            8,
-            9
+            8
           ],
-          "reason": "Actual Greek identifies other people as the sown ones, then resumes them with a second demonstrative and copula before the hearing participle. Russian uses a single seed-to-people meaning construction."
+          "reason": "Actual Greek identifies other people as the sown ones, then resumes them with a second demonstrative before the hearing participle. Russian uses a single seed-to-people meaning construction."
         },
         {
           "tokens": [
@@ -3075,13 +3130,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "означает",
-          "occurrence": 0,
-          "reason": "Russian gives the relation with a meaning verb; actual Greek has two explicit identifying constructions."
-        }
-      ]
+      "unmappedTarget": []
     },
     "4:19": {
       "sourceText": "καὶ αἱ μέριμναι τοῦ αἰῶνος καὶ ἡ ἀπάτη τοῦ πλούτου καὶ αἱ περὶ τὰ λοιπὰ ἐπιθυμίαι εἰσπορευόμεναι συνπνίγουσιν τὸν λόγον, καὶ ἄκαρπος γίνεται.",
@@ -3229,15 +3278,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "но",
+              "occurrence": 0
+            }
+          ],
+          "note": "Additive καί is rendered contrastively by но."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual Greek joins the clause additively. Russian uses an adversative before a relative."
-        },
         {
           "tokens": [
             5
@@ -3265,11 +3320,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "но в которых",
-          "occurrence": 0,
-          "reason": "Russian expressly resumes the hearers in an adversative relative."
-        },
-        {
           "text": "сего",
           "occurrence": 0,
           "reason": "Printed TR specifies this age with a demonstrative. Actual N1904 gives age alone."
@@ -3283,6 +3333,11 @@
           "text": "оно",
           "occurrence": 0,
           "reason": "Russian states the separate singular subject of fruitlessness."
+        },
+        {
+          "text": "в которых",
+          "occurrence": 0,
+          "reason": "Russian resumes the hearers with a relative \"in whom\"; the Greek has no word for it."
         }
       ]
     },
@@ -3499,15 +3554,21 @@
             }
           ],
           "note": "Actual bearing-fruit verb is expressed by two Russian words."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "означает",
+              "occurrence": 0
+            }
+          ],
+          "note": "The explanatory copula of the parable interpretation is rendered \"signifies\", as in Mark 4:15."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual Greek directly identifies people as those sown. Russian uses a meaning predicate with seed as subject."
-        },
         {
           "tokens": [
             20,
@@ -3526,11 +3587,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "означает",
-          "occurrence": 0,
-          "reason": "Russian uses an explicit meaning predicate."
-        },
         {
           "text": "один",
           "occurrence": 0,
@@ -3876,14 +3932,16 @@
         },
         {
           "sourceTokens": [
-            15
+            15,
+            16
           ],
           "targetPhrases": [
             {
               "text": "наружу",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The idiom εἰς φανερόν \"into the open\" is rendered by the single adverb наружу."
         },
         {
           "sourceTokens": [
@@ -3945,6 +4003,19 @@
             }
           ],
           "note": "Actual neither gives the negative coordination expressed by the Russian conjunction and negative concord."
+        },
+        {
+          "sourceTokens": [
+            12,
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "что не",
+              "occurrence": 1
+            }
+          ],
+          "note": "As in the first clause, ἀλλ’ ἵνα \"but that\" after the negative becomes a Russian negative relative."
         }
       ],
       "unmappedSource": [
@@ -3953,33 +4024,9 @@
             1
           ],
           "reason": "The actual explanatory connector is implicit in Russian."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "Actual Greek expressly contrasts the concealed state with coming to light. Russian uses a negative relative."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "Actual Greek expresses purpose or result directly. Russian instead uses a negative relative continuation."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "Actual adjective manifest is substantival after into. Russian gives a directional adverb for going out."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "что не",
-          "occurrence": 1,
-          "reason": "Russian adds a relative and verbal negation before the last finite predicate."
-        }
-      ]
+      "unmappedTarget": []
     },
     "4:23": {
       "sourceText": "εἴ τις ἔχει ὦτα ἀκούειν, ἀκουέτω.",
@@ -6336,17 +6383,6 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "она",
-              "occurrence": 0
-            }
-          ]
         }
       ],
       "unmappedSource": [
@@ -6369,6 +6405,12 @@
             15
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
+        },
+        {
+          "tokens": [
+            16
+          ],
+          "reason": "N1904 repeats the noun \"the boat\"; Russian она follows printed TR αὐτό \"it\" (KJV \"so that it was now full\")."
         }
       ],
       "unmappedTarget": [
@@ -6376,6 +6418,11 @@
           "text": "водою",
           "occurrence": 0,
           "reason": "Russian makes the filling material explicit. Both compared Greek verses state filling without an overt material noun."
+        },
+        {
+          "text": "она",
+          "occurrence": 0,
+          "reason": "Russian она \"it\" renders printed TR αὐτό, where N1904 repeats τὸ πλοῖον."
         }
       ]
     },

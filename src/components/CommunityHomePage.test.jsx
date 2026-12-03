@@ -59,8 +59,15 @@ it('keeps a temporary connection failure distinct from expired membership', asyn
   expect(screen.queryByRole('button', { name: 'Sign in again' })).not.toBeInTheDocument()
   expect(screen.queryByRole('button', { name: 'check your church sign-in in Community Home' })).not.toBeInTheDocument()
   mocks.request.mockResolvedValue({ events: [], timeZone: 'UTC', authenticated: true })
+  // The upstream calendar exposes an explicit retry; verify that it really reloads.
+  const failedRequestCount = mocks.request.mock.calls.length
+  expect(screen.queryByRole('button', { name: 'Refresh' })).not.toBeInTheDocument()
   fireEvent.click(screen.getByRole('button', { name: 'Try again' }))
-  await waitFor(() => expect(screen.queryByText('Could not reach the Community server.')).not.toBeInTheDocument())
+  await waitFor(() => {
+    expect(screen.getByRole('region', { name: 'Church calendar' })).toHaveAttribute('aria-busy', 'false')
+    expect(mocks.request.mock.calls.length).toBeGreaterThan(failedRequestCount)
+    expect(screen.queryByText('Could not reach the Community server.')).not.toBeInTheDocument()
+  })
   expect(mocks.join).not.toHaveBeenCalled()
 })
 

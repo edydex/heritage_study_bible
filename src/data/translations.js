@@ -1,4 +1,5 @@
 import { originalLanguages, hebrewOriginalBooks } from './originalLanguages'
+import { UKRK_DISPLAY_ABBR } from '../utils/translationDisplay.js'
 
 /**
  * Available Bible translations.
@@ -7,6 +8,7 @@ import { originalLanguages, hebrewOriginalBooks } from './originalLanguages'
 export const translations = [
   {
     id: 'LSV',
+    greekSource: 'Textus Receptus / Majority Text',
     abbr: 'LSV',
     name: 'Literal Standard Version',
     description: 'Modern literal translation (2020)',
@@ -17,6 +19,7 @@ export const translations = [
   },
   {
     id: 'BSB',
+    greekSource: 'Critical-text tradition',
     abbr: 'BSB',
     name: 'Berean Standard Bible',
     description: 'Clear and accurate modern English',
@@ -27,6 +30,7 @@ export const translations = [
   },
   {
     id: 'KJV',
+    greekSource: 'Textus Receptus',
     abbr: 'KJV',
     name: 'King James Version',
     description: 'Classic English translation (1611)',
@@ -37,6 +41,7 @@ export const translations = [
   },
   {
     id: 'SYNO-W',
+    greekSource: 'Textus Receptus readings (exact edition unconfirmed)',
     abbr: 'SYNO-W',
     name: 'Russian Synodal (Western Aligned)',
     description: 'Russian Synodal with western verse alignment',
@@ -52,13 +57,14 @@ export const translations = [
   },
   {
     id: 'UKRK',
-    abbr: 'UKRK',
-    name: 'Ukrainian Kulish/Pulyui',
-    description: 'Ukrainian Bible (ukr1871 source)',
+    greekSource: 'Textus Receptus readings (exact edition unconfirmed)',
+    abbr: UKRK_DISPLAY_ABBR,
+    name: 'Ukrainian Kulish/Pulyui (Revised)',
+    description: 'Historical Ukrainian translation with selected spelling updates',
     language: 'Ukrainian',
     versification: 'ukr1871',
     license: 'Public Domain',
-    attribution: 'Ukrainian ukr1871 text from eBible.org.',
+    attribution: 'Based on eBible.org’s ukr1871 edition, credited to Kulish, Nechui-Levytsky and Pulyui. Heritage modernizes selected uses of ї in the reader.',
   },
 ]
 

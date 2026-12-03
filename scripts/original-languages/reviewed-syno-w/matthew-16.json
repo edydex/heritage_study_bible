@@ -2807,21 +2807,49 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative δέ is rendered \"then\", as in Luke 1:11."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "ты",
+              "occurrence": 0
+            }
+          ],
+          "note": "The copula is zero in Russian; its subject is expressed by ты."
+        },
+        {
+          "sourceTokens": [
+            21
+          ],
+          "targetPhrases": [
+            {
+              "text": "Сущий",
+              "occurrence": 0
+            }
+          ],
+          "note": "The article that makes ἐν τοῖς οὐρανοῖς attributive is rendered by the participle Сущий, as бывших in Matt 5:12."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1,
-            7
-          ],
-          "reason": "Actual gives a transition and a second-person copula. Russian uses an explicit temporal adverb and subject pronoun."
-        },
-        {
-          "tokens": [
             2,
             18,
-            21,
             23
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
@@ -2829,22 +2857,7 @@
       ],
       "unmappedTarget": [
         {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Exact Russian expresses this local grammatical element independently. The installed Greek construction has no separate equivalent word."
-        },
-        {
-          "text": "ты",
-          "occurrence": 0,
-          "reason": "Exact Russian expresses this local grammatical element independently. The installed Greek construction has no separate equivalent word."
-        },
-        {
           "text": "это",
-          "occurrence": 0,
-          "reason": "Exact Russian expresses this local grammatical element independently. The installed Greek construction has no separate equivalent word."
-        },
-        {
-          "text": "Сущий",
           "occurrence": 0,
           "reason": "Exact Russian expresses this local grammatical element independently. The installed Greek construction has no separate equivalent word."
         }
@@ -4004,6 +4017,30 @@
             }
           ],
           "note": "Actual double negative emphatically denies this prospective event."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "милостив",
+              "occurrence": 0
+            }
+          ],
+          "note": "The verbless wish ἵλεώς σοι (\"[God be] merciful to you\") is rendered as a request that Jesus be merciful to himself."
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "Себе",
+              "occurrence": 0
+            }
+          ],
+          "note": "σοι is rendered reflexively, since Russian makes Jesus the one showing mercy."
         }
       ],
       "unmappedSource": [
@@ -4015,13 +4052,6 @@
         },
         {
           "tokens": [
-            9,
-            10
-          ],
-          "reason": "Actual idiom invokes mercy on the addressee to avert the event. God is understood as the one showing mercy, without an overt written actor."
-        },
-        {
-          "tokens": [
             3
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
@@ -4029,9 +4059,14 @@
       ],
       "unmappedTarget": [
         {
-          "text": "будь милостив к Себе",
+          "text": "будь",
           "occurrence": 0,
-          "reason": "Russian uses a direct imperative asking the addressee to show mercy to himself. Actual ἵλεώς σοι gives him as recipient of invoked mercy without that imperative or reflexive role."
+          "reason": "Russian supplies an imperative copula; actual ἵλεώς σοι is verbless."
+        },
+        {
+          "text": "к",
+          "occurrence": 0,
+          "reason": "Russian needs a preposition after милостив for the actual dative σοι."
         }
       ]
     },
@@ -4922,6 +4957,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "повредит",
+              "occurrence": 0
+            }
+          ],
+          "note": "The passive ζημιωθῇ \"suffer the loss of\" (his soul) is rendered actively \"повредит\" \"harm\" (his soul), as ζημιωθείς in Luke 9:25."
         }
       ],
       "unmappedSource": [
@@ -4933,12 +4980,6 @@
         },
         {
           "tokens": [
-            13
-          ],
-          "reason": "Actual has a passive suffer loss regarding the soul. The Russian gives an active harming predicate with the soul as its object."
-        },
-        {
-          "tokens": [
             5,
             9,
             19
@@ -4947,11 +4988,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "повредит",
-          "occurrence": 0,
-          "reason": "The Russian speaks of harming his soul, where actual says that the person suffers loss regarding the soul."
-        },
         {
           "text": "он",
           "occurrence": 0,

@@ -1194,6 +1194,18 @@
             }
           ],
           "note": "Actual dative nature noun is expressed with the Russian in-essence phrase."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "которые",
+              "occurrence": 0
+            }
+          ],
+          "note": "The article τοῖς that makes the participle a substantive (\"those who\") is rendered by the relative которые, as in 1 Thess 2:15 and 2 Cor 12:21."
         }
       ],
       "unmappedSource": [
@@ -1208,12 +1220,6 @@
             10
           ],
           "reason": "Actual being participle is not separately expressed in the Russian relative nominal clause."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
       "unmappedTarget": [
@@ -1221,11 +1227,6 @@
           "text": "богам",
           "occurrence": 0,
           "reason": "Russian expressly calls the served recipients gods before its relative. Greek names gods only in the negative status description and uses the article for the recipient group."
-        },
-        {
-          "text": "которые",
-          "occurrence": 0,
-          "reason": "Russian introduces the status of the recipients through an overt relative; actual Greek uses the dative article and participle."
         }
       ]
     },
@@ -1434,23 +1435,56 @@
             }
           ],
           "note": "Actual aorist active infinitive denotes serving as a slave to the same elements. Russian expresses putting oneself into that position."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "для чего",
+              "occurrence": 0
+            }
+          ],
+          "note": "Rhetorical πῶς \"how (can you)\" is rendered \"для чего\" (why)."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "получив познание",
+              "occurrence": 0
+            }
+          ],
+          "note": "Passive γνωσθέντες \"having been known\" (by God) is rendered as receiving knowledge (from God)."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "от",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὑπό of the agent is rendered \"от\" (from)."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "Бога",
+              "occurrence": 1
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            6,
-            7,
-            8
-          ],
-          "reason": "Actual passive of knowing makes the addressees the people known and God the knowing agent. Russian has the addressees receive knowledge from God."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "Actual πῶς asks how; Russian asks for what reason."
-        },
         {
           "tokens": [
             13
@@ -1459,16 +1493,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "получив познание от Бога",
-          "occurrence": 0,
-          "reason": "Russian describes obtaining knowledge from God. The actual passive describes being known by God."
-        },
-        {
-          "text": "для чего",
-          "occurrence": 0,
-          "reason": "Russian asks for what reason. Actual πῶς asks how."
-        },
         {
           "text": "и",
           "occurrence": 1,
@@ -1639,26 +1663,26 @@
             }
           ],
           "note": "Actual perfect active first-person singular becomes a Russian past with overt subject."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             6
           ],
-          "reason": "Actual εἰς specifies the direction of the work toward the addressees. Russian locates the work among them with у."
+          "targetPhrases": [
+            {
+              "text": "у",
+              "occurrence": 0
+            }
+          ],
+          "note": "εἰς \"for (you)\" is rendered \"у (вас)\" \"among you\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "за",
           "occurrence": 0,
           "reason": "Russian uses за with the people concerning whom the speaker fears. The actual pronoun is a direct accusative."
-        },
-        {
-          "text": "у",
-          "occurrence": 0,
-          "reason": "Russian specifies location with у. Actual εἰς specifies direction toward the people."
         }
       ]
     },
@@ -2356,7 +2380,7 @@
         {
           "text": "Как",
           "occurrence": 0,
-          "reason": "Russian opens an exclamation of degree. Actual ποῦ is the location interrogative."
+          "reason": "Russian follows printed TR τίς, read as an exclamation of degree; actual N1904 ποῦ asks where."
         },
         {
           "text": "были",
@@ -2753,6 +2777,18 @@
             }
           ],
           "note": "The actual present infinitive of being present becomes a Russian noun. Actual accusative speaker as infinitive subject becomes possessor in Russian."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "ревновать",
+              "occurrence": 0
+            }
+          ],
+          "note": "Passive ζηλοῦσθαι \"to be zealously sought\" is rendered actively, \"to be zealous\"."
         }
       ],
       "unmappedSource": [
@@ -2764,24 +2800,12 @@
         },
         {
           "tokens": [
-            2
-          ],
-          "reason": "Actual infinitive has functional passive and formal nonactive analyses. It denotes receiving zealous regard, whereas Russian states exercising zeal."
-        },
-        {
-          "tokens": [
             10
           ],
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "ревновать",
-          "occurrence": 0,
-          "reason": "Russian gives an active infinitive of exercising zeal. Actual ζηλοῦσθαι is functionally passive and describes receiving that zeal."
-        }
-      ]
+      "unmappedTarget": []
     },
     "4:19": {
       "sourceText": "τέκνα μου, οὓς πάλιν ὠδίνω μέχρις οὗ μορφωθῇ Χριστὸς ἐν ὑμῖν·",

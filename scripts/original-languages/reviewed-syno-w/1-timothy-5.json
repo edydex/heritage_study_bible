@@ -1825,6 +1825,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 0
+            }
+          ],
+          "note": "δέ before \"not only\" is rendered as the coordinator и."
         }
       ],
       "unmappedSource": [
@@ -1833,12 +1845,6 @@
             2
           ],
           "reason": "The Greek additive at the opening is absorbed in the Russian притом."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "The internal Greek transition before the addition has no separate Russian particle."
         },
         {
           "tokens": [
@@ -1860,9 +1866,9 @@
           "reason": "Russian supplies a being participle for the first idle quality."
         },
         {
-          "text": "и бывают",
+          "text": "бывают",
           "occurrence": 0,
-          "reason": "Russian gives a coordination and finite copula before the repeated idle predicate."
+          "reason": "Russian gives a finite copula before the repeated idle predicate."
         },
         {
           "text": "чего",
@@ -2268,21 +2274,37 @@
             }
           ],
           "note": "Actual aorist subjunctive assigns helping to the church. Russian retains that actor and adds an ability construction."
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "должны",
+              "occurrence": 0
+            },
+            {
+              "text": "довольствовать",
+              "occurrence": 0
+            }
+          ],
+          "note": "The imperative \"let her help\" is rendered \"must support\", plural after TR \"believer or believing woman\"."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "обременять",
+              "occurrence": 0
+            }
+          ],
+          "note": "The passive \"let (the church) not be burdened\" is rendered actively."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual singular imperative assigns helping to the singular believing woman. Russian has plural должны with both a male and female class named."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "Actual third-person passive imperative has the church as grammatical subject. Russian directs the plural helpers not to burden it."
-        },
         {
           "tokens": [
             10,
@@ -2301,21 +2323,6 @@
           "text": "то",
           "occurrence": 0,
           "reason": "Russian explicitly marks the conditional consequent."
-        },
-        {
-          "text": "должны",
-          "occurrence": 0,
-          "reason": "Russian has a plural overt necessity predicate where the Greek has a singular imperative."
-        },
-        {
-          "text": "довольствовать",
-          "occurrence": 0,
-          "reason": "The first Russian support predicate is coordinated under plural должны. The actual Greek assigns the first help to the singular believer."
-        },
-        {
-          "text": "обременять",
-          "occurrence": 0,
-          "reason": "Russian makes the church the object of burdening. The actual passive imperative has the church as subject."
         },
         {
           "text": "она могла",
@@ -2461,15 +2468,21 @@
             }
           ],
           "note": "Actual active nominative participle is expressed by a finite Russian relative predicate."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "должно оказывать",
+              "occurrence": 0
+            }
+          ],
+          "note": "The passive imperative ἀξιούσθωσαν \"let them be counted worthy\" (of double honour) is rendered as an impersonal duty, \"one must render\" (double honour)."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "Actual third-person passive imperative presents elders as counted worthy. Russian gives an impersonal necessity to accord honor."
-        },
         {
           "tokens": [
             0
@@ -2477,13 +2490,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "должно оказывать",
-          "occurrence": 0,
-          "reason": "Russian gives an impersonal directive to accord honor to the elders. Actual Greek directs that elders be counted worthy."
-        }
-      ]
+      "unmappedTarget": []
     },
     "5:18": {
       "sourceText": "λέγει γὰρ ἡ γραφή Βοῦν ἀλοῶντα οὐ φιμώσεις, καί Ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ.",

@@ -1706,16 +1706,33 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "выходил",
+              "occurrence": 0
+            }
+          ],
+          "note": "The participle ἀναβαίνων \"coming up\" is rendered as the temporal clause \"когда выходил\" \"when he was coming out\"."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "увидел",
+              "occurrence": 0
+            }
+          ],
+          "note": "εἶδεν \"he saw\" is rendered \"увидел\", and Russian names John as the one who saw."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2,
-            6
-          ],
-          "reason": "The actual masculine singular ascending participle continues as the implied subject of the seeing verb. Russian gives a temporal clause and expressly names John as the person who saw, changing the participant assignment."
-        },
         {
           "tokens": [
             4,
@@ -1727,14 +1744,14 @@
       ],
       "unmappedTarget": [
         {
-          "text": "когда выходил",
+          "text": "когда",
           "occurrence": 0,
-          "reason": "Russian gives a temporal finite clause without an overt subject. The actual Greek participle and finite seeing verb have the same grammatical subject."
+          "reason": "Russian makes the participle a temporal clause."
         },
         {
-          "text": "увидел Иоанн",
+          "text": "Иоанн",
           "occurrence": 0,
-          "reason": "Russian explicitly names John as the seer. Neither Greek printing names him here, and actual Greek continues the subject of the ascending participle."
+          "reason": "Russian names John as the seer; neither N1904 nor printed TR names him, and in Greek the one who saw is the one coming up from the water."
         }
       ]
     },
@@ -3853,6 +3870,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "одержимый",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν \"in (the power of)\" an unclean spirit is rendered by the participle \"possessed (by)\"."
         }
       ],
       "unmappedSource": [
@@ -3870,24 +3899,12 @@
         },
         {
           "tokens": [
-            8
-          ],
-          "reason": "Actual ἐν introduces the spirit in a prepositional construction. Russian gives a possessive-state participle with the spirit in instrumental."
-        },
-        {
-          "tokens": [
             4
           ],
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "одержимый",
-          "occurrence": 0,
-          "reason": "Russian makes the condition explicit with a participle. Greek introduces the spirit directly with ἐν."
-        }
-      ]
+      "unmappedTarget": []
     },
     "1:24": {
       "sourceText": "λέγων Τί ἡμῖν καὶ σοί, Ἰησοῦ Ναζαρηνέ; ἦλθες ἀπολέσαι ἡμᾶς. οἶδά σε τίς εἶ, ὁ Ἅγιος τοῦ Θεοῦ.",
@@ -4048,6 +4065,18 @@
             }
           ],
           "note": "Actual second-person being supplies the person in the Russian zero-copula question."
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "до",
+              "occurrence": 0
+            }
+          ],
+          "note": "In the idiom \"what to us and to you\", καί is rendered by до: \"что Тебе до нас\"."
         }
       ],
       "unmappedSource": [
@@ -4056,12 +4085,6 @@
             0
           ],
           "reason": "The Greek reporting participle is implicit after the preceding outcry in Russian."
-        },
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "Actual Greek joins the two datives in the interpersonal idiom. Russian expresses the relation with до."
         },
         {
           "tokens": [
@@ -4076,11 +4099,6 @@
           "text": "оставь",
           "occurrence": 0,
           "reason": "The printed TR has the separate interjection ἔα; actual N1904 begins the speech directly with the question."
-        },
-        {
-          "text": "до",
-          "occurrence": 0,
-          "reason": "Russian expresses the idiom with до and genitive. Actual Greek has a conjunction and two datives."
         }
       ]
     },
@@ -4532,6 +4550,19 @@
             }
           ],
           "note": "The actual joint-questioning verb is expressed by Russian asking and a reciprocal phrase."
+        },
+        {
+          "sourceTokens": [
+            12,
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "со властью",
+              "occurrence": 0
+            }
+          ],
+          "note": "κατ’ ἐξουσίαν \"with authority\" is rendered \"со властью\" but construed with \"повелевает\", as printed TR does with ὅτι κατ’ ἐξουσίαν … ἐπιτάσσει (KJV \"for with authority commandeth he\")."
         }
       ],
       "unmappedSource": [
@@ -4555,13 +4586,6 @@
         },
         {
           "tokens": [
-            12,
-            13
-          ],
-          "reason": "The pinned Greek punctuation keeps the authority phrase inside the new-teaching question. Russian attaches it directly to the following command about the spirits."
-        },
-        {
-          "tokens": [
             15,
             17
           ],
@@ -4569,11 +4593,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "со властью",
-          "occurrence": 0,
-          "reason": "Russian places authority with commanding the spirits. In the pinned Greek punctuation it belongs to the preceding new-teaching question."
-        },
         {
           "text": "что это за",
           "occurrence": 0,
@@ -5686,6 +5705,30 @@
               "note": "Open the actual condition modifier."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "что",
+              "occurrence": 0
+            }
+          ],
+          "note": "ὅτι, causal here (\"because\"), is construed as \"что\" \"that\"."
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "Он",
+              "occurrence": 1
+            }
+          ],
+          "note": "αὐτόν \"him\", whom the demons knew, becomes the subject of the clause \"что Он Христос\"."
         }
       ],
       "unmappedSource": [
@@ -5694,18 +5737,6 @@
             7
           ],
           "reason": "The Greek connector before casting out is implicit in Russian punctuation."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "The actual connector introduces why the demons were silenced. Russian makes the clause content under speaking."
-        },
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "Actual Greek says that the demons knew him. Russian recasts the personal object as an explicit identification clause."
         },
         {
           "tokens": [
@@ -5721,19 +5752,19 @@
           "reason": "Russian makes the healing subject overt."
         },
         {
-          "text": "что",
-          "occurrence": 0,
-          "reason": "Russian introduces the knowledge as speech content. Actual Greek has an explanatory connective."
-        },
-        {
           "text": "они",
           "occurrence": 0,
           "reason": "Russian gives the overt subject of the actual plural knowing verb."
         },
         {
-          "text": "что Он Христос",
+          "text": "что",
+          "occurrence": 1,
+          "reason": "Russian follows manuscripts that add Χριστὸν εἶναι (\"to be the Christ\"); N1904 and TR end with αὐτόν."
+        },
+        {
+          "text": "Христос",
           "occurrence": 0,
-          "reason": "Russian supplies the explicit identity clause. Neither compared Greek verse names Christ in that clause."
+          "reason": "Russian follows manuscripts that add Χριστὸν εἶναι (\"to be the Christ\"); N1904 and TR end with αὐτόν."
         }
       ]
     },
@@ -6962,31 +6993,30 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             1
           ],
-          "reason": "Actual ἐμβριμησάμενος expresses a stern charge or warning. Russian «посмотрев … строго» expresses a stern look."
+          "targetPhrases": [
+            {
+              "text": "посмотрев",
+              "occurrence": 0
+            },
+            {
+              "text": "строго",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"Sternly charging (him)\" is rendered \"looking (at him) sternly\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "посмотрев",
-          "occurrence": 0,
-          "reason": "Russian names looking as the action. Actual ἐμβριμάομαι conveys stern response or warning without a separate seeing predicate."
-        },
         {
           "text": "на",
           "occurrence": 0,
           "reason": "Russian gives the person with a preposition, where Greek has dative."
-        },
-        {
-          "text": "строго",
-          "occurrence": 0,
-          "reason": "Russian «строго» modifies «посмотрев». The Greek participle expresses a stern charge or warning, with the person in the dative."
         }
       ]
     },

@@ -2594,6 +2594,18 @@
               "note": "Actual existential gives the predicate."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "и",
+              "occurrence": 1
+            }
+          ],
+          "note": "Under the negation the disjunction ἤ is rendered \"и ни\"."
         }
       ],
       "unmappedSource": [
@@ -2603,21 +2615,9 @@
             13
           ],
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
-        },
-        {
-          "tokens": [
-            20
-          ],
-          "reason": "Actual ἢ presents an alternative within the negated description. Russian instead coordinates the expressions additively."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "и",
-          "occurrence": 1,
-          "reason": "The second Russian и is additive before ни; the local Greek connective is alternative ἢ."
-        }
-      ]
+      "unmappedTarget": []
     },
     "1:18": {
       "sourceText": "βουληθεὶς ἀπεκύησεν ἡμᾶς λόγῳ ἀληθείας, εἰς τὸ εἶναι ἡμᾶς ἀπαρχήν τινα τῶν αὐτοῦ κτισμάτων.",
@@ -3236,15 +3236,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "остаток",
+              "occurrence": 0
+            }
+          ],
+          "note": "περισσείαν \"excess, overflow\" (of evil) is rendered \"remainder\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Actual περισσεία indicates abundance or prevalence. Russian uses a remainder noun."
-        },
         {
           "tokens": [
             10,
@@ -3254,13 +3260,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "остаток",
-          "occurrence": 0,
-          "reason": "Russian names a remainder. The source noun expresses abundance or prevalence of the named vice."
-        }
-      ]
+      "unmappedTarget": []
     },
     "1:22": {
       "sourceText": "γίνεσθε δὲ ποιηταὶ λόγου, καὶ μὴ ἀκροαταὶ μόνον παραλογιζόμενοι ἑαυτούς.",

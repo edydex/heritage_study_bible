@@ -1478,6 +1478,29 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "от",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπί \"against (her)\" is rendered \"от (нее)\"."
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "нее",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1487,18 +1510,6 @@
             4
           ],
           "reason": "Actual opening connective and the modal conditional particle have no independent Russian counterparts."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "Actual ἐπί marks the person against or in relation to whom the act occurs. Installed Russian has от нее here."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "Actual feminine accusative goes with ἐπί in the relation to the preceding woman. Installed Russian gives a genitive after от."
         },
         {
           "tokens": [
@@ -1527,11 +1538,6 @@
           "text": "тот",
           "occurrence": 0,
           "reason": "Russian supplies the consequent subject."
-        },
-        {
-          "text": "от нее",
-          "occurrence": 0,
-          "reason": "Installed Russian relation differs from the actual ἐπί with an accusative."
         }
       ]
     },
@@ -1754,15 +1760,15 @@
         },
         {
           "sourceTokens": [
-            11
+            10
           ],
           "targetPhrases": [
             {
-              "text": "приносящих",
+              "text": "не допускали",
               "occurrence": 0
             }
           ],
-          "note": "Actual dative pronoun resumes the bringers, named by a participle in Russian and printed TR."
+          "note": "ἐπετίμησαν \"rebuked\" is rendered \"не допускали\" \"would not let (them come)\", as ἐπετίμησαν → возбраняли in Matt 19:13."
         }
       ],
       "unmappedSource": [
@@ -1774,9 +1780,9 @@
         },
         {
           "tokens": [
-            10
+            11
           ],
-          "reason": "Actual finite predicate gives rebuking. Russian describes refusal of access."
+          "reason": "N1904 has the pronoun αὐτοῖς \"them\"; Russian приносящих follows printed TR τοῖς προσφέρουσι (KJV \"rebuked those that brought them\")."
         },
         {
           "tokens": [
@@ -1802,9 +1808,9 @@
           "reason": "Russian gives the object of touch by preposition. Actual Greek has a bare genitive."
         },
         {
-          "text": "не допускали",
+          "text": "приносящих",
           "occurrence": 0,
-          "reason": "Russian names a prevention action. Actual Greek gives rebuking."
+          "reason": "Russian names the bringers as printed TR τοῖς προσφέρουσι does, where N1904 has the pronoun αὐτοῖς."
         }
       ]
     },
@@ -4970,17 +4976,6 @@
       "groups": [
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "не",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -5253,15 +5248,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "и не",
+              "occurrence": 0
+            }
+          ],
+          "note": "After \"no one who has left\", ἐὰν μή \"unless (he receives)\" is rendered \"и не (получил бы)\" \"and would not receive\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual conditional marker introduces the exception after the preceding no-one phrase. Russian carries it through the coordinated negative."
-        },
         {
           "tokens": [
             6,
@@ -5272,11 +5274,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "и",
-          "occurrence": 0,
-          "reason": "Russian coordinates leaving with the not-receiving expression. Actual Greek gives a negative conditional."
-        },
         {
           "text": "и отцов",
           "occurrence": 0,
@@ -5649,7 +5646,7 @@
                   "occurrence": 0
                 }
               ],
-              "note": "Select the actual going-ahead predicate."
+              "note": "The participle προάγων \"going ahead\" carries the meaning; ἦν is its auxiliary."
             }
           ]
         }
@@ -5699,7 +5696,7 @@
         {
           "text": "и",
           "occurrence": 0,
-          "reason": "Russian coordinates the afraid clause explicitly."
+          "reason": "Russian и matches printed TR καὶ ἀκολουθοῦντες (KJV \"and as they followed\"), where N1904 has οἱ δὲ ἀκολουθοῦντες."
         },
         {
           "text": "были",
@@ -6322,15 +6319,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative καί is rendered \"Тогда\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "Actual introductory conjunction is recast as a time transition."
-        },
         {
           "tokens": [
             10,
@@ -6347,11 +6350,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian supplies a time transition."
-        },
         {
           "text": "к",
           "occurrence": 0,
@@ -8839,6 +8837,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "заставляли",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπετίμων \"rebuked, sternly told (him to be silent)\" is rendered \"заставляли (молчать)\" \"tried to make (him be silent)\"."
         }
       ],
       "unmappedSource": [
@@ -8850,18 +8860,12 @@
         },
         {
           "tokens": [
-            1,
             4
           ],
-          "reason": "Actual rebuking introduces the speaking-restraint clause. Russian has an explicit coercing verb with the mute infinitive."
+          "reason": "ἵνα with the subjunctive is rendered by the infinitive молчать, with no separate Russian word."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "заставляли",
-          "occurrence": 0,
-          "reason": "Russian gives a coercing action. Actual ἐπετίμων gives rebuke."
-        },
         {
           "text": "стал",
           "occurrence": 0,

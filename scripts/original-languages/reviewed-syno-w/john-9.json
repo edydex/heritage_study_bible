@@ -1234,14 +1234,27 @@
         },
         {
           "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "он",
+              "occurrence": 0
+            }
+          ],
+          "note": "αὐτόν \"him\", the object of seeing, becomes the subject он of the clause \"that he was blind\"."
+        },
+        {
+          "sourceTokens": [
             14
           ],
           "targetPhrases": [
             {
-              "text": "тот",
+              "text": "это",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "οὗτος \"this (man)\", the subject, is rendered это, as in Acts 9:21."
         },
         {
           "sourceTokens": [
@@ -1292,12 +1305,6 @@
       "unmappedSource": [
         {
           "tokens": [
-            6
-          ],
-          "reason": "Actual has the man as the overt object of seeing. Russian gives the subject explicitly in the subordinate clause instead."
-        },
-        {
-          "tokens": [
             10
           ],
           "reason": "Actual describes him as a beggar in the recollection. Printed TR uses the adjective blind there."
@@ -1330,17 +1337,12 @@
           "reason": "Russian expresses this grammatical constituent separately. There is no separately printed counterpart at this position."
         },
         {
-          "text": "он",
+          "text": "тот",
           "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately. There is no separately printed counterpart at this position."
+          "reason": "Russian supplies тот as the head of the relative \"который сидел\"."
         },
         {
           "text": "ли",
-          "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately. There is no separately printed counterpart at this position."
-        },
-        {
-          "text": "это",
           "occurrence": 0,
           "reason": "Russian expresses this grammatical constituent separately. There is no separately printed counterpart at this position."
         }
@@ -1467,7 +1469,7 @@
             7,
             8
           ],
-          "reason": "Actual explicitly gives a negative correction followed by but inside the second speech. Russian gives a contrast between the speakers."
+          "reason": "N1904's correction Οὐχί, ἀλλά has no Russian counterpart; Russian follows TR, which reads ἄλλοι δὲ ὅτι here."
         }
       ],
       "unmappedTarget": [
@@ -1484,7 +1486,7 @@
         {
           "text": "а",
           "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately. There is no separately printed counterpart at this position."
+          "reason": "Russian follows TR δέ (ἄλλοι δὲ ὅτι), which N1904 lacks."
         },
         {
           "text": "на",
@@ -1968,23 +1970,29 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Тогда",
+              "occurrence": 0
+            }
+          ],
+          "note": "Narrative καί is rendered \"then\"; printed TR reads εἶπον οὖν here, a connective with the same function."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            0,
             4
           ],
           "reason": "The written Greek constituent is implicit in the corresponding Russian construction."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Тогда",
-          "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately. There is no separately printed counterpart at this position."
-        },
         {
           "text": "Он",
           "occurrence": 1,
@@ -5591,6 +5599,18 @@
             }
           ],
           "note": "Actual third-person copula supplies the subject in the origin question. Russian writes it with zero copula."
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "а",
+              "occurrence": 0
+            }
+          ],
+          "note": "The καί \"and yet\" before the healing clause is rendered by the adversative а."
         }
       ],
       "unmappedSource": [
@@ -5599,10 +5619,9 @@
             3,
             6,
             8,
-            11,
-            18
+            11
           ],
-          "reason": "Actual coordinates the two speech predicates, gives a location of the surprising fact with a preposition, has an inference particle and a copula, and adds the last clause with an additive. Russian transposes these relations into its response frame and contrast."
+          "reason": "Actual coordinates the two speech predicates, gives a location of the surprising fact with a preposition, and has an explanatory particle and a copula; Russian recasts these in its answer frame with a zero copula."
         },
         {
           "tokens": [
@@ -5621,11 +5640,6 @@
         },
         {
           "text": "и",
-          "occurrence": 0,
-          "reason": "Russian expresses this grammatical constituent separately. There is no separately printed counterpart at this position."
-        },
-        {
-          "text": "а",
           "occurrence": 0,
           "reason": "Russian expresses this grammatical constituent separately. There is no separately printed counterpart at this position."
         },
@@ -7082,15 +7096,21 @@
               "note": "Actual seeing participle in the negative construction."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "а",
+              "occurrence": 0
+            }
+          ],
+          "note": "Additive καί joining the two outcomes is rendered contrastively by а."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "Actual coordinates the two outcomes with an additive. Russian gives a contrast between them."
-        },
         {
           "tokens": [
             2,
@@ -7101,13 +7121,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "а",
-          "occurrence": 0,
-          "reason": "Russian uses a contrastive connector for the second outcome. Actual uses additive καί."
-        }
-      ]
+      "unmappedTarget": []
     },
     "9:40": {
       "sourceText": "ἤκουσαν ἐκ τῶν Φαρισαίων ταῦτα οἱ μετ’ αὐτοῦ ὄντες, καὶ εἶπαν αὐτῷ Μὴ καὶ ἡμεῖς τυφλοί ἐσμεν;",
@@ -7475,15 +7489,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "как",
+              "occurrence": 0
+            }
+          ],
+          "note": "Logical νῦν (\"as it is\") after the unreal condition is rendered causally \"как\" (\"since\")."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "Actual introduces the contrast with the explicit time adverb now. Russian gives a causal connector."
-        },
         {
           "tokens": [
             2,
@@ -7493,11 +7513,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "как",
-          "occurrence": 0,
-          "reason": "Russian supplies the causal connector with saying. Actual has the time adverb now."
-        },
         {
           "text": "бы",
           "occurrence": 0,

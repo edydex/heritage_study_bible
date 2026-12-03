@@ -868,15 +868,21 @@
               "note": "Actual part noun gives the level of detail."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "нужно",
+              "occurrence": 0
+            }
+          ],
+          "note": "Impersonal οὐκ ἔστιν \"it is not possible (to speak)\" is rendered \"it is not needed\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "Actual copula with its negation concerns what is possible or appropriate to say here. Russian states absence of need."
-        },
         {
           "tokens": [
             6
@@ -884,13 +890,7 @@
           "reason": "These printed articles have no separately expressed determiner in the corresponding Russian constructions."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "нужно",
-          "occurrence": 0,
-          "reason": "Russian uses a distinct necessity predicate. Actual Greek has a negative existential with the speaking infinitive."
-        }
-      ]
+      "unmappedTarget": []
     },
     "9:6": {
       "sourceText": "Τούτων δὲ οὕτως κατεσκευασμένων εἰς μὲν τὴν πρώτην σκηνὴν διὰ παντὸς εἰσίασιν οἱ ἱερεῖς τὰς λατρείας ἐπιτελοῦντες,",
@@ -1414,15 +1414,21 @@
               "note": "Actual standing noun supplies the Russian predicate."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "доколе",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἔτι \"still\" in the genitive absolute \"while the first tent still has standing\" is rendered by the conjunction доколе \"as long as\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "A distinct actual ἔτι qualifies the continued standing. Russian conveys that duration with a subordinate clause."
-        },
         {
           "tokens": [
             2,
@@ -1444,11 +1450,6 @@
           "text": "во",
           "occurrence": 0,
           "reason": "Russian uses a goal preposition. Actual holy-place expression is genitive with way."
-        },
-        {
-          "text": "доколе",
-          "occurrence": 0,
-          "reason": "Russian introduces the continued-standing frame by a temporal conjunction. Actual Greek uses a genitive participial construction."
         }
       ]
     },
@@ -1604,6 +1605,30 @@
             }
           ],
           "note": "The actual active participle denotes the worshiper engaged in cultic service and can describe presenting offerings here. Russian uses the offering action for that worshiper."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 0
+            }
+          ],
+          "note": "κατά \"during/according to\" is rendered \"в\"."
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "в",
+              "occurrence": 1
+            }
+          ],
+          "note": "κατά \"as to (conscience)\" is rendered \"в (совести)\"."
         }
       ],
       "unmappedSource": [
@@ -1612,12 +1637,6 @@
             2
           ],
           "reason": "Actual εἰς relates the illustration to the present time. Russian expresses a genitive relation."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual κατά gives according to the following feminine relative. Russian locates the offerings in the time."
         },
         {
           "tokens": [
@@ -1630,12 +1649,6 @@
             10
           ],
           "reason": "Actual τε combines with καί. Russian uses a single coordinator."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "Actual κατά marks conscience as the respect in which perfection is at issue. Russian uses в."
         },
         {
           "tokens": [
@@ -1653,14 +1666,9 @@
           "reason": "Russian supplies a copula to the actual nominal statement."
         },
         {
-          "text": "в которое",
+          "text": "которое",
           "occurrence": 0,
-          "reason": "Russian takes time as the explicit antecedent. Actual καθ’ ἣν is feminine, with a different syntactic relation."
-        },
-        {
-          "text": "в",
-          "occurrence": 1,
-          "reason": "Russian expresses the respect of conscience with в. Actual Greek has κατά with accusative."
+          "reason": "Russian takes время as the antecedent, following the Textus Receptus here; N1904 feminine ἥν refers to the parable."
         }
       ]
     },
@@ -2028,6 +2036,18 @@
               "note": "Actual handmade adjective is negated within the group."
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "с",
+              "occurrence": 0
+            }
+          ],
+          "note": "διά \"through\" the greater tent is rendered \"with\" it."
         }
       ],
       "unmappedSource": [
@@ -2036,12 +2056,6 @@
             5
           ],
           "reason": "Actual aorist participle names good things that have come. Printed TR instead has the prospective participle underlying Russian future wording."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Actual διά gives movement through or by means of the tent. Russian accompanies the arrival with a with-phrase."
         },
         {
           "tokens": [
@@ -2057,11 +2071,6 @@
           "text": "будущих",
           "occurrence": 0,
           "reason": "Russian and printed TR describe future good things. Actual N1904 uses the aorist of becoming."
-        },
-        {
-          "text": "с",
-          "occurrence": 0,
-          "reason": "Russian states the tent in a comitative phrase. Actual Greek has διά."
         }
       ]
     },
@@ -2234,16 +2243,32 @@
             }
           ],
           "note": "Actual aorist middle participle of obtaining or finding becomes a coordinated Russian finite predicate."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "с",
+              "occurrence": 0
+            }
+          ],
+          "note": "Instrumental διά \"by means of\" blood is rendered \"with\" blood."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "со",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1,
-            6
-          ],
-          "reason": "Both actual διά phrases express means of entering. Russian uses two comitative phrases with blood."
-        },
         {
           "tokens": [
             8,
@@ -2253,16 +2278,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "с",
-          "occurrence": 0,
-          "reason": "Russian introduces the first blood expression with с. Actual Greek uses διά."
-        },
-        {
-          "text": "со",
-          "occurrence": 0,
-          "reason": "Russian introduces the second blood expression with со. Actual Greek repeats διά."
-        },
         {
           "text": "и",
           "occurrence": 1,
@@ -3227,15 +3242,21 @@
             }
           ],
           "note": "Actual finite of having force is expressed with a Russian light verb and force noun."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "после",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐπί \"in the case of\" the dead is rendered temporally, \"after\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Actual ἐπί describes validity in the case of the dead. Russian gives the temporal relation after the dead."
-        },
         {
           "tokens": [
             5
@@ -3256,11 +3277,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "после",
-          "occurrence": 0,
-          "reason": "Russian makes the relation temporal. Actual ἐπί marks the case in which it is valid."
-        },
         {
           "text": "оно",
           "occurrence": 0,

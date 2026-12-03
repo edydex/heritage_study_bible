@@ -1173,16 +1173,22 @@
             }
           ],
           "note": "Actual being participle is an overt Russian subject and copula."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             1,
             2
           ],
-          "reason": "Actual contrast-leading and explanatory particles introduce the preceding comparison. Russian opens inferentially."
-        },
+          "targetPhrases": [
+            {
+              "text": "Итак",
+              "occurrence": 0
+            }
+          ],
+          "note": "The explanatory μὲν γάρ is rendered inferentially \"therefore\"."
+        }
+      ],
+      "unmappedSource": [
         {
           "tokens": [
             6,
@@ -1192,11 +1198,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Итак",
-          "occurrence": 0,
-          "reason": "Russian uses an inferential opener. Actual Greek begins with the man and particles."
-        },
         {
           "text": "потому что",
           "occurrence": 0,
@@ -3092,7 +3093,7 @@
                   "occurrence": 0
                 }
               ],
-              "note": "Select the actual second-person pronoun."
+              "note": "The pronoun ὑμῶν of the genitive absolute is rendered by вы."
             }
           ]
         },
@@ -3253,6 +3254,18 @@
             }
           ],
           "note": "Actual hunger predicate becomes a Russian copular expression."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "так что",
+              "occurrence": 0
+            }
+          ],
+          "note": "καί introducing the consequence is rendered as result \"so that\"."
         }
       ],
       "unmappedSource": [
@@ -3261,12 +3274,6 @@
             6
           ],
           "reason": "Actual ἐν frames the infinitival eating activity. Russian attaches eating directly."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "Actual additive καί links the contrasting consequences; Russian uses a result relation."
         },
         {
           "tokens": [
@@ -3282,13 +3289,7 @@
           "reason": "These printed Greek articles are unexpressed in the local Russian noun, modifier or infinitive phrases."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "так что",
-          "occurrence": 0,
-          "reason": "Russian gives the consequence an overt result connector."
-        }
-      ]
+      "unmappedTarget": []
     },
     "11:22": {
       "sourceText": "μὴ γὰρ οἰκίας οὐκ ἔχετε εἰς τὸ ἐσθίειν καὶ πίνειν; ἢ τῆς ἐκκλησίας τοῦ Θεοῦ καταφρονεῖτε, καὶ καταισχύνετε τοὺς μὴ ἔχοντας; τί εἴπω ὑμῖν; ἐπαινέσω ὑμᾶς; ἐν τούτῳ οὐκ ἐπαινῶ.",
@@ -5136,23 +5137,22 @@
             }
           ],
           "note": "Actual causal demonstrative becomes one Russian adverb."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             2
           ],
-          "reason": "Actual in locates the many among the audience. Russian gives a partitive from."
+          "targetPhrases": [
+            {
+              "text": "из",
+              "occurrence": 0
+            }
+          ],
+          "note": "ἐν \"among\" is rendered partitively."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "из",
-          "occurrence": 0,
-          "reason": "Russian gives partitive relation to the audience. Greek uses in."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "11:31": {
       "sourceText": "εἰ δὲ ἑαυτοὺς διεκρίνομεν, οὐκ ἂν ἐκρινόμεθα·",
