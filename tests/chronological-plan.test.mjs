@@ -1,12 +1,48 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
+import {
+  getFirstIncompleteItem,
+  getReadingItems,
+  isPlanDayComplete,
+  markPlanItemComplete,
+  markThroughPlanDay,
+  setPlanDayComplete,
+} from '../src/services/readingPlanProgress.js'
 
 const planUrl = new URL('../public/data/reading-plans/chronological-bible.json', import.meta.url)
 
 async function loadPlan() {
   return JSON.parse(await readFile(planUrl, 'utf8'))
 }
+
+test('the Apocrypha table sits between Malachi and Luke without affecting day completion', async () => {
+  const plan = await loadPlan()
+  const afterMalachi = plan.readings.findIndex(reading => reading.passages.includes('Malachi 1-4')) + 1
+  const lastOldTestamentItem = getReadingItems(plan.readings[afterMalachi - 1]).at(-1)
+  const firstNewTestamentDay = plan.readings[afterMalachi]
+  const [note, firstChapter] = getReadingItems(firstNewTestamentDay)
+
+  assert.equal(lastOldTestamentItem.label, 'Malachi 4')
+  assert.equal(firstNewTestamentDay.day, 287)
+  assert.equal(note.id, 'note-between-the-testaments')
+  assert.equal(note.toolId, 'apocrypha')
+  assert.equal(note.table.rows.length, 2)
+  assert.equal(firstChapter.label, 'Luke 1')
+  assert.equal(plan.totalDays, 365)
+  assert.equal(plan.totalChapters, 1189)
+
+  assert.equal(getFirstIncompleteItem(firstNewTestamentDay, {}).id, note.id)
+  const progress = setPlanDayComplete({}, firstNewTestamentDay)
+  assert.ok(isPlanDayComplete(progress, firstNewTestamentDay))
+  assert.equal(getFirstIncompleteItem(firstNewTestamentDay, progress), null)
+  assert.deepEqual(progress.completedItems[287], ['chapter-luke-1', 'chapter-luke-2'])
+  assert.deepEqual(markThroughPlanDay({}, plan, 287).completedItems[287], progress.completedItems[287])
+
+  const noteRead = markPlanItemComplete({}, firstNewTestamentDay, note.id)
+  assert.deepEqual(markThroughPlanDay(noteRead, plan, 287).completedItems[287], [note.id, ...progress.completedItems[287]])
+  assert.deepEqual(setPlanDayComplete(noteRead, firstNewTestamentDay, false).completedItems[287], [note.id])
+})
 
 test('Egypt historical comparisons retain unknown dates and resolve their Scripture and historical sources', async () => {
   const plan = await loadPlan()

@@ -7,6 +7,7 @@
 
 ## Done
 
+- The Parallel Bible now shows Hebrew Psalm titles in verse 0, explains differing chapter numbering from the installed source references, and keeps original references on the verse-number tooltip and in Word Study. The localized Psalm headers show Synodal or Ukrainian chapter numbers. The installed Hebrew files already provide the title text and its Word Study anchors.
 - 2026-12-03. Integrated the exact SYNO-W update `17ed40ad` and the Hebrew UXLC, variant and BSB-footnote batch `358e1cac` on PR #59. The reader now credits UXLC 2.6 and OSHB, places Hebrew variant controls at the reviewed source words, and shows BSB notes at the supplied offsets or verse ends. The existing Psalm superscriptions carry the 36 title notes.
 - Reproduced all 1,242 OSHB anchor coordinates from the pinned OSHB XML and checked them against the installed Hebrew text and concordance. Reviewed Hebrew variants, note-only references, preferred-reading counts, and BSB note offsets pass integrity tests. To rebuild the reader's anchor index with the pinned source checkout, run `python3 -B scripts/buildHebrewVariantAnchors.py --oshb /path/to/morphhb`.
 - SYNO-W review covered 794 changed rows against the installed Greek and Russian text. The semantic sample covered 80 verses (10.1%) and both changed moved-reference verses. Checked 388 changed Greek source-note spans and their reasons, 146 changed target-note spans, and 40 external anchors across the changed rows. Reader findings are below.
@@ -97,6 +98,7 @@
 
 ## Requests
 
+- Please verify the existing `Ps.12.6=Ps.13.5-Ps.12.6` entry in `scripts/bible-sources/Synodal.properties`. The English range crosses Psalm numbers in reverse. The chapter header follows the established Psalm numbering, independently of this verse-level entry.
 - Please record the corrected Synodal file path in `AGREEMENT.md` on your branch.
 - Please keep the five-edition verifier's generated files in temporary output directories. A normal `build-lsv-links.py` run replaces BSB output as well as LSV output.
 - No shared engine changes requested.

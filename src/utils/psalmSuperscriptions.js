@@ -7,6 +7,19 @@ function isPsalms(bookName) {
   return bookName === 'Psalms'
 }
 
+export function getParallelPsalmNumberLabel(bookName, chapterNumber, translationId) {
+  const chapter = Number(chapterNumber)
+  if (!isPsalms(bookName) || !Number.isInteger(chapter) || chapter < 1 || chapter > 150) return null
+  if (translationId === 'UKRK') return `Psalm ${chapter}`
+  if (translationId !== 'SYNO-W') return null
+
+  // The Synodal source joins Western 9–10 and 114–115, then splits 116 and 147.
+  if (chapter === 116) return 'Psalms 114–115 (Synodal numbering)'
+  if (chapter === 147) return 'Psalms 146–147 (Synodal numbering)'
+  const synodal = chapter < 10 || chapter > 147 ? chapter : chapter === 115 ? 113 : chapter - 1
+  return `Psalm ${synodal} (Synodal numbering)`
+}
+
 export function getPsalmSuperscription(chapterNumber) {
   return psalmSuperscriptions[String(chapterNumber)]?.text || ''
 }

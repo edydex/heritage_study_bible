@@ -91,6 +91,24 @@ const sourceNotes = [
     rightsNote: 'Public-domain-era source; used as a historical guide.',
   },
   {
+    id: 'westminster_scripture_canon',
+    title: 'Westminster Confession of Faith, chapter 1',
+    use: 'The Protestant canon and the status of the Apocrypha in the Reformed tradition.',
+    url: 'https://opc.org/wcf.html',
+  },
+  {
+    id: 'catholic_scripture_canon',
+    title: 'Catechism of the Catholic Church, §120',
+    use: 'The Catholic list of Old Testament books.',
+    url: 'https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.html',
+  },
+  {
+    id: 'maccabees_temple_rededication',
+    title: '1 Maccabees 4',
+    use: 'The recovery and rededication of the temple in Jerusalem.',
+    url: 'https://bible.usccb.org/bible/1maccabees/4',
+  },
+  {
     id: 'web_word_counts',
     title: 'Archived World English Bible generator source',
     use: 'Approximate word and character counts for generating balanced daily readings.',
@@ -116,6 +134,25 @@ function note(id, title, text, sources = []) {
     ...(chronologicalTimelineAids[id] ? { timeline: chronologicalTimelineAids[id] } : {}),
     ...(prophecyHistoricalContext[id] ? { prophecyContext: prophecyHistoricalContext[id] } : {}),
   }
+}
+
+const betweenTestaments = {
+  ...note(
+    'between-the-testaments',
+    'Between the Testaments',
+    'The Apocrypha includes Jewish histories, stories, and wisdom writings that help explain the world of the New Testament. This plan treats them as background reading because it follows the Protestant Old Testament, which has the same books as the Hebrew Bible. Catholic and other Christian traditions include some of these writings in their Old Testament canon.',
+    ['westminster_scripture_canon', 'catholic_scripture_canon', 'maccabees_temple_rededication'],
+  ),
+  optional: true,
+  toolId: 'apocrypha',
+  table: {
+    caption: 'A short guide to the Apocrypha',
+    columns: ['Where to start', 'What it adds'],
+    rows: [
+      ['I Maccabees 1–4', 'Greek rule in Judea, the Maccabean revolt, and the rededication of the Jerusalem temple remembered at Hanukkah.'],
+      ['Sirach 2 and 6', 'Examples of Jewish wisdom on enduring trials, choosing friends, and learning from others.'],
+    ],
+  },
 }
 
 const readingRhythmPsalmSprinkles = [
@@ -962,17 +999,7 @@ function toReadingItems(dayItems) {
   for (const item of dayItems) {
     if (item.type === 'note') {
       flushChapters()
-      items.push({
-        type: 'note',
-        id: item.id,
-        title: item.title,
-        text: item.text,
-        sources: item.sources || [],
-        sourceLabels: (item.sources || []).map(source => sourceTitleById.get(source) || source),
-        sourceLinks: (item.sources || []).map(source => sourceLinkById.get(source)).filter(Boolean),
-        ...(item.timeline ? { timeline: item.timeline } : {}),
-        ...(item.prophecyContext ? { prophecyContext: item.prophecyContext } : {}),
-      })
+      items.push(toNoteReadingItem(item))
       continue
     }
     pendingChapters.push(item)
@@ -993,6 +1020,9 @@ function toNoteReadingItem(noteItem) {
     sourceLinks: (noteItem.sources || []).map(source => sourceLinkById.get(source)).filter(Boolean),
     ...(noteItem.timeline ? { timeline: noteItem.timeline } : {}),
     ...(noteItem.prophecyContext ? { prophecyContext: noteItem.prophecyContext } : {}),
+    ...(noteItem.optional ? { optional: true } : {}),
+    ...(noteItem.table ? { table: noteItem.table } : {}),
+    ...(noteItem.toolId ? { toolId: noteItem.toolId } : {}),
   }
 }
 
@@ -1265,6 +1295,10 @@ const chapterItems = chronologyItems.filter(item => item.type === 'chapter')
 const baseCharacters = chapterItems.reduce((sum, chapter) => sum + chapter.characterCount, 0)
 const { readings } = generateReadings(chronologyItems, baseCharacters)
 appendReadingRhythmPsalms(readings, chapterMetrics)
+// Place the optional context after partitioning so existing reading days stay stable.
+const firstGospelDay = readings.find(reading => reading.periods.includes('gospels'))
+firstGospelDay.items.unshift(toNoteReadingItem(betweenTestaments))
+firstGospelDay.sources = [...new Set([...firstGospelDay.sources, ...betweenTestaments.sources])]
 const totalChapters = validateReadingChapterCoverage(readings)
 const totalWords = readings.reduce((sum, reading) => sum + reading.wordCount, 0)
 const totalCharacters = readings.reduce((sum, reading) => sum + reading.characterCount, 0)

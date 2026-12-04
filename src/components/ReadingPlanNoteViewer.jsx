@@ -1,7 +1,7 @@
 import ReaderSettings from './ReaderSettings'
 import { useReaderTextSize } from './ReaderTextSize'
 import { useEffect, useMemo, useState } from 'react'
-import { useNavigate, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams } from 'react-router-dom'
 import { RESOURCE_CATEGORIES } from '../data/resources'
 import ChronologyTimeline from './ChronologyTimeline'
 import ProphecyHistoricalContext from './ProphecyHistoricalContext'
@@ -121,6 +121,9 @@ function ReadingPlanNoteViewer() {
   const done = noteItem ? isPlanItemComplete(progressState, reading.day, noteItem.id) : false
   const sourceItems = useMemo(() => getPlanNoteSources(noteItem), [noteItem])
   const usesSituationalTimeline = noteItem?.timeline?.presentation === 'situational'
+  const table = noteItem?.table
+  const resourceCategory = RESOURCE_CATEGORIES.find(category => category.id === 'tools')
+  const resource = resourceCategory?.items.find(item => item.id === noteItem?.toolId)
 
   useEffect(() => {
     if (!reading || !noteItem) return
@@ -239,7 +242,7 @@ function ReadingPlanNoteViewer() {
               {!usesSituationalTimeline && (
                 <>
                   <p className="text-xs uppercase font-semibold text-amber-700 dark:text-amber-300">
-                    Chronology Note
+                    {noteItem.optional ? 'Optional Plan Note' : 'Chronology Note'}
                   </p>
                   <h2 className="mt-2 text-2xl font-bold text-gray-950 dark:text-gray-100">
                     {noteItem.label}
@@ -248,6 +251,41 @@ function ReadingPlanNoteViewer() {
                     {noteItem.note}
                   </p>
                 </>
+              )}
+
+              {table && (
+                <table className="mt-5 w-full table-auto border-collapse text-left leading-relaxed text-gray-700 dark:text-gray-200">
+                  <caption className="mb-2 text-left font-semibold text-gray-950 dark:text-gray-100">
+                    {table.caption}
+                  </caption>
+                  <thead className="bg-gray-100 dark:bg-gray-900">
+                    <tr>
+                      {table.columns.map(column => <th key={column} scope="col" className="p-2">{column}</th>)}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {table.rows.map(([reading, description]) => (
+                      <tr key={reading} className="border-b border-gray-200 align-top dark:border-gray-700">
+                        <th scope="row" className="p-2 font-medium">{reading}</th>
+                        <td className="p-2">{description}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              )}
+
+              {resource && (
+                <div className="mt-5">
+                  <Link
+                    to={`/resources/tools/${resource.id}`}
+                    className="font-semibold text-primary underline underline-offset-2 dark:text-blue-300"
+                  >
+                    Open {resource.title}
+                  </Link>
+                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-300">
+                    Resources → {resourceCategory.title} → {resource.title}
+                  </p>
+                </div>
               )}
 
               <ChronologyTimeline
