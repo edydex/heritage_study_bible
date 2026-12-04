@@ -5,8 +5,6 @@ const readers = [
   ['book', '/resources/books/martyrdom-of-polycarp-lake', '[data-book-paragraph="0"]'],
   ['confession', '/resources/confessions/apostles-creed', '.confession-body p'],
   ['Apocrypha', '/resources/tools/apocrypha', '.verse-text'],
-  ['hymns', '/resources/tools/hymns', 'p.whitespace-pre-line'],
-  ['song', '/resources/songs/before-the-throne', '.song-lyrics p'],
   ['transcript', '/transcript/ortlund-revelation', 'article > p'],
   ['plan note', '/resources/reading-plans/chronological-bible/note/45/note-undated-psalms-covenant-sprinkle', '.reader-note > p.leading-relaxed'],
 ]

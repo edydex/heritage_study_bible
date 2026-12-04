@@ -49,12 +49,41 @@ test('manifest and catalogs resolve relative static URLs', () => {
 test('unsupported or duplicate catalog records are rejected', () => {
   assert.throws(() => validateContentCatalog({
     schemaVersion: 2,
-    contentType: 'songs',
+    contentType: 'books',
     items: [
       { id: 'same', title: 'One', content: { url: 'one.md' } },
       { id: 'same', title: 'Two', content: { url: 'two.md' } },
     ],
-  }, 'songs', 'https://church.example/catalogs/songs.json'), /repeats item id/)
+  }, 'books', 'https://church.example/catalogs/books.json'), /repeats item id/)
+})
+
+test('a server that still lists songs is accepted with the songs catalog ignored', () => {
+  const manifestUrl = 'https://church.example/heritage-content.json'
+  const listed = validateContentServerManifest({
+    schemaVersion: 2,
+    kind: 'heritage-content-server',
+    id: 'example-church',
+    name: 'Example Church',
+    catalogs: { songs: '/catalogs/songs', hymns: '/catalogs/hymns', books: '/catalogs/books' },
+  }, manifestUrl)
+  assert.deepEqual(listed.catalogs, { books: 'https://church.example/catalogs/books' })
+
+  const songsOnly = validateContentServerManifest({
+    schemaVersion: 2,
+    kind: 'heritage-content-server',
+    id: 'songs-only',
+    name: 'Songs Only',
+    catalogs: { songs: '/catalogs/songs' },
+  }, manifestUrl)
+  assert.deepEqual(songsOnly.catalogs, {})
+
+  assert.throws(() => validateContentServerManifest({
+    schemaVersion: 2,
+    kind: 'heritage-content-server',
+    id: 'nothing',
+    name: 'Nothing',
+    catalogs: { unknown: '/catalogs/unknown' },
+  }, manifestUrl), /does not publish a supported catalog/)
 })
 
 test('an exact public sermon marker supports a publication-only content server', () => {

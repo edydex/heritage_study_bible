@@ -148,11 +148,9 @@ test('checking a Community uses a simple GET without forcing a CORS preflight', 
         kind: 'heritage-content-server',
         id: 'test-church',
         name: 'Test Church',
+        // A church server may still list songs; Heritage neither fetches nor rejects it.
         catalogs: { songs: '/catalogs/songs' },
       })
-    }
-    if (String(url).endsWith('/catalogs/songs')) {
-      return Response.json({ schemaVersion: 2, contentType: 'songs', items: [] })
     }
     return Response.json({ error: 'Unexpected URL' }, { status: 404 })
   }
@@ -164,6 +162,7 @@ test('checking a Community uses a simple GET without forcing a CORS preflight', 
     assert.ok(discovery)
     assert.equal(discovery.options.method, undefined)
     assert.deepEqual(discovery.options.headers, {})
+    assert.equal(requests.some(request => request.url.includes('/catalogs/songs')), false)
   } finally {
     globalThis.localStorage = previous.localStorage
     globalThis.window = previous.window
@@ -172,7 +171,7 @@ test('checking a Community uses a simple GET without forcing a CORS preflight', 
   }
 })
 
-test('member sign-in refreshes the public songbook anonymously without leaking its token cross-origin', async () => {
+test('member sign-in ignores a listed songbook and does not leak its token cross-origin', async () => {
   const previous = {
     localStorage: globalThis.localStorage,
     window: globalThis.window,
@@ -222,20 +221,6 @@ test('member sign-in refreshes the public songbook anonymously without leaking i
         },
       })
     }
-    if (value.endsWith('/catalogs/songs')) {
-      return Response.json({
-        schemaVersion: 2,
-        contentType: 'songs',
-        items: [{
-          id: 'song-1',
-          title: 'Member Song',
-          content: {
-            url: '/content/songs/song-1',
-            mediaType: 'application/vnd.heritage.song+json',
-          },
-        }],
-      })
-    }
     if (value === 'https://static.example/catalogs/books') {
       return Response.json({ schemaVersion: 2, contentType: 'books', items: [] })
     }
@@ -246,15 +231,14 @@ test('member sign-in refreshes the public songbook anonymously without leaking i
     const { completeCommunitySignIn } = await import('../src/services/communities.js')
     const record = await completeCommunitySignIn('https://community.example', 'one-time-token')
     assert.equal(record.status, 'joined')
-    assert.equal(record.contentPreview.counts.songs, 1)
+    assert.deepEqual(record.contentPreview.counts, { books: 0 })
 
-    const songCatalogRequest = requests.find(request => request.url.endsWith('/catalogs/songs'))
+    assert.equal(requests.some(request => request.url.endsWith('/catalogs/songs')), false)
     const crossOriginRequest = requests.find(request => request.url === 'https://static.example/catalogs/books')
-    assert.equal(songCatalogRequest.authorization, '')
     assert.equal(crossOriginRequest.authorization, '')
 
     const subscriptions = JSON.parse(globalThis.localStorage.getItem('heritage-content-servers-v2'))
-    assert.equal(subscriptions[0].catalogs.songs.items[0].title, 'Member Song')
+    assert.equal(subscriptions[0].catalogs.songs, undefined)
   } finally {
     globalThis.localStorage = previous.localStorage
     globalThis.window = previous.window
@@ -365,7 +349,7 @@ test('saving public resources sends no email and preserves existing membership a
   const preview = {
     manifestUrl: 'https://church.example/.well-known/heritage-community.json',
     manifest: { id: 'church', name: 'Church' },
-    contentPreview: { manifestUrl: 'https://church.example/heritage-content.json', manifest: { id: 'church-content' }, catalogs: { songs: { items: [] } }, counts: { songs: 0 } },
+    contentPreview: { manifestUrl: 'https://church.example/heritage-content.json', manifest: { id: 'church-content' }, catalogs: { books: { items: [] } }, counts: { books: 0 } },
   }
   try {
     const { savePublicCommunity, getCommunities, COMMUNITY_REGISTRY_KEY } = await import('../src/services/communities.js')
@@ -375,13 +359,13 @@ test('saving public resources sends no email and preserves existing membership a
     assert.equal(globalThis.localStorage.getItem('heritage-community-sessions-v1'), null)
     const member = { ...saved, status: 'joined', member: { id: 'member-1' }, syncOnly: false }
     globalThis.localStorage.setItem(COMMUNITY_REGISTRY_KEY, JSON.stringify([member]))
-    const privateCatalog = { ...preview.contentPreview, enabled: false, catalogs: { songs: { items: [{ title: 'Member-only song' }] } } }
+    const privateCatalog = { ...preview.contentPreview, enabled: false, catalogs: { books: { items: [{ title: 'Member-only book' }] } } }
     globalThis.localStorage.setItem('heritage-content-servers-v2', JSON.stringify([privateCatalog]))
     await savePublicCommunity(preview)
     const record = getCommunities()[0]
     assert.equal(record.status, 'joined')
     assert.equal(record.member.id, 'member-1')
-    assert.equal(record.contentPreview.catalogs.songs.items[0].title, 'Member-only song')
+    assert.equal(record.contentPreview.catalogs.books.items[0].title, 'Member-only book')
     assert.equal(JSON.parse(globalThis.localStorage.getItem('heritage-content-servers-v2'))[0].enabled, false)
     await assert.rejects(savePublicCommunity({ ...preview, manifestUrl: 'https://other.example/community.json' }), /different address/)
   } finally { Object.assign(globalThis, previous) }

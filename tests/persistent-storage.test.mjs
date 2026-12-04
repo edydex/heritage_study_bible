@@ -13,16 +13,16 @@ function contentServerRecord(overrides = {}) {
       kind: 'heritage-content-server',
       id: 'example-church',
       name: 'Example Church',
-      catalogs: { songs: 'https://church.example/catalogs/songs.json' },
+      catalogs: { books: 'https://church.example/catalogs/books.json' },
     },
     catalogs: {
-      songs: {
+      books: {
         schemaVersion: 2,
-        contentType: 'songs',
+        contentType: 'books',
         items: [{
-          id: 'doxology',
-          title: 'Doxology',
-          content: { url: 'https://church.example/content/doxology.json', mediaType: 'application/vnd.heritage.song+json' },
+          id: 'confession',
+          title: 'Confession',
+          content: { url: 'https://church.example/content/confession.json', mediaType: 'application/json' },
           unsafeExtra: { script: true },
         }],
       },
@@ -37,14 +37,23 @@ test('backup restore keeps only validated content-server metadata', () => {
   const records = sanitizeContentServerRegistry(JSON.stringify([contentServerRecord()]))
   assert.equal(records.length, 1)
   assert.equal(records[0].manifest.id, 'example-church')
-  assert.equal(records[0].catalogs.songs.items[0].content.url, 'https://church.example/content/doxology.json')
-  assert.equal(records[0].catalogs.songs.items[0].unsafeExtra, undefined)
+  assert.equal(records[0].catalogs.books.items[0].content.url, 'https://church.example/content/confession.json')
+  assert.equal(records[0].catalogs.books.items[0].unsafeExtra, undefined)
   assert.equal(records[0].untrustedRecordData, undefined)
+})
+
+test('backup restore drops a songs catalog saved by an earlier version', () => {
+  const record = contentServerRecord()
+  record.manifest.catalogs.songs = 'https://church.example/catalogs/songs.json'
+  record.catalogs.songs = { schemaVersion: 2, contentType: 'songs', items: [{ id: 'doxology', title: 'Doxology', content: { url: 'https://church.example/content/doxology.json' } }] }
+  const [restored] = sanitizeContentServerRegistry([record])
+  assert.deepEqual(Object.keys(restored.catalogs), ['books'])
+  assert.deepEqual(restored.counts, { books: 1 })
 })
 
 test('backup restore drops content servers with unsafe catalog URLs', () => {
   const record = contentServerRecord()
-  record.catalogs.songs.items[0].content.url = 'javascript:alert(1)'
+  record.catalogs.books.items[0].content.url = 'javascript:alert(1)'
   assert.deepEqual(sanitizeContentServerRegistry([record]), [])
 })
 

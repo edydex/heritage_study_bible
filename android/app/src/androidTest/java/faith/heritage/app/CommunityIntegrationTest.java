@@ -129,7 +129,7 @@ public class CommunityIntegrationTest {
         fail("The rendered Heritage window was hidden or lacked focus: " + heading);
     }
 
-    @Test public void packagedCommunityScreensAndMemberLinkWorkOffline() throws Exception {
+    @Test public void packagedChurchScreensWorkOffline() throws Exception {
         ConnectivityManager connectivity = InstrumentationRegistry.getInstrumentation()
                 .getTargetContext().getSystemService(ConnectivityManager.class);
         long offlineDeadline = System.nanoTime() + TimeUnit.SECONDS.toNanos(45);
@@ -141,9 +141,6 @@ public class CommunityIntegrationTest {
         route("/resources/sermons", "Published Sermons");
         waitFor("document.body.innerText.includes('No published sermon sources are installed')");
         screenshot("sermon-archive");
-        route("/community-song?access=member&server=android-fixture&url=https%3A%2F%2Ffixture.example%2Fcontent%2Fsongs%2Fdemo", "Community sign-in required");
-        assertFalse(evaluate("document.body.innerText").contains("Synthetic private lyrics"));
-        screenshot("member-sign-in");
     }
 
     @Test public void automaticSyncSettingSurvivesRestartAndBibleOpensOffline() throws Exception {

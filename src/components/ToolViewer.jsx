@@ -3,7 +3,6 @@ import { useNavigate, useParams } from 'react-router-dom'
 import { RESOURCE_CATEGORIES } from '../data/resources'
 import MassVerseExportViewer from './MassVerseExportViewer'
 import ApocryphaViewer from './ApocryphaViewer'
-import HymnsViewer from './HymnsViewer'
 import BackupExportViewer from './BackupExportViewer'
 
 function ToolViewer() {
@@ -21,9 +20,6 @@ function ToolViewer() {
   }
   if (itemId === 'apocrypha') {
     return <ApocryphaViewer toolMeta={tool} />
-  }
-  if (itemId === 'hymns') {
-    return <HymnsViewer toolMeta={tool} />
   }
   if (itemId === 'backup-export') {
     return <BackupExportViewer toolMeta={tool} />

@@ -2,23 +2,17 @@ import { describe, expect, it } from 'vitest'
 import { buildHeritageAppUrl, getNativeRouteFromUrl } from './nativeDeepLinks.js'
 
 describe('native Heritage deep links', () => {
-  it('opens an explicit member-only Community song link without changing its content URL', () => {
-    const webUrl = 'https://heritage.faith/#/community-song?access=member&server=church-content&url=https%3A%2F%2Fchurch.example%2Fcontent%2Fsongs%2F42'
-    expect(getNativeRouteFromUrl(webUrl)).toBe(
-      '/community-song?access=member&server=church-content&url=https%3A%2F%2Fchurch.example%2Fcontent%2Fsongs%2F42',
-    )
-    expect(buildHeritageAppUrl(webUrl)).toBe(
-      'faith.heritage.app://community-song?access=member&server=church-content&url=https%3A%2F%2Fchurch.example%2Fcontent%2Fsongs%2F42',
-    )
+  it('opens a church sign-in callback in the app without changing its query', () => {
+    const webUrl = 'https://heritage.faith/#/community/callback?server=https%3A%2F%2Fchurch.example&token=one-time-token'
+    expect(getNativeRouteFromUrl(webUrl)).toBe('/community/callback?server=https%3A%2F%2Fchurch.example&token=one-time-token')
+    expect(buildHeritageAppUrl(webUrl)).toBe('faith.heritage.app://community/callback?server=https%3A%2F%2Fchurch.example&token=one-time-token')
   })
 
-  it('rejects legacy anonymous song routes and member routes carrying extra secrets', () => {
+  it('no longer claims song links, which moved to the libre.church app', () => {
     expect(getNativeRouteFromUrl(
-      'https://heritage.faith/#/community-song?url=https%3A%2F%2Fchurch.example%2Fcontent%2Fsongs%2F42',
+      'https://heritage.faith/#/community-song?access=member&server=church-content&url=https%3A%2F%2Fchurch.example%2Fcontent%2Fsongs%2F42',
     )).toBe('')
-    expect(getNativeRouteFromUrl(
-      'https://heritage.faith/#/community-song?access=member&server=church-content&url=https%3A%2F%2Fchurch.example%2Fcontent%2Fsongs%2F42&token=secret',
-    )).toBe('')
+    expect(buildHeritageAppUrl('faith.heritage.app://community-song?access=member&server=church-content')).toBe('')
   })
 
   it('still rejects unrelated Heritage routes as native app links', () => {

@@ -56,7 +56,6 @@ const ReadingPlanNoteViewer = lazy(() => import('./components/ReadingPlanNoteVie
 const ToolViewer = lazy(() => import('./components/ToolViewer'))
 const ContentServersPage = lazy(() => import('./components/ContentServersPage'))
 const RemoteResourceViewer = lazy(() => import('./components/RemoteResourceViewer'))
-const BuiltInSongViewer = lazy(() => import('./components/BuiltInSongViewer'))
 const PublishedSermonArchivePage = lazy(() => import('./components/PublishedSermonArchivePage'))
 const CommunityCallbackPage = lazy(() => import('./components/CommunityCallbackPage'))
 const SyncSettingsPage = lazy(() => import('./components/SyncSettingsPage'))
@@ -423,8 +422,7 @@ function isReaderRoute(pathname) {
     /^\/[a-z0-9-]+\/\d+/i.test(pathname) ||
     pathname.startsWith('/resources/books/') ||
     pathname.startsWith('/resources/confessions/') ||
-    pathname.startsWith('/resources/tools/apocrypha') ||
-    pathname.startsWith('/resources/tools/hymns')
+    pathname.startsWith('/resources/tools/apocrypha')
   )
 }
 
@@ -713,7 +711,7 @@ function AdvancedSettingsPage({ settings, onSettingsChange, sideButtonScroll, on
             </button>
           </div>
           <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">
-            Church calendar and serving are in the <a href="https://libre.church" target="_blank" rel="noopener noreferrer" className="font-semibold text-primary dark:text-blue-300 underline underline-offset-2">libre.church</a> app.
+            Church calendar, serving and songs are in the <a href="https://libre.church" target="_blank" rel="noopener noreferrer" className="font-semibold text-primary dark:text-blue-300 underline underline-offset-2">libre.church</a> app.
           </p>
         </section>
 
@@ -986,7 +984,7 @@ function AboutPage() {
               It also includes Bible reading plans designed for daily use, with plan-mode navigation, item progress, and space for reflection as you move through each day.
             </p>
             <p>
-              Alongside the Bible, Heritage Study Bible gathers Christian and historically adjacent resources such as confessions, commentaries, books, hymns, and other study tools so Scripture can be read with help from the wider Christian tradition.
+              Alongside the Bible, Heritage Study Bible gathers Christian and historically adjacent resources such as confessions, commentaries, books, and other study tools so Scripture can be read with help from the wider Christian tradition.
             </p>
           </div>
         </section>
@@ -2562,8 +2560,10 @@ function App() {
           <Route path="/resources/reading-plans/:itemId" element={<ReadingPlanViewer />} />
           <Route path="/resources/tools/:itemId" element={<ToolViewer />} />
           <Route path="/resources/content/:contentKey" element={<RemoteResourceViewer />} />
-          <Route path="/community-song" element={<RemoteResourceViewer directSong />} />
-          <Route path="/resources/songs/:itemId" element={<BuiltInSongViewer />} />
+          {/* Songs and hymns moved to the libre.church app; old song links open the Bible. */}
+          <Route path="/community-song" element={<Navigate to="/genesis/1" replace />} />
+          <Route path="/resources/songs/*" element={<Navigate to="/genesis/1" replace />} />
+          <Route path="/resources/tools/hymns" element={<Navigate to="/genesis/1" replace />} />
           <Route path="/resources/sermons/:serverId/:publicId" element={<PublishedSermonArchivePage />} />
           <Route path="/resources/sermons" element={<PublishedSermonArchivePage />} />
           <Route path="/resources/:categoryId" element={<ResourcePage />} />

@@ -16,7 +16,7 @@ globalThis.localStorage = {
 function serverRecord({
   enabled = true,
   publications,
-  catalogs = { songs: '/catalogs/songs.json' },
+  catalogs = { books: '/catalogs/books.json' },
 } = {}) {
   return {
     manifestUrl: 'https://church.example/heritage-content.json',

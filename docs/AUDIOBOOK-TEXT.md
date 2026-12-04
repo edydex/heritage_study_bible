@@ -194,7 +194,7 @@ Sentence ranges were regenerated for all ten books / 384 recordings from the ret
 Reading pages place persisted 12–64px font controls behind the top-right **Settings** gear.
 Bible and resource readers share the same minus, editable size and plus controls;
 resource readers remember one reading size across books, sermons, transcripts,
-confessions, Apocrypha, hymns, songs and plan notes.
+confessions, Apocrypha and plan notes.
 
 Books and published sermons offer **Verse scroll mode** inside the top-right
 **Settings** menu, enabled by default. The choice is remembered across both

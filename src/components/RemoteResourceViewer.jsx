@@ -5,20 +5,9 @@ import {resolveCommunityBookAccess} from '../services/communityBookAccess'
 import {COMMUNITY_SESSION_CHANGE_EVENT} from '../services/communitySessions'
 import { communityBookDownloads } from '../services/communityBookDownloads'
 import { forgetCommunityAudio } from '../services/communityAudio'
-import { normalizeSongSections, parseSongLyrics } from '../../community-server/packages/song-text/index.js'
-import SongLyrics from '../../community-server/packages/song-text/SongLyrics.jsx'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { useNavigate, useParams, useSearchParams } from 'react-router-dom'
-import { resolveCommunitySongMemberAccess } from '../services/communitySongAccess'
+import { useNavigate, useParams } from 'react-router-dom'
 import { getRemoteContentItem } from '../services/contentServers'
-import { getCommunities } from '../services/communities'
-import {
-  buildCommunitySongMemberShareUrl,
-  communitySongMemberItemFromRoute,
-} from '../utils/communitySongLinks'
-import { writeTextToClipboard } from '../utils/verseSelection'
-import SongShareDialog from './SongShareDialog'
-import SongRightsDisclosure from './SongRightsDisclosure'
 
 const REMOTE_CONTENT_CACHE = 'heritage-remote-content-v3'
 const CHECKING_ACCESS = Object.freeze({ status: 'checking', communityName: '' })
@@ -44,7 +33,6 @@ const ASSET_FIELDS = [
   ['files', 'Files'],
   ['media', 'Media'],
   ['uploads', 'Downloads'],
-  ['choirScores', 'Choir scores'],
   ['recordings', 'Recordings'],
   ['attachments', 'Attachments'],
 ]
@@ -140,7 +128,7 @@ function collectAssets(document, baseUrl) {
   return assets
 }
 
-function getMetadata(document, includeRights = true) {
+function getMetadata(document) {
   if (!document || typeof document !== 'object' || Array.isArray(document)) return []
   const entries = []
   const add = (label, value) => {
@@ -158,14 +146,9 @@ function getMetadata(document, includeRights = true) {
   add('Scripture', document.scripture)
   add('Preached', document.preachedAt)
   add('Published', document.publishedYear)
-  add('Key', document.key)
-  add('Tempo', document.tempo)
-  if (includeRights) {
-    add('Rights status', friendlyStatus(document.rightsStatus))
-    add('CCLI song number', document.ccliNumber)
-    add('License', document.license)
-    add('Copyright', document.copyright)
-  }
+  add('Rights status', friendlyStatus(document.rightsStatus))
+  add('License', document.license)
+  add('Copyright', document.copyright)
   return entries
 }
 
@@ -175,31 +158,19 @@ async function parseTextResponse(response, mediaType) {
     : response.text()
 }
 
-async function openRemoteCache(options = {}) {
+// Public resources only. Member books keep their offline copies through
+// communityBookDownloads, never in this cache.
+async function openRemoteCache() {
   if (typeof window === 'undefined' || !('caches' in window)) return null
   try {
-    if (!options.authorization) return await window.caches.open(REMOTE_CONTENT_CACHE)
-    const scope = `${options.authorizationOrigin}\n${options.authorization}`
-    const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(scope))
-    const id = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('')
-    return await window.caches.open(`heritage-member-songs-v1-${id}`)
+    return await window.caches.open(REMOTE_CONTENT_CACHE)
   } catch { return null }
 }
 
-async function fetchRemote(url, options = {}) {
-  const headers = {}
-  if (
-    options.authorization
-    && options.authorizationOrigin
-    && new URL(url).origin === options.authorizationOrigin
-  ) {
-    headers.Authorization = options.authorization
-  }
+async function fetchRemote(url) {
   const response = await fetch(url, {
     cache: 'no-store',
     credentials: 'omit',
-    headers,
-    redirect: options.authorization ? 'error' : 'follow',
     referrerPolicy: 'no-referrer',
   })
   if (!response.ok) {
@@ -210,61 +181,43 @@ async function fetchRemote(url, options = {}) {
   return response
 }
 
-async function loadTextNetworkFirst(url, mediaType, options = {}) {
+async function loadTextNetworkFirst(url, mediaType) {
   let networkError = null
   try {
-    const response = await fetchRemote(url, options)
+    const response = await fetchRemote(url)
     const value = await parseTextResponse(response.clone(), mediaType)
-    const cache = await openRemoteCache(options)
-    if (cache && (!options.authorization || await cache.match(url))) {
-      await cache.put(url, response.clone()).catch(() => {})
-    }
+    const cache = await openRemoteCache()
+    if (cache) await cache.put(url, response.clone()).catch(() => {})
     return { value, source: 'network' }
   } catch (error) {
     networkError = error
   }
 
-  const cache = await openRemoteCache(options)
-  if (options.authorization && [401, 403, 404, 410].includes(networkError?.status)) {
-    if (cache) await cache.delete(url).catch(() => {})
-    throw networkError
-  }
+  const cache = await openRemoteCache()
   const cached = cache ? await cache.match(url) : null
   if (cached) return { value: await parseTextResponse(cached.clone(), mediaType), source: 'cache' }
   throw networkError || new Error('No saved copy is available.')
 }
 
-async function cacheRemoteUrl(cache, url, options = {}) {
+async function cacheRemoteUrl(cache, url) {
   try {
-    const response = await fetchRemote(url, options)
+    const response = await fetchRemote(url)
     await cache.put(url, response.clone())
     return response
   } catch (error) {
-    if (options.authorization && [401, 403, 404, 410].includes(error?.status)) {
-      await cache.delete(url).catch(() => {})
-      throw error
-    }
     const existing = await cache.match(url)
     if (existing) return existing
     throw error
   }
 }
 
-function RemoteResourceViewer({ directSong = false }) {
-  const [share, setShare] = useState(null)
+function RemoteResourceViewer() {
   const [textSize, setTextSize] = useReaderTextSize()
   const { contentKey } = useParams()
-  const [searchParams] = useSearchParams()
   const navigate = useNavigate()
-  const directQuery = directSong ? searchParams.toString() : ''
-  const item = useMemo(
-    () => directSong
-      ? communitySongMemberItemFromRoute(directQuery)
-      : getRemoteContentItem(contentKey),
-    [contentKey, directQuery, directSong],
-  )
+  const item = useMemo(() => getRemoteContentItem(contentKey), [contentKey])
   const communityBook = item?.contentType === 'books'
-  const needsAccess = directSong || communityBook
+  const needsAccess = communityBook
   const [sessionRevision,setSessionRevision]=useState(0)
   useEffect(()=>{const refresh=()=>{setAccessState(null);setContentDocument(null);setSessionRevision(n=>n+1)};window.addEventListener(COMMUNITY_SESSION_CHANGE_EVENT,refresh);return()=>window.removeEventListener(COMMUNITY_SESSION_CHANGE_EVENT,refresh)},[])
   const accessKey = needsAccess && item ? `${item.sourceServerId}:${item.content?.url}` : ''
@@ -275,14 +228,14 @@ function RemoteResourceViewer({ directSong = false }) {
   useEffect(() => {
     if (!needsAccess || !item) return
     let cancelled = false
-    ;(communityBook ? resolveCommunityBookAccess : resolveCommunitySongMemberAccess)({
+    resolveCommunityBookAccess({
       contentServerId: item.sourceServerId,
       contentUrl: item.content?.url,
     }).then(result => {
       if (!cancelled) setAccessState({ ...result, key: accessKey })
     })
     return () => { cancelled = true }
-  }, [accessKey, needsAccess, communityBook, item, sessionRevision])
+  }, [accessKey, needsAccess, item, sessionRevision])
   const memberRequestOptions = useMemo(
     () => memberAccess.status === 'ready'
       ? {
@@ -295,7 +248,7 @@ function RemoteResourceViewer({ directSong = false }) {
       : {},
     [memberAccess],
   )
-  const itemKey = item?.id || contentKey || directQuery
+  const itemKey = item?.id || contentKey
   const objectUrlsRef = useRef(new Map())
   const [content, setContent] = useState('')
   const [contentDocument, setContentDocument] = useState(null)
@@ -305,26 +258,18 @@ function RemoteResourceViewer({ directSong = false }) {
   const [cachedAssetUrls, setCachedAssetUrls] = useState({})
   const [cachedPrimaryUrl, setCachedPrimaryUrl] = useState('')
   const [preferCachedPrimary, setPreferCachedPrimary] = useState(false)
-  const [songLanguage, setSongLanguage] = useState('en')
   const mediaType = item?.content?.mediaType || 'application/octet-stream'
   const isText = isTextMediaType(mediaType)
-  const isSong = item?.contentType === 'songs'
   const baseUrl = typeof window === 'undefined' ? 'https://invalid.local/' : window.location.href
   const contentUrl = resolveHttpAssetUrl(item?.content?.url, baseUrl)
   const assets = useMemo(() => collectAssets(contentDocument, contentUrl), [contentDocument, contentUrl])
-  const metadata = useMemo(
-    () => getMetadata(contentDocument, item?.contentType !== 'songs'),
-    [contentDocument, item?.contentType],
-  )
-  const songSections = Array.isArray(contentDocument?.songSections) ? contentDocument.songSections : []
-  const plainSongSections = songSections.some(section => section.lines?.some(line => typeof line === 'object' && line?.chords)) ? null : normalizeSongSections(songSections, songLanguage)
-  const lyricSections = isSong ? parseSongLyrics(readableText(songLanguage === 'ru' ? contentDocument?.russianLyrics : contentDocument?.lyrics), { language: songLanguage }) : []
+  const metadata = useMemo(() => getMetadata(contentDocument), [contentDocument])
   const transcriptSections = Array.isArray(contentDocument?.transcriptSections) ? contentDocument.transcriptSections : []
   const chapters = Array.isArray(contentDocument?.chapters) ? contentDocument.chapters : []
 
   const getCachedObjectUrl = async url => {
     if (objectUrlsRef.current.has(url)) return objectUrlsRef.current.get(url)
-    const cache = await openRemoteCache(memberRequestOptions)
+    const cache = await openRemoteCache()
     const response = cache ? await cache.match(url) : null
     if (!response) return ''
     const objectUrl = URL.createObjectURL(await response.blob())
@@ -345,13 +290,11 @@ function RemoteResourceViewer({ directSong = false }) {
     setCachedAssetUrls({})
     setCachedPrimaryUrl('')
     setPreferCachedPrimary(typeof navigator !== 'undefined' && navigator.onLine === false)
-    setSongLanguage('en')
   }, [itemKey])
 
   useEffect(() => {
     if (!item || !isText) return
     if (needsAccess && memberAccess.status === 'checking') return
-    if (directSong && memberAccess.status !== 'ready') return
     if (!contentUrl) {
       setStatus('error')
       setMessage('This resource has an invalid content URL.')
@@ -365,7 +308,7 @@ function RemoteResourceViewer({ directSong = false }) {
     setContentDocument(null)
     const request = communityBook
       ? communityBookDownloads.loadDocument(contentUrl, memberRequestOptions)
-      : loadTextNetworkFirst(contentUrl, mediaType, memberRequestOptions)
+      : loadTextNetworkFirst(contentUrl, mediaType)
     request.then(({ value, source }) => {
         if (cancelled) return
         const document = value && typeof value === 'object' && !Array.isArray(value) ? value : null
@@ -378,12 +321,10 @@ function RemoteResourceViewer({ directSong = false }) {
         if (cancelled) return
         if (communityBook && [401, 403, 404, 410].includes(error?.status)) void forgetCommunityAudio(contentUrl)
         setStatus('error')
-        setMessage(directSong && [401, 403, 404, 410].includes(error?.status)
-          ? 'This song is no longer available to your church account. Check your church sign-in or ask your church about access.'
-          : `Could not load this resource: ${error.message}`)
+        setMessage(`Could not load this resource: ${error.message}`)
       })
     return () => { cancelled = true }
-  }, [contentUrl, directSong, communityBook, needsAccess, isText, item, itemKey, mediaType, memberAccess.status, memberRequestOptions, sessionRevision])
+  }, [contentUrl, communityBook, needsAccess, isText, item, itemKey, mediaType, memberAccess.status, memberRequestOptions, sessionRevision])
 
   useEffect(() => {
     if (!assets.length) return
@@ -400,7 +341,6 @@ function RemoteResourceViewer({ directSong = false }) {
   useEffect(() => {
     if (!item || isText || !contentUrl) return
     if (needsAccess && memberAccess.status === 'checking') return
-    if (directSong && memberAccess.status !== 'ready') return
     let cancelled = false
     getCachedObjectUrl(contentUrl)
       .then(url => {
@@ -408,28 +348,23 @@ function RemoteResourceViewer({ directSong = false }) {
       })
       .catch(() => {})
     return () => { cancelled = true }
-  }, [contentUrl, directSong, isText, item, itemKey, memberAccess.status])
+  }, [contentUrl, isText, item, itemKey, memberAccess.status])
 
   const directSections = useMemo(() => {
     if (!contentDocument) return []
-    const russian = songLanguage === 'ru'
     return [
-      { title: russian ? 'Аккорды' : 'Chord sheet', value: readableText(russian ? contentDocument.russianChordSheet : contentDocument.chordSheet), mono: true },
-      { title: 'Transcript', value: readableText(contentDocument.transcript), mono: false },
-      { title: 'Text', value: readableText(contentDocument.body || contentDocument.richText), mono: false },
+      { title: 'Transcript', value: readableText(contentDocument.transcript) },
+      { title: 'Text', value: readableText(contentDocument.body || contentDocument.richText) },
     ].filter(section => section.value)
-  }, [contentDocument, songLanguage])
+  }, [contentDocument])
 
   const hasStructuredContent = Boolean(
     contentDocument && (
-      songSections.length
-      || lyricSections.length
-      || transcriptSections.length
+      transcriptSections.length
       || chapters.length
       || directSections.length
       || assets.length
       || metadata.length
-      || isSong
     )
   )
 
@@ -445,7 +380,7 @@ function RemoteResourceViewer({ directSong = false }) {
       setMessage('This resource has an invalid content URL and cannot be saved.')
       return
     }
-    const cache = await openRemoteCache(memberRequestOptions)
+    const cache = await openRemoteCache()
     if (!cache) {
       setMessage('Offline saving is not supported by this browser or WebView.')
       return
@@ -454,11 +389,11 @@ function RemoteResourceViewer({ directSong = false }) {
     setSavingOffline(true)
     setMessage('Saving this resource and its linked files…')
     try {
-      await cacheRemoteUrl(cache, contentUrl, memberRequestOptions)
+      await cacheRemoteUrl(cache, contentUrl)
       let failedAssets = 0
       for (const asset of assets) {
         try {
-          await cacheRemoteUrl(cache, asset.url, memberRequestOptions)
+          await cacheRemoteUrl(cache, asset.url)
         } catch {
           failedAssets += 1
         }
@@ -491,63 +426,16 @@ function RemoteResourceViewer({ directSong = false }) {
     }
   }
 
-  const communitySongSource = item?.contentType === 'songs' && (directSong
-    || getCommunities().some(community => community.contentPreview?.manifest?.id === item.sourceServerId))
-  const memberShareUrl = communitySongSource
-    ? buildCommunitySongMemberShareUrl(contentUrl, item.sourceServerId)
-    : ''
-  const shareSong = async () => {
-    if (!memberShareUrl) {
-      setMessage('This song does not have a valid member link.')
-      return
-    }
-    const title = contentDocument?.title || item.title || 'Community song'
-    let copied = false
-    try { await writeTextToClipboard(memberShareUrl); copied = true } catch { /* The dialog keeps the link available for manual copying. */ }
-    setShare({ title, url: memberShareUrl, copied, memberOnly: true })
-  }
-
   if (!item) {
     return (
       <div className="min-h-screen bg-background dark:bg-black flex items-center justify-center p-6">
         <div className="max-w-md text-center">
           <h1 className="text-xl font-bold text-gray-900 dark:text-gray-100">Resource unavailable</h1>
           <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">
-            {directSong
-              ? 'This member-only song link is incomplete or unsafe.'
-              : 'Its Content Server may have been removed or refreshed.'}
+            Its Content Server may have been removed or refreshed.
           </p>
-          <button onClick={() => navigate(directSong ? '/resources/songs' : '/settings/content-servers')} className="mt-4 text-primary dark:text-blue-300 underline">
-            {directSong ? 'Browse songs' : 'Manage Content Servers'}
-          </button>
-        </div>
-      </div>
-    )
-  }
-
-  if (directSong && memberAccess.status === 'checking') {
-    return <div className="p-6 text-center" role="status">Checking church sign-in…</div>
-  }
-
-  if (directSong && memberAccess.status !== 'ready') {
-    const source = memberAccess.communityName || item.sourceServerName || 'this Community'
-    const explanation = memberAccess.status === 'origin-mismatch'
-      ? `This song address does not match your saved church, ${source}.`
-      : memberAccess.status === 'invalid-community'
-        ? 'Check this church’s saved address in Church sign-in before opening member songs.'
-        : memberAccess.status === 'sign-in-required'
-          ? `This is a member-only song from ${source}. Sign in to that Community on this device, then reopen the link.`
-          : 'This is a member-only song. Join and sign in to the Community that sent it, then reopen the link.'
-    return (
-      <div className="min-h-screen bg-background dark:bg-black flex items-center justify-center p-6">
-        <div className="max-w-md rounded-xl border border-amber-300 bg-amber-50 p-5 text-center dark:border-amber-700 dark:bg-amber-950/30">
-          <h1 className="text-xl font-bold text-amber-950 dark:text-amber-100">Community sign-in required</h1>
-          <p className="mt-2 text-sm text-amber-900 dark:text-amber-200">{explanation}</p>
-          <p className="mt-3 text-xs text-amber-800 dark:text-amber-300">
-            Your personal notes and progress account is separate from church membership.
-          </p>
-          <button onClick={() => navigate('/settings/content-servers?signin')} className="mt-4 font-semibold text-primary dark:text-blue-300 underline">
-            Open church sign-in
+          <button onClick={() => navigate('/settings/content-servers')} className="mt-4 text-primary dark:text-blue-300 underline">
+            Manage Content Servers
           </button>
         </div>
       </div>
@@ -557,18 +445,8 @@ function RemoteResourceViewer({ directSong = false }) {
   if (communityBook && contentDocument?.readAlong) return <CommunityBookReadAlong key={`${contentUrl}:${sessionRevision}`} document={contentDocument} item={item} contentUrl={contentUrl} requestOptions={memberRequestOptions} />
 
   const primaryMediaUrl = preferCachedPrimary && cachedPrimaryUrl ? cachedPrimaryUrl : contentUrl
-  const hasRussianListing = Boolean(
-    contentDocument?.russianTitle
-    || contentDocument?.russianLyrics
-    || contentDocument?.russianChordSheet,
-  )
-  const displayTitle = songLanguage === 'ru' && contentDocument?.russianTitle
-    ? contentDocument.russianTitle
-    : (contentDocument?.title || item.title)
-  const selectedSongHasContent = songLanguage === 'ru'
-    ? Boolean(readableText(contentDocument?.russianLyrics) || readableText(contentDocument?.russianChordSheet))
-    : Boolean(readableText(contentDocument?.lyrics) || readableText(contentDocument?.chordSheet))
-  const sourceServerName = contentDocument?.communityRightsContact?.communityName || memberAccess.communityName || item.sourceServerName
+  const displayTitle = contentDocument?.title || item.title
+  const sourceServerName = memberAccess.communityName || item.sourceServerName
 
   return (
     <div className="min-h-screen bg-background dark:bg-black">
@@ -579,12 +457,6 @@ function RemoteResourceViewer({ directSong = false }) {
             <h1 className="text-base sm:text-lg font-bold truncate">{displayTitle}</h1>
             <p className="text-[11px] text-blue-100 truncate">From {sourceServerName}</p>
           </div>
-          {isSong && hasRussianListing && (
-            <div className="flex flex-shrink-0 rounded-lg bg-white/15 p-0.5 text-xs font-semibold" aria-label="Song language">
-              <button onClick={() => setSongLanguage('en')} className={`rounded-md px-2 py-1 ${songLanguage === 'en' ? 'bg-white text-primary' : ''}`}>EN</button>
-              <button onClick={() => setSongLanguage('ru')} className={`rounded-md px-2 py-1 ${songLanguage === 'ru' ? 'bg-white text-primary' : ''}`}>RU</button>
-            </div>
-          )}
           {isText && <ReaderSettings textSize={textSize} onTextSizeChange={setTextSize} />}
         </div>
       </header>
@@ -592,15 +464,6 @@ function RemoteResourceViewer({ directSong = false }) {
       <main className="container mx-auto max-w-3xl px-4 py-6 pb-20">
         {(contentDocument?.description || item.description) && (
           <p className="mb-5 text-sm leading-relaxed text-gray-600 dark:text-gray-300">{contentDocument?.description || item.description}</p>
-        )}
-
-        {memberShareUrl && (
-          <div className="mb-5 rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm text-blue-950 dark:border-blue-800 dark:bg-blue-950/30 dark:text-blue-100">
-            <p className="font-semibold">Member-only Community song</p>
-            <p className="mt-1">
-              Recipients must be signed in to {sourceServerName}. Church editors manage which songs are available to members.
-            </p>
-          </div>
         )}
 
         {!contentUrl && (
@@ -628,26 +491,6 @@ function RemoteResourceViewer({ directSong = false }) {
                   </dl>
                 )}
 
-                {lyricSections.length > 0 && <SongLyrics sections={lyricSections} language={songLanguage} />}
-                {plainSongSections && <SongLyrics sections={plainSongSections} language={songLanguage} />}
-                {(plainSongSections ? [] : songSections).map((section, sectionIndex) => (
-                  <section key={`${section.label || 'section'}-${sectionIndex}`}>
-                    <h2 className="text-sm font-bold uppercase tracking-wide text-gray-500 dark:text-gray-400">{section.label || `Section ${sectionIndex + 1}`}</h2>
-                    <div className="mt-3 space-y-3">
-                      {(Array.isArray(section.lines) ? section.lines : []).map((line, lineIndex) => {
-                        const lineText = typeof line === 'string' ? line : readableText(line?.text)
-                        const chords = typeof line === 'object' ? readableText(line?.chords) : ''
-                        return (
-                          <div key={`${lineText || 'line'}-${lineIndex}`}>
-                            {chords && <p className="font-mono text-sm font-semibold text-primary dark:text-blue-300 whitespace-pre-wrap">{chords}</p>}
-                            {lineText && <p className="leading-relaxed whitespace-pre-wrap">{lineText}</p>}
-                          </div>
-                        )
-                      })}
-                    </div>
-                  </section>
-                ))}
-
                 {transcriptSections.map((section, sectionIndex) => (
                   <section key={`${section.title || 'section'}-${sectionIndex}`} className="space-y-2">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -668,25 +511,9 @@ function RemoteResourceViewer({ directSong = false }) {
                 {directSections.map(section => (
                   <section key={section.title}>
                     <h2 className="text-sm font-bold uppercase tracking-wide text-gray-500 dark:text-gray-400">{section.title}</h2>
-                    <p className={`mt-3 leading-relaxed whitespace-pre-wrap ${section.mono ? 'font-mono' : ''}`}>{section.value}</p>
+                    <p className="mt-3 leading-relaxed whitespace-pre-wrap">{section.value}</p>
                   </section>
                 ))}
-
-                {isSong && !selectedSongHasContent && (
-                  <div className="rounded-lg border border-dashed border-gray-300 p-4 text-sm text-gray-600 dark:border-gray-600 dark:text-gray-300">
-                    {songLanguage === 'ru'
-                      ? 'This listing has a Russian title, but no Russian lyrics or chords have been published yet.'
-                      : 'This song is currently a listing only; no English lyrics or chords have been published.'}
-                  </div>
-                )}
-
-                {isSong && (
-                  <SongRightsDisclosure
-                    document={contentDocument}
-                    songTitle={displayTitle}
-                    contentUrl={contentUrl}
-                  />
-                )}
 
                 {assets.length > 0 && (
                   <section>
@@ -729,19 +556,13 @@ function RemoteResourceViewer({ directSong = false }) {
         )}
 
         <div className="mt-5 flex flex-wrap gap-2">
-          {contentUrl && !directSong && <a href={contentUrl} target="_blank" rel="noreferrer" className="rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white">Open original</a>}
+          {contentUrl && <a href={contentUrl} target="_blank" rel="noreferrer" className="rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white">Open original</a>}
           {contentUrl && (
             <button disabled={savingOffline} onClick={makeAvailableOffline} className="rounded-lg border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm font-semibold text-gray-700 dark:text-gray-200 disabled:opacity-50">
               {savingOffline ? 'Saving…' : 'Save offline'}
             </button>
           )}
-          {memberShareUrl && (
-            <button onClick={shareSong} className="rounded-lg border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm font-semibold text-gray-700 dark:text-gray-200">
-              Share member-only link
-            </button>
-          )}
         </div>
-        {share && <SongShareDialog share={share} onClose={() => setShare(null)} />}
         {message && <p className={`mt-3 text-sm ${status === 'error' ? 'text-red-600 dark:text-red-300' : 'text-gray-600 dark:text-gray-300'}`}>{message}</p>}
       </main>
     </div>

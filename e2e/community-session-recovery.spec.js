@@ -61,3 +61,50 @@ test('removed Community Home and calendar addresses open the Bible instead', asy
     await expect(page.getByRole('region', { name: 'Church calendar' })).toHaveCount(0)
   }
 })
+
+test('removed song and hymn addresses open the Bible instead', async ({ page }) => {
+  for (const route of [
+    '/resources/songs',
+    '/resources/songs/before-the-throne',
+    '/community-song?access=member&server=church-content&url=https%3A%2F%2Fchurch.example%2Fcontent%2Fsongs%2F42',
+    '/resources/tools/hymns',
+  ]) {
+    await page.goto('about:blank')
+    await page.goto(`/#${route}`)
+    await expect(page.getByText(/In the beginning/).first()).toBeVisible()
+    await expect(page).toHaveURL(/#\/genesis\/1$/)
+  }
+})
+
+test('Resources and More no longer offer songs or hymns', async ({ page }) => {
+  await page.goto('/#/resources/tools')
+  await expect(page.getByRole('button', { name: /Apocrypha/ })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Hymns/ })).toHaveCount(0)
+  await page.goto('/#/settings/advanced')
+  await expect(page.getByText('Church calendar, serving and songs are in the')).toBeVisible()
+})
+
+test('song copies saved by earlier versions are removed once, leaving other saved resources', async ({ page }) => {
+  // Keep the separate one-time service-worker cleanup from clearing every cache in this test.
+  await page.addInitScript(() => localStorage.setItem('heritage-sw-cleanup-v1', 'done'))
+  await page.goto('/#/genesis/1')
+  await expect(page.getByText(/In the beginning/).first()).toBeVisible()
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('heritage-song-storage-cleanup-v1'))).toBe('done')
+  await page.evaluate(async () => {
+    await (await caches.open('heritage-member-songs-v1-test')).put('https://church.example/content/songs/42', new Response('member lyrics'))
+    await (await caches.open('heritage-remote-content-v3')).put('https://church.example/content/books/1', new Response('book'))
+    await new Promise((resolve, reject) => {
+      const request = indexedDB.open('heritage-saved-songs-v1', 1)
+      request.onupgradeneeded = () => request.result.createObjectStore('songs')
+      request.onsuccess = () => { request.result.close(); resolve() }
+      request.onerror = () => reject(request.error)
+    })
+    localStorage.removeItem('heritage-song-storage-cleanup-v1')
+  })
+  await page.reload()
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('heritage-song-storage-cleanup-v1'))).toBe('done')
+  await expect.poll(() => page.evaluate(async () => (await indexedDB.databases()).map(database => database.name))).not.toContain('heritage-saved-songs-v1')
+  const cacheNames = await page.evaluate(() => caches.keys())
+  expect(cacheNames).not.toContain('heritage-member-songs-v1-test')
+  expect(cacheNames).toContain('heritage-remote-content-v3')
+})

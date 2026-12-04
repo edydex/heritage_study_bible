@@ -7,22 +7,24 @@ export const PUBLIC_SERMON_DETAIL_MEDIA_TYPE = 'application/vnd.heritage.sermon+
 export const PUBLIC_SERMON_PASSAGE_INDEX_MEDIA_TYPE = 'application/json'
 export const SUPPORTED_CONTENT_TYPES = Object.freeze([
   'readingPlans',
-  'songs',
   'sermons',
   'books',
   'commentaries',
 ])
 
+// Catalogs Heritage no longer shows (songs moved to the libre.church app).
+// Servers may still list them; they are ignored, not treated as errors.
+export const RETIRED_CONTENT_TYPES = Object.freeze(['songs', 'hymns'])
+
 export const RESOURCE_CATEGORY_TO_CONTENT_TYPE = Object.freeze({
   'reading-plans': 'readingPlans',
-  songs: 'songs',
   sermons: 'sermons',
   books: 'books',
   commentaries: 'commentaries',
 })
 
 const ID_PATTERN = /^[a-z0-9](?:[a-z0-9._-]{0,95})$/
-const CATALOG_ALIASES = Object.freeze({ plans: 'readingPlans', hymns: 'songs' })
+const CATALOG_ALIASES = Object.freeze({ plans: 'readingPlans' })
 
 function assertPlainObject(value, label) {
   if (!value || typeof value !== 'object' || Array.isArray(value)) {
@@ -174,11 +176,13 @@ export function validateContentServerManifest(input, manifestUrl) {
   }
 
   const catalogs = {}
+  let listsRetiredCatalog = false
   if (input.catalogs !== undefined) {
     assertPlainObject(input.catalogs, 'Content server catalogs')
   }
   for (const [rawType, rawEntry] of Object.entries(input.catalogs || {})) {
     const contentType = CATALOG_ALIASES[rawType] || rawType
+    if (RETIRED_CONTENT_TYPES.includes(contentType)) listsRetiredCatalog = true
     if (!SUPPORTED_CONTENT_TYPES.includes(contentType)) continue
     const path = typeof rawEntry === 'string' ? rawEntry : rawEntry?.url
     if (!path) continue
@@ -189,7 +193,9 @@ export function validateContentServerManifest(input, manifestUrl) {
     input.publications?.sermons,
     manifestUrl,
   )
-  if (!Object.keys(catalogs).length && !sermonPublication) {
+  // A church server that now lists only songs still identifies the church for
+  // sign-in and sync; it simply adds nothing to the library.
+  if (!Object.keys(catalogs).length && !sermonPublication && !listsRetiredCatalog) {
     throw new Error('The content server does not publish a supported catalog.')
   }
 

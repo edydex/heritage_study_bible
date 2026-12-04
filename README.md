@@ -12,12 +12,13 @@ Heritage has three deliberately separate layers:
    bookmarks, notes, reading plans, and offline-friendly reading without an
    account.
 2. **Content Servers** are public, read-only static sites. A user reviews one
-   before adding it, then its Bible plans, songs, sermons, books, and
-   commentaries appear alongside bundled resources. Static servers cannot read
+   before adding it, then its Bible plans, sermons, books, and commentaries
+   appear alongside bundled resources. Static servers cannot read
    personal notes or sign users in.
 3. **Communities** are optional church-hosted services. The current supported
-   path adds invite-only email sign-in, memberships, events, RSVPs, calendar
-   export, and a public Content Server. Shared reading-plan collaboration and
+   path adds invite-only email sign-in, memberships, member books, and a
+   public Content Server. The church calendar, serving and songs are in the
+   separate [libre.church](https://libre.church) app. Shared reading-plan collaboration and
    personal-data sync are later phases and are not advertised by the server.
 
 The static Content Server contract lives in [`protocol/`](protocol/). The
@@ -38,8 +39,7 @@ reference dynamic service is the separate deployable in
 - Installable public Content Servers with preview, validation, metadata
   refresh, on-demand resource loading, and explicit offline saves.
 - Multiple Community registrations with one primary community, email magic
-  links, events, RSVPs, reminders in exported calendar files, and public
-  content installation.
+  links, member books, and public content installation.
 
 ## App development
 
@@ -120,5 +120,5 @@ plan does not silently discard completed chapters. Personal Community session
 tokens are intentionally excluded from Heritage backup exports.
 
 Heritage is MIT licensed. Individual Bible translations, books, commentaries,
-sermons, songs, and other resources retain their own stated licenses and
+sermons, and other resources retain their own stated licenses and
 attribution requirements.

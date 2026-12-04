@@ -1,4 +1,3 @@
-import { parseCommunitySongMemberRoute } from './communitySongLinks.js'
 import { isPassageLinkPath } from './passageLinks.js'
 
 const HERITAGE_WEB_HOST = 'heritage.faith'
@@ -8,10 +7,6 @@ const HERITAGE_APP_SCHEME = 'faith.heritage.app:'
 function isSupportedRoute(route) {
   const rawRoute = String(route || '')
   const pathname = rawRoute.split(/[?#]/, 1)[0]
-  if (pathname === '/community-song') {
-    const query = rawRoute.includes('?') ? rawRoute.slice(rawRoute.indexOf('?') + 1) : ''
-    return Boolean(parseCommunitySongMemberRoute(query))
-  }
   return pathname === '/community/callback'
     || pathname === '/reading-plan-join'
     // Public verse links, e.g. /john/7/53-8:11?t=KJV,BSB
