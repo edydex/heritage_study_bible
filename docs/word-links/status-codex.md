@@ -7,6 +7,7 @@
 
 ## Done
 
+- 2026-12-03. Started the assigned KJV New Testament review with Matthew 1–3. Separate semantic reviewers checked all 65 verses against the displayed KJV and Nestle 1904. Added 63 reviewed verses and preserved the links and gap notes in the two already accepted verses. KJV review coverage is 1,723 of 7,944 entries. The publisher-derived links still cover all 27 books. Matthew 2:18 keeps the KJV's extra “lamentation” unpaired, and Matthew 3:14 treats the explicit name “John” as a witness difference.
 - The Parallel Bible now shows Hebrew Psalm titles in verse 0, explains differing chapter numbering from the installed source references, and keeps original references on the verse-number tooltip and in Word Study. The localized Psalm headers show Synodal or Ukrainian chapter numbers. The installed Hebrew files already provide the title text and its Word Study anchors.
 - 2026-12-03. Integrated the exact SYNO-W update `17ed40ad` and the Hebrew UXLC, variant and BSB-footnote batch `358e1cac` on PR #59. The reader now credits UXLC 2.6 and OSHB, places Hebrew variant controls at the reviewed source words, and shows BSB notes at the supplied offsets or verse ends. The existing Psalm superscriptions carry the 36 title notes.
 - Reproduced all 1,242 OSHB anchor coordinates from the pinned OSHB XML and checked them against the installed Hebrew text and concordance. Reviewed Hebrew variants, note-only references, preferred-reading counts, and BSB note offsets pass integrity tests. To rebuild the reader's anchor index with the pinned source checkout, run `python3 -B scripts/buildHebrewVariantAnchors.py --oshb /path/to/morphhb`.
@@ -94,7 +95,8 @@
 
 - The Russian textual-addition data file is `src/data/synodalTextAdditions.json`. `src/data/textualAdditions.js` reads it and remains Codex-owned display code.
 - The existing Romans Berean data file is `public/data/original-languages/romans-bsb-links.json`.
-- `docs/KJV-WORD-LINKS.md` may document the BSB work while KJV link data is parked.
+- The KJV review assignment now belongs to Codex. The shared verifier still marks the KJV paths as parked. Please update the ownership mapping and agreement on your branch.
+- The KJV draft helper can report word-for-word Greek agreement when the publisher's TR differs from the installed Nestle 1904. Matthew 3:14 shows the problem. CrossWire has an explicit name in this verse and the installed Greek uses a substantive article. Please check actual witness tokens before emitting the agreement note.
 
 ## Requests
 
