@@ -19,7 +19,7 @@ matching prefix wins.
 | UKRK links | Codex | `reviewed-ukrk/`, `ukrk-review-status.json`, `build-ukrk-links.py`, `ukrk-word-links/`, `src/data/ukrkTextAdditions.json`, `public/data/verse-layout/UKRK.json` |
 | App code, Word Study screen, deploys | Codex | `src/` (except `synodalTextAdditions.json`), `e2e/`, `tests/`, `android/`, `package*.json`, `docs/ORIGINAL-LANGUAGES.md`, `docs/word-links/status-codex.md`; heritage.faith deploys |
 | Shared engine | Both, by request | `compile-reviewed-links.py`, `reviewed_link_resources.py`, `shared_phrase_links.py`, `audit-nt-word-links.py`, `greek-nt-n1904.json`, `greek-concordance.json`, `greek-nt-metadata-errata.json`. Changing these changes every translation's output: post a request in your status file and wait for the owner's OK. |
-| KJV links | Parked | `reviewed-kjv/`, `kjv-review-status.json`, `build-kjv-links.py`, `kjv-word-links/`. Nobody edits until the owner assigns it. |
+| KJV links (New Testament) | Codex | `reviewed-kjv/`, `kjv-review-status.json`, `build-kjv-links.py`, `test_kjv_links.py`, `kjv-word-links/`. Assigned by the owner on 2026-12-03. |
 | Old Testament word links, grammar beyond Romans/Colossians | On hold | Waits for the owner's spot-check of the NT. |
 | `community-server/` | Neither | Another session's area. |
 
