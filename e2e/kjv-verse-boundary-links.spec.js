@@ -95,6 +95,14 @@ test('KJV Luke 1:74 grant points to the Greek verb at the end of verse 73', asyn
   await expect(page.getByRole('button', { name: 'Show Original 1:73', exact: true })).toBeVisible()
 })
 
+test('KJV Luke 6:17 healed selects the first healing verb in Greek 6:18', async ({ page }) => {
+  await compareWithGreek(page, 'luke', 6)
+  await word(page, 'KJV', 6, 17, /^healed$/).click()
+  await expect(word(page, 'ORIGINAL', 6, 18, /^ἰαθῆναι$/)).toHaveClass(/bible-word-link-active/)
+  await expect(word(page, 'ORIGINAL', 6, 18, /^ἐθεραπεύοντο$/)).not.toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 6:18', exact: true })).toBeVisible()
+})
+
 test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
   await compareWithGreek(page, 'revelation', 13)
   const seas = word(page, 'KJV', 13, 1, /^sea$/)
