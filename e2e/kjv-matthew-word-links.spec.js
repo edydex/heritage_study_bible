@@ -95,3 +95,14 @@ test('KJV and BSB highlight the shared blind adjective in Matthew 12:22', async 
   await kjv.first().click()
   await expect(bsb).toHaveClass(/bible-word-link-active/)
 })
+
+test('Matthew 21 aligns the answer formula and keeps the sons’ different actions unpaired', async ({ page }) => {
+  await compare(page, 21)
+  const went = words(page, 'KJV', 21, 29, /^went$/)
+  const greekAnswer = words(page, 'ORIGINAL', 21, 29, /^ἀποκριθεὶς$/)
+  await expect(went).toHaveAttribute('data-word-paired', 'false')
+  await went.click()
+  await expect(page.locator('#verse-21-29 [data-translation="ORIGINAL"] .bible-word-link-active:visible')).toHaveCount(0)
+  await words(page, 'KJV', 21, 29, /^answered$/).click()
+  await expect(greekAnswer).toHaveClass(/bible-word-link-active/)
+})

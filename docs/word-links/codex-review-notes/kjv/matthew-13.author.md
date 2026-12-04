@@ -1,0 +1,10 @@
+# Matthew 13 KJV author review
+
+Reviewed all 58 displayed KJV verses against the actual Nestle 1904 Greek and the full form and position annotations in the pinned CrossWire KJV OSIS at SHA-256 4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5. Checked the publisher groups in context and assigned every printed word to an actual anchor or an explicit explanation.
+
+- 13:1–14. Kept movement, time, seed and crop terms in their roles. N1904 has only the later hearing imperative in 13:9. The dative hearer in 13:11 and the separate preposition in 13:14 occur only in the KJV witness. Preserved the two different pairs of written negatives in 13:14.
+- 13:15–24. Distinguished every sensory action, object, and possessive. The Greek puts a future form of healing in 13:15 and the TR puts the corresponding subjunctive there. The several “received seed” expressions use the actual Greek passive sowing participles. Repeated demonstratives and implied objects have separate explanations where applicable.
+- 13:25–40. Checked the distinct sowing, gathering and harvesting clauses, the extra speaking addressee in 13:37 and the forms that differ across witnesses. The installed text does not print the additions about the world in 13:35, Jesus in 13:36 or the demonstrative in 13:40. Kept the actual available terms in those verses linked.
+- 13:41–58. Checked all parallel destruction and gathering clauses, the emphases in the hearing exhortation, the one-word and expanded descriptions in the field and merchant sayings, and the actual Greek predicates in the question and answer in 13:51. The opening speech attribution and final address in 13:51 occur only in the KJV witness. Checked the repeated possessives at the end of the chapter and the corresponding family name forms.
+
+The repository compiler passed all 58 verses with zero problems. The candidate contains 895 link groups, 99 explained Greek tokens and 48 explained English spans. Candidate SHA-256 b88d2c85f70a10aca80a60e3d7ce7e601ff79e352f05458b6c489941dab1647b. Independent semantic review is separate.
