@@ -53,6 +53,18 @@ test('KJV Mark 3:19 went selects the Greek arrival in 3:20', async ({ page }) =>
   await expect(page.getByRole('button', { name: 'Show Original 3:20', exact: true })).toBeVisible()
 })
 
+test('KJV Mark 5:5 preserves mountain and tomb links in reversed order', async ({ page }) => {
+  await compareWithGreek(page, 'mark', 5)
+  const mountains = word(page, 'ORIGINAL', 5, 5, /^ὄρεσιν$/)
+  const tombs = word(page, 'ORIGINAL', 5, 5, /^μνήμασιν$/)
+  await word(page, 'KJV', 5, 5, /^mountains$/).click()
+  await expect(mountains).toHaveClass(/bible-word-link-active/)
+  await expect(tombs).not.toHaveClass(/bible-word-link-active/)
+  await word(page, 'KJV', 5, 5, /^tombs$/).click()
+  await expect(tombs).toHaveClass(/bible-word-link-active/)
+  await expect(mountains).not.toHaveClass(/bible-word-link-active/)
+})
+
 test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
   await compareWithGreek(page, 'revelation', 13)
   const seas = word(page, 'KJV', 13, 1, /^sea$/)
