@@ -2,12 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 2,025 displayed verses. Matthew 12 is the next full chapter.
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 2,075 displayed verses. Matthew 13 is the next full chapter.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
 
+- Matthew 12 passed independent semantic review for all 50 verses. Browser testing confirmed that KJV and BSB highlight the first “blind” at 12:22 together. The second KJV occurrence has no Greek counterpart in the installed edition and stays unpaired.
 - 2026-12-04. Closed the KJV verse-level gaps across all 27 books. Of 7,957 displayed verses, 7,942 have links and 15 are explicitly unpaired because their wording is absent from the installed Greek. The corpus check also accounts for three Greek-only reference rows. Repaired Romans 1:9–10 and 3:25–26, Acts 19:40–41, and Revelation 12:18/13:1 with physical Greek anchors. The KJV and Greek text files keep their published wording.
 - Matthew 4–11 passed author and independent semantic review. Preserved the earlier Matthew 7:29 review. The two printed participants in Matthew 9:10 now link within their respective clauses, and Romans 1:3 points to the closing title in Greek 1:4. With the boundary repairs, this adds 303 displayed verses and two Greek-only records to the previous checkpoint. The reader credits CrossWire for the publisher-derived KJV links alongside the verse-by-verse corrections.
 - Compared publisher and parallel-translation links against existing KJV reviews to identify useful review evidence. Even on verses with identical normalized witnesses and English wording, the publisher could assign a repeated word to the wrong occurrence. Agreement between BSB and LSV narrowed the candidates for missing KJV links, with exceptions in the backtest. KJV review counts include only separately reviewed verse records.
