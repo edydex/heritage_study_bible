@@ -103,6 +103,17 @@ test('KJV Luke 6:17 healed selects the first healing verb in Greek 6:18', async 
   await expect(page.getByRole('button', { name: 'Show Original 6:18', exact: true })).toBeVisible()
 })
 
+test('KJV Luke 11:11 keeps the bread clause unpaired and links both fish occurrences', async ({ page }) => {
+  await compareWithGreek(page, 'luke', 11)
+  await expect(word(page, 'KJV', 11, 11, /^bread$/)).toHaveAttribute('data-word-paired', 'false')
+  await expect(word(page, 'KJV', 11, 11, /^stone$/)).toHaveAttribute('data-word-paired', 'false')
+  const fish = word(page, 'KJV', 11, 11, /^fish$/)
+  await expect(fish).toHaveCount(2)
+  await fish.first().click()
+  await expect(word(page, 'ORIGINAL', 11, 11, /^ἰχθύν$/)).toHaveClass(/bible-word-link-active/)
+  await expect(word(page, 'ORIGINAL', 11, 11, /^ἰχθύος$/)).not.toHaveClass(/bible-word-link-active/)
+})
+
 test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
   await compareWithGreek(page, 'revelation', 13)
   const seas = word(page, 'KJV', 13, 1, /^sea$/)
