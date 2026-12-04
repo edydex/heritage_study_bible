@@ -58,8 +58,6 @@ const ContentServersPage = lazy(() => import('./components/ContentServersPage'))
 const RemoteResourceViewer = lazy(() => import('./components/RemoteResourceViewer'))
 const BuiltInSongViewer = lazy(() => import('./components/BuiltInSongViewer'))
 const PublishedSermonArchivePage = lazy(() => import('./components/PublishedSermonArchivePage'))
-const CommunityHomePage = lazy(() => import('./components/CommunityHomePage'))
-const CommunityCalendarPage = lazy(() => import('./components/CommunityCalendarPage'))
 const CommunityCallbackPage = lazy(() => import('./components/CommunityCallbackPage'))
 const SyncSettingsPage = lazy(() => import('./components/SyncSettingsPage'))
 
@@ -705,20 +703,18 @@ function AdvancedSettingsPage({ settings, onSettingsChange, sideButtonScroll, on
         <section className="rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4">
           <div className="flex items-start justify-between gap-4">
             <div>
-              <h2 className="text-sm font-semibold text-gray-900 dark:text-gray-100">Content & Communities</h2>
+              <h2 className="text-sm font-semibold text-gray-900 dark:text-gray-100">Content & Church Sign-in</h2>
               <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">
-                Add public church libraries, or join a community for shared plans, notes, and events.
+                Add public church libraries, or sign in to your church for its member books.
               </p>
             </div>
-            <div className="flex flex-col gap-2 flex-shrink-0">
-              <button type="button" onClick={() => navigate('/settings/content-servers')} className="rounded-lg border border-gray-300 dark:border-gray-600 px-3 py-2 text-xs font-semibold text-gray-700 dark:text-gray-200">
-                Content Servers
-              </button>
-              <button type="button" onClick={() => navigate('/community')} className="rounded-lg bg-primary px-3 py-2 text-xs font-semibold text-white">
-                Community Home
-              </button>
-            </div>
+            <button type="button" onClick={() => navigate('/settings/content-servers')} className="flex-shrink-0 rounded-lg border border-gray-300 dark:border-gray-600 px-3 py-2 text-xs font-semibold text-gray-700 dark:text-gray-200">
+              Content Servers
+            </button>
           </div>
+          <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">
+            Church calendar and serving are in the <a href="https://libre.church" target="_blank" rel="noopener noreferrer" className="font-semibold text-primary dark:text-blue-300 underline underline-offset-2">libre.church</a> app.
+          </p>
         </section>
 
         <details className="rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4">
@@ -2576,9 +2572,6 @@ function App() {
           <Route path="/settings/sync" element={<SyncSettingsPage />} />
           <Route path="/settings/content-servers" element={<ContentServersPage />} />
           <Route path="/community/callback" element={<CommunityCallbackPage />} />
-          <Route path="/community" element={<CommunityHomePage />} />
-          <Route path="/community/calendar" element={<CommunityCalendarPage />} />
-          <Route path="/community/calendar/events/:eventId" element={<CommunityCalendarPage />} />
           <Route path="/:bookSlug/:chapterNum/:verseSpec" element={<BibleStudyApp verseStacking={verseStacking} onReaderReady={setReaderReady} />} />
           <Route path="/:bookSlug/:chapterNum" element={<BibleStudyApp verseStacking={verseStacking} onReaderReady={setReaderReady} />} />
           <Route path="/:bookSlug" element={<BibleStudyApp verseStacking={verseStacking} onReaderReady={setReaderReady} />} />

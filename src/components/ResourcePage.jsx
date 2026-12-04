@@ -350,7 +350,7 @@ function ResourcePage() {
       <header className="bg-primary text-white shadow-lg sticky top-0 z-40 safe-area-top">
         <div className="px-4 sm:px-6 min-h-14 py-2 flex flex-wrap sm:flex-nowrap items-center gap-3">
           <button
-            onClick={() => navigate(communityId ? '/community' : '/genesis/1')}
+            onClick={() => navigate('/genesis/1')}
             className="p-1.5 rounded-lg hover:bg-white/20 transition-colors"
           >
             <span className="text-lg">{'\u2190'}</span>
@@ -626,7 +626,7 @@ function ResourcePage() {
                 <p className="text-sm text-gray-600 dark:text-gray-300">
                   {trimmedQuery ? `No ${categoryId} match that search.` : 'No resources in this category yet.'}
                 </p>
-                {!trimmedQuery && <button onClick={() => navigate(communityId ? '/community' : '/settings/content-servers')} className="mt-2 text-sm font-semibold text-primary dark:text-blue-300 underline underline-offset-2">{communityId ? 'Back to Community Home' : 'Add a Content Server'}</button>}
+                {!trimmedQuery && <button onClick={() => navigate('/settings/content-servers')} className="mt-2 text-sm font-semibold text-primary dark:text-blue-300 underline underline-offset-2">Add a Content Server</button>}
               </div>
             )}
 

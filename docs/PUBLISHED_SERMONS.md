@@ -1,6 +1,6 @@
 # Published sermons in Heritage
 
-Open **Community Home → Sermons and notes** for the selected church, or **Resources → Sermons** for all installed sources. Search titles, speakers, series or Scripture. Open a card to read the church's reviewed manuscript, notes or transcript and access its published recordings. When more than one text language is supplied, use **Text language**. Heritage displays the published text without generating a translation.
+Open **Resources → Sermons** for all installed sources. Search titles, speakers, series or Scripture. Open a card to read the church's reviewed manuscript, notes or transcript and access its published recordings. When more than one text language is supplied, use **Text language**. Heritage displays the published text without generating a translation.
 
 In the Bible reader, select a verse. The commentary panel shows **On this passage** for sermons whose main reading covers it. **Appears in N sermons** lists messages that mention the verse. Opening and closing a sermon keeps the selected Bible passage.
 

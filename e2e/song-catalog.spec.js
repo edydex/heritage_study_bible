@@ -229,7 +229,7 @@ test('a member song link does not fetch protected content before Community sign-
   await expect(page.getByRole('heading', { name: 'Community sign-in required' })).toBeVisible()
   await expect(page.getByText(/member-only song from Main Church/)).toBeVisible()
   await expect(page.getByText(/personal notes and progress account is separate/)).toBeVisible()
-  await expect(page.getByRole('button', { name: 'Open Community Home' })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Open church sign-in' })).toBeVisible()
   expect(protectedRequests).toHaveLength(0)
 })
 

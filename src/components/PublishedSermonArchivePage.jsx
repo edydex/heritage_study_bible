@@ -193,9 +193,9 @@ function PublishedSermonArchivePage() {
         <div className="mx-auto flex min-h-14 max-w-4xl items-center gap-3 px-4 py-2 sm:px-6">
           <button
             type="button"
-            onClick={() => navigate(communityId ? '/community' : '/genesis/1')}
+            onClick={() => navigate('/genesis/1')}
             className="rounded-lg p-1.5 transition-colors hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-white"
-            aria-label={communityId ? 'Back to Community Home' : 'Back to Bible'}
+            aria-label="Back to Bible"
           >
             <span className="text-lg" aria-hidden="true">←</span>
           </button>

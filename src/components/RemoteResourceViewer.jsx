@@ -534,7 +534,7 @@ function RemoteResourceViewer({ directSong = false }) {
     const explanation = memberAccess.status === 'origin-mismatch'
       ? `This song address does not match your saved church, ${source}.`
       : memberAccess.status === 'invalid-community'
-        ? 'Check this church’s saved address in Community Home before opening member songs.'
+        ? 'Check this church’s saved address in Church sign-in before opening member songs.'
         : memberAccess.status === 'sign-in-required'
           ? `This is a member-only song from ${source}. Sign in to that Community on this device, then reopen the link.`
           : 'This is a member-only song. Join and sign in to the Community that sent it, then reopen the link.'
@@ -546,8 +546,8 @@ function RemoteResourceViewer({ directSong = false }) {
           <p className="mt-3 text-xs text-amber-800 dark:text-amber-300">
             Your personal notes and progress account is separate from church membership.
           </p>
-          <button onClick={() => navigate('/community')} className="mt-4 font-semibold text-primary dark:text-blue-300 underline">
-            Open Community Home
+          <button onClick={() => navigate('/settings/content-servers?signin')} className="mt-4 font-semibold text-primary dark:text-blue-300 underline">
+            Open church sign-in
           </button>
         </div>
       </div>
