@@ -5,6 +5,12 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 
 ## Claimed now
 
+- 2026-12-04: the owner made Claude the lead of the Bible app: app code
+  (`src/`, `e2e/`, `tests/`, `android/`, `package*.json`,
+  `docs/ORIGINAL-LANGUAGES.md`) and heritage.faith deploys. Codex keeps its
+  UKRK files and the assigned KJV New Testament links. `AGREEMENT.md` and the
+  checker's `OWNERS` table say so.
+
 - 2026-12-03: the owner assigned the KJV New Testament word links to Codex
   (1,660 of 7,944 verses reviewed so far). `AGREEMENT.md` and the `OWNERS`
   table in `verify-word-links.py` now list the KJV paths as Codex's.
