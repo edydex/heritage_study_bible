@@ -106,3 +106,10 @@ test('Matthew 21 aligns the answer formula and keeps the sons’ different actio
   await words(page, 'KJV', 21, 29, /^answered$/).click()
   await expect(greekAnswer).toHaveClass(/bible-word-link-active/)
 })
+
+test('Matthew 28 links KJV teach and BSB disciples without selecting the distinct teaching verb', async ({ page }) => {
+  await compare(page, 28, 'BSB')
+  await words(page, 'KJV', 28, 19, /^teach$/).click()
+  await expect(words(page, 'BSB', 28, 19, /^disciples$/)).toHaveClass(/bible-word-link-active/)
+  await expect(words(page, 'KJV', 28, 20, /^Teaching$/)).not.toHaveClass(/bible-word-link-active/)
+})
