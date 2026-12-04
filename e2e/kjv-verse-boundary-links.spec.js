@@ -137,6 +137,16 @@ test('KJV Luke 24:46 said selects the actual Greek speech verb in 24:45', async 
   await expect(word(page, 'KJV', 24, 46, /^behoved$/)).toHaveAttribute('data-word-paired', 'false')
 })
 
+test('KJV John 8:38 pairs only the seeing verb shared by both witnesses', async ({ page }) => {
+  await compareWithGreek(page, 'john', 8)
+  const seeing = word(page, 'KJV', 8, 38, /^seen$/)
+  await expect(seeing).toHaveCount(2)
+  await expect(seeing.last()).toHaveAttribute('data-word-paired', 'false')
+  await seeing.first().click()
+  await expect(word(page, 'ORIGINAL', 8, 38, /^ἑώρακα$/)).toHaveClass(/bible-word-link-active/)
+  await expect(word(page, 'ORIGINAL', 8, 38, /^ἠκούσατε$/)).not.toHaveClass(/bible-word-link-active/)
+})
+
 test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
   await compareWithGreek(page, 'revelation', 13)
   const seas = word(page, 'KJV', 13, 1, /^sea$/)
