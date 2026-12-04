@@ -114,6 +114,21 @@ test('KJV Luke 11:11 keeps the bread clause unpaired and links both fish occurre
   await expect(word(page, 'ORIGINAL', 11, 11, /^ἰχθύος$/)).not.toHaveClass(/bible-word-link-active/)
 })
 
+test('KJV Luke 20:42 preserves the two Lord roles and leaves the added connective unpaired', async ({ page }) => {
+  await compareWithGreek(page, 'luke', 20)
+  const equivalentTitle = word(page, 'KJV', 20, 42, /^Lord$/)
+  const speaker = word(page, 'ORIGINAL', 20, 42, /^Κύριος$/)
+  const addressee = word(page, 'ORIGINAL', 20, 42, /^Κυρίῳ$/)
+  await expect(equivalentTitle).toHaveCount(2)
+  await expect(word(page, 'KJV', 20, 42, /^And$/)).toHaveAttribute('data-word-paired', 'false')
+  await equivalentTitle.first().click()
+  await expect(speaker).toHaveClass(/bible-word-link-active/)
+  await expect(addressee).not.toHaveClass(/bible-word-link-active/)
+  await equivalentTitle.last().click()
+  await expect(addressee).toHaveClass(/bible-word-link-active/)
+  await expect(speaker).not.toHaveClass(/bible-word-link-active/)
+})
+
 test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
   await compareWithGreek(page, 'revelation', 13)
   const seas = word(page, 'KJV', 13, 1, /^sea$/)

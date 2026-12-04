@@ -1,0 +1,5 @@
+# Luke 18 KJV independent peer review
+
+Accepted at SHA-256 `10782be615e5fca79db99f497373f862b4f969dd177d6b1edfac13f9ac80dbc0`. I independently compared all 43 installed KJV verses with displayed Nestle 1904 and pinned CrossWire positional Greek evidence (`4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`). The real compiler passed every verse. No previously accepted chapter record required preservation.
+
+I checked the distinct prayer participants and appeals, the actual coordination and patience reading at 18:7, the explicit possessives and subjects around the commandments and wealth statements, the actual order of relatives, and the different pronoun roles in the final approach and request. The revised packet correctly groups the duration and the vengeance and concealment predicates, gives the adjective and judicial noun their own anchors, accounts separately for the man seen and the KJV subordinate sorrow clause, and assigns the repeated English for and mercy wording to the corresponding participant and verb respectively. I verified each affected selector and the exact final hash.
