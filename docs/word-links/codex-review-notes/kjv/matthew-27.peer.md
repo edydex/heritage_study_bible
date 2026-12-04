@@ -1,0 +1,9 @@
+# Matthew 27 KJV independent peer review
+
+Accepted on SHA-256 `3bf92e8a15fd75afb4639a35f909f2d50e7f2b4c41d84fde7741eec054fe36c3`. I compared all 66 displayed verses with the installed Nestle 1904 Greek and checked the CrossWire positional annotations pinned at SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`. The repository compiler passed all 66 verses. No previously registered verse object required preservation.
+
+- In 27:1–26 I checked the participants and recast roles across the exchanges with Judas and Pilate, the repeated descriptions of Jesus called Christ, and the added names and recipients in the KJV Greek witness. The revisions in 27:17 and 27:22 now give the written article and calling participle their own target phrases. The revised expression in 27:19 gives “nothing” its actual Greek word and accounts separately for the two supplied English verbs.
+- In 27:27–46 I checked the repeated personal and possessive roles, the distinct wine and vinegar readings, and the added Psalm quotation in 27:35. The revised 27:30 note explicitly distinguishes the object of spitting from the genitive possessor of the head, which the KJV renders as its striking object. The unexpressed article in 27:40 is separate from the actual noun for God. Both the transliterated words and the subsequent cry in 27:46 have distinct anchors for their repeated names.
+- In 27:47–66 I checked the sponge, resurrection, women, appointment and burial descriptions. The KJV's repeated reference to the body and the separately named time and possessive in 27:64 are explicitly accounted for. In 27:66 the Greek accompaniment with the guard is distinct from the KJV’s written action of setting a watch.
+
+The final file contains 861 groups, 75 explained Greek tokens and 55 explained English spans. The revisions were verified on the exact final hash.

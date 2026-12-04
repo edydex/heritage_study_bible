@@ -45,6 +45,14 @@ test('KJV Matthew 17:14 saying keeps its Greek verse 15 anchor', async ({ page }
   await expect(page.getByRole('button', { name: 'Show Original 17:15', exact: true })).toBeVisible()
 })
 
+test('KJV Mark 3:19 went selects the Greek arrival in 3:20', async ({ page }) => {
+  await compareWithGreek(page, 'mark', 3)
+  await word(page, 'KJV', 3, 19, /^went$/).click()
+  await expect(word(page, 'ORIGINAL', 3, 20, /^ἔρχεται$/)).toHaveClass(/bible-word-link-active/)
+  await expect(word(page, 'ORIGINAL', 3, 20, /^συνέρχεται$/)).not.toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 3:20', exact: true })).toBeVisible()
+})
+
 test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
   await compareWithGreek(page, 'revelation', 13)
   const seas = word(page, 'KJV', 13, 1, /^sea$/)

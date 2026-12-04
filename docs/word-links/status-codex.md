@@ -2,12 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 2,607 displayed verses. Only Matthew 26–27 remain in Matthew.
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 2,825 displayed verses. Matthew is complete. Mark 1 and 3 are complete, and Mark 2 is the next pending chapter.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
 
+- Completed the independent word-level review of all 1,071 displayed KJV verses in Matthew. This batch adds 218 reviewed verses in Matthew 26–27 and Mark 1 and 3. Mark 3:19 keeps the actual Greek house-arrival anchors in 3:20, with the difference in subject number documented. Confirmed the new anchor in the browser. The five-edition verifier and all 15 targeted Chromium tests passed.
 - Added 155 independently reviewed verses in Matthew 23–25 and 28. Preserved the existing Matthew 23:14 review. In Matthew 28 the KJV “teach” and BSB “make disciples” follow the actual disciple-making verb in 28:19, distinct from the teaching participle in 28:20. Verified the cross-translation highlight in Chromium.
 - Added 172 independently reviewed verses in Matthew 14, 17, 19, 20 and 22. Preserved Matthew 17:21. The browser verified that KJV 17:14 points to the actual speech participle in Greek 17:15. Matthew 20 keeps the departure at the physical Greek 20:5 positions. Matthew 22 separates the two Caesar cases and leaves the footstool wording unpaired from the distinct Greek reading.
 - Added 205 independently reviewed verses in Matthew 13, 15, 16, 18 and 21. Matthew 18:11 is preserved. In Matthew 21:29–31, both witnesses keep their own ordering of the sons' responses. The browser verified the shared reporting verb and the absence of a link between the different actions.
