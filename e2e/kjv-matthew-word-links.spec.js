@@ -60,3 +60,25 @@ test('KJV Matthew 3 leaves the explicit name John unpaired in verse 14', async (
   await john.click()
   await expect(page.locator('#verse-3-14 [data-translation="ORIGINAL"] .bible-word-link-active:visible')).toHaveCount(0)
 })
+
+test('KJV Matthew 9:10 matches Jesus and him within their respective clauses', async ({ page }) => {
+  await compareWithGreek(page, 9)
+  const greekName = words(page, 'ORIGINAL', 9, 10, /^Ἰησοῦ$/)
+  const greekPronouns = words(page, 'ORIGINAL', 9, 10, /^αὐτοῦ$/)
+  await words(page, 'KJV', 9, 10, /^Jesus$/).click()
+  await expect(greekPronouns.first()).toHaveClass(/bible-word-link-active/)
+  await expect(greekName).not.toHaveClass(/bible-word-link-active/)
+  await words(page, 'KJV', 9, 10, /^him$/).click()
+  await expect(greekName).toHaveClass(/bible-word-link-active/)
+  await expect(greekPronouns.first()).not.toHaveClass(/bible-word-link-active/)
+})
+
+test('KJV Matthew 11:30 links both instances of is to the shared Greek verb', async ({ page }) => {
+  await compareWithGreek(page, 11)
+  const english = words(page, 'KJV', 11, 30, /^is$/)
+  const greek = words(page, 'ORIGINAL', 11, 30, /^ἐστιν$/)
+  await expect(english).toHaveCount(2)
+  await greek.click()
+  await expect(english.first()).toHaveClass(/bible-word-link-active/)
+  await expect(english.last()).toHaveClass(/bible-word-link-active/)
+})

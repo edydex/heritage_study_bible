@@ -15,6 +15,13 @@ async function compareWithGreek(page, book, chapter) {
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
 }
 
+test('Romans 1:3 keeps Jesus on its Greek 1:4 occurrence', async ({ page }) => {
+  await compareWithGreek(page, 'romans', 1)
+  await word(page, 'KJV', 1, 3, /^Jesus$/).click()
+  await expect(word(page, 'ORIGINAL', 1, 4, /^Ἰησοῦ$/)).toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 1:4', exact: true })).toBeVisible()
+})
+
 test('Romans 1:9 always selects the Greek word in 1:10', async ({ page }) => {
   await compareWithGreek(page, 'romans', 1)
   await word(page, 'KJV', 1, 9, /^always$/).click()
