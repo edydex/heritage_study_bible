@@ -129,6 +129,14 @@ test('KJV Luke 20:42 preserves the two Lord roles and leaves the added connectiv
   await expect(speaker).not.toHaveClass(/bible-word-link-active/)
 })
 
+test('KJV Luke 24:46 said selects the actual Greek speech verb in 24:45', async ({ page }) => {
+  await compareWithGreek(page, 'luke', 24)
+  await word(page, 'KJV', 24, 46, /^said$/).click()
+  await expect(word(page, 'ORIGINAL', 24, 45, /^εἶπεν$/)).toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 24:45', exact: true })).toBeVisible()
+  await expect(word(page, 'KJV', 24, 46, /^behoved$/)).toHaveAttribute('data-word-paired', 'false')
+})
+
 test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
   await compareWithGreek(page, 'revelation', 13)
   const seas = word(page, 'KJV', 13, 1, /^sea$/)

@@ -1,0 +1,5 @@
+# John 1 KJV independent peer review
+
+Accepted at SHA-256 `98c3783176092abb3ee5e7552b60590502ce46d1757b23635525cfa9bcd83095`. I independently compared every one of the 51 displayed KJV verses with installed Nestle 1904 and pinned CrossWire positional Greek evidence (`4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`). All verses passed the repository compiler and there was no earlier approved chapter object to preserve.
+
+I verified the exact repeating opening words, the God/Son distinction in 1:18, the additional rank clause and different site in 1:27–28, the invitation form in 1:39, the name and added connector details of 1:42, and distinct statements in the confession and closing prediction. The last corrections group the baptism predicate, separate the two substantive participles from their articles, keep the two parts of the temporal expression together, and give the comparative genitive its proper English relation. Each final selector and the packet hash were independently verified.
