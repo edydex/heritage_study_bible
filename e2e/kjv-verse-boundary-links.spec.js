@@ -155,6 +155,16 @@ test('KJV John 9:35 pairs the title Son without pairing the different name', asy
   await expect(word(page, 'ORIGINAL', 9, 35, /^ἀνθρώπου$/)).not.toHaveClass(/bible-word-link-active/)
 })
 
+test('KJV John 20:25 pairs the first print and leaves the repeated print unpaired', async ({ page }) => {
+  await compareWithGreek(page, 'john', 20)
+  const prints = word(page, 'KJV', 20, 25, /^print$/)
+  await expect(prints).toHaveCount(2)
+  await expect(prints.last()).toHaveAttribute('data-word-paired', 'false')
+  await prints.first().click()
+  await expect(word(page, 'ORIGINAL', 20, 25, /^τύπον$/)).toHaveClass(/bible-word-link-active/)
+  await expect(word(page, 'ORIGINAL', 20, 25, /^τόπον$/)).not.toHaveClass(/bible-word-link-active/)
+})
+
 test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
   await compareWithGreek(page, 'revelation', 13)
   const seas = word(page, 'KJV', 13, 1, /^sea$/)
