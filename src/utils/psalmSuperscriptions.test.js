@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import ukrainian from '../../public/data/translations/UKRK/psalms.json'
 import russian from '../../public/data/translations/SYNO-W/psalms.json'
+import canonicalToNative from '../../public/data/versification/SYNO-W.canonical-to-native.json'
 import {
+  getParallelPsalmNumberLabel,
   getVerseTextWithPsalmSuperscription,
   getPsalmSuperscription,
   hasPsalmSuperscription,
@@ -11,6 +13,37 @@ import {
 } from './psalmSuperscriptions'
 
 describe('psalm superscriptions', () => {
+  it.each([
+    [3, 'Psalm 3 (Synodal numbering)', [3]],
+    [9, 'Psalm 9 (Synodal numbering)', [9]],
+    [10, 'Psalm 9 (Synodal numbering)', [9]],
+    [22, 'Psalm 21 (Synodal numbering)', [21]],
+    [114, 'Psalm 113 (Synodal numbering)', [113]],
+    [115, 'Psalm 113 (Synodal numbering)', [113]],
+    [116, 'Psalms 114–115 (Synodal numbering)', [114, 115]],
+    [119, 'Psalm 118 (Synodal numbering)', [118]],
+    [147, 'Psalms 146–147 (Synodal numbering)', [146, 147]],
+    [148, 'Psalm 148 (Synodal numbering)', [148]],
+  ])('shows the native Synodal chapter label on Western Psalm %i', (chapter, label, expected) => {
+    const prefix = `Psalms|${chapter}|`
+    const references = Object.entries(canonicalToNative.map)
+      .filter(([key]) => key.startsWith(prefix))
+      .flatMap(([, refs]) => refs)
+    const nativeChapters = [...new Set(references.map(reference => Number(reference.split('|')[1])))].sort((a, b) => a - b)
+    expect(nativeChapters).toEqual(expected)
+    expect(getParallelPsalmNumberLabel('Psalms', chapter, 'SYNO-W')).toBe(label)
+  })
+
+  it('shows the retained Ukrainian chapter number and skips unrelated columns', () => {
+    expect(ukrainian.chapters.find(chapter => chapter.number === 10)?.verses[0].text).toMatch(/^Чому, Господи/)
+    expect(ukrainian.chapters.find(chapter => chapter.number === 115)?.verses[0].text).toMatch(/^Не нам, Господи/)
+    expect(getParallelPsalmNumberLabel('Psalms', 10, 'UKRK')).toBe('Psalm 10')
+    expect(getParallelPsalmNumberLabel('Psalms', 116, 'UKRK')).toBe('Psalm 116')
+    expect(getParallelPsalmNumberLabel('Psalms', 22, 'ORIGINAL')).toBeNull()
+    expect(getParallelPsalmNumberLabel('Psalms', 0, 'SYNO-W')).toBeNull()
+    expect(getParallelPsalmNumberLabel('Joel', 3, 'SYNO-W')).toBeNull()
+  })
+
   it('loads superscription text for known psalms', () => {
     expect(getPsalmSuperscription(23)).toBe('A Psalm by David.')
   })

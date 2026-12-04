@@ -3,6 +3,7 @@ import { interactiveWordRanges } from '../services/wordStudy'
 import WordStudyDialog from './WordStudyDialog'
 import { HebrewVariantDialog, HebrewVariantMarker, HebrewVariantVerseText } from './HebrewVariantReading'
 import { loadHebrewVariantIndex } from '../data/hebrewVariants'
+import { formatHebrewSourceReference, hebrewChapterNumbering, showHebrewVerseNotes } from '../data/hebrewVersification'
 import { getTranslationById, loadTranslation } from '../data/translations'
 import { useEffect, useLayoutEffect, useMemo, useRef, useCallback, useState } from 'react'
 import VerseText, { TextualAdditionNotes } from './VerseText'
@@ -10,12 +11,12 @@ import BibleChapter from './BibleChapter'
 import { textualAdditionRanges } from '../data/textualAdditions'
 import { useBsbFootnotes } from '../data/bsbFootnotes'
 import VerseNumber from './VerseNumber'
-import { loadGreekWordLinks, greekWordLinkTranslations, originalSourceForBook, originalVerseLanguage, visibleVerseText, HEBREW_SOURCE_EDITION, HEBREW_SOURCE_TITLE, HEBREW_SOURCE_LICENSE } from '../data/originalLanguages'
+import { loadGreekWordLinks, greekWordLinkTranslations, originalSourceForBook, originalVerseLanguage, visibleVerseText, HEBREW_SOURCE_LICENSE } from '../data/originalLanguages'
 import { chapterWordAnchors } from '../services/parallelWordAnchors'
 import { getVerseLayout } from '../utils/verseLayout'
 import { getParallelVerseHighlightClasses } from '../utils/highlightColors'
 import { UKRK_DISPLAY_ABBR, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
-import { psalmComparisonVerseNumber } from '../utils/psalmSuperscriptions'
+import { getParallelPsalmNumberLabel, psalmComparisonVerseNumber } from '../utils/psalmSuperscriptions'
 
 function MissingVerse({ translationId, joinedWith }) {
   return (
@@ -25,19 +26,11 @@ function MissingVerse({ translationId, joinedWith }) {
   )
 }
 
-function HebrewHeading({ heading, chapter, bookName }) {
-  if (!heading) return null
-  return <div className="mb-3 border-b pb-2">
-    <p className="text-xs">Hebrew source heading · {heading.sourceRefs.join(', ')}</p>
-    <p dir="rtl" lang="he" className="mt-1 text-lg" data-verse-content data-book={bookName}
-      data-chapter={chapter} data-verse={0} data-translation="ORIGINAL">{heading.text}</p>
-  </div>
-}
-
-function HebrewVerseNotes({ verse }) {
+function HebrewVerseNotes({ verse, numbering }) {
+  if (!showHebrewVerseNotes(verse, numbering)) return null
   return (
-    <div className="px-2 pb-2 text-xs text-gray-500 dark:text-gray-400" onClick={event => event.stopPropagation()}>
-      <span>{originalVerseLanguage(verse)} · {HEBREW_SOURCE_EDITION} {verse.sourceRefs?.join(', ')}</span>
+    <div data-hebrew-verse-notes className="px-2 pb-2 text-xs text-gray-500 dark:text-gray-400" onClick={event => event.stopPropagation()}>
+      <span>{formatHebrewSourceReference(verse)}</span>
       {verse.variants?.length > 0 && <details className="mt-1"><summary>Readings (qere)</summary><p className="mt-1">{verse.variants.map((variant, i) => <span key={i} className="block">Written: <bdi dir="rtl" className="text-base">{variant.written}</bdi> · Read: <bdi dir="rtl" className="text-base">{variant.reading}</bdi></span>)}</p></details>}
     </div>
   )
@@ -48,6 +41,12 @@ function reviewedVerseCount(chapter, data) {
     const entry = data?.verses?.[`${chapter.number}:${verse.number}`]
     return entry?.review?.completeAccounting && entry.targetText === visibleVerseText(verse.text)
   }).length
+}
+
+function ColumnHeading({ translation, psalmNumber }) {
+  return <h3 className="mb-2 px-2 font-semibold">
+    {translation} {psalmNumber && <span className="block text-xs font-normal text-gray-600 dark:text-gray-400">{psalmNumber}</span>}
+  </h3>
 }
 
 function ParallelBibleChapter({
@@ -95,6 +94,11 @@ function ParallelBibleChapter({
     translation === 'BSB' && !selectionMode ? bsbFootnotes.get(`${chapter}:${verse}`) : undefined
   const source = originalSourceForBook(bookName)
   const hebrew = original && source.id === 'WLC-OSHB'
+  const numbering = useMemo(() => hebrew ? hebrewChapterNumbering(secondaryChapter, bookName) : null, [hebrew, secondaryChapter, bookName])
+  const primaryPsalmNumber = getParallelPsalmNumberLabel(bookName, primaryChapter.number, primaryTranslationId)
+  const secondaryPsalmNumber = getParallelPsalmNumberLabel(bookName, secondaryChapter?.number, secondaryTranslationId)
+  const primaryLabel = translationDisplayAbbr(primaryTranslationId)
+  const secondaryLabel = hebrew ? 'Hebrew / Aramaic' : original ? source.label : translationDisplayAbbr(secondaryTranslationId)
   const [hebrewVariants, setHebrewVariants] = useState(null)
   const [hebrewVariantError, setHebrewVariantError] = useState(false)
   const [hebrewVariantRetry, setHebrewVariantRetry] = useState(0)
@@ -172,9 +176,14 @@ function ParallelBibleChapter({
     return new Map((primaryChapter?.verses || []).map(verse => [verse.parallelNumber ?? verse.number, verse]))
   }, [primaryChapter])
 
-  const secondaryVerseMap = useMemo(() => {
-    return new Map((secondaryChapter?.verses || []).map(verse => [verse.parallelNumber ?? verse.number, verse]))
-  }, [secondaryChapter])
+  const secondaryVerses = useMemo(() => {
+    const verses = secondaryChapter?.verses ?? []
+    const title = hebrew ? secondaryChapter?.superscription : null
+    return title && !verses.some(verse => verse.number === 0)
+      ? [{ ...title, number: 0, isSuperscription: true }, ...verses]
+      : verses
+  }, [hebrew, secondaryChapter])
+  const secondaryVerseMap = useMemo(() => new Map(secondaryVerses.map(verse => [verse.parallelNumber ?? verse.number, verse])), [secondaryVerses])
 
   const getWords = useCallback((side, rowNumber) => {
     if (selectionMode) return []
@@ -194,6 +203,7 @@ function ParallelBibleChapter({
       lookupLinks: links?.[primary ? 'lookupPrimary' : 'lookupSecondary'].get(ref),
       unpairedNotes: links?.[primary ? 'primaryNotes' : 'secondaryNotes'].get(ref),
       sourceReferences: links?.[primary ? 'primarySourceReferences' : 'secondarySourceReferences'].get(ref),
+      originalReference: hebrew && !primary ? formatHebrewSourceReference(verse) : undefined,
     })
   }, [selectionMode, primaryVerseMap, secondaryVerseMap, primaryChapter.number, chapterLinks, separateOriginal, hebrew, showWordLinks,
     bookName, primaryTranslationId, secondaryTranslationId, primaryOriginal, original])
@@ -328,6 +338,7 @@ function ParallelBibleChapter({
       {(original || canLink) && <div className="mb-4 rounded-lg border border-gray-200 p-3 text-sm text-gray-600 dark:border-gray-700 dark:text-gray-300">
         <div className="font-semibold text-gray-900 dark:text-gray-100">{original ? 'Original languages' : 'Word links'} · {hebrew ? 'Hebrew / Aramaic' : 'Greek New Testament'}</div>
         <p><a className="underline" href={source.url} target="_blank" rel="noreferrer">{source.title}</a>.</p>
+        {numbering?.summary && <p className="mt-1 text-xs" data-hebrew-numbering-summary>{numbering.summary}</p>}
         {source.id === 'N1904' && <div className="text-xs mt-1">
           <div>Greek comparison: Nestle 1904 (critical text).</div>
           {[primaryTranslationId, secondaryTranslationId].filter(id => id !== 'ORIGINAL').map(id => <div key={id}>{translationDisplayAbbr(id)} NT: {getTranslationById(id)?.greekSource}</div>)}
@@ -335,14 +346,16 @@ function ParallelBibleChapter({
         {separateOriginal && <p className="mt-2">This chapter uses separate columns because the verse numbers have no checked alignment yet. Tap or hold an original word to study it.</p>}
         {hebrew && <details className="mt-2 text-xs">
           <summary>Source and verse numbering</summary>
-          <p className="mt-1">{HEBREW_SOURCE_TITLE}. Written readings appear in the text. Traditional read-aloud alternatives (qere) are listed separately. Hebrew and Aramaic labels follow source morphology. Original source references are retained where numbering differs. Nehemiah 7:68 is absent from this witness.</p>
+          {numbering?.summary && <p className="mt-1" data-hebrew-numbering-detail>{numbering.summary}</p>}
+          {numbering?.splitDetail && <p className="mt-1">{numbering.splitDetail}</p>}
+          <p className="mt-1">Hebrew manuscripts mark verse endings with the sof pasuq (׃) and carry no verse numbers. Printers numbered verses in the 16th century, and Hebrew editions number marked titles that English Bibles print without a number.</p>
+          <p className="mt-1">Written readings appear in the text. Traditional read-aloud alternatives (qere) are listed separately. Hebrew and Aramaic labels follow source morphology. Nehemiah 7:68 is absent from this witness.</p>
           <p className="mt-1">{HEBREW_SOURCE_LICENSE}. <a className="underline" href="https://github.com/openscriptures/morphhb">Open Scriptures Hebrew Bible</a>.</p>
         </details>}
         {hebrewEdition && <HebrewVariantMarker detail={hebrewEdition} chapterEdition onOpen={setOpenHebrewVariant} />}
         {hebrew && hebrewVariantError && <p role="status" className="mt-2 text-xs">
           Hebrew variant notes could not load. <button type="button" className="underline" onClick={() => setHebrewVariantRetry(value => value + 1)}>Retry variant notes</button>
         </p>}
-        {hebrew && !separateOriginal && <HebrewHeading heading={secondaryChapter?.superscription} chapter={secondaryChapter?.number} bookName={bookName} />}
         {canLink && !separateOriginal ? <>
           <label className="mt-2 flex items-center gap-2"><input type="checkbox" checked={showWordLinks} onChange={event => setShowWordLinks(event.target.checked)} /> Word links</label>
           {!selectionMode && <p className="mt-2 text-xs">Tap a word to highlight its match in both columns. Hold it, or choose Study word, for occurrences.</p>}
@@ -366,7 +379,7 @@ function ParallelBibleChapter({
       />}
       {separateOriginal ? <div className="grid grid-cols-2 gap-2 sm:gap-4">
         <section aria-label={`${translationDisplayAbbr(primaryTranslationId)} chapter text`} className="min-w-0 [overflow-wrap:anywhere]">
-          <h3 className="mb-2 px-2 font-semibold">{translationDisplayAbbr(primaryTranslationId)}</h3>
+          <ColumnHeading translation={primaryLabel} psalmNumber={primaryPsalmNumber} />
           <BibleChapter
             chapter={primaryChapter} bookName={bookName} translationId={primaryTranslationId}
             hasCommentary={hasCommentary} onVerseClick={onVerseClick} isBookmarked={isBookmarked}
@@ -377,12 +390,13 @@ function ParallelBibleChapter({
         </section>
         <section aria-label="Original chapter text" className="min-w-0 rounded-lg border border-gray-200 dark:border-gray-700 px-2 [overflow-wrap:anywhere]">
           <h3 className="my-2 font-semibold">{hebrew ? 'Original Hebrew / Aramaic' : 'Original Greek'}</h3>
-          {hebrew && <HebrewHeading heading={secondaryChapter?.superscription} chapter={secondaryChapter?.number} bookName={bookName} />}
-          {secondaryChapter?.verses?.length ? secondaryChapter.verses.map(verse => (
+          {secondaryVerses.length ? secondaryVerses.map(verse => (
             <div key={verse.number} className="mb-2 border-b border-gray-200 dark:border-gray-700">
               <div className="flex items-baseline gap-1.5">
-                <span className="flex-none text-xs font-semibold text-gray-500 dark:text-gray-400">{verse.number}</span>
-                <p className="verse-text min-w-0 flex-1" style={verseStyle} dir={source.direction}
+                {hebrew ? <VerseNumber number={verse.number} textSize={14} selectionMode={selectionMode}
+                  sourceReference={formatHebrewSourceReference(verse)} />
+                  : <span className="flex-none text-xs font-semibold text-gray-500 dark:text-gray-400">{verse.number}</span>}
+                <p className={`verse-text min-w-0 flex-1 ${verse.isSuperscription ? 'italic text-gray-500 dark:text-gray-400' : ''}`} style={verseStyle} dir={source.direction}
                   lang={hebrew ? verse.languages?.length === 1 ? verse.languages[0] : 'he' : 'grc'}
                   data-verse-content data-book={bookName} data-chapter={secondaryChapter.number}
                   data-verse={verse.number} data-translation={secondaryTranslationId}>
@@ -390,16 +404,21 @@ function ParallelBibleChapter({
                     activeWordLink={activeWord?.id} onWordLink={studyWord} onWordTap={selectWord} />
                 </p>
               </div>
-              {hebrew && <HebrewVerseNotes verse={verse} />}
+              {hebrew && <HebrewVerseNotes verse={verse} numbering={numbering} />}
             </div>
           )) : <MissingVerse translationId={secondaryTranslationId} />}
         </section>
       </div> : <div className="space-y-2">
+        {(primaryPsalmNumber || secondaryPsalmNumber) && <div className="grid grid-cols-2 gap-2 px-2 text-sm" aria-label="Parallel Psalm numbers">
+          <ColumnHeading translation={primaryLabel} psalmNumber={primaryPsalmNumber} />
+          <ColumnHeading translation={secondaryLabel} psalmNumber={secondaryPsalmNumber} />
+        </div>}
         {verseNumbers.map((rowNumber, rowIndex) => {
           const primaryVerse = primaryVerseMap.get(rowNumber)
           const secondaryVerse = secondaryVerseMap.get(rowNumber)
           const verseNumber = primaryVerse?.number ?? rowNumber
           const secondaryNumber = secondaryVerse?.number ?? rowNumber
+          const hebrewReference = hebrew ? formatHebrewSourceReference(secondaryVerse) : undefined
           const primaryJoinedWith = !primaryVerse && primaryVerseMap.get(rowNumber + 1)?.combinedWithPrevious ? rowNumber + 1 : null
           const secondaryJoinedWith = !secondaryVerse && secondaryVerseMap.get(rowNumber + 1)?.combinedWithPrevious ? rowNumber + 1 : null
           const ref = `${primaryChapter.number}:${verseNumber}`
@@ -461,7 +480,7 @@ function ParallelBibleChapter({
                 </span>
               )}
               <div className="hidden md:grid md:grid-cols-2 md:gap-3 md:p-2">
-                <div className="group flex items-start gap-2 rounded-md p-2 hover:bg-white/70 dark:hover:bg-gray-950 cursor-pointer" onClick={selectionMode ? undefined : () => handleVerseClick(rowNumber)}>
+                <div className={`group flex items-start gap-2 rounded-md p-2 hover:bg-white/70 dark:hover:bg-gray-950 cursor-pointer ${isSuperscription && !primaryVerse ? 'invisible' : ''}`} onClick={selectionMode ? undefined : () => handleVerseClick(rowNumber)}>
                   <VerseNumber number={verseNumber} label={primaryVerse?.numberLabel} bookmarked={bookmarked} selectionMode={selectionMode || Boolean(primaryJoinedWith)} textSize={textSize} onToggle={() => onBookmarkToggle(primaryChapter.number, verseNumber, primaryVerse?.text || secondaryVerse?.text || '')} />
                   <p
                     className={`verse-text flex-1 ${isSuperscription ? 'italic text-gray-500 dark:text-gray-400' : 'text-gray-800 dark:text-gray-200'}`}
@@ -476,8 +495,8 @@ function ParallelBibleChapter({
                   </p>
                 </div>
 
-                <div className="flex items-start gap-2 rounded-md p-2 hover:bg-white/60 dark:hover:bg-gray-950 cursor-pointer" onClick={selectionMode ? undefined : () => handleVerseClick(rowNumber)}>
-                  <VerseNumber number={secondaryNumber} label={secondaryVerse?.numberLabel} bookmarked={bookmarked} selectionMode={selectionMode || Boolean(primaryJoinedWith)} textSize={textSize} onToggle={() => onBookmarkToggle(primaryChapter.number, verseNumber, primaryVerse?.text || secondaryVerse?.text || '')} />
+                <div className={`flex items-start gap-2 rounded-md p-2 hover:bg-white/60 dark:hover:bg-gray-950 cursor-pointer ${isSuperscription && !secondaryVerse ? 'invisible' : ''}`} onClick={selectionMode ? undefined : () => handleVerseClick(rowNumber)}>
+                  <VerseNumber number={secondaryNumber} label={secondaryVerse?.numberLabel} bookmarked={bookmarked} selectionMode={selectionMode || Boolean(primaryJoinedWith)} textSize={textSize} sourceReference={hebrewReference} onToggle={() => onBookmarkToggle(primaryChapter.number, verseNumber, primaryVerse?.text || secondaryVerse?.text || '')} />
                   <p
                     className={`verse-text flex-1 ${isSuperscription ? 'italic text-gray-500 dark:text-gray-400' : 'text-gray-700 dark:text-gray-300'}`}
                     style={verseStyle}
@@ -495,7 +514,7 @@ function ParallelBibleChapter({
               </div>
 
               <div className="md:hidden p-2 space-y-2">
-                <div className="rounded-md bg-white dark:bg-black p-2 cursor-pointer" onClick={selectionMode ? undefined : () => handleVerseClick(rowNumber)}>
+                <div className="rounded-md bg-white dark:bg-black p-2 cursor-pointer" hidden={isSuperscription && !primaryVerse} onClick={selectionMode ? undefined : () => handleVerseClick(rowNumber)}>
                   <div className="text-[11px] uppercase tracking-wide text-primary dark:text-blue-400 font-semibold mb-1">{translationDisplayAbbr(primaryTranslationId)}</div>
                   <div className="flex items-start gap-2 group">
                     <VerseNumber number={verseNumber} label={primaryVerse?.numberLabel} bookmarked={bookmarked} selectionMode={selectionMode || Boolean(primaryJoinedWith)} textSize={textSize} onToggle={() => onBookmarkToggle(primaryChapter.number, verseNumber, primaryVerse?.text || secondaryVerse?.text || '')} />
@@ -513,10 +532,10 @@ function ParallelBibleChapter({
                   </div>
                 </div>
 
-                <div className="rounded-md bg-white/70 dark:bg-black p-2 cursor-pointer" onClick={selectionMode ? undefined : () => handleVerseClick(rowNumber)}>
-                  <div className="text-[11px] uppercase tracking-wide text-gray-600 dark:text-gray-400 font-semibold mb-1">{original ? hebrew ? `${originalVerseLanguage(secondaryVerse)} · ${HEBREW_SOURCE_EDITION}` : source.label : translationDisplayAbbr(secondaryTranslationId)}</div>
+                <div className="rounded-md bg-white/70 dark:bg-black p-2 cursor-pointer" hidden={isSuperscription && !secondaryVerse} onClick={selectionMode ? undefined : () => handleVerseClick(rowNumber)}>
+                  <div className="text-[11px] uppercase tracking-wide text-gray-600 dark:text-gray-400 font-semibold mb-1">{hebrew ? originalVerseLanguage(secondaryVerse) : secondaryLabel}</div>
                   <div className="flex items-start gap-2">
-                    <VerseNumber number={secondaryNumber} label={secondaryVerse?.numberLabel} bookmarked={bookmarked} selectionMode={selectionMode || Boolean(primaryJoinedWith)} textSize={textSize} onToggle={() => onBookmarkToggle(primaryChapter.number, verseNumber, primaryVerse?.text || secondaryVerse?.text || '')} />
+                    <VerseNumber number={secondaryNumber} label={secondaryVerse?.numberLabel} bookmarked={bookmarked} selectionMode={selectionMode || Boolean(primaryJoinedWith)} textSize={textSize} sourceReference={hebrewReference} onToggle={() => onBookmarkToggle(primaryChapter.number, verseNumber, primaryVerse?.text || secondaryVerse?.text || '')} />
                     <p
                       className={`verse-text flex-1 ${isSuperscription ? 'italic text-gray-500 dark:text-gray-400' : 'text-gray-700 dark:text-gray-300'}`}
                       style={verseStyle}
@@ -538,7 +557,7 @@ function ParallelBibleChapter({
                   ? 'No unambiguous translation phrase link is installed for this verse.'
                   : 'Word links are unavailable here because the source or translation wording differs from the mapping.'}
               </p>}
-              {hebrew && secondaryVerse && <HebrewVerseNotes verse={secondaryVerse} />}
+              {hebrew && <HebrewVerseNotes verse={secondaryVerse} numbering={numbering} />}
             </div>
           )
         })}

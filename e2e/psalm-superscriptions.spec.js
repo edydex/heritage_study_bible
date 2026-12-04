@@ -50,6 +50,25 @@ test('Ukrainian and Russian Psalm 51 show their own heading before the aligned p
   await expectGapAfterHeading(page, 51)
 })
 
+for (const { chapter, width, synodal } of [
+  { chapter: 22, width: 1280, synodal: 'Psalm 21' },
+  { chapter: 116, width: 390, synodal: 'Psalms 114–115' },
+  { chapter: 147, width: 1280, synodal: 'Psalms 146–147' },
+]) {
+  test(`parallel Psalm ${chapter} labels the Ukrainian and Synodal chapter numbers at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 844 })
+    await openPsalm(page, chapter, 'UKRK', 'SYNO-W')
+    await enableParallel(page, /^SYNO-W Selected Russian Synodal/)
+
+    const headings = page.locator('[aria-label="Parallel Psalm numbers"]')
+    await expect(headings.getByRole('heading', { name: `UKRK-R Psalm ${chapter}`, exact: true })).toBeVisible()
+    await expect(headings.getByRole('heading', { name: `SYNO-W ${synodal} (Synodal numbering)`, exact: true })).toBeVisible()
+    const firstBodyRow = page.locator(`#verse-${chapter}-1`)
+    await expect(verse(firstBodyRow, 'UKRK', 1)).toBeVisible()
+    await expect(verse(firstBodyRow, 'SYNO-W', 1)).toBeVisible()
+  })
+}
+
 test('Parallel Psalm 60 lines up Ukrainian and Western body text at their printed references', async ({ page }) => {
   await openPsalm(page, 60, 'UKRK', 'BSB')
   await enableParallel(page, /^BSB Selected Berean Standard Bible/)

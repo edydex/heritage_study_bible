@@ -1,5 +1,6 @@
 import { loadTranslation } from '../data/translations'
 import { hebrewOriginalBooks, visibleVerseText, verseWordLinks, loadGreekWordLinks, greekWordLinkTranslations, HEBREW_SOURCE_TITLE, originalSourceForBook } from '../data/originalLanguages'
+import { formatHebrewSourceReference } from '../data/hebrewVersification'
 import { occurrenceWordAnchors } from './parallelWordAnchors'
 import { translationDisplayText } from '../utils/translationDisplay'
 
@@ -116,7 +117,7 @@ export function hebrewOccurrences(data, lemmaId) {
     const ranges = entry.words.filter(row => row[2].includes(lemmaId)).map(row => row.slice(0, 2))
     if (!ranges.length) continue
     const [chapter, verse] = key.split(':').map(Number)
-    result.push({ book: book.name, chapter, verse, heading: verse === 0, text: entry.text, count: ranges.length, ranges })
+    result.push({ book: book.name, chapter, verse, heading: verse === 0, sourceRefs: entry.sourceRefs, text: entry.text, count: ranges.length, ranges })
   }
   return result
 }
@@ -128,8 +129,11 @@ export async function sourceVerseWords(word) {
   const book = corpus.books.find(book => book.name === word.book)
   const references = word.sourceReferences || (word.translationId === 'UKRK' ? [] : [{ chapter: word.chapter, verse: word.verse }])
   return references.flatMap(reference => {
-    const verse = book?.chapters.find(chapter => chapter.number === reference.chapter)?.verses.find(verse => verse.number === reference.verse)
-    return interactiveWordRanges(verse?.text || '', [], { book: word.book, ...reference, translationId: 'ORIGINAL', comparisonTranslationId: word.comparisonTranslationId || word.translationId })
+    const chapter = book?.chapters.find(chapter => chapter.number === reference.chapter)
+    const verse = (reference.verse === 0 ? chapter?.superscription : null)
+      ?? chapter?.verses.find(verse => verse.number === reference.verse)
+    return interactiveWordRanges(verse?.text || '', [], { book: word.book, ...reference, translationId: 'ORIGINAL', comparisonTranslationId: word.comparisonTranslationId || word.translationId,
+      originalReference: formatHebrewSourceReference(verse) })
   })
 }
 export async function studyWord(word) {

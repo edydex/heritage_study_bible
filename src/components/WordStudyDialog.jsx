@@ -3,7 +3,8 @@ import { studyWord, sourceVerseWords, loadOccurrenceTranslations, occurrenceKey 
 import GreekWordForm from './GreekWordForm'
 import { TextualAdditionBracket } from './VerseText'
 import { textualAdditionRanges } from '../data/textualAdditions'
-import { greekWordLinkTranslations, HEBREW_SOURCE_EDITION, HEBREW_SOURCE_LICENSE } from '../data/originalLanguages'
+import { formatHebrewSourceReference } from '../data/hebrewVersification'
+import { greekWordLinkTranslations, HEBREW_SOURCE_LICENSE } from '../data/originalLanguages'
 import { getTranslationById } from '../data/translations'
 import { NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
 import { UKRK_DISPLAY_ABBR, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
@@ -78,6 +79,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
   }
   return <dialog ref={dialog} data-word-study-scroll-region="true" onCancel={onClose} onClick={event => { if (event.target === dialog.current) onClose() }} className="word-study-dialog overflow-y-auto rounded-xl bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 p-5" aria-label={`Word study: ${displayedWord}`}>
     <header className="flex items-center justify-between gap-4"><h2 className="text-xl font-semibold">{displayedStudyWord}</h2><button autoFocus onClick={onClose} aria-label="Close word study" className="p-2">✕</button></header>
+    {studyTarget.originalReference && <p className="text-sm mt-1 text-gray-600 dark:text-gray-300" data-studied-source-reference>{studyTarget.originalReference}</p>}
     {word.notes?.length > 0 && <details className="mt-3 text-sm"><summary>Reading note</summary>{word.notes.map((note, index) => <p key={index} className="mt-1">{note}</p>)}</details>}
     {word.translationId !== 'ORIGINAL' && !word.sourceRange && hasSourceVerse && <div className="mt-3 border rounded p-3">
       <button className="underline" disabled={sourceLoading} onClick={openSourceVerse}>{russian ? (sourceLoading ? 'Загрузка оригинала…' : sourceWords ? 'Загрузить оригинал ещё раз' : 'Изучить слова оригинала в этом стихе') : (sourceLoading ? 'Loading original verse…' : sourceWords ? 'Reload original verse' : 'Study original words in this verse')}</button>
@@ -118,7 +120,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
           return <li key={occurrenceKey(row)}><button disabled={!navigateToOriginal && !checkedUkrainianReference} className="text-left w-full rounded border border-gray-200 dark:border-gray-700 p-3" onClick={() => {
             onClose()
             if (navigateToOriginal) onNavigate?.(row.book, destination.chapter, destination.verse ?? 1, 'ORIGINAL')
-            else onNavigate?.(row.book, destination.chapter, destination.verse || 1)
+            else onNavigate?.(row.book, destination.chapter, destination.verse ?? 1)
           }}>
             <strong>{row.book} {row.chapter}{row.heading ? ' · source heading' : `:${row.verse}`}</strong>
             {translation && <div className="mt-2" data-occurrence-translation={comparisonTranslationId}>
@@ -134,7 +136,8 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
               {translation.status === 'matched' && translation.missingCount > 0 && <p className="text-xs mt-1 text-gray-600 dark:text-gray-300">Some occurrences in this verse have no checked translation match.</p>}
             </div>}
             <p className={`mt-2 ${showTranslation ? 'text-sm text-gray-600 dark:text-gray-300' : ''}`}>
-              {showTranslation && <span className="block text-xs mb-1">{data.sourceId === 'N1904' ? 'Greek · N1904' : `Hebrew / Aramaic · ${HEBREW_SOURCE_EDITION}`}</span>}
+              {showTranslation && <span className="block text-xs mb-1">{data.sourceId === 'N1904' ? 'Greek · N1904'
+                : formatHebrewSourceReference({ sourceRefs: row.sourceRefs, languages: group.language ? [group.language] : undefined }) || 'Hebrew / Aramaic'}</span>}
               <OccurrenceText text={row.text} translationId={data.sourceId} ranges={row.ranges} additions={textualAdditionRanges(
                 data.sourceId, row.book, row.chapter, row.verse, row.text
               )} />
