@@ -38,6 +38,13 @@ test('Acts 19:41 links dismissed to its original 19:40 anchor', async ({ page })
   await expect(page.getByRole('button', { name: 'Show Original 19:40', exact: true })).toBeVisible()
 })
 
+test('KJV Matthew 17:14 saying keeps its Greek verse 15 anchor', async ({ page }) => {
+  await compareWithGreek(page, 'matthew', 17)
+  await word(page, 'KJV', 17, 14, /^saying$/).click()
+  await expect(word(page, 'ORIGINAL', 17, 15, /^λέγων$/)).toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 17:15', exact: true })).toBeVisible()
+})
+
 test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
   await compareWithGreek(page, 'revelation', 13)
   const seas = word(page, 'KJV', 13, 1, /^sea$/)

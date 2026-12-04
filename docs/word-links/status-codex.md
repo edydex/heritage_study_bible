@@ -2,12 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 2,280 displayed verses. Matthew 14 is the first chapter with review still pending.
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 2,452 displayed verses. Matthew 1–22 are complete. Matthew 23 is next.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
 
+- Added 172 independently reviewed verses in Matthew 14, 17, 19, 20 and 22. Preserved Matthew 17:21. The browser verified that KJV 17:14 points to the actual speech participle in Greek 17:15. Matthew 20 keeps the departure at the physical Greek 20:5 positions. Matthew 22 separates the two Caesar cases and leaves the footstool wording unpaired from the distinct Greek reading.
 - Added 205 independently reviewed verses in Matthew 13, 15, 16, 18 and 21. Matthew 18:11 is preserved. In Matthew 21:29–31, both witnesses keep their own ordering of the sons' responses. The browser verified the shared reporting verb and the absence of a link between the different actions.
 - Matthew 12 passed independent semantic review for all 50 verses. Browser testing confirmed that KJV and BSB highlight the first “blind” at 12:22 together. The second KJV occurrence has no Greek counterpart in the installed edition and stays unpaired.
 - 2026-12-04. Closed the KJV verse-level gaps across all 27 books. Of 7,957 displayed verses, 7,942 have links and 15 are explicitly unpaired because their wording is absent from the installed Greek. The corpus check also accounts for three Greek-only reference rows. Repaired Romans 1:9–10 and 3:25–26, Acts 19:40–41, and Revelation 12:18/13:1 with physical Greek anchors. The KJV and Greek text files keep their published wording.

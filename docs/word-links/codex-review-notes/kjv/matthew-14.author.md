@@ -1,0 +1,9 @@
+# Matthew 14 KJV author review
+
+Reviewed all 36 displayed verses against the actual Nestle 1904 words and the complete positions and forms in the pinned CrossWire KJV OSIS at SHA-256 4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5. Checked each installed verse for exact occurrences, with reasons for every unpaired word in both texts.
+
+- 14:1–12. Checked the two Herod forms, the actual John and Herodias names, and the roles of the various times, participants and objects. The pronouns in 14:5 retain their subject and object roles. In 14:9 the Greek participle describes the same reaction as the corresponding TR finite verb, and the added transition remains separate. KJV “body” uses the actual corresponding corpse noun in 14:12, and the person and body pronouns differ in gender.
+- 14:13–23. Separated the two hearing clauses and their implied objects. Verified the additional KJV names and pronouns in the healing and dismissal descriptions. During the feeding, each numeral, article, food item and recipient uses its written Greek occurrence. The determiners and occasions where English coordinates Greek participles have local explanations.
+- 14:24–36. The TR places the boat in the midst of the sea, while the installed Greek reports its distance from land. Kept those distinct clauses unpaired and linked each common predicate and element of the wind and wave descriptions. Verified repeated clauses, the extra KJV name in 14:25, the changed walking construction in 14:29 and the added descriptions in 14:30 and 14:33. Checked the speech addresses and both distal demonstratives in the final scene.
+
+The repository compiler passed all 36 verses with zero problems. The candidate contains 469 link groups, 50 explained Greek tokens and 33 explained English spans. Candidate SHA-256 0cbdac8580203a7fcc548bfab4cf07db7d82f557f62f8251ff6129165bcaa99a. Independent semantic review is separate.
