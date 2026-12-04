@@ -2,11 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 3,417 displayed verses. Matthew and Mark are complete. Luke 1 is the next pending chapter.
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 3,630 displayed verses. Matthew, Mark and Luke 1–4 are complete. Luke 5 is the next pending chapter.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
+
+- Added 213 independently reviewed KJV verses in Luke 1–4. The granting phrase at KJV 1:74 keeps its physical Greek anchors at the end of 1:73. The genealogy keeps the distinct names in Luke 3 with source notes. The KJV wording for the healing clause in Luke 4:18 and Galilee in 4:44 remains explicitly unpaired from the different installed Greek readings.
 
 - Completed the independent word-level review of Mark. Mark 12–16 add 219 reviewed KJV verses. The two occurrences of “give” at Mark 12:15 point to distinct physical verbs in Greek 12:14. Mark 16 links the displayed long ending and preserves the separate Greek-only short ending review.
 

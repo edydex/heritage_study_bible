@@ -88,6 +88,13 @@ test('KJV Mark 12:15 keeps the two giving verbs on their Greek 12:14 occurrences
   await expect(page.getByRole('button', { name: 'Show Original 12:14', exact: true })).toBeVisible()
 })
 
+test('KJV Luke 1:74 grant points to the Greek verb at the end of verse 73', async ({ page }) => {
+  await compareWithGreek(page, 'luke', 1)
+  await word(page, 'KJV', 1, 74, /^grant$/).click()
+  await expect(word(page, 'ORIGINAL', 1, 73, /^δοῦναι$/)).toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 1:73', exact: true })).toBeVisible()
+})
+
 test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
   await compareWithGreek(page, 'revelation', 13)
   const seas = word(page, 'KJV', 13, 1, /^sea$/)
