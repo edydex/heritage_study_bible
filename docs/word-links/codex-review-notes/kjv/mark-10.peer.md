@@ -1,0 +1,5 @@
+# Mark 10 KJV independent peer review
+
+Accepted at SHA-256 `13289f0796a5229e9c7501e49e72e929b7541b452f75219ce5030c052f02ba7f`. I compared all 52 displayed KJV verses against installed Nestle 1904 Greek and the pinned CrossWire KJV positional annotations (`4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`). The repository compiler passed all 52. I verified the previously accepted Mark 10:22 object stayed byte-identical.
+
+I independently checked the different Jordan phrase, explicit creator and wife readings, the bringing and blessing roles and the repeated pronouns, the cross and riches clauses, the differently ordered family terms and action sequence, the distinct left- and right-hand possessives, and the active Greek calling command recast as a passive KJV infinitive. The final 10:34 revision preserves the full cardinal time expression together with its KJV ordinal counterpart and gives only the shared noun an individual study head. I checked its exact group, text selectors and note after revision.

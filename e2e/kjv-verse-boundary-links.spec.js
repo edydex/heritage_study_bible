@@ -65,6 +65,14 @@ test('KJV Mark 5:5 preserves mountain and tomb links in reversed order', async (
   await expect(mountains).not.toHaveClass(/bible-word-link-active/)
 })
 
+test('KJV Mark 6:27 beheaded selects the physical verb in Greek 6:28', async ({ page }) => {
+  await compareWithGreek(page, 'mark', 6)
+  await word(page, 'KJV', 6, 27, /^beheaded$/).click()
+  await expect(word(page, 'ORIGINAL', 6, 28, /^ἀπεκεφάλισεν$/)).toHaveClass(/bible-word-link-active/)
+  await expect(word(page, 'ORIGINAL', 6, 27, /^ἀποστείλας$/)).not.toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 6:28', exact: true })).toBeVisible()
+})
+
 test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
   await compareWithGreek(page, 'revelation', 13)
   const seas = word(page, 'KJV', 13, 1, /^sea$/)

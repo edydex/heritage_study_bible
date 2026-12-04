@@ -2,11 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 2,937 displayed verses. Matthew and Mark 1–5 are complete. Mark 6 is the next pending chapter.
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 3,198 displayed verses. Matthew and Mark 1–11 are complete. Mark 12 is the next pending chapter.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
+
+- Added 261 independently reviewed KJV verses in Mark 6–11. Preserved the previously reviewed records in Mark 7, 9, 10 and 11. KJV 6:27 links seven words to their physical Greek tokens at the beginning of 6:28. “Adulteries” and “thefts” in Mark 7:21–22 keep the reciprocal witness order and exact source anchors.
 
 - Added 112 independently reviewed verses in Mark 2, 4 and 5. The review preserves the different names of the region’s inhabitants in 5:1 and links the mountains and tombs to their respective words in 5:5, where the Greek and KJV reverse their order.
 
