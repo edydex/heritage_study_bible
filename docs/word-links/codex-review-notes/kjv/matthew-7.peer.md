@@ -1,0 +1,10 @@
+# Matthew 7 KJV independent peer review
+
+Accepted for registration on SHA-256 `5e4f3eefe8726bff4b196ba880ff9ad2a86169ed92f102f83b8baf29c3494b44`. I compared all 29 verses against their installed Nestle 1904 Greek and displayed KJV text, independently read the pinned CrossWire positional markup, and ran the project compiler. All 29 verses compiled with complete accounting. The previously accepted 7:29 verse object is exactly preserved.
+
+- In 7:1–8 I checked the two negatives, the alternating judgment and measurement phrases, both visits to the beam and mote, and the sequence of asking, seeking and knocking. The additional reciprocity in the KJV of 7:2 is explained separately. The KJV “they trample” in 7:6 links to the actual N1904 future with the TR subjunctive attested by the pinned markup.
+- In 7:9–18 I checked the two questions and their separate pronouns, the extra conditional markers in the KJV witness and the particles that imply a negative answer. The actual meaning of “even so” in 7:12 has the two correct anchors. The two gate and way examples keep their corresponding nouns, subjects and supplied English copulas distinct. The successive fruit correspondences point to the correct trees and actions, including the two occurrences of the installed N1904 bringing verb in 7:18.
+- In 7:19–29 I checked both instances of “Lord,” the three possessive phrases involving the name, the house-builder descriptions and the repeated storm wording. Matthew 7:24 links the actual N1904 comparison while accounting separately for the KJV’s explicit agent and object pronoun. Matthew 7:25 and 7:27 use their respective Greek verbs for “beat upon.” “Had ended” in 7:28 uses the actual source verb, with the compound in the TR recorded.
+- I checked all 40 Word Study selectors, including repeated definite articles and their noun heads. The reviewed chapter has 441 groups, 458 phrase selectors, 50 explained source tokens and 17 explained target spans.
+
+The independent semantic review found no outstanding corrections for this candidate.

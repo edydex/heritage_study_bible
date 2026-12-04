@@ -2,11 +2,15 @@
 
 ## Claimed now
 
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Exact phrase and occurrence review of the publisher links is continuing.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
 
+- 2026-12-04. Closed the KJV verse-level gaps across all 27 books. Of 7,957 displayed verses, 7,942 have links and 15 are explicitly unpaired because their wording is absent from the installed Greek. The corpus check also accounts for three Greek-only reference rows. Repaired Romans 1:9–10 and 3:25–26, Acts 19:40–41, and Revelation 12:18/13:1 with physical Greek anchors. The KJV and Greek text files keep their published wording.
+- Matthew 4–7 passed full author and independent semantic review. Preserved the earlier Matthew 7:29 review. Together with the boundary repairs, this brings independently accounted KJV coverage to 1,879 of 7,957 displayed verses and three Greek-only records. Matthew 8 is the next unreviewed full chapter.
+- Compared publisher and parallel-translation links against existing KJV reviews to identify useful review evidence. Even on verses with identical normalized witnesses and English wording, the publisher could assign a repeated word to the wrong occurrence. Agreement between BSB and LSV narrowed the candidates for missing KJV links, with exceptions in the backtest. KJV review counts include only separately reviewed verse records.
 - 2026-12-03. Started the assigned KJV New Testament review with Matthew 1–3. Separate semantic reviewers checked all 65 verses against the displayed KJV and Nestle 1904. Added 63 reviewed verses and preserved the links and gap notes in the two already accepted verses. KJV review coverage is 1,723 of 7,944 entries. The publisher-derived links still cover all 27 books. Matthew 2:18 keeps the KJV's extra “lamentation” unpaired, and Matthew 3:14 treats the explicit name “John” as a witness difference.
 - The Parallel Bible now shows Hebrew Psalm titles in verse 0, explains differing chapter numbering from the installed source references, and keeps original references on the verse-number tooltip and in Word Study. The localized Psalm headers show Synodal or Ukrainian chapter numbers. The installed Hebrew files already provide the title text and its Word Study anchors.
 - 2026-12-03. Integrated the exact SYNO-W update `17ed40ad` and the Hebrew UXLC, variant and BSB-footnote batch `358e1cac` on PR #59. The reader now credits UXLC 2.6 and OSHB, places Hebrew variant controls at the reviewed source words, and shows BSB notes at the supplied offsets or verse ends. The existing Psalm superscriptions carry the 36 title notes.
@@ -100,6 +104,7 @@
 
 ## Requests
 
+- Please base the KJV checker denominator on installed target verse references plus source-only rows. Its previous total of 7,944 depended on the link manifest and omitted some displayed verses without links. The installed KJV contains 7,957 displayed verses and the current review accounts for three Greek-only rows separately.
 - Please verify the existing `Ps.12.6=Ps.13.5-Ps.12.6` entry in `scripts/bible-sources/Synodal.properties`. The English range crosses Psalm numbers in reverse. The chapter header follows the established Psalm numbering, independently of this verse-level entry.
 - Please record the corrected Synodal file path in `AGREEMENT.md` on your branch.
 - Please keep the five-edition verifier's generated files in temporary output directories. A normal `build-lsv-links.py` run replaces BSB output as well as LSV output.

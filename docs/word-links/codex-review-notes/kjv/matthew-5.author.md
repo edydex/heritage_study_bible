@@ -1,0 +1,11 @@
+# Matthew 5 KJV author review
+
+I compared all 48 installed KJV verses with the installed Nestle 1904 text and the pinned CrossWire KJV 3.1 positional markup, SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`.
+
+- In 5:1–12 I distinguished the articles from the finite verbs and accounted separately for each supplied Beatitude copula. The KJV’s repeated object and indefinite human subject in 5:11 have explanations.
+- In 5:13–21 I grouped the Greek components of “wherewith,” “except,” “cannot” and the emphatic negative expressions. I distinguished the identical repeated nouns and verb phrases and kept supplied relative-clause copulas and the repeated righteousness noun out of the lexical links.
+- In 5:22–33 I kept the KJV’s qualifier “without a cause” in 5:22, the repeated delivery verb and object in 5:25, and “by them of old time” in 5:27 explicitly unpaired. In the corresponding 5:21 and 5:33 clauses with the written dative, the same English phrase has a source group. Matthew 5:30 leaves “should be cast” and N1904’s active departure verb unpaired, unlike the casting verb actually present in the parallel phrase in 5:29. The two KJV occurrences of “her” in 5:28 point to different actual Greek tokens.
+- In 5:34–43 I checked the Greek head of “footstool” and explained the redundant feet phrase that the KJV compresses and kept the body-part descriptions, requested objects and borrowers distinct. Form differences in “smite,” “Give,” and “borrow” retain notes connected with their real Greek anchors.
+- In 5:44 I kept the additional TR commands and the added description of the people prayed for unpaired. The KJV “persecute you” uses the written N1904 pair at its actual position. In 5:46 and 5:47 I kept the distinct comparisons: tax collectors link in 5:46, while the KJV tax collectors and the installed Greek Gentiles are unpaired in 5:47.
+
+The compiler verified complete accounting and exact offsets in all 48 verses. The chapter contains 695 groups, 14 Word Study selectors, 81 explained source tokens and 47 explained target spans. Candidate SHA-256 `38f567cb42e8e5ad9f64c9e9c7bb68f6d5d8e72f69c1365536a21a29be7e9b34`. Independent semantic review is separate.

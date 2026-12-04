@@ -126,5 +126,27 @@ class PublisherVerseContracts(unittest.TestCase):
         self.assertTrue(any('advice' in target[a:b] for group in groups for a, b in group['targetRanges']))
 
 
+    def test_installed_verses_have_links_or_a_reviewed_witness_absence(self):
+        directory = links.DATA / 'kjv-word-links'
+        manifest = links.read(directory / 'index.json')
+        for book in links.OSIS_BOOKS.values():
+            with self.subTest(book=book):
+                data = links.read(directory / manifest['books'][book]['file'])
+                self.assertFalse(data['unavailable'])
+                self.assertEqual(set(data['verses']), set(self.target[book]) | set(self.greek[book]))
+                for ref, verse in data['verses'].items():
+                    if verse['groups']:
+                        continue
+                    review = verse['review']
+                    self.assertTrue(review['completeAccounting'], ref)
+                    if ref in self.target[book]:
+                        self.assertNotIn(ref, self.greek[book])
+                        self.assertTrue(verse['sourceAbsent'], ref)
+                        self.assertTrue(review['targetNotes'], ref)
+                    else:
+                        self.assertTrue(verse['targetAbsent'], ref)
+                        self.assertTrue(review['sourceNotes'] or review.get('sourceMoved'), ref)
+
+
 if __name__ == '__main__':
     unittest.main()

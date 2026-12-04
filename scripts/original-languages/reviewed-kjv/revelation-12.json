@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "targetId": "KJV",
+  "sourceId": "N1904",
+  "book": "Revelation",
+  "chapter": 12,
+  "review": {
+    "source": "Installed KJV and Nestle 1904 with pinned CrossWire OSIS positions, reviewed against neighboring verses."
+  },
+  "verses": {
+    "12:18": {
+      "sourceText": "καὶ ἐστάθη ἐπὶ τὴν ἄμμον τῆς θαλάσσης.",
+      "targetText": "",
+      "groups": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "The installed Greek has the third-person “he stood.” KJV 13:1 has first person “I stood” from a different Greek reading."
+        }
+      ],
+      "unmappedTarget": [],
+      "targetAbsent": true,
+      "sourceMoved": [
+        {
+          "tokens": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "reason": "The conjunction and coastal setting in this Greek verse are printed in the opening clause of KJV 13:1.",
+          "targetReference": {
+            "chapter": 13,
+            "verse": 1
+          }
+        }
+      ]
+    }
+  }
+}

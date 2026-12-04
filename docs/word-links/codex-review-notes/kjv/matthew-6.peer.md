@@ -1,0 +1,10 @@
+# Matthew 6 KJV independent semantic review
+
+A separate Codex reviewer compared all 34 verses with the installed KJV and Nestle 1904. Checked each translated phrase and its written source occurrence, including the distinct pronouns, conjunctions and articles. The pinned CrossWire KJV OSIS matches SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`. Checked its underlying TR forms and KJV phrase positions for the following contrasts.
+
+- 6:1–8. Confirmed that the KJV's alms noun and Greek righteousness noun remain separate. The first and second prayer objects in 6:6 have distinct links. The printed “openly” readings and the 6:4 emphatic pronoun remain explicitly unpaired. The two Greek prayer verbs at 6:5 have distinct grammatical roles, and the KJV's second copula is supplied.
+- 6:9–18. Checked the two possessives, both first-person objects and distinct negative words. CrossWire's present forgiveness verb at 6:12 and the installed aorist use the same contextual predicate. The doxology in 6:13, the first trespasses phrase in 6:15 and the 6:18 reward qualifier are outside the installed Greek. The printed last trespasses remain linked.
+- 6:19–27. Checked both treasure commands and all coordination, negation and comparison words. The KJV's two plural possessives in 6:21 correspond to the actual Greek singular possessives with their source analyses intact. The hypothetical and finite copulas in 6:22–23 retain their own anchors. The two service predicates in 6:24 are distinct.
+- 6:28–34. Checked Greek verbal number in the lilies and seeking clauses and the two occurrences of the present-day and tomorrow qualifiers. The KJV expands the elliptical second comparison in 6:30. Retained the two distinct tomorrow nouns, and the actual reflexive alongside the additional words “the things” in 6:34. The kingdom possessor in 6:33 remains unpaired.
+
+The repository compiler passed 34 of 34 verses with zero problems. Accepted candidate SHA-256 `5ed7efee762c9fa119bf48031619936c98c4e5a66bbccee788e8263994242218`.

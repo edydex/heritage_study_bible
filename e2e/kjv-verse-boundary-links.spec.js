@@ -1,0 +1,44 @@
+import { expect, test } from '@playwright/test'
+
+function word(page, translation, chapter, verse, text) {
+  return page.locator(`#verse-${chapter}-${verse} [data-translation="${translation}"] [data-word-link]:visible`).filter({ hasText: text })
+}
+
+async function compareWithGreek(page, book, chapter) {
+  await page.addInitScript(() => {
+    localStorage.setItem('heritage-translation', 'KJV')
+    localStorage.setItem('heritage-default-translation-v2', 'done')
+  })
+  await page.goto(`/#/${book}/${chapter}`)
+  await page.getByTitle('Enable parallel mode', { exact: true }).click()
+  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
+  await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
+}
+
+test('Romans 1:9 always selects the Greek word in 1:10', async ({ page }) => {
+  await compareWithGreek(page, 'romans', 1)
+  await word(page, 'KJV', 1, 9, /^always$/).click()
+  await expect(word(page, 'ORIGINAL', 1, 10, /^πάντοτε$/)).toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 1:10', exact: true })).toBeVisible()
+  await page.getByRole('button', { name: 'Study word', exact: true }).click()
+  await expect(page.getByRole('dialog').getByRole('heading', { level: 3 }).first()).toContainText('G3842')
+})
+
+test('Acts 19:41 links dismissed to its original 19:40 anchor', async ({ page }) => {
+  await compareWithGreek(page, 'acts', 19)
+  await word(page, 'KJV', 19, 41, /^dismissed$/).click()
+  await expect(word(page, 'ORIGINAL', 19, 40, /^ἀπέλυσεν$/)).toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 19:40', exact: true })).toBeVisible()
+})
+
+test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
+  await compareWithGreek(page, 'revelation', 13)
+  const seas = word(page, 'KJV', 13, 1, /^sea$/)
+  await expect(seas).toHaveCount(2)
+  await expect(word(page, 'KJV', 13, 1, /^stood$/)).toHaveAttribute('data-word-paired', 'false')
+  await seas.first().click()
+  await expect(page.getByRole('button', { name: 'Show Original 12:18', exact: true })).toBeVisible()
+  await expect(word(page, 'ORIGINAL', 13, 1, /^θαλάσσης$/)).not.toHaveClass(/bible-word-link-active/)
+  await seas.last().click()
+  await expect(word(page, 'ORIGINAL', 13, 1, /^θαλάσσης$/)).toHaveClass(/bible-word-link-active/)
+})
