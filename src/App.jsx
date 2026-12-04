@@ -2572,6 +2572,9 @@ function App() {
           <Route path="/settings/sync" element={<SyncSettingsPage />} />
           <Route path="/settings/content-servers" element={<ContentServersPage />} />
           <Route path="/community/callback" element={<CommunityCallbackPage />} />
+          {/* Community Home and the church calendar moved to the libre.church app; old links open the Bible. */}
+          <Route path="/community" element={<Navigate to="/genesis/1" replace />} />
+          <Route path="/community/calendar/*" element={<Navigate to="/genesis/1" replace />} />
           <Route path="/:bookSlug/:chapterNum/:verseSpec" element={<BibleStudyApp verseStacking={verseStacking} onReaderReady={setReaderReady} />} />
           <Route path="/:bookSlug/:chapterNum" element={<BibleStudyApp verseStacking={verseStacking} onReaderReady={setReaderReady} />} />
           <Route path="/:bookSlug" element={<BibleStudyApp verseStacking={verseStacking} onReaderReady={setReaderReady} />} />

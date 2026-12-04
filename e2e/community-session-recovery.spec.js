@@ -56,6 +56,7 @@ test('removed Community Home and calendar addresses open the Bible instead', asy
     await page.goto('about:blank')
     await page.goto(`/#${route}`)
     await expect(page.getByText(/In the beginning/).first()).toBeVisible()
+    await expect(page).toHaveURL(/#\/genesis\/1$/)
     await expect(page.getByRole('heading', { name: 'Community Home' })).toHaveCount(0)
     await expect(page.getByRole('region', { name: 'Church calendar' })).toHaveCount(0)
   }

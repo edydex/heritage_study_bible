@@ -136,8 +136,8 @@ public class CommunityIntegrationTest {
         while (connectivity.getActiveNetwork() != null && System.nanoTime() < offlineDeadline) Thread.sleep(200);
         assertNull("The emulator still has an active network", connectivity.getActiveNetwork());
         waitFor("navigator.onLine === false");
-        route("/community", "Community Home");
-        screenshot("community-home");
+        route("/settings/content-servers", "Church sign-in");
+        screenshot("church-sign-in");
         route("/resources/sermons", "Published Sermons");
         waitFor("document.body.innerText.includes('No published sermon sources are installed')");
         screenshot("sermon-archive");
