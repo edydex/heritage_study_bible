@@ -147,6 +147,14 @@ test('KJV John 8:38 pairs only the seeing verb shared by both witnesses', async 
   await expect(word(page, 'ORIGINAL', 8, 38, /^ἠκούσατε$/)).not.toHaveClass(/bible-word-link-active/)
 })
 
+test('KJV John 9:35 pairs the title Son without pairing the different name', async ({ page }) => {
+  await compareWithGreek(page, 'john', 9)
+  await expect(word(page, 'KJV', 9, 35, /^God$/)).toHaveAttribute('data-word-paired', 'false')
+  await word(page, 'KJV', 9, 35, /^Son$/).click()
+  await expect(word(page, 'ORIGINAL', 9, 35, /^Υἱὸν$/)).toHaveClass(/bible-word-link-active/)
+  await expect(word(page, 'ORIGINAL', 9, 35, /^ἀνθρώπου$/)).not.toHaveClass(/bible-word-link-active/)
+})
+
 test('Revelation 13:1 distinguishes the two seas and keeps the divergent standing predicate unpaired', async ({ page }) => {
   await compareWithGreek(page, 'revelation', 13)
   const seas = word(page, 'KJV', 13, 1, /^sea$/)

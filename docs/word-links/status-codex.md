@@ -2,11 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 4,961 displayed verses. Matthew, Mark, Luke and John 1–8 are complete. John 9 is the next pending chapter.
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 5,218 displayed verses. Matthew, Mark, Luke and John 1–14 are complete. John 15 is the next pending chapter.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
+
+- Added 257 independently reviewed verses in John 9–14. The distinct titles remain separate at John 9:35, the two instances of hearing and speaking keep their own anchors, and the separate dipping actions in John 13 use their physical positions. The additional KJV and Greek verbs at John 14:16 remain individually accounted for.
 
 - Added 284 independently reviewed verses in John 4–8. The review distinguishes the repeated water and spring expressions in John 4, the pool and place-name wording in John 5, and the distribution and giving actions in John 6. John 8:38 keeps the first seeing phrase paired and the second seeing and hearing phrases separate.
 
