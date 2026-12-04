@@ -220,7 +220,7 @@ async function volunteerSummary(req: PayloadRequest, church: Church, person: Per
     assignments: rows.map(row => {
       const event = eventById.get(refId(row.event) ?? 0)
       const service = event ? serviceOn(event, row.date) : null
-      return { id: row.id, date: row.date, startsAt: service?.startsAt ?? null, timeZone: service?.timeZone ?? (canonicalTimeZone(church.timeZone) || 'UTC'),
+      return { id: row.id, service: `${refId(row.event)}:${row.date}`, date: row.date, startsAt: service?.startsAt ?? null, timeZone: service?.timeZone ?? (canonicalTimeZone(church.timeZone) || 'UTC'),
         title: event?.title || '', location: event?.location || null, cancelled: !service,
         team: teamById.get(refId(row.team) ?? 0) || '', position: row.position, status: row.status, note: row.note || null }
     }),

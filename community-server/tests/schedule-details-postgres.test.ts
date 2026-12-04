@@ -150,6 +150,8 @@ test('libre.church: a member’s profile photo, and one service date with its te
       assert.equal(page.title, 'Sunday service')
       assert.equal(page.location, 'Main hall')
       assert.deepEqual(page.mine.map((row: any) => [row.position, row.status]), [['Vocals', 'accepted']])
+      const mine = (await call('/community/serving/me', {}, annaAuth)).body
+      assert.equal(mine.assignments.find((row: any) => row.date === sunday.date).service, sunday.key, 'each of my dates opens its page')
       assert.equal(page.schedules, false)
       assert.deepEqual(page.teams.map((team: any) => [team.name, team.mine, team.positions.map((position: any) => [position.name, position.needed,
         position.people.map((person: any) => [person.name, person.initials, person.status, person.me, Boolean(person.photoUrl)])])]),
