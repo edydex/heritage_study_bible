@@ -748,7 +748,7 @@ function ReadingPlanViewer() {
                             </span>
                           )}
                           <span className="block text-xs text-gray-500 dark:text-gray-400">
-                            {isPlanNote ? (done ? 'Finished' : 'Plan note') : (done ? 'Finished' : 'Tap to read')}
+                            {done ? 'Finished' : (isPlanNote ? (item.optional ? 'Optional plan note' : 'Plan note') : 'Tap to read')}
                           </span>
                         </button>
                         {isPlanNote && getPlanNoteSources(item).length > 0 && (

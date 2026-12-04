@@ -173,6 +173,9 @@ export function getBibleReadingItems(reading) {
           sourceLinks: Array.isArray(entry.sourceLinks) ? entry.sourceLinks : [],
           timeline: entry.timeline && typeof entry.timeline === 'object' ? entry.timeline : null,
           prophecyContext: entry.prophecyContext && typeof entry.prophecyContext === 'object' ? entry.prophecyContext : null,
+          ...(entry.optional === true ? { optional: true } : {}),
+          ...(entry.table ? { table: entry.table } : {}),
+          ...(typeof entry.toolId === 'string' ? { toolId: entry.toolId } : {}),
           index: items.length,
         })
         return
@@ -297,7 +300,7 @@ export function normalizeProgressForPlan(progress, plan) {
   for (const day of completedDays) {
     const reading = plan.readings.find(row => Number(row.day) === day)
     if (!reading) continue
-    completedItems[day] = getReadingItems(reading).map(item => item.id)
+    completedItems[day] = getReadingItems(reading).filter(item => !item.optional).map(item => item.id)
   }
 
   for (const reading of plan.readings) {
@@ -346,7 +349,7 @@ export function isPlanItemComplete(progress, day, itemId) {
 }
 
 export function isPlanDayComplete(progress, reading) {
-  const items = getReadingItems(reading)
+  const items = getReadingItems(reading).filter(item => !item.optional)
   if (!items.length) return false
   const completed = getCompletedItemSet(progress, reading.day)
   return items.every(item => completed.has(item.id))
@@ -369,7 +372,8 @@ export function getFirstIncompleteItem(reading, progress) {
   const items = getReadingItems(reading)
   if (!items.length) return null
   const completed = getCompletedItemSet(progress, reading.day)
-  return items.find(item => !completed.has(item.id)) || null
+  const pending = items.filter(item => !completed.has(item.id))
+  return pending.some(item => !item.optional) ? pending[0] : null
 }
 
 export function getPlanItemById(reading, itemId) {
@@ -467,7 +471,7 @@ export function setPlanDayComplete(progress, reading, complete = true) {
   const day = Number(reading?.day)
   if (!Number.isInteger(day)) return progress
   const completedItems = normalizeCompletedItems(progress?.completedItems)
-  completedItems[day] = complete ? getReadingItems(reading).map(item => item.id) : []
+  completedItems[day] = getPlanDayCompletionIds(reading, completedItems[day], complete)
   if (!completedItems[day].length) delete completedItems[day]
 
   return emptyProgress({
@@ -478,6 +482,13 @@ export function setPlanDayComplete(progress, reading, complete = true) {
   })
 }
 
+function getPlanDayCompletionIds(reading, markedIds, complete) {
+  const marked = new Set(markedIds)
+  return getReadingItems(reading)
+    .filter(item => item.optional ? marked.has(item.id) : complete)
+    .map(item => item.id)
+}
+
 export function markThroughPlanDay(progress, plan, targetDay) {
   if (!plan?.readings?.length) return progress
   const completedItems = normalizeCompletedItems(progress?.completedItems)
@@ -485,7 +496,7 @@ export function markThroughPlanDay(progress, plan, targetDay) {
 
   for (const reading of plan.readings) {
     if (reading.day > target) continue
-    completedItems[reading.day] = getReadingItems(reading).map(item => item.id)
+    completedItems[reading.day] = getPlanDayCompletionIds(reading, completedItems[reading.day], true)
   }
 
   return emptyProgress({
