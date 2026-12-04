@@ -123,7 +123,20 @@ html.dark ::-webkit-scrollbar-thumb:hover {
 }
 
 .verse-text {
-  font-family: 'Crimson Text', Georgia, serif;
+  /* Crimson Text has no Cyrillic or Greek letters: EB Garamond, from the same Garamond
+     tradition, supplies them (browsers fetch only the Cyrillic or Greek part when needed). */
+  font-family: 'Crimson Text', 'EB Garamond', Georgia, serif;
+}
+
+/* Keep Ukrainian, Russian and Greek at Crimson Text's lowercase height (0.42 of the font
+   size), whatever font the device ends up using, so all columns match at one size setting.
+   Hebrew keeps its own proportions. */
+.verse-text:not([dir="rtl"]) {
+  font-size-adjust: 0.42;
+}
+.verse-text [dir="rtl"],
+.verse-text :lang(he) {
+  font-size-adjust: none;
 }
 
 .heading-text {
