@@ -2,7 +2,7 @@ import { useHeritageAudio } from './audio/AudioProvider'
 import { interactiveWordRanges } from '../services/wordStudy'
 import WordStudyDialog from './WordStudyDialog'
 import { HebrewVariantDialog, HebrewVariantMarker, HebrewVariantVerseText } from './HebrewVariantReading'
-import { loadHebrewVariantIndex } from '../data/hebrewVariants'
+import { hebrewVariantChoice, loadHebrewVariantIndex, readStoredHebrewReading, storeHebrewReading } from '../data/hebrewVariants'
 import { formatHebrewSourceReference, hebrewChapterNumbering, showHebrewVerseNotes } from '../data/hebrewVersification'
 import { getTranslationById, loadTranslation } from '../data/translations'
 import { useEffect, useLayoutEffect, useMemo, useRef, useCallback, useState } from 'react'
@@ -104,6 +104,14 @@ function ParallelBibleChapter({
   const [hebrewVariantRetry, setHebrewVariantRetry] = useState(0)
   const [openHebrewVariant, setOpenHebrewVariant] = useState(null)
   const [hebrewChoices, setHebrewChoices] = useState({})
+  // One choice for every variant place in the chapter; a choice made in a
+  // place's dialog overrides it there until this switch changes.
+  const [chapterReading, setChapterReading] = useState(readStoredHebrewReading)
+  const chooseChapterReading = reading => {
+    setChapterReading(reading)
+    setHebrewChoices({})
+    storeHebrewReading(reading)
+  }
   useEffect(() => {
     if (!hebrew) return
     let cancelled = false
@@ -122,10 +130,13 @@ function ParallelBibleChapter({
 
   const hebrewChapterVariants = hebrew && !selectionMode && hebrewVariants?.chapters.get(`${bookName} ${secondaryChapter?.number}`)
   const hebrewEdition = hebrew && !selectionMode && hebrewVariants?.editions.get(bookName)
+  const chapterHasPreferredVariant = Boolean(hebrewChapterVariants) && [...hebrewChapterVariants.values()]
+    .some(entries => entries.some(entry => entry.detail.record.preferred?.reading === 'variant'))
   const SecondaryVerseText = hebrew ? HebrewVariantVerseText : VerseText
   const variantProps = verseNumber => hebrew ? {
     entries: hebrewChapterVariants?.get(verseNumber),
     choices: hebrewChoices,
+    chapterReading,
     onOpen: setOpenHebrewVariant,
   } : {}
   const linkTranslations = [...greekWordLinkTranslations, 'ORIGINAL']
@@ -352,6 +363,20 @@ function ParallelBibleChapter({
           <p className="mt-1">Written readings appear in the text. Traditional read-aloud alternatives (qere) are listed separately. Hebrew and Aramaic labels follow source morphology. Nehemiah 7:68 is absent from this witness.</p>
           <p className="mt-1">{HEBREW_SOURCE_LICENSE}. <a className="underline" href="https://github.com/openscriptures/morphhb">Open Scriptures Hebrew Bible</a>.</p>
         </details>}
+        {chapterHasPreferredVariant && <div role="radiogroup" aria-label="Hebrew text to show in this chapter" data-hebrew-reading-switch
+          className="mt-2 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-sm">
+          <span className="font-semibold text-gray-900 dark:text-gray-100" aria-hidden="true">Show:</span>
+          {[['masoretic', 'Masoretic text'], ['variant', 'Text most translations follow']].map(([value, label], index) => <span key={value} className="contents">
+            {index > 0 && <span aria-hidden="true">·</span>}
+            <label className={`cursor-pointer rounded-full border px-2.5 py-1 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-blue-600 ${chapterReading === value
+              ? 'border-blue-600 bg-blue-600 font-semibold text-white dark:border-blue-400 dark:bg-blue-500 dark:text-gray-950'
+              : 'border-gray-300 bg-white text-gray-800 hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-100 dark:hover:bg-gray-800'}`}>
+              <input type="radio" name={`hebrew-reading-${bookName}-${secondaryChapter?.number}`} value={value} className="sr-only"
+                checked={chapterReading === value} onChange={() => chooseChapterReading(value)} />
+              {label}
+            </label>
+          </span>)}
+        </div>}
         {hebrewEdition && <HebrewVariantMarker detail={hebrewEdition} chapterEdition onOpen={setOpenHebrewVariant} />}
         {hebrew && hebrewVariantError && <p role="status" className="mt-2 text-xs">
           Hebrew variant notes could not load. <button type="button" className="underline" onClick={() => setHebrewVariantRetry(value => value + 1)}>Retry variant notes</button>
@@ -373,7 +398,8 @@ function ParallelBibleChapter({
       {hebrew && !selectionMode && openHebrewVariant && <HebrewVariantDialog
         detail={openHebrewVariant}
         sources={hebrewVariants.sources}
-        choice={hebrewChoices[openHebrewVariant.record.id]}
+        choice={hebrewVariantChoice(hebrewChoices, openHebrewVariant.record.id, chapterReading)}
+        besideTranslationId={primaryTranslationId}
         onChoose={(id, choice) => { setActiveWord(null); setHebrewChoices(current => ({ ...current, [id]: choice })) }}
         onClose={() => setOpenHebrewVariant(null)}
       />}

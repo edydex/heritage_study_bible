@@ -19,7 +19,7 @@ function loadBsbFootnotes(book) {
         for (const note of data.notes) {
           const ref = `${note.chapter}:${note.verse}`
           if (!verses.has(ref)) verses.set(ref, [])
-          verses.get(ref).push(note)
+          verses.get(ref).push({ ...note, book })
         }
         return verses
       })
