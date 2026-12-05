@@ -2,11 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 5,958 displayed verses. Matthew, Mark, Luke, John and Acts 1–14 are complete. Acts 15 is the next pending chapter.
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 6,177 displayed verses. Matthew, Mark, Luke, John and Acts 1–20 are complete. Acts 21 is the next pending chapter.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
+
+- Added 219 independently reviewed KJV verses in Acts 15–20. Kept the letter and closing departure in Acts 15, the different witness subjects and titles in Acts 16–18, and the separate departure and conversation anchors in Acts 19–20. The already reviewed Acts 19:40–41 retain the dismissal at its physical Greek position in 19:40.
 
 - Added 226 independently reviewed KJV verses in Acts 9–14. Acts 9:28–29 and Acts 13:32–33 and 13:38–39 resolve to their actual Greek positions. The review distinguishes the command and reply in Acts 10, the two Cornelius accounts, and the changes in speaker and destination in Acts 14.
 
