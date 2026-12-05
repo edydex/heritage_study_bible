@@ -62,6 +62,16 @@ test('1 Corinthians 8:8 keeps the outcomes of the reordered conditions distinct'
   await expect(better).not.toHaveClass(/bible-word-link-active/)
 })
 
+test('1 Corinthians 15:55 keeps the death addressee with its own question', async ({ page }) => {
+  await compareWithGreek(page, '1-corinthians', 15)
+  const death = word(page, 'ORIGINAL', 15, 55, /^θάνατε$/)
+  await expect(death).toHaveCount(2)
+  await expect(word(page, 'KJV', 15, 55, /^grave$/)).toHaveAttribute('data-word-paired', 'false')
+  await word(page, 'KJV', 15, 55, /^death$/).click()
+  await expect(death.last()).toHaveClass(/bible-word-link-active/)
+  await expect(death.first()).not.toHaveClass(/bible-word-link-active/)
+})
+
 test('KJV Acts 3:19 refreshing selects the Greek noun in 3:20', async ({ page }) => {
   await compareWithGreek(page, 'acts', 3)
   await word(page, 'KJV', 3, 19, /^refreshing$/).click()

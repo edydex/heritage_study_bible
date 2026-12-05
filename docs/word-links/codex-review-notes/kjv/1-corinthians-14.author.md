@@ -1,0 +1,10 @@
+# 1 Corinthians 14 KJV author review
+
+I checked all 40 verses against the exact installed Nestle 1904 text and displayed KJV, comparing the pinned CrossWire KJV OSIS (SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`) for witness details. No previously accepted objects were present.
+
+- Verses 1–10. Checked every speaking and prophesying verb, every tongue noun, and the distinct hearer and listener roles. Separated the added KJV unknown wording, the differing 14:5 connector, the repeated preposition in 14:6, the coordinated source words in the 14:9 future periphrasis, and the explicit KJV partitive in 14:10.
+- Verses 11–20. Checked both barbarian comparisons and their different subjects, all four prayers and songs and accompanying spirit or understanding phrases, both references to understanding what was said, and the written versus implicit possessives. The 14:18 Greek forms for speaking differ, and 14:19 has a preposition in the KJV witness where installed Greek gives a bare dative.
+- Verses 21–30. Checked the repeated grammar in the believing and unbelieving descriptions, the two coordinated instrument forms and different grammatical role of other in 14:21, the KJV opening addition in 14:25 and the moved truth adverb, and the opposite order of the tongue and revelation items and their own repeated verbs in 14:26.
+- Verses 31–40. Checked distribution and every all selector in 14:31, the plural prophets with distinct syntactic roles, the supplied noun author, the KJV possessive and distinct submission form in 14:34, the KJV plural women in 14:35, and the actual singular command in 14:37. In 14:38 the installed passive applies to a recipient of disregard, while the KJV witness has an active imperative about the person's own ignorance. Those positions are explained as distinct readings. The closing KJV absence of my is accounted for in 14:39.
+
+Both compiler stages passed 40/40, with 557 groups, 37 explained Greek token gaps, and 68 explained English spans. Frozen SHA-256 `af8b930bbb55c7a9388ab05e40c1f989374a6f5ca7c5d55858843486f2752b01`. Independent semantic review is separate.
