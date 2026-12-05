@@ -2,11 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 5,442 displayed verses. Matthew, Mark, Luke and John are complete. Acts 1 is the next pending chapter.
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 5,732 displayed verses. Matthew, Mark, Luke, John and Acts 1–8 are complete. Acts 9 is the next pending chapter.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
+
+- Added 290 independently reviewed KJV verses in Acts 1–8. The review keeps the reciprocal references in Acts 1:21–22, the hearers in Acts 2:10–11, the refreshing phrase in Acts 3:19–20, and both the gathering and location in Acts 4:5–6 on their physical Greek tokens. It also preserves the prior witness-absence review at Acts 8:37.
 
 - Completed the KJV New Testament review of John with 224 independently reviewed verses in chapters 15–21. The review distinguishes the gifted name from the people in John 17, keeps the first print and second place in John 20:25 separate, and verifies each repeated question in John 21.
 
