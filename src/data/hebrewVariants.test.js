@@ -18,7 +18,9 @@ describe('Hebrew variants in the reader', () => {
     expect(view.concealedRanges).toEqual([])
     expect(hebrewVariantVerseView(entries, { 'gen-4-8': 'masoretic' }, source).inserts.map(entry => entry.type)).toEqual(['marker'])
     const greek = entries[0].detail.record.readings.find(reading => reading.witness === 'G')
-    expect(greek.text).toBeNull()
+    // Quoted from Swete (CC BY-SA 4.0), which may be bundled.
+    expect(greek.text).toBe('Διέλθωμεν εἰς τὸ πεδίον')
+    expect(greek.license).toBe('CC BY-SA 4.0')
     expect(greek.gloss).toBeTruthy()
   })
 

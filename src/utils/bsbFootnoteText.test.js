@@ -158,7 +158,7 @@ describe('BSB footnote reading', () => {
     expect(bsbFootnoteTerms(parseBsbFootnote('Some Hebrew manuscripts and LXX Jadah').parts)).toEqual(['hebrewManuscripts', 'lxx'])
     expect(WITNESS_TERMS.mt.explanation).toBe('The standard Hebrew text, copied and given vowel signs by Jewish scribes (the Masoretes) between about AD 600 and 1000. Our Hebrew is the Leningrad Codex, AD 1008.')
     expect(WITNESS_TERMS.mostMt.explanation).toBe('Most medieval Hebrew manuscripts of the Masoretic tradition.')
-    expect(WITNESS_TERMS.hebrewManuscripts.explanation).toBe(WITNESS_TERMS.mostMt.explanation)
+    expect(WITNESS_TERMS.hebrewManuscripts.explanation).toBe('Medieval Hebrew manuscripts of the Masoretic tradition; the note says how many (most, some, one).')
     expect(WITNESS_TERMS.greekRevisions.explanation).toBe('Greek translations from the 2nd century AD that follow the Hebrew closely; known mostly from fragments.')
   })
 })

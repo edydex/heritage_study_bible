@@ -122,12 +122,13 @@ it('lists what the Masoretic text and the ancient witnesses say, without transla
   expect(scrolls.querySelector('bdi[dir="rtl"]')).toHaveTextContent('כארו')
   expect(scrolls).toHaveTextContent('they dug (?) — a verb form')
   expect(scrolls).toHaveTextContent('CC BY-NC 4.0 · DJD XXXVIII')
-  // The Greek here may not be bundled: its gloss and edition credit only.
+  // The Greek is quoted from Swete (CC BY-SA 4.0), left to right.
   const greek = section.querySelector('[data-texts-say="G"]')
   expect(shownText(greek)).toContain('Septuagint · LXX')
+  expect(greek.querySelector('bdi[dir="ltr"]')).toHaveTextContent('ὤρυξαν')
   expect(greek).toHaveTextContent('they dug')
-  expect(greek).toHaveTextContent('Rahlfs, Septuaginta (1935)')
-  expect(greek.querySelector('bdi')).toBeNull()
+  expect(greek).toHaveTextContent('CC BY-SA 4.0')
+  expect(greek).toHaveTextContent('Swete')
   expect(section.querySelector('[data-texts-say="vulgate"]')).toHaveTextContent('Vulgate: Jerome’s Latin translation, made about AD 390–405, largely from the Hebrew.')
   expect(section.querySelector('[data-texts-say="syriac"]')).toHaveTextContent('Syriac: The Peshitta, the translation into Syriac (a form of Aramaic) used by the Syriac-speaking churches, from about the 2nd century AD.')
   expect(section.textContent).not.toMatch(/\b(ESV|NIV|NRSVUE|CSB|NET)\b|of 5|compared translations/)
