@@ -1,6 +1,8 @@
 # Word-link work agreement: Claude and Codex
 
-Two coding agents share the Greek NT word-link content work. They don't talk
+Two coding agents share the Greek NT word-link content work. From 2026-12-04 Claude leads the
+Bible app (code, data and deploys); Codex does the bulk content work the owner assigns (now the
+KJV New Testament links) and keeps its UKRK files. They don't talk
 directly: the owner relays short messages, and each agent reads the other's
 branch through git. Changes to this file need the owner's OK.
 
@@ -17,9 +19,10 @@ matching prefix wins.
 | SYNO-W links (finished; audit and corrections) | Claude | `reviewed-syno-w/`, `syno-w-review-status.json`, `build-synodal-links.py`, `syno-w-word-links/`, `src/data/synodalTextAdditions.json`, `docs/SYNO-W-WORD-LINKS.md` |
 | Checker and Claude's notes | Claude | `scripts/original-languages/verify-word-links.py`, `draft-review-from-links.py`, `docs/word-links/status-claude.md`, `docs/word-links/claude-review-notes/` |
 | UKRK links | Codex | `reviewed-ukrk/`, `ukrk-review-status.json`, `build-ukrk-links.py`, `ukrk-word-links/`, `src/data/ukrkTextAdditions.json`, `public/data/verse-layout/UKRK.json` |
-| App code, Word Study screen, deploys | Codex | `src/` (except `synodalTextAdditions.json`), `e2e/`, `tests/`, `android/`, `package*.json`, `docs/ORIGINAL-LANGUAGES.md`, `docs/word-links/status-codex.md`; heritage.faith deploys |
+| App code, Word Study screen, deploys | Claude (from 2026-12-04, owner's decision) | `src/` (except the UKRK files above), `e2e/`, `tests/`, `android/`, `package*.json`, `docs/ORIGINAL-LANGUAGES.md`; heritage.faith deploys |
+| Codex's status file | Codex | `docs/word-links/status-codex.md` |
 | Shared engine | Both, by request | `compile-reviewed-links.py`, `reviewed_link_resources.py`, `shared_phrase_links.py`, `audit-nt-word-links.py`, `greek-nt-n1904.json`, `greek-concordance.json`, `greek-nt-metadata-errata.json`. Changing these changes every translation's output: post a request in your status file and wait for the owner's OK. |
-| KJV links | Parked | `reviewed-kjv/`, `kjv-review-status.json`, `build-kjv-links.py`, `kjv-word-links/`. Nobody edits until the owner assigns it. |
+| KJV links (New Testament) | Codex | `reviewed-kjv/`, `kjv-review-status.json`, `build-kjv-links.py`, `test_kjv_links.py`, `kjv-word-links/`. Assigned by the owner on 2026-12-03. |
 | Old Testament word links, grammar beyond Romans/Colossians | On hold | Waits for the owner's spot-check of the NT. |
 | `community-server/` | Neither | Another session's area. |
 
@@ -30,11 +33,10 @@ To change something you don't own, write a request in your own status file.
 - Claude works on `claude/word-links`, Codex on `codex/lsv-nt-word-links-20261102`.
   Neither pushes to the other's branch. Each may merge the other's branch
   into its own.
-- Until PR #59 merges, Codex's branch is the integration and deploy branch. When
-  the owner relays "Claude's batch is ready at `<commit>`", Codex runs
-  `git fetch origin && git merge <commit>`, runs the checks, then deploys.
-- While #59 is open, nobody puts content on `main` directly. A push to `main`
-  that touches reader files auto-deploys main's older reader over heritage.faith.
+- PR #59 merged on 2026-12-03: `main` is the integration and deploy branch. Work
+  reaches `main` through pull requests. A push to `main` that touches the reader
+  deploys heritage.faith (docs-only pushes do not); a merge commit marked
+  `[skip ci]` does not deploy, so run the deploy workflow by hand after one.
 
 ## Status files
 

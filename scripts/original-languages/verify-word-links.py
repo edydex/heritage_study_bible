@@ -61,14 +61,15 @@ OWNERS = {
     'public/data/original-languages/ukrk-word-links/': 'codex',
     'src/data/ukrkTextAdditions.json': 'codex',
     'public/data/verse-layout/UKRK.json': 'codex',
-    'src/': 'codex',
-    'e2e/': 'codex',
-    'tests/': 'codex',
-    'android/': 'codex',
-    'package.json': 'codex',
-    'package-lock.json': 'codex',
-    'docs/ORIGINAL-LANGUAGES.md': 'codex',
     'docs/word-links/status-codex.md': 'codex',
+    # App code and deploys: Claude from 2026-12-04 (owner's decision).
+    'src/': 'claude',
+    'e2e/': 'claude',
+    'tests/': 'claude',
+    'android/': 'claude',
+    'package.json': 'claude',
+    'package-lock.json': 'claude',
+    'docs/ORIGINAL-LANGUAGES.md': 'claude',
     # Shared engine: change only after a request in your status file and the owner's OK.
     'scripts/original-languages/compile-reviewed-links.py': 'shared',
     'scripts/original-languages/reviewed_link_resources.py': 'shared',
@@ -77,11 +78,12 @@ OWNERS = {
     'public/data/original-languages/greek-nt-n1904.json': 'shared',
     'public/data/original-languages/greek-concordance.json': 'shared',
     'scripts/original-languages/greek-nt-metadata-errata.json': 'shared',
-    # Parked until the owner assigns it.
-    'scripts/original-languages/reviewed-kjv/': 'parked',
-    'scripts/original-languages/kjv-review-status.json': 'parked',
-    'scripts/original-languages/build-kjv-links.py': 'parked',
-    'public/data/original-languages/kjv-word-links/': 'parked',
+    # KJV New Testament links: assigned to Codex by the owner, 2026-12-03.
+    'scripts/original-languages/reviewed-kjv/': 'codex',
+    'scripts/original-languages/kjv-review-status.json': 'codex',
+    'scripts/original-languages/build-kjv-links.py': 'codex',
+    'scripts/original-languages/test_kjv_links.py': 'codex',
+    'public/data/original-languages/kjv-word-links/': 'codex',
     # Another session's area.
     'community-server/': 'other',
 }

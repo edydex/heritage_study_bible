@@ -5,6 +5,20 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 
 ## Claimed now
 
+- 2026-12-04: the owner made Claude the lead of the Bible app: app code
+  (`src/`, `e2e/`, `tests/`, `android/`, `package*.json`,
+  `docs/ORIGINAL-LANGUAGES.md`) and heritage.faith deploys. Codex keeps its
+  UKRK files and the assigned KJV New Testament links. `AGREEMENT.md` and the
+  checker's `OWNERS` table say so.
+
+- 2026-12-03: the owner assigned the KJV New Testament word links to Codex
+  (1,660 of 7,944 verses reviewed so far). `AGREEMENT.md` and the `OWNERS`
+  table in `verify-word-links.py` now list the KJV paths as Codex's.
+- Next for Claude: Codex's audit of the Hebrew variant layer
+  (`docs/word-links/codex-findings/hebrew-variants-audit.md`): re-source the
+  pilot's 31 CCAT Greek quotations from Swete, mark restored scroll letters,
+  and verify each span and translation finding before changing records.
+
 - Nothing new in BSB: the BSB New Testament is complete (see Done).
 - SYNO-W: nothing claimed. Open conventions that need one global rule before
   any sweep: article ↔ demonstrative pairs; zero copula ↔ pronoun where both
