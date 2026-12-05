@@ -2,11 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 7,699 displayed verses. Revelation 1–8 are complete. The next pending chapter is Revelation 9.
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 7,812 displayed verses. Revelation 1–15 are complete. The next pending chapter is Revelation 16.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
+
+- Added 113 independently reviewed KJV verses in Revelation 9–15. The review retains different numerical expressions in 9:16, distinct speakers in 10:11, and the established Greek 12:18 and KJV 13:1 links. Checked expressions for the beasts, their names and marks, the harvest, and the separate title of King at 15:3.
 
 - Added 123 independently reviewed KJV verses in Revelation 2–8. Kept the receiving phrase in KJV 2:27 attached to its written Greek position at 2:28. Checked the varying pronouns and readings in 5:9–10, the distinct tribe names and numbers in chapter 7, and the separate eagle and angel readings at 8:13.
 
