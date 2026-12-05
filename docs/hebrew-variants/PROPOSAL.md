@@ -140,10 +140,17 @@ says so in `dataLicense`.
 The Q and S readings now come from the two transcription datasets above.
 The secondary sources (NET notes, TheTorah.com articles by Tov and Brettler,
 Text & Canon, the Seforim Blog) remain listed as the places where each
-variant was found. The Greek still comes from the CCAT text as shown by Blue
-Letter Bible, which may be read but not bundled. Before the G readings are
-displayed, they need an edition whose licence fits, such as Swete
-(First1KGreek, CC BY-SA), or a licence for Rahlfs–Hanhart.
+variant was found. The pilot first quoted the Greek from the CCAT text as
+shown by Blue Letter Bible, which may be read but not bundled. On 4 December
+2026 (after Codex's audit found 31 such quotations still in the layer) every
+one was replaced by Swete's wording (First1KGreek, CC BY-SA 4.0), with the
+Swete verse named in `sweteRef`. In 25 the words match; in five Swete's
+manuscript text differs in form or order (Judges 16:13–14, 1 Samuel 14:41,
+2 Samuel 23:8, Isaiah 51:19, and Genesis 2:2 without iota subscripts) and is
+quoted as Swete prints it. Deuteronomy 32:43a has no Greek quoted: the
+digitized Swete line lacks words the translations cite, so it waits for a
+check against the printed page. No reading in the layer now carries the
+"not for bundling" licence.
 
 ## Pilot counts
 
