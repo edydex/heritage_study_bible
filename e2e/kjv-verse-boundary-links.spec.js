@@ -31,6 +31,13 @@ test('Romans 1:9 always selects the Greek word in 1:10', async ({ page }) => {
   await expect(page.getByRole('dialog').getByRole('heading', { level: 3 }).first()).toContainText('G3842')
 })
 
+test('KJV Romans 9:11 selects works in Greek 9:12', async ({ page }) => {
+  await compareWithGreek(page, 'romans', 9)
+  await word(page, 'KJV', 9, 11, /^works$/).click()
+  await expect(word(page, 'ORIGINAL', 9, 12, /^ἔργων$/)).toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 9:12', exact: true })).toBeVisible()
+})
+
 test('KJV Acts 3:19 refreshing selects the Greek noun in 3:20', async ({ page }) => {
   await compareWithGreek(page, 'acts', 3)
   await word(page, 'KJV', 3, 19, /^refreshing$/).click()
