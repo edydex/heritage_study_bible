@@ -87,6 +87,13 @@ test('KJV 2 Corinthians 8:14 uses the Greek equality at the end of 8:13', async 
   await expect(later).toHaveClass(/bible-word-link-active/)
 })
 
+test('KJV Revelation 2:27 links the Father clause to its position in Greek 2:28', async ({ page }) => {
+  await compareWithGreek(page, 'revelation', 2)
+  await word(page, 'KJV', 2, 27, /^Father$/).click()
+  await expect(word(page, 'ORIGINAL', 2, 28, /^Πατρός$/)).toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 2:28', exact: true })).toBeVisible()
+})
+
 test('KJV Acts 3:19 refreshing selects the Greek noun in 3:20', async ({ page }) => {
   await compareWithGreek(page, 'acts', 3)
   await word(page, 'KJV', 3, 19, /^refreshing$/).click()

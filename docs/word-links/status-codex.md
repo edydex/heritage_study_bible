@@ -2,11 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 7,576 displayed verses. 2 Corinthians is complete and Revelation 1 is newly reviewed. All remaining chapters are in Revelation.
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 7,699 displayed verses. Revelation 1–8 are complete. The next pending chapter is Revelation 9.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
+
+- Added 123 independently reviewed KJV verses in Revelation 2–8. Kept the receiving phrase in KJV 2:27 attached to its written Greek position at 2:28. Checked the varying pronouns and readings in 5:9–10, the distinct tribe names and numbers in chapter 7, and the separate eagle and angel readings at 8:13.
 
 - Added 142 independently reviewed KJV verses in 2 Corinthians 8–13 and Revelation 1, completing 2 Corinthians. The equality phrase in KJV 8:14 points to its actual Greek occurrence in 8:13, and the casting-down phrase in KJV 10:5 points to Greek 10:4. Preserved the earlier Greek and KJV reference differences at the end of 2 Corinthians. Checked the distinct release and washing and kingdom and kings readings at Revelation 1:5–6.
 
