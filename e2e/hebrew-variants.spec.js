@@ -18,7 +18,8 @@ test('Genesis 4:8 toggles the preferred Samaritan words at their source anchor',
   await openHebrewChapter(page, 'genesis/4')
   const source = page.locator('#verse-4-8 [data-translation="ORIGINAL"]:visible')
   const preferred = source.locator('[data-hebrew-preferred="gen-4-8"]')
-  const marker = source.getByRole('button', { name: 'Hebrew variant for Genesis 4:8' })
+  const marker = source.getByRole('button', { name: 'Hebrew variant for Genesis 4:8: Septuagint, Samaritan Pentateuch' })
+  await expect(marker).toHaveText('Greek · Samaritan')
   await expect(preferred).toHaveText('נלכה השדה')
   const preceding = await preferred.evaluate(node => {
     const range = document.createRange()
@@ -51,7 +52,7 @@ test('Genesis 4:8 toggles the preferred Samaritan words at their source anchor',
 
 test('Isaiah 53:11 exposes the light reading with its witness credit and no toggle', async ({ page }) => {
   await openHebrewChapter(page, 'isaiah/53')
-  await page.getByRole('button', { name: 'Hebrew variant for Isaiah 53:11', exact: true }).click()
+  await page.getByRole('button', { name: 'Hebrew variant for Isaiah 53:11: Dead Sea Scrolls, Septuagint', exact: true }).click()
   const panel = page.getByRole('dialog')
   await expect(panel).toContainText('Masoretic text preferred')
   await expect(panel).toContainText('2 of 5 compared translations print the variant')
@@ -64,7 +65,7 @@ test('Isaiah 53:11 exposes the light reading with its witness credit and no togg
 test('Genesis shows quiet reviewed and note-only markers', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await openHebrewChapter(page, 'genesis/2')
-  await page.getByRole('button', { name: 'Hebrew variant for Genesis 2:2', exact: true }).click()
+  await page.getByRole('button', { name: 'Hebrew variant for Genesis 2:2: Septuagint, Samaritan Pentateuch', exact: true }).click()
   const panel = page.getByRole('dialog')
   await expect(panel).toContainText('Masoretic text preferred')
   await expect(panel.getByRole('group', { name: 'Choose Hebrew reading' })).toHaveCount(0)
@@ -74,4 +75,65 @@ test('Genesis shows quiet reviewed and note-only markers', async ({ page }) => {
   await expect(panel).toContainText('ESV notes a Septuagint reading here (not reviewed).')
   await expect(panel.getByRole('group', { name: 'Choose Hebrew reading' })).toHaveCount(0)
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true)
+})
+
+test('Psalm 22 has one visible switch between the Masoretic text and the text most translations follow', async ({ page }) => {
+  await openHebrewChapter(page, 'psalms/22')
+  const source = page.locator('#verse-22-16 [data-translation="ORIGINAL"]:visible')
+  const preferred = source.locator('[data-hebrew-preferred="ps-22-16"]')
+  const marker = source.getByRole('button', { name: 'Hebrew variant for Psalm 22:16: Dead Sea Scrolls, Septuagint' })
+  await expect(marker).toHaveText('Scrolls · Greek')
+  await expect(marker).toHaveAttribute('title', 'Hebrew variant for Psalm 22:16: Dead Sea Scrolls, Septuagint')
+  const toggle = page.getByRole('radiogroup', { name: 'Hebrew text to show in this chapter' })
+  await expect(toggle).toBeVisible()
+  await expect(toggle).toContainText('Show:')
+  const masoretic = toggle.getByRole('radio', { name: 'Masoretic text' })
+  const most = toggle.getByRole('radio', { name: 'Text most translations follow' })
+  await expect(most).toBeChecked()
+  await expect(preferred).toHaveText('כארו')
+
+  // Shown text only: a concealed Masoretic word stays in the page, hidden.
+  const shows = text => source.evaluate((node, word) => node.innerText.normalize().includes(word.normalize()), text)
+  expect(await shows('כָּ֝אֲרִ֗י')).toBe(false)
+  await toggle.getByText('Masoretic text', { exact: true }).click()
+  await expect(masoretic).toBeChecked()
+  await expect(preferred).toHaveCount(0)
+  expect(await shows('כָּ֝אֲרִ֗י')).toBe(true)
+  expect(await page.evaluate(() => localStorage.getItem('heritage-hebrew-reading'))).toBe('masoretic')
+
+  // A place's own choice overrides the chapter setting until the switch changes.
+  await marker.click()
+  const panel = page.getByRole('dialog', { name: 'Hebrew readings · Psalm 22:16' })
+  await expect(panel.getByRole('button', { name: 'Masoretic text', exact: true })).toHaveAttribute('aria-pressed', 'true')
+  await panel.getByRole('button', { name: 'Preferred reading', exact: true }).click()
+  await panel.getByRole('button', { name: 'Close' }).click()
+  await expect(preferred).toHaveText('כארו')
+  await toggle.getByText('Text most translations follow', { exact: true }).click()
+  await toggle.getByText('Masoretic text', { exact: true }).click()
+  await expect(preferred).toHaveCount(0)
+
+  // Remembered across a reload.
+  await page.reload()
+  await page.getByTitle('Enable parallel mode', { exact: true }).click()
+  await page.getByRole('button', { name: 'Original languages', exact: true }).click()
+  await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
+  await expect(page.getByRole('radiogroup', { name: 'Hebrew text to show in this chapter' }).getByRole('radio', { name: 'Masoretic text' })).toBeChecked()
+  await expect(page.locator('#verse-22-16 [data-translation="ORIGINAL"]:visible [data-hebrew-preferred]')).toHaveCount(0)
+})
+
+test('the variant dialog says when the BSB beside it keeps the Masoretic text, and folds away translation choices', async ({ page }) => {
+  await openHebrewChapter(page, 'genesis/22')
+  await page.getByRole('button', { name: 'Hebrew variant for Genesis 22:13: Septuagint, Samaritan Pentateuch', exact: true }).click()
+  const panel = page.getByRole('dialog', { name: 'Hebrew readings · Genesis 22:13' })
+  await expect(panel).toContainText('The BSB beside this follows the Masoretic text here.')
+  const choices = panel.locator('details[data-translation-choices]')
+  await expect(choices).not.toHaveAttribute('open', '')
+  await expect(choices.getByText('Print the variant')).toBeHidden()
+  await choices.getByText('Translation choices').click()
+  await expect(choices.getByText('Print the variant')).toBeVisible()
+  await panel.getByRole('button', { name: 'Close' }).click()
+
+  await page.evaluate(() => { location.hash = '/genesis/10' })
+  await page.getByRole('button', { name: 'Hebrew variant for Genesis 10:4: Septuagint, Samaritan Pentateuch', exact: true }).click()
+  await expect(page.getByRole('dialog', { name: 'Hebrew readings · Genesis 10:4' })).toContainText('The BSB beside this follows the other reading here.')
 })

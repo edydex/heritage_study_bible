@@ -46,6 +46,8 @@ function sourceSpans(words) {
 export function indexHebrewVariantData(data, anchors) {
   const chapters = new Map()
   const editions = new Map()
+  // Records by the English (BSB) reference they are filed under.
+  const references = new Map()
   const row = ({ book, chapter, verse }) => {
     const key = `${book} ${chapter}`
     if (!chapters.has(key)) chapters.set(key, new Map())
@@ -60,6 +62,9 @@ export function indexHebrewVariantData(data, anchors) {
     }
     const ref = verseReference(record.ref)
     if (!ref) continue
+    const key = `${ref.book} ${ref.chapter}:${ref.verse}`
+    if (!references.has(key)) references.set(key, [])
+    references.get(key).push(record)
     const words = record.wordIds.map(id => anchors[id])
     const exact = words.length > 0 && words.every((word, i) => word?.book === ref.book
       && (!i || word.wordIndex === words[i - 1].wordIndex + 1))
@@ -90,11 +95,40 @@ export function indexHebrewVariantData(data, anchors) {
     const ref = verseReference(record.ref)
     if (ref) row(ref).push({ type: 'note', detail: { record, noteOnly: true } })
   }
-  return { chapters, editions, sources: data.sources }
+  return { chapters, editions, references, sources: data.sources }
 }
 
-export function hebrewVariantVerseView(entries, choices, text) {
-  const visible = entry => choices[entry.detail.record.id] !== 'masoretic'
+/** Reviewed variant records filed under a verse (English numbering). */
+export function hebrewVariantRecordsForVerse(index, book, chapter, verse) {
+  return index?.references?.get(`${normalizedBook(book)} ${chapter}:${verse}`) || []
+}
+
+export const HEBREW_READING_STORAGE_KEY = 'heritage-hebrew-reading'
+
+/** The chapter-wide Hebrew reading: 'variant' (default) or 'masoretic'. */
+export function readStoredHebrewReading() {
+  try {
+    return localStorage.getItem(HEBREW_READING_STORAGE_KEY) === 'masoretic' ? 'masoretic' : 'variant'
+  } catch {
+    return 'variant'
+  }
+}
+
+export function storeHebrewReading(reading) {
+  try {
+    localStorage.setItem(HEBREW_READING_STORAGE_KEY, reading === 'masoretic' ? 'masoretic' : 'variant')
+  } catch {
+    // Private browsing or storage disabled: the choice lasts for this visit.
+  }
+}
+
+/** A per-place choice wins; otherwise the chapter-wide reading applies. */
+export function hebrewVariantChoice(choices, recordId, chapterReading = 'variant') {
+  return choices?.[recordId] ?? chapterReading
+}
+
+export function hebrewVariantVerseView(entries, choices, text, chapterReading = 'variant') {
+  const visible = entry => hebrewVariantChoice(choices, entry.detail.record.id, chapterReading) !== 'masoretic'
   const concealedRanges = entries.filter(entry => entry.type === 'conceal' && visible(entry))
     .map(({ start, end }) => [start, text[end] === '־' ? end + 1 : end])
   const inserts = entries.filter(entry => entry.type === 'marker' || entry.type === 'note'

@@ -2,47 +2,52 @@ import { useId, useLayoutEffect, useRef } from 'react'
 import VerseText from './VerseText'
 import { addNativeBackListener, NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
 import { hebrewVariantVerseView, hebrewWitnessNames } from '../data/hebrewVariants'
+import { readingText, WitnessText } from './WitnessText'
 
 const licenseUrls = {
   'CC BY-NC 4.0': 'https://creativecommons.org/licenses/by-nc/4.0/',
   'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
 }
 
-function WitnessText({ witness, children }) {
-  const greek = witness === 'G'
-  return <bdi lang={greek ? 'grc' : 'he'} dir={greek ? 'ltr' : 'rtl'}>{children}</bdi>
-}
+/** Short badge words for the witnesses; the full names go in the label. */
+export const hebrewWitnessBadges = { Q: 'Scrolls', G: 'Greek', S: 'Samaritan' }
 
-function readingText(reading) {
-  return reading?.dataset?.transcription || reading?.text
+export function hebrewVariantMarkerText(detail, chapterEdition = false) {
+  if (chapterEdition) return { badge: 'Jeremiah editions', label: 'Jeremiah edition comparison' }
+  const { record, noteOnly } = detail
+  const witnesses = noteOnly ? record.notedBy.flatMap(note => note.witnesses)
+    : record.readings.map(reading => reading.witness)
+  const codes = Object.keys(hebrewWitnessNames).filter(witness => witnesses.includes(witness))
+  const names = codes.map(code => hebrewWitnessNames[code]).join(', ')
+  const lead = noteOnly ? `Hebrew witness notes for ${record.ref}` : `Hebrew variant for ${record.ref}`
+  return {
+    badge: codes.map(code => hebrewWitnessBadges[code]).join(' · '),
+    label: names ? `${lead}: ${names}` : lead,
+  }
 }
 
 export function HebrewVariantMarker({ detail, onOpen, chapterEdition = false }) {
-  const { record, variant, noteOnly } = detail
-  const interactive = Boolean(variant)
-  const witnesses = noteOnly ? record.notedBy.flatMap(note => note.witnesses)
-    : record.readings.map(reading => reading.witness)
-  const letters = Object.keys(hebrewWitnessNames).filter(witness => witnesses.includes(witness)).join('')
-  const label = noteOnly ? `Hebrew witness notes for ${record.ref}`
-    : chapterEdition ? 'Jeremiah edition comparison' : `Hebrew variant for ${record.ref}`
+  const interactive = Boolean(detail.variant)
+  const { badge, label } = hebrewVariantMarkerText(detail, chapterEdition)
   return <sup dir="ltr" data-selection-ignore className="select-none">
     <button
       type="button"
-      className={`mx-0.5 inline-block rounded border px-1.5 py-0.5 font-sans font-semibold leading-normal focus-visible:outline-offset-2 ${interactive
+      className={`mx-0.5 inline-block whitespace-nowrap rounded border px-1.5 py-0.5 font-sans font-semibold leading-normal focus-visible:outline-offset-2 ${interactive
         ? 'border-blue-500/70 bg-blue-50 text-[0.7rem] text-blue-900 dark:border-blue-400 dark:bg-blue-950 dark:text-blue-100'
         : 'border-transparent text-[0.62rem] text-gray-600 hover:underline dark:text-gray-300'}`}
       aria-label={label}
+      title={label}
       aria-haspopup="dialog"
       onClick={event => { event.stopPropagation(); onOpen(detail) }}
       onKeyDown={event => event.stopPropagation()}
     >
-      <bdi>{chapterEdition ? 'Jeremiah editions' : letters}</bdi>
+      <bdi>{badge}</bdi>
     </button>
   </sup>
 }
 
-export function HebrewVariantVerseText({ entries = [], choices, onOpen, ...verseProps }) {
-  const { inserts, concealedRanges } = hebrewVariantVerseView(entries, choices, verseProps.text)
+export function HebrewVariantVerseText({ entries = [], choices, chapterReading = 'variant', onOpen, ...verseProps }) {
+  const { inserts, concealedRanges } = hebrewVariantVerseView(entries, choices, verseProps.text, chapterReading)
   return <VerseText {...verseProps} concealedRanges={concealedRanges} inlineInserts={inserts.map(({ type, detail, offset }) => ({
     offset,
     key: `${detail.record.id || detail.record.ref}-${type}`,
@@ -92,9 +97,9 @@ function TranslationReadings({ record }) {
     ['Do not mention the variant', record.notMentionedBy],
   ]
   if (!categories.some(([, entries]) => entries?.length)) return null
-  return <section className="space-y-2">
-    <h4 className="font-semibold">Translation choices</h4>
-    {categories.map(([label, entries]) => entries?.length > 0 && <div key={label}>
+  return <details className="space-y-2" data-translation-choices>
+    <summary className="cursor-pointer font-semibold">Translation choices</summary>
+    {categories.map(([label, entries]) => entries?.length > 0 && <div key={label} className="mt-2">
       <p className="text-sm font-semibold">{label}</p>
       <ul className="flex flex-wrap gap-x-3 text-sm">
         {entries.map(entry => (
@@ -107,7 +112,23 @@ function TranslationReadings({ record }) {
         ))}
       </ul>
     </div>)}
-  </section>
+  </details>
+}
+
+const hasTranslation = (entries, translation) => Boolean(entries?.some(entry => entry.translation === translation))
+
+/**
+ * One plain line when the BSB shown beside the Hebrew departs from the
+ * reading most translations follow. Only a BSB recorded with the Masoretic
+ * text in its main text (noted or not mentioned) counts as following it.
+ */
+export function besideBsbLine(record, besideTranslationId) {
+  if (besideTranslationId !== 'BSB' || !record?.preferred) return null
+  const follows = hasTranslation(record.followedBy, 'BSB')
+  const keepsMasoretic = hasTranslation(record.notedBy, 'BSB') || hasTranslation(record.notMentionedBy, 'BSB')
+  if (record.preferred.reading === 'variant' && !follows && keepsMasoretic) return 'The BSB beside this follows the Masoretic text here.'
+  if (record.preferred.reading === 'masoretic' && follows) return 'The BSB beside this follows the other reading here.'
+  return null
 }
 
 function NoteOnlyDetails({ record }) {
@@ -121,7 +142,7 @@ function NoteOnlyDetails({ record }) {
   </ul>
 }
 
-export function HebrewVariantDialog({ detail, sources, choice, onChoose, onClose }) {
+export function HebrewVariantDialog({ detail, sources, choice, onChoose, onClose, besideTranslationId }) {
   const { record, noteOnly, variant, anchored } = detail
   const dialog = useRef(null)
   const titleId = useId()
@@ -143,6 +164,7 @@ export function HebrewVariantDialog({ detail, sources, choice, onChoose, onClose
     : record.kind === 'edition' ? 'Jeremiah edition comparison'
       : `Hebrew readings · ${record.ref}`
   const preferred = choice !== 'masoretic'
+  const besideLine = besideBsbLine(record, besideTranslationId)
   return <dialog
     ref={dialog}
     aria-labelledby={titleId}
@@ -161,6 +183,7 @@ export function HebrewVariantDialog({ detail, sources, choice, onChoose, onClose
           {record.preferred.reading === 'variant' ? 'Variant preferred' : 'Masoretic text preferred'}.
           {' '}{record.preferred.count.variantInText} of {record.preferred.count.of} compared translations print the variant.
         </p>}
+        {besideLine && <p className="text-sm" data-beside-bsb-line>{besideLine}</p>}
         {variant && <div role="group" aria-label="Choose Hebrew reading" className="flex flex-wrap gap-2 text-sm">
           <button type="button" className="rounded border px-3 py-2 aria-pressed:bg-blue-100 dark:aria-pressed:bg-blue-900"
             aria-pressed={!preferred} onClick={() => onChoose(record.id, 'masoretic')}>Masoretic text</button>

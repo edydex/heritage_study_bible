@@ -5,6 +5,7 @@ import VerseNumber from './VerseNumber'
 import { getVerseLayout } from '../utils/verseLayout'
 import InlineVerseNotes, { getInlineNotesAfterVerse } from './InlineVerseNotes'
 import { getVerseHighlightClasses } from '../utils/highlightColors'
+import { useBsbFootnotes } from '../data/bsbFootnotes'
 
 function BibleChapter({
   chapter,
@@ -28,6 +29,11 @@ function BibleChapter({
 }) {
   const containerRef = useRef(null)
   const verseRefs = useRef({})
+  // BSB footnotes, as in compare mode; none while selecting verses.
+  const { notesByVerse: bsbFootnotes, error: bsbFootnoteError, retry: retryBsbFootnotes } = useBsbFootnotes(
+    bookName, translationId === 'BSB' && !selectionMode,
+  )
+  const footnotesFor = verse => bsbFootnotes.get(`${chapter.number}:${verse.number}`)
 
   // Dynamic text style from numeric textSize (px)
   const verseStyle = { fontSize: `${textSize}px`, lineHeight: 1.6 }
@@ -86,6 +92,9 @@ function BibleChapter({
       className={`bg-white dark:bg-black rounded-none sm:rounded-xl shadow-none sm:shadow-md px-1 py-1 sm:p-6 md:p-8 ${selectionMode ? 'verse-selection-mode' : ''}`}
       ref={containerRef}
     >
+      {bsbFootnoteError && <p role="status" className="mb-2 px-2 text-sm text-gray-600 dark:text-gray-300">
+        BSB footnotes could not load. <button type="button" className="underline" onClick={retryBsbFootnotes}>Retry footnotes</button>
+      </p>}
 
       {/* Verses */}
       {!verseStacking ? (
@@ -156,7 +165,7 @@ function BibleChapter({
                   data-verse={verse.number}
                   data-translation={translationId}
                 >
-                  <VerseText text={verse.text} layout={layout} highlights={textHighlights} additions={additions} translationId={translationId} />
+                  <VerseText text={verse.text} layout={layout} highlights={textHighlights} additions={additions} translationId={translationId} footnotes={footnotesFor(verse)} />
                 </p>
 
                 {/* Bookmark Button */}
@@ -231,7 +240,7 @@ function BibleChapter({
                   data-verse={verse.number}
                   data-translation={translationId}
                 >
-                  <VerseText text={verse.text} layout={layout} highlights={textHighlights} additions={additions} translationId={translationId} />
+                  <VerseText text={verse.text} layout={layout} highlights={textHighlights} additions={additions} translationId={translationId} footnotes={footnotesFor(verse)} />
                 </span>
                   {verseIndex < chapter.verses.length - 1 && ' '}
                 </span>

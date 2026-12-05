@@ -7,6 +7,7 @@ import AudioProvider, { useHeritageAudio } from './components/audio/AudioProvide
 import HomeRedirect from './components/HomeRedirect'
 import BibleChapter from './components/BibleChapter'
 import ParallelBibleChapter from './components/ParallelBibleChapter'
+import { ReaderActionsContext } from './components/readerActions'
 import CommentarySidebar from './components/CommentarySidebar'
 import BookmarkManager from './components/BookmarkManager'
 import SearchResults from './components/SearchResults'
@@ -1981,6 +1982,22 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
     })
   }
 
+  // "See this in the Hebrew" from a footnote: the same state the header's
+  // compare button and its "Original languages" choice set, then the verse.
+  const showInOriginalRef = useRef(null)
+  useLayoutEffect(() => {
+    showInOriginalRef.current = (book, chapter, verse) => {
+      if (translationId !== 'ORIGINAL') {
+        setParallelTranslationId('ORIGINAL')
+        setParallelMode(true)
+      }
+      navigateToVerse(book, chapter, verse, 'ORIGINAL')
+    }
+  })
+  const readerActions = useMemo(() => ({
+    showInOriginal: (book, chapter, verse) => showInOriginalRef.current?.(book, chapter, verse),
+  }), [])
+
   useLayoutEffect(() => {
     const target = location.state?.scrollToVerse
     if (location.state?.audioTranslation && location.state.audioTranslation !== translationId) return
@@ -2207,6 +2224,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
                   )}
 
                   {/* Bible Chapter Display */}
+                  <ReaderActionsContext.Provider value={readerActions}>
                   {!translationLoading && (!parallelMode || !parallelLoading) && currentChapterData && (
                     parallelMode ? (
                       <ParallelBibleChapter
@@ -2264,6 +2282,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
                       />
                     )
                   )}
+                  </ReaderActionsContext.Provider>
 
                   {!translationLoading && currentChapterData == null && (
                     <div className="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-6 text-center text-sm text-gray-500 dark:text-gray-400">

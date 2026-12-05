@@ -1,5 +1,8 @@
-import { describe, expect, it } from 'vitest'
-import { hebrewVariantVerseView, indexHebrewVariantData, loadHebrewVariantIndex } from './hebrewVariants'
+import { describe, expect, it, vi } from 'vitest'
+import {
+  HEBREW_READING_STORAGE_KEY, hebrewVariantChoice, hebrewVariantRecordsForVerse, hebrewVariantVerseView, indexHebrewVariantData,
+  loadHebrewVariantIndex, readStoredHebrewReading, storeHebrewReading,
+} from './hebrewVariants'
 import anchors from './hebrewVariantAnchors.json'
 
 describe('Hebrew variants in the reader', () => {
@@ -15,7 +18,9 @@ describe('Hebrew variants in the reader', () => {
     expect(view.concealedRanges).toEqual([])
     expect(hebrewVariantVerseView(entries, { 'gen-4-8': 'masoretic' }, source).inserts.map(entry => entry.type)).toEqual(['marker'])
     const greek = entries[0].detail.record.readings.find(reading => reading.witness === 'G')
-    expect(greek.text).toBeNull()
+    // Quoted from Swete (CC BY-SA 4.0), which may be bundled.
+    expect(greek.text).toBe('Διέλθωμεν εἰς τὸ πεδίον')
+    expect(greek.license).toBe('CC BY-SA 4.0')
     expect(greek.gloss).toBeTruthy()
   })
 
@@ -56,5 +61,44 @@ describe('Hebrew variants in the reader', () => {
       type: 'marker', offset: 3, detail: expect.objectContaining({ anchored: false }),
     })])
     expect(view.concealedRanges).toEqual([])
+  })
+
+  it('finds the records filed under an English verse reference', async () => {
+    const index = await loadHebrewVariantIndex()
+    expect(hebrewVariantRecordsForVerse(index, 'Psalms', 22, 16).map(record => record.id)).toEqual(['ps-22-16'])
+    expect(hebrewVariantRecordsForVerse(index, 'Psalm', 22, 16).map(record => record.id)).toEqual(['ps-22-16'])
+    expect(hebrewVariantRecordsForVerse(index, 'Psalms', 22, 17)).toEqual([])
+    expect(hebrewVariantRecordsForVerse(null, 'Psalms', 22, 16)).toEqual([])
+  })
+
+  it('applies the chapter-wide reading unless a place has its own choice', async () => {
+    const index = await loadHebrewVariantIndex()
+    const entries = index.chapters.get('Genesis 4').get(8)
+    const source = 'וַיֹּ֥אמֶר קַ֖יִן אֶל־הֶ֣בֶל אָחִ֑יו וַֽיְהִי֙'
+    const types = (choices, reading) => hebrewVariantVerseView(entries, choices, source, reading).inserts.map(entry => entry.type)
+    expect(types({}, 'variant')).toEqual(['marker', 'reading'])
+    expect(types({}, 'masoretic')).toEqual(['marker'])
+    expect(types({ 'gen-4-8': 'variant' }, 'masoretic')).toEqual(['marker', 'reading'])
+    expect(types({ 'gen-4-8': 'masoretic' }, 'variant')).toEqual(['marker'])
+    expect(hebrewVariantChoice({}, 'gen-4-8', 'masoretic')).toBe('masoretic')
+    expect(hebrewVariantChoice({ 'gen-4-8': 'variant' }, 'gen-4-8', 'masoretic')).toBe('variant')
+  })
+
+  it('remembers the chapter-wide reading and survives unavailable storage', () => {
+    expect(readStoredHebrewReading()).toBe('variant')
+    storeHebrewReading('masoretic')
+    expect(localStorage.getItem(HEBREW_READING_STORAGE_KEY)).toBe('masoretic')
+    expect(readStoredHebrewReading()).toBe('masoretic')
+    storeHebrewReading('variant')
+    expect(readStoredHebrewReading()).toBe('variant')
+    const getItem = vi.spyOn(localStorage, 'getItem').mockImplementation(() => { throw new Error('blocked') })
+    const setItem = vi.spyOn(localStorage, 'setItem').mockImplementation(() => { throw new Error('blocked') })
+    try {
+      expect(readStoredHebrewReading()).toBe('variant')
+      expect(() => storeHebrewReading('masoretic')).not.toThrow()
+    } finally {
+      getItem.mockRestore()
+      setItem.mockRestore()
+    }
   })
 })
