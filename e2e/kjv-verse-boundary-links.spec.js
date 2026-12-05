@@ -45,6 +45,13 @@ test('Acts 19:41 links dismissed to its original 19:40 anchor', async ({ page })
   await expect(page.getByRole('button', { name: 'Show Original 19:40', exact: true })).toBeVisible()
 })
 
+test('Acts 24:18 links the accusers to the Greek words in 24:19', async ({ page }) => {
+  await compareWithGreek(page, 'acts', 24)
+  await word(page, 'KJV', 24, 18, /^Jews$/).click()
+  await expect(word(page, 'ORIGINAL', 24, 19, /^Ἰουδαῖοι$/)).toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 24:19', exact: true })).toBeVisible()
+})
+
 test('KJV Matthew 17:14 saying keeps its Greek verse 15 anchor', async ({ page }) => {
   await compareWithGreek(page, 'matthew', 17)
   await word(page, 'KJV', 17, 14, /^saying$/).click()
