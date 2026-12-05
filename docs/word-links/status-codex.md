@@ -2,11 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 7,327 displayed verses. 1 Corinthians is complete and 2 Corinthians 1 is newly reviewed. The remaining work is in 2 Corinthians and Revelation.
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 7,434 displayed verses. 1 Corinthians and 2 Corinthians 1–7 are complete. The remaining work is in 2 Corinthians and Revelation.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
+
+- Added 107 independently reviewed KJV verses in 2 Corinthians 2–7 and kept the earlier review of 7:12. Checked the three KJV forgiveness phrases in 2:10 against the two written Greek actions, the distinct readings in 3:14, and the differing participants in 6:16.
 
 - Added 257 independently reviewed KJV verses in 1 Corinthians 10–16 and 2 Corinthians 1. Checked the distinct parts of the supper account, the moved occurrences in the resurrection chapter, and the different witness expressions about affliction, deliverance and the promises. The English postscript to 1 Corinthians remains visible without an invented Greek anchor.
 
