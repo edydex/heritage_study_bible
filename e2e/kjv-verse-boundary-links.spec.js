@@ -94,6 +94,13 @@ test('KJV Revelation 2:27 links the Father clause to its position in Greek 2:28'
   await expect(page.getByRole('button', { name: 'Show Original 2:28', exact: true })).toBeVisible()
 })
 
+test('KJV Revelation 17:10 links kings to Greek 17:9', async ({ page }) => {
+  await compareWithGreek(page, 'revelation', 17)
+  await word(page, 'KJV', 17, 10, /^kings$/).click()
+  await expect(word(page, 'ORIGINAL', 17, 9, /^βασιλεῖς$/)).toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 17:9', exact: true })).toBeVisible()
+})
+
 test('KJV Acts 3:19 refreshing selects the Greek noun in 3:20', async ({ page }) => {
   await compareWithGreek(page, 'acts', 3)
   await word(page, 'KJV', 3, 19, /^refreshing$/).click()
