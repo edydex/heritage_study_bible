@@ -1,0 +1,9 @@
+# Acts 9 KJV author review
+
+I read all 43 verses with exact word positions in the installed Nestle 1904, displayed KJV, and the positional Greek readings of pinned CrossWire KJV at SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`. No Acts 9 verse objects were previously accepted.
+
+- Verses 1–16. Checked both participants and all narrative and speech anchors. The KJV's additional saying in 9:5 and dialogue in 9:6 remain explicit gaps. Checked the voice's actual imperative and the no-thing versus no-person readings, the respective vision positions, and the plural hands versus singular hand in the KJV witness in 9:12.
+- Verses 17–31. Checked the two way occurrences and possessors, the extra KJV time word, and the named Saul and Christ differences. The installed bold-speaking and Lord phrase in Greek 9:28 maps to KJV 9:29 with six reciprocal tokens. The KJV's extra Jesus there and the distinct unrendered finite speaking verb in Greek 9:29 are recorded separately. The Greek singular church and its predicates map to the KJV witness's matching plural forms with the difference noted.
+- Verses 32–43. Verified both place names, Æneas and Tabitha's name positions, the bed and paralysis phrases, the omission of explicit pronouns and conjunctions in several installed clauses, the direct and indirect request wordings, both coming actions and pronouns, and left the KJV's supplied words separate where they lack an independent Greek counterpart.
+
+Both real compiler stages passed all 43 verses, with 720 groups, 48 explained local Greek token gaps, and 65 explained English spans. Frozen candidate SHA-256 `ba74728219217b6b39b4075f4179a1586f3263e599da3d50a1d60172598db1aa`. Peer refinements separate the title in 9:5, retain both parts of the for-the-sake-of expression at 9:16 and group the paired particles before disputing at 9:29.
