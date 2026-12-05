@@ -38,6 +38,18 @@ test('KJV Romans 9:11 selects works in Greek 9:12', async ({ page }) => {
   await expect(page.getByRole('button', { name: 'Show Original 9:12', exact: true })).toBeVisible()
 })
 
+test('Romans 16:14 distinguishes Hermes from Hermas across reordered names', async ({ page }) => {
+  await compareWithGreek(page, 'romans', 16)
+  const hermes = word(page, 'ORIGINAL', 16, 14, /^Ἑρμῆν$/)
+  const hermas = word(page, 'ORIGINAL', 16, 14, /^Ἑρμᾶν$/)
+  await word(page, 'KJV', 16, 14, /^Hermas$/).click()
+  await expect(hermas).toHaveClass(/bible-word-link-active/)
+  await expect(hermes).not.toHaveClass(/bible-word-link-active/)
+  await word(page, 'KJV', 16, 14, /^Hermes$/).click()
+  await expect(hermes).toHaveClass(/bible-word-link-active/)
+  await expect(hermas).not.toHaveClass(/bible-word-link-active/)
+})
+
 test('KJV Acts 3:19 refreshing selects the Greek noun in 3:20', async ({ page }) => {
   await compareWithGreek(page, 'acts', 3)
   await word(page, 'KJV', 3, 19, /^refreshing$/).click()
