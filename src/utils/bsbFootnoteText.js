@@ -12,7 +12,7 @@ export const WITNESS_TERMS = {
     explanation: 'The standard Hebrew text, copied and given vowel signs by Jewish scribes (the Masoretes) between about AD 600 and 1000. Our Hebrew is the Leningrad Codex, AD 1008.',
   },
   mostMt: { name: 'Masoretic manuscripts', explanation: MOST_MT },
-  hebrewManuscripts: { name: 'Hebrew manuscripts', explanation: MOST_MT },
+  hebrewManuscripts: { name: 'Hebrew manuscripts', explanation: 'Medieval Hebrew manuscripts of the Masoretic tradition; the note says how many (most, some, one).' },
   dss: {
     name: 'Dead Sea Scrolls',
     explanation: 'Hebrew manuscripts found near the Dead Sea from 1947, copied between about 250 BC and AD 70: the oldest surviving copies of Old Testament books.',
