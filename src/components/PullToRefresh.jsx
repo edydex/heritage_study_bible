@@ -52,7 +52,7 @@ export default function PullToRefresh({ children, onRefresh, refreshing = false,
 
   return <div ref={root}>
     <div aria-live="polite" className="overflow-hidden text-center text-sm text-gray-600 dark:text-gray-300" style={{ height: refreshing ? 48 : distance }}>
-      {(distance > 0 || refreshing) && <p className="py-3">{refreshing ? 'Refreshing songs…' : distance >= THRESHOLD ? 'Release to refresh' : '↓ Pull to refresh'}</p>}
+      {(distance > 0 || refreshing) && <p className="py-3">{refreshing ? 'Refreshing…' : distance >= THRESHOLD ? 'Release to refresh' : '↓ Pull to refresh'}</p>}
     </div>
     {children}
   </div>

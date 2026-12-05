@@ -818,15 +818,15 @@ function ReadingPlanViewer() {
               )}
             </section>
 
-            <section className="mb-6 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4">
-              <div className="flex items-center justify-between gap-3 mb-3">
-                <div>
-                  <h3 className="text-base font-semibold text-gray-900 dark:text-gray-100">Community Plan</h3>
-                  <p className="text-xs text-gray-500 dark:text-gray-400">
-                    {groupRecord ? 'Shared progress and answers for this legacy plan group.' : 'Church-hosted plans, events, and shared resources live in Communities.'}
-                  </p>
-                </div>
-                {groupRecord && (
+            {groupRecord && (
+              <section className="mb-6 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4">
+                <div className="flex items-center justify-between gap-3 mb-3">
+                  <div>
+                    <h3 className="text-base font-semibold text-gray-900 dark:text-gray-100">Community Plan</h3>
+                    <p className="text-xs text-gray-500 dark:text-gray-400">
+                      Shared progress and answers for this legacy plan group.
+                    </p>
+                  </div>
                   <button
                     onClick={refreshGroupState}
                     disabled={groupBusy}
@@ -834,17 +834,8 @@ function ReadingPlanViewer() {
                   >
                     Refresh
                   </button>
-                )}
-              </div>
+                </div>
 
-              {!groupRecord ? (
-                <button
-                  onClick={() => navigate('/community')}
-                  className="w-full py-2.5 rounded-lg border border-primary/40 text-primary dark:text-blue-300 font-semibold"
-                >
-                  Open Community Home
-                </button>
-              ) : (
                 <div className="space-y-4">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="text-sm text-gray-700 dark:text-gray-200">
@@ -929,12 +920,12 @@ function ReadingPlanViewer() {
                     </div>
                   )}
                 </div>
-              )}
 
-              {groupMessage && (
-                <p className="mt-3 text-xs text-amber-600 dark:text-amber-300">{groupMessage}</p>
-              )}
-            </section>
+                {groupMessage && (
+                  <p className="mt-3 text-xs text-amber-600 dark:text-amber-300">{groupMessage}</p>
+                )}
+              </section>
+            )}
 
             {showMoreSettings && (
               <section className="mb-8 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4 sm:p-5">

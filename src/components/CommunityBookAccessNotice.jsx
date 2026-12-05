@@ -36,8 +36,8 @@ export default function CommunityBookAccessNotice({ communityId }) {
     <h2 className="font-semibold">Your church’s books</h2>
     <p className="mt-1">Sign in as a member to add your church’s private books to this library. Use the email your church invited. Signing in to church administration does not sign in this reader.</p>
     <div className="mt-3 flex flex-wrap gap-2">
-      {state.needsSignIn.map(church => <button key={church.manifest.id} type="button" onClick={() => navigate(`/community?signin=${encodeURIComponent(church.manifest.id)}`)} className="min-h-11 rounded-lg bg-primary px-3 py-2 font-semibold text-white">Sign in to {church.manifest.name}</button>)}
-      {!state.churches.length && <button type="button" onClick={() => navigate('/community')} className="min-h-11 rounded-lg bg-primary px-3 py-2 font-semibold text-white">Connect your church</button>}
+      {state.needsSignIn.map(church => <button key={church.manifest.id} type="button" onClick={() => navigate(`/settings/content-servers?signin=${encodeURIComponent(church.manifest.id)}`)} className="min-h-11 rounded-lg bg-primary px-3 py-2 font-semibold text-white">Sign in to {church.manifest.name}</button>)}
+      {!state.churches.length && <button type="button" onClick={() => navigate('/settings/content-servers?signin')} className="min-h-11 rounded-lg bg-primary px-3 py-2 font-semibold text-white">Connect your church</button>}
     </div>
   </section>
 }

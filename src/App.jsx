@@ -56,10 +56,7 @@ const ReadingPlanNoteViewer = lazy(() => import('./components/ReadingPlanNoteVie
 const ToolViewer = lazy(() => import('./components/ToolViewer'))
 const ContentServersPage = lazy(() => import('./components/ContentServersPage'))
 const RemoteResourceViewer = lazy(() => import('./components/RemoteResourceViewer'))
-const BuiltInSongViewer = lazy(() => import('./components/BuiltInSongViewer'))
 const PublishedSermonArchivePage = lazy(() => import('./components/PublishedSermonArchivePage'))
-const CommunityHomePage = lazy(() => import('./components/CommunityHomePage'))
-const CommunityCalendarPage = lazy(() => import('./components/CommunityCalendarPage'))
 const CommunityCallbackPage = lazy(() => import('./components/CommunityCallbackPage'))
 const SyncSettingsPage = lazy(() => import('./components/SyncSettingsPage'))
 
@@ -425,8 +422,7 @@ function isReaderRoute(pathname) {
     /^\/[a-z0-9-]+\/\d+/i.test(pathname) ||
     pathname.startsWith('/resources/books/') ||
     pathname.startsWith('/resources/confessions/') ||
-    pathname.startsWith('/resources/tools/apocrypha') ||
-    pathname.startsWith('/resources/tools/hymns')
+    pathname.startsWith('/resources/tools/apocrypha')
   )
 }
 
@@ -705,20 +701,18 @@ function AdvancedSettingsPage({ settings, onSettingsChange, sideButtonScroll, on
         <section className="rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4">
           <div className="flex items-start justify-between gap-4">
             <div>
-              <h2 className="text-sm font-semibold text-gray-900 dark:text-gray-100">Content & Communities</h2>
+              <h2 className="text-sm font-semibold text-gray-900 dark:text-gray-100">Content & Church Sign-in</h2>
               <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">
-                Add public church libraries, or join a community for shared plans, notes, and events.
+                Add public church libraries, or sign in to your church for its member books.
               </p>
             </div>
-            <div className="flex flex-col gap-2 flex-shrink-0">
-              <button type="button" onClick={() => navigate('/settings/content-servers')} className="rounded-lg border border-gray-300 dark:border-gray-600 px-3 py-2 text-xs font-semibold text-gray-700 dark:text-gray-200">
-                Content Servers
-              </button>
-              <button type="button" onClick={() => navigate('/community')} className="rounded-lg bg-primary px-3 py-2 text-xs font-semibold text-white">
-                Community Home
-              </button>
-            </div>
+            <button type="button" onClick={() => navigate('/settings/content-servers')} className="flex-shrink-0 rounded-lg border border-gray-300 dark:border-gray-600 px-3 py-2 text-xs font-semibold text-gray-700 dark:text-gray-200">
+              Content Servers
+            </button>
           </div>
+          <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">
+            Church calendar, serving and songs are in the <a href="https://libre.church" target="_blank" rel="noopener noreferrer" className="font-semibold text-primary dark:text-blue-300 underline underline-offset-2">libre.church</a> app.
+          </p>
         </section>
 
         <details className="rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4">
@@ -990,7 +984,7 @@ function AboutPage() {
               It also includes Bible reading plans designed for daily use, with plan-mode navigation, item progress, and space for reflection as you move through each day.
             </p>
             <p>
-              Alongside the Bible, Heritage Study Bible gathers Christian and historically adjacent resources such as confessions, commentaries, books, hymns, and other study tools so Scripture can be read with help from the wider Christian tradition.
+              Alongside the Bible, Heritage Study Bible gathers Christian and historically adjacent resources such as confessions, commentaries, books, and other study tools so Scripture can be read with help from the wider Christian tradition.
             </p>
           </div>
         </section>
@@ -2566,8 +2560,10 @@ function App() {
           <Route path="/resources/reading-plans/:itemId" element={<ReadingPlanViewer />} />
           <Route path="/resources/tools/:itemId" element={<ToolViewer />} />
           <Route path="/resources/content/:contentKey" element={<RemoteResourceViewer />} />
-          <Route path="/community-song" element={<RemoteResourceViewer directSong />} />
-          <Route path="/resources/songs/:itemId" element={<BuiltInSongViewer />} />
+          {/* Songs and hymns moved to the libre.church app; old song links open the Bible. */}
+          <Route path="/community-song" element={<Navigate to="/genesis/1" replace />} />
+          <Route path="/resources/songs/*" element={<Navigate to="/genesis/1" replace />} />
+          <Route path="/resources/tools/hymns" element={<Navigate to="/genesis/1" replace />} />
           <Route path="/resources/sermons/:serverId/:publicId" element={<PublishedSermonArchivePage />} />
           <Route path="/resources/sermons" element={<PublishedSermonArchivePage />} />
           <Route path="/resources/:categoryId" element={<ResourcePage />} />
@@ -2576,9 +2572,9 @@ function App() {
           <Route path="/settings/sync" element={<SyncSettingsPage />} />
           <Route path="/settings/content-servers" element={<ContentServersPage />} />
           <Route path="/community/callback" element={<CommunityCallbackPage />} />
-          <Route path="/community" element={<CommunityHomePage />} />
-          <Route path="/community/calendar" element={<CommunityCalendarPage />} />
-          <Route path="/community/calendar/events/:eventId" element={<CommunityCalendarPage />} />
+          {/* Community Home and the church calendar moved to the libre.church app; old links open the Bible. */}
+          <Route path="/community" element={<Navigate to="/genesis/1" replace />} />
+          <Route path="/community/calendar/*" element={<Navigate to="/genesis/1" replace />} />
           <Route path="/:bookSlug/:chapterNum/:verseSpec" element={<BibleStudyApp verseStacking={verseStacking} onReaderReady={setReaderReady} />} />
           <Route path="/:bookSlug/:chapterNum" element={<BibleStudyApp verseStacking={verseStacking} onReaderReady={setReaderReady} />} />
           <Route path="/:bookSlug" element={<BibleStudyApp verseStacking={verseStacking} onReaderReady={setReaderReady} />} />

@@ -4,7 +4,7 @@ import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import ResourcePage from './ResourcePage'
 import { CONTENT_SERVERS_STORAGE_KEY, getContentServerSubscriptions } from '../services/contentServers'
 import { saveCommunitySession } from '../services/communitySessions'
-import CommunityHomePage from './CommunityHomePage'
+import ContentServersPage from './ContentServersPage'
 
 const manifestUrl = 'https://church.example/heritage-content.json'
 const manifest = { schemaVersion: 2, kind: 'heritage-content-server', id: 'church-content', name: 'Test Church', catalogs: { books: 'https://church.example/catalogs/books' } }
@@ -19,7 +19,7 @@ function show(query = '') {
   return render(<MemoryRouter initialEntries={[`/resources/books${query}`]}><Routes>
     <Route path="/resources/:categoryId" element={<ResourcePage />} />
     <Route path="/resources/content/:contentKey" element={<p>Community book reader</p>} />
-    <Route path="/community" element={<CommunityHomePage />} />
+    <Route path="/settings/content-servers" element={<ContentServersPage />} />
   </Routes></MemoryRouter>)
 }
 beforeEach(async () => {
@@ -45,7 +45,7 @@ it('automatically adds member books beside built-in books and opens the Communit
   expect(screen.getByText('Community book reader')).toBeInTheDocument()
 })
 
-it('shows this church’s books from Community Home with a path back to all Books', async () => {
+it('filters Books to one church with a path back to all Books', async () => {
   show('?community=church')
   expect(await screen.findByText(book.title)).toBeInTheDocument()
   expect(screen.queryByText('The Wars of the Jews')).not.toBeInTheDocument()
@@ -101,6 +101,7 @@ it.each(['following', 'sync-only', 'email-sent'])('opens member sign-in from Boo
   fetch.mockImplementation(async url => json(url === manifestUrl ? manifest : catalog([])))
   show()
   fireEvent.click(await screen.findByRole('button', { name: 'Sign in to Test Church' }))
+  expect(await screen.findByRole('region', { name: 'Church sign-in' })).toBeInTheDocument()
   expect(await screen.findByLabelText('Church sign-in email')).toBeInTheDocument()
   expect(fetch.mock.calls.every(([, options]) => options.method !== 'POST')).toBe(true)
 })
@@ -108,5 +109,7 @@ it.each(['following', 'sync-only', 'email-sent'])('opens member sign-in from Boo
 it('offers connecting a church on a new device', async () => {
   localStorage.removeItem('heritage-communities-v1')
   show()
-  expect(await screen.findByRole('button', { name: 'Connect your church' })).toBeInTheDocument()
+  fireEvent.click(await screen.findByRole('button', { name: 'Connect your church' }))
+  expect(await screen.findByRole('region', { name: 'Church sign-in' })).toBeInTheDocument()
+  expect(screen.getByLabelText('Church server address')).toBeInTheDocument()
 })

@@ -8,10 +8,10 @@ import {
   refreshContentServer,
   removeContentServer,
 } from '../services/contentServers'
+import ChurchSignIn from './ChurchSignIn'
 
 const TYPE_LABELS = {
   readingPlans: 'Bible plans',
-  songs: 'songs & hymns',
   sermons: 'sermons',
   books: 'books',
   commentaries: 'commentaries',
@@ -40,8 +40,8 @@ function ContentServersPage() {
   const previewCapabilities = useMemo(() => {
     if (!preview) return []
     const capabilities = Object.entries(preview.counts)
-      .filter(([, count]) => count > 0)
-      .map(([type, count]) => `${count} ${TYPE_LABELS[type] || type}`)
+      .filter(([type, count]) => count > 0 && TYPE_LABELS[type])
+      .map(([type, count]) => `${count} ${TYPE_LABELS[type]}`)
     if (preview.manifest.publications?.sermons) capabilities.push('Published sermon library')
     return capabilities
   }, [preview])
@@ -145,27 +145,24 @@ function ContentServersPage() {
                   {preview.manifest.description && <p className="mt-2 text-sm text-gray-700 dark:text-gray-200">{preview.manifest.description}</p>}
                 </div>
               </div>
-              <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">This server will add</p>
-              <ul className="mt-1 text-sm text-gray-700 dark:text-gray-200 list-disc pl-5">
-                {previewCapabilities.map(capability => <li key={capability}>{capability}</li>)}
-              </ul>
-              <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">Catalog metadata updates automatically. Larger files load only when you open them.</p>
-              <button type="button" onClick={handleAdd} disabled={busy === 'add'} className="mt-4 w-full rounded-lg bg-gray-950 dark:bg-gray-100 px-4 py-2.5 text-white dark:text-gray-950 font-bold disabled:opacity-50">
-                {busy === 'add' ? 'Adding…' : `Add ${preview.manifest.name}`}
-              </button>
+              {previewCapabilities.length ? <>
+                <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">This server will add</p>
+                <ul className="mt-1 text-sm text-gray-700 dark:text-gray-200 list-disc pl-5">
+                  {previewCapabilities.map(capability => <li key={capability}>{capability}</li>)}
+                </ul>
+                <p className="mt-3 text-xs text-gray-500 dark:text-gray-400">Catalog metadata updates automatically. Larger files load only when you open them.</p>
+                <button type="button" onClick={handleAdd} disabled={busy === 'add'} className="mt-4 w-full rounded-lg bg-gray-950 dark:bg-gray-100 px-4 py-2.5 text-white dark:text-gray-950 font-bold disabled:opacity-50">
+                  {busy === 'add' ? 'Adding…' : `Add ${preview.manifest.name}`}
+                </button>
+              </> : <p className="mt-3 text-sm text-gray-700 dark:text-gray-200">This server has nothing Heritage can show yet.</p>}
             </div>
           )}
         </section>
 
         <section className="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4 sm:p-5">
-          <div className="flex items-center justify-between gap-3">
-            <div>
-              <h2 className="text-lg font-bold text-gray-900 dark:text-gray-100">Installed servers</h2>
-              <p className="text-xs text-gray-500 dark:text-gray-400">{subscriptions.length} installed</p>
-            </div>
-            <button type="button" onClick={() => navigate('/community')} className="rounded-lg border border-primary/40 px-3 py-2 text-sm font-semibold text-primary dark:text-blue-300">
-              Communities
-            </button>
+          <div>
+            <h2 className="text-lg font-bold text-gray-900 dark:text-gray-100">Installed servers</h2>
+            <p className="text-xs text-gray-500 dark:text-gray-400">{subscriptions.length} installed</p>
           </div>
 
           {subscriptions.length === 0 ? (
@@ -179,7 +176,7 @@ function ContentServersPage() {
                       <h3 className="font-semibold text-gray-900 dark:text-gray-100">{server.manifest.name}</h3>
                       <p className="text-xs text-gray-500 dark:text-gray-400">{formatCheckedAt(server.lastCheckedAt)}</p>
                       <p className="mt-1 text-xs text-gray-600 dark:text-gray-300">
-                        {Object.entries(server.counts || {}).filter(([, count]) => count > 0).map(([type, count]) => `${count} ${TYPE_LABELS[type] || type}`).join(' · ')}
+                        {Object.entries(server.counts || {}).filter(([type, count]) => count > 0 && TYPE_LABELS[type]).map(([type, count]) => `${count} ${TYPE_LABELS[type]}`).join(' · ')}
                       </p>
                     </div>
                     <div className="flex gap-2">
@@ -194,6 +191,8 @@ function ContentServersPage() {
         </section>
 
         {message && <div className="rounded-lg border border-blue-200 dark:border-blue-700 bg-blue-50 dark:bg-blue-900/20 px-4 py-3 text-sm text-blue-900 dark:text-blue-100">{message}</div>}
+
+        <ChurchSignIn />
       </main>
     </div>
   )

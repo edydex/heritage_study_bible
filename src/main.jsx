@@ -6,6 +6,9 @@ import { Capacitor } from '@capacitor/core'
 import { initializeNativeDeepLinks } from './services/nativeDeepLinks.js'
 
 const LEGACY_SW_CLEANUP_FLAG = 'heritage-sw-cleanup-v1'
+const RETIRED_SONG_STORAGE_CLEANUP_FLAG = 'heritage-song-storage-cleanup-v1'
+const RETIRED_SAVED_SONGS_DATABASE = 'heritage-saved-songs-v1'
+const RETIRED_MEMBER_SONG_CACHE_PREFIX = 'heritage-member-songs-v1-'
 
 try {
   if (Capacitor.isNativePlatform?.()) {
@@ -94,6 +97,41 @@ async function cleanupLegacyServiceWorker() {
   }
 }
 
+// Songs moved to the libre.church app. Remove the song copies earlier versions
+// saved on this device, once. Notes, Bible downloads and books are not touched.
+async function cleanupRetiredSongStorage() {
+  try {
+    if (localStorage.getItem(RETIRED_SONG_STORAGE_CLEANUP_FLAG) === 'done') return
+  } catch {
+    return
+  }
+
+  try {
+    if ('caches' in window) {
+      const cacheNames = await caches.keys()
+      await Promise.all(cacheNames
+        .filter(cacheName => cacheName.startsWith(RETIRED_MEMBER_SONG_CACHE_PREFIX))
+        .map(cacheName => caches.delete(cacheName).catch(() => false)))
+    }
+  } catch (error) {
+    console.warn('Saved song cleanup failed', error)
+    return
+  }
+
+  try {
+    window.indexedDB?.deleteDatabase(RETIRED_SAVED_SONGS_DATABASE)
+  } catch (error) {
+    console.warn('Saved song cleanup failed', error)
+    return
+  }
+
+  try {
+    localStorage.setItem(RETIRED_SONG_STORAGE_CLEANUP_FLAG, 'done')
+  } catch {
+    // Ignore storage errors.
+  }
+}
+
 // Apply the saved reading theme before rendering any route, including direct
 // book and sermon links which do not mount the Bible's theme controls.
 try {
@@ -116,5 +154,8 @@ initializeNativeDeepLinks().catch(error => {
 window.addEventListener('load', () => {
   cleanupLegacyServiceWorker().catch(error => {
     console.warn('Legacy service worker cleanup error', error)
+  })
+  cleanupRetiredSongStorage().catch(error => {
+    console.warn('Saved song cleanup error', error)
   })
 })

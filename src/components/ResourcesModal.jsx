@@ -52,9 +52,8 @@ function ResourcesModal({ onClose }) {
             </button>
           ))}
         </div>
-        <div className="px-4 pb-4 -mt-1 grid grid-cols-2 gap-2" data-catalog-revision={catalogRevision}>
-          <button onClick={() => { onClose(); navigate('/settings/content-servers') }} className="rounded-lg border border-gray-200 dark:border-gray-700 px-3 py-2 text-xs font-semibold text-gray-700 dark:text-gray-200">Content Servers</button>
-          <button onClick={() => { onClose(); navigate('/community') }} className="rounded-lg border border-gray-200 dark:border-gray-700 px-3 py-2 text-xs font-semibold text-gray-700 dark:text-gray-200">Community Home</button>
+        <div className="px-4 pb-4 -mt-1" data-catalog-revision={catalogRevision}>
+          <button onClick={() => { onClose(); navigate('/settings/content-servers') }} className="w-full rounded-lg border border-gray-200 dark:border-gray-700 px-3 py-2 text-xs font-semibold text-gray-700 dark:text-gray-200">Content Servers</button>
         </div>
       </div>
     </div>

@@ -4,7 +4,7 @@ import PullToRefresh from './PullToRefresh'
 
 it('refreshes only after a deliberate downward pull from the top', () => {
   const refresh = vi.fn()
-  render(<PullToRefresh onRefresh={refresh}><div data-testid="content">Song list</div></PullToRefresh>)
+  render(<PullToRefresh onRefresh={refresh}><div data-testid="content">Book list</div></PullToRefresh>)
   const target = screen.getByTestId('content')
   const pull = (x, y) => {
     fireEvent.touchStart(target, { touches: [{ clientX: 20, clientY: 10 }] })

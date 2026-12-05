@@ -31,7 +31,7 @@ function renderCallback(query = '?server=https%3A%2F%2Fcommunity.example&token=o
       <Routes>
         <Route path="/community/callback" element={<CommunityCallbackPage />} />
         <Route path="/settings/sync" element={<div>Sync settings destination</div>} />
-        <Route path="/community" element={<div>Community destination</div>} />
+        <Route path="/settings/content-servers" element={<div>Church sign-in destination</div>} />
       </Routes>
     </MemoryRouter>,
   )
@@ -79,5 +79,24 @@ describe('CommunityCallbackPage Strict protection', () => {
       { password: 'long password from manager' },
     ))
     expect(await screen.findByText('You are signed in.')).toBeInTheDocument()
+  })
+})
+
+describe('CommunityCallbackPage member sign-in', () => {
+  beforeEach(() => {
+    vi.clearAllMocks()
+  })
+
+  it('returns a church member to Church sign-in in Content Servers', async () => {
+    mocks.completeCommunitySignIn.mockResolvedValueOnce({
+      manifest: { id: 'church', name: 'Test Church' },
+      member: { id: 'reader-1' },
+      contentWarning: '',
+    })
+
+    renderCallback('?server=https%3A%2F%2Fcommunity.example&token=one-time-token')
+
+    expect(await screen.findByText('You are signed in.')).toBeInTheDocument()
+    expect(await screen.findByText('Church sign-in destination', {}, { timeout: 3000 })).toBeInTheDocument()
   })
 })

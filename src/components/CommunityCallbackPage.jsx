@@ -45,7 +45,7 @@ function CommunityCallbackPage() {
         ? `You signed in. ${record.contentWarning}`
         : 'You are signed in.')
       window.setTimeout(
-        () => navigate(flow === 'sync' ? '/settings/sync' : '/community', { replace: true }),
+        () => navigate(flow === 'sync' ? '/settings/sync' : '/settings/content-servers?signin', { replace: true }),
         record.contentWarning ? 1800 : 700,
       )
     } catch (error) {
@@ -117,7 +117,7 @@ function CommunityCallbackPage() {
             <button onClick={() => setContinueInBrowser(true)} className="rounded-lg border border-gray-300 dark:border-gray-600 px-4 py-2 text-gray-700 dark:text-gray-200">Continue in browser</button>
           </div>
         )}
-        {failed && <button onClick={() => navigate(flow === 'sync' ? '/settings/sync' : '/community', { replace: true })} className="mt-4 rounded-lg bg-primary px-4 py-2 text-white">Back</button>}
+        {failed && <button onClick={() => navigate(flow === 'sync' ? '/settings/sync' : '/settings/content-servers?signin', { replace: true })} className="mt-4 rounded-lg bg-primary px-4 py-2 text-white">Back</button>}
       </div>
     </div>
   )

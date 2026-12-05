@@ -7,15 +7,12 @@ import SearchResults from './SearchResults'
 import {
   CONTENT_SERVERS_CHANGE_EVENT,
   getRemoteContentItemsForCategory,
-  refreshSongCatalogs,
   refreshBookCatalogs,
 } from '../services/contentServers'
 import PullToRefresh from './PullToRefresh'
-import SongCatalogPreview from './SongCatalogPreview'
 import CommunityBookAccessNotice from './CommunityBookAccessNotice'
 import { COMMUNITIES_CHANGE_EVENT, getCommunities } from '../services/communities'
 import { COMMUNITY_SESSION_CHANGE_EVENT } from '../services/communitySessions'
-import { mergeSongCatalog } from '../services/songCatalog'
 
 function ResourceTag({ tag }) {
   const colors = TAG_COLORS[tag]
@@ -81,13 +78,13 @@ function matchesFilters(item, filters) {
   return true
 }
 
-const CLICKABLE_CATEGORIES = ['confessions', 'books', 'reading-plans', 'tools', 'songs', 'sermons', 'commentaries']
+const CLICKABLE_CATEGORIES = ['confessions', 'books', 'reading-plans', 'tools', 'sermons', 'commentaries']
 
 function ResourcePage() {
   const { categoryId } = useParams()
   const navigate = useNavigate()
   const [searchParams] = useSearchParams()
-  const communityId = ['songs', 'books', 'sermons', 'commentaries'].includes(categoryId) ? searchParams.get('community') : null
+  const communityId = ['books', 'sermons', 'commentaries'].includes(categoryId) ? searchParams.get('community') : null
   const community = communityId ? getCommunities().find(record => record.manifest.id === communityId) : null
   const communitySourceId = community?.contentPreview?.manifest?.id
 
@@ -109,16 +106,13 @@ function ResourcePage() {
   const [refreshMessage, setRefreshMessage] = useState('')
   const refreshPending = useRef(false)
   const refreshLibrary = useCallback(async () => {
-    if (refreshPending.current || !['songs', 'books'].includes(categoryId) || (communityId && !communitySourceId)) return
+    if (refreshPending.current || categoryId !== 'books' || (communityId && !communitySourceId)) return
     refreshPending.current = true
     setRefreshing(true)
     setRefreshMessage('')
     try {
-      const refresh = categoryId === 'books' ? refreshBookCatalogs : refreshSongCatalogs
-      const count = await refresh(communitySourceId || null)
-      setRefreshMessage(categoryId === 'books'
-        ? (count ? 'Available books refreshed.' : 'Connect your church to add its books to this library.')
-        : (count ? 'Songs are up to date.' : 'No Community songbooks are connected yet.'))
+      const count = await refreshBookCatalogs(communitySourceId || null)
+      setRefreshMessage(count ? 'Available books refreshed.' : 'Connect your church to add its books to this library.')
     } catch (error) {
       setRefreshMessage(error.message || `Could not refresh ${categoryId}. Try again when connected.`)
     } finally {
@@ -189,22 +183,13 @@ function ResourcePage() {
 
   const isConfessions = categoryId === 'confessions'
   const isBooks = categoryId === 'books'
-  const isSongs = categoryId === 'songs'
   const isClickable = CLICKABLE_CATEGORIES.includes(categoryId)
   const trimmedQuery = searchQuery.trim()
 
   const items = useMemo(() => {
-    if (isSongs) {
-      const songs = mergeSongCatalog({ remoteItems, communities: getCommunities() })
-      // Filter after merging so song URLs still identify the same group in the viewer.
-      return communityId ? songs.filter(song => communitySourceId && song.references.some(
-        reference => reference.kind === 'remote' && reference.item.sourceServerId === communitySourceId,
-      )) : songs
-    }
     const combined = communityId
       ? remoteItems.filter(item => communitySourceId && item.sourceServerId === communitySourceId)
       : [...category.items, ...remoteItems]
-    if (isSongs) return combined.sort((a, b) => a.title.localeCompare(b.title))
     if (!isConfessions && !isBooks) return combined
     return combined.sort((a, b) => {
       const ay = Number.isFinite(a.year) ? a.year : Number.POSITIVE_INFINITY
@@ -212,7 +197,7 @@ function ResourcePage() {
       if (ay !== by) return ay - by
       return a.title.localeCompare(b.title)
     })
-  }, [category.items, isBooks, isConfessions, isSongs, remoteItems, communityId, communitySourceId])
+  }, [category.items, isBooks, isConfessions, remoteItems, communityId, communitySourceId])
 
   const availableTags = useMemo(() => {
     if (!isBooks) return []
@@ -240,11 +225,7 @@ function ResourcePage() {
     )
   }, [isBooks, items, trimmedQuery, selectedTags, selectedAuthor, audiobookOnly, yearMin, yearMax])
 
-  const filteredSongs = useMemo(
-    () => isSongs ? items.filter(item => matchesCatalogQuery(item, trimmedQuery)) : [],
-    [isSongs, items, trimmedQuery],
-  )
-  const visibleItems = isBooks ? filteredBooks : isSongs ? filteredSongs : items
+  const visibleItems = isBooks ? filteredBooks : items
 
   const isCatalogFiltered = isBooks && (trimmedQuery.length > 0 || activeFilterCount > 0)
   const isFullSearchMode = isBooks && useFullSearch && Boolean(trimmedQuery)
@@ -328,10 +309,6 @@ function ResourcePage() {
   }
 
   const handleItemClick = (item) => {
-    if (isSongs) {
-      navigate(`/resources/songs/${encodeURIComponent(item.id)}${communityId ? `?community=${encodeURIComponent(communityId)}` : ''}`)
-      return
-    }
     if (item.remote) {
       if (categoryId === 'reading-plans') {
         navigate(`/resources/reading-plans/${encodeURIComponent(item.contentKey)}`)
@@ -350,7 +327,7 @@ function ResourcePage() {
       <header className="bg-primary text-white shadow-lg sticky top-0 z-40 safe-area-top">
         <div className="px-4 sm:px-6 min-h-14 py-2 flex flex-wrap sm:flex-nowrap items-center gap-3">
           <button
-            onClick={() => navigate(communityId ? '/community' : '/genesis/1')}
+            onClick={() => navigate('/genesis/1')}
             className="p-1.5 rounded-lg hover:bg-white/20 transition-colors"
           >
             <span className="text-lg">{'\u2190'}</span>
@@ -359,7 +336,7 @@ function ResourcePage() {
             {category.title}
           </h1>
 
-          {(isBooks || isSongs) && (
+          {isBooks && (
             <>
               <form
                 className="w-full sm:w-auto sm:flex-1 order-last sm:order-none min-w-0 max-w-xl"
@@ -374,7 +351,7 @@ function ResourcePage() {
                       setSearchQuery(event.target.value)
                       if (!event.target.value.trim()) setUseFullSearch(false)
                     }}
-                    placeholder={isSongs ? 'Search songs in English or Russian…' : 'Search title or author…'}
+                    placeholder="Search title or author…"
                     className="flex-1 bg-transparent px-3 sm:px-4 py-1.5 sm:py-2 text-sm sm:text-base text-white placeholder-blue-200 focus:outline-none min-w-0"
                   />
                   <button type="submit" className="px-2 sm:px-3 py-1.5 sm:py-2 hover:bg-white/10 rounded-r-lg transition-colors">
@@ -396,12 +373,12 @@ function ResourcePage() {
         </div>
       </header>
 
-      <PullToRefresh enabled={isSongs || isBooks} refreshing={refreshing} onRefresh={refreshLibrary}>
+      <PullToRefresh enabled={isBooks} refreshing={refreshing} onRefresh={refreshLibrary}>
       <main className="container mx-auto max-w-2xl px-4 py-6">
         {categoryId === 'books' && <button type="button" onClick={() => navigate('/audio')} className="w-full mb-4 rounded-lg border border-blue-300 dark:border-blue-700 bg-white dark:bg-gray-800 px-4 py-3 text-left text-primary dark:text-blue-300 font-semibold">Audio library · resume listening and downloads →</button>}
         {isBooks && <CommunityBookAccessNotice communityId={communityId} />}
 
-        {(isSongs || isBooks) && <div className="mb-4 flex items-center justify-between gap-3 text-sm text-gray-600 dark:text-gray-300">
+        {isBooks && <div className="mb-4 flex items-center justify-between gap-3 text-sm text-gray-600 dark:text-gray-300">
           <p role="status">{refreshMessage || `Pull down from the top to refresh Community ${categoryId}.`}</p>
           <button type="button" onClick={refreshLibrary} disabled={refreshing} className="shrink-0 min-h-11 rounded-lg border border-gray-300 dark:border-gray-600 px-3 text-primary dark:text-blue-300 disabled:opacity-50">{refreshing ? 'Refreshing…' : 'Refresh'}</button>
         </div>}
@@ -555,7 +532,7 @@ function ResourcePage() {
             <div className="space-y-3">
               {visibleItems.map(item => {
                 const Wrapper = isClickable ? 'button' : 'div'
-                const card = (
+                return (
                   <Wrapper
                     key={item.id}
                     onClick={isClickable ? () => handleItemClick(item) : undefined}
@@ -572,34 +549,18 @@ function ResourcePage() {
                             {item.title}
                           </h3>
                           {(isConfessions || isBooks) && item.tag && <ResourceTag tag={item.tag} />}
-                          {item.remote && !isSongs && (
+                          {item.remote && (
                             <span className="text-[10px] sm:text-xs px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-900/30 text-primary dark:text-blue-300 font-medium">
                               {item.sourceServerName}
-                            </span>
-                          )}
-                          {isSongs && (
-                            <span className="text-[10px] sm:text-xs px-2 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 font-medium">
-                              {item.sourceNames?.[0] || 'Song source'}
-                              {item.sourceCount > 1 ? ` + ${item.sourceCount - 1}` : ''}
                             </span>
                           )}
                         </div>
                         {isBooks && item.author && (
                           <p className="text-xs text-gray-400 dark:text-gray-500 mt-0.5">{item.author}</p>
                         )}
-                        {isSongs && (item.alternateTitle || item.russianTitle) && (
-                          <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
-                            {item.alternateTitle || item.russianTitle}
-                          </p>
-                        )}
                         <p className="text-xs sm:text-sm text-gray-500 dark:text-gray-400 mt-1 leading-relaxed">
                           {item.description}
                         </p>
-                        {isSongs && item.rightsStatus === 'metadata-only' && item.sourceCount === 1 && (
-                          <p className="mt-2 text-[11px] font-semibold text-amber-700 dark:text-amber-300">
-                            Heritage listing · open for its specific rights explanation
-                          </p>
-                        )}
                       </div>
                       <div className="flex flex-col items-end gap-1 flex-shrink-0">
                         {item.year && <YearBadge year={item.year} />}
@@ -617,7 +578,6 @@ function ResourcePage() {
                     )}
                   </Wrapper>
                 )
-                return isSongs ? <SongCatalogPreview key={item.id} item={item}>{card}</SongCatalogPreview> : card
               })}
             </div>
 
@@ -626,7 +586,7 @@ function ResourcePage() {
                 <p className="text-sm text-gray-600 dark:text-gray-300">
                   {trimmedQuery ? `No ${categoryId} match that search.` : 'No resources in this category yet.'}
                 </p>
-                {!trimmedQuery && <button onClick={() => navigate(communityId ? '/community' : '/settings/content-servers')} className="mt-2 text-sm font-semibold text-primary dark:text-blue-300 underline underline-offset-2">{communityId ? 'Back to Community Home' : 'Add a Content Server'}</button>}
+                {!trimmedQuery && <button onClick={() => navigate('/settings/content-servers')} className="mt-2 text-sm font-semibold text-primary dark:text-blue-300 underline underline-offset-2">Add a Content Server</button>}
               </div>
             )}
 

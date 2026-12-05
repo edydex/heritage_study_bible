@@ -9,8 +9,9 @@ The app automatically refreshes manifest and catalog metadata. Large plan,
 book, audio, and document assets are fetched only when a reader opens them.
 Every URL may be relative to the JSON file that contains it.
 
-Supported catalog types are `readingPlans`, `songs`, `sermons`, `books`, and
-`commentaries`. A catalog uses this envelope:
+Supported catalog types are `readingPlans`, `sermons`, `books`, and
+`commentaries`. Heritage ignores a `songs` catalog that a server still lists;
+songs are in the separate libre.church app. A catalog uses this envelope:
 
 ```json
 {
