@@ -1,0 +1,7 @@
+# 2 Corinthians 11 KJV word-by-word author review
+
+Frozen candidate SHA-256 `cc44246438ecdb3c0e7bb3f95315e3375f51fe59eb663d89453932ab8a7c2aa3`. All 33 displayed KJV verses reviewed word by word against installed Nestle 1904 Greek and pinned CrossWire KJV OSIS (SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`), including raw witness positions for reordered, variant and unpaired words. Both compiler stages accepted all 33. The draft had no locked prior verses.
+
+- The KJV wish formula at 11:1 has no Greek divine name. The KJV lacks the coordinated word for purity at 11:3. Both espousing and presenting have the same implied persons, with the KJV's repeated object marked explicitly as supplied.
+- At 11:6 the installed active and KJV passive manifestation roles remain separate. The 11:9 double-negative person, repeated reflexive and deficiency noun, and the 11:10 passive-to-active recasting retain their written source anchors. The Greek negation has no human-subject noun and the Greek content marker has a different clause position from the English opening.
+- The five conditional subjects and two written personal objects at 11:20 stay distinct. The stripes and prisons clauses at 11:23 align in their actual reversed order. The marked KJV first preposition at 11:27 is separate from the bare installed dative. The 11:28 noun differences, separate KJV lordship possessive and second name at 11:31, and added participle expressing the governor's intent at 11:32 were checked against the pinned witness.

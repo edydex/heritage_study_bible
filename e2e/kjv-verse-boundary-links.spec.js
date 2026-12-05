@@ -72,6 +72,21 @@ test('1 Corinthians 15:55 keeps the death addressee with its own question', asyn
   await expect(death.first()).not.toHaveClass(/bible-word-link-active/)
 })
 
+test('KJV 2 Corinthians 8:14 uses the Greek equality at the end of 8:13', async ({ page }) => {
+  await compareWithGreek(page, '2-corinthians', 8)
+  const equality = word(page, 'KJV', 8, 14, /^equality$/)
+  const earlier = word(page, 'ORIGINAL', 8, 13, /^ἰσότητος$/)
+  const later = word(page, 'ORIGINAL', 8, 14, /^ἰσότης$/)
+  await expect(equality).toHaveCount(2)
+  await equality.first().click()
+  await expect(earlier).toHaveClass(/bible-word-link-active/)
+  await expect(later).not.toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('button', { name: 'Show Original 8:13', exact: true })).toBeVisible()
+  await equality.last().click()
+  await expect(earlier).not.toHaveClass(/bible-word-link-active/)
+  await expect(later).toHaveClass(/bible-word-link-active/)
+})
+
 test('KJV Acts 3:19 refreshing selects the Greek noun in 3:20', async ({ page }) => {
   await compareWithGreek(page, 'acts', 3)
   await word(page, 'KJV', 3, 19, /^refreshing$/).click()
