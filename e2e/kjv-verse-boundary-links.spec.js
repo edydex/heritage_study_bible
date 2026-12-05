@@ -101,6 +101,16 @@ test('KJV Revelation 17:10 links kings to Greek 17:9', async ({ page }) => {
   await expect(page.getByRole('button', { name: 'Show Original 17:9', exact: true })).toBeVisible()
 })
 
+test('Revelation 22:19 links life and keeps book and tree separate', async ({ page }) => {
+  await compareWithGreek(page, 'revelation', 22)
+  const books = word(page, 'KJV', 22, 19, /^book$/)
+  await expect(books).toHaveCount(3)
+  await expect(books.nth(1)).toHaveAttribute('data-word-paired', 'false')
+  await word(page, 'KJV', 22, 19, /^life$/).click()
+  await expect(word(page, 'ORIGINAL', 22, 19, /^ζωῆς$/)).toHaveClass(/bible-word-link-active/)
+  await expect(word(page, 'ORIGINAL', 22, 19, /^ξύλου$/)).not.toHaveClass(/bible-word-link-active/)
+})
+
 test('KJV Acts 3:19 refreshing selects the Greek noun in 3:20', async ({ page }) => {
   await compareWithGreek(page, 'acts', 3)
   await word(page, 'KJV', 3, 19, /^refreshing$/).click()

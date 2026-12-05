@@ -2,11 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 7,910 displayed verses. The remaining 47 verses are in Revelation 21–22.
+- **KJV New Testament review complete.** All 27 books and 260 chapters have independent word-by-word review coverage. Of 7,957 displayed verses, 7,942 have links to the installed Nestle 1904 text and 15 have explicitly recorded gaps because the wording is absent from that witness. The verifier also accounts for three Greek-only entries, for 7,960 reviewed records in total.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
+
+- Completed the KJV New Testament word-by-word review with 47 newly reviewed verses in Revelation 21–22. Kept the distinct wash-robes and do-commandments phrases in 22:14 and tree and book readings in 22:19. Preserved the 2,025 KJV reviews and three Greek-only entries accepted at the start of this pass.
 
 - Added 98 independently reviewed KJV verses in Revelation 16–20. The KJV kings clause in 17:10 uses the actual Greek tokens in 17:9. Checked the distinct title at 16:5, the names and groups in the fall of Babylon, and the throne and God readings and second-death wording in chapter 20.
 
