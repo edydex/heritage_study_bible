@@ -50,6 +50,18 @@ test('Romans 16:14 distinguishes Hermes from Hermas across reordered names', asy
   await expect(hermas).not.toHaveClass(/bible-word-link-active/)
 })
 
+test('1 Corinthians 8:8 keeps the outcomes of the reordered conditions distinct', async ({ page }) => {
+  await compareWithGreek(page, '1-corinthians', 8)
+  const worse = word(page, 'ORIGINAL', 8, 8, /^ὑστερούμεθα$/)
+  const better = word(page, 'ORIGINAL', 8, 8, /^περισσεύομεν$/)
+  await word(page, 'KJV', 8, 8, /^better$/).click()
+  await expect(better).toHaveClass(/bible-word-link-active/)
+  await expect(worse).not.toHaveClass(/bible-word-link-active/)
+  await word(page, 'KJV', 8, 8, /^worse$/).click()
+  await expect(worse).toHaveClass(/bible-word-link-active/)
+  await expect(better).not.toHaveClass(/bible-word-link-active/)
+})
+
 test('KJV Acts 3:19 refreshing selects the Greek noun in 3:20', async ({ page }) => {
   await compareWithGreek(page, 'acts', 3)
   await word(page, 'KJV', 3, 19, /^refreshing$/).click()

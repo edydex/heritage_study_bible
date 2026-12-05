@@ -2,11 +2,13 @@
 
 ## Claimed now
 
-- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 6,897 displayed verses. Matthew, Mark, Luke, John, Acts and Romans are complete, along with 1 Corinthians 1. 1 Corinthians 2 is the next pending chapter.
+- KJV New Testament. All 7,957 displayed verses have a link record or a reviewed witness-absence record. Independent phrase and occurrence review has reached 7,070 displayed verses. Matthew, Mark, Luke, John, Acts, Romans and 1 Corinthians 1–9 are complete. 1 Corinthians 10 is the next pending chapter.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
+
+- Added 173 independently reviewed KJV verses in 1 Corinthians 2–9. Checked the two distinct conscience references in 8:7, the order of the two eating conditions in 8:8, and the names and questions that change order in chapters 3 and 9. The added KJV phrases in 5:7, 6:20 and 7:39 have no invented Greek anchors.
 
 - Added 205 independently reviewed KJV verses in Romans 10–16 and 1 Corinthians 1, completing Romans. Checked the two separate expressions for the proclamation in Romans 10, the different witness phrases in Romans 11 and 14, and distinct named greetings in Romans 16. The printed end of Romans and the existing witness absence at 16:24 are preserved.
 
