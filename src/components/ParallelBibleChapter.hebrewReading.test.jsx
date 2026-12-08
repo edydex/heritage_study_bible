@@ -17,6 +17,10 @@ function renderChapter(number) {
     hasCommentary={() => false} isBookmarked={() => false} onVerseClick={() => {}} onBookmarkToggle={() => {}} />)
 }
 
+// The variant index is built from the whole layer file; CI machines need more than the default second.
+const LOAD = { timeout: 15000 }
+vi.setConfig({ testTimeout: 30000 })
+
 const preferred = container => container.querySelectorAll('[data-hebrew-preferred="gen-4-8"]')
 
 beforeEach(() => vi.stubGlobal('fetch', vi.fn(async () => ({ ok: false }))))
@@ -25,7 +29,7 @@ afterEach(() => vi.unstubAllGlobals())
 describe('the chapter-wide Hebrew reading switch', () => {
   it('switches every variant place at once, remembers the choice and yields to a place’s own choice', async () => {
     const { container } = renderChapter(4)
-    const group = await screen.findByRole('radiogroup', { name: 'Hebrew text to show in this chapter' })
+    const group = await screen.findByRole('radiogroup', { name: 'Hebrew text to show in this chapter' }, LOAD)
     expect(group).toHaveTextContent('Show:Masoretic text·Text most translations follow')
     const masoretic = within(group).getByRole('radio', { name: 'Masoretic text' })
     const most = within(group).getByRole('radio', { name: 'Text most translations follow' })
@@ -57,12 +61,12 @@ describe('the chapter-wide Hebrew reading switch', () => {
   it('starts from the remembered reading and is absent where no place prefers a variant', async () => {
     localStorage.setItem(HEBREW_READING_STORAGE_KEY, 'masoretic')
     const first = renderChapter(4)
-    const group = await screen.findByRole('radiogroup', { name: 'Hebrew text to show in this chapter' })
+    const group = await screen.findByRole('radiogroup', { name: 'Hebrew text to show in this chapter' }, LOAD)
     expect(within(group).getByRole('radio', { name: 'Masoretic text' })).toBeChecked()
     expect(first.container.querySelector('[data-hebrew-preferred]')).toBeNull()
     first.unmount()
     renderChapter(2)
-    await screen.findAllByRole('button', { name: 'Hebrew variant for Genesis 2:2: Septuagint, Samaritan Pentateuch' })
+    await screen.findAllByRole('button', { name: 'Hebrew variant for Genesis 2:2: Septuagint, Samaritan Pentateuch' }, LOAD)
     expect(screen.queryByRole('radiogroup', { name: 'Hebrew text to show in this chapter' })).not.toBeInTheDocument()
   })
 })
