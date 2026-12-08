@@ -250,3 +250,7 @@ every reviewer handles these the same way.
     הַכַּרְמֶל, Song of Solomon 7:5), the whole English name links to the
     Hebrew name (README rule 8). A noun the BSB supplies outside a name stays
     `t` (rule 34).
+40. **A noun object with the verb.** Where the noun is part of the English for
+    the verb's own meaning (קִטֵּר "burn incense", יָלַד "bear children"), it
+    stays with the verb. Where the BSB supplies the object from the context
+    ("hire allies", Hosea 8:10; "stoke the fire", 7:4), it is `t` (rule 27).
