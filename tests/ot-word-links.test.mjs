@@ -26,6 +26,7 @@ test('Old Testament BSB link files match the installed Hebrew and BSB verses', (
     assert.equal(item.book, name)
     assert.equal(item.sourceId, 'WLC-OSHB')
     assert.equal(item.targetId, 'BSB')
+    assert.deepEqual(item.groupDefaults, { method: 'publisher-table-draft' })
     const hebrew = new Map(read(`public/data/original-languages/hebrew/${meta.file}`).books[0].chapters
       .flatMap(chapter => chapter.verses.map(verse => [`${chapter.number}:${verse.number}`, verse.text])))
     const english = new Map(bsb.get(name).chapters.flatMap(chapter => chapter.verses.map(verse => [`${chapter.number}:${verse.number}`, verse.text])))
@@ -34,17 +35,21 @@ test('Old Testament BSB link files match the installed Hebrew and BSB verses', (
     for (const [ref, entry] of Object.entries(item.verses)) {
       assert.equal(entry.sourceText, hebrew.get(ref), `${name} ${ref}`)
       assert.equal(entry.targetText, english.get(ref), `${name} ${ref}`)
-      assert.equal(new Set(entry.groups.map(group => group.id)).size, entry.groups.length)
-      const [chapter, verse] = ref.split(':').map(Number)
+      // Compact groups: no ids or same-verse anchors; the loader derives them.
+      const words = new Map([...entry.sourceText.matchAll(/[^\s\u05be]+\u05be?/g)].map(match => [match.index, match.index + match[0].length]))
+      const seen = new Set()
       for (const group of entry.groups) {
-        assert.equal(group.method, 'publisher-table-draft')
+        assert.equal(group.id, undefined)
+        assert.equal(group.sourceAnchors, undefined)
+        if (group.method !== undefined) assert.match(group.method, /^publisher-table-draft\+(connective|folded)(\+folded)?$/)
         for (const [start, end] of group.targetRanges || [group.target]) assert.ok(Number.isInteger(start) && start >= 0 && end > start && end <= entry.targetText.length)
-        for (const anchor of group.sourceAnchors) {
-          assert.deepEqual([anchor.chapter, anchor.verse], [chapter, verse])
-          assert.equal(entry.sourceText.slice(anchor.startOffset, anchor.endOffset), anchor.text)
-          assert.ok(!/\s/.test(anchor.text))
+        const sources = group.sourceRanges || [group.source]
+        assert.deepEqual(group.source, sources[0])
+        for (const [start, end] of sources) {
+          assert.equal(words.get(start), end, `${name} ${ref}: a source range is one whole Hebrew word`)
+          assert.ok(!seen.has(start), `${name} ${ref}: a Hebrew word belongs to one group`)
+          seen.add(start)
         }
-        assert.deepEqual(group.source, [group.sourceAnchors[0].startOffset, group.sourceAnchors[0].endOffset])
         groups++
       }
       verses++
@@ -67,7 +72,7 @@ test('words of variant places where the BSB prints another witness are never lin
     for (const id of record.wordIds) {
       const word = anchors[id]
       const entry = book(word.book).verses[`${word.chapter}:${word.verse}`]
-      const hit = entry?.groups.some(group => group.sourceAnchors.some(anchor => anchor.startOffset < word.end && anchor.endOffset > word.start))
+      const hit = entry?.groups.some(group => (group.sourceRanges || [group.source]).some(([start, end]) => start < word.end && end > word.start))
       assert.ok(!hit, `${record.id} ${id}`)
       checked++
     }

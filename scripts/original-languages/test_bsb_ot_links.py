@@ -17,15 +17,18 @@ JONAH_BSB = 'Now the word of the LORD came to Jonah son of Amittai, saying,'
 JONAH_ROWS = [(1, 3, 'וַֽיְהִי֙', 'came'), (2, 1, 'דְּבַר־', 'Now the word'), (3, 2, 'יְהוָ֔ה', 'of the LORD'),
               (4, 4, 'אֶל־', 'to'), (5, 5, 'יוֹנָ֥ה', 'Jonah'), (6, 6, 'בֶן־', 'son'), (7, 7, 'אֲמִתַּ֖י', 'of Amittai'),
               (8, 8, 'לֵאמֹֽר׃', 'saying')]
-WORDS = JONAH.replace('־', '־ ').split()  # the installed words, maqqef kept with the first
+# The table's parsing for those rows (column 8).
+JONAH_PARSING = ['Conj-w | V-Qal-ConsecImperf-3ms', 'N-msc', 'N-proper-ms', 'Prep', 'N-proper-ms', 'N-msc', 'N-proper-ms',
+                 'Prep-l | V-Qal-Inf']
 
 
-def row(heb, bsb, word, english):
-    return {'hebSort': Decimal(str(heb)), 'bsbSort': bsb, 'language': 'Hebrew', 'word': word, 'strongs': '', 'english': f' {english} '}
+def row(heb, bsb, word, english, parse='', strongs=''):
+    return {'hebSort': Decimal(str(heb)), 'bsbSort': bsb, 'language': 'Hebrew', 'word': word, 'parse': parse,
+            'strongs': strongs, 'english': f' {english} '}
 
 
-def rows(data):
-    return [row(*item) for item in data]
+def rows(data, parsing=None):
+    return [row(*item, parse=parsing[i] if parsing else '') for i, item in enumerate(data)]
 
 
 def linked(entry):
@@ -55,12 +58,10 @@ class Alignment(unittest.TestCase):
         self.assertEqual(linked(entry), {
             'וַֽיְהִי֙': 'came', 'דְּבַר־': 'Now the word', 'יְהוָ֔ה': 'of the LORD', 'אֶל־': 'to', 'יוֹנָ֥ה': 'Jonah',
             'בֶן־': 'son', 'אֲמִתַּ֖י': 'of Amittai', 'לֵאמֹֽר׃': 'saying'})
+        # Compact groups: id, sourceAnchors and the default method are derived by the reader.
         group = entry['groups'][1]
-        self.assertEqual(group['method'], 'publisher-table-draft')
         start = JONAH.index('דְּבַר־')
-        self.assertEqual(group['sourceAnchors'], [{'chapter': 1, 'verse': 1, 'startOffset': start, 'endOffset': start + 7, 'text': 'דְּבַר־'}])
-        self.assertEqual(group['source'], [start, start + 7])
-        self.assertEqual(len({g['id'] for g in entry['groups']}), len(entry['groups']))
+        self.assertEqual(group, {'source': [start, start + 7], 'target': [0, 12]})
         self.assertEqual(stats['hebrewWordsUnmatched'], 0)
 
     def test_different_vowels_and_accents_still_align(self):
@@ -93,7 +94,6 @@ class Alignment(unittest.TestCase):
         after, then = text.index('אַחֲרֵי'), text.index('כֵ֔ן')
         self.assertEqual(joined['sourceRanges'], [[after, after + len('אַחֲרֵי')], [then, then + len('כֵ֔ן')]])
         self.assertEqual(joined['source'], joined['sourceRanges'][0])
-        self.assertEqual([a['text'] for a in joined['sourceAnchors']], ['אַחֲרֵי', 'כֵ֔ן'])
         self.assertEqual(details['resolved'], [['אַחֲרֵי כֵ֔ן', 'אַחֲרֵיכֵ֔ן'], ['גָּ֑בֶר', 'גָּ֑בֶרס']])
         # One installed word written as two table words keeps both phrases.
         text = 'כְּדָרלָעֹ֔מֶר'
@@ -118,7 +118,7 @@ class Phrases(unittest.TestCase):
         self.assertNotIn('יְהוָ֔ה', linked(entry))
         self.assertEqual(stats['phrasesUnmatched'], 1)
 
-    def test_untranslated_and_merged_rows_carry_no_link(self):
+    def test_untranslated_rows_carry_no_link(self):
         text = 'בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַשָּׁמַ֖יִם'
         table = [row(1, 1, 'בְּרֵאשִׁ֖ית', 'In the beginning'), row(2, 3, 'בָּרָ֣א', 'created'), row(3, 2, 'אֱלֹהִ֑ים', 'God'),
                  row(4, 4, 'אֵ֥ת', '-'), row(5, 5, 'הַשָּׁמַ֖יִם', 'the heavens')]
@@ -143,6 +143,87 @@ class Phrases(unittest.TestCase):
         self.assertEqual(linked(entry), {'יְ֭הוָה': 'O LORD'})
         self.assertEqual(stats['phrasesPsalmTitle'], 2)
         self.assertEqual(stats['phrasesUnmatched'], 0)
+
+
+class FoldedWords(unittest.TestCase):
+    TEXT = 'וַיַּבְדֵּ֣ל אֱלֹהִ֔ים בֵּ֥ין הָא֖וֹר וּבֵ֥ין הַחֹֽשֶׁךְ׃'
+    ENGLISH = 'and He separated the light from the darkness.'
+
+    def test_a_repeated_word_joins_the_previous_row(self):
+        # Genesis 1:4: בֵּין … וּבֵין → "from"; the table marks the first '. . .'.
+        table = [row(1, 2, 'וַיַּבְדֵּ֣ל', 'separated'), row(2, 1, 'אֱלֹהִ֔ים', 'and He'),
+                 row(3, 6, 'בֵּ֥ין', '. . .', strongs='996'), row(4, 3, 'הָא֖וֹר', 'the light'),
+                 row(5, 5, 'וּבֵ֥ין', 'from', strongs='996'), row(6, 7, 'הַחֹֽשֶׁךְ׃', 'the darkness')]
+        entry, stats, _ = builder.link_verse(self.TEXT, self.ENGLISH, table, chapter=1, verse=4)
+        self.assertEqual(linked(entry)['בֵּ֥ין וּבֵ֥ין'], 'from')
+        folded = next(g for g in entry['groups'] if 'sourceRanges' in g)
+        self.assertEqual(folded['method'], 'publisher-table-draft+folded')
+        self.assertEqual(stats['foldedLinked'], 1)
+        self.assertEqual(stats['folded:repeated-word'], 1)
+
+    def test_vvv_joins_the_next_row_only_when_it_is_the_hebrew_neighbour(self):
+        text = 'וַיִּקְרָ֧א הָֽאָדָ֛ם שֵׁ֥ם אִשְׁתּ֖וֹ'
+        table = [row(1, 2, 'וַיִּקְרָ֧א', 'vvv'), row(2, 1, 'הָֽאָדָ֛ם', 'Adam'), row(3, 3, 'שֵׁ֥ם', 'named'), row(4, 4, 'אִשְׁתּ֖וֹ', 'his wife')]
+        entry, stats, _ = builder.link_verse(text, 'Adam named his wife', table, chapter=3, verse=20)
+        self.assertNotIn('וַיִּקְרָ֧א שֵׁ֥ם', linked(entry))  # Genesis 3:20: the carrier is two words away
+        self.assertEqual(stats['foldedUnlinked'], 1)
+        text = 'בְּמוֹרַ֤ד בֵּית־חוֹרֹן֙'
+        table = [row(1, 1, 'בְּמוֹרַ֤ד', 'along the descent'), row(2, 2, 'בֵּית־', 'vvv'), row(3, 3, 'חוֹרֹן֙', 'from Beth-horon')]
+        entry, _, _ = builder.link_verse(text, 'along the descent from Beth-horon', table, chapter=10, verse=11)
+        self.assertEqual(linked(entry)['בֵּית־ חוֹרֹן֙'], 'from Beth-horon')
+
+    def test_negative_and_number_words_need_exactly_one_matching_neighbour(self):
+        text = 'לֹ֥א הֵמִ֖יתוּ אִ֑ישׁ'
+        table = [row(1, 2, 'לֹ֥א', '. . .', strongs='3808'), row(2, 1, 'הֵמִ֖יתוּ', 'They had not killed'), row(3, 3, 'אִ֑ישׁ', 'anyone')]
+        entry, _, _ = builder.link_verse(text, 'They had not killed anyone', table, chapter=30, verse=2)
+        self.assertEqual(linked(entry)['לֹ֥א הֵמִ֖יתוּ'], 'They had not killed')
+        text = 'עֶשְׂרִים֩ אֶ֨לֶף כֹּ֤ר'
+        table = [row(1, 1, 'עֶשְׂרִים֩', '20,000', parse='Number-cp'), row(2, 2, 'אֶ֨לֶף', '. . .', parse='Number-ms'), row(3, 3, 'כֹּ֤ר', 'cors')]
+        entry, _, _ = builder.link_verse(text, '20,000 cors', table, chapter=5, verse=11)
+        self.assertEqual(linked(entry)['עֶשְׂרִים֩ אֶ֨לֶף'], '20,000')
+        # Jeremiah 52:20: the neighbouring phrase has no negative; לֹא stays unlinked.
+        text = 'יְהוָ֑ה לֹא־ הָיָ֣ה'
+        table = [row(1, 1, 'יְהוָ֑ה', 'of the LORD'), row(2, 2, 'לֹא־', '. . .', strongs='3808'), row(3, 3, 'הָיָ֣ה', 'was beyond measure')]
+        entry, stats, _ = builder.link_verse(text, 'of the LORD was beyond measure', table, chapter=52, verse=20)
+        self.assertEqual(len(entry['groups']), 2)
+        self.assertEqual(stats['foldedUnlinked'], 1)
+
+
+class Connectives(unittest.TestCase):
+    def test_an_opening_connective_moves_to_the_only_waw_word(self):
+        entry, stats, details = builder.link_verse(JONAH, JONAH_BSB, rows(JONAH_ROWS, JONAH_PARSING), chapter=1, verse=1)
+        self.assertEqual(linked(entry)['וַֽיְהִי֙'], 'Now … came')
+        self.assertEqual(linked(entry)['דְּבַר־'], 'the word')
+        self.assertTrue(all(g['method'] == 'publisher-table-draft+connective' for g in entry['groups'][:2]))
+        self.assertEqual(stats['connectivesMoved'], 1)
+        self.assertEqual(details['connectives'][0] | {}, {
+            'connective': 'now', 'from': ['דְּבַר־'], 'fromBefore': ['Now the word'], 'hosts': ['וַֽיְהִי֙ (came)'],
+            'status': 'moved', 'fromAfter': 'the word', 'to': 'וַֽיְהִי֙', 'toBefore': 'came', 'toAfter': 'Now … came'})
+
+    def test_an_object_marker_with_only_a_clause_word_gives_it_up(self):
+        text = 'וַיִּבְרָ֣א אֱלֹהִ֔ים אֶת־הַתַּנִּינִ֖ם'
+        table = [row(1, 2, 'וַיִּבְרָ֣א', 'created', parse='Conj-w | V-Qal-ConsecImperf-3ms'), row(2, 1, 'אֱלֹהִ֔ים', 'God', parse='N-mp'),
+                 row(3, 0, 'אֶת־', 'So', parse='DirObjM'), row(4, 3, 'הַתַּנִּינִ֖ם', 'the sea creatures', parse='Art | N-mp')]
+        entry, _, _ = builder.link_verse(text, 'So God created the sea creatures', table, chapter=1, verse=21)
+        self.assertEqual(linked(entry)['וַיִּבְרָ֣א'], 'So … created')
+        self.assertNotIn('אֶת־', linked(entry))
+
+    def test_unclear_hosts_are_skipped_and_logged(self):
+        parsing = list(JONAH_PARSING)
+        parsing[5] = 'Conj-w | N-msc'  # a second ו word without a connective
+        entry, stats, details = builder.link_verse(JONAH, JONAH_BSB, rows(JONAH_ROWS, parsing), chapter=1, verse=1)
+        self.assertEqual(linked(entry)['דְּבַר־'], 'Now the word')
+        self.assertEqual(details['connectives'][0]['status'], 'skipped: several ו words')
+        self.assertEqual(stats['connectivesSkipped'], 1)
+        # Another clause: punctuation or another conjunction between them.
+        english = JONAH_BSB.replace('of the LORD came', 'of the LORD, and it came')
+        entry, _, details = builder.link_verse(JONAH, english, rows(JONAH_ROWS, JONAH_PARSING), chapter=1, verse=1)
+        self.assertEqual(details['connectives'][0]['status'], 'skipped: another clause')
+        # A word that can itself mean "then" keeps it.
+        self.assertFalse(builder.may_lose_connective('Adv'))
+        self.assertFalse(builder.may_lose_connective('Prep'))
+        self.assertTrue(builder.may_lose_connective('DirObjM'))
+        self.assertTrue(builder.may_lose_connective('Prep-b | N-fs'))
 
 
 class VariantPlaces(unittest.TestCase):

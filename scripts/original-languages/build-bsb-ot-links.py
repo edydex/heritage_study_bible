@@ -18,10 +18,17 @@ guessed from Strong's numbers. For every Old Testament verse:
    and its Hebrew word was paired; everything else stays unlinked.
 3. Where the BSB prints another witness's reading at a reviewed variant place
    (hebrew-variants.json), the Hebrew words of that place are not linked.
+4. Two logged repairs: a word the table folds into a neighbouring phrase
+   ('. . .', 'vvv') joins that phrase's group where the carrier is plain
+   (folded_target), and an opening And/Then/So/Now/But moves from a word
+   without a conjunction to the verse's one ו word that shows none in English
+   (written to docs/word-links/claude-review-notes/ot-bsb-connectives.tsv).
 
-Every link is a publisher-table draft ("publisher-table-draft"); none is
-reviewed. The output follows the New Testament schema so the reader can show
-it the same way.
+Every link is a publisher-table draft ("publisher-table-draft", with
+"+folded" or "+connective" where a repair touched it); none is reviewed. The
+output follows the New Testament schema, compacted: groups omit their id,
+same-verse sourceAnchors and the default method, which the reader's loader
+restores (expandCompactWordLinks in src/data/originalLanguages.js).
 """
 import argparse
 import csv
@@ -43,13 +50,19 @@ BSB_PATH = ROOT / 'public/data/translations/BSB.json'
 VARIANTS_PATH = ROOT / 'scripts/original-languages/hebrew-variants.json'
 ANCHORS_PATH = ROOT / 'src/data/hebrewVariantAnchors.json'
 OUTPUT = ROOT / 'public/data/original-languages/bsb-ot-word-links'
+REPAIR_LOG = ROOT / 'docs/word-links/claude-review-notes/ot-bsb-connectives.tsv'
+COMPACT = ('Groups omit what the reader derives: id (the group index in its verse), sourceAnchors (its source '
+           'ranges in this verse) and method when it equals groupDefaults.method.')
 METHOD_ID = 'publisher-table-draft'
 METHOD = ("Draft links from Berean's translation tables (publisher rows), not yet reviewed. Hebrew rows are aligned "
           'with the installed Hebrew words by consonants only (vowels, accents and punctuation ignored; words split '
           'at spaces and after maqqef); a pair must be present in every longest common subsequence and have one '
           'possible counterpart. A publisher English phrase is linked only when it survives whole and contiguous '
           'in the installed BSB verse. English comparison ignores case and punctuation. Words of variant places '
-          'where the BSB prints another witness are not linked. No inferred synonym or Strong-number matching.')
+          'where the BSB prints another witness are not linked. A word the table folds into a neighbouring phrase '
+          'joins it only where the carrier is plain (+folded); an opening And/Then/So/Now/But moves to the one '
+          'waw-prefixed word showing no conjunction in the same English clause (+connective). No inferred synonym '
+          'or Strong-number matching.')
 BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'Ruth', '1 Samuel',
          '2 Samuel', '1 Kings', '2 Kings', '1 Chronicles', '2 Chronicles', 'Ezra', 'Nehemiah', 'Esther', 'Job',
          'Psalms', 'Proverbs', 'Ecclesiastes', 'Song of Solomon', 'Isaiah', 'Jeremiah', 'Lamentations', 'Ezekiel',
@@ -209,7 +222,7 @@ def read_table(path):
                 raise ValueError(f'Table row {row[0]} precedes its VerseId')
             verses[names[row[3]]].append({
                 'hebSort': Decimal(row[0]), 'bsbSort': int(row[2]), 'language': row[4],
-                'word': row[5].strip(), 'strongs': row[10].strip(), 'english': row[18],
+                'word': row[5].strip(), 'parse': row[8].strip(), 'strongs': row[10].strip(), 'english': row[18],
             })
     return verses
 
@@ -243,6 +256,63 @@ def load_variant_places(variants_path, anchors_path):
                 verse_places.append(place)
         listed.append(place)
     return places, listed
+
+
+CONNECTIVES = {'and', 'then', 'so', 'now', 'but'}
+# A ו word whose phrase already opens with one of these shows its conjunction.
+SHOWN_CONNECTIVES = CONNECTIVES | {'therefore', 'yet', 'or', 'nor', 'thus', 'also', 'moreover', 'furthermore'}
+NOT_CONNECTIVE = {('so', 'that'), ('so', 'as'), ('now', 'that')}
+CLAUSE_BREAK = re.compile(r'[,;:.!?()\u2014\u201c\u201d"]')
+NEGATIVE_STRONGS = {'3808', '3809', '408', '369', '1097'}
+NEGATIVE = re.compile(r"\b(?:not|no|never|nothing|none|neither|nor|without|cannot|unless|nobody)\b|n['’]t\b", re.I)
+NUMBER = re.compile(r'\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|'
+                    r'sixty|seventy|eighty|ninety|hundred|thousand)|teen(?:th)?\b', re.I)
+
+
+def parse_parts(parse):
+    return [part.strip() for part in re.split(r'[|,]', parse) if part.strip()]
+
+
+def has_waw_prefix(parse):
+    return parse.strip().startswith('Conj-w')
+
+
+def may_lose_connective(parse):
+    """A word that cannot itself mean and/then/so/now/but: no conjunction, no
+    adverb or interjection, no verb, and not a bare preposition."""
+    parts = parse_parts(parse)
+    if not parts or any(part.startswith(('Conj', 'Adv', 'Interj', 'V-')) for part in parts):
+        return False
+    return not all(part.startswith(('Prep', 'Art')) or re.fullmatch(r'\d[mfc][sp]', part) for part in parts)
+
+
+def folded_target(row, hebrew_rows, bsb_order, linked):
+    """The neighbouring row whose phrase carries a folded word, or (None, reason).
+
+    vvv: Berean's marker for "carried by the next row"; that row must also be
+    the word's Hebrew neighbour. '. . .': only where the carrier is plain: the
+    previous row repeats the same Strong's number (בֵּין…וּבֵין, infinitive
+    absolute + finite verb); or a negative or number word has exactly one
+    Hebrew neighbour whose phrase holds a negative or a number.
+    """
+    at_hebrew, at_bsb = hebrew_rows.index(row), bsb_order.index(row)
+    neighbours = [hebrew_rows[i] for i in (at_hebrew - 1, at_hebrew + 1) if 0 <= i < len(hebrew_rows)]
+    phrase = lambda other: english_phrase(other['english'])
+    if english_phrase(row['english']) == 'vvv':
+        following = bsb_order[at_bsb + 1] if at_bsb + 1 < len(bsb_order) else None
+        if following is not None and following in neighbours and id(following) in linked:
+            return following, 'next-row'
+        return None, 'vvv-not-adjacent'
+    previous = bsb_order[at_bsb - 1] if at_bsb else None
+    if previous is not None and row['strongs'] and previous['strongs'] == row['strongs'] and id(previous) in linked:
+        return previous, 'repeated-word'
+    if row['strongs'] in NEGATIVE_STRONGS:
+        found = [other for other in neighbours if id(other) in linked and NEGATIVE.search(phrase(other))]
+        return (found[0], 'negative') if len(found) == 1 else (None, 'negative-unclear')
+    if row['parse'].startswith('Number') or row['strongs'] == '8141':
+        found = [other for other in neighbours if id(other) in linked and NUMBER.search(phrase(other))]
+        return (found[0], 'number') if len(found) == 1 else (None, 'number-unclear')
+    return None, 'carrier-unclear'
 
 
 def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), chapter=None, verse=None, psalm_first=False):
@@ -296,7 +366,9 @@ def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), c
     expected = [w[0] for row in english_rows for w in english_words(english_phrase(row['english']))]
     target_pairs = mandatory_exact_pairs(expected, [w[0] for w in tokenized])
 
-    by_tokens, cursor = {}, 0
+    # linked: publisher rows whose Hebrew word and whole English phrase were
+    # both placed. Each keeps its English word positions for the repairs below.
+    linked, cursor = {}, 0
     stats = Counter()
     unmatched_phrases = []
     for row in english_rows:
@@ -321,26 +393,107 @@ def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), c
                 stats['phrasesUnmatched'] += 1
                 unmatched_phrases.append(english_phrase(row['english']))
         else:
-            by_tokens.setdefault(owned, []).append([tokenized[positions[0]][1], tokenized[positions[-1]][2]])
+            linked[id(row)] = {'row': row, 'owned': owned, 'positions': positions, 'extra': [], 'folded': [], 'flags': set()}
             stats['phrasesLinked'] += 1
+    phrase_of = lambda item: english_text[tokenized[item['positions'][0]][1]:tokenized[item['positions'][-1]][2]] if item['positions'] else ''
+
+    # Folded words: a row marked '. . .' or 'vvv' joins the group of the row
+    # whose phrase carries its sense, when that row is plain (folded_target).
+    bsb_order = sorted(hebrew_rows, key=lambda row: row['bsbSort'])
+    claimed = {i for item in linked.values() for i in item['owned']}
+    for row in hebrew_rows:
+        if english_phrase(row['english']) not in MERGED or id(row) in title_rows:
+            continue
+        stats['foldedRows'] += 1
+        owned = row_tokens.get(id(row))
+        if not owned or any(i in excluded or i in claimed for i in owned):
+            stats['foldedUnlinked'] += 1
+            continue
+        carrier, rule = folded_target(row, hebrew_rows, bsb_order, linked)
+        if carrier is None:
+            stats['foldedUnlinked'] += 1
+            continue
+        item = linked[id(carrier)]
+        item['folded'].extend(owned)
+        item['flags'].add('folded')
+        claimed.update(owned)
+        stats['foldedLinked'] += 1
+        stats['folded:' + rule] += 1
+
+    # Connectives: an opening And/Then/So/Now/But on a word without a
+    # conjunction belongs to the ו word that shows none in English, when the
+    # verse has exactly one such opening and exactly one such ו word. Every ו
+    # word counts, linked or not ('-', folded): any of them could carry it.
+    repairs = []
+    openings = [item for item in linked.values() if len(item['positions']) and tokenized[item['positions'][0]][0] in CONNECTIVES
+                and tuple(w[0] for w in tokenized[item['positions'][0]:item['positions'][0] + 2]) not in NOT_CONNECTIVE
+                and may_lose_connective(item['row']['parse'])]
+    if openings:
+        def shows_connective(row):
+            words = english_words(english_phrase(row['english']))
+            return bool(words) and words[0][0] in SHOWN_CONNECTIVES
+        waw_rows = [row for row in hebrew_rows if id(row) not in title_rows and has_waw_prefix(row['parse']) and not shows_connective(row)]
+        host = linked.get(id(waw_rows[0])) if len(waw_rows) == 1 else None
+        record = {'connective': tokenized[openings[0]['positions'][0]][0],
+                  'from': [' '.join(tokens[i][0] for i in item['owned']) for item in openings],
+                  'fromBefore': [phrase_of(item) for item in openings],
+                  'hosts': [row['word'] + ' (' + english_phrase(row['english']) + ')' for row in waw_rows]}
+        clause_break = False
+        if len(openings) == 1 and host is not None:
+            # The connective and the ו word's phrase must sit in one English
+            # clause: no punctuation and no other conjunction between them.
+            moved = openings[0]['positions'][0]
+            first, last = tokenized[host['positions'][0]][1], tokenized[host['positions'][-1]][2]
+            gap = english_text[tokenized[moved][2]:first] if first > tokenized[moved][2] else english_text[last:tokenized[moved][1]]
+            clause_break = bool(CLAUSE_BREAK.search(gap)) or any(word in SHOWN_CONNECTIVES for word, _, _ in english_words(gap))
+        if len(openings) > 1 or host is None or clause_break:
+            record['status'] = ('skipped: several openings' if len(openings) > 1 else 'skipped: no ו word' if not waw_rows
+                                else 'skipped: several ו words' if len(waw_rows) > 1 else 'skipped: ו word not linked'
+                                if host is None else 'skipped: another clause')
+            stats['connectivesSkipped'] += 1
+        else:
+            source = openings[0]
+            host_before = phrase_of(host)
+            moved = source['positions'][0]
+            host['extra'].append([tokenized[moved][1], tokenized[moved][2]])
+            host['flags'].add('connective')
+            source['positions'] = source['positions'][1:]
+            source['flags'].add('connective')
+            record.update({'status': 'moved', 'fromAfter': phrase_of(source), 'to': ' '.join(tokens[i][0] for i in host['owned']),
+                           'toBefore': host_before, 'toAfter': english_text[tokenized[moved][1]:tokenized[moved][2]] + ' … ' + host_before})
+            stats['connectivesMoved'] += 1
+        repairs.append(record)
+
+    by_tokens = {}
+    for item in linked.values():
+        targets = ([[tokenized[item['positions'][0]][1], tokenized[item['positions'][-1]][2]]] if item['positions'] else []) + item['extra']
+        if not targets and not item['folded']:
+            continue
+        key = tuple(sorted(set(item['owned']) | set(item['folded'])))
+        group = by_tokens.setdefault(key, {'targets': [], 'flags': set()})
+        group['targets'].extend(targets)
+        group['flags'].update(item['flags'])
     groups = []
-    for owned, targets in sorted(by_tokens.items()):
-        targets = sorted(targets)
+    for owned, group in sorted(by_tokens.items()):
+        if not group['targets']:
+            continue
+        targets = sorted(group['targets'])
         ranges = [[tokens[i][1], tokens[i][2]] for i in owned]
-        group = {'id': owned[0], 'source': ranges[0], 'target': targets[0], 'method': METHOD_ID,
-                 'sourceAnchors': [{'chapter': chapter, 'verse': verse, 'startOffset': tokens[i][1],
-                                    'endOffset': tokens[i][2], 'text': tokens[i][0]} for i in owned]}
+        out = {'source': ranges[0], 'target': targets[0]}
         if len(ranges) > 1:
-            group['sourceRanges'] = ranges
+            out['sourceRanges'] = ranges
         if len(targets) > 1:
-            group['targetRanges'] = targets
-        groups.append(group)
+            out['targetRanges'] = targets
+        if group['flags']:
+            out['method'] = '+'.join([METHOD_ID, *sorted(group['flags'])])
+        groups.append(out)
 
     paired_tokens = {i for owned in row_tokens.values() for i in owned}
     lettered = [i for i, t in enumerate(tokens) if letters(t[0])]
     unmatched_hebrew = [tokens[i][0] for i in lettered if i not in paired_tokens]
     unmatched_rows = [row['word'] for row in hebrew_rows if id(row) not in row_tokens and id(row) not in title_rows]
     stats['hebrewWords'] = len(lettered)
+    stats['hebrewWordsLinked'] = len({i for owned in by_tokens for i in owned if by_tokens[owned]['targets']})
     stats['hebrewWordsUnmatched'] = len(unmatched_hebrew)
     stats['tableWordsUnmatched'] = len(unmatched_rows)
     stats['titleWords'] = len(title_rows)
@@ -357,7 +510,7 @@ def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), c
         if owned and (len(owned) > 1 or table_letters(row['word']) != letters(tokens[owned[0]][0])):
             resolved[owned].append(row['word'])
     details = {'installed': unmatched_hebrew, 'table': unmatched_rows, 'phrases': unmatched_phrases,
-               'variantPlaces': sorted(set(excluded.values())),
+               'variantPlaces': sorted(set(excluded.values())), 'connectives': repairs,
                'resolved': [[' '.join(tokens[i][0] for i in owned), ' '.join(words)] for owned, words in sorted(resolved.items())]}
     if not groups:
         return None, stats, details
@@ -388,7 +541,7 @@ def unavailable_reason(stats, details):
 
 
 def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path=VARIANTS_PATH,
-          anchors_path=ANCHORS_PATH, output=OUTPUT, check_hash=True, books=None):
+          anchors_path=ANCHORS_PATH, output=OUTPUT, repair_log=REPAIR_LOG, check_hash=True, books=None):
     table_sha = checksum(table_path)
     if check_hash and table_sha != TABLE_SHA256:
         raise ValueError('The table differs from the pinned download. Review it and update TABLE_SHA256 first.')
@@ -407,7 +560,7 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
         'variantsSha256': checksum(variants_path), 'variantAnchorsSha256': checksum(anchors_path),
     }
     Path(output).mkdir(parents=True, exist_ok=True)
-    manifest, totals, report = {}, Counter(), {}
+    manifest, totals, repairs = {}, Counter(), []
     used_table_refs = set()
     for name in books or BOOKS:
         meta = hebrew_files[name]
@@ -434,6 +587,7 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
                     places=places[name].get((chapter['number'], target['number']), []),
                     chapter=chapter['number'], verse=target['number'], psalm_first=name == 'Psalms' and target['number'] == 1)
                 counts.update(stats)
+                repairs.extend({'book': name, 'ref': ref, **record} for record in details['connectives'])
                 if details['installed'] or details['table'] or details['resolved']:
                     # Recorded whenever the letter sequences are not identical.
                     differences[ref] = {key: details[key] for key in ('installed', 'table', 'resolved') if details[key]}
@@ -452,7 +606,8 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
             'versesFullyLinked': counts['versesFullyLinked'], 'versesPartlyLinked': counts['versesPartlyLinked'],
             'versesUnavailable': counts['versesUnavailable'], 'versesHebrewDiffers': counts['versesHebrewDiffers'],
             'versesHebrewUnmatched': counts['versesHebrewUnmatched'],
-            'hebrewWords': counts['hebrewWords'], 'hebrewWordsUnmatched': counts['hebrewWordsUnmatched'],
+            'hebrewWords': counts['hebrewWords'], 'hebrewWordsLinked': counts['hebrewWordsLinked'],
+            'hebrewWordsUnmatched': counts['hebrewWordsUnmatched'],
             'tableWordsUnmatched': counts['tableWordsUnmatched'],
             'publisherPhrases': counts['phrasesLinked'] + counts['phrasesUnmatched'] + counts['phrasesHebrewUnmatched'] + counts['phrasesWithoutHebrew'] + counts['phrasesVariantSkipped'] + counts['phrasesPsalmTitle'],
             'psalmTitlePhrases': counts['phrasesPsalmTitle'],
@@ -460,13 +615,16 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
             'phrasesWithUnmatchedHebrew': counts['phrasesHebrewUnmatched'], 'phrasesWithoutHebrew': counts['phrasesWithoutHebrew'],
             'phrasesVariantSkipped': counts['phrasesVariantSkipped'], 'variantWordsSkipped': counts['variantWordsSkipped'],
             'untranslatedRows': counts['untranslatedRows'], 'mergedRows': counts['mergedRows'], 'psalmTitleWords': counts['titleWords'],
+            'foldedWordsLinked': counts['foldedLinked'], 'foldedWordsUnlinked': counts['foldedUnlinked'],
+            **{'foldedBy' + rule.title().replace('-', ''): counts['folded:' + rule] for rule in ('next-row', 'repeated-word', 'negative', 'number')},
+            'connectivesMoved': counts['connectivesMoved'], 'connectivesSkipped': counts['connectivesSkipped'],
             'englishWords': counts['englishWords'], 'englishWordsLinked': counts['englishWordsLinked'],
             'groups': counts['groups'],
         }
         item = {
             'schemaVersion': 1, 'book': name, 'sourceId': 'WLC-OSHB', 'targetId': 'BSB', 'status': 'draft',
             'provenance': {**provenance, 'hebrewSha256': checksum(hebrew_path)}, 'method': METHOD,
-            'counts': counts_out, 'verses': verses, 'unavailable': unavailable,
+            'compact': COMPACT, 'groupDefaults': {'method': METHOD_ID}, 'counts': counts_out, 'verses': verses, 'unavailable': unavailable,
             'hebrewDifferences': differences, 'variantPlaces': book_places,
         }
         filename = meta['file']
@@ -483,24 +641,42 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
                            'skippedWords': [w['id'] for w in p['words']], 'skippedNeighbours': [w['id'] for w in p['neighbours']],
                            **({'unlocated': p['unlocated']} if p['unlocated'] else {})} for p in listed],
         'tableVersesWithoutBsbVerse': [f'{b} {c}:{v}' for b, c, v in leftover],
+        'connectiveLog': Path(repair_log).relative_to(ROOT).as_posix() if Path(repair_log).is_relative_to(ROOT) else str(repair_log),
         'books': manifest,
     }
     (Path(output) / 'index.json').write_text(json.dumps(index, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    if repair_log:
+        write_repair_log(repair_log, repairs)
     return index
+
+
+def write_repair_log(path, repairs):
+    """Every opening connective considered: moved (before → after) or skipped."""
+    columns = ['book', 'ref', 'status', 'connective', 'from', 'fromBefore', 'fromAfter', 'to', 'toBefore', 'toAfter', 'waw words']
+    lines = ['\t'.join(columns)]
+    for record in repairs:
+        values = [record['book'], record['ref'], record['status'], record['connective'], ' | '.join(record['from']),
+                  ' | '.join(record['fromBefore']), record.get('fromAfter', ''), record.get('to', ''),
+                  record.get('toBefore', ''), record.get('toAfter', ''), ' | '.join(record['hosts'])]
+        lines.append('\t'.join(value.replace('\t', ' ') for value in values))
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    Path(path).write_text('\n'.join(lines) + '\n', encoding='utf-8')
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument('table', type=Path, help='bsb_tables.tsv from ' + TABLE_URL)
     parser.add_argument('--output', type=Path, default=OUTPUT)
+    parser.add_argument('--repair-log', type=Path, default=REPAIR_LOG, help='Where to list the connective repairs')
     parser.add_argument('--book', action='append', choices=BOOKS, help='Limit to these books (for checking only)')
     args = parser.parse_args()
-    index = build(args.table, output=args.output, books=args.book)
+    index = build(args.table, output=args.output, repair_log=args.repair_log, books=args.book)
     counts = index['counts']
     print(json.dumps({key: counts.get(key, 0) for key in (
         'verses', 'versesFullyLinked', 'versesPartlyLinked', 'versesUnavailable', 'versesHebrewDiffers',
-        'hebrewWords', 'hebrewWordsUnmatched', 'publisherPhrases', 'phrasesLinked', 'englishPhrasesUnmatched',
-        'variantWordsSkipped', 'groups')}, indent=1))
+        'hebrewWords', 'hebrewWordsLinked', 'hebrewWordsUnmatched', 'publisherPhrases', 'phrasesLinked',
+        'englishPhrasesUnmatched', 'variantWordsSkipped', 'foldedWordsLinked', 'foldedWordsUnlinked',
+        'connectivesMoved', 'connectivesSkipped', 'englishWordsLinked', 'groups')}, indent=1))
     return 0
 
 

@@ -14,6 +14,9 @@ const HEBREW = {
   objectMarker: '\u05d0\u05b5\u05a5\u05ea', // אֵ֥ת
   psalm: '\u05de\u05b4\u05d6\u05b0\u05de\u05a5\u05d5\u05b9\u05e8', // מִזְמ֥וֹר
   myShepherd: '\u05e8\u05b9\u059d\u05e2\u05b4\u0597\u05d9', // רֹ֝עִ֗י
+  came: '\u05d5\u05b7\u05bd\u05d9\u05b0\u05d4\u05b4\u05d9\u0599', // וַֽיְהִי֙
+  between: '\u05d1\u05bc\u05b5\u05a5\u05d9\u05df', // בֵּ֥ין
+  andBetween: '\u05d5\u05bc\u05d1\u05b5\u05a5\u05d9\u05df', // וּבֵ֥ין
 }
 
 async function compare(page, slug, chapter) {
@@ -43,7 +46,12 @@ test('Jonah 1: Hebrew words and their BSB phrases share colors, and a tapped Heb
   await word.click()
   await expect(words(page, 'BSB', 1, 1, /^word$/)).toHaveClass(/bible-word-link-active/)
   await expect(words(page, 'BSB', 1, 1, /^LORD$/)).not.toHaveClass(/bible-word-link-active/)
-  await expect(page.getByRole('region', { name: 'Selected word match' })).toContainText('Now the word')
+  await expect(words(page, 'BSB', 1, 1, /^Now$/)).not.toHaveClass(/bible-word-link-active/)
+  await expect(page.getByRole('region', { name: 'Selected word match' })).toContainText('↔ the word')
+  // The opening "Now" belongs to the ו of וַיְהִי, with "came".
+  await words(page, 'ORIGINAL', 1, 1, HEBREW.came).click()
+  await expect(words(page, 'BSB', 1, 1, /^Now$/)).toHaveClass(/bible-word-link-active/)
+  await expect(words(page, 'BSB', 1, 1, /^came$/)).toHaveClass(/bible-word-link-active/)
   await jonah.click()
   await expect(words(page, 'BSB', 1, 1, /^Jonah$/)).toHaveClass(/bible-word-link-active/)
   await expect(words(page, 'BSB', 1, 1, /^Jonah$/)).toHaveAttribute('data-word-color', await jonah.getAttribute('data-word-color'))
@@ -62,6 +70,10 @@ test('Genesis 1: tapping a Hebrew word highlights its BSB match; the object mark
   // אֵת has no English of its own in the publisher's table.
   await expect(words(page, 'ORIGINAL', 1, 1, HEBREW.objectMarker)).toHaveAttribute('data-word-paired', 'false')
   await expect(page.locator('#verse-1-2 [data-translation="BSB"] [data-word-color]:visible').first()).toBeVisible()
+  // בֵּין … וּבֵין are rendered together as "from" (a folded table row).
+  await words(page, 'ORIGINAL', 1, 4, HEBREW.between).click()
+  await expect(words(page, 'BSB', 1, 4, /^from$/)).toHaveClass(/bible-word-link-active/)
+  await expect(words(page, 'ORIGINAL', 1, 4, HEBREW.andBetween)).toHaveClass(/bible-word-link-active/)
   // Word Study from a linked BSB word opens the Hebrew lemma.
   await words(page, 'BSB', 1, 1, /^created$/).click()
   await page.getByRole('button', { name: 'Study word', exact: true }).click()
