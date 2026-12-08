@@ -19,7 +19,11 @@ const HEBREW = {
   andBetween: '\u05d5\u05bc\u05d1\u05b5\u05a5\u05d9\u05df', // וּבֵ֥ין
 }
 
-async function compare(page, slug, chapter) {
+// Jonah and Ruth are the registered pilot chapters; the rest are drafts.
+const DRAFT_NOTE = 'Word links for the Old Testament come from Berean’s translation tables and are not yet reviewed.'
+const REVIEWED_NOTE = 'Word links in this chapter start from Berean’s translation tables and are reviewed.'
+
+async function compare(page, slug, chapter, reviewed = false) {
   await page.addInitScript(() => {
     localStorage.setItem('heritage-translation', 'BSB')
     localStorage.setItem('heritage-default-translation-v2', 'done')
@@ -28,13 +32,13 @@ async function compare(page, slug, chapter) {
   await page.getByTitle('Enable parallel mode', { exact: true }).click()
   await page.getByRole('button', { name: 'Original languages', exact: true }).click()
   await page.getByRole('button', { name: /^Original (Selected )?Original languages/ }).click()
-  await expect(page.getByText('Word links for the Old Testament come from Berean’s translation tables and are not yet reviewed.')).toBeVisible()
+  await expect(page.getByText(reviewed ? REVIEWED_NOTE : DRAFT_NOTE)).toBeVisible()
   await expect(page.getByLabel('Word links', { exact: true })).toBeChecked()
 }
 
-test('Jonah 1: Hebrew words and their BSB phrases share colors, and a tapped Hebrew word lights its English', async ({ page }, testInfo) => {
+test('Jonah 1 (reviewed): Hebrew words and their BSB phrases share colors, and a tapped Hebrew word lights its English', async ({ page }, testInfo) => {
   const errors = []; page.on('pageerror', error => errors.push(error.message))
-  await compare(page, 'jonah', 1)
+  await compare(page, 'jonah', 1, true)
   const jonah = words(page, 'ORIGINAL', 1, 1, HEBREW.jonah)
   await expect(jonah).toHaveAttribute('data-word-paired', 'true')
   await expect(jonah).toHaveAttribute('data-word-color', /\d+/)

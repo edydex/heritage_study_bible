@@ -124,14 +124,33 @@ describe('loading Old Testament link files', () => {
   afterEach(() => vi.unstubAllGlobals())
 
   it('accepts the pinned Hebrew edition and rejects a different source', async () => {
-    const data = compact('Ruth')
-    vi.stubGlobal('fetch', vi.fn(async url => ({ ok: true, json: async () => (String(url).endsWith('ruth.json') ? data : { ...data, book: 'Jonah', provenance: { ...data.provenance, hebrewRevision: 'other' } }) })))
-    const loaded = await loadHebrewWordLinks('Ruth')
+    // Obadiah is still a draft (Jonah and Ruth are the registered pilot).
+    const data = compact('Obadiah')
+    vi.stubGlobal('fetch', vi.fn(async url => ({ ok: true, json: async () => (String(url).endsWith('obadiah.json') ? data : { ...data, book: 'Haggai', provenance: { ...data.provenance, hebrewRevision: 'other' } }) })))
+    const loaded = await loadHebrewWordLinks('Obadiah')
     expect(loaded).toEqual(expandCompactWordLinks(data))
-    expect(loaded.verses['1:1'].groups[0]).toMatchObject({ id: 0, method: 'publisher-table-draft', sourceAnchors: [{ chapter: 1, verse: 1 }] })
-    expect(fetch).toHaveBeenCalledWith(expect.stringMatching(/data\/original-languages\/bsb-ot-word-links\/ruth\.json$/))
-    await expect(loadHebrewWordLinks('Jonah')).rejects.toThrow('Word mapping source does not match.')
-    await expect(loadHebrewWordLinks('Ruth', 'KJV')).rejects.toThrow()
+    expect(loaded.verses['1:1'].groups[0]).toMatchObject({ id: 0, method: expect.stringMatching(/^publisher-table-draft/), sourceAnchors: [{ chapter: 1, verse: 1 }] })
+    expect(loaded.verses['1:1'].review).toBeUndefined()
+    expect(fetch).toHaveBeenCalledWith(expect.stringMatching(/data\/original-languages\/bsb-ot-word-links\/obadiah\.json$/))
+    await expect(loadHebrewWordLinks('Haggai')).rejects.toThrow('Word mapping source does not match.')
+    await expect(loadHebrewWordLinks('Obadiah', 'KJV')).rejects.toThrow()
     await expect(loadHebrewWordLinks('John')).rejects.toThrow()
+  })
+
+  it('serves the registered pilot chapter Jonah 1 as reviewed, every group explicit-assistant-verse-review', async () => {
+    const data = compact('Jonah')
+    vi.stubGlobal('fetch', vi.fn(async () => ({ ok: true, json: async () => data })))
+    const loaded = await loadHebrewWordLinks('Jonah')
+    const verses = Object.entries(loaded.verses).filter(([ref]) => ref.startsWith('1:'))
+    expect(verses).toHaveLength(17)
+    for (const [ref, entry] of verses) {
+      expect(entry.review, ref).toMatchObject({ completeAccounting: true, resource: 'scripts/original-languages/reviewed-bsb-ot/jonah-1.json' })
+      expect(entry.groups.length, ref).toBeGreaterThan(0)
+      expect(entry.groups.every(group => group.method === 'explicit-assistant-verse-review'), ref).toBe(true)
+    }
+    // The reader shows them: every verse resolves, and the links pair both columns.
+    const { result } = chapter('Jonah', 1, loaded)
+    expect(result.invalidReferences).toEqual([])
+    expect(result.primary.get('1:1').length).toBeGreaterThan(0)
   })
 })

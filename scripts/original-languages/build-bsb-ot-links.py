@@ -1131,7 +1131,7 @@ def apply_reviews(item, accepted, hebrew_verses, english_verses):
     verses, unavailable = dict(item['verses']), dict(item['unavailable'])
     for ref, entry in item['verses'].items():
         resource = (entry.get('review') or {}).get('resource')
-        if resource and not any(r[1] == resource for key, r in accepted.items() if key[0] == name):
+        if resource and (name, int(ref.split(':')[0])) not in accepted:
             raise ValueError(f'{name} {ref} carries a review that is no longer registered; rebuild from the table.')
     chapters = []
     for (book, chapter), (resource, relative, digest) in sorted(accepted.items(), key=lambda kv: kv[0][1]):

@@ -19,7 +19,7 @@ test('Old Testament BSB link files match the installed Hebrew and BSB verses', (
   assert.equal(index.provenance.tableSha256, 'aa2a9a0f004d015738cd1839c7c56c3be2549e0d4f4537090c2017268c223c60')
   assert.equal(index.provenance.hebrewRevision, hebrewIndex.source.revision)
   assert.deepEqual(Object.keys(index.books), hebrewIndex.books.map(book => book.name))
-  let verses = 0, groups = 0
+  let verses = 0, groups = 0, reviewed = 0
   for (const [name, meta] of Object.entries(index.books)) {
     const bytes = raw(folder + meta.file), item = JSON.parse(bytes)
     assert.equal(createHash('sha256').update(bytes).digest('hex'), meta.sha256, name)
@@ -51,13 +51,17 @@ test('Old Testament BSB link files match the installed Hebrew and BSB verses', (
           assert.ok(!seen.has(start), `${name} ${ref}: a Hebrew word belongs to one group`)
           seen.add(start)
         }
-        groups++
+        if (!entry.review) groups++
       }
+      if (entry.review) reviewed++
       verses++
     }
   }
   assert.equal(verses, Object.values(index.books).reduce((sum, meta) => sum + meta.linkedVerses, 0))
-  assert.equal(groups, index.counts.groups)
+  // counts describe the publisher-table draft; reviewed chapters replace their draft verses.
+  assert.equal(reviewed, index.counts.reviewedVerses)
+  assert.ok(groups <= index.counts.groups)
+  if (!reviewed) assert.equal(groups, index.counts.groups)
   assert.deepEqual(Object.keys(read(`${folder}nehemiah.json`).unavailable).includes('7:68'), true)
 })
 
