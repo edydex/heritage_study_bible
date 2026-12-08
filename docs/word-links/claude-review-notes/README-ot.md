@@ -245,3 +245,8 @@ every reviewer handles these the same way.
     against the qere, the written form links to that rendering, with a note
     naming both (Ecclesiastes 4:8 עיניו, Zechariah 11:2 הבצור), the converse
     of rule 11.
+39. **A place name in its English form.** Where the BSB's name for a place
+    includes a common noun the Hebrew name lacks ("Mount Carmel" for
+    הַכַּרְמֶל, Song of Solomon 7:5), the whole English name links to the
+    Hebrew name (README rule 8). A noun the BSB supplies outside a name stays
+    `t` (rule 34).
