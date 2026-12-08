@@ -54,6 +54,10 @@ OWNERS = {
     'docs/word-links/claude-review-notes/': 'claude',
     'scripts/original-languages/verify-word-links.py': 'claude',
     'scripts/original-languages/draft-review-from-links.py': 'claude',
+    'scripts/original-languages/build-greek-tr.py': 'claude',
+    'scripts/original-languages/test_greek_tr.py': 'claude',
+    'public/data/original-languages/greek-nt-tr.json': 'claude',
+    'public/data/original-languages/greek-concordance-tr.json': 'claude',
     # Codex
     'scripts/original-languages/reviewed-ukrk/': 'codex',
     'scripts/original-languages/ukrk-review-status.json': 'codex',
