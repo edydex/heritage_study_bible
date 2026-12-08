@@ -11,7 +11,7 @@ import BibleChapter from './BibleChapter'
 import { textualAdditionRanges } from '../data/textualAdditions'
 import { useBsbFootnotes } from '../data/bsbFootnotes'
 import VerseNumber from './VerseNumber'
-import { loadGreekWordLinks, greekWordLinkTranslations, originalSourceForBook, originalVerseLanguage, visibleVerseText, HEBREW_SOURCE_LICENSE } from '../data/originalLanguages'
+import { loadGreekWordLinks, greekWordLinkTranslations, originalSourceForBook, originalVerseLanguage, visibleVerseText, HEBREW_SOURCE_LICENSE, greekNtSources, NESTLE_1904, TEXTUS_RECEPTUS } from '../data/originalLanguages'
 import { chapterWordAnchors } from '../services/parallelWordAnchors'
 import { getVerseLayout } from '../utils/verseLayout'
 import { getParallelVerseHighlightClasses } from '../utils/highlightColors'
@@ -72,6 +72,8 @@ function ParallelBibleChapter({
   primaryVerseLayout = null,
   secondaryVerseLayout = null,
   selectionMode = false,
+  greekSourceId = NESTLE_1904,
+  onGreekSourceChange,
 }) {
   const audio = useHeritageAudio()
   const [studySelection, setStudy] = useState(null)
@@ -92,8 +94,10 @@ function ParallelBibleChapter({
   )
   const bsbNotesFor = (translation, chapter, verse) =>
     translation === 'BSB' && !selectionMode ? bsbFootnotes.get(`${chapter}:${verse}`) : undefined
-  const source = originalSourceForBook(bookName)
+  const source = originalSourceForBook(bookName, original ? greekSourceId : NESTLE_1904)
   const hebrew = original && source.id === 'WLC-OSHB'
+  const greekOriginal = original && !hebrew
+  const textusReceptus = greekOriginal && source.id === TEXTUS_RECEPTUS
   const numbering = useMemo(() => hebrew ? hebrewChapterNumbering(secondaryChapter, bookName) : null, [hebrew, secondaryChapter, bookName])
   const primaryPsalmNumber = getParallelPsalmNumberLabel(bookName, primaryChapter.number, primaryTranslationId)
   const secondaryPsalmNumber = getParallelPsalmNumberLabel(bookName, secondaryChapter?.number, secondaryTranslationId)
@@ -157,7 +161,7 @@ function ParallelBibleChapter({
       .catch(() => { if (!cancelled) setLinkError('Word links could not load. The Bible text is still available.') })
     return () => { cancelled = true }
   }, [canLink, bookName, primaryTranslationId, secondaryTranslationId, primaryChapter.number, original, primaryOriginal, linkRetry])
-  useEffect(() => { setActiveWord(null); setStudy(null) }, [bookName, primaryChapter.number, primaryTranslationId, secondaryTranslationId, selectionMode])
+  useEffect(() => { setActiveWord(null); setStudy(null) }, [bookName, primaryChapter.number, primaryTranslationId, secondaryTranslationId, selectionMode, textusReceptus])
 
   const chapterLinks = useMemo(() => alignment && canLink && !selectionMode ? chapterWordAnchors({
     primaryData: alignment.primary, secondaryData: alignment.secondary,
@@ -215,9 +219,11 @@ function ParallelBibleChapter({
       unpairedNotes: links?.[primary ? 'primaryNotes' : 'secondaryNotes'].get(ref),
       sourceReferences: links?.[primary ? 'primarySourceReferences' : 'secondarySourceReferences'].get(ref),
       originalReference: hebrew && !primary ? formatHebrewSourceReference(verse) : undefined,
+      // Words of either column study (or offer) the Greek text shown beside them.
+      ...(textusReceptus ? { greekSourceId: TEXTUS_RECEPTUS } : {}),
     })
   }, [selectionMode, primaryVerseMap, secondaryVerseMap, primaryChapter.number, chapterLinks, separateOriginal, hebrew, showWordLinks,
-    bookName, primaryTranslationId, secondaryTranslationId, primaryOriginal, original])
+    bookName, primaryTranslationId, secondaryTranslationId, primaryOriginal, original, textusReceptus])
 
   // Keep the physical selection while links load; derive its current anchors
   // instead of retaining the unpaired snapshot captured by an early tap/hold.
@@ -235,7 +241,9 @@ function ParallelBibleChapter({
   const displayedActiveWord = translationDisplayText(activeWord?.translationId, activeWord?.word)
   const heldMessage = !activeWord ? '' : linksLoading ? `Loading word links for “${displayedActiveWord}”…`
     : linkError ? `Word links could not load for “${displayedActiveWord}”.`
-      : activeWord.paired ? activeWord.label : activeWord.unpairedReason || `No checked translation match is installed for “${displayedActiveWord}”.`
+      : activeWord.paired ? activeWord.label : activeWord.unpairedReason || (textusReceptus
+        ? `“${displayedActiveWord}”: word links are not available for the Textus Receptus yet.`
+        : `No checked translation match is installed for “${displayedActiveWord}”.`)
 
   const verseNumbers = useMemo(() => {
     const keys = new Set([...primaryVerseMap.keys(), ...secondaryVerseMap.keys()])
@@ -348,10 +356,27 @@ function ParallelBibleChapter({
       </p>}
       {(original || canLink) && <div className="mb-4 rounded-lg border border-gray-200 p-3 text-sm text-gray-600 dark:border-gray-700 dark:text-gray-300">
         <div className="font-semibold text-gray-900 dark:text-gray-100">{original ? 'Original languages' : 'Word links'} · {hebrew ? 'Hebrew / Aramaic' : 'Greek New Testament'}</div>
-        <p><a className="underline" href={source.url} target="_blank" rel="noreferrer">{source.title}</a>.</p>
+        <p data-original-source={greekOriginal ? source.id : undefined}><a className="underline" href={source.url} target="_blank" rel="noreferrer">{source.title}</a>.{greekOriginal && source.license && ` ${source.license}`}</p>
+        {greekOriginal && onGreekSourceChange && !selectionMode && <div role="radiogroup" aria-label="Greek New Testament text" data-greek-source-switch
+          className="mt-2 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-sm">
+          <span className="font-semibold text-gray-900 dark:text-gray-100" aria-hidden="true">Greek text:</span>
+          {greekNtSources.map((option, index) => <span key={option.id} className="contents">
+            {index > 0 && <span aria-hidden="true">·</span>}
+            <label className={`cursor-pointer rounded-full border px-2.5 py-1 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-blue-600 ${source.id === option.id
+              ? 'border-blue-600 bg-blue-600 font-semibold text-white dark:border-blue-400 dark:bg-blue-500 dark:text-gray-950'
+              : 'border-gray-300 bg-white text-gray-800 hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-100 dark:hover:bg-gray-800'}`}>
+              <input type="radio" name="greek-nt-source" value={option.id} className="sr-only"
+                checked={source.id === option.id} onChange={() => onGreekSourceChange(option.id)} />
+              {option.name}
+            </label>
+          </span>)}
+        </div>}
         {numbering?.summary && <p className="mt-1 text-xs" data-hebrew-numbering-summary>{numbering.summary}</p>}
         {source.id === 'N1904' && <div className="text-xs mt-1">
           <div>Greek comparison: Nestle 1904 (critical text).</div>
+          {[primaryTranslationId, secondaryTranslationId].filter(id => id !== 'ORIGINAL').map(id => <div key={id}>{translationDisplayAbbr(id)} NT: {getTranslationById(id)?.greekSource}</div>)}
+        </div>}
+        {textusReceptus && <div className="text-xs mt-1">
           {[primaryTranslationId, secondaryTranslationId].filter(id => id !== 'ORIGINAL').map(id => <div key={id}>{translationDisplayAbbr(id)} NT: {getTranslationById(id)?.greekSource}</div>)}
         </div>}
         {separateOriginal && <p className="mt-2">This chapter uses separate columns because the verse numbers have no checked alignment yet. Tap or hold an original word to study it.</p>}
@@ -389,7 +414,8 @@ function ParallelBibleChapter({
           {original && ukrainianReferencesDiffer && <p className="mt-1 text-xs">Both editions keep their own verse numbers. Select a word to see its linked verse in the other column.</p>}
           {showWordLinks && <details className="mt-1 text-xs"><summary className="cursor-pointer">How word links work</summary><p className="mt-1">Linked words share a color and pattern across both columns. Nearby matches favor distinct colors and textures. B&W mode uses underline patterns. Hold a word, or press Shift+Enter, for word study.</p><p className="mt-1">BSB uses Berean’s translation tables and reviewed repairs. KJV uses CrossWire’s published tags with verse-by-verse corrections. LSV, Russian Synodal and {UKRK_DISPLAY_ABBR} use reviewed phrase correspondences. A link can cover several words. Uncolored words are also available in Word Study.</p></details>}
           {selectionMode && showWordLinks && <p className="mt-1 text-xs">Word links pause while selecting verses.</p>}
-        </> : !separateOriginal && <p className="mt-1 text-xs">{hebrew ? 'Tap a Hebrew or Aramaic word, then choose Study word (or hold it), to find its source lemma throughout the Old Testament, including inflected forms. Strong’s identifiers follow OSHB. English phrase links are not installed.' : 'Word links are available in reviewed Greek New Testament passages. Tap a word, then choose Study word (or hold it), for occurrences.'}</p>}
+        </> : textusReceptus ? <p className="mt-1 text-xs" data-word-links-unavailable>Word links are not available for the Textus Receptus yet.</p>
+          : !separateOriginal && <p className="mt-1 text-xs">{hebrew ? 'Tap a Hebrew or Aramaic word, then choose Study word (or hold it), to find its source lemma throughout the Old Testament, including inflected forms. Strong’s identifiers follow OSHB. English phrase links are not installed.' : 'Word links are available in reviewed Greek New Testament passages. Tap a word, then choose Study word (or hold it), for occurrences.'}</p>}
         {linkError && <p role="status" className="mt-2">{linkError} <button className="underline" onClick={() => setLinkRetry(value => value + 1)}>Retry links</button></p>}
         {linksLoading && showWordLinks && <p role="status" className="mt-1 text-xs">Loading word links…</p>}
       </div>}

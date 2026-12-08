@@ -7,8 +7,29 @@ export const HEBREW_SOURCE_URL = 'https://tanach.us/'
 
 export const originalLanguages = {
   id: 'ORIGINAL', abbr: 'Original', name: 'Original languages', language: 'Original languages',
-  description: `Hebrew/Aramaic · ${HEBREW_SOURCE_TITLE}. Greek · Nestle 1904. Source lemma concordances and reviewed translation word links.`,
+  description: `Hebrew/Aramaic · ${HEBREW_SOURCE_TITLE}. Greek · Nestle 1904 or Textus Receptus (Scrivener 1894). Source lemma concordances and reviewed translation word links.`,
   license: `${HEBREW_SOURCE_LICENSE}. Greek text: public domain. Greek morphology: CC0.`, parallelOnly: true,
+}
+
+// The Greek New Testament shown as "Original languages". Nestle 1904 is the
+// default and the only source with reviewed word links; the Textus Receptus
+// is a reading and Word Study choice. Old Testament books are not affected.
+export const NESTLE_1904 = 'N1904'
+export const TEXTUS_RECEPTUS = 'TR1894'
+export const TR_REVISION = '33af6e9361f8db0afd353714d05c75f44e5555b9'
+export const greekNtSources = [
+  { id: NESTLE_1904, name: 'Nestle 1904', file: 'greek-nt-n1904.json' },
+  { id: TEXTUS_RECEPTUS, name: 'Textus Receptus (Scrivener 1894)', file: 'greek-nt-tr.json' },
+]
+const GREEK_SOURCE_KEY = 'heritage-greek-nt-source'
+export function greekNtSource(id) {
+  return greekNtSources.find(source => source.id === id) || greekNtSources[0]
+}
+export function readStoredGreekSource() {
+  try { return greekNtSource(localStorage.getItem(GREEK_SOURCE_KEY)).id } catch { return NESTLE_1904 }
+}
+export function storeGreekSource(id) {
+  try { localStorage.setItem(GREEK_SOURCE_KEY, greekNtSource(id).id) } catch { /* The choice still applies until reload. */ }
 }
 
 const translationLinks = new Map()
@@ -164,14 +185,20 @@ export const hebrewOriginalBooks = {
   "Malachi": "malachi.json"
 }
 
-export function originalSourceForBook(book) {
-  return hebrewOriginalBooks[book] ? {
+export function originalSourceForBook(book, greekSourceId = NESTLE_1904) {
+  if (hebrewOriginalBooks[book]) return {
     id: 'WLC-OSHB', label: `Hebrew / Aramaic · ${HEBREW_SOURCE_EDITION}`,
     title: HEBREW_SOURCE_TITLE,
     url: HEBREW_SOURCE_URL,
     direction: 'rtl',
-  } : { id: 'N1904', label: 'Greek · Nestle 1904', title: 'Nestle 1904 · Biblical Humanities',
-    url: 'https://github.com/biblicalhumanities/Nestle1904/tree/713f28a3b7d4d66132f5aa809fa223fe79762e5d/morph', direction: 'ltr' }
+  }
+  return greekSourceId === TEXTUS_RECEPTUS ? {
+    id: TEXTUS_RECEPTUS, label: 'Greek · TR (Scrivener 1894)', title: 'Textus Receptus (Scrivener 1894) · Maurice A. Robinson',
+    url: `https://github.com/byztxt/greektext-textus-receptus/tree/${TR_REVISION}/parsed`, direction: 'ltr',
+    license: 'Public domain. Accents supplied from Nestle 1904 forms.',
+  } : { id: NESTLE_1904, label: 'Greek · Nestle 1904', title: 'Nestle 1904 · Biblical Humanities',
+    url: 'https://github.com/biblicalhumanities/Nestle1904/tree/713f28a3b7d4d66132f5aa809fa223fe79762e5d/morph', direction: 'ltr',
+    license: 'Greek text: public domain. Morphology: CC0.' }
 }
 export function originalVerseLanguage(verse) {
   return verse?.languages?.map(code => code === 'arc' ? 'Aramaic' : 'Hebrew').join(' / ') || 'Hebrew / Aramaic'

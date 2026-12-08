@@ -4,7 +4,7 @@ import GreekWordForm from './GreekWordForm'
 import { TextualAdditionBracket } from './VerseText'
 import { textualAdditionRanges } from '../data/textualAdditions'
 import { formatHebrewSourceReference } from '../data/hebrewVersification'
-import { greekWordLinkTranslations, HEBREW_SOURCE_LICENSE } from '../data/originalLanguages'
+import { greekWordLinkTranslations, HEBREW_SOURCE_LICENSE, TEXTUS_RECEPTUS } from '../data/originalLanguages'
 import { getTranslationById } from '../data/translations'
 import { NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
 import { UKRK_DISPLAY_ABBR, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
@@ -61,7 +61,13 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
     studyWord(studyTarget).then(value => { if (live) setData(value) }).catch(() => { if (live) setError('Word occurrences could not load. The Bible text is still available.') })
     return () => { live = false }
   }, [studyTarget, retry])
-  const showTranslation = data?.sourceId === 'N1904' || data?.sourceId === 'WLC-OSHB'
+  const textusReceptus = data?.sourceId === TEXTUS_RECEPTUS
+  const showTranslation = data?.sourceId === 'N1904' || data?.sourceId === 'WLC-OSHB' || textusReceptus
+  // Ukrainian wording is offered only beside Nestle 1904, whose reference
+  // checks it uses; elsewhere the occurrences show BSB and say so.
+  useEffect(() => {
+    if (showTranslation && data.sourceId !== 'N1904' && comparisonTranslationId === 'UKRK') setComparisonTranslationId('BSB')
+  }, [showTranslation, data, comparisonTranslationId])
   const hasSourceVerse = word.translationId !== 'UKRK' || word.sourceReferences?.length > 0
   useEffect(() => {
     let live = true
@@ -103,11 +109,12 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
           {data.sourceId === 'N1904' && <option value="UKRK">Ukrainian ({UKRK_DISPLAY_ABBR})</option>}
         </select></label>
         {data.sourceId === 'N1904' && <p className="text-xs mt-2 text-gray-600 dark:text-gray-300">Greek shown: Nestle 1904 (critical text). {comparisonAbbr} NT: {getTranslationById(comparisonTranslationId)?.greekSource}. Differences between textual editions can leave some words without a match.</p>}
-        <p className="text-sm mt-2">{comparisonTranslationId === 'SYNO-W' ? (data.sourceId === 'N1904' ? 'Выделены проверенные соответствия русских и греческих слов. Слова без точного соответствия остаются без выделения.' : 'Синодальный перевод показан для контекста. Точные связи русских слов с еврейским или арамейским оригиналом пока не установлены.') : <>{comparisonAbbr} wording appears with each verse. {data.sourceId === 'WLC-OSHB' ? 'The Hebrew/Aramaic word is highlighted; an exact translated word match is not available.' : <>Highlighted phrases use installed translation links; a phrase may include more than one translated word.{comparisonTranslationId === 'LSV' && ' LSV phrase links are partial.'}</>}</>}</p>
+        {textusReceptus && <p className="text-xs mt-2 text-gray-600 dark:text-gray-300">Greek shown: Textus Receptus (Scrivener 1894), accents supplied from Nestle 1904 forms. {comparisonAbbr} NT: {getTranslationById(comparisonTranslationId)?.greekSource}.</p>}
+        <p className="text-sm mt-2">{comparisonTranslationId === 'SYNO-W' ? (data.sourceId === 'N1904' ? 'Выделены проверенные соответствия русских и греческих слов. Слова без точного соответствия остаются без выделения.' : textusReceptus ? 'Синодальный перевод показан для контекста. Связи русских слов с Textus Receptus пока не установлены.' : 'Синодальный перевод показан для контекста. Точные связи русских слов с еврейским или арамейским оригиналом пока не установлены.') : <>{comparisonAbbr} wording appears with each verse. {data.sourceId === 'WLC-OSHB' ? 'The Hebrew/Aramaic word is highlighted; an exact translated word match is not available.' : textusReceptus ? 'The Greek word is highlighted; word links are not available for the Textus Receptus yet.' : <>Highlighted phrases use installed translation links; a phrase may include more than one translated word.{comparisonTranslationId === 'LSV' && ' LSV phrase links are partial.'}</>}</>}</p>
       </>}
       {data.groups.length > 1 && <div className="flex flex-wrap gap-2 mt-3">{data.groups.map((item, index) => <button key={item.lemma} className="border rounded px-3 py-2" aria-pressed={selected === index} onClick={() => { setSelected(index); setLimit(40) }}>{item.lemma}</button>)}</div>}
       {group && <>
-        <h3 className="font-semibold mt-4">{translationDisplayText(data.sourceId, group.lemma)} {data.sourceId !== 'WLC-OSHB' && group.strongs.map(value => `G${value}`).join(' / ')}{group.language && <span className="ml-2 font-normal text-sm">{group.language === 'arc' ? 'Aramaic' : 'Hebrew'}</span>}</h3>
+        <h3 className="font-semibold mt-4">{translationDisplayText(data.sourceId, group.lemma)} {data.sourceId !== 'WLC-OSHB' && group.strongs.map(value => `G${value}`).filter(label => label !== group.lemma).join(' / ')}{group.language && <span className="ml-2 font-normal text-sm">{group.language === 'arc' ? 'Aramaic' : 'Hebrew'}</span>}</h3>
         <p className="text-sm">{group.results.reduce((count, row) => count + row.count, 0)} occurrences in {group.results.length} verses</p>
         {data.sourceId === 'N1904' && <GreekWordForm word={studyTarget} lemma={group.lemma} defaultLanguage={russian ? 'ru' : 'en'} />}
         {showTranslation && !comparison && !comparisonError && <p role="status" className="text-sm mt-2">Loading {comparisonAbbr} wording…</p>}
@@ -136,7 +143,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
               {translation.status === 'matched' && translation.missingCount > 0 && <p className="text-xs mt-1 text-gray-600 dark:text-gray-300">Some occurrences in this verse have no checked translation match.</p>}
             </div>}
             <p className={`mt-2 ${showTranslation ? 'text-sm text-gray-600 dark:text-gray-300' : ''}`}>
-              {showTranslation && <span className="block text-xs mb-1">{data.sourceId === 'N1904' ? 'Greek · N1904'
+              {showTranslation && <span className="block text-xs mb-1">{data.sourceId === 'N1904' ? 'Greek · N1904' : textusReceptus ? 'Greek · TR 1894'
                 : formatHebrewSourceReference({ sourceRefs: row.sourceRefs, languages: group.language ? [group.language] : undefined }) || 'Hebrew / Aramaic'}</span>}
               <OccurrenceText text={row.text} translationId={data.sourceId} ranges={row.ranges} additions={textualAdditionRanges(
                 data.sourceId, row.book, row.chapter, row.verse, row.text
@@ -146,7 +153,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
         })}</ul>
         {group.results.length > limit && <button className="border rounded px-3 py-2 mt-3" onClick={() => setLimit(value => value + 40)}>Show more</button>}
       </>}
-      {data.kind === 'lemma' && <p className="text-xs mt-4">{data.sourceId === 'WLC-OSHB' ? `${HEBREW_SOURCE_LICENSE}. Original work of the Open Scriptures Hebrew Bible. Source homograph identifiers and Hebrew/Aramaic distinctions are retained. Written readings are indexed and qere alternatives remain separate.` : 'N1904 morphology: Ulrik Sandborg-Petersen, building on Maurice A. Robinson · Biblical Humanities · CC0. BSB word correspondences: Berean translation tables · public domain. Different textual readings remain unlinked.'}</p>}
+      {data.kind === 'lemma' && <p className="text-xs mt-4">{data.sourceId === 'WLC-OSHB' ? `${HEBREW_SOURCE_LICENSE}. Original work of the Open Scriptures Hebrew Bible. Source homograph identifiers and Hebrew/Aramaic distinctions are retained. Written readings are indexed and qere alternatives remain separate.` : textusReceptus ? 'Textus Receptus (Scrivener 1894): Maurice A. Robinson’s tagged text · public domain. Strong’s numbers from Robinson; dictionary forms from the Nestle 1904 lemma list (CC0), or the Strong’s number where Nestle 1904 lacks the word. Accents supplied from Nestle 1904 forms.' : 'N1904 morphology: Ulrik Sandborg-Petersen, building on Maurice A. Robinson · Biblical Humanities · CC0. BSB word correspondences: Berean translation tables · public domain. Different textual readings remain unlinked.'}</p>}
     </>}
   </dialog>
 }

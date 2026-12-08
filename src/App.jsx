@@ -20,6 +20,7 @@ import { useBookmarks } from './hooks/useBookmarks'
 import { useAutomaticSync } from './hooks/useAutomaticSync'
 import { bibleBooks } from './data/bible-books.js'
 import { translations, parallelTranslations, DEFAULT_TRANSLATION, loadTranslation, loadTranslationLayout } from './data/translations'
+import { readStoredGreekSource, storeGreekSource, TEXTUS_RECEPTUS, NESTLE_1904 } from './data/originalLanguages'
 import { authors as initialAuthors, loadCommentaryForBook, getAuthorsForBook, hasAnyCommentary } from './data/authors'
 import { getBookReferenceChoices, parseBibleReference } from './utils/parseBibleReference'
 import { searchBibleVerses, searchBookLibrary, searchCommentaryLibrary } from './utils/librarySearch'
@@ -1115,6 +1116,15 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
   const [parallelBibleData, setParallelBibleData] = useState(null)
   const [parallelVerseLayout, setParallelVerseLayout] = useState(null)
   const [parallelLoading, setParallelLoading] = useState(false)
+  // Greek New Testament text for "Original languages": Nestle 1904 by default.
+  const [greekSourceId, setGreekSourceId] = useState(readStoredGreekSource)
+  const chooseGreekSource = useCallback(id => {
+    setGreekSourceId(id)
+    storeGreekSource(id)
+  }, [])
+  const parallelGreekSource = parallelTranslationId === 'ORIGINAL' ? greekSourceId : null
+  // The source of the loaded text, so the column never labels one edition with another's name.
+  const loadedGreekSource = parallelBibleData?.sources?.[0]?.id === TEXTUS_RECEPTUS ? TEXTUS_RECEPTUS : NESTLE_1904
 
   // Load translation data when translationId changes
   useEffect(() => {
@@ -1185,7 +1195,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
       setParallelLoading(true)
       try {
         const [data, layout] = await Promise.all([
-          loadTranslation(parallelTranslationId, currentBook),
+          loadTranslation(parallelTranslationId, currentBook, { greekSource: parallelGreekSource || undefined }),
           loadTranslationLayout(parallelTranslationId),
         ])
         if (!cancelled) {
@@ -1206,7 +1216,7 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
 
     loadParallel()
     return () => { cancelled = true }
-  }, [parallelMode, parallelTranslationId, currentBook])
+  }, [parallelMode, parallelTranslationId, currentBook, parallelGreekSource])
 
   // Author/Work state
   const [authorsData, setAuthorsData] = useState(initialAuthors)
@@ -2124,6 +2134,8 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
           parallelMode={parallelMode}
           parallelLoading={parallelLoading}
           parallelSecondaryId={parallelTranslationId}
+          greekSourceId={greekSourceId}
+          onGreekSourceChange={chooseGreekSource}
           onParallelEnable={(secondaryId) => {
             if (!secondaryId || secondaryId === translationId) return
             setParallelTranslationId(secondaryId)
@@ -2254,6 +2266,8 @@ function BibleStudyApp({ onReaderReady, verseStacking }) {
                         primaryVerseLayout={bibleVerseLayout}
                         secondaryVerseLayout={parallelVerseLayout}
                         selectionMode={multiSelectMode}
+                        greekSourceId={loadedGreekSource}
+                        onGreekSourceChange={chooseGreekSource}
                       />
                     ) : (
                       <BibleChapter 

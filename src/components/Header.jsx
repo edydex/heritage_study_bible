@@ -3,6 +3,7 @@ import ReaderSettings from './ReaderSettings'
 import ReaderTextSize from './ReaderTextSize'
 import { translations, parallelTranslations } from '../data/translations'
 import { translationDisplayAbbr } from '../utils/translationDisplay'
+import { greekNtSources, NESTLE_1904 } from '../data/originalLanguages'
 import { isNativeAndroid, setNativeReaderChromeHidden } from '../services/androidControls'
 
 const NATIVE_VOLUME_NEXT_EVENT = 'heritage:native-volume-next'
@@ -32,6 +33,8 @@ function Header({
   parallelMode = false,
   parallelLoading = false,
   parallelSecondaryId = null,
+  greekSourceId = NESTLE_1904,
+  onGreekSourceChange,
   onParallelEnable,
   onParallelDisable,
   darkMode = false,
@@ -471,6 +474,20 @@ function Header({
                     )
                   })}
               </div>
+
+              {onGreekSourceChange && translationGroups.find(group => group.language === selectedParallelLanguage)?.entries.some(entry => entry.id === 'ORIGINAL') && (
+                <fieldset className="mt-4 rounded-lg border border-gray-200 dark:border-gray-700 px-4 py-3" data-greek-source-choice>
+                  <legend className="px-1 text-sm font-semibold text-gray-900 dark:text-gray-100">New Testament Greek text</legend>
+                  {greekNtSources.map(option => (
+                    <label key={option.id} className="flex items-center gap-2 py-1 text-sm text-gray-700 dark:text-gray-300 cursor-pointer">
+                      <input type="radio" name="parallel-greek-nt-source" value={option.id} checked={greekSourceId === option.id}
+                        onChange={() => onGreekSourceChange(option.id)} />
+                      {option.name}{option.id === NESTLE_1904 ? ' (default, with word links)' : ''}
+                    </label>
+                  ))}
+                  <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">The Old Testament always shows the Hebrew and Aramaic text.</p>
+                </fieldset>
+              )}
 
               {availableParallelTranslations.length === 0 && (
                 <p className="text-sm text-gray-500 dark:text-gray-400">No secondary translations available.</p>
