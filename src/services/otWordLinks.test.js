@@ -124,16 +124,16 @@ describe('loading Old Testament link files', () => {
   afterEach(() => vi.unstubAllGlobals())
 
   it('accepts the pinned Hebrew edition and rejects a different source', async () => {
-    // Obadiah is still a draft (Jonah and Ruth are the registered pilot).
-    const data = compact('Obadiah')
-    vi.stubGlobal('fetch', vi.fn(async url => ({ ok: true, json: async () => (String(url).endsWith('obadiah.json') ? data : { ...data, book: 'Haggai', provenance: { ...data.provenance, hebrewRevision: 'other' } }) })))
-    const loaded = await loadHebrewWordLinks('Obadiah')
+    // Ezekiel 2 stays a draft for a long time (the reviews start with the short books).
+    const data = compact('Ezekiel')
+    vi.stubGlobal('fetch', vi.fn(async url => ({ ok: true, json: async () => (String(url).endsWith('ezekiel.json') ? data : { ...data, book: 'Daniel', provenance: { ...data.provenance, hebrewRevision: 'other' } }) })))
+    const loaded = await loadHebrewWordLinks('Ezekiel')
     expect(loaded).toEqual(expandCompactWordLinks(data))
-    expect(loaded.verses['1:1'].groups[0]).toMatchObject({ id: 0, method: expect.stringMatching(/^publisher-table-draft/), sourceAnchors: [{ chapter: 1, verse: 1 }] })
-    expect(loaded.verses['1:1'].review).toBeUndefined()
-    expect(fetch).toHaveBeenCalledWith(expect.stringMatching(/data\/original-languages\/bsb-ot-word-links\/obadiah\.json$/))
-    await expect(loadHebrewWordLinks('Haggai')).rejects.toThrow('Word mapping source does not match.')
-    await expect(loadHebrewWordLinks('Obadiah', 'KJV')).rejects.toThrow()
+    expect(loaded.verses['2:1'].groups[0]).toMatchObject({ id: 0, method: expect.stringMatching(/^publisher-table-draft/), sourceAnchors: [{ chapter: 2, verse: 1 }] })
+    expect(loaded.verses['2:1'].review).toBeUndefined()
+    expect(fetch).toHaveBeenCalledWith(expect.stringMatching(/data\/original-languages\/bsb-ot-word-links\/ezekiel\.json$/))
+    await expect(loadHebrewWordLinks('Daniel')).rejects.toThrow('Word mapping source does not match.')
+    await expect(loadHebrewWordLinks('Ezekiel', 'KJV')).rejects.toThrow()
     await expect(loadHebrewWordLinks('John')).rejects.toThrow()
   })
 

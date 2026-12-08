@@ -42,7 +42,7 @@ describe('Old Testament BSB links beside the Hebrew', () => {
   })
 
   it('says per chapter whether its links are reviewed', async () => {
-    // Jonah 1 is a registered pilot chapter; Obadiah 1 is still a draft.
+    // Jonah 1 is a registered pilot chapter; Ezekiel 2 stays a draft for a long time.
     const chapter = (book, number) => {
       const { hebrew: secondary, bsb: primary } = chapterOf(book, number)
       return <ParallelBibleChapter bookName={book} primaryChapter={primary} secondaryChapter={secondary}
@@ -51,7 +51,7 @@ describe('Old Testament BSB links beside the Hebrew', () => {
     }
     const { container, rerender } = render(chapter('Jonah', 1))
     expect(await screen.findByText(OT_WORD_LINKS_REVIEWED_NOTE, {}, LOAD)).toHaveAttribute('data-ot-word-links-note', 'reviewed')
-    rerender(chapter('Obadiah', 1))
+    rerender(chapter('Ezekiel', 2))
     await waitFor(() => expect(container.querySelector('[data-ot-word-links-note]')).toHaveAttribute('data-ot-word-links-note', 'draft'), LOAD)
     expect(screen.getByText(OT_WORD_LINKS_NOTE)).toBeInTheDocument()
   })
