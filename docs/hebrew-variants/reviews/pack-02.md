@@ -57,3 +57,7 @@ No other changes.
 - exod-3-19: ESV moved from followedBy to notedBy. ESV, NIV and NRSVUE all print "unless/except", only ESV with a note, and BSB's note calls "except" the literal Hebrew (pack 09 rule). Now 0 of 5, still masoretic; note rewritten.
 - exod-39-24: NRSVUE moved from followedBy to notedBy. ESV, NIV and NRSVUE all print "fine twisted (twined) linen", only NRSVUE with a note, and NET's note gives "twisted linen" as a sense of the Hebrew word (pack 09 rule). Now 0 of 5, still masoretic; note rewritten.
 No other changes.
+
+## Later correction (2026-12-08)
+
+- lev-14-31: NET moved from not mentioned to following the Greek. Its note at 14:30 calls the Hebrew repetition at the start of 14:31 a probable copying error, and its text leaves the words out. Found in the peer review of pack noted-02. With ESV and NRSVUE that makes 3 of 5, so the variant is now preferred.
