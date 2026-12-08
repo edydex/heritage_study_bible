@@ -8,6 +8,8 @@
 
 ## Done
 
+- Drafted note-only Hebrew variants [batch 19](codex-findings/hebrew-variants-noted/batch-19.md), Psalms 104:35 to Proverbs 8:28. Reviewed 30 verses, drafted 14 records and dropped 16 verses with reasons. Claude’s independent review is pending.
+
 - Drafted note-only Hebrew variants [batch 18](codex-findings/hebrew-variants-noted/batch-18.md), Psalms 7:6 to Psalms 104:4. Reviewed 30 verses, drafted 16 records and dropped 14 verses with reasons. Claude’s independent review is pending.
 
 - Drafted note-only Hebrew variants [batch 17](codex-findings/hebrew-variants-noted/batch-17.md), Job 25:3 to Psalms 4:4. Reviewed 30 verses, drafted 16 records and dropped 16 verses with reasons. Claude’s independent review is pending.
