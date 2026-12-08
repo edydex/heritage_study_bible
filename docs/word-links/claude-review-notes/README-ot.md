@@ -234,7 +234,9 @@ every reviewer handles these the same way.
     or not (rule 24). A proper name is `t`, as in the New Testament (README
     rule 7): "Moab" for the suffix of מִקִּרְבָּהּ (Amos 2:3), "God's" for a
     suffix (Lamentations 3:1). The reverse, a printed noun the BSB renders as a
-    pronoun or a name, stays linked (Ruth 3:16 "[Boaz]" for הָאִישׁ).
+    pronoun or a name, stays linked (Ruth 3:16 "[Boaz]" for הָאִישׁ). A
+    possessive in such a noun with no suffix behind it is still `t` (rule
+    28): "My people" for עֲלֵיהֶם, Zechariah 9:8, links "people" only.
 37. **A copula in a question with הֲלוֹא and no verb** is `t` (rule 14), and
     הֲלוֹא keeps "not" ("Is it not", Micah 1:5; "Are you not", Amos 9:7). Rule
     31's "Will not", "Has not" on הֲלוֹא apply only where the clause has a
