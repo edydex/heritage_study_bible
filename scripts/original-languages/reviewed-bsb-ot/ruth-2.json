@@ -1965,7 +1965,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1976,8 +1976,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "you",
-              "occurrence": 3
+              "text": "you did",
+              "occurrence": 0
             },
             {
               "text": "know",
@@ -2851,7 +2851,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and leave them",
+              "text": "and leave",
               "occurrence": 0
             }
           ]
@@ -2907,6 +2907,11 @@
           "text": "some stalks",
           "occurrence": 0,
           "reason": "Supplied; the table brackets it."
+        },
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "Supplied object; וַעֲזַבְתֶּם has no object suffix."
         }
       ]
     },
@@ -2924,7 +2929,7 @@
               "occurrence": 0
             },
             {
-              "text": "gathered grain",
+              "text": "gathered",
               "occurrence": 0
             }
           ]
@@ -3042,6 +3047,11 @@
           "text": "Ruth",
           "occurrence": 0,
           "reason": "Supplied name; the Hebrew has only the verb."
+        },
+        {
+          "text": "grain",
+          "occurrence": 0,
+          "reason": "Supplied object; וַתְּלַקֵּט has no object."
         }
       ]
     },
@@ -3055,7 +3065,18 @@
           ],
           "targetPhrases": [
             {
-              "text": "She picked up the grain",
+              "text": "She picked up",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "and gave",
               "occurrence": 0
             }
           ]
@@ -3143,17 +3164,6 @@
         },
         {
           "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "and gave it",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             10
           ],
           "targetPhrases": [
@@ -3206,7 +3216,18 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "the grain",
+          "occurrence": 0,
+          "reason": "Supplied object; וַתִּשָּׂא has no object."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "Supplied object; the Hebrew object of וַתִּתֶּן is rendered \"what she had saved\"."
+        }
+      ]
     },
     "2:19": {
       "sourceText": "וַתֹּאמֶר֩ לָ֨הּ חֲמוֹתָ֜הּ אֵיפֹ֨ה לִקַּ֤טְתְּ הַיּוֹם֙ וְאָ֣נָה עָשִׂ֔ית יְהִ֥י מַכִּירֵ֖ךְ בָּר֑וּךְ וַתַּגֵּ֣ד לַחֲמוֹתָ֗הּ אֵ֤ת אֲשֶׁר־עָשְׂתָה֙ עִמּ֔וֹ וַתֹּ֗אמֶר שֵׁ֤ם הָאִישׁ֙ אֲשֶׁ֨ר עָשִׂ֧יתִי עִמּ֛וֹ הַיּ֖וֹם בֹּֽעַז׃",
@@ -3588,7 +3609,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "has not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3598,6 +3619,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "has",
+              "occurrence": 0
+            },
             {
               "text": "withdrawn",
               "occurrence": 0
@@ -3881,7 +3906,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they have finished gathering",
+              "text": "they have finished",
               "occurrence": 0
             }
           ]
@@ -3941,7 +3966,13 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "gathering",
+          "occurrence": 0,
+          "reason": "Supplied verb; the harvest is the object of כִּלּוּ (they have finished)."
+        }
+      ]
     },
     "2:22": {
       "sourceText": "וַתֹּ֥אמֶר נָעֳמִ֖י אֶל־ר֣וּת כַּלָּתָ֑הּ ט֣וֹב בִּתִּ֗י כִּ֤י תֵֽצְאִי֙ עִם־נַ֣עֲרוֹתָ֔יו וְלֹ֥א יִפְגְּעוּ־בָ֖ךְ בְּשָׂדֶ֥ה אַחֵֽר׃",
@@ -4178,7 +4209,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to glean grain",
+              "text": "to glean",
               "occurrence": 0
             }
           ]
@@ -4284,6 +4315,11 @@
           "text": "Ruth",
           "occurrence": 0,
           "reason": "Supplied name; the Hebrew has only the verb."
+        },
+        {
+          "text": "grain",
+          "occurrence": 0,
+          "reason": "Supplied object; לְלַקֵּט has no object."
         }
       ]
     }

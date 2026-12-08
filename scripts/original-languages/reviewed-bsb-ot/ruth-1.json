@@ -1446,7 +1446,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "your dead",
+              "text": "dead",
               "occurrence": 0
             }
           ]
@@ -1464,7 +1464,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "your",
+          "occurrence": 1,
+          "reason": "Supplied possessive; הַמֵּתִים has the article, not a suffix."
+        }
+      ]
     },
     "1:9": {
       "sourceText": "יִתֵּ֤ן יְהוָה֙ לָכֶ֔ם וּמְצֶ֣אןָ מְנוּחָ֔ה אִשָּׁ֖ה בֵּ֣ית אִישָׁ֑הּ וַתִּשַּׁ֣ק לָהֶ֔ן וַתִּשֶּׂ֥אנָה קוֹלָ֖ן וַתִּבְכֶּֽינָה׃",

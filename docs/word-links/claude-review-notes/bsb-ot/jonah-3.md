@@ -40,3 +40,5 @@ Hebrew words newly linked: 8. English moved off a link to `t`: 3. Check: `fromte
 - 3:3: "This time" could instead link to the ו of וַיָּקָם, as "At this" does in 1:15; `t` was chosen because it adds a contrast the ו does not state.
 - 3:7: וּמַיִם ("and water") is joined into "or drink"; BSB does not translate "water" itself.
 - 3:6: "himself" and 3:3 "requiring" are `t` only because Berean brackets them; both could be read as part of the rendering.
+
+2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.

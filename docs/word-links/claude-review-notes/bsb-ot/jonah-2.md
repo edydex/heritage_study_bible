@@ -26,3 +26,5 @@ English verse numbers are used (BSB 2:1–10 = Hebrew 2:2–11).
 
 - 2:8: a reader may expect "His" to link to חַסְדָּם; it is `t` because the Hebrew suffix is "their" and Berean marks "His" as supplied.
 - 2:5: "my#0 life" on נֶפֶשׁ (no suffix) keeps a supplied "my"; left as English style.
+
+2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.

@@ -46,3 +46,5 @@ Hebrew words newly linked: 15; newly unlinked: 1. English moved off a link to `t
 - 4:2: "is" in "is this not" is `t`; it could also be read as part of הֲלוֹא ("is it not?").
 - 4:11: יֶשׁ־בָּהּ ("there is in it") = "has" could take בָּהּ into the link; kept `s` as Berean leaves it without English.
 - 4:5: מִן־ ("from") is joined to "the city"; it could equally sit with "left".
+
+2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.

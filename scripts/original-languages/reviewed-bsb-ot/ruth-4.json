@@ -406,7 +406,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "belonged to our brother",
+              "text": "to our brother",
               "occurrence": 0
             }
           ]
@@ -479,7 +479,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "belonged",
+          "occurrence": 0,
+          "reason": "Supplied verb; the ל of לְאָחִינוּ marks the owner."
+        }
+      ]
     },
     "4:4": {
       "sourceText": "וַאֲנִ֨י אָמַ֜רְתִּי אֶגְלֶ֧ה אָזְנְךָ֣ לֵאמֹ֗ר קְ֠נֵה נֶ֥גֶד הַֽיֹּשְׁבִים֮ וְנֶ֣גֶד זִקְנֵ֣י עַמִּי֒ אִם־תִּגְאַל֙ גְּאָ֔ל וְאִם־לֹ֨א יִגְאַ֜ל הַגִּ֣ידָה לִּ֗י ואדע כִּ֣י אֵ֤ין זוּלָֽתְךָ֙ לִגְא֔וֹל וְאָנֹכִ֖י אַחֲרֶ֑יךָ וַיֹּ֖אמֶר אָנֹכִ֥י אֶגְאָֽל׃",
@@ -546,7 +552,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "you may buy it back",
+              "text": "you may buy",
+              "occurrence": 0
+            },
+            {
+              "text": "back",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "you want to redeem",
               "occurrence": 0
             }
           ]
@@ -613,17 +634,6 @@
           "targetPhrases": [
             {
               "text": "If",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "you want to redeem it",
               "occurrence": 0
             }
           ]
@@ -813,6 +823,16 @@
           "text": "you will not redeem it",
           "occurrence": 0,
           "reason": "Variant place ruth-4-4: BSB follows the Septuagint here, with many Hebrew manuscripts, the Vulgate and the Syriac (\"you will not redeem\")."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "Supplied object; קְנֵה has no suffix."
+        },
+        {
+          "text": "it",
+          "occurrence": 1,
+          "reason": "Supplied object; תִּגְאַל has no suffix."
         }
       ]
     },
@@ -1071,11 +1091,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "redeem it",
+              "text": "redeem",
               "occurrence": 0
             }
           ],
           "note": "Written לגאול; read לִגְאָל (to redeem), which BSB renders."
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "redeem",
+              "occurrence": 1
+            }
+          ]
         },
         {
           "sourceTokens": [
@@ -1168,17 +1199,6 @@
               "occurrence": 1
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            18
-          ],
-          "targetPhrases": [
-            {
-              "text": "redeem it",
-              "occurrence": 1
-            }
-          ]
         }
       ],
       "unmappedSource": [
@@ -1190,7 +1210,18 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "Supplied object; לגאול has no suffix."
+        },
+        {
+          "text": "it",
+          "occurrence": 1,
+          "reason": "Supplied object; לִגְאֹל has no suffix."
+        }
+      ]
     },
     "4:7": {
       "sourceText": "וְזֹאת֩ לְפָנִ֨ים בְּיִשְׂרָאֵ֜ל עַל־הַגְּאוּלָּ֤ה וְעַל־הַתְּמוּרָה֙ לְקַיֵּ֣ם כָּל־דָּבָ֔ר שָׁלַ֥ף אִ֛ישׁ נַעֲל֖וֹ וְנָתַ֣ן לְרֵעֵ֑הוּ וְזֹ֥את הַתְּעוּדָ֖ה בְּיִשְׂרָאֵֽל׃",
@@ -1258,7 +1289,18 @@
           ],
           "targetPhrases": [
             {
-              "text": "or exchange of property",
+              "text": "or exchange",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "and give",
               "occurrence": 0
             }
           ]
@@ -1335,17 +1377,6 @@
         },
         {
           "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "and give it",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             14
           ],
           "targetPhrases": [
@@ -1395,6 +1426,16 @@
           "text": "was",
           "occurrence": 0,
           "reason": "Supplied copula; the Hebrew clause has no verb."
+        },
+        {
+          "text": "of property",
+          "occurrence": 0,
+          "reason": "Supplied noun; הַתְּמוּרָה is \"the exchange\"."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "Supplied object; וְנָתַן has no suffix."
         }
       ]
     },
@@ -1640,7 +1681,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "belonged to Elimelech",
+              "text": "to Elimelech",
               "occurrence": 0
             }
           ]
@@ -1711,6 +1752,11 @@
           "text": "are",
           "occurrence": 0,
           "reason": "Supplied copula; the Hebrew clause has no verb."
+        },
+        {
+          "text": "belonged",
+          "occurrence": 0,
+          "reason": "Supplied verb; the ל of לֶאֱלִימֶלֶךְ marks the owner."
         }
       ]
     },
@@ -1875,7 +1921,7 @@
               "occurrence": 0
             },
             {
-              "text": "will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1885,6 +1931,10 @@
             15
           ],
           "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 0
+            },
             {
               "text": "disappear",
               "occurrence": 0
@@ -2728,7 +2778,34 @@
           ],
           "targetPhrases": [
             {
-              "text": "Blessed",
+              "text": "Blessed be",
+              "occurrence": 0
+            }
+          ],
+          "note": "The \"be\" of the passive goes with the participle בָּרוּךְ."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "has",
+              "occurrence": 0
+            },
+            {
+              "text": "left",
               "occurrence": 0
             }
           ]
@@ -2751,28 +2828,6 @@
           "targetPhrases": [
             {
               "text": "who",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "has not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "left",
               "occurrence": 0
             }
           ]
@@ -2849,13 +2904,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "be",
-          "occurrence": 0,
-          "reason": "Supplied copula; the Hebrew clause has no verb."
-        }
-      ]
+      "unmappedTarget": []
     },
     "4:15": {
       "sourceText": "וְהָ֤יָה לָךְ֙ לְמֵשִׁ֣יב נֶ֔פֶשׁ וּלְכַלְכֵּ֖ל אֶת־שֵׂיבָתֵ֑ךְ כִּ֣י כַלָּתֵ֤ךְ אֲֽשֶׁר־אֲהֵבַ֙תֶךְ֙ יְלָדַ֔תּוּ אֲשֶׁר־הִיא֙ ט֣וֹבָה לָ֔ךְ מִשִּׁבְעָ֖ה בָּנִֽים׃",
@@ -2911,10 +2960,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "and sustain you",
+              "text": "and sustain",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "is",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders הִיא (she) only as the copula \"is\"."
         },
         {
           "sourceTokens": [
@@ -3036,17 +3097,21 @@
         },
         {
           "tokens": [
-            12,
-            13
+            12
           ],
-          "reason": "The second relative \"who she (is)\" (אֲשֶׁר הִיא) has no English of its own; BSB joins the clauses with \"and is\"."
+          "reason": "The second relative אֲשֶׁר (who) has no English of its own; BSB joins the clauses with \"and\"."
         }
       ],
       "unmappedTarget": [
         {
-          "text": "and is",
+          "text": "you",
           "occurrence": 0,
-          "reason": "BSB supplies \"and is\" for the second relative clause, which has no verb."
+          "reason": "Supplied object; the object of וּלְכַלְכֵּל is שֵׂיבָתֵךְ, rendered \"in your old age\"."
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "BSB supplies \"and\" to join the second relative clause; the Hebrew has no conjunction."
         }
       ]
     },

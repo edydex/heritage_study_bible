@@ -50,3 +50,5 @@ All 23 verses checked against the draft from Berean's table. 285 of the 337 draf
 - 2:5: "the foreman" + "his" on לְנַעֲרוֹ הַנִּצָּב is accurate but unusual; a peer may prefer leaving "his harvesters" together.
 - 2:7: "except" for זֶה and "to come" for מִקְרֶהָ (2:3) are loose but kept; no better carrier exists.
 - 2:21 and rule 9: לִי is marked untranslated in the table; I linked it because the table's "my young men" otherwise over-claims.
+
+2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.

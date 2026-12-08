@@ -550,7 +550,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "my life",
+              "text": "life",
               "occurrence": 0
             }
           ]
@@ -612,7 +612,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "my",
+          "occurrence": 0,
+          "reason": "Supplied possessive; נֶפֶשׁ has no suffix."
+        }
+      ]
     },
     "2:6": {
       "sourceText": "לְקִצְבֵ֤י הָרִים֙ יָרַ֔דְתִּי הָאָ֛רֶץ בְּרִחֶ֥יהָ בַעֲדִ֖י לְעוֹלָ֑ם וַתַּ֧עַל מִשַּׁ֛חַת חַיַּ֖י יְהוָ֥ה אֱלֹהָֽי׃",
@@ -668,7 +674,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "barred me in",
+              "text": "barred",
               "occurrence": 0
             }
           ]
@@ -679,10 +685,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "beneath me",
+              "text": "me in",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "בַּעַד \"about, around\": \"its bars [were] about me\" is rendered \"barred me in\"."
         },
         {
           "sourceTokens": [
@@ -752,7 +759,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "beneath me",
+          "occurrence": 0,
+          "reason": "BSB supplies \"beneath me\"; the one \"me\" suffix (of בַעֲדִי) is rendered in \"barred me in\"."
+        }
+      ]
     },
     "2:7": {
       "sourceText": "בְּהִתְעַטֵּ֤ף עָלַי֙ נַפְשִׁ֔י אֶת־יְהוָ֖ה זָכָ֑רְתִּי וַתָּב֤וֹא אֵלֶ֙יךָ֙ תְּפִלָּתִ֔י אֶל־הֵיכַ֖ל קָדְשֶֽׁךָ׃",

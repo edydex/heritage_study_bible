@@ -52,3 +52,5 @@ All 22 verses checked against the draft from Berean's table. 241 of the 288 draf
 - 4:17: the table may have meant the first וַתִּקְרֶאנָה for "named"; I moved it because "and they named him Obed" renders "and they called his name Obed" word for word.
 - 4:6: "Take" for "redeem for yourself, you" is BSB's free rendering; the three words are joined.
 - 4:11: "the elders" + "and" keeps the ו with its word although BSB moves "and" before "all the people".
+
+2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.

@@ -942,7 +942,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the heap of grain",
+              "text": "of the heap",
               "occurrence": 0
             }
           ]
@@ -1013,6 +1013,11 @@
           "text": "Ruth",
           "occurrence": 0,
           "reason": "Supplied name; the Hebrew has only the verb."
+        },
+        {
+          "text": "of grain",
+          "occurrence": 0,
+          "reason": "Supplied noun; הָעֲרֵמָה is \"the heap\"."
         }
       ]
     },
@@ -1096,8 +1101,13 @@
             {
               "text": "lying",
               "occurrence": 0
+            },
+            {
+              "text": "was",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB inverts \"a woman was lying\"; its \"was\" belongs to the participle שֹׁכֶבֶת."
         },
         {
           "sourceTokens": [
@@ -1119,13 +1129,7 @@
           "reason": "וַיְהִי (and it came about) has no English counterpart."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "was",
-          "occurrence": 1,
-          "reason": "Supplied copula; the Hebrew clause has no verb."
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:9": {
       "sourceText": "וַיֹּ֖אמֶר מִי־אָ֑תּ וַתֹּ֗אמֶר אָנֹכִי֙ ר֣וּת אֲמָתֶ֔ךָ וּפָרַשְׂתָּ֤ כְנָפֶ֙ךָ֙ עַל־אֲמָ֣תְךָ֔ כִּ֥י גֹאֵ֖ל אָֽתָּה׃",
@@ -1434,7 +1438,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "because you have not",
+              "text": "because",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1444,6 +1452,10 @@
             11
           ],
           "targetPhrases": [
+            {
+              "text": "you have",
+              "occurrence": 0
+            },
             {
               "text": "run",
               "occurrence": 0
@@ -1954,7 +1966,33 @@
           ],
           "targetPhrases": [
             {
-              "text": "Let him redeem you",
+              "text": "Let him redeem",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "he does",
+              "occurrence": 0
+            },
+            {
+              "text": "want",
               "occurrence": 0
             }
           ]
@@ -1966,32 +2004,6 @@
           "targetPhrases": [
             {
               "text": "But if",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "does not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "he",
-              "occurrence": 1
-            },
-            {
-              "text": "want",
               "occurrence": 0
             }
           ]
@@ -2095,6 +2107,11 @@
           "text": "Now",
           "occurrence": 0,
           "reason": "BSB supplies \"Now\"; שִׁכְבִי has no conjunction."
+        },
+        {
+          "text": "you",
+          "occurrence": 1,
+          "reason": "Supplied object; יִגְאָל has no suffix."
         }
       ]
     },
@@ -2176,7 +2193,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "could recognize her",
+              "text": "could recognize",
               "occurrence": 0
             }
           ]
@@ -2298,6 +2315,11 @@
           "text": "Boaz",
           "occurrence": 0,
           "reason": "Supplied name; the Hebrew has only the verb."
+        },
+        {
+          "text": "her",
+          "occurrence": 0,
+          "reason": "Supplied object; the Hebrew object רֵעֵהוּ is rendered \"else\"."
         }
       ]
     },
@@ -2311,7 +2333,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "And he told her",
+              "text": "And he told",
               "occurrence": 0
             }
           ]
@@ -2466,6 +2488,11 @@
           "text": "measures",
           "occurrence": 0,
           "reason": "Supplied; the table brackets it."
+        },
+        {
+          "text": "her",
+          "occurrence": 0,
+          "reason": "Supplied object; וַיֹּאמֶר has no object."
         }
       ]
     },
@@ -2516,7 +2543,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "asked her",
+              "text": "asked",
               "occurrence": 0
             }
           ]
@@ -2651,6 +2678,11 @@
           "text": "Ruth",
           "occurrence": 1,
           "reason": "Supplied name; the Hebrew has only the verb."
+        },
+        {
+          "text": "her",
+          "occurrence": 1,
+          "reason": "Supplied object; וַתֹּאמֶר has no object."
         }
       ]
     },
@@ -2686,7 +2718,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "measures of barley",
+              "text": "of barley",
               "occurrence": 0
             }
           ]
@@ -2803,7 +2835,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "measures",
+          "occurrence": 0,
+          "reason": "Supplied noun; the Hebrew is \"six of the barley\", as in 3:15."
+        }
+      ]
     },
     "3:18": {
       "sourceText": "וַתֹּ֙אמֶר֙ שְׁבִ֣י בִתִּ֔י עַ֚ד אֲשֶׁ֣ר תֵּֽדְעִ֔ין אֵ֖יךְ יִפֹּ֣ל דָּבָ֑ר כִּ֣י לֹ֤א יִשְׁקֹט֙ הָאִ֔ישׁ כִּֽי־אִם־כִּלָּ֥ה הַדָּבָ֖ר הַיּֽוֹם׃",
@@ -2915,7 +2953,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2925,6 +2963,10 @@
             11
           ],
           "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 0
+            },
             {
               "text": "rest",
               "occurrence": 0

@@ -38,3 +38,5 @@ All 18 verses checked against the draft from Berean's table. 203 of the 227 draf
 
 - 3:15: "shoveled" for וַיָּמָד (he measured out) is BSB's free wording; the link is by action, not by word meaning. A peer may prefer `s`/`t` here.
 - 3:14: "anyone" / "else" / "could recognize her" for אִישׁ / רֵעֵהוּ / יַכִּיר is loose but kept as the table has it.
+
+2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.

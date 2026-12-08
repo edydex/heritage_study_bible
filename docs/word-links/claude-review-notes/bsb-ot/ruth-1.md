@@ -57,3 +57,5 @@ All 22 verses checked against the draft from Berean's table. 233 of the 293 draf
 - 1:16 and rule 9: אֶל־אֲשֶׁר → "wherever" would read better as one group; I kept the table's `s` on אֲשֶׁר.
 - 1:19: "of the city" could instead link to הָעִיר as a word understood again; I kept the table's phrase on the verb.
 - 1:13: the second הֲלָהֵן joined with "Would you refrain" could also be `s` (BSB does not repeat "for them").
+
+2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.
