@@ -216,3 +216,11 @@ every reviewer handles these the same way.
     supplied, like the copula after it: `t` ("they are allied", Nahum 1:12;
     "She is emptied", Nahum 2:10; "He is mighty", Zephaniah 3:17). Before a
     participle, rule 29 applies.
+34. **Supplied verbs and nouns are `t`**, like copulas and objects (rules 14,
+    27): "it amounted" in "it amounted to little" (Haggai 1:9, for לִמְעָט),
+    "it called for" (Malachi 2:5, for the noun מוֹרָא), and "day" in a date
+    where the Hebrew has no יוֹם (Haggai 2:1).
+35. **הוּא, הִיא, הֵמָּה in a clause with no verb.** Where the BSB renders the
+    pronoun only as "is/are", it links to that copula (Malachi 1:7, 1:12;
+    Zephaniah 2:12; Lamentations 1:18). Where the BSB renders it as a pronoun
+    ("he is", Malachi 2:7), it keeps the pronoun and the copula is `t`.
