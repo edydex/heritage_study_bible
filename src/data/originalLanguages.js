@@ -30,6 +30,27 @@ export function loadGreekWordLinks(book, targetId = 'BSB') {
   return translationLinks.get(key)
 }
 
+export const HEBREW_SOURCE_REVISION = '3d15126fb1ef74867fc1434be1942e837932691f'
+export const hebrewWordLinkTranslations = ['BSB']
+export const OT_WORD_LINKS_NOTE = 'Word links for the Old Testament come from Berean’s translation tables and are not yet reviewed.'
+// Old Testament drafts from the publisher's tables, one file per book. They
+// pin the installed Hebrew edition; the exact verse texts are checked per verse.
+export function loadHebrewWordLinks(book, targetId = 'BSB') {
+  if (!hebrewWordLinkTranslations.includes(targetId) || !hebrewOriginalBooks[book]) return Promise.reject(new Error('Word mappings are not installed for this translation.'))
+  const key = `OT:${targetId}:${book}`
+  if (!translationLinks.has(key)) {
+    const request = fetch(`${import.meta.env.BASE_URL}data/original-languages/${targetId.toLowerCase()}-ot-word-links/${hebrewOriginalBooks[book]}`)
+      .then(response => { if (!response.ok) throw new Error('Word mappings could not load.'); return response.json() })
+      .then(data => {
+        if (data.schemaVersion !== 1 || data.sourceId !== 'WLC-OSHB' || data.targetId !== targetId || data.book !== book
+          || data.provenance?.hebrewRevision !== HEBREW_SOURCE_REVISION) throw new Error('Word mapping source does not match.')
+        return data
+      }).catch(error => { translationLinks.delete(key); throw error })
+    translationLinks.set(key, request)
+  }
+  return translationLinks.get(key)
+}
+
 export function visibleVerseText(text) {
   return splitParagraphText(text).segments.map(segment => segment.replace(/\s*\|\|\s*/g, '\n').replace(/<\/?b>/g, '')).join('\n')
 }

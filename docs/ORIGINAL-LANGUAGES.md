@@ -237,6 +237,58 @@ repeated-word and independently reviewed correction examples. Mechanical checks
 and publisher provenance do not establish human review of every interpretation.
 Changing BSB text or the Greek source requires regeneration and review.
 
+## Old Testament BSB word links (draft)
+
+With **BSB** beside **Original languages** in an Old Testament book, Hebrew and
+Aramaic words share colors with their BSB phrases, as in the New Testament. The
+box above the chapter says: “Word links for the Old Testament come from
+Berean’s translation tables and are not yet reviewed.” Every group is marked
+`publisher-table-draft`; none has an assistant or reader review yet.
+
+`scripts/original-languages/build-bsb-ot-links.py` reads the publisher table
+([bsb_tables.tsv](https://bereanbible.com/bsb_tables.tsv), public domain under
+[Berean’s terms](https://berean.bible/terms.htm), SHA-256
+`aa2a9a0f004d015738cd1839c7c56c3be2549e0d4f4537090c2017268c223c60`) and writes
+`public/data/original-languages/bsb-ot-word-links/`. For each verse it:
+
+- aligns the table's Hebrew rows (Hebrew order) with the installed words, split
+  at spaces and after maqqef (דְּבַר־יְהוָ֔ה is two words). Only consonants are
+  compared, because the installed text carries UXLC corrections. A pair must be
+  in every longest common subsequence and have one possible counterpart. Two
+  table habits are then resolved when exactly one explanation fits: a paragraph
+  letter (ס or פ) written after a word, and words joined or split differently
+  (אַחֲרֵי כֵ֔ן / אַחֲרֵיכֵ֔ן). Each such verse is listed under `hebrewDifferences`;
+- links a row only when its whole English phrase appears contiguously in the
+  installed BSB verse. Rows the table leaves untranslated (`-`) or folds into a
+  neighbouring phrase (`. . .`, `vvv`) stay uncolored;
+- aligns Psalm titles but never links them: the installed BSB verse 1 has no title;
+- leaves unlinked the Masoretic words of reviewed variant places
+  (`hebrew-variants.json`) where the BSB prints another witness, and for an
+  addition the anchor word and a neighbour whose phrase carries the bracketed
+  addition. The manifest lists these places.
+
+The reader also drops links into Masoretic words hidden behind a preferred
+variant reading; they return with **Show: Masoretic text**. A linked BSB word
+opens its Hebrew lemma in Word Study. Book files load only when opened.
+
+Of 269,709 table phrases, 267,991 are linked (99.4%). 22,167 of 23,145 BSB
+verses are fully linked, 975 partly; Ezra 10:38, Nehemiah 7:68 (absent from the
+witness) and Ezekiel 40:8 have none. 11 of 305,137 installed words have no table
+counterpart: the five UXLC consonant corrections, a fuller spelling in the table
+(Exodus 36:21), a qere given for the written form (Ezekiel 4:6), and two written
+(ketiv) words the table orders or counts differently (Psalm 21:1, Jeremiah 51:3).
+Most unlinked phrases come from wording or verse-division differences between
+the installed BSB and the table's edition, such as installed “an offering made by
+fire” where the table has “a food offering”.
+
+```sh
+python3 -I scripts/original-languages/build-bsb-ot-links.py /path/to/bsb_tables.tsv
+python3 -m unittest scripts/original-languages/test_bsb_ot_links.py
+node --test tests/ot-word-links.test.mjs
+npx vitest run src/services/otWordLinks.test.js src/components/ParallelBibleChapter.otWordLinks.test.jsx
+npx playwright test e2e/ot-bsb-word-links.spec.js
+```
+
 ## Sources and licensing
 
 - [Nestle 1904 morphology dataset](https://github.com/biblicalhumanities/Nestle1904/tree/713f28a3b7d4d66132f5aa809fa223fe79762e5d/morph),
@@ -622,8 +674,8 @@ percentages, and fully reviewed verses are reported separately. An unresolved
 word is not automatically classified as a witness difference or omitted grammar.
 
 All mappings retain Covenant Press attribution and CC BY-SA 4.0 for the LSV
-adaptation. The Old Testament phrase-mapping phase has not started; it follows
-the reader's New Testament review.
+adaptation. Old Testament mapping has begun with the unreviewed BSB drafts
+described above; their review follows the reader's New Testament review.
 
 ### LSV paragraph source audit
 

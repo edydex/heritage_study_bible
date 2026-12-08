@@ -106,8 +106,17 @@ export function greekOccurrences(data, corpus, lemmaId) {
   return result
 }
 export function hebrewLemmaIds(data, word) {
-  if (word.translationId !== 'ORIGINAL') return []
-  const entry = data.books.find(book => book.name === word.book)?.verses[`${word.chapter}:${word.verse}`]
+  const verses = data.books.find(book => book.name === word.book)?.verses || {}
+  // A translated word linked to Hebrew studies the lemmas of its linked words.
+  if (word.translationId !== 'ORIGINAL') {
+    const anchors = word.studySourceAnchors?.length ? word.studySourceAnchors : word.sourceAnchors || []
+    return [...new Set(anchors.flatMap(anchor => {
+      const entry = verses[`${anchor.chapter}:${anchor.verse}`]
+      if (!entry || (anchor.text != null && entry.text.slice(anchor.startOffset, anchor.endOffset) !== anchor.text)) return []
+      return entry.words.filter(([start, end]) => start < anchor.endOffset && end > anchor.startOffset).flatMap(row => row[2])
+    }))]
+  }
+  const entry = verses[`${word.chapter}:${word.verse}`]
   if (word.word && entry?.text.slice(word.startOffset, word.endOffset) !== word.word) return []
   return [...new Set((entry?.words || []).filter(([start, end]) => start < word.endOffset && end > word.startOffset).flatMap(row => row[2]))]
 }
@@ -137,13 +146,13 @@ export async function sourceVerseWords(word) {
   })
 }
 export async function studyWord(word) {
-  if (word.translationId === 'ORIGINAL' && hebrewOriginalBooks[word.book]) {
+  if (hebrewOriginalBooks[word.book] && (word.translationId === 'ORIGINAL' || word.sourceRange)) {
     const data = await loadHebrewConcordance()
     const ids = hebrewLemmaIds(data, word)
     if (ids.length) return { kind: 'lemma', sourceId: 'WLC-OSHB', scope: `Hebrew / Aramaic Old Testament · ${HEBREW_SOURCE_TITLE}`,
       groups: ids.map(id => ({ ...data.lemmas[id], results: hebrewOccurrences(data, id) })) }
   }
-  if ((word.translationId === 'ORIGINAL' && !hebrewOriginalBooks[word.book]) || word.sourceRange) {
+  if (!hebrewOriginalBooks[word.book] && (word.translationId === 'ORIGINAL' || word.sourceRange)) {
     const [data, corpus] = await Promise.all([loadGreekConcordance(), loadTranslation('ORIGINAL')])
     const ids = greekLemmaIds(data, word)
     if (ids.length) return { kind: 'lemma', sourceId: 'N1904', scope: 'Greek New Testament · Nestle 1904',
