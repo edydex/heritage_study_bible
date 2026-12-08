@@ -1,0 +1,5 @@
+# Acts 25 KJV independent peer review
+
+Accepted candidate SHA-256 `a910e1082e12d0cb602239827f7ee3a5b728d5a042094dafc117a40d98ac11d9`. I independently read all 27 installed KJV and Nestle 1904 verse pairs, checked the repeated occurrence and study head selection, and verified the material witness differences against the pinned CrossWire KJV OSIS at SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`. The exact candidate passes the real compiler 27/27. No previously accepted chapter entries were present.
+
+I checked singular and plural priest offices at 25:2, the numerical expression at 25:6, the separate role of the object of encircling at 25:7, and the judgment or condemnation reading at 25:15. The KJV-only death phrase at 25:16, the added speech introducer at 25:22, and the distinct action forms and explicit object at 25:25 match the raw evidence. The four requested refinements at 25:2, 15, 17 and 26 are present in the exact final revision. No pending corrections.

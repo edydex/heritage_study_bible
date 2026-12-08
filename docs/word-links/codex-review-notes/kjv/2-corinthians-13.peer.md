@@ -1,0 +1,5 @@
+# 2 Corinthians 13 KJV independent peer review
+
+Accepted SHA-256 `6c94915b1994715e277938ef2d0646f43629c08509ed78c6a56de29780b420ae`. I independently compared all 14 installed Nestle 1904 and KJV verse pairs and checked the different witness readings against pinned CrossWire KJV OSIS SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`. The exact candidate passed the real compiler 14/14.
+
+The accepted 13:12–14 objects are byte-identical, including the reciprocal cross-verse selectors where Nestle 13:12 supplies KJV 13:13 and Nestle 13:13 supplies KJV 13:14. I checked the additional writing predicate and exact recipients at 13:2, the concession at 13:4, the supplied copula at 13:5, and the singular versus plural distinction at 13:7. The final 13:2 revision gives the recipient role to the article and the prior sin predicate to the participle. The final 13:7 revision leaves the supplied `is` separate and anchors `honest` to the actual Greek adjective. The second connective in 13:9 has an explicit source explanation. No pending corrections.

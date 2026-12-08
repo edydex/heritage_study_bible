@@ -1,0 +1,5 @@
+# Acts 20 KJV independent peer review
+
+Accepted candidate SHA-256 `0437645bcc3387b880151b936ffe4025a04af39a2b48b380d8ecf5200b0a0d11`. I independently read the installed Greek and KJV for all 38 verses, checked the 38 groups of verse records for exact scope and repeated occurrences, and confirmed the substantive witness differences with the pinned CrossWire KJV OSIS at SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`. The real compiler accepted 38 of 38. There are no previously reviewed Acts 20 verse records to preserve.
+
+The public readings agree with the annotated differences in the two Asian expressions at 20:4, the first-person gathering and the KJV's different subjects in 20:7–8, the Trogyllium stop at 20:15, the repeated witness and waiting roles at 20:23, the separate KJV counting predicate and joy phrase at 20:24, the kingdom genitive at 20:25, and the Lord/God and addressee differences at 20:32. I confirmed each of the six requested precision changes at 20:9, 11, 23, 32, 34 and 36 in this exact final object. No pending corrections.

@@ -2,11 +2,73 @@
 
 ## Claimed now
 
+- **KJV New Testament review complete.** All 27 books and 260 chapters have independent word-by-word review coverage. Of 7,957 displayed verses, 7,942 have links to the installed Nestle 1904 text and 15 have explicitly recorded gaps because the wording is absent from that witness. The verifier also accounts for three Greek-only entries, for 7,960 reviewed records in total.
 - **UKRK-R New Testament: complete review coverage.** All 27 books and 260 chapters are independently reviewed; 7,955 of 7,955 displayed verses are accounted for, with 7,940 linked to actual Nestle 1904 words. Fifteen displayed verses are absent from that Greek edition, and four source-only entries are independently accounted for, giving the verifier total of 7,959/7,959. This is not a claim that every word has a one-to-one equivalent: 124,989 of 132,423 native tokens have a link, with explicit reasons for the remaining 7,434.
 - The bracket registry contains 683 exact retained-text ranges in 629 verse references, with zero overlaps between brackets and linked target words. Existing Ukrainian wording is unchanged. No Old Testament word-link work in this batch.
 
 ## Done
 
+- Completed the KJV New Testament word-by-word review with 47 newly reviewed verses in Revelation 21–22. Kept the distinct wash-robes and do-commandments phrases in 22:14 and tree and book readings in 22:19. Preserved the 2,025 KJV reviews and three Greek-only entries accepted at the start of this pass.
+
+- Added 98 independently reviewed KJV verses in Revelation 16–20. The KJV kings clause in 17:10 uses the actual Greek tokens in 17:9. Checked the distinct title at 16:5, the names and groups in the fall of Babylon, and the throne and God readings and second-death wording in chapter 20.
+
+- Added 113 independently reviewed KJV verses in Revelation 9–15. The review retains different numerical expressions in 9:16, distinct speakers in 10:11, and the established Greek 12:18 and KJV 13:1 links. Checked expressions for the beasts, their names and marks, the harvest, and the separate title of King at 15:3.
+
+- Added 123 independently reviewed KJV verses in Revelation 2–8. Kept the receiving phrase in KJV 2:27 attached to its written Greek position at 2:28. Checked the varying pronouns and readings in 5:9–10, the distinct tribe names and numbers in chapter 7, and the separate eagle and angel readings at 8:13.
+
+- Added 142 independently reviewed KJV verses in 2 Corinthians 8–13 and Revelation 1, completing 2 Corinthians. The equality phrase in KJV 8:14 points to its actual Greek occurrence in 8:13, and the casting-down phrase in KJV 10:5 points to Greek 10:4. Preserved the earlier Greek and KJV reference differences at the end of 2 Corinthians. Checked the distinct release and washing and kingdom and kings readings at Revelation 1:5–6.
+
+- Added 107 independently reviewed KJV verses in 2 Corinthians 2–7 and kept the earlier review of 7:12. Checked the three KJV forgiveness phrases in 2:10 against the two written Greek actions, the distinct readings in 3:14, and the differing participants in 6:16.
+
+- Added 257 independently reviewed KJV verses in 1 Corinthians 10–16 and 2 Corinthians 1. Checked the distinct parts of the supper account, the moved occurrences in the resurrection chapter, and the different witness expressions about affliction, deliverance and the promises. The English postscript to 1 Corinthians remains visible without an invented Greek anchor.
+
+- Added 173 independently reviewed KJV verses in 1 Corinthians 2–9. Checked the two distinct conscience references in 8:7, the order of the two eating conditions in 8:8, and the names and questions that change order in chapters 3 and 9. The added KJV phrases in 5:7, 6:20 and 7:39 have no invented Greek anchors.
+
+- Added 205 independently reviewed KJV verses in Romans 10–16 and 1 Corinthians 1, completing Romans. Checked the two separate expressions for the proclamation in Romans 10, the different witness phrases in Romans 11 and 14, and distinct named greetings in Romans 16. The printed end of Romans and the existing witness absence at 16:24 are preserved.
+
+- Added 170 independently reviewed KJV verses in Romans 3 and 5–9, completing the first nine chapters. Kept the existing original-language anchors in Romans 3. Checked the two statements that cross the printed verse boundary in Romans 7:9–10 and 9:11–12, the separate original source readings in Romans 8, and the different witness wording in Romans 5.
+
+- Added 188 independently reviewed KJV verses in Acts 26–28 and Romans 1, 2 and 4. Completed Acts, preserving the existing omission at Acts 28:29. The review tracks the speakers and language of the speeches, the shipwreck roles and references, and the separate Greek and KJV readings of Romans 4:19. The two previously accepted Romans 1 verse-boundary links remain intact.
+
+- Added 157 independently reviewed KJV verses in Acts 21–25. Checked the changed witness forms in Paul’s accounts, the repeated officials and source gaps in the trial, and the repeated Caesarea and Caesar anchors. The description of the accusers at KJV Acts 24:18 points to the words written in Greek 24:19. The previous Acts 24:7 and 25:10 reviews are preserved.
+
+- Added 219 independently reviewed KJV verses in Acts 15–20. Kept the letter and closing departure in Acts 15, the different witness subjects and titles in Acts 16–18, and the separate departure and conversation anchors in Acts 19–20. The already reviewed Acts 19:40–41 retain the dismissal at its physical Greek position in 19:40.
+
+- Added 226 independently reviewed KJV verses in Acts 9–14. Acts 9:28–29 and Acts 13:32–33 and 13:38–39 resolve to their actual Greek positions. The review distinguishes the command and reply in Acts 10, the two Cornelius accounts, and the changes in speaker and destination in Acts 14.
+
+- Added 290 independently reviewed KJV verses in Acts 1–8. The review keeps the reciprocal references in Acts 1:21–22, the hearers in Acts 2:10–11, the refreshing phrase in Acts 3:19–20, and both the gathering and location in Acts 4:5–6 on their physical Greek tokens. It also preserves the prior witness-absence review at Acts 8:37.
+
+- Completed the KJV New Testament review of John with 224 independently reviewed verses in chapters 15–21. The review distinguishes the gifted name from the people in John 17, keeps the first print and second place in John 20:25 separate, and verifies each repeated question in John 21.
+
+- Added 257 independently reviewed verses in John 9–14. The distinct titles remain separate at John 9:35, the two instances of hearing and speaking keep their own anchors, and the separate dipping actions in John 13 use their physical positions. The additional KJV and Greek verbs at John 14:16 remain individually accounted for.
+
+- Added 284 independently reviewed verses in John 4–8. The review distinguishes the repeated water and spring expressions in John 4, the pool and place-name wording in John 5, and the distribution and giving actions in John 6. John 8:38 keeps the first seeing phrase paired and the second seeing and hearing phrases separate.
+
+- Completed the KJV review of Luke and added John 1–3, for 291 new independently reviewed verses. Luke 22:66 and 24:46 keep their actual Greek speech phrases in 22:67 and 24:45 respectively. John 1:18 leaves the distinct God and Son witness readings unpaired, and John 3:8 distinguishes the wind and Spirit occurrences.
+
+- Added 275 independently reviewed KJV verses in Luke 15–21. The review keeps the repeated life and loss predicates in Luke 15, the separate speakers and recipients in Luke 20, and the future and passive constructions in Luke 21 at their written positions. The already reviewed Luke 17:36 remains intact.
+
+- Added 225 independently reviewed KJV verses in Luke 10–14. Checked the two first-person roles in Luke 10:35, the longer KJV prayer and illustration wording in Luke 11, and the distinct noun and title readings in Luke 13–14.
+
+- Added 256 independently reviewed KJV verses in Luke 5–9. The hearing and healing clause crosses from Greek 6:18 to KJV 6:17, and the calling clause crosses from Greek 7:18 to KJV 7:19. The review keeps both place-name variants in Luke 8 and the additional wording in Luke 9:54–56 explicit.
+
+- Added 213 independently reviewed KJV verses in Luke 1–4. The granting phrase at KJV 1:74 keeps its physical Greek anchors at the end of 1:73. The genealogy keeps the distinct names in Luke 3 with source notes. The KJV wording for the healing clause in Luke 4:18 and Galilee in 4:44 remains explicitly unpaired from the different installed Greek readings.
+
+- Completed the independent word-level review of Mark. Mark 12–16 add 219 reviewed KJV verses. The two occurrences of “give” at Mark 12:15 point to distinct physical verbs in Greek 12:14. Mark 16 links the displayed long ending and preserves the separate Greek-only short ending review.
+
+- Added 261 independently reviewed KJV verses in Mark 6–11. Preserved the previously reviewed records in Mark 7, 9, 10 and 11. KJV 6:27 links seven words to their physical Greek tokens at the beginning of 6:28. “Adulteries” and “thefts” in Mark 7:21–22 keep the reciprocal witness order and exact source anchors.
+
+- Added 112 independently reviewed verses in Mark 2, 4 and 5. The review preserves the different names of the region’s inhabitants in 5:1 and links the mountains and tombs to their respective words in 5:5, where the Greek and KJV reverse their order.
+
+- Completed the independent word-level review of all 1,071 displayed KJV verses in Matthew. This batch adds 218 reviewed verses in Matthew 26–27 and Mark 1 and 3. Mark 3:19 keeps the actual Greek house-arrival anchors in 3:20, with the difference in subject number documented. Confirmed the new anchor in the browser. The five-edition verifier and all 15 targeted Chromium tests passed.
+- Added 155 independently reviewed verses in Matthew 23–25 and 28. Preserved the existing Matthew 23:14 review. In Matthew 28 the KJV “teach” and BSB “make disciples” follow the actual disciple-making verb in 28:19, distinct from the teaching participle in 28:20. Verified the cross-translation highlight in Chromium.
+- Added 172 independently reviewed verses in Matthew 14, 17, 19, 20 and 22. Preserved Matthew 17:21. The browser verified that KJV 17:14 points to the actual speech participle in Greek 17:15. Matthew 20 keeps the departure at the physical Greek 20:5 positions. Matthew 22 separates the two Caesar cases and leaves the footstool wording unpaired from the distinct Greek reading.
+- Added 205 independently reviewed verses in Matthew 13, 15, 16, 18 and 21. Matthew 18:11 is preserved. In Matthew 21:29–31, both witnesses keep their own ordering of the sons' responses. The browser verified the shared reporting verb and the absence of a link between the different actions.
+- Matthew 12 passed independent semantic review for all 50 verses. Browser testing confirmed that KJV and BSB highlight the first “blind” at 12:22 together. The second KJV occurrence has no Greek counterpart in the installed edition and stays unpaired.
+- 2026-12-04. Closed the KJV verse-level gaps across all 27 books. Of 7,957 displayed verses, 7,942 have links and 15 are explicitly unpaired because their wording is absent from the installed Greek. The corpus check also accounts for three Greek-only reference rows. Repaired Romans 1:9–10 and 3:25–26, Acts 19:40–41, and Revelation 12:18/13:1 with physical Greek anchors. The KJV and Greek text files keep their published wording.
+- Matthew 4–11 passed author and independent semantic review. Preserved the earlier Matthew 7:29 review. The two printed participants in Matthew 9:10 now link within their respective clauses, and Romans 1:3 points to the closing title in Greek 1:4. With the boundary repairs, this adds 303 displayed verses and two Greek-only records to the previous checkpoint. The reader credits CrossWire for the publisher-derived KJV links alongside the verse-by-verse corrections.
+- Compared publisher and parallel-translation links against existing KJV reviews to identify useful review evidence. Even on verses with identical normalized witnesses and English wording, the publisher could assign a repeated word to the wrong occurrence. Agreement between BSB and LSV narrowed the candidates for missing KJV links, with exceptions in the backtest. KJV review counts include only separately reviewed verse records.
+- 2026-12-03. Started the assigned KJV New Testament review with Matthew 1–3. Separate semantic reviewers checked all 65 verses against the displayed KJV and Nestle 1904. Added 63 reviewed verses and preserved the links and gap notes in the two already accepted verses. KJV review coverage is 1,723 of 7,944 entries. The publisher-derived links still cover all 27 books. Matthew 2:18 keeps the KJV's extra “lamentation” unpaired, and Matthew 3:14 treats the explicit name “John” as a witness difference.
 - The Parallel Bible now shows Hebrew Psalm titles in verse 0, explains differing chapter numbering from the installed source references, and keeps original references on the verse-number tooltip and in Word Study. The localized Psalm headers show Synodal or Ukrainian chapter numbers. The installed Hebrew files already provide the title text and its Word Study anchors.
 - 2026-12-03. Integrated the exact SYNO-W update `17ed40ad` and the Hebrew UXLC, variant and BSB-footnote batch `358e1cac` on PR #59. The reader now credits UXLC 2.6 and OSHB, places Hebrew variant controls at the reviewed source words, and shows BSB notes at the supplied offsets or verse ends. The existing Psalm superscriptions carry the 36 title notes.
 - Reproduced all 1,242 OSHB anchor coordinates from the pinned OSHB XML and checked them against the installed Hebrew text and concordance. Reviewed Hebrew variants, note-only references, preferred-reading counts, and BSB note offsets pass integrity tests. To rebuild the reader's anchor index with the pinned source checkout, run `python3 -B scripts/buildHebrewVariantAnchors.py --oshb /path/to/morphhb`.
@@ -94,10 +156,12 @@
 
 - The Russian textual-addition data file is `src/data/synodalTextAdditions.json`. `src/data/textualAdditions.js` reads it and remains Codex-owned display code.
 - The existing Romans Berean data file is `public/data/original-languages/romans-bsb-links.json`.
-- `docs/KJV-WORD-LINKS.md` may document the BSB work while KJV link data is parked.
+- The KJV review assignment now belongs to Codex. The shared verifier still marks the KJV paths as parked. Please update the ownership mapping and agreement on your branch.
+- The KJV draft helper can report word-for-word Greek agreement when the publisher's TR differs from the installed Nestle 1904. Matthew 3:14 shows the problem. CrossWire has an explicit name in this verse and the installed Greek uses a substantive article. Please check actual witness tokens before emitting the agreement note.
 
 ## Requests
 
+- Please base the KJV checker denominator on installed target verse references plus source-only rows. Its previous total of 7,944 depended on the link manifest and omitted some displayed verses without links. The installed KJV contains 7,957 displayed verses and the current review accounts for three Greek-only rows separately.
 - Please verify the existing `Ps.12.6=Ps.13.5-Ps.12.6` entry in `scripts/bible-sources/Synodal.properties`. The English range crosses Psalm numbers in reverse. The chapter header follows the established Psalm numbering, independently of this verse-level entry.
 - Please record the corrected Synodal file path in `AGREEMENT.md` on your branch.
 - Please keep the five-edition verifier's generated files in temporary output directories. A normal `build-lsv-links.py` run replaces BSB output as well as LSV output.

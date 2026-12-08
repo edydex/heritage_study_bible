@@ -1,0 +1,9 @@
+# Matthew 8 KJV author review
+
+I compared the 34 verses in the installed KJV with the written tokens in the installed Nestle 1904 Greek and the pinned CrossWire KJV 3.1 positional markup, SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`.
+
+- In 8:1–10 the Greek participles and finite verbs retain their own positions, including the future verb of healing in 8:7. I separated KJV wording that names Jesus explicitly in 8:3, 5 and 7. The note in 8:10 records the differing Greek constructions for the negative statement and explains the separate English emphasis from the KJV Greek witness.
+- In 8:11–22 I separated the written possessives from those supplied contextually or present only in the KJV Greek witness. In 8:15 the Greek dative singular and the KJV “unto them” remain explicitly unpaired. In 8:18 the actual crowd noun is linked and the separate KJV adjective “great” is explained. The two English occurrences of “have” in 8:20 point to the single written verb shared by foxes and birds.
+- In 8:23–34 I checked repeated clauses, recipients and negations individually. The named subject and the object of “save” in 8:25 are explicit KJV witness gaps. The demonyms in 8:28 remain unpaired. The Greek idiom in 8:29 does not contain the supplied English verbs or the added vocative “Jesus.” In 8:31 the permissions and departure wording are differentiated from the distinct N1904 sending command. In 8:32 I matched the first “swine” and the second “herd” to their actual local nouns, accounting for the additional wording separately.
+
+The compiler checked all 34 verses for exact offsets and complete accounting. The chapter has 502 groups, 50 Word Study selectors, 54 explained source tokens and 40 explained target spans. SHA-256 `3e65908493b003fa67be6125115c4dcb5f752ad8a17f1d1ea12fe3e33a537e7c`. Independent semantic review is separate.

@@ -1,0 +1,5 @@
+# Mark 12 KJV independent peer review
+
+Accepted at SHA-256 `7ddf4be15b2ed8c480a804fb41c68729acc9cc5826e54f03508ba396c30c67f9`. I independently checked all 44 displayed KJV verses against the installed Nestle 1904 and the pinned CrossWire positional annotations (`4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`). The repository compiler passed all 44 and there was no earlier approved verse object to preserve.
+
+I checked in particular the servants’ distinct actions, the KJV-specific statements in the question about the brothers, the invocation of divine titles, the petitions in the psalm quotation, and the repeated temple and treasury references. The same payment question is physically in English 12:15 and N1904 12:14. I checked the exact reciprocal move and verb repetitions in the corresponding rows. The last refinements give the second casting expression and its quantity separate anchors in 12:41, and pair the lexical widow noun directly while explicitly accounting for the untranslated article and independent demonstrative in 12:43.

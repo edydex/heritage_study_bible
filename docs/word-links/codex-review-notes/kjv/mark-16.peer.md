@@ -1,0 +1,5 @@
+# Mark 16 KJV independent peer review
+
+Accepted at SHA-256 `c816011328089920cedc99bb3310a8f0095c02884c86615b5f032e9c0ec607b4`. I independently compared all 20 displayed verses with the installed Nestle 1904 and the pinned CrossWire KJV Greek annotations (`4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`). The repository compiler passed all 21 accounting entries. I verified the supplementary source-only ending at 16:99 remains byte-identical and the exact bracket boundaries of the longer ending remain in 16:9 and 16:20.
+
+I checked the two Mary expressions, the first-day idiom, the repeated locations, the KJV speed word and changed syntax of the fear response at 16:8, the exact references in both endings, the subjunctive versus future difference at 16:18, the added name in N1904 at 16:19 and the KJV final affirmation. The final 16:8 groups the Greek conjunction and negatives for clause alignment while giving distinct exact study selectors to the dative person addressed and the accusative content spoken. I rechecked the exact selectors and the final packet after revision.

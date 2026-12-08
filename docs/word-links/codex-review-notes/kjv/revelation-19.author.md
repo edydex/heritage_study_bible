@@ -1,0 +1,7 @@
+# Revelation 19 KJV word-by-word author review
+
+Frozen candidate SHA-256 `460c0be7c772813e3fa82a96d4e38d139f543a231e0fa86053b2047900e9779b`. Reviewed all 21 displayed verses against installed Nestle 1904 and pinned CrossWire KJV OSIS (SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`), including raw positional evidence for witness and phrase-order differences. Both real compiler stages pass 21/21. No previously accepted records in the draft.
+
+- Checked the additional honour and Lord title in 19:1, distinct acclaim elements, missing comparison and displaced modifier, separate descriptions of the three voices in 19:6, and the reversed linen adjectives in 19:8. Unlike Revelation 14:11, the pinned 19:3 witness does not print a Greek conjunction in the duration phrase, so English and is supplied.
+- Explicitly separated the implied action in the prohibition at 19:10, the added comparison marker and supplied copulas at 19:12, and the relative phrase at 19:14. Both Greek witnesses have wine at 19:15. The displayed KJV does not name it there, though its annotation attaches the wine phrase to English fierceness. The KJV conjunction before wrath is a separate pinned source difference.
+- The two distinct modifiers for great describe the supper in the installed source and God in the KJV witness at 19:17. The last capture keeps the two separate people, correct horse and beast referents, and notes the change of Greek agreement for burning. English's repeated sword noun in 19:21 has an explicit gap.

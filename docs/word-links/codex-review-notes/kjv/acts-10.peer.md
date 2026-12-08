@@ -1,0 +1,8 @@
+# Acts 10 KJV independent semantic review
+
+Accepted frozen SHA-256 `82e5d949f85d9158cb11c8235337383931d22d251b0c8960f9a9e3c0bd6b4a6c`. I independently read all 48 verses in the installed Nestle 1904 and displayed KJV and checked exact Greek witness positions in pinned CrossWire KJV OSIS (SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`). The final real compiler validates all 48 verses. The chapter contains no preaccepted objects.
+
+- Verses 1–16. Checked the named persons, address and chronology. The extra speech in 10:6, altered vision and attachment for the corners, added beast class, alternate conjunction on the purity terms, and immediacy versus recurrence all have local evidence.
+- Verses 17–32. Checked the inquiry, the two and three readings, extra sender and addressee names, Greek rising versus named subject, entering verb number, repeated Cornelius and Peter roles, supplied coordination, fasting versus the actual praying predicate, and the separate later extra speech promise.
+- Verses 33–48. Checked the two distinct God occurrences and alternative final title, publication and beginning semantics, the sender underlying the anointing narrative, the shared place preposition, visibility construction, witness selection, lack of an independent water article and the final baptism naming difference.
+- Final delta. Only 10:13, 10:30, 10:37 and 10:47 changed. Existential there remains supplied. The KJV witness's additional hour noun now has an explicit gap. The source and target attachment of beginning is stated alongside the actual publication participle. Water reaches the noun alone, with the omitted article accounted for separately.

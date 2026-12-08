@@ -1,0 +1,9 @@
+# Matthew 15 KJV author review
+
+I compared the displayed KJV with the installed Nestle 1904 Greek in all 39 verses and checked witness differences against the pinned CrossWire KJV OSIS, SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`.
+
+- In 15:1–10 I kept the roles of scribes and Pharisees distinct despite their different order. The actual saying verb anchors “saying” in 15:4. The additional command verb and possessive remain explicitly unpaired. Matthew 15:6 records the divergent nouns for “word” and “commandment,” and distinguishes emphatic negation from the supplied English outcome. The added mouth clause in 15:8 has no N1904 anchor. The separate lip and heart phrases retain their own links.
+- In 15:11–21 I checked the paired defilement clauses and their repeat words, the subjects of the questions and responses, and each of the blind descriptions. The witness notes account for the additional KJV possessive in 15:12, the demonstrative in 15:15, and the difference between the actual Greek simple negative and the additional time in “not … yet” in 15:17.
+- In 15:22–39 I checked the woman's three speech episodes, the article subjects, sequential feeding actions, and repeated recipients. The extra person addressed in the KJV of 15:22 and the possessive additions in 15:33 and 15:36 remain explicit. The written Greek pronoun at Jesus’ feet in 15:30 has the same possessive role as the name in the KJV. The nouns Magadan and Magdala remain unpaired in 15:39.
+
+The compiler checked all 39 verses for complete accounting against the installed text. The review contains 521 groups, 48 Word Study selectors, 60 explained source tokens and 47 explained target spans. Candidate SHA-256 `14481dc3e4e60017f55b6078c594f0cb4b7e5061e5278244b059741610019e4b`. Independent semantic review is separate.

@@ -1,0 +1,7 @@
+# John 7 KJV author review
+
+I compared all 53 installed KJV verses with the displayed Nestle 1904 Greek and the pinned CrossWire KJV positional evidence at SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`. No previously accepted John 7 verse objects were present.
+
+The two feast phrases in 7:8 have distinct demonstrative evidence. Both witnesses have “not yet” in that verse. The feast destination belongs to different participants in 7:10 and is explained on each side. The exact source words and the distinct KJV wording or gaps are accounted for in the extra “and said” in 7:20, the intensified title in 7:26, the added comparison demonstrative in 7:31, and the reversed Pharisee and chief-priest subjects in 7:32. The Greek and English Spirit clauses in 7:39, the number of words heard in 7:40, the second speaking verb in 7:46, and the timing of Nicodemus’s earlier visit in 7:50 have separate source notes. The Greek question marker at 7:41 is distinguished from the English auxiliary, and the prior-hearing condition in 7:51 uses the actual Greek conditional and temporal words. The quoted repetitions and repeated names retain independent selectors.
+
+The chapter compiler passed 53/53, with 741 groups, 63 Word Study selectors, 77 explained Greek tokens and 28 explained English spans. Frozen SHA-256 `f9ec8bcc0b2dc16b12992d807993d4e53520b650ecf0fc1c6db48e4eeeaf7e3a`. Independent semantic review is separate.

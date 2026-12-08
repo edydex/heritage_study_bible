@@ -1,0 +1,5 @@
+# Mark 4 KJV independent peer review
+
+Accepted at SHA-256 `ac5a7aafea38f5ff56b26e403244d4b37fec0e55ae695d62b05d8f4e3191168d`. I compared all 41 installed KJV verses with displayed Nestle 1904 Greek, including individual occurrence selectors and the pinned CrossWire KJV positional annotations (`4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`). The repository compiler passed all 41 with 632 alignment groups. No previously accepted KJV chapter entry required preservation.
+
+I verified separately the KJV wording for the birds at 4:4, the different distribution expressions at 4:8 and 4:20, explicit acts of knowing and forgiveness wording at 4:11–12, hearts at 4:15, hearing addressees at 4:24 and the descriptor of the ships at 4:36. At 4:37 the KJV pronoun remains aligned with the actual repeated Greek ship noun in the same clause role. The author revision groups the predicate and copula for the temporal expression at 4:17 and accounts for the demonstratives separately at 4:18 because the two texts place them in different clauses. I rechecked these changes against both readings and the final file.

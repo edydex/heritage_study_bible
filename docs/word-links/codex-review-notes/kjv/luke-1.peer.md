@@ -1,0 +1,5 @@
+# Luke 1 KJV independent peer review
+
+Accepted at SHA-256 `f6aae1b7ed77d17a11c90d14251adc64a705efc1c668122a1a6d714cfc4b1d6a`. I independently checked all 80 displayed KJV verses against installed Nestle 1904 and the pinned CrossWire KJV positional evidence (`4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`). The real compiler passed all 80 verses. I verified the previously approved 1:50 verse object remains byte-identical, and checked the three reciprocal anchors into KJV 1:74 from installed Greek 1:73.
+
+I checked the specific announcements and variant wording in 1:28–29 and 1:35, the two blessings in 1:42, the absent mercy possessive in 1:54, the one shared Greek predicate for mouth and tongue in 1:64, and the changed visitation tense in 1:78. The final refinements preserve whole periphrastic predicates at 1:10 and 1:20 and keep the genuine grammatical difference at 1:37 explicit, where the installed Greek preposition takes a genitive of source while the KJV reading uses a dative relationship. I checked these changes individually in the exact final packet.

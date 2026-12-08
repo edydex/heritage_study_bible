@@ -1,0 +1,10 @@
+# Matthew 21 KJV independent peer review
+
+Accepted for registration on SHA-256 `e968915891b7c8a215e975bb3192cba6f98c511ae8c37c02a29fbc7e71a27947`. I checked all 46 verses against the installed Nestle 1904 and displayed KJV and independently inspected CrossWire's positional evidence at SHA-256 `4bcbfe45722fca396adbeac9c81025bbb173cb1e30296da90864f0400cb0e3f5`. The compiler verified all 46 verse pairs with no problems. There was no previously registered chapter entry to preserve.
+
+- In 21:1–16 I checked the repeated animals, garment recipients, temple nouns, speech roles, and selling participles. In 21:7 the KJV's plural agents and singular object stay explicitly unpaired from the singular sitting subject of N1904. CrossWire itself also tags the Greek action as singular. I verified the updated placement note for “All” in 21:4 and the separate explanation of the article before the bare English “doves” in 21:12.
+- In 21:17–28 I checked the fig-tree and mountain clauses, repeated authority questions, and repeated occurrences of John and the name and personal pronoun. The Greek negative and knowing verb now jointly anchor “We cannot tell” in 21:27. Matthew 21:28 explains each additional English conjunction according to its separate position.
+- In 21:29–31 I verified the order against the actual Greek and pinned witness. The first son gives the affirmative reply and fails to go in N1904, while the second son initially refuses and then goes. KJV reverses those roles and answers “The first.” The explicit gaps keep the deeds and the final response associated with their own roles.
+- In 21:32–46 I checked the repeated believe, vineyard, son, servant and fruit phrases, the shared object in 21:39, and the closing quotations. The separate KJV Greek τις in 21:33 is explicitly unpaired from N1904. I also verified the eight individual Word Study selectors.
+
+The final candidate contains 729 groups, eight Word Study selectors, 64 explained source tokens and 35 explained target spans. All requested changes were verified on the exact final hash.
