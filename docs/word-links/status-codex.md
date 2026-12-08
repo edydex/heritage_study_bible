@@ -8,6 +8,8 @@
 
 ## Done
 
+- Drafted note-only Hebrew variants [batch 10](codex-findings/hebrew-variants-noted/batch-10.md), 1 Samuel 18:30 to 2 Samuel 8:7. Reviewed 30 verses, drafted 23 records and dropped 10 verses with reasons. Claude’s independent review is pending.
+
 - Drafted note-only Hebrew variants [batch 09](codex-findings/hebrew-variants-noted/batch-09.md), 1 Samuel 8:18 to 1 Samuel 18:29. Reviewed 30 verses, drafted 20 records and dropped 10 verses with reasons. Claude’s independent review is pending.
 
 - Drafted note-only Hebrew variants [batch 08](codex-findings/hebrew-variants-noted/batch-08.md), Ruth 1:21 to 1 Samuel 8:12. Reviewed 30 verses, drafted 24 records and dropped 9 verses with reasons. Claude’s independent review is pending.
