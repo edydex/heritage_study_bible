@@ -65,16 +65,27 @@ Revelation 1:9 (also the TR "in the" before kingdom), 2:2, 6:10, 6:15,
 3:2, James 2:3 and Revelation 6:10 is this review's own TR note; the rest is
 in the KJV review.
 
-Needs a TR check (20, unchanged; no in-repository evidence either way):
-Matthew 14:9 διά "of"; Matthew 15:23 αὐτόν "to Him"; Mark 8:35 ἕνεκεν
-"for ... sake"; Mark 12:33 τῶν "the"; Luke 2:44 ἐν "among"; Luke 15:9 τὰς
-"the"; Luke 19:48 αὐτοῦ "Him"; John 6:53 μή "not"; Acts 2:37 πρός "to"; Acts
-15:38 αὐτῶν "them"; Acts 26:20 τοῖς "to those" and ἐν "in"; Philippians 3:19
-ὧν "whose"; Colossians 1:2 τοῖς "the"; 2 Thessalonians 3:8 ἐν "in"; 1
-Timothy 5:23 διά "of"; James 3:6 ἡμῶν "our"; 1 Peter 5:10 ὑμᾶς "you" (the
-KJV review links both "you" to N1904 ὑμᾶς); Revelation 2:2 ὅτι "that";
-Revelation 8:12 ἵνα "that". The audit's verification reports, from an
-outside TR check, that Luke 15:9 and 1 Peter 5:10 print the extra word.
+Checked against the installed TR (Scrivener 1894, `greek-nt-tr.json`)
+after it was added (20 places with no in-repository evidence at the time of
+the audit):
+
+- The TR prints the extra word in 4; the repeat is now `t` with a TR reason.
+  Mark 12:33 the second "the" (καὶ τῶν θυσιῶν); Luke 2:44 the second
+  "among" (καὶ ἐν τοῖς γνωστοῖς); Luke 15:9 the second "the" (τὰς
+  γείτονας); 1 Peter 5:10 the second "you" (καταρτίσαι ὑμᾶς). In 1 Peter
+  5:10 the bracketed "[you]" is also `t` as an LSV supply.
+- The TR prints the same single word in the other 16, so the repeat stays
+  linked as English: Matthew 14:9 διά "of"; Matthew 15:23 αὐτόν "to Him";
+  Mark 8:35 ἕνεκεν "for ... sake"; Luke 19:48 αὐτοῦ "Him"; John 6:53 μή
+  "not"; Acts 2:37 πρός "to"; Acts 15:38 αὐτῶν "them"; Acts 26:20 τοῖς "to
+  those" and ἐν "in"; Philippians 3:19 ὧν "whose"; Colossians 1:2 τοῖς "the";
+  2 Thessalonians 3:8 ἐν "in"; 1 Timothy 5:23 διά "of"; James 3:6 ἡμῶν
+  "our"; Revelation 2:2 ὅτι "that"; Revelation 8:12 ἵνα "that".
+- The same check found English in three of these verses that renders a
+  different TR-only word: 1 Timothy 5:23 "your stomach" (TR στόμαχον σου),
+  now "stomach" with "your" `t`; Acts 26:20 "to all the region" (TR εἰς
+  πᾶσάν), now with "to" `t`. Matthew 14:9 "but" was already `t`; its reason
+  now names the TR's δέ.
 
 Unchanged as English (84): do-support ("Do ... do"), correlatives ("as many
 ... as"), bracketed LSV supplies, repeated auxiliaries, resumptive subjects,
