@@ -8,6 +8,8 @@
 
 ## Done
 
+- Drafted note-only Hebrew variants [batch 03](codex-findings/hebrew-variants-noted/batch-03.md), Leviticus 17:8 to Numbers 3:9. Reviewed 30 verses, drafted 11 records and dropped 19 verses with reasons. Claude’s independent review is pending.
+
 - Drafted note-only Hebrew variants [batch 02](codex-findings/hebrew-variants-noted/batch-02.md), Exodus 34:11 to Leviticus 17:4. Reviewed 30 verses, drafted 10 records and dropped 20 verses with reasons. Claude’s independent review is pending.
 
 - Drafted note-only Hebrew variants [batch 01](codex-findings/hebrew-variants-noted/batch-01.md), Genesis 5:22 to Exodus 33:2. Reviewed 30 verses, drafted 26 records and dropped 10 verses with reasons. Claude’s independent review is pending.
