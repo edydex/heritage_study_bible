@@ -1,5 +1,5 @@
 import { loadTranslation } from '../data/translations'
-import { hebrewOriginalBooks, visibleVerseText, verseWordLinks, loadGreekWordLinks, greekWordLinkTranslations, HEBREW_SOURCE_TITLE, originalSourceForBook } from '../data/originalLanguages'
+import { hebrewOriginalBooks, visibleVerseText, verseWordLinks, loadGreekWordLinks, greekWordLinkTranslations, HEBREW_SOURCE_TITLE, originalSourceForBook, TEXTUS_RECEPTUS, TR_REVISION } from '../data/originalLanguages'
 import { formatHebrewSourceReference } from '../data/hebrewVersification'
 import { occurrenceWordAnchors } from './parallelWordAnchors'
 import { translationDisplayText } from '../utils/translationDisplay'
@@ -49,6 +49,20 @@ export async function loadGreekConcordance() {
     }).catch(error => { concordancePromise = null; throw error })
   return concordancePromise
 }
+// Textus Receptus spans: lemma indexes below lemmaSource.sharedLemmas are the
+// Nestle 1904 concordance's own; later entries are Strong's numbers N1904 lacks.
+let trConcordancePromise
+export async function loadGreekTrConcordance() {
+  if (!trConcordancePromise) trConcordancePromise = fetch(`${import.meta.env.BASE_URL}data/original-languages/greek-concordance-tr.json`)
+    .then(response => { if (!response.ok) throw new Error('Word occurrences could not load.'); return response.json() })
+    .then(data => {
+      if (data.schemaVersion !== 1 || data.sourceId !== TEXTUS_RECEPTUS || data.revision !== TR_REVISION
+        || data.lemmaSource?.sourceId !== 'N1904' || data.books?.length !== 27) throw new Error('Concordance source does not match.')
+      return data
+    }).catch(error => { trConcordancePromise = null; throw error })
+  return trConcordancePromise
+}
+const textusReceptusWord = word => word.translationId === 'ORIGINAL' && word.greekSourceId === TEXTUS_RECEPTUS && !hebrewOriginalBooks[word.book]
 export function greekLemmaIds(data, word) {
   const studyAnchors = word.studySourceAnchors?.length ? word.studySourceAnchors : word.sourceAnchors
   if (word.translationId !== 'ORIGINAL' && studyAnchors?.length) {
@@ -125,7 +139,8 @@ export function hebrewOccurrences(data, lemmaId) {
 // A verse-level source view is available even when no checked English phrase
 // link exists. Choosing a source word is explicit; never infer a translation.
 export async function sourceVerseWords(word) {
-  const corpus = await loadTranslation('ORIGINAL', word.book)
+  const greekSourceId = word.greekSourceId === TEXTUS_RECEPTUS ? TEXTUS_RECEPTUS : undefined
+  const corpus = await loadTranslation('ORIGINAL', word.book, { greekSource: greekSourceId })
   const book = corpus.books.find(book => book.name === word.book)
   const references = word.sourceReferences || (word.translationId === 'UKRK' ? [] : [{ chapter: word.chapter, verse: word.verse }])
   return references.flatMap(reference => {
@@ -133,7 +148,7 @@ export async function sourceVerseWords(word) {
     const verse = (reference.verse === 0 ? chapter?.superscription : null)
       ?? chapter?.verses.find(verse => verse.number === reference.verse)
     return interactiveWordRanges(verse?.text || '', [], { book: word.book, ...reference, translationId: 'ORIGINAL', comparisonTranslationId: word.comparisonTranslationId || word.translationId,
-      originalReference: formatHebrewSourceReference(verse) })
+      originalReference: formatHebrewSourceReference(verse), ...(greekSourceId ? { greekSourceId } : {}) })
   })
 }
 export async function studyWord(word) {
@@ -143,14 +158,19 @@ export async function studyWord(word) {
     if (ids.length) return { kind: 'lemma', sourceId: 'WLC-OSHB', scope: `Hebrew / Aramaic Old Testament · ${HEBREW_SOURCE_TITLE}`,
       groups: ids.map(id => ({ ...data.lemmas[id], results: hebrewOccurrences(data, id) })) }
   }
-  if ((word.translationId === 'ORIGINAL' && !hebrewOriginalBooks[word.book]) || word.sourceRange) {
+  if (textusReceptusWord(word)) {
+    const [data, corpus] = await Promise.all([loadGreekTrConcordance(), loadTranslation('ORIGINAL', word.book, { greekSource: TEXTUS_RECEPTUS })])
+    const ids = greekLemmaIds(data, word)
+    if (ids.length) return { kind: 'lemma', sourceId: TEXTUS_RECEPTUS, scope: 'Greek New Testament · Textus Receptus (Scrivener 1894)',
+      groups: ids.map(id => ({ ...data.lemmas[id], results: greekOccurrences(data, corpus, id) })) }
+  } else if ((word.translationId === 'ORIGINAL' && !hebrewOriginalBooks[word.book]) || word.sourceRange) {
     const [data, corpus] = await Promise.all([loadGreekConcordance(), loadTranslation('ORIGINAL')])
     const ids = greekLemmaIds(data, word)
     if (ids.length) return { kind: 'lemma', sourceId: 'N1904', scope: 'Greek New Testament · Nestle 1904',
       groups: ids.map(id => ({ ...data.lemmas[id], results: greekOccurrences(data, corpus, id) })) }
   }
   // Other translations expose exact normalized word forms, never guessed roots.
-  const corpus = await loadTranslation(word.translationId, word.book)
+  const corpus = await loadTranslation(word.translationId, word.book, { greekSource: textusReceptusWord(word) ? TEXTUS_RECEPTUS : undefined })
   const results = []
   const normalized = normalizeWord(word.word, word.translationId)
   for (const book of corpus.books) for (const chapter of book.chapters) for (const verse of chapter.verses) {
@@ -158,7 +178,7 @@ export async function studyWord(word) {
       .map(match => [match.index, match.index + match[0].length])
     if (ranges.length) results.push({ book: book.name, chapter: chapter.number, verse: verse.number, text: visibleVerseText(verse.text), count: ranges.length, ranges })
   }
-  const originalSource = word.translationId === 'ORIGINAL' ? originalSourceForBook(word.book) : null
+  const originalSource = word.translationId === 'ORIGINAL' ? originalSourceForBook(word.book, word.greekSourceId) : null
   return { kind: 'form', sourceId: originalSource?.id || word.translationId, scope: originalSource ? `${word.book} · ${originalSource.title}` : word.translationId,
     groups: [{ lemma: word.word, strongs: [], results }] }
 }
