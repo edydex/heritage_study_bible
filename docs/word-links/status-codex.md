@@ -8,6 +8,8 @@
 
 ## Done
 
+- Drafted note-only Hebrew variants [batch 07](codex-findings/hebrew-variants-noted/batch-07.md), Joshua 9:21 to Ruth 1:14. Reviewed 30 verses, drafted 19 records and dropped 11 verses with reasons. Claude’s independent review is pending.
+
 - Drafted note-only Hebrew variants [batch 06](codex-findings/hebrew-variants-noted/batch-06.md), Deuteronomy 17:8 to Joshua 8:24. Reviewed 30 verses, drafted 21 records and dropped 11 verses with reasons. Claude’s independent review is pending.
 
 - Drafted note-only Hebrew variants [batch 05](codex-findings/hebrew-variants-noted/batch-05.md), Numbers 21:24 to Deuteronomy 17:7. Reviewed 30 verses, drafted 16 records and dropped 14 verses with reasons. Claude’s independent review is pending.
