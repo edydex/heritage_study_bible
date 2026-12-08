@@ -242,8 +242,9 @@ Changing BSB text or the Greek source requires regeneration and review.
 With **BSB** beside **Original languages** in an Old Testament book, Hebrew and
 Aramaic words share colors with their BSB phrases, as in the New Testament. The
 box above the chapter says: “Word links for the Old Testament come from
-Berean’s translation tables and are not yet reviewed.” Every group is marked
-`publisher-table-draft`; none has an assistant or reader review yet.
+Berean’s translation tables and are not yet reviewed.” Every group is a
+`publisher-table-draft`, some marked `+folded` or `+connective` (below); none
+has an assistant or reader review yet.
 
 `scripts/original-languages/build-bsb-ot-links.py` reads the publisher table
 ([bsb_tables.tsv](https://bereanbible.com/bsb_tables.tsv), public domain under
@@ -259,8 +260,17 @@ Berean’s translation tables and are not yet reviewed.” Every group is marked
   letter (ס or פ) written after a word, and words joined or split differently
   (אַחֲרֵי כֵ֔ן / אַחֲרֵיכֵ֔ן). Each such verse is listed under `hebrewDifferences`;
 - links a row only when its whole English phrase appears contiguously in the
-  installed BSB verse. Rows the table leaves untranslated (`-`) or folds into a
-  neighbouring phrase (`. . .`, `vvv`) stay uncolored;
+  installed BSB verse. Rows the table leaves untranslated (`-`) stay uncolored;
+- joins a word the table folds into a neighbouring phrase (`. . .`, `vvv`) to
+  that phrase's group only where the carrier is plain: `vvv` with its next row
+  when that is also its Hebrew neighbour; a repeated word (בֵּין … וּבֵין →
+  “from”); a negative or number word with the one neighbour whose phrase holds
+  a negative or a number. These groups are marked `+folded`;
+- moves an opening And/Then/So/Now/But from a word without a conjunction to the
+  verse's one ו word whose English shows none, when nothing separates them in
+  the English (Jonah 1:1 וַיְהִי → “Now … came”). These groups are marked
+  `+connective`, and every case, moved or skipped, is listed in
+  `docs/word-links/claude-review-notes/ot-bsb-connectives.tsv`;
 - aligns Psalm titles but never links them: the installed BSB verse 1 has no title;
 - leaves unlinked the Masoretic words of reviewed variant places
   (`hebrew-variants.json`) where the BSB prints another witness, and for an
@@ -271,7 +281,14 @@ The reader also drops links into Masoretic words hidden behind a preferred
 variant reading; they return with **Show: Masoretic text**. A linked BSB word
 opens its Hebrew lemma in Word Study. Book files load only when opened.
 
-Of 269,709 table phrases, 267,991 are linked (99.4%). 22,167 of 23,145 BSB
+The files are compact: a group omits its id, its same-verse `sourceAnchors` and
+the default method; the reader's loader restores them. Review rules for the
+coming author and peer reviews are in
+[claude-review-notes/README-ot.md](word-links/claude-review-notes/README-ot.md).
+
+Of 269,709 table phrases, 267,991 are linked (99.4%), and 270,950 of 305,137
+Hebrew words: 2,956 folded words are linked and 15,040 are not; 1,549 opening
+connectives moved and 5,020 were skipped. 22,167 of 23,145 BSB
 verses are fully linked, 975 partly; Ezra 10:38, Nehemiah 7:68 (absent from the
 witness) and Ezekiel 40:8 have none. 11 of 305,137 installed words have no table
 counterpart: the five UXLC consonant corrections, a fuller spelling in the table
