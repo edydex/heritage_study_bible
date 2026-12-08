@@ -1,3 +1,7 @@
+import { configure } from '@testing-library/react'
+
+// Async queries (findBy*, waitFor) wait up to 10 s, for the same reason as testTimeout in vite.config.js.
+configure({ asyncUtilTimeout: 10000 })
 import '@testing-library/jest-dom/vitest'
 
 function ensureLocalStorage() {

@@ -13,6 +13,9 @@ export default defineConfig({
   test: {
     environment: 'happy-dom',
     setupFiles: './src/test/setup.js',
+    // GitHub's runners are slower than a laptop: components that build the Hebrew
+    // variant index from the whole layer file need more than the defaults there.
+    testTimeout: 30000,
     globals: true,
     include: ['src/**/*.{test,spec}.{js,jsx}'],
     exclude: ['e2e/**', 'node_modules/**', 'dist/**'],
