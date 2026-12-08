@@ -1,0 +1,36 @@
+# Note-only variants, batch 12
+
+Author draft for Claude’s independent review. 30 verses, 24 records and 6 dropped verses.
+
+Witness sources are Swete in First1KGreek `ed91552c` (CC BY-SA 4.0), Martin Abegg’s ETCBC DSS 2.0.5 transcriptions (CC BY-NC 4.0), and the CACCHT Samaritan 7.5.0 transcription (CC BY-NC 4.0). Translation judgments use the five-version BibleGateway chapter pages and the installed BSB text and notes.
+
+- **1 Kings 1:9** — Draft 1kgs-1-9. Swete lists the invitees as Adonijah’s brothers without identifying them as sons of the king. NET notes the omission. The six printed texts preserve that identification, including the equivalent royal designation.
+- **1 Kings 1:18** — Draft 1kgs-1-18. Swete has a marked second-person pronoun where Masoretic repeats the time marker. CSB and NET note the difference. The English clauses can supply the same second person from the Masoretic verb and skip a repeated time marker.
+- **1 Kings 1:40** — Drop. The earthquake image in Swete uses a bursting verb like the Hebrew. Quaking or resounding is a natural rendering of this noise hyperbole. The CSB note does not locate a different verb in the pinned text.
+- **1 Kings 2:9** — Drop. NET cites the explicit addressee in the Lucianic Greek and Vulgate. The Masoretic imperative already identifies that addressee. Swete has no separate opening time word here, while its repeated instruction at 2:35o retains one. The note does not establish a different command.
+- **1 Kings 2:29** — Draft 1kgs-2-29. Swete adds a message and reply between Solomon and Joab before the order to Benaiah. CSB notes the exchange. All six printed texts proceed directly to Benaiah’s mission.
+- **1 Kings 2:35** — Draft 1kgs-2-35. NET notes a post-verse supplement rather than a variant in the two appointments. Swete’s supplement repeats material from elsewhere and contains a distinct building chronology. The draft quotes that dated detail as an excerpt.
+- **1 Kings 4:21** — Drop. The NRSVUE note concerns the absence of the passage at this location. Swete gives Solomon’s dominion and lifetime tribute at 2:46b and the boundaries at 2:46j and 10:30. The difference is chiefly relocation.
+- **1 Kings 5:16** — Draft 1kgs-5-16. The five and BSB count 3,300 supervisors. NIV, CSB, NET and BSB note the 3,600 in Greek, which is also explicit in Swete’s reordered summary at 2:35h.
+- **1 Kings 5:18** — Draft 1kgs-5-18. Swete assigns three years to preparing the stone and timber. Its corresponding completion of the work statement is filed at 5:17. NET notes the duration, and none of the six prints it.
+- **1 Kings 6:1** — Draft 1kgs-6-1. NIV and BSB note 440 years instead of the printed 480. The Greek ordinal is at the end of Swete’s 5:17 immediately before the Exodus clause. Its first word has an irregular spelling in the digitization.
+- **1 Kings 6:11** — Draft 1kgs-6-11. NET notes the absence of the speech passage in Greek. Swete moves from the construction details to completion without this announcement. Its completion sentence is retained at 6:14.
+- **1 Kings 6:14** — Drop. The completion sentence is present in Swete 6:14 even though the speech immediately before it is absent. The range omission mentioned in the CSB note is represented at 6:11, where it begins.
+- **1 Kings 6:20** — Draft 1kgs-6-20. ESV notes the Greek construction verb for the altar. All six translations describe covering it. Swete adds the making before separately describing a gold overlay.
+- **1 Kings 6:34** — Draft 1kgs-6-34. The Hebrew’s second door uses a word for curtains. All six editions use the same kind of door leaf for both doors, as Swete does at 6:32. NET explicitly notes the consonantal basis for the second leaf reading.
+- **1 Kings 7:2** — Draft 1kgs-7-2. Swete’s reordered palace description is at 7:39. It has three rows of cedar pillars, which ESV notes. The five and BSB print four.
+- **1 Kings 8:1** — Draft 1kgs-8-1. Swete puts the gathering after twenty years of work on both the temple and Solomon’s residence. NET notes that timing. The Qumran fragment for this passage does not preserve the opening.
+- **1 Kings 8:12** — Draft 1kgs-8-12. Swete files Solomon’s saying at 8:53a. It prefaces the darkness saying with the LORD making the sun known in heaven. ESV and BSB note that first line.
+- **1 Kings 10:24** — Draft 1kgs-10-24. Swete’s corresponding audience scene is numbered 10:27. It names the kings of the earth, and NET notes that narrower group. All six print a broad reference to the earth’s inhabitants.
+- **1 Kings 11:39** — Draft 1kgs-11-39. Swete does not state the affliction of David’s descendants or its time limit. Its 11:39 completes the previous promise before the story moves to Solomon’s pursuit of Jeroboam. All six print the omitted statement.
+- **1 Kings 11:43** — Draft 1kgs-11-43. NET notes Swete’s extra narrative of Jeroboam returning from Egypt before Rehoboam’s succession. The Greek repeats Solomon’s death afterward. This draft marks the separate journey material.
+- **1 Kings 12:25** — Draft 1kgs-12-25. NET notes the lengthy Greek supplement at this point. Swete places it before 12:25, in subdivisions of 12:24. The excerpt identifies Jeroboam’s Egyptian marriage, which is absent from the Masoretic account. Other parts rearrange the existing narrative.
+- **1 Kings 12:30** — Draft 1kgs-12-30. NIV, NRSVUE and NET print worship at both Bethel and Dan. ESV, CSB and BSB print the shorter account and note the longer one. The longer Greek wording is outside Swete’s main text.
+- **1 Kings 13:24** — Drop. Swete places the departure wording at the end of 13:23 and uses two motion verbs. The Hebrew departure and the return journey supply the same action in context. The note does not introduce a different destination.
+- **1 Kings 14:1** — Drop. The NET note identifies an absent section at this location. Swete’s alternative arrangement has the son’s illness and the surrounding story at 12:24g–12:24m. The illness itself is present, and the note concerns the section’s location.
+- **1 Kings 14:24** — Draft 1kgs-14-24. Swete refers to an association or conspiracy instead of cult personnel. NET notes the difference. NRSVUE’s broader priestly description still falls within the Hebrew cultic sense.
+- **1 Kings 15:4** — Draft 1kgs-15-4. Swete speaks of establishing his children. NET notes the plural, while all six printed texts name one successor. This is the number of the offspring, not a change in the number of a possessive pronoun.
+- **1 Kings 16:1** — Draft 1kgs-16-1. The corresponding statement is at the end of Swete 15:34. It states that the message came through Jehu. NET notes this wording, while the six editions describe it coming to him.
+- **1 Kings 16:3** — Draft 1kgs-16-3. NET notes the Greek third-person household. All six printed texts use the direct second-person address.
+- **1 Kings 16:28** — Draft 1kgs-16-28. NET cites a Greek supplement about Jehoshaphat. Much of it corresponds to the account placed in chapter 22 in Hebrew. The accession date differs and is quoted from 16:28a.
+- **1 Kings 18:29** — Draft 1kgs-18-29. Swete continues with Elijah directing the prophets to stand aside and their departure. NET notes the longer account. The six printed texts end the verse with the absence of a response.
