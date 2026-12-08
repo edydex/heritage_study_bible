@@ -182,3 +182,37 @@ English that renders another word's prefix, suffix or ו.
     ("told her", Ruth 3:15; "redeem you", Ruth 3:13) is English-only (`t`), as
     in the New Testament (README rule 7). The pilot chapters still link a few of
     these; a later sweep fixes them.
+
+## Decisions from the first wave (2026-12-08)
+
+Settled after the first reviews of Nahum, Zephaniah, Habakkuk and Joel, so
+every reviewer handles these the same way.
+
+28. **A supplied possessive is `t`.** An English "my/your/his/her/their" with
+    no pronoun suffix behind it in the Hebrew is English-only ("Your eyes",
+    Habakkuk 1:13, where עֵינַיִם has no suffix; "her strength", Nahum 3:9,
+    where עָצְמָה has no mappiq). A suffix rendered as a possessive stays with
+    its word (rule 16).
+29. **Participles.** A subject pronoun the English puts before a participle
+    ("He rebukes") stays with the participle when the Hebrew prints no pronoun
+    of its own (as rule 2). The "am/is/are" of a progressive or passive goes
+    with the participle (rule 26), even where the table brackets it; a
+    bracketed pronoun with no Hebrew is `t` (Habakkuk 1:5 "[I am]" before
+    פֹּעֵל: "I" `t`, "am" with the participle). Before an adjective or a noun
+    the copula is `t` (rule 14: "are red", "is severe").
+30. **הִנְנִי and similar.** "Behold" and "I" go on הִנְנִי (its suffix). "am"
+    goes with a following participle ("Behold, I am raising up", Habakkuk 1:6)
+    and is `t` where none follows ("Behold, I am against you", Nahum 2:13).
+31. **Auxiliaries with a negative.** "will/does/has/would" go to the verb they
+    belong to; the negative keeps "not/no" (as the New Testament's do-support).
+    The table's "Will not", "Has not" on הֲלוֹא stay, because the question word
+    carries them.
+32. **Words the BSB states again.** A word the Hebrew states once and the BSB
+    repeats in a parallel line ("Why", Habakkuk 1:3 and 1:13; "though", 3:17)
+    links back to that word (README rule 7, words understood again), not to
+    the next noun.
+33. **A subject pronoun before an adjective or noun.** In a clause with no
+    verb, an English subject pronoun with no Hebrew pronoun behind it is
+    supplied, like the copula after it: `t` ("they are allied", Nahum 1:12;
+    "She is emptied", Nahum 2:10; "He is mighty", Zephaniah 3:17). Before a
+    participle, rule 29 applies.
