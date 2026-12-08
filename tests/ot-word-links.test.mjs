@@ -33,7 +33,7 @@ test('Old Testament BSB link files match the installed Hebrew and BSB verses', (
     assert.equal(Object.keys(item.verses).length, meta.linkedVerses)
     assert.equal(Object.keys(item.verses).length + Object.keys(item.unavailable).length, english.size, name)
     for (const [ref, entry] of Object.entries(item.verses)) {
-      assert.equal(entry.sourceText, hebrew.get(ref), `${name} ${ref}`)
+      assert.equal(entry.sourceText, hebrew.get(ref) ?? (entry.sourceAbsent ? '' : undefined), `${name} ${ref}`)
       assert.equal(entry.targetText, english.get(ref), `${name} ${ref}`)
       // Compact groups: no ids or same-verse anchors; the loader derives them.
       const words = new Map([...entry.sourceText.matchAll(/[^\s\u05be]+\u05be?/g)].map(match => [match.index, match.index + match[0].length]))
@@ -41,7 +41,8 @@ test('Old Testament BSB link files match the installed Hebrew and BSB verses', (
       for (const group of entry.groups) {
         assert.equal(group.id, undefined)
         assert.equal(group.sourceAnchors, undefined)
-        if (group.method !== undefined) assert.match(group.method, /^publisher-table-draft\+(connective|folded)(\+folded)?$/)
+        if (entry.review) assert.equal(group.method, 'explicit-assistant-verse-review')
+        else if (group.method !== undefined) assert.match(group.method, /^publisher-table-draft\+(connective|folded)(\+folded)?$/)
         for (const [start, end] of group.targetRanges || [group.target]) assert.ok(Number.isInteger(start) && start >= 0 && end > start && end <= entry.targetText.length)
         const sources = group.sourceRanges || [group.source]
         assert.deepEqual(group.source, sources[0])
@@ -55,7 +56,7 @@ test('Old Testament BSB link files match the installed Hebrew and BSB verses', (
       verses++
     }
   }
-  assert.equal(verses, index.counts.versesFullyLinked + index.counts.versesPartlyLinked)
+  assert.equal(verses, Object.values(index.books).reduce((sum, meta) => sum + meta.linkedVerses, 0))
   assert.equal(groups, index.counts.groups)
   assert.deepEqual(Object.keys(read(`${folder}nehemiah.json`).unavailable).includes('7:68'), true)
 })
@@ -79,4 +80,28 @@ test('words of variant places where the BSB prints another witness are never lin
   }
   assert.ok(checked > 300)
   assert.ok(index.variantPlaces.some(place => place.id === 'deut-32-8'))
+})
+
+test('registered Old Testament reviews are the ones published, unchanged since registering', () => {
+  const registry = read('scripts/original-languages/bsb-ot-review-status.json')
+  const index = read(`${folder}index.json`)
+  const accepted = registry.resources.filter(entry => entry.status === 'accepted')
+  const expected = new Map()
+  for (const entry of accepted) {
+    const path = `scripts/original-languages/reviewed-bsb-ot/${entry.file}`
+    assert.equal(createHash('sha256').update(raw(path)).digest('hex'), entry.sha256, `${entry.file} changed after registering`)
+    for (const note of [entry.authorReceipt, entry.independentPeer]) {
+      assert.equal(createHash('sha256').update(raw(note.file)).digest('hex'), note.sha256, `${note.file} changed after registering`)
+    }
+    const resource = read(path)
+    for (const ref of Object.keys(resource.verses)) expected.set(`${resource.book} ${ref}`, [path, entry.sha256])
+  }
+  const published = new Map()
+  for (const [name, meta] of Object.entries(index.books)) {
+    for (const [ref, entry] of Object.entries(read(folder + meta.file).verses)) {
+      if (entry.review) published.set(`${name} ${ref}`, [entry.review.resource, entry.review.sha256])
+    }
+  }
+  assert.deepEqual([...published].sort(), [...expected].sort())
+  assert.deepEqual(index.reviewedResources.map(item => item.file).sort(), accepted.map(entry => `scripts/original-languages/reviewed-bsb-ot/${entry.file}`).sort())
 })

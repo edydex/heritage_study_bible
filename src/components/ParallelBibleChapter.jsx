@@ -11,7 +11,7 @@ import BibleChapter from './BibleChapter'
 import { textualAdditionRanges } from '../data/textualAdditions'
 import { useBsbFootnotes } from '../data/bsbFootnotes'
 import VerseNumber from './VerseNumber'
-import { loadGreekWordLinks, greekWordLinkTranslations, hebrewWordLinkTranslations, loadHebrewWordLinks, originalSourceForBook, originalVerseLanguage, visibleVerseText, HEBREW_SOURCE_LICENSE, OT_WORD_LINKS_NOTE } from '../data/originalLanguages'
+import { loadGreekWordLinks, greekWordLinkTranslations, hebrewWordLinkTranslations, loadHebrewWordLinks, originalSourceForBook, originalVerseLanguage, visibleVerseText, HEBREW_SOURCE_LICENSE, OT_WORD_LINKS_NOTE, OT_WORD_LINKS_REVIEWED_NOTE } from '../data/originalLanguages'
 import { chapterWordAnchors, withoutHiddenSourceWords } from '../services/parallelWordAnchors'
 import { getVerseLayout } from '../utils/verseLayout'
 import { getParallelVerseHighlightClasses } from '../utils/highlightColors'
@@ -179,6 +179,9 @@ function ParallelBibleChapter({
     chapter: primaryChapter.number, sourceLanguage: hebrew ? 'Hebrew' : 'Greek',
   }) : null, [alignment, canLink, selectionMode, primaryChapter.number, hiddenSourceWords, hebrew])
 
+  // A chapter is reviewed when every verse has a reviewed entry with complete accounting.
+  const otChapterReviewed = hebrewLinks && alignment?.primary ? primaryChapter.verses.filter(verse => verse.number > 0)
+    .every(verse => alignment.primary.verses?.[`${primaryChapter.number}:${verse.number}`]?.review?.completeAccounting) : null
   const russianChapter = primaryTranslationId === 'SYNO-W' ? primaryChapter : secondaryTranslationId === 'SYNO-W' ? secondaryChapter : null
   const russianLinks = primaryTranslationId === 'SYNO-W' ? alignment?.primary : secondaryTranslationId === 'SYNO-W' ? alignment?.secondary : null
   const isUkrainianPrimary = primaryTranslationId === 'UKRK'
@@ -397,7 +400,8 @@ function ParallelBibleChapter({
         </p>}
         {canLink && !separateOriginal ? <>
           <label className="mt-2 flex items-center gap-2"><input type="checkbox" checked={showWordLinks} onChange={event => setShowWordLinks(event.target.checked)} /> Word links</label>
-          {hebrew && <p className="mt-1 text-xs" data-ot-word-links-note>{OT_WORD_LINKS_NOTE}</p>}
+          {hebrew && otChapterReviewed !== null && <p className="mt-1 text-xs" data-ot-word-links-note={otChapterReviewed ? 'reviewed' : 'draft'}>
+            {otChapterReviewed ? OT_WORD_LINKS_REVIEWED_NOTE : OT_WORD_LINKS_NOTE}</p>}
           {!selectionMode && <p className="mt-2 text-xs">Tap a word to highlight its match in both columns. Hold it, or choose Study word, for occurrences.</p>}
           {russianChapter && alignment && <p className="mt-1 text-xs" data-russian-link-coverage="true">Russian Synodal: {reviewedVerseCount(russianChapter, russianLinks)} of {russianChapter.verses.length} verses in this chapter have reviewed word links.</p>}
           {ukrainianChapter && alignment && <p className="mt-1 text-xs">{UKRK_DISPLAY_ABBR}: {reviewedUkrainianVerses} of {ukrainianChapter.verses.length} verses have reviewed word links.</p>}

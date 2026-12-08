@@ -58,6 +58,11 @@ OWNERS = {
     'scripts/original-languages/build-bsb-ot-links.py': 'claude',
     'scripts/original-languages/test_bsb_ot_links.py': 'claude',
     'public/data/original-languages/bsb-ot-word-links/': 'claude',
+    'scripts/original-languages/bsb-ot-draft-notes/': 'claude',
+    'scripts/original-languages/ot-review.py': 'claude',
+    'scripts/original-languages/test_ot_review.py': 'claude',
+    'scripts/original-languages/reviewed-bsb-ot/': 'claude',
+    'scripts/original-languages/bsb-ot-review-status.json': 'claude',
     # Codex
     'scripts/original-languages/reviewed-ukrk/': 'codex',
     'scripts/original-languages/ukrk-review-status.json': 'codex',

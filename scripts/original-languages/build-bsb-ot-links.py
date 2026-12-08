@@ -51,6 +51,12 @@ VARIANTS_PATH = ROOT / 'scripts/original-languages/hebrew-variants.json'
 ANCHORS_PATH = ROOT / 'src/data/hebrewVariantAnchors.json'
 OUTPUT = ROOT / 'public/data/original-languages/bsb-ot-word-links'
 REPAIR_LOG = ROOT / 'docs/word-links/claude-review-notes/ot-bsb-connectives.tsv'
+DRAFT_NOTES = ROOT / 'scripts/original-languages/bsb-ot-draft-notes'
+REVIEWS = ROOT / 'scripts/original-languages/reviewed-bsb-ot'
+REGISTRY = ROOT / 'scripts/original-languages/bsb-ot-review-status.json'
+REVIEW_METHOD = 'explicit-assistant-verse-review'
+REVIEW_DESCRIPTION = ('Explicit phrase and occurrence review by coding assistant (author and independent peer); '
+                      'pending reader verification. Text and offsets mechanically validated.')
 COMPACT = ('Groups omit what the reader derives: id (the group index in its verse), sourceAnchors (its source '
            'ranges in this verse) and method when it equals groupDefaults.method.')
 METHOD_ID = 'publisher-table-draft'
@@ -315,6 +321,72 @@ def folded_target(row, hebrew_rows, bsb_order, linked):
     return None, 'carrier-unclear'
 
 
+# Why a word is left out of the draft, as short codes (see NOTE_TEXT).
+NOTE_TEXT = {
+    '-': 'untranslated in the table (-)', 'blank': 'no English in the table',
+    'nomatch': 'no table row matches this written word', 'title': 'Psalm title; the installed BSB verse has no title',
+    'hebrew': "its table row's Hebrew word has no match in the installed text", 'nohebrew': 'its table row has no Hebrew word',
+    'edition': 'in no table phrase (the installed BSB wording differs)', 'nohebrewverse': 'no Hebrew verse in the installed witness',
+}
+
+
+def note_text(code):
+    """Readable reason for a draft note code."""
+    kind, _, value = code.partition(':')
+    if code in NOTE_TEXT:
+        return NOTE_TEXT[code]
+    return {'folded': f'folded into a neighbouring phrase in the table ({value})',
+            'variant': f'variant place {value}: the BSB prints another witness',
+            'phrase': f'the table phrase “{value}” is not in the installed BSB verse',
+            'split': f'the table phrase “{value}” is changed or split in the installed BSB verse',
+            'moved': f'its table phrase “{value}” was a connective, moved to the ו word'}.get(kind, code)
+
+
+def draft_notes(tokens, lettered, tokenized, groups, hebrew_rows, row_tokens, row_state, excluded):
+    """Codes for the Hebrew words and English words the draft leaves unlinked."""
+    in_groups = {i for group in groups for a, b in group.get('sourceRanges', [group['source']])
+                 for i, (_, start, end) in enumerate(tokens) if start == a and end == b}
+    covered = [r for group in groups for r in group.get('targetRanges', [group['target']])]
+    owner = {}
+    for row in hebrew_rows:
+        for i in row_tokens.get(id(row), ()):
+            owner.setdefault(i, row)
+    token_notes = {}
+    for i in lettered:
+        if i in in_groups:
+            continue
+        row = owner.get(i)
+        if i in excluded:
+            code = 'variant:' + excluded[i]
+        elif row is None:
+            code = 'nomatch'
+        else:
+            phrase = english_phrase(row['english'])
+            state = row_state.get(id(row), ('', []))[0]
+            code = ('-' if phrase == '-' else 'folded:' + phrase if phrase in MERGED else 'blank' if not phrase
+                    else 'title' if state == 'title' else 'moved:' + phrase if state == 'linked' else 'phrase:' + phrase)
+        token_notes[i] = code
+    word_row = {}
+    for row_id, (state, positions) in row_state.items():
+        for p in positions:
+            if p is not None:
+                word_row.setdefault(p, (state, row_id))
+    phrases = {id(row): english_phrase(row['english']) for row in hebrew_rows}
+    word_notes = []
+    for k, (_, start, end) in enumerate(tokenized):
+        if any(a <= start < b for a, b in covered):
+            continue
+        state, row_id = word_row.get(k, ('', None))
+        code = ('edition' if row_id is None else state if state.startswith('variant:') or state == 'title'
+                else 'hebrew' if state == 'hebrew-unmatched' else 'nohebrew' if state == 'no-hebrew'
+                else 'split:' + phrases.get(row_id, ''))
+        if word_notes and word_notes[-1][2] == code and word_notes[-1][3] == k - 1:
+            word_notes[-1][1], word_notes[-1][3] = end, k
+        else:
+            word_notes.append([start, end, code, k])
+    return token_notes, [note[:3] for note in word_notes]
+
+
 def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), chapter=None, verse=None, psalm_first=False):
     """Align one verse. Returns (entry or None, stats, details)."""
     for text in (hebrew_text, english_text, title_text or ''):
@@ -371,6 +443,7 @@ def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), c
     linked, cursor = {}, 0
     stats = Counter()
     unmatched_phrases = []
+    row_state = {}  # id(row) -> (status, English word positions) for the draft notes
     for row in english_rows:
         count = len(english_words(english_phrase(row['english'])))
         if not count:
@@ -378,21 +451,28 @@ def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), c
         positions = [target_pairs.get(index) for index in range(cursor, cursor + count)]
         cursor += count
         owned = row_tokens.get(id(row)) if row['word'] else None
+        state = 'linked'
         if not row['word']:
             stats['phrasesWithoutHebrew'] += 1
+            state = 'no-hebrew'
         elif owned is None:
             stats['phrasesHebrewUnmatched'] += 1
+            state = 'hebrew-unmatched'
         elif any(index in excluded for index in owned):
             stats['phrasesVariantSkipped'] += 1
+            state = 'variant:' + next(excluded[index] for index in owned if index in excluded)
         elif any(p is None for p in positions) or positions != list(range(positions[0], positions[0] + count)):
             if psalm_first and not stats['phrasesLinked']:
                 # The table opens a Psalm with its title; the installed BSB
                 # verse does not contain it (the reader shows titles apart).
                 stats['phrasesPsalmTitle'] += 1
+                state = 'title'
             else:
                 stats['phrasesUnmatched'] += 1
                 unmatched_phrases.append(english_phrase(row['english']))
-        else:
+                state = 'unplaced'
+        row_state[id(row)] = (state, positions)
+        if state == 'linked':
             linked[id(row)] = {'row': row, 'owned': owned, 'positions': positions, 'extra': [], 'folded': [], 'flags': set()}
             stats['phrasesLinked'] += 1
     phrase_of = lambda item: english_text[tokenized[item['positions'][0]][1]:tokenized[item['positions'][-1]][2]] if item['positions'] else ''
@@ -490,6 +570,7 @@ def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), c
 
     paired_tokens = {i for owned in row_tokens.values() for i in owned}
     lettered = [i for i, t in enumerate(tokens) if letters(t[0])]
+    token_notes, word_notes = draft_notes(tokens, lettered, tokenized, groups, hebrew_rows, row_tokens, row_state, excluded)
     unmatched_hebrew = [tokens[i][0] for i in lettered if i not in paired_tokens]
     unmatched_rows = [row['word'] for row in hebrew_rows if id(row) not in row_tokens and id(row) not in title_rows]
     stats['hebrewWords'] = len(lettered)
@@ -510,6 +591,7 @@ def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), c
         if owned and (len(owned) > 1 or table_letters(row['word']) != letters(tokens[owned[0]][0])):
             resolved[owned].append(row['word'])
     details = {'installed': unmatched_hebrew, 'table': unmatched_rows, 'phrases': unmatched_phrases,
+               'tokenNotes': token_notes, 'wordNotes': word_notes,
                'variantPlaces': sorted(set(excluded.values())), 'connectives': repairs,
                'resolved': [[' '.join(tokens[i][0] for i in owned), ' '.join(words)] for owned, words in sorted(resolved.items())]}
     if not groups:
@@ -528,6 +610,238 @@ def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), c
     return entry, stats, details
 
 
+# Reviewed chapters ---------------------------------------------------------
+# A review resource (reviewed-bsb-ot/<book>-<chapter>.json) lists, per verse,
+# groups of Hebrew word indexes with English phrases, and explanations for the
+# Hebrew words and English words left unlinked. A phrase is exact text of the
+# verse, selected by {'text', 'occurrence'}: its word sequence and which match.
+
+def book_slug(name):
+    return name.lower().replace(' ', '-')
+
+
+def english_spans(text):
+    return [(m.group(), m.start(), m.end()) for m in EN_WORD.finditer(text)]
+
+
+def phrase_range(text, selector):
+    """(start, end) of a phrase selector in the verse, or ValueError."""
+    words, wanted = english_spans(text), [w for w, _, _ in english_spans(selector['text'])]
+    if not wanted:
+        raise ValueError(f'phrase has no word: {selector["text"]!r}')
+    starts = [i for i in range(len(words) - len(wanted) + 1) if [w for w, _, _ in words[i:i + len(wanted)]] == wanted]
+    n = selector.get('occurrence', 0)
+    if not isinstance(n, int) or not 0 <= n < len(starts):
+        raise ValueError(f'{selector["text"]!r} occurs {len(starts)} time(s) in the verse')
+    start, end = words[starts[n]][1], words[starts[n] + len(wanted) - 1][2]
+    if text[start:end] != selector['text']:
+        raise ValueError(f'{selector["text"]!r} is not the exact text of the verse (there: {text[start:end]!r})')
+    return start, end
+
+
+def resolve_phrase(text, written):
+    """'the word' or 'the#1 word' (the second "the" starts it) -> selector."""
+    written = written.strip()
+    match = re.match(r'^(.*?)#(\d+)(.*)$', written)
+    plain = written if not match else (match.group(1) + match.group(3)).strip()
+    wanted = [w for w, _, _ in english_spans(plain)]
+    if not wanted:
+        raise ValueError(f'phrase has no word: {written!r}')
+    if match and [w for w, _, _ in english_spans(match.group(1))] != wanted[:1]:
+        raise ValueError(f'#n must follow the first word of the phrase: {written!r}')
+    words = english_spans(text)
+    starts = [i for i in range(len(words) - len(wanted) + 1) if [w for w, _, _ in words[i:i + len(wanted)]] == wanted]
+    if match:
+        firsts = [i for i, (w, _, _) in enumerate(words) if w == wanted[0]]
+        n = int(match.group(2))
+        if n >= len(firsts):
+            raise ValueError(f'{wanted[0]!r} occurs only {len(firsts)} time(s): {written!r}')
+        if firsts[n] not in starts:
+            raise ValueError(f'{written!r} is not in the verse at that {wanted[0]!r}')
+        index = firsts[n]
+    else:
+        if len(starts) != 1:
+            raise ValueError(f'{plain!r} occurs {len(starts)} time(s) in the verse' + ('; add #n after its first word' if starts else ''))
+        index = starts[0]
+    start, end = words[index][1], words[index + len(wanted) - 1][2]
+    return {'text': text[start:end], 'occurrence': starts.index(index)}
+
+
+def written_phrase(text, start, end):
+    """The phrase text[start:end] as a reviewer writes it (#n when its first word repeats)."""
+    words = english_spans(text)
+    first = next(i for i, (_, a, _) in enumerate(words) if a == start)
+    same = [i for i, (w, _, _) in enumerate(words) if w == words[first][0]]
+    if len(same) == 1:
+        return text[start:end]
+    cut = words[first][2]
+    return f'{text[start:cut]}#{same.index(first)}{text[cut:end]}'
+
+
+def is_draft(value):
+    return isinstance(value, str) and (value == 'draft' or value.startswith(('draft ', 'draft:')))
+
+
+def check_review_verse(review, hebrew_text, english_text):
+    """Problems with one reviewed verse (empty when every word is accounted for once)."""
+    problems = []
+    if review.get('sourceText') != hebrew_text:
+        problems.append('the reviewed Hebrew differs from the installed verse')
+    if review.get('targetText') != english_text:
+        problems.append('the reviewed English differs from the installed BSB verse')
+    if problems:
+        return problems
+    tokens = hebrew_tokens(hebrew_text)
+    lettered = {i for i, t in enumerate(tokens) if letters(t[0])}
+    words = english_spans(english_text)
+    used_tokens, used_words = set(), set()
+
+    def take_tokens(indexes, what):
+        if not indexes or not all(isinstance(i, int) for i in indexes):
+            problems.append(f'{what}: needs Hebrew word numbers')
+            return
+        for i in indexes:
+            if i not in lettered:
+                problems.append(f'{what}: {i} is not a Hebrew word number of this verse')
+            elif i in used_tokens:
+                problems.append(f'{what}: Hebrew word {i}:{tokens[i][0]} is used twice')
+            used_tokens.add(i)
+
+    def take_phrase(selector, what):
+        try:
+            start, end = phrase_range(english_text, selector)
+        except (ValueError, KeyError, TypeError) as error:
+            problems.append(f'{what}: {error}')
+            return
+        for k, (w, a, b) in enumerate(words):
+            if a >= start and b <= end:
+                if k in used_words:
+                    problems.append(f'{what}: English word {w!r} is used twice')
+                used_words.add(k)
+
+    for group in review.get('groups', []):
+        what = 'g ' + ' '.join(map(str, group.get('sourceTokens', [])))
+        take_tokens(group.get('sourceTokens'), what)
+        if not group.get('targetPhrases'):
+            problems.append(f'{what}: a link needs an English phrase')
+        for selector in group.get('targetPhrases', []):
+            take_phrase(selector, what)
+        if 'note' in group and not str(group['note']).strip():
+            problems.append(f'{what}: empty note')
+    for note in review.get('unmappedSource', []):
+        what = 's ' + ' '.join(map(str, note.get('tokens', [])))
+        take_tokens(note.get('tokens'), what)
+        if not str(note.get('reason', '')).strip():
+            problems.append(f'{what}: needs a reason')
+    for note in review.get('unmappedTarget', []):
+        what = f't {note.get("text", "")}'
+        take_phrase(note, what)
+        if not str(note.get('reason', '')).strip():
+            problems.append(f'{what}: needs a reason')
+    missing = sorted(lettered - used_tokens)
+    if missing:
+        problems.append('Hebrew words not accounted for: ' + ' '.join(f'{i}:{tokens[i][0]}' for i in missing))
+    left = [w for k, (w, _, _) in enumerate(words) if k not in used_words]
+    if left:
+        problems.append('English words not accounted for: ' + ' '.join(left))
+    return problems
+
+
+def review_drafts(review):
+    """Lines of a review resource or verse still marked as draft (they must be reviewed before registering)."""
+    if 'verses' in review:
+        return sum(review_drafts(verse) for verse in review['verses'].values())
+    return (sum(1 for group in review.get('groups', []) if group.get('draft'))
+            + sum(1 for note in review.get('unmappedSource', []) + review.get('unmappedTarget', []) if is_draft(note.get('reason'))))
+
+
+def published_review_entry(review, chapter, verse, resource, digest):
+    """The published verse entry for a reviewed verse (compact New Testament schema)."""
+    hebrew, english = review['sourceText'], review['targetText']
+    tokens = hebrew_tokens(hebrew)
+    groups = []
+    for group in review['groups']:
+        ranges = sorted([tokens[i][1], tokens[i][2]] for i in group['sourceTokens'])
+        targets = sorted(list(phrase_range(english, selector)) for selector in group['targetPhrases'])
+        out = {'source': ranges[0], 'target': targets[0]}
+        if len(ranges) > 1:
+            out['sourceRanges'] = ranges
+        if len(targets) > 1:
+            out['targetRanges'] = targets
+        out['method'] = REVIEW_METHOD
+        if group.get('note'):
+            out['note'] = group['note']
+        groups.append(out)
+    groups.sort(key=lambda group: group['source'])
+    source_notes = sorted(({'chapter': chapter, 'verse': verse, 'startOffset': tokens[i][1], 'endOffset': tokens[i][2],
+                            'reason': note['reason']} for note in review.get('unmappedSource', []) for i in note['tokens']),
+                          key=lambda note: note['startOffset'])
+    target_notes = sorted(({'startOffset': a, 'endOffset': b, 'reason': note['reason']}
+                           for note in review.get('unmappedTarget', []) for a, b in [phrase_range(english, note)]),
+                          key=lambda note: note['startOffset'])
+    return {'sourceText': hebrew, 'targetText': english, **({'sourceAbsent': True} if not hebrew else {}), 'groups': groups,
+            'review': {'method': REVIEW_DESCRIPTION, 'sourceNotes': source_notes, 'targetNotes': target_notes,
+                       'completeAccounting': True, 'resource': resource, 'sha256': digest}}
+
+
+def accepted_reviews(registry_path=REGISTRY, reviews_dir=REVIEWS):
+    """Registered review resources: {(book, chapter): (resource, repo path, sha256)}.
+
+    Unregistered files in the folder are work in progress and are ignored. A
+    registered file must still match its recorded hash and pass every check,
+    with no draft lines left.
+    """
+    registry_path, reviews_dir = Path(registry_path), Path(reviews_dir)
+    if not registry_path.exists():
+        return {}
+    registry = json.loads(registry_path.read_text(encoding='utf-8'))
+    accepted = {}
+    for entry in registry.get('resources', []):
+        if entry.get('status') != 'accepted':
+            continue
+        path = reviews_dir / entry['file']
+        digest = checksum(path)
+        if digest != entry['sha256']:
+            raise ValueError(f'{entry["file"]} changed after it was registered; review and register it again.')
+        resource = json.loads(path.read_text(encoding='utf-8'))
+        if review_drafts(resource):
+            raise ValueError(f'{entry["file"]} still has draft lines.')
+        relative = path.resolve().relative_to(ROOT).as_posix() if path.resolve().is_relative_to(ROOT) else str(path)
+        accepted[(resource['book'], resource['chapter'])] = (resource, relative, digest)
+    return accepted
+
+
+def apply_reviews(item, accepted, hebrew_verses, english_verses):
+    """Replace a book's draft verses by its reviewed chapters (both build modes)."""
+    name = item['book']
+    verses, unavailable = dict(item['verses']), dict(item['unavailable'])
+    for ref, entry in item['verses'].items():
+        resource = (entry.get('review') or {}).get('resource')
+        if resource and not any(r[1] == resource for key, r in accepted.items() if key[0] == name):
+            raise ValueError(f'{name} {ref} carries a review that is no longer registered; rebuild from the table.')
+    chapters = []
+    for (book, chapter), (resource, relative, digest) in sorted(accepted.items(), key=lambda kv: kv[0][1]):
+        if book != name:
+            continue
+        refs = [ref for ref in english_verses if int(ref.split(':')[0]) == chapter]
+        if sorted(resource['verses'], key=lambda r: int(r.split(':')[1])) != refs:
+            raise ValueError(f'{relative} must review every verse of {name} {chapter}.')
+        for ref in refs:
+            review = resource['verses'][ref]
+            problems = check_review_verse(review, hebrew_verses.get(ref, ''), english_verses[ref])
+            if problems:
+                raise ValueError(f'{relative} {ref}: ' + '; '.join(problems))
+            verses[ref] = published_review_entry(review, chapter, int(ref.split(':')[1]), relative, digest)
+            unavailable.pop(ref, None)
+        chapters.append(chapter)
+    order = lambda ref: tuple(map(int, ref.split(':')))
+    item['verses'] = {ref: verses[ref] for ref in sorted(verses, key=order)}
+    item['unavailable'] = {ref: unavailable[ref] for ref in sorted(unavailable, key=order)}
+    item['reviewedChapters'] = chapters
+    item['counts']['reviewedVerses'] = sum(1 for entry in item['verses'].values() if entry.get('review'))
+    return item
+
+
 def unavailable_reason(stats, details):
     if not stats['hebrewWords']:
         return 'no-installed-hebrew'
@@ -541,7 +855,8 @@ def unavailable_reason(stats, details):
 
 
 def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path=VARIANTS_PATH,
-          anchors_path=ANCHORS_PATH, output=OUTPUT, repair_log=REPAIR_LOG, check_hash=True, books=None):
+          anchors_path=ANCHORS_PATH, output=OUTPUT, repair_log=REPAIR_LOG, notes_dir=DRAFT_NOTES,
+          registry=REGISTRY, reviews_dir=REVIEWS, check_hash=True, books=None):
     table_sha = checksum(table_path)
     if check_hash and table_sha != TABLE_SHA256:
         raise ValueError('The table differs from the pinned download. Review it and update TABLE_SHA256 first.')
@@ -553,6 +868,7 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
     bsb_books = {book['name']: book for book in bsb['books']}
     table = read_table(table_path)
     places, listed = load_variant_places(variants_path, anchors_path)
+    accepted = accepted_reviews(registry, reviews_dir)
     provenance = {
         'url': TABLE_URL, 'license': 'Public domain', 'licenseUrl': TABLE_TERMS, 'tableSha256': table_sha,
         'targetSha256': checksum(bsb_path), 'hebrewRevision': HEBREW_REVISION,
@@ -560,14 +876,14 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
         'variantsSha256': checksum(variants_path), 'variantAnchorsSha256': checksum(anchors_path),
     }
     Path(output).mkdir(parents=True, exist_ok=True)
-    manifest, totals, repairs = {}, Counter(), []
+    manifest, repairs = {}, []
     used_table_refs = set()
     for name in books or BOOKS:
         meta = hebrew_files[name]
         hebrew_path = Path(hebrew_dir) / meta['file']
         hebrew_book = json.loads(hebrew_path.read_text(encoding='utf-8'))['books'][0]
         chapters = {chapter['number']: chapter for chapter in hebrew_book['chapters']}
-        verses, unavailable, differences, counts = {}, {}, {}, Counter()
+        verses, unavailable, differences, counts, notes = {}, {}, {}, Counter(), {}
         for chapter in bsb_books[name]['chapters']:
             source_chapter = chapters.get(chapter['number'], {'verses': []})
             source_verses = {verse['number']: verse for verse in source_chapter['verses']}
@@ -580,6 +896,9 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
                 if source is None:
                     unavailable[ref] = 'no-installed-hebrew'
                     counts['versesUnavailable'] += 1
+                    spans = english_spans(target['text'])
+                    if spans:
+                        notes[ref] = {'t': [[spans[0][1], spans[-1][2], 'nohebrewverse']]}
                     continue
                 title = source_chapter.get('superscription') if target['number'] == 1 else None
                 entry, stats, details = link_verse(
@@ -587,6 +906,9 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
                     places=places[name].get((chapter['number'], target['number']), []),
                     chapter=chapter['number'], verse=target['number'], psalm_first=name == 'Psalms' and target['number'] == 1)
                 counts.update(stats)
+                if details['tokenNotes'] or details['wordNotes']:
+                    notes[ref] = {**({'s': {str(i): code for i, code in details['tokenNotes'].items()}} if details['tokenNotes'] else {}),
+                                  **({'t': details['wordNotes']} if details['wordNotes'] else {})}
                 repairs.extend({'book': name, 'ref': ref, **record} for record in details['connectives'])
                 if details['installed'] or details['table'] or details['resolved']:
                     # Recorded whenever the letter sequences are not identical.
@@ -619,7 +941,7 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
             **{'foldedBy' + rule.title().replace('-', ''): counts['folded:' + rule] for rule in ('next-row', 'repeated-word', 'negative', 'number')},
             'connectivesMoved': counts['connectivesMoved'], 'connectivesSkipped': counts['connectivesSkipped'],
             'englishWords': counts['englishWords'], 'englishWordsLinked': counts['englishWordsLinked'],
-            'groups': counts['groups'],
+            'groups': counts['groups'], 'reviewedVerses': 0,
         }
         item = {
             'schemaVersion': 1, 'book': name, 'sourceId': 'WLC-OSHB', 'targetId': 'BSB', 'status': 'draft',
@@ -627,26 +949,76 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
             'compact': COMPACT, 'groupDefaults': {'method': METHOD_ID}, 'counts': counts_out, 'verses': verses, 'unavailable': unavailable,
             'hebrewDifferences': differences, 'variantPlaces': book_places,
         }
-        filename = meta['file']
-        path = Path(output) / filename
-        path.write_text(json.dumps(item, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-        manifest[name] = {'file': filename, 'sha256': checksum(path), 'linkedVerses': len(verses),
-                          'unlinkedVerses': len(unavailable), **counts_out}
-        totals.update({k: v for k, v in counts_out.items() if isinstance(v, int)})
+        apply_reviews(item, accepted, *installed_verses(name, hebrew_book, bsb_books[name]))
+        manifest[name] = write_book(output, meta['file'], item)
+        if notes_dir:
+            Path(notes_dir).mkdir(parents=True, exist_ok=True)
+            (Path(notes_dir) / meta['file']).write_text(json.dumps(
+                {'schemaVersion': 1, 'book': name, 'about': 'Why the publisher-table draft leaves words unlinked, for '
+                 'scripts/original-languages/ot-review.py totext (codes: NOTE_TEXT in build-bsb-ot-links.py).',
+                 'verses': notes}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
     leftover = sorted(key for key in table if key not in used_table_refs and key[0] in (books or BOOKS))
     index = {
         'schemaVersion': 1, 'sourceId': 'WLC-OSHB', 'targetId': 'BSB', 'status': 'draft', 'method': METHOD,
-        'provenance': provenance, 'counts': dict(totals),
+        'provenance': provenance, 'counts': totals_of(manifest),
         'variantPlaces': [{'id': p['id'], 'ref': p['ref'], 'kind': p['kind'], 'preferred': p['preferred'],
                            'skippedWords': [w['id'] for w in p['words']], 'skippedNeighbours': [w['id'] for w in p['neighbours']],
                            **({'unlocated': p['unlocated']} if p['unlocated'] else {})} for p in listed],
         'tableVersesWithoutBsbVerse': [f'{b} {c}:{v}' for b, c, v in leftover],
         'connectiveLog': Path(repair_log).relative_to(ROOT).as_posix() if Path(repair_log).is_relative_to(ROOT) else str(repair_log),
+        'reviewedResources': reviewed_resources(accepted),
         'books': manifest,
     }
     (Path(output) / 'index.json').write_text(json.dumps(index, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     if repair_log:
         write_repair_log(repair_log, repairs)
+    return index
+
+
+def installed_verses(name, hebrew_book, bsb_book):
+    """{ref: Hebrew text} and {ref: BSB text}, in BSB order, for one book."""
+    hebrew = {f"{c['number']}:{v['number']}": v['text'] for c in hebrew_book['chapters'] for v in c['verses']}
+    english = {f"{c['number']}:{v['number']}": v['text'] for c in bsb_book['chapters'] for v in c['verses']}
+    return hebrew, english
+
+
+def write_book(output, filename, item):
+    path = Path(output) / filename
+    path.write_text(json.dumps(item, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+    return {'file': filename, 'sha256': checksum(path), 'linkedVerses': len(item['verses']),
+            'unlinkedVerses': len(item['unavailable']), **item['counts']}
+
+
+def totals_of(manifest):
+    totals = Counter()
+    for meta in manifest.values():
+        totals.update({k: v for k, v in meta.items() if isinstance(v, int) and k not in ('linkedVerses', 'unlinkedVerses')})
+    return dict(totals)
+
+
+def reviewed_resources(accepted):
+    return [{'file': relative, 'sha256': digest} for _, relative, digest in sorted(accepted.values(), key=lambda r: r[1])]
+
+
+def apply_registered_reviews(output=OUTPUT, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, registry=REGISTRY, reviews_dir=REVIEWS):
+    """Re-apply the registered reviews to the committed files (no table needed).
+
+    Gives the same bytes as a full build. A review that was withdrawn cannot be
+    undone this way: rebuild from the table.
+    """
+    accepted = accepted_reviews(registry, reviews_dir)
+    index = json.loads((Path(output) / 'index.json').read_text(encoding='utf-8'))
+    hebrew_index = json.loads((Path(hebrew_dir) / 'index.json').read_text(encoding='utf-8'))
+    hebrew_files = {book['name']: book for book in hebrew_index['books']}
+    bsb_books = {book['name']: book for book in json.loads(Path(bsb_path).read_text(encoding='utf-8'))['books']}
+    for name, meta in index['books'].items():
+        item = json.loads((Path(output) / meta['file']).read_text(encoding='utf-8'))
+        hebrew_book = json.loads((Path(hebrew_dir) / hebrew_files[name]['file']).read_text(encoding='utf-8'))['books'][0]
+        apply_reviews(item, accepted, *installed_verses(name, hebrew_book, bsb_books[name]))
+        index['books'][name] = write_book(output, meta['file'], item)
+    index['counts'] = totals_of(index['books'])
+    index['reviewedResources'] = reviewed_resources(accepted)
+    (Path(output) / 'index.json').write_text(json.dumps(index, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     return index
 
 
@@ -665,11 +1037,19 @@ def write_repair_log(path, repairs):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument('table', type=Path, help='bsb_tables.tsv from ' + TABLE_URL)
+    parser.add_argument('table', type=Path, nargs='?', help='bsb_tables.tsv from ' + TABLE_URL)
+    parser.add_argument('--apply-reviews', action='store_true',
+                        help='Only re-apply the registered reviews to the committed files (no table needed)')
     parser.add_argument('--output', type=Path, default=OUTPUT)
     parser.add_argument('--repair-log', type=Path, default=REPAIR_LOG, help='Where to list the connective repairs')
     parser.add_argument('--book', action='append', choices=BOOKS, help='Limit to these books (for checking only)')
     args = parser.parse_args()
+    if args.apply_reviews:
+        index = apply_registered_reviews(args.output)
+        print(json.dumps({'reviewedResources': len(index['reviewedResources']), 'reviewedVerses': index['counts'].get('reviewedVerses', 0)}))
+        return 0
+    if not args.table:
+        parser.error('the table is required (or use --apply-reviews)')
     index = build(args.table, output=args.output, repair_log=args.repair_log, books=args.book)
     counts = index['counts']
     print(json.dumps({key: counts.get(key, 0) for key in (

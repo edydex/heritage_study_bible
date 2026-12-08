@@ -282,9 +282,14 @@ variant reading; they return with **Show: Masoretic text**. A linked BSB word
 opens its Hebrew lemma in Word Study. Book files load only when opened.
 
 The files are compact: a group omits its id, its same-verse `sourceAnchors` and
-the default method; the reader's loader restores them. Review rules for the
-coming author and peer reviews are in
+the default method; the reader's loader restores them. Chapters are reviewed with
+`scripts/original-languages/ot-review.py` (totext, fromtext, register) under the
+rules and workflow in
 [claude-review-notes/README-ot.md](word-links/claude-review-notes/README-ot.md).
+A registered chapter (`bsb-ot-review-status.json`, files in `reviewed-bsb-ot/`)
+replaces the draft for that chapter, and the box then says its links are
+reviewed. `build-bsb-ot-links.py --apply-reviews` re-applies the registered
+reviews without the table; the full build applies them too.
 
 Of 269,709 table phrases, 267,991 are linked (99.4%), and 270,950 of 305,137
 Hebrew words: 2,956 folded words are linked and 15,040 are not; 1,549 opening

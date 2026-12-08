@@ -33,6 +33,7 @@ export function loadGreekWordLinks(book, targetId = 'BSB') {
 export const HEBREW_SOURCE_REVISION = '3d15126fb1ef74867fc1434be1942e837932691f'
 export const hebrewWordLinkTranslations = ['BSB']
 export const OT_WORD_LINKS_NOTE = 'Word links for the Old Testament come from Berean’s translation tables and are not yet reviewed.'
+export const OT_WORD_LINKS_REVIEWED_NOTE = 'Word links in this chapter start from Berean’s translation tables and are reviewed.'
 // Old Testament files are compact: a group omits its id (its index in the
 // verse), its sourceAnchors (its source ranges in that verse) and a method
 // equal to the file's default. Restore the New Testament shape the reader

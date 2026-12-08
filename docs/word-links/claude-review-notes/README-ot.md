@@ -8,6 +8,39 @@ been done yet. These rules guide the coming reviews. The rules in
 over-claim (2); English-only words get `t` (7); names link despite spelling (8);
 notes are one factual sentence (11). Below, "the table" means Berean's rows.
 
+## Workflow
+
+`scripts/original-languages/ot-review.py` (no table download needed):
+
+```sh
+# 1. Author: write the chapter as review text (the draft, or the reviewed file if there is one).
+python3 -I scripts/original-languages/ot-review.py totext Jonah 1 /tmp/jonah-1.txt
+# 2. Edit every verse: confirm or correct each "// draft" link and "draft:" reason.
+# 3. Turn it back into reviewed-bsb-ot/jonah-1.json; repeat until it reports 0 problems.
+python3 -I scripts/original-languages/ot-review.py fromtext /tmp/jonah-1.txt
+# 4. Peer: start again from the reviewed file, check every verse, correct, fromtext again.
+python3 -I scripts/original-languages/ot-review.py totext Jonah 1 /tmp/jonah-1.peer.txt
+# 5. Write both notes (bsb-ot/jonah-1.md, bsb-ot/jonah-1.peer.md), then register.
+#    This refuses draft lines, records the hashes and re-applies every registered review.
+python3 -I scripts/original-languages/ot-review.py check Jonah 1 --strict
+python3 -I scripts/original-languages/ot-review.py register Jonah 1 \
+    --author docs/word-links/claude-review-notes/bsb-ot/jonah-1.md \
+    --peer docs/word-links/claude-review-notes/bsb-ot/jonah-1.peer.md
+```
+
+The text format is the New Testament one, with Hebrew words: `HE:` the
+Hebrew verse, `TOK:` its numbered words (split at spaces and after maqqef),
+`EN:` the BSB verse with repeated words numbered (`the#1`). Decision lines are
+`g <words> = <phrase> + <phrase> // note`, `s <words> = reason` and
+`t <phrase> = reason`. Every Hebrew word and every English word is accounted
+for exactly once. Links taken from the table end in `// draft` (`+folded`,
+`+connective` name the builder's repairs), and reasons taken from it start
+with `draft:`. Remove the marker once a line is reviewed, and give a reason
+in your own words. A registered chapter replaces the draft for that chapter;
+its groups are marked `explicit-assistant-verse-review`, and the reader says
+the chapter is reviewed. Withdrawing a registered review needs a full rebuild
+from the table.
+
 ## The unit
 
 1. **A whole OSHB word is the unit**, as installed: words split at spaces and

@@ -4,7 +4,7 @@ import { fireEvent, render, screen, waitFor, within } from '@testing-library/rea
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import ParallelBibleChapter from './ParallelBibleChapter'
 import { HEBREW_READING_STORAGE_KEY } from '../data/hebrewVariants'
-import { OT_WORD_LINKS_NOTE } from '../data/originalLanguages'
+import { OT_WORD_LINKS_NOTE, OT_WORD_LINKS_REVIEWED_NOTE } from '../data/originalLanguages'
 
 const read = path => JSON.parse(readFileSync(resolve(path), 'utf8'))
 const hebrew = read('public/data/original-languages/hebrew/genesis.json').books[0].chapters
@@ -26,6 +26,8 @@ function renderChapter(number) {
     primaryTranslationId="BSB" secondaryTranslationId="ORIGINAL"
     hasCommentary={() => false} isBookmarked={() => false} onVerseClick={() => {}} onBookmarkToggle={() => {}} />)
 }
+const jonahHebrew = read('public/data/original-languages/hebrew/jonah.json').books[0].chapters
+const jonahBsb = read('public/data/translations/BSB.json').books.find(book => book.name === 'Jonah').chapters
 const bsbWord = (container, verse, text) => [...container.querySelectorAll(`[data-translation="BSB"][data-verse="${verse}"] [data-word-link]`)]
   .find(node => node.textContent === text)
 
@@ -35,6 +37,23 @@ describe('Old Testament BSB links beside the Hebrew', () => {
     expect(await screen.findAllByText(OT_WORD_LINKS_NOTE, {}, LOAD)).toHaveLength(1)
     await waitFor(() => expect(bsbWord(container, 1, 'created')).toHaveAttribute('data-word-paired', 'true'), LOAD)
     expect(screen.getByLabelText('Word links')).toBeChecked()
+  })
+
+  it('says per chapter whether its links are reviewed', async () => {
+    // Mark Jonah 1 as reviewed in the served file; Jonah 2 stays a draft.
+    const jonah = read('public/data/original-languages/bsb-ot-word-links/jonah.json')
+    for (const [ref, entry] of Object.entries(jonah.verses)) if (ref.startsWith('1:')) entry.review = { completeAccounting: true }
+    const served = fetch.getMockImplementation()
+    fetch.mockImplementation(async url => String(url).endsWith('bsb-ot-word-links/jonah.json') ? { ok: true, json: async () => jonah } : served(url))
+    const chapter = number => <ParallelBibleChapter bookName="Jonah"
+      primaryChapter={jonahBsb.find(item => item.number === number)} secondaryChapter={jonahHebrew.find(item => item.number === number)}
+      primaryTranslationId="BSB" secondaryTranslationId="ORIGINAL"
+      hasCommentary={() => false} isBookmarked={() => false} onVerseClick={() => {}} onBookmarkToggle={() => {}} />
+    const { container, rerender } = render(chapter(1))
+    expect(await screen.findByText(OT_WORD_LINKS_REVIEWED_NOTE, {}, LOAD)).toHaveAttribute('data-ot-word-links-note', 'reviewed')
+    rerender(chapter(2))
+    await waitFor(() => expect(container.querySelector('[data-ot-word-links-note]')).toHaveAttribute('data-ot-word-links-note', 'draft'), LOAD)
+    expect(screen.getByText(OT_WORD_LINKS_NOTE)).toBeInTheDocument()
   })
 
   it('drops the link of a Masoretic word hidden behind a preferred reading and restores it with the Masoretic text', async () => {
