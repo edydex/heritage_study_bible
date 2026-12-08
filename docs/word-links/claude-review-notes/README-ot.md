@@ -264,6 +264,9 @@ every reviewer handles these the same way.
     English and the repeats are `s` (Zechariah 12:12–14 לְבָד; Ecclesiastes
     3:14). Joining the repeats across other words into one group is not
     allowed (rule 20). The reverse, an English word stated again, is rule 32.
+    A doubled word side by side that forms one expression is a construction,
+    not a repeat: it is joined (rule 18): אִישׁ־אֶחָד אִישׁ־אֶחָד "each"
+    (Joshua 3:12), מִזֶּה וּמִזֶּה "on both sides" (Joshua 8:33).
 43. **The BSB reads the same consonants another way**, with no variant place
     recorded: other vowels or another word division (Micah 6:10 הַאִשׁ read as
     "Can I forget"; Proverbs 12:28 אַל read as אֶל "to"; Proverbs 30:1
