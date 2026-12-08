@@ -131,3 +131,5 @@ unless), and 34 rows were joined into one unit with their English unchanged
 - 26:4: `t Him`, or Ἰησοῦν = Jesus + Him (one object for both verbs)?
 - 26:45: λοιπόν = still. I am fairly but not fully sure this is the word
   BSB renders as "still".
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 26:39 the second "will" now links to θέλω, understood again in "but as You"; it was `t`.

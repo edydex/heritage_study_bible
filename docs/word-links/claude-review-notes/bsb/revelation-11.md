@@ -153,3 +153,5 @@ Wrong or over-claiming content links:
 - 11:9 "all" `t` with ἐκ `s`. One could argue that "all" renders the
   partitive subject, but ἐκ does not mean "all", so I did not link it.
 - 11:1 "count" on μέτρησον. The alternative is "count the number of" `t`.
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 11:15 the second "kingdom" now links to βασιλεία, understood again with the predicate genitive; "the" stays `t`.

@@ -112,3 +112,5 @@ Joined units (English unchanged): 13:1 Πᾶσα ψυχή = "Everyone", εἰ μ
   renderings of the same meaning; `s` + `t` is the stricter alternative.
 - 13:10 τῷ πλησίον joined; 13:9 keeps τόν (before πλησίον σου) as `s`
   because "your" belongs to σου.
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 13:9 "commandments" in "The commandments" now links to ἐντολή, understood with the list that τό introduces; it was `t`.

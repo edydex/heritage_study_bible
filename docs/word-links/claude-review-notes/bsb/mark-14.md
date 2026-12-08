@@ -119,3 +119,5 @@ Words moved to their own Greek word:
   "to" on τῷ instead.
 - 14:8: εἰς → "of" in "in advance of My burial" and τόν → My are kept from the
   publisher; both are loose.
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 14:36 the second "will" now links to θέλω, understood again in "but what You"; it was `t`.

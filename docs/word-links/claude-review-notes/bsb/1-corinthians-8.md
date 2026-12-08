@@ -116,3 +116,5 @@ Joined units (English unchanged): 8:2 εἴ τις "The one who"; 8:3 εἰ … 
   Greek subject is the conscience, but "will he" stays on the verb.
   Possible alternative: αὐτοῦ `s` and "with" `t`.
 - 8:13: ἀδελφόν μου is joined to "him"; τόν is `s`.
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 8:5 the second "so-called" now links to λεγόμενοι, which BSB reads as understood again with the many gods; it was `t`.

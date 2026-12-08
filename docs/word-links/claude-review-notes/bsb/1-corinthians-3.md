@@ -129,3 +129,5 @@ catches". Also joined, with a supplied word moved to `t` (listed above):
 - 3:13 ἑκάστου = "his" (BSB refers back to "anyone" in 3:12); `s` + `t` is
   the stricter alternative.
 - 3:3 ὅπου = "since" (causal use of "where"); 3:2 Ἀλλ’ = "In fact".
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 3:2 the repeated "solid food" now links to βρῶμα, understood again with ready; "for" stays `t`.

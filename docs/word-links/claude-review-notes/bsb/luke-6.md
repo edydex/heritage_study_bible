@@ -80,3 +80,5 @@ Prepositions and "the" on a lone article, "a" with its noun, and rule 3 units:
 - 6:47: Πᾶς = he. The alternative is `s` for Πᾶς and "he is" on ἐστίν.
 - 6:4: καί 7 = "and" before ate, and καί 14 = "and" before gave, following BSB's reordered list.
 - 6:42: ἐν = of (after take … out) and ἐν = from (after remove) are linked with notes; `s` is the alternative.
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 6:45 the repeated "treasure of ... heart" now links to θησαυροῦ and καρδίας, understood again with the evil one; "his" stays `t`.
