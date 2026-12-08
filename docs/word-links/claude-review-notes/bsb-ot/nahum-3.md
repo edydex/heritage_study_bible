@@ -30,3 +30,5 @@ All 19 verses checked against the draft from Berean's table. 195 of the 218 draf
 - 3:13: בְּרִיחָיִךְ "your bars" stays on "their bars", with a note on the change of person; "are wide open" stays on the folded pair פָּתוֹחַ נִפְתְּחוּ.
 - 3:14: "kiln" stays `t`, as Berean brackets it.
 - 3:1: "full of lies" keeps "full" on כֻּלָּהּ "all of her", BSB's rendering; מְלֵאָה gives the second "full".
+
+2026-12-08 (lead): 3:13: "like" in "like your women" is `t`; נָשִׁים has no comparative particle (rule 14).

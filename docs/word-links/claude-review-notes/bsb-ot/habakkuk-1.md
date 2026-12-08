@@ -41,3 +41,5 @@ All 17 verses checked against the draft from Berean's table. 140 of the 181 draf
 - 1:9: the table's "bent" (מְגַמַּת), "their hordes" (פְּנֵיהֶם) and "advance like the east wind" (קָדִימָה) are kept; the Hebrew is obscure and I found no clearly better split.
 - 1:11: "They" for זוּ is kept.
 - 1:13: "too" on מֵרְאוֹת and "Your" as `t` are rule-16 and rule-14 readings a peer may prefer to leave with טְהוֹר עֵינַיִם.
+
+2026-12-08 (lead): 1:11: "like" in "like the wind" is `t`; רוּחַ has no comparative particle (rule 14).
