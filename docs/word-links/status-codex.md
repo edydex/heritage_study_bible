@@ -8,6 +8,8 @@
 
 ## Done
 
+- Drafted note-only Hebrew variants [batch 02](codex-findings/hebrew-variants-noted/batch-02.md), Exodus 34:11 to Leviticus 17:4. Reviewed 30 verses, drafted 10 records and dropped 20 verses with reasons. Claude’s independent review is pending.
+
 - Drafted note-only Hebrew variants [batch 01](codex-findings/hebrew-variants-noted/batch-01.md), Genesis 5:22 to Exodus 33:2. Reviewed 30 verses, drafted 26 records and dropped 10 verses with reasons. Claude’s independent review is pending.
 
 - Completed the KJV New Testament word-by-word review with 47 newly reviewed verses in Revelation 21–22. Kept the distinct wash-robes and do-commandments phrases in 22:14 and tree and book readings in 22:19. Preserved the 2,025 KJV reviews and three Greek-only entries accepted at the start of this pass.
