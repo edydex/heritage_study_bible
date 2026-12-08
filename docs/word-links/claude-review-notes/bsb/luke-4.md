@@ -83,3 +83,5 @@ Other words on the wrong Greek word:
 - 4:26: εἰς Σάρεπτα = "of Zarephath" (the εἰς-phrase recast as the widow's town), with πρός = "to". The alternative is εἰς = `s`.
 - 4:19 and 4:35 kept publisher rows: Κυρίου = "of the Lord’s" (rather than "of" on δεκτόν = favor), and ἀπ’ = "out of" in "Come out of him" (the "out" could be read as ἔξελθε's prefix; kept for consistency with Mark 1:25).
 - 4:40: "with various" on ποικίλαις follows Mark 1:34. Elsewhere in this chapter the dative "in a" goes with its noun (4:33).
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 4:6 the second "all" now links to ἅπασαν and 4:41 "demons" to δαιμόνια; both were `t`.

@@ -90,3 +90,5 @@ Joined units (rule 3): verbs with εἰς rendered as transitive verbs (11:1,
   In each case "it" could be `t` instead.
 - 11:27: "After" is on the middle καί, and "and" before "the chief priests" is
   `t`. The other option is the middle καί → "and", with "After" as `t`.
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 11:8 the second "spread" now links to ἔστρωσαν and 11:11 "went" to εἰσῆλθεν; both were `t`.

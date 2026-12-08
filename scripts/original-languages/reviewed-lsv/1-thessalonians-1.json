@@ -86,7 +86,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the",
+              "text": "the",
               "occurrence": 0
             }
           ]
@@ -96,6 +96,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "to",
+              "occurrence": 0
+            },
             {
               "text": "assembly",
               "occurrence": 0
@@ -493,22 +497,12 @@
         },
         {
           "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            9,
             10
           ],
           "targetPhrases": [
             {
-              "text": "love",
+              "text": "of the love",
               "occurrence": 0
             }
           ]
@@ -548,22 +542,12 @@
         },
         {
           "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            14,
             15
           ],
           "targetPhrases": [
             {
-              "text": "hope",
+              "text": "of the hope",
               "occurrence": 0
             }
           ]
@@ -1000,13 +984,8 @@
             {
               "text": "in",
               "occurrence": 2
-            },
-            {
-              "text": "in",
-              "occurrence": 3
             }
-          ],
-          "note": "The one ἐν before Spirit governs the coordinated Spirit and assurance datives; LSV repeats in in the two English limbs, both anchored to that actual shared preposition."
+          ]
         },
         {
           "sourceTokens": [
@@ -1154,7 +1133,13 @@
           "reason": "The Greek article has no separate English article in this noun phrase; the English noun, modifier, or coordination expresses its reference."
         }
       ],
-      "unmappedTarget": [],
+      "unmappedTarget": [
+        {
+          "text": "in",
+          "occurrence": 3,
+          "reason": "LSV follows the TR, which prints ἐν before assurance (KJV review); N1904 has it once."
+        }
+      ],
       "review": {
         "reference": "https://biblehub.com/interlinear/1_thessalonians/1-5.htm"
       }
@@ -1235,7 +1220,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the",
+              "text": "the",
               "occurrence": 0
             }
           ]
@@ -1245,6 +1230,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 1
+            },
             {
               "text": "LORD",
               "occurrence": 0
@@ -1591,8 +1580,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the",
-              "occurrence": 0
+              "text": "the",
+              "occurrence": 1
             }
           ]
         },
@@ -1601,6 +1590,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            },
             {
               "text": "LORD",
               "occurrence": 0

@@ -115,3 +115,5 @@ No cross-verse links.
 - 10:14: "in#1" of "believe in" put on πιστεύσωσιν (no Greek preposition in
   that clause), while "in#0" is the Greek εἰς of the first clause.
 - 10:18: "they did" `t`; it could be argued as ἤκουσαν understood again.
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 10:12 the predicate "Lord" now links to Κύριος; "is" stays `t`.

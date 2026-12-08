@@ -184,3 +184,5 @@ Other:
 - 18:17 ὁ ἐπὶ τόπον πλέων (4 tokens) joined = "passenger".
 - 18:12 ξύλον = "of#2 + wood#0": "of" placed on the head noun of an
   accusative item (the publisher had it on πᾶν).
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 18:18 "city" in "What city" now links to πόλει, understood with τίς; it was `t`.
