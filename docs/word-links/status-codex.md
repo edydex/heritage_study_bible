@@ -8,6 +8,8 @@
 
 ## Done
 
+- Drafted note-only Hebrew variants [batch 01](codex-findings/hebrew-variants-noted/batch-01.md), Genesis 5:22 to Exodus 33:2. Reviewed 30 verses, drafted 26 records and dropped 10 verses with reasons. Claude’s independent review is pending.
+
 - Completed the KJV New Testament word-by-word review with 47 newly reviewed verses in Revelation 21–22. Kept the distinct wash-robes and do-commandments phrases in 22:14 and tree and book readings in 22:19. Preserved the 2,025 KJV reviews and three Greek-only entries accepted at the start of this pass.
 
 - Added 98 independently reviewed KJV verses in Revelation 16–20. The KJV kings clause in 17:10 uses the actual Greek tokens in 17:9. Checked the distinct title at 16:5, the names and groups in the fall of Babylon, and the throne and God readings and second-death wording in chapter 20.
