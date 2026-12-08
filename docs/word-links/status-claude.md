@@ -168,6 +168,22 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
   - No wrong main link was found. Most errors are "split pairs": a Greek
     word marked untranslated while its Russian rendering is marked as having
     no Greek source.
+- **2026-12-08: fixes from the December 2026 NT audit** (branch
+  `claude/lsv-link-fixes`). Lists and reasons:
+  `claude-review-notes/lsv/audit-fixes-2026-12-08.md`.
+  - LSV-1: 906 of 950 groups with "of/to/in ..." on a bare article now keep
+    the preposition with the head (532 moved, 374 article+head joined).
+    43 stay, where the article is the only case marker (6 indeclinable
+    heads, 25 prepositional phrases, 2 adverbs, 4 in Romans 13:7, 1 own
+    head, 5 heads unpaired as another reading).
+  - LSV-3: 32 groups in 31 verses move "do" from the negative to the verb.
+  - LSV-2: 86 of 190 English repeats, in 78 verses, render a TR-only word
+    (KJV review evidence) and are now `t` with a TR reason; 20 need a TR
+    check and stay linked; 84 are English repeats.
+  - BSB: 22 verses link a repeat of a word understood again (rule 7),
+    including Hebrews 13:14 "city".
+  - README rule 7 now says plainly how names for pronouns, added tense
+    auxiliaries and words understood again are linked.
 
 ## Ready to merge
 
