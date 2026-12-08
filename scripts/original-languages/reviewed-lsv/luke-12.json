@@ -3588,14 +3588,9 @@
           "targetPhrases": [
             {
               "text": "my",
-              "occurrence": 1
-            },
-            {
-              "text": "my",
               "occurrence": 2
             }
-          ],
-          "note": "The actual final μου possessive governs the coordinated grain and good-things objects owned by the speaker. English repeats my for both same-owner conjuncts; no second independent possessive pronoun is printed."
+          ]
         }
       ],
       "unmappedSource": [
@@ -3618,7 +3613,13 @@
           "reason": "Greek article has no separate English word in this noun phrase."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "my",
+          "occurrence": 1,
+          "reason": "LSV follows the TR, which prints μου with products (KJV review); N1904 has it only with the good things."
+        }
+      ]
     },
     "12:19": {
       "sourceText": "καὶ ἐρῶ τῇ ψυχῇ μου Ψυχή, ἔχεις πολλὰ ἀγαθὰ κείμενα εἰς ἔτη πολλά· ἀναπαύου, φάγε, πίε, εὐφραίνου.",
@@ -7201,14 +7202,9 @@
           "targetPhrases": [
             {
               "text": "watch",
-              "occurrence": 0
-            },
-            {
-              "text": "watch",
               "occurrence": 1
             }
-          ],
-          "note": "One actual watch noun governs the coordinated second/third alternatives. English repeats watch for both same-kind alternatives; no second source watch noun is printed."
+          ]
         },
         {
           "sourceTokens": [
@@ -7217,14 +7213,9 @@
           "targetPhrases": [
             {
               "text": "he may come",
-              "occurrence": 0
-            },
-            {
-              "text": "he may come",
               "occurrence": 1
             }
-          ],
-          "note": "One actual coming subjunctive governs both the second-watch and third-watch alternatives. English repeats that same conditional coming predicate; no second Greek coming verb is invented."
+          ]
         },
         {
           "sourceTokens": [
@@ -7295,6 +7286,16 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "he may come",
+          "occurrence": 0,
+          "reason": "LSV follows the TR, which has ἔλθῃ with the second watch as well (KJV review); N1904 writes it once, after the third."
+        },
+        {
+          "text": "watch",
+          "occurrence": 0,
+          "reason": "LSV follows the TR, which has φυλακῇ with the second watch as well (KJV review); N1904 writes it once, after the third."
+        },
         {
           "text": "[it]",
           "occurrence": 0,

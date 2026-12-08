@@ -102,3 +102,5 @@ Other words on the wrong Greek word:
 - 17:9: ἔχει = Does he and χάριν = thank kept from the publisher; the alternative is joining the idiom ἔχει χάριν = Does he thank.
 - 17:22: ἡμέραι = The time kept from the publisher, although the Greek has no article.
 - 17:17: Οὐχ = not linked as the same negative in another form. If BSB's Greek differs in some other word here, "Were not" should instead be checked against the reading.
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 17:33 the repeated "his life" now links to αὐτοῦ and ψυχήν, understood again as the object of loses; it was `t`.

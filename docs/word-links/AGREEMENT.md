@@ -19,6 +19,7 @@ matching prefix wins.
 | SYNO-W links (finished; audit and corrections) | Claude | `reviewed-syno-w/`, `syno-w-review-status.json`, `build-synodal-links.py`, `syno-w-word-links/`, `src/data/synodalTextAdditions.json`, `docs/SYNO-W-WORD-LINKS.md` |
 | Checker and Claude's notes | Claude | `scripts/original-languages/verify-word-links.py`, `draft-review-from-links.py`, `docs/word-links/status-claude.md`, `docs/word-links/claude-review-notes/` |
 | UKRK links | Codex | `reviewed-ukrk/`, `ukrk-review-status.json`, `build-ukrk-links.py`, `ukrk-word-links/`, `src/data/ukrkTextAdditions.json`, `public/data/verse-layout/UKRK.json` |
+| Textus Receptus text and Word Study index (no word links) | Claude | `build-greek-tr.py`, `test_greek_tr.py`, `greek-nt-tr.json`, `greek-concordance-tr.json` |
 | App code, Word Study screen, deploys | Claude (from 2026-12-04, owner's decision) | `src/` (except the UKRK files above), `e2e/`, `tests/`, `android/`, `package*.json`, `docs/ORIGINAL-LANGUAGES.md`; heritage.faith deploys |
 | Codex's status file | Codex | `docs/word-links/status-codex.md` |
 | Shared engine | Both, by request | `compile-reviewed-links.py`, `reviewed_link_resources.py`, `shared_phrase_links.py`, `audit-nt-word-links.py`, `greek-nt-n1904.json`, `greek-concordance.json`, `greek-nt-metadata-errata.json`. Changing these changes every translation's output: post a request in your status file and wait for the owner's OK. |

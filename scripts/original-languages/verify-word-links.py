@@ -63,6 +63,10 @@ OWNERS = {
     'scripts/original-languages/test_ot_review.py': 'claude',
     'scripts/original-languages/reviewed-bsb-ot/': 'claude',
     'scripts/original-languages/bsb-ot-review-status.json': 'claude',
+    'scripts/original-languages/build-greek-tr.py': 'claude',
+    'scripts/original-languages/test_greek_tr.py': 'claude',
+    'public/data/original-languages/greek-nt-tr.json': 'claude',
+    'public/data/original-languages/greek-concordance-tr.json': 'claude',
     # Codex
     'scripts/original-languages/reviewed-ukrk/': 'codex',
     'scripts/original-languages/ukrk-review-status.json': 'codex',

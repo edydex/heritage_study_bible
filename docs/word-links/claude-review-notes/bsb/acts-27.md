@@ -171,3 +171,5 @@ Other words on the wrong Greek word:
   "of us".
 - 27:2 and 27:5 "coast of" `t`; the alternative keeps the publisher's κατά
   = along/off the coast of.
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 27:12 the second "Phoenix" now links to Φοίνικα as the subject of the apposition λιμένα; only "was" stays `t`.

@@ -1,6 +1,6 @@
 # Original languages in parallel reading
 
-Choose **Original languages** in the Parallel Bible selector. The reader names the actual source witness: **Leningrad Codex (UXLC 2.6) · Open Scriptures Hebrew Bible** for Hebrew and Aramaic, and **Nestle 1904** for the Greek New Testament. These are named textual editions, not a claim to possess the authors' lost physical manuscripts. The Septuagint is an ancient Greek translation of the Old Testament and can be a separate named option later.
+Choose **Original languages** in the Parallel Bible selector. The reader names the actual source witness: **Leningrad Codex (UXLC 2.6) · Open Scriptures Hebrew Bible** for Hebrew and Aramaic, and **Nestle 1904** (the default) or the **Textus Receptus (Scrivener 1894)** for the Greek New Testament; see [Textus Receptus](#textus-receptus). These are named textual editions, not a claim to possess the authors' lost physical manuscripts. The Septuagint is an ancient Greek translation of the Old Testament and can be a separate named option later.
 
 The NT package contains 27 books, 260 chapters and 7,943 verse records. The OT package contains all 39 books and 23,144 mapped verse records, with Hebrew/Aramaic language labels from OSHB morphology and right-to-left display. The exact written reading remains in the verse; traditional read-aloud alternatives (**qere**) appear separately, never concatenated as though both were spoken text. Pointing and cantillation are preserved without Unicode normalization; morphological slashes are display separators and are removed.
 
@@ -242,9 +242,10 @@ Changing BSB text or the Greek source requires regeneration and review.
 With **BSB** beside **Original languages** in an Old Testament book, Hebrew and
 Aramaic words share colors with their BSB phrases, as in the New Testament. The
 box above the chapter says: “Word links for the Old Testament come from
-Berean’s translation tables and are not yet reviewed.” Every group is a
-`publisher-table-draft`, some marked `+folded` or `+connective` (below); none
-has an assistant or reader review yet.
+Berean’s translation tables and are not yet reviewed.” Unreviewed chapters keep
+the `publisher-table-draft` groups, some marked `+folded` or `+connective`
+(below); a chapter registered after assistant review replaces them, and its box
+says the links are reviewed (see the end of this section).
 
 `scripts/original-languages/build-bsb-ot-links.py` reads the publisher table
 ([bsb_tables.tsv](https://bereanbible.com/bsb_tables.tsv), public domain under
@@ -324,6 +325,106 @@ npx vitest run src/services/otWordLinks.test.js src/components/ParallelBibleChap
 npx playwright test e2e/ot-bsb-word-links.spec.js
 ```
 
+## Textus Receptus
+
+For the New Testament, **Greek text: Nestle 1904 · Textus Receptus (Scrivener 1894)**
+chooses the Greek shown in the Original column. The same choice appears under
+**New Testament Greek text** in the Parallel Bible selector. Nestle 1904 stays
+the default. The choice is remembered on the device (`heritage-greek-nt-source`
+in local storage; without storage it lasts until reload). Old Testament books
+always show the Hebrew and Aramaic text.
+
+**Edition.** Scrivener's 1894 Textus Receptus, taken from Maurice A. Robinson's
+tagged Textus Receptus: [byztxt/greektext-textus-receptus](https://github.com/byztxt/greektext-textus-receptus/tree/33af6e9361f8db0afd353714d05c75f44e5555b9/parsed),
+commit `33af6e9361f8db0afd353714d05c75f44e5555b9`. Licence: public domain
+(“Public Domain. Copy freely.”). Credit: Frederick H. A. Scrivener; Maurice A.
+Robinson (text, Strong's numbers and parsing); Ulrik Sandborg-Petersen (maintainer).
+At each of the source's **261** `| A | B |` variant places, A is Stephanus 1550 and
+B is Scrivener 1894 (the repository README identifies them by comparison with the
+printed editions); the build takes B everywhere. Strong's numbers after the
+second bar apply to both readings. Stephanus's book subscriptions occur only in
+A and are omitted; alternate verse numbers in parentheses are dropped. The
+generator pins a SHA-256 over all 27 source files and refuses a different source.
+
+**Verses.** 27 books, 260 chapters, **7,957 verses**, 140,658 words. The
+source's verse numbers are exactly the app's English New Testament references
+(the KJV's), so the TR lines up with BSB, KJV and LSV rows by number. Compared
+with Nestle 1904's 7,943 records, the TR has 17 verses Nestle 1904 lacks:
+Matthew 17:21, 18:11, 23:14; Mark 7:16, 9:44, 9:46, 11:26, 15:28; Luke 17:36,
+23:17; Acts 8:37, 15:34, 19:41, 24:7, 28:29; Romans 16:24; 2 Corinthians 13:14.
+Three Nestle 1904 references have no TR counterpart: Mark 16:99 (the shorter
+ending), 3 John 1:15 (in TR 1:14) and Revelation 12:18 (TR 13:1 begins
+“and I stood”). In 2 Corinthians 13, Nestle 1904's verses 12–13 are the English
+12–14; in Acts 19 Nestle 1904 includes verse 41 in verse 40. 1 John 5:7 has the
+Johannine Comma.
+
+**Accents.** Robinson's text is unaccented and has no punctuation. Accents,
+breathings and capitals are borrowed from the Nestle 1904 spelling of the same
+word: first the same unaccented form (case and accents ignored) with the same
+Strong's number in the same Nestle 1904 verse, aligning the two verses in word
+order so a repeated word takes its own counterpart's spelling; otherwise a table
+built from all of Nestle 1904 (unaccented form + Strong's number → spelling),
+used only when that spelling is unique. Accent changes that depend only on the
+word's place in a sentence do not count as another spelling: grave for acute, a
+capital, an acute added to the final syllable before an enclitic (εἶπέν μοι);
+the most frequent of them is used. Nestle 1904's capitalised inscriptions are
+left out of the table. A capital that only opens a Nestle 1904 paragraph (Καὶ,
+Ἐν) is kept where the TR word follows the same word as in Nestle 1904 or both
+open the verse, and is lower case elsewhere. A grave on a verse's last word
+becomes acute. No punctuation is added, but Nestle 1904's elision mark (’) is
+part of the spelling and is kept (“πάντα δι’ αὐτοῦ”, John 1:3); an unmatched
+elided preposition or particle (δι, ἀλλ, κατ, μεθ, οὐδ and the like) takes the
+same mark. An unmatched name stays unaccented but is capitalised: Robinson tags
+it N-PRI, or its Strong's number has a capitalised Nestle 1904 lemma.
+
+| Accent source | Words |
+|---|---:|
+| Same verse of Nestle 1904 | 132,696 |
+| Whole Nestle 1904 table | 5,860 (2,414 with one spelling; 3,446 with positional variants) |
+| No match, left unaccented | 2,102 (1.5%), of which 546 names capitalised |
+| Elision mark kept from Nestle 1904 | 1,339 |
+| Elision mark added to an unmatched word | 1 (χρησθ’, 1 Corinthians 15:33) |
+
+Unaccented words are mostly names Nestle 1904 spells differently (Δαβιδ /
+Δαυείδ, Ιωαννης / Ἰωάνης, Πιλατος / Πειλᾶτος, Μωσεως / Μωϋσέως), words Nestle 1904
+lacks (βηθαβαρα, μηποτε where it prints μή ποτε) and forms whose accent the table
+cannot decide (εἶπον or εἰπόν, ἐστιν or ἐστίν or ἔστιν, γῆ or γῇ). Βηθαβαρα stays
+lower case: Robinson tags it as a declined noun and Nestle 1904 has no lemma for it.
+
+**Word Study.** `greek-concordance-tr.json` has the shape of
+`greek-concordance.json`: per verse, `[start, end, lemmaIndex]` spans into the TR
+text. Lemma indexes point into the same lemma list (indexes 0–5,401 are Nestle
+1904's own): a word takes the lemma of its matched Nestle 1904 word, otherwise
+the most frequent Nestle 1904 lemma with that unaccented form and Strong's
+number, otherwise the most frequent lemma with that Strong's number. Every TR
+word has a Strong's number; 140,543 spans use Nestle 1904 lemmas and 131 spans
+use 75 Strong's numbers Nestle 1904 lacks, appended as entries labelled by the
+number (for example `G3379`, μήποτε). A word with two Strong's numbers (a
+compound such as ἄραγε) has a span for each. Robinson's parsing codes are not
+kept: the Word Study grammar panel is a Nestle 1904 pilot.
+
+**Reader.** With the TR chosen, the column's source line reads “Textus Receptus
+(Scrivener 1894) · Maurice A. Robinson. Public domain. Accents supplied from
+Nestle 1904 forms.” Word links are not shown, because the reviewed links point
+at Nestle 1904 words; the panel says “Word links are not available for the
+Textus Receptus yet.” Tapping a TR word and choosing **Study word** (or holding
+it) opens its lemma and every TR occurrence, each with the chosen translation's
+verse in full. **Study original words in this verse** from an English word
+offers the TR verse.
+
+Rebuild and check:
+
+```sh
+python3 -I scripts/original-languages/build-greek-tr.py /path/to/greektext-textus-receptus
+GREEK_TR_SOURCE=/path/to/greektext-textus-receptus python3 -m unittest discover -s scripts/original-languages -p 'test_greek_tr.py'
+npx vitest run src/data/textusReceptus.test.jsx
+npx playwright test e2e/textus-receptus.spec.js
+```
+
+The generated files are `public/data/original-languages/greek-nt-tr.json`
+(1.89 MB; 419 KB gzip) and `greek-concordance-tr.json` (1.98 MB; 542 KB gzip).
+They load only when the TR is chosen.
+
 ## Sources and licensing
 
 - [Nestle 1904 morphology dataset](https://github.com/biblicalhumanities/Nestle1904/tree/713f28a3b7d4d66132f5aa809fa223fe79762e5d/morph),
@@ -338,6 +439,9 @@ npx playwright test e2e/ot-bsb-word-links.spec.js
   published tables/text. The generated artifact records the source download’s
   SHA-256 and the exact bundled BSB file hash.
 - [Diego Santos’s source description](https://sites.google.com/site/nestle1904/).
+- [Robinson's tagged Textus Receptus](https://github.com/byztxt/greektext-textus-receptus/tree/33af6e9361f8db0afd353714d05c75f44e5555b9),
+  commit `33af6e9361f8db0afd353714d05c75f44e5555b9`, public domain. The
+  Scrivener 1894 reading at every variant; see [Textus Receptus](#textus-receptus).
 
 The data files contain source/rights metadata and cryptographic hashes. They
 are fetched only when the parallel is opened; no source text is sent to an AI

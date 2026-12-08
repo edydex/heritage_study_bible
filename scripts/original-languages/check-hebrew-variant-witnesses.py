@@ -10,7 +10,7 @@ folders, then run:
 For every reading and witness check with a `dataset`, the script confirms that:
   - Q: the letters of `text` (or of the transcription) occur, in order, on the scroll lines named,
     and the transcription's letters equal the reading's letters;
-  - S: the words occur in the verse of the Samaritan dataset.
+  - S: the words occur in the verse of the Samaritan dataset (or the dataset verse named in `verse`).
 It exits non-zero on the first mismatch.
 """
 import json
@@ -157,6 +157,8 @@ def check_s(sp, v, ds, label):
     else:
         m = re.match(r'(\w+) (\d+):(\d+)', v['ref'])
         key = f'{SP_BOOKS[m.group(1)]} {m.group(2)}:{m.group(3)}'
+    if ds.get('verse'):  # a plus at a verse boundary that the dataset keeps in the previous verse (Numbers 10:10)
+        key = ds['verse']
     verse = ' '.join(unshin(sp[key]).split())
     if f' {ds["transcription"]} ' not in f' {verse} ':
         raise SystemExit(f'{label}: {ds["transcription"]!r} not in SP {key}: {verse}')

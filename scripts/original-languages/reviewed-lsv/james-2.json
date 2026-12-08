@@ -38,7 +38,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "do not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -71,6 +71,10 @@
             5
           ],
           "targetPhrases": [
+            {
+              "text": "do",
+              "occurrence": 0
+            },
             {
               "text": "hold",
               "occurrence": 0
@@ -449,13 +453,8 @@
             {
               "text": "him",
               "occurrence": 0
-            },
-            {
-              "text": "to him",
-              "occurrence": 0
             }
-          ],
-          "note": "The actual rich-man designation τὸν φοροῦντα identifies the man looked at and immediately addressed by coordinated saying. English resumes that same nominalized person as to him. N1904 has no separate dative recipient at this first saying (TR has αὐτῷ); both English references retain the one actual person identity without inventing a source pronoun."
+          ]
         },
         {
           "sourceTokens": [
@@ -584,8 +583,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the",
-              "occurrence": 0
+              "text": "the",
+              "occurrence": 1
             }
           ]
         },
@@ -594,6 +593,10 @@
             17
           ],
           "targetPhrases": [
+            {
+              "text": "to",
+              "occurrence": 1
+            },
             {
               "text": "poor man",
               "occurrence": 0
@@ -715,6 +718,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "to him",
+          "occurrence": 0,
+          "reason": "LSV follows the TR, which prints αὐτῷ with the first saying; N1904 has no recipient there."
+        },
         {
           "text": "here",
           "occurrence": 1,
@@ -1017,8 +1025,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the",
-              "occurrence": 0
+              "text": "the",
+              "occurrence": 1
             }
           ]
         },
@@ -1027,6 +1035,10 @@
             18
           ],
           "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 1
+            },
             {
               "text": "kingdom",
               "occurrence": 0
@@ -1057,22 +1069,12 @@
         },
         {
           "sourceTokens": [
-            21
-          ],
-          "targetPhrases": [
-            {
-              "text": "to those",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            21,
             22
           ],
           "targetPhrases": [
             {
-              "text": "loving",
+              "text": "to those loving",
               "occurrence": 0
             }
           ]
@@ -2327,11 +2329,16 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            6
           ],
           "targetPhrases": [
             {
-              "text": "to him",
+              "text": "to him having",
+              "occurrence": 0
+            },
+            {
+              "text": "done",
               "occurrence": 0
             }
           ]
@@ -2343,21 +2350,6 @@
           "targetPhrases": [
             {
               "text": "not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "having",
-              "occurrence": 0
-            },
-            {
-              "text": "done",
               "occurrence": 0
             }
           ]

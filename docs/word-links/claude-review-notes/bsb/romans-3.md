@@ -112,3 +112,5 @@ Other rows:
   syntactically).
 - 3:27 linking On#1 to διά, while "that#0" is `t`.
 - 3:8 "say#0" `t`, not a second link for λέγειν (different role).
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 3:8 "say#0" now links to λέγειν and 3:29 the two repeated "God" to θεός; they were `t`.

@@ -4621,13 +4621,8 @@
             {
               "text": "you",
               "occurrence": 1
-            },
-            {
-              "text": "you",
-              "occurrence": 2
             }
-          ],
-          "note": "The one actual you object is carried through both coordinated delivery clauses. English repeats the same accused person with delivery to the judge and to the officer; both mentions share that written pronoun identity."
+          ]
         },
         {
           "sourceTokens": [
@@ -4641,13 +4636,8 @@
             {
               "text": "deliver",
               "occurrence": 0
-            },
-            {
-              "text": "may deliver",
-              "occurrence": 0
             }
-          ],
-          "note": "N1904 writes the delivery predicate once with the opponent and judge, then leaves it understood in the coordinated judge/officer clause. LSV repeats may deliver in that second clause. Both English predicates retain the same actual written delivery identity rather than a second invented Greek verb."
+          ]
         },
         {
           "sourceTokens": [
@@ -4775,7 +4765,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "may deliver you",
+          "occurrence": 0,
+          "reason": "LSV follows the TR, which repeats σε παραδῷ in the judge clause (KJV review); N1904 leaves both understood."
+        }
+      ]
     },
     "5:26": {
       "sourceText": "ἀμὴν λέγω σοι, οὐ μὴ ἐξέλθῃς ἐκεῖθεν ἕως ἂν ἀποδῷς τὸν ἔσχατον κοδράντην.",
@@ -7837,23 +7833,12 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "to him who",
-              "occurrence": 0
-            }
-          ],
-          "note": "The actual dative article with asking identifies the requesting recipient, rendered to him who. Its English personal/relative support belongs to that substantival case-marked expression, not extra Greek pronouns."
-        },
-        {
-          "sourceTokens": [
+            0,
             1
           ],
           "targetPhrases": [
             {
-              "text": "is asking",
+              "text": "to him who is asking",
               "occurrence": 0
             }
           ]

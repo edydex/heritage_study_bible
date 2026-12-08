@@ -715,17 +715,18 @@ test('the unlike singular and plural Revelation demonstratives remain honest gap
   await expect(page.getByRole('dialog').getByRole('heading', { level: 3 }).first()).toContainText('G3778')
 })
 
-test('the shared sealing predicate stays separate from the final Benjamin occurrence', async ({ page }) => {
+test('only the two Nestle sealing predicates are matched; the TR-only repeats stay unlinked', async ({ page }) => {
+  // N1904 has ἐσφραγισμένοι only after Judah (7:5) and Benjamin (7:8); the LSV's
+  // "were sealed" after the other tribes renders words printed only in the TR.
   await compare(page, 'revelation', 7, 'LSV', 'ORIGINAL')
-  const first = words(page, 'ORIGINAL', 7, 5, /^ἐσφραγισμένοι$/)
-  const final = words(page, 'ORIGINAL', 7, 8, /^ἐσφραγισμένοι$/)
-  await expect(words(page, 'LSV', 7, 6, /^sealed$/)).toHaveCount(3)
-  await words(page, 'LSV', 7, 6, /^sealed$/).first().click()
+  const first = words(page, 'ORIGINAL', 7, 5, /^ἐσφραγισμένοι[,.]?$/)
+  const final = words(page, 'ORIGINAL', 7, 8, /^ἐσφραγισμένοι[,.]?$/)
+  await expect(words(page, 'LSV', 7, 6, /^sealed$/).and(page.locator('[data-word-paired="true"]'))).toHaveCount(0)
+  await words(page, 'LSV', 7, 5, /^sealed$/).and(page.locator('[data-word-paired="true"]')).first().click()
   await expect(first).toHaveClass(/bible-word-link-active/)
   await expect(final).not.toHaveClass(/bible-word-link-active/)
   await page.getByRole('button', { name: 'Clear word match' }).click()
-  await expect(words(page, 'LSV', 7, 8, /^sealed$/)).toHaveCount(3)
-  await words(page, 'LSV', 7, 8, /^sealed$/).last().click()
+  await words(page, 'LSV', 7, 8, /^sealed$/).and(page.locator('[data-word-paired="true"]')).last().click()
   await expect(final).toHaveClass(/bible-word-link-active/)
   await expect(first).not.toHaveClass(/bible-word-link-active/)
 })

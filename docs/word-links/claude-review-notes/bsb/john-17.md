@@ -98,3 +98,5 @@ presence" stays on the preposition (1 John 3:19); an emphatic σύ with a comman
   but then "to" would have to stay on πᾶν, which has no dative.
 - 17:26 ἠγάπησας = "You have for", με = "Me". "for" could instead go with
   με ("for Me").
+
+2026-12-08, December 2026 audit (BSB-1, README rule 7, words understood again): 17:10 the second "all" now links to πάντα, understood again with τὰ σά; it was `t`.

@@ -77,12 +77,21 @@ t This is = English supplies a presentational frame with no Greek counterpart.
 6. **Connectives.** Link καί, δέ, γάρ, οὖν and ἀλλά when English renders them
    (and, but, for, then, so). Otherwise explain briefly with `s`.
 7. **English-only words** get `t` with a reason. Examples: a supplied "is",
-   "This is", a proper name the Greek gives only as a pronoun or verb ending,
-   or an added "one" or "that". A supplied copula stays `t` even when an
-   εἰμί stands in the next clause (John 14:10, 15:5).
-   **Words understood again:** when the Greek states a content word once and
-   BSB repeats it in a parallel clause, the repeat links to that word (John
-   12:13, 15:2, 15:4). English that adds a tense the Greek lacks stays `t`.
+   "This is", or an added "one" or "that". A supplied copula stays `t` even
+   when an εἰμί stands in the next clause (John 14:10, 15:5).
+   - **Names.** When the Greek prints a pronoun and BSB gives a name instead,
+     link the name to that pronoun and say so in a note (John 5:35 ἐκεῖνος =
+     "John"). The name is `t` only when the Greek gives the person by a verb
+     ending alone (John 18:5 "Jesus said" for λέγει).
+   - **Tense.** An auxiliary that English adds to render a Greek verb's tense
+     or mood stays with that verb (rule 2): εἰσέλθητε under οὐ μή = "you will
+     + enter" (Matthew 18:3).
+   - **Words understood again:** when the Greek states a content word once and
+     BSB repeats it in a parallel clause, the repeat links to that word (John
+     12:13, 15:2, 15:4; Hebrews 13:14 "city"). Only here does an added tense
+     stay `t`: a repeat that gives the understood word a tense the Greek word
+     lacks is English (Matthew 20:14 "as I gave you", where δοῦναι is not
+     past).
 8. **Names** are linked despite spelling differences (Ἰωάννης ↔ John).
    **Vocatives:** an English "You" or "O you" before a vocative is linked
    with that vocative word (ὑποκριταί → "You hypocrites"). Earlier
