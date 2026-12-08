@@ -23,7 +23,8 @@ matching prefix wins.
 | Codex's status file | Codex | `docs/word-links/status-codex.md` |
 | Shared engine | Both, by request | `compile-reviewed-links.py`, `reviewed_link_resources.py`, `shared_phrase_links.py`, `audit-nt-word-links.py`, `greek-nt-n1904.json`, `greek-concordance.json`, `greek-nt-metadata-errata.json`. Changing these changes every translation's output: post a request in your status file and wait for the owner's OK. |
 | KJV links (New Testament) | Codex | `reviewed-kjv/`, `kjv-review-status.json`, `build-kjv-links.py`, `test_kjv_links.py`, `kjv-word-links/`. Assigned by the owner on 2026-12-03. |
-| Old Testament word links, grammar beyond Romans/Colossians | On hold | Waits for the owner's spot-check of the NT. |
+| Old Testament BSB word links | Claude (started 2026-12-08, owner's decision) | `scripts/original-languages/build-bsb-ot-links.py`, `public/data/original-languages/bsb-ot-word-links/`, `docs/word-links/claude-review-notes/README-ot.md`. Codex's NT link audit served as the NT spot-check. |
+| Other Old Testament word links, grammar beyond Romans/Colossians | On hold | Until the owner assigns them. |
 | `community-server/` | Neither | Another session's area. |
 
 To change something you don't own, write a request in your own status file.
