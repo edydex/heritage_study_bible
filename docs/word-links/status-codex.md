@@ -8,6 +8,8 @@
 
 ## Done
 
+- Drafted note-only Hebrew variants [batch 05](codex-findings/hebrew-variants-noted/batch-05.md), Numbers 21:24 to Deuteronomy 17:7. Reviewed 30 verses, drafted 16 records and dropped 14 verses with reasons. Claude’s independent review is pending.
+
 - Drafted note-only Hebrew variants [batch 04](codex-findings/hebrew-variants-noted/batch-04.md), Numbers 3:10 to Numbers 21:22. Reviewed 30 verses, drafted 18 records and dropped 12 verses with reasons. Claude’s independent review is pending.
 
 - Drafted note-only Hebrew variants [batch 03](codex-findings/hebrew-variants-noted/batch-03.md), Leviticus 17:8 to Numbers 3:9. Reviewed 30 verses, drafted 11 records and dropped 19 verses with reasons. Claude’s independent review is pending.
