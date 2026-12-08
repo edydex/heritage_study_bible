@@ -8,6 +8,8 @@
 
 ## Done
 
+- Drafted note-only Hebrew variants [batch 15](codex-findings/hebrew-variants-noted/batch-15.md), 2 Chronicles 35:22 to Esther 3:13. Reviewed 30 verses, drafted 25 records and dropped 8 verses with reasons. Claude’s independent review is pending.
+
 - Drafted note-only Hebrew variants [batch 14](codex-findings/hebrew-variants-noted/batch-14.md), 1 Chronicles 11:11 to 2 Chronicles 34:21. Reviewed 30 verses, drafted 12 records and dropped 18 verses with reasons. Claude’s independent review is pending.
 
 - Drafted note-only Hebrew variants [batch 13](codex-findings/hebrew-variants-noted/batch-13.md), 1 Kings 18:32 to 1 Chronicles 8:38. Reviewed 30 verses, drafted 19 records and dropped 13 verses with reasons. Claude’s independent review is pending.
