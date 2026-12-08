@@ -283,18 +283,25 @@ the most frequent of them is used. Nestle 1904's capitalised inscriptions are
 left out of the table. A capital that only opens a Nestle 1904 paragraph (Καὶ,
 Ἐν) is kept where the TR word follows the same word as in Nestle 1904 or both
 open the verse, and is lower case elsewhere. A grave on a verse's last word
-becomes acute. No punctuation is added.
+becomes acute. No punctuation is added, but Nestle 1904's elision mark (’) is
+part of the spelling and is kept (“πάντα δι’ αὐτοῦ”, John 1:3); an unmatched
+elided preposition or particle (δι, ἀλλ, κατ, μεθ, οὐδ and the like) takes the
+same mark. An unmatched name stays unaccented but is capitalised: Robinson tags
+it N-PRI, or its Strong's number has a capitalised Nestle 1904 lemma.
 
 | Accent source | Words |
 |---|---:|
 | Same verse of Nestle 1904 | 132,696 |
 | Whole Nestle 1904 table | 5,860 (2,414 with one spelling; 3,446 with positional variants) |
-| No match, left unaccented | 2,102 (1.5%) |
+| No match, left unaccented | 2,102 (1.5%), of which 546 names capitalised |
+| Elision mark kept from Nestle 1904 | 1,339 |
+| Elision mark added to an unmatched word | 1 (χρησθ’, 1 Corinthians 15:33) |
 
-Unaccented words are mostly names Nestle 1904 spells differently (δαβιδ /
-Δαυείδ, ιωαννης / Ἰωάνης, πιλατος / Πειλᾶτος, μωσεως / Μωϋσέως), words Nestle 1904
+Unaccented words are mostly names Nestle 1904 spells differently (Δαβιδ /
+Δαυείδ, Ιωαννης / Ἰωάνης, Πιλατος / Πειλᾶτος, Μωσεως / Μωϋσέως), words Nestle 1904
 lacks (βηθαβαρα, μηποτε where it prints μή ποτε) and forms whose accent the table
-cannot decide (εἶπον or εἰπόν, ἐστιν or ἐστίν or ἔστιν, γῆ or γῇ).
+cannot decide (εἶπον or εἰπόν, ἐστιν or ἐστίν or ἔστιν, γῆ or γῇ). Βηθαβαρα stays
+lower case: Robinson tags it as a declined noun and Nestle 1904 has no lemma for it.
 
 **Word Study.** `greek-concordance-tr.json` has the shape of
 `greek-concordance.json`: per verse, `[start, end, lemmaIndex]` spans into the TR
@@ -327,7 +334,7 @@ npx playwright test e2e/textus-receptus.spec.js
 ```
 
 The generated files are `public/data/original-languages/greek-nt-tr.json`
-(1.89 MB; 418 KB gzip) and `greek-concordance-tr.json` (1.98 MB; 542 KB gzip).
+(1.89 MB; 419 KB gzip) and `greek-concordance-tr.json` (1.98 MB; 542 KB gzip).
 They load only when the TR is chosen.
 
 ## Sources and licensing

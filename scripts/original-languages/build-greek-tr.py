@@ -10,7 +10,8 @@ build takes B everywhere. Tags after the closing bar apply to both readings.
 
 Accents, breathings and capitals are borrowed from Nestle 1904 spellings of
 the same word (see `supply_accents`); words without a match stay unaccented.
-No punctuation is added: the source has none.
+No punctuation is added: the source has none. Nestle 1904's elision mark
+(δι’) is kept, and unmatched names are capitalised but stay unaccented.
 
 Writes public/data/original-languages/greek-nt-tr.json (reader text) and
 greek-concordance-tr.json (Word Study spans whose lemma indexes point into the
@@ -150,15 +151,41 @@ def parse_book(text, reading='B'):
     return verses
 
 
+ELISION = '\u2019'  # the elision mark Nestle 1904 uses (δι’)
+ELISION_MARKS = ELISION + '\u02bc'
+# Elided prepositions and particles (unaccented, ς as σ); Nestle 1904's own
+# elided forms are added in `n1904_verses`.
+ELIDED = {'δι', 'αλλ', 'απ', 'αφ', 'επ', 'εφ', 'κατ', 'καθ', 'μετ', 'μεθ', 'παρ', 'υπ', 'υφ',
+          'αντ', 'ανθ', 'ουδ', 'μηδ',
+          'χρησθ'}  # χρηστά before ὁμιλίαι in Menander's line, 1 Corinthians 15:33
+
+
 def plain(text):
-    """Unaccented, lower-case comparison form: ῷ, Ὦ and ω are equal; ς is σ."""
-    decomposed = unicodedata.normalize('NFD', text)
+    """Unaccented, lower-case comparison form: ῷ, Ὦ and ω are equal; ς is σ;
+    an elision mark is not a letter (δι’ is δι)."""
+    decomposed = unicodedata.normalize('NFD', ''.join(ch for ch in text if ch not in ELISION_MARKS))
     return ''.join(ch for ch in decomposed if not unicodedata.combining(ch)).lower().replace('ς', 'σ')
 
 
 def letters(text):
-    """N1904 token without punctuation or elision marks."""
-    return ''.join(ch for ch in text if unicodedata.category(ch)[0] in 'LM')
+    """N1904 token without punctuation; a final elision mark stays (δι’)."""
+    kept = ''.join(ch for ch in text if unicodedata.category(ch)[0] in 'LM' or ch in ELISION_MARKS)
+    assert not any(ch in ELISION_MARKS for ch in kept[:-1]), f'Elision mark inside a word: {text}'
+    return kept
+
+
+def elide(word, form):
+    """An unmatched elided preposition or particle takes Nestle 1904's mark."""
+    if word['plain'] in ELIDED and word['plain'][-1] not in 'νσρκ' and not form.endswith(tuple(ELISION_MARKS)):
+        return form + ELISION
+    return form
+
+
+def capitalise_name(word, form, lemmas):
+    """An unmatched name keeps its letters and gains a capital: Robinson's N-PRI
+    tag, or a Nestle 1904 lemma written with a capital (Ἰωάνης)."""
+    name = 'N-PRI' in word['morphs'] or any(lemma['lemma'][:1].isupper() for lemma in lemmas)
+    return form[:1].upper() + form[1:] if name and not form[:1].isupper() else form
 
 
 GRAVE, ACUTE = '\u0300', '\u0301'
@@ -198,6 +225,8 @@ def n1904_verses(corpus, concordance):
                 words = []
                 for start, end, lemma in spans[book['name']][f"{chapter['number']}:{verse['number']}"]:
                     form = letters(verse['text'][start:end])
+                    if form.endswith(tuple(ELISION_MARKS)):
+                        ELIDED.add(plain(form))
                     if form:
                         words.append((form, plain(form), {str(int(s)) for s in lemmas[lemma]['strongs']}, lemma))
                 result[(book['name'], chapter['number'], verse['number'])] = words
@@ -374,6 +403,15 @@ def build(folder, corpus=None, concordance=None, check_source=True):
                         indexes.append(index)
                 if not indexes:
                     counts['words:withoutStrongs'] += 1
+                if kind == 'none':
+                    named = capitalise_name(word, spelling, [lemmas[i] for i in indexes if i < len(base_lemmas)])
+                    elided = elide(word, named)
+                    counts['names:capitalised'] += named != spelling
+                    counts['elision:added'] += elided != named
+                    spelling = elided
+                    end = offset + len(spelling)
+                elif spelling.endswith(tuple(ELISION_MARKS)):
+                    counts['elision:borrowed'] += 1
                 for index in indexes:
                     rows.append([offset, end, index])
                     counts['lemmas:appended' if index >= len(base_lemmas) else 'lemmas:n1904'] += 1
@@ -416,12 +454,17 @@ def source_metadata(result):
                    'capitalised inscriptions are not in the table. A capital that only opens a Nestle 1904 '
                    'paragraph (Καὶ, Ἐν) is kept where the word follows the same word as in Nestle 1904 or both '
                    'open the verse, and is lower case elsewhere. A grave on the last word of a verse becomes '
-                   'acute. Words without a match are left unaccented. No punctuation is added.'),
+                   'acute. Nestle 1904’s elision mark is kept (δι’), and added to an unmatched elided preposition or '
+                   'particle. Words without a match are left unaccented; a name among them is capitalised (Robinson’s '
+                   'N-PRI tag, or a capitalised Nestle 1904 lemma for its Strong’s number). No punctuation is added.'),
         'verseLocal': counts['accents:verse'],
         'global': counts['accents:global'] + counts['accents:global-positional'],
         'globalOneSpelling': counts['accents:global'],
         'globalPositionalVariants': counts['accents:global-positional'],
         'unaccented': counts['accents:none'],
+        'unaccentedNamesCapitalised': counts['names:capitalised'],
+        'elisionBorrowed': counts['elision:borrowed'],
+        'elisionAdded': counts['elision:added'],
         'sourceId': 'N1904',
         'sourceSha256': N1904_SHA256,
     }

@@ -127,6 +127,25 @@ class AccentSupply(unittest.TestCase):
         result = tr.supply_accents(self.tr_words(('γη', '1093'), ('και', '2532'), ('ειπεν', '3004'), ('και', '2532')), verse, self.table)
         self.assertEqual([form for form, _, _ in result], ['γη', 'καὶ', 'εἶπεν', 'καί'])
 
+    def test_elision_mark_is_kept_and_supplied(self):
+        self.assertEqual(tr.letters('δι’'), 'δι’')
+        self.assertEqual(tr.letters('αὐτοῦ,'), 'αὐτοῦ')
+        self.assertEqual(tr.plain('δι’'), 'δι')
+        table = tr.GlobalForms({('Book', 1, 1): n1904(('δι’', '1223', 0))})
+        self.assertEqual(tr.supply_accents(self.tr_words(('δι', '1223')), [], table)[0][:2], ('δι’', 'global'))
+        elide = lambda greek: tr.elide({'plain': tr.plain(greek)}, greek)
+        self.assertEqual([elide(w) for w in ('δι', 'καθ', 'ουδ', 'μηδ', 'αντ', 'χρησθ')], ['δι’', 'καθ’', 'ουδ’', 'μηδ’', 'αντ’', 'χρησθ’'])
+        # Whole words ending in a consonant are not elided: ἐξ, οὐχ, names.
+        self.assertEqual([elide(w) for w in ('εξ', 'ουχ', 'ουκ', 'δαβιδ', 'δι’')], ['εξ', 'ουχ', 'ουκ', 'δαβιδ', 'δι’'])
+        self.assertEqual(tr.ELISION, '\u2019')
+
+    def test_unmatched_names_are_capitalised(self):
+        name = lambda greek, morph, *lemmas: tr.capitalise_name({'morphs': [morph]}, greek, [{'lemma': lemma} for lemma in lemmas])
+        self.assertEqual(name('δαβιδ', 'N-PRI'), 'Δαβιδ')
+        self.assertEqual(name('ιωαννης', 'N-NSM', 'Ἰωάνης'), 'Ιωαννης')
+        self.assertEqual(name('γη', 'N-DSF', 'γῆ'), 'γη')
+        self.assertEqual(name('ειπον', 'V-2AAI-3P', 'λέγω'), 'ειπον')
+
     def test_strongs_must_agree(self):
         verse = n1904(('ἐν', '1722', 0))
         self.assertEqual(tr.supply_accents(self.tr_words(('εν', '1520')), verse, self.table)[0][1], 'none')
@@ -154,6 +173,7 @@ class BuiltData(unittest.TestCase):
         self.assertEqual(accents['verseLocal'] + accents['global'] + accents['unaccented'],
                          sum(len(text.split()) for text in self.verses.values()))
         self.assertEqual(accents['global'], accents['globalOneSpelling'] + accents['globalPositionalVariants'])
+        self.assertEqual((accents['unaccentedNamesCapitalised'], accents['elisionBorrowed'], accents['elisionAdded']), (546, 1339, 1))
         self.assertEqual([book['name'] for book in self.text['books']], [name for name, _ in tr.BOOKS])
 
     def test_verse_numbers_are_the_english_new_testament(self):
@@ -167,6 +187,10 @@ class BuiltData(unittest.TestCase):
         self.assertEqual(len(extra), 17)
         self.assertIn('ἐν τῷ οὐρανῷ ὁ Πατὴρ ὁ λόγος καὶ τὸ Ἅγιον Πνεῦμα', self.verses[('1 John', 5, 7)])
         self.assertTrue(self.verses[('John', 1, 1)].startswith('Ἐν ἀρχῇ ἦν ὁ Λόγος'))
+        self.assertTrue(self.verses[('John', 1, 3)].startswith(nfc('πάντα δι’ αὐτοῦ ἐγένετο')))
+        self.assertTrue(self.verses[('Matthew', 1, 1)].endswith(nfc('υἱοῦ Δαβιδ υἱοῦ Ἀβραάμ')))
+        self.assertIn(nfc('ὅπου ἦν Ιωαννης βαπτίζων'), self.verses[('John', 1, 28)])
+        self.assertIn(nfc('ἤθη χρησθ’ ὁμιλίαι'), self.verses[('1 Corinthians', 15, 33)])
         # Scrivener, not Stephanus: Bethabara (John 1:28), ὁ ἐσόμενος (Revelation 16:5).
         self.assertIn('βηθαβαρα', self.verses[('John', 1, 28)])
         self.assertIn('ο εσομενοσ', tr.plain(self.verses[('Revelation', 16, 5)]))

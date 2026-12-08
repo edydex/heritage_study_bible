@@ -98,6 +98,16 @@ describe('Word Study on a Textus Receptus word', () => {
     expect(requests.some(url => url.endsWith('/greek-concordance.json'))).toBe(false)
   })
 
+  it('keeps the elision mark in the text and studies the elided word', async () => {
+    const text = verseText(tr, 'John', 1, 3)
+    expect(nfc(text)).toMatch(/^πάντα δι’ αὐτοῦ ἐγένετο/)
+    const through = wordAt(text, 'δι', { book: 'John', chapter: 1, verse: 3, translationId: 'ORIGINAL', greekSourceId: TEXTUS_RECEPTUS })
+    expect(text.slice(through.endOffset, through.endOffset + 1)).toBe('\u2019')
+    const result = await studyWord(through)
+    expect(result.groups.map(group => nfc(group.lemma))).toEqual([nfc('διά')])
+    expect(nfc(verseText(tr, 'John', 1, 28))).toContain('ὅπου ἦν Ιωαννης βαπτίζων')
+  })
+
   it('labels Strong’s numbers Nestle 1904 lacks by number', async () => {
     const text = verseText(tr, 'John', 1, 28)
     const result = await studyWord(wordAt(text, 'βηθαβαρα', { book: 'John', chapter: 1, verse: 28, translationId: 'ORIGINAL', greekSourceId: TEXTUS_RECEPTUS }))

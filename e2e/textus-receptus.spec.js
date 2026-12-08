@@ -33,7 +33,9 @@ test('John 1 switches the Greek column to the Textus Receptus and remembers it',
   await expect(page.getByLabel('Word links', { exact: true })).toHaveCount(0)
   await expect(page.locator('[data-word-pattern]')).toHaveCount(0)
   // Scrivener's Bethabara; no punctuation is added to the unpunctuated source.
-  await expect.poll(() => nfc(greek)).toContain('ἐν βηθαβαρα ἐγένετο πέραν τοῦ Ἰορδάνου')
+  await expect.poll(() => nfc(greek)).toContain('ἐν βηθαβαρα ἐγένετο πέραν τοῦ Ἰορδάνου ὅπου ἦν Ιωαννης βαπτίζων'.normalize('NFC'))
+  // Nestle 1904's elision mark is kept.
+  await expect.poll(() => nfc(page.locator('#verse-1-3 [data-translation="ORIGINAL"]:visible'))).toMatch(/^πάντα δι’ αὐτοῦ ἐγένετο/)
   await expect.poll(() => nfc(page.locator('#verse-1-1 [data-translation="ORIGINAL"]:visible')))
     .toBe('Ἐν ἀρχῇ ἦν ὁ Λόγος καὶ ὁ Λόγος ἦν πρὸς τὸν Θεόν καὶ Θεὸς ἦν ὁ Λόγος')
   await page.screenshot({ path: testInfo.outputPath('john-1-tr-kjv.png') })
