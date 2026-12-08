@@ -8,6 +8,8 @@
 
 ## Done
 
+- Drafted note-only Hebrew variants [batch 21](codex-findings/hebrew-variants-noted/batch-21.md), Proverbs 16:13 to Proverbs 28:2. Reviewed 30 verses, drafted 29 records and dropped 6 verses with reasons. Claude’s independent review is pending.
+
 - Drafted note-only Hebrew variants [batch 20](codex-findings/hebrew-variants-noted/batch-20.md), Proverbs 8:35 to Proverbs 16:3. Reviewed 30 verses, drafted 26 records and dropped 9 verses with reasons. Claude’s independent review is pending.
 
 - Drafted note-only Hebrew variants [batch 19](codex-findings/hebrew-variants-noted/batch-19.md), Psalms 104:35 to Proverbs 8:28. Reviewed 30 verses, drafted 14 records and dropped 16 verses with reasons. Claude’s independent review is pending.
