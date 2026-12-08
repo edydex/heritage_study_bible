@@ -1,0 +1,4190 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "WLC-OSHB",
+  "targetId": "BSB",
+  "status": "draft",
+  "method": "Draft links from Berean's translation tables (publisher rows), not yet reviewed. Hebrew rows are aligned with the installed Hebrew words by consonants only (vowels, accents and punctuation ignored; words split at spaces and after maqqef); a pair must be present in every longest common subsequence and have one possible counterpart. A publisher English phrase is linked only when it survives whole and contiguous in the installed BSB verse. English comparison ignores case and punctuation. Words of variant places where the BSB prints another witness are not linked. No inferred synonym or Strong-number matching.",
+  "provenance": {
+    "url": "https://bereanbible.com/bsb_tables.tsv",
+    "license": "Public domain",
+    "licenseUrl": "https://berean.bible/terms.htm",
+    "tableSha256": "aa2a9a0f004d015738cd1839c7c56c3be2549e0d4f4537090c2017268c223c60",
+    "targetSha256": "2d11b878a81f447277d40df18eab8968a7acd8663074c34ecef8afa76afb7e10",
+    "hebrewRevision": "3d15126fb1ef74867fc1434be1942e837932691f",
+    "hebrewIndexSha256": "cda2512e11a8ddb09c43582a4fbf3b8743076a8360a5475115aa6e48ff64c975",
+    "variantsSha256": "34d1b45fc4d9fa32426ed2c28a55e9e6e0000044ca5a431cefa72fbdd6637c92",
+    "variantAnchorsSha256": "28436913c93cebc7d82d60a0a8f1b3db5cf2b553001b707c85559ad889735621"
+  },
+  "counts": {
+    "verses": 23145,
+    "versesFullyLinked": 22167,
+    "versesPartlyLinked": 975,
+    "versesUnavailable": 3,
+    "versesHebrewDiffers": 114,
+    "versesHebrewUnmatched": 9,
+    "hebrewWords": 305137,
+    "hebrewWordsUnmatched": 11,
+    "tableWordsUnmatched": 10,
+    "publisherPhrases": 269709,
+    "psalmTitlePhrases": 109,
+    "phrasesLinked": 267991,
+    "englishPhrasesUnmatched": 1263,
+    "phrasesWithUnmatchedHebrew": 10,
+    "phrasesWithoutHebrew": 0,
+    "phrasesVariantSkipped": 336,
+    "variantWordsSkipped": 384,
+    "untranslatedRows": 14930,
+    "mergedRows": 18004,
+    "psalmTitleWords": 371,
+    "englishWords": 555286,
+    "englishWordsLinked": 551340,
+    "groups": 267991
+  },
+  "variantPlaces": [
+    {
+      "id": "gen-4-8",
+      "ref": "Genesis 4:8",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "01QTj"
+      ]
+    },
+    {
+      "id": "gen-10-4",
+      "ref": "Genesis 10:4",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "01WDj"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "gen-47-21",
+      "ref": "Genesis 47:21",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "01iCc",
+        "01jGC",
+        "01evN"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "deut-31-1",
+      "ref": "Deuteronomy 31:1",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "05PwH",
+        "053qA",
+        "05J84"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "deut-32-8",
+      "ref": "Deuteronomy 32:8",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "05K67",
+        "05hVg"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "deut-32-43a",
+      "ref": "Deuteronomy 32:43",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "05w7w",
+        "059mv",
+        "05nRN"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "deut-32-43b",
+      "ref": "Deuteronomy 32:43",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "05n6v"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "deut-32-43c",
+      "ref": "Deuteronomy 32:43",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "059J8"
+      ]
+    },
+    {
+      "id": "judg-16-13",
+      "ref": "Judges 16:13–14",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "07B98",
+        "07tji"
+      ]
+    },
+    {
+      "id": "1sam-1-24",
+      "ref": "1 Samuel 1:24",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09mP3",
+        "09V8b"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-13-1",
+      "ref": "1 Samuel 13:1",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "096sJ",
+        "09t4v"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-14-41",
+      "ref": "1 Samuel 14:41",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "093zR",
+        "09Bet"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-23-8",
+      "ref": "2 Samuel 23:8",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "108Qr",
+        "10mR9",
+        "10ZAQ"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-24-13",
+      "ref": "2 Samuel 24:13",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10yuH"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-22-16",
+      "ref": "Psalm 22:16",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "19dCM"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-49-11",
+      "ref": "Psalm 49:11",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "19fZ4"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-145-13",
+      "ref": "Psalm 145:13",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "19tHU"
+      ]
+    },
+    {
+      "id": "isa-14-4",
+      "ref": "Isaiah 14:4",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23KjQ"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-21-8",
+      "ref": "Isaiah 21:8",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23Ywk"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-33-8",
+      "ref": "Isaiah 33:8",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23P5i"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-40-6",
+      "ref": "Isaiah 40:6",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23Pk7"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-45-2",
+      "ref": "Isaiah 45:2",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23iYN"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-49-24",
+      "ref": "Isaiah 49:24",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "236i2"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-51-19",
+      "ref": "Isaiah 51:19",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23PxA"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-53-11",
+      "ref": "Isaiah 53:11",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "23EFM"
+      ]
+    },
+    {
+      "id": "isa-60-19",
+      "ref": "Isaiah 60:19",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "23xj7"
+      ]
+    },
+    {
+      "id": "gen-4-15",
+      "ref": "Genesis 4:15",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "012ee"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "gen-21-9",
+      "ref": "Genesis 21:9",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "016vQ"
+      ]
+    },
+    {
+      "id": "gen-36-39",
+      "ref": "Genesis 36:39",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "01Znf"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "gen-37-36",
+      "ref": "Genesis 37:36",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "0136t"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "gen-49-4",
+      "ref": "Genesis 49:4",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "01vns"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "exod-8-23",
+      "ref": "Exodus 8:23",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "02PZV"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "lev-14-31",
+      "ref": "Leviticus 14:31",
+      "kind": "omission",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "03R2m",
+        "03ryM",
+        "03evQ",
+        "03jkP"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "num-2-14",
+      "ref": "Numbers 2:14",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "04cgg"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "num-9-16",
+      "ref": "Numbers 9:16",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "04u8J"
+      ]
+    },
+    {
+      "id": "josh-12-4",
+      "ref": "Joshua 12:4",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "06JVU",
+        "06YsH"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "josh-15-4",
+      "ref": "Joshua 15:4",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "06QRH"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "josh-16-2",
+      "ref": "Joshua 16:2",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "06fF5",
+        "06hRX",
+        "06Rdj"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "josh-18-18",
+      "ref": "Joshua 18:18",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "06E93",
+        "06kqX"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "josh-18-28",
+      "ref": "Joshua 18:28",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "069ov",
+        "06BYz"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "judg-9-29",
+      "ref": "Judges 9:29",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "07gUj"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "judg-14-15",
+      "ref": "Judges 14:15",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "07xaJ"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "judg-18-30",
+      "ref": "Judges 18:30",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "07EnX"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "judg-20-33",
+      "ref": "Judges 20:33",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "07EPY"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "num-26-39",
+      "ref": "Numbers 26:39",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "04q7b"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "num-33-8",
+      "ref": "Numbers 33:8",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "04wMH"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "deut-11-30a",
+      "ref": "Deuteronomy 11:30",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "05tL1"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "deut-29-10",
+      "ref": "Deuteronomy 29:10",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "055sa",
+        "05XfJ"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "deut-32-35b",
+      "ref": "Deuteronomy 32:35",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "05DHb"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "deut-32-44",
+      "ref": "Deuteronomy 32:44",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "05x4P"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "deut-33-2a",
+      "ref": "Deuteronomy 33:2",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "05QFW"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "deut-33-8",
+      "ref": "Deuteronomy 33:8",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "056vN"
+      ]
+    },
+    {
+      "id": "deut-33-12",
+      "ref": "Deuteronomy 33:12",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "05Ub9"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-12-11a",
+      "ref": "1 Samuel 12:11",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09eRW"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-13-5a",
+      "ref": "1 Samuel 13:5",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09Yf4"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-13-20",
+      "ref": "1 Samuel 13:20",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09KBD"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-15-18",
+      "ref": "1 Samuel 15:18",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09y4Q"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-17-12",
+      "ref": "1 Samuel 17:12",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09LRP"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-17-52a",
+      "ref": "1 Samuel 17:52",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09Ag3"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-20-25",
+      "ref": "1 Samuel 20:25",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09gdi",
+        "09DFa"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-22-14",
+      "ref": "1 Samuel 22:14",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09VDs"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-25-22",
+      "ref": "1 Samuel 25:22",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09KtN",
+        "09393"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-27-10",
+      "ref": "1 Samuel 27:10",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "09Smk"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-30-2",
+      "ref": "1 Samuel 30:2",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "09P5j"
+      ]
+    },
+    {
+      "id": "2sam-5-25",
+      "ref": "2 Samuel 5:25",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "101UN"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-6-4",
+      "ref": "2 Samuel 6:4",
+      "kind": "omission",
+      "preferred": "variant",
+      "skippedWords": [
+        "10qQN",
+        "10aee",
+        "10CqB",
+        "10UWF",
+        "102Ha"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-7-16",
+      "ref": "2 Samuel 7:16",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10sGR"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-7-23b",
+      "ref": "2 Samuel 7:23",
+      "kind": "omission",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "10VX8"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-7-23c",
+      "ref": "2 Samuel 7:23",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10wip"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-8-4",
+      "ref": "2 Samuel 8:4",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "102Cm",
+        "10juK",
+        "10CyD",
+        "10CuU"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-8-12",
+      "ref": "2 Samuel 8:12",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10eA1"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-8-13",
+      "ref": "2 Samuel 8:13",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10ZYn"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ruth-4-4",
+      "ref": "Ruth 4:4",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "086R1",
+        "08c7o"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ruth-4-20",
+      "ref": "Ruth 4:20",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "08Gby"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-2-20b",
+      "ref": "1 Samuel 2:20",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09fiV"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-2-33c",
+      "ref": "1 Samuel 2:33",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "091TS",
+        "09e65"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-3-13",
+      "ref": "1 Samuel 3:13",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09eEh"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1sam-5-4",
+      "ref": "1 Samuel 5:4",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "09Mos"
+      ]
+    },
+    {
+      "id": "1sam-8-16",
+      "ref": "1 Samuel 8:16",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "09Lka"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-9-11",
+      "ref": "2 Samuel 9:11",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10fze"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-10-18",
+      "ref": "2 Samuel 10:18",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10b9e"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-12-14",
+      "ref": "2 Samuel 12:14",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "1022e"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-12-16",
+      "ref": "2 Samuel 12:16",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "10j6C"
+      ]
+    },
+    {
+      "id": "2sam-13-34",
+      "ref": "2 Samuel 13:34",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "10Wo6"
+      ]
+    },
+    {
+      "id": "2sam-14-4",
+      "ref": "2 Samuel 14:4",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10DJK"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-15-7",
+      "ref": "2 Samuel 15:7",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10nMK"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-15-8",
+      "ref": "2 Samuel 15:8",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "10DU5"
+      ]
+    },
+    {
+      "id": "2sam-15-20",
+      "ref": "2 Samuel 15:20",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "10PwW"
+      ]
+    },
+    {
+      "id": "2sam-16-12",
+      "ref": "2 Samuel 16:12",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10jkK"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-17-3",
+      "ref": "2 Samuel 17:3",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "10u5F",
+        "10czP",
+        "10ktp",
+        "10zBm",
+        "10DPD",
+        "10KfD"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-17-25a",
+      "ref": "2 Samuel 17:25",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10UQb"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-17-28b",
+      "ref": "2 Samuel 17:28",
+      "kind": "omission",
+      "preferred": "variant",
+      "skippedWords": [
+        "10HPx"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-18-3",
+      "ref": "2 Samuel 18:3",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10NTM"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-18-12",
+      "ref": "2 Samuel 18:12",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10Zcg"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1kgs-6-8",
+      "ref": "1 Kings 6:8",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "11dXD"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1kgs-7-18b",
+      "ref": "1 Kings 7:18",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "11p9R"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1kgs-7-40",
+      "ref": "1 Kings 7:40",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "11QLb"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1kgs-9-8",
+      "ref": "1 Kings 9:8",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "11Ztw"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1kgs-13-11",
+      "ref": "1 Kings 13:11",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "11p5S",
+        "116AX",
+        "11rCA"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1kgs-13-12",
+      "ref": "1 Kings 13:12",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "11y4b"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1kgs-19-3",
+      "ref": "1 Kings 19:3",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "11cKv"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2kgs-20-12",
+      "ref": "2 Kings 20:12",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "12boM",
+        "12Dza"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1chr-1-4",
+      "ref": "1 Chronicles 1:4",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13aPd"
+      ]
+    },
+    {
+      "id": "1chr-1-6",
+      "ref": "1 Chronicles 1:6",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "13yw4"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1chr-1-17",
+      "ref": "1 Chronicles 1:17",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13F1s"
+      ]
+    },
+    {
+      "id": "1chr-1-36",
+      "ref": "1 Chronicles 1:36",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "13T2S",
+        "13tkJ"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1chr-1-41",
+      "ref": "1 Chronicles 1:41",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "13hj3"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-21-8",
+      "ref": "2 Samuel 21:8",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10nAY"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-22-3",
+      "ref": "2 Samuel 22:3",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "10nLz"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2sam-23-33a",
+      "ref": "2 Samuel 23:33",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "10G2S",
+        "105V3"
+      ]
+    },
+    {
+      "id": "2sam-24-17",
+      "ref": "2 Samuel 24:17",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "10YPb"
+      ]
+    },
+    {
+      "id": "1kgs-4-19",
+      "ref": "1 Kings 4:19",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "11pY9"
+      ]
+    },
+    {
+      "id": "1kgs-4-26",
+      "ref": "1 Kings 4:26",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "11f6y"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1kgs-5-11a",
+      "ref": "1 Kings 5:11",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "11LXw"
+      ]
+    },
+    {
+      "id": "1kgs-5-11b",
+      "ref": "1 Kings 5:11",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "11una"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1chr-15-18a",
+      "ref": "1 Chronicles 15:18",
+      "kind": "omission",
+      "preferred": "variant",
+      "skippedWords": [
+        "13Bjn"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1chr-18-6",
+      "ref": "1 Chronicles 18:6",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13mHQ"
+      ]
+    },
+    {
+      "id": "1chr-24-23",
+      "ref": "1 Chronicles 24:23",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13jJJ"
+      ]
+    },
+    {
+      "id": "1chr-25-3",
+      "ref": "1 Chronicles 25:3",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13H6s"
+      ]
+    },
+    {
+      "id": "1chr-25-9",
+      "ref": "1 Chronicles 25:9",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13g4n"
+      ]
+    },
+    {
+      "id": "1chr-26-20",
+      "ref": "1 Chronicles 26:20",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "13joM"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1chr-27-6",
+      "ref": "1 Chronicles 27:6",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "13q44"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1chr-27-24",
+      "ref": "1 Chronicles 27:24",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "133y6"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1chr-2-11",
+      "ref": "1 Chronicles 2:11",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "13UXS",
+        "13YQ8"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1chr-3-5",
+      "ref": "1 Chronicles 3:5",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "13Ci2",
+        "13TD8"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1chr-4-3",
+      "ref": "1 Chronicles 4:3",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "13DK9"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1chr-4-13",
+      "ref": "1 Chronicles 4:13",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13pa7"
+      ]
+    },
+    {
+      "id": "1chr-6-26",
+      "ref": "1 Chronicles 6:26",
+      "kind": "omission",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "13dS2"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "1chr-6-28",
+      "ref": "1 Chronicles 6:28",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13uxn"
+      ]
+    },
+    {
+      "id": "1chr-6-59",
+      "ref": "1 Chronicles 6:59",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13wvJ"
+      ]
+    },
+    {
+      "id": "1chr-6-60",
+      "ref": "1 Chronicles 6:60",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13jVW"
+      ]
+    },
+    {
+      "id": "1chr-8-29",
+      "ref": "1 Chronicles 8:29",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13Lzj"
+      ]
+    },
+    {
+      "id": "1chr-9-41",
+      "ref": "1 Chronicles 9:41",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13iGP"
+      ]
+    },
+    {
+      "id": "1chr-12-33",
+      "ref": "1 Chronicles 12:33",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "13e3V"
+      ]
+    },
+    {
+      "id": "2chr-36-9",
+      "ref": "2 Chronicles 36:9",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "14PfP"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezra-5-4",
+      "ref": "Ezra 5:4",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "15abv"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezra-6-4",
+      "ref": "Ezra 6:4",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "15fA1"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezra-8-5",
+      "ref": "Ezra 8:5",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "15kFY"
+      ]
+    },
+    {
+      "id": "ezra-8-10",
+      "ref": "Ezra 8:10",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "15frz"
+      ]
+    },
+    {
+      "id": "ezra-8-17",
+      "ref": "Ezra 8:17",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "15CzS"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezra-10-38",
+      "ref": "Ezra 10:38",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "1566C",
+        "154bg"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "neh-3-18",
+      "ref": "Nehemiah 3:18",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "16HQ9"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "neh-9-17",
+      "ref": "Nehemiah 9:17",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "162oS"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "neh-9-22",
+      "ref": "Nehemiah 9:22",
+      "kind": "omission",
+      "preferred": "variant",
+      "skippedWords": [
+        "16jaF",
+        "16rR2"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-1-13",
+      "ref": "2 Chronicles 1:13",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "14B6c"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-3-4",
+      "ref": "2 Chronicles 3:4",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "143V4",
+        "14gJ1"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-7-21",
+      "ref": "2 Chronicles 7:21",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "14e9Z"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-8-16",
+      "ref": "2 Chronicles 8:16",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "14We7",
+        "14ab8"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-9-4",
+      "ref": "2 Chronicles 9:4",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "141WQ"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-10-14",
+      "ref": "2 Chronicles 10:14",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "14Uae"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-20-1",
+      "ref": "2 Chronicles 20:1",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "14t1p"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-22-2",
+      "ref": "2 Chronicles 22:2",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "14zEj",
+        "14w3L"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-22-6",
+      "ref": "2 Chronicles 22:6",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "14Zzp"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-26-5",
+      "ref": "2 Chronicles 26:5",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "14tDj"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-28-16",
+      "ref": "2 Chronicles 28:16",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "14P5c"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-32-22",
+      "ref": "2 Chronicles 32:22",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "14gfA"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-33-19",
+      "ref": "2 Chronicles 33:19",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "14chi"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "job-3-6",
+      "ref": "Job 3:6",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "18jQv"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "job-7-20",
+      "ref": "Job 7:20",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "184c8"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "job-9-19",
+      "ref": "Job 9:19",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "18fqW"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "job-14-3",
+      "ref": "Job 14:3",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "18ckn"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "job-19-28",
+      "ref": "Job 19:28",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "18fDm"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "job-22-17",
+      "ref": "Job 22:17",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "18tdz"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "job-23-2",
+      "ref": "Job 23:2",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "18tEh"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "job-30-18",
+      "ref": "Job 30:18",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "18Y5x"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "job-33-16",
+      "ref": "Job 33:16",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "18Rz1"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-18-42",
+      "ref": "Psalms 18:42",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "19Rpd"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-19-4",
+      "ref": "Psalms 19:4",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "19T4t"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-20-9",
+      "ref": "Psalms 20:9",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "19YMF"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-24-6",
+      "ref": "Psalms 24:6",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "19ckn",
+        "19vA4"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-28-8",
+      "ref": "Psalms 28:8",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "19VQo"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-38-19",
+      "ref": "Psalms 38:19",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "19vYV"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-41-2",
+      "ref": "Psalms 41:2",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "19evR"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-68-23",
+      "ref": "Psalms 68:23",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "19LTG"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-68-28",
+      "ref": "Psalms 68:28",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "19ZXU",
+        "19ap1"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-73-7",
+      "ref": "Psalms 73:7",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "19Bkn"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-97-11",
+      "ref": "Psalms 97:11",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "192wr"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-105-22",
+      "ref": "Psalms 105:22",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "19rVy"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-105-28",
+      "ref": "Psalms 105:28",
+      "kind": "omission",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "19hZ5"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-119-37a",
+      "ref": "Psalms 119:37",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "19Azg"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-143-9",
+      "ref": "Psalms 143:9",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "19UDj"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-144-2",
+      "ref": "Psalms 144:2",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "195WJ"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-145-12a",
+      "ref": "Psalms 145:12",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "19XUt"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ps-145-12b",
+      "ref": "Psalms 145:12",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "19Q2T"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "prov-7-22",
+      "ref": "Proverbs 7:22",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "20MWU"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "prov-9-11",
+      "ref": "Proverbs 9:11",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "20r7r",
+        "20oJg"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "prov-25-20b",
+      "ref": "Proverbs 25:20",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "20ov7"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-11-15b",
+      "ref": "Jeremiah 11:15",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24BYB",
+        "24fDj",
+        "24UXN",
+        "24wXa"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-15-14",
+      "ref": "Jeremiah 15:14",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "249yY"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-18-17",
+      "ref": "Jeremiah 18:17",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24ZxT"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-22-23",
+      "ref": "Jeremiah 22:23",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24MkP"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-23-8",
+      "ref": "Jeremiah 23:8",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24aBg"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-25-38",
+      "ref": "Jeremiah 25:38",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24uB9"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-32-12",
+      "ref": "Jeremiah 32:12",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "24TgW"
+      ]
+    },
+    {
+      "id": "jer-33-2",
+      "ref": "Jeremiah 33:2",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24dLn"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "eccl-2-25",
+      "ref": "Ecclesiastes 2:25",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "21ELV"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "eccl-8-10b",
+      "ref": "Ecclesiastes 8:10",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "21iic"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "eccl-9-2",
+      "ref": "Ecclesiastes 9:2",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "21qQN"
+      ]
+    },
+    {
+      "id": "song-7-9",
+      "ref": "Song of Solomon 7:9",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "22bj4",
+        "22ZRD"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-3-24",
+      "ref": "Isaiah 3:24",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "23HQ9"
+      ]
+    },
+    {
+      "id": "isa-19-9",
+      "ref": "Isaiah 19:9",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23qBN"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-19-18",
+      "ref": "Isaiah 19:18",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23cdx"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-22-16a",
+      "ref": "Isaiah 22:16",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23mBa"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-22-16b",
+      "ref": "Isaiah 22:16",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23hub"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-23-2",
+      "ref": "Isaiah 23:2",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23qQy",
+        "23vXa",
+        "236pa"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-23-10a",
+      "ref": "Isaiah 23:10",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "23oHh"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-36-5",
+      "ref": "Isaiah 36:5",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23GPZ"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-37-20",
+      "ref": "Isaiah 37:20",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "23LJT"
+      ]
+    },
+    {
+      "id": "isa-37-25",
+      "ref": "Isaiah 37:25",
+      "kind": "addition",
+      "preferred": "masoretic",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "23sDb"
+      ]
+    },
+    {
+      "id": "isa-37-27a",
+      "ref": "Isaiah 37:27",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23UNE"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-48-11",
+      "ref": "Isaiah 48:11",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "23Qg7"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-49-12",
+      "ref": "Isaiah 49:12",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23Un6"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-49-17",
+      "ref": "Isaiah 49:17",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23ggm"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-52-5a",
+      "ref": "Isaiah 52:5",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "23Fc2"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-54-9",
+      "ref": "Isaiah 54:9",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23XBL",
+        "2391A"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-64-7",
+      "ref": "Isaiah 64:7",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23kbz"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-66-18",
+      "ref": "Isaiah 66:18",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "238yL"
+      ]
+    },
+    {
+      "id": "isa-66-19a",
+      "ref": "Isaiah 66:19",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23DKe"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-3-8",
+      "ref": "Jeremiah 3:8",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24zx5"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-8-18",
+      "ref": "Jeremiah 8:18",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "24uQ9"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-9-3",
+      "ref": "Jeremiah 9:3",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "24ksV",
+        "24k9V",
+        "24isA"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-38-23",
+      "ref": "Jeremiah 38:23",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24mfu"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-39-3",
+      "ref": "Jeremiah 39:3",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24bVe",
+        "24rML",
+        "24AfT",
+        "24BJt"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-47-7",
+      "ref": "Jeremiah 47:7",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24yxY"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-48-32b",
+      "ref": "Jeremiah 48:32",
+      "kind": "omission",
+      "preferred": "variant",
+      "skippedWords": [
+        "249qd"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-49-1",
+      "ref": "Jeremiah 49:1",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24GFS"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-49-3",
+      "ref": "Jeremiah 49:3",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24G4H"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-50-5",
+      "ref": "Jeremiah 50:5",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "24m1m"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "jer-52-20",
+      "ref": "Jeremiah 52:20",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "24pcM"
+      ]
+    },
+    {
+      "id": "lam-3-66",
+      "ref": "Lamentations 3:66",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "25dVq",
+        "25SmU"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-1-13a",
+      "ref": "Ezekiel 1:13",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "26oAj"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-5-15a",
+      "ref": "Ezekiel 5:15",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "265Xt"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-7-24",
+      "ref": "Ezekiel 7:24",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26fns"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-8-2a",
+      "ref": "Ezekiel 8:2",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26NzX"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-11-15",
+      "ref": "Ezekiel 11:15",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "26NJs",
+        "26AjX"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-22-25b",
+      "ref": "Ezekiel 22:25",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26CnX"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-27-19",
+      "ref": "Ezekiel 27:19",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26VKr"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-29-6",
+      "ref": "Ezekiel 29:6",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26fkK"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-29-7",
+      "ref": "Ezekiel 29:7",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26Awt"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-29-9",
+      "ref": "Ezekiel 29:9",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26npT"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-30-5",
+      "ref": "Ezekiel 30:5",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "262J1"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-32-27",
+      "ref": "Ezekiel 32:27",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26XEF"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-37-23",
+      "ref": "Ezekiel 37:23",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "269YC"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-40-8",
+      "ref": "Ezekiel 40:8",
+      "kind": "omission",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "26y7J",
+        "26cPB",
+        "26Fme",
+        "26TP2",
+        "26Huh",
+        "264Q9",
+        "26VH8"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-40-37",
+      "ref": "Ezekiel 40:37",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26srU"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-40-44a",
+      "ref": "Ezekiel 40:44",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26Nje"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-40-44c",
+      "ref": "Ezekiel 40:44",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26ML6"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-40-48",
+      "ref": "Ezekiel 40:48",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "26goD"
+      ]
+    },
+    {
+      "id": "ezek-40-49a",
+      "ref": "Ezekiel 40:49",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "261q7",
+        "26W5J"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-40-49b",
+      "ref": "Ezekiel 40:49",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26P92"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-41-1",
+      "ref": "Ezekiel 41:1",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26y66"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-41-3",
+      "ref": "Ezekiel 41:3",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26U1Y"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-41-22a",
+      "ref": "Ezekiel 41:22",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "269U8"
+      ]
+    },
+    {
+      "id": "ezek-41-22b",
+      "ref": "Ezekiel 41:22",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26aTj"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-42-4",
+      "ref": "Ezekiel 42:4",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26hVo",
+        "26BdX",
+        "26rDt"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-42-10b",
+      "ref": "Ezekiel 42:10",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26sA9",
+        "265Zr"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-42-16a",
+      "ref": "Ezekiel 42:16",
+      "kind": "omission",
+      "preferred": "variant",
+      "skippedWords": [
+        "26QgU"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-42-17a",
+      "ref": "Ezekiel 42:17",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "264Rj"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-42-18",
+      "ref": "Ezekiel 42:18",
+      "kind": "omission",
+      "preferred": "variant",
+      "skippedWords": [
+        "26yXz"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-44-7",
+      "ref": "Ezekiel 44:7",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "267dZ"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-45-1",
+      "ref": "Ezekiel 45:1",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "264mE",
+        "26QhJ"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-45-5",
+      "ref": "Ezekiel 45:5",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26gvD",
+        "26D2v"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-47-9",
+      "ref": "Ezekiel 47:9",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26L12"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-47-13",
+      "ref": "Ezekiel 47:13",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "26GrN"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "ezek-47-15",
+      "ref": "Ezekiel 47:15",
+      "kind": "addition",
+      "preferred": "variant",
+      "skippedWords": [],
+      "skippedNeighbours": [
+        "26UKN"
+      ]
+    },
+    {
+      "id": "ezek-47-16",
+      "ref": "Ezekiel 47:16",
+      "kind": "omission",
+      "preferred": "variant",
+      "skippedWords": [
+        "26a9k"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "dan-8-23",
+      "ref": "Daniel 8:23",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "27k8r"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hos-2-6",
+      "ref": "Hosea 2:6",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "28xCL"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hos-6-5",
+      "ref": "Hosea 6:5",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "28ozy",
+        "28H6W"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hos-7-14",
+      "ref": "Hosea 7:14",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "28Q9B"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hos-11-2a",
+      "ref": "Hosea 11:2",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "282tb"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hos-11-2b",
+      "ref": "Hosea 11:2",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "28NXB"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hos-11-3",
+      "ref": "Hosea 11:3",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "28wEY"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hos-12-4",
+      "ref": "Hosea 12:4",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "28TKQ"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hos-13-10",
+      "ref": "Hosea 13:10",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "282Ha"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hos-13-14a",
+      "ref": "Hosea 13:14",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "285Ve"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hos-13-14b",
+      "ref": "Hosea 13:14",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "287TK"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hos-14-2",
+      "ref": "Hosea 14:2",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "28KgL"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "zeph-3-8",
+      "ref": "Zephaniah 3:8",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "366PV"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "zech-5-6",
+      "ref": "Zechariah 5:6",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "38Loa"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "zech-14-5c",
+      "ref": "Zechariah 14:5",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "381hG"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "zech-14-6",
+      "ref": "Zechariah 14:6",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "38vHx",
+        "38FX1"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "mic-4-13",
+      "ref": "Micah 4:13",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "33eQs"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "mic-6-9b",
+      "ref": "Micah 6:9",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "33WQ1"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "mic-6-16b",
+      "ref": "Micah 6:16",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "33Vgg"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "mic-7-19b",
+      "ref": "Micah 7:19",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "33FrL"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "nah-3-9",
+      "ref": "Nahum 3:9",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "34KNo"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hab-2-5",
+      "ref": "Habakkuk 2:5",
+      "kind": "substitution",
+      "preferred": "masoretic",
+      "skippedWords": [
+        "35wA4"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "hab-2-17",
+      "ref": "Habakkuk 2:17",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "35pm7"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-27-7",
+      "ref": "Isaiah 27:7",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23KQd"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "isa-45-8",
+      "ref": "Isaiah 45:8",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "23Qaz"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2kgs-18-29",
+      "ref": "2 Kings 18:29",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "12iJh"
+      ],
+      "skippedNeighbours": []
+    },
+    {
+      "id": "2chr-25-19",
+      "ref": "2 Chronicles 25:19",
+      "kind": "substitution",
+      "preferred": "variant",
+      "skippedWords": [
+        "149Bv"
+      ],
+      "skippedNeighbours": []
+    }
+  ],
+  "tableVersesWithoutBsbVerse": [],
+  "books": {
+    "Genesis": {
+      "file": "genesis.json",
+      "sha256": "79fd2ad0a9b806588a454f52d72a325f177849c7fb1b19ebfcb8bbc1b86114bb",
+      "linkedVerses": 1533,
+      "unlinkedVerses": 0,
+      "verses": 1533,
+      "versesFullyLinked": 1515,
+      "versesPartlyLinked": 18,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 2,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 20612,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 17737,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 17715,
+      "englishPhrasesUnmatched": 12,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 10,
+      "variantWordsSkipped": 11,
+      "untranslatedRows": 1262,
+      "mergedRows": 1510,
+      "psalmTitleWords": 0,
+      "englishWords": 35060,
+      "englishWordsLinked": 35011,
+      "groups": 17715
+    },
+    "Exodus": {
+      "file": "exodus.json",
+      "sha256": "d9096609bd2e32ff6d0a2bed9948b93936189fa6805c1053093b07c823eb21db",
+      "linkedVerses": 1213,
+      "unlinkedVerses": 0,
+      "verses": 1213,
+      "versesFullyLinked": 1195,
+      "versesPartlyLinked": 18,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 1,
+      "versesHebrewUnmatched": 1,
+      "hebrewWords": 16713,
+      "hebrewWordsUnmatched": 1,
+      "tableWordsUnmatched": 1,
+      "publisherPhrases": 14258,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 14232,
+      "englishPhrasesUnmatched": 24,
+      "phrasesWithUnmatchedHebrew": 1,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 1,
+      "variantWordsSkipped": 1,
+      "untranslatedRows": 1266,
+      "mergedRows": 1054,
+      "psalmTitleWords": 0,
+      "englishWords": 29057,
+      "englishWordsLinked": 29007,
+      "groups": 14232
+    },
+    "Leviticus": {
+      "file": "leviticus.json",
+      "sha256": "192efccadc858da8c86519d2651d65eb9002bbdc2c069f4bdb6f6c9c6748693b",
+      "linkedVerses": 859,
+      "unlinkedVerses": 0,
+      "verses": 859,
+      "versesFullyLinked": 801,
+      "versesPartlyLinked": 58,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 11950,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 10109,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 10044,
+      "englishPhrasesUnmatched": 65,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 0,
+      "variantWordsSkipped": 4,
+      "untranslatedRows": 960,
+      "mergedRows": 771,
+      "psalmTitleWords": 0,
+      "englishWords": 22083,
+      "englishWordsLinked": 21800,
+      "groups": 10044
+    },
+    "Numbers": {
+      "file": "numbers.json",
+      "sha256": "037a33698c8e64c266c4c761bd1dd0c30f65a5cd2513aed06777c415bda9770d",
+      "linkedVerses": 1288,
+      "unlinkedVerses": 0,
+      "verses": 1288,
+      "versesFullyLinked": 1244,
+      "versesPartlyLinked": 44,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 2,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 16413,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 13763,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 13686,
+      "englishPhrasesUnmatched": 73,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 4,
+      "variantWordsSkipped": 4,
+      "untranslatedRows": 926,
+      "mergedRows": 1564,
+      "psalmTitleWords": 0,
+      "englishWords": 28745,
+      "englishWordsLinked": 28514,
+      "groups": 13686
+    },
+    "Deuteronomy": {
+      "file": "deuteronomy.json",
+      "sha256": "b972f572ac86fd0a990ee5d96a62470eb4d5f71c217ca69f8cf2941deb494e96",
+      "linkedVerses": 959,
+      "unlinkedVerses": 0,
+      "verses": 959,
+      "versesFullyLinked": 942,
+      "versesPartlyLinked": 17,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 3,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 14294,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 12343,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 12305,
+      "englishPhrasesUnmatched": 19,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 19,
+      "variantWordsSkipped": 19,
+      "untranslatedRows": 993,
+      "mergedRows": 784,
+      "psalmTitleWords": 0,
+      "englishWords": 25776,
+      "englishWordsLinked": 25675,
+      "groups": 12305
+    },
+    "Joshua": {
+      "file": "joshua.json",
+      "sha256": "ef2e3848934a9cd5258e0285867ed5e9edcb4d9d68c1dafc0c9b7fce383ca71a",
+      "linkedVerses": 658,
+      "unlinkedVerses": 0,
+      "verses": 658,
+      "versesFullyLinked": 633,
+      "versesPartlyLinked": 25,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 1,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 10051,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 8352,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 8285,
+      "englishPhrasesUnmatched": 57,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 10,
+      "variantWordsSkipped": 10,
+      "untranslatedRows": 774,
+      "mergedRows": 831,
+      "psalmTitleWords": 0,
+      "englishWords": 16430,
+      "englishWordsLinked": 16299,
+      "groups": 8285
+    },
+    "Judges": {
+      "file": "judges.json",
+      "sha256": "c00124a3ab2c5ee312324bcbcd1cb67605cbdfd6f19767869ae3097ef9d0d684",
+      "linkedVerses": 618,
+      "unlinkedVerses": 0,
+      "verses": 618,
+      "versesFullyLinked": 602,
+      "versesPartlyLinked": 16,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 3,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 9885,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 8352,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 8336,
+      "englishPhrasesUnmatched": 10,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 6,
+      "variantWordsSkipped": 6,
+      "untranslatedRows": 664,
+      "mergedRows": 793,
+      "psalmTitleWords": 0,
+      "englishWords": 16802,
+      "englishWordsLinked": 16723,
+      "groups": 8336
+    },
+    "Ruth": {
+      "file": "ruth.json",
+      "sha256": "a453420776de8c2b5d448e254d7fdf3669a133f1ed04516eb1f0d027128c1a4f",
+      "linkedVerses": 85,
+      "unlinkedVerses": 0,
+      "verses": 85,
+      "versesFullyLinked": 80,
+      "versesPartlyLinked": 5,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 1294,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 1157,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 1145,
+      "englishPhrasesUnmatched": 9,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 3,
+      "variantWordsSkipped": 3,
+      "untranslatedRows": 62,
+      "mergedRows": 70,
+      "psalmTitleWords": 0,
+      "englishWords": 2418,
+      "englishWordsLinked": 2391,
+      "groups": 1145
+    },
+    "1 Samuel": {
+      "file": "1-samuel.json",
+      "sha256": "ceacc2414002aaa3ab9fb2df00eda477dcefe0a5e6fc31b91fe0e52006a5aa71",
+      "linkedVerses": 810,
+      "unlinkedVerses": 0,
+      "verses": 810,
+      "versesFullyLinked": 711,
+      "versesPartlyLinked": 99,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 12,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 13264,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 11500,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 11339,
+      "englishPhrasesUnmatched": 138,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 23,
+      "variantWordsSkipped": 26,
+      "untranslatedRows": 804,
+      "mergedRows": 898,
+      "psalmTitleWords": 0,
+      "englishWords": 22616,
+      "englishWordsLinked": 22216,
+      "groups": 11339
+    },
+    "2 Samuel": {
+      "file": "2-samuel.json",
+      "sha256": "a6a19027428d2df59d1cc9a40d8fce4436502a75739fca4b4c68afa2afcca6a4",
+      "linkedVerses": 695,
+      "unlinkedVerses": 0,
+      "verses": 695,
+      "versesFullyLinked": 611,
+      "versesPartlyLinked": 84,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 18,
+      "versesHebrewUnmatched": 2,
+      "hebrewWords": 11039,
+      "hebrewWordsUnmatched": 2,
+      "tableWordsUnmatched": 2,
+      "publisherPhrases": 9544,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 9428,
+      "englishPhrasesUnmatched": 79,
+      "phrasesWithUnmatchedHebrew": 2,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 35,
+      "variantWordsSkipped": 45,
+      "untranslatedRows": 634,
+      "mergedRows": 786,
+      "psalmTitleWords": 0,
+      "englishWords": 18733,
+      "englishWordsLinked": 18432,
+      "groups": 9428
+    },
+    "1 Kings": {
+      "file": "1-kings.json",
+      "sha256": "9ba15a31efe6def9ea51764a0efed41072c9191419344a64c05e6d9d5ca9fc22",
+      "linkedVerses": 816,
+      "unlinkedVerses": 0,
+      "verses": 816,
+      "versesFullyLinked": 766,
+      "versesPartlyLinked": 50,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 1,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 13140,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 11388,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 11307,
+      "englishPhrasesUnmatched": 68,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 13,
+      "variantWordsSkipped": 13,
+      "untranslatedRows": 900,
+      "mergedRows": 717,
+      "psalmTitleWords": 0,
+      "englishWords": 22381,
+      "englishWordsLinked": 22196,
+      "groups": 11307
+    },
+    "2 Kings": {
+      "file": "2-kings.json",
+      "sha256": "6a2ec699e7acb91a1ffeebc3f51685887e60116b702355ee190b72aa956fe703",
+      "linkedVerses": 719,
+      "unlinkedVerses": 0,
+      "verses": 719,
+      "versesFullyLinked": 696,
+      "versesPartlyLinked": 23,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 2,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 12281,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 10680,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 10652,
+      "englishPhrasesUnmatched": 26,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 2,
+      "variantWordsSkipped": 3,
+      "untranslatedRows": 754,
+      "mergedRows": 724,
+      "psalmTitleWords": 0,
+      "englishWords": 21837,
+      "englishWordsLinked": 21764,
+      "groups": 10652
+    },
+    "1 Chronicles": {
+      "file": "1-chronicles.json",
+      "sha256": "e1d37f16ad311de1307b0620810b108428ec079936e28a8e424dd19e7e7e2d00",
+      "linkedVerses": 942,
+      "unlinkedVerses": 0,
+      "verses": 942,
+      "versesFullyLinked": 837,
+      "versesPartlyLinked": 105,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 21,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 10747,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 9456,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 9157,
+      "englishPhrasesUnmatched": 272,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 27,
+      "variantWordsSkipped": 32,
+      "untranslatedRows": 550,
+      "mergedRows": 693,
+      "psalmTitleWords": 0,
+      "englishWords": 18645,
+      "englishWordsLinked": 18093,
+      "groups": 9157
+    },
+    "2 Chronicles": {
+      "file": "2-chronicles.json",
+      "sha256": "106cc63dd28b7bad1af3073927022fee8d5f487f2bef7681c3cc8da8f03f214c",
+      "linkedVerses": 822,
+      "unlinkedVerses": 0,
+      "verses": 822,
+      "versesFullyLinked": 725,
+      "versesPartlyLinked": 97,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 14,
+      "versesHebrewUnmatched": 1,
+      "hebrewWords": 13316,
+      "hebrewWordsUnmatched": 1,
+      "tableWordsUnmatched": 1,
+      "publisherPhrases": 11818,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 11685,
+      "englishPhrasesUnmatched": 115,
+      "phrasesWithUnmatchedHebrew": 1,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 17,
+      "variantWordsSkipped": 18,
+      "untranslatedRows": 703,
+      "mergedRows": 672,
+      "psalmTitleWords": 0,
+      "englishWords": 24029,
+      "englishWordsLinked": 23695,
+      "groups": 11685
+    },
+    "Ezra": {
+      "file": "ezra.json",
+      "sha256": "fc16bb205dbf108ee0df4f0f304f02752b95e33152b00e5eae647bbb7ea30452",
+      "linkedVerses": 279,
+      "unlinkedVerses": 1,
+      "verses": 280,
+      "versesFullyLinked": 264,
+      "versesPartlyLinked": 15,
+      "versesUnavailable": 1,
+      "versesHebrewDiffers": 6,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 3754,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 3282,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 3250,
+      "englishPhrasesUnmatched": 25,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 7,
+      "variantWordsSkipped": 7,
+      "untranslatedRows": 69,
+      "mergedRows": 372,
+      "psalmTitleWords": 0,
+      "englishWords": 6521,
+      "englishWordsLinked": 6456,
+      "groups": 3250
+    },
+    "Nehemiah": {
+      "file": "nehemiah.json",
+      "sha256": "0417238a2100c9c24a23c2a5de63b31029b79c14eff060a8a0643cd45032aff9",
+      "linkedVerses": 405,
+      "unlinkedVerses": 1,
+      "verses": 406,
+      "versesFullyLinked": 388,
+      "versesPartlyLinked": 17,
+      "versesUnavailable": 1,
+      "versesHebrewDiffers": 8,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 5312,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 4716,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 4671,
+      "englishPhrasesUnmatched": 43,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 2,
+      "variantWordsSkipped": 4,
+      "untranslatedRows": 187,
+      "mergedRows": 370,
+      "psalmTitleWords": 0,
+      "englishWords": 9543,
+      "englishWordsLinked": 9458,
+      "groups": 4671
+    },
+    "Esther": {
+      "file": "esther.json",
+      "sha256": "fd2803862c7445633842f613765c8c4e709291bef69be91e2953174f8fae750b",
+      "linkedVerses": 167,
+      "unlinkedVerses": 0,
+      "verses": 167,
+      "versesFullyLinked": 166,
+      "versesPartlyLinked": 1,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 3045,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 2633,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 2632,
+      "englishPhrasesUnmatched": 1,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 0,
+      "variantWordsSkipped": 0,
+      "untranslatedRows": 157,
+      "mergedRows": 216,
+      "psalmTitleWords": 0,
+      "englishWords": 5113,
+      "englishWordsLinked": 5108,
+      "groups": 2632
+    },
+    "Job": {
+      "file": "job.json",
+      "sha256": "80275fdaf752888afd17bc93da93a7db636a88bce002b589eda4c3070947b262",
+      "linkedVerses": 1070,
+      "unlinkedVerses": 0,
+      "verses": 1070,
+      "versesFullyLinked": 1046,
+      "versesPartlyLinked": 24,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 8343,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 7796,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 7769,
+      "englishPhrasesUnmatched": 19,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 8,
+      "variantWordsSkipped": 9,
+      "untranslatedRows": 92,
+      "mergedRows": 390,
+      "psalmTitleWords": 0,
+      "englishWords": 16626,
+      "englishWordsLinked": 16562,
+      "groups": 7769
+    },
+    "Psalms": {
+      "file": "psalms.json",
+      "sha256": "58a37eef09161e68017490bac8cc747158382b983e7e8208b056191e74d78587",
+      "linkedVerses": 2461,
+      "unlinkedVerses": 0,
+      "verses": 2461,
+      "versesFullyLinked": 2418,
+      "versesPartlyLinked": 43,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 3,
+      "versesHebrewUnmatched": 1,
+      "hebrewWords": 19217,
+      "hebrewWordsUnmatched": 2,
+      "tableWordsUnmatched": 2,
+      "publisherPhrases": 18327,
+      "psalmTitlePhrases": 109,
+      "phrasesLinked": 18166,
+      "englishPhrasesUnmatched": 28,
+      "phrasesWithUnmatchedHebrew": 2,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 22,
+      "variantWordsSkipped": 23,
+      "untranslatedRows": 198,
+      "mergedRows": 600,
+      "psalmTitleWords": 371,
+      "englishWords": 39485,
+      "englishWordsLinked": 39340,
+      "groups": 18166
+    },
+    "Proverbs": {
+      "file": "proverbs.json",
+      "sha256": "426effe9d4319576ee64404cd5ba260bc8f2dafb0120bb668502b7e36f597fad",
+      "linkedVerses": 915,
+      "unlinkedVerses": 0,
+      "verses": 915,
+      "versesFullyLinked": 904,
+      "versesPartlyLinked": 11,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 1,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 6915,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 6617,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 6602,
+      "englishPhrasesUnmatched": 11,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 4,
+      "variantWordsSkipped": 4,
+      "untranslatedRows": 42,
+      "mergedRows": 232,
+      "psalmTitleWords": 0,
+      "englishWords": 14140,
+      "englishWordsLinked": 14096,
+      "groups": 6602
+    },
+    "Ecclesiastes": {
+      "file": "ecclesiastes.json",
+      "sha256": "8e93bd9840ff8a8889de5c506422eb3eb2f51976de921f8d178343bd179b57af",
+      "linkedVerses": 222,
+      "unlinkedVerses": 0,
+      "verses": 222,
+      "versesFullyLinked": 214,
+      "versesPartlyLinked": 8,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 2987,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 2704,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 2695,
+      "englishPhrasesUnmatched": 6,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 3,
+      "variantWordsSkipped": 3,
+      "untranslatedRows": 125,
+      "mergedRows": 137,
+      "psalmTitleWords": 0,
+      "englishWords": 5175,
+      "englishWordsLinked": 5152,
+      "groups": 2695
+    },
+    "Song of Solomon": {
+      "file": "song-of-solomon.json",
+      "sha256": "4a357a5b0c6586502c3b39fa5b2518cb85e3f4ff50f4fb5eb0ee6b5dab4a32e7",
+      "linkedVerses": 117,
+      "unlinkedVerses": 0,
+      "verses": 117,
+      "versesFullyLinked": 114,
+      "versesPartlyLinked": 3,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 1,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 1251,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 1190,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 1184,
+      "englishPhrasesUnmatched": 4,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 2,
+      "variantWordsSkipped": 2,
+      "untranslatedRows": 22,
+      "mergedRows": 23,
+      "psalmTitleWords": 0,
+      "englishWords": 2539,
+      "englishWordsLinked": 2529,
+      "groups": 1184
+    },
+    "Isaiah": {
+      "file": "isaiah.json",
+      "sha256": "08e37e1a75fc1d57f1486601d943be06753ca20ee4a7467accf7a80adc3e4577",
+      "linkedVerses": 1292,
+      "unlinkedVerses": 0,
+      "verses": 1292,
+      "versesFullyLinked": 1235,
+      "versesPartlyLinked": 57,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 2,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 16932,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 15786,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 15708,
+      "englishPhrasesUnmatched": 46,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 32,
+      "variantWordsSkipped": 34,
+      "untranslatedRows": 357,
+      "mergedRows": 660,
+      "psalmTitleWords": 0,
+      "englishWords": 34030,
+      "englishWordsLinked": 33830,
+      "groups": 15708
+    },
+    "Jeremiah": {
+      "file": "jeremiah.json",
+      "sha256": "f5b78196d4f558339e8ed551ac6241d8b370b6a13491ab3751b16e68880662b1",
+      "linkedVerses": 1364,
+      "unlinkedVerses": 0,
+      "verses": 1364,
+      "versesFullyLinked": 1321,
+      "versesPartlyLinked": 43,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 5,
+      "versesHebrewUnmatched": 1,
+      "hebrewWords": 21836,
+      "hebrewWordsUnmatched": 2,
+      "tableWordsUnmatched": 1,
+      "publisherPhrases": 19495,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 19431,
+      "englishPhrasesUnmatched": 39,
+      "phrasesWithUnmatchedHebrew": 1,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 24,
+      "variantWordsSkipped": 27,
+      "untranslatedRows": 1076,
+      "mergedRows": 1073,
+      "psalmTitleWords": 0,
+      "englishWords": 39663,
+      "englishWordsLinked": 39494,
+      "groups": 19431
+    },
+    "Lamentations": {
+      "file": "lamentations.json",
+      "sha256": "e6834541cb646787ca7d49bb169a9dbc963850ee293b59374a77e250f23b635f",
+      "linkedVerses": 154,
+      "unlinkedVerses": 0,
+      "verses": 154,
+      "versesFullyLinked": 150,
+      "versesPartlyLinked": 4,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 1542,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 1463,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 1456,
+      "englishPhrasesUnmatched": 5,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 2,
+      "variantWordsSkipped": 2,
+      "untranslatedRows": 10,
+      "mergedRows": 58,
+      "psalmTitleWords": 0,
+      "englishWords": 3216,
+      "englishWordsLinked": 3202,
+      "groups": 1456
+    },
+    "Ezekiel": {
+      "file": "ezekiel.json",
+      "sha256": "64d5d764b5aea8e5f257ecbe9b099b8c0767927693211ce4a4a086eb24074ba9",
+      "linkedVerses": 1272,
+      "unlinkedVerses": 1,
+      "verses": 1273,
+      "versesFullyLinked": 1237,
+      "versesPartlyLinked": 35,
+      "versesUnavailable": 1,
+      "versesHebrewDiffers": 5,
+      "versesHebrewUnmatched": 2,
+      "hebrewWords": 18730,
+      "hebrewWordsUnmatched": 2,
+      "tableWordsUnmatched": 2,
+      "publisherPhrases": 16699,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 16645,
+      "englishPhrasesUnmatched": 17,
+      "phrasesWithUnmatchedHebrew": 2,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 35,
+      "variantWordsSkipped": 49,
+      "untranslatedRows": 796,
+      "mergedRows": 1016,
+      "psalmTitleWords": 0,
+      "englishWords": 36053,
+      "englishWordsLinked": 35916,
+      "groups": 16645
+    },
+    "Daniel": {
+      "file": "daniel.json",
+      "sha256": "b85208749de53ae9695809d32d72d39246229743164fef7bea6bd81d2ed39c77",
+      "linkedVerses": 357,
+      "unlinkedVerses": 0,
+      "verses": 357,
+      "versesFullyLinked": 344,
+      "versesPartlyLinked": 13,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 5919,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 5239,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 5217,
+      "englishPhrasesUnmatched": 21,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 1,
+      "variantWordsSkipped": 1,
+      "untranslatedRows": 143,
+      "mergedRows": 451,
+      "psalmTitleWords": 0,
+      "englishWords": 10635,
+      "englishWordsLinked": 10583,
+      "groups": 5217
+    },
+    "Hosea": {
+      "file": "hosea.json",
+      "sha256": "17cf108b0067203e25d65584859bca64520902a1b31a88f428d5666cdbc8751e",
+      "linkedVerses": 197,
+      "unlinkedVerses": 0,
+      "verses": 197,
+      "versesFullyLinked": 177,
+      "versesPartlyLinked": 20,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 2,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 2381,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 2232,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 2205,
+      "englishPhrasesUnmatched": 15,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 12,
+      "variantWordsSkipped": 12,
+      "untranslatedRows": 44,
+      "mergedRows": 82,
+      "psalmTitleWords": 0,
+      "englishWords": 4903,
+      "englishWordsLinked": 4843,
+      "groups": 2205
+    },
+    "Joel": {
+      "file": "joel.json",
+      "sha256": "f6d997ce810008c7ef4cd744e9c8fe4ee158ecfa49fba256ea3157c0996de716",
+      "linkedVerses": 73,
+      "unlinkedVerses": 0,
+      "verses": 73,
+      "versesFullyLinked": 73,
+      "versesPartlyLinked": 0,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 957,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 901,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 901,
+      "englishPhrasesUnmatched": 0,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 0,
+      "variantWordsSkipped": 0,
+      "untranslatedRows": 18,
+      "mergedRows": 31,
+      "psalmTitleWords": 0,
+      "englishWords": 1853,
+      "englishWordsLinked": 1853,
+      "groups": 901
+    },
+    "Amos": {
+      "file": "amos.json",
+      "sha256": "2d0dbfa91e358b4b25150004091abb57682cdbb1a5234676c99430475c8d9348",
+      "linkedVerses": 146,
+      "unlinkedVerses": 0,
+      "verses": 146,
+      "versesFullyLinked": 142,
+      "versesPartlyLinked": 4,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 1,
+      "versesHebrewUnmatched": 1,
+      "hebrewWords": 2042,
+      "hebrewWordsUnmatched": 1,
+      "tableWordsUnmatched": 1,
+      "publisherPhrases": 1898,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 1893,
+      "englishPhrasesUnmatched": 4,
+      "phrasesWithUnmatchedHebrew": 1,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 0,
+      "variantWordsSkipped": 0,
+      "untranslatedRows": 53,
+      "mergedRows": 78,
+      "psalmTitleWords": 0,
+      "englishWords": 3874,
+      "englishWordsLinked": 3861,
+      "groups": 1893
+    },
+    "Obadiah": {
+      "file": "obadiah.json",
+      "sha256": "d2a8af92ef3f3da8f76745dfe143a841e8c4a82700fa001c3f3a58e6a1f26bf9",
+      "linkedVerses": 21,
+      "unlinkedVerses": 0,
+      "verses": 21,
+      "versesFullyLinked": 21,
+      "versesPartlyLinked": 0,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 291,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 273,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 273,
+      "englishPhrasesUnmatched": 0,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 0,
+      "variantWordsSkipped": 0,
+      "untranslatedRows": 11,
+      "mergedRows": 5,
+      "psalmTitleWords": 0,
+      "englishWords": 614,
+      "englishWordsLinked": 614,
+      "groups": 273
+    },
+    "Jonah": {
+      "file": "jonah.json",
+      "sha256": "a6585c837feef6075e05d322cd73b3203729cdf8056ab7fe169dc6c8c5cd7d2c",
+      "linkedVerses": 48,
+      "unlinkedVerses": 0,
+      "verses": 48,
+      "versesFullyLinked": 47,
+      "versesPartlyLinked": 1,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 688,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 618,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 617,
+      "englishPhrasesUnmatched": 1,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 0,
+      "variantWordsSkipped": 0,
+      "untranslatedRows": 26,
+      "mergedRows": 35,
+      "psalmTitleWords": 0,
+      "englishWords": 1230,
+      "englishWordsLinked": 1225,
+      "groups": 617
+    },
+    "Micah": {
+      "file": "micah.json",
+      "sha256": "e220eb6ced27d23a96d34e6d0117884c684ccc55278d25d20d8402e028f114d1",
+      "linkedVerses": 105,
+      "unlinkedVerses": 0,
+      "verses": 105,
+      "versesFullyLinked": 99,
+      "versesPartlyLinked": 6,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 1396,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 1338,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 1329,
+      "englishPhrasesUnmatched": 5,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 4,
+      "variantWordsSkipped": 4,
+      "untranslatedRows": 21,
+      "mergedRows": 31,
+      "psalmTitleWords": 0,
+      "englishWords": 2896,
+      "englishWordsLinked": 2871,
+      "groups": 1329
+    },
+    "Nahum": {
+      "file": "nahum.json",
+      "sha256": "a34f5e42ff783274198b2e32f5ac501c6a87a1b320d80c2af65ed7be04081403",
+      "linkedVerses": 47,
+      "unlinkedVerses": 0,
+      "verses": 47,
+      "versesFullyLinked": 45,
+      "versesPartlyLinked": 2,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 558,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 530,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 527,
+      "englishPhrasesUnmatched": 2,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 1,
+      "variantWordsSkipped": 1,
+      "untranslatedRows": 4,
+      "mergedRows": 24,
+      "psalmTitleWords": 0,
+      "englishWords": 1143,
+      "englishWordsLinked": 1135,
+      "groups": 527
+    },
+    "Habakkuk": {
+      "file": "habakkuk.json",
+      "sha256": "ef97578f4a99c5978bee24042e9b4fbd9e3f5d1aeaf2deec3461fd5d15616915",
+      "linkedVerses": 56,
+      "unlinkedVerses": 0,
+      "verses": 56,
+      "versesFullyLinked": 53,
+      "versesPartlyLinked": 3,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 671,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 635,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 632,
+      "englishPhrasesUnmatched": 1,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 2,
+      "variantWordsSkipped": 2,
+      "untranslatedRows": 7,
+      "mergedRows": 25,
+      "psalmTitleWords": 0,
+      "englishWords": 1348,
+      "englishWordsLinked": 1339,
+      "groups": 632
+    },
+    "Zephaniah": {
+      "file": "zephaniah.json",
+      "sha256": "662621ce48be83700d0addad611d7b03fb46851760a6627f5f77bdacc17e94d5",
+      "linkedVerses": 53,
+      "unlinkedVerses": 0,
+      "verses": 53,
+      "versesFullyLinked": 52,
+      "versesPartlyLinked": 1,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 767,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 724,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 723,
+      "englishPhrasesUnmatched": 0,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 1,
+      "variantWordsSkipped": 1,
+      "untranslatedRows": 22,
+      "mergedRows": 20,
+      "psalmTitleWords": 0,
+      "englishWords": 1498,
+      "englishWordsLinked": 1496,
+      "groups": 723
+    },
+    "Haggai": {
+      "file": "haggai.json",
+      "sha256": "9a40ea20d587cb49f3bcce752e92e9ce74b081623326b4b6396b4d02d87a2421",
+      "linkedVerses": 38,
+      "unlinkedVerses": 0,
+      "verses": 38,
+      "versesFullyLinked": 38,
+      "versesPartlyLinked": 0,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 600,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 535,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 535,
+      "englishPhrasesUnmatched": 0,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 0,
+      "variantWordsSkipped": 0,
+      "untranslatedRows": 22,
+      "mergedRows": 40,
+      "psalmTitleWords": 0,
+      "englishWords": 1053,
+      "englishWordsLinked": 1053,
+      "groups": 535
+    },
+    "Zechariah": {
+      "file": "zechariah.json",
+      "sha256": "fd43ae77954bc3524f01b0adeaa25b2a59a9d40f5ba6b80ff1ef23ff5b7baf49",
+      "linkedVerses": 211,
+      "unlinkedVerses": 0,
+      "verses": 211,
+      "versesFullyLinked": 206,
+      "versesPartlyLinked": 5,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 3128,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 2811,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 2804,
+      "englishPhrasesUnmatched": 3,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 4,
+      "variantWordsSkipped": 4,
+      "untranslatedRows": 147,
+      "mergedRows": 142,
+      "psalmTitleWords": 0,
+      "englishWords": 5808,
+      "englishWordsLinked": 5793,
+      "groups": 2804
+    },
+    "Malachi": {
+      "file": "malachi.json",
+      "sha256": "496139e4ddf577dadd57932c26d293facb8bc6cac9230203b07583b88a0d4e33",
+      "linkedVerses": 55,
+      "unlinkedVerses": 0,
+      "verses": 55,
+      "versesFullyLinked": 55,
+      "versesPartlyLinked": 0,
+      "versesUnavailable": 0,
+      "versesHebrewDiffers": 0,
+      "versesHebrewUnmatched": 0,
+      "hebrewWords": 876,
+      "hebrewWordsUnmatched": 0,
+      "tableWordsUnmatched": 0,
+      "publisherPhrases": 810,
+      "psalmTitlePhrases": 0,
+      "phrasesLinked": 810,
+      "englishPhrasesUnmatched": 0,
+      "phrasesWithUnmatchedHebrew": 0,
+      "phrasesWithoutHebrew": 0,
+      "phrasesVariantSkipped": 0,
+      "variantWordsSkipped": 0,
+      "untranslatedRows": 29,
+      "mergedRows": 26,
+      "psalmTitleWords": 0,
+      "englishWords": 1715,
+      "englishWordsLinked": 1715,
+      "groups": 810
+    }
+  }
+}

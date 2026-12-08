@@ -54,6 +54,10 @@ OWNERS = {
     'docs/word-links/claude-review-notes/': 'claude',
     'scripts/original-languages/verify-word-links.py': 'claude',
     'scripts/original-languages/draft-review-from-links.py': 'claude',
+    # Old Testament BSB draft links from the publisher's tables (owner's approval, 2026-12-08).
+    'scripts/original-languages/build-bsb-ot-links.py': 'claude',
+    'scripts/original-languages/test_bsb_ot_links.py': 'claude',
+    'public/data/original-languages/bsb-ot-word-links/': 'claude',
     # Codex
     'scripts/original-languages/reviewed-ukrk/': 'codex',
     'scripts/original-languages/ukrk-review-status.json': 'codex',
