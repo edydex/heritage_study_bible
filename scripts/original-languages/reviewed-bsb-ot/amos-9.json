@@ -1196,15 +1196,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Are",
-              "occurrence": 0
-            },
-            {
               "text": "not",
               "occurrence": 0
             }
           ],
-          "note": "The question word carries the fronted \"Are\" (rule 31)."
+          "note": "The clause has no verb, so \"Are\" is a supplied copula (rule 37)."
         },
         {
           "sourceTokens": [
@@ -1407,7 +1403,13 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Are",
+          "occurrence": 0,
+          "reason": "Supplied copula in a question with no verb (rule 37)."
+        }
+      ]
     },
     "9:8": {
       "sourceText": "הִנֵּ֞ה עֵינֵ֣י׀ אֲדֹנָ֣י יְהוִ֗ה בַּמַּמְלָכָה֙ הַֽחַטָּאָ֔ה וְהִשְׁמַדְתִּ֣י אֹתָ֔הּ מֵעַ֖ל פְּנֵ֣י הָאֲדָמָ֑ה אֶ֗פֶס כִּ֠י לֹ֣א הַשְׁמֵ֥יד אַשְׁמִ֛יד אֶת־בֵּ֥ית יַעֲקֹ֖ב נְאֻם־יְהוָֽה׃",

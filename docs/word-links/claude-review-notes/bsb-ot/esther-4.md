@@ -30,3 +30,5 @@ All 17 verses checked against the draft from Berean's table. 205 of the 252 draf
 - 4:8: linking a supplied name to a suffix follows rule 24; the Jonah 1:11 peer made "Jonah" for אֵלָיו `t` instead.
 - 4:13: BSB recasts "do not imagine in your soul"; "because you" on בְנַפְשֵׁךְ is the table's link and may over-claim "because".
 - 4:11: "applies to" is `t`; it could instead be read as BSB's rendering of the suffix of דָּתוֹ (his law).
+
+2026-12-08 (lead, README-ot rules 36–37): 4:8: "Hathach" is `t` (a name for לוֹ) and לוֹ is `s` (rule 36).

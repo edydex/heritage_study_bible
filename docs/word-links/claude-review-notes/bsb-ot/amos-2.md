@@ -40,3 +40,5 @@ All 16 verses checked against the draft from Berean's table. 156 of the 203 draf
 
 - 2:4: joining the resumptive אַחֲרֵיהֶם to אֲשֶׁר follows rule 20's distant-carrier case; `s` would also be defensible.
 - 2:13: כַּאֲשֶׁר תָּעִיק "as with" leaves the verb "presses" without English of its own; a peer may prefer `s` for תָּעִיק.
+
+2026-12-08 (lead, README-ot rules 36–37): 2:1, 2:4, 2:6: "judgment" joins אֲשִׁיבֶנּוּ (it names the suffix "it") and "My" is `t` (rules 36, 28).

@@ -20,3 +20,5 @@ All 15 verses checked against the draft from Berean's table. 186 of the 205 draf
 - 1:2: וַיֹּאמַר = "He said" and יְהוָה = "The LORD" are kept, though BSB makes the LORD the subject of "roars".
 - 1:4, 1:7, 1:10, 1:12, 1:14: וְאָכְלָה = "to consume" keeps its ו inside "to".
 - 1:11: רַחֲמָיו = "all compassion" is kept as BSB's rendering of the plural "his compassions".
+
+2026-12-08 (lead, README-ot rules 36–37): 1:3, 1:6, 1:9, 1:11, 1:13: "judgment" joins אֲשִׁיבֶנּוּ (it names the suffix "it") and "My" is `t` (rules 36, 28).

@@ -29,3 +29,5 @@ All 14 verses checked against the draft from Berean's table. 198 of the 234 draf
 
 - 6:5: הִנֵּה rendered "there" with "is" moved to the participle follows rules 29 and 30 by analogy; the table had "is there" on הִנֵּה.
 - 6:13: "your" is linked to the subject of הַחִלּוֹתָ (you have begun); a peer may prefer it `t`.
+
+2026-12-08 (lead, README-ot rules 36–37): 6:14: "Haman" is `t` (a name for the suffix of עִמּוֹ), which keeps "with" (rule 36).

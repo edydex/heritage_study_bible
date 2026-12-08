@@ -224,3 +224,22 @@ every reviewer handles these the same way.
     pronoun only as "is/are", it links to that copula (Malachi 1:7, 1:12;
     Zephaniah 2:12; Lamentations 1:18). Where the BSB renders it as a pronoun
     ("he is", Malachi 2:7), it keeps the pronoun and the copula is `t`.
+
+## Decisions from the second wave (2026-12-08)
+
+36. **A noun the BSB writes for a Hebrew pronoun or suffix.** A common noun
+    that names the referent renders the pronoun: it links to the pronoun, or to
+    the word that carries the suffix, with a note ("in the city" for בְּתוֹכָהּ
+    "in her midst", Amos 3:9; "the craftsmen" for אֵלֶּה, Zechariah 1:21), bracketed
+    or not (rule 24). A proper name is `t`, as in the New Testament (README
+    rule 7): "Moab" for the suffix of מִקִּרְבָּהּ (Amos 2:3), "God's" for a
+    suffix (Lamentations 3:1). The reverse, a printed noun the BSB renders as a
+    pronoun or a name, stays linked (Ruth 3:16 "[Boaz]" for הָאִישׁ).
+37. **A copula in a question with הֲלוֹא and no verb** is `t` (rule 14), and
+    הֲלוֹא keeps "not" ("Is it not", Micah 1:5; "Are you not", Amos 9:7). Rule
+    31's "Will not", "Has not" on הֲלוֹא apply only where the clause has a
+    verb.
+38. **The BSB follows the written form.** Where the BSB renders the ketiv
+    against the qere, the written form links to that rendering, with a note
+    naming both (Ecclesiastes 4:8 עיניו, Zechariah 11:2 הבצור), the converse
+    of rule 11.

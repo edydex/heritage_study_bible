@@ -34,3 +34,5 @@ All 15 verses checked against the draft from Berean's table. 208 of the 231 draf
 
 - 9:1: the swap of יָנוּס and נָס departs from the table's order; it follows the meaning of verb and participle.
 - 9:10: linking "all" in "all those who say" back to כֹּל treats an appositive as a word stated again (rule 32); `t` would also be defensible.
+
+2026-12-08 (lead, README-ot rules 36–37): 9:7: "Are" is `t` and הֲלוֹא keeps "not" (rule 37).

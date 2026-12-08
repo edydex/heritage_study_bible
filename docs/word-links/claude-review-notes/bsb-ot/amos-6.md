@@ -36,3 +36,5 @@ All 14 verses checked against the draft from Berean's table. 133 of the 167 draf
 ## Doubts left open
 
 - 6:13: לָנוּ = "own" is a reading of the reflexive "for ourselves"; `s` would also fit.
+
+2026-12-08 (lead, README-ot rules 36–37): 6:10: "the bodies" joins מְסָרְפוֹ, whose suffix it names (rule 36).
