@@ -8,6 +8,9 @@ const validReference = ref => Number.isInteger(ref?.chapter) && ref.chapter > 0 
 const validRange = (range, length) => Array.isArray(range) && range.length === 2 && range.every(Number.isInteger)
   && range[0] >= 0 && range[1] > range[0] && range[1] <= length
 const overlaps = (a, b) => a[0] < b[1] && a[1] > b[0]
+// Source words are split at spaces and, in Hebrew, after maqqef: each joined
+// word keeps its own link (Greek has no maqqef, so it splits at spaces only).
+const SOURCE_WORD = /[^\s\u05be]+\u05be?/g
 const mapBook = book => new Map((book?.chapters || []).flatMap(chapter => chapter.verses.map(verse =>
   [`${chapter.number}:${verse.number}`, visibleVerseText(verse.text)])))
 
@@ -133,7 +136,26 @@ export function occurrenceWordAnchors(row, alignment, targetBook, sourceBook, { 
   }
 }
 
-export function chapterWordAnchors({ primaryData, secondaryData, primaryBook, secondaryBook, sourceBook, chapter }) {
+// Drop links into source words the reader is not showing, such as Masoretic
+// words replaced on screen by a preferred variant reading. `hidden` maps a
+// source reference ('chapter:verse') to character ranges of that verse.
+export function withoutHiddenSourceWords(data, hidden) {
+  if (!data?.verses || !hidden?.size) return data
+  let changed = false
+  const verses = Object.fromEntries(Object.entries(data.verses).map(([ref, entry]) => {
+    const defaultSource = referenceKey(entry.sourceReference || parseReference(ref))
+    const groups = entry.groups.filter(group => {
+      const anchors = group.sourceAnchors || (group.sourceRanges || [group.source]).map(range => ({ ...parseReference(defaultSource), startOffset: range[0], endOffset: range[1] }))
+      return !anchors.some(anchor => (hidden.get(referenceKey(anchor)) || []).some(range => overlaps(range, [anchor.startOffset, anchor.endOffset])))
+    })
+    if (groups.length === entry.groups.length) return [ref, entry]
+    changed = true
+    return [ref, { ...entry, groups }]
+  }))
+  return changed ? { ...data, verses } : data
+}
+
+export function chapterWordAnchors({ primaryData, secondaryData, primaryBook, secondaryBook, sourceBook, chapter, sourceLanguage = 'Greek' }) {
   const sourceVerses = mapBook(sourceBook)
   const targetVerses = { primary: mapBook(primaryBook), secondary: mapBook(secondaryBook) }
   const data = { primary: primaryData, secondary: secondaryData }
@@ -159,7 +181,7 @@ export function chapterWordAnchors({ primaryData, secondaryData, primaryBook, se
   for (const ref of relevant) {
     const text = sourceVerses.get(ref)
     if (text == null) continue
-    const words = [...text.matchAll(/\S+/g)].map((match, index) => ({
+    const words = [...text.matchAll(SOURCE_WORD)].map((match, index) => ({
       ...parseReference(ref), startOffset: match.index, endOffset: match.index + match[0].length, text: match[0], index, key: `${ref}:${index}`,
     }))
     sourceWords.set(ref, words)
@@ -223,7 +245,7 @@ export function chapterWordAnchors({ primaryData, secondaryData, primaryBook, se
       const text = translationDisplayText(names[side], targetVerses[side].get(ref))
       return `${crossReference ? `${ref} ` : ''}${text.slice(...range)}`
     }).join(' … ')
-    const sourceLabel = `${crossReference ? `Greek ${[...new Set(sourceAnchors.map(referenceKey))].join(', ')}: ` : ''}${words.map(word => word.text).join(' ')}`
+    const sourceLabel = `${crossReference ? `${sourceLanguage} ${[...new Set(sourceAnchors.map(referenceKey))].join(', ')}: ` : ''}${words.map(word => word.text).join(' ')}`
     const translatedSides = ['primary', 'secondary'].filter(side => data[side])
     const label = translatedSides.length === 1
       ? `${sourceLabel} ↔ ${crossReference ? `${translationDisplayAbbr(names[translatedSides[0]])} ` : ''}${phrases(translatedSides[0])}`

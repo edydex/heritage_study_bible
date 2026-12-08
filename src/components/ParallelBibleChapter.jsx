@@ -2,7 +2,7 @@ import { useHeritageAudio } from './audio/AudioProvider'
 import { interactiveWordRanges } from '../services/wordStudy'
 import WordStudyDialog from './WordStudyDialog'
 import { HebrewVariantDialog, HebrewVariantMarker, HebrewVariantVerseText } from './HebrewVariantReading'
-import { hebrewVariantChoice, loadHebrewVariantIndex, readStoredHebrewReading, storeHebrewReading } from '../data/hebrewVariants'
+import { hebrewVariantChoice, hebrewVariantVerseView, loadHebrewVariantIndex, readStoredHebrewReading, storeHebrewReading } from '../data/hebrewVariants'
 import { formatHebrewSourceReference, hebrewChapterNumbering, showHebrewVerseNotes } from '../data/hebrewVersification'
 import { getTranslationById, loadTranslation } from '../data/translations'
 import { useEffect, useLayoutEffect, useMemo, useRef, useCallback, useState } from 'react'
@@ -11,8 +11,8 @@ import BibleChapter from './BibleChapter'
 import { textualAdditionRanges } from '../data/textualAdditions'
 import { useBsbFootnotes } from '../data/bsbFootnotes'
 import VerseNumber from './VerseNumber'
-import { loadGreekWordLinks, greekWordLinkTranslations, originalSourceForBook, originalVerseLanguage, visibleVerseText, HEBREW_SOURCE_LICENSE, greekNtSources, NESTLE_1904, TEXTUS_RECEPTUS } from '../data/originalLanguages'
-import { chapterWordAnchors } from '../services/parallelWordAnchors'
+import { loadGreekWordLinks, greekWordLinkTranslations, hebrewWordLinkTranslations, loadHebrewWordLinks, originalSourceForBook, originalVerseLanguage, visibleVerseText, HEBREW_SOURCE_LICENSE, OT_WORD_LINKS_NOTE, OT_WORD_LINKS_REVIEWED_NOTE, greekNtSources, NESTLE_1904, TEXTUS_RECEPTUS } from '../data/originalLanguages'
+import { chapterWordAnchors, withoutHiddenSourceWords } from '../services/parallelWordAnchors'
 import { getVerseLayout } from '../utils/verseLayout'
 import { getParallelVerseHighlightClasses } from '../utils/highlightColors'
 import { UKRK_DISPLAY_ABBR, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
@@ -144,13 +144,15 @@ function ParallelBibleChapter({
     onOpen: setOpenHebrewVariant,
   } : {}
   const linkTranslations = [...greekWordLinkTranslations, 'ORIGINAL']
-  const canLink = source.id === 'N1904'
-    && linkTranslations.includes(primaryTranslationId) && linkTranslations.includes(secondaryTranslationId)
+  // Old Testament: draft BSB links beside the Hebrew column.
+  const hebrewLinks = hebrew && hebrewWordLinkTranslations.includes(primaryTranslationId)
+  const canLink = hebrewLinks || (source.id === 'N1904'
+    && linkTranslations.includes(primaryTranslationId) && linkTranslations.includes(secondaryTranslationId))
   useEffect(() => {
     let cancelled = false
     setAlignment(null); setLinkError('')
     if (canLink) Promise.all([
-      primaryOriginal ? null : loadGreekWordLinks(bookName, primaryTranslationId),
+      primaryOriginal ? null : hebrewLinks ? loadHebrewWordLinks(bookName, primaryTranslationId) : loadGreekWordLinks(bookName, primaryTranslationId),
       original ? null : loadGreekWordLinks(bookName, secondaryTranslationId),
       loadTranslation('ORIGINAL', bookName).then(corpus => corpus.books.find(book => book.name === bookName)),
       loadTranslation(primaryTranslationId, bookName).then(corpus => corpus.books.find(book => book.name === bookName)),
@@ -160,15 +162,30 @@ function ParallelBibleChapter({
     })
       .catch(() => { if (!cancelled) setLinkError('Word links could not load. The Bible text is still available.') })
     return () => { cancelled = true }
-  }, [canLink, bookName, primaryTranslationId, secondaryTranslationId, primaryChapter.number, original, primaryOriginal, linkRetry])
+  }, [canLink, hebrewLinks, bookName, primaryTranslationId, secondaryTranslationId, primaryChapter.number, original, primaryOriginal, linkRetry])
   useEffect(() => { setActiveWord(null); setStudy(null) }, [bookName, primaryChapter.number, primaryTranslationId, secondaryTranslationId, selectionMode, textusReceptus])
 
+  // Masoretic words replaced on screen by a preferred variant reading keep no
+  // links; they return when the Masoretic text is shown again.
+  const hiddenSourceWords = useMemo(() => {
+    if (!hebrewLinks || !hebrewChapterVariants) return null
+    const hidden = new Map()
+    for (const verse of secondaryChapter?.verses || []) {
+      const entries = hebrewChapterVariants.get(verse.number)
+      const { concealedRanges } = entries ? hebrewVariantVerseView(entries, hebrewChoices, verse.text, chapterReading) : { concealedRanges: [] }
+      if (concealedRanges.length) hidden.set(`${secondaryChapter.number}:${verse.number}`, concealedRanges)
+    }
+    return hidden
+  }, [hebrewLinks, hebrewChapterVariants, hebrewChoices, chapterReading, secondaryChapter])
   const chapterLinks = useMemo(() => alignment && canLink && !selectionMode ? chapterWordAnchors({
-    primaryData: alignment.primary, secondaryData: alignment.secondary,
+    primaryData: withoutHiddenSourceWords(alignment.primary, hiddenSourceWords), secondaryData: alignment.secondary,
     sourceBook: alignment.sourceBook, primaryBook: alignment.primaryBook, secondaryBook: alignment.secondaryBook,
-    chapter: primaryChapter.number,
-  }) : null, [alignment, canLink, selectionMode, primaryChapter.number])
+    chapter: primaryChapter.number, sourceLanguage: hebrew ? 'Hebrew' : 'Greek',
+  }) : null, [alignment, canLink, selectionMode, primaryChapter.number, hiddenSourceWords, hebrew])
 
+  // A chapter is reviewed when every verse has a reviewed entry with complete accounting.
+  const otChapterReviewed = hebrewLinks && alignment?.primary ? primaryChapter.verses.filter(verse => verse.number > 0)
+    .every(verse => alignment.primary.verses?.[`${primaryChapter.number}:${verse.number}`]?.review?.completeAccounting) : null
   const russianChapter = primaryTranslationId === 'SYNO-W' ? primaryChapter : secondaryTranslationId === 'SYNO-W' ? secondaryChapter : null
   const russianLinks = primaryTranslationId === 'SYNO-W' ? alignment?.primary : secondaryTranslationId === 'SYNO-W' ? alignment?.secondary : null
   const isUkrainianPrimary = primaryTranslationId === 'UKRK'
@@ -408,11 +425,13 @@ function ParallelBibleChapter({
         </p>}
         {canLink && !separateOriginal ? <>
           <label className="mt-2 flex items-center gap-2"><input type="checkbox" checked={showWordLinks} onChange={event => setShowWordLinks(event.target.checked)} /> Word links</label>
+          {hebrew && otChapterReviewed !== null && <p className="mt-1 text-xs" data-ot-word-links-note={otChapterReviewed ? 'reviewed' : 'draft'}>
+            {otChapterReviewed ? OT_WORD_LINKS_REVIEWED_NOTE : OT_WORD_LINKS_NOTE}</p>}
           {!selectionMode && <p className="mt-2 text-xs">Tap a word to highlight its match in both columns. Hold it, or choose Study word, for occurrences.</p>}
           {russianChapter && alignment && <p className="mt-1 text-xs" data-russian-link-coverage="true">Russian Synodal: {reviewedVerseCount(russianChapter, russianLinks)} of {russianChapter.verses.length} verses in this chapter have reviewed word links.</p>}
           {ukrainianChapter && alignment && <p className="mt-1 text-xs">{UKRK_DISPLAY_ABBR}: {reviewedUkrainianVerses} of {ukrainianChapter.verses.length} verses have reviewed word links.</p>}
           {original && ukrainianReferencesDiffer && <p className="mt-1 text-xs">Both editions keep their own verse numbers. Select a word to see its linked verse in the other column.</p>}
-          {showWordLinks && <details className="mt-1 text-xs"><summary className="cursor-pointer">How word links work</summary><p className="mt-1">Linked words share a color and pattern across both columns. Nearby matches favor distinct colors and textures. B&W mode uses underline patterns. Hold a word, or press Shift+Enter, for word study.</p><p className="mt-1">BSB uses Berean’s translation tables and reviewed repairs. KJV uses CrossWire’s published tags with verse-by-verse corrections. LSV, Russian Synodal and {UKRK_DISPLAY_ABBR} use reviewed phrase correspondences. A link can cover several words. Uncolored words are also available in Word Study.</p></details>}
+          {showWordLinks && <details className="mt-1 text-xs"><summary className="cursor-pointer">How word links work</summary><p className="mt-1">Linked words share a color and pattern across both columns. Nearby matches favor distinct colors and textures. B&W mode uses underline patterns. Hold a word, or press Shift+Enter, for word study.</p>{!hebrew && <p className="mt-1">BSB uses Berean’s translation tables and reviewed repairs. KJV uses CrossWire’s published tags with verse-by-verse corrections. LSV, Russian Synodal and {UKRK_DISPLAY_ABBR} use reviewed phrase correspondences. A link can cover several words. Uncolored words are also available in Word Study.</p>}</details>}
           {selectionMode && showWordLinks && <p className="mt-1 text-xs">Word links pause while selecting verses.</p>}
         </> : textusReceptus ? <p className="mt-1 text-xs" data-word-links-unavailable>Word links are not available for the Textus Receptus yet.</p>
           : !separateOriginal && <p className="mt-1 text-xs">{hebrew ? 'Tap a Hebrew or Aramaic word, then choose Study word (or hold it), to find its source lemma throughout the Old Testament, including inflected forms. Strong’s identifiers follow OSHB. English phrase links are not installed.' : 'Word links are available in reviewed Greek New Testament passages. Tap a word, then choose Study word (or hold it), for occurrences.'}</p>}
@@ -604,10 +623,12 @@ function ParallelBibleChapter({
                   </div>
                 </div>
               </div>
-              {canLink && showWordLinks && alignment && !links.primary?.length && !links.secondary?.length && !selectionMode && primaryVerse && secondaryVerse && <p className="px-3 pb-2 text-xs text-gray-500 dark:text-gray-400">
+              {canLink && showWordLinks && alignment && !links.primary?.length && !links.secondary?.length && !selectionMode && primaryVerse && secondaryVerse && !isSuperscription && <p className="px-3 pb-2 text-xs text-gray-500 dark:text-gray-400">
                 {alignment.primary?.unavailable?.[`${primaryChapter.number}:${verseNumber}`] === 'no-unambiguous-shared-phrase'
                   ? 'No unambiguous translation phrase link is installed for this verse.'
-                  : 'Word links are unavailable here because the source or translation wording differs from the mapping.'}
+                  : alignment.primary?.unavailable?.[`${primaryChapter.number}:${verseNumber}`] === 'variant-reading-in-bsb'
+                    ? 'The BSB follows another witness in this verse, so its words are not linked to the Hebrew.'
+                    : 'Word links are unavailable here because the source or translation wording differs from the mapping.'}
               </p>}
               {hebrew && <HebrewVerseNotes verse={secondaryVerse} numbering={numbering} />}
             </div>

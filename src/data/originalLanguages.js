@@ -51,6 +51,47 @@ export function loadGreekWordLinks(book, targetId = 'BSB') {
   return translationLinks.get(key)
 }
 
+export const HEBREW_SOURCE_REVISION = '3d15126fb1ef74867fc1434be1942e837932691f'
+export const hebrewWordLinkTranslations = ['BSB']
+export const OT_WORD_LINKS_NOTE = 'Word links for the Old Testament come from Berean’s translation tables and are not yet reviewed.'
+export const OT_WORD_LINKS_REVIEWED_NOTE = 'Word links in this chapter start from Berean’s translation tables and are reviewed.'
+// Old Testament files are compact: a group omits its id (its index in the
+// verse), its sourceAnchors (its source ranges in that verse) and a method
+// equal to the file's default. Restore the New Testament shape the reader
+// uses; explicit values are kept.
+export function expandCompactWordLinks(data) {
+  const method = data?.groupDefaults?.method
+  const verses = Object.fromEntries(Object.entries(data?.verses || {}).map(([ref, entry]) => {
+    const [chapter, verse] = ref.split(':').map(Number)
+    const groups = (entry.groups || []).map((group, id) => ({
+      id, ...(method ? { method } : {}), ...group,
+      sourceAnchors: group.sourceAnchors || (group.sourceRanges || [group.source]).map(([startOffset, endOffset]) => ({
+        chapter, verse, startOffset, endOffset, text: entry.sourceText.slice(startOffset, endOffset),
+      })),
+    }))
+    return [ref, { ...entry, groups }]
+  }))
+  return { ...data, verses }
+}
+
+// Old Testament drafts from the publisher's tables, one file per book. They
+// pin the installed Hebrew edition; the exact verse texts are checked per verse.
+export function loadHebrewWordLinks(book, targetId = 'BSB') {
+  if (!hebrewWordLinkTranslations.includes(targetId) || !hebrewOriginalBooks[book]) return Promise.reject(new Error('Word mappings are not installed for this translation.'))
+  const key = `OT:${targetId}:${book}`
+  if (!translationLinks.has(key)) {
+    const request = fetch(`${import.meta.env.BASE_URL}data/original-languages/${targetId.toLowerCase()}-ot-word-links/${hebrewOriginalBooks[book]}`)
+      .then(response => { if (!response.ok) throw new Error('Word mappings could not load.'); return response.json() })
+      .then(data => {
+        if (data.schemaVersion !== 1 || data.sourceId !== 'WLC-OSHB' || data.targetId !== targetId || data.book !== book
+          || data.provenance?.hebrewRevision !== HEBREW_SOURCE_REVISION) throw new Error('Word mapping source does not match.')
+        return expandCompactWordLinks(data)
+      }).catch(error => { translationLinks.delete(key); throw error })
+    translationLinks.set(key, request)
+  }
+  return translationLinks.get(key)
+}
+
 export function visibleVerseText(text) {
   return splitParagraphText(text).segments.map(segment => segment.replace(/\s*\|\|\s*/g, '\n').replace(/<\/?b>/g, '')).join('\n')
 }
