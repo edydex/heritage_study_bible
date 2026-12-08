@@ -42,7 +42,7 @@ test('Old Testament BSB link files match the installed Hebrew and BSB verses', (
         assert.equal(group.id, undefined)
         assert.equal(group.sourceAnchors, undefined)
         if (entry.review) assert.equal(group.method, 'explicit-assistant-verse-review')
-        else if (group.method !== undefined) assert.match(group.method, /^publisher-table-draft\+(connective|folded)(\+folded)?$/)
+        else if (group.method !== undefined) assert.match(group.method, /^publisher-table-draft(\+(connective|folded|name|prefix|supplied|wish))+$/)
         for (const [start, end] of group.targetRanges || [group.target]) assert.ok(Number.isInteger(start) && start >= 0 && end > start && end <= entry.targetText.length)
         const sources = group.sourceRanges || [group.source]
         assert.deepEqual(group.source, sources[0])

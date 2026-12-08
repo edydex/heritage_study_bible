@@ -51,6 +51,7 @@ VARIANTS_PATH = ROOT / 'scripts/original-languages/hebrew-variants.json'
 ANCHORS_PATH = ROOT / 'src/data/hebrewVariantAnchors.json'
 OUTPUT = ROOT / 'public/data/original-languages/bsb-ot-word-links'
 REPAIR_LOG = ROOT / 'docs/word-links/claude-review-notes/ot-bsb-connectives.tsv'
+PLACEMENT_LOG = ROOT / 'docs/word-links/claude-review-notes/ot-bsb-repairs.tsv'
 DRAFT_NOTES = ROOT / 'scripts/original-languages/bsb-ot-draft-notes'
 REVIEWS = ROOT / 'scripts/original-languages/reviewed-bsb-ot'
 REGISTRY = ROOT / 'scripts/original-languages/bsb-ot-review-status.json'
@@ -327,6 +328,7 @@ NOTE_TEXT = {
     'nomatch': 'no table row matches this written word', 'title': 'Psalm title; the installed BSB verse has no title',
     'hebrew': "its table row's Hebrew word has no match in the installed text", 'nohebrew': 'its table row has no Hebrew word',
     'edition': 'in no table phrase (the installed BSB wording differs)', 'nohebrewverse': 'no Hebrew verse in the installed witness',
+    'supplied:bracket': 'supplied: the table brackets it', 'supplied:copula': 'supplied: a copula the Hebrew lacks',
 }
 
 
@@ -342,7 +344,7 @@ def note_text(code):
             'moved': f'its table phrase “{value}” was a connective, moved to the ו word'}.get(kind, code)
 
 
-def draft_notes(tokens, lettered, tokenized, groups, hebrew_rows, row_tokens, row_state, excluded):
+def draft_notes(tokens, lettered, tokenized, groups, hebrew_rows, row_tokens, row_state, excluded, supplied=None):
     """Codes for the Hebrew words and English words the draft leaves unlinked."""
     in_groups = {i for group in groups for a, b in group.get('sourceRanges', [group['source']])
                  for i, (_, start, end) in enumerate(tokens) if start == a and end == b}
@@ -377,7 +379,7 @@ def draft_notes(tokens, lettered, tokenized, groups, hebrew_rows, row_tokens, ro
         if any(a <= start < b for a, b in covered):
             continue
         state, row_id = word_row.get(k, ('', None))
-        code = ('edition' if row_id is None else state if state.startswith('variant:') or state == 'title'
+        code = (supplied[k] if supplied and k in supplied else 'edition' if row_id is None else state if state.startswith('variant:') or state == 'title'
                 else 'hebrew' if state == 'hebrew-unmatched' else 'nohebrew' if state == 'no-hebrew'
                 else 'split:' + phrases.get(row_id, ''))
         if word_notes and word_notes[-1][2] == code and word_notes[-1][3] == k - 1:
@@ -385,6 +387,348 @@ def draft_notes(tokens, lettered, tokenized, groups, hebrew_rows, row_tokens, ro
         else:
             word_notes.append([start, end, code, k])
     return token_notes, [note[:3] for note in word_notes]
+
+
+# Placement repairs (README-ot rules 14-18) ----------------------------------
+# The table often puts the English of one word's prefix, suffix or ו on the
+# next word in English order. These repairs move single English words between
+# groups, or mark supplied English, where the evidence is plain; each change is
+# logged. They work on context['linked'] items: owned Hebrew word indexes and a
+# set of English word indexes ('words').
+
+COPULAS = {'is', 'are', 'was', 'were', 'am'}
+BE_FORMS = {'be', 'been', 'being', 'became', 'become'}
+COPULA_STRONGS = {'1961', '3426', '369', '1887', '2009'}  # היה, יֵשׁ, אַיִן, הֵא, הִנֵּה
+PREFIX_ENGLISH = {'Prep-b': {'in', 'on', 'at', 'with', 'by', 'among', 'when', 'as', 'into', 'through', 'within'},
+                  'Prep-k': {'as', 'like', 'when', 'according'}, 'Prep-l': {'to', 'for', 'into', 'toward'},
+                  'Prep-m': {'from', 'than'}, 'Art': {'the'}}
+POSSESSIVES = {'1cs': {'my'}, '1cp': {'our'}, '2ms': {'your'}, '2fs': {'your'}, '2mp': {'your'}, '2fp': {'your'},
+               '3ms': {'his', 'its'}, '3fs': {'her', 'its'}, '3mp': {'their'}, '3fp': {'their'}, '3cp': {'their'}}
+ALL_POSSESSIVES = {word for words in POSSESSIVES.values() for word in words}
+LEADING = set().union(*PREFIX_ENGLISH.values()) | ALL_POSSESSIVES | {'of', 'a', 'an'}
+OPENERS = {'and', 'then', 'so', 'now', 'but', 'when', 'after', 'meanwhile', 'furthermore', 'nevertheless', 'however'}
+PARENTHETICAL = {'however', 'nevertheless', 'furthermore', 'meanwhile'}
+# Words that can themselves mean so/then/now/thus keep their English.
+CONNECTIVE_STRONGS = {'3651', '227', '6258', '645', '3602', '3541', '637', '518', '3588', '834', '310', '7093'}
+TEMPORAL = {'when', 'after'}
+TWO_WORD_OPENERS = {('at', 'this'), ('one', 'day'), ('so', 'that')}
+WISHES = {'may', 'let'}
+NON_CONTENT = {'i', 'me', 'my', 'you', 'your', 'he', 'him', 'his', 'she', 'her', 'it', 'its', 'we', 'us', 'our', 'they', 'them',
+               'their', 'there', 'not'}
+PREPOSITIONS = {'against', 'upon', 'over', 'under', 'toward', 'towards', 'before', 'after', 'about', 'across', 'through', 'into',
+                'onto', 'within', 'without', 'beside', 'beneath', 'above', 'below', 'around', 'throughout', 'unto', 'among',
+                'according'}
+PRONOUNS = {'I', 'Me', 'My', 'You', 'Your', 'He', 'Him', 'His', 'She', 'Her', 'It', 'Its', 'We', 'Us', 'Our', 'They', 'Them', 'Their'}
+
+
+def word_runs(words, moved=(), gaps=None):
+    """Runs of consecutive English words. A word moved in from another group
+    starts a run of its own where punctuation separates it ("however … got up")."""
+    runs = []
+    for k in sorted(words):
+        split = gaps is not None and ((k - 1 in moved) != (k in moved)) and gaps(k - 1, k).strip()
+        if runs and runs[-1][1] == k - 1 and not split:
+            runs[-1][1] = k
+        else:
+            runs.append([k, k])
+    return runs
+
+
+def show_words(text, tokenized, words):
+    return ' … '.join(text[tokenized[a][1]:tokenized[b][2]] for a, b in word_runs(words))
+
+
+def morphology(parse):
+    """(prefix codes, pronoun suffix code or None, nominal?, verb?) from the table's parsing."""
+    parts = parse_parts(parse)
+    prefixes = {part for part in parts if part in PREFIX_ENGLISH}
+    suffix = next((part for part in parts if re.fullmatch(r'\d[mfc][sp]', part)), None)
+    return prefixes, suffix, any(part.startswith(('N-', 'Adj', 'Number')) for part in parts), any(part.startswith('V-') for part in parts)
+
+
+def hebrew_of(context, item):
+    return ' '.join(context['tokens'][i][0] for i in item['owned'])
+
+
+def log_change(context, repair, words, source, target=None, before=None):
+    """Record a repair: which English words, from which group, to which group."""
+    context['stats']['repair:' + repair] += 1
+    record = {'repair': repair, 'words': sorted(words), 'english': show_words(context['text'], context['tokenized'], words),
+              'from': hebrew_of(context, source), 'fromBefore': before[0], 'fromAfter': context['phrase_of'](source)}
+    if target is not None:
+        record.update({'to': hebrew_of(context, target), 'toBefore': before[1], 'toAfter': context['phrase_of'](target)})
+    context['changes'].append(record)
+
+
+def english_gap(context, first, second):
+    """Text between two sets of English words (in either order)."""
+    text, tokenized = context['text'], context['tokenized']
+    if min(second) > max(first):
+        return text[tokenized[max(first)][2]:tokenized[min(second)][1]]
+    return text[tokenized[max(second)][2]:tokenized[min(first)][1]]
+
+
+def one_clause(context, first, second, allow_commas=False):
+    gap = english_gap(context, first, second)
+    if allow_commas:
+        gap = gap.replace(',', ' ')
+    return not CLAUSE_BREAK.search(gap) and not any(word in SHOWN_CONNECTIVES for word, _, _ in english_words(gap))
+
+
+def repair_supplied(context):
+    """Rule 14: English the table brackets, and a copula on a word that is no verb, become `t`."""
+    tokenized = context['tokenized']
+    for item in context['linked'].values():
+        cell = english_phrase(item['row']['english'])
+        spans = english_words(cell)
+        brackets = [m.span() for m in re.finditer(r'\[[^\]]*\]', cell)]
+        inside = {item['positions'][j] for j, (_, a, b) in enumerate(spans) if any(x <= a and b <= y for x, y in brackets)}
+        _, suffix, _, verb = morphology(item['row']['parse'])
+        if not verb and (suffix or 'Pro' in item['row']['parse']) and not {tokenized[k][0] for k in inside} & (COPULAS | BE_FORMS):
+            inside = set()  # English BSB gives for a pronoun ("to [Jonah]", "after [these girls]") stays linked (README rule 8)
+        if inside and not {tokenized[k][0] for k in inside} <= COPULAS | BE_FORMS \
+                and all(tokenized[k][0] in LEADING | OPENERS | NON_CONTENT for k in item['words'] - inside):
+            inside = set()  # without the brackets nothing renders the word: they are its rendering ("I [served as]")
+        if inside and inside != set(item['positions']):  # an all-bracketed phrase renders the word itself
+            before = (context['phrase_of'](item), None)
+            item['words'] -= inside
+            item['flags'].add('supplied')
+            for k in inside:
+                context['supplied'][k] = 'supplied:bracket'
+            log_change(context, 'supplied-bracket', inside, item, before=before)
+        parts = parse_parts(item['row']['parse'])
+        if verb or item['row']['strongs'] in COPULA_STRONGS or any(part.startswith(('Adv', 'Interj')) for part in parts):
+            continue
+        if all(part.startswith('Prep') or re.fullmatch(r'\d[mfc][sp]', part) for part in parts):
+            continue  # a bare preposition's idiom ("This is why")
+        words = sorted(item['words'])
+        following = max(words) + 1 if words else None
+        if any(following in other['words'] and morphology(other['row']['parse'])[3] for other in context['linked'].values()):
+            continue  # the copula belongs to a verb rendered next ("were … afraid")
+        copulas = {k for k in words if tokenized[k][0] in COPULAS}
+        for k in list(copulas):
+            at = words.index(k)
+            if at == 1 and tokenized[words[0]][0] in ('it', 'that') and words[0] == k - 1:
+                copulas.add(words[0])
+        if copulas and copulas != set(words):  # a phrase that is only "is" renders a pronoun copula
+            before = (context['phrase_of'](item), None)
+            item['words'] -= copulas
+            item['flags'].add('supplied')
+            for k in copulas:
+                context['supplied'][k] = 'supplied:copula'
+            log_change(context, 'supplied-copula', copulas, item, before=before)
+
+
+def repair_names(context):
+    """Rule 18: a name in two Hebrew words (same Strong's number, adjacent, one
+    proper noun) with adjacent English becomes one group."""
+    items = sorted(context['linked'].values(), key=lambda item: min(item['owned']))
+    for a, b in zip(items, items[1:]):
+        if id(a) == id(b) or not a['words'] or not b['words'] or a.get('gone') or b.get('gone'):
+            continue
+        strong = a['row']['strongs']
+        if not strong or strong != b['row']['strongs'] or max(a['owned']) + 1 != min(b['owned']):
+            continue
+        if 'N-proper' not in a['row']['parse'] + b['row']['parse'] or letters(a['row']['word']) == letters(b['row']['word']):
+            continue  # a repeated name is two mentions, not one name
+        if max(a['words']) + 1 != min(b['words']) and max(b['words']) + 1 != min(a['words']):
+            continue
+        if CLAUSE_BREAK.search(english_gap(context, a['words'], b['words'])):
+            continue
+        before = (context['phrase_of'](a), context['phrase_of'](b))
+        moved = set(b['words'])
+        a['words'] |= b['words']
+        a['merged'].extend(list(b['owned']) + list(b['folded']) + list(b['merged']))
+        a['flags'].add('name')
+        b['words'] = set()
+        b['gone'] = True
+        log_change(context, 'name', moved, b, a, before)
+
+
+def repair_prefixes(context):
+    """Rule 16: English for a prefix (in, to, from, the …) or a possessive suffix
+    at the start of a phrase moves to the Hebrew neighbour that carries it, when
+    that neighbour's phrase follows at once in English and lacks such a word."""
+    tokenized, linked = context['tokenized'], context['linked']
+    by_token = {i: item for item in linked.values() for i in item['owned'] if item['words']}
+    for item in sorted(linked.values(), key=lambda item: min(item['words']) if item['words'] else -1):
+        words = sorted(item['words'])
+        if not words:
+            continue
+        lead = []
+        for k in words:
+            word = tokenized[k][0]
+            if not lead and word in OPENERS and k == words[0]:
+                continue  # an opening connective is rule 15's
+            if word not in LEADING or (lead and k != lead[-1] + 1):
+                break
+            lead.append(k)
+        if not lead:
+            continue
+        neighbours = {id(other): other for i in (min(item['owned']) - 1, max(item['owned']) + 1)
+                      for other in [by_token.get(i)] if other is not None and other is not item and other['words']
+                      and min(other['words']) == max(words) + 1}
+        if len(neighbours) != 1:
+            continue
+        other = next(iter(neighbours.values()))
+        if CLAUSE_BREAK.search(english_gap(context, item['words'], other['words'])):
+            continue  # not one noun phrase ("to Tarshish, away from")
+        own_prefixes, own_suffix, own_nominal, own_verb = morphology(item['row']['parse'])
+        prefixes, suffix, nominal, _ = morphology(other['row']['parse'])
+        other_words = {tokenized[k][0] for k in other['words']}
+        other_first = tokenized[min(other['words'])][0]
+        if other_first in OPENERS | LEADING | PREPOSITIONS or own_verb:
+            continue  # the neighbour's phrase opens with its own function word; a verb's "at war"
+        other_construct = any(re.fullmatch(r'(N|Adj|Number)-\w*c', part) for part in parse_parts(other['row']['parse']))
+        construct = any(re.fullmatch(r'(N|Adj|Number)-\w*c', part) for part in parse_parts(item['row']['parse'])) \
+            and min(other['owned']) == max(item['owned']) + 1
+        rest = {tokenized[k][0] for k in item['words'] if k not in lead}
+        move = set()
+        for k in lead:
+            word = tokenized[k][0]
+            if (word == 'the' and (not own_nominal or construct or other_construct or 'N-proper' in item['row']['parse'])) or word in rest:
+                continue  # an English infinitive's "to"; "the" before a construct chain; "as soon as"
+            if word not in ALL_POSSESSIVES and any(prefix.startswith('Prep') for prefix in own_prefixes):
+                continue  # the word has a preposition of its own ("by their clans", "as native-born")
+            if word == 'the' and own_prefixes:
+                continue
+            if word in ALL_POSSESSIVES:
+                if nominal and suffix and word in POSSESSIVES.get(suffix, ()) and not (own_suffix and word in POSSESSIVES.get(own_suffix, ())) \
+                        and not other_words & ALL_POSSESSIVES:
+                    move.add(k)
+            else:
+                for prefix in prefixes:
+                    if word in PREFIX_ENGLISH[prefix] and prefix not in own_prefixes and not other_words & PREFIX_ENGLISH[prefix]:
+                        move.add(k)
+        if not move or move == item['words']:
+            continue
+        before = (context['phrase_of'](item), context['phrase_of'](other))
+        item['words'] -= move
+        other['words'] |= move
+        other.setdefault('moved', set()).update(move)
+        item['flags'].add('prefix')
+        other['flags'].add('prefix')
+        log_change(context, 'prefix-suffix', move, item, other, before)
+
+
+def repair_wishes(context):
+    """Rule 17: a wish's "May" or "Let" on a subject goes to the verb next to it
+    (imperfect or jussive) when the verb's phrase has none."""
+    tokenized, linked = context['tokenized'], context['linked']
+    by_token = {i: item for item in linked.values() for i in item['owned'] if item['words']}
+    for item in list(linked.values()):
+        words = sorted(item['words'])
+        if not words or tokenized[words[0]][0] not in WISHES or morphology(item['row']['parse'])[3]:
+            continue
+        verbs = [other for i in (min(item['owned']) - 1, max(item['owned']) + 1) for other in [by_token.get(i)]
+                 if other is not None and other is not item and other['words'] and morphology(other['row']['parse'])[3]
+                 and re.search(r'Imperf|Jus', other['row']['parse'])
+                 and not {tokenized[k][0] for k in other['words']} & WISHES
+                 and tokenized[min(other['words'])][0] not in SHOWN_CONNECTIVES]
+        if len(verbs) != 1 or not one_clause(context, {words[0]}, verbs[0]['words']) or len(words) == 1:
+            continue
+        verb = verbs[0]
+        before = (context['phrase_of'](item), context['phrase_of'](verb))
+        item['words'].discard(words[0])
+        verb['words'].add(words[0])
+        verb.setdefault('moved', set()).add(words[0])
+        item['flags'].add('wish')
+        verb['flags'].add('wish')
+        log_change(context, 'wish', {words[0]}, item, verb, before)
+
+
+def repair_connectives(context):
+    """Rule 15: English that renders a ו (an opening And/Then/So/Now/But/When,
+    or however/nevertheless/furthermore/meanwhile anywhere) moves from a word
+    without a conjunction to the ו word that opens its clause: the nearest ו
+    word before it in Hebrew order, with no other conjunction between, whose
+    own English shows no conjunction and sits in the same English clause.
+    Returns the log records."""
+    tokenized, linked, hebrew_rows, row_tokens = context['tokenized'], context['linked'], context['hebrew_rows'], context['row_tokens']
+    tokens, excluded, title_rows = context['tokens'], context['excluded'], context['title_rows']
+    records, claims = [], {}
+    for item in sorted(linked.values(), key=lambda item: min(item['owned'])):
+        words = sorted(item['words'])
+        if not words or not may_lose_connective(item['row']['parse']) or item['row']['strongs'] in CONNECTIVE_STRONGS:
+            continue
+        first = [tokenized[k][0] for k in words[:2]]
+        if first[0] in TEMPORAL and any(part.startswith('Prep') for part in parse_parts(item['row']['parse'])):
+            continue  # "After forty days" renders מִקֵּץ itself
+        if tuple(first) in TWO_WORD_OPENERS and len(words) > 2 and words[1] == words[0] + 1:
+            moving, parenthetical = set(words[:2]), False
+        elif first[0] in OPENERS and tuple(first) not in NOT_CONNECTIVE:
+            moving, parenthetical = {words[0]}, False
+        else:
+            inner = [k for k in words[1:] if tokenized[k][0] in PARENTHETICAL]
+            if not inner:
+                continue
+            moving, parenthetical = {inner[0]}, True
+        record = {'connective': show_words(context['text'], tokenized, moving).lower(), 'from': [hebrew_of(context, item)],
+                  'fromBefore': [context['phrase_of'](item)], 'hosts': []}
+        host_row = None
+        for row in sorted(hebrew_rows, key=lambda row: row_tokens.get(id(row), (10 ** 6,))[0], reverse=True):
+            owned = row_tokens.get(id(row))
+            if not owned or owned[0] >= min(item['owned']) or id(row) in title_rows:
+                continue
+            if has_waw_prefix(row['parse']) or 'Conj' in row['parse']:
+                host_row = row
+                break
+        status = None
+        host = linked.get(id(host_row)) if host_row is not None else None
+        if host is None and host_row is not None:
+            # A ו word folded or joined into another group: that group hosts it.
+            wanted = set(row_tokens.get(id(host_row), ()))
+            host = next((other for other in linked.values() if not other.get('gone') and wanted
+                         and wanted <= set(other['folded']) | set(other['merged'])), None)
+        if host is item:
+            host_row, status = None, 'skipped: the ו word is in the same group'
+        elif host_row is None or not has_waw_prefix(host_row['parse']):
+            status = 'skipped: no ו word in the clause'
+        else:
+            record['hosts'] = [host_row['word'] + ' (' + english_phrase(host_row['english']) + ')']
+            shown = english_words(english_phrase(host_row['english']))
+            if any(i in excluded for i in row_tokens[id(host_row)]):
+                status = 'skipped: ו word at a variant place'
+            elif host is not None and host['words'] and tokenized[min(host['words'])][0] in SHOWN_CONNECTIVES:
+                status = 'skipped: the ו word shows its own conjunction'
+            elif host is None or not host['words']:
+                if shown and shown[0][0] in SHOWN_CONNECTIVES:
+                    status = 'skipped: the ו word shows its own conjunction'
+                elif max(row_tokens[id(host_row)]) + 1 != min(item['owned']) or record['connective'] != 'and':
+                    status = 'skipped: ו word not linked'
+            elif not one_clause(context, moving, host['words'], allow_commas=parenthetical) \
+                    or (not parenthetical and min(host['words']) < min(moving)):
+                status = 'skipped: another clause'
+        if status is None and id(host_row) in claims:
+            status = 'skipped: two connectives for one ו word'
+            claims[id(host_row)]['status'] = status
+        record['status'] = status or 'moved'
+        records.append(record)
+        if status is None:
+            claims[id(host_row)] = record
+            record['_move'] = (item, host_row, moving, host)
+    for record in records:
+        move = record.pop('_move', None)
+        if record['status'] != 'moved':
+            context['stats']['connectivesSkipped'] += 1
+            continue
+        item, host_row, moving, host = move
+        if host is None:  # an untranslated ו word (rule 19) takes the "and"
+            host = linked[id(host_row)] = {'row': host_row, 'owned': row_tokens[id(host_row)], 'positions': [], 'words': set(),
+                                           'extra': [], 'folded': [], 'merged': [], 'flags': set()}
+        host_before = context['phrase_of'](host)
+        item['words'] -= moving
+        host['words'] |= moving
+        host.setdefault('moved', set()).update(moving)
+        item['flags'].add('connective')
+        host['flags'].add('connective')
+        record.update({'fromAfter': context['phrase_of'](item), 'to': hebrew_of(context, host), 'toBefore': host_before,
+                       'toAfter': context['phrase_of'](host)})
+        context['stats']['connectivesMoved'] += 1
+        context['changes'].append({'repair': 'connective', 'words': sorted(moving), 'english': show_words(context['text'], tokenized, moving),
+                                   'from': record['from'][0], 'fromBefore': record['fromBefore'][0], 'fromAfter': record['fromAfter'],
+                                   'to': record['to'], 'toBefore': host_before, 'toAfter': record['toAfter']})
+    return records
 
 
 def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), chapter=None, verse=None, psalm_first=False):
@@ -475,7 +819,12 @@ def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), c
         if state == 'linked':
             linked[id(row)] = {'row': row, 'owned': owned, 'positions': positions, 'extra': [], 'folded': [], 'flags': set()}
             stats['phrasesLinked'] += 1
-    phrase_of = lambda item: english_text[tokenized[item['positions'][0]][1]:tokenized[item['positions'][-1]][2]] if item['positions'] else ''
+    # From here each linked row holds its English as a set of word indexes, so
+    # the repairs below can move single words between groups.
+    for item in linked.values():
+        item['words'] = set(item['positions'])
+        item['merged'] = []
+    phrase_of = lambda item: show_words(english_text, tokenized, item['words'])
 
     # Folded words: a row marked '. . .' or 'vvv' joins the group of the row
     # whose phrase carries its sense, when that row is plain (folded_target).
@@ -500,64 +849,29 @@ def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), c
         stats['foldedLinked'] += 1
         stats['folded:' + rule] += 1
 
-    # Connectives: an opening And/Then/So/Now/But on a word without a
-    # conjunction belongs to the ו word that shows none in English, when the
-    # verse has exactly one such opening and exactly one such ו word. Every ו
-    # word counts, linked or not ('-', folded): any of them could carry it.
-    repairs = []
-    openings = [item for item in linked.values() if len(item['positions']) and tokenized[item['positions'][0]][0] in CONNECTIVES
-                and tuple(w[0] for w in tokenized[item['positions'][0]:item['positions'][0] + 2]) not in NOT_CONNECTIVE
-                and may_lose_connective(item['row']['parse'])]
-    if openings:
-        def shows_connective(row):
-            words = english_words(english_phrase(row['english']))
-            return bool(words) and words[0][0] in SHOWN_CONNECTIVES
-        waw_rows = [row for row in hebrew_rows if id(row) not in title_rows and has_waw_prefix(row['parse']) and not shows_connective(row)]
-        host = linked.get(id(waw_rows[0])) if len(waw_rows) == 1 else None
-        record = {'connective': tokenized[openings[0]['positions'][0]][0],
-                  'from': [' '.join(tokens[i][0] for i in item['owned']) for item in openings],
-                  'fromBefore': [phrase_of(item) for item in openings],
-                  'hosts': [row['word'] + ' (' + english_phrase(row['english']) + ')' for row in waw_rows]}
-        clause_break = False
-        if len(openings) == 1 and host is not None:
-            # The connective and the ו word's phrase must sit in one English
-            # clause: no punctuation and no other conjunction between them.
-            moved = openings[0]['positions'][0]
-            first, last = tokenized[host['positions'][0]][1], tokenized[host['positions'][-1]][2]
-            gap = english_text[tokenized[moved][2]:first] if first > tokenized[moved][2] else english_text[last:tokenized[moved][1]]
-            clause_break = bool(CLAUSE_BREAK.search(gap)) or any(word in SHOWN_CONNECTIVES for word, _, _ in english_words(gap))
-        if len(openings) > 1 or host is None or clause_break:
-            record['status'] = ('skipped: several openings' if len(openings) > 1 else 'skipped: no ו word' if not waw_rows
-                                else 'skipped: several ו words' if len(waw_rows) > 1 else 'skipped: ו word not linked'
-                                if host is None else 'skipped: another clause')
-            stats['connectivesSkipped'] += 1
-        else:
-            source = openings[0]
-            host_before = phrase_of(host)
-            moved = source['positions'][0]
-            host['extra'].append([tokenized[moved][1], tokenized[moved][2]])
-            host['flags'].add('connective')
-            source['positions'] = source['positions'][1:]
-            source['flags'].add('connective')
-            record.update({'status': 'moved', 'fromAfter': phrase_of(source), 'to': ' '.join(tokens[i][0] for i in host['owned']),
-                           'toBefore': host_before, 'toAfter': english_text[tokenized[moved][1]:tokenized[moved][2]] + ' … ' + host_before})
-            stats['connectivesMoved'] += 1
-        repairs.append(record)
+    context = {'text': english_text, 'tokenized': tokenized, 'tokens': tokens, 'linked': linked, 'hebrew_rows': hebrew_rows,
+               'row_tokens': row_tokens, 'excluded': excluded, 'title_rows': title_rows, 'supplied': {}, 'changes': [],
+               'stats': stats, 'phrase_of': phrase_of}
+    repair_supplied(context)
+    repair_names(context)
+    repair_prefixes(context)
+    repair_wishes(context)
+    repairs = repair_connectives(context)
+    supplied = context['supplied']
 
     by_tokens = {}
     for item in linked.values():
-        targets = ([[tokenized[item['positions'][0]][1], tokenized[item['positions'][-1]][2]]] if item['positions'] else []) + item['extra']
-        if not targets and not item['folded']:
+        if not item['words']:
             continue
-        key = tuple(sorted(set(item['owned']) | set(item['folded'])))
-        group = by_tokens.setdefault(key, {'targets': [], 'flags': set()})
-        group['targets'].extend(targets)
+        key = tuple(sorted(set(item['owned']) | set(item['folded']) | set(item['merged'])))
+        group = by_tokens.setdefault(key, {'words': set(), 'flags': set(), 'moved': set()})
+        group['words'] |= item['words']
+        group['moved'] |= item.get('moved', set()) & item['words']
         group['flags'].update(item['flags'])
     groups = []
     for owned, group in sorted(by_tokens.items()):
-        if not group['targets']:
-            continue
-        targets = sorted(group['targets'])
+        gaps = lambda a, b: english_text[tokenized[a][2]:tokenized[b][1]]
+        targets = [[tokenized[a][1], tokenized[b][2]] for a, b in word_runs(group['words'], group['moved'], gaps)]
         ranges = [[tokens[i][1], tokens[i][2]] for i in owned]
         out = {'source': ranges[0], 'target': targets[0]}
         if len(ranges) > 1:
@@ -570,11 +884,11 @@ def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), c
 
     paired_tokens = {i for owned in row_tokens.values() for i in owned}
     lettered = [i for i, t in enumerate(tokens) if letters(t[0])]
-    token_notes, word_notes = draft_notes(tokens, lettered, tokenized, groups, hebrew_rows, row_tokens, row_state, excluded)
+    token_notes, word_notes = draft_notes(tokens, lettered, tokenized, groups, hebrew_rows, row_tokens, row_state, excluded, supplied)
     unmatched_hebrew = [tokens[i][0] for i in lettered if i not in paired_tokens]
     unmatched_rows = [row['word'] for row in hebrew_rows if id(row) not in row_tokens and id(row) not in title_rows]
     stats['hebrewWords'] = len(lettered)
-    stats['hebrewWordsLinked'] = len({i for owned in by_tokens for i in owned if by_tokens[owned]['targets']})
+    stats['hebrewWordsLinked'] = len({i for owned in by_tokens for i in owned})
     stats['hebrewWordsUnmatched'] = len(unmatched_hebrew)
     stats['tableWordsUnmatched'] = len(unmatched_rows)
     stats['titleWords'] = len(title_rows)
@@ -591,7 +905,7 @@ def link_verse(hebrew_text, english_text, rows, *, title_text=None, places=(), c
         if owned and (len(owned) > 1 or table_letters(row['word']) != letters(tokens[owned[0]][0])):
             resolved[owned].append(row['word'])
     details = {'installed': unmatched_hebrew, 'table': unmatched_rows, 'phrases': unmatched_phrases,
-               'tokenNotes': token_notes, 'wordNotes': word_notes,
+               'tokenNotes': token_notes, 'wordNotes': word_notes, 'repairs': context['changes'],
                'variantPlaces': sorted(set(excluded.values())), 'connectives': repairs,
                'resolved': [[' '.join(tokens[i][0] for i in owned), ' '.join(words)] for owned, words in sorted(resolved.items())]}
     if not groups:
@@ -876,7 +1190,7 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
         'variantsSha256': checksum(variants_path), 'variantAnchorsSha256': checksum(anchors_path),
     }
     Path(output).mkdir(parents=True, exist_ok=True)
-    manifest, repairs = {}, []
+    manifest, repairs, placements = {}, [], []
     used_table_refs = set()
     for name in books or BOOKS:
         meta = hebrew_files[name]
@@ -910,6 +1224,7 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
                     notes[ref] = {**({'s': {str(i): code for i, code in details['tokenNotes'].items()}} if details['tokenNotes'] else {}),
                                   **({'t': details['wordNotes']} if details['wordNotes'] else {})}
                 repairs.extend({'book': name, 'ref': ref, **record} for record in details['connectives'])
+                placements.extend({'book': name, 'ref': ref, **record} for record in details['repairs'] if record['repair'] != 'connective')
                 if details['installed'] or details['table'] or details['resolved']:
                     # Recorded whenever the letter sequences are not identical.
                     differences[ref] = {key: details[key] for key in ('installed', 'table', 'resolved') if details[key]}
@@ -940,6 +1255,8 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
             'foldedWordsLinked': counts['foldedLinked'], 'foldedWordsUnlinked': counts['foldedUnlinked'],
             **{'foldedBy' + rule.title().replace('-', ''): counts['folded:' + rule] for rule in ('next-row', 'repeated-word', 'negative', 'number')},
             'connectivesMoved': counts['connectivesMoved'], 'connectivesSkipped': counts['connectivesSkipped'],
+            'suppliedBracketRepairs': counts['repair:supplied-bracket'], 'suppliedCopulaRepairs': counts['repair:supplied-copula'],
+            'prefixSuffixRepairs': counts['repair:prefix-suffix'], 'wishRepairs': counts['repair:wish'], 'nameRepairs': counts['repair:name'],
             'englishWords': counts['englishWords'], 'englishWordsLinked': counts['englishWordsLinked'],
             'groups': counts['groups'], 'reviewedVerses': 0,
         }
@@ -966,12 +1283,15 @@ def build(table_path, *, hebrew_dir=HEBREW_DIR, bsb_path=BSB_PATH, variants_path
                            **({'unlocated': p['unlocated']} if p['unlocated'] else {})} for p in listed],
         'tableVersesWithoutBsbVerse': [f'{b} {c}:{v}' for b, c, v in leftover],
         'connectiveLog': Path(repair_log).relative_to(ROOT).as_posix() if Path(repair_log).is_relative_to(ROOT) else str(repair_log),
+        'repairLog': (Path(repair_log).with_name(PLACEMENT_LOG.name).relative_to(ROOT).as_posix()
+                      if Path(repair_log).is_relative_to(ROOT) else str(Path(repair_log).with_name(PLACEMENT_LOG.name))),
         'reviewedResources': reviewed_resources(accepted),
         'books': manifest,
     }
     (Path(output) / 'index.json').write_text(json.dumps(index, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     if repair_log:
         write_repair_log(repair_log, repairs)
+        write_placement_log(Path(repair_log).with_name(PLACEMENT_LOG.name), placements)
     return index
 
 
@@ -1020,6 +1340,15 @@ def apply_registered_reviews(output=OUTPUT, hebrew_dir=HEBREW_DIR, bsb_path=BSB_
     index['reviewedResources'] = reviewed_resources(accepted)
     (Path(output) / 'index.json').write_text(json.dumps(index, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     return index
+
+
+def write_placement_log(path, records):
+    """Every supplied-word, prefix/suffix, wish and name repair, with before and after."""
+    columns = ['book', 'ref', 'repair', 'english', 'from', 'fromBefore', 'fromAfter', 'to', 'toBefore', 'toAfter']
+    lines = ['\t'.join(columns)]
+    for record in records:
+        lines.append('\t'.join(str(record.get(column) or '').replace('\t', ' ') for column in columns))
+    Path(path).write_text('\n'.join(lines) + '\n', encoding='utf-8')
 
 
 def write_repair_log(path, repairs):

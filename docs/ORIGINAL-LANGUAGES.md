@@ -266,11 +266,22 @@ has an assistant or reader review yet.
   when that is also its Hebrew neighbour; a repeated word (בֵּין … וּבֵין →
   “from”); a negative or number word with the one neighbour whose phrase holds
   a negative or a number. These groups are marked `+folded`;
-- moves an opening And/Then/So/Now/But from a word without a conjunction to the
-  verse's one ו word whose English shows none, when nothing separates them in
-  the English (Jonah 1:1 וַיְהִי → “Now … came”). These groups are marked
+- moves English that renders a ו (an opening And/Then/So/Now/But/When/After,
+  or however/nevertheless/furthermore/meanwhile) from a word without a
+  conjunction to the ו word that opens its clause: the nearest ו word before
+  it in Hebrew order, whose own English shows no conjunction and sits in the
+  same English clause (Jonah 1:1 וַיְהִי → “Now … came”). An untranslated ו word
+  right before it may take an “and” (Jonah 1:9). These groups are marked
   `+connective`, and every case, moved or skipped, is listed in
   `docs/word-links/claude-review-notes/ot-bsb-connectives.tsv`;
+- applies the pilot's placement rules (README-ot rules 14–18), each logged in
+  `docs/word-links/claude-review-notes/ot-bsb-repairs.tsv`: English the table
+  brackets, and a copula on a word that is no verb, become unlinked supplied
+  words (`+supplied`); a prefix's or possessive suffix's English at the start
+  of a phrase moves to the Hebrew neighbour that carries it (“her two sons”,
+  `+prefix`); a wish's “May” or “Let” moves to the verb next to it (`+wish`);
+  and a two-word name joins one group (בֵּית לֶחֶם, `+name`). Each rule has
+  guards found by checking samples by hand;
 - aligns Psalm titles but never links them: the installed BSB verse 1 has no title;
 - leaves unlinked the Masoretic words of reviewed variant places
   (`hebrew-variants.json`) where the BSB prints another witness, and for an
@@ -291,9 +302,11 @@ replaces the draft for that chapter, and the box then says its links are
 reviewed. `build-bsb-ot-links.py --apply-reviews` re-applies the registered
 reviews without the table; the full build applies them too.
 
-Of 269,709 table phrases, 267,991 are linked (99.4%), and 270,950 of 305,137
-Hebrew words: 2,956 folded words are linked and 15,040 are not; 1,549 opening
-connectives moved and 5,020 were skipped. 22,167 of 23,145 BSB
+Of 269,709 table phrases, 267,991 are linked (99.4%), and 271,921 of 305,137
+Hebrew words: 2,956 folded words are linked and 15,040 are not. 6,018
+connectives moved and 2,310 were skipped; 4,848 bracketed and 3,384 copula
+repairs leave supplied English unlinked; 1,732 prefix or suffix words, 267
+wishes and 55 two-word names were repaired. 22,167 of 23,145 BSB
 verses are fully linked, 975 partly; Ezra 10:38, Nehemiah 7:68 (absent from the
 witness) and Ezekiel 40:8 have none. 11 of 305,137 installed words have no table
 counterpart: the five UXLC consonant corrections, a fuller spelling in the table

@@ -99,7 +99,7 @@ class Alignment(unittest.TestCase):
         text = 'כְּדָרלָעֹ֔מֶר'
         table = [row(1, 1, 'כְּדָר־', 'Chedor'), row(2, 2, 'לָעֹ֔מֶר', 'laomer')]
         entry, _, _ = builder.link_verse(text, 'Chedor laomer', table, chapter=1, verse=1)
-        self.assertEqual(entry['groups'][0]['targetRanges'], [[0, 6], [7, 13]])
+        self.assertEqual(entry['groups'][0]['target'], [0, 13])
 
     def test_an_ambiguous_division_is_not_guessed(self):
         self.assertEqual(len(builder.division_parses(['אב', 'ג'], ['אבג'])), 1)
@@ -208,22 +208,104 @@ class Connectives(unittest.TestCase):
         self.assertEqual(linked(entry)['וַיִּבְרָ֣א'], 'So … created')
         self.assertNotIn('אֶת־', linked(entry))
 
-    def test_unclear_hosts_are_skipped_and_logged(self):
+    def test_the_connective_goes_to_the_waw_word_of_its_own_clause(self):
+        # Another ו word elsewhere in the verse does not block the move (rule 15).
         parsing = list(JONAH_PARSING)
-        parsing[5] = 'Conj-w | N-msc'  # a second ו word without a connective
-        entry, stats, details = builder.link_verse(JONAH, JONAH_BSB, rows(JONAH_ROWS, parsing), chapter=1, verse=1)
+        parsing[5] = 'Conj-w | N-msc'
+        entry, _, details = builder.link_verse(JONAH, JONAH_BSB, rows(JONAH_ROWS, parsing), chapter=1, verse=1)
+        self.assertEqual(linked(entry)['וַֽיְהִי֙'], 'Now … came')
+        self.assertEqual(details['connectives'][0]['hosts'], ['וַֽיְהִי֙ (came)'])
+
+    def test_unclear_hosts_are_skipped_and_logged(self):
+        # The nearest ו word already shows its conjunction.
+        table = [(h, b, w, 'and came' if e == 'came' else e) for h, b, w, e in JONAH_ROWS]
+        entry, stats, details = builder.link_verse(JONAH, JONAH_BSB.replace('came', 'and came'), rows(table, JONAH_PARSING), chapter=1, verse=1)
         self.assertEqual(linked(entry)['דְּבַר־'], 'Now the word')
-        self.assertEqual(details['connectives'][0]['status'], 'skipped: several ו words')
+        self.assertEqual(details['connectives'][0]['status'], 'skipped: the ו word shows its own conjunction')
         self.assertEqual(stats['connectivesSkipped'], 1)
         # Another clause: punctuation or another conjunction between them.
         english = JONAH_BSB.replace('of the LORD came', 'of the LORD, and it came')
         entry, _, details = builder.link_verse(JONAH, english, rows(JONAH_ROWS, JONAH_PARSING), chapter=1, verse=1)
         self.assertEqual(details['connectives'][0]['status'], 'skipped: another clause')
+        # No ו word before it: nothing moves.
+        parsing = list(JONAH_PARSING)
+        parsing[0] = 'V-Qal-Perf-3ms'
+        _, _, details = builder.link_verse(JONAH, JONAH_BSB, rows(JONAH_ROWS, parsing), chapter=1, verse=1)
+        self.assertEqual(details['connectives'][0]['status'], 'skipped: no ו word in the clause')
         # A word that can itself mean "then" keeps it.
         self.assertFalse(builder.may_lose_connective('Adv'))
         self.assertFalse(builder.may_lose_connective('Prep'))
         self.assertTrue(builder.may_lose_connective('DirObjM'))
         self.assertTrue(builder.may_lose_connective('Prep-b | N-fs'))
+
+    def test_however_inside_a_phrase_and_an_untranslated_waw_word(self):
+        text = 'וַיָּ֤קָם יוֹנָה֙ לִבְרֹ֣חַ'
+        table = [row(1, 2, 'וַיָּ֤קָם', 'got up', parse='Conj-w | V-Qal-ConsecImperf-3ms'),
+                 row(2, 1, 'יוֹנָה֙', 'Jonah, however', parse='N-proper-ms'), row(3, 3, 'לִבְרֹ֣חַ', 'to flee', parse='Prep-l | V-Qal-Inf')]
+        entry, _, _ = builder.link_verse(text, 'Jonah, however, got up to flee', table, chapter=1, verse=3)
+        self.assertEqual(linked(entry), {'וַיָּ֤קָם': 'however … got up', 'יוֹנָה֙': 'Jonah', 'לִבְרֹ֣חַ': 'to flee'})
+        # Jonah 1:9: the "and" of "and the dry land" goes to the untranslated וְאֶת־.
+        text = 'הַיָּ֖ם וְאֶת־הַיַּבָּשָֽׁה׃'
+        table = [row(1, 1, 'הַיָּ֖ם', 'the sea', parse='Art | N-ms'), row(2, 2, 'וְאֶת־', '-', parse='Conj-w | DirObjM'),
+                 row(3, 3, 'הַיַּבָּשָֽׁה׃', 'and the dry land', parse='Art | N-fs')]
+        entry, _, _ = builder.link_verse(text, 'the sea and the dry land', table, chapter=1, verse=9)
+        self.assertEqual(linked(entry)['וְאֶת־'], 'and')
+        self.assertEqual(linked(entry)['הַיַּבָּשָֽׁה׃'], 'the dry land')
+
+
+class Placements(unittest.TestCase):
+    def test_bracketed_and_copula_english_is_supplied(self):
+        text = 'אָנֹכִ֑י עִבְרִ֖י'
+        table = [row(1, 1, 'אָנֹכִ֑י', 'I [am]', parse='Pro-1cs'), row(2, 2, 'עִבְרִ֖י', 'a Hebrew', parse='Adj-ms')]
+        entry, _, details = builder.link_verse(text, 'I am a Hebrew', table, chapter=1, verse=9)
+        self.assertEqual(linked(entry), {'אָנֹכִ֑י': 'I', 'עִבְרִ֖י': 'a Hebrew'})
+        self.assertEqual([(a, b, code) for a, b, code in details['wordNotes']], [[2, 4, 'supplied:bracket']][0:0] + [(2, 4, 'supplied:bracket')])
+        text = 'ט֥וֹב מוֹתִ֖י'
+        table = [row(1, 1, 'ט֥וֹב', 'It is better', parse='Adj-ms'), row(2, 2, 'מוֹתִ֖י', 'for me to die', parse='N-msc | 1cs')]
+        entry, _, details = builder.link_verse(text, 'It is better for me to die', table, chapter=4, verse=3)
+        self.assertEqual(linked(entry)['ט֥וֹב'], 'better')
+        self.assertEqual(details['wordNotes'][0][2], 'supplied:copula')
+        # The copula of a verbal rendering stays ("were … afraid"), and so does BSB's name for a pronoun.
+        text = 'גְדוֹלָ֔ה וַיִּֽירְא֤וּ'
+        table = [row(1, 1, 'גְדוֹלָ֔ה', 'were even more', parse='Adj-fs'), row(2, 2, 'וַיִּֽירְא֤וּ', 'afraid', parse='Conj-w | V-Qal-ConsecImperf-3mp')]
+        entry, _, _ = builder.link_verse(text, 'were even more afraid', table, chapter=1, verse=10)
+        self.assertEqual(linked(entry)['גְדוֹלָ֔ה'], 'were even more')
+        entry, _, _ = builder.link_verse('אֵלָיו֙', 'to Jonah', [row(1, 1, 'אֵלָיו֙', 'to [Jonah]', parse='Prep | 3ms')], chapter=1, verse=11)
+        self.assertEqual(linked(entry)['אֵלָיו֙'], 'to Jonah')
+
+    def test_prefix_and_suffix_english_moves_to_its_word(self):
+        # Ruth 1:3 "her two sons": the suffix is on the noun, not on the number.
+        text = 'וּשְׁנֵ֥י בָנֶֽיהָ׃'
+        table = [row(1, 1, 'וּשְׁנֵ֥י', 'with her two', parse='Conj-w | Number-mdc'), row(2, 2, 'בָנֶֽיהָ׃', 'sons', parse='N-mpc | 3fs')]
+        entry, _, details = builder.link_verse(text, 'with her two sons', table, chapter=1, verse=3)
+        self.assertEqual(linked(entry), {'וּשְׁנֵ֥י': 'with … two', 'בָנֶֽיהָ׃': 'her … sons'})
+        self.assertEqual(details['repairs'][0]['repair'], 'prefix-suffix')
+        # "in another field": the ב is on the noun.
+        text = 'בְּשָׂדֶ֣ה אַחֵ֔ר'
+        table = [row(1, 2, 'בְּשָׂדֶ֣ה', 'field', parse='Prep-b | N-ms'), row(2, 1, 'אַחֵ֔ר', 'in another', parse='Adj-ms')]
+        entry, _, _ = builder.link_verse(text, 'in another field', table, chapter=2, verse=8)
+        self.assertEqual(linked(entry), {'בְּשָׂדֶ֣ה': 'in … field', 'אַחֵ֔ר': 'another'})
+        # Not across punctuation, and not from a word with a preposition of its own.
+        text = 'תַּרְשִׁ֔ישָׁה מִלִּפְנֵ֖י'
+        table = [row(1, 1, 'תַּרְשִׁ֔ישָׁה', 'to Tarshish', parse='N-proper-fs | 3fs'), row(2, 2, 'מִלִּפְנֵ֖י', 'away from the presence', parse='Prep-m, Prep-l | N-cpc')]
+        entry, _, _ = builder.link_verse(text, 'to Tarshish, away from the presence', table, chapter=1, verse=3)
+        self.assertEqual(linked(entry)['תַּרְשִׁ֔ישָׁה'], 'to Tarshish')
+
+    def test_a_wish_and_a_name_in_two_words(self):
+        text = 'יַעַשׂ יְהוָ֤ה'
+        table = [row(1, 2, 'יַעַשׂ', 'show', parse='V-Qal-Imperf.Jus-3ms'), row(2, 1, 'יְהוָ֤ה', 'May the LORD', parse='N-proper-ms')]
+        entry, _, _ = builder.link_verse(text, 'May the LORD show', table, chapter=1, verse=8)
+        self.assertEqual(linked(entry), {'יַעַשׂ': 'May … show', 'יְהוָ֤ה': 'the LORD'})
+        text = 'מִבֵּ֧ית לֶ֣חֶם'
+        table = [row(1, 1, 'מִבֵּ֧ית', 'from', parse='Prep-m | N-proper-fs', strongs='1035'), row(2, 2, 'לֶ֣חֶם', 'Bethlehem', parse='N-proper-fs', strongs='1035')]
+        entry, _, details = builder.link_verse(text, 'from Bethlehem', table, chapter=1, verse=2)
+        self.assertEqual(linked(entry), {'מִבֵּ֧ית לֶ֣חֶם': 'from Bethlehem'})
+        self.assertEqual(details['repairs'][0]['repair'], 'name')
+        # A repeated name is two mentions (Ruth 4:18 "of Perez: Perez").
+        text = 'פָּ֔רֶץ פֶּ֖רֶץ'
+        table = [row(1, 1, 'פָּ֔רֶץ', 'of Perez', parse='N-proper-ms', strongs='6557'), row(2, 2, 'פֶּ֖רֶץ', 'Perez', parse='N-proper-ms', strongs='6557')]
+        entry, _, _ = builder.link_verse(text, 'of Perez: Perez', table, chapter=4, verse=18)
+        self.assertEqual(len(entry['groups']), 2)
 
 
 class VariantPlaces(unittest.TestCase):

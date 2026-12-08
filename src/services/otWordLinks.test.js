@@ -60,19 +60,19 @@ describe('Old Testament BSB draft links in the parallel reader', () => {
   it('drops links into Masoretic words hidden behind a preferred reading, and only those', () => {
     const data = links('Genesis')
     const entry = data.verses['22:13']
-    // The Samaritan reading replaces the Masoretic word the BSB renders "behind him".
-    const behind = entry.groups.find(group => entry.targetText.slice(...group.target) === 'behind him')
+    // The Samaritan reading replaces the Masoretic word the BSB renders "behind".
+    const behind = entry.groups.find(group => entry.targetText.slice(...group.target) === 'behind')
     const hidden = new Map([['22:13', [behind.source]]])
     const filtered = withoutHiddenSourceWords(data, hidden)
     expect(filtered).not.toBe(data)
     expect(data.verses['22:13'].groups.length - filtered.verses['22:13'].groups.length).toBe(1)
-    expect(filtered.verses['22:13'].groups.some(group => entry.targetText.slice(...group.target) === 'behind him')).toBe(false)
+    expect(filtered.verses['22:13'].groups.some(group => entry.targetText.slice(...group.target) === 'behind')).toBe(false)
     expect(filtered.verses['22:12']).toBe(data.verses['22:12'])
     expect(withoutHiddenSourceWords(data, new Map())).toBe(data)
     expect(withoutHiddenSourceWords(data, null)).toBe(data)
     const shown = chapter('Genesis', 22, filtered).result
-    expect(shown.primary.get('22:13').some(link => phrase(entry.targetText, link) === 'behind him')).toBe(false)
-    expect(chapter('Genesis', 22).result.primary.get('22:13').some(link => phrase(entry.targetText, link) === 'behind him')).toBe(true)
+    expect(shown.primary.get('22:13').some(link => phrase(entry.targetText, link) === 'behind')).toBe(false)
+    expect(chapter('Genesis', 22).result.primary.get('22:13').some(link => phrase(entry.targetText, link) === 'behind')).toBe(true)
   })
 
   it('studies the linked Hebrew lemma from a BSB word', () => {

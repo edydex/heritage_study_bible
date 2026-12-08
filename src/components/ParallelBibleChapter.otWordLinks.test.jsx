@@ -59,7 +59,7 @@ describe('Old Testament BSB links beside the Hebrew', () => {
   it('drops the link of a Masoretic word hidden behind a preferred reading and restores it with the Masoretic text', async () => {
     const { container } = renderChapter(22)
     const group = await screen.findByRole('radiogroup', { name: 'Hebrew text to show in this chapter' }, LOAD)
-    // Genesis 22:13: the Samaritan "one ram" replaces the word the BSB renders "behind him".
+    // Genesis 22:13: the Samaritan "one ram" replaces the word the BSB renders "behind" (its "him" is supplied).
     await waitFor(() => expect(container.querySelector('[data-hebrew-preferred="gen-22-13"]')).toBeTruthy(), LOAD)
     await waitFor(() => expect(bsbWord(container, 13, 'ram')).toHaveAttribute('data-word-paired', 'true'), LOAD)
     expect(bsbWord(container, 13, 'behind')).toHaveAttribute('data-word-paired', 'false')
