@@ -71,13 +71,11 @@ from the table.
 6. **An opening And, Then, So, Now or But belongs to the ו word that carries
    it.** This is usually the waw-consecutive verb: וַיְהִי → "Now … came" (Jonah
    1:1), וַיֹּאמֶר → "Then … said" (Genesis 1:29). The table puts the connective on
-   the English subject ("Then God"), so the builder moves it where the verse
-   has exactly one such opening and one ו word with no conjunction in its
-   English. It also checks that nothing separates them in the English (no
-   punctuation and no other conjunction). Groups it changed are marked
-   `+connective`. Every case, moved or skipped, is in
-   [ot-bsb-connectives.tsv](ot-bsb-connectives.tsv). In skipped verses, pair
-   each opening with the ו word of its own clause. A connective the Hebrew does
+   the English subject ("Then God"). The builder moves each connective to the
+   nearest ו word before it in the same clause (rule 15), with nothing between
+   them in the English, and marks the groups it changed `+connective`. Every
+   case, moved or skipped, is in [ot-bsb-connectives.tsv](ot-bsb-connectives.tsv).
+   Reviewers settle the skipped cases by rule 15. A connective the Hebrew does
    not carry (asyndeton, a supplied "and" in a list) gets `t`.
 7. **The object marker את.** An untranslated את gets `s` ("The object marker
    has no English counterpart."). A suffixed את keeps its pronoun (אֹתָם →
@@ -121,3 +119,66 @@ from the table.
 
     The manifest lists the 293 places.
 13. **Psalm titles** are not linked while the installed BSB verse 1 has no title.
+
+## Decisions from the Jonah and Ruth pilot (2026-12-08)
+
+The pilot reviews found the table's own placement habits wrong often enough
+that these are settled for every chapter. "Plainly wrong" (rule 3) includes
+English that renders another word's prefix, suffix or ו.
+
+14. **Supplied English is `t`, as in the New Testament (README rule 7).**
+    - A copula the Hebrew lacks ("is", "are", "it is", "that is").
+    - A name or subject the Hebrew gives only by a verb ending: "replied Jonah"
+      (Jonah 1:9) and "Naomi heard" where the Hebrew has only the verb. A name the
+      Hebrew prints links to it.
+    - Words the table itself brackets ([to Him], [His]).
+    - A connective with no ו or conjunction behind it (Ruth 1:16 "or").
+15. **Every English rendering of a ו belongs to the ו word of its own clause.**
+    This is not only an opening And/Then/So/Now/But: also "however",
+    "nevertheless", "furthermore", "when", "at this", "after", "one day",
+    "meanwhile", "so that", and a clause-initial "and" on a subject ("and she").
+    Pair each with the ו word of the same clause. If the clause has no ו word,
+    the English is `t`.
+16. **A prefix's or suffix's English stays with the word that carries it,** even
+    where the table puts it on the next word in English order:
+    - prefixes: ב "in/when/as", כ "as/like", ל "to/for", מ "from/than", and the
+      article ה "the";
+    - pronoun suffixes: "her" in "her two sons" goes with the suffixed noun (Ruth
+      1:3), not with the number; "his/their/my" likewise.
+    This differs from rule 4. Construct "of" is not a prefix, and it stays on the
+    second noun.
+17. **A wish's "May" belongs to the wish (jussive) verb**, not to "the LORD" or
+    the subject (Ruth 1:8, 1:9, 2:12).
+18. **Words that work as one unit are joined into one group** (README rule 3):
+    - אֶל־אֲשֶׁר "wherever" (Ruth 1:16), עַד אֲשֶׁר "until";
+    - two-word names, such as בֵּית לֶחֶם "Bethlehem". A preposition prefix in front
+      of them ("from Bethlehem") stays on the word that carries the prefix.
+19. **Untranslated or empty rows ("-" and "[]") whose English the table put on a
+    neighbour** are linked by meaning (Ruth 1:4 לָהֶם "their", 2:21 לִי "my").
+    Consistency of meaning wins over the table's row code. The same construction
+    is linked the same way within a book (Jonah 1:9 and 1:12 וַיֹּאמֶר אֲלֵיהֶם).
+20. **Folded words: a clear carrier is the adjacent word.**
+    - If the folded word has English of its own inside its neighbour's phrase
+      ("secretly", "tonight", "today"), split that English out to it.
+    - Otherwise join it to the neighbour's group.
+    - A carrier further away (Genesis 3:20 וַיִּקְרָא + שֵׁם → "named") may be
+      joined only when no other word could carry it; otherwise use `s`.
+21. **Where the installed BSB wording differs from the table, link by meaning**
+    (Jonah 1:15 "At this, they picked up"; Ruth 1:13, 1:19, 3:15).
+22. **Variant places: also check the neighbouring words** for English that
+    renders the variant reading (Ruth 4:4 "But if you"). It gets `t` with the
+    witness.
+23. **Qere read but not written, with no English in the BSB** (Ruth 3:5, 3:17
+    אֵלַי): there is nothing to mark. Say so in the chapter note.
+24. **Bracketed English that renders a printed Hebrew word or suffix stays
+    linked by meaning** (Ruth 3:16 "[Boaz]" for הָאִישׁ, Jonah 3:10 "[He]" for
+    הָאֱלֹהִים). Rule 14's bracket bullet covers only brackets with no Hebrew
+    behind them.
+25. **Commands.** A negative command's "Let no …" or "do not" stays on אַל or לֹא
+    (Jonah 3:7). A positive "let us" or "let him" goes on the verb (Jonah 1:14).
+26. **The "is" of an English progressive** ("is winnowing", Ruth 3:2) is part of
+    the participle's rendering, not a supplied copula.
+27. **A supplied object** that the Hebrew has neither as a word nor as a suffix
+    ("told her", Ruth 3:15; "redeem you", Ruth 3:13) is English-only (`t`), as
+    in the New Testament (README rule 7). The pilot chapters still link a few of
+    these; a later sweep fixes them.
