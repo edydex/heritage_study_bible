@@ -254,3 +254,23 @@ every reviewer handles these the same way.
     the verb's own meaning (קִטֵּר "burn incense", יָלַד "bear children"), it
     stays with the verb. Where the BSB supplies the object from the context
     ("hire allies", Hosea 8:10; "stoke the fire", 7:4), it is `t` (rule 27).
+41. **A preposition that belongs to the English verb** ("brings joy to",
+    "listen to", "lie in wait for"), with no ב, ל, כ, מ or preposition word
+    behind it, goes with the verb, not with the noun after it. Where a prefix
+    or a preposition word carries it, it stays on that word (rule 1). Chapters
+    registered before this rule may still have the table's placement.
+42. **A word the Hebrew repeats and the BSB states once** (each item of a list,
+    the second of two parallel words): the first Hebrew occurrence takes the
+    English and the repeats are `s` (Zechariah 12:12–14 לְבָד; Ecclesiastes
+    3:14). Joining the repeats across other words into one group is not
+    allowed (rule 20). The reverse, an English word stated again, is rule 32.
+43. **The BSB reads the same consonants another way**, with no variant place
+    recorded: other vowels or another word division (Micah 6:10 הַאִשׁ read as
+    "Can I forget"; Proverbs 12:28 אַל read as אֶל "to"; Proverbs 30:1
+    לְאִיתִיאֵל read as "I am weary, O God"). The word links to the BSB's
+    rendering, with a note naming the reading it follows, as rules 11 and 38
+    do for qere and ketiv. Where the BSB follows different consonants or
+    another witness (Hosea 10:12 "the fruit", from the Septuagint), the Hebrew
+    is `s` and the English `t`, naming the witness. Each such place is listed
+    in `ot-bsb-unrecorded-readings.tsv` for the variant layer.
+
