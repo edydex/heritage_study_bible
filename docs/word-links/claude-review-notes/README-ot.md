@@ -318,3 +318,28 @@ every reviewer handles these the same way.
 50. **A participle the BSB renders as a noun or an adjective** ("is ruler",
     Genesis 45:26; "is ill", 48:1) is linked like that noun or adjective, and
     the copula before it is `t` (rules 14, 29), as in Proverbs.
+
+## Decisions from the Psalms reviews (2026-12-09)
+
+51. **A negative wish or command** with אַל, לֹא, בַּל or פֶּן ("Let me never be put
+    to shame", "May they not …", "do not let"): the "Let/May" goes with the
+    negative, as rule 25 says, and so does "not" or "never" (rule 49 where
+    "never" joins לְעוֹלָם). The subject pronoun goes with the verb (rule 2).
+    A positive wish keeps "May/let" on the verb (rule 17). The builder's wish
+    repair moved "Let/May" onto the verb in negative wishes too; reviews move
+    it back.
+52. **"Blessed be" / "Cursed be"**: the "be" goes with the passive participle
+    בָּרוּךְ or אָרוּר (rule 29), as in Genesis 9:25–26 and Psalm 28:6. It is
+    not a supplied copula.
+53. **"His loving devotion endures forever"** (כִּי לְעוֹלָם חַסְדּוֹ, Psalms
+    106:1, 107:1, 118, 136): חַסְדּוֹ is "His loving devotion", לְעוֹלָם
+    "forever", and the supplied "endures" is `t` (rule 34). כִּי takes "for"
+    where the BSB prints it and is otherwise `s`. In "for He is good",
+    טוֹב is "good" and "He is" is `t` (rule 33). Link the formula the same
+    way every time it comes.
+54. **A "with" or "by" that makes a bare Hebrew noun into an instrument or
+    manner phrase** ("with valor", Psalms 60:12, 118:15; "with a lie",
+    119:78) stays on that noun. Rule 41 moves only a preposition that the
+    English verb itself takes ("clothe with", "delight in", "listen to").
+    Chapters reviewed before this rule may still put an instrumental "with"
+    on the verb.

@@ -164,7 +164,11 @@ class RegisteredReviews(unittest.TestCase):
             self.assertEqual([ranges(g) for g in ezekiel['verses']['2:3']['groups']], [ranges(g) for g in draft['verses']['2:3']['groups']])
             self.assertTrue(all(g['method'] == builder.REVIEW_METHOD for g in ezekiel['verses']['2:3']['groups']))
             # Books with no registered chapter come out byte for byte the same.
-            for name in ('daniel.json', 'psalms.json'):
+            registered = {entry['file'].rsplit('-', 1)[0] for entry in entries}
+            untouched = [path.name for path in sorted(output.glob('*.json'))
+                         if path.stem not in registered and path.name not in ('index.json', DRAFT_FILE)]
+            self.assertIn('daniel.json', untouched)
+            for name in untouched:
                 self.assertEqual((output / name).read_bytes(), (builder.OUTPUT / name).read_bytes())
             # Applying again changes nothing.
             before = {p.name: p.read_bytes() for p in output.glob('*.json')}
