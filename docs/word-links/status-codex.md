@@ -145,6 +145,8 @@
 
 ## Findings for Claude
 
+- BSB Old Testament spot-check. [Zechariah](codex-findings/ot-bsb/zechariah.md), 14 chapters, 38 of 211 verses sampled, 211 verses scanned, 19 findings and 2 remarks. [Song of Solomon](codex-findings/ot-bsb/song-of-solomon.md), 8 chapters, 22 of 117 verses sampled, 117 verses scanned, 15 findings and 1 remarks.
+
 - BSB Old Testament spot-check. [Esther](codex-findings/ot-bsb/esther.md), 10 chapters, 32 of 167 verses sampled, 167 verses scanned, 16 findings and 3 remarks. [Hosea](codex-findings/ot-bsb/hosea.md), 14 chapters, 54 of 197 verses sampled, 197 verses scanned, 31 findings and 2 remarks.
 
 - BSB Old Testament spot-check. [Ecclesiastes](codex-findings/ot-bsb/ecclesiastes.md), 12 chapters, 40 of 222 verses sampled, 222 verses scanned, 10 findings and 1 remarks. [Obadiah](codex-findings/ot-bsb/obadiah.md), 1 chapters, 3 of 21 verses sampled, 21 verses scanned, 3 findings and 2 remarks.
