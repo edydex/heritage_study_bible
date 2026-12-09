@@ -2632,32 +2632,17 @@
             }
           ],
           "note": "דֶרֶךְ נְתִיבָה \"the way of a path\" is rendered \"path\"."
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "death",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "to",
-              "occurrence": 0
-            }
-          ],
-          "note": "Read as אֶל \"to\" (rule 43); the Masoretic vowels give אַל \"not\"."
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            5,
+            6
+          ],
+          "reason": "Variant place prov-12-28b: the BSB follows the Septuagint \"to death\" (εἰς θάνατον) for אַל־מָוֶת \"no death\" (rule 12)."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "There is",
@@ -2673,6 +2658,11 @@
           "text": "leads",
           "occurrence": 0,
           "reason": "Supplied verb; the line has none (rule 34)."
+        },
+        {
+          "text": "to death",
+          "occurrence": 0,
+          "reason": "The BSB follows the Septuagint here (variant place prov-12-28b, rule 12)."
         }
       ]
     }

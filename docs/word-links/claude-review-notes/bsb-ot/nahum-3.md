@@ -32,3 +32,5 @@ All 19 verses checked against the draft from Berean's table. 195 of the 218 draf
 - 3:1: "full of lies" keeps "full" on כֻּלָּהּ "all of her", BSB's rendering; מְלֵאָה gives the second "full".
 
 2026-12-08 (lead): 3:13: "like" in "like your women" is `t`; נָשִׁים has no comparative particle (rule 14).
+
+2026-12-09 (lead): 3:8 is now variant place nah-3-8 (the Septuagint and 4QpNah "water", which the BSB follows): מִיָּם is `s` and "the water" `t` (rule 12).

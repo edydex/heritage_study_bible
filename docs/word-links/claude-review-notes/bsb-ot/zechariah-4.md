@@ -37,3 +37,5 @@ All 14 verses checked against the draft from Berean's table. 126 of the 157 draf
 
 - 4:2: "with seven" for שִׁבְעָה וְשִׁבְעָה ("seven and seven") follows BSB's reduction to one number.
 - 4:7: "you will become" `t` follows rule 34; the ל of לְמִישֹׁר has no English of its own.
+
+2026-12-09 (lead): 4:2 is now variant place zech-4-2 (the Septuagint lacks the second "seven", and the BSB follows it): the second וְשִׁבְעָה is `s`, and "seven" stays on the first (rule 12).
