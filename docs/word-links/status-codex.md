@@ -145,6 +145,8 @@
 
 ## Findings for Claude
 
+- BSB Psalms spot-check. [Psalms 73–89](codex-findings/ot-bsb/psalms-73-89.md), 17 chapters, 61 of 358 verses sampled, 358 verses scanned, 5 findings and 6 remarks.
+
 - BSB Psalms spot-check. [Psalms 42–72](codex-findings/ot-bsb/psalms-42-72.md), 31 chapters, 98 of 465 verses sampled, 465 verses scanned, 10 findings and 9 remarks.
 
 - BSB Psalms spot-check. [Psalms 1–41](codex-findings/ot-bsb/psalms-1-41.md), 41 chapters, 138 of 616 verses sampled, 616 verses scanned, 23 findings and 8 remarks.
