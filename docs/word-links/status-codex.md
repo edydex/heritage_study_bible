@@ -8,6 +8,8 @@
 
 ## Done
 
+- Drafted note-only Hebrew variants [batch 30](codex-findings/hebrew-variants-noted/batch-30.md), Micah 1:5 to Malachi 2:3. Reviewed 34 verses, drafted 31 records and dropped 10 verses with reasons. Claude’s independent review is pending.
+
 - Drafted note-only Hebrew variants [batch 29](codex-findings/hebrew-variants-noted/batch-29.md), Hosea 3:1 to Micah 1:2. Reviewed 30 verses, drafted 27 records and dropped 8 verses with reasons. Claude’s independent review is pending.
 
 - Drafted note-only Hebrew variants [batch 28](codex-findings/hebrew-variants-noted/batch-28.md), Ezekiel 46:14 to Hosea 2:16. Reviewed 30 verses, drafted 21 records and dropped 12 verses with reasons. Claude’s independent review is pending.
