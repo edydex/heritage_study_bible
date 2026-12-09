@@ -337,3 +337,9 @@ every reviewer handles these the same way.
     where the BSB prints it and is otherwise `s`. In "for He is good",
     טוֹב is "good" and "He is" is `t` (rule 33). Link the formula the same
     way every time it comes.
+54. **A "with" or "by" that makes a bare Hebrew noun into an instrument or
+    manner phrase** ("with valor", Psalms 60:12, 118:15; "with a lie",
+    119:78) stays on that noun. Rule 41 moves only a preposition that the
+    English verb itself takes ("clothe with", "delight in", "listen to").
+    Chapters reviewed before this rule may still put an instrumental "with"
+    on the verb.
