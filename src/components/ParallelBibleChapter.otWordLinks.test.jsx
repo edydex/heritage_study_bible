@@ -35,9 +35,13 @@ const bsbWord = (container, verse, text) => [...container.querySelectorAll(`[dat
 
 describe('Old Testament BSB links beside the Hebrew', () => {
   it('shows the draft note and colors BSB words from the publisher table', async () => {
-    const { container } = renderChapter(1)
+    // Ezekiel stays a draft for a long time (Genesis is reviewed).
+    const { hebrew: secondary, bsb: primary } = chapterOf('Ezekiel', 4)
+    const { container } = render(<ParallelBibleChapter bookName="Ezekiel" primaryChapter={primary} secondaryChapter={secondary}
+      primaryTranslationId="BSB" secondaryTranslationId="ORIGINAL"
+      hasCommentary={() => false} isBookmarked={() => false} onVerseClick={() => {}} onBookmarkToggle={() => {}} />)
     expect(await screen.findAllByText(OT_WORD_LINKS_NOTE, {}, LOAD)).toHaveLength(1)
-    await waitFor(() => expect(bsbWord(container, 1, 'created')).toHaveAttribute('data-word-paired', 'true'), LOAD)
+    await waitFor(() => expect(bsbWord(container, 3, 'wall')).toHaveAttribute('data-word-paired', 'true'), LOAD)
     expect(screen.getByLabelText('Word links')).toBeChecked()
   })
 
