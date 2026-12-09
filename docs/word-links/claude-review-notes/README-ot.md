@@ -312,3 +312,6 @@ every reviewer handles these the same way.
     the far word only adds what English leaves unsaid, the far word is `s`
     with a note: שֵׁם with "named" (rule 47), a cognate noun (פָּרֶץ with
     "broken out", 38:29), מֵעָלֶיהָ with "removed" (38:14).
+50. **A participle the BSB renders as a noun or an adjective** ("is ruler",
+    Genesis 45:26; "is ill", 48:1) is linked like that noun or adjective, and
+    the copula before it is `t` (rules 14, 29), as in Proverbs.
