@@ -37,3 +37,8 @@ All 17 verses checked against the draft from Berean's table. 170 of the 206 draf
 - 9:10: "as detestable as the thing they loved" keeps the table's split; the first "as" belongs to BSB's comparison with שִׁקּוּצִים.
 - 9:11: "Ephraim’s glory" stays as the table has it; BSB renders the suffix "their" of כְּבוֹדָם through "Ephraim’s".
 - 9:12: כִּי = "Even" and אִם = "if" are kept as separate links.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 9:3 applied: "to" moved to "will return to", a motion verb with the bare destination מִצְרַיִם (rule 41).
+- 9:10 applied: "to" moved to "went to", a motion verb with the bare destination בַעַל־פְּעוֹר (rule 41).

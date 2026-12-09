@@ -1045,22 +1045,23 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "they exchanged",
-              "occurrence": 0
-            }
-          ],
-          "note": "The Masoretic אָמִיר is \"I will change\"; BSB reads \"they exchanged\", and the table links it here."
         }
       ],
-      "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedSource": [
+        {
+          "tokens": [
+            6
+          ],
+          "reason": "The Masoretic אָמִיר \"I will exchange\" stays unlinked; BSB's \"they exchanged\" follows the Syriac, as its footnote says (rule 43)."
+        }
+      ],
+      "unmappedTarget": [
+        {
+          "text": "they exchanged",
+          "occurrence": 0,
+          "reason": "BSB follows the Syriac \"they exchanged\" here; the Masoretic has \"I will exchange\" (rule 43)."
+        }
+      ]
     },
     "4:8": {
       "sourceText": "חַטַּ֥את עַמִּ֖י יֹאכֵ֑לוּ וְאֶל־עֲוֺנָ֖ם יִשְׂא֥וּ נַפְשֽׁוֹ׃",
@@ -1197,6 +1198,10 @@
             {
               "text": "I will punish",
               "occurrence": 0
+            },
+            {
+              "text": "for",
+              "occurrence": 0
             }
           ]
         },
@@ -1217,7 +1222,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "for their ways",
+              "text": "their ways",
               "occurrence": 0
             }
           ]
@@ -1232,7 +1237,7 @@
               "occurrence": 0
             },
             {
-              "text": "for their deeds",
+              "text": "their deeds",
               "occurrence": 0
             }
           ],
@@ -1246,6 +1251,10 @@
             {
               "text": "repay",
               "occurrence": 0
+            },
+            {
+              "text": "for",
+              "occurrence": 1
             }
           ]
         },
@@ -2193,7 +2202,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "journey",
+              "text": "journey to",
               "occurrence": 0
             }
           ]
@@ -2204,7 +2213,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Gilgal",
+              "text": "Gilgal",
               "occurrence": 0
             }
           ]
@@ -2226,7 +2235,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "go up",
+              "text": "go up to",
               "occurrence": 0
             }
           ]
@@ -2238,7 +2247,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Beth-aven",
+              "text": "Beth-aven",
               "occurrence": 0
             }
           ]

@@ -38,3 +38,7 @@ All 14 verses checked against the draft from Berean's table. 136 of the 170 draf
 
 - 7:5: "was it" is partly an English cleft; I kept it with הֲצוֹם because it also carries the question.
 - 7:6: the three-word group is BSB's paraphrase of "is it not you who eat and you who drink"; it could be split differently.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 7:12 applied: the second "to" links back to "would not listen to", since וְאֶת gives only "or" (rules 32, 41).

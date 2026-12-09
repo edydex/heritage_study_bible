@@ -55,3 +55,9 @@ All 38 verses checked against the draft from Berean's table. 338 of the 453 draf
 - 42:19, 42:33: "to relieve the hunger" stays on רַעֲבוֹן; "to relieve" is BSB's rendering of the construct relation.
 - 42:22: "we must account for" stays on נִדְרָשׁ "is required"; וְגַם is `s`.
 - 42:3: the partitive "of" now sits with "ten"; a peer may prefer the table's "of Joseph's".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 42:20 applied: "to" moved to "they consented"; כֵן is "this" (rule 41).
+- 42:29 applied: "to" moved to "had happened"; אֹתָם keeps "them" (rules 7, 41).
+- 42:30 applied: "on" moved to "spying"; הָאָרֶץ is "the country" (rule 41).

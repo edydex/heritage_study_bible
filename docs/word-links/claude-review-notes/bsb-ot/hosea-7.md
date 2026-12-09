@@ -37,3 +37,9 @@ All 16 verses checked against the draft from Berean's table. 151 of the 180 draf
 
 - 7:6: אֹפֵהֶם "their baker" linked to "their anger" (the table's); `s`/`t` would be the stricter choice.
 - 7:12: the table's split of כְּשֵׁמַע לַעֲדָתָם is kept without a confident reading of the Hebrew.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 7:9 applied: "with" moved to "is streaked with", which takes it like "fill with"; שֵׂיבָה keeps "hair" + "gray" (rule 41).
+- 7:11 applied: "to" moved to "calling out to" and "turning to"; מִצְרַיִם and אַשּׁוּר have no preposition (rule 41).
+- 7:16 applied: "to" moved to "They turn … to", a motion verb; עָל has no preposition (rule 41).

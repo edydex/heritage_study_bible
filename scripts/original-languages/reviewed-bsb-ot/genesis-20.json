@@ -443,11 +443,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "are as good as dead",
+              "text": "as good as dead",
               "occurrence": 0
             }
           ],
-          "note": "The participle מֵת \"dying\"."
+          "note": "The participle מֵת \"dying\" is rendered as an adjective phrase (rule 50)."
         },
         {
           "sourceTokens": [
@@ -500,11 +500,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "is a married woman",
+              "text": "a married woman",
               "occurrence": 0
             }
           ],
-          "note": "בְּעֻלַת בָּעַל \"possessed by a husband\"."
+          "note": "בְּעֻלַת בָּעַל \"possessed by a husband\" is rendered as a noun phrase (rules 18, 50)."
         }
       ],
       "unmappedSource": [
@@ -515,7 +515,18 @@
           "reason": "BSB leaves the relative אֲשֶׁר unexpressed."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "are",
+          "occurrence": 0,
+          "reason": "Supplied copula before the adjective phrase (rule 50)."
+        },
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "Supplied copula before the noun phrase (rules 35, 50)."
+        }
+      ]
     },
     "20:4": {
       "sourceText": "וַאֲבִימֶ֕לֶךְ לֹ֥א קָרַ֖ב אֵלֶ֑יהָ וַיֹּאמַ֕ר אֲדֹנָ֕י הֲג֥וֹי גַּם־צַדִּ֖יק תַּהֲרֹֽג׃",

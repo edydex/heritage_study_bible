@@ -47,3 +47,13 @@ All 36 verses checked against the draft from Berean's table. 347 of the 423 draf
 
 - 1:27: "At that time" has no Hebrew word of its own; I treated it as BSB's rendering of the clause's ו (rule 15), but it could be `t`.
 - 1:15, 1:18, 1:27, 1:30, 1:31, 1:33: where BSB states once what the Hebrew repeats for each item of a list, the repeated words are joined into the one English group; no rule settles this, and a peer may prefer to leave the repeats `s`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:1 applied: "be" is a supplied copula in BSB's recast question, `t`; בַּתְּחִלָּה keeps "the first" (rule 14).
+- 1:7 applied: "to" moved to "And they brought him"; יְרוּשָׁלִַם has no preposition or directional ה (rule 41).
+- 1:9 applied: "in" goes with "living" (יוֹשֵׁב is absolute, not construct, so rule 4 does not hold it), and BSB's two repeats before the Negev and the foothills link back to it (rules 41, 32).
+- 1:16 applied: "to" moved to "went up"; מִדְבַּר has no preposition (rule 41).
+- 1:17 applied: "in" moved to "living"; יוֹשֵׁב is absolute and צְפַת has no preposition (rule 41).
+- 1:21 applied: "in" moved to "living"; יֹשֵׁב is absolute, as in Psalm 135:21 "He who dwells in Jerusalem" (rule 41).
+- 1:26 applied: "to" moved to "went"; אֶרֶץ has no preposition (rule 41).

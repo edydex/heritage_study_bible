@@ -40,3 +40,10 @@ All 27 verses checked against the draft from Berean's table. 308 of the 398 draf
 - 6:5, 6:20: "all" for אִישׁ (each man) follows BSB's recast "all your people will charge straight"; it could also be read as supplied.
 
 2026-12-08 (lead): 6:26 "is" in "Cursed … is the man" moved from `t` to אָרוּר, the passive participle (rule 29), as in Genesis 3:14, 3:17, 4:11 and Malachi 1:14.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 6:5 applied: "of" renders the ב of בְּקֶרֶן (rule 16), and הַיּוֹבֵל keeps "the ram’s".
+- 6:9 declined: the chapter splits לִפְנֵי + noun as "ahead"/"in front" and "of the …" on the noun (6:4, 6:6, 6:9, 6:13; rule 4); 6:7 was the odd one and now matches.
+- 6:13 declined: as 6:9.
+- 6:23, 6:25 (with 2:13): "belonged to her" renders the possessive לָהּ, and אֲשֶׁר keeps "who" (rule 19).

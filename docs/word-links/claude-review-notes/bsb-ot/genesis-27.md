@@ -60,3 +60,12 @@ All 46 verses checked against the draft from Berean's table. 461 of the 571 draf
 - 27:15: "that belonged to" is put on עֵשָׂו and אֲשֶׁר אִתָּהּ is `s`; a peer may prefer "that" on אֲשֶׁר.
 - 27:20: זֶּה "ever" (the emphatic after מַה) is my reading of BSB's "How did you ever".
 - 27:19: קוּם "up" with שְׁבָה "sit" splits BSB's "sit up" by meaning.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 27:3 applied: "into" moved to "go out", a motion verb with the bare destination הַשָּׂדֶה (rule 41).
+- 27:5 declined ("listening to"): "to what" stays on בְּדַבֵּר, whose ב carries the preposition (rule 41 leaves it on the prefix).
+- 27:5 applied ("went into"): "into" moved to "went", a motion verb with the bare destination הַשָּׂדֶה (rule 41).
+- 27:9 declined: "into a tasty dish" is a result phrase; it stays on מַטְעַמִּים.
+- 27:37 applied ("with grain"): "with" moved to "have sustained him", which takes it for the second object דָּגָן (rule 41).
+- 27:37 declined (אֵפוֹא): it keeps the table's "is left", the BSB's rendering of "what then" (rule 3).

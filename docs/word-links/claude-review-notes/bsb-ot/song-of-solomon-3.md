@@ -22,3 +22,10 @@ All 11 verses checked against the draft from Berean's table. 100 of the 125 draf
 - 3:7: the builder's fold of גִּבֹּרִים with מִגִּבֹּרֵי as "of the mightiest men" is kept (rule 8, repeated word).
 - 3:10: "is inlaid" stays on the passive participle רָצוּף (rule 29).
 - 3:11: "wearing" renders the בְּ of בָּעֲטָרָה (with the crown); לּוֹ (on him) has no English in BSB's "his mother bestowed".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:7 adapted: the join of גִּבֹּרִים and מִגִּבֹּרֵי across סָבִיב לָהּ is split; גִּבֹּרִים takes "the mightiest men" and the מ of מִגִּבֹּרֵי takes "of" (rule 42; Codex split "the mightiest" from "men").
+- 3:8 applied: אֲחֻזֵי is "skilled" and the copula "are" is `t` (rule 50).
+- 3:10 applied: "with" moved to "is inlaid with"; אַהֲבָה has no preposition (rules 41, 54).
+- 3:6 changed for consistency with 3:10: "with" moved to "scented with" (Codex listed this as a remark).

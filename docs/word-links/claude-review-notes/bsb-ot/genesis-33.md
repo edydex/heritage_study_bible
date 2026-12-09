@@ -38,3 +38,8 @@ All 20 verses checked against the draft from Berean's table. 176 of the 228 draf
 
 - 33:10: "this gift" keeps the table's link to מִנְחָתִי ("my gift").
 - 33:13: "If they are driven hard" stays whole on וּדְפָקוּם, with the ו read as "If".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 33:1 applied: "the" moved to הַשְּׁפָחוֹת, which carries the article, as in 19:1 "the two angels" (rule 16).
+- 33:18 applied: OSHB reads this אֶת as the preposition (H854), so אֶת־פְּנֵי "in front of" is joined as "just outside" (rule 18).

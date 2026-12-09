@@ -43,3 +43,8 @@ All 31 verses checked against the draft from Berean's table. 305 of the 386 draf
 - 3:24: מֵסִיךְ and רַגְלָיו are joined across אֶת (rule 20, a carrier further away).
 - 3:25: "still" goes with אֵינֶנּוּ; it could also be read as BSB's addition.
 - 3:13: "After enlisting" and "to join forces" are both on וַיֶּאֱסֹף; אֵלָיו keeps "with him".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:21 declined: "with his left" is an instrument phrase on the bare noun; "with" stays on it (rule 54).
+- 3:3 (with 1:9, 1:17, 1:21): "in" moved to "who lived"; יֹשֵׁב is absolute and הַר has no preposition (rule 41), so the book links "living in" one way (rule 19).

@@ -301,11 +301,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "is awake",
+              "text": "awake",
               "occurrence": 0
             }
           ],
-          "note": "עֵר is a participle, so \"is\" goes with it."
+          "note": "The participle עֵר is rendered as the adjective \"awake\" (rule 50)."
         },
         {
           "sourceTokens": [
@@ -423,10 +423,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "is drenched",
+              "text": "is drenched with",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "\"with\" belongs to \"drenched with\"; BSB states it again for the second line, whose verb is understood (rules 32, 41)."
         },
         {
           "sourceTokens": [
@@ -434,7 +439,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with dew",
+              "text": "dew",
               "occurrence": 0
             }
           ]
@@ -456,7 +461,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with the dampness",
+              "text": "the dampness",
               "occurrence": 0
             }
           ]
@@ -474,7 +479,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "Supplied copula before the adjective (rule 50)."
+        }
+      ]
     },
     "5:3": {
       "sourceText": "פָּשַׁ֙טְתִּי֙ אֶת־כֻּתָּנְתִּ֔י אֵיכָ֖כָה אֶלְבָּשֶׁ֑נָּה רָחַ֥צְתִּי אֶת־רַגְלַ֖י אֵיכָ֥כָה אֲטַנְּפֵֽם׃",
@@ -745,10 +756,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "dripped",
+              "text": "dripped with",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "\"with\" belongs to \"dripped with\"; BSB states it again for the second line, whose verb is understood (rules 32, 41)."
         },
         {
           "sourceTokens": [
@@ -756,7 +772,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with myrrh",
+              "text": "myrrh",
               "occurrence": 0
             }
           ]
@@ -778,15 +794,10 @@
           ],
           "targetPhrases": [
             {
-              "text": "with",
-              "occurrence": 1
-            },
-            {
               "text": "myrrh",
               "occurrence": 1
             }
-          ],
-          "note": "\"with\" goes with מוֹר, as in the first line."
+          ]
         },
         {
           "sourceTokens": [
@@ -1304,11 +1315,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "am sick",
+              "text": "sick",
               "occurrence": 0
             }
           ],
-          "note": "חוֹלַת is a participle, so the bracketed \"am\" goes with it, as in 2:5."
+          "note": "The participle חוֹלַת is rendered as the adjective \"sick\", as in 2:5 (rule 50)."
         },
         {
           "sourceTokens": [
@@ -1341,7 +1352,13 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "am",
+          "occurrence": 0,
+          "reason": "Supplied copula before the adjective (rule 50)."
+        }
+      ]
     },
     "5:9": {
       "sourceText": "מַה־דּוֹדֵ֣ךְ מִדּ֔וֹד הַיָּפָ֖ה בַּנָּשִׁ֑ים מַה־דּוֹדֵ֣ךְ מִדּ֔וֹד שֶׁכָּ֖כָה הִשְׁבַּעְתָּֽנוּ׃",
@@ -1860,10 +1877,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "dripping",
+              "text": "dripping with",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"with\" belongs to \"dripping with\", as in 5:5; מוֹר has no preposition (rule 41)."
         },
         {
           "sourceTokens": [
@@ -1871,15 +1889,10 @@
           ],
           "targetPhrases": [
             {
-              "text": "with",
-              "occurrence": 0
-            },
-            {
               "text": "myrrh",
               "occurrence": 0
             }
-          ],
-          "note": "\"with\" goes with מוֹר, as in 5:5."
+          ]
         },
         {
           "sourceTokens": [
@@ -2015,10 +2028,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "bedecked",
+              "text": "bedecked with",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"with\" belongs to \"bedecked with\"; סַפִּירִים has no preposition, unlike בַּתַּרְשִׁישׁ \"with beryl\" (rule 41)."
         },
         {
           "sourceTokens": [
@@ -2026,7 +2040,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with sapphires",
+              "text": "sapphires",
               "occurrence": 0
             }
           ]

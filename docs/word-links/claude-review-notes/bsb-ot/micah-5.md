@@ -28,3 +28,7 @@ All 15 verses checked against the draft from Berean's table. 154 of the 177 draf
 - 5:5: BSB does not follow mic-5-5, so "our citadels" stays on בְּאַרְמְנֹתֵינוּ.
 - 5:6: "Assyria" stays on מֵאַשּׁוּר, which BSB makes the subject of "invades".
 - 5:1: עַל and the object marker stay `s`; 5:10: the opening וְהָיָה stays `s`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 5:3 declined: יוֹלֵדָה is a participle used as a noun, and "she who is in labor" renders it whole, so the "is" is not a supplied copula.

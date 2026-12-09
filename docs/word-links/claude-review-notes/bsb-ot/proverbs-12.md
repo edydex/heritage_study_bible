@@ -42,3 +42,7 @@ All 28 verses checked against the draft from Berean's table. 155 of the 195 draf
 2026-12-08 (lead, rule 43): 12:28 אַל links to "to" with a note (the BSB reads אֶל); "leads" is a supplied verb, `t`.
 
 2026-12-09 (lead): 12:28 is now variant place prov-12-28b (the Septuagint "to death", which the BSB follows): אַל־מָוֶת is `s` and "to death" `t` (rule 12), replacing the rule-43 reading of אַל as אֶל.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 12:9 applied: "to be" before "self-important" is a supplied copula, `t`; the participle keeps "than" + "self-important" (rule 50).

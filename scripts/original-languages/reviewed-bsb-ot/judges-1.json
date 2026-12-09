@@ -146,7 +146,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "be the first",
+              "text": "the first",
               "occurrence": 0
             }
           ],
@@ -185,6 +185,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "be",
+          "occurrence": 0,
+          "reason": "Supplied copula in BSB's recast question (rule 14)."
+        },
         {
           "text": "and",
           "occurrence": 0,
@@ -1123,10 +1128,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "And they brought him",
+              "text": "And they brought him to",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"to\" belongs to the English verb; יְרוּשָׁלִַם has no preposition or directional ה (rule 41)."
         },
         {
           "sourceTokens": [
@@ -1134,7 +1140,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Jerusalem",
+              "text": "Jerusalem",
               "occurrence": 0
             }
           ]
@@ -1405,10 +1411,19 @@
           ],
           "targetPhrases": [
             {
-              "text": "living",
+              "text": "living in",
               "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 1
+            },
+            {
+              "text": "in",
+              "occurrence": 2
             }
-          ]
+          ],
+          "note": "\"live in\" takes \"in\", which BSB states again before each place; the three nouns have no preposition (rules 41, 32)."
         },
         {
           "sourceTokens": [
@@ -1416,7 +1431,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the hill country",
+              "text": "the hill country",
               "occurrence": 0
             }
           ]
@@ -1427,7 +1442,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the Negev",
+              "text": "the Negev",
               "occurrence": 0
             }
           ]
@@ -1438,7 +1453,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and in the foothills",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "the foothills",
               "occurrence": 0
             }
           ]
@@ -2543,8 +2562,13 @@
             {
               "text": "went up",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"to\" belongs to the English verb; מִדְבַּר has no preposition (rule 41)."
         },
         {
           "sourceTokens": [
@@ -2607,7 +2631,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the Wilderness",
+              "text": "the Wilderness",
               "occurrence": 0
             }
           ]
@@ -2791,10 +2815,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "living",
+              "text": "living in",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"in\" belongs to the English verb; צְפַת has no preposition (rule 41)."
         },
         {
           "sourceTokens": [
@@ -2802,7 +2827,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in Zephath",
+              "text": "Zephath",
               "occurrence": 0
             }
           ]
@@ -3382,10 +3407,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "living",
+              "text": "living in",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"in\" belongs to the English verb; יְרוּשָׁלִַם has no preposition (rule 41), as Psalm 135:21."
         },
         {
           "sourceTokens": [
@@ -3393,7 +3419,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in Jerusalem",
+              "text": "Jerusalem",
               "occurrence": 0
             }
           ]
@@ -4065,10 +4091,11 @@
               "occurrence": 0
             },
             {
-              "text": "went",
+              "text": "went to",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"to\" belongs to the English verb; אֶרֶץ has no preposition (rule 41)."
         },
         {
           "sourceTokens": [
@@ -4087,7 +4114,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the land",
+              "text": "the land",
               "occurrence": 0
             }
           ]

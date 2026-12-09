@@ -30,3 +30,7 @@ All 15 verses checked against the draft from Berean's table. 177 of the 206 draf
 - 2:6: "a land of" stays `t` (bracketed by Berean).
 - 2:11: "the nations of every shore" keeps the table's split over כֹּל אִיֵּי הַגּוֹיִם; BSB reverses the construct, so no split is cleaner.
 - 2:15: "besides me" stays on עוֹד; whether the yod of וְאַפְסִי is a suffix "me" is uncertain, so it is not split out.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:11 applied: נוֹרָא is the adjective "terrifying", and the supplied "will be" before it is `t` (rule 50).

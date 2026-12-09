@@ -20,3 +20,7 @@ All 11 verses checked against the draft from Berean's table. 87 of the 98 draft 
 - 6:10: the written שעריריה (read שַׁעֲרוּרִיָּה) keeps "a horrible thing", with a note (rule 11).
 - 6:10: "practices prostitution" stays on the noun זְנוּת, as the table has it; BSB gives the verbless clause a verb.
 - 6:11: BSB 6:11 has the same words as the Hebrew verse; this chapter's numbering matches.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 6:11 declined: "from captivity" is a source phrase the BSB builds on the bare object שְׁבוּת, not a preposition "restore" takes; it stays on the noun (rule 54 by analogy).

@@ -36,3 +36,7 @@ All 24 verses checked against the draft from Berean's table. 262 of the 304 draf
 
 - 14:8: אִתָּם (with them) is `s`; the table read it as the reflexive "themselves", but it refers to the four kings named in 14:9.
 - 14:23: the oath split (אִם "that … not", וְאִם "or", מִחוּט "even a thread") is one reading of BSB's recast; a peer may prefer "not" with the second אִם.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 14:8 declined: "for battle" is a purpose phrase the BSB makes from the object מִלְחָמָה after the reflexive "arrayed themselves"; it stays on the noun, as "with flesh" in 2:21.

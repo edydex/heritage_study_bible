@@ -54,3 +54,9 @@ All 34 verses checked against the draft from Berean's table. 304 of the 411 draf
 - 43:9: "You may hold me" / "personally responsible" on תְּבַקְשֶׁנּוּ / מִיָּדִי is kept as the table has it; "me personally" could be read as the rendering of מִיָּדִי.
 - 43:34: "table" for פָּנָיו "his presence" is BSB's interpretation; it stays linked.
 - 43:13 links "as well" to וְאֶת, while 43:15 makes it `t` because "and" already takes the ו there.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 43:23 applied: שָׁלוֹם is "fine", לָכֶם is `s`, and "It is" is `t` (rules 14, 33), as שָׁלוֹם "well" with the copula `t` in 43:27 and 43:28.
+- 43:28 applied: עוֹדֶנּוּ is "He" + "still" and "is" is `t`, as in 44:14, 45:28 and 46:30 (rules 14, 30).
+- 43:27 changed with 43:28: הַעוֹדֶנּוּ is "he" + "still" and "Is" is `t`, so the chapter links the construction one way.

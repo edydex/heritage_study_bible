@@ -25,3 +25,8 @@ All 18 verses checked against the draft from Berean's table. 229 of the 249 draf
 - 1:10: וְהָיָה "and it will be" keeps the table's "will go up", the verb of BSB's sentence; in 1:8 the same word stays `s`.
 - 1:13: "them" after "inhabit" stays `t` (bracketed by Berean).
 - 1:18: אֵת stays on "of" in "a sudden end of all".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:8 applied: "in" moved from the adjective נָכְרִי to "who are dressed", because "dress in" takes it, like "clothe with" (rule 41).
+- 1:9 applied: "with" moved to "who fill", because "fill with" takes it (rule 41).

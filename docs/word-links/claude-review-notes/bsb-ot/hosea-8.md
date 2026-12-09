@@ -30,3 +30,8 @@ All 14 verses checked against the draft from Berean's table. 123 of the 144 draf
 - 8:6: וְהוּא = "this thing" is kept; the ו is unrendered there.
 - 8:6: the second כִּי stays `s`; 8:7: לוֹ stays `s`.
 - 8:12: נֶחְשָׁבוּ "they are regarded" keeps "they regarded them"; BSB turns the passive into an active verb.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 8:9 applied: "to" moved to "have gone up to", a motion verb with the bare destination אַשּׁוּר (rule 41).
+- 8:13 applied: "to" moved to "will return to", a motion verb with the bare destination מִצְרַיִם (rule 41).

@@ -36,3 +36,11 @@ All 19 verses checked against the draft from Berean's table. 179 of the 205 draf
 - 3:9: שְׁבֻעוֹת is joined with מַטּוֹת as "many arrows"; "many" may render שְׁבֻעוֹת (sevens) alone, but the line is obscure.
 - 3:16: "Yet" is `t` and אֲשֶׁר `s`; a peer may read "Yet" as BSB's rendering of אֲשֶׁר.
 - 3:14: "his head" for רֹאשׁ and "as though ready" for כְּמוֹ are kept as the table has them.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:9 declined: "with rivers" is an instrument phrase for the bare noun נְהָרוֹת; it stays on the noun (rule 54).
+- 3:10 declined: BSB turns "gave its voice" into the manner phrase "with its voice"; it stays on קוֹלוֹ (rule 54).
+- 3:13 applied: the `s` reason for אֶת now says OSHB reads it as the preposition "with" (lemma 854), not the object marker.
+- 3:14 applied: כְּמוֹ is "as though", and "ready" is supplied, `t` (rule 34).
+- 3:15 declined: "with Your horses" is an instrument phrase for the bare noun סוּסֶיךָ; it stays on the noun (rule 54).

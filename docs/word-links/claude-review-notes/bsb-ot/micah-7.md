@@ -34,3 +34,12 @@ All 20 verses checked against the draft from Berean's table. 205 of the 236 draf
 - 7:10: "is" in "Where is" stays `t`; אַיּוֹ carries only "Where".
 - 7:12: "to mountain" stays on הָהָר; BSB supplies "to" for the paired nouns.
 - 7:17: "in the presence of" stays on אֶל, as the table has it.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 7:2 declined: "with a net" is an instrumental phrase for the bare noun חֵרֶם; it stays on the noun (rule 54).
+- 7:5 applied: "in" moved to "from her who lies", because a locative "in" before the bare noun חֵיקֶךָ goes with the verb (rule 41).
+- 7:10 declined: בּוּשָׁה is the Hebrew subject ("shame will cover her") that the BSB recasts as "with shame"; like a passive agent, it keeps "with" (rule 54 by analogy).
+- 7:14 applied: both "in" moved to "They live" and "Let them graze", because a locative "in" before the bare nouns יַעַר and בָשָׁן goes with the verb (rule 41).
+- 7:17 declined: זֹחֲלֵי אֶרֶץ is a construct chain, and "on" renders the construct link on the second noun (rule 4).
+- 7:18 applied: "in" moved to "delights", because "delight in" takes "in" (rule 41).

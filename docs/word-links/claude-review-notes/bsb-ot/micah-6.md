@@ -42,3 +42,7 @@ All 16 verses checked against the draft from Berean's table. 155 of the 194 draf
 
 - 6:10: BSB's "Can I forget" reads הַאִשׁ as a form of "forget", while the Masoretic vowels give "is there?"; no variant place is recorded, so it is linked as BSB's rendering of that word.
 - 6:15: the rule 32 links span lines; `t` for the restated "you will tread" would also be defensible.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 6:15 applied: "with" moved to "anoint yourselves", because "anoint with" takes "with" for the object שֶׁמֶן, like "fill with" (rule 41; 6:12 "full of").

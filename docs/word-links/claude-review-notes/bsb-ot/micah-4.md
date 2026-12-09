@@ -31,3 +31,7 @@ All 13 verses checked against the draft from Berean's table. 176 of the 196 draf
 ## Doubts left open
 
 - 4:5: כָּל הָעַמִּים is joined as "of the peoples"; BSB's "each of" merges "all" with אִישׁ "each", and `s` for כָּל would also be defensible.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 4:3 applied: "for" moved to "train", because the English verb takes it for the object מִלְחָמָה (rule 41).

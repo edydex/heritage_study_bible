@@ -37,3 +37,7 @@ All 22 verses checked against the draft from Berean's table. 222 of the 270 draf
 
 - 6:19, 6:20: the table's choice of the later מִכֹּל ("Two of every") is natural in English order; I followed rule 42's first-occurrence wording.
 - 6:21: אֵלֶיךָ and וְהָיָה are `s`; "as food" on לְאָכְלָה could also take וְהָיָה (it shall be for food).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 6:14 applied: OSHB reads this אֶת as the preposition (H854), so "in" links to it; the object-marker reason and `t in` are gone.

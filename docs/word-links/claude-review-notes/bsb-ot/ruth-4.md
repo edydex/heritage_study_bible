@@ -54,3 +54,8 @@ All 22 verses checked against the draft from Berean's table. 241 of the 288 draf
 - 4:11: "the elders" + "and" keeps the ו with its word although BSB moves "and" before "all the people".
 
 2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 4:1 applied: "to" moved to "went"; הַשַּׁעַר has no preposition (rule 41).
+- 4:1 applied: "of" moved to "had spoken" ("speak of"); אֲשֶׁר keeps "whom" (rule 41).

@@ -44,3 +44,12 @@ The chapter is reviewed as the tool presents it, in BSB numbering: BSB 1:18–21
 
 - 1:4 and 1:17: a peer may prefer "that" as `t` with לֵאמֹר `s`.
 - 1:3 and 1:21: the nouns BSB uses for pronouns could also be read as supplied (`t`).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:11 applied: יֹשֶׁבֶת is "at rest" and the copula "is" is `t` (rule 50).
+- 1:12 applied: "from" moved to "withhold mercy from", since אֶת is the object marker (rule 41).
+- 1:12 applied: "with" moved from אֲשֶׁר to "have been angry with" (rule 41).
+- 1:13 applied: "to" moved to "spoke … to", since אֶת is the object marker (rule 41).
+- 1:15 applied: קֹצֵף is "angry" and the copula "am" is `t` (rule 50).
+- 1:18 applied: עֵינַי, two words from וָאֶשָּׂא across אֶת, is `s`; "Then I looked up" stays on the verb (rule 49).

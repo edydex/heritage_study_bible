@@ -1605,7 +1605,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with a freshly plucked",
+              "text": "a freshly plucked",
               "occurrence": 0
             }
           ]
@@ -1704,7 +1704,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "with",
+          "occurrence": 0,
+          "reason": "Supplied: BSB joins the וְהִנֵּה clause to the dove's return (rule 14)."
+        }
+      ]
     },
     "8:12": {
       "sourceText": "וַיִּיָּ֣חֶל ע֔וֹד שִׁבְעַ֥ת יָמִ֖ים אֲחֵרִ֑ים וַיְשַׁלַּח֙ אֶת־הַיּוֹנָ֔ה וְלֹֽא־יָסְפָ֥ה שׁוּב־אֵלָ֖יו עֽוֹד׃",
@@ -2498,8 +2504,7 @@
         },
         {
           "sourceTokens": [
-            13,
-            14
+            13
           ],
           "targetPhrases": [
             {
@@ -2507,7 +2512,7 @@
               "occurrence": 0
             }
           ],
-          "note": "Written הוצא; read הַיְצֵא, which BSB renders; אִתָּךְ \"with you\" is folded into it."
+          "note": "Written הוצא; read הַיְצֵא, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2578,6 +2583,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            14
+          ],
+          "reason": "The repeated אִתָּךְ \"with you\" is stated once in BSB, at \"that are with you\" (rule 42)."
+        },
         {
           "tokens": [
             4,

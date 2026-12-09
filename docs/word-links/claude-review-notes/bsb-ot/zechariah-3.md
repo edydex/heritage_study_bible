@@ -36,3 +36,7 @@ All 10 verses checked against the draft from Berean's table. 121 of the 146 draf
 
 - 3:8: "who are" for הֵמָּה treats BSB's relative clause as the pronoun's rendering.
 - 3:9: the suffix of פִּתֻּחָהּ as "on it" is BSB's reading of "its engraving".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:4 applied: "with" moved to "clothe … with"; מַחֲלָצוֹת has no preposition (rules 41, 54).

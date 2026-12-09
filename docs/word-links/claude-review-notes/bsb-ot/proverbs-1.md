@@ -43,3 +43,7 @@ All 33 verses checked against the draft from Berean's table. 182 of the 229 draf
 
 - 1:23: "If" and "then" are `t`; BSB reads the verse as a condition that the Hebrew does not mark with a word.
 - 1:19: "whose" is `t` as a supplied possessive; it could also be read as BSB's way of rendering the cognate בֹּצֵעַ בָּצַע.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:12 declined: כְּיוֹרְדֵי is a construct participle, so "into" renders the construct relation and stays on בּוֹר (rule 4), as Psalms 28:1, 88:4, 143:7 link יוֹרְדֵי בוֹר.

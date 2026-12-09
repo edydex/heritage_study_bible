@@ -478,11 +478,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "am faint",
+              "text": "faint",
               "occurrence": 0
             }
           ],
-          "note": "חוֹלַת is a participle, so \"am\" goes with it."
+          "note": "The participle חוֹלַת is rendered as the adjective \"faint\" (rule 50)."
         },
         {
           "sourceTokens": [
@@ -508,7 +508,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "am",
+          "occurrence": 0,
+          "reason": "Supplied copula before the adjective (rule 50)."
+        }
+      ]
     },
     "2:6": {
       "sourceText": "שְׂמֹאלוֹ֙ תַּ֣חַת לְרֹאשִׁ֔י וִימִינ֖וֹ תְּחַבְּקֵֽנִי׃",

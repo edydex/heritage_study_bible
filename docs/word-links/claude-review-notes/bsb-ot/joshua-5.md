@@ -27,3 +27,7 @@ All 15 verses checked against the draft from Berean's table. 186 of the 237 draf
 - 5:6: אֲשֶׁר (to whom) keeps the table's "So", where BSB starts a new sentence.
 - 5:13: "Are" before "You" stays `t` (verbless question with הֲ; rule 37).
 - 5:15: מֵעַל רַגְלֶךָ (from your foot) and אֶל־יְהוֹשֻׁעַ (to Joshua) are `s`; BSB has no English for them.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 5:6 declined: זָבַת is a construct participle, so "with" renders the construct relation and stays on חָלָב (rule 4).

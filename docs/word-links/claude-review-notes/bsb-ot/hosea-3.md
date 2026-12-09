@@ -27,3 +27,7 @@ All 5 verses checked against the draft from Berean's table. 52 of the 71 draft l
 ## Doubts left open
 
 - 3:1: "offer" for וְאֹהֲבֵי ("lovers of") is BSB's interpretation, not a sense of the word; `t` for "offer" with וְאֹהֲבֵי carrying only "and" would also be defensible.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:1 adapted: "to" moved to "show love to" (rule 41); "by another" stays on רֵעַ, because אֲהֻבַת רֵעַ is a construct chain and "by" renders the construct link (rule 4).

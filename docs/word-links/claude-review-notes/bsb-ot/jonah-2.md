@@ -28,3 +28,7 @@ English verse numbers are used (BSB 2:1–10 = Hebrew 2:2–11).
 - 2:5: "my#0 life" on נֶפֶשׁ (no suffix) keeps a supplied "my"; left as English style.
 
 2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:3 applied: "into" moved to "For You cast me", because it is a motion verb with the bare destination מְצוּלָה (rule 41).

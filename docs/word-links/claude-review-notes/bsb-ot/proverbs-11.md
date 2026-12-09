@@ -38,3 +38,7 @@ All 31 verses checked against the draft from Berean's table. 171 of the 214 draf
 
 - 11:27: "evil" + "it" on רָעָה; "evil" could instead be read as naming the subject of תְבוֹאֶנּוּ (rule 36).
 - 11:2: the second "comes" could be read as echoing בָּא (rule 32); I took it as supplied, since the line has no verb.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 11:3 applied: the note now says the written ושדם is parsed as a noun and that BSB renders the qere יְשָׁדֵּם (rule 11).

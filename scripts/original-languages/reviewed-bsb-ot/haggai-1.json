@@ -63,20 +63,15 @@
         },
         {
           "sourceTokens": [
-            4,
-            8
+            4
           ],
           "targetPhrases": [
-            {
-              "text": "of",
-              "occurrence": 2
-            },
             {
               "text": "month",
               "occurrence": 0
             }
           ],
-          "note": "בַּחֹדֶשׁ … לַחֹדֶשׁ \"in the month … of the month\" are rendered once, \"of the sixth month\"."
+          "note": "BSB fuses בַּחֹדֶשׁ הַשִּׁשִּׁי \"in the sixth month\" with לַחֹדֶשׁ \"of the month\" and states \"month\" once (rule 42)."
         },
         {
           "sourceTokens": [
@@ -114,6 +109,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 2
+            }
+          ],
+          "note": "The ל of לַחֹדֶשׁ gives \"of\" (rule 16); its noun is stated once, on בַּחֹדֶשׁ."
         },
         {
           "sourceTokens": [
@@ -1104,10 +1111,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Go up",
+              "text": "Go up into",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "A motion verb with the bare destination הָהָר takes \"into\" (rule 41)."
         },
         {
           "sourceTokens": [
@@ -1115,7 +1123,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "into the hills",
+              "text": "the hills",
               "occurrence": 0
             }
           ]
@@ -1407,10 +1415,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "is busy",
+              "text": "busy",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The participle רָצִים \"running\" is rendered as the adjective \"busy\" (rule 50)."
         },
         {
           "sourceTokens": [
@@ -1451,6 +1460,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "Supplied copula before the adjective (rule 50)."
+        },
         {
           "text": "it amounted",
           "occurrence": 0,

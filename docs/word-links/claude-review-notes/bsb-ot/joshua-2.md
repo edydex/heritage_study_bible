@@ -39,3 +39,10 @@ All 24 verses checked against the draft from Berean's table. 272 of the 348 draf
 ## Doubts left open
 
 - 2:3: the second אֲשֶׁר could instead carry BSB's "and" (it opens the second relative clause); I left it `s` with "and" `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:3 applied: "the whole" stays on כָּל־ and הָאָרֶץ keeps "land" (rule 48).
+- 2:13 applied: "belong to them" renders the possessive לָהֶם, and אֲשֶׁר keeps "who" (rule 19); 6:23, 6:25 now match, as 7:15 already did.
+- 2:23 applied: "to" moved to "that had happened"; אוֹתָם keeps "them" (rule 41).
+- 2:24 applied: "the entire" stays on כָּל־ and הָאָרֶץ keeps "land" (rule 48).

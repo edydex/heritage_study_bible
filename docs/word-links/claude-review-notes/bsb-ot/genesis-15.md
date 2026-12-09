@@ -34,3 +34,7 @@ All 21 verses checked against the draft from Berean's table. 194 of the 226 draf
 ## Doubts left open
 
 - 15:9: rule 42 puts "three years old" on the first מְשֻׁלֶּשֶׁת, though BSB prints it after the third animal with "each".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 15:3 applied: the participle יוֹרֵשׁ is "heir"; "will be" is `t` (rule 50).

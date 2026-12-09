@@ -42,3 +42,9 @@ All 15 verses checked against the draft from Berean's table. 185 of the 217 draf
 
 - 1:9: "And what you brought" keeps "what" on וַהֲבֵאתֶם; it could be read as BSB's rendering of בּוֹ.
 - 1:1 and 1:15: joining the two חֹדֶשׁ words (1:1) and moving "of" to לַחֹדֶשׁ is a meaning call; a peer may prefer the table's "of the sixth".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:1 applied: בַּחֹדֶשׁ takes "month" and the ל of לַחֹדֶשׁ takes "of", no longer joined across other words (rules 16, 42).
+- 1:8 applied: "into" moved to "Go up", a motion verb with the bare destination הָהָר (rule 41).
+- 1:9 applied: רָצִים is the adjective "busy", and "is" before it is `t` (rule 50).

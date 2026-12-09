@@ -343,3 +343,22 @@ every reviewer handles these the same way.
     English verb itself takes ("clothe with", "delight in", "listen to").
     Chapters reviewed before this rule may still put an instrumental "with"
     on the verb.
+
+## Decisions from Codex's spot-check (2026-12-09)
+
+55. **Where an English preposition with no Hebrew preposition behind it
+    goes** (rules 4, 41, 54 together):
+    - **With the verb:** a motion verb's destination ("came to Bethlehem"); a
+      locative "in/on/at" before a bare noun ("dwell in Meshech", "roll in the
+      dust"); a preposition the English verb needs for a Hebrew direct object
+      ("listen to", "have compassion on", "punish … for", "fill/clothe/anoint
+      with").
+    - **On the noun:**
+      - a construct relation ("dressed in sackcloth", "who had come to the
+        gate", rule 4);
+      - an instrument or manner phrase ("with valor", rule 54);
+      - a passive agent "by X", where X is the Hebrew subject the BSB
+        recasts;
+      - a source "from" built on a bare noun ("restore … from captivity");
+      - a result phrase ("smashed to pieces").
+    Chapters registered before this rule may still differ.

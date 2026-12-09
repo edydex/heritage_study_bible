@@ -34,3 +34,7 @@ All 29 verses checked against the draft from Berean's table. 258 of the 312 draf
 
 - 9:5: BSB recasts the verse heavily; my split of the last clause (אָחִיו "his fellow", הָאָדָם "of … man") is by meaning, and "the life of" in the first clause is `t`.
 - 9:28, 9:29: the number is joined across the first שָׁנָה; the formula recurs in 11:10–26 and is handled the same way there.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 9:2 applied: the locative "on" moved to "crawls"; הָאֲדָמָה has no preposition (rule 41, lead's call on locatives).

@@ -34,3 +34,8 @@ All 22 verses checked against the draft from Berean's table. 205 of the 252 draf
 
 - 4:16 (and 5:12): פְּנֵי joined to the following noun ("the face of priests" → "The priests") is the adjacent carrier; the idiom "lift the face" also ties it to the verb, two words away.
 - 4:2: "worth … weight" for הַמְסֻלָּאִים (weighed against) is BSB's free rendering, kept.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 4:16 applied: פְּנֵי joins נָשָׂאוּ as "are shown … honor", since "lift the face" gives "honor" and neither word alone does; כֹהֲנִים alone is "The priests" (rule 49).
+- 4:5 applied: "in" moved to "huddle in", which the English verb needs for אַשְׁפַּתּוֹת, the direct object of חִבְּקוּ (rule 41).

@@ -39,3 +39,9 @@ All 23 verses checked against the draft from Berean's table. 259 of the 322 draf
 
 - 8:2: moving "with" from the adjective to the noun follows meaning but is close to a style choice; the peer may prefer the table.
 - 8:4: "with a staff" on מִשְׁעַנְתּוֹ and "great age" on יָמִים (where "great" renders רֹב) are kept from the table.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 8:5 applied: "with" moved to "will be filled with"; יְלָדִים has no preposition (rules 41, 54).
+- 8:12 applied: "To" moved to "I will give", since אֶת is the object marker (rule 41).
+- 8:15 applied: the second "to" moved to "do good to", as the note on אֶת already said (rule 41).

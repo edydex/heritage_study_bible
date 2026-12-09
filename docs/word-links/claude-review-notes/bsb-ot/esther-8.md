@@ -29,3 +29,8 @@ All 17 verses checked against the draft from Berean's table. 246 of the 298 draf
 
 - 8:9: BSB states "provinces" once for הַמְּדִינוֹת and the counted מְדִינָה; the second is joined with the number rather than linked to "provinces" a second time.
 - 8:7: "and he" on וְאֹתוֹ follows BSB's change to the passive "he was hanged".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 8:9 applied: "to" before "each province" and "every people" is the preposition of the supplied "writing", so it is `t` with it; the noun pairs have no preposition (rules 34, 41).
+- 8:11 declined: "these letters" names what אֲשֶׁר refers to, the documents of 8:10, so it stays on אֲשֶׁר (rule 36); a note now says so.

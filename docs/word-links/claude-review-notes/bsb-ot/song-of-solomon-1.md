@@ -26,3 +26,7 @@ All 17 verses checked against the draft from Berean's table. 119 of the 141 draf
 
 - 1:16: the second אַף (indeed) has no English; joining it to "our bed" follows rule 20, but `s` would also be defensible.
 - 1:4: "only" in "It is only right" and 1:11 "studded" in "studded with" (for עִם) are BSB's own colouring, kept with the table's rows.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:4 applied: "to" moved to "bring me to", the destination of the English verb; חֲדָרָיו has no preposition (rule 41).

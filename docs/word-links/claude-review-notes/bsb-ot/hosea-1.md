@@ -31,3 +31,9 @@ All 11 verses checked against the draft from Berean's table. 133 of the 159 draf
 - 1:7: אוֹשִׁיעֵם stays `s`; BSB does not repeat "I will save them" in the negative clause.
 - 1:10: לֹא = "cannot" is kept as the table has it; the modal is part of BSB's English negative.
 - Supplied names for verb subjects (1:3, 1:6, 1:8, 1:9) and the bracketed "This is" and "very" stay `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:4 applied: "to" moved to "I will put an end to"; מַמְלְכוּת is a bare object (rule 41).
+- 1:6 applied: "on" moved to "have compassion on"; אֶת is the object marker (rule 41).
+- 1:7 applied: "on" moved to "I will have compassion on"; וְאֶת־ is the object marker (rule 41).

@@ -56,3 +56,8 @@ All 26 verses checked against the draft from Berean's table. 260 of the 343 draf
 - 2:22: לִבּוֹ (of his heart) stays `s`; BSB's "striving" renders only רַעְיוֹן.
 
 2026-12-09 (lead): 2:24 is now variant place eccl-2-24 (the Septuagint "than to eat", which the BSB follows): שֶׁיֹּאכַל is `s` and "than to eat" `t` (rule 12).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:18 applied: "for" moved from שֶׁאֲנִי to "had toiled", which the English verb needs (rule 41).
+- 2:22 declined: "with which he labors" is a manner phrase of the toil and striving; it stays on שְׁהוּא (rule 54).

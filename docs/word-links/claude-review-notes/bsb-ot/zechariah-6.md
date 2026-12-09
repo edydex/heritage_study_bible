@@ -34,3 +34,7 @@ All 15 verses checked against the draft from Berean's table. 164 of the 183 draf
 
 - 6:2: "had" for the ב of בַּמֶּרְכָּבָה "in the chariot" follows the Ruth 2:1 pattern for a possessive preposition.
 - 6:12: the first לֵאמֹר as "that" (as 1:4 and 1:17) may be read as supplied.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 6:8 applied: "to" moved to "have given rest to", since אֶת is the object marker (rule 41).

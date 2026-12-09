@@ -26,3 +26,7 @@ The Hebrew Bible counts these six verses as Malachi 3:19–24; the tool presents
 ## Doubts left open
 
 - 4:1: BSB's "I" in "when I will set them ablaze" replaces the Hebrew subject "the coming day"; I made it `t` rather than link it to הַיּוֹם הַבָּא, which BSB renders separately.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 4:6 declined: "with a curse" is an instrument phrase for the bare noun חֵרֶם; it stays on the noun (rule 54).

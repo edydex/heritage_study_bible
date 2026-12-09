@@ -44,3 +44,7 @@ All 36 verses checked against the draft from Berean's table. 204 of the 247 draf
 ## Doubts left open
 
 - 8:14: "have" on the second לִי reads BSB's "I have insight and strength" as one clause; the table had "have insight" on בִינָה.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 8:24 declined: נִכְבַּדֵּי־ is a construct participle, so "with" renders the construct relation and stays on מָיִם (rule 4).

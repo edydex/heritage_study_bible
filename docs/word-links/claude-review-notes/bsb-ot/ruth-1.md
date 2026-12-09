@@ -59,3 +59,11 @@ All 22 verses checked against the draft from Berean's table. 233 of the 293 draf
 - 1:13: the second הֲלָהֵן joined with "Would you refrain" could also be `s` (BSB does not repeat "for them").
 
 2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:6 applied: "with" moved to "by providing" ("provide … with"); לָחֶם is the bare object, its ל part of the noun (rule 41).
+- 1:18 applied: "was" before "determined" is a supplied copula, `t`; the participle keeps "determined" (rule 50).
+- 1:19 applied: "to" moved to "they came"; בֵּית לָחֶם has no preposition or directional ה (rule 41).
+- 1:19 applied: "the whole" stays on כָּל־ and הָעִיר keeps "city" (rule 48).
+- 1:22 applied: "in" moved to "arrived"; בֵּית לֶחֶם has no preposition (rule 41).

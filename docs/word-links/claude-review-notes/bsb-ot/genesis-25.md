@@ -42,3 +42,7 @@ All 34 verses checked against the draft from Berean's table. 278 of the 342 draf
 
 - 25:27: אִישׁ … צַיִד is joined across יֹדֵעַ as "a … hunter"; a peer may prefer אִישׁ alone on "a".
 - 25:7, 25:17: "lived" stays on חַיֵּי, as the table has it, and 25:7 אֲשֶׁר־חָי "which he lived" is `s`; the verb חָי could equally carry "lived".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 25:28 applied: "for" moved to "had a taste" on בְּפִיו, since "had a taste for" takes it (rule 41); צַיִד is "wild game".

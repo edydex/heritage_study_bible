@@ -936,8 +936,7 @@
         },
         {
           "sourceTokens": [
-            5,
-            9
+            5
           ],
           "targetPhrases": [
             {
@@ -945,7 +944,7 @@
               "occurrence": 0
             }
           ],
-          "note": "BSB has one \"over\" for מֵעַל \"above\" and עַל־ \"over\"."
+          "note": "BSB has one \"over\" for מֵעַל \"above\" and עַל־ \"over\"; the first takes it (rule 42)."
         },
         {
           "sourceTokens": [
@@ -1080,6 +1079,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            9
+          ],
+          "reason": "BSB states \"over\" once, on מֵעַל (rule 42)."
+        },
         {
           "tokens": [
             12
@@ -2006,16 +2011,26 @@
         },
         {
           "sourceTokens": [
-            18,
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "from",
+              "occurrence": 0
+            }
+          ],
+          "note": "בֵּין … לְ \"between … and\" is rendered \"from\"; בֵּין takes it (rule 46)."
+        },
+        {
+          "sourceTokens": [
             20
           ],
           "targetPhrases": [
             {
-              "text": "from their left",
+              "text": "their left",
               "occurrence": 0
             }
-          ],
-          "note": "בֵּין … לְ \"between … and\" gives \"from\"."
+          ]
         },
         {
           "sourceTokens": [

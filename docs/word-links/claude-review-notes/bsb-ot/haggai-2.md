@@ -49,3 +49,10 @@ All 23 verses checked against the draft from Berean's table. 275 of the 323 draf
 - 2:16: פּוּרָה may be the measure BSB calls "baths"; I kept the table's `s`/`t` rather than invent a link.
 - 2:16: "expecting" for אֶל and 2:19 "yet" for וְעַד are loose but kept from the table; no better carrier exists.
 - 2:20: "that day" might be read as part of BSB's date phrase; I made it `t` as supplied.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:3 declined: the BSB recasts the subject אַתֶּם as "to you" after "look"; like a passive agent, it keeps "to" (rule 54 by analogy).
+- 2:7 declined: BSB turns the subject חֶמְדַּת into the accompaniment phrase "with … treasures", not a preposition "come" takes; it stays on the noun (rule 54 by analogy).
+- 2:7 applied: "with" moved to "I will fill", because "fill with" takes it (rule 41).
+- 2:11 applied: "for" moved to "Ask", because "ask … for" takes it for the bare object תּוֹרָה (rule 41).

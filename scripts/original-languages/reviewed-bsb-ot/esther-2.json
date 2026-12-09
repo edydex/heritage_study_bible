@@ -1740,7 +1740,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with beauty treatments",
+              "text": "beauty treatments",
               "occurrence": 0
             }
           ]
@@ -1775,8 +1775,13 @@
             {
               "text": "provided",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"provide … with\" takes \"with\" for the objects תַּמְרוּקֶיהָ and מָנוֹתֶהָ (rule 41)."
         },
         {
           "sourceTokens": [
@@ -2180,22 +2185,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "to learn",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "about",
+              "text": "to learn about",
               "occurrence": 0
             }
           ],
-          "note": "The object marker is rendered \"about\" after \"learn\"."
+          "note": "\"learn about\" takes \"about\" for the object שְׁלוֹם (rule 41)."
         },
         {
           "sourceTokens": [
@@ -2253,7 +2247,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            10
+          ],
+          "reason": "The object marker has no English counterpart."
+        }
+      ],
       "unmappedTarget": []
     },
     "2:12": {

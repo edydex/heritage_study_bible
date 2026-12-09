@@ -30,3 +30,7 @@ All 14 verses checked against the draft from Berean's table. 174 of the 231 draf
 
 - 5:8: "Then" is linked to the ו of וּמָחָר although BSB moves "tomorrow" into the invitation; a peer may prefer "Then" `t`.
 - 5:3: "What is it?" for מַה־לָּךְ (what to you?) is linked as "What" + "it"; the idiom could instead be one group with "is" inside it.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 5:9 applied: "with" moved to "was filled"; חֵמָה has no preposition (rule 41), as 3:5.

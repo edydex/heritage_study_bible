@@ -44,3 +44,16 @@ All 32 verses checked against the draft from Berean's table. 376 of the 419 draf
 - 2:2: the two joined groups for וְאַחֲרָיו … וָדוֹר follow meaning, not single words.
 - 2:17: "among the nations" on גּוֹיִם is kept; "among" might render בָּם.
 - 2:20: "He has done great things" may refer to the northern army; the links do not depend on it.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:5 declined: עֱרוּךְ מִלְחָמָה is a construct chain, and "for" renders the construct link on the second noun (rule 4).
+- 2:7 applied: "from" moved to "swerving from"; אֹרְחוֹתָם is the verb's bare object (rule 41).
+- 2:11 declined: לִפְנֵי is ל with the construct פְּנֵי, so "of" stays on the next noun (rule 4), as most reviewed chapters link "in the presence of".
+- 2:13 declined: וְרַב־חֶסֶד is a construct chain, and "in" renders the construct link on the second noun (rule 4).
+- 2:16 declined: יֹנְקֵי שָׁדָיִם is a construct chain, and "at" renders the construct link on the second noun (rule 4).
+- 2:17 declined: מְשָׁרְתֵי יְהוָה is a construct chain, and "before" renders the construct link on the second noun (rule 4), as in 1:9.
+- 2:19 applied: "by" moved to "be satisfied", the English verb that takes it for its object אֹתוֹ, which keeps "them" (rule 41).
+- 2:20 applied: the `s` reason for the second אֶת now names the preposition "with" (OSHB 854), not the object marker.
+- 2:24 applied: "with" moved to "will overflow with", as "be full of" already is; תִּירוֹשׁ has no preposition (rule 41).
+- 2:25 applied: "for" moved to "I will repay … for"; הַשָּׁנִים follows the object marker (rule 41).

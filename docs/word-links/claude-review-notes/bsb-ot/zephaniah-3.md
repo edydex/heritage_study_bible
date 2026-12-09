@@ -38,3 +38,9 @@ All 20 verses checked against the draft from Berean's table. 222 of the 268 draf
 - 3:17: "you" after "He will quiet" stays `t` (bracketed by Berean).
 - 3:18: עָלֶיהָ "upon her" stays `s`.
 - 3:19: וְשַׂמְתִּים "I will appoint them" and בָּשְׁתָּם "their shame" keep the table's "I will appoint" and "for the disgraced"; BSB recasts the clause.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:7 applied: "for" moved from אֲשֶׁר to "I punished", because "punish … for" takes it (rule 41).
+- 3:11 declined: "by which" names the means of transgressing, an instrument phrase; it stays on אֲשֶׁר (rule 54).
+- 3:19 declined: "for the disgraced" is a beneficiary phrase the BSB builds on בָּשְׁתָּם, not a preposition "appoint" takes; it stays on the noun (rule 54 by analogy).

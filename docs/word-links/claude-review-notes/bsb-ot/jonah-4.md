@@ -48,3 +48,9 @@ Hebrew words newly linked: 15; newly unlinked: 1. English moved off a link to `t
 - 4:5: מִן־ ("from") is joined to "the city"; it could equally sit with "left".
 
 2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 4:2 declined: וְרַב־חֶסֶד is a construct chain, and "in" stays on the second noun (rule 4), like "to anger" in אֶרֶךְ אַפַּיִם.
+- 4:6 adapted: מֵעַל and עַל־ are no longer joined across other words; the first takes "over" and the second is `s` (rule 42), not the reverse.
+- 4:11 applied: בֵּין־ takes "from" and לִשְׂמֹאלוֹ "their left", no longer joined across יְמִינוֹ (rule 46).

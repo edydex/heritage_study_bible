@@ -48,3 +48,7 @@ All 32 verses checked against the draft from Berean's table. 286 of the 374 draf
 
 - 32:7: "In great" on מְאֹד keeps the BSB's preposition with the adverb.
 - 32:12: לֹא joined with "to count" in "too numerous to count" is a judgment; אֲשֶׁר stays `s`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 32:11 applied: יָרֵא is the adjective "afraid" (OSHB H3373), so "am" is `t` (rules 14, 29).

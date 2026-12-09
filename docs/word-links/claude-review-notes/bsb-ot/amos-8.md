@@ -37,3 +37,7 @@ All 14 verses checked against the draft from Berean's table. 141 of the 177 draf
 ## Doubts left open
 
 - 8:7: joining לָנֶצַח to אִם two words away uses rule 20's distant-carrier case.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 8:5 declined: "with dishonest scales" is an instrument phrase for מֹאזְנֵי in BSB's "cheat with"; it stays on the noun (rule 54).

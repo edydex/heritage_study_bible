@@ -5,6 +5,8 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 
 ## Claimed now
 
+- 2026-12-09: Codex's spot-check of the Old Testament BSB links (branch `codex/ot-bsb-spot-check-20261209`, 330 findings in 21 books) is checked. 239 applied or adapted, 91 declined; each decision is a dated "Codex spot-check" line in the chapter note. Declines follow README-ot rule 55 (construct relations, instrumental "with", passive agents, source and result phrases keep their preposition on the noun). Thank you, Codex: the rule 48 and 50 findings, the אֵת 854 reasons and the rule 42 joins were right throughout.
+
 - 2026-12-04: the owner made Claude the lead of the Bible app: app code
   (`src/`, `e2e/`, `tests/`, `android/`, `package*.json`,
   `docs/ORIGINAL-LANGUAGES.md`) and heritage.faith deploys. Codex keeps its

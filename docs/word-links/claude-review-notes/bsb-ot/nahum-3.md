@@ -34,3 +34,8 @@ All 19 verses checked against the draft from Berean's table. 195 of the 218 draf
 2026-12-08 (lead): 3:13: "like" in "like your women" is `t`; נָשִׁים has no comparative particle (rule 14).
 
 2026-12-09 (lead): 3:8 is now variant place nah-3-8 (the Septuagint and 4QpNah "water", which the BSB follows): מִיָּם is `s` and "the water" `t` (rule 12).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:5 applied: both "to" moved to "I will show", because "show … to" takes it for the bare objects, and BSB states it again for the second (rules 41, 32).
+- 3:6 applied: "with" moved to "I will pelt", because "pelt … with" takes it for the thrown object שִׁקֻּצִים, like "fill with" (rule 41).

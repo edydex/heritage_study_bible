@@ -50,3 +50,8 @@ All 18 verses checked against the draft from Berean's table. 199 of the 255 draf
 
 - 3:5: linking וּבְעֹשְׁקֵי to two separate English phrases follows rule 32; a peer may prefer `t` for BSB's second "and against those who defraud".
 - 3:17: עַל after יַחְמֹל is now `s`; the table's "own" on it was plainly misplaced, and "own" belongs to BSB's rendering of בְּנוֹ.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:1 applied: "in" moved from אֲשֶׁר to "delight", because "delight in" takes it (rule 41).
+- 3:5 declined: וּמַטֵּי־גֵר is a construct chain, and "to" renders the construct link on the second noun (rule 4), like "of the widowed" in the same verse.

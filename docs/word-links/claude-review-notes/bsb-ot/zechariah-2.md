@@ -36,3 +36,7 @@ The chapter is reviewed as the tool presents it, in BSB numbering: BSB 2:1–13 
 
 - 2:1: "with" for the circumstantial ו of וּבְיָדוֹ could also be read as BSB's own connective.
 - 2:4: פְּרָזוֹת "unwalled settlements" as "a city without walls" groups BSB's noun with the adjective; the table had "a city" on the verb.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:7 applied: "with" moved to "you who dwell with"; בַּת has no preposition, and יוֹשֶׁבֶת, with a disjunctive tifha, is not in construct with it (rule 41).

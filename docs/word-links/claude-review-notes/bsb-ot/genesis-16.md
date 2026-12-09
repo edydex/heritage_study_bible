@@ -30,3 +30,7 @@ All 16 verses checked against the draft from Berean's table. 157 of the 195 draf
 ## Doubts left open
 
 - 16:10: וְלֹא keeps only "so that"; its negation is carried by BSB's "too … to".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 16:1 applied: "children" joins "had borne" on יָלְדָה, "bear children" (rule 40).

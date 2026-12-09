@@ -47,3 +47,10 @@ All 31 verses checked against the draft from Berean's table. 263 of the 351 draf
 - 34:7: "were filled with" for מְאֹד follows the table; it could also be read as part of "grief".
 - 34:13: "But" is placed on וַיַּעֲנוּ, the ו of the main clause, although BSB prints it at the head of the fronted "because" clause.
 - 34:23: "Will … become" on הֵם applies rule 35 to a question; rule 37 alone would make "Will" and "become" `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 34:2 applied: "with" moved to "lay"; אֹתָהּ is the object marker (OSHB H853) and keeps "her" (rules 7, 41).
+- 34:9 applied: "with" moved to "Intermarry"; אֹתָנוּ keeps "us" (rules 7, 41).
+- 34:24 declined: the "of" in "went out of" renders the construct relation of יֹצְאֵי with שַׁעַר; it stays on the noun (rule 4).
+- 34:30 applied: "upon" moved to "brought trouble"; אֹתִי keeps "me" (rules 7, 41).

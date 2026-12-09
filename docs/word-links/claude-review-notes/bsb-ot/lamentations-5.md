@@ -27,3 +27,10 @@ All 22 verses checked against the draft from Berean's table. 109 of the 133 draf
 ## Doubts left open
 
 - 5:4: "We" restated with שָׁתִינוּ follows rule 32; it could also stay `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 5:6 applied: "to" moved to "We submitted to"; מִצְרַיִם has no preposition (rule 41).
+- 5:13 applied: "at" moved to "toil at", which the English verb needs for טְחוֹן, the direct object of נָשָׂאוּ (rule 41).
+- 5:18 declined: the agent "by" marks the role of שׁוּעָלִים in BSB's passive, as an instrument "with" does; it stays on the noun (rule 54).
+- 5:12 note updated: פְּנֵי stays with זְקֵנִים because נֶהְדָּרוּ alone gives "respect", unlike נָשָׂאוּ in 4:16.

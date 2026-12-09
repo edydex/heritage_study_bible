@@ -38,3 +38,9 @@ All 14 verses checked against the draft from Berean's table. 133 of the 167 draf
 - 6:13: לָנוּ = "own" is a reading of the reflexive "for ourselves"; `s` would also fit.
 
 2026-12-08 (lead, README-ot rules 36–37): 6:10: "the bodies" joins מְסָרְפוֹ, whose suffix it names (rule 36).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 6:2 applied: each "to" moved to its motion verb ("Cross over to", "go … to", "go down to"); the three place names are bare destinations (rule 41).
+- 6:6 applied: "with" moved to "anoint … with", which takes it like "clothe with"; וְרֵאשִׁית is a bare object (rule 41).
+- 6:11 declined: "to pieces" and "to rubble" are result phrases for the bare nouns רְסִיסִים and בְּקִעִים, not prepositions "smashed" itself takes; they stay on the nouns.
