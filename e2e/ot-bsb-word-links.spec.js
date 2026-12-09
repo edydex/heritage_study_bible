@@ -98,7 +98,7 @@ test('Ezekiel 4 (draft): a folded table row lights both Hebrew words and its BSB
 })
 
 test('Psalm 23: the Hebrew title words stay unlinked while the body is linked', async ({ page }, testInfo) => {
-  await compare(page, 'psalms', 23)
+  await compare(page, 'psalms', 23, true)
   await expect(words(page, 'ORIGINAL', 23, 1, HEBREW.psalm)).toHaveAttribute('data-word-paired', 'false')
   const shepherd = words(page, 'ORIGINAL', 23, 1, HEBREW.myShepherd)
   await shepherd.click()
