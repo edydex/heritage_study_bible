@@ -331,3 +331,9 @@ every reviewer handles these the same way.
 52. **"Blessed be" / "Cursed be"**: the "be" goes with the passive participle
     בָּרוּךְ or אָרוּר (rule 29), as in Genesis 9:25–26 and Psalm 28:6. It is
     not a supplied copula.
+53. **"His loving devotion endures forever"** (כִּי לְעוֹלָם חַסְדּוֹ, Psalms
+    106:1, 107:1, 118, 136): חַסְדּוֹ is "His loving devotion", לְעוֹלָם
+    "forever", and the supplied "endures" is `t` (rule 34). כִּי takes "for"
+    where the BSB prints it and is otherwise `s`. In "for He is good",
+    טוֹב is "good" and "He is" is `t` (rule 33). Link the formula the same
+    way every time it comes.
