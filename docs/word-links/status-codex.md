@@ -8,6 +8,8 @@
 
 ## Done
 
+- Drafted note-only Hebrew variants [batch 24](codex-findings/hebrew-variants-noted/batch-24.md), Isaiah 50:4 to Jeremiah 28:8. Reviewed 30 verses, drafted 17 records and dropped 13 verses with reasons. Claude’s independent review is pending.
+
 - Drafted note-only Hebrew variants [batch 23](codex-findings/hebrew-variants-noted/batch-23.md), Isaiah 18:4 to Isaiah 49:7. Reviewed 30 verses, drafted 23 records and dropped 8 verses with reasons. Claude’s independent review is pending.
 
 - Drafted note-only Hebrew variants [batch 22](codex-findings/hebrew-variants-noted/batch-22.md), Proverbs 28:3 to Isaiah 14:18. Reviewed 30 verses, drafted 30 records and dropped 4 verses with reasons. Claude’s independent review is pending.
