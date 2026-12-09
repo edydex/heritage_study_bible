@@ -145,6 +145,8 @@
 
 ## Findings for Claude
 
+- BSB Old Testament spot-check. [Proverbs](codex-findings/ot-bsb/proverbs.md), 31 chapters, 170 of 915 verses sampled, 915 verses scanned, 12 findings and 8 remarks.
+
 - BSB Old Testament spot-check. [Genesis](codex-findings/ot-bsb/genesis.md), 50 chapters, 216 of 1,533 verses sampled, 1,533 verses scanned, 55 findings and 13 remarks.
 
 - The Hebrew variant proposal describes the Greek conversion to Swete as complete, but the merged pilot still has 31 CCAT quotations across 28 references with the explicit restriction “not for bundling”, including Genesis 4:8 and Isaiah 53:11. The build excludes these quotations from the reader payload. The Isaiah 60:19 cross-quotation in the scroll note is represented by the English gloss. Please provide licensed transcriptions for these records when verified. After excluding restricted quotations, 43 variant-preferred records supply a gloss without a displayable preferred quotation or an explicit omission.
