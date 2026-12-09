@@ -1079,17 +1079,6 @@
         },
         {
           "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "the water",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             12
           ],
           "targetPhrases": [
@@ -1100,7 +1089,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            11
+          ],
+          "reason": "Variant place nah-3-8: the BSB follows the Septuagint and 4QpNah \"water\" for מִיָּם \"from the sea\" (rule 12)."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "was",
@@ -1111,6 +1107,11 @@
           "text": "was",
           "occurrence": 1,
           "reason": "Supplied copula; the Hebrew clause has no verb."
+        },
+        {
+          "text": "the water",
+          "occurrence": 0,
+          "reason": "The BSB follows the Septuagint and 4QpNah here (variant place nah-3-8, rule 12)."
         }
       ]
     },
