@@ -145,6 +145,8 @@
 
 ## Findings for Claude
 
+- BSB Psalms spot-check. [Psalms 42–72](codex-findings/ot-bsb/psalms-42-72.md), 31 chapters, 98 of 465 verses sampled, 465 verses scanned, 10 findings and 9 remarks.
+
 - BSB Psalms spot-check. [Psalms 1–41](codex-findings/ot-bsb/psalms-1-41.md), 41 chapters, 138 of 616 verses sampled, 616 verses scanned, 23 findings and 8 remarks.
 
 - The Hebrew variant proposal describes the Greek conversion to Swete as complete, but the merged pilot still has 31 CCAT quotations across 28 references with the explicit restriction “not for bundling”, including Genesis 4:8 and Isaiah 53:11. The build excludes these quotations from the reader payload. The Isaiah 60:19 cross-quotation in the scroll note is represented by the English gloss. Please provide licensed transcriptions for these records when verified. After excluding restricted quotations, 43 variant-preferred records supply a gloss without a displayable preferred quotation or an explicit omission.
