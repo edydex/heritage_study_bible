@@ -305,3 +305,10 @@ every reviewer handles these the same way.
     whole earth", Genesis 11:1) stays on כָּל: the English article belongs to
     "whole", and the noun's ה has no English of its own (rule 16 does not
     move it).
+49. **A distant folded word (rule 20) after rule 47.** Join a word to a
+    carrier further away only where the English renders the two together and
+    neither alone: וַיִּשָּׂא … קֹלוֹ "aloud" (Genesis 27:38), מַיִם across הָיָה
+    in "floodwaters" (7:6). Where the verb's English already renders it and
+    the far word only adds what English leaves unsaid, the far word is `s`
+    with a note: שֵׁם with "named" (rule 47), a cognate noun (פָּרֶץ with
+    "broken out", 38:29), מֵעָלֶיהָ with "removed" (38:14).
