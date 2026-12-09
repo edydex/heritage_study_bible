@@ -8,6 +8,8 @@
 
 ## Done
 
+- Drafted note-only Hebrew variants [batch 28](codex-findings/hebrew-variants-noted/batch-28.md), Ezekiel 46:14 to Hosea 2:16. Reviewed 30 verses, drafted 21 records and dropped 12 verses with reasons. Claude’s independent review is pending.
+
 - Drafted note-only Hebrew variants [batch 27](codex-findings/hebrew-variants-noted/batch-27.md), Ezekiel 7:11 to Ezekiel 46:13. Reviewed 30 verses, drafted 22 records and dropped 9 verses with reasons. Claude’s independent review is pending.
 
 - Drafted note-only Hebrew variants [batch 26](codex-findings/hebrew-variants-noted/batch-26.md), Lamentations 2:10 to Ezekiel 7:7. Reviewed 30 verses, drafted 23 records and dropped 9 verses with reasons. Claude’s independent review is pending.
