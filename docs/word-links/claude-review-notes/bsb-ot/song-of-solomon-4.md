@@ -32,3 +32,7 @@ All 16 verses checked against the draft from Berean's table. 144 of the 176 draf
 
 - 4:16: "spread" alone on יִזְּלוּ with "the fragrance of" `t` follows rule 34; the table's "spread the fragrance" could be read as a paraphrase of the one verb.
 - 4:13: עִם = "and" before "nard" is kept; BSB rearranges "henna with nard" as "with henna and nard".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 4:1 declined: מֵהַר takes "Mount" and גִּלְעָד "Gilead"; each word has its own English, as for other "Mount" names in reviewed chapters (rules 4, 18).

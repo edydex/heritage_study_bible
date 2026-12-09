@@ -652,10 +652,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and dressed",
+              "text": "and dressed in",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"dress in\" takes \"in\" for the object שַׂקִּים, like \"clothe with\" (rule 41)."
         },
         {
           "sourceTokens": [
@@ -663,7 +664,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in sackcloth",
+              "text": "sackcloth",
               "occurrence": 0
             }
           ]
@@ -812,8 +813,13 @@
             {
               "text": "covered",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"cover with\" takes \"with\" for the object שַׂק (rule 41)."
         },
         {
           "sourceTokens": [
@@ -821,7 +827,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with sackcloth",
+              "text": "sackcloth",
               "occurrence": 0
             }
           ]
@@ -1009,16 +1015,14 @@
         },
         {
           "sourceTokens": [
-            14,
-            17
+            14
           ],
           "targetPhrases": [
             {
               "text": "must not",
               "occurrence": 0
             }
-          ],
-          "note": "The two prohibitions אַל … אַל share \"must not\"."
+          ]
         },
         {
           "sourceTokens": [
@@ -1037,19 +1041,35 @@
         },
         {
           "sourceTokens": [
-            16,
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "or",
+              "occurrence": 2
+            }
+          ],
+          "note": "\"or\" renders the ו; BSB leaves the noun מַיִם \"water\" unexpressed."
+        },
+        {
+          "sourceTokens": [
             18
           ],
           "targetPhrases": [
             {
-              "text": "or drink",
+              "text": "drink",
               "occurrence": 0
             }
-          ],
-          "note": "וּמַיִם … יִשְׁתּוּ \"and water … drink\" gives \"or drink\"."
+          ]
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            17
+          ],
+          "reason": "BSB states \"must not\" once, on the first אַל (rule 42)."
+        },
         {
           "tokens": [
             6
@@ -1077,10 +1097,11 @@
               "occurrence": 0
             },
             {
-              "text": "be covered",
+              "text": "be covered with",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"cover with\" takes \"with\" for the bare noun שַׂקִּים (rule 41)."
         },
         {
           "sourceTokens": [
@@ -1088,7 +1109,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with sackcloth",
+              "text": "sackcloth",
               "occurrence": 0
             }
           ]

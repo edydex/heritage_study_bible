@@ -35,3 +35,7 @@ All 16 verses checked against the draft from Berean's table. 170 of the 201 draf
 
 - 1:7: אֶתְנַן `s` follows BSB's shortened "on a prostitute"; joining it to זוֹנָה would also be defensible.
 - 1:9 and 1:12: "even" is treated as English emphasis; the first "even" could instead be linked to עַד.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:10 applied: "in" moved to "Roll", because a locative "in" before a bare noun with no ב goes with the verb (rule 41).

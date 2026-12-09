@@ -39,3 +39,7 @@ All 31 verses checked against the draft from Berean's table. 164 of the 211 draf
 
 - 31:4: "to crave" fits neither the written או "or" nor the read אֵי "where" word for word; it is kept on the word as BSB's rendering of the line, and a peer may prefer `s` and `t`.
 - 31:17: "shows that" is joined to the verb as BSB's paraphrase of "she strengthens"; it could also be `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 31:1 applied: the ל belongs to the name לְמוּאֵל, so the note now says "of" renders the construct relation with דִּבְרֵי (rule 4).

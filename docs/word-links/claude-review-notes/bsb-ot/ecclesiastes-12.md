@@ -35,3 +35,7 @@ All 14 verses checked against the draft from Berean's table. 145 of the 175 draf
 
 - 12:5: "when" on גַּם "also" is kept from the table; it could be `t` with גַּם `s`.
 - 12:12: "to" is `t` as supplied by BSB's reordering; it could also be kept with עֲשׂוֹת.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 12:1 applied: "of" moved from אֲשֶׁר to "you will say", as in "speak of" (rule 41).

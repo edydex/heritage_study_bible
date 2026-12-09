@@ -37,3 +37,8 @@ All 22 verses checked against the draft from Berean's table. 314 of the 366 draf
 
 - 2:1: splitting "the cloud" from בְּאַפּוֹ onto יָעִיב follows the verb's meaning; a peer may prefer the table's grouping.
 - 2:6: "like a garden booth" stays on כַּגַּן, though "booth" may echo שֻׂכּוֹ.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:1 declined: "with" stays on בְּאַפּוֹ, whose ב carries it; only "the cloud" comes from יָעִיב (rules 16, 41).
+- 2:1 applied: "to" moved to "He has cast … to", the destination of the verb; אֶרֶץ has no preposition (rule 41).

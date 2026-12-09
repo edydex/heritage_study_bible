@@ -31,3 +31,7 @@ All 18 verses checked against the draft from Berean's table. 196 of the 250 draf
 
 - 20:13: אֲשֶׁר = "how" could also be `s` with "how" `t`.
 - 20:2: "had … brought" for "sent … and took" splits a paraphrase across two verbs.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 20:3 applied: the participle מֵת is "as good as dead" and בְּעֻלַת בָּעַל "a married woman"; "are" and "is" are `t` (rules 35, 50).

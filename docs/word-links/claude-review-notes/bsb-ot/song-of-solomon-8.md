@@ -29,3 +29,7 @@ All 14 verses checked against the draft from Berean's table. 133 of the 158 draf
 
 - 8:8: "yet grown" `t` follows rule 34; the table's "are not yet grown" on אֵין could be read as BSB's paraphrase of "she has no breasts".
 - 8:7: לוֹ = "his" follows BSB's turn of "they would scorn him" into "his offer would be scorned".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 8:9 applied: "with" moved to "will enclose … with"; לוּחַ has no preposition (rule 41).

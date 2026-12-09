@@ -46,3 +46,7 @@ The Hebrew counts BSB 5:1 as 4:17 and BSB 5:2–20 as 5:1–19. The review tool 
 - 5:18: written חיו, read חַיָּיו (his life); BSB has "of life".
 - 5:18: הוּא keeps "this" and "is" is `t` (rule 35).
 - 5:18: "Here is" renders הִנֵּה as a presentative, so its "is" is not a supplied copula.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 5:10 applied: both "by"s move to the restated "is … satisfied by"; כֶּסֶף and תְבוּאָה are objects of יִשְׂבַּע, not subjects, so the passive-agent decline does not apply (rules 32, 41).

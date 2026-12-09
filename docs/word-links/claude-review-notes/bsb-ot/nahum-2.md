@@ -32,3 +32,8 @@ All 13 verses checked against the draft from Berean's table. 113 of the 142 draf
 - 2:3: "are dressed in scarlet" keeps "are" on the passive participle מְתֻלָּעִים; only "are red", an adjective, loses it.
 - 2:4: "they rush around" + "the plazas" is kept; "around" may render either the verb or the ב of בָּרְחֹבוֹת.
 - 2:13: רִכְבָּהּ "her chariots" stays on "your chariots", with a note on the change of person.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:5 applied: "to" moved to "They race", a motion verb with the bare destination חוֹמָתָהּ (rule 41).
+- 2:12 applied: both "with" moved to "It filled", because "fill with" takes it, and BSB states it again for the second object (rules 41, 32).

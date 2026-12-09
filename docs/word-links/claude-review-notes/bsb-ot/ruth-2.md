@@ -52,3 +52,10 @@ All 23 verses checked against the draft from Berean's table. 285 of the 337 draf
 - 2:21 and rule 9: לִי is marked untranslated in the table; I linked it because the table's "my young men" otherwise over-claims.
 
 2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:2 applied: "into" moved to "let me go"; הַשָּׂדֶה has no preposition, and 2:18 already links "went into" this way (rule 41).
+- 2:3 applied: "to" moved to "to come"; חֶלְקַת is the bare accusative (rule 41).
+- 2:11 declined: כֹּל is the Hebrew subject of הֻגַּד, which BSB recasts as the complement of "aware of"; the preposition stays on the noun, as for a recast passive agent (rule 54 by analogy).
+- 2:23 applied: the two קְצִיר are no longer joined across other words; the first takes "harvests" and וּקְצִיר keeps its "and" (rule 42).

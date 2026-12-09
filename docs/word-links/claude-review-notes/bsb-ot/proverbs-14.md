@@ -42,3 +42,9 @@ All 35 verses checked against the draft from Berean's table. 198 of the 244 draf
 
 - 14:3: "to his back" may reflect a reading גֵּוָה "back" for גַּאֲוָה; since "proud" already renders גַּאֲוָה, I left it `t`.
 - 14:16: the "is" before the two participles is `t`, as 11:15; BSB also gives them in the other order.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 14:2 applied: "is" before "devious" is a supplied copula, `t` (rule 50).
+- 14:7 declined: "from his speech" is a source phrase the BSB builds on the bare object שִׂפְתֵי, not a preposition the verb "gain" takes; it stays on the noun (rule 54 by analogy).
+- 14:31 applied: "is" before "kind" is a supplied copula, `t`; "kind to" stays on the participle (rules 41, 50).

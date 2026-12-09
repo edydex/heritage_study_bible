@@ -36,3 +36,9 @@ All 15 verses checked against the draft from Berean's table. 208 of the 231 draf
 - 9:10: linking "all" in "all those who say" back to כֹּל treats an appositive as a word stated again (rule 32); `t` would also be defensible.
 
 2026-12-08 (lead, README-ot rules 36–37): 9:7: "Are" is `t` and הֲלוֹא keeps "not" (rule 37).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 9:2 applied: "to" moved to "climb up to", a motion verb with the bare destination הַשָּׁמַיִם (rule 41).
+- 9:13 adapted: both "with" go to the verbs "drip with" and "flow with" (rule 41); "which" stays with "all" on וְכָל־ as BSB's rendering of its ו (rule 15), not on עָסִיס as suggested.
+- 9:14 declined: "from captivity" is a source phrase the BSB builds on the object שְׁבוּת, not a preposition "restore" takes; it stays on the noun (rule 54 by analogy), as in Hosea 6:11.

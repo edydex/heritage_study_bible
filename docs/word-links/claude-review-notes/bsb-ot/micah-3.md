@@ -31,3 +31,7 @@ All 12 verses checked against the draft from Berean's table. 126 of the 156 draf
 - 3:3: וַאֲשֶׁר stays `s`: BSB starts a new sentence with "You eat".
 - 3:6: the second לָכֶם stays `s`; BSB does not repeat "for you".
 - 3:9: "that is" in "all that is right" stays `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:8 applied: both instances of "with" moved to "I am filled", because "fill with" takes "with" (rule 41), and BSB states it again before "justice" (rule 32).

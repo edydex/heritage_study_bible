@@ -52,3 +52,11 @@ All 38 verses checked against the draft from Berean's table. 384 of the 489 draf
 
 - 19:23: "by the time" on וְלוֹט reads BSB's subordinate clause as the rendering of that ו; it could instead be `t` with "And".
 - 19:13: "against … people" for the suffix of צַעֲקָתָם follows rules 24 and 36; a peer may prefer the bracketed words `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 19:5 applied: "with" moved to "have relations", as "slept with" in 19:8; אֹתָם keeps "them" (rules 7, 41).
+- 19:32 applied: "with" moved to "get … drunk", the English verb's preposition for the second object יַיִן, like "fill with" (rule 41).
+- 19:33 applied: "with" moved to "got … drunk", as in 19:32 (rule 41).
+- 19:34 applied: "with" moved to "get him drunk", as in 19:32 (rule 41).
+- 19:35 applied: "with" moved to "got … drunk", as in 19:32 (rule 41).

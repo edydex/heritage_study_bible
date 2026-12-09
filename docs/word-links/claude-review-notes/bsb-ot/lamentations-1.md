@@ -39,3 +39,13 @@ All 22 verses checked against the draft from Berean's table. 292 of the 349 draf
 
 - 1:16: מִמֶּנִּי "from me" linked to the "me" after "comfort" is a rule-20 split; a peer may prefer joining it to רָחַק.
 - 1:18: הוּא linked to "is" (a pronominal copula); it could also be `s` with "is" `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:4 declined: בָּאֵי is a construct participle, and "to" renders its construct relation with מוֹעֵד, so it stays on the second word (rule 4).
+- 1:9 applied: "on" moved to "Look … on", matching "look upon" in 1:18 (rule 41).
+- 1:11 applied: "for" moved to "they search for"; לֶחֶם has no preposition (rule 41).
+- 1:16 applied: the second עֵינִי is `s`; BSB states the emphatic repeat once, on the first, and the doubling makes no new expression (rule 42).
+- 1:16 applied: "with" moved to "flow with"; מַּיִם has no preposition (rule 41).
+- 1:18 applied: "against" moved to "I have rebelled against"; פִיהוּ is the direct object (rule 41).
+- 1:21 applied: "of" moved to "have heard of"; רָעָתִי is the direct object (rule 41).

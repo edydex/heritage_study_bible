@@ -2016,10 +2016,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "is at rest",
+              "text": "at rest",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The participle יֹשֶׁבֶת \"sitting\" is rendered as the predicate \"at rest\" (rule 50)."
         },
         {
           "sourceTokens": [
@@ -2048,6 +2049,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "Supplied copula before \"at rest\" and \"tranquil\" (rule 50)."
+        },
         {
           "text": "the riders",
           "occurrence": 0,
@@ -2160,11 +2166,11 @@
               "occurrence": 0
             },
             {
-              "text": "withhold mercy",
+              "text": "withhold mercy from",
               "occurrence": 0
             }
           ],
-          "note": "לֹא תְרַחֵם \"not have mercy\" is rendered \"withhold mercy\"."
+          "note": "לֹא תְרַחֵם \"not have mercy\" is rendered \"withhold mercy from\"; \"from\" belongs to the English verb (rule 41)."
         },
         {
           "sourceTokens": [
@@ -2172,7 +2178,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "from Jerusalem",
+              "text": "Jerusalem",
               "occurrence": 0
             }
           ]
@@ -2216,7 +2222,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with which",
+              "text": "which",
               "occurrence": 0
             }
           ]
@@ -2227,10 +2233,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "with",
+              "occurrence": 0
+            },
+            {
               "text": "You have been angry",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"with\" belongs to \"been angry with\"; אֲשֶׁר has no preposition (rule 41)."
         },
         {
           "sourceTokens": [
@@ -2292,8 +2303,13 @@
             {
               "text": "spoke",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"to\" belongs to \"spoke … to\"; אֶת is the object marker (rule 41)."
         },
         {
           "sourceTokens": [
@@ -2312,7 +2328,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the angel",
+              "text": "the angel",
               "occurrence": 0
             }
           ]
@@ -2608,14 +2624,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "am",
-              "occurrence": 0
-            },
-            {
               "text": "angry",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The participle קֹצֵף is rendered as the adjective \"angry\" (rule 50)."
         },
         {
           "sourceTokens": [
@@ -2734,6 +2747,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "am",
+          "occurrence": 0,
+          "reason": "Supplied copula before the adjective (rule 50)."
+        },
         {
           "text": "that are",
           "occurrence": 0,
@@ -3170,8 +3188,7 @@
       "groups": [
         {
           "sourceTokens": [
-            0,
-            2
+            0
           ],
           "targetPhrases": [
             {
@@ -3179,7 +3196,7 @@
               "occurrence": 0
             }
           ],
-          "note": "וָאֶשָּׂא … עֵינַי \"and I lifted my eyes\" is rendered \"Then I looked up\"."
+          "note": "וָאֶשָּׂא \"and I lifted\" with its object is rendered \"Then I looked up\"."
         },
         {
           "sourceTokens": [
@@ -3218,6 +3235,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            2
+          ],
+          "reason": "עֵינַי \"my eyes\" has no English of its own; its sense is in \"looked up\" (rule 49)."
+        },
         {
           "tokens": [
             1

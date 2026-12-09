@@ -40,3 +40,9 @@ All 25 verses checked against the draft from Berean's table. 247 of the 299 draf
 
 - 2:5: "Now" + "no" on וְכֹל and "yet" on טֶרֶם split "no … yet" across the two words; joining them would cross a noun phrase.
 - 2:7, 2:21: "from" before "the dust" is `t` (the table brackets it), while "with" in "with flesh" stays on בָּשָׂר as the table has it.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:9 applied: "pleasing" alone on the participle נֶחְמָד; "that is" is `t` before the adjective (rules 14, 50).
+- 2:21 declined: "with flesh" is an instrumental phrase; it stays on the noun (rule 54).
+- 2:22 declined: "from the rib" is a source phrase the BSB builds on the bare object הַצֵּלָע, not a preposition "made" takes; it stays on the noun.

@@ -40,3 +40,12 @@ All 18 verses checked against the draft from Berean's table. 203 of the 227 draf
 - 3:14: "anyone" / "else" / "could recognize her" for אִישׁ / רֵעֵהוּ / יַכִּיר is loose but kept as the table has it.
 
 2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:1 applied: "Ruth’s" names the suffix of חֲמוֹתָהּ and is `t`; the noun keeps "mother-in-law" (rules 36, 44).
+- 3:2 applied: "on" moved to "is winnowing"; a locative before the bare object גֹּרֶן goes with the verb (rule 41, lead call of 2026-12-09).
+- 3:3 applied: "to" moved to "Go down"; הַגֹּרֶן has no preposition (rule 41).
+- 3:6 applied: "to" moved to "went down"; הַגֹּרֶן has no preposition (rule 41).
+- 3:14 applied: "to" moved to "came"; הַגֹּרֶן has no preposition (rule 41).
+- 3:15 applied: "into" moved to "went"; הָעִיר has no preposition (rule 41).

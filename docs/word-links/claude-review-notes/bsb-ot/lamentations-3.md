@@ -56,3 +56,11 @@ All 66 verses checked against the draft from Berean's table. 286 of the 356 draf
 - 3:28: "has disciplined him" for נָטַל עָלָיו (He has laid it on him) is a free rendering; I linked it by meaning rather than leave it `s`.
 - 3:39: גֶּבֶר (a man) is `s` because BSB says "man" once; it could join אָדָם, two words away.
 - 3:41: אֶל linked to "and" reads it as "together with"; `s` with "and" `t` is the cautious alternative.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:5 applied: "with" moved to "surrounded … with"; רֹאשׁ has no preposition (rules 41, 54).
+- 3:15 changed for consistency with 3:5: "with" before לַעֲנָה moved to "intoxicated me … with"; "with" before בַמְּרוֹרִים stays on its ב.
+- 3:7 declined: "with chains" is an instrument phrase and stays on נְחָשְׁתִּי, with its suffix as "me" (rule 54).
+- 3:13 declined: "with … arrows" is an instrument phrase of "pierced"; it stays on בְּנֵי (rule 54).
+- 3:65 declined: "over" renders the construct relation of מְגִנַּת־לֵב "covering of heart", not a complement of תִּתֵּן; it stays on לֵב (rule 4).

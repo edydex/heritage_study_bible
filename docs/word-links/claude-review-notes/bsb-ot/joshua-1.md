@@ -30,3 +30,7 @@ All 18 verses checked against the draft from Berean's table. 215 of the 272 draf
 - 1:8: דְּרָכֶךָ (your ways) keeps "in all you do", with a note.
 - 1:14: חֲמֻשִׁים keeps "must be armed for battle" and תַּעַבְרוּ "to cross over", as the table has them.
 - 1:17: רַק → "And" follows the table's fold; BSB softens "only" to "And".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:8 adapted: "in" is the English the verbs need for דְּרָכֶךָ, the object of תַּצְלִיחַ, so it moves to "you will prosper", not to תַּשְׂכִּיל, which has no object (rule 41).

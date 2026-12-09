@@ -45,3 +45,8 @@ All 35 verses checked against the draft from Berean's table. 201 of the 250 draf
 
 - 6:27: the folded בְּחֵיקוֹ is joined to הֲיַחְתֶּה two words away; no other word carries it.
 - 6:30: נַפְשׁוֹ (his appetite) alone could carry "his hunger", leaving כִּי יִרְעָב `s`; I kept the table's split.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 6:12 declined: "with a perverse mouth" is a manner phrase on the bare noun עִקְּשׁוּת; it stays on the noun (rule 54).
+- 6:35 declined: "by any ransom" is an instrument phrase; "by" stays with the noun phrase (rule 54), as "by lavish gifts" in the same verse.

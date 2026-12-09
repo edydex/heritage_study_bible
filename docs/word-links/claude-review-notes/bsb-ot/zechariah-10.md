@@ -22,3 +22,7 @@ All 12 verses checked against the draft from Berean's table. 124 of the 152 draf
 - 10:9: "Though" stays on וְאֶזְרָעֵם (its ו).
 - 10:11: וְעָבַר "he will pass" keeps "They will pass".
 - No variant place and no qere in this chapter.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 10:1 applied: "for" moved to "Ask … for"; מָטָר has no preposition (rule 41).

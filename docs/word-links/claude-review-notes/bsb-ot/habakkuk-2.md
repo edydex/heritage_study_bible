@@ -46,3 +46,14 @@ All 20 verses checked against the draft from Berean's table. 198 of the 246 draf
 - 2:5: "him" after "betrays" is `t`; it anticipates גֶּבֶר, which BSB puts in the next sentence.
 - 2:15: "until" for וְאַף is kept as the table has it.
 - 2:17: the variant data give no witness for BSB itself; "the Septuagint" is the preferred witness the data record.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:6 declined: "with mockery" is a manner phrase for the bare noun וּמְלִיצָה; it stays on the noun (rule 54).
+- 2:6 declined: "with many loans" is a means phrase for the bare noun עַבְטִיט, not a preposition "makes rich" takes; it stays on the noun (rule 54).
+- 2:9 adapted: "by" makes the cognate noun בֶּצַע an instrument phrase, so it moved from the adjective רָע to בֶּצַע, not to the verb (rule 54).
+- 2:15 declined: מַשְׁקֵה רֵעֵהוּ is a construct chain, and "to" renders the construct link on the second noun (rule 4).
+- 2:15 declined: "from the wineskin" is a source phrase the BSB builds on the bare object חֲמָתְךָ, not a preposition "pour" takes; it stays on the noun (rule 54 by analogy).
+- 2:16 applied: "with" moved to "will be filled", because "fill with" takes it (rule 41).
+- 2:17 declined: the note's "terrified them" is the Masoretic gloss in the variant data for hab-2-17, and the yiqtol may be read as past here.
+- 2:19 applied: "with" moved to "is overlaid", because "overlaid with" takes it, like "cover with" (rule 41).

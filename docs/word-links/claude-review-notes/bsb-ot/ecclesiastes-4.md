@@ -36,3 +36,8 @@ All 16 verses checked against the draft from Berean's table. 146 of the 189 draf
 - 4:8: written עיניו (his eyes), read עֵינוֹ (his eye); BSB's plural follows the written form, and the link notes both.
 - 4:15 and 4:16: "the king" (for the suffix of תַּחְתָּיו) and "the successor" (for בּוֹ) stay linked; BSB names the person the pronoun means.
 - 4:16: the second לְכֹל is `s`, because BSB says "to all" once.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 4:8 applied: "with" moved to "are … content with"; עֹשֶׁר is the direct object of תִשְׂבַּע (rule 41).
+- 4:16 declined: the agent "by" marks the role of הָאַחֲרוֹנִים, the Hebrew subject, in BSB's passive; it stays on the noun (rule 54 by analogy).

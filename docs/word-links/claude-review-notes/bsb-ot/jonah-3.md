@@ -42,3 +42,11 @@ Hebrew words newly linked: 8. English moved off a link to `t`: 3. Check: `fromte
 - 3:6: "himself" and 3:3 "requiring" are `t` only because Berean brackets them; both could be read as part of the rendering.
 
 2026-12-08: swept to README-ot rules 27–35 with the other pilot chapters; the changes are listed in `pilot-sweep-2026-12-08.md`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:5 applied: "in" moved to "dressed", because "dress in" takes it, like "clothe with" (rule 41).
+- 3:6 applied: "with" moved to "covered", because "cover with" takes it (rule 41).
+- 3:7 applied: the second אַל is `s`, because BSB states "must not" once, and the first takes it (rule 42).
+- 3:7 applied: וּמַיִם takes only "or" and יִשְׁתּוּ "drink"; BSB leaves "water" unexpressed, so the two are not joined (rules 15, 49).
+- 3:8 applied: "with" moved to "be covered", because "cover with" takes it (rule 41).

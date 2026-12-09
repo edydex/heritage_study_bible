@@ -32,3 +32,7 @@ All 17 verses checked against the draft from Berean's table. 205 of the 252 draf
 - 4:11: "applies to" is `t`; it could instead be read as BSB's rendering of the suffix of דָּתוֹ (his law).
 
 2026-12-08 (lead, README-ot rules 36–37): 4:8: "Hathach" is `t` (a name for לוֹ) and לוֹ is `s` (rule 36).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 4:8 adapted: the object marker before אֶסְתֵּר is `s` (rule 7); "to" goes on לָהּ "to her", the preposition word behind it, not on the verb (rule 41), and BSB names Esther once for both verbs.

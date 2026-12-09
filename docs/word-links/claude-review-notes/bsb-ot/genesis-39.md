@@ -41,3 +41,7 @@ All 23 verses checked against the draft from Berean's table. 194 of the 286 draf
 
 - 39:6: אִתּוֹ "with him" is `s`; a peer may read the "with" of "concern himself with" as its rendering.
 - 39:4, 39:5, 39:8: יֶשׁ־לוֹ is joined as one unit; splitting "he" to לוֹ (rule 20) would also be defensible.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 39:19 declined: "with anger" is a manner phrase for אַפּוֹ, the Hebrew subject; it stays on the noun (rule 54).

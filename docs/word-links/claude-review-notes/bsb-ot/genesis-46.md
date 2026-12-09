@@ -37,3 +37,7 @@ All 34 verses checked against the draft from Berean's table. 306 of the 357 draf
 
 - 46:4: עַל of "put his hand upon your eyes" stays `s`; its carrier יָשִׁית is two words away (rule 20).
 - 46:20: "by" for אֲשֶׁר יָלְדָה־לּוֹ joins three words for one English word; the table had "by" on the name.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 46:7 declined: BSB's "took with him" renders הֵבִיא אִתּוֹ, so the second אִתּוֹ keeps the English and the first, in the list, is `s` (rule 1); these are not parallel repeats in the sense of rule 42.

@@ -41,3 +41,8 @@ All 15 verses checked against the draft from Berean's table. 159 of the 187 draf
 
 - 10:12: "the fruit" might better link to לְפִי (read as פְּרִי); I kept the table's placement.
 - 10:11: "a yoke" made `t`; a peer may prefer it with עָבַרְתִּי as BSB's rendering of "pass over".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 10:2 applied: "The LORD" links to the independent pronoun הוּא with a note, no longer `t` (rule 44).
+- 10:6 applied: "with" moved to "will be seized with"; בָּשְׁנָה is a bare noun whose ב is a root letter (rule 41).

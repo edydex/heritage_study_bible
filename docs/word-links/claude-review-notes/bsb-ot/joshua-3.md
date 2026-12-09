@@ -30,3 +30,9 @@ All 17 verses checked against the draft from Berean's table. 176 of the 234 draf
 ## Doubts left open
 
 - 3:12: "each" on the repeated אִישׁ־אֶחָד treats the repetition as BSB's distributive "each"; rule 42 would make the repeat `s` if "each" is read as supplied (the table put "each" on לַשָּׁבֶט). Joshua 4:2 and 4:4 follow the same choice.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:1 declined: "the next morning" is BSB's usual rendering of בַּבֹּקֶר in a sequence of events, linked whole as in 6:12, 7:16, 8:10 and Genesis.
+- 3:13 adapted: "in a heap" is a manner phrase, so "in" moves from אֶחָד to the noun נֵד, not to the verb (rule 54); אֶחָד keeps "a".
+- 3:17 applied: "the entire" stays on כָּל־ and הַגּוֹי keeps "nation" (rule 48).

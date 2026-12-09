@@ -34,3 +34,7 @@ All 17 verses checked against the draft from Berean's table. 178 of the 227 draf
 ## Doubts left open
 
 - 11:17: "strike" on עַל ("upon") gives the verbless wish a verb; it could also be `t` with עַל `s`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 11:13 applied: "at" moved from אֲשֶׁר to "valued … at", which names the price (rule 41).

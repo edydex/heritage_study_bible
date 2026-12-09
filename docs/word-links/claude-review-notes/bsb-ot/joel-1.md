@@ -29,3 +29,9 @@ All 20 verses checked against the draft from Berean's table. 201 of the 226 draf
 ## Doubts left open
 
 - 1:3: linking the repeated "let … tell" and "it" back to סַפֵּרוּ and עָלֶיהָ follows README rule 7; a peer may prefer `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:8 declined: חֲגֻרַת־שַׂק is a construct chain, and "in" renders the construct link on the second noun (rule 4).
+- 1:9 declined: מְשָׁרְתֵי יְהוָה is a construct chain, and "before" renders the construct link on the second noun (rule 4).
+- 1:14 applied: "to" moved to "Gather … to", a motion verb with the bare destination בֵּית (rule 41).

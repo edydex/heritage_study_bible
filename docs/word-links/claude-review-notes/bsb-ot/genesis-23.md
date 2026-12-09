@@ -33,3 +33,9 @@ All 20 verses checked against the draft from Berean's table. 161 of the 218 draf
 ## Doubts left open
 
 - 23:12: "Again" could be `t` instead of a rendering of the ו.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 23:6 applied: אִישׁ joins לֹא as "None", which renders the two together and neither alone (rule 49).
+
+2026-12-09 (lead): 23:10 and 23:18 put the "to" of "who had come to the gate" on שַׁעַר, the construct relation (rule 4), as 34:24 keeps "of the gate" after the Codex spot-check.

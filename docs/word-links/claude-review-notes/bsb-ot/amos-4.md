@@ -38,3 +38,11 @@ All 13 verses checked against the draft from Berean's table. 155 of the 194 draf
 
 - 4:8: BSB's "People staggered from city to city" freely renders "two, three cities wandered to one city"; the grouping of שְׁתַּיִם שָׁלֹשׁ עָרִים with "People" + "from city" is my reading.
 - 4:3: "through" and "walls" are bracketed by Berean; linking them to פְּרָצִים follows rule 24, but a peer may keep them `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 4:4 applied: "to" moved to "Go to", a motion verb with the bare destination בֵית־אֵל (rule 41).
+- 4:6 applied: both "with" moved to "beset … with", BSB's verb for נָתַתִּי לָכֶם that takes them like "provide with"; the nouns are bare objects (rules 32, 41).
+- 4:8 declined: "from city" is a source phrase the BSB builds on the bare subject עָרִים, not a preposition "staggered" takes; it stays on the noun (rule 54 by analogy).
+- 4:10 applied: "with" moved to "filled … with"; בְּאֹשׁ is a bare noun whose ב is a root letter (rule 41).
+- 4:13 applied: "to" moved to "turns … to"; עֵיפָה is a bare second object (rule 41).

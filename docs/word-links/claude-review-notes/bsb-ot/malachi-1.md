@@ -50,3 +50,11 @@ All 14 verses checked against the draft from Berean's table. 179 of the 220 draf
 
 - 1:9: "ask" on חַלּוּ נָא and "now" on וְעַתָּה is one reading; "now" could render נָא.
 - 1:10: "Oh, that one" on מִי גַם is BSB's rendering of "who also among you"; the table's split between the two words could not be defended word by word.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:4 applied: "with" moved from אֲשֶׁר to "is indignant", because "be indignant with" takes it (rule 41).
+- 1:5 declined: BSB turns the subject עֵינֵיכֶם into the instrument phrase "with your own eyes"; it stays on the noun (rule 54).
+- 1:8 applied: each אֵין takes "is … not", and the two "it" are supplied subjects, `t` (rule 33).
+- 1:9 applied: "for" moved from אֵל to "ask", because "ask for" takes it for the bare object פְנֵי (rule 41).
+- 1:12 applied: נִבְזֶה is the adjective "contemptible", and "is" before it is `t` (rule 50).

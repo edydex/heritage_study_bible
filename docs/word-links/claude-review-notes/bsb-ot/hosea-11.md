@@ -41,3 +41,7 @@ All 12 verses checked against the draft from Berean's table. 88 of the 125 draft
 
 - 11:4: וָאֶהְיֶה לָהֶם כִּמְרִימֵי is joined to "I lifted"; BSB compresses the clause, and a finer split is not possible without over-claiming.
 - 11:3: עַל linked to "in" next to a variant word; a peer may prefer to keep it `s` with the variant.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 11:5 declined: "by Assyria" is the agent phrase of the BSB's passive; like an instrumental "by", it stays on the noun (rule 54 by analogy), as "by thistles" in 9:6.

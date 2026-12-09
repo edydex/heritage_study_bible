@@ -36,3 +36,8 @@ All 14 verses checked against the draft from Berean's table. 111 of the 134 draf
 
 - 12:2: "also" on וְרִיב could instead be supplied English; I read it as BSB's rendering of the ו.
 - 12:7: "with" before "dishonest scales" is BSB's restructuring and could be `t`; I kept the table's placement.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 12:12 applied: "to" moved to "fled to", a motion verb with the bare destination שְׂדֵה (rule 41).
+- 12:14 applied: "for" moved to "repay … for", as in 4:9; וְחֶרְפָּתוֹ has no preposition (rule 41).

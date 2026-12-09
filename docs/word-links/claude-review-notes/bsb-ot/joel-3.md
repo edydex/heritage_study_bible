@@ -36,3 +36,9 @@ All 21 verses checked against the draft from Berean's table. 225 of the 257 draf
 
 - 3:4: "do" and "have" as `t` treat BSB's "what do you have against Me" as a recast verbless clause; a peer may keep them with אַתֶּם.
 - 3:7: שָׁמָּה is two words from אֲשֶׁר; I joined it because no other word carries "to".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:1 declined: "from captivity" is a source phrase the BSB builds on the object שְׁבוּת, not a preposition "restore" takes; it stays on the noun (rule 54 by analogy), as in Hosea 6:11 and Amos 9:14.
+- 3:9 applied: "for" moved to "Prepare for"; מִלְחָמָה is the verb's bare object (rule 41).
+- 3:18 applied: each "with" moved to its verb ("drip with", "flow with", "run with"), which takes it like "fill with"; the nouns are bare (rule 41).

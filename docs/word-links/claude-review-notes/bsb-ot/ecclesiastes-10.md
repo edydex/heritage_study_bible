@@ -38,3 +38,7 @@ All 20 verses checked against the draft from Berean's table. 156 of the 188 draf
 - 10:10: the table's "produces" for וְיִתְרוֹן "advantage" is loose but kept; no better carrier exists.
 - 10:20: "or" could instead be read as the ו of וּבְחַדְרֵי (rule 15), leaving the second אַל `s`.
 - 10:1: the two verbs are joined; the table's "bring" on יַבִּיעַ alone is a possible reading too.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 10:8 declined: the agent "by" marks the role of נָחָשׁ, the Hebrew subject, in BSB's passive; it stays on the noun (rule 54 by analogy).

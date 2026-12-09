@@ -31,3 +31,7 @@ All 18 verses checked against the draft from Berean's table. 170 of the 209 draf
 
 - 13:7: "also" is taken as BSB's rendering of the circumstantial ו of וְהַכְּנַעֲנִי; it could instead be read as supplied (`t`).
 - 13:3: "he came" `t` with עַד "until … to" follows rule 34; a peer may prefer the whole "until he came to" on עַד.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 13:3 applied: the note on הָיָה now says it renders "had … been", with "pitched" supplied, as the `t` line has it.

@@ -45,3 +45,13 @@ All 27 verses checked against the draft from Berean's table. 239 of the 299 draf
 
 - 5:3: the assignment of BSB's "only"/"but" to the verb "keep back" is mine; they could be `t`.
 - 5:11: "from the" for the suffix of יֵינָם is a reading of BSB's restructured clause; the table put it on חֶמֶד.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 5:3 applied: "strong" after "a thousand" and "a hundred" is `t`, an English idiom with no Hebrew behind it (rules 34, 45).
+- 5:5 applied: "to" moved to "go to" and "journey to", motion verbs with bare destinations (rule 41).
+- 5:6 applied: "through" moved to "He will sweep … through", a motion verb; בֵּית has no preposition (rule 41).
+- 5:15 applied: "to" moved to "will be gracious to"; שְׁאֵרִית is the bare object (rule 41).
+- 5:19 declined: "by a snake" is the agent phrase of the BSB's passive for the subject הַנָּחָשׁ; like an instrumental "by", it stays on the noun (rule 54 by analogy).
+- 5:22 applied: the fronted "for" moved from וְשֶׁלֶם to "have … regard" (rule 41); BSB leaves the ו unrendered.
+- 5:23 applied: "to" moved to "listen to"; וְזִמְרַת is the bare object (rule 41).

@@ -26,3 +26,7 @@ All 17 verses checked against the draft from Berean's table. 156 of the 167 draf
 
 - 2:8: זֶה = "Here he" joins the deictic and the subject; "Here" could also be read as BSB's idiom and made `t`.
 - 2:12: הַזָּמִיר "singing" (or "pruning") is kept as the table has it.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:5 applied: חוֹלַת is "faint" and the copula "am" is `t` (rule 50).

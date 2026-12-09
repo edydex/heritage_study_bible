@@ -43,3 +43,8 @@ All 31 verses checked against the draft from Berean's table. 294 of the 348 draf
 - 5:15: "with" before "Barak" is linked to כֵּן "so, likewise"; it could instead be read as "with" understood again from עִם.
 - 5:31: "may" before "those who love You" is `t`; a peer may prefer to link it back to יֹאבְדוּ under rule 32.
 - 5:3, 5:7, 5:26: repeated or distant words are joined to one English group (rule 20, a carrier further away).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 5:1 declined: "this song" introduces the quotation as לֵאמֹר does, linked the same way as "this" (Joshua 6:26), "this word" (Zechariah 1:14) and "a message" (Genesis 38:25).
+- 5:17 applied: "by" moved to "did you linger"; a locative before the bare אֳנִיּוֹת goes with the verb (rule 41, lead call of 2026-12-09).

@@ -38,3 +38,8 @@ All 34 verses checked against the draft from Berean's table. 283 of the 367 draf
 
 - 21:13: "of" in "a nation of" is put on לְגוֹי, whose ל BSB turns around; "of" `t` would also be defensible.
 - 21:14: וַיִּתֵּן "and he gave" is `s`, merged by BSB into "put" two words away.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 21:19 applied: "with" moved to "filled" (rule 41, "fill with").
+- 21:28 adapted: וַיַּצֵּב and לְבַדְּהֶן are joined as "separated", as in 21:29 (rule 49); "from the flock" stays on הַצֹּאן, where it renders the construct relation (rule 4).

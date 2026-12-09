@@ -31,3 +31,8 @@ All 22 verses checked against the draft from Berean's table. 227 of the 268 draf
 
 - 8:11: "with" in "with a freshly plucked olive leaf" stays on טָרָף as the table has it; it renders the circumstantial clause after וְהִנֵּה rather than a word.
 - 8:12: "again" could be read as BSB's echo of וַיֹּסֶף in 8:10; I left it `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 8:11 applied: "with" is `t`, supplied to join the וְהִנֵּה clause; טָרָף keeps "a freshly plucked" (rule 14).
+- 8:17 applied: the repeated אִתָּךְ is `s`, since "with you" is on the first אִתְּךָ; "Bring out" is the qere's alone (rules 11, 42).

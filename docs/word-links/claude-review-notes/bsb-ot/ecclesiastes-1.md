@@ -31,3 +31,9 @@ All 18 verses checked against the draft from Berean's table. 159 of the 193 draf
 - 1:16: "in wisdom" stays on חָכְמָה; the "in" renders the object relation of הוֹסַפְתִּי.
 - 1:16: לֵאמֹר (saying) is `s`; BSB uses quotation marks.
 - 1:18: "and" + "grows" stays on וְיוֹסִיף, as the builder moved it.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:7 declined: "from which" is a source "from" on the bare relative; it stays on שֶׁהַנְּחָלִים.
+- 1:15 applied: מְעֻוָּת is "What … crooked" and the copula "is" is `t`, as for "what is lacking" (rule 50).
+- 1:16 applied: "in" moved to "increased in"; חָכְמָה is the direct object of וְהוֹסַפְתִּי (rule 41).

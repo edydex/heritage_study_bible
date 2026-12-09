@@ -46,3 +46,7 @@ All 33 verses checked against the draft from Berean's table. 218 of the 288 draf
 
 - 30:1: the link of the second לְאִיתִיאֵל to "I am weary, O God" depends on BSB's re-reading of the consonants; a peer may prefer `s` and `t`.
 - 30:31: "with his army" stays on the obscure אַלְקוּם as the table has it.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 30:18 declined: "There are" is one existential copula rendering הֵמָּה (rule 35), linked the same way in 30:15 and 30:29.

@@ -49,3 +49,7 @@ All 35 verses checked against the draft from Berean's table. 187 of the 250 draf
 - 23:7: "counting the cost" stays on כֶּן־ (so), the table's placement in BSB's paraphrase.
 - 23:23: the second "in" is linked back to קְנֵה as a repeat of "Invest in"; it could also be `t`.
 - 23:35: "another" stays on אוֹסִיף and עוֹד is `s`; עוֹד (again) could carry "another" instead.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 23:20 declined: בְּזֹלֲלֵי is a construct participle, so "on" renders the construct relation and stays on בָשָׂר (rule 4).

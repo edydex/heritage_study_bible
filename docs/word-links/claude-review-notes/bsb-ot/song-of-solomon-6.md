@@ -25,3 +25,7 @@ All 13 verses checked against the draft from Berean's table. 102 of the 123 draf
 
 - 6:12: the verse is notoriously difficult (עַמִּי־נָדִיב, "my noble people" or a name); only the placement of "among the" was changed, and the table's renderings are kept.
 - 6:9: "the favorite" stays on בָּרָה (choice, pure); it could also be read as BSB's rendering of the second אַחַת (the only one).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 6:12 applied: "among" moved to "had set me among"; "the" stays with מַרְכְּבוֹת (rule 41).

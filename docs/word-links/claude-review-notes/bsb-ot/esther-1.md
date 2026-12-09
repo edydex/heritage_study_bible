@@ -38,3 +38,11 @@ All 22 verses checked against the draft from Berean's table. 255 of the 325 draf
 - 1:19: הַמֶּלֶךְ after יִתֵּן stays `s`; BSB makes "let the king give" a passive. "cannot" stays whole on וְלֹא, as one English word cannot be split (rule 31).
 - 1:22: כִּלְשׁוֹן עַמּוֹ stays `s`; BSB reads וּמְדַבֵּר as "proclaiming" and gives no "in the language of his people".
 - 1:11: "wearing" stays `t` as the table brackets it, although it renders the sense of the ב of בְּכֶתֶר.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:11 applied: the second "to" moved to "to display"; הָעַמִּים is a bare object of לְהַרְאוֹת (rule 41).
+- 1:16 applied: both עַל are `s`, since the transitive "has wronged" carries them; הַמֶּלֶךְ keeps "the king" and כָּל keeps "all" (rule 49).
+- 1:16 applied: the repeated כָּל before הָעַמִּים is `s`; BSB states "all" once, before "the princes" (rule 42).
+- 1:18 applied: "about" moved to "have heard", and the object marker is `s` (rules 7, 41).
+- 1:21 declined: הַדָּבָר is the Hebrew subject of וַיִּיטַב, which BSB recasts as "pleased with this counsel"; "with" stays on the noun, as for a recast passive agent (rule 54 by analogy).

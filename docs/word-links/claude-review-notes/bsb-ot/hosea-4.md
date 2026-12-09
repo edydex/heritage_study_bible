@@ -47,3 +47,10 @@ All 19 verses checked against the draft from Berean's table. 161 of the 204 draf
 - 4:7: the link of אָמִיר to "they exchanged" is the table's; it changes the person, and a peer may prefer `s` and `t`.
 - 4:18: אָהֲבוּ הֵבוּ is obscure ("they love, give!" or one reduplicated verb); I joined the two words to "dearly love" rather than give "dearly" to הֵבוּ.
 - 4:14: עַל joined to "your daughters"; joining it to "punish" (the idiom פָּקַד עַל) would also be defensible.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 4:7 applied: אָמִיר "I will exchange" is `s` and "they exchanged" `t`, since the BSB footnote says it follows the Syriac (rule 43); the place still needs a row in ot-bsb-unrecorded-readings.tsv.
+- 4:9 applied: both "for" moved to "I will punish … for" and "repay … for"; the nouns have no preposition (rule 41).
+- 4:15 applied: "to" moved to "journey to" and "go up to", motion verbs with bare destinations (rule 41).
+- 4:17 declined: חֲבוּר עֲצַבִּים is a construct chain, and "to" renders the construct link on the second noun (rule 4).

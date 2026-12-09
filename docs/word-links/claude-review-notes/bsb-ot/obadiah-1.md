@@ -51,3 +51,9 @@ All 21 verses checked against the draft from Berean's table. 223 of the 273 draf
 
 - 1:7: אֵין תְּבוּנָה בּוֹ "there is no understanding in him" is loosely rendered "without your awareness of it"; "your" on בּוֹ and "of it" `t` are my reading of BSB's sentence.
 - 1:11: "just like one" keeps "just" on כְּאַחַד; it might instead render the folded גַּם, which I joined to "you".
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:3 applied: "to" moved to "can bring me down", a motion verb with the bare destination אָרֶץ (rule 41).
+- 1:10 declined: בוּשָׁה is the Hebrew subject ("shame will cover you") that the BSB recasts as "with shame"; like a passive agent, it keeps "with" (rule 54 by analogy), as in Micah 7:10.
+- 1:21 declined: הַר צִיּוֹן keeps "Mount" and "Zion" apart, because each word has its own English; 1:17 and every other reviewed "Mount Zion" link it the same way.

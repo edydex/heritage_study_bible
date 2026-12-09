@@ -60,3 +60,9 @@ Hebrew words newly linked: 10. English moved off a link to `t`: 14. Check: `from
 - 1:3: עִמָּהֶם → "to sail" follows Berean's fold; "with them" could also be `s` as unexpressed.
 - 1:9 links the folded אֲלֵיהֶם into "replied", but 1:12 keeps the same אֲלֵיהֶם `s` (Berean marks it "-"), and 1:6 לוֹ and 1:8 אֵלָיו are `s` too.
 - The copula and supplied-name splits (14 `t` lines here) are rule-7 decisions, not errors of meaning; the owner may prefer Berean's grouping.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:3 applied: "to" moved to "He went down" and "for" to "bound", because both are motion verbs with a bare destination (rule 41); the two תַּרְשִׁישָׁה keep "to"/"for" for their directional ה (rule 16).
+- 1:14 declined: אַל־נָא stays joined as "do not"; an untranslated נָא joins its neighbour (rule 20), as in the other reviewed books.
+- 1:14 applied: "with" moved from נָקִיא "innocent" to "charge", because "charge … with" takes it (rule 41).

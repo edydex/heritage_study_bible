@@ -31,3 +31,9 @@ All 15 verses checked against the draft from Berean's table. 136 of the 168 draf
 - 1:4, 1:7, 1:10: a subject pronoun before a participle ("He rebukes", "He cares for", "they will be entangled") stays with the participle, as with a finite verb (rule 2).
 - 1:8: מְקוֹמָהּ "her place" stays on "of Nineveh", which BSB names for it.
 - 1:12: כֹּה "thus" stays on "This is what", BSB's set rendering.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 1:8 applied: "into" moved to "pursue", a motion verb with the bare destination חֹשֶׁךְ as the BSB reads it (rule 41).
+- 1:9 declined: "to an end" is a result phrase for the bare noun כָּלָה, not a preposition "bring" takes; it stays on the noun.
+- 1:15 applied: "through" moved to בָּךְ, whose ב carries it (rules 16, 41); the ketiv note on לעבור now says "to pass".

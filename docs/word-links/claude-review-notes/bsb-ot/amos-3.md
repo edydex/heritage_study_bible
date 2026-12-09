@@ -34,3 +34,9 @@ All 15 verses checked against the draft from Berean's table. 152 of the 190 draf
 
 - 3:4: joining קוֹלוֹ to הֲיִתֵּן two words away uses rule 20's distant-carrier case.
 - 3:7: joining דָּבָר to לֹא four words away is the same case.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:1 applied: "the" moved to "the whole" on כָּל־, and הַמִּשְׁפָּחָה keeps "family" (rule 48).
+- 3:2 applied: "for" moved to "I will punish … for"; כָּל־ follows the object marker אֵת (rule 41).
+- 3:14 applied: "for" moved to "I punish … for"; פִשְׁעֵי is the bare object (rule 41).

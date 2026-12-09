@@ -37,3 +37,7 @@ All 24 verses checked against the draft from Berean's table. 251 of the 311 draf
 ## Doubts left open
 
 - 4:2, 4:4: "each" on the repeated אִישׁ־אֶחָד, as in 3:12 (see that note).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 4:1 applied: "the whole" stays on כָל and הַגּוֹי keeps "nation" (rule 48).

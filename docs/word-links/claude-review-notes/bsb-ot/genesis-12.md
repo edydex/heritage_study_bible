@@ -37,3 +37,7 @@ All 20 verses checked against the draft from Berean's table. 180 of the 234 draf
 
 - 12:1: "Leave … go" both on לֶךְ־לְךָ relies on rule 32; "Leave" could instead be read as BSB's rendering of לֶךְ with the מִן of מֵאַרְצְךָ.
 - 12:17: "with" goes with "afflicted" by rule 41; it could also be read as marking the internal object נְגָעִים.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 12:15 applied: "into" moved to "was taken", a motion verb with the bare destination בֵּית (rule 41).

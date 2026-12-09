@@ -62,3 +62,12 @@ All 57 verses checked against the draft from Berean's table. 544 of the 667 draf
 - 41:35: "that they may come" stays on הַבָּאֹת "that are coming", BSB's reading of the participle.
 - 41:32: וְעַל keeps "Moreover" and כִּי keeps "because", as the table has them; "because" could also render עַל.
 - 41:41: "I hereby place" stays on רְאֵה נָתַתִּי joined, as the builder made it.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 41:6 declined: "by the east wind" is the agent phrase of the passive and renders the construct relation with שְׁדוּפֹת; it stays on קָדִים (rules 4, 54).
+- 41:21 applied: וַתָּבֹאנָה אֶל־קִרְבֶּנָה is one group, "When they had devoured them"; BSB's recast reverses subject and object, so the split pronouns were crossed.
+- 41:23 declined: "by the east wind" stays on קָדִים, as in 41:6 (rules 4, 54).
+- 41:27 declined: "by the east wind" stays on הַקָּדִים, as in 41:6 (rules 4, 54).
+- 41:39 applied: "to" moved to "has made … known"; אוֹתְךָ keeps "you" (rules 7, 41).
+- 41:51 declined: כִּי keeps "saying", as in 4:25 and 41:52, where it introduces the explanation of the name.

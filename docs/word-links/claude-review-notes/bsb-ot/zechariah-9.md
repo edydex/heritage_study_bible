@@ -34,3 +34,8 @@ All 17 verses checked against the draft from Berean's table. 182 of the 211 draf
 - 9:17: "they" for the suffix of טּוּבוֹ ("his goodness") is a free rendering; it could also be `t`.
 
 2026-12-08 (lead, at registration): 9:8 "My" in "My people" is `t`; "people" stays on עֲלֵיהֶם (rules 28, 36).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 9:13 applied: "with" moved to "fit … with", which renders מִלֵּאתִי "I have filled" (rules 41, 54).
+- 9:15 declined: "with slingstones" is an instrument phrase; it stays on אַבְנֵי־קֶלַע (rule 54).

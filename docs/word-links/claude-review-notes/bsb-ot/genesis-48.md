@@ -36,3 +36,7 @@ All 22 verses checked against the draft from Berean's table. 251 of the 314 draf
 
 - 48:13: "with" before "Ephraim" is `t`; it could be read as BSB's rendering of the object marker before אֶפְרַיִם.
 - 48:5: "shall be reckoned as" on הֵם is BSB's expansion of a verbless "they are mine"; "reckoned as" could be `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 48:15 applied: the participle הָרֹעֶה is "who" + "shepherd"; "has been" is `t` (rule 50).

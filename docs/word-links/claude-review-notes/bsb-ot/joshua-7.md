@@ -39,3 +39,7 @@ All 26 verses checked against the draft from Berean's table. 336 of the 422 draf
 ## Doubts left open
 
 - 7:17: BSB's "the family of Zabdi" may follow the reading "by households" for לַגְּבָרִים (no variant place is recorded); I left לַגְּבָרִים `s` and "the family of" `t`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 7:17 applied: the `s` and `t` reasons now name the reading "by households" of some Hebrew manuscripts and the Septuagint, as the readings ledger records (rule 43).

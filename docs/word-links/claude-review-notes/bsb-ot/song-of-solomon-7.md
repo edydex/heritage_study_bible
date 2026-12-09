@@ -28,3 +28,7 @@ All 13 verses checked against the draft from Berean's table. 97 of the 117 draft
 - 7:11: בַּכְּפָרִים "among the wildflowers" (henna, or villages) and 7:9 דּוֹבֵב "gliding gently over" are kept as the table has them; both words are uncertain.
 
 2026-12-08 (lead, at registration): 7:5 "Mount" goes back on כַּכַּרְמֶל with "Carmel": "Mount Carmel" is the English form of the name (rule 39).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 7:11 applied: "to" moved to "let us go to"; הַשָּׂדֶה has only the article (rule 41).

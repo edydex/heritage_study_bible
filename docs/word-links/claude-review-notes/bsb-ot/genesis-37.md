@@ -50,3 +50,7 @@ All 36 verses checked against the draft from Berean's table. 320 of the 421 draf
 - 37:3: "had been born" for בֶן ("a son of old age") follows the table.
 - 37:8: the question particle אִם is joined with "Will you actually rule"; it could instead be `s`.
 - 37:30: אָנָה "where" carrying "What … to do" is BSB's recast; the table grouped the whole clause on וַאֲנִי.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 37:2 applied: אֶת (15) and וְאֶת (18) are the preposition (H854); 15 has its own reason, 18's note no longer cites the object marker, and 25 keeps the object-marker reason.

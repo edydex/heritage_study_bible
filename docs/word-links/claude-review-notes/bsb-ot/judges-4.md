@@ -38,3 +38,7 @@ All 24 verses checked against the draft from Berean's table. 298 of the 364 draf
 
 - 4:15, 4:21: מֵעַל and בְּיָדָהּ are joined to their verbs across one or two words (rule 20, a carrier further away); `s` would also be defensible.
 - 4:22: "tent" is `t`; BSB repeats it from 4:21.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 4:20 applied: "at" moved to "Stand"; a locative before the bare פֶּתַח goes with the verb (rule 41, lead call of 2026-12-09); "to the tent" stays on הָאֹהֶל (rule 4).

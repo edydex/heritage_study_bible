@@ -29,3 +29,7 @@ All 32 verses checked against the draft from Berean's table. 215 of the 243 draf
 ## Doubts left open
 
 - 10:19: "and then" for the second בֹּאֲכָה "as you go" is loose; it could be `t` with בֹּאֲכָה `s`, as in 10:30.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 10:11 applied: "into" moved to "went forth", a motion verb with the bare destination אַשּׁוּר (rule 41).

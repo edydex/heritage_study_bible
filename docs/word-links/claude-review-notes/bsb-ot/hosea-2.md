@@ -52,3 +52,14 @@ All 23 verses checked against the draft from Berean's table. 217 of the 265 draf
 
 - 2:15: "make" joined to וְנָתַתִּי by rule 32; a peer may prefer `t`.
 - 2:16: the first "Me" linked to לִי of the second line by rule 32; `t` (rule 27) is the alternative.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:4 applied: "on" moved to "have … compassion on"; וְאֶת־ is the object marker (rule 41).
+- 2:6 declined: "with a wall" is an instrument phrase for the noun גְּדֵרָהּ, parallel to "with thorns" in the same verse; it stays on the noun (rule 54).
+- 2:11 applied: "to" moved to "I will put an end to"; כָּל־ has no preposition (rule 41).
+- 2:13 applied: "for" moved to "I will punish … for"; יְמֵי is the object after אֶת (rule 41).
+- 2:13 applied: "with" moved to "decked herself with", which takes it like "clothe with"; נִזְמָהּ is a bare object (rule 41).
+- 2:14 applied: "to" moved to "lead her to", a motion verb with the bare destination הַמִּדְבָּר (rule 41).
+- 2:21 applied: both "to" moved to "respond to"; the objects follow אֶת (rule 41).
+- 2:22 applied: the three "to" go with "respond to", the second as the verb's preposition stated again (rules 32, 41).

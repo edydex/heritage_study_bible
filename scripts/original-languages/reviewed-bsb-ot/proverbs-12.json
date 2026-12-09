@@ -804,10 +804,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "than to be self-important",
+              "text": "than",
+              "occurrence": 0
+            },
+            {
+              "text": "self-important",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The participle מִתְכַּבֵּד is rendered as the adjective \"self-important\" (rule 50)."
         },
         {
           "sourceTokens": [
@@ -833,7 +838,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "to be",
+          "occurrence": 1,
+          "reason": "Supplied infinitive copula before the adjective rendering of the participle (rule 50)."
+        }
+      ]
     },
     "12:10": {
       "sourceText": "יוֹדֵ֣עַ צַ֭דִּיק נֶ֣פֶשׁ בְּהֶמְתּ֑וֹ וְֽרַחֲמֵ֥י רְ֝שָׁעִ֗ים אַכְזָרִֽי׃",

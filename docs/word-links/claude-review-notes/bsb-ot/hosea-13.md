@@ -39,3 +39,7 @@ All 16 verses checked against the draft from Berean's table. 134 of the 166 draf
 
 - 13:13: בְּמִשְׁבַּר בָּנִים is joined to "at the opening of the womb"; rule 4 would put "of the womb" on בָּנִים, but "womb" does not render "children".
 - 13:8: סְגוֹר לִבָּם is joined to "their chests"; "their" could also be split out to the suffix of לִבָּם.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 13:10 applied: "to" moved from אֲשֶׁר to "said", the verb that takes it (rule 41); אֲשֶׁר keeps "whom".

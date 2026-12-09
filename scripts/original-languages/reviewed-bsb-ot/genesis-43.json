@@ -3771,16 +3771,15 @@
         },
         {
           "sourceTokens": [
-            1,
-            2
+            1
           ],
           "targetPhrases": [
             {
-              "text": "It is fine",
+              "text": "fine",
               "occurrence": 0
             }
           ],
-          "note": "שָׁלוֹם לָכֶם \"peace to you\"."
+          "note": "שָׁלוֹם \"peace\"."
         },
         {
           "sourceTokens": [
@@ -3958,6 +3957,12 @@
       "unmappedSource": [
         {
           "tokens": [
+            2
+          ],
+          "reason": "לָכֶם \"to you\" has no English; the reassurance is addressed to them."
+        },
+        {
+          "tokens": [
             17
           ],
           "reason": "The object marker has no English counterpart."
@@ -3973,6 +3978,11 @@
           "text": "that was",
           "occurrence": 0,
           "reason": "Supplied relative and copula; the table brackets it (rule 14)."
+        },
+        {
+          "text": "It is",
+          "occurrence": 0,
+          "reason": "Supplied subject and copula (rules 14, 33)."
         }
       ]
     },
@@ -4557,10 +4567,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Is he still",
+              "text": "he still",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix of הַעוֹדֶנּוּ is \"he\"; the copula is supplied, as in 43:28 and 46:30."
         },
         {
           "sourceTokens": [
@@ -4597,6 +4608,11 @@
           "text": "me about",
           "occurrence": 0,
           "reason": "Supplied; the table brackets it (rule 14)."
+        },
+        {
+          "text": "Is",
+          "occurrence": 0,
+          "reason": "Supplied copula in the question (rules 14, 37)."
         }
       ]
     },
@@ -4655,10 +4671,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "He is still",
+              "text": "He",
+              "occurrence": 0
+            },
+            {
+              "text": "still",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix of עוֹדֶנּוּ is \"He\"."
         },
         {
           "sourceTokens": [
@@ -4706,6 +4727,11 @@
           "text": "him",
           "occurrence": 0,
           "reason": "Supplied object (rule 27)."
+        },
+        {
+          "text": "is",
+          "occurrence": 1,
+          "reason": "Supplied copula before the adjective (rules 14, 30), as in 44:14, 45:28 and 46:30."
         }
       ]
     },

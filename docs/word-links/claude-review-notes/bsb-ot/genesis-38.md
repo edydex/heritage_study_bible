@@ -43,3 +43,7 @@ All 30 verses checked against the draft from Berean's table. 266 of the 366 draf
 
 - 38:14: "although" is linked to וְהִוא, whose ו BSB renders as the concessive at the head of the sentence; under a strict reading of rule 15 it would be `t`.
 - 38:29: "first" has no Hebrew counterpart; עָלֶיךָ "for yourself" stays `s`.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 38:1 applied: מֵאֵת is `s`, its sense being in "left", as מֵעָלֶיהָ with "removed" in 38:14 (rule 49); "his brothers" is אֶחָיו alone.

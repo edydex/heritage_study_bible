@@ -40,3 +40,7 @@ All 32 verses checked against the draft from Berean's table. 363 of the 448 draf
 - 9:18: "of the month" on בּוֹ (in it) is linked by meaning; the other two בּוֹ stay `s`.
 - 9:19: "as a day" is `t`; BSB may intend it for the later וְיוֹם, which now carries "a holiday".
 - 9:22: "their" before "mourning" is linked back to לָהֶם by rule 32 rather than made `t` by rule 28.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 9:31 applied: "to" moved to "had committed"; דִּבְרֵי is the verb's object (rule 41).

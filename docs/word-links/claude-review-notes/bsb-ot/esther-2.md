@@ -40,3 +40,9 @@ All 23 verses checked against the draft from Berean's table. 295 of the 381 draf
 - 2:15: אֲשֶׁר (whom, referring to Esther) is linked to "her", and BSB's "from whom" (referring to the uncle) is `t`; a peer may prefer "from whom" on אֲשֶׁר and "her" `t`.
 - 2:3, 2:8: "Let them be placed" and "and placed" are `t`; they could instead be read as BSB's rendering of the directional אֶל.
 - 2:12: "before" on מִקֵּץ (at the end of) is the closest carrier in BSB's recast sentence, not an exact equivalent.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:9 applied: "with" moved to "provided" ("provide … with"); the treatments are the verb's objects (rule 41).
+- 2:11 declined: "in front" / "of the court" splits לִפְנֵי + noun with "of" on the second noun (rule 4), as Joshua 6 does.
+- 2:11 applied: "about" moved to "to learn", and the object marker is `s` (rules 7, 41).

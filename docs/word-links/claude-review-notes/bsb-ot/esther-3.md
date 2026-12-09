@@ -32,3 +32,9 @@ All 15 verses checked against the draft from Berean's table. 194 of the 257 draf
 
 - 3:9: BSB recasts "I will weigh out into the hands of those doing the work, to bring into the king's treasuries"; אֶשְׁקוֹל = "I will" + "to pay" and לְהָבִיא = "deposit" are the closest carriers, and עַל־יְדֵי stays `s`.
 - 3:7 and 3:13: "month" and "day" after a bare number are `t`; a peer may prefer to join them to the number.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 3:1 applied: "to" moved to "elevating him"; כִּסְאוֹ is the object of וַיָּשֶׂם (rule 41).
+- 3:5 applied: "with" moved to "was filled"; חֵמָה has no preposition (rule 41).
+- 3:11 applied: "Keep your money" no longer sits on הַכֶּסֶף alone: "Keep" goes with נָתוּן and "your" with לָךְ, which BSB also renders "are given to you" for the people (rules 1, 32).

@@ -46,3 +46,9 @@ All 33 verses checked against the draft from Berean's table. 269 of the 332 draf
 - 49:23: וָרֹבּוּ "they shot" keeps "they aimed at" without "him", which belongs to the suffix of the next verb.
 
 2026-12-08 (lead): 49:28 "was" `t` now cites rule 14 (a supplied copula) instead of rule 35.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 49:19 declined: "by raiders" is the agent phrase of BSB's passive for גְּדוּד, the Hebrew subject; it stays on the noun (rule 54 by analogy).
+- 49:21 applied: the note on אִמְרֵי names the reading BSB follows, אִמְּרֵי "lambs", as the readings ledger has it (rule 43).
+- 49:25 applied: the three "with" go with "who blesses you", which takes "with" for the cognate object בִּרְכֹת; BSB states it again before each (rules 41, 32).

@@ -51,3 +51,9 @@ All 17 verses checked against the draft from Berean's table. 193 of the 250 draf
 
 - 2:15: the Hebrew is notoriously hard; "made" on עָשָׂה, "a portion" on וּשְׁאָר and "having" on לוֹ follow BSB's reading only.
 - 2:16: שָׂנֵא "hating" with "I" as subject is BSB's interpretation; I kept the link with a note rather than mark it.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:12 applied: עֵר is the adjective "awake", and "is" before it is `t` (rule 50).
+- 2:13 applied: both "with" moved to "You cover", because "cover with" takes it, and BSB states it again before בְּכִי, whose ב is a root letter (rules 41, 32).
+- 2:16 applied: the note on שָׂנֵא now says "he hates", a third-person verb (BSB footnote), not "hating".

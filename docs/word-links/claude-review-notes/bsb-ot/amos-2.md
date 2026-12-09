@@ -42,3 +42,8 @@ All 16 verses checked against the draft from Berean's table. 156 of the 203 draf
 - 2:13: כַּאֲשֶׁר תָּעִיק "as with" leaves the verb "presses" without English of its own; a peer may prefer `s` for תָּעִיק.
 
 2026-12-08 (lead, README-ot rules 36–37): 2:1, 2:4, 2:6: "judgment" joins אֲשִׁיבֶנּוּ (it names the suffix "it") and "My" is `t` (rules 36, 28).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:4 declined: "by the lies" is the agent phrase of the BSB's passive for the bare noun כִּזְבֵיהֶם; like an instrumental "by", it stays on the noun (rule 54 by analogy).
+- 2:14 declined: "by his strength" is an instrument phrase for the bare noun כֹּחוֹ; it stays on the noun (rule 54).

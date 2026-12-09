@@ -37,3 +37,8 @@ All 21 verses checked against the draft from Berean's table. 273 of the 330 draf
 
 - 14:7: "comes" on לְעֵת "at the time of" and "there will be" on יִהְיֶה follow meaning; the second וְהָיָה could also be `s` with "but" `t`.
 - 14:18: the verse is restructured from the table; the peer should check the three `t` lines against BSB's wording.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 14:12 declined: "with which" is the instrument of "strikes"; it stays on אֲשֶׁר (rule 54).
+- 14:18 declined: "with which" is the instrument of "strikes", as in 14:12; it stays on אֲשֶׁר (rule 54).

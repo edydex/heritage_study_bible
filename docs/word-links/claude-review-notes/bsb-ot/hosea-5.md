@@ -35,3 +35,7 @@ All 15 verses checked against the draft from Berean's table. 141 of the 167 draf
 
 - 5:7: אֶת read as "with" follows BSB's "along with"; if it is the object marker, "along with" is BSB's link and אֶת should be `s`.
 - 5:14: "where" is bracketed in the table; I treated it as the rendering of the ו of וְאֵין (rule 15) rather than `t` (rule 14).
+
+## Codex spot-check (2026-12-09, lead)
+
+- 5:9 declined: "what is certain" renders the substantive Niphal participle נֶאֱמָנָה as one phrase; its "is" belongs to the passive participle (rule 29), not a supplied copula.

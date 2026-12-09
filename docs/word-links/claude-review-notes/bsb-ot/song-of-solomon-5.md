@@ -28,3 +28,12 @@ All 16 verses checked against the draft from Berean's table. 152 of the 178 draf
 
 - 5:14: עֶשֶׁת is rare; "panel" is BSB's word for it, linked by meaning.
 - 5:7: "those" is the only supplied demonstrative made `t`; it renders no Hebrew word.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 5:2 applied: עֵר is "awake" and the copula "is" is `t` (rule 50).
+- 5:2 applied: "with" moved to "is drenched with", and the second "with" links back to it for the line whose verb is understood (rules 32, 41).
+- 5:5 applied: "with" moved to "dripped with", and the second "with" links back to it, as in 5:2 (rules 32, 41).
+- 5:8 applied: חוֹלַת is "sick" and the copula "am" is `t`, as in 2:5 (rule 50).
+- 5:13 applied: "with" moved to "dripping with", as in 5:5 (rule 41).
+- 5:14 applied: "with" moved to "bedecked with"; "with beryl" stays on בַּתַּרְשִׁישׁ, whose ב carries it (rule 41).

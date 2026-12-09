@@ -35,3 +35,8 @@ All 13 verses checked against the draft from Berean's table. 142 of the 168 draf
 ## Doubts left open
 
 - 2:4: the sense of נִהְיָה is debated; "bitter" follows BSB, and "with" goes with the cognate object נְהִי.
+
+## Codex spot-check (2026-12-09, lead)
+
+- 2:4 declined: "with … lamentation" is a manner phrase for the cognate noun נְהִי; it stays on the noun (rule 54).
+- 2:8 declined: שׁוּבֵי מִלְחָמָה is a construct chain, and "from" renders the construct link on the second noun (rule 4).
