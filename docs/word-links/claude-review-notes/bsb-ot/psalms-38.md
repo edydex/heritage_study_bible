@@ -31,3 +31,5 @@ All 22 verses checked against the draft from Berean's table. 114 of the 152 draf
 - 38:4: רֹאשִׁי "my head" keeps the table's "me" (have gone over my head).
 - 38:13: יִפְתַּח is third person ("he does not open"); BSB keeps the speaker's "I", which stays with the verb.
 - 38:15: the opening כִּי has no English and stays `s`.
+
+2026-12-09 (lead): 38:6 כָּל־הַיּוֹם is split into "all" / "day long", as everywhere else in Psalms.
