@@ -54,3 +54,5 @@ All 26 verses checked against the draft from Berean's table. 260 of the 343 draf
 - 2:14: "has" stays with עֵינָיו (his eyes), as BSB renders the suffix's possession with "has".
 - 2:20: אֲנִי (I) is `s`, because BSB makes "my heart" the subject.
 - 2:22: לִבּוֹ (of his heart) stays `s`; BSB's "striving" renders only רַעְיוֹן.
+
+2026-12-09 (lead): 2:24 is now variant place eccl-2-24 (the Septuagint "than to eat", which the BSB follows): שֶׁיֹּאכַל is `s` and "than to eat" `t` (rule 12).

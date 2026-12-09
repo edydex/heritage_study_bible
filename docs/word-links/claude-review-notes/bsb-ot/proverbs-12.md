@@ -40,3 +40,5 @@ All 28 verses checked against the draft from Berean's table. 155 of the 195 draf
 - 12:17: "He who" is bracketed in the table; I linked it as the subject the verb carries, as "one who utters" on the same word in 14:25.
 
 2026-12-08 (lead, rule 43): 12:28 אַל links to "to" with a note (the BSB reads אֶל); "leads" is a supplied verb, `t`.
+
+2026-12-09 (lead): 12:28 is now variant place prov-12-28b (the Septuagint "to death", which the BSB follows): אַל־מָוֶת is `s` and "to death" `t` (rule 12), replacing the rule-43 reading of אַל as אֶל.

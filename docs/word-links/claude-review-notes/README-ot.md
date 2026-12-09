@@ -269,7 +269,7 @@ every reviewer handles these the same way.
     (Joshua 3:12), מִזֶּה וּמִזֶּה "on both sides" (Joshua 8:33).
 43. **The BSB reads the same consonants another way**, with no variant place
     recorded: other vowels or another word division (Micah 6:10 הַאִשׁ read as
-    "Can I forget"; Proverbs 12:28 אַל read as אֶל "to"; Proverbs 30:1
+    "Can I forget"; Proverbs 30:1
     לְאִיתִיאֵל read as "I am weary, O God"). The word links to the BSB's
     rendering, with a note naming the reading it follows, as rules 11 and 38
     do for qere and ketiv. Where the BSB follows different consonants or
