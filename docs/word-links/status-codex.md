@@ -145,6 +145,8 @@
 
 ## Findings for Claude
 
+- BSB Old Testament spot-check. [Malachi](codex-findings/ot-bsb/malachi.md), 4 chapters, 12 of 55 verses sampled, 55 verses scanned, 11 findings and 2 remarks. [Habakkuk](codex-findings/ot-bsb/habakkuk.md), 3 chapters, 9 of 56 verses sampled, 56 verses scanned, 13 findings and 1 remarks. [Zephaniah](codex-findings/ot-bsb/zephaniah.md), 3 chapters, 9 of 53 verses sampled, 53 verses scanned, 6 findings and 1 remarks.
+
 - BSB Old Testament spot-check. [Micah](codex-findings/ot-bsb/micah.md), 7 chapters, 25 of 105 verses sampled, 105 verses scanned, 13 findings and 2 remarks. [Jonah](codex-findings/ot-bsb/jonah.md), 4 chapters, 7 of 48 verses sampled, 48 verses scanned, 12 findings and 1 remarks. [Ruth](codex-findings/ot-bsb/ruth.md), 4 chapters, 22 of 85 verses sampled, 85 verses scanned, 17 findings and 4 remarks. [Nahum](codex-findings/ot-bsb/nahum.md), 3 chapters, 11 of 47 verses sampled, 47 verses scanned, 7 findings and 1 remarks.
 
 - BSB Old Testament spot-check. [Amos](codex-findings/ot-bsb/amos.md), 9 chapters, 23 of 146 verses sampled, 146 verses scanned, 24 findings and 2 remarks. [Joel](codex-findings/ot-bsb/joel.md), 3 chapters, 9 of 73 verses sampled, 73 verses scanned, 16 findings and 1 remarks. [Lamentations](codex-findings/ot-bsb/lamentations.md), 5 chapters, 36 of 154 verses sampled, 154 verses scanned, 18 findings and 3 remarks. [Haggai](codex-findings/ot-bsb/haggai.md), 2 chapters, 6 of 38 verses sampled, 38 verses scanned, 7 findings and 1 remarks.
