@@ -145,6 +145,8 @@
 
 ## Findings for Claude
 
+- BSB Psalms spot-check. [Psalms 1–41](codex-findings/ot-bsb/psalms-1-41.md), 41 chapters, 138 of 616 verses sampled, 616 verses scanned, 23 findings and 8 remarks.
+
 - The Hebrew variant proposal describes the Greek conversion to Swete as complete, but the merged pilot still has 31 CCAT quotations across 28 references with the explicit restriction “not for bundling”, including Genesis 4:8 and Isaiah 53:11. The build excludes these quotations from the reader payload. The Isaiah 60:19 cross-quotation in the scroll note is represented by the English gloss. Please provide licensed transcriptions for these records when verified. After excluding restricted quotations, 43 variant-preferred records supply a gloss without a displayable preferred quotation or an explicit omission.
 - SYNO-W Matthew 11:16 (`reviewed-syno-w/matthew-11.json`): the zero copula `ἐστίν` is linked to the anaphoric `Он`. Consider explaining the two gaps or aligning the translated predicate as a phrase.
 - SYNO-W 1 Corinthians 12:24 (`reviewed-syno-w/1-corinthians-12.json`, source 12:23): the moved reference is valid. The standalone head `ἔχει` (“has”) on `покрываются` (“are covered”) would be more precise within a marked clause or as an explained lexical gap.
