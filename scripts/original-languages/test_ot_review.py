@@ -163,7 +163,8 @@ class RegisteredReviews(unittest.TestCase):
             self.assertIn({'file': str(path), 'sha256': tool.sha(path)}, index['reviewedResources'])
             self.assertEqual([ranges(g) for g in ezekiel['verses']['2:3']['groups']], [ranges(g) for g in draft['verses']['2:3']['groups']])
             self.assertTrue(all(g['method'] == builder.REVIEW_METHOD for g in ezekiel['verses']['2:3']['groups']))
-            for name in ('genesis.json', 'psalms.json'):
+            # Books with no registered chapter come out byte for byte the same.
+            for name in ('daniel.json', 'psalms.json'):
                 self.assertEqual((output / name).read_bytes(), (builder.OUTPUT / name).read_bytes())
             # Applying again changes nothing.
             before = {p.name: p.read_bytes() for p in output.glob('*.json')}

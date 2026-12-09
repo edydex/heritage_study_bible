@@ -38,3 +38,5 @@ All 27 verses checked against the draft from Berean's table. 308 of the 398 draf
 ## Doubts left open
 
 - 6:5, 6:20: "all" for אִישׁ (each man) follows BSB's recast "all your people will charge straight"; it could also be read as supplied.
+
+2026-12-08 (lead): 6:26 "is" in "Cursed … is the man" moved from `t` to אָרוּר, the passive participle (rule 29), as in Genesis 3:14, 3:17, 4:11 and Malachi 1:14.

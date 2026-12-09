@@ -109,14 +109,15 @@ describe('compact Old Testament link files', () => {
     expect(expandCompactWordLinks(nt).verses['1:1'].groups[0]).toEqual(group)
   })
 
-  it('cover a Genesis 1:4 folded word with the phrase that carries it', () => {
-    const { result, sourceBook } = chapter('Genesis', 1)
-    const hebrew = sourceBook.chapters[0].verses[3].text
+  it('cover a folded word with the phrase that carries it (Ezekiel 4:3, a draft chapter)', () => {
+    // בֵּינְךָ … וּבֵין are one table row, "between yourself". Ezekiel stays a draft for a long time.
+    const { result, sourceBook } = chapter('Ezekiel', 4)
+    const hebrew = sourceBook.chapters[3].verses[2].text
     const words = hebrew.split(' ')
-    const between = result.secondary.get('1:4').filter(link => [words[6], words[8]].includes(phrase(hebrew, link)))
+    const between = result.secondary.get('4:3').filter(link => [words[8], words[9]].includes(phrase(hebrew, link)))
     expect(between).toHaveLength(2)
     expect(new Set(between.map(link => link.id)).size).toBe(1)
-    expect(between[0].label.endsWith('↔ from')).toBe(true)
+    expect(between[0].label.endsWith('↔ between yourself')).toBe(true)
   })
 })
 

@@ -87,8 +87,8 @@ from the table.
    when the carrier is clear. Examples:
    - numbers: עֶשְׂרִים אֶלֶף → "20,000";
    - a negative with its verb: לֹא הֵמִיתוּ → "They had not killed";
-   - repeated words: בֵּין … וּבֵין → "from" (Genesis 1:4), and an infinitive
-     absolute with its finite verb;
+   - repeated words: בֵּין … וּבֵין → "from" (Genesis 1:4; a review now
+     follows rule 46), and an infinitive absolute with its finite verb;
    - names in two words: בֵּית־חוֹרֹן → "Beth-horon".
 
    The builder linked the plain cases (marked `+folded`). Decide the rest; if
@@ -277,3 +277,44 @@ every reviewer handles these the same way.
     is `s` and the English `t`, naming the witness. Each such place is listed
     in `ot-bsb-unrecorded-readings.tsv` for the variant layer.
 
+## Decisions from the fourth wave (Genesis, 2026-12-08)
+
+44. **A name the BSB prints for a Hebrew pronoun written as its own word**,
+    an independent pronoun (הוּא, הִיא) or a suffixed object marker (אֹתוֹ,
+    אֹתָהּ), links to that word with a note, as in the New Testament (README
+    rule 7): "Rahab" for הִיא (Joshua 2:6), "Ehud" for הוּא (Judges 3:24). A
+    name for a suffix on a noun, verb or preposition stays `t` (rule 36), and
+    so does a name the BSB takes from a verb ending (rule 14).
+45. **Ages and counts with a repeated unit** ("930 years" for תְּשַׁע מֵאוֹת
+    שָׁנָה וּשְׁלֹשִׁים שָׁנָה): the number words join into one group across the
+    units, since nothing else carries them (rules 8, 20); the first unit word
+    takes "years", and the repeated unit words are `s` (rule 42). "old" and
+    "the age of" with no Hebrew behind them are `t`.
+46. **בֵּין … וּבֵין** ("from", "between … and"): the first בֵּין takes the
+    English, and וּבֵין is `s` unless the BSB gives it English of its own, such
+    as "and" (rule 42). This replaces the builder's join in rule 8's example.
+47. **"Named" for קָרָא with שֵׁם.** Where the BSB renders "call the name" by
+    one English verb ("named", "was called"), the verb קָרָא takes it (rule 2).
+    A שֵׁם with no English of its own joins the verb's group when it stands
+    right after the verb (Genesis 19:22, 26:20); with other words between, it
+    is `s` with a note that its sense is in "named" (Genesis 3:20, 22:14,
+    41:51). A suffix the BSB renders ("named him") keeps its pronoun, and
+    where the BSB prints "name" or "named" for a verbless שֵׁם clause ("one was
+    named Peleg", Genesis 10:25), שֵׁם takes it.
+48. **"the whole" (or "the entire") for כָּל before a noun with the article**
+    (כָּל־הָאָרֶץ "the whole earth", Genesis 11:1) stays on כָּל: the English article belongs to
+    "whole", and the noun's ה has no English of its own (rule 16 does not
+    move it).
+49. **A distant folded word (rule 20) after rule 47.** Join a word to a
+    carrier further away only where the English renders the two together and
+    neither alone: וַיִּשָּׂא … קֹלוֹ "aloud" (Genesis 27:38), מַיִם across הָיָה
+    in "floodwaters" (7:6). Where the verb's English already renders it and
+    the far word only adds what English leaves unsaid, the far word is `s`
+    with a note: שֵׁם with "named" (rule 47), a cognate noun (פָּרֶץ with
+    "broken out", 38:29), מֵעָלֶיהָ with "removed" (38:14).
+    The body part in "lifted up his eyes" and "put out his hand" is such a
+    word: "looked up" and "reached out" are the verb's English, so עֵינָיו and
+    יָדוֹ further away are `s` (Genesis 13:10, 19:10, 22:4).
+50. **A participle the BSB renders as a noun or an adjective** ("is ruler",
+    Genesis 45:26; "is ill", 48:1) is linked like that noun or adjective, and
+    the copula before it is `t` (rules 14, 29), as in Proverbs.
