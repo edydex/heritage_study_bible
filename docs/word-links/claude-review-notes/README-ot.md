@@ -321,7 +321,7 @@ every reviewer handles these the same way.
 
 ## Decisions from the Psalms reviews (2026-12-09)
 
-51. **A negative wish or command** with אַל, לֹא or פֶּן ("Let me never be put
+51. **A negative wish or command** with אַל, לֹא, בַּל or פֶּן ("Let me never be put
     to shame", "May they not …", "do not let"): the "Let/May" goes with the
     negative, as rule 25 says, and so does "not" or "never" (rule 49 where
     "never" joins לְעוֹלָם). The subject pronoun goes with the verb (rule 2).
