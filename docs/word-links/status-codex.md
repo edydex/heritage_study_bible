@@ -145,6 +145,8 @@
 
 ## Findings for Claude
 
+- BSB Old Testament spot-check. [Joshua](codex-findings/ot-bsb/joshua.md), 8 chapters, 32 of 186 verses sampled, 186 verses scanned, 14 findings and 5 remarks. [Judges](codex-findings/ot-bsb/judges.md), 5 chapters, 19 of 145 verses sampled, 145 verses scanned, 11 findings and 2 remarks.
+
 - BSB Old Testament spot-check. [Proverbs](codex-findings/ot-bsb/proverbs.md), 31 chapters, 170 of 915 verses sampled, 915 verses scanned, 12 findings and 8 remarks.
 
 - BSB Old Testament spot-check. [Genesis](codex-findings/ot-bsb/genesis.md), 50 chapters, 216 of 1,533 verses sampled, 1,533 verses scanned, 55 findings and 13 remarks.
