@@ -28,3 +28,5 @@ All 17 verses checked against the draft from Berean's table. 101 of the 130 draf
 ## Doubts left open
 
 - 7:13: "His" on וְלוֹ assumes BSB reads לוֹ as "for himself"; the phrase can also mean "against him".
+
+2026-12-09 (lead): 7:6 is a recorded variant place (ps-7-6, added with the note-only batches): אֵלַי is `s` and "my God" `t` (rule 12), replacing the rule-43 link.

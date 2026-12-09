@@ -44,3 +44,5 @@ All 36 verses checked against the draft from Berean's table. 218 of the 276 draf
 
 - 69:10: "I" could instead go with the verb וָאֶבְכֶּה (rule 2), leaving נַפְשִׁי `s`.
 - 69:33: "His captive people" stays on אֲסִירָיו "his prisoners"; "people" could be `t`.
+
+2026-12-09 (lead): 69:22 is a recorded variant place (ps-69-22, added with the note-only batches): וְלִשְׁלוֹמִים is `s` and "a retribution" and "and" `t` (rule 12), replacing the rule-43 link.
