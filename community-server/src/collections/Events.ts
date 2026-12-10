@@ -102,6 +102,13 @@ export const Events: CollectionConfig = {
               ru: 'Необязательно. В календаре видно название места; нажатие на него показывает этот адрес с кнопками «Скопировать адрес» и Google или Apple Карты.' } },
             defaultValue: async ({ req }) => churchDefault(req, church => church.calendarDefaultAddress || null, null) },
           { name: 'description', label: { en: 'Description', ru: 'Описание' }, type: 'textarea' },
+          { name: 'coverImage', label: { en: 'Cover picture (optional)', ru: 'Обложка (необязательно)' }, type: 'upload', relationTo: 'media',
+            admin: { description: { en: 'Shown at the top of the event page and in link previews when the event is shared. A wide photo works best.',
+              ru: 'Показывается вверху страницы события и в превью ссылки, когда событием делятся. Лучше всего подходит широкое фото.' } } },
+          // How the event page shows its title with the cover picture.
+          { name: 'coverStyle', label: { en: 'Title placement', ru: 'Где название' }, type: 'select', defaultValue: 'overlay',
+            options: [{ label: { en: 'On the picture', ru: 'На картинке' }, value: 'overlay' }, { label: { en: 'Below the picture', ru: 'Под картинкой' }, value: 'above' }],
+            admin: { condition: data => Boolean(data?.coverImage), components: { Field: '@/components/CoverStyleField#default' } } },
           {
             name: 'visibility', label: { en: 'Who can see it?', ru: 'Кто видит?' }, type: 'select', required: true, defaultValue: 'inherit',
             options: [
