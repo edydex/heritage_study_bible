@@ -75,6 +75,8 @@ OWNERS = {
     'src/data/ukrkTextAdditions.json': 'codex',
     'public/data/verse-layout/UKRK.json': 'codex',
     'docs/word-links/status-codex.md': 'codex',
+    'docs/word-links/codex-drafts/': 'codex',
+    'docs/word-links/codex-findings/': 'codex',
     # App code and deploys: Claude from 2026-12-04 (owner's decision).
     'src/': 'claude',
     'e2e/': 'claude',
