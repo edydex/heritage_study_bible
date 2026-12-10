@@ -1,0 +1,454 @@
+# Old Testament BSB review: Exodus 20
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 20:1
+HE: וַיְדַבֵּ֣ר אֱלֹהִ֔ים אֵ֛ת כָּל־הַדְּבָרִ֥ים הָאֵ֖לֶּה לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֣ר 1:אֱלֹהִ֔ים 2:אֵ֛ת 3:כָּל־ 4:הַדְּבָרִ֥ים 5:הָאֵ֖לֶּה 6:לֵאמֹֽר׃
+EN: And God spoke all these words:
+g 0 = And + spoke
+g 1 = God
+g 3 = all
+g 4 = words
+g 5 = these
+s 2 = The object marker has no English counterpart.
+s 6 = The quotation boundary conveys לֵאמֹר “saying”.
+
+@ 20:2
+HE: אָֽנֹכִ֖י יְהוָ֣ה אֱלֹהֶ֑יךָ אֲשֶׁ֧ר הוֹצֵאתִ֛יךָ מֵאֶ֥רֶץ מִצְרַ֖יִם מִבֵּ֥ית עֲבָדִֽים׃
+TOK: 0:אָֽנֹכִ֖י 1:יְהוָ֣ה 2:אֱלֹהֶ֑יךָ 3:אֲשֶׁ֧ר 4:הוֹצֵאתִ֛יךָ 5:מֵאֶ֥רֶץ 6:מִצְרַ֖יִם 7:מִבֵּ֥ית 8:עֲבָדִֽים׃
+EN: “I am the#0 LORD your God, who brought you out#0 of#0 the#1 land of#1 Egypt, out#1 of#2 the#2 house of#3 slavery.
+g 0 = I
+g 1 = the#0 LORD
+g 2 = your God
+g 3 = who
+g 4 = brought you out + out#1 // The BSB states the verbal direction again before “of the house”.
+g 5 = of#0 the land
+g 6 = of#1 Egypt
+g 7 = of#2 the house
+g 8 = of#3 slavery
+t am = The BSB supplies the copula in the verbless identification.
+
+@ 20:3
+HE: לֹֽ֣א יִהְיֶֽה־לְךָ֛ אֱלֹהִ֥ים אֲחֵרִ֖ים עַל־פָּנָֽיַ׃
+TOK: 0:לֹֽ֣א 1:יִהְיֶֽה־ 2:לְךָ֛ 3:אֱלֹהִ֥ים 4:אֲחֵרִ֖ים 5:עַל־ 6:פָּנָֽיַ׃
+EN: You shall have no other gods before Me.
+g 0 = no
+g 1 = shall have
+g 2 = You
+g 3 = gods
+g 4 = other
+g 5 = before
+g 6 = Me
+
+@ 20:4
+HE: לֹֽ֣א תַֽעֲשֶׂ֨ה־לְךָ֥ פֶ֨סֶל֙ וְכָל־תְּמוּנָ֔ה אֲשֶׁ֤ר בַּשָּׁמַ֨יִם֙ מִמַּ֔עַל וַאֲשֶׁ֥ר בָּאָ֖רֶץ מִתָּ֑חַת וַאֲשֶׁ֥ר בַּמַּ֖יִם מִתַּ֥חַת לָאָֽרֶץ׃
+TOK: 0:לֹֽ֣א 1:תַֽעֲשֶׂ֨ה־ 2:לְךָ֥ 3:פֶ֨סֶל֙ 4:וְכָל־ 5:תְּמוּנָ֔ה 6:אֲשֶׁ֤ר 7:בַּשָּׁמַ֨יִם֙ 8:מִמַּ֔עַל 9:וַאֲשֶׁ֥ר 10:בָּאָ֖רֶץ 11:מִתָּ֑חַת 12:וַאֲשֶׁ֥ר 13:בַּמַּ֖יִם 14:מִתַּ֥חַת 15:לָאָֽרֶץ׃
+EN: You shall not make for yourself an idol in#0 the#0 form of anything in#1 the#1 heavens above, on the#2 earth below, or in#2 the#3 waters beneath.
+g 0 = not
+g 1 = You shall + make
+g 2 = for yourself
+g 3 = an idol
+g 4 = of anything
+g 5 = in#0 the form
+g 7 = in#1 the heavens
+g 8 = above
+g 10 = on the earth
+g 11 = below
+g 12 = or
+g 13 = in#2 the waters
+g 14 = beneath
+s 6 9 = The BSB reduces the relatives to location phrases.
+s 15 = “Beneath” leaves its reference point “the earth” implicit.
+
+@ 20:5
+HE: לֹֽא־תִשְׁתַּחֲוֶ֥ה לָהֶ֖ם וְלֹ֣א תָעָבְדֵ֑ם כִּ֣י אָֽנֹכִ֞י יְהוָ֤ה אֱלֹהֶ֨יךָ֙ אֵ֣ל קַנָּ֔א פֹּ֠קֵד עֲוֺ֨ן אָבֹ֧ת עַל־בָּנִ֛ים עַל־שִׁלֵּשִׁ֥ים וְעַל־רִבֵּעִ֖ים לְשֹׂנְאָֽי׃
+TOK: 0:לֹֽא־ 1:תִשְׁתַּחֲוֶ֥ה 2:לָהֶ֖ם 3:וְלֹ֣א 4:תָעָבְדֵ֑ם 5:כִּ֣י 6:אָֽנֹכִ֞י 7:יְהוָ֤ה 8:אֱלֹהֶ֨יךָ֙ 9:אֵ֣ל 10:קַנָּ֔א 11:פֹּ֠קֵד 12:עֲוֺ֨ן 13:אָבֹ֧ת 14:עַל־ 15:בָּנִ֛ים 16:עַל־ 17:שִׁלֵּשִׁ֥ים 18:וְעַל־ 19:רִבֵּעִ֖ים 20:לְשֹׂנְאָֽי׃
+EN: You shall not bow down to#0 them#0 or worship them#1; for I, the#0 LORD your God#0, am a jealous God#1, visiting the#1 iniquity of#0 the#2 fathers on their children to#1 the#3 third and fourth generations of#1 those who hate Me,
+g 0 = not
+g 1 = You shall + bow down
+g 2 = to#0 them
+g 3 = or
+g 4 = worship them
+g 5 = for
+g 6 = I
+g 7 = the#0 LORD
+g 8 = your God
+g 9 = God#1
+g 10 = a jealous
+g 11 = visiting
+g 12 = the#1 iniquity
+g 13 = of#0 the fathers
+g 14 = on
+g 15 = children
+g 16 = to#1
+g 17 = the#3 third
+g 18 = and
+g 19 = fourth
+g 20 = of#1 those who hate Me
+t am = The BSB supplies a copula before “a jealous God”.
+t their = The Hebrew noun “children” has no possessive suffix.
+t generations = The ordinal numbers have no explicit unit noun.
+
+@ 20:6
+HE: וְעֹ֥שֶׂה חֶ֖סֶד לַאֲלָפִ֑ים לְאֹהֲבַ֖י וּלְשֹׁמְרֵ֥י מִצְוֺתָֽי׃
+TOK: 0:וְעֹ֥שֶׂה 1:חֶ֖סֶד 2:לַאֲלָפִ֑ים 3:לְאֹהֲבַ֖י 4:וּלְשֹׁמְרֵ֥י 5:מִצְוֺתָֽי׃
+EN: but showing loving devotion to a thousand generations of those who love Me and keep My commandments.
+g 0 = but showing
+g 1 = loving devotion
+g 2 = to a thousand
+g 3 = of those who love Me
+g 4 = and keep
+g 5 = My commandments
+t generations = The Hebrew gives the number without an explicit unit noun.
+
+@ 20:7
+HE: לֹ֥א תִשָּׂ֛א אֶת־שֵֽׁם־יְהוָ֥ה אֱלֹהֶ֖יךָ לַשָּׁ֑וְא כִּ֣י לֹ֤א יְנַקֶּה֙ יְהוָ֔ה אֵ֛ת אֲשֶׁר־יִשָּׂ֥א אֶת־שְׁמ֖וֹ לַשָּֽׁוְא׃
+TOK: 0:לֹ֥א 1:תִשָּׂ֛א 2:אֶת־ 3:שֵֽׁם־ 4:יְהוָ֥ה 5:אֱלֹהֶ֖יךָ 6:לַשָּׁ֑וְא 7:כִּ֣י 8:לֹ֤א 9:יְנַקֶּה֙ 10:יְהוָ֔ה 11:אֵ֛ת 12:אֲשֶׁר־ 13:יִשָּׂ֥א 14:אֶת־ 15:שְׁמ֖וֹ 16:לַשָּֽׁוְא׃
+EN: You shall not#0 take the#0 name#0 of the#1 LORD#0 your God in#0 vain#0, for the#2 LORD#1 will not#1 leave anyone unpunished who takes His name#1 in#1 vain#1.
+g 0 = not#0
+g 1 = You shall + take
+g 3 = the#0 name
+g 4 = of the LORD
+g 5 = your God
+g 6 = in#0 vain
+g 7 = for
+g 8 = not#1
+g 9 = will + leave + unpunished
+g 10 = the#2 LORD
+g 12 = anyone + who // The BSB renders the substantival relative “the one who” as “anyone … who”.
+g 13 = takes
+g 15 = His name
+g 16 = in#1 vain
+s 2 11 14 = The object marker has no English counterpart.
+
+@ 20:8
+HE: זָכ֛וֹר אֶת־י֥וֹם הַשַּׁבָּ֖ת לְקַדְּשֽׁוֹ׃
+TOK: 0:זָכ֛וֹר 1:אֶת־ 2:י֥וֹם 3:הַשַּׁבָּ֖ת 4:לְקַדְּשֽׁוֹ׃
+EN: Remember the Sabbath day by keeping it holy.
+g 0 = Remember
+g 2 = day
+g 3 = the Sabbath
+g 4 = by keeping it holy
+s 1 = The object marker has no English counterpart.
+
+@ 20:9
+HE: שֵׁ֤שֶׁת יָמִים֙ תַּֽעֲבֹ֔ד וְעָשִׂ֖יתָ כָּל־מְלַאכְתֶּֽךָ׃
+TOK: 0:שֵׁ֤שֶׁת 1:יָמִים֙ 2:תַּֽעֲבֹ֔ד 3:וְעָשִׂ֖יתָ 4:כָּל־ 5:מְלַאכְתֶּֽךָ׃
+EN: Six days you shall labor and do all your work,
+g 0 = Six
+g 1 = days
+g 2 = you shall labor
+g 3 = and do
+g 4 = all
+g 5 = your work
+
+@ 20:10
+HE: וְי֨וֹם֙ הַשְּׁבִיעִ֔י שַׁבָּ֖ת לַיהוָ֣ה אֱלֹהֶ֑יךָ לֹֽ֣א־תַעֲשֶׂ֨ה כָל־מְלָאכָ֜ה אַתָּ֣ה׀ וּבִנְךָֽ֣־וּבִתֶּ֗ךָ עַבְדְּךָ֤ וַאֲמָֽתְךָ֙ וּבְהֶמְתֶּ֔ךָ וְגֵרְךָ֖ אֲשֶׁ֥ר בִּשְׁעָרֶֽיךָ׃
+TOK: 0:וְי֨וֹם֙ 1:הַשְּׁבִיעִ֔י 2:שַׁבָּ֖ת 3:לַיהוָ֣ה 4:אֱלֹהֶ֑יךָ 5:לֹֽ֣א־ 6:תַעֲשֶׂ֨ה 7:כָל־ 8:מְלָאכָ֜ה 9:אַתָּ֣ה׀ 10:וּבִנְךָֽ֣־ 11:וּבִתֶּ֗ךָ 12:עַבְדְּךָ֤ 13:וַאֲמָֽתְךָ֙ 14:וּבְהֶמְתֶּ֔ךָ 15:וְגֵרְךָ֖ 16:אֲשֶׁ֥ר 17:בִּשְׁעָרֶֽיךָ׃
+EN: but the#0 seventh day is a Sabbath to the#1 LORD your#0 God, on which you#0 must not do any work—neither you#1, nor#0 your#1 son or#0 daughter, nor#1 your#2 manservant or#1 maidservant or#2 livestock, nor#2 the#2 foreigner within your#3 gates.
+g 0 = but + day
+g 1 = the#0 seventh
+g 2 = a Sabbath
+g 3 = to the LORD
+g 4 = your#0 God
+g 5 = not + neither // The BSB repeats the negation when introducing the list.
+g 6 = you#0 must + do
+g 7 = any
+g 8 = work
+g 9 = you#1
+g 10 = nor#0 your son
+g 11 = or#0 daughter
+g 12 = your#2 manservant
+g 13 = or#1 maidservant
+g 14 = or#2 livestock
+g 15 = nor#2 the foreigner
+g 17 = within your gates
+s 16 = The BSB renders the relative as a prepositional modifier.
+t on which = The BSB supplies a relative connecting the prohibition to the Sabbath.
+t is = The BSB supplies a copula before “a Sabbath”.
+t nor#1 = The list has no conjunction before עַבְדְּךָ.
+
+@ 20:11
+HE: כִּ֣י שֵֽׁשֶׁת־יָמִים֩ עָשָׂ֨ה יְהוָ֜ה אֶת־הַשָּׁמַ֣יִם וְאֶת־הָאָ֗רֶץ אֶת־הַיָּם֙ וְאֶת־כָּל־אֲשֶׁר־בָּ֔ם וַיָּ֖נַח בַּיּ֣וֹם הַשְּׁבִיעִ֑י עַל־כֵּ֗ן בֵּרַ֧ךְ יְהוָ֛ה אֶת־י֥וֹם הַשַּׁבָּ֖ת וַֽיְקַדְּשֵֽׁהוּ׃
+TOK: 0:כִּ֣י 1:שֵֽׁשֶׁת־ 2:יָמִים֩ 3:עָשָׂ֨ה 4:יְהוָ֜ה 5:אֶת־ 6:הַשָּׁמַ֣יִם 7:וְאֶת־ 8:הָאָ֗רֶץ 9:אֶת־ 10:הַיָּם֙ 11:וְאֶת־ 12:כָּל־ 13:אֲשֶׁר־ 14:בָּ֔ם 15:וַיָּ֖נַח 16:בַּיּ֣וֹם 17:הַשְּׁבִיעִ֑י 18:עַל־ 19:כֵּ֗ן 20:בֵּרַ֧ךְ 21:יְהוָ֛ה 22:אֶת־ 23:י֥וֹם 24:הַשַּׁבָּ֖ת 25:וַֽיְקַדְּשֵֽׁהוּ׃
+EN: For in#0 six days the#0 LORD#0 made the#1 heavens and#0 the#2 earth and#1 the#3 sea and#2 all that is in#1 them, but on the#4 seventh day#0 He rested. Therefore the#5 LORD#1 blessed the#6 Sabbath day#1 and#3 set it apart as holy.
+g 0 = For
+g 1 = six
+g 2 = days
+g 3 = made
+g 4 = the#0 LORD
+g 6 = the#1 heavens
+g 7 = and#0
+g 8 = the#2 earth
+g 10 = the#3 sea
+g 11 = and#2
+g 12 = all
+g 13 = that
+g 14 = in#1 them
+g 15 = but + He rested
+g 16 = on + day#0
+g 17 = the#4 seventh
+g 18 19 = Therefore
+g 20 = blessed
+g 21 = the#5 LORD
+g 23 = day#1
+g 24 = the#6 Sabbath
+g 25 = and#3 set it apart as holy
+s 5 9 22 = The object marker has no English counterpart.
+t and#1 = The Hebrew gives no conjunction before “the sea”.
+t in#0 = The BSB adds the temporal preposition to the bare duration.
+t is = The BSB supplies the copula in the relative clause.
+
+@ 20:12
+HE: כַּבֵּ֥ד אֶת־אָבִ֖יךָ וְאֶת־אִמֶּ֑ךָ לְמַ֨עַן֙ יַאֲרִכ֣וּן יָמֶ֔יךָ עַ֚ל הָאֲדָמָ֔ה אֲשֶׁר־יְהוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֥ן לָֽךְ׃
+TOK: 0:כַּבֵּ֥ד 1:אֶת־ 2:אָבִ֖יךָ 3:וְאֶת־ 4:אִמֶּ֑ךָ 5:לְמַ֨עַן֙ 6:יַאֲרִכ֣וּן 7:יָמֶ֔יךָ 8:עַ֚ל 9:הָאֲדָמָ֔ה 10:אֲשֶׁר־ 11:יְהוָ֥ה 12:אֱלֹהֶ֖יךָ 13:נֹתֵ֥ן 14:לָֽךְ׃
+EN: Honor your#0 father and mother, so that#0 your#1 days may be long in the#0 land that#1 the#1 LORD your#2 God is giving you.
+g 0 = Honor
+g 2 = your#0 father
+g 3 = and
+g 4 = mother
+g 5 = so that
+g 6 = may be long
+g 7 = your#1 days
+g 8 = in
+g 9 = the#0 land
+g 10 = that#1
+g 11 = the#1 LORD
+g 12 = your#2 God
+g 13 = is giving
+g 14 = you
+s 1 = The object marker has no English counterpart.
+
+@ 20:13
+HE: לֹ֖א תִּרְצָֽח׃
+TOK: 0:לֹ֖א 1:תִּרְצָֽח׃
+EN: You shall not murder.
+g 0 = not
+g 1 = You shall + murder
+
+@ 20:14
+HE: לֹ֖א תִּנְאָֽף׃
+TOK: 0:לֹ֖א 1:תִּנְאָֽף׃
+EN: You shall not commit adultery.
+g 0 = not
+g 1 = You shall + commit adultery
+
+@ 20:15
+HE: לֹ֖א תִּגְנֹֽב׃
+TOK: 0:לֹ֖א 1:תִּגְנֹֽב׃
+EN: You shall not steal.
+g 0 = not
+g 1 = You shall + steal
+
+@ 20:16
+HE: לֹֽא־תַעֲנֶ֥ה בְרֵעֲךָ֖ עֵ֥ד שָֽׁקֶר׃
+TOK: 0:לֹֽא־ 1:תַעֲנֶ֥ה 2:בְרֵעֲךָ֖ 3:עֵ֥ד 4:שָֽׁקֶר׃
+EN: You shall not bear false witness against your neighbor.
+g 0 = not
+g 1 = You shall + bear
+g 2 = against your neighbor
+g 3 = witness
+g 4 = false
+
+@ 20:17
+HE: לֹ֥א תַחְמֹ֖ד בֵּ֣ית רֵעֶ֑ךָ לֹֽא־תַחְמֹ֞ד אֵ֣שֶׁת רֵעֶ֗ךָ וְעַבְדּ֤וֹ וַאֲמָתוֹ֙ וְשׁוֹר֣וֹ וַחֲמֹר֔וֹ וְכֹ֖ל אֲשֶׁ֥ר לְרֵעֶֽךָ׃
+TOK: 0:לֹ֥א 1:תַחְמֹ֖ד 2:בֵּ֣ית 3:רֵעֶ֑ךָ 4:לֹֽא־ 5:תַחְמֹ֞ד 6:אֵ֣שֶׁת 7:רֵעֶ֗ךָ 8:וְעַבְדּ֤וֹ 9:וַאֲמָתוֹ֙ 10:וְשׁוֹר֣וֹ 11:וַחֲמֹר֔וֹ 12:וְכֹ֖ל 13:אֲשֶׁ֥ר 14:לְרֵעֶֽךָ׃
+EN: You#0 shall#0 not#0 covet#0 your#0 neighbor’s#0 house. You#1 shall#1 not#1 covet#1 your#1 neighbor’s#1 wife, or#0 his#0 manservant or#1 maidservant, or#2 his#1 ox or#3 donkey, or#4 anything that belongs to your#2 neighbor.”
+g 0 = not#0
+g 1 = You#0 shall + covet#0
+g 2 = house
+g 3 = your#0 neighbor’s
+g 4 = not#1
+g 5 = You#1 shall + covet#1
+g 6 = wife
+g 7 = your#1 neighbor’s
+g 8 = or#0 his manservant
+g 9 = or#1 maidservant
+g 10 = or#2 his ox
+g 11 = or#3 donkey
+g 12 = or#4 anything
+g 13 = that
+g 14 = belongs to your neighbor
+
+@ 20:18
+HE: וְכָל־הָעָם֩ רֹאִ֨ים אֶת־הַקּוֹלֹ֜ת וְאֶת־הַלַּפִּידִ֗ם וְאֵת֙ ק֣וֹל הַשֹּׁפָ֔ר וְאֶת־הָהָ֖ר עָשֵׁ֑ן וַיַּ֤רְא הָעָם֙ וַיָּנֻ֔עוּ וַיַּֽעַמְד֖וּ מֵֽרָחֹֽק׃
+TOK: 0:וְכָל־ 1:הָעָם֩ 2:רֹאִ֨ים 3:אֶת־ 4:הַקּוֹלֹ֜ת 5:וְאֶת־ 6:הַלַּפִּידִ֗ם 7:וְאֵת֙ 8:ק֣וֹל 9:הַשֹּׁפָ֔ר 10:וְאֶת־ 11:הָהָ֖ר 12:עָשֵׁ֑ן 13:וַיַּ֤רְא 14:הָעָם֙ 15:וַיָּנֻ֔עוּ 16:וַיַּֽעַמְד֖וּ 17:מֵֽרָחֹֽק׃
+EN: When all the#0 people witnessed the#1 thunder and#0 lightning, the#2 sounding of the#3 ram’s horn, and#1 the#4 mountain enveloped in smoke, they trembled and#2 stood at a distance.
+g 0 = When all
+g 1 = the#0 people
+g 2 = witnessed
+g 4 = the#1 thunder
+g 5 = and#0
+g 6 = lightning
+g 8 = the#2 sounding
+g 9 = of the ram’s horn
+g 10 = and#1
+g 11 = the#4 mountain
+g 12 = enveloped in smoke
+g 15 = they trembled
+g 16 = and#2 stood
+g 17 = at a distance
+s 3 = The object marker has no English counterpart.
+s 7 = The BSB uses a comma for this coordinated item.
+s 13 14 = The BSB does not repeat the report that the people saw.
+
+@ 20:19
+HE: וַיֹּֽאמְרוּ֙ אֶל־מֹשֶׁ֔ה דַּבֵּר־אַתָּ֥ה עִמָּ֖נוּ וְנִשְׁמָ֑עָה וְאַל־יְדַבֵּ֥ר עִמָּ֛נוּ אֱלֹהִ֖ים פֶּן־נָמֽוּת׃
+TOK: 0:וַיֹּֽאמְרוּ֙ 1:אֶל־ 2:מֹשֶׁ֔ה 3:דַּבֵּר־ 4:אַתָּ֥ה 5:עִמָּ֖נוּ 6:וְנִשְׁמָ֑עָה 7:וְאַל־ 8:יְדַבֵּ֥ר 9:עִמָּ֛נוּ 10:אֱלֹהִ֖ים 11:פֶּן־ 12:נָמֽוּת׃
+EN: “Speak to#0 us#0 yourself and we#0 will#0 listen,” they said to#1 Moses. “But do not let God speak to#2 us#1, or we#1 will#1 die.”
+g 0 = they said
+g 1 = to#1
+g 2 = Moses
+g 3 = Speak
+g 4 = yourself
+g 5 = to#0 us
+g 6 = and we will listen
+g 7 = But do not let
+g 8 = speak
+g 9 = to#2 us
+g 10 = God
+g 11 = or
+g 12 = we#1 will die
+
+@ 20:20
+HE: וַיֹּ֨אמֶר מֹשֶׁ֣ה אֶל־הָעָם֮ אַל־תִּירָאוּ֒ כִּ֗י לְבַֽעֲבוּר֙ נַסּ֣וֹת אֶתְכֶ֔ם בָּ֖א הָאֱלֹהִ֑ים וּבַעֲב֗וּר תִּהְיֶ֧ה יִרְאָת֛וֹ עַל־פְּנֵיכֶ֖ם לְבִלְתִּ֥י תֶחֱטָֽאוּ׃
+TOK: 0:וַיֹּ֨אמֶר 1:מֹשֶׁ֣ה 2:אֶל־ 3:הָעָם֮ 4:אַל־ 5:תִּירָאוּ֒ 6:כִּ֗י 7:לְבַֽעֲבוּר֙ 8:נַסּ֣וֹת 9:אֶתְכֶ֔ם 10:בָּ֖א 11:הָאֱלֹהִ֑ים 12:וּבַעֲב֗וּר 13:תִּהְיֶ֧ה 14:יִרְאָת֛וֹ 15:עַל־ 16:פְּנֵיכֶ֖ם 17:לְבִלְתִּ֥י 18:תֶחֱטָֽאוּ׃
+EN: “Do not be#0 afraid,” Moses replied. “For God has come to#0 test you#0, so that the fear of Him may be#1 before you#1, to#1 keep you#2 from sinning.”
+g 0 = replied
+g 1 = Moses
+g 4 = Do not
+g 5 = be#0 afraid
+g 6 = For
+g 7 = to#0
+g 8 = test
+g 9 = you#0
+g 10 = has come
+g 11 = God
+g 12 = so that
+g 13 = may be
+g 14 = the fear of Him
+g 15 = before
+g 16 = you#1
+g 17 = to#1 keep + from // The BSB recasts the negative purpose “so as not to” as “keep … from”.
+g 18 = you#2 + sinning
+s 2 3 = The BSB omits a separate rendering of “to the people” after “replied”.
+
+@ 20:21
+HE: וַיַּעֲמֹ֥ד הָעָ֖ם מֵרָחֹ֑ק וּמֹשֶׁה֙ נִגַּ֣שׁ אֶל־הָֽעֲרָפֶ֔ל אֲשֶׁר־שָׁ֖ם הָאֱלֹהִֽים׃
+TOK: 0:וַיַּעֲמֹ֥ד 1:הָעָ֖ם 2:מֵרָחֹ֑ק 3:וּמֹשֶׁה֙ 4:נִגַּ֣שׁ 5:אֶל־ 6:הָֽעֲרָפֶ֔ל 7:אֲשֶׁר־ 8:שָׁ֖ם 9:הָאֱלֹהִֽים׃
+EN: And the#0 people stood at a distance as Moses approached the#1 thick darkness where God was.
+g 0 = And + stood
+g 1 = the#0 people
+g 2 = at a distance
+g 3 = as Moses
+g 4 5 = approached // The transitive English verb conveys the Hebrew directional preposition.
+g 6 = the#1 thick darkness
+g 7 8 = where
+g 9 = God
+t was = The BSB supplies a copula in the locative clause.
+
+@ 20:22
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה כֹּ֥ה תֹאמַ֖ר אֶל־בְּנֵ֣י יִשְׂרָאֵ֑ל אַתֶּ֣ם רְאִיתֶ֔ם כִּ֚י מִן־הַשָּׁמַ֔יִם דִּבַּ֖רְתִּי עִמָּכֶֽם׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:כֹּ֥ה 5:תֹאמַ֖ר 6:אֶל־ 7:בְּנֵ֣י 8:יִשְׂרָאֵ֑ל 9:אַתֶּ֣ם 10:רְאִיתֶ֔ם 11:כִּ֚י 12:מִן־ 13:הַשָּׁמַ֔יִם 14:דִּבַּ֖רְתִּי 15:עִמָּכֶֽם׃
+EN: Then the#0 LORD said to#0 Moses, “This is what you#0 are to#1 tell the#1 Israelites: ‘You have#0 seen for yourselves that I have#1 spoken to#2 you#1 from heaven.
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = This is what
+g 5 6 = you#0 are to tell // The BSB renders the Hebrew verb together with its directional preposition.
+g 7 8 = the#1 Israelites
+g 9 = You + for yourselves // The BSB expands the emphasis of the independent subject pronoun.
+g 10 = have#0 seen
+g 11 = that
+g 12 = from
+g 13 = heaven
+g 14 = I have spoken
+g 15 = to#2 you
+
+@ 20:23
+HE: לֹ֥א תַעֲשׂ֖וּן אִתִּ֑י אֱלֹ֤הֵי כֶ֙סֶף֙ וֵאלֹהֵ֣י זָהָ֔ב לֹ֥א תַעֲשׂ֖וּ לָכֶֽם׃
+TOK: 0:לֹ֥א 1:תַעֲשׂ֖וּן 2:אִתִּ֑י 3:אֱלֹ֤הֵי 4:כֶ֙סֶף֙ 5:וֵאלֹהֵ֣י 6:זָהָ֔ב 7:לֹ֥א 8:תַעֲשׂ֖וּ 9:לָכֶֽם׃
+EN: You are#0 not#0 to#0 make#0 any gods#0 alongside Me; you are#1 not#1 to#1 make#1 for yourselves gods#1 of silver or gold.
+g 0 = not#0
+g 1 = You are + to#0 make
+g 2 = alongside Me
+g 3 = any gods
+g 4 = of silver
+g 5 = or + gods#1
+g 6 = gold
+g 7 = not#1
+g 8 = you are + to#1 make
+g 9 = for yourselves
+
+@ 20:24
+HE: מִזְבַּ֣ח אֲדָמָה֮ תַּעֲשֶׂה־לִּי֒ וְזָבַחְתָּ֣ עָלָ֗יו אֶת־עֹלֹתֶ֙יךָ֙ וְאֶת־שְׁלָמֶ֔יךָ אֶת־צֹֽאנְךָ֖ וְאֶת־בְּקָרֶ֑ךָ בְּכָל־הַמָּקוֹם֙ אֲשֶׁ֣ר אַזְכִּ֣יר אֶת־שְׁמִ֔י אָב֥וֹא אֵלֶ֖יךָ וּבֵרַכְתִּֽיךָ׃
+TOK: 0:מִזְבַּ֣ח 1:אֲדָמָה֮ 2:תַּעֲשֶׂה־ 3:לִּי֒ 4:וְזָבַחְתָּ֣ 5:עָלָ֗יו 6:אֶת־ 7:עֹלֹתֶ֙יךָ֙ 8:וְאֶת־ 9:שְׁלָמֶ֔יךָ 10:אֶת־ 11:צֹֽאנְךָ֖ 12:וְאֶת־ 13:בְּקָרֶ֑ךָ 14:בְּכָל־ 15:הַמָּקוֹם֙ 16:אֲשֶׁ֣ר 17:אַזְכִּ֣יר 18:אֶת־ 19:שְׁמִ֔י 20:אָב֥וֹא 21:אֵלֶ֖יךָ 22:וּבֵרַכְתִּֽיךָ׃
+EN: You are to#0 make for Me an altar of earth, and#0 sacrifice on it your#0 burnt offerings#0 and#1 peace offerings#1, your#1 sheep and#2 goats and#3 cattle. In every place where I#0 cause My name to#1 be remembered, I#1 will come to#2 you#0 and#4 bless you#1.
+g 0 = an altar
+g 1 = of earth
+g 2 = You are to make
+g 3 = for Me
+g 4 = and#0 sacrifice
+g 5 = on it
+g 7 = your#0 burnt offerings
+g 8 = and#1
+g 9 = peace offerings
+g 11 = your#1 sheep and goats
+g 12 = and#3
+g 13 = cattle
+g 14 = In every
+g 15 = place
+g 16 = where
+g 17 = I#0 cause + to#1 be remembered
+g 19 = My name
+g 20 = I#1 will come
+g 21 = to#2 you
+g 22 = and#4 bless you
+s 6 10 18 = The object marker has no English counterpart.
+
+@ 20:25
+HE: וְאִם־מִזְבַּ֤ח אֲבָנִים֙ תַּֽעֲשֶׂה־לִּ֔י לֹֽא־תִבְנֶ֥ה אֶתְהֶ֖ן גָּזִ֑ית כִּ֧י חַרְבְּךָ֛ הֵנַ֥פְתָּ עָלֶ֖יהָ וַתְּחַֽלְלֶֽהָ׃
+TOK: 0:וְאִם־ 1:מִזְבַּ֤ח 2:אֲבָנִים֙ 3:תַּֽעֲשֶׂה־ 4:לִּ֔י 5:לֹֽא־ 6:תִבְנֶ֥ה 7:אֶתְהֶ֖ן 8:גָּזִ֑ית 9:כִּ֧י 10:חַרְבְּךָ֛ 11:הֵנַ֥פְתָּ 12:עָלֶ֖יהָ 13:וַתְּחַֽלְלֶֽהָ׃
+EN: Now if#0 you#0 make an altar of stones#0 for#0 Me, you#1 must not build it#0 with stones#1 shaped by tools; for#1 if#1 you#2 use a chisel on it#1, you#3 will defile it#2.
+g 0 = Now if
+g 1 = an altar
+g 2 = of stones
+g 3 = you#0 make
+g 4 = for#0 Me
+g 5 = not
+g 6 = you#1 must + build
+g 7 = with + stones#1 // The BSB gives the stone referent of the plural object suffix.
+g 8 = shaped by tools
+g 9 = for#1 if
+g 10 = a chisel
+g 11 = you#2 use
+g 12 = on it
+g 13 = you#3 will defile it
+t it#0 = The BSB supplies the altar as the singular object of “build”.
+
+@ 20:26
+HE: וְלֹֽא־תַעֲלֶ֥ה בְמַעֲלֹ֖ת עַֽל־מִזְבְּחִ֑י אֲשֶׁ֛ר לֹֽא־תִגָּלֶ֥ה עֶרְוָתְךָ֖ עָלָֽיו׃
+TOK: 0:וְלֹֽא־ 1:תַעֲלֶ֥ה 2:בְמַעֲלֹ֖ת 3:עַֽל־ 4:מִזְבְּחִ֑י 5:אֲשֶׁ֛ר 6:לֹֽא־ 7:תִגָּלֶ֥ה 8:עֶרְוָתְךָ֖ 9:עָלָֽיו׃
+EN: And you must not go up to My altar on#0 steps, lest your nakedness be exposed on#1 it.’
+g 0 = And + not
+g 1 = you must + go up
+g 2 = on#0 steps
+g 3 = to
+g 4 = My altar
+g 5 6 = lest
+g 7 = be exposed
+g 8 = your nakedness
+g 9 = on#1 it
