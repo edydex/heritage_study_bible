@@ -14,9 +14,23 @@ Codex's own folder; the registered files stay Claude's.
 5. Joshua 9–24 (472)
 6. Judges 6–21 (473)
 
-That is about 5,260 verses. Deliver book by book, one or more commits per
-book. Claude peer-reviews each book as it lands, so nothing waits for the
-whole set.
+7. 1 Samuel (810) and 2 Samuel (695)
+8. 1 Kings (816) and 2 Kings (719)
+9. 1 Chronicles (942) and 2 Chronicles (822)
+10. Ezra (280) and Nehemiah (406)
+11. Job (1,070)
+12. Isaiah (1,292)
+13. Jeremiah (1,364)
+14. Ezekiel (1,273) and Daniel (357, with its Aramaic chapters 2:4b–7:28)
+
+That is about 16,100 verses, the whole rest of the BSB Old Testament. This
+is phase 1 of `CODEX-OT-PROGRAM.md`. Deliver book by book, one or more
+commits per book. Claude peer-reviews each book as it lands, so nothing waits
+for the whole set.
+
+Samuel–Kings and Chronicles tell many events twice. Link a parallel the same
+way in both books where the Hebrew and the BSB agree. Samuel has many scroll
+readings (4QSamᵃ) in the variant layer; check each against rule 12.
 
 ## Where
 
