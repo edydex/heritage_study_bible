@@ -1,0 +1,307 @@
+# Old Testament BSB review: Leviticus 2
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 2:1
+HE: וְנֶ֗פֶשׁ כִּֽי־תַקְרִ֞יב קָרְבַּ֤ן מִנְחָה֙ לַֽיהוָ֔ה סֹ֖לֶת יִהְיֶ֣ה קָרְבָּנ֑וֹ וְיָצַ֤ק עָלֶ֙יהָ֙ שֶׁ֔מֶן וְנָתַ֥ן עָלֶ֖יהָ לְבֹנָֽה׃
+TOK: 0:וְנֶ֗פֶשׁ 1:כִּֽי־ 2:תַקְרִ֞יב 3:קָרְבַּ֤ן 4:מִנְחָה֙ 5:לַֽיהוָ֔ה 6:סֹ֖לֶת 7:יִהְיֶ֣ה 8:קָרְבָּנ֑וֹ 9:וְיָצַ֤ק 10:עָלֶ֙יהָ֙ 11:שֶׁ֔מֶן 12:וְנָתַ֥ן 13:עָלֶ֖יהָ 14:לְבֹנָֽה׃
+EN: “When anyone brings a grain offering#0 to#0 the LORD, his offering#1 must consist of fine flour. He is to#1 pour olive oil on#0 it#0, put frankincense on#1 it#1,
+g 0 = anyone
+g 1 = When
+g 2 = brings
+g 3 = a + offering#0
+g 4 = grain
+g 5 = to#0 the LORD
+g 6 = fine flour
+g 7 = must consist of
+g 8 = his offering
+g 9 = He is to pour
+g 10 = on#0 it
+g 11 = olive oil
+g 12 = put
+g 13 = on#1 it
+g 14 = frankincense
+
+@ 2:2
+HE: וֶֽהֱבִיאָ֗הּ אֶל־בְּנֵ֣י אַהֲרֹן֮ הַכֹּהֲנִים֒ וְקָמַ֨ץ מִשָּׁ֜ם מְלֹ֣א קֻמְצ֗וֹ מִסָּלְתָּהּ֙ וּמִשַּׁמְנָ֔הּ עַ֖ל כָּל־לְבֹנָתָ֑הּ וְהִקְטִ֨יר הַכֹּהֵ֜ן אֶת־אַזְכָּרָתָהּ֙ הַמִּזְבֵּ֔חָה אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַיהוָֽה׃
+TOK: 0:וֶֽהֱבִיאָ֗הּ 1:אֶל־ 2:בְּנֵ֣י 3:אַהֲרֹן֮ 4:הַכֹּהֲנִים֒ 5:וְקָמַ֨ץ 6:מִשָּׁ֜ם 7:מְלֹ֣א 8:קֻמְצ֗וֹ 9:מִסָּלְתָּהּ֙ 10:וּמִשַּׁמְנָ֔הּ 11:עַ֖ל 12:כָּל־ 13:לְבֹנָתָ֑הּ 14:וְהִקְטִ֨יר 15:הַכֹּהֵ֜ן 16:אֶת־ 17:אַזְכָּרָתָהּ֙ 18:הַמִּזְבֵּ֔חָה 19:אִשֵּׁ֛ה 20:רֵ֥יחַ 21:נִיחֹ֖חַ 22:לַיהוָֽה׃
+EN: and#0 bring it to#0 Aaron’s sons the#0 priests. The priest shall take a#0 handful of the#1 flour and#1 oil, together with all the#2 frankincense, and#2 burn this as a#1 memorial portion on the#3 altar, an offering made by fire, a#2 pleasing aroma to#1 the#4 LORD.
+g 0 = and#0 bring it
+g 1 = to#0
+g 2 = sons
+g 3 = Aaron’s
+g 4 = the#0 priests
+g 5 = shall take
+g 7 8 = a#0 handful
+g 9 = of the flour
+g 10 = and#1 oil
+g 11 = together with
+g 12 = all
+g 13 = the#2 frankincense
+g 14 = and#2 burn
+g 15 = The priest
+g 17 = as a memorial portion
+g 18 = on the altar
+g 19 = an offering made by fire
+g 20 = a#2 + aroma
+g 21 = pleasing
+g 22 = to#1 the LORD
+s 6 = “From there” is made specific in the following list of ingredients.
+s 16 = The object marker has no English counterpart.
+t this = Supplied object referring to the memorial portion which follows.
+
+@ 2:3
+HE: וְהַנּוֹתֶ֙רֶת֙ מִן־הַמִּנְחָ֔ה לְאַהֲרֹ֖ן וּלְבָנָ֑יו קֹ֥דֶשׁ קָֽדָשִׁ֖ים מֵאִשֵּׁ֥י יְהוָֽה׃
+TOK: 0:וְהַנּוֹתֶ֙רֶת֙ 1:מִן־ 2:הַמִּנְחָ֔ה 3:לְאַהֲרֹ֖ן 4:וּלְבָנָ֑יו 5:קֹ֥דֶשׁ 6:קָֽדָשִׁ֖ים 7:מֵאִשֵּׁ֥י 8:יְהוָֽה׃
+EN: The remainder of#0 the#0 grain offering shall belong to#0 Aaron and his sons; it is a most holy part of#1 the#1 offerings made by fire to#1 the#2 LORD.
+g 0 = The remainder
+g 1 = of#0
+g 2 = the#0 grain offering
+g 3 = to#0 Aaron
+g 4 = and his sons
+g 5 6 = a most holy
+g 7 = of#1 the offerings made by fire
+g 8 = to#1 the LORD
+t shall belong = Supplied verb expressing the Hebrew possessive phrase.
+t it is = Supplied pronoun and copula introducing the classification.
+t part = Supplied noun in the classification of this portion.
+
+@ 2:4
+HE: וְכִ֥י תַקְרִ֛ב קָרְבַּ֥ן מִנְחָ֖ה מַאֲפֵ֣ה תַנּ֑וּר סֹ֣לֶת חַלּ֤וֹת מַצֹּת֙ בְּלוּלֹ֣ת בַּשֶּׁ֔מֶן וּרְקִיקֵ֥י מַצּ֖וֹת מְשֻׁחִ֥ים בַּשָּֽׁמֶן׃
+TOK: 0:וְכִ֥י 1:תַקְרִ֛ב 2:קָרְבַּ֥ן 3:מִנְחָ֖ה 4:מַאֲפֵ֣ה 5:תַנּ֑וּר 6:סֹ֣לֶת 7:חַלּ֤וֹת 8:מַצֹּת֙ 9:בְּלוּלֹ֣ת 10:בַּשֶּׁ֔מֶן 11:וּרְקִיקֵ֥י 12:מַצּ֖וֹת 13:מְשֻׁחִ֥ים 14:בַּשָּֽׁמֶן׃
+EN: Now if you bring an#0 offering of#0 grain baked in an#1 oven, it must consist of#1 fine flour, either unleavened#0 cakes mixed with#0 oil#0 or unleavened#1 wafers coated with#1 oil#1.
+g 0 = Now if
+g 1 = you bring
+g 2 = an#0 offering
+g 3 = of#0 grain
+g 4 = baked
+g 5 = in an oven
+g 6 = fine flour
+g 7 = cakes
+g 8 = unleavened#0
+g 9 = mixed
+g 10 = with#0 oil
+g 11 = or + wafers
+g 12 = unleavened#1
+g 13 = coated
+g 14 = with#1 oil
+t it must consist of = Supplied clause introducing the prescribed ingredients.
+t either = Supplied marker for the two alternatives.
+
+@ 2:5
+HE: וְאִם־מִנְחָ֥ה עַל־הַֽמַּחֲבַ֖ת קָרְבָּנֶ֑ךָ סֹ֛לֶת בְּלוּלָ֥ה בַשֶּׁ֖מֶן מַצָּ֥ה תִהְיֶֽה׃
+TOK: 0:וְאִם־ 1:מִנְחָ֥ה 2:עַל־ 3:הַֽמַּחֲבַ֖ת 4:קָרְבָּנֶ֑ךָ 5:סֹ֛לֶת 6:בְּלוּלָ֥ה 7:בַשֶּׁ֖מֶן 8:מַצָּ֥ה 9:תִהְיֶֽה׃
+EN: If your offering#0 is a#0 grain offering#1 prepared on a#1 griddle, it must be unleavened bread made of fine flour mixed with oil.
+g 0 = If
+g 1 = a#0 grain offering
+g 2 = on
+g 3 = a#1 griddle
+g 4 = your offering
+g 5 = of fine flour
+g 6 = mixed
+g 7 = with oil
+g 8 = unleavened bread
+g 9 = it must be
+t is = Supplied copula in the condition about the offering.
+t prepared = Supplied participle describing preparation on the griddle.
+t made = Supplied participle introducing the ingredients.
+
+@ 2:6
+HE: פָּת֤וֹת אֹתָהּ֙ פִּתִּ֔ים וְיָצַקְתָּ֥ עָלֶ֖יהָ שָׁ֑מֶן מִנְחָ֖ה הִֽוא׃
+TOK: 0:פָּת֤וֹת 1:אֹתָהּ֙ 2:פִּתִּ֔ים 3:וְיָצַקְתָּ֥ 4:עָלֶ֖יהָ 5:שָׁ֑מֶן 6:מִנְחָ֖ה 7:הִֽוא׃
+EN: Crumble it#0 and pour oil on it#1; it#2 is a grain offering.
+g 0 = Crumble
+g 1 = it#0
+g 3 = and pour
+g 4 = on it
+g 5 = oil
+g 6 = a grain offering
+g 7 = it#2
+s 2 = “Into pieces” is implicit in “crumble”.
+t is = Supplied copula identifying the kind of offering.
+
+@ 2:7
+HE: וְאִם־מִנְחַ֥ת מַרְחֶ֖שֶׁת קָרְבָּנֶ֑ךָ סֹ֥לֶת בַּשֶּׁ֖מֶן תֵּעָשֶֽׂה׃
+TOK: 0:וְאִם־ 1:מִנְחַ֥ת 2:מַרְחֶ֖שֶׁת 3:קָרְבָּנֶ֑ךָ 4:סֹ֥לֶת 5:בַּשֶּׁ֖מֶן 6:תֵּעָשֶֽׂה׃
+EN: If your offering#0 is a#0 grain offering#1 cooked in a#1 pan, it must consist of fine flour with oil.
+g 0 = If
+g 1 = a#0 grain offering
+g 2 = in a pan
+g 3 = your offering
+g 4 = of fine flour
+g 5 = with oil
+g 6 = it must consist
+t is = Supplied copula in the condition about the offering.
+t cooked = Supplied participle expressing the use of the pan.
+
+@ 2:8
+HE: וְהֵבֵאתָ֣ אֶת־הַמִּנְחָ֗ה אֲשֶׁ֧ר יֵעָשֶׂ֛ה מֵאֵ֖לֶּה לַיהוָ֑ה וְהִקְרִיבָהּ֙ אֶל־הַכֹּהֵ֔ן וְהִגִּישָׁ֖הּ אֶל־הַמִּזְבֵּֽחַ׃
+TOK: 0:וְהֵבֵאתָ֣ 1:אֶת־ 2:הַמִּנְחָ֗ה 3:אֲשֶׁ֧ר 4:יֵעָשֶׂ֛ה 5:מֵאֵ֖לֶּה 6:לַיהוָ֑ה 7:וְהִקְרִיבָהּ֙ 8:אֶל־ 9:הַכֹּהֵ֔ן 10:וְהִגִּישָׁ֖הּ 11:אֶל־ 12:הַמִּזְבֵּֽחַ׃
+EN: When you bring to#0 the#0 LORD the#1 grain offering made in any of these ways, it#0 is to#1 be presented to#2 the#2 priest, and he shall take it#1 to#3 the#3 altar.
+g 0 = When you bring
+g 2 = the#1 grain offering
+g 4 = made
+g 5 = in any of these ways
+g 6 = to#0 the LORD
+g 7 = it#0 is to be presented
+g 8 = to#2
+g 9 = the#2 priest
+g 10 = and he shall take it
+g 11 = to#3
+g 12 = the#3 altar
+s 1 = The object marker has no English counterpart.
+s 3 = The relative is implicit in “made in any of these ways”.
+
+@ 2:9
+HE: וְהֵרִ֨ים הַכֹּהֵ֤ן מִן־הַמִּנְחָה֙ אֶת־אַזְכָּ֣רָתָ֔הּ וְהִקְטִ֖יר הַמִּזְבֵּ֑חָה אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַיהוָֽה׃
+TOK: 0:וְהֵרִ֨ים 1:הַכֹּהֵ֤ן 2:מִן־ 3:הַמִּנְחָה֙ 4:אֶת־ 5:אַזְכָּ֣רָתָ֔הּ 6:וְהִקְטִ֖יר 7:הַמִּזְבֵּ֑חָה 8:אִשֵּׁ֛ה 9:רֵ֥יחַ 10:נִיחֹ֖חַ 11:לַיהוָֽה׃
+EN: The priest is to#0 remove the#0 memorial portion from the#1 grain offering#0 and burn it on the#2 altar as an offering#1 made by fire, a pleasing aroma to#1 the#3 LORD.
+g 0 = is to remove
+g 1 = The priest
+g 2 = from
+g 3 = the#1 grain offering
+g 5 = the#0 memorial portion
+g 6 = and burn
+g 7 = on the altar
+g 8 = as an offering made by fire
+g 9 = a + aroma
+g 10 = pleasing
+g 11 = to#1 the LORD
+s 4 = The object marker has no English counterpart.
+t it = Supplied object of “burn”.
+
+@ 2:10
+HE: וְהַנּוֹתֶ֙רֶת֙ מִן־הַמִּנְחָ֔ה לְאַהֲרֹ֖ן וּלְבָנָ֑יו קֹ֥דֶשׁ קָֽדָשִׁ֖ים מֵאִשֵּׁ֥י יְהוָֽה׃
+TOK: 0:וְהַנּוֹתֶ֙רֶת֙ 1:מִן־ 2:הַמִּנְחָ֔ה 3:לְאַהֲרֹ֖ן 4:וּלְבָנָ֑יו 5:קֹ֥דֶשׁ 6:קָֽדָשִׁ֖ים 7:מֵאִשֵּׁ֥י 8:יְהוָֽה׃
+EN: But the#0 remainder of#0 the#1 grain offering shall belong to#0 Aaron and his sons; it is a most holy part of#1 the#2 offerings made by fire to#1 the#3 LORD.
+g 0 = But the remainder
+g 1 = of#0
+g 2 = the#1 grain offering
+g 3 = to#0 Aaron
+g 4 = and his sons
+g 5 6 = a most holy
+g 7 = of#1 the offerings made by fire
+g 8 = to#1 the LORD
+t shall belong = Supplied verb expressing the Hebrew possessive phrase.
+t it is = Supplied pronoun and copula introducing the classification.
+t part = Supplied noun in the classification of this portion.
+
+@ 2:11
+HE: כָּל־הַמִּנְחָ֗ה אֲשֶׁ֤ר תַּקְרִ֙יבוּ֙ לַיהוָ֔ה לֹ֥א תֵעָשֶׂ֖ה חָמֵ֑ץ כִּ֤י כָל־שְׂאֹר֙ וְכָל־דְּבַ֔שׁ לֹֽא־תַקְטִ֧ירוּ מִמֶּ֛נּוּ אִשֶּׁ֖ה לַֽיהוָֽה׃
+TOK: 0:כָּל־ 1:הַמִּנְחָ֗ה 2:אֲשֶׁ֤ר 3:תַּקְרִ֙יבוּ֙ 4:לַיהוָ֔ה 5:לֹ֥א 6:תֵעָשֶׂ֖ה 7:חָמֵ֑ץ 8:כִּ֤י 9:כָל־ 10:שְׂאֹר֙ 11:וְכָל־ 12:דְּבַ֔שׁ 13:לֹֽא־ 14:תַקְטִ֧ירוּ 15:מִמֶּ֛נּוּ 16:אִשֶּׁ֖ה 17:לַֽיהוָֽה׃
+EN: No grain offering#0 that you#0 present to#0 the#0 LORD#0 may be made#0 with leaven#0, for you#1 are not to#1 burn any leaven#1 or honey as an offering#1 made#1 by fire to#2 the#1 LORD#1.
+g 1 = grain offering
+g 2 = that
+g 3 = you#0 present
+g 4 = to#0 the LORD
+g 5 = No
+g 6 = may be made
+g 7 = with leaven
+g 8 = for
+g 9 = any
+g 10 = leaven#1
+g 11 = or
+g 12 = honey
+g 13 = not
+g 14 = you#1 are + to#1 burn
+g 16 = as an offering made by fire
+g 17 = to#2 the LORD
+s 0 = The first “all” is expressed by the scope of “No grain offering”.
+s 15 = “From it” is implicit in the treatment of the ingredients as offerings.
+
+@ 2:12
+HE: קָרְבַּ֥ן רֵאשִׁ֛ית תַּקְרִ֥יבוּ אֹתָ֖ם לַיהוָ֑ה וְאֶל־הַמִּזְבֵּ֥חַ לֹא־יַעֲל֖וּ לְרֵ֥יחַ נִיחֹֽחַ׃
+TOK: 0:קָרְבַּ֥ן 1:רֵאשִׁ֛ית 2:תַּקְרִ֥יבוּ 3:אֹתָ֖ם 4:לַיהוָ֑ה 5:וְאֶל־ 6:הַמִּזְבֵּ֥חַ 7:לֹא־ 8:יַעֲל֖וּ 9:לְרֵ֥יחַ 10:נִיחֹֽחַ׃
+EN: You may bring them to#0 the#0 LORD as#0 an offering of firstfruits, but they are not to#1 be offered on the#1 altar as#1 a pleasing aroma.
+g 0 = as#0 an offering
+g 1 = of firstfruits
+g 2 = You may bring
+g 3 = them
+g 4 = to#0 the LORD
+g 5 = but + on
+g 6 = the#1 altar
+g 7 = not
+g 8 = they are + to#1 be offered
+g 9 = as#1 a + aroma
+g 10 = pleasing
+
+@ 2:13
+HE: וְכָל־קָרְבַּ֣ן מִנְחָתְךָ֮ בַּמֶּ֣לַח תִּמְלָח֒ וְלֹ֣א תַשְׁבִּ֗ית מֶ֚לַח בְּרִ֣ית אֱלֹהֶ֔יךָ מֵעַ֖ל מִנְחָתֶ֑ךָ עַ֥ל כָּל־קָרְבָּנְךָ֖ תַּקְרִ֥יב מֶֽלַח׃
+TOK: 0:וְכָל־ 1:קָרְבַּ֣ן 2:מִנְחָתְךָ֮ 3:בַּמֶּ֣לַח 4:תִּמְלָח֒ 5:וְלֹ֣א 6:תַשְׁבִּ֗ית 7:מֶ֚לַח 8:בְּרִ֣ית 9:אֱלֹהֶ֔יךָ 10:מֵעַ֖ל 11:מִנְחָתֶ֑ךָ 12:עַ֥ל 13:כָּל־ 14:קָרְבָּנְךָ֖ 15:תַּקְרִ֥יב 16:מֶֽלַח׃
+EN: And you#0 shall season each#0 of#0 your#0 grain#0 offerings#0 with salt#0. You must not leave the#0 salt#1 of#1 the#1 covenant of#2 your#1 God out of#3 your#2 grain#1 offering; you#1 are to#0 add salt#2 to#1 each#1 of#4 your#3 offerings#1.
+g 0 = And + each#0
+g 1 = of#0 + offerings#0
+g 2 = your#0 grain
+g 3 = with salt
+g 4 = you#0 shall season
+g 5 = not
+g 6 = You must + leave
+g 7 = the#0 salt
+g 8 = of#1 the covenant
+g 9 = of#2 your God
+g 10 = out of
+g 11 = your#2 grain offering
+g 12 = to#1
+g 13 = each#1
+g 14 = of#4 your offerings
+g 15 = you#1 are to add
+g 16 = salt#2
+
+@ 2:14
+HE: וְאִם־תַּקְרִ֛יב מִנְחַ֥ת בִּכּוּרִ֖ים לַיהוָ֑ה אָבִ֞יב קָל֤וּי בָּאֵשׁ֙ גֶּ֣רֶשׂ כַּרְמֶ֔ל תַּקְרִ֕יב אֵ֖ת מִנְחַ֥ת בִּכּוּרֶֽיךָ׃
+TOK: 0:וְאִם־ 1:תַּקְרִ֛יב 2:מִנְחַ֥ת 3:בִּכּוּרִ֖ים 4:לַיהוָ֑ה 5:אָבִ֞יב 6:קָל֤וּי 7:בָּאֵשׁ֙ 8:גֶּ֣רֶשׂ 9:כַּרְמֶ֔ל 10:תַּקְרִ֕יב 11:אֵ֖ת 12:מִנְחַ֥ת 13:בִּכּוּרֶֽיךָ׃
+EN: If you#0 bring a grain#0 offering of#0 firstfruits to the#0 LORD, you#1 shall offer crushed heads of#1 new grain#1 roasted on the#1 fire.
+g 0 = If
+g 1 = you#0 bring
+g 2 = a grain offering
+g 3 = of#0 firstfruits
+g 4 = to the LORD
+g 5 = heads
+g 6 = roasted
+g 7 = on the fire
+g 8 = crushed
+g 9 = of#1 new grain
+g 10 = you#1 shall offer
+s 11 = The object marker has no English counterpart.
+s 12 13 = The repeated description of the firstfruits offering is expressed once.
+
+@ 2:15
+HE: וְנָתַתָּ֤ עָלֶ֙יהָ֙ שֶׁ֔מֶן וְשַׂמְתָּ֥ עָלֶ֖יהָ לְבֹנָ֑ה מִנְחָ֖ה הִֽוא׃
+TOK: 0:וְנָתַתָּ֤ 1:עָלֶ֙יהָ֙ 2:שֶׁ֔מֶן 3:וְשַׂמְתָּ֥ 4:עָלֶ֖יהָ 5:לְבֹנָ֑ה 6:מִנְחָ֖ה 7:הִֽוא׃
+EN: And you are to put oil and frankincense on it#0; it#1 is a grain offering.
+g 0 = And you are to put
+g 1 = on it
+g 2 = oil
+g 3 = and
+g 5 = frankincense
+g 6 = a grain offering
+g 7 = it#1
+s 4 = Repeated “on it” is printed once for both ingredients.
+t is = Supplied copula identifying the kind of offering.
+
+@ 2:16
+HE: וְהִקְטִ֨יר הַכֹּהֵ֜ן אֶת־אַזְכָּרָתָ֗הּ מִגִּרְשָׂהּ֙ וּמִשַּׁמְנָ֔הּ עַ֖ל כָּל־לְבֹנָתָ֑הּ אִשֶּׁ֖ה לַיהוָֽה׃
+TOK: 0:וְהִקְטִ֨יר 1:הַכֹּהֵ֜ן 2:אֶת־ 3:אַזְכָּרָתָ֗הּ 4:מִגִּרְשָׂהּ֙ 5:וּמִשַּׁמְנָ֔הּ 6:עַ֖ל 7:כָּל־ 8:לְבֹנָתָ֑הּ 9:אִשֶּׁ֖ה 10:לַיהוָֽה׃
+EN: The priest shall then burn the#0 memorial portion of the#1 crushed grain and the#2 oil, together with all its frankincense, as an offering made by fire to the#3 LORD.
+g 0 = shall then burn
+g 1 = The priest
+g 3 = the#0 memorial portion
+g 4 = of the crushed grain
+g 5 = and the oil
+g 6 = together with
+g 7 = all
+g 8 = its frankincense
+g 9 = as an offering made by fire
+g 10 = to the LORD
+s 2 = The object marker has no English counterpart.
