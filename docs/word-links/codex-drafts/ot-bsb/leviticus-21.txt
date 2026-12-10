@@ -1,0 +1,445 @@
+# Old Testament BSB review: Leviticus 21
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 21:1
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה אֱמֹ֥ר אֶל־הַכֹּהֲנִ֖ים בְּנֵ֣י אַהֲרֹ֑ן וְאָמַרְתָּ֣ אֲלֵהֶ֔ם לְנֶ֥פֶשׁ לֹֽא־יִטַּמָּ֖א בְּעַמָּֽיו׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:אֱמֹ֥ר 5:אֶל־ 6:הַכֹּהֲנִ֖ים 7:בְּנֵ֣י 8:אַהֲרֹ֑ן 9:וְאָמַרְתָּ֣ 10:אֲלֵהֶ֔ם 11:לְנֶ֥פֶשׁ 12:לֹֽא־ 13:יִטַּמָּ֖א 14:בְּעַמָּֽיו׃
+EN: Then the#0 LORD said to#0 Moses, “Speak to#1 Aaron’s sons, the#1 priests, and tell them that a#0 priest is not to#2 defile himself for a#1 dead person among his people,
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = Speak
+g 5 = to#1
+g 6 = the#1 priests
+g 7 = sons
+g 8 = Aaron’s
+g 9 = and tell
+g 10 = them
+g 11 = for a dead person
+g 12 = not
+g 13 = is + to#2 defile himself
+g 14 = among his people
+t that = English supplies the complementizer after tell.
+t a#0 priest = English identifies the subject expressed by the finite verb ending.
+
+@ 21:2
+HE: כִּ֚י אִם־לִשְׁאֵר֔וֹ הַקָּרֹ֖ב אֵלָ֑יו לְאִמּ֣וֹ וּלְאָבִ֔יו וְלִבְנ֥וֹ וּלְבִתּ֖וֹ וּלְאָחִֽיו׃
+TOK: 0:כִּ֚י 1:אִם־ 2:לִשְׁאֵר֔וֹ 3:הַקָּרֹ֖ב 4:אֵלָ֑יו 5:לְאִמּ֣וֹ 6:וּלְאָבִ֔יו 7:וְלִבְנ֥וֹ 8:וּלְבִתּ֖וֹ 9:וּלְאָחִֽיו׃
+EN: except for his#0 immediate family—his#1 mother, father, son, daughter, or brother,
+g 0 1 = except
+g 2 = for his + family
+g 3 = immediate
+g 5 = his#1 mother
+g 6 = father
+g 7 = son
+g 8 = daughter
+g 9 = or brother
+s 4 = BSB gives the closeness of the kinship without repeating the direction to him.
+
+@ 21:3
+HE: וְלַאֲחֹת֤וֹ הַבְּתוּלָה֙ הַקְּרוֹבָ֣ה אֵלָ֔יו אֲשֶׁ֥ר לֹֽא־הָיְתָ֖ה לְאִ֑ישׁ לָ֖הּ יִטַּמָּֽא׃
+TOK: 0:וְלַאֲחֹת֤וֹ 1:הַבְּתוּלָה֙ 2:הַקְּרוֹבָ֣ה 3:אֵלָ֔יו 4:אֲשֶׁ֥ר 5:לֹֽא־ 6:הָיְתָ֖ה 7:לְאִ֑ישׁ 8:לָ֖הּ 9:יִטַּמָּֽא׃
+EN: or his unmarried sister who is near to him, since she has no husband.
+g 0 = or his + sister
+g 1 = unmarried
+g 2 = near
+g 3 = to him
+g 4 = since
+g 5 = no
+g 6 = she has
+g 7 = husband
+s 8 9 = BSB leaves implicit the repeated permission to become unclean for this relative.
+t who is = English supplies a relative clause around the adjective.
+
+@ 21:4
+HE: לֹ֥א יִטַּמָּ֖א בַּ֣עַל בְּעַמָּ֑יו לְהֵ֖חַלּֽוֹ׃
+TOK: 0:לֹ֥א 1:יִטַּמָּ֖א 2:בַּ֣עַל 3:בְּעַמָּ֑יו 4:לְהֵ֖חַלּֽוֹ׃
+EN: He is not to#0 defile himself#0 for those related to#1 him by marriage, and so profane himself#1.
+g 0 = not
+g 1 = He is + to#0 defile himself
+g 2 3 = for those related to him by marriage // BSB renders the husband and kin group as relations by marriage.
+g 4 = and so profane himself
+
+@ 21:5
+HE: לֹֽא־יקרחה קָרְחָה֙ בְּרֹאשָׁ֔ם וּפְאַ֥ת זְקָנָ֖ם לֹ֣א יְגַלֵּ֑חוּ וּבִ֨בְשָׂרָ֔ם לֹ֥א יִשְׂרְט֖וּ שָׂרָֽטֶת׃
+TOK: 0:לֹֽא־ 1:יקרחה 2:קָרְחָה֙ 3:בְּרֹאשָׁ֔ם 4:וּפְאַ֥ת 5:זְקָנָ֖ם 6:לֹ֣א 7:יְגַלֵּ֑חוּ 8:וּבִ֨בְשָׂרָ֔ם 9:לֹ֥א 10:יִשְׂרְט֖וּ 11:שָׂרָֽטֶת׃
+EN: Priests must not make#0 bald spots on their#0 heads, shave off the edges of their#1 beards, or make#1 cuts in their#2 bodies.
+g 0 = not
+g 1 = must + make#0 // BSB follows qere יִקְרְחוּ, they make bald, beside the written form יקרחה.
+g 2 = bald spots
+g 3 = on their heads
+g 4 = the edges
+g 5 = of their beards
+g 7 = shave off
+g 8 = or + in their bodies
+g 10 = make#1
+g 11 = cuts
+s 6 = English gives one negation scope over the list.
+s 9 = English gives one negation scope over the list.
+t Priests = English names the group represented by the plural verb ending.
+
+@ 21:6
+HE: קְדֹשִׁ֤ים יִהְיוּ֙ לֵאלֹ֣הֵיהֶ֔ם וְלֹ֣א יְחַלְּל֔וּ שֵׁ֖ם אֱלֹהֵיהֶ֑ם כִּי֩ אֶת־אִשֵּׁ֨י יְהוָ֜ה לֶ֧חֶם אֱלֹהֵיהֶ֛ם הֵ֥ם מַקְרִיבִ֖ם וְהָ֥יוּ קֹֽדֶשׁ׃
+TOK: 0:קְדֹשִׁ֤ים 1:יִהְיוּ֙ 2:לֵאלֹ֣הֵיהֶ֔ם 3:וְלֹ֣א 4:יְחַלְּל֔וּ 5:שֵׁ֖ם 6:אֱלֹהֵיהֶ֑ם 7:כִּי֩ 8:אֶת־ 9:אִשֵּׁ֨י 10:יְהוָ֜ה 11:לֶ֧חֶם 12:אֱלֹהֵיהֶ֛ם 13:הֵ֥ם 14:מַקְרִיבִ֖ם 15:וְהָ֥יוּ 16:קֹֽדֶשׁ׃
+EN: They must#0 be#0 holy#0 to#0 their#0 God#0 and not profane the#0 name of#0 their#1 God#1. Because they#0 present to#1 the#1 LORD the#2 offerings made by fire, the#3 food of#1 their#2 God#2, they#1 must#1 be#1 holy#1.
+g 0 = holy#0
+g 1 = They must be
+g 2 = to#0 their God
+g 3 = and not
+g 4 = profane
+g 5 = the#0 name
+g 6 = of#0 their God
+g 7 = Because
+g 9 = the#2 offerings made by fire
+g 10 = to#1 the LORD
+g 11 = the#3 food
+g 12 = of#1 their God
+g 13 = they#0
+g 14 = present
+g 15 = they#1 must be
+g 16 = holy#1
+s 8 = The object marker has no English counterpart.
+
+@ 21:7
+HE: אִשָּׁ֨ה זֹנָ֤ה וַחֲלָלָה֙ לֹ֣א יִקָּ֔חוּ וְאִשָּׁ֛ה גְּרוּשָׁ֥ה מֵאִישָׁ֖הּ לֹ֣א יִקָּ֑חוּ כִּֽי־קָדֹ֥שׁ ה֖וּא לֵאלֹהָֽיו׃
+TOK: 0:אִשָּׁ֨ה 1:זֹנָ֤ה 2:וַחֲלָלָה֙ 3:לֹ֣א 4:יִקָּ֔חוּ 5:וְאִשָּׁ֛ה 6:גְּרוּשָׁ֥ה 7:מֵאִישָׁ֖הּ 8:לֹ֣א 9:יִקָּ֑חוּ 10:כִּֽי־ 11:קָדֹ֥שׁ 12:ה֖וּא 13:לֵאלֹהָֽיו׃
+EN: A priest#0 must not marry a woman defiled by#0 prostitution or divorced by#1 her husband, for the priest#1 is holy to his God.
+g 0 = a woman
+g 1 = by#0 prostitution
+g 2 = defiled
+g 3 = not
+g 4 = must + marry
+g 5 = or // English gives woman once in the two descriptions.
+g 6 = divorced
+g 7 = by#1 her husband
+g 10 = for
+g 11 = holy
+g 12 = the priest
+g 13 = to his God
+s 8 9 = The first English negation governs both descriptions and English states marry once.
+t A priest = English names the subject represented by the finite verb ending.
+t is = Supplied copula where the independent pronoun renders the priest.
+
+@ 21:8
+HE: וְקִדַּשְׁתּ֔וֹ כִּֽי־אֶת־לֶ֥חֶם אֱלֹהֶ֖יךָ ה֣וּא מַקְרִ֑יב קָדֹשׁ֙ יִֽהְיֶה־לָּ֔ךְ כִּ֣י קָד֔וֹשׁ אֲנִ֥י יְהוָ֖ה מְקַדִּשְׁכֶֽם׃
+TOK: 0:וְקִדַּשְׁתּ֔וֹ 1:כִּֽי־ 2:אֶת־ 3:לֶ֥חֶם 4:אֱלֹהֶ֖יךָ 5:ה֣וּא 6:מַקְרִ֑יב 7:קָדֹשׁ֙ 8:יִֽהְיֶה־ 9:לָּ֔ךְ 10:כִּ֣י 11:קָד֔וֹשׁ 12:אֲנִ֥י 13:יְהוָ֖ה 14:מְקַדִּשְׁכֶֽם׃
+EN: You are to#0 regard him as holy#0, since he presents the#0 food of your God. He shall be holy#1 to#1 you#0, because I#0 the#1 LORD am holy#2—I#1 who set you#1 apart.
+g 0 = You are to regard him as holy
+g 1 = since
+g 3 = the#0 food
+g 4 = of your God
+g 5 = he
+g 6 = presents
+g 7 = holy#1
+g 8 = He shall be
+g 9 = to#1 you
+g 10 = because
+g 11 = holy#2
+g 12 = I#0 + I#1
+g 13 = the#1 LORD
+g 14 = who set you apart
+s 2 = The object marker has no English counterpart.
+t am = Supplied copula in the LORD's declaration of holiness.
+
+@ 21:9
+HE: וּבַת֙ אִ֣ישׁ כֹּהֵ֔ן כִּ֥י תֵחֵ֖ל לִזְנ֑וֹת אֶת־אָבִ֙יהָ֙ הִ֣יא מְחַלֶּ֔לֶת בָּאֵ֖שׁ תִּשָּׂרֵֽף׃
+TOK: 0:וּבַת֙ 1:אִ֣ישׁ 2:כֹּהֵ֔ן 3:כִּ֥י 4:תֵחֵ֖ל 5:לִזְנ֑וֹת 6:אֶת־ 7:אָבִ֙יהָ֙ 8:הִ֣יא 9:מְחַלֶּ֔לֶת 10:בָּאֵ֖שׁ 11:תִּשָּׂרֵֽף׃
+EN: If a priest’s daughter defiles herself#0 by prostituting herself#1, she#0 profanes her father; she#1 must be burned in the fire.
+g 0 = daughter
+g 2 = a priest’s
+g 3 = If
+g 4 = defiles herself
+g 5 = by prostituting herself
+g 7 = her father
+g 8 = she#0
+g 9 = profanes
+g 10 = in the fire
+g 11 = she#1 must be burned
+s 1 = BSB gives the father designation as priest without printing the generic man noun.
+s 6 = The object marker has no English counterpart.
+
+@ 21:10
+HE: וְהַכֹּהֵן֩ הַגָּד֨וֹל מֵאֶחָ֜יו אֲֽשֶׁר־יוּצַ֥ק עַל־רֹאשׁ֣וֹ׀ שֶׁ֤מֶן הַמִּשְׁחָה֙ וּמִלֵּ֣א אֶת־יָד֔וֹ לִלְבֹּ֖שׁ אֶת־הַבְּגָדִ֑ים אֶת־רֹאשׁוֹ֙ לֹ֣א יִפְרָ֔ע וּבְגָדָ֖יו לֹ֥א יִפְרֹֽם׃
+TOK: 0:וְהַכֹּהֵן֩ 1:הַגָּד֨וֹל 2:מֵאֶחָ֜יו 3:אֲֽשֶׁר־ 4:יוּצַ֥ק 5:עַל־ 6:רֹאשׁ֣וֹ׀ 7:שֶׁ֤מֶן 8:הַמִּשְׁחָה֙ 9:וּמִלֵּ֣א 10:אֶת־ 11:יָד֔וֹ 12:לִלְבֹּ֖שׁ 13:אֶת־ 14:הַבְּגָדִ֑ים 15:אֶת־ 16:רֹאשׁוֹ֙ 17:לֹ֣א 18:יִפְרָ֔ע 19:וּבְגָדָ֖יו 20:לֹ֥א 21:יִפְרֹֽם׃
+EN: The priest who#0 is highest among his#0 brothers, who#1 has#0 had the#0 anointing oil poured on his#1 head and has#1 been ordained to wear the#1 priestly garments#0, must not let his#2 hair hang loose or tear his#3 garments#1.
+g 0 = The priest
+g 1 = who#0 + highest
+g 2 = among his brothers
+g 3 = who#1
+g 4 = has#0 had + poured
+g 5 = on
+g 6 = his#1 head
+g 7 = oil
+g 8 = the#0 anointing
+g 9 11 = and has been ordained // BSB renders the hand-filling idiom as ordination.
+g 12 = to wear
+g 14 = the#1 + garments#0
+g 16 = his#2 hair
+g 17 = not
+g 18 = must + let + hang loose
+g 19 = or + his#3 garments
+g 21 = tear
+s 10 13 15 = The object markers have no English counterpart.
+s 20 = English gives one negation scope over both prohibitions.
+t priestly = English describes the known garments without a separate Hebrew adjective.
+t is = Supplied copula in the description of the priest's rank.
+
+@ 21:11
+HE: וְעַ֛ל כָּל־נַפְשֹׁ֥ת מֵ֖ת לֹ֣א יָבֹ֑א לְאָבִ֥יו וּלְאִמּ֖וֹ לֹ֥א יִטַּמָּֽא׃
+TOK: 0:וְעַ֛ל 1:כָּל־ 2:נַפְשֹׁ֥ת 3:מֵ֖ת 4:לֹ֣א 5:יָבֹ֑א 6:לְאָבִ֥יו 7:וּלְאִמּ֖וֹ 8:לֹ֥א 9:יִטַּמָּֽא׃
+EN: He must#0 not#0 go near any dead body; he must#1 not#1 defile himself, even for his father or mother.
+g 0 = near
+g 1 = any
+g 2 = body
+g 3 = dead
+g 4 = not#0
+g 5 = He must + go
+g 6 = for his father
+g 7 = or mother
+g 8 = not#1
+g 9 = he must + defile himself
+t even = English emphasizes that the rule applies to the parents.
+
+@ 21:12
+HE: וּמִן־הַמִּקְדָּשׁ֙ לֹ֣א יֵצֵ֔א וְלֹ֣א יְחַלֵּ֔ל אֵ֖ת מִקְדַּ֣שׁ אֱלֹהָ֑יו כִּ֡י נֵ֠זֶר שֶׁ֣מֶן מִשְׁחַ֧ת אֱלֹהָ֛יו עָלָ֖יו אֲנִ֥י יְהוָֽה׃
+TOK: 0:וּמִן־ 1:הַמִּקְדָּשׁ֙ 2:לֹ֣א 3:יֵצֵ֔א 4:וְלֹ֣א 5:יְחַלֵּ֔ל 6:אֵ֖ת 7:מִקְדַּ֣שׁ 8:אֱלֹהָ֑יו 9:כִּ֡י 10:נֵ֠זֶר 11:שֶׁ֣מֶן 12:מִשְׁחַ֧ת 13:אֱלֹהָ֛יו 14:עָלָ֖יו 15:אֲנִ֥י 16:יְהוָֽה׃
+EN: He must not leave or desecrate the#0 sanctuary of#0 his#0 God#0, for the#1 consecration of#1 the#2 anointing oil of#2 his#1 God#1 is on him. I am the#3 LORD.
+g 1 = the#0 sanctuary
+g 2 = not
+g 3 = He must + leave
+g 4 = or
+g 5 = desecrate
+g 8 = of#0 his God
+g 9 = for
+g 10 = the#1 consecration
+g 11 = of#1 + oil
+g 12 = the#2 anointing
+g 13 = of#2 his God
+g 14 = on him
+g 15 = I
+g 16 = the#3 LORD
+s 0 = The departure preposition is implicit after English leave.
+s 6 = The object marker has no English counterpart.
+s 7 = BSB gives the sanctuary once as the object of both predicates.
+t is = Supplied copula in the consecration clause.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 21:13
+HE: וְה֕וּא אִשָּׁ֥ה בִבְתוּלֶ֖יהָ יִקָּֽח׃
+TOK: 0:וְה֕וּא 1:אִשָּׁ֥ה 2:בִבְתוּלֶ֖יהָ 3:יִקָּֽח׃
+EN: The woman he marries must be a virgin.
+g 0 = he
+g 1 = The woman
+g 2 = a virgin
+g 3 = marries
+t must be = English renders the required condition as a copular predicate around the source noun.
+
+@ 21:14
+HE: אַלְמָנָ֤ה וּגְרוּשָׁה֙ וַחֲלָלָ֣ה זֹנָ֔ה אֶת־אֵ֖לֶּה לֹ֣א יִקָּ֑ח כִּ֛י אִם־בְּתוּלָ֥ה מֵעַמָּ֖יו יִקַּ֥ח אִשָּֽׁה׃
+TOK: 0:אַלְמָנָ֤ה 1:וּגְרוּשָׁה֙ 2:וַחֲלָלָ֣ה 3:זֹנָ֔ה 4:אֶת־ 5:אֵ֖לֶּה 6:לֹ֣א 7:יִקָּ֑ח 8:כִּ֛י 9:אִם־ 10:בְּתוּלָ֥ה 11:מֵעַמָּ֖יו 12:יִקַּ֥ח 13:אִשָּֽׁה׃
+EN: He#0 is#0 not to#0 marry#0 a#0 widow, a#1 divorced woman, or one defiled by prostitution. He#1 is#1 to#1 marry#1 a#2 virgin from his own people,
+g 0 = a#0 widow
+g 1 = a#1 divorced woman
+g 2 = or one defiled
+g 3 = by prostitution
+g 6 = not
+g 7 = He#0 is + to#0 marry
+g 10 = a#2 virgin
+g 11 = from his own people
+g 12 = He#1 is to marry
+s 4 = The object marker has no English counterpart.
+s 5 = BSB gives the three descriptions without repeating these.
+s 8 9 = BSB states the exception as the next positive rule without repeating only.
+s 13 = BSB names the woman as a virgin without repeating the noun.
+
+@ 21:15
+HE: וְלֹֽא־יְחַלֵּ֥ל זַרְע֖וֹ בְּעַמָּ֑יו כִּ֛י אֲנִ֥י יְהוָ֖ה מְקַדְּשֽׁוֹ׃
+TOK: 0:וְלֹֽא־ 1:יְחַלֵּ֥ל 2:זַרְע֖וֹ 3:בְּעַמָּ֑יו 4:כִּ֛י 5:אֲנִ֥י 6:יְהוָ֖ה 7:מְקַדְּשֽׁוֹ׃
+EN: so that he does not defile his#0 offspring among his#1 people, for I am the LORD who sanctifies him.”
+g 0 = so that + not
+g 1 = he does + defile
+g 2 = his#0 offspring
+g 3 = among his people
+g 4 = for
+g 5 = I
+g 6 = the LORD
+g 7 = who sanctifies him
+t am = Supplied copula in the LORD's self-identification.
+
+@ 21:16
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit after said.
+
+@ 21:17
+HE: דַּבֵּ֥ר אֶֽל־אַהֲרֹ֖ן לֵאמֹ֑ר אִ֣ישׁ מִֽזַּרְעֲךָ֞ לְדֹרֹתָ֗ם אֲשֶׁ֨ר יִהְיֶ֥ה בוֹ֙ מ֔וּם לֹ֣א יִקְרַ֔ב לְהַקְרִ֖יב לֶ֥חֶם אֱלֹהָֽיו׃
+TOK: 0:דַּבֵּ֥ר 1:אֶֽל־ 2:אַהֲרֹ֖ן 3:לֵאמֹ֑ר 4:אִ֣ישׁ 5:מִֽזַּרְעֲךָ֞ 6:לְדֹרֹתָ֗ם 7:אֲשֶׁ֨ר 8:יִהְיֶ֥ה 9:בוֹ֙ 10:מ֔וּם 11:לֹ֣א 12:יִקְרַ֔ב 13:לְהַקְרִ֖יב 14:לֶ֥חֶם 15:אֱלֹהָֽיו׃
+EN: “Say to#0 Aaron, ‘For the#0 generations to#1 come, none of#0 your descendants who has a physical defect may approach to#2 offer the#1 food of#1 his God.
+g 0 = Say
+g 1 = to#0
+g 2 = Aaron
+g 4 11 = none // BSB combines the generic person and the negation in one word.
+g 5 = of#0 your descendants
+g 6 = For the generations to come
+g 7 = who
+g 8 = has
+g 10 = a physical defect
+g 12 = may approach
+g 13 = to#2 offer
+g 14 = the#1 food
+g 15 = of#1 his God
+s 3 = The speech formula is implicit after Say.
+s 9 = English expresses the possession through transitive has.
+
+@ 21:18
+HE: כִּ֥י כָל־אִ֛ישׁ אֲשֶׁר־בּ֥וֹ מ֖וּם לֹ֣א יִקְרָ֑ב אִ֤ישׁ עִוֵּר֙ א֣וֹ פִסֵּ֔חַ א֥וֹ חָרֻ֖ם א֥וֹ שָׂרֽוּעַ׃
+TOK: 0:כִּ֥י 1:כָל־ 2:אִ֛ישׁ 3:אֲשֶׁר־ 4:בּ֥וֹ 5:מ֖וּם 6:לֹ֣א 7:יִקְרָ֑ב 8:אִ֤ישׁ 9:עִוֵּר֙ 10:א֣וֹ 11:פִסֵּ֔חַ 12:א֥וֹ 13:חָרֻ֖ם 14:א֥וֹ 15:שָׂרֽוּעַ׃
+EN: No man#0 who#0 has any defect may approach—no man#1 who#1 is blind, lame, disfigured, or deformed;
+g 1 6 = No + no // BSB applies the negation to the rule and repeats it in the list.
+g 2 = man#0
+g 3 = who#0
+g 4 = has
+g 5 = defect
+g 7 = may approach
+g 8 = man#1
+g 9 = blind
+g 11 = lame
+g 13 = disfigured
+g 14 = or
+g 15 = deformed
+s 0 = English proceeds into the restriction without an explanatory conjunction.
+s 10 12 = English separates the earlier conditions with commas.
+t any = English makes the defect indefinite under the negation.
+t who is = English supplies a relative clause around the first condition.
+
+@ 21:19
+HE: א֣וֹ אִ֔ישׁ אֲשֶׁר־יִהְיֶ֥ה ב֖וֹ שֶׁ֣בֶר רָ֑גֶל א֖וֹ שֶׁ֥בֶר יָֽד׃
+TOK: 0:א֣וֹ 1:אִ֔ישׁ 2:אֲשֶׁר־ 3:יִהְיֶ֥ה 4:ב֖וֹ 5:שֶׁ֣בֶר 6:רָ֑גֶל 7:א֖וֹ 8:שֶׁ֥בֶר 9:יָֽד׃
+EN: no man who has a broken foot or hand,
+g 1 = man
+g 2 = who
+g 3 = has
+g 5 = a broken
+g 6 = foot
+g 7 = or
+g 9 = hand
+s 0 = BSB continues the list without repeating this conjunction.
+s 4 = English expresses possession through the preceding has.
+s 8 = BSB states the broken condition once for both body parts.
+t no = English repeats the negative from the previous list clause.
+
+@ 21:20
+HE: אֽוֹ־גִבֵּ֣ן אוֹ־דַ֔ק א֖וֹ תְּבַלֻּ֣ל בְּעֵינ֑וֹ א֤וֹ גָרָב֙ א֣וֹ יַלֶּ֔פֶת א֖וֹ מְר֥וֹחַ אָֽשֶׁךְ׃
+TOK: 0:אֽוֹ־ 1:גִבֵּ֣ן 2:אוֹ־ 3:דַ֔ק 4:א֖וֹ 5:תְּבַלֻּ֣ל 6:בְּעֵינ֑וֹ 7:א֤וֹ 8:גָרָב֙ 9:א֣וֹ 10:יַלֶּ֔פֶת 11:א֖וֹ 12:מְר֥וֹחַ 13:אָֽשֶׁךְ׃
+EN: or#0 who#0 is a#0 hunchback or#1 dwarf, or#2 who#1 has an eye defect, a#1 festering rash, scabs, or#3 a#2 crushed testicle.
+g 0 = or#0
+g 1 = a#0 hunchback
+g 2 = or#1
+g 3 = dwarf
+g 4 = or#2
+g 5 = defect
+g 6 = an eye
+g 8 = a#1 festering rash
+g 10 = scabs
+g 11 = or#3
+g 12 = a#2 crushed
+g 13 = testicle
+s 7 9 = English separates these conditions with commas.
+t who#0 is = English supplies a relative clause around the first condition.
+t who#1 has = English supplies a predicate to introduce the eye condition.
+
+@ 21:21
+HE: כָּל־אִ֞ישׁ אֲשֶׁר־בּ֣וֹ מ֗וּם מִזֶּ֙רַע֙ אַהֲרֹ֣ן הַכֹּהֵ֔ן לֹ֣א יִגַּ֔שׁ לְהַקְרִ֖יב אֶת־אִשֵּׁ֣י יְהוָ֑ה מ֣וּם בּ֔וֹ אֵ֚ת לֶ֣חֶם אֱלֹהָ֔יו לֹ֥א יִגַּ֖שׁ לְהַקְרִֽיב׃
+TOK: 0:כָּל־ 1:אִ֞ישׁ 2:אֲשֶׁר־ 3:בּ֣וֹ 4:מ֗וּם 5:מִזֶּ֙רַע֙ 6:אַהֲרֹ֣ן 7:הַכֹּהֵ֔ן 8:לֹ֣א 9:יִגַּ֔שׁ 10:לְהַקְרִ֖יב 11:אֶת־ 12:אִשֵּׁ֣י 13:יְהוָ֑ה 14:מ֣וּם 15:בּ֔וֹ 16:אֵ֚ת 17:לֶ֣חֶם 18:אֱלֹהָ֔יו 19:לֹ֥א 20:יִגַּ֖שׁ 21:לְהַקְרִֽיב׃
+EN: No descendant of#0 Aaron the#0 priest who has#0 a#0 defect#0 shall approach to#0 present the#1 offerings made by fire to#1 the#2 LORD. Since he#0 has#1 a#1 defect#1, he#1 is not to#2 come near to#3 offer the#3 food of#1 his God.
+g 0 1 8 = No // BSB combines the quantified subject and the negation in one word.
+g 2 = who
+g 3 = has#0
+g 4 = a#0 defect
+g 5 = descendant
+g 6 = of#0 Aaron
+g 7 = the#0 priest
+g 9 = shall approach
+g 10 = to#0 present
+g 12 = the#1 offerings made by fire
+g 13 = to#1 the LORD
+g 14 = a#1 defect
+g 15 = he#0 has
+g 17 = the#3 food
+g 18 = of#1 his God
+g 19 = not
+g 20 = he#1 is + to#2 come near
+g 21 = to#3 offer
+s 11 16 = The object marker has no English counterpart.
+t Since = English expresses the explanatory relation explicitly.
+
+@ 21:22
+HE: לֶ֣חֶם אֱלֹהָ֔יו מִקָּדְשֵׁ֖י הַקֳּדָשִׁ֑ים וּמִן־הַקֳּדָשִׁ֖ים יֹאכֵֽל׃
+TOK: 0:לֶ֣חֶם 1:אֱלֹהָ֔יו 2:מִקָּדְשֵׁ֖י 3:הַקֳּדָשִׁ֑ים 4:וּמִן־ 5:הַקֳּדָשִׁ֖ים 6:יֹאכֵֽל׃
+EN: He may eat the#0 most holy#0 food#0 of his God as#0 well as#1 the#1 holy#1 food#1,
+g 0 = food#0 + food#1 // BSB repeats the noun when naming the second class of holy food.
+g 1 = of his God
+g 2 = the#0 + holy#0
+g 3 = most
+g 4 = as#0 well as
+g 5 = the#1 holy
+g 6 = He may eat
+
+@ 21:23
+HE: אַ֣ךְ אֶל־הַפָּרֹ֜כֶת לֹ֣א יָבֹ֗א וְאֶל־הַמִּזְבֵּ֛חַ לֹ֥א יִגַּ֖שׁ כִּֽי־מ֣וּם בּ֑וֹ וְלֹ֤א יְחַלֵּל֙ אֶת־מִקְדָּשַׁ֔י כִּ֛י אֲנִ֥י יְהוָ֖ה מְקַדְּשָֽׁם׃
+TOK: 0:אַ֣ךְ 1:אֶל־ 2:הַפָּרֹ֜כֶת 3:לֹ֣א 4:יָבֹ֗א 5:וְאֶל־ 6:הַמִּזְבֵּ֛חַ 7:לֹ֥א 8:יִגַּ֖שׁ 9:כִּֽי־ 10:מ֣וּם 11:בּ֑וֹ 12:וְלֹ֤א 13:יְחַלֵּל֙ 14:אֶת־ 15:מִקְדָּשַׁ֔י 16:כִּ֛י 17:אֲנִ֥י 18:יְהוָ֖ה 19:מְקַדְּשָֽׁם׃
+EN: but because he#0 has a defect, he#1 must not#0 go near the#0 veil or approach the#1 altar, so as not#1 to desecrate My sanctuaries. For I am the#2 LORD who sanctifies them.’”
+g 0 = but
+g 1 = near
+g 2 = the#0 veil
+g 3 = not#0
+g 4 = he#1 must + go
+g 5 = or
+g 6 = the#1 altar
+g 8 = approach
+g 9 = because
+g 10 = a defect
+g 11 = he#0 has
+g 12 = so as not
+g 13 = to desecrate
+g 15 = My sanctuaries
+g 16 = For
+g 17 = I
+g 18 = the#2 LORD
+g 19 = who sanctifies them
+s 7 = English gives one negation scope over both approach verbs.
+s 14 = The object marker has no English counterpart.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 21:24
+HE: וַיְדַבֵּ֣ר מֹשֶׁ֔ה אֶֽל־אַהֲרֹ֖ן וְאֶל־בָּנָ֑יו וְאֶֽל־כָּל־בְּנֵ֖י יִשְׂרָאֵֽל׃
+TOK: 0:וַיְדַבֵּ֣ר 1:מֹשֶׁ֔ה 2:אֶֽל־ 3:אַהֲרֹ֖ן 4:וְאֶל־ 5:בָּנָ֑יו 6:וְאֶֽל־ 7:כָּל־ 8:בְּנֵ֖י 9:יִשְׂרָאֵֽל׃
+EN: Moses told this to#0 Aaron and#0 his sons and#1 to#1 all the Israelites.
+g 0 = told
+g 1 = Moses
+g 2 = to#0
+g 3 = Aaron
+g 4 = and#0
+g 5 = his sons
+g 6 = and#1 to
+g 7 = all
+g 8 9 = the Israelites
+t this = English supplies the preceding instruction as the object of told.

@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- BSB–Hebrew first review, Leviticus 1–27: 27 chapters and 859 verses; 7,818 draft links kept, 2,122 changed, 170 removed and 477 added. Rule 43: no unregistered source differences identified. BSB’s recorded Swete omission at 14:31 has four Hebrew positions left unlinked. Qere readings were checked at 9:22, 11:21, 16:21, 21:5 and 25:30. Please peer-check the description of the condition in 22:25, the implicit source language in 25:9, and the distinction between supplying “linen” in the corresponding Exodus descriptions and linking actual linen in the Leviticus offering text.
+
 - BSB–Hebrew first review, Exodus 1–40: 40 chapters and 1,213 verses; 11,155 draft links kept, 3,012 changed, 193 removed and 462 added. Rule 43: no unregistered source differences identified. Known witness wording is flagged at 1:22 (BSB prints “to the Hebrews,” while the register classifies the passage as noted) and 8:23 (BSB prints the Septuagint/Vulgate reading). Readings from the qere were reviewed where present, including 4:2, 21:8, 22:5, 22:27, 27:11, 28:28, 32:19, 37:8, 39:4 and 39:33. Please peer-check 3:19 and 17:11 against the variant register, the distribution of the paired locatives in 38:15, and the supplied “linen” at 39:24 against the variant register and BSB wording.
 
 - Start `claude/word-links` from the tip of `codex/lsv-nt-word-links-20261102`, the integration branch for [PR #59](https://github.com/edydex/heritage_study_bible/pull/59).
