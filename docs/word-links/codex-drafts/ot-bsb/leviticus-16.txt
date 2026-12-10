@@ -1,0 +1,724 @@
+# Old Testament BSB review: Leviticus 16
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 16:1
+HE: וַיְדַבֵּ֤ר יְהוָה֙ אֶל־מֹשֶׁ֔ה אַחֲרֵ֣י מ֔וֹת שְׁנֵ֖י בְּנֵ֣י אַהֲרֹ֑ן בְּקָרְבָתָ֥ם לִפְנֵי־יְהוָ֖ה וַיָּמֻֽתוּ׃
+TOK: 0:וַיְדַבֵּ֤ר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:אַחֲרֵ֣י 5:מ֔וֹת 6:שְׁנֵ֖י 7:בְּנֵ֣י 8:אַהֲרֹ֑ן 9:בְּקָרְבָתָ֥ם 10:לִפְנֵי־ 11:יְהוָ֖ה 12:וַיָּמֻֽתוּ׃
+EN: Now the#0 LORD#0 spoke to Moses after the#1 death of#0 two of#1 Aaron’s sons when they approached the#2 presence of#2 the#3 LORD#1.
+g 0 = Now + spoke
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Moses
+g 4 = after
+g 5 = the#1 death
+g 6 = of#0 two
+g 7 = of#1 + sons
+g 8 = Aaron’s
+g 9 = when they approached
+g 10 = the#2 presence
+g 11 = of#2 the LORD
+s 12 = BSB states the death once at the beginning of the time clause.
+
+@ 16:2
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה דַּבֵּר֮ אֶל־אַהֲרֹ֣ן אָחִיךָ֒ וְאַל־יָבֹ֤א בְכָל־עֵת֙ אֶל־הַקֹּ֔דֶשׁ מִבֵּ֖ית לַפָּרֹ֑כֶת אֶל־פְּנֵ֨י הַכַּפֹּ֜רֶת אֲשֶׁ֤ר עַל־הָאָרֹן֙ וְלֹ֣א יָמ֔וּת כִּ֚י בֶּֽעָנָ֔ן אֵרָאֶ֖ה עַל־הַכַּפֹּֽרֶת׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:דַּבֵּר֮ 5:אֶל־ 6:אַהֲרֹ֣ן 7:אָחִיךָ֒ 8:וְאַל־ 9:יָבֹ֤א 10:בְכָל־ 11:עֵת֙ 12:אֶל־ 13:הַקֹּ֔דֶשׁ 14:מִבֵּ֖ית 15:לַפָּרֹ֑כֶת 16:אֶל־ 17:פְּנֵ֨י 18:הַכַּפֹּ֜רֶת 19:אֲשֶׁ֤ר 20:עַל־ 21:הָאָרֹן֙ 22:וְלֹ֣א 23:יָמ֔וּת 24:כִּ֚י 25:בֶּֽעָנָ֔ן 26:אֵרָאֶ֖ה 27:עַל־ 28:הַכַּפֹּֽרֶת׃
+EN: And the#0 LORD said to#0 Moses: “Tell your brother Aaron not to#1 enter freely into the#1 Most Holy Place behind the#2 veil in#0 front of the#3 mercy#0 seat#0 on the#4 ark, or else he will die, because I appear in#1 the#5 cloud above the#6 mercy#1 seat#1.
+g 0 = And + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = Tell
+g 6 = Aaron
+g 7 = your brother
+g 8 = not
+g 9 = to#1 enter
+g 10 11 = freely // English recasts at any time as an adverb of permission.
+g 12 = into
+g 13 = the#1 Most Holy Place
+g 14 = behind
+g 15 = the#2 veil
+g 16 = in#0
+g 17 = front
+g 18 = of the mercy seat
+g 20 = on
+g 21 = the#4 ark
+g 22 = or else
+g 23 = he will die
+g 24 = because
+g 25 = in#1 the cloud
+g 26 = I appear
+g 27 = above
+g 28 = the#6 mercy seat
+s 5 = English tell uses Aaron as its direct object.
+s 19 = The English relative construction leaves that unspoken.
+
+@ 16:3
+HE: בְּזֹ֛את יָבֹ֥א אַהֲרֹ֖ן אֶל־הַקֹּ֑דֶשׁ בְּפַ֧ר בֶּן־בָּקָ֛ר לְחַטָּ֖את וְאַ֥יִל לְעֹלָֽה׃
+TOK: 0:בְּזֹ֛את 1:יָבֹ֥א 2:אַהֲרֹ֖ן 3:אֶל־ 4:הַקֹּ֑דֶשׁ 5:בְּפַ֧ר 6:בֶּן־ 7:בָּקָ֛ר 8:לְחַטָּ֖את 9:וְאַ֥יִל 10:לְעֹלָֽה׃
+EN: This is#0 how Aaron is#1 to enter the Holy Place: with a#0 young bull for#0 a#1 sin offering#0 and a#2 ram for#1 a#3 burnt offering#1.
+g 0 = This + how
+g 1 = is#1 to enter
+g 2 = Aaron
+g 4 = the Holy Place
+g 5 = with a + bull
+g 6 = young
+g 8 = for#0 a sin offering
+g 9 = and a ram
+g 10 = for#1 a burnt offering
+s 3 = The destination preposition is implicit after transitive enter.
+s 7 = BSB expresses the bovine kind with the bull noun already used.
+t is#0 = Supplied copula in the opening demonstrative construction.
+
+@ 16:4
+HE: כְּתֹֽנֶת־בַּ֨ד קֹ֜דֶשׁ יִלְבָּ֗שׁ וּמִֽכְנְסֵי־בַד֮ יִהְי֣וּ עַל־בְּשָׂרוֹ֒ וּבְאַבְנֵ֥ט בַּד֙ יַחְגֹּ֔ר וּבְמִצְנֶ֥פֶת בַּ֖ד יִצְנֹ֑ף בִּגְדֵי־קֹ֣דֶשׁ הֵ֔ם וְרָחַ֥ץ בַּמַּ֛יִם אֶת־בְּשָׂר֖וֹ וּלְבֵשָֽׁם׃
+TOK: 0:כְּתֹֽנֶת־ 1:בַּ֨ד 2:קֹ֜דֶשׁ 3:יִלְבָּ֗שׁ 4:וּמִֽכְנְסֵי־ 5:בַד֮ 6:יִהְי֣וּ 7:עַל־ 8:בְּשָׂרוֹ֒ 9:וּבְאַבְנֵ֥ט 10:בַּד֙ 11:יַחְגֹּ֔ר 12:וּבְמִצְנֶ֥פֶת 13:בַּ֖ד 14:יִצְנֹ֑ף 15:בִּגְדֵי־ 16:קֹ֣דֶשׁ 17:הֵ֔ם 18:וְרָחַ֥ץ 19:בַּמַּ֛יִם 20:אֶת־ 21:בְּשָׂר֖וֹ 22:וּלְבֵשָֽׁם׃
+EN: He#0 is to wear the#0 sacred linen#0 tunic, with#0 linen#1 undergarments. He#1 must#0 tie a linen#2 sash around him and#0 put on the#1 linen#3 turban. These are holy garments, and#1 he#0 must#1 bathe himself with#1 water before he#1 wears them.
+g 0 = tunic
+g 1 = linen#0
+g 2 = the#0 sacred
+g 3 = He#0 is to wear
+g 4 = with#0 + undergarments
+g 5 = linen#1
+g 9 = a + sash
+g 10 = linen#2
+g 11 = He#1 must tie + around him
+g 12 = the#1 + turban
+g 13 = linen#3
+g 14 = and#0 put on
+g 15 = garments
+g 16 = holy
+g 17 = These
+g 18 = and#1 he must bathe
+g 19 = with#1 water
+g 21 = himself
+g 22 = before he wears them
+s 6 7 8 = BSB makes the undergarments part of the clothing list without stating their bodily position separately.
+s 20 = The object marker has no English counterpart.
+t are = Supplied copula with the independent pronoun expressed as These.
+
+@ 16:5
+HE: וּמֵאֵ֗ת עֲדַת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל יִקַּ֛ח שְׁנֵֽי־שְׂעִירֵ֥י עִזִּ֖ים לְחַטָּ֑את וְאַ֥יִל אֶחָ֖ד לְעֹלָֽה׃
+TOK: 0:וּמֵאֵ֗ת 1:עֲדַת֙ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:יִקַּ֛ח 5:שְׁנֵֽי־ 6:שְׂעִירֵ֥י 7:עִזִּ֖ים 8:לְחַטָּ֑את 9:וְאַ֥יִל 10:אֶחָ֖ד 11:לְעֹלָֽה׃
+EN: And he shall take from the congregation of Israel two male goats for#0 a#0 sin offering#0 and one ram for#1 a#1 burnt offering#1.
+g 0 = And + from
+g 1 = the congregation
+g 3 = of Israel
+g 4 = he shall take
+g 5 = two
+g 6 = male
+g 7 = goats
+g 8 = for#0 a sin offering
+g 9 = and + ram
+g 10 = one
+g 11 = for#1 a burnt offering
+s 2 = BSB renders the designation of the people simply as Israel.
+
+@ 16:6
+HE: וְהִקְרִ֧יב אַהֲרֹ֛ן אֶת־פַּ֥ר הַחַטָּ֖את אֲשֶׁר־ל֑וֹ וְכִפֶּ֥ר בַּעֲד֖וֹ וּבְעַ֥ד בֵּיתֽוֹ׃
+TOK: 0:וְהִקְרִ֧יב 1:אַהֲרֹ֛ן 2:אֶת־ 3:פַּ֥ר 4:הַחַטָּ֖את 5:אֲשֶׁר־ 6:ל֑וֹ 7:וְכִפֶּ֥ר 8:בַּעֲד֖וֹ 9:וּבְעַ֥ד 10:בֵּיתֽוֹ׃
+EN: Aaron is to present the bull for#0 his#0 sin offering and#0 make atonement for#1 himself and#1 his#1 household.
+g 0 = is to present
+g 1 = Aaron
+g 3 = the bull
+g 4 = for#0 + sin offering
+g 6 = his#0
+g 7 = and#0 make atonement
+g 8 = for#1 himself
+g 9 = and#1 // BSB shares the preceding for across both beneficiaries.
+g 10 = his#1 household
+s 2 = The object marker has no English counterpart.
+s 5 = BSB expresses the relative construction as a possessive.
+
+@ 16:7
+HE: וְלָקַ֖ח אֶת־שְׁנֵ֣י הַשְּׂעִירִ֑ם וְהֶעֱמִ֤יד אֹתָם֙ לִפְנֵ֣י יְהוָ֔ה פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְלָקַ֖ח 1:אֶת־ 2:שְׁנֵ֣י 3:הַשְּׂעִירִ֑ם 4:וְהֶעֱמִ֤יד 5:אֹתָם֙ 6:לִפְנֵ֣י 7:יְהוָ֔ה 8:פֶּ֖תַח 9:אֹ֥הֶל 10:מוֹעֵֽד׃
+EN: Then he shall take the#0 two goats and present them before the#1 LORD at the#2 entrance to the#3 Tent of Meeting.
+g 0 = Then he shall take
+g 2 = the#0 two
+g 3 = goats
+g 4 = and present + at
+g 5 = them
+g 6 = before
+g 7 = the#1 LORD
+g 8 = the#2 entrance
+g 9 = to the Tent
+g 10 = of Meeting
+s 1 = The object marker has no English counterpart.
+
+@ 16:8
+HE: וְנָתַ֧ן אַהֲרֹ֛ן עַל־שְׁנֵ֥י הַשְּׂעִירִ֖ם גּוֹרָל֑וֹת גּוֹרָ֤ל אֶחָד֙ לַיהוָ֔ה וְגוֹרָ֥ל אֶחָ֖ד לַעֲזָאזֵֽל׃
+TOK: 0:וְנָתַ֧ן 1:אַהֲרֹ֛ן 2:עַל־ 3:שְׁנֵ֥י 4:הַשְּׂעִירִ֖ם 5:גּוֹרָל֑וֹת 6:גּוֹרָ֤ל 7:אֶחָד֙ 8:לַיהוָ֔ה 9:וְגוֹרָ֥ל 10:אֶחָ֖ד 11:לַעֲזָאזֵֽל׃
+EN: After Aaron casts lots for#0 the#0 two goats, one for#1 the#1 LORD and the#2 other for#2 the#3 scapegoat,
+g 0 = After + casts
+g 1 = Aaron
+g 2 = for#0
+g 3 = the#0 two
+g 4 = goats
+g 5 = lots
+g 7 = one
+g 8 = for#1 the LORD
+g 9 = and
+g 10 = the#2 other
+g 11 = for#2 the scapegoat
+s 6 = English prints lots once before listing the two outcomes.
+
+@ 16:9
+HE: וְהִקְרִ֤יב אַהֲרֹן֙ אֶת־הַשָּׂעִ֔יר אֲשֶׁ֨ר עָלָ֥ה עָלָ֛יו הַגּוֹרָ֖ל לַיהוָ֑ה וְעָשָׂ֖הוּ חַטָּֽאת׃
+TOK: 0:וְהִקְרִ֤יב 1:אַהֲרֹן֙ 2:אֶת־ 3:הַשָּׂעִ֔יר 4:אֲשֶׁ֨ר 5:עָלָ֥ה 6:עָלָ֛יו 7:הַגּוֹרָ֖ל 8:לַיהוָ֑ה 9:וְעָשָׂ֖הוּ 10:חַטָּֽאת׃
+EN: he shall present the#0 goat chosen by lot for the#1 LORD and sacrifice it as a sin offering.
+g 0 = shall present
+g 1 = he
+g 3 = the#0 goat
+g 5 = chosen
+g 7 = by lot
+g 8 = for the LORD
+g 9 = and sacrifice it
+g 10 = as a sin offering
+s 2 = The object marker has no English counterpart.
+s 4 = BSB reduces the relative clause to the participle chosen.
+s 6 = BSB makes the goat the recipient of the selection without expressing upon it separately.
+
+@ 16:10
+HE: וְהַשָּׂעִ֗יר אֲשֶׁר֩ עָלָ֨ה עָלָ֤יו הַגּוֹרָל֙ לַעֲזָאזֵ֔ל יָֽעֳמַד־חַ֛י לִפְנֵ֥י יְהוָ֖ה לְכַפֵּ֣ר עָלָ֑יו לְשַׁלַּ֥ח אֹת֛וֹ לַעֲזָאזֵ֖ל הַמִּדְבָּֽרָה׃
+TOK: 0:וְהַשָּׂעִ֗יר 1:אֲשֶׁר֩ 2:עָלָ֨ה 3:עָלָ֤יו 4:הַגּוֹרָל֙ 5:לַעֲזָאזֵ֔ל 6:יָֽעֳמַד־ 7:חַ֛י 8:לִפְנֵ֥י 9:יְהוָ֖ה 10:לְכַפֵּ֣ר 11:עָלָ֑יו 12:לְשַׁלַּ֥ח 13:אֹת֛וֹ 14:לַעֲזָאזֵ֖ל 15:הַמִּדְבָּֽרָה׃
+EN: But the#0 goat chosen by#0 lot as#0 the#1 scapegoat#0 shall be presented alive before the#2 LORD to make atonement by#1 sending it into the#3 wilderness as#1 the#4 scapegoat#1.
+g 0 = But the goat
+g 2 = chosen
+g 4 = by#0 lot
+g 5 = as#0 the scapegoat
+g 6 = shall be presented
+g 7 = alive
+g 8 = before
+g 9 = the#2 LORD
+g 10 = to make atonement
+g 12 = by#1 sending
+g 13 = it
+g 14 = as#1 the scapegoat
+g 15 = into the wilderness
+s 1 = BSB reduces the relative clause to the participle chosen.
+s 3 = BSB makes the goat the recipient of the selection without expressing upon it separately.
+s 11 = English gives the means of the atonement without a separate phrase saying over the goat.
+
+@ 16:11
+HE: וְהִקְרִ֨יב אַהֲרֹ֜ן אֶת־פַּ֤ר הַֽחַטָּאת֙ אֲשֶׁר־ל֔וֹ וְכִפֶּ֥ר בַּֽעֲד֖וֹ וּבְעַ֣ד בֵּית֑וֹ וְשָׁחַ֛ט אֶת־פַּ֥ר הַֽחַטָּ֖את אֲשֶׁר־לֽוֹ׃
+TOK: 0:וְהִקְרִ֨יב 1:אַהֲרֹ֜ן 2:אֶת־ 3:פַּ֤ר 4:הַֽחַטָּאת֙ 5:אֲשֶׁר־ 6:ל֔וֹ 7:וְכִפֶּ֥ר 8:בַּֽעֲד֖וֹ 9:וּבְעַ֣ד 10:בֵּית֑וֹ 11:וְשָׁחַ֛ט 12:אֶת־ 13:פַּ֥ר 14:הַֽחַטָּ֖את 15:אֲשֶׁר־ 16:לֽוֹ׃
+EN: When Aaron presents the#0 bull#0 for#0 his#0 sin#0 offering#0 and#0 makes atonement for#1 himself and#1 his#1 household, he is to slaughter the#1 bull#1 for#2 his#2 own sin#1 offering#1.
+g 0 = When + presents
+g 1 = Aaron
+g 3 = the#0 bull
+g 4 = for#0 + sin#0 offering
+g 6 = his#0
+g 7 = and#0 makes atonement
+g 8 = for#1 himself
+g 9 = and#1 // BSB shares the preceding for across both beneficiaries.
+g 10 = his#1 household
+g 11 = he is to slaughter
+g 13 = the#1 bull
+g 14 = for#2 + sin#1 offering
+g 16 = his#2 own
+s 2 12 = The object markers have no English counterpart.
+s 5 15 = BSB expresses the relative constructions as possessives.
+
+@ 16:12
+HE: וְלָקַ֣ח מְלֹֽא־הַ֠מַּחְתָּה גַּֽחֲלֵי־אֵ֞שׁ מֵעַ֤ל הַמִּזְבֵּ֙חַ֙ מִלִּפְנֵ֣י יְהוָ֔ה וּמְלֹ֣א חָפְנָ֔יו קְטֹ֥רֶת סַמִּ֖ים דַּקָּ֑ה וְהֵבִ֖יא מִבֵּ֥ית לַפָּרֹֽכֶת׃
+TOK: 0:וְלָקַ֣ח 1:מְלֹֽא־ 2:הַ֠מַּחְתָּה 3:גַּֽחֲלֵי־ 4:אֵ֞שׁ 5:מֵעַ֤ל 6:הַמִּזְבֵּ֙חַ֙ 7:מִלִּפְנֵ֣י 8:יְהוָ֔ה 9:וּמְלֹ֣א 10:חָפְנָ֔יו 11:קְטֹ֥רֶת 12:סַמִּ֖ים 13:דַּקָּ֑ה 14:וְהֵבִ֖יא 15:מִבֵּ֥ית 16:לַפָּרֹֽכֶת׃
+EN: Then he must take#0 a censer full of#0 burning coals from the#0 altar before the#1 LORD, and#0 two handfuls of#1 finely ground fragrant incense, and#1 take#1 them inside the#2 veil.
+g 0 = Then he must take
+g 1 = full
+g 2 = a censer
+g 3 = of#0 + coals
+g 4 = burning
+g 5 = from
+g 6 = the#0 altar
+g 7 = before
+g 8 = the#1 LORD
+g 9 10 = and#0 two handfuls
+g 11 = of#1 + incense
+g 12 = fragrant
+g 13 = finely ground
+g 14 = and#1 take
+g 15 = inside
+g 16 = the#2 veil
+t them = English supplies the previously listed materials as the object of the second taking verb.
+
+@ 16:13
+HE: וְנָתַ֧ן אֶֽת־הַקְּטֹ֛רֶת עַל־הָאֵ֖שׁ לִפְנֵ֣י יְהוָ֑ה וְכִסָּ֣ה׀ עֲנַ֣ן הַקְּטֹ֗רֶת אֶת־הַכַּפֹּ֛רֶת אֲשֶׁ֥ר עַל־הָעֵד֖וּת וְלֹ֥א יָמֽוּת׃
+TOK: 0:וְנָתַ֧ן 1:אֶֽת־ 2:הַקְּטֹ֛רֶת 3:עַל־ 4:הָאֵ֖שׁ 5:לִפְנֵ֣י 6:יְהוָ֑ה 7:וְכִסָּ֣ה׀ 8:עֲנַ֣ן 9:הַקְּטֹ֗רֶת 10:אֶת־ 11:הַכַּפֹּ֛רֶת 12:אֲשֶׁ֥ר 13:עַל־ 14:הָעֵד֖וּת 15:וְלֹ֥א 16:יָמֽוּת׃
+EN: He is to put the#0 incense#0 on the#1 fire before the#2 LORD, and the#3 cloud of incense#1 will#0 cover the#4 mercy seat above the#5 Testimony, so that he will#1 not die.
+g 0 = He is to put
+g 2 = the#0 incense
+g 3 = on
+g 4 = the#1 fire
+g 5 = before
+g 6 = the#2 LORD
+g 7 = and + will#0 cover
+g 8 = the#3 cloud
+g 9 = of incense
+g 11 = the#4 mercy seat
+g 13 = above
+g 14 = the#5 Testimony
+g 15 = so that + not
+g 16 = he will + die
+s 1 10 = The object markers have no English counterpart.
+s 12 = BSB omits the relative connector in the location phrase.
+
+@ 16:14
+HE: וְלָקַח֙ מִדַּ֣ם הַפָּ֔ר וְהִזָּ֧ה בְאֶצְבָּע֛וֹ עַל־פְּנֵ֥י הַכַּפֹּ֖רֶת קֵ֑דְמָה וְלִפְנֵ֣י הַכַּפֹּ֗רֶת יַזֶּ֧ה שֶֽׁבַע־פְּעָמִ֛ים מִן־הַדָּ֖ם בְּאֶצְבָּעֽוֹ׃
+TOK: 0:וְלָקַח֙ 1:מִדַּ֣ם 2:הַפָּ֔ר 3:וְהִזָּ֧ה 4:בְאֶצְבָּע֛וֹ 5:עַל־ 6:פְּנֵ֥י 7:הַכַּפֹּ֖רֶת 8:קֵ֑דְמָה 9:וְלִפְנֵ֣י 10:הַכַּפֹּ֗רֶת 11:יַזֶּ֧ה 12:שֶֽׁבַע־ 13:פְּעָמִ֛ים 14:מִן־ 15:הַדָּ֖ם 16:בְּאֶצְבָּעֽוֹ׃
+EN: And he#0 is to take some#0 of#0 the#0 bull’s blood and sprinkle#0 it#0 with#0 his#0 finger#0 on the#1 east side of#1 the#2 mercy#0 seat#0; then he#1 shall sprinkle#1 some#1 of#2 it#1 with#1 his#1 finger#1 seven times before the#3 mercy#1 seat#1.
+g 0 = And he is to take
+g 1 = some#0 of + blood + it#0
+g 2 = the#0 bull’s
+g 3 = and sprinkle
+g 4 = with#0 his finger
+g 5 = on
+g 6 = side
+g 7 = of#1 the mercy seat
+g 8 = the#1 east
+g 9 = then + before
+g 10 = the#3 mercy seat
+g 11 = he#1 shall sprinkle
+g 12 = seven
+g 13 = times
+g 14 = some#1 of
+g 15 = it#1
+g 16 = with#1 his finger
+
+@ 16:15
+HE: וְשָׁחַ֞ט אֶת־שְׂעִ֤יר הַֽחַטָּאת֙ אֲשֶׁ֣ר לָעָ֔ם וְהֵבִיא֙ אֶת־דָּמ֔וֹ אֶל־מִבֵּ֖ית לַפָּרֹ֑כֶת וְעָשָׂ֣ה אֶת־דָּמ֗וֹ כַּאֲשֶׁ֤ר עָשָׂה֙ לְדַ֣ם הַפָּ֔ר וְהִזָּ֥ה אֹת֛וֹ עַל־הַכַּפֹּ֖רֶת וְלִפְנֵ֥י הַכַּפֹּֽרֶת׃
+TOK: 0:וְשָׁחַ֞ט 1:אֶת־ 2:שְׂעִ֤יר 3:הַֽחַטָּאת֙ 4:אֲשֶׁ֣ר 5:לָעָ֔ם 6:וְהֵבִיא֙ 7:אֶת־ 8:דָּמ֔וֹ 9:אֶל־ 10:מִבֵּ֖ית 11:לַפָּרֹ֑כֶת 12:וְעָשָׂ֣ה 13:אֶת־ 14:דָּמ֗וֹ 15:כַּאֲשֶׁ֤ר 16:עָשָׂה֙ 17:לְדַ֣ם 18:הַפָּ֔ר 19:וְהִזָּ֥ה 20:אֹת֛וֹ 21:עַל־ 22:הַכַּפֹּ֖רֶת 23:וְלִפְנֵ֥י 24:הַכַּפֹּֽרֶת׃
+EN: Aaron shall then slaughter the#0 goat for#0 the#1 sin offering for#1 the#2 people and#0 bring its#0 blood#0 behind the#3 veil, and#1 with#0 its#1 blood#1 he#0 must do as he#1 did with#1 the#4 bull’s blood#2: He is to sprinkle it#0 against the#5 mercy seat and#2 in front of it#1.
+g 0 = shall then slaughter
+g 2 = the#0 goat
+g 3 = for#0 the sin offering
+g 5 = for#1 the people
+g 6 = and#0 bring
+g 8 = its#0 blood
+g 10 = behind
+g 11 = the#3 veil
+g 12 = and#1 + he#0 must do
+g 14 = with#0 its blood
+g 15 = as
+g 16 = he#1 did
+g 17 = with#1 + blood#2
+g 18 = the#4 bull’s
+g 19 = He is to sprinkle
+g 20 = it#0
+g 21 = against
+g 22 = the#5 mercy seat
+g 23 = and#2 in front
+g 24 = of it
+s 1 7 13 = The object markers have no English counterpart.
+s 4 = BSB gives the beneficiary phrase directly without a relative marker.
+s 9 = The directional preposition is implicit in the full location behind the veil.
+t Aaron = English names the subject represented by the finite verb ending.
+
+@ 16:16
+HE: וְכִפֶּ֣ר עַל־הַקֹּ֗דֶשׁ מִטֻּמְאֹת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וּמִפִּשְׁעֵיהֶ֖ם לְכָל־חַטֹּאתָ֑ם וְכֵ֤ן יַעֲשֶׂה֙ לְאֹ֣הֶל מוֹעֵ֔ד הַשֹּׁכֵ֣ן אִתָּ֔ם בְּת֖וֹךְ טֻמְאֹתָֽם׃
+TOK: 0:וְכִפֶּ֣ר 1:עַל־ 2:הַקֹּ֗דֶשׁ 3:מִטֻּמְאֹת֙ 4:בְּנֵ֣י 5:יִשְׂרָאֵ֔ל 6:וּמִפִּשְׁעֵיהֶ֖ם 7:לְכָל־ 8:חַטֹּאתָ֑ם 9:וְכֵ֤ן 10:יַעֲשֶׂה֙ 11:לְאֹ֣הֶל 12:מוֹעֵ֔ד 13:הַשֹּׁכֵ֣ן 14:אִתָּ֔ם 15:בְּת֖וֹךְ 16:טֻמְאֹתָֽם׃
+EN: So he shall make atonement for#0 the#0 Most Holy Place because#0 of#0 the#1 impurities#0 and rebellious acts of#1 the#2 Israelites in regard to#0 all their#0 sins. He is#0 to#1 do the#3 same for#1 the#4 Tent of#2 Meeting which abides among them, because#1 it is#1 surrounded by their#1 impurities#1.
+g 0 = So he shall make atonement
+g 1 = for#0
+g 2 = the#0 Most Holy Place
+g 3 = because#0 of the impurities
+g 4 5 = of#1 the Israelites
+g 6 = and rebellious acts
+g 7 = in regard to all
+g 8 = their#0 sins
+g 9 = the#3 same
+g 10 = He is to do
+g 11 = for#1 the Tent
+g 12 = of#2 Meeting
+g 13 = which abides
+g 14 = among them
+g 15 = surrounded by // BSB renders the position in the middle of the impurities as a passive description.
+g 16 = their#1 impurities
+t because#1 it is = English adds an explanatory connector, subject and auxiliary in the recast clause.
+
+@ 16:17
+HE: וְכָל־אָדָ֞ם לֹא־יִהְיֶ֣ה׀ בְּאֹ֣הֶל מוֹעֵ֗ד בְּבֹא֛וֹ לְכַפֵּ֥ר בַּקֹּ֖דֶשׁ עַד־צֵאת֑וֹ וְכִפֶּ֤ר בַּעֲדוֹ֙ וּבְעַ֣ד בֵּית֔וֹ וּבְעַ֖ד כָּל־קְהַ֥ל יִשְׂרָאֵֽל׃
+TOK: 0:וְכָל־ 1:אָדָ֞ם 2:לֹא־ 3:יִהְיֶ֣ה׀ 4:בְּאֹ֣הֶל 5:מוֹעֵ֗ד 6:בְּבֹא֛וֹ 7:לְכַפֵּ֥ר 8:בַּקֹּ֖דֶשׁ 9:עַד־ 10:צֵאת֑וֹ 11:וְכִפֶּ֤ר 12:בַּעֲדוֹ֙ 13:וּבְעַ֣ד 14:בֵּית֔וֹ 15:וּבְעַ֖ד 16:כָּל־ 17:קְהַ֥ל 18:יִשְׂרָאֵֽל׃
+EN: No one may be in#0 the#0 Tent of#0 Meeting from the#1 time Aaron goes in#1 to make atonement#0 in#2 the#2 Most Holy Place until he#0 leaves, after he#1 has made atonement#1 for himself, his household, and the#3 whole assembly of#1 Israel.
+g 1 = one
+g 2 = No
+g 3 = may be
+g 4 = in#0 the Tent
+g 5 = of#0 Meeting
+g 6 = from the time + goes in
+g 7 = to make atonement
+g 8 = in#2 the Most Holy Place
+g 9 = until
+g 10 = he#0 leaves
+g 11 = after he has made atonement
+g 12 = for himself
+g 14 = his household
+g 15 = and
+g 16 = the#3 whole
+g 17 = assembly
+g 18 = of#1 Israel
+s 0 = English uses a generic negative subject without a separate equivalent for all.
+s 13 = BSB shares for across the first two beneficiaries.
+t Aaron = English names the referent of the suffix on the entry verb.
+
+@ 16:18
+HE: וְיָצָ֗א אֶל־הַמִּזְבֵּ֛חַ אֲשֶׁ֥ר לִפְנֵֽי־יְהוָ֖ה וְכִפֶּ֣ר עָלָ֑יו וְלָקַ֞ח מִדַּ֤ם הַפָּר֙ וּמִדַּ֣ם הַשָּׂעִ֔יר וְנָתַ֛ן עַל־קַרְנ֥וֹת הַמִּזְבֵּ֖חַ סָבִֽיב׃
+TOK: 0:וְיָצָ֗א 1:אֶל־ 2:הַמִּזְבֵּ֛חַ 3:אֲשֶׁ֥ר 4:לִפְנֵֽי־ 5:יְהוָ֖ה 6:וְכִפֶּ֣ר 7:עָלָ֑יו 8:וְלָקַ֞ח 9:מִדַּ֤ם 10:הַפָּר֙ 11:וּמִדַּ֣ם 12:הַשָּׂעִ֔יר 13:וְנָתַ֛ן 14:עַל־ 15:קַרְנ֥וֹת 16:הַמִּזְבֵּ֖חַ 17:סָבִֽיב׃
+EN: Then he shall go out to#0 the#0 altar#0 that is#0 before the#1 LORD and#0 make atonement for it#0. He is#1 to#1 take some#0 of#0 the#2 bull’s blood#0 and#1 some#1 of#1 the#3 goat’s blood#1 and#2 put it#1 on all the#4 horns of#2 the#5 altar#1.
+g 0 = Then he shall go out
+g 1 = to#0
+g 2 = the#0 altar
+g 3 = that
+g 4 = before
+g 5 = the#1 LORD
+g 6 = and#0 make atonement
+g 7 = for it
+g 8 = He is to take
+g 9 = some#0 of + blood#0
+g 10 = the#2 bull’s
+g 11 = and#1 some of + blood#1
+g 12 = the#3 goat’s
+g 13 = and#2 put
+g 14 = on
+g 15 = the#4 horns
+g 16 = of#2 the altar
+g 17 = all
+t it#1 = English supplies the mixture of the stated blood as the object of put.
+t is#0 = Supplied copula in the altar's location clause.
+
+@ 16:19
+HE: וְהִזָּ֨ה עָלָ֧יו מִן־הַדָּ֛ם בְּאֶצְבָּע֖וֹ שֶׁ֣בַע פְּעָמִ֑ים וְטִהֲר֣וֹ וְקִדְּשׁ֔וֹ מִטֻּמְאֹ֖ת בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְהִזָּ֨ה 1:עָלָ֧יו 2:מִן־ 3:הַדָּ֛ם 4:בְּאֶצְבָּע֖וֹ 5:שֶׁ֣בַע 6:פְּעָמִ֑ים 7:וְטִהֲר֣וֹ 8:וְקִדְּשׁ֔וֹ 9:מִטֻּמְאֹ֖ת 10:בְּנֵ֥י 11:יִשְׂרָאֵֽל׃
+EN: He is to#0 sprinkle some of#0 the#0 blood on it#0 with his finger seven times to#1 cleanse it#1 and consecrate it#2 from the#1 uncleanness of#1 the#2 Israelites.
+g 0 = He is to sprinkle
+g 1 = on it
+g 2 = some of
+g 3 = the#0 blood
+g 4 = with his finger
+g 5 = seven
+g 6 = times
+g 7 = to#1 cleanse it
+g 8 = and consecrate it
+g 9 = from the uncleanness
+g 10 11 = of#1 the Israelites
+
+@ 16:20
+HE: וְכִלָּה֙ מִכַּפֵּ֣ר אֶת־הַקֹּ֔דֶשׁ וְאֶת־אֹ֥הֶל מוֹעֵ֖ד וְאֶת־הַמִּזְבֵּ֑חַ וְהִקְרִ֖יב אֶת־הַשָּׂעִ֥יר הֶחָֽי׃
+TOK: 0:וְכִלָּה֙ 1:מִכַּפֵּ֣ר 2:אֶת־ 3:הַקֹּ֔דֶשׁ 4:וְאֶת־ 5:אֹ֥הֶל 6:מוֹעֵ֖ד 7:וְאֶת־ 8:הַמִּזְבֵּ֑חַ 9:וְהִקְרִ֖יב 10:אֶת־ 11:הַשָּׂעִ֥יר 12:הֶחָֽי׃
+EN: When Aaron has finished purifying the#0 Most Holy Place, the#1 Tent of Meeting, and the#2 altar, he is to bring forward the#3 live goat.
+g 0 = When + has finished
+g 1 = purifying
+g 3 = the#0 Most Holy Place
+g 5 = the#1 Tent
+g 6 = of Meeting
+g 7 = and
+g 8 = the#2 altar
+g 9 = he is to bring forward
+g 11 = goat
+g 12 = the#3 live
+s 2 4 10 = The object marker has no English counterpart.
+t Aaron = English names the person represented by the finite verb ending.
+
+@ 16:21
+HE: וְסָמַ֨ךְ אַהֲרֹ֜ן אֶת־שְׁתֵּ֣י ידו עַ֙ל רֹ֣אשׁ הַשָּׂעִיר֮ הַחַי֒ וְהִתְוַדָּ֣ה עָלָ֗יו אֶת־כָּל־עֲוֺנֹת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וְאֶת־כָּל־פִּשְׁעֵיהֶ֖ם לְכָל־חַטֹּאתָ֑ם וְנָתַ֤ן אֹתָם֙ עַל־רֹ֣אשׁ הַשָּׂעִ֔יר וְשִׁלַּ֛ח בְּיַד־אִ֥ישׁ עִתִּ֖י הַמִּדְבָּֽרָה׃
+TOK: 0:וְסָמַ֨ךְ 1:אַהֲרֹ֜ן 2:אֶת־ 3:שְׁתֵּ֣י 4:ידו 5:עַ֙ל 6:רֹ֣אשׁ 7:הַשָּׂעִיר֮ 8:הַחַי֒ 9:וְהִתְוַדָּ֣ה 10:עָלָ֗יו 11:אֶת־ 12:כָּל־ 13:עֲוֺנֹת֙ 14:בְּנֵ֣י 15:יִשְׂרָאֵ֔ל 16:וְאֶת־ 17:כָּל־ 18:פִּשְׁעֵיהֶ֖ם 19:לְכָל־ 20:חַטֹּאתָ֑ם 21:וְנָתַ֤ן 22:אֹתָם֙ 23:עַל־ 24:רֹ֣אשׁ 25:הַשָּׂעִ֔יר 26:וְשִׁלַּ֛ח 27:בְּיַד־ 28:אִ֥ישׁ 29:עִתִּ֖י 30:הַמִּדְבָּֽרָה׃
+EN: Then he is#0 to#0 lay both hands on#0 the#0 head#0 of#0 the#1 live goat and#0 confess over it#0 all#0 the#2 iniquities and#1 rebellious acts of#1 the#3 Israelites in regard to#1 all#1 their sins. He is#1 to#2 put them on#1 the#4 goat’s head#1 and#2 send it#1 away into the#5 wilderness by the#6 hand of#2 a man appointed for the#7 task.
+g 0 = Then + is#0 to lay
+g 1 = he
+g 3 = both
+g 4 = hands // BSB follows qere יָדָיו, his hands, alongside the written ידו.
+g 5 = on#0
+g 6 = the#0 head
+g 7 = of#0 the + goat
+g 8 = live
+g 9 = and#0 confess
+g 10 = over it
+g 12 = all#0
+g 13 = the#2 iniquities
+g 14 15 = of#1 the Israelites
+g 16 = and#1
+g 18 = rebellious acts
+g 19 = in regard to + all#1
+g 20 = their sins
+g 21 = He is to put
+g 22 = them
+g 23 = on#1
+g 24 = head#1
+g 25 = the#4 goat’s
+g 26 = and#2 send + away
+g 27 = by the hand
+g 28 = of#2 a man
+g 29 = appointed for the task
+g 30 = into the wilderness
+s 2 11 = The object markers have no English counterpart.
+s 17 = English gives one all for both iniquities and rebellions.
+t it#1 = English supplies the goat as the object of sending.
+
+@ 16:22
+HE: וְנָשָׂ֨א הַשָּׂעִ֥יר עָלָ֛יו אֶת־כָּל־עֲוֺנֹתָ֖ם אֶל־אֶ֣רֶץ גְּזֵרָ֑ה וְשִׁלַּ֥ח אֶת־הַשָּׂעִ֖יר בַּמִּדְבָּֽר׃
+TOK: 0:וְנָשָׂ֨א 1:הַשָּׂעִ֥יר 2:עָלָ֛יו 3:אֶת־ 4:כָּל־ 5:עֲוֺנֹתָ֖ם 6:אֶל־ 7:אֶ֣רֶץ 8:גְּזֵרָ֑ה 9:וְשִׁלַּ֥ח 10:אֶת־ 11:הַשָּׂעִ֖יר 12:בַּמִּדְבָּֽר׃
+EN: The goat will#0 carry on itself all their iniquities into#0 a solitary place, and the#0 man will#1 release it into#1 the#1 wilderness.
+g 0 = will#0 carry
+g 1 = The goat
+g 2 = on itself
+g 4 = all
+g 5 = their iniquities
+g 6 = into#0
+g 7 = place
+g 8 = a solitary
+g 9 = and + will#1 release
+g 11 = it
+g 12 = into#1 the wilderness
+s 3 = The object marker has no English counterpart.
+s 10 = The object marker has no English counterpart.
+t the#0 man = English names the subject represented by the release verb ending.
+
+@ 16:23
+HE: וּבָ֤א אַהֲרֹן֙ אֶל־אֹ֣הֶל מוֹעֵ֔ד וּפָשַׁט֙ אֶת־בִּגְדֵ֣י הַבָּ֔ד אֲשֶׁ֥ר לָבַ֖שׁ בְּבֹא֣וֹ אֶל־הַקֹּ֑דֶשׁ וְהִנִּיחָ֖ם שָֽׁם׃
+TOK: 0:וּבָ֤א 1:אַהֲרֹן֙ 2:אֶל־ 3:אֹ֣הֶל 4:מוֹעֵ֔ד 5:וּפָשַׁט֙ 6:אֶת־ 7:בִּגְדֵ֣י 8:הַבָּ֔ד 9:אֲשֶׁ֥ר 10:לָבַ֖שׁ 11:בְּבֹא֣וֹ 12:אֶל־ 13:הַקֹּ֑דֶשׁ 14:וְהִנִּיחָ֖ם 15:שָֽׁם׃
+EN: Then Aaron is to enter the#0 Tent of Meeting, take off the#1 linen garments he put on before entering the#2 Most Holy Place, and leave them there.
+g 0 = Then + is to enter
+g 1 = Aaron
+g 3 = the#0 Tent
+g 4 = of Meeting
+g 5 = take off
+g 7 = garments
+g 8 = the#1 linen
+g 10 = he put on
+g 11 = before entering
+g 13 = the#2 Most Holy Place
+g 14 = and leave them
+g 15 = there
+s 2 12 = English enter takes its destination as a direct object.
+s 6 = The object marker has no English counterpart.
+s 9 = The English relative clause leaves that unspoken.
+
+@ 16:24
+HE: וְרָחַ֨ץ אֶת־בְּשָׂר֤וֹ בַמַּ֙יִם֙ בְּמָק֣וֹם קָד֔וֹשׁ וְלָבַ֖שׁ אֶת־בְּגָדָ֑יו וְיָצָ֗א וְעָשָׂ֤ה אֶת־עֹֽלָתוֹ֙ וְאֶת־עֹלַ֣ת הָעָ֔ם וְכִפֶּ֥ר בַּעֲד֖וֹ וּבְעַ֥ד הָעָֽם׃
+TOK: 0:וְרָחַ֨ץ 1:אֶת־ 2:בְּשָׂר֤וֹ 3:בַמַּ֙יִם֙ 4:בְּמָק֣וֹם 5:קָד֔וֹשׁ 6:וְלָבַ֖שׁ 7:אֶת־ 8:בְּגָדָ֑יו 9:וְיָצָ֗א 10:וְעָשָׂ֤ה 11:אֶת־ 12:עֹֽלָתוֹ֙ 13:וְאֶת־ 14:עֹלַ֣ת 15:הָעָ֔ם 16:וְכִפֶּ֥ר 17:בַּעֲד֖וֹ 18:וּבְעַ֥ד 19:הָעָֽם׃
+EN: He is to#0 bathe himself#0 with water in a holy place and#0 put on his#0 own clothes. Then he must go out and#1 sacrifice his#1 burnt#0 offering#0 and#2 the#0 people’s burnt#1 offering#1 to#1 make atonement for#0 himself#1 and#3 for#1 the#1 people.
+g 0 = He is to bathe
+g 2 = himself#0
+g 3 = with water
+g 4 = in + place
+g 5 = a holy
+g 6 = and#0 put on
+g 8 = his#0 own clothes
+g 9 = Then he must go out
+g 10 = and#1 sacrifice
+g 12 = his#1 burnt offering
+g 13 = and#2
+g 14 = burnt#1 offering
+g 15 = the#0 people’s
+g 16 = to#1 make atonement
+g 17 = for#0 himself
+g 18 = and#3 for
+g 19 = the#1 people
+s 1 7 11 = The object markers have no English counterpart.
+
+@ 16:25
+HE: וְאֵ֛ת חֵ֥לֶב הַֽחַטָּ֖את יַקְטִ֥יר הַמִּזְבֵּֽחָה׃
+TOK: 0:וְאֵ֛ת 1:חֵ֥לֶב 2:הַֽחַטָּ֖את 3:יַקְטִ֥יר 4:הַמִּזְבֵּֽחָה׃
+EN: He is also to burn the#0 fat of the#1 sin offering on the#2 altar.
+g 0 = also
+g 1 = the#0 fat
+g 2 = of the sin offering
+g 3 = He is + to burn
+g 4 = on the altar
+
+@ 16:26
+HE: וְהַֽמְשַׁלֵּ֤חַ אֶת־הַשָּׂעִיר֙ לַֽעֲזָאזֵ֔ל יְכַבֵּ֣ס בְּגָדָ֔יו וְרָחַ֥ץ אֶת־בְּשָׂר֖וֹ בַּמָּ֑יִם וְאַחֲרֵי־כֵ֖ן יָב֥וֹא אֶל־הַֽמַּחֲנֶֽה׃
+TOK: 0:וְהַֽמְשַׁלֵּ֤חַ 1:אֶת־ 2:הַשָּׂעִיר֙ 3:לַֽעֲזָאזֵ֔ל 4:יְכַבֵּ֣ס 5:בְּגָדָ֔יו 6:וְרָחַ֥ץ 7:אֶת־ 8:בְּשָׂר֖וֹ 9:בַּמָּ֑יִם 10:וְאַחֲרֵי־ 11:כֵ֖ן 12:יָב֥וֹא 13:אֶל־ 14:הַֽמַּחֲנֶֽה׃
+EN: The man who released the#0 goat as the#1 scapegoat must wash his clothes and bathe himself with water; afterward he may reenter the#2 camp.
+g 0 = The man who released
+g 2 = the#0 goat
+g 3 = as the scapegoat
+g 4 = must wash
+g 5 = his clothes
+g 6 = and bathe
+g 8 = himself
+g 9 = with water
+g 10 11 = afterward
+g 12 = he may reenter
+g 14 = the#2 camp
+s 1 7 = The object marker has no English counterpart.
+s 13 = The destination preposition is implicit after transitive reenter.
+
+@ 16:27
+HE: וְאֵת֩ פַּ֨ר הַֽחַטָּ֜את וְאֵ֣ת׀ שְׂעִ֣יר הַֽחַטָּ֗את אֲשֶׁ֨ר הוּבָ֤א אֶת־דָּמָם֙ לְכַפֵּ֣ר בַּקֹּ֔דֶשׁ יוֹצִ֖יא אֶל־מִח֣וּץ לַֽמַּחֲנֶ֑ה וְשָׂרְפ֣וּ בָאֵ֔שׁ אֶת־עֹרֹתָ֥ם וְאֶת־בְּשָׂרָ֖ם וְאֶת־פִּרְשָֽׁם׃
+TOK: 0:וְאֵת֩ 1:פַּ֨ר 2:הַֽחַטָּ֜את 3:וְאֵ֣ת׀ 4:שְׂעִ֣יר 5:הַֽחַטָּ֗את 6:אֲשֶׁ֨ר 7:הוּבָ֤א 8:אֶת־ 9:דָּמָם֙ 10:לְכַפֵּ֣ר 11:בַּקֹּ֔דֶשׁ 12:יוֹצִ֖יא 13:אֶל־ 14:מִח֣וּץ 15:לַֽמַּחֲנֶ֑ה 16:וְשָׂרְפ֣וּ 17:בָאֵ֔שׁ 18:אֶת־ 19:עֹרֹתָ֥ם 20:וְאֶת־ 21:בְּשָׂרָ֖ם 22:וְאֶת־ 23:פִּרְשָֽׁם׃
+EN: The bull for#0 the#0 sin#0 offering#0 and#0 the#1 goat for#1 the#2 sin#1 offering#1, whose blood was brought into the#3 Most Holy Place to make atonement, must#0 be#0 taken outside the#4 camp; and#1 their hides, flesh, and#2 dung must#1 be#1 burned up.
+g 1 = The bull
+g 2 = for#0 the sin offering
+g 3 = and#0
+g 4 = the#1 goat
+g 5 = for#1 the sin offering
+g 6 = whose
+g 7 = was brought
+g 9 = blood
+g 10 = to make atonement
+g 11 = into the Most Holy Place
+g 12 = must#0 be taken
+g 14 = outside
+g 15 = the#4 camp
+g 16 = and#1 + must#1 be burned up
+g 19 = their hides
+g 21 = flesh
+g 22 = and#2
+g 23 = dung
+s 0 8 18 20 = The object marker has no English counterpart.
+s 13 = The destination preposition is implicit in outside the camp.
+s 17 = The mention of fire is implicit in burned up.
+
+@ 16:28
+HE: וְהַשֹּׂרֵ֣ף אֹתָ֔ם יְכַבֵּ֣ס בְּגָדָ֔יו וְרָחַ֥ץ אֶת־בְּשָׂר֖וֹ בַּמָּ֑יִם וְאַחֲרֵי־כֵ֖ן יָב֥וֹא אֶל־הַֽמַּחֲנֶֽה׃
+TOK: 0:וְהַשֹּׂרֵ֣ף 1:אֹתָ֔ם 2:יְכַבֵּ֣ס 3:בְּגָדָ֔יו 4:וְרָחַ֥ץ 5:אֶת־ 6:בְּשָׂר֖וֹ 7:בַּמָּ֑יִם 8:וְאַחֲרֵי־ 9:כֵ֖ן 10:יָב֥וֹא 11:אֶל־ 12:הַֽמַּחֲנֶֽה׃
+EN: The one who burns them must wash his clothes and#0 bathe himself with water, and#1 afterward he may reenter the camp.
+g 0 = The one who burns
+g 1 = them
+g 2 = must wash
+g 3 = his clothes
+g 4 = and#0 bathe
+g 6 = himself
+g 7 = with water
+g 8 9 = and#1 afterward
+g 10 = he may reenter
+g 12 = the camp
+s 5 = The object marker has no English counterpart.
+s 11 = The destination preposition is implicit after transitive reenter.
+
+@ 16:29
+HE: וְהָיְתָ֥ה לָכֶ֖ם לְחֻקַּ֣ת עוֹלָ֑ם בַּחֹ֣דֶשׁ הַ֠שְּׁבִיעִי בֶּֽעָשׂ֨וֹר לַחֹ֜דֶשׁ תְּעַנּ֣וּ אֶת־נַפְשֹֽׁתֵיכֶ֗ם וְכָל־מְלָאכָה֙ לֹ֣א תַעֲשׂ֔וּ הָֽאֶזְרָ֔ח וְהַגֵּ֖ר הַגָּ֥ר בְּתוֹכְכֶֽם׃
+TOK: 0:וְהָיְתָ֥ה 1:לָכֶ֖ם 2:לְחֻקַּ֣ת 3:עוֹלָ֑ם 4:בַּחֹ֣דֶשׁ 5:הַ֠שְּׁבִיעִי 6:בֶּֽעָשׂ֨וֹר 7:לַחֹ֜דֶשׁ 8:תְּעַנּ֣וּ 9:אֶת־ 10:נַפְשֹֽׁתֵיכֶ֗ם 11:וְכָל־ 12:מְלָאכָה֙ 13:לֹ֣א 14:תַעֲשׂ֔וּ 15:הָֽאֶזְרָ֔ח 16:וְהַגֵּ֖ר 17:הַגָּ֥ר 18:בְּתוֹכְכֶֽם׃
+EN: This is to be a permanent statute for you#0: On the#0 tenth day of the#1 seventh month, you#1 shall humble yourselves and not do any work—whether the#2 native or the#3 foreigner who resides among you#2—
+g 0 = This is to be
+g 1 = for you
+g 2 = statute
+g 3 = a permanent
+g 4 = month
+g 5 = the#1 seventh
+g 6 = On the tenth
+g 7 = of // English states the month once.
+g 8 = you#1 shall humble
+g 10 = yourselves
+g 11 = and + any
+g 12 = work
+g 13 = not
+g 14 = do
+g 15 = the#2 native
+g 16 = or the foreigner
+g 17 = who resides
+g 18 = among you
+s 9 = The object marker has no English counterpart.
+t day = English makes the day of the month explicit after the ordinal.
+t whether = English introduces the alternative classes explicitly.
+
+@ 16:30
+HE: כִּֽי־בַיּ֥וֹם הַזֶּ֛ה יְכַפֵּ֥ר עֲלֵיכֶ֖ם לְטַהֵ֣ר אֶתְכֶ֑ם מִכֹּל֙ חַטֹּ֣אתֵיכֶ֔ם לִפְנֵ֥י יְהוָ֖ה תִּטְהָֽרוּ׃
+TOK: 0:כִּֽי־ 1:בַיּ֥וֹם 2:הַזֶּ֛ה 3:יְכַפֵּ֥ר 4:עֲלֵיכֶ֖ם 5:לְטַהֵ֣ר 6:אֶתְכֶ֑ם 7:מִכֹּל֙ 8:חַטֹּ֣אתֵיכֶ֔ם 9:לִפְנֵ֥י 10:יְהוָ֖ה 11:תִּטְהָֽרוּ׃
+EN: because on this day atonement will#0 be#0 made for you#0 to cleanse you#1, and you#2 will#1 be#1 clean from all your sins before the LORD.
+g 0 = because
+g 1 = on + day
+g 2 = this
+g 3 = atonement will be made
+g 4 = for you
+g 5 = to cleanse
+g 6 = you#1
+g 7 = from all
+g 8 = your sins
+g 9 = before
+g 10 = the LORD
+g 11 = you#2 will be clean
+t and = English coordinates the two independent predicates.
+
+@ 16:31
+HE: שַׁבַּ֨ת שַׁבָּת֥וֹן הִיא֙ לָכֶ֔ם וְעִנִּיתֶ֖ם אֶת־נַפְשֹׁתֵיכֶ֑ם חֻקַּ֖ת עוֹלָֽם׃
+TOK: 0:שַׁבַּ֨ת 1:שַׁבָּת֥וֹן 2:הִיא֙ 3:לָכֶ֔ם 4:וְעִנִּיתֶ֖ם 5:אֶת־ 6:נַפְשֹׁתֵיכֶ֑ם 7:חֻקַּ֖ת 8:עוֹלָֽם׃
+EN: It is#0 a#0 Sabbath of complete rest for you#0, that you#1 may humble yourselves; it is#1 a#1 permanent statute.
+g 0 = a#0 Sabbath
+g 1 = of complete rest
+g 2 = It
+g 3 = for you
+g 4 = that you may humble
+g 6 = yourselves
+g 7 = a#1 + statute
+g 8 = permanent
+s 5 = The object marker has no English counterpart.
+t is#0 = Supplied copula with the independent pronoun expressed as It.
+t it is = Supplied subject and copula with the final statute.
+
+@ 16:32
+HE: וְכִפֶּ֨ר הַכֹּהֵ֜ן אֲשֶׁר־יִמְשַׁ֣ח אֹת֗וֹ וַאֲשֶׁ֤ר יְמַלֵּא֙ אֶת־יָד֔וֹ לְכַהֵ֖ן תַּ֣חַת אָבִ֑יו וְלָבַ֛שׁ אֶת־בִּגְדֵ֥י הַבָּ֖ד בִּגְדֵ֥י הַקֹּֽדֶשׁ׃
+TOK: 0:וְכִפֶּ֨ר 1:הַכֹּהֵ֜ן 2:אֲשֶׁר־ 3:יִמְשַׁ֣ח 4:אֹת֗וֹ 5:וַאֲשֶׁ֤ר 6:יְמַלֵּא֙ 7:אֶת־ 8:יָד֔וֹ 9:לְכַהֵ֖ן 10:תַּ֣חַת 11:אָבִ֑יו 12:וְלָבַ֛שׁ 13:אֶת־ 14:בִּגְדֵ֥י 15:הַבָּ֖ד 16:בִּגְדֵ֥י 17:הַקֹּֽדֶשׁ׃
+EN: The priest#0 who is anointed and ordained to succeed his father as high priest#1 shall make atonement. He will put on the sacred linen garments
+g 0 = shall make atonement
+g 1 = The priest
+g 2 = who
+g 3 = is anointed
+g 5 = and
+g 6 8 = ordained // BSB renders the hand-filling idiom as ordination.
+g 9 = as + priest#1
+g 10 = to succeed
+g 11 = his father
+g 12 = He will put on
+g 14 = garments
+g 15 = linen
+g 17 = the sacred
+s 4 = The Hebrew object pronoun becomes the subject in the English passive relative.
+s 7 13 = The object markers have no English counterpart.
+s 16 = English states the garments once.
+t high = English makes the rank involved in the priestly succession explicit.
+
+@ 16:33
+HE: וְכִפֶּר֙ אֶת־מִקְדַּ֣שׁ הַקֹּ֔דֶשׁ וְאֶת־אֹ֧הֶל מוֹעֵ֛ד וְאֶת־הַמִּזְבֵּ֖חַ יְכַפֵּ֑ר וְעַ֧ל הַכֹּהֲנִ֛ים וְעַל־כָּל־עַ֥ם הַקָּהָ֖ל יְכַפֵּֽר׃
+TOK: 0:וְכִפֶּר֙ 1:אֶת־ 2:מִקְדַּ֣שׁ 3:הַקֹּ֔דֶשׁ 4:וְאֶת־ 5:אֹ֧הֶל 6:מוֹעֵ֛ד 7:וְאֶת־ 8:הַמִּזְבֵּ֖חַ 9:יְכַפֵּ֑ר 10:וְעַ֧ל 11:הַכֹּהֲנִ֛ים 12:וְעַל־ 13:כָּל־ 14:עַ֥ם 15:הַקָּהָ֖ל 16:יְכַפֵּֽר׃
+EN: and#0 make atonement for#0 the#0 Most Holy Place, the#1 Tent of#0 Meeting, and#1 the#2 altar, and#2 for#1 the#3 priests and#3 all the#4 people of#1 the#5 assembly.
+g 0 = and#0 make atonement for
+g 2 3 = the#0 Most Holy Place
+g 5 = the#1 Tent
+g 6 = of#0 Meeting
+g 7 = and#1
+g 8 = the#2 altar
+g 10 = and#2 for
+g 11 = the#3 priests
+g 12 = and#3
+g 13 = all
+g 14 = the#4 people
+g 15 = of#1 the assembly
+s 1 4 = The object markers have no English counterpart.
+s 9 16 = BSB prints the repeated atonement predicate once.
+
+@ 16:34
+HE: וְהָֽיְתָה־זֹּ֨את לָכֶ֜ם לְחֻקַּ֣ת עוֹלָ֗ם לְכַפֵּ֞ר עַל־בְּנֵ֤י יִשְׂרָאֵל֙ מִכָּל־חַטֹּאתָ֔ם אַחַ֖ת בַּשָּׁנָ֑ה וַיַּ֕עַשׂ כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וְהָֽיְתָה־ 1:זֹּ֨את 2:לָכֶ֜ם 3:לְחֻקַּ֣ת 4:עוֹלָ֗ם 5:לְכַפֵּ֞ר 6:עַל־ 7:בְּנֵ֤י 8:יִשְׂרָאֵל֙ 9:מִכָּל־ 10:חַטֹּאתָ֔ם 11:אַחַ֖ת 12:בַּשָּׁנָ֑ה 13:וַיַּ֕עַשׂ 14:כַּאֲשֶׁ֛ר 15:צִוָּ֥ה 16:יְהוָ֖ה 17:אֶת־ 18:מֹשֶֽׁה׃
+EN: This is to#0 be a#0 permanent statute for#0 you, to#1 make atonement once a#1 year for#1 the#0 Israelites because of all#0 their sins.”  And all#1 this was done as the#1 LORD had commanded Moses.
+g 0 = is to be
+g 1 = This
+g 2 = for#0 you
+g 3 = a#0 + statute
+g 4 = permanent
+g 5 = to#1 make atonement
+g 6 = for#1
+g 7 8 = the#0 Israelites
+g 9 = because of all
+g 10 = their sins
+g 11 = once
+g 12 = a#1 year
+g 13 = And + was done
+g 14 = as
+g 15 = had commanded
+g 16 = the#1 LORD
+g 18 = Moses
+s 17 = The object marker has no English counterpart.
+t all#1 this = English explicitly names the instructions as the subject of its passive clause.
