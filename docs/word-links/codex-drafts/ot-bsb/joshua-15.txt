@@ -1,0 +1,853 @@
+# Old Testament BSB review: Joshua 15
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 15:1
+HE: וַיְהִ֣י הַגּוֹרָ֗ל לְמַטֵּ֛ה בְּנֵ֥י יְהוּדָ֖ה לְמִשְׁפְּחֹתָ֑ם אֶל־גְּב֨וּל אֱד֧וֹם מִדְבַּר־צִ֛ן נֶ֖גְבָּה מִקְצֵ֥ה תֵימָֽן׃
+TOK: 0:וַיְהִ֣י 1:הַגּוֹרָ֗ל 2:לְמַטֵּ֛ה 3:בְּנֵ֥י 4:יְהוּדָ֖ה 5:לְמִשְׁפְּחֹתָ֑ם 6:אֶל־ 7:גְּב֨וּל 8:אֱד֧וֹם 9:מִדְבַּר־ 10:צִ֛ן 11:נֶ֖גְבָּה 12:מִקְצֵ֥ה 13:תֵימָֽן׃
+EN: Now the#0 allotment for the#1 clans of#0 the#2 tribe of#1 Judah extended to#0 the#3 border of#2 Edom, to#1 the#4 Wilderness of#3 Zin at the#5 extreme southern boundary:
+g 0 = Now + extended + to#1
+g 1 = the#0 allotment
+g 2 = of#0 the tribe
+g 3 4 = of#1 Judah
+g 5 = for the clans
+g 6 = to#0
+g 7 = the#3 border
+g 8 = of#2 Edom
+g 9 = the#4 Wilderness
+g 10 = of#3 Zin
+g 12 = at the extreme + boundary
+g 13 = southern
+s 11 = BSB gives the two directions south once within the single boundary description.
+
+@ 15:2
+HE: וַיְהִ֤י לָהֶם֙ גְּב֣וּל נֶ֔גֶב מִקְצֵ֖ה יָ֣ם הַמֶּ֑לַח מִן־הַלָּשֹׁ֖ן הַפֹּנֶ֥ה נֶֽגְבָּה׃
+TOK: 0:וַיְהִ֤י 1:לָהֶם֙ 2:גְּב֣וּל 3:נֶ֔גֶב 4:מִקְצֵ֖ה 5:יָ֣ם 6:הַמֶּ֑לַח 7:מִן־ 8:הַלָּשֹׁ֖ן 9:הַפֹּנֶ֥ה 10:נֶֽגְבָּה׃
+EN: Their southern#0 border started at the#0 bay on the#1 southern#1 tip of the#2 Salt Sea,
+g 0 = started
+g 1 = Their
+g 2 = border
+g 3 = southern#0
+g 4 = on + tip
+g 5 6 = of the Salt Sea
+g 7 = at
+g 8 = the#0 bay
+g 10 = the#1 southern
+s 9 = The direction of the bay is implicit in the position at the southern tip.
+
+@ 15:3
+HE: וְ֠יָצָא אֶל־מִנֶּ֜גֶב לְמַעֲלֵ֤ה עַקְרַבִּים֙ וְעָ֣בַר צִ֔נָה וְעָלָ֥ה מִנֶּ֖גֶב לְקָדֵ֣שׁ בַּרְנֵ֑עַ וְעָבַ֤ר חֶצְרוֹן֙ וְעָלָ֣ה אַדָּ֔רָה וְנָסַ֖ב הַקַּרְקָּֽעָה׃
+TOK: 0:וְ֠יָצָא 1:אֶל־ 2:מִנֶּ֜גֶב 3:לְמַעֲלֵ֤ה 4:עַקְרַבִּים֙ 5:וְעָ֣בַר 6:צִ֔נָה 7:וְעָלָ֥ה 8:מִנֶּ֖גֶב 9:לְקָדֵ֣שׁ 10:בַּרְנֵ֑עַ 11:וְעָבַ֤ר 12:חֶצְרוֹן֙ 13:וְעָלָ֣ה 14:אַדָּ֔רָה 15:וְנָסַ֖ב 16:הַקַּרְקָּֽעָה׃
+EN: proceeded south#0 of#0 the#0 Ascent of#1 Akrabbim, continued on to#0 Zin, went over to#1 the#1 south#1 of#2 Kadesh-barnea, ran past Hezron up to#2 Addar, and curved toward Karka.
+g 0 = proceeded
+g 2 = south#0 + of#0
+g 3 = the#0 Ascent
+g 4 = of#1 Akrabbim
+g 5 = continued on + to#0
+g 6 = Zin
+g 7 = went over
+g 8 = to#1 the south
+g 9 10 = of#2 Kadesh-barnea
+g 11 = ran past
+g 12 = Hezron
+g 13 = up
+g 14 = to#2 Addar
+g 15 = and curved
+g 16 = toward Karka
+s 1 = The initial direction marker is implicit in the south-of phrase.
+
+@ 15:4
+HE: וְעָבַ֣ר עַצְמ֗וֹנָה וְיָצָא֙ נַ֣חַל מִצְרַ֔יִם והיה תֹּצְא֥וֹת הַגְּב֖וּל יָ֑מָּה זֶה־יִהְיֶ֥ה לָכֶ֖ם גְּב֥וּל נֶֽגֶב׃
+TOK: 0:וְעָבַ֣ר 1:עַצְמ֗וֹנָה 2:וְיָצָא֙ 3:נַ֣חַל 4:מִצְרַ֔יִם 5:והיה 6:תֹּצְא֥וֹת 7:הַגְּב֖וּל 8:יָ֑מָּה 9:זֶה־ 10:יִהְיֶ֥ה 11:לָכֶ֖ם 12:גְּב֥וּל 13:נֶֽגֶב׃
+EN: It proceeded to Azmon, joined the#0 Brook of Egypt, and ended at the#1 Sea. This was their southern border.
+g 0 = It proceeded
+g 1 = to Azmon
+g 2 = joined
+g 3 = the#0 Brook
+g 4 = of Egypt
+g 5 = and
+g 6 = ended
+g 8 = at the Sea
+g 9 = This
+g 10 = was
+g 12 = border
+g 13 = southern
+s 7 = English leaves the repeated subject the border implicit in ended.
+s 11 = variant place josh-15-4: the installed Hebrew has the second-person plural pronoun.
+t their = variant place josh-15-4: BSB follows the Septuagint third-person plural.
+
+@ 15:5
+HE: וּגְב֥וּל קֵ֙דְמָה֙ יָ֣ם הַמֶּ֔לַח עַד־קְצֵ֖ה הַיַּרְדֵּ֑ן וּגְב֞וּל לִפְאַ֤ת צָפ֙וֹנָה֙ מִלְּשׁ֣וֹן הַיָּ֔ם מִקְצֵ֖ה הַיַּרְדֵּֽן׃
+TOK: 0:וּגְב֥וּל 1:קֵ֙דְמָה֙ 2:יָ֣ם 3:הַמֶּ֔לַח 4:עַד־ 5:קְצֵ֖ה 6:הַיַּרְדֵּ֑ן 7:וּגְב֞וּל 8:לִפְאַ֤ת 9:צָפ֙וֹנָה֙ 10:מִלְּשׁ֣וֹן 11:הַיָּ֔ם 12:מִקְצֵ֖ה 13:הַיַּרְדֵּֽן׃
+EN: The eastern border was the#0 Salt Sea as#0 far as#1 the#1 mouth of the#2 Jordan.
+g 0 = border
+g 1 = The eastern
+g 2 3 = the#0 Salt Sea
+g 4 = as#0 far as
+g 5 = the#1 mouth
+g 6 = of the Jordan
+s 7 8 9 10 11 12 13 = Installed Hebrew 15:5 ends with the northern border's starting point. That clause opens BSB 15:6, beyond this verse-local link.
+t was = English supplies the copula before the Salt Sea.
+
+@ 15:6
+HE: וְעָלָ֤ה הַגְּבוּל֙ בֵּ֣ית חָגְלָ֔ה וְעָבַ֕ר מִצְּפ֖וֹן לְבֵ֣ית הָעֲרָבָ֑ה וְעָלָ֣ה הַגְּב֔וּל אֶ֥בֶן בֹּ֖הַן בֶּן־רְאוּבֵֽן׃
+TOK: 0:וְעָלָ֤ה 1:הַגְּבוּל֙ 2:בֵּ֣ית 3:חָגְלָ֔ה 4:וְעָבַ֕ר 5:מִצְּפ֖וֹן 6:לְבֵ֣ית 7:הָעֲרָבָ֑ה 8:וְעָלָ֣ה 9:הַגְּב֔וּל 10:אֶ֥בֶן 11:בֹּ֖הַן 12:בֶּן־ 13:רְאוּבֵֽן׃
+EN: The northern border started from the#0 bay of#0 the#1 sea at the#2 mouth of#1 the#3 Jordan, went#0 up#0 to#0 Beth#0-hoglah, proceeded north of#2 Beth#1-arabah, and went#1 up#1 to#1 the#4 Stone of#3 Bohan son of#4 Reuben.
+g 0 = went#0 up + to#0
+g 2 3 = Beth-hoglah
+g 4 = proceeded
+g 5 = north
+g 6 7 = of#2 Beth-arabah
+g 8 = and went up + to#1
+g 10 = the#4 Stone
+g 11 = of#3 Bohan
+g 12 = son
+g 13 = of#4 Reuben
+s 1 9 = English uses the border as the shared subject from the opening clause and does not repeat it.
+t The northern border started from the bay of the sea at the mouth of the Jordan = BSB 15:6 starts with the last clause of installed Hebrew 15:5. The verse-local format cannot link it.
+
+@ 15:7
+HE: וְעָלָ֨ה הַגְּב֥וּל׀ דְּבִרָה֮ מֵעֵ֣מֶק עָכוֹר֒ וְצָפ֜וֹנָה פֹּנֶ֣ה אֶל־הַגִּלְגָּ֗ל אֲשֶׁר־נֹ֙כַח֙ לְמַעֲלֵ֣ה אֲדֻמִּ֔ים אֲשֶׁ֥ר מִנֶּ֖גֶב לַנָּ֑חַל וְעָבַ֤ר הַגְּבוּל֙ אֶל־מֵי־עֵ֣ין שֶׁ֔מֶשׁ וְהָי֥וּ תֹצְאֹתָ֖יו אֶל־עֵ֥ין רֹגֵֽל׃
+TOK: 0:וְעָלָ֨ה 1:הַגְּב֥וּל׀ 2:דְּבִרָה֮ 3:מֵעֵ֣מֶק 4:עָכוֹר֒ 5:וְצָפ֜וֹנָה 6:פֹּנֶ֣ה 7:אֶל־ 8:הַגִּלְגָּ֗ל 9:אֲשֶׁר־ 10:נֹ֙כַח֙ 11:לְמַעֲלֵ֣ה 12:אֲדֻמִּ֔ים 13:אֲשֶׁ֥ר 14:מִנֶּ֖גֶב 15:לַנָּ֑חַל 16:וְעָבַ֤ר 17:הַגְּבוּל֙ 18:אֶל־ 19:מֵי־ 20:עֵ֣ין 21:שֶׁ֔מֶשׁ 22:וְהָי֥וּ 23:תֹצְאֹתָ֖יו 24:אֶל־ 25:עֵ֥ין 26:רֹגֵֽל׃
+EN: Then the#0 border went up to#0 Debir from the#1 Valley of#0 Achor, turning north to#1 Gilgal, which faces the#2 Ascent of#1 Adummim south of#2 the#3 ravine. It continued along the#4 waters of#3 En#0-shemesh and came out at En#1-rogel.
+g 0 = Then + went up
+g 1 = the#0 border
+g 2 = to#0 Debir
+g 3 = from the Valley
+g 4 = of#0 Achor
+g 5 = north
+g 6 = turning
+g 7 = to#1
+g 8 = Gilgal
+g 9 = which
+g 10 = faces
+g 11 = the#2 Ascent
+g 12 = of#1 Adummim
+g 14 = south
+g 15 = of#2 the ravine
+g 16 = continued
+g 17 = It
+g 18 = along
+g 19 = the#4 waters
+g 20 21 = of#3 En-shemesh
+g 22 23 = and came out
+g 24 = at
+g 25 26 = En#1-rogel
+s 13 = English leaves the relative marker before the south-of phrase unspoken.
+
+@ 15:8
+HE: וְעָלָ֨ה הַגְּב֜וּל גֵּ֣י בֶן־הִנֹּ֗ם אֶל־כֶּ֤תֶף הַיְבוּסִי֙ מִנֶּ֔גֶב הִ֖יא יְרֽוּשָׁלִָ֑ם וְעָלָ֨ה הַגְּב֜וּל אֶל־רֹ֣אשׁ הָהָ֗ר אֲ֠שֶׁר עַל־פְּנֵ֤י גֵֽי־הִנֹּם֙ יָ֔מָּה אֲשֶׁ֛ר בִּקְצֵ֥ה עֵֽמֶק־רְפָאִ֖ים צָפֹֽנָה׃
+TOK: 0:וְעָלָ֨ה 1:הַגְּב֜וּל 2:גֵּ֣י 3:בֶן־ 4:הִנֹּ֗ם 5:אֶל־ 6:כֶּ֤תֶף 7:הַיְבוּסִי֙ 8:מִנֶּ֔גֶב 9:הִ֖יא 10:יְרֽוּשָׁלִָ֑ם 11:וְעָלָ֨ה 12:הַגְּב֜וּל 13:אֶל־ 14:רֹ֣אשׁ 15:הָהָ֗ר 16:אֲ֠שֶׁר 17:עַל־ 18:פְּנֵ֤י 19:גֵֽי־ 20:הִנֹּם֙ 21:יָ֔מָּה 22:אֲשֶׁ֛ר 23:בִּקְצֵ֥ה 24:עֵֽמֶק־ 25:רְפָאִ֖ים 26:צָפֹֽנָה׃
+EN: From there the#0 border went up the#1 Valley#0 of#0 Hinnom#0 along the#2 southern slope of#1 the#3 Jebusites (that#0 is, Jerusalem) and ascended to the#4 top of#2 the#5 hill that#1 faces the#6 Valley#1 of#3 Hinnom#1 on the#7 west, at the#8 northern end of#4 the#9 Valley#2 of#5 Rephaim.
+g 0 = went up
+g 1 = the#0 border
+g 2 = the#1 Valley
+g 4 = of#0 Hinnom
+g 5 = along
+g 6 = slope
+g 7 = of#1 the Jebusites
+g 8 = the#2 southern
+g 9 = that#0
+g 10 = Jerusalem
+g 11 = and ascended
+g 13 = to
+g 14 = the#4 top
+g 15 = of#2 the hill
+g 16 = that#1
+g 17 18 = faces
+g 19 = the#6 Valley
+g 20 = of#3 Hinnom
+g 21 = on the west
+g 23 = at the + end
+g 24 = of#4 the Valley
+g 25 = of#5 Rephaim
+g 26 = northern
+s 3 = BSB omits Ben in the first name of the valley.
+s 12 = The subject of ascended is carried forward from the earlier border.
+s 22 = English leaves the final relative marker unspoken.
+t From there = English supplies a transition from the preceding stage of the boundary.
+t is = English supplies the copula in the identification of the place.
+
+@ 15:9
+HE: וְתָאַ֨ר הַגְּב֜וּל מֵרֹ֣אשׁ הָהָ֗ר אֶל־מַעְיַן֙ מֵ֣י נֶפְתּ֔וֹחַ וְיָצָ֖א אֶל־עָרֵ֣י הַר־עֶפְר֑וֹן וְתָאַ֤ר הַגְּבוּל֙ בַּעֲלָ֔ה הִ֖יא קִרְיַ֥ת יְעָרִֽים׃
+TOK: 0:וְתָאַ֨ר 1:הַגְּב֜וּל 2:מֵרֹ֣אשׁ 3:הָהָ֗ר 4:אֶל־ 5:מַעְיַן֙ 6:מֵ֣י 7:נֶפְתּ֔וֹחַ 8:וְיָצָ֖א 9:אֶל־ 10:עָרֵ֣י 11:הַר־ 12:עֶפְר֑וֹן 13:וְתָאַ֤ר 14:הַגְּבוּל֙ 15:בַּעֲלָ֔ה 16:הִ֖יא 17:קִרְיַ֥ת 18:יְעָרִֽים׃
+EN: From the#0 hilltop the#1 border curved to#0 the#2 spring of#0 the#3 Waters of#1 Nephtoah, proceeded to#1 the#4 cities of#2 Mount Ephron, and then bent around toward Baalah (that is, Kiriath-jearim).
+g 0 = curved
+g 1 = the#1 border
+g 2 3 = From the hilltop
+g 4 = to#0
+g 5 = the#2 spring
+g 6 = of#0 the Waters
+g 7 = of#1 Nephtoah
+g 8 = proceeded
+g 9 = to#1
+g 10 = the#4 cities
+g 11 = of#2 Mount
+g 12 = Ephron
+g 13 = and then bent around + toward
+g 15 = Baalah
+g 16 = that
+g 17 18 = Kiriath-jearim
+s 14 = English carries forward the earlier subject the border.
+t is = English supplies the copula in the identification of the place.
+
+@ 15:10
+HE: וְנָסַב֩ הַגְּב֨וּל מִבַּעֲלָ֥ה יָ֙מָּה֙ אֶל־הַ֣ר שֵׂעִ֔יר וְעָבַ֕ר אֶל־כֶּ֧תֶף הַר־יְעָרִ֛ים מִצָּפ֖וֹנָה הִ֣יא כְסָל֑וֹן וְיָרַ֥ד בֵּֽית־שֶׁ֖מֶשׁ וְעָבַ֥ר תִּמְנָֽה׃
+TOK: 0:וְנָסַב֩ 1:הַגְּב֨וּל 2:מִבַּעֲלָ֥ה 3:יָ֙מָּה֙ 4:אֶל־ 5:הַ֣ר 6:שֵׂעִ֔יר 7:וְעָבַ֕ר 8:אֶל־ 9:כֶּ֧תֶף 10:הַר־ 11:יְעָרִ֛ים 12:מִצָּפ֖וֹנָה 13:הִ֣יא 14:כְסָל֑וֹן 15:וְיָרַ֥ד 16:בֵּֽית־ 17:שֶׁ֖מֶשׁ 18:וְעָבַ֥ר 19:תִּמְנָֽה׃
+EN: The border curled westward from Baalah to#0 Mount#0 Seir, ran along the northern slope of Mount#1 Jearim (that is, Chesalon), went down to#1 Beth-shemesh, and crossed to#2 Timnah.
+g 0 = curled
+g 1 = The border
+g 2 = from Baalah
+g 3 = westward
+g 4 = to#0
+g 5 = Mount#0
+g 6 = Seir
+g 7 = ran
+g 8 = along
+g 9 = slope
+g 10 = of Mount
+g 11 = Jearim
+g 12 = the northern
+g 13 = that
+g 14 = Chesalon
+g 15 = went down + to#1
+g 16 17 = Beth-shemesh
+g 18 = and crossed + to#2
+g 19 = Timnah
+t is = English supplies the copula in the identification of the place.
+
+@ 15:11
+HE: וְיָצָ֨א הַגְּב֜וּל אֶל־כֶּ֣תֶף עֶקְרוֹן֮ צָפוֹנָה֒ וְתָאַ֤ר הַגְּבוּל֙ שִׁכְּר֔וֹנָה וְעָבַ֥ר הַר־הַֽבַּעֲלָ֖ה וְיָצָ֣א יַבְנְאֵ֑ל וְהָי֛וּ תֹּצְא֥וֹת הַגְּב֖וּל יָֽמָּה׃
+TOK: 0:וְיָצָ֨א 1:הַגְּב֜וּל 2:אֶל־ 3:כֶּ֣תֶף 4:עֶקְרוֹן֮ 5:צָפוֹנָה֒ 6:וְתָאַ֤ר 7:הַגְּבוּל֙ 8:שִׁכְּר֔וֹנָה 9:וְעָבַ֥ר 10:הַר־ 11:הַֽבַּעֲלָ֖ה 12:וְיָצָ֣א 13:יַבְנְאֵ֑ל 14:וְהָי֛וּ 15:תֹּצְא֥וֹת 16:הַגְּב֖וּל 17:יָֽמָּה׃
+EN: Then it went#0 out to#0 the#0 northern slope of Ekron, curved toward Shikkeron, proceeded to#1 Mount Baalah, went#1 on to#2 Jabneel, and ended at the#1 Sea.
+g 0 = Then + went#0 out
+g 1 = it
+g 2 = to#0
+g 3 = slope
+g 4 = of Ekron
+g 5 = the#0 northern
+g 6 = curved toward
+g 8 = Shikkeron
+g 9 = proceeded to
+g 10 = Mount
+g 11 = Baalah
+g 12 = went#1 on + to#2
+g 13 = Jabneel
+g 14 15 = and ended
+g 17 = at the Sea
+s 7 16 = English carries forward the same border without restating it at the curve or endpoint.
+
+@ 15:12
+HE: וּגְב֣וּל יָ֔ם הַיָּ֥מָּה הַגָּד֖וֹל וּגְב֑וּל זֶ֠ה גְּב֧וּל בְּנֵֽי־יְהוּדָ֛ה סָבִ֖יב לְמִשְׁפְּחֹתָֽם׃
+TOK: 0:וּגְב֣וּל 1:יָ֔ם 2:הַיָּ֥מָּה 3:הַגָּד֖וֹל 4:וּגְב֑וּל 5:זֶ֠ה 6:גְּב֧וּל 7:בְּנֵֽי־ 8:יְהוּדָ֛ה 9:סָבִ֖יב 10:לְמִשְׁפְּחֹתָֽם׃
+EN: And the#0 western border was the#1 coastline of#0 the#2 Great Sea.   These are the#3 boundaries around the#4 clans of#1 the#5 descendants of#2 Judah.
+g 0 = And + border
+g 1 = the#0 western
+g 2 3 = of#0 the Great Sea
+g 4 = the#1 coastline
+g 5 = These
+g 6 = the#3 boundaries
+g 7 = of#1 the descendants
+g 8 = of#2 Judah
+g 9 = around
+g 10 = the#4 clans
+t was = English supplies the copula before coastline.
+t are = English supplies the copula after These.
+
+@ 15:13
+HE: וּלְכָלֵ֣ב בֶּן־יְפֻנֶּ֗ה נָ֤תַן חֵ֙לֶק֙ בְּת֣וֹךְ בְּנֵֽי־יְהוּדָ֔ה אֶל־פִּ֥י יְהוָ֖ה לִֽיהוֹשֻׁ֑עַ אֶת־קִרְיַ֥ת אַרְבַּ֛ע אֲבִ֥י הָעֲנָ֖ק הִ֥יא חֶבְרֽוֹן׃
+TOK: 0:וּלְכָלֵ֣ב 1:בֶּן־ 2:יְפֻנֶּ֗ה 3:נָ֤תַן 4:חֵ֙לֶק֙ 5:בְּת֣וֹךְ 6:בְּנֵֽי־ 7:יְהוּדָ֔ה 8:אֶל־ 9:פִּ֥י 10:יְהוָ֖ה 11:לִֽיהוֹשֻׁ֑עַ 12:אֶת־ 13:קִרְיַ֥ת 14:אַרְבַּ֛ע 15:אֲבִ֥י 16:הָעֲנָ֖ק 17:הִ֥יא 18:חֶבְרֽוֹן׃
+EN: According to#0 the#0 LORD’s command to#1 him, Joshua gave Caleb son of#0 Jephunneh a portion among the#1 sons of#1 Judah—Kiriath-arba, that is, Hebron. (Arba was the#2 forefather of#2 Anak.)
+g 0 = Caleb
+g 1 = son
+g 2 = of#0 Jephunneh
+g 3 = gave
+g 4 = a portion
+g 5 = among
+g 6 = the#1 sons
+g 7 = of#1 Judah
+g 8 = According to
+g 9 = command
+g 10 = the#0 LORD’s
+g 11 = to#1 him + Joshua
+g 13 14 = Kiriath-arba + Arba
+g 15 = the#2 forefather
+g 16 = of#2 Anak
+g 17 = that
+g 18 = Hebron
+s 12 = The object marker has no English counterpart.
+t is = English supplies the copula in the identification of the place.
+t was = English supplies the copula in the description of Arba.
+
+@ 15:14
+HE: וַיֹּ֤רֶשׁ מִשָּׁם֙ כָּלֵ֔ב אֶת־שְׁלוֹשָׁ֖ה בְּנֵ֣י הָעֲנָ֑ק אֶת־שֵׁשַׁ֤י וְאֶת־אֲחִימַן֙ וְאֶת־תַּלְמַ֔י יְלִידֵ֖י הָעֲנָֽק׃
+TOK: 0:וַיֹּ֤רֶשׁ 1:מִשָּׁם֙ 2:כָּלֵ֔ב 3:אֶת־ 4:שְׁלוֹשָׁ֖ה 5:בְּנֵ֣י 6:הָעֲנָ֑ק 7:אֶת־ 8:שֵׁשַׁ֤י 9:וְאֶת־ 10:אֲחִימַן֙ 11:וְאֶת־ 12:תַּלְמַ֔י 13:יְלִידֵ֖י 14:הָעֲנָֽק׃
+EN: And Caleb drove out from there the#0 three sons of#0 Anak#0—the#1 descendants of#1 Sheshai, Ahiman, and Talmai, the#2 children of#2 Anak#1.
+g 0 = And + drove out
+g 1 = from there
+g 2 = Caleb
+g 4 = the#0 three
+g 5 = sons
+g 6 = of#0 Anak
+g 8 = Sheshai
+g 10 = Ahiman
+g 11 = and
+g 12 = Talmai
+g 13 = the#2 children
+g 14 = of#2 Anak
+s 3 7 9 = Direct object markers and the unprinted list conjunction have no separate wording.
+t the#1 descendants of = BSB prints this phrase before Sheshai without a Hebrew noun there. The final children of Anak has its own separate Hebrew anchor.
+
+@ 15:15
+HE: וַיַּ֣עַל מִשָּׁ֔ם אֶל־יֹשְׁבֵ֖י דְּבִ֑ר וְשֵׁם־דְּבִ֥ר לְפָנִ֖ים קִרְיַת־סֵֽפֶר׃
+TOK: 0:וַיַּ֣עַל 1:מִשָּׁ֔ם 2:אֶל־ 3:יֹשְׁבֵ֖י 4:דְּבִ֑ר 5:וְשֵׁם־ 6:דְּבִ֥ר 7:לְפָנִ֖ים 8:קִרְיַת־ 9:סֵֽפֶר׃
+EN: From there he marched against the inhabitants of Debir (formerly known as Kiriath-sepher).
+g 0 = he marched
+g 1 = From there
+g 2 = against
+g 3 = the inhabitants
+g 4 = of Debir
+g 5 = known as
+g 7 = formerly
+g 8 9 = Kiriath-sepher
+s 6 = English identifies Debir once and leaves the repeated name unspoken before its former name.
+
+@ 15:16
+HE: וַיֹּ֣אמֶר כָּלֵ֔ב אֲשֶׁר־יַכֶּ֥ה אֶת־קִרְיַת־סֵ֖פֶר וּלְכָדָ֑הּ וְנָתַ֥תִּי ל֛וֹ אֶת־עַכְסָ֥ה בִתִּ֖י לְאִשָּֽׁה׃
+TOK: 0:וַיֹּ֣אמֶר 1:כָּלֵ֔ב 2:אֲשֶׁר־ 3:יַכֶּ֥ה 4:אֶת־ 5:קִרְיַת־ 6:סֵ֖פֶר 7:וּלְכָדָ֑הּ 8:וְנָתַ֥תִּי 9:ל֛וֹ 10:אֶת־ 11:עַכְסָ֥ה 12:בִתִּ֖י 13:לְאִשָּֽׁה׃
+EN: And Caleb said, “To the man who strikes down Kiriath-sepher and captures it, I will give my daughter Acsah in marriage.”
+g 0 = And + said
+g 1 = Caleb
+g 2 = who
+g 3 = strikes down
+g 5 6 = Kiriath-sepher
+g 7 = and captures it
+g 8 = I will give
+g 9 = To
+g 11 = Acsah
+g 12 = my daughter
+g 13 = in marriage
+s 4 10 = The object marker has no English counterpart.
+t the man = English supplies an antecedent for the Hebrew relative pronoun.
+
+@ 15:17
+HE: וַֽיִּלְכְּדָ֛הּ עָתְנִיאֵ֥ל בֶּן־קְנַ֖ז אֲחִ֣י כָלֵ֑ב וַיִּתֶּן־ל֛וֹ אֶת־עַכְסָ֥ה בִתּ֖וֹ לְאִשָּֽׁה׃
+TOK: 0:וַֽיִּלְכְּדָ֛הּ 1:עָתְנִיאֵ֥ל 2:בֶּן־ 3:קְנַ֖ז 4:אֲחִ֣י 5:כָלֵ֑ב 6:וַיִּתֶּן־ 7:ל֛וֹ 8:אֶת־ 9:עַכְסָ֥ה 10:בִתּ֖וֹ 11:לְאִשָּֽׁה׃
+EN: So Othniel son of Caleb’s brother Kenaz captured the city, and Caleb gave his daughter Acsah to him in marriage.
+g 0 = So + captured the city
+g 1 = Othniel
+g 2 = son
+g 3 = Kenaz
+g 4 = of + brother
+g 5 = Caleb’s
+g 6 = and + gave
+g 7 = to him
+g 9 = Acsah
+g 10 = his daughter
+g 11 = in marriage
+s 8 = The object marker has no English counterpart.
+t Caleb = English names the subject of gave explicitly.
+
+@ 15:18
+HE: וַיְהִ֣י בְּבוֹאָ֗הּ וַתְּסִיתֵ֙הוּ֙ לִשְׁא֤וֹל מֵֽאֵת־אָבִ֙יהָ֙ שָׂדֶ֔ה וַתִּצְנַ֖ח מֵעַ֣ל הַחֲמ֑וֹר וַיֹּֽאמֶר־לָ֥הּ כָּלֵ֖ב מַה־לָּֽךְ׃
+TOK: 0:וַיְהִ֣י 1:בְּבוֹאָ֗הּ 2:וַתְּסִיתֵ֙הוּ֙ 3:לִשְׁא֤וֹל 4:מֵֽאֵת־ 5:אָבִ֙יהָ֙ 6:שָׂדֶ֔ה 7:וַתִּצְנַ֖ח 8:מֵעַ֣ל 9:הַחֲמ֑וֹר 10:וַיֹּֽאמֶר־ 11:לָ֥הּ 12:כָּלֵ֖ב 13:מַה־ 14:לָּֽךְ׃
+EN: One day Acsah came to#0 Othniel and urged him to#1 ask her#0 father for a field. When she got off her#1 donkey, Caleb asked her#2, “What do you desire?”
+g 0 = One day
+g 1 = came
+g 2 = and urged him
+g 3 = to#1 ask + for
+g 5 = her#0 father
+g 6 = a field
+g 7 = When she got
+g 8 = off
+g 9 = donkey
+g 10 = asked
+g 11 = her#2
+g 12 = Caleb
+g 13 14 = What do you desire
+s 4 = The H854 expression for source is implicit when the asking verb takes her father as a direct object.
+t Acsah = English names the subject of came despite only a suffix in Hebrew.
+t to#0 Othniel = English supplies the movement's destination.
+t her#1 = English supplies a possessive before donkey.
+
+@ 15:19
+HE: וַתֹּ֜אמֶר תְּנָה־לִּ֣י בְרָכָ֗ה כִּ֣י אֶ֤רֶץ הַנֶּ֙גֶב֙ נְתַתָּ֔נִי וְנָתַתָּ֥ה לִ֖י גֻּלֹּ֣ת מָ֑יִם וַיִּתֶּן־לָ֗הּ אֵ֚ת גֻּלֹּ֣ת עִלִּיּ֔וֹת וְאֵ֖ת גֻּלֹּ֥ת תַּחְתִּיּֽוֹת׃
+TOK: 0:וַתֹּ֜אמֶר 1:תְּנָה־ 2:לִּ֣י 3:בְרָכָ֗ה 4:כִּ֣י 5:אֶ֤רֶץ 6:הַנֶּ֙גֶב֙ 7:נְתַתָּ֔נִי 8:וְנָתַתָּ֥ה 9:לִ֖י 10:גֻּלֹּ֣ת 11:מָ֑יִם 12:וַיִּתֶּן־ 13:לָ֗הּ 14:אֵ֚ת 15:גֻּלֹּ֣ת 16:עִלִּיּ֔וֹת 17:וְאֵ֖ת 18:גֻּלֹּ֥ת 19:תַּחְתִּיּֽוֹת׃
+EN: “Give me#0 a blessing,” she answered. “Since you have given me#1 land in the#0 Negev, give me#2 springs#0 of water as well.”  So Caleb gave her both the#1 upper and lower springs#1.
+g 0 = she answered
+g 1 = Give
+g 2 = me#0
+g 3 = a blessing
+g 4 = Since
+g 5 = land
+g 6 = in the Negev
+g 7 = you have given me
+g 8 = give + as well
+g 9 = me#2
+g 10 = springs#0
+g 11 = of water
+g 12 = So + gave
+g 13 = her
+g 15 = springs#1
+g 16 = the#1 upper
+g 17 = and
+g 19 = lower
+s 14 = Direct object marker without separate wording.
+s 18 = English prints springs once for the upper and lower springs.
+t Caleb = English names the subject of gave explicitly.
+t both = English supplies a qualifier for the two groups of springs.
+
+@ 15:20
+HE: זֹ֗את נַחֲלַ֛ת מַטֵּ֥ה בְנֵי־יְהוּדָ֖ה לְמִשְׁפְּחֹתָֽם׃
+TOK: 0:זֹ֗את 1:נַחֲלַ֛ת 2:מַטֵּ֥ה 3:בְנֵי־ 4:יְהוּדָ֖ה 5:לְמִשְׁפְּחֹתָֽם׃
+EN: This is the#0 inheritance of#0 the#1 clans of#1 the#2 tribe of#2 Judah.
+g 0 = This
+g 1 = the#0 inheritance
+g 2 = of#1 the tribe
+g 3 4 = of#2 Judah
+g 5 = of#0 the clans
+t is = English supplies a copula after This.
+
+@ 15:21
+HE: וַיִּֽהְי֣וּ הֶעָרִ֗ים מִקְצֵה֙ לְמַטֵּ֣ה בְנֵֽי־יְהוּדָ֔ה אֶל־גְּב֥וּל אֱד֖וֹם בַּנֶּ֑גְבָּה קַבְצְאֵ֥ל וְעֵ֖דֶר וְיָגֽוּר׃
+TOK: 0:וַיִּֽהְי֣וּ 1:הֶעָרִ֗ים 2:מִקְצֵה֙ 3:לְמַטֵּ֣ה 4:בְנֵֽי־ 5:יְהוּדָ֔ה 6:אֶל־ 7:גְּב֥וּל 8:אֱד֖וֹם 9:בַּנֶּ֑גְבָּה 10:קַבְצְאֵ֥ל 11:וְעֵ֖דֶר 12:וְיָגֽוּר׃
+EN: These were the#0 southernmost cities of#0 the#1 tribe of#1 Judah in the#2 Negev toward the#3 border of#2 Edom:
+g 0 = These were
+g 1 = cities
+g 2 = the#0 southernmost
+g 3 = of#0 the tribe
+g 4 5 = of#1 Judah
+g 6 = toward
+g 7 = the#3 border
+g 8 = of#2 Edom
+g 9 = in the Negev
+s 10 11 12 = Kabzeel, Eder and Jagur are in installed Hebrew 15:21 and rendered in BSB 15:22. The verse-local format cannot link them.
+
+@ 15:22
+HE: וְקִינָ֥ה וְדִֽימוֹנָ֖ה וְעַדְעָדָֽה׃
+TOK: 0:וְקִינָ֥ה 1:וְדִֽימוֹנָ֖ה 2:וְעַדְעָדָֽה׃
+EN: Kabzeel, Eder, Jagur, Kinah, Dimonah, Adadah,
+g 0 = Kinah
+g 1 = Dimonah
+g 2 = Adadah
+t Kabzeel, Eder, Jagur = The opening names in BSB 15:22 render the end of installed Hebrew 15:21. The verse-local format cannot link them.
+
+@ 15:23
+HE: וְקֶ֥דֶשׁ וְחָצ֖וֹר וְיִתְנָֽן׃
+TOK: 0:וְקֶ֥דֶשׁ 1:וְחָצ֖וֹר 2:וְיִתְנָֽן׃
+EN: Kedesh, Hazor, Ithnan,
+g 0 = Kedesh
+g 1 = Hazor
+g 2 = Ithnan
+
+@ 15:24
+HE: זִ֥יף וָטֶ֖לֶם וּבְעָלֽוֹת׃
+TOK: 0:זִ֥יף 1:וָטֶ֖לֶם 2:וּבְעָלֽוֹת׃
+EN: Ziph, Telem, Bealoth,
+g 0 = Ziph
+g 1 = Telem
+g 2 = Bealoth
+
+@ 15:25
+HE: וְחָצ֤וֹר׀ חֲדַתָּה֙ וּקְרִיּ֔וֹת חֶצְר֖וֹן הִ֥יא חָצֽוֹר׃
+TOK: 0:וְחָצ֤וֹר׀ 1:חֲדַתָּה֙ 2:וּקְרִיּ֔וֹת 3:חֶצְר֖וֹן 4:הִ֥יא 5:חָצֽוֹר׃
+EN: Hazor#0-hadattah, Kerioth-hezron (that is, Hazor#1),
+g 0 1 = Hazor#0-hadattah
+g 2 3 = Kerioth-hezron
+g 4 = that
+g 5 = Hazor#1
+t is = English supplies the copula in the identification of the place.
+
+@ 15:26
+HE: אֲמָ֥ם וּשְׁמַ֖ע וּמוֹלָדָֽה׃
+TOK: 0:אֲמָ֥ם 1:וּשְׁמַ֖ע 2:וּמוֹלָדָֽה׃
+EN: Amam, Shema, Moladah,
+g 0 = Amam
+g 1 = Shema
+g 2 = Moladah
+
+@ 15:27
+HE: וַחֲצַ֥ר גַּדָּ֛ה וְחֶשְׁמ֖וֹן וּבֵ֥ית פָּֽלֶט׃
+TOK: 0:וַחֲצַ֥ר 1:גַּדָּ֛ה 2:וְחֶשְׁמ֖וֹן 3:וּבֵ֥ית 4:פָּֽלֶט׃
+EN: Hazar-gaddah, Heshmon, Beth-pelet,
+g 0 1 = Hazar-gaddah
+g 2 = Heshmon
+g 3 4 = Beth-pelet
+
+@ 15:28
+HE: וַחֲצַ֥ר שׁוּעָ֛ל וּבְאֵ֥ר שֶׁ֖בַע וּבִזְיוֹתְיָֽה׃
+TOK: 0:וַחֲצַ֥ר 1:שׁוּעָ֛ל 2:וּבְאֵ֥ר 3:שֶׁ֖בַע 4:וּבִזְיוֹתְיָֽה׃
+EN: Hazar-shual, Beersheba, Biziothiah,
+g 0 1 = Hazar-shual
+g 2 3 = Beersheba
+g 4 = Biziothiah
+
+@ 15:29
+HE: בַּעֲלָ֥ה וְעִיִּ֖ים וָעָֽצֶם׃
+TOK: 0:בַּעֲלָ֥ה 1:וְעִיִּ֖ים 2:וָעָֽצֶם׃
+EN: Baalah, Iim, Ezem,
+g 0 = Baalah
+g 1 = Iim
+g 2 = Ezem
+
+@ 15:30
+HE: וְאֶלְתּוֹלַ֥ד וּכְסִ֖יל וְחָרְמָֽה׃
+TOK: 0:וְאֶלְתּוֹלַ֥ד 1:וּכְסִ֖יל 2:וְחָרְמָֽה׃
+EN: Eltolad, Chesil, Hormah,
+g 0 = Eltolad
+g 1 = Chesil
+g 2 = Hormah
+
+@ 15:31
+HE: וְצִֽקְלַ֥ג וּמַדְמַנָּ֖ה וְסַנְסַנָּֽה׃
+TOK: 0:וְצִֽקְלַ֥ג 1:וּמַדְמַנָּ֖ה 2:וְסַנְסַנָּֽה׃
+EN: Ziklag, Madmannah, Sansannah,
+g 0 = Ziklag
+g 1 = Madmannah
+g 2 = Sansannah
+
+@ 15:32
+HE: וּלְבָא֥וֹת וְשִׁלְחִ֖ים וְעַ֣יִן וְרִמּ֑וֹן כָּל־עָרִ֛ים עֶשְׂרִ֥ים וָתֵ֖שַׁע וְחַצְרֵיהֶֽן׃
+TOK: 0:וּלְבָא֥וֹת 1:וְשִׁלְחִ֖ים 2:וְעַ֣יִן 3:וְרִמּ֑וֹן 4:כָּל־ 5:עָרִ֛ים 6:עֶשְׂרִ֥ים 7:וָתֵ֖שַׁע 8:וְחַצְרֵיהֶֽן׃
+EN: Lebaoth, Shilhim, Ain, and Rimmon—twenty-nine cities in all, along with their villages.
+g 0 = Lebaoth
+g 1 = Shilhim
+g 2 = Ain
+g 3 = and Rimmon
+g 4 = in all
+g 5 = cities
+g 6 7 = twenty-nine
+g 8 = along with their villages
+
+@ 15:33
+HE: בַּשְּׁפֵלָ֑ה אֶשְׁתָּא֥וֹל וְצָרְעָ֖ה וְאַשְׁנָֽה׃
+TOK: 0:בַּשְּׁפֵלָ֑ה 1:אֶשְׁתָּא֥וֹל 2:וְצָרְעָ֖ה 3:וְאַשְׁנָֽה׃
+EN: These were in the foothills:
+g 0 = in the foothills
+s 1 2 3 = Eshtaol, Zorah and Ashnah are in installed Hebrew 15:33 and rendered in BSB 15:34. The verse-local format cannot link them.
+t These were = English supplies a subject and verb for the location introduction.
+
+@ 15:34
+HE: וְזָנ֙וֹחַ֙ וְעֵ֣ין גַּנִּ֔ים תַּפּ֖וּחַ וְהָעֵינָֽם׃
+TOK: 0:וְזָנ֙וֹחַ֙ 1:וְעֵ֣ין 2:גַּנִּ֔ים 3:תַּפּ֖וּחַ 4:וְהָעֵינָֽם׃
+EN: Eshtaol, Zorah, Ashnah, Zanoah, En-gannim, Tappuah, Enam,
+g 0 = Zanoah
+g 1 2 = En-gannim
+g 3 = Tappuah
+g 4 = Enam
+t Eshtaol, Zorah, Ashnah = The opening names in BSB 15:34 render the end of installed Hebrew 15:33. The verse-local format cannot link them.
+
+@ 15:35
+HE: יַרְמוּת֙ וַעֲדֻלָּ֔ם שׂוֹכֹ֖ה וַעֲזֵקָֽה׃
+TOK: 0:יַרְמוּת֙ 1:וַעֲדֻלָּ֔ם 2:שׂוֹכֹ֖ה 3:וַעֲזֵקָֽה׃
+EN: Jarmuth, Adullam, Socoh, Azekah,
+g 0 = Jarmuth
+g 1 = Adullam
+g 2 = Socoh
+g 3 = Azekah
+
+@ 15:36
+HE: וְשַׁעֲרַ֙יִם֙ וַעֲדִיתַ֔יִם וְהַגְּדֵרָ֖ה וּגְדֵרֹתָ֑יִם עָרִ֥ים אַרְבַּֽע־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃
+TOK: 0:וְשַׁעֲרַ֙יִם֙ 1:וַעֲדִיתַ֔יִם 2:וְהַגְּדֵרָ֖ה 3:וּגְדֵרֹתָ֑יִם 4:עָרִ֥ים 5:אַרְבַּֽע־ 6:עֶשְׂרֵ֖ה 7:וְחַצְרֵיהֶֽן׃
+EN: Shaaraim, Adithaim, and Gederah (or Gederothaim)—fourteen cities, along with their villages.
+g 0 = Shaaraim
+g 1 = Adithaim
+g 2 = and Gederah
+g 3 = or Gederothaim
+g 4 = cities
+g 5 6 = fourteen
+g 7 = along with their villages
+
+@ 15:37
+HE: צְנָ֥ן וַחֲדָשָׁ֖ה וּמִגְדַּל־גָּֽד׃
+TOK: 0:צְנָ֥ן 1:וַחֲדָשָׁ֖ה 2:וּמִגְדַּל־ 3:גָּֽד׃
+EN: Zenan, Hadashah, Migdal-gad,
+g 0 = Zenan
+g 1 = Hadashah
+g 2 3 = Migdal-gad
+
+@ 15:38
+HE: וְדִלְעָ֥ן וְהַמִּצְפֶּ֖ה וְיָקְתְאֵֽל׃
+TOK: 0:וְדִלְעָ֥ן 1:וְהַמִּצְפֶּ֖ה 2:וְיָקְתְאֵֽל׃
+EN: Dilan, Mizpeh, Joktheel,
+g 0 = Dilan
+g 1 = Mizpeh
+g 2 = Joktheel
+
+@ 15:39
+HE: לָכִ֥ישׁ וּבָצְקַ֖ת וְעֶגְלֽוֹן׃
+TOK: 0:לָכִ֥ישׁ 1:וּבָצְקַ֖ת 2:וְעֶגְלֽוֹן׃
+EN: Lachish, Bozkath, Eglon,
+g 0 = Lachish
+g 1 = Bozkath
+g 2 = Eglon
+
+@ 15:40
+HE: וְכַבּ֥וֹן וְלַחְמָ֖ס וְכִתְלִֽישׁ׃
+TOK: 0:וְכַבּ֥וֹן 1:וְלַחְמָ֖ס 2:וְכִתְלִֽישׁ׃
+EN: Cabbon, Lahmas, Chitlish,
+g 0 = Cabbon
+g 1 = Lahmas
+g 2 = Chitlish
+
+@ 15:41
+HE: וּגְדֵר֕וֹת בֵּית־דָּג֥וֹן וְנַעֲמָ֖ה וּמַקֵּדָ֑ה עָרִ֥ים שֵׁשׁ־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃
+TOK: 0:וּגְדֵר֕וֹת 1:בֵּית־ 2:דָּג֥וֹן 3:וְנַעֲמָ֖ה 4:וּמַקֵּדָ֑ה 5:עָרִ֥ים 6:שֵׁשׁ־ 7:עֶשְׂרֵ֖ה 8:וְחַצְרֵיהֶֽן׃
+EN: Gederoth, Beth-dagon, Naamah, and Makkedah—sixteen cities, along with their villages.
+g 0 = Gederoth
+g 1 2 = Beth-dagon
+g 3 = Naamah
+g 4 = and Makkedah
+g 5 = cities
+g 6 7 = sixteen
+g 8 = along with their villages
+
+@ 15:42
+HE: לִבְנָ֥ה וָעֶ֖תֶר וְעָשָֽׁן׃
+TOK: 0:לִבְנָ֥ה 1:וָעֶ֖תֶר 2:וְעָשָֽׁן׃
+EN: Libnah, Ether, Ashan,
+g 0 = Libnah
+g 1 = Ether
+g 2 = Ashan
+
+@ 15:43
+HE: וְיִפְתָּ֥ח וְאַשְׁנָ֖ה וּנְצִֽיב׃
+TOK: 0:וְיִפְתָּ֥ח 1:וְאַשְׁנָ֖ה 2:וּנְצִֽיב׃
+EN: Iphtah, Ashnah, Nezib,
+g 0 = Iphtah
+g 1 = Ashnah
+g 2 = Nezib
+
+@ 15:44
+HE: וּקְעִילָ֥ה וְאַכְזִ֖יב וּמָֽרֵאשָׁ֑ה עָרִ֥ים תֵּ֖שַׁע וְחַצְרֵיהֶֽן׃
+TOK: 0:וּקְעִילָ֥ה 1:וְאַכְזִ֖יב 2:וּמָֽרֵאשָׁ֑ה 3:עָרִ֥ים 4:תֵּ֖שַׁע 5:וְחַצְרֵיהֶֽן׃
+EN: Keilah, Achzib, and Mareshah—nine cities, along with their villages.
+g 0 = Keilah
+g 1 = Achzib
+g 2 = and Mareshah
+g 3 = cities
+g 4 = nine
+g 5 = along with their villages
+
+@ 15:45
+HE: עֶקְר֥וֹן וּבְנֹתֶ֖יהָ וַחֲצֵרֶֽיהָ׃
+TOK: 0:עֶקְר֥וֹן 1:וּבְנֹתֶ֖יהָ 2:וַחֲצֵרֶֽיהָ׃
+EN: Ekron, with its towns and villages;
+g 0 = Ekron
+g 1 = with its towns
+g 2 = and villages
+
+@ 15:46
+HE: מֵעֶקְר֖וֹן וָיָ֑מָּה כֹּ֛ל אֲשֶׁר־עַל־יַ֥ד אַשְׁדּ֖וֹד וְחַצְרֵיהֶֽן׃
+TOK: 0:מֵעֶקְר֖וֹן 1:וָיָ֑מָּה 2:כֹּ֛ל 3:אֲשֶׁר־ 4:עַל־ 5:יַ֥ד 6:אַשְׁדּ֖וֹד 7:וְחַצְרֵיהֶֽן׃
+EN: from Ekron to the#0 sea, all the#1 cities near Ashdod, along with their villages;
+g 0 = from Ekron
+g 1 = to the sea
+g 2 = all
+g 4 5 = near
+g 6 = Ashdod
+g 7 = along with their villages
+s 3 = English replaces the relative marker with the explicit place category.
+t the#1 cities = English names the unspecified referents of all that are near Ashdod.
+
+@ 15:47
+HE: אַשְׁדּ֞וֹד בְּנוֹתֶ֣יהָ וַחֲצֵרֶ֗יהָ עַזָּ֥ה בְּנוֹתֶ֥יהָ וַחֲצֵרֶ֖יהָ עַד־נַ֣חַל מִצְרָ֑יִם וְהַיָּ֥ם הגבול וּגְבֽוּל׃
+TOK: 0:אַשְׁדּ֞וֹד 1:בְּנוֹתֶ֣יהָ 2:וַחֲצֵרֶ֗יהָ 3:עַזָּ֥ה 4:בְּנוֹתֶ֥יהָ 5:וַחֲצֵרֶ֖יהָ 6:עַד־ 7:נַ֣חַל 8:מִצְרָ֑יִם 9:וְהַיָּ֥ם 10:הגבול 11:וּגְבֽוּל׃
+EN: Ashdod, with#0 its#0 towns#0 and#0 villages#0; Gaza, with#1 its#1 towns#1 and#1 villages#1, as#0 far as#1 the#0 Brook of#0 Egypt and#2 the#1 coastline of#1 the#2 Great Sea.
+g 0 = Ashdod
+g 1 = its#0 towns
+g 2 = and#0 villages
+g 3 = Gaza
+g 4 = its#1 towns
+g 5 = and#1 villages
+g 6 = as#0 far as
+g 7 = the#0 Brook
+g 8 = of#0 Egypt
+g 9 = of#1 + Sea
+g 10 = the#2 Great
+g 11 = and#2 the coastline
+t with#0 = English supplies a link between Ashdod and its towns.
+t with#1 = English supplies a link between Gaza and its towns.
+
+@ 15:48
+HE: וּבָהָ֑ר שָׁמִ֥יר וְיַתִּ֖יר וְשׂוֹכֹֽה׃
+TOK: 0:וּבָהָ֑ר 1:שָׁמִ֥יר 2:וְיַתִּ֖יר 3:וְשׂוֹכֹֽה׃
+EN: These were in the hill country:
+g 0 = in the hill country
+s 1 2 3 = Shamir, Jattir and Socoh are in installed Hebrew 15:48 and rendered in BSB 15:49. The verse-local format cannot link them.
+t These were = English supplies a subject and verb for the location introduction.
+
+@ 15:49
+HE: וְדַנָּ֥ה וְקִרְיַת־סַנָּ֖ה הִ֥יא דְבִֽר׃
+TOK: 0:וְדַנָּ֥ה 1:וְקִרְיַת־ 2:סַנָּ֖ה 3:הִ֥יא 4:דְבִֽר׃
+EN: Shamir, Jattir, Socoh, Dannah, Kiriath-sannah (that is, Debir),
+g 0 = Dannah
+g 1 2 = Kiriath-sannah
+g 3 = that
+g 4 = Debir
+t Shamir, Jattir, Socoh = The opening names in BSB 15:49 render the end of installed Hebrew 15:48. The verse-local format cannot link them.
+t is = English supplies the copula in the identification of the place.
+
+@ 15:50
+HE: וַעֲנָ֥ב וְאֶשְׁתְּמֹ֖ה וְעָנִֽים׃
+TOK: 0:וַעֲנָ֥ב 1:וְאֶשְׁתְּמֹ֖ה 2:וְעָנִֽים׃
+EN: Anab, Eshtemoh, Anim,
+g 0 = Anab
+g 1 = Eshtemoh
+g 2 = Anim
+
+@ 15:51
+HE: וְגֹ֥שֶׁן וְחֹלֹ֖ן וְגִלֹ֑ה עָרִ֥ים אַֽחַת־עֶשְׂרֵ֖ה וְחַצְרֵיהֶֽן׃
+TOK: 0:וְגֹ֥שֶׁן 1:וְחֹלֹ֖ן 2:וְגִלֹ֑ה 3:עָרִ֥ים 4:אַֽחַת־ 5:עֶשְׂרֵ֖ה 6:וְחַצְרֵיהֶֽן׃
+EN: Goshen, Holon, and Giloh—eleven cities, along with their villages.
+g 0 = Goshen
+g 1 = Holon
+g 2 = and Giloh
+g 3 = cities
+g 4 5 = eleven
+g 6 = along with their villages
+
+@ 15:52
+HE: אֲרַ֥ב וְרוּמָ֖ה וְאֶשְׁעָֽן׃
+TOK: 0:אֲרַ֥ב 1:וְרוּמָ֖ה 2:וְאֶשְׁעָֽן׃
+EN: Arab, Dumah, Eshan,
+g 0 = Arab
+g 2 = Eshan
+s 1 = Rule 43. The installed Hebrew reads Rumah with resh. Pinned Swete also has an R initial, and the available witnesses do not establish BSB's D initial.
+t Dumah = Rule 43. BSB prints a different Hebrew consonant as reflected in the name Dumah. No supported Q, G or S witness for it is documented.
+
+@ 15:53
+HE: וינים וּבֵית־תַּפּ֖וּחַ וַאֲפֵֽקָה׃
+TOK: 0:וינים 1:וּבֵית־ 2:תַּפּ֖וּחַ 3:וַאֲפֵֽקָה׃
+EN: Janim, Beth-tappuah, Aphekah,
+g 0 = Janim
+g 1 2 = Beth-tappuah
+g 3 = Aphekah
+
+@ 15:54
+HE: וְחֻמְטָ֗ה וְקִרְיַ֥ת אַרְבַּ֛ע הִ֥יא חֶבְר֖וֹן וְצִיעֹ֑ר עָרִ֥ים תֵּ֖שַׁע וְחַצְרֵיהֶֽן׃
+TOK: 0:וְחֻמְטָ֗ה 1:וְקִרְיַ֥ת 2:אַרְבַּ֛ע 3:הִ֥יא 4:חֶבְר֖וֹן 5:וְצִיעֹ֑ר 6:עָרִ֥ים 7:תֵּ֖שַׁע 8:וְחַצְרֵיהֶֽן׃
+EN: Humtah, Kiriath-arba (that is, Hebron), and Zior—nine cities, along with their villages.
+g 0 = Humtah
+g 1 2 = Kiriath-arba
+g 3 = that
+g 4 = Hebron
+g 5 = and Zior
+g 6 = cities
+g 7 = nine
+g 8 = along with their villages
+t is = English supplies the copula in the identification of the place.
+
+@ 15:55
+HE: מָע֥וֹן׀ כַּרְמֶ֖ל וָזִ֥יף וְיוּטָּֽה׃
+TOK: 0:מָע֥וֹן׀ 1:כַּרְמֶ֖ל 2:וָזִ֥יף 3:וְיוּטָּֽה׃
+EN: Maon, Carmel, Ziph, Juttah,
+g 0 = Maon
+g 1 = Carmel
+g 2 = Ziph
+g 3 = Juttah
+
+@ 15:56
+HE: וְיִזְרְעֶ֥אל וְיָקְדְעָ֖ם וְזָנֽוֹחַ׃
+TOK: 0:וְיִזְרְעֶ֥אל 1:וְיָקְדְעָ֖ם 2:וְזָנֽוֹחַ׃
+EN: Jezreel, Jokdeam, Zanoah,
+g 0 = Jezreel
+g 1 = Jokdeam
+g 2 = Zanoah
+
+@ 15:57
+HE: הַקַּ֖יִן גִּבְעָ֣ה וְתִמְנָ֑ה עָרִ֥ים עֶ֖שֶׂר וְחַצְרֵיהֶֽן׃
+TOK: 0:הַקַּ֖יִן 1:גִּבְעָ֣ה 2:וְתִמְנָ֑ה 3:עָרִ֥ים 4:עֶ֖שֶׂר 5:וְחַצְרֵיהֶֽן׃
+EN: Kain, Gibeah, and Timnah—ten cities, along with their villages.
+g 0 = Kain
+g 1 = Gibeah
+g 2 = and Timnah
+g 3 = cities
+g 4 = ten
+g 5 = along with their villages
+
+@ 15:58
+HE: חַלְח֥וּל בֵּֽית־צ֖וּר וּגְדֽוֹר׃
+TOK: 0:חַלְח֥וּל 1:בֵּֽית־ 2:צ֖וּר 3:וּגְדֽוֹר׃
+EN: Halhul, Beth-zur, Gedor,
+g 0 = Halhul
+g 1 2 = Beth-zur
+g 3 = Gedor
+
+@ 15:59
+HE: וּמַעֲרָ֥ת וּבֵית־עֲנ֖וֹת וְאֶלְתְּקֹ֑ן עָרִ֥ים שֵׁ֖שׁ וְחַצְרֵיהֶֽן׃
+TOK: 0:וּמַעֲרָ֥ת 1:וּבֵית־ 2:עֲנ֖וֹת 3:וְאֶלְתְּקֹ֑ן 4:עָרִ֥ים 5:שֵׁ֖שׁ 6:וְחַצְרֵיהֶֽן׃
+EN: Maarath, Beth-anoth, and Eltekon—six cities, along with their villages.
+g 0 = Maarath
+g 1 2 = Beth-anoth
+g 3 = and Eltekon
+g 4 = cities
+g 5 = six
+g 6 = along with their villages
+
+@ 15:60
+HE: קִרְיַת־בַּ֗עַל הִ֛יא קִרְיַ֥ת יְעָרִ֖ים וְהָֽרַבָּ֑ה עָרִ֥ים שְׁתַּ֖יִם וְחַצְרֵיהֶֽן׃
+TOK: 0:קִרְיַת־ 1:בַּ֗עַל 2:הִ֛יא 3:קִרְיַ֥ת 4:יְעָרִ֖ים 5:וְהָֽרַבָּ֑ה 6:עָרִ֥ים 7:שְׁתַּ֖יִם 8:וְחַצְרֵיהֶֽן׃
+EN: Kiriath#0-baal (that is, Kiriath#1-jearim), and Rabbah—two cities, along with their villages.
+g 0 1 = Kiriath#0-baal
+g 2 = that
+g 3 4 = Kiriath#1-jearim
+g 5 = and Rabbah
+g 6 = cities
+g 7 = two
+g 8 = along with their villages
+t is = English supplies the copula in the identification of the place.
+
+@ 15:61
+HE: בַּמִּדְבָּ֑ר בֵּ֚ית הָעֲרָבָ֔ה מִדִּ֖ין וּסְכָכָֽה׃
+TOK: 0:בַּמִּדְבָּ֑ר 1:בֵּ֚ית 2:הָעֲרָבָ֔ה 3:מִדִּ֖ין 4:וּסְכָכָֽה׃
+EN: These were in the wilderness:
+g 0 = in the wilderness
+s 1 2 3 4 = Beth-arabah, Middin and Secacah are in installed Hebrew 15:61 and rendered in BSB 15:62. The verse-local format cannot link them.
+t These were = English supplies a subject and verb for the location introduction.
+
+@ 15:62
+HE: וְהַנִּבְשָׁ֥ן וְעִיר־הַמֶּ֖לַח וְעֵ֣ין גֶּ֑דִי עָרִ֥ים שֵׁ֖שׁ וְחַצְרֵיהֶֽן׃
+TOK: 0:וְהַנִּבְשָׁ֥ן 1:וְעִיר־ 2:הַמֶּ֖לַח 3:וְעֵ֣ין 4:גֶּ֑דִי 5:עָרִ֥ים 6:שֵׁ֖שׁ 7:וְחַצְרֵיהֶֽן׃
+EN: Beth-arabah, Middin, Secacah, Nibshan, the City of Salt, and En-gedi—six cities, along with their villages.
+g 0 = Nibshan
+g 1 2 = the City of Salt
+g 3 4 = and En-gedi
+g 5 = cities
+g 6 = six
+g 7 = along with their villages
+t Beth-arabah, Middin, Secacah = The opening names in BSB 15:62 render the end of installed Hebrew 15:61. The verse-local format cannot link them.
+
+@ 15:63
+HE: וְאֶת־הַיְבוּסִי֙ יוֹשְׁבֵ֣י יְרֽוּשָׁלִַ֔ם לֹֽא־יוכלו בְנֵֽי־יְהוּדָ֖ה לְהֽוֹרִישָׁ֑ם וַיֵּ֨שֶׁב הַיְבוּסִ֜י אֶת־בְּנֵ֤י יְהוּדָה֙ בִּיר֣וּשָׁלִַ֔ם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וְאֶת־ 1:הַיְבוּסִי֙ 2:יוֹשְׁבֵ֣י 3:יְרֽוּשָׁלִַ֔ם 4:לֹֽא־ 5:יוכלו 6:בְנֵֽי־ 7:יְהוּדָ֖ה 8:לְהֽוֹרִישָׁ֑ם 9:וַיֵּ֨שֶׁב 10:הַיְבוּסִ֜י 11:אֶת־ 12:בְּנֵ֤י 13:יְהוּדָה֙ 14:בִּיר֣וּשָׁלִַ֔ם 15:עַ֖ד 16:הַיּ֥וֹם 17:הַזֶּֽה׃
+EN: But the#0 descendants#0 of#0 Judah#0 could not drive out the#1 Jebusites#0 living in Jerusalem. So to this day the#2 Jebusites#1 live there among the#3 descendants#1 of#1 Judah#1.
+g 0 = But
+g 1 = the#1 Jebusites
+g 2 = living in
+g 3 = Jerusalem
+g 4 = not
+g 5 = could
+g 6 = the#0 descendants
+g 7 = of#0 Judah
+g 8 = drive out
+g 9 = So + live
+g 10 = the#2 Jebusites
+g 11 = among
+g 12 = the#3 descendants
+g 13 = of#1 Judah
+g 14 = there
+g 15 = to
+g 16 = day
+g 17 = this
