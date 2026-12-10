@@ -1,0 +1,335 @@
+# Old Testament BSB review: Exodus 31
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 31:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit after said.
+
+@ 31:2
+HE: רְאֵ֖ה קָרָ֣אתִֽי בְשֵׁ֑ם בְּצַלְאֵ֛ל בֶּן־אוּרִ֥י בֶן־ח֖וּר לְמַטֵּ֥ה יְהוּדָֽה׃
+TOK: 0:רְאֵ֖ה 1:קָרָ֣אתִֽי 2:בְשֵׁ֑ם 3:בְּצַלְאֵ֛ל 4:בֶּן־ 5:אוּרִ֥י 6:בֶן־ 7:ח֖וּר 8:לְמַטֵּ֥ה 9:יְהוּדָֽה׃
+EN: “See, I have called by name Bezalel son#0 of#0 Uri, the#0 son#1 of#1 Hur, of#2 the#1 tribe of#3 Judah.
+g 0 = See
+g 1 = I have called
+g 2 = by name
+g 3 = Bezalel
+g 4 = son#0
+g 5 = of#0 Uri
+g 6 = the#0 son
+g 7 = of#1 Hur
+g 8 = of#2 the tribe
+g 9 = of#3 Judah
+
+@ 31:3
+HE: וָאֲמַלֵּ֥א אֹת֖וֹ ר֣וּחַ אֱלֹהִ֑ים בְּחָכְמָ֛ה וּבִתְבוּנָ֥ה וּבְדַ֖עַת וּבְכָל־מְלָאכָֽה׃
+TOK: 0:וָאֲמַלֵּ֥א 1:אֹת֖וֹ 2:ר֣וּחַ 3:אֱלֹהִ֑ים 4:בְּחָכְמָ֛ה 5:וּבִתְבוּנָ֥ה 6:וּבְדַ֖עַת 7:וּבְכָל־ 8:מְלָאכָֽה׃
+EN: And I have filled him with#0 the Spirit of#0 God, with#1 skill, ability, and knowledge in all kinds of#1 craftsmanship,
+g 0 = And I have filled + with#0
+g 1 = him
+g 2 = the Spirit
+g 3 = of#0 God
+g 4 = with#1 skill
+g 5 = ability
+g 6 = and knowledge
+g 7 = in all kinds
+g 8 = of#1 craftsmanship
+
+@ 31:4
+HE: לַחְשֹׁ֖ב מַחֲשָׁבֹ֑ת לַעֲשׂ֛וֹת בַּזָּהָ֥ב וּבַכֶּ֖סֶף וּבַנְּחֹֽשֶׁת׃
+TOK: 0:לַחְשֹׁ֖ב 1:מַחֲשָׁבֹ֑ת 2:לַעֲשׂ֛וֹת 3:בַּזָּהָ֥ב 4:וּבַכֶּ֖סֶף 5:וּבַנְּחֹֽשֶׁת׃
+EN: to design artistic works in gold, silver, and bronze,
+g 0 = to design
+g 1 = artistic
+g 2 = works
+g 3 = in gold
+g 4 = silver
+g 5 = and bronze
+
+@ 31:5
+HE: וּבַחֲרֹ֥שֶׁת אֶ֛בֶן לְמַלֹּ֖את וּבַחֲרֹ֣שֶׁת עֵ֑ץ לַעֲשׂ֖וֹת בְּכָל־מְלָאכָֽה׃
+TOK: 0:וּבַחֲרֹ֥שֶׁת 1:אֶ֛בֶן 2:לְמַלֹּ֖את 3:וּבַחֲרֹ֣שֶׁת 4:עֵ֑ץ 5:לַעֲשׂ֖וֹת 6:בְּכָל־ 7:מְלָאכָֽה׃
+EN: to#0 cut gemstones for settings, and to#1 carve wood, so that he may be a master of every craft.
+g 0 = to#0 cut
+g 1 = gemstones
+g 2 = for settings
+g 3 = and to carve
+g 4 = wood
+g 5 = so that he may be a master
+g 6 = of every
+g 7 = craft
+
+@ 31:6
+HE: וַאֲנִ֞י הִנֵּ֧ה נָתַ֣תִּי אִתּ֗וֹ אֵ֣ת אָהֳלִיאָ֞ב בֶּן־אֲחִֽיסָמָךְ֙ לְמַטֵּה־דָ֔ן וּבְלֵ֥ב כָּל־חֲכַם־לֵ֖ב נָתַ֣תִּי חָכְמָ֑ה וְעָשׂ֕וּ אֵ֖ת כָּל־אֲשֶׁ֥ר צִוִּיתִֽךָ׃
+TOK: 0:וַאֲנִ֞י 1:הִנֵּ֧ה 2:נָתַ֣תִּי 3:אִתּ֗וֹ 4:אֵ֣ת 5:אָהֳלִיאָ֞ב 6:בֶּן־ 7:אֲחִֽיסָמָךְ֙ 8:לְמַטֵּה־ 9:דָ֔ן 10:וּבְלֵ֥ב 11:כָּל־ 12:חֲכַם־ 13:לֵ֖ב 14:נָתַ֣תִּי 15:חָכְמָ֑ה 16:וְעָשׂ֕וּ 17:אֵ֖ת 18:כָּל־ 19:אֲשֶׁ֥ר 20:צִוִּיתִֽךָ׃
+EN: Moreover, I#0 have#0 selected Oholiab son of#0 Ahisamach, of#1 the#0 tribe of#2 Dan, as his assistant.  I#1 have#1 also given skill to all#0 the#1 craftsmen, that#0 they may fashion all#1 that#1 I#2 have#2 commanded you:
+g 0 = Moreover, I
+g 2 = have#0 selected
+g 3 = as his assistant // H854 means with him and BSB specifies the relationship.
+g 5 = Oholiab
+g 6 = son
+g 7 = of#0 Ahisamach
+g 8 = of#1 the tribe
+g 9 = of#2 Dan
+g 10 = also + to // BSB draws the recipients from the Hebrew in the heart construction.
+g 11 = all#0
+g 12 13 = the#1 craftsmen // BSB renders the wise of heart idiom as craftsmanship.
+g 14 = I#1 have + given
+g 15 = skill
+g 16 = that#0 they may fashion
+g 18 = all#1
+g 19 = that#1
+g 20 = I#2 have commanded you
+s 1 = The attention particle has no separate English equivalent.
+s 4 17 = The object marker has no English counterpart.
+
+@ 31:7
+HE: אֵ֣ת׀ אֹ֣הֶל מוֹעֵ֗ד וְאֶת־הָֽאָרֹן֙ לָֽעֵדֻ֔ת וְאֶת־הַכַּפֹּ֖רֶת אֲשֶׁ֣ר עָלָ֑יו וְאֵ֖ת כָּל־כְּלֵ֥י הָאֹֽהֶל׃
+TOK: 0:אֵ֣ת׀ 1:אֹ֣הֶל 2:מוֹעֵ֗ד 3:וְאֶת־ 4:הָֽאָרֹן֙ 5:לָֽעֵדֻ֔ת 6:וְאֶת־ 7:הַכַּפֹּ֖רֶת 8:אֲשֶׁ֣ר 9:עָלָ֑יו 10:וְאֵ֖ת 11:כָּל־ 12:כְּלֵ֥י 13:הָאֹֽהֶל׃
+EN: the#0 Tent of#0 Meeting, the#1 ark of#1 the#2 Testimony and#0 the#3 mercy seat upon it, and#1 all the#4 other furnishings of#2 the#5 tent—
+g 1 = the#0 Tent
+g 2 = of#0 Meeting
+g 4 = the#1 ark
+g 5 = of#1 the Testimony
+g 6 = and#0
+g 7 = the#3 mercy seat
+g 9 = upon it
+g 10 = and#1
+g 11 = all
+g 12 = the#4 + furnishings
+g 13 = of#2 the tent
+s 0 = The object marker has no English counterpart.
+s 3 = The object marker and its conjunction are implicit in the English list.
+s 8 = BSB turns the relative clause into the phrase upon it.
+t other = English distinguishes the general furnishings from the items just named.
+
+@ 31:8
+HE: וְאֶת־הַשֻּׁלְחָן֙ וְאֶת־כֵּלָ֔יו וְאֶת־הַמְּנֹרָ֥ה הַטְּהֹרָ֖ה וְאֶת־כָּל־כֵּלֶ֑יהָ וְאֵ֖ת מִזְבַּ֥ח הַקְּטֹֽרֶת׃
+TOK: 0:וְאֶת־ 1:הַשֻּׁלְחָן֙ 2:וְאֶת־ 3:כֵּלָ֔יו 4:וְאֶת־ 5:הַמְּנֹרָ֥ה 6:הַטְּהֹרָ֖ה 7:וְאֶת־ 8:כָּל־ 9:כֵּלֶ֑יהָ 10:וְאֵ֖ת 11:מִזְבַּ֥ח 12:הַקְּטֹֽרֶת׃
+EN: the#0 table with#0 its#0 utensils#0, the#1 pure gold lampstand with#1 all its#1 utensils#1, the#2 altar of incense,
+g 1 = the#0 table
+g 2 = with#0
+g 3 = its#0 utensils
+g 5 = lampstand
+g 6 = the#1 pure
+g 7 = with#1
+g 8 = all
+g 9 = its#1 utensils
+g 11 = the#2 altar
+g 12 = of incense
+s 0 4 10 = The object markers and their conjunctions are implicit in the English list.
+t gold = English names the material of the lampstand described as pure.
+
+@ 31:9
+HE: וְאֶת־מִזְבַּ֥ח הָעֹלָ֖ה וְאֶת־כָּל־כֵּלָ֑יו וְאֶת־הַכִּיּ֖וֹר וְאֶת־כַּנּֽוֹ׃
+TOK: 0:וְאֶת־ 1:מִזְבַּ֥ח 2:הָעֹלָ֖ה 3:וְאֶת־ 4:כָּל־ 5:כֵּלָ֑יו 6:וְאֶת־ 7:הַכִּיּ֖וֹר 8:וְאֶת־ 9:כַּנּֽוֹ׃
+EN: the#0 altar of burnt offering with#0 all its#0 utensils, and the#1 basin with#1 its#1 stand—
+g 1 = the#0 altar
+g 2 = of burnt offering
+g 3 = with#0
+g 4 = all
+g 5 = its#0 utensils
+g 6 = and
+g 7 = the#1 basin
+g 8 = with#1
+g 9 = its#1 stand
+s 0 = The object marker and its conjunction are implicit in the English list.
+
+@ 31:10
+HE: וְאֵ֖ת בִּגְדֵ֣י הַשְּׂרָ֑ד וְאֶת־בִּגְדֵ֤י הַקֹּ֙דֶשׁ֙ לְאַהֲרֹ֣ן הַכֹּהֵ֔ן וְאֶת־בִּגְדֵ֥י בָנָ֖יו לְכַהֵֽן׃
+TOK: 0:וְאֵ֖ת 1:בִּגְדֵ֣י 2:הַשְּׂרָ֑ד 3:וְאֶת־ 4:בִּגְדֵ֤י 5:הַקֹּ֙דֶשׁ֙ 6:לְאַהֲרֹ֣ן 7:הַכֹּהֵ֔ן 8:וְאֶת־ 9:בִּגְדֵ֥י 10:בָנָ֖יו 11:לְכַהֵֽן׃
+EN: as#0 well as#1 the#0 woven garments#0, both the#1 holy garments#1 for#0 Aaron the#2 priest and the#3 garments#2 for#1 his sons to serve as#2 priests,
+g 0 = as#0 well as
+g 1 = garments#0
+g 2 = the#0 woven
+g 4 = garments#1
+g 5 = the#1 holy
+g 6 = for#0 Aaron
+g 7 = the#2 priest
+g 8 = and
+g 9 = the#3 garments
+g 10 = for#1 his sons
+g 11 = to serve as priests
+s 3 = BSB treats the two kinds of garments as an elaboration rather than repeating the conjunction here.
+t both = English makes the paired scope explicit.
+
+@ 31:11
+HE: וְאֵ֨ת שֶׁ֧מֶן הַמִּשְׁחָ֛ה וְאֶת־קְטֹ֥רֶת הַסַּמִּ֖ים לַקֹּ֑דֶשׁ כְּכֹ֥ל אֲשֶׁר־צִוִּיתִ֖ךָ יַעֲשֽׂוּ׃
+TOK: 0:וְאֵ֨ת 1:שֶׁ֧מֶן 2:הַמִּשְׁחָ֛ה 3:וְאֶת־ 4:קְטֹ֥רֶת 5:הַסַּמִּ֖ים 6:לַקֹּ֑דֶשׁ 7:כְּכֹ֥ל 8:אֲשֶׁר־ 9:צִוִּיתִ֖ךָ 10:יַעֲשֽׂוּ׃
+EN: in addition to#0 the#0 anointing oil and fragrant incense for the#1 Holy Place. They are to#1 make them according to#2 all that I have commanded you.”
+g 0 = in addition to
+g 1 = oil
+g 2 = the#0 anointing
+g 3 = and
+g 4 = incense
+g 5 = fragrant
+g 6 = for the Holy Place
+g 7 = according to all
+g 8 = that
+g 9 = I have commanded you
+g 10 = They are to make
+t them = English supplies the object of make from the preceding list.
+
+@ 31:12
+HE: וַיֹּ֥אמֶר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיֹּ֥אמֶר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit after said.
+
+@ 31:13
+HE: וְאַתָּ֞ה דַּבֵּ֨ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ לֵאמֹ֔ר אַ֥ךְ אֶת־שַׁבְּתֹתַ֖י תִּשְׁמֹ֑רוּ כִּי֩ א֨וֹת הִ֜וא בֵּינִ֤י וּבֵֽינֵיכֶם֙ לְדֹרֹ֣תֵיכֶ֔ם לָדַ֕עַת כִּ֛י אֲנִ֥י יְהוָ֖ה מְקַדִּשְׁכֶֽם׃
+TOK: 0:וְאַתָּ֞ה 1:דַּבֵּ֨ר 2:אֶל־ 3:בְּנֵ֤י 4:יִשְׂרָאֵל֙ 5:לֵאמֹ֔ר 6:אַ֥ךְ 7:אֶת־ 8:שַׁבְּתֹתַ֖י 9:תִּשְׁמֹ֑רוּ 10:כִּי֩ 11:א֨וֹת 12:הִ֜וא 13:בֵּינִ֤י 14:וּבֵֽינֵיכֶם֙ 15:לְדֹרֹ֣תֵיכֶ֔ם 16:לָדַ֕עַת 17:כִּ֛י 18:אֲנִ֥י 19:יְהוָ֖ה 20:מְקַדִּשְׁכֶֽם׃
+EN: “Tell the#0 Israelites, ‘Surely you#0 must keep My Sabbaths, for#0 this will be a sign between Me and you#1 for#1 the#1 generations to come, so that#0 you#2 may know that#1 I am the#2 LORD who sanctifies you#3.
+g 1 = Tell
+g 3 4 = the#0 Israelites
+g 6 = Surely
+g 8 = My Sabbaths
+g 9 = you#0 must keep
+g 10 = for#0
+g 11 = a sign
+g 12 = this
+g 13 = between Me
+g 14 = and you
+g 15 = for#1 the generations to come
+g 16 = so that you may know
+g 17 = that#1
+g 18 = I
+g 19 = the#2 LORD
+g 20 = who sanctifies you
+s 0 = The independent subject is implicit in the English imperative.
+s 2 = The recipient preposition is implicit after transitive tell.
+s 5 = The speech formula is implicit after tell.
+s 7 = The object marker has no English counterpart.
+t will be = Supplied copula for the sign.
+t am = Supplied copula for the LORD's self-identification.
+
+@ 31:14
+HE: וּשְׁמַרְתֶּם֙ אֶת־הַשַּׁבָּ֔ת כִּ֛י קֹ֥דֶשׁ הִ֖וא לָכֶ֑ם מְחַֽלְלֶ֙יהָ֙ מ֣וֹת יוּמָ֔ת כִּ֗י כָּל־הָעֹשֶׂ֥ה בָהּ֙ מְלָאכָ֔ה וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מִקֶּ֥רֶב עַמֶּֽיהָ׃
+TOK: 0:וּשְׁמַרְתֶּם֙ 1:אֶת־ 2:הַשַּׁבָּ֔ת 3:כִּ֛י 4:קֹ֥דֶשׁ 5:הִ֖וא 6:לָכֶ֑ם 7:מְחַֽלְלֶ֙יהָ֙ 8:מ֣וֹת 9:יוּמָ֔ת 10:כִּ֗י 11:כָּל־ 12:הָעֹשֶׂ֥ה 13:בָהּ֙ 14:מְלָאכָ֔ה 15:וְנִכְרְתָ֛ה 16:הַנֶּ֥פֶשׁ 17:הַהִ֖וא 18:מִקֶּ֥רֶב 19:עַמֶּֽיהָ׃
+EN: Keep the Sabbath, for it#0 is holy to#0 you. Anyone who profanes it#1 must#0 surely be#0 put to#1 death. Whoever does any work on that day must#1 be#1 cut off from among his people.
+g 0 = Keep
+g 2 = the Sabbath
+g 3 = for
+g 4 = holy
+g 5 = it#0
+g 6 = to#0 you
+g 7 = Anyone who profanes it
+g 8 9 = must#0 surely be put to death
+g 11 = Whoever
+g 12 = does
+g 13 = on that day // English names the day represented by the pronominal suffix.
+g 14 = work
+g 15 = must#1 be cut off
+g 18 = from among
+g 19 = his people
+s 1 = The object marker has no English counterpart.
+s 10 = English starts a new sentence without the Hebrew explanatory conjunction.
+s 16 17 = BSB uses the earlier whoever as the subject of the penalty without repeating that person.
+t any = English supplies a determiner for work.
+t is = Supplied copula in the holiness clause.
+
+@ 31:15
+HE: שֵׁ֣שֶׁת יָמִים֮ יֵעָשֶׂ֣ה מְלָאכָה֒ וּבַיּ֣וֹם הַשְּׁבִיעִ֗י שַׁבַּ֧ת שַׁבָּת֛וֹן קֹ֖דֶשׁ לַיהוָ֑ה כָּל־הָעֹשֶׂ֧ה מְלָאכָ֛ה בְּי֥וֹם הַשַׁבָּ֖ת מ֥וֹת יוּמָֽת׃
+TOK: 0:שֵׁ֣שֶׁת 1:יָמִים֮ 2:יֵעָשֶׂ֣ה 3:מְלָאכָה֒ 4:וּבַיּ֣וֹם 5:הַשְּׁבִיעִ֗י 6:שַׁבַּ֧ת 7:שַׁבָּת֛וֹן 8:קֹ֖דֶשׁ 9:לַיהוָ֑ה 10:כָּל־ 11:הָעֹשֶׂ֧ה 12:מְלָאכָ֛ה 13:בְּי֥וֹם 14:הַשַׁבָּ֖ת 15:מ֥וֹת 16:יוּמָֽת׃
+EN: For six days work#0 may be#0 done, but the#0 seventh day#0 is a Sabbath#0 of complete rest, holy to#0 the#1 LORD. Whoever does any work#1 on the#2 Sabbath#1 day#1 must surely be#1 put to#1 death.
+g 0 = six
+g 1 = For + days
+g 2 = may be done
+g 3 = work#0
+g 4 = but + day#0
+g 5 = the#0 seventh
+g 6 = a Sabbath
+g 7 = of complete rest
+g 8 = holy
+g 9 = to#0 the LORD
+g 10 = Whoever
+g 11 = does
+g 12 = work#1
+g 13 = on + day#1
+g 14 = the#2 Sabbath
+g 15 16 = must surely be put to death
+t is = Supplied copula in the Sabbath clause.
+t any = English supplies a determiner for work.
+
+@ 31:16
+HE: וְשָׁמְר֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל אֶת־הַשַּׁבָּ֑ת לַעֲשׂ֧וֹת אֶת־הַשַּׁבָּ֛ת לְדֹרֹתָ֖ם בְּרִ֥ית עוֹלָֽם׃
+TOK: 0:וְשָׁמְר֥וּ 1:בְנֵֽי־ 2:יִשְׂרָאֵ֖ל 3:אֶת־ 4:הַשַּׁבָּ֑ת 5:לַעֲשׂ֧וֹת 6:אֶת־ 7:הַשַּׁבָּ֛ת 8:לְדֹרֹתָ֖ם 9:בְּרִ֥ית 10:עוֹלָֽם׃
+EN: The Israelites must keep the#0 Sabbath, celebrating it as a permanent covenant for the#1 generations to come.
+g 0 = must keep
+g 1 2 = The Israelites
+g 4 = the#0 Sabbath
+g 5 = celebrating
+g 7 = it
+g 8 = for the generations to come
+g 9 = as a + covenant
+g 10 = permanent
+s 3 6 = The object marker has no English counterpart.
+
+@ 31:17
+HE: בֵּינִ֗י וּבֵין֙ בְּנֵ֣י יִשְׂרָאֵ֔ל א֥וֹת הִ֖וא לְעֹלָ֑ם כִּי־שֵׁ֣שֶׁת יָמִ֗ים עָשָׂ֤ה יְהוָה֙ אֶת־הַשָּׁמַ֣יִם וְאֶת־הָאָ֔רֶץ וּבַיּוֹם֙ הַשְּׁבִיעִ֔י שָׁבַ֖ת וַיִּנָּפַֽשׁ׃
+TOK: 0:בֵּינִ֗י 1:וּבֵין֙ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:א֥וֹת 5:הִ֖וא 6:לְעֹלָ֑ם 7:כִּי־ 8:שֵׁ֣שֶׁת 9:יָמִ֗ים 10:עָשָׂ֤ה 11:יְהוָה֙ 12:אֶת־ 13:הַשָּׁמַ֣יִם 14:וְאֶת־ 15:הָאָ֔רֶץ 16:וּבַיּוֹם֙ 17:הַשְּׁבִיעִ֔י 18:שָׁבַ֖ת 19:וַיִּנָּפַֽשׁ׃
+EN: It is a sign between Me and#0 the#0 Israelites forever; for in six days the#1 LORD made the#2 heavens and#1 the#3 earth, but on the#4 seventh day He rested and#2 was refreshed.’”
+g 0 = between Me
+g 1 = and#0
+g 2 3 = the#0 Israelites
+g 4 = a sign
+g 5 = It
+g 6 = forever
+g 7 = for
+g 8 = six
+g 9 = in + days
+g 10 = made
+g 11 = the#1 LORD
+g 13 = the#2 heavens
+g 14 = and#1
+g 15 = the#3 earth
+g 16 = but on + day
+g 17 = the#4 seventh
+g 18 = He rested
+g 19 = and#2 was refreshed
+s 12 = The object marker has no English counterpart.
+t is = Supplied copula for the sign.
+
+@ 31:18
+HE: וַיִּתֵּ֣ן אֶל־מֹשֶׁ֗ה כְּכַלֹּתוֹ֙ לְדַבֵּ֤ר אִתּוֹ֙ בְּהַ֣ר סִינַ֔י שְׁנֵ֖י לֻחֹ֣ת הָעֵדֻ֑ת לֻחֹ֣ת אֶ֔בֶן כְּתֻבִ֖ים בְּאֶצְבַּ֥ע אֱלֹהִֽים׃
+TOK: 0:וַיִּתֵּ֣ן 1:אֶל־ 2:מֹשֶׁ֗ה 3:כְּכַלֹּתוֹ֙ 4:לְדַבֵּ֤ר 5:אִתּוֹ֙ 6:בְּהַ֣ר 7:סִינַ֔י 8:שְׁנֵ֖י 9:לֻחֹ֣ת 10:הָעֵדֻ֑ת 11:לֻחֹ֣ת 12:אֶ֔בֶן 13:כְּתֻבִ֖ים 14:בְּאֶצְבַּ֥ע 15:אֱלֹהִֽים׃
+EN: When the#0 LORD had finished speaking with Moses on Mount Sinai, He gave him the#1 two tablets#0 of#0 the#2 Testimony, tablets#1 of#1 stone inscribed by the#3 finger of#2 God.
+g 0 = He gave
+g 2 = him
+g 3 = When + had finished
+g 4 = speaking
+g 5 = with // H854 carries the reference to the person addressed and BSB supplies his name.
+g 6 = on Mount
+g 7 = Sinai
+g 8 = the#1 two
+g 9 = tablets#0
+g 10 = of#0 the Testimony
+g 11 = tablets#1
+g 12 = of#1 stone
+g 13 = inscribed
+g 14 = by the finger
+g 15 = of#2 God
+s 1 = The recipient preposition is implicit after the English double-object verb.
+t the#0 LORD = English names the referent of the subject suffix on had finished.
+t Moses = English names the referent of the prepositional suffix on with.
