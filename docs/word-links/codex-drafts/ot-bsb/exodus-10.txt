@@ -1,0 +1,640 @@
+# Old Testament BSB review: Exodus 10
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 10:1
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה בֹּ֖א אֶל־פַּרְעֹ֑ה כִּֽי־אֲנִ֞י הִכְבַּ֤דְתִּי אֶת־לִבּוֹ֙ וְאֶת־לֵ֣ב עֲבָדָ֔יו לְמַ֗עַן שִׁתִ֛י אֹתֹתַ֥י אֵ֖לֶּה בְּקִרְבּֽוֹ׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:בֹּ֖א 5:אֶל־ 6:פַּרְעֹ֑ה 7:כִּֽי־ 8:אֲנִ֞י 9:הִכְבַּ֤דְתִּי 10:אֶת־ 11:לִבּוֹ֙ 12:וְאֶת־ 13:לֵ֣ב 14:עֲבָדָ֔יו 15:לְמַ֗עַן 16:שִׁתִ֛י 17:אֹתֹתַ֥י 18:אֵ֖לֶּה 19:בְּקִרְבּֽוֹ׃
+EN: Then the#0 LORD said to#0 Moses, “Go to#1 Pharaoh, for I#0 have hardened his#0 heart and the#1 hearts of#0 his#1 officials, that I#1 may perform these miraculous signs of#1 Mine among them,
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = Go
+g 5 = to#1
+g 6 = Pharaoh
+g 7 = for
+g 8 = I#0
+g 9 = have hardened
+g 11 = his#0 heart
+g 12 = and
+g 13 = the#1 hearts
+g 14 = of#0 his officials
+g 15 = that
+g 16 = I#1 may perform
+g 17 = miraculous signs of Mine
+g 18 = these
+g 19 = among them
+s 10 = The object marker has no English counterpart.
+
+@ 10:2
+HE: וּלְמַ֡עַן תְּסַפֵּר֩ בְּאָזְנֵ֨י בִנְךָ֜ וּבֶן־בִּנְךָ֗ אֵ֣ת אֲשֶׁ֤ר הִתְעַלַּ֙לְתִּי֙ בְּמִצְרַ֔יִם וְאֶת־אֹתֹתַ֖י אֲשֶׁר־שַׂ֣מְתִּי בָ֑ם וִֽידַעְתֶּ֖ם כִּי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וּלְמַ֡עַן 1:תְּסַפֵּר֩ 2:בְּאָזְנֵ֨י 3:בִנְךָ֜ 4:וּבֶן־ 5:בִּנְךָ֗ 6:אֵ֣ת 7:אֲשֶׁ֤ר 8:הִתְעַלַּ֙לְתִּי֙ 9:בְּמִצְרַ֔יִם 10:וְאֶת־ 11:אֹתֹתַ֖י 12:אֲשֶׁר־ 13:שַׂ֣מְתִּי 14:בָ֑ם 15:וִֽידַעְתֶּ֖ם 16:כִּי־ 17:אֲנִ֥י 18:יְהוָֽה׃
+EN: and#0 that#0 you#0 may#0 tell your children and#1 grandchildren how severely I#0 dealt with the#0 Egyptians when I#1 performed miraculous signs among them, so that#1 all of you#1 may#1 know that#2 I#2 am the#1 LORD.”
+g 0 = and#0 that
+g 1 = you#0 may tell
+g 3 = your children
+g 4 5 = and#1 grandchildren
+g 7 = how
+g 8 = severely I dealt
+g 9 = with the Egyptians
+g 10 = when // The BSB turns the added clause about the signs into a time clause.
+g 11 = miraculous signs
+g 13 = I#1 performed
+g 14 = among them
+g 15 = so that all of you may know
+g 16 = that#2
+g 17 = I#2
+g 18 = the#1 LORD
+s 2 = The BSB conveys “in the ears of” through the act of telling.
+s 6 = The object marker has no English counterpart.
+s 12 = The BSB makes the relative temporal in “when I performed”.
+t am = The BSB supplies a copula in the verbless clause.
+
+@ 10:3
+HE: וַיָּבֹ֨א מֹשֶׁ֣ה וְאַהֲרֹן֮ אֶל־פַּרְעֹה֒ וַיֹּאמְר֣וּ אֵלָ֗יו כֹּֽה־אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י הָֽעִבְרִ֔ים עַד־מָתַ֣י מֵאַ֔נְתָּ לֵעָנֹ֖ת מִפָּנָ֑י שַׁלַּ֥ח עַמִּ֖י וְיַֽעַבְדֻֽנִי׃
+TOK: 0:וַיָּבֹ֨א 1:מֹשֶׁ֣ה 2:וְאַהֲרֹן֮ 3:אֶל־ 4:פַּרְעֹה֒ 5:וַיֹּאמְר֣וּ 6:אֵלָ֗יו 7:כֹּֽה־ 8:אָמַ֤ר 9:יְהוָה֙ 10:אֱלֹהֵ֣י 11:הָֽעִבְרִ֔ים 12:עַד־ 13:מָתַ֣י 14:מֵאַ֔נְתָּ 15:לֵעָנֹ֖ת 16:מִפָּנָ֑י 17:שַׁלַּ֥ח 18:עַמִּ֖י 19:וְיַֽעַבְדֻֽנִי׃
+EN: So Moses and#0 Aaron went to#0 Pharaoh and#1 told him, “This is what the#0 LORD, the#1 God of the#2 Hebrews, says: ‘How long will you refuse to#1 humble yourself before Me#0? Let My people go, so that they may worship Me#1.
+g 0 = So + went
+g 1 = Moses
+g 2 = and#0 Aaron
+g 3 = to#0
+g 4 = Pharaoh
+g 5 = and#1 told
+g 6 = him
+g 7 = This is what
+g 8 = says
+g 9 = the#0 LORD
+g 10 = the#1 God
+g 11 = of the Hebrews
+g 12 13 = How long
+g 14 = will you refuse
+g 15 = to#1 humble yourself
+g 16 = before Me
+g 17 = Let + go
+g 18 = My people
+g 19 = so that they may worship Me
+
+@ 10:4
+HE: כִּ֛י אִם־מָאֵ֥ן אַתָּ֖ה לְשַׁלֵּ֣חַ אֶת־עַמִּ֑י הִנְנִ֨י מֵבִ֥יא מָחָ֛ר אַרְבֶּ֖ה בִּגְבֻלֶֽךָ׃
+TOK: 0:כִּ֛י 1:אִם־ 2:מָאֵ֥ן 3:אַתָּ֖ה 4:לְשַׁלֵּ֣חַ 5:אֶת־ 6:עַמִּ֑י 7:הִנְנִ֨י 8:מֵבִ֥יא 9:מָחָ֛ר 10:אַרְבֶּ֖ה 11:בִּגְבֻלֶֽךָ׃
+EN: But if you refuse to let My people go, I will bring locusts into your territory tomorrow.
+g 0 = But
+g 1 = if
+g 2 = refuse
+g 3 = you
+g 4 = to let + go
+g 6 = My people
+g 7 = I // The suffix of הִנְנִי gives the first-person subject.
+g 8 = will bring
+g 9 = tomorrow
+g 10 = locusts
+g 11 = into your territory
+s 5 = The object marker has no English counterpart.
+
+@ 10:5
+HE: וְכִסָּה֙ אֶת־עֵ֣ין הָאָ֔רֶץ וְלֹ֥א יוּכַ֖ל לִרְאֹ֣ת אֶת־הָאָ֑רֶץ וְאָכַ֣ל׀ אֶת־יֶ֣תֶר הַפְּלֵטָ֗ה הַנִּשְׁאֶ֤רֶת לָכֶם֙ מִן־הַבָּרָ֔ד וְאָכַל֙ אֶת־כָּל־הָעֵ֔ץ הַצֹּמֵ֥חַ לָכֶ֖ם מִן־הַשָּׂדֶֽה׃
+TOK: 0:וְכִסָּה֙ 1:אֶת־ 2:עֵ֣ין 3:הָאָ֔רֶץ 4:וְלֹ֥א 5:יוּכַ֖ל 6:לִרְאֹ֣ת 7:אֶת־ 8:הָאָ֑רֶץ 9:וְאָכַ֣ל׀ 10:אֶת־ 11:יֶ֣תֶר 12:הַפְּלֵטָ֗ה 13:הַנִּשְׁאֶ֤רֶת 14:לָכֶם֙ 15:מִן־ 16:הַבָּרָ֔ד 17:וְאָכַל֙ 18:אֶת־ 19:כָּל־ 20:הָעֵ֔ץ 21:הַצֹּמֵ֥חַ 22:לָכֶ֖ם 23:מִן־ 24:הַשָּׂדֶֽה׃
+EN: They#0 will#0 cover the#0 face of the#1 land so that#0 no one can see it. They#1 will#1 devour whatever is left after the#2 hail and eat every tree that#1 grows in your fields.
+g 0 = They#0 will cover
+g 2 = the#0 face
+g 3 = of the land
+g 4 = so that no
+g 5 = one can
+g 6 = see
+g 8 = it
+g 9 = They#1 will devour
+g 11 12 = whatever // The BSB compresses “the remainder of what escaped” into “whatever”.
+g 13 = is left
+g 15 = after
+g 16 = the#2 hail
+g 17 = and eat
+g 19 = every
+g 20 = tree
+g 21 = that#1 grows
+g 22 = your
+g 23 = in
+g 24 = fields
+s 1 7 10 18 = The object marker has no English counterpart.
+s 14 = The BSB leaves לָכֶם “for you” implicit.
+
+@ 10:6
+HE: וּמָלְא֨וּ בָתֶּ֜יךָ וּבָתֵּ֣י כָל־עֲבָדֶיךָ֮ וּבָתֵּ֣י כָל־מִצְרַיִם֒ אֲשֶׁ֨ר לֹֽא־רָא֤וּ אֲבֹתֶ֙יךָ֙ וַאֲב֣וֹת אֲבֹתֶ֔יךָ מִיּ֗וֹם הֱיוֹתָם֙ עַל־הָ֣אֲדָמָ֔ה עַ֖ד הַיּ֣וֹם הַזֶּ֑ה וַיִּ֥פֶן וַיֵּצֵ֖א מֵעִ֥ם פַּרְעֹֽה׃
+TOK: 0:וּמָלְא֨וּ 1:בָתֶּ֜יךָ 2:וּבָתֵּ֣י 3:כָל־ 4:עֲבָדֶיךָ֮ 5:וּבָתֵּ֣י 6:כָל־ 7:מִצְרַיִם֒ 8:אֲשֶׁ֨ר 9:לֹֽא־ 10:רָא֤וּ 11:אֲבֹתֶ֙יךָ֙ 12:וַאֲב֣וֹת 13:אֲבֹתֶ֔יךָ 14:מִיּ֗וֹם 15:הֱיוֹתָם֙ 16:עַל־ 17:הָ֣אֲדָמָ֔ה 18:עַ֖ד 19:הַיּ֣וֹם 20:הַזֶּ֑ה 21:וַיִּ֥פֶן 22:וַיֵּצֵ֖א 23:מֵעִ֥ם 24:פַּרְעֹֽה׃
+EN: They will fill your#0 houses#0 and#0 the#0 houses#1 of all your#1 officials and#1 every Egyptian—something neither your#2 fathers nor your#3 grandfathers have seen since the#1 day they came into this land.’”  Then Moses turned and#2 left Pharaoh’s presence.
+g 0 = They will fill
+g 1 = your#0 houses
+g 2 = and#0 the houses
+g 3 = of all
+g 4 = your#1 officials
+g 5 = and#1
+g 6 = every
+g 7 = Egyptian
+g 9 = neither
+g 10 = have seen
+g 11 = your#2 fathers
+g 12 13 = nor your grandfathers
+g 14 = since the day
+g 15 = they came
+g 16 = into
+g 17 = land
+g 21 = Then + turned
+g 22 = and#2 left
+g 23 = presence
+g 24 = Pharaoh’s
+s 8 = The BSB expresses the relative without a separate relative word.
+s 18 19 20 = The BSB does not state the endpoint “until this day” separately.
+t something = The BSB supplies an antecedent for the relative clause.
+t this = The BSB adds a demonstrative to the definite noun “land”.
+t Moses = The BSB identifies the subject where the Hebrew has only a verb ending.
+
+@ 10:7
+HE: וַיֹּאמְרוּ֩ עַבְדֵ֨י פַרְעֹ֜ה אֵלָ֗יו עַד־מָתַי֙ יִהְיֶ֨ה זֶ֥ה לָ֙נוּ֙ לְמוֹקֵ֔שׁ שַׁלַּח֙ אֶת־הָ֣אֲנָשִׁ֔ים וְיַֽעַבְד֖וּ אֶת־יְהוָ֣ה אֱלֹהֵיהֶ֑ם הֲטֶ֣רֶם תֵּדַ֔ע כִּ֥י אָבְדָ֖ה מִצְרָֽיִם׃
+TOK: 0:וַיֹּאמְרוּ֩ 1:עַבְדֵ֨י 2:פַרְעֹ֜ה 3:אֵלָ֗יו 4:עַד־ 5:מָתַי֙ 6:יִהְיֶ֨ה 7:זֶ֥ה 8:לָ֙נוּ֙ 9:לְמוֹקֵ֔שׁ 10:שַׁלַּח֙ 11:אֶת־ 12:הָ֣אֲנָשִׁ֔ים 13:וְיַֽעַבְד֖וּ 14:אֶת־ 15:יְהוָ֣ה 16:אֱלֹהֵיהֶ֑ם 17:הֲטֶ֣רֶם 18:תֵּדַ֔ע 19:כִּ֥י 20:אָבְדָ֖ה 21:מִצְרָֽיִם׃
+EN: Pharaoh’s officials asked him, “How long will this man be a snare to us? Let the#0 people go, so that#0 they may worship the#1 LORD their God. Do you not yet realize that#1 Egypt is in ruins?”
+g 0 = asked
+g 1 = officials
+g 2 = Pharaoh’s
+g 3 = him
+g 4 5 = How long
+g 6 = will + be
+g 7 = this man // The BSB identifies the referent of the demonstrative “this”.
+g 8 = to us
+g 9 = a snare
+g 10 = Let + go
+g 12 = the#0 people
+g 13 = so that they may worship
+g 15 = the#1 LORD
+g 16 = their God
+g 17 = Do + not yet
+g 18 = you + realize
+g 19 = that#1
+g 20 = is in ruins // The BSB renders the verb אָבְדָה “perished” as a state of ruin.
+g 21 = Egypt
+s 11 14 = The object marker has no English counterpart.
+
+@ 10:8
+HE: וַיּוּשַׁ֞ב אֶת־מֹשֶׁ֤ה וְאֶֽת־אַהֲרֹן֙ אֶל־פַּרְעֹ֔ה וַיֹּ֣אמֶר אֲלֵהֶ֔ם לְכ֥וּ עִבְד֖וּ אֶת־יְהוָ֣ה אֱלֹהֵיכֶ֑ם מִ֥י וָמִ֖י הַהֹלְכִֽים׃
+TOK: 0:וַיּוּשַׁ֞ב 1:אֶת־ 2:מֹשֶׁ֤ה 3:וְאֶֽת־ 4:אַהֲרֹן֙ 5:אֶל־ 6:פַּרְעֹ֔ה 7:וַיֹּ֣אמֶר 8:אֲלֵהֶ֔ם 9:לְכ֥וּ 10:עִבְד֖וּ 11:אֶת־ 12:יְהוָ֣ה 13:אֱלֹהֵיכֶ֑ם 14:מִ֥י 15:וָמִ֖י 16:הַהֹלְכִֽים׃
+EN: So Moses and Aaron were brought back to Pharaoh. “Go, worship the LORD your God,” he said. “But who exactly will be going?”
+g 0 = So + were brought back
+g 2 = Moses
+g 3 = and
+g 4 = Aaron
+g 5 = to
+g 6 = Pharaoh
+g 7 = he said
+g 9 = Go
+g 10 = worship
+g 12 = the LORD
+g 13 = your God
+g 14 15 = who exactly
+g 16 = will be going
+s 1 11 = The object marker has no English counterpart.
+s 8 = The BSB omits “to them” after “said”.
+t But = The BSB supplies a turn into the question.
+
+@ 10:9
+HE: וַיֹּ֣אמֶר מֹשֶׁ֔ה בִּנְעָרֵ֥ינוּ וּבִזְקֵנֵ֖ינוּ נֵלֵ֑ךְ בְּבָנֵ֨ינוּ וּבִבְנוֹתֵ֜נוּ בְּצֹאנֵ֤נוּ וּבִבְקָרֵ֙נוּ֙ נֵלֵ֔ךְ כִּ֥י חַג־יְהוָ֖ה לָֽנוּ׃
+TOK: 0:וַיֹּ֣אמֶר 1:מֹשֶׁ֔ה 2:בִּנְעָרֵ֥ינוּ 3:וּבִזְקֵנֵ֖ינוּ 4:נֵלֵ֑ךְ 5:בְּבָנֵ֨ינוּ 6:וּבִבְנוֹתֵ֜נוּ 7:בְּצֹאנֵ֤נוּ 8:וּבִבְקָרֵ֙נוּ֙ 9:נֵלֵ֔ךְ 10:כִּ֥י 11:חַג־ 12:יְהוָ֖ה 13:לָֽנוּ׃
+EN: “We#0 will#0 go#0 with#0 our#0 young and#0 old,” Moses replied. “We#1 will#1 go#1 with#1 our#1 sons and#1 daughters, and#2 with#2 our#2 flocks and#3 herds, for we must hold a feast to the LORD.”
+g 0 = replied
+g 1 = Moses
+g 2 = with#0 our young
+g 3 = and#0 old
+g 4 = We#0 will go
+g 5 = with#1 our sons
+g 6 = and#1 daughters
+g 7 = with#2 our flocks
+g 8 = and#3 herds
+g 9 = We#1 will go
+g 10 = for
+g 11 = a feast
+g 12 = to the LORD
+g 13 = we // The first-person suffix of “for us” becomes the English subject.
+t and#2 = The BSB supplies the conjunction before the flock.
+t must hold = The BSB supplies a verb for the verbless feast clause.
+
+@ 10:10
+HE: וַיֹּ֣אמֶר אֲלֵהֶ֗ם יְהִ֨י כֵ֤ן יְהוָה֙ עִמָּכֶ֔ם כַּאֲשֶׁ֛ר אֲשַׁלַּ֥ח אֶתְכֶ֖ם וְאֶֽת־טַפְּכֶ֑ם רְא֕וּ כִּ֥י רָעָ֖ה נֶ֥גֶד פְּנֵיכֶֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֲלֵהֶ֗ם 2:יְהִ֨י 3:כֵ֤ן 4:יְהוָה֙ 5:עִמָּכֶ֔ם 6:כַּאֲשֶׁ֛ר 7:אֲשַׁלַּ֥ח 8:אֶתְכֶ֖ם 9:וְאֶֽת־ 10:טַפְּכֶ֑ם 11:רְא֕וּ 12:כִּ֥י 13:רָעָ֖ה 14:נֶ֥גֶד 15:פְּנֵיכֶֽם׃
+EN: Then Pharaoh told them, “May the LORD be with#0 you#0 if I ever let you#1 go with#1 your little ones. Clearly you#2 are bent on evil.
+g 0 = Then + told
+g 1 = them
+g 2 = May + be
+g 4 = the LORD
+g 5 = with#0 you
+g 6 = if
+g 7 = I ever let + go
+g 8 = you#1
+g 9 = with#1 // The BSB renders the Hebrew coordination as accompaniment.
+g 10 = your little ones
+g 11 = Clearly
+g 13 = on evil
+g 14 15 = you#2 are bent // The BSB rephrases “before your faces” as the addressees’ intent.
+s 3 = The BSB leaves כֵּן “so” without separate English.
+s 12 = The BSB expresses the emphasis of רְאוּ כִּי through “Clearly”.
+t Pharaoh = The BSB identifies the speaker where the Hebrew has only a verb ending.
+
+@ 10:11
+HE: לֹ֣א כֵ֗ן לְכֽוּ־נָ֤א הַגְּבָרִים֙ וְעִבְד֣וּ אֶת־יְהוָ֔ה כִּ֥י אֹתָ֖הּ אַתֶּ֣ם מְבַקְשִׁ֑ים וַיְגָ֣רֶשׁ אֹתָ֔ם מֵאֵ֖ת פְּנֵ֥י פַרְעֹֽה׃
+TOK: 0:לֹ֣א 1:כֵ֗ן 2:לְכֽוּ־ 3:נָ֤א 4:הַגְּבָרִים֙ 5:וְעִבְד֣וּ 6:אֶת־ 7:יְהוָ֔ה 8:כִּ֥י 9:אֹתָ֖הּ 10:אַתֶּ֣ם 11:מְבַקְשִׁ֑ים 12:וַיְגָ֣רֶשׁ 13:אֹתָ֔ם 14:מֵאֵ֖ת 15:פְּנֵ֥י 16:פַרְעֹֽה׃
+EN: No, only the#0 men may go and#0 worship the#1 LORD, since that is what you have been requesting.” And Moses and#1 Aaron were driven from Pharaoh’s presence.
+g 0 1 = No
+g 2 = may go
+g 4 = the#0 men
+g 5 = and#0 worship
+g 7 = the#1 LORD
+g 8 = since
+g 9 = that
+g 10 = you
+g 11 = have been requesting
+g 12 = And + were driven
+g 13 = Moses and Aaron // The BSB names both men for the independent suffixed object marker אֹתָם.
+g 14 = from
+g 15 = presence
+g 16 = Pharaoh’s
+s 3 = The BSB gives no separate rendering of the particle נָא.
+s 6 = The object marker has no English counterpart.
+t only = The BSB specifies the restriction on the men.
+t is what = The BSB supplies the cleft frame after the emphatic object “that”.
+
+@ 10:12
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה נְטֵ֨ה יָדְךָ֜ עַל־אֶ֤רֶץ מִצְרַ֙יִם֙ בָּֽאַרְבֶּ֔ה וְיַ֖עַל עַל־אֶ֣רֶץ מִצְרָ֑יִם וְיֹאכַל֙ אֶת־כָּל־עֵ֣שֶׂב הָאָ֔רֶץ אֵ֛ת כָּל־אֲשֶׁ֥ר הִשְׁאִ֖יר הַבָּרָֽד׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:נְטֵ֨ה 5:יָדְךָ֜ 6:עַל־ 7:אֶ֤רֶץ 8:מִצְרַ֙יִם֙ 9:בָּֽאַרְבֶּ֔ה 10:וְיַ֖עַל 11:עַל־ 12:אֶ֣רֶץ 13:מִצְרָ֑יִם 14:וְיֹאכַל֙ 15:אֶת־ 16:כָּל־ 17:עֵ֣שֶׂב 18:הָאָ֔רֶץ 19:אֵ֛ת 20:כָּל־ 21:אֲשֶׁ֥ר 22:הִשְׁאִ֖יר 23:הַבָּרָֽד׃
+EN: Then the#0 LORD said to Moses, “Stretch out your hand over#0 the#1 land#0 of Egypt, so that#0 the#2 locusts may swarm over#1 it and devour every plant in the#3 land#1—everything that#1 the#4 hail has left behind.”
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Moses
+g 4 = Stretch out
+g 5 = your hand
+g 6 = over#0
+g 7 = the#1 land
+g 8 = of Egypt
+g 9 = the#2 locusts
+g 10 = so that + may swarm
+g 11 = over#1
+g 12 13 = it // The BSB uses a pronoun for the second “land of Egypt”.
+g 14 = and devour
+g 16 = every
+g 17 = plant
+g 18 = in the land
+g 20 = everything
+g 21 = that#1
+g 22 = has left behind
+g 23 = the#4 hail
+s 15 19 = The object marker has no English counterpart.
+
+@ 10:13
+HE: וַיֵּ֨ט מֹשֶׁ֣ה אֶת־מַטֵּהוּ֮ עַל־אֶ֣רֶץ מִצְרַיִם֒ וַֽיהוָ֗ה נִהַ֤ג רֽוּחַ־קָדִים֙ בָּאָ֔רֶץ כָּל־הַיּ֥וֹם הַה֖וּא וְכָל־הַלָּ֑יְלָה הַבֹּ֣קֶר הָיָ֔ה וְר֙וּחַ֙ הַקָּדִ֔ים נָשָׂ֖א אֶת־הָאַרְבֶּֽה׃
+TOK: 0:וַיֵּ֨ט 1:מֹשֶׁ֣ה 2:אֶת־ 3:מַטֵּהוּ֮ 4:עַל־ 5:אֶ֣רֶץ 6:מִצְרַיִם֒ 7:וַֽיהוָ֗ה 8:נִהַ֤ג 9:רֽוּחַ־ 10:קָדִים֙ 11:בָּאָ֔רֶץ 12:כָּל־ 13:הַיּ֥וֹם 14:הַה֖וּא 15:וְכָל־ 16:הַלָּ֑יְלָה 17:הַבֹּ֣קֶר 18:הָיָ֔ה 19:וְר֙וּחַ֙ 20:הַקָּדִ֔ים 21:נָשָׂ֖א 22:אֶת־ 23:הָאַרְבֶּֽה׃
+EN: So Moses stretched out his staff over the#0 land#0 of Egypt, and#0 throughout that day and#1 night the#1 LORD sent an east#0 wind#0 across the#2 land#1. By morning the#3 east#1 wind#1 had brought the#4 locusts.
+g 0 = So + stretched out
+g 1 = Moses
+g 3 = his staff
+g 4 = over
+g 5 = the#0 land
+g 6 = of Egypt
+g 7 = and#0 + the#1 LORD
+g 8 = sent
+g 9 = wind#0
+g 10 = an east
+g 11 = across the land
+g 12 = throughout
+g 13 = day
+g 14 = that
+g 15 = and#1
+g 16 = night
+g 17 18 = By morning // The BSB turns the clause “it was morning” into a time phrase.
+g 19 = wind#1
+g 20 = the#3 east
+g 21 = had brought
+g 23 = the#4 locusts
+s 2 22 = The object marker has no English counterpart.
+
+@ 10:14
+HE: וַיַּ֣עַל הָֽאַרְבֶּ֗ה עַ֚ל כָּל־אֶ֣רֶץ מִצְרַ֔יִם וַיָּ֕נַח בְּכֹ֖ל גְּב֣וּל מִצְרָ֑יִם כָּבֵ֣ד מְאֹ֔ד לְ֠פָנָיו לֹא־הָ֨יָה כֵ֤ן אַרְבֶּה֙ כָּמֹ֔הוּ וְאַחֲרָ֖יו לֹ֥א יִֽהְיֶה־כֵּֽן׃
+TOK: 0:וַיַּ֣עַל 1:הָֽאַרְבֶּ֗ה 2:עַ֚ל 3:כָּל־ 4:אֶ֣רֶץ 5:מִצְרַ֔יִם 6:וַיָּ֕נַח 7:בְּכֹ֖ל 8:גְּב֣וּל 9:מִצְרָ֑יִם 10:כָּבֵ֣ד 11:מְאֹ֔ד 12:לְ֠פָנָיו 13:לֹא־ 14:הָ֨יָה 15:כֵ֤ן 16:אַרְבֶּה֙ 17:כָּמֹ֔הוּ 18:וְאַחֲרָ֖יו 19:לֹ֥א 20:יִֽהְיֶה־ 21:כֵּֽן׃
+EN: The locusts#0 swarmed across the#0 land and#0 settled over the#1 entire territory of Egypt. Never before had there#0 been so many locusts#1, and#1 never again will there#1 be.
+g 0 = swarmed
+g 1 = The locusts
+g 2 = across
+g 4 = the#0 land
+g 6 = and#0 settled
+g 7 = over + entire
+g 8 = the#1 + territory
+g 9 = of Egypt
+g 10 11 = many
+g 12 = before
+g 13 = Never
+g 14 = had there been
+g 15 = so
+g 16 = locusts#1
+g 18 = and#1 + again
+g 19 = never
+g 20 = will there be
+s 3 = The BSB leaves the first “all” implicit.
+s 5 = The BSB names Egypt once, after “territory”.
+s 17 = The BSB incorporates the comparison “like it” in “so many locusts”.
+s 21 = The BSB leaves the repeated “so” implicit.
+
+@ 10:15
+HE: וַיְכַ֞ס אֶת־עֵ֣ין כָּל־הָאָרֶץ֮ וַתֶּחְשַׁ֣ךְ הָאָרֶץ֒ וַיֹּ֜אכַל אֶת־כָּל־עֵ֣שֶׂב הָאָ֗רֶץ וְאֵת֙ כָּל־פְּרִ֣י הָעֵ֔ץ אֲשֶׁ֥ר הוֹתִ֖יר הַבָּרָ֑ד וְלֹא־נוֹתַ֨ר כָּל־יֶ֧רֶק בָּעֵ֛ץ וּבְעֵ֥שֶׂב הַשָּׂדֶ֖ה בְּכָל־אֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וַיְכַ֞ס 1:אֶת־ 2:עֵ֣ין 3:כָּל־ 4:הָאָרֶץ֮ 5:וַתֶּחְשַׁ֣ךְ 6:הָאָרֶץ֒ 7:וַיֹּ֜אכַל 8:אֶת־ 9:כָּל־ 10:עֵ֣שֶׂב 11:הָאָ֗רֶץ 12:וְאֵת֙ 13:כָּל־ 14:פְּרִ֣י 15:הָעֵ֔ץ 16:אֲשֶׁ֥ר 17:הוֹתִ֖יר 18:הַבָּרָ֑ד 19:וְלֹא־ 20:נוֹתַ֨ר 21:כָּל־ 22:יֶ֧רֶק 23:בָּעֵ֛ץ 24:וּבְעֵ֥שֶׂב 25:הַשָּׂדֶ֖ה 26:בְּכָל־ 27:אֶ֥רֶץ 28:מִצְרָֽיִם׃
+EN: They covered the#0 face of#0 all#0 the#1 land#0 until it was#0 black, and#0 they consumed all#1 the#2 plants on#0 the#3 ground and#1 all#2 the#4 fruit on#1 the#5 trees that the#6 hail had left#0 behind. Nothing green was#1 left#1 on#2 any tree or plant in all#3 the#7 land#1 of#1 Egypt.
+g 0 = They covered
+g 2 = the#0 face
+g 3 = of#0 all
+g 4 = the#1 land
+g 5 = until + was#0 black
+g 6 = it // The BSB uses a pronoun for the repeated “land”.
+g 7 = and#0 they consumed
+g 9 = all#1
+g 10 = the#2 plants
+g 11 = on#0 the ground
+g 12 = and#1
+g 13 = all#2
+g 14 = the#4 fruit
+g 15 = on#1 the trees
+g 16 = that
+g 17 = had left behind
+g 18 = the#6 hail
+g 19 21 = Nothing
+g 20 = was#1 left
+g 22 = green
+g 23 = on#2 any tree
+g 24 = or plant
+g 26 = in all
+g 27 = the#7 land
+g 28 = of#1 Egypt
+s 1 8 = The object marker has no English counterpart.
+s 25 = The BSB does not repeat “of the field” after “plant”.
+
+@ 10:16
+HE: וַיְמַהֵ֣ר פַּרְעֹ֔ה לִקְרֹ֖א לְמֹשֶׁ֣ה וּֽלְאַהֲרֹ֑ן וַיֹּ֗אמֶר חָטָ֛אתִי לַיהוָ֥ה אֱלֹֽהֵיכֶ֖ם וְלָכֶֽם׃
+TOK: 0:וַיְמַהֵ֣ר 1:פַּרְעֹ֔ה 2:לִקְרֹ֖א 3:לְמֹשֶׁ֣ה 4:וּֽלְאַהֲרֹ֑ן 5:וַיֹּ֗אמֶר 6:חָטָ֛אתִי 7:לַיהוָ֥ה 8:אֱלֹֽהֵיכֶ֖ם 9:וְלָכֶֽם׃
+EN: Pharaoh quickly summoned Moses and#0 Aaron and#1 said, “I have sinned against#0 the LORD your God and#2 against#1 you.
+g 0 = quickly
+g 1 = Pharaoh
+g 2 = summoned
+g 3 = Moses
+g 4 = and#0 Aaron
+g 5 = and#1 said
+g 6 = I have sinned
+g 7 = against#0 the LORD
+g 8 = your God
+g 9 = and#2 against you
+
+@ 10:17
+HE: וְעַתָּ֗ה שָׂ֣א נָ֤א חַטָּאתִי֙ אַ֣ךְ הַפַּ֔עַם וְהַעְתִּ֖ירוּ לַיהוָ֣ה אֱלֹהֵיכֶ֑ם וְיָסֵר֙ מֵֽעָלַ֔י רַ֖ק אֶת־הַמָּ֥וֶת הַזֶּֽה׃
+TOK: 0:וְעַתָּ֗ה 1:שָׂ֣א 2:נָ֤א 3:חַטָּאתִי֙ 4:אַ֣ךְ 5:הַפַּ֔עַם 6:וְהַעְתִּ֖ירוּ 7:לַיהוָ֣ה 8:אֱלֹהֵיכֶ֑ם 9:וְיָסֵר֙ 10:מֵֽעָלַ֔י 11:רַ֖ק 12:אֶת־ 13:הַמָּ֥וֶת 14:הַזֶּֽה׃
+EN: Now please forgive my sin once more and appeal to the LORD your God, that He may remove this death from me.”
+g 0 = Now
+g 1 = forgive
+g 2 = please
+g 3 = my sin
+g 4 5 = once more
+g 6 = and appeal
+g 7 = to the LORD
+g 8 = your God
+g 9 = that He may remove
+g 10 = from me
+g 13 = death
+g 14 = this
+s 11 = The BSB leaves רַק “only” implicit in the request.
+s 12 = The object marker has no English counterpart.
+
+@ 10:18
+HE: וַיֵּצֵ֖א מֵעִ֣ם פַּרְעֹ֑ה וַיֶּעְתַּ֖ר אֶל־יְהוָֽה׃
+TOK: 0:וַיֵּצֵ֖א 1:מֵעִ֣ם 2:פַּרְעֹ֑ה 3:וַיֶּעְתַּ֖ר 4:אֶל־ 5:יְהוָֽה׃
+EN: So Moses left Pharaoh’s presence and appealed to the LORD.
+g 0 = So + left
+g 1 = presence // The BSB expresses “from the presence of” with the verb and a noun.
+g 2 = Pharaoh’s
+g 3 = and appealed
+g 4 = to
+g 5 = the LORD
+t Moses = The BSB identifies the subject where the Hebrew has only a verb ending.
+
+@ 10:19
+HE: וַיַּהֲפֹ֨ךְ יְהוָ֤ה רֽוּחַ־יָם֙ חָזָ֣ק מְאֹ֔ד וַיִּשָּׂא֙ אֶת־הָ֣אַרְבֶּ֔ה וַיִּתְקָעֵ֖הוּ יָ֣מָּה סּ֑וּף לֹ֤א נִשְׁאַר֙ אַרְבֶּ֣ה אֶחָ֔ד בְּכֹ֖ל גְּב֥וּל מִצְרָֽיִם׃
+TOK: 0:וַיַּהֲפֹ֨ךְ 1:יְהוָ֤ה 2:רֽוּחַ־ 3:יָם֙ 4:חָזָ֣ק 5:מְאֹ֔ד 6:וַיִּשָּׂא֙ 7:אֶת־ 8:הָ֣אַרְבֶּ֔ה 9:וַיִּתְקָעֵ֖הוּ 10:יָ֣מָּה 11:סּ֑וּף 12:לֹ֤א 13:נִשְׁאַר֙ 14:אַרְבֶּ֣ה 15:אֶחָ֔ד 16:בְּכֹ֖ל 17:גְּב֥וּל 18:מִצְרָֽיִם׃
+EN: And the#0 LORD changed the#1 wind#0 to a#0 very strong west wind#1 that carried off the#2 locusts and blew them into the#3 Red Sea. Not a#1 single locust remained anywhere in Egypt.
+g 0 = And + changed
+g 1 = the#0 LORD
+g 2 = the#1 wind + to + wind#1 // The BSB states “wind” twice and attaches the result preposition to the second mention.
+g 3 = west
+g 4 = a#0 + strong
+g 5 = very
+g 6 = that carried off
+g 8 = the#2 locusts
+g 9 = and blew them
+g 10 = into the + Sea
+g 11 = Red
+g 12 = Not
+g 13 = remained
+g 14 = locust
+g 15 = a#1 single
+g 16 = anywhere + in
+g 18 = Egypt
+s 7 = The object marker has no English counterpart.
+s 17 = The BSB leaves “territory” implicit in “anywhere in Egypt”.
+
+@ 10:20
+HE: וַיְחַזֵּ֥ק יְהוָ֖ה אֶת־לֵ֣ב פַּרְעֹ֑ה וְלֹ֥א שִׁלַּ֖ח אֶת־בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיְחַזֵּ֥ק 1:יְהוָ֖ה 2:אֶת־ 3:לֵ֣ב 4:פַּרְעֹ֑ה 5:וְלֹ֥א 6:שִׁלַּ֖ח 7:אֶת־ 8:בְּנֵ֥י 9:יִשְׂרָאֵֽל׃
+EN: But the#0 LORD hardened Pharaoh’s heart, and he would not let the#1 Israelites go.
+g 0 = But + hardened
+g 1 = the#0 LORD
+g 3 = heart
+g 4 = Pharaoh’s
+g 5 = and + not
+g 6 = he would + let + go
+g 8 9 = the#1 Israelites
+s 2 7 = The object marker has no English counterpart.
+
+@ 10:21
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה נְטֵ֤ה יָֽדְךָ֙ עַל־הַשָּׁמַ֔יִם וִ֥יהִי חֹ֖שֶׁךְ עַל־אֶ֣רֶץ מִצְרָ֑יִם וְיָמֵ֖שׁ חֹֽשֶׁךְ׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:נְטֵ֤ה 5:יָֽדְךָ֙ 6:עַל־ 7:הַשָּׁמַ֔יִם 8:וִ֥יהִי 9:חֹ֖שֶׁךְ 10:עַל־ 11:אֶ֣רֶץ 12:מִצְרָ֑יִם 13:וְיָמֵ֖שׁ 14:חֹֽשֶׁךְ׃
+EN: Then the#0 LORD said to Moses, “Stretch out your hand toward heaven, so that darkness#0 may spread over the#1 land of Egypt—a palpable darkness#1.”
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Moses
+g 4 = Stretch out
+g 5 = your hand
+g 6 = toward
+g 7 = heaven
+g 8 = so that + may spread
+g 9 = darkness#0
+g 10 = over
+g 11 = the#1 land
+g 12 = of Egypt
+g 13 = a palpable
+g 14 = darkness#1
+
+@ 10:22
+HE: וַיֵּ֥ט מֹשֶׁ֛ה אֶת־יָד֖וֹ עַל־הַשָּׁמָ֑יִם וַיְהִ֧י חֹֽשֶׁךְ־אֲפֵלָ֛ה בְּכָל־אֶ֥רֶץ מִצְרַ֖יִם שְׁלֹ֥שֶׁת יָמִֽים׃
+TOK: 0:וַיֵּ֥ט 1:מֹשֶׁ֛ה 2:אֶת־ 3:יָד֖וֹ 4:עַל־ 5:הַשָּׁמָ֑יִם 6:וַיְהִ֧י 7:חֹֽשֶׁךְ־ 8:אֲפֵלָ֛ה 9:בְּכָל־ 10:אֶ֥רֶץ 11:מִצְרַ֖יִם 12:שְׁלֹ֥שֶׁת 13:יָמִֽים׃
+EN: So Moses stretched out his hand toward heaven, and total darkness covered all the land of Egypt for three days.
+g 0 = So + stretched out
+g 1 = Moses
+g 3 = his hand
+g 4 = toward
+g 5 = heaven
+g 6 = and + covered
+g 7 = darkness
+g 8 = total
+g 9 = all
+g 10 = the land
+g 11 = of Egypt
+g 12 = three
+g 13 = for + days
+s 2 = The object marker has no English counterpart.
+
+@ 10:23
+HE: לֹֽא־רָא֞וּ אִ֣ישׁ אֶת־אָחִ֗יו וְלֹא־קָ֛מוּ אִ֥ישׁ מִתַּחְתָּ֖יו שְׁלֹ֣שֶׁת יָמִ֑ים וּֽלְכָל־בְּנֵ֧י יִשְׂרָאֵ֛ל הָ֥יָה א֖וֹר בְּמוֹשְׁבֹתָֽם׃
+TOK: 0:לֹֽא־ 1:רָא֞וּ 2:אִ֣ישׁ 3:אֶת־ 4:אָחִ֗יו 5:וְלֹא־ 6:קָ֛מוּ 7:אִ֥ישׁ 8:מִתַּחְתָּ֖יו 9:שְׁלֹ֣שֶׁת 10:יָמִ֑ים 11:וּֽלְכָל־ 12:בְּנֵ֧י 13:יִשְׂרָאֵ֛ל 14:הָ֥יָה 15:א֖וֹר 16:בְּמוֹשְׁבֹתָֽם׃
+EN: No one#0 could see anyone else, and for three days no one#1 left his place. Yet all the Israelites had light in their dwellings.
+g 0 = No
+g 1 = could see
+g 2 = one#0
+g 4 = anyone else
+g 5 = and + no
+g 6 = left
+g 7 = one#1
+g 8 = his place
+g 9 = three
+g 10 = for + days
+g 11 = Yet all
+g 12 13 = the Israelites
+g 14 = had
+g 15 = light
+g 16 = in their dwellings
+s 3 = The object marker has no English counterpart.
+
+@ 10:24
+HE: וַיִּקְרָ֨א פַרְעֹ֜ה אֶל־מֹשֶׁ֗ה וַיֹּ֙אמֶר֙ לְכוּ֙ עִבְד֣וּ אֶת־יְהוָ֔ה רַ֛ק צֹאנְכֶ֥ם וּבְקַרְכֶ֖ם יֻצָּ֑ג גַּֽם־טַפְּכֶ֖ם יֵלֵ֥ך עִמָּכֶֽם׃
+TOK: 0:וַיִּקְרָ֨א 1:פַרְעֹ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:וַיֹּ֙אמֶר֙ 5:לְכוּ֙ 6:עִבְד֣וּ 7:אֶת־ 8:יְהוָ֔ה 9:רַ֛ק 10:צֹאנְכֶ֥ם 11:וּבְקַרְכֶ֖ם 12:יֻצָּ֑ג 13:גַּֽם־ 14:טַפְּכֶ֖ם 15:יֵלֵ֥ך 16:עִמָּכֶֽם׃
+EN: Then Pharaoh summoned Moses and#0 said, “Go, worship the LORD. Even your#0 little ones may go with you; only your#1 flocks and#1 herds must stay behind.”
+g 0 = Then + summoned
+g 1 = Pharaoh
+g 3 = Moses
+g 4 = and#0 said
+g 5 = Go
+g 6 = worship
+g 8 = the LORD
+g 9 = only
+g 10 = your#1 flocks
+g 11 = and#1 herds
+g 12 = must stay behind
+g 13 = Even
+g 14 = your#0 little ones
+g 15 = may go
+g 16 = with you
+s 2 = The directional preposition is implicit in the BSB’s “summoned”.
+s 7 = The object marker has no English counterpart.
+
+@ 10:25
+HE: וַיֹּ֣אמֶר מֹשֶׁ֔ה גַּם־אַתָּ֛ה תִּתֵּ֥ן בְּיָדֵ֖נוּ זְבָחִ֣ים וְעֹל֑וֹת וְעָשִׂ֖ינוּ לַיהוָ֥ה אֱלֹהֵֽינוּ׃
+TOK: 0:וַיֹּ֣אמֶר 1:מֹשֶׁ֔ה 2:גַּם־ 3:אַתָּ֛ה 4:תִּתֵּ֥ן 5:בְּיָדֵ֖נוּ 6:זְבָחִ֣ים 7:וְעֹל֑וֹת 8:וְעָשִׂ֖ינוּ 9:לַיהוָ֥ה 10:אֱלֹהֵֽינוּ׃
+EN: But Moses replied, “You must also provide us with sacrifices and burnt offerings to#0 present to#1 the LORD our God.
+g 0 = But + replied
+g 1 = Moses
+g 2 = also
+g 3 = You
+g 4 = must + provide + with
+g 5 = us // The suffix of “into our hands” becomes the recipient of “provide”.
+g 6 = sacrifices
+g 7 = and burnt offerings
+g 8 = to#0 present
+g 9 = to#1 the LORD
+g 10 = our God
+
+@ 10:26
+HE: וְגַם־מִקְנֵ֜נוּ יֵלֵ֣ךְ עִמָּ֗נוּ לֹ֤א תִשָּׁאֵר֙ פַּרְסָ֔ה כִּ֚י מִמֶּ֣נּוּ נִקַּ֔ח לַעֲבֹ֖ד אֶת־יְהוָ֣ה אֱלֹהֵ֑ינוּ וַאֲנַ֣חְנוּ לֹֽא־נֵדַ֗ע מַֽה־נַּעֲבֹד֙ אֶת־יְהוָ֔ה עַד־בֹּאֵ֖נוּ שָֽׁמָּה׃
+TOK: 0:וְגַם־ 1:מִקְנֵ֜נוּ 2:יֵלֵ֣ךְ 3:עִמָּ֗נוּ 4:לֹ֤א 5:תִשָּׁאֵר֙ 6:פַּרְסָ֔ה 7:כִּ֚י 8:מִמֶּ֣נּוּ 9:נִקַּ֔ח 10:לַעֲבֹ֖ד 11:אֶת־ 12:יְהוָ֣ה 13:אֱלֹהֵ֑ינוּ 14:וַאֲנַ֣חְנוּ 15:לֹֽא־ 16:נֵדַ֗ע 17:מַֽה־ 18:נַּעֲבֹד֙ 19:אֶת־ 20:יְהוָ֔ה 21:עַד־ 22:בֹּאֵ֖נוּ 23:שָֽׁמָּה׃
+EN: Even our#0 livestock must go with us; not#0 a hoof will#0 be left behind, for we#0 will#1 need some of them to#0 worship#0 the#0 LORD#0 our#1 God, and we#1 will#2 not#1 know how we#2 are to#1 worship#1 the#1 LORD#1 until we#3 arrive.”
+g 0 = Even
+g 1 = our#0 livestock
+g 2 = must go
+g 3 = with us
+g 4 = not#0
+g 5 = will#0 be left behind
+g 6 = a hoof
+g 7 = for
+g 8 = some of them
+g 9 = we#0 will need
+g 10 = to#0 worship
+g 12 = the#0 LORD
+g 13 = our#1 God
+g 14 = and we
+g 15 = not#1
+g 16 = will#2 + know
+g 17 = how
+g 18 = we#2 are to worship
+g 20 = the#1 LORD
+g 21 = until
+g 22 = we#3 arrive
+s 11 19 = The object marker has no English counterpart.
+s 23 = The arrival verb leaves the directional adverb “there” implicit.
+
+@ 10:27
+HE: וַיְחַזֵּ֥ק יְהוָ֖ה אֶת־לֵ֣ב פַּרְעֹ֑ה וְלֹ֥א אָבָ֖ה לְשַׁלְּחָֽם׃
+TOK: 0:וַיְחַזֵּ֥ק 1:יְהוָ֖ה 2:אֶת־ 3:לֵ֣ב 4:פַּרְעֹ֑ה 5:וְלֹ֥א 6:אָבָ֖ה 7:לְשַׁלְּחָֽם׃
+EN: But the LORD hardened Pharaoh’s heart, and he was unwilling to let them go.
+g 0 = But + hardened
+g 1 = the LORD
+g 3 = heart
+g 4 = Pharaoh’s
+g 5 6 = and he was unwilling // The BSB renders the negative and the verb of willingness with one predicate.
+g 7 = to let them go
+s 2 = The object marker has no English counterpart.
+
+@ 10:28
+HE: וַיֹּֽאמֶר־ל֥וֹ פַרְעֹ֖ה לֵ֣ךְ מֵעָלָ֑י הִשָּׁ֣מֶר לְךָ֗ אֶל־תֹּ֙סֶף֙ רְא֣וֹת פָּנַ֔י כִּ֗י בְּי֛וֹם רְאֹתְךָ֥ פָנַ֖י תָּמֽוּת׃
+TOK: 0:וַיֹּֽאמֶר־ 1:ל֥וֹ 2:פַרְעֹ֖ה 3:לֵ֣ךְ 4:מֵעָלָ֑י 5:הִשָּׁ֣מֶר 6:לְךָ֗ 7:אֶל־ 8:תֹּ֙סֶף֙ 9:רְא֣וֹת 10:פָּנַ֔י 11:כִּ֗י 12:בְּי֛וֹם 13:רְאֹתְךָ֥ 14:פָנַ֖י 15:תָּמֽוּת׃
+EN: “Depart from me!” Pharaoh said to Moses. “Make sure you#0 never see#0 my#0 face#0 again, for on the day you#1 see#1 my#1 face#1, you#2 will die.”
+g 0 = said
+g 1 = to
+g 2 = Pharaoh
+g 3 = Depart
+g 4 = from me
+g 5 = Make sure
+g 6 = you#0
+g 7 = never
+g 8 = again
+g 9 = see#0
+g 10 = my#0 face
+g 11 = for
+g 12 = on the day
+g 13 = you#1 see
+g 14 = my#1 face
+g 15 = you#2 will die
+t Moses = The BSB names the referent of the suffix on “to him”.
+
+@ 10:29
+HE: וַיֹּ֥אמֶר מֹשֶׁ֖ה כֵּ֣ן דִּבַּ֑רְתָּ לֹא־אֹסִ֥ף ע֖וֹד רְא֥וֹת פָּנֶֽיךָ׃
+TOK: 0:וַיֹּ֥אמֶר 1:מֹשֶׁ֖ה 2:כֵּ֣ן 3:דִּבַּ֑רְתָּ 4:לֹא־ 5:אֹסִ֥ף 6:ע֖וֹד 7:רְא֥וֹת 8:פָּנֶֽיךָ׃
+EN: “As you say,” Moses replied, “I will never see your face again.”
+g 0 = replied
+g 1 = Moses
+g 2 = As
+g 3 = you say
+g 4 = never
+g 5 = I will + again
+g 7 = see
+g 8 = your face
+s 6 = The BSB states the repeated sense “again” once.

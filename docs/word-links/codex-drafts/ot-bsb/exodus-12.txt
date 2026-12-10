@@ -1,0 +1,1005 @@
+# Old Testament BSB review: Exodus 12
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 12:1
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֣ה וְאֶֽל־אַהֲרֹ֔ן בְּאֶ֥רֶץ מִצְרַ֖יִם לֵאמֹֽר׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֣ה 4:וְאֶֽל־ 5:אַהֲרֹ֔ן 6:בְּאֶ֥רֶץ 7:מִצְרַ֖יִם 8:לֵאמֹֽר׃
+EN: Now the#0 LORD said to Moses and Aaron in the#1 land of Egypt,
+g 0 = Now + said
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Moses
+g 4 = and
+g 5 = Aaron
+g 6 = in the land
+g 7 = of Egypt
+s 8 = לֵאמֹר (saying) introduces the quotation in the next verse without a separate English word.
+
+@ 12:2
+HE: הַחֹ֧דֶשׁ הַזֶּ֛ה לָכֶ֖ם רֹ֣אשׁ חֳדָשִׁ֑ים רִאשׁ֥וֹן הוּא֙ לָכֶ֔ם לְחָדְשֵׁ֖י הַשָּׁנָֽה׃
+TOK: 0:הַחֹ֧דֶשׁ 1:הַזֶּ֛ה 2:לָכֶ֖ם 3:רֹ֣אשׁ 4:חֳדָשִׁ֑ים 5:רִאשׁ֥וֹן 6:הוּא֙ 7:לָכֶ֔ם 8:לְחָדְשֵׁ֖י 9:הַשָּׁנָֽה׃
+EN: “This month#0 is the#0 beginning of#0 months for you; it shall be the#1 first month#1 of#1 your year.
+g 0 = month#0
+g 1 = This
+g 2 = for you
+g 3 = the#0 beginning
+g 4 = of#0 months
+g 5 = the#1 first
+g 6 = it
+g 7 = your
+g 8 = month#1
+g 9 = of#1 + year
+t is = Supplied copula in the first verbless clause.
+t shall be = Supplied copula after the printed pronoun הוּא.
+
+@ 12:3
+HE: דַּבְּר֗וּ אֶֽל־כָּל־עֲדַ֤ת יִשְׂרָאֵל֙ לֵאמֹ֔ר בֶּעָשֹׂ֖ר לַחֹ֣דֶשׁ הַזֶּ֑ה וְיִקְח֣וּ לָהֶ֗ם אִ֛ישׁ שֶׂ֥ה לְבֵית־אָבֹ֖ת שֶׂ֥ה לַבָּֽיִת׃
+TOK: 0:דַּבְּר֗וּ 1:אֶֽל־ 2:כָּל־ 3:עֲדַ֤ת 4:יִשְׂרָאֵל֙ 5:לֵאמֹ֔ר 6:בֶּעָשֹׂ֖ר 7:לַחֹ֣דֶשׁ 8:הַזֶּ֑ה 9:וְיִקְח֣וּ 10:לָהֶ֗ם 11:אִ֛ישׁ 12:שֶׂ֥ה 13:לְבֵית־ 14:אָבֹ֖ת 15:שֶׂ֥ה 16:לַבָּֽיִת׃
+EN: Tell the#0 whole congregation of#0 Israel that on the#1 tenth day of#1 this month each man must select a lamb for his family, one per household.
+g 0 1 = Tell
+g 2 = the#0 whole
+g 3 = congregation
+g 4 = of#0 Israel
+g 5 = that
+g 6 = on the tenth
+g 7 = of#1 + month
+g 8 = this
+g 9 = must select
+g 11 = each man
+g 12 = a lamb
+g 13 14 = for + family // לְבֵית־אָבֹת (for a father's house) is rendered as the family.
+g 15 = one
+g 16 = per household
+s 10 = The reflexive לָהֶם (for themselves) has no separate English word.
+t day = Supplied noun; the Hebrew date states only the ordinal.
+t his = Supplied possessive; לְבֵית־אָבֹת has no pronominal suffix.
+
+@ 12:4
+HE: וְאִם־יִמְעַ֣ט הַבַּיִת֮ מִהְיֹ֣ת מִשֶּׂה֒ וְלָקַ֣ח ה֗וּא וּשְׁכֵנ֛וֹ הַקָּרֹ֥ב אֶל־בֵּית֖וֹ בְּמִכְסַ֣ת נְפָשֹׁ֑ת אִ֚ישׁ לְפִ֣י אָכְל֔וֹ תָּכֹ֖סּוּ עַל־הַשֶּֽׂה׃
+TOK: 0:וְאִם־ 1:יִמְעַ֣ט 2:הַבַּיִת֮ 3:מִהְיֹ֣ת 4:מִשֶּׂה֒ 5:וְלָקַ֣ח 6:ה֗וּא 7:וּשְׁכֵנ֛וֹ 8:הַקָּרֹ֥ב 9:אֶל־ 10:בֵּית֖וֹ 11:בְּמִכְסַ֣ת 12:נְפָשֹׁ֑ת 13:אִ֚ישׁ 14:לְפִ֣י 15:אָכְל֔וֹ 16:תָּכֹ֖סּוּ 17:עַל־ 18:הַשֶּֽׂה׃
+EN: If the#0 household is too small for a whole lamb#0, they are to share with the#1 nearest neighbor based on the#2 number of people, and apportion the#3 lamb#1 accordingly.
+g 0 = If
+g 1 = is too small
+g 2 = the#0 household
+g 4 = for a + lamb#0
+g 5 = are to share
+g 6 = they
+g 7 = with + neighbor
+g 8 = the#1 nearest
+g 11 = based on the number
+g 12 = of people
+g 13 14 15 = accordingly // The BSB compresses “each person according to his eating”.
+g 16 = apportion
+g 18 = the#3 lamb
+s 3 = מִהְיֹת (from being) is implicit in “is too small for”.
+s 9 10 = אֶל־בֵּיתוֹ (to his house) is implicit in “nearest neighbor”.
+s 17 = עַל has no separate counterpart with the direct object of “apportion”.
+t whole = Supplied specification because the Hebrew says only “a lamb”.
+t and = Supplied connective before תָּכֹסּוּ, which has no waw.
+
+@ 12:5
+HE: שֶׂ֥ה תָמִ֛ים זָכָ֥ר בֶּן־שָׁנָ֖ה יִהְיֶ֣ה לָכֶ֑ם מִן־הַכְּבָשִׂ֥ים וּמִן־הָעִזִּ֖ים תִּקָּֽחוּ׃
+TOK: 0:שֶׂ֥ה 1:תָמִ֛ים 2:זָכָ֥ר 3:בֶּן־ 4:שָׁנָ֖ה 5:יִהְיֶ֣ה 6:לָכֶ֑ם 7:מִן־ 8:הַכְּבָשִׂ֥ים 9:וּמִן־ 10:הָעִזִּ֖ים 11:תִּקָּֽחוּ׃
+EN: Your lamb must be an unblemished year-old male, and you may take it from the#0 sheep or the#1 goats.
+g 0 = lamb
+g 1 = an unblemished
+g 2 = male
+g 3 4 = year-old // בֶּן־שָׁנָה (son of a year) gives the age.
+g 5 = must be
+g 6 = Your
+g 7 = from
+g 8 = the#0 sheep
+g 9 = or
+g 10 = the#1 goats
+g 11 = you may take
+t and = Supplied connective; תִּקָּחוּ has no waw.
+t it = Supplied object; תִּקָּחוּ has no object suffix.
+
+@ 12:6
+HE: וְהָיָ֤ה לָכֶם֙ לְמִשְׁמֶ֔רֶת עַ֣ד אַרְבָּעָ֥ה עָשָׂ֛ר י֖וֹם לַחֹ֣דֶשׁ הַזֶּ֑ה וְשָׁחֲט֣וּ אֹת֗וֹ כֹּ֛ל קְהַ֥ל עֲדַֽת־יִשְׂרָאֵ֖ל בֵּ֥ין הָעַרְבָּֽיִם׃
+TOK: 0:וְהָיָ֤ה 1:לָכֶם֙ 2:לְמִשְׁמֶ֔רֶת 3:עַ֣ד 4:אַרְבָּעָ֥ה 5:עָשָׂ֛ר 6:י֖וֹם 7:לַחֹ֣דֶשׁ 8:הַזֶּ֑ה 9:וְשָׁחֲט֣וּ 10:אֹת֗וֹ 11:כֹּ֛ל 12:קְהַ֥ל 13:עֲדַֽת־ 14:יִשְׂרָאֵ֖ל 15:בֵּ֥ין 16:הָעַרְבָּֽיִם׃
+EN: You must keep it until the#0 fourteenth day of#0 the#1 month, when the#2 whole assembly of#1 the#3 congregation of#2 Israel will slaughter the#4 animals at twilight.
+g 0 = must + it // The Hebrew verb's subject becomes the object of “keep”.
+g 1 = You
+g 2 = keep
+g 3 = until
+g 4 5 = the#0 fourteenth
+g 6 = day
+g 7 = of#0 the month
+g 9 = when + will slaughter
+g 10 = the#4 animals // BSB names the animals for the object pronoun אֹתוֹ.
+g 11 = the#2 whole
+g 12 = assembly
+g 13 = of#1 the congregation
+g 14 = of#2 Israel
+g 15 16 = at twilight // The Hebrew says “between the evenings”.
+s 8 = BSB gives הַזֶּה (this) no separate word in “the month”.
+
+@ 12:7
+HE: וְלָֽקְחוּ֙ מִן־הַדָּ֔ם וְנָ֥תְנ֛וּ עַל־שְׁתֵּ֥י הַמְּזוּזֹ֖ת וְעַל־הַמַּשְׁק֑וֹף עַ֚ל הַבָּ֣תִּ֔ים אֲשֶׁר־יֹאכְל֥וּ אֹת֖וֹ בָּהֶֽם׃
+TOK: 0:וְלָֽקְחוּ֙ 1:מִן־ 2:הַדָּ֔ם 3:וְנָ֥תְנ֛וּ 4:עַל־ 5:שְׁתֵּ֥י 6:הַמְּזוּזֹ֖ת 7:וְעַל־ 8:הַמַּשְׁק֑וֹף 9:עַ֚ל 10:הַבָּ֣תִּ֔ים 11:אֲשֶׁר־ 12:יֹאכְל֥וּ 13:אֹת֖וֹ 14:בָּהֶֽם׃
+EN: They are to take some of#0 the#0 blood and#0 put it on the#1 sides and#1 tops of#1 the#2 doorframes of#2 the#3 houses where they eat the#4 lambs.
+g 0 = They are to take
+g 1 = some of
+g 2 = the#0 blood
+g 3 = and#0 put
+g 4 = on
+g 5 6 = the#1 sides
+g 7 = and#1
+g 8 = tops of the doorframes
+g 9 = of#2
+g 10 = the#3 houses
+g 11 14 = where // אֲשֶׁר with בָּהֶם (in them) introduces the clause of place.
+g 12 = they eat
+g 13 = the#4 lambs // BSB names the lambs for the object pronoun אֹתוֹ.
+t it = Supplied object; וְנָתְנוּ has no object suffix.
+
+@ 12:8
+HE: וְאָכְל֥וּ אֶת־הַבָּשָׂ֖ר בַּלַּ֣יְלָה הַזֶּ֑ה צְלִי־אֵ֣שׁ וּמַצּ֔וֹת עַל־מְרֹרִ֖ים יֹאכְלֻֽהוּ׃
+TOK: 0:וְאָכְל֥וּ 1:אֶת־ 2:הַבָּשָׂ֖ר 3:בַּלַּ֣יְלָה 4:הַזֶּ֑ה 5:צְלִי־ 6:אֵ֣שׁ 7:וּמַצּ֔וֹת 8:עַל־ 9:מְרֹרִ֖ים 10:יֹאכְלֻֽהוּ׃
+EN: They are to eat the#0 meat that night, roasted over the#1 fire, along with unleavened bread and bitter herbs.
+g 0 = They are to eat
+g 2 = the#0 meat
+g 3 = night
+g 4 = that
+g 5 = roasted
+g 6 = over the fire
+g 7 = along with unleavened bread
+g 8 = and // The preposition עַל (with) adds the bitter herbs to the list.
+g 9 = bitter herbs
+s 1 = The object marker has no English counterpart.
+s 10 = יֹאכְלֻהוּ (they shall eat it) repeats the action BSB gives once at the start.
+
+@ 12:9
+HE: אַל־תֹּאכְל֤וּ מִמֶּ֙נּוּ֙ נָ֔א וּבָשֵׁ֥ל מְבֻשָּׁ֖ל בַּמָּ֑יִם כִּ֣י אִם־צְלִי־אֵ֔שׁ רֹאשׁ֥וֹ עַל־כְּרָעָ֖יו וְעַל־קִרְבּֽוֹ׃
+TOK: 0:אַל־ 1:תֹּאכְל֤וּ 2:מִמֶּ֙נּוּ֙ 3:נָ֔א 4:וּבָשֵׁ֥ל 5:מְבֻשָּׁ֖ל 6:בַּמָּ֑יִם 7:כִּ֣י 8:אִם־ 9:צְלִי־ 10:אֵ֔שׁ 11:רֹאשׁ֥וֹ 12:עַל־ 13:כְּרָעָ֖יו 14:וְעַל־ 15:קִרְבּֽוֹ׃
+EN: Do not eat any of the#0 meat raw or cooked in boiling water, but only roasted over the#1 fire—its head and#0 legs and#1 inner parts.
+g 0 = Do not
+g 1 = eat
+g 2 = any of
+g 3 = raw
+g 4 5 = or cooked + boiling // The infinitive absolute and passive participle give the cooking expression.
+g 6 = in + water
+g 7 8 = but only
+g 9 = roasted
+g 10 = over the fire
+g 11 = its head
+g 12 = and#0
+g 13 = legs
+g 14 = and#1
+g 15 = inner parts
+t the#0 meat = Supplied name for the understood meat after “any of”.
+
+@ 12:10
+HE: וְלֹא־תוֹתִ֥ירוּ מִמֶּ֖נּוּ עַד־בֹּ֑קֶר וְהַנֹּתָ֥ר מִמֶּ֛נּוּ עַד־בֹּ֖קֶר בָּאֵ֥שׁ תִּשְׂרֹֽפוּ׃
+TOK: 0:וְלֹא־ 1:תוֹתִ֥ירוּ 2:מִמֶּ֖נּוּ 3:עַד־ 4:בֹּ֑קֶר 5:וְהַנֹּתָ֥ר 6:מִמֶּ֛נּוּ 7:עַד־ 8:בֹּ֖קֶר 9:בָּאֵ֥שׁ 10:תִּשְׂרֹֽפוּ׃
+EN: Do not leave any#0 of it until morning#0; before the morning#1 you must burn up any#1 part that is left over.
+g 0 = Do not
+g 1 = leave
+g 2 = any#0 of it
+g 3 = until
+g 4 = morning#0
+g 5 = that is left over
+g 6 = any#1 part
+g 7 = before
+g 8 = the morning
+g 10 = you must burn up
+s 9 = בָּאֵשׁ (in the fire) is implicit in “burn up”.
+
+@ 12:11
+HE: וְכָכָה֮ תֹּאכְל֣וּ אֹתוֹ֒ מָתְנֵיכֶ֣ם חֲגֻרִ֔ים נַֽעֲלֵיכֶם֙ בְּרַגְלֵיכֶ֔ם וּמַקֶּלְכֶ֖ם בְּיֶדְכֶ֑ם וַאֲכַלְתֶּ֤ם אֹתוֹ֙ בְּחִפָּז֔וֹן פֶּ֥סַח ה֖וּא לַיהוָֽה׃
+TOK: 0:וְכָכָה֮ 1:תֹּאכְל֣וּ 2:אֹתוֹ֒ 3:מָתְנֵיכֶ֣ם 4:חֲגֻרִ֔ים 5:נַֽעֲלֵיכֶם֙ 6:בְּרַגְלֵיכֶ֔ם 7:וּמַקֶּלְכֶ֖ם 8:בְּיֶדְכֶ֑ם 9:וַאֲכַלְתֶּ֤ם 10:אֹתוֹ֙ 11:בְּחִפָּז֔וֹן 12:פֶּ֥סַח 13:ה֖וּא 14:לַיהוָֽה׃
+EN: This is#0 how you are#0 to#0 eat#0 it#0: You#0 must be fully dressed for travel, with your#0 sandals on your#1 feet and your#2 staff in#0 your#3 hand. You#1 are#1 to#1 eat#1 in#1 haste; it#1 is#1 the LORD’s Passover.
+g 0 = This is how
+g 1 = you are to eat
+g 2 = it#0
+g 3 4 = You#0 must be fully dressed for travel // “Your loins girded” describes readiness to travel.
+g 5 = with your sandals
+g 6 = on your feet
+g 7 = and your staff
+g 8 = in#0 your hand
+g 9 = You#1 are to eat
+g 11 = in#1 haste
+g 12 = Passover
+g 13 = it#1
+g 14 = the LORD’s
+s 10 = The second אֹתוֹ (it) is not repeated after “You are to eat”.
+t is#1 = Supplied copula after the printed pronoun הוּא.
+
+@ 12:12
+HE: וְעָבַרְתִּ֣י בְאֶֽרֶץ־מִצְרַיִם֮ בַּלַּ֣יְלָה הַזֶּה֒ וְהִכֵּיתִ֤י כָל־בְּכוֹר֙ בְּאֶ֣רֶץ מִצְרַ֔יִם מֵאָדָ֖ם וְעַד־בְּהֵמָ֑ה וּבְכָל־אֱלֹהֵ֥י מִצְרַ֛יִם אֶֽעֱשֶׂ֥ה שְׁפָטִ֖ים אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְעָבַרְתִּ֣י 1:בְאֶֽרֶץ־ 2:מִצְרַיִם֮ 3:בַּלַּ֣יְלָה 4:הַזֶּה֒ 5:וְהִכֵּיתִ֤י 6:כָל־ 7:בְּכוֹר֙ 8:בְּאֶ֣רֶץ 9:מִצְרַ֔יִם 10:מֵאָדָ֖ם 11:וְעַד־ 12:בְּהֵמָ֑ה 13:וּבְכָל־ 14:אֱלֹהֵ֥י 15:מִצְרַ֛יִם 16:אֶֽעֱשֶׂ֥ה 17:שְׁפָטִ֖ים 18:אֲנִ֥י 19:יְהוָֽה׃
+EN: On that night I#0 will#0 pass through the#0 land of#0 Egypt#0 and#0 strike down every firstborn male, both man and#1 beast, and#2 I#1 will#1 execute judgment against all the#1 gods of#1 Egypt#1. I#2 am the#2 LORD.
+g 0 = I#0 will pass
+g 1 = through the land
+g 2 = of#0 Egypt
+g 3 = On + night
+g 4 = that
+g 5 = and#0 strike down
+g 6 = every
+g 7 = firstborn male
+g 10 = both man
+g 11 = and#1
+g 12 = beast
+g 13 = and#2 + against all
+g 14 = the#1 gods
+g 15 = of#1 Egypt
+g 16 = I#1 will execute
+g 17 = judgment
+g 18 = I#2
+g 19 = the#2 LORD
+s 8 9 = BSB does not repeat “in the land of Egypt” after the firstborn.
+t am = Supplied copula after the printed pronoun אֲנִי.
+
+@ 12:13
+HE: וְהָיָה֩ הַדָּ֨ם לָכֶ֜ם לְאֹ֗ת עַ֤ל הַבָּתִּים֙ אֲשֶׁ֣ר אַתֶּ֣ם שָׁ֔ם וְרָאִ֙יתִי֙ אֶת־הַדָּ֔ם וּפָסַחְתִּ֖י עֲלֵכֶ֑ם וְלֹֽא־יִֽהְיֶ֨ה בָכֶ֥ם נֶ֙גֶף֙ לְמַשְׁחִ֔ית בְּהַכֹּתִ֖י בְּאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וְהָיָה֩ 1:הַדָּ֨ם 2:לָכֶ֜ם 3:לְאֹ֗ת 4:עַ֤ל 5:הַבָּתִּים֙ 6:אֲשֶׁ֣ר 7:אַתֶּ֣ם 8:שָׁ֔ם 9:וְרָאִ֙יתִי֙ 10:אֶת־ 11:הַדָּ֔ם 12:וּפָסַחְתִּ֖י 13:עֲלֵכֶ֑ם 14:וְלֹֽא־ 15:יִֽהְיֶ֨ה 16:בָכֶ֥ם 17:נֶ֙גֶף֙ 18:לְמַשְׁחִ֔ית 19:בְּהַכֹּתִ֖י 20:בְּאֶ֥רֶץ 21:מִצְרָֽיִם׃
+EN: The blood#0 on#0 the#0 houses where you#0 are staying will#0 distinguish them; when#0 I#0 see the#1 blood#1, I#1 will#1 pass over you#1. No plague will#2 fall on#1 you#2 to destroy you#3 when#1 I#2 strike the#2 land of Egypt.
+g 0 = will#0
+g 1 = The blood
+g 3 = distinguish // לְאֹת (for a sign) is rendered as the action of distinguishing the houses.
+g 4 = on#0
+g 5 = the#0 houses
+g 6 8 = where // אֲשֶׁר and שָׁם together locate the people.
+g 7 = you#0
+g 9 = when#0 I see
+g 11 = the#1 blood
+g 12 = I#1 will pass
+g 13 = over you
+g 14 = No
+g 15 = will#2 fall
+g 16 = on#1 you
+g 17 = plague
+g 18 = to destroy
+g 19 = when#1 I strike
+g 20 = the#2 land
+g 21 = of Egypt
+s 2 = לָכֶם (for you) has no separate counterpart in the statement about the houses.
+s 10 = The object marker has no English counterpart.
+t are staying = Supplied predicate; the Hebrew says “where you [are] there”.
+t them = Supplied reference to the houses as object of “distinguish”.
+t you#3 = Supplied object; לְמַשְׁחִית has no pronominal suffix.
+
+@ 12:14
+HE: וְהָיָה֩ הַיּ֨וֹם הַזֶּ֤ה לָכֶם֙ לְזִכָּר֔וֹן וְחַגֹּתֶ֥ם אֹת֖וֹ חַ֣ג לַֽיהוָ֑ה לְדֹרֹ֣תֵיכֶ֔ם חֻקַּ֥ת עוֹלָ֖ם תְּחָגֻּֽהוּ׃
+TOK: 0:וְהָיָה֩ 1:הַיּ֨וֹם 2:הַזֶּ֤ה 3:לָכֶם֙ 4:לְזִכָּר֔וֹן 5:וְחַגֹּתֶ֥ם 6:אֹת֖וֹ 7:חַ֣ג 8:לַֽיהוָ֑ה 9:לְדֹרֹ֣תֵיכֶ֔ם 10:חֻקַּ֥ת 11:עוֹלָ֖ם 12:תְּחָגֻּֽהוּ׃
+EN: And this day will be a#0 memorial for#0 you#0, and you#1 are to#0 celebrate it as#0 a#1 feast to#1 the#0 LORD, as#1 a#2 permanent statute for#1 the#1 generations to#2 come.
+g 0 = And + will be
+g 1 = day
+g 2 = this
+g 3 = for#0 you
+g 4 = a#0 memorial
+g 5 = and you are to celebrate
+g 6 = it
+g 7 = as#0 a feast
+g 8 = to#1 the LORD
+g 9 = for#1 the generations to come
+g 10 = as#1 a + statute
+g 11 = permanent
+s 12 = BSB states the command to celebrate once and leaves its repetition here implicit.
+
+@ 12:15
+HE: שִׁבְעַ֤ת יָמִים֙ מַצּ֣וֹת תֹּאכֵ֔לוּ אַ֚ךְ בַּיּ֣וֹם הָרִאשׁ֔וֹן תַּשְׁבִּ֥יתוּ שְּׂאֹ֖ר מִבָּתֵּיכֶ֑ם כִּ֣י׀ כָּל־אֹכֵ֣ל חָמֵ֗ץ וְנִכְרְתָ֞ה הַנֶּ֤פֶשׁ הַהִוא֙ מִיִּשְׂרָאֵ֔ל מִיּ֥וֹם הָרִאשֹׁ֖ן עַד־י֥וֹם הַשְּׁבִעִֽי׃
+TOK: 0:שִׁבְעַ֤ת 1:יָמִים֙ 2:מַצּ֣וֹת 3:תֹּאכֵ֔לוּ 4:אַ֚ךְ 5:בַּיּ֣וֹם 6:הָרִאשׁ֔וֹן 7:תַּשְׁבִּ֥יתוּ 8:שְּׂאֹ֖ר 9:מִבָּתֵּיכֶ֑ם 10:כִּ֣י׀ 11:כָּל־ 12:אֹכֵ֣ל 13:חָמֵ֗ץ 14:וְנִכְרְתָ֞ה 15:הַנֶּ֤פֶשׁ 16:הַהִוא֙ 17:מִיִּשְׂרָאֵ֔ל 18:מִיּ֥וֹם 19:הָרִאשֹׁ֖ן 20:עַד־ 21:י֥וֹם 22:הַשְּׁבִעִֽי׃
+EN: For seven days you#0 must#0 eat unleavened bread. On the#0 first#0 day#0 you#1 are to remove the#1 leaven from#0 your houses. Whoever eats anything leavened from#1 the#2 first#1 day#1 through the#3 seventh must#1 be cut off from#2 Israel.
+g 0 = seven
+g 1 = For + days
+g 2 = unleavened bread
+g 3 = you#0 must eat
+g 5 = On + day#0
+g 6 = the#0 first
+g 7 = you#1 are to remove
+g 8 = the#1 leaven
+g 9 = from#0 your houses
+g 11 = Whoever
+g 12 = eats
+g 13 = anything leavened
+g 14 = must#1 be cut off
+g 17 = from#2 Israel
+g 18 = from#1 + day#1
+g 19 = the#2 first
+g 20 = through
+g 22 = the#3 seventh
+s 4 = אַךְ has no separate word where BSB starts a new sentence.
+s 10 = BSB expresses the condition with “Whoever” and leaves כִּי implicit.
+s 15 16 = “That person” restates the subject BSB already identifies by “Whoever”.
+s 21 = BSB does not repeat “day” after “the seventh”.
+
+@ 12:16
+HE: וּבַיּ֤וֹם הָרִאשׁוֹן֙ מִקְרָא־קֹ֔דֶשׁ וּבַיּוֹם֙ הַשְּׁבִיעִ֔י מִקְרָא־קֹ֖דֶשׁ יִהְיֶ֣ה לָכֶ֑ם כָּל־מְלָאכָה֙ לֹא־יֵעָשֶׂ֣ה בָהֶ֔ם אַ֚ךְ אֲשֶׁ֣ר יֵאָכֵ֣ל לְכָל־נֶ֔פֶשׁ ה֥וּא לְבַדּ֖וֹ יֵעָשֶׂ֥ה לָכֶֽם׃
+TOK: 0:וּבַיּ֤וֹם 1:הָרִאשׁוֹן֙ 2:מִקְרָא־ 3:קֹ֔דֶשׁ 4:וּבַיּוֹם֙ 5:הַשְּׁבִיעִ֔י 6:מִקְרָא־ 7:קֹ֖דֶשׁ 8:יִהְיֶ֣ה 9:לָכֶ֑ם 10:כָּל־ 11:מְלָאכָה֙ 12:לֹא־ 13:יֵעָשֶׂ֣ה 14:בָהֶ֔ם 15:אַ֚ךְ 16:אֲשֶׁ֣ר 17:יֵאָכֵ֣ל 18:לְכָל־ 19:נֶ֔פֶשׁ 20:ה֥וּא 21:לְבַדּ֖וֹ 22:יֵעָשֶׂ֥ה 23:לָכֶֽם׃
+EN: On the#0 first day#0 you#0 are to#0 hold a sacred assembly, and another on#0 the#1 seventh day#1. You must not do#0 any work on#1 those days, except to#1 prepare the#2 meals—that is all you#1 may do#1.
+g 0 = On + day#0
+g 1 = the#0 first
+g 2 = assembly
+g 3 = a sacred
+g 4 = and + on#0 + day#1
+g 5 = the#1 seventh
+g 6 7 = another // BSB replaces the repeated “sacred assembly” with “another”.
+g 8 = are to hold
+g 9 = you#0
+g 10 = any
+g 11 = work
+g 12 = not
+g 13 = must + do#0
+g 14 = on#1 those days
+g 15 = except
+g 17 = the#2 meals
+g 20 = that
+g 21 = all
+g 22 = to#1 prepare + may do // BSB uses both preparation and the permitted action to render the final יֵעָשֶׂה.
+g 23 = you#1
+s 16 = The relative is implicit in the exception for preparing meals.
+s 18 19 = BSB leaves “for every person” implicit in “the meals”.
+t You = Supplied subject when the BSB makes the passive command active.
+t is = Supplied copula after “that”.
+
+@ 12:17
+HE: וּשְׁמַרְתֶּם֮ אֶת־הַמַּצּוֹת֒ כִּ֗י בְּעֶ֙צֶם֙ הַיּ֣וֹם הַזֶּ֔ה הוֹצֵ֥אתִי אֶת־צִבְאוֹתֵיכֶ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם וּשְׁמַרְתֶּ֞ם אֶת־הַיּ֥וֹם הַזֶּ֛ה לְדֹרֹתֵיכֶ֖ם חֻקַּ֥ת עוֹלָֽם׃
+TOK: 0:וּשְׁמַרְתֶּם֮ 1:אֶת־ 2:הַמַּצּוֹת֒ 3:כִּ֗י 4:בְּעֶ֙צֶם֙ 5:הַיּ֣וֹם 6:הַזֶּ֔ה 7:הוֹצֵ֥אתִי 8:אֶת־ 9:צִבְאוֹתֵיכֶ֖ם 10:מֵאֶ֣רֶץ 11:מִצְרָ֑יִם 12:וּשְׁמַרְתֶּ֞ם 13:אֶת־ 14:הַיּ֥וֹם 15:הַזֶּ֛ה 16:לְדֹרֹתֵיכֶ֖ם 17:חֻקַּ֥ת 18:עוֹלָֽם׃
+EN: So you are to#0 keep#0 the#0 Feast of#0 Unleavened Bread, for#0 on this#0 very day#0 I brought your divisions out of#1 the#1 land of#2 Egypt. You must keep#1 this#1 day#1 as a permanent statute for#1 the#2 generations to#1 come.
+g 0 = So you are to keep
+g 2 = the#0 Feast of Unleavened Bread
+g 3 = for#0
+g 4 = on + very
+g 5 = day#0
+g 6 = this#0
+g 7 = I brought
+g 9 = your divisions
+g 10 = out of the land
+g 11 = of#2 Egypt
+g 12 = You must keep
+g 14 = day#1
+g 15 = this#1
+g 16 = for#1 the generations to come
+g 17 = statute
+g 18 = as a permanent
+s 1 8 13 = The object markers have no English counterpart.
+
+@ 12:18
+HE: בָּרִאשֹׁ֡ן בְּאַרְבָּעָה֩ עָשָׂ֨ר י֤וֹם לַחֹ֙דֶשׁ֙ בָּעֶ֔רֶב תֹּאכְל֖וּ מַצֹּ֑ת עַ֠ד י֣וֹם הָאֶחָ֧ד וְעֶשְׂרִ֛ים לַחֹ֖דֶשׁ בָּעָֽרֶב׃
+TOK: 0:בָּרִאשֹׁ֡ן 1:בְּאַרְבָּעָה֩ 2:עָשָׂ֨ר 3:י֤וֹם 4:לַחֹ֙דֶשׁ֙ 5:בָּעֶ֔רֶב 6:תֹּאכְל֖וּ 7:מַצֹּ֑ת 8:עַ֠ד 9:י֣וֹם 10:הָאֶחָ֧ד 11:וְעֶשְׂרִ֛ים 12:לַחֹ֖דֶשׁ 13:בָּעָֽרֶב׃
+EN: In the#0 first#0 month you are to eat unleavened bread, from the#1 evening#0 of#0 the#2 fourteenth day#0 until the#3 evening#1 of#1 the#4 twenty-first#1 day#1.
+g 0 = In the first
+g 1 2 = of#0 the fourteenth
+g 3 = day#0
+g 5 = from the evening
+g 6 = you are to eat
+g 7 = unleavened bread
+g 8 = until
+g 9 = day#1
+g 10 11 = of#1 the twenty-first
+g 13 = the#3 evening
+s 4 12 = BSB mentions the month at the opening and omits both date-specific repetitions.
+t month = Supplied noun after the opening ordinal “first”.
+
+@ 12:19
+HE: שִׁבְעַ֣ת יָמִ֔ים שְׂאֹ֕ר לֹ֥א יִמָּצֵ֖א בְּבָתֵּיכֶ֑ם כִּ֣י׀ כָּל־אֹכֵ֣ל מַחְמֶ֗צֶת וְנִכְרְתָ֞ה הַנֶּ֤פֶשׁ הַהִוא֙ מֵעֲדַ֣ת יִשְׂרָאֵ֔ל בַּגֵּ֖ר וּבְאֶזְרַ֥ח הָאָֽרֶץ׃
+TOK: 0:שִׁבְעַ֣ת 1:יָמִ֔ים 2:שְׂאֹ֕ר 3:לֹ֥א 4:יִמָּצֵ֖א 5:בְּבָתֵּיכֶ֑ם 6:כִּ֣י׀ 7:כָּל־ 8:אֹכֵ֣ל 9:מַחְמֶ֗צֶת 10:וְנִכְרְתָ֞ה 11:הַנֶּ֤פֶשׁ 12:הַהִוא֙ 13:מֵעֲדַ֣ת 14:יִשְׂרָאֵ֔ל 15:בַּגֵּ֖ר 16:וּבְאֶזְרַ֥ח 17:הָאָֽרֶץ׃
+EN: For seven days there must#0 be#0 no leaven found in your houses. If anyone eats something leavened, that person, whether a foreigner or native of#0 the#0 land, must#1 be#1 cut off from the#1 congregation of#1 Israel.
+g 0 = For seven
+g 1 = days
+g 2 = leaven
+g 3 = no
+g 4 = must#0 be + found
+g 5 = in your houses
+g 6 = If
+g 7 = anyone
+g 8 = eats
+g 9 = something leavened
+g 10 = must#1 be cut off
+g 11 = person
+g 12 = that
+g 13 = from the congregation
+g 14 = of#1 Israel
+g 15 = whether a foreigner
+g 16 = or native
+g 17 = of#0 the land
+t there = Supplied existential frame for the passive sentence.
+
+@ 12:20
+HE: כָּל־מַחְמֶ֖צֶת לֹ֣א תֹאכֵ֑לוּ בְּכֹל֙ מוֹשְׁבֹ֣תֵיכֶ֔ם תֹּאכְל֖וּ מַצּֽוֹת׃
+TOK: 0:כָּל־ 1:מַחְמֶ֖צֶת 2:לֹ֣א 3:תֹאכֵ֑לוּ 4:בְּכֹל֙ 5:מוֹשְׁבֹ֣תֵיכֶ֔ם 6:תֹּאכְל֖וּ 7:מַצּֽוֹת׃
+EN: You are not to eat#0 anything leavened; eat#1 unleavened bread in all your homes.”
+g 0 = anything
+g 1 = leavened
+g 2 = not
+g 3 = You are + to eat
+g 4 = in all
+g 5 = your homes
+g 6 = eat#1
+g 7 = unleavened bread
+
+@ 12:21
+HE: וַיִּקְרָ֥א מֹשֶׁ֛ה לְכָל־זִקְנֵ֥י יִשְׂרָאֵ֖ל וַיֹּ֣אמֶר אֲלֵהֶ֑ם מִֽשְׁכ֗וּ וּקְח֨וּ לָכֶ֥ם צֹ֛אן לְמִשְׁפְּחֹתֵיכֶ֖ם וְשַׁחֲט֥וּ הַפָּֽסַח׃
+TOK: 0:וַיִּקְרָ֥א 1:מֹשֶׁ֛ה 2:לְכָל־ 3:זִקְנֵ֥י 4:יִשְׂרָאֵ֖ל 5:וַיֹּ֣אמֶר 6:אֲלֵהֶ֑ם 7:מִֽשְׁכ֗וּ 8:וּקְח֨וּ 9:לָכֶ֥ם 10:צֹ֛אן 11:לְמִשְׁפְּחֹתֵיכֶ֖ם 12:וְשַׁחֲט֥וּ 13:הַפָּֽסַח׃
+EN: Then Moses summoned all the#0 elders of Israel and#0 told them, “Go at once and#1 select for#0 yourselves a lamb#0 for#1 each family, and#2 slaughter the#1 Passover lamb#1.
+g 0 = Then + summoned
+g 1 = Moses
+g 2 = all
+g 3 = the#0 elders
+g 4 = of Israel
+g 5 = and#0 told
+g 6 = them
+g 7 = Go at once
+g 8 = and#1 select
+g 9 = for#0 yourselves
+g 10 = a lamb
+g 11 = for#1 each family
+g 12 = and#2 slaughter
+g 13 = the#1 Passover lamb
+
+@ 12:22
+HE: וּלְקַחְתֶּ֞ם אֲגֻדַּ֣ת אֵז֗וֹב וּטְבַלְתֶּם֮ בַּדָּ֣ם אֲשֶׁר־בַּסַּף֒ וְהִגַּעְתֶּ֤ם אֶל־הַמַּשְׁקוֹף֙ וְאֶל־שְׁתֵּ֣י הַמְּזוּזֹ֔ת מִן־הַדָּ֖ם אֲשֶׁ֣ר בַּסָּ֑ף וְאַתֶּ֗ם לֹ֥א תֵצְא֛וּ אִ֥ישׁ מִפֶּֽתַח־בֵּית֖וֹ עַד־בֹּֽקֶר׃
+TOK: 0:וּלְקַחְתֶּ֞ם 1:אֲגֻדַּ֣ת 2:אֵז֗וֹב 3:וּטְבַלְתֶּם֮ 4:בַּדָּ֣ם 5:אֲשֶׁר־ 6:בַּסַּף֒ 7:וְהִגַּעְתֶּ֤ם 8:אֶל־ 9:הַמַּשְׁקוֹף֙ 10:וְאֶל־ 11:שְׁתֵּ֣י 12:הַמְּזוּזֹ֔ת 13:מִן־ 14:הַדָּ֖ם 15:אֲשֶׁ֣ר 16:בַּסָּ֑ף 17:וְאַתֶּ֗ם 18:לֹ֥א 19:תֵצְא֛וּ 20:אִ֥ישׁ 21:מִפֶּֽתַח־ 22:בֵּית֖וֹ 23:עַד־ 24:בֹּֽקֶר׃
+EN: Take a cluster of#0 hyssop, dip it into the#0 blood#0 in the#1 basin, and#0 brush the#2 blood#1 on the#3 top and#1 sides of#1 the#4 doorframe. None of#2 you shall go out the#5 door of#3 his house until morning.
+g 0 = Take
+g 1 = a cluster
+g 2 = of#0 hyssop
+g 3 = dip
+g 4 = into the blood
+g 6 = in the basin
+g 7 = and#0 brush
+g 8 = on
+g 9 = the#3 top
+g 10 = and#1
+g 11 12 = sides of the doorframe
+g 14 = the#2 blood
+g 17 = of#2 you
+g 18 20 = None // לֹא with אִישׁ gives “none” (not anyone).
+g 19 = shall go out
+g 21 = the#5 door
+g 22 = of#3 his house
+g 23 = until
+g 24 = morning
+s 5 = The relative is implicit in “the blood in the basin”.
+s 13 = BSB makes “the blood” a direct object and omits the partitive מִן.
+s 15 16 = BSB does not repeat the description “which is in the basin”.
+t it = Supplied object; וּטְבַלְתֶּם has no pronominal suffix.
+
+@ 12:23
+HE: וְעָבַ֣ר יְהוָה֮ לִנְגֹּ֣ף אֶת־מִצְרַיִם֒ וְרָאָ֤ה אֶת־הַדָּם֙ עַל־הַמַּשְׁק֔וֹף וְעַ֖ל שְׁתֵּ֣י הַמְּזוּזֹ֑ת וּפָסַ֤ח יְהוָה֙ עַל־הַפֶּ֔תַח וְלֹ֤א יִתֵּן֙ הַמַּשְׁחִ֔ית לָבֹ֥א אֶל־בָּתֵּיכֶ֖ם לִנְגֹּֽף׃
+TOK: 0:וְעָבַ֣ר 1:יְהוָה֮ 2:לִנְגֹּ֣ף 3:אֶת־ 4:מִצְרַיִם֒ 5:וְרָאָ֤ה 6:אֶת־ 7:הַדָּם֙ 8:עַל־ 9:הַמַּשְׁק֔וֹף 10:וְעַ֖ל 11:שְׁתֵּ֣י 12:הַמְּזוּזֹ֑ת 13:וּפָסַ֤ח 14:יְהוָה֙ 15:עַל־ 16:הַפֶּ֔תַח 17:וְלֹ֤א 18:יִתֵּן֙ 19:הַמַּשְׁחִ֔ית 20:לָבֹ֥א 21:אֶל־ 22:בָּתֵּיכֶ֖ם 23:לִנְגֹּֽף׃
+EN: When the#0 LORD passes through to#0 strike#0 down#0 the#1 Egyptians, He#0 will#0 see the#2 blood on the#3 top and#0 sides of the#4 doorframe and#1 will#1 pass over that doorway; so He#1 will#2 not allow the#5 destroyer to#1 enter your houses and#2 strike#1 you down#1.
+g 0 = When + passes through
+g 1 = the#0 LORD
+g 2 = to#0 strike down
+g 4 = the#1 Egyptians
+g 5 = He#0 will see
+g 7 = the#2 blood
+g 8 = on
+g 9 = the#3 top
+g 10 = and#0
+g 11 12 = sides of the doorframe
+g 13 = and#1 will pass
+g 15 = over
+g 16 = that doorway
+g 17 = so + not
+g 18 = He#1 will + allow
+g 19 = the#5 destroyer
+g 20 21 = to#1 enter
+g 22 = your houses
+g 23 = strike#1 + down#1
+s 3 6 = The object markers have no English counterpart.
+s 14 = BSB does not repeat the LORD's name in the second part of the sentence.
+t and#2 = Supplied connective joining the two English infinitives.
+t you = Supplied object; לִנְגֹּף has no pronominal suffix.
+
+@ 12:24
+HE: וּשְׁמַרְתֶּ֖ם אֶת־הַדָּבָ֣ר הַזֶּ֑ה לְחָק־לְךָ֥ וּלְבָנֶ֖יךָ עַד־עוֹלָֽם׃
+TOK: 0:וּשְׁמַרְתֶּ֖ם 1:אֶת־ 2:הַדָּבָ֣ר 3:הַזֶּ֑ה 4:לְחָק־ 5:לְךָ֥ 6:וּלְבָנֶ֖יךָ 7:עַד־ 8:עוֹלָֽם׃
+EN: And you#0 are to keep this command as a permanent statute for you#1 and your descendants.
+g 0 = And you are to keep
+g 2 = command
+g 3 = this
+g 4 = as a + statute
+g 5 = for you
+g 6 = and your descendants
+g 7 8 = permanent
+s 1 = The object marker has no English counterpart.
+
+@ 12:25
+HE: וְהָיָ֞ה כִּֽי־תָבֹ֣אוּ אֶל־הָאָ֗רֶץ אֲשֶׁ֨ר יִתֵּ֧ן יְהוָ֛ה לָכֶ֖ם כַּאֲשֶׁ֣ר דִּבֵּ֑ר וּשְׁמַרְתֶּ֖ם אֶת־הָעֲבֹדָ֥ה הַזֹּֽאת׃
+TOK: 0:וְהָיָ֞ה 1:כִּֽי־ 2:תָבֹ֣אוּ 3:אֶל־ 4:הָאָ֗רֶץ 5:אֲשֶׁ֨ר 6:יִתֵּ֧ן 7:יְהוָ֛ה 8:לָכֶ֖ם 9:כַּאֲשֶׁ֣ר 10:דִּבֵּ֑ר 11:וּשְׁמַרְתֶּ֖ם 12:אֶת־ 13:הָעֲבֹדָ֥ה 14:הַזֹּֽאת׃
+EN: When you#0 enter the#0 land that the#1 LORD will give you#1 as He promised, you#2 are to keep this service.
+g 1 = When
+g 2 3 = you#0 enter
+g 4 = the#0 land
+g 5 = that
+g 6 = will give
+g 7 = the#1 LORD
+g 8 = you#1
+g 9 = as
+g 10 = He promised
+g 11 = you#2 are to keep
+g 13 = service
+g 14 = this
+s 0 = וְהָיָה opens the Hebrew temporal frame without a separate English rendering.
+s 12 = The object marker has no English counterpart.
+
+@ 12:26
+HE: וְהָיָ֕ה כִּֽי־יֹאמְר֥וּ אֲלֵיכֶ֖ם בְּנֵיכֶ֑ם מָ֛ה הָעֲבֹדָ֥ה הַזֹּ֖את לָכֶֽם׃
+TOK: 0:וְהָיָ֕ה 1:כִּֽי־ 2:יֹאמְר֥וּ 3:אֲלֵיכֶ֖ם 4:בְּנֵיכֶ֑ם 5:מָ֛ה 6:הָעֲבֹדָ֥ה 7:הַזֹּ֖את 8:לָכֶֽם׃
+EN: When your children ask you#0, ‘What does this service mean to you#1?’
+g 1 = When
+g 2 = ask
+g 3 = you#0
+g 4 = your children
+g 5 = What
+g 6 = service
+g 7 = this
+g 8 = to you
+s 0 = וְהָיָה opens the temporal frame without a separate English word.
+t does = Supplied auxiliary in the English question built from a verbless Hebrew clause.
+t mean = Supplied verb in the English question; the Hebrew asks what this service is for the listeners.
+
+@ 12:27
+HE: וַאֲמַרְתֶּ֡ם זֶֽבַח־פֶּ֨סַח ה֜וּא לַֽיהוָ֗ה אֲשֶׁ֣ר פָּ֠סַח עַל־בָּתֵּ֤י בְנֵֽי־יִשְׂרָאֵל֙ בְּמִצְרַ֔יִם בְּנָגְפּ֥וֹ אֶת־מִצְרַ֖יִם וְאֶת־בָּתֵּ֣ינוּ הִצִּ֑יל וַיִּקֹּ֥ד הָעָ֖ם וַיִּֽשְׁתַּחֲוּֽוּ׃
+TOK: 0:וַאֲמַרְתֶּ֡ם 1:זֶֽבַח־ 2:פֶּ֨סַח 3:ה֜וּא 4:לַֽיהוָ֗ה 5:אֲשֶׁ֣ר 6:פָּ֠סַח 7:עַל־ 8:בָּתֵּ֤י 9:בְנֵֽי־ 10:יִשְׂרָאֵל֙ 11:בְּמִצְרַ֔יִם 12:בְּנָגְפּ֥וֹ 13:אֶת־ 14:מִצְרַ֖יִם 15:וְאֶת־ 16:בָּתֵּ֣ינוּ 17:הִצִּ֑יל 18:וַיִּקֹּ֥ד 19:הָעָ֖ם 20:וַיִּֽשְׁתַּחֲוּֽוּ׃
+EN: you are to#0 reply, ‘It is the#0 Passover sacrifice to#1 the#1 LORD, who passed over the#2 houses of the#3 Israelites in Egypt when He struck down#0 the#4 Egyptians and#0 spared our homes.’”  Then the#5 people bowed down#1 and#1 worshiped.
+g 0 = you are to reply
+g 1 = sacrifice
+g 2 = the#0 Passover
+g 3 = It
+g 4 = to#1 the LORD
+g 5 = who
+g 6 = passed
+g 7 = over
+g 8 = the#2 houses
+g 9 10 = of the Israelites
+g 11 = in Egypt
+g 12 = when He struck down
+g 14 = the#4 Egyptians
+g 15 = and#0
+g 16 = our homes
+g 17 = spared
+g 18 = Then + bowed down
+g 19 = the#5 people
+g 20 = and#1 worshiped
+s 13 = The object marker has no English counterpart.
+t is = Supplied copula after the printed pronoun הוּא.
+
+@ 12:28
+HE: וַיֵּלְכ֥וּ וַֽיַּעֲשׂ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל כַּאֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֶת־מֹשֶׁ֥ה וְאַהֲרֹ֖ן כֵּ֥ן עָשֽׂוּ׃
+TOK: 0:וַיֵּלְכ֥וּ 1:וַֽיַּעֲשׂ֖וּ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֑ל 4:כַּאֲשֶׁ֨ר 5:צִוָּ֧ה 6:יְהוָ֛ה 7:אֶת־ 8:מֹשֶׁ֥ה 9:וְאַהֲרֹ֖ן 10:כֵּ֥ן 11:עָשֽׂוּ׃
+EN: And the#0 Israelites went and#0 did just what the#1 LORD had commanded Moses and#1 Aaron.
+g 0 = And + went
+g 1 = and#0 did
+g 2 3 = the#0 Israelites
+g 4 = what
+g 5 = had commanded
+g 6 = the#1 LORD
+g 8 = Moses
+g 9 = and#1 Aaron
+g 10 = just
+s 7 = The object marker has no English counterpart.
+s 11 = The last “they did” repeats the action printed once in BSB.
+
+@ 12:29
+HE: וַיְהִ֣י׀ בַּחֲצִ֣י הַלַּ֗יְלָה וַֽיהוָה֮ הִכָּ֣ה כָל־בְּכוֹר֮ בְּאֶ֣רֶץ מִצְרַיִם֒ מִבְּכֹ֤ר פַּרְעֹה֙ הַיֹּשֵׁ֣ב עַל־כִּסְא֔וֹ עַ֚ד בְּכ֣וֹר הַשְּׁבִ֔י אֲשֶׁ֖ר בְּבֵ֣ית הַבּ֑וֹר וְכֹ֖ל בְּכ֥וֹר בְּהֵמָֽה׃
+TOK: 0:וַיְהִ֣י׀ 1:בַּחֲצִ֣י 2:הַלַּ֗יְלָה 3:וַֽיהוָה֮ 4:הִכָּ֣ה 5:כָל־ 6:בְּכוֹר֮ 7:בְּאֶ֣רֶץ 8:מִצְרַיִם֒ 9:מִבְּכֹ֤ר 10:פַּרְעֹה֙ 11:הַיֹּשֵׁ֣ב 12:עַל־ 13:כִּסְא֔וֹ 14:עַ֚ד 15:בְּכ֣וֹר 16:הַשְּׁבִ֔י 17:אֲשֶׁ֖ר 18:בְּבֵ֣ית 19:הַבּ֑וֹר 20:וְכֹ֖ל 21:בְּכ֥וֹר 22:בְּהֵמָֽה׃
+EN: Now at midnight the#0 LORD struck down every firstborn#0 male in#0 the#1 land of#0 Egypt, from the#2 firstborn#1 of#1 Pharaoh, who sat on his throne, to the#3 firstborn#2 of#2 the#4 prisoner in#1 the#5 dungeon, as#0 well as#1 all the#6 firstborn#3 among the#7 livestock.
+g 0 = Now
+g 1 2 = at midnight
+g 3 = the#0 LORD
+g 4 = struck down
+g 5 = every
+g 6 = firstborn#0 male
+g 7 = in#0 the land
+g 8 = of#0 Egypt
+g 9 = from the firstborn
+g 10 = of#1 Pharaoh
+g 11 = who sat
+g 12 = on
+g 13 = his throne
+g 14 = to
+g 15 = the#3 firstborn
+g 16 = of#2 the prisoner
+g 18 19 = in#1 the dungeon // בְּבֵית הַבּוֹר (in the house of the pit) is the dungeon.
+g 20 = as#0 well as all
+g 21 = the#6 firstborn
+g 22 = among the livestock
+s 17 = The relative is implicit in “the prisoner in the dungeon”.
+
+@ 12:30
+HE: וַיָּ֨קָם פַּרְעֹ֜ה לַ֗יְלָה ה֤וּא וְכָל־עֲבָדָיו֙ וְכָל־מִצְרַ֔יִם וַתְּהִ֛י צְעָקָ֥ה גְדֹלָ֖ה בְּמִצְרָ֑יִם כִּֽי־אֵ֣ין בַּ֔יִת אֲשֶׁ֥ר אֵֽין־שָׁ֖ם מֵֽת׃
+TOK: 0:וַיָּ֨קָם 1:פַּרְעֹ֜ה 2:לַ֗יְלָה 3:ה֤וּא 4:וְכָל־ 5:עֲבָדָיו֙ 6:וְכָל־ 7:מִצְרַ֔יִם 8:וַתְּהִ֛י 9:צְעָקָ֥ה 10:גְדֹלָ֖ה 11:בְּמִצְרָ֑יִם 12:כִּֽי־ 13:אֵ֣ין 14:בַּ֔יִת 15:אֲשֶׁ֥ר 16:אֵֽין־ 17:שָׁ֖ם 18:מֵֽת׃
+EN: During the#0 night Pharaoh got up—he and#0 all#0 his officials and#1 all#1 the#1 Egyptians—and#2 there#0 was#0 loud wailing in Egypt; for there#1 was#1 no house without someone dead.
+g 0 = got up
+g 1 = Pharaoh
+g 2 = During the night
+g 3 = he
+g 4 = and#0 all
+g 5 = his officials
+g 6 = and#1 all
+g 7 = the#1 Egyptians
+g 8 = and#2 there was
+g 9 = wailing
+g 10 = loud
+g 11 = in Egypt
+g 12 = for
+g 13 = there#1 was no
+g 14 = house
+g 16 = without
+g 18 = someone dead
+s 15 = The relative is implicit in “no house without someone dead”.
+s 17 = שָׁם (there) is implicit in the reference to every house.
+
+@ 12:31
+HE: וַיִּקְרָא֩ לְמֹשֶׁ֨ה וּֽלְאַהֲרֹ֜ן לַ֗יְלָה וַיֹּ֙אמֶר֙ ק֤וּמוּ צְּאוּ֙ מִתּ֣וֹךְ עַמִּ֔י גַּם־אַתֶּ֖ם גַּם־בְּנֵ֣י יִשְׂרָאֵ֑ל וּלְכ֛וּ עִבְד֥וּ אֶת־יְהוָ֖ה כְּדַבֶּרְכֶֽם׃
+TOK: 0:וַיִּקְרָא֩ 1:לְמֹשֶׁ֨ה 2:וּֽלְאַהֲרֹ֜ן 3:לַ֗יְלָה 4:וַיֹּ֙אמֶר֙ 5:ק֤וּמוּ 6:צְּאוּ֙ 7:מִתּ֣וֹךְ 8:עַמִּ֔י 9:גַּם־ 10:אַתֶּ֖ם 11:גַּם־ 12:בְּנֵ֣י 13:יִשְׂרָאֵ֑ל 14:וּלְכ֛וּ 15:עִבְד֥וּ 16:אֶת־ 17:יְהוָ֖ה 18:כְּדַבֶּרְכֶֽם׃
+EN: Then Pharaoh summoned Moses and#0 Aaron by night and#1 said, “Get up, leave my people, both you#0 and#2 the#0 Israelites! Go, worship the#1 LORD as you#1 have requested.
+g 0 = Then + summoned
+g 1 = Moses
+g 2 = and#0 Aaron
+g 3 = by night
+g 4 = and#1 said
+g 5 = Get up
+g 6 7 = leave // צְּאוּ מִתּוֹךְ (go out from among) gives “leave”.
+g 8 = my people
+g 9 = both
+g 10 = you#0
+g 11 = and#2
+g 12 13 = the#0 Israelites
+g 14 = Go
+g 15 = worship
+g 17 = the#1 LORD
+g 18 = as you have requested
+s 16 = The object marker has no English counterpart.
+t Pharaoh = Supplied name for the subject expressed only by the verb ending.
+
+@ 12:32
+HE: גַּם־צֹאנְכֶ֨ם גַּם־בְּקַרְכֶ֥ם קְח֛וּ כַּאֲשֶׁ֥ר דִּבַּרְתֶּ֖ם וָלֵ֑כוּ וּבֵֽרַכְתֶּ֖ם גַּם־אֹתִֽי׃
+TOK: 0:גַּם־ 1:צֹאנְכֶ֨ם 2:גַּם־ 3:בְּקַרְכֶ֥ם 4:קְח֛וּ 5:כַּאֲשֶׁ֥ר 6:דִּבַּרְתֶּ֖ם 7:וָלֵ֑כוּ 8:וּבֵֽרַכְתֶּ֖ם 9:גַּם־ 10:אֹתִֽי׃
+EN: Take your flocks and#0 herds as#0 well, just as#1 you have said, and#1 depart! And bless me also.”
+g 0 = as#0 well
+g 1 = your flocks
+g 2 = and#0
+g 3 = herds
+g 4 = Take
+g 5 = just as
+g 6 = you have said
+g 7 = and#1 depart
+g 8 = And bless
+g 9 = also
+g 10 = me
+
+@ 12:33
+HE: וַתֶּחֱזַ֤ק מִצְרַ֙יִם֙ עַל־הָעָ֔ם לְמַהֵ֖ר לְשַׁלְּחָ֣ם מִן־הָאָ֑רֶץ כִּ֥י אָמְר֖וּ כֻּלָּ֥נוּ מֵתִֽים׃
+TOK: 0:וַתֶּחֱזַ֤ק 1:מִצְרַ֙יִם֙ 2:עַל־ 3:הָעָ֔ם 4:לְמַהֵ֖ר 5:לְשַׁלְּחָ֣ם 6:מִן־ 7:הָאָ֑רֶץ 8:כִּ֥י 9:אָמְר֖וּ 10:כֻּלָּ֥נוּ 11:מֵתִֽים׃
+EN: And in order to#0 send them out of the#0 land quickly, the#1 Egyptians urged the#2 people on. “For otherwise,” they said, “we are all going to#1 die!”
+g 0 = And + urged
+g 1 = the#1 Egyptians
+g 2 = on
+g 3 = the#2 people
+g 4 = quickly
+g 5 = in order to send them
+g 6 = out of
+g 7 = the#0 land
+g 8 = For otherwise
+g 9 = they said
+g 10 = we + all
+g 11 = are + going to die
+
+@ 12:34
+HE: וַיִּשָּׂ֥א הָעָ֛ם אֶת־בְּצֵק֖וֹ טֶ֣רֶם יֶחְמָ֑ץ מִשְׁאֲרֹתָ֛ם צְרֻרֹ֥ת בְּשִׂמְלֹתָ֖ם עַל־שִׁכְמָֽם׃
+TOK: 0:וַיִּשָּׂ֥א 1:הָעָ֛ם 2:אֶת־ 3:בְּצֵק֖וֹ 4:טֶ֣רֶם 5:יֶחְמָ֑ץ 6:מִשְׁאֲרֹתָ֛ם 7:צְרֻרֹ֥ת 8:בְּשִׂמְלֹתָ֖ם 9:עַל־ 10:שִׁכְמָֽם׃
+EN: So the people took their#0 dough before it#0 was leavened, carrying it#1 on their#1 shoulders in#0 kneading bowls wrapped in#1 clothing.
+g 0 = So + took + carrying + in#0 // “Carrying” restates the action of וַיִּשָּׂא.
+g 1 = the people
+g 3 = their#0 dough
+g 4 = before
+g 5 = it#0 was leavened
+g 6 = kneading bowls
+g 7 = wrapped
+g 8 = in#1 clothing
+g 9 = on
+g 10 = their#1 shoulders
+s 2 = The object marker has no English counterpart.
+t it#1 = Supplied reference to the dough after the BSB restates the carrying action.
+
+@ 12:35
+HE: וּבְנֵי־יִשְׂרָאֵ֥ל עָשׂ֖וּ כִּדְבַ֣ר מֹשֶׁ֑ה וַֽיִּשְׁאֲלוּ֙ מִמִּצְרַ֔יִם כְּלֵי־כֶ֛סֶף וּכְלֵ֥י זָהָ֖ב וּשְׂמָלֹֽת׃
+TOK: 0:וּבְנֵי־ 1:יִשְׂרָאֵ֥ל 2:עָשׂ֖וּ 3:כִּדְבַ֣ר 4:מֹשֶׁ֑ה 5:וַֽיִּשְׁאֲלוּ֙ 6:מִמִּצְרַ֔יִם 7:כְּלֵי־ 8:כֶ֛סֶף 9:וּכְלֵ֥י 10:זָהָ֖ב 11:וּשְׂמָלֹֽת׃
+EN: Furthermore, the#0 Israelites acted on Moses’ word and#0 asked the#1 Egyptians for#0 articles of silver and#1 gold, and#2 for#1 clothing.
+g 0 1 = Furthermore, the Israelites
+g 2 = acted
+g 3 = on + word
+g 4 = Moses’
+g 5 = and#0 asked + for#0 + for#1
+g 6 = the#1 Egyptians
+g 7 = articles
+g 8 = of silver
+g 9 = and#1
+g 10 = gold
+g 11 = and#2 + clothing
+
+@ 12:36
+HE: וַֽיהוָ֞ה נָתַ֨ן אֶת־חֵ֥ן הָעָ֛ם בְּעֵינֵ֥י מִצְרַ֖יִם וַיַּשְׁאִל֑וּם וַֽיְנַצְּל֖וּ אֶת־מִצְרָֽיִם׃
+TOK: 0:וַֽיהוָ֞ה 1:נָתַ֨ן 2:אֶת־ 3:חֵ֥ן 4:הָעָ֛ם 5:בְּעֵינֵ֥י 6:מִצְרַ֖יִם 7:וַיַּשְׁאִל֑וּם 8:וַֽיְנַצְּל֖וּ 9:אֶת־ 10:מִצְרָֽיִם׃
+EN: And the#0 LORD gave the#1 people such favor in the#2 sight of the#3 Egyptians#0 that they#0 granted their request. In this way they#1 plundered the#4 Egyptians#1.
+g 0 = And the LORD
+g 1 = gave
+g 3 = such favor
+g 4 = the#1 people
+g 5 = in the sight
+g 6 = of the Egyptians
+g 7 = that they granted their request
+g 8 = In this way they plundered
+g 10 = the#4 Egyptians
+s 2 9 = The object markers have no English counterpart.
+
+@ 12:37
+HE: וַיִּסְע֧וּ בְנֵֽי־יִשְׂרָאֵ֛ל מֵרַעְמְסֵ֖ס סֻכֹּ֑תָה כְּשֵׁשׁ־מֵא֨וֹת אֶ֧לֶף רַגְלִ֛י הַגְּבָרִ֖ים לְבַ֥ד מִטָּֽף׃
+TOK: 0:וַיִּסְע֧וּ 1:בְנֵֽי־ 2:יִשְׂרָאֵ֛ל 3:מֵרַעְמְסֵ֖ס 4:סֻכֹּ֑תָה 5:כְּשֵׁשׁ־ 6:מֵא֨וֹת 7:אֶ֧לֶף 8:רַגְלִ֛י 9:הַגְּבָרִ֖ים 10:לְבַ֥ד 11:מִטָּֽף׃
+EN: The Israelites journeyed from Rameses to Succoth with about 600,000 men on foot, besides women and children.
+g 0 = journeyed
+g 1 2 = The Israelites
+g 3 = from Rameses
+g 4 = to Succoth
+g 5 6 7 = about 600,000
+g 8 = on foot
+g 9 = men
+g 10 = besides
+g 11 = women and children
+t with = Supplied connective for the accompanying number of men.
+
+@ 12:38
+HE: וְגַם־עֵ֥רֶב רַ֖ב עָלָ֣ה אִתָּ֑ם וְצֹ֣אן וּבָקָ֔ר מִקְנֶ֖ה כָּבֵ֥ד מְאֹֽד׃
+TOK: 0:וְגַם־ 1:עֵ֥רֶב 2:רַ֖ב 3:עָלָ֣ה 4:אִתָּ֑ם 5:וְצֹ֣אן 6:וּבָקָ֔ר 7:מִקְנֶ֖ה 8:כָּבֵ֥ד 9:מְאֹֽד׃
+EN: And a mixed multitude also went up with#0 them, along with#1 great droves of livestock, both flocks and herds.
+g 0 = And + also
+g 1 = a mixed
+g 2 = multitude
+g 3 = went up
+g 4 = with#0 them
+g 5 = along with + flocks
+g 6 = and herds
+g 7 = livestock
+g 8 9 = great droves of
+t both = Supplied member of the English correlative pair.
+
+@ 12:39
+HE: וַיֹּאפ֨וּ אֶת־הַבָּצֵ֜ק אֲשֶׁ֨ר הוֹצִ֧יאוּ מִמִּצְרַ֛יִם עֻגֹ֥ת מַצּ֖וֹת כִּ֣י לֹ֣א חָמֵ֑ץ כִּֽי־גֹרְשׁ֣וּ מִמִּצְרַ֗יִם וְלֹ֤א יָֽכְלוּ֙ לְהִתְמַהְמֵ֔הַּ וְגַם־צֵדָ֖ה לֹא־עָשׂ֥וּ לָהֶֽם׃
+TOK: 0:וַיֹּאפ֨וּ 1:אֶת־ 2:הַבָּצֵ֜ק 3:אֲשֶׁ֨ר 4:הוֹצִ֧יאוּ 5:מִמִּצְרַ֛יִם 6:עֻגֹ֥ת 7:מַצּ֖וֹת 8:כִּ֣י 9:לֹ֣א 10:חָמֵ֑ץ 11:כִּֽי־ 12:גֹרְשׁ֣וּ 13:מִמִּצְרַ֗יִם 14:וְלֹ֤א 15:יָֽכְלוּ֙ 16:לְהִתְמַהְמֵ֔הַּ 17:וְגַם־ 18:צֵדָ֖ה 19:לֹא־ 20:עָשׂ֥וּ 21:לָהֶֽם׃
+EN: Since their dough had#0 no leaven, the people baked what they#0 had#1 brought out#0 of#0 Egypt#0 into unleavened loaves. For when they#1 had#2 been driven out#1 of#1 Egypt#1, they#2 could not#0 delay and had#3 not#1 prepared any provisions for themselves.
+g 0 = baked
+g 2 = dough
+g 3 = what
+g 4 = they#0 had brought out
+g 5 = of#0 Egypt
+g 6 = into + loaves
+g 7 = unleavened
+g 8 = Since
+g 9 = no
+g 10 = had#0 + leaven
+g 11 = For
+g 12 = they#1 had been driven out
+g 13 = of#1 Egypt
+g 14 = not#0
+g 15 = they#2 could
+g 16 = delay
+g 17 = and
+g 18 = any provisions
+g 19 = not#1
+g 20 = had#3 + prepared
+g 21 = for themselves
+s 1 = The object marker has no English counterpart.
+t the people = Supplied noun subject for the plural ending of וַיֹּאפוּ.
+t their = Supplied possessive; הַבָּצֵק has no pronominal suffix.
+t when = Supplied conjunction in the BSB's temporal clause.
+
+@ 12:40
+HE: וּמוֹשַׁב֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁ֥ר יָשְׁב֖וּ בְּמִצְרָ֑יִם שְׁלֹשִׁ֣ים שָׁנָ֔ה וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָֽה׃
+TOK: 0:וּמוֹשַׁב֙ 1:בְּנֵ֣י 2:יִשְׂרָאֵ֔ל 3:אֲשֶׁ֥ר 4:יָשְׁב֖וּ 5:בְּמִצְרָ֑יִם 6:שְׁלֹשִׁ֣ים 7:שָׁנָ֔ה 8:וְאַרְבַּ֥ע 9:מֵא֖וֹת 10:שָׁנָֽה׃
+EN: Now the#0 duration of the#1 Israelites’ stay in Egypt was 430 years.
+g 0 = Now the duration
+g 1 2 = of the Israelites
+g 4 = stay
+g 5 = in Egypt
+g 6 8 9 = 430
+g 7 = years
+s 3 = The relative is implicit when the BSB renders the residence as “stay”.
+s 10 = BSB gives the repeated “years” once, on the first occurrence.
+t was = Supplied copula in the statement of duration.
+
+@ 12:41
+HE: וַיְהִ֗י מִקֵּץ֙ שְׁלֹשִׁ֣ים שָׁנָ֔ה וְאַרְבַּ֥ע מֵא֖וֹת שָׁנָ֑ה וַיְהִ֗י בְּעֶ֙צֶם֙ הַיּ֣וֹם הַזֶּ֔ה יָֽצְא֛וּ כָּל־צִבְא֥וֹת יְהוָ֖ה מֵאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וַיְהִ֗י 1:מִקֵּץ֙ 2:שְׁלֹשִׁ֣ים 3:שָׁנָ֔ה 4:וְאַרְבַּ֥ע 5:מֵא֖וֹת 6:שָׁנָ֑ה 7:וַיְהִ֗י 8:בְּעֶ֙צֶם֙ 9:הַיּ֣וֹם 10:הַזֶּ֔ה 11:יָֽצְא֛וּ 12:כָּל־ 13:צִבְא֥וֹת 14:יְהוָ֖ה 15:מֵאֶ֥רֶץ 16:מִצְרָֽיִם׃
+EN: At the#0 end of#0 the#1 430 years, to the#2 very day, all the#3 LORD’s divisions went out of#1 the#4 land of#2 Egypt.
+g 1 = At the end
+g 2 4 5 = of#0 the 430
+g 3 = years
+g 8 = to + very
+g 9 = the#2 + day
+g 11 = went out
+g 12 = all
+g 13 = divisions
+g 14 = the#3 LORD’s
+g 15 = of#1 the land
+g 16 = of#2 Egypt
+s 0 7 = Both instances of וַיְהִי frame the times already stated in English.
+s 6 = BSB gives the repeated “years” once, on the first occurrence.
+s 10 = The demonstrative is implicit in “the very day”.
+
+@ 12:42
+HE: לֵ֣יל שִׁמֻּרִ֥ים הוּא֙ לַֽיהוָ֔ה לְהוֹצִיאָ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם הֽוּא־הַלַּ֤יְלָה הַזֶּה֙ לַֽיהוָ֔ה שִׁמֻּרִ֛ים לְכָל־בְּנֵ֥י יִשְׂרָאֵ֖ל לְדֹרֹתָֽם׃
+TOK: 0:לֵ֣יל 1:שִׁמֻּרִ֥ים 2:הוּא֙ 3:לַֽיהוָ֔ה 4:לְהוֹצִיאָ֖ם 5:מֵאֶ֣רֶץ 6:מִצְרָ֑יִם 7:הֽוּא־ 8:הַלַּ֤יְלָה 9:הַזֶּה֙ 10:לַֽיהוָ֔ה 11:שִׁמֻּרִ֛ים 12:לְכָל־ 13:בְּנֵ֥י 14:יִשְׂרָאֵ֖ל 15:לְדֹרֹתָֽם׃
+EN: Because the#0 LORD#0 kept a#0 vigil#0 that night#0 to#0 bring them out of#0 the#1 land of#1 Egypt, this same night#1 is to#1 be#0 a#1 vigil#1 to#2 the#2 LORD#1, to#3 be#1 observed by all the#3 Israelites for the#4 generations to#4 come.
+g 0 = night#0
+g 1 = kept a vigil
+g 2 = that
+g 3 = the#0 LORD
+g 4 = to#0 bring them
+g 5 = out of the land
+g 6 = of#1 Egypt
+g 7 = same
+g 8 = night#1
+g 9 = this
+g 10 = to#2 the LORD
+g 11 = a#1 vigil + to#3 be observed // BSB states the vigil and its observance for the one Hebrew noun.
+g 12 = by all
+g 13 14 = the#3 Israelites
+g 15 = for the generations to come
+t Because = Supplied conjunction in the English explanation.
+t is to be = Supplied copula for the nominal statement about observing the night.
+
+@ 12:43
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֣ה וְאַהֲרֹ֔ן זֹ֖את חֻקַּ֣ת הַפָּ֑סַח כָּל־בֶּן־נֵכָ֖ר לֹא־יֹ֥אכַל בּֽוֹ׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֣ה 4:וְאַהֲרֹ֔ן 5:זֹ֖את 6:חֻקַּ֣ת 7:הַפָּ֑סַח 8:כָּל־ 9:בֶּן־ 10:נֵכָ֖ר 11:לֹא־ 12:יֹ֥אכַל 13:בּֽוֹ׃
+EN: And the#0 LORD said to#0 Moses and Aaron, “This is#0 the#1 statute of#0 the#2 Passover: No foreigner is#1 to#1 eat of#1 it.
+g 0 = And + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = and Aaron
+g 5 = This
+g 6 = the#1 statute
+g 7 = of#0 the Passover
+g 8 11 = No // BSB renders the combination of the universal quantifier and negative in one word.
+g 9 10 = foreigner
+g 12 = is#1 to eat
+g 13 = of#1 it
+t is#0 = Supplied copula in the opening identification of the statute.
+
+@ 12:44
+HE: וְכָל־עֶ֥בֶד אִ֖ישׁ מִקְנַת־כָּ֑סֶף וּמַלְתָּ֣ה אֹת֔וֹ אָ֖ז יֹ֥אכַל בּֽוֹ׃
+TOK: 0:וְכָל־ 1:עֶ֥בֶד 2:אִ֖ישׁ 3:מִקְנַת־ 4:כָּ֑סֶף 5:וּמַלְתָּ֣ה 6:אֹת֔וֹ 7:אָ֖ז 8:יֹ֥אכַל 9:בּֽוֹ׃
+EN: But any slave who has been purchased may eat of it, after you have circumcised him.
+g 0 = But any
+g 1 = slave
+g 3 4 = has been purchased
+g 5 = you have circumcised
+g 6 = him
+g 7 = after // The BSB expresses the sequence marked by אָז (then) with “after”.
+g 8 = may eat
+g 9 = of it
+s 2 = אִישׁ identifies the owner, whom BSB leaves implicit in “any slave”.
+t who = Supplied relative introducing the English clause about purchase.
+
+@ 12:45
+HE: תּוֹשָׁ֥ב וְשָׂכִ֖יר לֹא־יֹ֥אכַל־בּֽוֹ׃
+TOK: 0:תּוֹשָׁ֥ב 1:וְשָׂכִ֖יר 2:לֹא־ 3:יֹ֥אכַל־ 4:בּֽוֹ׃
+EN: A temporary resident or hired hand shall not eat the Passover.
+g 0 = A temporary resident
+g 1 = or hired hand
+g 2 = not
+g 3 = shall + eat
+g 4 = the Passover // BSB names the meal for the suffix of בּוֹ (of it).
+
+@ 12:46
+HE: בְּבַ֤יִת אֶחָד֙ יֵאָכֵ֔ל לֹא־תוֹצִ֧יא מִן־הַבַּ֛יִת מִן־הַבָּשָׂ֖ר ח֑וּצָה וְעֶ֖צֶם לֹ֥א תִשְׁבְּרוּ־בֽוֹ׃
+TOK: 0:בְּבַ֤יִת 1:אֶחָד֙ 2:יֵאָכֵ֔ל 3:לֹא־ 4:תוֹצִ֧יא 5:מִן־ 6:הַבַּ֛יִת 7:מִן־ 8:הַבָּשָׂ֖ר 9:ח֑וּצָה 10:וְעֶ֖צֶם 11:לֹ֥א 12:תִשְׁבְּרוּ־ 13:בֽוֹ׃
+EN: It must be eaten inside one house#0. You are not#0 to take any#0 of#0 the#0 meat outside the#1 house#1, and you may not#1 break any#1 of#1 the#2 bones.
+g 0 = inside + house#0
+g 1 = one
+g 2 = It must be eaten
+g 3 = not#0
+g 4 = You are + to take
+g 6 = the#1 house
+g 7 = any#0 of
+g 8 = the#0 meat
+g 9 = outside
+g 10 = and + any#1 of the bones
+g 11 = not#1
+g 12 = you may + break
+s 5 = BSB leaves the source מִן (from) implicit with the separate direction “outside”.
+s 13 = בּוֹ (in it) has no separate English word after the bones are specified.
+
+@ 12:47
+HE: כָּל־עֲדַ֥ת יִשְׂרָאֵ֖ל יַעֲשׂ֥וּ אֹתֽוֹ׃
+TOK: 0:כָּל־ 1:עֲדַ֥ת 2:יִשְׂרָאֵ֖ל 3:יַעֲשׂ֥וּ 4:אֹתֽוֹ׃
+EN: The whole congregation of Israel must celebrate it.
+g 0 = The whole
+g 1 = congregation
+g 2 = of Israel
+g 3 = must celebrate
+g 4 = it
+
+@ 12:48
+HE: וְכִֽי־יָג֨וּר אִתְּךָ֜ גֵּ֗ר וְעָ֣שָׂה פֶסַח֮ לַיהוָה֒ הִמּ֧וֹל ל֣וֹ כָל־זָכָ֗ר וְאָז֙ יִקְרַ֣ב לַעֲשֹׂת֔וֹ וְהָיָ֖ה כְּאֶזְרַ֣ח הָאָ֑רֶץ וְכָל־עָרֵ֖ל לֹֽא־יֹ֥אכַל בּֽוֹ׃
+TOK: 0:וְכִֽי־ 1:יָג֨וּר 2:אִתְּךָ֜ 3:גֵּ֗ר 4:וְעָ֣שָׂה 5:פֶסַח֮ 6:לַיהוָה֒ 7:הִמּ֧וֹל 8:ל֣וֹ 9:כָל־ 10:זָכָ֗ר 11:וְאָז֙ 12:יִקְרַ֣ב 13:לַעֲשֹׂת֔וֹ 14:וְהָיָ֖ה 15:כְּאֶזְרַ֣ח 16:הָאָ֑רֶץ 17:וְכָל־ 18:עָרֵ֖ל 19:לֹֽא־ 20:יֹ֥אכַל 21:בּֽוֹ׃
+EN: If a#0 foreigner resides with you and#0 wants to#0 celebrate#0 the#0 LORD’s Passover, all the#1 males in the#2 household must be#0 circumcised; then he#0 may#0 come near to#1 celebrate#1 it#0, and#1 he#1 shall be#1 like a#1 native of#0 the#3 land. But no uncircumcised man may#1 eat of#1 it#1.
+g 0 = If
+g 1 = resides
+g 2 = with you
+g 3 = a#0 foreigner
+g 4 = and#0 + celebrate#0
+g 5 = Passover
+g 6 = the#0 LORD’s
+g 7 = must be circumcised
+g 9 = all the
+g 10 = males
+g 11 = then
+g 12 = he#0 may come near
+g 13 = to#1 celebrate it
+g 14 = and#1 he shall be
+g 15 = like a native
+g 16 = of#0 the land
+g 17 = But
+g 18 = uncircumcised man
+g 19 = no
+g 20 = may#1 eat
+g 21 = of#1 it
+s 8 = לוֹ (for him) is implicit in the household's obligation.
+t wants to = Supplied wish expressing the condition for the person who celebrates.
+t in the household = Supplied specification of the males subject to circumcision.
+
+@ 12:49
+HE: תּוֹרָ֣ה אַחַ֔ת יִהְיֶ֖ה לָֽאֶזְרָ֑ח וְלַגֵּ֖ר הַגָּ֥ר בְּתוֹכְכֶֽם׃
+TOK: 0:תּוֹרָ֣ה 1:אַחַ֔ת 2:יִהְיֶ֖ה 3:לָֽאֶזְרָ֑ח 4:וְלַגֵּ֖ר 5:הַגָּ֥ר 6:בְּתוֹכְכֶֽם׃
+EN: The same law shall apply to both the#0 native and the#1 foreigner who resides among you.”
+g 0 = law
+g 1 = The same
+g 2 = shall apply
+g 3 = to + the#0 native
+g 4 = and the foreigner
+g 5 = who resides
+g 6 = among you
+t both = Supplied correlative emphasis before the two recipients.
+
+@ 12:50
+HE: וַֽיַּעֲשׂ֖וּ כָּל־בְּנֵ֣י יִשְׂרָאֵ֑ל כַּאֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֶת־מֹשֶׁ֥ה וְאֶֽת־אַהֲרֹ֖ן כֵּ֥ן עָשֽׂוּ׃
+TOK: 0:וַֽיַּעֲשׂ֖וּ 1:כָּל־ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֑ל 4:כַּאֲשֶׁ֨ר 5:צִוָּ֧ה 6:יְהוָ֛ה 7:אֶת־ 8:מֹשֶׁ֥ה 9:וְאֶֽת־ 10:אַהֲרֹ֖ן 11:כֵּ֥ן 12:עָשֽׂוּ׃
+EN: Then all the#0 Israelites did#0 this—they did#1 just as the#1 LORD had commanded Moses and Aaron.
+g 0 = Then + did#0
+g 1 = all
+g 2 3 = the#0 Israelites
+g 4 = just as
+g 5 = had commanded
+g 6 = the#1 LORD
+g 8 = Moses
+g 9 = and
+g 10 = Aaron
+g 11 = this
+g 12 = they did
+s 7 = The object marker has no English counterpart.
+
+@ 12:51
+HE: וַיְהִ֕י בְּעֶ֖צֶם הַיּ֣וֹם הַזֶּ֑ה הוֹצִ֨יא יְהוָ֜ה אֶת־בְּנֵ֧י יִשְׂרָאֵ֛ל מֵאֶ֥רֶץ מִצְרַ֖יִם עַל־צִבְאֹתָֽם׃
+TOK: 0:וַיְהִ֕י 1:בְּעֶ֖צֶם 2:הַיּ֣וֹם 3:הַזֶּ֑ה 4:הוֹצִ֨יא 5:יְהוָ֜ה 6:אֶת־ 7:בְּנֵ֧י 8:יִשְׂרָאֵ֛ל 9:מֵאֶ֥רֶץ 10:מִצְרַ֖יִם 11:עַל־ 12:צִבְאֹתָֽם׃
+EN: And on that very day the#0 LORD brought the#1 Israelites out of#0 the#2 land of#1 Egypt by their divisions.
+g 0 = And
+g 1 = on + very
+g 2 = day
+g 3 = that
+g 4 = brought
+g 5 = the#0 LORD
+g 7 8 = the#1 Israelites
+g 9 = out of the land
+g 10 = of#1 Egypt
+g 11 = by
+g 12 = their divisions
+s 6 = The object marker has no English counterpart.

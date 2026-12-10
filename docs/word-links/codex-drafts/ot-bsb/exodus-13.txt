@@ -1,0 +1,448 @@
+# Old Testament BSB review: Exodus 13
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 13:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = לֵאמֹר (saying) opens the following quotation without a separate English word.
+
+@ 13:2
+HE: קַדֶּשׁ־לִ֨י כָל־בְּכ֜וֹר פֶּ֤טֶר כָּל־רֶ֙חֶם֙ בִּבְנֵ֣י יִשְׂרָאֵ֔ל בָּאָדָ֖ם וּבַבְּהֵמָ֑ה לִ֖י הֽוּא׃
+TOK: 0:קַדֶּשׁ־ 1:לִ֨י 2:כָל־ 3:בְּכ֜וֹר 4:פֶּ֤טֶר 5:כָּל־ 6:רֶ֙חֶם֙ 7:בִּבְנֵ֣י 8:יִשְׂרָאֵ֔ל 9:בָּאָדָ֖ם 10:וּבַבְּהֵמָ֑ה 11:לִ֖י 12:הֽוּא׃
+EN: “Consecrate to#0 Me#0 every#0 firstborn#0 male. The firstborn#1 from every#1 womb among the Israelites belongs to#1 Me#1, both of man and beast.”
+g 0 = Consecrate
+g 1 = to#0 Me
+g 2 = every#0
+g 3 = firstborn#0 male
+g 4 = The firstborn
+g 5 = from every
+g 6 = womb
+g 7 8 = among the Israelites
+g 9 = of man
+g 10 = and beast
+g 11 = to#1 Me
+g 12 = belongs // The printed pronoun acts as the copula in the BSB's possession statement.
+t both = Supplied correlative before “of man and beast”.
+
+@ 13:3
+HE: וַיֹּ֨אמֶר מֹשֶׁ֜ה אֶל־הָעָ֗ם זָכ֞וֹר אֶת־הַיּ֤וֹם הַזֶּה֙ אֲשֶׁ֨ר יְצָאתֶ֤ם מִמִּצְרַ֙יִם֙ מִבֵּ֣ית עֲבָדִ֔ים כִּ֚י בְּחֹ֣זֶק יָ֔ד הוֹצִ֧יא יְהֹוָ֛ה אֶתְכֶ֖ם מִזֶּ֑ה וְלֹ֥א יֵאָכֵ֖ל חָמֵֽץ׃
+TOK: 0:וַיֹּ֨אמֶר 1:מֹשֶׁ֜ה 2:אֶל־ 3:הָעָ֗ם 4:זָכ֞וֹר 5:אֶת־ 6:הַיּ֤וֹם 7:הַזֶּה֙ 8:אֲשֶׁ֨ר 9:יְצָאתֶ֤ם 10:מִמִּצְרַ֙יִם֙ 11:מִבֵּ֣ית 12:עֲבָדִ֔ים 13:כִּ֚י 14:בְּחֹ֣זֶק 15:יָ֔ד 16:הוֹצִ֧יא 17:יְהֹוָ֛ה 18:אֶתְכֶ֖ם 19:מִזֶּ֑ה 20:וְלֹ֥א 21:יֵאָכֵ֖ל 22:חָמֵֽץ׃
+EN: So Moses told the#0 people, “Remember this day#0, the#1 day#1 you#0 came out#0 of#0 Egypt, out#1 of#1 the#2 house of#2 slavery; for the#3 LORD brought you#1 out#2 of#3 it by the#4 strength of#4 His hand. And nothing leavened shall be eaten.
+g 0 = So + told
+g 1 = Moses
+g 3 = the#0 people
+g 4 = Remember
+g 6 = day#0
+g 7 = this
+g 8 = the#1 day
+g 9 = you#0 came out
+g 10 = of#0 Egypt
+g 11 = out#1 of the house
+g 12 = of#2 slavery
+g 13 = for
+g 14 = by the strength
+g 15 = of#4 + hand
+g 16 = brought + out#2
+g 17 = the#3 LORD
+g 18 = you#1
+g 19 = of#3 it
+g 20 = And nothing
+g 21 = shall be eaten
+g 22 = leavened
+s 2 = BSB's direct object of “told” leaves אֶל (to) implicit.
+s 5 = The object marker has no English counterpart.
+t His = Supplied possessive; יָד (hand) has no suffix.
+
+@ 13:4
+HE: הַיּ֖וֹם אַתֶּ֣ם יֹצְאִ֑ים בְּחֹ֖דֶשׁ הָאָבִֽיב׃
+TOK: 0:הַיּ֖וֹם 1:אַתֶּ֣ם 2:יֹצְאִ֑ים 3:בְּחֹ֖דֶשׁ 4:הָאָבִֽיב׃
+EN: Today, in the month of Abib, you are leaving.
+g 0 = Today
+g 1 = you
+g 2 = are leaving
+g 3 = in the month
+g 4 = of Abib
+
+@ 13:5
+HE: וְהָיָ֣ה כִֽי־יְבִֽיאֲךָ֣ יְהוָ֡ה אֶל־אֶ֣רֶץ הַֽ֠כְּנַעֲנִי וְהַחִתִּ֨י וְהָאֱמֹרִ֜י וְהַחִוִּ֣י וְהַיְבוּסִ֗י אֲשֶׁ֨ר נִשְׁבַּ֤ע לַאֲבֹתֶ֙יךָ֙ לָ֣תֶת לָ֔ךְ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָ֑שׁ וְעָבַדְתָּ֛ אֶת־הָעֲבֹדָ֥ה הַזֹּ֖את בַּחֹ֥דֶשׁ הַזֶּֽה׃
+TOK: 0:וְהָיָ֣ה 1:כִֽי־ 2:יְבִֽיאֲךָ֣ 3:יְהוָ֡ה 4:אֶל־ 5:אֶ֣רֶץ 6:הַֽ֠כְּנַעֲנִי 7:וְהַחִתִּ֨י 8:וְהָאֱמֹרִ֜י 9:וְהַחִוִּ֣י 10:וְהַיְבוּסִ֗י 11:אֲשֶׁ֨ר 12:נִשְׁבַּ֤ע 13:לַאֲבֹתֶ֙יךָ֙ 14:לָ֣תֶת 15:לָ֔ךְ 16:אֶ֛רֶץ 17:זָבַ֥ת 18:חָלָ֖ב 19:וּדְבָ֑שׁ 20:וְעָבַדְתָּ֛ 21:אֶת־ 22:הָעֲבֹדָ֥ה 23:הַזֹּ֖את 24:בַּחֹ֥דֶשׁ 25:הַזֶּֽה׃
+EN: And when the#0 LORD brings you#0 into the#1 land#0 of the#2 Canaanites, Hittites, Amorites, Hivites, and#0 Jebusites—the#3 land#1 He#0 swore to your fathers that He#1 would give you#1, a land#2 flowing with milk and#1 honey—you#2 shall keep this#0 service in this#1 month.
+g 0 = And
+g 1 = when
+g 2 = brings you
+g 3 = the#0 LORD
+g 4 = into
+g 5 = the#1 land + the#3 land // BSB restates the land when it introduces the oath.
+g 6 = of the Canaanites
+g 7 = Hittites
+g 8 = Amorites
+g 9 = Hivites
+g 10 = and#0 Jebusites
+g 12 = He#0 swore
+g 13 = to your fathers
+g 14 = that He would give
+g 15 = you#1
+g 16 = a land
+g 17 = flowing
+g 18 = with milk
+g 19 = and#1 honey
+g 20 = you#2 shall keep
+g 22 = service
+g 23 = this#0
+g 24 = in + month
+g 25 = this#1
+s 11 = The relative is implicit in “the land He swore”.
+s 21 = The object marker has no English counterpart.
+
+@ 13:6
+HE: שִׁבְעַ֥ת יָמִ֖ים תֹּאכַ֣ל מַצֹּ֑ת וּבַיּוֹם֙ הַשְּׁבִיעִ֔י חַ֖ג לַיהוָֽה׃
+TOK: 0:שִׁבְעַ֥ת 1:יָמִ֖ים 2:תֹּאכַ֣ל 3:מַצֹּ֑ת 4:וּבַיּוֹם֙ 5:הַשְּׁבִיעִ֔י 6:חַ֖ג 7:לַיהוָֽה׃
+EN: For seven days you are to#0 eat unleavened bread, and on the#0 seventh day there shall be a feast to#1 the#1 LORD.
+g 0 = seven
+g 1 = For + days
+g 2 = you are to eat
+g 3 = unleavened bread
+g 4 = and on + day
+g 5 = the#0 seventh
+g 6 = a feast
+g 7 = to#1 the LORD
+t there shall be = Supplied existential verb in the nominal clause about the feast.
+
+@ 13:7
+HE: מַצּוֹת֙ יֵֽאָכֵ֔ל אֵ֖ת שִׁבְעַ֣ת הַיָּמִ֑ים וְלֹֽא־יֵרָאֶ֨ה לְךָ֜ חָמֵ֗ץ וְלֹֽא־יֵרָאֶ֥ה לְךָ֛ שְׂאֹ֖ר בְּכָל־גְּבֻלֶֽךָ׃
+TOK: 0:מַצּוֹת֙ 1:יֵֽאָכֵ֔ל 2:אֵ֖ת 3:שִׁבְעַ֣ת 4:הַיָּמִ֑ים 5:וְלֹֽא־ 6:יֵרָאֶ֨ה 7:לְךָ֜ 8:חָמֵ֗ץ 9:וְלֹֽא־ 10:יֵרָאֶ֥ה 11:לְךָ֛ 12:שְׂאֹ֖ר 13:בְּכָל־ 14:גְּבֻלֶֽךָ׃
+EN: Unleavened bread shall#0 be#0 eaten during those seven days. Nothing leavened may be#1 found#0 among you, nor shall#1 leaven be#2 found#1 anywhere within your borders.
+g 0 = Unleavened bread
+g 1 = shall#0 be eaten
+g 3 = seven
+g 4 = during those + days
+g 5 = Nothing
+g 6 = may be found
+g 7 = among you
+g 8 = leavened
+g 9 = nor
+g 10 = shall#1 + be#2 found
+g 12 = leaven
+g 13 = anywhere within
+g 14 = your borders
+s 2 = The accusative marker before the duration has no separate English word.
+s 11 = The second לְךָ (for you) is left implicit after “among you” in the first clause.
+
+@ 13:8
+HE: וְהִגַּדְתָּ֣ לְבִנְךָ֔ בַּיּ֥וֹם הַה֖וּא לֵאמֹ֑ר בַּעֲב֣וּר זֶ֗ה עָשָׂ֤ה יְהוָה֙ לִ֔י בְּצֵאתִ֖י מִמִּצְרָֽיִם׃
+TOK: 0:וְהִגַּדְתָּ֣ 1:לְבִנְךָ֔ 2:בַּיּ֥וֹם 3:הַה֖וּא 4:לֵאמֹ֑ר 5:בַּעֲב֣וּר 6:זֶ֗ה 7:עָשָׂ֤ה 8:יְהוָה֙ 9:לִ֔י 10:בְּצֵאתִ֖י 11:מִמִּצְרָֽיִם׃
+EN: And on that day you are to#0 explain to#1 your son, ‘This is because of#0 what the LORD did for me when I came out of#1 Egypt.’
+g 0 = And + you are to explain
+g 1 = to#1 your son
+g 2 = on + day
+g 3 = that
+g 5 = because of
+g 6 = This
+g 7 = did
+g 8 = the LORD
+g 9 = for me
+g 10 = when I came out
+g 11 = of#1 Egypt
+s 4 = לֵאמֹר (saying) marks the quotation without a separate English word.
+t is = Supplied copula in the English explanation.
+t what = Supplied relative introducing what the LORD did.
+
+@ 13:9
+HE: וְהָיָה֩ לְךָ֨ לְא֜וֹת עַל־יָדְךָ֗ וּלְזִכָּרוֹן֙ בֵּ֣ין עֵינֶ֔יךָ לְמַ֗עַן תִּהְיֶ֛ה תּוֹרַ֥ת יְהוָ֖ה בְּפִ֑יךָ כִּ֚י בְּיָ֣ד חֲזָקָ֔ה הוֹצִֽאֲךָ֥ יְהֹוָ֖ה מִמִּצְרָֽיִם׃
+TOK: 0:וְהָיָה֩ 1:לְךָ֨ 2:לְא֜וֹת 3:עַל־ 4:יָדְךָ֗ 5:וּלְזִכָּרוֹן֙ 6:בֵּ֣ין 7:עֵינֶ֔יךָ 8:לְמַ֗עַן 9:תִּהְיֶ֛ה 10:תּוֹרַ֥ת 11:יְהוָ֖ה 12:בְּפִ֑יךָ 13:כִּ֚י 14:בְּיָ֣ד 15:חֲזָקָ֔ה 16:הוֹצִֽאֲךָ֥ 17:יְהֹוָ֖ה 18:מִמִּצְרָֽיִם׃
+EN: It shall be#0 a#0 sign for you#0 on#0 your#0 hand#0 and a#1 reminder on#1 your#1 forehead that the#0 Law of#0 the#1 LORD#0 is to be#1 on#2 your#2 lips. For with a#2 mighty hand#1 the#2 LORD#1 brought you#1 out of#1 Egypt.
+g 0 = It shall be
+g 1 = for you
+g 2 = a#0 sign
+g 3 = on#0
+g 4 = your#0 hand
+g 5 = and a reminder
+g 6 7 = on#1 your forehead // בֵּין עֵינֶיךָ (between your eyes) identifies the forehead.
+g 8 = that
+g 9 = is to be
+g 10 = the#0 Law
+g 11 = of#0 the LORD
+g 12 = on#2 your lips
+g 13 = For
+g 14 = with + hand#1
+g 15 = a#2 mighty
+g 16 = brought you out
+g 17 = the#2 LORD
+g 18 = of#1 Egypt
+
+@ 13:10
+HE: וְשָׁמַרְתָּ֛ אֶת־הַחֻקָּ֥ה הַזֹּ֖את לְמוֹעֲדָ֑הּ מִיָּמִ֖ים יָמִֽימָה׃
+TOK: 0:וְשָׁמַרְתָּ֛ 1:אֶת־ 2:הַחֻקָּ֥ה 3:הַזֹּ֖את 4:לְמוֹעֲדָ֑הּ 5:מִיָּמִ֖ים 6:יָמִֽימָה׃
+EN: Therefore you shall keep this statute at the appointed time year#0 after year#1.
+g 0 = Therefore you shall keep
+g 2 = statute
+g 3 = this
+g 4 = at the appointed time
+g 5 6 = year after year // The Hebrew expression measures the recurring time from days to days.
+s 1 = The object marker has no English counterpart.
+
+@ 13:11
+HE: וְהָיָ֞ה כִּֽי־יְבִֽאֲךָ֤ יְהוָה֙ אֶל־אֶ֣רֶץ הַֽכְּנַעֲנִ֔י כַּאֲשֶׁ֛ר נִשְׁבַּ֥ע לְךָ֖ וְלַֽאֲבֹתֶ֑יךָ וּנְתָנָ֖הּ לָֽךְ׃
+TOK: 0:וְהָיָ֞ה 1:כִּֽי־ 2:יְבִֽאֲךָ֤ 3:יְהוָה֙ 4:אֶל־ 5:אֶ֣רֶץ 6:הַֽכְּנַעֲנִ֔י 7:כַּאֲשֶׁ֛ר 8:נִשְׁבַּ֥ע 9:לְךָ֖ 10:וְלַֽאֲבֹתֶ֑יךָ 11:וּנְתָנָ֖הּ 12:לָֽךְ׃
+EN: And after the#0 LORD brings you#0 into the#1 land of the#2 Canaanites and#0 gives it to#0 you#1, as He swore to#1 you#2 and#1 your fathers,
+g 0 = And
+g 1 = after
+g 2 = brings you
+g 3 = the#0 LORD
+g 4 = into
+g 5 = the#1 land
+g 6 = of the Canaanites
+g 7 = as
+g 8 = He swore
+g 9 = to#1 you
+g 10 = and#1 your fathers
+g 11 = and#0 gives it
+g 12 = to#0 you
+
+@ 13:12
+HE: וְהַעֲבַרְתָּ֥ כָל־פֶּֽטֶר־רֶ֖חֶם לַֽיהֹוָ֑ה וְכָל־פֶּ֣טֶר׀ שֶׁ֣גֶר בְּהֵמָ֗ה אֲשֶׁ֨ר יִהְיֶ֥ה לְךָ֛ הַזְּכָרִ֖ים לַיהוָֽה׃
+TOK: 0:וְהַעֲבַרְתָּ֥ 1:כָל־ 2:פֶּֽטֶר־ 3:רֶ֖חֶם 4:לַֽיהֹוָ֑ה 5:וְכָל־ 6:פֶּ֣טֶר׀ 7:שֶׁ֣גֶר 8:בְּהֵמָ֗ה 9:אֲשֶׁ֨ר 10:יִהְיֶ֥ה 11:לְךָ֛ 12:הַזְּכָרִ֖ים 13:לַיהוָֽה׃
+EN: you are to#0 present to#1 the#0 LORD#0 the#1 firstborn#0 male of#0 every womb. All the#2 firstborn#1 males of#1 your livestock belong to#2 the#3 LORD#1.
+g 0 = you are to present
+g 1 = of#0 every
+g 2 = the#1 firstborn
+g 3 = womb
+g 4 = to#1 the LORD
+g 5 = All
+g 6 7 = the#2 firstborn // פֶּטֶר שֶׁגֶר is the first offspring.
+g 8 = of#1 + livestock
+g 11 = your
+g 12 = males
+g 13 = to#2 the LORD
+s 9 10 = The BSB renders “which shall be yours” through the possessive from לְךָ.
+t male = Supplied specification; the first womb expression has no word for “male”.
+t belong = Supplied verb in the nominal clause about the LORD's possession.
+
+@ 13:13
+HE: וְכָל־פֶּ֤טֶר חֲמֹר֙ תִּפְדֶּ֣ה בְשֶׂ֔ה וְאִם־לֹ֥א תִפְדֶּ֖ה וַעֲרַפְתּ֑וֹ וְכֹ֨ל בְּכ֥וֹר אָדָ֛ם בְּבָנֶ֖יךָ תִּפְדֶּֽה׃
+TOK: 0:וְכָל־ 1:פֶּ֤טֶר 2:חֲמֹר֙ 3:תִּפְדֶּ֣ה 4:בְשֶׂ֔ה 5:וְאִם־ 6:לֹ֥א 7:תִפְדֶּ֖ה 8:וַעֲרַפְתּ֑וֹ 9:וְכֹ֨ל 10:בְּכ֥וֹר 11:אָדָ֛ם 12:בְּבָנֶ֖יךָ 13:תִּפְדֶּֽה׃
+EN: You must#0 redeem#0 every#0 firstborn#0 donkey with a lamb, and if you#0 do not redeem#1 it, you#1 are to break its neck. And every#1 firstborn#1 of your sons you#2 must#1 redeem#2.
+g 0 = every#0
+g 1 = firstborn#0
+g 2 = donkey
+g 3 = You must redeem
+g 4 = with a lamb
+g 5 = and if
+g 6 = not
+g 7 = you#0 do + redeem#1
+g 8 = you#1 are to break its neck
+g 9 = And every
+g 10 = firstborn#1
+g 12 = of your sons
+g 13 = you#2 must redeem
+s 11 = אָדָם (human) is implicit in the reference to the firstborn among the sons.
+t it = Supplied object; the second תִפְדֶּה has no object suffix.
+
+@ 13:14
+HE: וְהָיָ֞ה כִּֽי־יִשְׁאָלְךָ֥ בִנְךָ֛ מָחָ֖ר לֵאמֹ֣ר מַה־זֹּ֑את וְאָמַרְתָּ֣ אֵלָ֔יו בְּחֹ֣זֶק יָ֗ד הוֹצִיאָ֧נוּ יְהוָ֛ה מִמִּצְרַ֖יִם מִבֵּ֥ית עֲבָדִֽים׃
+TOK: 0:וְהָיָ֞ה 1:כִּֽי־ 2:יִשְׁאָלְךָ֥ 3:בִנְךָ֛ 4:מָחָ֖ר 5:לֵאמֹ֣ר 6:מַה־ 7:זֹּ֑את 8:וְאָמַרְתָּ֣ 9:אֵלָ֔יו 10:בְּחֹ֣זֶק 11:יָ֗ד 12:הוֹצִיאָ֧נוּ 13:יְהוָ֛ה 14:מִמִּצְרַ֖יִם 15:מִבֵּ֥ית 16:עֲבָדִֽים׃
+EN: In the#0 future, when your son asks you#0, ‘What does this mean?’ you#1 are to tell him, ‘With a mighty hand the#1 LORD brought us out#0 of#0 Egypt, out#1 of#1 the#2 house of#2 slavery.
+g 1 = when
+g 2 = asks you
+g 3 = your son
+g 4 = In the future
+g 6 = What
+g 7 = this
+g 8 = you#1 are to tell
+g 9 = him
+g 10 = With a mighty
+g 11 = hand
+g 12 = brought us out
+g 13 = the#1 LORD
+g 14 = of#0 Egypt
+g 15 = out#1 of the house
+g 16 = of#2 slavery
+s 0 = The Hebrew temporal frame וְהָיָה has no separate counterpart in “when”.
+s 5 = לֵאמֹר (saying) marks the child's question without a separate English word.
+t does = Supplied auxiliary in the English question.
+t mean = Supplied verb; the Hebrew question is “What is this?”.
+
+@ 13:15
+HE: וַיְהִ֗י כִּֽי־הִקְשָׁ֣ה פַרְעֹה֮ לְשַׁלְּחֵנוּ֒ וַיַּהֲרֹ֨ג יְהֹוָ֤ה כָּל־בְּכוֹר֙ בְּאֶ֣רֶץ מִצְרַ֔יִם מִבְּכֹ֥ר אָדָ֖ם וְעַד־בְּכ֣וֹר בְּהֵמָ֑ה עַל־כֵּן֩ אֲנִ֨י זֹבֵ֜חַ לַֽיהוָ֗ה כָּל־פֶּ֤טֶר רֶ֙חֶם֙ הַזְּכָרִ֔ים וְכָל־בְּכ֥וֹר בָּנַ֖י אֶפְדֶּֽה׃
+TOK: 0:וַיְהִ֗י 1:כִּֽי־ 2:הִקְשָׁ֣ה 3:פַרְעֹה֮ 4:לְשַׁלְּחֵנוּ֒ 5:וַיַּהֲרֹ֨ג 6:יְהֹוָ֤ה 7:כָּל־ 8:בְּכוֹר֙ 9:בְּאֶ֣רֶץ 10:מִצְרַ֔יִם 11:מִבְּכֹ֥ר 12:אָדָ֖ם 13:וְעַד־ 14:בְּכ֣וֹר 15:בְּהֵמָ֑ה 16:עַל־ 17:כֵּן֩ 18:אֲנִ֨י 19:זֹבֵ֜חַ 20:לַֽיהוָ֗ה 21:כָּל־ 22:פֶּ֤טֶר 23:רֶ֙חֶם֙ 24:הַזְּכָרִ֔ים 25:וְכָל־ 26:בְּכ֥וֹר 27:בָּנַ֖י 28:אֶפְדֶּֽה׃
+EN: And when Pharaoh stubbornly refused to#0 let us go, the#0 LORD#0 killed every#0 firstborn#0 in the#1 land of#0 Egypt, both of#1 man and beast. This is why I#0 sacrifice to#1 the#2 LORD#1 the#3 firstborn#1 male of#2 every#1 womb, but I#1 redeem all the#4 firstborn#2 of#3 my sons.’
+g 0 = And
+g 1 = when
+g 2 = stubbornly refused
+g 3 = Pharaoh
+g 4 = to#0 let us go
+g 5 = killed
+g 6 = the#0 LORD
+g 7 = every#0
+g 8 = firstborn#0
+g 9 = in the land
+g 10 = of#0 Egypt
+g 11 = both
+g 12 = of#1 man
+g 13 = and
+g 15 = beast
+g 16 17 = This is why
+g 18 = I#0
+g 19 = sacrifice
+g 20 = to#1 the LORD
+g 21 = of#2 every
+g 22 = the#3 firstborn
+g 23 = womb
+g 24 = male
+g 25 = but + all
+g 26 = the#4 firstborn
+g 27 = of#3 my sons
+g 28 = I#1 redeem
+s 14 = The BSB states “firstborn” once for both humans and animals.
+
+@ 13:16
+HE: וְהָיָ֤ה לְאוֹת֙ עַל־יָ֣דְכָ֔ה וּלְטוֹטָפֹ֖ת בֵּ֣ין עֵינֶ֑יךָ כִּ֚י בְּחֹ֣זֶק יָ֔ד הוֹצִיאָ֥נוּ יְהוָ֖ה מִמִּצְרָֽיִם׃
+TOK: 0:וְהָיָ֤ה 1:לְאוֹת֙ 2:עַל־ 3:יָ֣דְכָ֔ה 4:וּלְטוֹטָפֹ֖ת 5:בֵּ֣ין 6:עֵינֶ֑יךָ 7:כִּ֚י 8:בְּחֹ֣זֶק 9:יָ֔ד 10:הוֹצִיאָ֥נוּ 11:יְהוָ֖ה 12:מִמִּצְרָֽיִם׃
+EN: So it shall serve as a#0 sign on#0 your#0 hand#0 and a#1 symbol on#1 your#1 forehead, for with a#2 mighty hand#1 the LORD brought us out of Egypt.”
+g 0 = So it shall serve
+g 1 = as a sign
+g 2 = on#0
+g 3 = your#0 hand
+g 4 = and a symbol
+g 5 6 = on#1 your forehead // בֵּין עֵינֶיךָ (between your eyes) identifies the forehead.
+g 7 = for
+g 8 = with a mighty
+g 9 = hand#1
+g 10 = brought us out
+g 11 = the LORD
+g 12 = of Egypt
+
+@ 13:17
+HE: וַיְהִ֗י בְּשַׁלַּ֣ח פַּרְעֹה֮ אֶת־הָעָם֒ וְלֹא־נָחָ֣ם אֱלֹהִ֗ים דֶּ֚רֶךְ אֶ֣רֶץ פְּלִשְׁתִּ֔ים כִּ֥י קָר֖וֹב ה֑וּא כִּ֣י׀ אָמַ֣ר אֱלֹהִ֗ים פֶּֽן־יִנָּחֵ֥ם הָעָ֛ם בִּרְאֹתָ֥ם מִלְחָמָ֖ה וְשָׁ֥בוּ מִצְרָֽיְמָה׃
+TOK: 0:וַיְהִ֗י 1:בְּשַׁלַּ֣ח 2:פַּרְעֹה֮ 3:אֶת־ 4:הָעָם֒ 5:וְלֹא־ 6:נָחָ֣ם 7:אֱלֹהִ֗ים 8:דֶּ֚רֶךְ 9:אֶ֣רֶץ 10:פְּלִשְׁתִּ֔ים 11:כִּ֥י 12:קָר֖וֹב 13:ה֑וּא 14:כִּ֣י׀ 15:אָמַ֣ר 16:אֱלֹהִ֗ים 17:פֶּֽן־ 18:יִנָּחֵ֥ם 19:הָעָ֛ם 20:בִּרְאֹתָ֥ם 21:מִלְחָמָ֖ה 22:וְשָׁ֥בוּ 23:מִצְרָֽיְמָה׃
+EN: When Pharaoh let the#0 people#0 go, God#0 did not lead them along the#1 road through the#2 land of the#3 Philistines, though it was shorter. For God#1 said, “If the#4 people#1 face war, they might change their minds and return to Egypt.”
+g 1 = When + let + go
+g 2 = Pharaoh
+g 4 = the#0 people
+g 5 = not
+g 6 = did + lead them
+g 7 = God#0
+g 8 = along the road
+g 9 = through the land
+g 10 = of the Philistines
+g 11 = though
+g 12 = shorter
+g 13 = it
+g 14 = For
+g 15 = said
+g 16 = God#1
+g 17 18 = might change their minds // פֶּן (lest) marks the feared possibility that they will reconsider.
+g 19 = they
+g 20 = If the people face // BSB names the people for the suffix of בִּרְאֹתָם (when they see).
+g 21 = war
+g 22 = and return
+g 23 = to Egypt
+s 0 = The Hebrew narrative opening has no separate counterpart before “When”.
+s 3 = The object marker has no English counterpart.
+t was = Supplied copula before “shorter”.
+
+@ 13:18
+HE: וַיַּסֵּ֨ב אֱלֹהִ֧ים׀ אֶת־הָעָ֛ם דֶּ֥רֶךְ הַמִּדְבָּ֖ר יַם־ס֑וּף וַחֲמֻשִׁ֛ים עָל֥וּ בְנֵי־יִשְׂרָאֵ֖ל מֵאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וַיַּסֵּ֨ב 1:אֱלֹהִ֧ים׀ 2:אֶת־ 3:הָעָ֛ם 4:דֶּ֥רֶךְ 5:הַמִּדְבָּ֖ר 6:יַם־ 7:ס֑וּף 8:וַחֲמֻשִׁ֛ים 9:עָל֥וּ 10:בְנֵי־ 11:יִשְׂרָאֵ֖ל 12:מֵאֶ֥רֶץ 13:מִצְרָֽיִם׃
+EN: So God led the#0 people around by the#1 way of#0 the#2 wilderness toward the#3 Red Sea. And the#4 Israelites left the#5 land of#1 Egypt arrayed for battle.
+g 0 = So + led + around + toward
+g 1 = God
+g 3 = the#0 people
+g 4 = by the way
+g 5 = of#0 the wilderness
+g 6 7 = the#3 Red Sea
+g 8 = And + arrayed for battle
+g 9 = left
+g 10 11 = the#4 Israelites
+g 12 = the#5 land
+g 13 = of#1 Egypt
+s 2 = The object marker has no English counterpart.
+
+@ 13:19
+HE: וַיִּקַּ֥ח מֹשֶׁ֛ה אֶת־עַצְמ֥וֹת יוֹסֵ֖ף עִמּ֑וֹ כִּי֩ הַשְׁבֵּ֨עַ הִשְׁבִּ֜יעַ אֶת־בְּנֵ֤י יִשְׂרָאֵל֙ לֵאמֹ֔ר פָּקֹ֨ד יִפְקֹ֤ד אֱלֹהִים֙ אֶתְכֶ֔ם וְהַעֲלִיתֶ֧ם אֶת־עַצְמֹתַ֛י מִזֶּ֖ה אִתְּכֶֽם׃
+TOK: 0:וַיִּקַּ֥ח 1:מֹשֶׁ֛ה 2:אֶת־ 3:עַצְמ֥וֹת 4:יוֹסֵ֖ף 5:עִמּ֑וֹ 6:כִּי֩ 7:הַשְׁבֵּ֨עַ 8:הִשְׁבִּ֜יעַ 9:אֶת־ 10:בְּנֵ֤י 11:יִשְׂרָאֵל֙ 12:לֵאמֹ֔ר 13:פָּקֹ֨ד 14:יִפְקֹ֤ד 15:אֱלֹהִים֙ 16:אֶתְכֶ֔ם 17:וְהַעֲלִיתֶ֧ם 18:אֶת־ 19:עַצְמֹתַ֛י 20:מִזֶּ֖ה 21:אִתְּכֶֽם׃
+EN: Moses took the#0 bones#0 of#0 Joseph#0 with#0 him because Joseph#1 had made the#1 sons of#1 Israel swear a solemn oath when he said, “God will surely attend to you#0, and then you#1 must carry my bones#1 with#1 you#2 from this place.”
+g 0 = took
+g 1 = Moses
+g 3 = the#0 bones
+g 4 = of#0 Joseph
+g 5 = with#0 him
+g 6 = because
+g 7 8 = had made + swear a solemn oath
+g 10 = the#1 sons
+g 11 = of#1 Israel
+g 12 = when he said
+g 13 14 = will surely attend to
+g 15 = God
+g 16 = you#0
+g 17 = and then you must carry
+g 19 = my bones
+g 20 = from this place
+g 21 = with#1 you
+s 2 9 18 = The object markers have no English counterpart.
+t Joseph#1 = Supplied name for the subject expressed only by the verb ending.
+
+@ 13:20
+HE: וַיִּסְע֖וּ מִסֻּכֹּ֑ת וַיַּחֲנ֣וּ בְאֵתָ֔ם בִּקְצֵ֖ה הַמִּדְבָּֽר׃
+TOK: 0:וַיִּסְע֖וּ 1:מִסֻּכֹּ֑ת 2:וַיַּחֲנ֣וּ 3:בְאֵתָ֔ם 4:בִּקְצֵ֖ה 5:הַמִּדְבָּֽר׃
+EN: They set out from Succoth and camped at Etham on the#0 edge of the#1 wilderness.
+g 0 = They set out
+g 1 = from Succoth
+g 2 = and camped
+g 3 = at Etham
+g 4 = on the edge
+g 5 = of the wilderness
+
+@ 13:21
+HE: וַֽיהוָ֡ה הֹלֵךְ֩ לִפְנֵיהֶ֨ם יוֹמָ֜ם בְּעַמּ֤וּד עָנָן֙ לַנְחֹתָ֣ם הַדֶּ֔רֶךְ וְלַ֛יְלָה בְּעַמּ֥וּד אֵ֖שׁ לְהָאִ֣יר לָהֶ֑ם לָלֶ֖כֶת יוֹמָ֥ם וָלָֽיְלָה׃
+TOK: 0:וַֽיהוָ֡ה 1:הֹלֵךְ֩ 2:לִפְנֵיהֶ֨ם 3:יוֹמָ֜ם 4:בְּעַמּ֤וּד 5:עָנָן֙ 6:לַנְחֹתָ֣ם 7:הַדֶּ֔רֶךְ 8:וְלַ֛יְלָה 9:בְּעַמּ֥וּד 10:אֵ֖שׁ 11:לְהָאִ֣יר 12:לָהֶ֑ם 13:לָלֶ֖כֶת 14:יוֹמָ֥ם 15:וָלָֽיְלָה׃
+EN: And the LORD went before them#0 in#0 a#0 pillar#0 of#0 cloud to#0 guide their way by#0 day#0, and in#1 a#1 pillar#1 of#1 fire to#1 give them#1 light by#1 night#0, so that they could travel by#2 day#1 or night#1.
+g 0 = And the LORD
+g 1 = went
+g 2 = before them
+g 3 = by#0 day
+g 4 = in#0 a pillar
+g 5 = of#0 cloud
+g 6 = to#0 guide + their
+g 7 = way
+g 8 = and + by#1 night
+g 9 = in#1 a pillar
+g 10 = of#1 fire
+g 11 = to#1 give + light
+g 12 = them#1
+g 13 = so that they could travel
+g 14 = by#2 day
+g 15 = or night
+
+@ 13:22
+HE: לֹֽא־יָמִ֞ישׁ עַמּ֤וּד הֶֽעָנָן֙ יוֹמָ֔ם וְעַמּ֥וּד הָאֵ֖שׁ לָ֑יְלָה לִפְנֵ֖י הָעָֽם׃
+TOK: 0:לֹֽא־ 1:יָמִ֞ישׁ 2:עַמּ֤וּד 3:הֶֽעָנָן֙ 4:יוֹמָ֔ם 5:וְעַמּ֥וּד 6:הָאֵ֖שׁ 7:לָ֑יְלָה 8:לִפְנֵ֖י 9:הָעָֽם׃
+EN: Neither the#0 pillar#0 of#0 cloud by#0 day nor the#1 pillar#1 of#1 fire by#1 night left its place before the#2 people.
+g 0 = Neither
+g 1 = left
+g 2 = the#0 pillar
+g 3 = of#0 cloud
+g 4 = by#0 day
+g 5 = nor the pillar
+g 6 = of#1 fire
+g 7 = by#1 night
+g 8 = before
+g 9 = the#2 people
+t its place = Supplied noun phrase describing what the pillar left.
