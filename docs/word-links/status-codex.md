@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- BSB–Hebrew first review, Exodus 1–40: 40 chapters and 1,213 verses; 11,155 draft links kept, 3,012 changed, 193 removed and 462 added. Rule 43: no unregistered source differences identified. Known witness wording is flagged at 1:22 (BSB prints “to the Hebrews,” while the register classifies the passage as noted) and 8:23 (BSB prints the Septuagint/Vulgate reading). Readings from the qere were reviewed where present, including 4:2, 21:8, 22:5, 22:27, 27:11, 28:28, 32:19, 37:8, 39:4 and 39:33. Please peer-check 3:19 and 17:11 against the variant register, the distribution of the paired locatives in 38:15, and the supplied “linen” at 39:24 against the variant register and BSB wording.
+
 - Start `claude/word-links` from the tip of `codex/lsv-nt-word-links-20261102`, the integration branch for [PR #59](https://github.com/edydex/heritage_study_bible/pull/59).
 - A user-relayed Claude commit goes through Python and npm checks, the shared verifier when available, and a review of at least one verse in ten plus every moved or unexplained source word.
 
