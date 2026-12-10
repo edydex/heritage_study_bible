@@ -1,0 +1,472 @@
+# Old Testament BSB review: Deuteronomy 17
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 17:1
+HE: לֹא־תִזְבַּח֩ לַיהוָ֨ה אֱלֹהֶ֜יךָ שׁ֣וֹר וָשֶׂ֗ה אֲשֶׁ֨ר יִהְיֶ֥ה בוֹ֙ מ֔וּם כֹּ֖ל דָּבָ֣ר רָ֑ע כִּ֧י תוֹעֲבַ֛ת יְהוָ֥ה אֱלֹהֶ֖יךָ הֽוּא׃
+TOK: 0:לֹא־ 1:תִזְבַּח֩ 2:לַיהוָ֨ה 3:אֱלֹהֶ֜יךָ 4:שׁ֣וֹר 5:וָשֶׂ֗ה 6:אֲשֶׁ֨ר 7:יִהְיֶ֥ה 8:בוֹ֙ 9:מ֔וּם 10:כֹּ֖ל 11:דָּבָ֣ר 12:רָ֑ע 13:כִּ֧י 14:תוֹעֲבַ֛ת 15:יְהוָ֥ה 16:אֱלֹהֶ֖יךָ 17:הֽוּא׃
+EN: You shall not sacrifice to#0 the#0 LORD#0 your#0 God#0 an ox or#0 a sheep with any defect or#1 serious flaw, for that is detestable to#1 the#1 LORD#1 your#1 God#1.
+g 0 = not
+g 1 = You shall + sacrifice
+g 2 = to#0 the LORD
+g 3 = your#0 God
+g 4 = an ox
+g 5 = or#0 a sheep
+g 8 = with
+g 9 = defect
+g 10 = any
+g 11 = flaw
+g 12 = serious
+g 13 = for
+g 14 = detestable
+g 15 = to#1 the LORD
+g 16 = your#1 God
+g 17 = that
+s 6 7 = English replaces the relative and existential construction with a phrase using with.
+t or#1 = English supplies a conjunction between the defective conditions.
+t is = English supplies the copula before detestable.
+
+@ 17:2
+HE: כִּֽי־יִמָּצֵ֤א בְקִרְבְּךָ֙ בְּאַחַ֣ד שְׁעָרֶ֔יךָ אֲשֶׁר־יְהוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֣ן לָ֑ךְ אִ֣ישׁ אוֹ־אִשָּׁ֗ה אֲשֶׁ֨ר יַעֲשֶׂ֧ה אֶת־הָרַ֛ע בְּעֵינֵ֥י יְהוָֽה־אֱלֹהֶ֖יךָ לַעֲבֹ֥ר בְּרִיתֽוֹ׃
+TOK: 0:כִּֽי־ 1:יִמָּצֵ֤א 2:בְקִרְבְּךָ֙ 3:בְּאַחַ֣ד 4:שְׁעָרֶ֔יךָ 5:אֲשֶׁר־ 6:יְהוָ֥ה 7:אֱלֹהֶ֖יךָ 8:נֹתֵ֣ן 9:לָ֑ךְ 10:אִ֣ישׁ 11:אוֹ־ 12:אִשָּׁ֗ה 13:אֲשֶׁ֨ר 14:יַעֲשֶׂ֧ה 15:אֶת־ 16:הָרַ֛ע 17:בְּעֵינֵ֥י 18:יְהוָֽה־ 19:אֱלֹהֶ֖יךָ 20:לַעֲבֹ֥ר 21:בְּרִיתֽוֹ׃
+EN: If a man or woman among you#0 in#0 one of#0 the#0 towns that the#1 LORD#0 your#0 God#0 gives you#1 is found doing evil in#1 the#2 sight of#1 the#3 LORD#1 your#1 God#1 by transgressing His covenant
+g 0 = If
+g 1 = is found
+g 2 = among you
+g 3 = in#0 one
+g 4 = of#0 the towns
+g 5 = that
+g 6 = the#1 LORD
+g 7 = your#0 God
+g 8 = gives
+g 9 = you#1
+g 10 = a man
+g 11 = or
+g 12 = woman
+g 14 = doing
+g 16 = evil
+g 17 = in#1 the sight
+g 18 = of#1 the LORD
+g 19 = your#1 God
+g 20 = by transgressing
+g 21 = His covenant
+s 13 = English uses the participle doing without a relative marker.
+s 15 = Direct object marker without separate wording.
+
+@ 17:3
+HE: וַיֵּ֗לֶךְ וַֽיַּעֲבֹד֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וַיִּשְׁתַּ֖חוּ לָהֶ֑ם וְלַשֶּׁ֣מֶשׁ׀ א֣וֹ לַיָּרֵ֗חַ א֛וֹ לְכָל־צְבָ֥א הַשָּׁמַ֖יִם אֲשֶׁ֥ר לֹא־צִוִּֽיתִי׃
+TOK: 0:וַיֵּ֗לֶךְ 1:וַֽיַּעֲבֹד֙ 2:אֱלֹהִ֣ים 3:אֲחֵרִ֔ים 4:וַיִּשְׁתַּ֖חוּ 5:לָהֶ֑ם 6:וְלַשֶּׁ֣מֶשׁ׀ 7:א֣וֹ 8:לַיָּרֵ֗חַ 9:א֛וֹ 10:לְכָל־ 11:צְבָ֥א 12:הַשָּׁמַ֖יִם 13:אֲשֶׁ֥ר 14:לֹא־ 15:צִוִּֽיתִי׃
+EN: and going to#0 worship other gods, bowing down to#1 them or#0 to#2 the#0 sun or#1 moon or#2 any of#0 the#1 host of#1 heaven—which I have forbidden—
+g 0 = and going
+g 1 = to#0 worship
+g 2 = gods
+g 3 = other
+g 4 = bowing down
+g 5 = to#1 them
+g 6 = or#0 to the sun
+g 7 = or#1
+g 8 = moon
+g 9 = or#2
+g 10 = any of
+g 11 = the#1 host
+g 12 = of#1 heaven
+g 13 = which
+g 14 15 = I have forbidden
+
+@ 17:4
+HE: וְהֻֽגַּד־לְךָ֖ וְשָׁמָ֑עְתָּ וְדָרַשְׁתָּ֣ הֵיטֵ֔ב וְהִנֵּ֤ה אֱמֶת֙ נָכ֣וֹן הַדָּבָ֔ר נֶעֶשְׂתָ֛ה הַתּוֹעֵבָ֥ה הַזֹּ֖את בְּיִשְׂרָאֵֽל׃
+TOK: 0:וְהֻֽגַּד־ 1:לְךָ֖ 2:וְשָׁמָ֑עְתָּ 3:וְדָרַשְׁתָּ֣ 4:הֵיטֵ֔ב 5:וְהִנֵּ֤ה 6:אֱמֶת֙ 7:נָכ֣וֹן 8:הַדָּבָ֔ר 9:נֶעֶשְׂתָ֛ה 10:הַתּוֹעֵבָ֥ה 11:הַזֹּ֖את 12:בְּיִשְׂרָאֵֽל׃
+EN: and#0 if it#0 is#0 reported and#1 you#0 hear about it#1, you#1 must investigate it#2 thoroughly.  If the report is#1 true and#2 such an abomination has happened in Israel,
+g 0 = and#0 + it#0 is reported
+g 2 = and#1 you hear + about
+g 3 = you#1 must investigate
+g 4 = thoroughly
+g 5 = If
+g 6 = true
+g 8 = the report
+g 9 = has happened
+g 10 = an abomination
+g 11 = such
+g 12 = in Israel
+s 1 = English leaves the recipient of the report unspoken.
+s 7 = The additional confirmation word is implicit in true.
+t if#0 = English adds a condition marker for the reported offense.
+t it#1 = English makes the understood object of hear explicit.
+t it#2 = English makes the understood object of investigate explicit.
+t is#1 = English supplies the copula before true.
+t and#2 = English coordinates the two findings explicitly within the condition.
+
+@ 17:5
+HE: וְהֽוֹצֵאתָ֣ אֶת־הָאִ֣ישׁ הַה֡וּא אוֹ֩ אֶת־הָאִשָּׁ֨ה הַהִ֜וא אֲשֶׁ֣ר עָ֠שׂוּ אֶת־הַדָּבָ֨ר הָרָ֤ע הַזֶּה֙ אֶל־שְׁעָרֶ֔יךָ אֶת־הָאִ֕ישׁ א֖וֹ אֶת־הָאִשָּׁ֑ה וּסְקַלְתָּ֥ם בָּאֲבָנִ֖ים וָמֵֽתוּ׃
+TOK: 0:וְהֽוֹצֵאתָ֣ 1:אֶת־ 2:הָאִ֣ישׁ 3:הַה֡וּא 4:אוֹ֩ 5:אֶת־ 6:הָאִשָּׁ֨ה 7:הַהִ֜וא 8:אֲשֶׁ֣ר 9:עָ֠שׂוּ 10:אֶת־ 11:הַדָּבָ֨ר 12:הָרָ֤ע 13:הַזֶּה֙ 14:אֶל־ 15:שְׁעָרֶ֔יךָ 16:אֶת־ 17:הָאִ֕ישׁ 18:א֖וֹ 19:אֶת־ 20:הָאִשָּׁ֑ה 21:וּסְקַלְתָּ֥ם 22:בָּאֲבָנִ֖ים 23:וָמֵֽתוּ׃
+EN: you#0 must#0 bring out to#0 your gates the man or woman who has done this evil thing, and you#1 must#1 stone that person to#1 death.
+g 0 = you#0 must bring out
+g 2 = the man
+g 4 = or
+g 6 = woman
+g 8 = who
+g 9 = has done
+g 11 = thing
+g 12 = evil
+g 13 = this
+g 14 = to#0
+g 15 = your gates
+g 21 = and you must stone that person
+g 23 = to#1 death
+s 1 5 10 16 19 = Direct object markers without separate wording.
+s 3 7 = English uses the definite article without either demonstrative.
+s 17 18 20 = English does not repeat man or woman before the stoning action.
+s 22 = English stone as a verb already specifies the instrument.
+
+@ 17:6
+HE: עַל־פִּ֣י׀ שְׁנַ֣יִם עֵדִ֗ים א֛וֹ שְׁלֹשָׁ֥ה עֵדִ֖ים יוּמַ֣ת הַמֵּ֑ת לֹ֣א יוּמַ֔ת עַל־פִּ֖י עֵ֥ד אֶחָֽד׃
+TOK: 0:עַל־ 1:פִּ֣י׀ 2:שְׁנַ֣יִם 3:עֵדִ֗ים 4:א֛וֹ 5:שְׁלֹשָׁ֥ה 6:עֵדִ֖ים 7:יוּמַ֣ת 8:הַמֵּ֑ת 9:לֹ֣א 10:יוּמַ֔ת 11:עַל־ 12:פִּ֖י 13:עֵ֥ד 14:אֶחָֽד׃
+EN: On the#0 testimony#0 of#0 two or three witnesses a#0 man shall#0 be#0 put to death, but he shall#1 not be#1 executed on the#1 testimony#1 of#1 a#1 lone witness.
+g 0 = On
+g 1 = the#0 testimony
+g 2 = two
+g 3 = of#0 + witnesses
+g 4 = or
+g 5 = three
+g 7 = shall#0 be put to death
+g 8 = a#0 man
+g 9 = not
+g 10 = he shall + be#1 executed
+g 11 = on
+g 12 = the#1 testimony
+g 13 = of#1 a + witness
+g 14 = lone
+s 6 = English prints witnesses once after the two alternatives.
+t but = English supplies the contrast between the rules.
+
+@ 17:7
+HE: יַ֣ד הָעֵדִ֞ים תִּֽהְיֶה־בּ֤וֹ בָרִאשֹׁנָה֙ לַהֲמִית֔וֹ וְיַ֥ד כָּל־הָעָ֖ם בָּאַחֲרֹנָ֑ה וּבִֽעַרְתָּ֥ הָרָ֖ע מִּקִּרְבֶּֽךָ׃
+TOK: 0:יַ֣ד 1:הָעֵדִ֞ים 2:תִּֽהְיֶה־ 3:בּ֤וֹ 4:בָרִאשֹׁנָה֙ 5:לַהֲמִית֔וֹ 6:וְיַ֥ד 7:כָּל־ 8:הָעָ֖ם 9:בָּאַחֲרֹנָ֑ה 10:וּבִֽעַרְתָּ֥ 11:הָרָ֖ע 12:מִּקִּרְבֶּֽךָ׃
+EN: The hands#0 of#0 the#0 witnesses shall be the#1 first in putting him to death, and after that, the#2 hands#1 of#1 all the#3 people. So you#0 must purge the#4 evil from among you#1.
+g 0 = The hands
+g 1 = of#0 the witnesses
+g 2 = shall be
+g 4 = the#1 first
+g 5 = in putting him to death
+g 6 = and + the#2 hands
+g 7 = of#1 all
+g 8 = the#3 people
+g 9 = after that
+g 10 = So you must purge
+g 11 = the#4 evil
+g 12 = from among you
+s 3 = English omits upon him before the purpose clause with its own pronoun.
+
+@ 17:8
+HE: כִּ֣י יִפָּלֵא֩ מִמְּךָ֨ דָבָ֜ר לַמִּשְׁפָּ֗ט בֵּֽין־דָּ֨ם׀ לְדָ֜ם בֵּֽין־דִּ֣ין לְדִ֗ין וּבֵ֥ין נֶ֙גַע֙ לָנֶ֔גַע דִּבְרֵ֥י רִיבֹ֖ת בִּשְׁעָרֶ֑יךָ וְקַמְתָּ֣ וְעָלִ֔יתָ אֶל־הַמָּק֔וֹם אֲשֶׁ֥ר יִבְחַ֛ר יְהוָ֥ה אֱלֹהֶ֖יךָ בּֽוֹ׃
+TOK: 0:כִּ֣י 1:יִפָּלֵא֩ 2:מִמְּךָ֨ 3:דָבָ֜ר 4:לַמִּשְׁפָּ֗ט 5:בֵּֽין־ 6:דָּ֨ם׀ 7:לְדָ֜ם 8:בֵּֽין־ 9:דִּ֣ין 10:לְדִ֗ין 11:וּבֵ֥ין 12:נֶ֙גַע֙ 13:לָנֶ֔גַע 14:דִּבְרֵ֥י 15:רִיבֹ֖ת 16:בִּשְׁעָרֶ֑יךָ 17:וְקַמְתָּ֣ 18:וְעָלִ֔יתָ 19:אֶל־ 20:הַמָּק֔וֹם 21:אֲשֶׁ֥ר 22:יִבְחַ֛ר 23:יְהוָ֥ה 24:אֱלֹהֶ֖יךָ 25:בּֽוֹ׃
+EN: If a case is#0 too difficult for you#0 to#0 judge, whether the#0 controversy within your#0 gates is#1 regarding bloodshed, lawsuits, or assaults, you#1 must go up to#1 the#1 place the#2 LORD your#1 God will choose.
+g 0 = If
+g 1 = is#0 too difficult
+g 2 = for you
+g 3 = a case
+g 4 = to#0 judge
+g 5 = regarding
+g 6 7 = bloodshed
+g 9 10 = lawsuits
+g 11 = or
+g 12 13 = assaults
+g 14 15 = the#0 controversy
+g 16 = within your gates
+g 18 = you#1 must go up
+g 19 = to#1
+g 20 = the#1 place
+g 22 = will choose
+g 23 = the#2 LORD
+g 24 = your#1 God
+s 8 = English prints the list relation once at regarding.
+s 17 = The preparatory act of rising is implicit in going up.
+s 21 25 = English leaves the relative marker and resumptive pronoun in the chosen-place phrase unspoken.
+t whether = English expressly introduces the alternatives.
+t is#1 = English supplies the copula in the explanation of the controversy.
+
+@ 17:9
+HE: וּבָאתָ֗ אֶל־הַכֹּהֲנִים֙ הַלְוִיִּ֔ם וְאֶל־הַשֹּׁפֵ֔ט אֲשֶׁ֥ר יִהְיֶ֖ה בַּיָּמִ֣ים הָהֵ֑ם וְדָרַשְׁתָּ֙ וְהִגִּ֣ידוּ לְךָ֔ אֵ֖ת דְּבַ֥ר הַמִּשְׁפָּֽט׃
+TOK: 0:וּבָאתָ֗ 1:אֶל־ 2:הַכֹּהֲנִים֙ 3:הַלְוִיִּ֔ם 4:וְאֶל־ 5:הַשֹּׁפֵ֔ט 6:אֲשֶׁ֥ר 7:יִהְיֶ֖ה 8:בַּיָּמִ֣ים 9:הָהֵ֑ם 10:וְדָרַשְׁתָּ֙ 11:וְהִגִּ֣ידוּ 12:לְךָ֔ 13:אֵ֖ת 14:דְּבַ֥ר 15:הַמִּשְׁפָּֽט׃
+EN: You are to#0 go to#1 the#0 Levitical priests and#0 to#2 the#1 judge who presides at that time. Inquire of them, and#1 they will give you a verdict in the#2 case.
+g 0 = You are to go
+g 1 = to#1
+g 2 = priests
+g 3 = the#0 Levitical
+g 4 = and#0 to
+g 5 = the#1 judge
+g 6 = who
+g 7 = presides
+g 8 = at + time
+g 9 = that
+g 10 = Inquire of
+g 11 = and#1 they will give
+g 12 = you
+g 14 = a verdict
+g 15 = in the case
+s 13 = The object marker has no English counterpart.
+t them = English supplies the understood object of inquire.
+
+@ 17:10
+HE: וְעָשִׂ֗יתָ עַל־פִּ֤י הַדָּבָר֙ אֲשֶׁ֣ר יַגִּ֣ידֽוּ לְךָ֔ מִן־הַמָּק֣וֹם הַה֔וּא אֲשֶׁ֖ר יִבְחַ֣ר יְהוָ֑ה וְשָׁמַרְתָּ֣ לַעֲשׂ֔וֹת כְּכֹ֖ל אֲשֶׁ֥ר יוֹרֽוּךָ׃
+TOK: 0:וְעָשִׂ֗יתָ 1:עַל־ 2:פִּ֤י 3:הַדָּבָר֙ 4:אֲשֶׁ֣ר 5:יַגִּ֣ידֽוּ 6:לְךָ֔ 7:מִן־ 8:הַמָּק֣וֹם 9:הַה֔וּא 10:אֲשֶׁ֖ר 11:יִבְחַ֣ר 12:יְהוָ֑ה 13:וְשָׁמַרְתָּ֣ 14:לַעֲשׂ֔וֹת 15:כְּכֹ֖ל 16:אֲשֶׁ֥ר 17:יוֹרֽוּךָ׃
+EN: You must abide by the#0 verdict they#0 give you#0 at the#1 place the#2 LORD will choose. Be careful to do everything they#1 instruct you#1,
+g 0 = You must abide
+g 1 2 = by
+g 3 = the#0 verdict
+g 5 = they#0 give
+g 6 = you#0
+g 7 = at
+g 8 = the#1 place
+g 11 = will choose
+g 12 = the#2 LORD
+g 13 = Be careful
+g 14 = to do
+g 15 = everything
+g 17 = they#1 instruct you
+s 4 10 16 = The relative markers after verdict, place and everything are implicit.
+s 9 = English leaves the demonstrative after place unspoken.
+
+@ 17:11
+HE: עַל־פִּ֨י הַתּוֹרָ֜ה אֲשֶׁ֣ר יוֹר֗וּךָ וְעַל־הַמִּשְׁפָּ֛ט אֲשֶׁר־יֹאמְר֥וּ לְךָ֖ תַּעֲשֶׂ֑ה לֹ֣א תָס֗וּר מִן־הַדָּבָ֛ר אֲשֶׁר־יַגִּ֥ידֽוּ לְךָ֖ יָמִ֥ין וּשְׂמֹֽאל׃
+TOK: 0:עַל־ 1:פִּ֨י 2:הַתּוֹרָ֜ה 3:אֲשֶׁ֣ר 4:יוֹר֗וּךָ 5:וְעַל־ 6:הַמִּשְׁפָּ֛ט 7:אֲשֶׁר־ 8:יֹאמְר֥וּ 9:לְךָ֖ 10:תַּעֲשֶׂ֑ה 11:לֹ֣א 12:תָס֗וּר 13:מִן־ 14:הַדָּבָ֛ר 15:אֲשֶׁר־ 16:יַגִּ֥ידֽוּ 17:לְךָ֖ 18:יָמִ֥ין 19:וּשְׂמֹֽאל׃
+EN: according to#0 the#0 terms of law they#0 give and the#1 verdict they#1 proclaim. Do not turn aside to#1 the#2 right or to#2 the#3 left from the#4 decision they#2 declare to#3 you.
+g 0 1 = according to
+g 2 = the#0 terms of law
+g 4 = they#0 give
+g 5 = and
+g 6 = the#1 verdict
+g 8 = they#1 proclaim
+g 11 = Do not
+g 12 = turn aside + to#1 + to#2
+g 13 = from
+g 14 = the#4 decision
+g 16 = they#2 declare
+g 17 = to#3 you
+g 18 = the#2 right
+g 19 = or + the#3 left
+s 3 7 15 = English leaves the relative markers in the three governing phrases unspoken.
+s 9 = The audience of the proclamation is implicit.
+s 10 = English continues the instruction to act from 17:10 without repeating the verb.
+
+@ 17:12
+HE: וְהָאִ֞ישׁ אֲשֶׁר־יַעֲשֶׂ֣ה בְזָד֗וֹן לְבִלְתִּ֨י שְׁמֹ֤עַ אֶל־הַכֹּהֵן֙ הָעֹמֵ֞ד לְשָׁ֤רֶת שָׁם֙ אֶת־יְהוָ֣ה אֱלֹהֶ֔יךָ א֖וֹ אֶל־הַשֹּׁפֵ֑ט וּמֵת֙ הָאִ֣ישׁ הַה֔וּא וּבִֽעַרְתָּ֥ הָרָ֖ע מִיִּשְׂרָאֵֽל׃
+TOK: 0:וְהָאִ֞ישׁ 1:אֲשֶׁר־ 2:יַעֲשֶׂ֣ה 3:בְזָד֗וֹן 4:לְבִלְתִּ֨י 5:שְׁמֹ֤עַ 6:אֶל־ 7:הַכֹּהֵן֙ 8:הָעֹמֵ֞ד 9:לְשָׁ֤רֶת 10:שָׁם֙ 11:אֶת־ 12:יְהוָ֣ה 13:אֱלֹהֶ֔יךָ 14:א֖וֹ 15:אֶל־ 16:הַשֹּׁפֵ֑ט 17:וּמֵת֙ 18:הָאִ֣ישׁ 19:הַה֔וּא 20:וּבִֽעַרְתָּ֥ 21:הָרָ֖ע 22:מִיִּשְׂרָאֵֽל׃
+EN: But the#0 man who#0 acts presumptuously, refusing to#0 listen either to#1 the#1 priest who#1 stands there to#2 serve the#2 LORD your God, or to#3 the#3 judge, must#0 be put to#4 death. You must#1 purge the#4 evil from Israel.
+g 0 = But the man
+g 1 = who#0
+g 2 = acts
+g 3 = presumptuously
+g 4 = refusing
+g 5 = to#0 listen
+g 6 = to#1
+g 7 = the#1 priest
+g 8 = who#1 stands
+g 9 = to#2 serve
+g 10 = there
+g 12 = the#2 LORD
+g 13 = your God
+g 14 = or
+g 15 = to#3
+g 16 = the#3 judge
+g 17 = must#0 be put to death
+g 20 = You must purge
+g 21 = the#4 evil
+g 22 = from Israel
+s 11 = The object marker has no English counterpart.
+s 18 19 = The English sentence keeps the first subject without repeating that man before the sentence's main verb.
+t either = English supplies the alternative-list marker.
+
+@ 17:13
+HE: וְכָל־הָעָ֖ם יִשְׁמְע֣וּ וְיִרָ֑אוּ וְלֹ֥א יְזִיד֖וּן עֽוֹד׃
+TOK: 0:וְכָל־ 1:הָעָ֖ם 2:יִשְׁמְע֣וּ 3:וְיִרָ֑אוּ 4:וְלֹ֥א 5:יְזִיד֖וּן 6:עֽוֹד׃
+EN: Then all the people will#0 hear and#0 be afraid, and#1 will#1 no longer behave arrogantly.
+g 0 = Then all
+g 1 = the people
+g 2 = will#0 hear
+g 3 = and#0 be afraid
+g 4 = and#1 + no
+g 5 = will#1 + behave arrogantly
+g 6 = longer
+
+@ 17:14
+HE: כִּֽי־תָבֹ֣א אֶל־הָאָ֗רֶץ אֲשֶׁ֨ר יְהוָ֤ה אֱלֹהֶ֙יךָ֙ נֹתֵ֣ן לָ֔ךְ וִֽירִשְׁתָּ֖הּ וְיָשַׁ֣בְתָּה בָּ֑הּ וְאָמַרְתָּ֗ אָשִׂ֤ימָה עָלַי֙ מֶ֔לֶךְ כְּכָל־הַגּוֹיִ֖ם אֲשֶׁ֥ר סְבִיבֹתָֽי׃
+TOK: 0:כִּֽי־ 1:תָבֹ֣א 2:אֶל־ 3:הָאָ֗רֶץ 4:אֲשֶׁ֨ר 5:יְהוָ֤ה 6:אֱלֹהֶ֙יךָ֙ 7:נֹתֵ֣ן 8:לָ֔ךְ 9:וִֽירִשְׁתָּ֖הּ 10:וְיָשַׁ֣בְתָּה 11:בָּ֑הּ 12:וְאָמַרְתָּ֗ 13:אָשִׂ֤ימָה 14:עָלַי֙ 15:מֶ֔לֶךְ 16:כְּכָל־ 17:הַגּוֹיִ֖ם 18:אֲשֶׁ֥ר 19:סְבִיבֹתָֽי׃
+EN: When you#0 enter the#0 land that the#1 LORD your God is giving you#1 and#0 have taken possession of it#0 and#1 settled in it#1, and#2 you#2 say, “Let us#0 set a king over us#1 like all the#2 nations around us#2,”
+g 0 = When
+g 1 = you#0 enter
+g 3 = the#0 land
+g 4 = that
+g 5 = the#1 LORD
+g 6 = your God
+g 7 = is giving
+g 8 = you#1
+g 9 = and#0 have taken possession of it
+g 10 = and#1 settled
+g 11 = in it
+g 12 = and#2 you say
+g 13 = Let us set
+g 14 = over us
+g 15 = a king
+g 16 = like all
+g 17 = the#2 nations
+g 19 = around us
+s 2 = The destination takes no separate preposition after the transitive verb enter.
+s 18 = English leaves the final relative marker unspoken.
+
+@ 17:15
+HE: שׂ֣וֹם תָּשִׂ֤ים עָלֶ֙יךָ֙ מֶ֔לֶךְ אֲשֶׁ֥ר יִבְחַ֛ר יְהוָ֥ה אֱלֹהֶ֖יךָ בּ֑וֹ מִקֶּ֣רֶב אַחֶ֗יךָ תָּשִׂ֤ים עָלֶ֙יךָ֙ מֶ֔לֶךְ לֹ֣א תוּכַ֗ל לָתֵ֤ת עָלֶ֙יךָ֙ אִ֣ישׁ נָכְרִ֔י אֲשֶׁ֥ר לֹֽא־אָחִ֖יךָ הֽוּא׃
+TOK: 0:שׂ֣וֹם 1:תָּשִׂ֤ים 2:עָלֶ֙יךָ֙ 3:מֶ֔לֶךְ 4:אֲשֶׁ֥ר 5:יִבְחַ֛ר 6:יְהוָ֥ה 7:אֱלֹהֶ֖יךָ 8:בּ֑וֹ 9:מִקֶּ֣רֶב 10:אַחֶ֗יךָ 11:תָּשִׂ֤ים 12:עָלֶ֙יךָ֙ 13:מֶ֔לֶךְ 14:לֹ֣א 15:תוּכַ֗ל 16:לָתֵ֤ת 17:עָלֶ֙יךָ֙ 18:אִ֣ישׁ 19:נָכְרִ֔י 20:אֲשֶׁ֥ר 21:לֹֽא־ 22:אָחִ֖יךָ 23:הֽוּא׃
+EN: you#0 are#0 to#0 appoint over#0 yourselves#0 the#0 king#0 whom the#1 LORD your#0 God shall choose. Appoint a#0 king#1 from among your#1 brothers#0; you#1 are#1 not#0 to#1 set over#1 yourselves#1 a#1 foreigner who is not#1 one of your#2 brothers#1.
+g 0 1 = you#0 are to appoint
+g 2 = over#0 yourselves
+g 3 = the#0 king
+g 4 = whom
+g 5 = shall choose
+g 6 = the#1 LORD
+g 7 = your#0 God
+g 9 = from among
+g 10 = your#1 brothers
+g 11 = Appoint
+g 13 = a#0 king
+g 14 = not#0
+g 15 = you#1 are
+g 16 = to#1 set
+g 17 = over#1 yourselves
+g 18 19 = a#1 foreigner
+g 20 = who
+g 21 = not#1
+g 22 = one of your brothers
+g 23 = is
+s 8 = English leaves the resumptive pronoun after choose unspoken.
+s 12 = English prints the appointment over yourselves in the first clause without repeating it in the second.
+
+@ 17:16
+HE: רַק֮ לֹא־יַרְבֶּה־לּ֣וֹ סוּסִים֒ וְלֹֽא־יָשִׁ֤יב אֶת־הָעָם֙ מִצְרַ֔יְמָה לְמַ֖עַן הַרְבּ֣וֹת ס֑וּס וַֽיהוָה֙ אָמַ֣ר לָכֶ֔ם לֹ֣א תֹסִפ֗וּן לָשׁ֛וּב בַּדֶּ֥רֶךְ הַזֶּ֖ה עֽוֹד׃
+TOK: 0:רַק֮ 1:לֹא־ 2:יַרְבֶּה־ 3:לּ֣וֹ 4:סוּסִים֒ 5:וְלֹֽא־ 6:יָשִׁ֤יב 7:אֶת־ 8:הָעָם֙ 9:מִצְרַ֔יְמָה 10:לְמַ֖עַן 11:הַרְבּ֣וֹת 12:ס֑וּס 13:וַֽיהוָה֙ 14:אָמַ֣ר 15:לָכֶ֔ם 16:לֹ֣א 17:תֹסִפ֗וּן 18:לָשׁ֛וּב 19:בַּדֶּ֥רֶךְ 20:הַזֶּ֖ה 21:עֽוֹד׃
+EN: But the#0 king must not acquire#0 many horses#0 for#0 himself or send the#1 people back#0 to#0 Egypt to#1 acquire#1 more horses#1, for#1 the#2 LORD has said, ‘You are never to#2 go back#1 that way again.’
+g 0 = But
+g 1 = not
+g 2 = must + acquire#0 many
+g 3 = for#0 himself
+g 4 = horses#0
+g 5 = or
+g 6 = send + back#0
+g 8 = the#1 people
+g 9 = to#0 Egypt
+g 10 = to#1
+g 11 = acquire#1 more
+g 12 = horses#1
+g 13 = for#1 the LORD
+g 14 = has said
+g 16 = never
+g 17 = You are
+g 18 = to#2 go back
+g 19 = way
+g 20 = that
+g 21 = again
+s 7 = Direct object marker without separate wording.
+s 15 = English leaves the addressees implicit before quoting the LORD.
+t the#0 king = English states the third-person subject of the prohibition explicitly.
+
+@ 17:17
+HE: וְלֹ֤א יַרְבֶּה־לּוֹ֙ נָשִׁ֔ים וְלֹ֥א יָס֖וּר לְבָב֑וֹ וְכֶ֣סֶף וְזָהָ֔ב לֹ֥א יַרְבֶּה־לּ֖וֹ מְאֹֽד׃
+TOK: 0:וְלֹ֤א 1:יַרְבֶּה־ 2:לּוֹ֙ 3:נָשִׁ֔ים 4:וְלֹ֥א 5:יָס֖וּר 6:לְבָב֑וֹ 7:וְכֶ֣סֶף 8:וְזָהָ֔ב 9:לֹ֥א 10:יַרְבֶּה־ 11:לּ֖וֹ 12:מְאֹֽד׃
+EN: He#0 must#0 not#0 take many wives for#0 himself#0, lest his heart go astray. He#1 must#1 not#1 accumulate for#1 himself#1 large amounts of silver and gold.
+g 0 = not#0
+g 1 = He#0 must + take many
+g 2 = for#0 himself
+g 3 = wives
+g 4 = lest
+g 5 = go astray
+g 6 = his heart
+g 7 = of silver
+g 8 = and gold
+g 9 = not#1
+g 10 = He#1 must + accumulate
+g 11 = for#1 himself
+g 12 = large amounts
+
+@ 17:18
+HE: וְהָיָ֣ה כְשִׁבְתּ֔וֹ עַ֖ל כִּסֵּ֣א מַמְלַכְתּ֑וֹ וְכָ֨תַב ל֜וֹ אֶת־מִשְׁנֵ֨ה הַתּוֹרָ֤ה הַזֹּאת֙ עַל־סֵ֔פֶר מִלִּפְנֵ֖י הַכֹּהֲנִ֥ים הַלְוִיִּֽם׃
+TOK: 0:וְהָיָ֣ה 1:כְשִׁבְתּ֔וֹ 2:עַ֖ל 3:כִּסֵּ֣א 4:מַמְלַכְתּ֑וֹ 5:וְכָ֨תַב 6:ל֜וֹ 7:אֶת־ 8:מִשְׁנֵ֨ה 9:הַתּוֹרָ֤ה 10:הַזֹּאת֙ 11:עַל־ 12:סֵ֔פֶר 13:מִלִּפְנֵ֖י 14:הַכֹּהֲנִ֥ים 15:הַלְוִיִּֽם׃
+EN: When he#0 is seated on#0 his royal throne, he#1 must write for himself a#0 copy of#0 this instruction on#1 a#1 scroll in the#0 presence of#1 the#1 Levitical priests.
+g 1 = When he is seated
+g 2 = on#0
+g 3 = throne
+g 4 = his royal
+g 5 = he#1 must write
+g 6 = for himself
+g 8 = a#0 copy
+g 9 = of#0 + instruction
+g 10 = this
+g 11 = on#1
+g 12 = a#1 scroll
+g 13 = in the presence
+g 14 = of#1 + priests
+g 15 = the#1 Levitical
+s 0 = The introductory formula is implicit in the English When clause.
+s 7 = Direct object marker without separate wording.
+
+@ 17:19
+HE: וְהָיְתָ֣ה עִמּ֔וֹ וְקָ֥רָא ב֖וֹ כָּל־יְמֵ֣י חַיָּ֑יו לְמַ֣עַן יִלְמַ֗ד לְיִרְאָה֙ אֶת־יְהוָ֣ה אֱלֹהָ֔יו לִ֠שְׁמֹר אֶֽת־כָּל־דִּבְרֵ֞י הַתּוֹרָ֥ה הַזֹּ֛את וְאֶת־הַחֻקִּ֥ים הָאֵ֖לֶּה לַעֲשֹׂתָֽם׃
+TOK: 0:וְהָיְתָ֣ה 1:עִמּ֔וֹ 2:וְקָ֥רָא 3:ב֖וֹ 4:כָּל־ 5:יְמֵ֣י 6:חַיָּ֑יו 7:לְמַ֣עַן 8:יִלְמַ֗ד 9:לְיִרְאָה֙ 10:אֶת־ 11:יְהוָ֣ה 12:אֱלֹהָ֔יו 13:לִ֠שְׁמֹר 14:אֶֽת־ 15:כָּל־ 16:דִּבְרֵ֞י 17:הַתּוֹרָ֥ה 18:הַזֹּ֛את 19:וְאֶת־ 20:הַחֻקִּ֥ים 21:הָאֵ֖לֶּה 22:לַעֲשֹׂתָֽם׃
+EN: It is#0 to#0 remain with him, and#0 he#0 is#1 to#1 read from it all#0 the#0 days of#0 his#0 life, so that he#1 may learn to#2 fear the#1 LORD his#1 God by carefully observing all#1 the#2 words of#1 this instruction and#1 these statutes.
+g 0 = It is to remain
+g 1 = with him
+g 2 = and#0 he is to read
+g 3 = from it
+g 4 = all#0
+g 5 = the#0 days
+g 6 = of#0 his life
+g 7 = so that
+g 8 = he#1 may learn
+g 9 = to#2 fear
+g 11 = the#1 LORD
+g 12 = his#1 God
+g 13 = by carefully observing
+g 15 = all#1
+g 16 = the#2 words
+g 17 = of#1 + instruction
+g 18 = this
+g 19 = and#1
+g 20 = statutes
+g 21 = these
+s 10 14 = Direct object markers without separate wording.
+s 22 = English carefully observing expresses the force of observing in order to do them without a second verb.
+
+@ 17:20
+HE: לְבִלְתִּ֤י רוּם־לְבָבוֹ֙ מֵֽאֶחָ֔יו וּלְבִלְתִּ֛י ס֥וּר מִן־הַמִּצְוָ֖ה יָמִ֣ין וּשְׂמֹ֑אול לְמַעַן֩ יַאֲרִ֨יךְ יָמִ֧ים עַל־מַמְלַכְתּ֛וֹ ה֥וּא וּבָנָ֖יו בְּקֶ֥רֶב יִשְׂרָאֵֽל׃
+TOK: 0:לְבִלְתִּ֤י 1:רוּם־ 2:לְבָבוֹ֙ 3:מֵֽאֶחָ֔יו 4:וּלְבִלְתִּ֛י 5:ס֥וּר 6:מִן־ 7:הַמִּצְוָ֖ה 8:יָמִ֣ין 9:וּשְׂמֹ֑אול 10:לְמַעַן֩ 11:יַאֲרִ֨יךְ 12:יָמִ֧ים 13:עַל־ 14:מַמְלַכְתּ֛וֹ 15:ה֥וּא 16:וּבָנָ֖יו 17:בְּקֶ֥רֶב 18:יִשְׂרָאֵֽל׃
+EN: Then his#0 heart will#0 not#0 be exalted above his#1 countrymen, and#0 he#0 will#1 not#1 turn aside from the#0 commandment, to#0 the#1 right or to#1 the#2 left, in#0 order that he#1 and#1 his#2 sons may reign many years over his#3 kingdom in#1 Israel.
+g 0 = not#0
+g 1 = will#0 + be exalted
+g 2 = his#0 heart
+g 3 = above his countrymen
+g 4 = and#0 + not#1
+g 5 = he#0 will + turn aside + to#0 + to#1
+g 6 = from
+g 7 = the#0 commandment
+g 8 = the#1 right
+g 9 = or + the#2 left
+g 10 = in#0 order that
+g 11 = may reign many
+g 12 = years
+g 13 = over
+g 14 = his#3 kingdom
+g 15 = he#1
+g 16 = and#1 his sons
+g 17 = in#1
+g 18 = Israel
+t Then = English states the result transition explicitly.

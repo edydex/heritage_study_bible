@@ -1,0 +1,474 @@
+# Old Testament BSB review: Deuteronomy 21
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 21:1
+HE: כִּי־יִמָּצֵ֣א חָלָ֗ל בָּאֲדָמָה֙ אֲשֶׁר֩ יְהוָ֨ה אֱלֹהֶ֜יךָ נֹתֵ֤ן לְךָ֙ לְרִשְׁתָּ֔הּ נֹפֵ֖ל בַּשָּׂדֶ֑ה לֹ֥א נוֹדַ֖ע מִ֥י הִכָּֽהוּ׃
+TOK: 0:כִּי־ 1:יִמָּצֵ֣א 2:חָלָ֗ל 3:בָּאֲדָמָה֙ 4:אֲשֶׁר֩ 5:יְהוָ֨ה 6:אֱלֹהֶ֜יךָ 7:נֹתֵ֤ן 8:לְךָ֙ 9:לְרִשְׁתָּ֔הּ 10:נֹפֵ֖ל 11:בַּשָּׂדֶ֑ה 12:לֹ֥א 13:נוֹדַ֖ע 14:מִ֥י 15:הִכָּֽהוּ׃
+EN: If one is#0 found slain, lying in#0 a field in#1 the#0 land that the#1 LORD your God is#1 giving you to possess, and it is#2 not known who killed him,
+g 0 = If
+g 1 = is#0 found
+g 2 = one + slain
+g 3 = in#1 the land
+g 4 = that
+g 5 = the#1 LORD
+g 6 = your God
+g 7 = is#1 giving
+g 8 = you
+g 9 = to possess
+g 10 = lying
+g 11 = in#0 a field
+g 12 = not
+g 13 = is#2 + known
+g 14 = who
+g 15 = killed him
+t and it = Supplied coordination and dummy subject in the impersonal passive.
+
+@ 21:2
+HE: וְיָצְא֥וּ זְקֵנֶ֖יךָ וְשֹׁפְטֶ֑יךָ וּמָדְדוּ֙ אֶל־הֶ֣עָרִ֔ים אֲשֶׁ֖ר סְבִיבֹ֥ת הֶחָלָֽל׃
+TOK: 0:וְיָצְא֥וּ 1:זְקֵנֶ֖יךָ 2:וְשֹׁפְטֶ֑יךָ 3:וּמָדְדוּ֙ 4:אֶל־ 5:הֶ֣עָרִ֔ים 6:אֲשֶׁ֖ר 7:סְבִיבֹ֥ת 8:הֶחָלָֽל׃
+EN: your elders and#0 judges must come out and#1 measure the#0 distance from the#1 victim to the#2 neighboring cities.
+g 0 = must come out
+g 1 = your elders
+g 2 = and#0 judges
+g 3 = and#1 measure
+g 4 = to
+g 5 = the#2 + cities
+g 6 7 = neighboring
+g 8 = the#1 victim
+t the#0 distance = Supplied object of the measurement.
+t from = Supplied marker of the point from which the distance is measured.
+
+@ 21:3
+HE: וְהָיָ֣ה הָעִ֔יר הַקְּרֹבָ֖ה אֶל־הֶחָלָ֑ל וְלָֽקְח֡וּ זִקְנֵי֩ הָעִ֨יר הַהִ֜וא עֶגְלַ֣ת בָּקָ֗ר אֲשֶׁ֤ר לֹֽא־עֻבַּד֙ בָּ֔הּ אֲשֶׁ֥ר לֹא־מָשְׁכָ֖ה בְּעֹֽל׃
+TOK: 0:וְהָיָ֣ה 1:הָעִ֔יר 2:הַקְּרֹבָ֖ה 3:אֶל־ 4:הֶחָלָ֑ל 5:וְלָֽקְח֡וּ 6:זִקְנֵי֩ 7:הָעִ֨יר 8:הַהִ֜וא 9:עֶגְלַ֣ת 10:בָּקָ֗ר 11:אֲשֶׁ֤ר 12:לֹֽא־ 13:עֻבַּד֙ 14:בָּ֔הּ 15:אֲשֶׁ֥ר 16:לֹא־ 17:מָשְׁכָ֖ה 18:בְּעֹֽל׃
+EN: Then the#0 elders of the#1 city nearest the#2 victim shall take a heifer that has never been yoked or used for work,
+g 0 = Then
+g 1 = of the city
+g 2 3 = nearest
+g 4 = the#2 victim
+g 5 = shall take
+g 6 = the#0 elders
+g 9 10 = a heifer
+g 11 = that
+g 13 = used for work
+g 16 = never
+g 17 18 = has + been yoked
+s 7 8 = The recurring reference to that city is expressed once.
+s 12 = Negation of work is included in the single negative governing the two coordinated conditions.
+s 14 = The animal is the subject of the English recast passive.
+s 15 = The repeated relative is expressed once in the paired condition.
+t or = Supplied conjunction combining two prohibited uses.
+
+@ 21:4
+HE: וְהוֹרִ֡דוּ זִקְנֵי֩ הָעִ֨יר הַהִ֤וא אֶת־הָֽעֶגְלָה֙ אֶל־נַ֣חַל אֵיתָ֔ן אֲשֶׁ֛ר לֹא־יֵעָבֵ֥ד בּ֖וֹ וְלֹ֣א יִזָּרֵ֑עַ וְעָֽרְפוּ־שָׁ֥ם אֶת־הָעֶגְלָ֖ה בַּנָּֽחַל׃
+TOK: 0:וְהוֹרִ֡דוּ 1:זִקְנֵי֩ 2:הָעִ֨יר 3:הַהִ֤וא 4:אֶת־ 5:הָֽעֶגְלָה֙ 6:אֶל־ 7:נַ֣חַל 8:אֵיתָ֔ן 9:אֲשֶׁ֛ר 10:לֹא־ 11:יֵעָבֵ֥ד 12:בּ֖וֹ 13:וְלֹ֣א 14:יִזָּרֵ֑עַ 15:וְעָֽרְפוּ־ 16:שָׁ֥ם 17:אֶת־ 18:הָעֶגְלָ֖ה 19:בַּנָּֽחַל׃
+EN: bring the#0 heifer to a valley with running water that has not been plowed or sown, and break its neck there by the#1 stream.
+g 0 = bring
+g 5 = the#0 heifer
+g 6 = to
+g 7 = a valley
+g 8 = with running water
+g 9 = that
+g 10 = not
+g 11 = has + been plowed
+g 13 = or
+g 14 = sown
+g 15 = and break + neck
+g 16 = there
+g 18 = its // The possessive refers back to the Hebrew's repeated object, the heifer.
+g 19 = by the stream
+s 1 2 3 = The city elders are the implicit subject of the continued English instruction.
+s 4 17 = The object markers have no English counterpart.
+s 12 = The valley is the subject of the English recast passive.
+
+@ 21:5
+HE: וְנִגְּשׁ֣וּ הַכֹּהֲנִים֮ בְּנֵ֣י לֵוִי֒ כִּ֣י בָ֗ם בָּחַ֞ר יְהוָ֤ה אֱלֹהֶ֙יךָ֙ לְשָׁ֣רְת֔וֹ וּלְבָרֵ֖ךְ בְּשֵׁ֣ם יְהוָ֑ה וְעַל־פִּיהֶ֥ם יִהְיֶ֖ה כָּל־רִ֥יב וְכָל־נָֽגַע׃
+TOK: 0:וְנִגְּשׁ֣וּ 1:הַכֹּהֲנִים֮ 2:בְּנֵ֣י 3:לֵוִי֒ 4:כִּ֣י 5:בָ֗ם 6:בָּחַ֞ר 7:יְהוָ֤ה 8:אֱלֹהֶ֙יךָ֙ 9:לְשָׁ֣רְת֔וֹ 10:וּלְבָרֵ֖ךְ 11:בְּשֵׁ֣ם 12:יְהוָ֑ה 13:וְעַל־ 14:פִּיהֶ֥ם 15:יִהְיֶ֖ה 16:כָּל־ 17:רִ֥יב 18:וְכָל־ 19:נָֽגַע׃
+EN: And the#0 priests, the#1 sons of#0 Levi, shall come forward, for the#2 LORD your God has chosen them to#0 serve Him and#0 pronounce blessings in#0 His name and#1 to#1 give a ruling in#1 every dispute and#2 case of#1 assault.
+g 0 = And + shall come forward
+g 1 = the#0 priests
+g 2 = the#1 sons
+g 3 = of#0 Levi
+g 4 = for
+g 5 = them
+g 6 = has chosen
+g 7 = the#2 LORD
+g 8 = your God
+g 9 = to#0 serve Him
+g 10 = and#0 pronounce blessings
+g 11 = in#0 + name
+g 12 = His
+g 13 = and#1
+g 14 15 = to#1 give a ruling
+g 16 = every
+g 17 = dispute
+g 18 = and#2
+g 19 = case of assault
+t in#1 = Supplied relation between the rulings and the listed situations.
+
+@ 21:6
+HE: וְכֹ֗ל זִקְנֵי֙ הָעִ֣יר הַהִ֔וא הַקְּרֹבִ֖ים אֶל־הֶחָלָ֑ל יִרְחֲצוּ֙ אֶת־יְדֵיהֶ֔ם עַל־הָעֶגְלָ֖ה הָעֲרוּפָ֥ה בַנָּֽחַל׃
+TOK: 0:וְכֹ֗ל 1:זִקְנֵי֙ 2:הָעִ֣יר 3:הַהִ֔וא 4:הַקְּרֹבִ֖ים 5:אֶל־ 6:הֶחָלָ֑ל 7:יִרְחֲצוּ֙ 8:אֶת־ 9:יְדֵיהֶ֔ם 10:עַל־ 11:הָעֶגְלָ֖ה 12:הָעֲרוּפָ֥ה 13:בַנָּֽחַל׃
+EN: Then all the#0 elders of the#1 city nearest the#2 victim shall wash their hands by the#3 stream over the#4 heifer whose neck has been broken,
+g 0 = Then all
+g 1 = the#0 elders
+g 2 = of the city
+g 4 5 = nearest
+g 6 = the#2 victim
+g 7 = shall wash
+g 9 = their hands
+g 10 = over
+g 11 = the#4 heifer
+g 12 = whose neck has been broken
+g 13 = by the stream
+s 3 = The demonstrative specifying that city is implicit in the phrase.
+s 8 = The object marker has no English counterpart.
+
+@ 21:7
+HE: וְעָנ֖וּ וְאָמְר֑וּ יָדֵ֗ינוּ לֹ֤א שפכה אֶת־הַדָּ֣ם הַזֶּ֔ה וְעֵינֵ֖ינוּ לֹ֥א רָאֽוּ׃
+TOK: 0:וְעָנ֖וּ 1:וְאָמְר֑וּ 2:יָדֵ֗ינוּ 3:לֹ֤א 4:שפכה 5:אֶת־ 6:הַדָּ֣ם 7:הַזֶּ֔ה 8:וְעֵינֵ֖ינוּ 9:לֹ֥א 10:רָאֽוּ׃
+EN: and they shall declare, “Our hands did#0 not shed this blood, nor did#1 our eyes see it.
+g 0 1 = and they shall declare
+g 2 = Our hands
+g 3 = not
+g 4 = did#0 + shed // BSB reflects the plural qere שָׁפְכוּ beside written שפכה.
+g 6 = blood
+g 7 = this
+g 8 = our eyes
+g 9 = nor
+g 10 = did#1 + see it
+s 5 = The object marker has no English counterpart.
+
+@ 21:8
+HE: כַּפֵּר֩ לְעַמְּךָ֨ יִשְׂרָאֵ֤ל אֲשֶׁר־פָּדִ֙יתָ֙ יְהוָ֔ה וְאַל־תִּתֵּן֙ דָּ֣ם נָקִ֔י בְּקֶ֖רֶב עַמְּךָ֣ יִשְׂרָאֵ֑ל וְנִכַּפֵּ֥ר לָהֶ֖ם הַדָּֽם׃
+TOK: 0:כַּפֵּר֩ 1:לְעַמְּךָ֨ 2:יִשְׂרָאֵ֤ל 3:אֲשֶׁר־ 4:פָּדִ֙יתָ֙ 5:יְהוָ֔ה 6:וְאַל־ 7:תִּתֵּן֙ 8:דָּ֣ם 9:נָקִ֔י 10:בְּקֶ֖רֶב 11:עַמְּךָ֣ 12:יִשְׂרָאֵ֑ל 13:וְנִכַּפֵּ֥ר 14:לָהֶ֖ם 15:הַדָּֽם׃
+EN: Accept this atonement, O LORD, for#0 Your people Israel whom You have redeemed, and do not hold the#0 shedding of innocent blood against them.”  And the#1 bloodshed will be atoned for#1.
+g 0 = Accept this atonement
+g 1 = for#0 Your people
+g 2 = Israel
+g 3 = whom
+g 4 = You have redeemed
+g 5 = LORD
+g 6 = and do not
+g 7 = hold
+g 8 = blood
+g 9 = innocent
+g 10 = against
+g 11 12 = them
+g 13 = And + will be atoned for
+g 15 = the#1 bloodshed
+s 14 = The people as beneficiaries of the atonement are implicit in the English passive.
+t O = Supplied vocative marker.
+t the#0 shedding of = Supplied explanation of the innocent blood as bloodshed.
+
+@ 21:9
+HE: וְאַתָּ֗ה תְּבַעֵ֛ר הַדָּ֥ם הַנָּקִ֖י מִקִּרְבֶּ֑ךָ כִּֽי־תַעֲשֶׂ֥ה הַיָּשָׁ֖ר בְּעֵינֵ֥י יְהוָֽה׃
+TOK: 0:וְאַתָּ֗ה 1:תְּבַעֵ֛ר 2:הַדָּ֥ם 3:הַנָּקִ֖י 4:מִקִּרְבֶּ֑ךָ 5:כִּֽי־ 6:תַעֲשֶׂ֥ה 7:הַיָּשָׁ֖ר 8:בְּעֵינֵ֥י 9:יְהוָֽה׃
+EN: So you#0 shall purge from among you#1 the#0 guilt of#0 shedding innocent blood, since you#2 have done what is right in the#1 eyes of#1 the#2 LORD.
+g 0 = So you
+g 1 = shall purge
+g 2 = blood
+g 3 = innocent
+g 4 = from among you
+g 5 = since
+g 6 = you#2 have done
+g 7 = what + right
+g 8 = in the eyes
+g 9 = of#1 the LORD
+t the#0 guilt of shedding = Supplied explanation of what is removed by purging innocent blood.
+t is = Supplied copula before “right”.
+
+@ 21:10
+HE: כִּֽי־תֵצֵ֥א לַמִּלְחָמָ֖ה עַל־אֹיְבֶ֑יךָ וּנְתָנ֞וֹ יְהוָ֧ה אֱלֹהֶ֛יךָ בְּיָדֶ֖ךָ וְשָׁבִ֥יתָ שִׁבְיֽוֹ׃
+TOK: 0:כִּֽי־ 1:תֵצֵ֥א 2:לַמִּלְחָמָ֖ה 3:עַל־ 4:אֹיְבֶ֑יךָ 5:וּנְתָנ֞וֹ 6:יְהוָ֧ה 7:אֱלֹהֶ֛יךָ 8:בְּיָדֶ֖ךָ 9:וְשָׁבִ֥יתָ 10:שִׁבְיֽוֹ׃
+EN: When you#0 go to war against your#0 enemies and#0 the LORD your#1 God delivers them#0 into your#2 hand and#1 you#1 take them#1 captive,
+g 0 = When
+g 1 = you#0 go
+g 2 = to war
+g 3 = against
+g 4 = your#0 enemies
+g 5 = and#0 + delivers them
+g 6 = the LORD
+g 7 = your#1 God
+g 8 = into your hand
+g 9 = and#1 you take
+g 10 = them#1 captive // Rendering of the noun referring to the captives taken.
+
+@ 21:11
+HE: וְרָאִיתָ֙ בַּשִּׁבְיָ֔ה אֵ֖שֶׁת יְפַת־תֹּ֑אַר וְחָשַׁקְתָּ֣ בָ֔הּ וְלָקַחְתָּ֥ לְךָ֖ לְאִשָּֽׁה׃
+TOK: 0:וְרָאִיתָ֙ 1:בַּשִּׁבְיָ֔ה 2:אֵ֖שֶׁת 3:יְפַת־ 4:תֹּ֑אַר 5:וְחָשַׁקְתָּ֣ 6:בָ֔הּ 7:וְלָקַחְתָּ֥ 8:לְךָ֖ 9:לְאִשָּֽׁה׃
+EN: if you#0 see a beautiful woman among them, and#0 you#1 desire her#0 and#1 want to take her#1 as your wife,
+g 0 = if you see
+g 1 = among them
+g 2 = a + woman
+g 3 4 = beautiful
+g 5 = and#0 you desire
+g 6 = her#0
+g 7 = and#1 + to take
+g 8 = your
+g 9 = as + wife
+t want = Supplied expression of the intention to take her.
+t her#1 = Supplied object of the verb for taking.
+
+@ 21:12
+HE: וַהֲבֵאתָ֖הּ אֶל־תּ֣וֹךְ בֵּיתֶ֑ךָ וְגִלְּחָה֙ אֶת־רֹאשָׁ֔הּ וְעָשְׂתָ֖ה אֶת־צִפָּרְנֶֽיהָ׃
+TOK: 0:וַהֲבֵאתָ֖הּ 1:אֶל־ 2:תּ֣וֹךְ 3:בֵּיתֶ֑ךָ 4:וְגִלְּחָה֙ 5:אֶת־ 6:רֹאשָׁ֔הּ 7:וְעָשְׂתָ֖ה 8:אֶת־ 9:צִפָּרְנֶֽיהָ׃
+EN: then you shall bring her#0 into your house. She must shave her#1 head, trim her#2 nails,
+g 0 = then you shall bring her
+g 1 2 = into
+g 3 = your house
+g 4 = She must shave
+g 6 = her#1 head
+g 7 = trim
+g 9 = her#2 nails
+s 5 8 = The object markers have no English counterpart.
+
+@ 21:13
+HE: וְהֵסִ֩ירָה֩ אֶת־שִׂמְלַ֨ת שִׁבְיָ֜הּ מֵעָלֶ֗יהָ וְיָֽשְׁבָה֙ בְּבֵיתֶ֔ךָ וּבָ֥כְתָ֛ה אֶת־אָבִ֥יהָ וְאֶת־אִמָּ֖הּ יֶ֣רַח יָמִ֑ים וְאַ֨חַר כֵּ֜ן תָּב֤וֹא אֵלֶ֙יהָ֙ וּבְעַלְתָּ֔הּ וְהָיְתָ֥ה לְךָ֖ לְאִשָּֽׁה׃
+TOK: 0:וְהֵסִ֩ירָה֩ 1:אֶת־ 2:שִׂמְלַ֨ת 3:שִׁבְיָ֜הּ 4:מֵעָלֶ֗יהָ 5:וְיָֽשְׁבָה֙ 6:בְּבֵיתֶ֔ךָ 7:וּבָ֥כְתָ֛ה 8:אֶת־ 9:אָבִ֥יהָ 10:וְאֶת־ 11:אִמָּ֖הּ 12:יֶ֣רַח 13:יָמִ֑ים 14:וְאַ֨חַר 15:כֵּ֜ן 16:תָּב֤וֹא 17:אֵלֶ֙יהָ֙ 18:וּבְעַלְתָּ֔הּ 19:וְהָיְתָ֥ה 20:לְךָ֖ 21:לְאִשָּֽׁה׃
+EN: and#0 put aside the clothing of her#0 captivity.  After she#0 has lived in your#0 house a full month and#1 mourned her#1 father and#2 mother, you may have relations with her#2 and#3 be#0 her#3 husband, and#4 she#1 shall be#1 your#1 wife.
+g 0 = and#0 put aside
+g 2 = the clothing
+g 3 = of her captivity
+g 5 = she#0 has lived
+g 6 = in your house
+g 7 = and#1 mourned
+g 9 = her#1 father
+g 10 = and#2
+g 11 = mother
+g 12 13 = a full month
+g 14 15 = After
+g 16 = you may have relations with
+g 17 = her#2
+g 18 = and#3 be her husband
+g 19 = and#4 she shall be
+g 20 = your#1
+g 21 = wife
+s 1 8 = The object markers have no English counterpart.
+s 4 = Removal from herself is implicit in “put aside”.
+
+@ 21:14
+HE: וְהָיָ֞ה אִם־לֹ֧א חָפַ֣צְתָּ בָּ֗הּ וְשִׁלַּחְתָּהּ֙ לְנַפְשָׁ֔הּ וּמָכֹ֥ר לֹא־תִמְכְּרֶ֖נָּה בַּכָּ֑סֶף לֹא־תִתְעַמֵּ֣ר בָּ֔הּ תַּ֖חַת אֲשֶׁ֥ר עִנִּיתָֽהּ׃
+TOK: 0:וְהָיָ֞ה 1:אִם־ 2:לֹ֧א 3:חָפַ֣צְתָּ 4:בָּ֗הּ 5:וְשִׁלַּחְתָּהּ֙ 6:לְנַפְשָׁ֔הּ 7:וּמָכֹ֥ר 8:לֹא־ 9:תִמְכְּרֶ֖נָּה 10:בַּכָּ֑סֶף 11:לֹא־ 12:תִתְעַמֵּ֣ר 13:בָּ֔הּ 14:תַּ֖חַת 15:אֲשֶׁ֥ר 16:עִנִּיתָֽהּ׃
+EN: And if you#0 are#0 not#0 pleased with her#0, you#1 are#1 to let her#1 go wherever she wishes. But you#2 must not#1 sell her#2 for money or treat her#3 as a slave, since you#3 have dishonored her#4.
+g 0 = And
+g 1 = if
+g 2 = not#0
+g 3 = you#0 are + pleased
+g 4 = with her
+g 5 = you#1 are to let her go
+g 6 = wherever she wishes
+g 7 9 = But you must + sell her
+g 8 = not#1
+g 10 = for money
+g 11 = or
+g 12 = treat + as a slave
+g 13 = her#3
+g 14 15 = since
+g 16 = you#3 have dishonored her
+
+@ 21:15
+HE: כִּֽי־תִהְיֶ֨יןָ לְאִ֜ישׁ שְׁתֵּ֣י נָשִׁ֗ים הָאַחַ֤ת אֲהוּבָה֙ וְהָאַחַ֣ת שְׂנוּאָ֔ה וְיָֽלְדוּ־ל֣וֹ בָנִ֔ים הָאֲהוּבָ֖ה וְהַשְּׂנוּאָ֑ה וְהָיָ֛ה הַבֵּ֥ן הַבְּכ֖וֹר לַשְּׂנִיאָֽה׃
+TOK: 0:כִּֽי־ 1:תִהְיֶ֨יןָ 2:לְאִ֜ישׁ 3:שְׁתֵּ֣י 4:נָשִׁ֗ים 5:הָאַחַ֤ת 6:אֲהוּבָה֙ 7:וְהָאַחַ֣ת 8:שְׂנוּאָ֔ה 9:וְיָֽלְדוּ־ 10:ל֣וֹ 11:בָנִ֔ים 12:הָאֲהוּבָ֖ה 13:וְהַשְּׂנוּאָ֑ה 14:וְהָיָ֛ה 15:הַבֵּ֥ן 16:הַבְּכ֖וֹר 17:לַשְּׂנִיאָֽה׃
+EN: If a man has#0 two wives, one beloved and#0 the#0 other unloved#0, and#1 both bear him sons, but the#1 unloved#1 wife has#1 the#2 firstborn son,
+g 0 = If
+g 1 = has#0
+g 2 = a man
+g 3 = two
+g 4 = wives
+g 5 = one
+g 6 = beloved
+g 7 = and#0 the other
+g 8 = unloved#0
+g 9 = and#1 + bear
+g 10 = him
+g 11 = sons
+g 12 13 = both
+g 14 = but + has#1
+g 15 = son
+g 16 = the#2 firstborn
+g 17 = the#1 unloved wife
+
+@ 21:16
+HE: וְהָיָ֗ה בְּיוֹם֙ הַנְחִיל֣וֹ אֶת־בָּנָ֔יו אֵ֥ת אֲשֶׁר־יִהְיֶ֖ה ל֑וֹ לֹ֣א יוּכַ֗ל לְבַכֵּר֙ אֶת־בֶּן־הָ֣אֲהוּבָ֔ה עַל־פְּנֵ֥י בֶן־הַשְּׂנוּאָ֖ה הַבְּכֹֽר׃
+TOK: 0:וְהָיָ֗ה 1:בְּיוֹם֙ 2:הַנְחִיל֣וֹ 3:אֶת־ 4:בָּנָ֔יו 5:אֵ֥ת 6:אֲשֶׁר־ 7:יִהְיֶ֖ה 8:ל֑וֹ 9:לֹ֣א 10:יוּכַ֗ל 11:לְבַכֵּר֙ 12:אֶת־ 13:בֶּן־ 14:הָ֣אֲהוּבָ֔ה 15:עַל־ 16:פְּנֵ֥י 17:בֶן־ 18:הַשְּׂנוּאָ֖ה 19:הַבְּכֹֽר׃
+EN: when that man assigns his#0 inheritance to his#1 sons he must not appoint the#0 son#0 of#0 the#1 beloved wife#0 as the#2 firstborn over the#3 son#1 of#1 the#4 unloved wife#1.
+g 1 = when
+g 2 = that man assigns // The common noun identifies the person on the infinitive suffix.
+g 4 = to his sons
+g 6 7 8 = his#0 inheritance
+g 9 = not
+g 10 = he must
+g 11 = appoint + as the firstborn
+g 13 = the#0 son
+g 14 = of#0 the beloved wife
+g 15 16 = over
+g 17 = the#3 son
+g 18 = of#1 the unloved wife
+s 0 = The occurrence formula is implicit in the temporal clause.
+s 3 5 12 = The object markers have no English counterpart.
+s 19 = The adjective “firstborn” identifying the unloved wife's son is implicit in the contrast.
+
+@ 21:17
+HE: כִּי֩ אֶת־הַבְּכֹ֨ר בֶּן־הַשְּׂנוּאָ֜ה יַכִּ֗יר לָ֤תֶת לוֹ֙ פִּ֣י שְׁנַ֔יִם בְּכֹ֥ל אֲשֶׁר־יִמָּצֵ֖א ל֑וֹ כִּי־הוּא֙ רֵאשִׁ֣ית אֹנ֔וֹ ל֖וֹ מִשְׁפַּ֥ט הַבְּכֹרָֽה׃
+TOK: 0:כִּי֩ 1:אֶת־ 2:הַבְּכֹ֨ר 3:בֶּן־ 4:הַשְּׂנוּאָ֜ה 5:יַכִּ֗יר 6:לָ֤תֶת 7:לוֹ֙ 8:פִּ֣י 9:שְׁנַ֔יִם 10:בְּכֹ֥ל 11:אֲשֶׁר־ 12:יִמָּצֵ֖א 13:ל֑וֹ 14:כִּי־ 15:הוּא֙ 16:רֵאשִׁ֣ית 17:אֹנ֔וֹ 18:ל֖וֹ 19:מִשְׁפַּ֥ט 20:הַבְּכֹרָֽה׃
+EN: Instead, he#0 must acknowledge the#0 firstborn#0, the#1 son#0 of#0 his#0 unloved wife, by giving him#0 a double portion of#1 all that#0 he#1 has. For that#1 son#1 is the#2 firstfruits of#2 his#1 father’s strength; the#3 right of#3 the#4 firstborn#1 belongs to him#1.
+g 0 = Instead
+g 2 = the#0 firstborn
+g 3 = the#1 son
+g 4 = of#0 + unloved wife
+g 5 = he#0 must acknowledge
+g 6 = by giving
+g 7 = him#0
+g 8 = a + portion
+g 9 = double
+g 10 = of#1 all
+g 11 = that#0
+g 12 13 = he#1 has
+g 14 = For
+g 15 = that#1 son
+g 16 = the#2 firstfruits
+g 17 = of#2 + father’s strength // The noun identifies the referent of the Hebrew possessive suffix.
+g 18 = belongs to him
+g 19 = the#3 right
+g 20 = of#3 the firstborn
+s 1 = The object marker has no English counterpart.
+t his#0 = Supplied possessive identifying whose wife is meant.
+t his#1 = Supplied possessive identifying whose father is meant.
+t is = Supplied copula after the stated subject.
+
+@ 21:18
+HE: כִּֽי־יִהְיֶ֣ה לְאִ֗ישׁ בֵּ֚ן סוֹרֵ֣ר וּמוֹרֶ֔ה אֵינֶ֣נּוּ שֹׁמֵ֔עַ בְּק֥וֹל אָבִ֖יו וּבְק֣וֹל אִמּ֑וֹ וְיסְּר֣וּ אֹת֔וֹ וְלֹ֥א יִשְׁמַ֖ע אֲלֵיהֶֽם׃
+TOK: 0:כִּֽי־ 1:יִהְיֶ֣ה 2:לְאִ֗ישׁ 3:בֵּ֚ן 4:סוֹרֵ֣ר 5:וּמוֹרֶ֔ה 6:אֵינֶ֣נּוּ 7:שֹׁמֵ֔עַ 8:בְּק֥וֹל 9:אָבִ֖יו 10:וּבְק֣וֹל 11:אִמּ֑וֹ 12:וְיסְּר֣וּ 13:אֹת֔וֹ 14:וְלֹ֥א 15:יִשְׁמַ֖ע 16:אֲלֵיהֶֽם׃
+EN: If a#0 man has a#1 stubborn and#0 rebellious son who does#0 not#0 obey his father and#1 mother and#2 does#1 not#1 listen to them when disciplined,
+g 0 = If
+g 1 = has
+g 2 = a#0 man
+g 3 = a#1 + son
+g 4 = stubborn
+g 5 = and#0 rebellious
+g 6 = who + not#0
+g 7 8 = does#0 + obey
+g 9 = his father
+g 10 = and#1
+g 11 = mother
+g 12 = when disciplined
+g 14 = and#2 + not#1
+g 15 = does#1 + listen
+g 16 = to them
+s 13 = The object of discipline is the subject of the passive clause.
+
+@ 21:19
+HE: וְתָ֥פְשׂוּ ב֖וֹ אָבִ֣יו וְאִמּ֑וֹ וְהוֹצִ֧יאוּ אֹת֛וֹ אֶל־זִקְנֵ֥י עִיר֖וֹ וְאֶל־שַׁ֥עַר מְקֹמֽוֹ׃
+TOK: 0:וְתָ֥פְשׂוּ 1:ב֖וֹ 2:אָבִ֣יו 3:וְאִמּ֑וֹ 4:וְהוֹצִ֧יאוּ 5:אֹת֛וֹ 6:אֶל־ 7:זִקְנֵ֥י 8:עִיר֖וֹ 9:וְאֶל־ 10:שַׁ֥עַר 11:מְקֹמֽוֹ׃
+EN: his#0 father and#0 mother are to#0 lay hold of#0 him#0 and#1 bring him#1 to#1 the#0 elders of#1 his#1 city, to#2 the#1 gate of#2 his#2 hometown,
+g 0 = are to lay hold
+g 1 = of#0 him
+g 2 = his#0 father
+g 3 = and#0 mother
+g 4 = and#1 bring
+g 5 = him#1
+g 6 = to#1
+g 7 = the#0 elders
+g 8 = of#1 his city
+g 9 = to#2
+g 10 = the#1 gate
+g 11 = of#2 his hometown
+
+@ 21:20
+HE: וְאָמְר֞וּ אֶל־זִקְנֵ֣י עִיר֗וֹ בְּנֵ֤נוּ זֶה֙ סוֹרֵ֣ר וּמֹרֶ֔ה אֵינֶ֥נּוּ שֹׁמֵ֖עַ בְּקֹלֵ֑נוּ זוֹלֵ֖ל וְסֹבֵֽא׃
+TOK: 0:וְאָמְר֞וּ 1:אֶל־ 2:זִקְנֵ֣י 3:עִיר֗וֹ 4:בְּנֵ֤נוּ 5:זֶה֙ 6:סוֹרֵ֣ר 7:וּמֹרֶ֔ה 8:אֵינֶ֥נּוּ 9:שֹׁמֵ֖עַ 10:בְּקֹלֵ֑נוּ 11:זוֹלֵ֖ל 12:וְסֹבֵֽא׃
+EN: and#0 say to the elders, “This son of ours is#0 stubborn and#1 rebellious; he does not obey us. He is#1 a#0 glutton and#2 a#1 drunkard.”
+g 0 = and#0 say
+g 1 = to
+g 2 = the elders
+g 4 = son of ours
+g 5 = This
+g 6 = stubborn
+g 7 = and#1 rebellious
+g 8 = he + not
+g 9 = does + obey
+g 10 = us
+g 11 = a#0 glutton
+g 12 = and#2 a drunkard
+s 3 = The elders' city is understood from 21:19.
+t is#0 = Supplied copula before the two adjectives.
+t He is = Supplied subject and copula before the two nouns.
+
+@ 21:21
+HE: וּ֠רְגָמֻהוּ כָּל־אַנְשֵׁ֨י עִיר֤וֹ בָֽאֲבָנִים֙ וָמֵ֔ת וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּ֑ךָ וְכָל־יִשְׂרָאֵ֖ל יִשְׁמְע֥וּ וְיִרָֽאוּ׃
+TOK: 0:וּ֠רְגָמֻהוּ 1:כָּל־ 2:אַנְשֵׁ֨י 3:עִיר֤וֹ 4:בָֽאֲבָנִים֙ 5:וָמֵ֔ת 6:וּבִֽעַרְתָּ֥ 7:הָרָ֖ע 8:מִקִּרְבֶּ֑ךָ 9:וְכָל־ 10:יִשְׂרָאֵ֖ל 11:יִשְׁמְע֥וּ 12:וְיִרָֽאוּ׃
+EN: Then all#0 the#0 men of his city will#0 stone him to death. So you#0 must purge the#1 evil from among you#1, and#0 all#1 Israel will#1 hear and#1 be afraid.
+g 0 = Then + will#0 stone him
+g 1 = all#0
+g 2 = the#0 men
+g 3 = of his city
+g 5 = to death
+g 6 = So you must purge
+g 7 = the#1 evil
+g 8 = from among you
+g 9 = and#0 all
+g 10 = Israel
+g 11 = will#1 hear
+g 12 = and#1 be afraid
+s 4 = The use of stones is expressed in the verb “stone”.
+
+@ 21:22
+HE: וְכִֽי־יִהְיֶ֣ה בְאִ֗ישׁ חֵ֛טְא מִשְׁפַּט־מָ֖וֶת וְהוּמָ֑ת וְתָלִ֥יתָ אֹת֖וֹ עַל־עֵֽץ׃
+TOK: 0:וְכִֽי־ 1:יִהְיֶ֣ה 2:בְאִ֗ישׁ 3:חֵ֛טְא 4:מִשְׁפַּט־ 5:מָ֖וֶת 6:וְהוּמָ֑ת 7:וְתָלִ֥יתָ 8:אֹת֖וֹ 9:עַל־ 10:עֵֽץ׃
+EN: If a#0 man has committed a#1 sin worthy of death, and#0 he is executed, and#1 you hang his body on a#2 tree,
+g 0 = If
+g 1 = has committed
+g 2 = a#0 man
+g 3 = a#1 sin
+g 4 = worthy
+g 5 = of death
+g 6 = and#0 he is executed
+g 7 = and#1 you hang
+g 8 = body // The noun identifies the person referred to by the object pronoun.
+g 9 = on
+g 10 = a#2 tree
+t his = Supplied possessive with “body”.
+
+@ 21:23
+HE: לֹא־תָלִ֨ין נִבְלָת֜וֹ עַל־הָעֵ֗ץ כִּֽי־קָב֤וֹר תִּקְבְּרֶ֙נּוּ֙ בַּיּ֣וֹם הַה֔וּא כִּֽי־קִלְלַ֥ת אֱלֹהִ֖ים תָּל֑וּי וְלֹ֤א תְטַמֵּא֙ אֶת־אַדְמָ֣תְךָ֔ אֲשֶׁר֙ יְהוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ נַחֲלָֽה׃
+TOK: 0:לֹא־ 1:תָלִ֨ין 2:נִבְלָת֜וֹ 3:עַל־ 4:הָעֵ֗ץ 5:כִּֽי־ 6:קָב֤וֹר 7:תִּקְבְּרֶ֙נּוּ֙ 8:בַּיּ֣וֹם 9:הַה֔וּא 10:כִּֽי־ 11:קִלְלַ֥ת 12:אֱלֹהִ֖ים 13:תָּל֑וּי 14:וְלֹ֤א 15:תְטַמֵּא֙ 16:אֶת־ 17:אַדְמָ֣תְךָ֔ 18:אֲשֶׁר֙ 19:יְהוָ֣ה 20:אֱלֹהֶ֔יךָ 21:נֹתֵ֥ן 22:לְךָ֖ 23:נַחֲלָֽה׃
+EN: you#0 must#0 not#0 leave the#0 body on#0 the#1 tree#0 overnight, but you#1 must#1 be sure to bury him that#0 day, because anyone who is#0 hung on#1 a tree#1 is#1 under God’s curse. You must#2 not#1 defile the#2 land that#1 the#3 LORD your God is#2 giving you#2 as an inheritance.
+g 0 = not#0
+g 1 = you#0 must + leave + overnight
+g 2 = the#0 body
+g 3 = on#0
+g 4 = the#1 tree
+g 5 = but
+g 6 7 = you#1 must be sure to bury him
+g 8 = day
+g 9 = that#0
+g 10 = because
+g 11 = under + curse
+g 12 = God’s
+g 13 = anyone who is hung
+g 14 = not#1
+g 15 = You must + defile
+g 17 = the#2 land
+g 18 = that#1
+g 19 = the#3 LORD
+g 20 = your God
+g 21 = is#2 giving
+g 22 = you#2
+g 23 = an inheritance
+s 16 = The object marker has no English counterpart.
+t on#1 a tree = BSB specifies the hanging surface in the curse clause from the Septuagint; its footnote identifies the witness.
+t is#1 = Supplied copula linking the executed person and the curse.
+t as = Supplied description of the land’s function as an inheritance.

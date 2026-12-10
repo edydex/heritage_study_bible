@@ -1,0 +1,408 @@
+# Old Testament BSB review: Deuteronomy 8
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 8:1
+HE: כָּל־הַמִּצְוָ֗ה אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם תִּשְׁמְר֣וּן לַעֲשׂ֑וֹת לְמַ֨עַן תִּֽחְי֜וּן וּרְבִיתֶ֗ם וּבָאתֶם֙ וִֽירִשְׁתֶּ֣ם אֶת־הָאָ֔רֶץ אֲשֶׁר־נִשְׁבַּ֥ע יְהוָ֖ה לַאֲבֹתֵיכֶֽם׃
+TOK: 0:כָּל־ 1:הַמִּצְוָ֗ה 2:אֲשֶׁ֨ר 3:אָנֹכִ֧י 4:מְצַוְּךָ֛ 5:הַיּ֖וֹם 6:תִּשְׁמְר֣וּן 7:לַעֲשׂ֑וֹת 8:לְמַ֨עַן 9:תִּֽחְי֜וּן 10:וּרְבִיתֶ֗ם 11:וּבָאתֶם֙ 12:וִֽירִשְׁתֶּ֣ם 13:אֶת־ 14:הָאָ֔רֶץ 15:אֲשֶׁר־ 16:נִשְׁבַּ֥ע 17:יְהוָ֖ה 18:לַאֲבֹתֵיכֶֽם׃
+EN: You must carefully follow every commandment I am giving you#0 today, so that#0 you#1 may live and#0 multiply, and#1 enter and#2 possess the#0 land that#1 the#1 LORD swore to give your fathers.
+g 0 = every
+g 1 = commandment
+s 2 = Relative is implicit after “commandment.”
+g 3 = I
+g 4 = am giving you
+g 5 = today
+g 6 = You must carefully
+g 7 = follow
+g 8 = so that
+g 9 = you#1 may live
+g 10 = and#0 multiply
+g 11 = and#1 enter
+g 12 = and#2 possess
+s 13 = Direct-object marker has no English word.
+g 14 = the#0 land
+g 15 = that#1
+g 16 = swore
+g 17 = the#1 LORD
+g 18 = your fathers
+t to give = The gift of the land is implicit in the oath.
+
+@ 8:2
+HE: וְזָכַרְתָּ֣ אֶת־כָּל־הַדֶּ֗רֶךְ אֲשֶׁ֨ר הֹלִֽיכֲךָ֜ יְהוָ֧ה אֱלֹהֶ֛יךָ זֶ֛ה אַרְבָּעִ֥ים שָׁנָ֖ה בַּמִּדְבָּ֑ר לְמַ֨עַן עַנֹּֽתְךָ֜ לְנַסֹּֽתְךָ֗ לָדַ֜עַת אֶת־אֲשֶׁ֧ר בִּֽלְבָבְךָ֛ הֲתִשְׁמֹ֥ר מצותו אִם־לֹֽא׃
+TOK: 0:וְזָכַרְתָּ֣ 1:אֶת־ 2:כָּל־ 3:הַדֶּ֗רֶךְ 4:אֲשֶׁ֨ר 5:הֹלִֽיכֲךָ֜ 6:יְהוָ֧ה 7:אֱלֹהֶ֛יךָ 8:זֶ֛ה 9:אַרְבָּעִ֥ים 10:שָׁנָ֖ה 11:בַּמִּדְבָּ֑ר 12:לְמַ֨עַן 13:עַנֹּֽתְךָ֜ 14:לְנַסֹּֽתְךָ֗ 15:לָדַ֜עַת 16:אֶת־ 17:אֲשֶׁ֧ר 18:בִּֽלְבָבְךָ֛ 19:הֲתִשְׁמֹ֥ר 20:מצותו 21:אִם־ 22:לֹֽא׃
+EN: Remember that#0 these forty years the#0 LORD your#0 God led you#0 all the#1 way in#0 the#2 wilderness, so that#1 He might humble you#1 and test you#2 in#1 order to know what was in#2 your#1 heart, whether or not you#3 would keep His commandments.
+g 0 = Remember
+s 1 16 = Direct-object markers have no English word.
+g 2 = all
+g 3 = the#1 way
+g 4 = that#0 // English moves the subordinating relation forward when recasting the sentence.
+g 5 = led you
+g 6 = the#0 LORD
+g 7 = your#0 God
+g 8 = these
+g 9 = forty
+g 10 = years
+g 11 = in#0 the wilderness
+g 12 = so that
+g 13 = He might humble you
+g 14 = and test you
+g 15 = in#1 order to know
+g 17 = what
+g 18 = in#2 your heart
+g 19 = whether + you#3 would keep
+g 20 = His commandments // Written מצותו; read מִצְוֺתָ֖יו, which BSB renders.
+g 21 = or
+g 22 = not
+t was = Copula supplied in the prepositional predicate.
+
+@ 8:3
+HE: וַֽיְעַנְּךָ֮ וַיַּרְעִבֶךָ֒ וַיַּֽאֲכִֽלְךָ֤ אֶת הַמָּן֙ אֲשֶׁ֣ר לֹא־יָדַ֔עְתָּ וְלֹ֥א יָדְע֖וּן אֲבֹתֶ֑יךָ לְמַ֣עַן הוֹדִֽעֲךָ֗ כִּ֠י לֹ֣א עַל־הַלֶּ֤חֶם לְבַדּוֹ֙ יִחְיֶ֣ה הָֽאָדָ֔ם כִּ֛י עַל־כָּל־מוֹצָ֥א פִֽי־יְהוָ֖ה יִחְיֶ֥ה הָאָדָֽם׃
+TOK: 0:וַֽיְעַנְּךָ֮ 1:וַיַּרְעִבֶךָ֒ 2:וַיַּֽאֲכִֽלְךָ֤ 3:אֶת 4:הַמָּן֙ 5:אֲשֶׁ֣ר 6:לֹא־ 7:יָדַ֔עְתָּ 8:וְלֹ֥א 9:יָדְע֖וּן 10:אֲבֹתֶ֑יךָ 11:לְמַ֣עַן 12:הוֹדִֽעֲךָ֗ 13:כִּ֠י 14:לֹ֣א 15:עַל־ 16:הַלֶּ֤חֶם 17:לְבַדּוֹ֙ 18:יִחְיֶ֣ה 19:הָֽאָדָ֔ם 20:כִּ֛י 21:עַל־ 22:כָּל־ 23:מוֹצָ֥א 24:פִֽי־ 25:יְהוָ֖ה 26:יִחְיֶ֥ה 27:הָאָדָֽם׃
+EN: He#0 humbled you#0, and in your#0 hunger He#1 gave you#1 manna to eat, which neither you#2 nor your#1 fathers had known, so that#0 you#3 might understand that#1 man does not live on#0 bread alone, but on#1 every word that#2 comes from the#0 mouth of the#1 LORD.
+g 0 = He#0 humbled you
+g 1 = and in your hunger
+g 2 = He#1 gave you + to eat
+s 3 = Direct-object marker has no English word.
+g 4 = manna
+g 5 = which
+g 6 = neither
+g 7 = you#2 + had known
+g 8 = nor
+s 9 = The second “had known” is expressed once for both you and your fathers.
+g 10 = your#1 fathers
+g 11 = so that
+g 12 = you#3 might understand
+g 13 = that#1
+g 14 = not
+g 15 = on#0
+g 16 = bread
+g 17 = alone
+g 18 = does + live
+g 19 = man
+g 20 = but
+g 21 = on#1
+g 22 = every
+g 23 = word that comes from
+g 24 = the#0 mouth
+g 25 = of the LORD
+s 26 27 = The second “man lives” is implicit in the shared English subject and verb.
+
+@ 8:4
+HE: שִׂמְלָ֨תְךָ֜ לֹ֤א בָֽלְתָה֙ מֵֽעָלֶ֔יךָ וְרַגְלְךָ֖ לֹ֣א בָצֵ֑קָה זֶ֖ה אַרְבָּעִ֥ים שָׁנָֽה׃
+TOK: 0:שִׂמְלָ֨תְךָ֜ 1:לֹ֤א 2:בָֽלְתָה֙ 3:מֵֽעָלֶ֔יךָ 4:וְרַגְלְךָ֖ 5:לֹ֣א 6:בָצֵ֑קָה 7:זֶ֖ה 8:אַרְבָּעִ֥ים 9:שָׁנָֽה׃
+EN: Your clothing did#0 not#0 wear out and your feet did#1 not#1 swell during these forty years.
+g 0 = Your clothing
+g 1 = not#0
+g 2 = did#0 + wear out
+s 3 = “From upon you” is implicit in the clothing and wear expression.
+g 4 = and your feet
+g 5 = not#1
+g 6 = did#1 + swell
+g 7 = during these
+g 8 = forty
+g 9 = years
+
+@ 8:5
+HE: וְיָדַעְתָּ֖ עִם־לְבָבֶ֑ךָ כִּ֗י כַּאֲשֶׁ֨ר יְיַסֵּ֥ר אִישׁ֙ אֶת־בְּנ֔וֹ יְהוָ֥ה אֱלֹהֶ֖יךָ מְיַסְּרֶֽךָּ׃
+TOK: 0:וְיָדַעְתָּ֖ 1:עִם־ 2:לְבָבֶ֑ךָ 3:כִּ֗י 4:כַּאֲשֶׁ֨ר 5:יְיַסֵּ֥ר 6:אִישׁ֙ 7:אֶת־ 8:בְּנ֔וֹ 9:יְהוָ֥ה 10:אֱלֹהֶ֖יךָ 11:מְיַסְּרֶֽךָּ׃
+EN: So know in your#0 heart that just as a man disciplines#0 his son, so the LORD your#1 God disciplines#1 you.
+g 0 = So know
+g 1 = in
+g 2 = your#0 heart
+g 3 = that
+g 4 = just as
+g 5 = disciplines#0
+g 6 = a man
+s 7 = Direct-object marker has no English word.
+g 8 = his son
+g 9 = the LORD
+g 10 = your#1 God
+g 11 = disciplines#1 you
+t so = English restates the second half of the comparison.
+
+@ 8:6
+HE: וְשָׁ֣מַרְתָּ֔ אֶת־מִצְוֺ֖ת יְהוָ֣ה אֱלֹהֶ֑יךָ לָלֶ֥כֶת בִּדְרָכָ֖יו וּלְיִרְאָ֥ה אֹתֽוֹ׃
+TOK: 0:וְשָׁ֣מַרְתָּ֔ 1:אֶת־ 2:מִצְוֺ֖ת 3:יְהוָ֣ה 4:אֱלֹהֶ֑יךָ 5:לָלֶ֥כֶת 6:בִּדְרָכָ֖יו 7:וּלְיִרְאָ֥ה 8:אֹתֽוֹ׃
+EN: Therefore you shall keep the#0 commandments of the#1 LORD your God, walking in His ways and fearing Him.
+g 0 = Therefore you shall keep
+s 1 = Direct-object marker has no English word.
+g 2 = the#0 commandments
+g 3 = of the LORD
+g 4 = your God
+g 5 = walking
+g 6 = in His ways
+g 7 = and fearing
+g 8 = Him
+
+@ 8:7
+HE: כִּ֚י יְהוָ֣ה אֱלֹהֶ֔יךָ מְבִֽיאֲךָ֖ אֶל־אֶ֣רֶץ טוֹבָ֑ה אֶ֚רֶץ נַ֣חֲלֵי מָ֔יִם עֲיָנֹת֙ וּתְהֹמֹ֔ת יֹצְאִ֥ים בַּבִּקְעָ֖ה וּבָהָֽר׃
+TOK: 0:כִּ֚י 1:יְהוָ֣ה 2:אֱלֹהֶ֔יךָ 3:מְבִֽיאֲךָ֖ 4:אֶל־ 5:אֶ֣רֶץ 6:טוֹבָ֑ה 7:אֶ֚רֶץ 8:נַ֣חֲלֵי 9:מָ֔יִם 10:עֲיָנֹת֙ 11:וּתְהֹמֹ֔ת 12:יֹצְאִ֥ים 13:בַּבִּקְעָ֖ה 14:וּבָהָֽר׃
+EN: For the#0 LORD your God is bringing you into a#0 good land#0, a#1 land#1 of brooks and#0 fountains and#1 springs that flow through the#1 valleys and#2 hills;
+g 0 = For
+g 1 = the#0 LORD
+g 2 = your God
+g 3 = is bringing you
+g 4 = into
+g 5 = land#0
+g 6 = a#0 good
+g 7 = a#1 land
+g 8 9 = of brooks // The source “brooks of water” is one lexical feature here.
+g 10 = fountains
+g 11 = and#1 springs
+g 12 = that flow
+g 13 = through the valleys
+g 14 = and#2 hills
+t and#0 = English supplies a conjunction before the first item after brooks.
+
+@ 8:8
+HE: אֶ֤רֶץ חִטָּה֙ וּשְׂעֹרָ֔ה וְגֶ֥פֶן וּתְאֵנָ֖ה וְרִמּ֑וֹן אֶֽרֶץ־זֵ֥ית שֶׁ֖מֶן וּדְבָֽשׁ׃
+TOK: 0:אֶ֤רֶץ 1:חִטָּה֙ 2:וּשְׂעֹרָ֔ה 3:וְגֶ֥פֶן 4:וּתְאֵנָ֖ה 5:וְרִמּ֑וֹן 6:אֶֽרֶץ־ 7:זֵ֥ית 8:שֶׁ֖מֶן 9:וּדְבָֽשׁ׃
+EN: a#0 land#0 of#0 wheat, barley, vines, fig trees, and#0 pomegranates; a#1 land#1 of#1 olive oil and#1 honey;
+g 0 = a#0 land
+g 1 = of#0 wheat
+g 2 = barley
+g 3 = vines
+g 4 = fig trees
+g 5 = and#0 pomegranates
+g 6 = a#1 land
+g 7 = of#1 olive
+g 8 = oil
+g 9 = and#1 honey
+
+@ 8:9
+HE: אֶ֗רֶץ אֲשֶׁ֨ר לֹ֤א בְמִסְכֵּנֻת֙ תֹּֽאכַל־בָּ֣הּ לֶ֔חֶם לֹֽא־תֶחְסַ֥ר כֹּ֖ל בָּ֑הּ אֶ֚רֶץ אֲשֶׁ֣ר אֲבָנֶ֣יהָ בַרְזֶ֔ל וּמֵהֲרָרֶ֖יהָ תַּחְצֹ֥ב נְחֹֽשֶׁת׃
+TOK: 0:אֶ֗רֶץ 1:אֲשֶׁ֨ר 2:לֹ֤א 3:בְמִסְכֵּנֻת֙ 4:תֹּֽאכַל־ 5:בָּ֣הּ 6:לֶ֔חֶם 7:לֹֽא־ 8:תֶחְסַ֥ר 9:כֹּ֖ל 10:בָּ֑הּ 11:אֶ֚רֶץ 12:אֲשֶׁ֣ר 13:אֲבָנֶ֣יהָ 14:בַרְזֶ֔ל 15:וּמֵהֲרָרֶ֖יהָ 16:תַּחְצֹ֥ב 17:נְחֹֽשֶׁת׃
+EN: a#0 land#0 where#0 you#0 will#0 eat food without scarcity, where#1 you#1 will#1 lack nothing; a#1 land#1 whose#0 rocks are#0 iron and whose#1 hills are#1 ready to be mined for copper.
+g 0 = a#0 land
+g 1 = where#0
+g 2 3 = without scarcity
+g 4 = you#0 will eat
+s 5 = “In it” is implicit in the first locative relative.
+g 6 = food
+g 7 9 = nothing
+g 8 = you#1 will lack
+g 10 = where#1 // English uses a locative relative for “in it.”
+g 11 = a#1 land
+s 12 = Relative is expressed together with the possessive rock and hill expressions.
+g 13 = whose#0 rocks
+g 14 = iron
+g 15 = and whose hills
+g 16 = are#1 + to be mined for
+g 17 = copper
+t are#0 = Copula supplied before the nominal rock description.
+t ready = English supplies a term of availability in the recast mining clause.
+
+@ 8:10
+HE: וְאָכַלְתָּ֖ וְשָׂבָ֑עְתָּ וּבֵֽרַכְתָּ֙ אֶת־יְהוָ֣ה אֱלֹהֶ֔יךָ עַל־הָאָ֥רֶץ הַטֹּבָ֖ה אֲשֶׁ֥ר נָֽתַן־לָֽךְ׃
+TOK: 0:וְאָכַלְתָּ֖ 1:וְשָׂבָ֑עְתָּ 2:וּבֵֽרַכְתָּ֙ 3:אֶת־ 4:יְהוָ֣ה 5:אֱלֹהֶ֔יךָ 6:עַל־ 7:הָאָ֥רֶץ 8:הַטֹּבָ֖ה 9:אֲשֶׁ֥ר 10:נָֽתַן־ 11:לָֽךְ׃
+EN: When you#0 eat and are#0 satisfied, you#1 are#1 to bless the#0 LORD your God for the#1 good land that He has given you#2.
+g 0 = When you eat
+g 1 = and are satisfied
+g 2 = you#1 are to bless
+s 3 = Direct-object marker has no English word.
+g 4 = the#0 LORD
+g 5 = your God
+g 6 = for
+g 7 = land
+g 8 = the#1 good
+g 9 = that
+g 10 = He has given
+g 11 = you#2
+
+@ 8:11
+HE: הִשָּׁ֣מֶר לְךָ֔ פֶּן־תִּשְׁכַּ֖ח אֶת־יְהוָ֣ה אֱלֹהֶ֑יךָ לְבִלְתִּ֨י שְׁמֹ֤ר מִצְוֺתָיו֙ וּמִשְׁפָּטָ֣יו וְחֻקֹּתָ֔יו אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּֽוֹם׃
+TOK: 0:הִשָּׁ֣מֶר 1:לְךָ֔ 2:פֶּן־ 3:תִּשְׁכַּ֖ח 4:אֶת־ 5:יְהוָ֣ה 6:אֱלֹהֶ֑יךָ 7:לְבִלְתִּ֨י 8:שְׁמֹ֤ר 9:מִצְוֺתָיו֙ 10:וּמִשְׁפָּטָ֣יו 11:וְחֻקֹּתָ֔יו 12:אֲשֶׁ֛ר 13:אָנֹכִ֥י 14:מְצַוְּךָ֖ 15:הַיּֽוֹם׃
+EN: Be careful not to#0 forget the LORD your God by failing to#1 keep His commandments and#0 ordinances and#1 statutes, which I am giving you this day.
+g 0 = Be careful
+s 1 = “For yourself” is implicit in the caution.
+g 2 = not
+g 3 = to#0 forget
+s 4 = Direct-object marker has no English word.
+g 5 = the LORD
+g 6 = your God
+g 7 = by failing
+g 8 = to#1 keep
+g 9 = His commandments
+g 10 = and#0 ordinances
+g 11 = and#1 statutes
+g 12 = which
+g 13 = I
+g 14 = am giving you
+g 15 = this day
+
+@ 8:12
+HE: פֶּן־תֹּאכַ֖ל וְשָׂבָ֑עְתָּ וּבָתִּ֥ים טוֹבִ֛ים תִּבְנֶ֖ה וְיָשָֽׁבְתָּ׃
+TOK: 0:פֶּן־ 1:תֹּאכַ֖ל 2:וְשָׂבָ֑עְתָּ 3:וּבָתִּ֥ים 4:טוֹבִ֛ים 5:תִּבְנֶ֖ה 6:וְיָשָֽׁבְתָּ׃
+EN: Otherwise, when#0 you#0 eat and are satisfied, when#1 you#1 build fine houses in which to dwell,
+g 0 = Otherwise
+g 1 = when#0 you eat
+g 2 = and are satisfied
+g 3 = houses
+g 4 = fine
+g 5 = when#1 you build
+g 6 = in which to dwell
+
+@ 8:13
+HE: וּבְקָֽרְךָ֤ וְצֹֽאנְךָ֙ יִרְבְּיֻ֔ן וְכֶ֥סֶף וְזָהָ֖ב יִרְבֶּה־לָּ֑ךְ וְכֹ֥ל אֲשֶׁר־לְךָ֖ יִרְבֶּֽה׃
+TOK: 0:וּבְקָֽרְךָ֤ 1:וְצֹֽאנְךָ֙ 2:יִרְבְּיֻ֔ן 3:וְכֶ֥סֶף 4:וְזָהָ֖ב 5:יִרְבֶּה־ 6:לָּ֑ךְ 7:וְכֹ֥ל 8:אֲשֶׁר־ 9:לְךָ֖ 10:יִרְבֶּֽה׃
+EN: and#0 when your#0 herds and#1 flocks grow large and#2 your#1 silver and#3 gold increase and#4 all that you have is multiplied,
+g 0 = and#0 when your herds
+g 1 = and#1 flocks
+g 2 = grow large
+g 3 = and#2 + silver
+g 4 = and#3 gold
+g 5 = increase
+g 6 = your#1 // The source “for you” becomes a possessive in the BSB.
+g 7 = and#4 all
+g 8 = that
+g 9 = you have
+g 10 = is multiplied
+
+@ 8:14
+HE: וְרָ֖ם לְבָבֶ֑ךָ וְשָֽׁכַחְתָּ֙ אֶת־יְהוָ֣ה אֱלֹהֶ֔יךָ הַמּוֹצִיאֲךָ֛ מֵאֶ֥רֶץ מִצְרַ֖יִם מִבֵּ֥ית עֲבָדִֽים׃
+TOK: 0:וְרָ֖ם 1:לְבָבֶ֑ךָ 2:וְשָֽׁכַחְתָּ֙ 3:אֶת־ 4:יְהוָ֣ה 5:אֱלֹהֶ֔יךָ 6:הַמּוֹצִיאֲךָ֛ 7:מֵאֶ֥רֶץ 8:מִצְרַ֖יִם 9:מִבֵּ֥ית 10:עֲבָדִֽים׃
+EN: then your#0 heart will#0 become proud, and you#0 will#1 forget the#0 LORD your#1 God who brought you#1 out#0 of#0 the#1 land of#1 Egypt, out#1 of#2 the#2 house of#3 slavery.
+g 0 = then + will#0 become proud
+g 1 = your#0 heart
+g 2 = and you will forget
+s 3 = Direct-object marker has no English word.
+g 4 = the#0 LORD
+g 5 = your#1 God
+g 6 = who brought you out + out#1
+g 7 = of#0 the land
+g 8 = of#1 Egypt
+g 9 = of#2 the house
+g 10 = of#3 slavery
+
+@ 8:15
+HE: הַמּוֹלִ֨יכֲךָ֜ בַּמִּדְבָּ֣ר׀ הַגָּדֹ֣ל וְהַנּוֹרָ֗א נָחָ֤שׁ׀ שָׂרָף֙ וְעַקְרָ֔ב וְצִמָּא֖וֹן אֲשֶׁ֣ר אֵֽין־מָ֑יִם הַמּוֹצִ֤יא לְךָ֙ מַ֔יִם מִצּ֖וּר הַֽחַלָּמִֽישׁ׃
+TOK: 0:הַמּוֹלִ֨יכֲךָ֜ 1:בַּמִּדְבָּ֣ר׀ 2:הַגָּדֹ֣ל 3:וְהַנּוֹרָ֗א 4:נָחָ֤שׁ׀ 5:שָׂרָף֙ 6:וְעַקְרָ֔ב 7:וְצִמָּא֖וֹן 8:אֲשֶׁ֣ר 9:אֵֽין־ 10:מָ֑יִם 11:הַמּוֹצִ֤יא 12:לְךָ֙ 13:מַ֔יִם 14:מִצּ֖וּר 15:הַֽחַלָּמִֽישׁ׃
+EN: He#0 led you#0 through the#0 vast and#0 terrifying wilderness with its venomous snakes and#1 scorpions, a thirsty and#2 waterless land. He#1 brought you#1 water from the#1 rock of flint.
+g 0 = He#0 led you
+g 1 = through + wilderness
+g 2 = the#0 vast
+g 3 = and#0 terrifying
+g 4 = with + snakes
+g 5 = venomous
+g 6 = and#1 scorpions
+g 7 = a thirsty
+s 8 = The relative is absorbed by the adjective “waterless.”
+g 9 10 = waterless
+g 11 = He#1 brought
+g 12 = you#1
+g 13 = water
+g 14 = from the rock
+g 15 = of flint
+t land = English supplies the location noun in recasting the descriptions.
+t and#2 = English coordinates the two descriptions of the land.
+t its = English supplies a possessive for the snakes.
+
+@ 8:16
+HE: הַמַּֽאֲכִ֨לְךָ֥ מָן֙ בַּמִּדְבָּ֔ר אֲשֶׁ֥ר לֹא־יָדְע֖וּן אֲבֹתֶ֑יךָ לְמַ֣עַן עַנֹּֽתְךָ֗ וּלְמַ֙עַן֙ נַסֹּתֶ֔ךָ לְהֵיטִֽבְךָ֖ בְּאַחֲרִיתֶֽךָ׃
+TOK: 0:הַמַּֽאֲכִ֨לְךָ֥ 1:מָן֙ 2:בַּמִּדְבָּ֔ר 3:אֲשֶׁ֥ר 4:לֹא־ 5:יָדְע֖וּן 6:אֲבֹתֶ֑יךָ 7:לְמַ֣עַן 8:עַנֹּֽתְךָ֗ 9:וּלְמַ֙עַן֙ 10:נַסֹּתֶ֔ךָ 11:לְהֵיטִֽבְךָ֖ 12:בְּאַחֲרִיתֶֽךָ׃
+EN: He#0 fed you#0 in#0 the#0 wilderness with manna that#0 your fathers had not known, in#1 order to#0 humble you#1 and test you#2, so that#1 in#2 the#1 end He#1 might cause you#3 to#1 prosper.
+g 0 = He#0 fed you + with
+g 1 = manna
+g 2 = in#0 the wilderness
+g 3 = that#0
+g 4 = not
+g 5 = had + known
+g 6 = your fathers
+g 7 = in#1 order to
+g 8 = humble you
+g 9 = and
+g 10 = test you
+g 11 = so that + He#1 might cause you to prosper
+g 12 = in#2 the end
+
+@ 8:17
+HE: וְאָמַרְתָּ֖ בִּלְבָבֶ֑ךָ כֹּחִי֙ וְעֹ֣צֶם יָדִ֔י עָ֥שָׂה לִ֖י אֶת־הַחַ֥יִל הַזֶּֽה׃
+TOK: 0:וְאָמַרְתָּ֖ 1:בִּלְבָבֶ֑ךָ 2:כֹּחִי֙ 3:וְעֹ֣צֶם 4:יָדִ֔י 5:עָ֥שָׂה 6:לִ֖י 7:אֶת־ 8:הַחַ֥יִל 9:הַזֶּֽה׃
+EN: You might say in your heart, “The power and strength of my hands have made this wealth for me.”
+g 0 = You might say
+g 1 = in your heart
+g 2 = The power
+g 3 = and strength
+g 4 = of my hands
+g 5 = have made
+g 6 = for me
+s 7 = Direct-object marker has no English word.
+g 8 = wealth
+g 9 = this
+
+@ 8:18
+HE: וְזָֽכַרְתָּ֙ אֶת־יְהוָ֣ה אֱלֹהֶ֔יךָ כִּ֣י ה֗וּא הַנֹּתֵ֥ן לְךָ֛ כֹּ֖חַ לַעֲשׂ֣וֹת חָ֑יִל לְמַ֨עַן הָקִ֧ים אֶת־בְּרִית֛וֹ אֲשֶׁר־נִשְׁבַּ֥ע לַאֲבֹתֶ֖יךָ כַּיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וְזָֽכַרְתָּ֙ 1:אֶת־ 2:יְהוָ֣ה 3:אֱלֹהֶ֔יךָ 4:כִּ֣י 5:ה֗וּא 6:הַנֹּתֵ֥ן 7:לְךָ֛ 8:כֹּ֖חַ 9:לַעֲשׂ֣וֹת 10:חָ֑יִל 11:לְמַ֨עַן 12:הָקִ֧ים 13:אֶת־ 14:בְּרִית֛וֹ 15:אֲשֶׁר־ 16:נִשְׁבַּ֥ע 17:לַאֲבֹתֶ֖יךָ 18:כַּיּ֥וֹם 19:הַזֶּֽה׃
+EN: But remember that#0 it is the#0 LORD your#0 God who gives you the#1 power to#0 gain wealth, in order to#1 confirm His covenant that#1 He swore to#2 your#1 fathers even to#3 this day.
+g 0 = But remember
+s 1 13 = Direct-object markers have no English word.
+g 2 = the#0 LORD
+g 3 = your#0 God
+g 4 = that#0
+g 5 = it
+g 6 = who gives
+g 7 = you
+g 8 = the#1 power
+g 9 = to#0 gain
+g 10 = wealth
+g 11 = in order to
+g 12 = confirm
+g 14 = His covenant
+g 15 = that#1
+g 16 = He swore
+g 17 = to#2 your fathers
+g 18 = even to + day
+g 19 = this
+t is = Copula supplied alongside the explicit pronoun.
+
+@ 8:19
+HE: וְהָיָ֗ה אִם־שָׁכֹ֤חַ תִּשְׁכַּח֙ אֶת־יְהוָ֣ה אֱלֹהֶ֔יךָ וְהָֽלַכְתָּ֗ אַחֲרֵי֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וַעֲבַדְתָּ֖ם וְהִשְׁתַּחֲוִ֣יתָ לָהֶ֑ם הַעִדֹ֤תִי בָכֶם֙ הַיּ֔וֹם כִּ֥י אָבֹ֖ד תֹּאבֵדֽוּן׃
+TOK: 0:וְהָיָ֗ה 1:אִם־ 2:שָׁכֹ֤חַ 3:תִּשְׁכַּח֙ 4:אֶת־ 5:יְהוָ֣ה 6:אֱלֹהֶ֔יךָ 7:וְהָֽלַכְתָּ֗ 8:אַחֲרֵי֙ 9:אֱלֹהִ֣ים 10:אֲחֵרִ֔ים 11:וַעֲבַדְתָּ֖ם 12:וְהִשְׁתַּחֲוִ֣יתָ 13:לָהֶ֑ם 14:הַעִדֹ֤תִי 15:בָכֶם֙ 16:הַיּ֔וֹם 17:כִּ֥י 18:אָבֹ֖ד 19:תֹּאבֵדֽוּן׃
+EN: If you#0 ever forget the LORD your God and#0 go after other gods to#0 worship and#1 bow down to#1 them, I testify against you#1 today that you#2 will surely perish.
+s 0 = Scene-setting “and it will happen” is implicit in the conditional.
+g 1 = If
+g 2 3 = you#0 ever forget
+s 4 = Direct-object marker has no English word.
+g 5 = the LORD
+g 6 = your God
+g 7 = and#0 go
+g 8 = after
+g 9 = gods
+g 10 = other
+g 11 = to#0 worship
+g 12 = and#1 bow down
+g 13 = to#1 them
+g 14 = I testify
+g 15 = against you
+g 16 = today
+g 17 = that
+g 18 19 = you#2 will surely perish
+
+@ 8:20
+HE: כַּגּוֹיִ֗ם אֲשֶׁ֤ר יְהוָה֙ מַאֲבִ֣יד מִפְּנֵיכֶ֔ם כֵּ֖ן תֹּאבֵד֑וּן עֵ֚קֶב לֹ֣א תִשְׁמְע֔וּן בְּק֖וֹל יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:כַּגּוֹיִ֗ם 1:אֲשֶׁ֤ר 2:יְהוָה֙ 3:מַאֲבִ֣יד 4:מִפְּנֵיכֶ֔ם 5:כֵּ֖ן 6:תֹּאבֵד֑וּן 7:עֵ֚קֶב 8:לֹ֣א 9:תִשְׁמְע֔וּן 10:בְּק֖וֹל 11:יְהוָ֥ה 12:אֱלֹהֵיכֶֽם׃
+EN: Like the#0 nations that the#1 LORD#0 has destroyed before you#0, so you#1 will perish if you#2 do not obey the#2 LORD#1 your God.
+g 0 = Like the nations
+g 1 = that
+g 2 = the#1 LORD
+g 3 = has destroyed
+g 4 = before you
+g 5 = so
+g 6 = you#1 will perish
+g 7 = if
+g 8 = not
+g 9 = you#2 do + obey
+s 10 = “Voice” is absorbed in obeying the LORD.
+g 11 = the#2 LORD
+g 12 = your God
