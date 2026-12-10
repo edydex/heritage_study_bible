@@ -1,6 +1,6 @@
 # BSB Exodus 22: author review (Codex)
 
-All 31 verses checked against the draft from Berean's table. 244 of the 335 draft links were kept, 86 changed, 5 were removed, and 10 were added. `fromtext` reported 0 problems and `check --strict` passed.
+All 31 verses checked against the draft from Berean's table. 244 of the 335 draft links were kept, 88 changed, 3 were removed, and 10 were added. `fromtext` reported 0 problems and `check --strict` passed.
 
 ## Changed from the draft
 
@@ -12,6 +12,7 @@ All 31 verses checked against the draft from Berean's table. 244 of the 335 draf
 
 ## Non-obvious decisions
 
+- 22:9 and 22:27 link the independent Hebrew pronoun to the English copula where that is its only English expression.
 - 22:3 BSB recasts the Hebrew bloodguilt clause as liability for the victim's bloodshed. The clause is grouped to preserve that change of perspective. 22:9 the quoted “mine” supplies ownership through English framing.
 - 22:15 BSB uses “covers” for the idiom of the cost coming into the hire price and supplies the loss as its object. 22:27 BSB combines two nominal clauses and makes the explicit “his cloak” the subject.
 - 22:29 “offerings from your granaries” is a metonymic rendering of the fullness of the harvest. The parallel second phrase relates to the liquid produce.
