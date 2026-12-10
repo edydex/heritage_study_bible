@@ -1,0 +1,223 @@
+# Old Testament BSB review: Joshua 20
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 20:1
+HE: וַיְדַבֵּ֣ר יְהוָ֔ה אֶל־יְהוֹשֻׁ֖עַ לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֣ר 1:יְהוָ֔ה 2:אֶל־ 3:יְהוֹשֻׁ֖עַ 4:לֵאמֹֽר׃
+EN: Then the LORD said to Joshua,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Joshua
+s 4 = The introductory speech formula is implicit with “said”.
+
+@ 20:2
+HE: דַּבֵּ֛ר אֶל־בְּנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר תְּנ֤וּ לָכֶם֙ אֶת־עָרֵ֣י הַמִּקְלָ֔ט אֲשֶׁר־דִּבַּ֥רְתִּי אֲלֵיכֶ֖ם בְּיַד־מֹשֶֽׁה׃
+TOK: 0:דַּבֵּ֛ר 1:אֶל־ 2:בְּנֵ֥י 3:יִשְׂרָאֵ֖ל 4:לֵאמֹ֑ר 5:תְּנ֤וּ 6:לָכֶם֙ 7:אֶת־ 8:עָרֵ֣י 9:הַמִּקְלָ֔ט 10:אֲשֶׁר־ 11:דִּבַּ֥רְתִּי 12:אֲלֵיכֶ֖ם 13:בְּיַד־ 14:מֹשֶֽׁה׃
+EN: “Tell the#0 Israelites to designate the#1 cities of refuge, as I instructed you through Moses,
+g 0 = Tell
+g 2 3 = the#0 Israelites
+g 5 = to designate
+g 8 = the#1 cities
+g 9 = of refuge
+g 10 = as
+g 11 = I instructed
+g 12 = you
+g 13 = through
+g 14 = Moses
+s 1 = The direction is implicit in the indirect object of “tell”.
+s 4 = The speech formula is implicit in the quoted instruction.
+s 6 = The beneficiaries are implicit in the command to designate the cities.
+s 7 = The object marker has no English counterpart.
+
+@ 20:3
+HE: לָנ֥וּס שָׁ֙מָּה֙ רוֹצֵ֔חַ מַכֵּה־נֶ֥פֶשׁ בִּשְׁגָגָ֖ה בִּבְלִי־דָ֑עַת וְהָי֤וּ לָכֶם֙ לְמִקְלָ֔ט מִגֹּאֵ֖ל הַדָּֽם׃
+TOK: 0:לָנ֥וּס 1:שָׁ֙מָּה֙ 2:רוֹצֵ֔חַ 3:מַכֵּה־ 4:נֶ֥פֶשׁ 5:בִּשְׁגָגָ֖ה 6:בִּבְלִי־ 7:דָ֑עַת 8:וְהָי֤וּ 9:לָכֶם֙ 10:לְמִקְלָ֔ט 11:מִגֹּאֵ֖ל 12:הַדָּֽם׃
+EN: so that anyone who kills another unintentionally or accidentally may flee there. These will be your refuge from the avenger of blood.
+g 0 = so that + may flee
+g 1 = there
+g 2 3 = anyone who kills
+g 4 = another
+g 5 = unintentionally
+g 6 7 = accidentally
+g 8 = These will be
+g 9 = your
+g 10 = refuge
+g 11 = from the avenger
+g 12 = of blood
+t or = Supplied conjunction joining the two descriptions of unintended killing.
+
+@ 20:4
+HE: וְנָ֞ס אֶל־אַחַ֣ת׀ מֵהֶעָרִ֣ים הָאֵ֗לֶּה וְעָמַד֙ פֶּ֚תַח שַׁ֣עַר הָעִ֔יר וְדִבֶּ֛ר בְּאָזְנֵ֛י זִקְנֵ֥י־הָעִֽיר הַהִ֖יא אֶת־דְּבָרָ֑יו וְאָסְפ֨וּ אֹת֤וֹ הָעִ֙ירָה֙ אֲלֵיהֶ֔ם וְנָתְנוּ־ל֥וֹ מָק֖וֹם וְיָשַׁ֥ב עִמָּֽם׃
+TOK: 0:וְנָ֞ס 1:אֶל־ 2:אַחַ֣ת׀ 3:מֵהֶעָרִ֣ים 4:הָאֵ֗לֶּה 5:וְעָמַד֙ 6:פֶּ֚תַח 7:שַׁ֣עַר 8:הָעִ֔יר 9:וְדִבֶּ֛ר 10:בְּאָזְנֵ֛י 11:זִקְנֵ֥י־ 12:הָעִֽיר 13:הַהִ֖יא 14:אֶת־ 15:דְּבָרָ֑יו 16:וְאָסְפ֨וּ 17:אֹת֤וֹ 18:הָעִ֙ירָה֙ 19:אֲלֵיהֶ֔ם 20:וְנָתְנוּ־ 21:ל֥וֹ 22:מָק֖וֹם 23:וְיָשַׁ֥ב 24:עִמָּֽם׃
+EN: When someone flees to#0 one of#0 these cities, stands at the#0 entrance of#1 the#1 city#0 gate, and#0 states his case before its elders, they are to#1 bring him#0 into the#2 city#1 and#1 give him#1 a place to#2 live among them.
+g 0 = When someone flees
+g 1 = to#0
+g 2 = one
+g 3 = of#0 + cities
+g 4 = these
+g 5 = stands at
+g 6 = the#0 entrance
+g 7 = of#1 + gate
+g 8 = the#1 city
+g 9 = and#0 states
+g 10 = before
+g 11 = elders
+g 12 = its // The possessive refers back to the city, which the Hebrew names again.
+g 15 = his case
+g 16 = they are to bring
+g 17 = him#0
+g 18 = into the city
+g 20 = and#1 give
+g 21 = him#1
+g 22 = a place
+g 23 = to#2 live
+g 24 = among them
+s 13 = The demonstrative specifying that city is implicit.
+s 14 = The object marker has no English counterpart.
+s 19 = The direction toward the elders is implicit in the instruction to bring the person in.
+
+@ 20:5
+HE: וְכִ֨י יִרְדֹּ֜ף גֹּאֵ֤ל הַדָּם֙ אַֽחֲרָ֔יו וְלֹֽא־יַסְגִּ֥רוּ אֶת־הָרֹצֵ֖חַ בְּיָד֑וֹ כִּ֤י בִבְלִי־דַ֙עַת֙ הִכָּ֣ה אֶת־רֵעֵ֔הוּ וְלֹֽא־שֹׂנֵ֥א ה֛וּא ל֖וֹ מִתְּמ֥וֹל שִׁלְשֽׁוֹם׃
+TOK: 0:וְכִ֨י 1:יִרְדֹּ֜ף 2:גֹּאֵ֤ל 3:הַדָּם֙ 4:אַֽחֲרָ֔יו 5:וְלֹֽא־ 6:יַסְגִּ֥רוּ 7:אֶת־ 8:הָרֹצֵ֖חַ 9:בְּיָד֑וֹ 10:כִּ֤י 11:בִבְלִי־ 12:דַ֙עַת֙ 13:הִכָּ֣ה 14:אֶת־ 15:רֵעֵ֔הוּ 16:וְלֹֽא־ 17:שֹׂנֵ֥א 18:ה֛וּא 19:ל֖וֹ 20:מִתְּמ֥וֹל 21:שִׁלְשֽׁוֹם׃
+EN: Now if the#0 avenger of blood pursues him, they must not surrender the#1 manslayer into his#0 hand, because that man killed his#1 neighbor accidentally without prior malice.
+g 0 = Now if
+g 1 = pursues
+g 2 = the#0 avenger
+g 3 = of blood
+g 4 = him
+g 5 = not
+g 6 = they must + surrender
+g 8 = the#1 manslayer
+g 9 = into his hand
+g 10 = because
+g 11 12 = accidentally
+g 13 = killed
+g 15 = his#1 neighbor
+g 16 = without
+g 17 = malice
+g 18 = that man // This noun phrase identifies the independent Hebrew pronoun in the neighboring clause.
+g 20 21 = prior
+s 7 14 = The object markers have no English counterparts.
+s 19 = The person who might have been hated is understood from the reference to the neighbor.
+
+@ 20:6
+HE: וְיָשַׁ֣ב׀ בָּעִ֣יר הַהִ֗יא עַד־עָמְד֞וֹ לִפְנֵ֤י הָֽעֵדָה֙ לַמִּשְׁפָּ֔ט עַד־מוֹת֙ הַכֹּהֵ֣ן הַגָּד֔וֹל אֲשֶׁ֥ר יִהְיֶ֖ה בַּיָּמִ֣ים הָהֵ֑ם אָ֣ז׀ יָשׁ֣וּב הָרוֹצֵ֗חַ וּבָ֤א אֶל־עִירוֹ֙ וְאֶל־בֵּית֔וֹ אֶל־הָעִ֖יר אֲשֶׁר־נָ֥ס מִשָּֽׁם׃
+TOK: 0:וְיָשַׁ֣ב׀ 1:בָּעִ֣יר 2:הַהִ֗יא 3:עַד־ 4:עָמְד֞וֹ 5:לִפְנֵ֤י 6:הָֽעֵדָה֙ 7:לַמִּשְׁפָּ֔ט 8:עַד־ 9:מוֹת֙ 10:הַכֹּהֵ֣ן 11:הַגָּד֔וֹל 12:אֲשֶׁ֥ר 13:יִהְיֶ֖ה 14:בַּיָּמִ֣ים 15:הָהֵ֑ם 16:אָ֣ז׀ 17:יָשׁ֣וּב 18:הָרוֹצֵ֗חַ 19:וּבָ֤א 20:אֶל־ 21:עִירוֹ֙ 22:וְאֶל־ 23:בֵּית֔וֹ 24:אֶל־ 25:הָעִ֖יר 26:אֲשֶׁר־ 27:נָ֥ס 28:מִשָּֽׁם׃
+EN: He is to#0 stay in#0 that#0 city#0 until#0 he#0 stands trial before the#0 assembly and until#1 the#1 death of the#2 high priest serving at that#1 time. Then the#3 manslayer may return to#1 his own home in#1 the#4 city#1 from which he#1 fled.”
+g 0 = He is to stay
+g 1 = in#0 + city#0
+g 2 = that#0
+g 3 = until#0
+g 4 = he#0 stands
+g 5 = before
+g 6 = the#0 assembly
+g 7 = trial
+g 8 = until#1
+g 9 = the#1 death
+g 10 = of the + priest
+g 11 = high
+g 14 = at + time
+g 15 = that#1
+g 16 = Then
+g 17 = may return
+g 18 = the#3 manslayer
+g 22 = to#1
+g 23 = his own home
+g 24 = in#1
+g 25 = the#4 city
+g 26 28 = from which
+g 27 = he#1 fled
+s 12 = The relative is implicit in the participial modifier “serving”.
+s 13 = The Hebrew being verb is implicit in the English description of holding office.
+s 19 20 21 = The first reference to entering his city is expressed once in the later reference to his home city.
+t serving = Supplied description of the priest's function at that time.
+t and = Supplied coordinator between the two time limits.
+
+@ 20:7
+HE: וַיַּקְדִּ֜שׁוּ אֶת־קֶ֤דֶשׁ בַּגָּלִיל֙ בְּהַ֣ר נַפְתָּלִ֔י וְאֶת־שְׁכֶ֖ם בְּהַ֣ר אֶפְרָ֑יִם וְאֶת־קִרְיַ֥ת אַרְבַּ֛ע הִ֥יא חֶבְר֖וֹן בְּהַ֥ר יְהוּדָֽה׃
+TOK: 0:וַיַּקְדִּ֜שׁוּ 1:אֶת־ 2:קֶ֤דֶשׁ 3:בַּגָּלִיל֙ 4:בְּהַ֣ר 5:נַפְתָּלִ֔י 6:וְאֶת־ 7:שְׁכֶ֖ם 8:בְּהַ֣ר 9:אֶפְרָ֑יִם 10:וְאֶת־ 11:קִרְיַ֥ת 12:אַרְבַּ֛ע 13:הִ֥יא 14:חֶבְר֖וֹן 15:בְּהַ֥ר 16:יְהוּדָֽה׃
+EN: So they set apart Kedesh in#0 Galilee in#1 the#0 hill#0 country#0 of#0 Naphtali, Shechem in#2 the#1 hill#1 country#1 of#1 Ephraim, and Kiriath-arba (that is, Hebron) in#3 the#2 hill#2 country#2 of#2 Judah.
+g 0 = So they set apart
+g 2 = Kedesh
+g 3 = in#0 Galilee
+g 4 = in#1 the hill country
+g 5 = of#0 Naphtali
+g 7 = Shechem
+g 8 = in#2 the hill country
+g 9 = of#1 Ephraim
+g 10 = and
+g 11 12 = Kiriath-arba
+g 13 = that
+g 14 = Hebron
+g 15 = in#3 the hill country
+g 16 = of#2 Judah
+s 1 6 = The object markers have no separate English counterparts.
+t is = Supplied copula in the identification of Kiriath-arba.
+
+@ 20:8
+HE: וּמֵעֵ֜בֶר לְיַרְדֵּ֤ן יְרִיחוֹ֙ מִזְרָ֔חָה נָתְנ֞וּ אֶת־בֶּ֧צֶר בַּמִּדְבָּ֛ר בַּמִּישֹׁ֖ר מִמַּטֵּ֣ה רְאוּבֵ֑ן וְאֶת־רָאמֹ֤ת בַּגִּלְעָד֙ מִמַּטֵּה־גָ֔ד וְאֶת־גלון בַּבָּשָׁ֖ן מִמַּטֵּ֥ה מְנַשֶּֽׁה׃
+TOK: 0:וּמֵעֵ֜בֶר 1:לְיַרְדֵּ֤ן 2:יְרִיחוֹ֙ 3:מִזְרָ֔חָה 4:נָתְנ֞וּ 5:אֶת־ 6:בֶּ֧צֶר 7:בַּמִּדְבָּ֛ר 8:בַּמִּישֹׁ֖ר 9:מִמַּטֵּ֣ה 10:רְאוּבֵ֑ן 11:וְאֶת־ 12:רָאמֹ֤ת 13:בַּגִּלְעָד֙ 14:מִמַּטֵּה־ 15:גָ֔ד 16:וְאֶת־ 17:גלון 18:בַּבָּשָׁ֖ן 19:מִמַּטֵּ֥ה 20:מְנַשֶּֽׁה׃
+EN: And beyond the#0 Jordan, east of#0 Jericho, they designated Bezer on the#1 wilderness plateau from#0 the#2 tribe#0 of#1 Reuben, Ramoth in#0 Gilead from#1 the#3 tribe#1 of#2 Gad, and Golan in#1 Bashan from#2 the#4 tribe#2 of#3 Manasseh.
+g 0 = And beyond
+g 1 = the#0 Jordan
+g 2 = of#0 Jericho
+g 3 = east
+g 4 = they designated
+g 6 = Bezer
+g 7 = wilderness
+g 8 = on the + plateau
+g 9 = from#0 the tribe
+g 10 = of#1 Reuben
+g 12 = Ramoth
+g 13 = in#0 Gilead
+g 14 = from#1 the tribe
+g 15 = of#2 Gad
+g 16 = and
+g 17 = Golan // BSB reflects the name read as qere גּוֹלָן beside written גלון.
+g 18 = in#1 Bashan
+g 19 = from#2 the tribe
+g 20 = of#3 Manasseh
+s 5 11 = The object markers have no separate English counterparts.
+
+@ 20:9
+HE: אֵ֣לֶּה הָיוּ֩ עָרֵ֨י הַמּֽוּעָדָ֜ה לְכֹ֣ל׀ בְּנֵ֣י יִשְׂרָאֵ֗ל וְלַגֵּר֙ הַגָּ֣ר בְּתוֹכָ֔ם לָנ֣וּס שָׁ֔מָּה כָּל־מַכֵּה־נֶ֖פֶשׁ בִּשְׁגָגָ֑ה וְלֹ֣א יָמ֗וּת בְּיַד֙ גֹּאֵ֣ל הַדָּ֔ם עַד־עָמְד֖וֹ לִפְנֵ֥י הָעֵדָֽה׃
+TOK: 0:אֵ֣לֶּה 1:הָיוּ֩ 2:עָרֵ֨י 3:הַמּֽוּעָדָ֜ה 4:לְכֹ֣ל׀ 5:בְּנֵ֣י 6:יִשְׂרָאֵ֗ל 7:וְלַגֵּר֙ 8:הַגָּ֣ר 9:בְּתוֹכָ֔ם 10:לָנ֣וּס 11:שָׁ֔מָּה 12:כָּל־ 13:מַכֵּה־ 14:נֶ֖פֶשׁ 15:בִּשְׁגָגָ֑ה 16:וְלֹ֣א 17:יָמ֗וּת 18:בְּיַד֙ 19:גֹּאֵ֣ל 20:הַדָּ֔ם 21:עַד־ 22:עָמְד֖וֹ 23:לִפְנֵ֥י 24:הָעֵדָֽה׃
+EN: These are the#0 cities appointed for all the#1 Israelites and#0 foreigners among them, so that anyone who kills a person unintentionally may flee there and#1 not die by the#2 hand of#0 the#3 avenger of#1 blood prior to standing trial before the#4 assembly.
+g 0 = These
+g 1 = are
+g 2 = the#0 cities
+g 3 = appointed
+g 4 = for all
+g 5 6 = the#1 Israelites
+g 7 = and#0 foreigners
+g 9 = among them
+g 10 = so that + may flee
+g 11 = there
+g 12 = anyone
+g 13 = who kills
+g 14 = a person
+g 15 = unintentionally
+g 16 = and#1 not
+g 17 = die
+g 18 = by the hand
+g 19 = of#0 the avenger
+g 20 = of#1 blood
+g 21 = prior to
+g 22 = standing
+g 23 = before
+g 24 = the#4 assembly
+s 8 = The repeated characterization of the foreigners as residing is implicit in “among them”.
+t trial = Supplied explanation of standing before the assembly.
