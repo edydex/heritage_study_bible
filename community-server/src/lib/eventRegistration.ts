@@ -5,7 +5,7 @@
 import { csvFile } from './csv'
 
 export const QUESTION_TYPES = ['text', 'paragraph', 'choice', 'choices', 'checkbox', 'number'] as const
-export const PAYMENT_KINDS = ['zelle', 'cashapp', 'venmo', 'paypal', 'other'] as const
+export const PAYMENT_KINDS = ['stripe', 'zelle', 'cashapp', 'venmo', 'paypal', 'other'] as const
 export const PHONE_MODES = ['off', 'optional', 'required'] as const
 export const REGISTRATION_STATUSES = ['confirmed', 'waitlisted', 'cancelled'] as const
 
@@ -21,6 +21,8 @@ export type RegistrationQuestion = {
   required: boolean
   options: string[]
   help: string
+  /** Asked once for each person in the sign-up (a child's name, age, …) instead of once per sign-up. */
+  perPerson: boolean
 }
 export type PaymentMethod = { kind: PaymentKind; handle: string; label: string }
 export type RegistrationSettings = {
@@ -34,6 +36,12 @@ export type RegistrationSettings = {
   phone: PhoneMode
   /** Price per person in the smallest currency unit; null means free. */
   priceCents: number | null
+  /**
+   * Family pricing: the percent of the price paid by the 2nd, 3rd, … person signed up together.
+   * The last entry applies to everyone after it; empty means everyone pays the full price.
+   * [80, 50, 0] = first 100%, second 80%, third 50%, fourth and more free.
+   */
+  groupPricing: number[]
   currency: string
   paymentInstructions: string
   paymentMethods: PaymentMethod[]
@@ -42,12 +50,17 @@ export type RegistrationSettings = {
 }
 export type AnswerValue = string | string[] | boolean | number
 export type RegistrationAnswer = { id: string; label: string; type: QuestionType; value: AnswerValue }
+/** One person in a sign-up: their answers to the questions asked for each person. */
+export type RegistrationPerson = { answers: RegistrationAnswer[] }
 export type RegistrationSubmission = {
   name: string
+  /** Empty only when an organizer adds someone who gave no email. */
   email: string
   phone: string
   partySize: number
   answers: RegistrationAnswer[]
+  /** One entry per person when the form asks questions for each person; otherwise empty. */
+  people: RegistrationPerson[]
   language: string
 }
 
@@ -55,7 +68,7 @@ export const LIMITS = {
   questions: 30, options: 30, optionLength: 120, label: 200, help: 400,
   paymentMethods: 6, handle: 120, methodLabel: 60, instructions: 2000, confirmation: 2000,
   name: 120, email: 254, phone: 40, text: 500, paragraph: 4000, maxPartySize: 20, capacity: 100000,
-  priceCents: 10_000_000,
+  priceCents: 10_000_000, groupPricing: 10,
 } as const
 
 export class RegistrationError extends Error {
@@ -73,6 +86,7 @@ const fail = (message: string, field?: string): never => { throw new Registratio
 const record = (value: unknown): value is Record<string, unknown> =>
   Boolean(value) && typeof value === 'object' && !Array.isArray(value)
 
+const cleanTextOf = (value: unknown, max: number, what: string, required = false) => cleanText(value, max, what, required)
 function cleanText(value: unknown, max: number, what: string, required = false) {
   if (value === undefined || value === null) value = ''
   if (typeof value !== 'string') fail(`${what} must be text.`)
@@ -114,7 +128,8 @@ function normalizePaymentMethod(raw: unknown, index: number): PaymentMethod {
   const method = raw as Record<string, unknown>
   if (!PAYMENT_KINDS.includes(method.kind as PaymentKind)) fail(`${what} has an unknown type.`)
   const kind = method.kind as PaymentKind
-  const handle = cleanText(method.handle, LIMITS.handle, `${what} details`, true)
+  // Paying online through the church's connected Stripe account needs no details here.
+  const handle = kind === 'stripe' ? '' : cleanText(method.handle, LIMITS.handle, `${what} details`, true)
   const label = cleanText(method.label, LIMITS.methodLabel, `${what} name`)
   if (kind === 'cashapp' && !CASHTAG.test(handle)) fail(`${what}: enter a Cash App $cashtag such as $GraceChurch.`)
   if (kind === 'venmo' && !VENMO.test(handle)) fail(`${what}: enter a Venmo username such as @Grace-Church.`)
@@ -145,7 +160,32 @@ function normalizeQuestion(raw: unknown, index: number, seen: Set<string>): Regi
     if (options.length > LIMITS.options) fail(`${what} may have at most ${LIMITS.options} choices.`)
     if (new Set(options.map(option => option.toLocaleLowerCase())).size !== options.length) fail(`${what} repeats an answer choice.`)
   }
-  return { id, label, type, required: question.required === true, options, help }
+  return { id, label, type, required: question.required === true, options, help, perPerson: question.perPerson === true }
+}
+
+function normalizeGroupPricing(raw: unknown) {
+  if (raw === undefined || raw === null) return []
+  if (!Array.isArray(raw) || raw.length > LIMITS.groupPricing) fail(`Family pricing can list at most ${LIMITS.groupPricing} people after the first.`)
+  return (raw as unknown[]).map((percent, index) => {
+    const value = typeof percent === 'string' && percent.trim() ? Number(percent) : percent
+    if (typeof value !== 'number' || !Number.isInteger(value) || value < 0 || value > 100) {
+      fail(`Family pricing: person ${index + 2} must pay a whole percent from 0 to 100.`)
+    }
+    return value as number
+  })
+}
+
+/** What each person signed up together pays, in order: the first pays the full price. */
+export function personPrices(settings: Pick<RegistrationSettings, 'priceCents' | 'groupPricing'>, partySize: number) {
+  const price = settings.priceCents || 0
+  const steps = settings.groupPricing ?? []
+  return Array.from({ length: Math.max(1, partySize) }, (_, index) => index === 0 || !steps.length
+    ? price : Math.round(price * steps[Math.min(index - 1, steps.length - 1)] / 100))
+}
+
+/** The amount due for one sign-up of this many people. */
+export function registrationAmountCents(settings: Pick<RegistrationSettings, 'priceCents' | 'groupPricing'>, partySize: number) {
+  return personPrices(settings, partySize).reduce((sum, cents) => sum + cents, 0)
 }
 
 /** Normalize what organizers save on an event. Returns null when registration is off. */
@@ -172,6 +212,7 @@ export function normalizeRegistrationSettings(raw: unknown): RegistrationSetting
     maxPartySize: optionalInteger(value.maxPartySize, 1, LIMITS.maxPartySize, 'People per sign-up') ?? 1,
     phone,
     priceCents: optionalInteger(value.priceCents, 0, LIMITS.priceCents, 'Price'),
+    groupPricing: normalizeGroupPricing(value.groupPricing),
     currency,
     paymentInstructions: cleanText(value.paymentInstructions, LIMITS.instructions, 'Payment instructions'),
     paymentMethods: (methodsRaw as unknown[]).map(normalizePaymentMethod),
@@ -200,8 +241,11 @@ export function storedRegistrationSettings(raw: unknown): RegistrationSettings |
   try { return normalizeRegistrationSettings(raw) } catch { return null }
 }
 
-function answerFor(question: RegistrationQuestion, raw: unknown): AnswerValue | null {
-  const field = question.id
+function answerFor(question: RegistrationQuestion, raw: unknown, field = question.id, prefix = ''): AnswerValue | null {
+  const fail = (message: string, at?: string): never => { throw new RegistrationError(`${prefix}${message}`, 400, at) }
+  const cleanText = (value: unknown, max: number, what: string, required = false) => {
+    try { return cleanTextOf(value, max, what, required) } catch (error) { return fail((error as Error).message, field) }
+  }
   const empty = raw === undefined || raw === null || raw === '' || (Array.isArray(raw) && raw.length === 0)
   if (question.type === 'checkbox') {
     if (raw !== undefined && raw !== null && typeof raw !== 'boolean') fail(`“${question.label}” is invalid.`, field)
@@ -236,27 +280,50 @@ function answerFor(question: RegistrationQuestion, raw: unknown): AnswerValue | 
   return null
 }
 
-/** Validate what a visitor submits against the event's current form. */
-export function normalizeSubmission(settings: RegistrationSettings, raw: unknown): RegistrationSubmission {
+/**
+ * Validate a sign-up against the event's current form. Visitors must answer what the form requires;
+ * an organizer adding or fixing a sign-up by hand may leave out the email and unanswered questions.
+ * Per-person questions come in `people` (one object of answers per person, in order), and their
+ * errors name the field `people.<index>.<question id>`.
+ */
+export function normalizeSubmission(settings: RegistrationSettings, raw: unknown, { organizer = false }: { organizer?: boolean } = {}): RegistrationSubmission {
   if (!record(raw)) fail('The sign-up form is invalid.')
   const body = raw as Record<string, unknown>
   const name = cleanText(body.name, LIMITS.name, 'Name', true)
-  const email = cleanText(body.email, LIMITS.email, 'Email', true).toLowerCase()
-  if (!validEmail(email)) fail('Enter a valid email address.', 'email')
+  const email = cleanText(body.email, LIMITS.email, 'Email', !organizer).toLowerCase()
+  if (email && !validEmail(email)) fail('Enter a valid email address.', 'email')
   let phone = ''
-  if (settings.phone !== 'off') {
-    phone = cleanText(body.phone, LIMITS.phone, 'Phone', settings.phone === 'required')
+  if (settings.phone !== 'off' || organizer) {
+    phone = cleanText(body.phone, LIMITS.phone, 'Phone', settings.phone === 'required' && !organizer)
     if (phone && !PHONE.test(phone)) fail('Enter a valid phone number.', 'phone')
   }
-  const partySize = optionalInteger(body.partySize ?? 1, 1, settings.maxPartySize, 'Number of people') ?? 1
+  const partySize = optionalInteger(body.partySize ?? 1, 1, organizer ? LIMITS.maxPartySize : settings.maxPartySize, 'Number of people') ?? 1
+  const asked = (question: RegistrationQuestion) => organizer ? { ...question, required: false } : question
   const answersRaw = record(body.answers) ? body.answers as Record<string, unknown> : {}
   const answers: RegistrationAnswer[] = []
-  for (const question of settings.questions) {
-    const value = answerFor(question, answersRaw[question.id])
+  for (const question of settings.questions.filter(question => !question.perPerson)) {
+    const value = answerFor(asked(question), answersRaw[question.id])
     if (value !== null) answers.push({ id: question.id, label: question.label, type: question.type, value })
   }
+  const perPerson = settings.questions.filter(question => question.perPerson)
+  const peopleRaw = Array.isArray(body.people) ? body.people as unknown[] : []
+  const people: RegistrationPerson[] = perPerson.length ? Array.from({ length: partySize }, (_, index) => {
+    const personRaw = record(peopleRaw[index]) ? peopleRaw[index] as Record<string, unknown> : {}
+    const personAnswers: RegistrationAnswer[] = []
+    for (const question of perPerson) {
+      const value = answerFor(asked(question), personRaw[question.id], `people.${index}.${question.id}`, `Person ${index + 1}: `)
+      if (value !== null) personAnswers.push({ id: question.id, label: question.label, type: question.type, value })
+    }
+    return { answers: personAnswers }
+  }) : []
   const language = typeof body.language === 'string' && /^[a-z]{2}(-[A-Z]{2})?$/.test(body.language) ? body.language : 'en'
-  return { name, email, phone, partySize, answers, language }
+  return { name, email, phone, partySize, answers, people, language }
+}
+
+/** "Anna · 8 · Girl": one person's answers in a line (a ticked checkbox shows its question). */
+export function personSummary(person: RegistrationPerson | null | undefined) {
+  return (person?.answers ?? []).map(answer => answer.type === 'checkbox' ? (answer.value === true ? answer.label : '') : answerText(answer.value))
+    .filter(Boolean).join(' · ')
 }
 
 export type Availability = {
@@ -301,16 +368,30 @@ export type PaymentDetails = {
   amount: string
   currency: string
   reference: string
+  /** "$100.00 + $80.00 + $50.00" when family pricing gives people different prices; otherwise empty. */
+  breakdown: string
   instructions: string
   options: PaymentOption[]
+  /** Paying online through Stripe: the Checkout page, when one was just opened for this sign-up. */
+  online?: boolean
+  checkoutUrl?: string | null
 }
 
-const KIND_LABELS: Record<PaymentKind, string> = { zelle: 'Zelle', cashapp: 'Cash App', venmo: 'Venmo', paypal: 'PayPal', other: 'Other' }
+const KIND_LABELS: Record<PaymentKind, string> = { stripe: 'Pay online (card or bank account)', zelle: 'Zelle', cashapp: 'Cash App', venmo: 'Venmo', paypal: 'PayPal', other: 'Other' }
 
 /** Pay-by-link details. Nothing is charged here: people pay outside the app. */
+/** "Pay online" is offered only while Stripe is connected in Church settings; otherwise that option is left out. */
+export function withOnlinePayment(details: PaymentDetails | null, stripeReady: boolean, checkoutUrl?: string | null): PaymentDetails | null {
+  if (!details) return null
+  const online = Boolean(details.online && stripeReady)
+  return { ...details, online, checkoutUrl: online ? checkoutUrl || null : null,
+    options: online ? details.options : details.options.filter(option => option.kind !== 'stripe') }
+}
+
 export function paymentDetails(settings: RegistrationSettings, partySize: number, reference: string): PaymentDetails | null {
   if (!settings.priceCents) return null
-  const amountCents = settings.priceCents * partySize
+  const prices = personPrices(settings, partySize)
+  const amountCents = prices.reduce((sum, cents) => sum + cents, 0)
   const plain = (amountCents / 100).toFixed(2)
   const options = settings.paymentMethods.map(method => {
     const label = method.label || KIND_LABELS[method.kind]
@@ -321,8 +402,10 @@ export function paymentDetails(settings: RegistrationSettings, partySize: number
     if (method.kind === 'other' && /^https:\/\/[^\s]+$/i.test(method.handle)) url = method.handle
     return { kind: method.kind, label, handle: method.handle, url }
   })
-  return { amountCents, amount: formatMoney(amountCents, settings.currency), currency: settings.currency, reference,
-    instructions: settings.paymentInstructions, options }
+  // "$100.00 + $80.00 + $50.00" when family pricing made the people's prices differ.
+  const breakdown = new Set(prices).size > 1 ? prices.map(cents => formatMoney(cents, settings.currency)).join(' + ') : ''
+  return { amountCents, amount: formatMoney(amountCents, settings.currency), currency: settings.currency, reference, breakdown,
+    instructions: settings.paymentInstructions, options, online: settings.paymentMethods.some(method => method.kind === 'stripe') }
 }
 
 /** What the public page may see: everything except internal limits. */
@@ -331,7 +414,9 @@ export function publicForm(settings: RegistrationSettings) {
     questions: settings.questions,
     phone: settings.phone,
     maxPartySize: settings.maxPartySize,
-    price: settings.priceCents ? { cents: settings.priceCents, amount: formatMoney(settings.priceCents, settings.currency), currency: settings.currency } : null,
+    // With family pricing, `people` lists what the 1st, 2nd, … person pays; the last applies to everyone after.
+    price: settings.priceCents ? { cents: settings.priceCents, amount: formatMoney(settings.priceCents, settings.currency), currency: settings.currency,
+      people: personPrices(settings, settings.groupPricing.length + 1).map(cents => ({ cents, amount: formatMoney(cents, settings.currency) })) } : null,
     hasPaymentOptions: settings.paymentMethods.length > 0 || Boolean(settings.paymentInstructions),
     waitlist: settings.waitlist,
   }
@@ -355,11 +440,18 @@ export type RegistrationRow = {
   paid?: boolean | null
   paidNote?: string | null
   answers?: RegistrationAnswer[] | null
+  people?: RegistrationPerson[] | null
   createdAt: string
 }
 
-export function registrationsCsv(settings: RegistrationSettings | null, rows: RegistrationRow[], currency = 'USD') {
-  const questions = settings?.questions ?? []
+/**
+ * The organizer's spreadsheet. `signups`: one row per sign-up, with each per-person question's answers
+ * joined in one column. `people` (the roster): one row per person, with their sign-up's details repeated.
+ */
+export function registrationsCsv(settings: RegistrationSettings | null, rows: RegistrationRow[], currency = 'USD', view: 'signups' | 'people' = 'signups') {
+  if (view === 'people') return rosterCsv(settings, rows)
+  const perPerson = (settings?.questions ?? []).filter(question => question.perPerson)
+  const questions = (settings?.questions ?? []).filter(question => !question.perPerson)
   // Include answers to questions that were later removed from the form.
   const extra = new Map<string, string>()
   for (const row of rows) for (const answer of row.answers ?? []) {
@@ -368,20 +460,37 @@ export function registrationsCsv(settings: RegistrationSettings | null, rows: Re
   const columns = [...questions.map(question => ({ id: question.id, label: question.label })),
     ...[...extra].map(([id, label]) => ({ id, label }))]
   const header = ['Reference', 'Status', 'Name', 'Email', 'Phone', 'People', 'Amount due', 'Paid', 'Payment note', 'Registered at',
-    ...columns.map(column => column.label)]
+    ...perPerson.map(question => `${question.label} (each person)`), ...columns.map(column => column.label)]
   const lines: unknown[][] = [header]
   for (const row of rows) {
     const answers = new Map((row.answers ?? []).map(answer => [answer.id, answer.value]))
     lines.push([
       registrationReference(row.id), row.status, row.name, row.email, row.phone || '', row.partySize,
       row.amountDueCents ? formatMoney(row.amountDueCents, currency) : '', row.paid ? 'Yes' : 'No', row.paidNote || '', row.createdAt,
+      ...perPerson.map(question => (row.people ?? []).map(person => answerText(person.answers.find(answer => answer.id === question.id)?.value)).join('; ')),
       ...columns.map(column => answerText(answers.get(column.id))),
     ])
   }
   return csvFile(lines)
 }
 
+function rosterCsv(settings: RegistrationSettings | null, rows: RegistrationRow[]) {
+  const perPerson = (settings?.questions ?? []).filter(question => question.perPerson)
+  const signup = (settings?.questions ?? []).filter(question => !question.perPerson)
+  const lines: unknown[][] = [['Reference', 'Person', ...perPerson.map(question => question.label), 'Status', 'Paid', 'Signed up by', 'Email', 'Phone',
+    ...signup.map(question => question.label)]]
+  for (const row of rows) {
+    const answers = new Map((row.answers ?? []).map(answer => [answer.id, answer.value]))
+    for (let index = 0; index < Math.max(1, Number(row.partySize) || 1); index++) {
+      const person = new Map((row.people?.[index]?.answers ?? []).map(answer => [answer.id, answer.value]))
+      lines.push([registrationReference(row.id), index + 1, ...perPerson.map(question => answerText(person.get(question.id))),
+        row.status, row.paid ? 'Yes' : 'No', row.name, row.email || '', row.phone || '', ...signup.map(question => answerText(answers.get(question.id)))])
+    }
+  }
+  return csvFile(lines)
+}
+
 export function emptyRegistrationSettings(): RegistrationSettings {
   return { enabled: true, opensAt: null, closesAt: null, capacity: null, waitlist: false, maxPartySize: 1, phone: 'optional',
-    priceCents: null, currency: 'USD', paymentInstructions: '', paymentMethods: [], questions: [], confirmationMessage: '' }
+    priceCents: null, groupPricing: [], currency: 'USD', paymentInstructions: '', paymentMethods: [], questions: [], confirmationMessage: '' }
 }

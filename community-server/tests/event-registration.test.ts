@@ -129,3 +129,93 @@ test('the migration is registered and the collection is not writable through its
   assert.match(collection, /create: \(\) => false/)
   assert.match(collection, /read: canManage\('events'\)/)
 })
+
+test('family pricing: each next person pays a set percent, the last step covers everyone after', async () => {
+  const { personPrices, registrationAmountCents } = await import('../src/lib/eventRegistration')
+  const { partyTotalCents } = await import('../packages/calendar-ui/registrationPricing.js')
+  const camp = normalizeRegistrationSettings({ ...base, priceCents: 10000, groupPricing: [80, 50, 0] })!
+  assert.deepEqual(camp.groupPricing, [80, 50, 0])
+  assert.deepEqual(personPrices(camp, 5), [10000, 8000, 5000, 0, 0])
+  assert.deepEqual([1, 2, 3, 4, 6].map(people => registrationAmountCents(camp, people)), [10000, 18000, 23000, 23000, 23000])
+  // Without family pricing everyone pays the same, and an odd percent rounds to the cent.
+  const plain = normalizeRegistrationSettings(base)!
+  assert.deepEqual(plain.groupPricing, [])
+  assert.equal(registrationAmountCents(plain, 3), 7500)
+  assert.deepEqual(personPrices({ priceCents: 999, groupPricing: [33] }, 3), [999, 330, 330])
+
+  // What people see: the steps before signing up, and the total with each person's price after.
+  const price = publicForm(camp).price!
+  assert.deepEqual(price.people.map(step => step.amount), ['$100.00', '$80.00', '$50.00', '$0.00'])
+  assert.deepEqual([1, 3, 5].map(people => partyTotalCents(price, people)), [10000, 23000, 23000], 'the form’s total matches the server’s')
+  assert.equal(partyTotalCents(publicForm(plain).price, 3), 7500)
+  const details = paymentDetails(camp, 3, 'R-7')!
+  assert.deepEqual([details.amountCents, details.amount, details.breakdown], [23000, '$230.00', '$100.00 + $80.00 + $50.00'])
+  assert.equal(paymentDetails(plain, 3, 'R-7')!.breakdown, '', 'no breakdown when everyone pays the same')
+  const email = registrationEmailContent({ kind: 'confirmed', language: 'en', churchName: 'Church', eventTitle: 'Kids camp', when: 'July 1',
+    location: null, name: 'Anna', partySize: 3, reference: 'R-7', payment: details, confirmationMessage: '', manageUrl: 'https://church.example/registrations/manage#t' })
+  assert.match(email.text, /Amount due: \$230\.00 \(\$100\.00 \+ \$80\.00 \+ \$50\.00\)/)
+
+  // Organizers can only save whole percents from 0 to 100, at most ten steps.
+  assert.throws(() => normalizeRegistrationSettings({ ...base, groupPricing: [120] }), /whole percent from 0 to 100/)
+  assert.throws(() => normalizeRegistrationSettings({ ...base, groupPricing: [50.5] }), /person 2 must pay a whole percent/)
+  assert.throws(() => normalizeRegistrationSettings({ ...base, groupPricing: Array(11).fill(50) }), /at most 10/)
+  assert.deepEqual(normalizeRegistrationSettings({ ...base, groupPricing: ['80', 50] })!.groupPricing, [80, 50])
+})
+
+test('family pricing reads naturally in both languages', async () => {
+  const { publicText } = await import('../packages/calendar-ui/registrationText.js')
+  const steps = [{ amount: '$100.00' }, { amount: '$80.00' }, { amount: '$50.00' }, { amount: '$0.00', free: true }]
+  assert.equal(publicText('en').priceSteps(steps), 'Price: $100.00 for the first person, $80.00 for the 2nd, $50.00 for the 3rd, free from the 4th on.')
+  assert.equal(publicText('ru').priceSteps(steps), 'Цена: $100.00 за первого человека, $80.00 за 2-го, $50.00 за 3-го, с 4-го — бесплатно.')
+  assert.equal(publicText('en').priceSteps([{ amount: '$20.00' }, { amount: '$10.00' }]), 'Price: $20.00 for the first person, $10.00 for the 2nd and each one after.')
+  assert.equal(publicText('en').total('$230.00', 3), 'Total for 3 people: $230.00')
+})
+
+test('questions for each person: one set of answers per person, checked per person; organizers may leave things out', async () => {
+  const { personSummary } = await import('../src/lib/eventRegistration')
+  const camp = normalizeRegistrationSettings({ ...base, questions: [
+    { id: 'allergies', label: 'Allergies', type: 'text', required: false, options: [], help: '' },
+    { id: 'child', label: 'Name', type: 'text', required: true, options: [], help: '', perPerson: true },
+    { id: 'age', label: 'Age', type: 'number', required: true, options: [], help: '', perPerson: true },
+    { id: 'photo', label: 'Photos are OK', type: 'checkbox', required: false, options: [], help: '', perPerson: true },
+  ] })!
+  assert.deepEqual(camp.questions.map(question => question.perPerson), [false, true, true, true])
+  const two = normalizeSubmission(camp, { name: 'Olga', email: 'Olga@Example.invalid', partySize: 2, answers: { allergies: 'Peanuts', child: 'ignored' },
+    people: [{ child: 'Mark', age: '9', photo: true }, { child: 'Lena', age: 7 }, { child: 'Not counted', age: 1 }] })
+  assert.deepEqual(two.answers.map(answer => answer.id), ['allergies'], 'per-person questions are not asked once')
+  assert.deepEqual(two.people.map(personSummary), ['Mark · 9 · Photos are OK', 'Lena · 7'])
+  assert.throws(() => normalizeSubmission(camp, { name: 'Olga', email: 'o@example.invalid', partySize: 2, people: [{ child: 'Mark', age: 9 }] }),
+    (error: unknown) => error instanceof RegistrationError && error.field === 'people.1.child' && error.message === 'Person 2: Please answer “Name”.')
+  assert.throws(() => normalizeSubmission(camp, { name: 'Olga', email: 'o@example.invalid', partySize: 1, people: [{ child: 'Mark', age: 'nine' }] }),
+    (error: unknown) => error instanceof RegistrationError && error.field === 'people.0.age' && /Person 1: “Age” must be a number/.test(error.message))
+  // Without per-person questions nothing is kept per person.
+  assert.deepEqual(normalizeSubmission(normalizeRegistrationSettings(base)!, { name: 'A', email: 'a@example.invalid', partySize: 2, answers: { size: 'S', photo: true } }).people, [])
+
+  // Organizers adding someone by hand: email and answers may be missing; a given email must still be valid.
+  const byHand = normalizeSubmission(camp, { name: 'Walk-in', partySize: 2, people: [{ child: 'Ivan' }] }, { organizer: true })
+  assert.deepEqual([byHand.email, byHand.people.map(personSummary)], ['', ['Ivan', '']])
+  assert.throws(() => normalizeSubmission(camp, { name: 'Walk-in', email: 'nope' }, { organizer: true }), /valid email/)
+  assert.throws(() => normalizeSubmission(camp, { email: 'a@example.invalid' }, { organizer: true }), /Name is required/)
+})
+
+test('the roster spreadsheet has one row per person; the sign-ups sheet lists each person’s answers in one column', () => {
+  const camp = normalizeRegistrationSettings({ ...base, questions: [
+    { id: 'child', label: 'Name', type: 'text', required: true, options: [], help: '', perPerson: true },
+    { id: 'age', label: 'Age', type: 'number', required: true, options: [], help: '', perPerson: true },
+    { id: 'size', label: 'T-shirt size', type: 'choice', required: false, options: ['S', 'M'], help: '' },
+  ] })!
+  const rows = [{ id: 3, status: 'confirmed' as const, name: 'Olga', email: 'olga@example.invalid', phone: null, partySize: 2, amountDueCents: 5000, paid: true,
+    answers: [{ id: 'size', label: 'T-shirt size', type: 'choice' as const, value: 'M' }],
+    people: [{ answers: [{ id: 'child', label: 'Name', type: 'text' as const, value: 'Mark' }, { id: 'age', label: 'Age', type: 'number' as const, value: 9 }] },
+      { answers: [{ id: 'child', label: 'Name', type: 'text' as const, value: 'Lena' }, { id: 'age', label: 'Age', type: 'number' as const, value: 7 }] }],
+    createdAt: '2026-12-09T10:00:00.000Z' }]
+  const roster = registrationsCsv(camp, rows, 'USD', 'people').trim().split('\r\n')
+  assert.deepEqual(roster.map(line => line.replace(/^﻿/, '')), [
+    '"Reference","Person","Name","Age","Status","Paid","Signed up by","Email","Phone","T-shirt size"',
+    '"R-3","1","Mark","9","confirmed","Yes","Olga","olga@example.invalid","","M"',
+    '"R-3","2","Lena","7","confirmed","Yes","Olga","olga@example.invalid","","M"',
+  ])
+  const sheet = registrationsCsv(camp, rows).trim().split('\r\n')
+  assert.match(sheet[0], /"Name \(each person\)","Age \(each person\)","T-shirt size"$/)
+  assert.match(sheet[1], /"Mark; Lena","9; 7","M"$/)
+})
