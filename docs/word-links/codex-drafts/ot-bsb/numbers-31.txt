@@ -1,0 +1,875 @@
+# Old Testament BSB review: Numbers 31
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 31:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 31:2
+HE: נְקֹ֗ם נִקְמַת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל מֵאֵ֖ת הַמִּדְיָנִ֑ים אַחַ֖ר תֵּאָסֵ֥ף אֶל־עַמֶּֽיךָ׃
+TOK: 0:נְקֹ֗ם 1:נִקְמַת֙ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:מֵאֵ֖ת 5:הַמִּדְיָנִ֑ים 6:אַחַ֖ר 7:תֵּאָסֵ֥ף 8:אֶל־ 9:עַמֶּֽיךָ׃
+EN: “Take vengeance on the#0 Midianites for the#1 Israelites. After that, you will be gathered to your people.”
+g 4 = on
+g 5 = the#0 Midianites
+g 6 = After that
+g 7 = you will be gathered
+g 8 = to
+g 9 = your people
+g 0 = Take
+g 1 = vengeance
+g 2 3 = for the Israelites
+
+@ 31:3
+HE: וַיְדַבֵּ֤ר מֹשֶׁה֙ אֶל־הָעָ֣ם לֵאמֹ֔ר הֵחָלְצ֧וּ מֵאִתְּכֶ֛ם אֲנָשִׁ֖ים לַצָּבָ֑א וְיִהְיוּ֙ עַל־מִדְיָ֔ן לָתֵ֥ת נִקְמַת־יְהוָ֖ה בְּמִדְיָֽן׃
+TOK: 0:וַיְדַבֵּ֤ר 1:מֹשֶׁה֙ 2:אֶל־ 3:הָעָ֣ם 4:לֵאמֹ֔ר 5:הֵחָלְצ֧וּ 6:מֵאִתְּכֶ֛ם 7:אֲנָשִׁ֖ים 8:לַצָּבָ֑א 9:וְיִהְיוּ֙ 10:עַל־ 11:מִדְיָ֔ן 12:לָתֵ֥ת 13:נִקְמַת־ 14:יְהוָ֖ה 15:בְּמִדְיָֽן׃
+EN: So Moses told the#0 people, “Arm some of your men for war, that they may go against the#1 Midianites and execute the#2 LORD’s vengeance on them.
+g 0 = So + told
+g 1 = Moses
+g 3 = the#0 people
+g 5 = Arm
+g 8 = for war
+g 9 = that they may go
+g 10 = against
+g 11 = the#1 Midianites
+g 12 = and execute
+g 13 = vengeance
+g 14 = the#2 LORD’s
+g 15 = on them
+g 6 = some of your
+g 7 = men
+s 2 = BSB gives “told” a direct object.
+s 4 = The introductory verb of saying has no separate English after “told.”
+
+@ 31:4
+HE: אֶ֚לֶף לַמַּטֶּ֔ה אֶ֖לֶף לַמַּטֶּ֑ה לְכֹל֙ מַטּ֣וֹת יִשְׂרָאֵ֔ל תִּשְׁלְח֖וּ לַצָּבָֽא׃
+TOK: 0:אֶ֚לֶף 1:לַמַּטֶּ֔ה 2:אֶ֖לֶף 3:לַמַּטֶּ֑ה 4:לְכֹל֙ 5:מַטּ֣וֹת 6:יִשְׂרָאֵ֔ל 7:תִּשְׁלְח֖וּ 8:לַצָּבָֽא׃
+EN: Send into battle a thousand men from each tribe of Israel.”
+g 4 = from each
+g 5 = tribe
+g 6 = of Israel
+g 7 = Send
+g 8 = into battle
+g 0 = a thousand
+s 1 2 3 = The English expresses the repeated distributive phrase once, with “each tribe” in the following expression.
+t men = BSB names what is counted.
+
+@ 31:5
+HE: וַיִּמָּֽסְרוּ֙ מֵאַלְפֵ֣י יִשְׂרָאֵ֔ל אֶ֖לֶף לַמַּטֶּ֑ה שְׁנֵים־עָשָׂ֥ר אֶ֖לֶף חֲלוּצֵ֥י צָבָֽא׃
+TOK: 0:וַיִּמָּֽסְרוּ֙ 1:מֵאַלְפֵ֣י 2:יִשְׂרָאֵ֔ל 3:אֶ֖לֶף 4:לַמַּטֶּ֑ה 5:שְׁנֵים־ 6:עָשָׂ֥ר 7:אֶ֖לֶף 8:חֲלוּצֵ֥י 9:צָבָֽא׃
+EN: So a thousand#0 men were recruited from each tribe of Israel—twelve thousand#1 armed for war.
+g 0 = So + were recruited
+g 2 = of Israel
+g 7 = thousand#1
+g 8 = armed
+g 9 = for war
+g 1 = from
+g 3 = a thousand
+g 5 6 = twelve
+g 4 = each tribe
+t men = BSB names what is counted.
+
+@ 31:6
+HE: וַיִּשְׁלַ֨ח אֹתָ֥ם מֹשֶׁ֛ה אֶ֥לֶף לַמַּטֶּ֖ה לַצָּבָ֑א אֹ֠תָם וְאֶת־פִּ֨ינְחָ֜ס בֶּן־אֶלְעָזָ֤ר הַכֹּהֵן֙ לַצָּבָ֔א וּכְלֵ֥י הַקֹּ֛דֶשׁ וַחֲצֹצְר֥וֹת הַתְּרוּעָ֖ה בְּיָדֽוֹ׃
+TOK: 0:וַיִּשְׁלַ֨ח 1:אֹתָ֥ם 2:מֹשֶׁ֛ה 3:אֶ֥לֶף 4:לַמַּטֶּ֖ה 5:לַצָּבָ֑א 6:אֹ֠תָם 7:וְאֶת־ 8:פִּ֨ינְחָ֜ס 9:בֶּן־ 10:אֶלְעָזָ֤ר 11:הַכֹּהֵן֙ 12:לַצָּבָ֔א 13:וּכְלֵ֥י 14:הַקֹּ֛דֶשׁ 15:וַחֲצֹצְר֥וֹת 16:הַתְּרוּעָ֖ה 17:בְּיָדֽוֹ׃
+EN: And Moses sent the#0 thousand from each tribe into battle, along with#0 Phinehas son of#0 Eleazar the#1 priest, who took with#1 him the#2 vessels of#1 the#3 sanctuary and the#4 trumpets for signaling.
+g 0 = And + sent
+g 2 = Moses
+g 3 = the#0 thousand
+g 4 = from each tribe
+g 5 = into battle
+g 7 = along with
+g 8 = Phinehas
+g 9 = son
+g 10 = of#0 Eleazar
+g 11 = the#1 priest
+g 13 = the#2 vessels
+g 14 = of#1 the sanctuary
+g 15 = and the trumpets
+g 16 = for signaling
+g 17 = with#1 him
+s 1 6 = BSB identifies the troops from each tribe directly instead of repeating the object pronouns.
+s 12 = The second reference to going into battle is explicit in Masoretic Hebrew and shared with the first in BSB.
+t who took = BSB supplies a verb for the accompanying equipment.
+
+@ 31:7
+HE: וַֽיִּצְבְּאוּ֙ עַל־מִדְיָ֔ן כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶׁ֑ה וַיַּֽהַרְג֖וּ כָּל־זָכָֽר׃
+TOK: 0:וַֽיִּצְבְּאוּ֙ 1:עַל־ 2:מִדְיָ֔ן 3:כַּאֲשֶׁ֛ר 4:צִוָּ֥ה 5:יְהוָ֖ה 6:אֶת־ 7:מֹשֶׁ֑ה 8:וַיַּֽהַרְג֖וּ 9:כָּל־ 10:זָכָֽר׃
+EN: Then they#0 waged war against Midian, as the LORD had commanded Moses, and they#1 killed every male.
+g 0 = Then they waged war
+g 1 = against
+g 2 = Midian
+g 3 = as
+g 4 = had commanded
+g 5 = the LORD
+g 7 = Moses
+g 8 = and they killed
+g 9 = every
+g 10 = male
+s 6 = The object marker has no English counterpart.
+
+@ 31:8
+HE: וְאֶת־מַלְכֵ֨י מִדְיָ֜ן הָרְג֣וּ עַל־חַלְלֵיהֶ֗ם אֶת־אֱוִ֤י וְאֶת־רֶ֙קֶם֙ וְאֶת־צ֤וּר וְאֶת־חוּר֙ וְאֶת־רֶ֔בַע חֲמֵ֖שֶׁת מַלְכֵ֣י מִדְיָ֑ן וְאֵת֙ בִּלְעָ֣ם בֶּן־בְּע֔וֹר הָרְג֖וּ בֶּחָֽרֶב׃
+TOK: 0:וְאֶת־ 1:מַלְכֵ֨י 2:מִדְיָ֜ן 3:הָרְג֣וּ 4:עַל־ 5:חַלְלֵיהֶ֗ם 6:אֶת־ 7:אֱוִ֤י 8:וְאֶת־ 9:רֶ֙קֶם֙ 10:וְאֶת־ 11:צ֤וּר 12:וְאֶת־ 13:חוּר֙ 14:וְאֶת־ 15:רֶ֔בַע 16:חֲמֵ֖שֶׁת 17:מַלְכֵ֣י 18:מִדְיָ֑ן 19:וְאֵת֙ 20:בִּלְעָ֣ם 21:בֶּן־ 22:בְּע֔וֹר 23:הָרְג֖וּ 24:בֶּחָֽרֶב׃
+EN: Among the#0 slain were Evi, Rekem, Zur, Hur, and Reba—the#1 five kings of#0 Midian. They also killed Balaam son of#1 Beor with the#2 sword.
+g 4 = Among
+g 5 = the#0 slain
+g 7 = Evi
+g 9 = Rekem
+g 11 = Zur
+g 13 = Hur
+g 14 = and
+g 15 = Reba
+g 16 = the#1 five
+g 17 = kings
+g 18 = of#0 Midian
+g 20 = Balaam
+g 21 = son
+g 22 = of#1 Beor
+g 24 = with the sword
+g 19 = also
+g 23 = They + killed
+s 0 6 8 10 12 = The object markers have no English counterpart.
+s 1 2 = BSB gives the description of the Midianite kings once, after the list.
+s 3 = BSB recasts the killing clause as an enumeration among the slain.
+t were = BSB supplies the copula introducing the list.
+
+@ 31:9
+HE: וַיִּשְׁבּ֧וּ בְנֵי־יִשְׂרָאֵ֛ל אֶת־נְשֵׁ֥י מִדְיָ֖ן וְאֶת־טַפָּ֑ם וְאֵ֨ת כָּל־בְּהֶמְתָּ֧ם וְאֶת־כָּל־מִקְנֵהֶ֛ם וְאֶת־כָּל־חֵילָ֖ם בָּזָֽזוּ׃
+TOK: 0:וַיִּשְׁבּ֧וּ 1:בְנֵי־ 2:יִשְׂרָאֵ֛ל 3:אֶת־ 4:נְשֵׁ֥י 5:מִדְיָ֖ן 6:וְאֶת־ 7:טַפָּ֑ם 8:וְאֵ֨ת 9:כָּל־ 10:בְּהֶמְתָּ֧ם 11:וְאֶת־ 12:כָּל־ 13:מִקְנֵהֶ֛ם 14:וְאֶת־ 15:כָּל־ 16:חֵילָ֖ם 17:בָּזָֽזוּ׃
+EN: The Israelites captured the Midianite women and#0 their#0 children, and#1 they plundered all their#1 herds, flocks, and#2 goods.
+g 0 = captured
+g 4 = women
+g 5 = the Midianite
+g 6 = and#0
+g 7 = their#0 children
+g 9 = all
+g 10 = their#1 herds
+g 13 = flocks
+g 1 2 = The Israelites
+g 8 = and#1
+g 14 = and#2
+g 16 = goods
+g 17 = they plundered
+s 3 11 = The object markers have no English counterpart.
+s 12 15 = BSB gives the quantifier “all” once for the three items.
+
+@ 31:10
+HE: וְאֵ֤ת כָּל־עָרֵיהֶם֙ בְּמ֣וֹשְׁבֹתָ֔ם וְאֵ֖ת כָּל־טִֽירֹתָ֑ם שָׂרְפ֖וּ בָּאֵֽשׁ׃
+TOK: 0:וְאֵ֤ת 1:כָּל־ 2:עָרֵיהֶם֙ 3:בְּמ֣וֹשְׁבֹתָ֔ם 4:וְאֵ֖ת 5:כָּל־ 6:טִֽירֹתָ֑ם 7:שָׂרְפ֖וּ 8:בָּאֵֽשׁ׃
+EN: Then they burned all#0 the#0 cities where the#1 Midianites had lived, as#0 well as#1 all#1 their encampments,
+g 0 = Then
+g 1 = all#0
+g 2 = the#0 cities
+g 6 = their encampments
+g 7 = they burned
+g 3 = where + had lived
+g 4 = as#0 well as
+g 5 = all#1
+s 8 = Burning expresses the means without separately naming the fire.
+t the#1 Midianites = BSB identifies the implicit inhabitants by name.
+
+@ 31:11
+HE: וַיִּקְחוּ֙ אֶת־כָּל־הַשָּׁלָ֔ל וְאֵ֖ת כָּל־הַמַּלְק֑וֹחַ בָּאָדָ֖ם וּבַבְּהֵמָֽה׃
+TOK: 0:וַיִּקְחוּ֙ 1:אֶת־ 2:כָּל־ 3:הַשָּׁלָ֔ל 4:וְאֵ֖ת 5:כָּל־ 6:הַמַּלְק֑וֹחַ 7:בָּאָדָ֖ם 8:וּבַבְּהֵמָֽה׃
+EN: and#0 carried away all the plunder and#1 spoils, both people and#2 animals.
+g 0 = and#0 carried away
+g 2 = all
+g 3 = the plunder
+g 4 = and#1
+g 6 = spoils
+g 7 = both people
+g 8 = and#2 animals
+s 1 = The object marker has no English counterpart.
+s 5 = BSB gives the quantifier “all” once for the two items.
+
+@ 31:12
+HE: וַיָּבִ֡אוּ אֶל־מֹשֶׁה֩ וְאֶל־אֶלְעָזָ֨ר הַכֹּהֵ֜ן וְאֶל־עֲדַ֣ת בְּנֵֽי־יִשְׂרָאֵ֗ל אֶת־הַשְּׁבִ֧י וְאֶת־הַמַּלְק֛וֹחַ וְאֶת־הַשָּׁלָ֖ל אֶל־הַֽמַּחֲנֶ֑ה אֶל־עַֽרְבֹ֣ת מוֹאָ֔ב אֲשֶׁ֖ר עַל־יַרְדֵּ֥ן יְרֵחֽוֹ׃
+TOK: 0:וַיָּבִ֡אוּ 1:אֶל־ 2:מֹשֶׁה֩ 3:וְאֶל־ 4:אֶלְעָזָ֨ר 5:הַכֹּהֵ֜ן 6:וְאֶל־ 7:עֲדַ֣ת 8:בְּנֵֽי־ 9:יִשְׂרָאֵ֗ל 10:אֶת־ 11:הַשְּׁבִ֧י 12:וְאֶת־ 13:הַמַּלְק֛וֹחַ 14:וְאֶת־ 15:הַשָּׁלָ֖ל 16:אֶל־ 17:הַֽמַּחֲנֶ֑ה 18:אֶל־ 19:עַֽרְבֹ֣ת 20:מוֹאָ֔ב 21:אֲשֶׁ֖ר 22:עַל־ 23:יַרְדֵּ֥ן 24:יְרֵחֽוֹ׃
+EN: They brought the#0 captives, spoils, and#0 plunder to#0 Moses, to#1 Eleazar the#1 priest, and#1 to#2 the#2 congregation of#0 Israel at the#3 camp on the#4 plains of#1 Moab, by the#5 Jordan across from Jericho.
+g 0 = They brought
+g 1 = to#0
+g 2 = Moses
+g 3 = to#1
+g 4 = Eleazar
+g 5 = the#1 priest
+g 6 = and#1 to
+g 7 = the#2 congregation
+g 11 = the#0 captives
+g 13 = spoils
+g 14 = and#0
+g 15 = plunder
+g 16 = at
+g 17 = the#3 camp
+g 18 = on
+g 19 = the#4 plains
+g 20 = of#1 Moab
+g 22 = by
+g 23 = the#5 Jordan
+g 24 = across from Jericho
+g 8 9 = of#0 Israel
+s 10 12 = The object markers have no separate English in the list of objects.
+s 21 = BSB recasts the relative clause as an appositive location.
+
+@ 31:13
+HE: וַיֵּ֨צְא֜וּ מֹשֶׁ֨ה וְאֶלְעָזָ֧ר הַכֹּהֵ֛ן וְכָל־נְשִׂיאֵ֥י הָעֵדָ֖ה לִקְרָאתָ֑ם אֶל־מִח֖וּץ לַֽמַּחֲנֶֽה׃
+TOK: 0:וַיֵּ֨צְא֜וּ 1:מֹשֶׁ֨ה 2:וְאֶלְעָזָ֧ר 3:הַכֹּהֵ֛ן 4:וְכָל־ 5:נְשִׂיאֵ֥י 6:הָעֵדָ֖ה 7:לִקְרָאתָ֑ם 8:אֶל־ 9:מִח֖וּץ 10:לַֽמַּחֲנֶֽה׃
+EN: And Moses, Eleazar the#0 priest, and all the#1 leaders of the#2 congregation went to meet them outside the#3 camp.
+g 2 = Eleazar
+g 3 = the#0 priest
+g 4 = and all
+g 5 = the#1 leaders
+g 6 = of the congregation
+g 7 = to meet them
+g 10 = the#3 camp
+g 0 = And + went
+g 1 = Moses
+g 8 9 = outside
+
+@ 31:14
+HE: וַיִּקְצֹ֣ף מֹשֶׁ֔ה עַ֖ל פְּקוּדֵ֣י הֶחָ֑יִל שָׂרֵ֤י הָאֲלָפִים֙ וְשָׂרֵ֣י הַמֵּא֔וֹת הַבָּאִ֖ים מִצְּבָ֥א הַמִּלְחָמָֽה׃
+TOK: 0:וַיִּקְצֹ֣ף 1:מֹשֶׁ֔ה 2:עַ֖ל 3:פְּקוּדֵ֣י 4:הֶחָ֑יִל 5:שָׂרֵ֤י 6:הָאֲלָפִים֙ 7:וְשָׂרֵ֣י 8:הַמֵּא֔וֹת 9:הַבָּאִ֖ים 10:מִצְּבָ֥א 11:הַמִּלְחָמָֽה׃
+EN: But Moses was angry with the#0 officers of#0 the#1 army—the#2 commanders#0 of#1 thousands and commanders#1 of#2 hundreds—who were returning from the#3 battle.
+g 0 = But + was angry
+g 1 = Moses
+g 2 = with
+g 3 = the#0 officers
+g 4 = of#0 the army
+g 5 = the#2 commanders
+g 6 = of#1 thousands
+g 7 = and commanders
+g 8 = of#2 hundreds
+g 9 = who were returning
+g 10 = from
+g 11 = the#3 battle
+
+@ 31:15
+HE: וַיֹּ֥אמֶר אֲלֵיהֶ֖ם מֹשֶׁ֑ה הַֽחִיִּיתֶ֖ם כָּל־נְקֵבָֽה׃
+TOK: 0:וַיֹּ֥אמֶר 1:אֲלֵיהֶ֖ם 2:מֹשֶׁ֑ה 3:הַֽחִיִּיתֶ֖ם 4:כָּל־ 5:נְקֵבָֽה׃
+EN: “Have you spared all the women?” he asked them.
+g 2 = he
+g 3 = Have you spared
+g 4 = all
+g 5 = the women
+g 0 = asked
+g 1 = them
+
+@ 31:16
+HE: הֵ֣ן הֵ֜נָּה הָי֨וּ לִבְנֵ֤י יִשְׂרָאֵל֙ בִּדְבַ֣ר בִּלְעָ֔ם לִמְסָר־מַ֥עַל בַּיהוָ֖ה עַל־דְּבַר־פְּע֑וֹר וַתְּהִ֥י הַמַּגֵּפָ֖ה בַּעֲדַ֥ת יְהוָֽה׃
+TOK: 0:הֵ֣ן 1:הֵ֜נָּה 2:הָי֨וּ 3:לִבְנֵ֤י 4:יִשְׂרָאֵל֙ 5:בִּדְבַ֣ר 6:בִּלְעָ֔ם 7:לִמְסָר־ 8:מַ֥עַל 9:בַּיהוָ֖ה 10:עַל־ 11:דְּבַר־ 12:פְּע֑וֹר 13:וַתְּהִ֥י 14:הַמַּגֵּפָ֖ה 15:בַּעֲדַ֥ת 16:יְהוָֽה׃
+EN: “Look, these women caused the#0 sons of#0 Israel, through the#1 counsel of#1 Balaam, to turn unfaithfully against the#2 LORD#0 at Peor, so that the#3 plague struck the#4 congregation of#2 the#5 LORD#1.
+g 0 = Look
+g 1 = these women
+g 2 = caused
+g 3 = the#0 sons
+g 4 = of#0 Israel
+g 5 = through the counsel
+g 6 = of#1 Balaam
+g 7 = to turn
+g 8 = unfaithfully
+g 9 = against the LORD
+g 10 = at
+g 12 = Peor
+g 13 = so that + struck
+g 14 = the#3 plague
+g 15 = the#4 congregation
+g 16 = of#2 the LORD
+s 11 = BSB uses the place name directly without repeating “in the matter of.”
+
+@ 31:17
+HE: וְעַתָּ֕ה הִרְג֥וּ כָל־זָכָ֖ר בַּטָּ֑ף וְכָל־אִשָּׁ֗ה יֹדַ֥עַת אִ֛ישׁ לְמִשְׁכַּ֥ב זָכָ֖ר הֲרֹֽגוּ׃
+TOK: 0:וְעַתָּ֕ה 1:הִרְג֥וּ 2:כָל־ 3:זָכָ֖ר 4:בַּטָּ֑ף 5:וְכָל־ 6:אִשָּׁ֗ה 7:יֹדַ֥עַת 8:אִ֛ישׁ 9:לְמִשְׁכַּ֥ב 10:זָכָ֖ר 11:הֲרֹֽגוּ׃
+EN: So now, kill all the boys, as#0 well as#1 every woman who has had relations with a man,
+g 0 = So now
+g 1 = kill
+g 2 = all
+g 6 = woman
+g 3 4 = the boys
+g 5 = as#0 well as + every
+g 7 = who has had
+g 8 = a man
+g 9 = relations with
+s 10 = The BSB does not repeat the designation of the man.
+s 11 = The BSB shares the first killing verb.
+
+@ 31:18
+HE: וְכֹל֙ הַטַּ֣ף בַּנָּשִׁ֔ים אֲשֶׁ֥ר לֹא־יָדְע֖וּ מִשְׁכַּ֣ב זָכָ֑ר הַחֲי֖וּ לָכֶֽם׃
+TOK: 0:וְכֹל֙ 1:הַטַּ֣ף 2:בַּנָּשִׁ֔ים 3:אֲשֶׁ֥ר 4:לֹא־ 5:יָדְע֖וּ 6:מִשְׁכַּ֣ב 7:זָכָ֑ר 8:הַחֲי֖וּ 9:לָכֶֽם׃
+EN: but spare for yourselves every girl who has never had relations with a man.
+g 3 = who
+g 9 = for yourselves
+g 0 = but + every
+g 1 2 = girl
+g 4 = never
+g 5 6 = has + had relations
+g 7 = with a man
+g 8 = spare
+
+@ 31:19
+HE: וְאַתֶּ֗ם חֲנ֛וּ מִח֥וּץ לַֽמַּחֲנֶ֖ה שִׁבְעַ֣ת יָמִ֑ים כֹּל֩ הֹרֵ֨ג נֶ֜פֶשׁ וְכֹ֣ל׀ נֹגֵ֣עַ בֶּֽחָלָ֗ל תִּֽתְחַטְּא֞וּ בַּיּ֤וֹם הַשְּׁלִישִׁי֙ וּבַיּ֣וֹם הַשְּׁבִיעִ֔י אַתֶּ֖ם וּשְׁבִיכֶֽם׃
+TOK: 0:וְאַתֶּ֗ם 1:חֲנ֛וּ 2:מִח֥וּץ 3:לַֽמַּחֲנֶ֖ה 4:שִׁבְעַ֣ת 5:יָמִ֑ים 6:כֹּל֩ 7:הֹרֵ֨ג 8:נֶ֜פֶשׁ 9:וְכֹ֣ל׀ 10:נֹגֵ֣עַ 11:בֶּֽחָלָ֗ל 12:תִּֽתְחַטְּא֞וּ 13:בַּיּ֤וֹם 14:הַשְּׁלִישִׁי֙ 15:וּבַיּ֣וֹם 16:הַשְּׁבִיעִ֔י 17:אַתֶּ֖ם 18:וּשְׁבִיכֶֽם׃
+EN: All of you#0 who have killed a person or touched the#0 dead are#0 to#0 remain outside the#1 camp for seven days. On the#2 third day#0 and#0 the#3 seventh day#1 you#1 are#1 to#1 purify both yourselves and#1 your captives.
+g 1 = are#0 to remain
+g 2 = outside
+g 3 = the#1 camp
+g 4 = for seven
+g 5 = days
+g 7 = who have killed
+g 8 = a person
+g 11 = the#0 dead
+g 12 = you#1 are to purify
+g 13 = On + day#0
+g 14 = the#2 third
+g 15 = and#0 + day#1
+g 16 = the#3 seventh
+g 18 = and#1 your captives
+g 0 = of you
+g 6 = All
+g 9 = or
+g 10 = touched
+g 17 = yourselves
+t both = BSB emphasizes that the two groups are included.
+
+@ 31:20
+HE: וְכָל־בֶּ֧גֶד וְכָל־כְּלִי־ע֛וֹר וְכָל־מַעֲשֵׂ֥ה עִזִּ֖ים וְכָל־כְּלִי־עֵ֑ץ תִּתְחַטָּֽאוּ׃
+TOK: 0:וְכָל־ 1:בֶּ֧גֶד 2:וְכָל־ 3:כְּלִי־ 4:ע֛וֹר 5:וְכָל־ 6:מַעֲשֵׂ֥ה 7:עִזִּ֖ים 8:וְכָל־ 9:כְּלִי־ 10:עֵ֑ץ 11:תִּתְחַטָּֽאוּ׃
+EN: And purify every#0 garment and#0 leather good, everything made of#0 goat’s hair, and#1 every#1 article of#1 wood.”
+g 0 = every#0
+g 1 = garment
+g 3 = good
+g 8 = and#1 every
+g 9 = article
+g 10 = of#1 wood
+g 2 = and#0
+g 4 = leather
+g 5 = everything
+g 6 = made
+g 7 = of#0 goat’s hair
+g 11 = purify
+t And = BSB puts the connection to the prior sentence at the start of the command.
+
+@ 31:21
+HE: וַיֹּ֨אמֶר אֶלְעָזָ֤ר הַכֹּהֵן֙ אֶל־אַנְשֵׁ֣י הַצָּבָ֔א הַבָּאִ֖ים לַמִּלְחָמָ֑ה זֹ֚את חֻקַּ֣ת הַתּוֹרָ֔ה אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וַיֹּ֨אמֶר 1:אֶלְעָזָ֤ר 2:הַכֹּהֵן֙ 3:אֶל־ 4:אַנְשֵׁ֣י 5:הַצָּבָ֔א 6:הַבָּאִ֖ים 7:לַמִּלְחָמָ֑ה 8:זֹ֚את 9:חֻקַּ֣ת 10:הַתּוֹרָ֔ה 11:אֲשֶׁר־ 12:צִוָּ֥ה 13:יְהוָ֖ה 14:אֶת־ 15:מֹשֶֽׁה׃
+EN: Then Eleazar the#0 priest said to the#1 soldiers who had gone into battle, “This is the#2 statute of the#3 law which the#4 LORD has commanded Moses:
+g 0 = Then + said
+g 1 = Eleazar
+g 2 = the#0 priest
+g 3 = to
+g 6 = who had gone
+g 7 = into battle
+g 8 = This
+g 9 = the#2 statute
+g 10 = of the law
+g 11 = which
+g 12 = has commanded
+g 13 = the#4 LORD
+g 15 = Moses
+g 4 5 = the#1 soldiers
+s 14 = The object marker has no English counterpart.
+t is = BSB supplies a copula in identifying the statute.
+
+@ 31:22
+HE: אַ֥ךְ אֶת־הַזָּהָ֖ב וְאֶת־הַכָּ֑סֶף אֶֽת־הַנְּחֹ֙שֶׁת֙ אֶת־הַבַּרְזֶ֔ל אֶֽת־הַבְּדִ֖יל וְאֶת־הָעֹפָֽרֶת׃
+TOK: 0:אַ֥ךְ 1:אֶת־ 2:הַזָּהָ֖ב 3:וְאֶת־ 4:הַכָּ֑סֶף 5:אֶֽת־ 6:הַנְּחֹ֙שֶׁת֙ 7:אֶת־ 8:הַבַּרְזֶ֔ל 9:אֶֽת־ 10:הַבְּדִ֖יל 11:וְאֶת־ 12:הָעֹפָֽרֶת׃
+EN: Only the gold, silver, bronze, iron, tin, and lead—
+g 0 = Only
+g 2 = the gold
+g 4 = silver
+g 6 = bronze
+g 8 = iron
+g 10 = tin
+g 11 = and
+g 12 = lead
+s 1 3 5 7 9 = The object markers have no separate wording, and BSB punctuates the list with commas.
+
+@ 31:23
+HE: כָּל־דָּבָ֞ר אֲשֶׁר־יָבֹ֣א בָאֵ֗שׁ תַּעֲבִ֤ירוּ בָאֵשׁ֙ וְטָהֵ֔ר אַ֕ךְ בְּמֵ֥י נִדָּ֖ה יִתְחַטָּ֑א וְכֹ֨ל אֲשֶׁ֧ר לֹֽא־יָבֹ֛א בָּאֵ֖שׁ תַּעֲבִ֥ירוּ בַמָּֽיִם׃
+TOK: 0:כָּל־ 1:דָּבָ֞ר 2:אֲשֶׁר־ 3:יָבֹ֣א 4:בָאֵ֗שׁ 5:תַּעֲבִ֤ירוּ 6:בָאֵשׁ֙ 7:וְטָהֵ֔ר 8:אַ֕ךְ 9:בְּמֵ֥י 10:נִדָּ֖ה 11:יִתְחַטָּ֑א 12:וְכֹ֨ל 13:אֲשֶׁ֧ר 14:לֹֽא־ 15:יָבֹ֛א 16:בָּאֵ֖שׁ 17:תַּעֲבִ֥ירוּ 18:בַמָּֽיִם׃
+EN: everything#0 that#0 can withstand#0 the#0 fire#0—must#0 be#0 put through#0 the#1 fire#1, and it#0 will be#1 clean. But it#1 must#1 still be#2 purified with the#2 water#0 of purification. And everything#1 that#1 cannot withstand#1 the#3 fire#2 must#2 pass through#1 the#4 water#1.
+g 2 = that#0
+g 4 = the#0 fire
+g 5 = must#0 be put
+g 6 = through#0 the fire
+g 7 = and it will be clean
+g 8 = But
+g 9 = with the water
+g 10 = of purification
+g 11 = it#1 must still be purified
+g 12 = And everything
+g 13 = that#1
+g 16 = the#3 fire
+g 17 = must#2 pass
+g 18 = through#1 the water
+g 0 1 = everything#0
+g 3 = can withstand
+g 14 15 = cannot withstand
+
+@ 31:24
+HE: וְכִבַּסְתֶּ֧ם בִּגְדֵיכֶ֛ם בַּיּ֥וֹם הַשְּׁבִיעִ֖י וּטְהַרְתֶּ֑ם וְאַחַ֖ר תָּבֹ֥אוּ אֶל־הַֽמַּחֲנֶֽה׃
+TOK: 0:וְכִבַּסְתֶּ֧ם 1:בִּגְדֵיכֶ֛ם 2:בַּיּ֥וֹם 3:הַשְּׁבִיעִ֖י 4:וּטְהַרְתֶּ֑ם 5:וְאַחַ֖ר 6:תָּבֹ֥אוּ 7:אֶל־ 8:הַֽמַּחֲנֶֽה׃
+EN: On the#0 seventh day you#0 are to wash your clothes, and you#1 will be clean. After that you#2 may enter the#1 camp.”
+g 0 = you#0 are to wash
+g 1 = your clothes
+g 2 = On + day
+g 3 = the#0 seventh
+g 4 = and you will be clean
+g 5 = After that
+g 6 = you#2 may enter
+g 8 = the#1 camp
+s 7 = BSB uses “enter” with a direct object.
+
+@ 31:25
+HE: וַיֹּ֥אמֶר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיֹּ֥אמֶר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: The LORD said to Moses,
+g 0 = said
+g 1 = The LORD
+g 2 = to
+g 3 = Moses
+s 4 = The introductory verb of saying has no separate English after “said.”
+
+@ 31:26
+HE: שָׂ֗א אֵ֣ת רֹ֤אשׁ מַלְק֙וֹחַ֙ הַשְּׁבִ֔י בָּאָדָ֖ם וּבַבְּהֵמָ֑ה אַתָּה֙ וְאֶלְעָזָ֣ר הַכֹּהֵ֔ן וְרָאשֵׁ֖י אֲב֥וֹת הָעֵדָֽה׃
+TOK: 0:שָׂ֗א 1:אֵ֣ת 2:רֹ֤אשׁ 3:מַלְק֙וֹחַ֙ 4:הַשְּׁבִ֔י 5:בָּאָדָ֖ם 6:וּבַבְּהֵמָ֑ה 7:אַתָּה֙ 8:וְאֶלְעָזָ֣ר 9:הַכֹּהֵ֔ן 10:וְרָאשֵׁ֖י 11:אֲב֥וֹת 12:הָעֵדָֽה׃
+EN: “You and#0 Eleazar the#0 priest and#1 the#1 family heads of#0 the#2 congregation are to take a count of#1 what was captured, both of#2 man and#2 beast.
+g 5 = of#2 man
+g 6 = and#2 beast
+g 7 = You
+g 8 = and#0 Eleazar
+g 9 = the#0 priest
+g 10 = and#1 + heads
+g 11 = the#1 family
+g 12 = of#0 the congregation
+g 0 2 = are to take a count
+g 3 4 = of#1 what was captured
+s 1 = The object marker has no English counterpart.
+t both = BSB emphasizes that the two categories are included.
+
+@ 31:27
+HE: וְחָצִ֙יתָ֙ אֶת־הַמַּלְק֔וֹחַ בֵּ֚ין תֹּפְשֵׂ֣י הַמִּלְחָמָ֔ה הַיֹּצְאִ֖ים לַצָּבָ֑א וּבֵ֖ין כָּל־הָעֵדָֽה׃
+TOK: 0:וְחָצִ֙יתָ֙ 1:אֶת־ 2:הַמַּלְק֔וֹחַ 3:בֵּ֚ין 4:תֹּפְשֵׂ֣י 5:הַמִּלְחָמָ֔ה 6:הַיֹּצְאִ֖ים 7:לַצָּבָ֑א 8:וּבֵ֖ין 9:כָּל־ 10:הָעֵדָֽה׃
+EN: Then divide the#0 captives between the#1 troops who went out to battle and the#2 rest of the#3 congregation.
+g 0 = Then divide
+g 2 = the#0 captives
+g 3 = between
+g 6 = who went out
+g 7 = to battle
+g 8 = and
+g 9 = the#2 rest of
+g 10 = the#3 congregation
+g 4 5 = the#1 troops
+s 1 = The object marker has no English counterpart.
+
+@ 31:28
+HE: וַהֲרֵמֹתָ֨ מֶ֜כֶס לַֽיהוָ֗ה מֵאֵ֞ת אַנְשֵׁ֤י הַמִּלְחָמָה֙ הַיֹּצְאִ֣ים לַצָּבָ֔א אֶחָ֣ד נֶ֔פֶשׁ מֵחֲמֵ֖שׁ הַמֵּא֑וֹת מִן־הָאָדָם֙ וּמִן־הַבָּקָ֔ר וּמִן־הַחֲמֹרִ֖ים וּמִן־הַצֹּֽאן׃
+TOK: 0:וַהֲרֵמֹתָ֨ 1:מֶ֜כֶס 2:לַֽיהוָ֗ה 3:מֵאֵ֞ת 4:אַנְשֵׁ֤י 5:הַמִּלְחָמָה֙ 6:הַיֹּצְאִ֣ים 7:לַצָּבָ֔א 8:אֶחָ֣ד 9:נֶ֔פֶשׁ 10:מֵחֲמֵ֖שׁ 11:הַמֵּא֑וֹת 12:מִן־ 13:הָאָדָם֙ 14:וּמִן־ 15:הַבָּקָ֔ר 16:וּמִן־ 17:הַחֲמֹרִ֖ים 18:וּמִן־ 19:הַצֹּֽאן׃
+EN: Set aside a tribute for the#0 LORD from what belongs to the#1 soldiers who went into battle: one out of every five hundred, whether persons, cattle, donkeys, or sheep.
+g 0 = Set aside
+g 1 = a tribute
+g 2 = for the LORD
+g 6 = who went
+g 7 = into battle
+g 8 = one
+g 11 = hundred
+g 13 = whether persons
+g 15 = cattle
+g 17 = donkeys
+g 3 = from
+g 4 5 = the#1 soldiers
+g 10 = out of every five
+g 18 = or
+g 19 = sheep
+s 9 = BSB leaves the unit implicit with “one.”
+s 12 14 16 = BSB names the categories in a list instead of repeating “from.”
+t what belongs to = BSB expands the partitive “from” into a possession phrase.
+
+@ 31:29
+HE: מִמַּֽחֲצִיתָ֖ם תִּקָּ֑חוּ וְנָתַתָּ֛ה לְאֶלְעָזָ֥ר הַכֹּהֵ֖ן תְּרוּמַ֥ת יְהוָֽה׃
+TOK: 0:מִמַּֽחֲצִיתָ֖ם 1:תִּקָּ֑חוּ 2:וְנָתַתָּ֛ה 3:לְאֶלְעָזָ֥ר 4:הַכֹּהֵ֖ן 5:תְּרוּמַ֥ת 6:יְהוָֽה׃
+EN: Take it#0 from their half and give it#1 to#0 Eleazar the#0 priest as an offering to#1 the#1 LORD.
+g 0 = from their half
+g 2 = and give
+g 4 = the#0 priest
+g 5 = as an offering
+g 6 = to#1 the LORD
+g 1 = Take
+g 3 = to#0 Eleazar
+t it#0 = BSB repeats the tribute as the object of taking.
+t it#1 = BSB repeats the tribute as the object of giving.
+
+@ 31:30
+HE: וּמִמַּחֲצִ֨ת בְּנֵֽי־יִשְׂרָאֵ֜ל תִּקַּ֣ח׀ אֶחָ֣ד׀ אָחֻ֣ז מִן־הַחֲמִשִּׁ֗ים מִן־הָאָדָ֧ם מִן־הַבָּקָ֛ר מִן־הַחֲמֹרִ֥ים וּמִן־הַצֹּ֖אן מִכָּל־הַבְּהֵמָ֑ה וְנָתַתָּ֤ה אֹתָם֙ לַלְוִיִּ֔ם שֹׁמְרֵ֕י מִשְׁמֶ֖רֶת מִשְׁכַּ֥ן יְהוָֽה׃
+TOK: 0:וּמִמַּחֲצִ֨ת 1:בְּנֵֽי־ 2:יִשְׂרָאֵ֜ל 3:תִּקַּ֣ח׀ 4:אֶחָ֣ד׀ 5:אָחֻ֣ז 6:מִן־ 7:הַחֲמִשִּׁ֗ים 8:מִן־ 9:הָאָדָ֧ם 10:מִן־ 11:הַבָּקָ֛ר 12:מִן־ 13:הַחֲמֹרִ֥ים 14:וּמִן־ 15:הַצֹּ֖אן 16:מִכָּל־ 17:הַבְּהֵמָ֑ה 18:וְנָתַתָּ֤ה 19:אֹתָם֙ 20:לַלְוִיִּ֔ם 21:שֹׁמְרֵ֕י 22:מִשְׁמֶ֖רֶת 23:מִשְׁכַּ֥ן 24:יְהוָֽה׃
+EN: From the#0 Israelites’ half, take one out of#0 every fifty, whether persons, cattle, donkeys, sheep, or other animals, and give them to the#1 Levites who keep charge of#1 the#2 tabernacle of#2 the#3 LORD.”
+g 3 = take
+g 4 = one
+g 7 = every fifty
+g 9 = whether persons
+g 11 = cattle
+g 13 = donkeys
+g 15 = sheep
+g 16 = other
+g 17 = animals
+g 18 = and give
+g 19 = them
+g 20 = to the Levites
+g 21 = who keep
+g 22 = charge
+g 23 = of#1 the tabernacle
+g 24 = of#2 the LORD
+g 0 = From + half
+g 1 2 = the#0 Israelites’
+g 6 = out of
+s 5 = BSB expresses the taking with the prior imperative.
+s 8 10 12 14 = BSB names the categories in a list instead of repeating “from.”
+t or = BSB supplies the final transition to the inclusive list term.
+
+@ 31:31
+HE: וַיַּ֣עַשׂ מֹשֶׁ֔ה וְאֶלְעָזָ֖ר הַכֹּהֵ֑ן כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וַיַּ֣עַשׂ 1:מֹשֶׁ֔ה 2:וְאֶלְעָזָ֖ר 3:הַכֹּהֵ֑ן 4:כַּאֲשֶׁ֛ר 5:צִוָּ֥ה 6:יְהוָ֖ה 7:אֶת־ 8:מֹשֶֽׁה׃
+EN: So Moses#0 and Eleazar the#0 priest did as the#1 LORD had commanded Moses#1,
+g 2 = and Eleazar
+g 3 = the#0 priest
+g 4 = as
+g 5 = had commanded
+g 6 = the#1 LORD
+g 8 = Moses#1
+g 0 = So + did
+g 1 = Moses#0
+s 7 = The object marker has no English counterpart.
+
+@ 31:32
+HE: וַיְהִי֙ הַמַּלְק֔וֹחַ יֶ֣תֶר הַבָּ֔ז אֲשֶׁ֥ר בָּזְז֖וּ עַ֣ם הַצָּבָ֑א צֹ֗אן שֵׁשׁ־מֵא֥וֹת אֶ֛לֶף וְשִׁבְעִ֥ים אֶ֖לֶף וַחֲמֵֽשֶׁת־אֲלָפִֽים׃
+TOK: 0:וַיְהִי֙ 1:הַמַּלְק֔וֹחַ 2:יֶ֣תֶר 3:הַבָּ֔ז 4:אֲשֶׁ֥ר 5:בָּזְז֖וּ 6:עַ֣ם 7:הַצָּבָ֑א 8:צֹ֗אן 9:שֵׁשׁ־ 10:מֵא֥וֹת 11:אֶ֛לֶף 12:וְשִׁבְעִ֥ים 13:אֶ֖לֶף 14:וַחֲמֵֽשֶׁת־ 15:אֲלָפִֽים׃
+EN: and this plunder remained from the#0 spoils the#1 soldiers had taken:  675,000 sheep,
+g 0 = and
+g 2 = remained
+g 3 = from the spoils
+g 5 = had taken
+g 8 = sheep
+g 1 = plunder
+g 6 7 = the#1 soldiers
+g 9 10 11 12 13 14 15 = 675,000
+s 4 = BSB leaves the relative marker implicit in the phrase about the soldiers.
+t this = BSB supplies a demonstrative to introduce the count.
+
+@ 31:33
+HE: וּבָקָ֕ר שְׁנַ֥יִם וְשִׁבְעִ֖ים אָֽלֶף׃
+TOK: 0:וּבָקָ֕ר 1:שְׁנַ֥יִם 2:וְשִׁבְעִ֖ים 3:אָֽלֶף׃
+EN: 72,000 cattle,
+g 0 = cattle
+g 1 2 3 = 72,000
+
+@ 31:34
+HE: וַחֲמֹרִ֕ים אֶחָ֥ד וְשִׁשִּׁ֖ים אָֽלֶף׃
+TOK: 0:וַחֲמֹרִ֕ים 1:אֶחָ֥ד 2:וְשִׁשִּׁ֖ים 3:אָֽלֶף׃
+EN: 61,000 donkeys,
+g 0 = donkeys
+g 1 2 3 = 61,000
+
+@ 31:35
+HE: וְנֶ֣פֶשׁ אָדָ֔ם מִן־הַ֨נָּשִׁ֔ים אֲשֶׁ֥ר לֹֽא־יָדְע֖וּ מִשְׁכַּ֣ב זָכָ֑ר כָּל־נֶ֕פֶשׁ שְׁנַ֥יִם וּשְׁלֹשִׁ֖ים אָֽלֶף׃
+TOK: 0:וְנֶ֣פֶשׁ 1:אָדָ֔ם 2:מִן־ 3:הַ֨נָּשִׁ֔ים 4:אֲשֶׁ֥ר 5:לֹֽא־ 6:יָדְע֖וּ 7:מִשְׁכַּ֣ב 8:זָכָ֑ר 9:כָּל־ 10:נֶ֕פֶשׁ 11:שְׁנַ֥יִם 12:וּשְׁלֹשִׁ֖ים 13:אָֽלֶף׃
+EN: and 32,000 women who had not slept with a man.
+g 0 = and
+g 3 = women
+g 4 = who
+g 8 = a man
+g 5 = not
+g 6 7 = had + slept with
+g 11 12 13 = 32,000
+s 1 2 9 10 = BSB folds the specification of persons, the partitive and the total's unit into “women.”
+
+@ 31:36
+HE: וַתְּהִי֙ הַֽמֶּחֱצָ֔ה חֵ֕לֶק הַיֹּצְאִ֖ים בַּצָּבָ֑א מִסְפַּ֣ר הַצֹּ֗אן שְׁלֹשׁ־מֵא֥וֹת אֶ֙לֶף֙ וּשְׁלֹשִׁ֣ים אֶ֔לֶף וְשִׁבְעַ֥ת אֲלָפִ֖ים וַחֲמֵ֥שׁ מֵאֽוֹת׃
+TOK: 0:וַתְּהִי֙ 1:הַֽמֶּחֱצָ֔ה 2:חֵ֕לֶק 3:הַיֹּצְאִ֖ים 4:בַּצָּבָ֑א 5:מִסְפַּ֣ר 6:הַצֹּ֗אן 7:שְׁלֹשׁ־ 8:מֵא֥וֹת 9:אֶ֙לֶף֙ 10:וּשְׁלֹשִׁ֣ים 11:אֶ֔לֶף 12:וְשִׁבְעַ֥ת 13:אֲלָפִ֖ים 14:וַחֲמֵ֥שׁ 15:מֵאֽוֹת׃
+EN: This was the half portion for those who had gone to war:
+g 2 = portion
+g 3 = for those who had gone
+g 4 = to war
+g 0 = was
+g 1 = the half
+s 5 6 7 8 9 10 11 12 13 14 15 = BSB prints the number and sheep noun at the start of 31:37.
+t This = BSB supplies a demonstrative to introduce the count.
+
+@ 31:37
+HE: וַיְהִ֛י הַמֶּ֥כֶס לַֽיהוָ֖ה מִן־הַצֹּ֑אן שֵׁ֥שׁ מֵא֖וֹת חָמֵ֥שׁ וְשִׁבְעִֽים׃
+TOK: 0:וַיְהִ֛י 1:הַמֶּ֥כֶס 2:לַֽיהוָ֖ה 3:מִן־ 4:הַצֹּ֑אן 5:שֵׁ֥שׁ 6:מֵא֖וֹת 7:חָמֵ֥שׁ 8:וְשִׁבְעִֽים׃
+EN: 337,500 sheep, including a tribute to the LORD of 675,
+g 0 = including
+g 1 = a tribute
+g 2 = to the LORD
+g 5 6 7 8 = 675
+s 3 4 = BSB identifies the sheep in the total carried forward from 31:36.
+t 337,500 sheep = BSB prints the number and sheep noun from 31:36 here.
+t of = BSB supplies a preposition introducing the amount.
+
+@ 31:38
+HE: וְהַ֨בָּקָ֔ר שִׁשָּׁ֥ה וּשְׁלֹשִׁ֖ים אָ֑לֶף וּמִכְסָ֥ם לַיהוָ֖ה שְׁנַ֥יִם וְשִׁבְעִֽים׃
+TOK: 0:וְהַ֨בָּקָ֔ר 1:שִׁשָּׁ֥ה 2:וּשְׁלֹשִׁ֖ים 3:אָ֑לֶף 4:וּמִכְסָ֥ם 5:לַיהוָ֖ה 6:שְׁנַ֥יִם 7:וְשִׁבְעִֽים׃
+EN: 36,000 cattle, including a tribute to the LORD of 72,
+g 0 = cattle
+g 4 = including a tribute
+g 5 = to the LORD
+g 1 2 3 = 36,000
+g 6 7 = 72
+t of = BSB supplies a preposition introducing the amount.
+
+@ 31:39
+HE: וַחֲמֹרִ֕ים שְׁלֹשִׁ֥ים אֶ֖לֶף וַחֲמֵ֣שׁ מֵא֑וֹת וּמִכְסָ֥ם לַֽיהוָ֖ה אֶחָ֥ד וְשִׁשִּֽׁים׃
+TOK: 0:וַחֲמֹרִ֕ים 1:שְׁלֹשִׁ֥ים 2:אֶ֖לֶף 3:וַחֲמֵ֣שׁ 4:מֵא֑וֹת 5:וּמִכְסָ֥ם 6:לַֽיהוָ֖ה 7:אֶחָ֥ד 8:וְשִׁשִּֽׁים׃
+EN: 30,500 donkeys, including a tribute to the LORD of 61,
+g 0 = donkeys
+g 5 = including a tribute
+g 6 = to the LORD
+g 1 2 3 4 = 30,500
+g 7 8 = 61
+t of = BSB supplies a preposition introducing the amount.
+
+@ 31:40
+HE: וְנֶ֣פֶשׁ אָדָ֔ם שִׁשָּׁ֥ה עָשָׂ֖ר אָ֑לֶף וּמִכְסָם֙ לַֽיהוָ֔ה שְׁנַ֥יִם וּשְׁלֹשִׁ֖ים נָֽפֶשׁ׃
+TOK: 0:וְנֶ֣פֶשׁ 1:אָדָ֔ם 2:שִׁשָּׁ֥ה 3:עָשָׂ֖ר 4:אָ֑לֶף 5:וּמִכְסָם֙ 6:לַֽיהוָ֔ה 7:שְׁנַ֥יִם 8:וּשְׁלֹשִׁ֖ים 9:נָֽפֶשׁ׃
+EN: and 16,000 people, including a tribute to the LORD of 32.
+g 5 = including a tribute
+g 6 = to the LORD
+g 0 1 = and + people
+g 2 3 4 = 16,000
+g 7 8 = 32
+s 9 = The English leaves the tribute's unit implicit.
+t of = BSB supplies a preposition introducing the amount.
+
+@ 31:41
+HE: וַיִּתֵּ֣ן מֹשֶׁ֗ה אֶת־מֶ֙כֶס֙ תְּרוּמַ֣ת יְהוָ֔ה לְאֶלְעָזָ֖ר הַכֹּהֵ֑ן כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וַיִּתֵּ֣ן 1:מֹשֶׁ֗ה 2:אֶת־ 3:מֶ֙כֶס֙ 4:תְּרוּמַ֣ת 5:יְהוָ֔ה 6:לְאֶלְעָזָ֖ר 7:הַכֹּהֵ֑ן 8:כַּאֲשֶׁ֛ר 9:צִוָּ֥ה 10:יְהוָ֖ה 11:אֶת־ 12:מֹשֶֽׁה׃
+EN: Moses#0 gave the#0 tribute to Eleazar the#1 priest as#0 an offering for the#2 LORD#0, as#1 the#3 LORD#1 had commanded Moses#1.
+g 0 = gave
+g 1 = Moses#0
+g 3 = the#0 tribute
+g 4 = as#0 an offering
+g 5 = for the LORD
+g 6 = to Eleazar
+g 7 = the#1 priest
+g 8 = as#1
+g 9 = had commanded
+g 10 = the#3 LORD
+g 12 = Moses#1
+s 2 11 = The object markers have no English counterpart.
+
+@ 31:42
+HE: וּמִֽמַּחֲצִ֖ית בְּנֵ֣י יִשְׂרָאֵ֑ל אֲשֶׁר֙ חָצָ֣ה מֹשֶׁ֔ה מִן־הָאֲנָשִׁ֖ים הַצֹּבְאִֽים׃
+TOK: 0:וּמִֽמַּחֲצִ֖ית 1:בְּנֵ֣י 2:יִשְׂרָאֵ֑ל 3:אֲשֶׁר֙ 4:חָצָ֣ה 5:מֹשֶׁ֔ה 6:מִן־ 7:הָאֲנָשִׁ֖ים 8:הַצֹּבְאִֽים׃
+EN: From the#0 Israelites’ half, which Moses had#0 set apart from the#1 men who had#1 gone to war,
+g 3 = which
+g 4 = had#0 set apart
+g 5 = Moses
+g 8 = who had gone to war
+g 0 = From + half
+g 1 2 = the#0 Israelites’
+g 6 = from
+g 7 = the#1 men
+
+@ 31:43
+HE: וַתְּהִ֛י מֶחֱצַ֥ת הָעֵדָ֖ה מִן־הַצֹּ֑אן שְׁלֹשׁ־מֵא֥וֹת אֶ֙לֶף֙ וּשְׁלֹשִׁ֣ים אֶ֔לֶף שִׁבְעַ֥ת אֲלָפִ֖ים וַחֲמֵ֥שׁ מֵאֽוֹת׃
+TOK: 0:וַתְּהִ֛י 1:מֶחֱצַ֥ת 2:הָעֵדָ֖ה 3:מִן־ 4:הַצֹּ֑אן 5:שְׁלֹשׁ־ 6:מֵא֥וֹת 7:אֶ֙לֶף֙ 8:וּשְׁלֹשִׁ֣ים 9:אֶ֔לֶף 10:שִׁבְעַ֥ת 11:אֲלָפִ֖ים 12:וַחֲמֵ֥שׁ 13:מֵאֽוֹת׃
+EN: this half belonged to the congregation:  337,500 sheep,
+g 4 = sheep
+g 0 = belonged
+g 1 = half
+g 2 = to the congregation
+g 5 6 7 8 9 10 11 12 13 = 337,500
+s 3 = BSB gives the counted item after its number without a partitive.
+t this = BSB supplies a demonstrative to introduce the count.
+
+@ 31:44
+HE: וּבָקָ֕ר שִׁשָּׁ֥ה וּשְׁלֹשִׁ֖ים אָֽלֶף׃
+TOK: 0:וּבָקָ֕ר 1:שִׁשָּׁ֥ה 2:וּשְׁלֹשִׁ֖ים 3:אָֽלֶף׃
+EN: 36,000 cattle,
+g 0 = cattle
+g 1 2 3 = 36,000
+
+@ 31:45
+HE: וַחֲמֹרִ֕ים שְׁלֹשִׁ֥ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃
+TOK: 0:וַחֲמֹרִ֕ים 1:שְׁלֹשִׁ֥ים 2:אֶ֖לֶף 3:וַחֲמֵ֥שׁ 4:מֵאֽוֹת׃
+EN: 30,500 donkeys,
+g 0 = donkeys
+g 1 2 3 4 = 30,500
+
+@ 31:46
+HE: וְנֶ֣פֶשׁ אָדָ֔ם שִׁשָּׁ֥ה עָשָׂ֖ר אָֽלֶף׃
+TOK: 0:וְנֶ֣פֶשׁ 1:אָדָ֔ם 2:שִׁשָּׁ֥ה 3:עָשָׂ֖ר 4:אָֽלֶף׃
+EN: and 16,000 people.
+g 0 1 = and + people
+g 2 3 4 = 16,000
+
+@ 31:47
+HE: וַיִּקַּ֨ח מֹשֶׁ֜ה מִמַּחֲצִ֣ת בְּנֵֽי־יִשְׂרָאֵ֗ל אֶת־הָֽאָחֻז֙ אֶחָ֣ד מִן־הַחֲמִשִּׁ֔ים מִן־הָאָדָ֖ם וּמִן־הַבְּהֵמָ֑ה וַיִּתֵּ֨ן אֹתָ֜ם לַלְוִיִּ֗ם שֹֽׁמְרֵי֙ מִשְׁמֶ֙רֶת֙ מִשְׁכַּ֣ן יְהוָ֔ה כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וַיִּקַּ֨ח 1:מֹשֶׁ֜ה 2:מִמַּחֲצִ֣ת 3:בְּנֵֽי־ 4:יִשְׂרָאֵ֗ל 5:אֶת־ 6:הָֽאָחֻז֙ 7:אֶחָ֣ד 8:מִן־ 9:הַחֲמִשִּׁ֔ים 10:מִן־ 11:הָאָדָ֖ם 12:וּמִן־ 13:הַבְּהֵמָ֑ה 14:וַיִּתֵּ֨ן 15:אֹתָ֜ם 16:לַלְוִיִּ֗ם 17:שֹֽׁמְרֵי֙ 18:מִשְׁמֶ֙רֶת֙ 19:מִשְׁכַּ֣ן 20:יְהוָ֔ה 21:כַּאֲשֶׁ֛ר 22:צִוָּ֥ה 23:יְהוָ֖ה 24:אֶת־ 25:מֹשֶֽׁה׃
+EN: From the#0 Israelites’ half, Moses took one out of#0 every fifty persons and#0 animals and#1 gave them to the#1 Levites who kept charge of#1 the#2 tabernacle of#2 the#3 LORD#0, as the#4 LORD#1 had commanded him.
+g 1 = Moses
+g 2 = From + half
+g 7 = one
+g 8 = out of
+g 9 = every fifty
+g 11 = persons
+g 12 = and#0
+g 13 = animals
+g 14 = and#1 gave
+g 15 = them
+g 16 = to the Levites
+g 17 = who kept
+g 18 = charge
+g 19 = of#1 the tabernacle
+g 20 = of#2 the LORD
+g 21 = as
+g 22 = had commanded
+g 23 = the#4 LORD
+g 25 = him
+g 0 = took
+g 3 4 = the#0 Israelites’
+s 5 24 = The object markers have no English counterpart.
+s 6 = The source participle describes the one selected, which BSB expresses with the bare quantity.
+s 10 = BSB leaves the second partitive implicit before listing the categories.
+
+@ 31:48
+HE: וַֽיִּקְרְבוּ֙ אֶל־מֹשֶׁ֔ה הַפְּקֻדִ֕ים אֲשֶׁ֖ר לְאַלְפֵ֣י הַצָּבָ֑א שָׂרֵ֥י הָאֲלָפִ֖ים וְשָׂרֵ֥י הַמֵּאֽוֹת׃
+TOK: 0:וַֽיִּקְרְבוּ֙ 1:אֶל־ 2:מֹשֶׁ֔ה 3:הַפְּקֻדִ֕ים 4:אֲשֶׁ֖ר 5:לְאַלְפֵ֣י 6:הַצָּבָ֑א 7:שָׂרֵ֥י 8:הָאֲלָפִ֖ים 9:וְשָׂרֵ֥י 10:הַמֵּאֽוֹת׃
+EN: Then the#0 officers who were over the#1 units of#0 the#2 army—the#3 commanders of#1 thousands and of#2 hundreds—approached Moses
+g 2 = Moses
+g 4 = who
+g 5 = over the units
+g 6 = of#0 the army
+g 7 = the#3 commanders
+g 8 = of#1 thousands
+g 9 = and
+g 10 = of#2 hundreds
+g 0 = Then + approached
+g 3 = the#0 officers
+s 1 = BSB uses “approached” with a direct object.
+t were = BSB supplies the copula in the relative clause.
+
+@ 31:49
+HE: וַיֹּֽאמְרוּ֙ אֶל־מֹשֶׁ֔ה עֲבָדֶ֣יךָ נָֽשְׂא֗וּ אֶת־רֹ֛אשׁ אַנְשֵׁ֥י הַמִּלְחָמָ֖ה אֲשֶׁ֣ר בְּיָדֵ֑נוּ וְלֹא־נִפְקַ֥ד מִמֶּ֖נּוּ אִֽישׁ׃
+TOK: 0:וַיֹּֽאמְרוּ֙ 1:אֶל־ 2:מֹשֶׁ֔ה 3:עֲבָדֶ֣יךָ 4:נָֽשְׂא֗וּ 5:אֶת־ 6:רֹ֛אשׁ 7:אַנְשֵׁ֥י 8:הַמִּלְחָמָ֖ה 9:אֲשֶׁ֣ר 10:בְּיָדֵ֑נוּ 11:וְלֹא־ 12:נִפְקַ֥ד 13:מִמֶּ֖נּוּ 14:אִֽישׁ׃
+EN: and#0 said, “Your servants have counted the soldiers under our command, and#1 not one of us is missing.
+g 0 = and#0 said
+g 3 = Your servants
+g 10 = under our command
+g 11 = and#1 not
+g 12 = is missing
+g 13 = of us
+g 14 = one
+g 4 6 = have counted
+g 7 8 = the soldiers
+s 1 2 = BSB does not repeat the addressee named immediately before.
+s 5 = The object marker has no English counterpart.
+s 9 = BSB uses a phrase without a separately expressed relative marker.
+
+@ 31:50
+HE: וַנַּקְרֵ֞ב אֶת־קָרְבַּ֣ן יְהוָ֗ה אִישׁ֩ אֲשֶׁ֨ר מָצָ֤א כְלִֽי־זָהָב֙ אֶצְעָדָ֣ה וְצָמִ֔יד טַבַּ֖עַת עָגִ֣יל וְכוּמָ֑ז לְכַפֵּ֥ר עַל־נַפְשֹׁתֵ֖ינוּ לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וַנַּקְרֵ֞ב 1:אֶת־ 2:קָרְבַּ֣ן 3:יְהוָ֗ה 4:אִישׁ֩ 5:אֲשֶׁ֨ר 6:מָצָ֤א 7:כְלִֽי־ 8:זָהָב֙ 9:אֶצְעָדָ֣ה 10:וְצָמִ֔יד 11:טַבַּ֖עַת 12:עָגִ֣יל 13:וְכוּמָ֑ז 14:לְכַפֵּ֥ר 15:עַל־ 16:נַפְשֹׁתֵ֖ינוּ 17:לִפְנֵ֥י 18:יְהוָֽה׃
+EN: So we have brought to#0 the#0 LORD#0 an offering of the#1 gold articles each man acquired—armlets, bracelets, rings, earrings, and necklaces—to#1 make atonement for ourselves before the#2 LORD#1.”
+g 0 = So we have brought
+g 2 = an offering
+g 3 = to#0 the LORD
+g 4 = each man
+g 6 = acquired
+g 9 = armlets
+g 10 = bracelets
+g 11 = rings
+g 12 = earrings
+g 13 = and necklaces
+g 14 = to#1 make atonement
+g 15 = for
+g 16 = ourselves
+g 17 = before
+g 18 = the#2 LORD
+g 7 = of the + articles
+g 8 = gold
+s 1 = The object marker has no English counterpart.
+s 5 = BSB leaves the relative marker implicit before “each man acquired.”
+
+@ 31:51
+HE: וַיִּקַּ֨ח מֹשֶׁ֜ה וְאֶלְעָזָ֧ר הַכֹּהֵ֛ן אֶת־הַזָּהָ֖ב מֵֽאִתָּ֑ם כֹּ֖ל כְּלִ֥י מַעֲשֶֽׂה׃
+TOK: 0:וַיִּקַּ֨ח 1:מֹשֶׁ֜ה 2:וְאֶלְעָזָ֧ר 3:הַכֹּהֵ֛ן 4:אֶת־ 5:הַזָּהָ֖ב 6:מֵֽאִתָּ֑ם 7:כֹּ֖ל 8:כְּלִ֥י 9:מַעֲשֶֽׂה׃
+EN: So Moses and Eleazar the#0 priest received from them all the#1 articles made out of gold.
+g 2 = and Eleazar
+g 3 = the#0 priest
+g 5 = out of gold
+g 6 = from them
+g 7 = all
+g 8 = the#1 articles
+g 9 = made
+g 0 = So + received
+g 1 = Moses
+s 4 = The object marker has no English counterpart.
+
+@ 31:52
+HE: וַיְהִ֣י׀ כָּל־זְהַ֣ב הַתְּרוּמָ֗ה אֲשֶׁ֤ר הֵרִ֙ימוּ֙ לַֽיהוָ֔ה שִׁשָּׁ֨ה עָשָׂ֥ר אֶ֛לֶף שְׁבַע־מֵא֥וֹת וַחֲמִשִּׁ֖ים שָׁ֑קֶל מֵאֵת֙ שָׂרֵ֣י הָֽאֲלָפִ֔ים וּמֵאֵ֖ת שָׂרֵ֥י הַמֵּאֽוֹת׃
+TOK: 0:וַיְהִ֣י׀ 1:כָּל־ 2:זְהַ֣ב 3:הַתְּרוּמָ֗ה 4:אֲשֶׁ֤ר 5:הֵרִ֙ימוּ֙ 6:לַֽיהוָ֔ה 7:שִׁשָּׁ֨ה 8:עָשָׂ֥ר 9:אֶ֛לֶף 10:שְׁבַע־ 11:מֵא֥וֹת 12:וַחֲמִשִּׁ֖ים 13:שָׁ֑קֶל 14:מֵאֵת֙ 15:שָׂרֵ֣י 16:הָֽאֲלָפִ֔ים 17:וּמֵאֵ֖ת 18:שָׂרֵ֥י 19:הַמֵּאֽוֹת׃
+EN: All the#0 gold that the#1 commanders of#0 thousands and of#1 hundreds presented as an offering to the#2 LORD weighed 16,750 shekels.
+g 1 = All
+g 2 = the#0 gold
+g 3 = as an offering
+g 5 = presented
+g 6 = to the LORD
+g 13 = shekels
+g 16 = of#0 thousands
+g 0 = weighed
+g 4 = that
+g 7 8 9 10 11 12 = 16,750
+g 15 = the#1 commanders
+g 17 = and
+g 19 = of#1 hundreds
+s 14 = BSB makes the commanders subjects instead of sources.
+s 18 = BSB shares the first “commanders” with the second group.
+
+@ 31:53
+HE: אַנְשֵׁי֙ הַצָּבָ֔א בָּזְז֖וּ אִ֥ישׁ לֽוֹ׃
+TOK: 0:אַנְשֵׁי֙ 1:הַצָּבָ֔א 2:בָּזְז֖וּ 3:אִ֥ישׁ 4:לֽוֹ׃
+EN: Each of the soldiers had taken plunder for himself.
+g 2 = had taken plunder
+g 4 = for himself
+g 0 1 = of the soldiers
+g 3 = Each
+
+@ 31:54
+HE: וַיִּקַּ֨ח מֹשֶׁ֜ה וְאֶלְעָזָ֤ר הַכֹּהֵן֙ אֶת־הַזָּהָ֔ב מֵאֵ֛ת שָׂרֵ֥י הָאֲלָפִ֖ים וְהַמֵּא֑וֹת וַיָּבִ֤אוּ אֹתוֹ֙ אֶל־אֹ֣הֶל מוֹעֵ֔ד זִכָּר֥וֹן לִבְנֵֽי־יִשְׂרָאֵ֖ל לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וַיִּקַּ֨ח 1:מֹשֶׁ֜ה 2:וְאֶלְעָזָ֤ר 3:הַכֹּהֵן֙ 4:אֶת־ 5:הַזָּהָ֔ב 6:מֵאֵ֛ת 7:שָׂרֵ֥י 8:הָאֲלָפִ֖ים 9:וְהַמֵּא֑וֹת 10:וַיָּבִ֤אוּ 11:אֹתוֹ֙ 12:אֶל־ 13:אֹ֣הֶל 14:מוֹעֵ֔ד 15:זִכָּר֥וֹן 16:לִבְנֵֽי־ 17:יִשְׂרָאֵ֖ל 18:לִפְנֵ֥י 19:יְהוָֽה׃
+EN: And Moses and#0 Eleazar the#0 priest received the#1 gold from the#2 commanders of#0 thousands and#1 of#1 hundreds and#2 brought it into the#3 Tent of#2 Meeting as a memorial for the#4 Israelites before the#5 LORD.
+g 2 = and#0 Eleazar
+g 3 = the#0 priest
+g 5 = the#1 gold
+g 8 = of#0 thousands
+g 9 = and#1 of hundreds
+g 10 = and#2 brought
+g 13 = the#3 Tent
+g 14 = of#2 Meeting
+g 15 = as a memorial
+g 18 = before
+g 19 = the#5 LORD
+g 0 = And + received
+g 1 = Moses
+g 6 = from
+g 7 = the#2 commanders
+g 11 = it
+g 12 = into
+g 16 17 = for the Israelites
+s 4 = The object marker has no English counterpart.
