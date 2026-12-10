@@ -5,7 +5,7 @@ All 16 verses checked against the draft from Berean's table. 143 of the 182 draf
 ## Changed from the draft
 
 - 12:1–6 restores clause connectives, question auxiliaries, and the pronominal pieces of “both of them.” In 12:6 “I … will reveal Myself” renders the first-person verb, with “the LORD” remaining on the separately written name.
-- 12:7–12 separates copulas and implied subjects from written adjectives, the relative particle from supplied English, and Moses' plea's modal and result words according to rules 26 and 51.
+- 12:7–12 separates copulas and implied subjects from written adjectives, the relative particle from supplied English, and the modal and result words in Aaron's plea according to rules 26 and 51.
 - 12:14–15 puts the two duration prepositions with their “days” and keeps the English negative's auxiliary with the verb in 12:15.
 
 ## Non-obvious decisions
