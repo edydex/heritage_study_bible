@@ -3,9 +3,11 @@ import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
 import {
   normalizeRegistrationSettings, normalizeSubmission, paymentDetails, publicForm, registrationAvailability, registrationsCsv,
-  RegistrationError, validateRegistrationField, type RegistrationSettings,
+  RegistrationError, settingsInLanguage, validateRegistrationField, type RegistrationSettings,
 } from '../src/lib/eventRegistration'
+import { localizedForm } from '../packages/calendar-ui/registrationLogic.js'
 import { registrationEmailContent } from '../src/lib/eventRegistrationEmail'
+import { editLiveField, followLiveField, startLiveField } from '../src/lib/liveField'
 import { migrations } from '../src/migrations'
 
 const base = {
@@ -408,4 +410,68 @@ test('section rules and prices by answer: Stay for guests, Payment for the churc
   assert.ok(late)
   assert.throws(() => normalizeRegistrationSettings({ ...raw, sections: [...raw.sections, { id: 'extra', kind: 'custom', title: 'Later' }],
     questions: [...raw.questions, { id: 'late', section: 'extra', label: 'Late', type: 'choice', options: ['A'] }], priceBy: { question: 'late', prices: [] } }), /before the Payment section/)
+})
+
+test('the builder keeps what was just typed while Payload catches up, and takes a value it did not send', () => {
+  let live = startLiveField('Thank you')
+  live = editLiveField(live, 'Thank you!')
+  live = editLiveField(live, 'Thank you!!')
+  assert.equal(followLiveField(live, 'Thank you'), live, 'nothing new from Payload')
+  const caughtUp = followLiveField(live, 'Thank you!')
+  assert.equal(caughtUp.value, 'Thank you!!', 'an older value it sent does not undo the newer typing')
+  assert.deepEqual(caughtUp.sent, ['Thank you!!'])
+  assert.deepEqual(followLiveField(caughtUp, 'Thank you!!'), { value: 'Thank you!!', seen: 'Thank you!!', sent: [] })
+  assert.deepEqual(followLiveField(caughtUp, 'Saved elsewhere'), { value: 'Saved elsewhere', seen: 'Saved elsewhere', sent: [] })
+  const form = { questions: [] }
+  const echo = followLiveField(editLiveField(startLiveField<object | null>(null), form), form)
+  assert.equal(echo.value, form)
+  assert.notEqual(followLiveField(echo, { questions: [] }).value, form, 'an equal-looking copy from the server is still taken')
+})
+
+test('the form in another language: the organizer’s translations where written, answers kept as written', () => {
+  const settings = normalizeRegistrationSettings({
+    enabled: true, priceCents: 1000, paymentInstructions: 'Pay at the door', confirmationMessage: 'See you there!',
+    translations: { ru: { confirmationMessage: 'До встречи!', paymentInstructions: '' }, de: { confirmationMessage: 'Bis bald' } },
+    sections: [{ id: 'about', kind: 'about', title: '' }, { id: 'stay', kind: 'stay', title: 'Lodging', translations: { ru: { title: 'Жильё' } },
+      showIf: { question: 'church', answers: ['Visiting'] } }, { id: 'payment', kind: 'payment', title: '' }],
+    questions: [
+      { id: 'church', section: 'about', label: 'Are you from our church?', type: 'choice', required: true, options: ['Regular', 'Visiting'],
+        translations: { ru: { label: 'Вы из нашей церкви?', options: { Regular: 'Постоянно', Visiting: 'В гостях', Gone: 'Нет такого' } } } },
+      { id: 'room', section: 'stay', label: 'Will you need lodging?', type: 'choice', options: ['Yes', 'No'], help: 'We have beds.',
+        translations: { ru: { label: '', help: '  ', options: { Yes: 'Да' } }, en: { label: 'Ignored: the form is in English' } } },
+      { id: 'note', section: 'stay', label: 'Anything else?', type: 'text', translations: 'not an object' },
+    ],
+  })!
+  assert.equal(settings.language, 'en')
+  assert.deepEqual(settings.translations, { ru: { confirmationMessage: 'До встречи!' } }, 'blank text and unknown languages are dropped')
+  assert.deepEqual(settings.sections[1].translations, { ru: { title: 'Жильё' } })
+  assert.deepEqual(settings.questions[0].translations, { ru: { label: 'Вы из нашей церкви?', options: { Regular: 'Постоянно', Visiting: 'В гостях' } } },
+    'answers the question no longer has are dropped')
+  assert.deepEqual(settings.questions[1].translations, { ru: { options: { Yes: 'Да' } }, en: { label: 'Ignored: the form is in English' } })
+  assert.equal('translations' in settings.questions[2], false, 'a question without translations stays as it was')
+  assert.throws(() => normalizeRegistrationSettings({ ...settings, questions: [{ ...settings.questions[0], translations: { ru: { label: 'x'.repeat(201) } } }] }), /text \(ru\)/)
+
+  const form = publicForm(settings)
+  assert.equal(form.language, 'en')
+  const russian = localizedForm(form, 'ru') as typeof form & { questions: Array<{ optionLabels?: Record<string, string> }> }
+  assert.equal(russian.sections[1].title, 'Жильё')
+  assert.equal(russian.questions[0].label, 'Вы из нашей церкви?')
+  assert.deepEqual(russian.questions[0].options, ['Regular', 'Visiting'], 'answers keep their values, so rules and prices still work')
+  assert.deepEqual(russian.questions[0].optionLabels, { Regular: 'Постоянно', Visiting: 'В гостях' })
+  assert.equal(russian.questions[1].label, 'Will you need lodging?', 'a blank translation shows the text as written')
+  assert.equal(russian.questions[1].help, 'We have beds.')
+  assert.deepEqual(russian.questions[1].optionLabels, { Yes: 'Да', No: 'No' })
+  assert.equal(localizedForm(form, 'en'), form, 'the form’s own language is the form as written')
+
+  assert.equal(settingsInLanguage(settings, 'ru-RU').confirmationMessage, 'До встречи!')
+  assert.equal(settingsInLanguage(settings, 'ru').paymentInstructions, 'Pay at the door')
+  assert.equal(settingsInLanguage(settings, 'en').confirmationMessage, 'See you there!')
+  assert.equal(settingsInLanguage(settings, null).confirmationMessage, 'See you there!')
+  assert.equal(paymentDetails(settingsInLanguage(settings, 'ru'), 1, 'R-1')?.instructions, 'Pay at the door')
+  // A form written in Russian: English is the translation.
+  const written = normalizeRegistrationSettings({ ...settings, language: 'ru', translations: { en: { confirmationMessage: 'See you!' } } })!
+  assert.equal(written.language, 'ru')
+  assert.equal(settingsInLanguage(written, 'ru').confirmationMessage, 'See you there!')
+  assert.equal(settingsInLanguage(written, 'en').confirmationMessage, 'See you!')
+  assert.equal(normalizeRegistrationSettings({ ...settings, language: 'fr' })!.language, 'en')
 })
