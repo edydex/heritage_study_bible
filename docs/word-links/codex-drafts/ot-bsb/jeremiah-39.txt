@@ -1,0 +1,392 @@
+# Old Testament BSB review: Jeremiah 39
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 39:1
+HE: בַּשָּׁנָ֣ה הַ֠תְּשִׁעִית לְצִדְקִיָּ֨הוּ מֶלֶךְ־יְהוּדָ֜ה בַּחֹ֣דֶשׁ הָעֲשִׂרִ֗י בָּ֠א נְבוּכַדְרֶאצַּ֨ר מֶֽלֶךְ־בָּבֶ֤ל וְכָל־חֵילוֹ֙ אֶל־יְר֣וּשָׁלִַ֔ם וַיָּצֻ֖רוּ עָלֶֽיהָ׃
+TOK: 0:בַּשָּׁנָ֣ה 1:הַ֠תְּשִׁעִית 2:לְצִדְקִיָּ֨הוּ 3:מֶלֶךְ־ 4:יְהוּדָ֜ה 5:בַּחֹ֣דֶשׁ 6:הָעֲשִׂרִ֗י 7:בָּ֠א 8:נְבוּכַדְרֶאצַּ֨ר 9:מֶֽלֶךְ־ 10:בָּבֶ֤ל 11:וְכָל־ 12:חֵילוֹ֙ 13:אֶל־ 14:יְר֣וּשָׁלִַ֔ם 15:וַיָּצֻ֖רוּ 16:עָלֶֽיהָ׃
+EN: In the#0 ninth year of#0 Zedekiah king#0 of#1 Judah, in the#1 tenth month, Nebuchadnezzar king#1 of#2 Babylon marched against Jerusalem with his entire army and laid siege to the#2 city.
+g 0 = In + year
+g 1 = the#0 ninth
+g 2 = of#0 Zedekiah
+g 3 = king#0
+g 4 = of#1 Judah
+g 5 = in + month
+g 6 = the#1 tenth
+g 7 = marched
+g 8 = Nebuchadnezzar
+g 9 = king#1
+g 10 = of#2 Babylon
+g 11 = with + entire
+g 12 = his + army
+g 13 = against
+g 14 = Jerusalem
+g 15 = and laid siege
+g 16 = to the city
+
+@ 39:2
+HE: בְּעַשְׁתֵּֽי־עֶשְׂרֵ֤ה שָׁנָה֙ לְצִדְקִיָּ֔הוּ בַּחֹ֥דֶשׁ הָרְבִיעִ֖י בְּתִשְׁעָ֣ה לַחֹ֑דֶשׁ הָבְקְעָ֖ה הָעִֽיר׃
+TOK: 0:בְּעַשְׁתֵּֽי־ 1:עֶשְׂרֵ֤ה 2:שָׁנָה֙ 3:לְצִדְקִיָּ֔הוּ 4:בַּחֹ֥דֶשׁ 5:הָרְבִיעִ֖י 6:בְּתִשְׁעָ֣ה 7:לַחֹ֑דֶשׁ 8:הָבְקְעָ֖ה 9:הָעִֽיר׃
+EN: And on the#0 ninth day of#0 the#1 fourth month of#1 Zedekiah’s eleventh year, the#2 city was breached.
+g 0 1 = eleventh
+g 2 = year
+g 3 = of#1 Zedekiah’s
+g 8 = was breached
+g 9 = the#2 city
+g 4 = of#0 + month
+g 5 = the#1 fourth
+g 6 = on the ninth
+s 7 = repeated month expression implicit in the day-of-month formula
+t And = supplied English transition
+t day = supplied unit of the ordinal
+
+@ 39:3
+HE: וַיָּבֹ֗אוּ כֹּ֚ל שָׂרֵ֣י מֶֽלֶךְ־בָּבֶ֔ל וַיֵּשְׁב֖וּ בְּשַׁ֣עַר הַתָּ֑וֶךְ נֵרְגַ֣ל שַׂר־אֶ֠צֶר סַֽמְגַּר־נְב֞וּ שַׂר־סְכִ֣ים רַב־סָרִ֗יס נֵרְגַ֤ל שַׂר־אֶ֙צֶר֙ רַב־מָ֔ג וְכָל־שְׁאֵרִ֔ית שָׂרֵ֖י מֶ֥לֶךְ בָּבֶֽל׃
+TOK: 0:וַיָּבֹ֗אוּ 1:כֹּ֚ל 2:שָׂרֵ֣י 3:מֶֽלֶךְ־ 4:בָּבֶ֔ל 5:וַיֵּשְׁב֖וּ 6:בְּשַׁ֣עַר 7:הַתָּ֑וֶךְ 8:נֵרְגַ֣ל 9:שַׂר־ 10:אֶ֠צֶר 11:סַֽמְגַּר־ 12:נְב֞וּ 13:שַׂר־ 14:סְכִ֣ים 15:רַב־ 16:סָרִ֗יס 17:נֵרְגַ֤ל 18:שַׂר־ 19:אֶ֙צֶר֙ 20:רַב־ 21:מָ֔ג 22:וְכָל־ 23:שְׁאֵרִ֔ית 24:שָׂרֵ֖י 25:מֶ֥לֶךְ 26:בָּבֶֽל׃
+EN: Then all#0 the#0 officials#0 of#0 the#1 king#0 of#1 Babylon#0 entered and#0 sat in the#2 Middle Gate: Nergal#0-sharezer#0 of#2 Samgar, Nebo-sarsekim the#3 Rabsaris, Nergal#1-sharezer#1 the#4 Rabmag, and#1 all#1 the#5 rest of#3 the#6 officials#1 of#4 the#7 king#1 of#5 Babylon#1.
+g 0 = Then + entered
+g 1 = all#0
+g 2 = the#0 officials
+g 3 = of#0 the king
+g 4 = of#1 Babylon
+g 5 = and#0 sat
+g 6 = in + Gate
+g 7 = the#2 Middle
+g 15 16 = the#3 Rabsaris
+g 20 21 = the#4 Rabmag
+g 22 = and#1 all
+g 23 = the#5 rest
+g 24 = of#3 the officials
+g 25 = of#4 the king
+g 26 = of#5 Babylon
+g 8 9 10 = Nergal#0-sharezer
+g 17 18 19 = Nergal#1-sharezer
+s 11 12 13 14 = jer-39-3: the BSB uses the registered alternate division of two names
+t of#2 Samgar, Nebo-sarsekim = jer-39-3: alternate division of the preceding place and following name
+
+@ 39:4
+HE: וַיְהִ֡י כַּאֲשֶׁ֣ר רָ֠אָם צִדְקִיָּ֨הוּ מֶֽלֶךְ־יְהוּדָ֜ה וְכֹ֣ל׀ אַנְשֵׁ֣י הַמִּלְחָמָ֗ה וַֽ֠יִּבְרְחוּ וַיֵּצְא֨וּ לַ֤יְלָה מִן־הָעִיר֙ דֶּ֚רֶךְ גַּ֣ן הַמֶּ֔לֶךְ בְּשַׁ֖עַר בֵּ֣ין הַחֹמֹתָ֑יִם וַיֵּצֵ֖א דֶּ֥רֶךְ הָעֲרָבָֽה׃
+TOK: 0:וַיְהִ֡י 1:כַּאֲשֶׁ֣ר 2:רָ֠אָם 3:צִדְקִיָּ֨הוּ 4:מֶֽלֶךְ־ 5:יְהוּדָ֜ה 6:וְכֹ֣ל׀ 7:אַנְשֵׁ֣י 8:הַמִּלְחָמָ֗ה 9:וַֽ֠יִּבְרְחוּ 10:וַיֵּצְא֨וּ 11:לַ֤יְלָה 12:מִן־ 13:הָעִיר֙ 14:דֶּ֚רֶךְ 15:גַּ֣ן 16:הַמֶּ֔לֶךְ 17:בְּשַׁ֖עַר 18:בֵּ֣ין 19:הַחֹמֹתָ֑יִם 20:וַיֵּצֵ֖א 21:דֶּ֥רֶךְ 22:הָעֲרָבָֽה׃
+EN: When Zedekiah king of#0 Judah and#0 all the#0 soldiers saw them, they#0 fled. They left the#1 city at night by way of#1 the#2 king’s garden, through the#3 gate between the#4 two walls, and#1 they#1 went out along the#5 route to the#6 Arabah.
+g 1 = When
+g 2 = saw them
+g 3 = Zedekiah
+g 4 = king
+g 5 = of#0 Judah
+g 6 = and#0 all
+g 9 = they#0 fled
+g 11 = at night
+g 13 = the#1 city
+g 14 = by way
+g 15 = garden
+g 16 = of#1 the king’s
+g 17 = through the gate
+g 18 = between
+g 19 = the#4 two walls
+g 20 = and#1 they went out
+g 7 8 = the#0 soldiers
+g 10 = They left
+s 12 = exit preposition implicit after left
+g 21 = along the route
+g 22 = to the Arabah
+s 0 = narrative introduction implicit in the English time clause
+
+@ 39:5
+HE: וַיִּרְדְּפ֨וּ חֵיל־כַּשְׂדִּ֜ים אַחֲרֵיהֶ֗ם וַיַּשִּׂ֣גוּ אֶת־צִדְקִיָּהוּ֮ בְּעַֽרְב֣וֹת יְרֵחוֹ֒ וַיִּקְח֣וּ אֹת֗וֹ וַֽ֠יַּעֲלֻהוּ אֶל־נְבוּכַדְרֶאצַּ֧ר מֶֽלֶךְ־בָּבֶ֛ל רִבְלָ֖תָה בְּאֶ֣רֶץ חֲמָ֑ת וַיְדַבֵּ֥ר אִתּ֖וֹ מִשְׁפָּטִֽים׃
+TOK: 0:וַיִּרְדְּפ֨וּ 1:חֵיל־ 2:כַּשְׂדִּ֜ים 3:אַחֲרֵיהֶ֗ם 4:וַיַּשִּׂ֣גוּ 5:אֶת־ 6:צִדְקִיָּהוּ֮ 7:בְּעַֽרְב֣וֹת 8:יְרֵחוֹ֒ 9:וַיִּקְח֣וּ 10:אֹת֗וֹ 11:וַֽ֠יַּעֲלֻהוּ 12:אֶל־ 13:נְבוּכַדְרֶאצַּ֧ר 14:מֶֽלֶךְ־ 15:בָּבֶ֛ל 16:רִבְלָ֖תָה 17:בְּאֶ֣רֶץ 18:חֲמָ֑ת 19:וַיְדַבֵּ֥ר 20:אִתּ֖וֹ 21:מִשְׁפָּטִֽים׃
+EN: But the#0 army of#0 the#1 Chaldeans pursued them and#0 overtook Zedekiah in#0 the#2 plains of#1 Jericho. They seized him#0 and#1 brought him#1 up to Nebuchadnezzar king of#2 Babylon at Riblah in#1 the#3 land of#3 Hamath, where he pronounced judgment on him#2.
+g 0 = But + pursued
+g 1 = the#0 army
+g 2 = of#0 the Chaldeans
+g 3 = them
+g 4 = and#0 overtook
+g 6 = Zedekiah
+g 7 = in#0 the plains
+g 8 = of#1 Jericho
+g 9 = They seized
+g 10 = him#0
+g 11 = and#1 brought him up
+g 12 = to
+g 13 = Nebuchadnezzar
+g 14 = king
+g 15 = of#2 Babylon
+g 16 = at Riblah
+g 17 = in#1 the land
+g 18 = of#3 Hamath
+g 20 = on him
+g 21 = judgment
+g 19 = he pronounced
+s 5 = unrendered direct-object marker
+t where = supplied relative location
+
+@ 39:6
+HE: וַיִּשְׁחַט֩ מֶ֨לֶךְ בָּבֶ֜ל אֶת־בְּנֵ֧י צִדְקִיָּ֛הוּ בְּרִבְלָ֖ה לְעֵינָ֑יו וְאֵת֙ כָּל־חֹרֵ֣י יְהוּדָ֔ה שָׁחַ֖ט מֶ֥לֶךְ בָּבֶֽל׃
+TOK: 0:וַיִּשְׁחַט֩ 1:מֶ֨לֶךְ 2:בָּבֶ֜ל 3:אֶת־ 4:בְּנֵ֧י 5:צִדְקִיָּ֛הוּ 6:בְּרִבְלָ֖ה 7:לְעֵינָ֑יו 8:וְאֵת֙ 9:כָּל־ 10:חֹרֵ֣י 11:יְהוּדָ֔ה 12:שָׁחַ֖ט 13:מֶ֥לֶךְ 14:בָּבֶֽל׃
+EN: There at Riblah the#0 king of#0 Babylon slaughtered the#1 sons of#1 Zedekiah before his eyes, and he also killed all the#2 nobles of#2 Judah.
+g 0 = slaughtered
+g 1 = the#0 king
+g 2 = of#0 Babylon
+g 4 = the#1 sons
+g 5 = of#1 Zedekiah
+g 7 = before his eyes
+g 9 = all
+g 10 = the#2 nobles
+g 11 = of#2 Judah
+g 6 = at Riblah
+g 8 = and
+g 12 = also killed
+g 13 = he
+s 3 = unrendered direct-object marker
+s 14 = title of Babylon’s king repeated in Hebrew and implicit in English he
+t There = supplied localization of the preceding place
+
+@ 39:7
+HE: וְאֶת־עֵינֵ֥י צִדְקִיָּ֖הוּ עִוֵּ֑ר וַיַּאַסְרֵ֙הוּ֙ בַּֽנְחֻשְׁתַּ֔יִם לָבִ֥יא אֹת֖וֹ בָּבֶֽלָה׃
+TOK: 0:וְאֶת־ 1:עֵינֵ֥י 2:צִדְקִיָּ֖הוּ 3:עִוֵּ֑ר 4:וַיַּאַסְרֵ֙הוּ֙ 5:בַּֽנְחֻשְׁתַּ֔יִם 6:לָבִ֥יא 7:אֹת֖וֹ 8:בָּבֶֽלָה׃
+EN: Then he put out Zedekiah’s eyes and bound him#0 with bronze chains to#0 take him#1 to#1 Babylon.
+g 1 = eyes
+g 2 = Zedekiah’s
+g 4 = and bound him
+g 5 = with bronze chains
+g 6 = to#0 take
+g 7 = him#1
+g 8 = to#1 Babylon
+g 0 = Then
+g 3 = he put out
+
+@ 39:8
+HE: וְאֶת־בֵּ֤ית הַמֶּ֙לֶךְ֙ וְאֶת־בֵּ֣ית הָעָ֔ם שָׂרְפ֥וּ הַכַּשְׂדִּ֖ים בָּאֵ֑שׁ וְאֶת־חֹמ֥וֹת יְרוּשָׁלִַ֖ם נָתָֽצוּ׃
+TOK: 0:וְאֶת־ 1:בֵּ֤ית 2:הַמֶּ֙לֶךְ֙ 3:וְאֶת־ 4:בֵּ֣ית 5:הָעָ֔ם 6:שָׂרְפ֥וּ 7:הַכַּשְׂדִּ֖ים 8:בָּאֵ֑שׁ 9:וְאֶת־ 10:חֹמ֥וֹת 11:יְרוּשָׁלִַ֖ם 12:נָתָֽצוּ׃
+EN: The Chaldeans set fire to#0 the#0 palace of#0 the#1 king and#0 to#1 the#2 houses of#1 the#3 people, and#1 they broke down the#4 walls of#2 Jerusalem.
+g 1 = the#0 palace
+g 2 = of#0 the king
+g 3 = and#0
+g 5 = of#1 the people
+g 7 = The Chaldeans
+g 9 = and#1
+g 10 = the#4 walls
+g 11 = of#2 Jerusalem
+g 12 = they broke down
+g 4 = the#2 houses
+g 6 = set + to#0
+g 8 = fire
+s 0 = unrendered direct-object marker
+t to#1 = English repeats the preposition with the second object
+
+@ 39:9
+HE: וְאֵת֩ יֶ֨תֶר הָעָ֜ם הַנִּשְׁאָרִ֣ים בָּעִ֗יר וְאֶת־הַנֹּֽפְלִים֙ אֲשֶׁ֣ר נָפְל֣וּ עָלָ֔יו וְאֵ֛ת יֶ֥תֶר הָעָ֖ם הַנִּשְׁאָרִ֑ים הֶגְלָ֛ה נְבֽוּזַר־אֲדָ֥ן רַב־טַבָּחִ֖ים בָּבֶֽל׃
+TOK: 0:וְאֵת֩ 1:יֶ֨תֶר 2:הָעָ֜ם 3:הַנִּשְׁאָרִ֣ים 4:בָּעִ֗יר 5:וְאֶת־ 6:הַנֹּֽפְלִים֙ 7:אֲשֶׁ֣ר 8:נָפְל֣וּ 9:עָלָ֔יו 10:וְאֵ֛ת 11:יֶ֥תֶר 12:הָעָ֖ם 13:הַנִּשְׁאָרִ֑ים 14:הֶגְלָ֛ה 15:נְבֽוּזַר־ 16:אֲדָ֥ן 17:רַב־ 18:טַבָּחִ֖ים 19:בָּבֶֽל׃
+EN: Then Nebuzaradan captain of#0 the#0 guard carried away to#0 Babylon the#1 remnant of#1 the#2 people who#0 had#0 remained in the#3 city, along with the#4 deserters who#1 had#1 defected to#1 him.
+g 0 = Then
+g 1 = the#1 remnant
+g 2 = of#1 the people
+g 3 = who#0 had remained
+g 4 = in the city
+g 5 = along with
+g 6 = the#4 deserters
+g 7 = who#1
+g 8 = had#1 defected
+g 15 16 = Nebuzaradan
+g 17 = captain
+g 18 = of#0 the guard
+g 9 = to#1 him
+g 14 = carried away
+g 19 = to#0 Babylon
+s 10 11 12 13 = remaining-people phrase is repeated in Hebrew and stated once in English
+
+@ 39:10
+HE: וּמִן־הָעָ֣ם הַדַּלִּ֗ים אֲשֶׁ֤ר אֵין־לָהֶם֙ מְא֔וּמָה הִשְׁאִ֛יר נְבוּזַרְאֲדָ֥ן רַב־טַבָּחִ֖ים בְּאֶ֣רֶץ יְהוּדָ֑ה וַיִּתֵּ֥ן לָהֶ֛ם כְּרָמִ֥ים וִֽיגֵבִ֖ים בַּיּ֥וֹם הַהֽוּא׃
+TOK: 0:וּמִן־ 1:הָעָ֣ם 2:הַדַּלִּ֗ים 3:אֲשֶׁ֤ר 4:אֵין־ 5:לָהֶם֙ 6:מְא֔וּמָה 7:הִשְׁאִ֛יר 8:נְבוּזַרְאֲדָ֥ן 9:רַב־ 10:טַבָּחִ֖ים 11:בְּאֶ֣רֶץ 12:יְהוּדָ֑ה 13:וַיִּתֵּ֥ן 14:לָהֶ֛ם 15:כְּרָמִ֥ים 16:וִֽיגֵבִ֖ים 17:בַּיּ֥וֹם 18:הַהֽוּא׃
+EN: But Nebuzaradan left behind in the#0 land of#0 Judah some of#1 the#1 poor people who had no property, and#0 at that time he gave them vineyards and#1 fields.
+g 0 = But + some of
+g 1 = people
+g 2 = the#1 poor
+g 3 = who
+g 7 = left behind
+g 8 = Nebuzaradan
+g 11 = in the land
+g 12 = of#0 Judah
+g 14 = them
+g 15 = vineyards
+g 16 = and#1 fields
+g 17 = at + time
+g 4 = no
+g 5 = had
+g 6 = property
+g 13 = and#0 + he gave
+g 18 = that
+s 9 10 = title implicit in the named captain
+
+@ 39:11
+HE: וַיְצַ֛ו נְבוּכַדְרֶאצַּ֥ר מֶֽלֶךְ־בָּבֶ֖ל עַֽל־יִרְמְיָ֑הוּ בְּיַ֛ד נְבוּזַרְאֲדָ֥ן רַב־טַבָּחִ֖ים לֵאמֹֽר׃
+TOK: 0:וַיְצַ֛ו 1:נְבוּכַדְרֶאצַּ֥ר 2:מֶֽלֶךְ־ 3:בָּבֶ֖ל 4:עַֽל־ 5:יִרְמְיָ֑הוּ 6:בְּיַ֛ד 7:נְבוּזַרְאֲדָ֥ן 8:רַב־ 9:טַבָּחִ֖ים 10:לֵאמֹֽר׃
+EN: Now Nebuchadnezzar king of#0 Babylon had given orders about Jeremiah through Nebuzaradan captain of#1 the guard, saying,
+g 0 = Now + had given orders
+g 1 = Nebuchadnezzar
+g 2 = king
+g 3 = of#0 Babylon
+g 4 = about
+g 5 = Jeremiah
+g 6 = through
+g 7 = Nebuzaradan
+g 8 = captain
+g 9 = of#1 the guard
+g 10 = saying
+
+@ 39:12
+HE: קָחֶ֗נּוּ וְעֵינֶ֙יךָ֙ שִׂ֣ים עָלָ֔יו וְאַל־תַּ֥עַשׂ ל֖וֹ מְא֣וּמָה רָּ֑ע כִּ֗י אם כַּֽאֲשֶׁר֙ יְדַבֵּ֣ר אֵלֶ֔יךָ כֵּ֖ן עֲשֵׂ֥ה עִמּֽוֹ׃
+TOK: 0:קָחֶ֗נּוּ 1:וְעֵינֶ֙יךָ֙ 2:שִׂ֣ים 3:עָלָ֔יו 4:וְאַל־ 5:תַּ֥עַשׂ 6:ל֖וֹ 7:מְא֣וּמָה 8:רָּ֑ע 9:כִּ֗י 10:אם 11:כַּֽאֲשֶׁר֙ 12:יְדַבֵּ֣ר 13:אֵלֶ֔יךָ 14:כֵּ֖ן 15:עֲשֵׂ֥ה 16:עִמּֽוֹ׃
+EN: “Take him#0, look after him#1, and do#0 not let any harm come to him#2; do#1 for him#3 whatever he says.”
+g 0 = Take him
+g 3 = him#1
+g 6 = to him
+g 8 = harm
+g 12 = he says
+g 16 = for him
+g 1 2 = look after
+g 4 = and + not
+g 5 = do#0 + let + come
+g 7 = any
+g 11 = whatever
+g 15 = do#1
+s 9 10 = alternative force expressed by the juxtaposed command
+s 13 = addressee of saying contextually implicit
+s 14 = comparison particle carried by whatever
+
+@ 39:13
+HE: וַיִּשְׁלַ֞ח נְבֽוּזַרְאֲדָ֣ן רַב־טַבָּחִ֗ים וּנְבֽוּשַׁזְבָּן֙ רַב־סָרִ֔יס וְנֵרְגַ֥ל שַׂר־אֶ֖צֶר רַב־מָ֑ג וְכֹ֖ל רַבֵּ֥י מֶֽלֶךְ־בָּבֶֽל׃
+TOK: 0:וַיִּשְׁלַ֞ח 1:נְבֽוּזַרְאֲדָ֣ן 2:רַב־ 3:טַבָּחִ֗ים 4:וּנְבֽוּשַׁזְבָּן֙ 5:רַב־ 6:סָרִ֔יס 7:וְנֵרְגַ֥ל 8:שַׂר־ 9:אֶ֖צֶר 10:רַב־ 11:מָ֑ג 12:וְכֹ֖ל 13:רַבֵּ֥י 14:מֶֽלֶךְ־ 15:בָּבֶֽל׃
+EN: So Nebuzaradan captain of#0 the#0 guard, Nebushazban the#1 Rabsaris, Nergal-sharezer the#2 Rabmag, and all the#3 captains of#1 the#4 king of#2 Babylon
+g 2 = captain
+g 3 = of#0 the guard
+g 4 = Nebushazban
+g 5 6 = the#1 Rabsaris
+g 10 11 = the#2 Rabmag
+g 12 = and all
+g 13 = the#3 captains
+g 14 = of#1 the king
+g 15 = of#2 Babylon
+g 0 = So
+g 1 = Nebuzaradan
+g 7 8 9 = Nergal-sharezer
+
+@ 39:14
+HE: וַיִּשְׁלְחוּ֩ וַיִּקְח֨וּ אֶֽת־יִרְמְיָ֜הוּ מֵחֲצַ֣ר הַמַּטָּרָ֗ה וַיִּתְּנ֤וּ אֹתוֹ֙ אֶל־גְּדַלְיָ֙הוּ֙ בֶּן־אֲחִיקָ֣ם בֶּן־שָׁפָ֔ן לְהוֹצִאֵ֖הוּ אֶל־הַבָּ֑יִת וַיֵּ֖שֶׁב בְּת֥וֹךְ הָעָֽם׃
+TOK: 0:וַיִּשְׁלְחוּ֩ 1:וַיִּקְח֨וּ 2:אֶֽת־ 3:יִרְמְיָ֜הוּ 4:מֵחֲצַ֣ר 5:הַמַּטָּרָ֗ה 6:וַיִּתְּנ֤וּ 7:אֹתוֹ֙ 8:אֶל־ 9:גְּדַלְיָ֙הוּ֙ 10:בֶּן־ 11:אֲחִיקָ֣ם 12:בֶּן־ 13:שָׁפָ֔ן 14:לְהוֹצִאֵ֖הוּ 15:אֶל־ 16:הַבָּ֑יִת 17:וַיֵּ֖שֶׁב 18:בְּת֥וֹךְ 19:הָעָֽם׃
+EN: had Jeremiah#0 brought from the#0 courtyard of#0 the#1 guard, and they turned him#0 over to#0 Gedaliah son#0 of#1 Ahikam, the#2 son#1 of#2 Shaphan, to#1 take him#1 home. So Jeremiah#1 remained among his own people.
+g 4 = from the courtyard
+g 5 = of#0 the guard
+g 8 = to#0
+g 9 = Gedaliah
+g 10 = son#0
+g 11 = of#1 Ahikam
+g 12 = the#2 son
+g 13 = of#2 Shaphan
+g 16 = home
+g 17 = So + remained
+g 18 = among
+g 0 1 = had + brought
+g 3 = Jeremiah#0
+g 6 = and they turned + over
+g 7 = him#0
+g 14 = to#1 take him
+g 19 = people
+s 2 = unrendered direct-object marker
+s 15 = direction implicit in home
+t Jeremiah#1 = BSB names the subject of remaining
+t his own = supplied possessive
+
+@ 39:15
+HE: וְאֶֽל־יִרְמְיָ֖הוּ הָיָ֣ה דְבַר־יְהוָ֑ה בִּֽהְיֹת֣וֹ עָצ֔וּר בַּחֲצַ֥ר הַמַּטָּרָ֖ה לֵאמֹֽר׃
+TOK: 0:וְאֶֽל־ 1:יִרְמְיָ֖הוּ 2:הָיָ֣ה 3:דְבַר־ 4:יְהוָ֑ה 5:בִּֽהְיֹת֣וֹ 6:עָצ֔וּר 7:בַּחֲצַ֥ר 8:הַמַּטָּרָ֖ה 9:לֵאמֹֽר׃
+EN: And while Jeremiah had#0 been confined in the#0 courtyard of#0 the#1 guard, the#2 word of#1 the#3 LORD had#1 come to him:
+g 2 = had#1 come
+g 3 = the#2 word
+g 4 = of#1 the LORD
+g 6 = confined
+g 7 = in the courtyard
+g 8 = of#0 the guard
+g 0 = And + to
+g 1 = Jeremiah + him
+g 5 = while + had#0 been
+s 9 = direct speech signaled by the colon
+
+@ 39:16
+HE: הָל֣וֹךְ וְאָמַרְתָּ֡ לְעֶבֶד־מֶ֨לֶךְ הַכּוּשִׁ֜י לֵאמֹ֗ר כֹּֽה־אָמַ֞ר יְהוָ֤ה צְבָאוֹת֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל הִנְנִי֩ מבי אֶת־דְּבָרַ֜י אֶל־הָעִ֥יר הַזֹּ֛את לְרָעָ֖ה וְלֹ֣א לְטוֹבָ֑ה וְהָי֥וּ לְפָנֶ֖יךָ בַּיּ֥וֹם הַהֽוּא׃
+TOK: 0:הָל֣וֹךְ 1:וְאָמַרְתָּ֡ 2:לְעֶבֶד־ 3:מֶ֨לֶךְ 4:הַכּוּשִׁ֜י 5:לֵאמֹ֗ר 6:כֹּֽה־ 7:אָמַ֞ר 8:יְהוָ֤ה 9:צְבָאוֹת֙ 10:אֱלֹהֵ֣י 11:יִשְׂרָאֵ֔ל 12:הִנְנִי֩ 13:מבי 14:אֶת־ 15:דְּבָרַ֜י 16:אֶל־ 17:הָעִ֥יר 18:הַזֹּ֛את 19:לְרָעָ֖ה 20:וְלֹ֣א 21:לְטוֹבָ֑ה 22:וְהָי֥וּ 23:לְפָנֶ֖יךָ 24:בַּיּ֥וֹם 25:הַהֽוּא׃
+EN: “Go and#0 tell Ebed-melech the#0 Cushite that#0 this#0 is what the#1 LORD of#0 Hosts, the#2 God of#1 Israel, says: ‘I am about to fulfill My words against this#1 city for#0 harm and#1 not for#1 good, and#2 on that#1 day they will be fulfilled before your eyes.
+g 0 = Go
+g 1 = and#0 tell
+g 2 3 = Ebed-melech
+g 6 = this#0 is what
+g 8 = the#1 LORD
+g 9 = of#0 Hosts
+g 10 = the#2 God
+g 11 = of#1 Israel
+g 15 = My words
+g 16 = against
+g 17 = city
+g 18 = this#1
+g 19 = for#0 harm
+g 20 = and#1 not
+g 21 = for#1 good
+g 22 = and#2 + they will be fulfilled
+g 23 = before your eyes
+g 24 = on + day
+g 25 = that#1
+g 4 = the#0 Cushite
+g 7 = says
+g 12 = I am about to
+g 13 = fulfill
+s 5 = speech beginning signaled in the English formula
+s 14 = unrendered direct-object marker
+t that#0 = supplied speech-clause introducer
+
+@ 39:17
+HE: וְהִצַּלְתִּ֥יךָ בַיּוֹם־הַה֖וּא נְאֻם־יְהוָ֑ה וְלֹ֤א תִנָּתֵן֙ בְּיַ֣ד הָֽאֲנָשִׁ֔ים אֲשֶׁר־אַתָּ֥ה יָג֖וֹר מִפְּנֵיהֶֽם׃
+TOK: 0:וְהִצַּלְתִּ֥יךָ 1:בַיּוֹם־ 2:הַה֖וּא 3:נְאֻם־ 4:יְהוָ֑ה 5:וְלֹ֤א 6:תִנָּתֵן֙ 7:בְּיַ֣ד 8:הָֽאֲנָשִׁ֔ים 9:אֲשֶׁר־ 10:אַתָּ֥ה 11:יָג֖וֹר 12:מִפְּנֵיהֶֽם׃
+EN: But I will#0 deliver you#0 on that day, declares the#0 LORD, and you#1 will#1 not be delivered into the#1 hands of the#2 men whom you#2 fear.
+g 0 = But I will deliver you
+g 1 = on + day
+g 2 = that
+g 3 = declares
+g 4 = the#0 LORD
+g 7 = into the hands
+g 8 = of the men
+g 9 = whom
+g 10 = you#2
+g 5 = and + not
+g 6 = you#1 will + be delivered
+g 11 = fear
+s 12 = fear’s Hebrew pronominal object carried by whom
+
+@ 39:18
+HE: כִּ֤י מַלֵּט֙ אֲמַלֶּטְךָ֔ וּבַחֶ֖רֶב לֹ֣א תִפֹּ֑ל וְהָיְתָ֨ה לְךָ֤ נַפְשְׁךָ֙ לְשָׁלָ֔ל כִּֽי־בָטַ֥חְתָּ בִּ֖י נְאֻם־יְהוָֽה׃
+TOK: 0:כִּ֤י 1:מַלֵּט֙ 2:אֲמַלֶּטְךָ֔ 3:וּבַחֶ֖רֶב 4:לֹ֣א 5:תִפֹּ֑ל 6:וְהָיְתָ֨ה 7:לְךָ֤ 8:נַפְשְׁךָ֙ 9:לְשָׁלָ֔ל 10:כִּֽי־ 11:בָטַ֥חְתָּ 12:בִּ֖י 13:נְאֻם־ 14:יְהוָֽה׃
+EN: For I will#0 surely rescue you#0 so that you#1 do not fall by the#0 sword. Because you#2 have trusted in Me, you#3 will#1 escape with your life like a spoil of war, declares the#1 LORD.’”
+g 0 = For
+g 1 2 = I will surely rescue you
+g 7 = with
+g 8 = your life
+g 9 = like a spoil of war
+g 10 = Because
+g 11 = you#2 have trusted
+g 12 = in Me
+g 13 = declares
+g 14 = the#1 LORD
+g 3 = by the sword
+g 4 = not
+g 5 = you#1 do + fall
+g 6 = you#3 will escape
+t so that = supplied result clause connector
