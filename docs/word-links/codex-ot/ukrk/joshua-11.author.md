@@ -1,0 +1,8 @@
+# Joshua 11 · first pass
+
+Compared all 23 Ukrainian and installed OSHB verses. Displayed and physical references match throughout the chapter. All 23 compiled with complete accounting and passed the builder check. No registered variant decisions occur in this chapter.
+
+- In 11:2 Ukrainian gives the sea explicitly in its description of Dor. In 11:3 Ukrainian gives Hittites twice, including the group below Hermon. The installed Hebrew gives Hivites in the latter position. The pinned Swete main text (tlg006), which orders the peoples differently, also reads τοὺς Χετταίους near the final location. Both differing Hebrew and Ukrainian ethnic-name spans remain unlinked.
+- In 11:6 Ukrainian directly says the whole enemy force will lie before Israel. The Hebrew expressly gives the LORD as the speaker who delivers them slain. Those additional source words stay unlinked. Ukrainian adds the tendons in 11:6 and 11:9 but keeps the horses and their chariots distinct each time.
+- In 11:10 the source and pinned Greek describe Hazor as the head of those kingdoms. Ukrainian makes Hazor the head of the cities inside this kingdom. Hebrew explicitly names the sword in 11:10–12 and 11:14, unlike the target. The printed expressions for striking, burning and the ban keep their different local anchors.
+- In 11:19 Ukrainian retains the Gibeonites as the exception in making peace. The pinned Greek expresses the capture of every city without stating the exception. In 11:21 Ukrainian shares its phrase for all the mountains across Judah and Israel. The shared words attach to the first Hebrew occurrence. Both printed occurrences of Joshua stay linked there, independently of the repetition omitted from 11:23.
