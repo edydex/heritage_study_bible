@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT, Ruth complete through both review passes. 85 installed verses in 4 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
 - UKRK OT, Jonah complete through both review passes. 48 installed verses in 4 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
 
 - UKRK OT, Obadiah complete through both review passes. 21 installed verses in 1 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
