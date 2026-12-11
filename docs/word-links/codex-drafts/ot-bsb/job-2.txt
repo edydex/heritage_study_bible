@@ -1,0 +1,291 @@
+# Old Testament BSB review: Job 2
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 2:1
+HE: וַיְהִ֣י הַיּ֔וֹם וַיָּבֹ֙אוּ֙ בְּנֵ֣י הָֽאֱלֹהִ֔ים לְהִתְיַצֵּ֖ב עַל־יְהוָ֑ה וַיָּב֤וֹא גַֽם־הַשָּׂטָן֙ בְּתֹכָ֔ם לְהִתְיַצֵּ֖ב עַל־יְהוָֽה׃
+TOK: 0:וַיְהִ֣י 1:הַיּ֔וֹם 2:וַיָּבֹ֙אוּ֙ 3:בְּנֵ֣י 4:הָֽאֱלֹהִ֔ים 5:לְהִתְיַצֵּ֖ב 6:עַל־ 7:יְהוָ֑ה 8:וַיָּב֤וֹא 9:גַֽם־ 10:הַשָּׂטָן֙ 11:בְּתֹכָ֔ם 12:לְהִתְיַצֵּ֖ב 13:עַל־ 14:יְהוָֽה׃
+EN: On another day the#0 sons of God came#0 to#0 present#0 themselves before#0 the#1 LORD, and Satan also came#1 with them to#1 present#1 himself before#1 Him.
+g 2 = came#0
+g 3 = the#0 sons
+g 4 = of God
+g 5 = to#0 present themselves
+g 6 = before#0
+g 7 = the#1 LORD
+g 9 = also
+g 11 = with them
+g 12 = to#1 present himself
+g 13 = before#1
+g 14 = Him
+g 1 = On + day
+g 8 = and + came#1
+g 10 = Satan
+s 0 = the narrative frame is implicit in the introductory day
+t another = BSB distinguishes the scene from the earlier occurrence
+
+@ 2:2
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־הַשָּׂטָ֔ן אֵ֥י מִזֶּ֖ה תָּבֹ֑א וַיַּ֨עַן הַשָּׂטָ֤ן אֶת־יְהוָה֙ וַיֹּאמַ֔ר מִשֻּׁ֣ט בָּאָ֔רֶץ וּמֵהִתְהַלֵּ֖ךְ בָּֽהּ׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:הַשָּׂטָ֔ן 4:אֵ֥י 5:מִזֶּ֖ה 6:תָּבֹ֑א 7:וַיַּ֨עַן 8:הַשָּׂטָ֤ן 9:אֶת־ 10:יְהוָה֙ 11:וַיֹּאמַ֔ר 12:מִשֻּׁ֣ט 13:בָּאָ֔רֶץ 14:וּמֵהִתְהַלֵּ֖ךְ 15:בָּֽהּ׃
+EN: “Where have you come from?” said the#0 LORD to Satan.  “From roaming through the#1 earth,” he replied, “and#0 walking back and#1 forth in it.”
+g 0 = said
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Satan
+g 7 = replied
+g 8 = he
+g 12 = From roaming
+g 13 = through the earth
+g 14 = and#0 walking back and forth
+g 15 = in it
+g 4 5 = Where + from
+g 6 = have you come
+s 9 = object marker without a separate English word
+s 10 = the addressee of the reply is implicit
+s 11 = second saying verb is implicit after replied
+
+@ 2:3
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־הַשָּׂטָ֗ן הֲשַׂ֣מְתָּ לִבְּךָ֮ אֶל־עַבְדִּ֣י אִיּוֹב֒ כִּי֩ אֵ֨ין כָּמֹ֜הוּ בָּאָ֗רֶץ אִ֣ישׁ תָּ֧ם וְיָשָׁ֛ר יְרֵ֥א אֱלֹהִ֖ים וְסָ֣ר מֵרָ֑ע וְעֹדֶ֙נּוּ֙ מַחֲזִ֣יק בְּתֻמָּת֔וֹ וַתְּסִיתֵ֥נִי ב֖וֹ לְבַלְּע֥וֹ חִנָּֽם׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:הַשָּׂטָ֗ן 4:הֲשַׂ֣מְתָּ 5:לִבְּךָ֮ 6:אֶל־ 7:עַבְדִּ֣י 8:אִיּוֹב֒ 9:כִּי֩ 10:אֵ֨ין 11:כָּמֹ֜הוּ 12:בָּאָ֗רֶץ 13:אִ֣ישׁ 14:תָּ֧ם 15:וְיָשָׁ֛ר 16:יְרֵ֥א 17:אֱלֹהִ֖ים 18:וְסָ֣ר 19:מֵרָ֑ע 20:וְעֹדֶ֙נּוּ֙ 21:מַחֲזִ֣יק 22:בְּתֻמָּת֔וֹ 23:וַתְּסִיתֵ֥נִי 24:ב֖וֹ 25:לְבַלְּע֥וֹ 26:חִנָּֽם׃
+EN: Then the LORD said to#0 Satan, “Have you#0 considered My servant Job? For there is#0 no one on earth like him#0, a man who#0 is#1 blameless and#0 upright, who#1 fears God and#1 shuns evil. He still retains his integrity, even though you#1 incited Me against him#1 to#1 ruin him#2 without cause.”
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to#0
+g 3 = Satan
+g 7 = My servant
+g 8 = Job
+g 9 = For
+g 10 = no one
+g 11 = like him
+g 12 = on earth
+g 13 = a man
+g 14 = blameless
+g 15 = and#0 upright
+g 16 = who#1 fears
+g 17 = God
+g 18 = and#1 shuns
+g 19 = evil
+g 20 = He still
+g 21 = retains
+g 22 = his integrity
+g 23 = even though you incited Me
+g 24 = against him
+g 25 = to#1 ruin him
+g 26 = without cause
+g 4 5 6 = Have you considered
+t there is = supplied existential construction before the comparison
+t who#0 is = BSB recasts the adjective in a relative clause
+
+@ 2:4
+HE: וַיַּ֧עַן הַשָּׂטָ֛ן אֶת־יְהוָ֖ה וַיֹּאמַ֑ר ע֣וֹר בְּעַד־ע֗וֹר וְכֹל֙ אֲשֶׁ֣ר לָאִ֔ישׁ יִתֵּ֖ן בְּעַ֥ד נַפְשֽׁוֹ׃
+TOK: 0:וַיַּ֧עַן 1:הַשָּׂטָ֛ן 2:אֶת־ 3:יְהוָ֖ה 4:וַיֹּאמַ֑ר 5:ע֣וֹר 6:בְּעַד־ 7:ע֗וֹר 8:וְכֹל֙ 9:אֲשֶׁ֣ר 10:לָאִ֔ישׁ 11:יִתֵּ֖ן 12:בְּעַ֥ד 13:נַפְשֽׁוֹ׃
+EN: “Skin for#0 skin!” Satan replied. “A man will give up all he owns in exchange for#1 his life.
+g 0 = replied
+g 1 = Satan
+g 5 = Skin
+g 6 = for#0
+g 7 = skin
+g 8 = all
+g 11 = will give up
+g 12 = in exchange for
+g 13 = his life
+g 10 = A man + he owns
+s 2 = object marker without a separate English word
+s 3 = the addressee is implicit in the reply
+s 4 9 = second saying verb and possessive relative are implicit in English
+
+@ 2:5
+HE: אוּלָם֙ שְֽׁלַֽח־נָ֣א יָֽדְךָ֔ וְגַ֥ע אֶל־עַצְמ֖וֹ וְאֶל־בְּשָׂר֑וֹ אִם־לֹ֥א אֶל־פָּנֶ֖יךָ יְבָרֲכֶֽךָּ׃
+TOK: 0:אוּלָם֙ 1:שְֽׁלַֽח־ 2:נָ֣א 3:יָֽדְךָ֔ 4:וְגַ֥ע 5:אֶל־ 6:עַצְמ֖וֹ 7:וְאֶל־ 8:בְּשָׂר֑וֹ 9:אִם־ 10:לֹ֥א 11:אֶל־ 12:פָּנֶ֖יךָ 13:יְבָרֲכֶֽךָּ׃
+EN: But stretch out Your#0 hand and#0 strike his flesh and#1 bones, and#2 he will surely curse You to Your#1 face.”
+g 0 = But
+g 1 = stretch out
+g 3 = Your#0 hand
+g 4 = and#0 strike
+g 11 = to
+g 12 = Your#1 face
+g 6 = bones
+g 7 = and#1
+g 8 = his flesh
+g 9 10 = and#2 + surely
+g 13 = he will + curse You // the literal bless is used euphemistically
+s 2 = urging particle is implicit in the imperative
+s 5 = Hebrew preposition is implicit in the English transitive verb
+
+@ 2:6
+HE: וַיֹּ֧אמֶר יְהוָ֛ה אֶל־הַשָּׂטָ֖ן הִנּ֣וֹ בְיָדֶ֑ךָ אַ֖ךְ אֶת־נַפְשׁ֥וֹ שְׁמֹֽר׃
+TOK: 0:וַיֹּ֧אמֶר 1:יְהוָ֛ה 2:אֶל־ 3:הַשָּׂטָ֖ן 4:הִנּ֣וֹ 5:בְיָדֶ֑ךָ 6:אַ֖ךְ 7:אֶת־ 8:נַפְשׁ֥וֹ 9:שְׁמֹֽר׃
+EN: “Very well,” said the LORD to Satan. “He is in your hands, but you must spare his life.”
+g 0 = said
+g 1 = the LORD
+g 6 = but
+g 8 = his life
+g 9 = you must spare
+g 2 = to
+g 3 = Satan
+g 4 = Very well + He
+g 5 = in your hands
+s 7 = object marker without a separate English word
+t is = supplied copula before the power relation
+
+@ 2:7
+HE: וַיֵּצֵא֙ הַשָּׂטָ֔ן מֵאֵ֖ת פְּנֵ֣י יְהוָ֑ה וַיַּ֤ךְ אֶת־אִיּוֹב֙ בִּשְׁחִ֣ין רָ֔ע מִכַּ֥ף רַגְל֖וֹ עד קָדְקֳדֽוֹ׃
+TOK: 0:וַיֵּצֵא֙ 1:הַשָּׂטָ֔ן 2:מֵאֵ֖ת 3:פְּנֵ֣י 4:יְהוָ֑ה 5:וַיַּ֤ךְ 6:אֶת־ 7:אִיּוֹב֙ 8:בִּשְׁחִ֣ין 9:רָ֔ע 10:מִכַּ֥ף 11:רַגְל֖וֹ 12:עד 13:קָדְקֳדֽוֹ׃
+EN: So Satan went out from#0 the#0 presence of#0 the#1 LORD and infected Job with terrible boils from#1 the#2 soles of#1 his#0 feet to the#3 crown of#2 his#1 head.
+g 0 = So + went out
+g 1 = Satan
+g 4 = of#0 the LORD
+g 5 = and infected
+g 7 = Job
+g 8 = with + boils
+g 9 = terrible
+g 10 = from#1 the soles
+g 11 = of#1 his feet
+g 13 = the#3 crown of his head
+g 2 = from#0 // comitative source construction H854
+g 3 = the#0 presence
+g 12 = to // follows the read form with the same boundary
+s 6 = object marker without a separate English word
+
+@ 2:8
+HE: וַיִּֽקַּֽח־ל֣וֹ חֶ֔רֶשׂ לְהִתְגָּרֵ֖ד בּ֑וֹ וְה֖וּא יֹשֵׁ֥ב בְּתוֹךְ־הָאֵֽפֶר׃
+TOK: 0:וַיִּֽקַּֽח־ 1:ל֣וֹ 2:חֶ֔רֶשׂ 3:לְהִתְגָּרֵ֖ד 4:בּ֑וֹ 5:וְה֖וּא 6:יֹשֵׁ֥ב 7:בְּתוֹךְ־ 8:הָאֵֽפֶר׃
+EN: And Job took a piece of broken pottery to scrape himself as he sat among the ashes.
+g 2 = a piece of broken pottery
+g 5 = as he
+g 6 = sat
+g 7 = among
+g 8 = the ashes
+g 0 = And + took
+g 3 = to scrape himself
+s 1 = the self-directed dative is implicit in the taking
+s 4 = the instrument is implicit after naming the pottery shard
+t Job = BSB names the implicit subject of the verb
+
+@ 2:9
+HE: וַתֹּ֤אמֶר לוֹ֙ אִשְׁתּ֔וֹ עֹדְךָ֖ מַחֲזִ֣יק בְּתֻמָּתֶ֑ךָ בָּרֵ֥ךְ אֱלֹהִ֖ים וָמֻֽת׃
+TOK: 0:וַתֹּ֤אמֶר 1:לוֹ֙ 2:אִשְׁתּ֔וֹ 3:עֹדְךָ֖ 4:מַחֲזִ֣יק 5:בְּתֻמָּתֶ֑ךָ 6:בָּרֵ֥ךְ 7:אֱלֹהִ֖ים 8:וָמֻֽת׃
+EN: Then Job’s wife said to him, “Do you still retain your integrity? Curse God and die!”
+g 0 = Then + said
+g 1 = to him
+g 5 = your integrity
+g 7 = God
+g 8 = and die
+g 2 = wife
+g 3 = you still
+g 4 = Do + retain
+g 6 = Curse // the literal bless is used euphemistically
+t Job’s = BSB names the referent of the wife's possessive suffix
+
+@ 2:10
+HE: וַיֹּ֣אמֶר אֵלֶ֗יהָ כְּדַבֵּ֞ר אַחַ֤ת הַנְּבָלוֹת֙ תְּדַבֵּ֔רִי גַּ֣ם אֶת־הַטּ֗וֹב נְקַבֵּל֙ מֵאֵ֣ת הָאֱלֹהִ֔ים וְאֶת־הָרָ֖ע לֹ֣א נְקַבֵּ֑ל בְּכָל־זֹ֛את לֹא־חָטָ֥א אִיּ֖וֹב בִּשְׂפָתָֽיו׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלֶ֗יהָ 2:כְּדַבֵּ֞ר 3:אַחַ֤ת 4:הַנְּבָלוֹת֙ 5:תְּדַבֵּ֔רִי 6:גַּ֣ם 7:אֶת־ 8:הַטּ֗וֹב 9:נְקַבֵּל֙ 10:מֵאֵ֣ת 11:הָאֱלֹהִ֔ים 12:וְאֶת־ 13:הָרָ֖ע 14:לֹ֣א 15:נְקַבֵּ֑ל 16:בְּכָל־ 17:זֹ֛את 18:לֹא־ 19:חָטָ֥א 20:אִיּ֖וֹב 21:בִּשְׂפָתָֽיו׃
+EN: “You speak as a foolish woman speaks,” he#0 told her. “Should we accept from God only good and not#0 adversity?”  In all this, Job did not#1 sin in what he#1 said.
+g 0 = he#0 told
+g 1 = her
+g 4 = foolish woman
+g 9 = Should we accept
+g 10 = from
+g 11 = God
+g 13 = adversity
+g 16 = In all
+g 17 = this
+g 20 = Job
+g 21 = in what he said
+g 2 = as + speaks
+g 3 = a
+g 5 = You speak
+g 6 = only
+g 8 = good
+g 12 = and
+g 14 = not#0
+g 18 = not#1
+g 19 = did + sin
+s 7 = object marker without a separate English word
+s 15 = BSB does not repeat accept for the contrasted object
+
+@ 2:11
+HE: וַֽיִּשְׁמְע֞וּ שְׁלֹ֣שֶׁת׀ רֵעֵ֣י אִיּ֗וֹב אֵ֣ת כָּל־הָרָעָ֣ה הַזֹּאת֮ הַבָּ֣אָה עָלָיו֒ וַיָּבֹ֙אוּ֙ אִ֣ישׁ מִמְּקֹמ֔וֹ אֱלִיפַ֤ז הַתֵּימָנִי֙ וּבִלְדַּ֣ד הַשּׁוּחִ֔י וְצוֹפַ֖ר הַנַּֽעֲמָתִ֑י וַיִּוָּעֲד֣וּ יַחְדָּ֔ו לָב֥וֹא לָנֽוּד־ל֖וֹ וּֽלְנַחֲמֽוֹ׃
+TOK: 0:וַֽיִּשְׁמְע֞וּ 1:שְׁלֹ֣שֶׁת׀ 2:רֵעֵ֣י 3:אִיּ֗וֹב 4:אֵ֣ת 5:כָּל־ 6:הָרָעָ֣ה 7:הַזֹּאת֮ 8:הַבָּ֣אָה 9:עָלָיו֒ 10:וַיָּבֹ֙אוּ֙ 11:אִ֣ישׁ 12:מִמְּקֹמ֔וֹ 13:אֱלִיפַ֤ז 14:הַתֵּימָנִי֙ 15:וּבִלְדַּ֣ד 16:הַשּׁוּחִ֔י 17:וְצוֹפַ֖ר 18:הַנַּֽעֲמָתִ֑י 19:וַיִּוָּעֲד֣וּ 20:יַחְדָּ֔ו 21:לָב֥וֹא 22:לָנֽוּד־ 23:ל֖וֹ 24:וּֽלְנַחֲמֽוֹ׃
+EN: Now when Job’s three friends—Eliphaz the#0 Temanite, Bildad the#1 Shuhite, and#0 Zophar the#2 Naamathite—heard about all this adversity that had come upon him#0, each of them came from his home, and#1 they met together to go and#2 sympathize with Job and#3 comfort him#1.
+g 1 = three
+g 2 = friends
+g 6 = adversity
+g 7 = this
+g 8 = that had come
+g 9 = upon him
+g 10 = came
+g 11 = each of them
+g 12 = from his home
+g 13 = Eliphaz
+g 14 = the#0 Temanite
+g 15 = Bildad
+g 16 = the#1 Shuhite
+g 17 = and#0 Zophar
+g 18 = the#2 Naamathite
+g 19 = and#1 they met
+g 20 = together
+g 21 = to go
+g 22 = and#2 sympathize
+g 24 = and#3 comfort him
+g 0 = Now when + heard about
+g 3 = Job’s
+g 5 = all
+g 23 = with
+s 4 = object marker without a separate English word
+t Job = BSB names the recipient of the sympathy
+
+@ 2:12
+HE: וַיִּשְׂא֨וּ אֶת־עֵינֵיהֶ֤ם מֵרָחוֹק֙ וְלֹ֣א הִכִּירֻ֔הוּ וַיִּשְׂא֥וּ קוֹלָ֖ם וַיִּבְכּ֑וּ וַֽיִּקְרְעוּ֙ אִ֣ישׁ מְעִל֔וֹ וַיִּזְרְק֥וּ עָפָ֛ר עַל־רָאשֵׁיהֶ֖ם הַשָּׁמָֽיְמָה׃
+TOK: 0:וַיִּשְׂא֨וּ 1:אֶת־ 2:עֵינֵיהֶ֤ם 3:מֵרָחוֹק֙ 4:וְלֹ֣א 5:הִכִּירֻ֔הוּ 6:וַיִּשְׂא֥וּ 7:קוֹלָ֖ם 8:וַיִּבְכּ֑וּ 9:וַֽיִּקְרְעוּ֙ 10:אִ֣ישׁ 11:מְעִל֔וֹ 12:וַיִּזְרְק֥וּ 13:עָפָ֛ר 14:עַל־ 15:רָאשֵׁיהֶ֖ם 16:הַשָּׁמָֽיְמָה׃
+EN: When they#0 lifted up their eyes from afar, they#1 could barely recognize Job. They began to weep aloud, and#0 each man tore his#0 robe and#1 threw dust in the air over his#1 head.
+g 0 = When they lifted up
+g 2 = their eyes
+g 3 = from afar
+g 9 = and#0 + tore
+g 10 = each man
+g 11 = his#0 robe
+g 12 = and#1 threw
+g 13 = dust
+g 14 = over
+g 15 = his#1 head
+g 16 = in the air
+g 4 = barely
+g 5 = they#1 could + recognize
+g 6 7 = aloud // source speaks of raising their voices
+g 8 = They + weep
+s 1 = object marker without a separate English word
+t began to = BSB supplies the aspect of the weeping
+t Job = BSB names the referent of the object suffix
+
+@ 2:13
+HE: וַיֵּשְׁב֤וּ אִתּוֹ֙ לָאָ֔רֶץ שִׁבְעַ֥ת יָמִ֖ים וְשִׁבְעַ֣ת לֵיל֑וֹת וְאֵין־דֹּבֵ֤ר אֵלָיו֙ דָּבָ֔ר כִּ֣י רָא֔וּ כִּֽי־גָדַ֥ל הַכְּאֵ֖ב מְאֹֽד׃
+TOK: 0:וַיֵּשְׁב֤וּ 1:אִתּוֹ֙ 2:לָאָ֔רֶץ 3:שִׁבְעַ֥ת 4:יָמִ֖ים 5:וְשִׁבְעַ֣ת 6:לֵיל֑וֹת 7:וְאֵין־ 8:דֹּבֵ֤ר 9:אֵלָיו֙ 10:דָּבָ֔ר 11:כִּ֣י 12:רָא֔וּ 13:כִּֽי־ 14:גָדַ֥ל 15:הַכְּאֵ֖ב 16:מְאֹֽד׃
+EN: Then they#0 sat on the ground with him#0 for seven#0 days and seven#1 nights, but no one spoke a word to him#1 because they#1 saw how intense his suffering was.
+g 0 = Then they sat
+g 2 = on the ground
+g 3 = for seven
+g 4 = days
+g 5 = and seven
+g 6 = nights
+g 9 = to him
+g 10 = a word
+g 11 = because
+g 12 = they#1 saw
+g 1 = with him // actual comitative H854
+g 7 = but no one
+g 8 = spoke
+g 13 = how
+g 14 16 = intense + was
+g 15 = suffering
+t his = BSB states whose suffering was visible

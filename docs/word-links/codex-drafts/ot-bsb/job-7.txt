@@ -1,0 +1,297 @@
+# Old Testament BSB review: Job 7
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 7:1
+HE: הֲלֹא־צָבָ֣א לֶאֱנ֣וֹשׁ על־אָ֑רֶץ וְכִימֵ֖֗י שָׂכִ֣יר יָמָֽיו׃
+TOK: 0:הֲלֹא־ 1:צָבָ֣א 2:לֶאֱנ֣וֹשׁ 3:על־ 4:אָ֑רֶץ 5:וְכִימֵ֖֗י 6:שָׂכִ֣יר 7:יָמָֽיו׃
+EN: “Is not#0 man consigned to labor on earth? Are not#1 his days like those of a hired hand?
+g 1 = consigned to labor
+g 2 = man
+g 3 = on
+g 4 = earth
+g 6 = of a hired hand
+g 0 = Is not + Are not
+g 5 = like those
+g 7 = his days
+
+@ 7:2
+HE: כְּעֶ֥בֶד יִשְׁאַף־צֵ֑ל וּ֝כְשָׂכִ֗יר יְקַוֶּ֥ה פָעֳלֽוֹ׃
+TOK: 0:כְּעֶ֥בֶד 1:יִשְׁאַף־ 2:צֵ֑ל 3:וּ֝כְשָׂכִ֗יר 4:יְקַוֶּ֥ה 5:פָעֳלֽוֹ׃
+EN: Like a#0 slave he#0 longs for#0 shade; like a#1 hireling he#1 waits for#1 his wages.
+g 0 = Like a slave
+g 1 = he#0 longs for
+g 2 = shade
+g 4 = he#1 waits for
+g 5 = his wages
+g 3 = like a hireling
+
+@ 7:3
+HE: כֵּ֤ן הָנְחַ֣לְתִּי לִ֭י יַרְחֵי־שָׁ֑וְא וְלֵיל֥וֹת עָ֝מָ֗ל מִנּוּ־לִֽי׃
+TOK: 0:כֵּ֤ן 1:הָנְחַ֣לְתִּי 2:לִ֭י 3:יַרְחֵי־ 4:שָׁ֑וְא 5:וְלֵיל֥וֹת 6:עָ֝מָ֗ל 7:מִנּוּ־ 8:לִֽי׃
+EN: So I am allotted months of#0 futility, and nights of#1 misery are appointed me.
+g 0 = So
+g 3 = months
+g 4 = of#0 futility
+g 5 = and nights
+g 6 = of#1 misery
+g 7 = are appointed
+g 1 2 = I am allotted
+g 8 = me
+
+@ 7:4
+HE: אִם־שָׁכַ֗בְתִּי וְאָמַ֗רְתִּי מָתַ֣י אָ֭קוּם וּמִדַּד־עָ֑רֶב וְשָׂבַ֖עְתִּי נְדֻדִ֣ים עֲדֵי־נָֽשֶׁף׃
+TOK: 0:אִם־ 1:שָׁכַ֗בְתִּי 2:וְאָמַ֗רְתִּי 3:מָתַ֣י 4:אָ֭קוּם 5:וּמִדַּד־ 6:עָ֑רֶב 7:וְשָׂבַ֖עְתִּי 8:נְדֻדִ֣ים 9:עֲדֵי־ 10:נָֽשֶׁף׃
+EN: When#0 I#0 lie down I#1 think: ‘When#1 will I#2 get up?’ But the night drags on, and#0 I#3 toss and#1 turn until dawn.
+g 0 = When#0
+g 1 = I#0 lie down
+g 2 = I#1 think
+g 3 = When#1
+g 4 = will I get up
+g 5 = But + drags on
+g 6 = the night
+g 9 = until
+g 10 = dawn
+g 7 = and#0 I
+g 8 = toss and turn
+
+@ 7:5
+HE: לָ֘בַ֤שׁ בְּשָׂרִ֣י רִ֭מָּה וגיש עָפָ֑ר עוֹרִ֥י רָ֝גַ֗ע וַיִּמָּאֵֽס׃
+TOK: 0:לָ֘בַ֤שׁ 1:בְּשָׂרִ֣י 2:רִ֭מָּה 3:וגיש 4:עָפָ֑ר 5:עוֹרִ֥י 6:רָ֝גַ֗ע 7:וַיִּמָּאֵֽס׃
+EN: My flesh is#0 clothed with#0 worms and#0 encrusted with#1 dirt; my skin is#1 cracked and#1 festering.
+g 0 = is#0 clothed
+g 1 = My flesh
+g 2 = with#0 worms
+g 3 = and#0 encrusted
+g 4 = with#1 dirt
+g 5 = my skin
+g 6 = is#1 cracked
+g 7 = and#1 festering
+
+@ 7:6
+HE: יָמַ֣י קַ֭לּוּ מִנִּי־אָ֑רֶג וַ֝יִּכְל֗וּ בְּאֶ֣פֶס תִּקְוָֽה׃
+TOK: 0:יָמַ֣י 1:קַ֭לּוּ 2:מִנִּי־ 3:אָ֑רֶג 4:וַ֝יִּכְל֗וּ 5:בְּאֶ֣פֶס 6:תִּקְוָֽה׃
+EN: My days are swifter than a weaver’s shuttle; they come to an end without hope.
+g 0 = My days
+g 1 = are swifter
+g 2 = than
+g 3 = a weaver’s shuttle
+g 4 = they come to an end
+g 5 = without
+g 6 = hope
+
+@ 7:7
+HE: זְ֭כֹר כִּי־ר֣וּחַ חַיָּ֑י לֹא־תָשׁ֥וּב עֵ֝ינִ֗י לִרְא֥וֹת טֽוֹב׃
+TOK: 0:זְ֭כֹר 1:כִּי־ 2:ר֣וּחַ 3:חַיָּ֑י 4:לֹא־ 5:תָשׁ֥וּב 6:עֵ֝ינִ֗י 7:לִרְא֥וֹת 8:טֽוֹב׃
+EN: Remember that my life is but a breath. My eyes will never again see happiness.
+g 0 = Remember
+g 1 = that
+g 3 = my life
+g 6 = My eyes
+g 8 = happiness
+g 2 = a breath
+g 4 = never
+g 5 = again
+t is but = copula and emphasis supplied to the Hebrew nominal clause
+g 7 = will + see
+
+@ 7:8
+HE: לֹֽא־תְ֭שׁוּרֵנִי עֵ֣ין רֹ֑אִי עֵינֶ֖יךָ בִּ֣י וְאֵינֶֽנִּי׃
+TOK: 0:לֹֽא־ 1:תְ֭שׁוּרֵנִי 2:עֵ֣ין 3:רֹ֑אִי 4:עֵינֶ֖יךָ 5:בִּ֣י 6:וְאֵינֶֽנִּי׃
+EN: The eye that beholds me#0 will#0 no#0 longer see me#1. You will#1 look for me#2, but I will#2 be no#1 more.
+g 2 = The eye
+g 6 = but I will be no more
+g 0 = no#0 longer
+g 1 = will#0 + see me
+g 3 = that beholds me
+g 4 = You will look
+g 5 = for me
+
+@ 7:9
+HE: כָּלָ֣ה עָ֭נָן וַיֵּלַ֑ךְ כֵּ֥ן יוֹרֵ֥ד שְׁ֝א֗וֹל לֹ֣א יַעֲלֶֽה׃
+TOK: 0:כָּלָ֣ה 1:עָ֭נָן 2:וַיֵּלַ֑ךְ 3:כֵּ֥ן 4:יוֹרֵ֥ד 5:שְׁ֝א֗וֹל 6:לֹ֣א 7:יַעֲלֶֽה׃
+EN: As a cloud vanishes and is gone, so he who goes down to Sheol does not come back up.
+g 0 = vanishes
+g 2 = and is gone
+g 4 = he who goes down
+g 5 = to Sheol
+g 1 = a cloud
+g 3 = As + so
+g 6 = not
+g 7 = does + come back up
+
+@ 7:10
+HE: לֹא־יָשׁ֣וּב ע֣וֹד לְבֵית֑וֹ וְלֹא־יַכִּירֶ֖נּוּ ע֣וֹד מְקֹמֽוֹ׃
+TOK: 0:לֹא־ 1:יָשׁ֣וּב 2:ע֣וֹד 3:לְבֵית֑וֹ 4:וְלֹא־ 5:יַכִּירֶ֖נּוּ 6:ע֣וֹד 7:מְקֹמֽוֹ׃
+EN: He never returns to his#0 house; his#1 place remembers him no more.
+g 3 = to his house
+g 5 = remembers him
+g 7 = his#1 place
+g 0 2 = never
+g 1 = He + returns
+g 4 = no
+g 6 = more
+
+@ 7:11
+HE: גַּם־אֲנִי֮ לֹ֤א אֶחֱשָׂ֫ךְ פִּ֥י אֲֽ֭דַבְּרָה בְּצַ֣ר רוּחִ֑י אָ֝שִׂ֗יחָה בְּמַ֣ר נַפְשִֽׁי׃
+TOK: 0:גַּם־ 1:אֲנִי֮ 2:לֹ֤א 3:אֶחֱשָׂ֫ךְ 4:פִּ֥י 5:אֲֽ֭דַבְּרָה 6:בְּצַ֣ר 7:רוּחִ֑י 8:אָ֝שִׂ֗יחָה 9:בְּמַ֣ר 10:נַפְשִֽׁי׃
+EN: Therefore I#0 will#0 not restrain my#0 mouth; I#1 will#1 speak in#0 the#0 anguish of#0 my#1 spirit; I#2 will#2 complain in#1 the#1 bitterness of#1 my#2 soul.
+g 0 = Therefore
+g 1 = I#0
+g 4 = my#0 mouth
+g 5 = I#1 will speak
+g 6 = in#0 the anguish
+g 7 = of#0 my spirit
+g 8 = I#2 will complain
+g 9 = in#1 the bitterness
+g 10 = of#1 my soul
+g 2 = not
+g 3 = will#0 + restrain
+
+@ 7:12
+HE: הֲֽיָם־אָ֭נִי אִם־תַּנִּ֑ין כִּֽי־תָשִׂ֖ים עָלַ֣י מִשְׁמָֽר׃
+TOK: 0:הֲֽיָם־ 1:אָ֭נִי 2:אִם־ 3:תַּנִּ֑ין 4:כִּֽי־ 5:תָשִׂ֖ים 6:עָלַ֣י 7:מִשְׁמָֽר׃
+EN: Am I the#0 sea, or the#1 monster of the#2 deep, that You must keep me under guard?
+g 0 = the#0 sea
+g 1 = I
+g 2 = or
+g 3 = the#1 monster of the deep
+g 4 = that
+g 7 = guard
+g 5 = You must keep
+g 6 = me under
+t Am = supplied copula
+
+@ 7:13
+HE: כִּֽי־אָ֭מַרְתִּי תְּנַחֲמֵ֣נִי עַרְשִׂ֑י יִשָּׂ֥א בְ֝שִׂיחִ֗י מִשְׁכָּבִֽי׃
+TOK: 0:כִּֽי־ 1:אָ֭מַרְתִּי 2:תְּנַחֲמֵ֣נִי 3:עַרְשִׂ֑י 4:יִשָּׂ֥א 5:בְ֝שִׂיחִ֗י 6:מִשְׁכָּבִֽי׃
+EN: When I think my#0 bed will#0 comfort me and my#1 couch will#1 ease my#2 complaint,
+g 0 = When
+g 1 = I think
+g 2 = will#0 comfort me
+g 3 = my#0 bed
+g 4 = will#1 ease
+g 5 = my#2 complaint
+g 6 = my#1 couch
+t and = English coordination between Hebrew clauses
+
+@ 7:14
+HE: וְחִתַּתַּ֥נִי בַחֲלֹמ֑וֹת וּֽמֵחֶזְיֹנ֥וֹת תְּבַעֲתַֽנִּי׃
+TOK: 0:וְחִתַּתַּ֥נִי 1:בַחֲלֹמ֑וֹת 2:וּֽמֵחֶזְיֹנ֥וֹת 3:תְּבַעֲתַֽנִּי׃
+EN: then You frighten me#0 with#0 dreams and terrify me#1 with#1 visions,
+g 0 = then You frighten me
+g 1 = with#0 dreams
+g 2 = and + with#1 visions
+g 3 = terrify me
+
+@ 7:15
+HE: וַתִּבְחַ֣ר מַחֲנָ֣ק נַפְשִׁ֑י מָ֝֗וֶת מֵֽעַצְמוֹתָֽי׃
+TOK: 0:וַתִּבְחַ֣ר 1:מַחֲנָ֣ק 2:נַפְשִׁ֑י 3:מָ֝֗וֶת 4:מֵֽעַצְמוֹתָֽי׃
+EN: so that I would prefer strangling and death over my life in this body.
+g 0 = so that + would prefer
+g 1 = strangling
+g 2 = I
+g 4 = over my life in this body
+g 3 = death
+t and = English coordination of the two nouns
+
+@ 7:16
+HE: מָ֭אַסְתִּי לֹא־לְעֹלָ֣ם אֶֽחְיֶ֑ה חֲדַ֥ל מִ֝מֶּ֗נִּי כִּי־הֶ֥בֶל יָמָֽי׃
+TOK: 0:מָ֭אַסְתִּי 1:לֹא־ 2:לְעֹלָ֣ם 3:אֶֽחְיֶ֑ה 4:חֲדַ֥ל 5:מִ֝מֶּ֗נִּי 6:כִּי־ 7:הֶ֥בֶל 8:יָמָֽי׃
+EN: I#0 loathe my#0 life! I#1 would not live forever. Leave me alone, for my#1 days are but a breath.
+g 0 = I#0 loathe
+g 2 = forever
+g 6 = for
+g 8 = my#1 days
+g 1 = not
+g 3 = I#1 would + live
+g 4 = Leave + alone
+g 5 = me
+g 7 = a breath
+t my#0 life = implied object of loathe
+t are but = copula and emphasis supplied to the Hebrew nominal clause
+
+@ 7:17
+HE: מָֽה־אֱ֭נוֹשׁ כִּ֣י תְגַדְּלֶ֑נּוּ וְכִי־תָשִׁ֖ית אֵלָ֣יו לִבֶּֽךָ׃
+TOK: 0:מָֽה־ 1:אֱ֭נוֹשׁ 2:כִּ֣י 3:תְגַדְּלֶ֑נּוּ 4:וְכִי־ 5:תָשִׁ֖ית 6:אֵלָ֣יו 7:לִבֶּֽךָ׃
+EN: What is man that#0 You#0 should#0 exalt him#0, that#1 You#1 should#1 set Your heart upon him#1,
+g 0 = What
+g 1 = man
+g 2 = that#0
+g 3 = You#0 should exalt him
+g 4 = that#1
+g 5 = You#1 should set
+g 6 = upon him
+g 7 = Your heart
+t is = supplied copula
+
+@ 7:18
+HE: וַתִּפְקְדֶ֥נּוּ לִבְקָרִ֑ים לִ֝רְגָעִ֗ים תִּבְחָנֶֽנּוּ׃
+TOK: 0:וַתִּפְקְדֶ֥נּוּ 1:לִבְקָרִ֑ים 2:לִ֝רְגָעִ֗ים 3:תִּבְחָנֶֽנּוּ׃
+EN: that You attend to him#0 every#0 morning, and test him#1 every#1 moment?
+g 0 = that You attend to him
+g 1 = every#0 morning
+g 2 = every#1 moment
+g 3 = test him
+t and = English coordination between clauses
+
+@ 7:19
+HE: כַּ֭מָּה לֹא־תִשְׁעֶ֣ה מִמֶּ֑נִּי לֹֽא־תַ֝רְפֵּ֗נִי עַד־בִּלְעִ֥י רֻקִּֽי׃
+TOK: 0:כַּ֭מָּה 1:לֹא־ 2:תִשְׁעֶ֣ה 3:מִמֶּ֑נִּי 4:לֹֽא־ 5:תַ֝רְפֵּ֗נִי 6:עַד־ 7:בִּלְעִ֥י 8:רֻקִּֽי׃
+EN: Will You never look away from me#0, or leave me#1 alone to swallow my spittle?
+g 3 = from me
+g 4 = or
+g 5 = leave me alone
+g 6 = to
+g 7 = swallow
+g 8 = my spittle
+g 0 1 = never
+g 2 = Will You + look away
+
+@ 7:20
+HE: חָטָ֡אתִי מָ֤ה אֶפְעַ֨ל׀ לָךְ֮ נֹצֵ֢ר הָאָ֫דָ֥ם לָ֤מָה שַׂמְתַּ֣נִי לְמִפְגָּ֣ע לָ֑ךְ וָאֶהְיֶ֖ה עָלַ֣י לְמַשָּֽׂא׃
+TOK: 0:חָטָ֡אתִי 1:מָ֤ה 2:אֶפְעַ֨ל׀ 3:לָךְ֮ 4:נֹצֵ֢ר 5:הָאָ֫דָ֥ם 6:לָ֤מָה 7:שַׂמְתַּ֣נִי 8:לְמִפְגָּ֣ע 9:לָ֑ךְ 10:וָאֶהְיֶ֖ה 11:עָלַ֣י 12:לְמַשָּֽׂא׃
+EN: If I#0 have#0 sinned, what have#1 I#1 done to#0 You#0, O watcher of mankind? Why have#2 You#1 made me Your target, so that I#2 am a burden to#1 You#2?
+g 0 = If I have sinned
+g 1 = what
+g 2 = have#1 I done
+g 3 = to#0 You
+g 4 = O watcher
+g 5 = of mankind
+g 6 = Why
+g 7 = have#2 You made me
+g 8 = target
+g 9 = Your
+g 10 = so that I am
+g 12 = a burden
+s 11 = job-7-20: the BSB prints the Septuagint reading
+t to#1 You = job-7-20: the BSB prints the Septuagint reading
+
+@ 7:21
+HE: וּמֶ֤ה׀ לֹא־תִשָּׂ֣א פִשְׁעִי֮ וְתַעֲבִ֢יר אֶת־עֲוֺ֫נִ֥י כִּֽי־עַ֭תָּה לֶעָפָ֣ר אֶשְׁכָּ֑ב וְשִׁ֖חֲרְתַּ֣נִי וְאֵינֶֽנִּי׃
+TOK: 0:וּמֶ֤ה׀ 1:לֹא־ 2:תִשָּׂ֣א 3:פִשְׁעִי֮ 4:וְתַעֲבִ֢יר 5:אֶת־ 6:עֲוֺ֫נִ֥י 7:כִּֽי־ 8:עַ֭תָּה 9:לֶעָפָ֣ר 10:אֶשְׁכָּ֑ב 11:וְשִׁ֖חֲרְתַּ֣נִי 12:וְאֵינֶֽנִּי׃
+EN: Why do You#0 not pardon my#0 transgression and take away my#1 iniquity? For soon I#0 will#0 lie down in the dust; You#1 will#1 seek me, but I#1 will#2 be no more.”
+g 0 = Why
+g 3 = my#0 transgression
+g 4 = and take away
+g 6 = my#1 iniquity
+g 7 = For
+g 8 = soon
+g 9 = in the dust
+g 10 = I#0 will lie down
+g 11 = You#1 will seek me
+g 12 = but I will be no more
+g 1 = not
+g 2 = do You + pardon
+s 5 = unrendered direct-object marker
