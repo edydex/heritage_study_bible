@@ -1,0 +1,425 @@
+# Old Testament BSB review: 2 Chronicles 2
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 2:1
+HE: וַיֹּ֣אמֶר שְׁלֹמֹ֗ה לִבְנ֥וֹת בַּ֙יִת֙ לְשֵׁ֣ם יְהוָ֔ה וּבַ֖יִת לְמַלְכוּתֽוֹ׃
+TOK: 0:וַיֹּ֣אמֶר 1:שְׁלֹמֹ֗ה 2:לִבְנ֥וֹת 3:בַּ֙יִת֙ 4:לְשֵׁ֣ם 5:יְהוָ֔ה 6:וּבַ֖יִת 7:לְמַלְכוּתֽוֹ׃
+EN: Now Solomon purposed to build a#0 house for#0 the#0 Name of the#1 LORD and a#1 royal palace for#1 himself.
+g 0 = Now + purposed
+g 1 = Solomon
+g 2 = to build
+g 3 = a#0 house
+g 4 = for#0 the Name
+g 5 = of the LORD
+g 6 = and + palace
+g 7 = a#1 royal + for#1 himself
+
+@ 2:2
+HE: וַיִּסְפֹּ֨ר שְׁלֹמֹ֜ה שִׁבְעִ֥ים אֶ֙לֶף֙ אִ֣ישׁ סַבָּ֔ל וּשְׁמוֹנִ֥ים אֶ֛לֶף אִ֖ישׁ חֹצֵ֣ב בָּהָ֑ר וּמְנַצְּחִ֣ים עֲלֵיהֶ֔ם שְׁלֹ֥שֶׁת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת׃
+TOK: 0:וַיִּסְפֹּ֨ר 1:שְׁלֹמֹ֜ה 2:שִׁבְעִ֥ים 3:אֶ֙לֶף֙ 4:אִ֣ישׁ 5:סַבָּ֔ל 6:וּשְׁמוֹנִ֥ים 7:אֶ֛לֶף 8:אִ֖ישׁ 9:חֹצֵ֣ב 10:בָּהָ֑ר 11:וּמְנַצְּחִ֣ים 12:עֲלֵיהֶ֔ם 13:שְׁלֹ֥שֶׁת 14:אֲלָפִ֖ים 15:וְשֵׁ֥שׁ 16:מֵאֽוֹת׃
+EN: So he conscripted 70,000#0 porters, 80,000#1 stonecutters in the mountains, and 3,600 supervisors.
+g 2 3 = 70,000
+g 6 7 = 80,000
+g 10 = in the mountains
+g 0 = So + conscripted
+g 1 = he
+g 4 5 = porters
+g 8 9 = stonecutters
+g 11 = and + supervisors
+g 13 14 15 16 = 3,600
+s 12 = English leaves their oversight of the workforce implicit in the noun.
+
+@ 2:3
+HE: וַיִּשְׁלַ֣ח שְׁלֹמֹ֔ה אֶל־חוּרָ֥ם מֶֽלֶךְ־צֹ֖ר לֵאמֹ֑ר כַּאֲשֶׁ֤ר עָשִׂ֙יתָ֙ עִם־דָּוִ֣יד אָבִ֔י וַתִּֽשְׁלַֽח־ל֣וֹ אֲרָזִ֔ים לִבְנֽוֹת־ל֥וֹ בַ֖יִת לָשֶׁ֥בֶת בּֽוֹ׃
+TOK: 0:וַיִּשְׁלַ֣ח 1:שְׁלֹמֹ֔ה 2:אֶל־ 3:חוּרָ֥ם 4:מֶֽלֶךְ־ 5:צֹ֖ר 6:לֵאמֹ֑ר 7:כַּאֲשֶׁ֤ר 8:עָשִׂ֙יתָ֙ 9:עִם־ 10:דָּוִ֣יד 11:אָבִ֔י 12:וַתִּֽשְׁלַֽח־ 13:ל֣וֹ 14:אֲרָזִ֔ים 15:לִבְנֽוֹת־ 16:ל֥וֹ 17:בַ֖יִת 18:לָשֶׁ֥בֶת 19:בּֽוֹ׃
+EN: Then Solomon sent#0 word to#0 Hiram king of Tyre:  “Do for#0 me as you#0 did for#1 my father David when you#1 sent#1 him cedars to#1 build himself a house to#2 live in.
+g 0 = Then + sent#0
+g 1 = Solomon
+g 3 = Hiram
+g 4 = king
+g 5 = of Tyre
+g 8 = you#0 did
+g 9 = for#1
+g 10 = David
+g 11 = my father
+g 12 = when you sent
+g 13 = him
+g 14 = cedars
+g 15 = to#1 build
+g 16 = himself
+g 17 = a house
+g 18 = to#2 live
+g 19 = in
+g 2 = to#0
+g 7 = as
+s 6 = The direct speech follows a colon without an English speech verb.
+t word = English supplies the object of sending in the idiom.
+t Do for me = English supplies the request understood from the ensuing comparison.
+
+@ 2:4
+HE: הִנֵּה֩ אֲנִ֨י בֽוֹנֶה־בַּ֜יִת לְשֵׁ֣ם׀ יְהוָ֣ה אֱלֹהָ֗י לְהַקְדִּ֣ישׁ ל֡וֹ לְהַקְטִ֣יר לְפָנָ֣יו קְטֹֽרֶת־סַמִּים֩ וּמַעֲרֶ֨כֶת תָּמִ֤יד וְעֹלוֹת֙ לַבֹּ֣קֶר וְלָעֶ֔רֶב לַשַּׁבָּתוֹת֙ וְלֶ֣חֳדָשִׁ֔ים וּֽלְמוֹעֲדֵ֖י יְהוָ֣ה אֱלֹהֵ֑ינוּ לְעוֹלָ֖ם זֹ֥את עַל־יִשְׂרָאֵֽל׃
+TOK: 0:הִנֵּה֩ 1:אֲנִ֨י 2:בֽוֹנֶה־ 3:בַּ֜יִת 4:לְשֵׁ֣ם׀ 5:יְהוָ֣ה 6:אֱלֹהָ֗י 7:לְהַקְדִּ֣ישׁ 8:ל֡וֹ 9:לְהַקְטִ֣יר 10:לְפָנָ֣יו 11:קְטֹֽרֶת־ 12:סַמִּים֩ 13:וּמַעֲרֶ֨כֶת 14:תָּמִ֤יד 15:וְעֹלוֹת֙ 16:לַבֹּ֣קֶר 17:וְלָעֶ֔רֶב 18:לַשַּׁבָּתוֹת֙ 19:וְלֶ֣חֳדָשִׁ֔ים 20:וּֽלְמוֹעֲדֵ֖י 21:יְהוָ֣ה 22:אֱלֹהֵ֑ינוּ 23:לְעוֹלָ֖ם 24:זֹ֥את 25:עַל־ 26:יִשְׂרָאֵֽל׃
+EN: Behold, I am about to#0 build a house for#0 the#0 Name of#0 the#1 LORD#0 my God#0 to#1 dedicate to#2 Him#0 for#1 burning fragrant incense before Him#1, for#2 displaying the#2 showbread continuously, and#0 for#3 making burnt offerings every morning and#1 evening as#0 well as#1 on the#3 Sabbaths, New Moons, and#2 appointed feasts of#1 the#4 LORD#1 our God#1. This is ordained for#4 Israel forever.
+g 0 = Behold
+g 3 = a house
+g 4 = for#0 the Name
+g 5 = of#0 the LORD
+g 6 = my God
+g 7 = to#1 dedicate
+g 8 = to#2 Him
+g 9 = for#1 burning
+g 10 = before Him
+g 11 = incense
+g 12 = fragrant
+g 14 = continuously
+g 15 = and#0 + making burnt offerings
+g 17 = and#1 evening
+g 18 = as#0 well as on the Sabbaths
+g 19 = New Moons
+g 20 = and#2 appointed feasts
+g 21 = of#1 the LORD
+g 22 = our God
+g 24 = This
+g 1 = I
+g 2 = am about to build
+g 13 = for#2 displaying
+g 16 = every morning
+g 23 = forever
+g 25 = for#4
+g 26 = Israel
+t the#2 showbread = English specifies what was arranged and displayed.
+t for#3 = English supplies the connective before the purpose construction.
+t is ordained = English supplies the verb expressing the lasting obligation.
+
+@ 2:5
+HE: וְהַבַּ֛יִת אֲשֶׁר־אֲנִ֥י בוֹנֶ֖ה גָּד֑וֹל כִּֽי־גָד֥וֹל אֱלֹהֵ֖ינוּ מִכָּל־הָאֱלֹהִֽים׃
+TOK: 0:וְהַבַּ֛יִת 1:אֲשֶׁר־ 2:אֲנִ֥י 3:בוֹנֶ֖ה 4:גָּד֑וֹל 5:כִּֽי־ 6:גָד֥וֹל 7:אֱלֹהֵ֖ינוּ 8:מִכָּל־ 9:הָאֱלֹהִֽים׃
+EN: The house that I am building will be great, for our God is greater than all gods.
+g 0 = The house
+g 1 = that
+g 2 = I
+g 3 = am building
+g 5 = for
+g 6 = greater
+g 7 = our God
+g 8 = than all
+g 9 = gods
+g 4 = great#0
+t will be = English supplies the future copula before the first adjective.
+t is = English supplies the present copula before the comparative adjective.
+
+@ 2:6
+HE: וּמִ֤י יַעֲצָר־כֹּ֙חַ֙ לִבְנֽוֹת־ל֣וֹ בַ֔יִת כִּ֧י הַשָּׁמַ֛יִם וּשְׁמֵ֥י הַשָּׁמַ֖יִם לֹ֣א יְכַלְכְּלֻ֑הוּ וּמִ֤י אֲנִי֙ אֲשֶׁ֣ר אֶבְנֶה־לּ֣וֹ בַ֔יִת כִּ֖י אִם־לְהַקְטִ֥יר לְפָנָֽיו׃
+TOK: 0:וּמִ֤י 1:יַעֲצָר־ 2:כֹּ֙חַ֙ 3:לִבְנֽוֹת־ 4:ל֣וֹ 5:בַ֔יִת 6:כִּ֧י 7:הַשָּׁמַ֛יִם 8:וּשְׁמֵ֥י 9:הַשָּׁמַ֖יִם 10:לֹ֣א 11:יְכַלְכְּלֻ֑הוּ 12:וּמִ֤י 13:אֲנִי֙ 14:אֲשֶׁ֣ר 15:אֶבְנֶה־ 16:לּ֣וֹ 17:בַ֔יִת 18:כִּ֖י 19:אִם־ 20:לְהַקְטִ֥יר 21:לְפָנָֽיו׃
+EN: But who is able to#0 build#0 a#0 house#0 for#0 Him#0, since the#0 heavens#0, even the#1 highest heavens#1, cannot contain Him#1? Who then am I#0, that I#1 should build#1 a#1 house#1 for#1 Him#2, except as a#2 place to#1 burn sacrifices before Him#3?
+g 0 = But who
+g 3 = to#0 build
+g 4 = for#0 Him
+g 5 = a#0 house
+g 6 = since
+g 7 = the#0 heavens
+g 8 9 = even the highest heavens
+g 10 = cannot
+g 11 = contain Him
+g 12 = Who then
+g 13 = I#0
+g 14 = that
+g 15 = I#1 should build
+g 16 = for#1 Him
+g 17 = a#1 house
+g 20 = to#1 burn sacrifices
+g 21 = before Him
+g 1 2 = is able
+g 18 19 = except
+t am = English supplies the copula in the question.
+t as a place = English supplies the purpose noun.
+
+@ 2:7
+HE: וְעַתָּ֡ה שְֽׁלַֽח־לִ֣י אִישׁ־חָכָ֡ם לַעֲשׂוֹת֩ בַּזָּהָ֨ב וּבַכֶּ֜סֶף וּבַנְּחֹ֣שֶׁת וּבַבַּרְזֶ֗ל וּבָֽאַרְגְּוָן֙ וְכַרְמִ֣יל וּתְכֵ֔לֶת וְיֹדֵ֖עַ לְפַתֵּ֣חַ פִּתּוּחִ֑ים עִם־הַֽחֲכָמִ֗ים אֲשֶׁ֤ר עִמִּי֙ בִּֽיהוּדָ֣ה וּבִֽירוּשָׁלִַ֔ם אֲשֶׁ֥ר הֵכִ֖ין דָּוִ֥יד אָבִֽי׃
+TOK: 0:וְעַתָּ֡ה 1:שְֽׁלַֽח־ 2:לִ֣י 3:אִישׁ־ 4:חָכָ֡ם 5:לַעֲשׂוֹת֩ 6:בַּזָּהָ֨ב 7:וּבַכֶּ֜סֶף 8:וּבַנְּחֹ֣שֶׁת 9:וּבַבַּרְזֶ֗ל 10:וּבָֽאַרְגְּוָן֙ 11:וְכַרְמִ֣יל 12:וּתְכֵ֔לֶת 13:וְיֹדֵ֖עַ 14:לְפַתֵּ֣חַ 15:פִּתּוּחִ֑ים 16:עִם־ 17:הַֽחֲכָמִ֗ים 18:אֲשֶׁ֤ר 19:עִמִּי֙ 20:בִּֽיהוּדָ֣ה 21:וּבִֽירוּשָׁלִַ֔ם 22:אֲשֶׁ֥ר 23:הֵכִ֖ין 24:דָּוִ֥יד 25:אָבִֽי׃
+EN: Send me, therefore, a craftsman skilled in#0 engraving to work#0 with#0 gold and#0 silver, with#1 bronze and#1 iron, and#2 with#2 purple, crimson, and#3 blue yarn. He will work#1 with#3 my#0 craftsmen in#1 Judah and#4 Jerusalem, whom my#1 father David provided.
+g 0 = therefore
+g 1 = Send
+g 2 = me
+g 5 = to work
+g 6 = with#0 gold
+g 7 = and#0 silver
+g 8 = with#1 bronze
+g 9 = and#1 iron
+g 10 = and#2 with purple
+g 11 = crimson
+g 12 = and#3 blue yarn
+g 13 = skilled
+g 20 = in#1 Judah
+g 21 = and#4 Jerusalem
+g 22 = whom
+g 23 = provided
+g 24 = David
+g 25 = my#1 father
+g 3 4 = a craftsman
+g 14 15 = in#0 engraving
+g 16 = with#3
+g 17 = craftsmen
+g 19 = my#0
+s 18 = English uses a possessive rather than a relative clause.
+t He will work = English supplies the second predicate to explain with whom the artisan will work.
+
+@ 2:8
+HE: וּֽשְׁלַֽח־לִי֩ עֲצֵ֨י אֲרָזִ֜ים בְּרוֹשִׁ֣ים וְאַלְגּוּמִּים֮ מֵֽהַלְּבָנוֹן֒ כִּ֚י אֲנִ֣י יָדַ֔עְתִּי אֲשֶׁ֤ר עֲבָדֶ֙יךָ֙ יֽוֹדְעִ֔ים לִכְר֖וֹת עֲצֵ֣י לְבָנ֑וֹן וְהִנֵּ֥ה עֲבָדַ֖י עִם־עֲבָדֶֽיךָ׃
+TOK: 0:וּֽשְׁלַֽח־ 1:לִי֩ 2:עֲצֵ֨י 3:אֲרָזִ֜ים 4:בְּרוֹשִׁ֣ים 5:וְאַלְגּוּמִּים֮ 6:מֵֽהַלְּבָנוֹן֒ 7:כִּ֚י 8:אֲנִ֣י 9:יָדַ֔עְתִּי 10:אֲשֶׁ֤ר 11:עֲבָדֶ֙יךָ֙ 12:יֽוֹדְעִ֔ים 13:לִכְר֖וֹת 14:עֲצֵ֣י 15:לְבָנ֑וֹן 16:וְהִנֵּ֥ה 17:עֲבָדַ֖י 18:עִם־ 19:עֲבָדֶֽיךָ׃
+EN: Send me also cedar, cypress, and algum logs from Lebanon, for I know that your servants#0 have skill to cut timber there. And indeed, my servants#1 will work with yours
+g 2 = logs
+g 3 = cedar
+g 4 = cypress
+g 5 = and algum
+g 6 = from Lebanon
+g 7 = for
+g 8 = I
+g 9 = know
+g 10 = that
+g 11 = your servants
+g 12 = have skill
+g 13 = to cut
+g 14 = timber
+g 15 = there
+g 16 = And indeed
+g 17 = my servants
+g 18 = will work with
+g 19 = yours
+g 0 = Send + also
+g 1 = me
+
+@ 2:9
+HE: וּלְהָכִ֥ין לִ֛י עֵצִ֖ים לָרֹ֑ב כִּ֥י הַבַּ֛יִת אֲשֶׁר־אֲנִ֥י בוֹנֶ֖ה גָּד֥וֹל וְהַפְלֵֽא׃
+TOK: 0:וּלְהָכִ֥ין 1:לִ֛י 2:עֵצִ֖ים 3:לָרֹ֑ב 4:כִּ֥י 5:הַבַּ֛יִת 6:אֲשֶׁר־ 7:אֲנִ֥י 8:בוֹנֶ֖ה 9:גָּד֥וֹל 10:וְהַפְלֵֽא׃
+EN: to prepare for me timber in abundance, because the temple I am building will be great and wonderful.
+g 0 = to prepare
+g 1 = for me
+g 2 = timber
+g 3 = in abundance
+g 4 = because
+g 5 = the temple
+g 7 = I
+g 8 = am building
+g 10 = and wonderful
+g 9 = great
+s 6 = English uses a zero relative after the temple.
+t will be = English supplies the future copula before the two descriptions.
+
+@ 2:10
+HE: וְהִנֵּ֣ה לַֽחֹטְבִ֣ים׀ לְֽכֹרְתֵ֣י׀ הָעֵצִ֡ים נָתַתִּי֩ חִטִּ֨ים׀ מַכּ֜וֹת לַעֲבָדֶ֗יךָ כֹּרִים֙ עֶשְׂרִ֣ים אֶ֔לֶף וּשְׂעֹרִ֕ים כֹּרִ֖ים עֶשְׂרִ֣ים אָ֑לֶף וְיַ֗יִן בַּתִּים֙ עֶשְׂרִ֣ים אֶ֔לֶף וְשֶׁ֕מֶן בַּתִּ֖ים עֶשְׂרִ֥ים אָֽלֶף׃
+TOK: 0:וְהִנֵּ֣ה 1:לַֽחֹטְבִ֣ים׀ 2:לְֽכֹרְתֵ֣י׀ 3:הָעֵצִ֡ים 4:נָתַתִּי֩ 5:חִטִּ֨ים׀ 6:מַכּ֜וֹת 7:לַעֲבָדֶ֗יךָ 8:כֹּרִים֙ 9:עֶשְׂרִ֣ים 10:אֶ֔לֶף 11:וּשְׂעֹרִ֕ים 12:כֹּרִ֖ים 13:עֶשְׂרִ֣ים 14:אָ֑לֶף 15:וְיַ֗יִן 16:בַּתִּים֙ 17:עֶשְׂרִ֣ים 18:אֶ֔לֶף 19:וְשֶׁ֕מֶן 20:בַּתִּ֖ים 21:עֶשְׂרִ֥ים 22:אָֽלֶף׃
+EN: I will pay your servants, the woodcutters, 20#0,000#0 cors#0 of#0 ground wheat, 20#1,000#1 cors#1 of#1 barley, 20#2,000#2 baths#0 of#2 wine, and 20#3,000#3 baths#1 of#3 olive oil.”
+g 4 = I will pay
+g 7 = your servants
+g 8 = cors#0
+g 9 10 = 20#0,000
+g 11 = of#1 barley
+g 12 = cors#1
+g 13 14 = 20#1,000
+g 15 = of#2 wine
+g 16 = baths#0
+g 17 18 = 20#2,000
+g 20 = baths#1
+g 1 2 3 = the woodcutters
+g 5 = of#0 + wheat
+g 6 = ground
+g 19 = and + of#3 olive oil
+g 21 22 = 20#3,000
+s 0 = English leaves the introductory attention marker unexpressed.
+
+@ 2:11
+HE: וַיֹּ֨אמֶר חוּרָ֤ם מֶֽלֶךְ־צֹר֙ בִּכְתָ֔ב וַיִּשְׁלַ֖ח אֶל־שְׁלֹמֹ֑ה בְּאַהֲבַ֤ת יְהוָה֙ אֶת־עַמּ֔וֹ נְתָנְךָ֥ עֲלֵיהֶ֖ם מֶֽלֶךְ׃
+TOK: 0:וַיֹּ֨אמֶר 1:חוּרָ֤ם 2:מֶֽלֶךְ־ 3:צֹר֙ 4:בִּכְתָ֔ב 5:וַיִּשְׁלַ֖ח 6:אֶל־ 7:שְׁלֹמֹ֑ה 8:בְּאַהֲבַ֤ת 9:יְהוָה֙ 10:אֶת־ 11:עַמּ֔וֹ 12:נְתָנְךָ֥ 13:עֲלֵיהֶ֖ם 14:מֶֽלֶךְ׃
+EN: Then Hiram king#0 of Tyre wrote a letter in reply to Solomon:  “Because the LORD loves His people, He has set you over them as king#1.”
+g 0 = Then
+g 1 = Hiram
+g 2 = king#0
+g 3 = of Tyre
+g 6 = to
+g 7 = Solomon
+g 11 = His people
+g 12 = He has set you
+g 13 = over them
+g 14 = as king
+g 4 = a letter
+g 5 = wrote + in reply
+g 8 = Because + loves
+g 9 = the LORD
+s 10 = The direct-object marker has no separate English word.
+
+@ 2:12
+HE: וַיֹּאמֶר֮ חוּרָם֒ בָּר֤וּךְ יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁ֣ר עָשָׂ֔ה אֶת־הַשָּׁמַ֖יִם וְאֶת־הָאָ֑רֶץ אֲשֶׁ֣ר נָתַן֩ לְדָוִ֨יד הַמֶּ֜לֶךְ בֵּ֣ן חָכָ֗ם יוֹדֵ֙עַ֙ שֵׂ֣כֶל וּבִינָ֔ה אֲשֶׁ֤ר יִבְנֶה־בַּ֙יִת֙ לַיהוָ֔ה וּבַ֖יִת לְמַלְכוּתֽוֹ׃
+TOK: 0:וַיֹּאמֶר֮ 1:חוּרָם֒ 2:בָּר֤וּךְ 3:יְהוָה֙ 4:אֱלֹהֵ֣י 5:יִשְׂרָאֵ֔ל 6:אֲשֶׁ֣ר 7:עָשָׂ֔ה 8:אֶת־ 9:הַשָּׁמַ֖יִם 10:וְאֶת־ 11:הָאָ֑רֶץ 12:אֲשֶׁ֣ר 13:נָתַן֩ 14:לְדָוִ֨יד 15:הַמֶּ֜לֶךְ 16:בֵּ֣ן 17:חָכָ֗ם 18:יוֹדֵ֙עַ֙ 19:שֵׂ֣כֶל 20:וּבִינָ֔ה 21:אֲשֶׁ֤ר 22:יִבְנֶה־ 23:בַּ֙יִת֙ 24:לַיהוָ֔ה 25:וּבַ֖יִת 26:לְמַלְכוּתֽוֹ׃
+EN: And Hiram added:  “Blessed be the#0 LORD#0, the#1 God of Israel, who#0 made the#2 heavens and#0 the#3 earth! He has given King David a#0 wise son with insight and#1 understanding, who#1 will build a#1 temple for#0 the#4 LORD#1 and#2 a#2 royal palace for#1 himself.
+g 0 = And + added
+g 1 = Hiram
+g 2 = Blessed
+g 3 = the#0 LORD
+g 4 = the#1 God
+g 5 = of Israel
+g 6 = who#0
+g 7 = made
+g 9 = the#2 heavens
+g 10 = and#0
+g 11 = the#3 earth
+g 12 = He
+g 13 = has given
+g 14 = David
+g 15 = King
+g 16 = son
+g 17 = a#0 wise
+g 20 = and#1 understanding
+g 21 = who#1
+g 22 = will build
+g 23 = a#1 temple
+g 24 = for#0 the LORD
+g 18 19 = with insight
+g 25 = and#2 + palace
+g 26 = a#2 royal + for#1 himself
+s 8 = The direct-object marker has no separate English word.
+t be = English supplies the optative copula following the participle.
+
+@ 2:13
+HE: וְעַתָּ֗ה שָׁלַ֧חְתִּי אִישׁ־חָכָ֛ם יוֹדֵ֥עַ בִּינָ֖ה לְחוּרָ֥ם אָבִֽי׃
+TOK: 0:וְעַתָּ֗ה 1:שָׁלַ֧חְתִּי 2:אִישׁ־ 3:חָכָ֛ם 4:יוֹדֵ֥עַ 5:בִּינָ֖ה 6:לְחוּרָ֥ם 7:אָבִֽי׃
+EN: So now I am sending you Huram-abi, a skillful man endowed with creativity.
+g 2 = man
+g 3 = a skillful
+g 4 = endowed
+g 5 = with creativity
+g 0 = So now
+g 1 = I am sending
+g 6 7 = Huram-abi
+t you = English supplies the recipient understood from context.
+
+@ 2:14
+HE: בֶּן־אִשָּׁ֞ה מִן־בְּנ֣וֹת דָּ֗ן וְאָבִ֣יו אִישׁ־צֹרִ֡י יוֹדֵ֡עַ לַעֲשׂ֣וֹת בַּזָּֽהָב־וּ֠בַכֶּסֶף בַּנְּחֹ֨שֶׁת בַּבַּרְזֶ֜ל בָּאֲבָנִ֣ים וּבָעֵצִ֗ים בָּאַרְגָּמָ֤ן בַּתְּכֵ֙לֶת֙ וּבַבּ֣וּץ וּבַכַּרְמִ֔יל וּלְפַתֵּ֙חַ֙ כָּל־פִּתּ֔וּחַ וְלַחְשֹׁ֖ב כָּל־מַחֲשָׁ֑בֶת אֲשֶׁ֤ר יִנָּֽתֶן־לוֹ֙ עִם־חֲכָמֶ֔יךָ וְֽחַכְמֵ֔י אֲדֹנִ֖י דָּוִ֥יד אָבִֽיךָ׃
+TOK: 0:בֶּן־ 1:אִשָּׁ֞ה 2:מִן־ 3:בְּנ֣וֹת 4:דָּ֗ן 5:וְאָבִ֣יו 6:אִישׁ־ 7:צֹרִ֡י 8:יוֹדֵ֡עַ 9:לַעֲשׂ֣וֹת 10:בַּזָּֽהָב־ 11:וּ֠בַכֶּסֶף 12:בַּנְּחֹ֨שֶׁת 13:בַּבַּרְזֶ֜ל 14:בָּאֲבָנִ֣ים 15:וּבָעֵצִ֗ים 16:בָּאַרְגָּמָ֤ן 17:בַּתְּכֵ֙לֶת֙ 18:וּבַבּ֣וּץ 19:וּבַכַּרְמִ֔יל 20:וּלְפַתֵּ֙חַ֙ 21:כָּל־ 22:פִּתּ֔וּחַ 23:וְלַחְשֹׁ֖ב 24:כָּל־ 25:מַחֲשָׁ֑בֶת 26:אֲשֶׁ֤ר 27:יִנָּֽתֶן־ 28:לוֹ֙ 29:עִם־ 30:חֲכָמֶ֔יךָ 31:וְֽחַכְמֵ֔י 32:אֲדֹנִ֖י 33:דָּוִ֥יד 34:אָבִֽיךָ׃
+EN: He#0 is#0 the#0 son of#0 a#0 woman from the#1 daughters of#1 Dan, and#0 his father#0 is#1 a#1 man of#2 Tyre. He#1 is#2 skilled in#0 work#0 with#0 gold and#1 silver, bronze and#2 iron, stone and#3 wood, purple, blue, and#4 crimson yarn, and#5 fine linen. He#2 is#3 experienced in#1 every kind of#3 engraving and#6 can execute any design that is#4 given him. He#3 will work#1 with#1 your#0 craftsmen and#7 with#2 those of#4 my lord, your#1 father#1 David.
+g 1 = of#0 a woman
+g 2 = from
+g 3 = the#1 daughters
+g 4 = of#1 Dan
+g 5 = and#0 his father
+g 6 = a#1 man
+g 7 = of#2 Tyre
+g 9 = in#0 work
+g 10 = with#0 gold
+g 11 = and#1 silver
+g 12 = bronze
+g 13 = and#2 iron
+g 14 = stone
+g 15 = and#3 wood
+g 16 = purple
+g 17 = blue
+g 18 = and#5 fine linen
+g 19 = and#4 crimson yarn
+g 23 = and#6 can execute
+g 24 = any
+g 25 = design
+g 26 = that
+g 27 = is#4 given
+g 28 = him
+g 30 = your#0 craftsmen
+g 31 = and#7 with those
+g 32 = of#4 my lord
+g 33 = David
+g 34 = your#1 father
+g 0 = the#0 son
+g 8 = is#2 skilled
+g 20 22 = is#3 experienced in + of#3 engraving
+g 21 = every kind
+g 29 = with#1
+t He#0 is = English supplies the subject and copula in the family description.
+t is#1 = English supplies the copula before the father's origin.
+t He#1 = English supplies the explicit subject before the craft description.
+t He#2 = English repeats the subject in the engraving clause.
+t He#3 will work = English supplies the predicate before the accompaniment phrase.
+
+@ 2:15
+HE: וְ֠עַתָּה הַחִטִּ֨ים וְהַשְּׂעֹרִ֜ים הַשֶּׁ֤מֶן וְהַיַּ֙יִן֙ אֲשֶׁ֣ר אָמַ֣ר אֲדֹנִ֔י יִשְׁלַ֖ח לַעֲבָדָֽיו׃
+TOK: 0:וְ֠עַתָּה 1:הַחִטִּ֨ים 2:וְהַשְּׂעֹרִ֜ים 3:הַשֶּׁ֤מֶן 4:וְהַיַּ֙יִן֙ 5:אֲשֶׁ֣ר 6:אָמַ֣ר 7:אֲדֹנִ֔י 8:יִשְׁלַ֖ח 9:לַעֲבָדָֽיו׃
+EN: Now let my lord send to his servants the wheat, barley, olive oil, and wine he promised.
+g 0 = Now
+g 1 = the wheat
+g 2 = barley
+g 3 = olive oil
+g 4 = and wine
+g 6 = he promised
+g 7 = my lord
+g 8 = let + send
+g 9 = to his servants
+s 5 = English uses a zero relative before the clause about the promise.
+
+@ 2:16
+HE: וַ֠אֲנַחְנוּ נִכְרֹ֨ת עֵצִ֤ים מִן־הַלְּבָנוֹן֙ כְּכָל־צָרְכֶּ֔ךָ וּנְבִיאֵ֥ם לְךָ֛ רַפְסֹד֖וֹת עַל־יָ֣ם יָפ֑וֹ וְאַתָּ֛ה תַּעֲלֶ֥ה אֹתָ֖ם יְרוּשָׁלִָֽם׃
+TOK: 0:וַ֠אֲנַחְנוּ 1:נִכְרֹ֨ת 2:עֵצִ֤ים 3:מִן־ 4:הַלְּבָנוֹן֙ 5:כְּכָל־ 6:צָרְכֶּ֔ךָ 7:וּנְבִיאֵ֥ם 8:לְךָ֛ 9:רַפְסֹד֖וֹת 10:עַל־ 11:יָ֣ם 12:יָפ֑וֹ 13:וְאַתָּ֛ה 14:תַּעֲלֶ֥ה 15:אֹתָ֖ם 16:יְרוּשָׁלִָֽם׃
+EN: We will#0 cut logs from Lebanon, as#0 many as#1 you#0 need, and we will#1 float them#0 to#0 you#1 as#2 rafts by sea down to#1 Joppa. Then you#2 can take them#1 up to#2 Jerusalem.”
+g 0 = We
+g 1 = will#0 cut
+g 2 = logs
+g 3 = from
+g 4 = Lebanon
+g 5 = as#0 many
+g 6 = as#1 you need
+g 7 = and we will float them
+g 8 = to#0 you
+g 9 = as#2 rafts
+g 10 = by
+g 11 = sea
+g 13 = Then you
+g 16 = to#2 Jerusalem
+g 12 = to#1 Joppa
+g 14 = can take + up
+g 15 = them#1
+t down = English supplies the direction of the sea route.
+
+@ 2:17
+HE: וַיִּסְפֹּ֣ר שְׁלֹמֹ֗ה כָּל־הָאֲנָשִׁ֤ים הַגֵּירִים֙ אֲשֶׁר֙ בְּאֶ֣רֶץ יִשְׂרָאֵ֔ל אַחֲרֵ֣י הַסְּפָ֔ר אֲשֶׁ֥ר סְפָרָ֖ם דָּוִ֣יד אָבִ֑יו וַיִּמָּצְא֗וּ מֵאָ֤ה וַחֲמִשִּׁים֙ אֶ֔לֶף וּשְׁלֹ֥שֶׁת אֲלָפִ֖ים וְשֵׁ֥שׁ מֵאֽוֹת׃
+TOK: 0:וַיִּסְפֹּ֣ר 1:שְׁלֹמֹ֗ה 2:כָּל־ 3:הָאֲנָשִׁ֤ים 4:הַגֵּירִים֙ 5:אֲשֶׁר֙ 6:בְּאֶ֣רֶץ 7:יִשְׂרָאֵ֔ל 8:אַחֲרֵ֣י 9:הַסְּפָ֔ר 10:אֲשֶׁ֥ר 11:סְפָרָ֖ם 12:דָּוִ֣יד 13:אָבִ֑יו 14:וַיִּמָּצְא֗וּ 15:מֵאָ֤ה 16:וַחֲמִשִּׁים֙ 17:אֶ֔לֶף 18:וּשְׁלֹ֥שֶׁת 19:אֲלָפִ֖ים 20:וְשֵׁ֥שׁ 21:מֵאֽוֹת׃
+EN: Solomon numbered all#0 the#0 foreign men in#0 the#1 land of Israel following the#2 census his father David had conducted, and there were found to be 153,600 in#1 all#1.
+g 0 = numbered
+g 1 = Solomon
+g 2 = all#0
+g 3 = men
+g 4 = the#0 foreign
+g 6 = in#0 the land
+g 7 = of Israel
+g 8 = following
+g 9 = the#2 census
+g 12 = David
+g 13 = his father
+g 14 = and there were found to be
+g 11 = had conducted
+g 15 16 17 18 19 20 21 = 153,600
+s 5 10 = English uses a prepositional phrase for the location and a zero relative for the census.
+t in#1 all = English supplies the expression introducing the total.
+
+@ 2:18
+HE: וַיַּ֨עַשׂ מֵהֶ֜ם שִׁבְעִ֥ים אֶ֙לֶף֙ סַבָּ֔ל וּשְׁמֹנִ֥ים אֶ֖לֶף חֹצֵ֣ב בָּהָ֑ר וּשְׁלֹ֤שֶׁת אֲלָפִים֙ וְשֵׁ֣שׁ מֵא֔וֹת מְנַצְּחִ֖ים לְהַעֲבִ֥יד אֶת־הָעָֽם׃
+TOK: 0:וַיַּ֨עַשׂ 1:מֵהֶ֜ם 2:שִׁבְעִ֥ים 3:אֶ֙לֶף֙ 4:סַבָּ֔ל 5:וּשְׁמֹנִ֥ים 6:אֶ֖לֶף 7:חֹצֵ֣ב 8:בָּהָ֑ר 9:וּשְׁלֹ֤שֶׁת 10:אֲלָפִים֙ 11:וְשֵׁ֣שׁ 12:מֵא֔וֹת 13:מְנַצְּחִ֖ים 14:לְהַעֲבִ֥יד 15:אֶת־ 16:הָעָֽם׃
+EN: Solomon made 70,000#0 of them porters, 80,000#1 stonecutters in the mountains, and 3,600 supervisors.
+g 4 = porters
+g 5 6 = 80,000
+g 7 = stonecutters
+g 8 = in the mountains
+g 13 = supervisors
+g 0 = made
+g 1 = of them
+g 2 3 = 70,000
+g 9 10 11 12 = and 3,600
+s 14 15 16 = English leaves the supervisors’ stated task implicit.
+t Solomon = English names the subject inferred from the prior verse.
