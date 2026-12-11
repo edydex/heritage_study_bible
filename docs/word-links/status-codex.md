@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT, Leviticus complete through both review passes. 855 installed verses in 27 chapters. The peer retained 10,692 groups and replaced 44 with 29. Checked 23 registered readings and followed 4. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
 - UKRK OT, 1 Kings complete through both review passes. 817 installed verses in 22 chapters. The peer retained 11,338 groups and replaced 139 with 101. Checked 71 registered readings and followed 10. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
 
 - UKRK OT, 1 Samuel complete through both review passes. 811 installed verses in 31 chapters. The peer retained 11,233 groups and replaced 183 with 126. Checked 160 registered readings and followed 33. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
