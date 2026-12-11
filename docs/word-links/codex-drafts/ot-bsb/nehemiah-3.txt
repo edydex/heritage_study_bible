@@ -1,0 +1,648 @@
+# Old Testament BSB review: Nehemiah 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: וַיָּ֡קָם אֶלְיָשִׁיב֩ הַכֹּהֵ֨ן הַגָּד֜וֹל וְאֶחָ֣יו הַכֹּהֲנִ֗ים וַיִּבְנוּ֙ אֶת־שַׁ֣עַר הַצֹּ֔אן הֵ֣מָּה קִדְּשׁ֔וּהוּ וַֽיַּעֲמִ֖ידוּ דַּלְתֹתָ֑יו וְעַד־מִגְדַּ֤ל הַמֵּאָה֙ קִדְּשׁ֔וּהוּ עַ֖ד מִגְדַּ֥ל חֲנַנְאֵֽל׃
+TOK: 0:וַיָּ֡קָם 1:אֶלְיָשִׁיב֩ 2:הַכֹּהֵ֨ן 3:הַגָּד֜וֹל 4:וְאֶחָ֣יו 5:הַכֹּהֲנִ֗ים 6:וַיִּבְנוּ֙ 7:אֶת־ 8:שַׁ֣עַר 9:הַצֹּ֔אן 10:הֵ֣מָּה 11:קִדְּשׁ֔וּהוּ 12:וַֽיַּעֲמִ֖ידוּ 13:דַּלְתֹתָ֑יו 14:וְעַד־ 15:מִגְדַּ֤ל 16:הַמֵּאָה֙ 17:קִדְּשׁ֔וּהוּ 18:עַ֖ד 19:מִגְדַּ֥ל 20:חֲנַנְאֵֽל׃
+EN: At the#0 Sheep Gate, Eliashib the#1 high priest and#0 his fellow priests began rebuilding. They dedicated#0 it and#1 installed its doors. After building as#0 far as#1 the#2 Tower#0 of#0 the#3 Hundred and#2 the#4 Tower#1 of#1 Hananel, they dedicated#1 the#5 wall.
+g 0 = began
+g 1 = Eliashib
+g 2 = priest
+g 3 = the#1 high
+g 4 = and#0 his fellow
+g 5 = priests
+g 6 = rebuilding
+g 8 = Gate
+g 10 = They
+g 11 = dedicated#0 it
+g 12 = and#1 installed
+g 13 = its doors
+g 15 = the#2 Tower
+g 16 = of#0 the Hundred
+g 17 = they dedicated
+g 20 = of#1 Hananel
+g 9 = the#0 Sheep
+g 14 = as#0 far as
+g 19 = the#4 Tower
+s 7 = Direct-object marker without independent English wording.
+s 18 = The limit is carried by the first as far as in the BSB.
+t At = English presents the location first instead of making the gate the object of rebuilding.
+t After building = English carries over the building activity to give the extent of the work its own clause.
+t and#2 = English coordinates the second tower with the first without a repeated limit phrase.
+t the#5 wall = English states what was dedicated from the preceding description.
+
+@ 3:2
+HE: וְעַל־יָד֥וֹ בָנ֖וּ אַנְשֵׁ֣י יְרֵח֑וֹ וְעַל־יָד֣וֹ בָנָ֔ה זַכּ֖וּר בֶּן־אִמְרִֽי׃
+TOK: 0:וְעַל־ 1:יָד֥וֹ 2:בָנ֖וּ 3:אַנְשֵׁ֣י 4:יְרֵח֑וֹ 5:וְעַל־ 6:יָד֣וֹ 7:בָנָ֔ה 8:זַכּ֖וּר 9:בֶּן־ 10:אִמְרִֽי׃
+EN: The men of#0 Jericho built#0 next#0 to#0 Eliashib, and Zaccur son of#1 Imri built#1 next#1 to#1 them.
+g 2 = built#0
+g 5 = and + next#1
+g 6 = to#1 them
+g 7 = built#1
+g 8 = Zaccur
+g 9 = son
+g 10 = of#1 Imri
+g 0 1 = next#0 to
+g 3 = The men
+g 4 = of#0 Jericho
+t Eliashib = English names the person expressed through a bound possessive in the proximity expression.
+
+@ 3:3
+HE: וְאֵת֙ שַׁ֣עַר הַדָּגִ֔ים בָּנ֖וּ בְּנֵ֣י הַסְּנָאָ֑ה הֵ֣מָּה קֵר֔וּהוּ וַֽיַּעֲמִ֙ידוּ֙ דַּלְתֹתָ֔יו מַנְעוּלָ֖יו וּבְרִיחָֽיו׃
+TOK: 0:וְאֵת֙ 1:שַׁ֣עַר 2:הַדָּגִ֔ים 3:בָּנ֖וּ 4:בְּנֵ֣י 5:הַסְּנָאָ֑ה 6:הֵ֣מָּה 7:קֵר֔וּהוּ 8:וַֽיַּעֲמִ֙ידוּ֙ 9:דַּלְתֹתָ֔יו 10:מַנְעוּלָ֖יו 11:וּבְרִיחָֽיו׃
+EN: The Fish Gate was rebuilt by the sons of Hassenaah. They laid its#0 beams and#0 installed its#1 doors, bolts, and#1 bars.
+g 1 = Gate
+g 2 = The Fish
+g 3 = was rebuilt
+g 4 = by the sons
+g 5 = of Hassenaah
+g 6 = They
+g 7 = laid its beams
+g 8 = and#0 installed
+g 9 = its#1 doors
+g 10 = bolts
+g 11 = and#1 bars
+s 0 = The direct-object marker and narrative coordinator have no independent English wording in the passive clause.
+
+@ 3:4
+HE: וְעַל־יָדָ֣ם הֶחֱזִ֗יק מְרֵמ֤וֹת בֶּן־אוּרִיָּה֙ בֶּן־הַקּ֔וֹץ וְעַל־יָדָ֣ם הֶחֱזִ֔יק מְשֻׁלָּ֥ם בֶּן־בֶּרֶכְיָ֖ה בֶּן־מְשֵׁיזַבְאֵ֑ל וְעַל־יָדָ֣ם הֶֽחֱזִ֔יק צָד֖וֹק בֶּֽן־בַּעֲנָֽא׃
+TOK: 0:וְעַל־ 1:יָדָ֣ם 2:הֶחֱזִ֗יק 3:מְרֵמ֤וֹת 4:בֶּן־ 5:אוּרִיָּה֙ 6:בֶּן־ 7:הַקּ֔וֹץ 8:וְעַל־ 9:יָדָ֣ם 10:הֶחֱזִ֔יק 11:מְשֻׁלָּ֥ם 12:בֶּן־ 13:בֶּרֶכְיָ֖ה 14:בֶּן־ 15:מְשֵׁיזַבְאֵ֑ל 16:וְעַל־ 17:יָדָ֣ם 18:הֶֽחֱזִ֔יק 19:צָד֖וֹק 20:בֶּֽן־ 21:בַּעֲנָֽא׃
+EN: Next#0 to#0 them, Meremoth son#0 of#0 Uriah, the#0 son#1 of#1 Hakkoz, made#0 repairs#0. Next#1 to#1 him#0, Meshullam son#2 of#2 Berechiah, the#1 son#3 of#3 Meshezabel, made#1 repairs#1; and next to#2 him#1, Zadok son#4 of#4 Baana made#2 repairs#2 as well.
+g 0 = Next#0
+g 1 = to#0 them
+g 2 = made#0 repairs
+g 3 = Meremoth
+g 4 = son#0
+g 5 = of#0 Uriah
+g 6 = the#0 son
+g 7 = of#1 Hakkoz
+g 8 = Next#1
+g 9 = to#1 him
+g 10 = made#1 repairs
+g 11 = Meshullam
+g 12 = son#2
+g 13 = of#2 Berechiah
+g 14 = the#1 son
+g 15 = of#3 Meshezabel
+g 16 = and next
+g 17 = to#2 him
+g 19 = Zadok
+g 20 = son#4
+g 21 = of#4 Baana
+g 18 = made#2 repairs
+t as well = English states the addition to the preceding lists explicitly.
+
+@ 3:5
+HE: וְעַל־יָדָ֖ם הֶחֱזִ֣יקוּ הַתְּקוֹעִ֑ים וְאַדִּֽירֵיהֶם֙ לֹא־הֵבִ֣יאוּ צַוָּרָ֔ם בַּעֲבֹדַ֖ת אֲדֹנֵיהֶֽם׃
+TOK: 0:וְעַל־ 1:יָדָ֖ם 2:הֶחֱזִ֣יקוּ 3:הַתְּקוֹעִ֑ים 4:וְאַדִּֽירֵיהֶם֙ 5:לֹא־ 6:הֵבִ֣יאוּ 7:צַוָּרָ֔ם 8:בַּעֲבֹדַ֖ת 9:אֲדֹנֵיהֶֽם׃
+EN: Next to#0 him, the#0 Tekoites made repairs, but their#0 nobles did not put their#1 shoulders to#1 the#1 work under their#2 supervisors.
+g 0 = Next
+g 1 = to#0 him
+g 2 = made repairs
+g 3 = the#0 Tekoites
+g 4 = but their nobles
+g 7 = their#1 shoulders
+g 8 = to#1 the work
+g 9 = under their supervisors
+g 5 6 = did not put
+
+@ 3:6
+HE: וְאֵת֩ שַׁ֨עַר הַיְשָׁנָ֜ה הֶחֱזִ֗יקוּ יֽוֹיָדָע֙ בֶּן־פָּסֵ֔חַ וּמְשֻׁלָּ֖ם בֶּן־בְּסֽוֹדְיָ֑ה הֵ֣מָּה קֵר֔וּהוּ וַֽיַּעֲמִ֙ידוּ֙ דַּלְתֹתָ֔יו וּמַנְעֻלָ֖יו וּבְרִיחָֽיו׃
+TOK: 0:וְאֵת֩ 1:שַׁ֨עַר 2:הַיְשָׁנָ֜ה 3:הֶחֱזִ֗יקוּ 4:יֽוֹיָדָע֙ 5:בֶּן־ 6:פָּסֵ֔חַ 7:וּמְשֻׁלָּ֖ם 8:בֶּן־ 9:בְּסֽוֹדְיָ֑ה 10:הֵ֣מָּה 11:קֵר֔וּהוּ 12:וַֽיַּעֲמִ֙ידוּ֙ 13:דַּלְתֹתָ֔יו 14:וּמַנְעֻלָ֖יו 15:וּבְרִיחָֽיו׃
+EN: The Jeshanah Gate was repaired by Joiada son#0 of#0 Paseah and#0 Meshullam son#1 of#1 Besodeiah. They laid its#0 beams and#1 installed its#1 doors, bolts, and#2 bars.
+g 1 = Gate
+g 2 = The Jeshanah
+g 3 = was repaired
+g 4 = by Joiada
+g 5 = son#0
+g 6 = of#0 Paseah
+g 7 = and#0 Meshullam
+g 8 = son#1
+g 9 = of#1 Besodeiah
+g 10 = They
+g 11 = laid its beams
+g 12 = and#1 installed
+g 13 = its#1 doors
+g 14 = bolts
+g 15 = and#2 bars
+s 0 = The direct-object marker and narrative coordinator have no independent English wording in the passive clause.
+
+@ 3:7
+HE: וְעַל־יָדָ֨ם הֶחֱזִ֜יק מְלַטְיָ֣ה הַגִּבְעֹנִ֗י וְיָדוֹן֙ הַמֵּרֹ֣נֹתִ֔י אַנְשֵׁ֥י גִבְע֖וֹן וְהַמִּצְפָּ֑ה לְכִסֵּ֕א פַּחַ֖ת עֵ֥בֶר הַנָּהָֽר׃
+TOK: 0:וְעַל־ 1:יָדָ֨ם 2:הֶחֱזִ֜יק 3:מְלַטְיָ֣ה 4:הַגִּבְעֹנִ֗י 5:וְיָדוֹן֙ 6:הַמֵּרֹ֣נֹתִ֔י 7:אַנְשֵׁ֥י 8:גִבְע֖וֹן 9:וְהַמִּצְפָּ֑ה 10:לְכִסֵּ֕א 11:פַּחַ֖ת 12:עֵ֥בֶר 13:הַנָּהָֽר׃
+EN: Next to them, repairs were#0 made by Melatiah the#0 Gibeonite, Jadon the#1 Meronothite, and#0 the#2 men of#0 Gibeon and#1 Mizpah, who were#1 under the#3 authority of#1 the#4 governor of#2 the#5 region west of#3 the#6 Euphrates.
+g 0 = Next
+g 1 = to them
+g 2 = repairs were made
+g 3 = by Melatiah
+g 4 = the#0 Gibeonite
+g 6 = the#1 Meronothite
+g 8 = of#0 Gibeon
+g 9 = and#1 Mizpah
+g 11 = of#1 the governor
+g 12 = of#2 the region west
+g 13 = of#3 the Euphrates
+g 5 = Jadon
+g 7 = the#2 men
+g 10 = under the authority
+t and#0 = English joins the men of the two towns to the named builders.
+t who were = English puts the authority relation in a finite relative clause.
+
+@ 3:8
+HE: עַל־יָד֣וֹ הֶחֱזִ֗יק עֻזִּיאֵ֤ל בֶּֽן־חַרְהֲיָה֙ צֽוֹרְפִ֔ים וְעַל־יָד֣וֹ הֶחֱזִ֔יק חֲנַנְיָ֖ה בֶּן־הָרַקָּחִ֑ים וַיַּֽעַזְבוּ֙ יְר֣וּשָׁלִַ֔ם עַ֖ד הַחוֹמָ֥ה הָרְחָבָֽה׃
+TOK: 0:עַל־ 1:יָד֣וֹ 2:הֶחֱזִ֗יק 3:עֻזִּיאֵ֤ל 4:בֶּֽן־ 5:חַרְהֲיָה֙ 6:צֽוֹרְפִ֔ים 7:וְעַל־ 8:יָד֣וֹ 9:הֶחֱזִ֔יק 10:חֲנַנְיָ֖ה 11:בֶּן־ 12:הָרַקָּחִ֑ים 13:וַיַּֽעַזְבוּ֙ 14:יְר֣וּשָׁלִַ֔ם 15:עַ֖ד 16:הַחוֹמָ֥ה 17:הָרְחָבָֽה׃
+EN: Next to#0 them, Uzziel son#0 of#0 Harhaiah, one of#1 the#0 goldsmiths, made#0 repairs#0, and next to#1 him, Hananiah son#1 of#2 the#1 perfumer made#1 repairs#1. They fortified Jerusalem as#0 far as#1 the#2 Broad Wall.
+g 0 = Next
+g 1 = to#0 them
+g 2 = made#0 repairs
+g 3 = Uzziel
+g 4 = son#0
+g 5 = of#0 Harhaiah
+g 6 = one of the goldsmiths
+g 7 = and next
+g 8 = to#1 him
+g 9 = made#1 repairs
+g 10 = Hananiah
+g 14 = Jerusalem
+g 16 = Wall
+g 11 = son#1
+g 12 = of#2 the perfumer
+g 13 = They fortified // The BSB understands the verb in the sense of restoring or strengthening the city.
+g 15 = as#0 far as
+g 17 = the#2 Broad
+
+@ 3:9
+HE: וְעַל־יָדָ֤ם הֶחֱזִיק֙ רְפָיָ֣ה בֶן־ח֔וּר שַׂ֕ר חֲצִ֖י פֶּ֥לֶךְ יְרוּשָׁלִָֽם׃
+TOK: 0:וְעַל־ 1:יָדָ֤ם 2:הֶחֱזִיק֙ 3:רְפָיָ֣ה 4:בֶן־ 5:ח֔וּר 6:שַׂ֕ר 7:חֲצִ֖י 8:פֶּ֥לֶךְ 9:יְרוּשָׁלִָֽם׃
+EN: Next to them, Rephaiah son of#0 Hur, ruler of#1 a half-district of#2 Jerusalem, made repairs;
+g 0 = Next
+g 1 = to them
+g 2 = made repairs
+g 3 = Rephaiah
+g 4 = son
+g 5 = of#0 Hur
+g 6 = ruler
+g 9 = of#2 Jerusalem
+g 7 8 = of#1 a half-district
+
+@ 3:10
+HE: וְעַל־יָדָ֧ם הֶחֱזִ֛יק יְדָיָ֥ה בֶן־חֲרוּמַ֖ף וְנֶ֣גֶד בֵּית֑וֹ וְעַל־יָד֣וֹ הֶחֱזִ֔יק חַטּ֖וּשׁ בֶּן־חֲשַׁבְנְיָֽה׃
+TOK: 0:וְעַל־ 1:יָדָ֧ם 2:הֶחֱזִ֛יק 3:יְדָיָ֥ה 4:בֶן־ 5:חֲרוּמַ֖ף 6:וְנֶ֣גֶד 7:בֵּית֑וֹ 8:וְעַל־ 9:יָד֣וֹ 10:הֶחֱזִ֔יק 11:חַטּ֖וּשׁ 12:בֶּן־ 13:חֲשַׁבְנְיָֽה׃
+EN: next#0 to#0 him#0, Jedaiah son#0 of#0 Harumaph made#0 repairs#0 across from his house; and next#1 to#1 him#1, Hattush son#1 of#1 Hashabneiah made#1 repairs#1.
+g 0 = next#0
+g 1 = to#0 him
+g 2 = made#0 repairs
+g 3 = Jedaiah
+g 4 = son#0
+g 5 = of#0 Harumaph
+g 6 = across from
+g 7 = his house
+g 8 = and next
+g 9 = to#1 him
+g 10 = made#1 repairs
+g 11 = Hattush
+g 12 = son#1
+g 13 = of#1 Hashabneiah
+
+@ 3:11
+HE: מִדָּ֣ה שֵׁנִ֗ית הֶחֱזִיק֙ מַלְכִּיָּ֣ה בֶן־חָרִ֔ם וְחַשּׁ֖וּב בֶּן־פַּחַ֣ת מוֹאָ֑ב וְאֵ֖ת מִגְדַּ֥ל הַתַּנּוּרִֽים׃
+TOK: 0:מִדָּ֣ה 1:שֵׁנִ֗ית 2:הֶחֱזִיק֙ 3:מַלְכִּיָּ֣ה 4:בֶן־ 5:חָרִ֔ם 6:וְחַשּׁ֖וּב 7:בֶּן־ 8:פַּחַ֣ת 9:מוֹאָ֑ב 10:וְאֵ֖ת 11:מִגְדַּ֥ל 12:הַתַּנּוּרִֽים׃
+EN: Malchijah son#0 of#0 Harim and Hasshub son#1 of#1 Pahath-moab repaired another section, as#0 well as#1 the#0 Tower of#2 the#1 Ovens.
+g 0 = section
+g 1 = another
+g 2 = repaired
+g 3 = Malchijah
+g 4 = son#0
+g 5 = of#0 Harim
+g 6 = and Hasshub
+g 7 = son#1
+g 8 9 = of#1 Pahath-moab
+g 12 = of#2 the Ovens
+g 10 = as#0 well as
+g 11 = the#0 Tower
+
+@ 3:12
+HE: וְעַל־יָד֣וֹ הֶחֱזִ֗יק שַׁלּוּם֙ בֶּן־הַלּוֹחֵ֔שׁ שַׂ֕ר חֲצִ֖י פֶּ֣לֶךְ יְרוּשָׁלִָ֑ם ה֖וּא וּבְנוֹתָֽיו׃
+TOK: 0:וְעַל־ 1:יָד֣וֹ 2:הֶחֱזִ֗יק 3:שַׁלּוּם֙ 4:בֶּן־ 5:הַלּוֹחֵ֔שׁ 6:שַׂ֕ר 7:חֲצִ֖י 8:פֶּ֣לֶךְ 9:יְרוּשָׁלִָ֑ם 10:ה֖וּא 11:וּבְנוֹתָֽיו׃
+EN: And next to them, Shallum son of#0 Hallohesh, ruler of#1 the#0 other half-district of#2 Jerusalem, made repairs, with the#1 help of#3 his daughters.
+g 0 = And next
+g 1 = to them
+g 2 = made repairs
+g 3 = Shallum
+g 4 = son
+g 5 = of#0 Hallohesh
+g 6 = ruler
+g 9 = of#2 Jerusalem
+g 7 8 = of#1 + half-district
+g 11 = with the help of his daughters
+s 10 = English states the named subject once and does not repeat it by a pronoun.
+t the#0 other = English identifies the half-district as complementary to the one in v. 9.
+
+@ 3:13
+HE: אֵת֩ שַׁ֨עַר הַגַּ֜יְא הֶחֱזִ֣יק חָנוּן֮ וְיֹשְׁבֵ֣י זָנוֹחַ֒ הֵ֣מָּה בָנ֔וּהוּ וַֽיַּעֲמִ֙ידוּ֙ דַּלְתֹתָ֔יו מַנְעֻלָ֖יו וּבְרִיחָ֑יו וְאֶ֤לֶף אַמָּה֙ בַּחוֹמָ֔ה עַ֖ד שַׁ֥עַר הָשֲׁפֽוֹת׃
+TOK: 0:אֵת֩ 1:שַׁ֨עַר 2:הַגַּ֜יְא 3:הֶחֱזִ֣יק 4:חָנוּן֮ 5:וְיֹשְׁבֵ֣י 6:זָנוֹחַ֒ 7:הֵ֣מָּה 8:בָנ֔וּהוּ 9:וַֽיַּעֲמִ֙ידוּ֙ 10:דַּלְתֹתָ֔יו 11:מַנְעֻלָ֖יו 12:וּבְרִיחָ֑יו 13:וְאֶ֤לֶף 14:אַמָּה֙ 15:בַּחוֹמָ֔ה 16:עַ֖ד 17:שַׁ֥עַר 18:הָשֲׁפֽוֹת׃
+EN: The Valley Gate#0 was repaired#0 by Hanun and#0 the#0 residents of#0 Zanoah. They rebuilt it, installed its doors, bolts, and#1 bars, and#2 repaired#1 a thousand cubits of#1 the#1 wall as#0 far as#1 the#2 Dung Gate#1.
+g 1 = Gate#0
+g 2 = The Valley
+g 3 = was repaired
+g 4 = by Hanun
+g 5 = and#0 the residents
+g 6 = of#0 Zanoah
+g 7 = They
+g 8 = rebuilt it
+g 9 = installed
+g 10 = its doors
+g 11 = bolts
+g 12 = and#1 bars
+g 13 = and#2 + a thousand
+g 14 = cubits
+g 15 = of#1 the wall
+g 16 = as#0 far as
+g 17 = Gate#1
+g 18 = the#2 Dung
+s 0 = Direct-object marker without independent English wording.
+t repaired#1 = English states the understood action when giving the length of wall work.
+
+@ 3:14
+HE: וְאֵ֣ת׀ שַׁ֣עַר הָאַשְׁפּ֗וֹת הֶחֱזִיק֙ מַלְכִּיָּ֣ה בֶן־רֵכָ֔ב שַׂ֖ר פֶּ֣לֶךְ בֵּית־הַכָּ֑רֶם ה֣וּא יִבְנֶ֔נּוּ וְיַעֲמִיד֙ דַּלְתֹתָ֔יו מַנְעֻלָ֖יו וּבְרִיחָֽיו׃
+TOK: 0:וְאֵ֣ת׀ 1:שַׁ֣עַר 2:הָאַשְׁפּ֗וֹת 3:הֶחֱזִיק֙ 4:מַלְכִּיָּ֣ה 5:בֶן־ 6:רֵכָ֔ב 7:שַׂ֖ר 8:פֶּ֣לֶךְ 9:בֵּית־ 10:הַכָּ֑רֶם 11:ה֣וּא 12:יִבְנֶ֔נּוּ 13:וְיַעֲמִיד֙ 14:דַּלְתֹתָ֔יו 15:מַנְעֻלָ֖יו 16:וּבְרִיחָֽיו׃
+EN: The Dung Gate was repaired by Malchijah son of#0 Rechab, ruler of#1 the district of#2 Beth-haccherem. He rebuilt it and#0 installed its doors, bolts, and#1 bars.
+g 1 = Gate
+g 2 = The Dung
+g 3 = was repaired
+g 4 = by Malchijah
+g 5 = son
+g 6 = of#0 Rechab
+g 7 = ruler
+g 8 = of#1 the district
+g 9 10 = of#2 Beth-haccherem
+g 11 = He
+g 12 = rebuilt it
+g 13 = and#0 installed
+g 14 = its doors
+g 15 = bolts
+g 16 = and#1 bars
+s 0 = The direct-object marker and narrative coordinator have no independent English wording in the passive clause.
+
+@ 3:15
+HE: וְאֵת֩ שַׁ֨עַר הָעַ֜יִן הֶ֠חֱזִיק שַׁלּ֣וּן בֶּן־כָּל־חֹזֶה֮ שַׂ֣ר פֶּ֣לֶךְ הַמִּצְפָּה֒ ה֤וּא יִבְנֶ֙נּוּ֙ וִיטַֽלְלֶ֔נּוּ ויעמידו דַּלְתֹתָ֔יו מַנְעֻלָ֖יו וּבְרִיחָ֑יו וְ֠אֵת חוֹמַ֞ת בְּרֵכַ֤ת הַשֶּׁ֙לַח֙ לְגַן־הַמֶּ֔לֶךְ וְעַד־הַֽמַּעֲל֔וֹת הַיּוֹרְד֖וֹת מֵעִ֥יר דָּוִֽיד׃
+TOK: 0:וְאֵת֩ 1:שַׁ֨עַר 2:הָעַ֜יִן 3:הֶ֠חֱזִיק 4:שַׁלּ֣וּן 5:בֶּן־ 6:כָּל־ 7:חֹזֶה֮ 8:שַׂ֣ר 9:פֶּ֣לֶךְ 10:הַמִּצְפָּה֒ 11:ה֤וּא 12:יִבְנֶ֙נּוּ֙ 13:וִיטַֽלְלֶ֔נּוּ 14:ויעמידו 15:דַּלְתֹתָ֔יו 16:מַנְעֻלָ֖יו 17:וּבְרִיחָ֑יו 18:וְ֠אֵת 19:חוֹמַ֞ת 20:בְּרֵכַ֤ת 21:הַשֶּׁ֙לַח֙ 22:לְגַן־ 23:הַמֶּ֔לֶךְ 24:וְעַד־ 25:הַֽמַּעֲל֔וֹת 26:הַיּוֹרְד֖וֹת 27:מֵעִ֥יר 28:דָּוִֽיד׃
+EN: The Fountain Gate was repaired#0 by Shallun son of#0 Col-hozeh, ruler of#1 the#0 district of#2 Mizpah. He#0 rebuilt it#0, roofed it#1, and#0 installed its doors, bolts, and#1 bars. He#1 also repaired#1 the#1 wall of#3 the#2 Pool of#4 Shelah near the#3 king’s garden, as#0 far as#1 the#4 stairs that descend from the#5 City of#5 David.
+g 1 = Gate
+g 2 = The Fountain
+g 3 = was repaired
+g 4 = by Shallun
+g 5 = son
+g 6 7 = of#0 Col-hozeh
+g 8 = ruler
+g 9 = of#1 the district
+g 10 = of#2 Mizpah
+g 11 = He#0
+g 12 = rebuilt it
+g 13 = roofed it
+g 15 = its doors
+g 16 = bolts
+g 17 = and#1 bars
+g 20 = of#3 the Pool
+g 21 = of#4 Shelah
+g 26 = that descend
+g 27 = from the City
+g 28 = of#5 David
+g 14 = and#0 installed // Written ויעמידו; read וְיַעֲמִיד, singular in agreement with Shallun.
+g 18 = also
+g 19 = the#1 wall
+g 22 = near + garden
+g 23 = the#3 king’s
+g 24 = as#0 far as
+g 25 = the#4 stairs
+s 0 = The direct-object marker and narrative coordinator have no independent English wording in the passive clause.
+t He#1 = English repeats the familiar subject in the new repair clause.
+t repaired#1 = English repeats the action to introduce another location.
+
+@ 3:16
+HE: אַחֲרָ֤יו הֶחֱזִיק֙ נְחֶמְיָ֣ה בֶן־עַזְבּ֔וּק שַׂ֕ר חֲצִ֖י פֶּ֣לֶךְ בֵּֽית־צ֑וּר עַד־נֶ֙גֶד֙ קִבְרֵ֣י דָוִ֔יד וְעַד־הַבְּרֵכָה֙ הָעֲשׂוּיָ֔ה וְעַ֖ד בֵּ֥ית הַגִּבֹּרִֽים׃
+TOK: 0:אַחֲרָ֤יו 1:הֶחֱזִיק֙ 2:נְחֶמְיָ֣ה 3:בֶן־ 4:עַזְבּ֔וּק 5:שַׂ֕ר 6:חֲצִ֖י 7:פֶּ֣לֶךְ 8:בֵּֽית־ 9:צ֑וּר 10:עַד־ 11:נֶ֙גֶד֙ 12:קִבְרֵ֣י 13:דָוִ֔יד 14:וְעַד־ 15:הַבְּרֵכָה֙ 16:הָעֲשׂוּיָ֔ה 17:וְעַ֖ד 18:בֵּ֥ית 19:הַגִּבֹּרִֽים׃
+EN: Beyond him, Nehemiah son of#0 Azbuk, ruler of#1 a#0 half-district of#2 Beth-zur, made repairs up to a#1 point opposite the#0 tombs of#3 David, as#0 far as#1 the#1 artificial pool and the#2 House of#4 the#3 Mighty.
+g 0 = Beyond him
+g 1 = made repairs
+g 2 = Nehemiah
+g 3 = son
+g 4 = of#0 Azbuk
+g 5 = ruler
+g 8 9 = of#2 Beth-zur
+g 10 = up to
+g 12 = the#0 tombs
+g 13 = of#3 David
+g 17 = and
+g 18 = the#2 House
+g 19 = of#4 the Mighty
+g 6 7 = of#1 a half-district
+g 11 = opposite
+g 14 = as#0 far as
+g 15 = the#1 + pool
+g 16 = artificial
+t a#1 point = English makes the landmark relationship explicit.
+
+@ 3:17
+HE: אַחֲרָ֛יו הֶחֱזִ֥יקוּ הַלְוִיִּ֖ם רְח֣וּם בֶּן־בָּנִ֑י עַל־יָד֣וֹ הֶחֱזִ֗יק חֲשַׁבְיָ֛ה שַׂר־חֲצִי־פֶ֥לֶךְ קְעִילָ֖ה לְפִלְכּֽוֹ׃
+TOK: 0:אַחֲרָ֛יו 1:הֶחֱזִ֥יקוּ 2:הַלְוִיִּ֖ם 3:רְח֣וּם 4:בֶּן־ 5:בָּנִ֑י 6:עַל־ 7:יָד֣וֹ 8:הֶחֱזִ֗יק 9:חֲשַׁבְיָ֛ה 10:שַׂר־ 11:חֲצִי־ 12:פֶ֥לֶךְ 13:קְעִילָ֖ה 14:לְפִלְכּֽוֹ׃
+EN: Next to#0 him#0, the Levites made#0 repairs#0 under Rehum son of#0 Bani, and next to#1 him#1, Hashabiah, ruler of#1 a half-district#0 of#2 Keilah, made#1 repairs#1 for his district#1.
+g 0 = Next to him
+g 1 = made#0 repairs
+g 2 = the Levites
+g 4 = son
+g 5 = of#0 Bani
+g 6 = and next
+g 7 = to#1 him
+g 8 = made#1 repairs
+g 9 = Hashabiah
+g 10 = ruler
+g 13 = of#2 Keilah
+g 14 = for his district
+g 3 = Rehum
+g 11 12 = of#1 a half-district
+t under = English expresses Rehum's leadership of the Levites as a prepositional phrase.
+
+@ 3:18
+HE: אַחֲרָיו֙ הֶחֱזִ֣יקוּ אֲחֵיהֶ֔ם בַּוַּ֖י בֶּן־חֵנָדָ֑ד שַׂ֕ר חֲצִ֖י פֶּ֥לֶךְ קְעִילָֽה׃
+TOK: 0:אַחֲרָיו֙ 1:הֶחֱזִ֣יקוּ 2:אֲחֵיהֶ֔ם 3:בַּוַּ֖י 4:בֶּן־ 5:חֵנָדָ֑ד 6:שַׂ֕ר 7:חֲצִ֖י 8:פֶּ֥לֶךְ 9:קְעִילָֽה׃
+EN: Next to him, their countrymen made repairs under Binnui son of#0 Henadad, ruler of#1 the other half-district of#2 Keilah.
+g 0 = Next to him
+g 1 = made repairs
+g 2 = their countrymen
+g 4 = son
+g 5 = of#0 Henadad
+g 6 = ruler
+g 9 = of#2 Keilah
+g 7 8 = of#1 + half-district
+s 3 = Registered neh-3-18, where the BSB follows Binnui instead of Hebrew Bavvai.
+t the other = English identifies the second half-district from the relationship to the preceding verse.
+t under = English gives the relationship to the head of the group.
+t Binnui = Registered neh-3-18, where the BSB follows two Hebrew manuscripts and Syriac and compares the Septuagint.
+
+@ 3:19
+HE: וַיְחַזֵּ֨ק עַל־יָד֜וֹ עֵ֧זֶר בֶּן־יֵשׁ֛וּעַ שַׂ֥ר הַמִּצְפָּ֖ה מִדָּ֣ה שֵׁנִ֑ית מִנֶּ֕גֶד עֲלֹ֥ת הַנֶּ֖שֶׁק הַמִּקְצֹֽעַ׃
+TOK: 0:וַיְחַזֵּ֨ק 1:עַל־ 2:יָד֜וֹ 3:עֵ֧זֶר 4:בֶּן־ 5:יֵשׁ֛וּעַ 6:שַׂ֥ר 7:הַמִּצְפָּ֖ה 8:מִדָּ֣ה 9:שֵׁנִ֑ית 10:מִנֶּ֕גֶד 11:עֲלֹ֥ת 12:הַנֶּ֖שֶׁק 13:הַמִּקְצֹֽעַ׃
+EN: And next to#0 him, Ezer son of#0 Jeshua, ruler of#1 Mizpah, repaired another section opposite the#0 Ascent to#1 the#1 Armory, near the#2 angle in the#3 wall.
+g 2 = him
+g 3 = Ezer
+g 4 = son
+g 5 = of#0 Jeshua
+g 6 = ruler
+g 7 = of#1 Mizpah
+g 8 = section
+g 9 = another
+g 10 = opposite
+g 11 = the#0 Ascent
+g 12 = to#1 the Armory
+g 13 = near the angle
+g 0 = And + repaired
+g 1 = next to
+t in the wall = English explicitly identifies the structure where the angle is located.
+
+@ 3:20
+HE: אַחֲרָ֨יו הֶחֱרָ֧ה הֶחֱזִ֛יק בָּר֥וּךְ בֶּן־זבי מִדָּ֣ה שֵׁנִ֑ית מִן־הַ֨מִּקְצ֔וֹעַ עַד־פֶּ֙תַח֙ בֵּ֣ית אֶלְיָשִׁ֔יב הַכֹּהֵ֖ן הַגָּדֽוֹל׃
+TOK: 0:אַחֲרָ֨יו 1:הֶחֱרָ֧ה 2:הֶחֱזִ֛יק 3:בָּר֥וּךְ 4:בֶּן־ 5:זבי 6:מִדָּ֣ה 7:שֵׁנִ֑ית 8:מִן־ 9:הַ֨מִּקְצ֔וֹעַ 10:עַד־ 11:פֶּ֙תַח֙ 12:בֵּ֣ית 13:אֶלְיָשִׁ֔יב 14:הַכֹּהֵ֖ן 15:הַגָּדֽוֹל׃
+EN: Next to#0 him, Baruch son of#0 Zabbai diligently repaired another section, from the#0 angle to#1 the#1 doorway of#1 the#2 house of#2 Eliashib the#3 high priest.
+g 0 = Next to him
+g 1 = diligently
+g 2 = repaired
+g 3 = Baruch
+g 4 = son
+g 6 = section
+g 7 = another
+g 8 = from
+g 9 = the#0 angle
+g 10 = to#1
+g 11 = the#1 doorway
+g 12 = of#1 the house
+g 13 = of#2 Eliashib
+g 14 = priest
+g 15 = the#3 high
+g 5 = of#0 Zabbai // The BSB name matches the written form זבי; qere זַכַּי is Zaccai.
+
+@ 3:21
+HE: אַחֲרָ֣יו הֶחֱזִ֗יק מְרֵמ֧וֹת בֶּן־אוּרִיָּ֛ה בֶּן־הַקּ֖וֹץ מִדָּ֣ה שֵׁנִ֑ית מִפֶּ֙תַח֙ בֵּ֣ית אֶלְיָשִׁ֔יב וְעַד־תַּכְלִ֖ית בֵּ֥ית אֶלְיָשִֽׁיב׃
+TOK: 0:אַחֲרָ֣יו 1:הֶחֱזִ֗יק 2:מְרֵמ֧וֹת 3:בֶּן־ 4:אוּרִיָּ֛ה 5:בֶּן־ 6:הַקּ֖וֹץ 7:מִדָּ֣ה 8:שֵׁנִ֑ית 9:מִפֶּ֙תַח֙ 10:בֵּ֣ית 11:אֶלְיָשִׁ֔יב 12:וְעַד־ 13:תַּכְלִ֖ית 14:בֵּ֥ית 15:אֶלְיָשִֽׁיב׃
+EN: Next to#0 him, Meremoth son#0 of#0 Uriah, the#0 son#1 of#1 Hakkoz, repaired another section, from the#1 doorway of#2 the#2 house#0 of#3 Eliashib to#1 the#3 end of#4 the#4 house#1.
+g 0 = Next to him
+g 1 = repaired
+g 2 = Meremoth
+g 3 = son#0
+g 4 = of#0 Uriah
+g 5 = the#0 son
+g 6 = of#1 Hakkoz
+g 7 = section
+g 8 = another
+g 9 = from the doorway
+g 10 = of#2 the house
+g 11 = of#3 Eliashib
+g 12 = to#1
+g 13 = the#3 end
+g 14 = of#4 the house
+s 15 = English uses the name Eliashib once for both ends of his house.
+
+@ 3:22
+HE: וְאַחֲרָ֛יו הֶחֱזִ֥יקוּ הַכֹּהֲנִ֖ים אַנְשֵׁ֥י הַכִּכָּֽר׃
+TOK: 0:וְאַחֲרָ֛יו 1:הֶחֱזִ֥יקוּ 2:הַכֹּהֲנִ֖ים 3:אַנְשֵׁ֥י 4:הַכִּכָּֽר׃
+EN: And next to him, the#0 priests from the#1 surrounding area made repairs.
+g 0 = And next to him
+g 1 = made repairs
+g 2 = the#0 priests
+g 3 4 = from the surrounding area
+
+@ 3:23
+HE: אַחֲרָ֨יו הֶחֱזִ֧יק בִּנְיָמִ֛ן וְחַשּׁ֖וּב נֶ֣גֶד בֵּיתָ֑ם אַחֲרָ֣יו הֶחֱזִ֗יק עֲזַרְיָ֧ה בֶן־מַעֲשֵׂיָ֛ה בֶּן־עֲנָֽנְיָ֖ה אֵ֥צֶל בֵּיתֽוֹ׃
+TOK: 0:אַחֲרָ֨יו 1:הֶחֱזִ֧יק 2:בִּנְיָמִ֛ן 3:וְחַשּׁ֖וּב 4:נֶ֣גֶד 5:בֵּיתָ֑ם 6:אַחֲרָ֣יו 7:הֶחֱזִ֗יק 8:עֲזַרְיָ֧ה 9:בֶן־ 10:מַעֲשֵׂיָ֛ה 11:בֶּן־ 12:עֲנָֽנְיָ֖ה 13:אֵ֥צֶל 14:בֵּיתֽוֹ׃
+EN: Beyond them#0, Benjamin and#0 Hasshub made#0 repairs#0 in front of#0 their house#0, and#1 next to them#1, Azariah son#0 of#1 Maaseiah, the son#1 of#2 Ananiah, made#1 repairs#1 beside his house#1.
+g 0 = Beyond them
+g 1 = made#0 repairs
+g 2 = Benjamin
+g 3 = and#0 Hasshub
+g 7 = made#1 repairs
+g 8 = Azariah
+g 9 = son#0
+g 10 = of#1 Maaseiah
+g 11 = the son
+g 12 = of#2 Ananiah
+g 13 = beside
+g 14 = his house
+g 4 = in front of
+g 5 = their house
+g 6 = next to them
+t and#1 = English coordinates the second repair party explicitly.
+
+@ 3:24
+HE: אַחֲרָ֣יו הֶחֱזִ֗יק בִּנּ֛וּי בֶּן־חֵנָדָ֖ד מִדָּ֣ה שֵׁנִ֑ית מִבֵּ֣ית עֲזַרְיָ֔ה עַד־הַמִּקְצ֖וֹעַ וְעַד־הַפִּנָּֽה׃
+TOK: 0:אַחֲרָ֣יו 1:הֶחֱזִ֗יק 2:בִּנּ֛וּי 3:בֶּן־ 4:חֵנָדָ֖ד 5:מִדָּ֣ה 6:שֵׁנִ֑ית 7:מִבֵּ֣ית 8:עֲזַרְיָ֔ה 9:עַד־ 10:הַמִּקְצ֖וֹעַ 11:וְעַד־ 12:הַפִּנָּֽה׃
+EN: After him, Binnui son of#0 Henadad repaired another section, from the#0 house of#1 Azariah to the#1 angle and the#2 corner,
+g 0 = After him
+g 1 = repaired
+g 2 = Binnui
+g 3 = son
+g 4 = of#0 Henadad
+g 5 = section
+g 6 = another
+g 7 = from the house
+g 8 = of#1 Azariah
+g 9 = to
+g 10 = the#1 angle
+g 11 = and
+g 12 = the#2 corner
+
+@ 3:25
+HE: פָּלָ֣ל בֶּן־אוּזַי֮ מִנֶּ֣גֶד הַמִּקְצוֹעַ֒ וְהַמִּגְדָּ֗ל הַיּוֹצֵא֙ מִבֵּ֤ית הַמֶּ֙לֶךְ֙ הָֽעֶלְי֔וֹן אֲשֶׁ֖ר לַחֲצַ֣ר הַמַּטָּרָ֑ה אַחֲרָ֖יו פְּדָיָ֥ה בֶן־פַּרְעֹֽשׁ׃
+TOK: 0:פָּלָ֣ל 1:בֶּן־ 2:אוּזַי֮ 3:מִנֶּ֣גֶד 4:הַמִּקְצוֹעַ֒ 5:וְהַמִּגְדָּ֗ל 6:הַיּוֹצֵא֙ 7:מִבֵּ֤ית 8:הַמֶּ֙לֶךְ֙ 9:הָֽעֶלְי֔וֹן 10:אֲשֶׁ֖ר 11:לַחֲצַ֣ר 12:הַמַּטָּרָ֑ה 13:אַחֲרָ֖יו 14:פְּדָיָ֥ה 15:בֶן־ 16:פַּרְעֹֽשׁ׃
+EN: and#0 Palal son#0 of#0 Uzai made repairs opposite the#0 angle and#1 the#1 tower that juts out from the#2 upper palace of#1 the#3 king near the#4 courtyard of#2 the#5 guard. Next to him, Pedaiah son#1 of#3 Parosh
+g 1 = son#0
+g 2 = of#0 Uzai
+g 3 = opposite
+g 4 = the#0 angle
+g 5 = and#1 the tower
+g 6 = that juts out
+g 8 = of#1 the king
+g 11 = near the courtyard
+g 12 = of#2 the guard
+g 13 = Next to him
+g 14 = Pedaiah
+g 15 = son#1
+g 16 = of#3 Parosh
+g 0 = Palal
+g 7 = from + palace
+g 9 = the#2 upper
+s 10 = English expresses the tower's location directly without a relative particle.
+t and#0 = English adds a coordinator to continue the preceding repair list.
+t made repairs = English supplies the verb of the succeeding repair clause.
+
+@ 3:26
+HE: וְהַ֨נְּתִינִ֔ים הָי֥וּ יֹשְׁבִ֖ים בָּעֹ֑פֶל עַ֠ד נֶ֜גֶד שַׁ֤עַר הַמַּ֙יִם֙ לַמִּזְרָ֔ח וְהַמִּגְדָּ֖ל הַיּוֹצֵֽא׃
+TOK: 0:וְהַ֨נְּתִינִ֔ים 1:הָי֥וּ 2:יֹשְׁבִ֖ים 3:בָּעֹ֑פֶל 4:עַ֠ד 5:נֶ֜גֶד 6:שַׁ֤עַר 7:הַמַּ֙יִם֙ 8:לַמִּזְרָ֔ח 9:וְהַמִּגְדָּ֖ל 10:הַיּוֹצֵֽא׃
+EN: and#0 the#0 temple servants living on the#1 hill of Ophel made repairs opposite the#2 Water Gate toward the#3 east and#1 the#4 tower that juts out.
+g 0 = and#0 the temple servants
+g 3 = on + Ophel
+g 6 = Gate
+g 7 = the#2 Water
+g 8 = toward the east
+g 9 = and#1 the tower
+g 10 = that juts out
+g 1 2 = living
+g 4 5 = opposite
+t made repairs = English supplies the repair action, continuing the list from the preceding verse.
+t the#1 hill of = English identifies the topographic nature of Ophel.
+
+@ 3:27
+HE: אַחֲרָ֛יו הֶחֱזִ֥יקוּ הַתְּקֹעִ֖ים מִדָּ֣ה שֵׁנִ֑ית מִנֶּ֜גֶד הַמִּגְדָּ֤ל הַגָּדוֹל֙ הַיּוֹצֵ֔א וְעַ֖ד חוֹמַ֥ת הָעֹֽפֶל׃
+TOK: 0:אַחֲרָ֛יו 1:הֶחֱזִ֥יקוּ 2:הַתְּקֹעִ֖ים 3:מִדָּ֣ה 4:שֵׁנִ֑ית 5:מִנֶּ֜גֶד 6:הַמִּגְדָּ֤ל 7:הַגָּדוֹל֙ 8:הַיּוֹצֵ֔א 9:וְעַ֖ד 10:חוֹמַ֥ת 11:הָעֹֽפֶל׃
+EN: And next to#0 them, the#0 Tekoites repaired another section, from a point opposite the#1 great tower that juts out to#1 the#2 wall of Ophel.
+g 0 = And next to them
+g 1 = repaired
+g 2 = the#0 Tekoites
+g 3 = section
+g 4 = another
+g 5 = from a point opposite
+g 6 = tower
+g 7 = the#1 great
+g 8 = that juts out
+g 9 = to#1
+g 10 = the#2 wall
+g 11 = of Ophel
+
+@ 3:28
+HE: מֵעַ֣ל׀ שַׁ֣עַר הַסּוּסִ֗ים הֶחֱזִ֙יקוּ֙ הַכֹּ֣הֲנִ֔ים אִ֖ישׁ לְנֶ֥גֶד בֵּיתֽוֹ׃
+TOK: 0:מֵעַ֣ל׀ 1:שַׁ֣עַר 2:הַסּוּסִ֗ים 3:הֶחֱזִ֙יקוּ֙ 4:הַכֹּ֣הֲנִ֔ים 5:אִ֖ישׁ 6:לְנֶ֥גֶד 7:בֵּיתֽוֹ׃
+EN: Above the#0 Horse Gate, each of#0 the#1 priests made repairs in front of#1 his own house.
+g 0 = Above
+g 1 = Gate
+g 2 = the#0 Horse
+g 3 = made repairs
+g 4 = of#0 the priests
+g 5 = each
+g 6 = in front of
+g 7 = his own house
+
+@ 3:29
+HE: אַחֲרָ֧יו הֶחֱזִ֛יק צָד֥וֹק בֶּן־אִמֵּ֖ר נֶ֣גֶד בֵּית֑וֹ וְאַחֲרָ֤יו הֶחֱזִיק֙ שְׁמַֽעְיָ֣ה בֶן־שְׁכַנְיָ֔ה שֹׁמֵ֖ר שַׁ֥עַר הַמִּזְרָֽח׃
+TOK: 0:אַחֲרָ֧יו 1:הֶחֱזִ֛יק 2:צָד֥וֹק 3:בֶּן־ 4:אִמֵּ֖ר 5:נֶ֣גֶד 6:בֵּית֑וֹ 7:וְאַחֲרָ֤יו 8:הֶחֱזִיק֙ 9:שְׁמַֽעְיָ֣ה 10:בֶן־ 11:שְׁכַנְיָ֔ה 12:שֹׁמֵ֖ר 13:שַׁ֥עַר 14:הַמִּזְרָֽח׃
+EN: Next to#0 them, Zadok son#0 of#0 Immer made#0 repairs#0 opposite his house, and next to#1 him, Shemaiah son#1 of#1 Shecaniah, the#0 guard of#2 the#1 East Gate, made#1 repairs#1.
+g 0 = Next to them
+g 1 = made#0 repairs
+g 2 = Zadok
+g 3 = son#0
+g 4 = of#0 Immer
+g 5 = opposite
+g 6 = his house
+g 7 = and next to him
+g 8 = made#1 repairs
+g 9 = Shemaiah
+g 10 = son#1
+g 11 = of#1 Shecaniah
+g 12 = the#0 guard
+g 13 = of#2 + Gate
+g 14 = the#1 East
+
+@ 3:30
+HE: אחרי הֶחֱזִ֜יק חֲנַנְיָ֣ה בֶן־שֶׁלֶמְיָ֗ה וְחָנ֧וּן בֶּן־צָלָ֛ף הַשִּׁשִּׁ֖י מִדָּ֣ה שֵׁנִ֑י אַחֲרָ֣יו הֶחֱזִ֗יק מְשֻׁלָּם֙ בֶּן־בֶּ֣רֶכְיָ֔ה נֶ֖גֶד נִשְׁכָּתֽוֹ׃
+TOK: 0:אחרי 1:הֶחֱזִ֜יק 2:חֲנַנְיָ֣ה 3:בֶן־ 4:שֶׁלֶמְיָ֗ה 5:וְחָנ֧וּן 6:בֶּן־ 7:צָלָ֛ף 8:הַשִּׁשִּׁ֖י 9:מִדָּ֣ה 10:שֵׁנִ֑י 11:אַחֲרָ֣יו 12:הֶחֱזִ֗יק 13:מְשֻׁלָּם֙ 14:בֶּן־ 15:בֶּ֣רֶכְיָ֔ה 16:נֶ֖גֶד 17:נִשְׁכָּתֽוֹ׃
+EN: Next#0 to#0 him, Hananiah son#0 of#0 Shelemiah, as#0 well as#1 Hanun the sixth son#1 of#1 Zalaph, repaired another section. Next#1 to#1 them, Meshullam son#2 of#2 Berechiah made repairs opposite his own quarters.
+g 1 = repaired
+g 2 = Hananiah
+g 3 = son#0
+g 4 = of#0 Shelemiah
+g 5 = as#0 well as Hanun
+g 6 = son#1
+g 7 = of#1 Zalaph
+g 8 = the sixth
+g 9 = section
+g 10 = another
+g 11 = Next#1 to them
+g 12 = made repairs
+g 13 = Meshullam
+g 14 = son#2
+g 15 = of#2 Berechiah
+g 16 = opposite
+g 17 = his own quarters
+g 0 = Next#0 to him // Written אחרי; read אַחֲרָיו with the pronominal suffix.
+
+@ 3:31
+HE: אחרי הֶחֱזִ֗יק מַלְכִּיָּה֙ בֶּן־הַצֹּ֣רְפִ֔י עַד־בֵּ֥ית הַנְּתִינִ֖ים וְהָרֹכְלִ֑ים נֶ֚גֶד שַׁ֣עַר הַמִּפְקָ֔ד וְעַ֖ד עֲלִיַּ֥ת הַפִּנָּֽה׃
+TOK: 0:אחרי 1:הֶחֱזִ֗יק 2:מַלְכִּיָּה֙ 3:בֶּן־ 4:הַצֹּ֣רְפִ֔י 5:עַד־ 6:בֵּ֥ית 7:הַנְּתִינִ֖ים 8:וְהָרֹכְלִ֑ים 9:נֶ֚גֶד 10:שַׁ֣עַר 11:הַמִּפְקָ֔ד 12:וְעַ֖ד 13:עֲלִיַּ֥ת 14:הַפִּנָּֽה׃
+EN: Next to him, Malchijah, one of#0 the#0 goldsmiths, made repairs as#0 far#0 as#1 the#1 house of#1 the#2 temple servants and#0 the#3 merchants, opposite the#4 Inspection Gate, and#1 as#2 far#1 as#3 the#5 upper room above the#6 corner.
+g 1 = made repairs
+g 2 = Malchijah
+g 5 = as#0 far as
+g 6 = the#1 house
+g 7 = of#1 the temple servants
+g 8 = and#0 the merchants
+g 9 = opposite
+g 10 = Gate
+g 11 = the#4 Inspection
+g 14 = above the corner
+g 0 = Next to him // Written אחרי; read אַחֲרָיו with the pronominal suffix.
+g 3 4 = one of the goldsmiths
+g 12 = and#1 + as#2 far as
+g 13 = the#5 upper room
+
+@ 3:32
+HE: וּבֵ֨ין עֲלִיַּ֤ת הַפִּנָּה֙ לְשַׁ֣עַר הַצֹּ֔אן הֶחֱזִ֥יקוּ הַצֹּרְפִ֖ים וְהָרֹכְלִֽים׃
+TOK: 0:וּבֵ֨ין 1:עֲלִיַּ֤ת 2:הַפִּנָּה֙ 3:לְשַׁ֣עַר 4:הַצֹּ֔אן 5:הֶחֱזִ֥יקוּ 6:הַצֹּרְפִ֖ים 7:וְהָרֹכְלִֽים׃
+EN: And between the#0 upper room above the#1 corner and#0 the#2 Sheep Gate, the#3 goldsmiths and#1 merchants made repairs.
+g 0 = And between
+g 1 = the#0 upper room
+g 2 = above the corner
+g 5 = made repairs
+g 6 = the#3 goldsmiths
+g 7 = and#1 merchants
+g 3 = and#0 + Gate
+g 4 = the#2 Sheep

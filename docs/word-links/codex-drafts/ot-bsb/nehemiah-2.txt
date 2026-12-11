@@ -1,0 +1,480 @@
+# Old Testament BSB review: Nehemiah 2
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 2:1
+HE: וַיְהִ֣י׀ בְּחֹ֣דֶשׁ נִיסָ֗ן שְׁנַ֥ת עֶשְׂרִ֛ים לְאַרְתַּחְשַׁ֥סְתְּא הַמֶּ֖לֶךְ יַ֣יִן לְפָנָ֑יו וָאֶשָּׂ֤א אֶת־הַיַּ֙יִן֙ וָאֶתְּנָ֣ה לַמֶּ֔לֶךְ וְלֹא־הָיִ֥יתִי רַ֖ע לְפָנָֽיו׃
+TOK: 0:וַיְהִ֣י׀ 1:בְּחֹ֣דֶשׁ 2:נִיסָ֗ן 3:שְׁנַ֥ת 4:עֶשְׂרִ֛ים 5:לְאַרְתַּחְשַׁ֥סְתְּא 6:הַמֶּ֖לֶךְ 7:יַ֣יִן 8:לְפָנָ֑יו 9:וָאֶשָּׂ֤א 10:אֶת־ 11:הַיַּ֙יִן֙ 12:וָאֶתְּנָ֣ה 13:לַמֶּ֔לֶךְ 14:וְלֹא־ 15:הָיִ֥יתִי 16:רַ֖ע 17:לְפָנָֽיו׃
+EN: Now in#0 the#0 month of#0 Nisan, in#1 the#1 twentieth year of#1 King Artaxerxes, when wine#0 was set before him, I#0 took the#2 wine#1 and gave it to the#3 king. I#1 had never been sad in#2 his presence,
+g 0 = Now
+g 1 = in#0 the month
+g 2 = of#0 Nisan
+g 9 = I#0 took
+g 11 = the#2 wine
+g 12 = and gave
+g 16 = sad
+g 17 = in#2 his presence
+g 3 = in#1 + year
+g 4 = the#1 twentieth
+g 5 = of#1 + Artaxerxes
+g 6 = King
+g 7 = wine#0
+g 8 = before him
+g 13 = to the king
+g 14 15 = I#1 had never been
+s 10 = Direct-object marker without independent English wording.
+t when = English introduces the wine's placement as background to the action.
+t was set = English adds a finite construction for the wine's presence before the king.
+t it = English reprises the wine as the understood object of gave.
+
+@ 2:2
+HE: וַיֹּאמֶר֩ לִ֨י הַמֶּ֜לֶךְ מַדּ֣וּעַ׀ פָּנֶ֣יךָ רָעִ֗ים וְאַתָּה֙ אֵֽינְךָ֣ חוֹלֶ֔ה אֵ֣ין זֶ֔ה כִּי־אִ֖ם רֹ֣עַֽ לֵ֑ב וָאִירָ֖א הַרְבֵּ֥ה מְאֹֽד׃
+TOK: 0:וַיֹּאמֶר֩ 1:לִ֨י 2:הַמֶּ֜לֶךְ 3:מַדּ֣וּעַ׀ 4:פָּנֶ֣יךָ 5:רָעִ֗ים 6:וְאַתָּה֙ 7:אֵֽינְךָ֣ 8:חוֹלֶ֔ה 9:אֵ֣ין 10:זֶ֔ה 11:כִּי־ 12:אִ֖ם 13:רֹ֣עַֽ 14:לֵ֑ב 15:וָאִירָ֖א 16:הַרְבֵּ֥ה 17:מְאֹֽד׃
+EN: so the#0 king said to me, “Why is your face sad, though you are not ill? This could only be sadness of the#1 heart.”  I was overwhelmed with fear
+g 0 = so + said
+g 1 = to me
+g 2 = the#0 king
+g 3 = Why
+g 4 = your face
+g 5 = sad
+g 6 = though you
+g 8 = ill
+g 10 = This
+g 13 = sadness
+g 14 = of the heart
+g 7 = are not
+g 9 11 12 = could only be
+g 15 16 17 = I was overwhelmed with fear
+t is = English supplies a copula for the question about his appearance.
+
+@ 2:3
+HE: וָאֹמַ֣ר לַמֶּ֔לֶךְ הַמֶּ֖לֶךְ לְעוֹלָ֣ם יִחְיֶ֑ה מַדּ֜וּעַ לֹא־יֵרְע֣וּ פָנַ֗י אֲשֶׁ֨ר הָעִ֜יר בֵּית־קִבְר֤וֹת אֲבֹתַי֙ חֲרֵבָ֔ה וּשְׁעָרֶ֖יהָ אֻכְּל֥וּ בָאֵֽשׁ׃
+TOK: 0:וָאֹמַ֣ר 1:לַמֶּ֔לֶךְ 2:הַמֶּ֖לֶךְ 3:לְעוֹלָ֣ם 4:יִחְיֶ֑ה 5:מַדּ֜וּעַ 6:לֹא־ 7:יֵרְע֣וּ 8:פָנַ֗י 9:אֲשֶׁ֨ר 10:הָעִ֜יר 11:בֵּית־ 12:קִבְר֤וֹת 13:אֲבֹתַי֙ 14:חֲרֵבָ֔ה 15:וּשְׁעָרֶ֖יהָ 16:אֻכְּל֥וּ 17:בָאֵֽשׁ׃
+EN: and#0 replied to the#0 king#0, “May the#1 king#1 live forever! Why should I not be sad when the#2 city where my fathers are buried lies in ruins, and#1 its gates have been destroyed by fire?”
+g 0 = and#0 replied
+g 1 = to the king
+g 5 = Why
+g 9 = when
+g 10 = the#2 city
+g 11 = where
+g 12 = buried
+g 13 = my fathers
+g 14 = lies in ruins
+g 15 = and#1 its gates
+g 16 = have been destroyed
+g 17 = by fire
+g 2 = the#1 king
+g 3 = forever
+g 4 = May + live
+g 6 7 = should + not be sad
+g 8 = I
+t are = The BSB expresses the graves as a clause of burial.
+
+@ 2:4
+HE: וַיֹּ֤אמֶר לִי֙ הַמֶּ֔לֶךְ עַל־מַה־זֶּ֖ה אַתָּ֣ה מְבַקֵּ֑שׁ וָֽאֶתְפַּלֵּ֔ל אֶל־אֱלֹהֵ֖י הַשָּׁמָֽיִם׃
+TOK: 0:וַיֹּ֤אמֶר 1:לִי֙ 2:הַמֶּ֔לֶךְ 3:עַל־ 4:מַה־ 5:זֶּ֖ה 6:אַתָּ֣ה 7:מְבַקֵּ֑שׁ 8:וָֽאֶתְפַּלֵּ֔ל 9:אֶל־ 10:אֱלֹהֵ֖י 11:הַשָּׁמָֽיִם׃
+EN: “What is your request?” replied the#0 king.  So I prayed to the#1 God of heaven
+g 0 = replied
+g 2 = the#0 king
+g 7 = request
+g 8 = So I prayed
+g 9 = to
+g 10 = the#1 God
+g 11 = of heaven
+g 3 4 5 = What
+g 6 = your
+s 1 = English leaves the addressee of replied implicit.
+t is = English supplies a finite copula when it asks for the request.
+
+@ 2:5
+HE: וָאֹמַ֣ר לַמֶּ֔לֶךְ אִם־עַל־הַמֶּ֣לֶךְ ט֔וֹב וְאִם יִיטַ֥ב עַבְדְּךָ֖ לְפָנֶ֑יךָ אֲשֶׁ֧ר תִּשְׁלָחֵ֣נִי אֶל־יְהוּדָ֗ה אֶל־עִ֛יר קִבְר֥וֹת אֲבֹתַ֖י וְאֶבְנֶֽנָּה׃
+TOK: 0:וָאֹמַ֣ר 1:לַמֶּ֔לֶךְ 2:אִם־ 3:עַל־ 4:הַמֶּ֣לֶךְ 5:ט֔וֹב 6:וְאִם 7:יִיטַ֥ב 8:עַבְדְּךָ֖ 9:לְפָנֶ֑יךָ 10:אֲשֶׁ֧ר 11:תִּשְׁלָחֵ֣נִי 12:אֶל־ 13:יְהוּדָ֗ה 14:אֶל־ 15:עִ֛יר 16:קִבְר֥וֹת 17:אֲבֹתַ֖י 18:וְאֶבְנֶֽנָּה׃
+EN: and#0 answered the#0 king#0, “If it#0 pleases the#1 king#1, and#1 if your#0 servant has found favor in your#1 sight, I#0 ask that#0 you send me to#0 Judah, to#1 the#2 city where my fathers are buried, so that#1 I#1 may rebuild it#1.”
+g 0 = and#0 answered
+g 1 = the#0 king
+g 2 = If
+g 4 = the#1 king
+g 5 = it#0 pleases
+g 6 = and#1 if
+g 7 = has found favor
+g 8 = your#0 servant
+g 9 = in your sight
+g 11 = you send me
+g 12 = to#0
+g 13 = Judah
+g 14 = to#1
+g 15 = the#2 city
+g 18 = so that I may rebuild it
+g 10 = that#0
+g 16 = where + buried
+g 17 = my fathers
+s 3 = English makes the recipient the direct object of pleases.
+t I#0 ask = English adds a finite verb to introduce the request.
+t are = The BSB expresses the relationship to the graves through a clause of burial.
+
+@ 2:6
+HE: וַיֹּאמֶר֩ לִ֨י הַמֶּ֜לֶךְ וְהַשֵּׁגַ֣ל׀ יוֹשֶׁ֣בֶת אֶצְל֗וֹ עַד־מָתַ֛י יִהְיֶ֥ה מַהֲלָכֲךָ֖ וּמָתַ֣י תָּשׁ֑וּב וַיִּיטַ֤ב לִפְנֵֽי־הַמֶּ֙לֶךְ֙ וַיִּשְׁלָחֵ֔נִי וָֽאֶתְּנָ֥ה ל֖וֹ זְמָֽן׃
+TOK: 0:וַיֹּאמֶר֩ 1:לִ֨י 2:הַמֶּ֜לֶךְ 3:וְהַשֵּׁגַ֣ל׀ 4:יוֹשֶׁ֣בֶת 5:אֶצְל֗וֹ 6:עַד־ 7:מָתַ֛י 8:יִהְיֶ֥ה 9:מַהֲלָכֲךָ֖ 10:וּמָתַ֣י 11:תָּשׁ֑וּב 12:וַיִּיטַ֤ב 13:לִפְנֵֽי־ 14:הַמֶּ֙לֶךְ֙ 15:וַיִּשְׁלָחֵ֔נִי 16:וָֽאֶתְּנָ֥ה 17:ל֖וֹ 18:זְמָֽן׃
+EN: Then the#0 king#0, with the#1 queen seated beside him, asked me#0, “How long will#0 your journey take, and#0 when will#1 you return?” So it pleased the#2 king#1 to send me#1, and#1 I set a time.
+g 1 = me#0
+g 3 = with the queen
+g 4 = seated
+g 5 = beside him
+g 10 = and#0 when
+g 11 = will#1 you return
+g 12 = So it pleased
+g 14 = the#2 king
+g 15 = to send me
+g 16 = and#1 I set
+g 18 = a time
+g 0 = Then + asked
+g 2 = the#0 king
+g 6 7 = How long
+g 8 = will#0 + take
+g 9 = your journey
+s 13 = English makes the king the direct object of pleased.
+s 17 = The king is the understood recipient of the time Nehemiah set.
+
+@ 2:7
+HE: וָאוֹמַר֮ לַמֶּלֶךְ֒ אִם־עַל־הַמֶּ֣לֶךְ ט֔וֹב אִגְּרוֹת֙ יִתְּנוּ־לִ֔י עַֽל־פַּחֲו֖וֹת עֵ֣בֶר הַנָּהָ֑ר אֲשֶׁר֙ יַעֲבִיר֔וּנִי עַ֥ד אֲשֶׁר־אָב֖וֹא אֶל־יְהוּדָֽה׃
+TOK: 0:וָאוֹמַר֮ 1:לַמֶּלֶךְ֒ 2:אִם־ 3:עַל־ 4:הַמֶּ֣לֶךְ 5:ט֔וֹב 6:אִגְּרוֹת֙ 7:יִתְּנוּ־ 8:לִ֔י 9:עַֽל־ 10:פַּחֲו֖וֹת 11:עֵ֣בֶר 12:הַנָּהָ֑ר 13:אֲשֶׁר֙ 14:יַעֲבִיר֔וּנִי 15:עַ֥ד 16:אֲשֶׁר־ 17:אָב֖וֹא 18:אֶל־ 19:יְהוּדָֽה׃
+EN: I#0 also said to#0 him, “If it pleases the#0 king, may letters be given to#1 me#0 for the#1 governors west of the#2 Euphrates, so that they will grant me#1 safe passage until I#1 reach Judah.
+g 0 = I#0 also said
+g 1 = to#0 him
+g 2 = If
+g 4 = the#0 king
+g 5 = it pleases
+g 6 = letters
+g 7 = may + be given
+g 8 = to#1 me
+g 9 = for
+g 10 = the#1 governors
+g 11 = west
+g 12 = of the Euphrates
+g 13 = so that
+g 14 = they will grant me safe passage
+g 17 = I#1 reach
+g 19 = Judah
+g 15 16 = until
+s 3 = English makes the king the direct object of pleases.
+s 18 = English reach takes a direct object without a separate destination preposition.
+
+@ 2:8
+HE: וְאִגֶּ֡רֶת אֶל־אָסָף֩ שֹׁמֵ֨ר הַפַּרְדֵּ֜ס אֲשֶׁ֣ר לַמֶּ֗לֶךְ אֲשֶׁ֣ר יִתֶּן־לִ֣י עֵצִ֡ים לְ֠קָרוֹת אֶת־שַׁעֲרֵ֨י הַבִּירָ֤ה אֲשֶׁר־לַבַּ֙יִת֙ וּלְחוֹמַ֣ת הָעִ֔יר וְלַבַּ֖יִת אֲשֶׁר־אָב֣וֹא אֵלָ֑יו וַיִּתֶּן־לִ֣י הַמֶּ֔לֶךְ כְּיַד־אֱלֹהַ֖י הַטּוֹבָ֥ה עָלָֽי׃
+TOK: 0:וְאִגֶּ֡רֶת 1:אֶל־ 2:אָסָף֩ 3:שֹׁמֵ֨ר 4:הַפַּרְדֵּ֜ס 5:אֲשֶׁ֣ר 6:לַמֶּ֗לֶךְ 7:אֲשֶׁ֣ר 8:יִתֶּן־ 9:לִ֣י 10:עֵצִ֡ים 11:לְ֠קָרוֹת 12:אֶת־ 13:שַׁעֲרֵ֨י 14:הַבִּירָ֤ה 15:אֲשֶׁר־ 16:לַבַּ֙יִת֙ 17:וּלְחוֹמַ֣ת 18:הָעִ֔יר 19:וְלַבַּ֖יִת 20:אֲשֶׁר־ 21:אָב֣וֹא 22:אֵלָ֑יו 23:וַיִּתֶּן־ 24:לִ֣י 25:הַמֶּ֔לֶךְ 26:כְּיַד־ 27:אֱלֹהַ֖י 28:הַטּוֹבָ֥ה 29:עָלָֽי׃
+EN: And#0 may I#0 have a letter to#0 Asaph, keeper of#0 the#0 king’s forest, so that he will#0 give me#0 timber to#1 make beams for#0 the#1 gates of#1 the#2 citadel to#2 the#3 temple, for#1 the#4 city wall, and for#2 the#5 house I#1 will#1 occupy.”  And#1 because the#6 gracious hand of#2 my#0 God was upon me#1, the#7 king granted my#1 requests.
+g 1 = to#0
+g 2 = Asaph
+g 3 = keeper
+g 4 = forest
+g 7 = so that
+g 8 = he will give
+g 9 = me#0
+g 10 = timber
+g 13 = the#1 gates
+g 14 = of#1 the citadel
+g 16 = to#2 the temple
+g 17 = for#1 + wall
+g 18 = the#4 city
+g 19 = and for the house
+g 21 = I#1 will occupy
+g 25 = the#7 king
+g 27 = of#2 my God
+g 0 = And#0 + a letter
+g 5 6 = of#0 the king’s
+g 11 = to#1 make beams for
+g 23 = And#1 + granted
+g 24 = my#1
+g 26 = because + hand
+g 28 = the#6 gracious
+g 29 = upon me
+s 12 = Direct-object marker without independent English wording.
+s 15 = English gives the citadel's relation to the temple without a relative particle.
+s 20 = English omits the relative particle before I will occupy.
+s 22 = English gives the intended occupancy as the house I will occupy without repeating it.
+t may I have = English supplies the request repeated from v. 7.
+t requests = English states what was granted from the preceding speech.
+t was = English adds a finite copula to the phrase about God's hand.
+
+@ 2:9
+HE: וָֽאָב֗וֹא אֶֽל־פַּֽחֲווֹת֙ עֵ֣בֶר הַנָּהָ֔ר וָאֶתְּנָ֣ה לָהֶ֔ם אֵ֖ת אִגְּר֣וֹת הַמֶּ֑לֶךְ וַיִּשְׁלַ֤ח עִמִּי֙ הַמֶּ֔לֶךְ שָׂ֥רֵי חַ֖יִל וּפָרָשִֽׁים׃
+TOK: 0:וָֽאָב֗וֹא 1:אֶֽל־ 2:פַּֽחֲווֹת֙ 3:עֵ֣בֶר 4:הַנָּהָ֔ר 5:וָאֶתְּנָ֣ה 6:לָהֶ֔ם 7:אֵ֖ת 8:אִגְּר֣וֹת 9:הַמֶּ֑לֶךְ 10:וַיִּשְׁלַ֤ח 11:עִמִּי֙ 12:הַמֶּ֔לֶךְ 13:שָׂ֥רֵי 14:חַ֖יִל 15:וּפָרָשִֽׁים׃
+EN: Then I went to the#0 governors west of the#1 Euphrates and#0 gave them the#2 king’s letters. The king had also sent army officers and#1 cavalry with me.
+g 0 = Then I went
+g 1 = to
+g 2 = the#0 governors
+g 3 = west
+g 4 = of the Euphrates
+g 5 = and#0 gave
+g 6 = them
+g 8 = letters
+g 9 = the#2 king’s
+g 10 = had also sent
+g 11 = with me
+g 12 = The king
+g 13 = officers
+g 14 = army
+g 15 = and#1 cavalry
+s 7 = Direct-object marker without independent English wording.
+
+@ 2:10
+HE: וַיִּשְׁמַ֞ע סַנְבַלַּ֣ט הַחֹרֹנִ֗י וְטֽוֹבִיָּה֙ הָעֶ֣בֶד הָֽעַמֹּנִ֔י וַיֵּ֥רַע לָהֶ֖ם רָעָ֣ה גְדֹלָ֑ה אֲשֶׁר־בָּ֣א אָדָ֔ם לְבַקֵּ֥שׁ טוֹבָ֖ה לִבְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּשְׁמַ֞ע 1:סַנְבַלַּ֣ט 2:הַחֹרֹנִ֗י 3:וְטֽוֹבִיָּה֙ 4:הָעֶ֣בֶד 5:הָֽעַמֹּנִ֔י 6:וַיֵּ֥רַע 7:לָהֶ֖ם 8:רָעָ֣ה 9:גְדֹלָ֑ה 10:אֲשֶׁר־ 11:בָּ֣א 12:אָדָ֔ם 13:לְבַקֵּ֥שׁ 14:טוֹבָ֖ה 15:לִבְנֵ֥י 16:יִשְׂרָאֵֽל׃
+EN: But when Sanballat the#0 Horonite and Tobiah the#1 Ammonite official heard about this, they were deeply disturbed that someone had come to seek the#2 well-being of the#3 Israelites.
+g 2 = the#0 Horonite
+g 3 = and Tobiah
+g 4 = official
+g 5 = the#1 Ammonite
+g 10 = that
+g 11 = had come
+g 12 = someone
+g 13 = to seek
+g 14 = the#2 well-being
+g 15 16 = of the Israelites
+g 0 = But when + heard
+g 1 = Sanballat
+g 6 7 8 = they were + disturbed
+g 9 = deeply
+t about this = English identifies the matter heard from context.
+
+@ 2:11
+HE: וָאָב֖וֹא אֶל־יְרוּשָׁלִָ֑ם וָאֱהִי־שָׁ֖ם יָמִ֥ים שְׁלֹשָֽׁה׃
+TOK: 0:וָאָב֖וֹא 1:אֶל־ 2:יְרוּשָׁלִָ֑ם 3:וָאֱהִי־ 4:שָׁ֖ם 5:יָמִ֥ים 6:שְׁלֹשָֽׁה׃
+EN: After I had#0 arrived in Jerusalem and had#1 been there three days,
+g 0 = After I had arrived
+g 1 = in
+g 2 = Jerusalem
+g 3 = and had been
+g 4 = there
+g 5 = days
+g 6 = three
+
+@ 2:12
+HE: וָאָק֣וּם׀ לַ֗יְלָה אֲנִי֮ וַאֲנָשִׁ֣ים׀ מְעַט֮ עִמִּי֒ וְלֹא־הִגַּ֣דְתִּי לְאָדָ֔ם מָ֗ה אֱלֹהַי֙ נֹתֵ֣ן אֶל־לִבִּ֔י לַעֲשׂ֖וֹת לִירוּשָׁלִָ֑ם וּבְהֵמָה֙ אֵ֣ין עִמִּ֔י כִּ֚י אִם־הַבְּהֵמָ֔ה אֲשֶׁ֥ר אֲנִ֖י רֹכֵ֥ב בָּֽהּ׃
+TOK: 0:וָאָק֣וּם׀ 1:לַ֗יְלָה 2:אֲנִי֮ 3:וַאֲנָשִׁ֣ים׀ 4:מְעַט֮ 5:עִמִּי֒ 6:וְלֹא־ 7:הִגַּ֣דְתִּי 8:לְאָדָ֔ם 9:מָ֗ה 10:אֱלֹהַי֙ 11:נֹתֵ֣ן 12:אֶל־ 13:לִבִּ֔י 14:לַעֲשׂ֖וֹת 15:לִירוּשָׁלִָ֑ם 16:וּבְהֵמָה֙ 17:אֵ֣ין 18:עִמִּ֔י 19:כִּ֚י 20:אִם־ 21:הַבְּהֵמָ֔ה 22:אֲשֶׁ֥ר 23:אֲנִ֖י 24:רֹכֵ֥ב 25:בָּֽהּ׃
+EN: I#0 set out at night with#0 a few men. I#1 did not tell anyone what my#0 God had laid on#0 my#1 heart to do for Jerusalem. The only animal with#1 me was#0 the one on#1 which I#2 was#1 riding.
+g 0 = set out
+g 1 = at night
+g 2 = I#0
+g 3 = men
+g 4 = a few
+g 5 = with#0
+g 8 = anyone
+g 9 = what
+g 10 = my#0 God
+g 11 = had laid
+g 12 = on#0
+g 13 = my#1 heart
+g 14 = to do
+g 15 = for Jerusalem
+g 16 = animal
+g 18 = with#1 me
+g 21 = the one
+g 23 = I#2
+g 24 = was#1 riding
+g 6 7 = I#1 did not tell
+g 17 19 20 = The only
+g 22 = which
+g 25 = on#1
+t was#0 = English supplies a copula for the identification of the animal.
+
+@ 2:13
+HE: וָאֵצְאָ֨ה בְשַֽׁעַר־הַגַּ֜יא לַ֗יְלָה וְאֶל־פְּנֵי֙ עֵ֣ין הַתַּנִּ֔ין וְאֶל־שַׁ֖עַר הָאַשְׁפֹּ֑ת וָאֱהִ֨י שֹׂבֵ֜ר בְּחוֹמֹ֤ת יְרוּשָׁלִַ֙ם֙ אֲשֶׁר־המפרוצים וּשְׁעָרֶ֖יהָ אֻכְּל֥וּ בָאֵֽשׁ׃
+TOK: 0:וָאֵצְאָ֨ה 1:בְשַֽׁעַר־ 2:הַגַּ֜יא 3:לַ֗יְלָה 4:וְאֶל־ 5:פְּנֵי֙ 6:עֵ֣ין 7:הַתַּנִּ֔ין 8:וְאֶל־ 9:שַׁ֖עַר 10:הָאַשְׁפֹּ֑ת 11:וָאֱהִ֨י 12:שֹׂבֵ֜ר 13:בְּחוֹמֹ֤ת 14:יְרוּשָׁלִַ֙ם֙ 15:אֲשֶׁר־ 16:המפרוצים 17:וּשְׁעָרֶ֖יהָ 18:אֻכְּל֥וּ 19:בָאֵֽשׁ׃
+EN: So I#0 went out at night through the#0 Valley Gate#0 toward the#1 Well of#0 the#2 Serpent and#0 the#3 Dung Gate#1, and#1 I#1 inspected the#4 walls of#1 Jerusalem that#0 had#0 been#0 broken down and#2 the#5 gates that#1 had#1 been#1 destroyed by fire.
+g 0 = So I went out
+g 1 = through + Gate#0
+g 2 = the#0 Valley
+g 3 = at night
+g 6 = the#1 Well
+g 7 = of#0 the Serpent
+g 9 = Gate#1
+g 13 = the#4 walls
+g 14 = of#1 Jerusalem
+g 15 = that#0
+g 17 = and#2 the gates
+g 19 = by fire
+g 4 5 = toward
+g 8 = and#0
+g 10 = the#3 Dung
+g 11 = and#1 I
+g 12 = inspected
+g 16 = had#0 been broken down // Written המפרוצים; read הֵם פְּרוּצִים, literally they were broken through.
+g 18 = had#1 been destroyed
+t that#1 = English introduces the description of the gates with a relative particle.
+
+@ 2:14
+HE: וָאֶֽעֱבֹר֙ אֶל־שַׁ֣עַר הָעַ֔יִן וְאֶל־בְּרֵכַ֖ת הַמֶּ֑לֶךְ וְאֵין־מָק֥וֹם לַבְּהֵמָ֖ה לַעֲבֹ֥ר תַּחְתָּֽי׃
+TOK: 0:וָאֶֽעֱבֹר֙ 1:אֶל־ 2:שַׁ֣עַר 3:הָעַ֔יִן 4:וְאֶל־ 5:בְּרֵכַ֖ת 6:הַמֶּ֑לֶךְ 7:וְאֵין־ 8:מָק֥וֹם 9:לַבְּהֵמָ֖ה 10:לַעֲבֹ֥ר 11:תַּחְתָּֽי׃
+EN: Then I went on to#0 the#0 Fountain Gate and the#1 King’s Pool, but there was no room for the#2 animal under me to#1 get through;
+g 0 = Then I went on
+g 1 = to#0
+g 2 = Gate
+g 3 = the#0 Fountain
+g 5 = Pool
+g 8 = room
+g 9 = for the animal
+g 10 = to#1 get through
+g 11 = under me
+g 4 = and
+g 6 = the#1 King’s
+g 7 = but there was no
+
+@ 2:15
+HE: וָאֱהִ֨י עֹלֶ֤ה בַנַּ֙חַל֙ לַ֔יְלָה וָאֱהִ֥י שֹׂבֵ֖ר בַּחוֹמָ֑ה וָאָשׁ֗וּב וָאָב֛וֹא בְּשַׁ֥עַר הַגַּ֖יְא וָאָשֽׁוּב׃
+TOK: 0:וָאֱהִ֨י 1:עֹלֶ֤ה 2:בַנַּ֙חַל֙ 3:לַ֔יְלָה 4:וָאֱהִ֥י 5:שֹׂבֵ֖ר 6:בַּחוֹמָ֑ה 7:וָאָשׁ֗וּב 8:וָאָב֛וֹא 9:בְּשַׁ֥עַר 10:הַגַּ֖יְא 11:וָאָשֽׁוּב׃
+EN: so I#0 went up the#0 valley by night and#0 inspected the#1 wall. Then I#1 headed back and#1 reentered through the#2 Valley Gate.
+g 0 = so I
+g 1 = went up
+g 2 = the#0 valley
+g 3 = by night
+g 4 = and#0
+g 5 = inspected
+g 6 = the#1 wall
+g 7 = Then I headed back
+g 8 = and#1 reentered
+g 9 = through + Gate
+g 10 = the#2 Valley
+s 11 = English expresses the return just once along with the reentry.
+
+@ 2:16
+HE: וְהַסְּגָנִ֗ים לֹ֤א יָדְעוּ֙ אָ֣נָה הָלַ֔כְתִּי וּמָ֖ה אֲנִ֣י עֹשֶׂ֑ה וְלַיְּהוּדִ֨ים וְלַכֹּהֲנִ֜ים וְלַחֹרִ֣ים וְלַסְּגָנִ֗ים וּלְיֶ֙תֶר֙ עֹשֵׂ֣ה הַמְּלָאכָ֔ה עַד־כֵּ֖ן לֹ֥א הִגַּֽדְתִּי׃
+TOK: 0:וְהַסְּגָנִ֗ים 1:לֹ֤א 2:יָדְעוּ֙ 3:אָ֣נָה 4:הָלַ֔כְתִּי 5:וּמָ֖ה 6:אֲנִ֣י 7:עֹשֶׂ֑ה 8:וְלַיְּהוּדִ֨ים 9:וְלַכֹּהֲנִ֜ים 10:וְלַחֹרִ֣ים 11:וְלַסְּגָנִ֗ים 12:וּלְיֶ֙תֶר֙ 13:עֹשֵׂ֣ה 14:הַמְּלָאכָ֔ה 15:עַד־ 16:כֵּ֖ן 17:לֹ֥א 18:הִגַּֽדְתִּי׃
+EN: The officials#0 did not#0 know where I#0 had#0 gone or#0 what I#1 was doing, for I#2 had#1 not#1 yet told the Jews or#1 priests or#2 nobles or#3 officials#1 or#4 any other workers.
+g 0 = The officials
+g 1 = did not
+g 2 = know
+g 3 = where
+g 4 = I#0 had gone
+g 5 = or#0 what
+g 6 = I#1
+g 7 = was doing
+g 8 = the Jews
+g 9 = or#1 priests
+g 10 = or#2 nobles
+g 11 = or#3 officials
+g 12 = or#4 any other
+g 13 14 = workers
+g 15 16 = yet
+g 17 18 = I#2 had not + told
+t for = English states the explanatory relation to the preceding sentence.
+
+@ 2:17
+HE: וָאוֹמַ֣ר אֲלֵהֶ֗ם אַתֶּ֤ם רֹאִים֙ הָרָעָה֙ אֲשֶׁ֣ר אֲנַ֣חְנוּ בָ֔הּ אֲשֶׁ֤ר יְרוּשָׁלִַ֙ם֙ חֲרֵבָ֔ה וּשְׁעָרֶ֖יהָ נִצְּת֣וּ בָאֵ֑שׁ לְכ֗וּ וְנִבְנֶה֙ אֶת־חוֹמַ֣ת יְרוּשָׁלִַ֔ם וְלֹא־נִהְיֶ֥ה ע֖וֹד חֶרְפָּֽה׃
+TOK: 0:וָאוֹמַ֣ר 1:אֲלֵהֶ֗ם 2:אַתֶּ֤ם 3:רֹאִים֙ 4:הָרָעָה֙ 5:אֲשֶׁ֣ר 6:אֲנַ֣חְנוּ 7:בָ֔הּ 8:אֲשֶׁ֤ר 9:יְרוּשָׁלִַ֙ם֙ 10:חֲרֵבָ֔ה 11:וּשְׁעָרֶ֖יהָ 12:נִצְּת֣וּ 13:בָאֵ֑שׁ 14:לְכ֗וּ 15:וְנִבְנֶה֙ 16:אֶת־ 17:חוֹמַ֣ת 18:יְרוּשָׁלִַ֔ם 19:וְלֹא־ 20:נִהְיֶ֥ה 21:ע֖וֹד 22:חֶרְפָּֽה׃
+EN: Then I said to them, “You see the#0 trouble we#0 are in#0. Jerusalem#0 lies in#1 ruins, and its gates have been burned down. Come, let us rebuild the#1 wall of Jerusalem#1, so that we#1 will no longer be a disgrace.”
+g 0 = Then I said
+g 1 = to them
+g 2 = You
+g 3 = see
+g 4 = the#0 trouble
+g 6 = we#0
+g 7 = in#0
+g 9 = Jerusalem#0
+g 10 = lies in ruins
+g 11 = and its gates
+g 12 = have been burned down
+g 14 = Come
+g 15 = let us rebuild
+g 17 = the#1 wall
+g 18 = of Jerusalem
+g 21 = longer
+g 22 = a disgrace
+g 19 20 = so that we will no + be
+s 5 = English introduces the next clause without a separate relative particle.
+s 8 = English begins the description of Jerusalem as a separate sentence.
+s 13 = English expresses the result as burned down without naming the fire separately.
+s 16 = Direct-object marker without independent English wording.
+t are = English supplies a finite copula in the clause about their trouble.
+
+@ 2:18
+HE: וָאַגִּ֨יד לָהֶ֜ם אֶת־יַ֣ד אֱלֹהַ֗י אֲשֶׁר־הִיא֙ טוֹבָ֣ה עָלַ֔י וְאַף־דִּבְרֵ֥י הַמֶּ֖לֶךְ אֲשֶׁ֣ר אָֽמַר־לִ֑י וַיֹּֽאמְרוּ֙ נָק֣וּם וּבָנִ֔ינוּ וַיְחַזְּק֥וּ יְדֵיהֶ֖ם לַטּוֹבָֽה׃
+TOK: 0:וָאַגִּ֨יד 1:לָהֶ֜ם 2:אֶת־ 3:יַ֣ד 4:אֱלֹהַ֗י 5:אֲשֶׁר־ 6:הִיא֙ 7:טוֹבָ֣ה 8:עָלַ֔י 9:וְאַף־ 10:דִּבְרֵ֥י 11:הַמֶּ֖לֶךְ 12:אֲשֶׁ֣ר 13:אָֽמַר־ 14:לִ֑י 15:וַיֹּֽאמְרוּ֙ 16:נָק֣וּם 17:וּבָנִ֔ינוּ 18:וַיְחַזְּק֥וּ 19:יְדֵיהֶ֖ם 20:לַטּוֹבָֽה׃
+EN: I also told them about the#0 gracious hand of my God upon me#0, and#0 what the#1 king had said to#0 me#1.  “Let us start rebuilding,” they#0 replied, and#1 they#1 set their hands to#1 this good work.
+g 1 = them
+g 4 = of my God
+g 8 = upon me
+g 9 = and#0
+g 11 = the#1 king
+g 13 = had said
+g 14 = to#0 me
+g 15 = they#0 replied
+g 16 = Let us start
+g 17 = rebuilding
+g 18 = and#1 they set
+g 19 = their hands
+g 20 = to#1 + good
+g 0 = I also told + about
+g 3 = the#0 + hand
+g 7 = gracious
+g 10 12 = what
+s 2 = Direct-object marker without independent English wording.
+s 5 6 = English gives the description of the hand through an attributive adjective rather than a separate relative clause.
+t this = English points to the task just proposed.
+t work = English names the undertaking implied by the Hebrew good.
+
+@ 2:19
+HE: וַיִּשְׁמַע֩ סַנְבַלַּ֨ט הַחֹרֹנִ֜י וְטֹבִיָּ֣ה׀ הָעֶ֣בֶד הָֽעַמּוֹנִ֗י וְגֶ֙שֶׁם֙ הָֽעַרְבִ֔י וַיַּלְעִ֣גוּ לָ֔נוּ וַיִּבְז֖וּ עָלֵ֑ינוּ וַיֹּאמְר֗וּ מָֽה־הַדָּבָ֤ר הַזֶּה֙ אֲשֶׁ֣ר אַתֶּ֣ם עֹשִׂ֔ים הַעַ֥ל הַמֶּ֖לֶךְ אַתֶּ֥ם מֹרְדִֽים׃
+TOK: 0:וַיִּשְׁמַע֩ 1:סַנְבַלַּ֨ט 2:הַחֹרֹנִ֜י 3:וְטֹבִיָּ֣ה׀ 4:הָעֶ֣בֶד 5:הָֽעַמּוֹנִ֗י 6:וְגֶ֙שֶׁם֙ 7:הָֽעַרְבִ֔י 8:וַיַּלְעִ֣גוּ 9:לָ֔נוּ 10:וַיִּבְז֖וּ 11:עָלֵ֑ינוּ 12:וַיֹּאמְר֗וּ 13:מָֽה־ 14:הַדָּבָ֤ר 15:הַזֶּה֙ 16:אֲשֶׁ֣ר 17:אַתֶּ֣ם 18:עֹשִׂ֔ים 19:הַעַ֥ל 20:הַמֶּ֖לֶךְ 21:אַתֶּ֥ם 22:מֹרְדִֽים׃
+EN: But when Sanballat the#0 Horonite, Tobiah the#1 Ammonite official, and#0 Geshem the#2 Arab heard about this#0, they mocked us#0 and#1 ridiculed us#1, saying, “What is this#1 you#0 are doing? Are you#1 rebelling against the#3 king?”
+g 2 = the#0 Horonite
+g 3 = Tobiah
+g 4 = official
+g 5 = the#1 Ammonite
+g 6 = and#0 Geshem
+g 7 = the#2 Arab
+g 8 = they mocked
+g 9 = us#0
+g 10 = and#1 ridiculed
+g 11 = us#1
+g 12 = saying
+g 13 = What
+g 15 = this#1
+g 20 = the#3 king
+g 22 = rebelling
+g 0 = But when + heard
+g 1 = Sanballat
+g 17 = you#0
+g 18 = are doing
+g 19 = Are + against
+g 21 = you#1
+s 14 = The BSB asks what this is without giving a separate noun for the matter.
+s 16 = English omits the relative particle before you are doing.
+t about this = English names the subject of their hearing from the preceding events.
+t is = English supplies a finite copula in the first question.
+
+@ 2:20
+HE: וָאָשִׁ֨יב אוֹתָ֜ם דָּבָ֗ר וָאוֹמַ֤ר לָהֶם֙ אֱלֹהֵ֣י הַשָּׁמַ֗יִם ה֚וּא יַצְלִ֣יחַֽ לָ֔נוּ וַאֲנַ֥חְנוּ עֲבָדָ֖יו נָק֣וּם וּבָנִ֑ינוּ וְלָכֶ֗ם אֵֽין־חֵ֧לֶק וּצְדָקָ֛ה וְזִכָּר֖וֹן בִּירוּשָׁלִָֽם׃
+TOK: 0:וָאָשִׁ֨יב 1:אוֹתָ֜ם 2:דָּבָ֗ר 3:וָאוֹמַ֤ר 4:לָהֶם֙ 5:אֱלֹהֵ֣י 6:הַשָּׁמַ֗יִם 7:ה֚וּא 8:יַצְלִ֣יחַֽ 9:לָ֔נוּ 10:וַאֲנַ֥חְנוּ 11:עֲבָדָ֖יו 12:נָק֣וּם 13:וּבָנִ֑ינוּ 14:וְלָכֶ֗ם 15:אֵֽין־ 16:חֵ֧לֶק 17:וּצְדָקָ֛ה 18:וְזִכָּר֖וֹן 19:בִּירוּשָׁלִָֽם׃
+EN: So I answered them and said, “The God of heaven is the One who will#0 grant us success. We, His servants, will#1 start rebuilding, but you have no portion, right, or claim in Jerusalem.”
+g 0 = So I answered
+g 1 = them
+g 3 = and said
+g 5 = The God
+g 6 = of heaven
+g 7 = is the One
+g 10 = We
+g 11 = His servants
+g 12 = will#1 start
+g 13 = rebuilding
+g 14 = but you
+g 15 = have no
+g 16 = portion
+g 17 = right
+g 18 = or claim
+g 19 = in Jerusalem
+g 8 = who will grant + success
+g 9 = us
+s 2 = The BSB expresses the spoken answer without naming the word separately.
+s 4 = English gives the addressee once for both answered and said.

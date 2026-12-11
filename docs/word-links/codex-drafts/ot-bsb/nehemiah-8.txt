@@ -1,0 +1,474 @@
+# Old Testament BSB review: Nehemiah 8
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 8:1
+HE: וַיֵּאָסְפ֤וּ כָל־הָעָם֙ כְּאִ֣ישׁ אֶחָ֔ד אֶל־הָ֣רְח֔וֹב אֲשֶׁ֖ר לִפְנֵ֣י שַֽׁעַר־הַמָּ֑יִם וַיֹּֽאמְרוּ֙ לְעֶזְרָ֣א הַסֹּפֵ֔ר לְהָבִ֗יא אֶת־סֵ֙פֶר֙ תּוֹרַ֣ת מֹשֶׁ֔ה אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה אֶת־יִשְׂרָאֵֽל׃
+TOK: 0:וַיֵּאָסְפ֤וּ 1:כָל־ 2:הָעָם֙ 3:כְּאִ֣ישׁ 4:אֶחָ֔ד 5:אֶל־ 6:הָ֣רְח֔וֹב 7:אֲשֶׁ֖ר 8:לִפְנֵ֣י 9:שַֽׁעַר־ 10:הַמָּ֑יִם 11:וַיֹּֽאמְרוּ֙ 12:לְעֶזְרָ֣א 13:הַסֹּפֵ֔ר 14:לְהָבִ֗יא 15:אֶת־ 16:סֵ֙פֶר֙ 17:תּוֹרַ֣ת 18:מֹשֶׁ֔ה 19:אֲשֶׁר־ 20:צִוָּ֥ה 21:יְהוָ֖ה 22:אֶת־ 23:יִשְׂרָאֵֽל׃
+EN: At that time all the#0 people gathered together in the#1 square before the#2 Water Gate, and they asked Ezra the#3 scribe to bring out the#4 Book of#0 the#5 Law of#1 Moses, which the#6 LORD had commanded for Israel.
+g 2 = the#0 people
+g 5 = in
+g 6 = the#1 square
+g 8 = before
+g 11 = and they asked
+g 12 = Ezra
+g 13 = the#3 scribe
+g 14 = to bring out
+g 16 = the#4 Book
+g 17 = of#0 the Law
+g 18 = of#1 Moses
+g 19 = which
+g 21 = the#6 LORD
+g 23 = Israel
+g 0 = At that time + gathered // The opening conjunction is expressed as a temporal transition from the prior verse.
+g 1 = all
+g 3 4 = together // “As one man” supplies the collective movement.
+g 9 10 = the#2 Water Gate
+g 20 = had commanded for
+s 7 = English reduces the relative to the location “before the Water Gate.”
+s 15 = Direct-object marker before the book.
+s 22 = Direct-object marker before Israel; the commissioning phrase takes “for” in English.
+
+@ 8:2
+HE: וַיָּבִ֣יא עֶזְרָ֣א הַ֠כֹּהֵן אֶֽת־הַתּוֹרָ֞ה לִפְנֵ֤י הַקָּהָל֙ מֵאִ֣ישׁ וְעַד־אִשָּׁ֔ה וְכֹ֖ל מֵבִ֣ין לִשְׁמֹ֑עַ בְּי֥וֹם אֶחָ֖ד לַחֹ֥דֶשׁ הַשְּׁבִיעִֽי׃
+TOK: 0:וַיָּבִ֣יא 1:עֶזְרָ֣א 2:הַ֠כֹּהֵן 3:אֶֽת־ 4:הַתּוֹרָ֞ה 5:לִפְנֵ֤י 6:הַקָּהָל֙ 7:מֵאִ֣ישׁ 8:וְעַד־ 9:אִשָּׁ֔ה 10:וְכֹ֖ל 11:מֵבִ֣ין 12:לִשְׁמֹ֑עַ 13:בְּי֥וֹם 14:אֶחָ֖ד 15:לַחֹ֥דֶשׁ 16:הַשְּׁבִיעִֽי׃
+EN: On the#0 first day of#0 the#1 seventh month, Ezra the#2 priest brought the#3 Law before the#4 assembly of#1 men and#0 women and#1 all who could listen and#2 understand.
+g 0 = brought
+g 1 = Ezra
+g 2 = the#2 priest
+g 4 = the#3 Law
+g 5 = before
+g 6 = the#4 assembly
+g 7 = of#1 men
+g 8 = and#0
+g 9 = women
+g 10 = and#1 all
+g 13 = On + day
+g 14 = the#0 first
+g 11 = who could + understand
+g 12 = listen
+g 15 = of#0 + month
+g 16 = the#1 seventh
+s 3 = Direct-object marker before the Law.
+t and#2 = BSB coordinates listening and understanding as separate actions.
+
+@ 8:3
+HE: וַיִּקְרָא־בוֹ֩ לִפְנֵ֨י הָרְח֜וֹב אֲשֶׁ֣ר׀ לִפְנֵ֣י שַֽׁעַר־הַמַּ֗יִם מִן־הָאוֹר֙ עַד־מַחֲצִ֣ית הַיּ֔וֹם נֶ֛גֶד הָאֲנָשִׁ֥ים וְהַנָּשִׁ֖ים וְהַמְּבִינִ֑ים וְאָזְנֵ֥י כָל־הָעָ֖ם אֶל־סֵ֥פֶר הַתּוֹרָֽה׃
+TOK: 0:וַיִּקְרָא־ 1:בוֹ֩ 2:לִפְנֵ֨י 3:הָרְח֜וֹב 4:אֲשֶׁ֣ר׀ 5:לִפְנֵ֣י 6:שַֽׁעַר־ 7:הַמַּ֗יִם 8:מִן־ 9:הָאוֹר֙ 10:עַד־ 11:מַחֲצִ֣ית 12:הַיּ֔וֹם 13:נֶ֛גֶד 14:הָאֲנָשִׁ֥ים 15:וְהַנָּשִׁ֖ים 16:וְהַמְּבִינִ֑ים 17:וְאָזְנֵ֥י 18:כָל־ 19:הָעָ֖ם 20:אֶל־ 21:סֵ֥פֶר 22:הַתּוֹרָֽה׃
+EN: So Ezra read it aloud from daybreak until noon as he faced the#0 square before the#1 Water Gate, in front of#0 the#2 men and#0 women and#1 those who could understand.  And all the#3 people listened attentively to the#4 Book of#1 the#5 Law.
+g 2 = as he faced
+g 3 = the#0 square
+g 5 = before
+g 8 = from
+g 9 = daybreak
+g 10 = until
+g 13 = in front of
+g 14 = the#2 men
+g 15 = and#0 women
+g 16 = and#1 those who could understand
+g 18 = all
+g 19 = the#3 people
+g 21 = the#4 Book
+g 22 = of#1 the Law
+g 0 = So + read + aloud
+g 1 = it
+g 6 7 = the#1 Water Gate
+g 11 12 = noon // “Half of the day” supplies the time of noon.
+g 17 = And + listened attentively
+g 20 = to
+s 4 = English reduces the relative to the location “before the Water Gate.”
+t Ezra = BSB supplies the name of the reader.
+
+@ 8:4
+HE: וַֽיַּעֲמֹ֞ד עֶזְרָ֣א הַסֹּפֵ֗ר עַֽל־מִגְדַּל־עֵץ֮ אֲשֶׁ֣ר עָשׂ֣וּ לַדָּבָר֒ וַיַּֽעֲמֹ֣ד אֶצְל֡וֹ מַתִּתְיָ֡ה וְשֶׁ֡מַע וַ֠עֲנָיָה וְאוּרִיָּ֧ה וְחִלְקִיָּ֛ה וּמַעֲשֵׂיָ֖ה עַל־יְמִינ֑וֹ וּמִשְּׂמֹאל֗וֹ פְּ֠דָיָה וּמִֽישָׁאֵ֧ל וּמַלְכִּיָּ֛ה וְחָשֻׁ֥ם וְחַשְׁבַּדָּ֖נָה זְכַרְיָ֥ה מְשֻׁלָּֽם׃
+TOK: 0:וַֽיַּעֲמֹ֞ד 1:עֶזְרָ֣א 2:הַסֹּפֵ֗ר 3:עַֽל־ 4:מִגְדַּל־ 5:עֵץ֮ 6:אֲשֶׁ֣ר 7:עָשׂ֣וּ 8:לַדָּבָר֒ 9:וַיַּֽעֲמֹ֣ד 10:אֶצְל֡וֹ 11:מַתִּתְיָ֡ה 12:וְשֶׁ֡מַע 13:וַ֠עֲנָיָה 14:וְאוּרִיָּ֧ה 15:וְחִלְקִיָּ֛ה 16:וּמַעֲשֵׂיָ֖ה 17:עַל־ 18:יְמִינ֑וֹ 19:וּמִשְּׂמֹאל֗וֹ 20:פְּ֠דָיָה 21:וּמִֽישָׁאֵ֧ל 22:וּמַלְכִּיָּ֛ה 23:וְחָשֻׁ֥ם 24:וְחַשְׁבַּדָּ֖נָה 25:זְכַרְיָ֥ה 26:מְשֻׁלָּֽם׃
+EN: Ezra the scribe stood#0 on a high wooden platform built for this occasion. At his#0 right side stood#1 Mattithiah, Shema, Anaiah, Uriah, Hilkiah, and#0 Maaseiah, and#1 at his#1 left were Pedaiah, Mishael, Malchijah, Hashum, Hash-baddanah, Zechariah, and#2 Meshullam.
+g 0 = stood#0
+g 1 = Ezra
+g 2 = the scribe
+g 3 = on
+g 7 = built
+g 8 = for this occasion
+g 11 = Mattithiah
+g 12 = Shema
+g 13 = Anaiah
+g 14 = Uriah
+g 15 = Hilkiah
+g 16 = and#0 Maaseiah
+g 17 = At
+g 18 = his#0 right side
+g 19 = and#1 at his left
+g 20 = Pedaiah
+g 21 = Mishael
+g 22 = Malchijah
+g 23 = Hashum
+g 24 = Hash-baddanah
+g 25 = Zechariah
+g 4 = a high + platform // The platform noun describes a tower-like raised structure.
+g 5 = wooden
+g 9 = stood#1 + were // The second list shares the predicate of the first.
+g 26 = Meshullam
+s 6 = The relative is reduced to the participial “built.”
+s 10 = The proximity relation is made explicit by the positions at each side.
+t and#2 = English adds the final conjunction in the second list of names.
+
+@ 8:5
+HE: וַיִּפְתַּ֨ח עֶזְרָ֤א הַסֵּ֙פֶר֙ לְעֵינֵ֣י כָל־הָעָ֔ם כִּֽי־מֵעַ֥ל כָּל־הָעָ֖ם הָיָ֑ה וּכְפִתְח֖וֹ עָֽמְד֥וּ כָל־הָעָֽם׃
+TOK: 0:וַיִּפְתַּ֨ח 1:עֶזְרָ֤א 2:הַסֵּ֙פֶר֙ 3:לְעֵינֵ֣י 4:כָל־ 5:הָעָ֔ם 6:כִּֽי־ 7:מֵעַ֥ל 8:כָּל־ 9:הָעָ֖ם 10:הָיָ֑ה 11:וּכְפִתְח֖וֹ 12:עָֽמְד֥וּ 13:כָל־ 14:הָעָֽם׃
+EN: Ezra opened#0 the#0 book in full view of all#0 the#1 people#0, since he#0 was standing above them all#1, and as he#1 opened#1 it, all#2 the#2 people#1 stood up.
+g 0 = opened#0
+g 1 = Ezra
+g 2 = the#0 book
+g 5 = the#1 people
+g 6 = since
+g 8 = all#1
+g 10 = he#0 was
+g 12 = stood up
+g 13 = all#2
+g 14 = the#2 people
+g 3 = in full view of
+g 4 = all#0
+g 7 = above
+g 9 = them // English refers back to the Hebrew people noun with a pronoun.
+g 11 = and as he opened
+t standing = BSB supplies the posture of the man said to be above the people.
+t it = BSB names the book with a pronoun after the second opening predicate.
+
+@ 8:6
+HE: וַיְבָ֣רֶךְ עֶזְרָ֔א אֶת־יְהוָ֥ה הָאֱלֹהִ֖ים הַגָּד֑וֹל וַיַּֽעֲנ֨וּ כָל־הָעָ֜ם אָמֵ֤ן׀ אָמֵן֙ בְּמֹ֣עַל יְדֵיהֶ֔ם וַיִּקְּד֧וּ וַיִּֽשְׁתַּחֲוֻּ֛ לַיהוָ֖ה אַפַּ֥יִם אָֽרְצָה׃
+TOK: 0:וַיְבָ֣רֶךְ 1:עֶזְרָ֔א 2:אֶת־ 3:יְהוָ֥ה 4:הָאֱלֹהִ֖ים 5:הַגָּד֑וֹל 6:וַיַּֽעֲנ֨וּ 7:כָל־ 8:הָעָ֜ם 9:אָמֵ֤ן׀ 10:אָמֵן֙ 11:בְּמֹ֣עַל 12:יְדֵיהֶ֔ם 13:וַיִּקְּד֧וּ 14:וַיִּֽשְׁתַּחֲוֻּ֛ 15:לַיהוָ֖ה 16:אַפַּ֥יִם 17:אָֽרְצָה׃
+EN: Then#0 Ezra blessed the#0 LORD#0, the#1 great God, and#0 with#0 their#0 hands uplifted, all the#2 people said, “Amen#0, Amen#1!” Then#1 they bowed down and#1 worshiped the#3 LORD#1 with#1 their#1 faces to the#4 ground.
+g 0 = Then#0 + blessed
+g 1 = Ezra
+g 3 = the#0 LORD
+g 4 = God
+g 5 = the#1 great
+g 7 = all
+g 8 = the#2 people
+g 9 = Amen#0
+g 10 = Amen#1
+g 11 = with#0 + uplifted
+g 13 = Then#1 they bowed down
+g 14 = and#1 worshiped
+g 15 = the#3 LORD
+g 17 = to the ground
+g 6 = and#0 + said
+g 12 = their#0 hands
+g 16 = with#1 + faces
+s 2 = Direct-object marker before the LORD.
+t their#1 = The Hebrew face noun does not carry a possessive suffix.
+
+@ 8:7
+HE: וְיֵשׁ֡וּעַ וּבָנִ֡י וְשֵׁרֵ֥בְיָ֣ה׀ יָמִ֡ין עַקּ֡וּב שַׁבְּתַ֣י׀ הֽוֹדִיָּ֡ה מַעֲשֵׂיָ֡ה קְלִיטָ֣א עֲזַרְיָה֩ יוֹזָבָ֨ד חָנָ֤ן פְּלָאיָה֙ וְהַלְוִיִּ֔ם מְבִינִ֥ים אֶת־הָעָ֖ם לַתּוֹרָ֑ה וְהָעָ֖ם עַל־עָמְדָֽם׃
+TOK: 0:וְיֵשׁ֡וּעַ 1:וּבָנִ֡י 2:וְשֵׁרֵ֥בְיָ֣ה׀ 3:יָמִ֡ין 4:עַקּ֡וּב 5:שַׁבְּתַ֣י׀ 6:הֽוֹדִיָּ֡ה 7:מַעֲשֵׂיָ֡ה 8:קְלִיטָ֣א 9:עֲזַרְיָה֩ 10:יוֹזָבָ֨ד 11:חָנָ֤ן 12:פְּלָאיָה֙ 13:וְהַלְוִיִּ֔ם 14:מְבִינִ֥ים 15:אֶת־ 16:הָעָ֖ם 17:לַתּוֹרָ֑ה 18:וְהָעָ֖ם 19:עַל־ 20:עָמְדָֽם׃
+EN: The Levites—Jeshua, Bani, Sherebiah, Jamin, Akkub, Shabbethai, Hodiah, Maaseiah, Kelita, Azariah, Jozabad, Hanan, and Pelaiah—instructed the#0 people in#0 the#1 Law as they stood in#1 their places.
+g 0 = Jeshua
+g 1 = Bani
+g 2 = Sherebiah
+g 3 = Jamin
+g 4 = Akkub
+g 5 = Shabbethai
+g 6 = Hodiah
+g 7 = Maaseiah
+g 8 = Kelita
+g 9 = Azariah
+g 10 = Jozabad
+g 11 = Hanan
+g 13 = The Levites
+g 14 = instructed
+g 16 = the#0 people
+g 17 = in#0 the Law
+g 18 = as they
+g 20 = their places
+g 12 = Pelaiah
+g 19 = in#1
+s 15 = Direct-object marker before the people receiving instruction.
+t and = BSB adds a final conjunction before Pelaiah.
+t stood = English supplies a verb to express the statement that the people were at their places.
+
+@ 8:8
+HE: וַֽיִּקְרְא֥וּ בַסֵּ֛פֶר בְּתוֹרַ֥ת הָאֱלֹהִ֖ים מְפֹרָ֑שׁ וְשׂ֣וֹם שֶׂ֔כֶל וַיָּבִ֖ינוּ בַּמִּקְרָֽא׃
+TOK: 0:וַֽיִּקְרְא֥וּ 1:בַסֵּ֛פֶר 2:בְּתוֹרַ֥ת 3:הָאֱלֹהִ֖ים 4:מְפֹרָ֑שׁ 5:וְשׂ֣וֹם 6:שֶׂ֔כֶל 7:וַיָּבִ֖ינוּ 8:בַּמִּקְרָֽא׃
+EN: So they read#0 from the#0 Book of#0 the#1 Law of#1 God, explaining it and giving insight, so that the#2 people could understand what was being read#1.
+g 0 = So they read
+g 1 = from the Book
+g 2 = of#0 the Law
+g 3 = of#1 God
+g 4 = explaining it
+g 5 = and giving
+g 6 = insight
+g 7 = so that the people could understand
+g 8 = what + being read
+t was = English supplies the passive auxiliary in its relative rendering of “the reading.”
+
+@ 8:9
+HE: וַיֹּ֣אמֶר נְחֶמְיָ֣ה ה֣וּא הַתִּרְשָׁ֡תָא וְעֶזְרָ֣א הַכֹּהֵ֣ן׀ הַסֹּפֵ֡ר וְהַלְוִיִּם֩ הַמְּבִינִ֨ים אֶת־הָעָ֜ם לְכָל־הָעָ֗ם הַיּ֤וֹם קָדֹֽשׁ־הוּא֙ לַיהוָ֣ה אֱלֹהֵיכֶ֔ם אַל־תִּֽתְאַבְּל֖וּ וְאַל־תִּבְכּ֑וּ כִּ֤י בוֹכִים֙ כָּל־הָעָ֔ם כְּשָׁמְעָ֖ם אֶת־דִּבְרֵ֥י הַתּוֹרָֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:נְחֶמְיָ֣ה 2:ה֣וּא 3:הַתִּרְשָׁ֡תָא 4:וְעֶזְרָ֣א 5:הַכֹּהֵ֣ן׀ 6:הַסֹּפֵ֡ר 7:וְהַלְוִיִּם֩ 8:הַמְּבִינִ֨ים 9:אֶת־ 10:הָעָ֜ם 11:לְכָל־ 12:הָעָ֗ם 13:הַיּ֤וֹם 14:קָדֹֽשׁ־ 15:הוּא֙ 16:לַיהוָ֣ה 17:אֱלֹהֵיכֶ֔ם 18:אַל־ 19:תִּֽתְאַבְּל֖וּ 20:וְאַל־ 21:תִּבְכּ֑וּ 22:כִּ֤י 23:בוֹכִים֙ 24:כָּל־ 25:הָעָ֔ם 26:כְּשָׁמְעָ֖ם 27:אֶת־ 28:דִּבְרֵ֥י 29:הַתּוֹרָֽה׃
+EN: Nehemiah the#0 governor, Ezra the#1 priest and#0 scribe, and#1 the#2 Levites who were#0 instructing the#3 people#0 said to#0 all#0 of#0 them, “This day is holy to#1 the#4 LORD your God. Do not mourn or weep.”  For all#1 the#5 people#1 were#1 weeping as they heard the#6 words of#1 the#7 Law.
+g 0 = said
+g 1 = Nehemiah
+g 3 = the#0 governor
+g 4 = Ezra
+g 5 = the#1 priest
+g 7 = and#1 the Levites
+g 8 = who were instructing
+g 10 = the#3 people
+g 11 = to#0 all
+g 12 = of#0 them
+g 14 = holy
+g 16 = to#1 the LORD
+g 17 = your God
+g 18 = Do not
+g 19 = mourn
+g 22 = For
+g 23 = were#1 weeping
+g 24 = all#1
+g 25 = the#5 people
+g 26 = as they heard
+g 28 = the#6 words
+g 29 = of#1 the Law
+g 6 = scribe
+g 13 = This day
+g 15 = is // The independent pronoun serves as the copula in the English description.
+g 20 = or
+g 21 = weep
+s 2 = Hebrew resumes Nehemiah with “he”; BSB gives the name without a second subject.
+s 9 = Direct-object marker before the people instructed.
+s 27 = Direct-object marker before the words of the Law.
+t and#0 = BSB coordinates Ezra’s titles where Hebrew apposes them.
+
+@ 8:10
+HE: וַיֹּ֣אמֶר לָהֶ֡ם לְכוּ֩ אִכְל֨וּ מַשְׁמַנִּ֜ים וּשְׁת֣וּ מַֽמְתַקִּ֗ים וְשִׁלְח֤וּ מָנוֹת֙ לְאֵ֣ין נָכ֣וֹן ל֔וֹ כִּֽי־קָד֥וֹשׁ הַיּ֖וֹם לַאֲדֹנֵ֑ינוּ וְאַל־תֵּ֣עָצֵ֔בוּ כִּֽי־חֶדְוַ֥ת יְהוָ֖ה הִ֥יא מָֽעֻזְּכֶֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:לָהֶ֡ם 2:לְכוּ֩ 3:אִכְל֨וּ 4:מַשְׁמַנִּ֜ים 5:וּשְׁת֣וּ 6:מַֽמְתַקִּ֗ים 7:וְשִׁלְח֤וּ 8:מָנוֹת֙ 9:לְאֵ֣ין 10:נָכ֣וֹן 11:ל֔וֹ 12:כִּֽי־ 13:קָד֥וֹשׁ 14:הַיּ֖וֹם 15:לַאֲדֹנֵ֑ינוּ 16:וְאַל־ 17:תֵּ֣עָצֵ֔בוּ 18:כִּֽי־ 19:חֶדְוַ֥ת 20:יְהוָ֖ה 21:הִ֥יא 22:מָֽעֻזְּכֶֽם׃
+EN: Then Nehemiah told them, “Go and#0 eat what#0 is#0 rich, drink what#1 is#1 sweet, and#1 send out portions to#0 those who have nothing prepared, since today is#2 holy to#1 our Lord. Do not grieve, for the#0 joy of the#1 LORD is#3 your strength.”
+g 0 = Then + told
+g 1 = them
+g 2 = Go
+g 5 = drink
+g 7 = and#1 send out
+g 8 = portions
+g 10 = prepared
+g 12 = since
+g 13 = holy
+g 14 = today
+g 15 = to#1 our Lord
+g 16 = Do not
+g 17 = grieve
+g 18 = for
+g 19 = the#0 joy
+g 20 = of the LORD
+g 21 = is#3
+g 22 = your strength
+g 3 = eat
+g 4 = what#0 + rich
+g 6 = what#1 + sweet
+g 9 = to#0 those who + nothing
+g 11 = have // “To him” supplies the possession recast with “have.”
+t and#0 = BSB joins the two commands “Go” and “eat.”
+t Nehemiah = BSB supplies the name of the speaker.
+t is#0 = Supplied copula in the description of the food.
+t is#1 = Supplied copula in the description of the drink.
+t is#2 = Supplied copula in the statement of the day's holiness.
+
+@ 8:11
+HE: וְהַלְוִיִּ֞ם מַחְשִׁ֤ים לְכָל־הָעָם֙ לֵאמֹ֣ר הַ֔סּוּ כִּ֥י הַיּ֖וֹם קָדֹ֑שׁ וְאַל־תֵּעָצֵֽבוּ׃
+TOK: 0:וְהַלְוִיִּ֞ם 1:מַחְשִׁ֤ים 2:לְכָל־ 3:הָעָם֙ 4:לֵאמֹ֣ר 5:הַ֔סּוּ 6:כִּ֥י 7:הַיּ֖וֹם 8:קָדֹ֑שׁ 9:וְאַל־ 10:תֵּעָצֵֽבוּ׃
+EN: And the#0 Levites calmed all the#1 people, saying, “Be still, since today is holy. Do not grieve.”
+g 0 = And the Levites
+g 1 = calmed
+g 2 = all
+g 3 = the#1 people
+g 4 = saying
+g 5 = Be still
+g 6 = since
+g 7 = today
+g 8 = holy
+g 9 = Do not
+g 10 = grieve
+t is = Supplied copula in the statement of the day's holiness.
+
+@ 8:12
+HE: וַיֵּלְכ֨וּ כָל־הָעָ֜ם לֶאֱכֹ֤ל וְלִשְׁתּוֹת֙ וּלְשַׁלַּ֣ח מָנ֔וֹת וְלַעֲשׂ֖וֹת שִׂמְחָ֣ה גְדוֹלָ֑ה כִּ֤י הֵבִ֙ינוּ֙ בַּדְּבָרִ֔ים אֲשֶׁ֥ר הוֹדִ֖יעוּ לָהֶֽם׃
+TOK: 0:וַיֵּלְכ֨וּ 1:כָל־ 2:הָעָ֜ם 3:לֶאֱכֹ֤ל 4:וְלִשְׁתּוֹת֙ 5:וּלְשַׁלַּ֣ח 6:מָנ֔וֹת 7:וְלַעֲשׂ֖וֹת 8:שִׂמְחָ֣ה 9:גְדוֹלָ֑ה 10:כִּ֤י 11:הֵבִ֙ינוּ֙ 12:בַּדְּבָרִ֔ים 13:אֲשֶׁ֥ר 14:הוֹדִ֖יעוּ 15:לָהֶֽם׃
+EN: Then all the#0 people began to#0 eat and#0 drink, to#1 send out portions, and#1 to#2 rejoice greatly, because they understood the#1 words that had been made known to#3 them.
+g 2 = the#0 people
+g 4 = and#0 drink
+g 5 = to#1 send out
+g 6 = portions
+g 9 = greatly
+g 10 = because
+g 11 = they understood
+g 12 = the#1 words
+g 13 = that
+g 14 = had been made known
+g 15 = to#3 them
+g 0 = Then + began // Hebrew says the people went to do the listed actions.
+g 1 = all
+g 3 = to#0 eat
+g 7 = and#1 to
+g 8 = rejoice
+
+@ 8:13
+HE: וּבַיּ֣וֹם הַשֵּׁנִ֡י נֶאֶסְפוּ֩ רָאשֵׁ֨י הָאָב֜וֹת לְכָל־הָעָ֗ם הַכֹּֽהֲנִים֙ וְהַלְוִיִּ֔ם אֶל־עֶזְרָ֖א הַסֹּפֵ֑ר וּלְהַשְׂכִּ֖יל אֶל־דִּבְרֵ֥י הַתּוֹרָֽה׃
+TOK: 0:וּבַיּ֣וֹם 1:הַשֵּׁנִ֡י 2:נֶאֶסְפוּ֩ 3:רָאשֵׁ֨י 4:הָאָב֜וֹת 5:לְכָל־ 6:הָעָ֗ם 7:הַכֹּֽהֲנִים֙ 8:וְהַלְוִיִּ֔ם 9:אֶל־ 10:עֶזְרָ֖א 11:הַסֹּפֵ֑ר 12:וּלְהַשְׂכִּ֖יל 13:אֶל־ 14:דִּבְרֵ֥י 15:הַתּוֹרָֽה׃
+EN: On the#0 second day of#0 the#1 month, the#2 heads of#1 all the#3 families, along with the#4 priests and Levites, gathered around Ezra the#5 scribe to study the#6 words of#2 the#7 Law.
+g 0 = On + day
+g 1 = the#0 second
+g 2 = gathered
+g 3 = the#2 heads
+g 4 = the#3 families
+g 5 = of#1 all
+g 8 = and Levites
+g 9 = around
+g 10 = Ezra
+g 11 = the#5 scribe
+g 12 = to study
+g 14 = the#6 words
+g 15 = of#2 the Law
+g 7 = the#4 priests
+s 6 = BSB compresses the reference to all the people into the family-group description.
+s 13 = English gives the object of studying directly, without the Hebrew preposition.
+t of#0 the month = BSB names the unit of the day count.
+t along with = English supplies a phrase connecting the family heads with the priests.
+
+@ 8:14
+HE: וַֽיִּמְצְא֖וּ כָּת֣וּב בַּתּוֹרָ֑ה אֲשֶׁ֨ר צִוָּ֤ה יְהוָה֙ בְּיַד־מֹשֶׁ֔ה אֲשֶׁר֩ יֵשְׁב֨וּ בְנֵֽי־יִשְׂרָאֵ֧ל בַּסֻּכּ֛וֹת בֶּחָ֖ג בַּחֹ֥דֶשׁ הַשְּׁבִיעִֽי׃
+TOK: 0:וַֽיִּמְצְא֖וּ 1:כָּת֣וּב 2:בַּתּוֹרָ֑ה 3:אֲשֶׁ֨ר 4:צִוָּ֤ה 5:יְהוָה֙ 6:בְּיַד־ 7:מֹשֶׁ֔ה 8:אֲשֶׁר֩ 9:יֵשְׁב֨וּ 10:בְנֵֽי־ 11:יִשְׂרָאֵ֧ל 12:בַּסֻּכּ֛וֹת 13:בֶּחָ֖ג 14:בַּחֹ֥דֶשׁ 15:הַשְּׁבִיעִֽי׃
+EN: And they found written in#0 the#0 Law, which the#1 LORD had commanded through Moses, that the#2 Israelites were to dwell in#1 booths during the#3 feast of the#4 seventh month.
+g 0 = And they found
+g 1 = written
+g 2 = in#0 the Law
+g 3 = which
+g 4 = had commanded
+g 5 = the#1 LORD
+g 6 = through
+g 7 = Moses
+g 8 = that
+g 9 = were to dwell
+g 12 = in#1 booths
+g 13 = during the feast
+g 10 11 = the#2 Israelites
+g 14 = of + month
+g 15 = the#4 seventh
+
+@ 8:15
+HE: וַאֲשֶׁ֣ר יַשְׁמִ֗יעוּ וְיַעֲבִ֨ירוּ ק֥וֹל בְּכָל־עָרֵיהֶם֮ וּבִירוּשָׁלִַ֣ם לֵאמֹר֒ צְא֣וּ הָהָ֗ר וְהָבִ֙יאוּ֙ עֲלֵי־זַ֙יִת֙ וַעֲלֵי־עֵ֣ץ שֶׁ֔מֶן וַעֲלֵ֤י הֲדַס֙ וַעֲלֵ֣י תְמָרִ֔ים וַעֲלֵ֖י עֵ֣ץ עָבֹ֑ת לַעֲשֹׂ֥ת סֻכֹּ֖ת כַּכָּתֽוּב׃
+TOK: 0:וַאֲשֶׁ֣ר 1:יַשְׁמִ֗יעוּ 2:וְיַעֲבִ֨ירוּ 3:ק֥וֹל 4:בְּכָל־ 5:עָרֵיהֶם֮ 6:וּבִירוּשָׁלִַ֣ם 7:לֵאמֹר֒ 8:צְא֣וּ 9:הָהָ֗ר 10:וְהָבִ֙יאוּ֙ 11:עֲלֵי־ 12:זַ֙יִת֙ 13:וַעֲלֵי־ 14:עֵ֣ץ 15:שֶׁ֔מֶן 16:וַעֲלֵ֤י 17:הֲדַס֙ 18:וַעֲלֵ֣י 19:תְמָרִ֔ים 20:וַעֲלֵ֖י 21:עֵ֣ץ 22:עָבֹ֑ת 23:לַעֲשֹׂ֥ת 24:סֻכֹּ֖ת 25:כַּכָּתֽוּב׃
+EN: So they proclaimed this message and#0 spread it#0 throughout their towns and#1 in Jerusalem, saying, “Go out to#0 the hill country and#2 bring back branches of olive#0, wild olive#1, myrtle, palm, and#3 other leafy trees, to#1 make booths, as it#1 is written.”
+g 2 = and#0 spread
+g 4 = throughout
+g 5 = their towns
+g 6 = and#1 in Jerusalem
+g 7 = saying
+g 10 = and#2 bring back
+g 11 = branches
+g 12 = of olive
+g 17 = myrtle
+g 19 = palm
+g 21 = trees
+g 23 = to#1 make
+g 24 = booths
+g 25 = as it is written
+g 0 = So // English shifts the continuation of what was written into its own narrative clause.
+g 1 = they proclaimed
+g 3 = this message + it#0 // The one message is the shared object, repeated as a pronoun.
+g 8 = Go out to
+g 9 = the hill country
+g 14 15 = wild olive
+g 20 = and#3
+g 22 = leafy
+s 13 = The repeated “branches” is implicit after the first occurrence.
+s 16 = The repeated “branches” is implicit before myrtle.
+s 18 = The repeated “branches” is implicit before palm.
+t other = BSB supplies a descriptor in the final category of trees.
+
+@ 8:16
+HE: וַיֵּצְא֣וּ הָעָם֮ וַיָּבִיאוּ֒ וַיַּעֲשׂוּ֩ לָהֶ֨ם סֻכּ֜וֹת אִ֤ישׁ עַל־גַּגּוֹ֙ וּבְחַצְרֹ֣תֵיהֶ֔ם וּבְחַצְר֖וֹת בֵּ֣ית הָאֱלֹהִ֑ים וּבִרְחוֹב֙ שַׁ֣עַר הַמַּ֔יִם וּבִרְח֖וֹב שַׁ֥עַר אֶפְרָֽיִם׃
+TOK: 0:וַיֵּצְא֣וּ 1:הָעָם֮ 2:וַיָּבִיאוּ֒ 3:וַיַּעֲשׂוּ֩ 4:לָהֶ֨ם 5:סֻכּ֜וֹת 6:אִ֤ישׁ 7:עַל־ 8:גַּגּוֹ֙ 9:וּבְחַצְרֹ֣תֵיהֶ֔ם 10:וּבְחַצְר֖וֹת 11:בֵּ֣ית 12:הָאֱלֹהִ֑ים 13:וּבִרְחוֹב֙ 14:שַׁ֣עַר 15:הַמַּ֔יִם 16:וּבִרְח֖וֹב 17:שַׁ֥עַר 18:אֶפְרָֽיִם׃
+EN: And the#0 people went out, brought back branches, and#0 made booths on their#0 own rooftops, in#0 their#1 courtyards, in#1 the#1 court of#0 the#2 house of#1 God, and#1 in#2 the#3 squares by#0 the#4 Water Gate#0 and#2 by#1 the#5 Gate#1 of#2 Ephraim.
+g 0 = And + went out
+g 1 = the#0 people
+g 2 = brought back
+g 3 = and#0 made
+g 5 = booths
+g 7 = on
+g 9 = in#0 their courtyards
+g 11 = of#0 the house
+g 12 = of#1 God
+g 13 = and#1 in the squares
+g 18 = of#2 Ephraim
+g 6 = own // The distributive “each” identifies the roofs as their own.
+g 8 = their#0 + rooftops
+g 10 = in#1 the court
+g 14 15 = by#0 the Water Gate
+g 16 = and#2 + by#1 // BSB states both squares in the first clause and introduces the second location at the gate.
+g 17 = the#5 Gate
+s 4 = The Hebrew dative “for themselves” is implicit in the description of where they made the booths.
+t branches = BSB repeats the object fetched in the preceding verse.
+
+@ 8:17
+HE: וַיַּֽעֲשׂ֣וּ כָֽל־הַ֠קָּהָל הַשָּׁבִ֨ים מִן־הַשְּׁבִ֥י׀ סֻכּוֹת֮ וַיֵּשְׁב֣וּ בַסֻּכּוֹת֒ כִּ֣י לֹֽא־עָשׂ֡וּ מִימֵי֩ יֵשׁ֨וּעַ בִּן־נ֥וּן כֵּן֙ בְּנֵ֣י יִשְׂרָאֵ֔ל עַ֖ד הַיּ֣וֹם הַה֑וּא וַתְּהִ֥י שִׂמְחָ֖ה גְּדוֹלָ֥ה מְאֹֽד׃
+TOK: 0:וַיַּֽעֲשׂ֣וּ 1:כָֽל־ 2:הַ֠קָּהָל 3:הַשָּׁבִ֨ים 4:מִן־ 5:הַשְּׁבִ֥י׀ 6:סֻכּוֹת֮ 7:וַיֵּשְׁב֣וּ 8:בַסֻּכּוֹת֒ 9:כִּ֣י 10:לֹֽא־ 11:עָשׂ֡וּ 12:מִימֵי֩ 13:יֵשׁ֨וּעַ 14:בִּן־ 15:נ֥וּן 16:כֵּן֙ 17:בְּנֵ֣י 18:יִשְׂרָאֵ֔ל 19:עַ֖ד 20:הַיּ֣וֹם 21:הַה֑וּא 22:וַתְּהִ֥י 23:שִׂמְחָ֖ה 24:גְּדוֹלָ֥ה 25:מְאֹֽד׃
+EN: The whole assembly who had#0 returned from exile made booths and lived in them. From the#0 days of#0 Joshua son of#1 Nun until that day, the#1 Israelites had#1 not celebrated like this. And there was great rejoicing.
+g 0 = made
+g 1 = The whole
+g 2 = assembly
+g 4 = from
+g 5 = exile
+g 6 = booths
+g 7 = and lived
+g 8 = in them
+g 12 = From the days
+g 13 = of#0 Joshua
+g 14 = son
+g 15 = of#1 Nun
+g 16 = like this
+g 19 = until
+g 20 = day
+g 21 = that
+g 22 = And there was
+g 23 = rejoicing
+g 3 = who had returned
+g 10 = not
+g 11 = had#1 + celebrated
+g 17 18 = the#1 Israelites
+g 24 25 = great
+s 9 = The source's causal transition is implicit between BSB's two statements.
+
+@ 8:18
+HE: וַ֠יִּקְרָא בְּסֵ֨פֶר תּוֹרַ֤ת הָאֱלֹהִים֙ י֣וֹם׀ בְּי֔וֹם מִן־הַיּוֹם֙ הָֽרִאשׁ֔וֹן עַ֖ד הַיּ֣וֹם הָאַחֲר֑וֹן וַיַּֽעֲשׂוּ־חָג֙ שִׁבְעַ֣ת יָמִ֔ים וּבַיּ֧וֹם הַשְּׁמִינִ֛י עֲצֶ֖רֶת כַּמִּשְׁפָּֽט׃
+TOK: 0:וַ֠יִּקְרָא 1:בְּסֵ֨פֶר 2:תּוֹרַ֤ת 3:הָאֱלֹהִים֙ 4:י֣וֹם׀ 5:בְּי֔וֹם 6:מִן־ 7:הַיּוֹם֙ 8:הָֽרִאשׁ֔וֹן 9:עַ֖ד 10:הַיּ֣וֹם 11:הָאַחֲר֑וֹן 12:וַיַּֽעֲשׂוּ־ 13:חָג֙ 14:שִׁבְעַ֣ת 15:יָמִ֔ים 16:וּבַיּ֧וֹם 17:הַשְּׁמִינִ֛י 18:עֲצֶ֖רֶת 19:כַּמִּשְׁפָּֽט׃
+EN: Day after day#0, from#0 the#0 first day#1 to#0 the#1 last, Ezra read from#1 the#2 Book of#0 the#3 Law of#1 God. The Israelites kept the#4 feast for seven days, and on the#5 eighth day#2 they held an assembly, according to#1 the#6 ordinance.
+g 1 = from#1 the Book
+g 2 = of#0 the Law
+g 3 = of#1 God
+g 4 = Day
+g 5 = after day
+g 6 = from#0
+g 7 = day#1
+g 8 = the#0 first
+g 9 = to#0
+g 11 = the#1 last
+g 13 = the#4 feast
+g 14 = for seven
+g 19 = according to the ordinance
+g 0 = read
+g 12 = kept + they held // English repeats the Hebrew action in describing the final assembly.
+g 15 = days
+g 16 = and on + day#2
+g 17 = the#5 eighth
+g 18 = an assembly
+s 10 = The second “day” after the endpoint preposition is implicit in “the last.”
+t Ezra = BSB supplies the reader's name from context.
+t The Israelites = BSB supplies the people represented by the plural festival verb.
