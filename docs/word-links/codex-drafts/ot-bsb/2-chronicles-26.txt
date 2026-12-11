@@ -1,0 +1,496 @@
+# Old Testament BSB review: 2 Chronicles 26
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 26:1
+HE: וַיִּקְח֞וּ כָּל־עַ֤ם יְהוּדָה֙ אֶת־עֻזִיָּ֔הוּ וְה֕וּא בֶּן־שֵׁ֥שׁ עֶשְׂרֵ֖ה שָׁנָ֑ה וַיַּמְלִ֣יכוּ אֹת֔וֹ תַּ֖חַת אָבִ֥יו אֲמַצְיָֽהוּ׃
+TOK: 0:וַיִּקְח֞וּ 1:כָּל־ 2:עַ֤ם 3:יְהוּדָה֙ 4:אֶת־ 5:עֻזִיָּ֔הוּ 6:וְה֕וּא 7:בֶּן־ 8:שֵׁ֥שׁ 9:עֶשְׂרֵ֖ה 10:שָׁנָ֑ה 11:וַיַּמְלִ֣יכוּ 12:אֹת֔וֹ 13:תַּ֖חַת 14:אָבִ֥יו 15:אֲמַצְיָֽהוּ׃
+EN: All the people of#0 Judah took Uzziah, who was sixteen years old, and made him king in place of#1 his father Amaziah.
+g 0 = took
+g 1 = All
+g 2 = the people
+g 3 = of#0 Judah
+g 5 = Uzziah
+g 6 = who
+g 8 9 = sixteen
+g 13 = in place of
+g 14 = his father
+g 15 = Amaziah
+g 7 = old
+g 10 = years
+g 11 = and made + king
+g 12 = him
+s 4 = object marker without a separate English word
+t was = supplied copula before the age
+
+@ 26:2
+HE: ה֚וּא בָּנָ֣ה אֶת־אֵיל֔וֹת וַיְשִׁיבֶ֖הָ לִֽיהוּדָ֑ה אַחֲרֵ֥י שְׁכַֽב־הַמֶּ֖לֶךְ עִם־אֲבֹתָֽיו׃
+TOK: 0:ה֚וּא 1:בָּנָ֣ה 2:אֶת־ 3:אֵיל֔וֹת 4:וַיְשִׁיבֶ֖הָ 5:לִֽיהוּדָ֑ה 6:אַחֲרֵ֥י 7:שְׁכַֽב־ 8:הַמֶּ֖לֶךְ 9:עִם־ 10:אֲבֹתָֽיו׃
+EN: Uzziah was the one who rebuilt Eloth and restored it to Judah after King Amaziah rested with his fathers.
+g 3 = Eloth
+g 6 = after
+g 7 = rested
+g 8 = King
+g 9 = with
+g 10 = his fathers
+g 0 = Uzziah // the independent Hebrew pronoun is printed as a name
+g 1 = who rebuilt
+g 4 = and restored it
+g 5 = to Judah
+s 2 = object marker without a separate English word
+t was the one = BSB adds focus to the explicitly named subject
+t Amaziah = BSB identifies the first king in the closing phrase
+
+@ 26:3
+HE: בֶּן־שֵׁ֨שׁ עֶשְׂרֵ֤ה שָׁנָה֙ עֻזִיָ֣הוּ בְמָלְכ֔וֹ וַחֲמִשִּׁ֤ים וּשְׁתַּ֙יִם֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ יכיליה מִן־יְרוּשָׁלִָֽם׃
+TOK: 0:בֶּן־ 1:שֵׁ֨שׁ 2:עֶשְׂרֵ֤ה 3:שָׁנָה֙ 4:עֻזִיָ֣הוּ 5:בְמָלְכ֔וֹ 6:וַחֲמִשִּׁ֤ים 7:וּשְׁתַּ֙יִם֙ 8:שָׁנָ֔ה 9:מָלַ֖ךְ 10:בִּירוּשָׁלִָ֑ם 11:וְשֵׁ֣ם 12:אִמּ֔וֹ 13:יכיליה 14:מִן־ 15:יְרוּשָׁלִָֽם׃
+EN: Uzziah was#0 sixteen years#0 old when he#0 became king, and he#1 reigned in Jerusalem#0 fifty-two years#1. His mother’s name was#1 Jecoliah; she was#2 from Jerusalem#1.
+g 1 2 = sixteen
+g 4 = Uzziah
+g 5 = when he became king
+g 8 = years#1
+g 10 = in Jerusalem
+g 11 = name
+g 12 = His mother’s
+g 13 = Jecoliah
+g 15 = Jerusalem#1
+g 0 = old
+g 3 = years#0
+g 6 7 = and + fifty-two
+g 9 = he#1 reigned
+g 14 = from
+t was#0 = supplied copula before the age
+t was#1 = supplied copula before the mother's name
+t she was = supplied subject and copula before her place of origin
+
+@ 26:4
+HE: וַיַּ֥עַשׂ הַיָּשָׁ֖ר בְּעֵינֵ֣י יְהוָ֑ה כְּכֹ֥ל אֲשֶׁר־עָשָׂ֖ה אֲמַצְיָ֥הוּ אָבִֽיו׃
+TOK: 0:וַיַּ֥עַשׂ 1:הַיָּשָׁ֖ר 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:כְּכֹ֥ל 5:אֲשֶׁר־ 6:עָשָׂ֖ה 7:אֲמַצְיָ֥הוּ 8:אָבִֽיו׃
+EN: And he did what was right in the#0 eyes of the#1 LORD, just as his father Amaziah had done.
+g 0 = And he did
+g 1 = right
+g 2 = in the eyes
+g 3 = of the LORD
+g 4 = just as
+g 6 = had done
+g 7 = Amaziah
+g 8 = his father
+s 5 = relative marker implicit in the English comparison
+t what was = BSB gives a relative clause to the substantival adjective
+
+@ 26:5
+HE: וַיְהִי֙ לִדְרֹ֣שׁ אֱלֹהִ֔ים בִּימֵ֣י זְכַרְיָ֔הוּ הַמֵּבִ֖ין בִּרְאֹ֣ת הָאֱלֹהִ֑ים וּבִימֵי֙ דָּרְשׁ֣וֹ אֶת־יְהוָ֔ה הִצְלִיח֖וֹ הָאֱלֹהִֽים׃
+TOK: 0:וַיְהִי֙ 1:לִדְרֹ֣שׁ 2:אֱלֹהִ֔ים 3:בִּימֵ֣י 4:זְכַרְיָ֔הוּ 5:הַמֵּבִ֖ין 6:בִּרְאֹ֣ת 7:הָאֱלֹהִ֑ים 8:וּבִימֵי֙ 9:דָּרְשׁ֣וֹ 10:אֶת־ 11:יְהוָ֔ה 12:הִצְלִיח֖וֹ 13:הָאֱלֹהִֽים׃
+EN: He sought#0 God#0 throughout the#0 days of#0 Zechariah, who instructed him#0 in the#1 fear of#1 God#1. And as#0 long as#1 he sought#1 the#2 LORD, God#2 gave him#1 success.
+g 2 = God#0
+g 3 = throughout the days
+g 4 = of#0 Zechariah
+g 7 = of#1 God
+g 8 = And as long as
+g 9 = he sought
+g 11 = the#2 LORD
+g 12 = gave him success
+g 13 = God#2
+g 0 1 = He sought
+g 5 = who instructed
+s 10 = object marker without a separate English word
+s 6 = variant place 2chr-26-5: displayed Hebrew has the reading associated with seeing or vision
+t him#0 = BSB supplies the object of instruction
+t in the fear = variant place 2chr-26-5: BSB prints the fear reading with other Hebrew manuscripts, Greek and Syriac
+
+@ 26:6
+HE: וַיֵּצֵא֙ וַיִּלָּ֣חֶם בַּפְּלִשְׁתִּ֔ים וַיִּפְרֹ֞ץ אֶת־ח֣וֹמַת גַּ֗ת וְאֵת֙ חוֹמַ֣ת יַבְנֵ֔ה וְאֵ֖ת חוֹמַ֣ת אַשְׁדּ֑וֹד וַיִּבְנֶ֣ה עָרִ֔ים בְּאַשְׁדּ֖וֹד וּבַפְּלִשְׁתִּֽים׃
+TOK: 0:וַיֵּצֵא֙ 1:וַיִּלָּ֣חֶם 2:בַּפְּלִשְׁתִּ֔ים 3:וַיִּפְרֹ֞ץ 4:אֶת־ 5:ח֣וֹמַת 6:גַּ֗ת 7:וְאֵת֙ 8:חוֹמַ֣ת 9:יַבְנֵ֔ה 10:וְאֵ֖ת 11:חוֹמַ֣ת 12:אַשְׁדּ֑וֹד 13:וַיִּבְנֶ֣ה 14:עָרִ֔ים 15:בְּאַשְׁדּ֖וֹד 16:וּבַפְּלִשְׁתִּֽים׃
+EN: Uzziah went out to wage war against the#0 Philistines#0, and#0 he#0 tore down the#1 walls of Gath, Jabneh, and#1 Ashdod#0. Then he#1 built cities near Ashdod#1 and#2 among the#2 Philistines#1.
+g 1 = to wage war
+g 2 = against the Philistines
+g 3 = and#0 he tore down
+g 5 = the#1 walls
+g 6 = of Gath
+g 9 = Jabneh
+g 10 = and#1
+g 12 = Ashdod#0
+g 13 = Then he built
+g 14 = cities
+g 15 = near Ashdod
+g 16 = and#2 among the Philistines
+g 0 = went out
+s 4 7 = object markers without separate English words
+s 8 11 = the two repeated wall words are implicit under the first walls
+t Uzziah = BSB names the subject of the first action
+
+@ 26:7
+HE: וַיַּעְזְרֵ֨הוּ הָֽאֱלֹהִ֜ים עַל־פְּלִשְׁתִּ֧ים וְעַל־הערביים הַיֹּשְׁבִ֥ים בְּגוּר־בָּ֖עַל וְהַמְּעוּנִֽים׃
+TOK: 0:וַיַּעְזְרֵ֨הוּ 1:הָֽאֱלֹהִ֜ים 2:עַל־ 3:פְּלִשְׁתִּ֧ים 4:וְעַל־ 5:הערביים 6:הַיֹּשְׁבִ֥ים 7:בְּגוּר־ 8:בָּ֖עַל 9:וְהַמְּעוּנִֽים׃
+EN: God helped him against#0 the#0 Philistines, against#1 the#1 Arabs living in Gur-baal, and against#2 the#2 Meunites.
+g 0 = helped him
+g 1 = God
+g 2 = against#0
+g 3 = the#0 Philistines
+g 4 = against#1
+g 6 = living
+g 7 8 = in Gur-baal
+g 9 = and against the Meunites
+g 5 = the#1 Arabs // reflects the read form of the same name
+
+@ 26:8
+HE: וַיִּתְּנ֧וּ הָֽעַמּוֹנִ֛ים מִנְחָ֖ה לְעֻזִּיָּ֑הוּ וַיֵּ֤לֶךְ שְׁמוֹ֙ עַד־לְב֣וֹא מִצְרַ֔יִם כִּ֥י הֶחֱזִ֖יק עַד־לְמָֽעְלָה׃
+TOK: 0:וַיִּתְּנ֧וּ 1:הָֽעַמּוֹנִ֛ים 2:מִנְחָ֖ה 3:לְעֻזִּיָּ֑הוּ 4:וַיֵּ֤לֶךְ 5:שְׁמוֹ֙ 6:עַד־ 7:לְב֣וֹא 8:מִצְרַ֔יִם 9:כִּ֥י 10:הֶחֱזִ֖יק 11:עַד־ 12:לְמָֽעְלָה׃
+EN: The Ammonites brought tribute to Uzziah, and his fame spread as#0 far as#1 the border of Egypt, for he had become exceedingly powerful.
+g 0 = brought
+g 1 = The Ammonites
+g 2 = tribute
+g 3 = to Uzziah
+g 4 = and + spread
+g 5 = his fame
+g 8 = of Egypt
+g 9 = for
+g 6 = as#0 far as
+g 7 = the border
+g 10 = he had become + powerful
+g 11 12 = exceedingly
+
+@ 26:9
+HE: וַיִּ֨בֶן עֻזִּיָּ֤הוּ מִגְדָּלִים֙ בִּיר֣וּשָׁלִַ֔ם עַל־שַׁ֧עַר הַפִּנָּ֛ה וְעַל־שַׁ֥עַר הַגַּ֖יְא וְעַל־הַמִּקְצ֑וֹעַ וַֽיְחַזְּקֵֽם׃
+TOK: 0:וַיִּ֨בֶן 1:עֻזִּיָּ֤הוּ 2:מִגְדָּלִים֙ 3:בִּיר֣וּשָׁלִַ֔ם 4:עַל־ 5:שַׁ֧עַר 6:הַפִּנָּ֛ה 7:וְעַל־ 8:שַׁ֥עַר 9:הַגַּ֖יְא 10:וְעַל־ 11:הַמִּקְצ֑וֹעַ 12:וַֽיְחַזְּקֵֽם׃
+EN: Uzziah built towers in#0 Jerusalem at the#0 Corner Gate#0, the#1 Valley Gate#1, and#0 the#2 angle in#1 the#3 wall, and#1 he fortified them.
+g 0 = built
+g 1 = Uzziah
+g 2 = towers
+g 3 = in#0 Jerusalem
+g 4 = at
+g 5 = Gate#0
+g 6 = the#0 Corner
+g 8 = Gate#1
+g 9 = the#1 Valley
+g 10 = and#0
+g 12 = and#1 he fortified them
+g 11 = the#2 angle
+s 7 = second location is implicit under the first at
+t in#1 the wall = BSB identifies the structure with the angle
+
+@ 26:10
+HE: וַיִּ֨בֶן מִגְדָּלִ֜ים בַּמִּדְבָּ֗ר וַיַּחְצֹב֙ בֹּר֣וֹת רַבִּ֔ים כִּ֤י מִקְנֶה־רַּב֙ הָ֣יָה ל֔וֹ וּבַשְּׁפֵלָ֖ה וּבַמִּישׁ֑וֹר אִכָּרִ֣ים וְכֹֽרְמִ֗ים בֶּהָרִים֙ וּבַכַּרְמֶ֔ל כִּֽי־אֹהֵ֥ב אֲדָמָ֖ה הָיָֽה׃
+TOK: 0:וַיִּ֨בֶן 1:מִגְדָּלִ֜ים 2:בַּמִּדְבָּ֗ר 3:וַיַּחְצֹב֙ 4:בֹּר֣וֹת 5:רַבִּ֔ים 6:כִּ֤י 7:מִקְנֶה־ 8:רַּב֙ 9:הָ֣יָה 10:ל֔וֹ 11:וּבַשְּׁפֵלָ֖ה 12:וּבַמִּישׁ֑וֹר 13:אִכָּרִ֣ים 14:וְכֹֽרְמִ֗ים 15:בֶּהָרִים֙ 16:וּבַכַּרְמֶ֔ל 17:כִּֽי־ 18:אֹהֵ֥ב 19:אֲדָמָ֖ה 20:הָיָֽה׃
+EN: Since he#0 had#0 much livestock in#0 the#0 foothills and#0 in#1 the#1 plain, he#1 built towers in#2 the#2 desert and#1 dug many cisterns. And since he#2 was a lover of the#3 soil, he#3 had#1 farmers and#2 vinedressers in#3 the#4 hill country and#3 in#4 the#5 fertile fields.
+g 0 = he#1 built
+g 1 = towers
+g 2 = in#2 the desert
+g 3 = and#1 dug
+g 4 = cisterns
+g 6 = Since
+g 7 = livestock
+g 11 = in#0 the foothills
+g 12 = and#0 in the plain
+g 14 = and#2 vinedressers
+g 15 = in#3 the hill country
+g 16 = and#3 in the fertile fields
+g 17 = And since
+g 18 = a lover
+g 19 = of the soil
+g 20 = he#2 was
+g 5 = many
+g 8 = much
+g 9 10 = he#0 had
+g 13 = farmers
+t he#3 had = BSB supplies a possessive construction for the listed workers
+
+@ 26:11
+HE: וַיְהִ֣י לְעֻזִּיָּ֡הוּ חַיִל֩ עֹשֵׂ֨ה מִלְחָמָ֜ה יוֹצְאֵ֧י צָבָ֣א לִגְד֗וּד בְּמִסְפַּר֙ פְּקֻדָּתָ֔ם בְּיַד֙ יעואל הַסּוֹפֵ֔ר וּמַעֲשֵׂיָ֖הוּ הַשּׁוֹטֵ֑ר עַ֚ל יַד־חֲנַנְיָ֔הוּ מִשָּׂרֵ֖י הַמֶּֽלֶךְ׃
+TOK: 0:וַיְהִ֣י 1:לְעֻזִּיָּ֡הוּ 2:חַיִל֩ 3:עֹשֵׂ֨ה 4:מִלְחָמָ֜ה 5:יוֹצְאֵ֧י 6:צָבָ֣א 7:לִגְד֗וּד 8:בְּמִסְפַּר֙ 9:פְּקֻדָּתָ֔ם 10:בְּיַד֙ 11:יעואל 12:הַסּוֹפֵ֔ר 13:וּמַעֲשֵׂיָ֖הוּ 14:הַשּׁוֹטֵ֑ר 15:עַ֚ל 16:יַד־ 17:חֲנַנְיָ֔הוּ 18:מִשָּׂרֵ֖י 19:הַמֶּֽלֶךְ׃
+EN: Uzziah had an army ready for battle that went out to war by#0 assigned divisions, as recorded by#1 Jeiel the#0 scribe and Maaseiah the#1 officer under the#2 direction of#0 Hananiah, one of#1 the#3 royal officers.
+g 2 = an army
+g 3 = ready
+g 4 = for battle
+g 5 = that went out
+g 6 = to war
+g 10 = by#1
+g 11 = Jeiel
+g 12 = the#0 scribe
+g 13 = and Maaseiah
+g 14 = the#1 officer
+g 15 = under
+g 16 = the#2 direction
+g 17 = of#0 Hananiah
+g 0 1 = Uzziah had
+g 7 = by#0 + divisions
+g 8 9 = as recorded + assigned
+g 18 = of#1 + officers
+g 19 = the#3 royal
+t one = BSB supplies the counted officer in the partitive phrase
+
+@ 26:12
+HE: כֹּ֠ל מִסְפַּ֞ר רָאשֵׁ֤י הָאָבוֹת֙ לְגִבּ֣וֹרֵי חָ֔יִל אַלְפַּ֖יִם וְשֵׁ֥שׁ מֵאֽוֹת׃
+TOK: 0:כֹּ֠ל 1:מִסְפַּ֞ר 2:רָאשֵׁ֤י 3:הָאָבוֹת֙ 4:לְגִבּ֣וֹרֵי 5:חָ֔יִל 6:אַלְפַּ֖יִם 7:וְשֵׁ֥שׁ 8:מֵאֽוֹת׃
+EN: The total number of#0 family leaders of#1 the mighty men of#2 valor was 2,600.
+g 0 = The total
+g 1 = number
+g 2 = leaders
+g 3 = of#0 family
+g 4 = of#1 the mighty men
+g 5 = of#2 valor
+g 6 7 8 = 2,600
+t was = supplied copula before the count
+
+@ 26:13
+HE: וְעַל־יָדָם֩ חֵ֨יל צָבָ֜א שְׁלֹ֧שׁ מֵא֣וֹת אֶ֗לֶף וְשִׁבְעַ֤ת אֲלָפִים֙ וַחֲמֵ֣שׁ מֵא֔וֹת עוֹשֵׂ֥י מִלְחָמָ֖ה בְּכֹ֣חַ חָ֑יִל לַעְזֹ֥ר לַמֶּ֖לֶךְ עַל־הָאוֹיֵֽב׃
+TOK: 0:וְעַל־ 1:יָדָם֩ 2:חֵ֨יל 3:צָבָ֜א 4:שְׁלֹ֧שׁ 5:מֵא֣וֹת 6:אֶ֗לֶף 7:וְשִׁבְעַ֤ת 8:אֲלָפִים֙ 9:וַחֲמֵ֣שׁ 10:מֵא֔וֹת 11:עוֹשֵׂ֥י 12:מִלְחָמָ֖ה 13:בְּכֹ֣חַ 14:חָ֑יִל 15:לַעְזֹ֥ר 16:לַמֶּ֖לֶךְ 17:עַל־ 18:הָאוֹיֵֽב׃
+EN: Under their authority was an army of 307,500 trained for war, a powerful force to support the king against his enemies.
+g 0 = Under
+g 1 = their authority
+g 11 = trained
+g 12 = for war
+g 13 = a powerful
+g 14 = force
+g 15 = to support
+g 16 = the king
+g 17 = against
+g 2 3 = an army
+g 4 5 6 7 8 9 10 = 307,500
+g 18 = enemies
+t of = BSB supplies the English relation between the troop count and the army
+t his = BSB identifies the enemies of the king
+t was = supplied copula before the quantified army
+
+@ 26:14
+HE: וַיָּכֶן֩ לָהֶ֨ם עֻזִּיָּ֜הוּ לְכָל־הַצָּבָ֗א מָגִנִּ֤ים וּרְמָחִים֙ וְכ֣וֹבָעִ֔ים וְשִׁרְיֹנ֖וֹת וּקְשָׁת֑וֹת וּלְאַבְנֵ֖י קְלָעִֽים׃
+TOK: 0:וַיָּכֶן֩ 1:לָהֶ֨ם 2:עֻזִּיָּ֜הוּ 3:לְכָל־ 4:הַצָּבָ֗א 5:מָגִנִּ֤ים 6:וּרְמָחִים֙ 7:וְכ֣וֹבָעִ֔ים 8:וְשִׁרְיֹנ֖וֹת 9:וּקְשָׁת֑וֹת 10:וּלְאַבְנֵ֖י 11:קְלָעִֽים׃
+EN: Uzziah supplied the entire army with shields, spears, helmets, armor, bows, and slingstones.
+g 2 = Uzziah
+g 3 = the entire
+g 4 = army
+g 6 = spears
+g 7 = helmets
+g 8 = armor
+g 9 = bows
+g 0 = supplied + with
+g 5 = shields
+g 10 11 = and slingstones
+s 1 = the dative pronoun is implicit in the named army
+
+@ 26:15
+HE: וַיַּ֣עַשׂ׀ בִּירוּשָׁלִַ֨ם חִשְּׁבֹנ֜וֹת מַחֲשֶׁ֣בֶת חוֹשֵׁ֗ב לִהְי֤וֹת עַל־הַמִּגְדָּלִים֙ וְעַל־הַפִּנּ֔וֹת לִירוֹא֙ בַּֽחִצִּ֔ים וּבָאֲבָנִ֖ים גְּדֹל֑וֹת וַיֵּצֵ֤א שְׁמוֹ֙ עַד־לְמֵ֣רָח֔וֹק כִּֽי־הִפְלִ֥יא לְהֵעָזֵ֖ר עַ֥ד כִּֽי־חָזָֽק׃
+TOK: 0:וַיַּ֣עַשׂ׀ 1:בִּירוּשָׁלִַ֨ם 2:חִשְּׁבֹנ֜וֹת 3:מַחֲשֶׁ֣בֶת 4:חוֹשֵׁ֗ב 5:לִהְי֤וֹת 6:עַל־ 7:הַמִּגְדָּלִים֙ 8:וְעַל־ 9:הַפִּנּ֔וֹת 10:לִירוֹא֙ 11:בַּֽחִצִּ֔ים 12:וּבָאֲבָנִ֖ים 13:גְּדֹל֑וֹת 14:וַיֵּצֵ֤א 15:שְׁמוֹ֙ 16:עַד־ 17:לְמֵ֣רָח֔וֹק 18:כִּֽי־ 19:הִפְלִ֥יא 20:לְהֵעָזֵ֖ר 21:עַ֥ד 22:כִּֽי־ 23:חָזָֽק׃
+EN: And in Jerusalem he#0 made skillfully designed devices to shoot arrows and#0 catapult large stones from the towers and#1 corners. So his fame spread far and#2 wide, for he#1 was helped tremendously so that he#2 became powerful.
+g 0 = And + he#0 made
+g 1 = in Jerusalem
+g 2 = devices
+g 3 = designed
+g 4 = skillfully
+g 7 = the towers
+g 8 = and#1
+g 9 = corners
+g 11 = arrows
+g 12 = and#0 + stones
+g 14 = So + spread
+g 15 = his fame
+g 18 = for
+g 19 = tremendously
+g 20 = he#1 was helped
+g 23 = he#2 became powerful
+g 6 = from
+g 10 = to shoot + catapult
+g 13 = large
+g 16 17 = far and wide
+g 21 22 = so that
+s 5 = the Hebrew presence infinitive is implicit in the location from which the devices operate
+
+@ 26:16
+HE: וּכְחֶזְקָת֗וֹ גָּבַ֤הּ לִבּוֹ֙ עַד־לְהַשְׁחִ֔ית וַיִּמְעַ֖ל בַּיהוָ֣ה אֱלֹהָ֑יו וַיָּבֹא֙ אֶל־הֵיכַ֣ל יְהוָ֔ה לְהַקְטִ֖יר עַל־מִזְבַּ֥ח הַקְּטֹֽרֶת׃
+TOK: 0:וּכְחֶזְקָת֗וֹ 1:גָּבַ֤הּ 2:לִבּוֹ֙ 3:עַד־ 4:לְהַשְׁחִ֔ית 5:וַיִּמְעַ֖ל 6:בַּיהוָ֣ה 7:אֱלֹהָ֑יו 8:וַיָּבֹא֙ 9:אֶל־ 10:הֵיכַ֣ל 11:יְהוָ֔ה 12:לְהַקְטִ֖יר 13:עַל־ 14:מִזְבַּ֥ח 15:הַקְּטֹֽרֶת׃
+EN: But when Uzziah grew powerful, his#0 arrogance led to#0 his#1 own destruction. He was unfaithful to#1 the#0 LORD#0 his#2 God, for he entered the#1 temple of#0 the#2 LORD#1 to#2 burn incense#0 on the#3 altar of#1 incense#1.
+g 5 = He was unfaithful
+g 6 = to#1 the LORD
+g 7 = his#2 God
+g 8 = for he entered
+g 10 = the#1 temple
+g 11 = of#0 the LORD
+g 12 = to#2 burn incense
+g 13 = on
+g 14 = the#3 altar
+g 15 = of#1 incense
+g 0 = But when + grew powerful
+g 1 2 = his#0 arrogance
+g 3 = to#0
+g 4 = destruction
+s 9 = directional preposition implicit in the English verb enter
+t Uzziah = BSB names the referent of the possessive suffix in the opening clause
+t led = BSB supplies the verb joining pride and destruction
+t his#1 own = BSB makes the referent of the destruction explicit
+
+@ 26:17
+HE: וַיָּבֹ֥א אַחֲרָ֖יו עֲזַרְיָ֣הוּ הַכֹּהֵ֑ן וְעִמּ֞וֹ כֹּהֲנִ֧ים׀ לַיהוָ֛ה שְׁמוֹנִ֖ים בְּנֵי־חָֽיִל׃
+TOK: 0:וַיָּבֹ֥א 1:אַחֲרָ֖יו 2:עֲזַרְיָ֣הוּ 3:הַכֹּהֵ֑ן 4:וְעִמּ֞וֹ 5:כֹּהֲנִ֧ים׀ 6:לַיהוָ֛ה 7:שְׁמוֹנִ֖ים 8:בְּנֵי־ 9:חָֽיִל׃
+EN: Then Azariah the#0 priest, along with eighty brave priests of the#1 LORD, went in after him.
+g 1 = after him
+g 3 = the#0 priest
+g 4 = along with
+g 5 = priests
+g 6 = of the LORD
+g 7 = eighty
+g 0 = Then + went in
+g 2 = Azariah
+g 8 9 = brave
+
+@ 26:18
+HE: וַיַּעַמְד֞וּ עַל־עֻזִּיָּ֣הוּ הַמֶּ֗לֶךְ וַיֹּ֤אמְרוּ לוֹ֙ לֹא־לְךָ֣ עֻזִּיָּ֗הוּ לְהַקְטִיר֙ לַֽיהוָ֔ה כִּ֣י לַכֹּהֲנִ֧ים בְּנֵי־אַהֲרֹ֛ן הַמְקֻדָּשִׁ֖ים לְהַקְטִ֑יר צֵ֤א מִן־הַמִּקְדָּשׁ֙ כִּ֣י מָעַ֔לְתָּ וְלֹֽא־לְךָ֥ לְכָב֖וֹד מֵיְהוָ֥ה אֱלֹהִֽים׃
+TOK: 0:וַיַּעַמְד֞וּ 1:עַל־ 2:עֻזִּיָּ֣הוּ 3:הַמֶּ֗לֶךְ 4:וַיֹּ֤אמְרוּ 5:לוֹ֙ 6:לֹא־ 7:לְךָ֣ 8:עֻזִּיָּ֗הוּ 9:לְהַקְטִיר֙ 10:לַֽיהוָ֔ה 11:כִּ֣י 12:לַכֹּהֲנִ֧ים 13:בְּנֵי־ 14:אַהֲרֹ֛ן 15:הַמְקֻדָּשִׁ֖ים 16:לְהַקְטִ֑יר 17:צֵ֤א 18:מִן־ 19:הַמִּקְדָּשׁ֙ 20:כִּ֣י 21:מָעַ֔לְתָּ 22:וְלֹֽא־ 23:לְךָ֥ 24:לְכָב֖וֹד 25:מֵיְהוָ֥ה 26:אֱלֹהִֽים׃
+EN: They took their stand against King Uzziah#0 and said, “Uzziah#1, you#0 have#0 no right to#0 offer incense#0 to#1 the#0 LORD#0. Only the#1 priests, the#2 descendants of Aaron, are consecrated to#2 burn incense#1. Leave the#3 sanctuary, for you#1 have#1 acted unfaithfully; you#2 will not receive honor from the#4 LORD#1 God.”
+g 0 = They took their stand
+g 1 = against
+g 2 = Uzziah#0
+g 3 = King
+g 4 = and said
+g 8 = Uzziah#1
+g 10 = to#1 the LORD
+g 11 = Only
+g 12 = the#1 priests
+g 13 = the#2 descendants
+g 14 = of Aaron
+g 15 = are consecrated
+g 16 = to#2 burn incense
+g 17 = Leave
+g 19 = the#3 sanctuary
+g 20 = for
+g 21 = you#1 have acted unfaithfully
+g 25 = from the LORD
+g 26 = God
+g 6 = no
+g 7 = you#0 have
+g 9 = to#0 offer incense
+g 22 = not
+g 23 = you#2
+g 24 = honor
+s 5 = speech recipient implicit in the direct address
+s 18 = the source preposition is implicit in Leave
+t right = BSB supplies the noun in the negative possession construction
+t will = BSB supplies a future auxiliary
+t receive = BSB supplies the verb for the final negative possession construction
+
+@ 26:19
+HE: וַיִּזְעַף֙ עֻזִּיָּ֔הוּ וּבְיָד֥וֹ מִקְטֶ֖רֶת לְהַקְטִ֑יר וּבְזַעְפּ֣וֹ עִם־הַכֹּהֲנִ֗ים וְ֠הַצָּרַעַת זָרְחָ֨ה בְמִצְח֜וֹ לִפְנֵ֤י הַכֹּֽהֲנִים֙ בְּבֵ֣ית יְהוָ֔ה מֵעַ֖ל לְמִזְבַּ֥ח הַקְּטֹֽרֶת׃
+TOK: 0:וַיִּזְעַף֙ 1:עֻזִּיָּ֔הוּ 2:וּבְיָד֥וֹ 3:מִקְטֶ֖רֶת 4:לְהַקְטִ֑יר 5:וּבְזַעְפּ֣וֹ 6:עִם־ 7:הַכֹּהֲנִ֗ים 8:וְ֠הַצָּרַעַת 9:זָרְחָ֨ה 10:בְמִצְח֜וֹ 11:לִפְנֵ֤י 12:הַכֹּֽהֲנִים֙ 13:בְּבֵ֣ית 14:יְהוָ֔ה 15:מֵעַ֖ל 16:לְמִזְבַּ֥ח 17:הַקְּטֹֽרֶת׃
+EN: Uzziah, with a censer in#0 his#0 hand to offer incense#0, was enraged. But while he raged against the#0 priests in#1 their presence in#2 the#1 house of#0 the#2 LORD before the#3 altar of#1 incense#1, leprosy broke out on his#1 forehead.
+g 0 = was enraged
+g 1 = Uzziah
+g 2 = in#0 his hand
+g 3 = with a censer
+g 4 = to offer incense
+g 5 = But while he raged
+g 6 = against
+g 7 = the#0 priests
+g 8 = leprosy
+g 9 = broke out
+g 10 = on his forehead
+g 13 = in#2 the house
+g 14 = of#0 the LORD
+g 15 = before
+g 16 = the#3 altar
+g 17 = of#1 incense
+g 11 12 = in#1 their presence
+
+@ 26:20
+HE: וַיִּ֣פֶן אֵלָ֡יו עֲזַרְיָהוּ֩ כֹהֵ֨ן הָרֹ֜אשׁ וְכָל־הַכֹּהֲנִ֗ים וְהִנֵּה־ה֤וּא מְצֹרָע֙ בְּמִצְח֔וֹ וַיַּבְהִל֖וּהוּ מִשָּׁ֑ם וְגַם־הוּא֙ נִדְחַ֣ף לָצֵ֔את כִּ֥י נִגְּע֖וֹ יְהוָֽה׃
+TOK: 0:וַיִּ֣פֶן 1:אֵלָ֡יו 2:עֲזַרְיָהוּ֩ 3:כֹהֵ֨ן 4:הָרֹ֜אשׁ 5:וְכָל־ 6:הַכֹּהֲנִ֗ים 7:וְהִנֵּה־ 8:ה֤וּא 9:מְצֹרָע֙ 10:בְּמִצְח֔וֹ 11:וַיַּבְהִל֖וּהוּ 12:מִשָּׁ֑ם 13:וְגַם־ 14:הוּא֙ 15:נִדְחַ֣ף 16:לָצֵ֔את 17:כִּ֥י 18:נִגְּע֖וֹ 19:יְהוָֽה׃
+EN: When Azariah the#0 chief priest and#0 all the#1 priests turned to#0 him#0 and#1 saw his leprous forehead, they rushed him#1 out#0. Indeed, he himself hurried to#1 get out#1, because the#2 LORD had afflicted him#2.
+g 1 = to#0 him
+g 3 = priest
+g 4 = the#0 chief
+g 5 = and#0 all
+g 6 = the#1 priests
+g 7 = and#1 saw
+g 9 = leprous
+g 11 = they rushed him
+g 12 = out#0
+g 13 = Indeed
+g 14 = he himself
+g 15 = hurried
+g 16 = to#1 get out
+g 17 = because
+g 18 = had afflicted him
+g 19 = the#2 LORD
+g 0 = When + turned
+g 2 = Azariah
+g 10 = his + forehead
+s 8 = independent pronoun is implicit in the recast description
+
+@ 26:21
+HE: וַיְהִי֩ עֻזִּיָ֨הוּ הַמֶּ֜לֶךְ מְצֹרָ֣ע׀ עַד־י֣וֹם מוֹת֗וֹ וַיֵּ֜שֶׁב בֵּ֤ית החפשות מְצֹרָ֔ע כִּ֥י נִגְזַ֖ר מִבֵּ֣ית יְהוָ֑ה וְיוֹתָ֤ם בְּנוֹ֙ עַל־בֵּ֣ית הַמֶּ֔לֶךְ שׁוֹפֵ֖ט אֶת־עַ֥ם הָאָֽרֶץ׃
+TOK: 0:וַיְהִי֩ 1:עֻזִּיָ֨הוּ 2:הַמֶּ֜לֶךְ 3:מְצֹרָ֣ע׀ 4:עַד־ 5:י֣וֹם 6:מוֹת֗וֹ 7:וַיֵּ֜שֶׁב 8:בֵּ֤ית 9:החפשות 10:מְצֹרָ֔ע 11:כִּ֥י 12:נִגְזַ֖ר 13:מִבֵּ֣ית 14:יְהוָ֑ה 15:וְיוֹתָ֤ם 16:בְּנוֹ֙ 17:עַל־ 18:בֵּ֣ית 19:הַמֶּ֔לֶךְ 20:שׁוֹפֵ֖ט 21:אֶת־ 22:עַ֥ם 23:הָאָֽרֶץ׃
+EN: So King Uzziah was a leper until the#0 day of#0 his#0 death. He lived in isolation, leprous and cut off from the#1 house of#1 the#2 LORD, while his#1 son Jotham had charge of#2 the#3 royal palace to govern the#4 people of#3 the#5 land.
+g 0 = So + was
+g 1 = Uzziah
+g 2 = King
+g 3 = a leper
+g 4 = until
+g 5 = the#0 day
+g 6 = of#0 his death
+g 7 = He lived
+g 8 9 = in isolation
+g 10 = leprous
+g 11 = and
+g 12 = cut off
+g 13 = from the house
+g 14 = of#1 the LORD
+g 18 = palace
+g 22 = the#4 people
+g 23 = of#3 the land
+g 15 = while + Jotham
+g 16 = his#1 son
+g 17 = had charge of
+g 19 = the#3 royal
+g 20 = to govern
+s 21 = object marker without a separate English word
+
+@ 26:22
+HE: וְיֶ֙תֶר֙ דִּבְרֵ֣י עֻזִּיָּ֔הוּ הָרִאשֹׁנִ֖ים וְהָאֲחֲרֹנִ֑ים כָּתַ֛ב יְשַֽׁעְיָ֥הוּ בֶן־אָמ֖וֹץ הַנָּבִֽיא׃
+TOK: 0:וְיֶ֙תֶר֙ 1:דִּבְרֵ֣י 2:עֻזִּיָּ֔הוּ 3:הָרִאשֹׁנִ֖ים 4:וְהָאֲחֲרֹנִ֑ים 5:כָּתַ֛ב 6:יְשַֽׁעְיָ֥הוּ 7:בֶן־ 8:אָמ֖וֹץ 9:הַנָּבִֽיא׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Uzziah, from beginning to end, they are recorded by the#2 prophet Isaiah son of#2 Amoz.
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Uzziah
+g 3 = from beginning
+g 4 = to end
+g 5 = they are recorded
+g 7 = son
+g 8 = of#2 Amoz
+g 6 = by + Isaiah
+g 9 = the#2 prophet
+
+@ 26:23
+HE: וַיִּשְׁכַּ֨ב עֻזִּיָּ֜הוּ עִם־אֲבֹתָ֗יו וַיִּקְבְּר֨וּ אֹת֤וֹ עִם־אֲבֹתָיו֙ בִּשְׂדֵ֤ה הַקְּבוּרָה֙ אֲשֶׁ֣ר לַמְּלָכִ֔ים כִּ֥י אָמְר֖וּ מְצוֹרָ֣ע ה֑וּא וַיִּמְלֹ֛ךְ יוֹתָ֥ם בְּנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֨ב 1:עֻזִּיָּ֜הוּ 2:עִם־ 3:אֲבֹתָ֗יו 4:וַיִּקְבְּר֨וּ 5:אֹת֤וֹ 6:עִם־ 7:אֲבֹתָיו֙ 8:בִּשְׂדֵ֤ה 9:הַקְּבוּרָה֙ 10:אֲשֶׁ֣ר 11:לַמְּלָכִ֔ים 12:כִּ֥י 13:אָמְר֖וּ 14:מְצוֹרָ֣ע 15:ה֑וּא 16:וַיִּמְלֹ֛ךְ 17:יוֹתָ֥ם 18:בְּנ֖וֹ 19:תַּחְתָּֽיו׃
+EN: And#0 Uzziah rested with his#0 fathers and was#0 buried near them in#0 a#0 field of burial that belonged to the#0 kings; for the#1 people said, “He was#1 a#1 leper.” And#1 his#1 son Jotham reigned in#1 his#2 place.
+g 0 = And#0 + rested
+g 1 = Uzziah
+g 2 = with
+g 3 = his#0 fathers
+g 4 = and was buried
+g 6 = near
+g 7 = them
+g 8 = in#0 a field
+g 9 = of burial
+g 12 = for
+g 13 = said
+g 14 = a#1 leper
+g 15 = He
+g 16 = And#1 + reigned
+g 17 = Jotham
+g 18 = his#1 son
+g 19 = in#1 his place
+g 11 = belonged to the kings
+s 5 = object pronoun implicit as the subject of the recast passive
+g 10 = that
+t the#1 people = BSB names the subject of the unnamed plural verb
+t was#1 = supplied copula before the description of Uzziah

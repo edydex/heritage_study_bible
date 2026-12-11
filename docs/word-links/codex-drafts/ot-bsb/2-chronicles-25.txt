@@ -1,0 +1,650 @@
+# Old Testament BSB review: 2 Chronicles 25
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 25:1
+HE: בֶּן־עֶשְׂרִ֨ים וְחָמֵ֤שׁ שָׁנָה֙ מָלַ֣ךְ אֲמַצְיָ֔הוּ וְעֶשְׂרִי֤ם וָתֵ֙שַׁע֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ יְהוֹעַדָּ֖ן מִירוּשָׁלָֽיִם׃
+TOK: 0:בֶּן־ 1:עֶשְׂרִ֨ים 2:וְחָמֵ֤שׁ 3:שָׁנָה֙ 4:מָלַ֣ךְ 5:אֲמַצְיָ֔הוּ 6:וְעֶשְׂרִי֤ם 7:וָתֵ֙שַׁע֙ 8:שָׁנָ֔ה 9:מָלַ֖ךְ 10:בִּירוּשָׁלִָ֑ם 11:וְשֵׁ֣ם 12:אִמּ֔וֹ 13:יְהוֹעַדָּ֖ן 14:מִירוּשָׁלָֽיִם׃
+EN: Amaziah was#0 twenty#0-five years#0 old when he#0 became king, and he#1 reigned in Jerusalem#0 twenty#1-nine years#1. His mother’s name was#1 Jehoaddan; she was#2 from Jerusalem#1.
+g 4 = he#0 became king
+g 5 = Amaziah
+g 8 = years#1
+g 10 = in Jerusalem
+g 11 = name
+g 12 = His mother’s
+g 13 = Jehoaddan
+g 0 = old
+g 1 2 = twenty#0-five
+g 3 = years#0
+g 6 7 = and + twenty#1-nine
+g 9 = he#1 reigned
+g 14 = from Jerusalem
+t was#0 = supplied copula before the age
+t when = BSB gives the temporal relation for assuming office
+t was#1 = supplied copula before the mother's name
+t she was = supplied subject and copula before her place of origin
+
+@ 25:2
+HE: וַיַּ֥עַשׂ הַיָּשָׁ֖ר בְּעֵינֵ֣י יְהוָ֑ה רַ֕ק לֹ֖א בְּלֵבָ֥ב שָׁלֵֽם׃
+TOK: 0:וַיַּ֥עַשׂ 1:הַיָּשָׁ֖ר 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:רַ֕ק 5:לֹ֖א 6:בְּלֵבָ֥ב 7:שָׁלֵֽם׃
+EN: And he did what was right in the#0 eyes of the#1 LORD, but not wholeheartedly.
+g 0 = And he did
+g 1 = right
+g 2 = in the eyes
+g 3 = of the LORD
+g 4 = but
+g 5 = not
+g 6 7 = wholeheartedly
+t what was = BSB expresses the substantival adjective with a relative clause
+
+@ 25:3
+HE: וַיְהִ֕י כַּאֲשֶׁ֛ר חָזְקָ֥ה הַמַּמְלָכָ֖ה עָלָ֑יו וַֽיַּהֲרֹג֙ אֶת־עֲבָדָ֔יו הַמַּכִּ֖ים אֶת־הַמֶּ֥לֶךְ אָבִֽיו׃
+TOK: 0:וַיְהִ֕י 1:כַּאֲשֶׁ֛ר 2:חָזְקָ֥ה 3:הַמַּמְלָכָ֖ה 4:עָלָ֑יו 5:וַֽיַּהֲרֹג֙ 6:אֶת־ 7:עֲבָדָ֔יו 8:הַמַּכִּ֖ים 9:אֶת־ 10:הַמֶּ֥לֶךְ 11:אָבִֽיו׃
+EN: As soon as the#0 kingdom was firmly in his#0 grasp, Amaziah executed the#1 servants who had murdered his#1 father the#2 king.
+g 1 = As soon as
+g 2 = was firmly
+g 3 = the#0 kingdom
+g 4 = in his grasp
+g 7 = the#1 servants
+g 8 = who had murdered
+g 10 = the#2 king
+g 11 = his#1 father
+g 5 = executed
+s 0 = narrative frame is implicit in As soon as
+s 6 9 = object markers without separate English words
+t Amaziah = BSB names the subject of the action
+
+@ 25:4
+HE: וְאֶת־בְּנֵיהֶ֖ם לֹ֣א הֵמִ֑ית כִּ֣י כַכָּת֣וּב בַּתּוֹרָ֡ה בְּסֵ֣פֶר מֹשֶׁה֩ אֲשֶׁר־צִוָּ֨ה יְהוָ֜ה לֵאמֹ֗ר לֹא־יָמ֨וּתוּ אָב֤וֹת עַל־בָּנִים֙ וּבָנִים֙ לֹא־יָמ֣וּתוּ עַל־אָב֔וֹת כִּ֛י אִ֥ישׁ בְּחֶטְא֖וֹ יָמֽוּתוּ׃
+TOK: 0:וְאֶת־ 1:בְּנֵיהֶ֖ם 2:לֹ֣א 3:הֵמִ֑ית 4:כִּ֣י 5:כַכָּת֣וּב 6:בַּתּוֹרָ֡ה 7:בְּסֵ֣פֶר 8:מֹשֶׁה֩ 9:אֲשֶׁר־ 10:צִוָּ֨ה 11:יְהוָ֜ה 12:לֵאמֹ֗ר 13:לֹא־ 14:יָמ֨וּתוּ 15:אָב֤וֹת 16:עַל־ 17:בָּנִים֙ 18:וּבָנִים֙ 19:לֹא־ 20:יָמ֣וּתוּ 21:עַל־ 22:אָב֔וֹת 23:כִּ֛י 24:אִ֥ישׁ 25:בְּחֶטְא֖וֹ 26:יָמֽוּתוּ׃
+EN: Yet he did not#0 put#0 their#0 sons to#0 death#0, but acted according to#1 what is#0 written in#0 the#0 Law, in#1 the#1 Book of Moses, where the#2 LORD commanded: “Fathers must#0 not#1 be#0 put#1 to#2 death#1 for#0 their#1 children#0, and children#1 must#1 not#2 be#1 put#2 to#3 death#2 for#1 their#2 fathers; each is#1 to#4 die for#2 his own sin.”
+g 0 = Yet
+g 6 = in#0 the Law
+g 7 = in#1 the Book
+g 8 = of Moses
+g 9 = where
+g 10 = commanded
+g 11 = the#2 LORD
+g 13 = must#0 not
+g 14 = be#0 put to death
+g 15 = Fathers
+g 16 = for#0
+g 18 = and children
+g 19 = must#1 not
+g 20 = be#1 put to death
+g 21 = for#1
+g 24 = each
+g 26 = is#1 to die
+g 1 = their#0 sons
+g 2 = not#0
+g 3 = he did + put#0 + to#0 death
+g 4 = but
+g 5 = according to what + written
+g 17 = children#0
+g 22 = fathers
+g 25 = for#2 his + sin
+s 12 = speech marker implicit before the quotation
+s 23 = contrast implicit in the concluding positive command
+t acted = BSB supplies a verb before the citation
+t is#0 = supplied copula in the written-law formula
+t their#1 = BSB identifies the children of the fathers
+t their#2 = BSB identifies the fathers of the children
+t own = BSB emphasizes each person's possessive suffix
+
+@ 25:5
+HE: וַיִּקְבֹּ֤ץ אֲמַצְיָ֙הוּ֙ אֶת־יְהוּדָ֔ה וַיַּֽעֲמִידֵ֣ם לְבֵית־אָב֗וֹת לְשָׂרֵ֤י הָאֲלָפִים֙ וּלְשָׂרֵ֣י הַמֵּא֔וֹת לְכָל־יְהוּדָ֖ה וּבִנְיָמִ֑ן וַֽיִּפְקְדֵ֗ם לְמִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה וַיִּמְצָאֵ֗ם שְׁלֹשׁ־מֵא֨וֹת אֶ֤לֶף בָּחוּר֙ יוֹצֵ֣א צָבָ֔א אֹחֵ֖ז רֹ֥מַח וְצִנָּֽה׃
+TOK: 0:וַיִּקְבֹּ֤ץ 1:אֲמַצְיָ֙הוּ֙ 2:אֶת־ 3:יְהוּדָ֔ה 4:וַיַּֽעֲמִידֵ֣ם 5:לְבֵית־ 6:אָב֗וֹת 7:לְשָׂרֵ֤י 8:הָאֲלָפִים֙ 9:וּלְשָׂרֵ֣י 10:הַמֵּא֔וֹת 11:לְכָל־ 12:יְהוּדָ֖ה 13:וּבִנְיָמִ֑ן 14:וַֽיִּפְקְדֵ֗ם 15:לְמִבֶּ֨ן 16:עֶשְׂרִ֤ים 17:שָׁנָה֙ 18:וָמַ֔עְלָה 19:וַיִּמְצָאֵ֗ם 20:שְׁלֹשׁ־ 21:מֵא֨וֹת 22:אֶ֤לֶף 23:בָּחוּר֙ 24:יוֹצֵ֣א 25:צָבָ֔א 26:אֹחֵ֖ז 27:רֹ֥מַח 28:וְצִנָּֽה׃
+EN: Then Amaziah gathered the#0 people of#0 Judah#0 and#0 assigned them according to#0 their families to#1 commanders of#1 thousands and#1 of#2 hundreds. And he numbered those twenty years of#3 age or older throughout Judah#1 and#2 Benjamin and#3 found 300,000 chosen men able to#2 serve in the#1 army, bearing the#2 spear and#4 shield.
+g 0 = Then + gathered
+g 1 = Amaziah
+g 3 = Judah#0
+g 7 = to#1 commanders
+g 8 = of#1 thousands
+g 9 = and#1
+g 10 = of#2 hundreds
+g 11 = throughout
+g 12 = Judah#1
+g 13 = and#2 Benjamin
+g 14 = And he numbered
+g 18 = or older
+g 19 = and#3 found
+g 23 = chosen
+g 24 = to#2 serve
+g 25 = in the army
+g 26 = bearing
+g 27 = the#2 spear
+g 28 = and#4 shield
+g 4 = and#0 assigned them
+g 5 6 = according to their families
+g 15 = of#3 age
+g 16 = twenty
+g 17 = years
+g 20 21 22 = 300,000
+s 2 = object marker without a separate English word
+t the#0 people of = BSB expands the place into its assembled population
+t those = BSB supplies the people before the age qualifier
+t men able = BSB makes the conscription description explicit
+
+@ 25:6
+HE: וַיִּשְׂכֹּ֣ר מִיִּשְׂרָאֵ֗ל מֵ֥אָה אֶ֛לֶף גִּבּ֥וֹר חָ֖יִל בְּמֵאָ֥ה כִכַּר־כָּֽסֶף׃
+TOK: 0:וַיִּשְׂכֹּ֣ר 1:מִיִּשְׂרָאֵ֗ל 2:מֵ֥אָה 3:אֶ֛לֶף 4:גִּבּ֥וֹר 5:חָ֖יִל 6:בְּמֵאָ֥ה 7:כִכַּר־ 8:כָּֽסֶף׃
+EN: He also hired 100,000 mighty warriors from Israel for a hundred talents of silver.
+g 0 = He also hired
+g 1 = from Israel
+g 7 = talents
+g 8 = of silver
+g 2 3 = 100,000
+g 4 5 = mighty warriors
+g 6 = for a hundred
+
+@ 25:7
+HE: וְאִ֣ישׁ הָאֱלֹהִ֗ים בָּ֤א אֵלָיו֙ לֵאמֹ֔ר הַמֶּ֕לֶךְ אַל־יָבֹ֥א עִמְּךָ֖ צְבָ֣א יִשְׂרָאֵ֑ל כִּ֣י אֵ֤ין יְהוָה֙ עִם־יִשְׂרָאֵ֔ל כֹּ֖ל בְּנֵ֥י אֶפְרָֽיִם׃
+TOK: 0:וְאִ֣ישׁ 1:הָאֱלֹהִ֗ים 2:בָּ֤א 3:אֵלָיו֙ 4:לֵאמֹ֔ר 5:הַמֶּ֕לֶךְ 6:אַל־ 7:יָבֹ֥א 8:עִמְּךָ֖ 9:צְבָ֣א 10:יִשְׂרָאֵ֑ל 11:כִּ֣י 12:אֵ֤ין 13:יְהוָה֙ 14:עִם־ 15:יִשְׂרָאֵ֔ל 16:כֹּ֖ל 17:בְּנֵ֥י 18:אֶפְרָֽיִם׃
+EN: But a man of#0 God came to him and said, “O king, do not#0 let the#0 army of#1 Israel#0 go with#0 you, for the#1 LORD is not#1 with#1 Israel#1—not#2 with#2 any of#2 the#2 Ephraimites.
+g 0 = But a man
+g 1 = of#0 God
+g 2 = came
+g 3 = to him
+g 4 = and said
+g 5 = O king
+g 6 = do not let
+g 7 = go
+g 8 = with#0 you
+g 9 = the#0 army
+g 10 = of#1 Israel
+g 11 = for
+g 13 = the#1 LORD
+g 15 = Israel#1
+g 16 = any
+g 12 = is not + not#2
+g 14 = with#1 + with#2
+g 17 18 = of#2 the Ephraimites
+
+@ 25:8
+HE: כִּ֚י אִם־בֹּ֣א אַתָּ֔ה עֲשֵׂ֖ה חֲזַ֣ק לַמִּלְחָמָ֑ה יַכְשִֽׁילְךָ֤ הָֽאֱלֹהִים֙ לִפְנֵ֣י אוֹיֵ֔ב כִּ֥י יֶשׁ־כֹּ֛חַ בֵּאלֹהִ֖ים לַעְז֥וֹר וּלְהַכְשִֽׁיל׃
+TOK: 0:כִּ֚י 1:אִם־ 2:בֹּ֣א 3:אַתָּ֔ה 4:עֲשֵׂ֖ה 5:חֲזַ֣ק 6:לַמִּלְחָמָ֑ה 7:יַכְשִֽׁילְךָ֤ 8:הָֽאֱלֹהִים֙ 9:לִפְנֵ֣י 10:אוֹיֵ֔ב 11:כִּ֥י 12:יֶשׁ־ 13:כֹּ֛חַ 14:בֵּאלֹהִ֖ים 15:לַעְז֥וֹר 16:וּלְהַכְשִֽׁיל׃
+EN: Even if you#0 go and#0 fight bravely in battle, God#0 will make you#1 stumble before the enemy, for God#1 has power#0 to#0 help and#1 power#1 to#1 overthrow.”
+g 0 = Even
+g 1 = if
+g 2 = go
+g 3 = you#0
+g 4 = and#0 fight
+g 5 = bravely
+g 6 = in battle
+g 8 = God#0
+g 9 = before
+g 10 = the enemy
+g 11 = for
+g 12 = has
+g 14 = God#1
+g 15 = to#0 help
+g 16 = and#1 + to#1 overthrow
+g 7 = will make you stumble
+g 13 = power#0 + power#1
+
+@ 25:9
+HE: וַיֹּ֤אמֶר אֲמַצְיָ֙הוּ֙ לְאִ֣ישׁ הָאֱלֹהִ֔ים וּמַֽה־לַּעֲשׂוֹת֙ לִמְאַ֣ת הַכִּכָּ֔ר אֲשֶׁ֥ר נָתַ֖תִּי לִגְד֣וּד יִשְׂרָאֵ֑ל וַיֹּ֙אמֶר֙ אִ֣ישׁ הָֽאֱלֹהִ֔ים יֵ֚שׁ לַֽיהוָ֔ה לָ֥תֶת לְךָ֖ הַרְבֵּ֥ה מִזֶּֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֲמַצְיָ֙הוּ֙ 2:לְאִ֣ישׁ 3:הָאֱלֹהִ֔ים 4:וּמַֽה־ 5:לַּעֲשׂוֹת֙ 6:לִמְאַ֣ת 7:הַכִּכָּ֔ר 8:אֲשֶׁ֥ר 9:נָתַ֖תִּי 10:לִגְד֣וּד 11:יִשְׂרָאֵ֑ל 12:וַיֹּ֙אמֶר֙ 13:אִ֣ישׁ 14:הָֽאֱלֹהִ֔ים 15:יֵ֚שׁ 16:לַֽיהוָ֔ה 17:לָ֥תֶת 18:לְךָ֖ 19:הַרְבֵּ֥ה 20:מִזֶּֽה׃
+EN: Amaziah asked the#0 man#0 of#0 God#0, “What should I#0 do about the#1 hundred talents I#1 have given to#0 the#2 army of#1 Israel?”  And the#3 man#1 of#2 God#1 replied, “The LORD is able to#1 give you much more than this.”
+g 0 = asked
+g 1 = Amaziah
+g 2 = the#0 man
+g 3 = of#0 God
+g 4 = What
+g 5 = should I do
+g 6 = about the hundred
+g 7 = talents
+g 9 = I#1 have given
+g 11 = of#1 Israel
+g 12 = And + replied
+g 13 = the#3 man
+g 14 = of#2 God
+g 18 = you
+g 19 = much more
+g 20 = than this
+g 10 = to#0 the army
+g 15 16 = The LORD + is able
+g 17 = to#1 give
+s 8 = relative marker implicit in the description of the talents
+
+@ 25:10
+HE: וַיַּבְדִּילֵ֣ם אֲמַצְיָ֗הוּ לְהַגְּדוּד֙ אֲשֶׁר־בָּ֤א אֵלָיו֙ מֵֽאֶפְרַ֔יִם לָלֶ֖כֶת לִמְקוֹמָ֑ם וַיִּ֨חַר אַפָּ֤ם מְאֹד֙ בִּֽיהוּדָ֔ה וַיָּשׁ֥וּבוּ לִמְקוֹמָ֖ם בָּחֳרִי־אָֽף׃
+TOK: 0:וַיַּבְדִּילֵ֣ם 1:אֲמַצְיָ֗הוּ 2:לְהַגְּדוּד֙ 3:אֲשֶׁר־ 4:בָּ֤א 5:אֵלָיו֙ 6:מֵֽאֶפְרַ֔יִם 7:לָלֶ֖כֶת 8:לִמְקוֹמָ֑ם 9:וַיִּ֨חַר 10:אַפָּ֤ם 11:מְאֹד֙ 12:בִּֽיהוּדָ֔ה 13:וַיָּשׁ֥וּבוּ 14:לִמְקוֹמָ֖ם 15:בָּחֳרִי־ 16:אָֽף׃
+EN: So Amaziah dismissed the troops who had come to him from Ephraim and#0 sent them home#0. And they were furious with Judah and#1 returned home#1 in great anger.
+g 0 = So + dismissed
+g 1 = Amaziah
+g 2 = the troops
+g 3 = who
+g 4 = had come
+g 5 = to him
+g 6 = from Ephraim
+g 7 = and#0 sent them
+g 8 = home#0
+g 12 = with Judah
+g 13 = and#1 returned
+g 14 = home#1
+g 15 = in great
+g 16 = anger
+g 9 10 11 = And they were furious
+
+@ 25:11
+HE: וַאֲמַצְיָ֙הוּ֙ הִתְחַזַּ֔ק וַיִּנְהַג֙ אֶת־עַמּ֔וֹ וַיֵּ֖לֶךְ גֵּ֣יא הַמֶּ֑לַח וַיַּ֥ךְ אֶת־בְּנֵי־שֵׂעִ֖יר עֲשֶׂ֥רֶת אֲלָפִֽים׃
+TOK: 0:וַאֲמַצְיָ֙הוּ֙ 1:הִתְחַזַּ֔ק 2:וַיִּנְהַג֙ 3:אֶת־ 4:עַמּ֔וֹ 5:וַיֵּ֖לֶךְ 6:גֵּ֣יא 7:הַמֶּ֑לַח 8:וַיַּ֥ךְ 9:אֶת־ 10:בְּנֵי־ 11:שֵׂעִ֖יר 12:עֲשֶׂ֥רֶת 13:אֲלָפִֽים׃
+EN: Amaziah, however, summoned his#0 strength and led his#1 troops to the Valley of#0 Salt, where he struck down 10,000 men of#1 Seir,
+g 0 = Amaziah, however
+g 1 = summoned his strength
+g 2 = and led
+g 4 = his#1 troops
+g 8 = where he struck down
+g 10 = men
+g 11 = of#1 Seir
+g 12 13 = 10,000
+g 5 = to
+g 6 = the Valley
+g 7 = of#0 Salt
+s 3 9 = object markers without separate English words
+
+@ 25:12
+HE: וַעֲשֶׂ֨רֶת אֲלָפִ֜ים חַיִּ֗ים שָׁבוּ֙ בְּנֵ֣י יְהוּדָ֔ה וַיְבִיא֖וּם לְרֹ֣אשׁ הַסָּ֑לַע וַיַּשְׁלִיכ֥וּם מֵֽרֹאשׁ־הַסֶּ֖לַע וְכֻלָּ֥ם נִבְקָֽעוּ׃
+TOK: 0:וַעֲשֶׂ֨רֶת 1:אֲלָפִ֜ים 2:חַיִּ֗ים 3:שָׁבוּ֙ 4:בְּנֵ֣י 5:יְהוּדָ֔ה 6:וַיְבִיא֖וּם 7:לְרֹ֣אשׁ 8:הַסָּ֑לַע 9:וַיַּשְׁלִיכ֥וּם 10:מֵֽרֹאשׁ־ 11:הַסֶּ֖לַע 12:וְכֻלָּ֥ם 13:נִבְקָֽעוּ׃
+EN: and#0 the#0 army of#0 Judah also captured 10,000 men alive. They took them#0 to#0 the#1 top of#1 a cliff and#1 threw them#1 down so that all were dashed to#1 pieces.
+g 2 = alive
+g 5 = of#0 Judah
+g 6 = They took them
+g 7 = to#0 the top
+g 8 = of#1 a cliff
+g 13 = were dashed to pieces
+g 0 1 = and#0 + 10,000
+g 3 = captured
+g 4 = the#0 army
+g 9 = and#1 threw them
+g 10 = down
+g 12 = all
+s 11 = BSB states the cliff once
+t also = BSB connects the captives to the number already killed
+t men = BSB names what is counted
+t so that = BSB gives an explicit result relation
+
+@ 25:13
+HE: וּבְנֵ֣י הַגְּד֗וּד אֲשֶׁ֨ר הֵשִׁ֤יב אֲמַצְיָ֙הוּ֙ מִלֶּ֤כֶת עִמּוֹ֙ לַמִּלְחָמָ֔ה וַֽיִּפְשְׁטוּ֙ בְּעָרֵ֣י יְהוּדָ֔ה מִשֹּׁמְר֖וֹן וְעַד־בֵּ֣ית חוֹר֑וֹן וַיַּכּ֤וּ מֵהֶם֙ שְׁלֹ֣שֶׁת אֲלָפִ֔ים וַיָּבֹ֖זּוּ בִּזָּ֥ה רַבָּֽה׃
+TOK: 0:וּבְנֵ֣י 1:הַגְּד֗וּד 2:אֲשֶׁ֨ר 3:הֵשִׁ֤יב 4:אֲמַצְיָ֙הוּ֙ 5:מִלֶּ֤כֶת 6:עִמּוֹ֙ 7:לַמִּלְחָמָ֔ה 8:וַֽיִּפְשְׁטוּ֙ 9:בְּעָרֵ֣י 10:יְהוּדָ֔ה 11:מִשֹּׁמְר֖וֹן 12:וְעַד־ 13:בֵּ֣ית 14:חוֹר֑וֹן 15:וַיַּכּ֤וּ 16:מֵהֶם֙ 17:שְׁלֹ֣שֶׁת 18:אֲלָפִ֔ים 19:וַיָּבֹ֖זּוּ 20:בִּזָּ֥ה 21:רַבָּֽה׃
+EN: Meanwhile the#0 troops that Amaziah had dismissed from#0 battle raided the#1 cities of#0 Judah, from#1 Samaria to Beth-horon. They struck down 3,000 people and carried off a great deal of#1 plunder.
+g 2 = that
+g 3 = had dismissed
+g 4 = Amaziah
+g 8 = raided
+g 9 = the#1 cities
+g 10 = of#0 Judah
+g 11 = from#1 Samaria
+g 12 = to
+g 13 14 = Beth-horon
+g 15 = They struck down
+g 17 18 = 3,000
+g 19 = and carried off
+g 20 = plunder
+g 21 = a great deal of
+g 0 = Meanwhile
+g 1 = the#0 troops
+g 5 = from#0
+g 7 = battle
+s 6 = fighting with the king is implicit in BSB's dismissal
+s 16 = Hebrew states the partitive object as a pronoun
+t people = BSB names the group represented by that pronoun
+
+@ 25:14
+HE: וַיְהִ֗י אַחֲרֵ֨י ב֤וֹא אֲמַצְיָ֙הוּ֙ מֵֽהַכּ֣וֹת אֶת־אֲדוֹמִ֔ים וַיָּבֵ֗א אֶת־אֱלֹהֵי֙ בְּנֵ֣י שֵׂעִ֔יר וַיַּֽעֲמִידֵ֥ם ל֖וֹ לֵאלֹהִ֑ים וְלִפְנֵיהֶ֥ם יִֽשְׁתַּחֲוֶ֖ה וְלָהֶ֥ם יְקַטֵּֽר׃
+TOK: 0:וַיְהִ֗י 1:אַחֲרֵ֨י 2:ב֤וֹא 3:אֲמַצְיָ֙הוּ֙ 4:מֵֽהַכּ֣וֹת 5:אֶת־ 6:אֲדוֹמִ֔ים 7:וַיָּבֵ֗א 8:אֶת־ 9:אֱלֹהֵי֙ 10:בְּנֵ֣י 11:שֵׂעִ֔יר 12:וַיַּֽעֲמִידֵ֥ם 13:ל֖וֹ 14:לֵאלֹהִ֑ים 15:וְלִפְנֵיהֶ֥ם 16:יִֽשְׁתַּחֲוֶ֖ה 17:וְלָהֶ֥ם 18:יְקַטֵּֽר׃
+EN: When Amaziah returned from the#0 slaughter of#0 the#1 Edomites, he brought back the#2 gods#0 of#1 the#3 Seirites, set them#0 up as his own gods#1, bowed before them#1, and burned sacrifices to them#2.
+g 1 = When
+g 2 = returned
+g 3 = Amaziah
+g 4 = from the slaughter
+g 7 = he brought back
+g 9 = the#2 gods
+g 12 = set them up
+g 15 = before them
+g 16 = bowed
+g 6 = of#0 the Edomites
+g 10 11 = of#1 the Seirites
+g 13 = his own
+g 14 = as + gods#1
+g 17 = and + to them
+g 18 = burned sacrifices
+s 0 = narrative frame implicit at the start of the temporal clause
+s 5 8 = object markers without separate English words
+
+@ 25:15
+HE: וַיִּֽחַר־אַ֥ף יְהוָ֖ה בַּאֲמַצְיָ֑הוּ וַיִּשְׁלַ֤ח אֵלָיו֙ נָבִ֔יא וַיֹּ֣אמֶר ל֗וֹ לָ֤מָּה דָרַ֙שְׁתָּ֙ אֶת־אֱלֹהֵ֣י הָעָ֔ם אֲשֶׁ֛ר לֹא־הִצִּ֥ילוּ אֶת־עַמָּ֖ם מִיָּדֶֽךָ׃
+TOK: 0:וַיִּֽחַר־ 1:אַ֥ף 2:יְהוָ֖ה 3:בַּאֲמַצְיָ֑הוּ 4:וַיִּשְׁלַ֤ח 5:אֵלָיו֙ 6:נָבִ֔יא 7:וַיֹּ֣אמֶר 8:ל֗וֹ 9:לָ֤מָּה 10:דָרַ֙שְׁתָּ֙ 11:אֶת־ 12:אֱלֹהֵ֣י 13:הָעָ֔ם 14:אֲשֶׁ֛ר 15:לֹא־ 16:הִצִּ֥ילוּ 17:אֶת־ 18:עַמָּ֖ם 19:מִיָּדֶֽךָ׃
+EN: Therefore the#0 anger of the#1 LORD burned against Amaziah, and He sent him a prophet, who said, “Why have you sought this people’s gods, which could not deliver them from your hand?”
+g 2 = of the LORD
+g 3 = against Amaziah
+g 4 = and He sent
+g 5 = him
+g 6 = a prophet
+g 7 = who said
+g 9 = Why
+g 10 = have you sought
+g 12 = gods
+g 14 = which
+g 18 = them
+g 19 = from your hand
+g 0 = Therefore + burned
+g 1 = the#0 anger
+g 13 = people’s
+g 15 = not
+g 16 = could + deliver
+s 8 = the recipient is implicit after the speech verb
+s 11 17 = object markers without separate English words
+t this = BSB supplies a demonstrative before the identified people
+
+@ 25:16
+HE: וַיְהִ֣י׀ בְּדַבְּר֣וֹ אֵלָ֗יו וַיֹּ֤אמֶר לוֹ֙ הַלְיוֹעֵ֤ץ לַמֶּ֙לֶךְ֙ נְתַנּ֔וּךָ חֲדַל־לְךָ֖ לָ֣מָּה יַכּ֑וּךָ וַיֶּחְדַּ֣ל הַנָּבִ֗יא וַיֹּ֙אמֶר֙ יָדַ֗עְתִּי כִּֽי־יָעַ֤ץ אֱלֹהִים֙ לְהַשְׁחִיתֶ֔ךָ כִּֽי־עָשִׂ֣יתָ זֹּ֔את וְלֹ֥א שָׁמַ֖עְתָּ לַעֲצָתִֽי׃
+TOK: 0:וַיְהִ֣י׀ 1:בְּדַבְּר֣וֹ 2:אֵלָ֗יו 3:וַיֹּ֤אמֶר 4:לוֹ֙ 5:הַלְיוֹעֵ֤ץ 6:לַמֶּ֙לֶךְ֙ 7:נְתַנּ֔וּךָ 8:חֲדַל־ 9:לְךָ֖ 10:לָ֣מָּה 11:יַכּ֑וּךָ 12:וַיֶּחְדַּ֣ל 13:הַנָּבִ֗יא 14:וַיֹּ֙אמֶר֙ 15:יָדַ֗עְתִּי 16:כִּֽי־ 17:יָעַ֤ץ 18:אֱלֹהִים֙ 19:לְהַשְׁחִיתֶ֔ךָ 20:כִּֽי־ 21:עָשִׂ֣יתָ 22:זֹּ֔את 23:וְלֹ֥א 24:שָׁמַ֖עְתָּ 25:לַעֲצָתִֽי׃
+EN: While he#0 was still speaking, the#0 king#0 asked, “Have we made you#0 the#1 counselor to#0 the#2 king#1? Stop! Why be struck down?”  So the#3 prophet stopped, but he#1 said, “I know that God has determined to#1 destroy you#1, because you#2 have#0 done this and have#1 not heeded my advice.”
+g 5 = the#1 counselor
+g 7 = Have we made you
+g 8 = Stop
+g 10 = Why
+g 11 = be struck down
+g 12 = So + stopped
+g 13 = the#3 prophet
+g 14 = but he said
+g 15 = I know
+g 16 = that
+g 17 = has determined
+g 18 = God
+g 19 = to#1 destroy you
+g 20 = because
+g 21 = you#2 have done
+g 22 = this
+g 25 = my advice
+g 1 = While he was + speaking
+g 3 = asked
+g 6 = to#0 the king
+g 23 = and + not
+g 24 = have#1 + heeded
+s 0 = narrative frame is implicit in the temporal clause
+s 2 4 = recipient of each speech is implicit in BSB
+s 9 = emphatic pronoun beside the imperative is not separately expressed
+t still = BSB adds aspect to the ongoing speech
+t the#0 king = BSB names the speaker of the second clause
+
+@ 25:17
+HE: וַיִּוָּעַ֗ץ אֲמַצְיָ֙הוּ֙ מֶ֣לֶךְ יְהוּדָ֔ה וַ֠יִּשְׁלַח אֶל־יוֹאָ֨שׁ בֶּן־יְהוֹאָחָ֧ז בֶּן־יֵה֛וּא מֶ֥לֶךְ יִשְׂרָאֵ֖ל לֵאמֹ֑ר לך נִתְרָאֶ֥ה פָנִֽים׃
+TOK: 0:וַיִּוָּעַ֗ץ 1:אֲמַצְיָ֙הוּ֙ 2:מֶ֣לֶךְ 3:יְהוּדָ֔ה 4:וַ֠יִּשְׁלַח 5:אֶל־ 6:יוֹאָ֨שׁ 7:בֶּן־ 8:יְהוֹאָחָ֧ז 9:בֶּן־ 10:יֵה֛וּא 11:מֶ֥לֶךְ 12:יִשְׂרָאֵ֖ל 13:לֵאמֹ֑ר 14:לך 15:נִתְרָאֶ֥ה 16:פָנִֽים׃
+EN: Then Amaziah king#0 of#0 Judah took counsel and sent word to#0 the#0 king#1 of#1 Israel Jehoash son#0 of#2 Jehoahaz, the#1 son#1 of#3 Jehu. “Come, let us meet face#0 to#1 face#1,” he said.
+g 0 = Then + took counsel
+g 1 = Amaziah
+g 2 = king#0
+g 3 = of#0 Judah
+g 4 = and sent
+g 6 = Jehoash
+g 7 = son#0
+g 8 = of#2 Jehoahaz
+g 9 = the#1 son
+g 10 = of#3 Jehu
+g 11 = the#0 king
+g 12 = of#1 Israel
+g 13 = he said
+g 15 = let us meet
+g 16 = face#0 to face
+g 5 = to#0
+g 14 = Come // qere vocalizes the same imperative
+t word = BSB supplies the object of sending
+
+@ 25:18
+HE: וַיִּשְׁלַ֞ח יוֹאָ֣שׁ מֶֽלֶךְ־יִשְׂרָאֵ֗ל אֶל־אֲמַצְיָ֣הוּ מֶֽלֶךְ־יְהוּדָה֮ לֵאמֹר֒ הַח֜וֹחַ אֲשֶׁ֣ר בַּלְּבָנ֗וֹן שָׁ֠לַח אֶל־הָאֶ֜רֶז אֲשֶׁ֤ר בַּלְּבָנוֹן֙ לֵאמֹ֔ר תְּנָֽה־אֶת־בִּתְּךָ֥ לִבְנִ֖י לְאִשָּׁ֑ה וַֽתַּעֲבֹ֞ר חַיַּ֤ת הַשָּׂדֶה֙ אֲשֶׁ֣ר בַּלְּבָנ֔וֹן וַתִּרְמֹ֖ס אֶת־הַחֽוֹחַ׃
+TOK: 0:וַיִּשְׁלַ֞ח 1:יוֹאָ֣שׁ 2:מֶֽלֶךְ־ 3:יִשְׂרָאֵ֗ל 4:אֶל־ 5:אֲמַצְיָ֣הוּ 6:מֶֽלֶךְ־ 7:יְהוּדָה֮ 8:לֵאמֹר֒ 9:הַח֜וֹחַ 10:אֲשֶׁ֣ר 11:בַּלְּבָנ֗וֹן 12:שָׁ֠לַח 13:אֶל־ 14:הָאֶ֜רֶז 15:אֲשֶׁ֤ר 16:בַּלְּבָנוֹן֙ 17:לֵאמֹ֔ר 18:תְּנָֽה־ 19:אֶת־ 20:בִּתְּךָ֥ 21:לִבְנִ֖י 22:לְאִשָּׁ֑ה 23:וַֽתַּעֲבֹ֞ר 24:חַיַּ֤ת 25:הַשָּׂדֶה֙ 26:אֲשֶׁ֣ר 27:בַּלְּבָנ֔וֹן 28:וַתִּרְמֹ֖ס 29:אֶת־ 30:הַחֽוֹחַ׃
+EN: But Jehoash king#0 of#0 Israel replied to#0 Amaziah king#1 of#1 Judah: “A thistle#0 in#0 Lebanon#0 sent a#0 message to#1 a#1 cedar in#1 Lebanon#1, saying, ‘Give your daughter to#2 my son in#2 marriage.’ Then a#2 wild beast in#3 Lebanon#2 came along and trampled the thistle#1.
+g 0 = But + replied
+g 1 = Jehoash
+g 2 = king#0
+g 3 = of#0 Israel
+g 4 = to#0
+g 5 = Amaziah
+g 6 = king#1
+g 7 = of#1 Judah
+g 9 = A thistle
+g 11 = in#0 Lebanon
+g 12 = sent
+g 14 = a#1 cedar
+g 16 = in#1 Lebanon
+g 17 = saying
+g 18 = Give
+g 20 = your daughter
+g 21 = to#2 my son
+g 22 = in#2 marriage
+g 23 = Then + came along
+g 24 = beast
+g 25 = a#2 wild
+g 27 = in#3 Lebanon
+g 28 = and trampled
+g 30 = the thistle
+g 13 = to#1
+s 8 = speech marker implicit before the reply
+s 10 15 26 = relatives implicit in the recast location phrases
+s 19 29 = object markers without separate English words
+t a#0 message = BSB supplies the object of sending
+
+@ 25:19
+HE: אָמַ֗רְתָּ הִנֵּ֤ה הִכִּ֙יתָ֙ אֶת־אֱד֔וֹם וּנְשָׂאֲךָ֥ לִבְּךָ֖ לְהַכְבִּ֑יד עַתָּה֙ שְׁבָ֣ה בְּבֵיתֶ֔ךָ לָ֤מָּה תִתְגָּרֶה֙ בְּרָעָ֔ה וְנָ֣פַלְתָּ֔ אַתָּ֖ה וִיהוּדָ֥ה עִמָּֽךְ׃
+TOK: 0:אָמַ֗רְתָּ 1:הִנֵּ֤ה 2:הִכִּ֙יתָ֙ 3:אֶת־ 4:אֱד֔וֹם 5:וּנְשָׂאֲךָ֥ 6:לִבְּךָ֖ 7:לְהַכְבִּ֑יד 8:עַתָּה֙ 9:שְׁבָ֣ה 10:בְּבֵיתֶ֔ךָ 11:לָ֤מָּה 12:תִתְגָּרֶה֙ 13:בְּרָעָ֔ה 14:וְנָ֣פַלְתָּ֔ 15:אַתָּ֖ה 16:וִיהוּדָ֥ה 17:עִמָּֽךְ׃
+EN: You have#0 said, ‘Look, I have#1 defeated Edom,’ and#0 your heart has become proud and#1 boastful. Now stay at home. Why should you#0 stir up trouble so that you#1 fall—you#2 and#2 Judah with you#3?”
+g 0 = You have said
+g 1 = Look
+g 4 = Edom
+g 5 = and#0 + has become proud
+g 6 = your heart
+g 7 = and#1 boastful
+g 8 = Now
+g 9 = stay
+g 10 = at home
+g 11 = Why
+g 12 = should you stir up
+g 13 = trouble
+g 16 = and#2 Judah
+g 17 = with you
+g 14 = so that you fall
+g 15 = you#2
+s 2 = variant place 2chr-25-19: Hebrew second-person verb differs from BSB first person
+s 3 = object marker without a separate English word
+t I have defeated = variant place 2chr-25-19: BSB first-person wording follows other Greek manuscripts per the register
+
+@ 25:20
+HE: וְלֹא־שָׁמַ֣ע אֲמַצְיָ֔הוּ כִּ֤י מֵהָֽאֱלֹהִים֙ הִ֔יא לְמַ֖עַן תִּתָּ֣ם בְּיָ֑ד כִּ֣י דָֽרְשׁ֔וּ אֵ֖ת אֱלֹהֵ֥י אֱדֽוֹם׃
+TOK: 0:וְלֹא־ 1:שָׁמַ֣ע 2:אֲמַצְיָ֔הוּ 3:כִּ֤י 4:מֵהָֽאֱלֹהִים֙ 5:הִ֔יא 6:לְמַ֖עַן 7:תִּתָּ֣ם 8:בְּיָ֑ד 9:כִּ֣י 10:דָֽרְשׁ֔וּ 11:אֵ֖ת 12:אֱלֹהֵ֥י 13:אֱדֽוֹם׃
+EN: But Amaziah would not listen, for this had#0 come from God in order to deliver them into the#0 hand of#0 Jehoash, because they had#1 sought the#1 gods of#1 Edom.
+g 2 = Amaziah
+g 3 = for
+g 4 = from God
+g 6 = in order to
+g 7 = deliver them
+g 8 = into the hand
+g 9 = because
+g 10 = they had sought
+g 12 = the#1 gods
+g 13 = of#1 Edom
+g 0 = But + not
+g 1 = would + listen
+g 5 = this
+s 11 = object marker without a separate English word
+t had#0 come = BSB supplies a source verb
+t of#0 Jehoash = BSB names the recipient inferred from the context
+
+@ 25:21
+HE: וַיַּ֨עַל יוֹאָ֤שׁ מֶֽלֶךְ־יִשְׂרָאֵל֙ וַיִּתְרָא֣וּ פָנִ֔ים ה֖וּא וַאֲמַצְיָ֣הוּ מֶֽלֶךְ־יְהוּדָ֑ה בְּבֵ֥ית שֶׁ֖מֶשׁ אֲשֶׁ֥ר לִיהוּדָֽה׃
+TOK: 0:וַיַּ֨עַל 1:יוֹאָ֤שׁ 2:מֶֽלֶךְ־ 3:יִשְׂרָאֵל֙ 4:וַיִּתְרָא֣וּ 5:פָנִ֔ים 6:ה֖וּא 7:וַאֲמַצְיָ֣הוּ 8:מֶֽלֶךְ־ 9:יְהוּדָ֑ה 10:בְּבֵ֥ית 11:שֶׁ֖מֶשׁ 12:אֲשֶׁ֥ר 13:לִיהוּדָֽה׃
+EN: So Jehoash king#0 of#0 Israel advanced, and#0 he and#1 Amaziah king#1 of#1 Judah#0 faced each other at Beth-shemesh in Judah#1.
+g 0 = So + advanced
+g 1 = Jehoash
+g 2 = king#0
+g 3 = of#0 Israel
+g 7 = and#1 Amaziah
+g 8 = king#1
+g 9 = of#1 Judah
+g 10 11 = at Beth-shemesh
+g 13 = in Judah
+g 4 5 = and#0 + faced each other
+g 6 = he
+s 12 = relative marker implicit in the location phrase
+
+@ 25:22
+HE: וַיִּנָּ֥גֶף יְהוּדָ֖ה לִפְנֵ֣י יִשְׂרָאֵ֑ל וַיָּנֻ֖סוּ אִ֥ישׁ לְאֹהָלָֽיו׃
+TOK: 0:וַיִּנָּ֥גֶף 1:יְהוּדָ֖ה 2:לִפְנֵ֣י 3:יִשְׂרָאֵ֑ל 4:וַיָּנֻ֖סוּ 5:אִ֥ישׁ 6:לְאֹהָלָֽיו׃
+EN: And Judah was routed before Israel, and every man fled to his own home.
+g 0 = And + was routed
+g 1 = Judah
+g 2 = before
+g 3 = Israel
+g 4 = and + fled
+g 5 = every man
+g 6 = to his own home
+
+@ 25:23
+HE: וְאֵת֩ אֲמַצְיָ֨הוּ מֶֽלֶךְ־יְהוּדָ֜ה בֶּן־יוֹאָ֣שׁ בֶּן־יְהוֹאָחָ֗ז תָּפַ֛שׂ יוֹאָ֥שׁ מֶֽלֶךְ־יִשְׂרָאֵ֖ל בְּבֵ֣ית שָׁ֑מֶשׁ וַיְבִיאֵ֙הוּ֙ יְר֣וּשָׁלִַ֔ם וַיִּפְרֹ֞ץ בְּחוֹמַ֣ת יְרוּשָׁלִַ֗ם מִשַּׁ֤עַר אֶפְרַ֙יִם֙ עַד־שַׁ֣עַר הַפּוֹנֶ֔ה אַרְבַּ֥ע מֵא֖וֹת אַמָּֽה׃
+TOK: 0:וְאֵת֩ 1:אֲמַצְיָ֨הוּ 2:מֶֽלֶךְ־ 3:יְהוּדָ֜ה 4:בֶּן־ 5:יוֹאָ֣שׁ 6:בֶּן־ 7:יְהוֹאָחָ֗ז 8:תָּפַ֛שׂ 9:יוֹאָ֥שׁ 10:מֶֽלֶךְ־ 11:יִשְׂרָאֵ֖ל 12:בְּבֵ֣ית 13:שָׁ֑מֶשׁ 14:וַיְבִיאֵ֙הוּ֙ 15:יְר֣וּשָׁלִַ֔ם 16:וַיִּפְרֹ֞ץ 17:בְּחוֹמַ֣ת 18:יְרוּשָׁלִַ֗ם 19:מִשַּׁ֤עַר 20:אֶפְרַ֙יִם֙ 21:עַד־ 22:שַׁ֣עַר 23:הַפּוֹנֶ֔ה 24:אַרְבַּ֥ע 25:מֵא֖וֹת 26:אַמָּֽה׃
+EN: There at Beth-shemesh, Jehoash#0 king#0 of#0 Israel captured Amaziah king#1 of#1 Judah, the#0 son#0 of#2 Joash, the#1 son#1 of#3 Jehoahaz.  Then Jehoash#1 brought him to#0 Jerusalem#0 and broke down the#2 wall of#4 Jerusalem#1 from the#3 Ephraim Gate#0 to#1 the#4 Corner Gate#1—a section of#5 four hundred cubits.
+g 1 = Amaziah
+g 2 = king#1
+g 3 = of#1 Judah
+g 4 = the#0 son
+g 6 = the#1 son
+g 7 = of#3 Jehoahaz
+g 8 = captured
+g 10 = king#0
+g 11 = of#0 Israel
+g 16 = and broke down
+g 17 = the#2 wall
+g 18 = of#4 Jerusalem
+g 19 = from + Gate#0
+g 20 = the#3 Ephraim
+g 21 = to#1
+g 22 = Gate#1
+g 23 = the#4 Corner
+g 26 = cubits
+g 5 = of#2 Joash
+g 9 = Jehoash#0
+g 12 13 = at Beth-shemesh
+g 14 = Then + brought him to
+g 15 = Jerusalem#0
+g 24 25 = four hundred
+s 0 = object marker without a separate English word
+t There = BSB restates the location deictically
+t Jehoash#1 = BSB repeats the subject of the motion verb
+t a section of = BSB gives a noun to the length of the wall
+
+@ 25:24
+HE: וְכָֽל־הַזָּהָ֣ב וְהַכֶּ֡סֶף וְאֵ֣ת כָּל־הַ֠כֵּלִים הַנִּמְצְאִ֨ים בְּבֵית־הָאֱלֹהִ֜ים עִם־עֹבֵ֣ד אֱד֗וֹם וְאֶת־אֹצְרוֹת֙ בֵּ֣ית הַמֶּ֔לֶךְ וְאֵ֖ת בְּנֵ֣י הַתַּֽעֲרֻב֑וֹת וַיָּ֖שָׁב שֹׁמְרֽוֹן׃
+TOK: 0:וְכָֽל־ 1:הַזָּהָ֣ב 2:וְהַכֶּ֡סֶף 3:וְאֵ֣ת 4:כָּל־ 5:הַ֠כֵּלִים 6:הַנִּמְצְאִ֨ים 7:בְּבֵית־ 8:הָאֱלֹהִ֜ים 9:עִם־ 10:עֹבֵ֣ד 11:אֱד֗וֹם 12:וְאֶת־ 13:אֹצְרוֹת֙ 14:בֵּ֣ית 15:הַמֶּ֔לֶךְ 16:וְאֵ֖ת 17:בְּנֵ֣י 18:הַתַּֽעֲרֻב֑וֹת 19:וַיָּ֖שָׁב 20:שֹׁמְרֽוֹן׃
+EN: He took all#0 the#0 gold and#0 silver and#1 all#1 the#1 articles found in#0 the#2 house of#0 God with Obed-edom and#2 in#1 the#3 treasuries of#1 the#4 royal palace, as#0 well as#1 some hostages. Then he returned to Samaria.
+g 1 = the#0 gold
+g 2 = and#0 silver
+g 3 = and#1
+g 4 = all#1
+g 5 = the#1 articles
+g 6 = found
+g 7 = in#0 the house
+g 8 = of#0 God
+g 9 = with
+g 10 11 = Obed-edom
+g 12 = and#2
+g 14 = palace
+g 15 = of#1 the royal
+g 16 = as#0 well as
+g 0 = all#0
+g 13 = the#3 treasuries
+g 17 18 = hostages
+g 19 = Then he returned to
+g 20 = Samaria
+t He took = BSB carries the action forward from the preceding verse
+t in#1 = BSB supplies the parallel location preposition
+t some = BSB adds an indefinite quantifier
+
+@ 25:25
+HE: וַיְחִ֨י אֲמַצְיָ֤הוּ בֶן־יוֹאָשׁ֙ מֶ֣לֶךְ יְהוּדָ֔ה אַחֲרֵ֣י מ֔וֹת יוֹאָ֥שׁ בֶּן־יְהוֹאָחָ֖ז מֶ֣לֶךְ יִשְׂרָאֵ֑ל חֲמֵ֥שׁ עֶשְׂרֵ֖ה שָׁנָֽה׃
+TOK: 0:וַיְחִ֨י 1:אֲמַצְיָ֤הוּ 2:בֶן־ 3:יוֹאָשׁ֙ 4:מֶ֣לֶךְ 5:יְהוּדָ֔ה 6:אַחֲרֵ֣י 7:מ֔וֹת 8:יוֹאָ֥שׁ 9:בֶּן־ 10:יְהוֹאָחָ֖ז 11:מֶ֣לֶךְ 12:יִשְׂרָאֵ֑ל 13:חֲמֵ֥שׁ 14:עֶשְׂרֵ֖ה 15:שָׁנָֽה׃
+EN: Amaziah son#0 of#0 Joash king#0 of#1 Judah lived for fifteen years after the death of#2 Jehoash son#1 of#3 Jehoahaz king#1 of#4 Israel.
+g 0 = lived
+g 1 = Amaziah
+g 2 = son#0
+g 3 = of#0 Joash
+g 4 = king#0
+g 5 = of#1 Judah
+g 6 = after
+g 7 = the death
+g 8 = of#2 Jehoash
+g 9 = son#1
+g 10 = of#3 Jehoahaz
+g 11 = king#1
+g 12 = of#4 Israel
+g 13 14 = for fifteen
+g 15 = years
+
+@ 25:26
+HE: וְיֶ֙תֶר֙ דִּבְרֵ֣י אֲמַצְיָ֔הוּ הָרִאשֹׁנִ֖ים וְהָאַחֲרוֹנִ֑ים הֲלֹא֙ הִנָּ֣ם כְּתוּבִ֔ים עַל־סֵ֥פֶר מַלְכֵי־יְהוּדָ֖ה וְיִשְׂרָאֵֽל׃
+TOK: 0:וְיֶ֙תֶר֙ 1:דִּבְרֵ֣י 2:אֲמַצְיָ֔הוּ 3:הָרִאשֹׁנִ֖ים 4:וְהָאַחֲרוֹנִ֑ים 5:הֲלֹא֙ 6:הִנָּ֣ם 7:כְּתוּבִ֔ים 8:עַל־ 9:סֵ֥פֶר 10:מַלְכֵי־ 11:יְהוּדָ֖ה 12:וְיִשְׂרָאֵֽל׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Amaziah, from beginning to end, are they not written in the#2 Book of#2 the#3 Kings of#3 Judah and Israel?
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Amaziah
+g 3 = from beginning
+g 4 = to end
+g 7 = written
+g 8 = in
+g 9 = the#2 Book
+g 10 = of#2 the Kings
+g 11 = of#3 Judah
+g 12 = and Israel
+g 5 = not
+g 6 = they
+t are = supplied auxiliary for the participle
+
+@ 25:27
+HE: וּמֵעֵ֗ת אֲשֶׁר־סָ֤ר אֲמַצְיָ֙הוּ֙ מֵאַחֲרֵ֣י יְהוָ֔ה וַיִּקְשְׁר֨וּ עָלָ֥יו קֶ֛שֶׁר בִּירוּשָׁלִַ֖ם וַיָּ֣נָס לָכִ֑ישָׁה וַיִּשְׁלְח֤וּ אַחֲרָיו֙ לָכִ֔ישָׁה וַיְמִיתֻ֖הוּ שָֽׁם׃
+TOK: 0:וּמֵעֵ֗ת 1:אֲשֶׁר־ 2:סָ֤ר 3:אֲמַצְיָ֙הוּ֙ 4:מֵאַחֲרֵ֣י 5:יְהוָ֔ה 6:וַיִּקְשְׁר֨וּ 7:עָלָ֥יו 8:קֶ֛שֶׁר 9:בִּירוּשָׁלִַ֖ם 10:וַיָּ֣נָס 11:לָכִ֑ישָׁה 12:וַיִּשְׁלְח֤וּ 13:אַחֲרָיו֙ 14:לָכִ֔ישָׁה 15:וַיְמִיתֻ֖הוּ 16:שָֽׁם׃
+EN: From the#0 time that Amaziah turned from following the#1 LORD, a conspiracy was formed against him#0 in Jerusalem, and#0 he fled to#0 Lachish#0. But men were sent after him#1 to#1 Lachish#1, and#1 they killed him#2 there.
+g 0 = From the time
+g 1 = that
+g 2 = turned
+g 3 = Amaziah
+g 4 = from following
+g 5 = the#1 LORD
+g 6 = was formed
+g 7 = against him
+g 8 = a conspiracy
+g 9 = in Jerusalem
+g 10 = and#0 he fled
+g 11 = to#0 Lachish
+g 13 = after him
+g 14 = to#1 Lachish
+g 15 = and#1 they killed him
+g 16 = there
+g 12 = But + were sent
+t men = BSB supplies an indefinite subject for the action
+
+@ 25:28
+HE: וַיִּשָּׂאֻ֖הוּ עַל־הַסּוּסִ֑ים וַֽיִּקְבְּר֥וּ אֹת֛וֹ עִם־אֲבֹתָ֖יו בְּעִ֥יר יְהוּדָֽה׃
+TOK: 0:וַיִּשָּׂאֻ֖הוּ 1:עַל־ 2:הַסּוּסִ֑ים 3:וַֽיִּקְבְּר֥וּ 4:אֹת֛וֹ 5:עִם־ 6:אֲבֹתָ֖יו 7:בְּעִ֥יר 8:יְהוּדָֽה׃
+EN: They carried him#0 back on horses and buried him#1 with his fathers in the City of Judah.
+g 1 = on
+g 2 = horses
+g 3 = and buried
+g 4 = him#1
+g 5 = with
+g 6 = his fathers
+g 7 = in the City
+g 8 = of Judah
+g 0 = They carried him
+t back = BSB adds a direction inferred from the departure and burial
