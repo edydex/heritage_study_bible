@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT, 2 Samuel complete through both review passes. 696 installed verses in 24 chapters. The peer retained 9,247 groups and replaced 80 with 52. Checked 107 registered readings and followed 23. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
 - UKRK OT, Joshua complete through both review passes. 658 installed verses in 24 chapters. The peer retained 8,708 groups and replaced 108 with 69. Checked 24 registered readings and followed 3. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
 
 - UKRK OT, Judges complete through both review passes. 618 installed verses in 21 chapters. The peer retained 8,264 groups and replaced 92 with 77. Checked 37 registered readings and followed 10. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.

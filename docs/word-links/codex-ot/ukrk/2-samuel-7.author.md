@@ -1,0 +1,10 @@
+# 2 Samuel 7 · first pass
+
+Compared all 29 Ukrainian verses with the installed Hebrew. Display and physical references agree. All 29 compiled with complete accounting and passed the builder check.
+
+- In 7:6 the target gives a chest after the tent where Hebrew names a dwelling. In 7:7 it retains the tribes as the group addressed. In 7:18 Ukrainian says that David stood before the LORD, where Hebrew and pinned Swete main text (tlg012) describe sitting.
+- **7:15 · 2sam-7-15 · follow-G.** Ukrainian gives the divine speaker explicitly as the one who will withhold mercy, matching οὐκ ἀποστήσω in pinned Swete. Hebrew says mercy will not depart. The distinct verb spans remain unlinked. The first-person phrasing does not entail adopting Swete's omission of Saul. Ukrainian retains Saul with Hebrew.
+- **7:16 · 2sam-7-16 · follow-G.** Ukrainian передо мною agrees with Swete ἐνώπιον ἐμοῦ against Hebrew before you. Ukrainian otherwise keeps the Hebrew second-person possessives in the clause.
+- **7:23a · source-text.** Ukrainian retains a single, unique nation in the clause corresponding to Hebrew אֶחָד. It also adds another people in the initial rhetorical question, before the unique-nation apposition. The Greek ἄλλο occurs in the later appositional position. The similar phrase in 4Q51 f78_79 line 1 lies inside editorial reconstruction.
+- **7:23b · follow-G.** The printed Ukrainian omits the second-person beneficiary, as does the pinned Greek. ETCBC/DSS 2.0.5 4Q51 f78_79 line 2 has the preserved end of the action followed by a damaged initial ג for the next word, without a beneficiary between them. The source word remains unlinked.
+- **7:23c · uncertain.** Ukrainian describes killing nations, Swete has τοῦ ἐκβαλεῖν σε, and Hebrew names your land. The scroll's proposed driving-out verb at this point is inside reconstruction. **7:23d · source-text.** Ukrainian retains their gods. Swete has καὶ σκηνώματα, and ו אהלים are preserved outside brackets in ETCBC/DSS 2.0.5, 4Q51 f78_79 line 3.

@@ -1,0 +1,9 @@
+# 2 Samuel 5 · first semantic pass
+
+Compared all 25 Ukrainian verses with their installed Hebrew rows at the same physical references. Checked the cited readings in Swete main text in First1KGreek tlg0527.tlg012 at ed91552c52530c8f5a3ddf2dd767e899372a804c and in ETCBC/dss TF 2.0.5.
+
+- **5:5 · 2sam-5-5 · source-text.** Ukrainian prints the age and reign data of 5:4–5, as do installed Hebrew and Swete. In 4Q51 f61ii+63_64a_b+65_67 the preserved end of line 14 begins with the Hebron phrase and line 15 starts with the men. The reported omission rests on line length and reconstruction, rather than a preserved transition between the two verses.
+- In 5:8 the separate target command to kill with a spear remains distinct from the Hebrew reaching construction with tsinnor. The pinned Greek gives a short blade. Ukrainian keeps an active hatred clause, compared with the installed written form and its passive qere. Kept these distinct observations and the reversed order of the two conditions.
+- **5:10 · 2sam-5-10 · source-text.** Ukrainian expressly retains God between Lord and Sabaoth, as in the installed Hebrew. Swete has Κύριος Παντοκράτωρ. Line 21 of the same 4Q51 fragment preserves the Lord, hosts and the companion phrase with no God word between them.
+- At 5:15 the exact Ukrainian Ebsar is distinct from Hebrew Ibhar and pinned Greek Ἐβεὰρ. The name is unlinked. At 5:21 the burning clause is additional within this verse. At 5:23 Ukrainian repeats the topics of both questions of 5:19, but the actual Hebrew source for 5:23 contains only the inquiry and answer. Recorded the questions as separate target gaps.
+- **5:25 · 2sam-5-25 · source-text.** Ukrainian gives Gaba as the starting place. Its Gibeon elsewhere is Габаон or Гаваон. The pinned Greek explicitly has ἀπὸ Γαβαὼν, distinct from the Ukrainian Gaba and installed Hebrew Geba reading.
