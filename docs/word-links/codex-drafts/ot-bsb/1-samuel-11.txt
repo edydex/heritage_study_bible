@@ -1,0 +1,346 @@
+# Old Testament BSB review: 1 Samuel 11
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 11:1
+HE: וַיַּ֗עַל נָחָשׁ֙ הָֽעַמּוֹנִ֔י וַיִּ֖חַן עַל־יָבֵ֣שׁ גִּלְעָ֑ד וַיֹּ֨אמְר֜וּ כָּל־אַנְשֵׁ֤י יָבֵישׁ֙ אֶל־נָחָ֔שׁ כְּרָת־לָ֥נוּ בְרִ֖ית וְנַעַבְדֶֽךָּ׃
+TOK: 0:וַיַּ֗עַל 1:נָחָשׁ֙ 2:הָֽעַמּוֹנִ֔י 3:וַיִּ֖חַן 4:עַל־ 5:יָבֵ֣שׁ 6:גִּלְעָ֑ד 7:וַיֹּ֨אמְר֜וּ 8:כָּל־ 9:אַנְשֵׁ֤י 10:יָבֵישׁ֙ 11:אֶל־ 12:נָחָ֔שׁ 13:כְּרָת־ 14:לָ֥נוּ 15:בְרִ֖ית 16:וְנַעַבְדֶֽךָּ׃
+EN: Soon Nahash the#0 Ammonite came up and#0 laid siege to#0 Jabesh#0-gilead. All the#1 men of Jabesh#1 said to#1 him, “Make a treaty with us, and#1 we will serve you.”
+g 2 = the#0 Ammonite
+g 3 = and#0 laid siege
+g 4 = to#0
+g 7 = said
+g 8 = All
+g 9 = the#1 men
+g 10 = of Jabesh
+g 11 = to#1
+g 12 = him
+g 13 = Make
+g 14 = with us
+g 15 = a treaty
+g 16 = and#1 we will serve you
+g 0 = Soon + came up
+g 1 = Nahash
+g 5 6 = Jabesh#0-gilead
+
+@ 11:2
+HE: וַיֹּ֣אמֶר אֲלֵיהֶ֗ם נָחָשׁ֙ הָעַמּוֹנִ֔י בְּזֹאת֙ אֶכְרֹ֣ת לָכֶ֔ם בִּנְק֥וֹר לָכֶ֖ם כָּל־עֵ֣ין יָמִ֑ין וְשַׂמְתִּ֥יהָ חֶרְפָּ֖ה עַל־כָּל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֲלֵיהֶ֗ם 2:נָחָשׁ֙ 3:הָעַמּוֹנִ֔י 4:בְּזֹאת֙ 5:אֶכְרֹ֣ת 6:לָכֶ֔ם 7:בִּנְק֥וֹר 8:לָכֶ֖ם 9:כָּל־ 10:עֵ֣ין 11:יָמִ֑ין 12:וְשַׂמְתִּ֥יהָ 13:חֶרְפָּ֖ה 14:עַל־ 15:כָּל־ 16:יִשְׂרָאֵֽל׃
+EN: But Nahash the Ammonite replied, “I#0 will make a treaty with you on one condition, that I#1 may put out everyone’s right eye and bring reproach upon all Israel.”
+g 0 = But + replied
+g 2 = Nahash
+g 3 = the Ammonite
+g 4 = on one condition
+g 5 = I#0 will make
+g 6 = with you
+g 7 = that I may put out
+g 10 = eye
+g 11 = right
+g 12 = and bring
+g 13 = reproach
+g 14 = upon
+g 15 = all
+g 16 = Israel
+g 8 9 = everyone’s // The second-person reference and the distributive run together in the English possessive.
+s 1 = The prepositional recipient of replied is implicit.
+t a treaty = The object of make is supplied from the previous offer.
+
+@ 11:3
+HE: וַיֹּאמְר֨וּ אֵלָ֜יו זִקְנֵ֣י יָבֵ֗ישׁ הֶ֤רֶף לָ֙נוּ֙ שִׁבְעַ֣ת יָמִ֔ים וְנִשְׁלְחָה֙ מַלְאָכִ֔ים בְּכֹ֖ל גְּב֣וּל יִשְׂרָאֵ֑ל וְאִם־אֵ֥ין מוֹשִׁ֛יע אֹתָ֖נוּ וְיָצָ֥אנוּ אֵלֶֽיךָ׃
+TOK: 0:וַיֹּאמְר֨וּ 1:אֵלָ֜יו 2:זִקְנֵ֣י 3:יָבֵ֗ישׁ 4:הֶ֤רֶף 5:לָ֙נוּ֙ 6:שִׁבְעַ֣ת 7:יָמִ֔ים 8:וְנִשְׁלְחָה֙ 9:מַלְאָכִ֔ים 10:בְּכֹ֖ל 11:גְּב֣וּל 12:יִשְׂרָאֵ֑ל 13:וְאִם־ 14:אֵ֥ין 15:מוֹשִׁ֛יע 16:אֹתָ֖נוּ 17:וְיָצָ֥אנוּ 18:אֵלֶֽיךָ׃
+EN: “Hold off for seven days,” replied the elders of Jabesh, “and let us#0 send messengers throughout Israel. If there is no one to#0 save us#1, we will surrender to#1 you.”
+g 0 = replied
+g 2 = the elders
+g 3 = of Jabesh
+g 4 = Hold off
+g 5 = for
+g 6 = seven
+g 7 = days
+g 8 = and let us send
+g 9 = messengers
+g 10 = throughout
+g 12 = Israel
+g 13 = If
+g 16 = us#1
+g 17 = we will surrender
+g 18 = to#1 you
+g 14 = there is no
+g 15 = one to save
+s 1 = The recipient of the reply is implicit.
+s 11 = BSB expresses the region with the following place name.
+
+@ 11:4
+HE: וַיָּבֹ֤אוּ הַמַּלְאָכִים֙ גִּבְעַ֣ת שָׁא֔וּל וַיְדַבְּר֥וּ הַדְּבָרִ֖ים בְּאָזְנֵ֣י הָעָ֑ם וַיִּשְׂא֧וּ כָל־הָעָ֛ם אֶת־קוֹלָ֖ם וַיִּבְכּֽוּ׃
+TOK: 0:וַיָּבֹ֤אוּ 1:הַמַּלְאָכִים֙ 2:גִּבְעַ֣ת 3:שָׁא֔וּל 4:וַיְדַבְּר֥וּ 5:הַדְּבָרִ֖ים 6:בְּאָזְנֵ֣י 7:הָעָ֑ם 8:וַיִּשְׂא֧וּ 9:כָל־ 10:הָעָ֛ם 11:אֶת־ 12:קוֹלָ֖ם 13:וַיִּבְכּֽוּ׃
+EN: When the#0 messengers came to Gibeah of#0 Saul and relayed these words in the#1 hearing of#1 the#2 people, they all wept aloud.
+g 1 = the#0 messengers
+g 3 = of#0 Saul
+g 4 = and relayed
+g 5 = these words
+g 6 = in the hearing
+g 7 = of#1 the people
+g 13 = wept
+g 0 = When + came to
+g 2 = Gibeah
+g 8 12 = aloud
+g 9 = all
+g 10 = they
+s 11 = Direct-object marker.
+
+@ 11:5
+HE: וְהִנֵּ֣ה שָׁא֗וּל בָּ֣א אַחֲרֵ֤י הַבָּקָר֙ מִן־הַשָּׂדֶ֔ה וַיֹּ֣אמֶר שָׁא֔וּל מַה־לָּעָ֖ם כִּ֣י יִבְכּ֑וּ וַיְסַ֨פְּרוּ־ל֔וֹ אֶת־דִּבְרֵ֖י אַנְשֵׁ֥י יָבֵֽישׁ׃
+TOK: 0:וְהִנֵּ֣ה 1:שָׁא֗וּל 2:בָּ֣א 3:אַחֲרֵ֤י 4:הַבָּקָר֙ 5:מִן־ 6:הַשָּׂדֶ֔ה 7:וַיֹּ֣אמֶר 8:שָׁא֔וּל 9:מַה־ 10:לָּעָ֖ם 11:כִּ֣י 12:יִבְכּ֑וּ 13:וַיְסַ֨פְּרוּ־ 14:ל֔וֹ 15:אֶת־ 16:דִּבְרֵ֖י 17:אַנְשֵׁ֥י 18:יָבֵֽישׁ׃
+EN: Just then Saul#0 was returning from#0 the#0 field, behind his oxen. “What troubles the#1 people?” asked Saul#1. “Why are they#0 weeping?” And they#1 relayed to him the#2 words of the#3 men from#1 Jabesh.
+g 0 = Just then
+g 1 = Saul#0
+g 2 = was returning
+g 3 = behind
+g 5 = from#0
+g 6 = the#0 field
+g 7 = asked
+g 8 = Saul#1
+g 9 = What
+g 10 = the#1 people
+g 11 = Why
+g 12 = are they weeping
+g 13 = And they relayed
+g 14 = to him
+g 18 = from#1 Jabesh
+g 4 = oxen
+g 16 = the#2 words
+g 17 = of the men
+s 15 = Direct-object marker.
+t his = The possessive on oxen is supplied.
+t troubles = BSB supplies a predicate for the question about the people.
+
+@ 11:6
+HE: וַתִּצְלַ֤ח רֽוּחַ־אֱלֹהִים֙ עַל־שָׁא֔וּל בשמעו אֶת־הַדְּבָרִ֣ים הָאֵ֑לֶּה וַיִּ֥חַר אַפּ֖וֹ מְאֹֽד׃
+TOK: 0:וַתִּצְלַ֤ח 1:רֽוּחַ־ 2:אֱלֹהִים֙ 3:עַל־ 4:שָׁא֔וּל 5:בשמעו 6:אֶת־ 7:הַדְּבָרִ֣ים 8:הָאֵ֑לֶּה 9:וַיִּ֥חַר 10:אַפּ֖וֹ 11:מְאֹֽד׃
+EN: When Saul heard their words, the Spirit of God rushed upon him, and he burned with great anger.
+g 0 = rushed
+g 1 = the Spirit
+g 2 = of God
+g 3 = upon
+g 4 = him
+g 7 = words
+g 5 = When + heard // Written בשמעו; read כְּשָׁמְעוֹ; both temporal phrases support “when heard.”
+g 9 = and he burned
+g 10 = with + anger
+g 11 = great
+s 6 = Direct-object marker.
+s 8 = The demonstrative is implicit as BSB identifies the words' speakers.
+t Saul = BSB names the subject of the hearing verb from the surrounding clause.
+t their = BSB supplies the possessive for the words' speakers.
+
+@ 11:7
+HE: וַיִּקַּח֩ צֶ֨מֶד בָּקָ֜ר וַֽיְנַתְּחֵ֗הוּ וַיְשַׁלַּ֞ח בְּכָל־גְּב֣וּל יִשְׂרָאֵל֮ בְּיַ֣ד הַמַּלְאָכִ֣ים׀ לֵאמֹר֒ אֲשֶׁר֩ אֵינֶ֨נּוּ יֹצֵ֜א אַחֲרֵ֤י שָׁאוּל֙ וְאַחַ֣ר שְׁמוּאֵ֔ל כֹּ֥ה יֵעָשֶׂ֖ה לִבְקָר֑וֹ וַיִּפֹּ֤ל פַּֽחַד־יְהוָה֙ עַל־הָעָ֔ם וַיֵּצְא֖וּ כְּאִ֥ישׁ אֶחָֽד׃
+TOK: 0:וַיִּקַּח֩ 1:צֶ֨מֶד 2:בָּקָ֜ר 3:וַֽיְנַתְּחֵ֗הוּ 4:וַיְשַׁלַּ֞ח 5:בְּכָל־ 6:גְּב֣וּל 7:יִשְׂרָאֵל֮ 8:בְּיַ֣ד 9:הַמַּלְאָכִ֣ים׀ 10:לֵאמֹר֒ 11:אֲשֶׁר֩ 12:אֵינֶ֨נּוּ 13:יֹצֵ֜א 14:אַחֲרֵ֤י 15:שָׁאוּל֙ 16:וְאַחַ֣ר 17:שְׁמוּאֵ֔ל 18:כֹּ֥ה 19:יֵעָשֶׂ֖ה 20:לִבְקָר֑וֹ 21:וַיִּפֹּ֤ל 22:פַּֽחַד־ 23:יְהוָה֙ 24:עַל־ 25:הָעָ֔ם 26:וַיֵּצְא֖וּ 27:כְּאִ֥ישׁ 28:אֶחָֽד׃
+EN: He took a pair of#0 oxen#0, cut them#0 into pieces, and#0 sent them#1 by messengers throughout the#0 land of#1 Israel, proclaiming, “This is what will be done to the#1 oxen#1 of#2 anyone who does not march behind Saul and#1 Samuel.”  Then the#2 terror of#3 the#3 LORD fell upon the#4 people, and#2 they turned out as one man.
+g 0 = He took
+g 1 = a pair
+g 2 = of#0 oxen
+g 3 = cut them into pieces
+g 4 = and#0 sent
+g 5 = throughout
+g 6 = the#0 land
+g 7 = of#1 Israel
+g 8 = by
+g 9 = messengers
+g 10 = proclaiming
+g 11 = of#2 anyone who
+g 14 = behind
+g 15 = Saul
+g 16 = and#1
+g 17 = Samuel
+g 19 = will be done
+g 20 = to the oxen
+g 21 = Then + fell
+g 22 = the#2 terror
+g 23 = of#3 the LORD
+g 24 = upon
+g 25 = the#4 people
+g 27 = as + man
+g 28 = one
+g 12 = not
+g 13 = does + march
+g 18 = This + what
+g 26 = and#2 they turned out
+t is = BSB supplies the copula.
+t them#1 = BSB restates the object from the preceding clause.
+
+@ 11:8
+HE: וַֽיִּפְקְדֵ֖ם בְּבָ֑זֶק וַיִּהְי֤וּ בְנֵֽי־יִשְׂרָאֵל֙ שְׁלֹ֣שׁ מֵא֣וֹת אֶ֔לֶף וְאִ֥ישׁ יְהוּדָ֖ה שְׁלֹשִׁ֥ים אָֽלֶף׃
+TOK: 0:וַֽיִּפְקְדֵ֖ם 1:בְּבָ֑זֶק 2:וַיִּהְי֤וּ 3:בְנֵֽי־ 4:יִשְׂרָאֵל֙ 5:שְׁלֹ֣שׁ 6:מֵא֣וֹת 7:אֶ֔לֶף 8:וְאִ֥ישׁ 9:יְהוּדָ֖ה 10:שְׁלֹשִׁ֥ים 11:אָֽלֶף׃
+EN: And when Saul numbered them at Bezek, there were 300,000#0 Israelites and 30,000#1 men of Judah.
+g 0 = And when + numbered them
+g 1 = at Bezek
+g 2 = there were
+g 9 = of Judah
+g 3 4 = Israelites
+g 5 6 7 = 300,000
+g 8 = and + men
+g 10 11 = 30,000
+t Saul = BSB supplies the name from the subject of the preceding narrative.
+
+@ 11:9
+HE: וַיֹּאמְר֞וּ לַמַּלְאָכִ֣ים הַבָּאִ֗ים כֹּ֤ה תֹֽאמְרוּן֙ לְאִישׁ֙ יָבֵ֣ישׁ גִּלְעָ֔ד מָחָ֛ר תִּהְיֶֽה־לָכֶ֥ם תְּשׁוּעָ֖ה בחם הַשָּׁ֑מֶשׁ וַיָּבֹ֣אוּ הַמַּלְאָכִ֗ים וַיַּגִּ֛ידוּ לְאַנְשֵׁ֥י יָבֵ֖ישׁ וַיִּשְׂמָֽחוּ׃
+TOK: 0:וַיֹּאמְר֞וּ 1:לַמַּלְאָכִ֣ים 2:הַבָּאִ֗ים 3:כֹּ֤ה 4:תֹֽאמְרוּן֙ 5:לְאִישׁ֙ 6:יָבֵ֣ישׁ 7:גִּלְעָ֔ד 8:מָחָ֛ר 9:תִּהְיֶֽה־ 10:לָכֶ֥ם 11:תְּשׁוּעָ֖ה 12:בחם 13:הַשָּׁ֑מֶשׁ 14:וַיָּבֹ֣אוּ 15:הַמַּלְאָכִ֗ים 16:וַיַּגִּ֛ידוּ 17:לְאַנְשֵׁ֥י 18:יָבֵ֖ישׁ 19:וַיִּשְׂמָֽחוּ׃
+EN: So they#0 said to#0 the#0 messengers#0 who had come, “Tell the#1 men#0 of#0 Jabesh#0-gilead: ‘Deliverance will be yours tomorrow by the#2 time the#3 sun is hot.’”  And when the#4 messengers#1 relayed this to#1 the#5 men#1 of#1 Jabesh#1, they#1 rejoiced.
+g 0 = So they said
+g 1 = to#0 the messengers
+g 2 = who had come
+g 4 = Tell
+g 5 = the#1 men
+g 8 = tomorrow
+g 9 = will be
+g 10 = yours
+g 11 = Deliverance
+g 14 = And
+g 17 = to#1 the men
+g 18 = of#1 Jabesh
+g 19 = they#1 rejoiced
+g 6 7 = of#0 Jabesh-gilead
+g 12 = by the time + hot // Written בחם; read כְּחֹם; BSB renders the shared temporal heat expression.
+g 13 = the#3 sun
+g 15 = the#4 messengers
+g 16 = when + relayed
+s 3 = The instruction is introduced by Tell without a separate adverb.
+t is = BSB supplies a finite copula to express the noun for heat predicatively.
+t this = BSB supplies the object of relayed from the quotation.
+
+@ 11:10
+HE: וַֽיֹּאמְרוּ֙ אַנְשֵׁ֣י יָבֵ֔ישׁ מָחָ֖ר נֵצֵ֣א אֲלֵיכֶ֑ם וַעֲשִׂיתֶ֣ם לָּ֔נוּ כְּכָל־הַטּ֖וֹב בְּעֵינֵיכֶֽם׃
+TOK: 0:וַֽיֹּאמְרוּ֙ 1:אַנְשֵׁ֣י 2:יָבֵ֔ישׁ 3:מָחָ֖ר 4:נֵצֵ֣א 5:אֲלֵיכֶ֑ם 6:וַעֲשִׂיתֶ֣ם 7:לָּ֔נוּ 8:כְּכָל־ 9:הַטּ֖וֹב 10:בְּעֵינֵיכֶֽם׃
+EN: Then the men of Jabesh said to#0 Nahash, “Tomorrow we will come out, and you#0 can do with us whatever seems good to#1 you#1.”
+g 0 = Then + said
+g 1 = the men
+g 2 = of Jabesh
+g 3 = Tomorrow
+g 4 = we will come out
+g 6 = and you can do
+g 7 = with us
+g 8 = whatever
+g 9 = seems good
+g 10 = to#1 you
+s 5 = BSB leaves the direction and addressee of the movement implicit.
+t to#0 Nahash = BSB supplies the recipient of said from the preceding scene.
+
+@ 11:11
+HE: וַיְהִ֣י מִֽמָּחֳרָ֗ת וַיָּ֨שֶׂם שָׁא֣וּל אֶת־הָעָם֮ שְׁלֹשָׁ֣ה רָאשִׁים֒ וַיָּבֹ֤אוּ בְתוֹךְ־הַֽמַּחֲנֶה֙ בְּאַשְׁמֹ֣רֶת הַבֹּ֔קֶר וַיַּכּ֥וּ אֶת־עַמּ֖וֹן עַד־חֹ֣ם הַיּ֑וֹם וַיְהִ֤י הַנִּשְׁאָרִים֙ וַיָּפֻ֔צוּ וְלֹ֥א נִשְׁאֲרוּ־בָ֖ם שְׁנַ֥יִם יָֽחַד׃
+TOK: 0:וַיְהִ֣י 1:מִֽמָּחֳרָ֗ת 2:וַיָּ֨שֶׂם 3:שָׁא֣וּל 4:אֶת־ 5:הָעָם֮ 6:שְׁלֹשָׁ֣ה 7:רָאשִׁים֒ 8:וַיָּבֹ֤אוּ 9:בְתוֹךְ־ 10:הַֽמַּחֲנֶה֙ 11:בְּאַשְׁמֹ֣רֶת 12:הַבֹּ֔קֶר 13:וַיַּכּ֥וּ 14:אֶת־ 15:עַמּ֖וֹן 16:עַד־ 17:חֹ֣ם 18:הַיּ֑וֹם 19:וַיְהִ֤י 20:הַנִּשְׁאָרִים֙ 21:וַיָּפֻ֔צוּ 22:וְלֹ֥א 23:נִשְׁאֲרוּ־ 24:בָ֖ם 25:שְׁנַ֥יִם 26:יָֽחַד׃
+EN: The next day#0 Saul organized the#0 troops into three divisions, and#0 during the#1 morning watch they invaded the#2 camp of#0 the#3 Ammonites and#1 slaughtered them#0, until the#4 hottest part of#1 the#5 day#1. And the#6 survivors were#0 so scattered that no two of#2 them#1 were#1 left together.
+g 1 = The next day
+g 2 = organized
+g 3 = Saul
+g 5 = the#0 troops
+g 6 = into three
+g 7 = divisions
+g 10 = the#2 camp
+g 16 = until
+g 17 = the#4 hottest part
+g 18 = of#1 the day
+g 19 = And
+g 20 = the#6 survivors
+g 21 = were#0 so scattered
+g 23 = were#1 left
+g 24 = of#2 them
+g 25 = two
+g 26 = together
+g 8 9 = and#0 + they invaded
+g 11 = during the + watch
+g 12 = morning
+g 13 = and#1 slaughtered
+g 15 = of#0 the Ammonites + them#0 // BSB states the same group first as camp occupants and again as the object of slaughtered.
+g 22 = no
+s 0 = The opening occurrence formula is implicit with the temporal expression.
+s 4 14 = Direct-object markers.
+t that = BSB introduces the consequence of the scattering.
+
+@ 11:12
+HE: וַיֹּ֤אמֶר הָעָם֙ אֶל־שְׁמוּאֵ֔ל מִ֣י הָאֹמֵ֔ר שָׁא֖וּל יִמְלֹ֣ךְ עָלֵ֑ינוּ תְּנ֥וּ הָאֲנָשִׁ֖ים וּנְמִיתֵֽם׃
+TOK: 0:וַיֹּ֤אמֶר 1:הָעָם֙ 2:אֶל־ 3:שְׁמוּאֵ֔ל 4:מִ֣י 5:הָאֹמֵ֔ר 6:שָׁא֖וּל 7:יִמְלֹ֣ךְ 8:עָלֵ֑ינוּ 9:תְּנ֥וּ 10:הָאֲנָשִׁ֖ים 11:וּנְמִיתֵֽם׃
+EN: Then the people said#0 to Samuel, “Who said#1 that Saul should not reign over us? Bring those men here so we can kill them!”
+g 0 = Then + said#0
+g 1 = the people
+g 2 = to
+g 3 = Samuel
+g 4 = Who
+g 5 = said#1
+g 8 = over us
+g 11 = so we can kill them
+g 6 = Saul
+g 7 = should + reign
+g 9 = Bring + here
+g 10 = those men
+t that = BSB introduces the reported statement with a complementizer.
+t not = BSB recasts the earlier rhetorical question as a negative statement.
+
+@ 11:13
+HE: וַיֹּ֣אמֶר שָׁא֔וּל לֹֽא־יוּמַ֥ת אִ֖ישׁ בַּיּ֣וֹם הַזֶּ֑ה כִּ֥י הַיּ֛וֹם עָשָֽׂה־יְהוָ֥ה תְּשׁוּעָ֖ה בְּיִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּ֣אמֶר 1:שָׁא֔וּל 2:לֹֽא־ 3:יוּמַ֥ת 4:אִ֖ישׁ 5:בַּיּ֣וֹם 6:הַזֶּ֑ה 7:כִּ֥י 8:הַיּ֛וֹם 9:עָשָֽׂה־ 10:יְהוָ֥ה 11:תְּשׁוּעָ֖ה 12:בְּיִשְׂרָאֵֽל׃
+EN: But Saul ordered, “No one shall be put to death this day, for today the LORD has worked salvation in Israel.”
+g 0 = But + ordered
+g 1 = Saul
+g 2 = No
+g 3 = shall be put to death
+g 4 = one
+g 5 = day
+g 6 = this
+g 7 = for
+g 8 = today
+g 9 = has worked
+g 10 = the LORD
+g 11 = salvation
+g 12 = in Israel
+
+@ 11:14
+HE: וַיֹּ֤אמֶר שְׁמוּאֵל֙ אֶל־הָעָ֔ם לְכ֖וּ וְנֵלְכָ֣ה הַגִּלְגָּ֑ל וּנְחַדֵּ֥שׁ שָׁ֖ם הַמְּלוּכָֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:שְׁמוּאֵל֙ 2:אֶל־ 3:הָעָ֔ם 4:לְכ֖וּ 5:וְנֵלְכָ֣ה 6:הַגִּלְגָּ֑ל 7:וּנְחַדֵּ֥שׁ 8:שָׁ֖ם 9:הַמְּלוּכָֽה׃
+EN: Then Samuel said to#0 the#0 people, “Come, let us go to#1 Gilgal and renew the#1 kingship there.”
+g 0 = Then + said
+g 1 = Samuel
+g 2 = to#0
+g 3 = the#0 people
+g 4 = Come
+g 7 = and renew
+g 8 = there
+g 9 = the#1 kingship
+g 5 = let us go to
+g 6 = Gilgal
+
+@ 11:15
+HE: וַיֵּלְכ֨וּ כָל־הָעָ֜ם הַגִּלְגָּ֗ל וַיַּמְלִכוּ֩ שָׁ֨ם אֶת־שָׁא֜וּל לִפְנֵ֤י יְהוָה֙ בַּגִּלְגָּ֔ל וַיִּזְבְּחוּ־שָׁ֛ם זְבָחִ֥ים שְׁלָמִ֖ים לִפְנֵ֣י יְהוָ֑ה וַיִּשְׂמַ֨ח שָׁ֥ם שָׁא֛וּל וְכָל־אַנְשֵׁ֥י יִשְׂרָאֵ֖ל עַד־מְאֹֽד׃
+TOK: 0:וַיֵּלְכ֨וּ 1:כָל־ 2:הָעָ֜ם 3:הַגִּלְגָּ֗ל 4:וַיַּמְלִכוּ֩ 5:שָׁ֨ם 6:אֶת־ 7:שָׁא֜וּל 8:לִפְנֵ֤י 9:יְהוָה֙ 10:בַּגִּלְגָּ֔ל 11:וַיִּזְבְּחוּ־ 12:שָׁ֛ם 13:זְבָחִ֥ים 14:שְׁלָמִ֖ים 15:לִפְנֵ֣י 16:יְהוָ֑ה 17:וַיִּשְׂמַ֨ח 18:שָׁ֥ם 19:שָׁא֛וּל 20:וְכָל־ 21:אַנְשֵׁ֥י 22:יִשְׂרָאֵ֖ל 23:עַד־ 24:מְאֹֽד׃
+EN: So all#0 the#0 people went to Gilgal and#0 confirmed Saul#0 as king in the#1 presence of the#2 LORD#0. There they sacrificed peace offerings before the#3 LORD#1, and#1 Saul#1 and#2 all#1 the#4 Israelites rejoiced greatly.
+g 1 = all#0
+g 2 = the#0 people
+g 12 = There
+g 15 = before
+g 16 = the#3 LORD
+g 20 = and#2 all
+g 21 22 = the#4 Israelites
+g 0 = So + went to
+g 3 = Gilgal
+g 4 = and#0 confirmed + as king
+g 7 = Saul#0
+g 8 = in the presence
+g 9 = of the LORD
+g 11 = they sacrificed
+g 13 14 = peace offerings
+g 17 = and#1 + rejoiced
+g 19 = Saul#1
+g 23 24 = greatly
+s 5 18 = BSB leaves these two locative repetitions implicit.
+s 6 = Direct-object marker.
+s 10 = The second mention of Gilgal is implicit after the first.

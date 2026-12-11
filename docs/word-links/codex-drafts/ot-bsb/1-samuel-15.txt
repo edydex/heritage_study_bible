@@ -1,0 +1,729 @@
+# Old Testament BSB review: 1 Samuel 15
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 15:1
+HE: וַיֹּ֤אמֶר שְׁמוּאֵל֙ אֶל־שָׁא֔וּל אֹתִ֨י שָׁלַ֤ח יְהוָה֙ לִמְשָׁחֳךָ֣ לְמֶ֔לֶךְ עַל־עַמּ֖וֹ עַל־יִשְׂרָאֵ֑ל וְעַתָּ֣ה שְׁמַ֔ע לְק֖וֹל דִּבְרֵ֥י יְהוָֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:שְׁמוּאֵל֙ 2:אֶל־ 3:שָׁא֔וּל 4:אֹתִ֨י 5:שָׁלַ֤ח 6:יְהוָה֙ 7:לִמְשָׁחֳךָ֣ 8:לְמֶ֔לֶךְ 9:עַל־ 10:עַמּ֖וֹ 11:עַל־ 12:יִשְׂרָאֵ֑ל 13:וְעַתָּ֣ה 14:שְׁמַ֔ע 15:לְק֖וֹל 16:דִּבְרֵ֥י 17:יְהוָֽה׃
+EN: Then Samuel said to#0 Saul, “The LORD#0 sent me to#1 anoint you king over His people Israel. Now therefore, listen to#2 the#0 words of the#1 LORD#1.
+g 0 = Then + said
+g 1 = Samuel
+g 2 = to#0
+g 3 = Saul
+g 4 = me
+g 5 = sent
+g 6 = The LORD
+g 7 = to#1 anoint you
+g 8 = king
+g 9 = over
+g 10 = His people
+g 12 = Israel
+g 13 = Now therefore
+g 14 = listen
+g 17 = of the LORD
+g 15 = to#2
+g 16 = the#0 words
+s 11 = The second over introduces an apposition in Hebrew.
+
+@ 15:2
+HE: כֹּ֤ה אָמַר֙ יְהוָ֣ה צְבָא֔וֹת פָּקַ֕דְתִּי אֵ֛ת אֲשֶׁר־עָשָׂ֥ה עֲמָלֵ֖ק לְיִשְׂרָאֵ֑ל אֲשֶׁר־שָׂ֥ם לוֹ֙ בַּדֶּ֔רֶךְ בַּעֲלֹת֖וֹ מִמִּצְרָֽיִם׃
+TOK: 0:כֹּ֤ה 1:אָמַר֙ 2:יְהוָ֣ה 3:צְבָא֔וֹת 4:פָּקַ֕דְתִּי 5:אֵ֛ת 6:אֲשֶׁר־ 7:עָשָׂ֥ה 8:עֲמָלֵ֖ק 9:לְיִשְׂרָאֵ֑ל 10:אֲשֶׁר־ 11:שָׂ֥ם 12:לוֹ֙ 13:בַּדֶּ֔רֶךְ 14:בַּעֲלֹת֖וֹ 15:מִמִּצְרָֽיִם׃
+EN: This is what#0 the#0 LORD of Hosts says: ‘I witnessed what#1 the#1 Amalekites did to the#2 Israelites when they ambushed them on their way up from Egypt.
+g 1 = says
+g 2 = the#0 LORD
+g 3 = of Hosts
+g 4 = I witnessed
+g 6 = what#1
+g 7 = did
+g 8 = the#1 Amalekites
+g 9 = to the Israelites
+g 10 = when
+g 12 = them
+g 15 = from Egypt
+g 0 = This + what#0
+g 11 = they ambushed
+g 13 = on + way
+g 14 = their + up // BSB expresses the motion verb by a directional adverb and recasts its suffix as a possessive.
+s 5 = Direct-object marker.
+t is = BSB supplies the copula in the quotation formula.
+
+@ 15:3
+HE: עַתָּה֩ לֵ֨ךְ וְהִכִּֽיתָ֜ה אֶת־עֲמָלֵ֗ק וְהַֽחֲרַמְתֶּם֙ אֶת־כָּל־אֲשֶׁר־ל֔וֹ וְלֹ֥א תַחְמֹ֖ל עָלָ֑יו וְהֵמַתָּ֞ה מֵאִ֣ישׁ עַד־אִשָּׁ֗ה מֵֽעֹלֵל֙ וְעַד־יוֹנֵ֔ק מִשּׁ֣וֹר וְעַד־שֶׂ֔ה מִגָּמָ֖ל וְעַד־חֲמֽוֹר׃
+TOK: 0:עַתָּה֩ 1:לֵ֨ךְ 2:וְהִכִּֽיתָ֜ה 3:אֶת־ 4:עֲמָלֵ֗ק 5:וְהַֽחֲרַמְתֶּם֙ 6:אֶת־ 7:כָּל־ 8:אֲשֶׁר־ 9:ל֔וֹ 10:וְלֹ֥א 11:תַחְמֹ֖ל 12:עָלָ֑יו 13:וְהֵמַתָּ֞ה 14:מֵאִ֣ישׁ 15:עַד־ 16:אִשָּׁ֗ה 17:מֵֽעֹלֵל֙ 18:וְעַד־ 19:יוֹנֵ֔ק 20:מִשּׁ֣וֹר 21:וְעַד־ 22:שֶׂ֔ה 23:מִגָּמָ֖ל 24:וְעַד־ 25:חֲמֽוֹר׃
+EN: Now go and#0 attack the Amalekites and#1 devote to#0 destruction all that belongs to#1 them#0. Do not spare them#1, but put to#2 death men and#2 women, children and#3 infants, oxen and#4 sheep, camels and#5 donkeys.’”
+g 0 = Now
+g 1 = go
+g 2 = and#0 attack
+g 4 = the Amalekites
+g 5 = and#1 devote to destruction
+g 7 = all
+g 8 = that
+g 9 = belongs to them
+g 10 = Do not
+g 11 = spare
+g 12 = them#1
+g 13 = but put to death
+g 14 = men
+g 15 = and#2
+g 16 = women
+g 17 = children
+g 18 = and#3
+g 19 = infants
+g 20 = oxen
+g 21 = and#4
+g 22 = sheep
+g 23 = camels
+g 24 = and#5
+g 25 = donkeys
+s 3 6 = Direct-object markers.
+
+@ 15:4
+HE: וַיְשַׁמַּ֤ע שָׁאוּל֙ אֶת־הָעָ֔ם וַֽיִּפְקְדֵם֙ בַּטְּלָאִ֔ים מָאתַ֥יִם אֶ֖לֶף רַגְלִ֑י וַעֲשֶׂ֥רֶת אֲלָפִ֖ים אֶת־אִ֥ישׁ יְהוּדָֽה׃
+TOK: 0:וַיְשַׁמַּ֤ע 1:שָׁאוּל֙ 2:אֶת־ 3:הָעָ֔ם 4:וַֽיִּפְקְדֵם֙ 5:בַּטְּלָאִ֔ים 6:מָאתַ֥יִם 7:אֶ֖לֶף 8:רַגְלִ֑י 9:וַעֲשֶׂ֥רֶת 10:אֲלָפִ֖ים 11:אֶת־ 12:אִ֥ישׁ 13:יְהוּדָֽה׃
+EN: So Saul summoned the troops and#0 numbered them at Telaim—200,000#0 foot soldiers and#1 10,000#1 men of Judah.
+g 0 = So + summoned
+g 1 = Saul
+g 3 = the troops
+g 4 = and#0 numbered them
+g 5 = at Telaim
+g 6 7 = 200,000
+g 8 = foot soldiers
+g 9 10 = and#1 10,000
+g 12 = men
+g 13 = of Judah
+s 2 = Direct-object marker.
+s 11 = H854 accompaniment is implicit in BSB's list of two counted groups.
+
+@ 15:5
+HE: וַיָּבֹ֥א שָׁא֖וּל עַד־עִ֣יר עֲמָלֵ֑ק וַיָּ֖רֶב בַּנָּֽחַל׃
+TOK: 0:וַיָּבֹ֥א 1:שָׁא֖וּל 2:עַד־ 3:עִ֣יר 4:עֲמָלֵ֑ק 5:וַיָּ֖רֶב 6:בַּנָּֽחַל׃
+EN: Saul came to the#0 city of Amalek and lay in#0 wait in#1 the#1 valley.
+g 0 = came
+g 1 = Saul
+g 2 = to
+g 3 = the#0 city
+g 4 = of Amalek
+g 5 = and lay in wait
+g 6 = in#1 the valley
+
+@ 15:6
+HE: וַיֹּ֣אמֶר שָׁא֣וּל אֶֽל־הַקֵּינִ֡י לְכוּ֩ סֻּ֨רוּ רְד֜וּ מִתּ֣וֹךְ עֲמָלֵקִ֗י פֶּן־אֹֽסִפְךָ֙ עִמּ֔וֹ וְאַתָּ֞ה עָשִׂ֤יתָה חֶ֙סֶד֙ עִם־כָּל־בְּנֵ֣י יִשְׂרָאֵ֔ל בַּעֲלוֹתָ֖ם מִמִּצְרָ֑יִם וַיָּ֥סַר קֵינִ֖י מִתּ֥וֹךְ עֲמָלֵֽק׃
+TOK: 0:וַיֹּ֣אמֶר 1:שָׁא֣וּל 2:אֶֽל־ 3:הַקֵּינִ֡י 4:לְכוּ֩ 5:סֻּ֨רוּ 6:רְד֜וּ 7:מִתּ֣וֹךְ 8:עֲמָלֵקִ֗י 9:פֶּן־ 10:אֹֽסִפְךָ֙ 11:עִמּ֔וֹ 12:וְאַתָּ֞ה 13:עָשִׂ֤יתָה 14:חֶ֙סֶד֙ 15:עִם־ 16:כָּל־ 17:בְּנֵ֣י 18:יִשְׂרָאֵ֔ל 19:בַּעֲלוֹתָ֖ם 20:מִמִּצְרָ֑יִם 21:וַיָּ֥סַר 22:קֵינִ֖י 23:מִתּ֥וֹךְ 24:עֲמָלֵֽק׃
+EN: And he warned the#0 Kenites#0, “Since you#0 showed kindness to all the#1 Israelites when they came up out of Egypt, go on and get away#0 from#0 the#2 Amalekites#0. Otherwise I will sweep you#1 away#1 with them.”  So the#3 Kenites#1 moved away#2 from#1 the#4 Amalekites#1.
+g 0 = And + warned
+g 1 = he
+g 3 = the#0 Kenites
+g 4 = go on
+g 5 6 = and get away
+g 7 = from#0
+g 8 = the#2 Amalekites
+g 9 = Otherwise
+g 10 = I will sweep you away
+g 11 = with them
+g 12 = Since you
+g 13 = showed
+g 14 = kindness
+g 15 = to
+g 16 = all
+g 19 = when they came up
+g 20 = out of Egypt
+g 21 = So + moved away
+g 22 = the#3 Kenites
+g 23 = from#1
+g 24 = the#4 Amalekites
+g 17 18 = the#1 Israelites
+s 2 = BSB uses an English direct object after warned.
+
+@ 15:7
+HE: וַיַּ֥ךְ שָׁא֖וּל אֶת־עֲמָלֵ֑ק מֵֽחֲוִילָה֙ בּוֹאֲךָ֣ שׁ֔וּר אֲשֶׁ֖ר עַל־פְּנֵ֥י מִצְרָֽיִם׃
+TOK: 0:וַיַּ֥ךְ 1:שָׁא֖וּל 2:אֶת־ 3:עֲמָלֵ֑ק 4:מֵֽחֲוִילָה֙ 5:בּוֹאֲךָ֣ 6:שׁ֔וּר 7:אֲשֶׁ֖ר 8:עַל־ 9:פְּנֵ֥י 10:מִצְרָֽיִם׃
+EN: Then Saul struck down the#0 Amalekites all the#1 way from Havilah to Shur, which is east of Egypt.
+g 0 = Then + struck down
+g 1 = Saul
+g 3 = the#0 Amalekites
+g 4 = from Havilah
+g 7 = which
+g 5 = to
+g 6 = Shur
+g 8 9 = east of
+g 10 = Egypt
+s 2 = Direct-object marker.
+t all the way = BSB makes the range of the movement explicit.
+t is = BSB supplies the copula before the locative phrase.
+
+@ 15:8
+HE: וַיִּתְפֹּ֛שׂ אֶת־אֲגַ֥ג מֶֽלֶךְ־עֲמָלֵ֖ק חָ֑י וְאֶת־כָּל־הָעָ֖ם הֶחֱרִ֥ים לְפִי־חָֽרֶב׃
+TOK: 0:וַיִּתְפֹּ֛שׂ 1:אֶת־ 2:אֲגַ֥ג 3:מֶֽלֶךְ־ 4:עֲמָלֵ֖ק 5:חָ֑י 6:וְאֶת־ 7:כָּל־ 8:הָעָ֖ם 9:הֶחֱרִ֥ים 10:לְפִי־ 11:חָֽרֶב׃
+EN: He captured Agag king of Amalek alive, but devoted all the#0 others to destruction with the#1 sword.
+g 0 = He captured
+g 2 = Agag
+g 3 = king
+g 4 = of Amalek
+g 5 = alive
+g 7 = all
+g 6 = but
+g 8 = the#0 others
+g 9 = devoted + to destruction
+g 10 11 = with the sword
+s 1 = Direct-object marker.
+
+@ 15:9
+HE: וַיַּחְמֹל֩ שָׁא֨וּל וְהָעָ֜ם עַל־אֲגָ֗ג וְעַל־מֵיטַ֣ב הַצֹּאן֩ וְהַבָּקָ֨ר וְהַמִּשְׁנִ֤ים וְעַל־הַכָּרִים֙ וְעַל־כָּל־הַטּ֔וֹב וְלֹ֥א אָב֖וּ הַחֲרִימָ֑ם וְכָל־הַמְּלָאכָ֛ה נְמִבְזָ֥ה וְנָמֵ֖ס אֹתָ֥הּ הֶחֱרִֽימוּ׃
+TOK: 0:וַיַּחְמֹל֩ 1:שָׁא֨וּל 2:וְהָעָ֜ם 3:עַל־ 4:אֲגָ֗ג 5:וְעַל־ 6:מֵיטַ֣ב 7:הַצֹּאן֩ 8:וְהַבָּקָ֨ר 9:וְהַמִּשְׁנִ֤ים 10:וְעַל־ 11:הַכָּרִים֙ 12:וְעַל־ 13:כָּל־ 14:הַטּ֔וֹב 15:וְלֹ֥א 16:אָב֖וּ 17:הַחֲרִימָ֑ם 18:וְכָל־ 19:הַמְּלָאכָ֛ה 20:נְמִבְזָ֥ה 21:וְנָמֵ֖ס 22:אֹתָ֥הּ 23:הֶחֱרִֽימוּ׃
+EN: Saul and#0 his troops spared Agag, along with the#0 best#0 of#0 the#1 sheep and#1 cattle, the#2 fat calves and#2 lambs, and#3 the#3 best#1 of#1 everything else. They were unwilling to#0 destroy them, but they devoted to#1 destruction all that was despised and#4 worthless.
+g 0 = spared
+g 1 = Saul
+g 4 = Agag
+g 5 = along with
+g 6 = the#0 best
+g 7 = of#0 the sheep
+g 8 = and#1 cattle
+g 9 = the#2 fat calves
+g 10 = and#2
+g 11 = lambs
+g 12 = and#3
+g 13 = of#1 everything else
+g 14 = the#3 best
+g 15 16 = They were unwilling
+g 18 = all
+g 19 20 = that was despised
+g 21 = and#4 worthless
+g 23 = but they devoted to destruction
+g 2 = and#0 + troops
+g 17 = to#0 destroy them
+s 3 = BSB uses a direct object after spared.
+s 22 = The Hebrew object pronoun is implicit before the fronted full object.
+t his = BSB supplies the possessive of the troops.
+
+@ 15:10
+HE: וַֽיְהִי֙ דְּבַר־יְהוָ֔ה אֶל־שְׁמוּאֵ֖ל לֵאמֹֽר׃
+TOK: 0:וַֽיְהִי֙ 1:דְּבַר־ 2:יְהוָ֔ה 3:אֶל־ 4:שְׁמוּאֵ֖ל 5:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to Samuel, saying,
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to
+g 4 = Samuel
+g 5 = saying
+
+@ 15:11
+HE: נִחַ֗מְתִּי כִּֽי־הִמְלַ֤כְתִּי אֶת־שָׁאוּל֙ לְמֶ֔לֶךְ כִּֽי־שָׁב֙ מֵאַֽחֲרַ֔י וְאֶת־דְּבָרַ֖י לֹ֣א הֵקִ֑ים וַיִּ֙חַר֙ לִשְׁמוּאֵ֔ל וַיִּזְעַ֥ק אֶל־יְהוָ֖ה כָּל־הַלָּֽיְלָה׃
+TOK: 0:נִחַ֗מְתִּי 1:כִּֽי־ 2:הִמְלַ֤כְתִּי 3:אֶת־ 4:שָׁאוּל֙ 5:לְמֶ֔לֶךְ 6:כִּֽי־ 7:שָׁב֙ 8:מֵאַֽחֲרַ֔י 9:וְאֶת־ 10:דְּבָרַ֖י 11:לֹ֣א 12:הֵקִ֑ים 13:וַיִּ֙חַר֙ 14:לִשְׁמוּאֵ֔ל 15:וַיִּזְעַ֥ק 16:אֶל־ 17:יְהוָ֖ה 18:כָּל־ 19:הַלָּֽיְלָה׃
+EN: “I#0 regret that#0 I#1 have made Saul king, for he has#0 turned away from following Me and#0 has#1 not carried out#0 My instructions.”  And Samuel was distressed and#1 cried out#1 to the LORD all that#1 night.
+g 0 = I#0 regret
+g 1 = that#0
+g 6 = for
+g 7 = he has turned away
+g 8 = from following Me
+g 9 = and#0
+g 10 = My instructions
+g 13 = And + was distressed
+g 14 = Samuel
+g 15 = and#1 cried out
+g 16 = to
+g 17 = the LORD
+g 18 = all
+g 19 = that#1 night
+g 2 = I#1 have + made
+g 4 = Saul
+g 5 = king
+g 11 = not
+g 12 = has#1 + carried out
+s 3 = Direct-object marker.
+
+@ 15:12
+HE: וַיַּשְׁכֵּ֧ם שְׁמוּאֵ֛ל לִקְרַ֥את שָׁא֖וּל בַּבֹּ֑קֶר וַיֻּגַּ֨ד לִשְׁמוּאֵ֜ל לֵאמֹ֗ר בָּֽא־שָׁא֤וּל הַכַּרְמֶ֙לָה֙ וְהִנֵּ֨ה מַצִּ֥יב לוֹ֙ יָ֔ד וַיִּסֹּב֙ וַֽיַּעֲבֹ֔ר וַיֵּ֖רֶד הַגִּלְגָּֽל׃
+TOK: 0:וַיַּשְׁכֵּ֧ם 1:שְׁמוּאֵ֛ל 2:לִקְרַ֥את 3:שָׁא֖וּל 4:בַּבֹּ֑קֶר 5:וַיֻּגַּ֨ד 6:לִשְׁמוּאֵ֜ל 7:לֵאמֹ֗ר 8:בָּֽא־ 9:שָׁא֤וּל 10:הַכַּרְמֶ֙לָה֙ 11:וְהִנֵּ֨ה 12:מַצִּ֥יב 13:לוֹ֙ 14:יָ֔ד 15:וַיִּסֹּב֙ 16:וַֽיַּעֲבֹ֔ר 17:וַיֵּ֖רֶד 18:הַגִּלְגָּֽל׃
+EN: Early in the morning Samuel got up#0 to#0 confront Saul#0, but he#0 was told, “Saul#1 has#0 gone#0 to#1 Carmel, and#0 behold, he#1 has#1 set up#1 a monument for himself and#1 has#2 turned and#2 gone#1 down to#2 Gilgal.”
+g 1 = Samuel
+g 2 = to#0 confront
+g 3 = Saul#0
+g 8 = has#0 gone
+g 9 = Saul#1
+g 10 = to#1 Carmel
+g 11 = and#0 behold
+g 12 = he#1 has set up
+g 13 = for himself
+g 14 = a monument
+g 18 = to#2 Gilgal
+g 0 = Early + got up
+g 4 = in the morning
+g 5 = but + was told
+g 6 = he#0 // BSB makes the named recipient the subject of the passive verb.
+g 15 = and#1 has turned
+s 16 = BSB leaves the intervening passing verb implicit.
+g 17 = and#2 gone down
+s 7 = The quotation begins directly after was told.
+
+@ 15:13
+HE: וַיָּבֹ֥א שְׁמוּאֵ֖ל אֶל־שָׁא֑וּל וַיֹּ֧אמֶר ל֣וֹ שָׁא֗וּל בָּר֤וּךְ אַתָּה֙ לַֽיהוָ֔ה הֲקִימֹ֖תִי אֶת־דְּבַ֥ר יְהוָֽה׃
+TOK: 0:וַיָּבֹ֥א 1:שְׁמוּאֵ֖ל 2:אֶל־ 3:שָׁא֑וּל 4:וַיֹּ֧אמֶר 5:ל֣וֹ 6:שָׁא֗וּל 7:בָּר֤וּךְ 8:אַתָּה֙ 9:לַֽיהוָ֔ה 10:הֲקִימֹ֖תִי 11:אֶת־ 12:דְּבַ֥ר 13:יְהוָֽה׃
+EN: When Samuel reached him#0, Saul said to him#1, “May the#0 LORD bless you. I have carried out the#1 LORD’s instructions.”
+g 0 = When + reached
+g 1 = Samuel
+g 4 = said
+g 5 = to him
+g 6 = Saul
+g 8 = you
+g 10 = I have carried out
+g 12 = instructions
+g 13 = the#1 LORD’s
+g 3 = him#0 // BSB uses a pronoun for the written name Saul.
+g 7 = May + bless
+g 9 = the#0 LORD
+s 2 = BSB uses a direct object after reached.
+s 11 = Direct-object marker.
+
+@ 15:14
+HE: וַיֹּ֣אמֶר שְׁמוּאֵ֔ל וּמֶ֛ה קֽוֹל־הַצֹּ֥אן הַזֶּ֖ה בְּאָזְנָ֑י וְק֣וֹל הַבָּקָ֔ר אֲשֶׁ֥ר אָנֹכִ֖י שֹׁמֵֽעַ׃
+TOK: 0:וַיֹּ֣אמֶר 1:שְׁמוּאֵ֔ל 2:וּמֶ֛ה 3:קֽוֹל־ 4:הַצֹּ֥אן 5:הַזֶּ֖ה 6:בְּאָזְנָ֑י 7:וְק֣וֹל 8:הַבָּקָ֔ר 9:אֲשֶׁ֥ר 10:אָנֹכִ֖י 11:שֹׁמֵֽעַ׃
+EN: But Samuel replied, “Then what is this bleating of#0 sheep and lowing of#1 cattle that I hear?”
+g 0 = But + replied
+g 1 = Samuel
+g 2 = Then what
+g 3 = bleating
+g 4 = of#0 sheep
+g 5 = this
+g 7 = and lowing
+g 8 = of#1 cattle
+g 9 = that
+g 10 = I
+g 11 = hear
+s 6 = The phrase about his ears is implicit in the question about hearing.
+t is = BSB supplies the copula in the question.
+
+@ 15:15
+HE: וַיֹּ֨אמֶר שָׁא֜וּל מֵעֲמָלֵקִ֣י הֱבִיא֗וּם אֲשֶׁ֨ר חָמַ֤ל הָעָם֙ עַל־מֵיטַ֤ב הַצֹּאן֙ וְהַבָּקָ֔ר לְמַ֥עַן זְבֹ֖חַ לַיהוָ֣ה אֱלֹהֶ֑יךָ וְאֶת־הַיּוֹתֵ֖ר הֶחֱרַֽמְנוּ׃
+TOK: 0:וַיֹּ֨אמֶר 1:שָׁא֜וּל 2:מֵעֲמָלֵקִ֣י 3:הֱבִיא֗וּם 4:אֲשֶׁ֨ר 5:חָמַ֤ל 6:הָעָם֙ 7:עַל־ 8:מֵיטַ֤ב 9:הַצֹּאן֙ 10:וְהַבָּקָ֔ר 11:לְמַ֥עַן 12:זְבֹ֖חַ 13:לַיהוָ֣ה 14:אֱלֹהֶ֑יךָ 15:וְאֶת־ 16:הַיּוֹתֵ֖ר 17:הֶחֱרַֽמְנוּ׃
+EN: Saul answered, “The troops brought them from the#0 Amalekites; they spared the#1 best sheep and cattle to#0 sacrifice to#1 the#2 LORD your God, but the#3 rest we devoted to#2 destruction.”
+g 0 = answered
+g 1 = Saul
+g 2 = from the Amalekites
+g 3 = brought them
+g 5 = they spared
+g 6 = The troops
+g 8 = the#1 best
+g 9 = sheep
+g 10 = and cattle
+g 11 = to#0
+g 12 = sacrifice
+g 13 = to#1 the LORD
+g 14 = your God
+g 15 = but
+g 16 = the#3 rest
+g 17 = we devoted to destruction
+s 4 = Instead of repeating the relative construction, BSB gives a separate clause for the sparing.
+s 7 = BSB uses a direct object after spared.
+
+@ 15:16
+HE: וַיֹּ֤אמֶר שְׁמוּאֵל֙ אֶל־שָׁא֔וּל הֶ֚רֶף וְאַגִּ֣ידָה לְּךָ֔ אֵת֩ אֲשֶׁ֨ר דִּבֶּ֧ר יְהוָ֛ה אֵלַ֖י הַלָּ֑יְלָה ויאמרו ל֖וֹ דַּבֵּֽר׃
+TOK: 0:וַיֹּ֤אמֶר 1:שְׁמוּאֵל֙ 2:אֶל־ 3:שָׁא֔וּל 4:הֶ֚רֶף 5:וְאַגִּ֣ידָה 6:לְּךָ֔ 7:אֵת֩ 8:אֲשֶׁ֨ר 9:דִּבֶּ֧ר 10:יְהוָ֛ה 11:אֵלַ֖י 12:הַלָּ֑יְלָה 13:ויאמרו 14:ל֖וֹ 15:דַּבֵּֽר׃
+EN: “Stop!” exclaimed Samuel. “Let me#0 tell you what the LORD said to me#1 last night.”  “Tell me#2,” Saul replied.
+g 0 = exclaimed
+g 1 = Samuel
+g 4 = Stop
+g 5 = Let me tell
+g 6 = you
+g 8 = what
+g 9 = said
+g 10 = the LORD
+g 11 = to me
+g 12 = last night
+g 13 = replied // Written ויאמרו; read וַיֹּאמֶר; BSB follows the singular read form.
+g 15 = Tell
+s 2 3 = BSB leaves the addressee of the first speech implicit.
+s 7 = Direct-object marker.
+s 14 = The recipient of replied is implicit.
+t me#2 = BSB supplies the person to be told in the imperative.
+t Saul = BSB names the second speaker from context.
+
+@ 15:17
+HE: וַיֹּ֣אמֶר שְׁמוּאֵ֔ל הֲל֗וֹא אִם־קָטֹ֤ן אַתָּה֙ בְּעֵינֶ֔יךָ רֹ֛אשׁ שִׁבְטֵ֥י יִשְׂרָאֵ֖ל אָ֑תָּה וַיִּמְשָׁחֲךָ֧ יְהוָ֛ה לְמֶ֖לֶךְ עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּ֣אמֶר 1:שְׁמוּאֵ֔ל 2:הֲל֗וֹא 3:אִם־ 4:קָטֹ֤ן 5:אַתָּה֙ 6:בְּעֵינֶ֔יךָ 7:רֹ֛אשׁ 8:שִׁבְטֵ֥י 9:יִשְׂרָאֵ֖ל 10:אָ֑תָּה 11:וַיִּמְשָׁחֲךָ֧ 12:יְהוָ֛ה 13:לְמֶ֖לֶךְ 14:עַל־ 15:יִשְׂרָאֵֽל׃
+EN: And Samuel said, “Although you#0 were once small in your own eyes, have you#1 not become the#0 head of#0 the#1 tribes of#1 Israel#0? The LORD anointed you#2 king over Israel#1
+g 0 = And + said
+g 1 = Samuel
+g 2 = not
+g 3 = Although
+g 4 = small
+g 8 = of#0 the tribes
+g 9 = of#1 Israel
+g 12 = The LORD
+g 14 = over
+g 15 = Israel#1
+g 5 = you#0
+g 6 = in your + eyes
+g 7 = the#0 head
+g 10 = you#1
+g 11 = anointed you
+g 13 = king
+t were = BSB supplies the copula in the clause with small.
+t once = BSB supplies the temporal contrast.
+t own = BSB emphasizes the possessive on eyes.
+t have = BSB supplies the verbal auxiliary in the Hebrew verbless question.
+t become = BSB supplies the change of state in the Hebrew verbless question.
+
+@ 15:18
+HE: וַיִּשְׁלָחֲךָ֥ יְהוָ֖ה בְּדָ֑רֶךְ וַיֹּ֗אמֶר לֵ֣ךְ וְהַחֲרַמְתָּ֞ה אֶת־הַֽחַטָּאִים֙ אֶת־עֲמָלֵ֔ק וְנִלְחַמְתָּ֣ ב֔וֹ עַ֥ד כַּלּוֹתָ֖ם אֹתָֽם׃
+TOK: 0:וַיִּשְׁלָחֲךָ֥ 1:יְהוָ֖ה 2:בְּדָ֑רֶךְ 3:וַיֹּ֗אמֶר 4:לֵ֣ךְ 5:וְהַחֲרַמְתָּ֞ה 6:אֶת־ 7:הַֽחַטָּאִים֙ 8:אֶת־ 9:עֲמָלֵ֔ק 10:וְנִלְחַמְתָּ֣ 11:ב֔וֹ 12:עַ֥ד 13:כַּלּוֹתָ֖ם 14:אֹתָֽם׃
+EN: and#0 sent you#0 on a mission, saying, ‘Go and#1 devote to destruction the sinful Amalekites. Fight against them#0 until you#1 have wiped them#1 out.’
+g 3 = saying
+g 4 = Go
+g 5 = and#1 devote to destruction
+g 7 = the sinful
+g 9 = Amalekites
+g 10 = Fight
+g 11 = against them
+g 12 = until
+g 0 = and#0 sent you
+g 2 = on a mission
+s 1 = BSB gives the repeated name as subject in the preceding verse.
+s 6 8 = Direct-object markers.
+s 13 = BSB follows the Greek second-person completion clause at 1sam-15-18.
+s 14 = BSB prints the Greek-based completion phrase instead of linking the Hebrew object marker into it.
+t you#1 have wiped them out = BSB follows the Septuagint at 1sam-15-18.
+
+@ 15:19
+HE: וְלָ֥מָּה לֹא־שָׁמַ֖עְתָּ בְּק֣וֹל יְהוָ֑ה וַתַּ֙עַט֙ אֶל־הַשָּׁלָ֔ל וַתַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֥י יְהוָֽה׃
+TOK: 0:וְלָ֥מָּה 1:לֹא־ 2:שָׁמַ֖עְתָּ 3:בְּק֣וֹל 4:יְהוָ֑ה 5:וַתַּ֙עַט֙ 6:אֶל־ 7:הַשָּׁלָ֔ל 8:וַתַּ֥עַשׂ 9:הָרַ֖ע 10:בְּעֵינֵ֥י 11:יְהוָֽה׃
+EN: So why did#0 you#0 not obey the#0 LORD#0? Why did#1 you#1 rush upon the#1 plunder and do evil in the#2 sight of the#3 LORD#1?”
+g 4 = the#0 LORD
+g 6 = upon
+g 7 = the#1 plunder
+g 8 = and do
+g 9 = evil
+g 10 = in the sight
+g 11 = of the LORD
+g 0 = So why + Why
+g 1 = not
+g 2 = did#0 you + obey
+g 5 = did#1 you rush
+s 3 = BSB expresses the hearing-of-voice construction with obey.
+
+@ 15:20
+HE: וַיֹּ֨אמֶר שָׁא֜וּל אֶל־שְׁמוּאֵ֗ל אֲשֶׁ֤ר שָׁמַ֙עְתִּי֙ בְּק֣וֹל יְהוָ֔ה וָאֵלֵ֕ךְ בַּדֶּ֖רֶךְ אֲשֶׁר־שְׁלָחַ֣נִי יְהוָ֑ה וָאָבִ֗יא אֶת־אֲגַג֙ מֶ֣לֶךְ עֲמָלֵ֔ק וְאֶת־עֲמָלֵ֖ק הֶחֱרַֽמְתִּי׃
+TOK: 0:וַיֹּ֨אמֶר 1:שָׁא֜וּל 2:אֶל־ 3:שְׁמוּאֵ֗ל 4:אֲשֶׁ֤ר 5:שָׁמַ֙עְתִּי֙ 6:בְּק֣וֹל 7:יְהוָ֔ה 8:וָאֵלֵ֕ךְ 9:בַּדֶּ֖רֶךְ 10:אֲשֶׁר־ 11:שְׁלָחַ֣נִי 12:יְהוָ֑ה 13:וָאָבִ֗יא 14:אֶת־ 15:אֲגַג֙ 16:מֶ֣לֶךְ 17:עֲמָלֵ֔ק 18:וְאֶת־ 19:עֲמָלֵ֖ק 20:הֶחֱרַֽמְתִּי׃
+EN: “But I#0 did obey the#0 LORD#0,” Saul replied. “I#1 went on the#1 mission that the#2 LORD#1 gave me. I#2 brought back Agag king of Amalek and devoted the#3 Amalekites to destruction.
+g 0 = replied
+g 1 = Saul
+g 7 = the#0 LORD
+g 8 = I#1 went
+g 9 = on the mission
+g 10 = that
+g 11 = gave me
+g 12 = the#2 LORD
+g 13 = I#2 brought back
+g 15 = Agag
+g 16 = king
+g 17 = of Amalek
+g 5 = I#0 did obey
+g 18 = and
+g 19 = the#3 Amalekites
+g 20 = devoted + to destruction
+s 2 3 = BSB leaves the addressee of replied implicit.
+s 4 = The clause marker is implicit in BSB's direct speech.
+s 6 = BSB expresses hearing of the voice with obey.
+s 14 = Direct-object marker.
+t But = BSB supplies a contrast in the direct speech.
+
+@ 15:21
+HE: וַיִּקַּ֨ח הָעָ֧ם מֵהַשָּׁלָ֛ל צֹ֥אן וּבָקָ֖ר רֵאשִׁ֣ית הַחֵ֑רֶם לִזְבֹּ֛חַ לַֽיהוָ֥ה אֱלֹהֶ֖יךָ בַּגִּלְגָּֽל׃
+TOK: 0:וַיִּקַּ֨ח 1:הָעָ֧ם 2:מֵהַשָּׁלָ֛ל 3:צֹ֥אן 4:וּבָקָ֖ר 5:רֵאשִׁ֣ית 6:הַחֵ֑רֶם 7:לִזְבֹּ֛חַ 8:לַֽיהוָ֥ה 9:אֱלֹהֶ֖יךָ 10:בַּגִּלְגָּֽל׃
+EN: The troops took sheep and cattle from the#0 plunder, the#1 best of the#2 things devoted to#0 destruction, in order to#1 sacrifice them to#2 the#3 LORD your God at Gilgal.”
+g 0 = took
+g 1 = The troops
+g 2 = from the plunder
+g 3 = sheep
+g 4 = and cattle
+g 7 = in order to sacrifice
+g 8 = to#2 the LORD
+g 9 = your God
+g 10 = at Gilgal
+g 5 = the#1 best
+g 6 = of the things devoted to destruction
+t them = BSB supplies the object of sacrifice.
+
+@ 15:22
+HE: וַיֹּ֣אמֶר שְׁמוּאֵ֗ל הַחֵ֤פֶץ לַֽיהוָה֙ בְּעֹל֣וֹת וּזְבָחִ֔ים כִּשְׁמֹ֖עַ בְּק֣וֹל יְהוָ֑ה הִנֵּ֤ה שְׁמֹ֙עַ֙ מִזֶּ֣בַח ט֔וֹב לְהַקְשִׁ֖יב מֵחֵ֥לֶב אֵילִֽים׃
+TOK: 0:וַיֹּ֣אמֶר 1:שְׁמוּאֵ֗ל 2:הַחֵ֤פֶץ 3:לַֽיהוָה֙ 4:בְּעֹל֣וֹת 5:וּזְבָחִ֔ים 6:כִּשְׁמֹ֖עַ 7:בְּק֣וֹל 8:יְהוָ֑ה 9:הִנֵּ֤ה 10:שְׁמֹ֙עַ֙ 11:מִזֶּ֣בַח 12:ט֔וֹב 13:לְהַקְשִׁ֖יב 14:מֵחֵ֥לֶב 15:אֵילִֽים׃
+EN: But Samuel declared:  “Does the#0 LORD delight in#0 burnt offerings and#0 sacrifices as#0 much as#1 in#1 obedience#0 to His voice? Behold, obedience#1 is#0 better#0 than#0 sacrifice, and#1 attentiveness is#1 better#1 than#1 the#1 fat of rams.
+g 0 = But + declared
+g 1 = Samuel
+g 4 = in#0 burnt offerings
+g 5 = and#0 sacrifices
+g 6 = as#0 much as in obedience
+g 7 = to + voice
+g 9 = Behold
+g 10 = obedience#1
+g 11 = than#0 sacrifice
+g 13 = attentiveness
+g 15 = of rams
+g 2 = Does + delight
+g 3 = the#0 LORD
+g 8 = His // BSB gives the written divine name as a possessive.
+g 12 = better#0 + better#1
+g 14 = than#1 the fat
+t is#0 = BSB supplies the first copula in the comparison.
+t and#1 = BSB coordinates the two clauses in English.
+t is#1 = BSB supplies the second copula in the comparison.
+
+@ 15:23
+HE: כִּ֤י חַטַּאת־קֶ֙סֶם֙ מֶ֔רִי וְאָ֥וֶן וּתְרָפִ֖ים הַפְצַ֑ר יַ֗עַן מָאַ֙סְתָּ֙ אֶת־דְּבַ֣ר יְהוָ֔ה וַיִּמְאָסְךָ֖ מִמֶּֽלֶךְ׃
+TOK: 0:כִּ֤י 1:חַטַּאת־ 2:קֶ֙סֶם֙ 3:מֶ֔רִי 4:וְאָ֥וֶן 5:וּתְרָפִ֖ים 6:הַפְצַ֑ר 7:יַ֗עַן 8:מָאַ֙סְתָּ֙ 9:אֶת־ 10:דְּבַ֣ר 11:יְהוָ֔ה 12:וַיִּמְאָסְךָ֖ 13:מִמֶּֽלֶךְ׃
+EN: For rebellion is#0 like#0 the#0 sin of#0 divination, and arrogance is#1 like#1 the#1 wickedness of#1 idolatry. Because you#0 have rejected#0 the#2 word of#2 the#3 LORD, He has rejected#1 you#1 as king.”
+g 0 = For
+g 2 = of#0 divination
+g 3 = rebellion
+g 5 = of#1 idolatry
+g 7 = Because
+g 8 = you#0 have rejected
+g 10 = the#2 word
+g 11 = of#2 the LORD
+g 12 = He has rejected you
+g 13 = as king
+g 1 = the#0 sin
+g 4 = and + the#1 wickedness
+g 6 = arrogance
+s 9 = Direct-object marker.
+t is#0 = BSB supplies the first copula.
+t like#0 = BSB presents the first nominal equation as a comparison.
+t is#1 = BSB supplies the second copula.
+t like#1 = BSB presents the second nominal equation as a comparison.
+
+@ 15:24
+HE: וַיֹּ֨אמֶר שָׁא֤וּל אֶל־שְׁמוּאֵל֙ חָטָ֔אתִי כִּֽי־עָבַ֥רְתִּי אֶת־פִּֽי־יְהוָ֖ה וְאֶת־דְּבָרֶ֑יךָ כִּ֤י יָרֵ֙אתִי֙ אֶת־הָעָ֔ם וָאֶשְׁמַ֖ע בְּקוֹלָֽם׃
+TOK: 0:וַיֹּ֨אמֶר 1:שָׁא֤וּל 2:אֶל־ 3:שְׁמוּאֵל֙ 4:חָטָ֔אתִי 5:כִּֽי־ 6:עָבַ֥רְתִּי 7:אֶת־ 8:פִּֽי־ 9:יְהוָ֖ה 10:וְאֶת־ 11:דְּבָרֶ֑יךָ 12:כִּ֤י 13:יָרֵ֙אתִי֙ 14:אֶת־ 15:הָעָ֔ם 16:וָאֶשְׁמַ֖ע 17:בְּקוֹלָֽם׃
+EN: Then Saul said to Samuel, “I#0 have#0 sinned; I#1 have#1 transgressed the#0 LORD’s commandment and#0 your instructions, because I#2 feared the#1 people and#1 obeyed their voice.
+g 0 = Then + said
+g 1 = Saul
+g 2 = to
+g 3 = Samuel
+g 4 = I#0 have sinned
+g 6 = I#1 have transgressed
+g 8 = commandment
+g 9 = the#0 LORD’s
+g 10 = and#0
+g 11 = your instructions
+g 12 = because
+g 13 = I#2 feared
+g 15 = the#1 people
+g 16 = and#1 obeyed
+g 17 = their voice
+s 5 = The first explanatory particle is implicit between the two statements.
+s 7 14 = Direct-object markers.
+
+@ 15:25
+HE: וְעַתָּ֕ה שָׂ֥א נָ֖א אֶת־חַטָּאתִ֑י וְשׁ֣וּב עִמִּ֔י וְאֶֽשְׁתַּחֲוֶ֖ה לַֽיהוָֽה׃
+TOK: 0:וְעַתָּ֕ה 1:שָׂ֥א 2:נָ֖א 3:אֶת־ 4:חַטָּאתִ֑י 5:וְשׁ֣וּב 6:עִמִּ֔י 7:וְאֶֽשְׁתַּחֲוֶ֖ה 8:לַֽיהוָֽה׃
+EN: Now therefore, please forgive my sin and return with me so I can worship the LORD.”
+g 0 = Now therefore
+g 1 = forgive
+g 2 = please
+g 4 = my sin
+g 5 = and return
+g 6 = with me
+g 7 = so I can worship
+g 8 = the LORD
+s 3 = Direct-object marker.
+
+@ 15:26
+HE: וַיֹּ֤אמֶר שְׁמוּאֵל֙ אֶל־שָׁא֔וּל לֹ֥א אָשׁ֖וּב עִמָּ֑ךְ כִּ֤י מָאַ֙סְתָּה֙ אֶת־דְּבַ֣ר יְהוָ֔ה וַיִּמְאָסְךָ֣ יְהוָ֔ה מִהְי֥וֹת מֶ֖לֶךְ עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּ֤אמֶר 1:שְׁמוּאֵל֙ 2:אֶל־ 3:שָׁא֔וּל 4:לֹ֥א 5:אָשׁ֖וּב 6:עִמָּ֑ךְ 7:כִּ֤י 8:מָאַ֙סְתָּה֙ 9:אֶת־ 10:דְּבַ֣ר 11:יְהוָ֔ה 12:וַיִּמְאָסְךָ֣ 13:יְהוָ֔ה 14:מִהְי֥וֹת 15:מֶ֖לֶךְ 16:עַל־ 17:יִשְׂרָאֵֽל׃
+EN: “I will not return with you#0,” Samuel replied. “For you#1 have rejected#0 the#0 word of the#1 LORD, and He has rejected#1 you#2 as king over Israel.”
+g 0 = replied
+g 1 = Samuel
+g 6 = with you
+g 7 = For
+g 8 = you#1 have rejected
+g 10 = the#0 word
+g 11 = of the LORD
+g 12 = and + has rejected you
+g 13 = He
+g 14 = as
+g 15 = king
+g 16 = over
+g 17 = Israel
+g 4 = not
+g 5 = I will + return
+s 2 3 = BSB leaves the addressee of replied implicit.
+s 9 = Direct-object marker.
+
+@ 15:27
+HE: וַיִּסֹּ֥ב שְׁמוּאֵ֖ל לָלֶ֑כֶת וַיַּחֲזֵ֥ק בִּכְנַף־מְעִיל֖וֹ וַיִּקָּרַֽע׃
+TOK: 0:וַיִּסֹּ֥ב 1:שְׁמוּאֵ֖ל 2:לָלֶ֑כֶת 3:וַיַּחֲזֵ֥ק 4:בִּכְנַף־ 5:מְעִיל֖וֹ 6:וַיִּקָּרַֽע׃
+EN: As Samuel turned to go, Saul grabbed the hem of his robe, and it tore.
+g 2 = to go
+g 4 = the hem
+g 5 = of his robe
+g 6 = and it tore
+g 0 = As + turned
+g 1 = Samuel
+g 3 = grabbed
+t Saul = BSB names the subject of grabbed from context.
+
+@ 15:28
+HE: וַיֹּ֤אמֶר אֵלָיו֙ שְׁמוּאֵ֔ל קָרַ֨ע יְהוָ֜ה אֶֽת־מַמְלְכ֧וּת יִשְׂרָאֵ֛ל מֵעָלֶ֖יךָ הַיּ֑וֹם וּנְתָנָ֕הּ לְרֵעֲךָ֖ הַטּ֥וֹב מִמֶּֽךָּ׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֵלָיו֙ 2:שְׁמוּאֵ֔ל 3:קָרַ֨ע 4:יְהוָ֜ה 5:אֶֽת־ 6:מַמְלְכ֧וּת 7:יִשְׂרָאֵ֛ל 8:מֵעָלֶ֖יךָ 9:הַיּ֑וֹם 10:וּנְתָנָ֕הּ 11:לְרֵעֲךָ֖ 12:הַטּ֥וֹב 13:מִמֶּֽךָּ׃
+EN: So Samuel said to#0 him, “The LORD has#0 torn the kingdom of Israel from you#0 today and has#1 given it to#1 your neighbor who is better than you#1.
+g 0 = So + said
+g 1 = to#0 him
+g 2 = Samuel
+g 3 = has#0 torn
+g 4 = The LORD
+g 6 = the kingdom
+g 7 = of Israel
+g 8 = from you
+g 9 = today
+g 12 = better
+g 13 = than you
+g 10 = and has given it
+g 11 = to#1 your neighbor
+s 5 = Direct-object marker.
+t who is = BSB supplies a relative connector and copula before the adjective.
+
+@ 15:29
+HE: וְגַם֙ נֵ֣צַח יִשְׂרָאֵ֔ל לֹ֥א יְשַׁקֵּ֖ר וְלֹ֣א יִנָּחֵ֑ם כִּ֣י לֹ֥א אָדָ֛ם ה֖וּא לְהִנָּחֵֽם׃
+TOK: 0:וְגַם֙ 1:נֵ֣צַח 2:יִשְׂרָאֵ֔ל 3:לֹ֥א 4:יְשַׁקֵּ֖ר 5:וְלֹ֣א 6:יִנָּחֵ֑ם 7:כִּ֣י 8:לֹ֥א 9:אָדָ֛ם 10:ה֖וּא 11:לְהִנָּחֵֽם׃
+EN: Moreover, the Glory of Israel does not#0 lie or change#0 His#0 mind#0, for He#0 is not#1 a man, that He#1 should change#1 His#1 mind#1.”
+g 0 = Moreover
+g 1 = the Glory
+g 2 = of Israel
+g 7 = for
+g 9 = a man
+g 10 = He#0
+g 3 = not#0
+g 4 = does + lie
+g 5 = or
+g 6 = change#0 His mind
+g 8 = not#1
+g 11 = that He should change His mind
+t is = BSB supplies the copula before a man.
+
+@ 15:30
+HE: וַיֹּ֣אמֶר חָטָ֔אתִי עַתָּ֗ה כַּבְּדֵ֥נִי נָ֛א נֶ֥גֶד זִקְנֵֽי־עַמִּ֖י וְנֶ֣גֶד יִשְׂרָאֵ֑ל וְשׁ֣וּב עִמִּ֔י וְהִֽשְׁתַּחֲוֵ֖יתִי לַֽיהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:וַיֹּ֣אמֶר 1:חָטָ֔אתִי 2:עַתָּ֗ה 3:כַּבְּדֵ֥נִי 4:נָ֛א 5:נֶ֥גֶד 6:זִקְנֵֽי־ 7:עַמִּ֖י 8:וְנֶ֣גֶד 9:יִשְׂרָאֵ֑ל 10:וְשׁ֣וּב 11:עִמִּ֔י 12:וְהִֽשְׁתַּחֲוֵ֖יתִי 13:לַֽיהוָ֥ה 14:אֱלֹהֶֽיךָ׃
+EN: “I#0 have sinned,” Saul replied. “Please honor me#0 now before#0 the#0 elders of my people and before#1 Israel. Come back with me#1, so that I#1 may worship the#1 LORD your God.”
+g 1 = I#0 have sinned
+g 2 = now
+g 3 = honor me
+g 4 = Please
+g 5 = before#0
+g 6 = the#0 elders
+g 7 = of my people
+g 8 = and before
+g 9 = Israel
+g 10 = Come back
+g 11 = with me
+g 12 = so that I may worship
+g 13 = the#1 LORD
+g 14 = your God
+g 0 = replied
+t Saul = BSB names the speaker from context.
+
+@ 15:31
+HE: וַיָּ֥שָׁב שְׁמוּאֵ֖ל אַחֲרֵ֣י שָׁא֑וּל וַיִּשְׁתַּ֥חוּ שָׁא֖וּל לַֽיהוָֽה׃
+TOK: 0:וַיָּ֥שָׁב 1:שְׁמוּאֵ֖ל 2:אַחֲרֵ֣י 3:שָׁא֑וּל 4:וַיִּשְׁתַּ֥חוּ 5:שָׁא֖וּל 6:לַֽיהוָֽה׃
+EN: So Samuel went back with Saul#0, and Saul#1 worshiped the LORD.
+g 0 = So + went back
+g 1 = Samuel
+g 2 = with
+g 3 = Saul#0
+g 4 = and + worshiped
+g 5 = Saul#1
+g 6 = the LORD
+
+@ 15:32
+HE: וַיֹּ֣אמֶר שְׁמוּאֵ֗ל הַגִּ֤ישׁוּ אֵלַי֙ אֶת־אֲגַג֙ מֶ֣לֶךְ עֲמָלֵ֔ק וַיֵּ֣לֶךְ אֵלָ֔יו אֲגַ֖ג מַעֲדַנֹּ֑ת וַיֹּ֣אמֶר אֲגָ֔ג אָכֵ֖ן סָ֥ר מַר־הַמָּֽוֶת׃
+TOK: 0:וַיֹּ֣אמֶר 1:שְׁמוּאֵ֗ל 2:הַגִּ֤ישׁוּ 3:אֵלַי֙ 4:אֶת־ 5:אֲגַג֙ 6:מֶ֣לֶךְ 7:עֲמָלֵ֔ק 8:וַיֵּ֣לֶךְ 9:אֵלָ֔יו 10:אֲגַ֖ג 11:מַעֲדַנֹּ֑ת 12:וַיֹּ֣אמֶר 13:אֲגָ֔ג 14:אָכֵ֖ן 15:סָ֥ר 16:מַר־ 17:הַמָּֽוֶת׃
+EN: Then Samuel said, “Bring me Agag#0 king of#0 the#0 Amalekites.”  Agag#1 came to him cheerfully, for he thought, “Surely the#1 bitterness of#1 death is past.”
+g 0 = Then + said
+g 1 = Samuel
+g 2 = Bring
+g 3 = me
+g 5 = Agag#0
+g 6 = king
+g 7 = of#0 the Amalekites
+g 8 = came
+g 9 = to him
+g 10 = Agag#1
+g 11 = cheerfully
+g 14 = Surely
+g 15 = is past
+g 16 = the#1 bitterness
+g 17 = of#1 death
+g 12 = for + thought
+g 13 = he // BSB gives the repeated name Agag as a pronoun.
+s 4 = Direct-object marker.
+
+@ 15:33
+HE: וַיֹּ֣אמֶר שְׁמוּאֵ֔ל כַּאֲשֶׁ֨ר שִׁכְּלָ֤ה נָשִׁים֙ חַרְבֶּ֔ךָ כֵּן־תִּשְׁכַּ֥ל מִנָּשִׁ֖ים אִמֶּ֑ךָ וַיְשַׁסֵּ֨ף שְׁמוּאֵ֧ל אֶת־אֲגָ֛ג לִפְנֵ֥י יְהוָ֖ה בַּגִּלְגָּֽל׃
+TOK: 0:וַיֹּ֣אמֶר 1:שְׁמוּאֵ֔ל 2:כַּאֲשֶׁ֨ר 3:שִׁכְּלָ֤ה 4:נָשִׁים֙ 5:חַרְבֶּ֔ךָ 6:כֵּן־ 7:תִּשְׁכַּ֥ל 8:מִנָּשִׁ֖ים 9:אִמֶּ֑ךָ 10:וַיְשַׁסֵּ֨ף 11:שְׁמוּאֵ֧ל 12:אֶת־ 13:אֲגָ֛ג 14:לִפְנֵ֥י 15:יְהוָ֖ה 16:בַּגִּלְגָּֽל׃
+EN: But Samuel#0 declared:  “As your#0 sword has made women#0 childless#0, so your#1 mother will be childless#1 among women#1.”   And Samuel#1 hacked Agag to pieces before the LORD at Gilgal.
+g 0 = But + declared
+g 1 = Samuel#0
+g 2 = As
+g 5 = your#0 sword
+g 6 = so
+g 7 = will be childless
+g 8 = among women
+g 9 = your#1 mother
+g 11 = Samuel#1
+g 14 = before
+g 15 = the LORD
+g 16 = at Gilgal
+g 3 = has made + childless#0
+g 4 = women#0
+g 10 = And + hacked + to pieces
+g 13 = Agag
+s 12 = Direct-object marker.
+
+@ 15:34
+HE: וַיֵּ֥לֶךְ שְׁמוּאֵ֖ל הָרָמָ֑תָה וְשָׁא֛וּל עָלָ֥ה אֶל־בֵּית֖וֹ גִּבְעַ֥ת שָׁאֽוּל׃
+TOK: 0:וַיֵּ֥לֶךְ 1:שְׁמוּאֵ֖ל 2:הָרָמָ֑תָה 3:וְשָׁא֛וּל 4:עָלָ֥ה 5:אֶל־ 6:בֵּית֖וֹ 7:גִּבְעַ֥ת 8:שָׁאֽוּל׃
+EN: Then Samuel went#0 to#0 Ramah, but Saul#0 went#1 up to#1 his home in Gibeah of Saul#1.
+g 0 = Then + went#0
+g 1 = Samuel
+g 2 = to#0 Ramah
+g 3 = but Saul
+g 4 = went#1 up
+g 5 = to#1
+g 6 = his home
+g 7 = in Gibeah
+g 8 = of Saul
+
+@ 15:35
+HE: וְלֹא־יָסַ֨ף שְׁמוּאֵ֜ל לִרְא֤וֹת אֶת־שָׁאוּל֙ עַד־י֣וֹם מוֹת֔וֹ כִּֽי־הִתְאַבֵּ֥ל שְׁמוּאֵ֖ל אֶל־שָׁא֑וּל וַיהוָ֣ה נִחָ֔ם כִּֽי־הִמְלִ֥יךְ אֶת־שָׁא֖וּל עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וְלֹא־ 1:יָסַ֨ף 2:שְׁמוּאֵ֜ל 3:לִרְא֤וֹת 4:אֶת־ 5:שָׁאוּל֙ 6:עַד־ 7:י֣וֹם 8:מוֹת֔וֹ 9:כִּֽי־ 10:הִתְאַבֵּ֥ל 11:שְׁמוּאֵ֖ל 12:אֶל־ 13:שָׁא֑וּל 14:וַיהוָ֣ה 15:נִחָ֔ם 16:כִּֽי־ 17:הִמְלִ֥יךְ 18:אֶת־ 19:שָׁא֖וּל 20:עַל־ 21:יִשְׂרָאֵֽל׃
+EN: And to the#0 day of his death, Samuel#0 never again visited Saul#0. Samuel#1 mourned for Saul#1, and the#1 LORD regretted that He had made Saul#2 king over Israel.
+g 1 = again
+g 2 = Samuel#0
+g 3 = visited
+g 5 = Saul#0
+g 7 = the#0 day
+g 8 = of his death
+g 10 = mourned
+g 11 = Samuel#1
+g 12 = for
+g 13 = Saul#1
+g 14 = and the LORD
+g 15 = regretted
+g 16 = that
+g 20 = over
+g 21 = Israel
+g 0 = And + never
+g 6 = to
+g 17 = He had made + king
+g 19 = Saul#2
+s 4 18 = Direct-object markers.
+s 9 = The causal relation is implicit between sentences.
