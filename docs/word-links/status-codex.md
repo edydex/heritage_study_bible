@@ -140,6 +140,10 @@
 
 ## Ready to merge
 
+- UKRK OT, 1 Samuel complete through both review passes. 811 installed verses in 31 chapters. The peer retained 11,233 groups and replaced 183 with 126. Checked 160 registered readings and followed 33. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- 1 Samuel 20:14–15 display boundary for the variant layer. The Greek death condition in physical 1 Samuel 20:14 appears at the opening of Ukrainian 20:15. The Ukrainian draft records the exact attested reading as `follow-G` at 20:15. The compiler also requires the registry decision in Ukrainian 20:14, where that wording is absent. The `uncertain` entry there denotes the displaced clause, with the witness itself confirmed. The shared Hebrew registry and builder files were left to their owners.
+
 - UKRK OT, 2 Kings complete through both review passes. 719 installed verses in 25 chapters. The peer retained 10,717 groups and replaced 97 with 62. Checked 30 registered readings and followed 4. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
 
 - UKRK OT, 2 Samuel complete through both review passes. 696 installed verses in 24 chapters. The peer retained 9,247 groups and replaced 80 with 52. Checked 107 registered readings and followed 23. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.

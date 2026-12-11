@@ -1,0 +1,8 @@
+# UKRK-R 1 Samuel 24 · author review
+
+I reviewed and mapped all 23 verses and 298 groups against the installed Hebrew. The chapter compiles and all 23 verses pass the installed-source check. Ukrainian's opening strongholds verse uses Hebrew display 23:29. Ukrainian 24:2–23 then uses Hebrew display 24:1–22, in order. The complete reference map keeps the continuous physical refs `1Sam.24.1`–`1Sam.24.23`.
+
+- At 24:4 the euphemism about covering Saul's feet corresponds to Ukrainian stating his physical need directly. At 24:5 Ukrainian's singular enemy corresponds to the qere אֹיֶבְךָ of written איביך. In 24:9 WLC gives מֵהַמְּעָרָה as the reading over the catchword מן־המערה. Ukrainian states that David left the cave using a direct object, so the independent from is unlinked.
+- At 24:11 Hebrew reports being told to kill Saul, and Ukrainian likewise describes being advised to do it. Pinned Swete prints David did not wish to kill him instead. The shared kill verb is distinct from its advisory framing. At 24:12 Hebrew denies evil in David's hand and describes Saul hunting his life; Ukrainian changes these into not thinking evil and being intent on destroying his life.
+- Ukrainian 24:13 omits the clause about David's hand not being against Saul, while preserving its counterpart at 24:14. Ukrainian 24:20 omits the blessing seeking repayment for the good action of that day. The pinned Swete verses also have both omitted clauses. The Hebrew spans remain isolated as genuine target omissions.
+- At 24:19 Ukrainian's explicit you agrees with qere וְאַתָּה on written ואת. At 24:22 Ukrainian describes Saul's own family rather than expressly naming the house of his father. The oath language still keeps the two prohibition clauses separate.

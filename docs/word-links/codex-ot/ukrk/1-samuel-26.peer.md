@@ -1,0 +1,7 @@
+# 1 Samuel 26 · independent second pass
+
+Read all 25 verse pairs and checked all 410 final groups against matching installed display and physical 1Sam.26.1–25. Compile and installed-source check pass. There are no registered alternate-witness records in this chapter.
+
+- Independently confirmed the target's stealth wording at 26:5 corresponds to Greek λάθρα. Its tent remains different from the Hebrew camp circle. Both places identifying the camp circle in 26:5 and 7 are accounted for. At 26:8 made the distinct source God and target LORD names explicit and kept the hand and object separate. At 26:10 distinguished the Hebrew coming day from Ukrainian coming death. The separate death verb remains matched in both.
+- The qere relating to the surrounding area and the spear at Saul's head retain their local written anchors, as does the spear noun in 26:22. At 26:19 the target's fragrant-offering construction and inheritance share are already properly distinguished from the Hebrew smelling and joining actions.
+- At 26:20 verified the Hebrew flea and partridge against the Ukrainian, while pinned Greek gives ψυχήν μου and ὁ νυκτικόραξ. Kept the source direction away from the LORD distinct from the target before the LORD. At 26:25 matched the doing and prevailing predicates separately, including their local emphatic forms. [Pinned Swete 1 Samuel main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg011/tlg0527.tlg011.1st1K-grc1.xml)

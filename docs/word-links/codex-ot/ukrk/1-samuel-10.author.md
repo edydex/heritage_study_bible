@@ -1,0 +1,10 @@
+# 1 Samuel 10 · first semantic pass
+
+Reviewed all 27 Ukrainian verses and individual links against the installed Hebrew at the same physical references. Complete token accounting and builder checks passed.
+
+- **10:1 · 1sam-10-1 · follow-G.** The Ukrainian separately includes reign and rescue from surrounding enemies, corresponding to pinned Swete main text (tlg0527.tlg011). It also includes the sign before the Hebrew inheritance clause, as in Greek 10:2 καὶ τοῦτό σοι τὸ σημεῖον. The normal Hebrew and Ukrainian inheritance wording stays linked at the end.
+- **10:4 · 1sam-10-4 · source-text.** Ukrainian prints two loaves. Swete has δύο ἀπαρχὰς ἄρτων. ETCBC/DSS 4Q51 9e_i line 3 preserves much of the wave offering word and the bread noun, with the first letter reconstructed and a damaged letter following. It cannot independently provide a surviving count.
+- **10:10 · 1sam-10-10a/b · source-text.** Ukrainian prints plural “they came” and “there.” Swete gives singular ἔρχεται and directional ἐκεῖθεν. **10:15 · 1sam-10-15 · source-text.** Ukrainian gives plural вам where pinned Swete uses singular σοι.
+- **10:19 · 1sam-10-19 · uncertain.** Ukrainian gives the command directly, without either the installed addressee or Swete's οὐχί. **10:21 · 1sam-10-21 · follow-G.** Ukrainian gives the extra act of bringing Matri near man by man. Exact Greek has καὶ προσάγουσιν τήν φυλὴν Ματταρεὶ εἰς ἄνδρας.
+- **10:22 · 1sam-10-22 · uncertain.** The Ukrainian question gives a pronoun and a coming verb, without the separate here explicitly present in Hebrew and pinned Greek. It also gives home instead of among the equipment in the response. **10:24 · 1sam-10-24 · source-text.** Ukrainian's call is distinct from Greek ἔγνωσαν, acknowledged.
+- **10:27 · 1sam-10-27-nahash · source-text.** The Ukrainian closes with the silence expression and has no lengthy Nahash paragraph. Checked 4Q51 10a lines 6–9, including preserved names and acts with bracketed portions, and confirmed the shorter month phrase in the supralinear text and Swete 11:1. That separate phrase will be checked in the next chapter’s display row.

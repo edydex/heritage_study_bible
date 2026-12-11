@@ -1,0 +1,7 @@
+# UKRK-R 1 Samuel 16 · independent review
+
+I independently checked all 23 displayed verses and their 326 groups against the installed Hebrew and Ukrainian texts. Physical refs match `1Sam.16.1`–`1Sam.16.23`. The revised editor compiles with complete accounting and passes the installed-source checker.
+
+- At 16:4 I confirmed the independent witnesses for the seer title. Pinned Swete has ὁ βλέπων, and ETCBC 4Q52 f4 line 4 preserves ה ראה outside the brackets. Ukrainian gives only the arrival question without the title. At 16:5 the Ukrainian invitation remains an arrival for sacrifice, while pinned Swete expressly invites rejoicing with Samuel today. Both source-text decisions stand.
+- At 16:7 I confirmed that the explicit comparison with the divine subject occurs in pinned Swete's ὡς ἐμβλέψεται ἄνθρωπος, ὄψεται ὁ θεός. Ukrainian names the LORD in that first comparison and leaves the exact registered Hebrew and expanded target spans unlinked. The later human and divine looking statements retain their separate links. The first verdict remains follow-G. At 16:14 Ukrainian first calls the departing spirit God's, while the Hebrew explicitly says the LORD's, so the two forms are kept distinct.
+- At 16:21 I added the equivalent of to him to the affection span. Hebrew states Saul loved David as an active verb. Ukrainian recasts the same roles as David becoming dear to Saul, with Saul represented by that dative. At 16:23 the first evil description remains an added qualifier and the Hebrew hand idiom remains unexpressed.

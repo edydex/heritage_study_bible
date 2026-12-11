@@ -1,0 +1,7 @@
+# 1 Samuel 11 · first semantic pass
+
+Reviewed all 15 Ukrainian and Hebrew display rows, with matching physical 1Sam.11.1–15 references. The builder confirmed complete token accounting and passed all 15 rows.
+
+- At 11:1 Ukrainian begins by giving about one month. Pinned Swete main text (tlg0527.tlg011) has Καὶ ἐγενήθη ὡς μετὰ μῆνα. ETCBC 4Q51 10a line 9 has preserved supralinear ויהי כמו חדש. The registry’s 1sam-10-27-month spans the 10:27–11:1 boundary and points to the silence wording of physical 10:27. Ukrainian prints both the silence in 10:27 and the month here. The builder does not assign that cross-reference to either editor row, so retained the Ukrainian month phrase as an explicit, witnessed gap rather than moving the Hebrew silence anchor.
+- **11:8 · 1sam-11-8a/b · source-text.** Ukrainian prints three hundred thousand Israelites and thirty thousand men of Judah. Pinned Swete gives ἑξακοσίας χιλιάδας and ἑβδομήκοντα χιλιάδας. ETCBC 4Q51 10b_c line 4 clearly preserves שבעים אלף, seventy thousand. Both Ukrainian counts are individually linked to the Hebrew counts.
+- At 11:6 and 9 preserved each written anchor for its qere. At 11:11 kept the three groups, dawn watch and separate scattering result with their own clauses and distinguished the specific survivors from the later negative two together. The separate coronation and offering occurrences at Gilgal keep their local links.
