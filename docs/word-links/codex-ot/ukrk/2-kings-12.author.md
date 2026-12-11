@@ -1,0 +1,7 @@
+# 2 Kings 12 · first semantic pass
+
+Reviewed all 21 Ukrainian display verses against the corresponding installed Hebrew display rows. Actual physical references run from 2Kgs.12.2 through 2Kgs.12.22. Displayed 11:21 covers physical 2Kgs.12.1. The builder confirmed complete accounting and passed all 21 rows.
+
+- At 12:4–8 preserved the different contributions and kept “in turn” apart from the Hebrew’s known donor. At 12:8 the Hebrew’s second explicit negative describes not performing repair, where the Ukrainian describes the purposes of money no longer taken.
+- At 12:9 and 11 the right-hand, hands and appointed roles retain the installed written anchors. At 12:10 kept pouring out money apart from the Hebrew bagging action. The separate 2 Chronicles 24:11 parallel likewise mentions emptying the chest, unlike this Kings row. In 12:13 the two temple expressions stay on their own Hebrew anchors and the repeated vessel noun is represented once.
+- At 12:17–18 tracked Hazael and Jerusalem with their own words. The Ukrainian differently depicts his intention and abandoning the expedition. In 12:21 Ukrainian reads Jozachar where the installed Hebrew gives Jozabad. Pinned Swete Kings (tlg0527.tlg014, displayed 12:21) lacks an explicit first accomplice’s name. Kept the first name separate on each side and linked the patronymic and second accomplice independently. There are no registered variant entries in this chapter.
