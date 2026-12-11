@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT, Micah complete through both review passes. 105 installed verses in 7 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
 - UKRK OT, Joel complete through both review passes. 73 installed verses in 3 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
 
 - UKRK OT, Habakkuk complete through both review passes. 56 installed verses in 3 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
