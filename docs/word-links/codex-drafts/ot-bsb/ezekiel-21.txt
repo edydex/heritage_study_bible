@@ -1,0 +1,664 @@
+# Old Testament BSB review: Ezekiel 21
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 21:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: And the#0 word of the#1 LORD came to me, saying,
+g 0 = And + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 21:2
+HE: בֶּן־אָדָ֗ם שִׂ֤ים פָּנֶ֙יךָ֙ אֶל־יְר֣וּשָׁלִַ֔ם וְהַטֵּ֖ף אֶל־מִקְדָּשִׁ֑ים וְהִנָּבֵ֖א אֶל־אַדְמַ֥ת יִשְׂרָאֵֽל׃
+TOK: 0:בֶּן־ 1:אָדָ֗ם 2:שִׂ֤ים 3:פָּנֶ֙יךָ֙ 4:אֶל־ 5:יְר֣וּשָׁלִַ֔ם 6:וְהַטֵּ֖ף 7:אֶל־ 8:מִקְדָּשִׁ֑ים 9:וְהִנָּבֵ֖א 10:אֶל־ 11:אַדְמַ֥ת 12:יִשְׂרָאֵֽל׃
+EN: “Son of#0 man, set your face against#0 Jerusalem and preach against#1 the#0 sanctuaries. Prophesy against#2 the#1 land of#1 Israel
+g 0 = Son
+g 1 = of#0 man
+g 2 = set
+g 3 = your face
+g 4 = against#0
+g 5 = Jerusalem
+g 6 = and preach
+g 7 = against#1
+g 8 = the#0 sanctuaries
+g 9 = Prophesy
+g 10 = against#2
+g 11 = the#1 land
+g 12 = of#1 Israel
+
+@ 21:3
+HE: וְאָמַרְתָּ֞ לְאַדְמַ֣ת יִשְׂרָאֵ֗ל כֹּ֚ה אָמַ֣ר יְהוָ֔ה הִנְנִ֣י אֵלַ֔יִךְ וְהוֹצֵאתִ֥י חַרְבִּ֖י מִתַּעְרָ֑הּ וְהִכְרַתִּ֥י מִמֵּ֖ךְ צַדִּ֥יק וְרָשָֽׁע׃
+TOK: 0:וְאָמַרְתָּ֞ 1:לְאַדְמַ֣ת 2:יִשְׂרָאֵ֗ל 3:כֹּ֚ה 4:אָמַ֣ר 5:יְהוָ֔ה 6:הִנְנִ֣י 7:אֵלַ֔יִךְ 8:וְהוֹצֵאתִ֥י 9:חַרְבִּ֖י 10:מִתַּעְרָ֑הּ 11:וְהִכְרַתִּ֥י 12:מִמֵּ֖ךְ 13:צַדִּ֥יק 14:וְרָשָֽׁע׃
+EN: and#0 tell her that this is what the#0 LORD says: ‘I#0 am against you#0, and#1 I#1 will draw My sword from#0 its sheath and#2 cut off from#1 you#1 both the#1 righteous and#3 the#2 wicked.
+g 0 = and#0 tell
+g 4 = says
+g 5 = the#0 LORD
+g 8 = and#1 I will draw
+g 9 = My sword
+g 10 = from#0 its sheath
+g 11 = and#2 cut off
+g 12 = from#1 you
+g 14 = and#3 the wicked
+g 1 2 = her
+g 3 = this is what
+g 6 = I#0
+g 7 = against you
+g 13 = the#1 righteous
+t that = English complement marker supplied after tell.
+t am = English copula supplied in the presentative clause.
+t both = English adds the correlative marker.
+
+@ 21:4
+HE: יַ֛עַן אֲשֶׁר־הִכְרַ֥תִּי מִמֵּ֖ךְ צַדִּ֣יק וְרָשָׁ֑ע לָ֠כֵן תֵּצֵ֨א חַרְבִּ֧י מִתַּעְרָ֛הּ אֶל־כָּל־בָּשָׂ֖ר מִנֶּ֥גֶב צָפֽוֹן׃
+TOK: 0:יַ֛עַן 1:אֲשֶׁר־ 2:הִכְרַ֥תִּי 3:מִמֵּ֖ךְ 4:צַדִּ֣יק 5:וְרָשָׁ֑ע 6:לָ֠כֵן 7:תֵּצֵ֨א 8:חַרְבִּ֧י 9:מִתַּעְרָ֛הּ 10:אֶל־ 11:כָּל־ 12:בָּשָׂ֖ר 13:מִנֶּ֥גֶב 14:צָפֽוֹן׃
+EN: Because I will#0 cut off both the#0 righteous and the#1 wicked, My sword will#1 be unsheathed against everyone from south to north.
+g 0 = Because
+g 2 = I will cut off
+g 5 = and the wicked
+g 7 = will#1 be
+g 8 = My sword
+g 9 = unsheathed
+g 10 = against
+g 13 = from south
+g 14 = to north
+g 4 = the#0 righteous
+g 11 12 = everyone
+s 1 = The relative connector is absorbed into Because.
+s 3 = BSB leaves the place from which the righteous and wicked are removed implicit.
+s 6 = The transition is implicit once the sentence begins with Because.
+t both = English adds the correlative marker.
+
+@ 21:5
+HE: וְיָֽדְעוּ֙ כָּל־בָּשָׂ֔ר כִּ֚י אֲנִ֣י יְהוָ֔ה הוֹצֵ֥אתִי חַרְבִּ֖י מִתַּעְרָ֑הּ לֹ֥א תָשׁ֖וּב עֽוֹד׃
+TOK: 0:וְיָֽדְעוּ֙ 1:כָּל־ 2:בָּשָׂ֔ר 3:כִּ֚י 4:אֲנִ֣י 5:יְהוָ֔ה 6:הוֹצֵ֥אתִי 7:חַרְבִּ֖י 8:מִתַּעְרָ֑הּ 9:לֹ֥א 10:תָשׁ֖וּב 11:עֽוֹד׃
+EN: Then all flesh will know that I, the LORD, have taken My sword from its sheath, not to return it again.’
+g 0 = Then + will know
+g 1 = all
+g 2 = flesh
+g 3 = that
+g 4 = I
+g 5 = the LORD
+g 6 = have taken
+g 7 = My sword
+g 8 = from its sheath
+g 9 = not
+g 10 = to return it
+g 11 = again
+
+@ 21:6
+HE: וְאַתָּ֥ה בֶן־אָדָ֖ם הֵֽאָנַ֑ח בְּשִׁבְר֤וֹן מָתְנַ֙יִם֙ וּבִמְרִיר֔וּת תֵּֽאָנַ֖ח לְעֵינֵיהֶֽם׃
+TOK: 0:וְאַתָּ֥ה 1:בֶן־ 2:אָדָ֖ם 3:הֵֽאָנַ֑ח 4:בְּשִׁבְר֤וֹן 5:מָתְנַ֙יִם֙ 6:וּבִמְרִיר֔וּת 7:תֵּֽאָנַ֖ח 8:לְעֵינֵיהֶֽם׃
+EN: But you, son of man, groan! Groan before their eyes with a broken heart and bitter grief.
+g 0 = But you
+g 1 = son
+g 2 = of man
+g 3 = groan
+g 4 = with a broken
+g 5 = heart
+g 6 = and bitter grief
+g 7 = Groan
+g 8 = before their eyes
+
+@ 21:7
+HE: וְהָיָה֙ כִּֽי־יֹאמְר֣וּ אֵלֶ֔יךָ עַל־מָ֖ה אַתָּ֣ה נֶאֱנָ֑ח וְאָמַרְתָּ֡ אֶל־שְׁמוּעָ֣ה כִֽי־בָאָ֡ה וְנָמֵ֣ס כָּל־לֵב֩ וְרָפ֨וּ כָל־יָדַ֜יִם וְכִהֲתָ֣ה כָל־ר֗וּחַ וְכָל־בִּרְכַּ֙יִם֙ תֵּלַ֣כְנָה מַּ֔יִם הִנֵּ֤ה בָאָה֙ וְנִֽהְיָ֔תָה נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:וְהָיָה֙ 1:כִּֽי־ 2:יֹאמְר֣וּ 3:אֵלֶ֔יךָ 4:עַל־ 5:מָ֖ה 6:אַתָּ֣ה 7:נֶאֱנָ֑ח 8:וְאָמַרְתָּ֡ 9:אֶל־ 10:שְׁמוּעָ֣ה 11:כִֽי־ 12:בָאָ֡ה 13:וְנָמֵ֣ס 14:כָּל־ 15:לֵב֩ 16:וְרָפ֨וּ 17:כָל־ 18:יָדַ֜יִם 19:וְכִהֲתָ֣ה 20:כָל־ 21:ר֗וּחַ 22:וְכָל־ 23:בִּרְכַּ֙יִם֙ 24:תֵּלַ֣כְנָה 25:מַּ֔יִם 26:הִנֵּ֤ה 27:בָאָה֙ 28:וְנִֽהְיָ֔תָה 29:נְאֻ֖ם 30:אֲדֹנָ֥י 31:יְהוִֽה׃
+EN: And when they ask, ‘Why are#0 you#0 groaning?’ you#1 are#1 to#0 say, ‘Because of the#0 news that is#0 coming#0. Every#0 heart will#0 melt, and#0 every#0 hand will#1 go limp. Every#1 spirit will#2 faint, and#1 every#1 knee will#3 turn to#1 water.’ Yes, it#0 is#1 coming#1 and#2 it#1 will#4 surely happen, declares the#1 Lord GOD.”
+g 0 = And
+g 1 = when
+g 2 = they ask
+g 8 = you#1 are to say
+g 9 = Because of
+g 10 = the#0 news
+g 11 = that
+g 12 = is#0 coming
+g 13 = will#0 melt
+g 14 = Every#0
+g 15 = heart
+g 16 = and#0 + will#1 go limp
+g 17 = every#0
+g 18 = hand
+g 19 = will#2 faint
+g 20 = Every#1
+g 21 = spirit
+g 22 = and#1 every
+g 23 = knee
+g 24 = will#3 turn to
+g 25 = water
+g 26 = Yes
+g 27 = it#0 is coming
+g 29 = declares
+g 30 = the#1 Lord
+g 31 = GOD
+g 4 5 = Why
+g 6 = you#0
+g 7 = are#0 + groaning
+g 28 = and#2 it will + happen
+s 3 = The person questioned is implicit after English ask.
+t surely = BSB makes the certainty of the outcome explicit.
+
+@ 21:8
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Again the#0 word of the#1 LORD came to me, saying,
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+g 0 = Again + came
+g 1 = the#0 word
+
+@ 21:9
+HE: בֶּן־אָדָ֕ם הִנָּבֵא֙ וְאָ֣מַרְתָּ֔ כֹּ֖ה אָמַ֣ר אֲדֹנָ֑י אֱמֹ֕ר חֶ֥רֶב חֶ֛רֶב הוּחַ֖דָּה וְגַם־מְרוּטָֽה׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:הִנָּבֵא֙ 3:וְאָ֣מַרְתָּ֔ 4:כֹּ֖ה 5:אָמַ֣ר 6:אֲדֹנָ֑י 7:אֱמֹ֕ר 8:חֶ֥רֶב 9:חֶ֛רֶב 10:הוּחַ֖דָּה 11:וְגַם־ 12:מְרוּטָֽה׃
+EN: “Son of man, prophesy and#0 tell them that this is what the Lord says:  ‘A sword#0, a sword#1, sharpened and#1 polished—
+g 0 = Son
+g 1 = of man
+g 2 = prophesy
+g 6 = the Lord
+g 8 = A sword
+g 9 = a sword
+g 10 = sharpened
+g 11 = and#1
+g 12 = polished
+g 3 = and#0 tell
+g 4 = this is what
+g 5 = says
+s 7 = BSB expresses the second instruction to say within the initial act of telling.
+t them that = English supplies the addressed group and complement marker.
+
+@ 21:10
+HE: לְמַ֨עַן טְבֹ֤חַ טֶ֙בַח֙ הוּחַ֔דָּה לְמַעַן־הֱיֵה־לָ֥הּ בָּ֖רָק מֹרָ֑טָּה א֣וֹ נָשִׂ֔ישׂ שֵׁ֥בֶט בְּנִ֖י מֹאֶ֥סֶת כָּל־עֵֽץ׃
+TOK: 0:לְמַ֨עַן 1:טְבֹ֤חַ 2:טֶ֙בַח֙ 3:הוּחַ֔דָּה 4:לְמַעַן־ 5:הֱיֵה־ 6:לָ֥הּ 7:בָּ֖רָק 8:מֹרָ֑טָּה 9:א֣וֹ 10:נָשִׂ֔ישׂ 11:שֵׁ֥בֶט 12:בְּנִ֖י 13:מֹאֶ֥סֶת 14:כָּל־ 15:עֵֽץ׃
+EN: it is sharpened for the#0 slaughter, polished to flash like lightning! Should we rejoice in the#1 scepter of My son? The sword despises every such stick.
+g 0 = for
+g 3 = it is sharpened
+g 8 = polished
+g 12 = of My son
+g 14 = every
+g 1 2 = the#0 slaughter
+g 4 = to
+g 7 = flash like lightning
+g 10 = Should we rejoice in
+g 11 = the#1 scepter
+g 13 = despises
+g 15 = stick
+s 5 6 = The idea of having lightning is implicit in flashing like lightning.
+s 9 = The opening alternative marker is implicit in the English question.
+t The sword = BSB supplies the subject implied by the feminine despises.
+t such = BSB specifies the kind of stick.
+
+@ 21:11
+HE: וַיִּתֵּ֥ן אֹתָ֛הּ לְמָרְטָ֖ה לִתְפֹּ֣שׂ בַּכָּ֑ף הִֽיא־הוּחַ֤דָּה חֶ֙רֶב֙ וְהִ֣יא מֹרָ֔טָּה לָתֵ֥ת אוֹתָ֖הּ בְּיַד־הוֹרֵֽג׃
+TOK: 0:וַיִּתֵּ֥ן 1:אֹתָ֛הּ 2:לְמָרְטָ֖ה 3:לִתְפֹּ֣שׂ 4:בַּכָּ֑ף 5:הִֽיא־ 6:הוּחַ֤דָּה 7:חֶ֙רֶב֙ 8:וְהִ֣יא 9:מֹרָ֔טָּה 10:לָתֵ֥ת 11:אוֹתָ֖הּ 12:בְּיַד־ 13:הוֹרֵֽג׃
+EN: The sword is#0 appointed to#0 be#0 polished#0, to#1 be#1 grasped in#0 the#0 hand#0. It is#1 sharpened and polished#1, to#2 be#2 placed in#1 the#1 hand#1 of the#2 slayer.
+g 0 = is#0 appointed
+g 2 = to#0 be polished
+g 3 = to#1 be grasped
+g 4 = in#0 the hand
+g 5 = It
+g 6 = is#1 sharpened
+g 7 = The sword
+g 8 = and
+g 9 = polished#1
+g 10 = to#2 be placed
+g 12 = in#1 the hand
+g 13 = of the slayer
+s 1 = The first pronoun referring to the sword is implicit in the subject naming it.
+s 11 = The object of placing is implicit in the later English passive.
+
+@ 21:12
+HE: זְעַ֤ק וְהֵילֵל֙ בֶּן־אָדָ֔ם כִּי־הִיא֙ הָיתָ֣ה בְעַמִּ֔י הִ֖יא בְּכָל־נְשִׂיאֵ֣י יִשְׂרָאֵ֑ל מְגוּרֵ֤י אֶל־חֶ֙רֶב֙ הָי֣וּ אֶת־עַמִּ֔י לָכֵ֖ן סְפֹ֥ק אֶל־יָרֵֽךְ׃
+TOK: 0:זְעַ֤ק 1:וְהֵילֵל֙ 2:בֶּן־ 3:אָדָ֔ם 4:כִּי־ 5:הִיא֙ 6:הָיתָ֣ה 7:בְעַמִּ֔י 8:הִ֖יא 9:בְּכָל־ 10:נְשִׂיאֵ֣י 11:יִשְׂרָאֵ֑ל 12:מְגוּרֵ֤י 13:אֶל־ 14:חֶ֙רֶב֙ 15:הָי֣וּ 16:אֶת־ 17:עַמִּ֔י 18:לָכֵ֖ן 19:סְפֹ֥ק 20:אֶל־ 21:יָרֵֽךְ׃
+EN: Cry out and wail, O son of#0 man, for the#0 sword#0 is#0 wielded against#0 My#0 people#0; it is#1 against#1 all the#1 princes of#1 Israel! They are tossed to the#2 sword#1 with My#1 people#1; therefore strike your thigh.
+g 0 = Cry out
+g 1 = and wail
+g 3 = of#0 man
+g 4 = for
+g 5 = the#0 sword
+g 7 = against#0 My people
+g 8 = it
+g 9 = against#1 all
+g 10 = the#1 princes
+g 11 = of#1 Israel
+g 12 = tossed
+g 13 = to
+g 14 = the#2 sword
+g 15 = They are
+g 16 = with
+g 17 = My#1 people
+g 18 = therefore
+g 19 = strike
+g 2 = son
+g 6 = is#0
+g 21 = thigh
+s 20 = The target preposition is implicit after English strike.
+t O = English vocative marker without a separate Hebrew form.
+t wielded = English supplies the action of the sword pointed against the people.
+t is#1 = English copula supplied in the second identification.
+t your = Hebrew thigh has no expressed possessor here.
+
+@ 21:13
+HE: כִּ֣י בֹ֔חַן וּמָ֕ה אִם־גַּם־שֵׁ֥בֶט מֹאֶ֖סֶת לֹ֣א יִֽהְיֶ֑ה נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:כִּ֣י 1:בֹ֔חַן 2:וּמָ֕ה 3:אִם־ 4:גַּם־ 5:שֵׁ֥בֶט 6:מֹאֶ֖סֶת 7:לֹ֣א 8:יִֽהְיֶ֑ה 9:נְאֻ֖ם 10:אֲדֹנָ֥י 11:יְהוִֽה׃
+EN: Surely testing will come! And what if even the#0 scepter, which the#1 sword despises, does not continue?’ declares the#2 Lord GOD.
+g 0 = Surely
+g 2 = And what
+g 3 = if
+g 4 = even
+g 5 = the#0 scepter
+g 6 = despises
+g 9 = declares
+g 10 = the#2 Lord
+g 11 = GOD
+g 1 = testing
+g 7 = not
+g 8 = does + continue
+t will come = English makes the testing phrase into a finite prediction.
+t which the sword = English supplies the subject and relative marker of despises.
+
+@ 21:14
+HE: וְאַתָּ֣ה בֶן־אָדָ֔ם הִנָּבֵ֕א וְהַ֖ךְ כַּ֣ף אֶל־כָּ֑ף וְתִכָּפֵ֞ל חֶ֤רֶב שְׁלִישִׁ֙תָה֙ חֶ֣רֶב חֲלָלִ֔ים הִ֗יא חֶ֚רֶב חָלָ֣ל הַגָּד֔וֹל הַחֹדֶ֖רֶת לָהֶֽם׃
+TOK: 0:וְאַתָּ֣ה 1:בֶן־ 2:אָדָ֔ם 3:הִנָּבֵ֕א 4:וְהַ֖ךְ 5:כַּ֣ף 6:אֶל־ 7:כָּ֑ף 8:וְתִכָּפֵ֞ל 9:חֶ֤רֶב 10:שְׁלִישִׁ֙תָה֙ 11:חֶ֣רֶב 12:חֲלָלִ֔ים 13:הִ֗יא 14:חֶ֚רֶב 15:חָלָ֣ל 16:הַגָּד֔וֹל 17:הַחֹדֶ֖רֶת 18:לָהֶֽם׃
+EN: ‘So then, son of#0 man, prophesy and strike#0 your hands together. Let the sword#0 strike#1 two times, even three. It is a#0 sword#1 that slays, a#1 sword#2 of#1 great slaughter closing in on every side!
+g 0 = So then
+g 1 = son
+g 2 = of#0 man
+g 3 = prophesy
+g 4 = and strike
+g 8 = Let + strike#1 two times
+g 9 = the sword
+g 10 = even three
+g 11 = a#0 sword
+g 12 = slays
+g 13 = It
+g 14 = a#1 sword
+g 15 = slaughter
+g 5 = hands
+g 6 = together
+g 16 = great
+g 17 = closing in
+g 18 = on
+t every side = English describes the encirclement explicitly.
+s 7 = BSB combines the two palms in the plural hands on the first occurrence.
+t your = Neither of the two Hebrew palm nouns has a possessive suffix.
+t of#1 = English genitive marker for the added noun construction sword of slaughter.
+t is = English copula supplied in the identification.
+t that = English relative marker supplied in the slaying clause.
+
+@ 21:15
+HE: לְמַ֣עַן׀ לָמ֣וּג לֵ֗ב וְהַרְבֵּה֙ הַמִּכְשֹׁלִ֔ים עַ֚ל כָּל־שַׁ֣עֲרֵיהֶ֔ם נָתַ֖תִּי אִבְחַת־חָ֑רֶב אָ֛ח עֲשׂוּיָ֥ה לְבָרָ֖ק מְעֻטָּ֥ה לְטָֽבַח׃
+TOK: 0:לְמַ֣עַן׀ 1:לָמ֣וּג 2:לֵ֗ב 3:וְהַרְבֵּה֙ 4:הַמִּכְשֹׁלִ֔ים 5:עַ֚ל 6:כָּל־ 7:שַׁ֣עֲרֵיהֶ֔ם 8:נָתַ֖תִּי 9:אִבְחַת־ 10:חָ֑רֶב 11:אָ֛ח 12:עֲשׂוּיָ֥ה 13:לְבָרָ֖ק 14:מְעֻטָּ֥ה 15:לְטָֽבַח׃
+EN: So that their#0 hearts may#0 melt and many may#1 stumble, I have appointed at all their#1 gates a sword for#0 slaughter#0. Yes, it#0 is#0 ready to flash like lightning; it#1 is#1 drawn for#1 slaughter#1.
+g 0 = So that
+g 1 = may#0 melt
+g 3 = and many
+g 4 = may#1 stumble
+g 5 = at
+g 6 = all
+g 7 = their#1 gates
+g 8 = I have appointed
+g 9 = for#0 slaughter
+g 10 = a sword
+g 11 = Yes
+g 12 = it#0 is ready
+g 13 = to flash like lightning
+g 14 = drawn
+g 15 = for#1 slaughter
+g 2 = hearts
+t their#0 = Hebrew heart has no overt possessor here.
+t it#1 is = English subject and auxiliary supplied for the second passive participle.
+
+@ 21:16
+HE: הִתְאַחֲדִ֥י הֵימִ֖נִי הָשִׂ֣ימִי הַשְׂמִ֑ילִי אָ֖נָה פָּנַ֥יִךְ מֻעָדֽוֹת׃
+TOK: 0:הִתְאַחֲדִ֥י 1:הֵימִ֖נִי 2:הָשִׂ֣ימִי 3:הַשְׂמִ֑ילִי 4:אָ֖נָה 5:פָּנַ֥יִךְ 6:מֻעָדֽוֹת׃
+EN: Slash to#0 the#0 right; set your#0 blade#0 to#1 the#1 left— wherever your#1 blade#1 is directed.
+g 0 = Slash
+g 1 = to#0 the right
+g 3 = to#1 the left
+g 4 = wherever
+g 5 = your#1 blade
+g 6 = is directed
+g 2 = set
+t your#0 blade = English supplies the initially implied object being aimed.
+
+@ 21:17
+HE: וְגַם־אֲנִ֗י אַכֶּ֤ה כַפִּי֙ אֶל־כַּפִּ֔י וַהֲנִחֹתִ֖י חֲמָתִ֑י אֲנִ֥י יְהוָ֖ה דִּבַּֽרְתִּי׃
+TOK: 0:וְגַם־ 1:אֲנִ֗י 2:אַכֶּ֤ה 3:כַפִּי֙ 4:אֶל־ 5:כַּפִּ֔י 6:וַהֲנִחֹתִ֖י 7:חֲמָתִ֑י 8:אֲנִ֥י 9:יְהוָ֖ה 10:דִּבַּֽרְתִּי׃
+EN: I#0 too will#0 strike My#0 hands together, and I#1 will#1 satisfy My#1 wrath.’ I#2, the LORD, have spoken.”
+g 0 = too
+g 1 = I#0
+g 2 = will#0 strike
+g 6 = and I will satisfy
+g 7 = My#1 wrath
+g 8 = I#2
+g 9 = the LORD
+g 10 = have spoken
+g 3 = My#0 hands
+g 4 = together
+s 5 = BSB combines the second palm in the plural on the first occurrence.
+
+@ 21:18
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to me, saying,
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 21:19
+HE: וְאַתָּ֨ה בֶן־אָדָ֜ם שִׂים־לְךָ֣׀ שְׁנַ֣יִם דְּרָכִ֗ים לָבוֹא֙ חֶ֣רֶב מֶֽלֶךְ־בָּבֶ֔ל מֵאֶ֥רֶץ אֶחָ֖ד יֵצְא֣וּ שְׁנֵיהֶ֑ם וְיָ֣ד בָּרֵ֔א בְּרֹ֥אשׁ דֶּֽרֶךְ־עִ֖יר בָּרֵֽא׃
+TOK: 0:וְאַתָּ֨ה 1:בֶן־ 2:אָדָ֜ם 3:שִׂים־ 4:לְךָ֣׀ 5:שְׁנַ֣יִם 6:דְּרָכִ֗ים 7:לָבוֹא֙ 8:חֶ֣רֶב 9:מֶֽלֶךְ־ 10:בָּבֶ֔ל 11:מֵאֶ֥רֶץ 12:אֶחָ֖ד 13:יֵצְא֣וּ 14:שְׁנֵיהֶ֑ם 15:וְיָ֣ד 16:בָּרֵ֔א 17:בְּרֹ֥אשׁ 18:דֶּֽרֶךְ־ 19:עִ֖יר 20:בָּרֵֽא׃
+EN: “Now you, son of#0 man, mark out two roads for the#0 sword of#1 the#1 king of#2 Babylon to#0 take, both starting from the#2 same land. And make a signpost where the#3 road branches off to#1 each city.
+g 0 = Now you
+g 1 = son
+g 2 = of#0 man
+g 3 = mark out
+g 5 = two
+g 6 = roads
+g 7 = to#0 take
+g 8 = for the sword
+g 9 = of#1 the king
+g 10 = of#2 Babylon
+g 11 = from + land
+g 12 = the#2 same
+g 13 = starting
+g 14 = both
+g 15 = And + a signpost
+g 16 = make
+g 17 = where + branches off
+g 18 = the#3 road
+g 19 = to#1 + city
+s 4 = The reflexive beneficiary is implicit in the command.
+s 20 = The two commands to make the signpost are expressed once in English.
+t each = English makes the distributive application to cities explicit.
+
+@ 21:20
+HE: דֶּ֣רֶךְ תָּשִׂ֔ים לָב֣וֹא חֶ֔רֶב אֵ֖ת רַבַּ֣ת בְּנֵֽי־עַמּ֑וֹן וְאֶת־יְהוּדָ֥ה בִירוּשָׁלִַ֖ם בְּצוּרָֽה׃
+TOK: 0:דֶּ֣רֶךְ 1:תָּשִׂ֔ים 2:לָב֣וֹא 3:חֶ֔רֶב 4:אֵ֖ת 5:רַבַּ֣ת 6:בְּנֵֽי־ 7:עַמּ֑וֹן 8:וְאֶת־ 9:יְהוּדָ֥ה 10:בִירוּשָׁלִַ֖ם 11:בְּצוּרָֽה׃
+EN: Mark out one road for the#0 sword to come against#0 Rabbah of the#1 Ammonites, and another against#1 Judah into fortified Jerusalem.
+g 1 = Mark out
+g 3 = for the sword
+g 10 = into + Jerusalem
+g 11 = fortified
+g 0 = road
+g 2 = to come against + against#1
+g 5 = Rabbah
+g 6 7 = of the Ammonites
+g 8 = and
+g 9 = Judah
+s 4 = Direct-object marker without a separate English word.
+t one = English explicitly distinguishes the first road.
+t another = English supplies the counterpart to one road.
+
+@ 21:21
+HE: כִּֽי־עָמַ֨ד מֶלֶךְ־בָּבֶ֜ל אֶל־אֵ֣ם הַדֶּ֗רֶךְ בְּרֹ֛אשׁ שְׁנֵ֥י הַדְּרָכִ֖ים לִקְסָם־קָ֑סֶם קִלְקַ֤ל בַּֽחִצִּים֙ שָׁאַ֣ל בַּתְּרָפִ֔ים רָאָ֖ה בַּכָּבֵֽד׃
+TOK: 0:כִּֽי־ 1:עָמַ֨ד 2:מֶלֶךְ־ 3:בָּבֶ֜ל 4:אֶל־ 5:אֵ֣ם 6:הַדֶּ֗רֶךְ 7:בְּרֹ֛אשׁ 8:שְׁנֵ֥י 9:הַדְּרָכִ֖ים 10:לִקְסָם־ 11:קָ֑סֶם 12:קִלְקַ֤ל 13:בַּֽחִצִּים֙ 14:שָׁאַ֣ל 15:בַּתְּרָפִ֔ים 16:רָאָ֖ה 17:בַּכָּבֵֽד׃
+EN: For the#0 king of#0 Babylon stands at#0 the#1 fork in the#2 road, at#1 the#3 junction of#1 the#4 two roads, to seek an omen: He shakes the#5 arrows, he#0 consults the#6 idols, he#1 examines the#7 liver.
+g 0 = For
+g 1 = stands
+g 2 = the#0 king
+g 3 = of#0 Babylon
+g 4 = at#0
+g 5 = the#1 fork
+g 6 = in the road
+g 7 = at#1 the junction
+g 8 = of#1 the two
+g 9 = roads
+g 10 = to seek
+g 11 = an omen
+g 12 = He shakes
+g 13 = the#5 arrows
+g 14 = he#0 consults
+g 15 = the#6 idols
+g 16 = he#1 examines
+g 17 = the#7 liver
+
+@ 21:22
+HE: בִּֽימִינ֞וֹ הָיָ֣ה׀ הַקֶּ֣סֶם יְרוּשָׁלִַ֗ם לָשׂ֤וּם כָּרִים֙ לִפְתֹּ֤חַ פֶּה֙ בְּרֶ֔צַח לְהָרִ֥ים ק֖וֹל בִּתְרוּעָ֑ה לָשׂ֤וּם כָּרִים֙ עַל־שְׁעָרִ֔ים לִשְׁפֹּ֥ךְ סֹלְלָ֖ה לִבְנ֥וֹת דָּיֵֽק׃
+TOK: 0:בִּֽימִינ֞וֹ 1:הָיָ֣ה׀ 2:הַקֶּ֣סֶם 3:יְרוּשָׁלִַ֗ם 4:לָשׂ֤וּם 5:כָּרִים֙ 6:לִפְתֹּ֤חַ 7:פֶּה֙ 8:בְּרֶ֔צַח 9:לְהָרִ֥ים 10:ק֖וֹל 11:בִּתְרוּעָ֑ה 12:לָשׂ֤וּם 13:כָּרִים֙ 14:עַל־ 15:שְׁעָרִ֔ים 16:לִשְׁפֹּ֥ךְ 17:סֹלְלָ֖ה 18:לִבְנ֥וֹת 19:דָּיֵֽק׃
+EN: In his right hand appears the#0 portent for#0 Jerusalem, where he is to#0 set up battering#0 rams#0, to#1 call for#1 the#1 slaughter, to#2 lift a#0 battle cry, to#3 direct the#2 battering#1 rams#1 against the#3 gates, to#4 build a#1 ramp, and to#5 erect a#2 siege wall.
+g 0 = In his right hand
+g 1 = appears
+g 2 = the#0 portent
+g 3 = for#0 Jerusalem
+g 5 = battering#0 rams
+g 8 = the#1 slaughter
+g 9 = to#2 lift
+g 12 = to#3 direct
+g 13 = the#2 battering rams
+g 14 = against
+g 15 = the#3 gates
+g 16 = to#4 build
+g 17 = a#1 ramp
+g 19 = a#2 siege wall
+g 4 = to#0 set up
+g 6 7 = to#1 call for
+g 10 = a#0 + cry
+g 11 = battle
+g 18 = to#5 erect
+t where he is = English makes the first purpose clause a relative clause.
+t and = English adds the final conjunction of the siege actions.
+
+@ 21:23
+HE: וְהָיָ֨ה לָהֶ֤ם כקסום־שָׁוְא֙ בְּעֵ֣ינֵיהֶ֔ם שְׁבֻעֵ֥י שְׁבֻע֖וֹת לָהֶ֑ם וְהֽוּא־מַזְכִּ֥יר עָוֺ֖ן לְהִתָּפֵֽשׂ׃
+TOK: 0:וְהָיָ֨ה 1:לָהֶ֤ם 2:כקסום־ 3:שָׁוְא֙ 4:בְּעֵ֣ינֵיהֶ֔ם 5:שְׁבֻעֵ֥י 6:שְׁבֻע֖וֹת 7:לָהֶ֑ם 8:וְהֽוּא־ 9:מַזְכִּ֥יר 10:עָוֺ֖ן 11:לְהִתָּפֵֽשׂ׃
+EN: It will#0 seem like a false omen to#0 the eyes of those who have sworn allegiance to#1 him, but it will#1 draw attention to#2 their guilt and take them captive.
+g 0 = It will seem
+g 4 = to#0 the eyes
+g 5 = of those who have sworn
+g 6 = allegiance
+g 7 = to#1 him
+g 8 = but it
+g 11 = and take them captive
+g 2 = like a + omen
+g 3 = false
+g 9 = will#1 draw attention to
+g 10 = guilt
+s 1 = The dative before omen is implicit in the later reference to the same observers' eyes.
+t their = English supplies an overt possessor for guilt.
+
+@ 21:24
+HE: לָכֵ֗ן כֹּֽה־אָמַר֮ אֲדֹנָ֣י יְהוִה֒ יַ֗עַן הַזְכַּרְכֶם֙ עֲוֺ֣נְכֶ֔ם בְּהִגָּל֣וֹת פִּשְׁעֵיכֶ֗ם לְהֵֽרָאוֹת֙ חַטֹּ֣אותֵיכֶ֔ם בְּכֹ֖ל עֲלִילֽוֹתֵיכֶ֑ם יַ֚עַן הִזָּ֣כֶרְכֶ֔ם בַּכַּ֖ף תִּתָּפֵֽשׂוּ׃
+TOK: 0:לָכֵ֗ן 1:כֹּֽה־ 2:אָמַר֮ 3:אֲדֹנָ֣י 4:יְהוִה֒ 5:יַ֗עַן 6:הַזְכַּרְכֶם֙ 7:עֲוֺ֣נְכֶ֔ם 8:בְּהִגָּל֣וֹת 9:פִּשְׁעֵיכֶ֗ם 10:לְהֵֽרָאוֹת֙ 11:חַטֹּ֣אותֵיכֶ֔ם 12:בְּכֹ֖ל 13:עֲלִילֽוֹתֵיכֶ֑ם 14:יַ֚עַן 15:הִזָּ֣כֶרְכֶ֔ם 16:בַּכַּ֖ף 17:תִּתָּפֵֽשׂוּ׃
+EN: Therefore this is what the Lord GOD says: ‘Because you#0 have#0 drawn attention to#0 your#0 guilt, exposing your#1 transgressions, so that your#2 sins are revealed in#0 all your#3 deeds—because you#1 have#1 come to#1 remembrance—you#2 shall be taken in#1 hand.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the Lord
+g 4 = GOD
+g 5 = Because
+g 8 = exposing
+g 9 = your#1 transgressions
+g 12 = in#0 all
+g 13 = your#3 deeds
+g 14 = because
+g 15 = you#1 have come to remembrance
+g 16 = in#1 hand
+g 17 = you#2 shall be taken
+g 6 = you#0 have drawn attention to
+g 7 = your#0 guilt
+g 10 = so that + are revealed
+g 11 = your#2 sins
+
+@ 21:25
+HE: וְאַתָּה֙ חָלָ֣ל רָשָׁ֔ע נְשִׂ֖יא יִשְׂרָאֵ֑ל אֲשֶׁר־בָּ֣א יוֹמ֔וֹ בְּעֵ֖ת עֲוֺ֥ן קֵֽץ׃
+TOK: 0:וְאַתָּה֙ 1:חָלָ֣ל 2:רָשָׁ֔ע 3:נְשִׂ֖יא 4:יִשְׂרָאֵ֑ל 5:אֲשֶׁר־ 6:בָּ֣א 7:יוֹמ֔וֹ 8:בְּעֵ֖ת 9:עֲוֺ֥ן 10:קֵֽץ׃
+EN: And you, O profane and wicked prince of Israel, the day has come for your final punishment.’
+g 0 = And you
+g 3 = prince
+g 4 = of Israel
+g 6 = has come
+g 1 = profane
+g 2 = wicked
+g 7 = the day + your
+g 8 = for
+g 9 = punishment
+g 10 = final
+s 5 = BSB makes the relative clause into a direct statement.
+t O = English vocative marker without a separate Hebrew form.
+t and = English supplies a coordinator between the two adjectives.
+
+@ 21:26
+HE: כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה הָסִיר֙ הַמִּצְנֶ֔פֶת וְהָרִ֖ים הָֽעֲטָרָ֑ה זֹ֣את לֹא־זֹ֔את הַשָּׁפָ֣לָה הַגְבֵּ֔הַ וְהַגָּבֹ֖הַ הַשְׁפִּֽיל׃
+TOK: 0:כֹּ֤ה 1:אָמַר֙ 2:אֲדֹנָ֣י 3:יְהוִ֔ה 4:הָסִיר֙ 5:הַמִּצְנֶ֔פֶת 6:וְהָרִ֖ים 7:הָֽעֲטָרָ֑ה 8:זֹ֣את 9:לֹא־ 10:זֹ֔את 11:הַשָּׁפָ֣לָה 12:הַגְבֵּ֔הַ 13:וְהַגָּבֹ֖הַ 14:הַשְׁפִּֽיל׃
+EN: This is what the#0 Lord GOD says:  ‘Remove the#1 turban, and#0 take off the#2 crown. Things will not remain as they are: Exalt the#3 lowly and#1 bring low the#4 exalted.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = Remove
+g 5 = the#1 turban
+g 6 = and#0 take off
+g 7 = the#2 crown
+g 8 = Things
+g 11 = the#3 lowly
+g 12 = Exalt
+g 9 = not
+g 10 = as they are
+g 13 = and#1 + the#4 exalted
+g 14 = bring low
+t will = English supplies an auxiliary in the paired demonstrative clause.
+t remain = English supplies the verbal idea of continuing in the present state.
+
+@ 21:27
+HE: עַוָּ֥ה עַוָּ֖ה עַוָּ֣ה אֲשִׂימֶ֑נָּה גַּם־זֹאת֙ לֹ֣א הָיָ֔ה עַד־בֹּ֛א אֲשֶׁר־ל֥וֹ הַמִּשְׁפָּ֖ט וּנְתַתִּֽיו׃
+TOK: 0:עַוָּ֥ה 1:עַוָּ֖ה 2:עַוָּ֣ה 3:אֲשִׂימֶ֑נָּה 4:גַּם־ 5:זֹאת֙ 6:לֹ֣א 7:הָיָ֔ה 8:עַד־ 9:בֹּ֛א 10:אֲשֶׁר־ 11:ל֥וֹ 12:הַמִּשְׁפָּ֖ט 13:וּנְתַתִּֽיו׃
+EN: A ruin#0, a#0 ruin#1, I#0 will#0 make it#0 a#1 ruin#2! And it#1 will#1 not be restored until the#0 arrival of#0 Him to#0 whom#0 it#2 belongs, to#1 whom#1 I#1 have assigned the#1 right of#1 judgment.’
+g 0 = A ruin
+g 1 = a#0 ruin
+g 2 = a#1 ruin
+g 3 = I#0 will make it
+g 4 = And
+g 5 = it#1
+g 8 = until
+g 9 = the#0 arrival
+g 12 = the#1 right of judgment
+g 13 = to#1 whom I have assigned
+g 6 = not
+g 7 = will#1 + be
+g 10 = of#0 Him + whom#0
+g 11 = to#0 + it#2 belongs
+t restored = English expresses what is denied by the Hebrew's bare verb of being.
+
+@ 21:28
+HE: וְאַתָּ֣ה בֶן־אָדָ֗ם הִנָּבֵ֤א וְאָֽמַרְתָּ֙ כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהֹוִ֔ה אֶל־בְּנֵ֥י עַמּ֖וֹן וְאֶל־חֶרְפָּתָ֑ם וְאָמַרְתָּ֗ חֶ֣רֶב חֶ֤רֶב פְּתוּחָה֙ לְטֶ֣בַח מְרוּטָ֔ה לְהָכִ֖יל לְמַ֥עַן בָּרָֽק׃
+TOK: 0:וְאַתָּ֣ה 1:בֶן־ 2:אָדָ֗ם 3:הִנָּבֵ֤א 4:וְאָֽמַרְתָּ֙ 5:כֹּ֤ה 6:אָמַר֙ 7:אֲדֹנָ֣י 8:יְהֹוִ֔ה 9:אֶל־ 10:בְּנֵ֥י 11:עַמּ֖וֹן 12:וְאֶל־ 13:חֶרְפָּתָ֑ם 14:וְאָמַרְתָּ֗ 15:חֶ֣רֶב 16:חֶ֤רֶב 17:פְּתוּחָה֙ 18:לְטֶ֣בַח 19:מְרוּטָ֔ה 20:לְהָכִ֖יל 21:לְמַ֥עַן 22:בָּרָֽק׃
+EN: Now prophesy, son of man, and#0 declare that this is#0 what the#0 Lord GOD says concerning the#1 Ammonites and#1 their contempt:  ‘A#0 sword#0! A#1 sword#1 is#1 drawn for slaughter, polished to#0 consume, to#1 flash like lightning—
+g 0 = Now
+g 1 = son
+g 2 = of man
+g 3 = prophesy
+g 4 = and#0 declare
+g 6 = says
+g 7 = the#0 Lord
+g 8 = GOD
+g 9 = concerning
+g 12 = and#1
+g 13 = their contempt
+g 15 = A#0 sword
+g 16 = A#1 sword
+g 17 = is#1 drawn
+g 18 = for slaughter
+g 19 = polished
+g 20 = to#0 consume
+g 21 = to#1
+g 22 = flash like lightning
+g 5 = this is what
+g 10 11 = the#1 Ammonites
+s 14 = BSB expresses the second instruction to say within the earlier declaration.
+t that = English complement marker supplied after declare.
+
+@ 21:29
+HE: בַּחֲז֥וֹת לָךְ֙ שָׁ֔וְא בִּקְסָם־לָ֖ךְ כָּזָ֑ב לָתֵ֣ת אוֹתָ֗ךְ אֶֽל־צַוְּארֵי֙ חַֽלְלֵ֣י רְשָׁעִ֔ים אֲשֶׁר־בָּ֣א יוֹמָ֔ם בְּעֵ֖ת עֲוֺ֥ן קֵֽץ׃
+TOK: 0:בַּחֲז֥וֹת 1:לָךְ֙ 2:שָׁ֔וְא 3:בִּקְסָם־ 4:לָ֖ךְ 5:כָּזָ֑ב 6:לָתֵ֣ת 7:אוֹתָ֗ךְ 8:אֶֽל־ 9:צַוְּארֵי֙ 10:חַֽלְלֵ֣י 11:רְשָׁעִ֔ים 12:אֲשֶׁר־ 13:בָּ֣א 14:יוֹמָ֔ם 15:בְּעֵ֖ת 16:עֲוֺ֥ן 17:קֵֽץ׃
+EN: while they offer false visions for you#0 and lying divinations about you#1— to be placed on the#0 necks of#0 the#1 wicked who are slain, whose day has come, the#2 time of#1 their final punishment.
+g 1 = for you
+g 3 = divinations
+g 4 = about you
+g 6 = to be placed
+g 8 = on
+g 9 = the#0 necks
+g 10 = who + slain
+g 11 = of#0 the wicked
+g 12 = whose
+g 13 = has come
+g 14 = day
+g 15 = the#2 time
+g 0 = while they offer + visions
+g 2 = false
+g 5 = lying
+g 16 = of#1 + punishment
+g 17 = final
+s 7 = The explicit Hebrew object is implicit when English recasts placement in the passive.
+t and = English supplies a coordinator between the parallel divination phrases.
+t their = English supplies a possessive with the punishment noun.
+t are = English passive auxiliary supplied for the slain.
+
+@ 21:30
+HE: הָשַׁ֖ב אֶל־תַּעְרָ֑הּ בִּמְק֧וֹם אֲשֶׁר־נִבְרֵ֛את בְּאֶ֥רֶץ מְכֻרוֹתַ֖יִךְ אֶשְׁפֹּ֥ט אֹתָֽךְ׃
+TOK: 0:הָשַׁ֖ב 1:אֶל־ 2:תַּעְרָ֑הּ 3:בִּמְק֧וֹם 4:אֲשֶׁר־ 5:נִבְרֵ֛את 6:בְּאֶ֥רֶץ 7:מְכֻרוֹתַ֖יִךְ 8:אֶשְׁפֹּ֥ט 9:אֹתָֽךְ׃
+EN: Return the#0 sword to its sheath!   In the#1 place where you#0 were created, in the#2 land of your origin, I will judge you#1.
+g 0 = Return
+g 1 = to
+g 2 = its sheath
+g 3 = In the place
+g 4 = where
+g 5 = you#0 were created
+g 6 = in the land
+g 7 = of your origin
+g 8 = I will judge
+g 9 = you#1
+t the#0 sword = The object of Return is implicit in the Hebrew.
+
+@ 21:31
+HE: וְשָׁפַכְתִּ֤י עָלַ֙יִךְ֙ זַעְמִ֔י בְּאֵ֥שׁ עֶבְרָתִ֖י אָפִ֣יחַ עָלָ֑יִךְ וּנְתַתִּ֗יךְ בְּיַד֙ אֲנָשִׁ֣ים בֹּֽעֲרִ֔ים חָרָשֵׁ֖י מַשְׁחִֽית׃
+TOK: 0:וְשָׁפַכְתִּ֤י 1:עָלַ֙יִךְ֙ 2:זַעְמִ֔י 3:בְּאֵ֥שׁ 4:עֶבְרָתִ֖י 5:אָפִ֣יחַ 6:עָלָ֑יִךְ 7:וּנְתַתִּ֗יךְ 8:בְּיַד֙ 9:אֲנָשִׁ֣ים 10:בֹּֽעֲרִ֔ים 11:חָרָשֵׁ֖י 12:מַשְׁחִֽית׃
+EN: I#0 will#0 pour out My#0 anger upon you#0; I#1 will#1 breathe the fire of My#1 fury against you#1; I#2 will#2 hand you#2 over to brutal men, skilled in destruction.
+g 0 = I#0 will pour out
+g 1 = upon you
+g 2 = My#0 anger
+g 3 = the fire
+g 4 = of My fury
+g 5 = I#1 will breathe
+g 6 = against you
+g 9 = men
+g 10 = brutal
+g 11 = skilled
+g 12 = in destruction
+g 7 8 = I#2 will hand you over to
+
+@ 21:32
+HE: לָאֵ֤שׁ תִּֽהְיֶה֙ לְאָכְלָ֔ה דָּמֵ֥ךְ יִהְיֶ֖ה בְּת֣וֹךְ הָאָ֑רֶץ לֹ֣א תִזָּכֵ֔רִי כִּ֛י אֲנִ֥י יְהוָ֖ה דִּבַּֽרְתִּי׃
+TOK: 0:לָאֵ֤שׁ 1:תִּֽהְיֶה֙ 2:לְאָכְלָ֔ה 3:דָּמֵ֥ךְ 4:יִהְיֶ֖ה 5:בְּת֣וֹךְ 6:הָאָ֑רֶץ 7:לֹ֣א 8:תִזָּכֵ֔רִי 9:כִּ֛י 10:אֲנִ֥י 11:יְהוָ֖ה 12:דִּבַּֽרְתִּי׃
+EN: You#0 will#0 be#0 fuel for#0 the#0 fire. Your blood will#1 stain your own land. You#1 will#2 not be#1 remembered, for#1 I, the#1 LORD, have spoken.’”
+g 0 = for#0 the fire
+g 1 = You#0 will be
+g 2 = fuel
+g 3 = Your blood
+g 6 = land
+g 9 = for#1
+g 10 = I
+g 11 = the#1 LORD
+g 12 = have spoken
+g 4 = will#1
+g 7 = not
+g 8 = You#1 will + be#1 remembered
+s 5 = The placement in the land is implicit in the transitive English stain.
+t stain = English specifies the effect of the blood's being present in the land.
+t your own = The definite Hebrew land noun has no overt possessor.
