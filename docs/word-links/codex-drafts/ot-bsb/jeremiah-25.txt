@@ -1,0 +1,818 @@
+# Old Testament BSB review: Jeremiah 25
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 25:1
+HE: הַדָּבָ֞ר אֲשֶׁר־הָיָ֤ה עַֽל־יִרְמְיָ֙הוּ֙ עַל־כָּל־עַ֣ם יְהוּדָ֔ה בַּשָּׁנָה֙ הָֽרְבִעִ֔ית לִיהוֹיָקִ֥ים בֶּן־יֹאשִׁיָּ֖הוּ מֶ֣לֶךְ יְהוּדָ֑ה הִ֗יא הַשָּׁנָה֙ הָרִ֣אשֹׁנִ֔ית לִנְבֽוּכַדְרֶאצַּ֖ר מֶ֥לֶךְ בָּבֶֽל׃
+TOK: 0:הַדָּבָ֞ר 1:אֲשֶׁר־ 2:הָיָ֤ה 3:עַֽל־ 4:יִרְמְיָ֙הוּ֙ 5:עַל־ 6:כָּל־ 7:עַ֣ם 8:יְהוּדָ֔ה 9:בַּשָּׁנָה֙ 10:הָֽרְבִעִ֔ית 11:לִיהוֹיָקִ֥ים 12:בֶּן־ 13:יֹאשִׁיָּ֖הוּ 14:מֶ֣לֶךְ 15:יְהוּדָ֑ה 16:הִ֗יא 17:הַשָּׁנָה֙ 18:הָרִ֣אשֹׁנִ֔ית 19:לִנְבֽוּכַדְרֶאצַּ֖ר 20:מֶ֥לֶךְ 21:בָּבֶֽל׃
+EN: This is the#0 word that came to Jeremiah concerning all the#1 people of#0 Judah#0 in the#2 fourth year#0 of#1 Jehoiakim son of#2 Josiah king#0 of#3 Judah#1, which was the#3 first year#1 of#4 Nebuchadnezzar king#1 of#5 Babylon.
+g 1 = that
+g 2 = came
+g 3 = to
+g 4 = Jeremiah
+g 5 = concerning
+g 6 = all
+g 7 = the#1 people
+g 8 = of#0 Judah
+g 9 = in + year#0
+g 10 = the#2 fourth
+g 11 = of#1 Jehoiakim
+g 12 = son
+g 13 = of#2 Josiah
+g 14 = king#0
+g 15 = of#3 Judah
+g 17 = year#1
+g 18 = the#3 first
+g 19 = of#4 Nebuchadnezzar
+g 20 = king#1
+g 21 = of#5 Babylon
+g 0 = the#0 word
+g 16 = which
+t This is = supplied introduction to the Hebrew word formula
+t was = supplied copula in the second regnal date
+
+@ 25:2
+HE: אֲשֶׁ֨ר דִּבֶּ֜ר יִרְמְיָ֤הוּ הַנָּבִיא֙ עַל־כָּל־עַ֣ם יְהוּדָ֔ה וְאֶ֛ל כָּל־יֹשְׁבֵ֥י יְרוּשָׁלִַ֖ם לֵאמֹֽר׃
+TOK: 0:אֲשֶׁ֨ר 1:דִּבֶּ֜ר 2:יִרְמְיָ֤הוּ 3:הַנָּבִיא֙ 4:עַל־ 5:כָּל־ 6:עַ֣ם 7:יְהוּדָ֔ה 8:וְאֶ֛ל 9:כָּל־ 10:יֹשְׁבֵ֥י 11:יְרוּשָׁלִַ֖ם 12:לֵאמֹֽר׃
+EN: So the#0 prophet Jeremiah spoke to all#0 the#1 people of#0 Judah and all#1 the#2 residents of#1 Jerusalem as follows:
+g 0 = So
+g 1 = spoke
+g 2 = Jeremiah
+g 3 = the#0 prophet
+g 4 = to
+g 5 = all#0
+g 6 = the#1 people
+g 7 = of#0 Judah
+g 8 = and
+g 9 = all#1
+g 10 = the#2 residents
+g 11 = of#1 Jerusalem
+g 12 = as follows
+
+@ 25:3
+HE: מִן־שְׁלֹ֣שׁ עֶשְׂרֵ֣ה שָׁנָ֡ה לְיֹאשִׁיָּ֣הוּ בֶן־אָמוֹן֩ מֶ֨לֶךְ יְהוּדָ֜ה וְעַ֣ד׀ הַיּ֣וֹם הַזֶּ֗ה זֶ֚ה שָׁלֹ֤שׁ וְעֶשְׂרִים֙ שָׁנָ֔ה הָיָ֥ה דְבַר־יְהוָ֖ה אֵלָ֑י וָאֲדַבֵּ֧ר אֲלֵיכֶ֛ם אַשְׁכֵּ֥ים וְדַבֵּ֖ר וְלֹ֥א שְׁמַעְתֶּֽם׃
+TOK: 0:מִן־ 1:שְׁלֹ֣שׁ 2:עֶשְׂרֵ֣ה 3:שָׁנָ֡ה 4:לְיֹאשִׁיָּ֣הוּ 5:בֶן־ 6:אָמוֹן֩ 7:מֶ֨לֶךְ 8:יְהוּדָ֜ה 9:וְעַ֣ד׀ 10:הַיּ֣וֹם 11:הַזֶּ֗ה 12:זֶ֚ה 13:שָׁלֹ֤שׁ 14:וְעֶשְׂרִים֙ 15:שָׁנָ֔ה 16:הָיָ֥ה 17:דְבַר־ 18:יְהוָ֖ה 19:אֵלָ֑י 20:וָאֲדַבֵּ֧ר 21:אֲלֵיכֶ֛ם 22:אַשְׁכֵּ֥ים 23:וְדַבֵּ֖ר 24:וְלֹ֥א 25:שְׁמַעְתֶּֽם׃
+EN: “From the#0 thirteenth year of#0 Josiah son of#1 Amon king of#2 Judah until this very day—twenty-three years—the#1 word of#3 the#2 LORD has come to#0 me, and#0 I have#0 spoken to#1 you#0 again#0 and#1 again#1, but you#1 have#1 not listened.
+g 0 = From
+g 1 2 = the#0 thirteenth
+g 3 = year
+g 4 = of#0 Josiah
+g 5 = son
+g 6 = of#1 Amon
+g 7 = king
+g 8 = of#2 Judah
+g 9 = until
+g 10 = day
+g 11 12 = this very
+g 15 = years
+g 16 = has come
+g 17 = the#1 word
+g 18 = of#3 the LORD
+g 19 = to#0 me
+g 20 = and#0 I have spoken
+g 21 = to#1 you
+g 22 = again#0
+g 23 = and#1 again
+g 13 14 = twenty-three
+g 24 = but + not
+g 25 = you#1 have + listened
+
+@ 25:4
+HE: וְשָׁלַח֩ יְהוָ֨ה אֲלֵיכֶ֜ם אֶֽת־כָּל־עֲבָדָ֧יו הַנְּבִאִ֛ים הַשְׁכֵּ֥ם וְשָׁלֹ֖חַ וְלֹ֣א שְׁמַעְתֶּ֑ם וְלֹֽא־הִטִּיתֶ֥ם אֶֽת־אָזְנְכֶ֖ם לִשְׁמֹֽעַ׃
+TOK: 0:וְשָׁלַח֩ 1:יְהוָ֨ה 2:אֲלֵיכֶ֜ם 3:אֶֽת־ 4:כָּל־ 5:עֲבָדָ֧יו 6:הַנְּבִאִ֛ים 7:הַשְׁכֵּ֥ם 8:וְשָׁלֹ֖חַ 9:וְלֹ֣א 10:שְׁמַעְתֶּ֑ם 11:וְלֹֽא־ 12:הִטִּיתֶ֥ם 13:אֶֽת־ 14:אָזְנְכֶ֖ם 15:לִשְׁמֹֽעַ׃
+EN: And the#0 LORD has sent all His servants the#1 prophets to#0 you#0 again#0 and again#1, but you#1 have not listened or inclined your ear to#1 hear.
+g 0 = And + has sent
+g 1 = the#0 LORD
+g 4 = all
+g 5 = His servants
+g 6 = the#1 prophets
+g 7 = again#0
+g 8 = and again
+g 11 = or
+g 12 = inclined
+g 14 = your ear
+g 15 = to#1 hear
+g 2 = to#0 you
+g 9 = but + not
+g 10 = you#1 have + listened
+s 3 = direct-object marker before the servants
+s 13 = direct-object marker before your ear
+
+@ 25:5
+HE: לֵאמֹ֗ר שֽׁוּבוּ־נָ֞א אִ֣ישׁ מִדַּרְכּ֤וֹ הָֽרָעָה֙ וּמֵרֹ֣עַ מַעַלְלֵיכֶ֔ם וּשְׁבוּ֙ עַל־הָ֣אֲדָמָ֔ה אֲשֶׁ֨ר נָתַ֧ן יְהוָ֛ה לָכֶ֖ם וְלַאֲבֽוֹתֵיכֶ֑ם לְמִן־עוֹלָ֖ם וְעַד־עוֹלָֽם׃
+TOK: 0:לֵאמֹ֗ר 1:שֽׁוּבוּ־ 2:נָ֞א 3:אִ֣ישׁ 4:מִדַּרְכּ֤וֹ 5:הָֽרָעָה֙ 6:וּמֵרֹ֣עַ 7:מַעַלְלֵיכֶ֔ם 8:וּשְׁבוּ֙ 9:עַל־ 10:הָ֣אֲדָמָ֔ה 11:אֲשֶׁ֨ר 12:נָתַ֧ן 13:יְהוָ֛ה 14:לָכֶ֖ם 15:וְלַאֲבֽוֹתֵיכֶ֑ם 16:לְמִן־ 17:עוֹלָ֖ם 18:וְעַד־ 19:עוֹלָֽם׃
+EN: The prophets told you#0, ‘Turn now, each of you#1, from your#0 evil ways and#0 deeds, and#1 you#2 can dwell in the#0 land that the#1 LORD has given to you#3 and#2 your#1 fathers forever and#3 ever.
+g 0 = told
+g 1 = Turn
+g 2 = now
+g 3 = each of you
+g 6 = and#0
+g 7 = deeds
+g 8 = and#1 you can dwell
+g 9 = in
+g 10 = the#0 land
+g 11 = that
+g 14 = to you
+g 15 = and#2 your fathers
+g 16 17 = forever
+g 18 = and#3
+g 19 = ever
+g 4 = from your + ways
+g 5 = evil
+g 12 = has given
+g 13 = the#1 LORD
+t The prophets = source of the speech supplied from the prior verse
+t you#0 = recipients supplied in the English speech introduction
+
+@ 25:6
+HE: וְאַל־תֵּלְכ֗וּ אַֽחֲרֵי֙ אֱלֹהִ֣ים אֲחֵרִ֔ים לְעָבְדָ֖ם וּלְהִשְׁתַּחֲוֺ֣ת לָהֶ֑ם וְלֹֽא־תַכְעִ֤יסוּ אוֹתִי֙ בְּמַעֲשֵׂ֣ה יְדֵיכֶ֔ם וְלֹ֥א אָרַ֖ע לָכֶֽם׃
+TOK: 0:וְאַל־ 1:תֵּלְכ֗וּ 2:אַֽחֲרֵי֙ 3:אֱלֹהִ֣ים 4:אֲחֵרִ֔ים 5:לְעָבְדָ֖ם 6:וּלְהִשְׁתַּחֲוֺ֣ת 7:לָהֶ֑ם 8:וְלֹֽא־ 9:תַכְעִ֤יסוּ 10:אוֹתִי֙ 11:בְּמַעֲשֵׂ֣ה 12:יְדֵיכֶ֔ם 13:וְלֹ֥א 14:אָרַ֖ע 15:לָכֶֽם׃
+EN: Do not#0 follow other gods to#0 serve and#0 worship them, and#1 do#0 not#1 provoke Me to#1 anger with the works of your hands. Then I will do#1 you no harm.’
+g 0 = Do not
+g 3 = gods
+g 4 = other
+g 5 = to#0 serve
+g 6 = and#0 worship
+g 7 = them
+g 8 = and#1 do not
+g 11 = with the works
+g 12 = of your hands
+g 1 2 = follow
+g 9 = provoke + to#1 anger
+g 10 = Me
+g 13 = Then + no
+g 14 = I will do + harm
+g 15 = you
+
+@ 25:7
+HE: וְלֹֽא־שְׁמַעְתֶּ֥ם אֵלַ֖י נְאֻם־יְהוָ֑ה לְמַ֧עַן הכעסוני בְּמַעֲשֵׂ֥ה יְדֵיכֶ֖ם לְרַ֥ע לָכֶֽם׃
+TOK: 0:וְלֹֽא־ 1:שְׁמַעְתֶּ֥ם 2:אֵלַ֖י 3:נְאֻם־ 4:יְהוָ֑ה 5:לְמַ֧עַן 6:הכעסוני 7:בְּמַעֲשֵׂ֥ה 8:יְדֵיכֶ֖ם 9:לְרַ֥ע 10:לָכֶֽם׃
+EN: ‘But to#0 your#0 own harm, you#0 have#0 not listened to#1 Me#0,’ declares the#0 LORD, ‘so you#1 have#1 provoked Me#1 to#2 anger with the#1 works of your#1 hands.’
+g 2 = to#1 Me
+g 3 = declares
+g 4 = the#0 LORD
+g 5 = so
+g 6 = you#1 have provoked Me to anger
+g 7 = with the works
+g 8 = of your hands
+g 0 = But + not
+g 1 = you#0 have + listened
+g 9 = to#0 + harm
+g 10 = your#0 own
+
+@ 25:8
+HE: לָכֵ֕ן כֹּ֥ה אָמַ֖ר יְהוָ֣ה צְבָא֑וֹת יַ֕עַן אֲשֶׁ֥ר לֹֽא־שְׁמַעְתֶּ֖ם אֶת־דְּבָרָֽי׃
+TOK: 0:לָכֵ֕ן 1:כֹּ֥ה 2:אָמַ֖ר 3:יְהוָ֣ה 4:צְבָא֑וֹת 5:יַ֕עַן 6:אֲשֶׁ֥ר 7:לֹֽא־ 8:שְׁמַעְתֶּ֖ם 9:אֶת־ 10:דְּבָרָֽי׃
+EN: Therefore this is what the LORD of Hosts says: ‘Because you have not obeyed My words,
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the LORD
+g 4 = of Hosts
+g 10 = My words
+g 5 6 = Because
+g 7 = not
+g 8 = you have + obeyed
+s 9 = direct-object marker before My words
+
+@ 25:9
+HE: הִנְנִ֣י שֹׁלֵ֡חַ וְלָקַחְתִּי֩ אֶת־כָּל־מִשְׁפְּח֨וֹת צָפ֜וֹן נְאֻם־יְהוָ֗ה וְאֶל־נְבֽוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּבֶל֮ עַבְדִּי֒ וַהֲבִ֨אֹתִ֜ים עַל־הָאָ֤רֶץ הַזֹּאת֙ וְעַל־יֹ֣שְׁבֶ֔יהָ וְעַ֛ל כָּל־הַגּוֹיִ֥ם הָאֵ֖לֶּה סָבִ֑יב וְהַ֣חֲרַמְתִּ֔ים וְשַׂמְתִּים֙ לְשַׁמָּ֣ה וְלִשְׁרֵקָ֔ה וּלְחָרְב֖וֹת עוֹלָֽם׃
+TOK: 0:הִנְנִ֣י 1:שֹׁלֵ֡חַ 2:וְלָקַחְתִּי֩ 3:אֶת־ 4:כָּל־ 5:מִשְׁפְּח֨וֹת 6:צָפ֜וֹן 7:נְאֻם־ 8:יְהוָ֗ה 9:וְאֶל־ 10:נְבֽוּכַדְרֶאצַּ֣ר 11:מֶֽלֶךְ־ 12:בָּבֶל֮ 13:עַבְדִּי֒ 14:וַהֲבִ֨אֹתִ֜ים 15:עַל־ 16:הָאָ֤רֶץ 17:הַזֹּאת֙ 18:וְעַל־ 19:יֹ֣שְׁבֶ֔יהָ 20:וְעַ֛ל 21:כָּל־ 22:הַגּוֹיִ֥ם 23:הָאֵ֖לֶּה 24:סָבִ֑יב 25:וְהַ֣חֲרַמְתִּ֔ים 26:וְשַׂמְתִּים֙ 27:לְשַׁמָּ֣ה 28:וְלִשְׁרֵקָ֔ה 29:וּלְחָרְב֖וֹת 30:עוֹלָֽם׃
+EN: behold, I#0 will#0 summon all#0 the#0 families of#0 the#1 north, declares the#2 LORD, and#0 I#1 will#1 send for My servant Nebuchadnezzar king of#1 Babylon, whom I#2 will#2 bring against#0 this land, against#1 its residents, and#1 against#2 all#1 the#3 surrounding nations. So I#3 will#3 devote them#0 to destruction and#2 make them#1 an#0 object of#2 horror and#3 contempt, an#1 everlasting desolation.
+g 4 = all#0
+g 5 = the#0 families
+g 6 = of#0 the north
+g 7 = declares
+g 8 = the#2 LORD
+g 10 = Nebuchadnezzar
+g 11 = king
+g 12 = of#1 Babylon
+g 13 = My servant
+g 14 = whom I will bring
+g 15 = against#0
+g 16 = land
+g 17 = this
+g 18 = against#1
+g 19 = its residents
+g 20 = and#1 against
+g 21 = all#1
+g 24 = surrounding
+g 25 = So I will devote them to destruction
+g 26 = and#2 make them
+g 27 = an#0 object of horror
+g 28 = and#3 contempt
+g 0 = behold + I#0
+g 1 2 = will#0 summon
+g 9 = and#0 + for
+g 22 = the#3 + nations
+s 23 = demonstrative implicit in the English reference to surrounding nations
+g 29 = an#1 + desolation
+g 30 = everlasting
+s 3 = direct-object marker before the families
+t I#1 will send = second expression of sending is supplied in the summons to Nebuchadnezzar
+
+@ 25:10
+HE: וְהַאֲבַדְתִּ֣י מֵהֶ֗ם ק֤וֹל שָׂשׂוֹן֙ וְק֣וֹל שִׂמְחָ֔ה ק֥וֹל חָתָ֖ן וְק֣וֹל כַּלָּ֑ה ק֥וֹל רֵחַ֖יִם וְא֥וֹר נֵֽר׃
+TOK: 0:וְהַאֲבַדְתִּ֣י 1:מֵהֶ֗ם 2:ק֤וֹל 3:שָׂשׂוֹן֙ 4:וְק֣וֹל 5:שִׂמְחָ֔ה 6:ק֥וֹל 7:חָתָ֖ן 8:וְק֣וֹל 9:כַּלָּ֑ה 10:ק֥וֹל 11:רֵחַ֖יִם 12:וְא֥וֹר 13:נֵֽר׃
+EN: Moreover, I will banish from them the#0 sounds of#0 joy and#0 gladness, the#1 voices of#1 the#2 bride and#1 bridegroom, the#3 sound of#2 the#4 millstones, and#2 the#5 light of#3 the#6 lamp.
+g 0 = Moreover, I will banish
+g 1 = from them
+g 2 = the#0 sounds
+g 3 = of#0 joy
+g 7 = bridegroom
+g 9 = of#1 the bride
+g 11 = of#2 the millstones
+g 12 = and#2 the light
+g 13 = of#3 the lamp
+g 4 = and#0
+g 5 = gladness
+g 6 = the#1 voices
+g 8 = and#1
+g 10 = the#3 sound
+
+@ 25:11
+HE: וְהָֽיְתָה֙ כָּל־הָאָ֣רֶץ הַזֹּ֔את לְחָרְבָּ֖ה לְשַׁמָּ֑ה וְעָ֨בְד֜וּ הַגּוֹיִ֥ם הָאֵ֛לֶּה אֶת־מֶ֥לֶךְ בָּבֶ֖ל שִׁבְעִ֥ים שָׁנָֽה׃
+TOK: 0:וְהָֽיְתָה֙ 1:כָּל־ 2:הָאָ֣רֶץ 3:הַזֹּ֔את 4:לְחָרְבָּ֖ה 5:לְשַׁמָּ֑ה 6:וְעָ֨בְד֜וּ 7:הַגּוֹיִ֥ם 8:הָאֵ֛לֶּה 9:אֶת־ 10:מֶ֥לֶךְ 11:בָּבֶ֖ל 12:שִׁבְעִ֥ים 13:שָׁנָֽה׃
+EN: And this whole land will#0 become a desolate wasteland, and these nations will#1 serve the king of Babylon for seventy years.
+g 0 = And + will#0 become
+g 1 = whole
+g 2 = land
+g 3 = this
+g 4 = a desolate
+g 5 = wasteland
+g 6 = and + will#1 serve
+g 7 = nations
+g 8 = these
+g 10 = the king
+g 11 = of Babylon
+g 12 = for seventy
+g 13 = years
+s 9 = direct-object marker before the king of Babylon
+
+@ 25:12
+HE: וְהָיָ֣ה כִמְלֹ֣אות שִׁבְעִ֣ים שָׁנָ֡ה אֶפְקֹ֣ד עַל־מֶֽלֶךְ־בָּבֶל֩ וְעַל־הַגּ֨וֹי הַה֧וּא נְאֻם־יְהוָ֛ה אֶת־עֲוֺנָ֖ם וְעַל־אֶ֣רֶץ כַּשְׂדִּ֑ים וְשַׂמְתִּ֥י אֹת֖וֹ לְשִֽׁמְמ֥וֹת עוֹלָֽם׃
+TOK: 0:וְהָיָ֣ה 1:כִמְלֹ֣אות 2:שִׁבְעִ֣ים 3:שָׁנָ֡ה 4:אֶפְקֹ֣ד 5:עַל־ 6:מֶֽלֶךְ־ 7:בָּבֶל֩ 8:וְעַל־ 9:הַגּ֨וֹי 10:הַה֧וּא 11:נְאֻם־ 12:יְהוָ֛ה 13:אֶת־ 14:עֲוֺנָ֖ם 15:וְעַל־ 16:אֶ֣רֶץ 17:כַּשְׂדִּ֑ים 18:וְשַׂמְתִּ֥י 19:אֹת֖וֹ 20:לְשִֽׁמְמ֥וֹת 21:עוֹלָֽם׃
+EN: But when seventy years are complete, I#0 will#0 punish the#0 king of#0 Babylon and#0 that nation, the#1 land of#1 the#2 Chaldeans, for their guilt, declares the#3 LORD, and#1 I#1 will#1 make it an everlasting desolation.
+g 2 = seventy
+g 3 = years
+g 4 = I#0 will punish
+g 6 = the#0 king
+g 7 = of#0 Babylon
+g 9 = nation
+g 11 = declares
+g 12 = the#3 LORD
+g 14 = for their guilt
+g 16 = the#1 land
+g 17 = of#1 the Chaldeans
+g 18 = and#1 I will make
+g 19 = it
+g 0 = But
+g 1 = when + are complete
+g 8 = and#0
+g 10 = that
+g 20 = an + desolation
+g 21 = everlasting
+s 5 = preposition is implicit in punish taking a direct object
+s 13 = object marker introduces the guilt for which punishment is given
+s 15 = repeated and upon is implicit where the land of the Chaldeans stands in apposition
+
+@ 25:13
+HE: והבאיתי עַל־הָאָ֣רֶץ הַהִ֔יא אֶת־כָּל־דְּבָרַ֖י אֲשֶׁר־דִּבַּ֣רְתִּי עָלֶ֑יהָ אֵ֤ת כָּל־הַכָּתוּב֙ בַּסֵּ֣פֶר הַזֶּ֔ה אֲשֶׁר־נִבָּ֥א יִרְמְיָ֖הוּ עַל־כָּל־הַגּוֹיִֽם׃
+TOK: 0:והבאיתי 1:עַל־ 2:הָאָ֣רֶץ 3:הַהִ֔יא 4:אֶת־ 5:כָּל־ 6:דְּבָרַ֖י 7:אֲשֶׁר־ 8:דִּבַּ֣רְתִּי 9:עָלֶ֑יהָ 10:אֵ֤ת 11:כָּל־ 12:הַכָּתוּב֙ 13:בַּסֵּ֣פֶר 14:הַזֶּ֔ה 15:אֲשֶׁר־ 16:נִבָּ֥א 17:יִרְמְיָ֖הוּ 18:עַל־ 19:כָּל־ 20:הַגּוֹיִֽם׃
+EN: I#0 will bring upon that#0 land all#0 the#0 words I#1 have pronounced against#0 it, all#1 that#1 is written in this book, which Jeremiah has prophesied against#1 all#2 the#1 nations.
+g 0 = I#0 will bring
+g 1 = upon
+g 2 = land
+g 3 = that#0
+g 5 = all#0
+g 6 = the#0 words
+g 8 = I#1 have pronounced
+g 9 = against#0 it
+g 11 = all#1
+g 12 = that#1 is written
+g 13 = in + book
+g 14 = this
+g 15 = which
+g 16 = has prophesied
+g 17 = Jeremiah
+g 18 = against#1
+g 19 = all#2
+g 20 = the#1 nations
+s 4 = direct-object marker before the words spoken
+s 7 = relative marker implicit before I have pronounced
+s 10 = object marker repeated before the writings
+
+@ 25:14
+HE: כִּ֣י עָֽבְדוּ־בָ֤ם גַּם־הֵ֙מָּה֙ גּוֹיִ֣ם רַבִּ֔ים וּמְלָכִ֖ים גְּדוֹלִ֑ים וְשִׁלַּמְתִּ֥י לָהֶ֛ם כְּפָעֳלָ֖ם וּכְמַעֲשֵׂ֥ה יְדֵיהֶֽם׃
+TOK: 0:כִּ֣י 1:עָֽבְדוּ־ 2:בָ֤ם 3:גַּם־ 4:הֵ֙מָּה֙ 5:גּוֹיִ֣ם 6:רַבִּ֔ים 7:וּמְלָכִ֖ים 8:גְּדוֹלִ֑ים 9:וְשִׁלַּמְתִּ֥י 10:לָהֶ֛ם 11:כְּפָעֳלָ֖ם 12:וּכְמַעֲשֵׂ֥ה 13:יְדֵיהֶֽם׃
+EN: For many nations and#0 great kings will#0 enslave them#0, and#1 I will#1 repay them#1 according#0 to#0 their#0 deeds and#2 according#1 to#1 the work of their#1 hands.’”
+g 0 = For
+g 1 = will#0 enslave
+g 5 = nations
+g 6 = many
+g 7 = and#0 + kings
+g 8 = great
+g 9 = and#1 I will repay
+g 10 = them#1
+g 11 = according#0 to their deeds
+g 12 = and#2 according to the work
+g 13 = of their hands
+g 2 = them#0
+s 3 = additive particle implicit in the declaration
+s 4 = independent pronoun restates the group already given in the English object
+
+@ 25:15
+HE: כִּ֣י כֹה֩ אָמַ֨ר יְהוָ֜ה אֱלֹהֵ֤י יִשְׂרָאֵל֙ אֵלַ֔י קַ֠ח אֶת־כּ֨וֹס הַיַּ֧יִן הַחֵמָ֛ה הַזֹּ֖את מִיָּדִ֑י וְהִשְׁקִיתָ֤ה אֹתוֹ֙ אֶת־כָּל־הַגּוֹיִ֔ם אֲשֶׁ֧ר אָנֹכִ֛י שֹׁלֵ֥חַ אוֹתְךָ֖ אֲלֵיהֶֽם׃
+TOK: 0:כִּ֣י 1:כֹה֩ 2:אָמַ֨ר 3:יְהוָ֜ה 4:אֱלֹהֵ֤י 5:יִשְׂרָאֵל֙ 6:אֵלַ֔י 7:קַ֠ח 8:אֶת־ 9:כּ֨וֹס 10:הַיַּ֧יִן 11:הַחֵמָ֛ה 12:הַזֹּ֖את 13:מִיָּדִ֑י 14:וְהִשְׁקִיתָ֤ה 15:אֹתוֹ֙ 16:אֶת־ 17:כָּל־ 18:הַגּוֹיִ֔ם 19:אֲשֶׁ֧ר 20:אָנֹכִ֛י 21:שֹׁלֵ֥חַ 22:אוֹתְךָ֖ 23:אֲלֵיהֶֽם׃
+EN: This is what the#0 LORD, the#1 God of#0 Israel, said to#0 me: “Take from#0 My hand this cup of#1 the#2 wine of#2 wrath, and make all the#3 nations to#1 whom I send you drink from#1 it.
+g 1 = This is what
+g 2 = said
+g 3 = the#0 LORD
+g 4 = the#1 God
+g 5 = of#0 Israel
+g 6 = to#0 me
+g 7 = Take
+g 9 = cup
+g 10 = of#1 the wine
+g 11 = of#2 wrath
+g 12 = this
+g 13 = from#0 My hand
+g 15 = from#1 it
+g 18 = the#3 nations
+g 20 = I
+g 21 = send
+g 14 = and make + drink
+g 17 = all
+g 19 23 = to#1 whom
+g 22 = you
+s 0 = explanatory particle implicit in the opening speech formula
+s 8 = direct-object marker before the cup
+s 16 = direct-object marker before the nations
+
+@ 25:16
+HE: וְשָׁת֕וּ וְהִֽתְגֹּֽעֲשׁ֖וּ וְהִתְהֹלָ֑לוּ מִפְּנֵ֣י הַחֶ֔רֶב אֲשֶׁ֛ר אָנֹכִ֥י שֹׁלֵ֖חַ בֵּינֹתָֽם׃
+TOK: 0:וְשָׁת֕וּ 1:וְהִֽתְגֹּֽעֲשׁ֖וּ 2:וְהִתְהֹלָ֑לוּ 3:מִפְּנֵ֣י 4:הַחֶ֔רֶב 5:אֲשֶׁ֛ר 6:אָנֹכִ֥י 7:שֹׁלֵ֖חַ 8:בֵּינֹתָֽם׃
+EN: And they will#0 drink and#0 stagger and#1 go out of#0 their minds, because of#1 the sword that I will#1 send among them.”
+g 0 = And they will drink
+g 1 = and#0 stagger
+g 2 = and#1 go out of their minds
+g 3 = because of
+g 4 = the sword
+g 5 = that
+g 6 = I
+g 7 = will#1 send
+g 8 = among them
+
+@ 25:17
+HE: וָאֶקַּ֥ח אֶת־הַכּ֖וֹס מִיַּ֣ד יְהוָ֑ה וָֽאַשְׁקֶה֙ אֶת־כָּל־הַגּוֹיִ֔ם אֲשֶׁר־שְׁלָחַ֥נִי יְהוָ֖ה אֲלֵיהֶֽם׃
+TOK: 0:וָאֶקַּ֥ח 1:אֶת־ 2:הַכּ֖וֹס 3:מִיַּ֣ד 4:יְהוָ֑ה 5:וָֽאַשְׁקֶה֙ 6:אֶת־ 7:כָּל־ 8:הַגּוֹיִ֔ם 9:אֲשֶׁר־ 10:שְׁלָחַ֥נִי 11:יְהוָ֖ה 12:אֲלֵיהֶֽם׃
+EN: So I took the#0 cup from#0 the#1 LORD’s hand and made all the#2 nations drink from#1 it, each one to whom the#3 LORD had sent me,
+g 0 = So I took
+g 2 = the#0 cup
+g 3 = from#0 + hand
+g 4 = the#1 LORD’s
+g 8 = the#2 nations
+g 10 = had sent me
+g 11 = the#3 LORD
+g 5 = and made + drink
+g 7 = all
+g 9 12 = to whom
+s 1 = direct-object marker before the cup
+s 6 = direct-object marker before the nations
+t from#1 it = source object of drinking supplied in the English
+t each one = English expands the reference to the nations before the relative
+
+@ 25:18
+HE: אֶת־יְרוּשָׁלִַ֙ם֙ וְאֶת־עָרֵ֣י יְהוּדָ֔ה וְאֶת־מְלָכֶ֖יהָ אֶת־שָׂרֶ֑יהָ לָתֵ֨ת אֹתָ֜ם לְחָרְבָּ֧ה לְשַׁמָּ֛ה לִשְׁרֵקָ֥ה וְלִקְלָלָ֖ה כַּיּ֥וֹם הַזֶּֽה׃
+TOK: 0:אֶת־ 1:יְרוּשָׁלִַ֙ם֙ 2:וְאֶת־ 3:עָרֵ֣י 4:יְהוּדָ֔ה 5:וְאֶת־ 6:מְלָכֶ֖יהָ 7:אֶת־ 8:שָׂרֶ֑יהָ 9:לָתֵ֨ת 10:אֹתָ֜ם 11:לְחָרְבָּ֧ה 12:לְשַׁמָּ֛ה 13:לִשְׁרֵקָ֥ה 14:וְלִקְלָלָ֖ה 15:כַּיּ֥וֹם 16:הַזֶּֽה׃
+EN: to#0 make them a ruin, an object of#0 horror and#0 contempt and#1 cursing, as they are to#1 this day—Jerusalem and#2 the cities of#1 Judah, its kings and#3 officials;
+g 1 = Jerusalem
+g 2 = and#2
+g 3 = the cities
+g 4 = of#1 Judah
+g 6 = its kings
+g 9 = to#0 make
+g 10 = them
+g 11 = a ruin
+g 12 = an object of horror
+g 13 = and#0 contempt
+g 14 = and#1 cursing
+g 8 = officials
+g 15 = as + to#1 + day
+g 16 = this
+s 0 = direct-object marker before Jerusalem
+s 5 = connective and object marker implicit before the kings in the list
+s 7 = bare direct-object marker before officials
+t and#3 = conjunction supplied between kings and officials
+t they are = subject and copula supplied in the comparison to this day
+
+@ 25:19
+HE: אֶת־פַּרְעֹ֧ה מֶֽלֶךְ־מִצְרַ֛יִם וְאֶת־עֲבָדָ֥יו וְאֶת־שָׂרָ֖יו וְאֶת־כָּל־עַמּֽוֹ׃
+TOK: 0:אֶת־ 1:פַּרְעֹ֧ה 2:מֶֽלֶךְ־ 3:מִצְרַ֛יִם 4:וְאֶת־ 5:עֲבָדָ֥יו 6:וְאֶת־ 7:שָׂרָ֖יו 8:וְאֶת־ 9:כָּל־ 10:עַמּֽוֹ׃
+EN: Pharaoh king of Egypt, his#0 officials, his#1 leaders, and all his#2 people;
+g 1 = Pharaoh
+g 2 = king
+g 3 = of Egypt
+g 5 = his#0 officials
+g 7 = his#1 leaders
+g 8 = and
+g 9 = all
+g 10 = his#2 people
+s 0 = direct-object marker before Pharaoh
+s 4 6 = repeated conjunctions and markers are implicit in the English list
+
+@ 25:20
+HE: וְאֵת֙ כָּל־הָעֶ֔רֶב וְאֵ֕ת כָּל־מַלְכֵ֖י אֶ֣רֶץ הָע֑וּץ וְאֵ֗ת כָּל־מַלְכֵי֙ אֶ֣רֶץ פְּלִשְׁתִּ֔ים וְאֶת־אַשְׁקְל֤וֹן וְאֶת־עַזָּה֙ וְאֶת־עֶקְר֔וֹן וְאֵ֖ת שְׁאֵרִ֥ית אַשְׁדּֽוֹד׃
+TOK: 0:וְאֵת֙ 1:כָּל־ 2:הָעֶ֔רֶב 3:וְאֵ֕ת 4:כָּל־ 5:מַלְכֵ֖י 6:אֶ֣רֶץ 7:הָע֑וּץ 8:וְאֵ֗ת 9:כָּל־ 10:מַלְכֵי֙ 11:אֶ֣רֶץ 12:פְּלִשְׁתִּ֔ים 13:וְאֶת־ 14:אַשְׁקְל֤וֹן 15:וְאֶת־ 16:עַזָּה֙ 17:וְאֶת־ 18:עֶקְר֔וֹן 19:וְאֵ֖ת 20:שְׁאֵרִ֥ית 21:אַשְׁדּֽוֹד׃
+EN: all#0 the#0 mixed tribes; all#1 the#1 kings#0 of#0 Uz; all#2 the#2 kings#1 of#1 the#3 Philistines: Ashkelon, Gaza, Ekron, and the#4 remnant of#2 Ashdod;
+g 1 = all#0
+g 2 = the#0 mixed tribes
+g 4 = all#1
+g 5 = the#1 kings
+g 6 7 = of#0 Uz
+g 9 = all#2
+g 10 = the#2 kings
+g 11 12 = of#1 the Philistines
+g 14 = Ashkelon
+g 16 = Gaza
+g 18 = Ekron
+g 19 = and
+g 20 = the#4 remnant
+g 21 = of#2 Ashdod
+s 0 3 8 = repeated markers of the groups are represented by the list punctuation
+s 13 15 17 = repeated markers of the cities are represented by the list punctuation
+
+@ 25:21
+HE: אֶת־אֱד֥וֹם וְאֶת־מוֹאָ֖ב וְאֶת־בְּנֵ֥י עַמּֽוֹן׃
+TOK: 0:אֶת־ 1:אֱד֥וֹם 2:וְאֶת־ 3:מוֹאָ֖ב 4:וְאֶת־ 5:בְּנֵ֥י 6:עַמּֽוֹן׃
+EN: Edom, Moab, and the Ammonites;
+g 1 = Edom
+g 3 = Moab
+g 4 = and
+g 5 6 = the Ammonites
+s 0 = direct-object marker before Edom
+s 2 = conjunction and object marker implicit before Moab
+
+@ 25:22
+HE: וְאֵת֙ כָּל־מַלְכֵי־צֹ֔ר וְאֵ֖ת כָּל־מַלְכֵ֣י צִיד֑וֹן וְאֵת֙ מַלְכֵ֣י הָאִ֔י אֲשֶׁ֖ר בְּעֵ֥בֶר הַיָּֽם׃
+TOK: 0:וְאֵת֙ 1:כָּל־ 2:מַלְכֵי־ 3:צֹ֔ר 4:וְאֵ֖ת 5:כָּל־ 6:מַלְכֵ֣י 7:צִיד֑וֹן 8:וְאֵת֙ 9:מַלְכֵ֣י 10:הָאִ֔י 11:אֲשֶׁ֖ר 12:בְּעֵ֥בֶר 13:הַיָּֽם׃
+EN: all the#0 kings#0 of#0 Tyre and Sidon; the#1 kings#1 of#1 the#2 coastlands across the#3 sea;
+g 1 = all
+g 2 = the#0 kings
+g 3 = of#0 Tyre
+g 4 = and
+g 7 = Sidon
+g 9 = the#1 kings
+g 10 = of#1 the coastlands
+g 12 = across
+g 13 = the#3 sea
+s 0 = connective and object marker implicit before Tyre's kings
+s 5 6 = Sidon's kings are included under the first printed all the kings
+s 8 = conjunction and marker before coastland kings are represented by the semicolon
+s 11 = relative marker implicit in the location across the sea
+
+@ 25:23
+HE: וְאֶת־דְּדָ֤ן וְאֶת־תֵּימָא֙ וְאֶת־בּ֔וּז וְאֵ֖ת כָּל־קְצוּצֵ֥י פֵאָֽה׃
+TOK: 0:וְאֶת־ 1:דְּדָ֤ן 2:וְאֶת־ 3:תֵּימָא֙ 4:וְאֶת־ 5:בּ֔וּז 6:וְאֵ֖ת 7:כָּל־ 8:קְצוּצֵ֥י 9:פֵאָֽה׃
+EN: Dedan, Tema, Buz, and all who cut the corners of their hair;
+g 1 = Dedan
+g 3 = Tema
+g 5 = Buz
+g 6 = and
+g 7 = all
+g 8 = who cut
+g 9 = the corners
+s 0 2 4 = connectors and object markers of the named peoples are implicit in list punctuation
+t of their hair = supplied explanation of what edges are cut
+
+@ 25:24
+HE: וְאֵ֖ת כָּל־מַלְכֵ֣י עֲרָ֑ב וְאֵת֙ כָּל־מַלְכֵ֣י הָעֶ֔רֶב הַשֹּׁכְנִ֖ים בַּמִּדְבָּֽר׃
+TOK: 0:וְאֵ֖ת 1:כָּל־ 2:מַלְכֵ֣י 3:עֲרָ֑ב 4:וְאֵת֙ 5:כָּל־ 6:מַלְכֵ֣י 7:הָעֶ֔רֶב 8:הַשֹּׁכְנִ֖ים 9:בַּמִּדְבָּֽר׃
+EN: all#0 the#0 kings#0 of#0 Arabia, and all#1 the#1 kings#1 of#1 the#2 mixed tribes who dwell in the#3 desert;
+g 1 = all#0
+g 2 = the#0 kings
+g 3 = of#0 Arabia
+g 4 = and
+g 5 = all#1
+g 6 = the#1 kings
+g 7 = of#1 the mixed tribes
+g 8 = who dwell
+g 9 = in the desert
+s 0 = conjunction and object marker implicit as a new group starts
+
+@ 25:25
+HE: וְאֵ֣ת׀ כָּל־מַלְכֵ֣י זִמְרִ֗י וְאֵת֙ כָּל־מַלְכֵ֣י עֵילָ֔ם וְאֵ֖ת כָּל־מַלְכֵ֥י מָדָֽי׃
+TOK: 0:וְאֵ֣ת׀ 1:כָּל־ 2:מַלְכֵ֣י 3:זִמְרִ֗י 4:וְאֵת֙ 5:כָּל־ 6:מַלְכֵ֣י 7:עֵילָ֔ם 8:וְאֵ֖ת 9:כָּל־ 10:מַלְכֵ֥י 11:מָדָֽי׃
+EN: all the kings of Zimri, Elam, and Media;
+g 1 = all
+g 2 = the kings
+g 3 = of Zimri
+g 7 = Elam
+g 8 = and
+g 11 = Media
+s 0 4 = conjunctions and object markers implicit before the first two royal groups
+s 5 6 9 10 = the English heading all the kings has scope over the three lands
+
+@ 25:26
+HE: וְאֵ֣ת׀ כָּל־מַלְכֵ֣י הַצָּפ֗וֹן הַקְּרֹבִ֤ים וְהָֽרְחֹקִים֙ אִ֣ישׁ אֶל־אָחִ֔יו וְאֵת֙ כָּל־הַמַּמְלְכ֣וֹת הָאָ֔רֶץ אֲשֶׁ֖ר עַל־פְּנֵ֣י הָאֲדָמָ֑ה וּמֶ֥לֶךְ שֵׁשַׁ֖ךְ יִשְׁתֶּ֥ה אַחֲרֵיהֶֽם׃
+TOK: 0:וְאֵ֣ת׀ 1:כָּל־ 2:מַלְכֵ֣י 3:הַצָּפ֗וֹן 4:הַקְּרֹבִ֤ים 5:וְהָֽרְחֹקִים֙ 6:אִ֣ישׁ 7:אֶל־ 8:אָחִ֔יו 9:וְאֵת֙ 10:כָּל־ 11:הַמַּמְלְכ֣וֹת 12:הָאָ֔רֶץ 13:אֲשֶׁ֖ר 14:עַל־ 15:פְּנֵ֣י 16:הָאֲדָמָ֑ה 17:וּמֶ֥לֶךְ 18:שֵׁשַׁ֖ךְ 19:יִשְׁתֶּ֥ה 20:אַחֲרֵיהֶֽם׃
+EN: all#0 the#0 kings of#0 the#1 north, both near and far, one after#0 another—all#1 the#2 kingdoms on the#3 face of#1 the#4 earth. And after#1 all#2 of#2 them, the#5 king of#3 Sheshach will drink it too.
+g 1 = all#0
+g 2 = the#0 kings
+g 3 = of#0 the north
+g 5 = and far
+g 6 = one
+g 7 = after#0
+g 8 = another
+g 10 = all#1
+g 11 = the#2 kingdoms
+g 14 = on
+g 15 = the#3 face
+g 16 = of#1 the earth
+g 18 = of#3 Sheshach
+g 19 = will drink
+g 4 = near
+g 17 = And + the#5 king
+g 20 = after#1 + them
+s 0 = conjunction and object marker implicit before the first group
+s 9 = conjunction and marker implied in the appositional continuation after the dash
+s 12 = repeated earth noun is implicit in the first kingdom expression
+s 13 = relative marker implicit before the location on the earth's face
+t both = emphasis supplied for the two distances
+t all#2 of = scope supplied in the after-them phrase
+t it too = object and addition supplied with the last king drinking
+
+@ 25:27
+HE: וְאָמַרְתָּ֣ אֲלֵיהֶ֡ם כֹּֽה־אָמַר֩ יְהוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל שְׁת֤וּ וְשִׁכְרוּ֙ וּקְי֔וּ וְנִפְל֖וּ וְלֹ֣א תָק֑וּמוּ מִפְּנֵ֣י הַחֶ֔רֶב אֲשֶׁ֛ר אָנֹכִ֥י שֹׁלֵ֖חַ בֵּינֵיכֶֽם׃
+TOK: 0:וְאָמַרְתָּ֣ 1:אֲלֵיהֶ֡ם 2:כֹּֽה־ 3:אָמַר֩ 4:יְהוָ֨ה 5:צְבָא֜וֹת 6:אֱלֹהֵ֣י 7:יִשְׂרָאֵ֗ל 8:שְׁת֤וּ 9:וְשִׁכְרוּ֙ 10:וּקְי֔וּ 11:וְנִפְל֖וּ 12:וְלֹ֣א 13:תָק֑וּמוּ 14:מִפְּנֵ֣י 15:הַחֶ֔רֶב 16:אֲשֶׁ֛ר 17:אָנֹכִ֥י 18:שֹׁלֵ֖חַ 19:בֵּינֵיכֶֽם׃
+EN: “Then you#0 are to tell them that this is what the#0 LORD of#0 Hosts, the#1 God of#1 Israel, says: ‘Drink, get#0 drunk, and#0 vomit. Fall down and#1 never get#1 up again, because of#2 the#2 sword I will send among you#1.’
+g 2 = this is what
+g 3 = says
+g 4 = the#0 LORD
+g 5 = of#0 Hosts
+g 6 = the#1 God
+g 7 = of#1 Israel
+g 8 = Drink
+g 9 = get#0 drunk
+g 10 = and#0 vomit
+g 11 = Fall down
+g 12 = and#1 never
+g 13 = get#1 up again
+g 14 = because of
+g 15 = the#2 sword
+g 17 = I
+g 18 = will send
+g 19 = among you
+g 0 = Then you are to tell
+g 1 = them
+s 16 = relative marker is implicit in the sword I will send
+t that = English conjunction introducing the content of the command
+
+@ 25:28
+HE: וְהָיָ֗ה כִּ֧י יְמָאֲנ֛וּ לָקַֽחַת־הַכּ֥וֹס מִיָּדְךָ֖ לִשְׁתּ֑וֹת וְאָמַרְתָּ֣ אֲלֵיהֶ֗ם כֹּ֥ה אָמַ֛ר יְהוָ֥ה צְבָא֖וֹת שָׁת֥וֹ תִשְׁתּֽוּ׃
+TOK: 0:וְהָיָ֗ה 1:כִּ֧י 2:יְמָאֲנ֛וּ 3:לָקַֽחַת־ 4:הַכּ֥וֹס 5:מִיָּדְךָ֖ 6:לִשְׁתּ֑וֹת 7:וְאָמַרְתָּ֣ 8:אֲלֵיהֶ֗ם 9:כֹּ֥ה 10:אָמַ֛ר 11:יְהוָ֥ה 12:צְבָא֖וֹת 13:שָׁת֥וֹ 14:תִשְׁתּֽוּ׃
+EN: If they refuse to#0 take the#0 cup from your hand and drink#0 it#0, you are to#1 tell them that this is what the#1 LORD of Hosts says: ‘You most certainly must drink#1 it#1!
+g 1 = If
+g 2 = they refuse
+g 3 = to#0 take
+g 4 = the#0 cup
+g 5 = from your hand
+g 9 = this is what
+g 10 = says
+g 11 = the#1 LORD
+g 12 = of Hosts
+g 6 = drink#0
+g 7 = you are to tell
+g 8 = them
+g 13 14 = You most certainly must drink
+s 0 = introductory and it will be is implicit before the if clause
+t and = English connects the actions of taking and drinking
+t it#0 = object supplied for the first drinking verb
+t it#1 = object supplied for the second drinking verb
+t that = supplied connective before the speech formula
+
+@ 25:29
+HE: כִּי֩ הִנֵּ֨ה בָעִ֜יר אַשֶׁ֧ר נִֽקְרָא־שְׁמִ֣י עָלֶ֗יהָ אָֽנֹכִי֙ מֵחֵ֣ל לְהָרַ֔ע וְאַתֶּ֖ם הִנָּקֵ֣ה תִנָּק֑וּ לֹ֣א תִנָּק֔וּ כִּ֣י חֶ֗רֶב אֲנִ֤י קֹרֵא֙ עַל־כָּל־יֹשְׁבֵ֣י הָאָ֔רֶץ נְאֻ֖ם יְהוָ֥ה צְבָאֽוֹת׃
+TOK: 0:כִּי֩ 1:הִנֵּ֨ה 2:בָעִ֜יר 3:אַשֶׁ֧ר 4:נִֽקְרָא־ 5:שְׁמִ֣י 6:עָלֶ֗יהָ 7:אָֽנֹכִי֙ 8:מֵחֵ֣ל 9:לְהָרַ֔ע 10:וְאַתֶּ֖ם 11:הִנָּקֵ֣ה 12:תִנָּק֑וּ 13:לֹ֣א 14:תִנָּק֔וּ 15:כִּ֣י 16:חֶ֗רֶב 17:אֲנִ֤י 18:קֹרֵא֙ 19:עַל־ 20:כָּל־ 21:יֹשְׁבֵ֣י 22:הָאָ֔רֶץ 23:נְאֻ֖ם 24:יְהוָ֥ה 25:צְבָאֽוֹת׃
+EN: For behold, I#0 am#0 beginning to bring disaster on the#0 city that bears My Name, so how could you possibly go#0 unpunished#0? You will not go#1 unpunished#1, for I#1 am#1 calling down a sword upon all the#1 inhabitants of#0 the#2 earth, declares the#3 LORD of#1 Hosts.’
+g 0 = For
+g 1 = behold
+g 2 = on the city
+g 3 = that
+g 4 = bears
+g 5 = My Name
+g 7 = I#0
+g 8 = am#0 beginning
+g 9 = to bring disaster
+g 15 = for
+g 16 = a sword
+g 17 = I#1
+g 18 = am#1 calling down
+g 19 = upon
+g 20 = all
+g 21 = the#1 inhabitants
+g 22 = of#0 the earth
+g 23 = declares
+g 24 = the#3 LORD
+g 25 = of#1 Hosts
+g 10 = so + you
+g 11 12 = how could + possibly go unpunished
+g 13 = not
+g 14 = You will + go#1 unpunished
+s 6 = upon it is implicit when the city becomes the subject of bearing the name
+
+@ 25:30
+HE: וְאַתָּה֙ תִּנָּבֵ֣א אֲלֵיהֶ֔ם אֵ֥ת כָּל־הַדְּבָרִ֖ים הָאֵ֑לֶּה וְאָמַרְתָּ֣ אֲלֵיהֶ֗ם יְהוָ֞ה מִמָּר֤וֹם יִשְׁאָג֙ וּמִמְע֤וֹן קָדְשׁוֹ֙ יִתֵּ֣ן קוֹל֔וֹ שָׁאֹ֤ג יִשְׁאַג֙ עַל־נָוֵ֔הוּ הֵידָד֙ כְּדֹרְכִ֣ים יַֽעֲנֶ֔ה אֶ֥ל כָּל־יֹשְׁבֵ֖י הָאָֽרֶץ׃
+TOK: 0:וְאַתָּה֙ 1:תִּנָּבֵ֣א 2:אֲלֵיהֶ֔ם 3:אֵ֥ת 4:כָּל־ 5:הַדְּבָרִ֖ים 6:הָאֵ֑לֶּה 7:וְאָמַרְתָּ֣ 8:אֲלֵיהֶ֗ם 9:יְהוָ֞ה 10:מִמָּר֤וֹם 11:יִשְׁאָג֙ 12:וּמִמְע֤וֹן 13:קָדְשׁוֹ֙ 14:יִתֵּ֣ן 15:קוֹל֔וֹ 16:שָׁאֹ֤ג 17:יִשְׁאַג֙ 18:עַל־ 19:נָוֵ֔הוּ 20:הֵידָד֙ 21:כְּדֹרְכִ֣ים 22:יַֽעֲנֶ֔ה 23:אֶ֥ל 24:כָּל־ 25:יֹשְׁבֵ֖י 26:הָאָֽרֶץ׃
+EN: So you are to#0 prophesy all#0 these words against#0 them#0 and say to#1 them#1:  ‘The LORD will#0 roar#0 from#0 on high; He#0 will#1 raise His#0 voice from#1 His#1 holy habitation. He#1 will#2 roar#1 loudly over His#2 pasture; like those who tread the#0 grapes, He#2 will#3 call out with a shout against#1 all#1 the#1 inhabitants of the#2 earth.
+g 0 = So you
+g 1 = are to prophesy
+g 4 = all#0
+g 5 = words
+g 6 = these
+g 7 = and say
+g 8 = to#1 them
+g 9 = The LORD
+g 10 = from#0 on high
+g 11 = will#0 roar
+g 12 = from#1 + habitation
+g 13 = His#1 holy
+g 14 = He#0 will raise
+g 15 = His#0 voice
+g 16 17 = He#1 will roar loudly
+g 18 = over
+g 19 = His#2 pasture
+g 20 = with a shout
+g 22 = He#2 will call out
+g 23 = against#1
+g 24 = all#1
+g 25 = the#1 inhabitants
+g 26 = of the earth
+g 2 = against#0 them
+s 3 = direct-object marker before all these words
+g 21 = like those who tread
+t the#0 grapes = object supplied in the treading comparison
+
+@ 25:31
+HE: בָּ֤א שָׁאוֹן֙ עַד־קְצֵ֣ה הָאָ֔רֶץ כִּ֣י רִ֤יב לַֽיהוָה֙ בַּגּוֹיִ֔ם נִשְׁפָּ֥ט ה֖וּא לְכָל־בָּשָׂ֑ר הָרְשָׁעִ֛ים נְתָנָ֥ם לַחֶ֖רֶב נְאֻם־יְהוָֽה׃
+TOK: 0:בָּ֤א 1:שָׁאוֹן֙ 2:עַד־ 3:קְצֵ֣ה 4:הָאָ֔רֶץ 5:כִּ֣י 6:רִ֤יב 7:לַֽיהוָה֙ 8:בַּגּוֹיִ֔ם 9:נִשְׁפָּ֥ט 10:ה֖וּא 11:לְכָל־ 12:בָּשָׂ֑ר 13:הָרְשָׁעִ֛ים 14:נְתָנָ֥ם 15:לַחֶ֖רֶב 16:נְאֻם־ 17:יְהוָֽה׃
+EN: The tumult will resound to#0 the#0 ends of the#1 earth because the#2 LORD#0 brings#0 a charge against the#3 nations. He brings#1 judgment on all mankind and puts the#4 wicked to#1 the#5 sword,’” declares the#6 LORD#1.
+g 0 = will resound
+g 1 = The tumult
+g 2 = to#0
+g 3 = the#0 ends
+g 4 = of the earth
+g 5 = because
+g 6 = brings#0 a charge
+g 7 = the#2 LORD
+g 8 = against the nations
+g 9 = brings#1 judgment
+g 10 = He
+g 11 = on all
+g 12 = mankind
+g 13 = the#4 wicked
+g 15 = to#1 the sword
+g 16 = declares
+g 17 = the#6 LORD
+g 14 = puts
+t and = English connective supplied before the assertion about the wicked
+
+@ 25:32
+HE: כֹּ֤ה אָמַר֙ יְהוָ֣ה צְבָא֔וֹת הִנֵּ֥ה רָעָ֛ה יֹצֵ֖את מִגּ֣וֹי אֶל־גּ֑וֹי וְסַ֣עַר גָּד֔וֹל יֵע֖וֹר מִיַּרְכְּתֵי־אָֽרֶץ׃
+TOK: 0:כֹּ֤ה 1:אָמַר֙ 2:יְהוָ֣ה 3:צְבָא֔וֹת 4:הִנֵּ֥ה 5:רָעָ֛ה 6:יֹצֵ֖את 7:מִגּ֣וֹי 8:אֶל־ 9:גּ֑וֹי 10:וְסַ֣עַר 11:גָּד֔וֹל 12:יֵע֖וֹר 13:מִיַּרְכְּתֵי־ 14:אָֽרֶץ׃
+EN: This is#0 what the#0 LORD of#0 Hosts says:  “Behold! Disaster is#1 spreading from#0 nation#0 to nation#1; a mighty storm is#2 rising from#1 the#1 ends of#1 the#2 earth.”
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = of#0 Hosts
+g 4 = Behold
+g 5 = Disaster
+g 6 = is#1 spreading
+g 7 = from#0 nation
+g 8 = to
+g 9 = nation#1
+g 12 = is#2 rising
+g 13 = from#1 the ends
+g 14 = of#1 the earth
+g 10 = a + storm
+g 11 = mighty
+
+@ 25:33
+HE: וְהָי֞וּ חַֽלְלֵ֤י יְהוָה֙ בַּיּ֣וֹם הַה֔וּא מִקְצֵ֥ה הָאָ֖רֶץ וְעַד־קְצֵ֣ה הָאָ֑רֶץ לֹ֣א יִסָּפְד֗וּ וְלֹ֤א יֵאָֽסְפוּ֙ וְלֹ֣א יִקָּבֵ֔רוּ לְדֹ֛מֶן עַל־פְּנֵ֥י הָאֲדָמָ֖ה יִֽהְיֽוּ׃
+TOK: 0:וְהָי֞וּ 1:חַֽלְלֵ֤י 2:יְהוָה֙ 3:בַּיּ֣וֹם 4:הַה֔וּא 5:מִקְצֵ֥ה 6:הָאָ֖רֶץ 7:וְעַד־ 8:קְצֵ֣ה 9:הָאָ֑רֶץ 10:לֹ֣א 11:יִסָּפְד֗וּ 12:וְלֹ֤א 13:יֵאָֽסְפוּ֙ 14:וְלֹ֣א 15:יִקָּבֵ֔רוּ 16:לְדֹ֛מֶן 17:עַל־ 18:פְּנֵ֥י 19:הָאֲדָמָ֖ה 20:יִֽהְיֽוּ׃
+EN: Those slain by the#0 LORD on#0 that day will#0 be#0 spread from one end of the#1 earth to the#2 other. They#0 will#1 not be#1 mourned, gathered, or buried. They#1 will#2 be#2 like dung lying on#1 the#3 ground.
+g 1 = Those slain
+g 2 = by the LORD
+g 3 = on#0 + day
+g 4 = that
+g 5 = from + end
+g 6 = of the earth
+g 7 = to
+g 8 = the#2 other
+g 13 = gathered
+g 16 = like dung
+g 19 = the#3 ground
+g 20 = They#1 will be
+g 0 = will#0 be
+g 10 = not
+g 11 = They#0 will + be#1 mourned
+g 14 = or
+g 15 = buried
+g 17 18 = on#1
+s 9 = second occurrence of earth is shared by the English endpoints
+s 12 = repeated negative applies to gathered within the English list
+t one = first endpoint specified in the English comparison
+t spread = distributive action supplied with the first Hebrew be
+t lying = posture supplied with the comparison to dung
+
+@ 25:34
+HE: הֵילִ֨ילוּ הָרֹעִ֜ים וְזַעֲק֗וּ וְהִֽתְפַּלְּשׁוּ֙ אַדִּירֵ֣י הַצֹּ֔אן כִּֽי־מָלְא֥וּ יְמֵיכֶ֖ם לִטְב֑וֹחַ וּתְפוֹצ֣וֹתִיכֶ֔ם וּנְפַלְתֶּ֖ם כִּכְלִ֥י חֶמְדָּֽה׃
+TOK: 0:הֵילִ֨ילוּ 1:הָרֹעִ֜ים 2:וְזַעֲק֗וּ 3:וְהִֽתְפַּלְּשׁוּ֙ 4:אַדִּירֵ֣י 5:הַצֹּ֔אן 6:כִּֽי־ 7:מָלְא֥וּ 8:יְמֵיכֶ֖ם 9:לִטְב֑וֹחַ 10:וּתְפוֹצ֣וֹתִיכֶ֔ם 11:וּנְפַלְתֶּ֖ם 12:כִּכְלִ֥י 13:חֶמְדָּֽה׃
+EN: Wail, you#0 shepherds, and#0 cry out; roll in the#0 dust, you#1 leaders of#0 the#1 flock. For the#2 days of#1 your slaughter have come; you#2 will fall and#1 be shattered like fine pottery.
+g 0 = Wail
+g 2 = and#0 cry out
+g 3 = roll in the dust
+g 5 = of#0 the flock
+g 6 = For
+g 7 = have come
+g 10 = and#1 be shattered
+g 11 = you#2 will fall
+g 12 = like + pottery
+g 13 = fine
+g 1 = shepherds
+g 4 = leaders
+g 8 9 = the#2 days of your slaughter
+t you#0 = address pronoun supplied before shepherds
+t you#1 = address pronoun supplied before leaders
+
+@ 25:35
+HE: וְאָבַ֥ד מָנ֖וֹס מִן־הָֽרֹעִ֑ים וּפְלֵיטָ֖ה מֵאַדִּירֵ֥י הַצֹּֽאן׃
+TOK: 0:וְאָבַ֥ד 1:מָנ֖וֹס 2:מִן־ 3:הָֽרֹעִ֑ים 4:וּפְלֵיטָ֖ה 5:מֵאַדִּירֵ֥י 6:הַצֹּֽאן׃
+EN: Flight will#0 evade the#0 shepherds, and escape will#1 elude the#1 leaders of the#2 flock.
+g 0 = will#0 evade
+g 1 = Flight
+g 3 = the#0 shepherds
+g 4 = and escape
+g 5 = the#1 leaders
+g 6 = of the flock
+s 2 = source from is implicit when the shepherds become the direct object of evade
+t will#1 elude = parallel predicate supplied from the first flight description
+
+@ 25:36
+HE: ק֚וֹל צַעֲקַ֣ת הָֽרֹעִ֔ים וִֽילְלַ֖ת אַדִּירֵ֣י הַצֹּ֑אן כִּֽי־שֹׁדֵ֥ד יְהוָ֖ה אֶת־מַרְעִיתָֽם׃
+TOK: 0:ק֚וֹל 1:צַעֲקַ֣ת 2:הָֽרֹעִ֔ים 3:וִֽילְלַ֖ת 4:אַדִּירֵ֣י 5:הַצֹּ֑אן 6:כִּֽי־ 7:שֹׁדֵ֥ד 8:יְהוָ֖ה 9:אֶת־ 10:מַרְעִיתָֽם׃
+EN: Hear the#0 cry of#0 the#1 shepherds, the#2 wailing of#1 the#3 leaders of#2 the#4 flock, for the#5 LORD is destroying their pasture.
+g 2 = of#0 the shepherds
+g 3 = the#2 wailing
+g 4 = of#1 the leaders
+g 5 = of#2 the flock
+g 6 = for
+g 7 = is destroying
+g 8 = the#5 LORD
+g 10 = their pasture
+g 0 = Hear
+g 1 = the#0 cry
+s 9 = direct-object marker before the pasture
+
+@ 25:37
+HE: וְנָדַ֖מּוּ נְא֣וֹת הַשָּׁל֑וֹם מִפְּנֵ֖י חֲר֥וֹן אַף־יְהוָֽה׃
+TOK: 0:וְנָדַ֖מּוּ 1:נְא֣וֹת 2:הַשָּׁל֑וֹם 3:מִפְּנֵ֖י 4:חֲר֥וֹן 5:אַף־ 6:יְהוָֽה׃
+EN: The peaceful meadows have been silenced because of the LORD’s burning anger.
+g 0 = have been silenced
+g 3 = because of
+g 6 = the LORD’s
+g 1 = The + meadows
+g 2 = peaceful
+g 4 = burning
+g 5 = anger
+
+@ 25:38
+HE: עָזַ֥ב כַּכְּפִ֖יר סֻכּ֑וֹ כִּֽי־הָיְתָ֤ה אַרְצָם֙ לְשַׁמָּ֔ה מִפְּנֵי֙ חֲר֣וֹן הַיּוֹנָ֔ה וּמִפְּנֵ֖י חֲר֥וֹן אַפּֽוֹ׃
+TOK: 0:עָזַ֥ב 1:כַּכְּפִ֖יר 2:סֻכּ֑וֹ 3:כִּֽי־ 4:הָיְתָ֤ה 5:אַרְצָם֙ 6:לְשַׁמָּ֔ה 7:מִפְּנֵי֙ 8:חֲר֣וֹן 9:הַיּוֹנָ֔ה 10:וּמִפְּנֵ֖י 11:חֲר֥וֹן 12:אַפּֽוֹ׃
+EN: He has#0 left His den like a#0 lion, for their land has#1 been made a#1 desolation by the#0 sword of#0 the#1 oppressor, and because of#1 the#2 fierce anger of#2 the#3 LORD.
+g 0 = He has left
+g 1 = like a lion
+g 2 = His den
+g 3 = for
+g 4 = has#1 been made
+g 5 = their land
+g 6 = a#1 desolation
+g 7 = by
+g 9 = of#0 the oppressor
+g 10 = and because
+g 11 = of#1 the fierce
+g 12 = anger
+s 8 = active variant jer-25-38: installed burning anger differs from sword in some Hebrew manuscripts and Swete
+t the#0 sword = active variant jer-25-38: BSB follows the sword reading in its note
+t of#2 the LORD = proper name supplied to identify the possessive suffix on the final anger noun

@@ -1,6 +1,6 @@
 # BSB Jeremiah 16: author review (Codex)
 
-All 21 verses checked against the draft from Berean's table. 246 of the 321 draft links were kept, 75 changed, 0 were removed, and 12 were added. `fromtext` reported 0 problems and `check --strict` passed.
+All 21 verses checked against the draft from Berean's table. 246 of the 321 draft links were kept, 75 changed, 0 were removed, and 13 were added. `fromtext` reported 0 problems and `check --strict` passed.
 
 ## Changed from the draft
 
@@ -11,7 +11,7 @@ All 21 verses checked against the draft from Berean's table. 246 of the 321 draf
 ## Non-obvious decisions
 
 - 16:7. “Food” is supplied with the verb for breaking a portion. The introductory purpose and the affected family remain separate from the food or cup being given.
-- 16:9, 16:19. Each sound or voice expression occurs twice in Hebrew, condensed around the corresponding English pairs. The English specifies “idols” as the worthless things inherited.
+- 16:9, 16:19. Each sound or voice expression occurs twice in Hebrew. The first token carries the English noun, and the second takes the conjunction alone. The English specifies “idols” as the worthless things inherited.
 
 ## Readings (rule 43) and doubts
 
