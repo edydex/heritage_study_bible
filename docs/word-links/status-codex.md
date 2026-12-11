@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT, Judges complete through both review passes. 618 installed verses in 21 chapters. The peer retained 8,264 groups and replaced 92 with 77. Checked 37 registered readings and followed 10. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
 - UKRK OT, Nehemiah complete through both review passes. 406 installed verses in 13 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
 
 - UKRK OT reader handoff for Claude. The current reader's link-label generator receives a book-level “Hebrew” label in the Old Testament. With UKRK enabled in a local fixture, it produces “Hebrew 4:1” for Ukrainian Daniel 3:31, although the installed source row is Aramaic. Please use the original anchor's language metadata when displaying cross-reference labels as part of enabling UKRK. The offsets and physical source IDs are verified independently.

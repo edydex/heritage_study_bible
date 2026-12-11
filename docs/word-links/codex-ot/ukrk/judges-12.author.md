@@ -1,0 +1,10 @@
+# UKRK-R Judges 12 · author review
+
+I checked all 15 verses and 192 groups against the installed Hebrew. The Jephthah conflict and the successive judges follow the same displayed order in both editions. The physical references are `Judg.12.1`–`Judg.12.15`. Compile and installed-source checks pass.
+
+- At 12:1 both editions name the north, with opposing direction in the Ukrainian phrase and the Hebrew directional form. The Ukrainian preposition од remains separately gapped. At 12:3 Ukrainian sets willingness to accompany him where Hebrew uses the verb rescue. The distinct components remain explicitly unlinked. The Hebrew life-in-hand idiom corresponds to the Ukrainian risk expression, with the life noun anchored separately.
+- `judg-12-2`, `source-text`. Ukrainian describes mutual conflict with Ammon, as does the Hebrew clause. The reported Greek variant supplies the Ammonites' action oppressing him after the boundary. Pinned Swete Judges 12:2 has no corresponding additional action verb.
+- `judg-12-4`, `source-text`. Ukrainian retains the stated reason, the Ephraimite fugitives epithet, and both geographical names. The pinned Swete likewise retains the motivating clause, while the registry reports its omission in some Greek manuscripts.
+- In 12:5–6 the recognition question and the conditional answer stay distinct. The first password carries its Ukrainian gloss колос on the same anchor. The mispronounced password keeps a separate anchor, and the forty-two thousand remain individually accounted for.
+- `judg-12-7`, `source-text` on the final location. Ukrainian specifies one unspecified Gileadite city, compatible with the Hebrew plural region. Pinned Swete Judges 12:7 explicitly gives his city and also has sixty where both the installed Hebrew and Ukrainian give six. Neither Greek detail is forced into the Ukrainian links.
+- At 12:9 the daughters sent away and the daughters brought in have separate count and motion groups. At 12:14 the Hebrew construct for grandsons supplies one Ukrainian word and the two generations' numbers are separate. The patronymics and local names in 12:13–15 retain their own anchors.
