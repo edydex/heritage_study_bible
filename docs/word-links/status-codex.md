@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT, Ezra complete through both review passes. 280 installed verses in 10 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
 - UKRK OT, Zechariah complete through both review passes. 211 installed verses in 14 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
 
 - UKRK OT, Hosea complete through both review passes. 197 installed verses in 14 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
