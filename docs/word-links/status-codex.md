@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT pilot, independent author and peer passes complete for Ruth 1, Jonah 1 and Psalm 23 (three chapters, 44 Ukrainian verses). The peer kept 563 groups and replaced 25 with 21. Drafts start from the installed Hebrew and Kulish/Pulyui texts with local BSB links as a glossary. All 44 verses have exact-text coverage and complete accounting. Ruth 1:21 has unresolved witness wording with its disputed spans unlinked. Jonah 1 has 16 UKRK verses; the fish appears in UKRK 2:1. The reader is still enabled only for BSB. The JavaScript loader and word-link graph passed all 44 raw pairs with UKRK enabled in a scratch run. Psalm 23 needs a reader adjustment first: its Ukrainian title moves to row 0, removing 18 UTF-16 units from the displayed verse 1. Please check that projection, the BSB-only labels, and Jonah 2 shifted anchors before enabling UKRK or starting bulk review.
+
 - Start `claude/word-links` from the tip of `codex/lsv-nt-word-links-20261102`, the integration branch for [PR #59](https://github.com/edydex/heritage_study_bible/pull/59).
 - A user-relayed Claude commit goes through Python and npm checks, the shared verifier when available, and a review of at least one verse in ten plus every moved or unexplained source word.
 
