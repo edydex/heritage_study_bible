@@ -1,0 +1,522 @@
+# Old Testament BSB review: Isaiah 49
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 49:1
+HE: שִׁמְע֤וּ אִיִּים֙ אֵלַ֔י וְהַקְשִׁ֥יבוּ לְאֻמִּ֖ים מֵרָח֑וֹק יְהוָה֙ מִבֶּ֣טֶן קְרָאָ֔נִי מִמְּעֵ֥י אִמִּ֖י הִזְכִּ֥יר שְׁמִֽי׃
+TOK: 0:שִׁמְע֤וּ 1:אִיִּים֙ 2:אֵלַ֔י 3:וְהַקְשִׁ֥יבוּ 4:לְאֻמִּ֖ים 5:מֵרָח֑וֹק 6:יְהוָה֙ 7:מִבֶּ֣טֶן 8:קְרָאָ֔נִי 9:מִמְּעֵ֥י 10:אִמִּ֖י 11:הִזְכִּ֥יר 12:שְׁמִֽי׃
+EN: Listen to Me#0, O#0 islands; pay attention, O#1 distant peoples:   The LORD called Me#1 from#0 the#0 womb; from#1 the#1 body of My mother He named Me#2.
+g 0 = Listen
+g 1 = O#0 islands
+g 2 = to Me
+g 3 = pay attention
+g 6 = The LORD
+g 7 = from#0 the womb
+g 8 = called Me
+g 9 = from#1 the body
+g 10 = of My mother
+g 4 = O#1 + peoples
+g 5 = distant
+g 11 12 = He named Me
+
+@ 49:2
+HE: וַיָּ֤שֶׂם פִּי֙ כְּחֶ֣רֶב חַדָּ֔ה בְּצֵ֥ל יָד֖וֹ הֶחְבִּיאָ֑נִי וַיְשִׂימֵ֙נִי֙ לְחֵ֣ץ בָּר֔וּר בְּאַשְׁפָּת֖וֹ הִסְתִּירָֽנִי׃
+TOK: 0:וַיָּ֤שֶׂם 1:פִּי֙ 2:כְּחֶ֣רֶב 3:חַדָּ֔ה 4:בְּצֵ֥ל 5:יָד֖וֹ 6:הֶחְבִּיאָ֑נִי 7:וַיְשִׂימֵ֙נִי֙ 8:לְחֵ֣ץ 9:בָּר֔וּר 10:בְּאַשְׁפָּת֖וֹ 11:הִסְתִּירָֽנִי׃
+EN: He#0 made#0 My mouth like#0 a#0 sharp sword; He#1 hid#0 Me#0 in#0 the shadow of His#0 hand. He#2 made#1 Me#1 like#1 a#1 polished arrow; He#3 hid#1 Me#2 in#1 His#1 quiver.
+g 0 = He#0 made
+g 1 = My mouth
+g 4 = in#0 the shadow
+g 5 = of His hand
+g 6 = He#1 hid Me
+g 7 = He#2 made Me
+g 10 = in#1 His quiver
+g 11 = He#3 hid Me
+g 2 = like#0 a + sword
+g 3 = sharp
+g 8 = like#1 a + arrow
+g 9 = polished
+
+@ 49:3
+HE: וַיֹּ֥אמֶר לִ֖י עַבְדִּי־אָ֑תָּה יִשְׂרָאֵ֕ל אֲשֶׁר־בְּךָ֖ אֶתְפָּאָֽר׃
+TOK: 0:וַיֹּ֥אמֶר 1:לִ֖י 2:עַבְדִּי־ 3:אָ֑תָּה 4:יִשְׂרָאֵ֕ל 5:אֲשֶׁר־ 6:בְּךָ֖ 7:אֶתְפָּאָֽר׃
+EN: He said to Me, “You are My#0 Servant, Israel, in whom I will display My#1 glory.”
+g 0 = He said
+g 1 = to Me
+g 2 = My#0 Servant
+g 3 = You
+g 4 = Israel
+g 7 = I will display My glory
+g 5 6 = in whom
+t are = supplied copula before My Servant
+
+@ 49:4
+HE: וַאֲנִ֤י אָמַ֙רְתִּי֙ לְרִ֣יק יָגַ֔עְתִּי לְתֹ֥הוּ וְהֶ֖בֶל כֹּחִ֣י כִלֵּ֑יתִי אָכֵן֙ מִשְׁפָּטִ֣י אֶת־יְהוָ֔ה וּפְעֻלָּתִ֖י אֶת־אֱלֹהָֽי׃
+TOK: 0:וַאֲנִ֤י 1:אָמַ֙רְתִּי֙ 2:לְרִ֣יק 3:יָגַ֔עְתִּי 4:לְתֹ֥הוּ 5:וְהֶ֖בֶל 6:כֹּחִ֣י 7:כִלֵּ֑יתִי 8:אָכֵן֙ 9:מִשְׁפָּטִ֣י 10:אֶת־ 11:יְהוָ֔ה 12:וּפְעֻלָּתִ֖י 13:אֶת־ 14:אֱלֹהָֽי׃
+EN: But I#0 said, “I#1 have#0 labored in#0 vain, I#2 have#1 spent My#0 strength in#1 futility and#0 vanity; yet My#1 vindication is#0 with#0 the LORD, and#1 My#2 reward is#1 with#1 My#3 God.”
+g 0 = But I
+g 1 = said
+g 2 = in#0 vain
+g 3 = I#1 have labored
+g 4 = in#1 futility
+g 5 = and#0 vanity
+g 6 = My#0 strength
+g 7 = I#2 have spent
+g 8 = yet
+g 9 = My#1 vindication
+g 11 = the LORD
+g 12 = and#1 My reward
+g 14 = My#3 God
+g 10 = with#0
+g 13 = with#1
+t is#0 = supplied copula with the first comitative preposition
+t is#1 = supplied copula with the second comitative preposition
+
+@ 49:5
+HE: וְעַתָּ֣ה׀ אָמַ֣ר יְהוָ֗ה יֹצְרִ֤י מִבֶּ֙טֶן֙ לְעֶ֣בֶד ל֔וֹ לְשׁוֹבֵ֤ב יַֽעֲקֹב֙ אֵלָ֔יו וְיִשְׂרָאֵ֖ל לא יֵאָסֵ֑ף וְאֶכָּבֵד֙ בְּעֵינֵ֣י יְהוָ֔ה וֵאלֹהַ֖י הָיָ֥ה עֻזִּֽי׃
+TOK: 0:וְעַתָּ֣ה׀ 1:אָמַ֣ר 2:יְהוָ֗ה 3:יֹצְרִ֤י 4:מִבֶּ֙טֶן֙ 5:לְעֶ֣בֶד 6:ל֔וֹ 7:לְשׁוֹבֵ֤ב 8:יַֽעֲקֹב֙ 9:אֵלָ֔יו 10:וְיִשְׂרָאֵ֖ל 11:לא 12:יֵאָסֵ֑ף 13:וְאֶכָּבֵד֙ 14:בְּעֵינֵ֣י 15:יְהוָ֔ה 16:וֵאלֹהַ֖י 17:הָיָ֥ה 18:עֻזִּֽי׃
+EN: And now says the#0 LORD#0, who formed Me from the#1 womb to#0 be#0 His Servant, to#1 bring Jacob back to#2 Him#0, that Israel might be#1 gathered to#3 Him#1— for I am honored in the#2 sight of the#3 LORD#1, and My#0 God is My#1 strength—
+g 0 = And now
+g 1 = says
+g 2 = the#0 LORD
+g 4 = from the womb
+g 9 = to#2 Him
+g 10 = that Israel
+g 13 = for I am honored
+g 14 = in the sight
+g 15 = of the LORD
+g 16 = and My God
+g 17 = is
+g 18 = My#1 strength
+g 3 = formed Me
+g 5 = to#0 be + Servant
+g 6 = His
+g 7 = to#1 bring + back
+g 8 = Jacob
+g 11 = to#3 Him
+g 12 = might be gathered
+t who = English relative introducing the formative action
+
+@ 49:6
+HE: וַיֹּ֗אמֶר נָקֵ֨ל מִֽהְיוֹתְךָ֥ לִי֙ עֶ֔בֶד לְהָקִים֙ אֶת־שִׁבְטֵ֣י יַעֲקֹ֔ב ונצירי יִשְׂרָאֵ֖ל לְהָשִׁ֑יב וּנְתַתִּ֙יךָ֙ לְא֣וֹר גּוֹיִ֔ם לִֽהְי֥וֹת יְשׁוּעָתִ֖י עַד־קְצֵ֥ה הָאָֽרֶץ׃
+TOK: 0:וַיֹּ֗אמֶר 1:נָקֵ֨ל 2:מִֽהְיוֹתְךָ֥ 3:לִי֙ 4:עֶ֔בֶד 5:לְהָקִים֙ 6:אֶת־ 7:שִׁבְטֵ֣י 8:יַעֲקֹ֔ב 9:ונצירי 10:יִשְׂרָאֵ֖ל 11:לְהָשִׁ֑יב 12:וּנְתַתִּ֙יךָ֙ 13:לְא֣וֹר 14:גּוֹיִ֔ם 15:לִֽהְי֥וֹת 16:יְשׁוּעָתִ֖י 17:עַד־ 18:קְצֵ֥ה 19:הָאָֽרֶץ׃
+EN: He says: “It is not enough for#0 You#0 to#0 be My#0 Servant, to#1 raise up the#0 tribes of#0 Jacob, and to#2 restore the#1 protected ones of#1 Israel. I will also make You#1 a light for#1 the#2 nations, to#3 bring My#1 salvation to#4 the#3 ends of#2 the#4 earth.”
+g 0 = He says
+g 1 = It is not enough
+g 2 = for#0 You to be
+g 3 = My#0
+g 4 = Servant
+g 5 = to#1 raise up
+g 7 = the#0 tribes
+g 8 = of#0 Jacob
+g 9 = the#1 protected
+g 10 = ones of Israel
+g 11 = and to restore
+g 14 = for#1 the nations
+g 15 = to#3 bring
+g 16 = My#1 salvation
+g 17 = to#4
+g 18 = the#3 ends
+g 19 = of#2 the earth
+g 12 = I will also make You
+g 13 = a light
+s 6 = object marker without separate English wording
+
+@ 49:7
+HE: כֹּ֣ה אָֽמַר־יְהוָה֩ גֹּאֵ֨ל יִשְׂרָאֵ֜ל קְדוֹשׁ֗וֹ לִבְזֹה־נֶ֜פֶשׁ לִמְתָ֤עֵֽב גּוֹי֙ לְעֶ֣בֶד מֹשְׁלִ֔ים מְלָכִים֙ יִרְא֣וּ וָקָ֔מוּ שָׂרִ֖ים וְיִֽשְׁתַּחֲוּ֑וּ לְמַ֤עַן יְהוָה֙ אֲשֶׁ֣ר נֶאֱמָ֔ן קְדֹ֥שׁ יִשְׂרָאֵ֖ל וַיִּבְחָרֶֽךָּ׃
+TOK: 0:כֹּ֣ה 1:אָֽמַר־ 2:יְהוָה֩ 3:גֹּאֵ֨ל 4:יִשְׂרָאֵ֜ל 5:קְדוֹשׁ֗וֹ 6:לִבְזֹה־ 7:נֶ֜פֶשׁ 8:לִמְתָ֤עֵֽב 9:גּוֹי֙ 10:לְעֶ֣בֶד 11:מֹשְׁלִ֔ים 12:מְלָכִים֙ 13:יִרְא֣וּ 14:וָקָ֔מוּ 15:שָׂרִ֖ים 16:וְיִֽשְׁתַּחֲוּ֑וּ 17:לְמַ֤עַן 18:יְהוָה֙ 19:אֲשֶׁ֣ר 20:נֶאֱמָ֔ן 21:קְדֹ֥שׁ 22:יִשְׂרָאֵ֖ל 23:וַיִּבְחָרֶֽךָּ׃
+EN: Thus says the#0 LORD#0, the#1 Redeemer and#0 Holy#0 One#0 of#0 Israel#0, to#0 Him who#0 was despised and#1 abhorred by the#2 nation, to#1 the#3 Servant of#1 rulers:   “Kings will#0 see You#0 and#2 rise, and#3 princes will#1 bow down, because of#2 the#4 LORD#1, who#1 is faithful, the#5 Holy#1 One#1 of#3 Israel#1, who#2 has chosen You#1.”
+g 0 = Thus
+g 1 = says
+g 2 = the#0 LORD
+g 3 = the#1 Redeemer
+g 4 = of#0 Israel
+g 7 = to#0 Him who
+g 8 = abhorred
+g 9 = by the nation
+g 10 = to#1 the Servant
+g 11 = of#1 rulers
+g 12 = Kings
+g 13 = will#0 see You
+g 14 = and#2 rise
+g 16 = will#1 bow down
+g 17 = because of
+g 18 = the#4 LORD
+g 19 = who#1
+g 20 = is faithful
+g 23 = who#2 has chosen You
+g 5 = Holy#0 One
+g 15 = princes
+g 21 = the#5 Holy One
+g 22 = of#3 Israel
+s 6 = isa-49-7: BSB prints the Scrolls reading for the participle
+t was despised = isa-49-7: BSB prints the Scrolls reading for the participle
+t and#0 = English conjunction before Holy One
+t and#1 = English conjunction before abhorred
+t and#3 = English coordinates the two royal clauses
+
+@ 49:8
+HE: כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה בְּעֵ֤ת רָצוֹן֙ עֲנִיתִ֔יךָ וּבְי֥וֹם יְשׁוּעָ֖ה עֲזַרְתִּ֑יךָ וְאֶצָּרְךָ֗ וְאֶתֶּנְךָ֙ לִבְרִ֣ית עָ֔ם לְהָקִ֣ים אֶ֔רֶץ לְהַנְחִ֖יל נְחָל֥וֹת שֹׁמֵמֽוֹת׃
+TOK: 0:כֹּ֣ה׀ 1:אָמַ֣ר 2:יְהוָ֗ה 3:בְּעֵ֤ת 4:רָצוֹן֙ 5:עֲנִיתִ֔יךָ 6:וּבְי֥וֹם 7:יְשׁוּעָ֖ה 8:עֲזַרְתִּ֑יךָ 9:וְאֶצָּרְךָ֗ 10:וְאֶתֶּנְךָ֙ 11:לִבְרִ֣ית 12:עָ֔ם 13:לְהָקִ֣ים 14:אֶ֔רֶץ 15:לְהַנְחִ֖יל 16:נְחָל֥וֹת 17:שֹׁמֵמֽוֹת׃
+EN: This is what the#0 LORD says:  “In the#1 time of#0 favor I#0 will#0 answer You#0, and#0 in the#2 day of#1 salvation I#1 will#1 help You#1; I#2 will#2 keep You#2 and#1 appoint You#3 to#0 be a covenant for the#3 people, to#1 restore the#4 land, to#2 apportion its desolate inheritances,
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = In the time
+g 4 = of#0 favor
+g 5 = I#0 will answer You
+g 6 = and#0 in the day
+g 7 = of#1 salvation
+g 8 = I#1 will help You
+g 9 = I#2 will keep You
+g 10 = and#1 appoint You
+g 11 = to#0 be a covenant
+g 12 = for the people
+g 13 = to#1 restore
+g 14 = the#4 land
+g 15 = to#2 apportion
+g 16 = inheritances
+g 17 = desolate
+t its = supplied land ownership before inheritances
+
+@ 49:9
+HE: לֵאמֹ֤ר לַֽאֲסוּרִים֙ צֵ֔אוּ לַאֲשֶׁ֥ר בַּחֹ֖שֶׁךְ הִגָּל֑וּ עַל־דְּרָכִ֣ים יִרְע֔וּ וּבְכָל־שְׁפָיִ֖ים מַרְעִיתָֽם׃
+TOK: 0:לֵאמֹ֤ר 1:לַֽאֲסוּרִים֙ 2:צֵ֔אוּ 3:לַאֲשֶׁ֥ר 4:בַּחֹ֖שֶׁךְ 5:הִגָּל֑וּ 6:עַל־ 7:דְּרָכִ֣ים 8:יִרְע֔וּ 9:וּבְכָל־ 10:שְׁפָיִ֖ים 11:מַרְעִיתָֽם׃
+EN: to#0 say to#1 the#0 prisoners, ‘Come out,’ and#0 to#2 those in darkness, ‘Show yourselves.’ They will feed along the#1 pathways, and#1 find pasture on every barren hill.
+g 0 = to#0 say
+g 1 = to#1 the prisoners
+g 2 = Come out
+g 3 = and#0 to those
+g 4 = in darkness
+g 5 = Show yourselves
+g 6 = along
+g 7 = the#1 pathways
+g 8 = They will feed
+g 9 = and#1 + on every
+g 10 = barren hill
+g 11 = pasture
+t find = implied verb renders the Hebrew nominal clause in English
+
+@ 49:10
+HE: לֹ֤א יִרְעָ֙בוּ֙ וְלֹ֣א יִצְמָ֔אוּ וְלֹא־יַכֵּ֥ם שָׁרָ֖ב וָשָׁ֑מֶשׁ כִּי־מְרַחֲמָ֣ם יְנַהֲגֵ֔ם וְעַל־מַבּ֥וּעֵי מַ֖יִם יְנַהֲלֵֽם׃
+TOK: 0:לֹ֤א 1:יִרְעָ֙בוּ֙ 2:וְלֹ֣א 3:יִצְמָ֔אוּ 4:וְלֹא־ 5:יַכֵּ֥ם 6:שָׁרָ֖ב 7:וָשָׁ֑מֶשׁ 8:כִּי־ 9:מְרַחֲמָ֣ם 10:יְנַהֲגֵ֔ם 11:וְעַל־ 12:מַבּ֥וּעֵי 13:מַ֖יִם 14:יְנַהֲלֵֽם׃
+EN: They will#0 not hunger or#0 thirst, nor will#1 scorching heat or#1 sun beat down on#0 them#0. For He who has compassion on#1 them#1 will#2 guide them#2 and lead them#3 beside springs of water.
+g 0 = They will not
+g 1 = hunger
+g 4 = nor will
+g 5 = beat down on them
+g 6 = scorching heat
+g 7 = or#1 sun
+g 8 = For
+g 9 = He who has compassion on them
+g 10 = will#2 guide them
+g 12 = springs
+g 13 = of water
+g 2 = or#0
+g 3 = thirst
+g 11 = and + beside
+g 14 = lead them
+
+@ 49:11
+HE: וְשַׂמְתִּ֥י כָל־הָרַ֖י לַדָּ֑רֶךְ וּמְסִלֹּתַ֖י יְרֻמֽוּן׃
+TOK: 0:וְשַׂמְתִּ֥י 1:כָל־ 2:הָרַ֖י 3:לַדָּ֑רֶךְ 4:וּמְסִלֹּתַ֖י 5:יְרֻמֽוּן׃
+EN: I will#0 turn all My#0 mountains into roads, and My#1 highways will#1 be raised up.
+g 0 = I will turn
+g 1 = all
+g 2 = My#0 mountains
+g 3 = into roads
+g 4 = and My highways
+g 5 = will#1 be raised up
+
+@ 49:12
+HE: הִנֵּה־אֵ֕לֶּה מֵרָח֖וֹק יָבֹ֑אוּ וְהִֽנֵּה־אֵ֙לֶּה֙ מִצָּפ֣וֹן וּמִיָּ֔ם וְאֵ֖לֶּה מֵאֶ֥רֶץ סִינִֽים׃
+TOK: 0:הִנֵּה־ 1:אֵ֕לֶּה 2:מֵרָח֖וֹק 3:יָבֹ֑אוּ 4:וְהִֽנֵּה־ 5:אֵ֙לֶּה֙ 6:מִצָּפ֣וֹן 7:וּמִיָּ֔ם 8:וְאֵ֖לֶּה 9:מֵאֶ֥רֶץ 10:סִינִֽים׃
+EN: Behold, they will come from#0 far away, from#1 the#0 north and#0 from#2 the#1 west, and#1 from#3 the#2 land of Aswan.”
+g 0 = Behold
+g 1 = they
+g 2 = from#0 far away
+g 3 = will come
+g 6 = from#1 the north
+g 7 = and#0 from the west
+g 8 = and#1
+g 9 = from#3 the land
+s 4 5 = repeated deictic phrase implicit in the English list
+s 10 = isa-49-12: BSB prints the Scrolls place name
+t of Aswan = isa-49-12: BSB prints the Scrolls place name
+
+@ 49:13
+HE: רָנּ֤וּ שָׁמַ֙יִם֙ וְגִ֣ילִי אָ֔רֶץ יפצחו הָרִ֖ים רִנָּ֑ה כִּֽי־נִחַ֤ם יְהוָה֙ עַמּ֔וֹ וַעֲנִיָּ֖ו יְרַחֵֽם׃
+TOK: 0:רָנּ֤וּ 1:שָׁמַ֙יִם֙ 2:וְגִ֣ילִי 3:אָ֔רֶץ 4:יפצחו 5:הָרִ֖ים 6:רִנָּ֑ה 7:כִּֽי־ 8:נִחַ֤ם 9:יְהוָה֙ 10:עַמּ֔וֹ 11:וַעֲנִיָּ֖ו 12:יְרַחֵֽם׃
+EN: Shout for joy, O#0 heavens; rejoice, O#1 earth; break forth in song, O#2 mountains! For the LORD has comforted His#0 people, and He will have compassion on His#1 afflicted ones.
+g 0 = Shout for joy
+g 1 = O#0 heavens
+g 2 = rejoice
+g 3 = O#1 earth
+g 4 = break forth
+g 5 = O#2 mountains
+g 6 = in song
+g 7 = For
+g 8 = has comforted
+g 9 = the LORD
+g 10 = His#0 people
+g 11 = and + on His afflicted ones
+g 12 = He will have compassion
+
+@ 49:14
+HE: וַתֹּ֥אמֶר צִיּ֖וֹן עֲזָבַ֣נִי יְהוָ֑ה וַאדֹנָ֖י שְׁכֵחָֽנִי׃
+TOK: 0:וַתֹּ֥אמֶר 1:צִיּ֖וֹן 2:עֲזָבַ֣נִי 3:יְהוָ֑ה 4:וַאדֹנָ֖י 5:שְׁכֵחָֽנִי׃
+EN: But Zion said, “The LORD has#0 forsaken me#0; the Lord has#1 forgotten me#1!”
+g 0 = But + said
+g 1 = Zion
+g 2 = has#0 forsaken me
+g 3 = The LORD
+g 4 = the Lord
+g 5 = has#1 forgotten me
+
+@ 49:15
+HE: הֲתִשְׁכַּ֤ח אִשָּׁה֙ עוּלָ֔הּ מֵרַחֵ֖ם בֶּן־בִּטְנָ֑הּ גַּם־אֵ֣לֶּה תִשְׁכַּ֔חְנָה וְאָנֹכִ֖י לֹ֥א אֶשְׁכָּחֵֽךְ׃
+TOK: 0:הֲתִשְׁכַּ֤ח 1:אִשָּׁה֙ 2:עוּלָ֔הּ 3:מֵרַחֵ֖ם 4:בֶּן־ 5:בִּטְנָ֑הּ 6:גַּם־ 7:אֵ֣לֶּה 8:תִשְׁכַּ֔חְנָה 9:וְאָנֹכִ֖י 10:לֹ֥א 11:אֶשְׁכָּחֵֽךְ׃
+EN: “Can a woman forget#0 her#0 nursing child, or lack compassion for the son of her#1 womb? Even if she could forget#1, I will not forget#2 you!
+g 2 = her#0 nursing child
+g 3 = or lack compassion
+g 4 = for the son
+g 5 = of her womb
+g 6 = Even if
+g 7 = she
+g 8 = could forget
+g 10 = not
+g 11 = forget#2 you
+g 0 = Can + forget#0
+g 1 = a woman
+g 9 = I will
+
+@ 49:16
+HE: הֵ֥ן עַל־כַּפַּ֖יִם חַקֹּתִ֑יךְ חוֹמֹתַ֥יִךְ נֶגְדִּ֖י תָּמִֽיד׃
+TOK: 0:הֵ֥ן 1:עַל־ 2:כַּפַּ֖יִם 3:חַקֹּתִ֑יךְ 4:חוֹמֹתַ֥יִךְ 5:נֶגְדִּ֖י 6:תָּמִֽיד׃
+EN: Behold, I have inscribed you on the palms of My hands; your walls are ever before Me.
+g 0 = Behold
+g 1 = on
+g 2 = the palms of My hands
+g 3 = I have inscribed you
+g 4 = your walls
+g 5 = before Me
+g 6 = ever
+t are = supplied copula introducing the adverb
+
+@ 49:17
+HE: מִֽהֲר֖וּ בָּנָ֑יִךְ מְהָֽרְסַ֥יִךְ וּמַחֲרִבַ֖יִךְ מִמֵּ֥ךְ יֵצֵֽאוּ׃
+TOK: 0:מִֽהֲר֖וּ 1:בָּנָ֑יִךְ 2:מְהָֽרְסַ֥יִךְ 3:וּמַחֲרִבַ֖יִךְ 4:מִמֵּ֥ךְ 5:יֵצֵֽאוּ׃
+EN: Your builders hasten back; your destroyers and wreckers depart from you.
+g 2 = your destroyers
+g 3 = and wreckers
+g 4 = from you
+g 5 = depart
+g 0 = hasten
+s 1 = isa-49-17: BSB prints the Scrolls consonants for builders
+t Your builders = isa-49-17: BSB prints the Scrolls reading
+t back = contextual direction supplied with hasten
+
+@ 49:18
+HE: שְׂאִֽי־סָבִ֤יב עֵינַ֙יִךְ֙ וּרְאִ֔י כֻּלָּ֖ם נִקְבְּצ֣וּ בָֽאוּ־לָ֑ךְ חַי־אָ֣נִי נְאֻם־יְהוָ֗ה כִּ֤י כֻלָּם֙ כָּעֲדִ֣י תִלְבָּ֔שִׁי וּֽתְקַשְּׁרִ֖ים כַּכַּלָּֽה׃
+TOK: 0:שְׂאִֽי־ 1:סָבִ֤יב 2:עֵינַ֙יִךְ֙ 3:וּרְאִ֔י 4:כֻּלָּ֖ם 5:נִקְבְּצ֣וּ 6:בָֽאוּ־ 7:לָ֑ךְ 8:חַי־ 9:אָ֣נִי 10:נְאֻם־ 11:יְהוָ֗ה 12:כִּ֤י 13:כֻלָּם֙ 14:כָּעֲדִ֣י 15:תִלְבָּ֔שִׁי 16:וּֽתְקַשְּׁרִ֖ים 17:כַּכַּלָּֽה׃
+EN: Lift up your eyes and#0 look around. They all#0 gather together; they come to you#0. As surely as#0 I live,” declares the LORD, “you#1 will wear them#0 all#1 as#1 jewelry and#1 put them#1 on like a bride.
+g 0 = Lift up
+g 1 = around
+g 2 = your eyes
+g 3 = and#0 look
+g 4 = They all
+g 5 = gather together
+g 6 = they come
+g 7 = to you
+g 10 = declares
+g 11 = the LORD
+g 13 = all#1
+g 14 = as#1 jewelry
+g 15 = you#1 will wear them
+g 16 = and#1 put them on
+g 17 = like a bride
+g 8 9 = As surely as I live
+s 12 = clause-introducing particle taken in English quotation punctuation
+
+@ 49:19
+HE: כִּ֤י חָרְבֹתַ֙יִךְ֙ וְשֹׁ֣מְמֹתַ֔יִךְ וְאֶ֖רֶץ הֲרִֽסֻתֵ֑יךְ כִּ֤י עַתָּה֙ תֵּצְרִ֣י מִיּוֹשֵׁ֔ב וְרָחֲק֖וּ מְבַלְּעָֽיִךְ׃
+TOK: 0:כִּ֤י 1:חָרְבֹתַ֙יִךְ֙ 2:וְשֹׁ֣מְמֹתַ֔יִךְ 3:וְאֶ֖רֶץ 4:הֲרִֽסֻתֵ֑יךְ 5:כִּ֤י 6:עַתָּה֙ 7:תֵּצְרִ֣י 8:מִיּוֹשֵׁ֔ב 9:וְרָחֲק֖וּ 10:מְבַלְּעָֽיִךְ׃
+EN: For your#0 ruined and#0 desolate places and#1 your#1 ravaged land will#0 now indeed be#0 too small for your#2 people, and#2 those who devoured you will#1 be#1 far away.
+g 0 = For
+g 5 = indeed
+g 8 = for your people
+g 1 = your#0 ruined
+g 2 = and#0 desolate places
+g 3 = and#1 + land
+g 4 = your#1 ravaged
+g 6 = now
+g 7 = will#0 + be#0 too small
+g 9 = and#2 + will#1 be far away
+g 10 = those who devoured you
+
+@ 49:20
+HE: ע֚וֹד יֹאמְר֣וּ בְאָזְנַ֔יִךְ בְּנֵ֖י שִׁכֻּלָ֑יִךְ צַר־לִ֥י הַמָּק֖וֹם גְּשָׁה־לִּ֥י וְאֵשֵֽׁבָה׃
+TOK: 0:ע֚וֹד 1:יֹאמְר֣וּ 2:בְאָזְנַ֔יִךְ 3:בְּנֵ֖י 4:שִׁכֻּלָ֑יִךְ 5:צַר־ 6:לִ֥י 7:הַמָּק֖וֹם 8:גְּשָׁה־ 9:לִּ֥י 10:וְאֵשֵֽׁבָה׃
+EN: Yet the children of your#0 bereavement will say in your#1 hearing, ‘This place is too small for#0 us#0; make room for#1 us#1 to live here.’
+g 0 = Yet
+g 1 = will say
+g 2 = in your hearing
+g 3 = the children
+g 4 = of your bereavement
+g 7 = This place
+g 8 = make room
+g 9 = for#1 us
+g 10 = to live here
+g 5 = too small
+g 6 = for#0 us
+t is = supplied copula before too small
+
+@ 49:21
+HE: וְאָמַ֣רְתְּ בִּלְבָבֵ֗ךְ מִ֤י יָֽלַד־לִי֙ אֶת־אֵ֔לֶּה וַאֲנִ֥י שְׁכוּלָ֖ה וְגַלְמוּדָ֑ה גֹּלָ֣ה׀ וְסוּרָ֗ה וְאֵ֙לֶּה֙ מִ֣י גִדֵּ֔ל הֵ֤ן אֲנִי֙ נִשְׁאַ֣רְתִּי לְבַדִּ֔י אֵ֖לֶּה אֵיפֹ֥ה הֵֽם׃
+TOK: 0:וְאָמַ֣רְתְּ 1:בִּלְבָבֵ֗ךְ 2:מִ֤י 3:יָֽלַד־ 4:לִי֙ 5:אֶת־ 6:אֵ֔לֶּה 7:וַאֲנִ֥י 8:שְׁכוּלָ֖ה 9:וְגַלְמוּדָ֑ה 10:גֹּלָ֣ה׀ 11:וְסוּרָ֗ה 12:וְאֵ֙לֶּה֙ 13:מִ֣י 14:גִדֵּ֔ל 15:הֵ֤ן 16:אֲנִי֙ 17:נִשְׁאַ֣רְתִּי 18:לְבַדִּ֔י 19:אֵ֖לֶּה 20:אֵיפֹ֥ה 21:הֵֽם׃
+EN: Then you will say in your heart, ‘Who has#0 begotten these for me? I#0 was#0 bereaved and#0 barren; I#1 was#1 exiled and#1 rejected. So who has#1 reared them? Look, I#2 was#2 left all alone, so where did they come from?’”
+g 0 = Then you will say
+g 1 = in your heart
+g 2 = Who
+g 3 = has#0 begotten
+g 4 = for me
+g 6 = these
+g 7 = I#0
+g 8 = bereaved
+g 9 = and#0 barren
+g 10 = I#1 was exiled
+g 11 = and#1 rejected
+g 15 = Look
+g 16 = I#2
+g 17 = was#2 left
+g 18 = all alone
+g 20 = where
+g 12 = So + them
+g 13 = who
+g 14 = has#1 reared
+g 19 21 = they
+s 5 = object marker without separate English wording
+t was#0 = supplied copula in the first nominal clause
+t so = supplied transition into the question
+t did = supplied interrogative auxiliary
+t come from = English explicates the question about origin
+
+@ 49:22
+HE: כֹּֽה־אָמַ֞ר אֲדֹנָ֣י יְהוִ֗ה הִנֵּ֨ה אֶשָּׂ֤א אֶל־גּוֹיִם֙ יָדִ֔י וְאֶל־עַמִּ֖ים אָרִ֣ים נִסִּ֑י וְהֵבִ֤יאוּ בָנַ֙יִךְ֙ בְּחֹ֔צֶן וּבְנֹתַ֖יִךְ עַל־כָּתֵ֥ף תִּנָּשֶֽׂאנָה׃
+TOK: 0:כֹּֽה־ 1:אָמַ֞ר 2:אֲדֹנָ֣י 3:יְהוִ֗ה 4:הִנֵּ֨ה 5:אֶשָּׂ֤א 6:אֶל־ 7:גּוֹיִם֙ 8:יָדִ֔י 9:וְאֶל־ 10:עַמִּ֖ים 11:אָרִ֣ים 12:נִסִּ֑י 13:וְהֵבִ֤יאוּ 14:בָנַ֙יִךְ֙ 15:בְּחֹ֔צֶן 16:וּבְנֹתַ֖יִךְ 17:עַל־ 18:כָּתֵ֥ף 19:תִּנָּשֶֽׂאנָה׃
+EN: This is what the#0 Lord GOD says:  “Behold, I will#0 lift up My#0 hand to#0 the#1 nations, and#0 raise My#1 banner to#1 the#2 peoples. They will#1 bring your#0 sons in their#0 arms and#1 carry your#1 daughters on their#1 shoulders.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = Behold
+g 5 = I will lift up
+g 6 = to#0
+g 7 = the#1 nations
+g 8 = My#0 hand
+g 10 = the#2 peoples
+g 12 = My#1 banner
+g 13 = They will bring
+g 14 = your#0 sons
+g 15 = in their arms
+g 17 = on
+g 18 = their#1 shoulders
+g 9 = and#0 + to#1
+g 11 = raise
+g 16 = and#1 + your#1 daughters
+g 19 = carry
+
+@ 49:23
+HE: וְהָי֨וּ מְלָכִ֜ים אֹֽמְנַ֗יִךְ וְשָׂרֽוֹתֵיהֶם֙ מֵינִ֣יקֹתַ֔יִךְ אַפַּ֗יִם אֶ֚רֶץ יִשְׁתַּ֣חֲווּ לָ֔ךְ וַעֲפַ֥ר רַגְלַ֖יִךְ יְלַחֵ֑כוּ וְיָדַ֙עַתְּ֙ כִּֽי־אֲנִ֣י יְהוָ֔ה אֲשֶׁ֥ר לֹֽא־יֵבֹ֖שׁוּ קֹוָֽי׃
+TOK: 0:וְהָי֨וּ 1:מְלָכִ֜ים 2:אֹֽמְנַ֗יִךְ 3:וְשָׂרֽוֹתֵיהֶם֙ 4:מֵינִ֣יקֹתַ֔יִךְ 5:אַפַּ֗יִם 6:אֶ֚רֶץ 7:יִשְׁתַּ֣חֲווּ 8:לָ֔ךְ 9:וַעֲפַ֥ר 10:רַגְלַ֖יִךְ 11:יְלַחֵ֑כוּ 12:וְיָדַ֙עַתְּ֙ 13:כִּֽי־ 14:אֲנִ֣י 15:יְהוָ֔ה 16:אֲשֶׁ֥ר 17:לֹֽא־ 18:יֵבֹ֖שׁוּ 19:קֹוָֽי׃
+EN: Kings will#0 be#0 your#0 foster fathers, and#0 their queens your#1 nursing mothers. They will#1 bow to#0 you#0 facedown and#1 lick the#0 dust at your#2 feet. Then you#1 will#2 know that I am the#1 LORD; those who hope in Me will#3 never be#1 put to#1 shame.”
+g 0 = will#0 be
+g 1 = Kings
+g 2 = your#0 foster fathers
+g 3 = and#0 their queens
+g 4 = your#1 nursing mothers
+g 7 = They will bow
+g 8 = to#0 you
+g 9 = the#0 dust
+g 10 = at your feet
+g 11 = and#1 lick
+g 12 = Then you will know
+g 13 = that
+g 14 = I
+g 15 = the#1 LORD
+g 16 = those who
+g 17 = will#3 never
+g 18 = be#1 put to shame
+g 19 = hope in Me
+g 5 6 = facedown
+t am = supplied copula with the independent I
+
+@ 49:24
+HE: הֲיֻקַּ֥ח מִגִּבּ֖וֹר מַלְק֑וֹחַ וְאִם־שְׁבִ֥י צַדִּ֖יק יִמָּלֵֽט׃
+TOK: 0:הֲיֻקַּ֥ח 1:מִגִּבּ֖וֹר 2:מַלְק֑וֹחַ 3:וְאִם־ 4:שְׁבִ֥י 5:צַדִּ֖יק 6:יִמָּלֵֽט׃
+EN: Can the#0 plunder be#0 snatched from the#1 mighty, or the#2 captives of a tyrant be#1 delivered?
+g 1 = from the mighty
+g 3 = or
+g 4 = the#2 captives
+g 6 = be#1 delivered
+g 0 = Can + be#0 snatched
+g 2 = the#0 plunder
+s 5 = isa-49-24: BSB prints the tyrant reading
+t of a tyrant = isa-49-24: BSB prints the tyrant reading
+
+@ 49:25
+HE: כִּי־כֹ֣ה׀ אָמַ֣ר יְהוָ֗ה גַּם־שְׁבִ֤י גִבּוֹר֙ יֻקָּ֔ח וּמַלְק֥וֹחַ עָרִ֖יץ יִמָּלֵ֑ט וְאֶת־יְרִיבֵךְ֙ אָנֹכִ֣י אָרִ֔יב וְאֶת־בָּנַ֖יִךְ אָנֹכִ֥י אוֹשִֽׁיעַ׃
+TOK: 0:כִּי־ 1:כֹ֣ה׀ 2:אָמַ֣ר 3:יְהוָ֗ה 4:גַּם־ 5:שְׁבִ֤י 6:גִבּוֹר֙ 7:יֻקָּ֔ח 8:וּמַלְק֥וֹחַ 9:עָרִ֖יץ 10:יִמָּלֵ֑ט 11:וְאֶת־ 12:יְרִיבֵךְ֙ 13:אָנֹכִ֣י 14:אָרִ֔יב 15:וְאֶת־ 16:בָּנַ֖יִךְ 17:אָנֹכִ֥י 18:אוֹשִֽׁיעַ׃
+EN: Indeed, this is what the#0 LORD says:  “Even the#1 captives of#0 the#2 mighty will#0 be#0 taken away, and#0 the#3 plunder of#1 the#4 tyrant will#1 be#1 retrieved; I#0 will#2 contend#0 with#0 those who contend#1 with#1 you, and#1 I#1 will#3 save your children.
+g 0 = Indeed
+g 1 = this is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = Even
+g 5 = the#1 captives
+g 6 = of#0 the mighty
+g 7 = will#0 be taken away
+g 8 = and#0 the plunder
+g 9 = of#1 the tyrant
+g 10 = will#1 be retrieved
+g 11 = with#0
+g 12 = those who contend with you
+g 13 = I#0
+g 14 = will#2 contend
+g 16 = your children
+g 18 = will#3 save
+g 15 = and#1
+g 17 = I#1
+
+@ 49:26
+HE: וְהַאֲכַלְתִּ֤י אֶת־מוֹנַ֙יִךְ֙ אֶת־בְּשָׂרָ֔ם וְכֶעָסִ֖יס דָּמָ֣ם יִשְׁכָּר֑וּן וְיָדְע֣וּ כָל־בָּשָׂ֗ר כִּ֣י אֲנִ֤י יְהוָה֙ מֽוֹשִׁיעֵ֔ךְ וְגֹאֲלֵ֖ךְ אֲבִ֥יר יַעֲקֹֽב׃
+TOK: 0:וְהַאֲכַלְתִּ֤י 1:אֶת־ 2:מוֹנַ֙יִךְ֙ 3:אֶת־ 4:בְּשָׂרָ֔ם 5:וְכֶעָסִ֖יס 6:דָּמָ֣ם 7:יִשְׁכָּר֑וּן 8:וְיָדְע֣וּ 9:כָל־ 10:בָּשָׂ֗ר 11:כִּ֣י 12:אֲנִ֤י 13:יְהוָה֙ 14:מֽוֹשִׁיעֵ֔ךְ 15:וְגֹאֲלֵ֖ךְ 16:אֲבִ֥יר 17:יַעֲקֹֽב׃
+EN: I#0 will#0 make your#0 oppressors eat their#0 own#0 flesh; they will#1 be drunk on their#1 own#1 blood, as with wine. Then all mankind will#2 know that I#1, the#0 LORD, am your#1 Savior and your#2 Redeemer, the#1 Mighty One of Jacob.”
+g 4 = their#0 own flesh
+g 6 = on their own blood
+g 8 = Then + will#2 know
+g 9 = all
+g 10 = mankind
+g 11 = that
+g 13 = the#0 LORD
+g 15 = and your Redeemer
+g 0 = I#0 will make + eat
+g 2 = your#0 oppressors
+g 5 = as with wine
+g 7 = they will be drunk
+g 12 = I#1
+g 14 = your#1 Savior
+g 16 = the#1 Mighty One
+g 17 = of Jacob
+t am = supplied copula with I
+s 1 3 = object markers without separate English wording
