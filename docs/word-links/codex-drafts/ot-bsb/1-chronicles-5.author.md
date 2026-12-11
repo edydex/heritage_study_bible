@@ -1,5 +1,7 @@
 # BSB 1 Chronicles 5: author review (Codex)
 
+All 26 verses checked against the draft from Berean's table. 228 of the 273 draft links were kept, 44 changed, 1 removed, and 5 added. `fromtext` reported 0 problems and `check --strict` passed.
+
 ## Changed from the draft
 
 - Separated BSB's introduction and restated names from the local Hebrew at 5:1, 5:10–11, and 5:20–21. Restored the prepositions and noun phrases at 5:9 and 5:15–17. Joined the full Hebrew numbers at 5:18 and 5:21.

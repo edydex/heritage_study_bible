@@ -1,0 +1,345 @@
+# Old Testament BSB review: 1 Chronicles 18
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 18:1
+HE: וַיְהִי֙ אַחֲרֵי־כֵ֔ן וַיַּ֥ךְ דָּוִ֛יד אֶת־פְּלִשְׁתִּ֖ים וַיַּכְנִיעֵ֑ם וַיִּקַּ֛ח אֶת־גַּ֥ת וּבְנֹתֶ֖יהָ מִיַּ֥ד פְּלִשְׁתִּֽים׃
+TOK: 0:וַיְהִי֙ 1:אַחֲרֵי־ 2:כֵ֔ן 3:וַיַּ֥ךְ 4:דָּוִ֛יד 5:אֶת־ 6:פְּלִשְׁתִּ֖ים 7:וַיַּכְנִיעֵ֑ם 8:וַיִּקַּ֛ח 9:אֶת־ 10:גַּ֥ת 11:וּבְנֹתֶ֖יהָ 12:מִיַּ֥ד 13:פְּלִשְׁתִּֽים׃
+EN: Some time later, David defeated the#0 Philistines#0, subdued them, and#0 took Gath and#1 its villages from the#1 hand of the#2 Philistines#1.
+g 3 = defeated
+g 4 = David
+g 6 = the#0 Philistines
+g 7 = subdued them
+g 8 = and#0 took
+g 10 = Gath
+g 11 = and#1 its villages
+g 12 = from the hand
+g 13 = of the Philistines
+g 1 2 = Some time later
+s 0 = The event-introducing verb is implicit in the temporal opening.
+s 5 9 = Direct-object markers without separate English wording.
+
+@ 18:2
+HE: וַיַּ֖ךְ אֶת־מוֹאָ֑ב וַיִּהְי֤וּ מוֹאָב֙ עֲבָדִ֣ים לְדָוִ֔יד נֹשְׂאֵ֖י מִנְחָֽה׃
+TOK: 0:וַיַּ֖ךְ 1:אֶת־ 2:מוֹאָ֑ב 3:וַיִּהְי֤וּ 4:מוֹאָב֙ 5:עֲבָדִ֣ים 6:לְדָוִ֔יד 7:נֹשְׂאֵ֖י 8:מִנְחָֽה׃
+EN: David#0 also defeated the Moabites, and#0 they became subject to David#1 and#1 brought him tribute.
+g 0 = also defeated
+g 2 = the Moabites
+g 3 = and#0 + became
+g 4 = they
+g 5 = subject
+g 6 = to David
+g 8 = tribute
+g 7 = brought
+s 1 = Direct-object marker without separate English wording.
+t David#0 = English supplies the continuing subject from the preceding verse.
+t and#1 = English coordinates the tributary action with subjection.
+t him = English repeats David as the recipient of tribute.
+
+@ 18:3
+HE: וַיַּ֥ךְ דָּוִ֛יד אֶת־הֲדַדְעֶ֥זֶר מֶֽלֶךְ־צוֹבָ֖ה חֲמָ֑תָה בְּלֶכְתּ֕וֹ לְהַצִּ֥יב יָד֖וֹ בִּֽנְהַר־פְּרָֽת׃
+TOK: 0:וַיַּ֥ךְ 1:דָּוִ֛יד 2:אֶת־ 3:הֲדַדְעֶ֥זֶר 4:מֶֽלֶךְ־ 5:צוֹבָ֖ה 6:חֲמָ֑תָה 7:בְּלֶכְתּ֕וֹ 8:לְהַצִּ֥יב 9:יָד֖וֹ 10:בִּֽנְהַר־ 11:פְּרָֽת׃
+EN: As far as Hamath, David also defeated King Hadadezer of Zobah, who had marched out to establish his dominion along the Euphrates River.
+g 0 = also defeated
+g 1 = David
+g 3 = Hadadezer
+g 4 = King
+g 5 = of Zobah
+g 6 = As far as Hamath
+g 7 = who had marched out
+g 8 = to establish
+g 9 = his dominion
+g 10 = along + River
+g 11 = the Euphrates
+s 2 = Direct-object marker without separate English wording.
+
+@ 18:4
+HE: וַיִּלְכֹּד֩ דָּוִ֨יד מִמֶּ֜נּוּ אֶ֣לֶף רֶ֗כֶב וְשִׁבְעַ֤ת אֲלָפִים֙ פָּֽרָשִׁ֔ים וְעֶשְׂרִ֥ים אֶ֖לֶף אִ֣ישׁ רַגְלִ֑י וַיְעַקֵּ֤ר דָּוִיד֙ אֶת־כָּל־הָרֶ֔כֶב וַיּוֹתֵ֥ר מִמֶּ֖נּוּ מֵ֥אָה רָֽכֶב׃
+TOK: 0:וַיִּלְכֹּד֩ 1:דָּוִ֨יד 2:מִמֶּ֜נּוּ 3:אֶ֣לֶף 4:רֶ֗כֶב 5:וְשִׁבְעַ֤ת 6:אֲלָפִים֙ 7:פָּֽרָשִׁ֔ים 8:וְעֶשְׂרִ֥ים 9:אֶ֖לֶף 10:אִ֣ישׁ 11:רַגְלִ֑י 12:וַיְעַקֵּ֤ר 13:דָּוִיד֙ 14:אֶת־ 15:כָּל־ 16:הָרֶ֔כֶב 17:וַיּוֹתֵ֥ר 18:מִמֶּ֖נּוּ 19:מֵ֥אָה 20:רָֽכֶב׃
+EN: David captured from him a#0 thousand#0 chariots#0, seven thousand#1 charioteers, and#0 twenty thousand#2 foot soldiers, and#1 he#0 hamstrung all the#0 horses except a#1 hundred he#1 kept for the#1 chariots#1.
+g 0 = captured
+g 1 = David
+g 2 = from him
+g 3 = a#0 thousand
+g 4 = chariots#0
+g 5 = seven
+g 6 = thousand#1
+g 7 = charioteers
+g 8 = and#0 twenty
+g 9 = thousand#2
+g 10 11 = foot soldiers
+g 15 = all
+g 16 = the#0 horses
+g 17 = he#1 kept
+g 20 = for the chariots
+g 12 = and#1 + hamstrung
+g 13 = he#0
+g 18 = except
+g 19 = a#1 hundred
+s 14 = Direct-object marker without separate English wording.
+
+@ 18:5
+HE: וַיָּבֹא֙ אֲרַ֣ם דַּרְמֶ֔שֶׂק לַעְז֕וֹר לַהֲדַדְעֶ֖זֶר מֶ֣לֶךְ צוֹבָ֑ה וַיַּ֤ךְ דָּוִיד֙ בַּאֲרָ֔ם עֶשְׂרִֽים־וּשְׁנַ֥יִם אֶ֖לֶף אִֽישׁ׃
+TOK: 0:וַיָּבֹא֙ 1:אֲרַ֣ם 2:דַּרְמֶ֔שֶׂק 3:לַעְז֕וֹר 4:לַהֲדַדְעֶ֖זֶר 5:מֶ֣לֶךְ 6:צוֹבָ֑ה 7:וַיַּ֤ךְ 8:דָּוִיד֙ 9:בַּאֲרָ֔ם 10:עֶשְׂרִֽים־ 11:וּשְׁנַ֥יִם 12:אֶ֖לֶף 13:אִֽישׁ׃
+EN: When the Arameans of#0 Damascus came to help King Hadadezer of#1 Zobah, David struck down twenty-two thousand men.
+g 0 = When + came
+g 1 = the Arameans
+g 2 = of#0 Damascus
+g 3 = to help
+g 4 = Hadadezer
+g 5 = King
+g 6 = of#1 Zobah
+g 7 = struck down
+g 8 = David
+g 12 = thousand
+g 10 11 = twenty-two
+g 13 = men
+s 9 = The BSB does not repeat Aram before the count of men struck down.
+
+@ 18:6
+HE: וַיָּ֤שֶׂם דָּוִיד֙ בַּאֲרַ֣ם דַּרְמֶ֔שֶׂק וַיְהִ֤י אֲרָם֙ לְדָוִ֔יד עֲבָדִ֖ים נֹשְׂאֵ֣י מִנְחָ֑ה וַיּ֤וֹשַׁע יְהוָה֙ לְדָוִ֔יד בְּכֹ֖ל אֲשֶׁ֥ר הָלָֽךְ׃
+TOK: 0:וַיָּ֤שֶׂם 1:דָּוִיד֙ 2:בַּאֲרַ֣ם 3:דַּרְמֶ֔שֶׂק 4:וַיְהִ֤י 5:אֲרָם֙ 6:לְדָוִ֔יד 7:עֲבָדִ֖ים 8:נֹשְׂאֵ֣י 9:מִנְחָ֑ה 10:וַיּ֤וֹשַׁע 11:יְהוָה֙ 12:לְדָוִ֔יד 13:בְּכֹ֖ל 14:אֲשֶׁ֥ר 15:הָלָֽךְ׃
+EN: Then he#0 placed garrisons in Aram of Damascus, and#0 the#0 Arameans became subject to David#0 and#1 brought him tribute. So the#1 LORD made David#1 victorious wherever he#1 went.
+g 2 = in Aram
+g 3 = of Damascus
+g 4 = and#0 + became
+g 5 = the#0 Arameans
+g 6 = to David
+g 7 = subject
+g 9 = tribute
+g 11 = the#1 LORD
+g 15 = he#1 went
+g 8 = brought
+g 10 = So + made + victorious
+g 12 = David#1
+g 13 14 = wherever
+s 0 1 = Variant place 1chr-18-6; the registered addition includes garrisons and its immediate carriers stay unlinked.
+t Then he placed garrisons = Variant place 1chr-18-6; the BSB follows the additional object attested in the Septuagint and Vulgate.
+t and#1 = English coordinates the tributary action with subjection.
+t him = English repeats David as the recipient of tribute.
+
+@ 18:7
+HE: וַיִּקַּ֣ח דָּוִ֗יד אֵ֚ת שִׁלְטֵ֣י הַזָּהָ֔ב אֲשֶׁ֣ר הָי֔וּ עַ֖ל עַבְדֵ֣י הֲדַדְעָ֑זֶר וַיְבִיאֵ֖ם יְרוּשָׁלִָֽם׃
+TOK: 0:וַיִּקַּ֣ח 1:דָּוִ֗יד 2:אֵ֚ת 3:שִׁלְטֵ֣י 4:הַזָּהָ֔ב 5:אֲשֶׁ֣ר 6:הָי֔וּ 7:עַ֖ל 8:עַבְדֵ֣י 9:הֲדַדְעָ֑זֶר 10:וַיְבִיאֵ֖ם 11:יְרוּשָׁלִָֽם׃
+EN: And David took the#0 gold shields that belonged to#0 the#1 officers of Hadadezer and brought them to#1 Jerusalem.
+g 0 = And + took
+g 1 = David
+g 5 = that
+g 6 = belonged
+g 7 = to#0
+g 8 = the#1 officers
+g 9 = of Hadadezer
+g 3 = the#0 + shields
+g 4 = gold
+g 10 = and brought them to
+g 11 = Jerusalem
+s 2 = Direct-object marker without separate English wording.
+
+@ 18:8
+HE: וּמִטִּבְחַ֤ת וּמִכּוּן֙ עָרֵ֣י הֲדַדְעֶ֔זֶר לָקַ֥ח דָּוִ֛יד נְחֹ֖שֶׁת רַבָּ֣ה מְאֹ֑ד בָּ֣הּ׀ עָשָׂ֣ה שְׁלֹמֹ֗ה אֶת־יָ֤ם הַנְּחֹ֙שֶׁת֙ וְאֶת־הָֽעַמּוּדִ֔ים וְאֵ֖ת כְּלֵ֥י הַנְּחֹֽשֶׁת׃
+TOK: 0:וּמִטִּבְחַ֤ת 1:וּמִכּוּן֙ 2:עָרֵ֣י 3:הֲדַדְעֶ֔זֶר 4:לָקַ֥ח 5:דָּוִ֛יד 6:נְחֹ֖שֶׁת 7:רַבָּ֣ה 8:מְאֹ֑ד 9:בָּ֣הּ׀ 10:עָשָׂ֣ה 11:שְׁלֹמֹ֗ה 12:אֶת־ 13:יָ֤ם 14:הַנְּחֹ֙שֶׁת֙ 15:וְאֶת־ 16:הָֽעַמּוּדִ֔ים 17:וְאֵ֖ת 18:כְּלֵ֥י 19:הַנְּחֹֽשֶׁת׃
+EN: And from Tibhath and#0 Cun, cities of#0 Hadadezer, David took a large amount of#1 bronze#0, with which Solomon made the#0 bronze#1 Sea, the#1 pillars, and#1 various bronze#2 articles.
+g 0 = And from Tibhath
+g 1 = and#0 Cun
+g 2 = cities
+g 3 = of#0 Hadadezer
+g 4 = took
+g 5 = David
+g 6 = of#1 bronze
+g 9 = with which
+g 10 = made
+g 11 = Solomon
+g 16 = the#1 pillars
+g 18 = articles
+g 19 = bronze#2
+g 7 8 = a large amount
+g 13 = the#0 + Sea
+g 14 = bronze#1
+g 17 = and#1
+s 12 = Direct-object marker without separate English wording.
+s 15 = A comma carries the coordination before the pillars.
+t various = English supplies the characterization of the collected articles.
+
+@ 18:9
+HE: וַיִּשְׁמַ֕ע תֹּ֖עוּ מֶ֣לֶךְ חֲמָ֑ת כִּ֚י הִכָּ֣ה דָוִ֔יד אֶת־כָּל־חֵ֖יל הֲדַדְעֶ֥זֶר מֶֽלֶךְ־צוֹבָֽה׃
+TOK: 0:וַיִּשְׁמַ֕ע 1:תֹּ֖עוּ 2:מֶ֣לֶךְ 3:חֲמָ֑ת 4:כִּ֚י 5:הִכָּ֣ה 6:דָוִ֔יד 7:אֶת־ 8:כָּל־ 9:חֵ֖יל 10:הֲדַדְעֶ֥זֶר 11:מֶֽלֶךְ־ 12:צוֹבָֽה׃
+EN: When King Tou of#0 Hamath heard that David had defeated the entire army of#1 Hadadezer king of#2 Zobah,
+g 0 = When + heard
+g 1 = Tou
+g 2 = King
+g 3 = of#0 Hamath
+g 4 = that
+g 5 = had defeated
+g 6 = David
+g 8 = the entire
+g 9 = army
+g 10 = of#1 Hadadezer
+g 11 = king
+g 12 = of#2 Zobah
+s 7 = Direct-object marker without separate English wording.
+
+@ 18:10
+HE: וַיִּשְׁלַ֣ח אֶת־הֲדֽוֹרָם־בְּנ֣וֹ אֶל־הַמֶּֽלֶךְ־דָּ֠וִיד לשאול־ל֨וֹ לְשָׁל֜וֹם וּֽלְבָרֲכ֗וֹ עַל֩ אֲשֶׁ֨ר נִלְחַ֤ם בַּהֲדַדְעֶ֙זֶר֙ וַיַּכֵּ֔הוּ כִּי־אִ֛ישׁ מִלְחֲמ֥וֹת תֹּ֖עוּ הָיָ֣ה הֲדַדְעָ֑זֶר וְכֹ֗ל כְּלֵ֛י זָהָ֥ב וָכֶ֖סֶף וּנְחֹֽשֶׁת׃
+TOK: 0:וַיִּשְׁלַ֣ח 1:אֶת־ 2:הֲדֽוֹרָם־ 3:בְּנ֣וֹ 4:אֶל־ 5:הַמֶּֽלֶךְ־ 6:דָּ֠וִיד 7:לשאול־ 8:ל֨וֹ 9:לְשָׁל֜וֹם 10:וּֽלְבָרֲכ֗וֹ 11:עַל֩ 12:אֲשֶׁ֨ר 13:נִלְחַ֤ם 14:בַּהֲדַדְעֶ֙זֶר֙ 15:וַיַּכֵּ֔הוּ 16:כִּי־ 17:אִ֛ישׁ 18:מִלְחֲמ֥וֹת 19:תֹּ֖עוּ 20:הָיָ֣ה 21:הֲדַדְעָ֑זֶר 22:וְכֹ֗ל 23:כְּלֵ֛י 24:זָהָ֥ב 25:וָכֶ֖סֶף 26:וּנְחֹֽשֶׁת׃
+EN: he sent his son Hadoram#0 to greet King David and#0 bless him for fighting and#1 defeating Hadadezer, who had been at war with Tou. Hadoram#1 brought all kinds of#0 articles of#1 gold and#2 silver and#3 bronze,
+g 0 = he sent
+g 2 = Hadoram#0
+g 3 = his son
+g 5 = King
+g 6 = David
+g 13 = fighting
+g 14 = Hadadezer
+g 15 = and#1 defeating
+g 19 = with Tou
+g 20 = had been
+g 22 = all kinds
+g 23 = of#0 articles
+g 24 = of#1 gold
+g 25 = and#2 silver
+g 26 = and#3 bronze
+g 7 9 = to greet // Written לשאול; read לִשְׁאָל, in the idiom of asking about welfare.
+g 10 = and#0 bless him
+g 11 12 = for
+g 17 18 = at war
+g 21 = who // English resumes the named subject with a relative pronoun.
+s 1 = Direct-object marker without separate English wording.
+s 4 = The addressee is implicit in the BSB's expression sent his son to greet King David.
+s 8 = The BSB does not repeat the addressee of the greeting.
+s 16 = The explanation is rendered as a relative clause without an explicit for.
+t Hadoram#1 brought = English supplies the carrier and action in the separate list of goods.
+
+@ 18:11
+HE: גַּם־אֹתָ֗ם הִקְדִּ֞ישׁ הַמֶּ֤לֶךְ דָּוִיד֙ לַיהוָ֔ה עִם־הַכֶּ֙סֶף֙ וְהַזָּהָ֔ב אֲשֶׁ֥ר נָשָׂ֖א מִכָּל־הַגּוֹיִ֑ם מֵֽאֱד֤וֹם וּמִמּוֹאָב֙ וּמִבְּנֵ֣י עַמּ֔וֹן וּמִפְּלִשְׁתִּ֖ים וּמֵֽעֲמָלֵֽק׃
+TOK: 0:גַּם־ 1:אֹתָ֗ם 2:הִקְדִּ֞ישׁ 3:הַמֶּ֤לֶךְ 4:דָּוִיד֙ 5:לַיהוָ֔ה 6:עִם־ 7:הַכֶּ֙סֶף֙ 8:וְהַזָּהָ֔ב 9:אֲשֶׁ֥ר 10:נָשָׂ֖א 11:מִכָּל־ 12:הַגּוֹיִ֑ם 13:מֵֽאֱד֤וֹם 14:וּמִמּוֹאָב֙ 15:וּמִבְּנֵ֣י 16:עַמּ֔וֹן 17:וּמִפְּלִשְׁתִּ֖ים 18:וּמֵֽעֲמָלֵֽק׃
+EN: and#0 King David dedicated these#0 to the#0 LORD, along with the#1 silver and#1 gold he had carried off from#0 all these#1 nations—from#1 Edom and#2 Moab, and#3 from#2 the#2 Ammonites, Philistines, and#4 Amalekites.
+g 0 = and#0
+g 1 = these#0
+g 2 = dedicated
+g 3 = King
+g 4 = David
+g 5 = to the LORD
+g 6 = along with
+g 7 = the#1 silver
+g 8 = and#1 gold
+g 10 = he had carried off
+g 11 = from#0 all
+g 12 = nations
+g 13 = from#1 Edom
+g 14 = and#2 Moab
+g 17 = Philistines
+g 18 = and#4 Amalekites
+g 15 16 = and#3 from the Ammonites
+s 9 = The relative particle is implicit after gold.
+t these#1 = English supplies a demonstrative referring to the immediately listed nations.
+
+@ 18:12
+HE: וְאַבְשַׁ֣י בֶּן־צְרוּיָ֗ה הִכָּ֤ה אֶת־אֱדוֹם֙ בְּגֵ֣יא הַמֶּ֔לַח שְׁמוֹנָ֥ה עָשָׂ֖ר אָֽלֶף׃
+TOK: 0:וְאַבְשַׁ֣י 1:בֶּן־ 2:צְרוּיָ֗ה 3:הִכָּ֤ה 4:אֶת־ 5:אֱדוֹם֙ 6:בְּגֵ֣יא 7:הַמֶּ֔לַח 8:שְׁמוֹנָ֥ה 9:עָשָׂ֖ר 10:אָֽלֶף׃
+EN: Moreover, Abishai son of#0 Zeruiah struck down eighteen thousand Edomites in the Valley of#1 Salt.
+g 0 = Moreover, Abishai
+g 1 = son
+g 2 = of#0 Zeruiah
+g 3 = struck down
+g 5 = Edomites
+g 6 = in the Valley
+g 7 = of#1 Salt
+g 10 = thousand
+g 8 9 = eighteen
+s 4 = Direct-object marker without separate English wording.
+
+@ 18:13
+HE: וַיָּ֤שֶׂם בֶּֽאֱדוֹם֙ נְצִיבִ֔ים וַיִּהְי֥וּ כָל־אֱד֖וֹם עֲבָדִ֣ים לְדָוִ֑יד וַיּ֤וֹשַׁע יְהוָה֙ אֶת־דָּוִ֔יד בְּכֹ֖ל אֲשֶׁ֥ר הָלָֽךְ׃
+TOK: 0:וַיָּ֤שֶׂם 1:בֶּֽאֱדוֹם֙ 2:נְצִיבִ֔ים 3:וַיִּהְי֥וּ 4:כָל־ 5:אֱד֖וֹם 6:עֲבָדִ֣ים 7:לְדָוִ֑יד 8:וַיּ֤וֹשַׁע 9:יְהוָה֙ 10:אֶת־ 11:דָּוִ֔יד 12:בְּכֹ֖ל 13:אֲשֶׁ֥ר 14:הָלָֽךְ׃
+EN: He placed garrisons in Edom, and all the#0 Edomites were subject to David#0. So the#1 LORD made David#1 victorious wherever he went.
+g 0 = He placed
+g 1 = in Edom
+g 2 = garrisons
+g 3 = and + were
+g 4 = all
+g 5 = the#0 Edomites
+g 6 = subject
+g 7 = to David
+g 9 = the#1 LORD
+g 14 = he went
+g 8 = So + made + victorious
+g 11 = David#1
+g 12 13 = wherever
+s 10 = Direct-object marker without separate English wording.
+
+@ 18:14
+HE: וַיִּמְלֹ֥ךְ דָּוִ֖יד עַל־כָּל־יִשְׂרָאֵ֑ל וַיְהִ֗י עֹשֶׂ֛ה מִשְׁפָּ֥ט וּצְדָקָ֖ה לְכָל־עַמּֽוֹ׃
+TOK: 0:וַיִּמְלֹ֥ךְ 1:דָּוִ֖יד 2:עַל־ 3:כָּל־ 4:יִשְׂרָאֵ֑ל 5:וַיְהִ֗י 6:עֹשֶׂ֛ה 7:מִשְׁפָּ֥ט 8:וּצְדָקָ֖ה 9:לְכָל־ 10:עַמּֽוֹ׃
+EN: Thus David reigned over all#0 Israel and#0 administered justice and#1 righteousness for all#1 his people:
+g 2 = over
+g 3 = all#0
+g 4 = Israel
+g 5 = and#0
+g 6 = administered
+g 7 = justice
+g 8 = and#1 righteousness
+g 9 = for all
+g 10 = his people
+g 0 = Thus + reigned
+g 1 = David
+
+@ 18:15
+HE: וְיוֹאָ֥ב בֶּן־צְרוּיָ֖ה עַל־הַצָּבָ֑א וִיהוֹשָׁפָ֥ט בֶּן־אֲחִיל֖וּד מַזְכִּֽיר׃
+TOK: 0:וְיוֹאָ֥ב 1:בֶּן־ 2:צְרוּיָ֖ה 3:עַל־ 4:הַצָּבָ֑א 5:וִיהוֹשָׁפָ֥ט 6:בֶּן־ 7:אֲחִיל֖וּד 8:מַזְכִּֽיר׃
+EN: Joab son#0 of#0 Zeruiah was#0 over the#0 army;   Jehoshaphat son#1 of#1 Ahilud was#1 the#1 recorder;
+g 0 = Joab
+g 1 = son#0
+g 2 = of#0 Zeruiah
+g 4 = the#0 army
+g 5 = Jehoshaphat
+g 6 = son#1
+g 7 = of#1 Ahilud
+g 8 = the#1 recorder
+g 3 = over
+t was#0 = English supplies the first copula before the military office.
+t was#1 = English supplies a copula identifying the recorder.
+
+@ 18:16
+HE: וְצָד֧וֹק בֶּן־אֲחִיט֛וּב וַאֲבִימֶ֥לֶךְ בֶּן־אֶבְיָתָ֖ר כֹּהֲנִ֑ים וְשַׁוְשָׁ֖א סוֹפֵֽר׃
+TOK: 0:וְצָד֧וֹק 1:בֶּן־ 2:אֲחִיט֛וּב 3:וַאֲבִימֶ֥לֶךְ 4:בֶּן־ 5:אֶבְיָתָ֖ר 6:כֹּהֲנִ֑ים 7:וְשַׁוְשָׁ֖א 8:סוֹפֵֽר׃
+EN: Zadok son#0 of#0 Ahitub and Ahimelech son#1 of#1 Abiathar were priests;   Shavsha was the scribe;
+g 0 = Zadok
+g 1 = son#0
+g 2 = of#0 Ahitub
+g 4 = son#1
+g 5 = of#1 Abiathar
+g 6 = priests
+g 7 = Shavsha
+g 8 = the scribe
+s 3 = The installed name Abimelech differs from the BSB's Ahimelech, noted as another textual reading.
+t and Ahimelech = The BSB follows the different name attested in some Hebrew manuscripts, Syriac and Vulgate.
+t were = English supplies a copula for the appointment of the priests.
+t was = English supplies a copula identifying the scribe.
+
+@ 18:17
+HE: וּבְנָיָ֙הוּ֙ בֶּן־יְה֣וֹיָדָ֔ע עַל־הַכְּרֵתִ֖י וְהַפְּלֵתִ֑י וּבְנֵי־דָוִ֥יד הָרִאשֹׁנִ֖ים לְיַ֥ד הַמֶּֽלֶךְ׃
+TOK: 0:וּבְנָיָ֙הוּ֙ 1:בֶּן־ 2:יְה֣וֹיָדָ֔ע 3:עַל־ 4:הַכְּרֵתִ֖י 5:וְהַפְּלֵתִ֑י 6:וּבְנֵי־ 7:דָוִ֥יד 8:הָרִאשֹׁנִ֖ים 9:לְיַ֥ד 10:הַמֶּֽלֶךְ׃
+EN: Benaiah son of Jehoiada was over the#0 Cherethites and#0 Pelethites;   and#1 David’s sons were chief officials at the#1 king’s side.
+g 0 = Benaiah
+g 1 = son
+g 2 = of Jehoiada
+g 4 = the#0 Cherethites
+g 5 = and#0 Pelethites
+g 6 = and#1 + sons
+g 7 = David’s
+g 8 = chief officials
+g 3 = over
+g 9 = at + side
+g 10 = the king’s
+t was = English supplies a copula for the military office.
+t were = English supplies a copula before the designation of David's sons.

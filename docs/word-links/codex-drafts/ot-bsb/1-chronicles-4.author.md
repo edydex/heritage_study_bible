@@ -1,5 +1,7 @@
 # BSB 1 Chronicles 4: author review (Codex)
 
+All 43 verses checked against the draft from Berean's table. 354 of the 397 draft links were kept, 40 changed, 3 removed, and 7 added. `fromtext` reported 0 problems and `check --strict` passed.
+
 ## Changed from the draft
 
 - Rebuilt the name lists and kinship anchors verse by verse. 4:18 takes its opening names from the end of Hebrew 4:17 before rearranging its own names. 4:22 similarly opens with a name from Hebrew 4:21. The corresponding words remain explicit gaps in their own source/translation rows.
