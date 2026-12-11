@@ -288,22 +288,38 @@ def resolve_verse(corpus, book, ref, row):
         if not decision.startswith('follow-'):
             continue
         is_addition = record['kind'] == 'addition'
-        ids = record.get('wordIds', [])
         if is_addition:
-            ids = [record[k] for k in ('afterWordId', 'beforeWordId') if record.get(k)]
-            require(ids, f'{record_id}: an addition needs a Hebrew boundary')
-        for word_id in ids:
+            boundaries = [(key, record[key]) for key in ('afterWordId', 'beforeWordId') if record.get(key)]
+            require(boundaries, f'{record_id}: an addition needs a Hebrew boundary')
+        else:
+            boundaries = [(None, word_id) for word_id in record.get('wordIds', [])]
+        for side, word_id in boundaries:
             anchor = corpus.variant_anchors.get(word_id)
             anchor_ref = f"{anchor['chapter']}:{anchor['verse']}" if anchor else None
-            require(anchor and anchor['book'] == book and anchor_ref in refs,
-                    f'{record_id}: cannot verify variant anchor {word_id} in the selected Hebrew verses')
+            require(anchor and anchor['book'] == book,
+                    f'{record_id}: cannot verify variant anchor {word_id} in {book}')
             if is_addition:
-                # The boundary marks where the witness adds words. Its Hebrew word is still present.
-                ranges = (span(text, word) for word_ref, text, word in sources_by_index.values()
-                          if word_ref == anchor_ref)
+                # A verse-initial or verse-final insertion can adjoin the neighbouring verse.
+                # Its edge token is evidence, never a new display source for this row.
+                if anchor_ref in refs:
+                    ranges = [span(text, word) for word_ref, text, word in sources_by_index.values()
+                              if word_ref == anchor_ref]
+                else:
+                    ordered_refs = sorted(sources, key=ref_key)
+                    positions = [ordered_refs.index(r) for r in refs]
+                    follows = side == 'afterWordId'
+                    adjacent = min(positions) - 1 if follows else max(positions) + 1
+                    ranges = []
+                    if 0 <= adjacent < len(ordered_refs) and ordered_refs[adjacent] == anchor_ref:
+                        text = visible(sources[anchor_ref]['text'])
+                        words = [word for word in source_words(text) if HEBREW_LETTER.search(word.group())]
+                        if words:
+                            ranges.append(span(text, words[-1] if follows else words[0]))
                 require(any(a <= anchor['start'] < anchor['end'] <= b for a, b in ranges),
                         f'{record_id}: cannot verify Hebrew addition boundary {word_id}')
                 continue
+            require(anchor_ref in refs,
+                    f'{record_id}: cannot verify variant anchor {word_id} in the selected Hebrew verses')
             require(any(note['chapter'] == anchor['chapter'] and note['verse'] == anchor['verse']
                         and note['startOffset'] <= anchor['start'] and note['endOffset'] >= anchor['end']
                         and record_id in note['reason'] for note in source_notes),

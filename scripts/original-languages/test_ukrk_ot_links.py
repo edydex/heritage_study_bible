@@ -137,6 +137,48 @@ class UkrainianOldTestamentLinksTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'must name the witness'):
             BUILDER.resolve_verse(self.corpus, 'Ecclesiastes', ref, row)
 
+    def test_witness_addition_can_use_the_previous_verse_final_word(self):
+        source, target = self.corpus.book('Nehemiah')
+        ref = '9:6'
+        source_text = BUILDER.visible(source[ref]['text'])
+        target_text = BUILDER.visible(target[ref]['text'])
+        row = {
+            'sourceReference': ref,
+            'sourceText': source_text,
+            'targetText': target_text,
+            'groups': [{'sourceTokens': [0], 'targetTokens': [[3]]}],
+            'unmappedSource': [{
+                'tokens': list(range(1, len(BUILDER.source_words(source_text)))),
+                'reason': 'Fixture limits coverage to the opening pronoun.',
+            }],
+            'unmappedTarget': [
+                {'tokens': [0, 1, 2], 'reason': 'neh-9-6 [G]: Identifies the speaker as Ezra.'},
+                {'tokens': list(range(4, len(BUILDER.target_words(target_text)))),
+                 'reason': 'Fixture limits coverage to the opening pronoun.'},
+            ],
+            'variantReadings': {'neh-9-6': 'follow-G'},
+        }
+        published = BUILDER.resolve_verse(self.corpus, 'Nehemiah', ref, row)
+        self.assertNotIn('sourceReference', published)
+        self.assertNotIn('sourceAnchors', published['groups'][0])
+        self.assertEqual({note['verse'] for note in published['review']['sourceNotes']}, {6})
+        anchor = self.corpus.variant_anchors['16qDj']
+        invalid = (
+            {**anchor, 'verse': 4},
+            {**anchor, 'start': 0, 'end': 1},
+        )
+        for bad_anchor in invalid:
+            with self.subTest(anchor=bad_anchor):
+                with patch.dict(self.corpus.variant_anchors, {'16qDj': bad_anchor}):
+                    with self.assertRaisesRegex(ValueError, 'cannot verify Hebrew addition boundary'):
+                        BUILDER.resolve_verse(self.corpus, 'Nehemiah', ref, row)
+        record = self.corpus.variants[('Nehemiah', ref)]['neh-9-6']
+        wrong_side = {k: v for k, v in record.items() if k != 'afterWordId'}
+        with patch.dict(self.corpus.variants[('Nehemiah', ref)],
+                        {'neh-9-6': {**wrong_side, 'beforeWordId': '16qDj'}}):
+            with self.assertRaisesRegex(ValueError, 'cannot verify Hebrew addition boundary'):
+                BUILDER.resolve_verse(self.corpus, 'Nehemiah', ref, row)
+
     def test_compile_requires_every_word(self):
         draft = BUILDER.editor(self.corpus, 'Ruth', 1, {})
         self.assertIn('# Witness ruth-1-14:', draft)

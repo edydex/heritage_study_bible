@@ -50,7 +50,9 @@ checked in a separate assistant review.
   wording. A followed reading leaves the affected Hebrew anchors and
   Ukrainian words unlinked, with the place ID and witness. An addition
   verifies the unchanged Hebrew boundary and leaves only the additional
-  Ukrainian words unlinked. A genuine omission needs a reason on the
+  Ukrainian words unlinked. A boundary in an adjacent verse must be its
+  last or first printed word, as appropriate. Its verification leaves the
+  displayed source rows unchanged. A genuine omission needs a reason on the
   omitted Hebrew and can have no separate Ukrainian span. Where witness
   identification is uncertain, record the uncertainty and leave disputed
   spans unlinked. For consonant-preserving
