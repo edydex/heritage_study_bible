@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT, Lamentations complete through both review passes. 154 installed verses in 5 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
 - UKRK OT, Esther complete through both review passes. 167 installed verses in 10 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
 
 - UKRK OT, Micah complete through both review passes. 105 installed verses in 7 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
