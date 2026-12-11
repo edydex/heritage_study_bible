@@ -1,7 +1,7 @@
 import { useHeritageAudio } from './audio/AudioProvider'
 import { interactiveWordRanges } from '../services/wordStudy'
 import WordStudyDialog from './WordStudyDialog'
-import { HebrewVariantDialog, HebrewVariantMarker, HebrewVariantVerseText } from './HebrewVariantReading'
+import { HebrewReadingSwitch, HebrewVariantDialog, HebrewVariantMarker, HebrewVariantVerseText } from './HebrewVariantReading'
 import { hebrewVariantChoice, hebrewVariantVerseView, loadHebrewVariantIndex, readStoredHebrewReading, storeHebrewReading } from '../data/hebrewVariants'
 import { formatHebrewSourceReference, hebrewChapterNumbering, showHebrewVerseNotes } from '../data/hebrewVersification'
 import { getTranslationById, loadTranslation } from '../data/translations'
@@ -111,6 +111,10 @@ function ParallelBibleChapter({
   // One choice for every variant place in the chapter; a choice made in a
   // place's dialog overrides it there until this switch changes.
   const [chapterReading, setChapterReading] = useState(readStoredHebrewReading)
+  const chooseHebrewReading = (id, choice) => {
+    setActiveWord(null)
+    setHebrewChoices(current => ({ ...current, [id]: choice }))
+  }
   const chooseChapterReading = reading => {
     setChapterReading(reading)
     setHebrewChoices({})
@@ -134,14 +138,34 @@ function ParallelBibleChapter({
 
   const hebrewChapterVariants = hebrew && !selectionMode && hebrewVariants?.chapters.get(`${bookName} ${secondaryChapter?.number}`)
   const hebrewEdition = hebrew && !selectionMode && hebrewVariants?.editions.get(bookName)
-  const chapterHasPreferredVariant = Boolean(hebrewChapterVariants) && [...hebrewChapterVariants.values()]
-    .some(entries => entries.some(entry => entry.detail.record.preferred?.reading === 'variant'))
+  // The verses (English numbering) where the chapter switch changes the Hebrew.
+  const preferredVerses = useMemo(() => {
+    if (!hebrewChapterVariants) return []
+    const verses = new Map()
+    for (const entries of hebrewChapterVariants.values()) {
+      for (const { type, detail } of entries) {
+        if (type !== 'marker' || detail.record.preferred?.reading !== 'variant') continue
+        const [, chapter, verse] = detail.record.ref.match(/ (\d+):(\d+)/) || []
+        if (chapter) verses.set(`${chapter}:${verse}`, { chapter: Number(chapter), verse: Number(verse) })
+      }
+    }
+    return [...verses.values()].sort((a, b) => a.chapter - b.chapter || a.verse - b.verse)
+  }, [hebrewChapterVariants])
+  const showPreferredVerse = (chapter, verse) => {
+    const row = containerRef.current?.querySelector(`#verse-${chapter}-${verse}`)
+    if (!row) return
+    row.scrollIntoView({ block: 'center', behavior: 'smooth' })
+    const marker = [...row.querySelectorAll('[data-hebrew-place-switch] button[aria-pressed="true"]')].find(element => element.offsetParent)
+    marker?.focus({ preventScroll: true })
+  }
   const SecondaryVerseText = hebrew ? HebrewVariantVerseText : VerseText
   const variantProps = verseNumber => hebrew ? {
     entries: hebrewChapterVariants?.get(verseNumber),
     choices: hebrewChoices,
     chapterReading,
     onOpen: setOpenHebrewVariant,
+    onChoose: chooseHebrewReading,
+    besideTranslationId: primaryTranslationId,
   } : {}
   const linkTranslations = [...greekWordLinkTranslations, 'ORIGINAL']
   // Old Testament: draft BSB links beside the Hebrew column.
@@ -374,6 +398,13 @@ function ParallelBibleChapter({
       {(original || canLink) && <div className="mb-4 rounded-lg border border-gray-200 p-3 text-sm text-gray-600 dark:border-gray-700 dark:text-gray-300">
         <div className="font-semibold text-gray-900 dark:text-gray-100">{original ? 'Original languages' : 'Word links'} · {hebrew ? 'Hebrew / Aramaic' : 'Greek New Testament'}</div>
         <p data-original-source={greekOriginal ? source.id : undefined}><a className="underline" href={source.url} target="_blank" rel="noreferrer">{source.title}</a>.{greekOriginal && source.license && ` ${source.license}`}</p>
+        {preferredVerses.length > 0 && <HebrewReadingSwitch name={`hebrew-reading-${bookName}-${secondaryChapter?.number}`}
+          reading={chapterReading} onChoose={chooseChapterReading}
+          places={preferredVerses.map(({ chapter, verse }) => ({
+            key: `${chapter}:${verse}`,
+            label: chapter === primaryChapter.number ? String(verse) : `${chapter}:${verse}`,
+            onShow: chapter === primaryChapter.number ? () => showPreferredVerse(chapter, verse) : undefined,
+          }))} />}
         {greekOriginal && onGreekSourceChange && !selectionMode && <div role="radiogroup" aria-label="Greek New Testament text" data-greek-source-switch
           className="mt-2 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-sm">
           <span className="font-semibold text-gray-900 dark:text-gray-100" aria-hidden="true">Greek text:</span>
@@ -405,20 +436,6 @@ function ParallelBibleChapter({
           <p className="mt-1">Written readings appear in the text. Traditional read-aloud alternatives (qere) are listed separately. Hebrew and Aramaic labels follow source morphology. Nehemiah 7:68 is absent from this witness.</p>
           <p className="mt-1">{HEBREW_SOURCE_LICENSE}. <a className="underline" href="https://github.com/openscriptures/morphhb">Open Scriptures Hebrew Bible</a>.</p>
         </details>}
-        {chapterHasPreferredVariant && <div role="radiogroup" aria-label="Hebrew text to show in this chapter" data-hebrew-reading-switch
-          className="mt-2 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-sm">
-          <span className="font-semibold text-gray-900 dark:text-gray-100" aria-hidden="true">Show:</span>
-          {[['masoretic', 'Masoretic text'], ['variant', 'Text most translations follow']].map(([value, label], index) => <span key={value} className="contents">
-            {index > 0 && <span aria-hidden="true">·</span>}
-            <label className={`cursor-pointer rounded-full border px-2.5 py-1 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-blue-600 ${chapterReading === value
-              ? 'border-blue-600 bg-blue-600 font-semibold text-white dark:border-blue-400 dark:bg-blue-500 dark:text-gray-950'
-              : 'border-gray-300 bg-white text-gray-800 hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-900 dark:text-gray-100 dark:hover:bg-gray-800'}`}>
-              <input type="radio" name={`hebrew-reading-${bookName}-${secondaryChapter?.number}`} value={value} className="sr-only"
-                checked={chapterReading === value} onChange={() => chooseChapterReading(value)} />
-              {label}
-            </label>
-          </span>)}
-        </div>}
         {hebrewEdition && <HebrewVariantMarker detail={hebrewEdition} chapterEdition onOpen={setOpenHebrewVariant} />}
         {hebrew && hebrewVariantError && <p role="status" className="mt-2 text-xs">
           Hebrew variant notes could not load. <button type="button" className="underline" onClick={() => setHebrewVariantRetry(value => value + 1)}>Retry variant notes</button>
@@ -445,7 +462,7 @@ function ParallelBibleChapter({
         sources={hebrewVariants.sources}
         choice={hebrewVariantChoice(hebrewChoices, openHebrewVariant.record.id, chapterReading)}
         besideTranslationId={primaryTranslationId}
-        onChoose={(id, choice) => { setActiveWord(null); setHebrewChoices(current => ({ ...current, [id]: choice })) }}
+        onChoose={chooseHebrewReading}
         onClose={() => setOpenHebrewVariant(null)}
       />}
       {separateOriginal ? <div className="grid grid-cols-2 gap-2 sm:gap-4">
