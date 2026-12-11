@@ -92,9 +92,17 @@ class Corpus:
         self.sources = {item['name']: item for item in self.index['books']}
         self.variant_anchors = read(root / VARIANT_ANCHORS)
         self.variants = defaultdict(dict)
+        self.ranged_variants = defaultdict(list)
         for record in read(root / VARIANTS)['variants']:
             name, ref = record['ref'].rsplit(' ', 1)
-            self.variants[('Psalms' if name == 'Psalm' else name, ref)][record['id']] = record
+            name = 'Psalms' if name == 'Psalm' else name
+            if '–' in ref:
+                first, last = ref.split('–')
+                if ':' not in last:
+                    last = f"{first.split(':')[0]}:{last}"
+                self.ranged_variants[name].append((ref_key(first), ref_key(last), record))
+            else:
+                self.variants[(name, ref)][record['id']] = record
         self.books = {}
 
     def book(self, name):
@@ -137,6 +145,12 @@ def source_word_parts(parts):
 
 def variant_records(corpus, book, refs):
     return {key: row for ref in refs for key, row in corpus.variants.get((book, ref), {}).items()}
+
+
+def ranged_variant_candidates(corpus, book, refs):
+    coordinates = [ref_key(ref) for ref in refs]
+    return {record['id']: record for first, last, record in corpus.ranged_variants.get(book, [])
+            if any(first <= position <= last for position in coordinates)}
 
 
 def editor(corpus, book, chapter, reference_map):
@@ -182,9 +196,12 @@ def editor(corpus, book, chapter, reference_map):
                 read_form = reading.get('reading') or '(absent)'
                 lines.append(f'{label}: written {written}; read {read_form}')
             base = end
-        for record in variant_records(corpus, book, refs).values():
+        required = variant_records(corpus, book, refs)
+        optional = ranged_variant_candidates(corpus, book, refs or [ref])
+        for key, record in (required | optional).items():
             readings = '; '.join(f"{row['witness']}: {row.get('gloss', '')}" for row in record['readings'])
-            lines.append(f"# Witness {record['id']}: {readings}")
+            label = "Ranged witness candidate" if key in optional else "Witness"
+            lines.append(f"# {label} {key}: {readings}")
     return '\n'.join(lines) + '\n'
 
 
@@ -279,7 +296,10 @@ def resolve_verse(corpus, book, ref, row):
                         'completeAccounting': True}}
     decisions = row.get('variantReadings', {})
     actual_variants = variant_records(corpus, book, refs)
-    require(decisions.keys() == actual_variants.keys(), 'Record the UKRK decision for each registered Hebrew variant')
+    optional = ranged_variant_candidates(corpus, book, refs or [ref])
+    require(actual_variants.keys() <= decisions.keys() <= (actual_variants | optional).keys(),
+            'Record the UKRK decision for each registered Hebrew variant')
+    actual_variants.update({key: optional[key] for key in decisions.keys() - actual_variants.keys()})
     for record_id, decision in decisions.items():
         record = actual_variants[record_id]
         witnesses = {reading['witness'] for reading in record['readings']}
@@ -305,16 +325,19 @@ def resolve_verse(corpus, book, ref, row):
                     ranges = [span(text, word) for word_ref, text, word in sources_by_index.values()
                               if word_ref == anchor_ref]
                 else:
-                    ordered_refs = sorted(sources, key=ref_key)
-                    positions = [ordered_refs.index(r) for r in refs]
-                    follows = side == 'afterWordId'
-                    adjacent = min(positions) - 1 if follows else max(positions) + 1
+                    positions = [ref_key(r) for r in refs or [ref]]
+                    if side == 'afterWordId':
+                        adjacent = max((r for r in sources if ref_key(r) < min(positions)),
+                                       key=ref_key, default=None)
+                    else:
+                        adjacent = min((r for r in sources if ref_key(r) > max(positions)),
+                                       key=ref_key, default=None)
                     ranges = []
-                    if 0 <= adjacent < len(ordered_refs) and ordered_refs[adjacent] == anchor_ref:
+                    if adjacent == anchor_ref:
                         text = visible(sources[anchor_ref]['text'])
                         words = [word for word in source_words(text) if HEBREW_LETTER.search(word.group())]
                         if words:
-                            ranges.append(span(text, words[-1] if follows else words[0]))
+                            ranges.append(span(text, words[-1] if side == 'afterWordId' else words[0]))
                 require(any(a <= anchor['start'] < anchor['end'] <= b for a, b in ranges),
                         f'{record_id}: cannot verify Hebrew addition boundary {word_id}')
                 continue

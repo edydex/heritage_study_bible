@@ -179,6 +179,40 @@ class UkrainianOldTestamentLinksTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'cannot verify Hebrew addition boundary'):
                 BUILDER.resolve_verse(self.corpus, 'Nehemiah', ref, row)
 
+    def test_judges_ranged_addition_can_follow_its_target_verse(self):
+        draft = BUILDER.editor(self.corpus, 'Judges', 16, {})
+        self.assertEqual(draft.count('# Ranged witness candidate judg-16-13:'), 2)
+        sources, targets = self.corpus.book('Judges')
+        ref = '16:14'
+        original = BUILDER.visible(sources[ref]['text'])
+        translated = BUILDER.visible(targets[ref]['text'])
+        row = {
+            'sourceReference': ref,
+            'sourceText': original,
+            'targetText': translated,
+            'groups': [],
+            'unmappedSource': [{
+                'tokens': list(range(len(BUILDER.source_words(original)))),
+                'reason': 'Fixture exercises only the addition boundaries.',
+            }],
+            'unmappedTarget': [{
+                'tokens': list(range(len(BUILDER.target_words(translated)))),
+                'reason': 'judg-16-13 [G]: Fixture exercises witness registration.',
+            }],
+            'variantReadings': {'judg-16-13': 'follow-G'},
+        }
+        published = BUILDER.resolve_verse(self.corpus, 'Judges', ref, row)
+        self.assertNotIn('sourceReference', published)
+        self.assertEqual(published['review']['variantReadings'], {'judg-16-13': 'follow-G'})
+        with patch.dict(self.corpus.variant_anchors, {'07B98': {
+            **self.corpus.variant_anchors['07B98'], 'verse': 12,
+        }}):
+            with self.assertRaisesRegex(ValueError, 'cannot verify Hebrew addition boundary'):
+                BUILDER.resolve_verse(self.corpus, 'Judges', ref, row)
+        with patch.dict(row['variantReadings'], {'neh-7-68': 'uncertain'}):
+            with self.assertRaisesRegex(ValueError, 'Record the UKRK decision'):
+                BUILDER.resolve_verse(self.corpus, 'Judges', ref, row)
+
     def test_compile_requires_every_word(self):
         draft = BUILDER.editor(self.corpus, 'Ruth', 1, {})
         self.assertIn('# Witness ruth-1-14:', draft)

@@ -93,7 +93,10 @@ editor file adds these decisions to each verse:
   followed witness has translated wording, the target reason names the
   record ID and records the witness in brackets, for example `[G]`. For
   an addition the preceding or following Hebrew boundary can still link
-  to its own translation.
+  to its own translation. For a record spanning multiple Hebrew verses,
+  the editor lists it as a ranged candidate. Record its decision at the
+  Ukrainian row containing the variant wording. A range decision must
+  still be supported by the registered Hebrew anchors.
 
 Run from the repository root:
 
