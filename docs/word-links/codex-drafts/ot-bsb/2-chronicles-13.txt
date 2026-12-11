@@ -1,0 +1,468 @@
+# Old Testament BSB review: 2 Chronicles 13
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 13:1
+HE: בִּשְׁנַ֛ת שְׁמוֹנֶ֥ה עֶשְׂרֵ֖ה לַמֶּ֣לֶךְ יָרָבְעָ֑ם וַיִּמְלֹ֥ךְ אֲבִיָּ֖ה עַל־יְהוּדָֽה׃
+TOK: 0:בִּשְׁנַ֛ת 1:שְׁמוֹנֶ֥ה 2:עֶשְׂרֵ֖ה 3:לַמֶּ֣לֶךְ 4:יָרָבְעָ֑ם 5:וַיִּמְלֹ֥ךְ 6:אֲבִיָּ֖ה 7:עַל־ 8:יְהוּדָֽה׃
+EN: In the eighteenth year of#0 Jeroboam’s reign, Abijah became king of#1 Judah,
+g 0 = In + year
+g 1 2 = the eighteenth
+g 3 = reign
+g 4 = of#0 Jeroboam’s
+g 5 = became king
+g 6 = Abijah
+g 7 = of#1
+g 8 = Judah
+
+@ 13:2
+HE: שָׁל֣וֹשׁ שָׁנִ֗ים מָלַךְ֙ בִּיר֣וּשָׁלִַ֔ם וְשֵׁ֣ם אִמּ֔וֹ מִיכָיָ֥הוּ בַת־אוּרִיאֵ֖ל מִן־גִּבְעָ֑ה וּמִלְחָמָ֥ה הָיְתָ֛ה בֵּ֥ין אֲבִיָּ֖ה וּבֵ֥ין יָרָבְעָֽם׃
+TOK: 0:שָׁל֣וֹשׁ 1:שָׁנִ֗ים 2:מָלַךְ֙ 3:בִּיר֣וּשָׁלִַ֔ם 4:וְשֵׁ֣ם 5:אִמּ֔וֹ 6:מִיכָיָ֥הוּ 7:בַת־ 8:אוּרִיאֵ֖ל 9:מִן־ 10:גִּבְעָ֑ה 11:וּמִלְחָמָ֥ה 12:הָיְתָ֛ה 13:בֵּ֥ין 14:אֲבִיָּ֖ה 15:וּבֵ֥ין 16:יָרָבְעָֽם׃
+EN: and#0 he reigned in Jerusalem three years. His mother’s name was#0 Micaiah daughter of Uriel; she was#1 from Gibeah.  And there was#2 war between Abijah and#1 Jeroboam.
+g 0 = three
+g 1 = years
+g 3 = in Jerusalem
+g 4 = name
+g 5 = His mother’s
+g 6 = Micaiah
+g 7 = daughter
+g 8 = of Uriel
+g 10 = Gibeah
+g 13 = between
+g 14 = Abijah
+g 15 = and#1
+g 16 = Jeroboam
+g 2 = he reigned
+g 9 = from
+g 11 = And + war
+g 12 = there was
+t and#0 = English joins the reign clause to the preceding verse.
+t was#0 = Supplied copula in the mother's name clause.
+t she was = BSB recasts the Hebrew origin phrase as an independent clause.
+
+@ 13:3
+HE: וַיֶּאְסֹ֨ר אֲבִיָּ֜ה אֶת־הַמִּלְחָמָ֗ה בְּחַ֙יִל֙ גִּבּוֹרֵ֣י מִלְחָמָ֔ה אַרְבַּע־מֵא֥וֹת אֶ֖לֶף אִ֣ישׁ בָּח֑וּר וְיָרָבְעָ֗ם עָרַ֤ךְ עִמּוֹ֙ מִלְחָמָ֔ה בִּשְׁמוֹנֶ֨ה מֵא֥וֹת אֶ֛לֶף אִ֥ישׁ בָּח֖וּר גִּבּ֥וֹר חָֽיִל׃
+TOK: 0:וַיֶּאְסֹ֨ר 1:אֲבִיָּ֜ה 2:אֶת־ 3:הַמִּלְחָמָ֗ה 4:בְּחַ֙יִל֙ 5:גִּבּוֹרֵ֣י 6:מִלְחָמָ֔ה 7:אַרְבַּע־ 8:מֵא֥וֹת 9:אֶ֖לֶף 10:אִ֣ישׁ 11:בָּח֑וּר 12:וְיָרָבְעָ֗ם 13:עָרַ֤ךְ 14:עִמּוֹ֙ 15:מִלְחָמָ֔ה 16:בִּשְׁמוֹנֶ֨ה 17:מֵא֥וֹת 18:אֶ֛לֶף 19:אִ֥ישׁ 20:בָּח֖וּר 21:גִּבּ֥וֹר 22:חָֽיִל׃
+EN: Abijah went into battle with#0 an army of#0 400,000#0 chosen#0 men#0, while Jeroboam drew up in formation against him with#1 800,000#1 chosen#1 and mighty men#1 of#1 valor.
+g 0 = went
+g 1 = Abijah
+g 3 = into battle
+g 4 = with#0 an army
+g 10 = men#0
+g 11 = chosen#0
+g 12 = while Jeroboam
+g 13 = drew up
+g 14 = against him
+g 15 = in formation
+g 19 = men#1
+g 20 = chosen#1
+g 21 = mighty
+g 22 = of#1 valor
+g 7 8 9 = of#0 400,000
+g 16 17 18 = with#1 800,000
+s 2 = Direct-object marker before the first battle phrase.
+s 5 6 = BSB describes the army by its chosen men without separately rendering the first phrase for battle warriors.
+t and = English coordinates the descriptors “chosen” and “mighty,” which Hebrew places next to each other.
+
+@ 13:4
+HE: וַיָּ֣קָם אֲבִיָּ֗ה מֵעַל֙ לְהַ֣ר צְמָרַ֔יִם אֲשֶׁ֖ר בְּהַ֣ר אֶפְרָ֑יִם וַיֹּ֕אמֶר שְׁמָע֖וּנִי יָרָבְעָ֥ם וְכָל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיָּ֣קָם 1:אֲבִיָּ֗ה 2:מֵעַל֙ 3:לְהַ֣ר 4:צְמָרַ֔יִם 5:אֲשֶׁ֖ר 6:בְּהַ֣ר 7:אֶפְרָ֑יִם 8:וַיֹּ֕אמֶר 9:שְׁמָע֖וּנִי 10:יָרָבְעָ֥ם 11:וְכָל־ 12:יִשְׂרָאֵֽל׃
+EN: Then Abijah stood on Mount Zemaraim in the hill country of Ephraim and#0 said, “Hear me, O Jeroboam and#1 all Israel!
+g 0 = Then + stood
+g 1 = Abijah
+g 2 = on
+g 3 = Mount
+g 4 = Zemaraim
+g 6 = in the hill country
+g 7 = of Ephraim
+g 8 = and#0 said
+g 9 = Hear me
+g 10 = O Jeroboam
+g 11 = and#1 all
+g 12 = Israel
+s 5 = English compresses “which is” to the following location phrase.
+
+@ 13:5
+HE: הֲלֹ֤א לָכֶם֙ לָדַ֔עַת כִּ֞י יְהוָ֣ה׀ אֱלֹהֵ֣י יִשְׂרָאֵ֗ל נָתַ֨ן מַמְלָכָ֧ה לְדָוִ֛יד עַל־יִשְׂרָאֵ֖ל לְעוֹלָ֑ם ל֥וֹ וּלְבָנָ֖יו בְּרִ֥ית מֶֽלַח׃
+TOK: 0:הֲלֹ֤א 1:לָכֶם֙ 2:לָדַ֔עַת 3:כִּ֞י 4:יְהוָ֣ה׀ 5:אֱלֹהֵ֣י 6:יִשְׂרָאֵ֗ל 7:נָתַ֨ן 8:מַמְלָכָ֧ה 9:לְדָוִ֛יד 10:עַל־ 11:יִשְׂרָאֵ֖ל 12:לְעוֹלָ֑ם 13:ל֥וֹ 14:וּלְבָנָ֖יו 15:בְּרִ֥ית 16:מֶֽלַח׃
+EN: Do you not know that the#0 LORD, the#1 God of#0 Israel#0, has given the#2 kingship of#1 Israel#1 to David and his descendants forever by a covenant of#2 salt?
+g 2 = know
+g 3 = that
+g 4 = the#0 LORD
+g 5 = the#1 God
+g 6 = of#0 Israel
+g 7 = has given
+g 8 = the#2 kingship
+g 9 = to David
+g 10 = of#1
+g 11 = Israel#1
+g 12 = forever
+g 14 = and his descendants
+g 15 = by a covenant
+g 16 = of#2 salt
+g 0 = Do + not
+g 1 = you // The dative pronoun becomes the subject in the English question.
+s 13 = BSB states the recipient David once, without repeating the resumptive “to him.”
+
+@ 13:6
+HE: וַיָּ֙קָם֙ יָרָבְעָ֣ם בֶּן־נְבָ֔ט עֶ֖בֶד שְׁלֹמֹ֣ה בֶן־דָּוִ֑יד וַיִּמְרֹ֖ד עַל־אֲדֹנָֽיו׃
+TOK: 0:וַיָּ֙קָם֙ 1:יָרָבְעָ֣ם 2:בֶּן־ 3:נְבָ֔ט 4:עֶ֖בֶד 5:שְׁלֹמֹ֣ה 6:בֶן־ 7:דָּוִ֑יד 8:וַיִּמְרֹ֖ד 9:עַל־ 10:אֲדֹנָֽיו׃
+EN: Yet Jeroboam son#0 of#0 Nebat, a servant of#1 Solomon son#1 of#2 David, rose up and rebelled against his master.
+g 2 = son#0
+g 3 = of#0 Nebat
+g 4 = a servant
+g 5 = of#1 Solomon
+g 6 = son#1
+g 7 = of#2 David
+g 8 = and rebelled
+g 9 = against
+g 10 = his master
+g 0 = Yet + rose up
+g 1 = Jeroboam
+
+@ 13:7
+HE: וַיִּקָּבְצ֣וּ עָלָ֗יו אֲנָשִׁ֤ים רֵקִים֙ בְּנֵ֣י בְלִיַּ֔עַל וַיִּֽתְאַמְּצ֖וּ עַל־רְחַבְעָ֣ם בֶּן־שְׁלֹמֹ֑ה וּרְחַבְעָ֗ם הָ֤יָה נַ֙עַר֙ וְרַךְ־לֵבָ֔ב וְלֹ֥א הִתְחַזַּ֖ק לִפְנֵיהֶֽם׃
+TOK: 0:וַיִּקָּבְצ֣וּ 1:עָלָ֗יו 2:אֲנָשִׁ֤ים 3:רֵקִים֙ 4:בְּנֵ֣י 5:בְלִיַּ֔עַל 6:וַיִּֽתְאַמְּצ֖וּ 7:עַל־ 8:רְחַבְעָ֣ם 9:בֶּן־ 10:שְׁלֹמֹ֑ה 11:וּרְחַבְעָ֗ם 12:הָ֤יָה 13:נַ֙עַר֙ 14:וְרַךְ־ 15:לֵבָ֔ב 16:וְלֹ֥א 17:הִתְחַזַּ֖ק 18:לִפְנֵיהֶֽם׃
+EN: Then worthless and#0 wicked men gathered around him to#0 resist#0 Rehoboam son of Solomon when he was young, inexperienced, and#1 unable to#1 resist#1 them.
+g 1 = around him
+g 6 = to#0 resist
+g 8 = Rehoboam
+g 9 = son
+g 10 = of Solomon
+g 11 = when he
+g 12 = was
+g 13 = young
+g 16 = and#1 unable
+g 17 = to#1 resist
+g 18 = them
+g 0 = Then + gathered
+g 2 = men
+g 3 = worthless
+g 4 5 = wicked // The construct “sons of worthlessness” becomes the second descriptor.
+g 14 15 = inexperienced // The idiom “tender of heart” is rendered as one description.
+s 7 = English takes the person resisted as a direct object.
+t and#0 = English coordinates the descriptions where Hebrew apposes them.
+
+@ 13:8
+HE: וְעַתָּ֣ה׀ אַתֶּ֣ם אֹֽמְרִ֗ים לְהִתְחַזֵּק֙ לִפְנֵי֙ מַמְלֶ֣כֶת יְהוָ֔ה בְּיַ֖ד בְּנֵ֣י דָוִ֑יד וְאַתֶּם֙ הָמ֣וֹן רָ֔ב וְעִמָּכֶם֙ עֶגְלֵ֣י זָהָ֔ב אֲשֶׁ֨ר עָשָׂ֥ה לָכֶ֛ם יָרָבְעָ֖ם לֵאלֹהִֽים׃
+TOK: 0:וְעַתָּ֣ה׀ 1:אַתֶּ֣ם 2:אֹֽמְרִ֗ים 3:לְהִתְחַזֵּק֙ 4:לִפְנֵי֙ 5:מַמְלֶ֣כֶת 6:יְהוָ֔ה 7:בְּיַ֖ד 8:בְּנֵ֣י 9:דָוִ֑יד 10:וְאַתֶּם֙ 11:הָמ֣וֹן 12:רָ֔ב 13:וְעִמָּכֶם֙ 14:עֶגְלֵ֣י 15:זָהָ֔ב 16:אֲשֶׁ֨ר 17:עָשָׂ֥ה 18:לָכֶ֛ם 19:יָרָבְעָ֖ם 20:לֵאלֹהִֽים׃
+EN: And now you#0 think you#1 can resist the#0 kingdom of#0 the#1 LORD, which is in the#2 hands of#1 David’s descendants. You are indeed a vast army, and you#2 have with you#3 the#3 golden calves that Jeroboam made for you#4 as gods.
+g 0 = And now
+g 1 = you#0
+g 2 = think
+g 3 = you#1 can resist
+g 5 = the#0 kingdom
+g 6 = of#0 the LORD
+g 8 = descendants
+g 10 = You
+g 13 = and you have with you
+g 14 = calves
+g 15 = the#3 golden
+g 16 = that
+g 17 = made
+g 18 = for you
+g 19 = Jeroboam
+g 20 = as gods
+g 7 = in the hands
+g 9 = of#1 David’s
+g 11 = a + army
+g 12 = vast
+t indeed = BSB adds emphasis to the statement about the size of the army.
+s 4 = The Hebrew phrase “before” is rendered by the object relation of “resist.”
+t which is = English supplies a relative clause for the prepositional phrase.
+t are = Supplied copula before the description of the army.
+
+@ 13:9
+HE: הֲלֹ֤א הִדַּחְתֶּם֙ אֶת־כֹּהֲנֵ֣י יְהוָ֔ה אֶת־בְּנֵ֥י אַהֲרֹ֖ן וְהַלְוִיִּ֑ם וַתַּעֲשׂ֨וּ לָכֶ֤ם כֹּהֲנִים֙ כְּעַמֵּ֣י הָאֲרָצ֔וֹת כָּל־הַבָּ֗א לְמַלֵּ֨א יָד֜וֹ בְּפַ֤ר בֶּן־בָּקָר֙ וְאֵילִ֣ם שִׁבְעָ֔ה וְהָיָ֥ה כֹהֵ֖ן לְלֹ֥א אֱלֹהִֽים׃
+TOK: 0:הֲלֹ֤א 1:הִדַּחְתֶּם֙ 2:אֶת־ 3:כֹּהֲנֵ֣י 4:יְהוָ֔ה 5:אֶת־ 6:בְּנֵ֥י 7:אַהֲרֹ֖ן 8:וְהַלְוִיִּ֑ם 9:וַתַּעֲשׂ֨וּ 10:לָכֶ֤ם 11:כֹּהֲנִים֙ 12:כְּעַמֵּ֣י 13:הָאֲרָצ֔וֹת 14:כָּל־ 15:הַבָּ֗א 16:לְמַלֵּ֨א 17:יָד֜וֹ 18:בְּפַ֤ר 19:בֶּן־ 20:בָּקָר֙ 21:וְאֵילִ֣ם 22:שִׁבְעָ֔ה 23:וְהָיָ֥ה 24:כֹהֵ֖ן 25:לְלֹ֥א 26:אֱלֹהִֽים׃
+EN: But did#0 you#0 not#0 drive out the#0 priests#0 of#0 the#1 LORD, the#2 sons of#1 Aaron, and#0 the#3 Levites? And did#1 you#1 not#1 make priests#1 for yourselves as do the#4 peoples of#2 other lands? Now whoever comes to consecrate himself with a#0 young bull and#1 seven rams can become a#1 priest of#3 things that are not#2 gods.
+g 3 = the#0 priests
+g 4 = of#0 the LORD
+g 6 = the#2 sons
+g 7 = of#1 Aaron
+g 8 = and#0 the Levites
+g 10 = for yourselves
+g 11 = priests#1
+g 15 = comes
+g 21 = and#1 + rams
+g 22 = seven
+g 23 = can become
+g 24 = a#1 priest
+g 26 = gods
+g 0 = But did + not#0 + did#1 + not#1 // The opening rhetorical negative is restated in the parallel question.
+g 1 = you#0 + drive out
+g 9 = And + you#1 + make + do // BSB substitutes “do” for the same appointing action in the comparison.
+g 12 = as + the#4 peoples
+g 13 = of#2 + lands
+g 14 = whoever
+g 16 17 = to consecrate himself // The expression is literally “to fill his hand.”
+g 18 19 20 = with a young bull
+g 25 = of#3 + not#2
+s 2 = Direct-object marker for the priests.
+s 5 = Direct-object marker before Aaron's sons.
+t other = BSB adds “other” to identify the nations outside Israel and Judah.
+t Now = The Hebrew begins this sentence without a transition word.
+t things that are = BSB uses a relative phrase to unfold the Hebrew “non-gods.”
+
+@ 13:10
+HE: וַאֲנַ֛חְנוּ יְהוָ֥ה אֱלֹהֵ֖ינוּ וְלֹ֣א עֲזַבְנֻ֑הוּ וְכֹ֨הֲנִ֜ים מְשָׁרְתִ֤ים לַֽיהוָה֙ בְּנֵ֣י אַהֲרֹ֔ן וְהַלְוִיִּ֖ם בַּמְלָֽאכֶת׃
+TOK: 0:וַאֲנַ֛חְנוּ 1:יְהוָ֥ה 2:אֱלֹהֵ֖ינוּ 3:וְלֹ֣א 4:עֲזַבְנֻ֑הוּ 5:וְכֹ֨הֲנִ֜ים 6:מְשָׁרְתִ֤ים 7:לַֽיהוָה֙ 8:בְּנֵ֣י 9:אַהֲרֹ֔ן 10:וְהַלְוִיִּ֖ם 11:בַּמְלָֽאכֶת׃
+EN: But as for us, the#0 LORD#0 is our God. We have not forsaken Him; the#1 priests who minister to#0 the#2 LORD#1 are sons of Aaron, and the#3 Levites attend to#1 their duties.
+g 0 = But as for us
+g 1 = the#0 LORD
+g 2 = our God
+g 5 = the#1 priests
+g 6 = who minister
+g 7 = to#0 the LORD
+g 8 = sons
+g 9 = of Aaron
+g 10 = and the Levites
+g 11 = to#1 + duties
+g 3 = not
+g 4 = We have + forsaken Him
+t is = Supplied copula in the description of the LORD.
+t are = Supplied copula in the identification of the priests.
+t attend = The Hebrew states what the Levites are occupied with through a prepositional phrase.
+t their = The noun for work does not carry a possessive suffix.
+
+@ 13:11
+HE: וּמַקְטִרִ֣ים לַיהוָ֡ה עֹל֣וֹת בַּבֹּֽקֶר־בַּבֹּ֣קֶר וּבָעֶֽרֶב־בָּעֶ֣רֶב וּקְטֹֽרֶת־סַמִּים֩ וּמַעֲרֶ֨כֶת לֶ֜חֶם עַל־הַשֻּׁלְחָ֣ן הַטָּה֗וֹר וּמְנוֹרַ֨ת הַזָּהָ֤ב וְנֵרֹתֶ֙יהָ֙ לְבָעֵר֙ בָּעֶ֣רֶב בָּעֶ֔רֶב כִּֽי־שֹׁמְרִ֣ים אֲנַ֔חְנוּ אֶת־מִשְׁמֶ֖רֶת יְהוָ֣ה אֱלֹהֵ֑ינוּ וְאַתֶּ֖ם עֲזַבְתֶּ֥ם אֹתֽוֹ׃
+TOK: 0:וּמַקְטִרִ֣ים 1:לַיהוָ֡ה 2:עֹל֣וֹת 3:בַּבֹּֽקֶר־ 4:בַּבֹּ֣קֶר 5:וּבָעֶֽרֶב־ 6:בָּעֶ֣רֶב 7:וּקְטֹֽרֶת־ 8:סַמִּים֩ 9:וּמַעֲרֶ֨כֶת 10:לֶ֜חֶם 11:עַל־ 12:הַשֻּׁלְחָ֣ן 13:הַטָּה֗וֹר 14:וּמְנוֹרַ֨ת 15:הַזָּהָ֤ב 16:וְנֵרֹתֶ֙יהָ֙ 17:לְבָעֵר֙ 18:בָּעֶ֣רֶב 19:בָּעֶ֔רֶב 20:כִּֽי־ 21:שֹׁמְרִ֣ים 22:אֲנַ֔חְנוּ 23:אֶת־ 24:מִשְׁמֶ֖רֶת 25:יְהוָ֣ה 26:אֱלֹהֵ֑ינוּ 27:וְאַתֶּ֖ם 28:עֲזַבְתֶּ֥ם 29:אֹתֽוֹ׃
+EN: Every morning and#0 every#0 evening#0 they#0 present burnt offerings and#1 fragrant incense to the#0 LORD#0. They set out#0 the#1 rows of#0 showbread on the#2 ceremonially clean table, and#2 every#1 evening#1 they#1 light the#3 lamps of#1 the#4 gold lampstand. We are carrying out#1 the#5 requirements of#2 the#6 LORD#1 our God, while you have forsaken Him.
+g 0 = they#0 present
+g 1 = to the LORD
+g 2 = burnt offerings
+g 3 4 = Every morning
+g 5 6 = and#0 every evening
+g 7 = and#1 + incense
+g 8 = fragrant
+g 10 = of#0 showbread
+g 11 = on
+g 14 = lampstand
+g 15 = of#1 the gold
+g 16 = and#2 + the#3 lamps
+g 17 = they#1 light
+g 18 19 = every#1 evening
+g 21 = are carrying out
+g 22 = We
+g 24 = the#5 requirements
+g 25 = of#2 the LORD
+g 26 = our God
+g 27 = while you
+g 28 = have forsaken
+g 29 = Him
+g 9 = the#1 rows // The arrangement noun supplies the object of the action BSB makes explicit.
+g 12 = the#2 + table
+g 13 = ceremonially clean
+s 20 = The causal conjunction before the final summary is omitted in BSB.
+s 23 = Direct-object marker for the requirements.
+t They set out = BSB makes a clause out of the named arrangement of showbread.
+
+@ 13:12
+HE: וְהִנֵּה֩ עִמָּ֨נוּ בָרֹ֜אשׁ הָאֱלֹהִ֧ים׀ וְכֹהֲנָ֛יו וַחֲצֹצְר֥וֹת הַתְּרוּעָ֖ה לְהָרִ֣יעַ עֲלֵיכֶ֑ם בְּנֵ֣י יִשְׂרָאֵ֗ל אַל־תִּלָּֽחֲמ֛וּ עִם־יְהוָ֥ה אֱלֹהֵֽי־אֲבֹתֵיכֶ֖ם כִּי־לֹ֥א תַצְלִֽיחוּ׃
+TOK: 0:וְהִנֵּה֩ 1:עִמָּ֨נוּ 2:בָרֹ֜אשׁ 3:הָאֱלֹהִ֧ים׀ 4:וְכֹהֲנָ֛יו 5:וַחֲצֹצְר֥וֹת 6:הַתְּרוּעָ֖ה 7:לְהָרִ֣יעַ 8:עֲלֵיכֶ֑ם 9:בְּנֵ֣י 10:יִשְׂרָאֵ֗ל 11:אַל־ 12:תִּלָּֽחֲמ֛וּ 13:עִם־ 14:יְהוָ֥ה 15:אֱלֹהֵֽי־ 16:אֲבֹתֵיכֶ֖ם 17:כִּי־ 18:לֹ֥א 19:תַצְלִֽיחוּ׃
+EN: Now behold, God#0 Himself is with#0 us as our head, and His priests with#1 their trumpets sound the#0 battle call against#0 you#0. O children of#0 Israel, do not#0 fight against#1 the#1 LORD, the#2 God#1 of#1 your fathers, for you#1 will not#1 succeed.”
+g 0 = Now behold
+g 1 = with#0 us
+g 2 = as + head
+g 4 = and His priests
+g 6 = the#0 battle call
+g 7 = sound
+g 8 = against#0 you
+g 9 = O children
+g 10 = of#0 Israel
+g 11 = do not
+g 12 = fight
+g 13 = against#1
+g 14 = the#1 LORD
+g 15 = the#2 God
+g 16 = of#1 your fathers
+g 17 = for
+g 3 = God#0
+g 5 = with#1 + trumpets
+g 18 = not#1
+g 19 = you#1 will + succeed
+t Himself = BSB adds an intensifier to “God.”
+t is = Supplied copula in the presence statement.
+t our = The Hebrew head noun has no possessive suffix.
+t their = The Hebrew trumpet noun has no possessive suffix.
+
+@ 13:13
+HE: וְיָֽרָבְעָ֗ם הֵסֵב֙ אֶת־הַמַּאְרָ֔ב לָב֖וֹא מֵֽאַחֲרֵיהֶ֑ם וַיִּֽהְיוּ֙ לִפְנֵ֣י יְהוּדָ֔ה וְהַמַּאְרָ֖ב מֵאַחֲרֵיהֶֽם׃
+TOK: 0:וְיָֽרָבְעָ֗ם 1:הֵסֵב֙ 2:אֶת־ 3:הַמַּאְרָ֔ב 4:לָב֖וֹא 5:מֵֽאַחֲרֵיהֶ֑ם 6:וַיִּֽהְיוּ֙ 7:לִפְנֵ֣י 8:יְהוּדָ֔ה 9:וְהַמַּאְרָ֖ב 10:מֵאַחֲרֵיהֶֽם׃
+EN: Now Jeroboam had sent troops around to ambush#0 from the#0 rear, so that while he was#0 in front of Judah, the#1 ambush#1 was#1 behind them.
+g 0 = Now Jeroboam
+g 5 = from the rear
+g 6 = so that while he was
+g 7 = in front
+g 8 = of Judah
+g 9 = the#1 ambush
+g 1 4 = had sent + around // The turning verb and the infinitive of coming describe the force's dispatch.
+g 3 = troops + to ambush // The noun names the ambush and its members.
+g 10 = behind them
+s 2 = Direct-object marker before the ambush.
+t was#1 = Supplied copula in the parallel statement about the ambush.
+
+@ 13:14
+HE: וַיִּפְנ֣וּ יְהוּדָ֗ה וְהִנֵּ֨ה לָהֶ֤ם הַמִּלְחָמָה֙ פָּנִ֣ים וְאָח֔וֹר וַֽיִּצְעֲק֖וּ לַיהוָ֑ה וְהַכֹּ֣הֲנִ֔ים מחצצרים בַּחֲצֹצְרֽוֹת׃
+TOK: 0:וַיִּפְנ֣וּ 1:יְהוּדָ֗ה 2:וְהִנֵּ֨ה 3:לָהֶ֤ם 4:הַמִּלְחָמָה֙ 5:פָּנִ֣ים 6:וְאָח֔וֹר 7:וַֽיִּצְעֲק֖וּ 8:לַיהוָ֑ה 9:וְהַכֹּ֣הֲנִ֔ים 10:מחצצרים 11:בַּחֲצֹצְרֽוֹת׃
+EN: When Judah turned and#0 discovered that the#0 battle was both before and#1 behind them, they cried out to the#1 LORD. Then the#2 priests blew the#3 trumpets,
+g 0 = When + turned
+g 1 = Judah
+g 2 = and#0 discovered
+g 4 = that the battle
+g 5 = before
+g 7 = they cried out
+g 8 = to the LORD
+g 9 = Then the priests
+g 11 = the#3 trumpets
+g 3 = them // The prepositional pronoun identifies the people facing the battle.
+g 6 = and#1 behind
+g 10 = blew // The written and read forms are spellings of the trumpet action.
+t was both = English expresses the pair of directions in a full copular clause.
+
+@ 13:15
+HE: וַיָּרִ֖יעוּ אִ֣ישׁ יְהוּדָ֑ה וַיְהִ֗י בְּהָרִ֙יעַ֙ אִ֣ישׁ יְהוּדָ֔ה וְהָאֱלֹהִ֗ים נָגַ֤ף אֶת־יָֽרָבְעָם֙ וְכָל־יִשְׂרָאֵ֔ל לִפְנֵ֥י אֲבִיָּ֖ה וִיהוּדָֽה׃
+TOK: 0:וַיָּרִ֖יעוּ 1:אִ֣ישׁ 2:יְהוּדָ֑ה 3:וַיְהִ֗י 4:בְּהָרִ֙יעַ֙ 5:אִ֣ישׁ 6:יְהוּדָ֔ה 7:וְהָאֱלֹהִ֗ים 8:נָגַ֤ף 9:אֶת־ 10:יָֽרָבְעָם֙ 11:וְכָל־ 12:יִשְׂרָאֵ֔ל 13:לִפְנֵ֥י 14:אֲבִיָּ֖ה 15:וִיהוּדָֽה׃
+EN: and#0 the#0 men of Judah#0 raised#0 the#1 battle cry#0. And when they raised#1 the#2 cry#1, God routed Jeroboam and#1 all Israel before Abijah and#2 Judah#1.
+g 0 = and#0 + raised#0 the battle cry
+g 1 = the#0 men
+g 2 = of Judah
+g 4 = when + raised#1 the cry
+g 7 = God
+g 8 = routed
+g 10 = Jeroboam
+g 11 = and#1 all
+g 12 = Israel
+g 13 = before
+g 14 = Abijah
+g 15 = and#2 Judah
+g 3 = And
+g 5 6 = they // The collective “men of Judah” is expressed as a pronoun in the repetition.
+s 9 = Direct-object marker for Jeroboam.
+
+@ 13:16
+HE: וַיָּנ֥וּסוּ בְנֵי־יִשְׂרָאֵ֖ל מִפְּנֵ֣י יְהוּדָ֑ה וַיִּתְּנֵ֥ם אֱלֹהִ֖ים בְּיָדָֽם׃
+TOK: 0:וַיָּנ֥וּסוּ 1:בְנֵי־ 2:יִשְׂרָאֵ֖ל 3:מִפְּנֵ֣י 4:יְהוּדָ֑ה 5:וַיִּתְּנֵ֥ם 6:אֱלֹהִ֖ים 7:בְּיָדָֽם׃
+EN: So the Israelites fled before Judah, and God delivered them into their hands.
+g 0 = So + fled
+g 3 = before
+g 4 = Judah
+g 5 = and + delivered them
+g 6 = God
+g 7 = into their hands
+g 1 2 = the Israelites
+
+@ 13:17
+HE: וַיַּכּ֥וּ בָהֶ֛ם אֲבִיָּ֥ה וְעַמּ֖וֹ מַכָּ֣ה רַבָּ֑ה וַיִּפְּל֤וּ חֲלָלִים֙ מִיִּשְׂרָאֵ֔ל חֲמֵשׁ־מֵא֥וֹת אֶ֖לֶף אִ֥ישׁ בָּחֽוּר׃
+TOK: 0:וַיַּכּ֥וּ 1:בָהֶ֛ם 2:אֲבִיָּ֥ה 3:וְעַמּ֖וֹ 4:מַכָּ֣ה 5:רַבָּ֑ה 6:וַיִּפְּל֤וּ 7:חֲלָלִים֙ 8:מִיִּשְׂרָאֵ֔ל 9:חֲמֵשׁ־ 10:מֵא֥וֹת 11:אֶ֖לֶף 12:אִ֥ישׁ 13:בָּחֽוּר׃
+EN: Then Abijah and#0 his people struck them with a mighty blow, and#1 500,000 chosen men of Israel fell slain.
+g 1 = them
+g 3 = and#0 his people
+g 7 = slain
+g 8 = of Israel
+g 12 = men
+g 13 = chosen
+g 0 = Then + struck
+g 2 = Abijah
+g 4 = with a + blow
+g 5 = mighty
+g 6 = and#1 + fell
+g 9 10 11 = 500,000
+
+@ 13:18
+HE: וַיִּכָּנְע֥וּ בְנֵי־יִשְׂרָאֵ֖ל בָּעֵ֣ת הַהִ֑יא וַיֶּֽאֶמְצוּ֙ בְּנֵ֣י יְהוּדָ֔ה כִּ֣י נִשְׁעֲנ֔וּ עַל־יְהוָ֖ה אֱלֹהֵ֥י אֲבוֹתֵיהֶֽם׃
+TOK: 0:וַיִּכָּנְע֥וּ 1:בְנֵי־ 2:יִשְׂרָאֵ֖ל 3:בָּעֵ֣ת 4:הַהִ֑יא 5:וַיֶּֽאֶמְצוּ֙ 6:בְּנֵ֣י 7:יְהוּדָ֔ה 8:כִּ֣י 9:נִשְׁעֲנ֔וּ 10:עַל־ 11:יְהוָ֖ה 12:אֱלֹהֵ֥י 13:אֲבוֹתֵיהֶֽם׃
+EN: Thus the#0 Israelites were subdued at that time, and the#1 men of#0 Judah prevailed because they relied on the#2 LORD, the#3 God of#1 their fathers.
+g 3 = at + time
+g 4 = that
+g 5 = and + prevailed
+g 6 = the#1 men
+g 7 = of#0 Judah
+g 8 = because
+g 9 = they relied
+g 10 = on
+g 11 = the#2 LORD
+g 12 = the#3 God
+g 13 = of#1 their fathers
+g 0 = Thus + were subdued
+g 1 2 = the#0 Israelites
+
+@ 13:19
+HE: וַיִּרְדֹּ֣ף אֲבִיָּה֮ אַחֲרֵ֣י יָרָבְעָם֒ וַיִּלְכֹּ֤ד מִמֶּ֙נּוּ֙ עָרִ֔ים אֶת־בֵּֽית־אֵל֙ וְאֶת־בְּנוֹתֶ֔יהָ וְאֶת־יְשָׁנָ֖ה וְאֶת־בְּנוֹתֶ֑יהָ וְאֶת־עפרון וּבְנֹתֶֽיהָ׃
+TOK: 0:וַיִּרְדֹּ֣ף 1:אֲבִיָּה֮ 2:אַחֲרֵ֣י 3:יָרָבְעָם֒ 4:וַיִּלְכֹּ֤ד 5:מִמֶּ֙נּוּ֙ 6:עָרִ֔ים 7:אֶת־ 8:בֵּֽית־ 9:אֵל֙ 10:וְאֶת־ 11:בְּנוֹתֶ֔יהָ 12:וְאֶת־ 13:יְשָׁנָ֖ה 14:וְאֶת־ 15:בְּנוֹתֶ֑יהָ 16:וְאֶת־ 17:עפרון 18:וּבְנֹתֶֽיהָ׃
+EN: Abijah pursued Jeroboam and#0 captured some cities from him: Bethel, Jeshanah, and#1 Ephron, along with their villages.
+g 0 = pursued
+g 1 = Abijah
+g 3 = Jeroboam
+g 4 = and#0 captured
+g 5 = from him
+g 6 = some cities
+g 8 9 = Bethel
+g 13 = Jeshanah
+g 16 = and#1
+g 11 = their villages // BSB states the three references collectively at the end.
+g 17 = Ephron // BSB reflects the written place name עפרון; the read form is עֶפְרַיִן.
+g 18 = along with
+s 2 = The Hebrew “after” is included in the meaning of “pursued.”
+s 7 = Direct-object marker before Bethel.
+s 10 = Marked coordination before the first village reference; the collective English phrase is stated at the end.
+s 12 = Direct-object marker before Jeshanah; English does not repeat a conjunction here.
+s 14 = Direct-object marker before the second village reference.
+s 15 = The second mention of the villages is included in the collective English phrase.
+
+@ 13:20
+HE: וְלֹֽא־עָצַ֧ר כֹּֽחַ־יָרָבְעָ֛ם ע֖וֹד בִּימֵ֣י אֲבִיָּ֑הוּ וַיִּגְּפֵ֥הוּ יְהוָ֖ה וַיָּמֹֽת׃
+TOK: 0:וְלֹֽא־ 1:עָצַ֧ר 2:כֹּֽחַ־ 3:יָרָבְעָ֛ם 4:ע֖וֹד 5:בִּימֵ֣י 6:אֲבִיָּ֑הוּ 7:וַיִּגְּפֵ֥הוּ 8:יְהוָ֖ה 9:וַיָּמֹֽת׃
+EN: Jeroboam did not again recover his power during the#0 days of Abijah, and#0 the#1 LORD struck him down and#1 he died.
+g 3 = Jeroboam
+g 4 = again
+g 5 = during the days
+g 6 = of Abijah
+g 7 = and#0 + struck him down
+g 8 = the#1 LORD
+g 9 = and#1 he died
+g 0 = not
+g 1 = did + recover
+g 2 = power
+t his = BSB makes the ownership of the power explicit.
+
+@ 13:21
+HE: וַיִּתְחַזֵּ֣ק אֲבִיָּ֔הוּ וַיִּ֨שָּׂא־ל֔וֹ נָשִׁ֖ים אַרְבַּ֣ע עֶשְׂרֵ֑ה וַיּ֗וֹלֶד עֶשְׂרִ֤ים וּשְׁנַ֙יִם֙ בָּנִ֔ים וְשֵׁ֥שׁ עֶשְׂרֵ֖ה בָּנֽוֹת׃
+TOK: 0:וַיִּתְחַזֵּ֣ק 1:אֲבִיָּ֔הוּ 2:וַיִּ֨שָּׂא־ 3:ל֔וֹ 4:נָשִׁ֖ים 5:אַרְבַּ֣ע 6:עֶשְׂרֵ֑ה 7:וַיּ֗וֹלֶד 8:עֶשְׂרִ֤ים 9:וּשְׁנַ֙יִם֙ 10:בָּנִ֔ים 11:וְשֵׁ֥שׁ 12:עֶשְׂרֵ֖ה 13:בָּנֽוֹת׃
+EN: But Abijah grew strong, married fourteen wives, and#0 became the father of twenty-two sons and#1 sixteen daughters.
+g 0 = But + grew strong
+g 1 = Abijah
+g 4 = wives
+g 5 6 = fourteen
+g 10 = sons
+g 11 12 = and#1 sixteen
+g 13 = daughters
+g 2 3 = married // “Took for himself” is the Hebrew marriage construction.
+g 7 = and#0 became the father of
+g 8 9 = twenty-two
+
+@ 13:22
+HE: וְיֶ֙תֶר֙ דִּבְרֵ֣י אֲבִיָּ֔ה וּדְרָכָ֖יו וּדְבָרָ֑יו כְּתוּבִ֕ים בְּמִדְרַ֖שׁ הַנָּבִ֥יא עִדּֽוֹ׃
+TOK: 0:וְיֶ֙תֶר֙ 1:דִּבְרֵ֣י 2:אֲבִיָּ֔ה 3:וּדְרָכָ֖יו 4:וּדְבָרָ֑יו 5:כְּתוּבִ֕ים 6:בְּמִדְרַ֖שׁ 7:הַנָּבִ֥יא 8:עִדּֽוֹ׃
+EN: Now the#0 rest of#0 the#1 acts of#1 Abijah, along with his#0 ways and his#1 words, are written in the#2 Treatise of#2 the#3 Prophet Iddo.
+g 0 = Now the rest
+g 1 = of#0 the acts
+g 2 = of#1 Abijah
+g 3 = along with his ways
+g 4 = and his words
+g 6 = in the Treatise
+g 7 = of#2 the Prophet
+g 8 = Iddo
+g 5 = are written
