@@ -4,6 +4,7 @@ import os
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 SPEC = importlib.util.spec_from_file_location(
     'build_ukrk_ot_links', Path(__file__).with_name('build-ukrk-ot-links.py')
@@ -101,6 +102,40 @@ class UkrainianOldTestamentLinksTest(unittest.TestCase):
         row['additionalSources'][0]['text'] = body
         with self.assertRaisesRegex(ValueError, 'supplemental Hebrew text changed'):
             BUILDER.resolve_verse(self.corpus, 'Psalms', '3:1', row)
+
+    def test_witness_addition_preserves_the_unchanged_hebrew_anchor(self):
+        source, target = self.corpus.book('Ecclesiastes')
+        ref = '9:2'
+        source_text = source[ref]['text']
+        target_text = BUILDER.visible(target[ref]['text'])
+        row = {
+            'sourceReference': ref,
+            'sourceText': source_text,
+            'targetText': target_text,
+            'groups': [{'sourceTokens': [7], 'targetTokens': [[9]]}],
+            'unmappedSource': [{
+                'tokens': [i for i in range(len(BUILDER.source_words(source_text))) if i != 7],
+                'reason': 'Fixture limits linked coverage to the addition boundary.',
+            }],
+            'unmappedTarget': [
+                {'tokens': [10, 11], 'reason': 'eccl-9-2 [G]: Adds and to the bad.'},
+                {'tokens': [i for i in range(len(BUILDER.target_words(target_text))) if i not in (9, 10, 11)],
+                 'reason': 'Fixture limits linked coverage to the addition boundary.'},
+            ],
+            'variantReadings': {'eccl-9-2': 'follow-G'},
+        }
+        published = BUILDER.resolve_verse(self.corpus, 'Ecclesiastes', ref, row)
+        start, end = published['groups'][0]['target']
+        self.assertEqual(target_text[start:end], 'доброму')
+        self.assertEqual(len(published['review']['targetNotes']),
+                         len(BUILDER.target_words(target_text)) - 1)
+        anchor = self.corpus.variant_anchors['21qQN']
+        with patch.dict(self.corpus.variant_anchors, {'21qQN': {**anchor, 'end': anchor['end'] + 100}}):
+            with self.assertRaisesRegex(ValueError, 'cannot verify Hebrew addition boundary'):
+                BUILDER.resolve_verse(self.corpus, 'Ecclesiastes', ref, row)
+        row['unmappedTarget'][0]['reason'] = 'Addition without a witness identifier.'
+        with self.assertRaisesRegex(ValueError, 'must name the witness'):
+            BUILDER.resolve_verse(self.corpus, 'Ecclesiastes', ref, row)
 
     def test_compile_requires_every_word(self):
         draft = BUILDER.editor(self.corpus, 'Ruth', 1, {})

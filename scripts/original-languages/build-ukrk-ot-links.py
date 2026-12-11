@@ -287,13 +287,23 @@ def resolve_verse(corpus, book, ref, row):
                 f'{record_id}: unknown witness decision')
         if not decision.startswith('follow-'):
             continue
+        is_addition = record['kind'] == 'addition'
         ids = record.get('wordIds', [])
-        if record['kind'] == 'addition':
+        if is_addition:
             ids = [record[k] for k in ('afterWordId', 'beforeWordId') if record.get(k)]
+            require(ids, f'{record_id}: an addition needs a Hebrew boundary')
         for word_id in ids:
             anchor = corpus.variant_anchors.get(word_id)
-            require(anchor and anchor['book'] == book and f"{anchor['chapter']}:{anchor['verse']}" in refs,
+            anchor_ref = f"{anchor['chapter']}:{anchor['verse']}" if anchor else None
+            require(anchor and anchor['book'] == book and anchor_ref in refs,
                     f'{record_id}: cannot verify variant anchor {word_id} in the selected Hebrew verses')
+            if is_addition:
+                # The boundary marks where the witness adds words. Its Hebrew word is still present.
+                ranges = (span(text, word) for word_ref, text, word in sources_by_index.values()
+                          if word_ref == anchor_ref)
+                require(any(a <= anchor['start'] < anchor['end'] <= b for a, b in ranges),
+                        f'{record_id}: cannot verify Hebrew addition boundary {word_id}')
+                continue
             require(any(note['chapter'] == anchor['chapter'] and note['verse'] == anchor['verse']
                         and note['startOffset'] <= anchor['start'] and note['endOffset'] >= anchor['end']
                         and record_id in note['reason'] for note in source_notes),

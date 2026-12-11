@@ -48,10 +48,12 @@ checked in a separate assistant review.
   was omitted from the reading, document the source gap. [Rules 11, 38][ot]
 - Review registered witness differences from the source and Ukrainian
   wording. A followed reading leaves the affected Hebrew anchors and
-  Ukrainian words unlinked, with the place ID and witness. A genuine
-  omission needs a reason on the omitted Hebrew and can have no separate
-  Ukrainian span. Where witness identification is uncertain, record the
-  uncertainty and leave disputed spans unlinked. For consonant-preserving
+  Ukrainian words unlinked, with the place ID and witness. An addition
+  verifies the unchanged Hebrew boundary and leaves only the additional
+  Ukrainian words unlinked. A genuine omission needs a reason on the
+  omitted Hebrew and can have no separate Ukrainian span. Where witness
+  identification is uncertain, record the uncertainty and leave disputed
+  spans unlinked. For consonant-preserving
   vocalization differences without a registered variant, apply rule 43
   and identify the reading. [Rules 12, 22, 43][ot]
 
@@ -87,7 +89,9 @@ editor file adds these decisions to each verse:
 - `v ruth-1-14 = source-text` records a witness comparison. Other decisions
   are `follow-G`, `follow-Q`, `follow-S`, and `uncertain`. Where a
   followed witness has translated wording, the target reason names the
-  record ID and records the witness in brackets, for example `[G]`.
+  record ID and records the witness in brackets, for example `[G]`. For
+  an addition the preceding or following Hebrew boundary can still link
+  to its own translation.
 
 Run from the repository root:
 
