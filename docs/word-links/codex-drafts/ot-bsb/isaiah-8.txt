@@ -1,0 +1,400 @@
+# Old Testament BSB review: Isaiah 8
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 8:1
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֵלַ֔י קַח־לְךָ֖ גִּלָּי֣וֹן גָּד֑וֹל וּכְתֹ֤ב עָלָיו֙ בְּחֶ֣רֶט אֱנ֔וֹשׁ לְמַהֵ֥ר שָׁלָ֖ל חָ֥שׁ בַּֽז׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֵלַ֔י 3:קַח־ 4:לְךָ֖ 5:גִּלָּי֣וֹן 6:גָּד֑וֹל 7:וּכְתֹ֤ב 8:עָלָיו֙ 9:בְּחֶ֣רֶט 10:אֱנ֔וֹשׁ 11:לְמַהֵ֥ר 12:שָׁלָ֖ל 13:חָ֥שׁ 14:בַּֽז׃
+EN: Then the LORD said to me, “Take a large scroll and write on it with an ordinary stylus: Maher-shalal-hash-baz.
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to me
+g 3 = Take
+g 5 = scroll
+g 6 = a large
+g 7 = and write
+g 8 = on it
+g 9 = with + stylus
+g 10 = an ordinary
+g 11 12 13 14 = Maher-shalal-hash-baz
+s 4 = beneficiary for yourself implicit in the command
+
+@ 8:2
+HE: וְאָעִ֣ידָה לִּ֔י עֵדִ֖ים נֶאֱמָנִ֑ים אֵ֚ת אוּרִיָּ֣ה הַכֹּהֵ֔ן וְאֶת־זְכַרְיָ֖הוּ בֶּ֥ן יְבֶרֶכְיָֽהוּ׃
+TOK: 0:וְאָעִ֣ידָה 1:לִּ֔י 2:עֵדִ֖ים 3:נֶאֱמָנִ֑ים 4:אֵ֚ת 5:אוּרִיָּ֣ה 6:הַכֹּהֵ֔ן 7:וְאֶת־ 8:זְכַרְיָ֖הוּ 9:בֶּ֥ן 10:יְבֶרֶכְיָֽהוּ׃
+EN: And I will appoint for Myself trustworthy witnesses—Uriah the priest and Zechariah son of Jeberekiah.”
+g 0 = And I will appoint
+g 1 = for Myself
+g 2 = witnesses
+g 3 = trustworthy
+g 5 = Uriah
+g 6 = the priest
+g 7 = and
+g 8 = Zechariah
+g 9 = son
+g 10 = of Jeberekiah
+s 4 = unrendered direct-object marker
+
+@ 8:3
+HE: וָאֶקְרַב֙ אֶל־הַנְּבִיאָ֔ה וַתַּ֖הַר וַתֵּ֣לֶד בֵּ֑ן וַיֹּ֤אמֶר יְהוָה֙ אֵלַ֔י קְרָ֣א שְׁמ֔וֹ מַהֵ֥ר שָׁלָ֖ל חָ֥שׁ בַּֽז׃
+TOK: 0:וָאֶקְרַב֙ 1:אֶל־ 2:הַנְּבִיאָ֔ה 3:וַתַּ֖הַר 4:וַתֵּ֣לֶד 5:בֵּ֑ן 6:וַיֹּ֤אמֶר 7:יְהוָה֙ 8:אֵלַ֔י 9:קְרָ֣א 10:שְׁמ֔וֹ 11:מַהֵ֥ר 12:שָׁלָ֖ל 13:חָ֥שׁ 14:בַּֽז׃
+EN: And I had relations with the prophetess, and#0 she conceived and#1 gave birth to#0 a son. The LORD said to#1 me, “Name him Maher-shalal-hash-baz.
+g 0 = And I had relations
+g 1 = with
+g 2 = the prophetess
+g 3 = and#0 she conceived
+g 4 = and#1 gave birth to
+g 5 = a son
+g 6 = said
+g 7 = The LORD
+g 8 = to#1 me
+g 9 = Name
+g 10 = him
+g 11 12 13 14 = Maher-shalal-hash-baz
+
+@ 8:4
+HE: כִּ֗י בְּטֶ֙רֶם֙ יֵדַ֣ע הַנַּ֔עַר קְרֹ֖א אָבִ֣י וְאִמִּ֑י יִשָּׂ֣א׀ אֶת־חֵ֣יל דַּמֶּ֗שֶׂק וְאֵת֙ שְׁלַ֣ל שֹׁמְר֔וֹן לִפְנֵ֖י מֶ֥לֶךְ אַשּֽׁוּר׃
+TOK: 0:כִּ֗י 1:בְּטֶ֙רֶם֙ 2:יֵדַ֣ע 3:הַנַּ֔עַר 4:קְרֹ֖א 5:אָבִ֣י 6:וְאִמִּ֑י 7:יִשָּׂ֣א׀ 8:אֶת־ 9:חֵ֣יל 10:דַּמֶּ֗שֶׂק 11:וְאֵת֙ 12:שְׁלַ֣ל 13:שֹׁמְר֔וֹן 14:לִפְנֵ֖י 15:מֶ֥לֶךְ 16:אַשּֽׁוּר׃
+EN: For before the#0 boy knows how to cry ‘Father’ or ‘Mother,’ the#1 wealth of#0 Damascus and the#2 plunder of#1 Samaria will be carried off by the#3 king of#2 Assyria.”
+g 0 = For
+g 1 = before
+g 2 = knows
+g 3 = the#0 boy
+g 4 = how to cry
+g 5 = Father
+g 7 = will be carried off
+g 9 = the#1 wealth
+g 10 = of#0 Damascus
+g 11 = and
+g 12 = the#2 plunder
+g 13 = of#1 Samaria
+g 14 = by
+g 15 = the#3 king
+g 16 = of#2 Assyria
+g 6 = or Mother
+s 8 = unrendered direct-object marker
+
+@ 8:5
+HE: וַיֹּ֣סֶף יְהוָ֔ה דַּבֵּ֥ר אֵלַ֛י ע֖וֹד לֵאמֹֽר׃
+TOK: 0:וַיֹּ֣סֶף 1:יְהוָ֔ה 2:דַּבֵּ֥ר 3:אֵלַ֛י 4:ע֖וֹד 5:לֵאמֹֽר׃
+EN: And the LORD spoke to me further:
+g 1 = the LORD
+g 2 = spoke
+g 0 4 = And + further
+g 3 = to me
+s 5 = direct speech signaled by the colon
+
+@ 8:6
+HE: יַ֗עַן כִּ֤י מָאַס֙ הָעָ֣ם הַזֶּ֔ה אֵ֚ת מֵ֣י הַשִּׁלֹ֔חַ הַהֹלְכִ֖ים לְאַ֑ט וּמְשׂ֥וֹשׂ אֶת־רְצִ֖ין וּבֶן־רְמַלְיָֽהוּ׃
+TOK: 0:יַ֗עַן 1:כִּ֤י 2:מָאַס֙ 3:הָעָ֣ם 4:הַזֶּ֔ה 5:אֵ֚ת 6:מֵ֣י 7:הַשִּׁלֹ֔חַ 8:הַהֹלְכִ֖ים 9:לְאַ֑ט 10:וּמְשׂ֥וֹשׂ 11:אֶת־ 12:רְצִ֖ין 13:וּבֶן־ 14:רְמַלְיָֽהוּ׃
+EN: “Because this people has rejected the#0 gently flowing waters of#0 Shiloah and#0 rejoiced in Rezin and#1 the#1 son of#1 Remaliah,
+g 2 = has rejected
+g 3 = people
+g 4 = this
+g 7 = of#0 Shiloah
+g 8 = flowing
+g 10 = and#0 rejoiced
+g 13 = and#1 the son
+g 14 = of#1 Remaliah
+g 0 1 = Because
+g 6 = the#0 + waters
+g 9 = gently
+g 11 = in
+g 12 = Rezin
+s 5 = unrendered direct-object marker
+
+@ 8:7
+HE: וְלָכֵ֡ן הִנֵּ֣ה אֲדֹנָי֩ מַעֲלֶ֨ה עֲלֵיהֶ֜ם אֶת־מֵ֣י הַנָּהָ֗ר הָעֲצוּמִים֙ וְהָ֣רַבִּ֔ים אֶת־מֶ֥לֶךְ אַשּׁ֖וּר וְאֶת־כָּל־כְּבוֹד֑וֹ וְעָלָה֙ עַל־כָּל־אֲפִיקָ֔יו וְהָלַ֖ךְ עַל־כָּל־גְּדוֹתָֽיו׃
+TOK: 0:וְלָכֵ֡ן 1:הִנֵּ֣ה 2:אֲדֹנָי֩ 3:מַעֲלֶ֨ה 4:עֲלֵיהֶ֜ם 5:אֶת־ 6:מֵ֣י 7:הַנָּהָ֗ר 8:הָעֲצוּמִים֙ 9:וְהָ֣רַבִּ֔ים 10:אֶת־ 11:מֶ֥לֶךְ 12:אַשּׁ֖וּר 13:וְאֶת־ 14:כָּל־ 15:כְּבוֹד֑וֹ 16:וְעָלָה֙ 17:עַל־ 18:כָּל־ 19:אֲפִיקָ֔יו 20:וְהָלַ֖ךְ 21:עַל־ 22:כָּל־ 23:גְּדוֹתָֽיו׃
+EN: the#0 Lord will#0 surely bring against them the#1 mighty floodwaters of#0 the#2 Euphrates— the#3 king of#1 Assyria and#0 all his pomp.   It will#1 overflow its#0 channels and#1 overrun its#1 banks.
+g 2 = the#0 Lord
+g 4 = against them
+g 6 = floodwaters
+g 7 = of#0 the Euphrates
+g 11 = the#3 king
+g 12 = of#1 Assyria
+g 13 = and#0
+g 14 = all
+g 15 = his pomp
+g 19 = its#0 channels
+g 23 = its#1 banks
+s 0 = result relation conveys the preceding because clause without a separate English word
+s 5 10 = unrendered direct-object markers
+g 1 = surely
+g 3 = will#0 + bring
+g 8 = the#1 mighty
+s 9 = the additional abundance is implicit in floodwaters
+g 16 17 = It will overflow
+s 18 = total scope implicit in overflow its channels
+g 20 21 = and#1 overrun
+s 22 = total scope implicit in overrun its banks
+
+@ 8:8
+HE: וְחָלַ֤ף בִּֽיהוּדָה֙ שָׁטַ֣ף וְעָבַ֔ר עַד־צַוָּ֖אר יַגִּ֑יעַ וְהָיָה֙ מֻטּ֣וֹת כְּנָפָ֔יו מְלֹ֥א רֹֽחַב־אַרְצְךָ֖ עִמָּ֥נוּ אֵֽל׃
+TOK: 0:וְחָלַ֤ף 1:בִּֽיהוּדָה֙ 2:שָׁטַ֣ף 3:וְעָבַ֔ר 4:עַד־ 5:צַוָּ֖אר 6:יַגִּ֑יעַ 7:וְהָיָה֙ 8:מֻטּ֣וֹת 9:כְּנָפָ֔יו 10:מְלֹ֥א 11:רֹֽחַב־ 12:אַרְצְךָ֖ 13:עִמָּ֥נוּ 14:אֵֽל׃
+EN: It will#0 pour into Judah, swirling and sweeping over it, reaching up to the neck; its spreading streams will#1 cover your entire land, O Immanuel!
+g 0 = It will pour
+g 1 = into Judah
+g 2 = swirling
+g 3 = and sweeping over it
+g 4 = up to
+g 5 = the neck
+g 6 = reaching
+g 11 = entire
+g 12 = your + land
+g 7 = will#1
+g 8 9 = its spreading streams
+g 10 = cover
+g 13 14 = Immanuel
+t O = English vocative marker
+
+@ 8:9
+HE: רֹ֤עוּ עַמִּים֙ וָחֹ֔תּוּ וְהַֽאֲזִ֔ינוּ כֹּ֖ל מֶרְחַקֵּי־אָ֑רֶץ הִתְאַזְּר֣וּ וָחֹ֔תּוּ הִֽתְאַזְּר֖וּ וָחֹֽתּוּ׃
+TOK: 0:רֹ֤עוּ 1:עַמִּים֙ 2:וָחֹ֔תּוּ 3:וְהַֽאֲזִ֔ינוּ 4:כֹּ֖ל 5:מֶרְחַקֵּי־ 6:אָ֑רֶץ 7:הִתְאַזְּר֣וּ 8:וָחֹ֔תּוּ 9:הִֽתְאַזְּר֖וּ 10:וָחֹֽתּוּ׃
+EN: Huddle together, O peoples, and#0 be#0 shattered#0; pay attention, all you distant lands; prepare#0 for#0 battle#0, and#1 be#1 shattered#1; prepare#1 for#1 battle#1, and#2 be#2 shattered#2!
+g 0 = Huddle together
+g 2 = and#0 be shattered
+g 3 = pay attention
+g 4 = all
+g 6 = lands
+g 7 = prepare#0 for battle
+g 8 = and#1 be shattered
+g 9 = prepare#1 for battle
+g 10 = and#2 be shattered
+g 1 = peoples
+g 5 = distant
+t O = English vocative marker
+t you = addressee supplied in English
+
+@ 8:10
+HE: עֻ֥צוּ עֵצָ֖ה וְתֻפָ֑ר דַּבְּר֤וּ דָבָר֙ וְלֹ֣א יָק֔וּם כִּ֥י עִמָּ֖נוּ אֵֽל׃
+TOK: 0:עֻ֥צוּ 1:עֵצָ֖ה 2:וְתֻפָ֑ר 3:דַּבְּר֤וּ 4:דָבָר֙ 5:וְלֹ֣א 6:יָק֔וּם 7:כִּ֥י 8:עִמָּ֖נוּ 9:אֵֽל׃
+EN: Devise a#0 plan, but#0 it#0 will#0 be thwarted; state a#1 proposal, but#1 it#1 will#1 not happen. For God is with us.”
+g 0 = Devise
+g 1 = a#0 plan
+g 2 = but#0 it will be thwarted
+g 3 = state
+g 4 = a#1 proposal
+g 7 = For
+g 9 = God
+g 5 = but#1 + not
+g 6 = it#1 will + happen
+g 8 = with us
+t is = supplied copula
+
+@ 8:11
+HE: כִּי֩ כֹ֨ה אָמַ֧ר יְהוָ֛ה אֵלַ֖י כְּחֶזְקַ֣ת הַיָּ֑ד וְיִסְּרֵ֕נִי מִלֶּ֛כֶת בְּדֶ֥רֶךְ הָֽעָם־הַזֶּ֖ה לֵאמֹֽר׃
+TOK: 0:כִּי֩ 1:כֹ֨ה 2:אָמַ֧ר 3:יְהוָ֛ה 4:אֵלַ֖י 5:כְּחֶזְקַ֣ת 6:הַיָּ֑ד 7:וְיִסְּרֵ֕נִי 8:מִלֶּ֛כֶת 9:בְּדֶ֥רֶךְ 10:הָֽעָם־ 11:הַזֶּ֖ה 12:לֵאמֹֽר׃
+EN: For this#0 is what the#0 LORD has spoken to#0 me#0 with a strong hand, instructing me#1 not to#1 walk in the#1 way of this#1 people:
+g 0 = For
+g 1 = this#0 is what
+g 2 = has spoken
+g 3 = the#0 LORD
+g 4 = to#0 me
+g 5 = with a strong
+g 6 = hand
+g 7 = instructing me
+g 8 = not to walk
+g 9 = in the way
+g 10 = of + people
+g 11 = this#1
+s 12 = direct speech signaled by the colon
+
+@ 8:12
+HE: לֹא־תֹאמְר֣וּן קֶ֔שֶׁר לְכֹ֧ל אֲשֶׁר־יֹאמַ֛ר הָעָ֥ם הַזֶּ֖ה קָ֑שֶׁר וְאֶת־מוֹרָא֥וֹ לֹֽא־תִֽירְא֖וּ וְלֹ֥א תַעֲרִֽיצוּ׃
+TOK: 0:לֹא־ 1:תֹאמְר֣וּן 2:קֶ֔שֶׁר 3:לְכֹ֧ל 4:אֲשֶׁר־ 5:יֹאמַ֛ר 6:הָעָ֥ם 7:הַזֶּ֖ה 8:קָ֑שֶׁר 9:וְאֶת־ 10:מוֹרָא֥וֹ 11:לֹֽא־ 12:תִֽירְא֖וּ 13:וְלֹ֥א 14:תַעֲרִֽיצוּ׃
+EN: “Do#0 not#0 call conspiracy#0 everything these people regard as conspiracy#1. Do#1 not#1 fear#0 what they fear#1; do not#2 live in dread.
+g 0 = Do#0 not
+g 1 = call
+g 2 = conspiracy#0
+g 5 = regard
+g 6 = people
+g 8 = as conspiracy
+g 10 = what they fear
+g 11 = Do#1 not
+g 12 = fear#0
+g 13 = do not
+g 14 = live in dread
+g 3 4 = everything
+g 7 = these
+s 9 = unrendered object marker with contextual coordination implicit
+
+@ 8:13
+HE: אֶת־יְהוָ֥ה צְבָא֖וֹת אֹת֣וֹ תַקְדִּ֑ישׁוּ וְה֥וּא מוֹרַאֲכֶ֖ם וְה֥וּא מַֽעֲרִֽצְכֶֽם׃
+TOK: 0:אֶת־ 1:יְהוָ֥ה 2:צְבָא֖וֹת 3:אֹת֣וֹ 4:תַקְדִּ֑ישׁוּ 5:וְה֥וּא 6:מוֹרַאֲכֶ֖ם 7:וְה֥וּא 8:מַֽעֲרִֽצְכֶֽם׃
+EN: The LORD of Hosts is the One you shall regard as holy. Only He#0 should#0 be#0 feared; only He#1 should#1 be#1 dreaded.
+g 1 = The LORD
+g 2 = of Hosts
+g 4 = you shall regard as holy
+g 6 = should#0 be feared
+g 8 = should#1 be dreaded
+g 3 = the One
+g 5 = He#0
+g 7 = He#1
+s 0 = unrendered direct-object marker
+t is = supplied copula
+t Only = English emphasizes the first pronoun
+t only = English emphasizes the repeated pronoun
+
+@ 8:14
+HE: וְהָיָ֖ה לְמִקְדָּ֑שׁ וּלְאֶ֣בֶן נֶ֠גֶף וּלְצ֨וּר מִכְשׁ֜וֹל לִשְׁנֵ֨י בָתֵּ֤י יִשְׂרָאֵל֙ לְפַ֣ח וּלְמוֹקֵ֔שׁ לְיוֹשֵׁ֖ב יְרוּשָׁלִָֽם׃
+TOK: 0:וְהָיָ֖ה 1:לְמִקְדָּ֑שׁ 2:וּלְאֶ֣בֶן 3:נֶ֠גֶף 4:וּלְצ֨וּר 5:מִכְשׁ֜וֹל 6:לִשְׁנֵ֨י 7:בָתֵּ֤י 8:יִשְׂרָאֵל֙ 9:לְפַ֣ח 10:וּלְמוֹקֵ֔שׁ 11:לְיוֹשֵׁ֖ב 12:יְרוּשָׁלִָֽם׃
+EN: And He will be a#0 sanctuary— but to#0 both houses of#0 Israel a#1 stone of#1 stumbling and#0 a#2 rock of#2 offense, to#1 the dwellers of#3 Jerusalem a#3 trap and#1 a#4 snare.
+g 0 = And He will be
+g 1 = a#0 sanctuary
+g 3 = of#1 stumbling
+g 4 = and#0 a rock
+g 5 = of#2 offense
+g 7 = houses
+g 8 = of#0 Israel
+g 9 = a#3 trap
+g 10 = and#1 a snare
+g 11 = to#1 the dwellers
+g 12 = of#3 Jerusalem
+g 2 = but + a#1 stone
+g 6 = to#0 both
+
+@ 8:15
+HE: וְכָ֥שְׁלוּ בָ֖ם רַבִּ֑ים וְנָפְל֣וּ וְנִשְׁבָּ֔רוּ וְנוֹקְשׁ֖וּ וְנִלְכָּֽדוּ׃
+TOK: 0:וְכָ֥שְׁלוּ 1:בָ֖ם 2:רַבִּ֑ים 3:וְנָפְל֣וּ 4:וְנִשְׁבָּ֔רוּ 5:וְנוֹקְשׁ֖וּ 6:וְנִלְכָּֽדוּ׃
+EN: Many will#0 stumble over these; they#0 will#1 fall and#0 be#0 broken; they#1 will#2 be#1 ensnared and#1 captured.”
+g 0 = will#0 stumble
+g 1 = over these
+g 2 = Many
+g 3 = they#0 will fall
+g 4 = and#0 be broken
+g 5 = they#1 will be ensnared
+g 6 = and#1 captured
+
+@ 8:16
+HE: צ֖וֹר תְּעוּדָ֑ה חֲת֥וֹם תּוֹרָ֖ה בְּלִמֻּדָֽי׃
+TOK: 0:צ֖וֹר 1:תְּעוּדָ֑ה 2:חֲת֥וֹם 3:תּוֹרָ֖ה 4:בְּלִמֻּדָֽי׃
+EN: Bind up the#0 testimony and seal the#1 law among my disciples.
+g 0 = Bind up
+g 1 = the#0 testimony
+g 2 = seal
+g 3 = the#1 law
+g 4 = among my disciples
+t and = supplied between the adjacent Hebrew imperatives
+
+@ 8:17
+HE: וְחִכִּ֙יתִי֙ לַיהוָ֔ה הַמַּסְתִּ֥יר פָּנָ֖יו מִבֵּ֣ית יַעֲקֹ֑ב וְקִוֵּ֖יתִֽי־לֽוֹ׃
+TOK: 0:וְחִכִּ֙יתִי֙ 1:לַיהוָ֔ה 2:הַמַּסְתִּ֥יר 3:פָּנָ֖יו 4:מִבֵּ֣ית 5:יַעֲקֹ֑ב 6:וְקִוֵּ֖יתִֽי־ 7:לֽוֹ׃
+EN: I#0 will#0 wait for the#0 LORD, who is hiding His face from the#1 house of Jacob. I#1 will#1 put my trust in Him.
+g 0 = I#0 will wait
+g 1 = for the LORD
+g 2 = who is hiding
+g 3 = His face
+g 4 = from the house
+g 5 = of Jacob
+g 6 = I#1 will put my trust
+g 7 = in Him
+
+@ 8:18
+HE: הִנֵּ֣ה אָנֹכִ֗י וְהַיְלָדִים֙ אֲשֶׁ֣ר נָֽתַן־לִ֣י יְהוָ֔ה לְאֹת֥וֹת וּלְמוֹפְתִ֖ים בְּיִשְׂרָאֵ֑ל מֵעִם֙ יְהוָ֣ה צְבָא֔וֹת הַשֹּׁכֵ֖ן בְּהַ֥ר צִיּֽוֹן׃
+TOK: 0:הִנֵּ֣ה 1:אָנֹכִ֗י 2:וְהַיְלָדִים֙ 3:אֲשֶׁ֣ר 4:נָֽתַן־ 5:לִ֣י 6:יְהוָ֔ה 7:לְאֹת֥וֹת 8:וּלְמוֹפְתִ֖ים 9:בְּיִשְׂרָאֵ֑ל 10:מֵעִם֙ 11:יְהוָ֣ה 12:צְבָא֔וֹת 13:הַשֹּׁכֵ֖ן 14:בְּהַ֥ר 15:צִיּֽוֹן׃
+EN: Here am I, and#0 the#0 children the#1 LORD#0 has given me as signs and#1 symbols in Israel from the#2 LORD#1 of Hosts, who dwells on Mount Zion.
+g 0 = Here
+g 1 = I
+g 2 = and#0 the children
+g 4 = has given
+g 5 = me
+g 6 = the#1 LORD
+g 7 = as signs
+g 8 = and#1 symbols
+g 9 = in Israel
+g 10 = from
+g 11 = the#2 LORD
+g 12 = of Hosts
+g 13 = who dwells
+g 14 = on Mount
+g 15 = Zion
+s 3 = relative marker naturally implicit after children
+t am = supplied copula
+
+@ 8:19
+HE: וְכִֽי־יֹאמְר֣וּ אֲלֵיכֶ֗ם דִּרְשׁ֤וּ אֶל־הָאֹבוֹת֙ וְאֶל־הַיִּדְּעֹנִ֔ים הַֽמְצַפְצְפִ֖ים וְהַמַּהְגִּ֑ים הֲלוֹא־עַם֙ אֶל־אֱלֹהָ֣יו יִדְרֹ֔שׁ בְּעַ֥ד הַחַיִּ֖ים אֶל־הַמֵּתִֽים׃
+TOK: 0:וְכִֽי־ 1:יֹאמְר֣וּ 2:אֲלֵיכֶ֗ם 3:דִּרְשׁ֤וּ 4:אֶל־ 5:הָאֹבוֹת֙ 6:וְאֶל־ 7:הַיִּדְּעֹנִ֔ים 8:הַֽמְצַפְצְפִ֖ים 9:וְהַמַּהְגִּ֑ים 10:הֲלוֹא־ 11:עַם֙ 12:אֶל־ 13:אֱלֹהָ֣יו 14:יִדְרֹ֔שׁ 15:בְּעַ֥ד 16:הַחַיִּ֖ים 17:אֶל־ 18:הַמֵּתִֽים׃
+EN: When men tell you to consult#0 the#0 spirits of#0 the#1 dead#0 and#0 the#2 spiritists who whisper and#1 mutter, shouldn’t a people consult#1 their God instead? Why consult#2 the#3 dead#1 on behalf of#1 the#4 living?
+g 0 = When
+g 2 = you
+g 8 = who whisper
+g 9 = and#1 mutter
+g 10 = shouldn’t
+g 11 = a people
+g 15 = on behalf of
+g 16 = the#4 living
+g 1 = tell
+g 3 4 = to consult
+g 5 = the#0 spirits of the dead
+g 6 = and#0
+g 7 = the#2 spiritists
+g 12 14 = consult#1 + consult#2
+g 13 = their God
+g 18 = the#3 dead
+s 17 = recipient preposition rendered by the English direct-object construction
+t men = subject made explicit in the English
+t Why = English introduces the second rhetorical question
+t instead = English makes the contrast explicit
+
+@ 8:20
+HE: לְתוֹרָ֖ה וְלִתְעוּדָ֑ה אִם־לֹ֤א יֹֽאמְרוּ֙ כַּדָּבָ֣ר הַזֶּ֔ה אֲשֶׁ֥ר אֵֽין־ל֖וֹ שָֽׁחַר׃
+TOK: 0:לְתוֹרָ֖ה 1:וְלִתְעוּדָ֑ה 2:אִם־ 3:לֹ֤א 4:יֹֽאמְרוּ֙ 5:כַּדָּבָ֣ר 6:הַזֶּ֔ה 7:אֲשֶׁ֥ר 8:אֵֽין־ 9:ל֖וֹ 10:שָֽׁחַר׃
+EN: To the#0 law and to#0 the#1 testimony! If they#0 do not speak according to#1 this word, they#1 have no light of dawn.
+g 0 = To the law
+g 1 = and to the testimony
+g 2 = If
+g 10 = light of dawn
+g 3 = not
+g 4 = they#0 do + speak
+g 5 = according to + word
+g 6 = this
+g 8 = no
+g 9 = they#1 have
+s 7 = relative relation recast in the English result clause
+
+@ 8:21
+HE: וְעָ֥בַר בָּ֖הּ נִקְשֶׁ֣ה וְרָעֵ֑ב וְהָיָ֨ה כִֽי־יִרְעַ֜ב וְהִתְקַצַּ֗ף וְקִלֵּ֧ל בְּמַלְכּ֛וֹ וּבֵאלֹהָ֖יו וּפָנָ֥ה לְמָֽעְלָה׃
+TOK: 0:וְעָ֥בַר 1:בָּ֖הּ 2:נִקְשֶׁ֣ה 3:וְרָעֵ֑ב 4:וְהָיָ֨ה 5:כִֽי־ 6:יִרְעַ֜ב 7:וְהִתְקַצַּ֗ף 8:וְקִלֵּ֧ל 9:בְּמַלְכּ֛וֹ 10:וּבֵאלֹהָ֖יו 11:וּפָנָ֥ה 12:לְמָֽעְלָה׃
+EN: They will#0 roam the land, dejected and#0 hungry. When they#0 are famished, they#1 will#1 become enraged; and#1 looking upward, they#2 will#2 curse their#0 king and#2 their#1 God.
+g 2 = dejected
+g 3 = and#0 hungry
+g 5 = When
+g 6 = they#0 are famished
+g 7 = they#1 will become enraged
+g 8 = they#2 will curse
+g 9 = their#0 king
+g 10 = and#2 their God
+g 11 = and#1 looking
+g 12 = upward
+g 0 = They will roam
+g 1 = the land
+s 4 = introductory it shall happen implicit in English
+
+@ 8:22
+HE: וְאֶל־אֶ֖רֶץ יַבִּ֑יט וְהִנֵּ֨ה צָרָ֤ה וַחֲשֵׁכָה֙ מְע֣וּף צוּקָ֔ה וַאֲפֵלָ֖ה מְנֻדָּֽח׃
+TOK: 0:וְאֶל־ 1:אֶ֖רֶץ 2:יַבִּ֑יט 3:וְהִנֵּ֨ה 4:צָרָ֤ה 5:וַחֲשֵׁכָה֙ 6:מְע֣וּף 7:צוּקָ֔ה 8:וַאֲפֵלָ֖ה 9:מְנֻדָּֽח׃
+EN: Then they#0 will#0 look to the#0 earth and#0 see only distress and#1 darkness#0 and#2 the#1 gloom of anguish. And they#1 will#1 be driven into utter darkness#1.
+g 1 = the#0 earth
+g 5 = and#1 darkness
+g 7 = of anguish
+g 0 = Then + to
+g 2 = they#0 will + look
+g 3 = and#0 see
+g 4 = distress
+g 6 = the#1 gloom
+g 8 = And + into utter darkness
+g 9 = they#1 will be driven
+t only = English restricts what can be seen
+t and#2 = English coordinates the gloom with the preceding words
