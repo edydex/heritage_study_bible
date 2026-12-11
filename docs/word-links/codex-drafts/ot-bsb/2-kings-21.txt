@@ -1,0 +1,538 @@
+# Old Testament BSB review: 2 Kings 21
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 21:1
+HE: בֶּן־שְׁתֵּ֨ים עֶשְׂרֵ֤ה שָׁנָה֙ מְנַשֶּׁ֣ה בְמָלְכ֔וֹ וַחֲמִשִּׁ֤ים וְחָמֵשׁ֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֥ם אִמּ֖וֹ חֶפְצִי־בָֽהּ׃
+TOK: 0:בֶּן־ 1:שְׁתֵּ֨ים 2:עֶשְׂרֵ֤ה 3:שָׁנָה֙ 4:מְנַשֶּׁ֣ה 5:בְמָלְכ֔וֹ 6:וַחֲמִשִּׁ֤ים 7:וְחָמֵשׁ֙ 8:שָׁנָ֔ה 9:מָלַ֖ךְ 10:בִּירוּשָׁלִָ֑ם 11:וְשֵׁ֥ם 12:אִמּ֖וֹ 13:חֶפְצִי־ 14:בָֽהּ׃
+EN: Manasseh was#0 twelve years#0 old when he#0 became king, and he#1 reigned in Jerusalem fifty-five years#1. His mother’s name was#1 Hephzibah.
+g 1 2 = twelve
+g 4 = Manasseh
+g 5 = when he became king
+g 8 = years#1
+g 10 = in Jerusalem
+g 11 = name
+g 12 = His mother’s
+g 0 = old // This age formula begins with “son of” and specifies his age, as in 1 Kings 14:21.
+g 3 = years#0
+g 6 7 = and + fifty-five // The tens and units form a single count; the opening connective introduces the reign length.
+g 9 = he#1 reigned
+g 13 14 = Hephzibah // The personal name contains both Hebrew words.
+t was#0 = Supplied copula in the age formula.
+t was#1 = Supplied copula before the mother's name.
+
+@ 21:2
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה כְּתֽוֹעֲבֹת֙ הַגּוֹיִ֔ם אֲשֶׁר֙ הוֹרִ֣ישׁ יְהוָ֔ה מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:כְּתֽוֹעֲבֹת֙ 5:הַגּוֹיִ֔ם 6:אֲשֶׁר֙ 7:הוֹרִ֣ישׁ 8:יְהוָ֔ה 9:מִפְּנֵ֖י 10:בְּנֵ֥י 11:יִשְׂרָאֵֽל׃
+EN: And he did evil in the#0 sight of#0 the#1 LORD#0 by following the#2 abominations of#1 the#3 nations that the#4 LORD#1 had driven out before the#5 Israelites.
+g 0 = And he did
+g 1 = evil
+g 2 = in the sight
+g 3 = of#0 the LORD
+g 4 = by following the abominations
+g 5 = of#1 the nations
+g 6 = that
+g 7 = had driven out
+g 8 = the#4 LORD
+g 9 = before
+g 10 11 = the#5 Israelites // The ethnonym renders “sons of Israel.”
+
+@ 21:3
+HE: וַיָּ֗שָׁב וַיִּ֙בֶן֙ אֶת־הַבָּמ֔וֹת אֲשֶׁ֥ר אִבַּ֖ד חִזְקִיָּ֣הוּ אָבִ֑יו וַיָּ֨קֶם מִזְבְּחֹ֜ת לַבַּ֗עַל וַיַּ֤עַשׂ אֲשֵׁרָה֙ כַּאֲשֶׁ֣ר עָשָׂ֗ה אַחְאָב֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל וַיִּשְׁתַּ֙חוּ֙ לְכָל־צְבָ֣א הַשָּׁמַ֔יִם וַֽיַּעֲבֹ֖ד אֹתָֽם׃
+TOK: 0:וַיָּ֗שָׁב 1:וַיִּ֙בֶן֙ 2:אֶת־ 3:הַבָּמ֔וֹת 4:אֲשֶׁ֥ר 5:אִבַּ֖ד 6:חִזְקִיָּ֣הוּ 7:אָבִ֑יו 8:וַיָּ֨קֶם 9:מִזְבְּחֹ֜ת 10:לַבַּ֗עַל 11:וַיַּ֤עַשׂ 12:אֲשֵׁרָה֙ 13:כַּאֲשֶׁ֣ר 14:עָשָׂ֗ה 15:אַחְאָב֙ 16:מֶ֣לֶךְ 17:יִשְׂרָאֵ֔ל 18:וַיִּשְׁתַּ֙חוּ֙ 19:לְכָל־ 20:צְבָ֣א 21:הַשָּׁמַ֔יִם 22:וַֽיַּעֲבֹ֖ד 23:אֹתָֽם׃
+EN: For he#0 rebuilt the#0 high places that his father Hezekiah had#0 destroyed, and#0 he#1 raised up altars for Baal. He made an Asherah pole, as King Ahab of#0 Israel had#1 done, and#1 he#2 worshiped and#2 served all the#1 host of#1 heaven.
+g 3 = the#0 high places
+g 4 = that
+g 5 = had#0 destroyed
+g 6 = Hezekiah
+g 7 = his father
+g 8 = and#0 he raised up
+g 9 = altars
+g 10 = for Baal
+g 11 = He made
+g 12 = an Asherah pole
+g 13 = as
+g 14 = had#1 done
+g 15 = Ahab
+g 16 = King
+g 17 = of#0 Israel
+g 18 = and#1 he worshiped
+g 19 = all
+g 20 = the#1 host
+g 21 = of#1 heaven
+g 22 = and#2 served
+g 0 1 = For he rebuilt // The opening return verb contributes the sense “again” to building.
+s 2 = Direct-object marker for the high places with no independent English word.
+s 23 = Hebrew repeats the host by the pronoun “them” after “served.” English shares the stated object across the coordinated verbs.
+
+@ 21:4
+HE: וּבָנָ֥ה מִזְבְּחֹ֖ת בְּבֵ֣ית יְהוָ֑ה אֲשֶׁר֙ אָמַ֣ר יְהוָ֔ה בִּירוּשָׁלִַ֖ם אָשִׂ֥ים אֶת־שְׁמִֽי׃
+TOK: 0:וּבָנָ֥ה 1:מִזְבְּחֹ֖ת 2:בְּבֵ֣ית 3:יְהוָ֑ה 4:אֲשֶׁר֙ 5:אָמַ֣ר 6:יְהוָ֔ה 7:בִּירוּשָׁלִַ֖ם 8:אָשִׂ֥ים 9:אֶת־ 10:שְׁמִֽי׃
+EN: Manasseh also built altars in the#0 house of#0 the#1 LORD#0, of#1 which the#2 LORD#1 had said, “In Jerusalem I will put My Name.”
+g 0 = also built
+g 1 = altars
+g 2 = in the house
+g 3 = of#0 the LORD
+g 4 = of#1 which
+g 5 = had said
+g 6 = the#2 LORD
+g 7 = In Jerusalem
+g 8 = I will put
+g 10 = My Name
+s 9 = Direct-object marker before “My Name” with no independent English word.
+t Manasseh = The subject's proper name is supplied from context; the Hebrew verb has a third-person ending.
+
+@ 21:5
+HE: וַיִּ֥בֶן מִזְבְּח֖וֹת לְכָל־צְבָ֣א הַשָּׁמָ֑יִם בִּשְׁתֵּ֖י חַצְר֥וֹת בֵּית־יְהוָֽה׃
+TOK: 0:וַיִּ֥בֶן 1:מִזְבְּח֖וֹת 2:לְכָל־ 3:צְבָ֣א 4:הַשָּׁמָ֑יִם 5:בִּשְׁתֵּ֖י 6:חַצְר֥וֹת 7:בֵּית־ 8:יְהוָֽה׃
+EN: In both courtyards of#0 the#0 house of#1 the#1 LORD, he built altars to all the#2 host of#2 heaven.
+g 0 = he built
+g 1 = altars
+g 2 = to all
+g 3 = the#2 host
+g 4 = of#2 heaven
+g 5 = In both
+g 6 = courtyards
+g 7 = of#0 the house
+g 8 = of#1 the LORD
+
+@ 21:6
+HE: וְהֶעֱבִ֤יר אֶת־בְּנוֹ֙ בָּאֵ֔שׁ וְעוֹנֵ֣ן וְנִחֵ֔שׁ וְעָ֥שָׂה א֖וֹב וְיִדְּעֹנִ֑ים הִרְבָּ֗ה לַעֲשׂ֥וֹת הָרַ֛ע בְּעֵינֵ֥י יְהוָ֖ה לְהַכְעִֽיס׃
+TOK: 0:וְהֶעֱבִ֤יר 1:אֶת־ 2:בְּנוֹ֙ 3:בָּאֵ֔שׁ 4:וְעוֹנֵ֣ן 5:וְנִחֵ֔שׁ 6:וְעָ֥שָׂה 7:א֖וֹב 8:וְיִדְּעֹנִ֑ים 9:הִרְבָּ֗ה 10:לַעֲשׂ֥וֹת 11:הָרַ֛ע 12:בְּעֵינֵ֥י 13:יְהוָ֖ה 14:לְהַכְעִֽיס׃
+EN: He#0 sacrificed his own son in#0 the#0 fire, practiced sorcery and#0 divination, and#1 consulted mediums and#2 spiritists. He#1 did great evil in#1 the#1 sight of the#2 LORD, provoking Him to anger.
+g 0 = He#0 sacrificed
+g 3 = in#0 the fire
+g 4 = practiced sorcery
+g 5 = and#0 divination
+g 6 = and#1 consulted
+g 7 = mediums
+g 8 = and#2 spiritists
+g 9 = great
+g 10 = He#1 did
+g 11 = evil
+g 12 = in#1 the sight
+g 13 = of the LORD
+g 2 = his#0 + son
+g 14 = provoking + to anger
+s 1 = Direct-object marker before “his own son” with no independent English word.
+t own = English emphatic possessive expansion; the suffix provides “his.”
+t Him = The context supplies the object of the anger verb; Kings has no corresponding suffix, unlike 2 Chronicles 33:6.
+
+@ 21:7
+HE: וַיָּ֕שֶׂם אֶת־פֶּ֥סֶל הָאֲשֵׁרָ֖ה אֲשֶׁ֣ר עָשָׂ֑ה בַּבַּ֗יִת אֲשֶׁ֨ר אָמַ֤ר יְהוָה֙ אֶל־דָּוִד֙ וְאֶל־שְׁלֹמֹ֣ה בְנ֔וֹ בַּבַּ֨יִת הַזֶּ֜ה וּבִירוּשָׁלִַ֗ם אֲשֶׁ֤ר בָּחַ֙רְתִּי֙ מִכֹּל֙ שִׁבְטֵ֣י יִשְׂרָאֵ֔ל אָשִׂ֥ים אֶת־שְׁמִ֖י לְעוֹלָֽם׃
+TOK: 0:וַיָּ֕שֶׂם 1:אֶת־ 2:פֶּ֥סֶל 3:הָאֲשֵׁרָ֖ה 4:אֲשֶׁ֣ר 5:עָשָׂ֑ה 6:בַּבַּ֗יִת 7:אֲשֶׁ֨ר 8:אָמַ֤ר 9:יְהוָה֙ 10:אֶל־ 11:דָּוִד֙ 12:וְאֶל־ 13:שְׁלֹמֹ֣ה 14:בְנ֔וֹ 15:בַּבַּ֨יִת 16:הַזֶּ֜ה 17:וּבִירוּשָׁלִַ֗ם 18:אֲשֶׁ֤ר 19:בָּחַ֙רְתִּי֙ 20:מִכֹּל֙ 21:שִׁבְטֵ֣י 22:יִשְׂרָאֵ֔ל 23:אָשִׂ֥ים 24:אֶת־ 25:שְׁמִ֖י 26:לְעוֹלָֽם׃
+EN: Manasseh even took the#0 carved Asherah pole he had#0 made and#0 set it up in#0 the#1 temple#0, of#0 which#0 the#2 LORD had#1 said to David and#1 his son Solomon, “In this temple#1 and#2 in#1 Jerusalem, which#1 I#0 have chosen out of#1 all the#3 tribes of#2 Israel, I#1 will establish My Name forever.
+g 0 = and#0 set it up
+g 5 = he had made
+g 6 = in#0 the temple
+g 7 = of#0 which
+g 8 = had#1 said
+g 9 = the#2 LORD
+g 10 = to
+g 11 = David
+g 13 = Solomon
+g 15 = In + temple#1
+g 16 = this
+g 17 = and#2 in Jerusalem
+g 18 = which#1
+g 19 = I#0 have chosen
+g 20 = out of all
+g 21 = the#3 tribes
+g 22 = of#2 Israel
+g 23 = I#1 will establish
+g 25 = My Name
+g 26 = forever
+g 2 = carved
+g 3 = the#0 + Asherah pole // The definite article is on the Asherah noun.
+g 12 = and#1
+g 14 = his son
+s 1 = Direct-object marker for the carved pole with no independent English word.
+s 4 = English uses a zero relative in “he had made.”
+s 24 = Direct-object marker for “My Name” with no independent English word.
+t Manasseh even took = The rendering expands the single setting verb into two actions; the literal noun under the table phrase is the carving.
+
+@ 21:8
+HE: וְלֹ֣א אֹסִ֗יף לְהָנִיד֙ רֶ֣גֶל יִשְׂרָאֵ֔ל מִן־הָ֣אֲדָמָ֔ה אֲשֶׁ֥ר נָתַ֖תִּי לַֽאֲבוֹתָ֑ם רַ֣ק׀ אִם־יִשְׁמְר֣וּ לַעֲשׂ֗וֹת כְּכֹל֙ אֲשֶׁ֣ר צִוִּיתִ֔ים וּלְכָל־הַ֨תּוֹרָ֔ה אֲשֶׁר־צִוָּ֥ה אֹתָ֖ם עַבְדִּ֥י מֹשֶֽׁה׃
+TOK: 0:וְלֹ֣א 1:אֹסִ֗יף 2:לְהָנִיד֙ 3:רֶ֣גֶל 4:יִשְׂרָאֵ֔ל 5:מִן־ 6:הָ֣אֲדָמָ֔ה 7:אֲשֶׁ֥ר 8:נָתַ֖תִּי 9:לַֽאֲבוֹתָ֑ם 10:רַ֣ק׀ 11:אִם־ 12:יִשְׁמְר֣וּ 13:לַעֲשׂ֗וֹת 14:כְּכֹל֙ 15:אֲשֶׁ֣ר 16:צִוִּיתִ֔ים 17:וּלְכָל־ 18:הַ֨תּוֹרָ֔ה 19:אֲשֶׁר־ 20:צִוָּ֥ה 21:אֹתָ֖ם 22:עַבְדִּ֥י 23:מֹשֶֽׁה׃
+EN: I#0 will never again cause the#0 feet of the#1 Israelites to#0 wander from the#2 land that#0 I#1 gave to#1 their fathers, if only they are careful to#2 do all I#2 have commanded#0 them#0—the#3 whole Law that#1 My servant Moses commanded#1 them#1.”
+g 4 = of the Israelites
+g 5 = from
+g 6 = the#2 land
+g 7 = that#0
+g 8 = I#1 gave
+g 9 = to#1 their fathers
+g 10 = only
+g 11 = if
+g 12 = they are careful
+g 13 = to#2 do
+g 14 = all
+g 16 = I#2 have commanded them
+g 17 = the#3 whole
+g 18 = Law
+g 19 = that#1
+g 20 = commanded#1
+g 21 = them#1
+g 22 = My servant
+g 23 = Moses
+g 0 = never
+g 1 = I#0 will + again // The first-person verb of adding governs the repetition.
+g 2 = cause + to#0 wander // The causative infinitive supplies both parts of the English phrase.
+g 3 = the#0 feet
+s 15 = English uses a zero relative before “I have commanded.”
+
+@ 21:9
+HE: וְלֹ֖א שָׁמֵ֑עוּ וַיַּתְעֵ֤ם מְנַשֶּׁה֙ לַעֲשׂ֣וֹת אֶת־הָרָ֔ע מִן־הַ֨גּוֹיִ֔ם אֲשֶׁר֙ הִשְׁמִ֣יד יְהוָ֔ה מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְלֹ֖א 1:שָׁמֵ֑עוּ 2:וַיַּתְעֵ֤ם 3:מְנַשֶּׁה֙ 4:לַעֲשׂ֣וֹת 5:אֶת־ 6:הָרָ֔ע 7:מִן־ 8:הַ֨גּוֹיִ֔ם 9:אֲשֶׁר֙ 10:הִשְׁמִ֣יד 11:יְהוָ֔ה 12:מִפְּנֵ֖י 13:בְּנֵ֥י 14:יִשְׂרָאֵֽל׃
+EN: But the#0 people did#0 not listen and Manasseh led them astray, so that#0 they did#1 greater evil than the#1 nations that#1 the#2 LORD had destroyed before the#3 Israelites.
+g 2 = and + led them astray
+g 3 = Manasseh
+g 4 = so that they did
+g 6 = greater evil
+g 7 = than
+g 8 = the#1 nations
+g 9 = that#1
+g 10 = had destroyed
+g 11 = the#2 LORD
+g 12 = before
+g 0 = But + not
+g 1 = the#0 people did + listen // BSB names the common-noun referent of the plural subject ending.
+g 13 14 = the#3 Israelites
+s 5 = Direct-object marker for evil with no independent English word.
+
+@ 21:10
+HE: וַיְדַבֵּ֧ר יְהוָ֛ה בְּיַד־עֲבָדָ֥יו הַנְּבִיאִ֖ים לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֧ר 1:יְהוָ֛ה 2:בְּיַד־ 3:עֲבָדָ֥יו 4:הַנְּבִיאִ֖ים 5:לֵאמֹֽר׃
+EN: And the#0 LORD spoke through His servants the#1 prophets, saying,
+g 0 = And + spoke
+g 1 = the#0 LORD
+g 2 = through
+g 3 = His servants
+g 4 = the#1 prophets
+g 5 = saying
+
+@ 21:11
+HE: יַעַן֩ אֲשֶׁ֨ר עָשָׂ֜ה מְנַשֶּׁ֤ה מֶֽלֶךְ־יְהוּדָה֙ הַתֹּעֵב֣וֹת הָאֵ֔לֶּה הֵרַ֕ע מִכֹּ֛ל אֲשֶׁר־עָשׂ֥וּ הָאֱמֹרִ֖י אֲשֶׁ֣ר לְפָנָ֑יו וַיַּחֲטִ֥א גַֽם־אֶת־יְהוּדָ֖ה בְּגִלּוּלָֽיו׃
+TOK: 0:יַעַן֩ 1:אֲשֶׁ֨ר 2:עָשָׂ֜ה 3:מְנַשֶּׁ֤ה 4:מֶֽלֶךְ־ 5:יְהוּדָה֙ 6:הַתֹּעֵב֣וֹת 7:הָאֵ֔לֶּה 8:הֵרַ֕ע 9:מִכֹּ֛ל 10:אֲשֶׁר־ 11:עָשׂ֥וּ 12:הָאֱמֹרִ֖י 13:אֲשֶׁ֣ר 14:לְפָנָ֑יו 15:וַיַּחֲטִ֥א 16:גַֽם־ 17:אֶת־ 18:יְהוּדָ֖ה 19:בְּגִלּוּלָֽיו׃
+EN: “Since Manasseh king of Judah#0 has#0 committed all these abominations, acting more wickedly than the Amorites who preceded him, and with his idols has#1 caused Judah#1 to sin,
+g 2 = has#0 committed
+g 3 = Manasseh
+g 4 = king
+g 5 = of Judah
+g 6 = abominations
+g 7 = these
+g 8 = acting more wickedly
+g 19 = with his idols
+g 0 1 = Since
+g 9 = than // The comparison is expressed by the prefixed min, with “all that they did” reduced in English.
+g 12 = the Amorites
+g 13 = who
+g 14 = preceded him
+g 15 = and + has#1 caused + to sin
+g 18 = Judah#1
+s 10 11 = “That they did” belongs to the fuller Hebrew comparison, which English condenses to “than the Amorites.”
+s 16 = The additive “also” has no separate English rendering.
+s 17 = Direct-object marker for Judah.
+t all = BSB adds “all” to the preceding phrase about Manasseh's abominations; Hebrew “all” is in the later comparison with the Amorites.
+
+@ 21:12
+HE: לָכֵ֗ן כֹּֽה־אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל הִנְנִי֙ מֵבִ֣יא רָעָ֔ה עַל־יְרוּשָׁלִַ֖ם וִֽיהוּדָ֑ה אֲשֶׁר֙ כָּל־שמעיו תִּצַּ֖לְנָה שְׁתֵּ֥י אָזְנָֽיו׃
+TOK: 0:לָכֵ֗ן 1:כֹּֽה־ 2:אָמַ֤ר 3:יְהוָה֙ 4:אֱלֹהֵ֣י 5:יִשְׂרָאֵ֔ל 6:הִנְנִי֙ 7:מֵבִ֣יא 8:רָעָ֔ה 9:עַל־ 10:יְרוּשָׁלִַ֖ם 11:וִֽיהוּדָ֑ה 12:אֲשֶׁר֙ 13:כָּל־ 14:שמעיו 15:תִּצַּ֖לְנָה 16:שְׁתֵּ֥י 17:אָזְנָֽיו׃
+EN: this is what the#0 LORD, the#1 God of#0 Israel, says: ‘Behold, I am bringing such calamity upon Jerusalem and Judah that the#2 news will reverberate in the#3 ears of#1 all who hear it.
+g 1 = this is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = the#1 God
+g 5 = of#0 Israel
+g 8 = calamity
+g 9 = upon
+g 10 = Jerusalem
+g 11 = and Judah
+g 13 = of#1 all
+g 14 = who hear it
+g 6 = Behold, I
+g 7 = am bringing
+g 12 = such + that // The Hebrew relative introduces the consequence; English uses a correlative construction.
+g 15 = will reverberate in // English attaches the locative preposition to the verb with a bare Hebrew noun.
+g 17 = the#3 ears
+s 0 = The source's inferential “therefore” has no separate English word.
+s 16 = “Both” is unexpressed in BSB despite the dual sense of the following noun.
+t the#2 news = English supplies a subject, while the Hebrew makes the two ears the subject of “will reverberate.”
+
+@ 21:13
+HE: וְנָטִ֣יתִי עַל־יְרוּשָׁלִַ֗ם אֵ֚ת קָ֣ו שֹֽׁמְר֔וֹן וְאֶת־מִשְׁקֹ֖לֶת בֵּ֣ית אַחְאָ֑ב וּמָחִ֨יתִי אֶת־יְרוּשָׁלִַ֜ם כַּֽאֲשֶׁר־יִמְחֶ֤ה אֶת־הַצַּלַּ֙חַת֙ מָחָ֔ה וְהָפַ֖ךְ עַל־פָּנֶֽיהָ׃
+TOK: 0:וְנָטִ֣יתִי 1:עַל־ 2:יְרוּשָׁלִַ֗ם 3:אֵ֚ת 4:קָ֣ו 5:שֹֽׁמְר֔וֹן 6:וְאֶת־ 7:מִשְׁקֹ֖לֶת 8:בֵּ֣ית 9:אַחְאָ֑ב 10:וּמָחִ֨יתִי 11:אֶת־ 12:יְרוּשָׁלִַ֜ם 13:כַּֽאֲשֶׁר־ 14:יִמְחֶ֤ה 15:אֶת־ 16:הַצַּלַּ֙חַת֙ 17:מָחָ֔ה 18:וְהָפַ֖ךְ 19:עַל־ 20:פָּנֶֽיהָ׃
+EN: I#0 will#0 stretch out#0 over Jerusalem#0 the#0 measuring line#0 used#0 against#0 Samaria and#0 the#1 plumb line#1 used#1 against#1 the#2 house of Ahab, and#1 I#1 will#1 wipe out#1 Jerusalem#1 as one wipes out#2 a bowl—wiping it#0 and#2 turning it#1 upside down.
+g 0 = I#0 will stretch out
+g 1 = over
+g 2 = Jerusalem#0
+g 4 = the#0 measuring line
+g 6 = and#0
+g 7 = the#1 plumb line
+g 9 = of Ahab
+g 10 = and#1 I will wipe out
+g 12 = Jerusalem#1
+g 13 = as
+g 14 = one wipes out
+g 16 = a bowl
+g 17 = wiping
+g 18 = and#2 turning
+g 19 20 = upside down
+g 5 = against#0 Samaria
+g 8 = against#1 the house
+s 3 = Direct-object marker for the measuring line.
+s 11 = Direct-object marker for Jerusalem.
+s 15 = Direct-object marker for the bowl.
+t used#0 = The English participle expands the Hebrew construct with Samaria.
+t used#1 = The English participle expands the Hebrew construct with the house of Ahab.
+t it#0 = No object is stated with the Hebrew wiping participle; BSB repeats the bowl as “it.”
+t it#1 = BSB supplies a direct object for “turning”; the Hebrew suffix belongs to the idiom “on its face.”
+
+@ 21:14
+HE: וְנָטַשְׁתִּ֗י אֵ֚ת שְׁאֵרִ֣ית נַחֲלָתִ֔י וּנְתַתִּ֖ים בְּיַ֣ד אֹֽיְבֵיהֶ֑ם וְהָי֥וּ לְבַ֛ז וְלִמְשִׁסָּ֖ה לְכָל־אֹיְבֵיהֶֽם׃
+TOK: 0:וְנָטַשְׁתִּ֗י 1:אֵ֚ת 2:שְׁאֵרִ֣ית 3:נַחֲלָתִ֔י 4:וּנְתַתִּ֖ים 5:בְּיַ֣ד 6:אֹֽיְבֵיהֶ֑ם 7:וְהָי֥וּ 8:לְבַ֛ז 9:וְלִמְשִׁסָּ֖ה 10:לְכָל־ 11:אֹיְבֵיהֶֽם׃
+EN: So I will#0 forsake the#0 remnant of#0 My inheritance and#0 deliver them into the#1 hands of#1 their#0 enemies#0. And they will#1 become plunder and#1 spoil to all their#1 enemies#1,
+g 0 = So I will forsake
+g 2 = the#0 remnant
+g 3 = of#0 My inheritance
+g 4 = and#0 deliver them
+g 5 = into the hands
+g 6 = of#1 their enemies
+g 7 = And they will become
+g 8 = plunder
+g 9 = and#1 spoil
+g 10 = to all
+g 11 = their#1 enemies
+s 1 = Direct-object marker for the remnant with no separate English word.
+
+@ 21:15
+HE: יַ֗עַן אֲשֶׁ֨ר עָשׂ֤וּ אֶת־הָרַע֙ בְּעֵינַ֔י וַיִּהְי֥וּ מַכְעִסִ֖ים אֹתִ֑י מִן־הַיּ֗וֹם אֲשֶׁ֨ר יָצְא֤וּ אֲבוֹתָם֙ מִמִּצְרַ֔יִם וְעַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:יַ֗עַן 1:אֲשֶׁ֨ר 2:עָשׂ֤וּ 3:אֶת־ 4:הָרַע֙ 5:בְּעֵינַ֔י 6:וַיִּהְי֥וּ 7:מַכְעִסִ֖ים 8:אֹתִ֑י 9:מִן־ 10:הַיּ֗וֹם 11:אֲשֶׁ֨ר 12:יָצְא֤וּ 13:אֲבוֹתָם֙ 14:מִמִּצְרַ֔יִם 15:וְעַ֖ד 16:הַיּ֥וֹם 17:הַזֶּֽה׃
+EN: because they have#0 done evil in My sight and have#1 provoked Me to anger from the day#0 their fathers came out of Egypt until this day#1.’”
+g 2 = they have done
+g 4 = evil
+g 5 = in My sight
+g 9 = from
+g 10 = the day
+g 12 = came
+g 13 = their fathers
+g 14 = out of Egypt
+g 15 = until
+g 16 = day#1
+g 17 = this
+g 0 1 = because
+g 6 = and have // The Hebrew auxiliary “they were” combines with the following participle.
+g 7 = provoked + to anger
+g 8 = Me // The suffix of the independent object marker is the person provoked.
+s 3 = Direct-object marker before “evil.”
+s 11 = English omits the relative in “the day their fathers came out.”
+
+@ 21:16
+HE: וְגַם֩ דָּ֨ם נָקִ֜י שָׁפַ֤ךְ מְנַשֶּׁה֙ הַרְבֵּ֣ה מְאֹ֔ד עַ֛ד אֲשֶׁר־מִלֵּ֥א אֶת־יְרוּשָׁלִַ֖ם פֶּ֣ה לָפֶ֑ה לְבַ֤ד מֵֽחַטָּאתוֹ֙ אֲשֶׁ֣ר הֶחֱטִ֣יא אֶת־יְהוּדָ֔ה לַעֲשׂ֥וֹת הָרַ֖ע בְּעֵינֵ֥י יְהוָֽה׃
+TOK: 0:וְגַם֩ 1:דָּ֨ם 2:נָקִ֜י 3:שָׁפַ֤ךְ 4:מְנַשֶּׁה֙ 5:הַרְבֵּ֣ה 6:מְאֹ֔ד 7:עַ֛ד 8:אֲשֶׁר־ 9:מִלֵּ֥א 10:אֶת־ 11:יְרוּשָׁלִַ֖ם 12:פֶּ֣ה 13:לָפֶ֑ה 14:לְבַ֤ד 15:מֵֽחַטָּאתוֹ֙ 16:אֲשֶׁ֣ר 17:הֶחֱטִ֣יא 18:אֶת־ 19:יְהוּדָ֔ה 20:לַעֲשׂ֥וֹת 21:הָרַ֖ע 22:בְּעֵינֵ֥י 23:יְהוָֽה׃
+EN: Moreover, Manasseh shed so much innocent blood that#0 he#0 filled Jerusalem from end#0 to#0 end#1, in#0 addition to#1 the#0 sin that#1 he#1 had caused Judah to#2 commit, doing evil in#1 the#1 sight of the#2 LORD.
+g 0 = Moreover
+g 1 = blood
+g 2 = innocent
+g 3 = shed
+g 4 = Manasseh
+g 9 = he#0 filled
+g 11 = Jerusalem
+g 12 13 = from end to end
+g 16 = that#1
+g 20 = doing
+g 21 = evil
+g 22 = in#1 the sight
+g 23 = of the LORD
+g 5 6 = so much // The noun of quantity and the intensifier supply the degree.
+g 7 8 = that#0 // The source's “until which” marks the result of the bloodshed.
+g 14 = in#0 addition
+g 15 = to#1 the sin
+g 17 = he#1 had caused + to#2 commit
+g 19 = Judah
+s 10 = Direct-object marker before Jerusalem.
+s 18 = Direct-object marker before Judah.
+
+@ 21:17
+HE: וְיֶ֨תֶר דִּבְרֵ֤י מְנַשֶּׁה֙ וְכָל־אֲשֶׁ֣ר עָשָׂ֔ה וְחַטָּאת֖וֹ אֲשֶׁ֣ר חָטָ֑א הֲלֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יְהוּדָֽה׃
+TOK: 0:וְיֶ֨תֶר 1:דִּבְרֵ֤י 2:מְנַשֶּׁה֙ 3:וְכָל־ 4:אֲשֶׁ֣ר 5:עָשָׂ֔ה 6:וְחַטָּאת֖וֹ 7:אֲשֶׁ֣ר 8:חָטָ֑א 9:הֲלֹא־ 10:הֵ֣ם 11:כְּתוּבִ֗ים 12:עַל־ 13:סֵ֛פֶר 14:דִּבְרֵ֥י 15:הַיָּמִ֖ים 16:לְמַלְכֵ֥י 17:יְהוּדָֽה׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Manasseh, along with all his accomplishments and the#2 sin that he committed, are they not written in the#3 Book of#2 the#4 Chronicles of#3 the#5 Kings of#4 Judah?
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Manasseh
+g 3 = along with all
+g 6 = and the sin
+g 7 = that
+g 8 = he committed
+g 9 = not
+g 10 = they
+g 11 = written
+g 12 = in
+g 13 = the#3 Book
+g 16 = of#3 the Kings
+g 17 = of#4 Judah
+g 4 5 = his accomplishments // The relative and verb express “what he did.”
+g 14 15 = of#2 the Chronicles
+t are = English adds the copula in the question; the Hebrew supplies “they” and the passive participle.
+
+@ 21:18
+HE: וַיִּשְׁכַּ֤ב מְנַשֶּׁה֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵ֥ר בְּגַן־בֵּית֖וֹ בְּגַן־עֻזָּ֑א וַיִּמְלֹ֛ךְ אָמ֥וֹן בְּנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֤ב 1:מְנַשֶּׁה֙ 2:עִם־ 3:אֲבֹתָ֔יו 4:וַיִּקָּבֵ֥ר 5:בְּגַן־ 6:בֵּית֖וֹ 7:בְּגַן־ 8:עֻזָּ֑א 9:וַיִּמְלֹ֛ךְ 10:אָמ֥וֹן 11:בְּנ֖וֹ 12:תַּחְתָּֽיו׃
+EN: And#0 Manasseh rested with his#0 fathers and was buried in#0 his#1 palace garden#0, the garden#1 of Uzza. And#1 his#2 son Amon reigned in#1 his#3 place.
+g 0 = And#0 + rested
+g 1 = Manasseh
+g 2 = with
+g 3 = his#0 fathers
+g 4 = and was buried
+g 5 = in#0 + garden#0
+g 6 = his#1 palace
+g 7 = the garden
+g 8 = of Uzza
+g 9 = And#1 + reigned
+g 10 = Amon
+g 11 = his#2 son
+g 12 = in#1 his place
+
+@ 21:19
+HE: בֶּן־עֶשְׂרִ֨ים וּשְׁתַּ֤יִם שָׁנָה֙ אָמ֣וֹן בְּמָלְכ֔וֹ וּשְׁתַּ֣יִם שָׁנִ֔ים מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ מְשֻׁלֶּ֥מֶת בַּת־חָר֖וּץ מִן־יָטְבָֽה׃
+TOK: 0:בֶּן־ 1:עֶשְׂרִ֨ים 2:וּשְׁתַּ֤יִם 3:שָׁנָה֙ 4:אָמ֣וֹן 5:בְּמָלְכ֔וֹ 6:וּשְׁתַּ֣יִם 7:שָׁנִ֔ים 8:מָלַ֖ךְ 9:בִּירוּשָׁלִָ֑ם 10:וְשֵׁ֣ם 11:אִמּ֔וֹ 12:מְשֻׁלֶּ֥מֶת 13:בַּת־ 14:חָר֖וּץ 15:מִן־ 16:יָטְבָֽה׃
+EN: Amon was#0 twenty-two#0 years#0 old when he#0 became king, and he#1 reigned in Jerusalem two#1 years#1. His mother’s name was#1 Meshullemeth daughter of Haruz; she was#2 from Jotbah.
+g 4 = Amon
+g 5 = when he became king
+g 7 = years#1
+g 9 = in Jerusalem
+g 10 = name
+g 11 = His mother’s
+g 12 = Meshullemeth
+g 13 = daughter
+g 14 = of Haruz
+g 16 = Jotbah
+g 0 = old // The noun “son” introduces the Hebrew statement of age.
+g 1 2 = twenty-two
+g 3 = years#0
+g 6 = and + two#1
+g 8 = he#1 reigned
+g 15 = from
+t was#0 = Supplied copula in the Hebrew age formula.
+t was#1 = Supplied copula before the mother's name.
+t she was = BSB supplies a subject and copula to express the Hebrew origin phrase as a clause.
+
+@ 21:20
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה כַּאֲשֶׁ֥ר עָשָׂ֖ה מְנַשֶּׁ֥ה אָבִֽיו׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:כַּאֲשֶׁ֥ר 5:עָשָׂ֖ה 6:מְנַשֶּׁ֥ה 7:אָבִֽיו׃
+EN: And he did evil in the#0 sight of the#1 LORD, as his father Manasseh had done.
+g 0 = And he did
+g 1 = evil
+g 2 = in the sight
+g 3 = of the LORD
+g 4 = as
+g 5 = had done
+g 6 = Manasseh
+g 7 = his father
+
+@ 21:21
+HE: וַיֵּ֕לֶךְ בְּכָל־הַדֶּ֖רֶךְ אֲשֶׁר־הָלַ֣ךְ אָבִ֑יו וַֽיַּעֲבֹ֗ד אֶת־הַגִּלֻּלִים֙ אֲשֶׁ֣ר עָבַ֣ד אָבִ֔יו וַיִּשְׁתַּ֖חוּ לָהֶֽם׃
+TOK: 0:וַיֵּ֕לֶךְ 1:בְּכָל־ 2:הַדֶּ֖רֶךְ 3:אֲשֶׁר־ 4:הָלַ֣ךְ 5:אָבִ֑יו 6:וַֽיַּעֲבֹ֗ד 7:אֶת־ 8:הַגִּלֻּלִים֙ 9:אֲשֶׁ֣ר 10:עָבַ֣ד 11:אָבִ֔יו 12:וַיִּשְׁתַּ֖חוּ 13:לָהֶֽם׃
+EN: He walked in all the#0 ways of his#0 father#0, and#0 he served#0 and#1 worshiped the#1 idols his#1 father#1 had served#1.
+g 0 = He walked
+g 1 = in all
+g 2 = the#0 ways
+g 5 = of his father
+g 6 = and#0 he served
+g 8 = the#1 idols
+g 10 = had served
+g 11 = his#1 father
+g 12 = and#1 worshiped
+s 3 4 = “In which he walked” states the motion again; English reduces the relation to “the ways of his father.”
+s 7 = Direct-object marker for the idols.
+s 9 = English uses a zero relative in “the idols his father had served.”
+s 13 = The pronoun “them” with “worshiped” refers to the idols already printed as the shared object in English.
+
+@ 21:22
+HE: וַיַּעֲזֹ֕ב אֶת־יְהוָ֖ה אֱלֹהֵ֣י אֲבֹתָ֑יו וְלֹ֥א הָלַ֖ךְ בְּדֶ֥רֶךְ יְהוָֽה׃
+TOK: 0:וַיַּעֲזֹ֕ב 1:אֶת־ 2:יְהוָ֖ה 3:אֱלֹהֵ֣י 4:אֲבֹתָ֑יו 5:וְלֹ֥א 6:הָלַ֖ךְ 7:בְּדֶ֥רֶךְ 8:יְהוָֽה׃
+EN: He abandoned the#0 LORD#0, the#1 God of#0 his fathers, and did not walk in the#2 way of#1 the#3 LORD#1.
+g 0 = He abandoned
+g 2 = the#0 LORD
+g 3 = the#1 God
+g 4 = of#0 his fathers
+g 7 = in the way
+g 8 = of#1 the LORD
+g 5 = and + not
+g 6 = did + walk
+s 1 = Direct-object marker for the first mention of the LORD.
+
+@ 21:23
+HE: וַיִּקְשְׁר֥וּ עַבְדֵֽי־אָמ֖וֹן עָלָ֑יו וַיָּמִ֥יתוּ אֶת־הַמֶּ֖לֶךְ בְּבֵיתֽוֹ׃
+TOK: 0:וַיִּקְשְׁר֥וּ 1:עַבְדֵֽי־ 2:אָמ֖וֹן 3:עָלָ֑יו 4:וַיָּמִ֥יתוּ 5:אֶת־ 6:הַמֶּ֖לֶךְ 7:בְּבֵיתֽוֹ׃
+EN: Then the#0 servants of Amon conspired against him and killed the#1 king in his palace.
+g 0 = Then + conspired
+g 1 = the#0 servants
+g 2 = of Amon
+g 3 = against him
+g 4 = and killed
+g 6 = the#1 king
+g 7 = in his palace
+s 5 = Direct-object marker for the king with no separate English word.
+
+@ 21:24
+HE: וַיַּךְ֙ עַם־הָאָ֔רֶץ אֵ֥ת כָּל־הַקֹּשְׁרִ֖ים עַל־הַמֶּ֣לֶךְ אָמ֑וֹן וַיַּמְלִ֧יכוּ עַם־הָאָ֛רֶץ אֶת־יֹאשִׁיָּ֥הוּ בְנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיַּךְ֙ 1:עַם־ 2:הָאָ֔רֶץ 3:אֵ֥ת 4:כָּל־ 5:הַקֹּשְׁרִ֖ים 6:עַל־ 7:הַמֶּ֣לֶךְ 8:אָמ֑וֹן 9:וַיַּמְלִ֧יכוּ 10:עַם־ 11:הָאָ֛רֶץ 12:אֶת־ 13:יֹאשִׁיָּ֥הוּ 14:בְנ֖וֹ 15:תַּחְתָּֽיו׃
+EN: But the#0 people of the#1 land killed all those who had conspired against King Amon, and they made his#0 son Josiah king in his#1 place.
+g 0 = But + killed
+g 1 = the#0 people
+g 2 = of the land
+g 4 = all
+g 6 = against
+g 7 = King
+g 8 = Amon
+g 13 = Josiah
+g 15 = in his place
+g 5 = those who had conspired // The article makes the Hebrew participle a group of people, which BSB states as “those who.”
+g 9 = and + made + king
+g 10 11 = they // The repeated “people of the land” is the subject and becomes a pronoun.
+g 14 = his#0 son
+s 3 = Direct-object marker for those who conspired.
+s 12 = Direct-object marker for Josiah.
+
+@ 21:25
+HE: וְיֶ֛תֶר דִּבְרֵ֥י אָמ֖וֹן אֲשֶׁ֣ר עָשָׂ֑ה הֲלֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יְהוּדָֽה׃
+TOK: 0:וְיֶ֛תֶר 1:דִּבְרֵ֥י 2:אָמ֖וֹן 3:אֲשֶׁ֣ר 4:עָשָׂ֑ה 5:הֲלֹא־ 6:הֵ֣ם 7:כְּתוּבִ֗ים 8:עַל־ 9:סֵ֛פֶר 10:דִּבְרֵ֥י 11:הַיָּמִ֖ים 12:לְמַלְכֵ֥י 13:יְהוּדָֽה׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Amon, along with his accomplishments, are they not written in the#2 Book of#2 the#3 Chronicles of#3 the#4 Kings of#4 Judah?
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Amon
+g 5 = not
+g 6 = they
+g 7 = written
+g 8 = in
+g 9 = the#2 Book
+g 12 = of#3 the Kings
+g 13 = of#4 Judah
+g 3 4 = along with his accomplishments // The Hebrew relative and verb give “what he did”; English includes it in the opening description.
+g 10 11 = of#2 the Chronicles
+t are = Supplied copula in the written-record question.
+
+@ 21:26
+HE: וַיִּקְבְֹּ֥ר אֹת֛וֹ בִּקְבֻרָת֖וֹ בְּגַן־עֻזָּ֑א וַיִּמְלֹ֛ךְ יֹאשִׁיָּ֥הוּ בְנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּקְבְֹּ֥ר 1:אֹת֛וֹ 2:בִּקְבֻרָת֖וֹ 3:בְּגַן־ 4:עֻזָּ֑א 5:וַיִּמְלֹ֛ךְ 6:יֹאשִׁיָּ֥הוּ 7:בְנ֖וֹ 8:תַּחְתָּֽיו׃
+EN: And he was buried in#0 his#0 tomb in#1 the garden of Uzza, and his#1 son Josiah reigned in#2 his#2 place.
+g 2 = in#0 his tomb
+g 3 = in#1 the garden
+g 4 = of Uzza
+g 5 = and + reigned
+g 6 = Josiah
+g 7 = his#1 son
+g 8 = in#2 his place
+g 0 = And + was buried
+g 1 = he // English makes the Hebrew pronominal object the subject of the passive verb.
