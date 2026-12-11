@@ -1,0 +1,12 @@
+# UKRK-R Daniel 6 · author review
+
+I mapped 28 Ukrainian verses and 478 correspondence groups against the installed Aramaic. Displayed 6:1–28 matches the installed Hebrew-column display. The exact OSHB physical references are `Dan.6.2`–`Dan.6.29`. Both compile and installed-source validation pass.
+
+- 6:1–9 distinguishes the satraps, officials, royal appointment, order, and prohibition. The multiple clauses of duration, exception and penalty keep their local anchors. At 6:10 Ukrainian explicitly makes Daniel open the windows. Aramaic says the windows were open. The shared act of opening remains anchored, while the separate recipient is implicit. In 6:11 Ukrainian describes the men's spying where Aramaic names their assembling.
+- `dan-6-12` remains `source-text`. Ukrainian explicitly retains про царський приказ before the direct address. The registered Hebrew word IDs `27gzF`, `27z6v` and `27o1v` are at physical `Dan.6.13`. Both pinned Greek editions move straight to addressing the king and do not print that preliminary reference to his edict.
+- `dan-6-15` remains `source-text`. Ukrainian explicitly says the men approached the king. At physical `Dan.6.16` the registered words are `27TPR`, `27N8B` and `27LP1`. Theodotion has the men's next speech without their approach. The Old Greek gives a different statement that Darius could not rescue Daniel from them.
+- 6:16 and 6:20 keep the second-person pronoun on the written אנתה with qere אַנתְּ. The Ukrainian describes Daniel's service as faithful in both verses while Aramaic describes it as continual. The individual adjectives or adverbs retain explicit gaps. In 6:18 the Ukrainian identifies the omitted provision as food, one reading of the rare Aramaic noun. At 6:22 the Ukrainian gives God an overt subject in its active account of finding innocence. Aramaic has a passive clause.
+- `dan-6-24` remains `source-text`. Ukrainian does not specify two accusers. The Old Greek says οἱ δύο ἄνθρωποι. The unchanged physical boundary is `27wMc` in `Dan.6.25`. The order, accusations, victims, and separate damage clauses stay individually anchored.
+- 6:25–28 preserves the written and read forms for living, trembling and Persian. The second Ukrainian show of reverence in 6:26 has an exact target gap for its word of honoring, while the first verb covers fear. The final two reigns keep their own anchors.
+
+I compared the pinned First1KGreek Swete main texts in `tlg0527.tlg056.1st1K-grc1.xml` (Old Greek) and `tlg0527.tlg057.1st1K-grc1.xml` (Theodotion) at `ed91552c`.
