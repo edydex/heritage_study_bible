@@ -1,0 +1,425 @@
+# Old Testament BSB review: Job 36
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 36:1
+HE: וַיֹּ֥סֶף אֱלִיה֗וּא וַיֹּאמַֽר׃
+TOK: 0:וַיֹּ֥סֶף 1:אֱלִיה֗וּא 2:וַיֹּאמַֽר׃
+EN: And Elihu continued:
+g 1 = Elihu
+g 0 2 = And + continued
+
+@ 36:2
+HE: כַּתַּר־לִ֣י זְ֭עֵיר וַאֲחַוֶּ֑ךָּ כִּ֤י ע֖וֹד לֶאֱל֣וֹהַּ מִלִּֽים׃
+TOK: 0:כַּתַּר־ 1:לִ֣י 2:זְ֭עֵיר 3:וַאֲחַוֶּ֑ךָּ 4:כִּ֤י 5:ע֖וֹד 6:לֶאֱל֣וֹהַּ 7:מִלִּֽים׃
+EN: “Bear with me a little longer, and I will show you that there is more to be said on God’s behalf.
+g 0 = Bear
+g 1 = with me
+g 2 = a little longer
+g 3 = and I will show you
+g 4 = that
+g 5 = there is more
+g 6 = on God’s behalf
+g 7 = to be said
+
+@ 36:3
+HE: אֶשָּׂ֣א דֵ֭עִי לְמֵרָח֑וֹק וּ֝לְפֹעֲלִ֗י אֶֽתֵּֽן־צֶֽדֶק׃
+TOK: 0:אֶשָּׂ֣א 1:דֵ֭עִי 2:לְמֵרָח֑וֹק 3:וּ֝לְפֹעֲלִ֗י 4:אֶֽתֵּֽן־ 5:צֶֽדֶק׃
+EN: I#0 get my#0 knowledge from afar, and I#1 will ascribe justice to my#1 Maker.
+g 0 = I#0 get
+g 1 = my#0 knowledge
+g 2 = from afar
+g 3 = to my Maker
+g 4 = and I will ascribe
+g 5 = justice
+
+@ 36:4
+HE: כִּֽי־אָ֭מְנָם לֹא־שֶׁ֣קֶר מִלָּ֑י תְּמִ֖ים דֵּע֣וֹת עִמָּֽךְ׃
+TOK: 0:כִּֽי־ 1:אָ֭מְנָם 2:לֹא־ 3:שֶׁ֣קֶר 4:מִלָּ֑י 5:תְּמִ֖ים 6:דֵּע֣וֹת 7:עִמָּֽךְ׃
+EN: For truly my words are free of falsehood; one perfect in knowledge is with you.
+g 0 = For
+g 1 = truly
+g 2 = are free of
+g 3 = falsehood
+g 4 = my words
+g 5 = one perfect
+g 6 = in knowledge
+g 7 = is with you
+
+@ 36:5
+HE: הֶן־אֵ֣ל כַּ֭בִּיר וְלֹ֣א יִמְאָ֑ס כַּ֝בִּ֗יר כֹּ֣חַֽ לֵֽב׃
+TOK: 0:הֶן־ 1:אֵ֣ל 2:כַּ֭בִּיר 3:וְלֹ֣א 4:יִמְאָ֑ס 5:כַּ֝בִּ֗יר 6:כֹּ֣חַֽ 7:לֵֽב׃
+EN: Indeed, God is#0 mighty#0, but He#0 despises no one; He#1 is#1 mighty#1 in strength of understanding.
+g 0 = Indeed
+g 1 = God
+g 2 = mighty#0
+g 3 = no one
+g 4 = but He despises
+g 5 = mighty#1
+g 6 = in strength
+g 7 = of understanding
+t is#0 = English supplies the first copula.
+t He#1 is = English supplies the second subject and copula.
+
+@ 36:6
+HE: לֹא־יְחַיֶּ֥ה רָשָׁ֑ע וּמִשְׁפַּ֖ט עֲנִיִּ֣ים יִתֵּֽן׃
+TOK: 0:לֹא־ 1:יְחַיֶּ֥ה 2:רָשָׁ֑ע 3:וּמִשְׁפַּ֖ט 4:עֲנִיִּ֣ים 5:יִתֵּֽן׃
+EN: He#0 does not keep the#0 wicked alive, but He#1 grants justice to the#1 afflicted.
+g 0 = He#0 does not
+g 4 = to the afflicted
+g 1 = keep + alive
+g 2 = the#0 wicked
+g 3 = but + justice
+g 5 = He#1 grants
+
+@ 36:7
+HE: לֹֽא־יִגְרַ֥ע מִצַּדִּ֗יק עֵ֫ינָ֥יו וְאֶת־מְלָכִ֥ים לַכִּסֵּ֑א וַיֹּשִׁיבֵ֥ם לָ֝נֶ֗צַח וַיִּגְבָּֽהוּ׃
+TOK: 0:לֹֽא־ 1:יִגְרַ֥ע 2:מִצַּדִּ֗יק 3:עֵ֫ינָ֥יו 4:וְאֶת־ 5:מְלָכִ֥ים 6:לַכִּסֵּ֑א 7:וַיֹּשִׁיבֵ֥ם 8:לָ֝נֶ֗צַח 9:וַיִּגְבָּֽהוּ׃
+EN: He#0 does not take His eyes off the righteous, but He#1 enthrones them#0 with kings and exalts them#1 forever.
+g 0 = He#0 does not
+g 1 = take
+g 2 = off the righteous
+g 3 = His eyes
+g 4 = but + with
+g 5 = kings
+g 8 = forever
+g 9 = and exalts them
+g 6 7 = He#1 enthrones them
+
+@ 36:8
+HE: וְאִם־אֲסוּרִ֥ים בַּזִּקִּ֑ים יִ֝לָּכְד֗וּן בְּחַבְלֵי־עֹֽנִי׃
+TOK: 0:וְאִם־ 1:אֲסוּרִ֥ים 2:בַּזִּקִּ֑ים 3:יִ֝לָּכְד֗וּן 4:בְּחַבְלֵי־ 5:עֹֽנִי׃
+EN: And if men are bound with chains, caught in cords of affliction,
+g 0 = And if
+g 2 = with chains
+g 3 = caught
+g 4 = in cords
+g 5 = of affliction
+g 1 = are bound
+t men = English supplies the generic subjects of the passive verb.
+
+@ 36:9
+HE: וַיַּגֵּ֣ד לָהֶ֣ם פָּעֳלָ֑ם וּ֝פִשְׁעֵיהֶ֗ם כִּ֣י יִתְגַּבָּֽרוּ׃
+TOK: 0:וַיַּגֵּ֣ד 1:לָהֶ֣ם 2:פָּעֳלָ֑ם 3:וּ֝פִשְׁעֵיהֶ֗ם 4:כִּ֣י 5:יִתְגַּבָּֽרוּ׃
+EN: then He tells them their deeds and how arrogantly they have transgressed.
+g 0 = then He tells
+g 1 = them
+g 2 = their deeds
+g 3 = and + transgressed
+g 4 = how
+g 5 = arrogantly they have
+
+@ 36:10
+HE: וַיִּ֣גֶל אָ֭זְנָם לַמּוּסָ֑ר וַ֝יֹּ֗אמֶר כִּֽי־יְשֻׁב֥וּן מֵאָֽוֶן׃
+TOK: 0:וַיִּ֣גֶל 1:אָ֭זְנָם 2:לַמּוּסָ֑ר 3:וַ֝יֹּ֗אמֶר 4:כִּֽי־ 5:יְשֻׁב֥וּן 6:מֵאָֽוֶן׃
+EN: He opens their ears to correction and commands that they turn from iniquity.
+g 0 = He opens
+g 1 = their ears
+g 2 = to correction
+g 3 = and commands
+g 4 = that
+g 5 = they turn
+g 6 = from iniquity
+
+@ 36:11
+HE: אִֽם־יִשְׁמְע֗וּ וְֽיַעֲ֫בֹ֥דוּ יְכַלּ֣וּ יְמֵיהֶ֣ם בַּטּ֑וֹב וּ֝שְׁנֵיהֶ֗ם בַּנְּעִימִֽים׃
+TOK: 0:אִֽם־ 1:יִשְׁמְע֗וּ 2:וְֽיַעֲ֫בֹ֥דוּ 3:יְכַלּ֣וּ 4:יְמֵיהֶ֣ם 5:בַּטּ֑וֹב 6:וּ֝שְׁנֵיהֶ֗ם 7:בַּנְּעִימִֽים׃
+EN: If they#0 obey and#0 serve Him, then they#1 end their#0 days in#0 prosperity and#1 their#1 years in#1 happiness.
+g 0 = If
+g 1 = they#0 obey
+g 2 = and#0 serve
+g 3 = then they end
+g 4 = their#0 days
+g 5 = in#0 prosperity
+g 6 = and#1 their years
+g 7 = in#1 happiness
+t Him = English supplies the object of the serving from context.
+
+@ 36:12
+HE: וְאִם־לֹ֣א יִ֭שְׁמְעוּ בְּשֶׁ֣לַח יַעֲבֹ֑רוּ וְ֝יִגְוְע֗וּ כִּבְלִי־דָֽעַת׃
+TOK: 0:וְאִם־ 1:לֹ֣א 2:יִ֭שְׁמְעוּ 3:בְּשֶׁ֣לַח 4:יַעֲבֹ֑רוּ 5:וְ֝יִגְוְע֗וּ 6:כִּבְלִי־ 7:דָֽעַת׃
+EN: But if they#0 do not obey, then they#1 perish by the sword and die without knowledge.
+g 0 = But if
+g 1 = they#0 do not
+g 2 = obey
+g 3 = by the sword
+g 4 = then they perish
+g 5 = and die
+g 6 = without
+g 7 = knowledge
+
+@ 36:13
+HE: וְֽחַנְפֵי־לֵ֭ב יָשִׂ֣ימוּ אָ֑ף לֹ֥א יְ֝שַׁוְּע֗וּ כִּ֣י אֲסָרָֽם׃
+TOK: 0:וְֽחַנְפֵי־ 1:לֵ֭ב 2:יָשִׂ֣ימוּ 3:אָ֑ף 4:לֹ֥א 5:יְ֝שַׁוְּע֗וּ 6:כִּ֣י 7:אֲסָרָֽם׃
+EN: The godless in heart harbor resentment; even when He binds them, they do not cry for help.
+g 0 = The godless
+g 1 = in heart
+g 2 = harbor
+g 3 = resentment
+g 4 = they do not
+g 5 = cry for help
+g 6 = even when
+g 7 = He binds them
+
+@ 36:14
+HE: תָּמֹ֣ת בַּנֹּ֣עַר נַפְשָׁ֑ם וְ֝חַיָּתָ֗ם בַּקְּדֵשִֽׁים׃
+TOK: 0:תָּמֹ֣ת 1:בַּנֹּ֣עַר 2:נַפְשָׁ֑ם 3:וְ֝חַיָּתָ֗ם 4:בַּקְּדֵשִֽׁים׃
+EN: They die in their youth, among the male shrine prostitutes.
+g 0 = die
+g 1 = in their youth
+g 2 = They
+g 4 = among the male shrine prostitutes
+s 3 = English gives the shared subject once and leaves the second life expression implicit.
+
+@ 36:15
+HE: יְחַלֵּ֣ץ עָנִ֣י בְעָנְי֑וֹ וְיִ֖גֶל בַּלַּ֣חַץ אָזְנָֽם׃
+TOK: 0:יְחַלֵּ֣ץ 1:עָנִ֣י 2:בְעָנְי֑וֹ 3:וְיִ֖גֶל 4:בַּלַּ֣חַץ 5:אָזְנָֽם׃
+EN: God rescues the afflicted by their#0 affliction and opens their#1 ears in oppression.
+g 1 = the afflicted
+g 2 = by their affliction
+g 3 = and opens
+g 4 = in oppression
+g 5 = their#1 ears
+g 0 = rescues
+t God = English names the understood subject.
+
+@ 36:16
+HE: וְאַ֤ף הֲסִיתְךָ֨׀ מִפִּי־צָ֗ר רַ֭חַב לֹא־מוּצָ֣ק תַּחְתֶּ֑יהָ וְנַ֥חַת שֻׁ֝לְחָנְךָ֗ מָ֣לֵא דָֽשֶׁן׃
+TOK: 0:וְאַ֤ף 1:הֲסִיתְךָ֨׀ 2:מִפִּי־ 3:צָ֗ר 4:רַ֭חַב 5:לֹא־ 6:מוּצָ֣ק 7:תַּחְתֶּ֑יהָ 8:וְנַ֥חַת 9:שֻׁ֝לְחָנְךָ֗ 10:מָ֣לֵא 11:דָֽשֶׁן׃
+EN: Indeed, He drew you from the jaws of#0 distress to#0 a#0 spacious and broad place, to#1 a#1 table full of#1 richness.
+g 0 = Indeed
+g 1 = He drew you
+g 2 = from the jaws
+g 3 = of#0 distress
+g 9 = to#1 a table
+g 10 = full
+g 11 = of#1 richness
+g 4 = broad place
+g 5 6 = to#0 a spacious
+s 7 = English expresses the absence of confinement without a distinct relation for the place.
+s 8 = English continues directly with the image of the table without a separate statement of quiet.
+t and = English supplies the connector between the parallel descriptions.
+
+@ 36:17
+HE: וְדִין־רָשָׁ֥ע מָלֵ֑אתָ דִּ֖ין וּמִשְׁפָּ֣ט יִתְמֹֽכוּ׃
+TOK: 0:וְדִין־ 1:רָשָׁ֥ע 2:מָלֵ֑אתָ 3:דִּ֖ין 4:וּמִשְׁפָּ֣ט 5:יִתְמֹֽכוּ׃
+EN: But now you#0 are laden with the#0 judgment#0 due the#1 wicked; judgment#1 and justice have seized you#1.
+g 0 = with the judgment
+g 1 = due the wicked
+g 2 = But now you are laden
+g 3 = judgment#1
+g 4 = and justice
+g 5 = have seized you
+
+@ 36:18
+HE: כִּֽי־חֵ֭מָה פֶּן־יְסִֽיתְךָ֣ בְסָ֑פֶק וְרָב־כֹּ֝֗פֶר אַל־יַטֶּֽךָּ׃
+TOK: 0:כִּֽי־ 1:חֵ֭מָה 2:פֶּן־ 3:יְסִֽיתְךָ֣ 4:בְסָ֑פֶק 5:וְרָב־ 6:כֹּ֝֗פֶר 7:אַל־ 8:יַטֶּֽךָּ׃
+EN: Be careful that no one lures you#0 with riches; do not let a large bribe lead you#1 astray.
+g 1 = Be careful
+g 2 = that no one
+g 6 = bribe
+g 8 = lead you astray
+g 3 = lures you
+g 4 = with riches
+g 5 = a large
+g 7 = do not let
+s 0 = English starts directly with the warning without a separate connector.
+
+@ 36:19
+HE: הֲיַעֲרֹ֣ךְ שׁ֭וּעֲךָ לֹ֣א בְצָ֑ר וְ֝כֹ֗ל מַאֲמַצֵּי־כֹֽחַ׃
+TOK: 0:הֲיַעֲרֹ֣ךְ 1:שׁ֭וּעֲךָ 2:לֹ֣א 3:בְצָ֑ר 4:וְ֝כֹ֗ל 5:מַאֲמַצֵּי־ 6:כֹֽחַ׃
+EN: Can your#0 wealth or all your#1 mighty effort keep you from distress?
+g 3 = distress
+g 4 = or all
+g 0 = Can + keep
+g 1 = your#0 wealth
+g 2 = from
+g 5 6 = your#1 mighty effort
+t you = English supplies the person spared from distress.
+
+@ 36:20
+HE: אַל־תִּשְׁאַ֥ף הַלָּ֑יְלָה לַעֲל֖וֹת עַמִּ֣ים תַּחְתָּֽם׃
+TOK: 0:אַל־ 1:תִּשְׁאַ֥ף 2:הַלָּ֑יְלָה 3:לַעֲל֖וֹת 4:עַמִּ֣ים 5:תַּחְתָּֽם׃
+EN: Do not long for the night, when people vanish from their homes.
+g 0 = Do not
+g 1 = long for
+g 2 = the night
+g 3 = vanish
+g 5 = from their homes
+g 4 = people
+t when = English supplies the temporal connector.
+
+@ 36:21
+HE: הִ֭שָּׁמֶר אַל־תֵּ֣פֶן אֶל־אָ֑וֶן כִּֽי־עַל־זֶ֝֗ה בָּחַ֥רְתָּ מֵעֹֽנִי׃
+TOK: 0:הִ֭שָּׁמֶר 1:אַל־ 2:תֵּ֣פֶן 3:אֶל־ 4:אָ֑וֶן 5:כִּֽי־ 6:עַל־ 7:זֶ֝֗ה 8:בָּחַ֥רְתָּ 9:מֵעֹֽנִי׃
+EN: Be careful not to#0 turn to#1 iniquity, for this you have preferred to#2 affliction.
+g 0 = Be careful
+g 1 = not
+g 2 = to#0 turn
+g 3 = to#1
+g 4 = iniquity
+g 5 = for
+g 7 = this
+g 8 = you have preferred
+g 9 = to#2 affliction
+s 6 = English leaves the preposition implicit in the preference clause.
+
+@ 36:22
+HE: הֶן־אֵ֭ל יַשְׂגִּ֣יב בְּכֹח֑וֹ מִ֖י כָמֹ֣הוּ מוֹרֶֽה׃
+TOK: 0:הֶן־ 1:אֵ֭ל 2:יַשְׂגִּ֣יב 3:בְּכֹח֑וֹ 4:מִ֖י 5:כָמֹ֣הוּ 6:מוֹרֶֽה׃
+EN: Behold, God is#0 exalted in His power. Who is#1 a teacher like Him?
+g 0 = Behold
+g 1 = God
+g 2 = is#0 exalted
+g 3 = in His power
+g 4 = Who
+g 5 = like Him
+g 6 = a teacher
+t is#1 = English supplies the copula in the question.
+
+@ 36:23
+HE: מִֽי־פָקַ֣ד עָלָ֣יו דַּרְכּ֑וֹ וּמִֽי־אָ֝מַ֗ר פָּעַ֥לְתָּ עַוְלָֽה׃
+TOK: 0:מִֽי־ 1:פָקַ֣ד 2:עָלָ֣יו 3:דַּרְכּ֑וֹ 4:וּמִֽי־ 5:אָ֝מַ֗ר 6:פָּעַ֥לְתָּ 7:עַוְלָֽה׃
+EN: Who has appointed His way for Him#0, or told Him#1, ‘You have done wrong’?
+g 0 = Who
+g 1 = has appointed
+g 2 = for Him
+g 3 = His way
+g 4 = or
+g 5 = told Him
+g 6 = You have done
+g 7 = wrong
+
+@ 36:24
+HE: זְ֭כֹר כִּֽי־תַשְׂגִּ֣יא פָעֳל֑וֹ אֲשֶׁ֖ר שֹׁרְר֣וּ אֲנָשִֽׁים׃
+TOK: 0:זְ֭כֹר 1:כִּֽי־ 2:תַשְׂגִּ֣יא 3:פָעֳל֑וֹ 4:אֲשֶׁ֖ר 5:שֹׁרְר֣וּ 6:אֲנָשִֽׁים׃
+EN: Remember to magnify His work, which men have praised in song.
+g 0 = Remember
+g 2 = to magnify
+g 3 = His work
+g 4 = which
+g 5 = have praised in song
+g 6 = men
+s 1 = English uses an infinitive instead of a finite subordinate clause.
+
+@ 36:25
+HE: כָּל־אָדָ֥ם חָֽזוּ־ב֑וֹ אֱ֝נ֗וֹשׁ יַבִּ֥יט מֵרָחֽוֹק׃
+TOK: 0:כָּל־ 1:אָדָ֥ם 2:חָֽזוּ־ 3:ב֑וֹ 4:אֱ֝נ֗וֹשׁ 5:יַבִּ֥יט 6:מֵרָחֽוֹק׃
+EN: All mankind has seen it#0; men behold it#1 from afar.
+g 0 = All
+g 1 = mankind
+g 2 = has seen
+g 3 = it#0
+g 4 = men
+g 5 = behold it
+g 6 = from afar
+
+@ 36:26
+HE: הֶן־אֵ֣ל שַׂ֭גִּיא וְלֹ֣א נֵדָ֑ע מִסְפַּ֖ר שָׁנָ֣יו וְלֹא־חֵֽקֶר׃
+TOK: 0:הֶן־ 1:אֵ֣ל 2:שַׂ֭גִּיא 3:וְלֹ֣א 4:נֵדָ֑ע 5:מִסְפַּ֖ר 6:שָׁנָ֣יו 7:וְלֹא־ 8:חֵֽקֶר׃
+EN: Indeed, God is#0 great—beyond our knowledge; the number of His years is#1 unsearchable.
+g 0 = Indeed
+g 1 = God
+g 2 = great
+g 3 = beyond
+g 4 = our knowledge
+g 5 = the number
+g 6 = of His years
+g 7 8 = unsearchable
+t is#0 = English supplies the copula before the first attribute.
+t is#1 = English supplies the copula before the second attribute.
+
+@ 36:27
+HE: כִּ֭י יְגָרַ֣ע נִטְפֵי־מָ֑יִם יָזֹ֖קּוּ מָטָ֣ר לְאֵדֽוֹ׃
+TOK: 0:כִּ֭י 1:יְגָרַ֣ע 2:נִטְפֵי־ 3:מָ֑יִם 4:יָזֹ֖קּוּ 5:מָטָ֣ר 6:לְאֵדֽוֹ׃
+EN: For He draws up drops of water which distill the#0 rain from the#1 mist,
+g 0 = For
+g 1 = He draws up
+g 2 = drops
+g 3 = of water
+g 4 = which distill
+g 5 = the#0 rain
+g 6 = from the mist
+
+@ 36:28
+HE: אֲשֶֽׁר־יִזְּל֥וּ שְׁחָקִ֑ים יִ֝רְעֲפ֗וּ עֲלֵ֤י׀ אָדָ֬ם רָֽב׃
+TOK: 0:אֲשֶֽׁר־ 1:יִזְּל֥וּ 2:שְׁחָקִ֑ים 3:יִ֝רְעֲפ֗וּ 4:עֲלֵ֤י׀ 5:אָדָ֬ם 6:רָֽב׃
+EN: which the clouds pour out and shower abundantly on mankind.
+g 0 = which
+g 1 = pour out
+g 2 = the clouds
+g 3 = and shower
+g 4 = on
+g 5 = mankind
+g 6 = abundantly
+
+@ 36:29
+HE: אַ֣ף אִם־יָ֭בִין מִפְרְשֵׂי־עָ֑ב תְּ֝שֻׁא֗וֹת סֻכָּֽתֽוֹ׃
+TOK: 0:אַ֣ף 1:אִם־ 2:יָ֭בִין 3:מִפְרְשֵׂי־ 4:עָ֑ב 5:תְּ֝שֻׁא֗וֹת 6:סֻכָּֽתֽוֹ׃
+EN: Furthermore, who can understand how#0 the#0 clouds spread out, how#1 the#1 thunder roars from His pavilion?
+g 0 = Furthermore
+g 5 = how#1 the thunder roars
+g 6 = from His pavilion
+g 1 2 = who can understand
+g 3 = how#0 + spread out
+g 4 = the#0 clouds
+
+@ 36:30
+HE: הֵן־פָּרַ֣שׂ עָלָ֣יו אוֹר֑וֹ וְשָׁרְשֵׁ֖י הַיָּ֣ם כִּסָּֽה׃
+TOK: 0:הֵן־ 1:פָּרַ֣שׂ 2:עָלָ֣יו 3:אוֹר֑וֹ 4:וְשָׁרְשֵׁ֖י 5:הַיָּ֣ם 6:כִּסָּֽה׃
+EN: See how He scatters His lightning around Him and covers the#0 depths of the#1 sea.
+g 0 = See how
+g 1 = He scatters
+g 2 = around Him
+g 3 = His lightning
+g 4 = the#0 depths
+g 5 = of the sea
+g 6 = and covers
+
+@ 36:31
+HE: כִּי־בָ֭ם יָדִ֣ין עַמִּ֑ים יִֽתֶּן־אֹ֥כֶל לְמַכְבִּֽיר׃
+TOK: 0:כִּי־ 1:בָ֭ם 2:יָדִ֣ין 3:עַמִּ֑ים 4:יִֽתֶּן־ 5:אֹ֥כֶל 6:לְמַכְבִּֽיר׃
+EN: For by these He judges the nations and provides food in abundance.
+g 0 = For
+g 1 = by these
+g 2 = He judges
+g 3 = the nations
+g 4 = and provides
+g 5 = food
+g 6 = in abundance
+
+@ 36:32
+HE: עַל־כַּפַּ֥יִם כִּסָּה־א֑וֹר וַיְצַ֖ו עָלֶ֣יהָ בְמַפְגִּֽיעַ׃
+TOK: 0:עַל־ 1:כַּפַּ֥יִם 2:כִּסָּה־ 3:א֑וֹר 4:וַיְצַ֖ו 5:עָלֶ֣יהָ 6:בְמַפְגִּֽיעַ׃
+EN: He fills His hands with lightning and commands it to strike its mark.
+g 1 = His hands
+g 2 = He fills
+g 3 = with lightning
+g 4 = and commands
+g 5 = it
+g 6 = to strike its mark
+s 0 = English describes the hands as the direct object of filling without a separate surface preposition.
+
+@ 36:33
+HE: יַגִּ֣יד עָלָ֣יו רֵע֑וֹ מִ֝קְנֶ֗ה אַ֣ף עַל־עוֹלֶֽה׃
+TOK: 0:יַגִּ֣יד 1:עָלָ֣יו 2:רֵע֑וֹ 3:מִ֝קְנֶ֗ה 4:אַ֣ף 5:עַל־ 6:עוֹלֶֽה׃
+EN: The thunder declares His presence; even the#0 cattle regard the#1 rising storm.
+g 0 = declares
+g 1 = His presence
+g 2 = The thunder
+g 5 = regard
+g 6 = the#1 rising
+g 3 = the#0 cattle
+g 4 = even
+t storm = English identifies what is rising in the contextual weather description.

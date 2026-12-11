@@ -1,0 +1,440 @@
+# Old Testament BSB review: Job 33
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 33:1
+HE: וְֽאוּלָ֗ם שְׁמַֽע־נָ֣א אִיּ֣וֹב מִלָּ֑י וְֽכָל־דְּבָרַ֥י הַאֲזִֽינָה׃
+TOK: 0:וְֽאוּלָ֗ם 1:שְׁמַֽע־ 2:נָ֣א 3:אִיּ֣וֹב 4:מִלָּ֑י 5:וְֽכָל־ 6:דְּבָרַ֥י 7:הַאֲזִֽינָה׃
+EN: “But now, O Job, hear my#0 speech, and listen to all my#1 words.
+g 0 = But
+g 1 = hear
+g 2 = now
+g 3 = O Job
+g 4 = my#0 speech
+g 5 = to all
+g 6 = my#1 words
+g 7 = and listen
+
+@ 33:2
+HE: הִנֵּה־נָ֭א פָּתַ֣חְתִּי פִ֑י דִּבְּרָ֖ה לְשׁוֹנִ֣י בְחִכִּֽי׃
+TOK: 0:הִנֵּה־ 1:נָ֭א 2:פָּתַ֣חְתִּי 3:פִ֑י 4:דִּבְּרָ֖ה 5:לְשׁוֹנִ֣י 6:בְחִכִּֽי׃
+EN: Behold, I will open my#0 mouth; my#1 address is on the tip of my#2 tongue.
+g 0 = Behold
+g 2 = I will open
+g 3 = my#0 mouth
+g 4 = my#1 address
+g 5 = of my tongue
+g 6 = on the tip
+s 1 = English leaves the emphatic appeal particle unexpressed.
+t is = English supplies the copula before the location.
+
+@ 33:3
+HE: יֹֽשֶׁר־לִבִּ֥י אֲמָרָ֑י וְדַ֥עַת שְׂ֝פָתַ֗י בָּר֥וּר מִלֵּֽלוּ׃
+TOK: 0:יֹֽשֶׁר־ 1:לִבִּ֥י 2:אֲמָרָ֑י 3:וְדַ֥עַת 4:שְׂ֝פָתַ֗י 5:בָּר֥וּר 6:מִלֵּֽלוּ׃
+EN: My words are from an upright heart, and my lips speak sincerely what I know.
+g 0 = from an upright
+g 1 = heart
+g 2 = My words
+g 3 = and + what I know
+g 4 = my lips
+g 5 = sincerely
+g 6 = speak
+t are = English supplies the copula before the phrase about the origin of the words.
+
+@ 33:4
+HE: רֽוּחַ־אֵ֥ל עָשָׂ֑תְנִי וְנִשְׁמַ֖ת שַׁדַּ֣י תְּחַיֵּֽנִי׃
+TOK: 0:רֽוּחַ־ 1:אֵ֥ל 2:עָשָׂ֑תְנִי 3:וְנִשְׁמַ֖ת 4:שַׁדַּ֣י 5:תְּחַיֵּֽנִי׃
+EN: The Spirit of#0 God has made me#0, and the#0 breath of#1 the#1 Almighty gives me#1 life.
+g 0 = The Spirit
+g 1 = of#0 God
+g 2 = has made me
+g 3 = and the breath
+g 4 = of#1 the Almighty
+g 5 = gives me life
+
+@ 33:5
+HE: אִם־תּוּכַ֥ל הֲשִׁיבֵ֑נִי עֶרְכָ֥ה לְ֝פָנַ֗י הִתְיַצָּֽבָה׃
+TOK: 0:אִם־ 1:תּוּכַ֥ל 2:הֲשִׁיבֵ֑נִי 3:עֶרְכָ֥ה 4:לְ֝פָנַ֗י 5:הִתְיַצָּֽבָה׃
+EN: Refute me#0 if you can; prepare your case and confront me#1.
+g 0 = if
+g 1 = you can
+g 2 = Refute me
+g 3 = prepare your case
+g 4 = me#1
+g 5 = and confront
+
+@ 33:6
+HE: הֵן־אֲנִ֣י כְפִ֣יךָ לָאֵ֑ל מֵ֝חֹ֗מֶר קֹרַ֥צְתִּי גַם־אָֽנִי׃
+TOK: 0:הֵן־ 1:אֲנִ֣י 2:כְפִ֣יךָ 3:לָאֵ֑ל 4:מֵ֝חֹ֗מֶר 5:קֹרַ֥צְתִּי 6:גַם־ 7:אָֽנִי׃
+EN: I#0 am just like you before God; I#1 was also formed from clay.
+g 1 = I#0
+g 4 = from clay
+g 7 = I#1
+g 2 = just like you
+g 3 = before God
+g 5 = was + formed
+g 6 = also
+s 0 = English leaves the opening attention marker unexpressed.
+t am = English supplies the copula before the comparison.
+
+@ 33:7
+HE: הִנֵּ֣ה אֵ֭מָתִי לֹ֣א תְבַעֲתֶ֑ךָּ וְ֝אַכְפִּ֗י עָלֶ֥יךָ לֹא־יִכְבָּֽד׃
+TOK: 0:הִנֵּ֣ה 1:אֵ֭מָתִי 2:לֹ֣א 3:תְבַעֲתֶ֑ךָּ 4:וְ֝אַכְפִּ֗י 5:עָלֶ֥יךָ 6:לֹא־ 7:יִכְבָּֽד׃
+EN: Surely no fear of me should terrify you#0; nor will my hand be heavy upon you#1.
+g 0 = Surely
+g 1 = fear of me
+g 2 = no
+g 3 = should terrify you
+g 5 = upon you
+g 6 = nor
+g 4 = my hand
+g 7 = will + be heavy
+
+@ 33:8
+HE: אַ֭ךְ אָמַ֣רְתָּ בְאָזְנָ֑י וְק֖וֹל מִלִּ֣ין אֶשְׁמָֽע׃
+TOK: 0:אַ֭ךְ 1:אָמַ֣רְתָּ 2:בְאָזְנָ֑י 3:וְק֖וֹל 4:מִלִּ֣ין 5:אֶשְׁמָֽע׃
+EN: Surely you have#0 spoken in my hearing, and I have#1 heard these very words:
+g 0 = Surely
+g 1 = you have spoken
+g 2 = in my hearing
+g 5 = and I have heard
+g 3 4 = these very words
+
+@ 33:9
+HE: זַ֥ךְ אֲנִ֗י בְּֽלִ֫י פָ֥שַׁע חַ֥ף אָנֹכִ֑י וְלֹ֖א עָוֺ֣ן לִֽי׃
+TOK: 0:זַ֥ךְ 1:אֲנִ֗י 2:בְּֽלִ֫י 3:פָ֥שַׁע 4:חַ֥ף 5:אָנֹכִ֑י 6:וְלֹ֖א 7:עָוֺ֣ן 8:לִֽי׃
+EN: ‘I#0 am#0 pure, without transgression; I#1 am#1 clean, with no iniquity in me.
+g 0 = pure
+g 1 = I#0
+g 2 = without
+g 3 = transgression
+g 4 = clean
+g 5 = I#1
+g 6 = with no
+g 7 = iniquity
+g 8 = in me
+t am#0 = English supplies the first copula.
+t am#1 = English supplies the second copula.
+
+@ 33:10
+HE: הֵ֣ן תְּ֭נוּאוֹת עָלַ֣י יִמְצָ֑א יַחְשְׁבֵ֖נִי לְאוֹיֵ֣ב לֽוֹ׃
+TOK: 0:הֵ֣ן 1:תְּ֭נוּאוֹת 2:עָלַ֣י 3:יִמְצָ֑א 4:יַחְשְׁבֵ֖נִי 5:לְאוֹיֵ֣ב 6:לֽוֹ׃
+EN: Yet God finds occasions against me#0; He counts me#1 as His enemy.
+g 0 = Yet
+g 1 = occasions
+g 2 = against me
+g 3 = finds
+g 4 = He counts me
+g 5 = enemy
+g 6 = as His
+t God = English identifies the subject implied by the surrounding speech.
+
+@ 33:11
+HE: יָשֵׂ֣ם בַּסַּ֣ד רַגְלָ֑י יִ֝שְׁמֹ֗ר כָּל־אָרְחֹתָֽי׃
+TOK: 0:יָשֵׂ֣ם 1:בַּסַּ֣ד 2:רַגְלָ֑י 3:יִ֝שְׁמֹ֗ר 4:כָּל־ 5:אָרְחֹתָֽי׃
+EN: He#0 puts my#0 feet in the stocks; He#1 watches over all my#1 paths.’
+g 0 = He#0 puts
+g 1 = in the stocks
+g 2 = my#0 feet
+g 3 = He#1 watches over
+g 4 = all
+g 5 = my#1 paths
+
+@ 33:12
+HE: הֶן־זֹ֣את לֹא־צָדַ֣קְתָּ אֶעֱנֶ֑ךָּ כִּֽי־יִרְבֶּ֥ה אֱ֝ל֗וֹהַ מֵאֱנֽוֹשׁ׃
+TOK: 0:הֶן־ 1:זֹ֣את 2:לֹא־ 3:צָדַ֣קְתָּ 4:אֶעֱנֶ֑ךָּ 5:כִּֽי־ 6:יִרְבֶּ֥ה 7:אֱ֝ל֗וֹהַ 8:מֵאֱנֽוֹשׁ׃
+EN: Behold, you#0 are not right in this matter. I will answer you#1, for God is greater than man.
+g 0 = Behold
+g 1 = in this matter
+g 4 = I will answer you
+g 5 = for
+g 6 = is greater
+g 7 = God
+g 8 = than man
+g 2 = not
+g 3 = you are + right
+
+@ 33:13
+HE: מַ֭דּוּעַ אֵלָ֣יו רִיב֑וֹתָ כִּ֥י כָל־דְּ֝בָרָ֗יו לֹ֣א יַעֲנֶֽה׃
+TOK: 0:מַ֭דּוּעַ 1:אֵלָ֣יו 2:רִיב֑וֹתָ 3:כִּ֥י 4:כָל־ 5:דְּ֝בָרָ֗יו 6:לֹ֣א 7:יַעֲנֶֽה׃
+EN: Why do you complain to Him that He answers nothing a man asks?
+g 0 = Why
+g 1 = to Him
+g 2 = do you complain
+g 3 = that
+g 5 = a man asks
+g 7 = He answers
+g 4 6 = nothing
+
+@ 33:14
+HE: כִּֽי־בְאַחַ֥ת יְדַבֶּר־אֵ֑ל וּ֝בִשְׁתַּ֗יִם לֹ֣א יְשׁוּרֶֽנָּה׃
+TOK: 0:כִּֽי־ 1:בְאַחַ֥ת 2:יְדַבֶּר־ 3:אֵ֑ל 4:וּ֝בִשְׁתַּ֗יִם 5:לֹ֣א 6:יְשׁוּרֶֽנָּה׃
+EN: For God speaks in#0 one#0 way and in#1 another, yet no one#1 notices.
+g 0 = For
+g 1 = in#0 one
+g 2 = speaks
+g 3 = God
+g 4 = and in another
+g 5 = no one
+g 6 = notices
+t way = English names the category implied by the numeral.
+t yet = English supplies the contrasting connector.
+
+@ 33:15
+HE: בַּחֲל֤וֹם׀ חֶזְי֬וֹן לַ֗יְלָה בִּנְפֹ֣ל תַּ֭רְדֵּמָה עַל־אֲנָשִׁ֑ים בִּ֝תְנוּמ֗וֹת עֲלֵ֣י מִשְׁכָּֽב׃
+TOK: 0:בַּחֲל֤וֹם׀ 1:חֶזְי֬וֹן 2:לַ֗יְלָה 3:בִּנְפֹ֣ל 4:תַּ֭רְדֵּמָה 5:עַל־ 6:אֲנָשִׁ֑ים 7:בִּ֝תְנוּמ֗וֹת 8:עֲלֵ֣י 9:מִשְׁכָּֽב׃
+EN: In a#0 dream, in#0 a#1 vision in#1 the night, when deep sleep falls upon men as they slumber on their beds,
+g 0 = In a dream
+g 1 = in#0 a vision
+g 2 = in#1 the night
+g 3 = falls
+g 4 = when deep sleep
+g 5 = upon
+g 6 = men
+g 7 = as they slumber
+g 8 = on
+g 9 = their beds
+
+@ 33:16
+HE: אָ֣ז יִ֭גְלֶה אֹ֣זֶן אֲנָשִׁ֑ים וּבְמֹ֖סָרָ֣ם יַחְתֹּֽם׃
+TOK: 0:אָ֣ז 1:יִ֭גְלֶה 2:אֹ֣זֶן 3:אֲנָשִׁ֑ים 4:וּבְמֹ֖סָרָ֣ם 5:יַחְתֹּֽם׃
+EN: He opens their ears and terrifies them with warnings
+g 1 = He opens
+g 4 = with warnings
+g 2 = ears
+g 3 = their
+s 0 = English leaves the time transition implicit in the dream description.
+s 5 = The Hebrew sealing verb is the registered variant gap at job-33-16.
+t and terrifies them = BSB follows the Septuagint at registered variant job-33-16.
+
+@ 33:17
+HE: לְ֭הָסִיר אָדָ֣ם מַעֲשֶׂ֑ה וְגֵוָ֖ה מִגֶּ֣בֶר יְכַסֶּֽה׃
+TOK: 0:לְ֭הָסִיר 1:אָדָ֣ם 2:מַעֲשֶׂ֑ה 3:וְגֵוָ֖ה 4:מִגֶּ֣בֶר 5:יְכַסֶּֽה׃
+EN: to turn a man from#0 wrongdoing and keep him from#1 pride,
+g 0 = to turn
+g 1 = a man
+g 2 = from#0 wrongdoing
+g 3 = pride
+g 4 = from#1
+g 5 = and keep him
+
+@ 33:18
+HE: יַחְשֹׂ֣ךְ נַ֭פְשׁוֹ מִנִּי־שָׁ֑חַת וְ֝חַיָּת֗וֹ מֵעֲבֹ֥ר בַּשָּֽׁלַח׃
+TOK: 0:יַחְשֹׂ֣ךְ 1:נַ֭פְשׁוֹ 2:מִנִּי־ 3:שָׁ֑חַת 4:וְ֝חַיָּת֗וֹ 5:מֵעֲבֹ֥ר 6:בַּשָּֽׁלַח׃
+EN: to preserve his#0 soul from#0 the#0 Pit and his#1 life from#1 perishing by the#1 sword.
+g 0 = to preserve
+g 1 = his#0 soul
+g 2 = from#0
+g 3 = the#0 Pit
+g 4 = and his life
+g 5 = from#1 perishing
+g 6 = by the sword
+
+@ 33:19
+HE: וְהוּכַ֣ח בְּ֭מַכְאוֹב עַל־מִשְׁכָּב֑וֹ וריב עֲצָמָ֣יו אֵתָֽן׃
+TOK: 0:וְהוּכַ֣ח 1:בְּ֭מַכְאוֹב 2:עַל־ 3:מִשְׁכָּב֑וֹ 4:וריב 5:עֲצָמָ֣יו 6:אֵתָֽן׃
+EN: A man is also chastened on his#0 bed with pain and constant distress in his#1 bones,
+g 1 = with pain
+g 2 = on
+g 3 = his#0 bed
+g 4 = and + distress
+g 5 = in his bones
+g 6 = constant
+g 0 = is also chastened
+t A man = English names the generic subject of the passive verb.
+
+@ 33:20
+HE: וְזִֽהֲמַ֣תּוּ חַיָּת֣וֹ לָ֑חֶם וְ֝נַפְשׁ֗וֹ מַאֲכַ֥ל תַּאֲוָֽה׃
+TOK: 0:וְזִֽהֲמַ֣תּוּ 1:חַיָּת֣וֹ 2:לָ֑חֶם 3:וְ֝נַפְשׁ֗וֹ 4:מַאֲכַ֥ל 5:תַּאֲוָֽה׃
+EN: so that he detests his#0 bread, and his#1 soul loathes his#2 favorite food.
+g 0 = so that + detests
+g 1 = he
+g 3 = and his soul
+g 4 = food
+g 5 = his#2 favorite
+g 2 = bread
+t his#0 = English identifies the contextual possessor of the food.
+t loathes = English repeats the first verb for the second subject and object.
+
+@ 33:21
+HE: יִ֣כֶל בְּשָׂר֣וֹ מֵרֹ֑אִי ושפי עַ֝צְמוֹתָ֗יו לֹ֣א רֻאּֽוּ׃
+TOK: 0:יִ֣כֶל 1:בְּשָׂר֣וֹ 2:מֵרֹ֑אִי 3:ושפי 4:עַ֝צְמוֹתָ֗יו 5:לֹ֣א 6:רֻאּֽוּ׃
+EN: His flesh wastes away from sight, and his hidden bones protrude.
+g 0 = wastes away
+g 1 = His flesh
+g 2 = from sight
+g 4 = his + bones
+g 3 = and + protrude
+g 5 6 = hidden
+
+@ 33:22
+HE: וַתִּקְרַ֣ב לַשַּׁ֣חַת נַפְשׁ֑וֹ וְ֝חַיָּת֗וֹ לַֽמְמִתִֽים׃
+TOK: 0:וַתִּקְרַ֣ב 1:לַשַּׁ֣חַת 2:נַפְשׁ֑וֹ 3:וְ֝חַיָּת֗וֹ 4:לַֽמְמִתִֽים׃
+EN: He draws near to#0 the#0 Pit, and his life to#1 the#1 messengers of death.
+g 0 = draws near
+g 1 = to#0 the Pit
+g 2 = He
+g 3 = and his life
+g 4 = to#1 the messengers of death
+
+@ 33:23
+HE: אִם־יֵ֤שׁ עָלָ֨יו׀ מַלְאָ֗ךְ מֵלִ֗יץ אֶחָ֥ד מִנִּי־אָ֑לֶף לְהַגִּ֖יד לְאָדָ֣ם יָשְׁרֽוֹ׃
+TOK: 0:אִם־ 1:יֵ֤שׁ 2:עָלָ֨יו׀ 3:מַלְאָ֗ךְ 4:מֵלִ֗יץ 5:אֶחָ֥ד 6:מִנִּי־ 7:אָ֑לֶף 8:לְהַגִּ֖יד 9:לְאָדָ֣ם 10:יָשְׁרֽוֹ׃
+EN: Yet if there is#0 a#0 messenger on his side, one mediator in a#1 thousand, to tell a#2 man what is#1 right for him,
+g 0 = Yet if
+g 1 = there is
+g 2 = on his side
+g 3 = a#0 messenger
+g 4 = mediator
+g 5 = one
+g 6 = in
+g 7 = a#1 thousand
+g 8 = to tell
+g 9 = a#2 man
+g 10 = what + right for him
+t is#1 = English supplies the copula before the assessment.
+
+@ 33:24
+HE: וַיְחֻנֶּ֗נּוּ וַיֹּ֗אמֶר פְּ֭דָעֵהוּ מֵרֶ֥דֶת שָׁ֗חַת מָצָ֥אתִי כֹֽפֶר׃
+TOK: 0:וַיְחֻנֶּ֗נּוּ 1:וַיֹּ֗אמֶר 2:פְּ֭דָעֵהוּ 3:מֵרֶ֥דֶת 4:שָׁ֗חַת 5:מָצָ֥אתִי 6:כֹֽפֶר׃
+EN: to#0 be gracious to#1 him#0 and say, ‘Spare him#1 from going down to#2 the Pit; I have found his ransom,’
+g 2 = Spare him
+g 3 = from going down
+g 4 = to#2 the Pit
+g 5 = I have found
+g 0 = to#0 be gracious to him
+g 1 = and say
+g 6 = ransom
+t his = English specifies whose ransom was found.
+
+@ 33:25
+HE: רֻֽטֲפַ֣שׁ בְּשָׂר֣וֹ מִנֹּ֑עַר יָ֝שׁ֗וּב לִימֵ֥י עֲלוּמָֽיו׃
+TOK: 0:רֻֽטֲפַ֣שׁ 1:בְּשָׂר֣וֹ 2:מִנֹּ֑עַר 3:יָ֝שׁ֗וּב 4:לִימֵ֥י 5:עֲלוּמָֽיו׃
+EN: then his#0 flesh is refreshed like a child’s; he returns to the days of his#1 youth.
+g 2 = like a child’s
+g 3 = he returns
+g 4 = to the days
+g 5 = of his youth
+g 0 = then + is refreshed
+g 1 = his#0 flesh
+
+@ 33:26
+HE: יֶעְתַּ֤ר אֶל־אֱל֨וֹהַּ׀ וַיִּרְצֵ֗הוּ וַיַּ֣רְא פָּ֭נָיו בִּתְרוּעָ֑ה וַיָּ֥שֶׁב לֶ֝אֱנ֗וֹשׁ צִדְקָתֽוֹ׃
+TOK: 0:יֶעְתַּ֤ר 1:אֶל־ 2:אֱל֨וֹהַּ׀ 3:וַיִּרְצֵ֗הוּ 4:וַיַּ֣רְא 5:פָּ֭נָיו 6:בִּתְרוּעָ֑ה 7:וַיָּ֥שֶׁב 8:לֶ֝אֱנ֗וֹשׁ 9:צִדְקָתֽוֹ׃
+EN: He prays to#0 God#0 and#0 finds favor; he sees God’s face and#1 shouts for joy, and#2 God#1 restores His righteousness to#1 that man.
+g 0 = He prays
+g 1 = to#0
+g 2 = God#0
+g 3 = and#0 finds favor
+g 4 = he sees
+g 6 = and#1 shouts for joy
+g 8 = to#1 that man
+g 9 = His righteousness
+g 5 = face
+g 7 = and#2 + restores
+t God’s = English names the possessor indicated by the suffix.
+t God#1 = English names the subject of the restoration.
+
+@ 33:27
+HE: יָשֹׁ֤ר׀ עַל־אֲנָשִׁ֗ים וַיֹּ֗אמֶר חָ֭טָאתִי וְיָשָׁ֥ר הֶעֱוֵ֗יתִי וְלֹא־שָׁ֥וָה לִֽי׃
+TOK: 0:יָשֹׁ֤ר׀ 1:עַל־ 2:אֲנָשִׁ֗ים 3:וַיֹּ֗אמֶר 4:חָ֭טָאתִי 5:וְיָשָׁ֥ר 6:הֶעֱוֵ֗יתִי 7:וְלֹא־ 8:שָׁ֥וָה 9:לִֽי׃
+EN: Then he sings before men with these words: ‘I#0 have sinned and perverted what#0 was right; yet I#1 did not get what#1 I#2 deserved.
+g 0 = Then he sings
+g 1 = before
+g 2 = men
+g 3 = with these words
+g 4 = I#0 have sinned
+g 5 = what#0 + right
+g 6 = and perverted
+g 7 = yet I did not
+g 8 = get what + deserved
+g 9 = I#2
+t was = English supplies the copula in the phrase describing rightness.
+
+@ 33:28
+HE: פָּדָ֣ה נפשי מֵעֲבֹ֣ר בַּשָּׁ֑חַת וחיתי בָּא֥וֹר תִּרְאֶֽה׃
+TOK: 0:פָּדָ֣ה 1:נפשי 2:מֵעֲבֹ֣ר 3:בַּשָּׁ֑חַת 4:וחיתי 5:בָּא֥וֹר 6:תִּרְאֶֽה׃
+EN: He redeemed my soul from going down to#0 the#0 Pit, and I will live to#1 see the#1 light.’
+g 0 = He redeemed
+g 1 = my soul
+g 2 = from going down
+g 3 = to#0 the Pit
+g 4 = and I will live
+g 5 = the#1 light
+g 6 = to#1 see
+
+@ 33:29
+HE: הֶן־כָּל־אֵ֭לֶּה יִפְעַל־אֵ֑ל פַּעֲמַ֖יִם שָׁל֣וֹשׁ עִם־גָּֽבֶר׃
+TOK: 0:הֶן־ 1:כָּל־ 2:אֵ֭לֶּה 3:יִפְעַל־ 4:אֵ֑ל 5:פַּעֲמַ֖יִם 6:שָׁל֣וֹשׁ 7:עִם־ 8:גָּֽבֶר׃
+EN: Behold, all these things God does to a man, two or even three times,
+g 0 = Behold
+g 1 = all
+g 2 = these things
+g 3 = does
+g 4 = God
+g 7 = to
+g 8 = a man
+g 5 = two + times
+g 6 = three
+t or even = English supplies the connector joining the numerals.
+
+@ 33:30
+HE: לְהָשִׁ֣יב נַ֭פְשׁוֹ מִנִּי־שָׁ֑חַת לֵ֝א֗וֹר בְּא֣וֹר הַֽחַיִּים׃
+TOK: 0:לְהָשִׁ֣יב 1:נַ֭פְשׁוֹ 2:מִנִּי־ 3:שָׁ֑חַת 4:לֵ֝א֗וֹר 5:בְּא֣וֹר 6:הַֽחַיִּים׃
+EN: to bring back his soul from the#0 Pit, that he may be enlightened with the#1 light of life.
+g 0 = to bring back
+g 1 = his soul
+g 2 = from
+g 3 = the#0 Pit
+g 4 = that he may be enlightened
+g 5 = with the light
+g 6 = of life
+
+@ 33:31
+HE: הַקְשֵׁ֖ב אִיּ֥וֹב שְֽׁמַֽע־לִ֑י הַ֝חֲרֵ֗שׁ וְאָנֹכִ֥י אֲדַבֵּֽר׃
+TOK: 0:הַקְשֵׁ֖ב 1:אִיּ֥וֹב 2:שְֽׁמַֽע־ 3:לִ֑י 4:הַ֝חֲרֵ֗שׁ 5:וְאָנֹכִ֥י 6:אֲדַבֵּֽר׃
+EN: Pay attention, Job, and#0 listen to me; be silent, and#1 I will speak.
+g 0 = Pay attention
+g 1 = Job
+g 2 = and#0 listen
+g 3 = to me
+g 4 = be silent
+g 5 = and#1 I
+g 6 = will speak
+
+@ 33:32
+HE: אִם־יֵשׁ־מִלִּ֥ין הֲשִׁיבֵ֑נִי דַּ֝בֵּ֗ר כִּֽי־חָפַ֥צְתִּי צַדְּקֶֽךָּ׃
+TOK: 0:אִם־ 1:יֵשׁ־ 2:מִלִּ֥ין 3:הֲשִׁיבֵ֑נִי 4:דַּ֝בֵּ֗ר 5:כִּֽי־ 6:חָפַ֥צְתִּי 7:צַדְּקֶֽךָּ׃
+EN: But if you#0 have something to#0 say, answer me; speak up, for I would like to#1 vindicate you#1.
+g 0 = But if
+g 1 = you#0 have
+g 2 = something to say
+g 3 = answer me
+g 4 = speak up
+g 5 = for
+g 6 = I would like
+g 7 = to#1 vindicate you
+
+@ 33:33
+HE: אִם־אַ֭יִן אַתָּ֥ה שְֽׁמַֽע־לִ֑י הַ֝חֲרֵ֗שׁ וַאֲאַלֶּפְךָ֥ חָכְמָֽה׃
+TOK: 0:אִם־ 1:אַ֭יִן 2:אַתָּ֥ה 3:שְֽׁמַֽע־ 4:לִ֑י 5:הַ֝חֲרֵ֗שׁ 6:וַאֲאַלֶּפְךָ֥ 7:חָכְמָֽה׃
+EN: But if not, then listen to me; be quiet, and I will teach you wisdom.”
+g 0 = But if
+g 1 = not
+g 3 = then listen
+g 4 = to me
+g 5 = be quiet
+g 6 = and I will teach you
+g 7 = wisdom
+s 2 = English gives the addressee through the imperative and leaves the separate pronoun implicit.
