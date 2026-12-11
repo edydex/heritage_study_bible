@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT, Haggai complete through both review passes. 38 installed verses in 2 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
 - UKRK OT, Nahum complete through both review passes. 47 installed verses in 3 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
 
 - UKRK OT, Ruth complete through both review passes. 85 installed verses in 4 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
