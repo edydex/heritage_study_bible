@@ -1,0 +1,7 @@
+# Zechariah 14 · UKRK independent peer review
+
+Checked all 21 verses against the installed Hebrew and Ukrainian wording. Display and witness references agree. All 21 passed exact-source and gap validation.
+
+- 14:5 retains Hebrew's three fleeing verbs against Swete's blocking readings. The Ukrainian accompaniment switches to the third person at the recorded `zech-14-5c` locus and agrees with Swete μετʼ αὐτοῦ. 14:6 keeps the Hebrew light imagery, apart from the alternate cold and frost pair. The written congealing and read frost at the last word differ from the Ukrainian disappearance and have explicit gaps. [Swete, First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg046/tlg0527.tlg046.1st1K-grc1.xml)
+- 14:10 keeps the installed Hebrew Geba distinct from Ukrainian Gibeon. Pinned Swete also names Γάβε. 14:15 leaves the explicitly Ukrainian striking verb separate from the Hebrew copula.
+- 14:18 preserves the gaps for the added rain and its copula and for the added affected party in the second clause. 14:20 retains the exact Hebrew bell and Ukrainian bridle distinction. At 14:21 “merchant” uses an established contextual sense of the Hebrew word also used for a Canaanite. Pinned Swete prints the ethnic term. [Swete, First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg046/tlg0527.tlg046.1st1K-grc1.xml)
