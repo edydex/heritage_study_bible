@@ -1,0 +1,483 @@
+# Old Testament BSB review: Jeremiah 10
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 10:1
+HE: שִׁמְע֣וּ אֶת־הַדָּבָ֗ר אֲשֶׁ֨ר דִּבֶּ֧ר יְהוָ֛ה עֲלֵיכֶ֖ם בֵּ֥ית יִשְׂרָאֵֽל׃
+TOK: 0:שִׁמְע֣וּ 1:אֶת־ 2:הַדָּבָ֗ר 3:אֲשֶׁ֨ר 4:דִּבֶּ֧ר 5:יְהוָ֛ה 6:עֲלֵיכֶ֖ם 7:בֵּ֥ית 8:יִשְׂרָאֵֽל׃
+EN: Hear the#0 word that the#1 LORD speaks to you, O house of Israel.
+g 0 = Hear
+g 2 = the#0 word
+g 3 = that
+g 4 = speaks
+g 5 = the#1 LORD
+g 6 = to you
+g 8 = of Israel
+g 7 = house
+s 1 = unrendered direct-object marker
+t O = English vocative marker
+
+@ 10:2
+HE: כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה אֶל־דֶּ֤רֶךְ הַגּוֹיִם֙ אַל־תִּלְמָ֔דוּ וּמֵאֹת֥וֹת הַשָּׁמַ֖יִם אַל־תֵּחָ֑תּוּ כִּֽי־יֵחַ֥תּוּ הַגּוֹיִ֖ם מֵהֵֽמָּה׃
+TOK: 0:כֹּ֣ה׀ 1:אָמַ֣ר 2:יְהוָ֗ה 3:אֶל־ 4:דֶּ֤רֶךְ 5:הַגּוֹיִם֙ 6:אַל־ 7:תִּלְמָ֔דוּ 8:וּמֵאֹת֥וֹת 9:הַשָּׁמַ֖יִם 10:אַל־ 11:תֵּחָ֑תּוּ 12:כִּֽי־ 13:יֵחַ֥תּוּ 14:הַגּוֹיִ֖ם 15:מֵהֵֽמָּה׃
+EN: This is what the#0 LORD says:  “Do not learn the#1 ways of the#2 nations#0 or be terrified#0 by#0 the#3 signs in the#4 heavens, though the#5 nations#1 themselves are terrified#1 by#1 them.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 4 = the#1 ways
+g 5 = of the nations
+g 6 = Do not
+g 7 = learn
+g 8 = by#0 the signs
+g 9 = in the heavens
+g 12 = though
+g 13 = are terrified
+g 14 = the#5 nations
+g 15 = by#1 them
+g 10 = or
+g 11 = be terrified
+s 3 = the Hebrew preposition is implicit in the English object of learning
+t themselves = supplied emphasis
+
+@ 10:3
+HE: כִּֽי־חֻקּ֥וֹת הָֽעַמִּ֖ים הֶ֣בֶל ה֑וּא כִּֽי־עֵץ֙ מִיַּ֣עַר כְּרָת֔וֹ מַעֲשֵׂ֥ה יְדֵֽי־חָרָ֖שׁ בַּֽמַּעֲצָֽד׃
+TOK: 0:כִּֽי־ 1:חֻקּ֥וֹת 2:הָֽעַמִּ֖ים 3:הֶ֣בֶל 4:ה֑וּא 5:כִּֽי־ 6:עֵץ֙ 7:מִיַּ֣עַר 8:כְּרָת֔וֹ 9:מַעֲשֵׂ֥ה 10:יְדֵֽי־ 11:חָרָ֖שׁ 12:בַּֽמַּעֲצָֽד׃
+EN: For the#0 customs of#0 the#1 peoples are worthless; they cut down a#0 tree from the#2 forest; it is shaped with a#1 chisel by the#3 hands of#1 a#2 craftsman.
+g 0 = For
+g 1 = the#0 customs
+g 2 = of#0 the peoples
+g 6 = a#0 tree
+g 7 = from the forest
+g 8 = they cut down
+g 10 = by the hands
+g 11 = of#1 a craftsman
+g 12 = with a chisel
+g 3 = worthless
+g 4 = are
+s 5 = explanatory connector implicit in the English punctuation
+g 9 = shaped
+t it is = English supplies subject and passive auxiliary
+
+@ 10:4
+HE: בְּכֶ֥סֶף וּבְזָהָ֖ב יְיַפֵּ֑הוּ בְּמַסְמְר֧וֹת וּבְמַקָּב֛וֹת יְחַזְּק֖וּם וְל֥וֹא יָפִֽיק׃
+TOK: 0:בְּכֶ֥סֶף 1:וּבְזָהָ֖ב 2:יְיַפֵּ֑הוּ 3:בְּמַסְמְר֧וֹת 4:וּבְמַקָּב֛וֹת 5:יְחַזְּק֖וּם 6:וְל֥וֹא 7:יָפִֽיק׃
+EN: They adorn it#0 with#0 silver and#0 gold and#1 fasten it#1 with#1 hammer and#2 nails, so that it#2 will not totter.
+g 0 = with#0 silver
+g 1 = and#0 gold
+g 2 = They adorn it
+g 5 = and#1 fasten it
+g 3 = nails
+g 4 = with#1 hammer + and#2
+g 6 = so that + not
+g 7 = it#2 will + totter
+
+@ 10:5
+HE: כְּתֹ֨מֶר מִקְשָׁ֥ה הֵ֙מָּה֙ וְלֹ֣א יְדַבֵּ֔רוּ נָשׂ֥וֹא יִנָּשׂ֖וּא כִּ֣י לֹ֣א יִצְעָ֑דוּ אַל־תִּֽירְא֤וּ מֵהֶם֙ כִּי־לֹ֣א יָרֵ֔עוּ וְגַם־הֵיטֵ֖יב אֵ֥ין אוֹתָֽם׃
+TOK: 0:כְּתֹ֨מֶר 1:מִקְשָׁ֥ה 2:הֵ֙מָּה֙ 3:וְלֹ֣א 4:יְדַבֵּ֔רוּ 5:נָשׂ֥וֹא 6:יִנָּשׂ֖וּא 7:כִּ֣י 8:לֹ֣א 9:יִצְעָ֑דוּ 10:אַל־ 11:תִּֽירְא֤וּ 12:מֵהֶם֙ 13:כִּי־ 14:לֹ֣א 15:יָרֵ֔עוּ 16:וְגַם־ 17:הֵיטֵ֖יב 18:אֵ֥ין 19:אוֹתָֽם׃
+EN: Like scarecrows in a cucumber patch, their idols cannot#0 speak. They must be carried because they#0 cannot#1 walk. Do not fear them, for they#1 can#0 do#0 no harm, and neither can#1 they#2 do#1 any good.”
+g 0 = Like scarecrows
+g 1 = in a cucumber patch
+g 2 = their idols
+g 5 6 = They must be carried
+g 7 = because
+g 10 = Do not
+g 11 = fear
+g 12 = them
+g 13 = for
+g 16 = and
+g 17 = do#1 any good
+g 3 = cannot#0
+g 4 = speak
+g 8 = cannot#1
+g 9 = they#0 + walk
+g 14 = no
+g 15 = they#1 can do + harm
+g 18 = neither can
+g 19 = they#2
+
+@ 10:6
+HE: מֵאֵ֥ין כָּמ֖וֹךָ יְהוָ֑ה גָּד֥וֹל אַתָּ֛ה וְגָד֥וֹל שִׁמְךָ֖ בִּגְבוּרָֽה׃
+TOK: 0:מֵאֵ֥ין 1:כָּמ֖וֹךָ 2:יְהוָ֑ה 3:גָּד֥וֹל 4:אַתָּ֛ה 5:וְגָד֥וֹל 6:שִׁמְךָ֖ 7:בִּגְבוּרָֽה׃
+EN: There is#0 none like You#0, O LORD. You#1 are great, and Your name is#1 mighty in power.
+g 0 = There is none
+g 1 = like You
+g 3 = great
+g 4 = You#1
+g 5 = and + mighty
+g 6 = Your name
+g 7 = in power
+g 2 = LORD
+t O = English vocative marker
+t are = supplied copula
+t is#1 = supplied copula
+
+@ 10:7
+HE: מִ֣י לֹ֤א יִֽרָאֲךָ֙ מֶ֣לֶךְ הַגּוֹיִ֔ם כִּ֥י לְךָ֖ יָאָ֑תָה כִּ֣י בְכָל־חַכְמֵ֧י הַגּוֹיִ֛ם וּבְכָל־מַלְכוּתָ֖ם מֵאֵ֥ין כָּמֽוֹךָ׃
+TOK: 0:מִ֣י 1:לֹ֤א 2:יִֽרָאֲךָ֙ 3:מֶ֣לֶךְ 4:הַגּוֹיִ֔ם 5:כִּ֥י 6:לְךָ֖ 7:יָאָ֑תָה 8:כִּ֣י 9:בְכָל־ 10:חַכְמֵ֧י 11:הַגּוֹיִ֛ם 12:וּבְכָל־ 13:מַלְכוּתָ֖ם 14:מֵאֵ֥ין 15:כָּמֽוֹךָ׃
+EN: Who would not fear You#0, O King of#0 nations#0? This is#0 Your due. For among all#0 the#0 wise men of#1 the#1 nations#1, and in all#1 their kingdoms, there is#1 none like You#1.
+g 0 = Who
+g 4 = of#0 nations
+g 8 = For
+g 9 = among all
+g 11 = of#1 the nations
+g 12 = and in all
+g 13 = their kingdoms
+g 14 = there is none
+g 15 = like You
+g 1 = not
+g 2 = would + fear You
+g 3 = King
+g 6 = Your
+g 7 = due
+g 10 = the#0 wise men
+s 5 = explanatory connection implicit before the statement of what is due
+t This is = supplied subject and copula
+t O = English vocative marker
+
+@ 10:8
+HE: וּבְאַחַ֖ת יִבְעֲר֣וּ וְיִכְסָ֑לוּ מוּסַ֥ר הֲבָלִ֖ים עֵ֥ץ הֽוּא׃
+TOK: 0:וּבְאַחַ֖ת 1:יִבְעֲר֣וּ 2:וְיִכְסָ֑לוּ 3:מוּסַ֥ר 4:הֲבָלִ֖ים 5:עֵ֥ץ 6:הֽוּא׃
+EN: But they are altogether senseless and foolish, instructed by worthless idols made of wood!
+g 2 = and foolish
+g 3 = instructed
+g 4 = by worthless idols
+g 0 = But + altogether
+g 1 = they are + senseless
+g 5 = wood
+s 6 = nominal pronoun implicit in the English material phrase
+t made of = BSB supplies the material relationship
+
+@ 10:9
+HE: כֶּ֣סֶף מְרֻקָּ֞ע מִתַּרְשִׁ֣ישׁ יוּבָ֗א וְזָהָב֙ מֵֽאוּפָ֔ז מַעֲשֵׂ֥ה חָרָ֖שׁ וִידֵ֣י צוֹרֵ֑ף תְּכֵ֤לֶת וְאַרְגָּמָן֙ לְבוּשָׁ֔ם מַעֲשֵׂ֥ה חֲכָמִ֖ים כֻּלָּֽם׃
+TOK: 0:כֶּ֣סֶף 1:מְרֻקָּ֞ע 2:מִתַּרְשִׁ֣ישׁ 3:יוּבָ֗א 4:וְזָהָב֙ 5:מֵֽאוּפָ֔ז 6:מַעֲשֵׂ֥ה 7:חָרָ֖שׁ 8:וִידֵ֣י 9:צוֹרֵ֑ף 10:תְּכֵ֤לֶת 11:וְאַרְגָּמָן֙ 12:לְבוּשָׁ֔ם 13:מַעֲשֵׂ֥ה 14:חֲכָמִ֖ים 15:כֻּלָּֽם׃
+EN: Hammered silver is brought from#0 Tarshish, and#0 gold from#1 Uphaz— the#0 work of#0 a#0 craftsman from#2 the#1 hands of#1 a#1 goldsmith. Their clothes are blue and#1 purple, all fashioned by skilled workers.
+g 0 = silver
+g 1 = Hammered
+g 2 = from#0 Tarshish
+g 3 = is brought
+g 4 = and#0 gold
+g 5 = from#1 Uphaz
+g 6 = the#0 work
+g 7 = of#0 a craftsman
+g 8 = from#2 the hands
+g 9 = of#1 a goldsmith
+g 10 = blue
+g 11 = and#1 purple
+g 12 = Their clothes
+g 13 = fashioned
+g 14 = by skilled workers
+g 15 = all
+t are = supplied copula
+
+@ 10:10
+HE: וַֽיהוָ֤ה אֱלֹהִים֙ אֱמֶ֔ת הֽוּא־אֱלֹהִ֥ים חַיִּ֖ים וּמֶ֣לֶךְ עוֹלָ֑ם מִקִּצְפּוֹ֙ תִּרְעַ֣שׁ הָאָ֔רֶץ וְלֹֽא־יָכִ֥לוּ גוֹיִ֖ם זַעְמֽוֹ׃
+TOK: 0:וַֽיהוָ֤ה 1:אֱלֹהִים֙ 2:אֱמֶ֔ת 3:הֽוּא־ 4:אֱלֹהִ֥ים 5:חַיִּ֖ים 6:וּמֶ֣לֶךְ 7:עוֹלָ֑ם 8:מִקִּצְפּוֹ֙ 9:תִּרְעַ֣שׁ 10:הָאָ֔רֶץ 11:וְלֹֽא־ 12:יָכִ֥לוּ 13:גוֹיִ֖ם 14:זַעְמֽוֹ׃
+EN: But the#0 LORD is#0 the#1 true God#0; He is#1 the#2 living God#1 and#0 eternal King. The earth quakes at His#0 wrath, and#1 the#3 nations cannot endure His#1 indignation.
+g 0 = But the LORD
+g 3 = He
+g 4 = God#1
+g 5 = the#2 living
+g 6 = and#0 + King
+g 7 = eternal
+g 8 = at His wrath
+g 9 = quakes
+g 10 = The earth
+g 11 = and#1 + cannot
+g 12 = endure
+g 13 = the#3 nations
+g 14 = His#1 indignation
+g 1 = the#1 + God#0
+g 2 = true
+t is#0 = supplied copula
+t is#1 = supplied copula
+
+@ 10:11
+HE: כִּדְנָה֙ תֵּאמְר֣וּן לְה֔וֹם אֱלָ֣הַיָּ֔א דִּֽי־שְׁמַיָּ֥א וְאַרְקָ֖א לָ֣א עֲבַ֑דוּ יֵאבַ֧דוּ מֵֽאַרְעָ֛א וּמִן־תְּח֥וֹת שְׁמַיָּ֖א אֵֽלֶּה׃
+TOK: 0:כִּדְנָה֙ 1:תֵּאמְר֣וּן 2:לְה֔וֹם 3:אֱלָ֣הַיָּ֔א 4:דִּֽי־ 5:שְׁמַיָּ֥א 6:וְאַרְקָ֖א 7:לָ֣א 8:עֲבַ֑דוּ 9:יֵאבַ֧דוּ 10:מֵֽאַרְעָ֛א 11:וּמִן־ 12:תְּח֥וֹת 13:שְׁמַיָּ֖א 14:אֵֽלֶּה׃
+EN: Thus you are to tell them: “These gods, who have made neither the#0 heavens#0 nor the#1 earth#0, will perish from#0 this earth#1 and from#1 under these heavens#1.”
+g 0 = Thus
+g 1 = you are to tell
+g 2 = them
+g 3 = gods
+g 4 = who
+g 5 = the#0 heavens
+g 7 = neither
+g 8 = have made
+g 9 = will perish
+g 11 = and from
+g 12 = under
+g 13 = heavens#1
+g 14 = these
+g 6 = nor + the#1 earth
+g 10 = from#0 + earth#1
+t These = supplied demonstrative
+t this = supplied demonstrative
+
+@ 10:12
+HE: עֹשֵׂ֥ה אֶ֙רֶץ֙ בְּכֹח֔וֹ מֵכִ֥ין תֵּבֵ֖ל בְּחָכְמָת֑וֹ וּבִתְבוּנָת֖וֹ נָטָ֥ה שָׁמָֽיִם׃
+TOK: 0:עֹשֵׂ֥ה 1:אֶ֙רֶץ֙ 2:בְּכֹח֔וֹ 3:מֵכִ֥ין 4:תֵּבֵ֖ל 5:בְּחָכְמָת֑וֹ 6:וּבִתְבוּנָת֖וֹ 7:נָטָ֥ה 8:שָׁמָֽיִם׃
+EN: The LORD made the#0 earth by#0 His#0 power; He established the#1 world by#1 His#1 wisdom and stretched out the#2 heavens by#2 His#2 understanding.
+g 0 = made
+g 1 = the#0 earth
+g 2 = by#0 His power
+g 3 = He established
+g 4 = the#1 world
+g 5 = by#1 His wisdom
+g 8 = the#2 heavens
+g 6 = and + by#2 His understanding
+g 7 = stretched out
+t The LORD = BSB names the maker
+
+@ 10:13
+HE: לְק֨וֹל תִּתּ֜וֹ הֲמ֥וֹן מַ֙יִם֙ בַּשָּׁמַ֔יִם וַיַּעֲלֶ֥ה נְשִׂאִ֖ים מִקְצֵ֣ה ארץ בְּרָקִ֤ים לַמָּטָר֙ עָשָׂ֔ה וַיּ֥וֹצֵא ר֖וּחַ מֵאֹצְרֹתָֽיו׃
+TOK: 0:לְק֨וֹל 1:תִּתּ֜וֹ 2:הֲמ֥וֹן 3:מַ֙יִם֙ 4:בַּשָּׁמַ֔יִם 5:וַיַּעֲלֶ֥ה 6:נְשִׂאִ֖ים 7:מִקְצֵ֣ה 8:ארץ 9:בְּרָקִ֤ים 10:לַמָּטָר֙ 11:עָשָׂ֔ה 12:וַיּ֥וֹצֵא 13:ר֖וּחַ 14:מֵאֹצְרֹתָֽיו׃
+EN: When He#0 thunders, the#0 waters in the#1 heavens roar; He#1 causes the#2 clouds to rise from#0 the#3 ends of the#4 earth. He#2 generates the#5 lightning with the#6 rain and brings forth the#7 wind from#1 His storehouses.
+g 2 = roar
+g 3 = the#0 waters
+g 4 = in the heavens
+g 7 = from#0 the ends
+g 8 = of the earth
+g 9 = the#5 lightning
+g 10 = with the rain
+g 11 = He#2 generates
+g 12 = and brings forth
+g 13 = the#7 wind
+g 14 = from#1 His storehouses
+g 0 1 = When He thunders
+g 5 = He#1 causes + to rise
+g 6 = the#2 clouds
+
+@ 10:14
+HE: נִבְעַ֤ר כָּל־אָדָם֙ מִדַּ֔עַת הֹבִ֥ישׁ כָּל־צוֹרֵ֖ף מִפָּ֑סֶל כִּ֛י שֶׁ֥קֶר נִסְכּ֖וֹ וְלֹא־ר֥וּחַ בָּֽם׃
+TOK: 0:נִבְעַ֤ר 1:כָּל־ 2:אָדָם֙ 3:מִדַּ֔עַת 4:הֹבִ֥ישׁ 5:כָּל־ 6:צוֹרֵ֖ף 7:מִפָּ֑סֶל 8:כִּ֛י 9:שֶׁ֥קֶר 10:נִסְכּ֖וֹ 11:וְלֹא־ 12:ר֥וּחַ 13:בָּֽם׃
+EN: Every man is#0 senseless and#0 devoid of knowledge; every goldsmith is#1 put to shame by his#0 idols. For his#1 molten images are a fraud, and#1 there is#2 no breath in them.
+g 0 = is#0 senseless
+g 1 = Every
+g 2 = man
+g 3 = and#0 devoid of knowledge
+g 4 = is#1 put to shame
+g 5 = every
+g 6 = goldsmith
+g 8 = For
+g 9 = a fraud
+g 10 = his#1 molten images
+g 12 = breath
+g 13 = in them
+g 7 = by + idols
+g 11 = and#1 there is no
+t his#0 = inferred possessor of idols
+t are = supplied copula
+
+@ 10:15
+HE: הֶ֣בֶל הֵ֔מָּה מַעֲשֵׂ֖ה תַּעְתֻּעִ֑ים בְּעֵ֥ת פְּקֻדָּתָ֖ם יֹאבֵֽדוּ׃
+TOK: 0:הֶ֣בֶל 1:הֵ֔מָּה 2:מַעֲשֵׂ֖ה 3:תַּעְתֻּעִ֑ים 4:בְּעֵ֥ת 5:פְּקֻדָּתָ֖ם 6:יֹאבֵֽדוּ׃
+EN: They are worthless, a work to be mocked. In the time of their punishment they will perish.
+g 0 = worthless
+g 1 = They
+g 2 = a work
+g 3 = to be mocked
+g 4 = In the time
+g 5 = of their punishment
+g 6 = they will perish
+t are = supplied copula
+
+@ 10:16
+HE: לֹֽא־כְאֵ֜לֶּה חֵ֣לֶק יַעֲקֹ֗ב כִּֽי־יוֹצֵ֤ר הַכֹּל֙ ה֔וּא וְיִ֨שְׂרָאֵ֔ל שֵׁ֖בֶט נַֽחֲלָת֑וֹ יְהוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃
+TOK: 0:לֹֽא־ 1:כְאֵ֜לֶּה 2:חֵ֣לֶק 3:יַעֲקֹ֗ב 4:כִּֽי־ 5:יוֹצֵ֤ר 6:הַכֹּל֙ 7:ה֔וּא 8:וְיִ֨שְׂרָאֵ֔ל 9:שֵׁ֖בֶט 10:נַֽחֲלָת֑וֹ 11:יְהוָ֥ה 12:צְבָא֖וֹת 13:שְׁמֽוֹ׃
+EN: The Portion of#0 Jacob is#0 not like these, for He is#1 the#0 Maker of#1 all things, and Israel is#2 the#1 tribe of#2 His#0 inheritance— the#2 LORD of#3 Hosts is#3 His#1 name.
+g 1 = like these
+g 2 = The Portion
+g 3 = of#0 Jacob
+g 4 = for
+g 6 = of#1 all things
+g 7 = He
+g 8 = and Israel
+g 9 = the#1 tribe
+g 10 = of#2 His inheritance
+g 11 = the#2 LORD
+g 12 = of#3 Hosts
+g 13 = His#1 name
+g 0 = not
+g 5 = the#0 Maker
+t is#0 = supplied copula
+t is#1 = supplied copula
+t is#2 = supplied copula
+t is#3 = supplied copula
+
+@ 10:17
+HE: אִסְפִּ֥י מֵאֶ֖רֶץ כִּנְעָתֵ֑ךְ ישבתי בַּמָּצֽוֹר׃
+TOK: 0:אִסְפִּ֥י 1:מֵאֶ֖רֶץ 2:כִּנְעָתֵ֑ךְ 3:ישבתי 4:בַּמָּצֽוֹר׃
+EN: Gather up your belongings from this land, you who live under siege.
+g 0 = Gather up
+g 2 = your belongings
+g 3 = you who live
+g 4 = under siege
+g 1 = from + land
+t this = English supplies a demonstrative before land
+
+@ 10:18
+HE: כִּֽי־כֹה֙ אָמַ֣ר יְהוָ֔ה הִנְנִ֥י קוֹלֵ֛עַ אֶת־יוֹשְׁבֵ֥י הָאָ֖רֶץ בַּפַּ֣עַם הַזֹּ֑את וַהֲצֵר֥וֹתִי לָהֶ֖ם לְמַ֥עַן יִמְצָֽאוּ׃
+TOK: 0:כִּֽי־ 1:כֹה֙ 2:אָמַ֣ר 3:יְהוָ֔ה 4:הִנְנִ֥י 5:קוֹלֵ֛עַ 6:אֶת־ 7:יוֹשְׁבֵ֥י 8:הָאָ֖רֶץ 9:בַּפַּ֣עַם 10:הַזֹּ֑את 11:וַהֲצֵר֥וֹתִי 12:לָהֶ֖ם 13:לְמַ֥עַן 14:יִמְצָֽאוּ׃
+EN: For this#0 is what the#0 LORD says:  “Behold, at this#1 time I will sling out the#1 inhabitants of the#2 land and bring distress upon them so that they may be captured.”
+g 0 = For
+g 1 = this#0 is what
+g 2 = says
+g 3 = the#0 LORD
+g 7 = the#1 inhabitants
+g 8 = of the land
+g 9 = at + time
+g 10 = this#1
+g 11 = and bring distress
+g 12 = upon them
+g 4 = Behold + I
+g 5 = will sling out
+g 13 = so that
+g 14 = they may be captured
+s 6 = unrendered direct-object marker
+
+@ 10:19
+HE: א֥וֹי לִי֙ עַל־שִׁבְרִ֔י נַחְלָ֖ה מַכָּתִ֑י וַאֲנִ֣י אָמַ֔רְתִּי אַ֛ךְ זֶ֥ה חֳלִ֖י וְאֶשָּׂאֶֽנּוּ׃
+TOK: 0:א֥וֹי 1:לִי֙ 2:עַל־ 3:שִׁבְרִ֔י 4:נַחְלָ֖ה 5:מַכָּתִ֑י 6:וַאֲנִ֣י 7:אָמַ֔רְתִּי 8:אַ֛ךְ 9:זֶ֥ה 10:חֳלִ֖י 11:וְאֶשָּׂאֶֽנּוּ׃
+EN: Woe to me because of my#0 brokenness; my#1 wound is#0 grievous! But I#0 said, “This is#1 truly my#2 sickness, and I#1 must bear it.”
+g 0 = Woe
+g 1 = to me
+g 2 = because of
+g 3 = my#0 brokenness
+g 5 = my#1 wound
+g 6 = But I
+g 7 = said
+g 9 = This
+g 11 = and I must bear it
+g 4 = grievous
+g 8 = truly
+g 10 = my#2 sickness
+t is#0 = supplied copula
+t is#1 = supplied copula
+
+@ 10:20
+HE: אָהֳלִ֣י שֻׁדָּ֔ד וְכָל־מֵיתָרַ֖י נִתָּ֑קוּ בָּנַ֤י יְצָאֻ֙נִי֙ וְאֵינָ֔ם אֵין־נֹטֶ֥ה עוֹד֙ אָהֳלִ֔י וּמֵקִ֖ים יְרִיעוֹתָֽי׃
+TOK: 0:אָהֳלִ֣י 1:שֻׁדָּ֔ד 2:וְכָל־ 3:מֵיתָרַ֖י 4:נִתָּ֑קוּ 5:בָּנַ֤י 6:יְצָאֻ֙נִי֙ 7:וְאֵינָ֔ם 8:אֵין־ 9:נֹטֶ֥ה 10:עוֹד֙ 11:אָהֳלִ֔י 12:וּמֵקִ֖ים 13:יְרִיעוֹתָֽי׃
+EN: My#0 tent#0 is destroyed, and#0 all its ropes are#0 snapped. My#1 sons have#0 departed from me and#1 are#1 no#0 more. I have#1 no#1 one left to pitch my#0 tent#1 or set up my#1 curtains.
+g 0 = My#0 tent
+g 1 = is destroyed
+g 2 = and#0 all
+g 3 = its ropes
+g 4 = are#0 snapped
+g 5 = My#1 sons
+g 6 = have#0 departed from me
+g 7 = and#1 are no more
+g 8 = I have no one
+g 9 = to pitch
+g 10 = left
+g 11 = my#0 tent
+g 12 = or set up
+g 13 = my#1 curtains
+
+@ 10:21
+HE: כִּ֤י נִבְעֲרוּ֙ הָֽרֹעִ֔ים וְאֶת־יְהוָ֖ה לֹ֣א דָרָ֑שׁוּ עַל־כֵּן֙ לֹ֣א הִשְׂכִּ֔ילוּ וְכָל־מַרְעִיתָ֖ם נָפֽוֹצָה׃
+TOK: 0:כִּ֤י 1:נִבְעֲרוּ֙ 2:הָֽרֹעִ֔ים 3:וְאֶת־ 4:יְהוָ֖ה 5:לֹ֣א 6:דָרָ֑שׁוּ 7:עַל־ 8:כֵּן֙ 9:לֹ֣א 10:הִשְׂכִּ֔ילוּ 11:וְכָל־ 12:מַרְעִיתָ֖ם 13:נָפֽוֹצָה׃
+EN: For the#0 shepherds have#0 become senseless; they#0 do not#0 seek the#1 LORD. Therefore they#1 have#1 not#1 prospered, and all their flock is scattered.
+g 0 = For
+g 1 = have#0 become senseless
+g 2 = the#0 shepherds
+g 4 = the#1 LORD
+g 13 = is scattered
+g 5 = not#0
+g 6 = they#0 do + seek
+g 7 8 = Therefore
+g 9 = not#1
+g 10 = they#1 have + prospered
+g 11 = and all
+g 12 = their flock
+s 3 = unrendered direct-object marker
+
+@ 10:22
+HE: ק֤וֹל שְׁמוּעָה֙ הִנֵּ֣ה בָאָ֔ה וְרַ֥עַשׁ גָּד֖וֹל מֵאֶ֣רֶץ צָפ֑וֹן לָשׂ֞וּם אֶת־עָרֵ֧י יְהוּדָ֛ה שְׁמָמָ֖ה מְע֥וֹן תַּנִּֽים׃
+TOK: 0:ק֤וֹל 1:שְׁמוּעָה֙ 2:הִנֵּ֣ה 3:בָאָ֔ה 4:וְרַ֥עַשׁ 5:גָּד֖וֹל 6:מֵאֶ֣רֶץ 7:צָפ֑וֹן 8:לָשׂ֞וּם 9:אֶת־ 10:עָרֵ֧י 11:יְהוּדָ֛ה 12:שְׁמָמָ֖ה 13:מְע֥וֹן 14:תַּנִּֽים׃
+EN: Listen! The#0 sound of#0 a#0 report is coming— a#1 great commotion from the#0 land to the#1 north. The#1 cities of#1 Judah will be made a#2 desolation, a#3 haunt for jackals.
+g 0 = The#0 sound
+g 1 = of#0 a report
+g 2 = Listen
+g 3 = is coming
+g 4 = commotion
+g 5 = a#1 great
+g 6 = from the land
+g 7 = to the north
+g 10 = The#1 cities
+g 11 = of#1 Judah
+g 12 = a#2 desolation
+g 13 = a#3 haunt
+g 14 = for jackals
+g 8 = will be made
+s 9 = unrendered direct-object marker
+
+@ 10:23
+HE: יָדַ֣עְתִּי יְהוָ֔ה כִּ֛י לֹ֥א לָאָדָ֖ם דַּרְכּ֑וֹ לֹֽא־לְאִ֣ישׁ הֹלֵ֔ךְ וְהָכִ֖ין אֶֽת־צַעֲדֽוֹ׃
+TOK: 0:יָדַ֣עְתִּי 1:יְהוָ֔ה 2:כִּ֛י 3:לֹ֥א 4:לָאָדָ֖ם 5:דַּרְכּ֑וֹ 6:לֹֽא־ 7:לְאִ֣ישׁ 8:הֹלֵ֔ךְ 9:וְהָכִ֖ין 10:אֶֽת־ 11:צַעֲדֽוֹ׃
+EN: I know, O LORD, that a man’s way is not his#0 own#0; no one who walks directs his#1 own#1 steps.
+g 0 = I know
+g 2 = that
+g 5 = way
+g 6 = no
+g 7 = one
+g 8 = who walks
+g 9 = directs
+g 1 = LORD
+g 3 = not
+g 4 = a man’s + his#0 own
+g 11 = his#1 + steps
+s 10 = unrendered direct-object marker
+t O = English vocative marker
+t is = supplied copula
+t own#1 = supplied emphasis
+
+@ 10:24
+HE: יַסְּרֵ֥נִי יְהוָ֖ה אַךְ־בְּמִשְׁפָּ֑ט אַל־בְּאַפְּךָ֖ פֶּן־תַּמְעִטֵֽנִי׃
+TOK: 0:יַסְּרֵ֥נִי 1:יְהוָ֖ה 2:אַךְ־ 3:בְּמִשְׁפָּ֑ט 4:אַל־ 5:בְּאַפְּךָ֖ 6:פֶּן־ 7:תַּמְעִטֵֽנִי׃
+EN: Correct me#0, O LORD, but only with justice— not in Your anger, or You will bring me#1 to nothing.
+g 0 = Correct me
+g 2 = but only
+g 3 = with justice
+g 4 = not
+g 5 = in Your anger
+g 6 = or
+g 7 = You will bring me to nothing
+g 1 = LORD
+t O = English vocative marker
+
+@ 10:25
+HE: שְׁפֹ֣ךְ חֲמָתְךָ֗ עַל־הַגּוֹיִם֙ אֲשֶׁ֣ר לֹֽא־יְדָע֔וּךָ וְעַל֙ מִשְׁפָּח֔וֹת אֲשֶׁ֥ר בְּשִׁמְךָ֖ לֹ֣א קָרָ֑אוּ כִּֽי־אָכְל֣וּ אֶֽת־יַעֲקֹ֗ב וַאֲכָלֻ֙הוּ֙ וַיְכַלֻּ֔הוּ וְאֶת־נָוֵ֖הוּ הֵשַֽׁמּוּ׃
+TOK: 0:שְׁפֹ֣ךְ 1:חֲמָתְךָ֗ 2:עַל־ 3:הַגּוֹיִם֙ 4:אֲשֶׁ֣ר 5:לֹֽא־ 6:יְדָע֔וּךָ 7:וְעַל֙ 8:מִשְׁפָּח֔וֹת 9:אֲשֶׁ֥ר 10:בְּשִׁמְךָ֖ 11:לֹ֣א 12:קָרָ֑אוּ 13:כִּֽי־ 14:אָכְל֣וּ 15:אֶֽת־ 16:יַעֲקֹ֗ב 17:וַאֲכָלֻ֙הוּ֙ 18:וַיְכַלֻּ֔הוּ 19:וְאֶת־ 20:נָוֵ֖הוּ 21:הֵשַֽׁמּוּ׃
+EN: Pour out Your#0 wrath on#0 the#0 nations that#0 do#0 not#0 acknowledge You, and#0 on#1 the#1 families that#1 do#1 not#1 call on#2 Your#1 name. For they#0 have#0 devoured Jacob; they#1 have#1 consumed him#0 and#1 finished him#1 off; they#2 have#2 devastated his homeland.
+g 0 = Pour out
+g 1 = Your#0 wrath
+g 2 = on#0
+g 3 = the#0 nations
+g 4 = that#0
+g 7 = and#0 on
+g 8 = the#1 families
+g 9 = that#1
+g 10 = on#2 Your name
+g 13 = For
+g 14 = they#0 have devoured
+g 16 = Jacob
+g 17 = they#1 have consumed him
+g 18 = and#1 finished him off
+g 20 = his homeland
+g 21 = they#2 have devastated
+g 5 = not#0
+g 6 = do#0 + acknowledge You
+g 11 = not#1
+g 12 = do#1 + call
+s 15 19 = unrendered direct-object markers

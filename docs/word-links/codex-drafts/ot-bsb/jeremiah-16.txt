@@ -1,0 +1,493 @@
+# Old Testament BSB review: Jeremiah 16
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 16:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to me, saying,
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 16:2
+HE: לֹֽא־תִקַּ֥ח לְךָ֖ אִשָּׁ֑ה וְלֹֽא־יִהְי֤וּ לְךָ֙ בָּנִ֣ים וּבָנ֔וֹת בַּמָּק֖וֹם הַזֶּֽה׃
+TOK: 0:לֹֽא־ 1:תִקַּ֥ח 2:לְךָ֖ 3:אִשָּׁ֑ה 4:וְלֹֽא־ 5:יִהְי֤וּ 6:לְךָ֙ 7:בָּנִ֣ים 8:וּבָנ֔וֹת 9:בַּמָּק֖וֹם 10:הַזֶּֽה׃
+EN: “You must not marry or#0 have sons or#1 daughters in this place.”
+g 4 = or#0
+g 7 = sons
+g 8 = or#1 daughters
+g 9 = in + place
+g 10 = this
+g 0 = must not
+g 1 3 = You + marry
+g 5 6 = have
+s 2 = for yourself is implicit in the command about taking a wife
+
+@ 16:3
+HE: כִּי־כֹ֣ה׀ אָמַ֣ר יְהוָ֗ה עַל־הַבָּנִים֙ וְעַל־הַבָּנ֔וֹת הַיִּלּוֹדִ֖ים בַּמָּק֣וֹם הַזֶּ֑ה וְעַֽל־אִמֹּתָ֞ם הַיֹּלְד֣וֹת אוֹתָ֗ם וְעַל־אֲבוֹתָ֛ם הַמּוֹלִדִ֥ים אוֹתָ֖ם בָּאָ֥רֶץ הַזֹּֽאת׃
+TOK: 0:כִּי־ 1:כֹ֣ה׀ 2:אָמַ֣ר 3:יְהוָ֗ה 4:עַל־ 5:הַבָּנִים֙ 6:וְעַל־ 7:הַבָּנ֔וֹת 8:הַיִּלּוֹדִ֖ים 9:בַּמָּק֣וֹם 10:הַזֶּ֑ה 11:וְעַֽל־ 12:אִמֹּתָ֞ם 13:הַיֹּלְד֣וֹת 14:אוֹתָ֗ם 15:וְעַל־ 16:אֲבוֹתָ֛ם 17:הַמּוֹלִדִ֥ים 18:אוֹתָ֖ם 19:בָּאָ֥רֶץ 20:הַזֹּֽאת׃
+EN: For this#0 is what the#0 LORD says concerning the#1 sons and#0 daughters born in#0 this#1 place, and#1 the#2 mothers who#0 bore them#0, and#2 the#3 fathers who#1 fathered them#1 in#1 this#2 land:
+g 0 = For
+g 1 = this#0 is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = concerning
+g 5 = the#1 sons
+g 6 = and#0
+g 7 = daughters
+g 11 = and#1
+g 12 = the#2 mothers
+g 15 = and#2
+g 16 = the#3 fathers
+g 19 = in#1 + land
+g 20 = this#2
+g 8 = born
+g 9 = in#0 + place
+g 10 = this#1
+g 13 = who#0 bore
+g 14 = them#0
+g 17 = who#1 fathered
+g 18 = them#1
+
+@ 16:4
+HE: מְמוֹתֵ֨י תַחֲלֻאִ֜ים יָמֻ֗תוּ לֹ֤א יִסָּֽפְדוּ֙ וְלֹ֣א יִקָּבֵ֔רוּ לְדֹ֛מֶן עַל־פְּנֵ֥י הָאֲדָמָ֖ה יִֽהְי֑וּ וּבַחֶ֤רֶב וּבָֽרָעָב֙ יִכְל֔וּ וְהָיְתָ֤ה נִבְלָתָם֙ לְמַאֲכָ֔ל לְע֥וֹף הַשָּׁמַ֖יִם וּלְבֶהֱמַ֥ת הָאָֽרֶץ׃
+TOK: 0:מְמוֹתֵ֨י 1:תַחֲלֻאִ֜ים 2:יָמֻ֗תוּ 3:לֹ֤א 4:יִסָּֽפְדוּ֙ 5:וְלֹ֣א 6:יִקָּבֵ֔רוּ 7:לְדֹ֛מֶן 8:עַל־ 9:פְּנֵ֥י 10:הָאֲדָמָ֖ה 11:יִֽהְי֑וּ 12:וּבַחֶ֤רֶב 13:וּבָֽרָעָב֙ 14:יִכְל֔וּ 15:וְהָיְתָ֤ה 16:נִבְלָתָם֙ 17:לְמַאֲכָ֔ל 18:לְע֥וֹף 19:הַשָּׁמַ֖יִם 20:וּלְבֶהֱמַ֥ת 21:הָאָֽרֶץ׃
+EN: “They#0 will#0 die from deadly diseases. They#1 will#1 not be#0 mourned or buried, but will#2 lie like dung on the#0 ground. They#2 will#3 be#1 finished off by sword and#0 famine, and#1 their corpses will#4 become food for the#1 birds of#0 the#2 air and#2 beasts of#1 the#3 earth.”
+g 0 = from deadly
+g 1 = diseases
+g 2 = They#0 will die
+g 7 = like dung
+g 8 = on
+g 9 10 = the#0 ground
+g 12 = by sword
+g 13 = and#0 famine
+g 14 = They#2 will be finished off
+g 15 = and#1 + will#4 become
+g 16 = their corpses
+g 17 = food
+g 18 = for the birds
+g 19 = of#0 the air
+g 20 = and#2 beasts
+g 21 = of#1 the earth
+g 3 = not
+g 4 = They#1 will + be#0 mourned
+g 5 = or
+g 6 = buried
+g 11 = will#2 lie
+t but = adversative connective supplied in the transition to the bodies on the ground
+
+@ 16:5
+HE: כִּֽי־כֹ֣ה׀ אָמַ֣ר יְהוָ֗ה אַל־תָּבוֹא֙ בֵּ֣ית מַרְזֵ֔חַ וְאַל־תֵּלֵ֣ךְ לִסְפּ֔וֹד וְאַל־תָּנֹ֖ד לָהֶ֑ם כִּֽי־אָסַ֨פְתִּי אֶת־שְׁלוֹמִ֜י מֵאֵ֨ת הָעָ֤ם הַזֶּה֙ נְאֻם־יְהוָ֔ה אֶת־הַחֶ֖סֶד וְאֶת־הָֽרַחֲמִֽים׃
+TOK: 0:כִּֽי־ 1:כֹ֣ה׀ 2:אָמַ֣ר 3:יְהוָ֗ה 4:אַל־ 5:תָּבוֹא֙ 6:בֵּ֣ית 7:מַרְזֵ֔חַ 8:וְאַל־ 9:תֵּלֵ֣ךְ 10:לִסְפּ֔וֹד 11:וְאַל־ 12:תָּנֹ֖ד 13:לָהֶ֑ם 14:כִּֽי־ 15:אָסַ֨פְתִּי 16:אֶת־ 17:שְׁלוֹמִ֜י 18:מֵאֵ֨ת 19:הָעָ֤ם 20:הַזֶּה֙ 21:נְאֻם־ 22:יְהוָ֔ה 23:אֶת־ 24:הַחֶ֖סֶד 25:וְאֶת־ 26:הָֽרַחֲמִֽים׃
+EN: Indeed, this#0 is#0 what the#0 LORD#0 says: “Do#0 not#0 enter a#0 house where there is#1 a#1 funeral meal. Do#1 not#1 go to mourn or show sympathy, for I have removed from this#1 people My#0 peace, My#1 loving devotion, and My#2 compassion,” declares the#1 LORD#1.
+g 0 = Indeed
+g 1 = this#0 is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = Do#0 not
+g 5 = enter
+g 6 = a#0 house
+g 7 = a#1 funeral meal
+g 8 = Do#1 not
+g 9 = go
+g 10 = to mourn
+g 14 = for
+g 15 = I have removed
+g 17 = My#0 peace
+g 18 = from
+g 19 = people
+g 20 = this#1
+g 21 = declares
+g 22 = the#1 LORD
+g 25 = and
+g 11 = or
+g 12 = show sympathy
+g 24 = loving devotion
+g 26 = compassion
+s 13 = recipients of sympathy are implicit in the English action
+s 16 = direct-object marker before peace
+s 23 = direct-object marker before loving devotion
+t My#1 = possessive carried over from My peace
+t My#2 = possessive carried over from My peace
+t where there is = supplied clause for the construct of house and meal
+
+@ 16:6
+HE: וּמֵ֨תוּ גְדֹלִ֧ים וּקְטַנִּ֛ים בָּאָ֥רֶץ הַזֹּ֖את לֹ֣א יִקָּבֵ֑רוּ וְלֹֽא־יִסְפְּד֣וּ לָהֶ֔ם וְלֹ֣א יִתְגֹּדַ֔ד וְלֹ֥א יִקָּרֵ֖חַ לָהֶֽם׃
+TOK: 0:וּמֵ֨תוּ 1:גְדֹלִ֧ים 2:וּקְטַנִּ֛ים 3:בָּאָ֥רֶץ 4:הַזֹּ֖את 5:לֹ֣א 6:יִקָּבֵ֑רוּ 7:וְלֹֽא־ 8:יִסְפְּד֣וּ 9:לָהֶ֔ם 10:וְלֹ֣א 11:יִתְגֹּדַ֔ד 12:וְלֹ֥א 13:יִקָּרֵ֖חַ 14:לָהֶֽם׃
+EN: “Both great and small will#0 die in this land. They will#1 not be buried or#0 mourned, nor will#2 anyone cut himself or#1 shave his head for them.
+g 0 = will#0 die
+g 2 = and small
+g 3 = in + land
+g 4 = this
+g 7 = or#0
+g 8 = mourned
+g 10 = nor
+g 11 = will#2 anyone cut himself
+g 14 = for them
+g 1 = great
+g 5 = not
+g 6 = They will + be buried
+g 12 = or#1
+g 13 = shave his head
+s 9 = mourned has the implicit same object as the burial in the passive English clause
+t Both = English distributive emphasis on the two classes
+
+@ 16:7
+HE: וְלֹֽא־יִפְרְס֥וּ לָהֶ֛ם עַל־אֵ֖בֶל לְנַחֲמ֣וֹ עַל־מֵ֑ת וְלֹֽא־יַשְׁק֤וּ אוֹתָם֙ כּ֣וֹס תַּנְחוּמִ֔ים עַל־אָבִ֖יו וְעַל־אִמּֽוֹ׃
+TOK: 0:וְלֹֽא־ 1:יִפְרְס֥וּ 2:לָהֶ֛ם 3:עַל־ 4:אֵ֖בֶל 5:לְנַחֲמ֣וֹ 6:עַל־ 7:מֵ֑ת 8:וְלֹֽא־ 9:יַשְׁק֤וּ 10:אוֹתָם֙ 11:כּ֣וֹס 12:תַּנְחוּמִ֔ים 13:עַל־ 14:אָבִ֖יו 15:וְעַל־ 16:אִמּֽוֹ׃
+EN: No food will#0 be#0 offered to comfort those who mourn the#0 dead; not even a#0 cup of#0 consolation will#1 be#1 given for the#1 loss of#1 a#1 father or mother.
+g 1 = will#0 be offered
+g 5 = to comfort
+g 7 = the#0 dead
+g 8 = not even
+g 9 = will#1 be given
+g 11 = a#0 cup
+g 12 = of#0 consolation
+g 13 = for
+g 0 = No
+g 3 4 = those who mourn
+g 14 = a#1 father
+g 15 = or
+g 16 = mother
+s 2 = recipient is specified by the following reference to mourners
+s 6 = preposition introducing the deceased is implicit after mourn
+s 10 = recipients of the drink are implicit in the passive English clause
+t food = object supplied with breaking food in the Hebrew, explicit as bread in Swete
+t the#1 loss of = expands the reason for offering the cup for a father or mother
+
+@ 16:8
+HE: וּבֵית־מִשְׁתֶּ֥ה לֹא־תָב֖וֹא לָשֶׁ֣בֶת אוֹתָ֑ם לֶאֱכֹ֖ל וְלִשְׁתּֽוֹת׃
+TOK: 0:וּבֵית־ 1:מִשְׁתֶּ֥ה 2:לֹא־ 3:תָב֖וֹא 4:לָשֶׁ֣בֶת 5:אוֹתָ֑ם 6:לֶאֱכֹ֖ל 7:וְלִשְׁתּֽוֹת׃
+EN: You must not enter a house where there is feasting and#0 sit down with them to eat and#1 drink.
+g 0 = a house
+g 2 = You must not
+g 3 = enter
+g 4 = and#0 sit down
+g 5 = with them
+g 6 = to eat
+g 7 = and#1 drink
+g 1 = feasting
+t where there is = supplied clause for the house-of-feasting construct
+
+@ 16:9
+HE: כִּי֩ כֹ֨ה אָמַ֜ר יְהוָ֤ה צְבָאוֹת֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל הִנְנִ֨י מַשְׁבִּ֜ית מִן־הַמָּק֥וֹם הַזֶּ֛ה לְעֵינֵיכֶ֖ם וּבִֽימֵיכֶ֑ם ק֤וֹל שָׂשׂוֹן֙ וְק֣וֹל שִׂמְחָ֔ה ק֥וֹל חָתָ֖ן וְק֥וֹל כַּלָּֽה׃
+TOK: 0:כִּי֩ 1:כֹ֨ה 2:אָמַ֜ר 3:יְהוָ֤ה 4:צְבָאוֹת֙ 5:אֱלֹהֵ֣י 6:יִשְׂרָאֵ֔ל 7:הִנְנִ֨י 8:מַשְׁבִּ֜ית 9:מִן־ 10:הַמָּק֥וֹם 11:הַזֶּ֛ה 12:לְעֵינֵיכֶ֖ם 13:וּבִֽימֵיכֶ֑ם 14:ק֤וֹל 15:שָׂשׂוֹן֙ 16:וְק֣וֹל 17:שִׂמְחָ֔ה 18:ק֥וֹל 19:חָתָ֖ן 20:וְק֥וֹל 21:כַּלָּֽה׃
+EN: For this#0 is what the#0 LORD of#0 Hosts, the#1 God of#1 Israel, says: I am going to remove from this#1 place, before your#0 very eyes and#0 in your#1 days, the#2 sounds of#2 joy and#1 gladness, the#3 voices of#3 the#4 bride and#2 bridegroom.
+g 0 = For
+g 1 = this#0 is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = of#0 Hosts
+g 5 = the#1 God
+g 6 = of#1 Israel
+g 9 = from
+g 10 = place
+g 11 = this#1
+g 12 = before your very eyes
+g 13 = and#0 in your days
+g 14 = the#2 sounds
+g 15 = of#2 joy
+g 21 = of#3 the bride
+g 7 = I
+g 8 = am going to remove
+g 16 = and#1
+g 17 = gladness
+g 18 20 = the#3 voices + and#2
+g 19 = bridegroom
+
+@ 16:10
+HE: וְהָיָ֗ה כִּ֤י תַגִּיד֙ לָעָ֣ם הַזֶּ֔ה אֵ֥ת כָּל־הַדְּבָרִ֖ים הָאֵ֑לֶּה וְאָמְר֣וּ אֵלֶ֗יךָ עַל־מֶה֩ דִבֶּ֨ר יְהוָ֤ה עָלֵ֙ינוּ֙ אֵ֣ת כָּל־הָרָעָ֤ה הַגְּדוֹלָה֙ הַזֹּ֔את וּמֶ֤ה עֲוֺנֵ֙נוּ֙ וּמֶ֣ה חַטָּאתֵ֔נוּ אֲשֶׁ֥ר חָטָ֖אנוּ לַֽיהוָ֥ה אֱלֹהֵֽינוּ׃
+TOK: 0:וְהָיָ֗ה 1:כִּ֤י 2:תַגִּיד֙ 3:לָעָ֣ם 4:הַזֶּ֔ה 5:אֵ֥ת 6:כָּל־ 7:הַדְּבָרִ֖ים 8:הָאֵ֑לֶּה 9:וְאָמְר֣וּ 10:אֵלֶ֗יךָ 11:עַל־ 12:מֶה֩ 13:דִבֶּ֨ר 14:יְהוָ֤ה 15:עָלֵ֙ינוּ֙ 16:אֵ֣ת 17:כָּל־ 18:הָרָעָ֤ה 19:הַגְּדוֹלָה֙ 20:הַזֹּ֔את 21:וּמֶ֤ה 22:עֲוֺנֵ֙נוּ֙ 23:וּמֶ֣ה 24:חַטָּאתֵ֔נוּ 25:אֲשֶׁ֥ר 26:חָטָ֖אנוּ 27:לַֽיהוָ֥ה 28:אֱלֹהֵֽינוּ׃
+EN: When you#0 tell these#0 people all#0 these#1 things, they will ask you#1, ‘Why has the#0 LORD#0 pronounced all#1 this great disaster against#0 us? What#0 is#0 our#0 guilt? What#1 is#1 the#1 sin that we have committed against#1 the#2 LORD#1 our#1 God?’
+g 1 = When
+g 2 = you#0 tell
+g 3 = people
+g 4 = these#0
+g 6 = all#0
+g 7 = things
+g 8 = these#1
+g 9 = they will ask
+g 10 = you#1
+g 15 = against#0 us
+g 17 = all#1
+g 18 = disaster
+g 19 = great
+g 20 = this
+g 21 = What#0
+g 23 = What#1
+g 24 = the#1 sin
+g 25 = that
+g 26 = we have committed
+g 27 = against#1 the LORD
+g 28 = our#1 God
+g 11 12 = Why
+g 13 = has + pronounced
+g 14 = the#0 LORD
+g 22 = our#0 guilt
+s 0 = introductory and it will be is implicit in the opening temporal clause
+s 5 = direct-object marker before all these things
+s 16 = direct-object marker before the disaster
+t is#0 = supplied copula in the guilt question
+t is#1 = supplied copula in the sin question
+
+@ 16:11
+HE: וְאָמַרְתָּ֣ אֲלֵיהֶ֗ם עַל֩ אֲשֶׁר־עָזְב֨וּ אֲבוֹתֵיכֶ֤ם אוֹתִי֙ נְאֻם־יְהוָ֔ה וַיֵּלְכ֗וּ אַֽחֲרֵי֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וַיַּעַבְד֖וּם וַיִּשְׁתַּחֲו֣וּ לָהֶ֑ם וְאֹתִ֣י עָזָ֔בוּ וְאֶת־תּוֹרָתִ֖י לֹ֥א שָׁמָֽרוּ׃
+TOK: 0:וְאָמַרְתָּ֣ 1:אֲלֵיהֶ֗ם 2:עַל֩ 3:אֲשֶׁר־ 4:עָזְב֨וּ 5:אֲבוֹתֵיכֶ֤ם 6:אוֹתִי֙ 7:נְאֻם־ 8:יְהוָ֔ה 9:וַיֵּלְכ֗וּ 10:אַֽחֲרֵי֙ 11:אֱלֹהִ֣ים 12:אֲחֵרִ֔ים 13:וַיַּעַבְד֖וּם 14:וַיִּשְׁתַּחֲו֣וּ 15:לָהֶ֑ם 16:וְאֹתִ֣י 17:עָזָ֔בוּ 18:וְאֶת־ 19:תּוֹרָתִ֖י 20:לֹ֥א 21:שָׁמָֽרוּ׃
+EN: Then you are to answer them#0: ‘It is because your fathers have forsaken Me#0, declares the LORD, and#0 followed other gods, and#1 served and#2 worshiped them#1. They abandoned Me#1 and#3 did not keep My instruction.
+g 4 = have forsaken
+g 5 = your fathers
+g 6 = Me#0
+g 7 = declares
+g 8 = the LORD
+g 11 = gods
+g 12 = other
+g 13 = and#1 served
+g 14 = and#2 worshiped
+g 15 = them#1
+g 19 = My instruction
+g 20 = and#3 did not
+g 21 = keep
+g 0 = Then you are to answer
+g 1 = them#0
+g 2 3 = because
+g 9 10 = and#0 followed
+g 16 = Me#1
+g 17 = They abandoned
+s 18 = direct-object marker before the instruction
+t It is = supplied opening of the causal answer
+
+@ 16:12
+HE: וְאַתֶּ֛ם הֲרֵעֹתֶ֥ם לַעֲשׂ֖וֹת מֵאֲבֽוֹתֵיכֶ֑ם וְהִנְּכֶ֣ם הֹלְכִ֗ים אִ֚ישׁ אַֽחֲרֵי֙ שְׁרִר֣וּת לִבּֽוֹ־הָרָ֔ע לְבִלְתִּ֖י שְׁמֹ֥עַ אֵלָֽי׃
+TOK: 0:וְאַתֶּ֛ם 1:הֲרֵעֹתֶ֥ם 2:לַעֲשׂ֖וֹת 3:מֵאֲבֽוֹתֵיכֶ֑ם 4:וְהִנְּכֶ֣ם 5:הֹלְכִ֗ים 6:אִ֚ישׁ 7:אַֽחֲרֵי֙ 8:שְׁרִר֣וּת 9:לִבּֽוֹ־ 10:הָרָ֔ע 11:לְבִלְתִּ֖י 12:שְׁמֹ֥עַ 13:אֵלָֽי׃
+EN: And you#0 have done more evil#0 than your fathers. See how each of#0 you#1 follows the stubbornness of#1 his evil#1 heart instead of#2 obeying Me.
+g 0 = And you
+g 1 = more evil
+g 2 = have done
+g 3 = than your fathers
+g 8 = the stubbornness
+g 11 = instead of
+g 12 = obeying
+g 13 = Me
+g 4 = See how + of#0 you
+g 5 7 = follows
+g 6 = each
+g 9 = of#1 his + heart
+g 10 = evil#1
+
+@ 16:13
+HE: וְהֵטַלְתִּ֣י אֶתְכֶ֗ם מֵעַל֙ הָאָ֣רֶץ הַזֹּ֔את עַל־הָאָ֕רֶץ אֲשֶׁר֙ לֹ֣א יְדַעְתֶּ֔ם אַתֶּ֖ם וַאֲבֽוֹתֵיכֶ֑ם וַעֲבַדְתֶּם־שָׁ֞ם אֶת־אֱלֹהִ֤ים אֲחֵרִים֙ יוֹמָ֣ם וָלַ֔יְלָה אֲשֶׁ֛ר לֹֽא־אֶתֵּ֥ן לָכֶ֖ם חֲנִינָֽה׃
+TOK: 0:וְהֵטַלְתִּ֣י 1:אֶתְכֶ֗ם 2:מֵעַל֙ 3:הָאָ֣רֶץ 4:הַזֹּ֔את 5:עַל־ 6:הָאָ֕רֶץ 7:אֲשֶׁר֙ 8:לֹ֣א 9:יְדַעְתֶּ֔ם 10:אַתֶּ֖ם 11:וַאֲבֽוֹתֵיכֶ֑ם 12:וַעֲבַדְתֶּם־ 13:שָׁ֞ם 14:אֶת־ 15:אֱלֹהִ֤ים 16:אֲחֵרִים֙ 17:יוֹמָ֣ם 18:וָלַ֔יְלָה 19:אֲשֶׁ֛ר 20:לֹֽא־ 21:אֶתֵּ֥ן 22:לָכֶ֖ם 23:חֲנִינָֽה׃
+EN: So I#0 will#0 cast you#0 out of this land#0 into a land#1 that neither you#1 nor your fathers have known. There you#2 will#1 serve other gods day and night, for I#1 will#2 show you#3 no favor.’
+g 0 = So I will cast
+g 1 = you#0
+g 2 = out of
+g 3 = land#0
+g 4 = this
+g 5 = into
+g 6 = a land
+g 7 = that
+g 8 = neither
+g 9 = have known
+g 10 = you#1
+g 11 = nor your fathers
+g 12 = you#2 will serve
+g 13 = There
+g 15 = gods
+g 16 = other
+g 17 = day
+g 18 = and night
+g 19 = for
+g 20 = no
+g 21 = I#1 will show
+g 22 = you#3
+g 23 = favor
+s 14 = direct-object marker before gods
+
+@ 16:14
+HE: לָכֵ֛ן הִנֵּֽה־יָמִ֥ים בָּאִ֖ים נְאֻם־יְהוָ֑ה וְלֹֽא־יֵאָמֵ֥ר עוֹד֙ חַי־יְהוָ֔ה אֲשֶׁ֧ר הֶעֱלָ֛ה אֶת־בְּנֵ֥י יִשְׂרָאֵ֖ל מֵאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:לָכֵ֛ן 1:הִנֵּֽה־ 2:יָמִ֥ים 3:בָּאִ֖ים 4:נְאֻם־ 5:יְהוָ֑ה 6:וְלֹֽא־ 7:יֵאָמֵ֥ר 8:עוֹד֙ 9:חַי־ 10:יְהוָ֔ה 11:אֲשֶׁ֧ר 12:הֶעֱלָ֛ה 13:אֶת־ 14:בְּנֵ֥י 15:יִשְׂרָאֵ֖ל 16:מֵאֶ֥רֶץ 17:מִצְרָֽיִם׃
+EN: Yet behold, the#0 days are coming, declares the#1 LORD#0, when they will no longer say, ‘As surely as the#2 LORD#1 lives, who brought the#3 Israelites up out of#0 the#4 land of#1 Egypt.’
+g 0 = Yet
+g 1 = behold
+g 2 = the#0 days
+g 3 = are coming
+g 4 = declares
+g 5 = the#1 LORD
+g 8 = longer
+g 11 = who
+g 16 = out of the land
+g 17 = of#1 Egypt
+g 6 = when + no
+g 7 = they will + say
+g 9 = As surely as + lives
+g 10 = the#2 LORD
+g 12 = brought + up
+g 14 15 = the#3 Israelites
+s 13 = direct-object marker before the Israelites
+
+@ 16:15
+HE: כִּ֣י אִם־חַי־יְהוָ֗ה אֲשֶׁ֨ר הֶעֱלָ֜ה אֶת־בְּנֵ֤י יִשְׂרָאֵל֙ מֵאֶ֣רֶץ צָפ֔וֹן וּמִכֹּל֙ הָֽאֲרָצ֔וֹת אֲשֶׁ֥ר הִדִּיחָ֖ם שָׁ֑מָּה וַהֲשִֽׁבֹתִים֙ עַל־אַדְמָתָ֔ם אֲשֶׁ֥ר נָתַ֖תִּי לַאֲבוֹתָֽם׃
+TOK: 0:כִּ֣י 1:אִם־ 2:חַי־ 3:יְהוָ֗ה 4:אֲשֶׁ֨ר 5:הֶעֱלָ֜ה 6:אֶת־ 7:בְּנֵ֤י 8:יִשְׂרָאֵל֙ 9:מֵאֶ֣רֶץ 10:צָפ֔וֹן 11:וּמִכֹּל֙ 12:הָֽאֲרָצ֔וֹת 13:אֲשֶׁ֥ר 14:הִדִּיחָ֖ם 15:שָׁ֑מָּה 16:וַהֲשִֽׁבֹתִים֙ 17:עַל־ 18:אַדְמָתָ֔ם 19:אֲשֶׁ֥ר 20:נָתַ֖תִּי 21:לַאֲבוֹתָֽם׃
+EN: Instead they will#0 say, ‘As surely as the#0 LORD lives, who brought the#1 Israelites up out of#0 the#2 land#0 of#1 the#3 north and all the#4 other lands to#0 which He had banished them#0.’ For I#0 will#1 return them#1 to#1 their#0 land#1 that I#1 gave to#2 their#1 forefathers.
+g 4 = who
+g 9 = out of the land
+g 10 = of#1 the north
+g 11 = and all
+g 14 = He had banished them
+g 16 = For I will return them
+g 17 = to#1
+g 18 = their#0 land
+g 19 = that
+g 20 = I#1 gave
+g 21 = to#2 their forefathers
+g 0 1 = Instead
+g 2 = As surely as + lives
+g 3 = the#0 LORD
+g 5 = brought + up
+g 7 8 = the#1 Israelites
+g 12 = the#4 + lands
+g 13 15 = to#0 which
+s 6 = direct-object marker before the Israelites
+t other = English qualifier supplied to distinguish the remaining lands
+t they will say = the speaking verb is supplied from the prior verse
+
+@ 16:16
+HE: הִנְנִ֨י שֹׁלֵ֜חַ לדוגים רַבִּ֛ים נְאֻם־יְהוָ֖ה וְדִיג֑וּם וְאַֽחֲרֵי־כֵ֗ן אֶשְׁלַח֙ לְרַבִּ֣ים צַיָּדִ֔ים וְצָד֞וּם מֵעַ֤ל כָּל־הַר֙ וּמֵעַ֣ל כָּל־גִּבְעָ֔ה וּמִנְּקִיקֵ֖י הַסְּלָעִֽים׃
+TOK: 0:הִנְנִ֨י 1:שֹׁלֵ֜חַ 2:לדוגים 3:רַבִּ֛ים 4:נְאֻם־ 5:יְהוָ֖ה 6:וְדִיג֑וּם 7:וְאַֽחֲרֵי־ 8:כֵ֗ן 9:אֶשְׁלַח֙ 10:לְרַבִּ֣ים 11:צַיָּדִ֔ים 12:וְצָד֞וּם 13:מֵעַ֤ל 14:כָּל־ 15:הַר֙ 16:וּמֵעַ֣ל 17:כָּל־ 18:גִּבְעָ֔ה 19:וּמִנְּקִיקֵ֖י 20:הַסְּלָעִֽים׃
+EN: But for#0 now I#0 will#0 send#0 for#1 many#0 fishermen, declares the#0 LORD, and#0 they#0 will#1 catch them#0. After that I#1 will#2 send#1 for#2 many#1 hunters, and#1 they#1 will#3 hunt them#1 down on every mountain and#2 hill, even from the#1 clefts of the#2 rocks.
+g 2 = fishermen
+g 3 = many#0
+g 4 = declares
+g 5 = the#0 LORD
+g 6 = and#0 they will catch them
+g 9 = I#1 will send
+g 10 = for#2 many
+g 11 = hunters
+g 12 = and#1 they will hunt them down
+g 13 = on
+g 14 = every
+g 15 = mountain
+g 19 = even from the clefts
+g 20 = of the rocks
+g 0 = But for now + I#0
+g 1 = will#0 send for
+g 7 8 = After that
+g 16 = and#2
+g 18 = hill
+s 17 = repeated every is expressed by the single quantifier covering mountains and hills
+
+@ 16:17
+HE: כִּ֤י עֵינַי֙ עַל־כָּל־דַּרְכֵיהֶ֔ם לֹ֥א נִסְתְּר֖וּ מִלְּפָנָ֑י וְלֹֽא־נִצְפַּ֥ן עֲוֺנָ֖ם מִנֶּ֥גֶד עֵינָֽי׃
+TOK: 0:כִּ֤י 1:עֵינַי֙ 2:עַל־ 3:כָּל־ 4:דַּרְכֵיהֶ֔ם 5:לֹ֥א 6:נִסְתְּר֖וּ 7:מִלְּפָנָ֑י 8:וְלֹֽא־ 9:נִצְפַּ֥ן 10:עֲוֺנָ֖ם 11:מִנֶּ֥גֶד 12:עֵינָֽי׃
+EN: For My#0 eyes#0 are#0 on all their#0 ways. They are#1 not#0 hidden from#0 My#1 face, and their#1 guilt is not#1 concealed from#1 My#2 eyes#1.
+g 0 = For
+g 1 = My#0 eyes
+g 2 = on
+g 3 = all
+g 4 = their#0 ways
+g 7 = from#0 My face
+g 10 = their#1 guilt
+g 11 = from#1
+g 12 = My#2 eyes
+g 5 = not#0
+g 6 = They are + hidden
+g 8 = and + not#1
+g 9 = is + concealed
+t are#0 = copula supplied with the eyes' location
+
+@ 16:18
+HE: וְשִׁלַּמְתִּ֣י רִֽאשׁוֹנָ֗ה מִשְׁנֵ֤ה עֲוֺנָם֙ וְחַטָּאתָ֔ם עַ֖ל חַלְּלָ֣ם אֶת־אַרְצִ֑י בְּנִבְלַ֤ת שִׁקּֽוּצֵיהֶם֙ וְתוֹעֲב֣וֹתֵיהֶ֔ם מָלְא֖וּ אֶת־נַחֲלָתִֽי׃
+TOK: 0:וְשִׁלַּמְתִּ֣י 1:רִֽאשׁוֹנָ֗ה 2:מִשְׁנֵ֤ה 3:עֲוֺנָם֙ 4:וְחַטָּאתָ֔ם 5:עַ֖ל 6:חַלְּלָ֣ם 7:אֶת־ 8:אַרְצִ֑י 9:בְּנִבְלַ֤ת 10:שִׁקּֽוּצֵיהֶם֙ 11:וְתוֹעֲב֣וֹתֵיהֶ֔ם 12:מָלְא֖וּ 13:אֶת־ 14:נַחֲלָתִֽי׃
+EN: And I will first repay them double their#0 iniquity and#0 their#1 sin, because they#0 have#0 defiled My#0 land with#0 the carcasses of their#2 detestable idols, and#1 they#1 have#1 filled My#1 inheritance with#1 their#3 abominations.”
+g 2 = double
+g 3 = their#0 iniquity
+g 4 = and#0 their sin
+g 5 = because
+g 6 = they#0 have defiled
+g 8 = My#0 land
+g 9 = with#0 the carcasses
+g 10 = of their detestable idols
+g 14 = My#1 inheritance
+g 0 = And I will + repay
+g 1 = first
+g 11 = and#1 + their#3 abominations
+g 12 = they#1 have filled + with#1
+s 7 = direct-object marker before the land
+s 13 = direct-object marker before the inheritance
+t them = English recipient supplied with repay
+
+@ 16:19
+HE: יְהוָ֞ה עֻזִּ֧י וּמָעֻזִּ֛י וּמְנוּסִ֖י בְּי֣וֹם צָרָ֑ה אֵלֶ֗יךָ גּוֹיִ֤ם יָבֹ֙אוּ֙ מֵֽאַפְסֵי־אָ֔רֶץ וְיֹאמְר֗וּ אַךְ־שֶׁ֙קֶר֙ נָחֲל֣וּ אֲבוֹתֵ֔ינוּ הֶ֖בֶל וְאֵֽין־בָּ֥ם מוֹעִֽיל׃
+TOK: 0:יְהוָ֞ה 1:עֻזִּ֧י 2:וּמָעֻזִּ֛י 3:וּמְנוּסִ֖י 4:בְּי֣וֹם 5:צָרָ֑ה 6:אֵלֶ֗יךָ 7:גּוֹיִ֤ם 8:יָבֹ֙אוּ֙ 9:מֵֽאַפְסֵי־ 10:אָ֔רֶץ 11:וְיֹאמְר֗וּ 12:אַךְ־ 13:שֶׁ֙קֶר֙ 14:נָחֲל֣וּ 15:אֲבוֹתֵ֔ינוּ 16:הֶ֖בֶל 17:וְאֵֽין־ 18:בָּ֥ם 19:מוֹעִֽיל׃
+EN: O LORD, my#0 strength and#0 my#1 fortress, my#2 refuge in the#0 day of#0 distress, the#1 nations will#0 come to You from the#2 ends of#1 the#3 earth, and#1 they will#1 say, “Our fathers inherited nothing but lies, worthless idols of#2 no benefit at all.
+g 1 = my#0 strength
+g 2 = and#0 my fortress
+g 3 = my#2 refuge
+g 4 = in the day
+g 5 = of#0 distress
+g 6 = to You
+g 7 = the#1 nations
+g 8 = will#0 come
+g 9 = from the ends
+g 10 = of#1 the earth
+g 11 = and#1 they will say
+g 12 = nothing but
+g 13 = lies
+g 14 = inherited
+g 15 = Our fathers
+g 0 = LORD
+g 16 = worthless
+g 17 = no
+g 19 = of#2 + benefit
+s 18 = in them refers to the idols already made explicit in English
+t O = English vocative before the LORD
+t idols = supplies the referent of worthlessness
+t at all = English emphasis on there being no benefit
+
+@ 16:20
+HE: הֲיַעֲשֶׂה־לּ֥וֹ אָדָ֖ם אֱלֹהִ֑ים וְהֵ֖מָּה לֹ֥א אֱלֹהִֽים׃
+TOK: 0:הֲיַעֲשֶׂה־ 1:לּ֥וֹ 2:אָדָ֖ם 3:אֱלֹהִ֑ים 4:וְהֵ֖מָּה 5:לֹ֥א 6:אֱלֹהִֽים׃
+EN: Can man make gods#0 for himself? Such are not gods#1!”
+g 1 = for himself
+g 3 = gods#0
+g 4 = Such
+g 6 = gods#1
+g 0 = Can + make
+g 2 = man
+g 5 = not
+t are = supplied copula in the answer about the gods
+
+@ 16:21
+HE: לָכֵן֙ הִנְנִ֣י מֽוֹדִיעָ֔ם בַּפַּ֣עַם הַזֹּ֔את אוֹדִיעֵ֥ם אֶת־יָדִ֖י וְאֶת־גְּבֽוּרָתִ֑י וְיָדְע֖וּ כִּֽי־שְׁמִ֥י יְהוָֽה׃
+TOK: 0:לָכֵן֙ 1:הִנְנִ֣י 2:מֽוֹדִיעָ֔ם 3:בַּפַּ֣עַם 4:הַזֹּ֔את 5:אוֹדִיעֵ֥ם 6:אֶת־ 7:יָדִ֖י 8:וְאֶת־ 9:גְּבֽוּרָתִ֑י 10:וְיָדְע֖וּ 11:כִּֽי־ 12:שְׁמִ֥י 13:יְהוָֽה׃
+EN: “Therefore behold, I#0 will#0 inform them#0, and#0 this time I#1 will#1 make them#1 know#0 My#0 power and#1 My#1 might; then they will#2 know#1 that My#2 name is the LORD.
+g 0 = Therefore
+g 3 = time
+g 5 = I#1 will make them know
+g 7 = My#0 power
+g 8 = and#1
+g 9 = My#1 might
+g 10 = then they will know
+g 11 = that
+g 12 = My#2 name
+g 13 = the LORD
+g 1 = behold + I#0
+g 2 = will#0 inform them
+g 4 = this
+s 6 = direct-object marker before the power phrase
+t and#0 = supplied connective before the temporal clause
+t is = copula supplied before the name
