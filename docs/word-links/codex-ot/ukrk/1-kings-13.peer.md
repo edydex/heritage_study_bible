@@ -1,0 +1,7 @@
+# UKRK-R 1 Kings 13 · independent review
+
+I independently checked all 34 verses and 530 groups against the installed Ukrainian and Hebrew. Both display and physical references match `1Kgs.13.1`–`1Kgs.13.34`. The revised editor compiles with complete accounting and all rows pass the installed-source check.
+
+- I attached three explicit Ukrainian subject pronouns to their corresponding Hebrew speech predicates at 13:2, 4 and 22. I kept the two addresses to the altar, the two invocation clauses, the return and food prohibitions, and the repeated burial details distinct. The difference between ‘this place’ and ‘your home’ at 13:8 remains explicit.
+- In 13:11 pinned Swete confirms the plural sons coming and telling against the singular source terms. In 13:12 it confirms that the sons show him the road, where the Hebrew says they saw it. The affected source and target spans stay gapped with their respective follow-G records. The common people, roads and places retain independent links.
+- In 13:29 the target separately states the old prophet's arrival. Pinned Swete instead joins the city phrase to bringing the body back and continues the burial across 13:29–30. The target agrees with the installed narrative structure. Its added reflexive possessive remains separately noted. [Pinned Swete main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg013/tlg0527.tlg013.1st1K-grc1.xml)
