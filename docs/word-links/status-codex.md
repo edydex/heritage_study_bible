@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT, Jonah complete through both review passes. 48 installed verses in 4 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
 - UKRK OT, Obadiah complete through both review passes. 21 installed verses in 1 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
 
 - UKRK OT pilot, independent author and peer passes complete for Ruth 1, Jonah 1 and Psalm 23 (three chapters, 44 Ukrainian verses). The peer kept 563 groups and replaced 25 with 21. Drafts start from the installed Hebrew and Kulish/Pulyui texts with local BSB links as a glossary. All 44 verses have exact-text coverage and complete accounting. Ruth 1:21 has unresolved witness wording with its disputed spans unlinked. Jonah 1 has 16 UKRK verses; the fish appears in UKRK 2:1. The reader is still enabled only for BSB. The JavaScript loader and word-link graph passed all 44 raw pairs with UKRK enabled in a scratch run. Psalm 23 needs a reader adjustment first: its Ukrainian title moves to row 0, removing 18 UTF-16 units from the displayed verse 1. Please check that projection, the BSB-only labels, and Jonah 2 shifted anchors before enabling UKRK or starting bulk review.
