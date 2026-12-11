@@ -1,0 +1,646 @@
+# Old Testament BSB review: 1 Kings 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: וַיִּתְחַתֵּ֣ן שְׁלֹמֹ֔ה אֶת־פַּרְעֹ֖ה מֶ֣לֶךְ מִצְרָ֑יִם וַיִּקַּ֣ח אֶת־בַּת־פַּרְעֹ֗ה וַיְבִיאֶ֙הָ֙ אֶל־עִ֣יר דָּוִ֔ד עַ֣ד כַּלֹּת֗וֹ לִבְנ֤וֹת אֶת־בֵּיתוֹ֙ וְאֶת־בֵּ֣ית יְהוָ֔ה וְאֶת־חוֹמַ֥ת יְרוּשָׁלִַ֖ם סָבִֽיב׃
+TOK: 0:וַיִּתְחַתֵּ֣ן 1:שְׁלֹמֹ֔ה 2:אֶת־ 3:פַּרְעֹ֖ה 4:מֶ֣לֶךְ 5:מִצְרָ֑יִם 6:וַיִּקַּ֣ח 7:אֶת־ 8:בַּת־ 9:פַּרְעֹ֗ה 10:וַיְבִיאֶ֙הָ֙ 11:אֶל־ 12:עִ֣יר 13:דָּוִ֔ד 14:עַ֣ד 15:כַּלֹּת֗וֹ 16:לִבְנ֤וֹת 17:אֶת־ 18:בֵּיתוֹ֙ 19:וְאֶת־ 20:בֵּ֣ית 21:יְהוָ֔ה 22:וְאֶת־ 23:חוֹמַ֥ת 24:יְרוּשָׁלִַ֖ם 25:סָבִֽיב׃
+EN: Later, Solomon#0 formed an alliance with Pharaoh king of#0 Egypt by marrying his#0 daughter. Solomon#1 brought her to the#0 City of#1 David until he had finished building his#1 palace and the#1 house of#2 the#2 LORD, as#0 well as#1 the#3 wall around Jerusalem.
+g 2 = with
+g 3 = Pharaoh
+g 4 = king
+g 5 = of#0 Egypt
+g 6 = by marrying
+g 8 = daughter
+g 9 = his#0
+g 11 = to
+g 12 = the#0 City
+g 13 = of#1 David
+g 14 = until
+g 15 = he had finished
+g 16 = building
+g 18 = his#1 palace
+g 19 = and
+g 20 = the#1 house
+g 21 = of#2 the LORD
+g 22 = as#0 well as
+g 23 = the#3 wall
+g 24 = Jerusalem
+g 25 = around
+g 0 = Later + formed an alliance
+g 1 = Solomon#0
+g 10 = brought her
+s 7 17 = These direct-object markers have no separate English words.
+t Solomon#1 = English names the implicit subject of brought.
+
+@ 3:2
+HE: רַ֣ק הָעָ֔ם מְזַבְּחִ֖ים בַּבָּמ֑וֹת כִּ֠י לֹא־נִבְנָ֥ה בַ֙יִת֙ לְשֵׁ֣ם יְהוָ֔ה עַ֖ד הַיָּמִ֥ים הָהֵֽם׃
+TOK: 0:רַ֣ק 1:הָעָ֔ם 2:מְזַבְּחִ֖ים 3:בַּבָּמ֑וֹת 4:כִּ֠י 5:לֹא־ 6:נִבְנָ֥ה 7:בַ֙יִת֙ 8:לְשֵׁ֣ם 9:יְהוָ֔ה 10:עַ֖ד 11:הַיָּמִ֥ים 12:הָהֵֽם׃
+EN: The people, however, were still sacrificing on the#0 high places because a house for the#1 Name of the#2 LORD had not yet been built.
+g 0 = however
+g 1 = The people
+g 3 = on the high places
+g 4 = because
+g 7 = a house
+g 8 = for the Name
+g 9 = of the LORD
+g 2 = were + sacrificing
+g 5 = not
+g 6 = had + been built
+g 10 11 12 = yet
+t still = English emphasizes that the sacrificial practice continued.
+
+@ 3:3
+HE: וַיֶּאֱהַ֤ב שְׁלֹמֹה֙ אֶת־יְהוָ֔ה לָלֶ֕כֶת בְּחֻקּ֖וֹת דָּוִ֣ד אָבִ֑יו רַ֚ק בַּבָּמ֔וֹת ה֥וּא מְזַבֵּ֖חַ וּמַקְטִֽיר׃
+TOK: 0:וַיֶּאֱהַ֤ב 1:שְׁלֹמֹה֙ 2:אֶת־ 3:יְהוָ֔ה 4:לָלֶ֕כֶת 5:בְּחֻקּ֖וֹת 6:דָּוִ֣ד 7:אָבִ֑יו 8:רַ֚ק 9:בַּבָּמ֔וֹת 10:ה֥וּא 11:מְזַבֵּ֖חַ 12:וּמַקְטִֽיר׃
+EN: And Solomon loved the#0 LORD and#0 walked in the#1 statutes of his father David, except that he sacrificed and#1 burned incense on the#2 high places.
+g 0 = And + loved
+g 1 = Solomon
+g 3 = the#0 LORD
+g 4 = walked
+g 5 = in the statutes
+g 6 = David
+g 7 = of his father
+g 8 = except that
+g 9 = on the high places
+g 10 = he
+g 11 = sacrificed
+g 12 = and#1 burned incense
+s 2 = The direct-object marker has no separate English word.
+t and#0 = English supplies the conjunction joining the two actions.
+
+@ 3:4
+HE: וַיֵּ֨לֶךְ הַמֶּ֤לֶךְ גִּבְעֹ֙נָה֙ לִזְבֹּ֣חַ שָׁ֔ם כִּ֥י הִ֖יא הַבָּמָ֣ה הַגְּדוֹלָ֑ה אֶ֤לֶף עֹלוֹת֙ יַעֲלֶ֣ה שְׁלֹמֹ֔ה עַ֖ל הַמִּזְבֵּ֥חַ הַהֽוּא׃
+TOK: 0:וַיֵּ֨לֶךְ 1:הַמֶּ֤לֶךְ 2:גִּבְעֹ֙נָה֙ 3:לִזְבֹּ֣חַ 4:שָׁ֔ם 5:כִּ֥י 6:הִ֖יא 7:הַבָּמָ֣ה 8:הַגְּדוֹלָ֑ה 9:אֶ֤לֶף 10:עֹלוֹת֙ 11:יַעֲלֶ֣ה 12:שְׁלֹמֹ֔ה 13:עַ֖ל 14:הַמִּזְבֵּ֥חַ 15:הַהֽוּא׃
+EN: Now the#0 king went to#0 Gibeon to#1 sacrifice there#0, for it was the#1 great high place. Solomon offered a thousand burnt offerings on the#2 altar there#1.
+g 0 = Now + went
+g 1 = the#0 king
+g 2 = to#0 Gibeon
+g 3 = to#1 sacrifice
+g 4 = there#0
+g 5 = for
+g 6 = it
+g 9 = a thousand
+g 10 = burnt offerings
+g 11 = offered
+g 12 = Solomon
+g 13 = on
+g 7 = the#1 + high place
+g 8 = great
+g 14 = the#2 altar
+g 15 = there#1
+t was = English supplies the copula before the nominal predicate.
+
+@ 3:5
+HE: בְּגִּבְע֗וֹן נִרְאָ֧ה יְהֹוָ֛ה אֶל־שְׁלֹמֹ֖ה בַּחֲל֣וֹם הַלָּ֑יְלָה וַיֹּ֣אמֶר אֱלֹהִ֔ים שְׁאַ֖ל מָ֥ה אֶתֶּן־לָֽךְ׃
+TOK: 0:בְּגִּבְע֗וֹן 1:נִרְאָ֧ה 2:יְהֹוָ֛ה 3:אֶל־ 4:שְׁלֹמֹ֖ה 5:בַּחֲל֣וֹם 6:הַלָּ֑יְלָה 7:וַיֹּ֣אמֶר 8:אֱלֹהִ֔ים 9:שְׁאַ֖ל 10:מָ֥ה 11:אֶתֶּן־ 12:לָֽךְ׃
+EN: One night at Gibeon the LORD appeared to#0 Solomon in a dream, and#0 God said, “Ask, and#1 I will give it to#1 you!”
+g 0 = at Gibeon
+g 1 = appeared
+g 2 = the LORD
+g 3 = to#0
+g 4 = Solomon
+g 5 = in a dream
+g 6 = One night
+g 7 = and#0 + said
+g 8 = God
+g 9 = Ask
+g 12 = to#1 you
+g 11 = I will give
+s 10 = English uses an indefinite object in the response to the request.
+t and#1 = English supplies the conjunction between request and promise.
+t it = English supplies the pronominal object in the recast promise.
+
+@ 3:6
+HE: וַיֹּ֣אמֶר שְׁלֹמֹ֗ה אַתָּ֨ה עָשִׂ֜יתָ עִם־עַבְדְּךָ֨ דָוִ֣ד אָבִי֮ חֶ֣סֶד גָּדוֹל֒ כַּאֲשֶׁר֩ הָלַ֨ךְ לְפָנֶ֜יךָ בֶּאֱמֶ֧ת וּבִצְדָקָ֛ה וּבְיִשְׁרַ֥ת לֵבָ֖ב עִמָּ֑ךְ וַתִּשְׁמָר־ל֗וֹ אֶת־הַחֶ֤סֶד הַגָּדוֹל֙ הַזֶּ֔ה וַתִּתֶּן־ל֥וֹ בֵ֛ן יֹשֵׁ֥ב עַל־כִּסְא֖וֹ כַּיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:שְׁלֹמֹ֗ה 2:אַתָּ֨ה 3:עָשִׂ֜יתָ 4:עִם־ 5:עַבְדְּךָ֨ 6:דָוִ֣ד 7:אָבִי֮ 8:חֶ֣סֶד 9:גָּדוֹל֒ 10:כַּאֲשֶׁר֩ 11:הָלַ֨ךְ 12:לְפָנֶ֜יךָ 13:בֶּאֱמֶ֧ת 14:וּבִצְדָקָ֛ה 15:וּבְיִשְׁרַ֥ת 16:לֵבָ֖ב 17:עִמָּ֑ךְ 18:וַתִּשְׁמָר־ 19:ל֗וֹ 20:אֶת־ 21:הַחֶ֤סֶד 22:הַגָּדוֹל֙ 23:הַזֶּ֔ה 24:וַתִּתֶּן־ 25:ל֥וֹ 26:בֵ֛ן 27:יֹשֵׁ֥ב 28:עַל־ 29:כִּסְא֖וֹ 30:כַּיּ֥וֹם 31:הַזֶּֽה׃
+EN: Solomon replied, “You#0 have#0 shown much loving#0 devotion#0 to#0 Your servant, my father David, because he walked before You#1 in faithfulness, righteousness, and uprightness of heart. And You#2 have#1 maintained this#0 loving#1 devotion#1 by giving him a son to#1 sit on his throne this#1 very day.
+g 0 = replied
+g 1 = Solomon
+g 2 = You#0
+g 3 = have#0 shown
+g 4 = to#0
+g 5 = Your servant
+g 6 = David
+g 7 = my father
+g 8 = loving#0 devotion
+g 9 = much
+g 10 = because
+g 11 = he walked
+g 12 = before You
+g 13 = in faithfulness
+g 14 = righteousness
+g 15 = and uprightness
+g 16 = of heart
+g 18 = And You have maintained
+g 21 = loving#1 devotion
+g 23 = this#0
+g 24 = by giving
+g 25 = him
+g 26 = a son
+g 27 = to#1 sit
+g 28 = on
+g 29 = his throne
+g 31 = this#1
+g 30 = day
+s 17 = The orientation toward the addressee was expressed earlier with before you.
+s 19 = David remains the implicit recipient of the maintained devotion.
+s 20 = The direct-object marker has no separate English word.
+s 22 = English does not repeat the magnitude of the devotion in the second clause.
+t very = English emphasizes the particular day.
+
+@ 3:7
+HE: וְעַתָּה֙ יְהוָ֣ה אֱלֹהָ֔י אַתָּה֙ הִמְלַ֣כְתָּ אֶֽת־עַבְדְּךָ֔ תַּ֖חַת דָּוִ֣ד אָבִ֑י וְאָֽנֹכִי֙ נַ֣עַר קָטֹ֔ן לֹ֥א אֵדַ֖ע צֵ֥את וָבֹֽא׃
+TOK: 0:וְעַתָּה֙ 1:יְהוָ֣ה 2:אֱלֹהָ֔י 3:אַתָּה֙ 4:הִמְלַ֣כְתָּ 5:אֶֽת־ 6:עַבְדְּךָ֔ 7:תַּ֖חַת 8:דָּוִ֣ד 9:אָבִ֑י 10:וְאָֽנֹכִי֙ 11:נַ֣עַר 12:קָטֹ֔ן 13:לֹ֥א 14:אֵדַ֖ע 15:צֵ֥את 16:וָבֹֽא׃
+EN: And now, O LORD my#0 God, You have made Your servant king in#0 my#1 father David’s place. But I am only a little child, not knowing how to go out or come in#1.
+g 0 = And now
+g 1 = O LORD
+g 2 = my#0 God
+g 3 = You
+g 8 = David’s
+g 10 = But I
+g 13 = not
+g 14 = knowing
+g 15 = to go out
+g 16 = or come in
+g 4 = have made + king
+g 6 = Your servant
+g 7 = in#0 + place
+g 9 = my#1 father
+g 11 = a + child
+g 12 = little
+s 5 = The direct-object marker has no separate English word.
+t am = English supplies the copula before the description.
+t only = English supplies emphasis for the speaker's youth.
+t how = English supplies the interrogative manner after knowing.
+
+@ 3:8
+HE: וְעַ֨בְדְּךָ֔ בְּת֥וֹךְ עַמְּךָ֖ אֲשֶׁ֣ר בָּחָ֑רְתָּ עַם־רָ֕ב אֲשֶׁ֧ר לֹֽא־יִמָּנֶ֛ה וְלֹ֥א יִסָּפֵ֖ר מֵרֹֽב׃
+TOK: 0:וְעַ֨בְדְּךָ֔ 1:בְּת֥וֹךְ 2:עַמְּךָ֖ 3:אֲשֶׁ֣ר 4:בָּחָ֑רְתָּ 5:עַם־ 6:רָ֕ב 7:אֲשֶׁ֧ר 8:לֹֽא־ 9:יִמָּנֶ֛ה 10:וְלֹ֥א 11:יִסָּפֵ֖ר 12:מֵרֹֽב׃
+EN: Your servant is here among the people#0 You have chosen, a people#1 too numerous to count or number.
+g 0 = Your servant
+g 2 = the people
+g 4 = You have chosen
+g 5 = a people
+g 9 = to count
+g 1 = among
+g 6 = too numerous
+g 10 = or
+g 11 = number
+s 3 7 = These relative markers have no separate English word in the recast sentence.
+s 8 = English carries the impossibility through too numerous.
+s 12 = The final phrase for the magnitude of the crowd restates the numerosity already expressed.
+t is here = English supplies the copula and deictic for the relation.
+
+@ 3:9
+HE: וְנָתַתָּ֨ לְעַבְדְּךָ֜ לֵ֤ב שֹׁמֵ֙עַ֙ לִשְׁפֹּ֣ט אֶֽת־עַמְּךָ֔ לְהָבִ֖ין בֵּֽין־ט֣וֹב לְרָ֑ע כִּ֣י מִ֤י יוּכַל֙ לִשְׁפֹּ֔ט אֶת־עַמְּךָ֥ הַכָּבֵ֖ד הַזֶּֽה׃
+TOK: 0:וְנָתַתָּ֨ 1:לְעַבְדְּךָ֜ 2:לֵ֤ב 3:שֹׁמֵ֙עַ֙ 4:לִשְׁפֹּ֣ט 5:אֶֽת־ 6:עַמְּךָ֔ 7:לְהָבִ֖ין 8:בֵּֽין־ 9:ט֣וֹב 10:לְרָ֑ע 11:כִּ֣י 12:מִ֤י 13:יוּכַל֙ 14:לִשְׁפֹּ֔ט 15:אֶת־ 16:עַמְּךָ֥ 17:הַכָּבֵ֖ד 18:הַזֶּֽה׃
+EN: Therefore give Your#0 servant an understanding heart to#0 judge Your#1 people#0 and#0 to#1 discern between good and#1 evil. For who is able to#2 govern this great people#1 of Yours?”
+g 0 = Therefore give
+g 1 = Your#0 servant
+g 2 = heart
+g 3 = an understanding
+g 4 = to#0 judge
+g 6 = Your#1 people
+g 8 = between
+g 9 = good
+g 11 = For
+g 12 = who
+g 13 = is able
+g 14 = to#2 govern
+g 16 = people#1 of Yours
+g 17 = great
+g 18 = this
+g 7 = to#1 discern
+g 10 = evil
+s 5 15 = These direct-object markers have no separate English words.
+t and#0 = English supplies coordination between the infinitives.
+t and#1 = English supplies the connective between the two endpoints of the comparison.
+
+@ 3:10
+HE: וַיִּיטַ֥ב הַדָּבָ֖ר בְּעֵינֵ֣י אֲדֹנָ֑י כִּ֚י שָׁאַ֣ל שְׁלֹמֹ֔ה אֶת־הַדָּבָ֖ר הַזֶּֽה׃
+TOK: 0:וַיִּיטַ֥ב 1:הַדָּבָ֖ר 2:בְּעֵינֵ֣י 3:אֲדֹנָ֑י 4:כִּ֚י 5:שָׁאַ֣ל 6:שְׁלֹמֹ֔ה 7:אֶת־ 8:הַדָּבָ֖ר 9:הַזֶּֽה׃
+EN: Now it pleased the Lord that Solomon had made this request.
+g 0 = Now + pleased
+g 1 = it
+g 3 = the Lord
+g 4 = that
+g 6 = Solomon
+g 5 = had made
+g 8 = request
+g 9 = this
+s 2 = English recasts the Hebrew “good in the eyes” as the verb pleased.
+s 7 = The direct-object marker has no separate English word.
+
+@ 3:11
+HE: וַיֹּ֨אמֶר אֱלֹהִ֜ים אֵלָ֗יו יַעַן֩ אֲשֶׁ֨ר שָׁאַ֜לְתָּ אֶת־הַדָּבָ֣ר הַזֶּ֗ה וְלֹֽא־שָׁאַ֨לְתָּ לְּךָ֜ יָמִ֣ים רַבִּ֗ים וְלֹֽא־שָׁאַ֤לְתָּ לְּךָ֙ עֹ֔שֶׁר וְלֹ֥א שָׁאַ֖לְתָּ נֶ֣פֶשׁ אֹיְבֶ֑יךָ וְשָׁאַ֧לְתָּ לְּךָ֛ הָבִ֖ין לִשְׁמֹ֥עַ מִשְׁפָּֽט׃
+TOK: 0:וַיֹּ֨אמֶר 1:אֱלֹהִ֜ים 2:אֵלָ֗יו 3:יַעַן֩ 4:אֲשֶׁ֨ר 5:שָׁאַ֜לְתָּ 6:אֶת־ 7:הַדָּבָ֣ר 8:הַזֶּ֗ה 9:וְלֹֽא־ 10:שָׁאַ֨לְתָּ 11:לְּךָ֜ 12:יָמִ֣ים 13:רַבִּ֗ים 14:וְלֹֽא־ 15:שָׁאַ֤לְתָּ 16:לְּךָ֙ 17:עֹ֔שֶׁר 18:וְלֹ֥א 19:שָׁאַ֖לְתָּ 20:נֶ֣פֶשׁ 21:אֹיְבֶ֑יךָ 22:וְשָׁאַ֧לְתָּ 23:לְּךָ֛ 24:הָבִ֖ין 25:לִשְׁמֹ֥עַ 26:מִשְׁפָּֽט׃
+EN: So God said to#0 him, “Since you#0 have#0 asked#0 for#0 this instead of requesting long life or#0 wealth for#1 yourself or#1 death for#2 your enemies—but you#1 have#1 asked#1 for#3 discernment to#1 administer justice—
+g 0 = So + said
+g 1 = God
+g 2 = to#0 him
+g 5 = you#0 have asked for
+g 8 = this
+g 9 = instead of
+g 10 = requesting
+g 12 = life
+g 13 = long
+g 14 = or#0
+g 16 = for#1 yourself
+g 17 = wealth
+g 18 = or#1
+g 20 = death
+g 22 = but you have asked
+g 24 = for#3 discernment
+g 25 = to#1 administer
+g 26 = justice
+g 3 4 = Since
+g 21 = your enemies
+s 6 = The direct-object marker has no separate English word.
+s 7 = English uses the demonstrative alone as the object.
+s 11 = English states the shared beneficiary once later in the list.
+s 15 19 = English gives the requesting verb once for this list.
+s 23 = Solomon remains the implicit beneficiary of the discernment.
+t for#2 = English supplies the preposition of a beneficiary for the recast object of the request.
+
+@ 3:12
+HE: הִנֵּ֥ה עָשִׂ֖יתִי כִּדְבָרֶ֑יךָ הִנֵּ֣ה׀ נָתַ֣תִּי לְךָ֗ לֵ֚ב חָכָ֣ם וְנָב֔וֹן אֲשֶׁ֤ר כָּמ֙וֹךָ֙ לֹא־הָיָ֣ה לְפָנֶ֔יךָ וְאַחֲרֶ֖יךָ לֹא־יָק֥וּם כָּמֽוֹךָ׃
+TOK: 0:הִנֵּ֥ה 1:עָשִׂ֖יתִי 2:כִּדְבָרֶ֑יךָ 3:הִנֵּ֣ה׀ 4:נָתַ֣תִּי 5:לְךָ֗ 6:לֵ֚ב 7:חָכָ֣ם 8:וְנָב֔וֹן 9:אֲשֶׁ֤ר 10:כָּמ֙וֹךָ֙ 11:לֹא־ 12:הָיָ֣ה 13:לְפָנֶ֔יךָ 14:וְאַחֲרֶ֖יךָ 15:לֹא־ 16:יָק֥וּם 17:כָּמֽוֹךָ׃
+EN: behold, I#0 will#0 do what you#0 have asked. I#1 will#1 give you#1 a wise and discerning heart, so that there has never been nor will#2 ever be another like you#2.
+g 0 = behold
+g 1 = I#0 will do
+g 2 = what you have asked
+g 4 = I#1 will give
+g 5 = you#1
+g 6 = heart
+g 7 = a wise
+g 8 = and discerning
+g 9 = so that
+g 10 = like you
+g 11 = never
+g 12 = there has + been
+g 15 = nor
+g 16 = will#2 + be
+s 3 = English does not repeat the attention marker before the second promise.
+s 13 14 = The English tenses and the paired negatives convey before and after Solomon.
+s 17 = English states the shared comparison once.
+t ever = English supplies emphasis within the second negative.
+t another = English supplies the subject noun for the two comparison clauses.
+
+@ 3:13
+HE: וְגַ֨ם אֲשֶׁ֤ר לֹֽא־שָׁאַ֙לְתָּ֙ נָתַ֣תִּי לָ֔ךְ גַּם־עֹ֖שֶׁר גַּם־כָּב֑וֹד אֲ֠שֶׁר לֹא־הָיָ֨ה כָמ֥וֹךָ אִ֛ישׁ בַּמְּלָכִ֖ים כָּל־יָמֶֽיךָ׃
+TOK: 0:וְגַ֨ם 1:אֲשֶׁ֤ר 2:לֹֽא־ 3:שָׁאַ֙לְתָּ֙ 4:נָתַ֣תִּי 5:לָ֔ךְ 6:גַּם־ 7:עֹ֖שֶׁר 8:גַּם־ 9:כָּב֑וֹד 10:אֲ֠שֶׁר 11:לֹא־ 12:הָיָ֨ה 13:כָמ֥וֹךָ 14:אִ֛ישׁ 15:בַּמְּלָכִ֖ים 16:כָּל־ 17:יָמֶֽיךָ׃
+EN: Moreover, I will#0 give you#0 what you#1 did not request—both riches and honor—so that during all your#0 days no man in any kingdom will#1 be your#1 equal.
+g 0 = Moreover
+g 1 = what
+g 4 = I will give
+g 5 = you#0
+g 6 = both
+g 7 = riches
+g 8 = and
+g 9 = honor
+g 10 = so that
+g 11 = no
+g 12 = will#1 be
+g 13 = your#1 equal
+g 14 = man
+g 15 = in any kingdom
+g 2 = not
+g 3 = you#1 did + request
+g 16 = all
+g 17 = during + your#0 days
+
+@ 3:14
+HE: וְאִ֣ם׀ תֵּלֵ֣ךְ בִּדְרָכַ֗י לִשְׁמֹ֤ר חֻקַּי֙ וּמִצְוֺתַ֔י כַּאֲשֶׁ֥ר הָלַ֖ךְ דָּוִ֣יד אָבִ֑יךָ וְהַאַרַכְתִּ֖י אֶת־יָמֶֽיךָ׃
+TOK: 0:וְאִ֣ם׀ 1:תֵּלֵ֣ךְ 2:בִּדְרָכַ֗י 3:לִשְׁמֹ֤ר 4:חֻקַּי֙ 5:וּמִצְוֺתַ֔י 6:כַּאֲשֶׁ֥ר 7:הָלַ֖ךְ 8:דָּוִ֣יד 9:אָבִ֑יךָ 10:וְהַאַרַכְתִּ֖י 11:אֶת־ 12:יָמֶֽיךָ׃
+EN: So if you walk in My#0 ways and#0 keep My#1 statutes and#1 commandments, just as your#0 father David did, I will prolong your#1 days.”
+g 0 = So if
+g 1 = you walk
+g 2 = in My ways
+g 4 = My#1 statutes
+g 5 = and#1 commandments
+g 6 = just as
+g 7 = did
+g 8 = David
+g 9 = your#0 father
+g 10 = I will prolong
+g 12 = your#1 days
+g 3 = keep
+s 11 = The direct-object marker has no separate English word.
+t and#0 = English coordinates the purpose infinitive with the main verb.
+
+@ 3:15
+HE: וַיִּקַ֥ץ שְׁלֹמֹ֖ה וְהִנֵּ֣ה חֲל֑וֹם וַיָּב֨וֹא יְרוּשָׁלִַ֜ם וַֽיַּעֲמֹ֣ד׀ לִפְנֵ֣י׀ אֲר֣וֹן בְּרִית־אֲדֹנָ֗י וַיַּ֤עַל עֹלוֹת֙ וַיַּ֣עַשׂ שְׁלָמִ֔ים וַיַּ֥עַשׂ מִשְׁתֶּ֖ה לְכָל־עֲבָדָֽיו׃
+TOK: 0:וַיִּקַ֥ץ 1:שְׁלֹמֹ֖ה 2:וְהִנֵּ֣ה 3:חֲל֑וֹם 4:וַיָּב֨וֹא 5:יְרוּשָׁלִַ֜ם 6:וַֽיַּעֲמֹ֣ד׀ 7:לִפְנֵ֣י׀ 8:אֲר֣וֹן 9:בְּרִית־ 10:אֲדֹנָ֗י 11:וַיַּ֤עַל 12:עֹלוֹת֙ 13:וַיַּ֣עַשׂ 14:שְׁלָמִ֔ים 15:וַיַּ֥עַשׂ 16:מִשְׁתֶּ֖ה 17:לְכָל־ 18:עֲבָדָֽיו׃
+EN: Then#0 Solomon awoke, and#0 indeed it had been a#0 dream. So he#0 returned to Jerusalem, stood before the#0 ark of#0 the#1 covenant of#1 the#2 Lord, and#1 offered burnt offerings#0 and#2 peace offerings#1. Then#1 he#1 held a#1 feast for all his servants.
+g 0 = Then#0 + awoke
+g 1 = Solomon
+g 3 = a#0 dream
+g 6 = stood
+g 7 = before
+g 8 = the#0 ark
+g 9 = of#0 the covenant
+g 10 = of#1 the Lord
+g 11 = and#1 offered
+g 12 = burnt offerings
+g 16 = a#1 feast
+g 17 = for all
+g 18 = his servants
+g 2 = and#0 indeed
+g 4 = So he returned + to
+g 5 = Jerusalem
+g 13 = and#2
+g 14 = peace offerings
+g 15 = Then#1 he held
+t it had been = English supplies the subject and copula in the recognition clause.
+
+@ 3:16
+HE: אָ֣ז תָּבֹ֗אנָה שְׁתַּ֛יִם נָשִׁ֥ים זֹנ֖וֹת אֶל־הַמֶּ֑לֶךְ וַֽתַּעֲמֹ֖דְנָה לְפָנָֽיו׃
+TOK: 0:אָ֣ז 1:תָּבֹ֗אנָה 2:שְׁתַּ֛יִם 3:נָשִׁ֥ים 4:זֹנ֖וֹת 5:אֶל־ 6:הַמֶּ֑לֶךְ 7:וַֽתַּעֲמֹ֖דְנָה 8:לְפָנָֽיו׃
+EN: At that time two prostitutes came to the king and stood before him.
+g 0 = At that time
+g 1 = came
+g 2 = two
+g 3 4 = prostitutes
+g 5 = to
+g 6 = the king
+g 7 = and stood
+g 8 = before him
+
+@ 3:17
+HE: וַתֹּ֜אמֶר הָאִשָּׁ֤ה הָֽאַחַת֙ בִּ֣י אֲדֹנִ֔י אֲנִי֙ וְהָאִשָּׁ֣ה הַזֹּ֔את יֹשְׁבֹ֖ת בְּבַ֣יִת אֶחָ֑ד וָאֵלֵ֥ד עִמָּ֖הּ בַּבָּֽיִת׃
+TOK: 0:וַתֹּ֜אמֶר 1:הָאִשָּׁ֤ה 2:הָֽאַחַת֙ 3:בִּ֣י 4:אֲדֹנִ֔י 5:אֲנִי֙ 6:וְהָאִשָּׁ֣ה 7:הַזֹּ֔את 8:יֹשְׁבֹ֖ת 9:בְּבַ֣יִת 10:אֶחָ֑ד 11:וָאֵלֵ֥ד 12:עִמָּ֖הּ 13:בַּבָּֽיִת׃
+EN: One woman#0 said, “Please, my lord, this woman#1 and#0 I#0 live in#0 the#0 same house#0, and#1 I#1 gave birth while she was in#1 the#1 house#1.
+g 0 = said
+g 1 = woman#0
+g 2 = One
+g 3 = Please
+g 4 = my lord
+g 7 = this
+g 8 = live
+g 9 = in#0 + house#0
+g 10 = the#0 same
+g 11 = and#1 I gave birth
+g 12 = while she
+g 13 = in#1 the house
+g 5 = I#0
+g 6 = woman#1 and
+t was = English supplies the copula before the location.
+
+@ 3:18
+HE: וַיְהִ֞י בַּיּ֤וֹם הַשְּׁלִישִׁי֙ לְלִדְתִּ֔י וַתֵּ֖לֶד גַּם־הָאִשָּׁ֣ה הַזֹּ֑את וַאֲנַ֣חְנוּ יַחְדָּ֗ו אֵֽין־זָ֤ר אִתָּ֙נוּ֙ בַּבַּ֔יִת זוּלָתִ֥י שְׁתַּֽיִם־אֲנַ֖חְנוּ בַּבָּֽיִת׃
+TOK: 0:וַיְהִ֞י 1:בַּיּ֤וֹם 2:הַשְּׁלִישִׁי֙ 3:לְלִדְתִּ֔י 4:וַתֵּ֖לֶד 5:גַּם־ 6:הָאִשָּׁ֣ה 7:הַזֹּ֑את 8:וַאֲנַ֣חְנוּ 9:יַחְדָּ֗ו 10:אֵֽין־ 11:זָ֤ר 12:אִתָּ֙נוּ֙ 13:בַּבַּ֔יִת 14:זוּלָתִ֥י 15:שְׁתַּֽיִם־ 16:אֲנַ֖חְנוּ 17:בַּבָּֽיִת׃
+EN: On the#0 third day after I gave birth, this woman also had a baby. We were alone, with no one in the#1 house but the#2 two of us.
+g 1 = On + day
+g 2 = the#0 third
+g 3 = after I gave birth
+g 4 = had a baby
+g 5 = also
+g 8 = We
+g 10 = no
+g 11 = one
+g 12 = with
+g 13 = in the house
+g 14 = but
+g 15 = the#2 two
+g 16 = of us
+g 6 = woman
+g 7 = this
+g 9 = alone
+s 0 = The narrative formula is implicit in the timing clause.
+s 17 = English gives the house location once.
+t were = English supplies the copula before alone.
+
+@ 3:19
+HE: וַיָּ֛מָת בֶּן־הָאִשָּׁ֥ה הַזֹּ֖את לָ֑יְלָה אֲשֶׁ֥ר שָׁכְבָ֖ה עָלָֽיו׃
+TOK: 0:וַיָּ֛מָת 1:בֶּן־ 2:הָאִשָּׁ֥ה 3:הַזֹּ֖את 4:לָ֑יְלָה 5:אֲשֶׁ֥ר 6:שָׁכְבָ֖ה 7:עָלָֽיו׃
+EN: During the night this woman’s son died because she rolled over on him.
+g 0 = died
+g 1 = son
+g 2 = woman’s
+g 3 = this
+g 4 = During the night
+g 5 = because
+g 6 = she rolled over
+g 7 = on him
+
+@ 3:20
+HE: וַתָּקָם֩ בְּת֨וֹךְ הַלַּ֜יְלָה וַתִּקַּ֧ח אֶת־בְּנִ֣י מֵֽאֶצְלִ֗י וַאֲמָֽתְךָ֙ יְשֵׁנָ֔ה וַתַּשְׁכִּיבֵ֖הוּ בְּחֵיקָ֑הּ וְאֶת־בְּנָ֥הּ הַמֵּ֖ת הִשְׁכִּ֥יבָה בְחֵיקִֽי׃
+TOK: 0:וַתָּקָם֩ 1:בְּת֨וֹךְ 2:הַלַּ֜יְלָה 3:וַתִּקַּ֧ח 4:אֶת־ 5:בְּנִ֣י 6:מֵֽאֶצְלִ֗י 7:וַאֲמָֽתְךָ֙ 8:יְשֵׁנָ֔ה 9:וַתַּשְׁכִּיבֵ֖הוּ 10:בְּחֵיקָ֑הּ 11:וְאֶת־ 12:בְּנָ֥הּ 13:הַמֵּ֖ת 14:הִשְׁכִּ֥יבָה 15:בְחֵיקִֽי׃
+EN: So she got up in#0 the#0 middle of the#1 night and#0 took my#0 son#0 from my#1 side while I was asleep. She laid him in#1 her#0 bosom#0 and#1 put her#1 dead son#1 at my#2 bosom#1.
+g 0 = So she got up
+g 1 = in#0 the middle
+g 2 = of the night
+g 3 = and#0 took
+g 5 = my#0 son
+g 6 = from my side
+g 9 = She laid him
+g 10 = in#1 her bosom
+g 15 = at my bosom
+g 7 = while I
+g 8 = was asleep
+g 11 = and#1
+g 12 = her#1 + son#1
+g 13 = dead
+g 14 = put
+s 4 = The direct-object marker has no separate English word.
+
+@ 3:21
+HE: וָאָקֻ֥ם בַּבֹּ֛קֶר לְהֵינִ֥יק אֶת־בְּנִ֖י וְהִנֵּה־מֵ֑ת וָאֶתְבּוֹנֵ֤ן אֵלָיו֙ בַּבֹּ֔קֶר וְהִנֵּ֛ה לֹֽא־הָיָ֥ה בְנִ֖י אֲשֶׁ֥ר יָלָֽדְתִּי׃
+TOK: 0:וָאָקֻ֥ם 1:בַּבֹּ֛קֶר 2:לְהֵינִ֥יק 3:אֶת־ 4:בְּנִ֖י 5:וְהִנֵּה־ 6:מֵ֑ת 7:וָאֶתְבּוֹנֵ֤ן 8:אֵלָיו֙ 9:בַּבֹּ֔קֶר 10:וְהִנֵּ֛ה 11:לֹֽא־ 12:הָיָ֥ה 13:בְנִ֖י 14:אֲשֶׁ֥ר 15:יָלָֽדְתִּי׃
+EN: The next morning, when#0 I#0 got up to nurse my son#0, I#1 discovered he#0 was#0 dead. But when#1 I#2 examined him, I#3 realized that he#1 was#1 not the son#1 I#4 had borne.”
+g 0 = when#0 I got up
+g 1 = The next morning
+g 2 = to nurse
+g 4 = my son
+g 5 = I#1 discovered
+g 10 = I#3 realized
+g 11 = not
+g 15 = I#4 had borne
+g 6 = he#0 was dead
+g 7 = But when I examined
+g 8 = him
+g 12 = he#1 was
+g 13 = the son
+s 3 = The direct-object marker has no separate English word.
+s 9 = English states the morning time once at the start.
+s 14 = English gives the relative clause without the relative marker.
+t that = English supplies a connector for the content of the realization.
+
+@ 3:22
+HE: וַתֹּאמֶר֩ הָאִשָּׁ֨ה הָאַחֶ֜רֶת לֹ֣א כִ֗י בְּנִ֤י הַחַי֙ וּבְנֵ֣ךְ הַמֵּ֔ת וְזֹ֤את אֹמֶ֙רֶת֙ לֹ֣א כִ֔י בְּנֵ֥ךְ הַמֵּ֖ת וּבְנִ֣י הֶחָ֑י וַתְּדַבֵּ֖רְנָה לִפְנֵ֥י הַמֶּֽלֶךְ׃
+TOK: 0:וַתֹּאמֶר֩ 1:הָאִשָּׁ֨ה 2:הָאַחֶ֜רֶת 3:לֹ֣א 4:כִ֗י 5:בְּנִ֤י 6:הַחַי֙ 7:וּבְנֵ֣ךְ 8:הַמֵּ֔ת 9:וְזֹ֤את 10:אֹמֶ֙רֶת֙ 11:לֹ֣א 12:כִ֔י 13:בְּנֵ֥ךְ 14:הַמֵּ֖ת 15:וּבְנִ֣י 16:הֶחָ֑י 17:וַתְּדַבֵּ֖רְנָה 18:לִפְנֵ֥י 19:הַמֶּֽלֶךְ׃
+EN: “No#0,” said the#0 other woman#0, “the#1 living#0 one#0 is#0 my son#0 and#0 the#2 dead#0 one#1 is#1 your son#1.”  But the#3 first woman#1 insisted, “No#1, the#4 dead#1 one#2 is#2 yours and#1 the#5 living#1 one#3 is#3 mine.” So they argued before the#6 king.
+g 0 = said
+g 3 = No#0
+g 5 = my son
+g 6 = the#1 living one
+g 9 = But the first woman
+g 10 = insisted
+g 11 = No#1
+g 13 = yours
+g 14 = the#4 dead one
+g 15 = and#1 + mine
+g 16 = the#5 living one
+g 17 = So they argued
+g 18 = before
+g 19 = the#6 king
+g 1 = the#0 + woman#0
+g 2 = other
+g 7 = and#0 + your son
+g 8 = the#2 dead one
+s 4 12 = English leaves the emphatic particles implicit in the disagreement.
+t is#0 = English supplies the copula before the statement of kinship.
+t is#1 = English supplies the copula before the statement of kinship.
+t is#2 = English supplies the copula before the predicate possessive.
+t is#3 = English supplies the copula before the predicate possessive.
+
+@ 3:23
+HE: וַיֹּ֣אמֶר הַמֶּ֔לֶךְ זֹ֣את אֹמֶ֔רֶת זֶה־בְּנִ֥י הַחַ֖י וּבְנֵ֣ךְ הַמֵּ֑ת וְזֹ֤את אֹמֶ֙רֶת֙ לֹ֣א כִ֔י בְּנֵ֥ךְ הַמֵּ֖ת וּבְנִ֥י הֶחָֽי׃
+TOK: 0:וַיֹּ֣אמֶר 1:הַמֶּ֔לֶךְ 2:זֹ֣את 3:אֹמֶ֔רֶת 4:זֶה־ 5:בְּנִ֥י 6:הַחַ֖י 7:וּבְנֵ֣ךְ 8:הַמֵּ֑ת 9:וְזֹ֤את 10:אֹמֶ֙רֶת֙ 11:לֹ֣א 12:כִ֔י 13:בְּנֵ֥ךְ 14:הַמֵּ֖ת 15:וּבְנִ֥י 16:הֶחָֽי׃
+EN: Then the king replied, “This woman#0 says#0, ‘My son#0 is#0 alive#0 and#0 yours is#1 dead#0,’ but that woman#1 says#1, ‘No, your son#1 is#2 dead#1 and#1 mine is#3 alive#1.’”
+g 0 = Then + replied
+g 1 = the king
+g 5 = My son
+g 6 = alive#0
+g 7 = and#0 yours
+g 11 = No
+g 13 = your son
+g 15 = and#1 mine
+g 16 = alive#1
+g 2 = This woman
+g 3 = says#0
+g 8 = dead#0
+g 9 = but that woman
+g 10 = says#1
+g 14 = dead#1
+s 4 = English makes the demonstrative's referent explicit in the surrounding clause.
+s 12 = English gives the emphasis by means of the opposition.
+t is#0 = English supplies the copula before the adjective.
+t is#1 = English supplies the copula before the adjective.
+t is#2 = English supplies the copula before the adjective.
+t is#3 = English supplies the copula before the adjective.
+
+@ 3:24
+HE: וַיֹּ֥אמֶר הַמֶּ֖לֶךְ קְח֣וּ לִי־חָ֑רֶב וַיָּבִ֥אוּ הַחֶ֖רֶב לִפְנֵ֥י הַמֶּֽלֶךְ׃
+TOK: 0:וַיֹּ֥אמֶר 1:הַמֶּ֖לֶךְ 2:קְח֣וּ 3:לִי־ 4:חָ֑רֶב 5:וַיָּבִ֥אוּ 6:הַחֶ֖רֶב 7:לִפְנֵ֥י 8:הַמֶּֽלֶךְ׃
+EN: The king continued, “Bring me a#0 sword#0.” So they brought him a#1 sword#1,
+g 0 = continued
+g 1 = The king
+g 2 = Bring
+g 3 = me
+g 4 = a#0 sword
+g 6 = a#1 sword
+g 5 = So they brought
+g 7 8 = him
+
+@ 3:25
+HE: וַיֹּ֣אמֶר הַמֶּ֔לֶךְ גִּזְר֛וּ אֶת־הַיֶּ֥לֶד הַחַ֖י לִשְׁנָ֑יִם וּתְנ֤וּ אֶֽת־הַחֲצִי֙ לְאַחַ֔ת וְאֶֽת־הַחֲצִ֖י לְאֶחָֽת׃
+TOK: 0:וַיֹּ֣אמֶר 1:הַמֶּ֔לֶךְ 2:גִּזְר֛וּ 3:אֶת־ 4:הַיֶּ֥לֶד 5:הַחַ֖י 6:לִשְׁנָ֑יִם 7:וּתְנ֤וּ 8:אֶֽת־ 9:הַחֲצִי֙ 10:לְאַחַ֔ת 11:וְאֶֽת־ 12:הַחֲצִ֖י 13:לְאֶחָֽת׃
+EN: and#0 the#0 king declared, “Cut the#1 living child in two and#1 give half#0 to#0 one and#2 half#1 to#1 the#2 other.”
+g 0 = and#0 + declared
+g 1 = the#0 king
+g 2 = Cut
+g 6 = in two
+g 7 = and#1 give
+g 9 = half#0
+g 10 = to#0 one
+g 11 = and#2
+g 12 = half#1
+g 13 = to#1 the other
+g 4 = the#1 + child
+g 5 = living
+s 3 8 = These direct-object markers have no separate English words.
+
+@ 3:26
+HE: וַתֹּ֣אמֶר הָאִשָּׁה֩ אֲשֶׁר־בְּנָ֨הּ הַחַ֜י אֶל־הַמֶּ֗לֶךְ כִּֽי־נִכְמְר֣וּ רַחֲמֶיהָ֮ עַל־בְּנָהּ֒ וַתֹּ֣אמֶר׀ בִּ֣י אֲדֹנִ֗י תְּנוּ־לָהּ֙ אֶת־הַיָּל֣וּד הַחַ֔י וְהָמֵ֖ת אַל־תְּמִיתֻ֑הוּ וְזֹ֣את אֹמֶ֗רֶת גַּם־לִ֥י גַם־לָ֛ךְ לֹ֥א יִהְיֶ֖ה גְּזֹֽרוּ׃
+TOK: 0:וַתֹּ֣אמֶר 1:הָאִשָּׁה֩ 2:אֲשֶׁר־ 3:בְּנָ֨הּ 4:הַחַ֜י 5:אֶל־ 6:הַמֶּ֗לֶךְ 7:כִּֽי־ 8:נִכְמְר֣וּ 9:רַחֲמֶיהָ֮ 10:עַל־ 11:בְּנָהּ֒ 12:וַתֹּ֣אמֶר׀ 13:בִּ֣י 14:אֲדֹנִ֗י 15:תְּנוּ־ 16:לָהּ֙ 17:אֶת־ 18:הַיָּל֣וּד 19:הַחַ֔י 20:וְהָמֵ֖ת 21:אַל־ 22:תְּמִיתֻ֑הוּ 23:וְזֹ֣את 24:אֹמֶ֗רֶת 25:גַּם־ 26:לִ֥י 27:גַם־ 28:לָ֛ךְ 29:לֹ֥א 30:יִהְיֶ֖ה 31:גְּזֹֽרוּ׃
+EN: Then the#0 woman#0 whose son#0 was alive spoke to the#1 king because she#0 yearned with compassion for her#0 son#1. “Please, my lord,” she#1 said#0, “give her#1 the#2 living baby. Do not kill him#0!”  But the#3 other woman#1 said#1, “He will be neither mine nor yours. Cut him#1 in two!”
+g 0 = Then + spoke
+g 1 = the#0 woman
+g 2 = whose
+g 3 = son#0
+g 5 = to
+g 6 = the#1 king
+g 7 = because
+g 8 = she#0 yearned
+g 9 = with compassion
+g 10 = for
+g 11 = her#0 son
+g 12 = she#1 said
+g 13 = Please
+g 14 = my lord
+g 15 = give
+g 16 = her#1
+g 21 = Do not
+g 22 = kill him
+g 24 = said#1
+g 26 = mine
+g 27 = nor
+g 28 = yours
+g 29 = neither
+g 30 = He will be
+g 4 = alive
+g 18 = the#2 + baby
+g 19 = living
+g 23 = But the other woman
+g 31 = Cut + in two
+s 17 = The direct-object marker has no separate English word.
+s 20 = BSB leaves the emphatic infinitive unstated in the negative command.
+s 25 = English encodes the first half of the paired possession through neither.
+t was = English supplies the copula before the adjective.
+t him#1 = English supplies the object of cut.
+
+@ 3:27
+HE: וַיַּ֨עַן הַמֶּ֜לֶךְ וַיֹּ֗אמֶר תְּנוּ־לָהּ֙ אֶת־הַיָּל֣וּד הַחַ֔י וְהָמֵ֖ת לֹ֣א תְמִיתֻ֑הוּ הִ֖יא אִמּֽוֹ׃
+TOK: 0:וַיַּ֨עַן 1:הַמֶּ֜לֶךְ 2:וַיֹּ֗אמֶר 3:תְּנוּ־ 4:לָהּ֙ 5:אֶת־ 6:הַיָּל֣וּד 7:הַחַ֔י 8:וְהָמֵ֖ת 9:לֹ֣א 10:תְמִיתֻ֑הוּ 11:הִ֖יא 12:אִמּֽוֹ׃
+EN: Then the#0 king gave his#0 ruling: “Give the#1 living baby to the#2 first woman. By no means should you kill him; she is his#1 mother.”
+g 3 = Give
+g 4 = to the first woman
+g 8 10 = should you kill him
+g 9 = By no means
+g 11 = she
+g 12 = his#1 mother
+g 0 2 = Then + gave + ruling
+g 1 = the#0 king
+g 6 = the#1 + baby
+g 7 = living
+s 5 = The direct-object marker has no separate English word.
+t his#0 = English supplies the possessive in the ruling expression.
+t is = English supplies the copula before the kinship term.
+
+@ 3:28
+HE: וַיִּשְׁמְע֣וּ כָל־יִשְׂרָאֵ֗ל אֶת־הַמִּשְׁפָּט֙ אֲשֶׁ֣ר שָׁפַ֣ט הַמֶּ֔לֶךְ וַיִּֽרְא֖וּ מִפְּנֵ֣י הַמֶּ֑לֶךְ כִּ֣י רָא֔וּ כִּֽי־חָכְמַ֧ת אֱלֹהִ֛ים בְּקִרְבּ֖וֹ לַעֲשׂ֥וֹת מִשְׁפָּֽט׃
+TOK: 0:וַיִּשְׁמְע֣וּ 1:כָל־ 2:יִשְׂרָאֵ֗ל 3:אֶת־ 4:הַמִּשְׁפָּט֙ 5:אֲשֶׁ֣ר 6:שָׁפַ֣ט 7:הַמֶּ֔לֶךְ 8:וַיִּֽרְא֖וּ 9:מִפְּנֵ֣י 10:הַמֶּ֑לֶךְ 11:כִּ֣י 12:רָא֔וּ 13:כִּֽי־ 14:חָכְמַ֧ת 15:אֱלֹהִ֛ים 16:בְּקִרְבּ֖וֹ 17:לַעֲשׂ֥וֹת 18:מִשְׁפָּֽט׃
+EN: When all Israel heard of#0 the#0 judgment the#1 king had given, they#0 stood in#0 awe of#1 him#0, for they#1 saw that the#2 wisdom of#2 God was in#1 him#1 to administer justice.
+g 1 = all
+g 2 = Israel
+g 6 = had given
+g 7 = the#1 king
+g 8 = they#0 stood in awe
+g 9 = of#1
+g 10 = him#0
+g 11 = for
+g 12 = they#1 saw
+g 13 = that
+g 14 = the#2 wisdom
+g 15 = of#2 God
+g 16 = in#1 him
+g 17 = to administer
+g 18 = justice
+g 0 = When + heard of
+g 4 = the#0 judgment
+s 3 = The direct-object marker has no separate English word.
+s 5 = English gives the judgment clause without a relative connector.
+t was = English supplies the copula for the location of wisdom.
