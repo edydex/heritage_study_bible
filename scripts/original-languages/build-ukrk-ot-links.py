@@ -125,40 +125,66 @@ def brief(row, words):
     return ' '.join(f'{i}:{word.group()}' for i, word in enumerate(words(row)))
 
 
+def selected_source_rows(sources, refs):
+    require(len(set(refs)) == len(refs), 'A source reference can only appear once per target verse')
+    require(all(ref in sources for ref in refs), f'Unknown Hebrew reference in {refs}')
+    return [(ref, visible(sources[ref]['text'])) for ref in refs]
+
+
+def source_word_parts(parts):
+    return [(ref, text, word) for ref, text in parts for word in source_words(text)]
+
+
+def variant_records(corpus, book, refs):
+    return {key: row for ref in refs for key, row in corpus.variants.get((book, ref), {}).items()}
+
+
 def editor(corpus, book, chapter, reference_map):
     sources, targets = corpus.book(book)
-    refs = corpus.chapter(book, chapter)
-    require(reference_map.keys() <= set(refs), 'Reference map contains rows outside this chapter')
+    chapter_refs = corpus.chapter(book, chapter)
+    require(reference_map.keys() <= set(chapter_refs), 'Reference map contains rows outside this chapter')
     gloss_path = corpus.root / GLOSS / f'{slug(book)}.json'
     gloss = read(gloss_path)['verses'] if gloss_path.is_file() else {}
     lines = [f'# UKRK OT {book} {chapter}',
              '# g Hebrew indices = Ukrainian indices (+ between non-contiguous ranges)',
              '# s Hebrew indices = reason | t Ukrainian indices = reason',
              '# v variant-id = source-text, follow-G, follow-Q, follow-S, or uncertain']
-    for ref in refs:
+    for ref in chapter_refs:
         src_ref = reference_map.get(ref, ref if ref in sources else None)
-        require(src_ref is None or src_ref in sources, f'{book} {ref}: unknown source {src_ref}')
-        source = visible(sources[src_ref]['text']) if src_ref else ''
+        refs = src_ref if isinstance(src_ref, list) else [src_ref] if src_ref else []
+        parts = selected_source_rows(sources, refs)
         target = visible(targets[ref]['text'])
-        lines.extend(['', f"@ {ref} <- {src_ref or 'absent'}", f'# HE: {brief(source, source_words)}',
+        numbered = source_word_parts(parts)
+        words = ' '.join(f'{i}:{word.group()}' for i, (_, _, word) in enumerate(numbered))
+        source_label = ','.join(refs) or 'absent'
+        lines.extend(['', f'@ {ref} <- {source_label}', f'# HE: {words}',
                       f'# UK: {brief(target, target_words)}'])
-        if src_ref:
-            lines.append('# Source refs: ' + ', '.join(sources[src_ref].get('sourceRefs', [])))
-        hint = gloss.get(src_ref)
-        if hint and hint['sourceText'] == source:
-            offsets = {w.start(): str(i) for i, w in enumerate(source_words(source))}
-            phrases = []
-            for group in hint['groups']:
-                keys = ','.join(offsets[a] for a, _ in group.get('sourceRanges', [group['source']]))
-                words = ' + '.join(hint['targetText'][a:b] for a, b in group.get('targetRanges', [group['target']]))
-                phrases.append(f'{keys}:{words}')
-            lines.append('# BSB gloss only: ' + ' | '.join(phrases))
-        for record in corpus.variants.get((book, src_ref), {}).values():
+        base = 0
+        for source_ref, source in parts:
+            lines.append('# Source refs: ' + ', '.join(sources[source_ref].get('sourceRefs', [])))
+            source_tokens = source_words(source)
+            end = base + len(source_tokens)
+            if len(parts) > 1:
+                lines.append(f'# Hebrew indices {base}–{end - 1}: {source_ref}')
+            hint = gloss.get(source_ref)
+            if hint and hint['sourceText'] == source:
+                offsets = {w.start(): str(base + i) for i, w in enumerate(source_tokens)}
+                phrases = []
+                for group in hint['groups']:
+                    keys = ','.join(offsets[a] for a, _ in group.get('sourceRanges', [group['source']]))
+                    words = ' + '.join(hint['targetText'][a:b] for a, b in group.get('targetRanges', [group['target']]))
+                    phrases.append(f'{keys}:{words}')
+                label = '# BSB gloss only:' if len(parts) == 1 else f'# BSB gloss only ({source_ref}):'
+                lines.append(f"{label} " + ' | '.join(phrases))
+            for reading in sources[source_ref].get('variants', []):
+                label = '# Qere' if len(parts) == 1 else f'# Qere {source_ref}'
+                written = reading.get('written') or '(absent)'
+                read_form = reading.get('reading') or '(absent)'
+                lines.append(f'{label}: written {written}; read {read_form}')
+            base = end
+        for record in variant_records(corpus, book, refs).values():
             readings = '; '.join(f"{row['witness']}: {row.get('gloss', '')}" for row in record['readings'])
             lines.append(f"# Witness {record['id']}: {readings}")
-        if src_ref:
-            for reading in sources[src_ref].get('variants', []):
-                lines.append(f"# Qere: written {reading.get('written') or '(absent)'}; read {reading.get('reading') or '(absent)'}")
     return '\n'.join(lines) + '\n'
 
 
@@ -188,18 +214,25 @@ def span(text, word):
 def resolve_verse(corpus, book, ref, row):
     sources, targets = corpus.book(book)
     source_ref = row['sourceReference']
-    require(source_ref is None or source_ref in sources, f'Unknown Hebrew reference {source_ref}')
-    source = visible(sources[source_ref]['text']) if source_ref else ''
+    supplemental = row.get('additionalSources', [])
+    require(source_ref or not supplemental, 'A combined source needs a primary reference')
+    refs = [source_ref, *(part['reference'] for part in supplemental)] if source_ref else []
+    parts = selected_source_rows(sources, refs)
+    source_texts = dict(parts)
+    source = source_texts.get(source_ref, '')
     target = visible(targets[ref]['text'])
     require(row['sourceText'] == source and row['targetText'] == target, 'Installed verse text changed')
-    sources_by_index = {i: w for i, w in enumerate(source_words(source)) if HEBREW_LETTER.search(w.group())}
+    require(all(part['text'] == source_texts[part['reference']] for part in supplemental),
+            'Installed supplemental Hebrew text changed')
+    sources_by_index = {i: part for i, part in enumerate(source_word_parts(parts))
+                        if HEBREW_LETTER.search(part[2].group())}
     targets_by_index = dict(enumerate(target_words(target)))
     used_source, used_target = set(), set()
     groups, source_notes, target_notes = [], [], []
     reference = dict(zip(('chapter', 'verse'), ref_key(source_ref))) if source_ref else None
     for group in row['groups']:
         words = take(group['sourceTokens'], sources_by_index, used_source, 'Hebrew')
-        source_ranges = [span(source, word) for word in words]
+        source_ranges = [span(text, word) for _, text, word in words]
         require(group['targetTokens'], 'Group needs a Ukrainian phrase')
         targets_spans = []
         for indices in group['targetTokens']:
@@ -213,24 +246,29 @@ def resolve_verse(corpus, book, ref, row):
             item['sourceRanges'] = source_ranges
         if len(targets_spans) > 1:
             item['targetRanges'] = targets_spans
-        if source_ref != ref:
+        if source_ref != ref or any(word_ref != source_ref for word_ref, _, _ in words):
             item['sourceAnchors'] = [
-                {**reference, 'startOffset': a, 'endOffset': b, 'text': word.group()}
-                for (a, b), word in zip(source_ranges, words)
+                dict(zip(('chapter', 'verse'), ref_key(word_ref)),
+                     startOffset=a, endOffset=b, text=word.group())
+                for (a, b), (word_ref, _, word) in zip(source_ranges, words, strict=True)
             ]
         if group.get('note'):
             item['note'] = group['note']
         groups.append(item)
-    for key, text, words, used, notes in (
-        ('unmappedSource', source, sources_by_index, used_source, source_notes),
-        ('unmappedTarget', target, targets_by_index, used_target, target_notes),
+    for key, words, used, notes in (
+        ('unmappedSource', sources_by_index, used_source, source_notes),
+        ('unmappedTarget', targets_by_index, used_target, target_notes),
     ):
         for note in row[key]:
             require(note['reason'].strip() and not note['reason'].lower().startswith('draft:'),
                     'A reviewed unlinked word needs a specific reason')
             for word in take(note['tokens'], words, used, key):
-                a, b = span(text, word)
-                loc = reference if key == 'unmappedSource' else {}
+                if key == 'unmappedSource':
+                    word_ref, text, token = word
+                    loc = dict(zip(('chapter', 'verse'), ref_key(word_ref)))
+                else:
+                    text, token, loc = target, word, {}
+                a, b = span(text, token)
                 notes.append({**loc, 'startOffset': a, 'endOffset': b, 'reason': note['reason']})
     require(used_source == sources_by_index.keys() and used_target == targets_by_index.keys(),
             f'Unaccounted for word indices: Hebrew {sorted(sources_by_index.keys() - used_source)}; '
@@ -240,7 +278,7 @@ def resolve_verse(corpus, book, ref, row):
                         'targetNotes': sorted(target_notes, key=lambda n: n['startOffset']),
                         'completeAccounting': True}}
     decisions = row.get('variantReadings', {})
-    actual_variants = corpus.variants.get((book, source_ref), {})
+    actual_variants = variant_records(corpus, book, refs)
     require(decisions.keys() == actual_variants.keys(), 'Record the UKRK decision for each registered Hebrew variant')
     for record_id, decision in decisions.items():
         record = actual_variants[record_id]
@@ -254,9 +292,10 @@ def resolve_verse(corpus, book, ref, row):
             ids = [record[k] for k in ('afterWordId', 'beforeWordId') if record.get(k)]
         for word_id in ids:
             anchor = corpus.variant_anchors.get(word_id)
-            require(anchor and anchor['book'] == book and f"{anchor['chapter']}:{anchor['verse']}" == source_ref,
-                    f'{record_id}: cannot verify variant anchor {word_id} in the selected Hebrew verse')
-            require(any(note['startOffset'] <= anchor['start'] and note['endOffset'] >= anchor['end']
+            require(anchor and anchor['book'] == book and f"{anchor['chapter']}:{anchor['verse']}" in refs,
+                    f'{record_id}: cannot verify variant anchor {word_id} in the selected Hebrew verses')
+            require(any(note['chapter'] == anchor['chapter'] and note['verse'] == anchor['verse']
+                        and note['startOffset'] <= anchor['start'] and note['endOffset'] >= anchor['end']
                         and record_id in note['reason'] for note in source_notes),
                     f'{record_id}: matching source words must remain unlinked')
         if record['kind'] != 'omission':
@@ -294,15 +333,20 @@ def compile_editor(corpus, text):
     for line in lines[1:]:
         if not line or line.startswith('#'):
             continue
-        match = re.fullmatch(r'@ (\d+:\d+) <- (\d+:\d+|absent)', line)
+        match = re.fullmatch(r'@ (\d+:\d+) <- ((?:\d+:\d+)(?:,\d+:\d+)*|absent)', line)
         if match:
             ref, src_ref = match.groups()
-            src_ref = None if src_ref == 'absent' else src_ref
+            refs = src_ref.split(',') if src_ref != 'absent' else []
             require(ref in targets and ref not in rows, f'Unknown or repeated UKRK verse {ref}')
-            require(src_ref is None or src_ref in sources, f'Unknown Hebrew verse {src_ref}')
-            current = {'sourceReference': src_ref, 'sourceText': visible(sources[src_ref]['text']) if src_ref else '',
+            sources_for_row = selected_source_rows(sources, refs)
+            source_ref, source_text = sources_for_row[0] if sources_for_row else (None, '')
+            current = {'sourceReference': source_ref, 'sourceText': source_text,
                        'targetText': visible(targets[ref]['text']), 'groups': [], 'unmappedSource': [],
                        'unmappedTarget': [], 'variantReadings': {}}
+            if len(sources_for_row) > 1:
+                current['additionalSources'] = [
+                    {'reference': reference, 'text': text} for reference, text in sources_for_row[1:]
+                ]
             rows[ref] = current
             continue
         match = re.fullmatch(r'([gstv]) (.+?) = (.+)', line)

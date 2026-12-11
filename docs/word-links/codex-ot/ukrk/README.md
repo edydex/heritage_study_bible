@@ -100,7 +100,22 @@ python3 scripts/original-languages/build-ukrk-ot-links.py build --output /tmp/uk
 
 `compile` uses chapter, word indices and source references against the
 installed text. Provide an editor with a verse-by-verse reviewed choice.
-Use `--reference-map` with `draft` for known shifts. The peer works through
+Use `--reference-map` with `draft` for known shifts. Use an array when
+an installed Ukrainian verse spans multiple Hebrew rows. For example,
+in Esther 1 the map value `"1:8": ["1:8", "1:7"]` retains the primary Hebrew
+row and adds an exact reference for the transferred wording. The editor
+lists the source ranges separately. Every linked word keeps its actual
+chapter, verse and local offset. If another Ukrainian row renders part of
+the same Hebrew reference, mark those words as accounted for at their
+other target row and link them only where they are rendered.
+
+A psalm title stored in an installed Hebrew superscription can be
+included as a supplemental reference such as `["3:1", "3:0"]`. The
+review keeps the complete installed Ukrainian row. The reader still
+needs to project its title and verse body and to admit the Hebrew verse-0
+anchors before this mapping can be used in the displayed rows.
+
+The peer works through
 each verse from the author file and writes a separate note. A single
 reviewer's file can compile and check but it stays outside the build
 registry. The registry pins the final chapter and both review notes by

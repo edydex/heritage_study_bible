@@ -63,6 +63,45 @@ class UkrainianOldTestamentLinksTest(unittest.TestCase):
                          ["сім'я", 'м’ясо', 'обʼєкт', 'пе́рший'])
         self.assertEqual(BUILDER.js_range('𐤀 א', 2, 3), [3, 4])
 
+    def test_ukrainian_psalm_row_can_link_body_and_hebrew_superscription(self):
+        draft = BUILDER.editor(self.corpus, 'Psalms', 3, {'3:1': ['3:1', '3:0']})
+        self.assertIn('@ 3:1 <- 3:1,3:0', draft)
+        self.assertIn('# Source refs: Ps.3.2', draft)
+        self.assertIn('# Source refs: Ps.3.1', draft)
+        source, target = self.corpus.book('Psalms')
+        body = source['3:1']['text']
+        title = source['3:0']['text']
+        raw = BUILDER.visible(target['3:1']['text'])
+        source_parts = [('3:1', body), ('3:0', title)]
+        title_offset = len(BUILDER.source_words(body))
+        row = {
+            'sourceReference': '3:1',
+            'sourceText': body,
+            'additionalSources': [{'reference': '3:0', 'text': title}],
+            'targetText': raw,
+            'groups': [{'sourceTokens': [title_offset], 'targetTokens': [[1]]}],
+            'unmappedSource': [{
+                'tokens': [i for i, (_, _, word) in enumerate(BUILDER.source_word_parts(source_parts))
+                           if i != title_offset and BUILDER.HEBREW_LETTER.search(word.group())],
+                'reason': 'Fixture limits correspondence to the title noun.',
+            }],
+            'unmappedTarget': [{
+                'tokens': [i for i in range(len(BUILDER.target_words(raw))) if i != 1],
+                'reason': 'Fixture limits correspondence to the title noun.',
+            }],
+        }
+        published = BUILDER.resolve_verse(self.corpus, 'Psalms', '3:1', row)
+        self.assertEqual(published['sourceText'], body)
+        self.assertEqual(published['groups'][0]['sourceAnchors'][0], {
+            'chapter': 3, 'verse': 0, 'startOffset': 0,
+            'endOffset': len(BUILDER.source_words(title)[0].group()),
+            'text': BUILDER.source_words(title)[0].group(),
+        })
+        self.assertEqual({n['verse'] for n in published['review']['sourceNotes']}, {0, 1})
+        row['additionalSources'][0]['text'] = body
+        with self.assertRaisesRegex(ValueError, 'supplemental Hebrew text changed'):
+            BUILDER.resolve_verse(self.corpus, 'Psalms', '3:1', row)
+
     def test_compile_requires_every_word(self):
         draft = BUILDER.editor(self.corpus, 'Ruth', 1, {})
         self.assertIn('# Witness ruth-1-14:', draft)
