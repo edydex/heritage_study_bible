@@ -196,11 +196,13 @@ def editor(corpus, book, chapter, reference_map):
                 read_form = reading.get('reading') or '(absent)'
                 lines.append(f'{label}: written {written}; read {read_form}')
             base = end
-        required = variant_records(corpus, book, refs)
-        optional = ranged_variant_candidates(corpus, book, refs or [ref])
-        for key, record in (required | optional).items():
+        required = variant_records(corpus, book, refs[:1])
+        supplemental = variant_records(corpus, book, refs[1:])
+        ranged = ranged_variant_candidates(corpus, book, refs or [ref])
+        for key, record in (required | supplemental | ranged).items():
             readings = '; '.join(f"{row['witness']}: {row.get('gloss', '')}" for row in record['readings'])
-            label = "Ranged witness candidate" if key in optional else "Witness"
+            label = ("Ranged witness candidate" if key in ranged else
+                     "Supplemental witness candidate" if key in supplemental else "Witness")
             lines.append(f"# {label} {key}: {readings}")
     return '\n'.join(lines) + '\n'
 
@@ -295,8 +297,8 @@ def resolve_verse(corpus, book, ref, row):
                         'targetNotes': sorted(target_notes, key=lambda n: n['startOffset']),
                         'completeAccounting': True}}
     decisions = row.get('variantReadings', {})
-    actual_variants = variant_records(corpus, book, refs)
-    optional = ranged_variant_candidates(corpus, book, refs or [ref])
+    actual_variants = variant_records(corpus, book, refs[:1])
+    optional = variant_records(corpus, book, refs[1:]) | ranged_variant_candidates(corpus, book, refs or [ref])
     require(actual_variants.keys() <= decisions.keys() <= (actual_variants | optional).keys(),
             'Record the UKRK decision for each registered Hebrew variant')
     actual_variants.update({key: optional[key] for key in decisions.keys() - actual_variants.keys()})

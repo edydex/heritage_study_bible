@@ -213,6 +213,34 @@ class UkrainianOldTestamentLinksTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'Record the UKRK decision'):
                 BUILDER.resolve_verse(self.corpus, 'Judges', ref, row)
 
+    def test_supplemental_row_does_not_duplicate_its_untouched_variant(self):
+        sources, targets = self.corpus.book('Judges')
+        ref, extra = '10:11', '10:12'
+        source_text = BUILDER.visible(sources[ref]['text'])
+        extra_text = BUILDER.visible(sources[extra]['text'])
+        target_text = BUILDER.visible(targets[ref]['text'])
+        row = {
+            'sourceReference': ref,
+            'sourceText': source_text,
+            'additionalSources': [{'reference': extra, 'text': extra_text}],
+            'targetText': target_text,
+            'groups': [],
+            'unmappedSource': [{
+                'tokens': list(range(len(BUILDER.source_words(source_text)) +
+                                     len(BUILDER.source_words(extra_text)))),
+                'reason': 'Fixture exercises only variant ownership across source rows.',
+            }],
+            'unmappedTarget': [{
+                'tokens': list(range(len(BUILDER.target_words(target_text)))),
+                'reason': 'Fixture exercises only variant ownership across source rows.',
+            }],
+        }
+        draft = BUILDER.editor(self.corpus, 'Judges', 10, {ref: [ref, extra]})
+        self.assertIn('# Supplemental witness candidate judg-10-12:', draft)
+        self.assertEqual(draft.count('# Witness judg-10-12:'), 1)
+        result = BUILDER.resolve_verse(self.corpus, 'Judges', ref, row)
+        self.assertNotIn('variantReadings', result['review'])
+
     def test_compile_requires_every_word(self):
         draft = BUILDER.editor(self.corpus, 'Ruth', 1, {})
         self.assertIn('# Witness ruth-1-14:', draft)

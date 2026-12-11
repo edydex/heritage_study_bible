@@ -96,7 +96,9 @@ editor file adds these decisions to each verse:
   to its own translation. For a record spanning multiple Hebrew verses,
   the editor lists it as a ranged candidate. Record its decision at the
   Ukrainian row containing the variant wording. A range decision must
-  still be supported by the registered Hebrew anchors.
+  still be supported by the registered Hebrew anchors. A supplemental
+  row can have a variant affecting words translated in its own verse.
+  Mark the scenario only on the row containing the affected wording.
 
 Run from the repository root:
 
