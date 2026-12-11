@@ -1,0 +1,499 @@
+# Old Testament BSB review: 1 Samuel 4
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 4:1
+HE: וַיְהִ֥י דְבַר־שְׁמוּאֵ֖ל לְכָל־יִשְׂרָאֵ֑ל וַיֵּצֵ֣א יִשְׂרָאֵל֩ לִקְרַ֨את פְּלִשְׁתִּ֜ים לַמִּלְחָמָ֗ה וַֽיַּחֲנוּ֙ עַל־הָאֶ֣בֶן הָעֵ֔זֶר וּפְלִשְׁתִּ֖ים חָנ֥וּ בַאֲפֵֽק׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:שְׁמוּאֵ֖ל 3:לְכָל־ 4:יִשְׂרָאֵ֑ל 5:וַיֵּצֵ֣א 6:יִשְׂרָאֵל֩ 7:לִקְרַ֨את 8:פְּלִשְׁתִּ֜ים 9:לַמִּלְחָמָ֗ה 10:וַֽיַּחֲנוּ֙ 11:עַל־ 12:הָאֶ֣בֶן 13:הָעֵ֔זֶר 14:וּפְלִשְׁתִּ֖ים 15:חָנ֥וּ 16:בַאֲפֵֽק׃
+EN: Thus the#0 word of Samuel came to#0 all Israel.  Now the#1 Israelites went out to#1 meet the#2 Philistines#0 in battle and camped#0 at#0 Ebenezer, while the#3 Philistines#1 camped#1 at#1 Aphek.
+g 2 = of Samuel
+g 3 = to#0 all
+g 4 = Israel
+g 5 = Now + went out
+g 6 = the#1 Israelites
+g 7 = to#1 meet
+g 8 = the#2 Philistines
+g 9 = in battle
+g 10 = and camped
+g 11 = at#0
+g 12 13 = Ebenezer
+g 14 = while the Philistines
+g 15 = camped#1
+g 16 = at#1 Aphek
+g 0 = Thus + came
+g 1 = the#0 word
+
+@ 4:2
+HE: וַיַּעַרְכ֨וּ פְלִשְׁתִּ֜ים לִקְרַ֣את יִשְׂרָאֵ֗ל וַתִּטֹּשׁ֙ הַמִּלְחָמָ֔ה וַיִּנָּ֥גֶף יִשְׂרָאֵ֖ל לִפְנֵ֣י פְלִשְׁתִּ֑ים וַיַּכּ֤וּ בַמַּֽעֲרָכָה֙ בַּשָּׂדֶ֔ה כְּאַרְבַּ֥עַת אֲלָפִ֖ים אִֽישׁ׃
+TOK: 0:וַיַּעַרְכ֨וּ 1:פְלִשְׁתִּ֜ים 2:לִקְרַ֣את 3:יִשְׂרָאֵ֗ל 4:וַתִּטֹּשׁ֙ 5:הַמִּלְחָמָ֔ה 6:וַיִּנָּ֥גֶף 7:יִשְׂרָאֵ֖ל 8:לִפְנֵ֣י 9:פְלִשְׁתִּ֑ים 10:וַיַּכּ֤וּ 11:בַמַּֽעֲרָכָה֙ 12:בַּשָּׂדֶ֔ה 13:כְּאַרְבַּ֥עַת 14:אֲלָפִ֖ים 15:אִֽישׁ׃
+EN: The Philistines#0 arrayed themselves against Israel#0, and as the#0 battle spread, Israel#1 was defeated by the#1 Philistines#1, who struck down about four thousand men on the#2 battlefield.
+g 0 = arrayed themselves
+g 1 = The Philistines
+g 2 = against
+g 3 = Israel#0
+g 6 = was defeated
+g 7 = Israel#1
+g 8 = by
+g 9 = the#1 Philistines
+g 13 = about four
+g 14 = thousand
+g 15 = men
+g 4 = and + spread
+g 5 = the#0 battle
+g 10 = struck down
+g 11 12 = on the battlefield
+t as = BSB supplies the temporal connector for the battle clause.
+t who = BSB supplies the relative connector for the attacking clause.
+
+@ 4:3
+HE: וַיָּבֹ֣א הָעָם֮ אֶל־הַֽמַּחֲנֶה֒ וַיֹּֽאמְרוּ֙ זִקְנֵ֣י יִשְׂרָאֵ֔ל לָ֣מָּה נְגָפָ֧נוּ יְהוָ֛ה הַיּ֖וֹם לִפְנֵ֣י פְלִשְׁתִּ֑ים נִקְחָ֧ה אֵלֵ֣ינוּ מִשִּׁלֹ֗ה אֶת־אֲרוֹן֙ בְּרִ֣ית יְהוָ֔ה וְיָבֹ֣א בְקִרְבֵּ֔נוּ וְיֹשִׁעֵ֖נוּ מִכַּ֥ף אֹיְבֵֽינוּ׃
+TOK: 0:וַיָּבֹ֣א 1:הָעָם֮ 2:אֶל־ 3:הַֽמַּחֲנֶה֒ 4:וַיֹּֽאמְרוּ֙ 5:זִקְנֵ֣י 6:יִשְׂרָאֵ֔ל 7:לָ֣מָּה 8:נְגָפָ֧נוּ 9:יְהוָ֛ה 10:הַיּ֖וֹם 11:לִפְנֵ֣י 12:פְלִשְׁתִּ֑ים 13:נִקְחָ֧ה 14:אֵלֵ֣ינוּ 15:מִשִּׁלֹ֗ה 16:אֶת־ 17:אֲרוֹן֙ 18:בְּרִ֣ית 19:יְהוָ֔ה 20:וְיָבֹ֣א 21:בְקִרְבֵּ֔נוּ 22:וְיֹשִׁעֵ֖נוּ 23:מִכַּ֥ף 24:אֹיְבֵֽינוּ׃
+EN: When the#0 troops returned to#0 the#1 camp, the#2 elders of#0 Israel asked, “Why has the#3 LORD#0 brought defeat on us#0 before the#4 Philistines today? Let us#1 bring the#5 ark of#1 the#6 covenant of#2 the#7 LORD#1 from#0 Shiloh, so that it may go with us#2 to#1 save us#3 from#1 the#8 hand of#3 our enemies.”
+g 0 = When + returned
+g 1 = the#0 troops
+g 2 = to#0
+g 3 = the#1 camp
+g 4 = asked
+g 5 = the#2 elders
+g 6 = of#0 Israel
+g 7 = Why
+g 10 = today
+g 11 = before
+g 12 = the#4 Philistines
+g 13 = Let us bring
+g 15 = from#0 Shiloh
+g 17 = the#5 ark
+g 18 = of#1 the covenant
+g 19 = of#2 the LORD
+g 20 = so that it may go
+g 21 = with us
+g 22 = to#1 save us
+g 23 = from#1 the hand
+g 24 = of#3 our enemies
+g 8 = has + brought defeat on us
+g 9 = the#3 LORD
+s 14 = The destination to ourselves is implicit in Let us bring.
+s 16 = Direct-object marker.
+
+@ 4:4
+HE: וַיִּשְׁלַ֤ח הָעָם֙ שִׁלֹ֔ה וַיִּשְׂא֣וּ מִשָּׁ֗ם אֵ֣ת אֲר֧וֹן בְּרִית־יְהוָ֛ה צְבָא֖וֹת יֹשֵׁ֣ב הַכְּרֻבִ֑ים וְשָׁ֞ם שְׁנֵ֣י בְנֵֽי־עֵלִ֗י עִם־אֲרוֹן֙ בְּרִ֣ית הָאֱלֹהִ֔ים חָפְנִ֖י וּפִֽינְחָֽס׃
+TOK: 0:וַיִּשְׁלַ֤ח 1:הָעָם֙ 2:שִׁלֹ֔ה 3:וַיִּשְׂא֣וּ 4:מִשָּׁ֗ם 5:אֵ֣ת 6:אֲר֧וֹן 7:בְּרִית־ 8:יְהוָ֛ה 9:צְבָא֖וֹת 10:יֹשֵׁ֣ב 11:הַכְּרֻבִ֑ים 12:וְשָׁ֞ם 13:שְׁנֵ֣י 14:בְנֵֽי־ 15:עֵלִ֗י 16:עִם־ 17:אֲרוֹן֙ 18:בְּרִ֣ית 19:הָאֱלֹהִ֔ים 20:חָפְנִ֖י 21:וּפִֽינְחָֽס׃
+EN: So the#0 people sent men to Shiloh, and#0 they brought back the#1 ark#0 of#0 the#2 covenant#0 of#1 the#3 LORD of#2 Hosts, who sits enthroned between the#4 cherubim. And the#5 two sons of#3 Eli, Hophni and#1 Phinehas, were there with the#6 ark#1 of#4 the#7 covenant#1 of#5 God.
+g 1 = the#0 people
+g 3 = and#0 they brought
+g 4 = back
+g 6 = the#1 ark
+g 7 = of#0 the covenant
+g 8 = of#1 the LORD
+g 9 = of#2 Hosts
+g 10 = who sits enthroned
+g 11 = between the cherubim
+g 14 = sons
+g 15 = of#3 Eli
+g 16 = with
+g 17 = the#6 ark
+g 18 = of#4 the covenant
+g 19 = of#5 God
+g 20 = Hophni
+g 21 = and#1 Phinehas
+g 0 = So + sent + to
+g 2 = Shiloh
+g 12 = And + there
+g 13 = the#5 two
+s 5 = Direct-object marker.
+t men = BSB supplies the object of sent.
+t were = BSB supplies the copula.
+
+@ 4:5
+HE: וַיְהִ֗י כְּב֨וֹא אֲר֤וֹן בְּרִית־יְהוָה֙ אֶל־הַֽמַּחֲנֶ֔ה וַיָּרִ֥עוּ כָל־יִשְׂרָאֵ֖ל תְּרוּעָ֣ה גְדוֹלָ֑ה וַתֵּהֹ֖ם הָאָֽרֶץ׃
+TOK: 0:וַיְהִ֗י 1:כְּב֨וֹא 2:אֲר֤וֹן 3:בְּרִית־ 4:יְהוָה֙ 5:אֶל־ 6:הַֽמַּחֲנֶ֔ה 7:וַיָּרִ֥עוּ 8:כָל־ 9:יִשְׂרָאֵ֖ל 10:תְּרוּעָ֣ה 11:גְדוֹלָ֑ה 12:וַתֵּהֹ֖ם 13:הָאָֽרֶץ׃
+EN: When the#0 ark of#0 the#1 covenant of#1 the#2 LORD entered the#3 camp, all the#4 Israelites raised such a great shout that it shook the#5 ground.
+g 2 = the#0 ark
+g 3 = of#0 the covenant
+g 4 = of#1 the LORD
+g 6 = the#3 camp
+g 8 = all
+g 9 = the#4 Israelites
+g 1 5 = When + entered // The motion verb absorbs the preposition.
+g 7 = raised
+g 10 = a + shout
+g 11 = great
+g 12 = shook
+g 13 = the#5 ground
+s 0 = BSB starts with the temporal clause after the opening narrative verb.
+t such = BSB supplies the degree marker of the result phrase.
+t that = BSB supplies the result connector.
+t it = BSB makes the shout the subject of the shaking clause.
+
+@ 4:6
+HE: וַיִּשְׁמְע֤וּ פְלִשְׁתִּים֙ אֶת־ק֣וֹל הַתְּרוּעָ֔ה וַיֹּ֣אמְר֔וּ מֶ֠ה ק֣וֹל הַתְּרוּעָ֧ה הַגְּדוֹלָ֛ה הַזֹּ֖את בְּמַחֲנֵ֣ה הָעִבְרִ֑ים וַיֵּ֣דְע֔וּ כִּ֚י אֲר֣וֹן יְהוָ֔ה בָּ֖א אֶל־הַֽמַּחֲנֶֽה׃
+TOK: 0:וַיִּשְׁמְע֤וּ 1:פְלִשְׁתִּים֙ 2:אֶת־ 3:ק֣וֹל 4:הַתְּרוּעָ֔ה 5:וַיֹּ֣אמְר֔וּ 6:מֶ֠ה 7:ק֣וֹל 8:הַתְּרוּעָ֧ה 9:הַגְּדוֹלָ֛ה 10:הַזֹּ֖את 11:בְּמַחֲנֵ֣ה 12:הָעִבְרִ֑ים 13:וַיֵּ֣דְע֔וּ 14:כִּ֚י 15:אֲר֣וֹן 16:יְהוָ֔ה 17:בָּ֖א 18:אֶל־ 19:הַֽמַּחֲנֶֽה׃
+EN: On hearing the#0 noise of#0 the#1 shout, the#2 Philistines asked, “What is this loud shouting in the#3 camp#0 of#1 the#4 Hebrews?”  And when they realized that the#5 ark of#2 the#6 LORD had entered the#7 camp#1,
+g 0 = On hearing
+g 1 = the#2 Philistines
+g 3 = the#0 noise
+g 4 = of#0 the shout
+g 5 = asked
+g 6 = What
+g 8 = shouting
+g 9 = loud
+g 10 = this
+g 11 = in the camp
+g 12 = of#1 the Hebrews
+g 13 = And when they realized
+g 14 = that
+g 15 = the#5 ark
+g 16 = of#2 the LORD
+g 19 = the#7 camp
+g 17 18 = had entered // The motion verb absorbs the preposition.
+s 2 = Direct-object marker.
+s 7 = The second occurrence of sound is implicit in loud shouting.
+t is = BSB supplies the copula in the question.
+
+@ 4:7
+HE: וַיִּֽרְאוּ֙ הַפְּלִשְׁתִּ֔ים כִּ֣י אָמְר֔וּ בָּ֥א אֱלֹהִ֖ים אֶל־הַֽמַּחֲנֶ֑ה וַיֹּאמְרוּ֙ א֣וֹי לָ֔נוּ כִּ֣י לֹ֥א הָיְתָ֛ה כָּזֹ֖את אֶתְמ֥וֹל שִׁלְשֹֽׁם׃
+TOK: 0:וַיִּֽרְאוּ֙ 1:הַפְּלִשְׁתִּ֔ים 2:כִּ֣י 3:אָמְר֔וּ 4:בָּ֥א 5:אֱלֹהִ֖ים 6:אֶל־ 7:הַֽמַּחֲנֶ֑ה 8:וַיֹּאמְרוּ֙ 9:א֣וֹי 10:לָ֔נוּ 11:כִּ֣י 12:לֹ֥א 13:הָיְתָ֛ה 14:כָּזֹ֖את 15:אֶתְמ֥וֹל 16:שִׁלְשֹֽׁם׃
+EN: the Philistines were afraid. “The gods have entered their camp!” they said. “Woe to us, for nothing like this has happened before.
+g 0 = were afraid
+g 1 = the Philistines
+g 3 = they said
+g 5 = The gods
+g 9 = Woe
+g 10 = to us
+g 11 = for
+g 12 = nothing
+g 13 = has happened
+g 14 = like this
+g 4 6 = have entered // The motion verb absorbs the preposition.
+g 7 = camp
+g 15 16 = before
+s 2 = The causal link is implicit in the adjoining speeches as BSB prints them.
+s 8 = BSB leaves the second speech introduction implicit.
+t their = BSB supplies the possessive on camp.
+
+@ 4:8
+HE: א֣וֹי לָ֔נוּ מִ֣י יַצִּילֵ֔נוּ מִיַּ֛ד הָאֱלֹהִ֥ים הָאַדִּירִ֖ים הָאֵ֑לֶּה אֵ֧לֶּה הֵ֣ם הָאֱלֹהִ֗ים הַמַּכִּ֧ים אֶת־מִצְרַ֛יִם בְּכָל־מַכָּ֖ה בַּמִּדְבָּֽר׃
+TOK: 0:א֣וֹי 1:לָ֔נוּ 2:מִ֣י 3:יַצִּילֵ֔נוּ 4:מִיַּ֛ד 5:הָאֱלֹהִ֥ים 6:הָאַדִּירִ֖ים 7:הָאֵ֑לֶּה 8:אֵ֧לֶּה 9:הֵ֣ם 10:הָאֱלֹהִ֗ים 11:הַמַּכִּ֧ים 12:אֶת־ 13:מִצְרַ֛יִם 14:בְּכָל־ 15:מַכָּ֖ה 16:בַּמִּדְבָּֽר׃
+EN: Woe to us#0! Who will deliver us#1 from the#0 hand of#0 these mighty gods#0? These are the#1 gods#1 who struck the#2 Egyptians with all kinds of#1 plagues in the#3 wilderness.
+g 0 = Woe
+g 1 = to us
+g 2 = Who
+g 3 = will deliver us
+g 4 = from the hand
+g 5 = gods#0
+g 6 = mighty
+g 7 = of#0 these
+g 8 = These
+g 11 = who struck
+g 13 = the#2 Egyptians
+g 14 = with all kinds
+g 15 = of#1 plagues
+g 16 = in the wilderness
+g 9 = are // The independent pronoun marks identification in the nominal clause.
+g 10 = the#1 gods
+s 12 = Direct-object marker.
+
+@ 4:9
+HE: הִֽתְחַזְּק֞וּ וִֽהְי֤וּ לַֽאֲנָשִׁים֙ פְּלִשְׁתִּ֔ים פֶּ֚ן תַּעַבְד֣וּ לָעִבְרִ֔ים כַּאֲשֶׁ֥ר עָבְד֖וּ לָכֶ֑ם וִהְיִיתֶ֥ם לַאֲנָשִׁ֖ים וְנִלְחַמְתֶּֽם׃
+TOK: 0:הִֽתְחַזְּק֞וּ 1:וִֽהְי֤וּ 2:לַֽאֲנָשִׁים֙ 3:פְּלִשְׁתִּ֔ים 4:פֶּ֚ן 5:תַּעַבְד֣וּ 6:לָעִבְרִ֔ים 7:כַּאֲשֶׁ֥ר 8:עָבְד֖וּ 9:לָכֶ֑ם 10:וִהְיִיתֶ֥ם 11:לַאֲנָשִׁ֖ים 12:וְנִלְחַמְתֶּֽם׃
+EN: Take courage and#0 be#0 men#0, O Philistines! Otherwise, you#0 will serve the Hebrews just as they served you#1. Now be#1 men#1 and#1 fight!”
+g 0 = Take courage
+g 1 = and#0 be
+g 2 = men#0
+g 3 = O Philistines
+g 4 = Otherwise
+g 5 = you#0 will serve
+g 6 = the Hebrews
+g 7 = just as
+g 8 = they served
+g 9 = you#1
+g 10 = Now be
+g 11 = men#1
+g 12 = and#1 fight
+
+@ 4:10
+HE: וַיִּלָּחֲמ֣וּ פְלִשְׁתִּ֗ים וַיִּנָּ֤גֶף יִשְׂרָאֵל֙ וַיָּנֻ֙סוּ֙ אִ֣ישׁ לְאֹהָלָ֔יו וַתְּהִ֥י הַמַּכָּ֖ה גְּדוֹלָ֣ה מְאֹ֑ד וַיִּפֹּל֙ מִיִּשְׂרָאֵ֔ל שְׁלֹשִׁ֥ים אֶ֖לֶף רַגְלִֽי׃
+TOK: 0:וַיִּלָּחֲמ֣וּ 1:פְלִשְׁתִּ֗ים 2:וַיִּנָּ֤גֶף 3:יִשְׂרָאֵל֙ 4:וַיָּנֻ֙סוּ֙ 5:אִ֣ישׁ 6:לְאֹהָלָ֔יו 7:וַתְּהִ֥י 8:הַמַּכָּ֖ה 9:גְּדוֹלָ֣ה 10:מְאֹ֑ד 11:וַיִּפֹּל֙ 12:מִיִּשְׂרָאֵ֔ל 13:שְׁלֹשִׁ֥ים 14:אֶ֖לֶף 15:רַגְלִֽי׃
+EN: So the Philistines fought, and#0 Israel#0 was#0 defeated, and#1 each man fled to his tent. The slaughter was#1 very great—thirty thousand foot soldiers of Israel#1 fell.
+g 0 = So + fought
+g 1 = the Philistines
+g 2 = and#0 + was#0 defeated
+g 3 = Israel#0
+g 4 = and#1 + fled
+g 5 = each man
+g 6 = to his tent
+g 7 = was#1
+g 8 = The slaughter
+g 9 = great
+g 10 = very
+g 11 = fell
+g 12 = of Israel
+g 15 = foot soldiers
+g 13 = thirty
+g 14 = thousand
+
+@ 4:11
+HE: וַאֲר֥וֹן אֱלֹהִ֖ים נִלְקָ֑ח וּשְׁנֵ֤י בְנֵֽי־עֵלִי֙ מֵ֔תוּ חָפְנִ֖י וּפִֽינְחָֽס׃
+TOK: 0:וַאֲר֥וֹן 1:אֱלֹהִ֖ים 2:נִלְקָ֑ח 3:וּשְׁנֵ֤י 4:בְנֵֽי־ 5:עֵלִי֙ 6:מֵ֔תוּ 7:חָפְנִ֖י 8:וּפִֽינְחָֽס׃
+EN: The ark of God was captured, and#0 Eli’s two sons, Hophni and#1 Phinehas, died.
+g 0 = The ark
+g 1 = of God
+g 2 = was captured
+g 3 = and#0 + two
+g 4 = sons
+g 5 = Eli’s
+g 6 = died
+g 7 = Hophni
+g 8 = and#1 Phinehas
+
+@ 4:12
+HE: וַיָּ֤רָץ אִישׁ־בִּנְיָמִן֙ מֵהַמַּ֣עֲרָכָ֔ה וַיָּבֹ֥א שִׁלֹ֖ה בַּיּ֣וֹם הַה֑וּא וּמַדָּ֣יו קְרֻעִ֔ים וַאֲדָמָ֖ה עַל־רֹאשֽׁוֹ׃
+TOK: 0:וַיָּ֤רָץ 1:אִישׁ־ 2:בִּנְיָמִן֙ 3:מֵהַמַּ֣עֲרָכָ֔ה 4:וַיָּבֹ֥א 5:שִׁלֹ֖ה 6:בַּיּ֣וֹם 7:הַה֑וּא 8:וּמַדָּ֣יו 9:קְרֻעִ֔ים 10:וַאֲדָמָ֖ה 11:עַל־ 12:רֹאשֽׁוֹ׃
+EN: That same day a Benjamite ran from the#0 battle line all the#1 way to Shiloh, with his#0 clothes torn and dirt on his#1 head.
+g 0 = ran
+g 3 = from the battle line
+g 6 = day
+g 7 = That same
+g 8 = with his clothes
+g 9 = torn
+g 10 = and dirt
+g 11 = on
+g 12 = his#1 head
+g 1 2 = a Benjamite
+g 4 = all the way to
+g 5 = Shiloh
+
+@ 4:13
+HE: וַיָּב֗וֹא וְהִנֵּ֣ה עֵ֠לִי יֹשֵׁ֨ב עַֽל־הַכִּסֵּ֜א יך דֶּ֙רֶךְ֙ מְצַפֶּ֔ה כִּֽי־הָיָ֤ה לִבּוֹ֙ חָרֵ֔ד עַ֖ל אֲר֣וֹן הָאֱלֹהִ֑ים וְהָאִ֗ישׁ בָּ֚א לְהַגִּ֣יד בָּעִ֔יר וַתִּזְעַ֖ק כָּל־הָעִֽיר׃
+TOK: 0:וַיָּב֗וֹא 1:וְהִנֵּ֣ה 2:עֵ֠לִי 3:יֹשֵׁ֨ב 4:עַֽל־ 5:הַכִּסֵּ֜א 6:יך 7:דֶּ֙רֶךְ֙ 8:מְצַפֶּ֔ה 9:כִּֽי־ 10:הָיָ֤ה 11:לִבּוֹ֙ 12:חָרֵ֔ד 13:עַ֖ל 14:אֲר֣וֹן 15:הָאֱלֹהִ֑ים 16:וְהָאִ֗ישׁ 17:בָּ֚א 18:לְהַגִּ֣יד 19:בָּעִ֔יר 20:וַתִּזְעַ֖ק 21:כָּל־ 22:הָעִֽיר׃
+EN: When#0 he arrived, there was Eli, sitting on his#0 chair beside the#0 road and watching, because his#1 heart trembled for the#1 ark of God.  When#1 the#2 man entered the#3 city#0 to give a report, the#4 whole city#1 cried out.
+g 0 = When#0 he arrived
+g 1 = there
+g 3 = sitting
+g 4 = on
+g 7 = the#0 road
+g 8 = watching
+g 9 = because
+g 11 = his#1 heart
+g 13 = for
+g 14 = the#1 ark
+g 15 = of God
+g 18 = to give a report
+g 19 = the#3 city
+g 20 = cried out
+g 21 = the#4 whole
+g 22 = city#1
+g 2 = Eli
+g 5 = chair
+g 6 = beside // Written יך; read יַד, the edge or side.
+s 10 = BSB expresses the state as the finite verb trembled.
+g 12 = trembled
+g 16 = the#2 man
+g 17 = When#1 + entered
+t was = BSB supplies the copula of the attention construction.
+t his#0 = BSB supplies the chair's possessive.
+t and = BSB connects the two participles.
+
+@ 4:14
+HE: וַיִּשְׁמַ֤ע עֵלִי֙ אֶת־ק֣וֹל הַצְּעָקָ֔ה וַיֹּ֕אמֶר מֶ֛ה ק֥וֹל הֶהָמ֖וֹן הַזֶּ֑ה וְהָאִ֣ישׁ מִהַ֔ר וַיָּבֹ֖א וַיַּגֵּ֥ד לְעֵלִֽי׃
+TOK: 0:וַיִּשְׁמַ֤ע 1:עֵלִי֙ 2:אֶת־ 3:ק֣וֹל 4:הַצְּעָקָ֔ה 5:וַיֹּ֕אמֶר 6:מֶ֛ה 7:ק֥וֹל 8:הֶהָמ֖וֹן 9:הַזֶּ֑ה 10:וְהָאִ֣ישׁ 11:מִהַ֔ר 12:וַיָּבֹ֖א 13:וַיַּגֵּ֥ד 14:לְעֵלִֽי׃
+EN: Eli#0 heard the#0 outcry and#0 asked, “Why this commotion?”  So the#1 man hurried over and#1 reported to Eli#1.
+g 0 = heard
+g 1 = Eli#0
+g 5 = and#0 asked
+g 6 = Why
+g 9 = this
+g 10 = So the man
+g 13 = and#1 reported
+g 14 = to Eli
+g 3 4 = the#0 outcry
+g 7 8 = commotion
+g 11 12 = hurried over
+s 2 = Direct-object marker.
+
+@ 4:15
+HE: וְעֵלִ֕י בֶּן־תִּשְׁעִ֥ים וּשְׁמֹנֶ֖ה שָׁנָ֑ה וְעֵינָ֣יו קָ֔מָה וְלֹ֥א יָכ֖וֹל לִרְאֽוֹת׃
+TOK: 0:וְעֵלִ֕י 1:בֶּן־ 2:תִּשְׁעִ֥ים 3:וּשְׁמֹנֶ֖ה 4:שָׁנָ֑ה 5:וְעֵינָ֣יו 6:קָ֔מָה 7:וְלֹ֥א 8:יָכ֖וֹל 9:לִרְאֽוֹת׃
+EN: Now Eli was#0 ninety-eight years old, and his gaze was#1 fixed because he could not see.
+g 0 = Now Eli
+g 5 = and his gaze
+g 6 = was#1 fixed
+g 9 = see
+g 1 = old
+g 2 3 = ninety-eight
+g 4 = years
+g 7 = not
+g 8 = he could
+t was#0 = BSB supplies the copula in the statement of age.
+t because = BSB recasts the written coordination as a causal connection.
+
+@ 4:16
+HE: וַיֹּ֨אמֶר הָאִ֜ישׁ אֶל־עֵלִ֗י אָֽנֹכִי֙ הַבָּ֣א מִן־הַמַּעֲרָכָ֔ה וַאֲנִ֕י מִן־הַמַּעֲרָכָ֖ה נַ֣סְתִּי הַיּ֑וֹם וַיֹּ֛אמֶר מֶֽה־הָיָ֥ה הַדָּבָ֖ר בְּנִֽי׃
+TOK: 0:וַיֹּ֨אמֶר 1:הָאִ֜ישׁ 2:אֶל־ 3:עֵלִ֗י 4:אָֽנֹכִי֙ 5:הַבָּ֣א 6:מִן־ 7:הַמַּעֲרָכָ֔ה 8:וַאֲנִ֕י 9:מִן־ 10:הַמַּעֲרָכָ֖ה 11:נַ֣סְתִּי 12:הַיּ֑וֹם 13:וַיֹּ֛אמֶר 14:מֶֽה־ 15:הָיָ֥ה 16:הַדָּבָ֖ר 17:בְּנִֽי׃
+EN: “I#0 have just come from#0 the#0 battle,” the#1 man said to Eli#0. “I#1 fled from#1 there today.”  “What happened, my son?” Eli#1 asked.
+g 0 = said
+g 1 = the#1 man
+g 2 = to
+g 3 = Eli#0
+g 4 = I#0
+g 5 = have just come
+g 6 = from#0
+g 7 = the#0 battle
+g 8 = I#1
+g 9 = from#1
+g 11 = fled
+g 14 = What
+g 15 = happened
+g 17 = my son
+g 10 = there // BSB points back to the preceding battle line.
+g 12 = today
+g 13 = asked
+s 16 = BSB conveys the substance of the noun with What happened.
+t Eli#1 = BSB names the subject of asked from context.
+
+@ 4:17
+HE: וַיַּ֨עַן הַֽמְבַשֵּׂ֜ר וַיֹּ֗אמֶר נָ֤ס יִשְׂרָאֵל֙ לִפְנֵ֣י פְלִשְׁתִּ֔ים וְגַ֛ם מַגֵּפָ֥ה גְדוֹלָ֖ה הָיְתָ֣ה בָעָ֑ם וְגַם־שְׁנֵ֨י בָנֶ֜יךָ מֵ֗תוּ חָפְנִי֙ וּפִ֣ינְחָ֔ס וַאֲר֥וֹן הָאֱלֹהִ֖ים נִלְקָֽחָה׃
+TOK: 0:וַיַּ֨עַן 1:הַֽמְבַשֵּׂ֜ר 2:וַיֹּ֗אמֶר 3:נָ֤ס 4:יִשְׂרָאֵל֙ 5:לִפְנֵ֣י 6:פְלִשְׁתִּ֔ים 7:וְגַ֛ם 8:מַגֵּפָ֥ה 9:גְדוֹלָ֖ה 10:הָיְתָ֣ה 11:בָעָ֑ם 12:וְגַם־ 13:שְׁנֵ֨י 14:בָנֶ֜יךָ 15:מֵ֗תוּ 16:חָפְנִי֙ 17:וּפִ֣ינְחָ֔ס 18:וַאֲר֥וֹן 19:הָאֱלֹהִ֖ים 20:נִלְקָֽחָה׃
+EN: The messenger answered, “Israel has#0 fled before the#0 Philistines, and#0 there has#1 been#0 a great slaughter among the#1 people. Your two sons, Hophni and#1 Phinehas, are both dead, and#2 the#2 ark of God has#2 been#1 captured.”
+g 0 = answered
+g 1 = The messenger
+g 3 = has#0 fled
+g 4 = Israel
+g 5 = before
+g 6 = the#0 Philistines
+g 7 = and#0
+g 8 = slaughter
+g 9 = a great
+g 10 = there has been
+g 11 = among the people
+g 14 = Your + sons
+g 16 = Hophni
+g 17 = and#1 Phinehas
+g 18 = and#2 the ark
+g 19 = of God
+g 20 = has#2 been captured
+g 13 = two + both
+g 15 = are + dead
+s 2 = BSB states the two speech verbs once as answered.
+s 12 = BSB leaves the second additive transition implicit.
+
+@ 4:18
+HE: וַיְהִ֞י כְּהַזְכִּיר֣וֹ׀ אֶת־אֲר֣וֹן הָאֱלֹהִ֗ים וַיִּפֹּ֣ל מֵֽעַל־הַ֠כִּסֵּא אֲחֹ֨רַנִּ֜ית בְּעַ֣ד׀ יַ֣ד הַשַּׁ֗עַר וַתִּשָּׁבֵ֤ר מַפְרַקְתּוֹ֙ וַיָּמֹ֔ת כִּֽי־זָקֵ֥ן הָאִ֖ישׁ וְכָבֵ֑ד וְה֛וּא שָׁפַ֥ט אֶת־יִשְׂרָאֵ֖ל אַרְבָּעִ֥ים שָׁנָֽה׃
+TOK: 0:וַיְהִ֞י 1:כְּהַזְכִּיר֣וֹ׀ 2:אֶת־ 3:אֲר֣וֹן 4:הָאֱלֹהִ֗ים 5:וַיִּפֹּ֣ל 6:מֵֽעַל־ 7:הַ֠כִּסֵּא 8:אֲחֹ֨רַנִּ֜ית 9:בְּעַ֣ד׀ 10:יַ֣ד 11:הַשַּׁ֗עַר 12:וַתִּשָּׁבֵ֤ר 13:מַפְרַקְתּוֹ֙ 14:וַיָּמֹ֔ת 15:כִּֽי־ 16:זָקֵ֥ן 17:הָאִ֖ישׁ 18:וְכָבֵ֑ד 19:וְה֛וּא 20:שָׁפַ֥ט 21:אֶת־ 22:יִשְׂרָאֵ֖ל 23:אַרְבָּעִ֥ים 24:שָׁנָֽה׃
+EN: As soon as the#0 ark of God was mentioned, Eli#0 fell backward from his#0 chair by the#1 city gate, and#0 being old and#1 heavy, he broke his#1 neck and#2 died. And Eli#1 had judged Israel forty years.
+g 0 = As soon as
+g 1 = was mentioned
+g 3 = the#0 ark
+g 4 = of God
+g 6 = from
+g 8 = backward
+g 12 = he broke
+g 13 = his#1 neck
+g 14 = and#2 died
+g 15 = and#0 being
+g 16 = old
+g 18 = and#1 heavy
+g 19 = And Eli
+g 20 = had judged
+g 22 = Israel
+g 23 = forty
+g 24 = years
+g 5 = fell
+g 7 = chair
+g 9 10 = by
+g 11 = the#1 + gate
+s 2 21 = Direct-object markers.
+s 17 = BSB expresses the man as the continuing subject.
+t Eli#0 = BSB names the subject of fell from context.
+t his#0 = BSB supplies the chair's possessive.
+t city = BSB supplies a modifier for gate.
+
+@ 4:19
+HE: וְכַלָּת֣וֹ אֵֽשֶׁת־פִּינְחָס֮ הָרָ֣ה לָלַת֒ וַתִּשְׁמַ֣ע אֶת־הַשְּׁמֻעָ֗ה אֶל־הִלָּקַח֙ אֲר֣וֹן הָאֱלֹהִ֔ים וּמֵ֥ת חָמִ֖יהָ וְאִישָׁ֑הּ וַתִּכְרַ֣ע וַתֵּ֔לֶד כִּֽי־נֶהֶפְכ֥וּ עָלֶ֖יהָ צִרֶֽיהָ׃
+TOK: 0:וְכַלָּת֣וֹ 1:אֵֽשֶׁת־ 2:פִּינְחָס֮ 3:הָרָ֣ה 4:לָלַת֒ 5:וַתִּשְׁמַ֣ע 6:אֶת־ 7:הַשְּׁמֻעָ֗ה 8:אֶל־ 9:הִלָּקַח֙ 10:אֲר֣וֹן 11:הָאֱלֹהִ֔ים 12:וּמֵ֥ת 13:חָמִ֖יהָ 14:וְאִישָׁ֑הּ 15:וַתִּכְרַ֣ע 16:וַתֵּ֔לֶד 17:כִּֽי־ 18:נֶהֶפְכ֥וּ 19:עָלֶ֖יהָ 20:צִרֶֽיהָ׃
+EN: Now Eli’s daughter-in#0-law#0, the#0 wife of#0 Phinehas, was pregnant and#0 about to give birth#0. When she#0 heard the#1 news of#1 the#2 capture of#2 God’s ark and#1 the#3 deaths of#3 her#0 father-in#1-law#1 and#2 her#1 husband, she#1 collapsed and#3 gave birth#1, for her#2 labor pains overtook her#3.
+g 1 = the#0 wife
+g 2 = of#0 Phinehas
+g 3 = was pregnant
+g 4 = and#0 about to give birth
+g 5 = When she heard
+g 7 = the#1 news
+g 8 = of#1
+g 9 = the#2 capture
+g 10 = ark
+g 11 = of#2 God’s
+g 12 = and#1 the deaths
+g 13 = of#3 her father-in-law
+g 14 = and#2 her husband
+g 15 = she#1 collapsed
+g 16 = and#3 gave birth
+g 17 = for
+g 18 = overtook
+g 19 = her#3
+g 20 = her#2 labor pains
+g 0 = Now + daughter-in-law
+s 6 = Direct-object marker.
+t Eli’s = BSB names the possessor conveyed by the suffix.
+
+@ 4:20
+HE: וּכְעֵ֣ת מוּתָ֗הּ וַתְּדַבֵּ֙רְנָה֙ הַנִּצָּב֣וֹת עָלֶ֔יהָ אַל־תִּֽירְאִ֖י כִּ֣י בֵ֣ן יָלָ֑דְתְּ וְלֹ֥א עָנְתָ֖ה וְלֹא־שָׁ֥תָה לִבָּֽהּ׃
+TOK: 0:וּכְעֵ֣ת 1:מוּתָ֗הּ 2:וַתְּדַבֵּ֙רְנָה֙ 3:הַנִּצָּב֣וֹת 4:עָלֶ֔יהָ 5:אַל־ 6:תִּֽירְאִ֖י 7:כִּ֣י 8:בֵ֣ן 9:יָלָ֑דְתְּ 10:וְלֹ֥א 11:עָנְתָ֖ה 12:וְלֹא־ 13:שָׁ֥תָה 14:לִבָּֽהּ׃
+EN: As she#0 was dying, the women attending to#0 her said, “Do not#0 be afraid, for you have given birth to#1 a son!”  But she#1 did not#1 respond or pay any heed.
+g 0 = As
+g 1 = she#0 was dying
+g 2 = said
+g 3 = the women attending
+g 4 = to#0 her
+g 5 = Do not
+g 6 = be afraid
+g 7 = for
+g 8 = a son
+g 9 = you have given birth to
+g 10 = But + not#1
+g 11 = she did + respond
+g 12 = or // BSB renders the second negative through the prior scope plus or.
+g 13 14 = pay any heed
+
+@ 4:21
+HE: וַתִּקְרָ֣א לַנַּ֗עַר אִֽי־כָבוֹד֙ לֵאמֹ֔ר גָּלָ֥ה כָב֖וֹד מִיִּשְׂרָאֵ֑ל אֶל־הִלָּקַח֙ אֲר֣וֹן הָאֱלֹהִ֔ים וְאֶל־חָמִ֖יהָ וְאִישָֽׁהּ׃
+TOK: 0:וַתִּקְרָ֣א 1:לַנַּ֗עַר 2:אִֽי־ 3:כָבוֹד֙ 4:לֵאמֹ֔ר 5:גָּלָ֥ה 6:כָב֖וֹד 7:מִיִּשְׂרָאֵ֑ל 8:אֶל־ 9:הִלָּקַח֙ 10:אֲר֣וֹן 11:הָאֱלֹהִ֔ים 12:וְאֶל־ 13:חָמִ֖יהָ 14:וְאִישָֽׁהּ׃
+EN: And she named the#0 boy Ichabod, saying, “The glory has departed from Israel,” because the#1 ark of God had#0 been#0 captured and#0 her#0 father-in-law and#1 her#1 husband had#1 been#1 killed.
+g 0 = And she named
+g 1 = the#0 boy
+g 2 3 = Ichabod
+g 4 = saying
+g 5 = has departed
+g 6 = The glory
+g 7 = from Israel
+g 8 = because
+g 9 = had#0 been captured
+g 10 = the#1 ark
+g 11 = of God
+g 12 = and#0
+g 13 = her#0 father-in-law
+g 14 = and#1 her husband
+t had#1 been killed = BSB supplies the predicate from the narrative context.
+
+@ 4:22
+HE: וַתֹּ֕אמֶר גָּלָ֥ה כָב֖וֹד מִיִּשְׂרָאֵ֑ל כִּ֥י נִלְקַ֖ח אֲר֥וֹן הָאֱלֹהִֽים׃
+TOK: 0:וַתֹּ֕אמֶר 1:גָּלָ֥ה 2:כָב֖וֹד 3:מִיִּשְׂרָאֵ֑ל 4:כִּ֥י 5:נִלְקַ֖ח 6:אֲר֥וֹן 7:הָאֱלֹהִֽים׃
+EN: “The glory has#0 departed from Israel,” she said, “for the ark of God has#1 been captured.”
+g 0 = she said
+g 1 = has#0 departed
+g 2 = The glory
+g 3 = from Israel
+g 4 = for
+g 5 = has#1 been captured
+g 6 = the ark
+g 7 = of God

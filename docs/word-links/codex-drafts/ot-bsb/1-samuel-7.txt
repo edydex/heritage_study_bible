@@ -1,0 +1,375 @@
+# Old Testament BSB review: 1 Samuel 7
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 7:1
+HE: וַיָּבֹ֜אוּ אַנְשֵׁ֣י׀ קִרְיַ֣ת יְעָרִ֗ים וַֽיַּעֲלוּ֙ אֶת־אֲר֣וֹן יְהוָ֔ה וַיָּבִ֣אוּ אֹת֔וֹ אֶל־בֵּ֥ית אֲבִינָדָ֖ב בַּגִּבְעָ֑ה וְאֶת־אֶלְעָזָ֤ר בְּנוֹ֙ קִדְּשׁ֔וּ לִשְׁמֹ֖ר אֶת־אֲר֥וֹן יְהוָֽה׃
+TOK: 0:וַיָּבֹ֜אוּ 1:אַנְשֵׁ֣י׀ 2:קִרְיַ֣ת 3:יְעָרִ֗ים 4:וַֽיַּעֲלוּ֙ 5:אֶת־ 6:אֲר֣וֹן 7:יְהוָ֔ה 8:וַיָּבִ֣אוּ 9:אֹת֔וֹ 10:אֶל־ 11:בֵּ֥ית 12:אֲבִינָדָ֖ב 13:בַּגִּבְעָ֑ה 14:וְאֶת־ 15:אֶלְעָזָ֤ר 16:בְּנוֹ֙ 17:קִדְּשׁ֔וּ 18:לִשְׁמֹ֖ר 19:אֶת־ 20:אֲר֥וֹן 21:יְהוָֽה׃
+EN: Then the#0 men of#0 Kiriath-jearim came for the#1 ark#0 of#1 the#2 LORD#0 and took it into Abinadab’s house on the#3 hill. And they consecrated his son Eleazar to guard the#4 ark#1 of#2 the#5 LORD#1.
+g 1 = the#0 men
+g 2 3 = of#0 Kiriath-jearim
+g 4 = and took
+g 7 = of#1 the LORD
+g 9 = it
+g 10 = into
+g 11 = house
+g 12 = Abinadab’s
+g 13 = on the hill
+g 14 = And
+g 15 = Eleazar
+g 16 = his son
+g 17 = they consecrated
+g 18 = to guard
+g 20 = the#4 ark
+g 21 = of#2 the LORD
+g 0 = Then + came for
+g 6 = the#1 ark
+s 5 19 = The direct-object markers have no separate English wording.
+s 8 = BSB renders the raising and bringing of the ark with a single movement verb.
+
+@ 7:2
+HE: וַיְהִ֗י מִיּ֞וֹם שֶׁ֤בֶת הָֽאָרוֹן֙ בְּקִרְיַ֣ת יְעָרִ֔ים וַיִּרְבּוּ֙ הַיָּמִ֔ים וַיִּֽהְי֖וּ עֶשְׂרִ֣ים שָׁנָ֑ה וַיִּנָּה֛וּ כָּל־בֵּ֥ית יִשְׂרָאֵ֖ל אַחֲרֵ֥י יְהוָֽה׃
+TOK: 0:וַיְהִ֗י 1:מִיּ֞וֹם 2:שֶׁ֤בֶת 3:הָֽאָרוֹן֙ 4:בְּקִרְיַ֣ת 5:יְעָרִ֔ים 6:וַיִּרְבּוּ֙ 7:הַיָּמִ֔ים 8:וַיִּֽהְי֖וּ 9:עֶשְׂרִ֣ים 10:שָׁנָ֑ה 11:וַיִּנָּה֛וּ 12:כָּל־ 13:בֵּ֥ית 14:יִשְׂרָאֵ֖ל 15:אַחֲרֵ֥י 16:יְהוָֽה׃
+EN: And#0 from that day a long time passed, twenty years in all#0, as the#0 ark remained at Kiriath-jearim. And#1 all#1 the#1 house of Israel mourned and sought after the#2 LORD.
+g 1 = from that day
+g 4 5 = at Kiriath-jearim
+g 7 = time
+g 9 = twenty
+g 10 = years
+g 12 = all#1
+g 13 = the#1 house
+g 14 = of Israel
+g 16 = the#2 LORD
+g 0 = And#0
+g 2 = as + remained
+g 3 = the#0 ark
+g 6 = a long + passed
+g 8 = in all // BSB renders the written verb introducing the total number of years.
+g 11 = And#1 + mourned and sought // BSB unpacks the written verb for lamenting or yearning.
+g 15 = after
+
+@ 7:3
+HE: וַיֹּ֣אמֶר שְׁמוּאֵ֗ל אֶל־כָּל־בֵּ֣ית יִשְׂרָאֵל֮ לֵאמֹר֒ אִם־בְּכָל־לְבַבְכֶ֗ם אַתֶּ֤ם שָׁבִים֙ אֶל־יְהוָ֔ה הָסִ֜ירוּ אֶת־אֱלֹהֵ֧י הַנֵּכָ֛ר מִתּוֹכְכֶ֖ם וְהָעַשְׁתָּר֑וֹת וְהָכִ֨ינוּ לְבַבְכֶ֤ם אֶל־יְהוָה֙ וְעִבְדֻ֣הוּ לְבַדּ֔וֹ וְיַצֵּ֥ל אֶתְכֶ֖ם מִיַּ֥ד פְּלִשְׁתִּֽים׃
+TOK: 0:וַיֹּ֣אמֶר 1:שְׁמוּאֵ֗ל 2:אֶל־ 3:כָּל־ 4:בֵּ֣ית 5:יִשְׂרָאֵל֮ 6:לֵאמֹר֒ 7:אִם־ 8:בְּכָל־ 9:לְבַבְכֶ֗ם 10:אַתֶּ֤ם 11:שָׁבִים֙ 12:אֶל־ 13:יְהוָ֔ה 14:הָסִ֜ירוּ 15:אֶת־ 16:אֱלֹהֵ֧י 17:הַנֵּכָ֛ר 18:מִתּוֹכְכֶ֖ם 19:וְהָעַשְׁתָּר֑וֹת 20:וְהָכִ֨ינוּ 21:לְבַבְכֶ֤ם 22:אֶל־ 23:יְהוָה֙ 24:וְעִבְדֻ֣הוּ 25:לְבַדּ֔וֹ 26:וְיַצֵּ֥ל 27:אֶתְכֶ֖ם 28:מִיַּ֥ד 29:פְּלִשְׁתִּֽים׃
+EN: Then Samuel said to#0 all#0 the#0 house of#0 Israel, “If you#0 are returning to#1 the#1 LORD#0 with all#1 your#0 hearts#0, then rid yourselves of#1 the#2 foreign gods and#0 Ashtoreths among you#1, prepare your#1 hearts#1 for the#3 LORD#1, and#1 serve Him only. And He will deliver you#2 from the#4 hand of#2 the#5 Philistines.”
+g 0 = Then + said
+g 1 = Samuel
+g 2 = to#0
+g 3 = all#0
+g 4 = the#0 house
+g 5 = of#0 Israel
+g 7 = If
+g 8 = with all
+g 9 = your#0 hearts
+g 10 = you#0
+g 11 = are returning
+g 12 = to#1
+g 13 = the#1 LORD
+g 16 = gods
+g 17 = the#2 foreign
+g 18 = among you
+g 19 = and#0 Ashtoreths
+g 20 = prepare
+g 21 = your#1 hearts
+g 22 = for
+g 23 = the#3 LORD
+g 24 = and#1 serve Him
+g 25 = only
+g 26 = And He will deliver
+g 27 = you#2
+g 28 = from the hand
+g 29 = of#2 the Philistines
+g 14 = rid yourselves of
+s 6 = BSB introduces the quoted speech with the earlier said.
+s 15 = The direct-object marker has no separate English wording.
+t then = BSB supplies the consequence marker after the conditional clause.
+
+@ 7:4
+HE: וַיָּסִ֙ירוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֶת־הַבְּעָלִ֖ים וְאֶת־הָעַשְׁתָּרֹ֑ת וַיַּעַבְד֥וּ אֶת־יְהוָ֖ה לְבַדּֽוֹ׃
+TOK: 0:וַיָּסִ֙ירוּ֙ 1:בְּנֵ֣י 2:יִשְׂרָאֵ֔ל 3:אֶת־ 4:הַבְּעָלִ֖ים 5:וְאֶת־ 6:הָעַשְׁתָּרֹ֑ת 7:וַיַּעַבְד֥וּ 8:אֶת־ 9:יְהוָ֖ה 10:לְבַדּֽוֹ׃
+EN: So the#0 Israelites put away the#1 Baals and#0 Ashtoreths and#1 served only the#2 LORD.
+g 0 = So + put away
+g 4 = the#1 Baals
+g 5 = and#0
+g 6 = Ashtoreths
+g 7 = and#1 served
+g 9 = the#2 LORD
+g 10 = only
+g 1 2 = the#0 Israelites
+s 3 8 = The direct-object markers have no separate English wording.
+
+@ 7:5
+HE: וַיֹּ֣אמֶר שְׁמוּאֵ֔ל קִבְצ֥וּ אֶת־כָּל־יִשְׂרָאֵ֖ל הַמִּצְפָּ֑תָה וְאֶתְפַּלֵּ֥ל בַּעַדְכֶ֖ם אֶל־יְהוָֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:שְׁמוּאֵ֔ל 2:קִבְצ֥וּ 3:אֶת־ 4:כָּל־ 5:יִשְׂרָאֵ֖ל 6:הַמִּצְפָּ֑תָה 7:וְאֶתְפַּלֵּ֥ל 8:בַּעַדְכֶ֖ם 9:אֶל־ 10:יְהוָֽה׃
+EN: Then Samuel said, “Gather all Israel to#0 Mizpah, and I will pray to#1 the LORD on your behalf.”
+g 0 = Then + said
+g 1 = Samuel
+g 2 = Gather
+g 4 = all
+g 5 = Israel
+g 6 = to#0 Mizpah
+g 7 = and I will pray
+g 8 = on your behalf
+g 9 = to#1
+g 10 = the LORD
+s 3 = The direct-object marker has no separate English wording.
+
+@ 7:6
+HE: וַיִּקָּבְצ֣וּ הַ֠מִּצְפָּתָה וַיִּֽשְׁאֲבוּ־מַ֜יִם וַֽיִּשְׁפְּכ֣וּ׀ לִפְנֵ֣י יְהוָ֗ה וַיָּצ֙וּמוּ֙ בַּיּ֣וֹם הַה֔וּא וַיֹּ֣אמְרוּ שָׁ֔ם חָטָ֖אנוּ לַיהוָ֑ה וַיִּשְׁפֹּ֧ט שְׁמוּאֵ֛ל אֶת־בְּנֵ֥י יִשְׂרָאֵ֖ל בַּמִּצְפָּֽה׃
+TOK: 0:וַיִּקָּבְצ֣וּ 1:הַ֠מִּצְפָּתָה 2:וַיִּֽשְׁאֲבוּ־ 3:מַ֜יִם 4:וַֽיִּשְׁפְּכ֣וּ׀ 5:לִפְנֵ֣י 6:יְהוָ֗ה 7:וַיָּצ֙וּמוּ֙ 8:בַּיּ֣וֹם 9:הַה֔וּא 10:וַיֹּ֣אמְרוּ 11:שָׁ֔ם 12:חָטָ֖אנוּ 13:לַיהוָ֑ה 14:וַיִּשְׁפֹּ֧ט 15:שְׁמוּאֵ֛ל 16:אֶת־ 17:בְּנֵ֥י 18:יִשְׂרָאֵ֖ל 19:בַּמִּצְפָּֽה׃
+EN: When they#0 had gathered at#0 Mizpah#0, they#1 drew water and#0 poured it out before the#0 LORD#0. On that day they#2 fasted, and#1 there they#3 confessed, “We have sinned against the#1 LORD#1.” And Samuel judged the#2 Israelites at#1 Mizpah#1.
+g 0 = When they had gathered
+g 1 = at#0 Mizpah
+g 2 = they#1 drew
+g 3 = water
+g 5 = before
+g 6 = the#0 LORD
+g 7 = they#2 fasted
+g 8 = On + day
+g 9 = that
+g 12 = We have sinned
+g 13 = against the LORD
+g 14 = And + judged
+g 15 = Samuel
+g 19 = at#1 Mizpah
+g 4 = and#0 poured + out
+g 10 = and#1 + they#3 confessed
+g 11 = there
+g 17 18 = the#2 Israelites
+s 16 = The direct-object marker has no separate English wording.
+t it = BSB supplies a pronoun for the water already described.
+
+@ 7:7
+HE: וַיִּשְׁמְע֣וּ פְלִשְׁתִּ֗ים כִּֽי־הִתְקַבְּצ֤וּ בְנֵֽי־יִשְׂרָאֵל֙ הַמִּצְפָּ֔תָה וַיַּעֲל֥וּ סַרְנֵֽי־פְלִשְׁתִּ֖ים אֶל־יִשְׂרָאֵ֑ל וַֽיִּשְׁמְעוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וַיִּֽרְא֖וּ מִפְּנֵ֥י פְלִשְׁתִּֽים׃
+TOK: 0:וַיִּשְׁמְע֣וּ 1:פְלִשְׁתִּ֗ים 2:כִּֽי־ 3:הִתְקַבְּצ֤וּ 4:בְנֵֽי־ 5:יִשְׂרָאֵל֙ 6:הַמִּצְפָּ֔תָה 7:וַיַּעֲל֥וּ 8:סַרְנֵֽי־ 9:פְלִשְׁתִּ֖ים 10:אֶל־ 11:יִשְׂרָאֵ֑ל 12:וַֽיִּשְׁמְעוּ֙ 13:בְּנֵ֣י 14:יִשְׂרָאֵ֔ל 15:וַיִּֽרְא֖וּ 16:מִפְּנֵ֥י 17:פְלִשְׁתִּֽים׃
+EN: When the#0 Philistines#0 heard that the#1 Israelites#0 had gathered at Mizpah, their rulers marched up toward Israel. And when the#2 Israelites#1 learned of this, they feared the#3 Philistines#1
+g 0 = When + heard
+g 1 = the#0 Philistines
+g 2 = that
+g 3 = had gathered
+g 6 = at Mizpah
+g 7 = marched up
+g 8 = rulers
+g 9 = their
+g 10 = toward
+g 11 = Israel
+g 15 = they feared
+g 17 = the#3 Philistines
+g 4 5 = the#1 Israelites
+g 12 = And when + learned of
+g 13 14 = the#2 Israelites
+s 16 = BSB uses a direct object with feared instead of the written preposition.
+t this = BSB supplies the object of learned from the events just described.
+
+@ 7:8
+HE: וַיֹּאמְר֤וּ בְנֵֽי־יִשְׂרָאֵל֙ אֶל־שְׁמוּאֵ֔ל אַל־תַּחֲרֵ֣שׁ מִמֶּ֔נּוּ מִזְּעֹ֖ק אֶל־יְהוָ֣ה אֱלֹהֵ֑ינוּ וְיֹשִׁעֵ֖נוּ מִיַּ֥ד פְּלִשְׁתִּֽים׃
+TOK: 0:וַיֹּאמְר֤וּ 1:בְנֵֽי־ 2:יִשְׂרָאֵל֙ 3:אֶל־ 4:שְׁמוּאֵ֔ל 5:אַל־ 6:תַּחֲרֵ֣שׁ 7:מִמֶּ֔נּוּ 8:מִזְּעֹ֖ק 9:אֶל־ 10:יְהוָ֣ה 11:אֱלֹהֵ֑ינוּ 12:וְיֹשִׁעֵ֖נוּ 13:מִיַּ֥ד 14:פְּלִשְׁתִּֽים׃
+EN: and said to#0 Samuel, “Do not stop crying out to#1 the#0 LORD our God for us#0, that He may save us#1 from the#1 hand of the#2 Philistines.”
+g 0 = and said
+g 3 = to#0
+g 4 = Samuel
+g 5 = Do not
+g 6 = stop
+g 7 = for us
+g 8 = crying out
+g 9 = to#1
+g 10 = the#0 LORD
+g 11 = our God
+g 12 = that He may save us
+g 13 = from the hand
+g 14 = of the Philistines
+s 1 2 = BSB retains the subject of the coordinated statement from verse 7.
+
+@ 7:9
+HE: וַיִּקַּ֣ח שְׁמוּאֵ֗ל טְלֵ֤ה חָלָב֙ אֶחָ֔ד ויעלה עוֹלָ֛ה כָּלִ֖יל לַֽיהוָ֑ה וַיִּזְעַ֨ק שְׁמוּאֵ֤ל אֶל־יְהוָה֙ בְּעַ֣ד יִשְׂרָאֵ֔ל וַֽיַּעֲנֵ֖הוּ יְהוָֽה׃
+TOK: 0:וַיִּקַּ֣ח 1:שְׁמוּאֵ֗ל 2:טְלֵ֤ה 3:חָלָב֙ 4:אֶחָ֔ד 5:ויעלה 6:עוֹלָ֛ה 7:כָּלִ֖יל 8:לַֽיהוָ֑ה 9:וַיִּזְעַ֨ק 10:שְׁמוּאֵ֤ל 11:אֶל־ 12:יְהוָה֙ 13:בְּעַ֣ד 14:יִשְׂרָאֵ֔ל 15:וַֽיַּעֲנֵ֖הוּ 16:יְהוָֽה׃
+EN: Then Samuel took a#0 suckling lamb and#0 offered it as a#1 whole burnt offering to#0 the#0 LORD#0. He cried out to#1 the#1 LORD#1 on behalf of Israel, and#1 the#2 LORD#2 answered him.
+g 0 = Then + took
+g 1 = Samuel
+g 2 = lamb
+g 3 = suckling
+g 4 = a#0
+g 8 = to#0 the LORD
+g 9 = cried out
+g 10 = He
+g 11 = to#1
+g 12 = the#1 LORD
+g 13 = on behalf of
+g 14 = Israel
+g 15 = and#1 + answered him
+g 16 = the#2 LORD
+g 5 = and#0 offered it // Written ויעלה; read וַיַּעֲלֵהוּ, whose object suffix BSB prints as it.
+g 6 = as a + burnt offering
+g 7 = whole
+
+@ 7:10
+HE: וַיְהִ֤י שְׁמוּאֵל֙ מַעֲלֶ֣ה הָעוֹלָ֔ה וּפְלִשְׁתִּ֣ים נִגְּשׁ֔וּ לַמִּלְחָמָ֖ה בְּיִשְׂרָאֵ֑ל וַיַּרְעֵ֣ם יְהוָ֣ה בְּקוֹל־גָּ֠דוֹל בַּיּ֨וֹם הַה֤וּא עַל־פְּלִשְׁתִּים֙ וַיְהֻמֵּ֔ם וַיִּנָּגְפ֖וּ לִפְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיְהִ֤י 1:שְׁמוּאֵל֙ 2:מַעֲלֶ֣ה 3:הָעוֹלָ֔ה 4:וּפְלִשְׁתִּ֣ים 5:נִגְּשׁ֔וּ 6:לַמִּלְחָמָ֖ה 7:בְּיִשְׂרָאֵ֑ל 8:וַיַּרְעֵ֣ם 9:יְהוָ֣ה 10:בְּקוֹל־ 11:גָּ֠דוֹל 12:בַּיּ֨וֹם 13:הַה֤וּא 14:עַל־ 15:פְּלִשְׁתִּים֙ 16:וַיְהֻמֵּ֔ם 17:וַיִּנָּגְפ֖וּ 18:לִפְנֵ֥י 19:יִשְׂרָאֵֽל׃
+EN: As the#0 Philistines#0 drew near to fight against#0 Israel#0, Samuel was sacrificing the#1 burnt offering. But that#0 day the#2 LORD thundered loudly against#1 the#3 Philistines#1 and threw them into such confusion that#1 they fled before Israel#1.
+g 0 = was
+g 1 = Samuel
+g 3 = the#1 burnt offering
+g 4 = As the Philistines
+g 5 = drew near
+g 6 = to fight
+g 7 = against#0 Israel
+g 8 = But + thundered
+g 9 = the#2 LORD
+g 12 = day
+g 13 = that#0
+g 14 = against#1
+g 15 = the#3 Philistines
+g 17 = that#1 they fled
+g 18 = before
+g 19 = Israel#1
+g 2 = sacrificing
+g 10 11 = loudly
+g 16 = and threw them into + confusion
+t such = BSB supplies the degree word correlating with the result clause.
+
+@ 7:11
+HE: וַיֵּ֨צְא֜וּ אַנְשֵׁ֤י יִשְׂרָאֵל֙ מִן־הַמִּצְפָּ֔ה וַֽיִּרְדְּפ֖וּ אֶת־פְּלִשְׁתִּ֑ים וַיַּכּ֕וּם עַד־מִתַּ֖חַת לְבֵ֥ית כָּֽר׃
+TOK: 0:וַיֵּ֨צְא֜וּ 1:אַנְשֵׁ֤י 2:יִשְׂרָאֵל֙ 3:מִן־ 4:הַמִּצְפָּ֔ה 5:וַֽיִּרְדְּפ֖וּ 6:אֶת־ 7:פְּלִשְׁתִּ֑ים 8:וַיַּכּ֕וּם 9:עַד־ 10:מִתַּ֖חַת 11:לְבֵ֥ית 12:כָּֽר׃
+EN: Then the#0 men of#0 Israel charged out of#1 Mizpah and pursued the#1 Philistines, striking them down all the#2 way to an area below Beth-car.
+g 0 = Then + charged out
+g 1 = the#0 men
+g 2 = of#0 Israel
+g 3 = of#1
+g 4 = Mizpah
+g 5 = and pursued
+g 7 = the#1 Philistines
+g 8 = striking them down
+g 9 = all the way to
+g 10 = below
+g 11 12 = Beth-car
+s 6 = The direct-object marker has no separate English wording.
+t an area = BSB supplies a place noun before the relative position below Beth-car.
+
+@ 7:12
+HE: וַיִּקַּ֨ח שְׁמוּאֵ֜ל אֶ֣בֶן אַחַ֗ת וַיָּ֤שֶׂם בֵּֽין־הַמִּצְפָּה֙ וּבֵ֣ין הַשֵּׁ֔ן וַיִּקְרָ֥א אֶת־שְׁמָ֖הּ אֶ֣בֶן הָעָ֑זֶר וַיֹּאמַ֕ר עַד־הֵ֖נָּה עֲזָרָ֥נוּ יְהוָֽה׃
+TOK: 0:וַיִּקַּ֨ח 1:שְׁמוּאֵ֜ל 2:אֶ֣בֶן 3:אַחַ֗ת 4:וַיָּ֤שֶׂם 5:בֵּֽין־ 6:הַמִּצְפָּה֙ 7:וּבֵ֣ין 8:הַשֵּׁ֔ן 9:וַיִּקְרָ֥א 10:אֶת־ 11:שְׁמָ֖הּ 12:אֶ֣בֶן 13:הָעָ֑זֶר 14:וַיֹּאמַ֕ר 15:עַד־ 16:הֵ֖נָּה 17:עֲזָרָ֥נוּ 18:יְהוָֽה׃
+EN: Afterward, Samuel took a stone and#0 set it#0 up between Mizpah and#1 Shen. He named it#1 Ebenezer, saying, “Thus far the LORD has helped us.”
+g 2 = stone
+g 3 = a
+g 4 = and#0 set + up
+g 5 = between
+g 6 = Mizpah
+g 7 = and#1
+g 8 = Shen
+g 9 = He named
+g 14 = saying
+g 15 = far
+g 16 = Thus
+g 17 = has helped us
+g 18 = the LORD
+g 0 = Afterward + took
+g 1 = Samuel
+g 11 = it#1
+g 12 13 = Ebenezer
+s 10 = The direct-object marker has no separate English wording.
+t it#0 = BSB supplies the object of set up from the stone just named.
+
+@ 7:13
+HE: וַיִּכָּֽנְעוּ֙ הַפְּלִשְׁתִּ֔ים וְלֹא־יָסְפ֣וּ ע֔וֹד לָב֖וֹא בִּגְב֣וּל יִשְׂרָאֵ֑ל וַתְּהִ֤י יַד־יְהוָה֙ בַּפְּלִשְׁתִּ֔ים כֹּ֖ל יְמֵ֥י שְׁמוּאֵֽל׃
+TOK: 0:וַיִּכָּֽנְעוּ֙ 1:הַפְּלִשְׁתִּ֔ים 2:וְלֹא־ 3:יָסְפ֣וּ 4:ע֔וֹד 5:לָב֖וֹא 6:בִּגְב֣וּל 7:יִשְׂרָאֵ֑ל 8:וַתְּהִ֤י 9:יַד־ 10:יְהוָה֙ 11:בַּפְּלִשְׁתִּ֔ים 12:כֹּ֖ל 13:יְמֵ֥י 14:שְׁמוּאֵֽל׃
+EN: So the#0 Philistines#0 were subdued, and they stopped invading the#1 territory of#0 Israel. And the#2 hand of#1 the#3 LORD was against the#4 Philistines#1 all the#5 days of#2 Samuel.
+g 0 = So + were subdued
+g 1 = the#0 Philistines
+g 5 = invading
+g 6 = the#1 territory
+g 7 = of#0 Israel
+g 8 = And + was
+g 9 = the#2 hand
+g 10 = of#1 the LORD
+g 11 = against the Philistines
+g 12 = all
+g 13 = the#5 days
+g 14 = of#2 Samuel
+g 2 3 = and they stopped
+s 4 = The sense of further action is implicit in stopped invading.
+
+@ 7:14
+HE: וַתָּשֹׁ֣בְנָה הֶעָרִ֡ים אֲשֶׁ֣ר לָֽקְחוּ־פְלִשְׁתִּים֩ מֵאֵ֨ת יִשְׂרָאֵ֤ל׀ לְיִשְׂרָאֵל֙ מֵעֶקְר֣וֹן וְעַד־גַּ֔ת וְאֶ֨ת־גְּבוּלָ֔ן הִצִּ֥יל יִשְׂרָאֵ֖ל מִיַּ֣ד פְּלִשְׁתִּ֑ים וַיְהִ֣י שָׁל֔וֹם בֵּ֥ין יִשְׂרָאֵ֖ל וּבֵ֥ין הָאֱמֹרִֽי׃
+TOK: 0:וַתָּשֹׁ֣בְנָה 1:הֶעָרִ֡ים 2:אֲשֶׁ֣ר 3:לָֽקְחוּ־ 4:פְלִשְׁתִּים֩ 5:מֵאֵ֨ת 6:יִשְׂרָאֵ֤ל׀ 7:לְיִשְׂרָאֵל֙ 8:מֵעֶקְר֣וֹן 9:וְעַד־ 10:גַּ֔ת 11:וְאֶ֨ת־ 12:גְּבוּלָ֔ן 13:הִצִּ֥יל 14:יִשְׂרָאֵ֖ל 15:מִיַּ֣ד 16:פְּלִשְׁתִּ֑ים 17:וַיְהִ֣י 18:שָׁל֔וֹם 19:בֵּ֥ין 20:יִשְׂרָאֵ֖ל 21:וּבֵ֥ין 22:הָאֱמֹרִֽי׃
+EN: The cities from#0 Ekron to#0 Gath, which the#0 Philistines#0 had taken, were restored to#1 Israel, who also delivered the#1 surrounding territory from#1 the#2 hand of the#3 Philistines#1. And there was peace between the#4 Israelites and the#5 Amorites.
+g 0 = were restored
+g 1 = The cities
+g 2 = which
+g 3 = had taken
+g 4 = the#0 Philistines
+g 7 = to#1 Israel
+g 8 = from#0 Ekron
+g 9 = to#0
+g 10 = Gath
+g 12 = the#1 surrounding territory
+g 14 = who
+g 15 = from#1 the hand
+g 16 = of the Philistines
+g 17 = And there was
+g 18 = peace
+g 19 = between
+g 20 = the#4 Israelites
+g 21 = and
+g 22 = the#5 Amorites
+g 11 = also
+g 13 = delivered
+s 5 6 = BSB leaves the source phrase from Israel implicit in the relative clause about the taking.
+
+@ 7:15
+HE: וַיִּשְׁפֹּ֤ט שְׁמוּאֵל֙ אֶת־יִשְׂרָאֵ֔ל כֹּ֖ל יְמֵ֥י חַיָּֽיו׃
+TOK: 0:וַיִּשְׁפֹּ֤ט 1:שְׁמוּאֵל֙ 2:אֶת־ 3:יִשְׂרָאֵ֔ל 4:כֹּ֖ל 5:יְמֵ֥י 6:חַיָּֽיו׃
+EN: So Samuel judged Israel all the days of his life.
+g 0 = So + judged
+g 1 = Samuel
+g 3 = Israel
+g 4 = all
+g 5 = the days
+g 6 = of his life
+s 2 = The direct-object marker has no separate English wording.
+
+@ 7:16
+HE: וְהָלַ֗ךְ מִדֵּ֤י שָׁנָה֙ בְּשָׁנָ֔ה וְסָבַב֙ בֵּֽית־אֵ֔ל וְהַגִּלְגָּ֖ל וְהַמִּצְפָּ֑ה וְשָׁפַט֙ אֶת־יִשְׂרָאֵ֔ל אֵ֥ת כָּל־הַמְּקוֹמ֖וֹת הָאֵֽלֶּה׃
+TOK: 0:וְהָלַ֗ךְ 1:מִדֵּ֤י 2:שָׁנָה֙ 3:בְּשָׁנָ֔ה 4:וְסָבַב֙ 5:בֵּֽית־ 6:אֵ֔ל 7:וְהַגִּלְגָּ֖ל 8:וְהַמִּצְפָּ֑ה 9:וְשָׁפַט֙ 10:אֶת־ 11:יִשְׂרָאֵ֔ל 12:אֵ֥ת 13:כָּל־ 14:הַמְּקוֹמ֖וֹת 15:הָאֵֽלֶּה׃
+EN: Every year he would go on a circuit from Bethel to#0 Gilgal to#1 Mizpah, judging Israel in all these places.
+g 0 = he would go
+g 4 = on a circuit
+g 7 = to#0 Gilgal
+g 8 = to#1 Mizpah
+g 11 = Israel
+g 13 = all
+g 14 = places
+g 15 = these
+g 1 2 3 = Every year
+g 5 6 = from Bethel
+g 9 = judging + in
+s 10 12 = The direct-object markers have no separate English wording.
+
+@ 7:17
+HE: וּתְשֻׁבָת֤וֹ הָרָמָ֙תָה֙ כִּֽי־שָׁ֣ם בֵּית֔וֹ וְשָׁ֖ם שָׁפָ֣ט אֶת־יִשְׂרָאֵ֑ל וַיִּֽבֶן־שָׁ֥ם מִזְבֵּ֖חַ לַֽיהוָֽה׃
+TOK: 0:וּתְשֻׁבָת֤וֹ 1:הָרָמָ֙תָה֙ 2:כִּֽי־ 3:שָׁ֣ם 4:בֵּית֔וֹ 5:וְשָׁ֖ם 6:שָׁפָ֣ט 7:אֶת־ 8:יִשְׂרָאֵ֑ל 9:וַיִּֽבֶן־ 10:שָׁ֥ם 11:מִזְבֵּ֖חַ 12:לַֽיהוָֽה׃
+EN: Then he#0 would return to#0 Ramah because his home was there#0, and#0 there#1 he#1 judged Israel and#1 built an altar to#1 the LORD.
+g 0 = Then he would return
+g 1 = to#0 Ramah
+g 2 = because
+g 4 = his home
+g 5 = and#0 there
+g 6 = he#1 judged
+g 8 = Israel
+g 9 = and#1 built
+g 11 = an altar
+g 12 = to#1 the LORD
+g 3 = there#0
+s 7 = The direct-object marker has no separate English wording.
+s 10 = BSB states the location once for the related judging and building.
+t was = BSB supplies the copula of the home clause.
