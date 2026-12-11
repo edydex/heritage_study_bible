@@ -1,0 +1,299 @@
+# Old Testament BSB review: Ezekiel 6
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 6:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: And the#0 word of the#1 LORD came to me, saying,
+g 0 = And + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 6:2
+HE: בֶּן־אָדָ֕ם שִׂ֥ים פָּנֶ֖יךָ אֶל־הָרֵ֣י יִשְׂרָאֵ֑ל וְהִנָּבֵ֖א אֲלֵיהֶֽם׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:שִׂ֥ים 3:פָּנֶ֖יךָ 4:אֶל־ 5:הָרֵ֣י 6:יִשְׂרָאֵ֑ל 7:וְהִנָּבֵ֖א 8:אֲלֵיהֶֽם׃
+EN: “Son of#0 man, set your face against#0 the mountains of#1 Israel and prophesy against#1 them.
+g 0 = Son
+g 1 = of#0 man
+g 2 = set
+g 3 = your face
+g 4 = against#0
+g 5 = the mountains
+g 6 = of#1 Israel
+g 7 = and prophesy
+g 8 = against#1 them
+
+@ 6:3
+HE: וְאָ֣מַרְתָּ֔ הָרֵי֙ יִשְׂרָאֵ֔ל שִׁמְע֖וּ דְּבַר־אֲדֹנָ֣י יְהוִ֑ה כֹּה־אָמַ֣ר אֲדֹנָ֣י יְ֠הוִה לֶהָרִ֨ים וְלַגְּבָע֜וֹת לָאֲפִיקִ֣ים ולגאית הִנְנִ֨י אֲנִ֜י מֵבִ֤יא עֲלֵיכֶם֙ חֶ֔רֶב וְאִבַּדְתִּ֖י בָּמֽוֹתֵיכֶֽם׃
+TOK: 0:וְאָ֣מַרְתָּ֔ 1:הָרֵי֙ 2:יִשְׂרָאֵ֔ל 3:שִׁמְע֖וּ 4:דְּבַר־ 5:אֲדֹנָ֣י 6:יְהוִ֑ה 7:כֹּה־ 8:אָמַ֣ר 9:אֲדֹנָ֣י 10:יְ֠הוִה 11:לֶהָרִ֨ים 12:וְלַגְּבָע֜וֹת 13:לָאֲפִיקִ֣ים 14:ולגאית 15:הִנְנִ֨י 16:אֲנִ֜י 17:מֵבִ֤יא 18:עֲלֵיכֶם֙ 19:חֶ֔רֶב 20:וְאִבַּדְתִּ֖י 21:בָּמֽוֹתֵיכֶֽם׃
+EN: You are to#0 say: ‘O mountains#0 of#0 Israel, hear the#0 word of#1 the#1 Lord#0 GOD#0! This is what the#2 Lord#1 GOD#1 says to#1 the#3 mountains#1 and#0 hills, to#2 the#4 ravines and#1 valleys: I#0 am about to#3 bring a sword against you, and#2 I#1 will destroy your high places.
+g 0 = You are to say
+g 2 = of#0 Israel
+g 3 = hear
+g 4 = the#0 word
+g 5 = of#1 the Lord
+g 6 = GOD#0
+g 7 = This is what
+g 8 = says
+g 9 = the#2 Lord
+g 10 = GOD#1
+g 11 = to#1 the mountains
+g 12 = and#0 hills
+g 13 = to#2 the ravines
+g 14 = and#1 valleys
+g 18 = against you
+g 19 = a sword
+g 20 = and#2 I will destroy
+g 21 = your high places
+g 1 = mountains#0
+g 15 = am about to
+g 16 = I#0
+g 17 = bring
+t O = English vocative marker
+
+@ 6:4
+HE: וְנָשַׁ֙מּוּ֙ מִזְבְּח֣וֹתֵיכֶ֔ם וְנִשְׁבְּר֖וּ חַמָּֽנֵיכֶ֑ם וְהִפַּלְתִּי֙ חַלְלֵיכֶ֔ם לִפְנֵ֖י גִּלּוּלֵיכֶֽם׃
+TOK: 0:וְנָשַׁ֙מּוּ֙ 1:מִזְבְּח֣וֹתֵיכֶ֔ם 2:וְנִשְׁבְּר֖וּ 3:חַמָּֽנֵיכֶ֑ם 4:וְהִפַּלְתִּי֙ 5:חַלְלֵיכֶ֔ם 6:לִפְנֵ֖י 7:גִּלּוּלֵיכֶֽם׃
+EN: Your altars#0 will#0 be#0 demolished and#0 your#0 incense altars#1 will#1 be#1 smashed; and#1 I will#2 cast down your#1 slain before your#2 idols.
+g 0 = will#0 be demolished
+g 1 = Your altars
+g 2 = and#0 + will#1 be smashed
+g 3 = your#0 incense altars
+g 4 = and#1 I will cast down
+g 5 = your#1 slain
+g 6 = before
+g 7 = your#2 idols
+
+@ 6:5
+HE: וְנָתַתִּ֗י אֶת־פִּגְרֵי֙ בְּנֵ֣י יִשְׂרָאֵ֔ל לִפְנֵ֖י גִּלּֽוּלֵיהֶ֑ם וְזֵרִיתִי֙ אֶת־עַצְמ֣וֹתֵיכֶ֔ם סְבִיב֖וֹת מִזְבְּחוֹתֵיכֶֽם׃
+TOK: 0:וְנָתַתִּ֗י 1:אֶת־ 2:פִּגְרֵי֙ 3:בְּנֵ֣י 4:יִשְׂרָאֵ֔ל 5:לִפְנֵ֖י 6:גִּלּֽוּלֵיהֶ֑ם 7:וְזֵרִיתִי֙ 8:אֶת־ 9:עַצְמ֣וֹתֵיכֶ֔ם 10:סְבִיב֖וֹת 11:מִזְבְּחוֹתֵיכֶֽם׃
+EN: I will lay the#0 corpses of the#1 Israelites before their idols and scatter your#0 bones around your#1 altars.
+g 0 = I will lay
+g 2 = the#0 corpses
+g 3 4 = of the Israelites
+g 5 = before
+g 6 = their idols
+g 7 = and scatter
+g 9 = your#0 bones
+g 10 = around
+g 11 = your#1 altars
+s 1 8 = unrendered direct-object markers
+
+@ 6:6
+HE: בְּכֹל֙ מוֹשְׁב֣וֹתֵיכֶ֔ם הֶעָרִ֣ים תֶּחֱרַ֔בְנָה וְהַבָּמ֖וֹת תִּישָׁ֑מְנָה לְמַעַן֩ יֶחֶרְב֨וּ וְיֶאְשְׁמ֜וּ מִזְבְּחֽוֹתֵיכֶ֗ם וְנִשְׁבְּר֤וּ וְנִשְׁבְּתוּ֙ גִּלּ֣וּלֵיכֶ֔ם וְנִגְדְּעוּ֙ חַמָּ֣נֵיכֶ֔ם וְנִמְח֖וּ מַעֲשֵׂיכֶֽם׃
+TOK: 0:בְּכֹל֙ 1:מוֹשְׁב֣וֹתֵיכֶ֔ם 2:הֶעָרִ֣ים 3:תֶּחֱרַ֔בְנָה 4:וְהַבָּמ֖וֹת 5:תִּישָׁ֑מְנָה 6:לְמַעַן֩ 7:יֶחֶרְב֨וּ 8:וְיֶאְשְׁמ֜וּ 9:מִזְבְּחֽוֹתֵיכֶ֗ם 10:וְנִשְׁבְּר֤וּ 11:וְנִשְׁבְּתוּ֙ 12:גִּלּ֣וּלֵיכֶ֔ם 13:וְנִגְדְּעוּ֙ 14:חַמָּ֣נֵיכֶ֔ם 15:וְנִמְח֖וּ 16:מַעֲשֵׂיכֶֽם׃
+EN: Wherever you live, the#0 cities will#0 be#0 laid#0 waste#0 and#0 the#1 high places will#1 be#1 demolished, so that your#0 altars#0 will#2 be#2 laid#1 waste#1 and#1 desecrated, your#1 idols smashed and#2 obliterated, your#2 incense altars#1 cut down, and#3 your#3 works blotted out.
+g 0 = Wherever
+g 1 = you live
+g 2 = the#0 cities
+g 3 = will#0 be laid waste
+g 4 = and#0 the high places
+g 5 = will#1 be demolished
+g 6 = so that
+g 7 = will#2 be laid waste
+g 8 = and#1 desecrated
+g 9 = your#0 altars
+g 10 = smashed
+g 11 = and#2 obliterated
+g 12 = your#1 idols
+g 13 = cut down
+g 14 = your#2 incense altars
+g 15 = and#3 + blotted out
+g 16 = your#3 works
+
+@ 6:7
+HE: וְנָפַ֥ל חָלָ֖ל בְּתֽוֹכְכֶ֑ם וִֽידַעְתֶּ֖ם כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְנָפַ֥ל 1:חָלָ֖ל 2:בְּתֽוֹכְכֶ֑ם 3:וִֽידַעְתֶּ֖ם 4:כִּֽי־ 5:אֲנִ֥י 6:יְהוָֽה׃
+EN: The slain will#0 fall among you#0, and you#1 will#1 know that I am the LORD.
+g 0 = will#0 fall
+g 1 = The slain
+g 2 = among you
+g 3 = and you will know
+g 4 = that
+g 5 = I
+g 6 = the LORD
+t am = supplied copula
+
+@ 6:8
+HE: וְהוֹתַרְתִּ֗י בִּהְי֥וֹת לָכֶ֛ם פְּלִ֥יטֵי חֶ֖רֶב בַּגּוֹיִ֑ם בְּהִזָּרֽוֹתֵיכֶ֖ם בָּאֲרָצֽוֹת׃
+TOK: 0:וְהוֹתַרְתִּ֗י 1:בִּהְי֥וֹת 2:לָכֶ֛ם 3:פְּלִ֥יטֵי 4:חֶ֖רֶב 5:בַּגּוֹיִ֑ם 6:בְּהִזָּרֽוֹתֵיכֶ֖ם 7:בָּאֲרָצֽוֹת׃
+EN: Yet I will#0 leave a remnant, for some of you#0 will#1 escape the#0 sword when you#1 are scattered among the#1 nations and throughout the#2 lands.
+g 0 = Yet I will leave a remnant
+g 4 = the#0 sword
+g 5 = among the nations
+g 6 = when you are scattered
+g 1 = for + will#1
+g 2 = of you
+g 3 = some + escape
+g 7 = and throughout the lands
+
+@ 6:9
+HE: וְזָכְר֨וּ פְלִֽיטֵיכֶ֜ם אוֹתִ֗י בַּגּוֹיִם֮ אֲשֶׁ֣ר נִשְׁבּוּ־שָׁם֒ אֲשֶׁ֨ר נִשְׁבַּ֜רְתִּי אֶת־לִבָּ֣ם הַזּוֹנֶ֗ה אֲשֶׁר־סָר֙ מֵֽעָלַ֔י וְאֵת֙ עֵֽינֵיהֶ֔ם הַזֹּנ֕וֹת אַחֲרֵ֖י גִּלּֽוּלֵיהֶ֑ם וְנָקֹ֙טּוּ֙ בִּפְנֵיהֶ֔ם אֶל־הָֽרָעוֹת֙ אֲשֶׁ֣ר עָשׂ֔וּ לְכֹ֖ל תּוֹעֲבֹתֵיהֶֽם׃
+TOK: 0:וְזָכְר֨וּ 1:פְלִֽיטֵיכֶ֜ם 2:אוֹתִ֗י 3:בַּגּוֹיִם֮ 4:אֲשֶׁ֣ר 5:נִשְׁבּוּ־ 6:שָׁם֒ 7:אֲשֶׁ֨ר 8:נִשְׁבַּ֜רְתִּי 9:אֶת־ 10:לִבָּ֣ם 11:הַזּוֹנֶ֗ה 12:אֲשֶׁר־ 13:סָר֙ 14:מֵֽעָלַ֔י 15:וְאֵת֙ 16:עֵֽינֵיהֶ֔ם 17:הַזֹּנ֕וֹת 18:אַחֲרֵ֖י 19:גִּלּֽוּלֵיהֶ֑ם 20:וְנָקֹ֙טּוּ֙ 21:בִּפְנֵיהֶ֔ם 22:אֶל־ 23:הָֽרָעוֹת֙ 24:אֲשֶׁ֣ר 25:עָשׂ֔וּ 26:לְכֹ֖ל 27:תּוֹעֲבֹתֵיהֶֽם׃
+EN: Then in the#0 nations to which they#0 have#0 been#0 carried captive, your survivors will#0 remember Me#0—how I have#1 been#1 grieved by#0 their#0 adulterous hearts that#0 turned away from Me#1, and#0 by#1 their#1 eyes that#1 lusted after idols. So they#1 will#1 loathe themselves for#0 the#1 evil they#2 have#2 done and#1 for#1 all their#2 abominations.
+g 1 = your survivors
+g 2 = Me#0
+g 5 = they#0 have been carried captive
+g 7 = how
+g 8 = I have been grieved
+g 12 = that#0
+g 13 = turned away
+g 14 = from Me
+g 18 = after
+g 20 = So they will loathe
+g 21 = themselves
+g 22 = for#0
+g 23 = the#1 evil
+g 25 = they#2 have done
+g 26 = and#1 for all
+g 27 = their#2 abominations
+g 0 = Then + will#0 remember
+g 3 = in the nations
+g 4 = to which
+s 6 = resumptive location implicit after which
+g 10 = by#0 their + hearts
+g 11 = adulterous
+g 15 = and#0
+g 16 = by#1 their + eyes
+g 17 = that#1 lusted
+g 19 = idols
+s 9 = unrendered direct-object marker
+s 24 = relative implicit between evil and the following clause
+
+@ 6:10
+HE: וְיָדְע֖וּ כִּֽי־אֲנִ֣י יְהוָ֑ה לֹ֤א אֶל־חִנָּם֙ דִּבַּ֔רְתִּי לַעֲשׂ֥וֹת לָהֶ֖ם הָרָעָ֥ה הַזֹּֽאת׃
+TOK: 0:וְיָדְע֖וּ 1:כִּֽי־ 2:אֲנִ֣י 3:יְהוָ֑ה 4:לֹ֤א 5:אֶל־ 6:חִנָּם֙ 7:דִּבַּ֔רְתִּי 8:לַעֲשׂ֥וֹת 9:לָהֶ֖ם 10:הָרָעָ֥ה 11:הַזֹּֽאת׃
+EN: And they will know that#0 I#0 am the LORD; I#1 did not declare in vain that#1 I#2 would bring this calamity upon them.
+g 0 = And they will know
+g 1 = that#0
+g 2 = I#0
+g 3 = the LORD
+g 5 = in
+g 6 = vain
+g 9 = upon them
+g 10 = calamity
+g 11 = this
+g 4 = not
+g 7 = I#1 did + declare
+g 8 = I#2 would bring
+t am = supplied copula
+t that#1 = supplied reported-clause marker
+
+@ 6:11
+HE: כֹּֽה־אָמַ֞ר אֲדֹנָ֣י יְהוִ֗ה הַכֵּ֨ה בְכַפְּךָ֜ וּרְקַ֤ע בְּרַגְלְךָ֙ וֶֽאֱמָר־אָ֔ח אֶ֛ל כָּל־תּוֹעֲב֥וֹת רָע֖וֹת בֵּ֣ית יִשְׂרָאֵ֑ל אֲשֶׁ֗ר בַּחֶ֛רֶב בָּרָעָ֥ב וּבַדֶּ֖בֶר יִפֹּֽלוּ׃
+TOK: 0:כֹּֽה־ 1:אָמַ֞ר 2:אֲדֹנָ֣י 3:יְהוִ֗ה 4:הַכֵּ֨ה 5:בְכַפְּךָ֜ 6:וּרְקַ֤ע 7:בְּרַגְלְךָ֙ 8:וֶֽאֱמָר־ 9:אָ֔ח 10:אֶ֛ל 11:כָּל־ 12:תּוֹעֲב֥וֹת 13:רָע֖וֹת 14:בֵּ֣ית 15:יִשְׂרָאֵ֑ל 16:אֲשֶׁ֗ר 17:בַּחֶ֛רֶב 18:בָּרָעָ֥ב 19:וּבַדֶּ֖בֶר 20:יִפֹּֽלוּ׃
+EN: This is what the#0 Lord GOD says: Clap your#0 hands, stomp your#1 feet, and#0 cry out “Alas!” because of#0 all the#1 wicked abominations of#1 the#2 house of#2 Israel, who will fall by sword and#1 famine and#2 plague.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = Clap
+g 5 = your#0 hands
+g 6 = stomp
+g 7 = your#1 feet
+g 8 = and#0 cry out
+g 9 = Alas
+g 10 = because of
+g 11 = all
+g 14 = of#1 the house
+g 15 = of#2 Israel
+g 16 = who
+g 20 = will fall
+g 12 = the#1 + abominations
+g 13 = wicked
+g 17 = by sword
+g 18 = and#1 famine
+g 19 = and#2 plague
+
+@ 6:12
+HE: הָרָח֞וֹק בַּדֶּ֣בֶר יָמ֗וּת וְהַקָּרוֹב֙ בַּחֶ֣רֶב יִפּ֔וֹל וְהַנִּשְׁאָר֙ וְהַנָּצ֔וּר בָּרָעָ֖ב יָמ֑וּת וְכִלֵּיתִ֥י חֲמָתִ֖י בָּֽם׃
+TOK: 0:הָרָח֞וֹק 1:בַּדֶּ֣בֶר 2:יָמ֗וּת 3:וְהַקָּרוֹב֙ 4:בַּחֶ֣רֶב 5:יִפּ֔וֹל 6:וְהַנִּשְׁאָר֙ 7:וְהַנָּצ֔וּר 8:בָּרָעָ֖ב 9:יָמ֑וּת 10:וְכִלֵּיתִ֥י 11:חֲמָתִ֖י 12:בָּֽם׃
+EN: He who#0 is#0 far off will#0 die#0 by#0 the#0 plague, he#0 who#1 is#1 near will#1 fall by#1 the#1 sword, and he#1 who#2 remains will#2 die#1 by#2 famine. So I will#3 vent My fury upon them.
+g 1 = by#0 the plague
+g 2 = will#0 die
+g 4 = by#1 the sword
+g 5 = will#1 fall
+g 8 = by#2 famine
+g 9 = will#2 die
+g 10 = So I will vent
+g 11 = My fury
+g 12 = upon them
+g 0 = far off
+g 3 = near
+g 6 7 = and he who remains
+t He who is = supplied subject and copula before the distant description
+t he#0 who is = supplied subject and copula before the near description
+
+@ 6:13
+HE: וִֽידַעְתֶּם֙ כִּֽי־אֲנִ֣י יְהוָ֔ה בִּֽהְי֣וֹת חַלְלֵיהֶ֗ם בְּתוֹךְ֙ גִּלּ֣וּלֵיהֶ֔ם סְבִיב֖וֹת מִזְבְּחֽוֹתֵיהֶ֑ם אֶל֩ כָּל־גִּבְעָ֨ה רָמָ֜ה בְּכֹ֣ל׀ רָאשֵׁ֣י הֶהָרִ֗ים וְתַ֨חַת כָּל־עֵ֤ץ רַֽעֲנָן֙ וְתַ֙חַת֙ כָּל־אֵלָ֣ה עֲבֻתָּ֔ה מְק֗וֹם אֲשֶׁ֤ר נָֽתְנוּ־שָׁם֙ רֵ֣יחַ נִיחֹ֔חַ לְכֹ֖ל גִּלּוּלֵיהֶֽם׃
+TOK: 0:וִֽידַעְתֶּם֙ 1:כִּֽי־ 2:אֲנִ֣י 3:יְהוָ֔ה 4:בִּֽהְי֣וֹת 5:חַלְלֵיהֶ֗ם 6:בְּתוֹךְ֙ 7:גִּלּ֣וּלֵיהֶ֔ם 8:סְבִיב֖וֹת 9:מִזְבְּחֽוֹתֵיהֶ֑ם 10:אֶל֩ 11:כָּל־ 12:גִּבְעָ֨ה 13:רָמָ֜ה 14:בְּכֹ֣ל׀ 15:רָאשֵׁ֣י 16:הֶהָרִ֗ים 17:וְתַ֨חַת 18:כָּל־ 19:עֵ֤ץ 20:רַֽעֲנָן֙ 21:וְתַ֙חַת֙ 22:כָּל־ 23:אֵלָ֣ה 24:עֲבֻתָּ֔ה 25:מְק֗וֹם 26:אֲשֶׁ֤ר 27:נָֽתְנוּ־ 28:שָׁם֙ 29:רֵ֣יחַ 30:נִיחֹ֔חַ 31:לְכֹ֖ל 32:גִּלּוּלֵיהֶֽם׃
+EN: Then you will know that I am the#0 LORD, when their#0 slain lie among their#1 idols#0 around their#2 altars, on#0 every#0 high hill, on#1 all#0 the#1 mountaintops, and#0 under every#1 green tree and#1 leafy oak—the#2 places where they offered fragrant incense to all#1 their#3 idols#1.
+g 0 = Then you will know
+g 1 = that
+g 2 = I
+g 3 = the#0 LORD
+g 6 = among
+g 7 = their#1 idols
+g 8 = around
+g 9 = their#2 altars
+g 10 = on#0
+g 11 = every#0
+g 12 = hill
+g 13 = high
+g 14 = on#1 all
+g 17 = and#0 under
+g 18 = every#1
+g 19 = tree
+g 20 = green
+g 24 = leafy
+g 25 = the#2 places
+g 26 = where
+g 27 = they offered
+g 29 = incense
+g 30 = fragrant
+g 31 = to all
+g 32 = their#3 idols
+g 4 = when + lie
+g 5 = their#0 slain
+g 15 16 = the#1 mountaintops
+g 21 = and#1
+g 23 = oak
+s 22 = distributive implicit from the preceding every
+s 28 = resumptive location implicit after where
+t am = supplied copula
+
+@ 6:14
+HE: וְנָטִ֤יתִי אֶת־יָדִי֙ עֲלֵיהֶ֔ם וְנָתַתִּ֨י אֶת־הָאָ֜רֶץ שְׁמָמָ֤ה וּמְשַׁמָּה֙ מִמִּדְבַּ֣ר דִּבְלָ֔תָה בְּכֹ֖ל מוֹשְׁבֽוֹתֵיהֶ֑ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְנָטִ֤יתִי 1:אֶת־ 2:יָדִי֙ 3:עֲלֵיהֶ֔ם 4:וְנָתַתִּ֨י 5:אֶת־ 6:הָאָ֜רֶץ 7:שְׁמָמָ֤ה 8:וּמְשַׁמָּה֙ 9:מִמִּדְבַּ֣ר 10:דִּבְלָ֔תָה 11:בְּכֹ֖ל 12:מוֹשְׁבֽוֹתֵיהֶ֑ם 13:וְיָדְע֖וּ 14:כִּֽי־ 15:אֲנִ֥י 16:יְהוָֽה׃
+EN: I#0 will#0 stretch out My hand against them, and wherever they#0 live I#1 will#1 make the#0 land a desolate waste, from the#1 wilderness to Diblah. Then they#1 will#2 know that I#2 am the#2 LORD.’”
+g 0 = I#0 will stretch out
+g 2 = My hand
+g 3 = against them
+g 6 = the#0 land
+g 7 = a desolate
+g 9 = from the wilderness
+g 10 = to Diblah
+g 11 = wherever
+g 12 = they#0 live
+g 13 = Then they will know
+g 14 = that
+g 15 = I#2
+g 16 = the#2 LORD
+g 4 = and + I#1 will make
+g 8 = waste
+s 1 5 = unrendered direct-object markers
+t am = supplied copula

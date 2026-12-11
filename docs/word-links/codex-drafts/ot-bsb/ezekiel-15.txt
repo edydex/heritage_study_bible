@@ -1,0 +1,159 @@
+# Old Testament BSB review: Ezekiel 15
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 15:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to me, saying,
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 15:2
+HE: בֶּן־אָדָ֕ם מַה־יִּֽהְיֶ֥ה עֵץ־הַגֶּ֖פֶן מִכָּל־עֵ֑ץ הַזְּמוֹרָ֕ה אֲשֶׁ֥ר הָיָ֖ה בַּעֲצֵ֥י הַיָּֽעַר׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:מַה־ 3:יִּֽהְיֶ֥ה 4:עֵץ־ 5:הַגֶּ֖פֶן 6:מִכָּל־ 7:עֵ֑ץ 8:הַזְּמוֹרָ֕ה 9:אֲשֶׁ֥ר 10:הָיָ֖ה 11:בַּעֲצֵ֥י 12:הַיָּֽעַר׃
+EN: “Son of#0 man, how does the#0 wood of#1 the#1 vine surpass any other branch among the#2 trees in the#3 forest?
+g 0 = Son
+g 1 = of#0 man
+g 2 = how
+g 3 = does
+g 4 = the#0 wood
+g 5 = of#1 the vine
+g 8 = branch
+g 11 = among the trees
+g 12 = in the forest
+g 6 = surpass any
+s 7 = The comparison uses the later branch to express the second wood reference.
+s 9 10 = English prepositional phrase elides the relative clause and its verb.
+t other = The English supplies other in the comparison.
+
+@ 15:3
+HE: הֲיֻקַּ֤ח מִמֶּ֙נּוּ֙ עֵ֔ץ לַעֲשׂ֖וֹת לִמְלָאכָ֑ה אִם־יִקְח֤וּ מִמֶּ֙נּוּ֙ יָתֵ֔ד לִתְל֥וֹת עָלָ֖יו כָּל־כֶּֽלִי׃
+TOK: 0:הֲיֻקַּ֤ח 1:מִמֶּ֙נּוּ֙ 2:עֵ֔ץ 3:לַעֲשׂ֖וֹת 4:לִמְלָאכָ֑ה 5:אִם־ 6:יִקְח֤וּ 7:מִמֶּ֙נּוּ֙ 8:יָתֵ֔ד 9:לִתְל֥וֹת 10:עָלָ֖יו 11:כָּל־ 12:כֶּֽלִי׃
+EN: Can wood be taken from#0 it#0 to#0 make#0 something useful? Or can one make#1 from#1 it#1 a peg on which to#1 hang utensils?
+g 1 = from#0 it
+g 3 = to#0 make
+g 4 = something useful
+g 5 = Or
+g 6 = can one make
+g 7 = from#1 it
+g 8 = a peg
+g 9 = to#1 hang
+g 10 = on which
+g 0 = Can + be taken
+g 2 = wood
+g 12 = utensils
+s 11 = The distributive all is implicit in English utensils.
+
+@ 15:4
+HE: הִנֵּ֥ה לָאֵ֖שׁ נִתַּ֣ן לְאָכְלָ֑ה אֵת֩ שְׁנֵ֨י קְצוֹתָ֜יו אָכְלָ֤ה הָאֵשׁ֙ וְתוֹכ֣וֹ נָחָ֔ר הֲיִצְלַ֖ח לִמְלָאכָֽה׃
+TOK: 0:הִנֵּ֥ה 1:לָאֵ֖שׁ 2:נִתַּ֣ן 3:לְאָכְלָ֑ה 4:אֵת֩ 5:שְׁנֵ֨י 6:קְצוֹתָ֜יו 7:אָכְלָ֤ה 8:הָאֵשׁ֙ 9:וְתוֹכ֣וֹ 10:נָחָ֔ר 11:הֲיִצְלַ֖ח 12:לִמְלָאכָֽה׃
+EN: No, it#0 is#0 cast into the#0 fire#0 for#0 fuel. The fire#1 devours both ends, and the#1 middle is#1 charred. Can it#1 be useful for#1 anything?
+g 0 = No
+g 1 = into the fire
+g 2 = it#0 is cast
+g 3 = for#0 fuel
+g 5 = both
+g 7 = devours
+g 8 = The fire
+g 10 = is#1 charred
+g 11 = Can it be useful
+g 12 = for#1 anything
+g 6 = ends
+g 9 = and the middle
+s 4 = Direct-object marker without a separate English word.
+
+@ 15:5
+HE: הִנֵּה֙ בִּֽהְיוֹת֣וֹ תָמִ֔ים לֹ֥א יֵֽעָשֶׂ֖ה לִמְלָאכָ֑ה אַ֣ף כִּי־אֵ֤שׁ אֲכָלַ֙תְהוּ֙ וַיֵּחָ֔ר וְנַעֲשָׂ֥ה ע֖וֹד לִמְלָאכָֽה׃
+TOK: 0:הִנֵּה֙ 1:בִּֽהְיוֹת֣וֹ 2:תָמִ֔ים 3:לֹ֥א 4:יֵֽעָשֶׂ֖ה 5:לִמְלָאכָ֑ה 6:אַ֣ף 7:כִּי־ 8:אֵ֤שׁ 9:אֲכָלַ֙תְהוּ֙ 10:וַיֵּחָ֔ר 11:וְנַעֲשָׂ֥ה 12:ע֖וֹד 13:לִמְלָאכָֽה׃
+EN: Even when#0 it#0 was whole, it#1 could not be#0 made useful#0. How much less can it#2 ever be#1 useful#1 when#1 the fire has consumed it#3 and charred it#4!
+g 0 = Even
+g 1 = when#0 it was
+g 2 = whole
+g 5 = useful#0
+g 6 = How much less
+g 7 = when#1
+g 8 = the fire
+g 9 = has consumed it
+g 13 = useful#1
+g 3 = not
+g 4 = it#1 could + be#0 made
+g 10 = and charred
+g 11 = can it + be#1
+g 12 = ever
+t it#4 = BSB makes the intransitive charred into a coordinated transitive verb.
+
+@ 15:6
+HE: לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה כַּאֲשֶׁ֤ר עֵץ־הַגֶּ֙פֶן֙ בְּעֵ֣ץ הַיַּ֔עַר אֲשֶׁר־נְתַתִּ֥יו לָאֵ֖שׁ לְאָכְלָ֑ה כֵּ֣ן נָתַ֔תִּי אֶת־יֹשְׁבֵ֖י יְרוּשָׁלִָֽם׃
+TOK: 0:לָכֵ֗ן 1:כֹּ֤ה 2:אָמַר֙ 3:אֲדֹנָ֣י 4:יְהוִ֔ה 5:כַּאֲשֶׁ֤ר 6:עֵץ־ 7:הַגֶּ֙פֶן֙ 8:בְּעֵ֣ץ 9:הַיַּ֔עַר 10:אֲשֶׁר־ 11:נְתַתִּ֥יו 12:לָאֵ֖שׁ 13:לְאָכְלָ֑ה 14:כֵּ֣ן 15:נָתַ֔תִּי 16:אֶת־ 17:יֹשְׁבֵ֖י 18:יְרוּשָׁלִָֽם׃
+EN: Therefore this is what the#0 Lord GOD says: ‘Like the#1 wood of#0 the#2 vine among the#3 trees of#1 the#4 forest, which I#0 have given to the#5 fire for fuel, so I#1 will give up the#6 people of#2 Jerusalem.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 5 = Like
+g 6 = the#1 wood
+g 7 = of#0 the vine
+g 8 = among the trees
+g 9 = of#1 the forest
+g 10 = which
+g 11 = I#0 have given
+g 12 = to the fire
+g 13 = for fuel
+g 14 = so
+g 15 = I#1 will give up
+g 17 = the#6 people
+g 18 = of#2 Jerusalem
+s 16 = Direct-object marker without a separate English word.
+
+@ 15:7
+HE: וְנָתַתִּ֤י אֶת־פָּנַי֙ בָּהֶ֔ם מֵהָאֵ֣שׁ יָצָ֔אוּ וְהָאֵ֖שׁ תֹּֽאכְלֵ֑ם וִֽידַעְתֶּם֙ כִּֽי־אֲנִ֣י יְהוָ֔ה בְּשׂוּמִ֥י אֶת־פָּנַ֖י בָּהֶֽם׃
+TOK: 0:וְנָתַתִּ֤י 1:אֶת־ 2:פָּנַי֙ 3:בָּהֶ֔ם 4:מֵהָאֵ֣שׁ 5:יָצָ֔אוּ 6:וְהָאֵ֖שׁ 7:תֹּֽאכְלֵ֑ם 8:וִֽידַעְתֶּם֙ 9:כִּֽי־ 10:אֲנִ֣י 11:יְהוָ֔ה 12:בְּשׂוּמִ֥י 13:אֶת־ 14:פָּנַ֖י 15:בָּהֶֽם׃
+EN: And#0 I#0 will#0 set#0 My#0 face#0 against#0 them#0. Though they may have escaped the#0 fire#0, yet another fire#1 will#1 consume them#1. And#1 when I#1 set#1 My#1 face#1 against#1 them#2, you will#2 know that I#2 am the#1 LORD.
+g 0 = And#0 I will set
+g 2 = My#0 face
+g 3 = against#0 them
+g 4 = the#0 fire
+g 7 = will#1 consume them
+g 9 = that
+g 10 = I#2
+g 11 = the#1 LORD
+g 14 = My#1 face
+g 15 = against#1 them
+g 5 = they may have escaped
+g 6 = yet + fire#1
+g 8 = And#1 + you will know
+g 12 = when I set
+s 1 13 = Direct-object markers without separate English words.
+t Though = BSB makes the concessive relation explicit.
+t another = BSB distinguishes the second fire with a supplied adjective.
+t am = English copula supplied in the source identification.
+
+@ 15:8
+HE: וְנָתַתִּ֥י אֶת־הָאָ֖רֶץ שְׁמָמָ֑ה יַ֚עַן מָ֣עֲלוּ מַ֔עַל נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:וְנָתַתִּ֥י 1:אֶת־ 2:הָאָ֖רֶץ 3:שְׁמָמָ֑ה 4:יַ֚עַן 5:מָ֣עֲלוּ 6:מַ֔עַל 7:נְאֻ֖ם 8:אֲדֹנָ֥י 9:יְהוִֽה׃
+EN: Thus I will make the#0 land desolate, because they have acted unfaithfully,’ declares the#1 Lord GOD.”
+g 0 = Thus I will make
+g 2 = the#0 land
+g 3 = desolate
+g 4 = because
+g 7 = declares
+g 8 = the#1 Lord
+g 9 = GOD
+g 5 6 = they have acted unfaithfully
+s 1 = Direct-object marker without a separate English word.

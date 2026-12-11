@@ -1,0 +1,429 @@
+# Old Testament BSB review: Ezekiel 8
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 8:1
+HE: וַיְהִ֣י׀ בַּשָּׁנָ֣ה הַשִּׁשִּׁ֗ית בַּשִּׁשִּׁי֙ בַּחֲמִשָּׁ֣ה לַחֹ֔דֶשׁ אֲנִי֙ יוֹשֵׁ֣ב בְּבֵיתִ֔י וְזִקְנֵ֥י יְהוּדָ֖ה יוֹשְׁבִ֣ים לְפָנָ֑י וַתִּפֹּ֤ל עָלַי֙ שָׁ֔ם יַ֖ד אֲדֹנָ֥י יְהֹוִֽה׃
+TOK: 0:וַיְהִ֣י׀ 1:בַּשָּׁנָ֣ה 2:הַשִּׁשִּׁ֗ית 3:בַּשִּׁשִּׁי֙ 4:בַּחֲמִשָּׁ֣ה 5:לַחֹ֔דֶשׁ 6:אֲנִי֙ 7:יוֹשֵׁ֣ב 8:בְּבֵיתִ֔י 9:וְזִקְנֵ֥י 10:יְהוּדָ֖ה 11:יוֹשְׁבִ֣ים 12:לְפָנָ֑י 13:וַתִּפֹּ֤ל 14:עָלַי֙ 15:שָׁ֔ם 16:יַ֖ד 17:אֲדֹנָ֥י 18:יְהֹוִֽה׃
+EN: In the#0 sixth#0 year, on the#1 fifth day of#0 the#2 sixth#1 month, I was sitting#0 in my house, and#0 the#3 elders of#1 Judah were sitting#1 before me#0; and#1 there the#4 hand of#2 the#5 Lord GOD fell upon me#1.
+g 1 = In + year
+g 2 = the#0 sixth
+g 4 = on the fifth
+g 6 = I
+g 7 = was sitting
+g 8 = in my house
+g 9 = and#0 the elders
+g 10 = of#1 Judah
+g 11 = were sitting
+g 12 = before me
+g 14 = upon me
+g 16 = the#4 hand
+g 17 = of#2 the Lord
+g 18 = GOD
+g 3 = of#0 the sixth
+g 5 = month
+g 13 = and#1 + fell
+g 15 = there
+s 0 = Hebrew narrative setup implicit in the opening date
+t day = supplied unit of the ordinal
+
+@ 8:2
+HE: וָאֶרְאֶ֗ה וְהִנֵּ֤ה דְמוּת֙ כְּמַרְאֵה־אֵ֔שׁ מִמַּרְאֵ֥ה מָתְנָ֛יו וּלְמַ֖טָּה אֵ֑שׁ וּמִמָּתְנָ֣יו וּלְמַ֔עְלָה כְּמַרְאֵה־זֹ֖הַר כְּעֵ֥ין הַחַשְׁמַֽלָה׃
+TOK: 0:וָאֶרְאֶ֗ה 1:וְהִנֵּ֤ה 2:דְמוּת֙ 3:כְּמַרְאֵה־ 4:אֵ֔שׁ 5:מִמַּרְאֵ֥ה 6:מָתְנָ֛יו 7:וּלְמַ֖טָּה 8:אֵ֑שׁ 9:וּמִמָּתְנָ֣יו 10:וּלְמַ֔עְלָה 11:כְּמַרְאֵה־ 12:זֹ֖הַר 13:כְּעֵ֥ין 14:הַחַשְׁמַֽלָה׃
+EN: Then I looked and#0 saw a#0 figure like#0 that of#0 a#1 man. From His#0 waist#0 down His#1 appearance was#0 like#1 fire, and#1 from His#2 waist#1 up He was#1 as#0 bright as#1 the gleam of#1 amber.
+g 0 = Then I looked
+g 1 = and#0 saw
+g 2 = a#0 figure
+g 7 = down
+g 9 = and#1 from His waist
+g 10 = up
+g 3 = like#0 that
+g 5 = His#1 appearance
+g 6 = From His waist
+g 8 = like#1 fire
+g 11 = as#0
+g 12 = bright
+g 13 = as#1 the gleam
+g 14 = of#1 amber
+s 4 = ezek-8-2a: BSB prints the Greek likeness of a man where Hebrew has fire
+t of#0 a man = ezek-8-2a: Greek alternative supplies the figure description
+t was#0 = supplied copula
+t He was = supplied subject and copula
+
+@ 8:3
+HE: וַיִּשְׁלַח֙ תַּבְנִ֣ית יָ֔ד וַיִּקָּחֵ֖נִי בְּצִיצִ֣ת רֹאשִׁ֑י וַתִּשָּׂ֣א אֹתִ֣י ר֣וּחַ׀ בֵּֽין־הָאָ֣רֶץ וּבֵ֣ין הַשָּׁמַ֡יִם וַתָּבֵא֩ אֹתִ֨י יְרוּשָׁלְַ֜מָה בְּמַרְא֣וֹת אֱלֹהִ֗ים אֶל־פֶּ֜תַח שַׁ֤עַר הַפְּנִימִית֙ הַפּוֹנֶ֣ה צָפ֔וֹנָה אֲשֶׁר־שָׁ֣ם מוֹשַׁ֔ב סֵ֖מֶל הַקִּנְאָ֥ה הַמַּקְנֶֽה׃
+TOK: 0:וַיִּשְׁלַח֙ 1:תַּבְנִ֣ית 2:יָ֔ד 3:וַיִּקָּחֵ֖נִי 4:בְּצִיצִ֣ת 5:רֹאשִׁ֑י 6:וַתִּשָּׂ֣א 7:אֹתִ֣י 8:ר֣וּחַ׀ 9:בֵּֽין־ 10:הָאָ֣רֶץ 11:וּבֵ֣ין 12:הַשָּׁמַ֡יִם 13:וַתָּבֵא֩ 14:אֹתִ֨י 15:יְרוּשָׁלְַ֜מָה 16:בְּמַרְא֣וֹת 17:אֱלֹהִ֗ים 18:אֶל־ 19:פֶּ֜תַח 20:שַׁ֤עַר 21:הַפְּנִימִית֙ 22:הַפּוֹנֶ֣ה 23:צָפ֔וֹנָה 24:אֲשֶׁר־ 25:שָׁ֣ם 26:מוֹשַׁ֔ב 27:סֵ֖מֶל 28:הַקִּנְאָ֥ה 29:הַמַּקְנֶֽה׃
+EN: He stretched out what looked like a hand and#0 took me#0 by the#0 hair of#0 my head. Then the#1 Spirit lifted me#1 up between earth and#1 heaven and#2 carried me#2 in visions of#1 God to#0 Jerusalem, to#1 the#2 entrance of#2 the#3 north gate of#3 the#4 inner court, where the#5 idol that provokes jealousy was seated.
+g 0 = He stretched out
+g 1 = what looked like
+g 2 = a hand
+g 3 = and#0 took me
+g 4 = by the hair
+g 5 = of#0 my head
+g 8 = the#1 Spirit
+g 9 = between
+g 10 = earth
+g 11 = and#1
+g 12 = heaven
+g 13 = and#2 carried
+g 14 = me#2
+g 15 = to#0 Jerusalem
+g 16 = in visions
+g 17 = of#1 God
+g 18 = to#1
+g 19 = the#2 entrance
+g 21 = of#3 the inner court
+g 24 = where
+g 26 = seated
+g 27 = the#5 idol
+g 28 = jealousy
+g 29 = that provokes
+g 6 = Then + lifted + up
+g 7 = me#1
+g 20 = of#2 the + gate
+g 22 23 = north
+s 25 = resumptive location implicit after where
+t was = supplied copula
+
+@ 8:4
+HE: וְהִ֨נֵּה־שָׁ֔ם כְּב֖וֹד אֱלֹהֵ֣י יִשְׂרָאֵ֑ל כַּמַּרְאֶ֕ה אֲשֶׁ֥ר רָאִ֖יתִי בַּבִּקְעָֽה׃
+TOK: 0:וְהִ֨נֵּה־ 1:שָׁ֔ם 2:כְּב֖וֹד 3:אֱלֹהֵ֣י 4:יִשְׂרָאֵ֑ל 5:כַּמַּרְאֶ֕ה 6:אֲשֶׁ֥ר 7:רָאִ֖יתִי 8:בַּבִּקְעָֽה׃
+EN: And there I#0 saw the#0 glory of#0 the#1 God of#1 Israel, like the#2 vision I#1 had seen in the#3 plain.
+g 2 = the#0 glory
+g 3 = of#0 the God
+g 4 = of#1 Israel
+g 5 = like the vision
+g 7 = I#1 had seen
+g 8 = in the plain
+g 0 = And + I#0 saw
+g 1 = there
+s 6 = relative implicit after vision
+
+@ 8:5
+HE: וַיֹּ֣אמֶר אֵלַ֔י בֶּן־אָדָ֕ם שָׂא־נָ֥א עֵינֶ֖יךָ דֶּ֣רֶךְ צָפ֑וֹנָה וָאֶשָּׂ֤א עֵינַי֙ דֶּ֣רֶךְ צָפ֔וֹנָה וְהִנֵּ֤ה מִצָּפוֹן֙ לְשַׁ֣עַר הַמִּזְבֵּ֔חַ סֵ֛מֶל הַקִּנְאָ֥ה הַזֶּ֖ה בַּבִּאָֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֔י 2:בֶּן־ 3:אָדָ֕ם 4:שָׂא־ 5:נָ֥א 6:עֵינֶ֖יךָ 7:דֶּ֣רֶךְ 8:צָפ֑וֹנָה 9:וָאֶשָּׂ֤א 10:עֵינַי֙ 11:דֶּ֣רֶךְ 12:צָפ֔וֹנָה 13:וְהִנֵּ֤ה 14:מִצָּפוֹן֙ 15:לְשַׁ֣עַר 16:הַמִּזְבֵּ֔חַ 17:סֵ֛מֶל 18:הַקִּנְאָ֥ה 19:הַזֶּ֖ה 20:בַּבִּאָֽה׃
+EN: “Son of#0 man,” He said to#0 me, “now lift up#0 your eyes#0 to#1 the#0 north#0.”  So I#0 lifted up#1 my eyes#1 to#2 the#1 north#1, and in the#2 entrance north#2 of#1 the#3 Altar Gate I#1 saw this idol of#2 jealousy.
+g 0 = He said
+g 1 = to#0 me
+g 2 = Son
+g 3 = of#0 man
+g 4 = lift up
+g 5 = now
+g 6 = your eyes
+g 7 = to#1
+g 8 = the#0 north
+g 9 = So I lifted up
+g 10 = my eyes
+g 11 = to#2
+g 12 = the#1 north
+g 13 = and + I#1 saw
+g 14 = north#2
+g 15 = Gate
+g 16 = of#1 the Altar
+g 17 = idol
+g 18 = of#2 jealousy
+g 19 = this
+g 20 = in the entrance
+
+@ 8:6
+HE: וַיֹּ֣אמֶר אֵלַ֔י בֶּן־אָדָ֕ם הֲרֹאֶ֥ה אַתָּ֖ה מהם עֹשִׂ֑ים תּוֹעֵב֨וֹת גְּדֹל֜וֹת אֲשֶׁ֥ר בֵּֽית יִשְׂרָאֵ֣ל׀ עֹשִׂ֣ים פֹּ֗ה לְרָֽחֳקָה֙ מֵעַ֣ל מִקְדָּשִׁ֔י וְעוֹד֙ תָּשׁ֣וּב תִּרְאֶ֔ה תּוֹעֵב֖וֹת גְּדֹלֽוֹת׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֔י 2:בֶּן־ 3:אָדָ֕ם 4:הֲרֹאֶ֥ה 5:אַתָּ֖ה 6:מהם 7:עֹשִׂ֑ים 8:תּוֹעֵב֨וֹת 9:גְּדֹל֜וֹת 10:אֲשֶׁ֥ר 11:בֵּֽית 12:יִשְׂרָאֵ֣ל׀ 13:עֹשִׂ֣ים 14:פֹּ֗ה 15:לְרָֽחֳקָה֙ 16:מֵעַ֣ל 17:מִקְדָּשִׁ֔י 18:וְעוֹד֙ 19:תָּשׁ֣וּב 20:תִּרְאֶ֔ה 21:תּוֹעֵב֖וֹת 22:גְּדֹלֽוֹת׃
+EN: “Son of#0 man,” He said to#0 me, “do you#0 see#0 what they are doing—the#0 great abominations#0 that the#1 house of#1 Israel is committing—to#1 drive Me far from My sanctuary? Yet you#1 will see#1 even greater abominations#1.”
+g 0 = He said
+g 1 = to#0 me
+g 2 = Son
+g 3 = of#0 man
+g 8 = abominations#0
+g 9 = the#0 great
+g 10 = that
+g 11 = the#1 house
+g 12 = of#1 Israel
+g 13 = is committing
+g 15 = to#1 drive Me far
+g 16 = from
+g 17 = My sanctuary
+g 20 = you#1 will see
+g 21 = abominations#1
+g 4 = do + see#0
+g 5 = you#0
+g 6 = what they
+g 7 = are doing
+g 18 = Yet + even
+g 22 = greater
+s 14 = here is implicit in the scene
+s 19 = repetition carried by the future seeing clause
+
+@ 8:7
+HE: וַיָּבֵ֥א אֹתִ֖י אֶל־פֶּ֣תַח הֶֽחָצֵ֑ר וָאֶרְאֶ֕ה וְהִנֵּ֥ה חֹר־אֶחָ֖ד בַּקִּֽיר׃
+TOK: 0:וַיָּבֵ֥א 1:אֹתִ֖י 2:אֶל־ 3:פֶּ֣תַח 4:הֶֽחָצֵ֑ר 5:וָאֶרְאֶ֕ה 6:וְהִנֵּ֥ה 7:חֹר־ 8:אֶחָ֖ד 9:בַּקִּֽיר׃
+EN: Then He brought me to#0 the#0 entrance to#1 the#1 court, and#0 I looked and#1 saw a hole in the#2 wall.
+g 0 = Then He brought
+g 1 = me
+g 2 = to#0
+g 3 = the#0 entrance
+g 4 = to#1 the court
+g 5 = and#0 I looked
+g 6 = and#1 saw
+g 7 = hole
+g 8 = a
+g 9 = in the wall
+
+@ 8:8
+HE: וַיֹּ֣אמֶר אֵלַ֔י בֶּן־אָדָ֖ם חֲתָר־נָ֣א בַקִּ֑יר וָאֶחְתֹּ֣ר בַּקִּ֔יר וְהִנֵּ֖ה פֶּ֥תַח אֶחָֽד׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֔י 2:בֶּן־ 3:אָדָ֖ם 4:חֲתָר־ 5:נָ֣א 6:בַקִּ֑יר 7:וָאֶחְתֹּ֣ר 8:בַּקִּ֔יר 9:וְהִנֵּ֖ה 10:פֶּ֥תַח 11:אֶחָֽד׃
+EN: “Son of man,” He told me, “dig through#0 the#0 wall#0.”  So I dug through#1 the#1 wall#1 and discovered a doorway.
+g 0 = He told
+g 1 = me
+g 2 = Son
+g 3 = of man
+g 4 = dig
+g 6 = through#0 the wall
+g 7 = So I dug
+g 8 = through#1 the wall
+g 9 = and discovered
+g 10 = doorway
+g 11 = a
+s 5 = entreaty particle implicit in the command
+
+@ 8:9
+HE: וַיֹּ֖אמֶר אֵלָ֑י בֹּ֤א וּרְאֵה֙ אֶת־הַתּוֹעֵב֣וֹת הָרָע֔וֹת אֲשֶׁ֛ר הֵ֥ם עֹשִׂ֖ים פֹּֽה׃
+TOK: 0:וַיֹּ֖אמֶר 1:אֵלָ֑י 2:בֹּ֤א 3:וּרְאֵה֙ 4:אֶת־ 5:הַתּוֹעֵב֣וֹת 6:הָרָע֔וֹת 7:אֲשֶׁ֛ר 8:הֵ֥ם 9:עֹשִׂ֖ים 10:פֹּֽה׃
+EN: Then He said to me, “Go in and see the wicked abominations they are committing here.”
+g 0 = Then He said
+g 1 = to me
+g 2 = Go in
+g 3 = and see
+g 8 = they
+g 9 = are committing
+g 10 = here
+g 5 = the + abominations
+g 6 = wicked
+s 4 = unrendered direct-object marker
+s 7 = relative implicit in the following clause
+
+@ 8:10
+HE: וָאָבוֹא֮ וָֽאֶרְאֶה֒ וְהִנֵּ֨ה כָל־תַּבְנִ֜ית רֶ֤מֶשׂ וּבְהֵמָה֙ שֶׁ֔קֶץ וְכָל־גִּלּוּלֵ֖י בֵּ֣ית יִשְׂרָאֵ֑ל מְחֻקֶּ֥ה עַל־הַקִּ֖יר סָבִ֥יב׀ סָבִֽיב׃
+TOK: 0:וָאָבוֹא֮ 1:וָֽאֶרְאֶה֒ 2:וְהִנֵּ֨ה 3:כָל־ 4:תַּבְנִ֜ית 5:רֶ֤מֶשׂ 6:וּבְהֵמָה֙ 7:שֶׁ֔קֶץ 8:וְכָל־ 9:גִּלּוּלֵ֖י 10:בֵּ֣ית 11:יִשְׂרָאֵ֑ל 12:מְחֻקֶּ֥ה 13:עַל־ 14:הַקִּ֖יר 15:סָבִ֥יב׀ 16:סָבִֽיב׃
+EN: So I went in and#0 looked, and#1 engraved all#0 around the#0 wall was every kind of#0 crawling creature and#2 detestable beast, along with all#1 the#1 idols of#1 the#2 house of#2 Israel.
+g 0 = So I went in
+g 1 = and#0 looked
+g 2 = and#1
+g 3 = every
+g 4 = kind
+g 5 = of#0 crawling creature
+g 6 = and#2 + beast
+g 7 = detestable
+g 8 = along with all
+g 9 = the#1 idols
+g 10 = of#1 the house
+g 11 = of#2 Israel
+g 14 = the#0 wall
+g 12 = engraved
+s 13 = on-location implicit in the expression around the wall
+g 15 16 = all#0 around
+t was = supplied copula
+
+@ 8:11
+HE: וְשִׁבְעִ֣ים אִ֣ישׁ מִזִּקְנֵ֣י בֵֽית־יִ֠שְׂרָאֵל וְיַאֲזַנְיָ֨הוּ בֶן־שָׁפָ֜ן עֹמֵ֤ד בְּתוֹכָם֙ עֹמְדִ֣ים לִפְנֵיהֶ֔ם וְאִ֥ישׁ מִקְטַרְתּ֖וֹ בְּיָד֑וֹ וַעֲתַ֥ר עֲנַֽן־הַקְּטֹ֖רֶת עֹלֶֽה׃
+TOK: 0:וְשִׁבְעִ֣ים 1:אִ֣ישׁ 2:מִזִּקְנֵ֣י 3:בֵֽית־ 4:יִ֠שְׂרָאֵל 5:וְיַאֲזַנְיָ֨הוּ 6:בֶן־ 7:שָׁפָ֜ן 8:עֹמֵ֤ד 9:בְּתוֹכָם֙ 10:עֹמְדִ֣ים 11:לִפְנֵיהֶ֔ם 12:וְאִ֥ישׁ 13:מִקְטַרְתּ֖וֹ 14:בְּיָד֑וֹ 15:וַעֲתַ֥ר 16:עֲנַֽן־ 17:הַקְּטֹ֖רֶת 18:עֹלֶֽה׃
+EN: Before them#0 stood seventy elders of#0 the house of#1 Israel, with Jaazaniah son of#2 Shaphan standing among them#1. Each had a#0 censer in his hand, and a#1 fragrant cloud of#3 incense was rising.
+g 0 = seventy
+g 1 2 = elders
+g 3 = of#0 the house
+g 4 = of#1 Israel
+g 5 = with Jaazaniah
+g 6 = son
+g 7 = of#2 Shaphan
+g 9 = among them
+g 11 = Before them
+g 12 = Each
+g 14 = in his hand
+g 16 = cloud
+g 17 = of#3 incense
+g 18 = was rising
+g 8 = standing
+g 10 = stood
+g 13 = a#0 censer
+g 15 = and + a#1 fragrant
+t had = supplied possessive verb
+
+@ 8:12
+HE: וַיֹּ֣אמֶר אֵלַי֮ הֲרָאִ֣יתָ בֶן־אָדָם֒ אֲשֶׁ֨ר זִקְנֵ֤י בֵֽית־יִשְׂרָאֵל֙ עֹשִׂ֣ים בַּחֹ֔שֶׁךְ אִ֖ישׁ בְּחַדְרֵ֣י מַשְׂכִּית֑וֹ כִּ֣י אֹמְרִ֗ים אֵ֤ין יְהוָה֙ רֹאֶ֣ה אֹתָ֔נוּ עָזַ֥ב יְהוָ֖ה אֶת־הָאָֽרֶץ׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַי֮ 2:הֲרָאִ֣יתָ 3:בֶן־ 4:אָדָם֒ 5:אֲשֶׁ֨ר 6:זִקְנֵ֤י 7:בֵֽית־ 8:יִשְׂרָאֵל֙ 9:עֹשִׂ֣ים 10:בַּחֹ֔שֶׁךְ 11:אִ֖ישׁ 12:בְּחַדְרֵ֣י 13:מַשְׂכִּית֑וֹ 14:כִּ֣י 15:אֹמְרִ֗ים 16:אֵ֤ין 17:יְהוָה֙ 18:רֹאֶ֣ה 19:אֹתָ֔נוּ 20:עָזַ֥ב 21:יְהוָ֖ה 22:אֶת־ 23:הָאָֽרֶץ׃
+EN: “Son of#0 man,” He said to me, “do you see#0 what the#0 elders of#1 the#1 house of#2 Israel are#0 doing in the#2 darkness, each at the#3 shrine of#3 his own idol? For they are#1 saying, ‘The LORD#0 does not see#1 us; the#4 LORD#1 has forsaken the#5 land.’”
+g 0 = He said
+g 1 = to me
+g 2 = do you see
+g 3 = Son
+g 4 = of#0 man
+g 5 = what
+g 6 = the#0 elders
+g 7 = of#1 the house
+g 8 = of#2 Israel
+g 9 = are#0 doing
+g 10 = in the darkness
+g 11 = each
+g 12 = at the shrine
+g 14 = For
+g 15 = they are saying
+g 17 = The LORD
+g 19 = us
+g 20 = has forsaken
+g 21 = the#4 LORD
+g 23 = the#5 land
+g 13 = of#3 his + idol
+g 16 = not
+g 18 = does + see#1
+s 22 = unrendered direct-object marker
+t own = supplied possessive emphasis
+
+@ 8:13
+HE: וַיֹּ֖אמֶר אֵלָ֑י ע֣וֹד תָּשׁ֥וּב תִּרְאֶ֛ה תּוֹעֵב֥וֹת גְּדֹל֖וֹת אֲשֶׁר־הֵ֥מָּה עֹשִֽׂים׃
+TOK: 0:וַיֹּ֖אמֶר 1:אֵלָ֑י 2:ע֣וֹד 3:תָּשׁ֥וּב 4:תִּרְאֶ֛ה 5:תּוֹעֵב֥וֹת 6:גְּדֹל֖וֹת 7:אֲשֶׁר־ 8:הֵ֥מָּה 9:עֹשִֽׂים׃
+EN: Again, He told me, “You will see them committing even greater abominations.”
+g 0 = He told
+g 1 = me
+g 4 = You will see
+g 5 = abominations
+g 8 = them
+g 9 = committing
+g 2 = even
+g 6 = greater
+s 3 = repeated seeing implicit in the context
+s 7 = relative indirectness implicit in the object complement
+t Again = BSB supplies a new speech introduction
+
+@ 8:14
+HE: וַיָּבֵ֣א אֹתִ֗י אֶל־פֶּ֙תַח֙ שַׁ֣עַר בֵּית־יְהוָ֔ה אֲשֶׁ֖ר אֶל־הַצָּפ֑וֹנָה וְהִנֵּה־שָׁם֙ הַנָּשִׁ֣ים יֹֽשְׁב֔וֹת מְבַכּ֖וֹת אֶת־הַתַּמּֽוּז׃
+TOK: 0:וַיָּבֵ֣א 1:אֹתִ֗י 2:אֶל־ 3:פֶּ֙תַח֙ 4:שַׁ֣עַר 5:בֵּית־ 6:יְהוָ֔ה 7:אֲשֶׁ֖ר 8:אֶל־ 9:הַצָּפ֑וֹנָה 10:וְהִנֵּה־ 11:שָׁם֙ 12:הַנָּשִׁ֣ים 13:יֹֽשְׁב֔וֹת 14:מְבַכּ֖וֹת 15:אֶת־ 16:הַתַּמּֽוּז׃
+EN: Then He brought me to the#0 entrance of#0 the#1 north gate of#1 the#2 house of#2 the#3 LORD, and I saw women sitting there, weeping for Tammuz.
+g 0 = Then He brought
+g 1 = me
+g 2 = to
+g 3 = the#0 entrance
+g 5 = of#1 the house
+g 6 = of#2 the LORD
+g 10 = and I saw
+g 11 = there
+g 12 = women
+g 13 = sitting
+g 4 = of#0 the + gate
+g 8 9 = north
+g 14 = weeping for
+g 16 = Tammuz
+s 7 = relative direction expressed attributively
+s 15 = unrendered direct-object marker
+
+@ 8:15
+HE: וַיֹּ֥אמֶר אֵלַ֖י הֲרָאִ֣יתָ בֶן־אָדָ֑ם ע֣וֹד תָּשׁ֥וּב תִּרְאֶ֛ה תּוֹעֵב֥וֹת גְּדֹל֖וֹת מֵאֵֽלֶה׃
+TOK: 0:וַיֹּ֥אמֶר 1:אֵלַ֖י 2:הֲרָאִ֣יתָ 3:בֶן־ 4:אָדָ֑ם 5:ע֣וֹד 6:תָּשׁ֥וּב 7:תִּרְאֶ֛ה 8:תּוֹעֵב֥וֹת 9:גְּדֹל֖וֹת 10:מֵאֵֽלֶה׃
+EN: “Son of man,” He said to me, “do you#0 see#0 this? Yet you#1 will see#1 even greater abominations than these.”
+g 0 = He said
+g 1 = to me
+g 2 = do you see
+g 3 = Son
+g 4 = of man
+g 7 = you#1 will see
+g 8 = abominations
+g 10 = than these
+g 5 = Yet + even
+g 9 = greater
+s 6 = repetition implicit in the comparison
+t this = supplied object of seeing
+
+@ 8:16
+HE: וַיָּבֵ֣א אֹתִ֗י אֶל־חֲצַ֣ר בֵּית־יְהוָה֮ הַפְּנִימִית֒ וְהִנֵּה־פֶ֜תַח הֵיכַ֣ל יְהוָ֗ה בֵּ֤ין הָֽאוּלָם֙ וּבֵ֣ין הַמִּזְבֵּ֔חַ כְּעֶשְׂרִ֥ים וַחֲמִשָּׁ֖ה אִ֑ישׁ אֲחֹ֨רֵיהֶ֜ם אֶל־הֵיכַ֤ל יְהוָה֙ וּפְנֵיהֶ֣ם קֵ֔דְמָה וְהֵ֛מָּה מִשְׁתַּחֲוִיתֶ֥ם קֵ֖דְמָה לַשָּֽׁמֶשׁ׃
+TOK: 0:וַיָּבֵ֣א 1:אֹתִ֗י 2:אֶל־ 3:חֲצַ֣ר 4:בֵּית־ 5:יְהוָה֮ 6:הַפְּנִימִית֒ 7:וְהִנֵּה־ 8:פֶ֜תַח 9:הֵיכַ֣ל 10:יְהוָ֗ה 11:בֵּ֤ין 12:הָֽאוּלָם֙ 13:וּבֵ֣ין 14:הַמִּזְבֵּ֔חַ 15:כְּעֶשְׂרִ֥ים 16:וַחֲמִשָּׁ֖ה 17:אִ֑ישׁ 18:אֲחֹ֨רֵיהֶ֜ם 19:אֶל־ 20:הֵיכַ֤ל 21:יְהוָה֙ 22:וּפְנֵיהֶ֣ם 23:קֵ֔דְמָה 24:וְהֵ֛מָּה 25:מִשְׁתַּחֲוִיתֶ֥ם 26:קֵ֖דְמָה 27:לַשָּֽׁמֶשׁ׃
+EN: So He brought me to#0 the#0 inner court of#0 the#1 house of#1 the#2 LORD#0, and#0 there at the#3 entrance to#1 the#4 temple#0 of#2 the#5 LORD#1, between the#6 portico and#1 the#7 altar, were#0 about twenty-five men with their#0 backs to#2 the#8 temple#1 of#3 the#9 LORD#2 and#2 their#1 faces toward the#10 east#0; and#3 they were#1 bowing to#3 the#11 east#1 in worship of#4 the#12 sun.
+g 0 = So He brought
+g 1 = me
+g 2 = to#0
+g 3 = court
+g 4 = of#0 the house
+g 5 = of#1 the LORD
+g 6 = the#0 inner
+g 7 = and#0 there
+g 8 = at the entrance
+g 9 = to#1 the temple
+g 10 = of#2 the LORD
+g 11 = between
+g 12 = the#6 portico
+g 13 = and#1
+g 14 = the#7 altar
+g 17 = men
+g 18 = with their backs
+g 19 = to#2
+g 20 = the#8 temple
+g 21 = of#3 the LORD
+g 22 = and#2 their faces
+g 23 = toward the east
+g 24 = and#3 they
+g 27 = of#4 the sun
+g 15 16 = about twenty-five
+g 25 = were#1 bowing + in worship
+g 26 = to#3 the east
+t were#0 = supplied copula
+
+@ 8:17
+HE: וַיֹּ֣אמֶר אֵלַי֮ הֲרָאִ֣יתָ בֶן־אָדָם֒ הֲנָקֵל֙ לְבֵ֣ית יְהוּדָ֔ה מֵעֲשׂ֕וֹת אֶת־הַתּוֹעֵב֖וֹת אֲשֶׁ֣ר עָֽשׂוּ־פֹ֑ה כִּֽי־מָלְא֨וּ אֶת־הָאָ֜רֶץ חָמָ֗ס וַיָּשֻׁ֙בוּ֙ לְהַכְעִיסֵ֔נִי וְהִנָּ֛ם שֹׁלְחִ֥ים אֶת־הַזְּמוֹרָ֖ה אֶל־אַפָּֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַי֮ 2:הֲרָאִ֣יתָ 3:בֶן־ 4:אָדָם֒ 5:הֲנָקֵל֙ 6:לְבֵ֣ית 7:יְהוּדָ֔ה 8:מֵעֲשׂ֕וֹת 9:אֶת־ 10:הַתּוֹעֵב֖וֹת 11:אֲשֶׁ֣ר 12:עָֽשׂוּ־ 13:פֹ֑ה 14:כִּֽי־ 15:מָלְא֨וּ 16:אֶת־ 17:הָאָ֜רֶץ 18:חָמָ֗ס 19:וַיָּשֻׁ֙בוּ֙ 20:לְהַכְעִיסֵ֔נִי 21:וְהִנָּ֛ם 22:שֹׁלְחִ֥ים 23:אֶת־ 24:הַזְּמוֹרָ֖ה 25:אֶל־ 26:אַפָּֽם׃
+EN: “Son of#0 man,” He said to#0 me, “do you see this? Is it not enough for the#0 house of#1 Judah to#1 commit the#1 abominations they#0 are#0 practicing here, that they#1 must also fill the#2 land with violence and continually provoke Me to#2 anger? Look, they#2 are#1 even putting the#3 branch to#3 their nose!
+g 0 = He said
+g 1 = to#0 me
+g 3 = Son
+g 4 = of#0 man
+g 5 = Is it not enough
+g 6 = for the house
+g 7 = of#1 Judah
+g 8 = to#1 commit
+g 10 = the#1 abominations
+g 12 = they#0 are practicing
+g 13 = here
+g 14 = that
+g 17 = the#2 land
+g 18 = with violence
+g 19 = and continually
+g 20 = provoke Me to anger
+g 24 = the#3 branch
+g 25 = to#3
+g 26 = their nose
+g 2 = do you see
+g 15 = they#1 must + fill
+g 21 = Look + they#2
+g 22 = are#1 + putting
+s 9 16 23 = unrendered direct-object markers
+s 11 = relative implicit after abominations
+t this = supplied object of seeing
+t also = supplied emphasis on the additional act
+t even = supplied emphasis before putting
+
+@ 8:18
+HE: וְגַם־אֲנִי֙ אֶעֱשֶׂ֣ה בְחֵמָ֔ה לֹֽא־תָח֥וֹס עֵינִ֖י וְלֹ֣א אֶחְמֹ֑ל וְקָרְא֤וּ בְאָזְנַי֙ ק֣וֹל גָּד֔וֹל וְלֹ֥א אֶשְׁמַ֖ע אוֹתָֽם׃
+TOK: 0:וְגַם־ 1:אֲנִי֙ 2:אֶעֱשֶׂ֣ה 3:בְחֵמָ֔ה 4:לֹֽא־ 5:תָח֥וֹס 6:עֵינִ֖י 7:וְלֹ֣א 8:אֶחְמֹ֑ל 9:וְקָרְא֤וּ 10:בְאָזְנַי֙ 11:ק֣וֹל 12:גָּד֔וֹל 13:וְלֹ֥א 14:אֶשְׁמַ֖ע 15:אוֹתָֽם׃
+EN: Therefore I#0 will#0 respond with#0 wrath. I#1 will#1 not#0 look on them#0 with#1 pity, nor will#2 I#2 spare them#1. Although they shout loudly in My ears, I#3 will#3 not#1 listen to them#2.”
+g 0 = Therefore
+g 1 = I#0
+g 2 = will#0 respond
+g 3 = with#0 wrath
+g 7 = nor
+g 8 = will#2 I spare them
+g 10 = in My ears
+g 4 = not#0
+g 5 = will#1 + look on them + with#1 pity
+g 6 = I#1
+g 9 = Although they shout
+g 11 12 = loudly
+g 13 = not#1
+g 14 = I#3 will + listen to
+g 15 = them#2
