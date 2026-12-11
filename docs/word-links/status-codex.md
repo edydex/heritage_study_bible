@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT, Ecclesiastes complete through both review passes. 222 installed verses in 12 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
 - UKRK OT, Song of Solomon complete through both review passes. 116 installed verses in 8 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
 
 - UKRK OT, Lamentations complete through both review passes. 154 installed verses in 5 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
