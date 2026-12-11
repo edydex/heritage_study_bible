@@ -1,0 +1,530 @@
+# Old Testament BSB review: 2 Samuel 1
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 1:1
+HE: וַיְהִ֗י אַֽחֲרֵי֙ מ֣וֹת שָׁא֔וּל וְדָוִ֣ד שָׁ֔ב מֵהַכּ֖וֹת אֶת־הָעֲמָלֵ֑ק וַיֵּ֧שֶׁב דָּוִ֛ד בְּצִקְלָ֖ג יָמִ֥ים שְׁנָֽיִם׃
+TOK: 0:וַיְהִ֗י 1:אַֽחֲרֵי֙ 2:מ֣וֹת 3:שָׁא֔וּל 4:וְדָוִ֣ד 5:שָׁ֔ב 6:מֵהַכּ֖וֹת 7:אֶת־ 8:הָעֲמָלֵ֑ק 9:וַיֵּ֧שֶׁב 10:דָּוִ֛ד 11:בְּצִקְלָ֖ג 12:יָמִ֥ים 13:שְׁנָֽיִם׃
+EN: After the#0 death of#0 Saul, David returned from the#1 slaughter of#1 the#2 Amalekites and stayed in Ziklag two days.
+g 1 = After
+g 2 = the#0 death
+g 3 = of#0 Saul
+g 4 = David
+g 5 = returned
+g 6 = from the slaughter
+g 9 = and stayed
+g 11 = in Ziklag
+g 12 = days
+g 13 = two
+g 8 = of#1 the Amalekites
+s 0 = The opening narrative formula is implicit in the temporal phrase.
+s 7 = The direct-object marker has no separate English word.
+s 10 = English retains the first naming of David and leaves the repeated subject implicit.
+
+@ 1:2
+HE: וַיְהִ֣י׀ בַּיּ֣וֹם הַשְּׁלִישִׁ֗י וְהִנֵּה֩ אִ֨ישׁ בָּ֤א מִן־הַֽמַּחֲנֶה֙ מֵעִ֣ם שָׁא֔וּל וּבְגָדָ֣יו קְרֻעִ֔ים וַאֲדָמָ֖ה עַל־רֹאשׁ֑וֹ וַיְהִי֙ בְּבֹא֣וֹ אֶל־דָּוִ֔ד וַיִּפֹּ֥ל אַ֖רְצָה וַיִּשְׁתָּֽחוּ׃
+TOK: 0:וַיְהִ֣י׀ 1:בַּיּ֣וֹם 2:הַשְּׁלִישִׁ֗י 3:וְהִנֵּה֩ 4:אִ֨ישׁ 5:בָּ֤א 6:מִן־ 7:הַֽמַּחֲנֶה֙ 8:מֵעִ֣ם 9:שָׁא֔וּל 10:וּבְגָדָ֣יו 11:קְרֻעִ֔ים 12:וַאֲדָמָ֖ה 13:עַל־ 14:רֹאשׁ֑וֹ 15:וַיְהִי֙ 16:בְּבֹא֣וֹ 17:אֶל־ 18:דָּוִ֔ד 19:וַיִּפֹּ֥ל 20:אַ֖רְצָה 21:וַיִּשְׁתָּֽחוּ׃
+EN: On the#0 third day a man with torn clothes and dust on his head arrived from Saul’s camp. When he#0 came to#0 David, he#1 fell to#1 the#1 ground to#2 pay him homage.
+g 1 = On + day
+g 2 = the#0 third
+g 4 = a man
+g 5 = arrived
+g 6 = from
+g 7 = camp
+g 9 = Saul’s
+g 12 = and dust
+g 13 = on
+g 14 = his head
+g 16 = When he came
+g 17 = to#0
+g 18 = David
+g 19 = he#1 fell
+g 20 = to#1 the ground
+g 21 = to#2 pay him homage
+g 10 = with + clothes
+g 11 = torn
+s 0 15 = The narrative formulas have no separate rendering in the two time frames.
+s 3 = No separate attention marker precedes the English arrival.
+s 8 = The reference to coming from Saul's company is expressed as coming from his camp.
+
+@ 1:3
+HE: וַיֹּ֤אמֶר לוֹ֙ דָּוִ֔ד אֵ֥י מִזֶּ֖ה תָּב֑וֹא וַיֹּ֣אמֶר אֵלָ֔יו מִמַּחֲנֵ֥ה יִשְׂרָאֵ֖ל נִמְלָֽטְתִּי׃
+TOK: 0:וַיֹּ֤אמֶר 1:לוֹ֙ 2:דָּוִ֔ד 3:אֵ֥י 4:מִזֶּ֖ה 5:תָּב֑וֹא 6:וַיֹּ֣אמֶר 7:אֵלָ֔יו 8:מִמַּחֲנֵ֥ה 9:יִשְׂרָאֵ֖ל 10:נִמְלָֽטְתִּי׃
+EN: “Where have#0 you come from#0?” David asked.  “I have#1 escaped from#1 the Israelite camp,” he replied.
+g 0 = asked
+g 2 = David
+g 6 = he replied
+g 8 = from#1 + camp
+g 9 = the Israelite
+g 10 = I have escaped
+g 3 4 = Where + from#0
+g 5 = have#0 you come
+s 1 7 = The speakers’ addressees are implicit in the dialogue.
+
+@ 1:4
+HE: וַיֹּ֨אמֶר אֵלָ֥יו דָּוִ֛ד מֶה־הָיָ֥ה הַדָּבָ֖ר הַגֶּד־נָ֣א לִ֑י וַ֠יֹּאמֶר אֲשֶׁר־נָ֨ס הָעָ֜ם מִן־הַמִּלְחָמָ֗ה וְגַם־הַרְבֵּ֞ה נָפַ֤ל מִן־הָעָם֙ וַיָּמֻ֔תוּ וְגַ֗ם שָׁא֛וּל וִיהוֹנָתָ֥ן בְּנ֖וֹ מֵֽתוּ׃
+TOK: 0:וַיֹּ֨אמֶר 1:אֵלָ֥יו 2:דָּוִ֛ד 3:מֶה־ 4:הָיָ֥ה 5:הַדָּבָ֖ר 6:הַגֶּד־ 7:נָ֣א 8:לִ֑י 9:וַ֠יֹּאמֶר 10:אֲשֶׁר־ 11:נָ֨ס 12:הָעָ֜ם 13:מִן־ 14:הַמִּלְחָמָ֗ה 15:וְגַם־ 16:הַרְבֵּ֞ה 17:נָפַ֤ל 18:מִן־ 19:הָעָם֙ 20:וַיָּמֻ֔תוּ 21:וְגַ֗ם 22:שָׁא֛וּל 23:וִיהוֹנָתָ֥ן 24:בְּנ֖וֹ 25:מֵֽתוּ׃
+EN: “What was the#0 outcome?” David asked. “Please tell me.”  “The troops fled from the#1 battle,” he replied. “Many of them fell and#0 died. And Saul and#1 his son Jonathan are also dead.”
+g 0 = asked
+g 2 = David
+g 3 = What
+g 6 = tell
+g 7 = Please
+g 8 = me
+g 9 = he replied
+g 11 = fled
+g 12 = The troops
+g 13 = from
+g 14 = the#1 battle
+g 16 = Many
+g 17 = fell
+g 18 = of
+g 19 = them
+g 20 = and#0 died
+g 22 = Saul
+g 23 = and#1 + Jonathan
+g 24 = his son
+g 4 = was
+g 5 = the#0 outcome
+g 21 = And + also
+g 25 = are + dead
+s 1 = The question makes its addressee implicit.
+s 10 = The answer begins without a separate clause introducer.
+s 15 = English marks the transition to those who fell by starting a new sentence.
+
+@ 1:5
+HE: וַיֹּ֣אמֶר דָּוִ֔ד אֶל־הַנַּ֖עַר הַמַּגִּ֣יד ל֑וֹ אֵ֣יךְ יָדַ֔עְתָּ כִּי־מֵ֥ת שָׁא֖וּל וִיהֽוֹנָתָ֥ן בְּנֽוֹ׃
+TOK: 0:וַיֹּ֣אמֶר 1:דָּוִ֔ד 2:אֶל־ 3:הַנַּ֖עַר 4:הַמַּגִּ֣יד 5:ל֑וֹ 6:אֵ֣יךְ 7:יָדַ֔עְתָּ 8:כִּי־ 9:מֵ֥ת 10:שָׁא֖וּל 11:וִיהֽוֹנָתָ֥ן 12:בְּנֽוֹ׃
+EN: Then David asked the#0 young man who had brought him the#1 report, “How do you know that Saul and his son Jonathan are dead?”
+g 0 = Then + asked
+g 1 = David
+g 3 = the#0 young man
+g 6 = How
+g 7 = do you know
+g 8 = that
+g 9 = are dead
+g 10 = Saul
+g 11 = and + Jonathan
+g 12 = his son
+g 4 = who had brought + the#1 report
+g 5 = him
+s 2 = English asked takes the addressee as its direct object.
+
+@ 1:6
+HE: וַיֹּ֜אמֶר הַנַּ֣עַר׀ הַמַּגִּ֣יד ל֗וֹ נִקְרֹ֤א נִקְרֵ֙יתִי֙ בְּהַ֣ר הַגִּלְבֹּ֔עַ וְהִנֵּ֥ה שָׁא֖וּל נִשְׁעָ֣ן עַל־חֲנִית֑וֹ וְהִנֵּ֥ה הָרֶ֛כֶב וּבַעֲלֵ֥י הַפָּרָשִׁ֖ים הִדְבִּקֻֽהוּ׃
+TOK: 0:וַיֹּ֜אמֶר 1:הַנַּ֣עַר׀ 2:הַמַּגִּ֣יד 3:ל֗וֹ 4:נִקְרֹ֤א 5:נִקְרֵ֙יתִי֙ 6:בְּהַ֣ר 7:הַגִּלְבֹּ֔עַ 8:וְהִנֵּ֥ה 9:שָׁא֖וּל 10:נִשְׁעָ֣ן 11:עַל־ 12:חֲנִית֑וֹ 13:וְהִנֵּ֥ה 14:הָרֶ֛כֶב 15:וּבַעֲלֵ֥י 16:הַפָּרָשִׁ֖ים 17:הִדְבִּקֻֽהוּ׃
+EN: “I happened to be on#0 Mount Gilboa,” he replied, “and#0 there was Saul, leaning on#1 his spear, with the#0 chariots and#1 the#1 cavalry closing in on#2 him.
+g 0 = replied
+g 1 = he
+g 7 = Gilboa
+g 8 = and#0 there
+g 10 = leaning
+g 11 = on#1
+g 12 = his spear
+g 13 = with
+g 14 = the#0 chariots
+g 15 = and#1
+g 16 = the#1 cavalry
+g 17 = closing in on him
+g 4 5 = I happened to be
+g 6 = on#0 Mount
+g 9 = Saul
+s 2 3 = The description of the speaker as bringing the report to David is implicit after he.
+t was = English supplies the existential verb after there.
+
+@ 1:7
+HE: וַיִּ֥פֶן אַחֲרָ֖יו וַיִּרְאֵ֑נִי וַיִּקְרָ֣א אֵלָ֔י וָאֹמַ֖ר הִנֵּֽנִי׃
+TOK: 0:וַיִּ֥פֶן 1:אַחֲרָ֖יו 2:וַיִּרְאֵ֑נִי 3:וַיִּקְרָ֣א 4:אֵלָ֔י 5:וָאֹמַ֖ר 6:הִנֵּֽנִי׃
+EN: When he#0 turned around and#0 saw me, he#1 called out and#1 I#0 answered, ‘Here I#1 am!’
+g 2 = and#0 saw me
+g 3 = he#1 called out
+g 5 = and#1 I answered
+g 6 = Here I am
+g 0 1 = When he turned around
+s 4 = The recipient of the call is implicit.
+
+@ 1:8
+HE: וַיֹּ֥אמֶר לִ֖י מִי־אָ֑תָּה ויאמר אֵלָ֔יו עֲמָלֵקִ֖י אָנֹֽכִי׃
+TOK: 0:וַיֹּ֥אמֶר 1:לִ֖י 2:מִי־ 3:אָ֑תָּה 4:ויאמר 5:אֵלָ֔יו 6:עֲמָלֵקִ֖י 7:אָנֹֽכִי׃
+EN: ‘Who are you?’ he asked.  So I#0 told him, ‘I#1 am an Amalekite.’
+g 0 = he asked
+g 2 = Who
+g 4 = So I told
+g 5 = him
+g 6 = an Amalekite
+g 7 = I#1
+g 3 = you
+s 1 = The recipient of the question is implicit.
+t are = English supplies the copula in the question.
+t am = English supplies the copula in the identification.
+
+@ 1:9
+HE: וַיֹּ֣אמֶר אֵלַ֗י עֲמָד־נָ֤א עָלַי֙ וּמֹ֣תְתֵ֔נִי כִּ֥י אֲחָזַ֖נִי הַשָּׁבָ֑ץ כִּֽי־כָל־ע֥וֹד נַפְשִׁ֖י בִּֽי׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֗י 2:עֲמָד־ 3:נָ֤א 4:עָלַי֙ 5:וּמֹ֣תְתֵ֔נִי 6:כִּ֥י 7:אֲחָזַ֖נִי 8:הַשָּׁבָ֑ץ 9:כִּֽי־ 10:כָל־ 11:ע֥וֹד 12:נַפְשִׁ֖י 13:בִּֽי׃
+EN: Then he begged me#0, ‘Stand over me#1 and kill me#2, for agony has seized me#3, but my life still lingers.’
+g 2 = Stand
+g 4 = over me
+g 5 = and kill me
+g 6 = for
+g 7 = has seized me
+g 8 = agony
+g 9 = but
+g 12 = my life
+g 0 = Then he begged
+g 1 = me#0
+g 11 = still
+g 13 = lingers
+s 3 = The politeness particle is implicit in the rendering begged.
+s 10 = The extent of continuing life is implicit in still lingers.
+
+@ 1:10
+HE: וָאֶעֱמֹ֤ד עָלָיו֙ וַאֲמֹ֣תְתֵ֔הוּ כִּ֣י יָדַ֔עְתִּי כִּ֛י לֹ֥א יִֽחְיֶ֖ה אַחֲרֵ֣י נִפְל֑וֹ וָאֶקַּ֞ח הַנֵּ֣זֶר׀ אֲשֶׁ֣ר עַל־רֹאשׁ֗וֹ וְאֶצְעָדָה֙ אֲשֶׁ֣ר עַל־זְרֹע֔וֹ וָאֲבִיאֵ֥ם אֶל־אֲדֹנִ֖י הֵֽנָּה׃
+TOK: 0:וָאֶעֱמֹ֤ד 1:עָלָיו֙ 2:וַאֲמֹ֣תְתֵ֔הוּ 3:כִּ֣י 4:יָדַ֔עְתִּי 5:כִּ֛י 6:לֹ֥א 7:יִֽחְיֶ֖ה 8:אַחֲרֵ֣י 9:נִפְל֑וֹ 10:וָאֶקַּ֞ח 11:הַנֵּ֣זֶר׀ 12:אֲשֶׁ֣ר 13:עַל־ 14:רֹאשׁ֗וֹ 15:וְאֶצְעָדָה֙ 16:אֲשֶׁ֣ר 17:עַל־ 18:זְרֹע֔וֹ 19:וָאֲבִיאֵ֥ם 20:אֶל־ 21:אֲדֹנִ֖י 22:הֵֽנָּה׃
+EN: So I#0 stood over him#0 and#0 killed him#1, because I#1 knew that#0 after he#0 had fallen he#1 could not survive. And I#2 took the#0 crown that#1 was#0 on#0 his#0 head and#1 the#1 band that#2 was#1 on#1 his#1 arm, and#2 I#3 have brought them here to my lord.”
+g 0 = So I stood
+g 1 = over him
+g 2 = and#0 killed him
+g 3 = because
+g 4 = I#1 knew
+g 5 = that#0
+g 8 = after
+g 9 = he#0 had fallen
+g 10 = And I took
+g 11 = the#0 crown
+g 12 = that#1
+g 14 = his#0 head
+g 15 = and#1 the band
+g 16 = that#2
+g 18 = his#1 arm
+g 19 = and#2 I have brought them
+g 20 = to
+g 21 = my lord
+g 22 = here
+g 6 = not
+g 7 = he#1 could + survive
+g 13 = on#0
+g 17 = on#1
+t was#0 = English supplies a copula for the crown's position.
+t was#1 = English supplies a copula for the band's position.
+
+@ 1:11
+HE: וַיַּחֲזֵ֥ק דָּוִ֛ד בבגדו וַיִּקְרָעֵ֑ם וְגַ֥ם כָּל־הָאֲנָשִׁ֖ים אֲשֶׁ֥ר אִתּֽוֹ׃
+TOK: 0:וַיַּחֲזֵ֥ק 1:דָּוִ֛ד 2:בבגדו 3:וַיִּקְרָעֵ֑ם 4:וְגַ֥ם 5:כָּל־ 6:הָאֲנָשִׁ֖ים 7:אֲשֶׁ֥ר 8:אִתּֽוֹ׃
+EN: Then David took hold of his own clothes and#0 tore them, and#1 all the#0 men who were with him did the#1 same.
+g 0 = Then + took hold
+g 1 = David
+g 3 = and#0 tore them
+g 6 = the#0 men
+g 7 = who
+g 8 = with him
+g 2 = of his + clothes
+g 4 = and#1
+g 5 = all
+t own = English emphasizes the possessive.
+t were = English supplies the copula of the accompaniment clause.
+t did the same = English supplies a verb for the understood repetition of the action.
+
+@ 1:12
+HE: וַֽיִּסְפְּדוּ֙ וַיִּבְכּ֔וּ וַיָּצֻ֖מוּ עַד־הָעָ֑רֶב עַל־שָׁא֞וּל וְעַל־יְהוֹנָתָ֣ן בְּנ֗וֹ וְעַל־עַ֤ם יְהוָה֙ וְעַל־בֵּ֣ית יִשְׂרָאֵ֔ל כִּ֥י נָפְל֖וּ בֶּחָֽרֶב׃
+TOK: 0:וַֽיִּסְפְּדוּ֙ 1:וַיִּבְכּ֔וּ 2:וַיָּצֻ֖מוּ 3:עַד־ 4:הָעָ֑רֶב 5:עַל־ 6:שָׁא֞וּל 7:וְעַל־ 8:יְהוֹנָתָ֣ן 9:בְּנ֗וֹ 10:וְעַל־ 11:עַ֤ם 12:יְהוָה֙ 13:וְעַל־ 14:בֵּ֣ית 15:יִשְׂרָאֵ֔ל 16:כִּ֥י 17:נָפְל֖וּ 18:בֶּחָֽרֶב׃
+EN: They mourned and#0 wept and#1 fasted until evening for#0 Saul and#2 his son Jonathan, and#3 for#1 the#0 people of#0 the#1 LORD and#4 the#2 house of#1 Israel, because they had fallen by the#3 sword.
+g 0 = They mourned
+g 1 = and#0 wept
+g 2 = and#1 fasted
+g 3 = until
+g 4 = evening
+g 5 = for#0
+g 6 = Saul
+g 7 = and#2
+g 8 = Jonathan
+g 9 = his son
+g 12 = of#0 the LORD
+g 13 = and#4
+g 14 = the#2 house
+g 15 = of#1 Israel
+g 16 = because
+g 17 = they had fallen
+g 18 = by the sword
+g 10 = and#3 for
+g 11 = the#0 people
+
+@ 1:13
+HE: וַיֹּ֣אמֶר דָּוִ֗ד אֶל־הַנַּ֙עַר֙ הַמַּגִּ֣יד ל֔וֹ אֵ֥י מִזֶּ֖ה אָ֑תָּה וַיֹּ֕אמֶר בֶּן־אִ֛ישׁ גֵּ֥ר עֲמָלֵקִ֖י אָנֹֽכִי׃
+TOK: 0:וַיֹּ֣אמֶר 1:דָּוִ֗ד 2:אֶל־ 3:הַנַּ֙עַר֙ 4:הַמַּגִּ֣יד 5:ל֔וֹ 6:אֵ֥י 7:מִזֶּ֖ה 8:אָ֑תָּה 9:וַיֹּ֕אמֶר 10:בֶּן־ 11:אִ֛ישׁ 12:גֵּ֥ר 13:עֲמָלֵקִ֖י 14:אָנֹֽכִי׃
+EN: And David inquired of#0 the#0 young man who had brought him the#1 report, “Where are you from?”  “I#0 am#0 the#2 son of#1 a foreigner,” he answered. “I#1 am#1 an Amalekite.”
+g 0 = And + inquired
+g 1 = David
+g 2 = of#0
+g 3 = the#0 young man
+g 9 = he answered
+g 13 = an Amalekite
+g 4 = who had brought + the#1 report
+g 5 = him
+g 6 7 = Where + from
+g 8 = you
+g 10 = the#2 son
+g 11 12 = of#1 a foreigner
+g 14 = I#0 + I#1
+t are = English supplies the copula of the question.
+t am#0 = English supplies the copula of the first identification.
+t am#1 = English repeats the supplied copula with Amalekite.
+
+@ 1:14
+HE: וַיֹּ֥אמֶר אֵלָ֖יו דָּוִ֑ד אֵ֚יךְ לֹ֣א יָרֵ֔אתָ לִשְׁלֹ֙חַ֙ יָֽדְךָ֔ לְשַׁחֵ֖ת אֶת־מְשִׁ֥יחַ יְהוָֽה׃
+TOK: 0:וַיֹּ֥אמֶר 1:אֵלָ֖יו 2:דָּוִ֑ד 3:אֵ֚יךְ 4:לֹ֣א 5:יָרֵ֔אתָ 6:לִשְׁלֹ֙חַ֙ 7:יָֽדְךָ֔ 8:לְשַׁחֵ֖ת 9:אֶת־ 10:מְשִׁ֥יחַ 11:יְהוָֽה׃
+EN: So David asked him, “Why were you not afraid to#0 lift your hand to#1 destroy the LORD’s anointed?”
+g 0 = So + asked
+g 1 = him
+g 2 = David
+g 3 = Why
+g 6 = to#0 lift
+g 7 = your hand
+g 8 = to#1 destroy
+g 10 = anointed
+g 11 = the LORD’s
+g 4 = not
+g 5 = were you + afraid
+s 9 = The direct-object marker has no separate English word.
+
+@ 1:15
+HE: וַיִּקְרָ֣א דָוִ֗ד לְאַחַד֙ מֵֽהַנְּעָרִ֔ים וַיֹּ֖אמֶר גַּ֣שׁ פְּגַע־בּ֑וֹ וַיַּכֵּ֖הוּ וַיָּמֹֽת׃
+TOK: 0:וַיִּקְרָ֣א 1:דָוִ֗ד 2:לְאַחַד֙ 3:מֵֽהַנְּעָרִ֔ים 4:וַיֹּ֖אמֶר 5:גַּ֣שׁ 6:פְּגַע־ 7:בּ֑וֹ 8:וַיַּכֵּ֖הוּ 9:וַיָּמֹֽת׃
+EN: Then David summoned one of the#0 young#0 men and#0 said, “Go, execute him#0!” So the#1 young#1 man struck him#1 down, and#1 he died.
+g 0 = Then + summoned
+g 1 = David
+g 2 = one
+g 3 = of the young men
+g 4 = and#0 said
+g 5 = Go
+g 6 = execute
+g 7 = him#0
+g 8 = So + struck him down
+g 9 = and#1 he died
+t the#1 young man = English supplies the subject already introduced in the preceding clause.
+
+@ 1:16
+HE: וַיֹּ֤אמֶר אֵלָיו֙ דָּוִ֔ד דמיך עַל־רֹאשֶׁ֑ךָ כִּ֣י פִ֗יךָ עָנָ֤ה בְךָ֙ לֵאמֹ֔ר אָנֹכִ֥י מֹתַ֖תִּי אֶת־מְשִׁ֥יחַ יְהוָֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֵלָיו֙ 2:דָּוִ֔ד 3:דמיך 4:עַל־ 5:רֹאשֶׁ֑ךָ 6:כִּ֣י 7:פִ֗יךָ 8:עָנָ֤ה 9:בְךָ֙ 10:לֵאמֹ֔ר 11:אָנֹכִ֥י 12:מֹתַ֖תִּי 13:אֶת־ 14:מְשִׁ֥יחַ 15:יְהוָֽה׃
+EN: For David had said to the#0 Amalekite, “Your blood be on your#0 own#0 head because your#1 own#1 mouth has testified against you, saying, ‘I killed the#1 LORD’s anointed.’”
+g 1 = to the Amalekite
+g 3 = Your blood
+g 4 = on
+g 6 = because
+g 8 = has testified
+g 9 = against you
+g 10 = saying
+g 11 = I
+g 12 = killed
+g 14 = anointed
+g 15 = the#1 LORD’s
+g 0 = For + had said
+g 2 = David
+g 5 = your#0 + head
+g 7 = your#1 + mouth
+s 13 = The direct-object marker has no separate English word.
+t own#0 = English emphasizes the first possessive.
+t own#1 = English emphasizes the second possessive.
+t be = English supplies the verb of the wish.
+
+@ 1:17
+HE: וַיְקֹנֵ֣ן דָּוִ֔ד אֶת־הַקִּינָ֖ה הַזֹּ֑את עַל־שָׁא֖וּל וְעַל־יְהוֹנָתָ֥ן בְּנֽוֹ׃
+TOK: 0:וַיְקֹנֵ֣ן 1:דָּוִ֔ד 2:אֶת־ 3:הַקִּינָ֖ה 4:הַזֹּ֑את 5:עַל־ 6:שָׁא֖וּל 7:וְעַל־ 8:יְהוֹנָתָ֥ן 9:בְּנֽוֹ׃
+EN: Then David took up this lament for Saul and his son Jonathan,
+g 0 = Then + took up
+g 1 = David
+g 3 = lament
+g 4 = this
+g 5 = for
+g 6 = Saul
+g 8 = Jonathan
+g 7 = and
+g 9 = his son
+s 2 = The direct-object marker has no separate English word.
+
+@ 1:18
+HE: וַיֹּ֕אמֶר לְלַמֵּ֥ד בְּנֵֽי־יְהוּדָ֖ה קָ֑שֶׁת הִנֵּ֥ה כְתוּבָ֖ה עַל־סֵ֥פֶר הַיָּשָֽׁר׃
+TOK: 0:וַיֹּ֕אמֶר 1:לְלַמֵּ֥ד 2:בְּנֵֽי־ 3:יְהוּדָ֖ה 4:קָ֑שֶׁת 5:הִנֵּ֥ה 6:כְתוּבָ֖ה 7:עַל־ 8:סֵ֥פֶר 9:הַיָּשָֽׁר׃
+EN: and he ordered that the#0 sons of#0 Judah be taught the#1 Song of#1 the#2 Bow. It is written in the#3 Book of#2 Jashar:
+g 0 = and he ordered
+g 1 = be taught
+g 3 = of#0 Judah
+g 4 = the#2 Bow
+g 6 = It is written
+g 7 = in
+g 8 = the#3 Book
+g 9 = of#2 Jashar
+g 2 = the#0 sons
+s 5 = The attention marker is implicit in the statement of the written record.
+t that = English supplies a marker introducing the instruction.
+t the#1 Song of = English expands the title identified in Hebrew as the Bow.
+
+@ 1:19
+HE: הַצְּבִי֙ יִשְׂרָאֵ֔ל עַל־בָּמוֹתֶ֖יךָ חָלָ֑ל אֵ֖יךְ נָפְל֥וּ גִבּוֹרִֽים׃
+TOK: 0:הַצְּבִי֙ 1:יִשְׂרָאֵ֔ל 2:עַל־ 3:בָּמוֹתֶ֖יךָ 4:חָלָ֑ל 5:אֵ֖יךְ 6:נָפְל֥וּ 7:גִבּוֹרִֽים׃
+EN: “Your glory, O Israel, lies slain on your heights. How the mighty have fallen!
+g 1 = O Israel
+g 2 = on
+g 3 = your heights
+g 4 = lies slain
+g 5 = How
+g 6 = have fallen
+g 7 = the mighty
+g 0 = glory
+t Your = English supplies a possessor identifying whose glory lies slain.
+
+@ 1:20
+HE: אַל־תַּגִּ֣ידוּ בְגַ֔ת אַֽל־תְּבַשְּׂר֖וּ בְּחוּצֹ֣ת אַשְׁקְל֑וֹן פֶּן־תִּשְׂמַ֙חְנָה֙ בְּנ֣וֹת פְּלִשְׁתִּ֔ים פֶּֽן־תַּעֲלֹ֖זְנָה בְּנ֥וֹת הָעֲרֵלִֽים׃
+TOK: 0:אַל־ 1:תַּגִּ֣ידוּ 2:בְגַ֔ת 3:אַֽל־ 4:תְּבַשְּׂר֖וּ 5:בְּחוּצֹ֣ת 6:אַשְׁקְל֑וֹן 7:פֶּן־ 8:תִּשְׂמַ֙חְנָה֙ 9:בְּנ֣וֹת 10:פְּלִשְׁתִּ֔ים 11:פֶּֽן־ 12:תַּעֲלֹ֖זְנָה 13:בְּנ֥וֹת 14:הָעֲרֵלִֽים׃
+EN: Tell it#0 not#0 in#0 Gath; proclaim it#1 not#1 in#1 the#0 streets of#0 Ashkelon, lest the#1 daughters#0 of#1 the#2 Philistines rejoice, and the#3 daughters#1 of#2 the#4 uncircumcised exult.
+g 0 = not#0
+g 1 = Tell
+g 2 = in#0 Gath
+g 3 = not#1
+g 4 = proclaim
+g 5 = in#1 the streets
+g 6 = of#0 Ashkelon
+g 7 = lest
+g 8 = rejoice
+g 9 = the#1 daughters
+g 10 = of#1 the Philistines
+g 12 = exult
+g 14 = of#2 the uncircumcised
+g 13 = the#3 daughters
+s 11 = English expresses the second apprehensive clause under the first lest.
+t and = English joins the two parallel reactions.
+t it#0 = English supplies what should not be told.
+t it#1 = English supplies what should not be proclaimed.
+
+@ 1:21
+HE: הָרֵ֣י בַגִּלְבֹּ֗עַ אַל־טַ֧ל וְאַל־מָטָ֛ר עֲלֵיכֶ֖ם וּשְׂדֵ֣י תְרוּמֹ֑ת כִּ֣י שָׁ֤ם נִגְעַל֙ מָגֵ֣ן גִּבּוֹרִ֔ים מָגֵ֣ן שָׁא֔וּל בְּלִ֖י מָשִׁ֥יחַ בַּשָּֽׁמֶן׃
+TOK: 0:הָרֵ֣י 1:בַגִּלְבֹּ֗עַ 2:אַל־ 3:טַ֧ל 4:וְאַל־ 5:מָטָ֛ר 6:עֲלֵיכֶ֖ם 7:וּשְׂדֵ֣י 8:תְרוּמֹ֑ת 9:כִּ֣י 10:שָׁ֤ם 11:נִגְעַל֙ 12:מָגֵ֣ן 13:גִּבּוֹרִ֔ים 14:מָגֵ֣ן 15:שָׁא֔וּל 16:בְּלִ֖י 17:מָשִׁ֥יחַ 18:בַּשָּֽׁמֶן׃
+EN: O mountains of#0 Gilboa, may you have no#0 dew or rain, no#1 fields yielding offerings of#1 grain. For there the#0 shield#0 of#2 the#1 mighty was defiled, the#2 shield#1 of#3 Saul, no#2 longer anointed with oil.
+g 0 = O mountains
+g 1 = of#0 Gilboa
+g 3 = dew
+g 8 = offerings
+g 9 = For
+g 10 = there
+g 11 = was defiled
+g 12 = the#0 shield
+g 13 = of#2 the mighty
+g 14 = the#2 shield
+g 15 = of#3 Saul
+g 16 = no#2 longer
+g 17 = anointed
+g 18 = with oil
+g 2 = may + no#0
+g 4 = or + no#1
+g 5 = rain
+g 6 = you
+g 7 = fields
+t have = English supplies the finite verb in the wish against the mountains.
+t yielding = English supplies the verb explaining what the fields provide.
+t of#1 grain = English specifies the kind of offerings.
+
+@ 1:22
+HE: מִדַּ֣ם חֲלָלִ֗ים מֵחֵ֙לֶב֙ גִּבּוֹרִ֔ים קֶ֚שֶׁת יְה֣וֹנָתָ֔ן לֹ֥א נָשׂ֖וֹג אָח֑וֹר וְחֶ֣רֶב שָׁא֔וּל לֹ֥א תָשׁ֖וּב רֵיקָֽם׃
+TOK: 0:מִדַּ֣ם 1:חֲלָלִ֗ים 2:מֵחֵ֙לֶב֙ 3:גִּבּוֹרִ֔ים 4:קֶ֚שֶׁת 5:יְה֣וֹנָתָ֔ן 6:לֹ֥א 7:נָשׂ֖וֹג 8:אָח֑וֹר 9:וְחֶ֣רֶב 10:שָׁא֔וּל 11:לֹ֥א 12:תָשׁ֖וּב 13:רֵיקָֽם׃
+EN: From the#0 blood of#0 the#1 slain, from the#2 fat of#1 the#3 mighty, the#4 bow of#2 Jonathan did#0 not#0 retreat, and the#5 sword of#3 Saul did#1 not#1 return empty.
+g 0 = From the blood
+g 1 = of#0 the slain
+g 2 = from the fat
+g 3 = of#1 the mighty
+g 4 = the#4 bow
+g 5 = of#2 Jonathan
+g 9 = and the sword
+g 10 = of#3 Saul
+g 13 = empty
+g 6 = not#0
+g 7 8 = did#0 + retreat
+g 11 = not#1
+g 12 = did#1 + return
+
+@ 1:23
+HE: שָׁא֣וּל וִיהוֹנָתָ֗ן הַנֶּאֱהָבִ֤ים וְהַנְּעִימִם֙ בְּחַיֵּיהֶ֔ם וּבְמוֹתָ֖ם לֹ֣א נִפְרָ֑דוּ מִנְּשָׁרִ֣ים קַ֔לּוּ מֵאֲרָי֖וֹת גָּבֵֽרוּ׃
+TOK: 0:שָׁא֣וּל 1:וִיהוֹנָתָ֗ן 2:הַנֶּאֱהָבִ֤ים 3:וְהַנְּעִימִם֙ 4:בְּחַיֵּיהֶ֔ם 5:וּבְמוֹתָ֖ם 6:לֹ֣א 7:נִפְרָ֑דוּ 8:מִנְּשָׁרִ֣ים 9:קַ֔לּוּ 10:מֵאֲרָי֖וֹת 11:גָּבֵֽרוּ׃
+EN: Saul and#0 Jonathan, beloved and#1 delightful in#0 life, were#0 not divided in#1 death. They were#1 swifter than#0 eagles, they were#2 stronger than#1 lions.
+g 0 = Saul
+g 1 = and#0 Jonathan
+g 2 = beloved
+g 3 = and#1 delightful
+g 4 = in#0 life
+g 5 = in#1 death
+g 8 = than#0 eagles
+g 9 = They were swifter
+g 10 = than#1 lions
+g 11 = they were stronger
+g 6 = not
+g 7 = were#0 + divided
+
+@ 1:24
+HE: בְּנוֹת֙ יִשְׂרָאֵ֔ל אֶל־שָׁא֖וּל בְּכֶ֑ינָה הַמַּלְבִּֽשְׁכֶ֤ם שָׁנִי֙ עִם־עֲדָנִ֔ים הַֽמַּעֲלֶה֙ עֲדִ֣י זָהָ֔ב עַ֖ל לְבוּשְׁכֶֽן׃
+TOK: 0:בְּנוֹת֙ 1:יִשְׂרָאֵ֔ל 2:אֶל־ 3:שָׁא֖וּל 4:בְּכֶ֑ינָה 5:הַמַּלְבִּֽשְׁכֶ֤ם 6:שָׁנִי֙ 7:עִם־ 8:עֲדָנִ֔ים 9:הַֽמַּעֲלֶה֙ 10:עֲדִ֣י 11:זָהָ֔ב 12:עַ֖ל 13:לְבוּשְׁכֶֽן׃
+EN: O daughters of#0 Israel, weep for Saul, who#0 clothed you in scarlet and luxury, who#1 decked your garments with ornaments of#1 gold.
+g 0 = O daughters
+g 1 = of#0 Israel
+g 2 = for
+g 3 = Saul
+g 4 = weep
+g 7 = and
+g 8 = luxury
+g 10 = ornaments
+g 11 = of#1 gold
+g 13 = your garments
+g 5 = who#0 clothed you in
+g 6 = scarlet
+g 9 = who#1 decked + with
+s 12 = English recasts placing ornaments on the garments as decking the garments.
+
+@ 1:25
+HE: אֵ֚יךְ נָפְל֣וּ גִבֹּרִ֔ים בְּת֖וֹךְ הַמִּלְחָמָ֑ה יְה֣וֹנָתָ֔ן עַל־בָּמוֹתֶ֖יךָ חָלָֽל׃
+TOK: 0:אֵ֚יךְ 1:נָפְל֣וּ 2:גִבֹּרִ֔ים 3:בְּת֖וֹךְ 4:הַמִּלְחָמָ֑ה 5:יְה֣וֹנָתָ֔ן 6:עַל־ 7:בָּמוֹתֶ֖יךָ 8:חָלָֽל׃
+EN: How the#0 mighty have fallen in the#1 thick of battle! Jonathan lies slain on your heights.
+g 0 = How
+g 1 = have fallen
+g 2 = the#0 mighty
+g 3 = in the thick
+g 4 = of battle
+g 5 = Jonathan
+g 6 = on
+g 7 = your heights
+g 8 = lies slain
+
+@ 1:26
+HE: צַר־לִ֣י עָלֶ֗יךָ אָחִי֙ יְה֣וֹנָתָ֔ן נָעַ֥מְתָּ לִּ֖י מְאֹ֑ד נִפְלְאַ֤תָה אַהֲבָֽתְךָ֙ לִ֔י מֵאַהֲבַ֖ת נָשִֽׁים׃
+TOK: 0:צַר־ 1:לִ֣י 2:עָלֶ֗יךָ 3:אָחִי֙ 4:יְה֣וֹנָתָ֔ן 5:נָעַ֥מְתָּ 6:לִּ֖י 7:מְאֹ֑ד 8:נִפְלְאַ֤תָה 9:אַהֲבָֽתְךָ֙ 10:לִ֔י 11:מֵאַהֲבַ֖ת 12:נָשִֽׁים׃
+EN: I grieve for you, Jonathan, my brother. You were delightful to#0 me#0; your love#0 to#1 me#1 was extraordinary, surpassing the love#1 of women.
+g 2 = for you
+g 3 = my brother
+g 4 = Jonathan
+g 5 = You were delightful
+g 6 = to#0 me
+g 8 = was extraordinary
+g 9 = your love
+g 10 = to#1 me
+g 11 = surpassing the love
+g 12 = of women
+g 0 1 = I grieve
+s 7 = The degree of delight is implicit in the English description.
+
+@ 1:27
+HE: אֵ֚יךְ נָפְל֣וּ גִבּוֹרִ֔ים וַיֹּאבְד֖וּ כְּלֵ֥י מִלְחָמָֽה׃
+TOK: 0:אֵ֚יךְ 1:נָפְל֣וּ 2:גִבּוֹרִ֔ים 3:וַיֹּאבְד֖וּ 4:כְּלֵ֥י 5:מִלְחָמָֽה׃
+EN: How the#0 mighty have#0 fallen and the#1 weapons of war have#1 perished!”
+g 0 = How
+g 1 = have#0 fallen
+g 2 = the#0 mighty
+g 3 = and + have#1 perished
+g 4 = the#1 weapons
+g 5 = of war
