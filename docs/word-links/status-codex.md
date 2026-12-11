@@ -140,6 +140,10 @@
 
 ## Ready to merge
 
+- UKRK OT, Nehemiah complete through both review passes. 406 installed verses in 13 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT reader handoff for Claude. The current reader's link-label generator receives a book-level “Hebrew” label in the Old Testament. With UKRK enabled in a local fixture, it produces “Hebrew 4:1” for Ukrainian Daniel 3:31, although the installed source row is Aramaic. Please use the original anchor's language metadata when displaying cross-reference labels as part of enabling UKRK. The offsets and physical source IDs are verified independently.
+
 - UKRK OT, Daniel complete through both review passes. 357 installed verses in 12 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
 
 - UKRK OT, Ezra complete through both review passes. 280 installed verses in 10 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.

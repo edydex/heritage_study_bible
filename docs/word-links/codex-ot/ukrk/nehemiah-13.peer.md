@@ -1,0 +1,8 @@
+# Nehemiah 13 · independent UKRK peer review
+
+Reviewed all 31 verses against installed Hebrew and Ukrainian. All passed exact-source and complete-accounting validation. The final review has 444 link groups, with 441 of 444 author groups retained at the same source and target indices.
+
+- **13:13 · neh-13-13 · source-text.** Ukrainian appoints the named people to the storerooms, following Hebrew. Swete 2 Esdras 23:13 starts with «ἐπὶ χεῖρα Σελεμιὰ» and has no corresponding verb. The reported command reading belongs to other witnesses.
+- **13:29 · neh-13-29 · source-text.** Ukrainian says priesthood at the first occurrence. Swete repeats the institutional noun ἱερατείας. The reported wording about individual priests is from other Greek witnesses. [Pinned Swete 2 Esdras 23](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg018/tlg0527.tlg018.1st1K-grc1.xml)
+- **13:14–15, 13:18–20.** Recorded service for the house versus service in the house, and noted that the Ukrainian sheaves render the Hebrew heaps of grain. The same sheaves sense is explicit in Swete 23:15. Retained gaps for our versus your fathers, the added morning after the Sabbath, and the Ukrainian negations in the idiom about how many times the merchants spent the night.
+- **13:23–24, 13:31.** Preserved the Ashdodite and Ammonite qere on their written anchors. The Ukrainian adds other to the description of the peoples and distinguishes those languages with an alternative construction. The final prayer repeats its beneficiary, with both Ukrainian forms anchored to the one Hebrew word.
