@@ -1,0 +1,7 @@
+# 2 Chronicles 6 · UKRK-R independent peer review
+
+I checked all 42 installed Ukrainian verses against the same-numbered physical Hebrew rows. Compile and strict validation passed with 685 groups, 51 Hebrew gaps and 43 target gaps.
+
+- At 6:26, linked Hebrew index 18 directly to Ukrainian indices 31–33 and marked 2chr-6-26 source-text. The pinned OSHB serializes word ID `14wEY` as `תַעֲנֵֽ/ם`, lemma `6031 b`, parse `HVhi2ms/Sp3mp` (Hiphil imperfect second-person masculine singular with third-person masculine plural object). That specific causative parse supports Ukrainian `ти впокорив їх` as a Hebrew reading. The exact 1 Kings 8:35 parallel has the same vocalization, lemma and parse at `11vUK`. Pinned Swete 2 Chronicles 6:26 also has `ταπεινώσεις αὐτούς`, and its 1 Kings 8:35 has `ταπεινώσῃς αὐτούς`. This Greek agreement is documented without requiring a distinct source reading.
+- 6:20 retains the distinction between Ukrainian look and the Hebrew open adjective. 6:40 has open in both texts. 6:28's occupied territory is still distinct from the Hebrew gates even though Greek has cities at the corresponding locus.
+- 6:35 and 6:39 retain the difference between doing what the people need and the Hebrew judgment/cause noun, with the action independently anchored. 6:42 retains the Ukrainian singular anointed equivalent at the Hebrew lexical anchor, with its number difference documented.

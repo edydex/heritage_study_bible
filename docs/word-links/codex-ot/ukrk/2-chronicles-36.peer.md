@@ -1,0 +1,8 @@
+# 2 Chronicles 36 · UKRK-R independent peer review
+
+Reviewed all 23 Ukrainian verses and the same-numbered physical Hebrew rows, 2Chr.36.1–23. Strict compilation and installed-source validation passed with 341 groups, 21 source-gap words and 18 target-gap words.
+
+- 36:3 Ukrainian supplies the king's arrival. 36:10 it distinguishes the king's order from its execution and follows Hebrew his brother against pinned Swete his father's brother. Both numbers in the reign length stay independently anchored in 36:9. 36:15 Ukrainian expresses the two Hebrew send verbs once, on the first anchor, and omits the Hebrew hand idiom.
+- 36:9 retained `follow-G` for the named alternate Alexandrinus. Pinned Swete's verse main text says eight, and its numbered apparatus entry for 36:9, attached to 36:17 in the XML, reports `ετων] pr και δεκα A`. This is the edition's report of the Alexandrinus variant giving eighteen. The native Hebrew eight and Ukrainian eighteen remain on separate gap records. 2 Kings 24:8 provides a parallel with eighteen in Hebrew.
+- 36:17 kept the Hebrew Chaldean qere on its indexed written token. Moved Ukrainian neither before the young and old men to the shared negative anchor, preserving the explicit conjunctions on the other two listed groups. The Hebrew preposition has no separate counterpart. The final Ukrainian God is explicit and gets a target gap.
+- 36:20 kept `source-text` for Persian versus pinned Swete's Μήδων. The Ukrainian king and Hebrew kingdom stay distinct while the reign and Persia remain linked. 36:21 keeps both fulfillment expressions on their own anchors. 36:22–23 separate the two titles of Cyrus from the proclamation itself and the source's closing imperatival ascent.

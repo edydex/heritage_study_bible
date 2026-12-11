@@ -1,0 +1,7 @@
+# 2 Chronicles 35 · UKRK-R independent peer review
+
+Reviewed all 27 Ukrainian verses and the same-numbered physical Hebrew rows, 2Chr.35.1–27. Strict compilation and installed-source validation passed with 407 groups, 12 source-gap words and 31 target-gap words.
+
+- 35:3 retained the read teaching form on its written anchor. Ukrainian expressly names the carried object and changes your God to our God. In 35:8 Ukrainian and pinned Swete name three kinds of animal where Hebrew gives only the count. In 35:9 neither Hebrew nor Swete names sheep before the count. The Conaniah qere is anchored to the installed name; the donors and counts stay discrete.
+- 35:11 Ukrainian and pinned Swete explicitly name the blood, while only the Ukrainian line expressly says they took it and names the Levites. The sprinkling itself, from their hands, and the later skinning keep their Hebrew anchors. 35:13 pinned Swete retains holy offerings, while Ukrainian specifies peace offerings. 35:18 Ukrainian's negative concord expresses the Hebrew negation over the group of kings, so не and нї один share that source anchor.
+- 35:22 verified the registered alternative against pinned Swete ἀλλʼ ἢ πολεμεῖν αὐτὸν ἐκραταιώθη. Ukrainian sets himself to fight against Hebrew disguised himself, confirming follow-G on the affected verb alone. 35:25 keeps the form of Jeremiah's lament and the independently added Ukrainian description of the laments separate. 35:27 maps the names despite their reversed order.

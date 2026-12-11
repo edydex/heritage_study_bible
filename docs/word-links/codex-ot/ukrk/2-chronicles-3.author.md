@@ -1,0 +1,5 @@
+# 2 Chronicles 3 · First author
+
+All 17 installed Ukrainian rows and their exact same-number physical UXLC rows reviewed. Preserved separate length, width and wing counts.
+
+3:1 Ukrainian explicitly makes the mountain the subject of the passive. Hebrew has unexpressed Lord appearing and pinned Swete makes Κύριος explicit. 3:2 the repeated second for day and month are distinct; pinned Swete omits the day. 3:4 kept 120 with Hebrew. The registry records a 20-cubit Greek witness, whereas pinned Swete main text actually has ἑκατὸν εἴκοσι, corroborating Ukrainian/Hebrew at this site. 3:7 kept extra windows unlinked after checking the Greek list. 3:9 Ukrainian adds “each” exactly as far as Swete ὁλκὴ τοῦ ἑνὸς supports distinguishing one nail's weight, while Hebrew has no individual-nail term. 3:12 “second” and “other” keep their relational referents. 3:15 distributive each is explicit only in Ukrainian. 3:16 sanctuary corresponds to the Hebrew noun and the extra comparison is accounted for. 3:17 right-column adjective retains the written anchor and qere.

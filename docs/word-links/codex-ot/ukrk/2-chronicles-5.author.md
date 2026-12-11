@@ -1,0 +1,3 @@
+# 2 Chronicles 5 · First author
+
+All 14 installed Ukrainian verses have same-number physical UXLC. No registered variant intersects these rows. Kept exact separate spans for both pole occurrences, the two acts of carrying and the repeated trumpet, voice and house words. In 5:9 Ukrainian changes the second verb from being seen to coming out, with both different expressions accounted for separately. In 5:10 it states that the covenant came after rather than at the departure, and makes the covenant noun explicit. In 5:12–13 the written trumpeter anchors retain their individual qere. The list of cymbals, psalteries and zithers and the concurrent general music instruments phrase are kept separate. In 5:13 the consecutive occurrences of house belong to distinct source words.
