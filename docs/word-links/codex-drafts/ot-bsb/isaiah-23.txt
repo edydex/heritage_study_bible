@@ -1,0 +1,350 @@
+# Old Testament BSB review: Isaiah 23
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 23:1
+HE: מַשָּׂ֖א צֹ֑ר הֵילִ֣ילוּ׀ אֳנִיּ֣וֹת תַּרְשִׁ֗ישׁ כִּֽי־שֻׁדַּ֤ד מִבַּ֙יִת֙ מִבּ֔וֹא מֵאֶ֥רֶץ כִּתִּ֖ים נִגְלָה־לָֽמוֹ׃
+TOK: 0:מַשָּׂ֖א 1:צֹ֑ר 2:הֵילִ֣ילוּ׀ 3:אֳנִיּ֣וֹת 4:תַּרְשִׁ֗ישׁ 5:כִּֽי־ 6:שֻׁדַּ֤ד 7:מִבַּ֙יִת֙ 8:מִבּ֔וֹא 9:מֵאֶ֥רֶץ 10:כִּתִּ֖ים 11:נִגְלָה־ 12:לָֽמוֹ׃
+EN: This is#0 the#0 burden against Tyre#0:  Wail, O ships of#0 Tarshish, for Tyre#1 is#1 laid waste, without house or harbor. Word has reached them from the#1 land of#1 Cyprus.
+g 0 = the#0 burden
+g 1 = against Tyre
+g 2 = Wail
+g 4 = of#0 Tarshish
+g 5 = for
+g 6 = is#1 laid waste
+g 7 = without house
+g 8 = harbor
+g 9 = from the land
+g 10 = of#1 Cyprus
+g 12 = them
+g 3 = ships
+g 11 = has reached
+t O = English vocative before ships
+t This is = supplied introduction to the Hebrew title phrase
+t Tyre#1 = proper name supplied for the subject of the laid-waste verb
+t or = connective supplied between the two negative complements
+t Word = subject supplied when the revelation clause is turned into an active clause
+
+@ 23:2
+HE: דֹּ֖מּוּ יֹ֣שְׁבֵי אִ֑י סֹחֵ֥ר צִיד֛וֹן עֹבֵ֥ר יָ֖ם מִלְאֽוּךְ׃
+TOK: 0:דֹּ֖מּוּ 1:יֹ֣שְׁבֵי 2:אִ֑י 3:סֹחֵ֥ר 4:צִיד֛וֹן 5:עֹבֵ֥ר 6:יָ֖ם 7:מִלְאֽוּךְ׃
+EN: Be silent, O dwellers of#0 the#0 coastland, you merchants of#1 Sidon, whose traders have crossed the#1 sea.
+g 0 = Be silent
+g 2 = of#0 the coastland
+g 4 = of#1 Sidon
+g 1 = dwellers
+g 3 = merchants
+s 5 6 7 = active variant isa-23-2: the installed crossing and filling wording differs from the clause in 1QIsaᵃ
+t whose traders have crossed the sea = active variant isa-23-2: the agents and their action match the alternate scroll clause
+t O = English vocative before dwellers
+t you = supplied address pronoun before the merchant noun
+
+@ 23:3
+HE: וּבְמַ֤יִם רַבִּים֙ זֶ֣רַע שִׁחֹ֔ר קְצִ֥יר יְא֖וֹר תְּבֽוּאָתָ֑הּ וַתְּהִ֖י סְחַ֥ר גּוֹיִֽם׃
+TOK: 0:וּבְמַ֤יִם 1:רַבִּים֙ 2:זֶ֣רַע 3:שִׁחֹ֔ר 4:קְצִ֥יר 5:יְא֖וֹר 6:תְּבֽוּאָתָ֑הּ 7:וַתְּהִ֖י 8:סְחַ֥ר 9:גּוֹיִֽם׃
+EN: On the#0 great waters came the#1 grain of#0 Shihor; the#2 harvest of#1 the#3 Nile was#0 the#4 revenue of#2 Tyre; she was#1 the#5 merchant of#3 the#6 nations.
+g 0 = On + waters
+g 1 = the#0 great
+g 3 = of#0 Shihor
+g 4 = the#2 harvest
+g 5 = of#1 the Nile
+g 7 = she was
+g 8 = the#5 merchant
+g 9 = of#3 the nations
+g 2 = the#1 grain
+g 6 = the#4 revenue
+t came = supplied motion in the Hebrew clause about grain on the great waters
+t was#0 = copula supplied for the Hebrew nominal relationship
+t of#2 Tyre = proper name supplied for the possessive suffix on revenue
+
+@ 23:4
+HE: בּ֣וֹשִׁי צִיד֔וֹן כִּֽי־אָמַ֣ר יָ֔ם מָע֥וֹז הַיָּ֖ם לֵאמֹ֑ר לֹֽא־חַ֣לְתִּי וְלֹֽא־יָלַ֗דְתִּי וְלֹ֥א גִדַּ֛לְתִּי בַּחוּרִ֖ים רוֹמַ֥מְתִּי בְתוּלֽוֹת׃
+TOK: 0:בּ֣וֹשִׁי 1:צִיד֔וֹן 2:כִּֽי־ 3:אָמַ֣ר 4:יָ֔ם 5:מָע֥וֹז 6:הַיָּ֖ם 7:לֵאמֹ֑ר 8:לֹֽא־ 9:חַ֣לְתִּי 10:וְלֹֽא־ 11:יָלַ֗דְתִּי 12:וְלֹ֥א 13:גִדַּ֛לְתִּי 14:בַּחוּרִ֖ים 15:רוֹמַ֥מְתִּי 16:בְתוּלֽוֹת׃
+EN: Be ashamed, O Sidon, the#0 stronghold of the#1 sea#0, for the#2 sea#1 has spoken: “I#0 have#0 not#0 been in labor or#0 given birth. I#1 have#1 not#1 raised young#0 men or#1 brought up young#1 women.”
+g 0 = Be ashamed
+g 2 = for
+g 3 = has spoken
+g 5 = the#0 stronghold
+g 14 = young#0 men
+g 16 = young#1 women
+g 1 = Sidon
+g 4 = the#2 sea
+g 6 = of the sea
+g 8 = not#0
+g 9 = I#0 have + been in labor
+g 10 = or#0
+g 11 = given birth
+g 12 = not#1
+g 13 = I#1 have + raised
+g 15 = brought up
+s 7 = speech introduction represented by the start of the quotation
+t O = English vocative before Sidon
+t or#1 = negative coordination supplied before the final parallel verb
+
+@ 23:5
+HE: כַּֽאֲשֶׁר־שֵׁ֖מַע לְמִצְרָ֑יִם יָחִ֖ילוּ כְּשֵׁ֥מַע צֹֽר׃
+TOK: 0:כַּֽאֲשֶׁר־ 1:שֵׁ֖מַע 2:לְמִצְרָ֑יִם 3:יָחִ֖ילוּ 4:כְּשֵׁ֥מַע 5:צֹֽר׃
+EN: When the#0 report reaches Egypt, they will writhe in agony over the#1 news of Tyre.
+g 0 = When
+g 1 = the#0 report
+g 2 = Egypt
+g 3 = they will writhe in agony
+g 4 = over the news
+g 5 = of Tyre
+t reaches = supplied motion in the Hebrew phrase about the report to Egypt
+
+@ 23:6
+HE: עִבְר֖וּ תַּרְשִׁ֑ישָׁה הֵילִ֖ילוּ יֹ֥שְׁבֵי אִֽי׃
+TOK: 0:עִבְר֖וּ 1:תַּרְשִׁ֑ישָׁה 2:הֵילִ֖ילוּ 3:יֹ֥שְׁבֵי 4:אִֽי׃
+EN: Cross over to Tarshish; wail, O inhabitants of the coastland!
+g 0 = Cross over
+g 1 = to Tarshish
+g 2 = wail
+g 4 = of the coastland
+g 3 = inhabitants
+t O = English vocative before inhabitants
+
+@ 23:7
+HE: הֲזֹ֥את לָכֶ֖ם עַלִּיזָ֑ה מִֽימֵי־קֶ֤דֶם קַדְמָתָהּ֙ יֹבִל֣וּהָ רַגְלֶ֔יהָ מֵֽרָח֖וֹק לָגֽוּר׃
+TOK: 0:הֲזֹ֥את 1:לָכֶ֖ם 2:עַלִּיזָ֑ה 3:מִֽימֵי־ 4:קֶ֤דֶם 5:קַדְמָתָהּ֙ 6:יֹבִל֣וּהָ 7:רַגְלֶ֔יהָ 8:מֵֽרָח֖וֹק 9:לָגֽוּר׃
+EN: Is this your jubilant city, whose#0 origin is from antiquity, whose#1 feet have taken her to settle far away?
+g 0 = this
+g 1 = your
+g 5 = whose#0 origin
+g 6 = have taken her
+g 7 = whose#1 feet
+g 8 = far away
+g 9 = to settle
+g 2 = jubilant
+g 3 4 = from antiquity
+t city = noun supplied with the adjective jubilant
+t Is = copula supplied in the first question
+t is = copula supplied before the phrase from antiquity
+
+@ 23:8
+HE: מִ֚י יָעַ֣ץ זֹ֔את עַל־צֹ֖ר הַמַּֽעֲטִירָ֑ה אֲשֶׁ֤ר סֹחֲרֶ֙יה֙ שָׂרִ֔ים כִּנְעָנֶ֖יהָ נִכְבַדֵּי־אָֽרֶץ׃
+TOK: 0:מִ֚י 1:יָעַ֣ץ 2:זֹ֔את 3:עַל־ 4:צֹ֖ר 5:הַמַּֽעֲטִירָ֑ה 6:אֲשֶׁ֤ר 7:סֹחֲרֶ֙יה֙ 8:שָׂרִ֔ים 9:כִּנְעָנֶ֖יהָ 10:נִכְבַדֵּי־ 11:אָֽרֶץ׃
+EN: Who planned this against Tyre, the#0 bestower of crowns, whose#0 traders are#0 princes, whose#1 merchants are#1 renowned on the#1 earth?
+g 0 = Who
+g 1 = planned
+g 2 = this
+g 3 = against
+g 4 = Tyre
+g 5 = the#0 bestower of crowns
+g 6 = whose#0
+g 7 = traders
+g 8 = princes
+g 9 = whose#1 merchants
+g 11 = on the earth
+g 10 = renowned
+t are#0 = copula supplied before the noun princes
+t are#1 = copula supplied before the adjectival participle
+
+@ 23:9
+HE: יְהוָ֥ה צְבָא֖וֹת יְעָצָ֑הּ לְחַלֵּל֙ גְּא֣וֹן כָּל־צְבִ֔י לְהָקֵ֖ל כָּל־נִכְבַּדֵּי־אָֽרֶץ׃
+TOK: 0:יְהוָ֥ה 1:צְבָא֖וֹת 2:יְעָצָ֑הּ 3:לְחַלֵּל֙ 4:גְּא֣וֹן 5:כָּל־ 6:צְבִ֔י 7:לְהָקֵ֖ל 8:כָּל־ 9:נִכְבַּדֵּי־ 10:אָֽרֶץ׃
+EN: The LORD of#0 Hosts planned it, to#0 defile all#0 its glorious beauty, to#1 disgrace all#1 the#0 renowned of#1 the#1 earth.
+g 0 = The LORD
+g 1 = of#0 Hosts
+g 2 = planned it
+g 3 = to#0 defile
+g 5 = all#0
+g 6 = beauty
+g 7 = to#1 disgrace
+g 8 = all#1
+g 9 = the#0 renowned
+g 10 = of#1 the earth
+g 4 = glorious
+t its = possessive supplied with the construct phrase about beauty
+
+@ 23:10
+HE: עִבְרִ֥י אַרְצֵ֖ךְ כַּיְאֹ֑ר בַּת־תַּרְשִׁ֕ישׁ אֵ֖ין מֵ֥זַח עֽוֹד׃
+TOK: 0:עִבְרִ֥י 1:אַרְצֵ֖ךְ 2:כַּיְאֹ֑ר 3:בַּת־ 4:תַּרְשִׁ֕ישׁ 5:אֵ֖ין 6:מֵ֥זַח 7:עֽוֹד׃
+EN: Cultivate your land like the Nile, O Daughter of Tarshish; there is no longer a harbor.
+g 1 = your land
+g 2 = like the Nile
+g 4 = of Tarshish
+g 5 = there is no
+g 7 = longer
+g 3 = Daughter
+s 0 = active variant isa-23-10a: installed crossing verb differs from the work command in 1QIsaᵃ and Swete
+s 6 = installed girdle or restraint differs from the conjectural harbor wording discussed in pack 20
+t Cultivate = active variant isa-23-10a: BSB follows 1QIsaᵃ עבדי and Greek ἐργάζου
+t a harbor = BSB uses an emendation, with no named witness confirmed for harbor in the supplied evidence
+t O = English vocative before Daughter
+
+@ 23:11
+HE: יָדוֹ֙ נָטָ֣ה עַל־הַיָּ֔ם הִרְגִּ֖יז מַמְלָכ֑וֹת יְהוָה֙ צִוָּ֣ה אֶל־כְּנַ֔עַן לַשְׁמִ֖ד מָעֻזְנֶֽיהָ׃
+TOK: 0:יָדוֹ֙ 1:נָטָ֣ה 2:עַל־ 3:הַיָּ֔ם 4:הִרְגִּ֖יז 5:מַמְלָכ֑וֹת 6:יְהוָה֙ 7:צִוָּ֣ה 8:אֶל־ 9:כְּנַ֔עַן 10:לַשְׁמִ֖ד 11:מָעֻזְנֶֽיהָ׃
+EN: The LORD has#0 stretched out His hand over the#0 sea; He#0 has#1 made kingdoms tremble. He#1 has#2 given a command that the#1 strongholds of Canaan be destroyed.
+g 0 = His hand
+g 1 = has#0 stretched out
+g 2 = over
+g 3 = the#0 sea
+g 6 = He#1
+g 7 = has#2 given a command
+g 9 = of Canaan
+g 10 = be destroyed
+g 11 = the#1 strongholds
+g 4 = He#0 has made + tremble
+g 5 = kingdoms
+s 8 = source direction of the command is implicit when Canaan becomes the strongholds' qualifier
+t that = connective supplied to introduce the recast content of the command
+t The LORD = BSB anticipates the explicit name later in the verse
+
+@ 23:12
+HE: וַיֹּ֕אמֶר לֹֽא־תוֹסִ֥יפִי ע֖וֹד לַעְל֑וֹז הַֽמְעֻשָּׁקָ֞ה בְּתוּלַ֣ת בַּת־צִיד֗וֹן כתיים ק֣וּמִי עֲבֹ֔רִי גַּם־שָׁ֖ם לֹא־יָנ֥וּחַֽ לָֽךְ׃
+TOK: 0:וַיֹּ֕אמֶר 1:לֹֽא־ 2:תוֹסִ֥יפִי 3:ע֖וֹד 4:לַעְל֑וֹז 5:הַֽמְעֻשָּׁקָ֞ה 6:בְּתוּלַ֣ת 7:בַּת־ 8:צִיד֗וֹן 9:כתיים 10:ק֣וּמִי 11:עֲבֹ֔רִי 12:גַּם־ 13:שָׁ֖ם 14:לֹא־ 15:יָנ֥וּחַֽ 16:לָֽךְ׃
+EN: He said, “You shall rejoice no#0 more, O oppressed Virgin Daughter of Sidon. Get up and cross over to Cyprus— even there you will find no#1 rest.”
+g 0 = He said
+g 1 = no#0
+g 4 = You shall rejoice
+g 6 = Virgin
+g 7 = Daughter
+g 8 = of Sidon
+g 9 = to Cyprus
+g 10 = Get up
+g 12 = even
+g 13 = there
+g 2 3 = more
+g 5 = oppressed
+g 11 = cross over
+g 14 = no#1
+g 15 = will find + rest
+g 16 = you
+t O = English vocative before oppressed Daughter
+t and = connective supplied before the second command
+
+@ 23:13
+HE: הֵ֣ן׀ אֶ֣רֶץ כַּשְׂדִּ֗ים זֶ֤ה הָעָם֙ לֹ֣א הָיָ֔ה אַשּׁ֖וּר יְסָדָ֣הּ לְצִיִּ֑ים הֵקִ֣ימוּ בחיניו עֹרְרוּ֙ אַרְמְנוֹתֶ֔יהָ שָׂמָ֖הּ לְמַפֵּלָֽה׃
+TOK: 0:הֵ֣ן׀ 1:אֶ֣רֶץ 2:כַּשְׂדִּ֗ים 3:זֶ֤ה 4:הָעָם֙ 5:לֹ֣א 6:הָיָ֔ה 7:אַשּׁ֖וּר 8:יְסָדָ֣הּ 9:לְצִיִּ֑ים 10:הֵקִ֣ימוּ 11:בחיניו 12:עֹרְרוּ֙ 13:אַרְמְנוֹתֶ֔יהָ 14:שָׂמָ֖הּ 15:לְמַפֵּלָֽה׃
+EN: Look at the#0 land of#0 the#1 Chaldeans— a people now of#1 no account. The Assyrians destined it#0 for the#2 desert creatures; they set up their siege towers and stripped its palaces. They brought it#1 to ruin.
+g 0 = Look at
+g 1 = the#0 land
+g 4 = a people
+g 7 = The Assyrians
+g 8 = destined it
+g 9 = for the desert creatures
+g 10 = they set up
+g 11 = their siege towers
+g 13 = its palaces
+g 14 = They brought it
+g 15 = to ruin
+g 2 = of#0 the Chaldeans
+g 5 6 = of#1 no account
+g 12 = stripped
+s 3 = demonstrative before the people's description is implicit in the English address
+t now = time adverb supplied in the recast description
+t and = connective supplied between the siege actions
+
+@ 23:14
+HE: הֵילִ֖ילוּ אֳנִיּ֣וֹת תַּרְשִׁ֑ישׁ כִּ֥י שֻׁדַּ֖ד מָעֻזְּכֶֽן׃
+TOK: 0:הֵילִ֖ילוּ 1:אֳנִיּ֣וֹת 2:תַּרְשִׁ֑ישׁ 3:כִּ֥י 4:שֻׁדַּ֖ד 5:מָעֻזְּכֶֽן׃
+EN: Wail, O ships of Tarshish, for your harbor has been destroyed!
+g 0 = Wail
+g 2 = of Tarshish
+g 3 = for
+g 4 = has been destroyed
+g 5 = your harbor
+g 1 = ships
+t O = English vocative before ships
+
+@ 23:15
+HE: וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא וְנִשְׁכַּ֤חַת צֹר֙ שִׁבְעִ֣ים שָׁנָ֔ה כִּימֵ֖י מֶ֣לֶךְ אֶחָ֑ד מִקֵּ֞ץ שִׁבְעִ֤ים שָׁנָה֙ יִהְיֶ֣ה לְצֹ֔ר כְּשִׁירַ֖ת הַזּוֹנָֽה׃
+TOK: 0:וְהָיָה֙ 1:בַּיּ֣וֹם 2:הַה֔וּא 3:וְנִשְׁכַּ֤חַת 4:צֹר֙ 5:שִׁבְעִ֣ים 6:שָׁנָ֔ה 7:כִּימֵ֖י 8:מֶ֣לֶךְ 9:אֶחָ֑ד 10:מִקֵּ֞ץ 11:שִׁבְעִ֤ים 12:שָׁנָה֙ 13:יִהְיֶ֣ה 14:לְצֹ֔ר 15:כְּשִׁירַ֖ת 16:הַזּוֹנָֽה׃
+EN: At that time Tyre#0 will#0 be forgotten for seventy#0 years#0—the#0 span of#0 a king’s life. But at the#1 end of#1 seventy#1 years#1, it will#1 happen to Tyre#1 as in the#2 song of#2 the#3 harlot:
+g 1 = At + time
+g 2 = that
+g 3 = will#0 be forgotten
+g 4 = Tyre#0
+g 5 = for seventy
+g 6 = years#0
+g 12 = years#1
+g 13 = it will happen
+g 14 = to Tyre
+g 15 = as in the song
+g 16 = of#2 the harlot
+g 7 = the#0 span of + life
+g 8 = king’s
+g 9 = a
+g 10 = at the end of
+g 11 = seventy#1
+s 0 = introductory and it will be is implicit as the prediction starts with its time phrase
+t But = transition supplied before the return of Tyre
+
+@ 23:16
+HE: קְחִ֥י כִנּ֛וֹר סֹ֥בִּי עִ֖יר זוֹנָ֣ה נִשְׁכָּחָ֑ה הֵיטִ֤יבִי נַגֵּן֙ הַרְבִּי־שִׁ֔יר לְמַ֖עַן תִּזָּכֵֽרִי׃
+TOK: 0:קְחִ֥י 1:כִנּ֛וֹר 2:סֹ֥בִּי 3:עִ֖יר 4:זוֹנָ֣ה 5:נִשְׁכָּחָ֑ה 6:הֵיטִ֤יבִי 7:נַגֵּן֙ 8:הַרְבִּי־ 9:שִׁ֔יר 10:לְמַ֖עַן 11:תִּזָּכֵֽרִי׃
+EN: “Take up your harp, stroll through the city, O forgotten harlot. Make sweet melody, sing many a song, so you will be remembered.”
+g 0 = Take up
+g 2 = stroll through
+g 3 = the city
+g 4 = harlot
+g 6 = Make sweet
+g 7 = melody
+g 1 = harp
+g 5 = forgotten
+g 8 9 = sing many a song
+g 10 = so
+g 11 = you will be remembered
+t your = English possessive supplied with harp
+t O = English vocative before forgotten harlot
+
+@ 23:17
+HE: וְהָיָ֞ה מִקֵּ֣ץ׀ שִׁבְעִ֣ים שָׁנָ֗ה יִפְקֹ֤ד יְהוָה֙ אֶת־צֹ֔ר וְשָׁבָ֖ה לְאֶתְנַנָּ֑ה וְזָֽנְתָ֛ה אֶת־כָּל־מַמְלְכ֥וֹת הָאָ֖רֶץ עַל־פְּנֵ֥י הָאֲדָמָֽה׃
+TOK: 0:וְהָיָ֞ה 1:מִקֵּ֣ץ׀ 2:שִׁבְעִ֣ים 3:שָׁנָ֗ה 4:יִפְקֹ֤ד 5:יְהוָה֙ 6:אֶת־ 7:צֹ֔ר 8:וְשָׁבָ֖ה 9:לְאֶתְנַנָּ֑ה 10:וְזָֽנְתָ֛ה 11:אֶת־ 12:כָּל־ 13:מַמְלְכ֥וֹת 14:הָאָ֖רֶץ 15:עַל־ 16:פְּנֵ֥י 17:הָאֲדָמָֽה׃
+EN: And at the#0 end of#0 seventy years, the#1 LORD will#0 restore Tyre. Then she will#1 return to#0 hire as a prostitute and sell herself to#1 all the#2 kingdoms on the#3 face of#1 the#4 earth.
+g 3 = years
+g 4 = will#0 restore
+g 5 = the#1 LORD
+g 7 = Tyre
+g 8 = Then she will return
+g 9 = to#0 hire
+g 13 = the#2 kingdoms
+g 15 = on
+g 16 = the#3 face
+g 17 = of#1 the earth
+g 0 = And
+g 1 = at the end of
+g 2 = seventy
+g 10 = and sell herself to
+g 12 = all
+s 6 = direct-object marker before Tyre
+s 11 = direct-object marker before the recipients in the second clause
+s 14 = first earth noun is represented by the phrase about the world's kingdoms and is repeated at the end
+t as a prostitute = supplies the kind of hire before the next verb describes the selling action
+
+@ 23:18
+HE: וְהָיָ֨ה סַחְרָ֜הּ וְאֶתְנַנָּ֗הּ קֹ֚דֶשׁ לַֽיהוָ֔ה לֹ֥א יֵֽאָצֵ֖ר וְלֹ֣א יֵֽחָסֵ֑ן כִּ֣י לַיֹּשְׁבִ֞ים לִפְנֵ֤י יְהוָה֙ יִֽהְיֶ֣ה סַחְרָ֔הּ לֶאֱכֹ֥ל לְשָׂבְעָ֖ה וְלִמְכַסֶּ֥ה עָתִֽיק׃
+TOK: 0:וְהָיָ֨ה 1:סַחְרָ֜הּ 2:וְאֶתְנַנָּ֗הּ 3:קֹ֚דֶשׁ 4:לַֽיהוָ֔ה 5:לֹ֥א 6:יֵֽאָצֵ֖ר 7:וְלֹ֣א 8:יֵֽחָסֵ֑ן 9:כִּ֣י 10:לַיֹּשְׁבִ֞ים 11:לִפְנֵ֤י 12:יְהוָה֙ 13:יִֽהְיֶ֣ה 14:סַחְרָ֔הּ 15:לֶאֱכֹ֥ל 16:לְשָׂבְעָ֖ה 17:וְלִמְכַסֶּ֥ה 18:עָתִֽיק׃
+EN: Yet her#0 profits and#0 wages will#0 be#0 set apart to#0 the#0 LORD#0; they will#1 not be#1 stored or saved, for#0 her#1 profit will#2 go to#1 those who live before the#1 LORD#1, for#1 abundant food and#1 fine clothing.
+g 2 = and#0 wages
+g 3 = set apart
+g 4 = to#0 the LORD
+g 9 = for#0
+g 11 = before
+g 12 = the#1 LORD
+g 17 = and#1 + clothing
+g 18 = fine
+g 0 = Yet + will#0 be
+g 1 = her#0 profits
+g 5 = not
+g 6 = they will + be#1 stored
+g 7 = or
+g 8 = saved
+g 10 = to#1 those who live
+g 13 = will#2 go
+g 14 = her#1 profit
+g 15 = for#1 + food
+g 16 = abundant

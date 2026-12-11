@@ -1,0 +1,236 @@
+# Old Testament BSB review: Isaiah 25
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 25:1
+HE: יְהוָ֤ה אֱלֹהַי֙ אַתָּ֔ה אֲרֽוֹמִמְךָ֙ אוֹדֶ֣ה שִׁמְךָ֔ כִּ֥י עָשִׂ֖יתָ פֶּ֑לֶא עֵצ֥וֹת מֵֽרָח֖וֹק אֱמ֥וּנָה אֹֽמֶן׃
+TOK: 0:יְהוָ֤ה 1:אֱלֹהַי֙ 2:אַתָּ֔ה 3:אֲרֽוֹמִמְךָ֙ 4:אוֹדֶ֣ה 5:שִׁמְךָ֔ 6:כִּ֥י 7:עָשִׂ֖יתָ 8:פֶּ֑לֶא 9:עֵצ֥וֹת 10:מֵֽרָח֖וֹק 11:אֱמ֥וּנָה 12:אֹֽמֶן׃
+EN: O LORD, You#0 are my God!   I#0 will#0 exalt You#1; I#1 will#1 praise Your name. For You#2 have worked wonders— plans formed long ago— in perfect faithfulness.
+g 2 = You#0
+g 3 = I#0 will exalt You
+g 4 = I#1 will praise
+g 5 = Your name
+g 6 = For
+g 7 = You#2 have worked
+g 8 = wonders
+g 9 = plans
+g 10 = long ago
+g 0 = LORD
+g 1 = my God
+g 11 12 = in perfect faithfulness
+t O = English vocative before the LORD
+t are = copula supplied with the independent subject pronoun
+t formed = participle supplied to connect plans with the time phrase
+
+@ 25:2
+HE: כִּ֣י שַׂ֤מְתָּ מֵעִיר֙ לַגָּ֔ל קִרְיָ֥ה בְצוּרָ֖ה לְמַפֵּלָ֑ה אַרְמ֤וֹן זָרִים֙ מֵעִ֔יר לְעוֹלָ֖ם לֹ֥א יִבָּנֶֽה׃
+TOK: 0:כִּ֣י 1:שַׂ֤מְתָּ 2:מֵעִיר֙ 3:לַגָּ֔ל 4:קִרְיָ֥ה 5:בְצוּרָ֖ה 6:לְמַפֵּלָ֑ה 7:אַרְמ֤וֹן 8:זָרִים֙ 9:מֵעִ֔יר 10:לְעוֹלָ֖ם 11:לֹ֥א 12:יִבָּנֶֽה׃
+EN: Indeed, You have made the#0 city#0 a#0 heap of#0 rubble, the#1 fortified town a#1 ruin. The fortress of#1 strangers is a#2 city#1 no more; it will never be rebuilt.
+g 0 = Indeed
+g 1 = You have made
+g 2 = the#0 city
+g 3 = a#0 heap of rubble
+g 6 = a#1 ruin
+g 7 = The fortress
+g 8 = of#1 strangers
+g 4 = the#1 + town
+g 5 = fortified
+g 9 = a#2 city + no more
+g 10 11 = never
+g 12 = it will + be rebuilt
+t is = copula supplied for the nominal statement that the fortress no longer counts as a city
+
+@ 25:3
+HE: עַל־כֵּ֖ן יְכַבְּד֣וּךָ עַם־עָ֑ז קִרְיַ֛ת גּוֹיִ֥ם עָרִיצִ֖ים יִירָאֽוּךָ׃
+TOK: 0:עַל־ 1:כֵּ֖ן 2:יְכַבְּד֣וּךָ 3:עַם־ 4:עָ֑ז 5:קִרְיַ֛ת 6:גּוֹיִ֥ם 7:עָרִיצִ֖ים 8:יִירָאֽוּךָ׃
+EN: Therefore, a strong people will#0 honor You#0. The cities of ruthless nations will#1 revere You#1.
+g 2 = will#0 honor You
+g 5 = The cities
+g 8 = will#1 revere You
+g 0 1 = Therefore
+g 3 = a + people
+g 4 = strong
+g 6 = of + nations
+g 7 = ruthless
+
+@ 25:4
+HE: כִּֽי־הָיִ֨יתָ מָע֥וֹז לַדָּ֛ל מָע֥וֹז לָאֶבְי֖וֹן בַּצַּר־ל֑וֹ מַחְסֶ֤ה מִזֶּ֙רֶם֙ צֵ֣ל מֵחֹ֔רֶב כִּ֛י ר֥וּחַ עָרִיצִ֖ים כְּזֶ֥רֶם קִֽיר׃
+TOK: 0:כִּֽי־ 1:הָיִ֨יתָ 2:מָע֥וֹז 3:לַדָּ֛ל 4:מָע֥וֹז 5:לָאֶבְי֖וֹן 6:בַּצַּר־ 7:ל֑וֹ 8:מַחְסֶ֤ה 9:מִזֶּ֙רֶם֙ 10:צֵ֣ל 11:מֵחֹ֔רֶב 12:כִּ֛י 13:ר֥וּחַ 14:עָרִיצִ֖ים 15:כְּזֶ֥רֶם 16:קִֽיר׃
+EN: For#0 You have been a#0 refuge#0 for#0 the#0 poor, a#1 stronghold for#1 the#1 needy in distress, a#2 refuge#1 from#0 the#2 storm, a#3 shade from#1 the#3 heat. For#1 the#4 breath of the#5 ruthless is like rain against a#4 wall,
+g 0 = For#0
+g 1 = You have been
+g 2 = a#0 refuge
+g 3 = for#0 the poor
+g 4 = a#1 stronghold
+g 5 = for#1 the needy
+g 8 = a#2 refuge
+g 9 = from#0 the storm
+g 10 = a#3 shade
+g 11 = from#1 the heat
+g 12 = For#1
+g 13 = the#4 breath
+g 14 = of the ruthless
+g 15 = like rain
+g 16 = against a wall
+g 6 7 = in distress
+t is = copula supplied in the comparison about the breath
+
+@ 25:5
+HE: כְּחֹ֣רֶב בְּצָי֔וֹן שְׁא֥וֹן זָרִ֖ים תַּכְנִ֑יעַ חֹ֚רֶב בְּצֵ֣ל עָ֔ב זְמִ֥יר עָֽרִיצִ֖ים יַעֲנֶֽה׃
+TOK: 0:כְּחֹ֣רֶב 1:בְּצָי֔וֹן 2:שְׁא֥וֹן 3:זָרִ֖ים 4:תַּכְנִ֑יעַ 5:חֹ֚רֶב 6:בְּצֵ֣ל 7:עָ֔ב 8:זְמִ֥יר 9:עָֽרִיצִ֖ים 10:יַעֲנֶֽה׃
+EN: like heat#0 in a#0 dry land. You subdue the#0 uproar of#0 foreigners. As the#1 shade of#1 a#1 cloud cools the#2 heat#1, so the#3 song of#2 the#4 ruthless is silenced.
+g 0 = like heat
+g 1 = in a dry land
+g 2 = the#0 uproar
+g 3 = of#0 foreigners
+g 4 = You subdue
+g 7 = of#1 a cloud
+g 9 = of#2 the ruthless
+g 10 = is silenced
+g 5 = the#2 heat
+g 6 = the#1 shade
+g 8 = the#3 song
+t As = comparison supplied when the shade phrase is rendered as a clause
+t cools = verb supplied for the effect of shade on the heat
+t so = second half of the English comparison
+
+@ 25:6
+HE: וְעָשָׂה֩ יְהוָ֨ה צְבָא֜וֹת לְכָל־הָֽעַמִּים֙ בָּהָ֣ר הַזֶּ֔ה מִשְׁתֵּ֥ה שְׁמָנִ֖ים מִשְׁתֵּ֣ה שְׁמָרִ֑ים שְׁמָנִים֙ מְמֻ֣חָיִ֔ם שְׁמָרִ֖ים מְזֻקָּקִֽים׃
+TOK: 0:וְעָשָׂה֩ 1:יְהוָ֨ה 2:צְבָא֜וֹת 3:לְכָל־ 4:הָֽעַמִּים֙ 5:בָּהָ֣ר 6:הַזֶּ֔ה 7:מִשְׁתֵּ֥ה 8:שְׁמָנִ֖ים 9:מִשְׁתֵּ֣ה 10:שְׁמָרִ֑ים 11:שְׁמָנִים֙ 12:מְמֻ֣חָיִ֔ם 13:שְׁמָרִ֖ים 14:מְזֻקָּקִֽים׃
+EN: On this mountain the#0 LORD of#0 Hosts will prepare a#0 banquet for all the#1 peoples, a#1 feast of#1 aged#0 wine#0, of#2 choice meat, of#3 finely aged#1 wine#1.
+g 0 = will prepare
+g 1 = the#0 LORD
+g 2 = of#0 Hosts
+g 3 = for all
+g 4 = the#1 peoples
+g 5 = On + mountain
+g 6 = this
+g 9 = a#1 feast
+g 10 = of#1 aged wine
+g 7 = a#0 banquet
+g 11 12 = of#2 choice meat
+g 13 = of#3 + aged#1 wine
+g 14 = finely
+s 8 = first fatness noun has no discrete English when the meat is specified in the later expression
+
+@ 25:7
+HE: וּבִלַּע֙ בָּהָ֣ר הַזֶּ֔ה פְּנֵֽי־הַלּ֥וֹט׀ הַלּ֖וֹט עַל־כָּל־הָֽעַמִּ֑ים וְהַמַּסֵּכָ֥ה הַנְּסוּכָ֖ה עַל־כָּל־הַגּוֹיִֽם׃
+TOK: 0:וּבִלַּע֙ 1:בָּהָ֣ר 2:הַזֶּ֔ה 3:פְּנֵֽי־ 4:הַלּ֥וֹט׀ 5:הַלּ֖וֹט 6:עַל־ 7:כָּל־ 8:הָֽעַמִּ֑ים 9:וְהַמַּסֵּכָ֥ה 10:הַנְּסוּכָ֖ה 11:עַל־ 12:כָּל־ 13:הַגּוֹיִֽם׃
+EN: On this mountain He will swallow up the#0 shroud that#0 enfolds all#0 peoples, the#1 sheet that#1 covers all#1 nations;
+g 0 = He will swallow up
+g 1 = On + mountain
+g 2 = this
+g 7 = all#0
+g 8 = peoples
+g 9 = the#1 sheet
+g 12 = all#1
+g 13 = nations
+g 3 4 = the#0 shroud
+g 5 6 = that#0 enfolds
+g 10 11 = that#1 covers
+
+@ 25:8
+HE: בִּלַּ֤ע הַמָּ֙וֶת֙ לָנֶ֔צַח וּמָחָ֨ה אֲדֹנָ֧י יְהוִ֛ה דִּמְעָ֖ה מֵעַ֣ל כָּל־פָּנִ֑ים וְחֶרְפַּ֣ת עַמּ֗וֹ יָסִיר֙ מֵעַ֣ל כָּל־הָאָ֔רֶץ כִּ֥י יְהוָ֖ה דִּבֵּֽר׃
+TOK: 0:בִּלַּ֤ע 1:הַמָּ֙וֶת֙ 2:לָנֶ֔צַח 3:וּמָחָ֨ה 4:אֲדֹנָ֧י 5:יְהוִ֛ה 6:דִּמְעָ֖ה 7:מֵעַ֣ל 8:כָּל־ 9:פָּנִ֑ים 10:וְחֶרְפַּ֣ת 11:עַמּ֗וֹ 12:יָסִיר֙ 13:מֵעַ֣ל 14:כָּל־ 15:הָאָ֔רֶץ 16:כִּ֥י 17:יְהוָ֖ה 18:דִּבֵּֽר׃
+EN: He will#0 swallow up death forever. The Lord GOD will#1 wipe away the#0 tears from#0 every face and remove the#1 disgrace of His people from#1 the#2 whole earth. For the#3 LORD has spoken.
+g 0 = He will swallow up
+g 1 = death
+g 2 = forever
+g 3 = will#1 wipe away
+g 4 = The Lord
+g 5 = GOD
+g 6 = the#0 tears
+g 7 = from#0
+g 8 = every
+g 9 = face
+g 11 = of His people
+g 13 = from#1
+g 14 = the#2 whole
+g 15 = earth
+g 16 = For
+g 17 = the#3 LORD
+g 18 = has spoken
+g 10 = and + the#1 disgrace
+g 12 = remove
+
+@ 25:9
+HE: וְאָמַר֙ בַּיּ֣וֹם הַה֔וּא הִנֵּ֨ה אֱלֹהֵ֥ינוּ זֶ֛ה קִוִּ֥ינוּ ל֖וֹ וְיֽוֹשִׁיעֵ֑נוּ זֶ֤ה יְהוָה֙ קִוִּ֣ינוּ ל֔וֹ נָגִ֥ילָה וְנִשְׂמְחָ֖ה בִּישׁוּעָתֽוֹ׃
+TOK: 0:וְאָמַר֙ 1:בַּיּ֣וֹם 2:הַה֔וּא 3:הִנֵּ֨ה 4:אֱלֹהֵ֥ינוּ 5:זֶ֛ה 6:קִוִּ֥ינוּ 7:ל֖וֹ 8:וְיֽוֹשִׁיעֵ֑נוּ 9:זֶ֤ה 10:יְהוָה֙ 11:קִוִּ֣ינוּ 12:ל֔וֹ 13:נָגִ֥ילָה 14:וְנִשְׂמְחָ֖ה 15:בִּישׁוּעָתֽוֹ׃
+EN: And in#0 that day it will be#0 said, “Surely this is#0 our God; we#0 have#0 waited#0 for#0 Him, and#0 He has saved us#0. This is#1 the LORD for#1 whom we#1 have#1 waited#1. Let us#1 rejoice and#1 be#1 glad in#1 His salvation.”
+g 0 = And + it will be said
+g 1 = in#0 + day
+g 2 = that
+g 3 = Surely
+g 5 = this
+g 6 = we#0 have waited
+g 7 = for#0 Him
+g 8 = and#0 He has saved us
+g 9 = This
+g 13 = Let us rejoice
+g 14 = and#1 be glad
+g 15 = in#1 His salvation
+g 4 = our God
+g 10 = the LORD
+g 11 = we#1 have waited
+g 12 = for#1 whom
+t is#0 = copula supplied after the first demonstrative
+t is#1 = copula supplied after the second demonstrative
+
+@ 25:10
+HE: כִּֽי־תָנ֥וּחַ יַד־יְהוָ֖ה בָּהָ֣ר הַזֶּ֑ה וְנָדוֹ֤שׁ מוֹאָב֙ תַּחְתָּ֔יו כְּהִדּ֥וּשׁ מַתְבֵּ֖ן במי מַדְמֵנָֽה׃
+TOK: 0:כִּֽי־ 1:תָנ֥וּחַ 2:יַד־ 3:יְהוָ֖ה 4:בָּהָ֣ר 5:הַזֶּ֑ה 6:וְנָדוֹ֤שׁ 7:מוֹאָב֙ 8:תַּחְתָּ֔יו 9:כְּהִדּ֥וּשׁ 10:מַתְבֵּ֖ן 11:במי 12:מַדְמֵנָֽה׃
+EN: For the#0 hand of the#1 LORD will#0 rest on this mountain. But Moab will#1 be trampled in his place as straw is trodden into the#2 dung pile.
+g 0 = For
+g 1 = will#0 rest
+g 2 = the#0 hand
+g 3 = of the LORD
+g 4 = on + mountain
+g 5 = this
+g 6 = But + will#1 be trampled
+g 7 = Moab
+g 8 = in his place
+g 9 = as + is trodden
+g 10 = straw
+g 11 = into
+g 12 = the#2 dung pile
+
+@ 25:11
+HE: וּפֵרַ֤שׂ יָדָיו֙ בְּקִרְבּ֔וֹ כַּאֲשֶׁ֛ר יְפָרֵ֥שׂ הַשֹּׂחֶ֖ה לִשְׂח֑וֹת וְהִשְׁפִּיל֙ גַּֽאֲוָת֔וֹ עִ֖ם אָרְבּ֥וֹת יָדָֽיו׃
+TOK: 0:וּפֵרַ֤שׂ 1:יָדָיו֙ 2:בְּקִרְבּ֔וֹ 3:כַּאֲשֶׁ֛ר 4:יְפָרֵ֥שׂ 5:הַשֹּׂחֶ֖ה 6:לִשְׂח֑וֹת 7:וְהִשְׁפִּיל֙ 8:גַּֽאֲוָת֔וֹ 9:עִ֖ם 10:אָרְבּ֥וֹת 11:יָדָֽיו׃
+EN: He will#0 spread out his#0 hands#0 within it, as a swimmer spreads his#1 arms to swim. His pride will#1 be brought low, despite the skill of his#2 hands#1.
+g 0 = He will spread out
+g 1 = his#0 hands
+g 2 = within it
+g 3 = as
+g 4 = spreads
+g 5 = a swimmer
+g 6 = to swim
+g 7 = will#1 be brought low
+g 8 = His pride
+g 9 = despite
+g 10 = the skill
+g 11 = of his hands
+t his#1 arms = object supplied in the comparison with a swimmer
+
+@ 25:12
+HE: וּמִבְצַ֞ר מִשְׂגַּ֣ב חוֹמֹתֶ֗יךָ הֵשַׁ֥ח הִשְׁפִּ֛יל הִגִּ֥יעַ לָאָ֖רֶץ עַד־עָפָֽר׃
+TOK: 0:וּמִבְצַ֞ר 1:מִשְׂגַּ֣ב 2:חוֹמֹתֶ֗יךָ 3:הֵשַׁ֥ח 4:הִשְׁפִּ֛יל 5:הִגִּ֥יעַ 6:לָאָ֖רֶץ 7:עַד־ 8:עָפָֽר׃
+EN: The high-walled fortress will be brought down, cast to the#0 ground, into the#1 dust.
+g 0 = fortress
+g 5 = cast
+g 6 = to the ground
+g 7 = into
+g 8 = the#1 dust
+g 1 2 = The high-walled
+g 3 4 = will be brought down

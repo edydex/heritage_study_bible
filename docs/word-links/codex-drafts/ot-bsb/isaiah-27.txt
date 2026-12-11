@@ -1,0 +1,258 @@
+# Old Testament BSB review: Isaiah 27
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 27:1
+HE: בַּיּ֣וֹם הַה֡וּא יִפְקֹ֣ד יְהוָה֩ בְּחַרְב֨וֹ הַקָּשָׁ֜ה וְהַגְּדוֹלָ֣ה וְהַֽחֲזָקָ֗ה עַ֤ל לִוְיָתָן֙ נָחָ֣שׁ בָּרִ֔חַ וְעַל֙ לִוְיָתָ֔ן נָחָ֖שׁ עֲקַלָּת֑וֹן וְהָרַ֥ג אֶת־הַתַּנִּ֖ין אֲשֶׁ֥ר בַּיָּֽם׃
+TOK: 0:בַּיּ֣וֹם 1:הַה֡וּא 2:יִפְקֹ֣ד 3:יְהוָה֩ 4:בְּחַרְב֨וֹ 5:הַקָּשָׁ֜ה 6:וְהַגְּדוֹלָ֣ה 7:וְהַֽחֲזָקָ֗ה 8:עַ֤ל 9:לִוְיָתָן֙ 10:נָחָ֣שׁ 11:בָּרִ֔חַ 12:וְעַל֙ 13:לִוְיָתָ֔ן 14:נָחָ֖שׁ 15:עֲקַלָּת֑וֹן 16:וְהָרַ֥ג 17:אֶת־ 18:הַתַּנִּ֖ין 19:אֲשֶׁ֥ר 20:בַּיָּֽם׃
+EN: In that day the#0 LORD will#0 take His sharp, great, and#0 mighty sword, and#1 bring judgment on Leviathan#0 the#1 fleeing serpent#0—Leviathan#1 the#2 coiling serpent#1—and#2 He will#1 slay the#3 dragon of the#4 sea.
+g 0 = In + day
+g 1 = that
+g 3 = the#0 LORD
+g 6 = great
+g 7 = and#0 mighty
+g 8 = on
+g 9 = Leviathan#0
+g 10 = serpent#0
+g 11 = the#1 fleeing
+g 13 = Leviathan#1
+g 14 = serpent#1
+g 15 = the#2 coiling
+g 16 = and#2 He will slay
+g 18 = the#3 dragon
+g 2 = bring judgment
+g 4 = His + sword
+g 5 = sharp
+g 19 20 = of the sea
+s 12 = second and upon is condensed into the parallel Leviathan description
+s 17 = direct-object marker before the dragon
+t will#0 take = action supplied for the instrumental sword phrase
+t and#1 = English connective between the supplied action and the judgment verb
+
+@ 27:2
+HE: בַּיּ֖וֹם הַה֑וּא כֶּ֥רֶם חֶ֖מֶד עַנּוּ־לָֽהּ׃
+TOK: 0:בַּיּ֖וֹם 1:הַה֑וּא 2:כֶּ֥רֶם 3:חֶ֖מֶד 4:עַנּוּ־ 5:לָֽהּ׃
+EN: In that day:  “Sing about a fruitful vineyard.
+g 0 = In + day
+g 1 = that
+g 4 = Sing
+g 2 = a + vineyard
+g 3 = fruitful
+g 5 = about
+
+@ 27:3
+HE: אֲנִ֤י יְהוָה֙ נֹֽצְרָ֔הּ לִרְגָעִ֖ים אַשְׁקֶ֑נָּה פֶּ֚ן יִפְקֹ֣ד עָלֶ֔יהָ לַ֥יְלָה וָי֖וֹם אֶצֳּרֶֽנָּה׃
+TOK: 0:אֲנִ֤י 1:יְהוָה֙ 2:נֹֽצְרָ֔הּ 3:לִרְגָעִ֖ים 4:אַשְׁקֶ֑נָּה 5:פֶּ֚ן 6:יִפְקֹ֣ד 7:עָלֶ֔יהָ 8:לַ֥יְלָה 9:וָי֖וֹם 10:אֶצֳּרֶֽנָּה׃
+EN: I#0, the LORD, am its keeper; I#1 water it#0 continually. I#2 guard it#1 night and day so no one can disturb it#2;
+g 0 = I#0
+g 1 = the LORD
+g 5 = so no one
+g 6 = can disturb
+g 7 = it#2
+g 8 = night
+g 9 = and day
+g 10 = I#2 guard it
+g 2 = its keeper
+g 3 = continually
+g 4 = I#1 water it
+t am = copula supplied before the nominal keeper
+
+@ 27:4
+HE: חֵמָ֖ה אֵ֣ין לִ֑י מִֽי־יִתְּנֵ֜נִי שָׁמִ֥יר שַׁ֙יִת֙ בַּמִּלְחָמָ֔ה אֶפְשְׂעָ֥ה בָ֖הּ אֲצִיתֶ֥נָּה יָּֽחַד׃
+TOK: 0:חֵמָ֖ה 1:אֵ֣ין 2:לִ֑י 3:מִֽי־ 4:יִתְּנֵ֜נִי 5:שָׁמִ֥יר 6:שַׁ֙יִת֙ 7:בַּמִּלְחָמָ֔ה 8:אֶפְשְׂעָ֥ה 9:בָ֖הּ 10:אֲצִיתֶ֥נָּה 11:יָּֽחַד׃
+EN: I#0 am not angry. If only thorns and#0 briers confronted Me, I#1 would#0 march and#1 trample them#0, I#2 would#1 burn them#1 to the ground.
+g 0 = angry
+g 10 = I#2 would burn them
+g 1 = am not
+g 2 = I#0
+g 3 4 = If only + confronted Me
+g 5 = briers
+g 6 = thorns
+g 8 9 = I#1 would march + and#1 trample them
+s 7 = battle is implicit in the movement against the thorns
+s 11 = completeness of the burning is represented by the English result
+t and#0 = English connective between the plants
+t to the ground = English result supplied for the burning
+
+@ 27:5
+HE: א֚וֹ יַחֲזֵ֣ק בְּמָעוּזִּ֔י יַעֲשֶׂ֥ה שָׁל֖וֹם לִ֑י שָׁל֖וֹם יַֽעֲשֶׂה־לִּֽי׃
+TOK: 0:א֚וֹ 1:יַחֲזֵ֣ק 2:בְּמָעוּזִּ֔י 3:יַעֲשֶׂ֥ה 4:שָׁל֖וֹם 5:לִ֑י 6:שָׁל֖וֹם 7:יַֽעֲשֶׂה־ 8:לִּֽי׃
+EN: Or let#0 them#0 lay claim to My protection; let#1 them#1 make#0 peace#0 with#0 Me#0— yes, let#2 them#2 make#1 peace#1 with#1 Me#1.”
+g 0 = Or
+g 1 = let#0 them lay claim
+g 2 = to My protection
+g 3 = let#1 them make
+g 4 = peace#0
+g 5 = with#0 Me
+g 6 = peace#1
+g 7 = let#2 them make
+g 8 = with#1 Me
+t yes = reinforcement supplied for the repeated wish for peace
+
+@ 27:6
+HE: הַבָּאִים֙ יַשְׁרֵ֣שׁ יַֽעֲקֹ֔ב יָצִ֥יץ וּפָרַ֖ח יִשְׂרָאֵ֑ל וּמָלְא֥וּ פְנֵי־תֵבֵ֖ל תְּנוּבָֽה׃
+TOK: 0:הַבָּאִים֙ 1:יַשְׁרֵ֣שׁ 2:יַֽעֲקֹ֔ב 3:יָצִ֥יץ 4:וּפָרַ֖ח 5:יִשְׂרָאֵ֑ל 6:וּמָלְא֥וּ 7:פְנֵי־ 8:תֵבֵ֖ל 9:תְּנוּבָֽה׃
+EN: In the#0 days to come, Jacob will#0 take root. Israel will#1 bud and#0 blossom and#1 fill the#1 whole world with fruit.
+g 0 = In the days to come
+g 1 = will#0 take root
+g 2 = Jacob
+g 5 = Israel
+g 6 = and#1 fill
+g 9 = with fruit
+g 3 = will#1 bud
+g 4 = and#0 blossom
+g 7 8 = the#1 whole world
+
+@ 27:7
+HE: הַכְּמַכַּ֥ת מַכֵּ֖הוּ הִכָּ֑הוּ אִם־כְּהֶ֥רֶג הֲרֻגָ֖יו הֹרָֽג׃
+TOK: 0:הַכְּמַכַּ֥ת 1:מַכֵּ֖הוּ 2:הִכָּ֑הוּ 3:אִם־ 4:כְּהֶ֥רֶג 5:הֲרֻגָ֖יו 6:הֹרָֽג׃
+EN: Has the LORD struck#0 Israel as He struck#1 her#0 oppressors? Was she killed like those who slayed her#1?
+g 0 = as He struck
+g 1 = her#0 oppressors
+g 2 = Has + struck#0
+g 4 = like
+g 6 = Was she killed
+s 3 = second question marker is implicit in the opening of the question
+s 5 = active variant isa-27-7: installed slain differs from 1QIsaᵃ slayers
+t the LORD = supplied subject of the striking verb
+t Israel = proper name supplied for the object suffix
+t those who slayed her = active variant isa-27-7: BSB follows 1QIsaᵃ הורגיו
+
+@ 27:8
+HE: בְּסַּאסְּאָ֖ה בְּשַׁלְחָ֣הּ תְּרִיבֶ֑נָּה הָגָ֛ה בְּרוּח֥וֹ הַקָּשָׁ֖ה בְּי֥וֹם קָדִֽים׃
+TOK: 0:בְּסַּאסְּאָ֖ה 1:בְּשַׁלְחָ֣הּ 2:תְּרִיבֶ֑נָּה 3:הָגָ֛ה 4:בְּרוּח֥וֹ 5:הַקָּשָׁ֖ה 6:בְּי֥וֹם 7:קָדִֽים׃
+EN: By warfare and#0 exile You contended with#0 her#0 and#1 removed her#1 with#1 a fierce wind#0, as on the#0 day the#1 east wind#1 blows.
+g 0 = By warfare
+g 1 = and#0 exile
+g 2 = You contended with her
+g 3 = and#1 removed her
+g 4 = with#1 + wind#0
+g 5 = a fierce
+g 7 = the#1 east wind
+g 6 = on the day
+t as = comparison supplied with the day of the east wind
+t blows = verb supplied for the east wind
+
+@ 27:9
+HE: לָכֵ֗ן בְּזֹאת֙ יְכֻפַּ֣ר עֲוֺֽן־יַעֲקֹ֔ב וְזֶ֕ה כָּל־פְּרִ֖י הָסִ֣ר חַטָּאת֑וֹ בְּשׂוּמ֣וֹ׀ כָּל־אַבְנֵ֣י מִזְבֵּ֗חַ כְּאַבְנֵי־גִר֙ מְנֻפָּצ֔וֹת לֹֽא־יָקֻ֥מוּ אֲשֵׁרִ֖ים וְחַמָּנִֽים׃
+TOK: 0:לָכֵ֗ן 1:בְּזֹאת֙ 2:יְכֻפַּ֣ר 3:עֲוֺֽן־ 4:יַעֲקֹ֔ב 5:וְזֶ֕ה 6:כָּל־ 7:פְּרִ֖י 8:הָסִ֣ר 9:חַטָּאת֑וֹ 10:בְּשׂוּמ֣וֹ׀ 11:כָּל־ 12:אַבְנֵ֣י 13:מִזְבֵּ֗חַ 14:כְּאַבְנֵי־ 15:גִר֙ 16:מְנֻפָּצ֔וֹת 17:לֹֽא־ 18:יָקֻ֥מוּ 19:אֲשֵׁרִ֖ים 20:וְחַמָּנִֽים׃
+EN: Therefore Jacob’s guilt will#0 be#0 atoned for, and the#0 full fruit of#0 the#1 removal of#1 his sin will#1 be#1 this: When he makes all the#2 altar stones like crushed bits of#2 chalk, no Asherah poles or incense altars will#2 remain standing.
+g 0 = Therefore
+g 2 = will#0 be atoned for
+g 3 = guilt
+g 4 = Jacob’s
+g 6 = the#0 full
+g 7 = fruit
+g 8 = of#0 the removal
+g 9 = of#1 his sin
+g 10 = When he makes
+g 11 = all
+g 17 = no
+g 18 = will#2 remain standing
+g 19 = Asherah poles
+g 20 = or incense altars
+g 5 = and + this
+g 12 13 = the#2 altar stones
+g 14 = like + bits
+g 15 = of#2 chalk
+g 16 = crushed
+s 1 = Hebrew by this refers to the means described after the colon
+t will#1 be = copula supplied for the demonstrative that previews the outcome
+
+@ 27:10
+HE: כִּ֣י עִ֤יר בְּצוּרָה֙ בָּדָ֔ד נָוֶ֕ה מְשֻׁלָּ֥ח וְנֶעֱזָ֖ב כַּמִּדְבָּ֑ר שָׁ֣ם יִרְעֶ֥ה עֵ֛גֶל וְשָׁ֥ם יִרְבָּ֖ץ וְכִלָּ֥ה סְעִפֶֽיהָ׃
+TOK: 0:כִּ֣י 1:עִ֤יר 2:בְּצוּרָה֙ 3:בָּדָ֔ד 4:נָוֶ֕ה 5:מְשֻׁלָּ֥ח 6:וְנֶעֱזָ֖ב 7:כַּמִּדְבָּ֑ר 8:שָׁ֣ם 9:יִרְעֶ֥ה 10:עֵ֛גֶל 11:וְשָׁ֥ם 12:יִרְבָּ֖ץ 13:וְכִלָּ֥ה 14:סְעִפֶֽיהָ׃
+EN: For the#0 fortified city lies deserted— a#0 homestead abandoned, a#1 wilderness forsaken. There the#1 calves graze, and there they#0 lie down; they#1 strip its branches bare.
+g 0 = For
+g 3 = lies deserted
+g 4 = a#0 homestead
+g 5 = abandoned
+g 6 = forsaken
+g 7 = a#1 wilderness
+g 8 = There
+g 9 = graze
+g 10 = the#1 calves
+g 11 = and there
+g 12 = they#0 lie down
+g 1 = the#0 + city
+g 2 = fortified
+g 13 = they#1 strip + bare
+g 14 = its branches
+
+@ 27:11
+HE: בִּיבֹ֤שׁ קְצִירָהּ֙ תִּשָּׁבַ֔רְנָה נָשִׁ֕ים בָּא֖וֹת מְאִיר֣וֹת אוֹתָ֑הּ כִּ֣י לֹ֤א עַם־בִּינוֹת֙ ה֔וּא עַל־כֵּן֙ לֹֽא־יְרַחֲמֶ֣נּוּ עֹשֵׂ֔הוּ וְיֹצְר֖וֹ לֹ֥א יְחֻנֶּֽנּוּ׃
+TOK: 0:בִּיבֹ֤שׁ 1:קְצִירָהּ֙ 2:תִּשָּׁבַ֔רְנָה 3:נָשִׁ֕ים 4:בָּא֖וֹת 5:מְאִיר֣וֹת 6:אוֹתָ֑הּ 7:כִּ֣י 8:לֹ֤א 9:עַם־ 10:בִּינוֹת֙ 11:ה֔וּא 12:עַל־ 13:כֵּן֙ 14:לֹֽא־ 15:יְרַחֲמֶ֣נּוּ 16:עֹשֵׂ֔הוּ 17:וְיֹצְר֖וֹ 18:לֹ֥א 19:יְחֻנֶּֽנּוּ׃
+EN: When its limbs are#0 dry, they are#1 broken off. Women come and#0 use them#0 for#0 kindling; for#1 this is a people without understanding. Therefore their#0 Maker has no#0 compassion on them#1, and#1 their#1 Creator shows them#2 no#1 favor.
+g 2 = they are broken off
+g 3 = Women
+g 4 = come
+g 7 = for#1
+g 8 = without
+g 9 = a people
+g 10 = understanding
+g 11 = this
+g 16 = their#0 Maker
+g 17 = and#1 their Creator
+g 0 = When + are#0 dry
+g 1 = its limbs
+g 5 = use + for#0 kindling
+g 6 = them#0
+g 12 13 = Therefore
+g 14 = no#0
+g 15 = has + compassion on them
+g 18 = no#1
+g 19 = shows them + favor
+t and#0 = English connective between approaching and kindling
+t is = copula supplied after the pronoun
+
+@ 27:12
+HE: וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא יַחְבֹּ֧ט יְהוָ֛ה מִשִּׁבֹּ֥לֶת הַנָּהָ֖ר עַד־נַ֣חַל מִצְרָ֑יִם וְאַתֶּ֧ם תְּלֻקְּט֛וּ לְאַחַ֥ד אֶחָ֖ד בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְהָיָה֙ 1:בַּיּ֣וֹם 2:הַה֔וּא 3:יַחְבֹּ֧ט 4:יְהוָ֛ה 5:מִשִּׁבֹּ֥לֶת 6:הַנָּהָ֖ר 7:עַד־ 8:נַ֣חַל 9:מִצְרָ֑יִם 10:וְאַתֶּ֧ם 11:תְּלֻקְּט֛וּ 12:לְאַחַ֥ד 13:אֶחָ֖ד 14:בְּנֵ֥י 15:יִשְׂרָאֵֽל׃
+EN: In that day the#0 LORD will#0 thresh from the#1 flowing Euphrates to the#2 Wadi of Egypt, and you, O Israelites, will#1 be gathered one#0 by one#1.
+g 1 = In + day
+g 2 = that
+g 3 = will#0 thresh
+g 4 = the#0 LORD
+g 5 = from the flowing
+g 6 = Euphrates
+g 7 = to
+g 8 = the#2 Wadi
+g 9 = of Egypt
+g 10 = and you
+g 11 = will#1 be gathered
+g 12 13 = one#0 by one
+g 14 15 = Israelites
+s 0 = introductory and it will be is implicit in the time clause
+t O = English vocative before Israelites
+
+@ 27:13
+HE: וְהָיָ֣ה׀ בַּיּ֣וֹם הַה֗וּא יִתָּקַע֮ בְּשׁוֹפָ֣ר גָּדוֹל֒ וּבָ֗אוּ הָאֹֽבְדִים֙ בְּאֶ֣רֶץ אַשּׁ֔וּר וְהַנִדָּחִ֖ים בְּאֶ֣רֶץ מִצְרָ֑יִם וְהִשְׁתַּחֲו֧וּ לַיהוָ֛ה בְּהַ֥ר הַקֹּ֖דֶשׁ בִּירוּשָׁלִָֽם׃
+TOK: 0:וְהָיָ֣ה׀ 1:בַּיּ֣וֹם 2:הַה֗וּא 3:יִתָּקַע֮ 4:בְּשׁוֹפָ֣ר 5:גָּדוֹל֒ 6:וּבָ֗אוּ 7:הָאֹֽבְדִים֙ 8:בְּאֶ֣רֶץ 9:אַשּׁ֔וּר 10:וְהַנִדָּחִ֖ים 11:בְּאֶ֣רֶץ 12:מִצְרָ֑יִם 13:וְהִשְׁתַּחֲו֧וּ 14:לַיהוָ֛ה 15:בְּהַ֥ר 16:הַקֹּ֖דֶשׁ 17:בִּירוּשָׁלִָֽם׃
+EN: And#0 in#0 that day a great ram’s horn will#0 sound, and those#0 who#0 were#0 perishing in#1 Assyria will#1 come forth with those#1 who#1 were#1 exiles in#2 Egypt. And#1 they will#2 worship the#0 LORD on the#1 holy mountain in#3 Jerusalem.
+g 0 = And#0
+g 1 = in#0 + day
+g 2 = that
+g 3 = will#0 sound
+g 8 9 = in#1 Assyria
+g 10 = with those who were exiles
+g 11 12 = in#2 Egypt
+g 13 = And#1 they will worship
+g 14 = the#0 LORD
+g 15 = on + mountain
+g 16 = the#1 holy
+g 17 = in#3 Jerusalem
+g 4 = a + ram’s horn
+g 5 = great
+g 6 = and + will#1 come forth
+g 7 = those#0 who were perishing

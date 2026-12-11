@@ -1,0 +1,456 @@
+# Old Testament BSB review: Isaiah 22
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 22:1
+HE: מַשָּׂ֖א גֵּ֣יא חִזָּי֑וֹן מַה־לָּ֣ךְ אֵפ֔וֹא כִּֽי־עָלִ֥ית כֻּלָּ֖ךְ לַגַּגּֽוֹת׃
+TOK: 0:מַשָּׂ֖א 1:גֵּ֣יא 2:חִזָּי֑וֹן 3:מַה־ 4:לָּ֣ךְ 5:אֵפ֔וֹא 6:כִּֽי־ 7:עָלִ֥ית 8:כֻּלָּ֖ךְ 9:לַגַּגּֽוֹת׃
+EN: This is the#0 burden against the#1 Valley of Vision:  What ails you#0 now, that you#1 have all gone up to the#2 rooftops,
+g 0 = the#0 burden
+g 1 = against the Valley
+g 2 = of Vision
+g 3 = What
+g 6 = that
+g 9 = to the rooftops
+g 4 = you#0
+g 5 = now
+g 7 = you#1 have + gone up
+g 8 = all
+t ails = predicate supplied in the Hebrew question what to you
+t This is = supplied introduction to the Hebrew title phrase
+
+@ 22:2
+HE: תְּשֻׁא֣וֹת׀ מְלֵאָ֗ה עִ֚יר הֽוֹמִיָּ֔ה קִרְיָ֖ה עַלִּיזָ֑ה חֲלָלַ֙יִךְ֙ לֹ֣א חַלְלֵי־חֶ֔רֶב וְלֹ֖א מֵתֵ֥י מִלְחָמָֽה׃
+TOK: 0:תְּשֻׁא֣וֹת׀ 1:מְלֵאָ֗ה 2:עִ֚יר 3:הֽוֹמִיָּ֔ה 4:קִרְיָ֖ה 5:עַלִּיזָ֑ה 6:חֲלָלַ֙יִךְ֙ 7:לֹ֣א 8:חַלְלֵי־ 9:חֶ֔רֶב 10:וְלֹ֖א 11:מֵתֵ֥י 12:מִלְחָמָֽה׃
+EN: O#0 city of#0 commotion, O#1 town of#1 revelry?   Your slain did not die by the sword, nor were they killed in battle.
+g 5 = of#1 revelry
+g 6 = Your slain
+g 7 = did not
+g 8 = die
+g 9 = by the sword
+g 12 = in battle
+g 0 1 3 = of#0 commotion
+g 2 = city
+g 4 = town
+g 10 = nor
+g 11 = were they killed
+t O#0 = English vocative before city
+t O#1 = English vocative before town
+
+@ 22:3
+HE: כָּל־קְצִינַ֥יִךְ נָֽדְדוּ־יַ֖חַד מִקֶּ֣שֶׁת אֻסָּ֑רוּ כָּל־נִמְצָאַ֙יִךְ֙ אֻסְּר֣וּ יַחְדָּ֔ו מֵרָח֖וֹק בָּרָֽחוּ׃
+TOK: 0:כָּל־ 1:קְצִינַ֥יִךְ 2:נָֽדְדוּ־ 3:יַ֖חַד 4:מִקֶּ֣שֶׁת 5:אֻסָּ֑רוּ 6:כָּל־ 7:נִמְצָאַ֙יִךְ֙ 8:אֻסְּר֣וּ 9:יַחְדָּ֔ו 10:מֵרָח֖וֹק 11:בָּרָֽחוּ׃
+EN: All#0 your#0 rulers have fled#0 together#0, captured#0 without a#0 bow. All#1 your#1 fugitives were captured#1 together#1, having fled#1 to a#1 distant place.
+g 0 = All#0
+g 1 = your#0 rulers
+g 2 = have fled
+g 3 = together#0
+g 4 = without a bow
+g 5 = captured#0
+g 6 = All#1
+g 7 = your#1 fugitives
+g 8 = were captured
+g 9 = together#1
+g 10 = to a distant place
+g 11 = having fled
+
+@ 22:4
+HE: עַל־כֵּ֥ן אָמַ֛רְתִּי שְׁע֥וּ מִנִּ֖י אֲמָרֵ֣ר בַּבֶּ֑כִי אַל־תָּאִ֣יצוּ לְנַֽחֲמֵ֔נִי עַל־שֹׁ֖ד בַּת־עַמִּֽי׃
+TOK: 0:עַל־ 1:כֵּ֥ן 2:אָמַ֛רְתִּי 3:שְׁע֥וּ 4:מִנִּ֖י 5:אֲמָרֵ֣ר 6:בַּבֶּ֑כִי 7:אַל־ 8:תָּאִ֣יצוּ 9:לְנַֽחֲמֵ֔נִי 10:עַל־ 11:שֹׁ֖ד 12:בַּת־ 13:עַמִּֽי׃
+EN: Therefore I said, “Turn away from me#0, let me#1 weep bitterly! Do not try to console me#2 over the#0 destruction of#0 the#1 daughter of#1 my people.”
+g 2 = I said
+g 3 = Turn away
+g 4 = from me
+g 7 = Do not
+g 8 = try
+g 9 = to console me
+g 10 = over
+g 11 = the#0 destruction
+g 12 = of#0 the daughter
+g 13 = of#1 my people
+g 0 1 = Therefore
+g 5 = let me + bitterly
+g 6 = weep
+
+@ 22:5
+HE: כִּ֣י יוֹם֩ מְהוּמָ֨ה וּמְבוּסָ֜ה וּמְבוּכָ֗ה לַֽאדֹנָ֧י יְהוִ֛ה צְבָא֖וֹת בְּגֵ֣יא חִזָּי֑וֹן מְקַרְקַ֥ר קִ֖ר וְשׁ֥וֹעַ אֶל־הָהָֽר׃
+TOK: 0:כִּ֣י 1:יוֹם֩ 2:מְהוּמָ֨ה 3:וּמְבוּסָ֜ה 4:וּמְבוּכָ֗ה 5:לַֽאדֹנָ֧י 6:יְהוִ֛ה 7:צְבָא֖וֹת 8:בְּגֵ֣יא 9:חִזָּי֑וֹן 10:מְקַרְקַ֥ר 11:קִ֖ר 12:וְשׁ֥וֹעַ 13:אֶל־ 14:הָהָֽר׃
+EN: For the#0 Lord GOD of#0 Hosts has set a day of#1 tumult and#0 trampling and#1 confusion in the#1 Valley of#2 Vision— of#3 breaking down the#2 walls and#2 crying to the#3 mountains.
+g 0 = For
+g 2 = of#1 tumult
+g 3 = and#0 trampling
+g 4 = and#1 confusion
+g 5 = the#0 Lord
+g 6 = GOD
+g 7 = of#0 Hosts
+g 8 = in the Valley
+g 9 = of#2 Vision
+g 12 = and#2 crying
+g 13 = to
+g 14 = the#3 mountains
+g 1 = a day
+g 10 = of#3 breaking down
+g 11 = the#2 walls
+t has set = finite action supplied for the Hebrew day assigned to the Lord
+
+@ 22:6
+HE: וְעֵילָם֙ נָשָׂ֣א אַשְׁפָּ֔ה בְּרֶ֥כֶב אָדָ֖ם פָּֽרָשִׁ֑ים וְקִ֥יר עֵרָ֖ה מָגֵֽן׃
+TOK: 0:וְעֵילָם֙ 1:נָשָׂ֣א 2:אַשְׁפָּ֔ה 3:בְּרֶ֥כֶב 4:אָדָ֖ם 5:פָּֽרָשִׁ֑ים 6:וְקִ֥יר 7:עֵרָ֖ה 8:מָגֵֽן׃
+EN: Elam takes up a quiver, with chariots and#0 horsemen, and#1 Kir uncovers the shield.
+g 0 = Elam
+g 1 = takes up
+g 2 = a quiver
+g 6 = and#1 Kir
+g 7 = uncovers
+g 8 = the shield
+g 3 4 = with chariots
+g 5 = horsemen
+t and#0 = English connective before horsemen
+
+@ 22:7
+HE: וַיְהִ֥י מִבְחַר־עֲמָקַ֖יִךְ מָ֣לְאוּ רָ֑כֶב וְהַפָּ֣רָשִׁ֔ים שֹׁ֖ת שָׁ֥תוּ הַשָּֽׁעְרָה׃
+TOK: 0:וַיְהִ֥י 1:מִבְחַר־ 2:עֲמָקַ֖יִךְ 3:מָ֣לְאוּ 4:רָ֑כֶב 5:וְהַפָּ֣רָשִׁ֔ים 6:שֹׁ֖ת 7:שָׁ֥תוּ 8:הַשָּֽׁעְרָה׃
+EN: Your choicest valleys are#0 full of chariots, and horsemen are#1 posted at the gates.
+g 1 = choicest
+g 2 = Your + valleys
+g 3 = are#0 full of
+g 4 = chariots
+g 5 = and horsemen
+g 6 7 = are#1 posted
+g 8 = at the gates
+s 0 = narrative introduction and it happened is implicit in the direct description
+
+@ 22:8
+HE: וַיְגַ֕ל אֵ֖ת מָסַ֣ךְ יְהוּדָ֑ה וַתַּבֵּט֙ בַּיּ֣וֹם הַה֔וּא אֶל־נֶ֖שֶׁק בֵּ֥ית הַיָּֽעַר׃
+TOK: 0:וַיְגַ֕ל 1:אֵ֖ת 2:מָסַ֣ךְ 3:יְהוּדָ֑ה 4:וַתַּבֵּט֙ 5:בַּיּ֣וֹם 6:הַה֔וּא 7:אֶל־ 8:נֶ֖שֶׁק 9:בֵּ֥ית 10:הַיָּֽעַר׃
+EN: He has uncovered the#0 defenses of#0 Judah.   On that day you looked to the#1 weapons in the#2 House of#1 the#3 Forest.
+g 0 = He has uncovered
+g 2 = the#0 defenses
+g 3 = of#0 Judah
+g 4 = you looked
+g 5 = On + day
+g 6 = that
+g 7 = to
+g 8 = the#1 weapons
+g 9 = in the House
+g 10 = of#1 the Forest
+s 1 = direct-object marker before the defenses
+
+@ 22:9
+HE: וְאֵ֨ת בְּקִיעֵ֧י עִיר־דָּוִ֛ד רְאִיתֶ֖ם כִּי־רָ֑בּוּ וַֽתְּקַבְּצ֔וּ אֶת־מֵ֥י הַבְּרֵכָ֖ה הַתַּחְתּוֹנָֽה׃
+TOK: 0:וְאֵ֨ת 1:בְּקִיעֵ֧י 2:עִיר־ 3:דָּוִ֛ד 4:רְאִיתֶ֖ם 5:כִּי־ 6:רָ֑בּוּ 7:וַֽתְּקַבְּצ֔וּ 8:אֶת־ 9:מֵ֥י 10:הַבְּרֵכָ֖ה 11:הַתַּחְתּוֹנָֽה׃
+EN: You#0 saw that there were many breaches in the#0 walls of#0 the#1 City of#1 David. You#1 collected water from the#2 lower pool.
+g 3 = of#1 David
+g 4 = You#0 saw
+g 5 = that
+g 6 = there were many
+g 7 = You#1 collected
+g 9 = water
+g 1 = breaches in
+g 2 = of#0 the City
+g 10 = from the + pool
+g 11 = lower
+s 0 = direct-object marker before the breaches
+s 8 = direct-object marker before the water
+t the#0 walls = clarifies the location of the city's breaches
+
+@ 22:10
+HE: וְאֶת־בָּתֵּ֥י יְרוּשָׁלִַ֖ם סְפַרְתֶּ֑ם וַתִּתְֿצוּ֙ הַבָּ֣תִּ֔ים לְבַצֵּ֖ר הַחוֹמָֽה׃
+TOK: 0:וְאֶת־ 1:בָּתֵּ֥י 2:יְרוּשָׁלִַ֖ם 3:סְפַרְתֶּ֑ם 4:וַתִּתְֿצוּ֙ 5:הַבָּ֣תִּ֔ים 6:לְבַצֵּ֖ר 7:הַחוֹמָֽה׃
+EN: You counted the#0 houses of Jerusalem and tore them down to strengthen the#1 wall.
+g 1 = the#0 houses
+g 2 = of Jerusalem
+g 3 = You counted
+g 6 = to strengthen
+g 7 = the#1 wall
+g 4 = and tore + down
+g 5 = them
+s 0 = direct-object marker before the houses
+
+@ 22:11
+HE: וּמִקְוָ֣ה׀ עֲשִׂיתֶ֗ם בֵּ֚ין הַחֹ֣מֹתַ֔יִם לְמֵ֖י הַבְּרֵכָ֣ה הַיְשָׁנָ֑ה וְלֹ֤א הִבַּטְתֶּם֙ אֶל־עֹשֶׂ֔יהָ וְיֹצְרָ֥הּ מֵֽרָח֖וֹק לֹ֥א רְאִיתֶֽם׃
+TOK: 0:וּמִקְוָ֣ה׀ 1:עֲשִׂיתֶ֗ם 2:בֵּ֚ין 3:הַחֹ֣מֹתַ֔יִם 4:לְמֵ֖י 5:הַבְּרֵכָ֣ה 6:הַיְשָׁנָ֑ה 7:וְלֹ֤א 8:הִבַּטְתֶּם֙ 9:אֶל־ 10:עֹשֶׂ֔יהָ 11:וְיֹצְרָ֥הּ 12:מֵֽרָח֖וֹק 13:לֹ֥א 14:רְאִיתֶֽם׃
+EN: You built a reservoir between the#0 walls for the#1 waters of the#2 ancient pool, but you did not look to the#3 One who#0 made it#0, or consider Him who#1 planned it#1 long ago.
+g 0 = a reservoir
+g 1 = You built
+g 2 = between
+g 3 = the#0 walls
+g 4 = for the waters
+g 9 = to
+g 10 = the#3 One who made it
+g 5 = of the + pool
+g 6 = ancient
+g 7 = but + did not
+g 8 = you + look
+g 11 = Him who planned it
+g 12 = long ago
+g 13 = or
+g 14 = consider
+
+@ 22:12
+HE: וַיִּקְרָ֗א אֲדֹנָ֧י יְהוִ֛ה צְבָא֖וֹת בַּיּ֣וֹם הַה֑וּא לִבְכִי֙ וּלְמִסְפֵּ֔ד וּלְקָרְחָ֖ה וְלַחֲגֹ֥ר שָֽׂק׃
+TOK: 0:וַיִּקְרָ֗א 1:אֲדֹנָ֧י 2:יְהוִ֛ה 3:צְבָא֖וֹת 4:בַּיּ֣וֹם 5:הַה֑וּא 6:לִבְכִי֙ 7:וּלְמִסְפֵּ֔ד 8:וּלְקָרְחָ֖ה 9:וְלַחֲגֹ֥ר 10:שָֽׂק׃
+EN: On that day the#0 Lord GOD of#0 Hosts called for#0 weeping and#0 wailing, for#1 shaven heads and#1 the#1 wearing of#1 sackcloth.
+g 0 = called
+g 1 = the#0 Lord
+g 2 = GOD
+g 3 = of#0 Hosts
+g 4 = On + day
+g 5 = that
+g 6 = for#0 weeping
+g 7 = and#0 wailing
+g 8 = for#1 shaven heads
+g 9 = and#1 the wearing
+g 10 = of#1 sackcloth
+
+@ 22:13
+HE: וְהִנֵּ֣ה׀ שָׂשׂ֣וֹן וְשִׂמְחָ֗ה הָרֹ֤ג׀ בָּקָר֙ וְשָׁחֹ֣ט צֹ֔אן אָכֹ֥ל בָּשָׂ֖ר וְשָׁת֣וֹת יָ֑יִן אָכ֣וֹל וְשָׁת֔וֹ כִּ֥י מָחָ֖ר נָמֽוּת׃
+TOK: 0:וְהִנֵּ֣ה׀ 1:שָׂשׂ֣וֹן 2:וְשִׂמְחָ֗ה 3:הָרֹ֤ג׀ 4:בָּקָר֙ 5:וְשָׁחֹ֣ט 6:צֹ֔אן 7:אָכֹ֥ל 8:בָּשָׂ֖ר 9:וְשָׁת֣וֹת 10:יָ֑יִן 11:אָכ֣וֹל 12:וְשָׁת֔וֹ 13:כִּ֥י 14:מָחָ֖ר 15:נָמֽוּת׃
+EN: But look, there is joy and#0 gladness, butchering of#0 cattle and#1 slaughtering of#1 sheep, eating of#2 meat and#2 drinking of#3 wine: “Let us eat and#3 drink, for tomorrow we die!”
+g 2 = and#0 gladness
+g 3 = butchering
+g 4 = of#0 cattle
+g 5 = and#1 slaughtering
+g 6 = of#1 sheep
+g 7 = eating
+g 8 = of#2 meat
+g 9 = and#2 drinking
+g 10 = of#3 wine
+g 11 = Let us eat
+g 12 = and#3 drink
+g 13 = for
+g 14 = tomorrow
+g 15 = we die
+g 0 = But look there is
+g 1 = joy
+
+@ 22:14
+HE: וְנִגְלָ֥ה בְאָזְנָ֖י יְהוָ֣ה צְבָא֑וֹת אִם־יְ֠כֻפַּר הֶעָוֺ֨ן הַזֶּ֤ה לָכֶם֙ עַד־תְּמֻת֔וּן אָמַ֛ר אֲדֹנָ֥י יְהוִ֖ה צְבָאֽוֹת׃
+TOK: 0:וְנִגְלָ֥ה 1:בְאָזְנָ֖י 2:יְהוָ֣ה 3:צְבָא֑וֹת 4:אִם־ 5:יְ֠כֻפַּר 6:הֶעָוֺ֨ן 7:הַזֶּ֤ה 8:לָכֶם֙ 9:עַד־ 10:תְּמֻת֔וּן 11:אָמַ֛ר 12:אֲדֹנָ֥י 13:יְהוִ֖ה 14:צְבָאֽוֹת׃
+EN: The LORD of#0 Hosts#0 has revealed in my hearing:  “Until your dying day, this sin of#1 yours will never be atoned for,” says the Lord GOD of#2 Hosts#1.
+g 0 = has revealed
+g 1 = in my hearing
+g 2 = The LORD
+g 3 = of#0 Hosts
+g 6 = sin
+g 7 = this
+g 9 = Until
+g 11 = says
+g 12 = the Lord
+g 13 = GOD
+g 14 = of#2 Hosts
+g 4 = never
+g 5 = will + be atoned for
+g 8 = of#1 yours
+g 10 = your dying day
+
+@ 22:15
+HE: כֹּ֥ה אָמַ֛ר אֲדֹנָ֥י יְהוִ֖ה צְבָא֑וֹת לֶךְ־בֹּא֙ אֶל־הַסֹּכֵ֣ן הַזֶּ֔ה עַל־שֶׁבְנָ֖א אֲשֶׁ֥ר עַל־הַבָּֽיִת׃
+TOK: 0:כֹּ֥ה 1:אָמַ֛ר 2:אֲדֹנָ֥י 3:יְהוִ֖ה 4:צְבָא֑וֹת 5:לֶךְ־ 6:בֹּא֙ 7:אֶל־ 8:הַסֹּכֵ֣ן 9:הַזֶּ֔ה 10:עַל־ 11:שֶׁבְנָ֖א 12:אֲשֶׁ֥ר 13:עַל־ 14:הַבָּֽיִת׃
+EN: This is what the#0 Lord GOD of#0 Hosts says: “Go, say to Shebna, the#1 steward in charge of#1 the#2 palace:
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = of#0 Hosts
+g 5 = Go
+g 7 = to
+g 11 = Shebna
+g 14 = the#2 palace
+g 8 = the#1 steward
+g 13 = in charge of
+s 6 = second movement command implicit in the English Go
+s 9 = Hebrew this is implicit before the definite steward
+s 10 = Hebrew onto or concerning introduces the steward's name in apposition
+s 12 = relative marker implicit in the English charge description
+t say = English predicate supplied as the direct quotation is introduced
+
+@ 22:16
+HE: מַה־לְּךָ֥ פֹה֙ וּמִ֣י לְךָ֣ פֹ֔ה כִּֽי־חָצַ֧בְתָּ לְּךָ֛ פֹּ֖ה קָ֑בֶר חֹצְבִ֤י מָרוֹם֙ קִבְר֔וֹ חֹקְקִ֥י בַסֶּ֖לַע מִשְׁכָּ֥ן לֽוֹ׃
+TOK: 0:מַה־ 1:לְּךָ֥ 2:פֹה֙ 3:וּמִ֣י 4:לְךָ֣ 5:פֹ֔ה 6:כִּֽי־ 7:חָצַ֧בְתָּ 8:לְּךָ֛ 9:פֹּ֖ה 10:קָ֑בֶר 11:חֹצְבִ֤י 12:מָרוֹם֙ 13:קִבְר֔וֹ 14:חֹקְקִ֥י 15:בַסֶּ֖לַע 16:מִשְׁכָּ֥ן 17:לֽוֹ׃
+EN: What are you#0 doing here#0, and#0 who authorized you#1 to#0 carve out a tomb#0 for yourself here#1—to#1 chisel your#0 tomb#1 in#0 the#0 height and#1 cut your#1 resting place in#1 the#1 rock?
+g 0 = What
+g 3 = and#0 who
+g 8 = for yourself
+g 9 = here#1
+g 10 = a tomb
+g 11 = to#1 chisel
+g 12 = in#0 the height
+g 15 = in#1 the rock
+g 1 = are you
+g 2 = here#0
+g 4 = you#1
+g 6 = to#0
+g 7 = carve out
+g 14 = cut
+g 16 = resting place
+s 5 = second here is implicit in the relocation of the authorization question
+s 13 = active variant isa-22-16a: installed “his tomb” differs from BSB's second-person reading supported by the Greek
+s 17 = active variant isa-22-16b: installed “for him” differs from Greek σεαυτῷ
+t doing = finite action specified in the first Hebrew question
+t authorized = English expands the question about who is there for the recipient
+t your#0 tomb = active variant isa-22-16a: BSB second-person tomb phrase
+t and#1 = connective supplied before the cutting action
+t your#1 = active variant isa-22-16b: BSB matches the Greek second-person referent
+
+@ 22:17
+HE: הִנֵּ֤ה יְהוָה֙ מְטַלְטֶלְךָ֔ טַלְטֵלָ֖ה גָּ֑בֶר וְעֹטְךָ֖ עָטֹֽה׃
+TOK: 0:הִנֵּ֤ה 1:יְהוָה֙ 2:מְטַלְטֶלְךָ֔ 3:טַלְטֵלָ֖ה 4:גָּ֑בֶר 5:וְעֹטְךָ֖ 6:עָטֹֽה׃
+EN: Look, O mighty man! The LORD is about to shake you#0 violently. He will take hold of you#1,
+g 0 = Look
+g 1 = The LORD
+g 2 = is about to shake you
+g 3 = violently
+g 4 = mighty man
+g 5 6 = He will take hold of you
+t O = English vocative before mighty man
+
+@ 22:18
+HE: צָנ֤וֹף יִצְנָפְךָ֙ צְנֵפָ֔ה כַּדּ֕וּר אֶל־אֶ֖רֶץ רַחֲבַ֣ת יָדָ֑יִם שָׁ֣מָּה תָמ֗וּת וְשָׁ֙מָּה֙ מַרְכְּב֣וֹת כְּבוֹדֶ֔ךָ קְל֖וֹן בֵּ֥ית אֲדֹנֶֽיךָ׃
+TOK: 0:צָנ֤וֹף 1:יִצְנָפְךָ֙ 2:צְנֵפָ֔ה 3:כַּדּ֕וּר 4:אֶל־ 5:אֶ֖רֶץ 6:רַחֲבַ֣ת 7:יָדָ֑יִם 8:שָׁ֣מָּה 9:תָמ֗וּת 10:וְשָׁ֙מָּה֙ 11:מַרְכְּב֣וֹת 12:כְּבוֹדֶ֔ךָ 13:קְל֖וֹן 14:בֵּ֥ית 15:אֲדֹנֶֽיךָ׃
+EN: roll you#0 into#0 a#0 ball, and#0 sling you#1 into#1 a#1 wide land. There you#2 will#0 die, and#1 there your#0 glorious chariots will#1 remain—a#2 disgrace to the house of your#1 master.
+g 3 = into#0 a ball
+g 5 = land
+g 8 = There
+g 9 = you#2 will die
+g 10 = and#1 there
+g 12 = your#0 glorious
+g 13 = a#2 disgrace
+g 14 = to the house
+g 15 = of your master
+g 0 1 2 = roll you
+g 4 = into#1
+g 6 7 = a#1 wide
+g 11 = chariots
+t and#0 sling you = motion supplied as the scene moves from rolling the person up to his distant destination
+t will#1 remain = copula and durative sense supplied for the chariots at the destination
+
+@ 22:19
+HE: וַהֲדַפְתִּ֖יךָ מִמַּצָּבֶ֑ךָ וּמִמַּעֲמָֽדְךָ֖ יֶהֶרְסֶֽךָ׃
+TOK: 0:וַהֲדַפְתִּ֖יךָ 1:מִמַּצָּבֶ֑ךָ 2:וּמִמַּעֲמָֽדְךָ֖ 3:יֶהֶרְסֶֽךָ׃
+EN: I will#0 remove you#0 from#0 office, and you#1 will#1 be ousted from#1 your position.
+g 0 = I will remove you
+g 1 = from#0 office
+g 2 = and + from#1 your position
+g 3 = you#1 will be ousted
+
+@ 22:20
+HE: וְהָיָ֖ה בַּיּ֣וֹם הַה֑וּא וְקָרָ֣אתִי לְעַבְדִּ֔י לְאֶלְיָקִ֖ים בֶּן־חִלְקִיָּֽהוּ׃
+TOK: 0:וְהָיָ֖ה 1:בַּיּ֣וֹם 2:הַה֑וּא 3:וְקָרָ֣אתִי 4:לְעַבְדִּ֔י 5:לְאֶלְיָקִ֖ים 6:בֶּן־ 7:חִלְקִיָּֽהוּ׃
+EN: On that day I will summon My servant, Eliakim son of Hilkiah.
+g 1 = On + day
+g 2 = that
+g 3 = I will summon
+g 4 = My servant
+g 5 = Eliakim
+g 6 = son
+g 7 = of Hilkiah
+s 0 = scene-opening and it will be is implicit in the temporal clause
+
+@ 22:21
+HE: וְהִלְבַּשְׁתִּ֣יו כֻּתָּנְתֶּ֗ךָ וְאַבְנֵֽטְךָ֙ אֲחַזְּקֶ֔נּוּ וּמֶֽמְשֶׁלְתְּךָ֖ אֶתֵּ֣ן בְּיָד֑וֹ וְהָיָ֥ה לְאָ֛ב לְיוֹשֵׁ֥ב יְרוּשָׁלִַ֖ם וּלְבֵ֥ית יְהוּדָֽה׃
+TOK: 0:וְהִלְבַּשְׁתִּ֣יו 1:כֻּתָּנְתֶּ֗ךָ 2:וְאַבְנֵֽטְךָ֙ 3:אֲחַזְּקֶ֔נּוּ 4:וּמֶֽמְשֶׁלְתְּךָ֖ 5:אֶתֵּ֣ן 6:בְּיָד֑וֹ 7:וְהָיָ֥ה 8:לְאָ֛ב 9:לְיוֹשֵׁ֥ב 10:יְרוּשָׁלִַ֖ם 11:וּלְבֵ֥ית 12:יְהוּדָֽה׃
+EN: I#0 will#0 clothe him#0 with your#0 robe and#0 tie your#1 sash around him#1. I#1 will#1 put your#2 authority in his hand, and#1 he will#2 be a father to#0 the#0 dwellers of#0 Jerusalem and#2 to#1 the#1 house of#1 Judah.
+g 4 = your#2 authority
+g 5 = I#1 will put
+g 6 = in his hand
+g 7 = and#1 he will be
+g 8 = a father
+g 9 = to#0 the dwellers
+g 10 = of#0 Jerusalem
+g 11 = and#2 to the house
+g 12 = of#1 Judah
+g 0 = I#0 will clothe him with
+g 1 = your#0 robe
+g 2 = and#0 + your#1 sash
+g 3 = tie + around him
+
+@ 22:22
+HE: וְנָתַתִּ֛י מַפְתֵּ֥חַ בֵּית־דָּוִ֖ד עַל־שִׁכְמ֑וֹ וּפָתַח֙ וְאֵ֣ין סֹגֵ֔ר וְסָגַ֖ר וְאֵ֥ין פֹּתֵֽחַ׃
+TOK: 0:וְנָתַתִּ֛י 1:מַפְתֵּ֥חַ 2:בֵּית־ 3:דָּוִ֖ד 4:עַל־ 5:שִׁכְמ֑וֹ 6:וּפָתַח֙ 7:וְאֵ֣ין 8:סֹגֵ֔ר 9:וְסָגַ֖ר 10:וְאֵ֥ין 11:פֹּתֵֽחַ׃
+EN: I will place on his shoulder the#0 key to the#1 house of David. What he#0 opens no#0 one#0 can#0 shut, and what he#1 shuts no#1 one#1 can#1 open.
+g 0 = I will place
+g 1 = the#0 key
+g 2 = to the house
+g 3 = of David
+g 4 = on
+g 5 = his shoulder
+g 6 = he#0 opens
+g 7 = no#0 one
+g 8 = can#0 shut
+g 9 = and + he#1 shuts
+g 10 = no#1 one
+g 11 = can#1 open
+t What = object supplied when the first opening clause is recast as a relative
+t what = object supplied in the matching closing clause
+
+@ 22:23
+HE: וּתְקַעְתִּ֥יו יָתֵ֖ד בְּמָק֣וֹם נֶאֱמָ֑ן וְהָיָ֛ה לְכִסֵּ֥א כָב֖וֹד לְבֵ֥ית אָבִֽיו׃
+TOK: 0:וּתְקַעְתִּ֥יו 1:יָתֵ֖ד 2:בְּמָק֣וֹם 3:נֶאֱמָ֑ן 4:וְהָיָ֛ה 5:לְכִסֵּ֥א 6:כָב֖וֹד 7:לְבֵ֥ית 8:אָבִֽיו׃
+EN: I will#0 drive him like a#0 peg into a#1 firm place, and he will#1 be a#2 throne of#0 glory for the house of#1 his father.
+g 0 = I will drive him
+g 1 = like a peg
+g 4 = and he will be
+g 5 = a#2 throne
+g 6 = of#0 glory
+g 7 = for the house
+g 8 = of#1 his father
+g 2 = into a + place
+g 3 = firm
+
+@ 22:24
+HE: וְתָל֨וּ עָלָ֜יו כֹּ֣ל׀ כְּב֣וֹד בֵּית־אָבִ֗יו הַצֶּֽאֱצָאִים֙ וְהַצְּפִע֔וֹת כֹּ֖ל כְּלֵ֣י הַקָּטָ֑ן מִכְּלֵי֙ הָֽאַגָּנ֔וֹת וְעַ֖ד כָּל־כְּלֵ֥י הַנְּבָלִֽים׃
+TOK: 0:וְתָל֨וּ 1:עָלָ֜יו 2:כֹּ֣ל׀ 3:כְּב֣וֹד 4:בֵּית־ 5:אָבִ֗יו 6:הַצֶּֽאֱצָאִים֙ 7:וְהַצְּפִע֔וֹת 8:כֹּ֖ל 9:כְּלֵ֣י 10:הַקָּטָ֑ן 11:מִכְּלֵי֙ 12:הָֽאַגָּנ֔וֹת 13:וְעַ֖ד 14:כָּל־ 15:כְּלֵ֥י 16:הַנְּבָלִֽים׃
+EN: So they will hang on him all#0 the#0 glory of#0 his father’s house: the#1 descendants and the#2 offshoots—all#1 the#3 lesser vessels, from bowls to every kind of#1 jar.
+g 0 = So they will hang
+g 1 = on him
+g 2 = all#0
+g 3 = the#0 glory
+g 4 = house
+g 5 = of#0 his father’s
+g 6 = the#1 descendants
+g 7 = and the offshoots
+g 8 = all#1
+g 9 = vessels
+g 10 = the#3 lesser
+g 13 = to
+g 11 = from
+g 12 = bowls
+g 14 = every
+g 15 = kind of
+g 16 = jar
+
+@ 22:25
+HE: בַּיּ֣וֹם הַה֗וּא נְאֻם֙ יְהוָ֣ה צְבָא֔וֹת תָּמוּשׁ֙ הַיָּתֵ֔ד הַתְּקוּעָ֖ה בְּמָק֣וֹם נֶאֱמָ֑ן וְנִגְדְּעָ֣ה וְנָפְלָ֗ה וְנִכְרַת֙ הַמַּשָּׂ֣א אֲשֶׁר־עָלֶ֔יהָ כִּ֥י יְהוָ֖ה דִּבֵּֽר׃
+TOK: 0:בַּיּ֣וֹם 1:הַה֗וּא 2:נְאֻם֙ 3:יְהוָ֣ה 4:צְבָא֔וֹת 5:תָּמוּשׁ֙ 6:הַיָּתֵ֔ד 7:הַתְּקוּעָ֖ה 8:בְּמָק֣וֹם 9:נֶאֱמָ֑ן 10:וְנִגְדְּעָ֣ה 11:וְנָפְלָ֗ה 12:וְנִכְרַת֙ 13:הַמַּשָּׂ֣א 14:אֲשֶׁר־ 15:עָלֶ֔יהָ 16:כִּ֥י 17:יְהוָ֖ה 18:דִּבֵּֽר׃
+EN: In that day, declares the#0 LORD#0 of Hosts, the#1 peg driven into a firm place will#0 give way; it#0 will#1 be#0 sheared off and#0 fall, and#1 the#2 load upon it#1 will#2 be#1 cut down.”  Indeed, the#3 LORD#1 has spoken.
+g 0 = In + day
+g 1 = that
+g 2 = declares
+g 3 = the#0 LORD
+g 4 = of Hosts
+g 5 = will#0 give way
+g 6 = the#1 peg
+g 7 = driven
+g 10 = it#0 will be sheared off
+g 11 = and#0 fall
+g 12 = and#1 + will#2 be cut down
+g 13 = the#2 load
+g 15 = upon it
+g 16 = Indeed
+g 17 = the#3 LORD
+g 18 = has spoken
+g 8 = into a + place
+g 9 = firm
+s 14 = relative marker implicit in the English upon it

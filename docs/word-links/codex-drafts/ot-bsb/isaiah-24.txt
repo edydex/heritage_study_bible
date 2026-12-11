@@ -1,0 +1,379 @@
+# Old Testament BSB review: Isaiah 24
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 24:1
+HE: הִנֵּ֧ה יְהוָ֛ה בּוֹקֵ֥ק הָאָ֖רֶץ וּבֽוֹלְקָ֑הּ וְעִוָּ֣ה פָנֶ֔יהָ וְהֵפִ֖יץ יֹשְׁבֶֽיהָ׃
+TOK: 0:הִנֵּ֧ה 1:יְהוָ֛ה 2:בּוֹקֵ֥ק 3:הָאָ֖רֶץ 4:וּבֽוֹלְקָ֑הּ 5:וְעִוָּ֣ה 6:פָנֶ֔יהָ 7:וְהֵפִ֖יץ 8:יֹשְׁבֶֽיהָ׃
+EN: Behold, the#0 LORD lays waste the#1 earth and#0 leaves it in ruins. He will twist its#0 surface and#1 scatter its#1 inhabitants—
+g 0 = Behold
+g 1 = the#0 LORD
+g 2 = lays waste
+g 3 = the#1 earth
+g 4 = and#0 leaves it in ruins
+g 5 = He will twist
+g 6 = its#0 surface
+g 7 = and#1 scatter
+g 8 = its#1 inhabitants
+
+@ 24:2
+HE: וְהָיָ֤ה כָעָם֙ כַּכֹּהֵ֔ן כַּעֶ֙בֶד֙ כַּֽאדֹנָ֔יו כַּשִּׁפְחָ֖ה כַּגְּבִרְתָּ֑הּ כַּקּוֹנֶה֙ כַּמּוֹכֵ֔ר כַּמַּלְוֶה֙ כַּלֹּוֶ֔ה כַּנֹּשֶׁ֕ה כַּאֲשֶׁ֖ר נֹשֶׁ֥א בֽוֹ׃
+TOK: 0:וְהָיָ֤ה 1:כָעָם֙ 2:כַּכֹּהֵ֔ן 3:כַּעֶ֙בֶד֙ 4:כַּֽאדֹנָ֔יו 5:כַּשִּׁפְחָ֖ה 6:כַּגְּבִרְתָּ֑הּ 7:כַּקּוֹנֶה֙ 8:כַּמּוֹכֵ֔ר 9:כַּמַּלְוֶה֙ 10:כַּלֹּוֶ֔ה 11:כַּנֹּשֶׁ֕ה 12:כַּאֲשֶׁ֖ר 13:נֹשֶׁ֥א 14:בֽוֹ׃
+EN: people and#0 priest alike, servant and#1 master, maid and#2 mistress, buyer and#3 seller, lender and#4 borrower, creditor and#5 debtor.
+g 1 2 = people and priest alike
+g 3 4 = servant and master
+g 5 6 = maid and mistress
+g 7 8 = buyer and seller
+g 9 10 = lender and borrower
+g 11 = creditor
+g 12 13 14 = and#5 debtor
+s 0 = introductory it will be is implicit as the English continues with the paired classes
+
+@ 24:3
+HE: הִבּ֧וֹק׀ תִּבּ֛וֹק הָאָ֖רֶץ וְהִבּ֣וֹז׀ תִּבּ֑וֹז כִּ֣י יְהוָ֔ה דִּבֶּ֖ר אֶת־הַדָּבָ֥ר הַזֶּֽה׃
+TOK: 0:הִבּ֧וֹק׀ 1:תִּבּ֛וֹק 2:הָאָ֖רֶץ 3:וְהִבּ֣וֹז׀ 4:תִּבּ֑וֹז 5:כִּ֣י 6:יְהוָ֔ה 7:דִּבֶּ֖ר 8:אֶת־ 9:הַדָּבָ֥ר 10:הַזֶּֽה׃
+EN: The earth will be utterly laid waste and thoroughly plundered. For the LORD has spoken this word.
+g 2 = The earth
+g 3 = and thoroughly
+g 4 = plundered
+g 5 = For
+g 6 = the LORD
+g 7 = has spoken
+g 9 = word
+g 10 = this
+g 0 = utterly
+g 1 = will be + laid waste
+s 8 = direct-object marker before the spoken word
+
+@ 24:4
+HE: אָבְלָ֤ה נָֽבְלָה֙ הָאָ֔רֶץ אֻמְלְלָ֥ה נָבְלָ֖ה תֵּבֵ֑ל אֻמְלָ֖לוּ מְר֥וֹם עַם־הָאָֽרֶץ׃
+TOK: 0:אָבְלָ֤ה 1:נָֽבְלָה֙ 2:הָאָ֔רֶץ 3:אֻמְלְלָ֥ה 4:נָבְלָ֖ה 5:תֵּבֵ֑ל 6:אֻמְלָ֖לוּ 7:מְר֥וֹם 8:עַם־ 9:הָאָֽרֶץ׃
+EN: The earth#0 mourns and#0 withers; the#0 world languishes and#1 fades; the#1 exalted of the#2 earth#1 waste away.
+g 0 = mourns
+g 2 = The earth
+g 3 = languishes
+g 5 = the#0 world
+g 6 = waste away
+g 9 = of the earth
+g 1 = withers
+g 4 = fades
+g 7 8 = the#1 exalted
+t and#0 = English connective supplied between mourning and withering
+t and#1 = English connective supplied between languishing and fading
+
+@ 24:5
+HE: וְהָאָ֥רֶץ חָנְפָ֖ה תַּ֣חַת יֹשְׁבֶ֑יהָ כִּֽי־עָבְר֤וּ תוֹרֹת֙ חָ֣לְפוּ חֹ֔ק הֵפֵ֖רוּ בְּרִ֥ית עוֹלָֽם׃
+TOK: 0:וְהָאָ֥רֶץ 1:חָנְפָ֖ה 2:תַּ֣חַת 3:יֹשְׁבֶ֑יהָ 4:כִּֽי־ 5:עָבְר֤וּ 6:תוֹרֹת֙ 7:חָ֣לְפוּ 8:חֹ֔ק 9:הֵפֵ֖רוּ 10:בְּרִ֥ית 11:עוֹלָֽם׃
+EN: The earth is defiled by its people; they#0 have#0 transgressed the#0 laws; they#1 have#1 overstepped the#1 decrees and broken the#2 everlasting covenant.
+g 0 = The earth
+g 1 = is defiled
+g 2 = by
+g 3 = its people
+g 5 = they#0 have transgressed
+g 6 = the#0 laws
+g 7 = they#1 have overstepped
+g 8 = the#1 decrees
+g 9 = broken
+g 10 = the#2 + covenant
+g 11 = everlasting
+s 4 = explanatory particle represented by the semicolon before the charges
+t and = English connective supplied before broken
+
+@ 24:6
+HE: עַל־כֵּ֗ן אָלָה֙ אָ֣כְלָה אֶ֔רֶץ וַֽיֶּאְשְׁמ֖וּ יֹ֣שְׁבֵי בָ֑הּ עַל־כֵּ֗ן חָרוּ֙ יֹ֣שְׁבֵי אֶ֔רֶץ וְנִשְׁאַ֥ר אֱנ֖וֹשׁ מִזְעָֽר׃
+TOK: 0:עַל־ 1:כֵּ֗ן 2:אָלָה֙ 3:אָ֣כְלָה 4:אֶ֔רֶץ 5:וַֽיֶּאְשְׁמ֖וּ 6:יֹ֣שְׁבֵי 7:בָ֑הּ 8:עַל־ 9:כֵּ֗ן 10:חָרוּ֙ 11:יֹ֣שְׁבֵי 12:אֶ֔רֶץ 13:וְנִשְׁאַ֥ר 14:אֱנ֖וֹשׁ 15:מִזְעָֽר׃
+EN: Therefore a#0 curse has consumed the#0 earth, and#0 its inhabitants must bear the#1 guilt; the#2 earth’s dwellers have been burned, and#1 only a#1 few survive.
+g 2 = a#0 curse
+g 3 = has consumed
+g 4 = the#0 earth
+g 10 = have been burned
+g 11 = dwellers
+g 12 = the#2 earth’s
+g 13 = and#1 + survive
+g 0 1 = Therefore
+g 5 = and#0 + must bear the guilt
+g 6 7 = its inhabitants
+g 15 = a#1 few
+s 8 9 = second Therefore is implicit at the semicolon joining the consequences
+s 14 = people is the implicit noun of a few
+t only = focus word supplied for the small number of survivors
+
+@ 24:7
+HE: אָבַ֥ל תִּיר֖וֹשׁ אֻמְלְלָה־גָ֑פֶן נֶאֶנְח֖וּ כָּל־שִׂמְחֵי־לֵֽב׃
+TOK: 0:אָבַ֥ל 1:תִּיר֖וֹשׁ 2:אֻמְלְלָה־ 3:גָ֑פֶן 4:נֶאֶנְח֖וּ 5:כָּל־ 6:שִׂמְחֵי־ 7:לֵֽב׃
+EN: The new wine dries up, the#0 vine withers. All the#1 merrymakers now groan.
+g 0 = dries up
+g 1 = The new wine
+g 2 = withers
+g 3 = the#0 vine
+g 5 = All
+g 4 = groan
+g 6 7 = the#1 merrymakers
+t now = English temporal emphasis on the change to groaning
+
+@ 24:8
+HE: שָׁבַת֙ מְשׂ֣וֹשׂ תֻּפִּ֔ים חָדַ֖ל שְׁא֣וֹן עַלִּיזִ֑ים שָׁבַ֖ת מְשׂ֥וֹשׂ כִּנּֽוֹר׃
+TOK: 0:שָׁבַת֙ 1:מְשׂ֣וֹשׂ 2:תֻּפִּ֔ים 3:חָדַ֖ל 4:שְׁא֣וֹן 5:עַלִּיזִ֑ים 6:שָׁבַ֖ת 7:מְשׂ֥וֹשׂ 8:כִּנּֽוֹר׃
+EN: The joyful#0 tambourines have ceased; the#0 noise of revelers has stopped; the#1 joyful#1 harp is silent.
+g 0 = have ceased
+g 1 = The joyful
+g 2 = tambourines
+g 3 = has stopped
+g 4 = the#0 noise
+g 5 = of revelers
+g 6 = is silent
+g 7 = the#1 joyful
+g 8 = harp
+
+@ 24:9
+HE: בַּשִּׁ֖יר לֹ֣א יִשְׁתּוּ־יָ֑יִן יֵמַ֥ר שֵׁכָ֖ר לְשֹׁתָֽיו׃
+TOK: 0:בַּשִּׁ֖יר 1:לֹ֣א 2:יִשְׁתּוּ־ 3:יָ֑יִן 4:יֵמַ֥ר 5:שֵׁכָ֖ר 6:לְשֹׁתָֽיו׃
+EN: They no longer sing and drink#0 wine; strong drink#1 is bitter to those who consume it.
+g 3 = wine
+g 4 = is bitter
+g 5 = strong drink
+g 6 = to those who consume it
+g 0 = sing and
+g 1 = no
+g 2 = They + drink#0
+t longer = English temporal expansion of the negative
+
+@ 24:10
+HE: נִשְׁבְּרָ֖ה קִרְיַת־תֹּ֑הוּ סֻגַּ֥ר כָּל־בַּ֖יִת מִבּֽוֹא׃
+TOK: 0:נִשְׁבְּרָ֖ה 1:קִרְיַת־ 2:תֹּ֑הוּ 3:סֻגַּ֥ר 4:כָּל־ 5:בַּ֖יִת 6:מִבּֽוֹא׃
+EN: The city of chaos is#0 shattered; every house is#1 closed to entry.
+g 0 = is#0 shattered
+g 1 = The city
+g 2 = of chaos
+g 3 = is#1 closed
+g 4 = every
+g 5 = house
+g 6 = to entry
+
+@ 24:11
+HE: צְוָחָ֥ה עַל־הַיַּ֖יִן בַּֽחוּצ֑וֹת עָֽרְבָה֙ כָּל־שִׂמְחָ֔ה גָּלָ֖ה מְשׂ֥וֹשׂ הָאָֽרֶץ׃
+TOK: 0:צְוָחָ֥ה 1:עַל־ 2:הַיַּ֖יִן 3:בַּֽחוּצ֑וֹת 4:עָֽרְבָה֙ 5:כָּל־ 6:שִׂמְחָ֔ה 7:גָּלָ֖ה 8:מְשׂ֥וֹשׂ 9:הָאָֽרֶץ׃
+EN: In the#0 streets they cry out for wine. All joy turns to gloom; rejoicing is exiled from the#1 land.
+g 0 = they cry out
+g 1 = for
+g 2 = wine
+g 3 = In the streets
+g 4 = turns to gloom
+g 5 = All
+g 6 = joy
+g 7 = is exiled
+g 8 = rejoicing
+g 9 = from the land
+
+@ 24:12
+HE: נִשְׁאַ֥ר בָּעִ֖יר שַׁמָּ֑ה וּשְׁאִיָּ֖ה יֻכַּת־שָֽׁעַר׃
+TOK: 0:נִשְׁאַ֥ר 1:בָּעִ֖יר 2:שַׁמָּ֑ה 3:וּשְׁאִיָּ֖ה 4:יֻכַּת־ 5:שָֽׁעַר׃
+EN: The city is#0 left in ruins; its gate is#1 reduced to rubble.
+g 0 = is#0 left
+g 1 = The city
+g 2 = in ruins
+g 3 = to rubble
+g 4 = is#1 reduced
+g 5 = gate
+t its = possessive supplied for the gate of the city
+
+@ 24:13
+HE: כִּ֣י כֹ֥ה יִהְיֶ֛ה בְּקֶ֥רֶב הָאָ֖רֶץ בְּת֣וֹךְ הָֽעַמִּ֑ים כְּנֹ֣קֶף זַ֔יִת כְּעוֹלֵלֹ֖ת אִם־כָּלָ֥ה בָצִֽיר׃
+TOK: 0:כִּ֣י 1:כֹ֥ה 2:יִהְיֶ֛ה 3:בְּקֶ֥רֶב 4:הָאָ֖רֶץ 5:בְּת֣וֹךְ 6:הָֽעַמִּ֑ים 7:כְּנֹ֣קֶף 8:זַ֔יִת 9:כְּעוֹלֵלֹ֖ת 10:אִם־ 11:כָּלָ֥ה 12:בָצִֽיר׃
+EN: So will it be on the#0 earth and among the#1 nations, like#0 a#0 harvested olive tree, like#1 a#1 gleaning after a#2 grape harvest.
+g 2 = will it be
+g 3 = on
+g 4 = the#0 earth
+g 6 = the#1 nations
+g 9 = like#1 a gleaning
+g 12 = a#2 grape harvest
+g 1 = So
+g 5 = among
+g 7 = like#0 + harvested
+g 8 = a#0 + olive tree
+g 10 11 = after
+s 0 = explanatory particle is implicit at the beginning of the description
+t and = conjunction supplied before the parallel among the nations
+
+@ 24:14
+HE: הֵ֛מָּה יִשְׂא֥וּ קוֹלָ֖ם יָרֹ֑נּוּ בִּגְא֣וֹן יְהוָ֔ה צָהֲל֖וּ מִיָּֽם׃
+TOK: 0:הֵ֛מָּה 1:יִשְׂא֥וּ 2:קוֹלָ֖ם 3:יָרֹ֑נּוּ 4:בִּגְא֣וֹן 5:יְהוָ֔ה 6:צָהֲל֖וּ 7:מִיָּֽם׃
+EN: They raise their voices, they#0 shout for joy; from the#0 west they#1 proclaim the#1 majesty of the#2 LORD.
+g 0 = They
+g 1 = raise
+g 2 = their voices
+g 3 = they#0 shout for joy
+g 4 = the#1 majesty
+g 5 = of the LORD
+g 6 = they#1 proclaim
+g 7 = from the west
+
+@ 24:15
+HE: עַל־כֵּ֥ן בָּאֻרִ֖ים כַּבְּד֣וּ יְהוָ֑ה בְּאִיֵּ֣י הַיָּ֔ם שֵׁ֥ם יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:עַל־ 1:כֵּ֥ן 2:בָּאֻרִ֖ים 3:כַּבְּד֣וּ 4:יְהוָ֑ה 5:בְּאִיֵּ֣י 6:הַיָּ֔ם 7:שֵׁ֥ם 8:יְהוָ֖ה 9:אֱלֹהֵ֥י 10:יִשְׂרָאֵֽל׃
+EN: Therefore glorify the#0 LORD#0 in#0 the#1 east. Extol the#2 name of#0 the#3 LORD#1, the#4 God of#1 Israel in#1 the#5 islands of#2 the#6 sea.
+g 2 = in#0 the east
+g 3 = glorify
+g 4 = the#0 LORD
+g 5 = in#1 the islands
+g 6 = of#2 the sea
+g 8 = of#0 the LORD
+g 9 = the#4 God
+g 10 = of#1 Israel
+g 0 1 = Therefore
+g 7 = the#2 name
+t Extol = English supplies the verb from the preceding imperative
+
+@ 24:16
+HE: מִכְּנַ֨ף הָאָ֜רֶץ זְמִרֹ֤ת שָׁמַ֙עְנוּ֙ צְבִ֣י לַצַּדִּ֔יק וָאֹמַ֛ר רָזִי־לִ֥י רָֽזִי־לִ֖י א֣וֹי לִ֑י בֹּגְדִ֣ים בָּגָ֔דוּ וּבֶ֥גֶד בּוֹגְדִ֖ים בָּגָֽדוּ׃
+TOK: 0:מִכְּנַ֨ף 1:הָאָ֜רֶץ 2:זְמִרֹ֤ת 3:שָׁמַ֙עְנוּ֙ 4:צְבִ֣י 5:לַצַּדִּ֔יק 6:וָאֹמַ֛ר 7:רָזִי־ 8:לִ֥י 9:רָֽזִי־ 10:לִ֖י 11:א֣וֹי 12:לִ֑י 13:בֹּגְדִ֣ים 14:בָּגָ֔דוּ 15:וּבֶ֥גֶד 16:בּוֹגְדִ֖ים 17:בָּגָֽדוּ׃
+EN: From the#0 ends of the#1 earth we hear singing: “Glory to the#2 Righteous One.”   But I#0 said, “I#1 am#0 wasting#0 away#0! I#2 am#1 wasting#1 away#1! Woe is me.” The treacherous#0 betray; the#3 treacherous#1 deal in treachery.
+g 0 = From the ends
+g 1 = of the earth
+g 2 = singing
+g 3 = we hear
+g 4 = Glory
+g 5 = to the Righteous One
+g 6 = But I said
+g 11 = Woe
+g 13 = The treacherous
+g 14 = betray
+g 16 = the#3 treacherous
+g 7 8 = I#1 + wasting#0 away
+g 9 10 = I#2 + wasting#1 away
+g 12 = me
+g 15 = treachery
+g 17 = deal in
+t am#0 = copula supplied with the first cry of wasting
+t am#1 = copula supplied with the repeated cry
+t is = copula supplied in woe is me
+
+@ 24:17
+HE: פַּ֥חַד וָפַ֖חַת וָפָ֑ח עָלֶ֖יךָ יוֹשֵׁ֥ב הָאָֽרֶץ׃
+TOK: 0:פַּ֥חַד 1:וָפַ֖חַת 2:וָפָ֑ח 3:עָלֶ֖יךָ 4:יוֹשֵׁ֥ב 5:הָאָֽרֶץ׃
+EN: Terror and#0 pit and#1 snare await you, O dweller of the earth.
+g 0 = Terror
+g 1 = and#0 pit
+g 2 = and#1 snare
+g 5 = of the earth
+g 3 = you
+g 4 = dweller
+t await = finite action supplied for the Hebrew relation upon you
+t O = English vocative before dweller
+
+@ 24:18
+HE: וְֽ֠הָיָה הַנָּ֞ס מִקּ֤וֹל הַפַּ֙חַד֙ יִפֹּ֣ל אֶל־הַפַּ֔חַת וְהָֽעוֹלֶה֙ מִתּ֣וֹךְ הַפַּ֔חַת יִלָּכֵ֖ד בַּפָּ֑ח כִּֽי־אֲרֻבּ֤וֹת מִמָּרוֹם֙ נִפְתָּ֔חוּ וַֽיִּרְעֲשׁ֖וּ מ֥וֹסְדֵי אָֽרֶץ׃
+TOK: 0:וְֽ֠הָיָה 1:הַנָּ֞ס 2:מִקּ֤וֹל 3:הַפַּ֙חַד֙ 4:יִפֹּ֣ל 5:אֶל־ 6:הַפַּ֔חַת 7:וְהָֽעוֹלֶה֙ 8:מִתּ֣וֹךְ 9:הַפַּ֔חַת 10:יִלָּכֵ֖ד 11:בַּפָּ֑ח 12:כִּֽי־ 13:אֲרֻבּ֤וֹת 14:מִמָּרוֹם֙ 15:נִפְתָּ֔חוּ 16:וַֽיִּרְעֲשׁ֖וּ 17:מ֥וֹסְדֵי 18:אָֽרֶץ׃
+EN: Whoever flees the#0 sound of#0 panic will#0 fall into the#1 pit#0, and#0 whoever climbs from the#2 pit#1 will#1 be caught in the#3 snare.   For the#4 windows of#1 heaven are#0 open, and#1 the#5 foundations of#2 the#6 earth are#1 shaken.
+g 1 = Whoever flees
+g 2 = the#0 sound
+g 3 = of#0 panic
+g 4 = will#0 fall
+g 5 = into
+g 6 = the#1 pit
+g 7 = and#0 whoever climbs
+g 8 = from
+g 9 = the#2 pit
+g 10 = will#1 be caught
+g 11 = in the snare
+g 12 = For
+g 13 = the#4 windows
+g 14 = of#1 heaven
+g 15 = are#0 open
+g 16 = and#1 + are#1 shaken
+g 17 = the#5 foundations
+g 18 = of#2 the earth
+s 0 = framing expression and it will be is implicit in the warning
+
+@ 24:19
+HE: רֹ֥עָה הִֽתְרֹעֲעָ֖ה הָאָ֑רֶץ פּ֤וֹר הִֽתְפּוֹרְרָה֙ אֶ֔רֶץ מ֥וֹט הִֽתְמוֹטְטָ֖ה אָֽרֶץ׃
+TOK: 0:רֹ֥עָה 1:הִֽתְרֹעֲעָ֖ה 2:הָאָ֑רֶץ 3:פּ֤וֹר 4:הִֽתְפּוֹרְרָה֙ 5:אֶ֔רֶץ 6:מ֥וֹט 7:הִֽתְמוֹטְטָ֖ה 8:אָֽרֶץ׃
+EN: The earth#0 is#0 utterly broken apart, the#0 earth#1 is#1 split open, the#1 earth#2 is#2 shaken violently.
+g 0 1 = is#0 utterly broken apart
+g 2 = The earth
+g 3 4 = is#1 split open
+g 5 = the#0 earth
+g 6 7 = is#2 shaken violently
+g 8 = the#1 earth
+
+@ 24:20
+HE: נ֣וֹעַ תָּנ֤וּעַ אֶ֙רֶץ֙ כַּשִּׁכּ֔וֹר וְהִֽתְנוֹדְדָ֖ה כַּמְּלוּנָ֑ה וְכָבַ֤ד עָלֶ֙יהָ֙ פִּשְׁעָ֔הּ וְנָפְלָ֖ה וְלֹא־תֹסִ֥יף קֽוּם׃
+TOK: 0:נ֣וֹעַ 1:תָּנ֤וּעַ 2:אֶ֙רֶץ֙ 3:כַּשִּׁכּ֔וֹר 4:וְהִֽתְנוֹדְדָ֖ה 5:כַּמְּלוּנָ֑ה 6:וְכָבַ֤ד 7:עָלֶ֙יהָ֙ 8:פִּשְׁעָ֔הּ 9:וְנָפְלָ֖ה 10:וְלֹא־ 11:תֹסִ֥יף 12:קֽוּם׃
+EN: The earth staggers like#0 a#0 drunkard and#0 sways like#1 a#1 shack. Earth’s rebellion weighs it#0 down, and#1 it#1 falls, never to rise again.
+g 0 1 = staggers
+g 2 = The earth
+g 3 = like#0 a drunkard
+g 4 = and#0 sways
+g 5 = like#1 a shack
+g 8 = Earth’s rebellion
+g 9 = and#1 it falls
+g 10 = never
+g 11 = again
+g 12 = to rise
+g 6 = weighs + down
+g 7 = it#0
+
+@ 24:21
+HE: וְהָיָה֙ בַּיּ֣וֹם הַה֔וּא יִפְקֹ֧ד יְהוָ֛ה עַל־צְבָ֥א הַמָּר֖וֹם בַּמָּר֑וֹם וְעַל־מַלְכֵ֥י הָאֲדָמָ֖ה עַל־הָאֲדָמָֽה׃
+TOK: 0:וְהָיָה֙ 1:בַּיּ֣וֹם 2:הַה֔וּא 3:יִפְקֹ֧ד 4:יְהוָ֛ה 5:עַל־ 6:צְבָ֥א 7:הַמָּר֖וֹם 8:בַּמָּר֑וֹם 9:וְעַל־ 10:מַלְכֵ֥י 11:הָאֲדָמָ֖ה 12:עַל־ 13:הָאֲדָמָֽה׃
+EN: In that day the#0 LORD will punish the#1 host of#0 heaven above and the#2 kings of#1 the#3 earth below.
+g 1 = In + day
+g 2 = that
+g 3 = will punish
+g 4 = the#0 LORD
+g 6 = the#1 host
+g 7 = of#0 heaven
+g 8 = above
+g 9 = and
+g 10 = the#2 kings
+g 11 = of#1 the earth
+g 12 13 = below
+s 0 = introductory and it will be is implicit in the temporal expression
+s 5 = preposition introducing the target of punishment is implicit in the English verb's direct object
+
+@ 24:22
+HE: וְאֻסְּפ֨וּ אֲסֵפָ֤ה אַסִּיר֙ עַל־בּ֔וֹר וְסֻגְּר֖וּ עַל־מַסְגֵּ֑ר וּמֵרֹ֥ב יָמִ֖ים יִפָּקֵֽדוּ׃
+TOK: 0:וְאֻסְּפ֨וּ 1:אֲסֵפָ֤ה 2:אַסִּיר֙ 3:עַל־ 4:בּ֔וֹר 5:וְסֻגְּר֖וּ 6:עַל־ 7:מַסְגֵּ֑ר 8:וּמֵרֹ֥ב 9:יָמִ֖ים 10:יִפָּקֵֽדוּ׃
+EN: They#0 will#0 be#0 gathered together like prisoners in a#0 pit. They#1 will#1 be#1 confined to a#1 dungeon and punished after many days.
+g 0 = They#0 will be gathered
+g 1 = together
+g 2 = like prisoners
+g 3 = in
+g 4 = a#0 pit
+g 5 = They#1 will be confined
+g 6 = to
+g 7 = a#1 dungeon
+g 8 = and + after many
+g 9 = days
+g 10 = punished
+
+@ 24:23
+HE: וְחָֽפְרָה֙ הַלְּבָנָ֔ה וּבוֹשָׁ֖ה הַֽחַמָּ֑ה כִּֽי־מָלַ֞ךְ יְהוָ֣ה צְבָא֗וֹת בְּהַ֤ר צִיּוֹן֙ וּבִיר֣וּשָׁלִַ֔ם וְנֶ֥גֶד זְקֵנָ֖יו כָּבֽוֹד׃
+TOK: 0:וְחָֽפְרָה֙ 1:הַלְּבָנָ֔ה 2:וּבוֹשָׁ֖ה 3:הַֽחַמָּ֑ה 4:כִּֽי־ 5:מָלַ֞ךְ 6:יְהוָ֣ה 7:צְבָא֗וֹת 8:בְּהַ֤ר 9:צִיּוֹן֙ 10:וּבִיר֣וּשָׁלִַ֔ם 11:וְנֶ֥גֶד 12:זְקֵנָ֖יו 13:כָּבֽוֹד׃
+EN: The moon will#0 be#0 confounded and#0 the#0 sun will#1 be#1 ashamed; for the#1 LORD of Hosts will#2 reign on Mount Zion and#1 in Jerusalem, and#2 before His elders with great glory.
+g 0 = will#0 be confounded
+g 1 = The moon
+g 2 = and#0 + will#1 be ashamed
+g 3 = the#0 sun
+g 4 = for
+g 5 = will#2 reign
+g 6 = the#1 LORD
+g 7 = of Hosts
+g 8 = on Mount
+g 9 = Zion
+g 10 = and#1 in Jerusalem
+g 11 = and#2 before
+g 12 = His elders
+g 13 = with + glory
+t great = English degree supplied with the glory noun
