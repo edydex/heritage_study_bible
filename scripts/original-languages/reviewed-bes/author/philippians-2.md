@@ -1,0 +1,3 @@
+# Philippians 2 BES first review
+
+All 30 displayed verses were reviewed. The first six Spanish words in 2:8 translate the final five Greek words in installed 2:7. Their actual source reference and token positions are retained. In 2:6 the Spanish describes grasping equality and using it to one's own advantage. The single Greek judgment and grasping expression jointly anchors those Spanish phrases. The Spanish third-person possessive at 2:13 is implied by the context. In 2:22 “Timoteo” names the Greek pronoun's antecedent. In 2:30 the Spanish gives the lacking part of the service as what the Philippians could not do personally.

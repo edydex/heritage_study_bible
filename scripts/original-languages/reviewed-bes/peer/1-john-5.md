@@ -1,0 +1,3 @@
+# 1 John 5 · independent BES review
+
+Checked all 21 verses against the installed Spanish and Greek. Verified the distinct readings in 5:1–2, 5:7–8, 5:18 and 5:21 against Scrivener. BES follows the shorter testimony at 5:7–8 and the nonreflexive object at 5:18. The Greek adjective at 5:3 accounts for the whole Spanish phrase `una carga pesada`. The four instances of `lleva a` at 5:16–17 express the directional preposition, so both words link to the corresponding `πρός`. `Dios` in 5:16 still identifies the giving subject explicitly without a Greek name in the clause. The peer syntax check passed for all 21 verses.

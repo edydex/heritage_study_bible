@@ -105,3 +105,54 @@ test('Spanish headings and source gaps stay distinct from the Scripture text', a
   await expect(verse(page, 'BES', 4).getByText('Coro', { exact: true })).toHaveAttribute('data-selection-ignore')
   await expect(verse(page, 'BES', 4)).toContainText('Nos alegraremos')
 })
+
+test('each occurrence of fue padre de points to its own Greek verb', async ({ page }) => {
+  await page.goto('/#/matthew/1/2?t=BES,ORIGINAL')
+  const spanish = verse(page, 'BES', 2)
+  const fathers = spanish.locator('[data-word-paired="true"]').filter({ hasText: /^padre$/ })
+  const verbs = verse(page, 'ORIGINAL', 2).locator('[data-word-paired="true"]').filter({ hasText: /ἐγ[έέ]ννησεν/ })
+  await expect(fathers).toHaveCount(3)
+  await expect(verbs).toHaveCount(3)
+  for (const i of [1, 0, 2]) {
+    await fathers.nth(i).click()
+    await expect(verbs.nth(i)).toHaveAttribute('aria-pressed', 'true')
+    await expect(verse(page, 'ORIGINAL', 2).locator('[aria-pressed="true"]')).toHaveCount(1)
+    await expect(spanish.locator('[aria-pressed="true"]')).toHaveText(['fue', 'padre', 'de'])
+  }
+  await expect(verse(page, 'BES', 7).locator('[data-word-link]').filter({ hasText: /^Asa$/ })).toHaveAttribute('data-word-paired', 'false')
+})
+
+test('Spanish 2 Corinthians 13:13–14 points to Greek 13:12–13', async ({ page }) => {
+  await page.goto('/#/2-corinthians/13/13?t=BES,ORIGINAL')
+  for (const [number, name, greek] of [[13, 'santos', /ἅγιοι/], [14, 'gracia', /χ[άά]ρις/]]) {
+    const word = verse(page, 'BES', number).locator('[data-word-paired="true"]').filter({ hasText: name })
+    await word.click()
+    await expect(verse(page, 'ORIGINAL', number - 1).locator('.bible-word-link-active')).toHaveText(greek)
+    await expect(page.getByRole('button', { name: 'Show Original 13:' + (number - 1) })).toBeVisible()
+  }
+  const extra = verse(page, 'BES', 14).locator('[data-word-link]').filter({ hasText: 'Amén' })
+  await expect(extra).toHaveAttribute('data-word-paired', 'false')
+  await expect(verse(page, 'BES', 14).locator('[data-textual-addition="start"]')).toHaveAttribute('lang', 'es')
+})
+
+test('the duplicated source phrase receives only one set of Greek anchors', async ({ page }) => {
+  await page.goto('/#/1-thessalonians/1/8?t=BES,ORIGINAL')
+  const copies = verse(page, 'BES', 8).locator('[data-word-link]').filter({ hasText: /^conocer$/ })
+  await expect(copies).toHaveCount(2)
+  await expect(copies.first()).toHaveAttribute('data-word-paired', 'true')
+  await expect(copies.last()).toHaveAttribute('data-word-paired', 'false')
+  await copies.last().click()
+  await expect(page.getByRole('region', { name: 'Selected word match' })).toContainText('duplicates')
+  await expect(verse(page, 'ORIGINAL', 8).locator('.bible-word-link-active')).toHaveCount(0)
+})
+
+test('switching Greek editions removes BES links until Nestle 1904 is restored', async ({ page }) => {
+  await page.goto('/#/john/3/16?t=BES,ORIGINAL')
+  const loved = verse(page, 'BES', 16).locator('[data-word-link]').filter({ hasText: /^amó$/ })
+  await expect(loved).toHaveAttribute('data-word-paired', 'true')
+  await page.locator('label').filter({ hasText: /Textus Receptus/, has: page.locator('input[type=radio]') }).first().click()
+  await expect(page.locator('[data-word-links-unavailable]')).toContainText('Textus Receptus')
+  await expect(loved).toHaveAttribute('data-word-paired', 'false')
+  await page.locator('label').filter({ hasText: /Nestle 1904/, has: page.locator('input[type=radio]') }).first().click()
+  await expect(loved).toHaveAttribute('data-word-paired', 'true')
+})
