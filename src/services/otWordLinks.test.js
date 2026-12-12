@@ -112,6 +112,12 @@ describe('compact Old Testament link files', () => {
     expect(expandCompactWordLinks(nt).verses['1:1'].groups[0]).toEqual(group)
   })
 
+  it('anchor the ranges of a shifted verse in the source verse it names', () => {
+    // UKRK Jonah 2:1 is the Hebrew display's 1:17.
+    const data = { verses: { '2:1': { sourceReference: { chapter: 1, verse: 17 }, sourceText: 'אב גד', targetText: 'x', groups: [{ source: [3, 5], target: [0, 1] }] } } }
+    expect(expandCompactWordLinks(data).verses['2:1'].groups[0].sourceAnchors).toEqual([{ chapter: 1, verse: 17, startOffset: 3, endOffset: 5, text: 'גד' }])
+  })
+
   it('cover a folded word with the phrase that carries it (Ezekiel 4:3, the saved draft)', () => {
     // In the publisher table בֵּינְךָ … וּבֵין are one row, "between yourself".
     const { result, sourceBook } = chapter('Ezekiel', 4, expandCompactWordLinks(draftEzekiel()))
@@ -138,6 +144,15 @@ describe('loading Old Testament link files', () => {
     await expect(loadHebrewWordLinks('Daniel')).rejects.toThrow('Word mapping source does not match.')
     await expect(loadHebrewWordLinks('Ezekiel', 'KJV')).rejects.toThrow()
     await expect(loadHebrewWordLinks('John')).rejects.toThrow()
+  })
+
+  it('reports a translation book without a file as not installed', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => ({ ok: false, status: 404 })))
+    await expect(loadHebrewWordLinks('Obadiah', 'SYNO-W')).rejects.toMatchObject({ notInstalled: true })
+    await expect(loadHebrewWordLinks('Obadiah', 'SYNO-W')).rejects.toMatchObject({ notInstalled: true })
+    expect(fetch).toHaveBeenCalledTimes(1)
+    vi.stubGlobal('fetch', vi.fn(async () => ({ ok: false, status: 500 })))
+    await expect(loadHebrewWordLinks('Obadiah', 'UKRK')).rejects.not.toHaveProperty('notInstalled')
   })
 
   it('serves the registered pilot chapter Jonah 1 as reviewed, every group explicit-assistant-verse-review', async () => {
