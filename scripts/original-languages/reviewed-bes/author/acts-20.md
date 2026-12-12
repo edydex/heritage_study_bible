@@ -1,0 +1,3 @@
+# Acts 20 · BES first pass
+
+I reviewed all 38 verse rows against installed N1904 and BES, with Scrivener comparison at the exact discrepancies. BES follows Scrivener on the early «hasta Asia» in 20:4, the named disciples in 20:7, the third-person subject of being gathered in 20:8, the Trogilio stop in 20:15, many tears in 20:19, joy in 20:24, and God after kingdom in 20:25. The two names N1904 and Scrivener use in 20:32 are handled as a substitution, while the Scrivener address is additive. In 20:21 Spanish fuses Jesus and the Scrivener addition Christ into one word. The word stays linked to the actual N1904 Jesus anchor, with the additional constituent recorded here. No verses or phrases moved between references.

@@ -447,3 +447,79 @@ test('Acts 9:29 links the Lord to 9:28 without giving Jesús the same anchor', a
   await es.locator('[data-word-paired="true"]').filter({ hasText: 'Señor' }).click()
   await expect(verse(page, 'ORIGINAL', 28).locator('.bible-word-link-active')).toHaveText(/Κυρ[ίί]ου/)
 })
+
+test('Luke 19:2 distinguishes the name of Zacchaeus from his occupation', async ({ page }) => {
+  await page.goto('/#/luke/19/2?t=BES,ORIGINAL')
+  const es = verse(page, 'BES', 2)
+  const selected = verse(page, 'ORIGINAL', 2).locator('.bible-word-link-active')
+  await es.locator('[data-word-paired="true"]').filter({ hasText: /^Zaqueo$/ }).click()
+  await expect(selected).toHaveText(/Ζακχαῖος/)
+  await es.locator('[data-word-paired="true"]').filter({ hasText: /cobradores/ }).click()
+  await expect(selected).toHaveText(/ἀρχιτελ[ώώ]νης/)
+})
+
+test('Acts 15:18 uses both Greek verses at the quote boundary', async ({ page }) => {
+  await page.goto('/#/acts/15/18?t=BES,ORIGINAL')
+  const spanish = verse(page, 'BES', 18)
+  for (const [word, row, source] of [['Señor', 17, /Κ[ύύ]ριος/], ['conocer', 18, /γνωστ/]]) {
+    await spanish.locator('[data-word-paired="true"]').filter({ hasText: word }).click()
+    await expect(verse(page, 'ORIGINAL', row).locator('.bible-word-link-active')).toHaveText(source)
+  }
+})
+
+test('Acts 19:41 retains the dismissal at the end of Greek verse 40', async ({ page }) => {
+  await page.goto('/#/acts/19/41?t=BES,ORIGINAL')
+  const spanish = verse(page, 'BES', 41)
+  await expect(spanish.locator('[data-textual-addition]')).toHaveCount(0)
+  await spanish.locator('[data-word-paired="true"]').filter({ hasText: 'despidió' }).click()
+  await expect(verse(page, 'ORIGINAL', 40).locator('.bible-word-link-active')).toHaveText(/ἀπ[έέ]λυσεν/)
+})
+
+test('Acts 20:4 keeps the additional Asia separate from the region of origin', async ({ page }) => {
+  await page.goto('/#/acts/20/4?t=BES,ORIGINAL')
+  const asia = verse(page, 'BES', 4).locator('[data-word-link]').filter({ hasText: /^Asia$/ })
+  await expect(asia).toHaveCount(2)
+  await expect(asia.first()).toHaveAttribute('data-word-paired', 'false')
+  await asia.last().click()
+  await expect(verse(page, 'ORIGINAL', 4).locator('.bible-word-link-active')).toHaveText(/Ἀσιανο/)
+})
+
+test('Luke 24:46 distinguishes the transferred introduction from the two Así forms', async ({ page }) => {
+  await page.goto('/#/luke/24/46?t=BES,ORIGINAL')
+  const es = verse(page, 'BES', 46)
+  await es.locator('[data-word-paired="true"]').filter({ hasText: 'dijo' }).click()
+  await expect(verse(page, 'ORIGINAL', 45).locator('.bible-word-link-active')).toHaveText(/εἶπεν/)
+  const repeated = es.locator('[data-word-link]').filter({ hasText: /^así$/i })
+  await expect(repeated).toHaveCount(2)
+  await expect(repeated.last()).toHaveAttribute('data-word-paired', 'false')
+  await repeated.first().click()
+  await expect(verse(page, 'ORIGINAL', 46).locator('.bible-word-link-active')).toHaveText(/οὕτως/)
+})
+
+test.describe('Spanish touch study', () => {
+  test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 844 } })
+  test('hold libró on a phone, inspect its Greek form, then return to the Spanish selection', async ({ page }) => {
+    await page.goto('/#/colossians/1/13?t=BES,ORIGINAL')
+    const word = verse(page, 'BES', 13).locator('[data-word-paired="true"]').filter({ hasText: /^libró$/ })
+    await word.tap()
+    await expect(verse(page, 'ORIGINAL', 13).locator('.bible-word-link-active')).toHaveText(/ρ[ύύ]σατο/)
+    await word.scrollIntoViewIfNeeded()
+    const rect = await word.boundingBox()
+    const touch = await page.context().newCDPSession(page)
+    const dialog = page.getByRole('dialog', { name: /Word study/ })
+    try {
+      await touch.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [
+        { x: rect.x + rect.width / 2, y: rect.y + rect.height / 2, id: 1 },
+      ] })
+      await expect(dialog).toBeVisible()
+    } finally {
+      await touch.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+      await touch.detach()
+    }
+    await expect(dialog).toContainText('Aorist')
+    await expect(dialog.getByLabel('Verse wording')).toHaveValue('BES')
+    await dialog.getByRole('button', { name: 'Close word study' }).tap()
+    await expect(dialog).toHaveCount(0)
+    await expect(word).toHaveAttribute('aria-pressed', 'true')
+  })
+})

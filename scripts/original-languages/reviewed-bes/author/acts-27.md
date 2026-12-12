@@ -1,0 +1,3 @@
+# Acts 27 · BES first pass
+
+I checked all 44 rows against installed N1904 and investigated wording differences in installed Scrivener. The Euroclidón name in 27:14 follows Scrivener's Euroklydon spelling instead of N1904 Eurakylon. BES 27:19 preserves N1904's third person on «arrojaron» but applies a first-person possessive to the own-hand expression, corresponding to the first-person form of the action in Scrivener. I marked the difference precisely on «nuestras». BES 27:41 has the actual Scrivener addition «de las olas» after «fuerza». I kept several nautical recasts distinct from textual additions, including making the Syrtis sandbank explicit in 27:17. No cross-verse or cross-chapter transfers.

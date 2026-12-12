@@ -1,0 +1,3 @@
+# Independent second pass · Luke 24
+
+Checked all 53 rows and the literal Nestle anchors of the installed bracketed passages in 24:12, 36, 40, 51 and 52. Kept a casa as one idiomatic expression and distinguished the Scrivener linens participle. In 24:13 the metric figure converts the distance, with a gap on each side for the lexical unit and number. Verified the other women, the change of verb and person in 24:17, today, Jesus by name, the honeycomb, the conjunction for forgiveness, Jerusalem, praising and Amen. The reporting verb and its recipient at physical 24:45 are linked to BES 24:46. Scrivener numbers them in 24:46 and adds the distinct necessity formula. No cross-chapter transfer.

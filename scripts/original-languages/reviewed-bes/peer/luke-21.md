@@ -1,0 +1,3 @@
+# Independent second pass · Luke 21
+
+Compared all 38 BES rows with the installed Nestle text. In 21:15 the combined Greek negative and all carry the Spanish negative subject ninguno. The reordered actions share the same roots in the two Greek editions. BES 21:19 has the future against Scrivener’s imperative. The trap reference belongs to physical 21:35, with its own anchors. In 21:36 the connective has an inferential Spanish counterpart in Scrivener and the reckoning of worthiness is lexically distinct from being strong or able enough in Nestle. Verified the contrast without forcing the translated predicate to the similar neighboring escape verb. No moves.

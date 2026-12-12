@@ -1,0 +1,3 @@
+# Acts 21 · BES first pass
+
+I read all 40 verse rows against exact installed N1904 and BES and compared suspected witness wording with Scrivener. BES does not print the longer Scrivener clauses at 21:8, 21:22 and 21:25. It also retains the N1904 God wording at 21:20. I treated names substituting for pronouns in 21:12, 21:33 and 21:40 as substitutions and distinguished ordinary expansions such as the unit's Roman identification at 21:31. In 21:5–6, the prayer and leave-taking each remain in the corresponding physical verse. The introduction at 21:40 stays physically at 21:40. No cross-verse or chapter transfers.

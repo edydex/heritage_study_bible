@@ -1,0 +1,3 @@
+# Independent second pass · Acts 26
+
+Compared the 32 BES and N1904 rows. Kept the semantic passive-agent recast in 26:2 apart from the accusation directed at Paul. «Conoces muy bien» in 26:3 renders the expert-knowledge phrase, with the addressee of the later plea supplied in ordinary Spanish. The preposition in BES 26:20 expresses the extent of the Judean region, already present in Greek. Verified the N1904 names in 26:15 and 25, the omission of the explicit object shared with Scrivener at 26:16, the now and two speech labels in 26:17, 28 and 29, and the shorter opening of 26:30. No movement between rows.

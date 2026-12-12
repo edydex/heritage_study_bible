@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
-import { expect, it } from 'vitest'
+import { expect, it, vi } from 'vitest'
 import { chapterWordAnchors, occurrenceWordAnchors } from './parallelWordAnchors'
-import { hasSpanishWordLinks } from '../data/originalLanguages'
+import { hasSpanishWordLinks, loadGreekWordLinks } from '../data/originalLanguages'
 import { textualAdditionRanges } from '../data/textualAdditions'
 import greek from '../../public/data/original-languages/greek-nt-n1904.json'
 import index from '../../public/data/original-languages/bes-word-links/index.json'
@@ -39,6 +39,23 @@ it('validates every released Spanish chapter against the installed Greek and Spa
     }
   }
   expect(total).toBe(index.reviewedVerseCount)
+})
+
+it('rejects a Spanish book containing a pending chapter or an incomplete verse, then permits a clean retry', async () => {
+  const book = data('philemon.json')
+  const response = values => ({ ok: true, json: async () => values })
+  const request = vi.fn()
+    .mockResolvedValueOnce(response({ ...book, verses: { '2:1': book.verses['1:1'] } }))
+    .mockResolvedValueOnce(response({ ...book, verses: { '1:1': { ...book.verses['1:1'], review: {} } } }))
+    .mockResolvedValueOnce(response(book))
+  vi.stubGlobal('fetch', request)
+  try {
+    await expect(loadGreekWordLinks('Philemon', 'BES')).rejects.toThrow('reviewed chapters')
+    await expect(loadGreekWordLinks('Philemon', 'BES')).rejects.toThrow('reviewed chapters')
+    await expect(loadGreekWordLinks('Philemon', 'BES')).resolves.toBe(book)
+  } finally {
+    vi.unstubAllGlobals()
+  }
 })
 
 it('finds the BES greeting at 3 John 1:14 from the N1904 occurrence in verse 15', () => {
