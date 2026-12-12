@@ -1,0 +1,11 @@
+# 1 Kings 7 author review
+
+Author Codex genesis_review_41_48.
+
+Read all 51 installed Hebrew and Russian rows. The physical Hebrew rows are 1Kgs.7.1–51. The canonical and native Russian texts coincide at every verse, and both installed maps give the same coordinates. Swete places the opening palace material after the temple furnishings and uses different verse numbers.
+
+- At 7:2 Russian has four rows of cedar pillars as in Hebrew. Swete 7:39 has three. At 7:5 Russian retains doorposts, the Hebrew reading where Swete 7:42 names openings. At 7:15 Russian applies the line to both pillars, explicitly names the second, and lacks the Greek thickness and hollowness. At 7:17 both counts of seven remain anchored to their Hebrew counterparts. [Swete 1 Kings 7](https://biblehub.com/sepd/1_kings/7.htm)
+- At 7:18 Russian retains the Hebrew opening about making the pillars and specifies pomegranates in the rows, as Swete also does. Russian places the capitals on the pillars. That agrees with the registered alternative attributed to ancient Greek and some Hebrew manuscripts, although the online Swete row lacks the capital clause. At 7:20 written שבכה keeps the read הַשְּׂבָכָ֑ה. At 7:23 the diameter is ten cubits in the installed Russian and Hebrew. The separate circumference is ten in Russian, thirty in Hebrew, and thirty-three in online Swete 7:10. The two numbers are documented at their own word positions. Written וקוה retains the read וְקָו֙ for the line. [Swete 1 Kings 7](https://biblehub.com/sepd/1_kings/7.htm) · [NET 1 Kings 7:18](https://classic.net.bible.org/verse.php?book=1Ki&chapter=7&verse=18)
+- At 7:25 each of the four groups of oxen has its own direction. At 7:33 the axle, rim, spoke, and hub descriptions each retain separate anchors. At 7:36 the written ומסגרתיה remains anchored with read מִסְגְּרֹתֶ֔יהָ. At 7:40 Russian retains the Hebrew basins, while the registry attests pots for Qumran and Greek. At 7:45 the qere demonstrative הָאֵ֔לֶּה at written האהל is implicit in Russian, which supplies a separate demonstrative at 7:47. [NET 1 Kings 7](https://classic.net.bible.org/passage.php?passage=1Ki+7) · [Swete 1 Kings 7](https://biblehub.com/sepd/1_kings/7.htm)
+
+The compiler checks all 51 verses. Independent semantic review is pending.
