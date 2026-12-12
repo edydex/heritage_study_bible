@@ -1,0 +1,5 @@
+### Genesis 2 LSV independent semantic review
+
+I independently checked all 25 verse pairs and preserved their exact source references and groups. At 2:2 the LSV prints seventh in both instances, matching the installed Hebrew. Swete’s first ordinal is sixth outside the restoration brackets and its second is seventh. CACCHT’s Samaritan transcription likewise has first ביום הששי and then ביום השביעי. ETCBC 4Q10 fragment f4 line 2 has the ordinals only in restored brackets. At 2:5 the two no … yet phrases have separate source occurrences. At 2:19 I verified the two dative pronouns and that English explicitly supplies them after brings. [Pinned Swete Genesis](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg001/tlg0527.tlg001.1st1K-grc1.xml) · [CACCHT Samaritan Pentateuch](https://github.com/DT-UCPH/sp/tree/master/tf/7.5.0) · [ETCBC Dead Sea Scrolls](https://github.com/ETCBC/dss/tree/master/tf/2.0.5).
+
+Strict compilation and installed-source checks passed 25/25 verses and 311 link groups.
