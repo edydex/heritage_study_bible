@@ -23,9 +23,10 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | Esther | 167 | 167 | 167 | 2,816 | 115 | 167 |
 | Job | 1,070 | 1,070 | 1,070 | 7,885 | 283 | 917 |
 | Psalms | 2,461 | 2,461 | 2,461 | 18,806 | 542 | 1,352 |
+| Proverbs | 915 | 915 | 915 | 6,650 | 112 | 758 |
 | Installed OT total | 23,145 | | | | | |
 
-Genesis through Psalms have complete registered drafts and independent review receipts for every chapter. The nineteen books cover 16,401 installed body verses and 63 detached native Psalm titles. Proverbs drafting and review are in progress.
+20 Old Testament books have registered drafts and independent review receipts for every chapter. They cover 17,316 installed body verses and 63 detached native Psalm titles. Drafting and review continue for the remaining books.
 
 Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
 
@@ -78,6 +79,8 @@ Two Esther builds produced identical files and preserved the preceding sixteen b
 Two Job builds produced identical files and preserved the preceding seventeen books. SHA-256 `5116c6ee6abf060767b4f716c34c3b86c4941cd37b8d93b844e1c31ab7e92d9d` identifies the Job resource. A separate offset check covered 1070 verses, 8343 Hebrew offsets, 13494 Russian tokens. Both Russian reference maps and physical Hebrew ownership were checked. The supplied wording matches its installed rows. The [Job witness notes](job-variants.md) record the native Russian boundaries, the four repeated canonical rows and Greek-supported differences.
 
 Two Psalms builds produced identical files and preserved the preceding eighteen books. SHA-256 `973b91050308fd5808a618f7e9c96762427acaaeb69e6a8469bb8c9145f2dc1c` identifies the Psalms resource. A separate offset check covered 2461 body verses, 63 detached titles, 19588 Hebrew offsets, 30367 Russian tokens and 54 movement records. Both Russian reference maps and physical Hebrew ownership were checked. The supplied wording matches its installed rows. The [Psalms witness notes](psalms-variants.md) record the native titles, repeated canonical wording and Greek-supported differences.
+
+Two Proverbs builds produced identical files and preserved the preceding 19 books. SHA-256 `c4b5cbde9e48890d82f509ebc25f37fc912ece71746b1b263221c4de75066239` identifies the Proverbs resource. A separate offset check covered 915 verses, 6915 Hebrew offsets, 10670 Russian tokens and 7 movement records. Both Russian reference maps and physical source ownership were verified. The canonical joins and Greek-only rows in Proverbs 4 and 13 passed their individual ownership checks. The [Proverbs witness notes](proverbs-variants.md) give the exact references.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 
