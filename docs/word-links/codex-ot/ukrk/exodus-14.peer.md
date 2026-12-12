@@ -1,0 +1,3 @@
+### Exodus 14 independent semantic review
+
+Compared all 31 installed pairs. Ukrainian 14:10 incorporates the three physical Hebrew words opening 14:11. Verified the introduction only appears once across the two rows and that the speech starts from the correct next token. In 14:14 kept the shift from you to us explicit and recorded the contextual stillness-to-calm rendering. Pinned Swete 14:20 has the first night passing, absent from Ukrainian, which instead keeps illumination. In 14:25 Ukrainian has the wheel removal, where pinned Swete and the Dublin Samaritan have binding. Both remain source-text. Confirmed that the final H14:28 survivors clause has no displaced wording. Strict compile and exact-source check passed all 31 verses.

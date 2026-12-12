@@ -1,0 +1,3 @@
+### Exodus 19 independent semantic review
+
+Compared all 25 pairs and independently verified that Ukrainian 19:3 receives the Israel-encamped clause from physical 19:2. The preceding departure, arrival and wilderness clauses remain in Ukrainian 19:2. The source links therefore use each physical anchor once. The Ukrainian lacks Moses' ascent and the call's origin in 19:3, and the cloud clause in 19:16. Pinned Swete expressly has the ascent and cloud, with heaven as the call's origin. Kept the chosen-nation wording distinct from the Hebrew holy nation in 19:6. Strict compile and exact-source check passed all 25 verses.

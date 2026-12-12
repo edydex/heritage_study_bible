@@ -1,0 +1,7 @@
+# UKRK-R Exodus 34 · first-author review
+
+I checked all 35 Ukrainian verses against matching physical Exod.34.1–35 refs. Strict compile and installed-source validation passed with 492 groups, 40 Hebrew-gap words and 39 Ukrainian-gap words. Awaiting independent review.
+
+- At 34:11 Ukrainian has all six names in the native order. Pinned Swete has καὶ Γεργεσαῖον, and CACCHT Samaritan 7.5.0 gives והגרגשי. In ETCBC DSS 2.0.5 4Q22 fragment 40 line 29 physically preserves the beginning והגרג before the bracketed completion. Ukrainian omits the additional name and the registered choice remains source-text. At 34:13 Ukrainian's sacred grove corresponds to Swete ἄλση. The native Asherah item and the Ukrainian grove phrase are separately accounted for.
+- At 34:6 the two divine names in the proclamation have distinct anchors. In 34:7 the two expressions of wrongdoing and the succession of children and grandchildren remain on their own occurrences. At 34:19 Ukrainian omits the first explicit opening-of-the-womb restriction and still gives firstborn in the second expression. In 34:21 the Ukrainian gives one stopping verb and the native repetition remains unlinked.
+- At 34:22 Ukrainian explicitly frames firstfruits as an additional feast. At 34:24 actual encroaching and native coveting stay separate. In 34:25 offering blood and slaughtering are distinct. In 34:29–35 each radiance, repeated face, coming and going, and veil expression retains its own source anchor.
