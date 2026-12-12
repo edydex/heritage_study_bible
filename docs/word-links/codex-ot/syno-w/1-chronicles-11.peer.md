@@ -1,0 +1,12 @@
+# 1 Chronicles 11 peer review
+
+Independent reviewer Codex genesis_review_30_34.
+
+Reviewed resource SHA-256 `f4885d28948250a0f36216dfaad47413858fc6faca4e71821c6eb246f6771cca`.
+
+Read all 47 installed Hebrew and Russian pairs first and then checked each alignment. Canonical and native Russian wording and both maps are identical, with matching physical Hebrew sources throughout. All 47 verses passed the compiler.
+
+- At 11:1–10 the assembly, covenant, anointing, taking of the stronghold and appointment each retain their own anchors. The two reports of being first remain distinct in 11:6, and the two stages of building in 11:8 have separate links.
+- At 11:11 the Russian thirty agrees with the written Hebrew and with the three Swete witnesses checked there. The read form and the Greek reading of three reported in the registry are different. The Russian personal name is accounted for separately, and the two parts of the number three hundred remain anchored. At 11:13–14 the barley plot, its defense and the final deliverance are distinct. At 11:15 Russian ascends where Hebrew and Greek descend. At 11:17 the desire verb retains its written/read anchor. At 11:18–19 the two references to life at risk and the refusal and pouring out of the water remain separate. [Swete 11:11](https://openlxx.org/review/1-chronicles/11/11/) · [Swete 11:15](https://openlxx.org/review/1-chronicles/11/15/)
+- At 11:20 the written negative spelling and the read possessive are accounted for at the same source position. At 11:21 the Russian superlative leaves the explicit comparison with two implicit, while Swete states it. At 11:22 Russian adds “sons” before Ariel, reported for Lucianic Greek. Rahlfs–Hanhart prints the pair without the kinship noun. The details of Benaiah’s two separate encounters in 11:22–23 retain distinct objects, and the comparative in 11:25 now combines the Hebrew predicate and its marker. [Swete 11:21](https://openlxx.org/review/1-chronicles/11/21/) · [Rahlfs–Hanhart 11:20–25](https://www.die-bibel.de/en/bible/LXX/1CH.11)
+- At 11:26–47 the repeated kinship labels and demonyms retain local anchors. At 11:34 Hebrew and Russian have the sons of Hashem, and Alexandrinus likewise has a plural sons formula. The Swete base text gives a single garbled name. The Jeiel reading at 11:44 remains linked to its physical written token. [Swete 11:34](https://openlxx.org/review/1-chronicles/11/34/)

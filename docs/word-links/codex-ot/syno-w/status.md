@@ -16,9 +16,10 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | 2 Samuel | 695 | 695 | 695 | 9,878 | 638 | 918 |
 | 1 Kings | 816 | 816 | 816 | 11,946 | 729 | 755 |
 | 2 Kings | 719 | 719 | 719 | 11,210 | 570 | 396 |
+| 1 Chronicles | 942 | 942 | 942 | 9,791 | 351 | 518 |
 | Installed OT total | 23,145 | | | | | |
 
-Genesis through 2 Kings have complete registered drafts and independent review receipts for every chapter. The twelve books cover 10,253 installed body verses. 1 Chronicles drafting and review are in progress.
+Genesis through 1 Chronicles have complete registered drafts and independent review receipts for every chapter. The thirteen books cover 11,195 installed body verses. 2 Chronicles drafting and review are in progress.
 
 Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
 
@@ -57,6 +58,8 @@ Two 2 Samuel builds produced identical files and preserved the preceding nine bo
 Two 1 Kings builds produced identical files and preserved the preceding ten books. SHA-256 `34a09028b0de590813ea26f12e07208f0ae2809a23c7f983bd3a614cc512eaa9` identifies the 1 Kings resource. A separate offset check covered 816 verses, 13140 Hebrew offsets, 18121 Russian tokens. Native Russian coordinates and wording match the native projections, including the repeat from 18:34 at 18:33. The [1 Kings witness notes](1-kings-variants.md) document the physical Hebrew numbering, cross-verse links and manuscript evidence.
 
 Two 2 Kings builds produced identical files and preserved the preceding eleven books. SHA-256 `07cc420405cfa5bf8a813ffc0ce65c50e4692d562b8859a77bf4ce881b1369cc` identifies the 2 Kings resource. A separate offset check covered 719 verses, 12281 Hebrew offsets, 16819 Russian tokens. Native Russian coordinates and wording match throughout. The [2 Kings witness notes](2-kings-variants.md) document the physical Hebrew numbering and manuscript evidence.
+
+Two 1 Chronicles builds produced identical files and preserved the preceding twelve books. SHA-256 `178c162538ca2c3d320cde5151a2a8f45315ac07519680f51cdf41b8f367d97a` identifies the 1 Chronicles resource. A separate offset check covered 942 verses, 10747 Hebrew offsets, 14362 Russian tokens. Native Russian coordinates and wording match throughout. The [1 Chronicles witness notes](1-chronicles-variants.md) document the physical Hebrew coordinates and manuscript evidence.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 

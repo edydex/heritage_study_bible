@@ -1,0 +1,7 @@
+# 1 Chronicles 18 first semantic pass
+
+Read all 17 installed Hebrew and Russian rows. Both installed maps and the physical Hebrew references are the identity. At 18:1 the towns dependent on Gath render the Hebrew daughters idiom. At 18:3 Russian treats the directional place name Hamath as a location. At 18:4 the Russian gives the first two quantities as one thousand chariots and seven thousand riders with Chronicles Hebrew. Rahlfs–Hanhart has seven thousand horses. The verb for disabling the chariot force and the final implicit Russian chariot noun have separate accounting.
+
+At 18:6 Russian includes an explicit garrison, present in Rahlfs–Hanhart and in the Hebrew parallel of 2 Samuel 8:6. The Chronicles Hebrew has no express object after set, so the registered decision is follow-G with a separate target span. At 18:7 Russian and Hebrew describe shields, while Rahlfs–Hanhart has collars. At 18:8 Russian keeps Kun as a place name, in contrast with Greek chosen cities. At 18:10 the seeking-of-peace idiom stays anchored to the physical qere token and the words for peace. The material of each offering and the successive source peoples stay distinct. At 18:17 the first-ranking sons beside the king have anchors from Chronicles, while the Samuel parallel gives a different title. [Rahlfs–Hanhart, 1 Chronicles 18](https://www.die-bibel.de/en/bible/LXX/1CH.18)
+
+All rows passed exact token accounting and physical Hebrew ownership checks. Independent review is pending.
