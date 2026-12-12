@@ -1,0 +1,9 @@
+# Judges 3 first semantic pass
+
+Read all 31 installed Hebrew and Russian rows. The Russian native and canonical coordinates agree, with physical Hebrew verses Judg.3.1–31.
+
+At 3:5 the Russian list includes the Girgashites, absent from the installed Hebrew and both major Greek forms at this verse. At 3:7 the Hebrew Asherahs and the Russian Astartes are recorded at their own exact coordinates. The Greek versions have groves here, and the Hebrew name rendered «Астартам» in 2:13 differs from the one here. At 3:8 the compound Aram-naharaim renders as Mesopotamia. At 3:10 Russian keeps that full geographical designation with Greek B, where the installed Hebrew says Aram. At 3:11 Russian and Hebrew give forty years, the duration also in Greek B. [NETS Judges A and B](https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/07-judges-nets.pdf)
+
+At 3:15 the Hebrew describes Ehud’s restricted right hand, expressed as «левша» in Russian. The nearby patronymic «Иеминиева» belongs to the separate Benjaminite designation. At 3:16 Russian «остриями» renders the Hebrew idiom of two mouths. At 3:22 Russian retains a final clause corresponding to the rare Hebrew form הַפַּרְשְׁדֹֽנָה׃. It interprets the sword as subject and the phrase as a destination. The pinned Greek omission concerns the final Hebrew clause. At 3:24 the Hebrew idiom of covering the feet is expressed in Russian by «для нужды». Both Greek texts include the explicit lack of attention at 3:26 and the sentence about Ehud judging until his death at 3:30, while Greek B explicitly names the land of Israel at 3:27. [NETS Judges A and B](https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/07-judges-nets.pdf)
+
+All 31 verses passed complete accounting and source ownership checks. Independent semantic review is pending.

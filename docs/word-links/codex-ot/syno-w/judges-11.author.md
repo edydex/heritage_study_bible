@@ -1,0 +1,9 @@
+# Judges 11 first semantic pass
+
+Author: Codex genesis_review_30_34.
+
+Read all 40 installed Hebrew and Synodal pairs. The canonical and native Synodal text and coordinates agree throughout. In the negotiations, separate the demand to return the land from the Greek-supported promise to withdraw at 11:13, and the Greek-supported return of the messengers from Jephthah's second dispatch at 11:14. The progression through Edom, Moab and Ammon and the repeated boundary landmarks keep their individual links. At 11:20 the Russian states refusal to allow passage, in line with one principal Greek text, where the Hebrew uses a verb of trust. At 11:24 the second Russian granting of an inheritance recasts the Hebrew dispossession from before us. One principal Greek form likewise uses a verb of allotting an inheritance in that second clause. [NETS Judges A and B](https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/07-judges-nets.pdf) · [Swete’s apparatus and the additional Greek evidence at 11:14](https://openlxx.org/review/judges/11/14/)
+
+At 11:30 the Hebrew emphatic pair is grouped with the single Russian verb. At 11:31 the two Hebrew forms of going out share the Russian relative expression, and the subsequent terms of the vow remain distinct. At 11:35 both principal Greek texts expressly mention the daughter in the opening of the father's declaration. At 11:37 the installed qere וְרֵעוֹתָֽי at written ורעיתי supports the Russian companions. The rare verb in 11:40 is expressed as mourning in Russian and in the two principal Greek texts. The verse contains no additional description of how the vow was carried out. [NETS Judges A and B](https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/07-judges-nets.pdf)
+
+All 40 verses passed complete accounting and physical source ownership checks. Independent review is pending.

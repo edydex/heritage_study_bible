@@ -1,0 +1,11 @@
+# Judges 11 peer review
+
+Independent reviewer Codex genesis_review_24_28.
+
+Reviewed resource SHA-256 `e54c08593e45f22a8c3e1caffac5ea8118446c069e6d2d3d268603509fabed1c`.
+
+Read all 40 installed Hebrew and Russian rows before viewing the authored decisions. Verified the two coordinate maps and exact native Russian, and that the installed Hebrew retains physical `Judg.11.1`–`Judg.11.40`. The compiler checked all 40 verses.
+
+- The Hebrew oath clause at 11:10 has conditional negative syntax, while the Russian states the promised action affirmatively. The linked phrase preserves the function of the whole oath. At 11:13 the king's proposal to withdraw agrees with Swete B and is distinct from the request to restore the land. At 11:14 the first five Russian words describe the messengers returning, as in NETS B and the apparatus of Holmes–Parsons. They remain a separate target gap, and the second sending has its own installed Hebrew links.
+- At 11:18 Russian explicitly adds an eastern border before the later expressions for Moab's boundary. The first additional border does not consume either of the Hebrew boundary words. At 11:20 Russian expresses refusal to allow passage in the idiom of the clause. At 11:24 the first and second verbs of taking possession remain linked to their corresponding clauses, and the different rendering of the second granting or dispossession keeps the Hebrew locative separately accounted.
+- At 11:31 the first two Hebrew forms of coming out combine in one Russian relative expression. The later predicates of belonging to the LORD and offering a whole burnt offering each have their own exact spans. At 11:35 the Greek-supported phrase `о тебе` is separately accounted from the physical Hebrew phrase about opening one's mouth. At 11:37 the installed written form `ורעיתי` anchors the Russian companions through read `וְרֵעוֹתָֽי`, and Russian uses upward motion where Hebrew says down. At 11:40 Russian and the two Greek forms construe the yearly custom as mourning, preserving the separate object and four-day duration. [Swete Judges 11](https://biblehub.com/sepd/judges/11.htm) · [Greek apparatus on 11:14](https://openlxx.org/review/judges/11/14/) · [NETS Judges A and B](https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/07-judges-nets.pdf)

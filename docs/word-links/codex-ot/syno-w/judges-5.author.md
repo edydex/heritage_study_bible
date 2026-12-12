@@ -1,0 +1,9 @@
+# Judges 5 first semantic pass
+
+Read all 31 installed Hebrew and Russian rows. Russian canonical and native coordinates agree, with physical Hebrew verses Judg.5.1–31.
+
+At 5:2 the repeated Hebrew expression opens the song with a difficult play on the root פרע. Russian interprets it as Israel vindicated, while Greek A takes it as leaders taking charge and Greek B reads an unveiling. At 5:7 Russian reads rural inhabitants, and at 5:11 it interprets the related term in context as referring to leaders. At 5:13 Russian reads the repeated verb as causing submission and keeps «мне» on the first-person Hebrew pronoun. At 5:14 the Ephraim line keeps the root image and the place name Amalek, where the registered Greek readings offer uprooting and a valley. [NETS Judges A and B](https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/07-judges-nets.pdf)
+
+At 5:15 and 5:16 the resource keeps the different Hebrew expressions concerning the heart, which Russian interprets with the same «разногласие». At 5:17 Russian chooses a fear reading for Dan’s verb where both Greek traditions use a term for dwelling. At 5:21 Russian transliterates Kedumim, as Greek A does, while Greek B interprets the word in connection with antiquity. Both occurrences of the galloping term in 5:22 and both uses of «на помощь Господу» in 5:23 are aligned individually. The Russian explicitly describes Jael’s first hand as left at 5:26, as do both Greek versions. At 5:30 the singular and dual forms behind the counted captive women are kept distinct. Russian interprets the final difficult genitive as referring to a captive and makes the removal of the fabric explicit. [NETS Judges A and B](https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/07-judges-nets.pdf) · [NET Judges 5 notes](https://bible.org/sites/bible.org/resources/netbible/jdg5_notes.htm)
+
+All 31 verses passed complete accounting and source ownership checks. Independent semantic review is pending.
