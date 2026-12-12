@@ -445,28 +445,27 @@ def compile_editor(corpus, text):
 
 
 def check_source_ownership(book, verses):
-    linked = {}
+    accounted = {}
     for ref, entry in verses.items():
         source_ref = entry.get('sourceReference')
         home = f"{source_ref['chapter']}:{source_ref['verse']}" if source_ref else ref
+        anchors = []
         for group in entry['groups']:
             if 'sourceAnchors' in group:
-                anchors = [(f"{a['chapter']}:{a['verse']}", a['startOffset'], a['endOffset'])
-                           for a in group['sourceAnchors']]
+                anchors.extend((f"{a['chapter']}:{a['verse']}", a['startOffset'], a['endOffset'])
+                               for a in group['sourceAnchors'])
             else:
-                anchors = [(home, a, b) for a, b in group.get('sourceRanges', [group['source']])]
-            for anchor in anchors:
-                require(anchor not in linked, f'{book} {ref}: source word already linked in {linked.get(anchor)}')
-                linked[anchor] = ref
+                anchors.extend((home, a, b) for a, b in group.get('sourceRanges', [group['source']]))
+        anchors.extend((f"{note['chapter']}:{note['verse']}", note['startOffset'], note['endOffset'])
+                       for note in entry['review']['sourceNotes'])
+        for anchor in anchors:
+            require(anchor not in accounted, f'{book} {ref}: source word already accounted for in {accounted.get(anchor)}')
+            accounted[anchor] = ref
     for ref, entry in verses.items():
         for move in entry['review'].get('movedSource', []):
             anchor = (move['reference'], move['startOffset'], move['endOffset'])
-            require(linked.get(anchor) == move['destination'],
-                    f"{book} {ref}: moved source {anchor} is not linked in {move['destination']}")
-        for note in entry['review']['sourceNotes']:
-            anchor = (f"{note['chapter']}:{note['verse']}", note['startOffset'], note['endOffset'])
-            require(anchor not in linked,
-                    f'{book} {ref}: source word linked in {linked.get(anchor)} needs a move decision')
+            require(accounted.get(anchor) == move['destination'],
+                    f"{book} {ref}: moved source {anchor} is not accounted for in {move['destination']}")
 
 
 def register_book(corpus, book, reviewers, registry):

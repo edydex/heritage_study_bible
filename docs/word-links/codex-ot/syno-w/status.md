@@ -6,13 +6,11 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 |---|---:|---:|---:|---:|---:|---:|
 | Genesis | 1,533 | 1,533 | 1,533 | 18,731 | 1,145 | 1,469 |
 | Exodus | 1,213 | 1,213 | 1,213 | 15,128 | 779 | 1,253 |
-| Leviticus | 859 | 859 | 859 | 10,804 | 624 | 770 |
-| Exodus | 1,213 | 1,213 | 1,213 | 15,128 | 779 | 1,253 |
-| Leviticus | 859 | 859 | 859 | 10,804 | 624 | 770 |
-| Leviticus | 859 | 418 | 138 | 5,215 | 230 | 314 |
+| Leviticus | 859 | 859 | 859 | 10,804 | 621 | 737 |
+| Numbers | 1,288 | 1,288 | 1,288 | 14,906 | 660 | 910 |
 | Installed OT total | 23,145 | | | | | |
 
-Genesis and Exodus are complete registered drafts with independent review receipts for every chapter. Leviticus drafting and independent review are in progress.
+Genesis through Numbers have complete registered drafts and independent review receipts for every chapter. Deuteronomy drafting and review are in progress.
 
 Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
 
@@ -26,9 +24,11 @@ Two Exodus builds were byte-identical and preserved the Genesis book bytes. SHA-
 
 Exodus has 27 pinned decisions, with the Perizzite placement at Exodus 13:5 (`exod-13-5a`) still uncertain. The [Exodus witness notes](exodus-variants.md) document that question and exact parallel references, including the installed illumination spelling discrepancy at Exodus 35:14 and 39:37.
 
-Two Leviticus builds were byte-identical and preserved the Genesis and Exodus book bytes. SHA-256 `a96703795e600cf5a246aea2b7ce4a3ee152c8224a253f79398ee9c40a2e5427` identifies the generated Leviticus book. The independent JavaScript check covered every canonical/native projection, 11,950 Hebrew offsets, and 17,120 Russian tokens. The additional canonical Russian row at Leviticus 14:30 repeats 14:29 verbatim. The duplicate has an explicit target gap. Hebrew 14:55–56 both link into canonical Russian 14:56.
+Two Leviticus builds were byte-identical and preserved the Genesis and Exodus book bytes. SHA-256 `85277f522ea2932e929ec837dd74d9ae0254e25dc395059abefa2a96c5970281` identifies the generated Leviticus book. The independent JavaScript check covered every canonical/native projection, 11,950 Hebrew offsets, and 17,120 Russian tokens. The additional canonical Russian row at Leviticus 14:30 repeats 14:29 verbatim. The duplicate has an explicit target gap. Hebrew 14:55–56 both link into canonical Russian 14:56.
 
 Leviticus has 23 pinned variant decisions. Two are uncertain at 7:30 (`lev-7-30`) and 20:27 (`lev-20-27`). The [Leviticus witness notes](leviticus-variants.md) give their exact reasons and describe the installed ninth-day reading at 23:27.
+
+Two Numbers builds reproduced the same files and preserved the three preceding books. SHA-256 `66527019b7ad062452d457da82618a8eb55b201c213301b07c289f0727711af1` identifies the Numbers resource. A separate offset check covered 1288 verses, 16413 Hebrew offsets, 22958 Russian tokens. Canonical Numbers 12:9 and 29:21 duplicate the preceding Russian row. Both duplicates have target-only gaps. Numbers 12:16 and 29:40 preserve both native source rows. Eight Hebrew words from Numbers 8:16 link to their Russian rendering in 8:15. The [Numbers witness notes](numbers-variants.md) record the reference boundaries.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 

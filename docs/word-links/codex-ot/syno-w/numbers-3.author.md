@@ -1,0 +1,7 @@
+# Numbers 3 author review
+
+Author: Codex gen25_29.
+
+I aligned all 51 installed Russian and Hebrew verse pairs. Canonical and native Russian text and coordinates coincide, and physical Hebrew references are Num.3.1–51. At 3:4 Russian keeps the wilderness location omitted by the registered Samaritan reading. At 3:9 Russian gives the Levites ему as the installed Hebrew does. Greek and Samaritan instead give to me. Russian adds that Aaron's sons are priests, as does Greek. At 3:10 Russian names both the tent and the responsibilities at the altar and inside the curtain, as does Greek. The registry records the altar-and-curtain wording, and the separate tent phrase is also an exact target gap. At 3:16 Russian names Aaron as a participant, as does Greek. The dotted name at 3:39 remains an exact Hebrew anchor for Russian и Аарон, and Greek likewise names Aaron. [Rahlfs–Hanhart Numbers 3](https://www.die-bibel.de/en/bible/LXX/NUM.3)
+
+At 3:28 Russian and the installed Hebrew give 8,600, which also occurs in Rahlfs–Hanhart. The pinned registry attributes 8,300 to some Greek manuscripts and identifies 8,600 in Swete's running text. The decision here is source-text. Russian at 3:34 gives 6,200 as in the Hebrew, while Rahlfs–Hanhart gives 6,050. The installed group totals at 3:22, 3:28 and 3:34 add to 22,300. Both installed texts nevertheless explicitly give 22,000 in 3:39, and the exact spans retain those counts. [Rahlfs–Hanhart Numbers 3](https://www.die-bibel.de/en/bible/LXX/NUM.3)

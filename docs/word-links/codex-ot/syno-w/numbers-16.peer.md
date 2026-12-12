@@ -1,0 +1,11 @@
+# Numbers 16 independent semantic review
+
+Reviewer: Codex genesis_review_35_39.
+
+Read all 50 installed Hebrew and Russian rows before opening the authored resource. The canonical and native Russian rows agree in text and number. Installed 16:36–50 corresponds to the physical Hebrew numbering at 17:1–15. Checked the three witness decisions, the repeated names and censers, the repeated instructions to step away, and the count of 14,700 apart from the deaths in Korah’s affair.
+
+- 16:1–5 and 11. Russian retains the plural sons of Reuben and the morning display by the Lord. Russian starts the episode’s action with the uprising at 16:2 and has neither the Hebrew took nor Swete’s spoke in 16:1. Confirmed the written תלונו anchor and the installed qere תַלִּ֖ינוּ at 16:11. [Swete Numbers 16:1](https://openlxx.org/review/numbers/16/1/) · [Swete Numbers 16:5](https://openlxx.org/review/numbers/16/5/)
+- 16:14–15. Confirmed the Hebrew negative in 16:14 is absent from the Russian rhetorical question and from Swete’s conditional wording. At 16:15 Russian denies taking a donkey from any owner. The Hebrew counts the donkey, and its token for one is now a source gap with the shift in scope recorded. Swete uses a different object of taking. [Swete Numbers 16:14](https://openlxx.org/review/numbers/16/14/) · [Swete Numbers 16:15](https://openlxx.org/review/numbers/16/15/)
+- 16:29–30, 37–39, 44, 46–47 and 50. Recorded how Russian renders the first word for visitation as punishment and the death phrase as the cost of the sinners’ actions. Confirmed Swete’s parallels for houses and tents at 16:30, bronze at 16:37, and the addition of Aaron at 16:44. The physical Hebrew counterpart for houses remains in 16:32 and for bronze in 16:39. Annotated the Russian verb of interceding in both atonement clauses. Marked after as an exact Russian gap in 16:50 while retaining the two anchors for the plague and its stoppage. [Swete Numbers 16:29](https://openlxx.org/review/numbers/16/29/) · [Swete Numbers 16:30](https://openlxx.org/review/numbers/16/30/) · [Swete Numbers 16:37](https://openlxx.org/review/numbers/16/37/) · [Swete Numbers 16:44](https://openlxx.org/review/numbers/16/44/)
+
+All 50 verses passed the compiler check. Reviewed resource SHA-256 `f2eafbe8b1830cff44745b3ab8d01cc84f8b64b183f4d2f0907077834e3f62fc`.
