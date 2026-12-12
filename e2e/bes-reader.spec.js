@@ -200,3 +200,39 @@ test('BES keeps the three deliverance predicates in 2 Corinthians 1:10 distinct'
   await expect(future.first()).toHaveAttribute('aria-pressed', 'true')
   await expect(gr.locator('.bible-word-link-active')).toHaveCount(1)
 })
+
+test('a reversed list in Mark 2:16 selects the right occupation and occurrence', async ({ page }) => {
+  await page.goto('/#/mark/2/16?t=BES,ORIGINAL')
+  const es = verse(page, 'BES', 16)
+  const gr = verse(page, 'ORIGINAL', 16)
+  const collectors = gr.locator('[data-word-paired="true"]').filter({ hasText: /τελων/ })
+  await expect(collectors).toHaveCount(2)
+  for (const i of [1, 0]) {
+    await es.locator('[data-word-paired="true"]').filter({ hasText: /^impuestos$/ }).nth(i).click()
+    await expect(collectors.nth(i)).toHaveAttribute('aria-pressed', 'true')
+    await expect(gr.locator('.bible-word-link-active')).toHaveCount(1)
+    await expect(es.locator('.bible-word-link-active')).toHaveText(['cobradores', 'de', 'impuestos'])
+  }
+  await expect(es.locator('[data-word-link]').filter({ hasText: /^bebe$/ })).toHaveAttribute('data-word-paired', 'false')
+})
+
+test('the arrival at the house ends Mark 3:19 in BES but starts 3:20 in Greek', async ({ page }) => {
+  await page.goto('/#/mark/3/19?t=BES,ORIGINAL')
+  await verse(page, 'BES', 19).locator('[data-word-paired="true"]').filter({ hasText: /^casa$/ }).click()
+  await expect(verse(page, 'ORIGINAL', 20).locator('.bible-word-link-active')).toHaveText(/οἶκον/)
+  await expect(verse(page, 'ORIGINAL', 19).locator('.bible-word-link-active')).toHaveCount(0)
+  await verse(page, 'ORIGINAL', 20).locator('[data-word-paired="true"]').filter({ hasText: /ὄχλος/ }).click()
+  await expect(verse(page, 'BES', 20).locator('.bible-word-link-active')).toHaveText('gente')
+})
+
+test('Revelation 8:7 distinguishes the added angel from three genuine burning verbs', async ({ page }) => {
+  await page.goto('/#/revelation/8/7?t=BES,ORIGINAL')
+  const es = verse(page, 'BES', 7)
+  const gr = verse(page, 'ORIGINAL', 7)
+  await expect(es.locator('[data-word-link]').filter({ hasText: /^ángel$/ })).toHaveAttribute('data-word-paired', 'false')
+  const verbs = gr.locator('[data-word-link]').filter({ hasText: /κατεκ[άά]η/ })
+  await expect(verbs).toHaveCount(3)
+  await es.locator('[data-word-paired="true"]').filter({ hasText: /^quemó$/ }).click()
+  await expect(verbs.first()).toHaveAttribute('aria-pressed', 'true')
+  await expect(gr.locator('.bible-word-link-active')).toHaveCount(1)
+})
