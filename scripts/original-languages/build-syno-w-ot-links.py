@@ -540,8 +540,8 @@ def build(corpus, registry, output):
         variants = sorted({record_id for entry in verses.values()
                            for record_id, decision in entry['review'].get('variantReadings', {}).items()
                            if decision.startswith('follow-')})
-        unavailable = {ref: ('no-installed-hebrew' if ref in verses else 'not-independently-reviewed')
-                       for ref in targets if ref not in verses or verses[ref].get('sourceAbsent')}
+        unavailable = {ref: 'no-corresponding-hebrew-row' for ref, entry in verses.items()
+                       if entry.get('sourceAbsent')}
         book_registry_digest = hashlib.sha256(json.dumps(
             book_records[name], sort_keys=True, ensure_ascii=False, separators=(',', ':')
         ).encode('utf-8')).hexdigest()

@@ -1,0 +1,9 @@
+# Leviticus 9 independent review
+
+Reviewer: Codex Exodus 6–10.
+
+I compared all 24 installed verse pairs and checked that canonical, native Russian and physical Hebrew verse coordinates coincide. The links distinguish Aaron’s own offerings, the people’s offerings, and the morning offering. At 9:3 Russian addresses the Israelites with the installed Hebrew. Both the Samaritan and Greek witnesses name the elders. Russian lists a separate ram at 9:3, absent there in the installed Hebrew, the Samaritan text and the editions’ main Greek text. Swete’s apparatus records the same addition before the calf in F. At 9:7 Russian names the people with the installed Hebrew where Greek supplies Aaron’s household. [Samaritan Pentateuch, Leviticus 9](https://bibliafala.com/sm_sp/lv/9) · [Rahlfs–Hanhart Leviticus 9](https://www.die-bibel.de/en/bible/LXX/LEV.9) · [Swete apparatus, Leviticus 9:3](https://openlxx.org/review/leviticus/9/3/)
+
+At 9:17 Greek and Russian name plural hands where the installed Hebrew names one palm. At 9:19 the separate Greek fat-on-kidneys phrase has no Russian counterpart, so the registered Hebrew decision stands. Earlier in the same verse, the Russian explicit fat and innards agree with the fuller Greek description. The final alignment groups the Russian fat noun with the substantival covering participle and leaves the explicit entrails at their own target gap. At 9:21 the Russian and Greek use a singular breast term and locate the other cut on the upper limb, where the installed Hebrew has plural breasts and a hind-leg term. At 9:22 the written ידו retains the source anchor, and the qere יָדָ֛יו gives the plural form that matches the Russian. At 9:24 the Russian shout of joy agrees with the installed Hebrew. Greek describes the people’s astonishment. [Rahlfs–Hanhart Leviticus 9](https://www.die-bibel.de/en/bible/LXX/LEV.9)
+
+Reviewed resource SHA-256 `2afeb21f681d1866443b8622a5f73c9ae0cb24e2c80d40253fb5306a67b7733d`.
