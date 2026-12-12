@@ -1,0 +1,3 @@
+# BES John 16 first author
+
+Checked all 33 BES verses against N1904 and Scrivener. In 16:16 the final explanation about going to the Father is present in Scrivener alone. Its separate quotation in 16:17 has actual Nestle anchors and is linked there. The two short-time clauses in 16:16–19 use their own printed tokens at each occurrence. In 16:23 the added complement marker is present in Scrivener, and the name phrase remains linked to its physical Nestle words despite a different position in the sentence. The recipient in 16:29 and time marker in 16:32 are explicit in Scrivener. Retained common verbs in 16:15 and 16:33 even where their tense differs.

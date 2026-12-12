@@ -359,3 +359,25 @@ test('Luke 3:33 resumes at Esrom after a difference in genealogy names', async (
   await es.locator('[data-word-paired="true"]').filter({ hasText: 'Esrom' }).click()
   await expect(gr.locator('.bible-word-link-active')).toHaveText(/Ἐσρὼμ/)
 })
+
+test('John 16:16 does not borrow the Greek words for going to the Father from 16:17', async ({ page }) => {
+  await page.goto('/#/john/16/16?t=BES,ORIGINAL')
+  const first = verse(page, 'BES', 16)
+  await expect(first.locator('[data-textual-addition]')).toHaveCount(2)
+  await expect(first.locator('[data-word-link]').filter({ hasText: 'Padre' })).toHaveAttribute('data-word-paired', 'false')
+  const quote = verse(page, 'BES', 17)
+  await quote.locator('[data-word-paired="true"]').filter({ hasText: 'Padre' }).click()
+  await expect(verse(page, 'ORIGINAL', 17).locator('.bible-word-link-active')).toHaveText(/Πατ[έέ]ρα/)
+  await expect(first.locator('.bible-word-link-active')).toHaveCount(0)
+})
+
+test('Luke 6:17 and 18 each use a different healing verb within Greek 6:18', async ({ page }) => {
+  await page.goto('/#/luke/6/17?t=BES,ORIGINAL')
+  const source = verse(page, 'ORIGINAL', 18)
+  const healed = n => verse(page, 'BES', n).locator('[data-word-paired="true"]').filter({ hasText: 'sanados' })
+  await healed(17).click()
+  await expect(source.locator('.bible-word-link-active')).toHaveText(/ἰαθῆναι/)
+  await healed(18).click()
+  await expect(source.locator('.bible-word-link-active')).toHaveText(/ἐθεραπε[ύύ]οντο/)
+  await expect(healed(17)).toHaveAttribute('aria-pressed', 'false')
+})
