@@ -62,7 +62,9 @@ test('Old Testament BSB link files match the installed Hebrew and BSB verses', (
   assert.equal(reviewed, index.counts.reviewedVerses)
   assert.ok(groups <= index.counts.groups)
   if (!reviewed) assert.equal(groups, index.counts.groups)
-  assert.deepEqual(Object.keys(read(`${folder}nehemiah.json`).unavailable).includes('7:68'), true)
+  // Nehemiah 7:68 has no installed Hebrew: reviewed, it is published with no Hebrew and no links.
+  const nehemiah = read(`${folder}nehemiah.json`), absent = nehemiah.verses['7:68']
+  assert.ok(nehemiah.unavailable['7:68'] || (absent?.sourceAbsent && absent.groups.length === 0 && absent.review))
 })
 
 test('words of variant places where the BSB prints another witness are never linked', () => {

@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test'
 
-// Old Testament BSB links are publisher-table drafts shown beside the Hebrew.
+// Old Testament BSB links beside the Hebrew; every chapter is reviewed.
 const words = (page, translation, chapter, verse, text) =>
   page.locator(`#verse-${chapter}-${verse} [data-translation="${translation}"] [data-word-link]:visible`)
     .filter({ hasText: typeof text === 'string' ? new RegExp(`^${text}$`) : text })
@@ -84,16 +84,17 @@ test('Genesis 1: tapping a Hebrew word highlights its BSB match; the object mark
   await page.screenshot({ path: testInfo.outputPath('genesis-1.png') })
 })
 
-test('Ezekiel 4 (draft): a folded table row lights both Hebrew words and its BSB phrase', async ({ page }, testInfo) => {
-  await compare(page, 'ezekiel', 4)
+test('Ezekiel 4 (reviewed): "between yourself" and "and" keep their own Hebrew words (rule 46)', async ({ page }, testInfo) => {
+  await compare(page, 'ezekiel', 4, true)
   await words(page, 'ORIGINAL', 4, 3, HEBREW.wall).click()
   await expect(words(page, 'BSB', 4, 3, /^wall$/)).toHaveClass(/bible-word-link-active/)
   await expect(words(page, 'ORIGINAL', 4, 3, HEBREW.objectMarkerMaqqef)).toHaveAttribute('data-word-paired', 'false')
-  // בֵּינְךָ … וּבֵין are rendered together as "between yourself" (a folded table row).
+  // בֵּינְךָ takes "between yourself" and וּבֵין its own "and"; the publisher table had folded them.
   await words(page, 'ORIGINAL', 4, 3, HEBREW.betweenYou).click()
   await expect(words(page, 'BSB', 4, 3, /^between$/)).toHaveClass(/bible-word-link-active/)
   await expect(words(page, 'BSB', 4, 3, /^yourself$/)).toHaveClass(/bible-word-link-active/)
-  await expect(words(page, 'ORIGINAL', 4, 3, HEBREW.andBetween)).toHaveClass(/bible-word-link-active/)
+  await expect(words(page, 'ORIGINAL', 4, 3, HEBREW.andBetween)).toHaveAttribute('data-word-paired', 'true')
+  await expect(words(page, 'ORIGINAL', 4, 3, HEBREW.andBetween)).not.toHaveClass(/bible-word-link-active/)
   await page.screenshot({ path: testInfo.outputPath('ezekiel-4.png') })
 })
 
