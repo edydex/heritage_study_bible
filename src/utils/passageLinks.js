@@ -16,7 +16,7 @@ export const HERITAGE_WEB_ORIGIN = 'https://heritage.faith'
 
 // Ids must match src/data/translations.js; ORIGINAL is Greek/Hebrew and may
 // only be shown beside another translation.
-export const PASSAGE_LINK_TRANSLATIONS = ['BSB', 'KJV', 'LSV', 'SYNO-W', 'UKRK']
+export const PASSAGE_LINK_TRANSLATIONS = ['BSB', 'KJV', 'LSV', 'SYNO-W', 'UKRK', 'BES']
 const SECONDARY_ONLY = ['ORIGINAL']
 const MAX_VERSE = 200
 

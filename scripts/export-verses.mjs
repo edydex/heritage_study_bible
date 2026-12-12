@@ -24,9 +24,9 @@ const { translationDisplayText, translationDisplayAbbr } = await import('../src/
 const { withPsalmSuperscriptionVerse } = await import('../src/utils/psalmSuperscriptions.js')
 
 export const FORMAT = 'heritage-verses/1'
-// Public-domain texts. LSV (CC BY-SA 4.0) only when asked for by name.
+// Preserve the existing default export. BES and LSV are available by name.
 export const DEFAULT_TRANSLATIONS = ['BSB', 'KJV', 'SYNO-W', 'UKRK']
-const LANGUAGE_CODES = { English: 'en', Russian: 'ru', Ukrainian: 'uk' }
+const LANGUAGE_CODES = { English: 'en', Russian: 'ru', Ukrainian: 'uk', Spanish: 'es' }
 
 const dataCache = new Map()
 function translationData(id) {
@@ -94,7 +94,10 @@ function exportText(id, passage) {
     for (let number = first; number <= last; number += 1) {
       // English numbering: Psalms rows carry it as parallelNumber where they differ.
       const row = rows.find(item => (item.parallelNumber ?? item.number) === number)
-      if (!row?.text?.trim()) { if (number > 0) missing.push(`${chapter}:${number}`); continue }
+      if (!row?.text?.trim() || (id === 'BES' && row.text === '***')) {
+        if (number > 0) missing.push(`${chapter}:${number}`)
+        continue
+      }
       const { text: shown, map, paragraph } = plainText(translationDisplayText(id, row.text))
       const marks = textualAdditionRanges(id, passage.book, chapter, row.number, row.text).map(range => {
         const note = range[2]?.note === 'early' ? 'early' : 'absent'

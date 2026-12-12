@@ -1,12 +1,13 @@
 import { Fragment, useEffect, useRef, useState } from 'react'
-import { studyWord, sourceVerseWords, loadOccurrenceTranslations, occurrenceKey } from '../services/wordStudy'
+import { studyWord, studyTranslationId, sourceVerseWords, loadOccurrenceTranslations, occurrenceKey } from '../services/wordStudy'
 import GreekWordForm from './GreekWordForm'
 import { TextualAdditionBracket } from './VerseText'
 import { textualAdditionRanges } from '../data/textualAdditions'
 import { formatHebrewSourceReference } from '../data/hebrewVersification'
-import { greekWordLinkTranslations, HEBREW_SOURCE_LICENSE, TEXTUS_RECEPTUS } from '../data/originalLanguages'
+import { HEBREW_SOURCE_LICENSE, TEXTUS_RECEPTUS } from '../data/originalLanguages'
 import { getTranslationById } from '../data/translations'
 import { NATIVE_READER_TARGET_CHANGE_EVENT } from '../services/androidControls'
+import { readerBookName } from '../utils/localizedBookNames.js'
 import { UKRK_DISPLAY_ABBR, translationDisplayAbbr, translationDisplayText } from '../utils/translationDisplay'
 
 export function OccurrenceText({ text, translationId, ranges = [], additions = [] }) {
@@ -43,7 +44,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
   const displayedStudyWord = translationDisplayText(studyTarget.translationId, studyTarget.word)
   const displayedWord = translationDisplayText(word.translationId, word.word)
   const preferredTranslation = word.comparisonTranslationId || word.translationId
-  const defaultComparisonId = greekWordLinkTranslations.includes(preferredTranslation) ? preferredTranslation : 'BSB'
+  const defaultComparisonId = studyTranslationId(preferredTranslation)
   const [comparisonTranslationId, setComparisonTranslationId] = useState(defaultComparisonId)
   const comparisonAbbr = translationDisplayAbbr(comparisonTranslationId)
   const russian = preferredTranslation === 'SYNO-W'
@@ -102,15 +103,18 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
     {!data && !error && <p role="status">Finding occurrences…</p>}
     {error && <p role="status">{error} <button className="underline" onClick={() => setRetry(value => value + 1)}>Retry</button></p>}
     {data && <>
-      <p className="text-sm mt-2">{data.kind === 'lemma' ? 'Occurrences of the source lemma, including its inflected forms.' : 'Matching word form (accents and case ignored), not a dictionary root.'} {data.kind === 'form' ? translationDisplayAbbr(data.scope) : data.scope}.</p>
+      <p className="text-sm mt-2">{data.kind === 'lemma' ? 'Occurrences of the source lemma, including its inflected forms.' : data.sourceId === 'BES' ? 'Matching Spanish word forms, including their accents. Capitalization is ignored.' : 'Matching word form (accents and case ignored), not a dictionary root.'} {data.kind === 'form' ? translationDisplayAbbr(data.scope) : data.scope}.</p>
       {showTranslation && <>
         <label className="block text-sm mt-3">Verse wording <select className="ml-2 rounded border bg-white dark:bg-gray-800 px-2 py-1" value={comparisonTranslationId} onChange={event => setComparisonTranslationId(event.target.value)}>
           <option value="BSB">BSB</option><option value="LSV">LSV</option><option value="KJV">KJV</option><option value="SYNO-W">Russian Synodal</option>
+          <option value="BES">Español (BES)</option>
           {data.sourceId === 'N1904' && <option value="UKRK">Ukrainian ({UKRK_DISPLAY_ABBR})</option>}
         </select></label>
         {data.sourceId === 'N1904' && <p className="text-xs mt-2 text-gray-600 dark:text-gray-300">Greek shown: Nestle 1904 (critical text). {comparisonAbbr} NT: {getTranslationById(comparisonTranslationId)?.greekSource}. Differences between textual editions can leave some words without a match.</p>}
         {textusReceptus && <p className="text-xs mt-2 text-gray-600 dark:text-gray-300">Greek shown: Textus Receptus (Scrivener 1894), accents supplied from Nestle 1904 forms. {comparisonAbbr} NT: {getTranslationById(comparisonTranslationId)?.greekSource}.</p>}
-        <p className="text-sm mt-2">{comparisonTranslationId === 'SYNO-W' ? (data.sourceId === 'N1904' ? 'Выделены проверенные соответствия русских и греческих слов. Слова без точного соответствия остаются без выделения.' : textusReceptus ? 'Синодальный перевод показан для контекста. Связи русских слов с Textus Receptus пока не установлены.' : 'Синодальный перевод показан для контекста. Точные связи русских слов с еврейским или арамейским оригиналом пока не установлены.') : <>{comparisonAbbr} wording appears with each verse. {data.sourceId === 'WLC-OSHB' ? 'The Hebrew/Aramaic word is highlighted; an exact translated word match is not available.' : textusReceptus ? 'The Greek word is highlighted; word links are not available for the Textus Receptus yet.' : <>Highlighted phrases use installed translation links; a phrase may include more than one translated word.{comparisonTranslationId === 'LSV' && ' LSV phrase links are partial.'}</>}</>}</p>
+        <p className="text-sm mt-2">{comparisonTranslationId === 'BES'
+          ? 'BES shows the Spanish verse for context. Spanish word links are not available yet.'
+          : comparisonTranslationId === 'SYNO-W' ? (data.sourceId === 'N1904' ? 'Выделены проверенные соответствия русских и греческих слов. Слова без точного соответствия остаются без выделения.' : textusReceptus ? 'Синодальный перевод показан для контекста. Связи русских слов с Textus Receptus пока не установлены.' : 'Синодальный перевод показан для контекста. Точные связи русских слов с еврейским или арамейским оригиналом пока не установлены.') : <>{comparisonAbbr} wording appears with each verse. {data.sourceId === 'WLC-OSHB' ? 'The Hebrew/Aramaic word is highlighted; an exact translated word match is not available.' : textusReceptus ? 'The Greek word is highlighted; word links are not available for the Textus Receptus yet.' : <>Highlighted phrases use installed translation links; a phrase may include more than one translated word.{comparisonTranslationId === 'LSV' && ' LSV phrase links are partial.'}</>}</>}</p>
       </>}
       {data.groups.length > 1 && <div className="flex flex-wrap gap-2 mt-3">{data.groups.map((item, index) => <button key={item.lemma} className="border rounded px-3 py-2" aria-pressed={selected === index} onClick={() => { setSelected(index); setLimit(40) }}>{item.lemma}</button>)}</div>}
       {group && <>
@@ -129,7 +133,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
             if (navigateToOriginal) onNavigate?.(row.book, destination.chapter, destination.verse ?? 1, 'ORIGINAL')
             else onNavigate?.(row.book, destination.chapter, destination.verse ?? 1)
           }}>
-            <strong>{row.book} {row.chapter}{row.heading ? ' · source heading' : `:${row.verse}`}</strong>
+            <strong>{readerBookName(row.book, data.sourceId)} {row.chapter}{row.heading ? ' · source heading' : `:${row.verse}`}</strong>
             {translation && <div className="mt-2" data-occurrence-translation={comparisonTranslationId}>
               {contexts.map((context, index) => <div key={index} className={index ? 'mt-3' : ''}>
                 <p className="text-sm font-semibold">{comparisonAbbr}{context.chapter && (context.chapter !== row.chapter || context.verse !== row.verse) ? ` ${context.chapter}:${context.verse}` : ''}{context.phrases.length ? ` · ${context.phrases.map(phrase => `“${translationDisplayText(comparisonTranslationId, phrase)}”`).join(' / ')}` : ''}</p>
@@ -138,7 +142,7 @@ export default function WordStudyDialog({ word, onClose, onNavigate, navigateToO
                 )} /></p> : <p className="text-sm italic">{translation.status === 'unreviewed-reference' ? 'The UKRK-R verse correspondence is still under review.' : row.heading ? 'Source heading shown below.' : `Verse not present in ${comparisonAbbr}.`}</p>}
                 {context.notes?.map((note, noteIndex) => <p key={noteIndex} className="text-xs mt-1 text-gray-600 dark:text-gray-300">Reading note: {note}</p>)}
               </div>)}
-              {translation.status === 'unmapped' && <p className="text-xs mt-1 text-gray-600 dark:text-gray-300">{comparisonTranslationId === 'SYNO-W' ? 'Точное соответствие слов пока не установлено; стих показан для контекста.' : 'Exact word mapping unavailable; the full verse is shown for context.'}</p>}
+              {translation.status === 'unmapped' && comparisonTranslationId !== 'BES' && <p className="text-xs mt-1 text-gray-600 dark:text-gray-300">{comparisonTranslationId === 'SYNO-W' ? 'Точное соответствие слов пока не установлено; стих показан для контекста.' : 'Exact word mapping unavailable; the full verse is shown for context.'}</p>}
               {translation.reasons?.map((reason, index) => <p key={index} className="text-xs mt-1 text-gray-600 dark:text-gray-300">{reason}</p>)}
               {translation.status === 'matched' && translation.missingCount > 0 && <p className="text-xs mt-1 text-gray-600 dark:text-gray-300">Some occurrences in this verse have no checked translation match.</p>}
             </div>}
