@@ -29,9 +29,10 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | Isaiah | 1,292 | 1,292 | 1,292 | 16,154 | 508 | 1,095 |
 | Jeremiah | 1,364 | 1,364 | 1,364 | 20,482 | 1,013 | 1,141 |
 | Lamentations | 154 | 154 | 154 | 1,472 | 45 | 153 |
+| Ezekiel | 1,273 | 1,273 | 1,273 | 17,642 | 780 | 1,400 |
 | Installed OT total | 23,145 | | | | | |
 
-25 Old Testament books have registered drafts and independent review receipts for every chapter. They cover 20,465 installed body verses and 63 detached native Psalm titles. Drafting and review continue for the remaining books.
+26 Old Testament books have registered drafts and independent review receipts for every chapter. They cover 21,738 installed body verses and 63 detached native Psalm titles. Drafting and review continue for the remaining books.
 
 Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
 
@@ -96,6 +97,8 @@ Two Isaiah builds produced identical files and preserved the preceding 22 books.
 Two Jeremiah builds produced identical files and preserved the preceding 23 books. SHA-256 `a007d27dd94df3d14eb5ae5f423e17ee30490e9372735bc2f2cac35d5dd12648` identifies the Jeremiah resource. A separate offset check covered 1364 verses, 21836 Hebrew offsets, 30433 Russian tokens and 57 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the shifted physical chapter boundary, the Aramaic verse, and three reciprocal word transfers. The [Jeremiah witness notes](jeremiah-variants.md) give the exact references.
 
 Two Lamentations builds produced identical files and preserved the preceding 24 books. SHA-256 `1740c00e6b8b005f66fb2996b8cb862804ac2f9a94b3cda8b8e2b83bf4806266` identifies the Lamentations resource. A separate offset check covered 154 verses, 1542 Hebrew offsets, 2363 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the Greek preface and the exact disputed readings. The [Lamentations witness notes](lamentations-variants.md) give the exact references.
+
+Two Ezekiel builds produced identical files and preserved the preceding 25 books. SHA-256 `fac9cd5a990df45a0c46f811fffda4807ebde64e5ef50d5bcd029564e28c6e49` identifies the Ezekiel resource. A separate offset check covered 1273 verses, 18730 Hebrew offsets, 28389 Russian tokens and 52 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the changed physical boundary and three reciprocal transfers. The [Ezekiel witness notes](ezekiel-variants.md) give the exact references.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 
