@@ -161,7 +161,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -227,7 +227,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
           ]
@@ -236,9 +236,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "O",
+          "text": "but",
           "occurrence": 0,
-          "reason": "English marks direct address to the house of Jacob"
+          "reason": "English supplies the contrast; לֹא has no ו"
         }
       ]
     },
@@ -252,7 +252,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "who indeed",
+              "text": "indeed",
               "occurrence": 0
             }
           ]
@@ -378,6 +378,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "who",
+          "occurrence": 0,
+          "reason": "English supplies a relative to continue the address; כִּי has no relative sense here"
+        },
         {
           "text": "is",
           "occurrence": 0,
@@ -750,7 +755,7 @@
               "occurrence": 0
             },
             {
-              "text": "could not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -763,6 +768,10 @@
             {
               "text": "you",
               "occurrence": 1
+            },
+            {
+              "text": "could",
+              "occurrence": 0
             },
             {
               "text": "claim",
@@ -905,12 +914,22 @@
         },
         {
           "sourceTokens": [
-            10,
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "unknown",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             11
           ],
           "targetPhrases": [
             {
-              "text": "unknown to you",
+              "text": "to you",
               "occurrence": 0
             }
           ]
@@ -1174,7 +1193,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you have been called",
+              "text": "have been called",
               "occurrence": 0
             }
           ]
@@ -1264,6 +1283,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "you",
+              "occurrence": 2
+            }
+          ],
+          "note": "The person called, לָךְ, is the subject of the English passive."
         }
       ],
       "unmappedSource": [
@@ -1284,12 +1315,6 @@
             6
           ],
           "reason": "the third emphatic particle is implicit in the length of time the ears have been shut"
-        },
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "the Hebrew “to you” is implicit in the English passive of being called"
         }
       ],
       "unmappedTarget": []
@@ -1741,7 +1766,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Jacob",
+              "text": "O Jacob",
               "occurrence": 0
             }
           ]
@@ -1771,11 +1796,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English marks direct address to Jacob"
-        },
         {
           "text": "am",
           "occurrence": 0,
@@ -2090,10 +2110,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "of",
-              "occurrence": 1
+              "text": "of the idols",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of בָהֶם “among them”."
         },
         {
           "sourceTokens": [
@@ -2116,11 +2137,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "the idols",
-          "occurrence": 0,
-          "reason": "English names the referent of the Hebrew pronoun “among them”"
-        },
         {
           "text": "will be against",
           "occurrence": 0,
@@ -2418,10 +2434,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "His Spirit",
+              "text": "accompanied by His Spirit",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the ו of וְרוּחוֹ as “accompanied by”."
         }
       ],
       "unmappedSource": [],
@@ -2435,11 +2452,6 @@
           "text": "was",
           "occurrence": 0,
           "reason": "English supplies the copula stating the speaker's presence"
-        },
-        {
-          "text": "accompanied by",
-          "occurrence": 0,
-          "reason": "English explains the Spirit's participation in the sending"
         }
       ]
     },
@@ -3119,7 +3131,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "when He led them",
+              "text": "He led them",
               "occurrence": 0
             }
           ]
@@ -3248,7 +3260,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "when",
+          "occurrence": 0,
+          "reason": "English supplies the time link; הוֹלִיכָם has no conjunction"
+        }
+      ]
     },
     "48:22": {
       "sourceText": "אֵ֣ין שָׁל֔וֹם אָמַ֥ר יְהוָ֖ה לָרְשָׁעִֽים׃",

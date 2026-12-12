@@ -73,12 +73,27 @@
         },
         {
           "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "and sent",
+              "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             8
           ],
           "targetPhrases": [
             {
-              "text": "to Samaria",
-              "occurrence": 0
+              "text": "Samaria",
+              "occurrence": 1
             }
           ]
         },
@@ -90,8 +105,13 @@
             {
               "text": "to",
               "occurrence": 1
+            },
+            {
+              "text": "to",
+              "occurrence": 2
             }
-          ]
+          ],
+          "note": "BSB states \"to\" again before \"the elders\" (rule 32)."
         },
         {
           "sourceTokens": [
@@ -187,17 +207,6 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "and sent",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             12
           ],
           "targetPhrases": [
@@ -216,11 +225,6 @@
           "reason": "BSB supplies the object of sent."
         },
         {
-          "text": "to",
-          "occurrence": 2,
-          "reason": "BSB repeats the earlier destination marker."
-        },
-        {
           "text": "of the sons",
           "occurrence": 0,
           "reason": "BSB supplies the objects of guardianship."
@@ -233,14 +237,19 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            5
           ],
           "targetPhrases": [
             {
               "text": "since",
               "occurrence": 0
+            },
+            {
+              "text": "with you",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of וְאִתְּכֶם introduces the clause BSB renders with \"since\"."
         },
         {
           "sourceTokens": [
@@ -249,17 +258,6 @@
           "targetPhrases": [
             {
               "text": "letter",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "with you",
               "occurrence": 0
             }
           ]
@@ -380,6 +378,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            0
+          ],
+          "reason": "וְעַתָּה (and now) has no English in this sentence."
+        },
         {
           "tokens": [
             4
@@ -1029,25 +1033,36 @@
             {
               "text": "If",
               "occurrence": 0
+            },
+            {
+              "text": "if",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB states \"if\" again with the second clause (rule 32)."
         },
         {
           "sourceTokens": [
-            13
+            11,
+            17
           ],
           "targetPhrases": [
             {
-              "text": "the heads",
+              "text": "bring",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "קְחוּ … וּבֹאוּ (take … and come) is rendered \"bring\"."
         },
         {
           "sourceTokens": [
             15
           ],
           "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            },
             {
               "text": "sons",
               "occurrence": 0
@@ -1060,7 +1075,18 @@
           ],
           "targetPhrases": [
             {
-              "text": "of your master’s",
+              "text": "your master’s",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "the heads",
               "occurrence": 0
             }
           ]
@@ -1240,18 +1266,6 @@
         },
         {
           "sourceTokens": [
-            11,
-            17
-          ],
-          "targetPhrases": [
-            {
-              "text": "then bring",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             18
           ],
           "targetPhrases": [
@@ -1306,9 +1320,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "if",
+          "text": "then",
           "occurrence": 0,
-          "reason": "BSB repeats the condition with the coordinated verb."
+          "reason": "English supplies the conclusion marker of the condition."
         },
         {
           "text": "Jehu",
@@ -1617,6 +1631,21 @@
             {
               "text": "Pile",
               "occurrence": 0
+            },
+            {
+              "text": "at",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "the entrance",
+              "occurrence": 0
             }
           ]
         },
@@ -1649,17 +1678,6 @@
           "targetPhrases": [
             {
               "text": "heaps",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "at the entrance",
               "occurrence": 0
             }
           ]
@@ -2348,6 +2366,7 @@
         },
         {
           "sourceTokens": [
+            12,
             13
           ],
           "targetPhrases": [
@@ -2355,7 +2374,8 @@
               "text": "without",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "עַד־בִּלְתִּי (until not) is rendered \"without\"."
         },
         {
           "sourceTokens": [
@@ -2397,12 +2417,6 @@
             2
           ],
           "reason": "Direct-object marker."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "BSB recasts the boundary as the result of the killing."
         }
       ],
       "unmappedTarget": [
@@ -2453,6 +2467,7 @@
         },
         {
           "sourceTokens": [
+            1,
             2
           ],
           "targetPhrases": [
@@ -2487,12 +2502,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The intermediate motion verb is implicit in set out."
-        },
         {
           "tokens": [
             8
@@ -2890,14 +2899,16 @@
         },
         {
           "sourceTokens": [
-            13
+            13,
+            15
           ],
           "targetPhrases": [
             {
               "text": "none",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "לֹא … אִישׁ (not a man) is rendered \"none\" (rule 49)."
         },
         {
           "sourceTokens": [
@@ -2911,14 +2922,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "The noun for an individual is implicit in none."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "Jehu",
@@ -3129,7 +3133,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "So he gave him",
+              "text": "So he gave",
               "occurrence": 0
             }
           ]
@@ -3261,6 +3265,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "him",
+          "occurrence": 2,
+          "reason": "English supplies the recipient of gave."
+        },
         {
           "text": "to mine",
           "occurrence": 0,
@@ -3427,7 +3436,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Samaria",
+              "text": "Samaria",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "When",
+              "occurrence": 0
+            },
+            {
+              "text": "came to",
               "occurrence": 0
             }
           ]
@@ -3574,21 +3598,6 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "When",
-              "occurrence": 0
-            },
-            {
-              "text": "came",
-              "occurrence": 0
-            }
-          ]
         }
       ],
       "unmappedSource": [
@@ -3694,8 +3703,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "but Jehu",
-              "occurrence": 0
+              "text": "Jehu",
+              "occurrence": 1
             }
           ]
         },
@@ -3767,7 +3776,13 @@
           "reason": "The addressees of said are implicit."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "but",
+          "occurrence": 0,
+          "reason": "No ו stands before יֵהוּא; English supplies the contrast."
+        }
+      ]
     },
     "10:19": {
       "sourceText": "וְעַתָּ֣ה כָל־נְבִיאֵ֣י הַבַּ֡עַל כָּל־עֹבְדָ֣יו וְכָל־כֹּהֲנָיו֩ קִרְא֨וּ אֵלַ֜י אִ֣ישׁ אַל־יִפָּקֵ֗ד כִּי֩ זֶ֨בַח גָּד֥וֹל לִי֙ לַבַּ֔עַל כֹּ֥ל אֲשֶׁר־יִפָּקֵ֖ד לֹ֣א יִֽחְיֶ֑ה וְיֵהוּא֙ עָשָׂ֣ה בְעָקְבָּ֔ה לְמַ֥עַן הַאֲבִ֖יד אֶת־עֹבְדֵ֥י הַבָּֽעַל׃",
@@ -4952,7 +4967,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and warned them",
+              "text": "and warned",
               "occurrence": 0
             }
           ]
@@ -5096,6 +5111,11 @@
       ],
       "unmappedTarget": [
         {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "English supplies the addressees of warned."
+        },
+        {
           "text": "allows",
           "occurrence": 0,
           "reason": "BSB supplies the verb identifying the guards' responsibility."
@@ -5201,22 +5221,26 @@
         },
         {
           "sourceTokens": [
-            9
+            13
           ],
           "targetPhrases": [
             {
-              "text": "and kill them",
+              "text": "So",
+              "occurrence": 0
+            },
+            {
+              "text": "put them",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            13
+            9
           ],
           "targetPhrases": [
             {
-              "text": "put them",
+              "text": "kill them",
               "occurrence": 0
             }
           ]
@@ -5369,9 +5393,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "So",
-          "occurrence": 0,
-          "reason": "BSB supplies the result connective."
+          "text": "and",
+          "occurrence": 1,
+          "reason": "No ו stands before הַכּוּם; English supplies \"and\"."
         },
         {
           "text": "the bodies",
@@ -5551,7 +5575,8 @@
               "text": "into a latrine",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written למחראות; read לְמוֹצָאוֹת, a euphemism; both mean \"latrine\"."
         },
         {
           "sourceTokens": [
@@ -5981,8 +6006,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "and have done",
-              "occurrence": 0
+              "text": "have done",
+              "occurrence": 1
             }
           ]
         },
@@ -6130,6 +6155,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "No ו stands before עָשִׂיתָ; English supplies \"and\"."
+        },
         {
           "text": "is",
           "occurrence": 0,
@@ -6449,8 +6479,25 @@
             {
               "text": "defeated",
               "occurrence": 0
+            },
+            {
+              "text": "the Israelites",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix of וַיַּכֵּם (struck them) is rendered \"the Israelites\" (rule 36)."
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "their",
+              "occurrence": 0
+            }
+          ],
+          "note": "יִשְׂרָאֵל in גְּבוּל יִשְׂרָאֵל is rendered \"their\"."
         },
         {
           "sourceTokens": [
@@ -6481,21 +6528,6 @@
           "targetPhrases": [
             {
               "text": "territory",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "the Israelites",
-              "occurrence": 0
-            },
-            {
-              "text": "their",
               "occurrence": 0
             }
           ]
@@ -6591,7 +6623,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and from Aroer",
+              "text": "from Aroer",
               "occurrence": 0
             }
           ]
@@ -6690,6 +6722,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "No ו stands before מֵעֲרֹעֵר; English supplies \"and\"."
+        },
         {
           "text": "the region of",
           "occurrence": 0,
@@ -6851,6 +6888,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "written",
               "occurrence": 0
             }
@@ -6870,13 +6911,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "BSB supplies the passive auxiliary."
-        }
-      ]
+      "unmappedTarget": []
     },
     "10:35": {
       "sourceText": "וַיִּשְׁכַּ֤ב יֵהוּא֙ עִם־אֲבֹתָ֔יו וַיִּקְבְּר֥וּ אֹת֖וֹ בְּשֹׁמְר֑וֹן וַיִּמְלֹ֛ךְ יְהוֹאָחָ֥ז בְּנ֖וֹ תַּחְתָּֽיו׃",

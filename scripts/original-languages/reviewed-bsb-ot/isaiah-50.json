@@ -202,24 +202,44 @@
         },
         {
           "sourceTokens": [
-            11,
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "which",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             16
           ],
           "targetPhrases": [
             {
-              "text": "to which",
+              "text": "to",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            14,
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "did I sell",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             15
           ],
           "targetPhrases": [
             {
-              "text": "did I sell you",
+              "text": "you",
               "occurrence": 0
             }
           ]
@@ -253,6 +273,10 @@
             {
               "text": "Why",
               "occurrence": 0
+            },
+            {
+              "text": "Why",
+              "occurrence": 1
             }
           ]
         },
@@ -262,7 +286,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "when I arrived",
+              "text": "I arrived",
               "occurrence": 0
             }
           ]
@@ -284,7 +308,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "when I called",
+              "text": "I called",
               "occurrence": 0
             }
           ]
@@ -295,6 +319,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "Is",
+              "occurrence": 0
+            },
             {
               "text": "too short",
               "occurrence": 0
@@ -307,7 +335,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Is My hand",
+              "text": "My hand",
               "occurrence": 0
             }
           ]
@@ -318,7 +346,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to redeem you",
+              "text": "to redeem",
               "occurrence": 0
             }
           ]
@@ -351,7 +379,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to deliver you",
+              "text": "to deliver",
               "occurrence": 0
             }
           ]
@@ -557,9 +585,24 @@
           "reason": "English location particle in the arrival question"
         },
         {
-          "text": "Why",
+          "text": "when",
+          "occurrence": 0,
+          "reason": "English supplies the time link; בָּאתִי has no conjunction"
+        },
+        {
+          "text": "when",
           "occurrence": 1,
-          "reason": "English repeats the first question word"
+          "reason": "English supplies the time link; קָרָאתִי has no conjunction"
+        },
+        {
+          "text": "you",
+          "occurrence": 0,
+          "reason": "English supplies the object of redeeming"
+        },
+        {
+          "text": "you",
+          "occurrence": 1,
+          "reason": "English supplies the object of delivering"
         }
       ]
     },
@@ -606,6 +649,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
               "text": "sackcloth",
               "occurrence": 0
             }
@@ -617,7 +664,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and make",
+              "text": "make",
               "occurrence": 0
             }
           ]
@@ -747,7 +794,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "He awakens Me",
+              "text": "He awakens",
               "occurrence": 0
             }
           ]
@@ -838,7 +885,13 @@
           "reason": "object marker without separate English wording"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Me",
+          "occurrence": 1,
+          "reason": "English supplies the object; יָעִיר has no suffix here"
+        }
+      ]
     },
     "50:5": {
       "sourceText": "אֲדֹנָ֤י יְהוִה֙ פָּתַֽח־לִ֣י אֹ֔זֶן וְאָנֹכִ֖י לֹ֣א מָרִ֑יתִי אָח֖וֹר לֹ֥א נְסוּגֹֽתִי׃",
@@ -916,7 +969,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "have not been",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -927,7 +980,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "rebellious",
+              "text": "have",
+              "occurrence": 0
+            },
+            {
+              "text": "been rebellious",
               "occurrence": 0
             }
           ]
@@ -949,7 +1006,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "nor have I",
+              "text": "nor",
               "occurrence": 0
             }
           ]
@@ -959,6 +1016,10 @@
             10
           ],
           "targetPhrases": [
+            {
+              "text": "have I",
+              "occurrence": 0
+            },
             {
               "text": "turned",
               "occurrence": 0
@@ -1001,7 +1062,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to those who struck Me",
+              "text": "to those who struck",
               "occurrence": 0
             }
           ]
@@ -1034,7 +1095,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1044,6 +1105,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "I did",
+              "occurrence": 0
+            },
             {
               "text": "hide",
               "occurrence": 0
@@ -1090,6 +1155,11 @@
           "text": "My beard",
           "occurrence": 0,
           "reason": "object made explicit in English"
+        },
+        {
+          "text": "Me",
+          "occurrence": 0,
+          "reason": "English supplies the object; לְמַכִּים has no suffix"
         }
       ]
     },
@@ -1136,7 +1206,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I have not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1146,6 +1216,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "I have",
+              "occurrence": 0
+            },
             {
               "text": "been disgraced",
               "occurrence": 0
@@ -1213,8 +1287,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will not",
-              "occurrence": 0
+              "text": "not",
+              "occurrence": 1
             }
           ]
         },
@@ -1223,6 +1297,10 @@
             16
           ],
           "targetPhrases": [
+            {
+              "text": "I will",
+              "occurrence": 0
+            },
             {
               "text": "be put to shame",
               "occurrence": 0
@@ -1501,7 +1579,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "they will all",
+              "text": "they",
+              "occurrence": 0
+            },
+            {
+              "text": "all",
               "occurrence": 0
             }
           ]
@@ -1522,6 +1604,10 @@
             11
           ],
           "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 0
+            },
             {
               "text": "wear out",
               "occurrence": 0
@@ -1588,8 +1674,13 @@
             {
               "text": "among you",
               "occurrence": 0
+            },
+            {
+              "text": "among you",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the phrase again in the second question."
         },
         {
           "sourceTokens": [
@@ -1663,7 +1754,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in darkness",
+              "text": "darkness",
               "occurrence": 0
             }
           ]
@@ -1740,19 +1831,33 @@
           ],
           "targetPhrases": [
             {
-              "text": "walks",
+              "text": "walks in",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            10,
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "no",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             12
           ],
           "targetPhrases": [
             {
-              "text": "and has no",
+              "text": "has",
               "occurrence": 0
             }
           ]
@@ -1760,11 +1865,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "among you",
-          "occurrence": 1,
-          "reason": "English repeats the addressed group in the second question"
-        },
         {
           "text": "and",
           "occurrence": 0,
@@ -1947,13 +2047,23 @@
         },
         {
           "sourceTokens": [
-            12,
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "will receive",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             14
           ],
           "targetPhrases": [
             {
-              "text": "you will receive",
-              "occurrence": 0
+              "text": "you",
+              "occurrence": 2
             }
           ]
         }

@@ -18,10 +18,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "This",
-              "occurrence": 0
-            },
-            {
               "text": "the word",
               "occurrence": 0
             }
@@ -313,9 +309,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "is",
+          "text": "This is",
           "occurrence": 0,
-          "reason": "supplied copula in the introductory sentence"
+          "reason": "BSB supplies the demonstrative and copula of the heading, as in 30:1, 32:1, 34:1 and 35:1."
         }
       ]
     },
@@ -568,7 +564,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and have not",
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -578,6 +578,10 @@
             9
           ],
           "targetPhrases": [
+            {
+              "text": "have",
+              "occurrence": 1
+            },
             {
               "text": "obeyed",
               "occurrence": 0
@@ -626,7 +630,8 @@
               "text": "thing",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written דבר; read הַדָּבָר “the thing”; BSB's “thing” fits both."
         },
         {
           "sourceTokens": [
@@ -645,11 +650,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and now",
+              "text": "and",
               "occurrence": 0
             },
             {
-              "text": "has fulfilled it",
+              "text": "has fulfilled",
               "occurrence": 0
             }
           ]
@@ -668,6 +673,16 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "now",
+          "occurrence": 0,
+          "reason": "BSB adds “now”."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "BSB supplies the object; וַיָּבֵא has no suffix."
+        },
         {
           "text": "people",
           "occurrence": 0,
@@ -784,7 +799,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Babylon",
+              "text": "Babylon",
               "occurrence": 0
             }
           ]
@@ -795,8 +810,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "then come",
-              "occurrence": 0
+              "text": "come",
+              "occurrence": 1
             }
           ]
         },
@@ -850,7 +865,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Babylon",
+              "text": "Babylon",
               "occurrence": 1
             }
           ]
@@ -1006,6 +1021,10 @@
             {
               "text": "to come",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 1
             }
           ]
         },
@@ -1040,6 +1059,10 @@
             {
               "text": "to come",
               "occurrence": 1
+            },
+            {
+              "text": "to",
+              "occurrence": 4
             }
           ]
         },
@@ -1096,6 +1119,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "then",
+          "occurrence": 0,
+          "reason": "BSB supplies “then” before the command."
+        },
         {
           "text": "were",
           "occurrence": 0,
@@ -1840,22 +1868,11 @@
         },
         {
           "sourceTokens": [
-            25
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 3
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             26
           ],
           "targetPhrases": [
             {
-              "text": "had not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1865,6 +1882,10 @@
             27
           ],
           "targetPhrases": [
+            {
+              "text": "had",
+              "occurrence": 2
+            },
             {
               "text": "been exiled",
               "occurrence": 0
@@ -1938,6 +1959,12 @@
       "unmappedSource": [
         {
           "tokens": [
+            25
+          ],
+          "reason": "BSB joins this relative to “who were the poorest” with “and”."
+        },
+        {
+          "tokens": [
             4
           ],
           "reason": "relative particle implicit in the locative phrase"
@@ -1956,6 +1983,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 3,
+          "reason": "BSB supplies the conjunction; מֵאֲשֶׁר has no ו."
+        },
         {
           "text": "who were",
           "occurrence": 0,
@@ -2141,7 +2173,8 @@
               "text": "of Ephai",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written עופי; read עֵיפַי, which BSB renders “Ephai”."
         },
         {
           "sourceTokens": [
@@ -2311,7 +2344,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "assuring them",
+              "text": "assuring",
               "occurrence": 0
             }
           ]
@@ -2446,7 +2479,13 @@
           "reason": "object marker without separate English wording"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 1,
+          "reason": "BSB supplies the object."
+        }
+      ]
     },
     "40:10": {
       "sourceText": "וַאֲנִ֗י הִנְנִ֤י יֹשֵׁב֙ בַּמִּצְפָּ֔ה לַֽעֲמֹד֙ לִפְנֵ֣י הַכַּשְׂדִּ֔ים אֲשֶׁ֥ר יָבֹ֖אוּ אֵלֵ֑ינוּ וְאַתֶּ֡ם אִסְפוּ֩ יַ֨יִן וְקַ֜יִץ וְשֶׁ֗מֶן וְשִׂ֙מוּ֙ בִּכְלֵיכֶ֔ם וּשְׁב֖וּ בְּעָרֵיכֶ֥ם אֲשֶׁר־תְּפַשְׂתֶּֽם׃",
@@ -2469,7 +2508,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will",
+              "text": "I",
               "occurrence": 0
             }
           ]
@@ -2480,7 +2519,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "stay",
+              "text": "will stay",
               "occurrence": 0
             }
           ]
@@ -2513,7 +2552,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you before",
+              "text": "before",
               "occurrence": 0
             }
           ]
@@ -2623,7 +2662,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "place them",
+              "text": "place",
               "occurrence": 0
             }
           ]
@@ -2682,6 +2721,16 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "you",
+          "occurrence": 0,
+          "reason": "BSB supplies the object."
+        },
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "BSB supplies the object; וְשִׂמוּ has no suffix."
+        },
         {
           "text": "grapes",
           "occurrence": 0,
@@ -2924,10 +2973,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "When",
-              "occurrence": 0
-            },
-            {
               "text": "heard",
               "occurrence": 0
             }
@@ -2954,15 +2999,20 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "When",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "additive force of also remains implicit in the temporal introduction"
-        },
         {
           "tokens": [
             3
@@ -3060,7 +3110,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and came",
+              "text": "and came to",
               "occurrence": 0
             }
           ]
@@ -3071,7 +3121,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the land",
+              "text": "the land",
               "occurrence": 0
             }
           ]
@@ -3137,7 +3187,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of wine",
+              "text": "wine",
               "occurrence": 0
             }
           ]
@@ -3172,7 +3222,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "an abundance",
+              "text": "an abundance of",
               "occurrence": 0
             }
           ]
@@ -3422,7 +3472,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to take",
+              "text": "to take your",
               "occurrence": 0
             }
           ]
@@ -3433,7 +3483,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "your life",
+              "text": "life",
               "occurrence": 0
             }
           ]
@@ -3448,7 +3498,7 @@
               "occurrence": 0
             },
             {
-              "text": "did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3458,6 +3508,10 @@
             17
           ],
           "targetPhrases": [
+            {
+              "text": "did",
+              "occurrence": 0
+            },
             {
               "text": "believe",
               "occurrence": 0
@@ -3658,7 +3712,8 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
@@ -3735,17 +3790,6 @@
         },
         {
           "sourceTokens": [
-            18
-          ],
-          "targetPhrases": [
-            {
-              "text": "will know it",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             19
           ],
           "targetPhrases": [
@@ -3761,7 +3805,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "should he take",
+              "text": "should he take your",
               "occurrence": 0
             }
           ]
@@ -3772,7 +3816,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "your life",
+              "text": "life",
               "occurrence": 0
             }
           ]
@@ -3872,15 +3916,20 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "will know",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "the volitive request conveys the courtesy particle's force"
-        },
         {
           "tokens": [
             12
@@ -3889,6 +3938,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "BSB supplies the object."
+        },
         {
           "text": "people",
           "occurrence": 0,
@@ -4012,7 +4066,8 @@
               "text": "do",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written תעש; read תַּעֲשֵׂה; BSB's “do” fits both."
         },
         {
           "sourceTokens": [

@@ -450,20 +450,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "Israel",
+              "text": "O Israel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The vocative \"O\" goes with the vocative word (rule 63)."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker with no separate Hebrew form."
-        }
-      ]
+      "unmappedTarget": []
     },
     "13:5": {
       "sourceText": "לֹ֤א עֲלִיתֶם֙ בַּפְּרָצ֔וֹת וַתִּגְדְּר֥וּ גָדֵ֖ר עַל־בֵּ֣ית יִשְׂרָאֵ֑ל לַעֲמֹ֥ד בַּמִּלְחָמָ֖ה בְּי֥וֹם יְהוָֽה׃",
@@ -803,10 +798,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Haven’t you",
+              "text": "Haven’t",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The question word carries \"Haven't\" (rules 31, 62)."
         },
         {
           "sourceTokens": [
@@ -814,10 +810,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "seen",
+              "text": "you seen",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The subject \"you\" is in the verb ending (rule 2)."
         },
         {
           "sourceTokens": [
@@ -1248,10 +1245,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "or",
+              "occurrence": 0
+            },
+            {
               "text": "in the register",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of וּבִכְתָב is rendered \"or\" (rule 15)."
         },
         {
           "sourceTokens": [
@@ -1406,17 +1408,6 @@
         },
         {
           "sourceTokens": [
-            15
-          ],
-          "targetPhrases": [
-            {
-              "text": "or",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             16
           ],
           "targetPhrases": [
@@ -1450,6 +1441,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            15
+          ],
+          "reason": "The negative is stated once, in \"not\" before it (rule 42)."
+        },
         {
           "tokens": [
             17
@@ -1625,14 +1622,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
               "text": "tell",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"tell\" absorbs the adjacent אֶל \"to\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1740,12 +1739,6 @@
       "unmappedSource": [
         {
           "tokens": [
-            1
-          ],
-          "reason": "Tell governs a direct recipient in the English."
-        },
-        {
-          "tokens": [
             8
           ],
           "reason": "BSB recasts the address to the stones as a first-person sending clause."
@@ -1829,7 +1822,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you covered it",
+              "text": "you covered",
               "occurrence": 0
             }
           ]
@@ -1881,6 +1874,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "supplied object (rule 27)"
+        },
         {
           "text": "is",
           "occurrence": 0,
@@ -2099,14 +2097,16 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
               "text": "you whitewashed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "טַחְתֶּם תָּפֵל \"you plastered with whitewash\" is \"you whitewashed\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -2151,7 +2151,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "The city will fall",
+              "text": "will fall",
               "occurrence": 0
             }
           ]
@@ -2257,15 +2257,14 @@
             3
           ],
           "reason": "English contact relative omits its pronoun."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Wall falling is implied by BSB's leveling action. The later feminine fall is printed of the city."
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "The city",
+          "occurrence": 0,
+          "reason": "BSB names the subject given only by the verb ending of וְנָפְלָה (rule 14)."
+        },
         {
           "text": "am",
           "occurrence": 0,
@@ -2947,7 +2946,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of people of",
+              "text": "of",
               "occurrence": 0
             },
             {
@@ -3010,6 +3009,16 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "people",
+          "occurrence": 0,
+          "reason": "supplied noun (rule 34)"
+        },
+        {
+          "text": "of",
+          "occurrence": 1,
+          "reason": "goes with the supplied \"people\""
+        },
         {
           "text": "them that",
           "occurrence": 0,
@@ -3163,7 +3172,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "should not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3174,10 +3183,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "should",
+              "occurrence": 0
+            },
+            {
               "text": "have died",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The auxiliary goes with the verb; the negative keeps \"not\" (rule 31)."
         },
         {
           "sourceTokens": [
@@ -3218,7 +3232,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "should not",
+              "text": "not",
               "occurrence": 1
             }
           ]
@@ -3229,10 +3243,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "should",
+              "occurrence": 1
+            },
+            {
               "text": "have lived",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The auxiliary goes with the verb; the negative keeps \"not\" (rule 31)."
         },
         {
           "sourceTokens": [
@@ -3761,8 +3780,13 @@
             {
               "text": "Because",
               "occurrence": 0
+            },
+            {
+              "text": "because",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The second \"because\" restates יַעַן (rule 32)."
         },
         {
           "sourceTokens": [
@@ -3879,7 +3903,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and because you have encouraged",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "you have encouraged",
               "occurrence": 0
             }
           ]

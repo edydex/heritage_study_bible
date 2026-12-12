@@ -777,7 +777,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "rested on them",
+              "text": "on them",
               "occurrence": 0
             }
           ]
@@ -789,6 +789,11 @@
           "text": "The Sea",
           "occurrence": 0,
           "reason": "English names the object under discussion as the first clause's subject."
+        },
+        {
+          "text": "rested",
+          "occurrence": 0,
+          "reason": "English supplies a verb in the verbless clause (rule 34)."
         }
       ]
     },
@@ -802,10 +807,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "It",
+              "occurrence": 0
+            },
+            {
               "text": "thick",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix \"its\" (its thickness) is rendered as the subject \"It\"."
         },
         {
           "sourceTokens": [
@@ -896,8 +906,13 @@
             {
               "text": "like",
               "occurrence": 0
+            },
+            {
+              "text": "like",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states \"like\" again before the blossom."
         },
         {
           "sourceTokens": [
@@ -943,19 +958,14 @@
       ],
       "unmappedTarget": [
         {
-          "text": "It was",
+          "text": "was",
           "occurrence": 0,
-          "reason": "English supplies the subject and first copula."
+          "reason": "English supplies the first copula."
         },
         {
           "text": "was",
           "occurrence": 1,
           "reason": "English supplies the copula before the rim’s description."
-        },
-        {
-          "text": "like",
-          "occurrence": 1,
-          "reason": "English repeats the comparison marker to describe the blossom."
         },
         {
           "text": "It",
@@ -1545,6 +1555,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 1
+            },
+            {
               "text": "the doors",
               "occurrence": 0
             }
@@ -1582,7 +1596,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he overlaid",
+              "text": "he overlaid",
               "occurrence": 0
             },
             {
@@ -1725,7 +1739,8 @@
               "text": "Huram",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written חירם; read חוּרָם, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1832,8 +1847,7 @@
         },
         {
           "sourceTokens": [
-            8,
-            10
+            8
           ],
           "targetPhrases": [
             {
@@ -1848,6 +1862,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            10
+          ],
+          "reason": "\"To do\" is left unsaid in \"finished\" (rule 49)."
+        },
         {
           "tokens": [
             2,
@@ -1947,10 +1967,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "the",
-              "occurrence": 3
-            },
-            {
               "text": "sets of network",
               "occurrence": 0
             }
@@ -1962,7 +1978,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "two",
+              "text": "the two",
               "occurrence": 2
             }
           ]
@@ -2342,10 +2358,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "the",
-              "occurrence": 1
-            },
-            {
               "text": "oxen",
               "occurrence": 0
             }
@@ -2358,7 +2370,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "twelve",
+              "text": "the twelve",
               "occurrence": 0
             }
           ]
@@ -2773,7 +2785,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "could not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2783,6 +2795,10 @@
             9
           ],
           "targetPhrases": [
+            {
+              "text": "could",
+              "occurrence": 0
+            },
             {
               "text": "be determined",
               "occurrence": 0

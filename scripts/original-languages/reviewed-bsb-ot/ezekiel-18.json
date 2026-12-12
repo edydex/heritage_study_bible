@@ -711,17 +711,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "or",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
@@ -803,7 +792,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "during her period",
+              "text": "during",
+              "occurrence": 0
+            },
+            {
+              "text": "period",
               "occurrence": 0
             }
           ]
@@ -847,7 +840,6 @@
         },
         {
           "sourceTokens": [
-            4,
             6
           ],
           "targetPhrases": [
@@ -893,9 +885,27 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "or",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ו is rendered by \"or\"; the eyes are in \"look\", the English of נָשָׂא (rule 49)."
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            5
+          ],
+          "reason": "The negative is shared from the first clause; English states \"not\" once."
+        },
         {
           "tokens": [
             11
@@ -909,7 +919,13 @@
           "reason": "The last negative is shared across coordinated activities."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "her",
+          "occurrence": 0,
+          "reason": "Supplied possessive; נִדָּה has no suffix (rule 28)."
+        }
+      ]
     },
     "18:7": {
       "sourceText": "וְאִישׁ֙ לֹ֣א יוֹנֶ֔ה חֲבֹלָת֥וֹ חוֹב֙ יָשִׁ֔יב גְּזֵלָ֖ה לֹ֣א יִגְזֹ֑ל לַחְמוֹ֙ לְרָעֵ֣ב יִתֵּ֔ן וְעֵירֹ֖ם יְכַסֶּה־בָּֽגֶד׃",
@@ -954,7 +970,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but restores",
+              "text": "restores",
               "occurrence": 0
             }
           ]
@@ -998,7 +1014,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but gives",
+              "text": "gives",
               "occurrence": 0
             }
           ]
@@ -1094,7 +1110,18 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "but",
+          "occurrence": 0,
+          "reason": "English contrast with no ו behind it; יָשִׁיב has none."
+        },
+        {
+          "text": "but",
+          "occurrence": 1,
+          "reason": "English contrast with no ו behind it; יִתֵּן has none."
+        }
+      ]
     },
     "18:8": {
       "sourceText": "בַּנֶּ֣שֶׁךְ לֹֽא־יִתֵּ֗ן וְתַרְבִּית֙ לֹ֣א יִקָּ֔ח מֵעָ֖וֶל יָשִׁ֣יב יָד֑וֹ מִשְׁפַּ֤ט אֱמֶת֙ יַֽעֲשֶׂ֔ה בֵּ֥ין אִ֖ישׁ לְאִֽישׁ׃",
@@ -2177,7 +2204,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and does not",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2198,6 +2229,10 @@
             12
           ],
           "targetPhrases": [
+            {
+              "text": "does",
+              "occurrence": 0
+            },
             {
               "text": "do",
               "occurrence": 0
@@ -2265,17 +2300,6 @@
           "targetPhrases": [
             {
               "text": "the mountain",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "or",
               "occurrence": 0
             }
           ]
@@ -2374,7 +2398,6 @@
         },
         {
           "sourceTokens": [
-            4,
             6
           ],
           "targetPhrases": [
@@ -2409,9 +2432,27 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "or",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ו is rendered by \"or\"; the eyes are in \"look\", the English of נָשָׂא (rule 49)."
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            5
+          ],
+          "reason": "The negative is shared from the first clause; English states \"not\" once."
+        },
         {
           "tokens": [
             11
@@ -2667,7 +2708,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and follows",
+              "text": "follows",
               "occurrence": 0
             }
           ]
@@ -2822,6 +2863,11 @@
           "text": "and",
           "occurrence": 0,
           "reason": "English supplies the conjunction before the interest clause."
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "The list \"and\" has no ו behind it; הָלָךְ has none."
         }
       ]
     },
@@ -2868,7 +2914,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his brother",
+              "text": "brother",
               "occurrence": 0
             }
           ]
@@ -2997,6 +3043,11 @@
           "text": "was",
           "occurrence": 0,
           "reason": "English copula supplied for what was wrong."
+        },
+        {
+          "text": "his",
+          "occurrence": 2,
+          "reason": "Supplied possessive; אָח has no suffix (rule 28)."
         }
       ]
     },
@@ -3368,7 +3419,8 @@
               "text": "of the wicked man",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written רשע; read הָרָשָׁע, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3524,7 +3576,8 @@
               "text": "the sins",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written חטאתו; read חַטֹּאתָיו, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3997,7 +4050,8 @@
               "text": "of the righteous acts",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written צדקתו; read צִדְקֹתָיו, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -4305,7 +4359,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
           ]
@@ -4328,7 +4382,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "unjust",
+              "text": "is unjust",
               "occurrence": 0
             }
           ]
@@ -4340,8 +4394,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "unjust",
-              "occurrence": 1
+              "text": "are unjust",
+              "occurrence": 0
             }
           ]
         }
@@ -4349,24 +4403,19 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker without a separate Hebrew form."
-        },
-        {
           "text": "Is it",
           "occurrence": 0,
           "reason": "English cleft supplied in the question."
         },
         {
-          "text": "that is",
+          "text": "that",
           "occurrence": 0,
-          "reason": "English cleft complement with its auxiliary."
+          "reason": "English cleft relative."
         },
         {
-          "text": "that are",
-          "occurrence": 0,
-          "reason": "English cleft complement with its auxiliary."
+          "text": "that",
+          "occurrence": 1,
+          "reason": "English cleft relative."
         }
       ]
     },
@@ -4668,7 +4717,8 @@
               "text": "and turned",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וישוב; read וַיָּשָׁב, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -4892,6 +4942,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "Are",
+              "occurrence": 0
+            },
+            {
               "text": "unjust",
               "occurrence": 0
             }
@@ -4903,8 +4957,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
-              "occurrence": 1
+              "text": "O house",
+              "occurrence": 0
             }
           ]
         },
@@ -4915,8 +4969,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "unjust",
-              "occurrence": 1
+              "text": "are unjust",
+              "occurrence": 0
             }
           ]
         }
@@ -4924,19 +4978,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "O",
+          "text": "that",
           "occurrence": 0,
-          "reason": "English vocative marker without a separate Hebrew form."
-        },
-        {
-          "text": "Are",
-          "occurrence": 0,
-          "reason": "English copula supplied at the start of the first question."
-        },
-        {
-          "text": "that are",
-          "occurrence": 0,
-          "reason": "English cleft complement with its auxiliary."
+          "reason": "English cleft relative."
         }
       ]
     },
@@ -5115,7 +5159,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
           ]
@@ -5164,11 +5208,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker without a separate Hebrew form."
-        },
         {
           "text": "your",
           "occurrence": 1,
@@ -5348,7 +5387,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
           ]
@@ -5374,13 +5413,7 @@
           "reason": "The pronoun for the transgressions is implicit after committed."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker without a separate Hebrew form."
-        }
-      ]
+      "unmappedTarget": []
     },
     "18:32": {
       "sourceText": "כִּ֣י לֹ֤א אֶחְפֹּץ֙ בְּמ֣וֹת הַמֵּ֔ת נְאֻ֖ם אֲדֹנָ֣י יְהוִ֑ה וְהָשִׁ֖יבוּ וִֽחְיֽוּ׃",

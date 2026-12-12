@@ -734,10 +734,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "he",
+              "text": "has",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The pronoun of the verbless clause “and he is leprous” is rendered by BSB's “has” (rule 35)."
         },
         {
           "sourceTokens": [
@@ -767,7 +768,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "may",
+              "text": "he may",
               "occurrence": 0
             },
             {
@@ -819,11 +820,6 @@
           "text": "If",
           "occurrence": 0,
           "reason": "BSB puts the case into a conditional clause."
-        },
-        {
-          "text": "has",
-          "occurrence": 0,
-          "reason": "BSB recasts the predicate describing the skin condition as possession."
         }
       ]
     },
@@ -899,17 +895,6 @@
         },
         {
           "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "that",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             14
           ],
           "targetPhrases": [
@@ -933,7 +918,29 @@
         },
         {
           "sourceTokens": [
-            12
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "the uncleanness",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "that",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            7
           ],
           "targetPhrases": [
             {
@@ -948,22 +955,11 @@
         },
         {
           "sourceTokens": [
-            13
+            8
           ],
           "targetPhrases": [
             {
               "text": "him",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            15
-          ],
-          "targetPhrases": [
-            {
-              "text": "the uncleanness",
               "occurrence": 0
             }
           ]
@@ -972,11 +968,11 @@
       "unmappedSource": [
         {
           "tokens": [
-            6,
-            7,
-            8
+            11,
+            12,
+            13
           ],
-          "reason": "BSB omits the first repeat of the relative clause about uncleanness."
+          "reason": "BSB states the relative clause once; its English goes with the first occurrence (rule 42)."
         }
       ],
       "unmappedTarget": [
@@ -1608,7 +1604,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "or his hired hand",
+              "text": "or",
+              "occurrence": 0
+            },
+            {
+              "text": "hired hand",
               "occurrence": 0
             }
           ]
@@ -1618,6 +1618,10 @@
             9
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 1
+            },
             {
               "text": "eat",
               "occurrence": 1
@@ -1643,10 +1647,6 @@
             {
               "text": "No",
               "occurrence": 0
-            },
-            {
-              "text": "may",
-              "occurrence": 0
             }
           ]
         },
@@ -1655,6 +1655,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 0
+            },
             {
               "text": "eat",
               "occurrence": 0
@@ -1678,7 +1682,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "nor may",
+              "text": "nor",
               "occurrence": 0
             }
           ]
@@ -1690,6 +1694,11 @@
           "text": "a priest’s family",
           "occurrence": 0,
           "reason": "BSB explains those excluded by the term for an outsider."
+        },
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "שָׂכִיר has no pronoun suffix (rule 28)."
         }
       ]
     },
@@ -2218,10 +2227,6 @@
             {
               "text": "no",
               "occurrence": 1
-            },
-            {
-              "text": "may",
-              "occurrence": 1
             }
           ]
         },
@@ -2230,6 +2235,10 @@
             20
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 1
+            },
             {
               "text": "share",
               "occurrence": 1
@@ -2356,10 +2365,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "to",
+              "text": "to its value",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders עָלָיו “upon it” as “to its value”, as in 27:27."
         },
         {
           "sourceTokens": [
@@ -2381,13 +2391,7 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "its value",
-          "occurrence": 0,
-          "reason": "BSB names what the fractional addition is applied to."
-        }
-      ]
+      "unmappedTarget": []
     },
     "22:15": {
       "sourceText": "וְלֹ֣א יְחַלְּל֔וּ אֶת־קָדְשֵׁ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל אֵ֥ת אֲשֶׁר־יָרִ֖ימוּ לַיהוָֽה׃",

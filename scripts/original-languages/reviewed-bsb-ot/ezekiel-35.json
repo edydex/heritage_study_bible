@@ -203,7 +203,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that this is what",
+              "text": "this is what",
               "occurrence": 0
             }
           ]
@@ -328,7 +328,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Mount",
+              "text": "O Mount",
               "occurrence": 0
             }
           ]
@@ -371,9 +371,9 @@
           "reason": "supplied copula"
         },
         {
-          "text": "O",
+          "text": "that",
           "occurrence": 0,
-          "reason": "English vocative marker"
+          "reason": "BSB supplies a conjunction to introduce the message (rule 14)."
         }
       ]
     },
@@ -387,7 +387,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "ruins",
+              "text": "into ruins",
               "occurrence": 0
             }
           ]
@@ -487,10 +487,6 @@
           "targetPhrases": [
             {
               "text": "I will turn",
-              "occurrence": 0
-            },
-            {
-              "text": "into",
               "occurrence": 0
             }
           ]
@@ -647,7 +643,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "of their punishment",
+              "text": "of",
+              "occurrence": 1
+            },
+            {
+              "text": "punishment",
               "occurrence": 0
             }
           ]
@@ -672,7 +672,13 @@
           "reason": "unrendered direct-object marker"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 1,
+          "reason": "BSB supplies the possessive; עֲוֺן has no suffix (rule 28)."
+        }
+      ]
     },
     "35:6": {
       "sourceText": "לָכֵ֣ן חַי־אָ֗נִי נְאֻם֙ אֲדֹנָ֣י יְהוִ֔ה כִּֽי־לְדָ֥ם אֶעֶשְׂךָ֖ וְדָ֣ם יִרְדֲּפֶ֑ךָ אִם־לֹ֥א דָ֛ם שָׂנֵ֖אתָ וְדָ֥ם יִרְדֲּפֶֽךָ׃",
@@ -853,8 +859,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "you",
-              "occurrence": 2
+              "text": "you did",
+              "occurrence": 0
             },
             {
               "text": "hate",
@@ -871,13 +877,7 @@
           "reason": "introductory clause marker implicit after the oath"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "did",
-          "occurrence": 0,
-          "reason": "supplied English negative auxiliary"
-        }
-      ]
+      "unmappedTarget": []
     },
     "35:7": {
       "sourceText": "וְנָֽתַתִּי֙ אֶת־הַ֣ר שֵׂעִ֔יר לְשִֽׁמְמָ֖ה וּשְׁמָמָ֑ה וְהִכְרַתִּ֥י מִמֶּ֖נּוּ עֹבֵ֥ר וָשָֽׁב׃",
@@ -962,25 +962,16 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "and go",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            8,
             9
           ],
           "targetPhrases": [
             {
-              "text": "those who come",
+              "text": "those who come and go",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "עֹבֵר וָשָׁב (passing and returning) is the pair BSB renders \"those who come and go\" (rule 18)."
         }
       ],
       "unmappedSource": [
@@ -1005,6 +996,10 @@
             {
               "text": "I will fill",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 0
             }
           ]
         },
@@ -1025,7 +1020,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with the slain",
+              "text": "the slain",
               "occurrence": 0
             }
           ]
@@ -1244,7 +1239,8 @@
               "text": "be inhabited",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written תישבנה (will be inhabited); BSB follows the written form against the qere תָשֹׁבְנָה (will return)."
         }
       ],
       "unmappedSource": [],
@@ -1387,7 +1383,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "two",
+              "text": "These two",
               "occurrence": 0
             }
           ]
@@ -1407,13 +1403,7 @@
           "reason": "second numeral implicit in the coordinated English nouns"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "These",
-          "occurrence": 0,
-          "reason": "supplied demonstrative"
-        }
-      ]
+      "unmappedTarget": []
     },
     "35:11": {
       "sourceText": "לָכֵ֣ן חַי־אָ֗נִי נְאֻם֮ אֲדֹנָ֣י יְהוִה֒ וְעָשִׂ֗יתִי כְּאַפְּךָ֙ וּכְקִנְאָ֣תְךָ֔ אֲשֶׁ֣ר עָשִׂ֔יתָה מִשִּׂנְאָתֶ֖יךָ בָּ֑ם וְנוֹדַ֥עְתִּי בָ֖ם כַּאֲשֶׁ֥ר אֶשְׁפְּטֶֽךָ׃",
@@ -1469,7 +1459,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will treat you",
+              "text": "I will treat",
               "occurrence": 0
             }
           ]
@@ -1608,7 +1598,13 @@
           "reason": "relative implicit in the following English clause"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "you",
+          "occurrence": 0,
+          "reason": "BSB supplies the object; וְעָשִׂיתִי has no suffix (rule 27)."
+        }
+      ]
     },
     "35:12": {
       "sourceText": "וְֽיָדַעְתָּ֮ כִּֽי־אֲנִ֣י יְהוָה֒ שָׁמַ֣עְתִּי׀ אֶת־כָּל־נָאָֽצוֹתֶ֗יךָ אֲשֶׁ֥ר אָמַ֛רְתָּ עַל־הָרֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֣ר׀ שממה לָ֥נוּ נִתְּנ֖וּ לְאָכְלָֽה׃",
@@ -1785,10 +1781,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "desolate",
+              "text": "They are desolate",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שממה; read שָׁמֵמוּ (they are desolate), which BSB renders."
         }
       ],
       "unmappedSource": [
@@ -1810,16 +1807,6 @@
           "text": "when",
           "occurrence": 0,
           "reason": "supplied connector introducing the quote"
-        },
-        {
-          "text": "They",
-          "occurrence": 0,
-          "reason": "supplied subject"
-        },
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "supplied copula"
         }
       ]
     },
@@ -2031,7 +2018,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "whole",
+              "text": "the whole",
               "occurrence": 0
             }
           ]
@@ -2041,10 +2028,6 @@
             6
           ],
           "targetPhrases": [
-            {
-              "text": "the",
-              "occurrence": 1
-            },
             {
               "text": "earth",
               "occurrence": 0
@@ -2253,7 +2236,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Mount",
+              "text": "O Mount",
               "occurrence": 0
             }
           ]
@@ -2287,11 +2270,6 @@
           "text": "so will",
           "occurrence": 1,
           "reason": "supplied English resumption of the previous predicate"
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
         },
         {
           "text": "am",

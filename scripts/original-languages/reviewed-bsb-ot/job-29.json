@@ -127,10 +127,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "when",
-              "occurrence": 0
-            },
-            {
               "text": "watched over me",
               "occurrence": 0
             }
@@ -138,7 +134,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "when",
+          "occurrence": 0,
+          "reason": "English supplies the relative; יִשְׁמְרֵנִי has no conjunction."
+        }
+      ]
     },
     "29:3": {
       "sourceText": "בְּהִלּ֣וֹ נֵ֭רוֹ עֲלֵ֣י רֹאשִׁ֑י לְ֝אוֹרוֹ אֵ֣לֶךְ חֹֽשֶׁךְ׃",
@@ -1005,19 +1007,26 @@
         },
         {
           "sourceTokens": [
-            6,
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "helper",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             7
           ],
           "targetPhrases": [
             {
               "text": "who had",
               "occurrence": 0
-            },
-            {
-              "text": "helper",
-              "occurrence": 0
             }
-          ]
+          ],
+          "note": "had renders the possessive ל of לוֹ."
         }
       ],
       "unmappedSource": [],
@@ -1717,7 +1726,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Men listened",
+              "text": "listened",
               "occurrence": 0
             }
           ]
@@ -1768,7 +1777,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Men",
+          "occurrence": 0,
+          "reason": "English supplies the subject the Hebrew gives only by the verb ending."
+        }
+      ]
     },
     "29:22": {
       "sourceText": "אַחֲרֵ֣י דְ֭בָרִי לֹ֣א יִשְׁנ֑וּ וְ֝עָלֵ֗ימוֹ תִּטֹּ֥ף מִלָּתִֽי׃",
@@ -1852,16 +1867,18 @@
             {
               "text": "settled",
               "occurrence": 0
-            },
-            {
-              "text": "like dew",
-              "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "like dew",
+          "occurrence": 0,
+          "reason": "English adds the image; תִּטֹּף (drips) has no comparison word."
+        }
+      ]
     },
     "29:23": {
       "sourceText": "וְיִֽחֲל֣וּ כַמָּטָ֣ר לִ֑י וּ֝פִיהֶ֗ם פָּעֲר֥וּ לְמַלְקֽוֹשׁ׃",
@@ -1943,7 +1960,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "If I smiled",
+              "text": "I smiled",
               "occurrence": 0
             }
           ]
@@ -2022,6 +2039,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "If",
+          "occurrence": 0,
+          "reason": "English makes the clause conditional; אֶשְׂחַק has no conjunction."
+        },
         {
           "text": "it",
           "occurrence": 0,

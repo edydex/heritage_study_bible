@@ -58,33 +58,11 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "In",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "year",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
             {
-              "text": "on the first day",
+              "text": "on the first",
               "occurrence": 0
             }
           ]
@@ -121,16 +99,23 @@
         },
         {
           "tokens": [
-            2
+            1,
+            2,
+            3
           ],
-          "reason": "The two written number words give eleventh for the year. BSB uses eleventh for an otherwise unspecified month and twelfth for the year."
+          "reason": "Variant place ezek-26-1: the Masoretic \"in the eleventh year\" stays unlinked, as BSB prints another reading (rule 12)."
         }
       ],
       "unmappedTarget": [
         {
-          "text": "the eleventh month of the twelfth",
+          "text": "In the eleventh month of the twelfth year",
           "occurrence": 0,
-          "reason": "BSB prints its reconstructed date. The Hebrew specifies the eleventh year and the first day of an unnamed month. Swete main agrees with the Hebrew, while Alexandrinus has the twelfth year."
+          "reason": "BSB follows the twelfth year of Codex Alexandrinus (its note: likely reading of the original Hebrew text; place ezek-26-1)."
+        },
+        {
+          "text": "day",
+          "occurrence": 0,
+          "reason": "Supplied in the date; the Hebrew has no יוֹם (rule 34)."
         }
       ]
     },
@@ -815,6 +800,10 @@
             {
               "text": "and the villages",
               "occurrence": 0
+            },
+            {
+              "text": "her",
+              "occurrence": 0
             }
           ]
         },
@@ -824,7 +813,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "on her mainland",
+              "text": "on",
+              "occurrence": 0
+            },
+            {
+              "text": "mainland",
               "occurrence": 0
             }
           ]
@@ -979,6 +972,10 @@
             {
               "text": "Behold",
               "occurrence": 0
+            },
+            {
+              "text": "I",
+              "occurrence": 0
             }
           ]
         },
@@ -988,7 +985,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will bring",
+              "text": "will bring",
               "occurrence": 0
             }
           ]
@@ -1257,7 +1254,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his shields",
+              "text": "shields",
               "occurrence": 0
             }
           ]
@@ -1321,6 +1318,11 @@
           "text": "walls",
           "occurrence": 0,
           "reason": "BSB specifies the destination of the ramp as the city's walls. Hebrew says it is heaped up against you."
+        },
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "Supplied possessive; צִנָּה has no suffix (rule 28)."
         }
       ]
     },
@@ -1423,7 +1425,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "His multitude",
+              "text": "multitude",
               "occurrence": 0
             }
           ]
@@ -1433,6 +1435,10 @@
             1
           ],
           "targetPhrases": [
+            {
+              "text": "His",
+              "occurrence": 0
+            },
             {
               "text": "of horses",
               "occurrence": 0
@@ -1878,10 +1884,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "your",
-              "occurrence": 3
-            },
-            {
               "text": "homes",
               "occurrence": 0
             }
@@ -1893,7 +1895,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "beautiful",
+              "text": "your beautiful",
               "occurrence": 0
             }
           ]
@@ -2093,7 +2095,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and you will become",
+              "text": "you will become",
               "occurrence": 0
             }
           ]
@@ -2210,7 +2212,13 @@
           "reason": "BSB's never carries the lasting scope that Hebrew states with the final word again."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The Hebrew has no ו here; תִּהְיֶה stands without one."
+        }
+      ]
     },
     "26:15": {
       "sourceText": "כֹּ֥ה אָמַ֛ר אֲדֹנָ֥י יְהוִ֖ה לְצ֑וֹר הֲלֹ֣א׀ מִקּ֣וֹל מַפַּלְתֵּ֗ךְ בֶּאֱנֹ֨ק חָלָ֜ל בֵּהָ֤רֵֽג הֶ֙רֶג֙ בְּתוֹכֵ֔ךְ יִרְעֲשׁ֖וּ הָאִיִּֽים׃",
@@ -2513,7 +2521,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with terror",
+              "text": "terror",
               "occurrence": 0
             }
           ]
@@ -2524,7 +2532,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Clothed",
+              "text": "Clothed with",
               "occurrence": 0
             }
           ]
@@ -3359,6 +3367,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "like the",
+              "occurrence": 0
+            },
+            {
               "text": "ruins",
               "occurrence": 0
             }
@@ -3370,7 +3382,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "like the ancient",
+              "text": "ancient",
               "occurrence": 0
             }
           ]

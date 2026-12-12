@@ -150,7 +150,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Jacob",
+              "text": "O Jacob",
               "occurrence": 0
             }
           ]
@@ -161,7 +161,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Israel",
+              "text": "O Israel",
               "occurrence": 0
             }
           ]
@@ -172,7 +172,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I have called you",
+              "text": "I have called",
               "occurrence": 0
             }
           ]
@@ -192,14 +192,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English marks the address to Jacob"
-        },
-        {
-          "text": "O",
-          "occurrence": 1,
-          "reason": "English marks the address to Israel"
+          "text": "you",
+          "occurrence": 3,
+          "reason": "English supplies the object of calling; קָרָאתִי has no suffix"
         },
         {
           "text": "are",
@@ -645,7 +640,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and honored",
+              "text": "honored",
               "occurrence": 0
             }
           ]
@@ -759,7 +754,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "English coordinates the two predicates; נִכְבַּדְתָּ has no ו"
+        }
+      ]
     },
     "43:5": {
       "sourceText": "אַל־תִּירָ֖א כִּ֣י אִתְּךָ־אָ֑נִי מִמִּזְרָח֙ אָבִ֣יא זַרְעֶ֔ךָ וּמִֽמַּעֲרָ֖ב אֲקַבְּצֶֽךָּ׃",
@@ -1997,10 +1998,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "that",
+              "occurrence": 0
+            },
+            {
               "text": "I",
               "occurrence": 2
             }
-          ]
+          ],
+          "note": "BSB renders the ו of וַאֲנִי as \"that\"."
         }
       ],
       "unmappedSource": [],
@@ -2009,11 +2015,6 @@
           "text": "alone",
           "occurrence": 0,
           "reason": "English makes explicit the exclusivity expressed in the denial of another god"
-        },
-        {
-          "text": "that",
-          "occurrence": 0,
-          "reason": "English introduces the content of the testimony with a complement marker"
         },
         {
           "text": "are",
@@ -2254,7 +2255,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "all",
+              "text": "them all",
               "occurrence": 0
             }
           ]
@@ -2327,13 +2328,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "them",
-          "occurrence": 0,
-          "reason": "English supplies the unspoken object of bringing down"
-        }
-      ]
+      "unmappedTarget": []
     },
     "43:15": {
       "sourceText": "אֲנִ֥י יְהוָ֖ה קְדֽוֹשְׁכֶ֑ם בּוֹרֵ֥א יִשְׂרָאֵ֖ל מַלְכְּכֶֽם׃",
@@ -3263,7 +3258,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Jacob",
+              "text": "O Jacob",
               "occurrence": 0
             }
           ]
@@ -3274,25 +3269,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "Israel",
+              "text": "O Israel",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English marks direct address to Jacob"
-        },
-        {
-          "text": "O",
-          "occurrence": 1,
-          "reason": "English marks direct address to Israel"
-        }
-      ]
+      "unmappedTarget": []
     },
     "43:23": {
       "sourceText": "לֹֽא־הֵבֵ֤יאתָ לִּי֙ שֵׂ֣ה עֹלֹתֶ֔יךָ וּזְבָחֶ֖יךָ לֹ֣א כִבַּדְתָּ֑נִי לֹ֤א הֶעֱבַדְתִּ֙יךָ֙ בְּמִנְחָ֔ה וְלֹ֥א הוֹגַעְתִּ֖יךָ בִּלְבוֹנָֽה׃",

@@ -990,7 +990,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and set it up",
+              "text": "and set",
+              "occurrence": 0
+            },
+            {
+              "text": "up",
               "occurrence": 0
             }
           ]
@@ -1283,6 +1287,11 @@
           "text": "Manasseh even took",
           "occurrence": 0,
           "reason": "The rendering expands the single setting verb into two actions; the literal noun under the table phrase is the carving."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "BSB resumes the pole as the object of \"set up\"; וַיָּשֶׂם has no suffix (rule 27)."
         }
       ]
     },
@@ -1703,15 +1712,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "the people did",
+              "text": "did",
               "occurrence": 0
             },
             {
               "text": "listen",
               "occurrence": 0
             }
-          ],
-          "note": "BSB names the common-noun referent of the plural subject ending."
+          ]
         },
         {
           "sourceTokens": [
@@ -1734,7 +1742,13 @@
           "reason": "Direct-object marker for evil with no independent English word."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "the people",
+          "occurrence": 0,
+          "reason": "BSB names the subject that the Hebrew gives only by the verb ending (rule 14)."
+        }
+      ]
     },
     "21:10": {
       "sourceText": "וַיְדַבֵּ֧ר יְהוָ֛ה בְּיַד־עֲבָדָ֥יו הַנְּבִיאִ֖ים לֵאמֹֽר׃",
@@ -2146,7 +2160,8 @@
               "text": "who hear it",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שמעיו \"its hearers\"; read שֹׁמְעָהּ \"who hears it\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3145,6 +3160,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "written",
               "occurrence": 0
             }
@@ -3221,13 +3240,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "English adds the copula in the question; the Hebrew supplies “they” and the passive participle."
-        }
-      ]
+      "unmappedTarget": []
     },
     "21:18": {
       "sourceText": "וַיִּשְׁכַּ֤ב מְנַשֶּׁה֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵ֥ר בְּגַן־בֵּית֖וֹ בְּגַן־עֻזָּ֑א וַיִּמְלֹ֛ךְ אָמ֥וֹן בְּנ֖וֹ תַּחְתָּֽיו׃",
@@ -4278,6 +4291,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "written",
               "occurrence": 0
             }
@@ -4334,11 +4351,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "along with his accomplishments",
+              "text": "his accomplishments",
               "occurrence": 0
             }
           ],
-          "note": "The Hebrew relative and verb give “what he did”; English includes it in the opening description."
+          "note": "The Hebrew relative and verb give “what he did”."
         },
         {
           "sourceTokens": [
@@ -4356,9 +4373,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "are",
+          "text": "along with",
           "occurrence": 0,
-          "reason": "Supplied copula in the written-record question."
+          "reason": "English supplies the connector before the accomplishments; there is no ו here."
         }
       ]
     },

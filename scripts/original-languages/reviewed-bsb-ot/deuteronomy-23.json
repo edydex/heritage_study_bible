@@ -1596,23 +1596,24 @@
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
               "text": "to go",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "וְיָצָאתָ שָׁמָּה (and you shall go out there) is \"to go\" (rule 57)."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            6,
             7
           ],
-          "reason": "Going there outside refers to the place already specified."
+          "reason": "חוּץ (outside) repeats מִחוּץ, which BSB states once (rule 42)."
         }
       ],
       "unmappedTarget": [
@@ -1711,6 +1712,7 @@
         },
         {
           "sourceTokens": [
+            10,
             11
           ],
           "targetPhrases": [
@@ -1718,7 +1720,8 @@
               "text": "and cover up",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "וְשַׁבְתָּ וְכִסִּיתָ (and turn back and cover) is \"and cover up\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1744,12 +1747,6 @@
             9
           ],
           "reason": "The digging tool is understood from the opening requirement."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "The turn back is implicit before covering the excrement."
         },
         {
           "tokens": [
@@ -2242,8 +2239,7 @@
         },
         {
           "sourceTokens": [
-            2,
-            7
+            2
           ],
           "targetPhrases": [
             {
@@ -2298,6 +2294,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            7
+          ],
+          "reason": "קָדֵשׁ (male shrine prostitute), parallel to קְדֵשָׁה, is stated once in \"a shrine prostitute\" (rule 42)."
+        },
         {
           "tokens": [
             6
@@ -2501,6 +2503,7 @@
         },
         {
           "sourceTokens": [
+            15,
             16
           ],
           "targetPhrases": [
@@ -2508,17 +2511,11 @@
               "text": "both",
               "occurrence": 0
             }
-          ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            15
           ],
-          "reason": "The emphasis is implicit in “both”."
+          "note": "גַּם־שְׁנֵיהֶם (even both of them) is \"both\", as in 22:22."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "whether",
@@ -2626,7 +2623,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "other type of loan",
+              "text": "type of loan",
               "occurrence": 0
             }
           ]
@@ -2642,6 +2639,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "other",
+          "occurrence": 0,
+          "reason": "Supplied qualifier with no Hebrew counterpart."
+        },
         {
           "text": "or",
           "occurrence": 0,
@@ -2828,14 +2830,16 @@
         },
         {
           "sourceTokens": [
-            16
+            16,
+            17
           ],
           "targetPhrases": [
             {
               "text": "are entering",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "בָא־שָׁמָּה (coming there) is \"are entering\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -2855,12 +2859,6 @@
             4
           ],
           "reason": "The repeated verb for charging interest is expressed once."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "The direction is implicit in “the land that you are entering”."
         }
       ],
       "unmappedTarget": []
@@ -3252,7 +3250,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "with your own mouth",
+              "text": "with your",
+              "occurrence": 0
+            },
+            {
+              "text": "mouth",
               "occurrence": 0
             }
           ]
@@ -3272,7 +3274,13 @@
           "reason": "The speaking is implicit in making the vow with one's mouth."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "own",
+          "occurrence": 0,
+          "reason": "English adds possessive emphasis, as in 11:7."
+        }
+      ]
     },
     "23:24": {
       "sourceText": "כִּ֤י תָבֹא֙ בְּכֶ֣רֶם רֵעֶ֔ךָ וְאָכַלְתָּ֧ עֲנָבִ֛ים כְּנַפְשְׁךָ֖ שָׂבְעֶ֑ךָ וְאֶֽל־כֶּלְיְךָ֖ לֹ֥א תִתֵּֽן׃",
@@ -3346,25 +3354,16 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "your",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            6,
             7
           ],
           "targetPhrases": [
             {
-              "text": "fill of",
+              "text": "your fill of",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "כְּנַפְשְׁךָ שָׂבְעֶךָ (as you desire, your fill) is \"your fill\"; \"your\" is the suffix of שָׂבְעֶךָ (rules 16, 20)."
         },
         {
           "sourceTokens": [

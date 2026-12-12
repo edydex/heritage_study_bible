@@ -745,7 +745,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -837,6 +838,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "David",
               "occurrence": 0
             }
@@ -848,7 +853,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of your father",
+              "text": "your father",
               "occurrence": 0
             }
           ]
@@ -899,12 +904,30 @@
         },
         {
           "sourceTokens": [
-            18,
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 2
+            },
+            {
+              "text": "surely",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             19
           ],
           "targetPhrases": [
             {
-              "text": "I will surely heal",
+              "text": "will",
+              "occurrence": 0
+            },
+            {
+              "text": "heal",
               "occurrence": 0
             }
           ]
@@ -982,12 +1005,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "The preposition after “tell” is implicit in the transitive construction."
-        },
         {
           "tokens": [
             13,
@@ -1121,7 +1138,8 @@
         },
         {
           "sourceTokens": [
-            13
+            13,
+            14
           ],
           "targetPhrases": [
             {
@@ -1224,14 +1242,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "The source preposition is implicit in the transitive “defend”."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "20:7": {
@@ -1436,8 +1447,13 @@
             {
               "text": "that",
               "occurrence": 0
+            },
+            {
+              "text": "that",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the complementizer כִּי again before the second clause (rule 32)."
         },
         {
           "sourceTokens": [
@@ -1526,11 +1542,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "and that I will go up to",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "I will go up to",
               "occurrence": 0
             }
           ],
-          "note": "The BSB states the second complement and gives the motion verb its destination preposition."
+          "note": "The motion verb carries \"to\" before the bare noun בֵּית."
         },
         {
           "sourceTokens": [
@@ -2394,7 +2414,8 @@
               "text": "the envoys",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB writes \"the envoys\" for the suffix of עֲלֵיהֶם \"them\" (rule 36)."
         },
         {
           "sourceTokens": [

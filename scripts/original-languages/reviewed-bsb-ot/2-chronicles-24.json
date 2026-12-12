@@ -965,7 +965,8 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
@@ -976,7 +977,8 @@
               "text": "required",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "עַל \"upon\" is absorbed into \"required\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1007,12 +1009,6 @@
             5
           ],
           "reason": "recipient of the speech is implicit"
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "Hebrew preposition is implicit in the English verb object"
         },
         {
           "tokens": [
@@ -1061,7 +1057,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of that wicked woman",
+              "text": "that wicked woman",
               "occurrence": 0
             }
           ]
@@ -1072,10 +1068,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "the sons",
+              "text": "the sons of",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix of בָּנֶיהָ \"her sons\" is rendered \"of\" (rule 16)."
         },
         {
           "sourceTokens": [
@@ -1788,6 +1785,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "priest",
               "occurrence": 0
             }
@@ -1799,7 +1800,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the high",
+              "text": "the high",
               "occurrence": 0
             }
           ]
@@ -2164,8 +2165,13 @@
             {
               "text": "would give",
               "occurrence": 0
+            },
+            {
+              "text": "the money",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix of וַיִּתְּנֵהוּ \"gave it\" is rendered \"the money\" (rule 36)."
         },
         {
           "sourceTokens": [
@@ -2227,13 +2233,7 @@
           "reason": "object marker without a separate English word"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "the money",
-          "occurrence": 0,
-          "reason": "BSB names the referent of the object suffix"
-        }
-      ]
+      "unmappedTarget": []
     },
     "24:13": {
       "sourceText": "וַֽיַּעֲשׂוּ֙ עֹשֵׂ֣י הַמְּלָאכָ֔ה וַתַּ֧עַל אֲרוּכָ֛ה לַמְּלָאכָ֖ה בְּיָדָ֑ם וַֽיַּעֲמִ֜ידוּ אֶת־בֵּ֧ית הָֽאֱלֹהִ֛ים עַל־מַתְכֻּנְתּ֖וֹ וַֽיְאַמְּצֻֽהוּ׃",
@@ -2330,7 +2330,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "according",
+              "text": "according to",
               "occurrence": 0
             }
           ]
@@ -2341,7 +2341,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to its specifications",
+              "text": "its specifications",
               "occurrence": 0
             }
           ]
@@ -2802,10 +2802,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "130",
+              "text": "of 130",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The construct \"of\" after בֶּן goes on the number (rule 4)."
         }
       ],
       "unmappedSource": [
@@ -2827,11 +2828,6 @@
           "text": "of",
           "occurrence": 0,
           "reason": "BSB expresses the governed noun of full with a preposition"
-        },
-        {
-          "text": "of",
-          "occurrence": 1,
-          "reason": "BSB supplies the age construction's connector"
         }
       ]
     },
@@ -3370,14 +3366,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "to bring",
-              "occurrence": 0
-            },
-            {
-              "text": "back",
+              "text": "to bring the people back",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix of לַהֲשִׁיבָם \"to bring them back\" is rendered \"the people\" (rule 36)."
         },
         {
           "sourceTokens": [
@@ -3467,11 +3460,6 @@
           "text": "the LORD",
           "occurrence": 0,
           "reason": "BSB names the implied subject of the first action"
-        },
-        {
-          "text": "the people",
-          "occurrence": 0,
-          "reason": "BSB names the referent of the object suffix"
         }
       ]
     },
@@ -3764,6 +3752,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "so that",
+              "occurrence": 0
+            },
+            {
               "text": "cannot",
               "occurrence": 0
             }
@@ -3795,13 +3787,7 @@
           "reason": "object markers without separate English words"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "so that",
-          "occurrence": 0,
-          "reason": "BSB makes the consequence explicit"
-        }
-      ]
+      "unmappedTarget": []
     },
     "24:21": {
       "sourceText": "וַיִּקְשְׁר֣וּ עָלָ֔יו וַיִּרְגְּמֻ֥הוּ אֶ֖בֶן בְּמִצְוַ֣ת הַמֶּ֑לֶךְ בַּחֲצַ֖ר בֵּ֥ית יְהוָֽה׃",
@@ -4176,14 +4162,16 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
               "text": "They entered",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"entered\" absorbs אֶל (rule 57)."
         },
         {
           "sourceTokens": [
@@ -4367,12 +4355,6 @@
             0
           ],
           "reason": "narrative frame implicit with the time"
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "direction preposition implicit in enter"
         },
         {
           "tokens": [
@@ -4692,7 +4674,8 @@
               "text": "wounded",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written במחליים; read בְּמַחֲלוּיִם, which BSB renders (rule 11)."
         },
         {
           "sourceTokens": [
@@ -5156,10 +5139,30 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "written",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "as well as",
+              "occurrence": 0
+            },
+            {
+              "text": "the many",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written ורב \"and the abundance of\", which BSB renders; read יִרֶב (rule 38)."
         },
         {
           "sourceTokens": [
@@ -5266,22 +5269,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "as well as",
-              "occurrence": 0
-            },
-            {
-              "text": "the many",
-              "occurrence": 0
-            }
-          ],
-          "note": "the qere supplies the read form before pronouncements"
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -5312,11 +5299,6 @@
           "text": "about",
           "occurrence": 1,
           "reason": "BSB repeats the relation before restoration"
-        },
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "supplied auxiliary in the written-record formula"
         }
       ]
     }

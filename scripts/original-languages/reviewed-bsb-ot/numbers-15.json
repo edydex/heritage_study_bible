@@ -144,7 +144,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -220,14 +221,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "English “enter” treats the destination as a direct object."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "15:3": {
@@ -1519,7 +1513,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "This is how",
+              "text": "This",
+              "occurrence": 0
+            },
+            {
+              "text": "how",
               "occurrence": 0
             }
           ]
@@ -1555,7 +1553,13 @@
           "reason": "The number relation is already expressed once in the English."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "Supplied copula in the “This is how” frame (rule 14), as in 8:26."
+        }
+      ]
     },
     "15:13": {
       "sourceText": "כָּל־הָאֶזְרָ֥ח יַעֲשֶׂה־כָּ֖כָה אֶת־אֵ֑לֶּה לְהַקְרִ֛יב אִשֵּׁ֥ה רֵֽיחַ־נִיחֹ֖חַ לַֽיהוָֽה׃",
@@ -2323,7 +2327,8 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
@@ -2400,14 +2405,7 @@
           "note": "The directional adverb is rendered by a preposition in the relative."
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "English “enter” treats its destination as a direct object."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "15:19": {
@@ -2715,7 +2713,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and do not",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2725,6 +2727,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "do",
+              "occurrence": 0
+            },
             {
               "text": "obey",
               "occurrence": 0
@@ -4978,6 +4984,7 @@
         },
         {
           "sourceTokens": [
+            4,
             5
           ],
           "targetPhrases": [
@@ -5077,12 +5084,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "The motion direction is absorbed into “outside.”"
-        },
         {
           "tokens": [
             9
@@ -5499,7 +5500,8 @@
         },
         {
           "sourceTokens": [
-            13
+            13,
+            14
           ],
           "targetPhrases": [
             {
@@ -5565,12 +5567,6 @@
             6
           ],
           "reason": "Direct-object marker has no English word."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "“After” is lexical in “following”; the English verb governs the direct object."
         },
         {
           "tokens": [

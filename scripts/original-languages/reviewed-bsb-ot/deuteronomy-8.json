@@ -376,7 +376,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and test you",
+              "text": "test you",
               "occurrence": 0
             }
           ]
@@ -478,6 +478,11 @@
           "text": "was",
           "occurrence": 0,
           "reason": "Copula supplied in the prepositional predicate."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The two infinitives have no ו; English supplies the coordinator."
         }
       ]
     },
@@ -3295,7 +3300,8 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
@@ -3306,7 +3312,8 @@
               "text": "obey",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "שָׁמַע בְּקוֹל (listen to the voice) is rendered by the one verb “obey.”"
         },
         {
           "sourceTokens": [
@@ -3331,14 +3338,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "“Voice” is absorbed in obeying the LORD."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     }
   }

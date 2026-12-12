@@ -561,10 +561,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "so that",
+              "occurrence": 0
+            },
+            {
               "text": "it is",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of וְהָיְתָה is rendered \"so that\" (rule 15)."
         },
         {
           "sourceTokens": [
@@ -615,11 +620,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "so that",
-          "occurrence": 0,
-          "reason": "supplied result clause introduction"
-        },
         {
           "text": "will be",
           "occurrence": 0,
@@ -1155,7 +1155,8 @@
               "text": "right",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הימיני; read הַיְמָנִי; both are \"right\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1441,10 +1442,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "so",
+              "occurrence": 0
+            },
+            {
               "text": "cannot",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "וְלֹא \"and not\" is rendered \"so … cannot\"; \"cannot\" is one English word."
         },
         {
           "sourceTokens": [
@@ -1463,13 +1469,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "so",
-          "occurrence": 0,
-          "reason": "supplied result connective"
-        }
-      ]
+      "unmappedTarget": []
     },
     "4:9": {
       "sourceText": "וְאַתָּ֣ה קַח־לְךָ֡ חִטִּ֡ין וּ֠שְׂעֹרִים וּפ֨וֹל וַעֲדָשִׁ֜ים וְדֹ֣חַן וְכֻסְּמִ֗ים וְנָתַתָּ֤ה אוֹתָם֙ בִּכְלִ֣י אֶחָ֔ד וְעָשִׂ֧יתָ אוֹתָ֛ם לְךָ֖ לְלָ֑חֶם מִסְפַּ֨ר הַיָּמִ֜ים אֲשֶׁר־אַתָּ֣ה׀ שׁוֹכֵ֣ב עַֽל־צִדְּךָ֗ שְׁלֹשׁ־מֵא֧וֹת וְתִשְׁעִ֛ים י֖וֹם תֹּאכֲלֶֽנּוּ׃",
@@ -1477,12 +1477,22 @@
       "groups": [
         {
           "sourceTokens": [
-            0,
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "But",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
-              "text": "But take",
+              "text": "take",
               "occurrence": 0
             }
           ]
@@ -1848,7 +1858,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and you are to eat it",
+              "text": "you are to eat it",
               "occurrence": 0
             }
           ]
@@ -1863,6 +1873,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "connective with no ו behind it (rule 14)"
+        },
         {
           "text": "You are to",
           "occurrence": 0,
@@ -1913,10 +1928,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "also",
+              "occurrence": 0
+            },
+            {
               "text": "of water",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of וּמַיִם is rendered \"also\" (rule 15)."
         },
         {
           "sourceTokens": [
@@ -1948,7 +1968,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and you are to drink it",
+              "text": "you are to drink",
               "occurrence": 0
             }
           ]
@@ -1957,9 +1977,24 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "You are also to",
+          "text": "and",
           "occurrence": 0,
-          "reason": "BSB recasts the parallel measure phrase as an instruction"
+          "reason": "connective with no ו behind it (rule 14)"
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "supplied object (rule 27)"
+        },
+        {
+          "text": "You are",
+          "occurrence": 0,
+          "reason": "BSB recasts the measure phrase as an instruction"
+        },
+        {
+          "text": "to",
+          "occurrence": 0,
+          "reason": "BSB recasts the measure phrase as an instruction"
         }
       ]
     },
@@ -1973,7 +2008,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "And you shall eat",
+              "text": "you shall eat",
               "occurrence": 0
             }
           ]
@@ -1995,6 +2030,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "And",
+              "occurrence": 0
+            },
+            {
               "text": "as",
               "occurrence": 0
             },
@@ -2006,7 +2045,8 @@
               "text": "cake",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of וְעֻגַת is rendered \"And\" (rule 15)."
         },
         {
           "sourceTokens": [
@@ -2501,7 +2541,8 @@
               "text": "dung",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written צפועי; read צְפִיעֵי; both are \"dung\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2766,7 +2807,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I am going to",
+              "text": "I",
               "occurrence": 0
             }
           ]
@@ -2777,10 +2818,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "cut off",
+              "text": "am going to cut off",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"am\" goes with the participle after הִנְנִי (rule 30)."
         },
         {
           "sourceTokens": [

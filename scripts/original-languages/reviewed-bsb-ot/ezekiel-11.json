@@ -709,20 +709,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "son",
+              "text": "O son",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The vocative \"O\" goes with the vocative word (README rule 8)."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "11:5": {
       "sourceText": "וַתִּפֹּ֣ל עָלַי֮ ר֣וּחַ יְהוָה֒ וַיֹּ֣אמֶר אֵלַ֗י אֱמֹר֙ כֹּה־אָמַ֣ר יְהוָ֔ה כֵּ֥ן אֲמַרְתֶּ֖ם בֵּ֣ית יִשְׂרָאֵ֑ל וּמַעֲל֥וֹת רֽוּחֲכֶ֖ם אֲנִ֥י יְדַעְתִּֽיהָ׃",
@@ -903,10 +898,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The vocative \"O\" goes with the vocative word (README rule 8)."
         },
         {
           "sourceTokens": [
@@ -941,11 +937,6 @@
           "text": "that",
           "occurrence": 0,
           "reason": "supplied introduction to quoted speech"
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
         }
       ]
     },
@@ -1009,8 +1000,13 @@
             {
               "text": "and filled",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"fill … with\" takes \"with\" (rule 41)."
         },
         {
           "sourceTokens": [
@@ -1029,7 +1025,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with the dead",
+              "text": "the dead",
               "occurrence": 0
             }
           ]
@@ -2126,8 +2122,7 @@
         },
         {
           "sourceTokens": [
-            9,
-            12
+            9
           ],
           "targetPhrases": [
             {
@@ -2190,6 +2185,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            12
+          ],
+          "reason": "וָאֹמַר \"and said\" introduces the speech; BSB gives no verb of its own for it, and the word is not adjacent to \"cried out\" (rule 49)."
+        },
         {
           "tokens": [
             19
@@ -4067,14 +4068,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
               "text": "I told",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"told\" absorbs the adjacent אֶל \"to\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -4100,7 +4103,6 @@
         },
         {
           "sourceTokens": [
-            1,
             2
           ],
           "targetPhrases": [

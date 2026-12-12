@@ -577,14 +577,16 @@
         },
         {
           "sourceTokens": [
-            16
+            16,
+            17
           ],
           "targetPhrases": [
             {
               "text": "apportion",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent עַל is absorbed by transitive “apportion” (rule 57)."
         },
         {
           "sourceTokens": [
@@ -611,12 +613,6 @@
             10
           ],
           "reason": "אֶל־בֵּיתוֹ (to his house) is implicit in “nearest neighbor”."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "עַל has no separate counterpart with the direct object of “apportion”."
         }
       ],
       "unmappedTarget": [
@@ -1073,16 +1069,14 @@
         },
         {
           "sourceTokens": [
-            11,
-            14
+            11
           ],
           "targetPhrases": [
             {
               "text": "where",
               "occurrence": 0
             }
-          ],
-          "note": "אֲשֶׁר with בָּהֶם (in them) introduces the clause of place."
+          ]
         },
         {
           "sourceTokens": [
@@ -1108,7 +1102,14 @@
           "note": "BSB names the lambs for the object pronoun אֹתוֹ."
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            14
+          ],
+          "reason": "בָּהֶם “in them” resumes אֲשֶׁר and has no English of its own beside “where” (as 3:5, 6:4)."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "it",
@@ -1270,10 +1271,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "any of",
+              "text": "any of the meat",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix of מִמֶּנּוּ (rule 36)."
         },
         {
           "sourceTokens": [
@@ -1409,13 +1411,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "the meat",
-          "occurrence": 0,
-          "reason": "Supplied name for the understood meat after “any of”."
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:10": {
       "sourceText": "וְלֹא־תוֹתִ֥ירוּ מִמֶּ֖נּוּ עַד־בֹּ֑קֶר וְהַנֹּתָ֥ר מִמֶּ֛נּוּ עַד־בֹּ֖קֶר בָּאֵ֥שׁ תִּשְׂרֹֽפוּ׃",
@@ -1522,6 +1518,7 @@
         },
         {
           "sourceTokens": [
+            9,
             10
           ],
           "targetPhrases": [
@@ -1529,17 +1526,11 @@
               "text": "you must burn up",
               "occurrence": 0
             }
-          ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            9
           ],
-          "reason": "בָּאֵשׁ (in the fire) is implicit in “burn up”."
+          "note": "The adjacent בָּאֵשׁ is absorbed by “burn up” (rule 57)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "12:11": {
@@ -1998,16 +1989,14 @@
         },
         {
           "sourceTokens": [
-            6,
-            8
+            6
           ],
           "targetPhrases": [
             {
               "text": "where",
               "occurrence": 0
             }
-          ],
-          "note": "אֲשֶׁר and שָׁם together locate the people."
+          ]
         },
         {
           "sourceTokens": [
@@ -2154,6 +2143,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            8
+          ],
+          "reason": "שָׁם “there” resumes אֲשֶׁר and has no English of its own beside “where” (as 3:5, 6:4)."
+        },
         {
           "tokens": [
             2
@@ -3028,6 +3023,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "as a",
+              "occurrence": 0
+            },
+            {
               "text": "statute",
               "occurrence": 0
             }
@@ -3039,7 +3038,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "as a permanent",
+              "text": "permanent",
               "occurrence": 0
             }
           ]
@@ -3201,7 +3200,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "For seven",
+              "text": "seven",
               "occurrence": 0
             }
           ]
@@ -3211,6 +3210,10 @@
             1
           ],
           "targetPhrases": [
+            {
+              "text": "For",
+              "occurrence": 0
+            },
             {
               "text": "days",
               "occurrence": 0
@@ -7947,14 +7950,20 @@
         },
         {
           "sourceTokens": [
-            17
+            17,
+            19
           ],
           "targetPhrases": [
             {
               "text": "But",
               "occurrence": 0
+            },
+            {
+              "text": "no",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "וְכָל … לֹא gives “no”, as in 12:43 (rule 49)."
         },
         {
           "sourceTokens": [
@@ -7963,17 +7972,6 @@
           "targetPhrases": [
             {
               "text": "uncircumcised man",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            19
-          ],
-          "targetPhrases": [
-            {
-              "text": "no",
               "occurrence": 0
             }
           ]

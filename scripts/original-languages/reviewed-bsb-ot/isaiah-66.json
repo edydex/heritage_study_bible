@@ -106,7 +106,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "My place",
+              "text": "place",
               "occurrence": 0
             }
           ]
@@ -116,6 +116,10 @@
             17
           ],
           "targetPhrases": [
+            {
+              "text": "My",
+              "occurrence": 2
+            },
             {
               "text": "of repose",
               "occurrence": 0
@@ -682,6 +686,7 @@
         },
         {
           "sourceTokens": [
+            21,
             22
           ],
           "targetPhrases": [
@@ -692,14 +697,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            21
-          ],
-          "reason": "the soul subject is folded into the English coordinated predicate"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "is like",
@@ -903,7 +901,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -913,6 +911,10 @@
             19
           ],
           "targetPhrases": [
+            {
+              "text": "I did",
+              "occurrence": 0
+            },
             {
               "text": "delight",
               "occurrence": 0
@@ -1084,7 +1086,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and exclude you",
+              "text": "exclude you",
               "occurrence": 0
             }
           ]
@@ -1183,7 +1185,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "English supplies the connective; מְנַדֵּיכֶם has no ו"
+        }
+      ]
     },
     "66:6": {
       "sourceText": "ק֤וֹל שָׁאוֹן֙ מֵעִ֔יר ק֖וֹל מֵֽהֵיכָ֑ל ק֣וֹל יְהוָ֔ה מְשַׁלֵּ֥ם גְּמ֖וּל לְאֹיְבָֽיו׃",
@@ -1206,10 +1214,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "listen to",
+              "occurrence": 0
+            },
+            {
               "text": "the voice",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "קוֹל serves as the call “listen” and as “the voice”."
         },
         {
           "sourceTokens": [
@@ -1279,7 +1292,18 @@
         },
         {
           "sourceTokens": [
-            0,
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Hear",
+              "occurrence": 0
+            }
+          ],
+          "note": "קוֹל used as a call to listen, as in 52:8."
+        },
+        {
+          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -1292,16 +1316,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "Hear",
-          "occurrence": 0,
-          "reason": "supplied imperative in the first hearing phrase"
-        },
-        {
-          "text": "listen to",
-          "occurrence": 0,
-          "reason": "supplied imperative in the second hearing phrase"
-        },
         {
           "text": "It is",
           "occurrence": 0,
@@ -1677,7 +1691,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "deliver it",
+              "text": "deliver",
               "occurrence": 0
             }
           ]
@@ -1743,7 +1757,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "close the womb",
+              "text": "close",
               "occurrence": 0
             }
           ]
@@ -1772,7 +1786,18 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "English supplies the object; אוֹלִיד has no suffix (rule 27)"
+        },
+        {
+          "text": "the womb",
+          "occurrence": 0,
+          "reason": "English supplies the object; וְעָצַרְתִּי has no suffix (rule 27)"
+        }
+      ]
     },
     "66:10": {
       "sourceText": "שִׂמְח֧וּ אֶת־יְרוּשָׁלִַ֛ם וְגִ֥ילוּ בָ֖הּ כָּל־אֹהֲבֶ֑יהָ שִׂ֤ישׂוּ אִתָּהּ֙ מָשׂ֔וֹשׂ כָּל־הַמִּֽתְאַבְּלִ֖ים עָלֶֽיהָ׃",
@@ -2101,7 +2126,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will extend",
+              "text": "will extend",
               "occurrence": 0
             }
           ]
@@ -2271,16 +2296,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             4
           ],
-          "reason": "attention particle implicit before the promise"
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
+            }
+          ],
+          "note": "הִנְנִי carries the “I” (rule 30)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "and",
@@ -2316,12 +2346,26 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "will I comfort you",
+              "text": "will",
+              "occurrence": 0
+            },
+            {
+              "text": "comfort you",
               "occurrence": 0
             }
           ]
@@ -2336,7 +2380,7 @@
               "occurrence": 0
             },
             {
-              "text": "her son",
+              "text": "son",
               "occurrence": 0
             }
           ]
@@ -2398,7 +2442,13 @@
           "reason": "relative marker implicit in the recast comparison"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "her",
+          "occurrence": 0,
+          "reason": "English supplies the possessive; אִישׁ has no suffix (rule 28)"
+        }
+      ]
     },
     "66:14": {
       "sourceText": "וּרְאִיתֶם֙ וְשָׂ֣שׂ לִבְּכֶ֔ם וְעַצְמוֹתֵיכֶ֖ם כַּדֶּ֣שֶׁא תִפְרַ֑חְנָה וְנוֹדְעָ֤ה יַד־יְהוָה֙ אֶת־עֲבָדָ֔יו וְזָעַ֖ם אֶת־אֹיְבָֽיו׃",
@@ -2537,8 +2587,13 @@
             {
               "text": "but His wrath",
               "occurrence": 0
+            },
+            {
+              "text": "will be shown",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the verb וְזָעַם “and He will rage” as “His wrath will be shown”."
         },
         {
           "sourceTokens": [
@@ -2564,13 +2619,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "will be shown",
-          "occurrence": 0,
-          "reason": "BSB repeats the revelation verb in the wrath clause"
-        }
-      ]
+      "unmappedTarget": []
     },
     "66:15": {
       "sourceText": "כִּֽי־הִנֵּ֤ה יְהוָה֙ בָּאֵ֣שׁ יָב֔וֹא וְכַסּוּפָ֖ה מַרְכְּבֹתָ֑יו לְהָשִׁ֤יב בְּחֵמָה֙ אַפּ֔וֹ וְגַעֲרָת֖וֹ בְּלַהֲבֵי־אֵֽשׁ׃",
@@ -2915,7 +2964,8 @@
               "text": "one",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אחד; read אַחַת, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3264,8 +3314,17 @@
             {
               "text": "to",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 1
+            },
+            {
+              "text": "to",
+              "occurrence": 2
             }
-          ]
+          ],
+          "note": "BSB states “to” again before the lists of places."
         },
         {
           "sourceTokens": [
@@ -3284,7 +3343,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Tarshish",
+              "text": "Tarshish",
               "occurrence": 0
             }
           ]
@@ -3339,7 +3398,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "have not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3350,7 +3409,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "heard",
+              "text": "have",
+              "occurrence": 0
+            },
+            {
+              "text": "heard of",
               "occurrence": 0
             }
           ]
@@ -3361,7 +3424,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of My fame",
+              "text": "My fame",
               "occurrence": 0
             }
           ]
@@ -3492,11 +3555,6 @@
           "text": "Put",
           "occurrence": 0,
           "reason": "isa-66-19a: the BSB prints the Greek place name"
-        },
-        {
-          "text": "to",
-          "occurrence": 2,
-          "reason": "English repeats the direction to the nations"
         },
         {
           "text": "and",
@@ -3726,6 +3784,10 @@
             {
               "text": "bring",
               "occurrence": 1
+            },
+            {
+              "text": "to",
+              "occurrence": 2
             }
           ]
         },
@@ -3746,7 +3808,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the house",
+              "text": "the house",
               "occurrence": 0
             }
           ]
@@ -4366,7 +4428,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will never",
+              "text": "never",
               "occurrence": 0
             }
           ]
@@ -4376,6 +4438,10 @@
             9
           ],
           "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 1
+            },
             {
               "text": "die",
               "occurrence": 0
@@ -4399,7 +4465,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will never",
+              "text": "never",
               "occurrence": 1
             }
           ]
@@ -4409,6 +4475,10 @@
             12
           ],
           "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 2
+            },
             {
               "text": "be quenched",
               "occurrence": 0

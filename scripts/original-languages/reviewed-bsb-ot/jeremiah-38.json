@@ -157,7 +157,8 @@
         },
         {
           "sourceTokens": [
-            17
+            17,
+            18
           ],
           "targetPhrases": [
             {
@@ -227,12 +228,6 @@
             14
           ],
           "reason": "heard words recast as a clause"
-        },
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "recipient implicit in telling the people"
         },
         {
           "tokens": [
@@ -345,7 +340,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and famine",
+              "text": "famine",
               "occurrence": 0
             }
           ]
@@ -403,7 +398,8 @@
               "text": "will live",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written יחיה; read וְחָיָה; BSB's “will live” fits both."
         },
         {
           "sourceTokens": [
@@ -462,7 +458,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB joins the list with “and”; בָּרָעָב has no ו."
+        }
+      ]
     },
     "38:3": {
       "sourceText": "כֹּ֖ה אָמַ֣ר יְהוָ֑ה הִנָּתֹ֨ן תִּנָּתֵ֜ן הָעִ֣יר הַזֹּ֗את בְּיַ֛ד חֵ֥יל מֶֽלֶךְ־בָּבֶ֖ל וּלְכָדָֽהּ׃",
@@ -773,7 +775,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "is not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -783,6 +785,10 @@
             33
           ],
           "targetPhrases": [
+            {
+              "text": "is",
+              "occurrence": 1
+            },
             {
               "text": "seeking",
               "occurrence": 0
@@ -1052,7 +1058,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "he is",
+              "text": "he",
               "occurrence": 0
             },
             {
@@ -1115,6 +1121,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "supplied copula"
+        },
         {
           "text": "is",
           "occurrence": 1,
@@ -1537,6 +1548,7 @@
         },
         {
           "sourceTokens": [
+            4,
             5
           ],
           "targetPhrases": [
@@ -1570,18 +1582,18 @@
         },
         {
           "sourceTokens": [
-            15
+            16
           ],
           "targetPhrases": [
             {
-              "text": "the king",
+              "text": "was sitting",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            16
+            15
           ],
           "targetPhrases": [
             {
@@ -1589,19 +1601,13 @@
               "occurrence": 0
             },
             {
-              "text": "was sitting",
+              "text": "the king",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "person noun implicit before court official"
-        },
         {
           "tokens": [
             6
@@ -1746,7 +1752,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "have acted wickedly",
+              "text": "have acted wickedly in",
               "occurrence": 0
             }
           ]
@@ -1779,7 +1785,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in all",
+              "text": "all",
               "occurrence": 0
             }
           ]
@@ -1834,7 +1840,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "They have dropped him",
+              "text": "They have dropped",
               "occurrence": 0
             }
           ]
@@ -1970,7 +1976,13 @@
           "reason": "subordinate relative recast as a new main clause"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "him",
+          "occurrence": 0,
+          "reason": "BSB supplies the object; הִשְׁלִיכוּ has no suffix."
+        }
+      ]
     },
     "38:10": {
       "sourceText": "וַיְצַוֶּ֣ה הַמֶּ֔לֶךְ אֵ֛ת עֶֽבֶד־מֶ֥לֶךְ הַכּוּשִׁ֖י לֵאמֹ֑ר קַ֣ח בְּיָדְךָ֤ מִזֶּה֙ שְׁלֹשִׁ֣ים אֲנָשִׁ֔ים וְֽהַעֲלִ֜יתָ אֶֽת־יִרְמְיָ֧הוּ הַנָּבִ֛יא מִן־הַבּ֖וֹר בְּטֶ֥רֶם יָמֽוּת׃",
@@ -2292,7 +2304,8 @@
               "text": "rags",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הסחבות; read סְחָבוֹת; BSB's “rags” fits both."
         },
         {
           "sourceTokens": [
@@ -2509,7 +2522,8 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
@@ -2620,12 +2634,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "request particle implicit in the command"
-        },
         {
           "tokens": [
             14
@@ -2844,25 +2852,16 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "Jeremiah",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            5,
             6
           ],
           "targetPhrases": [
             {
-              "text": "the prophet",
+              "text": "him",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names Jeremiah the prophet as the object of “sent for” and renders this object of וַיִּקַּח as “him”."
         },
         {
           "sourceTokens": [
@@ -2987,17 +2986,6 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "him",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -3046,7 +3034,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "not",
+              "text": "Do not",
               "occurrence": 0
             }
           ]
@@ -3057,10 +3045,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "Do",
-              "occurrence": 0
-            },
-            {
               "text": "hide",
               "occurrence": 0
             }
@@ -3068,6 +3052,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            7
+          ],
+          "reason": "BSB leaves “to himself” unsaid."
+        },
         {
           "tokens": [
             4
@@ -3081,7 +3071,13 @@
           "reason": "relative implicit before temple location"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Jeremiah the prophet",
+          "occurrence": 0,
+          "reason": "BSB supplies the object of “sent for” (rule 27)."
+        }
+      ]
     },
     "38:15": {
       "sourceText": "וַיֹּ֤אמֶר יִרְמְיָ֙הוּ֙ אֶל־צִדְקִיָּ֔הוּ כִּ֚י אַגִּ֣יד לְךָ֔ הֲל֖וֹא הָמֵ֣ת תְּמִיתֵ֑נִי וְכִי֙ אִיעָ֣צְךָ֔ לֹ֥א תִשְׁמַ֖ע אֵלָֽי׃",
@@ -3516,7 +3512,7 @@
           "tokens": [
             9
           ],
-          "reason": "written marker has no separate rendering"
+          "reason": "Written את has no vowels and is not read (rule 11)."
         },
         {
           "tokens": [
@@ -3796,7 +3792,8 @@
         },
         {
           "sourceTokens": [
-            23
+            23,
+            24
           ],
           "targetPhrases": [
             {
@@ -3836,14 +3833,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            24
-          ],
-          "reason": "burning medium carried by the English verb"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "38:18": {
@@ -3966,7 +3956,8 @@
         },
         {
           "sourceTokens": [
-            12
+            12,
+            13
           ],
           "targetPhrases": [
             {
@@ -4050,14 +4041,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "burning medium carried by the English verb"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "38:19": {
@@ -4140,7 +4124,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "am afraid",
+              "text": "am afraid of",
               "occurrence": 0
             }
           ]
@@ -4151,7 +4135,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the Jews",
+              "text": "the Jews",
               "occurrence": 0
             }
           ]
@@ -4311,7 +4295,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -4465,14 +4450,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "request particle implicit in the directive"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "you",
@@ -4851,7 +4829,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and they deserted you",
+              "text": "they deserted",
               "occurrence": 0
             }
           ]
@@ -4866,6 +4844,16 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "BSB joins the clause with “and”; נָסֹגוּ has no ו."
+        },
+        {
+          "text": "you",
+          "occurrence": 2,
+          "reason": "BSB supplies the object."
+        },
         {
           "text": "those",
           "occurrence": 1,
@@ -5199,7 +5187,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "not",
+              "text": "Do not let",
               "occurrence": 0
             }
           ]
@@ -5209,14 +5197,6 @@
             6
           ],
           "targetPhrases": [
-            {
-              "text": "Do",
-              "occurrence": 0
-            },
-            {
-              "text": "let",
-              "occurrence": 0
-            },
             {
               "text": "know",
               "occurrence": 0
@@ -5343,7 +5323,8 @@
         },
         {
           "sourceTokens": [
-            10
+            10,
+            11
           ],
           "targetPhrases": [
             {
@@ -5535,12 +5516,6 @@
             7
           ],
           "reason": "recipient carried forward to demand of you"
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "request particle implicit in the demand"
         }
       ],
       "unmappedTarget": [
@@ -5616,7 +5591,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "that he not",
+              "text": "that",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -5627,7 +5606,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "return me",
+              "text": "he",
+              "occurrence": 0
+            },
+            {
+              "text": "return me to",
               "occurrence": 0
             }
           ]
@@ -5638,7 +5621,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the house",
+              "text": "the house",
               "occurrence": 0
             }
           ]

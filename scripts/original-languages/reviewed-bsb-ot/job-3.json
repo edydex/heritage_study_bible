@@ -84,10 +84,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "the day",
+              "text": "the day of his birth",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "יוֹמוֹ \"his day\", which BSB spells out as the day of his birth."
         }
       ],
       "unmappedSource": [
@@ -99,13 +100,7 @@
           "reason": "unrendered direct-object markers"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "of his birth",
-          "occurrence": 0,
-          "reason": "explicit rendering of his day"
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:2": {
       "sourceText": "וַיַּ֥עַן אִיּ֗וֹב וַיֹּאמַֽר׃",
@@ -660,19 +655,19 @@
           "tokens": [
             5
           ],
-          "reason": "BSB follows the alternate reading recorded at job-3-6"
+          "reason": "Variant place job-3-6: the Masoretic יִחַדְּ \"rejoice\" is not the reading BSB prints (rule 12)."
         }
       ],
       "unmappedTarget": [
         {
           "text": "it",
           "occurrence": 0,
-          "reason": "subject of the English alternate verb"
+          "reason": "BSB follows the Septuagint reading here (job-3-6, rule 12)."
         },
         {
           "text": "appear",
           "occurrence": 0,
-          "reason": "BSB follows the alternate reading recorded at job-3-6"
+          "reason": "BSB follows the Septuagint reading here (job-3-6, rule 12)."
         }
       ]
     },
@@ -1507,33 +1502,11 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "who filled",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
               "text": "their houses",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "with silver",
               "occurrence": 0
             }
           ]
@@ -1556,6 +1529,33 @@
           "targetPhrases": [
             {
               "text": "who had",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "who filled",
+              "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 1
+            }
+          ],
+          "note": "\"fill … with\" takes \"with\" for the bare noun כָּסֶף (rule 55)."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "silver",
               "occurrence": 0
             }
           ]
@@ -1709,28 +1709,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "cease",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "from raging",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -1759,6 +1737,33 @@
           "targetPhrases": [
             {
               "text": "the weary",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "cease",
+              "occurrence": 0
+            },
+            {
+              "text": "from",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"cease from\" takes the Hebrew direct object רֹגֶז (rule 55)."
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "raging",
               "occurrence": 0
             }
           ]
@@ -2231,22 +2236,6 @@
         },
         {
           "sourceTokens": [
-            4,
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "whom",
-              "occurrence": 0
-            },
-            {
-              "text": "has hedged in",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -2255,6 +2244,29 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "has hedged in",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "whom",
+              "occurrence": 0
+            }
+          ],
+          "note": "בַּעֲדוֹ \"around him\"; its suffix gives \"whom\" (rule 16)."
         }
       ],
       "unmappedSource": [],
@@ -2270,28 +2282,6 @@
       "sourceText": "כִּֽי־לִפְנֵ֣י לַ֭חְמִי אַנְחָתִ֣י תָבֹ֑א וַֽיִּתְּכ֥וּ כַ֝מַּ֗יִם שַׁאֲגֹתָֽי׃",
       "targetText": "I sigh when food is put before me, and my groans pour out like water.",
       "groups": [
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "before me",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "food",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             5
@@ -2340,6 +2330,33 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "before",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "food",
+              "occurrence": 0
+            },
+            {
+              "text": "me",
+              "occurrence": 0
+            }
+          ],
+          "note": "לַחְמִי \"my bread\"; its suffix gives \"me\" (rule 16)."
         }
       ],
       "unmappedSource": [

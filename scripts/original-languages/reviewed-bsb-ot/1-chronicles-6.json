@@ -1290,10 +1290,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "into captivity",
-              "occurrence": 0
-            },
-            {
               "text": "when",
               "occurrence": 0
             },
@@ -1338,7 +1334,13 @@
           "reason": "The direct-object marker has no separate English word."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "into captivity",
+          "occurrence": 0,
+          "reason": "BSB supplies the destination of הָלַךְ from the context (rule 34)."
+        }
+      ]
     },
     "6:16": {
       "sourceText": "בְּנֵ֖י לֵוִ֑י גֵּרְשֹׁ֕ם קְהָ֖ת וּמְרָרִֽי׃",
@@ -2082,7 +2084,8 @@
               "text": "his son",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written בנו \"his son\", which BSB follows; read בְּנֵי \"sons of\" (rule 38)."
         },
         {
           "sourceTokens": [
@@ -2257,10 +2260,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "his second son",
+              "text": "second",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB reads the consonants of וַשְׁנִי (Vashni) as \"and the second\", with the Syriac and some Septuagint manuscripts (rule 43)."
         },
         {
           "sourceTokens": [
@@ -2292,6 +2296,16 @@
           "text": "his firstborn",
           "occurrence": 0,
           "reason": "English gives the title associated with the alternate name, and the added name and title stay out of the link under rule 12."
+        },
+        {
+          "text": "his",
+          "occurrence": 1,
+          "reason": "Supplied possessive; the Hebrew has no suffix (rule 28)."
+        },
+        {
+          "text": "son",
+          "occurrence": 0,
+          "reason": "Supplied noun (rule 34)."
         }
       ]
     },
@@ -2735,8 +2749,13 @@
             {
               "text": "according to the regulations",
               "occurrence": 0
+            },
+            {
+              "text": "them",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix of כְמִשְׁפָּטָם \"their regulation\" is rendered \"them\" (rule 16)."
         }
       ],
       "unmappedSource": [
@@ -2755,7 +2774,7 @@
       ],
       "unmappedTarget": [
         {
-          "text": "given them",
+          "text": "given",
           "occurrence": 0,
           "reason": "English supplies the reduced relative clause describing the rules."
         }
@@ -2958,7 +2977,8 @@
               "text": "of Zuph",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ציף; read צוּף, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -5373,10 +5393,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "they had",
+              "occurrence": 0
+            },
+            {
               "text": "cities",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix of עָרֵיהֶם \"their cities\" is rendered as the possessor \"they had\" (rule 16)."
         },
         {
           "sourceTokens": [
@@ -5449,9 +5474,9 @@
           "reason": "BSB follows the witnesses named in its footnote at 1chr-6-60."
         },
         {
-          "text": "So they had",
+          "text": "So",
           "occurrence": 0,
-          "reason": "English supplies the finite clause before the total."
+          "reason": "English supplies the connective before the total; כָּל has no ו."
         }
       ]
     },
@@ -5465,7 +5490,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "To the rest",
+              "text": "the rest",
               "occurrence": 0
             }
           ]
@@ -5521,10 +5546,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "To",
+              "occurrence": 0
+            },
+            {
               "text": "of the Kohathites",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"To\" renders the ל of וְלִבְנֵי (rule 16)."
         },
         {
           "sourceTokens": [
@@ -5999,6 +6029,7 @@
         },
         {
           "sourceTokens": [
+            3,
             4
           ],
           "targetPhrases": [
@@ -6006,10 +6037,12 @@
               "text": "of Judah",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "בְנֵי joins the tribal name (rule 58)."
         },
         {
           "sourceTokens": [
+            6,
             7
           ],
           "targetPhrases": [
@@ -6021,6 +6054,7 @@
         },
         {
           "sourceTokens": [
+            9,
             10
           ],
           "targetPhrases": [
@@ -6045,12 +6079,9 @@
       "unmappedSource": [
         {
           "tokens": [
-            3,
-            5,
-            6,
-            9
+            5
           ],
-          "reason": "English gives the shared tribal and descendant categories once before the names."
+          "reason": "English gives the shared tribe relation once before the names (rule 42)."
         },
         {
           "tokens": [
@@ -6183,11 +6214,22 @@
         },
         {
           "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "with",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             8
           ],
           "targetPhrases": [
             {
-              "text": "with its pasturelands",
+              "text": "its pasturelands",
               "occurrence": 0
             }
           ]
@@ -6254,7 +6296,6 @@
           "tokens": [
             2,
             5,
-            7,
             13
           ],
           "reason": "These object and list markers have no separate English words."
@@ -6412,25 +6453,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "And from",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            0,
             1
           ],
           "targetPhrases": [
             {
-              "text": "the half-tribe",
+              "text": "And from the half-tribe",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "מַחֲצִית מַטֵּה \"half of the tribe\", one hyphenated word in BSB, as in 6:61."
         },
         {
           "sourceTokens": [

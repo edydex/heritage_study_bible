@@ -91,6 +91,7 @@
         },
         {
           "sourceTokens": [
+            7,
             8
           ],
           "targetPhrases": [
@@ -143,12 +144,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "English uses prostitute without stating a separate woman noun."
-        },
         {
           "tokens": [
             11
@@ -237,6 +232,19 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6,
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "who",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders “the woman’s sons” by the relative “who”."
         },
         {
           "sourceTokens": [
@@ -401,24 +409,12 @@
       "unmappedSource": [
         {
           "tokens": [
-            6,
-            7
-          ],
-          "reason": "English uses a relative clause after sons without repeating the wife's sons."
-        },
-        {
-          "tokens": [
             9
           ],
           "reason": "The object marker has no English counterpart."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "who",
-          "occurrence": 0,
-          "reason": "English supplies a relative pronoun for the sons' action."
-        },
         {
           "text": "are",
           "occurrence": 0,
@@ -2069,7 +2065,8 @@
         },
         {
           "sourceTokens": [
-            12
+            12,
+            13
           ],
           "targetPhrases": [
             {
@@ -2101,14 +2098,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "The threatened party is already expressed by my land and the earlier me."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "11:13": {
@@ -2358,7 +2348,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -2435,14 +2426,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "English prints the repetition once, represented on the preceding Hebrew repetition verb."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "11:15": {
@@ -2477,11 +2461,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "This",
-              "occurrence": 0
-            },
-            {
-              "text": "what",
+              "text": "This is what",
               "occurrence": 0
             }
           ]
@@ -2605,13 +2585,7 @@
           "reason": "English prints land once for the two groups."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "English supplies the copula after This."
-        }
-      ]
+      "unmappedTarget": []
     },
     "11:16": {
       "sourceText": "כִּ֖י בַּעֲלוֹתָ֣ם מִמִּצְרָ֑יִם וַיֵּ֨לֶךְ יִשְׂרָאֵ֤ל בַּמִּדְבָּר֙ עַד־יַם־ס֔וּף וַיָּבֹ֖א קָדֵֽשָׁה׃",
@@ -2778,8 +2752,13 @@
             {
               "text": "messengers",
               "occurrence": 0
+            },
+            {
+              "text": "messengers",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the messengers again for Moab (rule 32)."
         },
         {
           "sourceTokens": [
@@ -2965,10 +2944,6 @@
             },
             {
               "text": "sent",
-              "occurrence": 1
-            },
-            {
-              "text": "messengers",
               "occurrence": 1
             }
           ]
@@ -4095,8 +4070,13 @@
             {
               "text": "Now",
               "occurrence": 0
+            },
+            {
+              "text": "now",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB states עַתָּה again in the question (rule 32)."
         },
         {
           "sourceTokens": [
@@ -4226,11 +4206,6 @@
           "text": "since",
           "occurrence": 0,
           "reason": "English supplies a subordinating conjunction for the prior action."
-        },
-        {
-          "text": "now",
-          "occurrence": 0,
-          "reason": "English repeats the time marker in the final question."
         }
       ]
     },
@@ -4299,6 +4274,7 @@
         },
         {
           "sourceTokens": [
+            6,
             7
           ],
           "targetPhrases": [
@@ -4381,6 +4357,7 @@
         },
         {
           "sourceTokens": [
+            15,
             16
           ],
           "targetPhrases": [
@@ -4397,13 +4374,6 @@
             1
           ],
           "reason": "Direct object marker without separate wording."
-        },
-        {
-          "tokens": [
-            6,
-            15
-          ],
-          "reason": "English leaves the resumptive object pronouns unspoken after the two whatever clauses."
         }
       ],
       "unmappedTarget": []
@@ -5291,7 +5261,8 @@
         },
         {
           "sourceTokens": [
-            14
+            14,
+            15
           ],
           "targetPhrases": [
             {
@@ -5306,7 +5277,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "he advanced",
+              "text": "he advanced against",
               "occurrence": 0
             }
           ]
@@ -5318,7 +5289,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "against the Ammonites",
+              "text": "the Ammonites",
               "occurrence": 0
             }
           ]
@@ -5331,12 +5302,6 @@
             11
           ],
           "reason": "The object marker has no English counterpart."
-        },
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "English substitutes there for Mizpah and leaves the regional designation of Gilead implicit."
         }
       ],
       "unmappedTarget": []
@@ -5975,6 +5940,7 @@
         },
         {
           "sourceTokens": [
+            3,
             4
           ],
           "targetPhrases": [
@@ -6154,14 +6120,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "The direction preposition is implicit in the English adverb home."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "his",
@@ -6356,28 +6315,6 @@
         },
         {
           "sourceTokens": [
-            19
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            20
-          ],
-          "targetPhrases": [
-            {
-              "text": "cannot",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             21
           ],
           "targetPhrases": [
@@ -6387,6 +6324,17 @@
             },
             {
               "text": "back",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "and cannot",
               "occurrence": 0
             }
           ]
@@ -6404,6 +6352,12 @@
             4
           ],
           "reason": "The object marker has no English counterpart."
+        },
+        {
+          "tokens": [
+            20
+          ],
+          "reason": "The ability verb has no English of its own besides \"cannot\" on וְלֹא; its subject \"I\" is stated once before (rule 62)."
         }
       ],
       "unmappedTarget": [
@@ -6428,17 +6382,6 @@
       "sourceText": "וַתֹּ֣אמֶר אֵלָ֗יו אָבִי֙ פָּצִ֤יתָה אֶת־פִּ֙יךָ֙ אֶל־יְהוָ֔ה עֲשֵׂ֣ה לִ֔י כַּאֲשֶׁ֖ר יָצָ֣א מִפִּ֑יךָ אַחֲרֵ֡י אֲשֶׁ֣ר עָשָׂה֩ לְךָ֙ יְהוָ֧ה נְקָמ֛וֹת מֵאֹיְבֶ֖יךָ מִבְּנֵ֥י עַמּֽוֹן׃",
       "targetText": "“My father,” she replied, “you have given your word to the LORD. Do to me as you have said, for the LORD has avenged you of your enemies, the Ammonites.”",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "she replied",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             2
@@ -6531,7 +6474,8 @@
         },
         {
           "sourceTokens": [
-            13
+            13,
+            14
           ],
           "targetPhrases": [
             {
@@ -6606,15 +6550,20 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "she replied",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "English leaves the addressee of replied implicit."
-        },
         {
           "tokens": [
             4
@@ -6623,9 +6572,9 @@
         },
         {
           "tokens": [
-            14
+            1
           ],
-          "reason": "The relative word combines with the previous reason marker in English for."
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": []
@@ -6789,7 +6738,8 @@
         },
         {
           "sourceTokens": [
-            15
+            15,
+            16
           ],
           "targetPhrases": [
             {
@@ -6818,16 +6768,11 @@
               "text": "with my friends",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ורעיתי; read וְרֵעוֹתָי; both are “my friends”, which BSB renders (rule 11)."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "English expresses the object as a direct complement of mourn."
-        },
         {
           "tokens": [
             18
@@ -6960,7 +6905,8 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
@@ -7003,14 +6949,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "English expresses the object as a direct complement of mourn."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "11:39": {

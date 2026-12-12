@@ -129,14 +129,16 @@
         },
         {
           "sourceTokens": [
-            15
+            15,
+            16
           ],
           "targetPhrases": [
             {
               "text": "besieged",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent preposition is absorbed by \"besieged\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -205,12 +207,6 @@
             5
           ],
           "reason": "Direct-object marker."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "The adversative preposition is implicit in besieged."
         }
       ],
       "unmappedTarget": [
@@ -435,6 +431,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            }
+          ],
+          "note": "The pronoun of the verbless clause is rendered as the copula (rule 35)."
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 1
+            }
+          ],
+          "note": "The pronoun of the verbless clause is rendered as the copula (rule 35)."
         }
       ],
       "unmappedSource": [
@@ -443,27 +463,9 @@
             1
           ],
           "reason": "BSB leaves the recipient of the embassy implicit."
-        },
-        {
-          "tokens": [
-            9,
-            14
-          ],
-          "reason": "The resumptive pronouns have no equivalent in the possessive clauses."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "BSB supplies the first copula."
-        },
-        {
-          "text": "are",
-          "occurrence": 1,
-          "reason": "BSB supplies the second copula."
-        }
-      ]
+      "unmappedTarget": []
     },
     "20:4": {
       "sourceText": "וַיַּ֤עַן מֶֽלֶךְ־יִשְׂרָאֵל֙ וַיֹּ֔אמֶר כִּדְבָרְךָ֖ אֲדֹנִ֣י הַמֶּ֑לֶךְ לְךָ֥ אֲנִ֖י וְכָל־אֲשֶׁר־לִֽי׃",
@@ -1372,25 +1374,26 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "him",
-              "occurrence": 0
-            }
-          ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "\"To him\" (Ahab, the one addressed) is left implicit."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "his terms",
           "occurrence": 0,
           "reason": "BSB supplies the object of consent."
+        },
+        {
+          "text": "him",
+          "occurrence": 0,
+          "reason": "BSB supplies the object of \"listen to\", meaning Ben-hadad (rule 27)."
         }
       ]
     },
@@ -1600,18 +1603,6 @@
         },
         {
           "sourceTokens": [
-            16,
-            17
-          ],
-          "targetPhrases": [
-            {
-              "text": "I cannot",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             18
           ],
           "targetPhrases": [
@@ -1644,6 +1635,28 @@
             {
               "text": "the message",
               "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 1
             }
           ]
         }
@@ -1930,7 +1943,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "should not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1941,10 +1954,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "should",
+              "occurrence": 0
+            },
+            {
               "text": "boast",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The modal goes with the verb in a prohibition (rule 56)."
         },
         {
           "sourceTokens": [
@@ -2064,7 +2082,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "in their tents",
+              "text": "in",
+              "occurrence": 0
+            },
+            {
+              "text": "tents",
               "occurrence": 0
             }
           ]
@@ -2194,6 +2216,11 @@
           "text": "Ben-hadad",
           "occurrence": 0,
           "reason": "BSB names the subject of received from context."
+        },
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "Supplied possessive; the noun has no suffix (rule 28)."
         }
       ]
     },
@@ -2236,14 +2263,16 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
               "text": "approached",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent preposition is absorbed by \"approached\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -2467,12 +2496,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "Approached takes the king as its direct object."
-        },
         {
           "tokens": [
             13
@@ -2975,7 +2998,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "in their tents",
+              "text": "in",
+              "occurrence": 0
+            },
+            {
+              "text": "tents",
               "occurrence": 0
             }
           ]
@@ -2987,6 +3014,10 @@
           "targetPhrases": [
             {
               "text": "and the",
+              "occurrence": 0
+            },
+            {
+              "text": "kings",
               "occurrence": 0
             }
           ]
@@ -3002,20 +3033,15 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "kings",
-              "occurrence": 0
-            }
-          ]
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            11
+          ],
+          "reason": "The counted unit repeats \"kings\" (rule 42)."
+        },
         {
           "tokens": [
             7
@@ -3023,7 +3049,13 @@
           "reason": "The resumed subject pronoun is implicit in the English clause."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "Supplied possessive; the noun has no suffix (rule 28)."
+        }
+      ]
     },
     "20:17": {
       "sourceText": "וַיֵּצְא֗וּ נַעֲרֵ֛י שָׂרֵ֥י הַמְּדִינ֖וֹת בָּרִֽאשֹׁנָ֑ה וַיִּשְׁלַ֣ח בֶּן־הֲדַ֗ד וַיַּגִּ֤ידוּ לוֹ֙ לֵאמֹ֔ר אֲנָשִׁ֕ים יָצְא֖וּ מִשֹּׁמְרֽוֹן׃",
@@ -4286,7 +4318,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "with other officers",
+              "text": "with",
+              "occurrence": 0
+            },
+            {
+              "text": "officers",
               "occurrence": 0
             }
           ]
@@ -4300,7 +4336,13 @@
           "reason": "The noun is implicit in the command do this."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "other",
+          "occurrence": 0,
+          "reason": "BSB supplies the contrast with the kings."
+        }
+      ]
     },
     "20:25": {
       "sourceText": "וְאַתָּ֣ה תִֽמְנֶה־לְךָ֣׀ חַ֡יִל כַּחַיִל֩ הַנֹּפֵ֨ל מֵאוֹתָ֜ךְ וְס֣וּס כַּסּ֣וּס׀ וְרֶ֣כֶב כָּרֶ֗כֶב וְנִֽלָּחֲמָ֤ה אוֹתָם֙ בַּמִּישׁ֔וֹר אִם־לֹ֥א נֶחֱזַ֖ק מֵהֶ֑ם וַיִּשְׁמַ֥ע לְקֹלָ֖ם וַיַּ֥עַשׂ כֵּֽן׃",
@@ -4319,14 +4361,16 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
               "text": "must raise",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent reflexive dative is absorbed by the verb (rule 57)."
         },
         {
           "sourceTokens": [
@@ -4520,12 +4564,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "The beneficiary is implicit in you must raise."
-        },
         {
           "tokens": [
             17
@@ -5143,6 +5181,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            21
+          ],
+          "targetPhrases": [
+            {
+              "text": "is",
+              "occurrence": 1
+            }
+          ],
+          "note": "The pronoun of the verbless clause is rendered as the copula (rule 35)."
         }
       ],
       "unmappedSource": [
@@ -5166,23 +5216,12 @@
         },
         {
           "tokens": [
-            21
-          ],
-          "reason": "BSB leaves the resumptive pronoun implicit."
-        },
-        {
-          "tokens": [
             23
           ],
           "reason": "Direct-object marker."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "is",
-          "occurrence": 1,
-          "reason": "BSB supplies the copula in the reported claim."
-        },
         {
           "text": "am",
           "occurrence": 0,
@@ -5867,6 +5906,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            }
+          ],
+          "note": "The pronoun of the verbless clause is rendered as the copula (rule 35)."
         }
       ],
       "unmappedSource": [
@@ -5875,12 +5926,6 @@
             10
           ],
           "reason": "The repeated conjunction is implicit."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "The pronoun is implicit in the recast predicate."
         },
         {
           "tokens": [
@@ -5900,11 +5945,6 @@
           "text": "of Ben-hadad",
           "occurrence": 0,
           "reason": "BSB names the referent of the possessive suffix."
-        },
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "BSB supplies the copula."
         }
       ]
     },
@@ -6953,14 +6993,16 @@
         },
         {
           "sourceTokens": [
-            13
+            13,
+            14
           ],
           "targetPhrases": [
             {
               "text": "And when he left",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"From beside him\" is absorbed by \"left\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -7034,14 +7076,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "The starting point is implicit in left."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "the prophet",
@@ -7156,7 +7191,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and wounded him",
+              "text": "and wounded",
               "occurrence": 0
             }
           ]
@@ -7171,6 +7206,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "him",
+          "occurrence": 1,
+          "reason": "BSB supplies the object of \"wounded\"; the infinitive has no suffix (rule 27)."
+        },
         {
           "text": "the prophet",
           "occurrence": 0,
@@ -7835,7 +7875,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "have pronounced it",
+              "text": "have pronounced",
               "occurrence": 0
             }
           ]
@@ -7843,6 +7883,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "BSB supplies the object of \"pronounced\" (rule 27)."
+        },
         {
           "text": "on yourself",
           "occurrence": 0,
@@ -7910,7 +7955,8 @@
               "text": "from",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מעל; read מֵעֲלֵי; BSB's \"from\" fits both."
         },
         {
           "sourceTokens": [
@@ -8118,7 +8164,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "from your hand",
+              "text": "from",
+              "occurrence": 0
+            },
+            {
+              "text": "hand",
               "occurrence": 0
             }
           ]
@@ -8206,10 +8256,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "to",
+              "text": "to the king",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the addressee carried by the suffix with a common noun (rule 36)."
         }
       ],
       "unmappedSource": [
@@ -8222,14 +8273,14 @@
       ],
       "unmappedTarget": [
         {
+          "text": "your",
+          "occurrence": 0,
+          "reason": "Supplied possessive; the noun has no suffix (rule 28)."
+        },
+        {
           "text": "the prophet",
           "occurrence": 0,
           "reason": "BSB names the speaker from context."
-        },
-        {
-          "text": "the king",
-          "occurrence": 0,
-          "reason": "BSB names the addressee from the prepositional suffix."
         }
       ]
     },

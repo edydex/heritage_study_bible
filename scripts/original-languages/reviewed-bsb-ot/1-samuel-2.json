@@ -503,7 +503,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "are broken",
+              "text": "broken",
               "occurrence": 0
             }
           ]
@@ -543,7 +543,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "are",
+          "occurrence": 0,
+          "reason": "BSB supplies the copula before the adjective חַתִּים (shattered)."
+        }
+      ]
     },
     "2:5": {
       "sourceText": "שְׂבֵעִ֤ים בַּלֶּ֙חֶם֙ נִשְׂכָּ֔רוּ וּרְעֵבִ֖ים חָדֵ֑לּוּ עַד־עֲקָרָה֙ יָלְדָ֣ה שִׁבְעָ֔ה וְרַבַּ֥ת בָּנִ֖ים אֻמְלָֽלָה׃",
@@ -735,7 +741,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "He brings down",
+              "text": "He brings down to",
               "occurrence": 0
             }
           ]
@@ -746,7 +752,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Sheol",
+              "text": "Sheol",
               "occurrence": 0
             }
           ]
@@ -1444,6 +1450,7 @@
         },
         {
           "sourceTokens": [
+            3,
             4
           ],
           "targetPhrases": [
@@ -1533,12 +1540,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "BSB conveys the direction in went home."
-        },
         {
           "tokens": [
             8
@@ -2289,6 +2290,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "because",
+              "occurrence": 0
+            },
+            {
               "text": "not",
               "occurrence": 0
             }
@@ -2341,13 +2346,7 @@
           "reason": "Direct-object marker."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "because",
-          "occurrence": 0,
-          "reason": "BSB marks the relation of the explanation to the command."
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:16": {
       "sourceText": "וַיֹּ֨אמֶר אֵלָ֜יו הָאִ֗ישׁ קַטֵּ֨ר יַקְטִיר֤וּן כַּיּוֹם֙ הַחֵ֔לֶב וְקַ֨ח־לְךָ֔ כַּאֲשֶׁ֥ר תְּאַוֶּ֖ה נַפְשֶׁ֑ךָ וְאָמַֽר׀ לו כִּ֚י עַתָּ֣ה תִתֵּ֔ן וְאִם־לֹ֖א לָקַ֥חְתִּי בְחָזְקָֽה׃",
@@ -2426,7 +2425,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -2559,12 +2559,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "The reflexive dative on take is implicit."
-        },
         {
           "tokens": [
             14
@@ -3581,7 +3575,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "who served",
+              "text": "who served at",
               "occurrence": 0
             }
           ]
@@ -3592,7 +3586,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at the entrance",
+              "text": "the entrance",
               "occurrence": 0
             }
           ]
@@ -3823,8 +3817,13 @@
             {
               "text": "to",
               "occurrence": 0
+            },
+            {
+              "text": "sons",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix of לָהֶם (to them)."
         },
         {
           "sourceTokens": [
@@ -3854,9 +3853,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "his sons",
+          "text": "his",
           "occurrence": 0,
-          "reason": "BSB names the recipient suffix on to from context."
+          "reason": "BSB supplies the possessive; לָהֶם has no possessive suffix."
         },
         {
           "text": "Eli",
@@ -4218,7 +4217,7 @@
               "occurrence": 0
             },
             {
-              "text": "listen to",
+              "text": "listen",
               "occurrence": 0
             }
           ]
@@ -4233,16 +4232,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             15
           ],
-          "reason": "BSB conveys heeding the voice as listening to the speaker."
+          "targetPhrases": [
+            {
+              "text": "to",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders לְקוֹל (to the voice of) by to alone."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "2:26": {
@@ -4561,6 +4565,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "under",
+              "occurrence": 0
+            },
+            {
               "text": "house",
               "occurrence": 1
             }
@@ -4572,7 +4580,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "under Pharaoh’s",
+              "text": "Pharaoh’s",
               "occurrence": 0
             }
           ]
@@ -4606,10 +4614,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "your father",
+              "text": "father",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of אֹתוֹ (him)."
         },
         {
           "sourceTokens": [
@@ -4840,6 +4849,11 @@
       ],
       "unmappedTarget": [
         {
+          "text": "your",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; אֹתוֹ has no possessive suffix."
+        },
+        {
           "text": "be",
           "occurrence": 0,
           "reason": "BSB supplies the copula in the appointment expression."
@@ -4861,7 +4875,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "do you kick at",
+              "text": "do you kick",
               "occurrence": 0
             }
           ]
@@ -4871,6 +4885,10 @@
             2
           ],
           "targetPhrases": [
+            {
+              "text": "at",
+              "occurrence": 0
+            },
             {
               "text": "My sacrifice",
               "occurrence": 0
@@ -5416,6 +5434,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "house",
               "occurrence": 0
             }
@@ -5427,7 +5449,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of your father’s",
+              "text": "your father’s",
               "occurrence": 0
             }
           ]

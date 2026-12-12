@@ -249,14 +249,16 @@
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
               "text": "and screen off",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"screen off\" absorbs the adjacent עַל (rule 57)."
         },
         {
           "sourceTokens": [
@@ -287,12 +289,6 @@
             2
           ],
           "reason": "The object marker has no English counterpart."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "BSB renders the Hebrew verb and its locative construction as “screen off” with a direct object."
         }
       ],
       "unmappedTarget": []
@@ -522,10 +518,6 @@
             {
               "text": "and hang",
               "occurrence": 0
-            },
-            {
-              "text": "at",
-              "occurrence": 0
             }
           ]
         },
@@ -535,10 +527,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "the entrance",
+              "text": "at the entrance",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"at\" renders the construct מָסַךְ הַפֶּתַח (rules 4, 55)."
         }
       ],
       "unmappedSource": [
@@ -1847,25 +1840,16 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "everything",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            2,
             3
           ],
           "targetPhrases": [
             {
-              "text": "just as",
+              "text": "everything just as",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "כְּכֹל אֲשֶׁר \"according to all that\"; \"as\" renders the כ (rules 16, 18)."
         },
         {
           "sourceTokens": [
@@ -2011,22 +1995,23 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "day",
-              "occurrence": 0
-            }
-          ],
-          "note": "“Day” conveys the calendrical phrase “one of the month.”"
         }
       ],
-      "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedSource": [
+        {
+          "tokens": [
+            6
+          ],
+          "reason": "BSB states the month once, in \"of the first month\"."
+        }
+      ],
+      "unmappedTarget": [
+        {
+          "text": "day",
+          "occurrence": 0,
+          "reason": "Supplied noun in the date; the Hebrew has no יוֹם here (rule 34)."
+        }
+      ]
     },
     "40:18": {
       "sourceText": "וַיָּ֨קֶם מֹשֶׁ֜ה אֶת־הַמִּשְׁכָּ֗ן וַיִּתֵּן֙ אֶת־אֲדָנָ֔יו וַיָּ֙שֶׂם֙ אֶת־קְרָשָׁ֔יו וַיִּתֵּ֖ן אֶת־בְּרִיחָ֑יו וַיָּ֖קֶם אֶת־עַמּוּדָֽיו׃",
@@ -2648,23 +2633,19 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
               "text": "and shielded off",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"shielded off\" absorbs the adjacent עַל (rule 57)."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "BSB recasts the locative as a direct object with “shielded off.”"
-        },
         {
           "tokens": [
             1,
@@ -3402,10 +3383,6 @@
             {
               "text": "Then he put up",
               "occurrence": 0
-            },
-            {
-              "text": "at",
-              "occurrence": 0
             }
           ]
         },
@@ -3415,10 +3392,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "the entrance",
+              "text": "at the entrance",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"at\" renders the construct מָסַךְ הַפֶּתַח (rules 4, 55)."
         }
       ],
       "unmappedSource": [
@@ -3877,14 +3855,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
               "text": "whenever they entered",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"entered\" absorbs the adjacent אֶל (rule 57)."
         },
         {
           "sourceTokens": [
@@ -3910,14 +3890,16 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
               "text": "or approached",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"approached\" absorbs the adjacent אֶל (rule 57)."
         },
         {
           "sourceTokens": [
@@ -3987,13 +3969,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1,
-            5
-          ],
-          "reason": "BSB uses “entered” and “approached” with direct objects."
-        },
         {
           "tokens": [
             11
@@ -4291,14 +4266,16 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
               "text": "to enter",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"enter\" absorbs the adjacent אֶל (rule 57)."
         },
         {
           "sourceTokens": [
@@ -4424,12 +4401,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "BSB uses “enter” with a direct object."
-        },
         {
           "tokens": [
             14
@@ -4820,7 +4791,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "all",
+              "text": "of all",
               "occurrence": 0
             }
           ]
@@ -4830,10 +4801,6 @@
             12
           ],
           "targetPhrases": [
-            {
-              "text": "of",
-              "occurrence": 1
-            },
             {
               "text": "the house",
               "occurrence": 0

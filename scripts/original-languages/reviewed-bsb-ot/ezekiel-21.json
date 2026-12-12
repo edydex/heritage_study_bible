@@ -1479,6 +1479,8 @@
         },
         {
           "sourceTokens": [
+            5,
+            6,
             7
           ],
           "targetPhrases": [
@@ -1534,13 +1536,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5,
-            6
-          ],
-          "reason": "The idea of having lightning is implicit in flashing like lightning."
-        },
         {
           "tokens": [
             9
@@ -1907,7 +1902,8 @@
         },
         {
           "sourceTokens": [
-            19
+            19,
+            20
           ],
           "targetPhrases": [
             {
@@ -1922,7 +1918,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "son",
+              "text": "O son",
               "occurrence": 0
             }
           ]
@@ -1950,20 +1946,8 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            20
-          ],
-          "reason": "The target preposition is implicit after English strike."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker without a separate Hebrew form."
-        },
         {
           "text": "wielded",
           "occurrence": 0,
@@ -2282,6 +2266,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "slaughter",
               "occurrence": 0
             }
@@ -2361,11 +2349,6 @@
           "text": "your",
           "occurrence": 0,
           "reason": "Neither of the two Hebrew palm nouns has a possessive suffix."
-        },
-        {
-          "text": "of",
-          "occurrence": 1,
-          "reason": "English genitive marker for the added noun construction sword of slaughter."
         },
         {
           "text": "is",
@@ -2532,7 +2515,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "drawn",
+              "text": "it is drawn",
               "occurrence": 0
             }
           ]
@@ -2566,11 +2549,6 @@
           "text": "their",
           "occurrence": 0,
           "reason": "Hebrew heart has no overt possessor here."
-        },
-        {
-          "text": "it is",
-          "occurrence": 1,
-          "reason": "English subject and auxiliary supplied for the second passive participle."
         }
       ]
     },
@@ -3743,17 +3721,6 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "to him",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -3769,7 +3736,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and take them captive",
+              "text": "take them captive",
               "occurrence": 0
             }
           ]
@@ -3787,7 +3754,8 @@
               "text": "omen",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written כקסום; read כִּקְסָם, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3826,6 +3794,12 @@
       "unmappedSource": [
         {
           "tokens": [
+            7
+          ],
+          "reason": "BSB renders \"they have sworn oaths\" as \"those who have sworn\"; לָהֶם \"to them\" is not its \"to him\"."
+        },
+        {
+          "tokens": [
             1
           ],
           "reason": "The dative before omen is implicit in the later reference to the same observers' eyes."
@@ -3836,6 +3810,16 @@
           "text": "their",
           "occurrence": 0,
           "reason": "English supplies an overt possessor for guilt."
+        },
+        {
+          "text": "to him",
+          "occurrence": 0,
+          "reason": "BSB supplies the one to whom the oaths were sworn."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The infinitive לְהִתָּפֵשׂ has no ו."
         }
       ]
     },
@@ -4103,7 +4087,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "profane",
+              "text": "O profane",
               "occurrence": 0
             }
           ]
@@ -4177,11 +4161,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker without a separate Hebrew form."
-        },
         {
           "text": "and",
           "occurrence": 0,

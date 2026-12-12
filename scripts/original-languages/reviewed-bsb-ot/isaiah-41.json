@@ -84,7 +84,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "islands",
+              "text": "O islands",
               "occurrence": 0
             }
           ]
@@ -160,11 +160,6 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English marks direct address to the islands"
-        },
-        {
           "text": "their",
           "occurrence": 0,
           "reason": "English supplies the possessor of the unmarked strength"
@@ -238,8 +233,13 @@
             {
               "text": "to him",
               "occurrence": 0
+            },
+            {
+              "text": "before him",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders לְפָנָיו in both clauses."
         },
         {
           "sourceTokens": [
@@ -386,11 +386,6 @@
           "text": "and",
           "occurrence": 0,
           "reason": "English pairs the calling verb with the earlier arousal"
-        },
-        {
-          "text": "before him",
-          "occurrence": 0,
-          "reason": "English adds the position of the subdued kings by analogy with the preceding clause"
         }
       ]
     },
@@ -1125,20 +1120,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "Israel",
+              "text": "O Israel",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English marks direct address to Israel"
-        }
-      ]
+      "unmappedTarget": []
     },
     "41:9": {
       "sourceText": "אֲשֶׁ֤ר הֶחֱזַקְתִּ֙יךָ֙ מִקְצ֣וֹת הָאָ֔רֶץ וּמֵאֲצִילֶ֖יהָ קְרָאתִ֑יךָ וָאֹ֤מַר לְךָ֙ עַבְדִּי־אַ֔תָּה בְּחַרְתִּ֖יךָ וְלֹ֥א מְאַסְתִּֽיךָ׃",
@@ -1397,12 +1386,26 @@
         },
         {
           "sourceTokens": [
-            11,
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "surely",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             12
           ],
           "targetPhrases": [
             {
-              "text": "I will surely help you",
+              "text": "I will",
+              "occurrence": 1
+            },
+            {
+              "text": "help you",
               "occurrence": 0
             }
           ]
@@ -1777,7 +1780,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "who takes hold",
+              "text": "who takes hold of",
               "occurrence": 0
             }
           ]
@@ -1788,7 +1791,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of your right hand",
+              "text": "your right hand",
               "occurrence": 0
             }
           ]
@@ -1799,7 +1802,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and tells",
+              "text": "tells",
               "occurrence": 0
             }
           ]
@@ -1866,6 +1869,11 @@
           "text": "am",
           "occurrence": 0,
           "reason": "English supplies a copula identifying the speaking “I” as the LORD"
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "English coordinates the two participles; there is no ו"
         }
       ]
     },
@@ -1967,7 +1975,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "worm",
+              "text": "O worm",
               "occurrence": 0
             }
           ]
@@ -1988,6 +1996,10 @@
             4
           ],
           "targetPhrases": [
+            {
+              "text": "O",
+              "occurrence": 1
+            },
             {
               "text": "men",
               "occurrence": 0
@@ -2019,16 +2031,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English supplies the vocative marker before the worm image"
-        },
-        {
-          "text": "O",
-          "occurrence": 1,
-          "reason": "English supplies the vocative marker before the men of Israel"
-        },
         {
           "text": "few",
           "occurrence": 0,
@@ -3266,7 +3268,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "so that we may reflect on them",
+              "text": "so that we may reflect on",
               "occurrence": 0
             }
           ]
@@ -3287,7 +3289,13 @@
           "reason": "“what they were” is implicit in the instruction to recount the former events"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 1,
+          "reason": "English supplies the object of reflecting"
+        }
+      ]
     },
     "41:23": {
       "sourceText": "הַגִּ֙ידוּ֙ הָאֹתִיּ֣וֹת לְאָח֔וֹר וְנֵ֣דְעָ֔ה כִּ֥י אֱלֹהִ֖ים אַתֶּ֑ם אַף־תֵּיטִ֣יבוּ וְתָרֵ֔עוּ וְנִשְׁתָּ֖עָה ונרא יַחְדָּֽו׃",
@@ -3383,7 +3391,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -3416,7 +3425,8 @@
               "text": "we may look on",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ונרא; read וְנִרְאֶה, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3430,14 +3440,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "the added Hebrew time specification “afterward” is implicit in the future reference"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "us",
@@ -3606,7 +3609,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "who calls on",
+              "text": "who calls",
               "occurrence": 0
             }
           ]
@@ -3616,6 +3619,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "on",
+              "occurrence": 0
+            },
             {
               "text": "My name",
               "occurrence": 0
@@ -3701,7 +3708,8 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
@@ -3722,14 +3730,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "the sun is implicit in the Hebrew expression for its rising direction"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "one",
@@ -3994,10 +3995,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "to",
-              "occurrence": 0
-            },
-            {
               "text": "Zion",
               "occurrence": 0
             }
@@ -4038,7 +4035,7 @@
           "reason": "English supplies the subject and copula of the opening nominal statement"
         },
         {
-          "text": "tell",
+          "text": "to tell",
           "occurrence": 0,
           "reason": "English supplies a speech verb before the addressee and the quotation"
         }
@@ -4184,7 +4181,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "amount to nothing",
+              "text": "nothing",
               "occurrence": 0
             }
           ]
@@ -4235,6 +4232,11 @@
           "text": "are",
           "occurrence": 1,
           "reason": "English supplies the copula introducing the final comparison"
+        },
+        {
+          "text": "amount to",
+          "occurrence": 0,
+          "reason": "English supplies a verb for the noun אֶפֶס"
         }
       ]
     }

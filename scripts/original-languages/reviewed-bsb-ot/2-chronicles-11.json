@@ -117,7 +117,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and restore",
+              "text": "restore",
               "occurrence": 0
             }
           ]
@@ -205,7 +205,13 @@
           "reason": "Direct-object markers without independent English wording."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "The infinitive לְהָשִׁיב has no conjunction."
+        }
+      ]
     },
     "11:2": {
       "sourceText": "וַיְהִי֙ דְּבַר־יְהוָ֔ה אֶל־שְׁמַֽעְיָ֥הוּ אִישׁ־הָאֱלֹהִ֖ים לֵאמֹֽר׃",
@@ -605,12 +611,26 @@
         },
         {
           "sourceTokens": [
-            3,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             4
           ],
           "targetPhrases": [
             {
-              "text": "You are not to go up",
+              "text": "You are",
+              "occurrence": 0
+            },
+            {
+              "text": "to go up",
               "occurrence": 0
             }
           ]
@@ -2181,6 +2201,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "Jerimoth",
               "occurrence": 0
             }
@@ -2203,7 +2227,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of David’s",
+              "text": "David’s",
               "occurrence": 0
             }
           ]
@@ -2224,6 +2248,10 @@
             12
           ],
           "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 2
+            },
             {
               "text": "Eliab",
               "occurrence": 0
@@ -2247,7 +2275,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Jesse’s",
+              "text": "Jesse’s",
               "occurrence": 0
             }
           ]

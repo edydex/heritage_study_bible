@@ -3100,7 +3100,7 @@
               "occurrence": 0
             }
           ],
-          "note": "The written and read spellings express the same trumpet action."
+          "note": "Written מחצצרים; read מַחְצְרִים, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3835,7 +3835,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and the music",
+              "text": "the music",
               "occurrence": 0
             }
           ]
@@ -3871,7 +3871,13 @@
           "reason": "Direct-object marker for the ark."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "The Hebrew has no ו before מַשְׁמִעִים."
+        }
+      ]
     },
     "15:29": {
       "sourceText": "וַיְהִ֗י אֲרוֹן֙ בְּרִ֣ית יְהוָ֔ה בָּ֖א עַד־עִ֣יר דָּוִ֑יד וּמִיכַ֨ל בַּת־שָׁא֜וּל נִשְׁקְפָ֣ה׀ בְּעַ֣ד הַחַלּ֗וֹן וַתֵּ֨רֶא אֶת־הַמֶּ֤לֶךְ דָּוִיד֙ מְרַקֵּ֣ד וּמְשַׂחֵ֔ק וַתִּ֥בֶז ל֖וֹ בְּלִבָּֽהּ׃",
@@ -4099,23 +4105,19 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
               "text": "was entering",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent עַד is absorbed by \"entering\" (rule 57)."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "The Hebrew endpoint preposition is implicit in English “entering” with its direct object."
-        },
         {
           "tokens": [
             15

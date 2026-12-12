@@ -263,7 +263,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that has",
+              "text": "that has a split",
               "occurrence": 0
             }
           ]
@@ -285,10 +285,6 @@
             4
           ],
           "targetPhrases": [
-            {
-              "text": "a split",
-              "occurrence": 0
-            },
             {
               "text": "completely divided",
               "occurrence": 0
@@ -954,7 +950,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "has",
+              "text": "has a split",
               "occurrence": 0
             }
           ]
@@ -987,10 +983,6 @@
             7
           ],
           "targetPhrases": [
-            {
-              "text": "a split",
-              "occurrence": 0
-            },
             {
               "text": "completely divided",
               "occurrence": 0
@@ -1404,7 +1396,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "does not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1414,6 +1406,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "does",
+              "occurrence": 0
+            },
             {
               "text": "have",
               "occurrence": 0
@@ -1719,7 +1715,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "does not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1729,6 +1725,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "does",
+              "occurrence": 0
+            },
             {
               "text": "have",
               "occurrence": 0
@@ -2418,23 +2418,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             7
           ],
-          "reason": "The Hebrew pronoun is implicit in the English clause with its named subject."
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            }
+          ],
+          "note": "The pronoun of the verbless clause is rendered by the copula (rule 35)."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "Supplied copula in the Hebrew classification."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "11:21": {
       "sourceText": "אַ֤ךְ אֶת־זֶה֙ תֹּֽאכְל֔וּ מִכֹּל֙ שֶׁ֣רֶץ הָע֔וֹף הַהֹלֵ֖ךְ עַל־אַרְבַּ֑ע אֲשֶׁר־לא כְרָעַ֙יִם֙ מִמַּ֣עַל לְרַגְלָ֔יו לְנַתֵּ֥ר בָּהֵ֖ן עַל־הָאָֽרֶץ׃",
@@ -2597,14 +2596,16 @@
         },
         {
           "sourceTokens": [
-            15
+            15,
+            16
           ],
           "targetPhrases": [
             {
               "text": "for hopping",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent word is absorbed by the English verb (rule 57)."
         },
         {
           "sourceTokens": [
@@ -2635,12 +2636,6 @@
             1
           ],
           "reason": "Untranslated direct-object marker."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "The Hebrew “with them” is implicit in “jointed legs … for hopping.”"
         }
       ],
       "unmappedTarget": []
@@ -2877,26 +2872,26 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             8
           ],
-          "reason": "The Hebrew pronoun is implicit in the English clause with its named subject."
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            }
+          ],
+          "note": "The pronoun of the verbless clause is rendered by the copula (rule 35)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "other",
           "occurrence": 0,
           "reason": "BSB indicates the contrast with the permitted species."
-        },
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "Supplied copula in the Hebrew classification."
         }
       ]
     },
@@ -3281,23 +3276,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             13
           ],
-          "reason": "The Hebrew pronoun is implicit in the English clause with its named subject."
+          "targetPhrases": [
+            {
+              "text": "is",
+              "occurrence": 0
+            }
+          ],
+          "note": "The pronoun of the verbless clause is rendered by the copula (rule 35)."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "Supplied copula in the Hebrew classification."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "11:27": {
       "sourceText": "וְכֹ֣ל׀ הוֹלֵ֣ךְ עַל־כַּפָּ֗יו בְּכָל־הַֽחַיָּה֙ הַהֹלֶ֣כֶת עַל־אַרְבַּ֔ע טְמֵאִ֥ים הֵ֖ם לָכֶ֑ם כָּל־הַנֹּגֵ֥עַ בְּנִבְלָתָ֖ם יִטְמָ֥א עַד־הָעָֽרֶב׃",
@@ -3458,6 +3452,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            }
+          ],
+          "note": "The pronoun of the verbless clause is rendered by the copula (rule 35)."
         }
       ],
       "unmappedSource": [
@@ -3466,21 +3472,9 @@
             4
           ],
           "reason": "The Hebrew says “among all,” implicit after the initial English “All.”"
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "The Hebrew pronoun is implicit in the English clause with its named subject."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "Supplied copula in the Hebrew classification."
-        }
-      ]
+      "unmappedTarget": []
     },
     "11:28": {
       "sourceText": "וְהַנֹּשֵׂא֙ אֶת־נִבְלָתָ֔ם יְכַבֵּ֥ס בְּגָדָ֖יו וְטָמֵ֣א עַד־הָעָ֑רֶב טְמֵאִ֥ים הֵ֖מָּה לָכֶֽם׃",
@@ -5503,10 +5497,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "it",
+              "text": "is",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The pronoun of the verbless clause is rendered by the copula (rule 35)."
         },
         {
           "sourceTokens": [
@@ -5525,7 +5520,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "must",
+              "text": "it must",
               "occurrence": 0
             },
             {
@@ -5536,13 +5531,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "Supplied copula in the Hebrew classification."
-        }
-      ]
+      "unmappedTarget": []
     },
     "11:42": {
       "sourceText": "כֹּל֩ הוֹלֵ֨ךְ עַל־גָּח֜וֹן וְכֹ֣ל׀ הוֹלֵ֣ךְ עַל־אַרְבַּ֗ע עַ֚ד כָּל־מַרְבֵּ֣ה רַגְלַ֔יִם לְכָל־הַשֶּׁ֖רֶץ הַשֹּׁרֵ֣ץ עַל־הָאָ֑רֶץ לֹ֥א תֹאכְל֖וּם כִּי־שֶׁ֥קֶץ הֵֽם׃",
@@ -5587,7 +5576,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "its belly",
+              "text": "belly",
               "occurrence": 0
             }
           ]
@@ -5789,6 +5778,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "its",
+          "occurrence": 0,
+          "reason": "Supplied possessive; גָּחוֹן has no suffix (rule 28)."
+        },
         {
           "text": "are",
           "occurrence": 0,
@@ -6192,7 +6186,7 @@
               "occurrence": 0
             },
             {
-              "text": "up out",
+              "text": "up",
               "occurrence": 0
             }
           ]
@@ -6214,7 +6208,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the land",
+              "text": "out of the land",
               "occurrence": 0
             }
           ]

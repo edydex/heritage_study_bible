@@ -554,20 +554,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "rains",
+              "text": "you rains",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "you",
-          "occurrence": 0,
-          "reason": "BSB makes the recipient implicit in the possessive rains into a separate indirect object."
-        }
-      ]
+      "unmappedTarget": []
     },
     "26:5": {
       "sourceText": "וְהִשִּׂ֨יג לָכֶ֥ם דַּ֙יִשׁ֙ אֶת־בָּצִ֔יר וּבָצִ֖יר יַשִּׂ֣יג אֶת־זָ֑רַע וַאֲכַלְתֶּ֤ם לַחְמְכֶם֙ לָשֹׂ֔בַע וִֽישַׁבְתֶּ֥ם לָבֶ֖טַח בְּאַרְצְכֶֽם׃",
@@ -1304,6 +1298,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "when",
+              "occurrence": 0
+            },
+            {
               "text": "it",
               "occurrence": 0
             }
@@ -1315,7 +1313,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "when you need to clear",
+              "text": "you need to clear",
               "occurrence": 0
             },
             {
@@ -2162,7 +2160,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "your sight",
+              "text": "sight",
               "occurrence": 0
             }
           ]
@@ -2184,7 +2182,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "your life",
+              "text": "life",
               "occurrence": 0
             }
           ]
@@ -2262,6 +2260,16 @@
           "text": "is",
           "occurrence": 0,
           "reason": "BSB supplies the copula for the demonstrative construction."
+        },
+        {
+          "text": "your",
+          "occurrence": 0,
+          "reason": "עֵינַיִם has no pronoun suffix (rule 28)."
+        },
+        {
+          "text": "your",
+          "occurrence": 1,
+          "reason": "נָפֶשׁ has no pronoun suffix (rule 28)."
         }
       ]
     },
@@ -3239,6 +3247,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "then",
+              "occurrence": 0
+            },
+            {
               "text": "will act",
               "occurrence": 0
             }
@@ -3272,6 +3284,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
               "text": "will strike",
               "occurrence": 0
             }
@@ -3285,17 +3301,6 @@
             {
               "text": "you",
               "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 0
             }
           ]
         },
@@ -3345,17 +3350,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "then",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -3366,7 +3360,20 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "BSB does not render the emphatic אַף “also” (rule 15 puts “then” on the ו word, as in 26:28)."
+        },
+        {
+          "tokens": [
+            7
+          ],
+          "reason": "BSB does not render the emphatic גַּם “also” (rule 15 puts “and” on the ו word, as in 26:28)."
+        }
+      ],
       "unmappedTarget": []
     },
     "26:25": {
@@ -5118,6 +5125,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "over",
+              "occurrence": 0
+            },
+            {
               "text": "another",
               "occurrence": 0
             }
@@ -5151,7 +5162,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "is behind them",
+              "text": "though",
+              "occurrence": 0
+            },
+            {
+              "text": "is behind",
               "occurrence": 0
             }
           ]
@@ -5162,7 +5177,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "though no one",
+              "text": "no one",
               "occurrence": 0
             }
           ]
@@ -5206,7 +5221,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "They will stumble over",
+              "text": "They will stumble",
               "occurrence": 0
             }
           ]
@@ -5265,7 +5280,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "The participle has no object suffix (rule 27), as in 26:36."
+        }
+      ]
     },
     "26:38": {
       "sourceText": "וַאֲבַדְתֶּ֖ם בַּגּוֹיִ֑ם וְאָכְלָ֣ה אֶתְכֶ֔ם אֶ֖רֶץ אֹיְבֵיכֶֽם׃",
@@ -6432,7 +6453,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "with their fathers",
+              "text": "with",
+              "occurrence": 0
+            },
+            {
+              "text": "fathers",
               "occurrence": 0
             }
           ]
@@ -6598,6 +6623,11 @@
           "text": "am",
           "occurrence": 0,
           "reason": "BSB supplies the copula in the divine identification."
+        },
+        {
+          "text": "their",
+          "occurrence": 1,
+          "reason": "רִאשֹׁנִים has no pronoun suffix (rule 28)."
         }
       ]
     },

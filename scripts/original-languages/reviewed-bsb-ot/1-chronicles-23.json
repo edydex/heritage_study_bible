@@ -1185,12 +1185,26 @@
         },
         {
           "sourceTokens": [
-            7,
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             8
           ],
           "targetPhrases": [
             {
-              "text": "did not have many",
+              "text": "did",
+              "occurrence": 0
+            },
+            {
+              "text": "have many",
               "occurrence": 0
             }
           ]
@@ -1804,7 +1818,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1814,6 +1828,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "did",
+              "occurrence": 0
+            },
             {
               "text": "have",
               "occurrence": 0
@@ -3027,23 +3045,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             4
           ],
-          "reason": "English uses a passive count and does not give the Hebrew pronoun separately."
+          "targetPhrases": [
+            {
+              "text": "were",
+              "occurrence": 0
+            }
+          ],
+          "note": "The pronoun is the copula of the verbless clause (rule 35)."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "were",
-          "occurrence": 0,
-          "reason": "English turns the census noun into a passive verb phrase with an auxiliary."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "23:28": {
       "sourceText": "כִּ֣י מַעֲמָדָ֞ם לְיַד־בְּנֵ֣י אַהֲרֹ֗ן לַעֲבֹדַת֙ בֵּ֣ית יְהוָ֔ה עַל־הַחֲצֵרוֹת֙ וְעַל־הַלְּשָׁכ֔וֹת וְעַֽל־טָהֳרַ֖ת לְכָל־קֹ֑דֶשׁ וּמַֽעֲשֵׂ֔ה עֲבֹדַ֖ת בֵּ֥ית הָאֱלֹהִֽים׃",
@@ -3418,7 +3435,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "They were also to stand",
+              "text": "were also to stand",
               "occurrence": 0
             }
           ]
@@ -3492,7 +3509,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "They",
+          "occurrence": 0,
+          "reason": "English supplies the subject of the infinitive."
+        }
+      ]
     },
     "23:31": {
       "sourceText": "וּלְכֹ֨ל הַעֲל֤וֹת עֹלוֹת֙ לַיהוָ֔ה לַשַּׁבָּת֔וֹת לֶחֳדָשִׁ֖ים וְלַמֹּעֲדִ֑ים בְּמִסְפָּ֨ר כְּמִשְׁפָּ֧ט עֲלֵיהֶ֛ם תָּמִ֖יד לִפְנֵ֥י יְהוָֽה׃",

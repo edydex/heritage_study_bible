@@ -399,7 +399,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Israel",
+              "text": "O Israel",
               "occurrence": 0
             }
           ]
@@ -572,13 +572,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "Supplied vocative marker."
-        }
-      ]
+      "unmappedTarget": []
     },
     "20:4": {
       "sourceText": "כִּ֚י יְהוָ֣ה אֱלֹֽהֵיכֶ֔ם הַהֹלֵ֖ךְ עִמָּכֶ֑ם לְהִלָּחֵ֥ם לָכֶ֛ם עִם־אֹיְבֵיכֶ֖ם לְהוֹשִׁ֥יעַ אֶתְכֶֽם׃",
@@ -1330,6 +1324,10 @@
               "occurrence": 0
             },
             {
+              "text": "shall",
+              "occurrence": 0
+            },
+            {
               "text": "further",
               "occurrence": 0
             }
@@ -1352,7 +1350,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "shall speak",
+              "text": "speak",
               "occurrence": 0
             }
           ]
@@ -1915,7 +1913,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they refuse",
+              "text": "refuse",
               "occurrence": 0
             }
           ]
@@ -1925,6 +1923,10 @@
             2
           ],
           "targetPhrases": [
+            {
+              "text": "they",
+              "occurrence": 0
+            },
             {
               "text": "to make peace",
               "occurrence": 0
@@ -2590,7 +2592,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "an inheritance",
+              "text": "as an inheritance",
               "occurrence": 0
             }
           ]
@@ -2652,13 +2654,7 @@
           "reason": "The demonstrative specifying these nations is implicit."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "as",
-          "occurrence": 0,
-          "reason": "Supplied description of the land’s function as an inheritance."
-        }
-      ]
+      "unmappedTarget": []
     },
     "20:17": {
       "sourceText": "כִּֽי־הַחֲרֵ֣ם תַּחֲרִימֵ֗ם הַחִתִּ֤י וְהָאֱמֹרִי֙ הַכְּנַעֲנִ֣י וְהַפְּרִזִּ֔י הַחִוִּ֖י וְהַיְבוּסִ֑י כַּאֲשֶׁ֥ר צִוְּךָ֖ יְהוָ֥ה אֱלֹהֶֽיךָ׃",
@@ -3203,17 +3199,6 @@
         },
         {
           "sourceTokens": [
-            22
-          ],
-          "targetPhrases": [
-            {
-              "text": "that",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             23
           ],
           "targetPhrases": [
@@ -3253,13 +3238,19 @@
           ],
           "targetPhrases": [
             {
-              "text": "you should besiege them",
+              "text": "that you should besiege them",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            22
+          ],
+          "reason": "כִּי (for) has no English; BSB renders the clause as a question."
+        },
         {
           "tokens": [
             11
@@ -3375,14 +3366,16 @@
         },
         {
           "sourceTokens": [
-            10
+            10,
+            11
           ],
           "targetPhrases": [
             {
               "text": "you may destroy",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "תַשְׁחִית וְכָרָתָּ (destroy and cut down) is \"destroy\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -3501,12 +3494,6 @@
             4
           ],
           "reason": "The clause marker is implicit after “know”."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "The cutting down is implicit between destroying the trees and building siege works."
         },
         {
           "tokens": [

@@ -404,11 +404,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and",
-              "occurrence": 0
-            },
-            {
-              "text": "whole",
+              "text": "and the whole",
               "occurrence": 0
             }
           ]
@@ -418,10 +414,6 @@
             9
           ],
           "targetPhrases": [
-            {
-              "text": "the",
-              "occurrence": 4
-            },
             {
               "text": "congregation",
               "occurrence": 0
@@ -645,15 +637,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 2
+            }
+          ],
+          "note": "The possessive לוֹ (to him) is the subject “he” of “had”, as in 27:4."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "The dative possession is incorporated in “had.”"
-        },
         {
           "tokens": [
             7
@@ -661,13 +659,7 @@
           "reason": "BSB gives the designation of the group once."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "he",
-          "occurrence": 2,
-          "reason": "BSB supplies the subject in the recast possession phrase."
-        }
-      ]
+      "unmappedTarget": []
     },
     "27:4": {
       "sourceText": "לָ֣מָּה יִגָּרַ֤ע שֵׁם־אָבִ֙ינוּ֙ מִתּ֣וֹךְ מִשְׁפַּחְתּ֔וֹ כִּ֛י אֵ֥ין ל֖וֹ בֵּ֑ן תְּנָה־לָּ֣נוּ אֲחֻזָּ֔ה בְּת֖וֹךְ אֲחֵ֥י אָבִֽינוּ׃",
@@ -1299,7 +1291,8 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
@@ -1315,12 +1308,6 @@
             4
           ],
           "reason": "The introductory verb of saying has no separate English after “say.”"
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "BSB conveys the possessive dative through “leaves no.”"
         },
         {
           "tokens": [
@@ -1551,7 +1538,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "has no",
+              "text": "no",
               "occurrence": 0
             }
           ]
@@ -1573,10 +1560,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "his father",
+              "text": "his father has",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The possessive ל of לְאָבִיו gives “his father has”, as לוֹ gives “he has” in 27:9–10."
         },
         {
           "sourceTokens": [
@@ -1617,7 +1605,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "This is to be",
+              "text": "is to be",
               "occurrence": 0
             }
           ]
@@ -1764,7 +1752,13 @@
           "reason": "BSB leaves the directional phrase implicit with the nearest kin."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "This",
+          "occurrence": 0,
+          "reason": "BSB supplies the subject that וְהָיְתָה gives by its verb ending (rule 14)."
+        }
+      ]
     },
     "27:12": {
       "sourceText": "וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה עֲלֵ֛ה אֶל־הַ֥ר הָעֲבָרִ֖ים הַזֶּ֑ה וּרְאֵה֙ אֶת־הָאָ֔רֶץ אֲשֶׁ֥ר נָתַ֖תִּי לִבְנֵ֥י יִשְׂרָאֵֽל׃",
@@ -1820,7 +1814,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -1920,12 +1915,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "BSB uses “go up” with the mountain as its direct object."
-        },
         {
           "tokens": [
             10
@@ -2074,7 +2063,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "both of you rebelled",
+              "text": "both of you rebelled against",
               "occurrence": 0
             }
           ]
@@ -2085,7 +2074,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "against My command",
+              "text": "My command",
               "occurrence": 0
             }
           ]
@@ -2500,7 +2489,8 @@
         },
         {
           "sourceTokens": [
-            16
+            16,
+            17
           ],
           "targetPhrases": [
             {
@@ -2629,12 +2619,6 @@
             15
           ],
           "reason": "BSB uses a prepositional phrase in place of the relative clause."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "The dative possession is implicit in “without.”"
         }
       ],
       "unmappedTarget": []
@@ -2693,7 +2677,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -2814,12 +2799,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "BSB leaves the benefactive implicit with the command."
-        },
         {
           "tokens": [
             6,
@@ -2943,7 +2922,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "whole",
+              "text": "the whole",
               "occurrence": 0
             }
           ]
@@ -2953,10 +2932,6 @@
             7
           ],
           "targetPhrases": [
-            {
-              "text": "the",
-              "occurrence": 1
-            },
             {
               "text": "congregation",
               "occurrence": 0
@@ -3032,7 +3007,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "whole",
+              "text": "the whole",
               "occurrence": 0
             }
           ]
@@ -3042,10 +3017,6 @@
             6
           ],
           "targetPhrases": [
-            {
-              "text": "the",
-              "occurrence": 0
-            },
             {
               "text": "congregation",
               "occurrence": 0
@@ -3294,7 +3265,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "entire",
+              "text": "the entire",
               "occurrence": 0
             }
           ]
@@ -3304,10 +3275,6 @@
             22
           ],
           "targetPhrases": [
-            {
-              "text": "the",
-              "occurrence": 5
-            },
             {
               "text": "congregation",
               "occurrence": 0
@@ -3478,7 +3445,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "whole",
+              "text": "the whole",
               "occurrence": 0
             }
           ]
@@ -3488,10 +3455,6 @@
             15
           ],
           "targetPhrases": [
-            {
-              "text": "the",
-              "occurrence": 2
-            },
             {
               "text": "congregation",
               "occurrence": 0

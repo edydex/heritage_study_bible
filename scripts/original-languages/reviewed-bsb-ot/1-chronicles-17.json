@@ -511,14 +511,16 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
               "text": "and tell",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"tell\" absorbs the adjacent אֶל (rule 57)."
         },
         {
           "sourceTokens": [
@@ -642,14 +644,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Tell takes the messenger's recipient as a direct object in English."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "that",
@@ -1176,7 +1171,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that this is what",
+              "text": "this is what",
               "occurrence": 0
             }
           ]
@@ -1348,7 +1343,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "that",
+          "occurrence": 0,
+          "reason": "English subordinates the direct-speech formula to \"tell\", as in 17:4."
+        }
+      ]
     },
     "17:8": {
       "sourceText": "וָֽאֶהְיֶ֣ה עִמְּךָ֗ בְּכֹל֙ אֲשֶׁ֣ר הָלַ֔כְתָּ וָאַכְרִ֥ית אֶת־כָּל־אוֹיְבֶ֖יךָ מִפָּנֶ֑יךָ וְעָשִׂ֤יתִֽי לְךָ֙ שֵׁ֔ם כְּשֵׁ֥ם הַגְּדוֹלִ֖ים אֲשֶׁ֥ר בָּאָֽרֶץ׃",
@@ -4475,23 +4476,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             3
           ],
-          "reason": "The emphatic Hebrew pronoun has no separate expression after You."
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            }
+          ],
+          "note": "הוּא in the verbless clause is rendered only as the copula (rule 35)."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "English supplies the copula in the identification of God."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "17:27": {
       "sourceText": "וְעַתָּ֗ה הוֹאַ֙לְתָּ֙ לְבָרֵךְ֙ אֶת־בֵּ֣ית עַבְדְּךָ֔ לִהְי֥וֹת לְעוֹלָ֖ם לְפָנֶ֑יךָ כִּֽי־אַתָּ֤ה יְהוָה֙ בֵּרַ֔כְתָּ וּמְבֹרָ֖ךְ לְעוֹלָֽם׃",
@@ -4646,14 +4646,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and",
-              "occurrence": 0
-            },
-            {
-              "text": "will be blessed",
+              "text": "and it will be blessed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The subject pronoun before the participle goes with it (rule 29)."
         }
       ],
       "unmappedSource": [
@@ -4669,11 +4666,6 @@
           "text": "it",
           "occurrence": 1,
           "reason": "English supplies the house as the object of blessed."
-        },
-        {
-          "text": "it",
-          "occurrence": 2,
-          "reason": "English supplies the house as the subject of the blessing result."
         }
       ]
     }

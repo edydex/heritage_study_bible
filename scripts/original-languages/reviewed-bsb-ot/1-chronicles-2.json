@@ -212,7 +212,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "These three",
+              "text": "three",
               "occurrence": 0
             }
           ]
@@ -345,18 +345,19 @@
           ],
           "targetPhrases": [
             {
-              "text": "put him to death",
+              "text": "who put him to death",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The subject of וַיְמִיתֵהוּ (the LORD) is rendered as the relative \"who\" (rule 2), as \"who bore\" in 2:19."
         }
       ],
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "who",
+          "text": "These",
           "occurrence": 0,
-          "reason": "BSB introduces the final clause as a relative."
+          "reason": "Supplied demonstrative; the Hebrew has no אֵלֶּה, as \"These six\" (3:4) and \"These four\" (3:5)."
         }
       ]
     },
@@ -709,7 +710,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "who brought trouble",
+              "text": "who brought trouble upon",
               "occurrence": 0
             }
           ]
@@ -720,7 +721,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "upon Israel",
+              "text": "Israel",
               "occurrence": 0
             }
           ]
@@ -1417,7 +1418,8 @@
               "text": "Their sisters",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ואחיתיהם; read וְאַחְיוֹתֵיהֶם, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1492,7 +1494,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "And the",
+              "text": "And",
               "occurrence": 0
             },
             {
@@ -1507,7 +1509,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "three",
+              "text": "the three",
               "occurrence": 0
             }
           ]
@@ -1668,10 +1670,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "had children",
+              "text": "had children by",
               "occurrence": 0
+            },
+            {
+              "text": "by",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "The restated \"by\" belongs to the verb's English (rules 32, 55), as in 7:32."
         },
         {
           "sourceTokens": [
@@ -1734,7 +1741,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his wife",
+              "text": "wife",
               "occurrence": 0
             }
           ]
@@ -1745,7 +1752,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and by",
+              "text": "and",
               "occurrence": 0
             }
           ]
@@ -1783,9 +1790,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "by",
+          "text": "his",
           "occurrence": 0,
-          "reason": "BSB supplies the relationship in its recast."
+          "reason": "Supplied possessive; אִשָּׁה has no suffix (rule 28)."
         },
         {
           "text": "of Azubah",
@@ -2143,7 +2150,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "he",
+              "text": "when he",
               "occurrence": 0
             }
           ]
@@ -2191,11 +2198,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "when",
-          "occurrence": 0,
-          "reason": "BSB introduces the age clause."
-        },
         {
           "text": "was",
           "occurrence": 0,
@@ -2280,7 +2282,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "had",
+              "text": "who had",
               "occurrence": 0
             }
           ]
@@ -2306,13 +2308,7 @@
           "reason": "Direct-object marker."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "who",
-          "occurrence": 0,
-          "reason": "BSB supplies the relative subject."
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:23": {
       "sourceText": "וַיִּקַּ֣ח גְּשֽׁוּר־וַ֠אֲרָם אֶת־חַוֺּ֨ת יָאִ֧יר מֵאִתָּ֛ם אֶת־קְנָ֥ת וְאֶת־בְּנֹתֶ֖יהָ שִׁשִּׁ֣ים עִ֑יר כָּל־אֵ֕לֶּה בְּנֵ֖י מָכִ֥יר אֲבִי־גִלְעָֽד׃",
@@ -5135,14 +5131,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "She was",
+              "text": "She was also the mother of",
               "occurrence": 0
             },
             {
-              "text": "the mother of",
-              "occurrence": 0
+              "text": "of",
+              "occurrence": 2
             }
-          ]
+          ],
+          "note": "\"also\" renders the ו of וַתֵּלֶד (rule 15), as in 5:9; the restated \"of\" belongs to the verb's English (rules 32, 55)."
         },
         {
           "sourceTokens": [
@@ -5157,22 +5154,11 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "of Sheva",
+              "text": "Sheva",
               "occurrence": 0
             }
           ]
@@ -5200,12 +5186,19 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            4
+          ],
+          "reason": "Direct-object marker."
+        }
+      ],
       "unmappedTarget": [
         {
-          "text": "also",
+          "text": "and",
           "occurrence": 0,
-          "reason": "BSB supplies the additive."
+          "reason": "Supplied conjunction; אֶת־שְׁוָא has no ו (rule 14)."
         },
         {
           "text": "was",
@@ -5342,7 +5335,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and Hareph",
+              "text": "Hareph",
               "occurrence": 0
             }
           ]
@@ -5400,6 +5393,11 @@
           "text": "Shobal the father of Kiriath-jearim",
           "occurrence": 0,
           "reason": "This entry is in Hebrew verse 2:50."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "Supplied conjunction; חָרֵף has no ו (rule 14)."
         }
       ]
     },
@@ -5780,7 +5778,8 @@
               "text": "who lived at",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ישבו; read יֹשְׁבֵי \"inhabitants of\", which BSB renders."
         },
         {
           "sourceTokens": [

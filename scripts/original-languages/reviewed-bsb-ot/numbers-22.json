@@ -584,22 +584,11 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "This",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
             {
-              "text": "horde",
+              "text": "This horde",
               "occurrence": 0
             }
           ]
@@ -610,6 +599,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "Since",
+              "occurrence": 0
+            },
+            {
               "text": "Balak",
               "occurrence": 0
             }
@@ -619,6 +612,12 @@
       "unmappedSource": [
         {
           "tokens": [
+            5
+          ],
+          "reason": "BSB leaves עַתָּה (now) untranslated."
+        },
+        {
+          "tokens": [
             8,
             13
           ],
@@ -626,11 +625,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Since",
-          "occurrence": 0,
-          "reason": "BSB makes explicit the connection to the following clause."
-        },
         {
           "text": "was",
           "occurrence": 0,
@@ -952,7 +946,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and put a curse",
+              "text": "put a curse on",
               "occurrence": 0
             }
           ]
@@ -974,7 +968,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "on this",
+              "text": "this",
               "occurrence": 0
             }
           ]
@@ -1235,6 +1229,11 @@
           "text": "are",
           "occurrence": 0,
           "reason": "BSB supplies the copula in the description of the people."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB joins the two imperatives with “and”; the Hebrew has no ו (rule 14)."
         }
       ]
     },
@@ -2011,7 +2010,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and put a curse on",
+              "text": "put a curse on",
               "occurrence": 0
             }
           ]
@@ -2058,7 +2057,13 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "BSB joins the two imperatives with “and”; the Hebrew has no ו (rule 14)."
+        }
+      ]
     },
     "22:12": {
       "sourceText": "וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־בִּלְעָ֔ם לֹ֥א תֵלֵ֖ךְ עִמָּהֶ֑ם לֹ֤א תָאֹר֙ אֶת־הָעָ֔ם כִּ֥י בָר֖וּךְ הֽוּא׃",
@@ -2862,7 +2867,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and put a curse",
+              "text": "put a curse on",
               "occurrence": 0
             }
           ]
@@ -2873,7 +2878,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "on this",
+              "text": "this",
               "occurrence": 0
             }
           ]
@@ -2980,7 +2985,13 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "BSB joins the two imperatives with “and”; the Hebrew has no ו (rule 14)."
+        }
+      ]
     },
     "22:18": {
       "sourceText": "וַיַּ֣עַן בִּלְעָ֗ם וַיֹּ֙אמֶר֙ אֶל־עַבְדֵ֣י בָלָ֔ק אִם־יִתֶּן־לִ֥י בָלָ֛ק מְלֹ֥א בֵית֖וֹ כֶּ֣סֶף וְזָהָ֑ב לֹ֣א אוּכַ֗ל לַעֲבֹר֙ אֶת־פִּי֙ יְהוָ֣ה אֱלֹהָ֔י לַעֲשׂ֥וֹת קְטַנָּ֖ה א֥וֹ גְדוֹלָֽה׃",
@@ -3369,7 +3380,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -3401,14 +3413,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "The English represents “you also” by referring to the earlier group."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "22:20": {
@@ -3553,7 +3558,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and go",
+              "text": "go",
               "occurrence": 0
             }
           ]
@@ -3654,7 +3659,13 @@
           "reason": "The English condenses the repeated direct object into the relative “what.”"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "BSB joins the two imperatives with “and”; the Hebrew has no ו (rule 14)."
+        }
+      ]
     },
     "22:21": {
       "sourceText": "וַיָּ֤קָם בִּלְעָם֙ בַּבֹּ֔קֶר וַֽיַּחֲבֹ֖שׁ אֶת־אֲתֹנ֑וֹ וַיֵּ֖לֶךְ עִם־שָׂרֵ֥י מוֹאָֽב׃",
@@ -3909,7 +3920,8 @@
         },
         {
           "sourceTokens": [
-            13
+            13,
+            14
           ],
           "targetPhrases": [
             {
@@ -3995,14 +4007,7 @@
           "note": "BSB names the referent of the independent pronoun."
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "BSB gives “riding” a direct object."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "were",
@@ -4328,8 +4333,7 @@
         },
         {
           "sourceTokens": [
-            5,
-            7
+            5
           ],
           "targetPhrases": [
             {
@@ -4340,8 +4344,7 @@
         },
         {
           "sourceTokens": [
-            6,
-            8
+            6
           ],
           "targetPhrases": [
             {
@@ -4351,7 +4354,15 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            7,
+            8
+          ],
+          "reason": "BSB states the wall and the side once, in “walls on either side” (rule 42)."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "between two",
@@ -4829,7 +4840,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "with his staff",
+              "text": "with",
+              "occurrence": 0
+            },
+            {
+              "text": "staff",
               "occurrence": 0
             }
           ]
@@ -4860,7 +4875,13 @@
           "reason": "The object markers have no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; בַּמַּקֵּל has no suffix (rule 28)."
+        }
+      ]
     },
     "22:28": {
       "sourceText": "וַיִּפְתַּ֥ח יְהוָ֖ה אֶת־פִּ֣י הָאָת֑וֹן וַתֹּ֤אמֶר לְבִלְעָם֙ מֶה־עָשִׂ֣יתִֽי לְךָ֔ כִּ֣י הִכִּיתַ֔נִי זֶ֖ה שָׁלֹ֥שׁ רְגָלִֽים׃",
@@ -5237,7 +5258,8 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
@@ -5380,12 +5402,6 @@
             7
           ],
           "reason": "BSB leaves the relative marker implicit after the donkey."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "BSB gives “ridden” a direct object."
         }
       ],
       "unmappedTarget": [
@@ -5940,7 +5956,8 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
@@ -6011,12 +6028,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "BSB expresses the second turning as “away” with the relation from the first sentence understood."
-        },
         {
           "tokens": [
             10
@@ -6197,7 +6208,8 @@
         },
         {
           "sourceTokens": [
-            18
+            18,
+            19
           ],
           "targetPhrases": [
             {
@@ -6244,14 +6256,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "BSB recasts the benefactive phrase as returning home."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "this is",
@@ -6621,7 +6626,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "of his territory",
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "territory",
               "occurrence": 0
             }
           ]
@@ -6688,7 +6697,13 @@
           "reason": "BSB recasts the location as bare prepositional phrases."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; הַגְּבוּל has no suffix (rule 28)."
+        }
+      ]
     },
     "22:37": {
       "sourceText": "וַיֹּ֨אמֶר בָּלָ֜ק אֶל־בִּלְעָ֗ם הֲלֹא֩ שָׁלֹ֨חַ שָׁלַ֤חְתִּי אֵלֶ֙יךָ֙ לִקְרֹא־לָ֔ךְ לָ֥מָּה לֹא־הָלַ֖כְתָּ אֵלָ֑י הַֽאֻמְנָ֔ם לֹ֥א אוּכַ֖ל כַּבְּדֶֽךָ׃",
@@ -6978,7 +6993,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "only the word",
+              "text": "the word",
               "occurrence": 0
             }
           ]
@@ -7060,6 +7075,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "but",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders the transitional עַתָּה (now) as “but”."
         }
       ],
       "unmappedSource": [
@@ -7072,12 +7099,6 @@
         },
         {
           "tokens": [
-            7
-          ],
-          "reason": "BSB uses a contrast when “now” introduces the following question."
-        },
-        {
-          "tokens": [
             17
           ],
           "reason": "BSB gives the object “the word” once."
@@ -7085,9 +7106,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "but",
+          "text": "only",
           "occurrence": 0,
-          "reason": "BSB expresses the contextual contrast."
+          "reason": "BSB supplies the restriction; no Hebrew word carries “only”."
         }
       ]
     },

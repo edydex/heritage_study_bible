@@ -55,6 +55,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "Belshazzar",
               "occurrence": 0
             }
@@ -66,7 +70,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of King",
+              "text": "King",
               "occurrence": 0
             }
           ]
@@ -106,6 +110,7 @@
         },
         {
           "sourceTokens": [
+            8,
             9
           ],
           "targetPhrases": [
@@ -160,14 +165,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Hebrew restates the recipient with an independent first-person pronoun before Daniel. BSB has already stated me and gives the name in apposition."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "8:2": {
@@ -217,6 +215,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "in",
+              "occurrence": 1
+            },
+            {
               "text": "of Susa",
               "occurrence": 0
             }
@@ -228,7 +230,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the citadel",
+              "text": "the citadel",
               "occurrence": 0
             }
           ]
@@ -238,6 +240,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "in",
+              "occurrence": 2
+            },
             {
               "text": "of Elam",
               "occurrence": 0
@@ -250,7 +256,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the province",
+              "text": "the province",
               "occurrence": 0
             }
           ]
@@ -327,8 +333,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "I",
-              "occurrence": 2
+              "text": "that I",
+              "occurrence": 0
             }
           ]
         }
@@ -338,13 +344,13 @@
           "tokens": [
             2
           ],
-          "reason": "The Hebrew frames the first perception with a discourse verb. BSB begins directly by reporting the vision."
+          "reason": "BSB leaves וַיְהִי unrendered."
         },
         {
           "tokens": [
             3
           ],
-          "reason": "The Hebrew repeats seeing in the introductory clause. BSB gives the first seeing phrase only once."
+          "reason": "BSB states the seeing once, on the first וָאֶרְאֶה."
         },
         {
           "tokens": [
@@ -353,13 +359,7 @@
           "reason": "BSB expands the geographical description of Susa with a direct locative expression instead of a separate relative."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "that",
-          "occurrence": 0,
-          "reason": "BSB supplies a complement marker for the second act of seeing in the vision."
-        }
-      ]
+      "unmappedTarget": []
     },
     "8:3": {
       "sourceText": "וָאֶשָּׂ֤א עֵינַי֙ וָאֶרְאֶ֔ה וְהִנֵּ֣ה׀ אַ֣יִל אֶחָ֗ד עֹמֵ֛ד לִפְנֵ֥י הָאֻבָ֖ל וְל֣וֹ קְרָנָ֑יִם וְהַקְּרָנַ֣יִם גְּבֹה֗וֹת וְהָאַחַת֙ גְּבֹהָ֣ה מִן־הַשֵּׁנִ֔ית וְהַ֨גְּבֹהָ֔ה עֹלָ֖ה בָּאַחֲרֹנָֽה׃",
@@ -580,7 +580,7 @@
           "tokens": [
             3
           ],
-          "reason": "Hebrew draws attention to the ram with an interjection. BSB proceeds directly to what Daniel saw."
+          "reason": "BSB leaves וְהִנֵּה \"behold\" unrendered."
         }
       ],
       "unmappedTarget": [
@@ -782,13 +782,13 @@
           "tokens": [
             1
           ],
-          "reason": "Hebrew marks the ram as a definite direct object. BSB places the noun after saw."
+          "reason": "The object marker has no English counterpart."
         },
         {
           "tokens": [
             7
           ],
-          "reason": "The Hebrew gives all the animals under the scope of the negative. The BSB states this as “No animal.”"
+          "reason": "The sense of כָל is in BSB's \"No animal\"."
         }
       ],
       "unmappedTarget": []
@@ -969,7 +969,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "entire",
+              "text": "of the entire",
               "occurrence": 0
             }
           ]
@@ -979,10 +979,6 @@
             12
           ],
           "targetPhrases": [
-            {
-              "text": "of the",
-              "occurrence": 1
-            },
             {
               "text": "earth",
               "occurrence": 0
@@ -1021,14 +1017,14 @@
           "tokens": [
             16
           ],
-          "reason": "BSB makes the horn clause a description of the first stated goat. Hebrew repeats the animal as the subject."
+          "reason": "BSB makes the horn clause a description of the first stated goat."
         }
       ],
       "unmappedTarget": [
         {
           "text": "all this",
           "occurrence": 0,
-          "reason": "BSB identifies the matters Daniel considered. Hebrew uses the considering verb by itself."
+          "reason": "BSB identifies the matters Daniel considered."
         }
       ]
     },
@@ -1197,7 +1193,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -1426,6 +1423,7 @@
         },
         {
           "sourceTokens": [
+            23,
             24
           ],
           "targetPhrases": [
@@ -1439,12 +1437,6 @@
       "unmappedSource": [
         {
           "tokens": [
-            2
-          ],
-          "reason": "Hebrew marks the direction of reaching the ram. English approach takes the ram as a direct object."
-        },
-        {
-          "tokens": [
             7
           ],
           "reason": "Hebrew marks the ram as the definite object of striking."
@@ -1454,19 +1446,13 @@
             10
           ],
           "reason": "Hebrew marks the two horns as the definite object of shattering."
-        },
-        {
-          "tokens": [
-            23
-          ],
-          "reason": "The negative existential construction is compressed into no one. Its written being verb is implicit."
         }
       ],
       "unmappedTarget": [
         {
           "text": "the goat",
           "occurrence": 0,
-          "reason": "BSB names the subject of throwing. The Hebrew subject is implicit in the verb."
+          "reason": "BSB names the subject of throwing."
         }
       ]
     },
@@ -1476,6 +1462,7 @@
       "groups": [
         {
           "sourceTokens": [
+            3,
             4
           ],
           "targetPhrases": [
@@ -1524,7 +1511,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his large",
+              "text": "large",
               "occurrence": 0
             }
           ]
@@ -1638,24 +1625,22 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "The Hebrew extent preposition qualifies the following adverb. BSB makes it very great."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "horns",
           "occurrence": 0,
-          "reason": "BSB names what came up. Hebrew identifies them through the feminine number and the already mentioned horn."
+          "reason": "BSB names what came up."
         },
         {
           "text": "pointing",
           "occurrence": 0,
-          "reason": "BSB specifies the direction as that of the horns' pointing. Hebrew gives only the directed phrase."
+          "reason": "BSB specifies the direction as that of the horns' pointing."
+        },
+        {
+          "text": "his",
+          "occurrence": 1,
+          "reason": "supplied possessive; הַקֶּרֶן has no suffix."
         }
       ]
     },
@@ -1779,10 +1764,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "of these",
+              "text": "of these horns",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the pronoun of מֵהֶם."
         },
         {
           "sourceTokens": [
@@ -1823,25 +1809,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "the Beautiful",
+              "text": "the Beautiful Land",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB's name for הַצֶּבִי \"the beauty\" (rule 39)."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "horns",
-          "occurrence": 0,
-          "reason": "BSB names the group referred to by the written plural pronoun."
-        },
-        {
-          "text": "Land",
-          "occurrence": 0,
-          "reason": "BSB identifies the object of the geographical expression. Hebrew has beauty or splendor without the destination noun."
-        }
-      ]
+      "unmappedTarget": []
     },
     "8:10": {
       "sourceText": "וַתִּגְדַּ֖ל עַד־צְבָ֣א הַשָּׁמָ֑יִם וַתַּפֵּ֥ל אַ֛רְצָה מִן־הַצָּבָ֥א וּמִן־הַכּוֹכָבִ֖ים וַֽתִּרְמְסֵֽם׃",
@@ -2029,7 +2005,8 @@
               "text": "it removed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הרים \"it removed\", which BSB follows; read הוּרַם \"was removed\"."
         },
         {
           "sourceTokens": [
@@ -2214,12 +2191,12 @@
         {
           "text": "in whatever",
           "occurrence": 0,
-          "reason": "English makes the action a dependent phrase modifying prospered. Hebrew gives its own coordinated verb."
+          "reason": "English makes the action a dependent phrase modifying prospered."
         },
         {
           "text": "to the horn",
           "occurrence": 0,
-          "reason": "BSB identifies the indirect recipient implied in the giving over. The source does not name the horn here."
+          "reason": "BSB identifies the indirect recipient implied in the giving over."
         }
       ]
     },
@@ -2369,7 +2346,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -2438,14 +2416,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Hebrew identifies the first speaking figure again. BSB has already named the speaker in the first clause and gives only him here."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "the fulfillment of",
@@ -2558,7 +2529,7 @@
         {
           "text": "and",
           "occurrence": 0,
-          "reason": "BSB explicitly coordinates the two parts of the time expression. Hebrew juxtaposes them."
+          "reason": "BSB explicitly coordinates the two parts of the time expression."
         }
       ]
     },
@@ -2697,25 +2668,25 @@
           "tokens": [
             0
           ],
-          "reason": "Hebrew introduces the event with a discourse verb. BSB begins with the time relation of the watching."
+          "reason": "BSB leaves וַיְהִי unrendered."
         },
         {
           "tokens": [
             4
           ],
-          "reason": "Hebrew marks the vision as a definite direct object. BSB positions it after watching."
+          "reason": "The object marker has no English counterpart."
         }
       ],
       "unmappedTarget": [
         {
           "text": "it",
           "occurrence": 0,
-          "reason": "The source has the noun for understanding without a separate object. BSB refers back to the vision."
+          "reason": "supplied object; בִינָה has no suffix."
         },
         {
           "text": "one",
           "occurrence": 0,
-          "reason": "BSB supplies a head for the description of who stood. Hebrew gives a standing figure with the appearance of a man."
+          "reason": "BSB supplies a head for the description of who stood."
         }
       ]
     },
@@ -2780,7 +2751,8 @@
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
@@ -2828,36 +2800,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "to this",
+              "text": "to this man",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the demonstrative הַלָּז."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            6
-          ],
-          "reason": "English lets the calling and the colon introduce the speech. Hebrew additionally states the verb said."
-        },
-        {
-          "tokens": [
             10
           ],
-          "reason": "Hebrew marks the vision as the definite object of making someone understand. BSB positions it after explain."
+          "reason": "The object marker has no English counterpart."
         }
       ],
       "unmappedTarget": [
         {
-          "text": "man",
-          "occurrence": 1,
-          "reason": "BSB makes the referent of the demonstrative explicit. Hebrew has a masculine demonstrative but no separate man noun here."
-        },
-        {
           "text": "the banks of",
           "occurrence": 0,
-          "reason": "BSB specifies the boundaries referred to by between. Hebrew names the Ulai directly after the preposition."
+          "reason": "BSB specifies the boundaries referred to by between."
         }
       ]
     },
@@ -2882,7 +2844,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "near",
+              "text": "near to",
               "occurrence": 0
             }
           ]
@@ -2893,7 +2855,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to where I stood",
+              "text": "where I stood",
               "occurrence": 0
             }
           ]
@@ -3037,7 +2999,7 @@
           "tokens": [
             3
           ],
-          "reason": "Hebrew repeats the coming at the start of the reaction. BSB mentions the approach once in the preceding time phrase."
+          "reason": "BSB states the coming once, on וַיָּבֹא."
         }
       ],
       "unmappedTarget": []
@@ -3194,6 +3156,10 @@
             {
               "text": "Behold",
               "occurrence": 0
+            },
+            {
+              "text": "I",
+              "occurrence": 0
             }
           ]
         },
@@ -3203,7 +3169,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will make known to you",
+              "text": "will make known to you",
               "occurrence": 0
             }
           ]
@@ -3291,7 +3257,7 @@
           "tokens": [
             3
           ],
-          "reason": "Hebrew introduces what will happen with a definite direct-object marker. English places the dependent clause after make known."
+          "reason": "The object marker has no English counterpart."
         }
       ],
       "unmappedTarget": []
@@ -3384,7 +3350,7 @@
         {
           "text": "represents",
           "occurrence": 0,
-          "reason": "BSB supplies an identifying predicate between the ram and the kings. Hebrew places the two nouns directly beside each other."
+          "reason": "BSB supplies an identifying predicate between the ram and the kings."
         }
       ]
     },
@@ -3505,6 +3471,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "is",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -3513,12 +3490,6 @@
             6
           ],
           "reason": "BSB attaches the location of the horn directly rather than introducing it with a separate relative."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "Hebrew has a resumptive pronoun before the identification with the king. English uses the horn as the subject only once."
         }
       ],
       "unmappedTarget": [
@@ -3526,11 +3497,6 @@
           "text": "represents",
           "occurrence": 0,
           "reason": "English supplies a verb for the identification of the shaggy goat with the king."
-        },
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "English supplies a copula before the first king."
         }
       ]
     },
@@ -3652,12 +3618,12 @@
         {
           "text": "one",
           "occurrence": 0,
-          "reason": "BSB gives a noun substitute to head the broken-horn phrase. The Hebrew has a substantivized participle."
+          "reason": "BSB gives a noun substitute to head the broken-horn phrase."
         },
         {
           "text": "horns",
           "occurrence": 0,
-          "reason": "BSB clarifies the first set of four as horns. The Hebrew gives the number without its noun."
+          "reason": "BSB clarifies the first set of four as horns."
         },
         {
           "text": "represent",
@@ -3709,7 +3675,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "skilled",
+              "text": "skilled in",
               "occurrence": 0
             }
           ]
@@ -3720,7 +3686,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in intrigue",
+              "text": "intrigue",
               "occurrence": 0
             }
           ]
@@ -3735,7 +3701,11 @@
               "occurrence": 0
             },
             {
-              "text": "has reached its full measure",
+              "text": "has reached",
+              "occurrence": 0
+            },
+            {
+              "text": "full measure",
               "occurrence": 0
             }
           ]
@@ -3769,19 +3739,24 @@
           "tokens": [
             3
           ],
-          "reason": "The installed Hebrew refers to the rebels. BSB follows the Greek construal with the abstract rebellion."
+          "reason": "dan-8-23: BSB follows the Septuagint \"their sins\", not הַפֹּשְׁעִים \"the transgressors\"."
         }
       ],
       "unmappedTarget": [
         {
           "text": "the rebellion",
           "occurrence": 0,
-          "reason": "BSB uses an abstract noun for the acts, corresponding to the sins in both Greek texts. The Hebrew participle names the rebels."
+          "reason": "BSB follows the Septuagint (Theodotion and Old Greek) here (dan-8-23)."
         },
         {
           "text": "to the throne",
           "occurrence": 0,
-          "reason": "BSB specifies the kind of arising as taking the throne. Hebrew gives the king's standing or arising without a throne noun."
+          "reason": "BSB specifies the kind of arising as taking the throne."
+        },
+        {
+          "text": "its",
+          "occurrence": 0,
+          "reason": "supplied possessive referring to the Greek reading (dan-8-23)"
         }
       ]
     },
@@ -4052,6 +4027,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "Yet",
+              "occurrence": 0
+            },
+            {
               "text": "but not",
               "occurrence": 0
             }
@@ -4153,11 +4132,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "Yet",
-          "occurrence": 0,
-          "reason": "BSB explicitly contrasts the ruler's attack and downfall. Hebrew gives its contrasting connective with the following lack of a human hand."
-        },
         {
           "text": "human",
           "occurrence": 0,
@@ -4304,23 +4278,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             6
           ],
-          "reason": "English uses the identified vision as a continuing subject and leaves the resumptive pronoun implicit."
+          "targetPhrases": [
+            {
+              "text": "is",
+              "occurrence": 0
+            }
+          ]
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "BSB supplies a copula for the affirmation of the vision's truth."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "8:27": {
       "sourceText": "וַאֲנִ֣י דָנִיֵּ֗אל נִהְיֵ֤יתִי וְנֶֽחֱלֵ֙יתִי֙ יָמִ֔ים וָאָק֕וּם וָאֶֽעֱשֶׂ֖ה אֶת־מְלֶ֣אכֶת הַמֶּ֑לֶךְ וָאֶשְׁתּוֹמֵ֥ם עַל־הַמַּרְאֶ֖ה וְאֵ֥ין מֵבִֽין׃",
@@ -4486,7 +4458,7 @@
           "tokens": [
             7
           ],
-          "reason": "Hebrew marks the king's business as the definite direct object. English presents the noun after went about."
+          "reason": "The object marker has no English counterpart."
         }
       ],
       "unmappedTarget": []

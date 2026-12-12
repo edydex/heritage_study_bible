@@ -216,14 +216,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "to",
-              "occurrence": 1
-            },
-            {
               "text": "has banished you",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            21
+          ],
+          "targetPhrases": [
+            {
+              "text": "to",
+              "occurrence": 1
+            }
+          ],
+          "note": "שָׁמָּה “thither” with אֲשֶׁר gives “to which”."
         }
       ],
       "unmappedSource": [
@@ -238,12 +246,6 @@
             9
           ],
           "reason": "BSB leaves the relative marker implicit after “curses.”"
-        },
-        {
-          "tokens": [
-            21
-          ],
-          "reason": "BSB expresses the destination once in the relative clause."
         }
       ],
       "unmappedTarget": [
@@ -575,14 +577,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "to",
-              "occurrence": 0
-            },
-            {
               "text": "has scattered you",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "to",
+              "occurrence": 0
+            }
+          ],
+          "note": "שָׁמָּה “thither” with אֲשֶׁר gives “to which”."
         }
       ],
       "unmappedSource": [
@@ -597,12 +607,6 @@
             6
           ],
           "reason": "BSB leaves the repeated restoration verb implicit before “gather.”"
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "BSB expresses the destination once in the relative clause."
         }
       ],
       "unmappedTarget": []
@@ -961,7 +965,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and you will love",
+              "text": "you will love",
               "occurrence": 0
             }
           ]
@@ -1054,7 +1058,13 @@
           "reason": "The object markers have no English counterparts."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "Supplied coordinator; the infinitive לְאַהֲבָה has no ו."
+        }
+      ]
     },
     "30:7": {
       "sourceText": "וְנָתַן֙ יְהוָ֣ה אֱלֹהֶ֔יךָ אֵ֥ת כָּל־הָאָל֖וֹת הָאֵ֑לֶּה עַל־אֹיְבֶ֥יךָ וְעַל־שֹׂנְאֶ֖יךָ אֲשֶׁ֥ר רְדָפֽוּךָ׃",
@@ -1645,7 +1655,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -1847,14 +1858,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "BSB uses “obey” with the speaker and leaves “voice” implicit."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "and",
@@ -2790,7 +2794,8 @@
         },
         {
           "sourceTokens": [
-            22
+            22,
+            23
           ],
           "targetPhrases": [
             {
@@ -2865,12 +2870,6 @@
             5
           ],
           "reason": "The object marker has no English counterpart."
-        },
-        {
-          "tokens": [
-            23
-          ],
-          "reason": "BSB uses “entering” with a direct object."
         }
       ],
       "unmappedTarget": []
@@ -3436,7 +3435,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and that you may love",
+              "text": "that you may love",
               "occurrence": 0
             }
           ]
@@ -3504,8 +3503,13 @@
             {
               "text": "He",
               "occurrence": 0
+            },
+            {
+              "text": "He",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the one הוּא again for its second clause (rule 32)."
         },
         {
           "sourceTokens": [
@@ -3704,9 +3708,9 @@
           "reason": "BSB supplies the copula after the independent pronoun."
         },
         {
-          "text": "He",
-          "occurrence": 1,
-          "reason": "BSB supplies the subject of its second verbal clause."
+          "text": "and",
+          "occurrence": 0,
+          "reason": "Supplied link to 30:19; the infinitive לְאַהֲבָה has no ו."
         }
       ]
     }

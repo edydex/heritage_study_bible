@@ -25,8 +25,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            2
+            0
           ],
           "targetPhrases": [
             {
@@ -40,7 +39,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            2
+          ],
+          "reason": "The second speech verb (and he said) is already in \"continued\" (rule 49)."
+        }
+      ],
       "unmappedTarget": []
     },
     "34:2": {
@@ -358,7 +364,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "has deprived me of",
+              "text": "has deprived",
+              "occurrence": 0
+            },
+            {
+              "text": "of",
               "occurrence": 0
             }
           ]
@@ -368,6 +378,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "me",
+              "occurrence": 0
+            },
             {
               "text": "justice",
               "occurrence": 0
@@ -432,7 +446,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "though I am without",
+              "text": "without",
               "occurrence": 0
             }
           ]
@@ -462,6 +476,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "though I am",
+          "occurrence": 0,
+          "reason": "English supplies the concession, subject and copula."
+        },
         {
           "text": "is",
           "occurrence": 0,
@@ -882,12 +901,26 @@
         },
         {
           "sourceTokens": [
-            1,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "according to",
+              "occurrence": 0
+            },
+            {
+              "text": "deeds",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             2
           ],
           "targetPhrases": [
             {
-              "text": "according to a man’s deeds",
+              "text": "a man’s",
               "occurrence": 0
             }
           ]
@@ -987,7 +1020,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that God",
+              "text": "God",
               "occurrence": 0
             }
           ]
@@ -998,7 +1031,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "does not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1008,6 +1041,10 @@
             4
           ],
           "targetPhrases": [
+            {
+              "text": "does",
+              "occurrence": 0
+            },
             {
               "text": "act wickedly",
               "occurrence": 0
@@ -1031,7 +1068,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "does not",
+              "text": "not",
               "occurrence": 1
             }
           ]
@@ -1041,6 +1078,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "does",
+              "occurrence": 1
+            },
             {
               "text": "pervert",
               "occurrence": 0
@@ -1065,6 +1106,11 @@
           "text": "it is",
           "occurrence": 0,
           "reason": "English supplies the introductory subject and copula."
+        },
+        {
+          "text": "that",
+          "occurrence": 0,
+          "reason": "English supplies the conjunction after \"it is true\"."
         }
       ]
     },
@@ -1139,6 +1185,10 @@
             {
               "text": "Him",
               "occurrence": 0
+            },
+            {
+              "text": "Him",
+              "occurrence": 1
             }
           ]
         },
@@ -1170,13 +1220,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "Him",
-          "occurrence": 1,
-          "reason": "English repeats the person appointed as the object of the second question."
-        }
-      ]
+      "unmappedTarget": []
     },
     "34:14": {
       "sourceText": "אִם־יָשִׂ֣ים אֵלָ֣יו לִבּ֑וֹ רוּח֥וֹ וְ֝נִשְׁמָת֗וֹ אֵלָ֥יו יֶאֱסֹֽף׃",
@@ -1250,25 +1294,25 @@
         },
         {
           "sourceTokens": [
+            6,
             7
           ],
           "targetPhrases": [
             {
-              "text": "and withdraw",
+              "text": "withdraw",
               "occurrence": 0
             }
           ]
         }
       ],
-      "unmappedSource": [
+      "unmappedSource": [],
+      "unmappedTarget": [
         {
-          "tokens": [
-            6
-          ],
-          "reason": "English leaves the destination of the spirit and breath unstated."
+          "text": "and",
+          "occurrence": 0,
+          "reason": "no ו joins the two clauses; English supplies the conjunction."
         }
-      ],
-      "unmappedTarget": []
+      ]
     },
     "34:15": {
       "sourceText": "יִגְוַ֣ע כָּל־בָּשָׂ֣ר יָ֑חַד וְ֝אָדָ֗ם עַל־עָפָ֥ר יָשֽׁוּב׃",
@@ -1387,7 +1431,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you have understanding",
+              "text": "understanding",
               "occurrence": 0
             }
           ]
@@ -1449,7 +1493,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "you have",
+          "occurrence": 0,
+          "reason": "the clause has no verb; English supplies the subject and verb."
+        }
+      ]
     },
     "34:17": {
       "sourceText": "הַאַ֬ף שׂוֹנֵ֣א מִשְׁפָּ֣ט יַחֲב֑וֹשׁ וְאִם־צַדִּ֖יק כַּבִּ֣יר תַּרְשִֽׁיעַ׃",
@@ -1516,7 +1566,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and mighty One",
+              "text": "mighty One",
               "occurrence": 0
             }
           ]
@@ -1545,7 +1595,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "no ו joins the two adjectives; English supplies the conjunction."
+        }
+      ]
     },
     "34:18": {
       "sourceText": "הַאֲמֹ֣ר לְמֶ֣לֶךְ בְּלִיָּ֑עַל רָ֝שָׁ֗ע אֶל־נְדִיבִֽים׃",
@@ -1590,8 +1646,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "and to",
-              "occurrence": 0
+              "text": "to",
+              "occurrence": 1
             }
           ]
         },
@@ -1616,6 +1672,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "no ו joins the two lines; English supplies the conjunction."
+        },
         {
           "text": "who says",
           "occurrence": 0,
@@ -1665,8 +1726,12 @@
           ],
           "targetPhrases": [
             {
-              "text": "and does not",
+              "text": "and",
               "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 1
             }
           ]
         },
@@ -1675,6 +1740,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "does",
+              "occurrence": 0
+            },
             {
               "text": "favor",
               "occurrence": 0
@@ -1990,12 +2059,30 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "every",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "his every step",
+              "text": "his",
+              "occurrence": 0
+            },
+            {
+              "text": "step",
               "occurrence": 0
             }
           ]
@@ -2006,7 +2093,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and He sees",
+              "text": "He sees",
               "occurrence": 0
             }
           ]
@@ -2138,7 +2225,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "need not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2160,6 +2247,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "need",
+              "occurrence": 0
+            },
+            {
               "text": "examine",
               "occurrence": 0
             }
@@ -2178,7 +2269,8 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
@@ -2216,12 +2308,6 @@
             2
           ],
           "reason": "English uses examine transitively without a preposition."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "English uses approach transitively without a separate destination preposition."
         }
       ],
       "unmappedTarget": [
@@ -2418,7 +2504,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their wickedness",
+              "text": "wickedness",
               "occurrence": 0
             }
           ]
@@ -2458,7 +2544,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "רְשָׁעִים (wicked men) has no suffix; English supplies the possessive in its recast."
+        }
+      ]
     },
     "34:27": {
       "sourceText": "אֲשֶׁ֣ר עַל־כֵּ֭ן סָ֣רוּ מֵֽאַחֲרָ֑יו וְכָל־דְּ֝רָכָ֗יו לֹ֣א הִשְׂכִּֽילוּ׃",
@@ -2492,7 +2584,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "for any",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "any",
               "occurrence": 0
             }
           ]
@@ -2514,7 +2610,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and had no",
+              "text": "no",
               "occurrence": 0
             }
           ]
@@ -2525,7 +2621,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "regard",
+              "text": "had",
+              "occurrence": 0
+            },
+            {
+              "text": "regard for",
               "occurrence": 0
             }
           ]
@@ -2683,7 +2783,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "can condemn Him",
+              "text": "can condemn",
               "occurrence": 0
             }
           ]
@@ -2705,7 +2805,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "His face",
+              "text": "face",
               "occurrence": 0
             }
           ]
@@ -2738,7 +2838,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Yet He watches over",
+              "text": "Yet",
+              "occurrence": 0
+            },
+            {
+              "text": "over",
               "occurrence": 0
             }
           ]
@@ -2789,7 +2893,23 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Him",
+          "occurrence": 0,
+          "reason": "יַרְשִׁעַ has no suffix; English supplies the object."
+        },
+        {
+          "text": "His",
+          "occurrence": 0,
+          "reason": "פָּנִים has no suffix; English supplies the possessive."
+        },
+        {
+          "text": "He watches",
+          "occurrence": 0,
+          "reason": "English supplies the verb of the last line."
+        }
+      ]
     },
     "34:30": {
       "sourceText": "מִ֭מְּלֹךְ אָדָ֥ם חָנֵ֗ף מִמֹּ֥קְשֵׁי עָֽם׃",
@@ -2800,6 +2920,10 @@
             0
           ],
           "targetPhrases": [
+            {
+              "text": "that",
+              "occurrence": 0
+            },
             {
               "text": "should not rule",
               "occurrence": 0
@@ -2823,7 +2947,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that godless",
+              "text": "godless",
               "occurrence": 0
             }
           ]
@@ -2908,7 +3032,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I have endured my punishment",
+              "text": "I have endured",
               "occurrence": 0
             }
           ]
@@ -2937,7 +3061,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "my punishment",
+          "occurrence": 0,
+          "reason": "English supplies the object of נָשָׂאתִי (I have borne)."
+        }
+      ]
     },
     "34:32": {
       "sourceText": "בִּלְעֲדֵ֣י אֶ֭חֱזֶה אַתָּ֣ה הֹרֵ֑נִי אִֽם־עָ֥וֶל פָּ֝עַ֗לְתִּי לֹ֣א אֹסִֽיף׃",
@@ -2949,7 +3079,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "what I cannot",
+              "text": "what",
+              "occurrence": 0
+            },
+            {
+              "text": "cannot",
               "occurrence": 0
             }
           ]
@@ -2959,6 +3093,10 @@
             1
           ],
           "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
+            },
             {
               "text": "see",
               "occurrence": 0
@@ -3015,7 +3153,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3025,6 +3163,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "I will",
+              "occurrence": 0
+            },
             {
               "text": "do it again",
               "occurrence": 0
@@ -3118,6 +3260,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "so",
+              "occurrence": 0
+            },
+            {
               "text": "what",
               "occurrence": 0
             }
@@ -3140,7 +3286,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "so tell me",
+              "text": "tell",
               "occurrence": 0
             }
           ]
@@ -3181,6 +3327,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "me",
+          "occurrence": 0,
+          "reason": "דַבֵּר has no suffix; English supplies the object."
+        },
         {
           "text": "God",
           "occurrence": 0,
@@ -3231,6 +3382,10 @@
           "targetPhrases": [
             {
               "text": "will declare",
+              "occurrence": 0
+            },
+            {
+              "text": "will say",
               "occurrence": 0
             }
           ]
@@ -3296,13 +3451,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "will say",
-          "occurrence": 0,
-          "reason": "English restates the governing speech verb in the second clause."
-        }
-      ]
+      "unmappedTarget": []
     },
     "34:35": {
       "sourceText": "אִ֭יּוֹב לֹא־בְדַ֣עַת יְדַבֵּ֑ר וּ֝דְבָרָ֗יו לֹ֣א בְהַשְׂכֵּֽיל׃",
@@ -3476,6 +3625,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "like",
+              "occurrence": 0
+            },
+            {
               "text": "man",
               "occurrence": 0
             }
@@ -3487,7 +3640,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "like a wicked",
+              "text": "a wicked",
               "occurrence": 0
             }
           ]

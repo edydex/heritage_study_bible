@@ -217,7 +217,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the seat",
+              "text": "the seat",
               "occurrence": 0
             }
           ]
@@ -239,7 +239,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I sit",
+              "text": "I sit in",
               "occurrence": 0
             }
           ]
@@ -449,7 +449,8 @@
               "text": "than Daniel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מדנאל; read מִדָּנִיֵּאל; both name Daniel, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -853,6 +854,10 @@
             {
               "text": "behold",
               "occurrence": 0
+            },
+            {
+              "text": "I",
+              "occurrence": 0
             }
           ]
         },
@@ -862,7 +867,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will bring",
+              "text": "will bring",
               "occurrence": 0
             }
           ]
@@ -2077,7 +2082,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I had ordained you",
+              "text": "for I had ordained you",
               "occurrence": 0
             }
           ]
@@ -2110,13 +2115,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "for",
-          "occurrence": 0,
-          "reason": "BSB states the setting apart as the reason for the status in its clause. The Hebrew uses a coordinating conjunction."
-        }
-      ]
+      "unmappedTarget": []
     },
     "28:15": {
       "sourceText": "תָּמִ֤ים אַתָּה֙ בִּדְרָכֶ֔יךָ מִיּ֖וֹם הִבָּֽרְאָ֑ךְ עַד־נִמְצָ֥א עַוְלָ֖תָה בָּֽךְ׃",
@@ -2263,7 +2262,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "were filled",
+              "text": "were filled with",
               "occurrence": 0
             }
           ]
@@ -2285,7 +2284,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with violence",
+              "text": "violence",
               "occurrence": 0
             }
           ]
@@ -2891,41 +2890,21 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8,
+            9
           ],
           "targetPhrases": [
             {
-              "text": "and",
-              "occurrence": 0
-            },
-            {
-              "text": "no more",
+              "text": "and will be no more",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "אֵין carries \"will be no more\", and the adjacent עַד־עוֹלָם (forever) is absorbed into \"no more\"."
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "The temporal preposition is implicit when English specifies that Tyre will be no more."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "Hebrew gives the term for perpetuity. BSB conveys its lasting scope with no more."
-        }
-      ],
-      "unmappedTarget": [
-        {
-          "text": "will be",
-          "occurrence": 0,
-          "reason": "BSB gives the Hebrew negated existence a future copula."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "28:20": {
       "sourceText": "וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃",

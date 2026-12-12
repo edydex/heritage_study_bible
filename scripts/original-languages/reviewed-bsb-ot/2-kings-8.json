@@ -120,7 +120,8 @@
               "text": "you",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אתי; read אַתְּ; both mean \"you\"."
         },
         {
           "sourceTokens": [
@@ -859,7 +860,8 @@
               "text": "Gehazi",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "הוּא (he) is rendered \"Gehazi\" (rule 44)."
         },
         {
           "sourceTokens": [
@@ -1560,10 +1562,35 @@
           ],
           "targetPhrases": [
             {
-              "text": "was sick",
+              "text": "sick",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "the king",
+              "occurrence": 0
+            }
+          ],
+          "note": "The suffix of לוֹ (to him) is rendered \"the king\" (rule 36)."
+        },
+        {
+          "sourceTokens": [
+            14,
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "here",
+              "occurrence": 0
+            }
+          ],
+          "note": "עַד־הֵנָּה (as far as here) is rendered \"here\"."
         },
         {
           "sourceTokens": [
@@ -1594,17 +1621,6 @@
           "targetPhrases": [
             {
               "text": "of God",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            15
-          ],
-          "targetPhrases": [
-            {
-              "text": "here",
               "occurrence": 0
             }
           ]
@@ -1654,28 +1670,16 @@
       "unmappedSource": [
         {
           "tokens": [
-            9
-          ],
-          "reason": "BSB recasts the recipient as the subject of a passive."
-        },
-        {
-          "tokens": [
             10
           ],
           "reason": "The speech formula is implicit before the quotation."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "The boundary preposition is implicit with here."
         }
       ],
       "unmappedTarget": [
         {
-          "text": "the king",
+          "text": "was",
           "occurrence": 0,
-          "reason": "BSB names the referent of the directional suffix."
+          "reason": "Supplied copula before the participle rendered as an adjective (rule 50)."
         }
       ]
     },
@@ -2311,7 +2315,7 @@
               "occurrence": 0
             }
           ],
-          "note": "The addressee follows the read form rather than the written negation."
+          "note": "Written לא (not); read לוֹ (to him), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2575,32 +2579,23 @@
           ],
           "targetPhrases": [
             {
-              "text": "to their fortresses",
+              "text": "their fortresses",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            15
-          ],
-          "targetPhrases": [
-            {
-              "text": "You will set",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            15,
             16
           ],
           "targetPhrases": [
             {
-              "text": "fire",
+              "text": "You will set fire to",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "תְּשַׁלַּח בָּאֵשׁ (send into the fire) is rendered \"set fire to\"."
         },
         {
           "sourceTokens": [
@@ -3311,10 +3306,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "face",
+              "text": "the king’s face",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix of פָּנָיו (his face) is rendered \"the king's\" (rule 36)."
         },
         {
           "sourceTokens": [
@@ -3348,11 +3344,6 @@
           "text": "it",
           "occurrence": 1,
           "reason": "BSB supplies the object of spread."
-        },
-        {
-          "text": "the king’s",
-          "occurrence": 0,
-          "reason": "BSB names the referent of the possessive suffix."
         },
         {
           "text": "Ben-hadad",
@@ -3570,7 +3561,8 @@
               "text": "years",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written שנה (year); read שָׁנִים (years); BSB has \"years\"."
         },
         {
           "sourceTokens": [
@@ -3892,6 +3884,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "David",
               "occurrence": 0
             }
@@ -3903,7 +3899,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of His servant",
+              "text": "His servant",
               "occurrence": 0
             }
           ]
@@ -4217,7 +4213,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his chariots",
+              "text": "chariots",
               "occurrence": 0
             }
           ]
@@ -4230,8 +4226,13 @@
             {
               "text": "with",
               "occurrence": 0
+            },
+            {
+              "text": "his",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "עִמּוֹ (with him): its suffix is rendered \"his\"."
         },
         {
           "sourceTokens": [
@@ -4648,6 +4649,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "written",
               "occurrence": 0
             }
@@ -4723,13 +4728,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "BSB supplies the passive auxiliary."
-        }
-      ]
+      "unmappedTarget": []
     },
     "8:24": {
       "sourceText": "וַיִּשְׁכַּ֤ב יוֹרָם֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵ֥ר עִם־אֲבֹתָ֖יו בְּעִ֣יר דָּוִ֑ד וַיִּמְלֹ֛ךְ אֲחַזְיָ֥הוּ בְנ֖וֹ תַּחְתָּֽיו׃",
@@ -4948,10 +4947,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "became king",
+              "text": "became",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "king",
+              "occurrence": 0
+            }
+          ],
+          "note": "The regnal formula: מָלַךְ \"became\", מֶלֶךְ \"king\" (rule 61)."
         },
         {
           "sourceTokens": [
@@ -5042,12 +5053,6 @@
             3
           ],
           "reason": "BSB states the repeated year once."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "The descriptor is conveyed by became king."
         }
       ],
       "unmappedTarget": []
@@ -5960,7 +5965,8 @@
               "text": "Joram",
               "occurrence": 2
             }
-          ]
+          ],
+          "note": "הוּא (he) is rendered \"Joram\" (rule 44)."
         }
       ],
       "unmappedSource": [

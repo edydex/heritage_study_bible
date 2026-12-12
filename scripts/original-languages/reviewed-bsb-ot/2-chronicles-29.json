@@ -47,11 +47,27 @@
         },
         {
           "sourceTokens": [
+            6,
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "twenty-nine",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             9
           ],
           "targetPhrases": [
             {
-              "text": "and he reigned",
+              "text": "he reigned",
               "occurrence": 0
             }
           ]
@@ -152,18 +168,6 @@
           "targetPhrases": [
             {
               "text": "years",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            6,
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "twenty-nine",
               "occurrence": 0
             }
           ]
@@ -302,10 +306,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "year",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ב of בַשָּׁנָה is rendered \"of\" (rule 16)."
         },
         {
           "sourceTokens": [
@@ -313,8 +322,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the first",
-              "occurrence": 0
+              "text": "the first",
+              "occurrence": 1
             }
           ]
         },
@@ -868,7 +877,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their backs",
+              "text": "backs",
               "occurrence": 0
             }
           ]
@@ -876,6 +885,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 1,
+          "reason": "Supplied possessive; עֹרֶף has no suffix (rule 28)."
+        },
         {
           "text": "on Him",
           "occurrence": 0,
@@ -893,7 +907,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "They also",
+              "text": "also",
               "occurrence": 0
             }
           ]
@@ -904,7 +918,37 @@
           ],
           "targetPhrases": [
             {
+              "text": "They",
+              "occurrence": 0
+            },
+            {
               "text": "shut",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "They did",
+              "occurrence": 0
+            },
+            {
+              "text": "burn",
               "occurrence": 0
             }
           ]
@@ -960,28 +1004,6 @@
           "targetPhrases": [
             {
               "text": "incense",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "They did not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "burn",
               "occurrence": 0
             }
           ]
@@ -1131,7 +1153,8 @@
               "text": "an object of terror",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written לזועה; read לְזַעֲוָה; both give \"terror\" (rule 11)."
         },
         {
           "sourceTokens": [
@@ -1374,7 +1397,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "it is in",
+              "text": "in",
               "occurrence": 0
             }
           ]
@@ -1485,7 +1508,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it is",
+          "occurrence": 0,
+          "reason": "Supplied subject and copula (rule 14)."
+        }
+      ]
     },
     "29:11": {
       "sourceText": "בָּנַ֕י עַתָּ֖ה אַל־תִּשָּׁל֑וּ כִּֽי־בָכֶ֞ם בָּחַ֣ר יְהוָ֗ה לַעֲמֹ֤ד לְפָנָיו֙ לְשָׁ֣רְת֔וֹ וְלִהְי֥וֹת ל֖וֹ מְשָׁרְתִ֥ים וּמַקְטִרִֽים׃",
@@ -1985,7 +2014,8 @@
               "text": "and Jeuel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ויעואל (Jeuel), which BSB renders; read וִיעִיאֵל (Jeiel) (rule 38)."
         },
         {
           "sourceTokens": [
@@ -2072,7 +2102,8 @@
               "text": "Jehiel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written יחואל; read יְחִיאֵל, which BSB renders (rule 11)."
         },
         {
           "sourceTokens": [
@@ -2480,7 +2511,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and carried",
+              "text": "carried",
               "occurrence": 0
             }
           ]
@@ -2539,6 +2570,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "Supplied connective; לְהוֹצִיא has no ו."
+        },
         {
           "text": "it",
           "occurrence": 0,
@@ -3241,8 +3277,13 @@
             {
               "text": "They",
               "occurrence": 0
+            },
+            {
+              "text": "now",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "וְהִנָּם \"and behold they\"; \"now\" renders הִנֵּה (rule 30)."
         },
         {
           "sourceTokens": [
@@ -3250,7 +3291,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "now in front",
+              "text": "in front",
               "occurrence": 0
             }
           ]
@@ -3341,7 +3382,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and went",
+              "text": "and went up to",
               "occurrence": 0
             }
           ]
@@ -3352,7 +3393,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "up to the house",
+              "text": "the house",
               "occurrence": 0
             }
           ]
@@ -4213,17 +4254,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "in the house",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -4416,6 +4446,21 @@
           "targetPhrases": [
             {
               "text": "stationed",
+              "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "the house",
               "occurrence": 0
             }
           ]
@@ -4796,6 +4841,18 @@
               "text": "were playing",
               "occurrence": 0
             }
+          ],
+          "note": "Written מחצצרים; read מַחְצְרִים; both \"sounding trumpets\" (rule 11)."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "until",
+              "occurrence": 0
+            }
           ]
         },
         {
@@ -4805,17 +4862,6 @@
           "targetPhrases": [
             {
               "text": "All this",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "continued until",
               "occurrence": 0
             }
           ]
@@ -4844,7 +4890,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "continued",
+          "occurrence": 0,
+          "reason": "Supplied verb (rule 34)."
+        }
+      ]
     },
     "29:29": {
       "sourceText": "וּכְכַלּ֖וֹת לְהַעֲל֑וֹת כָּרְע֗וּ הַמֶּ֛לֶךְ וְכָֽל־הַנִּמְצְאִ֥ים אִתּ֖וֹ וַיִּֽשְׁתַּחֲוֽוּ׃",
@@ -4967,7 +5019,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and his officials",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "officials",
               "occurrence": 0
             }
           ]
@@ -5132,7 +5188,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "Supplied possessive; הַשָּׂרִים has no suffix (rule 28)."
+        }
+      ]
     },
     "29:31": {
       "sourceText": "וַיַּ֨עַן יְחִזְקִיָּ֜הוּ וַיֹּ֗אמֶר עַתָּה֙ מִלֵּאתֶ֤ם יֶדְכֶם֙ לַיהוָ֔ה גֹּ֧שׁוּ וְהָבִ֛יאוּ זְבָחִ֥ים וְתוֹד֖וֹת לְבֵ֣ית יְהוָ֑ה וַיָּבִ֤יאוּ הַקָּהָל֙ זְבָחִ֣ים וְתוֹד֔וֹת וְכָל־נְדִ֥יב לֵ֖ב עֹלֽוֹת׃",
@@ -5271,8 +5333,13 @@
             {
               "text": "brought",
               "occurrence": 0
+            },
+            {
+              "text": "brought",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "The repeated \"brought\" links back to וַיָּבִיאוּ (rule 32)."
         },
         {
           "sourceTokens": [
@@ -5375,11 +5442,6 @@
           "text": "were",
           "occurrence": 0,
           "reason": "English supplies the copula before the heart’s willingness."
-        },
-        {
-          "text": "brought",
-          "occurrence": 1,
-          "reason": "English repeats the offering verb for the second group."
         }
       ]
     },
@@ -6104,7 +6166,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at what",
+              "text": "at",
               "occurrence": 0
             }
           ]
@@ -6115,10 +6177,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "what",
+              "occurrence": 0
+            },
+            {
               "text": "had prepared",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The article of הַהֵכִין is the relative \"what\" (rule 16)."
         },
         {
           "sourceTokens": [

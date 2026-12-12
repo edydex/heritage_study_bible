@@ -1383,14 +1383,16 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
               "text": "besiege",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "אֶל, next to the verb, is absorbed by \"besiege\" (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -1399,12 +1401,6 @@
             2
           ],
           "reason": "The direct-object marker has no separate English wording."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "BSB uses a direct object with besiege rather than a preposition."
         }
       ],
       "unmappedTarget": [
@@ -4212,17 +4208,6 @@
         },
         {
           "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "south",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             12
           ],
           "targetPhrases": [
@@ -4264,16 +4249,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
-            10
+          "sourceTokens": [
+            10,
+            11
           ],
-          "reason": "BSB expresses the Hebrew orientation with south without a separate directional preposition."
+          "targetPhrases": [
+            {
+              "text": "south",
+              "occurrence": 0
+            }
+          ],
+          "note": "אֶל יְמִין, \"toward the right of\", is rendered \"south\" (rule 20)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "were",
@@ -4337,17 +4328,6 @@
           "targetPhrases": [
             {
               "text": "of Maon",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "he pursued",
               "occurrence": 0
             }
           ]
@@ -4483,16 +4463,22 @@
             }
           ],
           "note": "BSB uses an adverb for the repeated Wilderness of Maon."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            13,
             14
           ],
-          "reason": "BSB uses a direct object after pursued without a separate preposition."
+          "targetPhrases": [
+            {
+              "text": "he pursued",
+              "occurrence": 0
+            }
+          ],
+          "note": "אַחֲרֵי, next to the verb, is absorbed by \"pursued\" (rule 57)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "him",

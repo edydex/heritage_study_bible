@@ -190,7 +190,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "is the man",
+              "text": "the man",
               "occurrence": 0
             }
           ]
@@ -355,7 +355,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "English supplies the copula after אַשְׁרֵי, as in the registered Psalms"
+        }
+      ]
     },
     "56:3": {
       "sourceText": "וְאַל־יֹאמַ֣ר בֶּן־הַנֵּכָ֗ר הַנִּלְוָ֤ה אֶל־יְהוָה֙ לֵאמֹ֔ר הַבְדֵּ֧ל יַבְדִּילַ֛נִי יְהוָ֖ה מֵעַ֣ל עַמּ֑וֹ וְאַל־יֹאמַר֙ הַסָּרִ֔יס הֵ֥ן אֲנִ֖י עֵ֥ץ יָבֵֽשׁ׃",
@@ -367,7 +373,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "no",
+              "text": "Let no",
               "occurrence": 0
             }
           ]
@@ -377,10 +383,6 @@
             1
           ],
           "targetPhrases": [
-            {
-              "text": "Let",
-              "occurrence": 0
-            },
             {
               "text": "say",
               "occurrence": 0
@@ -516,7 +518,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "And",
+              "text": "And let",
               "occurrence": 0
             },
             {
@@ -530,10 +532,6 @@
             14
           ],
           "targetPhrases": [
-            {
-              "text": "let",
-              "occurrence": 0
-            },
             {
               "text": "say",
               "occurrence": 1
@@ -814,7 +812,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "better than",
+              "text": "better",
               "occurrence": 0
             }
           ]
@@ -825,7 +823,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that of sons",
+              "text": "than that of sons",
               "occurrence": 0
             }
           ]
@@ -902,7 +900,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -912,6 +910,10 @@
             15
           ],
           "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 2
+            },
             {
               "text": "be cut off",
               "occurrence": 0
@@ -1196,7 +1198,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "in My house",
+              "text": "in",
+              "occurrence": 0
+            },
+            {
+              "text": "house",
               "occurrence": 0
             }
           ]
@@ -1206,6 +1212,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "My",
+              "occurrence": 1
+            },
             {
               "text": "of prayer",
               "occurrence": 0
@@ -1358,7 +1368,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Thus declares",
+              "text": "declares",
               "occurrence": 0
             }
           ]
@@ -1464,7 +1474,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Thus",
+          "occurrence": 0,
+          "reason": "English supplies the adverb before “declares”; נְאֻם has none"
+        }
+      ]
     },
     "56:9": {
       "sourceText": "כֹּ֖ל חַיְת֣וֹ שָׂדָ֑י אֵתָ֕יוּ לֶאֱכֹ֥ל כָּל־חַיְת֖וֹ בַּיָּֽעַר׃",
@@ -1553,20 +1569,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "eat",
+              "text": "eat greedily",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "greedily",
-          "occurrence": 0,
-          "reason": "English elaborates the predatory invitation"
-        }
-      ]
+      "unmappedTarget": []
     },
     "56:10": {
       "sourceText": "צפו עִוְרִ֤ים כֻּלָּם֙ לֹ֣א יָדָ֔עוּ כֻּלָּם֙ כְּלָבִ֣ים אִלְּמִ֔ים לֹ֥א יוּכְל֖וּ לִנְבֹּ֑חַ הֹזִים֙ שֹֽׁכְבִ֔ים אֹהֲבֵ֖י לָנֽוּם׃",
@@ -1581,7 +1591,8 @@
               "text": "watchmen",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written צפו; read צֹפָיו, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1704,13 +1715,23 @@
         },
         {
           "sourceTokens": [
-            8,
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             9
           ],
           "targetPhrases": [
             {
-              "text": "they cannot",
-              "occurrence": 0
+              "text": "they",
+              "occurrence": 2
             }
           ]
         },
@@ -1720,7 +1741,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they are dreamers",
+              "text": "dreamers",
               "occurrence": 0
             }
           ]
@@ -1747,6 +1768,11 @@
           "text": "are",
           "occurrence": 2,
           "reason": "supplied copula in the statement about mute dogs"
+        },
+        {
+          "text": "they are",
+          "occurrence": 2,
+          "reason": "English supplies the subject and copula before the participle rendered as a noun (rules 33, 50)"
         }
       ]
     },
@@ -1771,7 +1797,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "are shepherds",
+              "text": "shepherds",
               "occurrence": 0
             }
           ]
@@ -1878,25 +1904,49 @@
         },
         {
           "sourceTokens": [
-            3,
-            4,
-            5
+            3
           ],
           "targetPhrases": [
             {
-              "text": "they are never satisfied",
+              "text": "never",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            8,
+            4,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "they are",
+              "occurrence": 0
+            },
+            {
+              "text": "satisfied",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "no",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             9
           ],
           "targetPhrases": [
             {
-              "text": "with no",
+              "text": "with",
               "occurrence": 0
             }
           ]
@@ -1908,6 +1958,11 @@
           "text": "Like",
           "occurrence": 0,
           "reason": "English makes the metaphor a comparison"
+        },
+        {
+          "text": "are",
+          "occurrence": 1,
+          "reason": "English supplies the copula; הֵמָּה is rendered as the pronoun (rule 35)"
         }
       ]
     },

@@ -316,8 +316,13 @@
             {
               "text": "named",
               "occurrence": 0
+            },
+            {
+              "text": "named",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the naming for each sister; וּשְׁמוֹתָן \"their names\" covers both (rule 32)."
         },
         {
           "sourceTokens": [
@@ -490,9 +495,9 @@
           "reason": "English supplies a passive auxiliary to express their names."
         },
         {
-          "text": "was named",
+          "text": "was",
           "occurrence": 1,
-          "reason": "English repeats the naming predicate for the sister."
+          "reason": "English supplies a passive auxiliary to express the sister's name."
         },
         {
           "text": "is",
@@ -685,7 +690,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "mounted on",
+              "text": "mounted",
               "occurrence": 0
             }
           ]
@@ -696,7 +701,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "steeds",
+              "text": "on steeds",
               "occurrence": 0
             }
           ]
@@ -707,7 +712,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "clothed in",
+              "text": "clothed",
               "occurrence": 0
             }
           ]
@@ -718,7 +723,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "blue",
+              "text": "in blue",
               "occurrence": 0
             }
           ]
@@ -766,6 +771,7 @@
         },
         {
           "sourceTokens": [
+            4,
             5
           ],
           "targetPhrases": [
@@ -864,14 +870,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "English expresses the people of Assyria with the collective elite and the place name."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "23:8": {
@@ -1494,7 +1493,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "She too lusted",
+              "text": "She",
+              "occurrence": 0
+            },
+            {
+              "text": "lusted",
               "occurrence": 0
             }
           ]
@@ -1549,7 +1552,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "riding on",
+              "text": "riding",
               "occurrence": 0
             }
           ]
@@ -1560,7 +1563,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "steeds",
+              "text": "on steeds",
               "occurrence": 0
             }
           ]
@@ -1616,7 +1619,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "dressed in",
+              "text": "dressed",
               "occurrence": 0
             }
           ]
@@ -1627,14 +1630,20 @@
           ],
           "targetPhrases": [
             {
-              "text": "splendor",
+              "text": "in splendor",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "too",
+          "occurrence": 0,
+          "reason": "English-only; the Hebrew has no גַּם here."
+        }
+      ]
     },
     "23:13": {
       "sourceText": "וָאֵ֖רֶא כִּ֣י נִטְמָ֑אָה דֶּ֥רֶךְ אֶחָ֖ד לִשְׁתֵּיהֶֽן׃",
@@ -1668,7 +1677,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "she too had defiled herself",
+              "text": "she",
+              "occurrence": 0
+            },
+            {
+              "text": "had defiled herself",
               "occurrence": 0
             }
           ]
@@ -1713,6 +1726,11 @@
           "text": "had taken",
           "occurrence": 0,
           "reason": "English supplies a predicate for the nominal comparison of paths."
+        },
+        {
+          "text": "too",
+          "occurrence": 0,
+          "reason": "English-only; the Hebrew has no גַּם here."
         }
       ]
     },
@@ -1795,7 +1813,8 @@
               "text": "of the Chaldeans",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written כשדיים; read כַשְׂדִּים, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1821,7 +1840,8 @@
         },
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -1850,14 +1870,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The incremental relation is implicit in carried further."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "Oholibah",
@@ -1909,7 +1922,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and flowing",
+              "text": "flowing",
               "occurrence": 0
             }
           ]
@@ -2023,7 +2036,13 @@
           "reason": "English expresses the second appearance phrase within the earlier looked like."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The list \"and\" has no ו behind it; סְרוּחֵי has none."
+        }
+      ]
     },
     "23:16": {
       "sourceText": "ותעגב עֲלֵיהֶ֖ם לְמַרְאֵ֣ה עֵינֶ֑יהָ וַתִּשְׁלַ֧ח מַלְאָכִ֛ים אֲלֵיהֶ֖ם כַּשְׂדִּֽימָה׃",
@@ -2038,7 +2057,8 @@
               "text": "she lusted",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ותעגב; read וַתַּעְגְּבָה, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2639,7 +2659,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "like those",
+              "text": "those",
               "occurrence": 0
             }
           ]
@@ -2680,7 +2700,7 @@
               "occurrence": 1
             },
             {
-              "text": "like that",
+              "text": "that",
               "occurrence": 0
             }
           ]
@@ -2697,6 +2717,16 @@
           "text": "was",
           "occurrence": 0,
           "reason": "English supplies a copula for the second comparison."
+        },
+        {
+          "text": "like",
+          "occurrence": 0,
+          "reason": "The Hebrew identifies their flesh with donkeys' flesh; it has no כ."
+        },
+        {
+          "text": "like",
+          "occurrence": 1,
+          "reason": "The Hebrew identifies their emission with stallions'; it has no כ."
         }
       ]
     },
@@ -3157,7 +3187,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "mounted on",
+              "text": "mounted",
               "occurrence": 0
             }
           ]
@@ -3168,7 +3198,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "horses",
+              "text": "on horses",
               "occurrence": 0
             }
           ]
@@ -4741,7 +4771,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and drain it",
+              "text": "and drain",
               "occurrence": 0
             }
           ]
@@ -4831,8 +4861,13 @@
             {
               "text": "it",
               "occurrence": 0
+            },
+            {
+              "text": "it",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "The one object אוֹתָהּ, which BSB states with both verbs (rule 32)."
         },
         {
           "sourceTokens": [
@@ -5635,7 +5670,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -5754,12 +5790,6 @@
             1
           ],
           "reason": "Direct-object marker without a separate English word."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "The destination marker is implicit after English entered."
         }
       ],
       "unmappedTarget": []
@@ -6153,7 +6183,8 @@
               "text": "Drunkards",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written סובאים; read סָבָאִים; BSB prints \"Drunkards\" and gives \"Sabeans\" in its note."
         },
         {
           "sourceTokens": [
@@ -6335,7 +6366,8 @@
               "text": "Now",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written עת; read עַתָּה, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -6361,7 +6393,8 @@
               "text": "as a prostitute",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written יזנה; read יִזְנוּ, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -6658,7 +6691,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the punishment of",
+              "text": "to the punishment",
               "occurrence": 0
             }
           ]
@@ -6669,7 +6702,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "those who commit adultery",
+              "text": "of those who commit adultery",
               "occurrence": 0
             }
           ]
@@ -6985,6 +7018,7 @@
         },
         {
           "sourceTokens": [
+            11,
             12
           ],
           "targetPhrases": [
@@ -7001,12 +7035,6 @@
             2
           ],
           "reason": "The stone material is implicit in the verb stone."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "Fire is implicit in the verb burn."
         }
       ],
       "unmappedTarget": []
@@ -7154,6 +7182,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "your",
+              "occurrence": 1
+            },
+            {
               "text": "of idolatry",
               "occurrence": 0
             }
@@ -7246,7 +7278,11 @@
               "occurrence": 0
             },
             {
-              "text": "of your sins",
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "sins",
               "occurrence": 0
             }
           ]

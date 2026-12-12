@@ -488,28 +488,6 @@
         },
         {
           "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "must not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "be put to death",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15
           ],
           "targetPhrases": [
@@ -538,28 +516,6 @@
             {
               "text": "and children",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            19
-          ],
-          "targetPhrases": [
-            {
-              "text": "must not",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            20
-          ],
-          "targetPhrases": [
-            {
-              "text": "be put to death",
-              "occurrence": 1
             }
           ]
         },
@@ -654,12 +610,60 @@
           ],
           "targetPhrases": [
             {
-              "text": "according to what",
+              "text": "according to what is written",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "must",
               "occurrence": 0
             },
             {
-              "text": "written",
+              "text": "be put to death",
               "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 2
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "must",
+              "occurrence": 1
+            },
+            {
+              "text": "be put to death",
+              "occurrence": 1
             }
           ]
         },
@@ -720,11 +724,6 @@
           "text": "acted",
           "occurrence": 0,
           "reason": "BSB supplies a verb before the citation"
-        },
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "supplied copula in the written-law formula"
         },
         {
           "text": "their",
@@ -863,17 +862,6 @@
         },
         {
           "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "And he numbered",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             18
           ],
           "targetPhrases": [
@@ -978,10 +966,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "according to their families",
+              "text": "according to",
+              "occurrence": 0
+            },
+            {
+              "text": "families",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "And he numbered those",
+              "occurrence": 0
+            }
+          ],
+          "note": "The suffix of וַיִּפְקְדֵם \"numbered them\" is rendered \"those\" (rule 16)."
         },
         {
           "sourceTokens": [
@@ -1040,14 +1044,14 @@
       ],
       "unmappedTarget": [
         {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "Supplied possessive; לְבֵית־אָבוֹת has no suffix (rule 28)."
+        },
+        {
           "text": "the people of",
           "occurrence": 0,
           "reason": "BSB expands the place into its assembled population"
-        },
-        {
-          "text": "those",
-          "occurrence": 0,
-          "reason": "BSB supplies the people before the age qualifier"
         },
         {
           "text": "men able",
@@ -1412,7 +1416,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and fight",
+              "text": "fight",
               "occurrence": 0
             }
           ]
@@ -1559,7 +1563,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "Supplied connective; עֲשֵׂה has no ו."
+        }
+      ]
     },
     "25:9": {
       "sourceText": "וַיֹּ֤אמֶר אֲמַצְיָ֙הוּ֙ לְאִ֣ישׁ הָאֱלֹהִ֔ים וּמַֽה־לַּעֲשׂוֹת֙ לִמְאַ֣ת הַכִּכָּ֔ר אֲשֶׁ֥ר נָתַ֖תִּי לִגְד֣וּד יִשְׂרָאֵ֑ל וַיֹּ֙אמֶר֙ אִ֣ישׁ הָֽאֱלֹהִ֔ים יֵ֚שׁ לַֽיהוָ֔ה לָ֥תֶת לְךָ֖ הַרְבֵּ֥ה מִזֶּֽה׃",
@@ -1885,7 +1895,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and sent them",
+              "text": "sent them",
               "occurrence": 0
             }
           ]
@@ -1971,7 +1981,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "Supplied connective; לָלֶכֶת has no ו."
+        }
+      ]
     },
     "25:11": {
       "sourceText": "וַאֲמַצְיָ֙הוּ֙ הִתְחַזַּ֔ק וַיִּנְהַג֙ אֶת־עַמּ֔וֹ וַיֵּ֖לֶךְ גֵּ֣יא הַמֶּ֑לַח וַיַּ֥ךְ אֶת־בְּנֵי־שֵׂעִ֖יר עֲשֶׂ֥רֶת אֲלָפִֽים׃",
@@ -2247,7 +2263,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "all",
+              "text": "so that all",
               "occurrence": 0
             }
           ]
@@ -2271,11 +2287,6 @@
           "text": "men",
           "occurrence": 0,
           "reason": "BSB names what is counted"
-        },
-        {
-          "text": "so that",
-          "occurrence": 0,
-          "reason": "BSB gives an explicit result relation"
         }
       ]
     },
@@ -2482,6 +2493,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "people",
+              "occurrence": 0
+            }
+          ],
+          "note": "מֵהֶם \"of them\" is rendered \"people\" (rule 36)."
         }
       ],
       "unmappedSource": [
@@ -2490,21 +2513,9 @@
             6
           ],
           "reason": "fighting with the king is implicit in BSB's dismissal"
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "Hebrew states the partitive object as a pronoun"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "people",
-          "occurrence": 0,
-          "reason": "BSB names the group represented by that pronoun"
-        }
-      ]
+      "unmappedTarget": []
     },
     "25:14": {
       "sourceText": "וַיְהִ֗י אַחֲרֵ֨י ב֤וֹא אֲמַצְיָ֙הוּ֙ מֵֽהַכּ֣וֹת אֶת־אֲדוֹמִ֔ים וַיָּבֵ֗א אֶת־אֱלֹהֵי֙ בְּנֵ֣י שֵׂעִ֔יר וַיַּֽעֲמִידֵ֥ם ל֖וֹ לֵאלֹהִ֑ים וְלִפְנֵיהֶ֥ם יִֽשְׁתַּחֲוֶ֖ה וְלָהֶ֥ם יְקַטֵּֽר׃",
@@ -3816,7 +3827,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and boastful",
+              "text": "boastful",
               "occurrence": 0
             }
           ]
@@ -3947,6 +3958,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "Supplied connective; לְהַכְבִּיד has no ו."
+        },
         {
           "text": "I have defeated",
           "occurrence": 0,
@@ -4807,6 +4823,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "palace",
               "occurrence": 0
             }
@@ -4818,7 +4838,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the royal",
+              "text": "the royal",
               "occurrence": 0
             }
           ]
@@ -5149,6 +5169,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "written",
               "occurrence": 0
             }
@@ -5233,13 +5257,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "supplied auxiliary for the participle"
-        }
-      ]
+      "unmappedTarget": []
     },
     "25:27": {
       "sourceText": "וּמֵעֵ֗ת אֲשֶׁר־סָ֤ר אֲמַצְיָ֙הוּ֙ מֵאַחֲרֵ֣י יְהוָ֔ה וַיִּקְשְׁר֨וּ עָלָ֥יו קֶ֛שֶׁר בִּירוּשָׁלִַ֖ם וַיָּ֣נָס לָכִ֑ישָׁה וַיִּשְׁלְח֤וּ אַחֲרָיו֙ לָכִ֔ישָׁה וַיְמִיתֻ֖הוּ שָֽׁם׃",

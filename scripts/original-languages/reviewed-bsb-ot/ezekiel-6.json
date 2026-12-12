@@ -338,7 +338,8 @@
               "text": "and valleys",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ולגאית; read וְלַגֵּאָיוֹת; both are \"and to the valleys\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -390,21 +391,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "mountains",
+              "text": "O mountains",
               "occurrence": 0
             }
-          ]
-        },
-        {
-          "sourceTokens": [
-            15
           ],
-          "targetPhrases": [
-            {
-              "text": "am about to",
-              "occurrence": 0
-            }
-          ]
+          "note": "The vocative \"O\" goes with the vocative word (README rule 8)."
         },
         {
           "sourceTokens": [
@@ -423,20 +414,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "bring",
+              "text": "am about to bring",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"am\" goes with the participle after הִנְנִי (rule 30)."
         }
       ],
-      "unmappedSource": [],
-      "unmappedTarget": [
+      "unmappedSource": [
         {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
+          "tokens": [
+            15
+          ],
+          "reason": "הִנְנִי \"behold, I\": \"Behold\" is not rendered, and \"I\" is on the printed אֲנִי."
         }
-      ]
+      ],
+      "unmappedTarget": []
     },
     "6:4": {
       "sourceText": "וְנָשַׁ֙מּוּ֙ מִזְבְּח֣וֹתֵיכֶ֔ם וְנִשְׁבְּר֖וּ חַמָּֽנֵיכֶ֑ם וְהִפַּלְתִּי֙ חַלְלֵיכֶ֔ם לִפְנֵ֖י גִּלּוּלֵיכֶֽם׃",
@@ -1039,14 +1032,20 @@
           ],
           "targetPhrases": [
             {
-              "text": "and throughout the lands",
+              "text": "throughout the lands",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "connective with no ו behind it (rule 14)"
+        }
+      ]
     },
     "6:9": {
       "sourceText": "וְזָכְר֨וּ פְלִֽיטֵיכֶ֜ם אוֹתִ֗י בַּגּוֹיִם֮ אֲשֶׁ֣ר נִשְׁבּוּ־שָׁם֒ אֲשֶׁ֨ר נִשְׁבַּ֜רְתִּי אֶת־לִבָּ֣ם הַזּוֹנֶ֗ה אֲשֶׁר־סָר֙ מֵֽעָלַ֔י וְאֵת֙ עֵֽינֵיהֶ֔ם הַזֹּנ֕וֹת אַחֲרֵ֖י גִּלּֽוּלֵיהֶ֑ם וְנָקֹ֙טּוּ֙ בִּפְנֵיהֶ֔ם אֶל־הָֽרָעוֹת֙ אֲשֶׁ֣ר עָשׂ֔וּ לְכֹ֖ל תּוֹעֲבֹתֵיהֶֽם׃",
@@ -1212,7 +1211,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and for all",
+              "text": "for all",
               "occurrence": 0
             }
           ]
@@ -1360,7 +1359,13 @@
           "reason": "relative implicit between evil and the following clause"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "connective with no ו behind it (rule 14)"
+        }
+      ]
     },
     "6:10": {
       "sourceText": "וְיָדְע֖וּ כִּֽי־אֲנִ֣י יְהוָ֑ה לֹ֤א אֶל־חִנָּם֙ דִּבַּ֔רְתִּי לַעֲשׂ֥וֹת לָהֶ֖ם הָרָעָ֥ה הַזֹּֽאת׃",
@@ -1740,7 +1745,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and famine",
+              "text": "famine",
               "occurrence": 0
             }
           ]
@@ -1758,7 +1763,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "connective with no ו behind it (rule 14)"
+        }
+      ]
     },
     "6:12": {
       "sourceText": "הָרָח֞וֹק בַּדֶּ֣בֶר יָמ֗וּת וְהַקָּרוֹב֙ בַּחֶ֣רֶב יִפּ֔וֹל וְהַנִּשְׁאָר֙ וְהַנָּצ֔וּר בָּרָעָ֖ב יָמ֑וּת וְכִלֵּיתִ֥י חֲמָתִ֖י בָּֽם׃",

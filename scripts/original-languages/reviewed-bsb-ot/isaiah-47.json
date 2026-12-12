@@ -172,7 +172,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Virgin",
+              "text": "O Virgin",
               "occurrence": 0
             }
           ]
@@ -183,8 +183,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "Daughter",
-              "occurrence": 1
+              "text": "O Daughter",
+              "occurrence": 0
             }
           ]
         },
@@ -216,7 +216,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you will",
+              "text": "will",
               "occurrence": 0
             },
             {
@@ -224,28 +224,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "the Hebrew “to you” is implicit in the English passive"
-        }
-      ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English supplies a marker of direct address to Babylon"
         },
         {
-          "text": "O",
-          "occurrence": 1,
-          "reason": "English supplies a marker of direct address to Chaldea"
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "you",
+              "occurrence": 0
+            }
+          ],
+          "note": "The English passive makes the person called, לָךְ, its subject."
         }
-      ]
+      ],
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "47:2": {
       "sourceText": "קְחִ֥י רֵחַ֖יִם וְטַ֣חֲנִי קָ֑מַח גַּלִּ֨י צַמָּתֵ֧ךְ חֶשְׂפִּי־שֹׁ֛בֶל גַּלִּי־שׁ֖וֹק עִבְרִ֥י נְהָרֽוֹת׃",
@@ -704,7 +698,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Daughter",
+              "text": "O Daughter",
               "occurrence": 0
             }
           ]
@@ -737,7 +731,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you will",
+              "text": "will",
               "occurrence": 0
             },
             {
@@ -745,23 +739,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             10
           ],
-          "reason": "the Hebrew “to you” is implicit in the passive English"
+          "targetPhrases": [
+            {
+              "text": "you",
+              "occurrence": 0
+            }
+          ],
+          "note": "The English passive makes the person called, לָךְ, its subject."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English marks the address to the daughter of Chaldea"
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "47:6": {
       "sourceText": "קָצַ֣פְתִּי עַל־עַמִּ֗י חִלַּ֙לְתִּי֙ נַחֲלָתִ֔י וָאֶתְּנֵ֖ם בְּיָדֵ֑ךְ לֹא־שַׂ֤מְתְּ לָהֶם֙ רַחֲמִ֔ים עַל־זָקֵ֕ן הִכְבַּ֥דְתְּ עֻלֵּ֖ךְ מְאֹֽד׃",
@@ -1221,7 +1214,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "lover of luxury",
+              "text": "O lover of luxury",
               "occurrence": 0
             }
           ]
@@ -1310,11 +1303,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English marks the direct address to the lover of luxury"
-        },
         {
           "text": "am",
           "occurrence": 0,
@@ -1872,39 +1860,52 @@
         },
         {
           "sourceTokens": [
-            9,
-            10
+            9
           ],
           "targetPhrases": [
             {
-              "text": "you",
-              "occurrence": 3
-            },
-            {
-              "text": "will",
-              "occurrence": 3
-            },
-            {
-              "text": "be unable",
+              "text": "unable",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            16,
-            17
+            10
           ],
           "targetPhrases": [
             {
-              "text": "and unexpectedly",
+              "text": "you will be",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "unexpectedly",
               "occurrence": 0
             }
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            17
+          ],
+          "reason": "Its sense is in “unexpectedly” on לֹא (rule 62)."
+        }
+      ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "English supplies the connective between the two adverbs; לֹא has no ו"
+        },
         {
           "text": "that",
           "occurrence": 0,
@@ -2181,7 +2182,8 @@
               "text": "astrologers",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הברו; read הֹבְרֵי “dividers of”, which BSB renders with שָׁמַיִם as one word."
         },
         {
           "sourceTokens": [
@@ -2363,8 +2365,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "or fire",
-              "occurrence": 0
+              "text": "fire",
+              "occurrence": 1
             }
           ]
         },
@@ -2425,7 +2427,13 @@
           "reason": "the direct-object marker before the reflexive is unspoken"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "or",
+          "occurrence": 0,
+          "reason": "English supplies the connective; אוּר has no ו"
+        }
+      ]
     },
     "47:15": {
       "sourceText": "כֵּ֥ן הָיוּ־לָ֖ךְ אֲשֶׁ֣ר יָגָ֑עַתְּ סֹחֲרַ֣יִךְ מִנְּעוּרַ֗יִךְ אִ֤ישׁ לְעֶבְרוֹ֙ תָּע֔וּ אֵ֖ין מוֹשִׁיעֵֽךְ׃",

@@ -528,7 +528,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "flowing",
+              "text": "flowing with",
               "occurrence": 0
             }
           ]
@@ -539,7 +539,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with milk",
+              "text": "milk",
               "occurrence": 0
             }
           ]
@@ -638,7 +638,8 @@
         },
         {
           "sourceTokens": [
-            10
+            10,
+            11
           ],
           "targetPhrases": [
             {
@@ -682,12 +683,6 @@
             9
           ],
           "reason": "BSB expresses the purpose through the preceding marker."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "BSB uses “enter” with a direct object."
         }
       ],
       "unmappedTarget": []
@@ -2419,14 +2414,6 @@
             {
               "text": "And",
               "occurrence": 0
-            },
-            {
-              "text": "let",
-              "occurrence": 0
-            },
-            {
-              "text": "say",
-              "occurrence": 0
             }
           ]
         },
@@ -2440,16 +2427,24 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             16
           ],
-          "reason": "BSB states “answer and say” with a single speech verb."
+          "targetPhrases": [
+            {
+              "text": "let",
+              "occurrence": 0
+            },
+            {
+              "text": "say",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "it",

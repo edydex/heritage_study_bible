@@ -77,7 +77,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "on their heads",
+              "text": "on their",
               "occurrence": 0
             }
           ]
@@ -134,7 +134,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "heads",
+          "occurrence": 0,
+          "reason": "English supplies the noun; עֲלֵיהֶם is only \"on them\"."
+        }
+      ]
     },
     "9:2": {
       "sourceText": "וַיִּבָּֽדְלוּ֙ זֶ֣רַע יִשְׂרָאֵ֔ל מִכֹּ֖ל בְּנֵ֣י נֵכָ֑ר וַיַּעַמְד֗וּ וַיִּתְוַדּוּ֙ עַל־חַטֹּ֣אתֵיהֶ֔ם וַעֲוֺנ֖וֹת אֲבֹתֵיהֶֽם׃",
@@ -197,7 +203,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -252,14 +259,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "English uses confessed as a transitive verb without a separate preposition."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "9:3": {
@@ -373,8 +373,13 @@
             {
               "text": "of the day",
               "occurrence": 0
+            },
+            {
+              "text": "of the day",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states \"of the day\" again for the second quarter."
         },
         {
           "sourceTokens": [
@@ -442,11 +447,6 @@
           "text": "they spent",
           "occurrence": 0,
           "reason": "English supplies the predicate of the clause about confession and worship."
-        },
-        {
-          "text": "of the day",
-          "occurrence": 1,
-          "reason": "English repeats the unit of time in the second quarter."
         }
       ]
     },
@@ -757,7 +757,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and Pethahiah",
+              "text": "Pethahiah",
               "occurrence": 0
             }
           ]
@@ -976,6 +976,11 @@
       "unmappedTarget": [
         {
           "text": "and",
+          "occurrence": 0,
+          "reason": "No ו stands before the last name; the conjunction is supplied."
+        },
+        {
+          "text": "and",
           "occurrence": 1,
           "reason": "English supplies the conjunction between the two commands."
         }
@@ -1135,7 +1140,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "give life",
+              "text": "give life to",
               "occurrence": 0
             }
           ]
@@ -1146,7 +1151,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to all things",
+              "text": "all things",
               "occurrence": 0
             }
           ]
@@ -1226,7 +1231,8 @@
               "text": "You",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written את; read אַתָּה, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1393,7 +1399,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and gave him",
+              "text": "and gave",
               "occurrence": 0
             }
           ]
@@ -1404,7 +1410,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the name",
+              "text": "him the name",
               "occurrence": 0
             }
           ]
@@ -1555,7 +1561,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and Hittites",
+              "text": "Hittites",
               "occurrence": 0
             }
           ]
@@ -1610,8 +1616,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "to give it",
-              "occurrence": 0
+              "text": "to give",
+              "occurrence": 1
             }
           ]
         },
@@ -1693,6 +1699,16 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "No ו stands before הַחִתִּי; the conjunction is supplied."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "English supplies the object of give."
+        },
         {
           "text": "are",
           "occurrence": 0,
@@ -2534,14 +2550,20 @@
           ],
           "targetPhrases": [
             {
-              "text": "and good",
+              "text": "good",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "No ו stands before טוֹבִים; the list conjunction is supplied."
+        }
+      ]
     },
     "9:14": {
       "sourceText": "וְאֶת־שַׁבַּ֥ת קָדְשְׁךָ֖ הוֹדַ֣עַתָ לָהֶ֑ם וּמִצְו֤וֹת וְחֻקִּים֙ וְתוֹרָ֔ה צִוִּ֣יתָ לָהֶ֔ם בְּיַ֖ד מֹשֶׁ֥ה עַבְדֶּֽךָ׃",
@@ -2597,10 +2619,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
               "text": "commandments",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The \"and\" renders the ו that opens the clause."
         },
         {
           "sourceTokens": [
@@ -2630,7 +2657,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and gave",
+              "text": "gave",
               "occurrence": 0
             }
           ]
@@ -2843,7 +2870,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and possess",
+              "text": "possess",
               "occurrence": 0
             }
           ]
@@ -2914,7 +2941,13 @@
           "reason": "The direct-object markers have no separate English words."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The two infinitives stand without ו; the conjunction is supplied."
+        }
+      ]
     },
     "9:16": {
       "sourceText": "וְהֵ֥ם וַאֲבֹתֵ֖ינוּ הֵזִ֑ידוּ וַיַּקְשׁוּ֙ אֶת־עָרְפָּ֔ם וְלֹ֥א שָׁמְע֖וּ אֶל־מִצְוֺתֶֽיךָ׃",
@@ -2959,16 +2992,25 @@
           ],
           "targetPhrases": [
             {
-              "text": "and did not",
+              "text": "and",
+              "occurrence": 2
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
+            {
+              "text": "did",
+              "occurrence": 0
+            },
             {
               "text": "obey",
               "occurrence": 0
@@ -3005,12 +3047,6 @@
             4
           ],
           "reason": "The direct-object marker has no separate English word."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "English expresses obeying transitively without a separate preposition."
         }
       ],
       "unmappedTarget": []
@@ -3146,7 +3182,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to return them",
+              "text": "to return",
               "occurrence": 0
             }
           ]
@@ -3259,7 +3295,8 @@
               "text": "in loving devotion",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וחסד; read חֶסֶד, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3267,7 +3304,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and You did not",
+              "text": "and",
+              "occurrence": 4
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3277,6 +3318,10 @@
             26
           ],
           "targetPhrases": [
+            {
+              "text": "You did",
+              "occurrence": 0
+            },
             {
               "text": "forsake them",
               "occurrence": 0
@@ -3305,6 +3350,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 1,
+          "reason": "English supplies the object; לָשׁוּב has no suffix."
+        },
         {
           "text": "in Egypt",
           "occurrence": 0,
@@ -3543,7 +3593,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3553,6 +3603,10 @@
             4
           ],
           "targetPhrases": [
+            {
+              "text": "did",
+              "occurrence": 0
+            },
             {
               "text": "forsake them",
               "occurrence": 0
@@ -3605,7 +3659,8 @@
         },
         {
           "sourceTokens": [
-            10
+            10,
+            11
           ],
           "targetPhrases": [
             {
@@ -3642,7 +3697,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "on their path",
+              "text": "on",
+              "occurrence": 0
+            },
+            {
+              "text": "path",
               "occurrence": 0
             }
           ]
@@ -3735,12 +3794,6 @@
         },
         {
           "tokens": [
-            11
-          ],
-          "reason": "English expresses the directional sense with the verb and names the guided group in the following clause."
-        },
-        {
-          "tokens": [
             20
           ],
           "reason": "English leaves the beneficiaries of the light unstated here."
@@ -3753,7 +3806,13 @@
           "reason": "English uses a zero relative and leaves the resumptive location implicit."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "הַדֶּרֶךְ has no pronoun suffix; the possessive is supplied."
+        }
+      ]
     },
     "9:20": {
       "sourceText": "וְרוּחֲךָ֙ הַטּוֹבָ֔ה נָתַ֖תָּ לְהַשְׂכִּילָ֑ם וּמַנְךָ֙ לֹא־מָנַ֣עְתָּ מִפִּיהֶ֔ם וּמַ֛יִם נָתַ֥תָּה לָהֶ֖ם לִצְמָאָֽם׃",
@@ -3824,7 +3883,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "You did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3834,6 +3893,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "You did",
+              "occurrence": 0
+            },
             {
               "text": "withhold",
               "occurrence": 0
@@ -3990,7 +4053,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -4000,6 +4063,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "did",
+              "occurrence": 0
+            },
             {
               "text": "wear out",
               "occurrence": 0
@@ -4023,7 +4090,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "did not",
+              "text": "not",
               "occurrence": 1
             }
           ]
@@ -4033,6 +4100,10 @@
             11
           ],
           "targetPhrases": [
+            {
+              "text": "did",
+              "occurrence": 1
+            },
             {
               "text": "swell",
               "occurrence": 0
@@ -4213,7 +4284,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "every corner of the land",
+              "text": "every corner",
               "occurrence": 0
             }
           ]
@@ -4240,7 +4311,13 @@
           "reason": "English uses the first mention of land for both named territories."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "of the land",
+          "occurrence": 0,
+          "reason": "English supplies the noun; לְפֵאָה is only \"to a corner\"."
+        }
+      ]
     },
     "9:23": {
       "sourceText": "וּבְנֵיהֶ֣ם הִרְבִּ֔יתָ כְּכֹכְבֵ֖י הַשָּׁמָ֑יִם וַתְּבִיאֵם֙ אֶל־הָאָ֔רֶץ אֲשֶׁר־אָמַ֥רְתָּ לַאֲבֹתֵיהֶ֖ם לָב֥וֹא לָרָֽשֶׁת׃",
@@ -4362,7 +4439,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and possess",
+              "text": "possess",
               "occurrence": 0
             }
           ]
@@ -4376,7 +4453,13 @@
           "reason": "English uses a zero relative after the land."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "The two infinitives stand without ו; the conjunction is supplied."
+        }
+      ]
     },
     "9:24": {
       "sourceText": "וַיָּבֹ֤אוּ הַבָּנִים֙ וַיִּֽירְשׁ֣וּ אֶת־הָאָ֔רֶץ וַתַּכְנַ֨ע לִפְנֵיהֶ֜ם אֶת־יֹשְׁבֵ֤י הָאָ֙רֶץ֙ הַכְּנַ֣עֲנִ֔ים וַֽתִּתְּנֵ֖ם בְּיָדָ֑ם וְאֶת־מַלְכֵיהֶם֙ וְאֶת־עַֽמְמֵ֣י הָאָ֔רֶץ לַעֲשׂ֥וֹת בָּהֶ֖ם כִּרְצוֹנָֽם׃",
@@ -4403,7 +4486,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their descendants",
+              "text": "descendants",
               "occurrence": 0
             }
           ]
@@ -4595,7 +4678,13 @@
           "reason": "The object and list markers have no separate English words."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "הַבָּנִים has no pronoun suffix; the possessive is supplied."
+        }
+      ]
     },
     "9:25": {
       "sourceText": "וַֽיִּלְכְּד֞וּ עָרִ֣ים בְּצֻרוֹת֮ וַאֲדָמָ֣ה שְׁמֵנָה֒ וַיִּֽירְשׁ֡וּ בָּתִּ֣ים מְלֵֽאִים־כָּל־ט֠וּב בֹּר֨וֹת חֲצוּבִ֜ים כְּרָמִ֧ים וְזֵיתִ֛ים וְעֵ֥ץ מַאֲכָ֖ל לָרֹ֑ב וַיֹּאכְל֤וּ וַֽיִּשְׂבְּעוּ֙ וַיַּשְׁמִ֔ינוּ וַיִּֽתְעַדְּנ֖וּ בְּטוּבְךָ֥ הַגָּדֽוֹל׃",
@@ -5144,7 +5233,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and in their time",
+              "text": "and in",
+              "occurrence": 0
+            },
+            {
+              "text": "time",
               "occurrence": 0
             }
           ]
@@ -5154,6 +5247,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "their",
+              "occurrence": 0
+            },
             {
               "text": "of distress",
               "occurrence": 0
@@ -5210,7 +5307,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "heard them",
+              "text": "heard",
               "occurrence": 0
             }
           ]
@@ -5309,7 +5406,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 2,
+          "reason": "English supplies the object; תִּשְׁמָע has no suffix."
+        }
+      ]
     },
     "9:28": {
       "sourceText": "וּכְנ֣וֹחַ לָהֶ֔ם יָשׁ֕וּבוּ לַעֲשׂ֥וֹת רַ֖ע לְפָנֶ֑יךָ וַתַּֽעַזְבֵ֞ם בְּיַ֤ד אֹֽיְבֵיהֶם֙ וַיִּרְדּ֣וּ בָהֶ֔ם וַיָּשׁ֙וּבוּ֙ וַיִּזְעָק֔וּךָ וְאַתָּ֞ה מִשָּׁמַ֧יִם תִּשְׁמַ֛ע וְתַצִּילֵ֥ם כְּֽרַחֲמֶ֖יךָ רַבּ֥וֹת עִתִּֽים׃",
@@ -5734,7 +5837,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and would not",
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -5744,6 +5851,10 @@
             24
           ],
           "targetPhrases": [
+            {
+              "text": "would",
+              "occurrence": 0
+            },
             {
               "text": "obey",
               "occurrence": 0
@@ -5791,14 +5902,24 @@
           ],
           "targetPhrases": [
             {
-              "text": "They stubbornly shrugged their shoulders",
+              "text": "They stubbornly shrugged",
+              "occurrence": 0
+            },
+            {
+              "text": "shoulders",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "כָתֵף has no pronoun suffix; the possessive is supplied."
+        }
+      ]
     },
     "9:30": {
       "sourceText": "וַתִּמְשֹׁ֤ךְ עֲלֵיהֶם֙ שָׁנִ֣ים רַבּ֔וֹת וַתָּ֨עַד בָּ֧ם בְּרוּחֲךָ֛ בְּיַד־נְבִיאֶ֖יךָ וְלֹ֣א הֶאֱזִ֑ינוּ וַֽתִּתְּנֵ֔ם בְּיַ֖ד עַמֵּ֥י הָאֲרָצֹֽת׃",
@@ -5913,7 +6034,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Yet they would not",
+              "text": "Yet",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -5923,6 +6048,10 @@
             10
           ],
           "targetPhrases": [
+            {
+              "text": "they would",
+              "occurrence": 0
+            },
             {
               "text": "listen",
               "occurrence": 0
@@ -6003,7 +6132,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "You did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -6091,6 +6220,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "You did",
+              "occurrence": 0
+            },
+            {
               "text": "put",
               "occurrence": 0
             },
@@ -6175,7 +6308,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and mighty",
+              "text": "mighty",
               "occurrence": 0
             }
           ]
@@ -6219,7 +6352,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "His gracious",
+              "text": "gracious",
               "occurrence": 0
             }
           ]
@@ -6237,7 +6370,8 @@
         },
         {
           "sourceTokens": [
-            10
+            10,
+            11
           ],
           "targetPhrases": [
             {
@@ -6427,18 +6561,22 @@
       "unmappedSource": [
         {
           "tokens": [
-            11
-          ],
-          "reason": "English embeds the evaluation in the active verb without a separate viewpoint phrase."
-        },
-        {
-          "tokens": [
             12
           ],
           "reason": "The direct-object marker has no separate English word."
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "No ו stands before הַגִּבּוֹר; the conjunction is supplied."
+        },
+        {
+          "text": "His",
+          "occurrence": 0,
+          "reason": "הַבְּרִית has no pronoun suffix; the possessive is supplied."
+        },
         {
           "text": "and",
           "occurrence": 2,
@@ -6607,7 +6745,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and leaders",
+              "text": "leaders",
               "occurrence": 0
             }
           ]
@@ -6618,7 +6756,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and priests",
+              "text": "priests",
               "occurrence": 0
             }
           ]
@@ -6640,7 +6778,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -6650,6 +6788,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "did",
+              "occurrence": 0
+            },
             {
               "text": "obey",
               "occurrence": 0
@@ -6764,7 +6906,18 @@
           "reason": "The subject list has no separate English object marker."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "No ו stands before שָׂרֵינוּ; the conjunction is supplied."
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "No ו stands before כֹּהֲנֵינוּ; the conjunction is supplied."
+        }
+      ]
     },
     "9:35": {
       "sourceText": "וְהֵ֣ם בְּמַלְכוּתָם֩ וּבְטוּבְךָ֨ הָרָ֜ב אֲשֶׁר־נָתַ֣תָּ לָהֶ֗ם וּבְאֶ֨רֶץ הָרְחָבָ֧ה וְהַשְּׁמֵנָ֛ה אֲשֶׁר־נָתַ֥תָּ לִפְנֵיהֶ֖ם לֹ֣א עֲבָד֑וּךָ וְֽלֹא־שָׁ֔בוּ מִמַּֽעַלְלֵיהֶ֖ם הָרָעִֽים׃",
@@ -6879,7 +7032,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they would not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -6889,6 +7042,10 @@
             14
           ],
           "targetPhrases": [
+            {
+              "text": "they would",
+              "occurrence": 0
+            },
             {
               "text": "serve You",
               "occurrence": 0
@@ -7055,7 +7212,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the land",
+              "text": "the land",
               "occurrence": 0
             }
           ]
@@ -7158,6 +7315,18 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "in",
+              "occurrence": 0
+            }
+          ],
+          "note": "The resumptive עָלֶיהָ (on it) gives the \"in\" of \"in the land\"."
         }
       ],
       "unmappedSource": [
@@ -7172,12 +7341,6 @@
             9
           ],
           "reason": "The direct-object marker has no separate English word."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "English states the location earlier and leaves the resumptive preposition implicit."
         }
       ],
       "unmappedTarget": [
@@ -7203,6 +7366,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "Its",
+              "occurrence": 0
+            },
+            {
               "text": "harvest",
               "occurrence": 0
             }
@@ -7214,7 +7381,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Its abundant",
+              "text": "abundant",
               "occurrence": 0
             }
           ]
@@ -7225,7 +7392,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "goes to the kings",
+              "text": "to the kings",
               "occurrence": 0
             }
           ]
@@ -7269,10 +7436,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "And",
+              "occurrence": 0
+            },
+            {
               "text": "over",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "The \"And\" renders the ו that opens the clause."
         },
         {
           "sourceTokens": [
@@ -7291,7 +7463,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "And they rule",
+              "text": "they rule",
               "occurrence": 0
             }
           ]
@@ -7366,6 +7538,11 @@
       ],
       "unmappedTarget": [
         {
+          "text": "goes",
+          "occurrence": 0,
+          "reason": "English supplies the verb."
+        },
+        {
           "text": "are",
           "occurrence": 0,
           "reason": "English supplies the copula before the distress phrase."
@@ -7437,7 +7614,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "putting it in writing",
+              "text": "putting",
+              "occurrence": 0
+            },
+            {
+              "text": "in writing",
               "occurrence": 0
             }
           ]
@@ -7459,7 +7640,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "sealing it with",
+              "text": "sealing",
+              "occurrence": 0
+            },
+            {
+              "text": "with",
               "occurrence": 0
             }
           ]
@@ -7492,7 +7677,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and priests",
+              "text": "priests",
               "occurrence": 0
             }
           ]
@@ -7500,6 +7685,21 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "English supplies the object of writing."
+        },
+        {
+          "text": "it",
+          "occurrence": 1,
+          "reason": "English supplies the object of sealing."
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "No ו stands before כֹּהֲנֵינוּ; the conjunction is supplied."
+        },
         {
           "text": "the names of",
           "occurrence": 0,

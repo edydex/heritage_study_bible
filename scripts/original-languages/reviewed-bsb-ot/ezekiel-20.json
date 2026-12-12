@@ -121,7 +121,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "on the tenth day",
+              "text": "on the tenth",
               "occurrence": 0
             }
           ]
@@ -178,7 +178,13 @@
           "reason": "Direct-object marker without a separate English word."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "day",
+          "occurrence": 0,
+          "reason": "Supplied in the date; the Hebrew has no יוֹם (rule 34)."
+        }
+      ]
     },
     "20:2": {
       "sourceText": "וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃",
@@ -356,7 +362,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to inquire",
+              "text": "to inquire of",
               "occurrence": 0
             }
           ]
@@ -367,7 +373,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Me",
+              "text": "Me",
               "occurrence": 0
             }
           ]
@@ -1110,7 +1116,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "flowing with",
+              "text": "flowing",
               "occurrence": 0
             }
           ]
@@ -1121,7 +1127,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "milk",
+              "text": "with milk",
               "occurrence": 0
             }
           ]
@@ -1284,7 +1290,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "must not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1295,7 +1301,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you",
+              "text": "you must",
               "occurrence": 1
             },
             {
@@ -1456,7 +1462,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and vent",
+              "text": "vent",
               "occurrence": 0
             }
           ]
@@ -1602,7 +1608,13 @@
           "reason": "Direct-object marker without a separate English word."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "The infinitive לְכַלּוֹת has no ו."
+        }
+      ]
     },
     "20:9": {
       "sourceText": "וָאַ֙עַשׂ֙ לְמַ֣עַן שְׁמִ֔י לְבִלְתִּ֥י הֵחֵ֛ל לְעֵינֵ֥י הַגּוֹיִ֖ם אֲשֶׁר־הֵ֣מָּה בְתוֹכָ֑ם אֲשֶׁ֨ר נוֹדַ֤עְתִּי אֲלֵיהֶם֙ לְעֵ֣ינֵיהֶ֔ם לְהוֹצִיאָ֖ם מֵאֶ֥רֶץ מִצְרָֽיִם׃",
@@ -1680,7 +1692,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Israel",
+              "text": "to",
               "occurrence": 0
             }
           ]
@@ -1819,6 +1831,11 @@
           "text": "were living",
           "occurrence": 0,
           "reason": "English supplies a predicate for the original locative clause."
+        },
+        {
+          "text": "Israel",
+          "occurrence": 0,
+          "reason": "BSB names the people for the suffix of אֲלֵיהֶם (rule 36)."
         }
       ]
     },
@@ -2372,7 +2389,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and put an end to them",
+              "text": "put an end to them",
               "occurrence": 0
             }
           ]
@@ -2528,6 +2545,11 @@
           "text": "though",
           "occurrence": 0,
           "reason": "BSB makes the concessive relation explicit."
+        },
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "The infinitive לְכַלּוֹתָם has no ו."
         }
       ]
     },
@@ -3752,7 +3774,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and they profaned",
+              "text": "they profaned",
               "occurrence": 0
             }
           ]
@@ -3785,7 +3807,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and vent",
+              "text": "vent",
               "occurrence": 0
             }
           ]
@@ -3942,6 +3964,16 @@
           "text": "though",
           "occurrence": 0,
           "reason": "BSB makes the concessive relation explicit."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The list \"and\" has no ו behind it; חִלֵּלוּ has none."
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "The infinitive לְכַלּוֹת has no ו."
         }
       ]
     },
@@ -5245,8 +5277,7 @@
         },
         {
           "sourceTokens": [
-            4,
-            6
+            4
           ],
           "targetPhrases": [
             {
@@ -5311,6 +5342,12 @@
             30
           ],
           "reason": "The first there is understood for the remaining offerings."
+        },
+        {
+          "tokens": [
+            6
+          ],
+          "reason": "Its sense is in \"swore\", the English of נָשָׂאתִי, with the object marker between them (rule 49)."
         }
       ],
       "unmappedTarget": [
@@ -5448,7 +5485,8 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
@@ -5473,14 +5511,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "The name is implicit in the English called."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "is",
@@ -5506,7 +5537,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -5674,14 +5706,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "The addressee preposition is implicit after tell."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "that",
@@ -5922,7 +5947,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
           ]
@@ -5981,13 +6006,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker without a separate Hebrew form."
-        }
-      ]
+      "unmappedTarget": []
     },
     "20:32": {
       "sourceText": "וְהָֽעֹלָה֙ עַל־ר֣וּחֲכֶ֔ם הָי֖וֹ לֹ֣א תִֽהְיֶ֑ה אֲשֶׁ֣ר׀ אַתֶּ֣ם אֹמְרִ֗ים נִֽהְיֶ֤ה כַגּוֹיִם֙ כְּמִשְׁפְּח֣וֹת הָאֲרָצ֔וֹת לְשָׁרֵ֖ת עֵ֥ץ וָאָֽבֶן׃",
@@ -7268,7 +7287,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and serve",
+              "text": "serve",
               "occurrence": 0
             }
           ]
@@ -7367,7 +7386,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
           ]
@@ -7425,9 +7444,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "O",
+          "text": "and",
           "occurrence": 0,
-          "reason": "English vocative marker without a separate Hebrew form."
+          "reason": "English \"go and serve\"; עֲבֹדוּ has no ו."
         }
       ]
     },
@@ -7702,7 +7721,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will accept",
+              "text": "I will accept them",
               "occurrence": 0
             }
           ]
@@ -7738,13 +7757,7 @@
           "reason": "Direct-object marker without a separate English word."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "them",
-          "occurrence": 1,
-          "reason": "English supplies the object of accept."
-        }
-      ]
+      "unmappedTarget": []
     },
     "20:41": {
       "sourceText": "בְּרֵ֣יחַ נִיחֹחַ֮ אֶרְצֶ֣ה אֶתְכֶם֒ בְּהוֹצִיאִ֤י אֶתְכֶם֙ מִן־הָ֣עַמִּ֔ים וְקִבַּצְתִּ֣י אֶתְכֶ֔ם מִן־הָ֣אֲרָצ֔וֹת אֲשֶׁ֥ר נְפֹצֹתֶ֖ם בָּ֑ם וְנִקְדַּשְׁתִּ֥י בָכֶ֖ם לְעֵינֵ֥י הַגּוֹיִֽם׃",
@@ -8116,8 +8129,7 @@
         },
         {
           "sourceTokens": [
-            12,
-            14
+            12
           ],
           "targetPhrases": [
             {
@@ -8145,6 +8157,12 @@
             16
           ],
           "reason": "Land is implicit as the object of give."
+        },
+        {
+          "tokens": [
+            14
+          ],
+          "reason": "Its sense is in \"swore\", the English of נָשָׂאתִי, with the object marker between them (rule 49)."
         }
       ],
       "unmappedTarget": [
@@ -8535,7 +8553,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
           ]
@@ -8552,11 +8570,6 @@
           "text": "and",
           "occurrence": 0,
           "reason": "English supplies a connective before the contrast."
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker without a separate Hebrew form."
         }
       ]
     },
@@ -8677,22 +8690,12 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "toward",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            4,
             5
           ],
           "targetPhrases": [
             {
-              "text": "the south",
+              "text": "toward the south",
               "occurrence": 0
             }
           ]
@@ -9372,6 +9375,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "Is",
+              "occurrence": 0
+            },
+            {
               "text": "telling",
               "occurrence": 0
             }
@@ -9402,11 +9409,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "Is",
-          "occurrence": 0,
-          "reason": "English auxiliary supplied in the opening of the question."
-        },
         {
           "text": "just",
           "occurrence": 0,

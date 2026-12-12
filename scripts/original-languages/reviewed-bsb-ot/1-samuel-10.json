@@ -1522,6 +1522,10 @@
             {
               "text": "And you shall go",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 0
             }
           ]
         },
@@ -1542,7 +1546,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Gilgal",
+              "text": "Gilgal",
               "occurrence": 0
             }
           ]
@@ -1779,7 +1783,8 @@
       "groups": [
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
@@ -1893,7 +1898,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -1913,18 +1919,6 @@
             0
           ],
           "reason": "BSB subordinates the following clause without stating the event formula."
-        },
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "BSB leaves the shoulder implicit in turned."
-        },
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "The departure relation is implicit in leave."
         },
         {
           "tokens": [
@@ -3007,10 +3001,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "his uncle",
+              "text": "uncle",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of לוֹ (to him)."
         },
         {
           "sourceTokens": [
@@ -3104,6 +3099,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; לוֹ has no possessive suffix."
+        },
         {
           "text": "Saul",
           "occurrence": 1,
@@ -3402,7 +3402,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "all",
+              "text": "of all",
               "occurrence": 0
             }
           ]
@@ -3412,10 +3412,6 @@
             20
           ],
           "targetPhrases": [
-            {
-              "text": "of",
-              "occurrence": 3
-            },
             {
               "text": "the kingdoms",
               "occurrence": 0

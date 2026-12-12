@@ -279,8 +279,13 @@
             {
               "text": "day",
               "occurrence": 0
+            },
+            {
+              "text": "the day",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB restates the day when it introduces the relative clause."
         },
         {
           "sourceTokens": [
@@ -289,17 +294,6 @@
           "targetPhrases": [
             {
               "text": "this",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "the day",
               "occurrence": 0
             }
           ]
@@ -468,6 +462,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            8
+          ],
+          "reason": "The relative is implicit in “the day you came out”."
+        },
         {
           "tokens": [
             2

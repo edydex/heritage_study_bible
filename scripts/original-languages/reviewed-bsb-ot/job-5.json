@@ -677,20 +677,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "sparks",
+              "text": "as surely as sparks",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "וּבְנֵי־רֶשֶׁף \"and sons of flame\"; the BSB renders the ו of the parallel clause as \"as surely as\" (rule 15)."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "as surely as",
-          "occurrence": 0,
-          "reason": "BSB makes the Hebrew parallel an explicit comparison"
-        }
-      ]
+      "unmappedTarget": []
     },
     "5:8": {
       "sourceText": "אוּלָ֗ם אֲ֭נִי אֶדְרֹ֣שׁ אֶל־אֵ֑ל וְאֶל־אֱ֝לֹהִ֗ים אָשִׂ֥ים דִּבְרָתִֽי׃",
@@ -864,28 +859,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "unsearchable",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5,
             6
           ],
@@ -895,6 +868,19 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "and unsearchable",
+              "occurrence": 0
+            }
+          ],
+          "note": "וְאֵין חֵקֶר \"and there is no searching\"."
         }
       ],
       "unmappedSource": [],
@@ -1574,7 +1560,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "not",
+              "text": "do not",
               "occurrence": 0
             }
           ]
@@ -1584,10 +1570,6 @@
             8
           ],
           "targetPhrases": [
-            {
-              "text": "do",
-              "occurrence": 0
-            },
             {
               "text": "despise",
               "occurrence": 0
@@ -1654,11 +1636,26 @@
         },
         {
           "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "heal",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
-              "text": "but He also binds",
+              "text": "but He",
+              "occurrence": 0
+            },
+            {
+              "text": "binds",
               "occurrence": 0
             }
           ]
@@ -1676,26 +1673,21 @@
               "text": "His hands",
               "occurrence": 0
             }
-          ]
-        },
-        {
-          "sourceTokens": [
-            6
           ],
-          "targetPhrases": [
-            {
-              "text": "heal",
-              "occurrence": 0
-            }
-          ]
+          "note": "Written וידו; read וְיָדָיו \"and His hands\", which BSB renders."
         }
       ],
       "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "also",
+          "occurrence": 0,
+          "reason": "English balancing of the clauses; the Hebrew has no גַּם."
+        },
+        {
+          "text": "also",
           "occurrence": 1,
-          "reason": "English balancing of the clauses"
+          "reason": "English balancing of the clauses; the Hebrew has no גַּם."
         }
       ]
     },
@@ -2023,17 +2015,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "fear",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -2053,7 +2034,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "need not",
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "need",
+              "occurrence": 0
+            },
+            {
+              "text": "fear",
               "occurrence": 0
             }
           ]
@@ -2480,17 +2476,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "is true",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -2555,6 +2540,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "true",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -2568,6 +2564,11 @@
           "text": "So",
           "occurrence": 0,
           "reason": "English transition to the command"
+        },
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "Supplied copula; הִיא keeps \"it\" (rule 35)."
         }
       ]
     }

@@ -268,7 +268,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and one of",
+              "text": "and",
               "occurrence": 0
             },
             {
@@ -308,6 +308,11 @@
           "text": "who was a",
           "occurrence": 0,
           "reason": "supplied relative frame describing Ishmael"
+        },
+        {
+          "text": "one of",
+          "occurrence": 0,
+          "reason": "BSB supplies the partitive that makes Ishmael one of the king's officers"
         }
       ]
     },
@@ -839,6 +844,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "when",
+              "occurrence": 0
+            },
+            {
               "text": "one",
               "occurrence": 0
             }
@@ -850,7 +859,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "yet knew about it",
+              "text": "knew",
               "occurrence": 0
             }
           ]
@@ -861,7 +870,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "when no",
+              "text": "no",
               "occurrence": 0
             }
           ]
@@ -881,7 +890,18 @@
           "reason": "object marker implicit in the murder expression"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "yet",
+          "occurrence": 0,
+          "reason": "supplied adverb with no Hebrew counterpart"
+        },
+        {
+          "text": "about it",
+          "occurrence": 0,
+          "reason": "supplied object with no Hebrew word or suffix"
+        }
+      ]
     },
     "41:5": {
       "sourceText": "וַיָּבֹ֣אוּ אֲ֠נָשִׁים מִשְּׁכֶ֞ם מִשִּׁל֤וֹ וּמִשֹּֽׁמְרוֹן֙ שְׁמֹנִ֣ים אִ֔ישׁ מְגֻלְּחֵ֥י זָקָ֛ן וּקְרֻעֵ֥י בְגָדִ֖ים וּמִתְגֹּֽדְדִ֑ים וּמִנְחָ֤ה וּלְבוֹנָה֙ בְּיָדָ֔ם לְהָבִ֖יא בֵּ֥ית יְהוָֽה׃",
@@ -970,7 +990,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their beards",
+              "text": "beards",
               "occurrence": 0
             }
           ]
@@ -992,7 +1012,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their garments",
+              "text": "garments",
               "occurrence": 0
             }
           ]
@@ -1073,7 +1093,18 @@
           "reason": "the repeated count unit is already expressed by the subject"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "supplied possessive; זָקָן has no suffix"
+        },
+        {
+          "text": "their",
+          "occurrence": 1,
+          "reason": "supplied possessive; בְגָדִים has no suffix"
+        }
+      ]
     },
     "41:6": {
       "sourceText": "וַ֠יֵּצֵא יִשְׁמָעֵ֨אל בֶּן־נְתַנְיָ֤ה לִקְרָאתָם֙ מִן־הַמִּצְפָּ֔ה הֹלֵ֥ךְ הָלֹ֖ךְ וּבֹכֶ֑ה וַֽיְהִי֙ כִּפְגֹ֣שׁ אֹתָ֔ם וַיֹּ֣אמֶר אֲלֵיהֶ֔ם בֹּ֖אוּ אֶל־גְּדַלְיָ֥הוּ בֶן־אֲחִיקָֽם׃",
@@ -1308,7 +1339,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "And when they came",
+              "text": "when they came",
               "occurrence": 0
             }
           ]
@@ -1424,15 +1455,20 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "And",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "introductory narrative formula implicit in the temporal clause"
-        },
         {
           "tokens": [
             12
@@ -1915,7 +1951,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with the slain",
+              "text": "the slain",
               "occurrence": 0
             }
           ]
@@ -1987,6 +2023,10 @@
             {
               "text": "filled",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 1
             }
           ]
         }
@@ -2594,14 +2634,16 @@
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
               "text": "to fight",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The English verb absorbs the adjacent עִם."
         },
         {
           "sourceTokens": [
@@ -2724,12 +2766,6 @@
             1
           ],
           "reason": "object marker without separate English wording"
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "English uses a direct object after fight"
         },
         {
           "tokens": [
@@ -3640,7 +3676,8 @@
               "text": "Chimham",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written כמוהם; read כִּמְהָם, which BSB renders."
         },
         {
           "sourceTokens": [

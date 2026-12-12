@@ -186,8 +186,13 @@
             {
               "text": "as cattle",
               "occurrence": 0
+            },
+            {
+              "text": "as",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the comparison again in the parallel line (rule 32)."
         },
         {
           "sourceTokens": [
@@ -195,7 +200,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "as stupid",
+              "text": "stupid",
               "occurrence": 0
             }
           ]
@@ -402,12 +407,26 @@
         },
         {
           "sourceTokens": [
-            4,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "does not glow",
+              "text": "does",
+              "occurrence": 0
+            },
+            {
+              "text": "glow",
               "occurrence": 0
             }
           ]
@@ -683,7 +702,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his heel",
+              "text": "heel",
               "occurrence": 0
             }
           ]
@@ -734,7 +753,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "English supplies the possessive; עָקֵב has no suffix."
+        }
+      ]
     },
     "18:10": {
       "sourceText": "טָמ֣וּן בָּאָ֣רֶץ חַבְל֑וֹ וּ֝מַלְכֻּדְתּ֗וֹ עֲלֵ֣י נָתִֽיב׃",
@@ -1766,12 +1791,26 @@
         },
         {
           "sourceTokens": [
-            6,
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             7
           ],
           "targetPhrases": [
             {
-              "text": "does not know",
+              "text": "does",
+              "occurrence": 0
+            },
+            {
+              "text": "know",
               "occurrence": 0
             }
           ]

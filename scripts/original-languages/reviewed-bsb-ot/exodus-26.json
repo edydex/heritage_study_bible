@@ -1955,17 +1955,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -2078,6 +2067,12 @@
       "unmappedSource": [
         {
           "tokens": [
+            2
+          ],
+          "reason": "The second “the cubit” repeats the first; BSB states “a cubit … on either side” once (rule 42)."
+        },
+        {
+          "tokens": [
             3
           ],
           "reason": "The second “on this side” is expressed by the single distributive “on either side”."
@@ -2095,6 +2090,11 @@
           "text": "will be",
           "occurrence": 0,
           "reason": "Supplied copula in the BSB's separate measurement clause."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB joins its two clauses with “and”; the Hebrew clause after the cubits has no ו word (rule 15)."
         }
       ]
     },
@@ -3056,7 +3056,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the west side",
+              "text": "the west",
               "occurrence": 0
             }
           ]
@@ -3096,7 +3096,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "side",
+          "occurrence": 0,
+          "reason": "Supplied noun; יָמָּה is only “westward” (rule 34)."
+        }
+      ]
     },
     "26:23": {
       "sourceText": "וּשְׁנֵ֤י קְרָשִׁים֙ תַּעֲשֶׂ֔ה לִמְקֻצְעֹ֖ת הַמִּשְׁכָּ֑ן בַּיַּרְכָתָֽיִם׃",
@@ -4515,7 +4521,7 @@
         },
         {
           "sourceTokens": [
-            17
+            15
           ],
           "targetPhrases": [
             {
@@ -4559,9 +4565,9 @@
         },
         {
           "tokens": [
-            15
+            17
           ],
-          "reason": "“Between” is implicit in “separate”."
+          "reason": "The repeated וּבֵין is not rendered again; “from” is on the first בֵּין (rule 46)."
         }
       ],
       "unmappedTarget": []
@@ -4660,8 +4666,13 @@
             {
               "text": "And place",
               "occurrence": 0
+            },
+            {
+              "text": "put",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The one Hebrew verb governs both the table and the lampstand; BSB states it again (rule 32)."
         },
         {
           "sourceTokens": [
@@ -4833,13 +4844,7 @@
           "reason": "The repeated placement of the table is expressed once, including its location on the north side."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "put",
-          "occurrence": 0,
-          "reason": "Supplied verb in the clause placing the lampstand."
-        }
-      ]
+      "unmappedTarget": []
     },
     "26:36": {
       "sourceText": "וְעָשִׂ֤יתָ מָסָךְ֙ לְפֶ֣תַח הָאֹ֔הֶל תְּכֵ֧לֶת וְאַרְגָּמָ֛ן וְתוֹלַ֥עַת שָׁנִ֖י וְשֵׁ֣שׁ מָשְׁזָ֑ר מַעֲשֵׂ֖ה רֹקֵֽם׃",

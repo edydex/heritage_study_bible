@@ -684,7 +684,7 @@
         },
         {
           "sourceTokens": [
-            7
+            3
           ],
           "targetPhrases": [
             {
@@ -697,9 +697,9 @@
       "unmappedSource": [
         {
           "tokens": [
-            3
+            7
           ],
-          "reason": "BSB gives the repeated unit once."
+          "reason": "BSB gives the repeated unit once; “years” goes with the first (rule 45)."
         }
       ],
       "unmappedTarget": [
@@ -2063,6 +2063,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "Now",
+              "occurrence": 0
+            },
+            {
               "text": "a man",
               "occurrence": 0
             }
@@ -2074,7 +2078,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Now if",
+              "text": "if",
               "occurrence": 0
             }
           ]
@@ -2583,6 +2587,10 @@
             {
               "text": "the seed",
               "occurrence": 0
+            },
+            {
+              "text": "it",
+              "occurrence": 0
             }
           ]
         },
@@ -2601,7 +2609,7 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "required for it",
+          "text": "required for",
           "occurrence": 0,
           "reason": "BSB explains the amount of seed needed for the parcel."
         }
@@ -4025,10 +4033,6 @@
             {
               "text": "no",
               "occurrence": 0
-            },
-            {
-              "text": "may",
-              "occurrence": 0
             }
           ]
         },
@@ -4037,6 +4041,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 0
+            },
             {
               "text": "consecrate",
               "occurrence": 0
@@ -4400,6 +4408,7 @@
         },
         {
           "sourceTokens": [
+            1,
             2,
             14
           ],
@@ -4408,7 +4417,8 @@
               "text": "Nothing",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "כָּל־חֵרֶם … לֹא “every devoted thing … not” is rendered by “Nothing”."
         },
         {
           "sourceTokens": [
@@ -4463,12 +4473,6 @@
             0
           ],
           "reason": "The emphasis particle has no separate English expression."
-        },
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The general quantifier is covered by the English negative indefinite."
         }
       ],
       "unmappedTarget": []
@@ -4513,24 +4517,26 @@
         },
         {
           "sourceTokens": [
+            0,
             6
           ],
           "targetPhrases": [
             {
               "text": "No",
               "occurrence": 0
-            },
-            {
-              "text": "may",
-              "occurrence": 0
             }
-          ]
+          ],
+          "note": "כָּל … לֹא “every … not” is rendered by “No”, as in 21:21."
         },
         {
           "sourceTokens": [
             7
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 0
+            },
             {
               "text": "be ransomed",
               "occurrence": 0
@@ -4541,11 +4547,10 @@
       "unmappedSource": [
         {
           "tokens": [
-            0,
             1,
             4
           ],
-          "reason": "BSB renders the devoted person in the following expression without repeating the description."
+          "reason": "BSB renders the devoted person by “person” and “set apart for destruction” without the noun חֵרֶם or the partitive מִן."
         },
         {
           "tokens": [
@@ -4621,7 +4626,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "or the fruit",
+              "text": "the fruit",
               "occurrence": 0
             }
           ]
@@ -4693,6 +4698,11 @@
           "text": "is",
           "occurrence": 0,
           "reason": "BSB supplies the second clause's copula."
+        },
+        {
+          "text": "or",
+          "occurrence": 0,
+          "reason": "מִפְּרִי has no ו (rule 14)."
         }
       ]
     },
@@ -4713,22 +4723,12 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "wishes",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            1,
             2
           ],
           "targetPhrases": [
             {
-              "text": "to redeem",
+              "text": "wishes to redeem",
               "occurrence": 0
             }
           ]
@@ -4783,20 +4783,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "to",
-              "occurrence": 1
+              "text": "to its value",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders עָלָיו “upon it” as “to its value”, as in 27:27."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "its value",
-          "occurrence": 0,
-          "reason": "BSB spells out what the fifth is calculated on."
-        }
-      ]
+      "unmappedTarget": []
     },
     "27:32": {
       "sourceText": "וְכָל־מַעְשַׂ֤ר בָּקָר֙ וָצֹ֔אן כֹּ֥ל אֲשֶׁר־יַעֲבֹ֖ר תַּ֣חַת הַשָּׁ֑בֶט הָֽעֲשִׂירִ֕י יִֽהְיֶה־קֹּ֖דֶשׁ לַֽיהוָֽה׃",
@@ -4999,7 +4994,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "both the animal",
+              "text": "the animal",
               "occurrence": 0
             }
           ]
@@ -5117,12 +5112,26 @@
         },
         {
           "sourceTokens": [
-            15,
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             16
           ],
           "targetPhrases": [
             {
-              "text": "they cannot be redeemed",
+              "text": "they",
+              "occurrence": 0
+            },
+            {
+              "text": "be redeemed",
               "occurrence": 0
             }
           ]
@@ -5141,6 +5150,11 @@
           "text": "it is",
           "occurrence": 0,
           "reason": "BSB supplies the subject and copula in expressing the distinction."
+        },
+        {
+          "text": "both",
+          "occurrence": 0,
+          "reason": "BSB highlights the parallel subjects, as in 27:10."
         }
       ]
     },

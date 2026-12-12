@@ -31,6 +31,10 @@
             {
               "text": "assembled",
               "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 0
             }
           ]
         },
@@ -129,7 +133,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in Jerusalem",
+              "text": "Jerusalem",
               "occurrence": 0
             }
           ]
@@ -2420,7 +2424,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "with His own hand",
+              "text": "with His",
+              "occurrence": 0
+            },
+            {
+              "text": "hand",
               "occurrence": 0
             }
           ]
@@ -2460,7 +2468,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "own",
+          "occurrence": 0,
+          "reason": "English emphasizes the possessive."
+        }
+      ]
     },
     "8:16": {
       "sourceText": "מִן־הַיּ֗וֹם אֲשֶׁ֨ר הוֹצֵ֜אתִי אֶת־עַמִּ֣י אֶת־יִשְׂרָאֵל֮ מִמִּצְרַיִם֒ לֹֽא־בָחַ֣רְתִּי בְעִ֗יר מִכֹּל֙ שִׁבְטֵ֣י יִשְׂרָאֵ֔ל לִבְנ֣וֹת בַּ֔יִת לִהְי֥וֹת שְׁמִ֖י שָׁ֑ם וָאֶבְחַ֣ר בְּדָוִ֔ד לִֽהְי֖וֹת עַל־עַמִּ֥י יִשְׂרָאֵֽל׃",
@@ -4736,28 +4750,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "cannot",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "contain You",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             14
           ],
           "targetPhrases": [
@@ -4870,6 +4862,28 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "contain You",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -4888,7 +4902,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -4965,7 +4980,8 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
@@ -5063,20 +5079,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "Regard takes a direct object in English and needs no to."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "Hear takes the cry as a direct object in English."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "8:29": {
@@ -5228,7 +5231,8 @@
         },
         {
           "sourceTokens": [
-            15
+            15,
+            16
           ],
           "targetPhrases": [
             {
@@ -5341,14 +5345,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "The BSB gives hear a direct object without a separate to."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "8:30": {
@@ -5357,7 +5354,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -5559,12 +5557,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The BSB gives hear a direct object without a separate to."
-        },
         {
           "tokens": [
             13
@@ -5931,7 +5923,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "on his own head",
+              "text": "on his",
+              "occurrence": 0
+            },
+            {
+              "text": "head",
               "occurrence": 0
             }
           ]
@@ -5945,7 +5941,13 @@
           "reason": "Direct-object marker without separate English wording."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "own",
+          "occurrence": 0,
+          "reason": "English emphasizes the possessive."
+        }
+      ]
     },
     "8:33": {
       "sourceText": "בְּֽהִנָּגֵ֞ף עַמְּךָ֧ יִשְׂרָאֵ֛ל לִפְנֵ֥י אוֹיֵ֖ב אֲשֶׁ֣ר יֶחֶטְאוּ־לָ֑ךְ וְשָׁ֤בוּ אֵלֶ֙יךָ֙ וְהוֹד֣וּ אֶת־שְׁמֶ֔ךָ וְהִֽתְפַּֽלְל֧וּ וְהִֽתְחַנְּנ֛וּ אֵלֶ֖יךָ בַּבַּ֥יִת הַזֶּֽה׃",
@@ -7827,23 +7829,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             7
           ],
-          "reason": "The relative clause has its subject without a repeated he."
+          "targetPhrases": [
+            {
+              "text": "is",
+              "occurrence": 0
+            }
+          ],
+          "note": "הוּא serves as the copula (rule 35)."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "English supplies a copula in the description of the foreigner."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "8:42": {
       "sourceText": "כִּ֤י יִשְׁמְעוּן֙ אֶת־שִׁמְךָ֣ הַגָּד֔וֹל וְאֶת־יָֽדְךָ֙ הַֽחֲזָקָ֔ה וּֽזְרֹעֲךָ֖ הַנְּטוּיָ֑ה וּבָ֥א וְהִתְפַּלֵּ֖ל אֶל־הַבַּ֥יִת הַזֶּֽה׃",
@@ -8197,7 +8198,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and fear",
+              "text": "fear",
               "occurrence": 0
             }
           ]
@@ -8375,6 +8376,11 @@
           "reason": "English supplies a transition to the wished-for outcome."
         },
         {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "Supplied connective; לְיִרְאָה has no conjunction."
+        },
+        {
           "text": "do",
           "occurrence": 1,
           "reason": "English substitutes do for the earlier fear."
@@ -8519,7 +8525,8 @@
         },
         {
           "sourceTokens": [
-            15
+            15,
+            16
           ],
           "targetPhrases": [
             {
@@ -8581,12 +8588,6 @@
             18
           ],
           "reason": "Relative particles are implicit after city and house."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "The prepositional pronoun referring to the city is implicit with chosen."
         }
       ],
       "unmappedTarget": []
@@ -9750,10 +9751,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "You brought them out",
+              "text": "You brought",
+              "occurrence": 0
+            },
+            {
+              "text": "out",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "them",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB recasts the relative אֲשֶׁר \"whom\" as \"them\"."
         },
         {
           "sourceTokens": [
@@ -9789,14 +9806,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "The BSB gives the departure as a new independent clause without the relative word."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "are",
@@ -10343,7 +10353,9 @@
         },
         {
           "sourceTokens": [
-            15
+            15,
+            16,
+            17
           ],
           "targetPhrases": [
             {
@@ -10422,13 +10434,6 @@
             6
           ],
           "reason": "Direct-object marker without separate English wording."
-        },
-        {
-          "tokens": [
-            16,
-            17
-          ],
-          "reason": "The BSB leaves on his knees implicit in kneeling."
         }
       ],
       "unmappedTarget": []
@@ -10899,6 +10904,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "May",
+              "occurrence": 1
+            },
+            {
               "text": "never",
               "occurrence": 0
             }
@@ -10910,8 +10919,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "May He",
-              "occurrence": 0
+              "text": "He",
+              "occurrence": 1
             },
             {
               "text": "leave us",
@@ -11444,23 +11453,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             7
           ],
-          "reason": "The emphatic pronoun has no separate wording in the BSB's identification."
+          "targetPhrases": [
+            {
+              "text": "is",
+              "occurrence": 0
+            }
+          ],
+          "note": "הוּא serves as the copula (rule 35)."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "English supplies a copula in the identification of the LORD."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "8:61": {
       "sourceText": "וְהָיָ֤ה לְבַבְכֶם֙ שָׁלֵ֔ם עִ֖ם יְהוָ֣ה אֱלֹהֵ֑ינוּ לָלֶ֧כֶת בְּחֻקָּ֛יו וְלִשְׁמֹ֥ר מִצְוֺתָ֖יו כַּיּ֥וֹם הַזֶּֽה׃",

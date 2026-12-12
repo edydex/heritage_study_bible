@@ -189,10 +189,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and divide",
+              "text": "and divide the hair",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix of וְחִלַּקְתָּם \"and divide them\" (rule 36)."
         }
       ],
       "unmappedSource": [
@@ -205,13 +206,7 @@
           "reason": "beneficiaries implicit in the three commands"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "the hair",
-          "occurrence": 0,
-          "reason": "BSB specifies what to divide"
-        }
-      ]
+      "unmappedTarget": []
     },
     "5:2": {
       "sourceText": "שְׁלִשִׁ֗ית בָּא֤וּר תַּבְעִיר֙ בְּת֣וֹךְ הָעִ֔יר כִּמְלֹ֖את יְמֵ֣י הַמָּצ֑וֹר וְלָֽקַחְתָּ֣ אֶת־הַשְּׁלִשִׁ֗ית תַּכֶּ֤ה בַחֶ֙רֶב֙ סְבִ֣יבוֹתֶ֔יהָ וְהַשְּׁלִשִׁית֙ תִּזְרֶ֣ה לָר֔וּחַ וְחֶ֖רֶב אָרִ֥יק אַחֲרֵיהֶֽם׃",
@@ -472,14 +467,16 @@
         },
         {
           "sourceTokens": [
-            2
+            2,
+            3
           ],
           "targetPhrases": [
             {
               "text": "a few",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "מְעַט בְּמִסְפָּר \"few in number\" is \"a few\" (rule 20)."
         },
         {
           "sourceTokens": [
@@ -513,17 +510,6 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "strands",
-              "occurrence": 0
-            }
-          ]
         }
       ],
       "unmappedSource": [
@@ -535,6 +521,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "strands",
+          "occurrence": 0,
+          "reason": "supplied noun (rule 34)"
+        },
         {
           "text": "of hair",
           "occurrence": 0,
@@ -838,10 +829,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "with",
+              "occurrence": 0
+            },
+            {
               "text": "all around her",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of וּסְבִיבוֹתֶיהָ is rendered \"with\" (rule 15)."
         },
         {
           "sourceTokens": [
@@ -849,10 +845,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "I have set",
+              "text": "which I have set",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix of שַׂמְתִּיהָ \"I set her\" is rendered by the relative \"which\"."
         },
         {
           "sourceTokens": [
@@ -868,16 +865,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "which",
-          "occurrence": 0,
-          "reason": "supplied relative after Jerusalem"
-        },
-        {
-          "text": "with",
-          "occurrence": 0,
-          "reason": "supplied connective before the final noun"
-        },
         {
           "text": "is",
           "occurrence": 1,
@@ -897,8 +884,17 @@
             {
               "text": "But she has rebelled",
               "occurrence": 0
+            },
+            {
+              "text": "against",
+              "occurrence": 0
+            },
+            {
+              "text": "against",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "\"rebel against\" takes \"against\" for the object מִשְׁפָּטַי, and BSB states it again before \"My statutes\" (rules 32, 55)."
         },
         {
           "sourceTokens": [
@@ -906,7 +902,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "against My ordinances",
+              "text": "My ordinances",
               "occurrence": 0
             }
           ]
@@ -961,7 +957,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "against My statutes",
+              "text": "My statutes",
               "occurrence": 0
             }
           ]
@@ -1309,17 +1305,6 @@
         },
         {
           "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "or",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             17
           ],
           "targetPhrases": [
@@ -1343,9 +1328,27 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "or",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ו of וְאֶת is rendered \"or\" (rules 7, 15)."
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            16
+          ],
+          "reason": "The negative is stated once, in \"not\" before it (rule 42)."
+        },
         {
           "tokens": [
             5
@@ -1358,12 +1361,6 @@
             20
           ],
           "reason": "relatives implicit after nations"
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "object marker and conjunction subsumed by the English negative coordination"
         }
       ],
       "unmappedTarget": [
@@ -2896,8 +2893,13 @@
             {
               "text": "When I shower",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"shower … with\" takes \"with\" (rule 41)."
         },
         {
           "sourceTokens": [
@@ -3085,13 +3087,7 @@
           "reason": "pronominal object implicit after send"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "with",
-          "occurrence": 0,
-          "reason": "English adds the preposition governing the instrument"
-        }
-      ]
+      "unmappedTarget": []
     },
     "5:17": {
       "sourceText": "וְשִׁלַּחְתִּ֣י עֲ֠לֵיכֶם רָעָ֞ב וְחַיָּ֤ה רָעָה֙ וְשִׁכְּלֻ֔ךְ וְדֶ֥בֶר וָדָ֖ם יַעֲבָר־בָּ֑ךְ וְחֶ֙רֶב֙ אָבִ֣יא עָלַ֔יִךְ אֲנִ֥י יְהוָ֖ה דִּבַּֽרְתִּי׃",

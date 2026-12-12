@@ -431,26 +431,26 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             4
           ],
-          "reason": "English expresses the relationship through a relative clause rather than a pronoun."
+          "targetPhrases": [
+            {
+              "text": "were",
+              "occurrence": 1
+            }
+          ],
+          "note": "The pronoun הֵם in the verbless clause is rendered only as the copula (rule 35)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "were",
           "occurrence": 0,
           "reason": "English supplies the identifying copula."
-        },
-        {
-          "text": "were",
-          "occurrence": 1,
-          "reason": "English supplies the copula before the family title."
         }
       ]
     },
@@ -899,10 +899,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "also",
+              "occurrence": 0
+            },
+            {
               "text": "by Hushim",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The \"also\" renders the ו of וּמֵחֻשִׁים (rule 15)."
         },
         {
           "sourceTokens": [
@@ -910,7 +915,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "He also had sons",
+              "text": "He",
+              "occurrence": 0
+            },
+            {
+              "text": "had sons",
               "occurrence": 0
             }
           ]
@@ -1059,7 +1068,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Aijalon",
+              "text": "of Aijalon",
               "occurrence": 0
             }
           ]
@@ -1114,7 +1123,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the inhabitants of",
+              "text": "of the inhabitants",
               "occurrence": 0
             }
           ]
@@ -1727,7 +1736,8 @@
               "text": "and Penuel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ופניאל; read וּפְנוּאֵל, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1881,7 +1891,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "All these",
+              "text": "these",
               "occurrence": 0
             }
           ]
@@ -1975,6 +1985,11 @@
           "text": "were",
           "occurrence": 0,
           "reason": "English supplies the copula before the family leadership phrase."
+        },
+        {
+          "text": "All",
+          "occurrence": 0,
+          "reason": "English supplies \"All\"; the Hebrew has no כָּל."
         }
       ]
     },

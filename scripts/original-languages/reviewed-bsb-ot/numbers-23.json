@@ -477,6 +477,10 @@
             {
               "text": "went off",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 2
             }
           ]
         },
@@ -486,7 +490,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to a barren height",
+              "text": "a barren height",
               "occurrence": 0
             }
           ]
@@ -497,7 +501,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Stay here",
+              "text": "Stay",
               "occurrence": 0
             }
           ]
@@ -542,6 +546,11 @@
           "text": "Balaam",
           "occurrence": 1,
           "reason": "BSB names the subject implicit in the verb ending."
+        },
+        {
+          "text": "here",
+          "occurrence": 0,
+          "reason": "BSB supplies the place; this Hebrew has no adverb for it (compare כֹּה in 23:15)."
         }
       ]
     },
@@ -2230,7 +2239,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the",
+              "text": "to",
               "occurrence": 1
             }
           ]
@@ -2241,7 +2250,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "top",
+              "text": "the top",
               "occurrence": 0
             }
           ]
@@ -2636,8 +2645,13 @@
             {
               "text": "and",
               "occurrence": 1
+            },
+            {
+              "text": "what",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders כֹה (thus) as “what I tell you”."
         },
         {
           "sourceTokens": [
@@ -2654,9 +2668,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "what I tell you",
+          "text": "I tell you",
           "occurrence": 0,
-          "reason": "BSB makes explicit what the direction to “speak thus” refers to."
+          "reason": "BSB supplies the clause that spells out כֹה (thus)."
         }
       ]
     },
@@ -2919,7 +2933,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Balak",
+              "text": "O Balak",
               "occurrence": 0
             }
           ]
@@ -2952,7 +2966,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "son",
+              "text": "O son",
               "occurrence": 0
             }
           ]
@@ -2964,16 +2978,6 @@
           "text": "Balaam",
           "occurrence": 0,
           "reason": "BSB names the subject implicit in the verb ending."
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "BSB introduces the first vocative."
-        },
-        {
-          "text": "O",
-          "occurrence": 1,
-          "reason": "BSB introduces the second vocative."
         }
       ]
     },
@@ -3159,7 +3163,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "a command to bless",
+              "text": "to bless",
               "occurrence": 0
             }
           ]
@@ -3203,19 +3207,43 @@
         },
         {
           "sourceTokens": [
-            4,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "and I cannot change it",
+              "text": "I",
+              "occurrence": 1
+            },
+            {
+              "text": "change it",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "a command",
+          "occurrence": 0,
+          "reason": "BSB supplies the noun for what was received (rule 34)."
+        }
+      ]
     },
     "23:21": {
       "sourceText": "לֹֽא־הִבִּ֥יט אָ֙וֶן֙ בְּיַעֲקֹ֔ב וְלֹא־רָאָ֥ה עָמָ֖ל בְּיִשְׂרָאֵ֑ל יְהוָ֤ה אֱלֹהָיו֙ עִמּ֔וֹ וּתְרוּעַ֥ת מֶ֖לֶךְ בּֽוֹ׃",
@@ -3413,6 +3441,10 @@
             {
               "text": "brought them",
               "occurrence": 0
+            },
+            {
+              "text": "out",
+              "occurrence": 0
             }
           ]
         },
@@ -3422,7 +3454,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "out of Egypt",
+              "text": "of Egypt",
               "occurrence": 0
             }
           ]
@@ -3918,17 +3950,23 @@
         },
         {
           "sourceTokens": [
-            9,
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "at all",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             11
           ],
           "targetPhrases": [
             {
               "text": "bless them",
               "occurrence": 0
-            },
-            {
-              "text": "at all",
-              "occurrence": 1
             }
           ]
         }
@@ -4062,15 +4100,10 @@
         },
         {
           "tokens": [
-            3
-          ],
-          "reason": "BSB uses “tell” with a direct object."
-        },
-        {
-          "tokens": [
+            3,
             4
           ],
-          "reason": "The object marker has no English counterpart."
+          "reason": "BSB leaves the addressee, Balak, unstated after “replied”."
         },
         {
           "tokens": [
@@ -4297,7 +4330,9 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -4354,13 +4389,6 @@
             2
           ],
           "reason": "The object marker has no English counterpart."
-        },
-        {
-          "tokens": [
-            7,
-            8
-          ],
-          "reason": "BSB recasts the location with a verb taking a direct object."
         }
       ],
       "unmappedTarget": []

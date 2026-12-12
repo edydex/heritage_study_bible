@@ -714,7 +714,7 @@
         },
         {
           "sourceTokens": [
-            6
+            7
           ],
           "targetPhrases": [
             {
@@ -753,9 +753,9 @@
       "unmappedSource": [
         {
           "tokens": [
-            7
+            6
           ],
-          "reason": "second independent I is implicit after the suffix of the attention particle"
+          "reason": "BSB leaves הִנֵּה (behold) untranslated; it has no suffix, and \"I\" is the explicit אֲנִי."
         }
       ],
       "unmappedTarget": []
@@ -816,6 +816,10 @@
             {
               "text": "and cover",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 0
             }
           ]
         },
@@ -836,7 +840,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with skin",
+              "text": "skin",
               "occurrence": 0
             }
           ]
@@ -1008,6 +1012,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "And",
+              "occurrence": 0
+            },
+            {
               "text": "there was",
               "occurrence": 0
             }
@@ -1030,7 +1038,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "And as I prophesied",
+              "text": "as I prophesied",
               "occurrence": 0
             }
           ]
@@ -1207,6 +1215,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "but",
+              "occurrence": 0
+            },
+            {
               "text": "breath",
               "occurrence": 0
             }
@@ -1218,7 +1230,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but there was no",
+              "text": "there was no",
               "occurrence": 0
             }
           ]
@@ -1365,7 +1377,8 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
@@ -1522,14 +1535,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "direction expressed with a direct English object after tell"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "that",
@@ -1944,7 +1950,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that this is what",
+              "text": "this is what",
               "occurrence": 0
             }
           ]
@@ -2137,7 +2143,13 @@
           "reason": "object marker without separate English wording"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "that",
+          "occurrence": 0,
+          "reason": "BSB supplies a conjunction to introduce the message (rule 14)."
+        }
+      ]
     },
     "37:13": {
       "sourceText": "וִֽידַעְתֶּ֖ם כִּֽי־אֲנִ֣י יְהוָ֑ה בְּפִתְחִ֣י אֶת־קִבְרֽוֹתֵיכֶ֗ם וּבְהַעֲלוֹתִ֥י אֶתְכֶ֛ם מִקִּבְרוֹתֵיכֶ֖ם עַמִּֽי׃",
@@ -2431,7 +2443,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and I will do it",
+              "text": "and I will do",
               "occurrence": 0
             }
           ]
@@ -2460,7 +2472,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "BSB supplies the object; וְעָשִׂיתִי has no suffix (rule 27)."
+        }
+      ]
     },
     "37:15": {
       "sourceText": "וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃",
@@ -2641,7 +2659,8 @@
               "text": "associated with him",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written חברו (his companion); read חֲבֵרָיו (his companions); BSB's \"associated with him\" fits both."
         },
         {
           "sourceTokens": [
@@ -2773,7 +2792,8 @@
               "text": "associated with him",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written חברו (his companion); read חֲבֵרָיו (his companions); BSB's \"associated with him\" fits both."
         },
         {
           "sourceTokens": [
@@ -3065,7 +3085,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that this is what",
+              "text": "this is what",
               "occurrence": 0
             }
           ]
@@ -3211,7 +3231,8 @@
               "text": "associated with him",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written חברו (his companion); read חֲבֵרָיו (his companions); BSB's \"associated with him\" fits both."
         },
         {
           "sourceTokens": [
@@ -3369,6 +3390,11 @@
           "text": "is",
           "occurrence": 1,
           "reason": "supplied copula in the location phrase"
+        },
+        {
+          "text": "that",
+          "occurrence": 0,
+          "reason": "BSB supplies a conjunction to introduce the message (rule 14)."
         }
       ]
     },
@@ -3489,7 +3515,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that this is what",
+              "text": "this is what",
               "occurrence": 0
             }
           ]
@@ -3703,7 +3729,13 @@
           "reason": "direction already expressed by to which"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "that",
+          "occurrence": 0,
+          "reason": "BSB supplies a conjunction to introduce the message (rule 14)."
+        }
+      ]
     },
     "37:22": {
       "sourceText": "וְעָשִׂ֣יתִי אֹ֠תָם לְג֨וֹי אֶחָ֤ד בָּאָ֙רֶץ֙ בְּהָרֵ֣י יִשְׂרָאֵ֔ל וּמֶ֧לֶךְ אֶחָ֛ד יִֽהְיֶ֥ה לְכֻלָּ֖ם לְמֶ֑לֶךְ וְלֹ֤א יהיה־עוֹד֙ לִשְׁנֵ֣י גוֹיִ֔ם וְלֹ֨א יֵחָ֥צוּ ע֛וֹד לִשְׁתֵּ֥י מַמְלָכ֖וֹת עֽוֹד׃",
@@ -3906,7 +3938,8 @@
               "text": "be",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written יהיה (it will be); read יִהְיוּ (they will be), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3987,7 +4020,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "They will no",
+              "text": "no",
               "occurrence": 0
             }
           ]
@@ -3997,6 +4030,10 @@
             1
           ],
           "targetPhrases": [
+            {
+              "text": "They will",
+              "occurrence": 0
+            },
             {
               "text": "defile themselves",
               "occurrence": 0
@@ -4219,14 +4256,14 @@
           "tokens": [
             10
           ],
-          "reason": "ezek-37-23: the BSB prints the witnesses' apostasies wording"
+          "reason": "Variant place ezek-37-23: the Masoretic מוֹשְׁבֹתֵיהֶם (their dwelling places) stays unlinked because BSB prints the other reading."
         }
       ],
       "unmappedTarget": [
         {
           "text": "their apostasies",
           "occurrence": 0,
-          "reason": "ezek-37-23: the BSB prints the witnesses' apostasies wording"
+          "reason": "Variant place ezek-37-23: BSB follows Hebrew manuscripts and the Septuagint here (their lawless deeds)."
         }
       ]
     },
@@ -4262,7 +4299,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will be king",
+              "text": "king",
               "occurrence": 0
             }
           ]
@@ -4394,7 +4431,13 @@
           "reason": "the shared object already expressed by the statutes"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "will be",
+          "occurrence": 0,
+          "reason": "The clause has no verb; BSB supplies the copula (rule 14)."
+        }
+      ]
     },
     "37:25": {
       "sourceText": "וְיָשְׁב֣וּ עַל־הָאָ֗רֶץ אֲשֶׁ֤ר נָתַ֙תִּי֙ לְעַבְדִּ֣י לְיַֽעֲקֹ֔ב אֲשֶׁ֥ר יָֽשְׁבוּ־בָ֖הּ אֲבֽוֹתֵיכֶ֑ם וְיָשְׁב֣וּ עָלֶ֡יהָ הֵ֠מָּה וּבְנֵיהֶ֞ם וּבְנֵ֤י בְנֵיהֶם֙ עַד־עוֹלָ֔ם וְדָוִ֣ד עַבְדִּ֔י נָשִׂ֥יא לָהֶ֖ם לְעוֹלָֽם׃",
@@ -4505,7 +4548,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "They will live",
+              "text": "will live",
               "occurrence": 1
             }
           ]
@@ -4626,16 +4669,21 @@
               "occurrence": 1
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             13
           ],
-          "reason": "independent pronoun implicit after the verb's plural subject"
+          "targetPhrases": [
+            {
+              "text": "They",
+              "occurrence": 1
+            }
+          ],
+          "note": "The explicit pronoun הֵמָּה takes \"They\" (rule 2)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "will be",

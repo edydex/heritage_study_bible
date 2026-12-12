@@ -73,7 +73,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that is not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -212,7 +212,13 @@
           "reason": "purpose marker implicit as the consequence becomes the participial clause"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "that is",
+          "occurrence": 0,
+          "reason": "relative and copula supplied by the English (rule 14)"
+        }
+      ]
     },
     "30:2": {
       "sourceText": "הַהֹלְכִים֙ לָרֶ֣דֶת מִצְרַ֔יִם וּפִ֖י לֹ֣א שָׁאָ֑לוּ לָעוֹז֙ בְּמָע֣וֹז פַּרְעֹ֔ה וְלַחְס֖וֹת בְּצֵ֥ל מִצְרָֽיִם׃",
@@ -235,7 +241,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to go down",
+              "text": "to go down to",
               "occurrence": 0
             }
           ]
@@ -246,7 +252,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Egypt",
+              "text": "Egypt",
               "occurrence": 0
             }
           ]
@@ -535,7 +541,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in Hanes",
+              "text": "Hanes",
               "occurrence": 0
             }
           ]
@@ -546,7 +552,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "have arrived",
+              "text": "have arrived in",
               "occurrence": 0
             }
           ]
@@ -596,7 +602,8 @@
               "text": "will be put to shame",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הבאיש (made to stink); read הֹבִישׁ, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -671,7 +678,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "They cannot",
+              "text": "cannot",
               "occurrence": 0
             }
           ]
@@ -704,7 +711,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they are good for",
+              "text": "good for",
               "occurrence": 0
             }
           ]
@@ -733,7 +740,18 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "They",
+          "occurrence": 0,
+          "reason": "subject supplied in the verbless clause (rule 33)"
+        },
+        {
+          "text": "they are",
+          "occurrence": 0,
+          "reason": "subject and copula supplied in the verbless clause (rule 33)"
+        }
+      ]
     },
     "30:6": {
       "sourceText": "מַשָּׂ֖א בַּהֲמ֣וֹת נֶ֑גֶב בְּאֶרֶץ֩ צָרָ֨ה וְצוּקָ֜ה לָבִ֧יא וָלַ֣יִשׁ מֵהֶ֗ם אֶפְעֶה֙ וְשָׂרָ֣ף מְעוֹפֵ֔ף יִשְׂאוּ֩ עַל־כֶּ֨תֶף עֲיָרִ֜ים חֵֽילֵהֶ֗ם וְעַל־דַּבֶּ֤שֶׁת גְּמַלִּים֙ אֽוֹצְרֹתָ֔ם עַל־עַ֖ם לֹ֥א יוֹעִֽילוּ׃",
@@ -1253,7 +1271,8 @@
               "text": "a witness",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB reads לעד as לְעֵד \"witness\"; the pointing לָעַד is \"forever\" (rule 43)."
         },
         {
           "sourceTokens": [
@@ -2297,6 +2316,7 @@
         },
         {
           "sourceTokens": [
+            1,
             2
           ],
           "targetPhrases": [
@@ -2458,14 +2478,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "thus formula implicit in the introduction to the quotation"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "30:16": {
@@ -2485,7 +2498,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -2608,12 +2622,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "emphatic particle between no and the first determination to flee"
-        },
         {
           "tokens": [
             9
@@ -2777,6 +2785,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "will flee",
+              "occurrence": 0
+            },
+            {
               "text": "you will",
               "occurrence": 0
             },
@@ -2784,7 +2796,8 @@
               "text": "flee",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "The BSB states the flight in both lines; the Hebrew gives the verb once (rule 32)."
         },
         {
           "sourceTokens": [
@@ -2813,11 +2826,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "will flee",
-          "occurrence": 0,
-          "reason": "action supplied in the first threat clause from the second threat clause"
-        },
         {
           "text": "all",
           "occurrence": 0,
@@ -3052,12 +3060,11 @@
         },
         {
           "sourceTokens": [
-            8,
-            9
+            8
           ],
           "targetPhrases": [
             {
-              "text": "He will surely be gracious",
+              "text": "surely",
               "occurrence": 0
             }
           ]
@@ -3090,20 +3097,18 @@
           ],
           "targetPhrases": [
             {
-              "text": "people",
+              "text": "O people",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            5,
-            6,
-            7
+            6
           ],
           "targetPhrases": [
             {
-              "text": "you will weep no more",
+              "text": "no more",
               "occurrence": 0
             }
           ]
@@ -3119,6 +3124,32 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "you will weep",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "He will",
+              "occurrence": 0
+            },
+            {
+              "text": "be gracious",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -3127,15 +3158,15 @@
             0
           ],
           "reason": "explanatory particle implicit at the start of the promise"
+        },
+        {
+          "tokens": [
+            5
+          ],
+          "reason": "the infinitive absolute only intensifies תִבְכֶּה, whose English renders the weeping (rule 49)"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative before people"
-        }
-      ]
+      "unmappedTarget": []
     },
     "30:20": {
       "sourceText": "וְנָתַ֨ן לָכֶ֧ם אֲדֹנָ֛י לֶ֥חֶם צָ֖ר וּמַ֣יִם לָ֑חַץ וְלֹֽא־יִכָּנֵ֥ף עוֹד֙ מוֹרֶ֔יךָ וְהָי֥וּ עֵינֶ֖יךָ רֹא֥וֹת אֶת־מוֹרֶֽיךָ׃",
@@ -3690,7 +3721,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you have sown",
+              "text": "you have sown in",
               "occurrence": 0
             }
           ]
@@ -3701,7 +3732,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the ground",
+              "text": "the ground",
               "occurrence": 0
             }
           ]
@@ -3767,7 +3798,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will graze",
+              "text": "will graze in",
               "occurrence": 0
             }
           ]
@@ -3829,10 +3860,6 @@
             17
           ],
           "targetPhrases": [
-            {
-              "text": "in",
-              "occurrence": 1
-            },
             {
               "text": "pastures",
               "occurrence": 0
@@ -5493,7 +5520,7 @@
           "tokens": [
             14
           ],
-          "reason": "locative or adversarial complement in the final battle phrase has no separate rendering"
+          "reason": "written בה, read בָּם (\"against them\"); the BSB gives it no English"
         }
       ],
       "unmappedTarget": [
@@ -5554,7 +5581,8 @@
               "text": "it",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הוא; read הִיא; BSB's \"it\" renders both."
         },
         {
           "sourceTokens": [

@@ -18,10 +18,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "This",
-              "occurrence": 0
-            },
-            {
               "text": "the word",
               "occurrence": 0
             }
@@ -180,6 +176,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "and Memphis",
+              "occurrence": 0
+            }
+          ],
+          "note": "נֹף is Memphis; the name links despite the different form."
         }
       ],
       "unmappedSource": [
@@ -191,12 +199,6 @@
         },
         {
           "tokens": [
-            14
-          ],
-          "reason": "BSB explicitly prints the Greek form Memphis for Hebrew Noph"
-        },
-        {
-          "tokens": [
             17
           ],
           "reason": "speech formula represented by the following quotation punctuation"
@@ -204,14 +206,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "and Memphis",
+          "text": "This is",
           "occurrence": 0,
-          "reason": "BSB explicitly prints the Greek form Memphis for the same city"
-        },
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "supplied introductory copula"
+          "reason": "supplied presentational frame"
         }
       ]
     },
@@ -434,10 +431,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "lie",
-              "occurrence": 0
-            },
-            {
               "text": "in ruins",
               "occurrence": 0
             }
@@ -477,7 +470,13 @@
           "reason": "object marker without separate English wording"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "lie",
+          "occurrence": 0,
+          "reason": "supplied verb standing for the copula"
+        }
+      ]
     },
     "44:3": {
       "sourceText": "מִפְּנֵ֣י רָעָתָ֗ם אֲשֶׁ֤ר עָשׂוּ֙ לְהַכְעִסֵ֔נִי לָלֶ֣כֶת לְקַטֵּ֔ר לַעֲבֹ֖ד לֵאלֹהִ֣ים אֲחֵרִ֑ים אֲשֶׁר֙ לֹ֣א יְדָע֔וּם הֵ֖מָּה אַתֶּ֥ם וַאֲבֹתֵיכֶֽם׃",
@@ -588,7 +587,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "ever knew",
+              "text": "knew",
               "occurrence": 0
             }
           ]
@@ -667,6 +666,11 @@
           "text": "nor",
           "occurrence": 0,
           "reason": "English distributes the initial negative across the list"
+        },
+        {
+          "text": "ever",
+          "occurrence": 0,
+          "reason": "supplied English emphasis with the negative"
         }
       ]
     },
@@ -1090,10 +1094,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "the desolate",
+              "text": "the",
+              "occurrence": 2
+            },
+            {
+              "text": "ruin",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "חָרְבָּה is \"ruin\", as in 44:2."
         },
         {
           "sourceTokens": [
@@ -1101,7 +1110,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "ruin",
+              "text": "desolate",
               "occurrence": 0
             }
           ]
@@ -1263,7 +1272,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "are you",
+              "text": "you",
               "occurrence": 0
             }
           ]
@@ -1273,6 +1282,10 @@
             10
           ],
           "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            },
             {
               "text": "doing",
               "occurrence": 0
@@ -2217,7 +2230,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will set",
+              "text": "will set",
               "occurrence": 0
             }
           ]
@@ -2239,7 +2252,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "to bring disaster",
+              "text": "to",
+              "occurrence": 0
+            },
+            {
+              "text": "disaster",
               "occurrence": 0
             }
           ]
@@ -2276,15 +2293,20 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "attention marker implicit in the threat"
-        },
         {
           "tokens": [
             10
@@ -2298,7 +2320,13 @@
           "reason": "object marker without separate English wording"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "bring",
+          "occurrence": 0,
+          "reason": "supplied verb"
+        }
+      ]
     },
     "44:12": {
       "sourceText": "וְלָקַחְתִּ֞י אֶת־שְׁאֵרִ֣ית יְהוּדָ֗ה אֲשֶׁר־שָׂ֨מוּ פְנֵיהֶ֜ם לָב֣וֹא אֶֽרֶץ־מִצְרַיִם֮ לָג֣וּר שָׁם֒ וְתַ֨מּוּ כֹ֜ל בְּאֶ֧רֶץ מִצְרַ֣יִם יִפֹּ֗לוּ בַּחֶ֤רֶב בָּֽרָעָב֙ יִתַּ֔מּוּ מִקָּטֹן֙ וְעַד־גָּד֔וֹל בַּחֶ֥רֶב וּבָרָעָ֖ב יָמֻ֑תוּ וְהָיוּ֙ לְאָלָ֣ה לְשַׁמָּ֔ה וְלִקְלָלָ֖ה וּלְחֶרְפָּֽה׃",
@@ -2354,7 +2382,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to go",
+              "text": "to go to",
               "occurrence": 0
             }
           ]
@@ -2365,7 +2393,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the land",
+              "text": "the land",
               "occurrence": 0
             }
           ]
@@ -2420,7 +2448,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "or be consumed",
+              "text": "be consumed",
               "occurrence": 0
             }
           ]
@@ -2627,6 +2655,11 @@
           "text": "and",
           "occurrence": 1,
           "reason": "English coordinates cursing and horror"
+        },
+        {
+          "text": "or",
+          "occurrence": 0,
+          "reason": "supplied connective; יִתַּמּוּ has no ו"
         }
       ]
     },
@@ -2636,14 +2669,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
               "text": "I will punish",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The English verb absorbs the adjacent עַל."
         },
         {
           "sourceTokens": [
@@ -2691,14 +2726,16 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
               "text": "I punished",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The English verb absorbs the adjacent עַל."
         },
         {
           "sourceTokens": [
@@ -2728,7 +2765,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and famine",
+              "text": "famine",
               "occurrence": 0
             }
           ]
@@ -2745,16 +2782,14 @@
           ]
         }
       ],
-      "unmappedSource": [
+      "unmappedSource": [],
+      "unmappedTarget": [
         {
-          "tokens": [
-            1,
-            7
-          ],
-          "reason": "punishment expressed with direct English objects"
+          "text": "and",
+          "occurrence": 0,
+          "reason": "supplied list connective; בָּרָעָב has no ו"
         }
-      ],
-      "unmappedTarget": []
+      ]
     },
     "44:14": {
       "sourceText": "וְלֹ֨א יִהְיֶ֜ה פָּלִ֤יט וְשָׂרִיד֙ לִשְׁאֵרִ֣ית יְהוּדָ֔ה הַבָּאִ֥ים לָגֽוּר־שָׁ֖ם בְּאֶ֣רֶץ מִצְרָ֑יִם וְלָשׁ֣וּב׀ אֶ֣רֶץ יְהוּדָ֗ה אֲשֶׁר־הֵ֜מָּה מְנַשְּׂאִ֤ים אֶת־נַפְשָׁם֙ לָשׁוּב֙ לָשֶׁ֣בֶת שָׁ֔ם כִּ֥י לֹֽא־יָשׁ֖וּבוּ כִּ֥י אִם־פְּלֵטִֽים׃",
@@ -2766,7 +2801,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "so that none of",
+              "text": "so that none",
               "occurrence": 0
             }
           ]
@@ -2810,7 +2845,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the remnant",
+              "text": "of the remnant",
               "occurrence": 0
             }
           ]
@@ -2854,7 +2889,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to return",
+              "text": "to return to",
               "occurrence": 0
             }
           ]
@@ -2865,7 +2900,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the land",
+              "text": "the land",
               "occurrence": 0
             }
           ]
@@ -2920,7 +2955,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and live",
+              "text": "live",
               "occurrence": 0
             }
           ]
@@ -3036,6 +3071,11 @@
           "text": "a few",
           "occurrence": 0,
           "reason": "BSB supplies a quantity for the exceptional fugitives"
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "supplied connective; לָשֶׁבֶת has no ו"
         }
       ]
     },
@@ -3049,7 +3089,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Jeremiah",
+              "text": "Jeremiah",
               "occurrence": 0
             }
           ]
@@ -3266,7 +3306,7 @@
               "occurrence": 0
             },
             {
-              "text": "said",
+              "text": "said to",
               "occurrence": 0
             }
           ]
@@ -3370,7 +3410,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "we will not",
+              "text": "we",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3380,6 +3424,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 0
+            },
             {
               "text": "listen",
               "occurrence": 0
@@ -3853,6 +3901,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 1
+            },
+            {
               "text": "by sword",
               "occurrence": 0
             }
@@ -3875,7 +3927,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and have been perishing",
+              "text": "have been perishing",
               "occurrence": 0
             }
           ]
@@ -4181,7 +4233,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "both men",
+              "text": "men",
               "occurrence": 0
             }
           ]
@@ -4254,7 +4306,13 @@
           "reason": "response and speech formula implicit before the next quotation"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "both",
+          "occurrence": 0,
+          "reason": "supplied correlative"
+        }
+      ]
     },
     "44:21": {
       "sourceText": "הֲל֣וֹא אֶת־הַקִּטֵּ֗ר אֲשֶׁ֨ר קִטַּרְתֶּ֜ם בְּעָרֵ֤י יְהוּדָה֙ וּבְחֻצ֣וֹת יְרוּשָׁלִַ֔ם אַתֶּ֧ם וַאֲבֽוֹתֵיכֶ֛ם מַלְכֵיכֶ֥ם וְשָׂרֵיכֶ֖ם וְעַ֣ם הָאָ֑רֶץ אֹתָם֙ זָכַ֣ר יְהוָ֔ה וַֽתַּעֲלֶ֖ה עַל־לִבּֽוֹ׃",
@@ -4777,7 +4835,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and did not",
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -4787,6 +4849,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "did",
+              "occurrence": 0
+            },
             {
               "text": "obey",
               "occurrence": 0
@@ -4833,17 +4899,6 @@
           "targetPhrases": [
             {
               "text": "and His testimonies",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "or",
               "occurrence": 0
             }
           ]
@@ -4909,6 +4964,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "or",
+              "occurrence": 0
+            },
+            {
               "text": "in",
               "occurrence": 0
             },
@@ -4958,6 +5017,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            13
+          ],
+          "reason": "repeated negative stated once by \"not\" (rule 42)"
+        },
         {
           "tokens": [
             1
@@ -5283,6 +5348,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 1
+            },
+            {
               "text": "with your hands",
               "occurrence": 0
             }
@@ -5294,7 +5363,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and fulfilled",
+              "text": "fulfilled",
               "occurrence": 0
             }
           ]
@@ -5749,6 +5818,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "As surely as",
+              "occurrence": 0
+            },
+            {
               "text": "lives",
               "occurrence": 0
             }
@@ -5760,7 +5833,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "As surely as the Lord",
+              "text": "the Lord",
               "occurrence": 0
             }
           ]
@@ -6097,6 +6170,10 @@
             {
               "text": "will return",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 0
             }
           ]
         },
@@ -6128,7 +6205,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Judah",
+              "text": "Judah",
               "occurrence": 0
             }
           ]
@@ -6580,7 +6657,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Behold",
+              "text": "Behold, I",
               "occurrence": 0
             }
           ]
@@ -6591,7 +6668,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will deliver",
+              "text": "will deliver",
               "occurrence": 0
             }
           ]

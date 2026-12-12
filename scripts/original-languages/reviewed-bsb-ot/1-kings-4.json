@@ -826,7 +826,8 @@
               "text": "Each one",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אחד; read הָאֶחָד; both mean \"one\"."
         }
       ],
       "unmappedSource": [
@@ -1231,7 +1232,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and in all",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "all",
               "occurrence": 0
             }
           ]
@@ -1367,7 +1372,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and on past",
+              "text": "on past",
               "occurrence": 0
             }
           ]
@@ -1391,6 +1396,16 @@
           "text": "in",
           "occurrence": 1,
           "reason": "English supplies the preposition before the bare district name."
+        },
+        {
+          "text": "in",
+          "occurrence": 2,
+          "reason": "English supplies the preposition before the bare district name."
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "Supplied connective; עַד has no conjunction."
         }
       ]
     },
@@ -1663,20 +1678,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "Mahanaim",
+              "text": "in Mahanaim",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ending ־ָה of מַחֲנָיְמָה is rendered \"in\"."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "in",
-          "occurrence": 0,
-          "reason": "English supplies the preposition for the directional form of the district name."
-        }
-      ]
+      "unmappedTarget": []
     },
     "4:15": {
       "sourceText": "אֲחִימַ֖עַץ בְּנַפְתָּלִ֑י גַּם־ה֗וּא לָקַ֛ח אֶת־בָּשְׂמַ֥ת בַּת־שְׁלֹמֹ֖ה לְאִשָּֽׁה׃",
@@ -2823,7 +2833,8 @@
               "text": "Solomon",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names Solomon for the pronoun הוּא."
         },
         {
           "sourceTokens": [
@@ -2937,7 +2948,8 @@
         },
         {
           "sourceTokens": [
-            17
+            17,
+            18
           ],
           "targetPhrases": [
             {
@@ -2981,12 +2993,6 @@
             12
           ],
           "reason": "English does not repeat the Euphrates definition of the region."
-        },
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "English compresses “around him” in the already expressed on all sides."
         }
       ],
       "unmappedTarget": []
@@ -3373,14 +3379,16 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12
           ],
           "targetPhrases": [
             {
               "text": "his",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders \"King Solomon\" as \"his\"."
         },
         {
           "sourceTokens": [
@@ -3470,12 +3478,6 @@
             3
           ],
           "reason": "The direct-object marker has no separate English word."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "BSB refers back to the named king rather than restating Solomon."
         }
       ],
       "unmappedTarget": []
@@ -3501,7 +3503,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "also brought",
+              "text": "brought",
               "occurrence": 0
             }
           ]
@@ -3533,6 +3535,10 @@
             0
           ],
           "targetPhrases": [
+            {
+              "text": "also",
+              "occurrence": 0
+            },
             {
               "text": "of barley",
               "occurrence": 0

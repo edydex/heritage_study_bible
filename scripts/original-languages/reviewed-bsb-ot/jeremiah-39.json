@@ -230,10 +230,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "eleventh",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB turns “in the eleventh year” into “of … eleventh year”, so “of” renders the ב."
         },
         {
           "sourceTokens": [
@@ -252,7 +257,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Zedekiah’s",
+              "text": "Zedekiah’s",
               "occurrence": 0
             }
           ]
@@ -683,6 +688,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "garden",
               "occurrence": 0
             }
@@ -694,7 +703,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the king’s",
+              "text": "the king’s",
               "occurrence": 0
             }
           ]
@@ -1039,6 +1048,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "where",
+              "occurrence": 0
+            },
+            {
               "text": "he pronounced",
               "occurrence": 0
             }
@@ -1053,13 +1066,7 @@
           "reason": "unrendered direct-object marker"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "where",
-          "occurrence": 0,
-          "reason": "supplied relative location"
-        }
-      ]
+      "unmappedTarget": []
     },
     "39:6": {
       "sourceText": "וַיִּשְׁחַט֩ מֶ֨לֶךְ בָּבֶ֜ל אֶת־בְּנֵ֧י צִדְקִיָּ֛הוּ בְּרִבְלָ֖ה לְעֵינָ֑יו וְאֵת֙ כָּל־חֹרֵ֣י יְהוּדָ֔ה שָׁחַ֖ט מֶ֥לֶךְ בָּבֶֽל׃",
@@ -1192,7 +1199,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "also killed",
+              "text": "killed",
               "occurrence": 0
             }
           ]
@@ -1224,6 +1231,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "also",
+          "occurrence": 0,
+          "reason": "BSB adds “also”; there is no גַּם."
+        },
         {
           "text": "There",
           "occurrence": 0,
@@ -1464,8 +1476,13 @@
             {
               "text": "to",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the “to” of “set fire to” again before the second object."
         },
         {
           "sourceTokens": [
@@ -1487,13 +1504,7 @@
           "reason": "unrendered direct-object marker"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "to",
-          "occurrence": 1,
-          "reason": "English repeats the preposition with the second object"
-        }
-      ]
+      "unmappedTarget": []
     },
     "39:9": {
       "sourceText": "וְאֵת֩ יֶ֨תֶר הָעָ֜ם הַנִּשְׁאָרִ֣ים בָּעִ֗יר וְאֶת־הַנֹּֽפְלִים֙ אֲשֶׁ֣ר נָפְל֣וּ עָלָ֔יו וְאֵ֛ת יֶ֥תֶר הָעָ֖ם הַנִּשְׁאָרִ֑ים הֶגְלָ֛ה נְבֽוּזַר־אֲדָ֥ן רַב־טַבָּחִ֖ים בָּבֶֽל׃",
@@ -1649,7 +1660,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "carried away",
+              "text": "carried away to",
               "occurrence": 0
             }
           ]
@@ -1660,7 +1671,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Babylon",
+              "text": "Babylon",
               "occurrence": 0
             }
           ]
@@ -2115,11 +2126,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and",
-              "occurrence": 0
-            },
-            {
-              "text": "not",
+              "text": "and do not let",
               "occurrence": 0
             }
           ]
@@ -2129,14 +2136,6 @@
             5
           ],
           "targetPhrases": [
-            {
-              "text": "do",
-              "occurrence": 0
-            },
-            {
-              "text": "let",
-              "occurrence": 0
-            },
             {
               "text": "come",
               "occurrence": 0
@@ -2180,10 +2179,15 @@
       "unmappedSource": [
         {
           "tokens": [
-            9,
+            9
+          ],
+          "reason": "BSB gives the contrast with a semicolon."
+        },
+        {
+          "tokens": [
             10
           ],
-          "reason": "alternative force expressed by the juxtaposed command"
+          "reason": "Written אם has no vowels and is not read (rule 11)."
         },
         {
           "tokens": [
@@ -2438,6 +2442,7 @@
         },
         {
           "sourceTokens": [
+            15,
             16
           ],
           "targetPhrases": [
@@ -2555,12 +2560,6 @@
             2
           ],
           "reason": "unrendered direct-object marker"
-        },
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "direction implicit in home"
         }
       ],
       "unmappedTarget": [
@@ -2667,14 +2666,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Jeremiah",
-              "occurrence": 0
-            },
-            {
               "text": "him",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names Jeremiah in the while-clause and renders this name as “him”."
         },
         {
           "sourceTokens": [
@@ -2700,7 +2696,13 @@
           "reason": "direct speech signaled by the colon"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Jeremiah",
+          "occurrence": 0,
+          "reason": "BSB names the subject given by the suffix of בִּהְיֹתוֹ (rule 36)."
+        }
+      ]
     },
     "39:16": {
       "sourceText": "הָל֣וֹךְ וְאָמַרְתָּ֡ לְעֶבֶד־מֶ֨לֶךְ הַכּוּשִׁ֜י לֵאמֹ֗ר כֹּֽה־אָמַ֞ר יְהוָ֤ה צְבָאוֹת֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל הִנְנִי֩ מבי אֶת־דְּבָרַ֜י אֶל־הָעִ֥יר הַזֹּ֛את לְרָעָ֖ה וְלֹ֣א לְטוֹבָ֑ה וְהָי֥וּ לְפָנֶ֖יךָ בַּיּ֥וֹם הַהֽוּא׃",
@@ -2952,7 +2954,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I am about to",
+              "text": "I",
               "occurrence": 0
             }
           ]
@@ -2963,10 +2965,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "fulfill",
+              "text": "am about to fulfill",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מבי; read מֵבִיא “bringing”, which BSB renders “am about to fulfill”."
         }
       ],
       "unmappedSource": [
@@ -3183,6 +3186,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "you",
+              "occurrence": 3
+            },
+            {
               "text": "with",
               "occurrence": 0
             }
@@ -3271,6 +3278,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "so that",
+              "occurrence": 0
+            },
+            {
               "text": "by the sword",
               "occurrence": 0
             }
@@ -3308,20 +3319,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "you will escape",
+              "text": "will escape",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "so that",
-          "occurrence": 0,
-          "reason": "supplied result clause connector"
-        }
-      ]
+      "unmappedTarget": []
     }
   }
 }

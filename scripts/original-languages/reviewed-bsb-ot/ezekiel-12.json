@@ -558,6 +558,7 @@
         },
         {
           "sourceTokens": [
+            13,
             14
           ],
           "targetPhrases": [
@@ -565,7 +566,8 @@
               "text": "another",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "מָקוֹם אַחֵר \"another place\" is \"another\" (rule 20)."
         }
       ],
       "unmappedSource": [
@@ -574,12 +576,6 @@
             9
           ],
           "reason": "first watching phrase stated once after the second departure"
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "place implicit in the English another"
         }
       ],
       "unmappedTarget": [
@@ -838,7 +834,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and take them out",
+              "text": "take",
+              "occurrence": 0
+            },
+            {
+              "text": "out",
               "occurrence": 0
             }
           ]
@@ -970,10 +970,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "so that",
+              "occurrence": 0
+            },
+            {
               "text": "cannot",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "וְלֹא \"and not\" is rendered \"so that … cannot\"; \"cannot\" is one English word."
         },
         {
           "sourceTokens": [
@@ -1001,6 +1006,16 @@
       ],
       "unmappedTarget": [
         {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "connective with no ו behind it (rule 14)"
+        },
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "supplied object (rule 27)"
+        },
+        {
           "text": "And",
           "occurrence": 0,
           "reason": "supplied transition before watching"
@@ -1014,11 +1029,6 @@
           "text": "your",
           "occurrence": 1,
           "reason": "supplied possessor of shoulder"
-        },
-        {
-          "text": "so that",
-          "occurrence": 0,
-          "reason": "English supplies the result clause introduction"
         }
       ]
     },
@@ -1190,21 +1200,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "So",
+              "occurrence": 0
+            },
+            {
               "text": "I did",
               "occurrence": 0
             }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
           ],
-          "targetPhrases": [
-            {
-              "text": "So",
-              "occurrence": 0
-            }
-          ]
+          "note": "The ו of וָאַעַשׂ is rendered \"So\" (rule 15)."
         },
         {
           "sourceTokens": [
@@ -1230,6 +1234,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "כֵּן \"so\" has no English of its own; \"as I was commanded\" gives the comparison."
+        },
         {
           "tokens": [
             6
@@ -2004,14 +2014,16 @@
         },
         {
           "sourceTokens": [
-            17
+            17,
+            18
           ],
           "targetPhrases": [
             {
               "text": "see",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "לַעַיִן \"with the eye\" is absorbed in \"see\" (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -2026,12 +2038,6 @@
             15
           ],
           "reason": "subordinate connector conveyed with so"
-        },
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "eye expression implicit in seeing"
         },
         {
           "tokens": [
@@ -2277,7 +2283,8 @@
               "text": "the attendants",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written עזרה; read עֶזְרוֹ \"his help\", which BSB renders \"the attendants\"."
         },
         {
           "sourceTokens": [
@@ -2563,7 +2570,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and famine",
+              "text": "famine",
               "occurrence": 0
             }
           ]
@@ -2728,6 +2735,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "connective with no ו behind it (rule 14)"
+        },
         {
           "text": "am",
           "occurrence": 0,
@@ -2919,14 +2931,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
               "text": "Then tell",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"tell\" absorbs the adjacent אֶל \"to\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -3011,8 +3025,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "and in",
-              "occurrence": 0
+              "text": "in",
+              "occurrence": 1
             }
           ]
         },
@@ -3208,15 +3222,13 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "English makes the recipient a direct object of telling"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "connective with no ו behind it (rule 14)"
+        },
         {
           "text": "that",
           "occurrence": 0,
@@ -4161,10 +4173,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "O",
+              "occurrence": 0
+            },
+            {
               "text": "house",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The vocative \"O\" goes with the vocative phrase (README rule 8)."
         },
         {
           "sourceTokens": [
@@ -4269,13 +4286,7 @@
           "reason": "time extension implicit in without delay"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:26": {
       "sourceText": "וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃",

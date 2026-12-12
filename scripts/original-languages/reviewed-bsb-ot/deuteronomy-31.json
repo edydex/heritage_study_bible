@@ -1233,10 +1233,6 @@
             {
               "text": "called",
               "occurrence": 0
-            },
-            {
-              "text": "for",
-              "occurrence": 0
             }
           ]
         },
@@ -1246,7 +1242,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Joshua",
+              "text": "for Joshua",
               "occurrence": 0
             }
           ]
@@ -1268,7 +1264,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "all",
+              "text": "of all",
               "occurrence": 0
             }
           ]
@@ -1278,10 +1274,6 @@
             7
           ],
           "targetPhrases": [
-            {
-              "text": "of",
-              "occurrence": 0
-            },
             {
               "text": "Israel",
               "occurrence": 0
@@ -1294,7 +1286,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "shall give it",
+              "text": "shall give it to",
               "occurrence": 0
             },
             {
@@ -1309,8 +1301,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "to them",
-              "occurrence": 0
+              "text": "them",
+              "occurrence": 1
             }
           ]
         }
@@ -2629,6 +2621,10 @@
             {
               "text": "the time",
               "occurrence": 0
+            },
+            {
+              "text": "your",
+              "occurrence": 0
             }
           ]
         },
@@ -2638,7 +2634,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "of your death",
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "death",
               "occurrence": 0
             }
           ]
@@ -3102,7 +3102,9 @@
         },
         {
           "sourceTokens": [
-            18
+            18,
+            19,
+            20
           ],
           "targetPhrases": [
             {
@@ -3200,13 +3202,6 @@
             25
           ],
           "reason": "BSB leaves both relative markers implicit."
-        },
-        {
-          "tokens": [
-            19,
-            20
-          ],
-          "reason": "BSB uses “entering” with the land understood as its direct object."
         },
         {
           "tokens": [
@@ -3817,7 +3812,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and teach it",
+              "text": "and teach it to",
               "occurrence": 0
             }
           ]
@@ -3829,7 +3824,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the Israelites",
+              "text": "the Israelites",
               "occurrence": 0
             }
           ]
@@ -3961,7 +3956,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with milk",
+              "text": "milk",
               "occurrence": 0
             }
           ]
@@ -4130,7 +4125,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "flowing",
+              "text": "flowing with",
               "occurrence": 0
             }
           ]
@@ -4516,7 +4511,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and taught it",
+              "text": "and taught it to",
               "occurrence": 0
             }
           ]
@@ -4554,7 +4549,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the Israelites",
+              "text": "the Israelites",
               "occurrence": 0
             }
           ]
@@ -5318,7 +5313,8 @@
         },
         {
           "sourceTokens": [
-            17
+            17,
+            18
           ],
           "targetPhrases": [
             {
@@ -5405,11 +5401,7 @@
               "occurrence": 0
             },
             {
-              "text": "will",
-              "occurrence": 0
-            },
-            {
-              "text": "you rebel",
+              "text": "rebel",
               "occurrence": 0
             }
           ]
@@ -5422,6 +5414,10 @@
             {
               "text": "you are",
               "occurrence": 1
+            },
+            {
+              "text": "you",
+              "occurrence": 2
             }
           ]
         },
@@ -5460,15 +5456,14 @@
             11
           ],
           "reason": "BSB leaves Moses' presence among the people implicit in the temporal clause."
-        },
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "BSB combines the intensifier with the preceding rhetorical marker."
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "will",
+          "occurrence": 0,
+          "reason": "BSB gives the restated participle a future tense the Hebrew lacks (README rule 7)."
+        },
         {
           "text": "are",
           "occurrence": 0,

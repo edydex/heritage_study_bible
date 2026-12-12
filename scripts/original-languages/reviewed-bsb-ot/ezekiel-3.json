@@ -432,19 +432,13 @@
             {
               "text": "fill",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
+            },
             {
               "text": "with",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"fill … with\" takes \"with\" (rule 41)."
         },
         {
           "sourceTokens": [
@@ -481,6 +475,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            8
+          ],
+          "reason": "The object marker has no English counterpart."
+        },
         {
           "tokens": [
             11
@@ -1026,12 +1026,23 @@
         },
         {
           "sourceTokens": [
-            2,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "unwilling",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"unwilling\" fuses the negative, so it goes on לֹא (rule 62)."
+        },
+        {
+          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
-              "text": "will be unwilling",
+              "text": "will be",
               "occurrence": 0
             }
           ]
@@ -1071,12 +1082,27 @@
         },
         {
           "sourceTokens": [
-            7,
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "they",
+              "occurrence": 0
+            },
+            {
+              "text": "unwilling",
+              "occurrence": 1
+            }
+          ],
+          "note": "אֵינָם \"they are not\": its suffix gives \"they\", and \"unwilling\" fuses the negative (rule 62)."
+        },
+        {
+          "sourceTokens": [
             8
           ],
           "targetPhrases": [
             {
-              "text": "they are unwilling",
+              "text": "are",
               "occurrence": 0
             }
           ]
@@ -1170,23 +1196,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             19
           ],
-          "reason": "final pronoun implicit in the recast predicate"
+          "targetPhrases": [
+            {
+              "text": "is",
+              "occurrence": 0
+            }
+          ],
+          "note": "הֵמָּה \"they\" in the verbless clause is rendered as the copula (rule 35)."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "supplied copula"
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "3:8": {
       "sourceText": "הִנֵּ֨ה נָתַ֧תִּי אֶת־פָּנֶ֛יךָ חֲזָקִ֖ים לְעֻמַּ֣ת פְּנֵיהֶ֑ם וְאֶֽת־מִצְחֲךָ֥ חָזָ֖ק לְעֻמַּ֥ת מִצְחָֽם׃",
@@ -1477,7 +1502,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "not",
+              "text": "Do not",
               "occurrence": 0
             }
           ]
@@ -1487,10 +1512,6 @@
             6
           ],
           "targetPhrases": [
-            {
-              "text": "Do",
-              "occurrence": 0
-            },
             {
               "text": "be afraid",
               "occurrence": 0
@@ -1619,8 +1640,13 @@
             {
               "text": "listen carefully to",
               "occurrence": 0
+            },
+            {
+              "text": "and",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of וּבְאָזְנֶיךָ joins the two clauses, which BSB gives in reverse order (rule 15)."
         }
       ],
       "unmappedSource": [
@@ -1644,11 +1670,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "and",
-          "occurrence": 0,
-          "reason": "supplied coordination before the second instruction"
-        },
         {
           "text": "them",
           "occurrence": 0,
@@ -1767,8 +1788,13 @@
             {
               "text": "they listen",
               "occurrence": 0
+            },
+            {
+              "text": "listen",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "The repeated \"listen\" after \"refuse to\" links back to יִשְׁמְעוּ (rule 32)."
         },
         {
           "sourceTokens": [
@@ -1833,7 +1859,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "refuse",
+              "text": "refuse to",
               "occurrence": 0
             }
           ]
@@ -1847,13 +1873,7 @@
           "reason": "the second Hebrew destination preposition is implicit in apposition"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "to listen",
-          "occurrence": 0,
-          "reason": "repeated verb supplied after refuse"
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:12": {
       "sourceText": "וַתִּשָּׂאֵ֣נִי ר֔וּחַ וָאֶשְׁמַ֣ע אַחֲרַ֔י ק֖וֹל רַ֣עַשׁ גָּד֑וֹל בָּר֥וּךְ כְּבוֹד־יְהוָ֖ה מִמְּקוֹמֽוֹ׃",
@@ -1979,20 +1999,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "Blessed",
+              "text": "Blessed be",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "be",
-          "occurrence": 0,
-          "reason": "supplied optative copula"
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:13": {
       "sourceText": "וְק֣וֹל׀ כַּנְפֵ֣י הַחַיּ֗וֹת מַשִּׁיקוֹת֙ אִשָּׁ֣ה אֶל־אֲחוֹתָ֔הּ וְק֥וֹל הָאוֹפַנִּ֖ים לְעֻמָּתָ֑ם וְק֖וֹל רַ֥עַשׁ גָּדֽוֹל׃",
@@ -2229,7 +2243,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and in the anger",
+              "text": "in the anger",
               "occurrence": 0
             }
           ]
@@ -2262,7 +2276,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "connective with no ו behind it (rule 14)"
+        }
+      ]
     },
     "3:15": {
       "sourceText": "וָאָב֨וֹא אֶל־הַגּוֹלָ֜ה תֵּ֣ל אָ֠בִיב הַיֹּשְׁבִ֤ים אֶֽל־נְהַר־כְּבָר֙ ואשר הֵ֖מָּה יוֹשְׁבִ֣ים שָׁ֑ם וָאֵשֵׁ֥ב שָׁ֛ם שִׁבְעַ֥ת יָמִ֖ים מַשְׁמִ֥ים בְּתוֹכָֽם׃",
@@ -2429,20 +2449,21 @@
           ],
           "targetPhrases": [
             {
-              "text": "where",
+              "text": "And",
+              "occurrence": 0
+            },
+            {
+              "text": "I sat",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ואשר \"and who\"; read וָאֵשֵׁב \"and I sat\", which BSB renders."
         },
         {
           "sourceTokens": [
             13
           ],
           "targetPhrases": [
-            {
-              "text": "I sat",
-              "occurrence": 0
-            },
             {
               "text": "and remained",
               "occurrence": 0
@@ -2459,23 +2480,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             12
           ],
-          "reason": "resumptive location implicit after where"
+          "targetPhrases": [
+            {
+              "text": "where",
+              "occurrence": 0
+            }
+          ],
+          "note": "שָׁם \"there\" is rendered as the relative \"where\"."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "And",
-          "occurrence": 0,
-          "reason": "supplied continuation in the reordered final clauses"
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "3:16": {
       "sourceText": "וַיְהִ֕י מִקְצֵ֖ה שִׁבְעַ֣ת יָמִ֑ים וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃",
@@ -4224,10 +4244,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "so that",
+              "occurrence": 0
+            },
+            {
               "text": "cannot",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "וְלֹא \"and not\" is rendered \"so that … cannot\"; \"cannot\" is one English word."
         },
         {
           "sourceTokens": [
@@ -4250,10 +4275,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "among",
+              "text": "among the people",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix of בְּתוֹכָם \"among them\" (rule 36)."
         }
       ],
       "unmappedSource": [
@@ -4264,18 +4290,7 @@
           "reason": "presentative implicit in the address"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "so that",
-          "occurrence": 0,
-          "reason": "BSB turns simple coordination into result"
-        },
-        {
-          "text": "the people",
-          "occurrence": 0,
-          "reason": "BSB identifies the group in the Hebrew location"
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:26": {
       "sourceText": "וּלְשֽׁוֹנְךָ֙ אַדְבִּ֣יק אֶל־חִכֶּ֔ךָ וְנֶֽאֱלַ֔מְתָּ וְלֹא־תִֽהְיֶ֥ה לָהֶ֖ם לְאִ֣ישׁ מוֹכִ֑יחַ כִּ֛י בֵּ֥ית מְרִ֖י הֵֽמָּה׃",
@@ -4386,15 +4401,15 @@
         },
         {
           "sourceTokens": [
-            5,
-            6
+            5
           ],
           "targetPhrases": [
             {
               "text": "and unable",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"unable\" fuses the negative, so it goes on וְלֹא (rule 62)."
         },
         {
           "sourceTokens": [
@@ -4420,6 +4435,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            6
+          ],
+          "reason": "תִהְיֶה \"you will be\" has no English of its own; its \"will be\" is stated once, with \"silent\"."
+        },
         {
           "tokens": [
             8

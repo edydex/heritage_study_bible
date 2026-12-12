@@ -40,7 +40,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "than I am",
+              "text": "than I",
               "occurrence": 0
             }
           ]
@@ -153,7 +153,13 @@
           "reason": "“in days” supplies the measure of age that “younger” already expresses"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "am",
+          "occurrence": 0,
+          "reason": "English supplies the copula of the comparison."
+        }
+      ]
     },
     "30:2": {
       "sourceText": "גַּם־כֹּ֣חַ יְ֭דֵיהֶם לָ֣מָּה לִּ֑י עָ֝לֵ֗ימוֹ אָ֣בַד כָּֽלַח׃",
@@ -955,7 +961,8 @@
               "text": "my bow",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written יתרו (his cord); read יִתְרִי (my cord), which BSB renders as my bow."
         },
         {
           "sourceTokens": [
@@ -1760,7 +1767,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "when I stand up",
+              "text": "I stand up",
               "occurrence": 0
             }
           ]
@@ -1850,6 +1857,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "when",
+          "occurrence": 0,
+          "reason": "English makes the clause temporal; עָמַדְתִּי has no conjunction."
+        },
         {
           "text": "merely",
           "occurrence": 0,
@@ -1997,24 +2009,29 @@
           ],
           "targetPhrases": [
             {
-              "text": "and",
+              "text": "You toss me about",
               "occurrence": 0
             },
             {
-              "text": "You toss me about",
+              "text": "in",
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             5
           ],
-          "reason": "the written verb and the qere noun for resourcefulness do not transparently give “storm,” and the basis of that English reading needs review"
+          "targetPhrases": [
+            {
+              "text": "the storm",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written תשוה, read as תְּשֻׁוָּה (roar, storm), which BSB renders; the qere is תּוּשִׁיָּה, success (rule 38)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "before it",
@@ -2022,9 +2039,9 @@
           "reason": "English supplies the relative position of the person being driven by the wind"
         },
         {
-          "text": "in the storm",
+          "text": "and",
           "occurrence": 0,
-          "reason": "the BSB prints a storm where the installed written and read forms give no certain matching noun"
+          "reason": "English joins the clauses; תַּרְכִּיבֵנִי has no ו."
         }
       ]
     },
@@ -2049,7 +2066,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I know that",
+              "text": "I know",
               "occurrence": 0
             }
           ]
@@ -2126,7 +2143,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "that",
+          "occurrence": 0,
+          "reason": "English supplies the complementizer after know."
+        }
+      ]
     },
     "30:24": {
       "sourceText": "אַ֣ךְ לֹא־בְ֭עִי יִשְׁלַח־יָ֑ד אִם־בְּ֝פִיד֗וֹ לָהֶ֥ן שֽׁוּעַ׃",
@@ -2260,8 +2283,13 @@
             {
               "text": "not",
               "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the negative question again in the parallel line (rule 32)."
         },
         {
           "sourceTokens": [
@@ -2325,13 +2353,7 @@
           "reason": "the conditional oath particle conveys the rhetorical question implicitly"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "not",
-          "occurrence": 1,
-          "reason": "English repeats the negative question with the second verb"
-        }
-      ]
+      "unmappedTarget": []
     },
     "30:26": {
       "sourceText": "כִּ֤י ט֣וֹב קִ֭וִּיתִי וַיָּ֣בֹא רָ֑ע וַֽאֲיַחֲלָ֥ה לְ֝א֗וֹר וַיָּ֥בֹא אֹֽפֶל׃",
@@ -2734,7 +2756,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and peels",
+              "text": "peels",
               "occurrence": 0
             }
           ]
@@ -2763,7 +2785,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "English joins the verbs; מֵעָלָי has no ו."
+        }
+      ]
     },
     "30:31": {
       "sourceText": "וַיְהִ֣י לְ֭אֵבֶל כִּנֹּרִ֑י וְ֝עֻגָבִ֗י לְק֣וֹל בֹּכִֽים׃",

@@ -55,6 +55,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "when",
+              "occurrence": 0
+            },
+            {
               "text": "king",
               "occurrence": 0
             }
@@ -66,7 +70,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "when there was no",
+              "text": "there was no",
               "occurrence": 0
             }
           ]
@@ -558,7 +562,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and bring her back",
+              "text": "bring her back",
               "occurrence": 0
             }
           ],
@@ -645,6 +649,11 @@
           "text": "the girl",
           "occurrence": 0,
           "reason": "BSB names the subject implicit in the verb ending."
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "Supplied conjunction; להשיבו is an infinitive with no ו (rule 14)."
         }
       ]
     },
@@ -1748,20 +1757,13 @@
         },
         {
           "sourceTokens": [
-            3
+            4
           ],
           "targetPhrases": [
             {
               "text": "with",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
+            },
             {
               "text": "his concubine",
               "occurrence": 0
@@ -1848,6 +1850,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "הוּא repeats the subject already rendered “the man”."
+        },
         {
           "tokens": [
             12
@@ -2618,11 +2626,27 @@
         },
         {
           "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "they",
+              "occurrence": 1
+            }
+          ],
+          "note": "לָהֶם (for them) is rendered as the subject of “neared”."
+        },
+        {
+          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "as they neared",
+              "text": "as",
+              "occurrence": 0
+            },
+            {
+              "text": "neared",
               "occurrence": 0
             }
           ]
@@ -2675,12 +2699,6 @@
       "unmappedSource": [
         {
           "tokens": [
-            3
-          ],
-          "reason": "BSB leaves the affected person implicit in the sunset clause."
-        },
-        {
-          "tokens": [
             7
           ],
           "reason": "BSB recasts the city's relative clause as a location phrase."
@@ -2720,7 +2738,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and lodge",
+              "text": "lodge",
               "occurrence": 0
             }
           ]
@@ -2868,6 +2886,11 @@
           "text": "The Levite",
           "occurrence": 0,
           "reason": "BSB names the subject implicit in the entering verb."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "Supplied conjunction between the infinitives, which have no ו (rule 14)."
         },
         {
           "text": "his",
@@ -3090,7 +3113,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -3231,12 +3255,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "BSB renders raising one's eyes as “looked up.”"
-        },
         {
           "tokens": [
             3
@@ -3531,6 +3549,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -3539,12 +3568,6 @@
             1
           ],
           "reason": "BSB leaves the recipient of the answer implicit."
-        },
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "BSB treats the marked phrase as the destination of going."
         }
       ],
       "unmappedTarget": [
@@ -3559,9 +3582,9 @@
           "reason": "BSB supplies the copula before the origin expression."
         },
         {
-          "text": "and now",
+          "text": "now",
           "occurrence": 0,
-          "reason": "BSB supplies the transition into the following clause."
+          "reason": "BSB supplies the time word."
         },
         {
           "text": "his",
@@ -4460,7 +4483,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "do this wicked thing",
+              "text": "do",
+              "occurrence": 1
+            },
+            {
+              "text": "wicked thing",
               "occurrence": 0
             }
           ]
@@ -4602,7 +4629,13 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "this",
+          "occurrence": 0,
+          "reason": "Supplied demonstrative; אַל־תָּרֵעוּ is “do not do evil”."
+        }
+      ]
     },
     "19:24": {
       "sourceText": "הִנֵּה֩ בִתִּ֨י הַבְּתוּלָ֜ה וּפִֽילַגְשֵׁ֗הוּ אוֹצִֽיאָה־נָּ֤א אוֹתָם֙ וְעַנּ֣וּ אוֹתָ֔ם וַעֲשׂ֣וּ לָהֶ֔ם הַטּ֖וֹב בְּעֵינֵיכֶ֑ם וְלָאִ֤ישׁ הַזֶּה֙ לֹ֣א תַעֲשׂ֔וּ דְּבַ֖ר הַנְּבָלָ֥ה הַזֹּֽאת׃",
@@ -4695,6 +4728,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "But",
+              "occurrence": 0
+            },
+            {
               "text": "to",
               "occurrence": 0
             },
@@ -4721,7 +4758,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "But do not",
+              "text": "do not",
               "occurrence": 0
             }
           ]
@@ -4780,10 +4817,15 @@
               "occurrence": 0
             },
             {
+              "text": "the man’s",
+              "occurrence": 0
+            },
+            {
               "text": "concubine",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "“the man’s” renders the suffix of וּפִילַגְשֵׁהוּ (rule 36)."
         },
         {
           "sourceTokens": [
@@ -4837,13 +4879,7 @@
           "reason": "BSB gives both explicit objects instead of restating the pronoun."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "the man’s",
-          "occurrence": 0,
-          "reason": "BSB names the referent of the possessive suffix."
-        }
-      ]
+      "unmappedTarget": []
     },
     "19:25": {
       "sourceText": "וְלֹֽא־אָב֤וּ הָאֲנָשִׁים֙ לִשְׁמֹ֣עַֽ ל֔וֹ וַיַּחֲזֵ֤ק הָאִישׁ֙ בְּפִ֣ילַגְשׁ֔וֹ וַיֹּצֵ֥א אֲלֵיהֶ֖ם הַח֑וּץ וַיֵּדְע֣וּ א֠וֹתָהּ וַיִּֽתְעַלְּלוּ־בָ֤הּ כָּל־הַלַּ֙יְלָה֙ עַד־הַבֹּ֔קֶר וַֽיְשַׁלְּח֖וּהָ בעלות הַשָּֽׁחַר׃",
@@ -4866,7 +4902,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and sent her",
+              "text": "and sent",
               "occurrence": 0
             }
           ]
@@ -5083,7 +5119,13 @@
           "reason": "BSB states the endpoint in the following dawn expression."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "her",
+          "occurrence": 0,
+          "reason": "Supplied object; וַיֹּצֵא has no suffix (rule 27)."
+        }
+      ]
     },
     "19:26": {
       "sourceText": "וַתָּבֹ֥א הָאִשָּׁ֖ה לִפְנ֣וֹת הַבֹּ֑קֶר וַתִּפֹּ֞ל פֶּ֧תַח בֵּית־הָאִ֛ישׁ אֲשֶׁר־אֲדוֹנֶ֥יהָ שָּׁ֖ם עַד־הָאֽוֹר׃",
@@ -5106,7 +5148,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at the doorway",
+              "text": "the doorway",
               "occurrence": 0
             }
           ]
@@ -5163,6 +5205,10 @@
           "targetPhrases": [
             {
               "text": "collapsed",
+              "occurrence": 0
+            },
+            {
+              "text": "at",
               "occurrence": 0
             }
           ]
@@ -5349,6 +5395,10 @@
             {
               "text": "collapsed",
               "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 0
             }
           ]
         },
@@ -5358,7 +5408,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the doorway",
+              "text": "the doorway",
               "occurrence": 0
             }
           ]
@@ -5487,6 +5537,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "So",
+              "occurrence": 0
+            },
+            {
               "text": "put her",
               "occurrence": 0
             }
@@ -5583,11 +5637,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "So",
-          "occurrence": 0,
-          "reason": "BSB supplies the transition into the removal."
-        },
         {
           "text": "his",
           "occurrence": 0,
@@ -5957,7 +6006,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "came out of",
+              "text": "came out",
               "occurrence": 0
             }
           ]
@@ -5980,7 +6029,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the land",
+              "text": "of the land",
               "occurrence": 0
             }
           ]

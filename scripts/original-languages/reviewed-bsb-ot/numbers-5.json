@@ -1031,7 +1031,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "has no",
+              "text": "no",
               "occurrence": 0
             }
           ]
@@ -1044,8 +1044,13 @@
             {
               "text": "the man",
               "occurrence": 0
+            },
+            {
+              "text": "has",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "לָאִישׁ “to the man”; the possessive ל gives “has” (as Genesis 11:30)."
         },
         {
           "sourceTokens": [
@@ -1396,7 +1401,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but whatever",
+              "text": "whatever",
               "occurrence": 0
             }
           ]
@@ -1454,7 +1459,13 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "but",
+          "occurrence": 0,
+          "reason": "Supplied connective; the second clause has no ו (rules 14, 15)."
+        }
+      ]
     },
     "5:11": {
       "sourceText": "וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃",
@@ -1761,10 +1772,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "since",
+              "occurrence": 0
+            },
+            {
               "text": "witness",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of וְעֵד opens the circumstantial clause BSB renders “since” (rule 15)."
         },
         {
           "sourceTokens": [
@@ -1772,7 +1788,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "since there is no",
+              "text": "there is no",
               "occurrence": 0
             }
           ]
@@ -3129,7 +3145,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and become defiled",
+              "text": "become defiled",
               "occurrence": 0
             }
           ]
@@ -3227,6 +3243,11 @@
           "text": "authority",
           "occurrence": 0,
           "reason": "Supplied noun specifying the relation to the husband."
+        },
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "Supplied connective; טֻמְאָה (in uncleanness) has no ו (rule 14)."
         }
       ]
     },
@@ -3466,17 +3487,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "then",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -3623,10 +3633,11 @@
         },
         {
           "tokens": [
+            6,
             7,
             8
           ],
-          "reason": "The second speech introduction is implicit in the resumed quotation."
+          "reason": "The second speech introduction “and the priest shall say to the woman” is not rendered."
         },
         {
           "tokens": [
@@ -3635,7 +3646,13 @@
           "reason": "The repeated named subject is understood in “by making”."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "then",
+          "occurrence": 0,
+          "reason": "Supplied; it opens the curse, whose clause in the Hebrew begins with יִתֵּן and has no ו (rule 15)."
+        }
+      ]
     },
     "5:22": {
       "sourceText": "וּ֠בָאוּ הַמַּ֨יִם הַמְאָרְרִ֤ים הָאֵ֙לֶּה֙ בְּֽמֵעַ֔יִךְ לַצְבּ֥וֹת בֶּ֖טֶן וְלַנְפִּ֣ל יָרֵ֑ךְ וְאָמְרָ֥ה הָאִשָּׁ֖ה אָמֵ֥ן׀ אָמֵֽן׃",

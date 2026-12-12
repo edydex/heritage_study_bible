@@ -231,7 +231,8 @@
               "text": "the four",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ארבעת; read אַרְבַּע; both are \"four\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -348,8 +349,13 @@
             {
               "text": "and repay",
               "occurrence": 0
+            },
+            {
+              "text": "for",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"repay … for\" takes \"for\" (rule 41)."
         },
         {
           "sourceTokens": [
@@ -409,11 +415,6 @@
           "text": "is",
           "occurrence": 0,
           "reason": "supplied copula"
-        },
-        {
-          "text": "for",
-          "occurrence": 0,
-          "reason": "English preposition in the repay construction"
         }
       ]
     },
@@ -591,8 +592,17 @@
             {
               "text": "I will punish",
               "occurrence": 0
+            },
+            {
+              "text": "for",
+              "occurrence": 0
+            },
+            {
+              "text": "for",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "\"punish … for\" takes \"for\", stated again before \"the abominations\" (rules 32, 55)."
         },
         {
           "sourceTokens": [
@@ -600,7 +610,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and for the abominations",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "the abominations",
               "occurrence": 0
             }
           ]
@@ -615,11 +629,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "for",
-          "occurrence": 0,
-          "reason": "English preposition introducing the ground of punishment"
-        },
         {
           "text": "am",
           "occurrence": 0,
@@ -939,10 +948,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "inhabitants",
+              "text": "O inhabitants",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The vocative \"O\" goes with the vocative word (README rule 8)."
         },
         {
           "sourceTokens": [
@@ -980,11 +990,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
         {
           "text": "is",
           "occurrence": 0,
@@ -1120,8 +1125,13 @@
             {
               "text": "and repay",
               "occurrence": 0
+            },
+            {
+              "text": "for",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"repay … for\" takes \"for\" (rule 41)."
         },
         {
           "sourceTokens": [
@@ -1154,13 +1164,7 @@
           "reason": "unrendered direct-object marker"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "for",
-          "occurrence": 0,
-          "reason": "English preposition in the repay construction"
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:9": {
       "sourceText": "וְלֹא־תָח֥וֹס עֵינִ֖י וְלֹ֣א אֶחְמ֑וֹל כִּדְרָכַ֜יִךְ עָלַ֣יִךְ אֶתֵּ֗ן וְתוֹעֲבוֹתַ֙יִךְ֙ בְּתוֹכֵ֣ךְ תִּֽהְיֶ֔יןָ וִֽידַעְתֶּ֕ם כִּ֛י אֲנִ֥י יְהוָ֖ה מַכֶּֽה׃",
@@ -1194,7 +1198,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and for the abominations",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "the abominations",
               "occurrence": 0
             }
           ]
@@ -1303,8 +1311,13 @@
             {
               "text": "for your ways",
               "occurrence": 0
+            },
+            {
+              "text": "for",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "The \"for\" of כִּדְרָכַיִךְ is stated again before \"the abominations\" (rule 32)."
         },
         {
           "sourceTokens": [
@@ -1323,7 +1336,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but I will punish",
+              "text": "I will punish",
               "occurrence": 0
             }
           ]
@@ -1349,6 +1362,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "but",
+          "occurrence": 0,
+          "reason": "connective with no ו or כִּי behind it (rule 14)"
+        },
         {
           "text": "it is",
           "occurrence": 0,
@@ -1707,10 +1725,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "Let",
+              "occurrence": 0
+            },
+            {
               "text": "not",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"Let\" of the negative command goes with אַל (rule 51)."
         },
         {
           "sourceTokens": [
@@ -1825,11 +1848,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "Let",
-          "occurrence": 0,
-          "reason": "supplied English wording for the following Hebrew negative commands"
-        },
         {
           "text": "is",
           "occurrence": 0,
@@ -1976,7 +1994,6 @@
         },
         {
           "sourceTokens": [
-            2,
             5
           ],
           "targetPhrases": [
@@ -2065,7 +2082,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            2
+          ],
+          "reason": "אֶל \"to\" is absorbed in \"recover\", with other words between (rule 49)."
+        }
+      ],
       "unmappedTarget": []
     },
     "7:14": {
@@ -2591,7 +2615,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will turn to",
+              "text": "will turn",
               "occurrence": 0
             }
           ]
@@ -2602,10 +2626,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "water",
+              "text": "to water",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "A result phrase stays on the noun (rule 55)."
         }
       ],
       "unmappedSource": [],
@@ -2943,15 +2968,15 @@
         },
         {
           "sourceTokens": [
-            8,
-            9
+            8
           ],
           "targetPhrases": [
             {
               "text": "cannot",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"cannot\" fuses the negative, so it goes on לֹא (rule 62)."
         },
         {
           "sourceTokens": [
@@ -2985,21 +3010,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "or",
+              "occurrence": 0
+            },
+            {
               "text": "their stomachs",
               "occurrence": 0
             }
-          ]
-        },
-        {
-          "sourceTokens": [
-            18
           ],
-          "targetPhrases": [
-            {
-              "text": "or",
-              "occurrence": 0
-            }
-          ]
+          "note": "The ו of וּמֵעֵיהֶם is rendered \"or\" (rule 15)."
         },
         {
           "sourceTokens": [
@@ -3024,7 +3043,20 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            9
+          ],
+          "reason": "יוּכַל \"is able\" has no English beyond the \"can\" of \"cannot\" (rule 62)."
+        },
+        {
+          "tokens": [
+            18
+          ],
+          "reason": "The negative is stated once, in \"cannot\" before it (rule 42)."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "with wealth",
@@ -3295,20 +3327,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "will defile them",
+              "text": "who will defile them",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וחללה \"and she will defile it\"; read וְחִלְּלוּהוּ \"and they will defile it\", which BSB renders, with its ו as \"who\"."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "who",
-          "occurrence": 0,
-          "reason": "English subordinates the Hebrew consecutive clause"
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:22": {
       "sourceText": "וַהֲסִבּוֹתִ֤י פָנַי֙ מֵהֶ֔ם וְחִלְּל֖וּ אֶת־צְפוּנִ֑י וּבָאוּ־בָ֥הּ פָּרִיצִ֖ים וְחִלְּלֽוּהָ׃",
@@ -3478,10 +3505,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "is full",
+              "text": "is full of",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The \"of\" of \"full of\" goes with the verb (rule 41)."
         },
         {
           "sourceTokens": [
@@ -3489,7 +3517,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of crimes",
+              "text": "crimes",
               "occurrence": 0
             }
           ]
@@ -3522,10 +3550,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "is full",
+              "text": "is full of",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "The \"of\" of \"full of\" goes with the verb (rule 41)."
         },
         {
           "sourceTokens": [
@@ -3533,7 +3562,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of violence",
+              "text": "violence",
               "occurrence": 0
             }
           ]
@@ -3867,8 +3896,13 @@
             {
               "text": "will perish",
               "occurrence": 0
+            },
+            {
+              "text": "will",
+              "occurrence": 3
             }
-          ]
+          ],
+          "note": "The \"will\" of \"as will counsel\" restates תֹּאבַד (rule 32)."
         },
         {
           "sourceTokens": [
@@ -3931,13 +3965,7 @@
           "reason": "second occurrence of the coming predicate implicit in the English"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "will",
-          "occurrence": 3,
-          "reason": "repeated English auxiliary in the counsel clause"
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:27": {
       "sourceText": "הַמֶּ֣לֶךְ יִתְאַבָּ֗ל וְנָשִׂיא֙ יִלְבַּ֣שׁ שְׁמָמָ֔ה וִידֵ֥י עַם־הָאָ֖רֶץ תִּבָּהַ֑לְנָה מִדַּרְכָּ֞ם אֶעֱשֶׂ֤ה אוֹתָם֙ וּבְמִשְׁפְּטֵיהֶ֣ם אֶשְׁפְּטֵ֔ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה׃",
@@ -3982,10 +4010,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "will be clothed",
+              "text": "will be clothed with",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"clothe with\" takes \"with\" (rule 55)."
         },
         {
           "sourceTokens": [
@@ -3993,7 +4022,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with despair",
+              "text": "despair",
               "occurrence": 0
             }
           ]
@@ -4081,7 +4110,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and I will judge them",
+              "text": "I will judge them",
               "occurrence": 0
             }
           ]
@@ -4136,6 +4165,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 1
+            },
+            {
               "text": "by their",
               "occurrence": 0
             },
@@ -4143,7 +4176,8 @@
               "text": "standards",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of וּבְמִשְׁפְּטֵיהֶם is rendered \"and\" (rule 15)."
         }
       ],
       "unmappedSource": [],

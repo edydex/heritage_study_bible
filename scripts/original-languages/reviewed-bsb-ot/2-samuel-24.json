@@ -128,7 +128,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "take a census",
+              "text": "take a census of",
               "occurrence": 0
             }
           ]
@@ -139,8 +139,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Israel",
-              "occurrence": 0
+              "text": "Israel",
+              "occurrence": 1
             }
           ]
         },
@@ -1530,7 +1530,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "the total",
+              "text": "the",
+              "occurrence": 1
+            },
+            {
+              "text": "number",
               "occurrence": 0
             }
           ]
@@ -1541,10 +1545,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "number",
+              "text": "total",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "מִפְקַד, the muster, is rendered total."
         },
         {
           "sourceTokens": [
@@ -2168,7 +2173,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -2245,14 +2251,16 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12
           ],
           "targetPhrases": [
             {
               "text": "Choose",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The reflexive לְךָ, for yourself, is absorbed by Choose (rule 57)."
         },
         {
           "sourceTokens": [
@@ -2326,20 +2334,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "The preposition is implicit in the English verb \"tell\"."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "The reflexive dative adds \"for yourself\"; it has no separate English word."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "options",
@@ -2610,7 +2605,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Him who sent me",
+              "text": "Him who sent me",
               "occurrence": 0
             }
           ]
@@ -2656,7 +2651,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I should reply",
+              "text": "I should reply to",
               "occurrence": 0
             }
           ]
@@ -2899,17 +2894,21 @@
           ],
           "targetPhrases": [
             {
-              "text": "do not let me",
+              "text": "do not let",
               "occurrence": 0
             }
           ],
-          "note": "The full prohibition belongs to the negator (rules 25 and 51)."
+          "note": "The Let of a negative wish goes with the negator (rule 51)."
         },
         {
           "sourceTokens": [
             17
           ],
           "targetPhrases": [
+            {
+              "text": "me",
+              "occurrence": 0
+            },
             {
               "text": "fall",
               "occurrence": 1

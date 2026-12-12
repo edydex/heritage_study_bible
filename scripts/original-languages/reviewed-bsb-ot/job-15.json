@@ -77,39 +77,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "with empty",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "or fill",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "with the hot east wind",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -125,7 +92,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Does a wise man",
+              "text": "a wise man",
               "occurrence": 0
             }
           ]
@@ -136,7 +103,50 @@
           ],
           "targetPhrases": [
             {
-              "text": "answer",
+              "text": "Does",
+              "occurrence": 0
+            },
+            {
+              "text": "answer with",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"answer with\" takes the Hebrew direct object דַעַת (rules 31, 55)."
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "empty",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "or fill",
+              "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 1
+            }
+          ],
+          "note": "\"fill … with\" takes the bare noun קָדִים (rule 55)."
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "the hot east wind",
               "occurrence": 0
             }
           ]
@@ -200,12 +210,26 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "no",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "serve no purpose",
+              "text": "serve",
+              "occurrence": 0
+            },
+            {
+              "text": "purpose",
               "occurrence": 0
             }
           ]
@@ -577,10 +601,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "Were",
-              "occurrence": 0
-            },
-            {
               "text": "the first",
               "occurrence": 0
             }
@@ -592,7 +612,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you",
+              "text": "Were you",
               "occurrence": 0
             },
             {
@@ -665,10 +685,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "Do",
-              "occurrence": 0
-            },
-            {
               "text": "on the council",
               "occurrence": 0
             }
@@ -680,7 +696,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you listen in",
+              "text": "Do you listen in",
               "occurrence": 0
             }
           ]
@@ -695,34 +711,11 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "What",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
               "text": "do you know",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2,
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "we do not",
               "occurrence": 0
             }
           ]
@@ -735,17 +728,6 @@
             {
               "text": "do you understand",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "not",
-              "occurrence": 1
             }
           ]
         },
@@ -770,25 +752,69 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "What",
+              "occurrence": 0
+            },
+            {
+              "text": "What",
+              "occurrence": 1
+            }
+          ],
+          "note": "The BSB states מַה again for the second question (rule 32)."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "that",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ו of וְלֹא gives \"that\" (rule 15)."
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "we do",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "that",
+              "occurrence": 1
+            },
+            {
+              "text": "not",
+              "occurrence": 1
+            }
+          ],
+          "note": "The ו of וְלֹא gives \"that\" (rule 15)."
         }
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "that",
-          "occurrence": 0,
-          "reason": "English makes the link to the negative clause explicit."
-        },
-        {
-          "text": "What",
-          "occurrence": 1,
-          "reason": "English repeats the interrogative from the first comparison."
-        },
-        {
-          "text": "that",
-          "occurrence": 1,
-          "reason": "English introduces the second comparison with a relative particle."
-        },
         {
           "text": "clear",
           "occurrence": 0,
@@ -846,17 +872,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "are on our side",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -877,6 +892,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "on our side",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -885,6 +911,11 @@
           "text": "men",
           "occurrence": 0,
           "reason": "English names the participants already described by their age."
+        },
+        {
+          "text": "are",
+          "occurrence": 0,
+          "reason": "Supplied copula (rule 14)."
         }
       ]
     },
@@ -1314,12 +1345,26 @@
         },
         {
           "sourceTokens": [
-            2,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "no",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
-              "text": "puts no trust",
+              "text": "puts",
+              "occurrence": 0
+            },
+            {
+              "text": "trust",
               "occurrence": 0
             }
           ]
@@ -1330,19 +1375,34 @@
           ],
           "targetPhrases": [
             {
-              "text": "the heavens",
+              "text": "if even the heavens",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ו of וְשָׁמַיִם gives \"if even\" (rule 15)."
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            5,
             6
           ],
           "targetPhrases": [
             {
-              "text": "are not pure",
+              "text": "are",
+              "occurrence": 0
+            },
+            {
+              "text": "pure",
               "occurrence": 0
             }
           ]
@@ -1354,11 +1414,6 @@
           "text": "God",
           "occurrence": 0,
           "reason": "English gives the proper name of the subject implicit in the verb."
-        },
-        {
-          "text": "if even",
-          "occurrence": 0,
-          "reason": "English repeats and emphasizes the conditional frame for the heavens."
         }
       ]
     },
@@ -1584,12 +1639,30 @@
         },
         {
           "sourceTokens": [
-            3,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             4
           ],
           "targetPhrases": [
             {
-              "text": "and was not concealed",
+              "text": "was",
+              "occurrence": 1
+            },
+            {
+              "text": "concealed",
               "occurrence": 0
             }
           ]
@@ -1904,17 +1977,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "his return",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -1979,10 +2041,27 @@
             }
           ],
           "note": "Written וצפו; read וְצָפוּי."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "return",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "Supplied possessive; the infinitive שׁוּב has no suffix (rule 28)."
+        }
+      ]
     },
     "15:23": {
       "sourceText": "נֹ֘דֵ֤ד ה֣וּא לַלֶּ֣חֶם אַיֵּ֑ה יָדַ֓ע׀ כִּֽי־נָכ֖וֹן בְּיָד֣וֹ יֽוֹם־חֹֽשֶׁךְ׃",
@@ -2499,37 +2578,11 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "he will dwell in",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
             {
               "text": "ruined",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "in",
-              "occurrence": 1
-            },
-            {
-              "text": "houses",
               "occurrence": 0
             }
           ]
@@ -2542,6 +2595,33 @@
           "targetPhrases": [
             {
               "text": "abandoned",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "he will dwell in",
+              "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 1
+            }
+          ],
+          "note": "A locative \"in\" before the bare nouns goes with the verb; BSB states it again (rules 32, 55)."
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "houses",
               "occurrence": 0
             }
           ]
@@ -2602,12 +2682,22 @@
         },
         {
           "sourceTokens": [
-            0,
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "no",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
-              "text": "He will no",
+              "text": "He will",
               "occurrence": 0
             },
             {
@@ -2618,24 +2708,52 @@
         },
         {
           "sourceTokens": [
-            2,
-            3
+            2
           ],
           "targetPhrases": [
             {
-              "text": "will not endure",
+              "text": "not",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            5,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 1
+            },
+            {
+              "text": "endure",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "will not overspread",
+              "text": "will",
+              "occurrence": 2
+            },
+            {
+              "text": "overspread",
               "occurrence": 0
             }
           ]
@@ -2737,18 +2855,6 @@
         },
         {
           "sourceTokens": [
-            0,
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "He will not escape",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -2758,6 +2864,32 @@
             },
             {
               "text": "mouth",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "He will",
+              "occurrence": 0
+            },
+            {
+              "text": "escape",
               "occurrence": 0
             }
           ]
@@ -2833,22 +2965,6 @@
         },
         {
           "sourceTokens": [
-            0,
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "Let him not",
-              "occurrence": 0
-            },
-            {
-              "text": "with trust",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -2858,6 +2974,36 @@
             }
           ],
           "note": "Written בשו; read בַּשָּׁיו."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Let",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "him",
+              "occurrence": 0
+            },
+            {
+              "text": "with trust",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -2913,12 +3059,26 @@
         },
         {
           "sourceTokens": [
-            4,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "will not flourish",
+              "text": "will",
+              "occurrence": 1
+            },
+            {
+              "text": "flourish",
               "occurrence": 0
             }
           ]

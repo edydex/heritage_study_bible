@@ -516,7 +516,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -590,11 +590,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English marks the prayer's direct address"
-        },
         {
           "text": "was",
           "occurrence": 0,
@@ -697,7 +692,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -723,7 +719,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that this is what",
+              "text": "this is what",
               "occurrence": 0
             }
           ]
@@ -902,19 +898,19 @@
       "unmappedSource": [
         {
           "tokens": [
-            2
-          ],
-          "reason": "the direction before Hezekiah is implicit in transitive “tell”"
-        },
-        {
-          "tokens": [
             11,
             14
           ],
           "reason": "the direct-object markers before prayer and tears are unspoken"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "that",
+          "occurrence": 0,
+          "reason": "English introduces the indirect command"
+        }
+      ]
     },
     "38:6": {
       "sourceText": "וּמִכַּ֤ף מֶֽלֶךְ־אַשּׁוּר֙ אַצִּ֣ילְךָ֔ וְאֵ֖ת הָעִ֣יר הַזֹּ֑את וְגַנּוֹתִ֖י עַל־הָעִ֥יר הַזֹּֽאת׃",
@@ -955,7 +951,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -1035,14 +1032,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "the preposition “over” is implicit in “defend this city”"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "38:7": {
@@ -1780,10 +1770,6 @@
             {
               "text": "those who dwell",
               "occurrence": 0
-            },
-            {
-              "text": "in",
-              "occurrence": 1
             }
           ]
         },
@@ -1792,6 +1778,10 @@
             13
           ],
           "targetPhrases": [
+            {
+              "text": "in",
+              "occurrence": 1
+            },
             {
               "text": "world",
               "occurrence": 0
@@ -2240,7 +2230,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Lord",
+              "text": "O Lord",
               "occurrence": 0
             }
           ]
@@ -2281,11 +2271,6 @@
           "text": "or",
           "occurrence": 0,
           "reason": "English supplies the coordination between the birds"
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English supplies the vocative marker at the plea to the Lord"
         },
         {
           "text": "as I look",
@@ -2461,7 +2446,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "men live",
+              "text": "live",
               "occurrence": 0
             }
           ]
@@ -2516,7 +2501,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Lord",
+              "text": "O Lord",
               "occurrence": 0
             }
           ]
@@ -2555,9 +2540,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "O",
+          "text": "men",
           "occurrence": 0,
-          "reason": "English supplies the vocative marker"
+          "reason": "English names the subject given only by the verb ending"
         },
         {
           "text": "finds",
@@ -2876,7 +2861,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Those who descend to",
+              "text": "Those who descend",
               "occurrence": 0
             }
           ]
@@ -2887,7 +2872,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the Pit",
+              "text": "to the Pit",
               "occurrence": 0
             }
           ]

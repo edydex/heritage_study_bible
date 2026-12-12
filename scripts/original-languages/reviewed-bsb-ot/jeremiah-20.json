@@ -1210,7 +1210,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Babylon",
+              "text": "Babylon",
               "occurrence": 0
             }
           ]
@@ -1221,7 +1221,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "You will go",
+              "text": "You will go to",
               "occurrence": 0
             }
           ]
@@ -1488,20 +1488,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative before the LORD"
-        }
-      ]
+      "unmappedTarget": []
     },
     "20:8": {
       "sourceText": "כִּֽי־מִדֵּ֤י אֲדַבֵּר֙ אֶזְעָ֔ק חָמָ֥ס וָשֹׁ֖ד אֶקְרָ֑א כִּֽי־הָיָ֨ה דְבַר־יְהוָ֥ה לִ֛י לְחֶרְפָּ֥ה וּלְקֶ֖לֶס כָּל־הַיּֽוֹם׃",
@@ -1807,7 +1801,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and I cannot",
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "cannot",
               "occurrence": 0
             }
           ]
@@ -1817,6 +1815,10 @@
             16
           ],
           "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 3
+            },
             {
               "text": "prevail",
               "occurrence": 0
@@ -2499,17 +2501,6 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "LORD",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -2533,6 +2524,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "O LORD",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -2543,13 +2545,7 @@
           "reason": "direct-object marker before the cause"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative before the LORD"
-        }
-      ]
+      "unmappedTarget": []
     },
     "20:13": {
       "sourceText": "שִׁ֚ירוּ לַֽיהוָ֔ה הַֽלְל֖וּ אֶת־יְהוָ֑ה כִּ֥י הִצִּ֛יל אֶת־נֶ֥פֶשׁ אֶבְי֖וֹן מִיַּ֥ד מְרֵעִֽים׃",
@@ -3127,48 +3123,11 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "he did not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "kill me",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
               "text": "in the womb",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "so that",
-              "occurrence": 0
-            },
-            {
-              "text": "might have been",
               "occurrence": 0
             }
           ]
@@ -3227,16 +3186,51 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "he did",
+              "occurrence": 0
+            },
+            {
+              "text": "kill me",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            4,
             5
           ],
-          "reason": "Hebrew for me is implicit in the possessive my grave"
+          "targetPhrases": [
+            {
+              "text": "so that",
+              "occurrence": 0
+            },
+            {
+              "text": "might have been",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "20:18": {

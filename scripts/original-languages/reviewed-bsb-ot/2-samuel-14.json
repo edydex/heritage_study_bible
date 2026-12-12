@@ -282,7 +282,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "anoint yourself",
+              "text": "anoint yourself with",
               "occurrence": 0
             }
           ]
@@ -293,7 +293,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with oil",
+              "text": "oil",
               "occurrence": 0
             }
           ]
@@ -594,7 +594,8 @@
         {
           "sourceTokens": [
             6,
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -631,7 +632,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Help me",
+              "text": "Help",
               "occurrence": 0
             }
           ]
@@ -676,12 +677,6 @@
             0
           ],
           "reason": "BSB follows the Septuagint motion verb at 2sam-14-4, where the Hebrew gives the speech verb."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "BSB leaves the ground implicit in facedown."
         }
       ],
       "unmappedTarget": [
@@ -694,6 +689,11 @@
           "text": "went",
           "occurrence": 0,
           "reason": "BSB follows the Septuagint motion verb at 2sam-14-4."
+        },
+        {
+          "text": "me",
+          "occurrence": 0,
+          "reason": "BSB supplies the object of Help; הוֹשִׁעָה has no suffix."
         }
       ]
     },
@@ -1943,7 +1943,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of your son’s head",
+              "text": "of your son’s",
               "occurrence": 0
             }
           ]
@@ -2018,10 +2018,6 @@
               "occurrence": 0
             },
             {
-              "text": "may",
-              "occurrence": 1
-            },
-            {
               "text": "not",
               "occurrence": 0
             }
@@ -2032,6 +2028,10 @@
             12
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 1
+            },
             {
               "text": "be destroyed",
               "occurrence": 0
@@ -2079,6 +2079,11 @@
           "text": "to prevent",
           "occurrence": 0,
           "reason": "BSB supplies a purpose verb before the avenger."
+        },
+        {
+          "text": "head",
+          "occurrence": 0,
+          "reason": "BSB supplies the noun; the Hebrew has only the hair of your son."
         }
       ]
     },
@@ -2339,6 +2344,7 @@
         },
         {
           "sourceTokens": [
+            10,
             11
           ],
           "targetPhrases": [
@@ -2376,6 +2382,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "since",
+              "occurrence": 0
+            },
+            {
               "text": "not",
               "occurrence": 1
             }
@@ -2411,12 +2421,6 @@
       "unmappedSource": [
         {
           "tokens": [
-            10
-          ],
-          "reason": "BSB gives the words as this without an additional noun."
-        },
-        {
-          "tokens": [
             16
           ],
           "reason": "The direct-object marker has no separate English wording."
@@ -2427,11 +2431,6 @@
           "text": "does he not",
           "occurrence": 0,
           "reason": "BSB supplies a negative question frame."
-        },
-        {
-          "text": "since",
-          "occurrence": 0,
-          "reason": "BSB makes the relation explanatory before the following clause."
         },
         {
           "text": "son",
@@ -2632,10 +2631,6 @@
               "occurrence": 0
             },
             {
-              "text": "may",
-              "occurrence": 0
-            },
-            {
               "text": "not",
               "occurrence": 1
             }
@@ -2646,6 +2641,10 @@
             16
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 0
+            },
             {
               "text": "be cast out",
               "occurrence": 0
@@ -4053,6 +4052,7 @@
         },
         {
           "sourceTokens": [
+            9,
             10
           ],
           "targetPhrases": [
@@ -4186,12 +4186,6 @@
             17
           ],
           "reason": "The direct-object markers have no separate English wording."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "BSB gives the performed action through this without a separate noun."
         }
       ],
       "unmappedTarget": [
@@ -4404,7 +4398,8 @@
         {
           "sourceTokens": [
             2,
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
@@ -4625,12 +4620,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "BSB leaves the ground implicit in facedown."
-        },
         {
           "tokens": [
             7,
@@ -4862,10 +4851,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "must",
-              "occurrence": 0
-            },
-            {
               "text": "not",
               "occurrence": 0
             }
@@ -4877,7 +4862,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "he",
+              "text": "he must",
               "occurrence": 0
             },
             {
@@ -5627,7 +5612,8 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
@@ -5637,14 +5623,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "BSB expresses the count of years without a separate days."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "14:29": {
@@ -5813,7 +5792,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "a second",
+              "text": "a second time",
               "occurrence": 0
             }
           ]
@@ -5868,11 +5847,6 @@
           "text": "Joab",
           "occurrence": 2,
           "reason": "BSB supplies the name again as subject of come."
-        },
-        {
-          "text": "time",
-          "occurrence": 0,
-          "reason": "BSB supplies the counting unit in the ordinal phrase."
         },
         {
           "text": "still",
@@ -6754,7 +6728,8 @@
         {
           "sourceTokens": [
             14,
-            15
+            15,
+            16
           ],
           "targetPhrases": [
             {
@@ -6802,7 +6777,8 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
@@ -6870,21 +6846,9 @@
         },
         {
           "tokens": [
-            7
-          ],
-          "reason": "BSB uses a direct object with summoned without a separate preposition."
-        },
-        {
-          "tokens": [
             13
           ],
           "reason": "BSB expresses the person honoured in the following position phrase."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "BSB leaves the ground implicit in facedown."
         }
       ],
       "unmappedTarget": [

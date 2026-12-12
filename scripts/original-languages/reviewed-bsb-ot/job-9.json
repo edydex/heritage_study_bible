@@ -25,8 +25,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            2
+            0
           ],
           "targetPhrases": [
             {
@@ -40,7 +39,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            2
+          ],
+          "reason": "וַיֹּאמַר \"and said\" has no English of its own after \"answered\" (rule 49)."
+        }
+      ],
       "unmappedTarget": []
     },
     "9:2": {
@@ -76,17 +82,6 @@
           "targetPhrases": [
             {
               "text": "that",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "it is so",
               "occurrence": 0
             }
           ]
@@ -149,10 +144,27 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "so",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it is",
+          "occurrence": 0,
+          "reason": "Supplied subject and copula in a verbless clause (rules 14, 33)."
+        }
+      ]
     },
     "9:3": {
       "sourceText": "אִם־יַ֭חְפֹּץ לָרִ֣יב עִמּ֑וֹ לֹֽא־יַ֝עֲנֶ֗נּוּ אַחַ֥ת מִנִּי־אָֽלֶף׃",
@@ -187,17 +199,6 @@
           "targetPhrases": [
             {
               "text": "to contend",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "with God",
               "occurrence": 0
             }
           ]
@@ -260,6 +261,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "with",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -268,6 +280,11 @@
           "text": "time",
           "occurrence": 0,
           "reason": "English measure of one answer"
+        },
+        {
+          "text": "God",
+          "occurrence": 0,
+          "reason": "A name the BSB gives for the suffix of עִמּוֹ \"with him\" (rule 36)."
         }
       ]
     },
@@ -697,17 +714,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "He is the Maker",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -760,6 +766,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "the Maker",
+              "occurrence": 0
+            }
+          ],
+          "note": "The participle עֹשֶׂה rendered as a noun (rule 50)."
         }
       ],
       "unmappedSource": [],
@@ -768,6 +786,11 @@
           "text": "and",
           "occurrence": 0,
           "reason": "English coordination in the constellation list"
+        },
+        {
+          "text": "He is",
+          "occurrence": 0,
+          "reason": "Supplied subject and copula before the participle rendered as a noun (rules 33, 50)."
         }
       ]
     },
@@ -864,28 +887,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Were He",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "to pass",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -930,21 +931,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "I would",
-              "occurrence": 0
-            },
-            {
-              "text": "see Him",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -968,10 +954,53 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Were",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "He to pass",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "I would",
+              "occurrence": 0
+            },
+            {
+              "text": "see",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Him",
+          "occurrence": 0,
+          "reason": "Supplied object; אֶרְאֶה has no suffix (rule 27)."
+        }
+      ]
     },
     "9:12": {
       "sourceText": "הֵ֣ן יַ֭חְתֹּף מִ֣י יְשִׁיבֶ֑נּוּ מִֽי־יֹאמַ֥ר אֵ֝לָ֗יו מַֽה־תַּעֲשֶֽׂה׃",
@@ -1108,17 +1137,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "beneath Him",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -1175,6 +1193,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "beneath Him",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written תחתו; read תַּחְתָּיו; both mean \"beneath him\"."
         }
       ],
       "unmappedSource": [],
@@ -1184,17 +1214,6 @@
       "sourceText": "אַ֭ף כִּֽי־אָנֹכִ֣י אֶֽעֱנֶ֑נּוּ אֶבְחֲרָ֖ה דְבָרַ֣י עִמּוֹ׃",
       "targetText": "How then can I answer Him or choose my arguments against Him?",
       "groups": [
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "or choose",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             5
@@ -1254,10 +1273,27 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "choose",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "or",
+          "occurrence": 0,
+          "reason": "Supplied; אֶבְחֲרָה has no ו (rule 14)."
+        }
+      ]
     },
     "9:15": {
       "sourceText": "אֲשֶׁ֣ר אִם־צָ֭דַקְתִּי לֹ֣א אֶעֱנֶ֑ה לִ֝מְשֹׁפְטִ֗י אֶתְחַנָּֽן׃",
@@ -1339,7 +1375,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "I could only beg",
+              "text": "I could",
+              "occurrence": 1
+            },
+            {
+              "text": "beg",
               "occurrence": 0
             },
             {
@@ -1350,7 +1390,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "only",
+          "occurrence": 0,
+          "reason": "Supplied emphasis; the Hebrew has no אַךְ or רַק here."
+        }
+      ]
     },
     "9:16": {
       "sourceText": "אִם־קָרָ֥אתִי וַֽיַּעֲנֵ֑נִי לֹֽא־אַ֝אֲמִ֗ין כִּֽי־יַאֲזִ֥ין קוֹלִֽי׃",
@@ -1369,44 +1415,11 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "I summoned Him",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
             {
               "text": "and He answered me",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "He would listen",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "to my voice",
               "occurrence": 0
             }
           ]
@@ -1436,6 +1449,40 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "I summoned",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "He would listen to",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"listen to\" takes the Hebrew direct object קוֹלִי (rule 55)."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "my voice",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1446,7 +1493,13 @@
           "reason": "complementizer naturally implicit after believe in English"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Him",
+          "occurrence": 0,
+          "reason": "Supplied object; קָרָאתִי has no suffix (rule 27)."
+        }
+      ]
     },
     "9:17": {
       "sourceText": "אֲשֶׁר־בִּשְׂעָרָ֥ה יְשׁוּפֵ֑נִי וְהִרְבָּ֖ה פְצָעַ֣י חִנָּֽם׃",
@@ -1698,7 +1751,7 @@
           "tokens": [
             7
           ],
-          "reason": "job-9-19: BSB follows a third-person reading versus me"
+          "reason": "Variant place job-9-19: the Masoretic יוֹעִידֵנִי \"can summon me\" is not the reading BSB prints (rule 12)."
         }
       ],
       "unmappedTarget": [
@@ -1720,7 +1773,7 @@
         {
           "text": "can summon Him",
           "occurrence": 0,
-          "reason": "job-9-19: alternate person in the BSB printed reading"
+          "reason": "BSB follows the Septuagint here (job-9-19, rule 12)."
         }
       ]
     },
@@ -2563,17 +2616,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "I would still dread",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -2641,10 +2683,31 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "I would",
+              "occurrence": 0
+            },
+            {
+              "text": "dread",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "still",
+          "occurrence": 0,
+          "reason": "Supplied; the Hebrew has no עוֹד here."
+        }
+      ]
     },
     "9:29": {
       "sourceText": "אָנֹכִ֥י אֶרְשָׁ֑ע לָמָּה־זֶּ֝֗ה הֶ֣בֶל אִיגָֽע׃",
@@ -2786,17 +2849,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "with",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -2805,6 +2857,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "with",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written במו \"with\", which BSB follows; read בְמֵי \"with water of\" (rule 38)."
         }
       ],
       "unmappedSource": [],
@@ -3071,7 +3135,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "upon us",
+              "text": "upon",
               "occurrence": 0
             }
           ]
@@ -3082,10 +3146,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "both",
+              "text": "us both",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "שְׁנֵינוּ \"the two of us\"; its suffix gives \"us\" (rule 16)."
         }
       ],
       "unmappedSource": [],
@@ -3234,6 +3299,7 @@
         },
         {
           "sourceTokens": [
+            4,
             5
           ],
           "targetPhrases": [
@@ -3241,7 +3307,8 @@
               "text": "as it is",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "לֹא־כֵן \"not so\", recast as \"as it is\" (rule 20)."
         },
         {
           "sourceTokens": [
@@ -3249,25 +3316,23 @@
           ],
           "targetPhrases": [
             {
-              "text": "am on my own",
+              "text": "on my own",
               "occurrence": 0
             }
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "the Hebrew negative has no separately printed counterpart in this recasting"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "Then",
           "occurrence": 0,
           "reason": "contextual consequence from verse 34"
+        },
+        {
+          "text": "am",
+          "occurrence": 0,
+          "reason": "Supplied copula (rule 14)."
         }
       ]
     }

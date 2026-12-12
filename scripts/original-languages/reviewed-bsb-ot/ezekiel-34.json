@@ -173,7 +173,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that this is what",
+              "text": "this is what",
               "occurrence": 0
             }
           ]
@@ -217,7 +217,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Woe",
+              "text": "Woe to",
               "occurrence": 0
             }
           ]
@@ -228,8 +228,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the shepherds",
-              "occurrence": 0
+              "text": "the shepherds",
+              "occurrence": 1
             }
           ]
         },
@@ -323,6 +323,7 @@
         },
         {
           "sourceTokens": [
+            18,
             19
           ],
           "targetPhrases": [
@@ -330,7 +331,8 @@
               "text": "feed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "הָיוּ רֹעִים is a periphrastic \"were feeding\"; the adjacent הָיוּ is absorbed (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -339,12 +341,6 @@
             9
           ],
           "reason": "addressee restated in the Hebrew without a second rendering"
-        },
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "auxiliary implicit in the English verb"
         }
       ],
       "unmappedTarget": [
@@ -352,6 +348,11 @@
           "text": "only",
           "occurrence": 0,
           "reason": "supplied limiting emphasis"
+        },
+        {
+          "text": "that",
+          "occurrence": 0,
+          "reason": "BSB supplies a conjunction to introduce the message (rule 14)."
         }
       ]
     },
@@ -431,6 +432,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "you do",
+              "occurrence": 0
+            },
+            {
               "text": "feed",
               "occurrence": 0
             }
@@ -464,10 +469,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "but",
-              "occurrence": 0
-            },
-            {
               "text": "not",
               "occurrence": 0
             }
@@ -484,9 +485,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "you do",
+          "text": "but",
           "occurrence": 0,
-          "reason": "supplied English subject and auxiliary for feed"
+          "reason": "BSB supplies the contrast; לֹא תִרְעוּ has no ו (rule 14)."
         }
       ]
     },
@@ -673,10 +674,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "Instead",
+              "occurrence": 0
+            },
+            {
               "text": "with violence",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"Instead\" renders the adversative ו of וּבְחָזְקָה (rule 15)."
         }
       ],
       "unmappedSource": [
@@ -698,13 +704,7 @@
           "reason": "recurring negation implicit under the first not in English"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Instead",
-          "occurrence": 0,
-          "reason": "supplied contrast to introduce the positive actions"
-        }
-      ]
+      "unmappedTarget": []
     },
     "34:5": {
       "sourceText": "וַתְּפוּצֶ֖ינָה מִבְּלִ֣י רֹעֶ֑ה וַתִּהְיֶ֧ינָה לְאָכְלָ֛ה לְכָל־חַיַּ֥ת הַשָּׂדֶ֖ה וַתְּפוּצֶֽינָה׃",
@@ -988,7 +988,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "They were scattered",
+              "text": "were scattered",
               "occurrence": 0
             }
           ]
@@ -1007,16 +1007,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             13
           ],
-          "reason": "second flock implicit in the subject They"
+          "targetPhrases": [
+            {
+              "text": "They",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB writes the printed צֹאנִי (my flock) as \"They\" (rule 36)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "for them",
@@ -1145,8 +1150,13 @@
             {
               "text": "because",
               "occurrence": 0
+            },
+            {
+              "text": "because",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states יַעַן again before the second clause (rule 32)."
         },
         {
           "sourceTokens": [
@@ -1242,7 +1252,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "search",
+              "text": "did",
+              "occurrence": 0
+            },
+            {
+              "text": "search for",
               "occurrence": 0
             }
           ]
@@ -1253,8 +1267,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "for My flock",
-              "occurrence": 0
+              "text": "My flock",
+              "occurrence": 1
             }
           ]
         },
@@ -1282,9 +1296,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            5,
-            6
+            0
           ],
           "targetPhrases": [
             {
@@ -1314,7 +1326,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and has become",
+              "text": "has become",
               "occurrence": 0
             }
           ]
@@ -1335,6 +1347,10 @@
             19
           ],
           "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 2
+            },
             {
               "text": "not",
               "occurrence": 0
@@ -1385,18 +1401,20 @@
             25
           ],
           "reason": "repeated shepherds implicit in the retained subject"
+        },
+        {
+          "tokens": [
+            5,
+            6
+          ],
+          "reason": "The oath particle אִם־לֹא has no English of its own; its force is in \"As surely as\" (rule 49)."
         }
       ],
       "unmappedTarget": [
         {
-          "text": "and because",
+          "text": "and",
           "occurrence": 0,
-          "reason": "supplied connective repeating the cause"
-        },
-        {
-          "text": "did",
-          "occurrence": 0,
-          "reason": "supplied English negative auxiliary"
+          "reason": "BSB's reordering supplies this \"and\"; הֱיוֹת has no ו (rule 14)."
         }
       ]
     },
@@ -1697,10 +1715,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "so that",
+              "occurrence": 0
+            },
+            {
               "text": "no",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"so that\" renders the ו of וְלֹא (rule 15)."
         },
         {
           "sourceTokens": [
@@ -1708,7 +1731,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they can",
+              "text": "can",
               "occurrence": 0
             },
             {
@@ -1727,7 +1750,7 @@
               "occurrence": 2
             },
             {
-              "text": "no longer",
+              "text": "no",
               "occurrence": 1
             }
           ]
@@ -1750,6 +1773,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "they",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB writes the printed הָרֹעִים (the shepherds) as \"they\" (rule 36)."
         }
       ],
       "unmappedSource": [
@@ -1758,24 +1793,18 @@
             8
           ],
           "reason": "unrendered direct-object marker"
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "shepherds carried by the English pronoun they"
         }
       ],
       "unmappedTarget": [
         {
-          "text": "so that",
-          "occurrence": 0,
-          "reason": "supplied English result connector"
-        },
-        {
           "text": "am",
           "occurrence": 0,
           "reason": "supplied copula"
+        },
+        {
+          "text": "longer",
+          "occurrence": 1,
+          "reason": "BSB repeats \"no longer\"; this clause has no עוֹד (rule 14)."
         }
       ]
     },
@@ -1914,6 +1943,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "As",
+              "occurrence": 0
+            },
+            {
               "text": "looks for",
               "occurrence": 0
             }
@@ -1925,7 +1958,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "As a shepherd",
+              "text": "a shepherd",
               "occurrence": 0
             }
           ]
@@ -2457,7 +2490,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they will feed",
+              "text": "they will feed in",
               "occurrence": 0
             }
           ]
@@ -2556,10 +2589,6 @@
             13
           ],
           "targetPhrases": [
-            {
-              "text": "in",
-              "occurrence": 2
-            },
             {
               "text": "pasture",
               "occurrence": 1
@@ -3032,8 +3061,13 @@
             {
               "text": "it not enough",
               "occurrence": 0
+            },
+            {
+              "text": "it not enough",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the question הַמְעַט מִכֶּם again for the second pair (rule 32)."
         },
         {
           "sourceTokens": [
@@ -3109,6 +3143,10 @@
             {
               "text": "for you",
               "occurrence": 0
+            },
+            {
+              "text": "for you",
+              "occurrence": 1
             }
           ]
         },
@@ -3225,9 +3263,9 @@
           "reason": "supplied copula of the first question"
         },
         {
-          "text": "Is it not enough for you",
+          "text": "Is",
           "occurrence": 1,
-          "reason": "supplied repetition of the question governing the two actions"
+          "reason": "supplied copula of the second question (rules 14, 37)."
         }
       ]
     },
@@ -3240,6 +3278,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "must",
+              "occurrence": 0
+            },
             {
               "text": "feed on",
               "occurrence": 0
@@ -3328,9 +3370,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "Why must",
+          "text": "Why",
           "occurrence": 0,
-          "reason": "supplied question construction"
+          "reason": "BSB supplies the question word; וְצֹאנִי has none (rule 14)."
         }
       ]
     },
@@ -4384,14 +4426,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and",
-              "occurrence": 0
-            },
-            {
-              "text": "around",
+              "text": "and the places around",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"the places around\" renders the noun סְבִיבוֹת (surroundings)."
         }
       ],
       "unmappedSource": [
@@ -4402,13 +4441,7 @@
           "reason": "being the showers is implicit in the English apposition"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "the places",
-          "occurrence": 0,
-          "reason": "supplied noun for what is around the hill"
-        }
-      ]
+      "unmappedTarget": []
     },
     "34:27": {
       "sourceText": "וְנָתַן֩ עֵ֨ץ הַשָּׂדֶ֜ה אֶת־פִּרְי֗וֹ וְהָאָ֙רֶץ֙ תִּתֵּ֣ן יְבוּלָ֔הּ וְהָי֥וּ עַל־אַדְמָתָ֖ם לָבֶ֑טַח וְֽיָדְע֞וּ כִּי־אֲנִ֣י יְהוָ֗ה בְּשִׁבְרִי֙ אֶת־מֹט֣וֹת עֻלָּ֔ם וְהִ֨צַּלְתִּ֔ים מִיַּ֖ד הָעֹבְדִ֥ים בָּהֶֽם׃",
@@ -4744,7 +4777,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -4754,6 +4787,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 1
+            },
             {
               "text": "consume them",
               "occurrence": 0
@@ -4825,14 +4862,20 @@
           ],
           "targetPhrases": [
             {
-              "text": "will frighten them",
+              "text": "will frighten",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 1,
+          "reason": "BSB supplies the object; מַחֲרִיד has no suffix (rule 27)."
+        }
+      ]
     },
     "34:29": {
       "sourceText": "וַהֲקִמֹתִ֥י לָהֶ֛ם מַטָּ֖ע לְשֵׁ֑ם וְלֹֽא־יִהְי֨וּ ע֜וֹד אֲסֻפֵ֤י רָעָב֙ בָּאָ֔רֶץ וְלֹֽא־יִשְׂא֥וּ ע֖וֹד כְּלִמַּ֥ת הַגּוֹיִֽם׃",
@@ -5038,8 +5081,13 @@
             {
               "text": "that",
               "occurrence": 0
+            },
+            {
+              "text": "that",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states כִּי again before the second clause (rule 32)."
         },
         {
           "sourceTokens": [
@@ -5175,11 +5223,6 @@
           "reason": "supplied copula"
         },
         {
-          "text": "that",
-          "occurrence": 1,
-          "reason": "supplied repetition of the governing conjunction"
-        },
-        {
           "text": "are",
           "occurrence": 0,
           "reason": "supplied copula"
@@ -5240,7 +5283,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "My people",
+              "text": "people",
               "occurrence": 0
             }
           ]
@@ -5324,6 +5367,11 @@
           "text": "am",
           "occurrence": 0,
           "reason": "supplied copula"
+        },
+        {
+          "text": "My",
+          "occurrence": 2,
+          "reason": "BSB supplies the possessive; אָדָם has no suffix (rule 28)."
         }
       ]
     }

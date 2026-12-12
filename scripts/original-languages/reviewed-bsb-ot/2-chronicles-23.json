@@ -1245,17 +1245,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "and anyone who enters",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             10
           ],
           "targetPhrases": [
@@ -1289,8 +1278,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            4
+            0
           ],
           "targetPhrases": [
             {
@@ -1298,6 +1286,19 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8,
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "and anyone who enters",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"enters\" absorbs אֶל (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1349,9 +1350,9 @@
       "unmappedSource": [
         {
           "tokens": [
-            9
+            4
           ],
-          "reason": "directional preposition implicit in enter"
+          "reason": "סָבִיב \"all around\" has no English of its own; its sense is in \"surround\", three words away (rule 49)."
         },
         {
           "tokens": [
@@ -1903,17 +1904,6 @@
         },
         {
           "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the temple",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             13
           ],
           "targetPhrases": [
@@ -1958,11 +1948,24 @@
         },
         {
           "sourceTokens": [
+            4,
             5
           ],
           "targetPhrases": [
             {
               "text": "with their weapons",
+              "occurrence": 0
+            }
+          ],
+          "note": "וְאִישׁ \"and each man\" has no English of its own (rule 57)."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "of the temple",
               "occurrence": 0
             }
           ]
@@ -2009,21 +2012,15 @@
       "unmappedSource": [
         {
           "tokens": [
+            12
+          ],
+          "reason": "The repeated הַבַּיִת is stated once in English, on the first occurrence (rule 42)."
+        },
+        {
+          "tokens": [
             1
           ],
           "reason": "object marker without a separate English word"
-        },
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "the singular word for each soldier is implicit in the recast plural"
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "the temple is stated once at the end of the distance span"
         }
       ],
       "unmappedTarget": []
@@ -2683,7 +2680,18 @@
           ],
           "targetPhrases": [
             {
-              "text": "rejoicing",
+              "text": "were rejoicing",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "were leading",
               "occurrence": 0
             }
           ]
@@ -2695,17 +2703,6 @@
           "targetPhrases": [
             {
               "text": "while the singers",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            20
-          ],
-          "targetPhrases": [
-            {
-              "text": "leading",
               "occurrence": 0
             }
           ]
@@ -2729,16 +2726,6 @@
           "text": "were",
           "occurrence": 0,
           "reason": "supplied copula before the officers' position"
-        },
-        {
-          "text": "were",
-          "occurrence": 1,
-          "reason": "BSB supplies the auxiliary before the rejoicing"
-        },
-        {
-          "text": "were",
-          "occurrence": 2,
-          "reason": "BSB supplies the auxiliary before leading praises"
         }
       ]
     },
@@ -2829,11 +2816,28 @@
         },
         {
           "sourceTokens": [
-            10
+            10,
+            11
           ],
           "targetPhrases": [
             {
               "text": "Bring her out",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"Bring … out\" absorbs אֶל (rule 57)."
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "anyone who follows",
               "occurrence": 0
             }
           ]
@@ -2856,17 +2860,6 @@
           "targetPhrases": [
             {
               "text": "the ranks",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "anyone who follows",
               "occurrence": 0
             }
           ]
@@ -3009,21 +3002,9 @@
             9
           ],
           "reason": "the hearers are implicit after saying"
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "direction implicit in the motion expression"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "and",
-          "occurrence": 0,
-          "reason": "BSB coordinates the second command with the first"
-        }
-      ]
+      "unmappedTarget": []
     },
     "23:15": {
       "sourceText": "וַיָּשִׂ֤ימוּ לָהּ֙ יָדַ֔יִם וַתָּב֛וֹא אֶל־מְב֥וֹא שַֽׁעַר־הַסּוּסִ֖ים בֵּ֣ית הַמֶּ֑לֶךְ וַיְמִית֖וּהָ שָֽׁם׃",
@@ -3031,14 +3012,16 @@
       "groups": [
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
               "text": "as she reached",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"reached\" absorbs אֶל (rule 57)."
         },
         {
           "sourceTokens": [
@@ -3046,7 +3029,34 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "Gate",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "the Horse",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8,
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "to the palace grounds",
               "occurrence": 0
             }
           ]
@@ -3065,45 +3075,11 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "to",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
               "text": "the entrance",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the Horse",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8,
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "the palace grounds",
               "occurrence": 0
             }
           ]
@@ -3305,7 +3281,18 @@
               "occurrence": 0
             },
             {
-              "text": "went",
+              "text": "went to",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "the temple",
               "occurrence": 0
             }
           ]
@@ -3328,17 +3315,6 @@
           "targetPhrases": [
             {
               "text": "the people",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "to the temple",
               "occurrence": 0
             }
           ]
@@ -3555,6 +3531,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 2
+            },
+            {
               "text": "priests",
               "occurrence": 0
             }
@@ -3566,7 +3546,18 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the Levitical",
+              "text": "the Levitical",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "as is written",
               "occurrence": 0
             }
           ]
@@ -3742,21 +3733,6 @@
         },
         {
           "sourceTokens": [
-            17
-          ],
-          "targetPhrases": [
-            {
-              "text": "as",
-              "occurrence": 0
-            },
-            {
-              "text": "written",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             22,
             23
           ],
@@ -3781,11 +3757,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "supplied copula in the citation formula"
-        },
         {
           "text": "as ordained",
           "occurrence": 0,
@@ -3891,11 +3862,10 @@
           ],
           "targetPhrases": [
             {
-              "text": "nothing",
+              "text": "so that nothing",
               "occurrence": 0
             }
-          ],
-          "note": "negated enter recast as the negative subject"
+          ]
         },
         {
           "sourceTokens": [
@@ -3921,13 +3891,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "so that",
-          "occurrence": 0,
-          "reason": "BSB explicitly marks the purpose of the placing"
-        }
-      ]
+      "unmappedTarget": []
     },
     "23:20": {
       "sourceText": "וַיִּקַּ֣ח אֶת־שָׂרֵ֣י הַמֵּא֡וֹת וְאֶת־הָֽאַדִּירִים֩ וְאֶת־הַמּֽוֹשְׁלִ֨ים בָּעָ֜ם וְאֵ֣ת׀ כָּל־עַ֣ם הָאָ֗רֶץ וַיּ֤וֹרֶד אֶת־הַמֶּ֙לֶךְ֙ מִבֵּ֣ית יְהוָ֔ה וַיָּבֹ֛אוּ בְּתֽוֹךְ־שַׁ֥עַר הָֽעֶלְי֖וֹן בֵּ֣ית הַמֶּ֑לֶךְ וַיּוֹשִׁ֙יבוּ֙ אֶת־הַמֶּ֔לֶךְ עַ֖ל כִּסֵּ֥א הַמַּמְלָכָֽה׃",
@@ -4344,23 +4308,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             6
           ],
-          "reason": "object marker without a separate English word"
+          "targetPhrases": [
+            {
+              "text": "because",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ו of וְאֶת opens the circumstantial clause (rule 15)."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "because",
-          "occurrence": 0,
-          "reason": "BSB gives the final killing clause causal force"
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     }
   }
 }

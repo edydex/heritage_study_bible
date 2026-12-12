@@ -805,14 +805,16 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
               "text": "Tell",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"Tell\" absorbs the adjacent אֶל (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1013,14 +1015,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "English tell takes a direct object and does not repeat the recipient preposition."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "If",
@@ -1506,14 +1501,16 @@
         },
         {
           "sourceTokens": [
-            12
+            12,
+            13
           ],
           "targetPhrases": [
             {
               "text": "and watch",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"watch\" absorbs the adjacent אַחֲרֵי (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1572,12 +1569,6 @@
             9
           ],
           "reason": "The distributive individual is implicit in the reference to their own tents."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "English watch uses a direct object and leaves the following direction implicit."
         }
       ],
       "unmappedTarget": []
@@ -1864,8 +1855,13 @@
             {
               "text": "and worship",
               "occurrence": 0
+            },
+            {
+              "text": "at",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "The locative \"at\" before the bare noun פֶּתַח goes with the verb (rule 55)."
         },
         {
           "sourceTokens": [
@@ -1884,7 +1880,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at the entrance",
+              "text": "the entrance",
               "occurrence": 1
             }
           ]
@@ -2166,7 +2162,8 @@
         },
         {
           "sourceTokens": [
-            21
+            21,
+            22
           ],
           "targetPhrases": [
             {
@@ -2177,7 +2174,8 @@
               "text": "leave",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"leave\" absorbs the adjacent מִתּוֹךְ (rule 57)."
         },
         {
           "sourceTokens": [
@@ -2191,14 +2189,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            22
-          ],
-          "reason": "BSB uses transitive leave without repeating from within."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "Moses",
@@ -3691,19 +3682,6 @@
         },
         {
           "sourceTokens": [
-            1,
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "You cannot",
-              "occurrence": 0
-            }
-          ],
-          "note": "English combines the ability verb and the negation in cannot."
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -3775,6 +3753,28 @@
           "targetPhrases": [
             {
               "text": "and live",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "You",
               "occurrence": 0
             }
           ]

@@ -276,7 +276,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to your friends",
+              "text": "your friends",
               "occurrence": 0
             }
           ]
@@ -300,6 +300,10 @@
             {
               "text": "will reply to you",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 1
             }
           ]
         }
@@ -324,7 +328,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Look",
+              "text": "Look to",
               "occurrence": 0
             }
           ]
@@ -335,7 +339,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the heavens",
+              "text": "the heavens",
               "occurrence": 0
             }
           ]
@@ -357,7 +361,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "gaze",
+              "text": "gaze at",
               "occurrence": 0
             }
           ]
@@ -368,7 +372,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at the clouds",
+              "text": "the clouds",
               "occurrence": 0
             }
           ]
@@ -836,7 +840,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "who gives us",
+              "text": "who gives",
               "occurrence": 0
             }
           ]
@@ -888,6 +892,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "us",
+          "occurrence": 0,
+          "reason": "English supplies the indirect object of נֹתֵן (who gives)."
+        },
         {
           "text": "is",
           "occurrence": 0,
@@ -1005,7 +1014,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "but He does not",
+              "text": "but",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1015,6 +1028,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "He does",
+              "occurrence": 0
+            },
             {
               "text": "answer",
               "occurrence": 0
@@ -1079,7 +1096,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to empty pleas",
+              "text": "empty pleas",
               "occurrence": 0
             }
           ]
@@ -1090,7 +1107,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "does not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1101,7 +1118,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "listen",
+              "text": "does",
+              "occurrence": 0
+            },
+            {
+              "text": "listen to",
               "occurrence": 0
             }
           ]
@@ -1134,7 +1155,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "does not",
+              "text": "not",
               "occurrence": 1
             }
           ]
@@ -1144,6 +1165,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "does",
+              "occurrence": 1
+            },
             {
               "text": "take note of it",
               "occurrence": 0
@@ -1209,7 +1234,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "do not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1220,8 +1245,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "you",
-              "occurrence": 1
+              "text": "you do",
+              "occurrence": 0
             },
             {
               "text": "see Him",
@@ -1235,7 +1260,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "your case",
+              "text": "case",
               "occurrence": 0
             }
           ]
@@ -1254,6 +1279,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "your",
+          "occurrence": 0,
+          "reason": "דִּין has no suffix; English supplies the possessive."
+        },
         {
           "text": "that",
           "occurrence": 0,
@@ -1299,12 +1329,26 @@
         },
         {
           "sourceTokens": [
-            2,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
-              "text": "He has not punished",
+              "text": "He has",
+              "occurrence": 0
+            },
+            {
+              "text": "punished",
               "occurrence": 0
             }
           ]
@@ -1459,14 +1503,20 @@
           ],
           "targetPhrases": [
             {
-              "text": "and multiplies",
+              "text": "multiplies",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "no ו joins the two clauses; English supplies the conjunction."
+        }
+      ]
     }
   }
 }

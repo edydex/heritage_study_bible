@@ -840,9 +840,7 @@
         {
           "sourceTokens": [
             11,
-            12,
-            15,
-            16
+            12
           ],
           "targetPhrases": [
             {
@@ -853,6 +851,13 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            15,
+            16
+          ],
+          "reason": "BSB states the second side once in on both sides (rule 42)."
+        },
         {
           "tokens": [
             13,
@@ -1320,7 +1325,8 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
@@ -1392,12 +1398,6 @@
             1
           ],
           "reason": "The addressee of the reply is implicit."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "BSB leaves the reflexive direction implicit in go ahead."
         }
       ],
       "unmappedTarget": [
@@ -1704,14 +1704,16 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
               "text": "Come on up",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Come takes in עָלֵינוּ (to us) (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1812,12 +1814,6 @@
             1
           ],
           "reason": "No separate manner word before the quotation."
-        },
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "The destination of Come on up is implicit."
         }
       ],
       "unmappedTarget": [
@@ -2034,14 +2030,16 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
               "text": "Come on up",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Come takes in אֵלֵינוּ (to us) (rule 57)."
         },
         {
           "sourceTokens": [
@@ -2249,12 +2247,6 @@
             8
           ],
           "reason": "BSB quotes the reply after called out without a separate speech verb."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "The destination of the upward motion is implicit."
         },
         {
           "tokens": [
@@ -3961,6 +3953,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "When",
+              "occurrence": 0
+            },
+            {
               "text": "all",
               "occurrence": 0
             }
@@ -3983,10 +3979,6 @@
             6
           ],
           "targetPhrases": [
-            {
-              "text": "When",
-              "occurrence": 0
-            },
             {
               "text": "heard",
               "occurrence": 0
@@ -6239,7 +6231,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "So that",
+              "text": "So",
               "occurrence": 0
             },
             {
@@ -6264,6 +6256,10 @@
             27
           ],
           "targetPhrases": [
+            {
+              "text": "that",
+              "occurrence": 0
+            },
             {
               "text": "night",
               "occurrence": 0
@@ -8138,7 +8134,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and ever so",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "so",
               "occurrence": 0
             }
           ]
@@ -8148,6 +8148,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "ever",
+              "occurrence": 0
+            },
             {
               "text": "severely",
               "occurrence": 0
@@ -8369,6 +8373,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "As surely as",
+              "occurrence": 0
+            },
+            {
               "text": "lives",
               "occurrence": 0
             }
@@ -8453,7 +8461,8 @@
         },
         {
           "sourceTokens": [
-            24
+            24,
+            25
           ],
           "targetPhrases": [
             {
@@ -8577,12 +8586,6 @@
       "unmappedSource": [
         {
           "tokens": [
-            25
-          ],
-          "reason": "BSB expresses the temporal phrase with today."
-        },
-        {
-          "tokens": [
             28
           ],
           "reason": "Direct-object marker."
@@ -8593,11 +8596,6 @@
           "text": "he",
           "occurrence": 0,
           "reason": "BSB supplies the pronoun that introduces the relative clause."
-        },
-        {
-          "text": "As surely as",
-          "occurrence": 0,
-          "reason": "BSB makes explicit the oath formula introducing the statement that the LORD lives."
         },
         {
           "text": "help",
@@ -9630,7 +9628,8 @@
         },
         {
           "sourceTokens": [
-            16
+            16,
+            17
           ],
           "targetPhrases": [
             {
@@ -9690,6 +9689,7 @@
         },
         {
           "sourceTokens": [
+            14,
             15
           ],
           "targetPhrases": [
@@ -9700,20 +9700,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "BSB states man only once for the two descriptions."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "BSB leaves the destination of enlistment implicit."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "Saul",

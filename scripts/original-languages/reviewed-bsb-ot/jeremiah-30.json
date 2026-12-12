@@ -495,7 +495,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will restore",
+              "text": "when I will restore",
               "occurrence": 0
             }
           ]
@@ -509,13 +509,7 @@
           "reason": "The Hebrew marks the captivity of the people as direct object. BSB says that it restores the people from that condition."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "when",
-          "occurrence": 0,
-          "reason": "BSB makes the following action a temporal subordinate clause. The Hebrew continues with a coordinated verb."
-        }
-      ]
+      "unmappedTarget": []
     },
     "30:4": {
       "sourceText": "וְאֵ֣לֶּה הַדְּבָרִ֗ים אֲשֶׁ֨ר דִּבֶּ֧ר יְהוָ֛ה אֶל־יִשְׂרָאֵ֖ל וְאֶל־יְהוּדָֽה׃",
@@ -686,8 +680,13 @@
             {
               "text": "A cry",
               "occurrence": 0
+            },
+            {
+              "text": "a cry",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB states קוֹל again before “of terror”."
         },
         {
           "sourceTokens": [
@@ -746,13 +745,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "a cry",
-          "occurrence": 0,
-          "reason": "BSB restates the first “cry” as part of the contrasting description. Hebrew has no second acoustical noun."
-        }
-      ]
+      "unmappedTarget": []
     },
     "30:6": {
       "sourceText": "שַׁאֲלוּ־נָ֣א וּרְא֔וּ אִם־יֹלֵ֖ד זָכָ֑ר מַדּוּעַ֩ רָאִ֨יתִי כָל־גֶּ֜בֶר יָדָ֤יו עַל־חֲלָצָיו֙ כַּיּ֣וֹלֵדָ֔ה וְנֶהֶפְכ֥וּ כָל־פָּנִ֖ים לְיֵרָקֽוֹן׃",
@@ -1024,6 +1017,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "distress",
               "occurrence": 0
             }
@@ -1035,7 +1032,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Jacob’s",
+              "text": "Jacob’s",
               "occurrence": 0
             }
           ]
@@ -1058,10 +1055,6 @@
           "targetPhrases": [
             {
               "text": "awful",
-              "occurrence": 0
-            },
-            {
-              "text": "will be",
               "occurrence": 0
             }
           ]
@@ -1124,6 +1117,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "will be",
+          "occurrence": 0,
+          "reason": "BSB supplies the copula before the adjective."
+        },
         {
           "text": "is",
           "occurrence": 0,
@@ -1575,12 +1573,30 @@
         },
         {
           "sourceTokens": [
-            11,
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
+            },
+            {
+              "text": "surely",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             12
           ],
           "targetPhrases": [
             {
-              "text": "I will surely save you",
+              "text": "will",
+              "occurrence": 0
+            },
+            {
+              "text": "save you",
               "occurrence": 0
             }
           ]
@@ -1690,8 +1706,12 @@
           ],
           "targetPhrases": [
             {
-              "text": "to make him afraid",
+              "text": "to make",
               "occurrence": 0
+            },
+            {
+              "text": "afraid",
+              "occurrence": 1
             }
           ]
         }
@@ -1704,7 +1724,13 @@
           "reason": "Hebrew introduces the descendants with an object marker and a conjunction. BSB adds the second object of rescue with punctuation."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "him",
+          "occurrence": 0,
+          "reason": "BSB supplies the object; מַחֲרִיד has no suffix."
+        }
+      ]
     },
     "30:11": {
       "sourceText": "כִּֽי־אִתְּךָ֥ אֲנִ֛י נְאֻם־יְהוָ֖ה לְהֽוֹשִׁיעֶ֑ךָ כִּי֩ אֶעֱשֶׂ֨ה כָלָ֜ה בְּכָֽל־הַגּוֹיִ֣ם׀ אֲשֶׁ֧ר הֲפִצוֹתִ֣יךָ שָּׁ֗ם אַ֤ךְ אֹֽתְךָ֙ לֹֽא־אֶעֱשֶׂ֣ה כָלָ֔ה וְיִסַּרְתִּ֙יךָ֙ לַמִּשְׁפָּ֔ט וְנַקֵּ֖ה לֹ֥א אֲנַקֶּֽךָּ׃",
@@ -2140,9 +2166,14 @@
           "targetPhrases": [
             {
               "text": "no",
+              "occurrence": 1
+            },
+            {
+              "text": "no",
               "occurrence": 2
             }
-          ]
+          ],
+          "note": "BSB states the one אֵין before both nouns."
         },
         {
           "sourceTokens": [
@@ -2210,11 +2241,6 @@
           "text": "your",
           "occurrence": 1,
           "reason": "The English supplies the patient as possessor of the sores, implicit in the source phrase."
-        },
-        {
-          "text": "no",
-          "occurrence": 1,
-          "reason": "BSB supplies a second negative in setting out the successive descriptions of the medical and legal problem."
         }
       ]
     },
@@ -2250,7 +2276,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "have forgotten",
+              "text": "have forgotten you",
               "occurrence": 0
             }
           ]
@@ -2262,7 +2288,7 @@
           "targetPhrases": [
             {
               "text": "you",
-              "occurrence": 0
+              "occurrence": 1
             }
           ]
         },
@@ -2368,7 +2394,7 @@
               "occurrence": 0
             },
             {
-              "text": "seek you",
+              "text": "seek",
               "occurrence": 0
             }
           ]
@@ -3033,7 +3059,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the fortunes of",
+              "text": "the fortunes",
               "occurrence": 0
             }
           ]
@@ -3043,6 +3069,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            },
             {
               "text": "tents",
               "occurrence": 0
@@ -3421,7 +3451,8 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
@@ -3453,14 +3484,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "BSB uses a transitive verb and its direct object for the Hebrew expression of attending to the oppressors in judgment."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "30:21": {
@@ -3579,14 +3603,17 @@
         },
         {
           "sourceTokens": [
-            10
+            10,
+            11,
+            12
           ],
           "targetPhrases": [
             {
               "text": "who",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "מִי הוּא־זֶה is an emphatic “who”."
         },
         {
           "sourceTokens": [
@@ -3656,18 +3683,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "BSB's single interrogative subject who absorbs the independent pronoun."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "BSB's single interrogative pronoun who absorbs the following Hebrew demonstrative."
-        },
         {
           "tokens": [
             14

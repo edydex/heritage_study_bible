@@ -379,7 +379,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "then you must devote",
+              "text": "you must devote",
               "occurrence": 0
             },
             {
@@ -475,7 +475,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "then",
+          "occurrence": 0,
+          "reason": "The apodosis has no ו; English supplies “then.”"
+        }
+      ]
     },
     "7:3": {
       "sourceText": "וְלֹ֥א תִתְחַתֵּ֖ן בָּ֑ם בִּתְּךָ֙ לֹא־תִתֵּ֣ן לִבְנ֔וֹ וּבִתּ֖וֹ לֹא־תִקַּ֥ח לִבְנֶֽךָ׃",
@@ -564,18 +570,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "their daughters",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
               "text": "or",
+              "occurrence": 0
+            },
+            {
+              "text": "their daughters",
               "occurrence": 0
             }
           ]
@@ -603,7 +602,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            8
+          ],
+          "reason": "The negative is stated once in English: “Do not give … or take.”"
+        }
+      ],
       "unmappedTarget": []
     },
     "7:4": {
@@ -1224,7 +1230,11 @@
               "occurrence": 0
             },
             {
-              "text": "set His affection",
+              "text": "set",
+              "occurrence": 0
+            },
+            {
+              "text": "affection",
               "occurrence": 0
             }
           ]
@@ -1331,6 +1341,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "His",
+          "occurrence": 0,
+          "reason": "Supplied possessive; חָשַׁק has no suffix."
+        },
         {
           "text": "were",
           "occurrence": 1,

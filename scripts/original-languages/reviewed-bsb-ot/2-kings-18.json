@@ -139,16 +139,25 @@
         },
         {
           "sourceTokens": [
-            8,
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "became",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             12
           ],
           "targetPhrases": [
             {
-              "text": "became king",
+              "text": "king",
               "occurrence": 0
             }
-          ],
-          "note": "The English reign construction absorbs the repeated title before Judah."
+          ]
         }
       ],
       "unmappedSource": [
@@ -3544,14 +3553,17 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5,
+            6
           ],
           "targetPhrases": [
             {
               "text": "Tell",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The verb absorbs the particle נָא and the adjacent אֶל (rule 57)."
         },
         {
           "sourceTokens": [
@@ -3677,20 +3689,7 @@
           "note": "The second-person trusting verb is nominalized as the possessor of \"confidence\"."
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "The request particle has no separate English."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "The direction is implicit in the transitive \"Tell\"."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "is the basis of",
@@ -5134,7 +5133,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "understand it",
+              "text": "understand",
               "occurrence": 0
             }
           ]
@@ -5273,7 +5272,13 @@
           "reason": "The second relative is implicit in \"on the wall\"."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "BSB supplies the object of \"understand\" (rule 27)."
+        }
+      ]
     },
     "18:27": {
       "sourceText": "וַיֹּ֨אמֶר אֲלֵיהֶ֜ם רַב־שָׁקֵ֗ה הַעַ֨ל אֲדֹנֶ֤יךָ וְאֵלֶ֙יךָ֙ שְׁלָחַ֣נִי אֲדֹנִ֔י לְדַבֵּ֖ר אֶת־הַדְּבָרִ֣ים הָאֵ֑לֶּה הֲלֹ֣א עַל־הָאֲנָשִׁ֗ים הַיֹּֽשְׁבִים֙ עַל־הַ֣חֹמָ֔ה לֶאֱכֹ֣ל אֶת חריהם וְלִשְׁתּ֛וֹת אֶת־שיניהם עִמָּכֶֽם׃",
@@ -5414,7 +5419,8 @@
               "text": "their own dung",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written חריהם; read צוֹאָתָם; BSB's \"dung\" fits both."
         },
         {
           "sourceTokens": [
@@ -5436,7 +5442,8 @@
               "text": "their own urine",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שיניהם; read מֵימֵי רַגְלֵיהֶם; BSB's \"urine\" fits both."
         },
         {
           "sourceTokens": [
@@ -5807,16 +5814,25 @@
         },
         {
           "sourceTokens": [
-            8,
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             9
           ],
           "targetPhrases": [
             {
-              "text": "he cannot",
+              "text": "he",
               "occurrence": 0
             }
-          ],
-          "note": "English fuses the independent negator and modal verb into one token."
+          ]
         }
       ],
       "unmappedSource": [
@@ -7373,7 +7389,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "with their clothes",
+              "text": "with",
+              "occurrence": 0
+            },
+            {
+              "text": "clothes",
               "occurrence": 0
             }
           ]
@@ -7458,7 +7478,13 @@
           "reason": "The source relative is recast as the administrator's title."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; בְגָדִים has no suffix (rule 28)."
+        }
+      ]
     }
   }
 }

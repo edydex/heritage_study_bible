@@ -1020,7 +1020,17 @@
         },
         {
           "sourceTokens": [
-            10,
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -1029,7 +1039,11 @@
               "occurrence": 0
             },
             {
-              "text": "had not been laid",
+              "text": "had",
+              "occurrence": 0
+            },
+            {
+              "text": "been laid",
               "occurrence": 0
             }
           ]
@@ -1986,7 +2000,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "in their apparel",
+              "text": "in",
+              "occurrence": 0
+            },
+            {
+              "text": "apparel",
               "occurrence": 0
             }
           ]
@@ -2154,7 +2172,13 @@
           "reason": "Direct-object markers without independent English wording."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "Supplied possessive; the participle מְלֻבָּשִׁים has no suffix (rule 28)."
+        }
+      ]
     },
     "3:11": {
       "sourceText": "וַֽ֠יַּעֲנוּ בְּהַלֵּ֨ל וּבְהוֹדֹ֤ת לַֽיהוָה֙ כִּ֣י ט֔וֹב כִּֽי־לְעוֹלָ֥ם חַסְדּ֖וֹ עַל־יִשְׂרָאֵ֑ל וְכָל־הָעָ֡ם הֵרִיעוּ֩ תְרוּעָ֨ה גְדוֹלָ֤ה בְהַלֵּל֙ לַֽיהוָ֔ה עַ֖ל הוּסַ֥ד בֵּית־יְהוָֽה׃",
@@ -2622,17 +2646,14 @@
         },
         {
           "sourceTokens": [
-            19,
-            21,
-            22
+            19
           ],
           "targetPhrases": [
             {
               "text": "shouted",
               "occurrence": 0
             }
-          ],
-          "note": "The Hebrew gives the shout and describes raising the voice."
+          ]
         },
         {
           "sourceTokens": [
@@ -2647,6 +2668,13 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            21,
+            22
+          ],
+          "reason": "The raising of the voice is already in \"shouted\", which בִּתְרוּעָה carries; the words stand further away (rule 49)."
+        },
         {
           "tokens": [
             8
@@ -2672,7 +2700,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "could not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2693,6 +2721,10 @@
             2
           ],
           "targetPhrases": [
+            {
+              "text": "could",
+              "occurrence": 0
+            },
             {
               "text": "distinguish",
               "occurrence": 0
@@ -2779,22 +2811,12 @@
         },
         {
           "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "from",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            16,
             17
           ],
           "targetPhrases": [
             {
-              "text": "afar",
+              "text": "from afar",
               "occurrence": 0
             }
           ]

@@ -232,17 +232,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "wings",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -350,6 +339,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "wings",
+              "occurrence": 0
+            },
+            {
+              "text": "wings",
+              "occurrence": 1
+            }
+          ],
+          "note": "BSB states \"wings\" again with the first \"two\"."
         }
       ],
       "unmappedSource": [
@@ -366,11 +371,6 @@
           "text": "having",
           "occurrence": 0,
           "reason": "English supplies a possessive predicate"
-        },
-        {
-          "text": "wings",
-          "occurrence": 1,
-          "reason": "English clarifies what two refers to"
         }
       ]
     },
@@ -479,22 +479,6 @@
         },
         {
           "sourceTokens": [
-            0,
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "And",
-              "occurrence": 0
-            },
-            {
-              "text": "were calling out",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1,
             2,
             3
@@ -509,9 +493,31 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "And",
+              "occurrence": 0
+            },
+            {
+              "text": "were calling out",
+              "occurrence": 0
+            }
+          ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            4
+          ],
+          "reason": "The speech verb is left unsaid; BSB introduces the words with a colon after \"calling out\"."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "is",
@@ -564,28 +570,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "was filled",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "with smoke",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             0
           ],
           "targetPhrases": [
@@ -613,6 +597,28 @@
           "targetPhrases": [
             {
               "text": "thresholds",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "was filled with",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "smoke",
               "occurrence": 0
             }
           ]
@@ -1150,8 +1156,7 @@
         },
         {
           "sourceTokens": [
-            5,
-            7
+            5
           ],
           "targetPhrases": [
             {
@@ -1161,7 +1166,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            7
+          ],
+          "reason": "Its sense is in \"touched\"; זֶה stands between it and the verb."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "with it",
@@ -1757,17 +1769,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "Lord",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5,
             6,
             7
@@ -1819,11 +1820,26 @@
         },
         {
           "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "O Lord",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             16
           ],
           "targetPhrases": [
             {
-              "text": "desolate",
+              "text": "is",
+              "occurrence": 0
+            },
+            {
+              "text": "ravaged",
               "occurrence": 0
             }
           ]
@@ -1834,7 +1850,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "ravaged",
+              "text": "desolate",
               "occurrence": 0
             }
           ]
@@ -1843,19 +1859,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
-        {
           "text": "and",
           "occurrence": 0,
           "reason": "English coordination of the two aspects of the ruined cities"
-        },
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "supplied copula"
         },
         {
           "text": "and",
@@ -1933,6 +1939,7 @@
         },
         {
           "sourceTokens": [
+            6,
             7
           ],
           "targetPhrases": [
@@ -1940,7 +1947,8 @@
               "text": "the land",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "בְּקֶרֶב הָאָרֶץ \"in the midst of the land\" becomes the subject \"the land\"."
         }
       ],
       "unmappedSource": [
@@ -1949,12 +1957,6 @@
             2
           ],
           "reason": "unrendered direct-object marker"
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "location in the land is recast as the English subject"
         }
       ],
       "unmappedTarget": [

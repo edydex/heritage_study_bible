@@ -628,6 +628,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "I",
+              "occurrence": 0
+            },
+            {
               "text": "indeed",
               "occurrence": 0
             }
@@ -639,7 +643,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will",
+              "text": "will",
               "occurrence": 0
             },
             {
@@ -933,7 +937,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "your hands",
+              "text": "hands",
               "occurrence": 0
             }
           ]
@@ -955,7 +959,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "your feet",
+              "text": "feet",
               "occurrence": 0
             }
           ]
@@ -1039,7 +1043,18 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "your",
+          "occurrence": 0,
+          "reason": "Supplied possessive; יָד has no suffix (rule 28)."
+        },
+        {
+          "text": "your",
+          "occurrence": 1,
+          "reason": "Supplied possessive; בְּרָגֶל has no suffix (rule 28)."
+        }
+      ]
     },
     "25:7": {
       "sourceText": "לָכֵ֡ן הִנְנִי֩ נָטִ֨יתִי אֶת־יָדִ֜י עָלֶ֗יךָ וּנְתַתִּ֤יךָֽ־לבג לַגּוֹיִ֔ם וְהִכְרַתִּ֙יךָ֙ מִן־הָ֣עַמִּ֔ים וְהַאֲבַדְתִּ֖יךָ מִן־הָאֲרָצ֑וֹת אַשְׁמִ֣ידְךָ֔ וְיָדַעְתָּ֖ כִּֽי־אֲנִ֥י יְהוָֽה׃",
@@ -1098,7 +1113,8 @@
               "text": "as plunder",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written לבג; read לְבַז, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1533,13 +1549,18 @@
               "text": "and Kiriathaim",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וקריתמה; read וְקִרְיָתָיְמָה, which BSB renders."
         },
         {
           "sourceTokens": [
             1
           ],
           "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
+            },
             {
               "text": "indeed",
               "occurrence": 0
@@ -1552,7 +1573,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will",
+              "text": "will",
               "occurrence": 0
             },
             {
@@ -2548,6 +2569,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "with",
+              "occurrence": 1
+            },
+            {
               "text": "hostility",
               "occurrence": 0
             }
@@ -2571,11 +2596,6 @@
           "text": "Judah",
           "occurrence": 0,
           "reason": "BSB identifies the people intended as the object of destruction. Hebrew has no name in this phrase."
-        },
-        {
-          "text": "with",
-          "occurrence": 1,
-          "reason": "BSB supplies a preposition for the phrase describing hostility as enduring."
         }
       ]
     },
@@ -2646,6 +2666,10 @@
             {
               "text": "Behold",
               "occurrence": 0
+            },
+            {
+              "text": "I",
+              "occurrence": 0
             }
           ]
         },
@@ -2655,7 +2679,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will stretch out",
+              "text": "will stretch out",
               "occurrence": 0
             }
           ]
@@ -2739,7 +2763,8 @@
         },
         {
           "sourceTokens": [
-            16
+            16,
+            17
           ],
           "targetPhrases": [
             {
@@ -2761,12 +2786,6 @@
             14
           ],
           "reason": "Hebrew marks the remnant as the direct object. BSB places it immediately after destroy."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "The Hebrew completes the location as the coast of the sea. BSB states the coast only."
         }
       ],
       "unmappedTarget": []

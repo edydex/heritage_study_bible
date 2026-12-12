@@ -641,7 +641,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "must not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -651,6 +651,10 @@
             11
           ],
           "targetPhrases": [
+            {
+              "text": "must",
+              "occurrence": 0
+            },
             {
               "text": "marry",
               "occurrence": 0
@@ -1843,7 +1847,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -1863,12 +1868,6 @@
             1
           ],
           "reason": "The object marker has no English counterpart."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "The eye is the figurative source of pity and has no separate English expression."
         }
       ],
       "unmappedTarget": [
@@ -2131,17 +2130,6 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             10
           ],
           "targetPhrases": [
@@ -2244,9 +2232,10 @@
       "unmappedSource": [
         {
           "tokens": [
-            6
+            6,
+            7
           ],
-          "reason": "The repeated description “accurate” is shared across weights and measures."
+          "reason": "The repeated description “accurate and honest” is shared across weights and measures."
         },
         {
           "tokens": [
@@ -2256,7 +2245,13 @@
           "reason": "The repeated possession formula is expressed once."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "Supplied coordinator joining the two clauses BSB merges; no ו stands before אֵיפָה."
+        }
+      ]
     },
     "25:16": {
       "sourceText": "כִּ֧י תוֹעֲבַ֛ת יְהוָ֥ה אֱלֹהֶ֖יךָ כָּל־עֹ֣שֵׂה אֵ֑לֶּה כֹּ֖ל עֹ֥שֵׂה עָֽוֶל׃",
@@ -2529,7 +2524,8 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
@@ -2643,14 +2639,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "The target of the attack is implicit in the clause."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "your",

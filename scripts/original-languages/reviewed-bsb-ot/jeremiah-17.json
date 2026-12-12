@@ -243,7 +243,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and on",
+              "text": "on",
               "occurrence": 0
             }
           ]
@@ -284,6 +284,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "The Hebrew has no ו before עַל."
+        },
         {
           "text": "Even",
           "occurrence": 0,
@@ -396,17 +401,6 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "My mountain",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -415,15 +409,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "O My mountain",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative before the mountain"
-        },
         {
           "text": "and",
           "occurrence": 0,
@@ -481,28 +481,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "I will enslave you",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "to your enemies",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -520,28 +498,6 @@
             {
               "text": "that",
               "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "you do not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "know",
-              "occurrence": 0
             }
           ]
         },
@@ -606,23 +562,72 @@
         },
         {
           "sourceTokens": [
-            15
-          ],
-          "targetPhrases": [
-            {
-              "text": "you have kindled",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             17,
             18
           ],
           "targetPhrases": [
             {
               "text": "forever",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "I will enslave you to",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "your enemies",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "you do",
+              "occurrence": 0
+            },
+            {
+              "text": "know",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            14,
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "you have kindled",
               "occurrence": 0
             }
           ]
@@ -634,12 +639,6 @@
             7
           ],
           "reason": "object marker in the servitude construction, implicit after the English enslave"
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "fire noun is implicit in kindling the anger"
         }
       ],
       "unmappedTarget": []
@@ -771,17 +770,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "Cursed",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -816,16 +804,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "Cursed is",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "is",
-          "occurrence": 1,
-          "reason": "copula supplied in the curse formula"
-        }
-      ]
+      "unmappedTarget": []
     },
     "17:6": {
       "sourceText": "וְהָיָה֙ כְּעַרְעָ֣ר בָּֽעֲרָבָ֔ה וְלֹ֥א יִרְאֶ֖ה כִּי־יָ֣בוֹא ט֑וֹב וְשָׁכַ֤ן חֲרֵרִים֙ בַּמִּדְבָּ֔ר אֶ֥רֶץ מְלֵחָ֖ה וְלֹ֥א תֵשֵֽׁב׃",
@@ -903,7 +896,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "He will dwell",
+              "text": "He will dwell in",
               "occurrence": 0
             }
           ]
@@ -914,7 +907,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the parched places",
+              "text": "the parched places",
               "occurrence": 0
             }
           ]
@@ -1095,7 +1088,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "blessed",
+              "text": "blessed is",
               "occurrence": 0
             }
           ]
@@ -1107,11 +1100,6 @@
           "text": "But",
           "occurrence": 0,
           "reason": "adversative connective supplied in contrast to the preceding curse"
-        },
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "copula supplied in the blessing formula"
         }
       ]
     },
@@ -1341,7 +1329,8 @@
               "text": "fear",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ירא (fear), which BSB renders; read יִרְאֶה (see)."
         },
         {
           "sourceTokens": [
@@ -1604,7 +1593,8 @@
               "text": "according to his way",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written כדרכו (his way), which BSB renders; read כִּדְרָכָיו (his ways)."
         },
         {
           "sourceTokens": [
@@ -1642,17 +1632,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Like a partridge",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -1675,6 +1654,17 @@
         },
         {
           "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "a partridge",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -1682,7 +1672,8 @@
               "text": "of his days",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ימו; read יָמָיו, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1791,6 +1782,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "Like",
+          "occurrence": 0,
+          "reason": "The Hebrew has no כ; BSB makes the comparison explicit."
+        },
         {
           "text": "eggs",
           "occurrence": 0,
@@ -2023,7 +2019,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -2037,7 +2033,8 @@
               "text": "who turn away",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written יסורי; read וְסוּרַי, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2075,11 +2072,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative before the LORD"
-        },
         {
           "text": "All",
           "occurrence": 0,
@@ -2174,7 +2166,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -2182,11 +2174,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative before the LORD"
-        },
         {
           "text": "are",
           "occurrence": 0,
@@ -2328,7 +2315,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "have not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2338,6 +2325,10 @@
             2
           ],
           "targetPhrases": [
+            {
+              "text": "have",
+              "occurrence": 0
+            },
             {
               "text": "run away",
               "occurrence": 0
@@ -2880,17 +2871,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "and stand",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -2957,30 +2937,6 @@
         },
         {
           "sourceTokens": [
-            7,
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the people",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            9,
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "through which",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             14
           ],
           "targetPhrases": [
@@ -3015,6 +2971,56 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7,
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "of the people",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written עם; read הָעָם, which BSB renders."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "which",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "through",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "and stand",
+              "occurrence": 0
+            },
+            {
+              "text": "stand",
+              "occurrence": 1
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -3026,11 +3032,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "stand",
-          "occurrence": 1,
-          "reason": "action supplied from the earlier command"
-        },
         {
           "text": "the other",
           "occurrence": 0,
@@ -3195,7 +3196,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "kings",
+              "text": "O kings",
               "occurrence": 0
             }
           ]
@@ -3210,11 +3211,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative before kings"
-        },
         {
           "text": "people",
           "occurrence": 0,
@@ -3694,10 +3690,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "and",
-              "occurrence": 0
-            },
-            {
               "text": "not",
               "occurrence": 1
             }
@@ -3716,7 +3708,8 @@
               "text": "listen",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written שומע; read שְׁמוֹעַ, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3767,6 +3760,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The Hebrew has no ו before לְבִלְתִּי."
+        },
         {
           "text": "My",
           "occurrence": 0,
@@ -3858,17 +3856,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "and bring",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -3939,11 +3926,22 @@
         },
         {
           "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "bring",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             20
           ],
           "targetPhrases": [
             {
-              "text": "and do",
+              "text": "do",
               "occurrence": 0
             }
           ]
@@ -3957,7 +3955,8 @@
               "text": "on it",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written בה; read בּוֹ; BSB's \"it\" fits both."
         },
         {
           "sourceTokens": [
@@ -4037,7 +4036,18 @@
           "reason": "any implicit after no work"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The Hebrew has no ו before הָבִיא."
+        },
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "The Hebrew has no ו before עֲשׂוֹת."
+        }
+      ]
     },
     "17:25": {
       "sourceText": "וּבָ֣אוּ בְשַׁעֲרֵ֣י הָעִ֣יר הַזֹּ֡את מְלָכִ֣ים׀ וְשָׂרִ֡ים יֹשְׁבִים֩ עַל־כִּסֵּ֨א דָוִ֜ד רֹכְבִ֣ים׀ בָּרֶ֣כֶב וּבַסּוּסִ֗ים הֵ֚מָּה וְשָׂ֣רֵיהֶ֔ם אִ֥ישׁ יְהוּדָ֖ה וְיֹשְׁבֵ֣י יְרוּשָׁלִָ֑ם וְיָשְׁבָ֥ה הָֽעִיר־הַזֹּ֖את לְעוֹלָֽם׃",
@@ -4060,6 +4070,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "city",
               "occurrence": 0
             }
@@ -4071,7 +4085,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of this",
+              "text": "this",
               "occurrence": 0
             }
           ]
@@ -4490,17 +4504,6 @@
         },
         {
           "sourceTokens": [
-            18
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 5
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             19
           ],
           "targetPhrases": [
@@ -4512,11 +4515,26 @@
         },
         {
           "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 5
+            },
+            {
+              "text": "to",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             20
           ],
           "targetPhrases": [
             {
-              "text": "to the house",
+              "text": "the house",
               "occurrence": 0
             }
           ]

@@ -938,7 +938,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "is this",
+              "text": "this",
               "occurrence": 0
             }
           ]
@@ -1000,7 +1000,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "supplied copula"
+        }
+      ]
     },
     "46:8": {
       "sourceText": "מִצְרַ֙יִם֙ כַּיְאֹ֣ר יַֽעֲלֶ֔ה וְכַנְּהָר֖וֹת יִתְגֹּ֣עֲשׁוּ מָ֑יִם וַיֹּ֗אמֶר אַֽעֲלֶה֙ אֲכַסֶּה־אֶ֔רֶץ אֹבִ֥ידָה עִ֖יר וְיֹ֥שְׁבֵי בָֽהּ׃",
@@ -1071,7 +1077,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "its waters",
+              "text": "waters",
               "occurrence": 0
             }
           ]
@@ -1104,7 +1110,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and cover",
+              "text": "cover",
               "occurrence": 0
             }
           ]
@@ -1156,7 +1162,18 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "its",
+          "occurrence": 0,
+          "reason": "supplied possessive; מַיִם has no suffix"
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "supplied connective; אֲכַסֶּה has no ו"
+        }
+      ]
     },
     "46:9": {
       "sourceText": "עֲל֤וּ הַסּוּסִים֙ וְהִתְהֹלְל֣וּ הָרֶ֔כֶב וְיֵצְא֖וּ הַגִּבּוֹרִ֑ים כּ֤וּשׁ וּפוּט֙ תֹּפְשֵׂ֣י מָגֵ֔ן וְלוּדִ֕ים תֹּפְשֵׂ֖י דֹּ֥רְכֵי קָֽשֶׁת׃",
@@ -1271,7 +1288,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their shields",
+              "text": "shields",
               "occurrence": 0
             }
           ]
@@ -1312,7 +1329,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "supplied possessive; מָגֵן has no suffix"
+        }
+      ]
     },
     "46:10": {
       "sourceText": "וְֽהַיּ֨וֹם הַה֜וּא לַאדֹנָ֧י יְהוִ֣ה צְבָא֗וֹת י֤וֹם נְקָמָה֙ לְהִנָּקֵ֣ם מִצָּרָ֔יו וְאָכְלָ֥ה חֶ֙רֶב֙ וְשָׂ֣בְעָ֔ה וְרָוְתָ֖ה מִדָּמָ֑ם כִּ֣י זֶ֠בַח לַאדֹנָ֨י יְהוִ֧ה צְבָא֛וֹת בְּאֶ֥רֶץ צָפ֖וֹן אֶל־נְהַר־פְּרָֽת׃",
@@ -1445,7 +1468,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will hold a sacrifice",
+              "text": "a sacrifice",
               "occurrence": 0
             }
           ]
@@ -1589,6 +1612,11 @@
           "text": "belongs",
           "occurrence": 0,
           "reason": "supplied possession predicate"
+        },
+        {
+          "text": "will hold",
+          "occurrence": 0,
+          "reason": "supplied verb; the Hebrew has only the noun זֶבַח"
         }
       ]
     },
@@ -1602,7 +1630,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Go up",
+              "text": "Go up to",
               "occurrence": 0
             }
           ]
@@ -1613,7 +1641,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Gilead",
+              "text": "Gilead",
               "occurrence": 0
             }
           ]
@@ -1693,7 +1721,8 @@
               "text": "you try many",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הרביתי; read הִרְבֵּית, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1759,7 +1788,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "have heard",
+              "text": "have heard of",
               "occurrence": 0
             }
           ]
@@ -1781,7 +1810,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of your shame",
+              "text": "your shame",
               "occurrence": 0
             }
           ]
@@ -1915,10 +1944,6 @@
             0
           ],
           "targetPhrases": [
-            {
-              "text": "This",
-              "occurrence": 0
-            },
             {
               "text": "the word",
               "occurrence": 0
@@ -2079,9 +2104,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "is",
+          "text": "This is",
           "occurrence": 0,
-          "reason": "supplied copula at the head of the prophecy"
+          "reason": "supplied presentational frame"
         }
       ]
     },
@@ -2095,7 +2120,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Announce it",
+              "text": "Announce",
               "occurrence": 0
             }
           ]
@@ -2205,7 +2230,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and proclaim it",
+              "text": "and proclaim",
               "occurrence": 0
             }
           ]
@@ -2227,19 +2252,25 @@
           ],
           "targetPhrases": [
             {
-              "text": "proclaim it",
+              "text": "proclaim",
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "in Memphis",
+              "occurrence": 0
+            }
+          ],
+          "note": "נֹף is Memphis; BSB gives the city's Greek name, as the Septuagint does."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "BSB explicitly prints the Greek form Memphis for Hebrew Noph"
-        },
         {
           "tokens": [
             7
@@ -2249,9 +2280,19 @@
       ],
       "unmappedTarget": [
         {
-          "text": "in Memphis",
+          "text": "it",
           "occurrence": 0,
-          "reason": "BSB explicitly prints the Greek form Memphis for Hebrew Noph"
+          "reason": "supplied object with no Hebrew word or suffix"
+        },
+        {
+          "text": "it",
+          "occurrence": 1,
+          "reason": "supplied object with no Hebrew word or suffix"
+        },
+        {
+          "text": "it",
+          "occurrence": 2,
+          "reason": "supplied object with no Hebrew word or suffix"
         }
       ]
     },
@@ -2645,7 +2686,11 @@
               "occurrence": 0
             },
             {
-              "text": "pass him by",
+              "text": "pass",
+              "occurrence": 0
+            },
+            {
+              "text": "by",
               "occurrence": 0
             }
           ]
@@ -2668,6 +2713,11 @@
           "text": "was",
           "occurrence": 0,
           "reason": "supplied copula in Pharaoh's description"
+        },
+        {
+          "text": "him",
+          "occurrence": 0,
+          "reason": "supplied object with no Hebrew word or suffix"
         }
       ]
     },
@@ -2960,23 +3010,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             8
           ],
-          "reason": "BSB explicitly prints the Greek form Memphis for Hebrew Noph"
+          "targetPhrases": [
+            {
+              "text": "Memphis",
+              "occurrence": 0
+            }
+          ],
+          "note": "נֹף is Memphis; BSB gives the city's Greek name, as the Septuagint does."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Memphis",
-          "occurrence": 0,
-          "reason": "BSB explicitly prints the Greek form Memphis for Hebrew Noph"
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "46:20": {
       "sourceText": "עֶגְלָ֥ה יְפֵֽה־פִיָּ֖ה מִצְרָ֑יִם קֶ֥רֶץ מִצָּפ֖וֹן בָּ֥א בָֽא׃",
@@ -3040,24 +3089,19 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
               "text": "is coming",
               "occurrence": 0
             }
-          ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            7
           ],
-          "reason": "second coming verb left implicit in the single BSB predicate"
+          "note": "The doubled בָּא בָא is one emphatic expression (rule 42)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "but",
@@ -3200,7 +3244,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3210,6 +3254,10 @@
             12
           ],
           "targetPhrases": [
+            {
+              "text": "they will",
+              "occurrence": 1
+            },
             {
               "text": "stand their ground",
               "occurrence": 0
@@ -3568,13 +3616,33 @@
         },
         {
           "sourceTokens": [
-            10,
-            11,
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "they",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             12
           ],
           "targetPhrases": [
             {
-              "text": "they cannot be counted",
+              "text": "be counted",
               "occurrence": 0
             }
           ]
@@ -3733,21 +3801,23 @@
           ],
           "targetPhrases": [
             {
-              "text": "Behold",
+              "text": "Behold, I",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
-              "text": "I am about to punish",
+              "text": "am about to punish",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The English verb absorbs the adjacent אֶל."
         },
         {
           "sourceTokens": [
@@ -3894,12 +3964,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "English uses a direct object after punish"
-        },
         {
           "tokens": [
             12
@@ -4227,12 +4291,15 @@
         },
         {
           "sourceTokens": [
-            9,
-            10
+            9
           ],
           "targetPhrases": [
             {
-              "text": "I will surely save you",
+              "text": "I",
+              "occurrence": 0
+            },
+            {
+              "text": "surely",
               "occurrence": 0
             }
           ]
@@ -4342,7 +4409,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "to make him afraid",
+              "text": "to make",
+              "occurrence": 0
+            },
+            {
+              "text": "afraid",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 0
+            },
+            {
+              "text": "save you",
               "occurrence": 0
             }
           ]
@@ -4356,7 +4442,13 @@
           "reason": "object marker and conjunction implicit before the descendants"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "him",
+          "occurrence": 0,
+          "reason": "supplied object with no Hebrew word or suffix"
+        }
+      ]
     },
     "46:28": {
       "sourceText": "אַ֠תָּה אַל־תִּירָ֞א עַבְדִּ֤י יַֽעֲקֹב֙ נְאֻם־יְהוָ֔ה כִּ֥י אִתְּךָ֖ אָ֑נִי כִּי֩ אֶעֱשֶׂ֨ה כָלָ֜ה בְּכָֽל־הַגּוֹיִ֣ם׀ אֲשֶׁ֧ר הִדַּחְתִּ֣יךָ שָׁ֗מָּה וְאֹֽתְךָ֙ לֹא־אֶעֱשֶׂ֣ה כָלָ֔ה וְיִסַּרְתִּ֙יךָ֙ לַמִּשְׁפָּ֔ט וְנַקֵּ֖ה לֹ֥א אֲנַקֶּֽךָּ׃",
@@ -4489,7 +4581,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to which",
+              "text": "which",
               "occurrence": 0
             }
           ]
@@ -4534,6 +4626,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and will",
+              "occurrence": 0
+            },
+            {
               "text": "leave you unpunished",
               "occurrence": 0
             }
@@ -4545,7 +4641,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and will by no means",
+              "text": "by no means",
               "occurrence": 0
             }
           ]
@@ -4621,16 +4717,21 @@
               "occurrence": 1
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             17
           ],
-          "reason": "place implicit in the earlier to which"
+          "targetPhrases": [
+            {
+              "text": "to",
+              "occurrence": 0
+            }
+          ],
+          "note": "The directional ending of שָׁמָּה (rule 60)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "And",

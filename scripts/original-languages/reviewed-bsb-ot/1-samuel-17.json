@@ -1943,17 +1943,6 @@
         },
         {
           "sourceTokens": [
-            17
-          ],
-          "targetPhrases": [
-            {
-              "text": "and well along",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             13
           ],
           "targetPhrases": [
@@ -1982,6 +1971,17 @@
           "targetPhrases": [
             {
               "text": "old",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "well along",
               "occurrence": 0
             }
           ]
@@ -2016,6 +2016,11 @@
           "text": "in years",
           "occurrence": 0,
           "reason": "BSB follows some Septuagint manuscripts and the Syriac at 1sam-17-12."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB supplies \"and\" between old and well along; the Hebrew has no ו here (rule 14)."
         }
       ]
     },
@@ -2135,18 +2140,16 @@
         },
         {
           "sourceTokens": [
-            0
+            5,
+            6
           ],
           "targetPhrases": [
             {
-              "text": "had",
-              "occurrence": 0
-            },
-            {
-              "text": "followed",
+              "text": "had followed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "הָלְכוּ אַחֲרֵי, \"went after\", is rendered together as followed (rule 57)."
         },
         {
           "sourceTokens": [
@@ -2154,20 +2157,17 @@
           ],
           "targetPhrases": [
             {
-              "text": "three",
+              "text": "The three",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"The three\" goes on the number (rule 58)."
         },
         {
           "sourceTokens": [
             4
           ],
           "targetPhrases": [
-            {
-              "text": "The",
-              "occurrence": 0
-            },
             {
               "text": "older",
               "occurrence": 0
@@ -2176,18 +2176,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "BSB states the repeated motion verb once as followed."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "The relationship behind Saul is expressed by followed."
-        },
         {
           "tokens": [
             9
@@ -2203,6 +2191,12 @@
             14
           ],
           "reason": "BSB omits the resumed description of the three sons who went into battle."
+        },
+        {
+          "tokens": [
+            0
+          ],
+          "reason": "BSB states the going once, as \"had followed\" on הָלְכוּ אַחֲרֵי (rules 42, 57)."
         }
       ],
       "unmappedTarget": [
@@ -2251,43 +2245,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "three",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "The",
-              "occurrence": 0
-            },
-            {
-              "text": "oldest",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "had followed",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
@@ -2307,16 +2264,45 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            5,
             6
           ],
-          "reason": "The relationship of going after Saul is expressed by followed."
+          "targetPhrases": [
+            {
+              "text": "had followed",
+              "occurrence": 0
+            }
+          ],
+          "note": "הָלְכוּ אַחֲרֵי, \"went after\", is rendered together as followed (rule 20)."
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "The three",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"The three\" goes on the number (rule 58)."
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "oldest",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "17:15": {
@@ -2358,17 +2344,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "to tend",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
@@ -2391,24 +2366,39 @@
         },
         {
           "sourceTokens": [
-            9,
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "in Bethlehem",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1,
             2
           ],
           "targetPhrases": [
             {
               "text": "went back and forth",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "to tend",
+              "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9,
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "Bethlehem",
               "occurrence": 0
             }
           ]
@@ -3628,28 +3618,6 @@
         },
         {
           "sourceTokens": [
-            15
-          ],
-          "targetPhrases": [
-            {
-              "text": "which",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "also heard",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             17
           ],
           "targetPhrases": [
@@ -3696,11 +3664,24 @@
         },
         {
           "sourceTokens": [
-            14
+            14,
+            15
           ],
           "targetPhrases": [
             {
               "text": "usual words",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"usual words\" renders כַּדְּבָרִים הָאֵלֶּה, \"words like these\"."
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "heard",
               "occurrence": 0
             }
           ]
@@ -3712,6 +3693,16 @@
           "text": "his",
           "occurrence": 0,
           "reason": "BSB supplies the possessive on the words."
+        },
+        {
+          "text": "which",
+          "occurrence": 0,
+          "reason": "BSB recasts \"and David heard\" as a relative clause and supplies its object as \"which\"."
+        },
+        {
+          "text": "also",
+          "occurrence": 0,
+          "reason": "BSB supplies \"also\"; the Hebrew has no גַּם here."
         }
       ]
     },
@@ -5157,17 +5148,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "toward",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -5251,15 +5231,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "toward",
+              "occurrence": 0
+            }
+          ],
+          "note": "אֶל־מוּל, \"to the front of\", is rendered \"toward\" (rule 20)."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "BSB gives the two directional words once as toward."
-        },
         {
           "tokens": [
             7
@@ -5475,28 +5462,6 @@
         },
         {
           "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "Philistine",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "this",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -5519,17 +5484,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "on account of",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -5541,7 +5495,21 @@
         },
         {
           "sourceTokens": [
-            12
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "on account of this Philistine",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB names the referent of the suffix of עָלָיו, \"on him\"."
+        },
+        {
+          "sourceTokens": [
+            12,
+            13,
+            14
           ],
           "targetPhrases": [
             {
@@ -5549,7 +5517,7 @@
               "occurrence": 0
             }
           ],
-          "note": "BSB expresses the accompaniment relation as the object of fight."
+          "note": "BSB renders עִם הַפְּלִשְׁתִּי הַזֶּה, \"with this Philistine\", as the object \"him\"."
         }
       ],
       "unmappedSource": [],
@@ -5686,18 +5654,6 @@
         },
         {
           "sourceTokens": [
-            4,
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "You cannot",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             13
           ],
           "targetPhrases": [
@@ -5715,6 +5671,28 @@
           "targetPhrases": [
             {
               "text": "a warrior",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "You",
               "occurrence": 0
             }
           ]
@@ -6395,28 +6373,6 @@
         },
         {
           "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "Philistine",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "of this",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             14
           ],
           "targetPhrases": [
@@ -6485,6 +6441,32 @@
             },
             {
               "text": "be",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
+              "text": "Philistine",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "this",
               "occurrence": 0
             }
           ]
@@ -6907,18 +6889,6 @@
         },
         {
           "sourceTokens": [
-            15,
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "I cannot",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             20
           ],
           "targetPhrases": [
@@ -6944,6 +6914,28 @@
             {
               "text": "to",
               "occurrence": 3
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
             }
           ]
         }
@@ -7012,17 +7004,6 @@
           "targetPhrases": [
             {
               "text": "in his hand",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "selected",
               "occurrence": 0
             }
           ]
@@ -7139,17 +7120,6 @@
         },
         {
           "sourceTokens": [
-            19
-          ],
-          "targetPhrases": [
-            {
-              "text": "he approached",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             21
           ],
           "targetPhrases": [
@@ -7195,26 +7165,40 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "selected",
+              "occurrence": 0
+            }
+          ],
+          "note": "לוֹ, \"for himself\", next to the verb, is absorbed by \"selected\" (rule 57)."
+        },
+        {
+          "sourceTokens": [
+            19,
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "he approached",
+              "occurrence": 0
+            }
+          ],
+          "note": "אֶל, next to the verb, is absorbed by \"approached\" (rule 57)."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            4
-          ],
-          "reason": "BSB leaves the reflexive beneficiary implicit after selected."
-        },
-        {
-          "tokens": [
             14
           ],
           "reason": "BSB expresses the ownership via a possessive, leaving the relative word implicit."
-        },
-        {
-          "tokens": [
-            20
-          ],
-          "reason": "BSB uses a direct object after approached."
         }
       ],
       "unmappedTarget": [
@@ -7279,17 +7263,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "closer and closer",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -7321,16 +7294,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
-            2
+          "sourceTokens": [
+            2,
+            3
           ],
-          "reason": "BSB states the repeated motion verb once."
+          "targetPhrases": [
+            {
+              "text": "closer and closer",
+              "occurrence": 0
+            }
+          ],
+          "note": "הֹלֵךְ וְקָרֵב, \"going and drawing near\", is rendered as one progressive phrase."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "his",
@@ -9648,17 +9627,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the Philistines",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -9705,15 +9673,31 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "the Philistines",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "The relation after the Philistines is implicit in the pursuit noun and its object."
-        },
         {
           "tokens": [
             7

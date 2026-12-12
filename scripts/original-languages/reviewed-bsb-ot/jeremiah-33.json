@@ -117,10 +117,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Jeremiah",
+              "text": "him",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names Jeremiah in the while-clause and renders this name as “him”."
         },
         {
           "sourceTokens": [
@@ -132,10 +133,11 @@
               "occurrence": 0
             },
             {
-              "text": "him",
+              "text": "Jeremiah",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names Jeremiah for the pronoun הוּא (rule 44)."
         }
       ],
       "unmappedSource": [
@@ -224,7 +226,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and established it",
+              "text": "established it",
               "occurrence": 0
             }
           ]
@@ -250,25 +252,26 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "who made",
-              "occurrence": 0
-            }
-          ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "Variant place jer-33-2: BSB does not render the Masoretic עֹשָׂהּ “who made it” (rule 12)."
+        }
+      ],
       "unmappedTarget": [
         {
-          "text": "the earth",
+          "text": "and",
           "occurrence": 0,
-          "reason": "BSB adopts the explicit object written in Swete 40:2. The written Hebrew verb has an object suffix meaning it without a separate earth noun."
+          "reason": "BSB joins the infinitive with “and”; there is no ו."
+        },
+        {
+          "text": "who made the earth",
+          "occurrence": 0,
+          "reason": "Variant place jer-33-2: BSB follows the Septuagint, “who made the earth”."
         },
         {
           "text": "is",
@@ -486,6 +489,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "city",
               "occurrence": 0
             }
@@ -497,8 +504,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "of this",
-              "occurrence": 0
+              "text": "this",
+              "occurrence": 1
             }
           ]
         },
@@ -656,8 +663,13 @@
             {
               "text": "and to fill",
               "occurrence": 0
+            },
+            {
+              "text": "those places",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix “them”."
         },
         {
           "sourceTokens": [
@@ -827,13 +839,7 @@
           "reason": "BSB begins an independent statement of the hiding rather than retaining the Hebrew relative and connective."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "those places",
-          "occurrence": 0,
-          "reason": "BSB spells out what is filled where Hebrew marks the referent with an object suffix."
-        }
-      ]
+      "unmappedTarget": []
     },
     "33:6": {
       "sourceText": "הִנְנִ֧י מַעֲלֶה־לָּ֛הּ אֲרֻכָ֥ה וּמַרְפֵּ֖א וּרְפָאתִ֑ים וְגִלֵּיתִ֣י לָהֶ֔ם עֲתֶ֥רֶת שָׁל֖וֹם וֶאֱמֶֽת׃",
@@ -845,7 +851,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Nevertheless",
+              "text": "Nevertheless, I",
               "occurrence": 0
             }
           ]
@@ -856,7 +862,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will bring",
+              "text": "will bring",
               "occurrence": 0
             }
           ]
@@ -902,8 +908,13 @@
             {
               "text": "and I will heal",
               "occurrence": 0
+            },
+            {
+              "text": "people",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix “them” as “people”."
         },
         {
           "sourceTokens": [
@@ -964,9 +975,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "its people",
+          "text": "its",
           "occurrence": 0,
-          "reason": "BSB makes the plural referent of the healing explicit. The Hebrew represents them in the suffix of heal."
+          "reason": "BSB supplies the possessive (rule 28)."
         }
       ]
     },
@@ -1147,7 +1158,8 @@
               "text": "all",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written לכול; read לְכָל; BSB's “all” fits both."
         },
         {
           "sourceTokens": [
@@ -1341,7 +1353,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will hear",
+              "text": "will hear of",
               "occurrence": 0
             }
           ]
@@ -1352,8 +1364,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "of all",
-              "occurrence": 0
+              "text": "all",
+              "occurrence": 1
             }
           ]
         },
@@ -1823,6 +1835,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "is",
+              "occurrence": 1
+            }
+          ],
+          "note": "The pronoun הוּא serves as the copula (rule 35)."
         }
       ],
       "unmappedSource": [
@@ -1831,20 +1855,9 @@
             7
           ],
           "reason": "BSB uses a contact relative to introduce what is said of the place."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "Hebrew has a resumptive pronoun after the predicate adjective. English keeps the place as the understood subject of the relative."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "is",
-          "occurrence": 1,
-          "reason": "BSB supplies a copula to describe the place as a wasteland."
-        },
         {
           "text": "by",
           "occurrence": 0,
@@ -1928,8 +1941,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "and the voices",
-              "occurrence": 0
+              "text": "the voices",
+              "occurrence": 1
             }
           ]
         },
@@ -1950,7 +1963,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Give thanks",
+              "text": "Give thanks to",
               "occurrence": 0
             }
           ]
@@ -1961,8 +1974,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the LORD",
-              "occurrence": 0
+              "text": "the LORD",
+              "occurrence": 1
             }
           ]
         },
@@ -2029,6 +2042,10 @@
             {
               "text": "of those bringing",
               "occurrence": 0
+            },
+            {
+              "text": "into",
+              "occurrence": 0
             }
           ]
         },
@@ -2049,7 +2066,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "into the house",
+              "text": "the house",
               "occurrence": 0
             }
           ]
@@ -2150,10 +2167,6 @@
             {
               "text": "the voices",
               "occurrence": 0
-            },
-            {
-              "text": "of",
-              "occurrence": 1
             }
           ]
         },
@@ -2163,7 +2176,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the bride",
+              "text": "of the bride",
               "occurrence": 0
             }
           ]
@@ -2201,6 +2214,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "BSB joins the third item with “and”; this קוֹל has no ו."
+        },
         {
           "text": "is",
           "occurrence": 0,
@@ -2608,7 +2626,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the one who counts them",
+              "text": "of the one who counts",
               "occurrence": 0
             }
           ]
@@ -2670,7 +2688,13 @@
           "reason": "Hebrew repeats the city noun for the foothills. English shares the earlier phrase “cities of.”"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "BSB supplies the object."
+        }
+      ]
     },
     "33:14": {
       "sourceText": "הִנֵּ֛ה יָמִ֥ים בָּאִ֖ים נְאֻם־יְהוָ֑ה וַהֲקִֽמֹתִי֙ אֶת־הַדָּבָ֣ר הַטּ֔וֹב אֲשֶׁ֥ר דִּבַּ֛רְתִּי אֶל־בֵּ֥ית יִשְׂרָאֵ֖ל וְעַל־בֵּ֥ית יְהוּדָֽה׃",
@@ -3875,7 +3899,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "who are priests",
+              "text": "priests",
               "occurrence": 0
             }
           ]
@@ -3939,6 +3963,11 @@
       ],
       "unmappedTarget": [
         {
+          "text": "who are",
+          "occurrence": 0,
+          "reason": "BSB supplies the relative and copula, as in 33:18."
+        },
+        {
           "text": "then",
           "occurrence": 0,
           "reason": "BSB explicitly signals the result of the preceding conditional. The Hebrew gives the additive marker also."
@@ -3962,8 +3991,13 @@
             {
               "text": "As",
               "occurrence": 0
+            },
+            {
+              "text": "as",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB states the one אֲשֶׁר again before the sand."
         },
         {
           "sourceTokens": [
@@ -4077,22 +4111,11 @@
         },
         {
           "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "David",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             14
           ],
           "targetPhrases": [
             {
-              "text": "of My servant",
+              "text": "My servant",
               "occurrence": 0
             }
           ]
@@ -4155,6 +4178,21 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
+              "text": "David",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -4165,13 +4203,7 @@
           "reason": "Hebrew marks the descendants as the definite object of multiplication. BSB places them after multiply."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "as",
-          "occurrence": 0,
-          "reason": "The Hebrew uses the same comparison with both the heavens and the sand. BSB repeats as to introduce the second term."
-        }
-      ]
+      "unmappedTarget": []
     },
     "33:23": {
       "sourceText": "וַֽיְהִי֙ דְּבַר־יְהוָ֔ה אֶֽל־יִרְמְיָ֖הוּ לֵאמֹֽר׃",
@@ -4323,7 +4355,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "He had chosen",
+              "text": "had chosen",
               "occurrence": 0
             }
           ]
@@ -4334,10 +4366,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "The LORD",
+              "text": "He",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders this יְהוָה as “He” and names the LORD as the subject of וַיִּמְאָסֵם."
         },
         {
           "sourceTokens": [
@@ -4367,7 +4400,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "So they despise",
+              "text": "they despise",
               "occurrence": 0
             }
           ]
@@ -4430,6 +4463,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "So",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -4453,18 +4497,17 @@
         },
         {
           "tokens": [
-            14
-          ],
-          "reason": "Hebrew marks the people as the direct object of despising. BSB places them directly after despise."
-        },
-        {
-          "tokens": [
             20
           ],
           "reason": "BSB expresses the perspective of the observers through the supplied regard clause."
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "The LORD",
+          "occurrence": 0,
+          "reason": "The subject of וַיִּמְאָסֵם is given by its verb ending (rule 14)."
+        },
         {
           "text": "and",
           "occurrence": 0,
@@ -4564,7 +4607,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and the fixed order",
+              "text": "the fixed order",
               "occurrence": 0
             }
           ]
@@ -4626,7 +4669,13 @@
           "reason": "BSB states the shared negation once for both the covenant with day and night and the setting of the natural order."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "BSB joins the third item with “and”; חֻקּוֹת has no ו."
+        }
+      ]
     },
     "33:26": {
       "sourceText": "גַּם־זֶ֣רַע יַעֲקוֹב֩ וְדָוִ֨ד עַבְדִּ֜י אֶמְאַ֗ס מִקַּ֤חַת מִזַּרְעוֹ֙ מֹֽשְׁלִ֔ים אֶל־זֶ֥רַע אַבְרָהָ֖ם יִשְׂחָ֣ק וְיַעֲקֹ֑ב כִּֽי־אשוב אֶת־שְׁבוּתָ֖ם וְרִחַמְתִּֽים׃",
@@ -4660,7 +4709,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and",
+              "text": "and of",
               "occurrence": 0
             },
             {
@@ -4675,7 +4724,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of My servant",
+              "text": "My servant",
               "occurrence": 0
             }
           ]
@@ -4785,16 +4834,21 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will restore them",
+              "text": "I will restore",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אשוב; read אָשִׁיב “I will restore”, which BSB renders."
         },
         {
           "sourceTokens": [
             17
           ],
           "targetPhrases": [
+            {
+              "text": "them",
+              "occurrence": 0
+            },
             {
               "text": "from captivity",
               "occurrence": 0

@@ -25,8 +25,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            2
+            0
           ],
           "targetPhrases": [
             {
@@ -40,7 +39,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            2
+          ],
+          "reason": "וַיֹּאמַר \"and said\" has no English of its own after \"replied\" (rule 49)."
+        }
+      ],
       "unmappedTarget": []
     },
     "6:2": {
@@ -83,17 +89,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "my calamity",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -105,22 +100,38 @@
         },
         {
           "sourceTokens": [
-            6
+            7
           ],
           "targetPhrases": [
             {
-              "text": "and placed",
+              "text": "with",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            7
+            4
           ],
           "targetPhrases": [
             {
-              "text": "with",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "my calamity",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written והיתי; read וְהַוָּתִי \"and my calamity\", which BSB renders; its ו gives \"and\" (rule 15)."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "placed",
               "occurrence": 0
             }
           ]
@@ -996,17 +1007,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "I should still hope",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -1049,6 +1049,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "I should",
+              "occurrence": 0
+            },
+            {
+              "text": "hope",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -1057,6 +1072,11 @@
           "text": "is",
           "occurrence": 0,
           "reason": "supplied copula"
+        },
+        {
+          "text": "still",
+          "occurrence": 0,
+          "reason": "Supplied; the Hebrew has no עוֹד here."
         }
       ]
     },
@@ -1082,17 +1102,6 @@
           "targetPhrases": [
             {
               "text": "my flesh",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Is",
               "occurrence": 0
             }
           ]
@@ -1142,7 +1151,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            0
+          ],
+          "reason": "The question particle אִם has no English of its own; the English marks the question by word order."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "like",
@@ -1153,6 +1169,11 @@
           "text": "made of",
           "occurrence": 0,
           "reason": "material relationship made explicit in English"
+        },
+        {
+          "text": "Is",
+          "occurrence": 0,
+          "reason": "Supplied copula in a verbless question (rules 14, 37)."
         }
       ]
     },
@@ -1251,17 +1272,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "A despairing man",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -1318,16 +1328,26 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "A despairing man",
+              "occurrence": 0
+            },
+            {
+              "text": "should have",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ל of לַמָּס \"to the despairing\" gives the possession \"should have\", as לוֹ \"he owns\" in 1:10."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "should have",
-          "occurrence": 0,
-          "reason": "English obligation supplied to the nominal clause"
-        }
-      ]
+      "unmappedTarget": []
     },
     "6:15": {
       "sourceText": "אַ֭חַי בָּגְד֣וּ כְמוֹ־נָ֑חַל כַּאֲפִ֖יק נְחָלִ֣ים יַעֲבֹֽרוּ׃",
@@ -1519,14 +1539,30 @@
         },
         {
           "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "ceasing",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             0
           ],
           "targetPhrases": [
             {
               "text": "in the",
               "occurrence": 0
+            },
+            {
+              "text": "season",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "בְּעֵת \"at the time\"."
         },
         {
           "sourceTokens": [
@@ -1534,18 +1570,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "dry season",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "ceasing",
+              "text": "dry",
               "occurrence": 0
             }
           ]
@@ -1881,25 +1906,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "no",
+              "text": "of no help",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written לא \"not\", which BSB follows (\"you are nothing\"); read לוֹ \"to it\" (rule 38)."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "of",
-          "occurrence": 0,
-          "reason": "supplied English construction"
-        },
-        {
-          "text": "help",
-          "occurrence": 0,
-          "reason": "explicates the qere negative predicate"
-        }
-      ]
+      "unmappedTarget": []
     },
     "6:22": {
       "sourceText": "הֲֽכִי־אָ֭מַרְתִּי הָ֣בוּ לִ֑י וּ֝מִכֹּחֲכֶ֗ם שִׁחֲד֥וּ בַעֲדִֽי׃",
@@ -2180,17 +2195,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "painful",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -2258,16 +2262,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "painful are",
+              "occurrence": 0
+            }
+          ],
+          "note": "The niphal נִמְרְצוּ \"are grievous\" is a verb, so \"are\" is its own."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "supplied copula"
-        }
-      ]
+      "unmappedTarget": []
     },
     "6:26": {
       "sourceText": "הַלְהוֹכַ֣ח מִלִּ֣ים תַּחְשֹׁ֑בוּ וּ֝לְר֗וּחַ אִמְרֵ֥י נֹאָֽשׁ׃",
@@ -2428,24 +2438,19 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
               "text": "and barter away",
               "occurrence": 0
             }
-          ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            5
           ],
-          "reason": "target of the bargaining rendered by the English direct-object construction"
+          "note": "וְתִכְרוּ עַל \"and bargain over\" (rule 57)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "6:28": {
@@ -2520,20 +2525,13 @@
         },
         {
           "sourceTokens": [
-            6
+            7
           ],
           "targetPhrases": [
             {
               "text": "Would",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
+            },
             {
               "text": "I lie",
               "occurrence": 0
@@ -2541,7 +2539,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            6
+          ],
+          "reason": "The oath particle אִם, which BSB turns into a question; \"Would\" is the verb's auxiliary (rule 31)."
+        }
+      ],
       "unmappedTarget": []
     },
     "6:29": {
@@ -2583,11 +2588,22 @@
         },
         {
           "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "my righteousness",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             2
           ],
           "targetPhrases": [
             {
-              "text": "not",
+              "text": "do not",
               "occurrence": 0
             }
           ]
@@ -2597,10 +2613,6 @@
             3
           ],
           "targetPhrases": [
-            {
-              "text": "do",
-              "occurrence": 0
-            },
             {
               "text": "be",
               "occurrence": 0
@@ -2616,18 +2628,8 @@
               "text": "Reconsider",
               "occurrence": 1
             }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
           ],
-          "targetPhrases": [
-            {
-              "text": "my righteousness",
-              "occurrence": 0
-            }
-          ]
+          "note": "Written ושבי; read וְשׁוּבוּ \"and turn back\", which BSB renders."
         }
       ],
       "unmappedSource": [
@@ -2691,17 +2693,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "Can",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -2724,17 +2715,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "discern",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
@@ -2743,9 +2723,31 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "Can",
+              "occurrence": 0
+            },
+            {
+              "text": "discern",
+              "occurrence": 0
+            }
+          ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "The question particle אִם \"or\" has no English of its own; \"Can\" is the verb's auxiliary (rule 31)."
+        }
+      ],
       "unmappedTarget": []
     }
   }

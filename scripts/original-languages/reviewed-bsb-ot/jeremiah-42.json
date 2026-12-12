@@ -633,7 +633,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I have heard you",
+              "text": "I have heard",
               "occurrence": 0
             }
           ]
@@ -644,7 +644,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will surely",
+              "text": "I",
+              "occurrence": 1
+            },
+            {
+              "text": "surely",
               "occurrence": 0
             }
           ]
@@ -655,10 +659,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "will",
+              "occurrence": 0
+            },
+            {
               "text": "pray",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The future auxiliary goes with the participle (rule 30)."
         },
         {
           "sourceTokens": [
@@ -845,7 +854,13 @@
           "reason": "object pronoun implicit in the answer clause"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "you",
+          "occurrence": 0,
+          "reason": "supplied object with no Hebrew word or suffix"
+        }
+      ]
     },
     "42:5": {
       "sourceText": "וְהֵ֙מָּה֙ אָמְר֣וּ אֶֽל־יִרְמְיָ֔הוּ יְהִ֤י יְהוָה֙ בָּ֔נוּ לְעֵ֖ד אֱמֶ֣ת וְנֶאֱמָ֑ן אִם־לֹ֡א כְּֽכָל־הַ֠דָּבָר אֲשֶׁ֨ר יִֽשְׁלָחֲךָ֜ יְהוָ֧ה אֱלֹהֶ֛יךָ אֵלֵ֖ינוּ כֵּ֥ן נַעֲשֶֽׂה׃",
@@ -982,7 +997,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "we do not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1058,6 +1073,10 @@
             20
           ],
           "targetPhrases": [
+            {
+              "text": "we do",
+              "occurrence": 0
+            },
             {
               "text": "act upon",
               "occurrence": 0
@@ -1186,7 +1205,8 @@
               "text": "we",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written אנו; read אֲנַחְנוּ; both mean \"we\"."
         },
         {
           "sourceTokens": [
@@ -1451,14 +1471,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
               "text": "and he summoned",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The English verb absorbs the adjacent אֶל."
         },
         {
           "sourceTokens": [
@@ -1543,7 +1565,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "were with him",
+              "text": "with him",
               "occurrence": 0
             }
           ]
@@ -1607,13 +1629,18 @@
       "unmappedSource": [
         {
           "tokens": [
-            1,
             5
           ],
-          "reason": "direction of summoning made implicit by direct English objects"
+          "reason": "the second אֶל of the summoning is left out before the direct English object"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "were",
+          "occurrence": 0,
+          "reason": "supplied copula"
+        }
+      ]
     },
     "42:9": {
       "sourceText": "וַיֹּ֣אמֶר אֲלֵיהֶ֔ם כֹּֽה־אָמַ֥ר יְהוָ֖ה אֱלֹהֶ֣י יִשְׂרָאֵ֑ל אֲשֶׁ֨ר שְׁלַחְתֶּ֤ם אֹתִי֙ אֵלָ֔יו לְהַפִּ֥יל תְּחִנַּתְכֶ֖ם לְפָנָֽיו׃",
@@ -2313,7 +2340,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he will have compassion",
+              "text": "and he will have compassion on",
               "occurrence": 0
             }
           ]
@@ -2324,8 +2351,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "on you",
-              "occurrence": 0
+              "text": "you",
+              "occurrence": 1
             }
           ]
         },
@@ -2420,7 +2447,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "We will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2430,6 +2457,10 @@
             4
           ],
           "targetPhrases": [
+            {
+              "text": "We will",
+              "occurrence": 0
+            },
             {
               "text": "stay",
               "occurrence": 0
@@ -2521,7 +2552,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and if you say",
+              "text": "you say",
               "occurrence": 0
             }
           ]
@@ -2554,7 +2585,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the land",
+              "text": "the land",
               "occurrence": 0
             }
           ]
@@ -2576,7 +2607,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "we will go",
+              "text": "we will go to",
               "occurrence": 0
             }
           ]
@@ -2598,7 +2629,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "we will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2608,6 +2639,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "we will",
+              "occurrence": 1
+            },
             {
               "text": "see",
               "occurrence": 0
@@ -2631,6 +2666,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "or",
+              "occurrence": 0
+            },
+            {
               "text": "the sound",
               "occurrence": 0
             }
@@ -2653,18 +2692,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "for bread",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
               "text": "or",
+              "occurrence": 1
+            },
+            {
+              "text": "for bread",
               "occurrence": 0
             }
           ]
@@ -2677,17 +2709,6 @@
             {
               "text": "hear",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            15
-          ],
-          "targetPhrases": [
-            {
-              "text": "or",
-              "occurrence": 1
             }
           ]
         },
@@ -2729,8 +2750,27 @@
           ]
         }
       ],
-      "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedSource": [
+        {
+          "tokens": [
+            12
+          ],
+          "reason": "repeated negative stated once by \"not\" (rule 42)"
+        },
+        {
+          "tokens": [
+            15
+          ],
+          "reason": "repeated negative stated once by \"not\" (rule 42)"
+        }
+      ],
+      "unmappedTarget": [
+        {
+          "text": "and if",
+          "occurrence": 0,
+          "reason": "BSB restates the condition of 42:13"
+        }
+      ]
     },
     "42:15": {
       "sourceText": "וְעַתָּ֕ה לָכֵ֛ן שִׁמְע֥וּ דְבַר־יְהוָ֖ה שְׁאֵרִ֣ית יְהוּדָ֑ה כֹּֽה־אָמַר֩ יְהוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל אִם־אַ֠תֶּם שׂ֣וֹם תְּשִׂמ֤וּן פְּנֵיכֶם֙ לָבֹ֣א מִצְרַ֔יִם וּבָאתֶ֖ם לָג֥וּר שָֽׁם׃",
@@ -2885,7 +2925,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to go",
+              "text": "to go to",
               "occurrence": 0
             }
           ]
@@ -2896,7 +2936,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Egypt",
+              "text": "Egypt",
               "occurrence": 0
             }
           ]
@@ -3180,10 +3220,6 @@
             {
               "text": "So",
               "occurrence": 0
-            },
-            {
-              "text": "will",
-              "occurrence": 0
             }
           ]
         },
@@ -3215,7 +3251,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to go",
+              "text": "to go to",
               "occurrence": 0
             }
           ]
@@ -3226,7 +3262,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Egypt",
+              "text": "Egypt",
               "occurrence": 0
             }
           ]
@@ -3237,7 +3273,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "die",
+              "text": "will die",
               "occurrence": 0
             }
           ]
@@ -3259,7 +3295,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and famine",
+              "text": "famine",
               "occurrence": 0
             }
           ]
@@ -3439,7 +3475,13 @@
           "reason": "relative particle implicit before the English disaster clause"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "supplied list connective; בָּרָעָב has no ו"
+        }
+      ]
     },
     "42:18": {
       "sourceText": "כִּי֩ כֹ֨ה אָמַ֜ר יְהוָ֣ה צְבָאוֹת֮ אֱלֹהֵ֣י יִשְׂרָאֵל֒ כַּאֲשֶׁר֩ נִתַּ֨ךְ אַפִּ֜י וַחֲמָתִ֗י עַל־יֹֽשְׁבֵי֙ יְר֣וּשָׁלִַ֔ם כֵּ֣ן תִּתַּ֤ךְ חֲמָתִי֙ עֲלֵיכֶ֔ם בְּבֹאֲכֶ֖ם מִצְרָ֑יִם וִהְיִיתֶ֞ם לְאָלָ֤ה וּלְשַׁמָּה֙ וְלִקְלָלָ֣ה וּלְחֶרְפָּ֔ה וְלֹֽא־תִרְא֣וּ ע֔וֹד אֶת־הַמָּק֖וֹם הַזֶּֽה׃",
@@ -3616,7 +3658,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Egypt",
+              "text": "Egypt",
               "occurrence": 0
             }
           ]
@@ -3682,7 +3724,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and you will never",
+              "text": "and",
+              "occurrence": 3
+            },
+            {
+              "text": "never",
               "occurrence": 0
             }
           ]
@@ -3692,6 +3738,10 @@
             26
           ],
           "targetPhrases": [
+            {
+              "text": "you will",
+              "occurrence": 0
+            },
             {
               "text": "see",
               "occurrence": 0
@@ -3774,7 +3824,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "if you go",
+              "text": "if you go to",
               "occurrence": 0
             }
           ]
@@ -3866,7 +3916,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "go",
+              "text": "go to",
               "occurrence": 0
             }
           ]
@@ -3877,7 +3927,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Egypt",
+              "text": "Egypt",
               "occurrence": 0
             }
           ]
@@ -3966,7 +4016,8 @@
               "text": "have deceived",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written התעתים; read הִתְעֵיתֶם, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -4150,7 +4201,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "tell it",
+              "text": "tell",
               "occurrence": 0
             }
           ]
@@ -4172,7 +4223,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and we will do it",
+              "text": "and we will do",
               "occurrence": 0
             }
           ]
@@ -4214,7 +4265,18 @@
           "reason": "renewed connective left implicit before the telling imperative"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "supplied object with no Hebrew word or suffix"
+        },
+        {
+          "text": "it",
+          "occurrence": 1,
+          "reason": "supplied object with no Hebrew word or suffix"
+        }
+      ]
     },
     "42:21": {
       "sourceText": "וָאַגִּ֥ד לָכֶ֖ם הַיּ֑וֹם וְלֹ֣א שְׁמַעְתֶּ֗ם בְּקוֹל֙ יְהוָ֣ה אֱלֹֽהֵיכֶ֔ם וּלְכֹ֖ל אֲשֶׁר־שְׁלָחַ֥נִי אֲלֵיכֶֽם׃",
@@ -4259,7 +4321,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "but you have not",
+              "text": "but",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -4269,6 +4335,10 @@
             4
           ],
           "targetPhrases": [
+            {
+              "text": "you have",
+              "occurrence": 0
+            },
             {
               "text": "obeyed",
               "occurrence": 0
@@ -4336,8 +4406,12 @@
           ],
           "targetPhrases": [
             {
-              "text": "to tell you",
+              "text": "to",
               "occurrence": 0
+            },
+            {
+              "text": "you",
+              "occurrence": 2
             }
           ]
         }
@@ -4350,7 +4424,13 @@
           "reason": "relative particle implicit before the mission clause"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "tell",
+          "occurrence": 0,
+          "reason": "supplied verb for the message, as in 42:5"
+        }
+      ]
     },
     "42:22": {
       "sourceText": "וְעַתָּה֙ יָדֹ֣עַ תֵּֽדְע֔וּ כִּ֗י בַּחֶ֛רֶב בָּרָעָ֥ב וּבַדֶּ֖בֶר תָּמ֑וּתוּ בַּמָּקוֹם֙ אֲשֶׁ֣ר חֲפַצְתֶּ֔ם לָב֖וֹא לָג֥וּר שָֽׁם׃",
@@ -4395,7 +4475,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and famine",
+              "text": "famine",
               "occurrence": 0
             }
           ]
@@ -4498,7 +4578,13 @@
           "reason": "location already explicit in the preceding where"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "supplied list connective; בָּרָעָב has no ו"
+        }
+      ]
     }
   }
 }

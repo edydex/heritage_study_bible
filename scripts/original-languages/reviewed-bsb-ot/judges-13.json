@@ -1552,7 +1552,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Lord",
+              "text": "O Lord",
               "occurrence": 0
             }
           ]
@@ -1704,11 +1704,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "Supplied vocative marker."
-        },
         {
           "text": "us",
           "occurrence": 0,
@@ -1985,7 +1980,8 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
@@ -2066,12 +2062,6 @@
             6
           ],
           "reason": "The recipient is already expressed as “her husband”."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "The person to whom he appeared is implicit in the renewed appearance."
         }
       ],
       "unmappedTarget": [
@@ -2169,17 +2159,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "he asked",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             10
           ],
           "targetPhrases": [
@@ -2265,6 +2244,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "he asked",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -2278,7 +2268,7 @@
           "tokens": [
             9
           ],
-          "reason": "The addressee is implicit in the question."
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": [
@@ -2488,7 +2478,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -2537,12 +2528,6 @@
             6
           ],
           "reason": "The relative is implicit in “everything I told her”."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "The direction toward the woman is implicit in the recipient of “told”."
         }
       ],
       "unmappedTarget": [
@@ -2592,7 +2577,8 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
@@ -2750,12 +2736,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "The reference to a vine for wine is expressed as “the vine”."
-        },
         {
           "tokens": [
             16
@@ -3285,7 +3265,7 @@
               "occurrence": 0
             }
           ],
-          "note": "The BSB reflects singular qere דְבָרְךָ beside written דבריך."
+          "note": "Written דבריך; read דְבָרְךָ, which BSB renders “your word” (rule 11)."
         },
         {
           "sourceTokens": [
@@ -3318,17 +3298,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "said",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -3351,7 +3320,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -3403,6 +3373,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "said",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -3410,13 +3391,7 @@
           "tokens": [
             1
           ],
-          "reason": "The addressee is understood from the dialogue."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "The demonstrative is implicit in the question about asking why."
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": [
@@ -3819,7 +3794,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "And",
+              "text": "And when",
               "occurrence": 0
             },
             {
@@ -3998,11 +3973,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "when",
-          "occurrence": 0,
-          "reason": "Supplied temporal marker of the clause about the angel's absence."
-        },
-        {
           "text": "had been",
           "occurrence": 0,
           "reason": "Supplied copula after the stated pronoun."
@@ -4110,21 +4080,6 @@
       "sourceText": "וַתֹּ֧אמֶר ל֣וֹ אִשְׁתּ֗וֹ לוּ֩ חָפֵ֨ץ יְהוָ֤ה לַהֲמִיתֵ֙נוּ֙ לֹֽא־לָקַ֤ח מִיָּדֵ֙נוּ֙ עֹלָ֣ה וּמִנְחָ֔ה וְלֹ֥א הֶרְאָ֖נוּ אֶת־כָּל־אֵ֑לֶּה וְכָעֵ֕ת לֹ֥א הִשְׁמִיעָ֖נוּ כָּזֹֽאת׃",
       "targetText": "But his wife replied, “If the LORD had intended to kill us, He would not have accepted the burnt offering and the grain offering from our hands, nor would He have shown us all these things or spoken to us this way.”",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "But",
-              "occurrence": 0
-            },
-            {
-              "text": "replied",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             2
@@ -4319,15 +4274,24 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "But",
+              "occurrence": 0
+            },
+            {
+              "text": "replied",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The addressee is understood from the dialogue."
-        },
         {
           "tokens": [
             14
@@ -4339,6 +4303,12 @@
             17
           ],
           "reason": "The time reference is implicit in the context of these recent words."
+        },
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": []

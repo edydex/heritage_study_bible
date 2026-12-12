@@ -102,21 +102,6 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "The man then brought",
-              "occurrence": 0
-            },
-            {
-              "text": "back",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -125,10 +110,31 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "then brought",
+              "occurrence": 0
+            },
+            {
+              "text": "back",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "The man",
+          "occurrence": 0,
+          "reason": "English names the subject, whom the Hebrew gives only by the verb."
+        }
+      ]
     },
     "44:2": {
       "sourceText": "וַיֹּ֨אמֶר אֵלַ֜י יְהוָ֗ה הַשַּׁ֣עַר הַזֶּה֩ סָג֨וּר יִהְיֶ֜ה לֹ֣א יִפָּתֵ֗חַ וְאִישׁ֙ לֹא־יָ֣בֹא ב֔וֹ כִּ֛י יְהוָ֥ה אֱלֹהֵֽי־יִשְׂרָאֵ֖ל בָּ֣א ב֑וֹ וְהָיָ֖ה סָגֽוּר׃",
@@ -426,17 +432,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "to eat",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -537,6 +532,19 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6,
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "to eat",
+              "occurrence": 0
+            }
+          ],
+          "note": "לֶאֱכָול־לֶחֶם, to eat bread."
         }
       ],
       "unmappedSource": [
@@ -551,12 +559,6 @@
             2
           ],
           "reason": "The repeated prince noun is implicit after the first."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "English uses eat as an intransitive verb and leaves bread implicit."
         }
       ],
       "unmappedTarget": [
@@ -573,44 +575,11 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Then the man brought me",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
               "text": "by way",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "gate",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the north",
               "occurrence": 0
             }
           ]
@@ -747,6 +716,47 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Then",
+              "occurrence": 0
+            },
+            {
+              "text": "brought me",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
+              "text": "gate",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "the north",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -757,7 +767,13 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "the man",
+          "occurrence": 0,
+          "reason": "English names the subject, whom the Hebrew gives only by the verb."
+        }
+      ]
     },
     "44:5": {
       "sourceText": "וַיֹּ֨אמֶר אֵלַ֜י יְהֹוָ֗ה בֶּן־אָדָ֡ם שִׂ֣ים לִבְּךָ֩ וּרְאֵ֨ה בְעֵינֶ֜יךָ וּבְאָזְנֶ֣יךָ שְּׁמָ֗ע אֵ֣ת כָּל־אֲשֶׁ֤ר אֲנִי֙ מְדַבֵּ֣ר אֹתָ֔ךְ לְכָל־חֻקּ֥וֹת בֵּית־יְהוָ֖ה וּלְכָל־תורתו וְשַׂמְתָּ֤ לִבְּךָ֙ לִמְב֣וֹא הַבַּ֔יִת בְּכֹ֖ל מוֹצָאֵ֥י הַמִּקְדָּֽשׁ׃",
@@ -836,17 +852,6 @@
           "targetPhrases": [
             {
               "text": "with your eyes",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "to everything",
               "occurrence": 0
             }
           ]
@@ -948,7 +953,8 @@
               "text": "laws",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written תורתו; read תּוֹרֹתָיו, its laws, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1034,23 +1040,38 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "listen closely",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             23,
             24
           ],
           "targetPhrases": [
             {
               "text": "Take careful note",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "listen closely",
+              "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "everything",
               "occurrence": 0
             }
           ]
@@ -1076,17 +1097,6 @@
       "sourceText": "וְאָמַרְתָּ֤ אֶל־מֶ֙רִי֙ אֶל־בֵּ֣ית יִשְׂרָאֵ֔ל כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה רַב־לָכֶ֛ם מִֽכָּל־תּוֹעֲבֽוֹתֵיכֶ֖ם בֵּ֥ית יִשְׂרָאֵֽל׃",
       "targetText": "Tell the rebellious house of Israel that this is what the Lord GOD says: ‘I have had enough of all your abominations, O house of Israel.",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Tell",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             2
@@ -1218,21 +1228,32 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Tell",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1,
-            3
-          ],
-          "reason": "English Tell takes the addressee as the direct object."
-        },
-        {
-          "tokens": [
             11
           ],
           "reason": "English leaves the addressed beneficiary implicit in the demand."
+        },
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "The second אֶל repeats the first before the house of Israel."
         }
       ],
       "unmappedTarget": [
@@ -1709,17 +1730,6 @@
         },
         {
           "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "may enter",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             14
           ],
           "targetPhrases": [
@@ -1801,6 +1811,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12,
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "may enter",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1810,12 +1832,6 @@
             15
           ],
           "reason": "English conveys the universal scope through the negative and its renewed exception."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "English enter takes the destination as a direct object."
         }
       ],
       "unmappedTarget": [
@@ -1875,17 +1891,6 @@
           "targetPhrases": [
             {
               "text": "from Me",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "and who",
               "occurrence": 0
             }
           ]
@@ -1993,6 +1998,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "who",
+              "occurrence": 1
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -2001,6 +2017,11 @@
           "text": "the consequences",
           "occurrence": 0,
           "reason": "English states what is borne in the iniquity idiom."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "English supplies a connective; אֲשֶׁר has no ו."
         }
       ]
     },
@@ -3087,17 +3108,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "shall enter",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -3184,15 +3194,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "shall enter",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "English enter takes its destination as a direct object."
-        },
         {
           "tokens": [
             10
@@ -3208,44 +3224,11 @@
       "groups": [
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "When they enter",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
               "text": "the gates",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "court",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the inner",
               "occurrence": 0
             }
           ]
@@ -3307,28 +3290,6 @@
         },
         {
           "sourceTokens": [
-            15
-          ],
-          "targetPhrases": [
-            {
-              "text": "court",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the inner",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             17
           ],
           "targetPhrases": [
@@ -3376,6 +3337,70 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "When they enter",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "court",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "the inner",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 2
+            },
+            {
+              "text": "court",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "the inner",
+              "occurrence": 1
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -3384,12 +3409,6 @@
             0
           ],
           "reason": "The broad event formula is implicit before the condition."
-        },
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "English enter takes its destination as a direct object."
         }
       ],
       "unmappedTarget": [
@@ -3726,17 +3745,6 @@
         },
         {
           "sourceTokens": [
-            23
-          ],
-          "targetPhrases": [
-            {
-              "text": "so that they do not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             27
           ],
           "targetPhrases": [
@@ -3803,23 +3811,42 @@
         },
         {
           "sourceTokens": [
-            24
-          ],
-          "targetPhrases": [
-            {
-              "text": "transmit holiness to",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             26
           ],
           "targetPhrases": [
             {
               "text": "the people",
               "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            23
+          ],
+          "targetPhrases": [
+            {
+              "text": "so that",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            24
+          ],
+          "targetPhrases": [
+            {
+              "text": "they do",
+              "occurrence": 0
+            },
+            {
+              "text": "transmit holiness to",
+              "occurrence": 0
             }
           ]
         }
@@ -3854,18 +3881,6 @@
           "targetPhrases": [
             {
               "text": "their heads",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            6,
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "but must carefully trim",
               "occurrence": 0
             }
           ]
@@ -3936,6 +3951,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6,
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "must carefully trim",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -3957,6 +3984,11 @@
           "text": "their",
           "occurrence": 1,
           "reason": "English supplies the possessive on the bare hair noun."
+        },
+        {
+          "text": "but",
+          "occurrence": 0,
+          "reason": "English supplies a connective; the clause has no ו."
         }
       ]
     },
@@ -4010,17 +4042,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "before he enters",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
@@ -4040,6 +4061,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5,
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "before he enters",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -4048,12 +4081,6 @@
             3
           ],
           "reason": "The universal quantifier is implicit under No."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "English enter takes its destination as a direct object."
         }
       ],
       "unmappedTarget": []
@@ -4064,44 +4091,11 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "a widow",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
               "text": "or a divorced woman",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "And they shall not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "marry",
               "occurrence": 0
             }
           ]
@@ -4191,6 +4185,47 @@
           "targetPhrases": [
             {
               "text": "or a widow",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "And",
+              "occurrence": 0
+            },
+            {
+              "text": "a widow",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "they shall",
+              "occurrence": 0
+            },
+            {
+              "text": "marry",
               "occurrence": 0
             }
           ]
@@ -4400,7 +4435,8 @@
               "text": "as judges",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written לשפט, to judge; read לְמִשְׁפָּט, for judgment; BSB's as judges fits both."
         },
         {
           "sourceTokens": [
@@ -4503,7 +4539,8 @@
               "text": "judge",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ושפטהו, and they shall judge it, which gives BSB's and; read יִשְׁפְּטוּהוּ."
         },
         {
           "sourceTokens": [
@@ -5334,28 +5371,6 @@
         },
         {
           "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "the priests",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "will belong to",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -5449,6 +5464,28 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "to the priests",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "will belong",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -5495,17 +5532,6 @@
           "targetPhrases": [
             {
               "text": "or torn",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "bird",
               "occurrence": 0
             }
           ]
@@ -5568,16 +5594,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
-            3
+          "sourceTokens": [
+            3,
+            4
           ],
-          "reason": "English promotes the partitive bird class to the object itself."
+          "targetPhrases": [
+            {
+              "text": "bird",
+              "occurrence": 0
+            }
+          ],
+          "note": "מִן־הָעוֹף, of the birds."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "by wild beasts",

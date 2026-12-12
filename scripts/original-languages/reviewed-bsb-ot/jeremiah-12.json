@@ -84,6 +84,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "about",
+              "occurrence": 0
+            },
+            {
               "text": "I wish to contend",
               "occurrence": 0
             }
@@ -108,8 +112,13 @@
             {
               "text": "Why",
               "occurrence": 0
+            },
+            {
+              "text": "Why",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB asks why again in the parallel question (rule 32)."
         },
         {
           "sourceTokens": [
@@ -128,6 +137,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "does",
+              "occurrence": 0
+            },
+            {
               "text": "prosper",
               "occurrence": 0
             }
@@ -138,6 +151,10 @@
             14
           ],
           "targetPhrases": [
+            {
+              "text": "do",
+              "occurrence": 0
+            },
             {
               "text": "live at ease",
               "occurrence": 0
@@ -150,7 +167,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -161,7 +178,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "about Your judgments",
+              "text": "judgments",
               "occurrence": 0
             }
           ]
@@ -204,24 +221,14 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "O",
+          "text": "Your",
           "occurrence": 0,
-          "reason": "English vocative marker"
+          "reason": "מִשְׁפָּטִים has no suffix (rule 28)."
         },
         {
           "text": "are",
           "occurrence": 0,
           "reason": "supplied copula"
-        },
-        {
-          "text": "does",
-          "occurrence": 0,
-          "reason": "question auxiliary for prosper"
-        },
-        {
-          "text": "Why do",
-          "occurrence": 0,
-          "reason": "cause and question supplied from the parallel clause"
         }
       ]
     },
@@ -438,8 +445,13 @@
             {
               "text": "Drag away",
               "occurrence": 0
+            },
+            {
+              "text": "the wicked",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix them (rule 36)."
         },
         {
           "sourceTokens": [
@@ -502,7 +514,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -520,18 +532,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
-        {
-          "text": "the wicked",
-          "occurrence": 0,
-          "reason": "BSB names the implied object of dragging"
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:4": {
       "sourceText": "עַד־מָתַי֙ תֶּאֱבַ֣ל הָאָ֔רֶץ וְעֵ֥שֶׂב כָּל־הַשָּׂדֶ֖ה יִיבָ֑שׁ מֵרָעַ֣ת יֹֽשְׁבֵי־בָ֗הּ סָפְתָ֤ה בְהֵמוֹת֙ וָע֔וֹף כִּ֣י אָמְר֔וּ לֹ֥א יִרְאֶ֖ה אֶת־אַחֲרִיתֵֽנוּ׃",
@@ -631,7 +632,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "He cannot",
+              "text": "cannot",
               "occurrence": 0
             }
           ]
@@ -641,6 +642,10 @@
             17
           ],
           "targetPhrases": [
+            {
+              "text": "He",
+              "occurrence": 0
+            },
             {
               "text": "see",
               "occurrence": 0
@@ -859,6 +864,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "If",
+              "occurrence": 1
+            },
+            {
               "text": "in",
               "occurrence": 0
             },
@@ -958,13 +967,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "If",
-          "occurrence": 1,
-          "reason": "supplied English condition parallel to the footmen question"
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:6": {
       "sourceText": "כִּ֧י גַם־אַחֶ֣יךָ וּבֵית־אָבִ֗יךָ גַּם־הֵ֙מָּה֙ בָּ֣גְדוּ בָ֔ךְ גַּם־הֵ֛מָּה קָרְא֥וּ אַחֲרֶ֖יךָ מָלֵ֑א אַל־תַּאֲמֵ֣ן בָּ֔ם כִּֽי־יְדַבְּר֥וּ אֵלֶ֖יךָ טוֹבֽוֹת׃",
@@ -1178,7 +1181,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "not",
+              "text": "Do not",
               "occurrence": 0
             }
           ]
@@ -1188,10 +1191,6 @@
             15
           ],
           "targetPhrases": [
-            {
-              "text": "Do",
-              "occurrence": 0
-            },
             {
               "text": "trust",
               "occurrence": 0
@@ -1450,7 +1449,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "like a speckled",
+              "text": "a speckled",
               "occurrence": 0
             }
           ]
@@ -1609,6 +1608,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "like",
+          "occurrence": 0,
+          "reason": "supplied comparison; there is no כ."
+        },
         {
           "text": "other",
           "occurrence": 0,
@@ -2410,7 +2414,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I bequeathed",
+              "text": "I bequeathed to",
               "occurrence": 0
             }
           ]
@@ -2509,7 +2513,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to My people",
+              "text": "My people",
               "occurrence": 0
             }
           ]
@@ -2520,8 +2524,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "I am about to",
-              "occurrence": 0
+              "text": "I",
+              "occurrence": 1
             }
           ]
         },
@@ -2531,7 +2535,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "uproot them",
+              "text": "am about to uproot them",
               "occurrence": 0
             }
           ]
@@ -2769,6 +2773,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "As surely as",
+              "occurrence": 0
+            },
+            {
               "text": "lives",
               "occurrence": 0
             }
@@ -2910,11 +2918,6 @@
           "reason": "supplied introducer before the oath"
         },
         {
-          "text": "As surely as",
-          "occurrence": 0,
-          "reason": "English oath introduction"
-        },
-        {
           "text": "once",
           "occurrence": 0,
           "reason": "supplied temporal qualifier"
@@ -2964,7 +2967,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and destroy it",
+              "text": "and destroy",
               "occurrence": 0
             }
           ]
@@ -3034,8 +3037,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will uproot it",
-              "occurrence": 0
+              "text": "I will uproot",
+              "occurrence": 1
             }
           ]
         }
@@ -3048,7 +3051,18 @@
           "reason": "unrendered direct-object marker"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 1,
+          "reason": "supplied object (rule 27)."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "supplied object (rule 27)."
+        }
+      ]
     }
   }
 }

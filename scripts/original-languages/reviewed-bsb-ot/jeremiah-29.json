@@ -758,10 +758,6 @@
             {
               "text": "were carried away",
               "occurrence": 0
-            },
-            {
-              "text": "to",
-              "occurrence": 1
             }
           ]
         },
@@ -771,7 +767,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Babylon",
+              "text": "to Babylon",
               "occurrence": 0
             }
           ]
@@ -1267,8 +1263,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "you too",
-              "occurrence": 0
+              "text": "you",
+              "occurrence": 1
             }
           ]
         },
@@ -1292,7 +1288,13 @@
           "reason": "Hebrew marks the city's prosperity as a direct object. BSB places the noun phrase after seek."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "too",
+          "occurrence": 0,
+          "reason": "BSB adds “too” to mark the parallel; the Hebrew has no גַּם."
+        }
+      ]
     },
     "29:8": {
       "sourceText": "כִּי֩ כֹ֨ה אָמַ֜ר יְהוָ֤ה צְבָאוֹת֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל אַל־יַשִּׁ֧יאוּ לָכֶ֛ם נְבִֽיאֵיכֶ֛ם אֲשֶׁר־בְּקִרְבְּכֶ֖ם וְקֹֽסְמֵיכֶ֑ם וְאַֽל־תִּשְׁמְעוּ֙ אֶל־חֲלֹמֹ֣תֵיכֶ֔ם אֲשֶׁ֥ר אַתֶּ֖ם מַחְלְמִֽים׃",
@@ -1712,6 +1714,7 @@
         },
         {
           "sourceTokens": [
+            5,
             6
           ],
           "targetPhrases": [
@@ -1719,7 +1722,8 @@
               "text": "are complete",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "לְפִי מְלֹאת is literally “according to the completing of”."
         },
         {
           "sourceTokens": [
@@ -1856,12 +1860,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "The temporal formula “according to the fullness of” is explicit in Hebrew and simplified to “when … are complete.”"
-        },
         {
           "tokens": [
             13
@@ -2052,10 +2050,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "prosper",
+              "text": "to prosper",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the construct “plans of peace” as “plans to prosper”."
         },
         {
           "sourceTokens": [
@@ -2085,11 +2084,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "to",
-          "occurrence": 0,
-          "reason": "BSB recasts the quality of the plans as a purpose infinitive."
-        },
-        {
           "text": "you",
           "occurrence": 1,
           "reason": "BSB says who will be prospered, explicit in translation and understood from the preceding phrase in the source."
@@ -2111,7 +2105,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Then you will call",
+              "text": "Then you will call upon",
               "occurrence": 0
             }
           ]
@@ -2122,7 +2116,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "upon Me",
+              "text": "Me",
               "occurrence": 0
             }
           ]
@@ -2218,7 +2212,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and find Me",
+              "text": "and find",
               "occurrence": 0
             }
           ]
@@ -2269,7 +2263,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Me",
+          "occurrence": 1,
+          "reason": "BSB supplies the object; וּמְצָאתֶם has no suffix."
+        }
+      ]
     },
     "29:14": {
       "sourceText": "וְנִמְצֵ֣אתִי לָכֶם֮ נְאֻם־יְהוָה֒ וְשַׁבְתִּ֣י אֶת־שביתכם וְקִבַּצְתִּ֣י אֶ֠תְכֶם מִֽכָּל־הַגּוֹיִ֞ם וּמִכָּל־הַמְּקוֹמ֗וֹת אֲשֶׁ֨ר הִדַּ֧חְתִּי אֶתְכֶ֛ם שָׁ֖ם נְאֻם־יְהוָ֑ה וַהֲשִׁבֹתִ֣י אֶתְכֶ֔ם אֶל־הַ֨מָּק֔וֹם אֲשֶׁר־הִגְלֵ֥יתִי אֶתְכֶ֖ם מִשָּֽׁם׃",
@@ -2325,7 +2325,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and I will restore you",
+              "text": "and I will restore",
               "occurrence": 0
             }
           ]
@@ -2336,10 +2336,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "you",
+              "occurrence": 1
+            },
+            {
               "text": "from captivity",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שביתכם; read שְׁבוּתְכֶם; BSB's “you … from captivity” renders “your captivity” and fits both."
         },
         {
           "sourceTokens": [
@@ -3222,7 +3227,8 @@
               "text": "a horror",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written לזועה; read לְזַעֲוָה; BSB's “horror” fits both."
         },
         {
           "sourceTokens": [
@@ -4187,7 +4193,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "this curse",
+              "text": "curse",
               "occurrence": 0
             }
           ]
@@ -4217,16 +4223,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             8
           ],
-          "reason": "BSB's colon announces the curse in place of the explicit saying formula."
+          "targetPhrases": [
+            {
+              "text": "this",
+              "occurrence": 0
+            }
+          ],
+          "note": "“this” points to the curse that לֵאמֹר introduces."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "are",
@@ -4441,7 +4452,8 @@
               "text": "He who knows",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הו ידע; read הַיּוֹדֵעַ “the one who knows”, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -5038,6 +5050,7 @@
         },
         {
           "sourceTokens": [
+            11,
             12
           ],
           "targetPhrases": [
@@ -5054,12 +5067,6 @@
             5
           ],
           "reason": "BSB leaves Jehoiada's title implicit after naming the office in the same clause."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "The Hebrew noun “man” is carried within the English compound madman."
         }
       ],
       "unmappedTarget": [
@@ -5198,6 +5205,10 @@
             {
               "text": "he has sent",
               "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 0
             }
           ]
         },
@@ -5321,6 +5332,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "the exile",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB names the referent of the pronoun הִיא."
         }
       ],
       "unmappedSource": [
@@ -5338,12 +5361,6 @@
         },
         {
           "tokens": [
-            8
-          ],
-          "reason": "BSB identifies what is lengthy with an explicit noun phrase in place of the source pronoun."
-        },
-        {
-          "tokens": [
             15
           ],
           "reason": "Hebrew marks the fruit as a direct object. BSB places it after eat."
@@ -5351,19 +5368,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "in",
-          "occurrence": 0,
-          "reason": "English supplies a location marker before bare Babylon."
-        },
-        {
           "text": "Since",
           "occurrence": 0,
           "reason": "BSB gives the prediction a causal relation to the commands that follow, using an explicit conjunction."
-        },
-        {
-          "text": "the exile",
-          "occurrence": 0,
-          "reason": "BSB identifies the pronoun's referent as the exile. The Hebrew gives only the feminine pronoun."
         }
       ]
     },
@@ -5660,7 +5667,8 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12
           ],
           "targetPhrases": [
             {
@@ -5794,12 +5802,6 @@
             1
           ],
           "reason": "The BSB compresses the direction of the sending within its message and telling construction."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "BSB uses because for the phrase pair introducing the reason. The separate relative element is implicit."
         }
       ],
       "unmappedTarget": [
@@ -5849,12 +5851,31 @@
         },
         {
           "sourceTokens": [
-            4,
-            5
+            4
           ],
           "targetPhrases": [
             {
-              "text": "I will surely punish",
+              "text": "I",
+              "occurrence": 0
+            },
+            {
+              "text": "surely",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5,
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 0
+            },
+            {
+              "text": "punish",
               "occurrence": 0
             }
           ]
@@ -6152,12 +6173,6 @@
             0
           ],
           "reason": "The Hebrew conclusion marker continues because in the preceding verse. BSB resumes its speech formula without a separate therefore."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "Hebrew uses a directional preposition after punish. The English takes Shemaiah as its direct object."
         }
       ],
       "unmappedTarget": []

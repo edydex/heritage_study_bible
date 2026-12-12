@@ -28,6 +28,12 @@ python3 -I scripts/original-languages/ot-review.py register Jonah 1 \
     --peer docs/word-links/claude-review-notes/bsb-ot/jonah-1.peer.md
 ```
 
+Exodus–Daniel (2026-12) had Codex as author: its drafts in
+`docs/word-links/codex-drafts/ot-bsb/` were converted with `fromtext`, its
+notes copied as the author notes, and Claude wrote the independent peer
+notes. Every chapter is registered; a peer note's "Lead consistency sweep"
+section records later lead changes.
+
 The text format is the New Testament one, with Hebrew words: `HE:` the
 Hebrew verse, `TOK:` its numbered words (split at spaces and after maqqef),
 `EN:` the BSB verse with repeated words numbered (`the#1`). Decision lines are
@@ -362,3 +368,44 @@ every reviewer handles these the same way.
       - a source "from" built on a bare noun ("restore … from captivity");
       - a result phrase ("smashed to pieces").
     Chapters registered before this rule may still differ.
+56. **"must", "may", "shall" or "can" in a prohibition** ("you must not eat",
+    "no one may enter", "it may not be sold") goes with the verb, and the
+    negative keeps "not", "no" or "never" (rule 31; Genesis 2:17, 3:3, 9:4).
+    A purpose clause with פֶּן ("so that you do not forget") does the same
+    with "do". Only "do not" in a command (rule 25) and the "Let/May" that
+    opens a wish or a jussive command (rule 51) stay on the negative.
+57. **An adjacent word the English verb absorbs** joins that verb's group
+    (rule 20): בְּקוֹל with "obey", אַחֲרֵי with "follow", עֵינַיִם with "look",
+    מְאֹד with "terrified", יָמִים with "live long", בָּאֵשׁ with "burn up".
+    `s` with a note is only for a carrier further away (rule 49). A verb
+    whose English includes the direction absorbs its אֶל ("Tell", "Approach",
+    "reach"); an addressee the BSB simply leaves out after "said" or
+    "replied" (וַיֹּאמֶר אֵלָיו "he said") is not absorbed and stays `s`.
+58. **Set phrases with a number or with בְּנֵי.** "The two" or "the three"
+    before a counted noun goes on the number, as "the whole" goes on כָּל
+    (rule 48). בְּנֵי joins יִשְׂרָאֵל (and other peoples' names) when the BSB
+    writes "Israel", "the Israelites" or "of Israel" without "sons".
+59. **Construct names are split** (rule 4): אֹהֶל מוֹעֵד is "the Tent" + "of
+    Meeting", הַר סִינַי "Mount" + "Sinai", מִדְבַּר סִינַי "the Wilderness" +
+    "of Sinai", as in the registered Exodus and Joshua chapters. Join the
+    words only where the BSB prints one word for both.
+60. **The directional ending ־ָה** (אַרְצָה, הָרָמָתָה, נֹבֶה) is Hebrew for
+    "to/toward", so its English stays on that word, like any suffix (rules 1,
+    16): "to Ramah" on הָרָמָתָה. Rule 55 is only for English prepositions with
+    no Hebrew behind them.
+61. **The regnal formula** ("Jotham son of Uzziah became king of Judah",
+    מָלַךְ … מֶלֶךְ יְהוּדָה): "became" goes on מָלַךְ, "king" on the noun
+    מֶלֶךְ and "of Judah" on יְהוּדָה, so each word keeps its own English.
+    Where no מֶלֶךְ follows, "became king" or "reigned" goes on מָלַךְ alone.
+62. **One English word that fuses a negative** ("cannot", "won't", "didn't",
+    "haven't") goes on the Hebrew negative, and the verb takes the rest of the
+    English ("cannot be rebuilt": "cannot" on לֹא, "be rebuilt" on the verb;
+    Amos 5:21, Ecclesiastes 3:11). A negative and its verb are not joined into
+    one group just to keep such a word whole. A word that is negative in
+    itself ("unable", "refused", "powerless", "nothing") is different: when
+    the verb or noun has no English left, it stays joined with the negative
+    (Genesis 13:6, 45:3).
+63. **A vocative "O"** ("O LORD", "O Jacob", "O heavens") goes with the
+    vocative word, as README rule 8 says and as every registered chapter
+    links it (606 times). It is never `t`. A supplied "you" before a
+    vocative noun ("you islands") goes with it too.

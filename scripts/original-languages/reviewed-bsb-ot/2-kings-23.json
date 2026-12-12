@@ -2629,7 +2629,8 @@
         },
         {
           "sourceTokens": [
-            21
+            21,
+            22
           ],
           "targetPhrases": [
             {
@@ -2663,12 +2664,6 @@
             16
           ],
           "reason": "The relative location becomes a new sentence in the BSB."
-        },
-        {
-          "tokens": [
-            22
-          ],
-          "reason": "The use of fire is implicit in burned up."
         }
       ],
       "unmappedTarget": [
@@ -2985,7 +2980,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "pulverized them",
+              "text": "pulverized",
               "occurrence": 0
             }
           ],
@@ -3007,7 +3002,13 @@
           "reason": "The BSB leaves the first relative particle implicit in the identification at the roof."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "BSB supplies the object of \"pulverized\"; the verb has no suffix (rule 27)."
+        }
+      ]
     },
     "23:13": {
       "sourceText": "וְֽאֶת־הַבָּמ֞וֹת אֲשֶׁ֣ר׀ עַל־פְּנֵ֣י יְרוּשָׁלִַ֗ם אֲשֶׁר֮ מִימִ֣ין לְהַר־הַמַּשְׁחִית֒ אֲשֶׁ֣ר בָּ֠נָה שְׁלֹמֹ֨ה מֶֽלֶךְ־יִשְׂרָאֵ֜ל לְעַשְׁתֹּ֣רֶת׀ שִׁקֻּ֣ץ צִידֹנִ֗ים וְלִכְמוֹשׁ֙ שִׁקֻּ֣ץ מוֹאָ֔ב וּלְמִלְכֹּ֖ם תּוֹעֲבַ֣ת בְּנֵֽי־עַמּ֑וֹן טִמֵּ֖א הַמֶּֽלֶךְ׃",
@@ -4905,7 +4906,7 @@
               "occurrence": 0
             },
             {
-              "text": "written",
+              "text": "is written",
               "occurrence": 0
             }
           ]
@@ -4971,9 +4972,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "it is",
+          "text": "it",
           "occurrence": 0,
-          "reason": "English supplies a subject and auxiliary before written."
+          "reason": "English supplies a subject before the passive \"is written\"."
         }
       ]
     },
@@ -6421,6 +6422,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "written",
               "occurrence": 0
             }
@@ -6507,13 +6512,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "English supplies an auxiliary before written."
-        }
-      ]
+      "unmappedTarget": []
     },
     "23:29": {
       "sourceText": "בְּיָמָ֡יו עָלָה֩ פַרְעֹ֨ה נְכֹ֧ה מֶֽלֶךְ־מִצְרַ֛יִם עַל־מֶ֥לֶךְ אַשּׁ֖וּר עַל־נְהַר־פְּרָ֑ת וַיֵּ֨לֶךְ הַמֶּ֤לֶךְ יֹאשִׁיָּ֙הוּ֙ לִקְרָאת֔וֹ וַיְמִיתֵ֙הוּ֙ בִּמְגִדּ֔וֹ כִּרְאֹת֖וֹ אֹתֽוֹ׃",
@@ -7177,22 +7176,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0
           ],
-          "reason": "The Hebrew's age construction son of has no separate English wording."
+          "targetPhrases": [
+            {
+              "text": "old",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "old",
-          "occurrence": 0,
-          "reason": "English completes the age expression."
-        },
         {
           "text": "was",
           "occurrence": 0,
@@ -7315,7 +7313,7 @@
               "occurrence": 0
             },
             {
-              "text": "imprisoned Jehoahaz",
+              "text": "imprisoned",
               "occurrence": 0
             }
           ]
@@ -7485,21 +7483,26 @@
             }
           ],
           "note": "Written במלך; read מִמְּלֹךְ, preventing him from reigning."
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             11
           ],
-          "reason": "The BSB identifies the land by name instead of using the general noun."
+          "targetPhrases": [
+            {
+              "text": "Judah",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB names the land, הָאָרֶץ, as Judah (rule 36)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "Judah",
+          "text": "Jehoahaz",
           "occurrence": 0,
-          "reason": "English supplies the name of the land from context."
+          "reason": "BSB names the person for the object suffix of וַיַּאַסְרֵהוּ (rule 36)."
         }
       ]
     },
@@ -7623,10 +7626,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "and carried him off",
+              "text": "and carried",
+              "occurrence": 0
+            },
+            {
+              "text": "off",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB's \"carried … off\" matches the vowels וַיָּבֵא \"and he brought\"; the installed vocalization is וַיָּבֹא \"and he came\"."
         },
         {
           "sourceTokens": [
@@ -7744,6 +7752,11 @@
           "text": "Neco",
           "occurrence": 1,
           "reason": "English makes the continuing subject of taking Jehoahaz explicit."
+        },
+        {
+          "text": "him",
+          "occurrence": 0,
+          "reason": "BSB supplies the object of \"carried off\"; the verb has no suffix (rule 27)."
         }
       ]
     },
@@ -7938,7 +7951,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and exacted",
+              "text": "exacted",
               "occurrence": 0
             },
             {
@@ -8000,7 +8013,13 @@
           "reason": "The BSB states the purpose and recipient at the beginning of the verse."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "English supplies the conjunction; נָגַשׂ has no ו."
+        }
+      ]
     },
     "23:36": {
       "sourceText": "בֶּן־עֶשְׂרִ֨ים וְחָמֵ֤שׁ שָׁנָה֙ יְהוֹיָקִ֣ים בְּמָלְכ֔וֹ וְאַחַ֤ת עֶשְׂרֵה֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ זבידה בַת־פְּדָיָ֖ה מִן־רוּמָֽה׃",
@@ -8177,22 +8196,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0
           ],
-          "reason": "The Hebrew's age expression son of has no separate English wording."
+          "targetPhrases": [
+            {
+              "text": "old",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "old",
-          "occurrence": 0,
-          "reason": "English completes the age expression."
-        },
         {
           "text": "was",
           "occurrence": 0,

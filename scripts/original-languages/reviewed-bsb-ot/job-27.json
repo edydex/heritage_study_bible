@@ -411,16 +411,21 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will never",
+              "text": "never",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The oath formula far be it from me if gives never."
         },
         {
           "sourceTokens": [
             3
           ],
           "targetPhrases": [
+            {
+              "text": "I will",
+              "occurrence": 0
+            },
             {
               "text": "say that",
               "occurrence": 0
@@ -550,14 +555,20 @@
               "occurrence": 1
             },
             {
-              "text": "accuse me",
+              "text": "accuse",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "me",
+          "occurrence": 0,
+          "reason": "English supplies the object; יֶחֱרַף has no suffix."
+        }
+      ]
     },
     "27:7": {
       "sourceText": "יְהִ֣י כְ֭רָשָׁע אֹ֣יְבִ֑י וּמִתְקוֹמְמִ֥י כְעַוָּֽל׃",
@@ -1334,10 +1345,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "they",
-              "occurrence": 0
-            },
-            {
               "text": "for",
               "occurrence": 0
             }
@@ -1373,6 +1380,11 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
+          "text": "they",
+          "occurrence": 0,
+          "reason": "English supplies the subject; לְמוֹ is the poetic preposition for."
+        },
+        {
           "text": "are destined",
           "occurrence": 0,
           "reason": "English supplies the implied destination predicate before “for the sword”"
@@ -1392,7 +1404,8 @@
               "text": "His survivors",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שרידו (his survivor); read שְׂרִידָיו, his survivors, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1764,7 +1777,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "when he opens",
+              "text": "he opens",
               "occurrence": 0
             }
           ]
@@ -1805,6 +1818,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "when",
+          "occurrence": 0,
+          "reason": "English makes the clause temporal; פָּקַח has no conjunction."
+        },
         {
           "text": "will do so",
           "occurrence": 0,
@@ -2014,7 +2032,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "as he flees headlong",
+              "text": "he flees headlong",
               "occurrence": 0
             }
           ]
@@ -2033,6 +2051,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "as",
+          "occurrence": 0,
+          "reason": "English makes the clause temporal; the Hebrew has no conjunction."
+        },
         {
           "text": "itself",
           "occurrence": 0,

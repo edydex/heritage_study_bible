@@ -88,7 +88,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "came",
+              "text": "came to",
               "occurrence": 0
             }
           ]
@@ -132,7 +132,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Jerusalem",
+              "text": "Jerusalem",
               "occurrence": 0
             }
           ]
@@ -287,7 +287,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the land",
+              "text": "the land",
               "occurrence": 0
             }
           ]
@@ -309,8 +309,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the house",
-              "occurrence": 0
+              "text": "the house",
+              "occurrence": 1
             }
           ]
         },
@@ -344,6 +344,10 @@
             {
               "text": "he put",
               "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 0
             }
           ]
         },
@@ -354,7 +358,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the treasury",
+              "text": "the treasury",
               "occurrence": 0
             }
           ]
@@ -376,8 +380,12 @@
           ],
           "targetPhrases": [
             {
-              "text": "He carried these off",
+              "text": "He carried these off to",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 1
             }
           ]
         },
@@ -679,7 +687,8 @@
               "text": "blemish",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מאום; read מוּם \"blemish\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -707,25 +716,16 @@
         },
         {
           "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "to understand",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            13,
             14
           ],
           "targetPhrases": [
             {
-              "text": "quick",
+              "text": "quick to understand",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "מְבִינֵי מַדָּע \"discerning in knowledge\" is rendered as a whole."
         },
         {
           "sourceTokens": [
@@ -2400,6 +2400,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "days",
               "occurrence": 0
             }
@@ -2411,7 +2415,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of ten",
+              "text": "ten",
               "occurrence": 0
             }
           ]
@@ -2422,7 +2426,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they looked",
+              "text": "looked",
               "occurrence": 0
             }
           ]
@@ -2526,15 +2530,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "they",
+              "occurrence": 0
+            }
+          ],
+          "note": "The verb is singular; \"they\" renders the suffix of מַרְאֵיהֶם \"their appearance\"."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "appearance noun expressed by the earlier looking verb"
-        },
         {
           "tokens": [
             12
@@ -3089,10 +3099,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "among all",
+              "text": "among all the young men",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix of מִכֻּלָּם."
         },
         {
           "sourceTokens": [
@@ -3123,13 +3134,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "the young men",
-          "occurrence": 0,
-          "reason": "BSB identifies the people in the comparison"
-        }
-      ]
+      "unmappedTarget": []
     },
     "1:20": {
       "sourceText": "וְכֹ֗ל דְּבַר֙ חָכְמַ֣ת בִּינָ֔ה אֲשֶׁר־בִּקֵּ֥שׁ מֵהֶ֖ם הַמֶּ֑לֶךְ וַֽיִּמְצָאֵ֞ם עֶ֣שֶׂר יָד֗וֹת עַ֤ל כָּל־הַֽחַרְטֻמִּים֙ הָֽאַשָּׁפִ֔ים אֲשֶׁ֖ר בְּכָל־מַלְכוּתֽוֹ׃",
@@ -3141,7 +3146,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "In every",
+              "text": "every",
               "occurrence": 0
             }
           ]
@@ -3340,6 +3345,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "In",
+          "occurrence": 0,
+          "reason": "BSB supplies a preposition for the fronted phrase"
+        },
         {
           "text": "and",
           "occurrence": 0,

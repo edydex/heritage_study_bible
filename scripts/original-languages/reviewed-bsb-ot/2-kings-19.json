@@ -987,7 +987,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -1181,12 +1182,6 @@
             1
           ],
           "reason": "The reply's recipient is implicit with “replied”."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "The direction “to” is implicit with “Tell”."
         },
         {
           "tokens": [
@@ -4260,7 +4255,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the densest",
+              "text": "forests",
               "occurrence": 0
             }
           ]
@@ -4271,10 +4266,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "of its forests",
+              "text": "the densest",
               "occurrence": 0
+            },
+            {
+              "text": "of its",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB renders כַּרְמִלּוֹ \"its fruitful land\" as \"the densest of its\" and יַעַר as \"forests\"."
         },
         {
           "sourceTokens": [
@@ -5583,7 +5583,7 @@
         {
           "text": "of Hosts",
           "occurrence": 0,
-          "reason": "The title is qere-only here in OSHB and is absent from the installed written tokens; BSB's note also cites Greek and Hebrew manuscripts. Isaiah 37:32 prints the title in the main source text."
+          "reason": "Read but not written: the qere adds צְבָאוֹת, which BSB renders (rule 11)."
         }
       ]
     },
@@ -5780,7 +5780,8 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
@@ -5842,14 +5843,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "The preposition is implicit in the transitive English \"enter\"."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "19:33": {
@@ -5994,7 +5988,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -6081,14 +6076,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The preposition is implicit with the transitive \"defend\"."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "and",
@@ -6624,7 +6612,7 @@
         {
           "text": "his sons",
           "occurrence": 0,
-          "reason": "The noun is qere-only here in OSHB and has no written source anchor. BSB's note also cites the Septuagint and the wording in Isaiah 37:38."
+          "reason": "Read but not written: the qere adds בָּנָיו, which BSB renders (rule 11)."
         }
       ]
     }

@@ -88,7 +88,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to take a census",
+              "text": "to take a census of",
               "occurrence": 0
             }
           ]
@@ -99,8 +99,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Israel",
-              "occurrence": 0
+              "text": "Israel",
+              "occurrence": 1
             }
           ]
         }
@@ -419,7 +419,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "are they not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -451,6 +451,10 @@
             12
           ],
           "targetPhrases": [
+            {
+              "text": "they",
+              "occurrence": 0
+            },
             {
               "text": "all",
               "occurrence": 0
@@ -591,7 +595,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "are",
+          "occurrence": 0,
+          "reason": "English supplies a copula in a question with הֲלֹא and no verb (rule 37)."
+        }
+      ]
     },
     "21:4": {
       "sourceText": "וּדְבַר־הַמֶּ֖לֶךְ חָזַ֣ק עַל־יוֹאָ֑ב וַיֵּצֵ֣א יוֹאָ֗ב וַיִּתְהַלֵּךְ֙ בְּכָל־יִשְׂרָאֵ֔ל וַיָּבֹ֖א יְרוּשָׁלִָֽם׃",
@@ -1043,12 +1053,26 @@
         },
         {
           "sourceTokens": [
-            2,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
-              "text": "did not include",
+              "text": "did",
+              "occurrence": 0
+            },
+            {
+              "text": "include",
               "occurrence": 0
             }
           ]
@@ -1466,7 +1490,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -1488,11 +1513,22 @@
         },
         {
           "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "that",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "that this is what",
+              "text": "this is what",
               "occurrence": 0
             }
           ]
@@ -1532,7 +1568,8 @@
         },
         {
           "sourceTokens": [
-            12
+            12,
+            13
           ],
           "targetPhrases": [
             {
@@ -1569,7 +1606,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and I will carry it out",
+              "text": "and I will carry",
+              "occurrence": 0
+            },
+            {
+              "text": "out",
               "occurrence": 0
             }
           ]
@@ -1619,31 +1660,17 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "Tell takes a direct object in the BSB."
-        },
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "Conventional speech marker absorbed into the introduction of the quotation."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "The benefactive for yourself is implicit in the command to choose."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "options",
           "occurrence": 0,
           "reason": "English supplies the things offered."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "English supplies the object of carry out; the verb has no suffix (rule 27)."
         }
       ]
     },
@@ -1876,7 +1903,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and overtaken",
+              "text": "overtaken",
               "occurrence": 0
             }
           ]
@@ -2052,7 +2079,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I should reply",
+              "text": "I should reply to",
               "occurrence": 0
             }
           ]
@@ -2062,6 +2089,10 @@
             10
           ],
           "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            },
             {
               "text": "by",
               "occurrence": 0
@@ -2100,7 +2131,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Him who sent me",
+              "text": "Him who sent me",
               "occurrence": 0
             }
           ]
@@ -2117,7 +2148,7 @@
           "tokens": [
             30
           ],
-          "reason": "The Hebrew accompaniment marker is absorbed in to Him who sent me."
+          "reason": "Direct-object marker without separate English wording."
         },
         {
           "tokens": [
@@ -2276,7 +2307,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "let me fall",
+              "text": "me fall",
               "occurrence": 1
             }
           ]
@@ -2298,7 +2329,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I am",
+              "text": "I",
               "occurrence": 0
             }
           ]
@@ -2335,7 +2366,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "do not",
+              "text": "do not let",
               "occurrence": 0
             }
           ]
@@ -2354,6 +2385,11 @@
           "text": "are",
           "occurrence": 0,
           "reason": "English supplies a copula for the statement about the LORD's mercies."
+        },
+        {
+          "text": "am",
+          "occurrence": 0,
+          "reason": "English supplies a copula before the adjective distressed (rule 29)."
         }
       ]
     },
@@ -3396,7 +3432,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "this plague",
+              "text": "plague",
               "occurrence": 0
             }
           ]
@@ -3413,6 +3449,11 @@
           "text": "remain",
           "occurrence": 0,
           "reason": "English supplies the continuative verb in the final negative wish."
+        },
+        {
+          "text": "this",
+          "occurrence": 0,
+          "reason": "English supplies a demonstrative; לְמַגֵּפָה has none."
         }
       ]
     },
@@ -3444,7 +3485,8 @@
         },
         {
           "sourceTokens": [
-            2
+            2,
+            3
           ],
           "targetPhrases": [
             {
@@ -3565,12 +3607,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "The BSB uses ordered with a direct object rather than said to."
-        },
         {
           "tokens": [
             7
@@ -3972,7 +4008,8 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
@@ -4001,12 +4038,6 @@
             7
           ],
           "reason": "Direct-object marker without separate English wording."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "The English verb left expresses departure directly."
         }
       ],
       "unmappedTarget": []
@@ -4418,7 +4449,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -4453,12 +4485,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "The beneficiary for yourself is implicit in the permission."
-        },
         {
           "tokens": [
             6
@@ -4633,12 +4659,26 @@
         },
         {
           "sourceTokens": [
-            11,
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             12
           ],
           "targetPhrases": [
             {
-              "text": "I will not take",
+              "text": "I will",
+              "occurrence": 0
+            },
+            {
+              "text": "take",
               "occurrence": 0
             }
           ]
@@ -5388,7 +5428,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to inquire",
+              "text": "to inquire of",
               "occurrence": 0
             }
           ]
@@ -5399,7 +5439,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of God",
+              "text": "God",
               "occurrence": 0
             }
           ]
@@ -5472,8 +5512,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            1
+            0
           ],
           "targetPhrases": [
             {
@@ -5481,7 +5520,18 @@
               "occurrence": 0
             },
             {
-              "text": "could not",
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "could",
               "occurrence": 0
             }
           ]

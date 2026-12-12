@@ -1253,14 +1253,20 @@
               "occurrence": 0
             },
             {
-              "text": "conceal it",
+              "text": "conceal",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "supplied object"
+        }
+      ]
     },
     "3:10": {
       "sourceText": "אִמְר֥וּ צַדִּ֖יק כִּי־ט֑וֹב כִּֽי־פְרִ֥י מַעַלְלֵיהֶ֖ם יֹאכֵֽלוּ׃",
@@ -1554,28 +1560,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "mislead you",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "My people",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9,
             10
           ],
@@ -1588,11 +1572,37 @@
         },
         {
           "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "O",
+              "occurrence": 0
+            },
+            {
+              "text": "My people",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "mislead",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             11
           ],
           "targetPhrases": [
             {
-              "text": "they turn you",
+              "text": "they turn",
               "occurrence": 0
             }
           ]
@@ -1601,9 +1611,14 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "O",
+          "text": "you",
           "occurrence": 0,
-          "reason": "English vocative marker"
+          "reason": "supplied object; מַתְעִים has no suffix"
+        },
+        {
+          "text": "you",
+          "occurrence": 1,
+          "reason": "supplied object; BSB recasts \"they have swallowed the way of your paths\""
         }
       ]
     },
@@ -1849,17 +1864,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Why",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -1960,6 +1964,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Why",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written מלכם; read מַה לָּכֶם \"what to you?\", which BSB renders."
         }
       ],
       "unmappedSource": [],
@@ -2071,41 +2087,6 @@
         },
         {
           "sourceTokens": [
-            8,
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "with heads held high",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            12,
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "as they go",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "skipping",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15
           ],
           "targetPhrases": [
@@ -2125,16 +2106,57 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8,
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "with heads held high",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written נטוות; read נְטוּיוֹת \"outstretched\", which BSB renders with גָּרוֹן."
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "prancing",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders the infinitive absolute הָלוֹךְ as \"prancing\"."
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "and skipping",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "as they go",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "prancing and",
-          "occurrence": 0,
-          "reason": "English elaborates the gait expressed by the Hebrew walking and skipping"
-        }
-      ]
+      "unmappedTarget": []
     },
     "3:17": {
       "sourceText": "וְשִׂפַּ֣ח אֲדֹנָ֔י קָדְקֹ֖ד בְּנ֣וֹת צִיּ֑וֹן וַיהוָ֖ה פָּתְהֵ֥ן יְעָרֶֽה׃",
@@ -2142,33 +2164,11 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "will bring sores",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
               "text": "the Lord",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "on the heads",
               "occurrence": 0
             }
           ]
@@ -2228,6 +2228,28 @@
             },
             {
               "text": "bare",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "will bring sores on",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "the heads",
               "occurrence": 0
             }
           ]
@@ -2816,17 +2838,6 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            18
-          ],
-          "targetPhrases": [
-            {
-              "text": "beauty",
-              "occurrence": 0
-            }
-          ]
         }
       ],
       "unmappedSource": [
@@ -2841,13 +2852,19 @@
             16
           ],
           "reason": "isa-3-24: the BSB prints shame instead of Hebrew branding"
+        },
+        {
+          "tokens": [
+            18
+          ],
+          "reason": "isa-3-24: the anchor יֹפִי stays unlinked, because BSB adds \"shame\" after it with 1QIsaᵃ."
         }
       ],
       "unmappedTarget": [
         {
-          "text": "shame",
+          "text": "beauty, shame",
           "occurrence": 0,
-          "reason": "isa-3-24: the BSB prints the 1QIsaᵃ addition"
+          "reason": "isa-3-24: BSB follows 1QIsaᵃ, which adds בשת \"shame\" after יֹפִי."
         }
       ]
     },

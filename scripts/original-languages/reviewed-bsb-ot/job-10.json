@@ -361,43 +361,6 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Do",
-              "occurrence": 0
-            },
-            {
-              "text": "eyes",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "You have",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "Do",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -424,17 +387,47 @@
         },
         {
           "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "eyes",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "Do You have",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ל of לָךְ gives the possession \"have\"; \"Do\" goes with it (rule 31)."
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "You see",
+              "text": "Do You see",
               "occurrence": 0
             }
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "The question particle אִם \"or\" has no English of its own; \"Do\" is the verb's auxiliary (rule 31)."
+        }
+      ],
       "unmappedTarget": []
     },
     "10:5": {
@@ -749,9 +742,25 @@
         },
         {
           "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "turn",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders סָבִיב \"all around\" as \"turn\"."
+        },
+        {
+          "sourceTokens": [
             5
           ],
           "targetPhrases": [
+            {
+              "text": "Would You",
+              "occurrence": 0
+            },
             {
               "text": "and destroy me",
               "occurrence": 0
@@ -759,19 +768,12 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "round about not separately represented in the English movement"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "Would You now turn",
+          "text": "now",
           "occurrence": 0,
-          "reason": "BSB recasts Hebrew all around as turning"
+          "reason": "Supplied; the Hebrew has no עַתָּה here."
         }
       ]
     },
@@ -862,14 +864,24 @@
           ],
           "targetPhrases": [
             {
-              "text": "Would You now return me",
+              "text": "Would You",
+              "occurrence": 0
+            },
+            {
+              "text": "return me",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "now",
+          "occurrence": 0,
+          "reason": "Supplied; the Hebrew has no עַתָּה here."
+        }
+      ]
     },
     "10:10": {
       "sourceText": "הֲלֹ֣א כֶ֭חָלָב תַּתִּיכֵ֑נִי וְ֝כַגְּבִנָּ֗ה תַּקְפִּיאֵֽנִי׃",
@@ -948,33 +960,11 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "with skin",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
               "text": "and flesh",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "You clothed me",
               "occurrence": 0
             }
           ]
@@ -1015,6 +1005,29 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "skin",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "You clothed me with",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"clothed … with\" takes the Hebrew direct object עוֹר (rule 55)."
         }
       ],
       "unmappedSource": [],
@@ -1858,18 +1871,6 @@
         },
         {
           "sourceTokens": [
-            3,
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "Withdraw",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -1893,6 +1894,19 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "Withdraw",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written יחדל ישית \"let him cease, let him set\"; read וַחֲדָל וְשִׁית \"cease and turn away\", which BSB renders."
         }
       ],
       "unmappedSource": [],
@@ -2006,17 +2020,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "to a land",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -2052,28 +2055,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "disorder",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
@@ -2093,6 +2074,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "a land",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5,
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "and disorder",
+              "occurrence": 0
+            }
+          ],
+          "note": "וְלֹא סְדָרִים \"and without order\"."
         }
       ],
       "unmappedSource": [],
@@ -2106,6 +2111,11 @@
           "text": "is",
           "occurrence": 0,
           "reason": "supplied copula"
+        },
+        {
+          "text": "to",
+          "occurrence": 0,
+          "reason": "The BSB carries \"to\" over from 10:21; the Hebrew has no preposition here."
         }
       ]
     }

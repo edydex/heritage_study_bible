@@ -691,7 +691,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and walk",
+              "text": "walk",
               "occurrence": 0
             }
           ]
@@ -791,6 +791,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The infinitive לָלֶכֶת has no ו behind \"and\"."
+        },
         {
           "text": "that",
           "occurrence": 0,
@@ -1042,7 +1047,8 @@
               "text": "this",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written הזאתה; read הַזֹּאת, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1720,14 +1726,20 @@
           ],
           "targetPhrases": [
             {
-              "text": "and deserted",
+              "text": "deserted",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "The Hebrew has no ו before מֵאֵין."
+        }
+      ]
     },
     "26:10": {
       "sourceText": "וַֽיִּשְׁמְע֣וּ׀ שָׂרֵ֣י יְהוּדָ֗ה אֵ֚ת הַדְּבָרִ֣ים הָאֵ֔לֶּה וַיַּעֲל֥וּ מִבֵּית־הַמֶּ֖לֶךְ בֵּ֣ית יְהוָ֑ה וַיֵּֽשְׁב֛וּ בְּפֶ֥תַח שַֽׁעַר־יְהוָ֖ה הֶחָדָֽשׁ׃",
@@ -1794,17 +1806,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "they went up",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
@@ -1831,11 +1832,26 @@
         },
         {
           "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "they went up",
+              "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             9
           ],
           "targetPhrases": [
             {
-              "text": "to the house",
+              "text": "the house",
               "occurrence": 0
             }
           ]
@@ -3373,17 +3389,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Micah",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -3433,17 +3438,6 @@
           "targetPhrases": [
             {
               "text": "of Judah",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "and told",
               "occurrence": 0
             }
           ]
@@ -3665,16 +3659,33 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Micah",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written מיכיה; read מִיכָה; both are forms of the name Micah."
+        },
+        {
+          "sourceTokens": [
+            8,
             9
           ],
-          "reason": "recipient preposition implicit when told takes a direct object"
+          "targetPhrases": [
+            {
+              "text": "and told",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "like",
@@ -4464,21 +4475,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Then",
-              "occurrence": 0
-            },
-            {
-              "text": "sent",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -4512,11 +4508,30 @@
         },
         {
           "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Then",
+              "occurrence": 0
+            },
+            {
+              "text": "sent",
+              "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             4
           ],
           "targetPhrases": [
             {
-              "text": "to Egypt",
+              "text": "Egypt",
               "occurrence": 0
             }
           ]

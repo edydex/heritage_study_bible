@@ -526,8 +526,13 @@
             {
               "text": "Even if",
               "occurrence": 0
+            },
+            {
+              "text": "if",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the condition again in the parallel line (rule 32)."
         },
         {
           "sourceTokens": [
@@ -564,12 +569,26 @@
         },
         {
           "sourceTokens": [
-            2,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
-              "text": "is not relieved",
+              "text": "is",
+              "occurrence": 0
+            },
+            {
+              "text": "relieved",
               "occurrence": 0
             }
           ]
@@ -613,13 +632,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "if",
-          "occurrence": 1,
-          "reason": "English repeats the condition at the start of the second clause."
-        }
-      ]
+      "unmappedTarget": []
     },
     "16:7": {
       "sourceText": "אַךְ־עַתָּ֥ה הֶלְאָ֑נִי הֲ֝שִׁמּ֗וֹתָ כָּל־עֲדָתִֽי׃",
@@ -823,7 +836,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "has torn me",
+              "text": "has torn",
               "occurrence": 0
             }
           ]
@@ -918,7 +931,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "me",
+          "occurrence": 0,
+          "reason": "English supplies the object; טָרַף has no suffix."
+        }
+      ]
     },
     "16:10": {
       "sourceText": "פָּעֲר֬וּ עָלַ֨י׀ בְּפִיהֶ֗ם בְּ֭חֶרְפָּה הִכּ֣וּ לְחָיָ֑י יַ֝֗חַד עָלַ֥י יִתְמַלָּאֽוּן׃",
@@ -1172,7 +1191,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "He seized me",
+              "text": "He seized",
               "occurrence": 0
             }
           ]
@@ -1183,10 +1202,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "me",
+              "occurrence": 1
+            },
+            {
               "text": "by the neck",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the suffix of עָרְפִּי (my neck) as the object me."
         },
         {
           "sourceTokens": [
@@ -1323,12 +1347,22 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "without",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "without mercy",
+              "text": "mercy",
               "occurrence": 0
             }
           ]
@@ -1636,7 +1670,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "are free of",
+              "text": "free of",
               "occurrence": 0
             }
           ]
@@ -1692,6 +1726,11 @@
           "text": "is",
           "occurrence": 0,
           "reason": "English supplies the finite copula in the statement about prayer."
+        },
+        {
+          "text": "are",
+          "occurrence": 0,
+          "reason": "English supplies the copula; לֹא gives only the absence of violence."
         }
       ]
     },
@@ -1749,6 +1788,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "may",
+              "occurrence": 0
+            },
+            {
               "text": "never",
               "occurrence": 0
             }
@@ -1770,10 +1813,6 @@
             5
           ],
           "targetPhrases": [
-            {
-              "text": "may",
-              "occurrence": 0
-            },
             {
               "text": "be",
               "occurrence": 0
@@ -2072,7 +2111,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "For when",
+              "text": "For",
               "occurrence": 0
             }
           ]
@@ -2134,19 +2173,39 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "no",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "of no return",
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "return",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "when",
+          "occurrence": 0,
+          "reason": "English makes the first clause temporal; כִּי gives only For."
+        }
+      ]
     }
   }
 }

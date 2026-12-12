@@ -571,7 +571,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "lame in",
+              "text": "lame",
               "occurrence": 0
             }
           ]
@@ -581,6 +581,10 @@
             5
           ],
           "targetPhrases": [
+            {
+              "text": "in",
+              "occurrence": 0
+            },
             {
               "text": "feet",
               "occurrence": 0
@@ -970,7 +974,8 @@
               "text": "while the king",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of הוּא (he) as the king (rule 36)."
         },
         {
           "sourceTokens": [
@@ -1162,22 +1167,11 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "They",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
-              "text": "entered",
+              "text": "They entered",
               "occurrence": 0
             }
           ]
@@ -1195,6 +1189,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            0
+          ],
+          "reason": "The adverb הֵנָּה (hither) has no English of its own; They is the subject of בָּאוּ."
+        },
         {
           "tokens": [
             2
@@ -1245,7 +1245,8 @@
               "text": "while Ish-bosheth",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names Ish-bosheth for the pronoun הוּא (he; rule 44)."
         },
         {
           "sourceTokens": [
@@ -2251,7 +2252,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and on",
+              "text": "on",
               "occurrence": 0
             }
           ]
@@ -2412,6 +2413,11 @@
           "text": "own",
           "occurrence": 0,
           "reason": "English emphasizes the first possessive."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "No ו stands before עַל־מִשְׁכָּבוֹ (rule 14)."
         },
         {
           "text": "own",

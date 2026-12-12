@@ -124,21 +124,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the reign",
-              "occurrence": 0
-            },
-            {
-              "text": "of",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             12
           ],
           "targetPhrases": [
@@ -158,27 +143,38 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "of the reign",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            2
-          ],
-          "reason": "The installed written royal name is Jehoiakim. BSB adopts Zedekiah from the alternate evidence named in its footnote."
-        },
-        {
-          "tokens": [
             14
           ],
           "reason": "The introductory speech marker is expressed by the beginning of the next verse's quotation."
+        },
+        {
+          "tokens": [
+            2
+          ],
+          "reason": "The Masoretic Jehoiakim is left unlinked, since BSB reads Zedekiah with a few Hebrew manuscripts and the Syriac (rule 43)."
         }
       ],
       "unmappedTarget": [
         {
-          "text": "Zedekiah",
+          "text": "of Zedekiah",
           "occurrence": 0,
-          "reason": "Alternate royal name. BSB cites several Hebrew manuscripts and Syriac. The Swete main text omits the entire verse."
+          "reason": "BSB follows a few Hebrew manuscripts and the Syriac here, as its footnote says (rule 43)."
         }
       ]
     },
@@ -317,7 +313,7 @@
         {
           "text": "leather",
           "occurrence": 0,
-          "reason": "BSB specifies the customary material of the straps. The Hebrew noun gives the restraints without a material term."
+          "reason": "BSB supplies the material of the straps."
         }
       ]
     },
@@ -523,21 +519,9 @@
         },
         {
           "tokens": [
-            5
-          ],
-          "reason": "Hebrew repeats king before Moab. The English plural covers the list."
-        },
-        {
-          "tokens": [
             7
           ],
           "reason": "The English shares the first direction marker and uses a comma before Ammon."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Hebrew repeats king before the Ammonites. The English plural covers the list."
         },
         {
           "tokens": [
@@ -547,22 +531,34 @@
         },
         {
           "tokens": [
+            5
+          ],
+          "reason": "The repeated \"king\" is covered by BSB's plural \"kings\"."
+        },
+        {
+          "tokens": [
+            8
+          ],
+          "reason": "The repeated \"king\" is covered by BSB's plural \"kings\"."
+        },
+        {
+          "tokens": [
             12
           ],
-          "reason": "Hebrew repeats king before Tyre. The English plural covers the list."
+          "reason": "The repeated \"king\" is covered by BSB's plural \"kings\"."
         },
         {
           "tokens": [
             15
           ],
-          "reason": "Hebrew repeats king before Sidon. The English plural covers the list."
+          "reason": "The repeated \"king\" is covered by BSB's plural \"kings\"."
         }
       ],
       "unmappedTarget": [
         {
           "text": "word",
           "occurrence": 0,
-          "reason": "BSB supplies the thing sent as a message. The Hebrew sending verb has a plural object suffix referring to the items in the previous verse."
+          "reason": "BSB supplies \"word\" as the thing sent, where the Hebrew suffix \"them\" refers to the yokes of 27:2."
         }
       ]
     },
@@ -685,18 +681,6 @@
       "unmappedSource": [
         {
           "tokens": [
-            4
-          ],
-          "reason": "The first speech marker introduces the commission. English uses the following relay construction to announce the message."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "Hebrew repeats thus with the relay command. BSB introduces the speech with punctuation."
-        },
-        {
-          "tokens": [
             13
           ],
           "reason": "The repeated Hebrew direction marker belongs to the single English recipient phrase already aligned earlier."
@@ -706,13 +690,25 @@
             14
           ],
           "reason": "The second occurrence of masters is implicit after preserving the earlier recipient phrase."
+        },
+        {
+          "tokens": [
+            4
+          ],
+          "reason": "The speech marker לֵאמֹר has no English of its own."
+        },
+        {
+          "tokens": [
+            11
+          ],
+          "reason": "The second כֹּה has no English of its own."
         }
       ],
       "unmappedTarget": [
         {
           "text": "a message",
           "occurrence": 0,
-          "reason": "BSB gives the act of instructing an explicit noun object. The Hebrew has the recipients followed by a speech formula."
+          "reason": "BSB supplies \"a message\" as the object of the command."
         }
       ]
     },
@@ -909,28 +905,28 @@
       "unmappedSource": [
         {
           "tokens": [
+            8
+          ],
+          "reason": "BSB expresses the relative clause about those on earth with an immediate prepositional modifier."
+        },
+        {
+          "tokens": [
             2
           ],
-          "reason": "Hebrew points to the first direct object, earth. English uses position after made."
+          "reason": "Direct-object marker before the earth."
         },
         {
           "tokens": [
             4
           ],
-          "reason": "Hebrew marks the second direct object, humanity. English coordinates it in the object list."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "BSB expresses the relative clause about those on earth with an immediate prepositional modifier."
+          "reason": "Direct-object marker before mankind."
         }
       ],
       "unmappedTarget": [
         {
           "text": "and",
           "occurrence": 1,
-          "reason": "BSB coordinates earth and humanity explicitly. The Hebrew begins the next item with its object marker."
+          "reason": "The Hebrew has no ו before אֶת־הָאָדָם."
         }
       ]
     },
@@ -1017,17 +1013,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "Nebuchadnezzar",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -1044,17 +1029,6 @@
           "targetPhrases": [
             {
               "text": "of Babylon",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "of My servant",
               "occurrence": 0
             }
           ]
@@ -1132,6 +1106,32 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "Nebuchadnezzar",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "My servant",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1139,13 +1139,13 @@
           "tokens": [
             3
           ],
-          "reason": "The lands are marked as a direct object in Hebrew and placed directly after the verb in English."
+          "reason": "Direct-object marker before the lands."
         },
         {
           "tokens": [
             13
           ],
-          "reason": "The animals are marked as the second direct object. English uses word order."
+          "reason": "Direct-object marker before the beasts."
         }
       ],
       "unmappedTarget": []
@@ -1341,17 +1341,6 @@
         },
         {
           "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "own",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15
           ],
           "targetPhrases": [
@@ -1375,16 +1364,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            13,
             14
           ],
-          "reason": "The Hebrew independent pronoun emphasizes the land's own turn. The English has no separate pronoun at that point."
+          "targetPhrases": [
+            {
+              "text": "own",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "27:8": {
@@ -1501,17 +1495,6 @@
           "targetPhrases": [
             {
               "text": "and plague",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            23
-          ],
-          "targetPhrases": [
-            {
-              "text": "I will punish",
               "occurrence": 0
             }
           ]
@@ -1688,21 +1671,34 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            18,
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "his",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders \"the king of Babylon\" as \"his\"."
+        },
+        {
+          "sourceTokens": [
+            23,
+            24
+          ],
+          "targetPhrases": [
+            {
+              "text": "I will punish",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "An anticipatory Hebrew pronoun precedes the actual name Nebuchadnezzar. English states the name once."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Hebrew marks the explicit royal name as the object. English puts it directly after serve."
-        },
         {
           "tokens": [
             12
@@ -1711,36 +1707,24 @@
         },
         {
           "tokens": [
+            6
+          ],
+          "reason": "The anticipatory pronoun \"him\" before the name Nebuchadnezzar has no English of its own."
+        },
+        {
+          "tokens": [
+            7
+          ],
+          "reason": "Direct-object marker before Nebuchadnezzar."
+        },
+        {
+          "tokens": [
             15
           ],
-          "reason": "The neck is marked as a direct object. English places it after the verb."
-        },
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "The repeated royal title is represented by a supplied possessive in English."
-        },
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "The repeated place name within the royal title is implicit in the English possessive."
-        },
-        {
-          "tokens": [
-            24
-          ],
-          "reason": "The preposition after punish corresponds to the English verb's direct object construction."
+          "reason": "Direct-object marker before the neck."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "his",
-          "occurrence": 0,
-          "reason": "BSB replaces the repeated title king of Babylon with this contextual possessive."
-        }
-      ]
+      "unmappedTarget": []
     },
     "27:9": {
       "sourceText": "וְ֠אַתֶּם אַל־תִּשְׁמְע֨וּ אֶל־נְבִיאֵיכֶ֜ם וְאֶל־קֹֽסְמֵיכֶ֗ם וְאֶל֙ חֲלֹמֹ֣תֵיכֶ֔ם וְאֶל־עֹֽנְנֵיכֶ֖ם וְאֶל־כַּשָּׁפֵיכֶ֑ם אֲשֶׁר־הֵ֞ם אֹמְרִ֤ים אֲלֵיכֶם֙ לֵאמֹ֔ר לֹ֥א תַעַבְד֖וּ אֶת־מֶ֥לֶךְ בָּבֶֽל׃",
@@ -1972,14 +1956,14 @@
           "tokens": [
             20
           ],
-          "reason": "Hebrew marks the king as the direct object. English places that noun phrase after serve."
+          "reason": "Direct-object marker before the king."
         }
       ],
       "unmappedTarget": [
         {
           "text": "interpreters of",
           "occurrence": 0,
-          "reason": "BSB makes the people associated with the dreams explicit. Hebrew gives your dreams. Swete instead describes people who dream for its addressees."
+          "reason": "BSB supplies \"interpreters of\" before the Hebrew \"your dreams\"."
         }
       ]
     },
@@ -2320,7 +2304,7 @@
           "tokens": [
             3
           ],
-          "reason": "Hebrew marks the neck as a direct object. English places it after put."
+          "reason": "Direct-object marker before the neck."
         }
       ],
       "unmappedTarget": []
@@ -2523,7 +2507,7 @@
           "tokens": [
             10
           ],
-          "reason": "Hebrew marks the necks as the direct object. English places them after put."
+          "reason": "Direct-object marker before the necks."
         }
       ],
       "unmappedTarget": []
@@ -2733,14 +2717,14 @@
           "tokens": [
             15
           ],
-          "reason": "Hebrew marks the king as the direct object. English places the noun phrase after serve."
+          "reason": "Direct-object marker before the king."
         }
       ],
       "unmappedTarget": [
         {
           "text": "and",
           "occurrence": 1,
-          "reason": "The first coordination between punishments is explicit in BSB. The Hebrew starts famine with a preposition."
+          "reason": "The Hebrew has no ו before בָּרָעָב."
         }
       ]
     },
@@ -2921,21 +2905,21 @@
       "unmappedSource": [
         {
           "tokens": [
-            6
-          ],
-          "reason": "The addressees of the prophets' saying are evident from the quoted speech. BSB leaves the explicit direction implicit."
-        },
-        {
-          "tokens": [
             7
           ],
           "reason": "The reporting term is represented by the punctuation after who say."
         },
         {
           "tokens": [
+            6
+          ],
+          "reason": "The addressees \"to you\" have no English of their own."
+        },
+        {
+          "tokens": [
             10
           ],
-          "reason": "Hebrew marks the king as a direct object. English places that noun phrase after serve."
+          "reason": "Direct-object marker before the king."
         }
       ],
       "unmappedTarget": []
@@ -3640,7 +3624,7 @@
           "tokens": [
             4
           ],
-          "reason": "Hebrew marks the king as a direct object. English places it after serve."
+          "reason": "Direct-object marker before the king."
         }
       ],
       "unmappedTarget": []
@@ -3728,17 +3712,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "the LORD",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -3783,34 +3756,12 @@
         },
         {
           "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "in the house",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             17
           ],
           "targetPhrases": [
             {
               "text": "of the LORD",
               "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            18
-          ],
-          "targetPhrases": [
-            {
-              "text": "in the palace",
-              "occurrence": 0
             }
           ]
         },
@@ -3871,21 +3822,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "let them",
-              "occurrence": 0
-            },
-            {
-              "text": "plead with",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -3905,6 +3841,58 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "let them",
+              "occurrence": 0
+            },
+            {
+              "text": "plead",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "with the LORD",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "in the house",
+              "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "the palace",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -3917,12 +3905,12 @@
         {
           "text": "indeed",
           "occurrence": 0,
-          "reason": "BSB emphasizes the condition with an adverb. The Hebrew proposition has no separate emphasis word."
+          "reason": "BSB adds emphasis with no Hebrew word behind it."
         },
         {
           "text": "that",
           "occurrence": 0,
-          "reason": "BSB introduces the desired outcome with a subordinator. The Hebrew uses a negated infinitive construction."
+          "reason": "BSB introduces the negated infinitive with \"that\"."
         }
       ]
     },
@@ -4105,13 +4093,13 @@
           "tokens": [
             7
           ],
-          "reason": "The second item, the sea, shares the initial governing preposition. English marks the list with a comma."
+          "reason": "The repeated \"and about\" before the sea has no English of its own."
         },
         {
           "tokens": [
             9
           ],
-          "reason": "The third item, the bases, shares the initial governing preposition. English marks the list with a comma."
+          "reason": "The repeated \"and about\" before the bases has no English of its own."
         }
       ],
       "unmappedTarget": []
@@ -4343,7 +4331,7 @@
           "tokens": [
             7
           ],
-          "reason": "Hebrew marks Jeconiah as the direct object. English uses position after carried."
+          "reason": "Direct-object marker before Jeconiah."
         }
       ],
       "unmappedTarget": []
@@ -4453,44 +4441,11 @@
         },
         {
           "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "that remain",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "in the house",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
             {
               "text": "of the LORD",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "in the palace",
               "occurrence": 0
             }
           ]
@@ -4519,11 +4474,56 @@
         },
         {
           "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "that remain in",
+              "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 1
+            },
+            {
+              "text": "in",
+              "occurrence": 2
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "the house",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "the palace",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             15
           ],
           "targetPhrases": [
             {
-              "text": "and in Jerusalem",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "Jerusalem",
               "occurrence": 0
             }
           ]
@@ -4711,7 +4711,7 @@
         {
           "text": "again",
           "occurrence": 0,
-          "reason": "The BSB adds the idea of attending to the objects anew. The Hebrew verb carries the act of attending without a separate second-time marker."
+          "reason": "BSB adds \"again\" with no Hebrew word behind it."
         }
       ]
     }

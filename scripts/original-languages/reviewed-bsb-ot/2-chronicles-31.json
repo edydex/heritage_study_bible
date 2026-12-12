@@ -265,7 +265,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they had utterly destroyed them all",
+              "text": "they had utterly destroyed",
               "occurrence": 0
             }
           ]
@@ -350,7 +350,13 @@
           "reason": "The direct-object marker has no separate English word."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them all",
+          "occurrence": 0,
+          "reason": "Supplied object (rule 27)."
+        }
+      ]
     },
     "31:2": {
       "sourceText": "וַיַּעֲמֵ֣ד יְחִזְקִיָּ֡הוּ אֶת־מַחְלְק֣וֹת הַכֹּהֲנִ֣ים וְ֠הַלְוִיִּם עַֽל־מַחְלְקוֹתָ֞ם אִ֣ישׁ׀ כְּפִ֣י עֲבֹדָת֗וֹ לַכֹּהֲנִים֙ וְלַלְוִיִּ֔ם לְעֹלָ֖ה וְלִשְׁלָמִ֑ים לְשָׁרֵת֙ וּלְהֹד֣וֹת וּלְהַלֵּ֔ל בְּשַׁעֲרֵ֖י מַחֲנ֥וֹת יְהוָֽה׃",
@@ -538,6 +544,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 2
+            },
+            {
               "text": "dwelling",
               "occurrence": 0
             }
@@ -549,7 +559,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the LORD’s",
+              "text": "the LORD’s",
               "occurrence": 0
             }
           ]
@@ -1004,7 +1014,23 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 2
+            },
+            {
               "text": "a tithe",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"and\" renders the ו of וּמַעְשַׂר (rule 15)."
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "they brought in",
               "occurrence": 0
             }
           ]
@@ -1027,17 +1053,6 @@
           "targetPhrases": [
             {
               "text": "an abundance",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "and they brought in",
               "occurrence": 0
             }
           ]
@@ -1160,7 +1175,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "of their herds",
+              "text": "of",
+              "occurrence": 1
+            },
+            {
+              "text": "herds",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "and they laid",
               "occurrence": 0
             }
           ]
@@ -1252,17 +1282,6 @@
         },
         {
           "sourceTokens": [
-            17
-          ],
-          "targetPhrases": [
-            {
-              "text": "and they laid them",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             18,
             19
           ],
@@ -1294,7 +1313,18 @@
           "reason": "English gives the clause’s agents in the two named groups without repeating the pronoun."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "Supplied possessive; בָּקָר has no suffix (rule 28)."
+        },
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "Supplied object (rule 27)."
+        }
+      ]
     },
     "31:7": {
       "sourceText": "בַּחֹ֙דֶשׁ֙ הַשְּׁלִשִׁ֔י הֵחֵ֥לּוּ הָעֲרֵמ֖וֹת לְיִסּ֑וֹד וּבַחֹ֥דֶשׁ הַשְּׁבִיעִ֖י כִּלּֽוּ׃",
@@ -1414,7 +1444,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and his officials",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "officials",
               "occurrence": 0
             }
           ]
@@ -1532,7 +1566,13 @@
           "reason": "The direct-object markers have no separate English words."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "Supplied possessive; הַשָּׂרִים has no suffix (rule 28)."
+        }
+      ]
     },
     "31:9": {
       "sourceText": "וַיִּדְרֹ֣שׁ יְחִזְקִיָּ֗הוּ עַל־הַכֹּֽהֲנִ֛ים וְהַלְוִיִּ֖ם עַל־הָעֲרֵמֽוֹת׃",
@@ -1699,7 +1739,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their contributions",
+              "text": "contributions",
               "occurrence": 0
             }
           ]
@@ -1712,6 +1752,10 @@
             {
               "text": "to bring",
               "occurrence": 0
+            },
+            {
+              "text": "into",
+              "occurrence": 0
             }
           ]
         },
@@ -1721,7 +1765,19 @@
           ],
           "targetPhrases": [
             {
-              "text": "into the house",
+              "text": "the house",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16,
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "plenty",
               "occurrence": 0
             }
           ]
@@ -1868,18 +1924,6 @@
         },
         {
           "sourceTokens": [
-            16,
-            17
-          ],
-          "targetPhrases": [
-            {
-              "text": "there is plenty",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             23
           ],
           "targetPhrases": [
@@ -1906,6 +1950,16 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "Supplied possessive; הַתְּרוּמָה has no suffix (rule 28)."
+        },
+        {
+          "text": "there is",
+          "occurrence": 0,
+          "reason": "Supplied existential subject and copula (rule 14)."
+        },
         {
           "text": "the people",
           "occurrence": 0,
@@ -2081,7 +2135,8 @@
               "text": "Conaniah",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written כונניהו (Conaniah), which BSB renders; read כָּנַנְיָהוּ (rule 38)."
         },
         {
           "sourceTokens": [
@@ -2324,6 +2379,33 @@
               "text": "of Conaniah",
               "occurrence": 0
             }
+          ],
+          "note": "Written כונניהו (Conaniah), which BSB renders; read כָּנַנְיָהוּ (rule 38)."
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
+              "text": "Hezekiah",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "King",
+              "occurrence": 0
+            }
           ]
         },
         {
@@ -2359,28 +2441,6 @@
           "targetPhrases": [
             {
               "text": "by appointment",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "Hezekiah",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            17
-          ],
-          "targetPhrases": [
-            {
-              "text": "of King",
               "occurrence": 0
             }
           ]
@@ -2493,7 +2553,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "was in charge",
+              "text": "in charge",
               "occurrence": 0
             }
           ]
@@ -2580,6 +2640,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "was",
+          "occurrence": 0,
+          "reason": "Supplied copula (rule 14)."
+        },
         {
           "text": "given to",
           "occurrence": 0,
@@ -2733,7 +2798,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "according to their divisions",
+              "text": "according to",
+              "occurrence": 0
+            },
+            {
+              "text": "divisions",
               "occurrence": 0
             }
           ]
@@ -2774,6 +2843,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 2,
+          "reason": "Supplied possessive; בְּמַחְלְקוֹת has no suffix (rule 28)."
+        },
         {
           "text": "portions",
           "occurrence": 0,
@@ -3007,7 +3081,23 @@
           ],
           "targetPhrases": [
             {
+              "text": "enrolled",
+              "occurrence": 0
+            },
+            {
               "text": "in the genealogy",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            3,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "according to their families",
               "occurrence": 0
             }
           ]
@@ -3041,18 +3131,6 @@
           "targetPhrases": [
             {
               "text": "or older",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3,
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "enrolled according to their families",
               "occurrence": 0
             }
           ]
@@ -3220,7 +3298,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they had faithfully",
+              "text": "faithfully",
               "occurrence": 0
             }
           ]
@@ -3230,6 +3308,10 @@
             10
           ],
           "targetPhrases": [
+            {
+              "text": "they had",
+              "occurrence": 0
+            },
             {
               "text": "consecrated themselves",
               "occurrence": 0
@@ -3272,7 +3354,23 @@
           ],
           "targetPhrases": [
             {
+              "text": "As for",
+              "occurrence": 0
+            },
+            {
               "text": "the descendants",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"As for\" renders the ו and ל of וְלִבְנֵי (rule 16)."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "the priests",
               "occurrence": 0
             }
           ]
@@ -3284,17 +3382,6 @@
           "targetPhrases": [
             {
               "text": "of Aaron",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "As for the priests",
               "occurrence": 0
             }
           ]

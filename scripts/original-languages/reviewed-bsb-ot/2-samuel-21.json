@@ -136,13 +136,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "his family",
+              "text": "family",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
+            21,
             22
           ],
           "targetPhrases": [
@@ -265,12 +266,6 @@
             24
           ],
           "reason": "Direct-object markers."
-        },
-        {
-          "tokens": [
-            21
-          ],
-          "reason": "BSB carries the preceding causal relationship into the conjunction in the next verse phrase."
         }
       ],
       "unmappedTarget": [
@@ -283,6 +278,11 @@
           "text": "shed",
           "occurrence": 0,
           "reason": "BSB supplies a participle for the act associated with the blood."
+        },
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; בֵּית has no suffix."
         }
       ]
     },
@@ -947,7 +947,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -1089,14 +1090,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "BSB takes a direct object after answered."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "21:6": {
@@ -3096,7 +3090,8 @@
         },
         {
           "sourceTokens": [
-            20
+            20,
+            21
           ],
           "targetPhrases": [
             {
@@ -3148,12 +3143,6 @@
             14
           ],
           "reason": "The relative connector is implicit after everything."
-        },
-        {
-          "tokens": [
-            21
-          ],
-          "reason": "BSB uses After without repeating the manner qualification."
         }
       ],
       "unmappedTarget": [
@@ -3666,7 +3655,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "You must never",
+              "text": "never",
               "occurrence": 0
             }
           ]
@@ -3676,6 +3665,10 @@
             16
           ],
           "targetPhrases": [
+            {
+              "text": "You must",
+              "occurrence": 0
+            },
             {
               "text": "go out",
               "occurrence": 0
@@ -3778,7 +3771,7 @@
               "occurrence": 0
             },
             {
-              "text": "may not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3788,6 +3781,10 @@
             21
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 0
+            },
             {
               "text": "be extinguished",
               "occurrence": 0
@@ -4626,6 +4623,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "So",
+              "occurrence": 0
+            },
+            {
               "text": "fell",
               "occurrence": 0
             }
@@ -4695,13 +4696,7 @@
           "reason": "The initial object marker has no English counterpart in the passive lineage clause."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "So",
-          "occurrence": 0,
-          "reason": "BSB supplies the concluding connective."
-        }
-      ]
+      "unmappedTarget": []
     }
   }
 }

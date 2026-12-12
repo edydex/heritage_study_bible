@@ -14,17 +14,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "I will sing",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -80,32 +69,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "his",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "of",
-              "occurrence": 0
-            },
-            {
-              "text": "vineyard",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -130,14 +93,37 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "of his vineyard",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "I will sing",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1
+            4
           ],
-          "reason": "polite or emphatic particle implicit in the opening resolve"
+          "reason": "BSB names the beloved once; דּוֹדִי \"my beloved\" repeats לִידִידִי."
         }
       ],
       "unmappedTarget": []
@@ -401,17 +387,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "dwellers",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -464,16 +439,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "O dwellers",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "5:4": {
       "sourceText": "מַה־לַּעֲשׂ֥וֹת עוֹד֙ לְכַרְמִ֔י וְלֹ֥א עָשִׂ֖יתִי בּ֑וֹ מַדּ֧וּעַ קִוֵּ֛יתִי לַעֲשׂ֥וֹת עֲנָבִ֖ים וַיַּ֥עַשׂ בְּאֻשִֽׁים׃",
@@ -791,17 +771,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "I will tell",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -810,15 +779,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "I will tell",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "discourse particle implicit in English"
-        },
         {
           "tokens": [
             4
@@ -1186,10 +1161,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "but",
+              "text": "but saw",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders וְהִנֵּה \"and behold\" as \"but saw\"."
         },
         {
           "sourceTokens": [
@@ -1197,24 +1173,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "but",
-              "occurrence": 1
+              "text": "but heard",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders וְהִנֵּה \"and behold\" as \"but heard\"."
         }
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "saw",
-          "occurrence": 0,
-          "reason": "BSB supplies a verb in place of the Hebrew attention marker"
-        },
-        {
-          "text": "heard",
-          "occurrence": 0,
-          "reason": "BSB supplies a verb in place of the Hebrew attention marker"
-        },
         {
           "text": "is",
           "occurrence": 0,
@@ -1299,17 +1266,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "and join",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
@@ -1384,6 +1340,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "join",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -1392,6 +1359,11 @@
           "text": "is left",
           "occurrence": 0,
           "reason": "English predicate supplied after the Hebrew negative existential"
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "supplied; יַקְרִיבוּ has no ו"
         }
       ]
     },
@@ -1598,24 +1570,44 @@
         },
         {
           "sourceTokens": [
-            1,
-            2
+            1
           ],
           "targetPhrases": [
             {
-              "text": "ten acres",
+              "text": "ten",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            5,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "acres",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "bath",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "a bath",
+              "text": "a",
               "occurrence": 0
             }
           ]
@@ -1842,17 +1834,6 @@
         },
         {
           "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "the work",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             13
           ],
           "targetPhrases": [
@@ -1886,41 +1867,73 @@
         },
         {
           "sourceTokens": [
-            7
+            12
           ],
           "targetPhrases": [
             {
               "text": "and",
               "occurrence": 3
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            10,
-            11
-          ],
-          "targetPhrases": [
+            },
             {
-              "text": "They disregard",
+              "text": "the work",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            14,
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "disregard",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"disregard\" fuses the negative with the verb's sense (rule 62)."
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "They",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "fail",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             15
           ],
           "targetPhrases": [
             {
-              "text": "fail to see",
+              "text": "to see",
               "occurrence": 0
             }
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            7
+          ],
+          "reason": "The object marker has no English counterpart; its ו is not rendered at the new sentence."
+        }
+      ],
       "unmappedTarget": []
     },
     "5:13": {
@@ -2477,11 +2490,22 @@
         },
         {
           "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "strangers",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "will feed",
+              "text": "will feed in",
               "occurrence": 0
             }
           ]
@@ -2496,18 +2520,7 @@
               "occurrence": 0
             },
             {
-              "text": "in the ruins",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "strangers",
+              "text": "the ruins",
               "occurrence": 0
             }
           ]
@@ -2667,33 +2680,11 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "we may see it",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
             {
               "text": "the plan",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "and hasten",
               "occurrence": 0
             }
           ]
@@ -2757,6 +2748,28 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "hasten",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "we may see",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -2765,6 +2778,16 @@
           "text": "it",
           "occurrence": 1,
           "reason": "English supplies the object of knowing"
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "supplied; יָחִישָׁה has no ו"
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "supplied object"
         }
       ]
     },
@@ -3075,17 +3098,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "to those who are heroes",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -3139,10 +3151,31 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "to those who",
+              "occurrence": 0
+            },
+            {
+              "text": "heroes",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "are",
+          "occurrence": 0,
+          "reason": "supplied copula"
+        }
+      ]
     },
     "5:23": {
       "sourceText": "מַצְדִּיקֵ֥י רָשָׁ֖ע עֵ֣קֶב שֹׁ֑חַד וְצִדְקַ֥ת צַדִּיקִ֖ים יָסִ֥ירוּ מִמֶּֽנּוּ׃",
@@ -3404,21 +3437,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "as",
-              "occurrence": 0
-            },
-            {
-              "text": "consumes",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -3509,6 +3527,26 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "as",
+              "occurrence": 0
+            },
+            {
+              "text": "consumes",
+              "occurrence": 0
+            },
+            {
+              "text": "as",
+              "occurrence": 1
+            }
+          ],
+          "note": "BSB states the comparison of כֶּאֱכֹל again for the second line."
         }
       ],
       "unmappedSource": [
@@ -3520,11 +3558,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "as",
-          "occurrence": 1,
-          "reason": "English repetition of the comparison"
-        },
         {
           "text": "so",
           "occurrence": 0,
@@ -4077,17 +4110,6 @@
         },
         {
           "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "belt",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             13
           ],
           "targetPhrases": [
@@ -4151,16 +4173,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            11,
             12
           ],
-          "reason": "location of the belt on the loins implicit in English"
+          "targetPhrases": [
+            {
+              "text": "belt",
+              "occurrence": 0
+            }
+          ],
+          "note": "אֵזוֹר חֲלָצָיו \"the belt of his loins\" is rendered \"belt\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "5:28": {
@@ -4320,17 +4348,6 @@
       "groups": [
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "they roar",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -4358,17 +4375,6 @@
           "targetPhrases": [
             {
               "text": "and seize",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "they carry it away",
               "occurrence": 0
             }
           ]
@@ -4428,6 +4434,33 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "they roar",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written ושאג; read יִשְׁאַג; BSB's \"they roar\" fits both."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "they carry",
+              "occurrence": 0
+            },
+            {
+              "text": "away",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -4441,6 +4474,11 @@
           "text": "their",
           "occurrence": 0,
           "reason": "supplied possessive"
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "supplied object"
         }
       ]
     },

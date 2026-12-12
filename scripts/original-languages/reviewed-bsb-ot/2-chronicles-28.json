@@ -881,10 +881,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "For",
+              "occurrence": 0
+            },
+            {
               "text": "killed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"For\" renders the ו of וַיַּהֲרֹג (rule 15)."
         },
         {
           "sourceTokens": [
@@ -1051,11 +1056,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "For",
-          "occurrence": 0,
-          "reason": "BSB introduces the explanation with a conjunction"
-        },
         {
           "text": "This happened",
           "occurrence": 0,
@@ -1309,6 +1309,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "They",
+              "occurrence": 0
+            },
+            {
               "text": "carried off",
               "occurrence": 0
             }
@@ -1416,13 +1420,7 @@
           "reason": "object marker without a separate English word"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "They",
-          "occurrence": 0,
-          "reason": "BSB supplies the subject before the second finite clause"
-        }
-      ]
+      "unmappedTarget": []
     },
     "28:9": {
       "sourceText": "וְ֠שָׁם הָיָ֨ה נָבִ֥יא לַֽיהוָה֮ עֹדֵ֣ד שְׁמוֹ֒ וַיֵּצֵ֗א לִפְנֵ֤י הַצָּבָא֙ הַבָּ֣א לְשֹׁמְר֔וֹן וַיֹּ֣אמֶר לָהֶ֗ם הִ֠נֵּה בַּחֲמַ֨ת יְהוָ֧ה אֱלֹהֵֽי־אֲבוֹתֵיכֶ֛ם עַל־יְהוּדָ֖ה נְתָנָ֣ם בְּיֶדְכֶ֑ם וַתַּֽהַרְגוּ־בָ֣ם בְזַ֔עַף עַ֥ד לַשָּׁמַ֖יִם הִגִּֽיעַ׃",
@@ -1842,10 +1840,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "But",
-              "occurrence": 0
-            },
-            {
               "text": "you",
               "occurrence": 1
             }
@@ -1933,6 +1927,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "But",
+          "occurrence": 0,
+          "reason": "Supplied connective; the clause has no ו."
+        },
         {
           "text": "are",
           "occurrence": 0,
@@ -2326,7 +2325,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "You must not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2337,7 +2336,22 @@
           ],
           "targetPhrases": [
             {
+              "text": "You must",
+              "occurrence": 0
+            },
+            {
               "text": "bring",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "to add",
               "occurrence": 0
             }
           ]
@@ -2393,17 +2407,6 @@
           "targetPhrases": [
             {
               "text": "upon us",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "and to add",
               "occurrence": 0
             }
           ]
@@ -2579,6 +2582,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "Supplied connective; לְהֹסִיף has no ו."
+        },
         {
           "text": "to bring",
           "occurrence": 0,
@@ -2873,8 +2881,13 @@
             {
               "text": "anointed",
               "occurrence": 0
+            },
+            {
+              "text": "their",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix of וַיְסֻכוּם \"anointed them\" is rendered \"their\" (rule 16)."
         },
         {
           "sourceTokens": [
@@ -3049,9 +3062,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "their wounds",
+          "text": "wounds",
           "occurrence": 0,
-          "reason": "BSB names the object of anointing based on the wounded people"
+          "reason": "Supplied noun (rule 34)."
         }
       ]
     },
@@ -4206,8 +4219,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Ahaz",
-              "occurrence": 0
+              "text": "of",
+              "occurrence": 2
             }
           ]
         },
@@ -4324,6 +4337,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "Ahaz",
+          "occurrence": 0,
+          "reason": "BSB names the referent of the suffix of לוֹ (rule 36)."
+        },
         {
           "text": "Since",
           "occurrence": 0,
@@ -4778,6 +4796,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "written",
               "occurrence": 0
             }
@@ -4871,11 +4893,6 @@
           "text": "of Ahaz",
           "occurrence": 0,
           "reason": "BSB names the referent of the possessive suffix"
-        },
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "supplied auxiliary in the written-record formula"
         }
       ]
     },

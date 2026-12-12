@@ -102,7 +102,8 @@
         },
         {
           "sourceTokens": [
-            13
+            13,
+            14
           ],
           "targetPhrases": [
             {
@@ -153,12 +154,6 @@
             7
           ],
           "reason": "Direct-object marker without independent English wording."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "English ridiculed takes a direct object without a preposition."
         }
       ],
       "unmappedTarget": []
@@ -250,10 +245,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "doing",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The \"are\" of the English progressive goes with the participle."
         },
         {
           "sourceTokens": [
@@ -294,7 +294,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Will they complete it",
+              "text": "Will they complete",
               "occurrence": 0
             }
           ]
@@ -408,9 +408,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "are",
+          "text": "it",
           "occurrence": 0,
-          "reason": "English supplies a finite copula in the question."
+          "reason": "English supplies the object of complete."
         },
         {
           "text": "the wall",
@@ -791,7 +791,8 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
@@ -813,18 +814,6 @@
         },
         {
           "sourceTokens": [
-            0,
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "Do not cover up",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -840,14 +829,43 @@
         },
         {
           "sourceTokens": [
-            6,
-            7
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Do not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "cover up",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
           ],
           "targetPhrases": [
             {
               "text": "let",
               "occurrence": 0
-            },
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
             {
               "text": "be blotted out",
               "occurrence": 0
@@ -855,20 +873,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "English cover up takes a direct object without a preposition."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "English presents the builders as a direct object where the Hebrew says before the builders."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "4:6": {
@@ -1157,8 +1162,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "and that",
-              "occurrence": 0
+              "text": "that",
+              "occurrence": 1
             }
           ]
         },
@@ -1175,12 +1180,23 @@
         },
         {
           "sourceTokens": [
-            14,
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "were being",
+              "occurrence": 0
+            }
+          ],
+          "note": "הֵחֵלּוּ (began) is rendered by the progressive."
+        },
+        {
+          "sourceTokens": [
             16
           ],
           "targetPhrases": [
             {
-              "text": "were being closed",
+              "text": "closed",
               "occurrence": 0
             }
           ]
@@ -1207,7 +1223,13 @@
           "reason": "English expresses the narrative transition through the opening temporal clause."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "The second כִּי clause has no ו; the connective is supplied."
+        }
+      ]
     },
     "4:8": {
       "sourceText": "וַיִּקְשְׁר֤וּ כֻלָּם֙ יַחְדָּ֔ו לָב֖וֹא לְהִלָּחֵ֣ם בִּירוּשָׁלִָ֑ם וְלַעֲשׂ֥וֹת ל֖וֹ תּוֹעָֽה׃",
@@ -1544,12 +1566,26 @@
         },
         {
           "sourceTokens": [
-            8,
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "never",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             9
           ],
           "targetPhrases": [
             {
-              "text": "will never be able",
+              "text": "will",
+              "occurrence": 0
+            },
+            {
+              "text": "be able",
               "occurrence": 0
             }
           ]
@@ -1671,7 +1707,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and put an end",
+              "text": "and put an end to",
               "occurrence": 0
             }
           ]
@@ -1682,7 +1718,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the work",
+              "text": "the work",
               "occurrence": 0
             }
           ]
@@ -2267,23 +2303,33 @@
         },
         {
           "sourceTokens": [
-            10,
-            11
+            15
           ],
           "targetPhrases": [
             {
-              "text": "Do not be afraid",
+              "text": "great",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            15
+            10
           ],
           "targetPhrases": [
             {
-              "text": "great",
+              "text": "Do not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "be afraid",
               "occurrence": 0
             }
           ]
@@ -2365,7 +2411,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of their scheme",
+              "text": "their scheme",
               "occurrence": 0
             }
           ]
@@ -2387,7 +2433,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "were aware",
+              "text": "were aware of",
               "occurrence": 0
             }
           ]

@@ -291,7 +291,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -302,7 +303,8 @@
               "text": "weak",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "רְפֵה יָדַיִם, slack of hands, is rendered weak."
         },
         {
           "sourceTokens": [
@@ -343,12 +345,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Hands is implicit in the idiom rendered weak."
-        },
         {
           "tokens": [
             11
@@ -1562,7 +1558,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "some of your troops",
+              "text": "some of",
+              "occurrence": 0
+            },
+            {
+              "text": "troops",
               "occurrence": 0
             }
           ]
@@ -1597,6 +1597,11 @@
           "text": "of it",
           "occurrence": 0,
           "reason": "English expresses the content of hearing by reference back to the attack."
+        },
+        {
+          "text": "your",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; בָּהֶם has no second-person suffix."
         }
       ]
     },
@@ -1758,7 +1763,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with the heart of",
+              "text": "with the heart",
               "occurrence": 0
             }
           ]
@@ -1769,7 +1774,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "a lion",
+              "text": "of a lion",
               "occurrence": 0
             }
           ]
@@ -2045,22 +2050,12 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Then we will attack",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            0,
             1
           ],
           "targetPhrases": [
             {
-              "text": "David",
+              "text": "Then we will attack",
               "occurrence": 0
             }
           ]
@@ -2221,7 +2216,7 @@
               "occurrence": 0
             }
           ],
-          "note": "Qere בְּאַחַד supplies the number in in one of the places where he is found."
+          "note": "Written באחת, read בְּאַחַד; BSB renders in one of the places where he is found as wherever."
         },
         {
           "sourceTokens": [
@@ -2255,7 +2250,13 @@
           "reason": "The relative particle is implicit in with him."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "David",
+          "occurrence": 0,
+          "reason": "BSB names David for the suffix of אֵלָיו."
+        }
+      ]
     },
     "17:13": {
       "sourceText": "וְאִם־אֶל־עִיר֙ יֵֽאָסֵ֔ף וְהִשִּׂ֧יאוּ כָֽל־יִשְׂרָאֵ֛ל אֶל־הָעִ֥יר הַהִ֖יא חֲבָלִ֑ים וְסָחַ֤בְנוּ אֹתוֹ֙ עַד־הַנַּ֔חַל עַ֛ד אֲשֶֽׁר־לֹא־נִמְצָ֥א שָׁ֖ם גַּם־צְרֽוֹר׃",
@@ -3983,7 +3984,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "so they returned",
+              "text": "so they returned to",
               "occurrence": 0
             }
           ]
@@ -3994,7 +3995,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Jerusalem",
+              "text": "Jerusalem",
               "occurrence": 0
             }
           ]
@@ -4100,6 +4101,10 @@
             2
           ],
           "targetPhrases": [
+            {
+              "text": "the men",
+              "occurrence": 0
+            },
             {
               "text": "had gone",
               "occurrence": 0
@@ -4309,11 +4314,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "the men",
-          "occurrence": 0,
-          "reason": "English gives an explicit noun for those who had gone."
-        },
         {
           "text": "Ahimaaz and Jonathan",
           "occurrence": 0,
@@ -4686,6 +4686,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "When",
+              "occurrence": 0
+            },
+            {
               "text": "Ahithophel",
               "occurrence": 0
             }
@@ -4696,10 +4700,6 @@
             1
           ],
           "targetPhrases": [
-            {
-              "text": "When",
-              "occurrence": 0
-            },
             {
               "text": "saw",
               "occurrence": 0
@@ -5044,14 +5044,16 @@
         },
         {
           "sourceTokens": [
-            15
+            15,
+            16
           ],
           "targetPhrases": [
             {
               "text": "had married",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Came in to is rendered by married (rule 57)."
         },
         {
           "sourceTokens": [
@@ -5165,12 +5167,6 @@
             13
           ],
           "reason": "Variant place 2sam-17-25a; the BSB prints Ishmaelite where the installed Hebrew gives Israelite."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "The complement of the marriage idiom is direct in English rather than marked with to."
         }
       ],
       "unmappedTarget": [
@@ -5212,7 +5208,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the land",
+              "text": "the land",
               "occurrence": 0
             }
           ]
@@ -5238,7 +5234,7 @@
               "occurrence": 0
             },
             {
-              "text": "camped",
+              "text": "camped in",
               "occurrence": 0
             }
           ]

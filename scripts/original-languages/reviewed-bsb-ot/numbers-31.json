@@ -281,7 +281,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and execute",
+              "text": "execute",
               "occurrence": 0
             }
           ]
@@ -356,7 +356,13 @@
           "reason": "The introductory verb of saying has no separate English after “told.”"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB supplies \"and\" before the purpose infinitive לָתֵת, which has no ו."
+        }
+      ]
     },
     "31:4": {
       "sourceText": "אֶ֚לֶף לַמַּטֶּ֔ה אֶ֖לֶף לַמַּטֶּ֑ה לְכֹל֙ מַטּ֣וֹת יִשְׂרָאֵ֔ל תִּשְׁלְח֖וּ לַצָּבָֽא׃",
@@ -1333,14 +1339,16 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
               "text": "they burned",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The folded בָּאֵשׁ \"with fire\" is carried by \"burned\"."
         },
         {
           "sourceTokens": [
@@ -1380,14 +1388,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "Burning expresses the means without separately naming the fire."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "the Midianites",
@@ -2756,6 +2757,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "And",
+              "occurrence": 0
+            },
+            {
               "text": "every",
               "occurrence": 0
             }
@@ -2884,13 +2889,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "And",
-          "occurrence": 0,
-          "reason": "BSB puts the connection to the prior sentence at the start of the command."
-        }
-      ]
+      "unmappedTarget": []
     },
     "31:21": {
       "sourceText": "וַיֹּ֨אמֶר אֶלְעָזָ֤ר הַכֹּהֵן֙ אֶל־אַנְשֵׁ֣י הַצָּבָ֔א הַבָּאִ֖ים לַמִּלְחָמָ֑ה זֹ֚את חֻקַּ֣ת הַתּוֹרָ֔ה אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃",
@@ -3362,13 +3361,23 @@
         },
         {
           "sourceTokens": [
-            14,
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             15
           ],
           "targetPhrases": [
             {
-              "text": "cannot withstand",
-              "occurrence": 0
+              "text": "withstand",
+              "occurrence": 1
             }
           ]
         }
@@ -3452,14 +3461,16 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
               "text": "you may enter",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The folded אֶל is carried by \"enter\"."
         },
         {
           "sourceTokens": [
@@ -3473,14 +3484,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "BSB uses “enter” with a direct object."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "31:25": {
@@ -3552,10 +3556,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "of man",
+              "text": "both of man",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ב … וּב pair is rendered \"both … and\", as in 31:11."
         },
         {
           "sourceTokens": [
@@ -3671,13 +3676,7 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "both",
-          "occurrence": 0,
-          "reason": "BSB emphasizes that the two categories are included."
-        }
-      ]
+      "unmappedTarget": []
     },
     "31:27": {
       "sourceText": "וְחָצִ֙יתָ֙ אֶת־הַמַּלְק֔וֹחַ בֵּ֚ין תֹּפְשֵׂ֣י הַמִּלְחָמָ֔ה הַיֹּצְאִ֖ים לַצָּבָ֑א וּבֵ֖ין כָּל־הָעֵדָֽה׃",
@@ -3881,7 +3880,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "whether persons",
+              "text": "persons",
               "occurrence": 0
             }
           ]
@@ -3986,6 +3985,11 @@
           "text": "what belongs to",
           "occurrence": 0,
           "reason": "BSB expands the partitive “from” into a possession phrase."
+        },
+        {
+          "text": "whether",
+          "occurrence": 0,
+          "reason": "BSB supplies \"whether\" to introduce the list."
         }
       ]
     },
@@ -4128,7 +4132,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "whether persons",
+              "text": "persons",
               "occurrence": 0
             }
           ]
@@ -4326,6 +4330,11 @@
           "text": "or",
           "occurrence": 0,
           "reason": "BSB supplies the final transition to the inclusive list term."
+        },
+        {
+          "text": "whether",
+          "occurrence": 0,
+          "reason": "BSB supplies \"whether\" to introduce the list."
         }
       ]
     },
@@ -5889,7 +5898,8 @@
         },
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -5900,7 +5910,8 @@
               "text": "approached",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The folded אֶל is carried by \"approached\"."
         },
         {
           "sourceTokens": [
@@ -5914,14 +5925,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "BSB uses “approached” with a direct object."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "were",

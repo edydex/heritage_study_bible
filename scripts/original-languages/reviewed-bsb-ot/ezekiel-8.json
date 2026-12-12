@@ -176,8 +176,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the sixth",
-              "occurrence": 0
+              "text": "the sixth",
+              "occurrence": 1
             }
           ]
         },
@@ -187,10 +187,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "month",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ל of לַחֹדֶשׁ gives \"of\" (rule 16)."
         },
         {
           "sourceTokens": [
@@ -322,10 +327,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "From",
+              "occurrence": 0
+            },
+            {
               "text": "His appearance",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The מ of מִמַּרְאֵה gives \"From\" (rule 16)."
         },
         {
           "sourceTokens": [
@@ -333,7 +343,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "From His waist",
+              "text": "His waist",
               "occurrence": 0
             }
           ]
@@ -344,7 +354,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "like fire",
+              "text": "fire",
               "occurrence": 0
             }
           ]
@@ -403,6 +413,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "like",
+          "occurrence": 1,
+          "reason": "supplied comparison; the Hebrew has only אֵשׁ \"fire\""
+        },
         {
           "text": "of a man",
           "occurrence": 0,
@@ -952,25 +967,16 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "to",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            7,
             8
           ],
           "targetPhrases": [
             {
-              "text": "the north",
+              "text": "to the north",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "דֶּרֶךְ צָפוֹנָה \"the way northward\"; the directional ending gives \"to\" (rule 60)."
         },
         {
           "sourceTokens": [
@@ -996,25 +1002,16 @@
         },
         {
           "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "to",
-              "occurrence": 2
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            11,
             12
           ],
           "targetPhrases": [
             {
-              "text": "the north",
+              "text": "to the north",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "דֶּרֶךְ צָפוֹנָה \"the way northward\"; the directional ending gives \"to\" (rule 60)."
         },
         {
           "sourceTokens": [
@@ -1048,10 +1045,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "Gate",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ל of לְשַׁעַר gives \"of\" after \"north\" (rule 16)."
         },
         {
           "sourceTokens": [
@@ -1059,7 +1061,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the Altar",
+              "text": "the Altar",
               "occurrence": 0
             }
           ]
@@ -1316,7 +1318,8 @@
               "text": "what they",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מהם \"from them\"; read מָה הֵם \"what they\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1909,8 +1912,13 @@
             {
               "text": "engraved",
               "occurrence": 0
+            },
+            {
+              "text": "was",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The \"was\" of the passive goes with the participle (rule 29)."
         },
         {
           "sourceTokens": [
@@ -1933,13 +1941,7 @@
           "reason": "on-location implicit in the expression around the wall"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "was",
-          "occurrence": 0,
-          "reason": "supplied copula"
-        }
-      ]
+      "unmappedTarget": []
     },
     "8:11": {
       "sourceText": "וְשִׁבְעִ֣ים אִ֣ישׁ מִזִּקְנֵ֣י בֵֽית־יִ֠שְׂרָאֵל וְיַאֲזַנְיָ֨הוּ בֶן־שָׁפָ֜ן עֹמֵ֤ד בְּתוֹכָם֙ עֹמְדִ֣ים לִפְנֵיהֶ֔ם וְאִ֥ישׁ מִקְטַרְתּ֖וֹ בְּיָד֑וֹ וַעֲתַ֥ר עֲנַֽן־הַקְּטֹ֖רֶת עֹלֶֽה׃",
@@ -2531,15 +2533,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "Again",
+              "occurrence": 0
+            }
+          ],
+          "note": "תָּשׁוּב \"you will again (see)\" is rendered \"Again\", placed before \"He told me\" (rule 21)."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "repeated seeing implicit in the context"
-        },
         {
           "tokens": [
             7
@@ -2547,13 +2555,7 @@
           "reason": "relative indirectness implicit in the object complement"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Again",
-          "occurrence": 0,
-          "reason": "BSB supplies a new speech introduction"
-        }
-      ]
+      "unmappedTarget": []
     },
     "8:14": {
       "sourceText": "וַיָּבֵ֣א אֹתִ֗י אֶל־פֶּ֙תַח֙ שַׁ֣עַר בֵּית־יְהוָ֔ה אֲשֶׁ֖ר אֶל־הַצָּפ֑וֹנָה וְהִנֵּה־שָׁם֙ הַנָּשִׁ֣ים יֹֽשְׁב֔וֹת מְבַכּ֖וֹת אֶת־הַתַּמּֽוּז׃",
@@ -3339,7 +3341,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with violence",
+              "text": "violence",
               "occurrence": 0
             }
           ]
@@ -3422,8 +3424,13 @@
             {
               "text": "fill",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"fill … with\" takes \"with\" (rule 41)."
         },
         {
           "sourceTokens": [

@@ -740,7 +740,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "to do anything good",
+              "text": "to do",
+              "occurrence": 0
+            },
+            {
+              "text": "good",
               "occurrence": 0
             }
           ]
@@ -861,6 +865,11 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
+          "text": "anything",
+          "occurrence": 0,
+          "reason": "Supplied pronoun in the paraphrase “to do anything good or evil”."
+        },
+        {
           "text": "his",
           "occurrence": 0,
           "reason": "Supplied possessive for the lips of the person swearing the oath."
@@ -933,14 +942,16 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
               "text": "he has committed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent word is absorbed by the English verb (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -955,12 +966,6 @@
             6
           ],
           "reason": "The relative is implicit in “the sin he has committed”."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "“In it” is implicit in identifying the sin committed."
         }
       ],
       "unmappedTarget": [
@@ -1871,10 +1876,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he will be forgiven",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "will be forgiven",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 1
+            }
+          ],
+          "note": "BSB makes the dative beneficiary the subject of the passive."
         }
       ],
       "unmappedSource": [
@@ -1883,12 +1904,6 @@
             9
           ],
           "reason": "The relative is implicit in “the sin he has committed”."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "The beneficiary of the Hebrew passive is expressed as its English subject “he”."
         }
       ],
       "unmappedTarget": [
@@ -2486,10 +2501,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he will be forgiven",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "will be forgiven",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 1
+            }
+          ],
+          "note": "BSB makes the dative beneficiary the subject of the passive."
         },
         {
           "sourceTokens": [
@@ -2531,12 +2562,6 @@
             5
           ],
           "reason": "The relative is implicit in “these sins he has committed”."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "The beneficiary of the Hebrew passive is expressed as its English subject “he”."
         }
       ],
       "unmappedTarget": [
@@ -3054,10 +3079,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he will be forgiven",
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "will be forgiven",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 2
+            }
+          ],
+          "note": "BSB makes the dative beneficiary the subject of the passive."
         }
       ],
       "unmappedSource": [
@@ -3073,12 +3114,6 @@
             1
           ],
           "reason": "The relative is implicit in “any holy thing he has harmed”."
-        },
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "The beneficiary of the Hebrew passive is expressed as its English subject “he”."
         }
       ],
       "unmappedTarget": [
@@ -3437,10 +3472,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he will be forgiven",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "will be forgiven",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 1
+            }
+          ],
+          "note": "BSB makes the dative beneficiary the subject of the passive."
         }
       ],
       "unmappedSource": [
@@ -3449,12 +3500,6 @@
             14
           ],
           "reason": "The relative is implicit in “the wrong he has committed”."
-        },
-        {
-          "tokens": [
-            20
-          ],
-          "reason": "The beneficiary of the Hebrew passive is expressed as its English subject “he”."
         }
       ],
       "unmappedTarget": []

@@ -1088,7 +1088,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and my horses",
+              "text": "my horses",
               "occurrence": 0
             }
           ]
@@ -1147,6 +1147,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "No ו stands before כְּסוּסַי; English supplies the list connective."
+        },
         {
           "text": "a message",
           "occurrence": 0,
@@ -1375,7 +1380,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "for their army",
+              "text": "for",
+              "occurrence": 1
+            },
+            {
+              "text": "army",
               "occurrence": 0
             }
           ]
@@ -1480,6 +1489,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "לַמַּחֲנֶה has no suffix; English supplies the possessive."
+        },
         {
           "text": "their",
           "occurrence": 1,
@@ -2403,15 +2417,15 @@
       "unmappedSource": [
         {
           "tokens": [
-            13
-          ],
-          "reason": "English states the shared noun prophets before the first parent."
-        },
-        {
-          "tokens": [
             16
           ],
           "reason": "Elisha remains the implicit addressee of the reply."
+        },
+        {
+          "tokens": [
+            13
+          ],
+          "reason": "English states the shared noun prophets before the first parent."
         }
       ],
       "unmappedTarget": [
@@ -2917,6 +2931,7 @@
         },
         {
           "sourceTokens": [
+            1,
             2
           ],
           "targetPhrases": [
@@ -2924,7 +2939,8 @@
               "text": "says",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "כֹה אָמַר (thus said) is rendered \"says\"."
         },
         {
           "sourceTokens": [
@@ -3084,12 +3100,6 @@
             11
           ],
           "reason": "English does not repeat the demonstrative when naming the valley."
-        },
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "English introduces the oracle with says without a separate thus."
         },
         {
           "tokens": [
@@ -4202,7 +4212,8 @@
               "text": "invaded",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ויבו (and they came), which BSB renders \"invaded\"; read וַיַּכּוּ (and they struck)."
         },
         {
           "sourceTokens": [
@@ -4274,7 +4285,48 @@
               "occurrence": 0
             },
             {
-              "text": "on every",
+              "text": "every",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "threw",
+              "occurrence": 0
+            },
+            {
+              "text": "on",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "every",
+              "occurrence": 2
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "cut down",
               "occurrence": 0
             }
           ]
@@ -4297,17 +4349,6 @@
           "targetPhrases": [
             {
               "text": "good",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "threw",
               "occurrence": 0
             }
           ]
@@ -4358,17 +4399,6 @@
         },
         {
           "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "every",
-              "occurrence": 2
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             14
           ],
           "targetPhrases": [
@@ -4386,17 +4416,6 @@
             {
               "text": "good",
               "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "and cut down",
-              "occurrence": 0
             }
           ]
         },
@@ -4879,7 +4898,8 @@
         },
         {
           "sourceTokens": [
-            16
+            16,
+            17
           ],
           "targetPhrases": [
             {
@@ -4958,12 +4978,6 @@
             1
           ],
           "reason": "The direct-object marker has no separate English word."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "Their withdrawal from the Moabite king is given without a separate prepositional phrase."
         }
       ],
       "unmappedTarget": [

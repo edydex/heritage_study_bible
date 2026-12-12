@@ -116,7 +116,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that is feeble",
+              "text": "feeble",
               "occurrence": 0
             }
           ]
@@ -124,6 +124,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "that is",
+          "occurrence": 0,
+          "reason": "English supplies the relative and the copula."
+        },
         {
           "text": "and",
           "occurrence": 0,
@@ -421,7 +426,7 @@
               "occurrence": 0
             },
             {
-              "text": "has no",
+              "text": "no",
               "occurrence": 0
             }
           ]
@@ -443,10 +448,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Abaddon",
+              "text": "Abaddon has",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "has renders the possessive ל of לָאֲבַדּוֹן."
         },
         {
           "sourceTokens": [
@@ -705,7 +711,8 @@
               "text": "of the full moon",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The Masoretic pointing כִסֵּה is a form of throne; BSB reads the same consonants as כֶּסֶה, full moon (rule 43)."
         },
         {
           "sourceTokens": [
@@ -977,7 +984,8 @@
               "text": "by His understanding",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ובתובנתו; read וּבִתְבוּנָתוֹ; both mean and by His understanding."
         },
         {
           "sourceTokens": [
@@ -1131,7 +1139,8 @@
               "text": "of His ways",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written דרכו (His way); read דְּרָכָיו, His ways, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1172,6 +1181,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "then",
+              "occurrence": 0
+            },
+            {
               "text": "the thunder",
               "occurrence": 0
             }
@@ -1186,7 +1199,8 @@
               "text": "of His power",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written גבורתו, His power, which BSB renders; read גְּבוּרוֹתָיו, His mighty deeds (rule 38)."
         },
         {
           "sourceTokens": [
@@ -1254,11 +1268,6 @@
           "text": "is",
           "occurrence": 0,
           "reason": "English supplies a copula when it makes faint the predicate"
-        },
-        {
-          "text": "then",
-          "occurrence": 0,
-          "reason": "English adds the transition in the final question"
         }
       ]
     }

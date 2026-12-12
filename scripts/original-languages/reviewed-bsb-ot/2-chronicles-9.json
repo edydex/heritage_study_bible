@@ -233,6 +233,10 @@
             {
               "text": "and spoke",
               "occurrence": 0
+            },
+            {
+              "text": "about",
+              "occurrence": 1
             }
           ]
         },
@@ -253,7 +257,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "about all",
+              "text": "all",
               "occurrence": 0
             }
           ]
@@ -680,7 +684,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at the house",
+              "text": "the house",
               "occurrence": 0
             }
           ]
@@ -715,6 +719,10 @@
             {
               "text": "he presented",
               "occurrence": 0
+            },
+            {
+              "text": "at",
+              "occurrence": 1
             }
           ],
           "note": "The BSB uses the offering sense of עלה with the witness reading in the preceding words."
@@ -1055,12 +1063,30 @@
         },
         {
           "sourceTokens": [
-            0,
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "But",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
-              "text": "But I did not believe",
+              "text": "I did",
+              "occurrence": 0
+            },
+            {
+              "text": "believe",
               "occurrence": 0
             }
           ]
@@ -1612,12 +1638,26 @@
         },
         {
           "sourceTokens": [
-            11,
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "never",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             12
           ],
           "targetPhrases": [
             {
-              "text": "There had never been",
+              "text": "There had",
+              "occurrence": 0
+            },
+            {
+              "text": "been",
               "occurrence": 0
             }
           ]
@@ -1628,10 +1668,19 @@
           ],
           "targetPhrases": [
             {
+              "text": "such",
+              "occurrence": 0
+            },
+            {
               "text": "spices",
               "occurrence": 1
+            },
+            {
+              "text": "as",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The כ of comparison is rendered \"such … as\"."
         },
         {
           "sourceTokens": [
@@ -1639,18 +1688,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "such",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            15
-          ],
-          "targetPhrases": [
-            {
-              "text": "as those",
+              "text": "those",
               "occurrence": 0
             }
           ]
@@ -1735,7 +1773,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            15
+          ],
+          "reason": "English uses a zero relative after \"those\"."
+        }
+      ],
       "unmappedTarget": []
     },
     "9:10": {
@@ -2507,6 +2552,10 @@
             {
               "text": "And all",
               "occurrence": 0
+            },
+            {
+              "text": "also",
+              "occurrence": 0
             }
           ]
         },
@@ -2538,7 +2587,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "also brought",
+              "text": "brought",
               "occurrence": 0
             }
           ]
@@ -3073,6 +3122,10 @@
             {
               "text": "and overlaid it",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 0
             }
           ]
         },
@@ -3107,10 +3160,6 @@
             6
           ],
           "targetPhrases": [
-            {
-              "text": "with",
-              "occurrence": 0
-            },
             {
               "text": "gold",
               "occurrence": 0
@@ -3187,10 +3236,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "There",
-              "occurrence": 0
-            },
-            {
               "text": "armrests",
               "occurrence": 0
             }
@@ -3225,7 +3270,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with a lion",
+              "text": "a lion",
               "occurrence": 0
             }
           ]
@@ -3292,6 +3337,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "with",
+              "occurrence": 0
+            },
+            {
               "text": "each",
               "occurrence": 0
             }
@@ -3313,9 +3362,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "were",
+          "text": "There were",
           "occurrence": 0,
-          "reason": "English supplies a finite copula for the armrests."
+          "reason": "English supplies an existential frame for the armrests."
         }
       ]
     },
@@ -4973,10 +5022,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "written",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The passive auxiliary goes with the participle (rule 29)."
         },
         {
           "sourceTokens": [
@@ -5146,13 +5200,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "English supplies a finite auxiliary for the question about the record."
-        }
-      ]
+      "unmappedTarget": []
     },
     "9:30": {
       "sourceText": "וַיִּמְלֹ֨ךְ שְׁלֹמֹ֧ה בִֽירוּשָׁלִַ֛ם עַל־כָּל־יִשְׂרָאֵ֖ל אַרְבָּעִ֥ים שָׁנָֽה׃",
@@ -5330,6 +5378,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "David",
               "occurrence": 0
             }
@@ -5341,7 +5393,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of his father",
+              "text": "his father",
               "occurrence": 0
             }
           ]

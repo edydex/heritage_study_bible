@@ -226,12 +226,26 @@
         },
         {
           "sourceTokens": [
-            1,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "truly",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             2
           ],
           "targetPhrases": [
             {
-              "text": "I have truly gone astray",
+              "text": "I have",
+              "occurrence": 0
+            },
+            {
+              "text": "gone astray",
               "occurrence": 0
             }
           ]
@@ -491,8 +505,13 @@
             {
               "text": "Though",
               "occurrence": 0
+            },
+            {
+              "text": "though",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB states the concession again in the parallel line (rule 32)."
         },
         {
           "sourceTokens": [
@@ -540,12 +559,26 @@
         },
         {
           "sourceTokens": [
-            3,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "no",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             4
           ],
           "targetPhrases": [
             {
-              "text": "I get no response",
+              "text": "I get",
+              "occurrence": 0
+            },
+            {
+              "text": "response",
               "occurrence": 0
             }
           ]
@@ -563,13 +596,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "though",
-          "occurrence": 0,
-          "reason": "English repeats the concessive frame of the first statement."
-        }
-      ]
+      "unmappedTarget": []
     },
     "19:8": {
       "sourceText": "אָרְחִ֣י גָ֭דַר וְלֹ֣א אֶעֱב֑וֹר וְעַ֥ל נְ֝תִיבוֹתַ֗י חֹ֣שֶׁךְ יָשִֽׂים׃",
@@ -621,23 +648,41 @@
         },
         {
           "sourceTokens": [
-            2,
-            3
+            7
           ],
           "targetPhrases": [
             {
-              "text": "so I cannot pass",
+              "text": "He has veiled",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            7
+            2
           ],
           "targetPhrases": [
             {
-              "text": "He has veiled",
+              "text": "so",
+              "occurrence": 0
+            },
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
+            },
+            {
+              "text": "pass",
               "occurrence": 0
             }
           ]
@@ -1254,7 +1299,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "though I implore",
+              "text": "I implore",
               "occurrence": 0
             }
           ]
@@ -1272,12 +1317,30 @@
         },
         {
           "sourceTokens": [
-            2,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "but",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
-              "text": "but he does not answer",
+              "text": "he does",
+              "occurrence": 0
+            },
+            {
+              "text": "answer",
               "occurrence": 0
             }
           ]
@@ -1300,6 +1363,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "though",
+          "occurrence": 0,
+          "reason": "English makes the last clause concessive; the Hebrew has no conjunction."
+        },
         {
           "text": "own",
           "occurrence": 0,
@@ -1426,7 +1494,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "when I appear",
+              "text": "I appear",
               "occurrence": 0
             }
           ]
@@ -1455,7 +1523,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "when",
+          "occurrence": 0,
+          "reason": "English makes the clause temporal; אָקוּמָה has no conjunction."
+        }
+      ]
     },
     "19:19": {
       "sourceText": "תִּֽ֭עֲבוּנִי כָּל־מְתֵ֣י סוֹדִ֑י וְזֶֽה־אָ֝הַ֗בְתִּי נֶהְפְּכוּ־בִֽי׃",
@@ -1792,12 +1866,26 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "never",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "Will you never get enough",
+              "text": "Will you",
+              "occurrence": 0
+            },
+            {
+              "text": "get enough",
               "occurrence": 0
             }
           ]
@@ -1821,6 +1909,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "that",
+              "occurrence": 0
+            },
             {
               "text": "were recorded",
               "occurrence": 0
@@ -1888,13 +1980,7 @@
           "reason": "English expresses the wish once for both recorded and inscribed."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "that",
-          "occurrence": 0,
-          "reason": "English introduces the content of the wish with a finite clause."
-        }
-      ]
+      "unmappedTarget": []
     },
     "19:24": {
       "sourceText": "בְּעֵט־בַּרְזֶ֥ל וְעֹפָ֑רֶת לָ֝עַ֗ד בַּצּ֥וּר יֵחָצְבֽוּן׃",
@@ -2228,7 +2314,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will behold Him",
+              "text": "will behold",
               "occurrence": 0
             }
           ]
@@ -2293,6 +2379,11 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
+          "text": "Him",
+          "occurrence": 1,
+          "reason": "English supplies the object; רָאוּ has no suffix."
+        },
+        {
           "text": "How",
           "occurrence": 0,
           "reason": "English introduces the final description as an exclamation."
@@ -2327,22 +2418,11 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "Let us",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
-              "text": "persecute",
+              "text": "Let us persecute",
               "occurrence": 0
             }
           ]
@@ -2393,6 +2473,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            2
+          ],
+          "reason": "BSB renders the exclamation How we will pursue him as a cohortative, with no English for מַה."
+        },
         {
           "tokens": [
             8

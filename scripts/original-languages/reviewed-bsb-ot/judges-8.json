@@ -318,7 +318,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Are not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -385,6 +385,11 @@
           "text": "Gideon",
           "occurrence": 0,
           "reason": "Names the subject inferred from the verb."
+        },
+        {
+          "text": "Are",
+          "occurrence": 0,
+          "reason": "A copula in a verbless question with הֲלוֹא (rule 37)."
         }
       ]
     },
@@ -912,7 +917,8 @@
         },
         {
           "sourceTokens": [
-            14
+            14,
+            15
           ],
           "targetPhrases": [
             {
@@ -976,12 +982,6 @@
             8
           ],
           "reason": "Relative marker is implicit in the English possessive."
-        },
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "“After” is implicit in the English transitive verb."
         }
       ],
       "unmappedTarget": [
@@ -1420,7 +1420,8 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
@@ -1498,12 +1499,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "The recipient is implicit when the reply is expressed as “gave the same response.”"
-        },
         {
           "tokens": [
             11
@@ -2068,7 +2063,8 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
@@ -2156,12 +2152,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "“After them” is implicit when the direct object of pursuit is already understood."
-        },
         {
           "tokens": [
             6,
@@ -2388,10 +2378,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "the",
-              "occurrence": 1
-            },
-            {
               "text": "leaders",
               "occurrence": 0
             }
@@ -2437,7 +2423,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "seventy-seven",
+              "text": "the seventy-seven",
               "occurrence": 0
             }
           ]
@@ -2995,7 +2981,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -3166,12 +3153,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "“To” has no separate English counterpart after transitive “asked.”"
-        },
         {
           "tokens": [
             7
@@ -4010,21 +3991,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "But",
-              "occurrence": 0
-            },
-            {
-              "text": "replied",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -4147,20 +4113,35 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "But",
+              "occurrence": 0
+            },
+            {
+              "text": "replied",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1
-          ],
-          "reason": "Addressee is implicit after “replied.”"
-        },
-        {
-          "tokens": [
             10
           ],
           "reason": "“Over you” is implicit in the second negative clause, which ends with “will.”"
+        },
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": []
@@ -4169,21 +4150,6 @@
       "sourceText": "וַיֹּ֨אמֶר אֲלֵהֶ֜ם גִּדְע֗וֹן אֶשְׁאֲלָ֤ה מִכֶּם֙ שְׁאֵלָ֔ה וּתְנוּ־לִ֕י אִ֖ישׁ נֶ֣זֶם שְׁלָל֑וֹ כִּֽי־נִזְמֵ֤י זָהָב֙ לָהֶ֔ם כִּ֥י יִשְׁמְעֵאלִ֖ים הֵֽם׃",
       "targetText": "Then he added, “Let me make a request of you, that each of you give me an earring from his plunder.” (For the enemies had gold earrings because they were Ishmaelites.)",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Then",
-              "occurrence": 0
-            },
-            {
-              "text": "added",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             2
@@ -4364,6 +4330,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Then",
+              "occurrence": 0
+            },
+            {
+              "text": "added",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -4371,7 +4352,7 @@
           "tokens": [
             1
           ],
-          "reason": "Addressee is implicit after “added.”"
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": [
@@ -4543,6 +4524,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "earrings",
               "occurrence": 0
             }
@@ -4554,7 +4539,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the gold",
+              "text": "the gold",
               "occurrence": 0
             }
           ]
@@ -4585,7 +4570,8 @@
         },
         {
           "sourceTokens": [
-            10
+            10,
+            11
           ],
           "targetPhrases": [
             {
@@ -4729,12 +4715,6 @@
             9
           ],
           "reason": "The material is already stated earlier. English prints an inferred weight unit here."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "“From” is implicit in English “in addition to.”"
         },
         {
           "tokens": [
@@ -4982,6 +4962,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "In this way",
+              "occurrence": 0
+            },
+            {
               "text": "was subdued",
               "occurrence": 0
             }
@@ -5149,13 +5133,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "In this way",
-          "occurrence": 0,
-          "reason": "English introduces a concluding description of this manner."
-        }
-      ]
+      "unmappedTarget": []
     },
     "8:29": {
       "sourceText": "וַיֵּ֛לֶךְ יְרֻבַּ֥עַל בֶּן־יוֹאָ֖שׁ וַיֵּ֥שֶׁב בְּבֵיתֽוֹ׃",
@@ -5598,6 +5576,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "Joash",
               "occurrence": 1
             }
@@ -5609,7 +5591,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of his father",
+              "text": "his father",
               "occurrence": 0
             }
           ]

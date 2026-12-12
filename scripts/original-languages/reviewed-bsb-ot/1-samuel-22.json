@@ -84,17 +84,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "household",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             12
           ],
           "targetPhrases": [
@@ -177,11 +166,26 @@
         },
         {
           "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
+              "text": "household",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             11
           ],
           "targetPhrases": [
             {
-              "text": "of his father’s",
+              "text": "his father’s",
               "occurrence": 0
             }
           ]
@@ -957,17 +961,6 @@
         },
         {
           "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "and go into",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15
           ],
           "targetPhrases": [
@@ -987,33 +980,28 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            9,
             10
           ],
-          "reason": "The reflexive dative is implicit in go."
+          "targetPhrases": [
+            {
+              "text": "and go into",
+              "occurrence": 0
+            }
+          ],
+          "note": "לְּךָ, next to the verb, is absorbed by \"go\" (rule 57)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "22:6": {
       "sourceText": "וַיִּשְׁמַ֣ע שָׁא֔וּל כִּ֚י נוֹדַ֣ע דָּוִ֔ד וַאֲנָשִׁ֖ים אֲשֶׁ֣ר אִתּ֑וֹ וְשָׁאוּל֩ יוֹשֵׁ֨ב בַּגִּבְעָ֜ה תַּֽחַת־הָאֶ֤שֶׁל בָּֽרָמָה֙ וַחֲנִית֣וֹ בְיָד֔וֹ וְכָל־עֲבָדָ֖יו נִצָּבִ֥ים עָלָֽיו׃",
       "targetText": "Soon Saul learned that David and his men had been discovered. At that time Saul was in Gibeah, sitting under the tamarisk tree on the hill at Gibeah, with his spear in hand and all his servants standing around him.",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "learned",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             2
@@ -1175,17 +1163,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "Saul",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -1220,6 +1197,42 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Soon",
+              "occurrence": 0
+            },
+            {
+              "text": "learned",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders the ו of וַיִּשְׁמַע as \"Soon\" (rule 15)."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "At",
+              "occurrence": 0
+            },
+            {
+              "text": "that time",
+              "occurrence": 0
+            },
+            {
+              "text": "Saul",
+              "occurrence": 1
+            }
+          ],
+          "note": "BSB renders the ו of the circumstantial clause as \"At that time\" (rule 15)."
         }
       ],
       "unmappedSource": [
@@ -1231,16 +1244,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Soon",
-          "occurrence": 0,
-          "reason": "BSB supplies the timing of Saul's hearing."
-        },
-        {
-          "text": "At that time",
-          "occurrence": 0,
-          "reason": "BSB supplies the timing of the following setting."
-        },
         {
           "text": "was",
           "occurrence": 0,
@@ -1318,17 +1321,6 @@
           "targetPhrases": [
             {
               "text": "of Benjamin",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "giving",
               "occurrence": 0
             }
           ]
@@ -1453,6 +1445,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "Is",
+              "occurrence": 0
+            },
+            {
+              "text": "giving",
+              "occurrence": 0
+            }
+          ],
+          "note": "The auxiliary of the English progressive question renders יִתֵּן (README rule 7)."
         }
       ],
       "unmappedSource": [
@@ -1477,11 +1485,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Is",
-          "occurrence": 0,
-          "reason": "BSB supplies the question's auxiliary."
-        },
         {
           "text": "and",
           "occurrence": 1,
@@ -2500,17 +2503,6 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "Here I am",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -2519,10 +2511,28 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "Here I",
+              "occurrence": 0
+            }
+          ],
+          "note": "הִנְנִי, \"behold me\"."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "am",
+          "occurrence": 0,
+          "reason": "Supplied copula; no participle follows הִנְנִי (rule 30)."
+        }
+      ]
     },
     "22:13": {
       "sourceText": "וַיֹּ֤אמֶר אלו שָׁא֔וּל לָ֚מָּה קְשַׁרְתֶּ֣ם עָלַ֔י אַתָּ֖ה וּבֶן־יִשָׁ֑י בְּתִתְּךָ֨ ל֜וֹ לֶ֣חֶם וְחֶ֗רֶב וְשָׁא֥וֹל לוֹ֙ בֵּֽאלֹהִ֔ים לָק֥וּם אֵלַ֛י לְאֹרֵ֖ב כַּיּ֥וֹם הַזֶּֽה׃",
@@ -2539,17 +2549,6 @@
             },
             {
               "text": "asked",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "him",
               "occurrence": 0
             }
           ]
@@ -2760,6 +2759,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "him",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written אלו; read אֵלָיו, which BSB renders."
         }
       ],
       "unmappedSource": [],
@@ -2924,10 +2935,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "honored",
+              "text": "is honored",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The \"is\" of the passive goes with the participle נִכְבָּד (rule 29)."
         }
       ],
       "unmappedSource": [
@@ -2962,9 +2974,9 @@
           "reason": "BSB supplies the copula for faithful."
         },
         {
-          "text": "who is",
+          "text": "who",
           "occurrence": 0,
-          "reason": "BSB supplies the relative and copula before honored."
+          "reason": "BSB supplies the relative connector."
         }
       ]
     },
@@ -2972,17 +2984,6 @@
       "sourceText": "הַיּ֧וֹם הַחִלֹּ֛תִי לשאול־ל֥וֹ בֵאלֹהִ֖ים חָלִ֣ילָה לִּ֑י אַל־יָשֵׂם֩ הַמֶּ֨לֶךְ בְּעַבְדּ֤וֹ דָבָר֙ בְּכָל־בֵּ֣ית אָבִ֔י כִּ֠י לֹֽא־יָדַ֤ע עַבְדְּךָ֙ בְּכָל־זֹ֔את דָּבָ֥ר קָטֹ֖ן א֥וֹ גָדֽוֹל׃",
       "targetText": "Was that day the first time I inquired of God for him? Far be it from me! Let not the king accuse your servant or any of my father’s household, for your servant knew nothing of this whole affair—not in part or in whole.”",
       "groups": [
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "I inquired",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             3
@@ -3051,56 +3052,12 @@
         },
         {
           "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "or any",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "household",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "of my father’s",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15
           ],
           "targetPhrases": [
             {
               "text": "for",
               "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "nothing",
-              "occurrence": 0
             }
           ]
         },
@@ -3239,6 +3196,71 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "I inquired",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written לשאול; read לִשְׁאָל; BSB's \"I inquired\" fits both."
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "any",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
+              "text": "household",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "my father’s",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "nothing",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 1
+            }
+          ],
+          "note": "BSB states the negation of לֹא again in \"not in part or in whole\" (rule 32)."
         }
       ],
       "unmappedSource": [
@@ -3251,9 +3273,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "not",
-          "occurrence": 1,
-          "reason": "BSB restates the earlier negation."
+          "text": "or",
+          "occurrence": 0,
+          "reason": "BSB supplies \"or\"; בְּכָל has no ו."
         }
       ]
     },
@@ -3511,17 +3533,6 @@
         },
         {
           "sourceTokens": [
-            22
-          ],
-          "targetPhrases": [
-            {
-              "text": "me",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             23
           ],
           "targetPhrases": [
@@ -3701,6 +3712,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            22
+          ],
+          "targetPhrases": [
+            {
+              "text": "me",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written אזנו; read אָזְנִי, \"my ear\", which BSB renders as \"me\"."
         }
       ],
       "unmappedSource": [
@@ -3746,17 +3769,6 @@
           "targetPhrases": [
             {
               "text": "the king",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "Doeg",
               "occurrence": 0
             }
           ]
@@ -3817,17 +3829,6 @@
             {
               "text": "turned",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "Doeg",
-              "occurrence": 1
             }
           ]
         },
@@ -3971,6 +3972,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "Doeg",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written לדויג; read לְדוֹאֵג, which BSB renders."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "Doeg",
+              "occurrence": 1
+            }
+          ],
+          "note": "Written דויג; read דּוֹאֵג, which BSB renders."
         }
       ],
       "unmappedSource": [],
@@ -4572,17 +4597,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "Doeg",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             10
           ],
           "targetPhrases": [
@@ -4639,6 +4653,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "Doeg",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written דויג; read דּוֹאֵג, which BSB renders."
         }
       ],
       "unmappedSource": [],

@@ -25,7 +25,8 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
@@ -151,8 +152,7 @@
         },
         {
           "sourceTokens": [
-            10,
-            13
+            10
           ],
           "targetPhrases": [
             {
@@ -160,8 +160,19 @@
               "occurrence": 0
             },
             {
-              "text": "resort to",
+              "text": "resort",
               "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "to",
+              "occurrence": 1
             }
           ]
         },
@@ -189,12 +200,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "BSB expresses the Hebrew evaluation idiom through “pleased” and its object."
-        },
         {
           "tokens": [
             7
@@ -678,20 +683,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "lovely",
+              "text": "lovely are",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "BSB supplies a copula for the stative verb."
-        }
-      ]
+      "unmappedTarget": []
     },
     "24:6": {
       "sourceText": "כִּנְחָלִ֣ים נִטָּ֔יוּ כְּגַנֹּ֖ת עֲלֵ֣י נָהָ֑ר כַּאֲהָלִים֙ נָטַ֣ע יְהוָ֔ה כַּאֲרָזִ֖ים עֲלֵי־מָֽיִם׃",
@@ -1201,7 +1200,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Blessed",
+              "text": "Blessed are",
               "occurrence": 0
             }
           ]
@@ -1227,7 +1226,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "cursed",
+              "text": "cursed are",
               "occurrence": 0
             }
           ]
@@ -1239,16 +1238,6 @@
           "text": "dares",
           "occurrence": 0,
           "reason": "BSB supplies the auxiliary expression of ability or boldness."
-        },
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "BSB supplies the copula after “Blessed.”"
-        },
-        {
-          "text": "are",
-          "occurrence": 1,
-          "reason": "BSB supplies the copula after “cursed.”"
         }
       ]
     },
@@ -1551,7 +1540,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -1610,14 +1600,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "The reflexive dative intensifies the imperative and has no separate English word."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "24:12": {
@@ -3561,6 +3544,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 1
+            },
+            {
               "text": "also",
               "occurrence": 0
             }
@@ -3572,7 +3559,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and Balak",
+              "text": "Balak",
               "occurrence": 0
             }
           ]

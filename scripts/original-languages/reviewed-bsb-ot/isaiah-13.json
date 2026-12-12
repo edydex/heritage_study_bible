@@ -933,17 +933,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "will seize them",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -1034,10 +1023,27 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "will seize",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "supplied object; יֹאחֵזוּן has no suffix"
+        }
+      ]
     },
     "13:9": {
       "sourceText": "הִנֵּ֤ה יוֹם־יְהוָה֙ בָּ֔א אַכְזָרִ֥י וְעֶבְרָ֖ה וַחֲר֣וֹן אָ֑ף לָשׂ֤וּם הָאָ֙רֶץ֙ לְשַׁמָּ֔ה וְחַטָּאֶ֖יהָ יַשְׁמִ֥יד מִמֶּֽנָּה׃",
@@ -1289,18 +1295,6 @@
         },
         {
           "sourceTokens": [
-            4,
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "will not give",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -1327,12 +1321,52 @@
         },
         {
           "sourceTokens": [
-            11,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 0
+            },
+            {
+              "text": "give",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             12
           ],
           "targetPhrases": [
             {
-              "text": "will not give",
+              "text": "will",
+              "occurrence": 2
+            },
+            {
+              "text": "give",
               "occurrence": 1
             }
           ]
@@ -1345,17 +1379,6 @@
       "sourceText": "וּפָקַדְתִּ֤י עַל־תֵּבֵל֙ רָעָ֔ה וְעַל־רְשָׁעִ֖ים עֲוֺנָ֑ם וְהִשְׁבַּתִּי֙ גְּא֣וֹן זֵדִ֔ים וְגַאֲוַ֥ת עָרִיצִ֖ים אַשְׁפִּֽיל׃",
       "targetText": "I will punish the world for its evil and the wicked for their iniquity. I will end the haughtiness of the arrogant and lay low the pride of the ruthless.",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "I will punish",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             2
@@ -1396,17 +1419,6 @@
           "targetPhrases": [
             {
               "text": "the wicked",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "for their iniquity",
               "occurrence": 0
             }
           ]
@@ -1480,6 +1492,36 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "I will punish",
+              "occurrence": 0
+            },
+            {
+              "text": "for",
+              "occurrence": 0
+            },
+            {
+              "text": "for",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "their iniquity",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1492,9 +1534,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "for its",
+          "text": "its",
           "occurrence": 0,
-          "reason": "causal link and world possessive supplied with evil"
+          "reason": "supplied possessive"
         }
       ]
     },
@@ -2045,7 +2087,8 @@
               "text": "will be ravished",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written תשגלנה \"will be ravished\", which BSB renders; read תִּשָּׁכַבְנָה \"will be lain with\"."
         }
       ],
       "unmappedSource": [],
@@ -2055,28 +2098,6 @@
       "sourceText": "הִנְנִ֛י מֵעִ֥יר עֲלֵיהֶ֖ם אֶת־מָדָ֑י אֲשֶׁר־כֶּ֙סֶף֙ לֹ֣א יַחְשֹׁ֔בוּ וְזָהָ֖ב לֹ֥א יַחְפְּצוּ־בֽוֹ׃",
       "targetText": "Behold, I will stir up against them the Medes, who have no regard for silver and no desire for gold.",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Behold",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "I will stir up",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             2
@@ -2112,39 +2133,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "for silver",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "have no",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "regard",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -2156,8 +2144,81 @@
         },
         {
           "sourceTokens": [
-            9,
-            12
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "no",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Behold",
+              "occurrence": 0
+            },
+            {
+              "text": "I",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "will stir up",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "silver",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "no",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "have",
+              "occurrence": 0
+            },
+            {
+              "text": "regard for",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9
           ],
           "targetPhrases": [
             {
@@ -2165,18 +2226,18 @@
               "occurrence": 0
             },
             {
-              "text": "for gold",
+              "text": "gold",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            10
+            12
           ],
           "targetPhrases": [
             {
-              "text": "no",
+              "text": "for",
               "occurrence": 1
             }
           ]
@@ -2196,28 +2257,6 @@
       "sourceText": "וּקְשָׁת֖וֹת נְעָרִ֣ים תְּרַטַּ֑שְׁנָה וּפְרִי־בֶ֙טֶן֙ לֹ֣א יְרַחֵ֔מוּ עַל־בָּנִ֖ים לֹֽא־תָח֥וּס עֵינָֽם׃",
       "targetText": "Their bows will dash young men to pieces; they will have no mercy on the fruit of the womb; they will not look with pity on the children.",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Their bows",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "on the fruit",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             4
@@ -2290,6 +2329,28 @@
         },
         {
           "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "bows",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "the fruit",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -2298,27 +2359,48 @@
               "occurrence": 0
             },
             {
-              "text": "mercy",
+              "text": "mercy on",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            9,
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             10,
             11
           ],
           "targetPhrases": [
             {
-              "text": "they will not look with pity",
+              "text": "they will",
+              "occurrence": 1
+            },
+            {
+              "text": "look with pity",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "לֹא־תָחוּס עֵינָם \"their eye will not pity\"."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Their",
+          "occurrence": 0,
+          "reason": "supplied possessive"
+        }
+      ]
     },
     "13:19": {
       "sourceText": "וְהָיְתָ֤ה בָבֶל֙ צְבִ֣י מַמְלָכ֔וֹת תִּפְאֶ֖רֶת גְּא֣וֹן כַּשְׂדִּ֑ים כְּמַהְפֵּכַ֣ת אֱלֹהִ֔ים אֶת־סְדֹ֖ם וְאֶת־עֲמֹרָֽה׃",
@@ -2613,24 +2695,39 @@
         },
         {
           "sourceTokens": [
-            0,
-            1,
-            2
+            14
           ],
           "targetPhrases": [
             {
-              "text": "She will never be inhabited",
+              "text": "will rest",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            14
+            0,
+            2
           ],
           "targetPhrases": [
             {
-              "text": "will rest",
+              "text": "never",
+              "occurrence": 0
+            }
+          ],
+          "note": "לֹא … לָנֶצַח \"not … forever\" is rendered \"never\"."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "She will",
+              "occurrence": 0
+            },
+            {
+              "text": "be inhabited",
               "occurrence": 0
             }
           ]
@@ -2770,7 +2867,8 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12
           ],
           "targetPhrases": [
             {
@@ -2780,14 +2878,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "the third there has no discrete rendering after the leaping goats"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "13:22": {
@@ -2855,44 +2946,11 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "her luxurious",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
             {
               "text": "and her days",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "will not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "be prolonged",
               "occurrence": 0
             }
           ]
@@ -2919,6 +2977,43 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "luxurious",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 1
+            },
+            {
+              "text": "be prolonged",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -2932,6 +3027,11 @@
           "text": "is",
           "occurrence": 0,
           "reason": "copula supplied with the adjective near"
+        },
+        {
+          "text": "her",
+          "occurrence": 1,
+          "reason": "supplied possessive"
         }
       ]
     }

@@ -1082,23 +1082,35 @@
         },
         {
           "sourceTokens": [
-            7,
-            10
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "stated",
+              "occurrence": 0
+            }
+          ],
+          "note": "לֵאמֹר (saying) is rendered \"stated\"."
+        },
+        {
+          "sourceTokens": [
+            7
           ],
           "targetPhrases": [
             {
               "text": "With",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "כְּבוֹא (when … comes) is rendered \"With\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            5
+            10
           ],
-          "reason": "English identifies the letter as the source of the quotation."
+          "reason": "אֵלֶיךָ (to you) after \"With this letter\" has no English of its own (rule 49)."
         },
         {
           "tokens": [
@@ -1130,11 +1142,6 @@
           "text": "that",
           "occurrence": 0,
           "reason": "English supplies a relative clause connector before he took."
-        },
-        {
-          "text": "stated",
-          "occurrence": 0,
-          "reason": "English recasts the speech introduction by naming what the letter does."
         }
       ]
     },
@@ -1784,7 +1791,8 @@
               "text": "with his horses",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written בסוסו (his horse); read בְּסוּסָיו (his horses), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1803,7 +1811,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and stood",
+              "text": "and stood at",
               "occurrence": 0
             }
           ]
@@ -1814,7 +1822,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at the door",
+              "text": "the door",
               "occurrence": 0
             }
           ]
@@ -2275,7 +2283,8 @@
               "text": "the Abanah",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אבנה, which BSB renders \"Abanah\"; read אֲמָנָה (Amana)."
         },
         {
           "sourceTokens": [
@@ -2554,8 +2563,7 @@
         },
         {
           "sourceTokens": [
-            2,
-            4
+            2
           ],
           "targetPhrases": [
             {
@@ -2654,7 +2662,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            4
+          ],
+          "reason": "וַיֹּאמְרוּ (and said) repeats the speaking of וַיְדַבְּרוּ; its sense is in \"said\" (rule 49)."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "Naaman’s",
@@ -3117,7 +3132,8 @@
               "text": "Naaman",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "הוּא (he) is rendered \"Naaman\" (rule 44)."
         },
         {
           "sourceTokens": [
@@ -3384,10 +3400,19 @@
           ],
           "targetPhrases": [
             {
+              "text": "as much",
+              "occurrence": 0
+            },
+            {
+              "text": "as",
+              "occurrence": 1
+            },
+            {
               "text": "can carry",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "מַשָּׂא (a load) is rendered \"as much … as … can carry\"."
         },
         {
           "sourceTokens": [
@@ -3395,7 +3420,18 @@
           ],
           "targetPhrases": [
             {
-              "text": "as a pair",
+              "text": "a pair",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "soil",
               "occurrence": 0
             }
           ]
@@ -3407,17 +3443,6 @@
           "targetPhrases": [
             {
               "text": "of mules",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "as much soil",
               "occurrence": 0
             }
           ]
@@ -3736,6 +3761,10 @@
             {
               "text": "and I bow down",
               "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 0
             }
           ]
         },
@@ -3745,8 +3774,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the temple",
-              "occurrence": 0
+              "text": "the temple",
+              "occurrence": 1
             }
           ]
         },
@@ -3880,17 +3909,17 @@
       "unmappedSource": [
         {
           "tokens": [
+            22
+          ],
+          "reason": "נא is written but not read (no qere), and BSB has no English for it."
+        },
+        {
+          "tokens": [
             18,
             19,
             20
           ],
           "reason": "English states Naaman's bowing in the temple once."
-        },
-        {
-          "tokens": [
-            22
-          ],
-          "reason": "English gives the polite appeal through the wish."
         }
       ],
       "unmappedTarget": [
@@ -5162,7 +5191,20 @@
               "text": "When Gehazi",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "וְהוּא (and he) is rendered \"When Gehazi\" (rule 44)."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "where",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written מאן; read מֵאַיִן (from where); BSB has \"where\"."
         },
         {
           "sourceTokens": [
@@ -5237,17 +5279,6 @@
           "targetPhrases": [
             {
               "text": "Elisha",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "where",
               "occurrence": 0
             }
           ]

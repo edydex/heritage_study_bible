@@ -75,8 +75,13 @@
             {
               "text": "Why then",
               "occurrence": 0
+            },
+            {
+              "text": "Why",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states מַדּוּעַ again (rule 32)."
         },
         {
           "sourceTokens": [
@@ -84,7 +89,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Gad",
+              "text": "Gad",
               "occurrence": 0
             }
           ]
@@ -118,10 +123,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "Has",
-              "occurrence": 0
-            },
-            {
               "text": "no",
               "occurrence": 0
             }
@@ -133,20 +134,21 @@
           ],
           "targetPhrases": [
             {
+              "text": "Has",
+              "occurrence": 0
+            },
+            {
               "text": "Israel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"Has\" renders the possessive ל."
         },
         {
           "sourceTokens": [
             10
           ],
           "targetPhrases": [
-            {
-              "text": "Is",
-              "occurrence": 0
-            },
             {
               "text": "without",
               "occurrence": 0
@@ -174,7 +176,7 @@
               "occurrence": 0
             },
             {
-              "text": "taken possession",
+              "text": "taken possession of",
               "occurrence": 0
             }
           ]
@@ -233,9 +235,9 @@
           "reason": "jer-49-1: the BSB prints the alternate divine name"
         },
         {
-          "text": "Why",
-          "occurrence": 1,
-          "reason": "English repeats the first question particle"
+          "text": "Is",
+          "occurrence": 0,
+          "reason": "supplied copula"
         }
       ]
     },
@@ -623,7 +625,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "within your walls",
+              "text": "within",
+              "occurrence": 0
+            },
+            {
+              "text": "walls",
               "occurrence": 0
             }
           ]
@@ -724,6 +730,11 @@
           "text": "and",
           "occurrence": 0,
           "reason": "English coordinates putting on sackcloth and mourning"
+        },
+        {
+          "text": "your",
+          "occurrence": 0,
+          "reason": "supplied possessive; בַּגְּדֵרוֹת has no suffix"
         }
       ]
     },
@@ -759,7 +770,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "of your valleys",
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "valleys",
               "occurrence": 0
             }
           ]
@@ -836,7 +851,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "can come against",
+              "text": "can come",
               "occurrence": 0
             }
           ]
@@ -847,7 +862,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "me",
+              "text": "against me",
               "occurrence": 0
             }
           ]
@@ -870,6 +885,11 @@
           "text": "and say",
           "occurrence": 0,
           "reason": "BSB makes the implied speech transition explicit"
+        },
+        {
+          "text": "your",
+          "occurrence": 0,
+          "reason": "supplied possessive; בָּעֲמָקִים has no suffix"
         }
       ]
     },
@@ -883,7 +903,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Behold",
+              "text": "Behold, I",
               "occurrence": 0
             }
           ]
@@ -894,7 +914,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I am about to bring",
+              "text": "am about to bring",
               "occurrence": 0
             }
           ]
@@ -1505,8 +1525,13 @@
             {
               "text": "came",
               "occurrence": 0
+            },
+            {
+              "text": "to come",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB states בָּאוּ again in the second question (rule 32)."
         },
         {
           "sourceTokens": [
@@ -1525,16 +1550,25 @@
           ],
           "targetPhrases": [
             {
-              "text": "would they not",
+              "text": "not",
               "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the negative again in the second question (rule 32)."
         },
         {
           "sourceTokens": [
             5
           ],
           "targetPhrases": [
+            {
+              "text": "would they",
+              "occurrence": 0
+            },
             {
               "text": "leave",
               "occurrence": 0
@@ -1613,18 +1647,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "to come",
-          "occurrence": 0,
-          "reason": "English repeats the movement verb from the preceding question"
-        },
-        {
-          "text": "not",
-          "occurrence": 1,
-          "reason": "English repeats the interrogative negative from the earlier question"
-        }
-      ]
+      "unmappedTarget": []
     },
     "49:10": {
       "sourceText": "כִּֽי־אֲנִ֞י חָשַׂ֣פְתִּי אֶת־עֵשָׂ֗ו גִּלֵּ֙יתִי֙ אֶת־מִסְתָּרָ֔יו וְנֶחְבָּ֖ה לֹ֣א יוּכָ֑ל שֻׁדַּ֥ד זַרְע֛וֹ וְאֶחָ֥יו וּשְׁכֵנָ֖יו וְאֵינֶֽנּוּ׃",
@@ -1772,12 +1795,22 @@
         },
         {
           "sourceTokens": [
-            9,
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "unable",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             10
           ],
           "targetPhrases": [
             {
-              "text": "he will be unable",
+              "text": "he will be",
               "occurrence": 0
             }
           ]
@@ -1959,7 +1992,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "do not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1969,6 +2002,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "do",
+              "occurrence": 0
+            },
             {
               "text": "deserve",
               "occurrence": 0
@@ -2004,7 +2041,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "must drink it",
+              "text": "must drink",
               "occurrence": 0
             }
           ]
@@ -2027,7 +2064,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you must drink it too",
+              "text": "you must drink",
               "occurrence": 0
             }
           ]
@@ -2094,7 +2131,18 @@
           "reason": "emphatic second pronoun rendered with the first English you"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "supplied object with no Hebrew word or suffix"
+        },
+        {
+          "text": "it too",
+          "occurrence": 0,
+          "reason": "supplied object and adverb"
+        }
+      ]
     },
     "49:13": {
       "sourceText": "כִּ֣י בִ֤י נִשְׁבַּ֙עְתִּי֙ נְאֻם־יְהוָ֔ה כִּֽי־לְשַׁמָּ֧ה לְחֶרְפָּ֛ה לְחֹ֥רֶב וְלִקְלָלָ֖ה תִּֽהְיֶ֣ה בָצְרָ֑ה וְכָל־עָרֶ֥יהָ תִהְיֶ֖ינָה לְחָרְב֥וֹת עוֹלָֽם׃",
@@ -2603,6 +2651,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 2
+            },
+            {
               "text": "summit",
               "occurrence": 0
             }
@@ -2614,7 +2666,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the mountain",
+              "text": "the mountain",
               "occurrence": 0
             }
           ]
@@ -3172,7 +3224,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "is the chosen one",
+              "text": "the chosen one",
               "occurrence": 0
             }
           ]
@@ -3227,7 +3279,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "is like Me",
+              "text": "like Me",
               "occurrence": 0
             }
           ]
@@ -3339,6 +3391,16 @@
           "text": "Edom",
           "occurrence": 0,
           "reason": "BSB names the referent of the verb's object suffix"
+        },
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "supplied copula before the participle BSB renders as a noun"
+        },
+        {
+          "text": "is",
+          "occurrence": 1,
+          "reason": "supplied copula"
         }
       ]
     },
@@ -3807,6 +3869,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "mighty men",
               "occurrence": 0
             }
@@ -3818,7 +3884,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Edom’s",
+              "text": "Edom’s",
               "occurrence": 0
             }
           ]
@@ -4006,7 +4072,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their anxiety",
+              "text": "anxiety",
               "occurrence": 0
             }
           ]
@@ -4024,8 +4090,7 @@
         },
         {
           "sourceTokens": [
-            12,
-            13
+            12
           ],
           "targetPhrases": [
             {
@@ -4035,8 +4100,21 @@
           ]
         }
       ],
-      "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedSource": [
+        {
+          "tokens": [
+            13
+          ],
+          "reason": "the sense \"can\" is carried by \"cannot\" on לֹא (rule 62)"
+        }
+      ],
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "supplied possessive; דְּאָגָה has no suffix"
+        }
+      ]
     },
     "49:24": {
       "sourceText": "רָפְתָ֥ה דַמֶּ֛שֶׂק הִפְנְתָ֥ה לָנ֖וּס וְרֶ֣טֶט׀ הֶחֱזִ֑יקָה צָרָ֧ה וַחֲבָלִ֛ים אֲחָזַ֖תָּה כַּיּוֹלֵדָֽה׃",
@@ -4188,6 +4266,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "is",
+              "occurrence": 0
+            },
+            {
               "text": "forsaken",
               "occurrence": 0
             }
@@ -4213,7 +4295,8 @@
               "text": "of praise",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written תהלה; read תְּהִלַּת, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -4239,13 +4322,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "supplied copula before the forsaken-city predicate"
-        }
-      ]
+      "unmappedTarget": []
     },
     "49:26": {
       "sourceText": "לָכֵ֛ן יִפְּל֥וּ בַחוּרֶ֖יהָ בִּרְחֹבֹתֶ֑יהָ וְכָל־אַנְשֵׁ֨י הַמִּלְחָמָ֤ה יִדַּ֙מּוּ֙ בַּיּ֣וֹם הַה֔וּא נְאֻ֖ם יְהוָ֥ה צְבָאֽוֹת׃",
@@ -4552,7 +4629,8 @@
               "text": "Nebuchadnezzar",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written נבוכדראצור; read נְבוּכַדְרֶאצַּר, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -5054,7 +5132,8 @@
               "text": "against you",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written עליהם \"against them\"; read עֲלֵיכֶם \"against you\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -5339,6 +5418,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "to",
+              "occurrence": 0
+            },
+            {
               "text": "in every direction",
               "occurrence": 0
             }
@@ -5350,7 +5433,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the wind",
+              "text": "the wind",
               "occurrence": 0
             }
           ]
@@ -5372,7 +5455,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their temples",
+              "text": "temples",
               "occurrence": 0
             }
           ]
@@ -5468,6 +5551,11 @@
           "text": "will be",
           "occurrence": 0,
           "reason": "supplied predicate in the parallel plunder clause"
+        },
+        {
+          "text": "their",
+          "occurrence": 1,
+          "reason": "supplied possessive; פֵאָה has no suffix"
         }
       ]
     },
@@ -5667,10 +5755,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "This",
-              "occurrence": 0
-            },
-            {
               "text": "the word",
               "occurrence": 0
             }
@@ -5808,9 +5892,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "is",
+          "text": "This is",
           "occurrence": 0,
-          "reason": "supplied copula introducing the heading"
+          "reason": "supplied presentational frame"
         }
       ]
     },
@@ -5868,7 +5952,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Behold",
+              "text": "Behold, I",
               "occurrence": 0
             }
           ]
@@ -5879,7 +5963,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will shatter",
+              "text": "will shatter",
               "occurrence": 0
             }
           ]
@@ -6117,7 +6201,8 @@
               "text": "Elam’s",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written עולם; read עֵילָם, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -6308,7 +6393,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "even My fierce",
+              "text": "even",
+              "occurrence": 0
+            },
+            {
+              "text": "fierce",
               "occurrence": 0
             }
           ]
@@ -6318,6 +6407,10 @@
             13
           ],
           "targetPhrases": [
+            {
+              "text": "My",
+              "occurrence": 0
+            },
             {
               "text": "anger",
               "occurrence": 0
@@ -6582,7 +6675,8 @@
               "text": "I will restore",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אשוב; read אָשִׁיב, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -6593,7 +6687,8 @@
               "text": "from captivity",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שבית; read שְׁבוּת, which BSB renders."
         },
         {
           "sourceTokens": [

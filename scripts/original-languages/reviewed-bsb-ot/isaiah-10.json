@@ -412,28 +412,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Nothing will remain",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "but to crouch",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -583,6 +561,29 @@
             },
             {
               "text": "upraised",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Nothing will remain but",
+              "occurrence": 0
+            }
+          ],
+          "note": "בִּלְתִּי \"except\" is rendered \"Nothing will remain but\"."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "to crouch",
               "occurrence": 0
             }
           ]
@@ -848,7 +849,8 @@
               "text": "and to trample them down",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ולשימו; read וּלְשׂוּמוֹ \"and to make him\"; BSB renders it with מִרְמָס."
         }
       ],
       "unmappedSource": [],
@@ -921,17 +923,6 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "But",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -948,17 +939,6 @@
           "targetPhrases": [
             {
               "text": "this",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "his intention",
               "occurrence": 0
             }
           ]
@@ -1018,6 +998,33 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "But",
+              "occurrence": 0
+            },
+            {
+              "text": "his",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB recasts \"he does not intend so\" as \"this is not his intention\"."
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "intention",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -1056,17 +1063,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "Are not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -1097,6 +1093,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1107,23 +1114,18 @@
           "reason": "explanatory connection implicit before the speech"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Are",
+          "occurrence": 0,
+          "reason": "supplied copula in a question with הֲלֹא (rule 37)"
+        }
+      ]
     },
     "10:9": {
       "sourceText": "הֲלֹ֥א כְּכַרְכְּמִ֖ישׁ כַּלְנ֑וֹ אִם־לֹ֤א כְאַרְפַּד֙ חֲמָ֔ת אִם־לֹ֥א כְדַמֶּ֖שֶׂק שֹׁמְרֽוֹן׃",
       "targetText": "“Is not Calno like Carchemish? Is not Hamath like Arpad? Is not Samaria like Damascus?",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Is not",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             1
@@ -1192,12 +1194,23 @@
         },
         {
           "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             3,
             4
           ],
           "targetPhrases": [
             {
-              "text": "Is not",
+              "text": "not",
               "occurrence": 1
             }
           ]
@@ -1209,14 +1222,30 @@
           ],
           "targetPhrases": [
             {
-              "text": "Is not",
+              "text": "not",
               "occurrence": 2
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Is",
+          "occurrence": 0,
+          "reason": "supplied copula in a question with הֲלֹא (rule 37)"
+        },
+        {
+          "text": "Is",
+          "occurrence": 1,
+          "reason": "supplied copula in the question"
+        },
+        {
+          "text": "Is",
+          "occurrence": 2,
+          "reason": "supplied copula in the question"
+        }
+      ]
     },
     "10:10": {
       "sourceText": "כַּאֲשֶׁר֙ מָצְאָ֣ה יָדִ֔י לְמַמְלְכֹ֖ת הָאֱלִ֑יל וּפְסִ֣ילֵיהֶ֔ם מִירֽוּשָׁלִַ֖ם וּמִשֹּׁמְרֽוֹן׃",
@@ -1309,36 +1338,20 @@
           ],
           "targetPhrases": [
             {
-              "text": "those of Jerusalem",
+              "text": "surpassed those of Jerusalem",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"surpassed\" renders the comparative מ of מִירוּשָׁלִַם."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "surpassed",
-          "occurrence": 0,
-          "reason": "English supplies the predicate of the Hebrew comparison"
-        }
-      ]
+      "unmappedTarget": []
     },
     "10:11": {
       "sourceText": "הֲלֹ֗א כַּאֲשֶׁ֥ר עָשִׂ֛יתִי לְשֹׁמְר֖וֹן וְלֶאֱלִילֶ֑יהָ כֵּ֛ן אֶעֱשֶׂ֥ה לִירוּשָׁלִַ֖ם וְלַעֲצַבֶּֽיהָ׃",
       "targetText": "and as I have done to Samaria and its idols, will I not also do to Jerusalem and her idols?”",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "will I not",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             4
@@ -1357,17 +1370,6 @@
           "targetPhrases": [
             {
               "text": "also",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "do",
               "occurrence": 0
             }
           ]
@@ -1423,6 +1425,36 @@
           "targetPhrases": [
             {
               "text": "to Samaria",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 1
+            },
+            {
+              "text": "do",
               "occurrence": 0
             }
           ]
@@ -1840,21 +1872,6 @@
         },
         {
           "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 1
-            },
-            {
-              "text": "their treasures",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             12
           ],
           "targetPhrases": [
@@ -1874,6 +1891,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "their treasures",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written ועתידתיהם; read וַעֲתוּדוֹתֵיהֶם; BSB's \"their treasures\" fits both."
         }
       ],
       "unmappedSource": [],
@@ -2017,17 +2050,6 @@
         },
         {
           "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "fluttered",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15
           ],
           "targetPhrases": [
@@ -2095,16 +2117,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
-            13
+          "sourceTokens": [
+            13,
+            14
           ],
-          "reason": "the negative existential is conveyed by No and the finite English verbs"
+          "targetPhrases": [
+            {
+              "text": "fluttered",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "to seize",
@@ -2742,6 +2769,7 @@
         },
         {
           "sourceTokens": [
+            7,
             8,
             9
           ],
@@ -2753,14 +2781,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Hebrew introductory it will be is absorbed by English as"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "both",
@@ -2974,33 +2995,6 @@
         },
         {
           "sourceTokens": [
-            4,
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "longer",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "will",
-              "occurrence": 0
-            },
-            {
-              "text": "depend",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             12
           ],
           "targetPhrases": [
@@ -3065,6 +3059,33 @@
           "targetPhrases": [
             {
               "text": "truly",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            4,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 0
+            },
+            {
+              "text": "longer",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "depend",
               "occurrence": 0
             }
           ]
@@ -3282,22 +3303,22 @@
         },
         {
           "sourceTokens": [
-            4
+            7
           ],
           "targetPhrases": [
             {
-              "text": "Israel",
+              "text": "a remnant",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            7
+            4
           ],
           "targetPhrases": [
             {
-              "text": "a remnant",
+              "text": "O Israel",
               "occurrence": 0
             }
           ]
@@ -3312,11 +3333,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
         {
           "text": "only",
           "occurrence": 0,
@@ -3536,28 +3552,6 @@
         },
         {
           "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "who dwell",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "in Zion",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -3600,17 +3594,6 @@
           "targetPhrases": [
             {
               "text": "the Egyptians",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "My people",
               "occurrence": 0
             }
           ]
@@ -3662,16 +3645,43 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "O My people",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "who dwell in",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "Zion",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "10:25": {
       "sourceText": "כִּי־ע֖וֹד מְעַ֣ט מִזְעָ֑ר וְכָ֣לָה זַ֔עַם וְאַפִּ֖י עַל־תַּבְלִיתָֽם׃",
@@ -4244,39 +4254,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "They have crossed",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "at the ford",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "at Geba",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -4332,14 +4309,48 @@
         },
         {
           "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "They have crossed at",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "the ford",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "Geba",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
-              "text": "the night",
+              "text": "will spend the night at",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "מָלוֹן \"a lodging\" is rendered \"will spend the night\"."
         },
         {
           "sourceTokens": [
@@ -4347,7 +4358,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "We will spend",
+              "text": "We",
               "occurrence": 0
             }
           ]
@@ -4411,7 +4422,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Daughter",
+              "text": "O Daughter",
               "occurrence": 0
             }
           ]
@@ -4422,7 +4433,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Laishah",
+              "text": "O Laishah",
               "occurrence": 0
             }
           ]
@@ -4433,30 +4444,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "wretched",
+              "text": "O wretched",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
-        {
-          "text": "O",
-          "occurrence": 1,
-          "reason": "English vocative marker"
-        },
-        {
-          "text": "O",
-          "occurrence": 2,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "10:31": {
       "sourceText": "נָדְדָ֖ה מַדְמֵנָ֑ה יֹשְׁבֵ֥י הַגֵּבִ֖ים הֵעִֽיזוּ׃",
@@ -4604,17 +4599,6 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "of Daughter",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -4645,6 +4629,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "of Daughter",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written בית \"house\"; read בַּת \"daughter\", which BSB renders."
         }
       ],
       "unmappedSource": [],
@@ -4733,17 +4729,6 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "The tall",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -4774,16 +4759,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            7,
             8
           ],
-          "reason": "stature expressed by the height adjective in English"
+          "targetPhrases": [
+            {
+              "text": "The tall",
+              "occurrence": 0
+            }
+          ],
+          "note": "וְרָמֵי הַקּוֹמָה \"the tall of stature\" is rendered \"The tall\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "trees",

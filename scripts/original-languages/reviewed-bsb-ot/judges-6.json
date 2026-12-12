@@ -364,7 +364,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "would plant their crops",
+              "text": "would plant",
+              "occurrence": 0
+            },
+            {
+              "text": "crops",
               "occurrence": 0
             }
           ],
@@ -469,6 +473,11 @@
           "text": "other",
           "occurrence": 0,
           "reason": "Adds a distinction between the eastern people and the two named groups."
+        },
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "Supplied possessive; זָרַע has no suffix (rule 28)."
         }
       ]
     },
@@ -1095,6 +1104,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "who",
+              "occurrence": 0
+            },
+            {
               "text": "told",
               "occurrence": 0
             }
@@ -1252,13 +1265,7 @@
           "reason": "The second “I brought you out” is elided under the first finite verb and object. Its source phrase is retained."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "who",
-          "occurrence": 0,
-          "reason": "The relative connector is supplied when the second verb becomes a relative clause."
-        }
-      ]
+      "unmappedTarget": []
     },
     "6:9": {
       "sourceText": "וָאַצִּ֤ל אֶתְכֶם֙ מִיַּ֣ד מִצְרַ֔יִם וּמִיַּ֖ד כָּל־לֹחֲצֵיכֶ֑ם וָאֲגָרֵ֤שׁ אוֹתָם֙ מִפְּנֵיכֶ֔ם וָאֶתְּנָ֥ה לָכֶ֖ם אֶת־אַרְצָֽם׃",
@@ -1487,7 +1494,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "must not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1498,7 +1505,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "You",
+              "text": "You must",
               "occurrence": 0
             },
             {
@@ -1594,7 +1601,8 @@
         },
         {
           "sourceTokens": [
-            15
+            15,
+            16
           ],
           "targetPhrases": [
             {
@@ -1602,22 +1610,11 @@
               "occurrence": 0
             },
             {
-              "text": "obey",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "Me",
+              "text": "obey Me",
               "occurrence": 0
             }
           ],
-          "note": "The speaker's voice in the Hebrew is expressed as its referent."
+          "note": "“Obey my voice” is rendered “obey Me” (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -1761,6 +1758,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "where",
+              "occurrence": 0
+            },
+            {
               "text": "Gideon",
               "occurrence": 0
             }
@@ -1816,7 +1817,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to hide it",
+              "text": "to hide",
               "occurrence": 0
             }
           ]
@@ -1854,9 +1855,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "where",
+          "text": "it",
           "occurrence": 0,
-          "reason": "Connects the next Hebrew coordinate clause to the described location in English."
+          "reason": "Supplied object; לְהָנִיס has no object word or suffix (rule 27)."
         }
       ]
     },
@@ -1914,17 +1915,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "and said",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -1951,7 +1941,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "mighty man",
+              "text": "O mighty man",
               "occurrence": 0
             }
           ]
@@ -1966,6 +1956,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "and said",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1973,7 +1974,7 @@
           "tokens": [
             5
           ],
-          "reason": "Addressee is implicit after “said.”"
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": [
@@ -1986,11 +1987,6 @@
           "text": "is",
           "occurrence": 0,
           "reason": "Copula supplied in the nominal blessing."
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English adds the vocative particle."
         }
       ]
     },
@@ -1998,17 +1994,6 @@
       "sourceText": "וַיֹּ֨אמֶר אֵלָ֤יו גִּדְעוֹן֙ בִּ֣י אֲדֹנִ֔י וְיֵ֤שׁ יְהוָה֙ עִמָּ֔נוּ וְלָ֥מָּה מְצָאַ֖תְנוּ כָּל־זֹ֑את וְאַיֵּ֣ה כָֽל־נִפְלְאֹתָ֡יו אֲשֶׁר֩ סִפְּרוּ־לָ֨נוּ אֲבוֹתֵ֜ינוּ לֵאמֹ֗ר הֲלֹ֤א מִמִּצְרַ֙יִם֙ הֶעֱלָ֣נוּ יְהוָ֔ה וְעַתָּה֙ נְטָשָׁ֣נוּ יְהוָ֔ה וַֽיִּתְּנֵ֖נוּ בְּכַף־מִדְיָֽן׃",
       "targetText": "“Please, my Lord,” Gideon replied, “if the LORD is with us, why has all this happened to us? And where are all His wonders of which our fathers told us, saying, ‘Has not the LORD brought us up out of Egypt?’ But now the LORD has forsaken us and delivered us into the hand of Midian.”",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "replied",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             2
@@ -2166,7 +2151,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of which",
+              "text": "which",
               "occurrence": 0
             }
           ]
@@ -2176,6 +2161,10 @@
             16
           ],
           "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            },
             {
               "text": "told",
               "occurrence": 0
@@ -2324,6 +2313,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "replied",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -2331,7 +2331,7 @@
           "tokens": [
             1
           ],
-          "reason": "Addressee is implicit after “replied.”"
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": [
@@ -2510,17 +2510,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "replied",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -2665,20 +2654,31 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "replied",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1
-          ],
-          "reason": "Addressee is implicit after “replied.”"
-        },
-        {
-          "tokens": [
             6
           ],
           "reason": "Unexpressed direct-object marker."
+        },
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": [
@@ -2703,17 +2703,6 @@
       "sourceText": "וַיֹּ֤אמֶר אֵלָיו֙ יְהוָ֔ה כִּ֥י אֶהְיֶ֖ה עִמָּ֑ךְ וְהִכִּיתָ֥ אֶת־מִדְיָ֖ן כְּאִ֥ישׁ אֶחָֽד׃",
       "targetText": "“Surely I will be with you,” the LORD replied, “and you will strike down all the Midianites as one man.”",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "replied",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             2
@@ -2805,20 +2794,31 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "replied",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1
-          ],
-          "reason": "Addressee is implicit after “replied.”"
-        },
-        {
-          "tokens": [
             7
           ],
           "reason": "Unexpressed direct-object marker."
+        },
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": [
@@ -2833,17 +2833,6 @@
       "sourceText": "וַיֹּ֣אמֶר אֵלָ֔יו אִם־נָ֛א מָצָ֥אתִי חֵ֖ן בְּעֵינֶ֑יךָ וְעָשִׂ֤יתָ לִּי֙ א֔וֹת שָׁאַתָּ֖ה מְדַבֵּ֥ר עִמִּֽי׃",
       "targetText": "Gideon answered, “If I have found favor in Your sight, give me a sign that it is You speaking with me.",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "answered",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             2
@@ -2957,20 +2946,31 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "answered",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1
-          ],
-          "reason": "Addressee is implicit after “answered.”"
-        },
-        {
-          "tokens": [
             3
           ],
           "reason": "The requesting particle is implicit in the English appeal."
+        },
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": [
@@ -3357,6 +3357,7 @@
         },
         {
           "sourceTokens": [
+            16,
             17
           ],
           "targetPhrases": [
@@ -3395,12 +3396,6 @@
             12
           ],
           "reason": "Second “placed” is understood in the parallel list."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "Direction before “under” is implicit in the English locative."
         }
       ],
       "unmappedTarget": [
@@ -4788,6 +4783,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "stronghold",
               "occurrence": 0
             }
@@ -4799,7 +4798,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of this",
+              "text": "this",
               "occurrence": 0
             }
           ]
@@ -6265,7 +6264,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Baal’s altar",
+              "text": "altar",
               "occurrence": 0
             }
           ]
@@ -6290,6 +6289,11 @@
           "text": "Gideon",
           "occurrence": 0,
           "reason": "The proper name identifies the referent of the prepositional suffix."
+        },
+        {
+          "text": "Baal’s",
+          "occurrence": 0,
+          "reason": "BSB names Baal for the suffix of מִזְבְּחוֹ (rule 36)."
         }
       ]
     },

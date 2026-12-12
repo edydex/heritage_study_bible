@@ -69,7 +69,8 @@
               "text": "year",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written בשנת; read בַּשָּׁנָה; BSB's “in … year” fits both."
         },
         {
           "sourceTokens": [
@@ -269,7 +270,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -400,14 +402,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "BSB has the city directly as object of besieging. Hebrew uses the preposition before it."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "was",
@@ -547,7 +542,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Behold",
+              "text": "Behold, I",
               "occurrence": 0
             }
           ]
@@ -558,7 +553,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I am about to deliver",
+              "text": "am about to deliver",
               "occurrence": 0
             }
           ]
@@ -798,6 +793,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "with",
+              "occurrence": 0
+            },
+            {
               "text": "to",
               "occurrence": 0
             }
@@ -846,7 +845,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with him",
+              "text": "him",
               "occurrence": 0
             },
             {
@@ -894,7 +893,8 @@
               "text": "eye",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written עינו; read עֵינָיו; BSB's “him … eye” fits both."
         },
         {
           "sourceTokens": [
@@ -1238,6 +1238,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "Shallum",
               "occurrence": 0
             }
@@ -1249,7 +1253,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of your uncle",
+              "text": "your uncle",
               "occurrence": 0
             }
           ]
@@ -1359,7 +1363,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to buy it",
+              "text": "to buy",
               "occurrence": 0
             }
           ]
@@ -1401,7 +1405,13 @@
           "reason": "BSB attaches the Anathoth location directly to the field without an overt relative."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "BSB supplies the object."
+        }
+      ]
     },
     "32:8": {
       "sourceText": "וַיָּבֹ֣א אֵ֠לַי חֲנַמְאֵ֨ל בֶּן־דֹּדִ֜י כִּדְבַ֣ר יְהוָה֮ אֶל־חֲצַ֣ר הַמַּטָּרָה֒ וַיֹּ֣אמֶר אֵלַ֡י קְנֵ֣ה נָ֠א אֶת־שָׂדִ֨י אֲשֶׁר־בַּעֲנָת֜וֹת אֲשֶׁ֣ר׀ בְּאֶ֣רֶץ בִּנְיָמִ֗ין כִּֽי־לְךָ֞ מִשְׁפַּ֧ט הַיְרֻשָּׁ֛ה וּלְךָ֥ הַגְּאֻלָּ֖ה קְנֵה־לָ֑ךְ וָאֵדַ֕ע כִּ֥י דְבַר־יְהוָ֖ה הֽוּא׃",
@@ -1450,7 +1460,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the courtyard",
+              "text": "the courtyard",
               "occurrence": 0
             }
           ]
@@ -1604,7 +1614,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Buy it",
+              "text": "Buy",
               "occurrence": 0
             }
           ]
@@ -1734,15 +1744,20 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "in",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "BSB expresses the movement into the courtyard with the following in phrase. The first direction marker is shared."
-        },
         {
           "tokens": [
             14
@@ -1763,6 +1778,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "BSB supplies the object."
+        },
         {
           "text": "was",
           "occurrence": 0,
@@ -2104,7 +2124,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "with its terms",
+              "text": "with",
+              "occurrence": 0
+            },
+            {
+              "text": "terms",
               "occurrence": 0
             }
           ]
@@ -2124,7 +2148,13 @@
           "reason": "Hebrew introduces the sealed document with its own direct-object marker. BSB gives a clause in apposition to the deed."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "its",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; הַמִּצְוָה has no suffix."
+        }
+      ]
     },
     "32:12": {
       "sourceText": "וָאֶתֵּ֞ן אֶת־הַסֵּ֣פֶר הַמִּקְנָ֗ה אֶל־בָּר֣וּךְ בֶּן־נֵרִיָּה֮ בֶּן־מַחְסֵיָה֒ לְעֵינֵי֙ חֲנַמְאֵ֣ל דֹּדִ֔י וּלְעֵינֵי֙ הָֽעֵדִ֔ים הַכֹּתְבִ֖ים בְּסֵ֣פֶר הַמִּקְנָ֑ה לְעֵינֵי֙ כָּל־הַיְּהוּדִ֔ים הַיֹּשְׁבִ֖ים בַּחֲצַ֥ר הַמַּטָּרָֽה׃",
@@ -2297,17 +2327,6 @@
         },
         {
           "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "Hanamel",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             10
           ],
           "targetPhrases": [
@@ -2345,17 +2364,6 @@
         },
         {
           "sourceTokens": [
-            18
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 2
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             19
           ],
           "targetPhrases": [
@@ -2369,6 +2377,19 @@
       "unmappedSource": [
         {
           "tokens": [
+            11,
+            12
+          ],
+          "reason": "Variant place jer-32-12: BSB adds “son of” after the anchor חֲנַמְאֵל, so the anchor and דֹּדִי stay unlinked (rule 12)."
+        },
+        {
+          "tokens": [
+            18
+          ],
+          "reason": "BSB states “in the sight of” once, on the first לְעֵינֵי (rule 42)."
+        },
+        {
+          "tokens": [
             1
           ],
           "reason": "Hebrew marks the deed as the definite direct object. BSB places the object after gave."
@@ -2378,24 +2399,23 @@
             3
           ],
           "reason": "The first occurrence of the purchase term is implicit when BSB calls this the deed. The second occurrence retains its link in purchase agreement."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "The written source has “my uncle” immediately after the name. BSB's cousin requires the added son relationship that Swete gives."
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "BSB joins the third group with “and”; this לְעֵינֵי has no ו."
+        },
         {
           "text": "this",
           "occurrence": 0,
           "reason": "BSB identifies the same deed with a demonstrative. Hebrew uses a definite article."
         },
         {
-          "text": "my cousin",
+          "text": "my cousin Hanamel",
           "occurrence": 0,
-          "reason": "BSB represents the alternate relationship son of my uncle. The written Hebrew at this occurrence has my uncle, while Hanamel remains in both witnesses."
+          "reason": "Variant place jer-32-12: BSB follows the Septuagint, which reads “Hanamel, son of my uncle”."
         }
       ]
     },
@@ -2706,6 +2726,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "both",
+              "occurrence": 0
+            }
+          ],
+          "note": "וְאֵת … וְאֵת is rendered “both … and”."
         }
       ],
       "unmappedSource": [
@@ -2729,24 +2761,12 @@
         },
         {
           "tokens": [
-            14
-          ],
-          "reason": "The Hebrew puts a separate coordination marker before the sealed form. English introduces the sealed copy as the first item of the pair."
-        },
-        {
-          "tokens": [
             19
           ],
           "reason": "The demonstrative after the open document is encompassed by the opening “these deeds.”"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "both",
-          "occurrence": 0,
-          "reason": "BSB signals that the two separately identified copies go together."
-        }
-      ]
+      "unmappedTarget": []
     },
     "32:15": {
       "sourceText": "כִּ֣י כֹ֥ה אָמַ֛ר יְהוָ֥ה צְבָא֖וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֑ל ע֣וֹד יִקָּנ֥וּ בָתִּ֛ים וְשָׂד֥וֹת וּכְרָמִ֖ים בָּאָ֥רֶץ הַזֹּֽאת׃",
@@ -3698,17 +3718,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "and among all mankind",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -3794,10 +3803,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "both",
+              "occurrence": 0
+            },
+            {
               "text": "in Israel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "וּבְיִשְׂרָאֵל … וּבָאָדָם is rendered “both … and”."
         },
         {
           "sourceTokens": [
@@ -3828,6 +3842,21 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "and among",
+              "occurrence": 0
+            },
+            {
+              "text": "mankind",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -3845,9 +3874,9 @@
           "reason": "BSB coordinates the continuing statement with the first occurrence of the performing verb."
         },
         {
-          "text": "both",
+          "text": "all",
           "occurrence": 0,
-          "reason": "BSB uses the English correlative to begin the list of places where the works occur."
+          "reason": "BSB adds “all”; there is no כָּל."
         },
         {
           "text": "is the case",
@@ -4141,7 +4170,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "flowing",
+              "text": "flowing with",
               "occurrence": 0
             }
           ]
@@ -4152,7 +4181,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with milk",
+              "text": "milk",
               "occurrence": 0
             }
           ]
@@ -4220,7 +4249,8 @@
               "text": "in Your law",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ובתרותך; read וּבְתוֹרָתְךָ; BSB's “Your law” fits both."
         },
         {
           "sourceTokens": [
@@ -4615,6 +4645,10 @@
             {
               "text": "as You",
               "occurrence": 0
+            },
+            {
+              "text": "now",
+              "occurrence": 0
             }
           ]
         },
@@ -4624,7 +4658,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "now see",
+              "text": "see",
               "occurrence": 0
             }
           ]
@@ -5100,7 +5134,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Behold",
+              "text": "Behold, I",
               "occurrence": 0
             }
           ]
@@ -5111,7 +5145,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I am about to deliver",
+              "text": "am about to deliver",
               "occurrence": 0
             }
           ]
@@ -5913,6 +5947,7 @@
         },
         {
           "sourceTokens": [
+            15,
             16
           ],
           "targetPhrases": [
@@ -5920,7 +5955,8 @@
               "text": "now",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "עַד הַיּוֹם הַזֶּה, “until this day”, is rendered “until now”."
         }
       ],
       "unmappedSource": [
@@ -5941,12 +5977,6 @@
             11
           ],
           "reason": "BSB uses a contact relative in the phrase about the day of building."
-        },
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "The second occurrence of day is folded into the immediate time marker now."
         }
       ],
       "unmappedTarget": []
@@ -6196,7 +6226,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their backs",
+              "text": "backs",
               "occurrence": 0
             }
           ]
@@ -6218,7 +6248,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their faces",
+              "text": "faces",
               "occurrence": 0
             }
           ]
@@ -6251,7 +6281,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "or respond",
+              "text": "respond",
               "occurrence": 0
             }
           ]
@@ -6285,6 +6315,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "they",
+              "occurrence": 0
+            },
+            {
               "text": "not",
               "occurrence": 1
             }
@@ -6296,7 +6330,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they would",
+              "text": "would",
               "occurrence": 0
             },
             {
@@ -6307,7 +6341,23 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; עֹרֶף has no suffix."
+        },
+        {
+          "text": "their",
+          "occurrence": 1,
+          "reason": "BSB supplies the possessive; פָנִים has no suffix."
+        },
+        {
+          "text": "or",
+          "occurrence": 0,
+          "reason": "BSB joins the infinitive with “or”; לָקַחַת has no ו."
+        }
+      ]
     },
     "32:34": {
       "sourceText": "וַיָּשִׂ֣ימוּ שִׁקּֽוּצֵיהֶ֗ם בַּבַּ֛יִת אֲשֶׁר־נִקְרָֽא־שְׁמִ֥י עָלָ֖יו לְטַמְּאֽוֹ׃",
@@ -6386,14 +6436,20 @@
           ],
           "targetPhrases": [
             {
-              "text": "and so have defiled it",
+              "text": "so have defiled it",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB joins the purpose clause with “and”; לְטַמְּאוֹ has no ו."
+        }
+      ]
     },
     "32:35": {
       "sourceText": "וַיִּבְנוּ֩ אֶת־בָּמ֨וֹת הַבַּ֜עַל אֲשֶׁ֣ר׀ בְּגֵ֣יא בֶן־הִנֹּ֗ם לְ֠הַעֲבִיר אֶת־בְּנֵיהֶ֣ם וְאֶת־בְּנוֹתֵיהֶם֮ לַמֹּלֶךְ֒ אֲשֶׁ֣ר לֹֽא־צִוִּיתִ֗ים וְלֹ֤א עָֽלְתָה֙ עַל־לִבִּ֔י לַעֲשׂ֖וֹת הַתּוֹעֵבָ֣ה הַזֹּ֑את לְמַ֖עַן החטי אֶת־יְהוּדָֽה׃",
@@ -6467,20 +6523,14 @@
         },
         {
           "sourceTokens": [
-            17
+            18,
+            19
           ],
           "targetPhrases": [
             {
-              "text": "nor had it ever",
+              "text": "had it",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            18
-          ],
-          "targetPhrases": [
+            },
             {
               "text": "entered",
               "occurrence": 0
@@ -6544,6 +6594,7 @@
         },
         {
           "sourceTokens": [
+            6,
             7
           ],
           "targetPhrases": [
@@ -6551,7 +6602,8 @@
               "text": "of Hinnom",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB's “Valley of Hinnom” renders גֵיא בֶן־הִנֹּם, “Valley of the son of Hinnom”."
         },
         {
           "sourceTokens": [
@@ -6618,6 +6670,32 @@
         },
         {
           "sourceTokens": [
+            27
+          ],
+          "targetPhrases": [
+            {
+              "text": "Judah",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "nor",
+              "occurrence": 0
+            },
+            {
+              "text": "ever",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             25
           ],
           "targetPhrases": [
@@ -6629,18 +6707,8 @@
               "text": "to sin",
               "occurrence": 0
             }
-          ]
-        },
-        {
-          "sourceTokens": [
-            27
           ],
-          "targetPhrases": [
-            {
-              "text": "Judah",
-              "occurrence": 0
-            }
-          ]
+          "note": "Written החטי; read הַחֲטִיא; BSB's “cause … to sin” fits both."
         }
       ],
       "unmappedSource": [
@@ -6658,21 +6726,9 @@
         },
         {
           "tokens": [
-            6
-          ],
-          "reason": "BSB shortens the place-name Valley of the son of Hinnom to Valley of Hinnom."
-        },
-        {
-          "tokens": [
             9
           ],
           "reason": "Hebrew marks sons as the direct object of the causative verb."
-        },
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "The Hebrew verb takes a preposition before the heart. English portrays the thought entering the mind directly."
         },
         {
           "tokens": [
@@ -6934,15 +6990,38 @@
       "groups": [
         {
           "sourceTokens": [
-            0,
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
+            },
+            {
+              "text": "surely",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
-              "text": "I will surely gather",
+              "text": "will",
+              "occurrence": 0
+            },
+            {
+              "text": "gather",
+              "occurrence": 0
+            },
+            {
+              "text": "people",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix “them” as “people”."
         },
         {
           "sourceTokens": [
@@ -6983,7 +7062,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "in My furious anger",
+              "text": "in My",
+              "occurrence": 0
+            },
+            {
+              "text": "anger",
               "occurrence": 0
             }
           ]
@@ -7101,21 +7184,25 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             8
           ],
-          "reason": "BSB combines the adjacent words for anger and fury in its phrase furious anger. The written word for fury has no separate English noun."
+          "targetPhrases": [
+            {
+              "text": "furious",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "My people",
+          "text": "My",
           "occurrence": 0,
-          "reason": "BSB supplies a noun phrase for the people indicated by the Hebrew verb's plural object suffix."
+          "reason": "BSB supplies the possessive (rule 28)."
         }
       ]
     },
@@ -7463,8 +7550,12 @@
           ],
           "targetPhrases": [
             {
-              "text": "so that they will never",
+              "text": "so that",
               "occurrence": 0
+            },
+            {
+              "text": "never",
+              "occurrence": 1
             }
           ]
         },
@@ -7473,6 +7564,10 @@
             15
           ],
           "targetPhrases": [
+            {
+              "text": "they will",
+              "occurrence": 0
+            },
             {
               "text": "turn away",
               "occurrence": 1
@@ -8098,7 +8193,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "It is",
+              "text": "It",
               "occurrence": 0
             }
           ]
@@ -8171,7 +8266,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "BSB supplies the copula; הִיא is rendered as the pronoun (rule 35)."
+        }
+      ]
     },
     "32:44": {
       "sourceText": "שָׂד֞וֹת בַּכֶּ֣סֶף יִקְנ֗וּ וְכָת֨וֹב בַּסֵּ֥פֶר׀ וְחָתוֹם֮ וְהָעֵ֣ד עֵדִים֒ בְּאֶ֨רֶץ בִּנְיָמִ֜ן וּבִסְבִיבֵ֣י יְרוּשָׁלִַ֗ם וּבְעָרֵ֤י יְהוּדָה֙ וּבְעָרֵ֣י הָהָ֔ר וּבְעָרֵ֥י הַשְּׁפֵלָ֖ה וּבְעָרֵ֣י הַנֶּ֑גֶב כִּֽי־אָשִׁ֥יב אֶת־שְׁבוּתָ֖ם נְאֻם־יְהוָֽה׃",
@@ -8385,7 +8486,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will restore them",
+              "text": "I will restore",
               "occurrence": 0
             }
           ]
@@ -8395,6 +8496,10 @@
             23
           ],
           "targetPhrases": [
+            {
+              "text": "them",
+              "occurrence": 0
+            },
             {
               "text": "from captivity",
               "occurrence": 0

@@ -2908,6 +2908,10 @@
             {
               "text": "with a gift",
               "occurrence": 0
+            },
+            {
+              "text": "as",
+              "occurrence": 0
             }
           ]
         },
@@ -2917,7 +2921,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "as he",
+              "text": "he",
               "occurrence": 0
             },
             {
@@ -3362,23 +3366,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             3
           ],
-          "reason": "The second negative shares the first English Do not."
+          "targetPhrases": [
+            {
+              "text": "or",
+              "occurrence": 0
+            }
+          ],
+          "note": "The second לֹא is rendered by \"or\" within the scope of \"Do not\"."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "or",
-          "occurrence": 0,
-          "reason": "English coordinates the first two prohibitions without a separate Hebrew conjunction."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "16:20": {
       "sourceText": "צֶ֥דֶק צֶ֖דֶק תִּרְדֹּ֑ף לְמַ֤עַן תִּֽחְיֶה֙ וְיָרַשְׁתָּ֣ אֶת־הָאָ֔רֶץ אֲשֶׁר־יְהוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֥ן לָֽךְ׃",

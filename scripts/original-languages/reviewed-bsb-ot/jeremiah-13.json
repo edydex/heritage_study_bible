@@ -176,20 +176,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "not",
+              "text": "do not",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "do",
-          "occurrence": 0,
-          "reason": "English negative auxiliary"
-        }
-      ]
+      "unmappedTarget": []
     },
     "13:2": {
       "sourceText": "וָאֶקְנֶ֥ה אֶת־הָאֵז֖וֹר כִּדְבַ֣ר יְהוָ֑ה וָאָשִׂ֖ם עַל־מָתְנָֽי׃",
@@ -238,7 +232,7 @@
               "occurrence": 0
             },
             {
-              "text": "had instructed me",
+              "text": "had instructed",
               "occurrence": 0
             }
           ]
@@ -286,6 +280,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "me",
+          "occurrence": 0,
+          "reason": "supplied object (rule 27)."
+        },
         {
           "text": "it",
           "occurrence": 0,
@@ -2149,6 +2148,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "in",
+              "occurrence": 0
+            },
+            {
               "text": "land",
               "occurrence": 0
             }
@@ -2160,8 +2163,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "in this",
-              "occurrence": 0
+              "text": "this",
+              "occurrence": 1
             }
           ]
         },
@@ -2270,7 +2273,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with drunkenness",
+              "text": "drunkenness",
               "occurrence": 0
             }
           ]
@@ -2292,7 +2295,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I am going to",
+              "text": "I",
               "occurrence": 0
             }
           ]
@@ -2303,7 +2306,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "fill",
+              "text": "am going to fill with",
               "occurrence": 0
             }
           ]
@@ -2608,7 +2611,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "not",
+              "text": "Do not",
               "occurrence": 0
             }
           ]
@@ -2618,10 +2621,6 @@
             3
           ],
           "targetPhrases": [
-            {
-              "text": "Do",
-              "occurrence": 0
-            },
             {
               "text": "be arrogant",
               "occurrence": 0
@@ -2807,19 +2806,26 @@
         },
         {
           "sourceTokens": [
-            14,
-            16
+            14
           ],
           "targetPhrases": [
             {
               "text": "but He turns it",
               "occurrence": 0
-            },
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
             {
               "text": "and",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ישית; read וְשִׁית; BSB renders its and and states the verb once in turns (rule 42)."
         },
         {
           "sourceTokens": [
@@ -3276,7 +3282,8 @@
               "text": "Lift up",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שאי; read שְׂאוּ; BSB's lift up renders either."
         },
         {
           "sourceTokens": [
@@ -3298,7 +3305,8 @@
               "text": "and see",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וראי; read וּרְאוּ; BSB's and see renders either."
         },
         {
           "sourceTokens": [
@@ -3854,8 +3862,13 @@
             {
               "text": "you",
               "occurrence": 0
+            },
+            {
+              "text": "you",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states you again before who are accustomed (rule 32)."
         },
         {
           "sourceTokens": [
@@ -3878,20 +3891,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "are accustomed",
+              "text": "who are accustomed",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "you who",
-          "occurrence": 0,
-          "reason": "supplied relative subject"
-        }
-      ]
+      "unmappedTarget": []
     },
     "13:24": {
       "sourceText": "וַאֲפִיצֵ֖ם כְּקַשׁ־עוֹבֵ֑ר לְר֖וּחַ מִדְבָּֽר׃",
@@ -4176,6 +4183,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "that",
+              "occurrence": 0
+            },
+            {
               "text": "may be seen",
               "occurrence": 0
             }
@@ -4194,13 +4205,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "that",
-          "occurrence": 0,
-          "reason": "supplied result clause introducer"
-        }
-      ]
+      "unmappedTarget": []
     },
     "13:27": {
       "sourceText": "נִֽאֻפַ֤יִךְ וּמִצְהֲלוֹתַ֙יִךְ֙ זִמַּ֣ת זְנוּתֵ֔ךְ עַל־גְּבָעוֹת֙ בַּשָּׂדֶ֔ה רָאִ֖יתִי שִׁקּוּצָ֑יִךְ א֥וֹי לָךְ֙ יְר֣וּשָׁלִַ֔ם לֹ֣א תִטְהֲרִ֔י אַחֲרֵ֥י מָתַ֖י עֹֽד׃",
@@ -4337,7 +4342,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Jerusalem",
+              "text": "O Jerusalem",
               "occurrence": 0
             }
           ]
@@ -4370,11 +4375,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
         {
           "text": "and",
           "occurrence": 1,

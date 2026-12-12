@@ -3592,7 +3592,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "burned it",
+              "text": "burned",
               "occurrence": 0
             }
           ]
@@ -3621,14 +3621,16 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
               "text": "to",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "עַד אֲשֶׁר “until” is rendered by “to” in the result phrase (rule 18)."
         },
         {
           "sourceTokens": [
@@ -3731,12 +3733,6 @@
             3
           ],
           "reason": "The English relative clause leaves that unspoken."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "The Hebrew connector contributes to until, expressed in English as a result phrase."
         }
       ],
       "unmappedTarget": [
@@ -3749,6 +3745,11 @@
           "text": "it",
           "occurrence": 2,
           "reason": "English supplies what the Israelites drink."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "English supplies the object of burned; וַיִּשְׂרֹף has no suffix."
         }
       ]
     },
@@ -4033,6 +4034,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            }
+          ],
+          "note": "The pronoun of the verbless clause is rendered only by the copula (rule 35)."
         }
       ],
       "unmappedSource": [
@@ -4041,21 +4054,9 @@
             8
           ],
           "reason": "The object marker has no English counterpart."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "BSB places the named subject inside the subordinate clause without repeating the pronoun."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "Supplied copula in the description of the people."
-        }
-      ]
+      "unmappedTarget": []
     },
     "32:23": {
       "sourceText": "וַיֹּ֣אמְרוּ לִ֔י עֲשֵׂה־לָ֣נוּ אֱלֹהִ֔ים אֲשֶׁ֥ר יֵלְכ֖וּ לְפָנֵ֑ינוּ כִּי־זֶ֣ה׀ מֹשֶׁ֣ה הָאִ֗ישׁ אֲשֶׁ֤ר הֶֽעֱלָ֙נוּ֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לֹ֥א יָדַ֖עְנוּ מֶה־הָ֥יָה לֽוֹ׃",
@@ -4365,7 +4366,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and they gave it",
+              "text": "and they gave",
               "occurrence": 0
             }
           ]
@@ -4443,6 +4444,11 @@
           "text": "it",
           "occurrence": 0,
           "reason": "English supplies the object of taking off."
+        },
+        {
+          "text": "it",
+          "occurrence": 1,
+          "reason": "English supplies the object of gave; וַיִּתְּנוּ has no suffix."
         }
       ]
     },
@@ -5598,10 +5604,6 @@
             {
               "text": "Oh",
               "occurrence": 0
-            },
-            {
-              "text": "what",
-              "occurrence": 0
             }
           ]
         },
@@ -5706,7 +5708,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "what",
+          "occurrence": 0,
+          "reason": "English supplies the exclamative, as “How” in 32:8."
+        }
+      ]
     },
     "32:32": {
       "sourceText": "וְעַתָּ֖ה אִם־תִּשָּׂ֣א חַטָּאתָ֑ם וְאִם־אַ֕יִן מְחֵ֣נִי נָ֔א מִֽסִּפְרְךָ֖ אֲשֶׁ֥ר כָּתָֽבְתָּ׃",

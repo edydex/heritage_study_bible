@@ -170,22 +170,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             0
           ],
-          "reason": "The Hebrew's age expression son of has no separate English wording."
+          "targetPhrases": [
+            {
+              "text": "old",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "old",
-          "occurrence": 0,
-          "reason": "English completes the age expression."
-        },
         {
           "text": "was",
           "occurrence": 0,
@@ -295,6 +294,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "David",
               "occurrence": 0
             }
@@ -306,7 +309,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of his father",
+              "text": "his father",
               "occurrence": 0
             }
           ]
@@ -1580,7 +1583,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and supervisors",
+              "text": "supervisors",
               "occurrence": 0
             }
           ]
@@ -1663,7 +1666,13 @@
           "reason": "The BSB leaves the workers' activity implicit in their title."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "English supplies the conjunction; הַמֻּפְקָדִים has no ו."
+        }
+      ]
     },
     "22:10": {
       "sourceText": "וַיַּגֵּ֞ד שָׁפָ֤ן הַסֹּפֵר֙ לַמֶּ֣לֶךְ לֵאמֹ֔ר סֵ֚פֶר נָ֣תַן לִ֔י חִלְקִיָּ֖ה הַכֹּהֵ֑ן וַיִּקְרָאֵ֥הוּ שָׁפָ֖ן לִפְנֵ֥י הַמֶּֽלֶךְ׃",
@@ -3606,8 +3615,13 @@
             {
               "text": "because",
               "occurrence": 0
+            },
+            {
+              "text": "because",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states יַעַן \"because\" again before the second reason (rule 32)."
         },
         {
           "sourceTokens": [
@@ -3897,11 +3911,6 @@
           "text": "was",
           "occurrence": 0,
           "reason": "English supplies a copula before tender."
-        },
-        {
-          "text": "because",
-          "occurrence": 1,
-          "reason": "English repeats the conditional explanation before tearing the clothes."
         },
         {
           "text": "you",

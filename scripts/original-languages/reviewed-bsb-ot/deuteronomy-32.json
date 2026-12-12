@@ -715,25 +715,16 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            6,
             7
           ],
           "targetPhrases": [
             {
-              "text": "senseless",
+              "text": "and senseless",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "“senseless” renders לֹא חָכָם “not wise”."
         },
         {
           "sourceTokens": [
@@ -1639,7 +1630,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "He nourished him",
+              "text": "He nourished him with",
               "occurrence": 0
             }
           ]
@@ -1650,7 +1641,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with honey",
+              "text": "honey",
               "occurrence": 0
             }
           ]
@@ -1718,21 +1709,26 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             4
           ],
-          "reason": "The installed verb has Israel as the eater; BSB agrees in agency with the Samaritan causative."
+          "targetPhrases": [
+            {
+              "text": "and fed",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB reads the letters ויאכל as the causative וַיַּאֲכִל “and he fed” rather than the pointed וַיֹּאכַל “and he ate”."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "and fed him",
-          "occurrence": 0,
-          "reason": "BSB prints the causative sense and singular object of the recorded Samaritan reading."
+          "text": "him",
+          "occurrence": 1,
+          "reason": "Supplied object of “fed”."
         }
       ]
     },
@@ -1907,22 +1903,12 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "from",
-              "occurrence": 2
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            8,
             9
           ],
           "targetPhrases": [
             {
-              "text": "Bashan",
+              "text": "from Bashan",
               "occurrence": 0
             }
           ]
@@ -2250,7 +2236,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -2308,14 +2295,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "BSB reports the recency once within “newly arrived.”"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "which",
@@ -2571,7 +2551,8 @@
         {
           "sourceTokens": [
             12,
-            13
+            13,
+            14
           ],
           "targetPhrases": [
             {
@@ -2640,14 +2621,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "BSB expresses the lack of fidelity as a description of the children."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "will be",
@@ -3213,7 +3187,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of vipers that slither in",
+              "text": "of vipers that slither",
               "occurrence": 0
             }
           ]
@@ -3224,7 +3198,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the dust",
+              "text": "in the dust",
               "occurrence": 0
             }
           ]
@@ -4450,7 +4424,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their day",
+              "text": "day",
               "occurrence": 0
             }
           ]
@@ -4460,6 +4434,10 @@
             9
           ],
           "targetPhrases": [
+            {
+              "text": "their",
+              "occurrence": 1
+            },
             {
               "text": "of disaster",
               "occurrence": 0
@@ -5686,8 +5664,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "and His people",
-              "occurrence": 0
+              "text": "His people",
+              "occurrence": 1
             }
           ]
         }
@@ -5715,6 +5693,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "Supplied coordinator; עַמּוֹ has no ו."
+        },
         {
           "text": "Rejoice, O heavens, with Him, and let all God’s angels worship Him. Rejoice, O nations, with His people",
           "occurrence": 0,
@@ -6443,7 +6426,8 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
@@ -6458,38 +6442,18 @@
         },
         {
           "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "you will",
-              "occurrence": 0
-            },
-            {
-              "text": "long",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            11,
             12
           ],
           "targetPhrases": [
             {
-              "text": "live",
+              "text": "you will live long",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "BSB uses a single pronoun in place of the demonstrative noun phrase."
-        },
         {
           "tokens": [
             18
@@ -7354,7 +7318,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -7400,10 +7365,9 @@
         },
         {
           "tokens": [
-            5,
-            8
+            5
           ],
-          "reason": "BSB uses “enter” with a direct object without restating the direction."
+          "reason": "BSB does not render “there” in “you shall not enter it”; it stands apart from the verb (rule 49)."
         }
       ],
       "unmappedTarget": []

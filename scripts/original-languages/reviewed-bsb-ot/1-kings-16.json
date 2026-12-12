@@ -468,23 +468,19 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
               "text": "will consume",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent \"after\" is absorbed by \"consume\" (rule 57)."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "The “after” expression is implicit in the consuming action and its target."
-        },
         {
           "tokens": [
             7
@@ -3012,14 +3008,16 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
               "text": "and besieged",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent preposition is absorbed by \"besieged\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -3076,12 +3074,6 @@
             4
           ],
           "reason": "The accompaniment \"with him\" is implicit in the coordinated subjects."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "The preposition is implicit with the transitive English \"besieged\"."
         }
       ],
       "unmappedTarget": []
@@ -3125,14 +3117,16 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
               "text": "he entered",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent \"to\" is absorbed by \"entered\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -3254,12 +3248,6 @@
             0
           ],
           "reason": "The opening narrative verb is implicit in the temporal setup."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "The motion preposition is implicit in \"entered\"."
         },
         {
           "tokens": [
@@ -5133,10 +5121,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he reigned",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "reigned",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders the repeated name Ahab as a pronoun (rule 36)."
         },
         {
           "sourceTokens": [
@@ -5194,11 +5198,10 @@
         },
         {
           "tokens": [
-            14,
             15,
             16
           ],
-          "reason": "The second explicit naming of Ahab son of Omri is reduced to a pronoun in the BSB."
+          "reason": "BSB does not repeat \"son of Omri\" with the pronoun."
         },
         {
           "tokens": [

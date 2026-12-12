@@ -18,7 +18,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Here is",
+              "text": "Here",
               "occurrence": 0
             }
           ]
@@ -166,6 +166,11 @@
           "text": "and",
           "occurrence": 0,
           "reason": "English gives the final prediction an explicit conjunction"
+        },
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "English supplies the copula after הֵן"
         }
       ]
     },
@@ -870,7 +875,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and a light",
+              "text": "a light",
               "occurrence": 0
             }
           ]
@@ -888,7 +893,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "English coordinates the two roles; לְאוֹר has no ו"
+        }
+      ]
     },
     "42:7": {
       "sourceText": "לִפְקֹ֖חַ עֵינַ֣יִם עִוְר֑וֹת לְהוֹצִ֤יא מִמַּסְגֵּר֙ אַסִּ֔יר מִבֵּ֥ית כֶּ֖לֶא יֹ֥שְׁבֵי חֹֽשֶׁךְ׃",
@@ -1000,7 +1011,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "those sitting in",
+              "text": "those sitting",
               "occurrence": 0
             }
           ]
@@ -1011,7 +1022,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "darkness",
+              "text": "in darkness",
               "occurrence": 0
             }
           ]
@@ -1394,7 +1405,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and all who dwell in them",
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "who dwell in them",
               "occurrence": 0
             }
           ]
@@ -1407,10 +1422,6 @@
             {
               "text": "you who go down",
               "occurrence": 0
-            },
-            {
-              "text": "to",
-              "occurrence": 1
             }
           ]
         },
@@ -1420,7 +1431,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the sea",
+              "text": "to the sea",
               "occurrence": 0
             }
           ]
@@ -1431,7 +1442,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "islands",
+              "text": "you islands",
               "occurrence": 0
             }
           ]
@@ -1440,9 +1451,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "you",
+          "text": "all",
           "occurrence": 1,
-          "reason": "English names the islands as persons addressed"
+          "reason": "English supplies the totality of the islands' inhabitants"
         },
         {
           "text": "is",
@@ -2735,7 +2746,8 @@
               "text": "seeing",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ראית; read רָאוֹת, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3381,7 +3393,8 @@
               "text": "for spoil",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written למשוסה; read לִמְשִׁסָּה; BSB's \"for spoil\" fits both."
         },
         {
           "sourceTokens": [

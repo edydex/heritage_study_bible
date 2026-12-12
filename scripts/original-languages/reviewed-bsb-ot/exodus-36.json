@@ -462,7 +462,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and do",
+              "text": "do",
               "occurrence": 0
             }
           ]
@@ -496,7 +496,13 @@
           "reason": "The explicit object is implicit in the English construction “do the work”."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "English joins the two infinitives with a connective the Hebrew lacks."
+        }
+      ]
     },
     "36:3": {
       "sourceText": "וַיִּקְח֞וּ מִלִּפְנֵ֣י מֹשֶׁ֗ה אֵ֤ת כָּל־הַתְּרוּמָה֙ אֲשֶׁ֨ר הֵבִ֜יאוּ בְּנֵ֣י יִשְׂרָאֵ֗ל לִמְלֶ֛אכֶת עֲבֹדַ֥ת הַקֹּ֖דֶשׁ לַעֲשֹׂ֣ת אֹתָ֑הּ וְ֠הֵם הֵבִ֨יאוּ אֵלָ֥יו ע֛וֹד נְדָבָ֖ה בַּבֹּ֥קֶר בַּבֹּֽקֶר׃",
@@ -1238,7 +1244,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "than enough",
+              "text": "enough",
               "occurrence": 0
             }
           ]
@@ -1282,7 +1288,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "more",
+              "text": "more than",
               "occurrence": 0
             }
           ]
@@ -3143,12 +3149,15 @@
         },
         {
           "sourceTokens": [
-            4,
-            5
+            4
           ],
           "targetPhrases": [
             {
-              "text": "of acacia wood",
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "wood",
               "occurrence": 0
             }
           ]
@@ -3160,6 +3169,17 @@
           "targetPhrases": [
             {
               "text": "upright",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "acacia",
               "occurrence": 0
             }
           ]
@@ -3490,14 +3510,16 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
               "text": "south",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "תֵּימָנָה \"southward\" repeats the direction of נֶגֶב (rule 20)."
         }
       ],
       "unmappedSource": [
@@ -3512,12 +3534,6 @@
             2
           ],
           "reason": "The general reference to frames is expressed once in the stated count."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "A second word specifies the same southward direction as “south”."
         }
       ],
       "unmappedTarget": []
@@ -3580,7 +3596,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "twenty",
+              "text": "the twenty",
               "occurrence": 0
             }
           ]
@@ -3590,10 +3606,6 @@
             6
           ],
           "targetPhrases": [
-            {
-              "text": "the",
-              "occurrence": 0
-            },
             {
               "text": "frames",
               "occurrence": 0
@@ -4312,14 +4324,18 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9,
+            10,
+            11
           ],
           "targetPhrases": [
             {
               "text": "two",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The doubled שְׁנֵי אֲדָנִים is distributive, \"two (bases) each\" (rule 42)."
         },
         {
           "sourceTokens": [
@@ -4361,19 +4377,6 @@
             7
           ],
           "reason": "The first mention of the bases is sufficient for the count of sixteen."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "The word “bases” is implicit after “two”."
-        },
-        {
-          "tokens": [
-            10,
-            11
-          ],
-          "reason": "The repeated specification of two bases is expressed once."
         }
       ],
       "unmappedTarget": []
@@ -4406,12 +4409,15 @@
         },
         {
           "sourceTokens": [
-            2,
-            3
+            2
           ],
           "targetPhrases": [
             {
-              "text": "of acacia wood",
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "wood",
               "occurrence": 0
             }
           ]
@@ -4471,6 +4477,17 @@
           "targetPhrases": [
             {
               "text": "one",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "acacia",
               "occurrence": 0
             }
           ]
@@ -5261,7 +5278,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with blue",
+              "text": "blue",
               "occurrence": 0
             }
           ]
@@ -5322,7 +5339,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "embroidered",
+              "text": "embroidered with",
               "occurrence": 0
             }
           ]

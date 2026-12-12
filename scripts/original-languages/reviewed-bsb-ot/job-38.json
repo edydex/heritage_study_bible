@@ -69,7 +69,8 @@
               "text": "the whirlwind",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מנהסערה; read מִן הַסְּעָרָה (out of the whirlwind), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -852,7 +853,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "its bars",
+              "text": "bars",
               "occurrence": 0
             }
           ]
@@ -892,7 +893,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "its",
+          "occurrence": 1,
+          "reason": "בְּרִיחַ has no suffix; English supplies the possessive."
+        }
+      ]
     },
     "38:11": {
       "sourceText": "וָאֹמַ֗ר עַד־פֹּ֣ה תָ֭בוֹא וְלֹ֣א תֹסִ֑יף וּפֹ֥א־יָ֝שִׁ֗ית בִּגְא֥וֹן גַּלֶּֽיךָ׃",
@@ -1084,7 +1091,8 @@
               "text": "assigned",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ידעתה שחר; read יִדַּעְתָּה הַשַּׁחַר (you made the dawn know), which BSB renders \"assigned the dawn\"."
         }
       ],
       "unmappedSource": [],
@@ -1191,7 +1199,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "a seal",
+              "text": "under a seal",
               "occurrence": 0
             }
           ]
@@ -1252,11 +1260,6 @@
           "text": "its hills",
           "occurrence": 0,
           "reason": "English names the features that stand out."
-        },
-        {
-          "text": "under",
-          "occurrence": 0,
-          "reason": "English supplies the relationship of the clay to the seal."
         },
         {
           "text": "the folds of",
@@ -1533,7 +1536,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -1609,14 +1613,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "English uses the surveying verb with a direct extent rather than a separate limit preposition."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "Me",
@@ -1795,28 +1792,24 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "Do",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "you know",
+              "text": "Do you know",
               "occurrence": 0
             }
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            4
+          ],
+          "reason": "The BSB recasts the clause וְכִי (and that) introduces as a question."
+        }
+      ],
       "unmappedTarget": []
     },
     "38:21": {
@@ -1829,7 +1822,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Surely you know",
+              "text": "you know",
               "occurrence": 0
             }
           ]
@@ -1908,6 +1901,11 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
+          "text": "Surely",
+          "occurrence": 0,
+          "reason": "English marks the irony; the Hebrew has no word for it."
+        },
+        {
           "text": "is",
           "occurrence": 0,
           "reason": "English supplies the copula before the measure of days."
@@ -1920,7 +1918,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -1957,6 +1956,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "or",
+              "occurrence": 0
+            },
+            {
               "text": "the storehouses",
               "occurrence": 1
             }
@@ -1979,20 +1982,13 @@
           ],
           "targetPhrases": [
             {
-              "text": "or observed",
+              "text": "observed",
               "occurrence": 0
             }
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "English uses entered transitively without a separate preposition."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "38:23": {
@@ -2112,7 +2108,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "or the east wind",
+              "text": "the east wind",
               "occurrence": 0
             }
           ]
@@ -2179,7 +2175,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "or",
+          "occurrence": 0,
+          "reason": "no ו joins the two questions; English supplies the conjunction."
+        }
+      ]
     },
     "38:25": {
       "sourceText": "מִֽי־פִלַּ֣ג לַשֶּׁ֣טֶף תְּעָלָ֑ה וְ֝דֶ֗רֶךְ לַחֲזִ֥יז קֹלֽוֹת׃",
@@ -2203,6 +2205,10 @@
           "targetPhrases": [
             {
               "text": "cuts",
+              "occurrence": 0
+            },
+            {
+              "text": "clears",
               "occurrence": 0
             }
           ]
@@ -2231,22 +2237,12 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "for",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            5,
             6
           ],
           "targetPhrases": [
             {
-              "text": "the thunderbolt",
+              "text": "for the thunderbolt",
               "occurrence": 0
             }
           ]
@@ -2268,13 +2264,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "clears",
-          "occurrence": 0,
-          "reason": "English supplies the action repeated from the previous question."
-        }
-      ]
+      "unmappedTarget": []
     },
     "38:26": {
       "sourceText": "לְ֭הַמְטִיר עַל־אֶ֣רֶץ לֹא־אִ֑ישׁ מִ֝דְבָּ֗ר לֹא־אָדָ֥ם בּֽוֹ׃",
@@ -2299,6 +2289,10 @@
             {
               "text": "on",
               "occurrence": 0
+            },
+            {
+              "text": "on",
+              "occurrence": 1
             }
           ]
         },
@@ -2319,7 +2313,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "on a desert",
+              "text": "a desert",
               "occurrence": 0
             }
           ]
@@ -2422,7 +2416,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and make it sprout",
+              "text": "and make",
+              "occurrence": 0
+            },
+            {
+              "text": "sprout",
               "occurrence": 0
             }
           ]
@@ -2441,7 +2439,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "English supplies the object of וּלְהַצְמִיחַ (and to make sprout)."
+        }
+      ]
     },
     "38:28": {
       "sourceText": "הֲיֵשׁ־לַמָּטָ֥ר אָ֑ב א֥וֹ מִי־ה֝וֹלִ֗יד אֶגְלֵי־טָֽל׃",
@@ -2851,6 +2855,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "or",
+              "occurrence": 0
+            },
+            {
               "text": "the Bear",
               "occurrence": 0
             }
@@ -2884,7 +2892,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "or lead out",
+              "text": "lead out",
               "occurrence": 0
             }
           ]
@@ -3273,6 +3281,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "Or",
+              "occurrence": 0
+            },
+            {
               "text": "the water jars",
               "occurrence": 0
             }
@@ -3295,7 +3307,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Or who",
+              "text": "who",
               "occurrence": 0
             }
           ]
@@ -3425,6 +3437,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "or",
+              "occurrence": 0
+            },
+            {
               "text": "the hunger",
               "occurrence": 0
             }
@@ -3447,7 +3463,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "or satisfy",
+              "text": "satisfy",
               "occurrence": 0
             }
           ]
@@ -3488,7 +3504,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "in their dens",
+              "text": "in",
+              "occurrence": 0
+            },
+            {
+              "text": "dens",
               "occurrence": 0
             }
           ]
@@ -3499,7 +3519,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and lie",
+              "text": "lie",
               "occurrence": 0
             }
           ]
@@ -3529,7 +3549,18 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "בַמְּעוֹנוֹת has no suffix; English supplies the possessive."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "no ו joins the two clauses; English supplies the conjunction."
+        }
+      ]
     },
     "38:41": {
       "sourceText": "מִ֤י יָכִ֥ין לָעֹרֵ֗ב צֵ֫יד֥וֹ כִּֽי־ילדו אֶל־אֵ֣ל יְשַׁוֵּ֑עוּ יִ֝תְע֗וּ לִבְלִי־אֹֽכֶל׃",
@@ -3599,7 +3630,8 @@
               "text": "its young",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ילדו; read יְלָדָיו (its young, plural); BSB's \"its young\" fits both."
         },
         {
           "sourceTokens": [
@@ -3618,7 +3650,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "as they wander about",
+              "text": "they wander about",
               "occurrence": 0
             }
           ]
@@ -3669,7 +3701,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "as",
+          "occurrence": 0,
+          "reason": "no conjunction joins the clauses; English supplies it."
+        }
+      ]
     }
   }
 }

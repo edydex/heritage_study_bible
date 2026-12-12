@@ -88,33 +88,6 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Should",
-              "occurrence": 0
-            },
-            {
-              "text": "stream",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2,
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "go unanswered",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -135,6 +108,34 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "stream",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "Should",
+              "occurrence": 0
+            },
+            {
+              "text": "go unanswered",
+              "occurrence": 0
+            }
+          ],
+          "note": "לֹא יֵעָנֶה \"will not be answered\" (rule 20); \"Should\" is the verb's auxiliary (rule 31)."
         }
       ],
       "unmappedSource": [],
@@ -155,17 +156,6 @@
       "sourceText": "בַּ֭דֶּיךָ מְתִ֣ים יַחֲרִ֑ישׁו וַ֝תִּלְעַ֗ג וְאֵ֣ין מַכְלִֽם׃",
       "targetText": "Should your babbling put others to silence? Will you scoff without rebuke?",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Should your babbling",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             3
@@ -212,9 +202,24 @@
         },
         {
           "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "your babbling",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             2
           ],
           "targetPhrases": [
+            {
+              "text": "Should",
+              "occurrence": 0
+            },
             {
               "text": "put",
               "occurrence": 0
@@ -472,17 +477,6 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "Know",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -547,6 +541,18 @@
             }
           ],
           "note": "The BSB gives the result of remitting some of the iniquity in terms of a lesser penalty."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "Know then",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ו of וְדַע gives \"then\" (rule 15)."
         }
       ],
       "unmappedSource": [],
@@ -555,11 +561,6 @@
           "text": "has",
           "occurrence": 0,
           "reason": "English supplies a finite verb in the statement about the two sides."
-        },
-        {
-          "text": "then",
-          "occurrence": 0,
-          "reason": "English marks the inference from the previous thought."
         }
       ]
     },
@@ -585,17 +586,6 @@
           "targetPhrases": [
             {
               "text": "or",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "the limits",
               "occurrence": 0
             }
           ]
@@ -628,10 +618,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "Can",
-              "occurrence": 0
-            },
-            {
               "text": "the deep things",
               "occurrence": 0
             }
@@ -643,20 +629,30 @@
           ],
           "targetPhrases": [
             {
+              "text": "Can",
+              "occurrence": 0
+            },
+            {
               "text": "you fathom",
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
-            4
+          "sourceTokens": [
+            4,
+            5
           ],
-          "reason": "English gives the limit as direct object of discovery without repeating the directional preposition."
+          "targetPhrases": [
+            {
+              "text": "the limits",
+              "occurrence": 0
+            }
+          ],
+          "note": "עַד־תַּכְלִית \"to the limit\" (rule 20)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "11:8": {
@@ -1002,32 +998,41 @@
           ],
           "targetPhrases": [
             {
-              "text": "He sees",
+              "text": "If He sees",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ו of וַיַּרְא gives \"If\" (rule 15)."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            7,
             8
           ],
           "targetPhrases": [
             {
-              "text": "does He not take note",
+              "text": "does He",
+              "occurrence": 0
+            },
+            {
+              "text": "take note",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "If",
-          "occurrence": 0,
-          "reason": "English makes the conditional relationship explicit."
-        }
-      ]
+      "unmappedTarget": []
     },
     "11:12": {
       "sourceText": "וְאִ֣ישׁ נָ֭בוּב יִלָּבֵ֑ב וְעַ֥יִר פֶּ֝֗רֶא אָדָ֥ם יִוָּלֵֽד׃",
@@ -1275,19 +1280,34 @@
         },
         {
           "sourceTokens": [
-            4,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "no",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "and allow no",
+              "text": "allow",
               "occurrence": 0
             },
             {
               "text": "to dwell",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The hiphil תַּשְׁכֵּן \"let dwell\"."
         }
       ],
       "unmappedSource": [],
@@ -1796,17 +1816,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "they will hope",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4,
             5
           ],
@@ -1819,19 +1828,38 @@
         },
         {
           "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "they will hope for",
+              "occurrence": 0
+            }
+          ],
+          "note": "וְתִקְוָתָם \"and their hope\"; its suffix gives \"they\"."
+        },
+        {
+          "sourceTokens": [
             7,
             8
           ],
           "targetPhrases": [
             {
-              "text": "for their last breath",
+              "text": "last breath",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "מַפַּח־נָפֶשׁ \"a breathing out of the soul\"."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "Supplied possessive; מַפַּח־נָפֶשׁ has no suffix (rule 28)."
+        }
+      ]
     }
   }
 }

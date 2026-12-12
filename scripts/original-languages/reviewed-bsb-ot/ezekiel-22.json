@@ -328,7 +328,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "city",
+              "text": "O city",
               "occurrence": 0
             }
           ]
@@ -373,11 +373,6 @@
           "text": "her that",
           "occurrence": 0,
           "reason": "English supplies the addressee and complement marker."
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker without a separate Hebrew form."
         },
         {
           "text": "walls",
@@ -686,7 +681,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "infamous",
+              "text": "O infamous",
               "occurrence": 0
             }
           ]
@@ -701,11 +696,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker without a separate Hebrew form."
-        },
         {
           "text": "city",
           "occurrence": 0,
@@ -936,7 +926,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Within your walls",
+              "text": "Within your",
               "occurrence": 0
             }
           ]
@@ -956,7 +946,13 @@
           "reason": "The location of the third act is already understood from the second."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "walls",
+          "occurrence": 0,
+          "reason": "The Hebrew locative has no word for walls (rule 34, as 22:3)."
+        }
+      ]
     },
     "22:8": {
       "sourceText": "קָדָשַׁ֖י בָּזִ֑ית וְאֶת־שַׁבְּתֹתַ֖י חִלָּֽלְתְּ׃",
@@ -1769,8 +1765,13 @@
             {
               "text": "the blood",
               "occurrence": 0
+            },
+            {
+              "text": "you",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the suffix of דָמֵךְ \"your blood\" as \"the blood you have shed\"."
         }
       ],
       "unmappedSource": [
@@ -1791,9 +1792,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "you have shed",
+          "text": "have shed",
           "occurrence": 0,
-          "reason": "BSB specifies the origin of the blood present in the city."
+          "reason": "BSB supplies the verb for the suffix of דָמֵךְ."
         }
       ]
     },
@@ -2299,7 +2300,8 @@
               "text": "dross",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written לסוג; read לְסִיג, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2759,9 +2761,18 @@
           "targetPhrases": [
             {
               "text": "you",
+              "occurrence": 0
+            },
+            {
+              "text": "you",
+              "occurrence": 1
+            },
+            {
+              "text": "you",
               "occurrence": 2
             }
-          ]
+          ],
+          "note": "The one object אֶתְכֶם, which BSB states with each verb (rule 32)."
         },
         {
           "sourceTokens": [
@@ -2795,7 +2806,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will gather you",
+              "text": "I will gather",
               "occurrence": 0
             }
           ]
@@ -2828,9 +2839,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "you there",
+          "text": "there",
           "occurrence": 0,
-          "reason": "BSB supplies the object and location of leaving."
+          "reason": "BSB supplies the place of leaving."
         }
       ]
     },
@@ -3435,7 +3446,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and multiply",
+              "text": "multiply",
               "occurrence": 0
             }
           ]
@@ -3527,6 +3538,11 @@
           "text": "its",
           "occurrence": 0,
           "reason": "The prey noun has no overt possessor."
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "The list \"and\" has no ו behind it; הִרְבּוּ has none."
         }
       ]
     },
@@ -3628,7 +3644,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and the unclean",
+              "text": "the unclean",
               "occurrence": 0
             }
           ]
@@ -3641,8 +3657,13 @@
             {
               "text": "the clean",
               "occurrence": 0
+            },
+            {
+              "text": "and",
+              "occurrence": 3
             }
-          ]
+          ],
+          "note": "BSB reverses the pair; \"and\" renders the ל of לְטָהוֹר, as לְחֹל above."
         },
         {
           "sourceTokens": [
@@ -3657,7 +3678,8 @@
         },
         {
           "sourceTokens": [
-            16
+            16,
+            17
           ],
           "targetPhrases": [
             {
@@ -3756,14 +3778,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "The closed eyes are implicit when English renders the whole action as disregard."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "22:27": {
@@ -4508,7 +4523,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and consumed them",
+              "text": "consumed them",
               "occurrence": 0
             }
           ]
@@ -4585,7 +4600,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The list \"and\" has no ו behind it; כִּלִּיתִים has none."
+        }
+      ]
     }
   }
 }

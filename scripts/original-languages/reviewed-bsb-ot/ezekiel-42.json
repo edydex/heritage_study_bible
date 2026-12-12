@@ -14,17 +14,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Then the man led me out",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -166,6 +155,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Then",
+              "occurrence": 0
+            },
+            {
+              "text": "led me out",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -188,7 +192,13 @@
           "reason": "The second opposite is implicit after the first orientation phrase."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "the man",
+          "occurrence": 0,
+          "reason": "English names the subject, whom the Hebrew gives only by the verb."
+        }
+      ]
     },
     "42:2": {
       "sourceText": "אֶל־פְּנֵי־אֹ֙רֶךְ֙ אַמּ֣וֹת הַמֵּאָ֔ה פֶּ֖תַח הַצָּפ֑וֹן וְהָרֹ֖חַב חֲמִשִּׁ֥ים אַמּֽוֹת׃",
@@ -1116,28 +1126,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "court",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "on the outer",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -1229,6 +1217,32 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "on",
+              "occurrence": 0
+            },
+            {
+              "text": "court",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "the outer",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1263,17 +1277,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "And below",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -1281,7 +1284,8 @@
               "text": "chambers",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ומתחתה לשכות; read וּמִתַּחַת הַלְּשָׁכוֹת; both give below the chambers."
         },
         {
           "sourceTokens": [
@@ -1303,7 +1307,8 @@
               "text": "the entrance",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written המבוא; read הַמֵּבִיא; both give the entrance."
         },
         {
           "sourceTokens": [
@@ -1363,6 +1368,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "And below",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written ומתחתה; read וּמִתַּחַת; both give below."
         }
       ],
       "unmappedSource": [],
@@ -1396,17 +1413,6 @@
           "targetPhrases": [
             {
               "text": "of the wall",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the outer court",
               "occurrence": 0
             }
           ]
@@ -1477,6 +1483,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "of the",
+              "occurrence": 1
+            },
+            {
+              "text": "court",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1498,6 +1519,11 @@
           "text": "were",
           "occurrence": 0,
           "reason": "English supplies the chamber copula."
+        },
+        {
+          "text": "outer",
+          "occurrence": 0,
+          "reason": "English adds the court's position; the Hebrew has only הֶחָצֵר."
         }
       ]
     },
@@ -1523,17 +1549,6 @@
           "targetPhrases": [
             {
               "text": "in front of them",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "that were",
               "occurrence": 0
             }
           ]
@@ -1641,6 +1656,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "that",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1656,6 +1682,11 @@
           "text": "They had",
           "occurrence": 0,
           "reason": "English supplies the subject and predicate for the comparison."
+        },
+        {
+          "text": "were",
+          "occurrence": 0,
+          "reason": "English supplies a copula."
         }
       ]
     },
@@ -1838,17 +1869,6 @@
       "sourceText": "וַיֹּ֣אמֶר אֵלַ֗י לִֽשְׁכ֨וֹת הַצָּפ֜וֹן לִֽשְׁכ֣וֹת הַדָּרוֹם֮ אֲשֶׁ֣ר אֶל־פְּנֵ֣י הַגִּזְרָה֒ הֵ֣נָּה׀ לִֽשְׁכ֣וֹת הַקֹּ֗דֶשׁ אֲשֶׁ֨ר יֹאכְלוּ־שָׁ֧ם הַכֹּהֲנִ֛ים אֲשֶׁר־קְרוֹבִ֥ים לַֽיהוָ֖ה קָדְשֵׁ֣י הַקֳּדָשִׁ֑ים שָׁ֞ם יַנִּ֣יחוּ׀ קָדְשֵׁ֣י הַקֳּדָשִׁ֗ים וְהַמִּנְחָה֙ וְהַחַטָּ֣את וְהָאָשָׁ֔ם כִּ֥י הַמָּק֖וֹם קָדֹֽשׁ׃",
       "targetText": "Then the man said to me, “The north and south chambers facing the temple courtyard are the holy chambers where the priests who approach the LORD will eat the most holy offerings. There they will place the most holy offerings—the grain offerings, the sin offerings, and the guilt offerings—for the place is holy.",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Then the man said",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             1
@@ -2115,6 +2135,33 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Then",
+              "occurrence": 0
+            },
+            {
+              "text": "said",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            }
+          ],
+          "note": "הֵנָּה in the verbless clause, rendered by the copula."
         }
       ],
       "unmappedSource": [
@@ -2132,12 +2179,6 @@
         },
         {
           "tokens": [
-            10
-          ],
-          "reason": "The independent identification pronoun is implicit after the resumed chamber subject."
-        },
-        {
-          "tokens": [
             15
           ],
           "reason": "The first there is implicit in the relative where."
@@ -2150,14 +2191,14 @@
           "reason": "English coordinates the north and south designations."
         },
         {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "English supplies the first nominal copula."
-        },
-        {
           "text": "is",
           "occurrence": 0,
           "reason": "English supplies the second nominal copula."
+        },
+        {
+          "text": "the man",
+          "occurrence": 0,
+          "reason": "English names the speaker, whom the Hebrew gives only by the verb."
         }
       ]
     },
@@ -2262,7 +2303,8 @@
               "text": "They are to put on",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ילבשו; read וְלָבְשׁוּ; both give put on."
         },
         {
           "sourceTokens": [
@@ -2282,17 +2324,6 @@
           "targetPhrases": [
             {
               "text": "other",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            20
-          ],
-          "targetPhrases": [
-            {
-              "text": "before they approach",
               "occurrence": 0
             }
           ]
@@ -2426,16 +2457,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            20,
             21
           ],
-          "reason": "English approach takes the destination as a direct object."
+          "targetPhrases": [
+            {
+              "text": "before they approach",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "are",
@@ -2702,7 +2738,8 @@
               "text": "hundred",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אמות, cubits; read מֵאוֹת, hundreds, which BSB renders."
         }
       ],
       "unmappedSource": [
@@ -3022,16 +3059,16 @@
         },
         {
           "tokens": [
-            7
-          ],
-          "reason": "BSB 42:16 footnotes the Greek unit used here. Exact MT word 268d5 has reeds."
-        },
-        {
-          "tokens": [
             8,
             9
           ],
           "reason": "English leaves the repeated measuring-rod phrase implicit."
+        },
+        {
+          "tokens": [
+            7
+          ],
+          "reason": "BSB follows the Septuagint's cubits for the Hebrew reeds here, as in 42:16–18, a reading not in the variant list."
         }
       ],
       "unmappedTarget": [
@@ -3051,14 +3088,14 @@
           "reason": "English connects the side to its measure."
         },
         {
-          "text": "cubits",
-          "occurrence": 0,
-          "reason": "BSB supplies the cubit unit from Greek 42:17 instead of MT reeds."
-        },
-        {
           "text": "long",
           "occurrence": 0,
           "reason": "English specifies the dimension."
+        },
+        {
+          "text": "cubits",
+          "occurrence": 0,
+          "reason": "BSB follows the Septuagint's cubits for the Hebrew reeds."
         }
       ]
     },
@@ -3149,17 +3186,6 @@
         },
         {
           "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "to separate",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15
           ],
           "targetPhrases": [
@@ -3190,18 +3216,6 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "So he measured the area",
-              "occurrence": 0
-            }
-          ],
-          "note": "English names the referent of the suffix."
         },
         {
           "sourceTokens": [
@@ -3236,16 +3250,33 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "he measured the area",
+              "occurrence": 0
+            }
+          ],
+          "note": "English names the referent of the suffix."
+        },
+        {
+          "sourceTokens": [
+            13,
             14
           ],
-          "reason": "The distinction introduced by between is implicit in English separate X from Y."
+          "targetPhrases": [
+            {
+              "text": "to separate",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "cubits",
@@ -3256,6 +3287,11 @@
           "text": "cubits",
           "occurrence": 1,
           "reason": "The BSB supplies the second unit from the parallel measure."
+        },
+        {
+          "text": "So",
+          "occurrence": 0,
+          "reason": "English supplies a connective; the clause has no ו."
         }
       ]
     }

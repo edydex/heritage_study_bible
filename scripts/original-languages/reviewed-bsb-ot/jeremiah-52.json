@@ -63,6 +63,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
               "text": "eleven",
               "occurrence": 0
             }
@@ -85,7 +89,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he reigned",
+              "text": "he reigned",
               "occurrence": 0
             }
           ]
@@ -132,7 +136,8 @@
               "text": "Hamutal",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written חמיטל; read חֲמוּטַל, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -327,7 +332,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "because",
+              "text": "because of",
               "occurrence": 0
             }
           ]
@@ -338,7 +343,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the anger",
+              "text": "the anger",
               "occurrence": 0
             }
           ]
@@ -692,7 +697,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "around it",
+              "text": "it",
               "occurrence": 0
             }
           ]
@@ -714,7 +719,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "all",
+              "text": "all around",
               "occurrence": 0
             }
           ]
@@ -977,10 +982,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "of",
-              "occurrence": 0
-            },
-            {
               "text": "month",
               "occurrence": 0
             }
@@ -1022,16 +1023,20 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             3
           ],
-          "reason": "repeated month remains implicit after the first"
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "day",
@@ -1703,7 +1708,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he also",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "also",
               "occurrence": 0
             }
           ]
@@ -1746,6 +1755,10 @@
             12
           ],
           "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 0
+            },
             {
               "text": "killed",
               "occurrence": 0
@@ -1813,7 +1826,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Then he put out",
+              "text": "he put out",
               "occurrence": 0
             }
           ]
@@ -1916,16 +1929,22 @@
               "text": "in custody",
               "occurrence": 0
             }
+          ],
+          "note": "Written בבית \"in the house\"; read בֵית; BSB's \"in custody\" fits both."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Then",
+              "occurrence": 0
+            }
           ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "object marker implicit in the English first action"
-        },
         {
           "tokens": [
             7,
@@ -2661,6 +2680,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "Then",
+              "occurrence": 0
+            },
+            {
               "text": "some of the poorest",
               "occurrence": 0
             }
@@ -2703,13 +2726,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "Then",
-          "occurrence": 0,
-          "reason": "English opens the next event in the account"
-        }
-      ]
+      "unmappedTarget": []
     },
     "52:16": {
       "sourceText": "וּמִדַּלּ֣וֹת הָאָ֔רֶץ הִשְׁאִ֕יר נְבוּזַרְאֲדָ֖ן רַב־טַבָּחִ֑ים לְכֹרְמִ֖ים וּלְיֹגְבִֽים׃",
@@ -3026,7 +3043,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "They also",
+              "text": "also",
               "occurrence": 0
             }
           ]
@@ -3135,6 +3152,10 @@
             17
           ],
           "targetPhrases": [
+            {
+              "text": "They",
+              "occurrence": 0
+            },
             {
               "text": "took away",
               "occurrence": 0
@@ -3310,7 +3331,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "or fine silver",
+              "text": "fine silver",
               "occurrence": 0
             }
           ]
@@ -3321,7 +3342,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "also took away",
+              "text": "took away",
               "occurrence": 0
             }
           ]
@@ -3347,12 +3368,33 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "or",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "also",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            0,
             2,
             4,
             6,
@@ -3360,12 +3402,6 @@
             10
           ],
           "reason": "repeated object markers and list connections implicit in English"
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "connective implicit at the second material after distinguishing gold and silver"
         }
       ],
       "unmappedTarget": []
@@ -3379,10 +3415,6 @@
             0
           ],
           "targetPhrases": [
-            {
-              "text": "the",
-              "occurrence": 0
-            },
             {
               "text": "pillars",
               "occurrence": 0
@@ -3528,7 +3560,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "two",
+              "text": "the two",
               "occurrence": 0
             }
           ]
@@ -3689,7 +3721,8 @@
               "text": "tall",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written קומה; read קוֹמַת, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -5152,6 +5185,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "in",
+              "occurrence": 0
+            },
+            {
               "text": "year",
               "occurrence": 0
             }
@@ -5163,7 +5200,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in Nebuchadnezzar’s",
+              "text": "Nebuchadnezzar’s",
               "occurrence": 0
             }
           ]
@@ -5571,7 +5608,8 @@
               "text": "prison",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הכליא; read הַכְּלוּא, which BSB renders."
         }
       ],
       "unmappedSource": [
@@ -5728,7 +5766,8 @@
               "text": "kings",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מלכים; read הַמְּלָכִים \"the kings\", which BSB renders."
         }
       ],
       "unmappedSource": [
@@ -5778,21 +5817,23 @@
           ],
           "targetPhrases": [
             {
-              "text": "out of his prison",
+              "text": "his prison",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
               "text": "and he dined",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The English verb absorbs the adjacent לֶחֶם \"bread\"."
         },
         {
           "sourceTokens": [
@@ -5826,7 +5867,7 @@
               "occurrence": 0
             },
             {
-              "text": "changed",
+              "text": "changed out of",
               "occurrence": 0
             }
           ]
@@ -5837,10 +5878,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "at",
+              "text": "at the king’s",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"the king's\" names the referent of the suffix of לְפָנָיו \"before him\"."
         },
         {
           "sourceTokens": [
@@ -5861,12 +5903,6 @@
             1
           ],
           "reason": "object marker without separate English wording"
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "bread implicit in the dining verb"
         }
       ],
       "unmappedTarget": [
@@ -5876,9 +5912,9 @@
           "reason": "BSB names the continuing subject"
         },
         {
-          "text": "the king’s table",
+          "text": "table",
           "occurrence": 0,
-          "reason": "BSB makes the context of dining in his presence specific"
+          "reason": "supplied noun"
         }
       ]
     },

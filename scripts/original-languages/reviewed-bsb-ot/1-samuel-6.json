@@ -1216,6 +1216,7 @@
         },
         {
           "sourceTokens": [
+            1,
             2
           ],
           "targetPhrases": [
@@ -1223,7 +1224,8 @@
               "text": "prepare",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders take and make by one verb (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1349,6 +1351,7 @@
         {
           "sourceTokens": [
             11,
+            12,
             13
           ],
           "targetPhrases": [
@@ -1394,7 +1397,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "pen them up",
+              "text": "pen",
+              "occurrence": 0
+            },
+            {
+              "text": "up",
               "occurrence": 0
             }
           ],
@@ -1402,18 +1409,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The initial command to take is implicit when BSB states prepare once."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "The yoke's relation to the cows is implicit in the passive construction."
-        },
         {
           "tokens": [
             15
@@ -1428,6 +1423,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "BSB supplies the object; הַבָּיְתָה has no pronoun."
+        },
         {
           "text": "and",
           "occurrence": 0,
@@ -2113,7 +2113,8 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12
           ],
           "targetPhrases": [
             {
@@ -2123,14 +2124,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "BSB leaves the location implicit in penned up."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "6:11": {
@@ -2582,7 +2576,8 @@
         },
         {
           "sourceTokens": [
-            2
+            2,
+            3
           ],
           "targetPhrases": [
             {
@@ -2670,12 +2665,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "BSB states the cognate harvest noun through the adjoining verb harvesting."
-        },
         {
           "tokens": [
             7,
@@ -2782,6 +2771,7 @@
         },
         {
           "sourceTokens": [
+            14,
             15
           ],
           "targetPhrases": [
@@ -2789,7 +2779,8 @@
               "text": "the cart",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the wood of the cart as the cart."
         },
         {
           "sourceTokens": [
@@ -2913,12 +2904,6 @@
             13
           ],
           "reason": "The direct-object marker has no separate English wording."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "The wood is implicit in chopping up the cart."
         }
       ],
       "unmappedTarget": [

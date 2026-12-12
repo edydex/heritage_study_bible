@@ -493,25 +493,16 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "of his voice",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            6,
             7
           ],
           "targetPhrases": [
             {
-              "text": "at the top",
+              "text": "at the top of his voice",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "English idiom for קוֹל גָּדוֹל, a loud voice."
         },
         {
           "sourceTokens": [
@@ -552,7 +543,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "my son",
+              "text": "O my son",
               "occurrence": 0
             }
           ]
@@ -563,8 +554,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "Absalom",
-              "occurrence": 1
+              "text": "O Absalom",
+              "occurrence": 0
             }
           ]
         }
@@ -583,18 +574,7 @@
           "reason": "BSB keeps the agent from the earlier clause rather than repeating the king."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "BSB supplies an English vocative marker in the first exclamation."
-        },
-        {
-          "text": "O",
-          "occurrence": 1,
-          "reason": "BSB supplies an English vocative marker in the second exclamation."
-        }
-      ]
+      "unmappedTarget": []
     },
     "19:5": {
       "sourceText": "וַיָּבֹ֥א יוֹאָ֛ב אֶל־הַמֶּ֖לֶךְ הַבָּ֑יִת וַיֹּאמֶר֩ הֹבַ֨שְׁתָּ הַיּ֜וֹם אֶת־פְּנֵ֣י כָל־עֲבָדֶ֗יךָ הַֽמְמַלְּטִ֤ים אֶֽת־נַפְשְׁךָ֙ הַיּ֔וֹם וְאֵ֨ת נֶ֤פֶשׁ בָּנֶ֙יךָ֙ וּבְנֹתֶ֔יךָ וְנֶ֣פֶשׁ נָשֶׁ֔יךָ וְנֶ֖פֶשׁ פִּלַגְשֶֽׁיךָ׃",
@@ -1058,7 +1038,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "were dead",
+              "text": "dead",
               "occurrence": 0
             }
           ]
@@ -1129,6 +1109,11 @@
           "text": "would",
           "occurrence": 0,
           "reason": "BSB supplies the modal in the result clause."
+        },
+        {
+          "text": "were",
+          "occurrence": 1,
+          "reason": "BSB supplies the copula before dead."
         }
       ]
     },
@@ -1386,10 +1371,6 @@
             {
               "text": "and speak",
               "occurrence": 0
-            },
-            {
-              "text": "to",
-              "occurrence": 0
             }
           ]
         },
@@ -1455,16 +1436,20 @@
               "occurrence": 3
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             4
           ],
-          "reason": "The prepositional heart idiom is expressed by speaking comfort."
+          "targetPhrases": [
+            {
+              "text": "to",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "will be",
@@ -1898,14 +1883,16 @@
         },
         {
           "sourceTokens": [
-            17
+            17,
+            18
           ],
           "targetPhrases": [
             {
               "text": "he has fled",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The English verb takes the land directly (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1947,12 +1934,6 @@
             7
           ],
           "reason": "BSB introduces the quoted text directly after arguing."
-        },
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "BSB uses a direct object after fled."
         }
       ],
       "unmappedTarget": []
@@ -2313,14 +2294,16 @@
         },
         {
           "sourceTokens": [
-            25
+            25,
+            26
           ],
           "targetPhrases": [
             {
               "text": "has reached",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The English verb takes the king directly (rule 57)."
         },
         {
           "sourceTokens": [
@@ -2372,7 +2355,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "all",
+              "text": "of all",
               "occurrence": 0
             }
           ]
@@ -2382,10 +2365,6 @@
             24
           ],
           "targetPhrases": [
-            {
-              "text": "of",
-              "occurrence": 1
-            },
             {
               "text": "Israel",
               "occurrence": 0
@@ -2417,12 +2396,6 @@
             18
           ],
           "reason": "Direct-object marker."
-        },
-        {
-          "tokens": [
-            26
-          ],
-          "reason": "The English verb reach takes the king as a direct object."
         }
       ],
       "unmappedTarget": [
@@ -2505,17 +2478,7 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "and blood",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            2,
             3
           ],
           "targetPhrases": [
@@ -2524,21 +2487,11 @@
               "occurrence": 1
             },
             {
-              "text": "flesh",
+              "text": "flesh and blood",
               "occurrence": 0
             }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
           ],
-          "targetPhrases": [
-            {
-              "text": "you",
-              "occurrence": 0
-            }
-          ]
+          "note": "English idiom for my bone and my flesh."
         },
         {
           "sourceTokens": [
@@ -2546,17 +2499,19 @@
           ],
           "targetPhrases": [
             {
-              "text": "should",
-              "occurrence": 0
-            },
-            {
-              "text": "be",
+              "text": "should you be",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            4
+          ],
+          "reason": "BSB states the pronoun once, in You are."
+        },
         {
           "tokens": [
             9
@@ -2730,25 +2685,16 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "and blood",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            3,
             4
           ],
           "targetPhrases": [
             {
-              "text": "my flesh",
+              "text": "my flesh and blood",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "English idiom for my bone and my flesh."
         },
         {
           "sourceTokens": [
@@ -3124,6 +3070,7 @@
         },
         {
           "sourceTokens": [
+            8,
             9
           ],
           "targetPhrases": [
@@ -3131,7 +3078,8 @@
               "text": "to meet",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "To go to meet is rendered to meet (rule 57)."
         },
         {
           "sourceTokens": [
@@ -3139,7 +3087,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and escort",
+              "text": "escort",
               "occurrence": 0
             },
             {
@@ -3164,12 +3112,6 @@
       "unmappedSource": [
         {
           "tokens": [
-            8
-          ],
-          "reason": "The separate motion verb is implicit before the appointment to meet."
-        },
-        {
-          "tokens": [
             12
           ],
           "reason": "Direct-object marker."
@@ -3186,6 +3128,11 @@
           "text": "the men of",
           "occurrence": 0,
           "reason": "BSB supplies the group identified by Judah."
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "BSB supplies the conjunction; לְהַעֲבִיר has no ו."
         }
       ]
     },
@@ -3439,7 +3386,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "They rushed down",
+              "text": "They rushed down to",
               "occurrence": 0
             }
           ]
@@ -3450,7 +3397,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the Jordan",
+              "text": "the Jordan",
               "occurrence": 0
             }
           ]
@@ -3562,7 +3509,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and crossed",
+              "text": "and crossed at",
               "occurrence": 0
             }
           ]
@@ -3573,7 +3520,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at the ford",
+              "text": "the ford",
               "occurrence": 0
             }
           ]
@@ -3937,6 +3884,10 @@
               "occurrence": 0
             },
             {
+              "text": "May",
+              "occurrence": 0
+            },
+            {
               "text": "not",
               "occurrence": 2
             }
@@ -3947,10 +3898,6 @@
             20
           ],
           "targetPhrases": [
-            {
-              "text": "May",
-              "occurrence": 0
-            },
             {
               "text": "take",
               "occurrence": 0
@@ -4415,7 +4362,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "have I to do",
+              "text": "have I",
               "occurrence": 0
             }
           ]
@@ -4666,6 +4613,11 @@
           "text": "am",
           "occurrence": 0,
           "reason": "BSB supplies the copula in “I am king.”"
+        },
+        {
+          "text": "to do",
+          "occurrence": 0,
+          "reason": "BSB completes the idiom what to me and to you, as in 16:10."
         }
       ]
     },
@@ -6316,7 +6268,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and send him on his way",
+              "text": "send him on his way",
               "occurrence": 0
             }
           ]
@@ -6342,7 +6294,13 @@
           "reason": "BSB does not repeat the named river as the object of the departure phrase."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB supplies the conjunction; לְשַׁלְּחוֹ has no ו."
+        }
+      ]
     },
     "19:32": {
       "sourceText": "וּבַרְזִלַּי֙ זָקֵ֣ן מְאֹ֔ד בֶּן־שְׁמֹנִ֖ים שָׁנָ֑ה וְהֽוּא־כִלְכַּ֤ל אֶת־הַמֶּ֙לֶךְ֙ בְּשִׁיבָת֣וֹ בְמַחֲנַ֔יִם כִּֽי־אִ֛ישׁ גָּד֥וֹל ה֖וּא מְאֹֽד׃",
@@ -6755,6 +6713,7 @@
         },
         {
           "sourceTokens": [
+            5,
             6
           ],
           "targetPhrases": [
@@ -6805,12 +6764,6 @@
             3
           ],
           "reason": "BSB leaves the addressee of replied implicit."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "BSB expresses the age construction with years rather than repeating a day unit."
         }
       ],
       "unmappedTarget": [
@@ -7289,6 +7242,10 @@
             {
               "text": "repay me",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 1
             }
           ]
         },
@@ -7308,10 +7265,6 @@
             10
           ],
           "targetPhrases": [
-            {
-              "text": "with",
-              "occurrence": 1
-            },
             {
               "text": "a reward",
               "occurrence": 0
@@ -8649,6 +8602,8 @@
         },
         {
           "sourceTokens": [
+            15,
+            16,
             17
           ],
           "targetPhrases": [
@@ -8656,7 +8611,8 @@
               "text": "this",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "About this matter is rendered as the subject this."
         },
         {
           "sourceTokens": [
@@ -8677,13 +8633,6 @@
             12
           ],
           "reason": "BSB omits the first demonstrative after why."
-        },
-        {
-          "tokens": [
-            15,
-            16
-          ],
-          "reason": "The reference to the matter is implicit in the second demonstrative."
         }
       ],
       "unmappedTarget": [

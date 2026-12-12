@@ -94,8 +94,13 @@
             {
               "text": "If",
               "occurrence": 0
+            },
+            {
+              "text": "if",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The second “if” restates the opening condition (rule 32)."
         },
         {
           "sourceTokens": [
@@ -246,7 +251,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "if he extorts",
+              "text": "he extorts",
               "occurrence": 0
             }
           ]
@@ -762,14 +767,16 @@
         },
         {
           "sourceTokens": [
-            10
+            10,
+            11
           ],
           "targetPhrases": [
             {
               "text": "add",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent word is absorbed by the English verb (rule 57)."
         },
         {
           "sourceTokens": [
@@ -824,12 +831,6 @@
             7
           ],
           "reason": "The object of restitution is supplied by the preceding list of property."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "The amount to which the fifth is added is implicit in “a fifth of the value”."
         }
       ],
       "unmappedTarget": [
@@ -1050,10 +1051,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he will be forgiven",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "will be forgiven",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB makes the dative beneficiary the subject of the passive."
         },
         {
           "sourceTokens": [
@@ -1091,34 +1108,24 @@
         },
         {
           "sourceTokens": [
-            12
+            12,
+            13
           ],
           "targetPhrases": [
             {
               "text": "to incur guilt",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent word is absorbed by the English verb (rule 57)."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            6
-          ],
-          "reason": "The beneficiary of the Hebrew passive is expressed as its English subject “he”."
-        },
-        {
-          "tokens": [
             10
           ],
           "reason": "The relative is implicit in “anything he may have done”."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "“In it” is implicit in the specification of the act."
         }
       ],
       "unmappedTarget": []
@@ -1420,6 +1427,18 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "is",
+              "occurrence": 1
+            }
+          ],
+          "note": "The pronoun of the verbless clause is rendered by the copula (rule 35)."
         }
       ],
       "unmappedSource": [
@@ -1428,12 +1447,6 @@
             1
           ],
           "reason": "The object marker has no English counterpart."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "The resumptive pronoun is implicit after the identification of the offering."
         }
       ],
       "unmappedTarget": [
@@ -1443,9 +1456,9 @@
           "reason": "Supplied copula introducing the law."
         },
         {
-          "text": "is to remain",
+          "text": "to remain",
           "occurrence": 0,
-          "reason": "Supplied verb and auxiliary in the statement of where the offering stays."
+          "reason": "Supplied verb in the statement of where the offering stays."
         }
       ]
     },
@@ -2380,6 +2393,10 @@
             {
               "text": "and burn",
               "occurrence": 0
+            },
+            {
+              "text": "on",
+              "occurrence": 0
             }
           ]
         },
@@ -2389,7 +2406,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "on the altar",
+              "text": "the altar",
               "occurrence": 0
             }
           ]
@@ -2575,12 +2592,22 @@
         },
         {
           "sourceTokens": [
-            10,
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "of the Tent",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             11
           ],
           "targetPhrases": [
             {
-              "text": "of the Tent of Meeting",
+              "text": "of Meeting",
               "occurrence": 0
             }
           ]
@@ -3570,7 +3597,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "completely",
+              "text": "burned completely",
               "occurrence": 0
             }
           ]
@@ -3581,7 +3608,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "shall be burned",
+              "text": "shall be",
               "occurrence": 0
             }
           ]
@@ -3685,14 +3712,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
               "text": "Tell",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent word is absorbed by the English verb (rule 57)."
         },
         {
           "sourceTokens": [
@@ -3883,14 +3912,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The direction is implicit in the transitive verb “tell”."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "is",
@@ -4002,12 +4024,22 @@
         },
         {
           "sourceTokens": [
-            8,
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "of the Tent",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             9
           ],
           "targetPhrases": [
             {
-              "text": "of the Tent of Meeting",
+              "text": "of Meeting",
               "occurrence": 0
             }
           ]
@@ -4520,12 +4552,22 @@
         },
         {
           "sourceTokens": [
-            6,
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "the Tent",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             7
           ],
           "targetPhrases": [
             {
-              "text": "the Tent of Meeting",
+              "text": "of Meeting",
               "occurrence": 0
             }
           ]

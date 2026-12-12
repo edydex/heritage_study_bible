@@ -175,7 +175,8 @@
               "text": "the city",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix her (rule 36)."
         },
         {
           "sourceTokens": [
@@ -186,8 +187,13 @@
             {
               "text": "anyone",
               "occurrence": 0
+            },
+            {
+              "text": "anyone",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states anyone again before the second participle (rule 32)."
         },
         {
           "sourceTokens": [
@@ -213,13 +219,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "anyone",
-          "occurrence": 1,
-          "reason": "English repeats the indefinite subject"
-        }
-      ]
+      "unmappedTarget": []
     },
     "5:2": {
       "sourceText": "וְאִ֥ם חַי־יְהֹוָ֖ה יֹאמֵ֑רוּ לָכֵ֥ן לַשֶּׁ֖קֶר יִשָּׁבֵֽעוּ׃",
@@ -316,7 +316,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "do not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -349,7 +349,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but they refused",
+              "text": "they refused",
               "occurrence": 0
             }
           ]
@@ -393,8 +393,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "and refused",
-              "occurrence": 0
+              "text": "refused",
+              "occurrence": 1
             }
           ]
         },
@@ -415,7 +415,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -513,9 +513,19 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "O",
+          "text": "but",
+          "occurrence": 1,
+          "reason": "There is no conjunction before מֵאֲנוּ."
+        },
+        {
+          "text": "and",
           "occurrence": 0,
-          "reason": "English vocative marker"
+          "reason": "There is no conjunction before the second מֵאֲנוּ."
+        },
+        {
+          "text": "do",
+          "occurrence": 0,
+          "reason": "do-support of the supplied verb look (rule 37)."
         },
         {
           "text": "look",
@@ -1068,10 +1078,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and their unfaithful deeds",
+              "text": "their unfaithful deeds",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written משבותיהם; read מְשׁוּבוֹתֵיהֶם; both mean their apostasies."
         },
         {
           "sourceTokens": [
@@ -1124,7 +1135,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "many",
+              "text": "are many",
               "occurrence": 0
             }
           ]
@@ -1135,7 +1146,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "numerous",
+              "text": "are numerous",
               "occurrence": 0
             }
           ]
@@ -1145,18 +1156,13 @@
       "unmappedTarget": [
         {
           "text": "and",
+          "occurrence": 1,
+          "reason": "There is no conjunction before עָצְמוּ."
+        },
+        {
+          "text": "and",
           "occurrence": 0,
           "reason": "English coordination"
-        },
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "supplied copula of the count"
-        },
-        {
-          "text": "are",
-          "occurrence": 1,
-          "reason": "supplied copula of the count"
         }
       ]
     },
@@ -1251,7 +1257,8 @@
               "text": "should I forgive",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אסלוח; read אֶסְלַח; both mean I forgive."
         },
         {
           "sourceTokens": [
@@ -1311,7 +1318,7 @@
               "occurrence": 1
             },
             {
-              "text": "at the houses",
+              "text": "the houses",
               "occurrence": 0
             }
           ]
@@ -1322,7 +1329,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "assembled",
+              "text": "assembled at",
               "occurrence": 0
             }
           ]
@@ -1649,7 +1656,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and ravage them",
+              "text": "and ravage",
               "occurrence": 0
             }
           ]
@@ -1660,7 +1667,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but do not",
+              "text": "do not",
               "occurrence": 0
             }
           ]
@@ -1716,7 +1723,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "finish them off",
+              "text": "but",
+              "occurrence": 0
+            },
+            {
+              "text": "finish",
+              "occurrence": 0
+            },
+            {
+              "text": "off",
               "occurrence": 0
             }
           ]
@@ -1749,7 +1764,18 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "supplied object (rule 27)."
+        },
+        {
+          "text": "them",
+          "occurrence": 1,
+          "reason": "supplied object (rule 27)."
+        }
+      ]
     },
     "5:11": {
       "sourceText": "כִּי֩ בָג֨וֹד בָּגְד֜וּ בִּ֗י בֵּ֧ית יִשְׂרָאֵ֛ל וּבֵ֥ית יְהוּדָ֖ה נְאֻם־יְהוָֽה׃",
@@ -2547,7 +2573,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
           ]
@@ -2641,11 +2667,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
         {
           "text": "is",
           "occurrence": 0,
@@ -3523,7 +3544,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "foolish",
+              "text": "O foolish",
               "occurrence": 0
             }
           ]
@@ -3653,13 +3674,7 @@
           "reason": "polite particle implicit in the command"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "5:22": {
       "sourceText": "הַאוֹתִ֨י לֹא־תִירָ֜אוּ נְאֻם־יְהֹוָ֗ה אִ֤ם מִפָּנַי֙ לֹ֣א תָחִ֔ילוּ אֲשֶׁר־שַׂ֤מְתִּי חוֹל֙ גְּב֣וּל לַיָּ֔ם חָק־עוֹלָ֖ם וְלֹ֣א יַעַבְרֶ֑נְהוּ וַיִּֽתְגָּעֲשׁוּ֙ וְלֹ֣א יוּכָ֔לוּ וְהָמ֥וּ גַלָּ֖יו וְלֹ֥א יַעַבְרֻֽנְהוּ׃",
@@ -4246,7 +4261,8 @@
               "text": "autumn",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וירה; read יוֹרֶה, which BSB renders without and."
         }
       ],
       "unmappedSource": [
@@ -4305,6 +4321,10 @@
             {
               "text": "have deprived",
               "occurrence": 0
+            },
+            {
+              "text": "of",
+              "occurrence": 0
             }
           ]
         },
@@ -4314,10 +4334,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "from you",
+              "occurrence": 0
+            },
+            {
               "text": "you",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states from you already in the first clause (rule 32)."
         },
         {
           "sourceTokens": [
@@ -4326,10 +4351,6 @@
           "targetPhrases": [
             {
               "text": "have diverted",
-              "occurrence": 0
-            },
-            {
-              "text": "from you",
               "occurrence": 0
             }
           ]
@@ -4350,10 +4371,6 @@
             5
           ],
           "targetPhrases": [
-            {
-              "text": "of",
-              "occurrence": 0
-            },
             {
               "text": "bounty",
               "occurrence": 0
@@ -4649,7 +4666,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and sleek",
+              "text": "sleek",
               "occurrence": 0
             }
           ]
@@ -4814,7 +4831,13 @@
           "reason": "repetition of cause stated once in English"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "There is no conjunction before עָשְׁתוּ."
+        }
+      ]
     },
     "5:29": {
       "sourceText": "הַֽעַל־אֵ֥לֶּה לֹֽא־אֶפְקֹ֖ד נְאֻם־יְהֹוָ֑ה אִ֚ם בְּג֣וֹי אֲשֶׁר־כָּזֶ֔ה לֹ֥א תִתְנַקֵּ֖ם נַפְשִֽׁי׃",

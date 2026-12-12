@@ -62,6 +62,7 @@
         },
         {
           "sourceTokens": [
+            5,
             6
           ],
           "targetPhrases": [
@@ -69,7 +70,8 @@
               "text": "of Israel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "As in 16:1, 16:9, 16:10 and 17:1, \"Israel\" renders בְּנֵי יִשְׂרָאֵל (rule 19)."
         },
         {
           "sourceTokens": [
@@ -166,12 +168,6 @@
             2
           ],
           "reason": "The object marker has no English counterpart."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "“Sons of Israel” is compressed to “of Israel”."
         },
         {
           "tokens": [
@@ -550,6 +546,7 @@
         },
         {
           "sourceTokens": [
+            5,
             6
           ],
           "targetPhrases": [
@@ -557,7 +554,8 @@
               "text": "of Israel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "As in 16:1, 16:9, 16:10 and 17:1, \"Israel\" renders בְּנֵי יִשְׂרָאֵל (rule 19)."
         },
         {
           "sourceTokens": [
@@ -611,12 +609,6 @@
             2
           ],
           "reason": "The direction is implicit in the transitive verb “told”."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "“Sons of Israel” is compressed to “of Israel”."
         },
         {
           "tokens": [
@@ -1040,12 +1032,15 @@
       "groups": [
         {
           "sourceTokens": [
-            0,
-            1
+            0
           ],
           "targetPhrases": [
             {
-              "text": "and onyx stones",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "stones",
               "occurrence": 0
             }
           ]
@@ -1090,6 +1085,17 @@
           "targetPhrases": [
             {
               "text": "and breastpiece",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "onyx",
               "occurrence": 0
             }
           ]
@@ -1238,7 +1244,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with its tent",
+              "text": "its tent",
               "occurrence": 0
             }
           ]
@@ -1355,7 +1361,13 @@
           "reason": "The object markers have no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "with",
+          "occurrence": 0,
+          "reason": "English joins the tent to the tabernacle with a preposition the asyndetic Hebrew list lacks."
+        }
+      ]
     },
     "35:12": {
       "sourceText": "אֶת־הָאָרֹ֥ן וְאֶת־בַּדָּ֖יו אֶת־הַכַּפֹּ֑רֶת וְאֵ֖ת פָּרֹ֥כֶת הַמָּסָֽךְ׃",
@@ -2037,7 +2049,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with its posts",
+              "text": "its posts",
               "occurrence": 0
             }
           ]
@@ -2118,7 +2130,13 @@
           "reason": "The object markers have no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "with",
+          "occurrence": 0,
+          "reason": "English joins the posts to the curtains with a preposition the asyndetic Hebrew list lacks."
+        }
+      ]
     },
     "35:18": {
       "sourceText": "אֶת־יִתְדֹ֧ת הַמִּשְׁכָּ֛ן וְאֶת־יִתְדֹ֥ת הֶחָצֵ֖ר וְאֶת־מֵיתְרֵיהֶֽם׃",
@@ -2418,6 +2436,7 @@
         },
         {
           "sourceTokens": [
+            3,
             4
           ],
           "targetPhrases": [
@@ -2425,7 +2444,8 @@
               "text": "of Israel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "As in 16:1, 16:9, 16:10 and 17:1, \"Israel\" renders בְּנֵי יִשְׂרָאֵל (rule 19)."
         },
         {
           "sourceTokens": [
@@ -2450,14 +2470,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "“Sons of Israel” is compressed to “of Israel”."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "35:21": {
@@ -2625,12 +2638,11 @@
         },
         {
           "sourceTokens": [
-            16,
-            17
+            16
           ],
           "targetPhrases": [
             {
-              "text": "on the Tent of Meeting",
+              "text": "on the Tent",
               "occurrence": 0
             }
           ]
@@ -2679,6 +2691,17 @@
           "targetPhrases": [
             {
               "text": "the holy",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "of Meeting",
               "occurrence": 0
             }
           ]
@@ -2846,8 +2869,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "all",
-              "occurrence": 1
+              "text": "all kinds",
+              "occurrence": 0
             }
           ]
         },
@@ -2856,6 +2879,10 @@
             13
           ],
           "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            },
             {
               "text": "jewelry",
               "occurrence": 0
@@ -2868,7 +2895,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of gold",
+              "text": "gold",
               "occurrence": 0
             }
           ]
@@ -2967,11 +2994,6 @@
           "text": "and",
           "occurrence": 4,
           "reason": "Supplied connective before the general reference to gold jewelry."
-        },
-        {
-          "text": "kinds",
-          "occurrence": 0,
-          "reason": "Supplied classifier in the expression “all kinds of gold jewelry”."
         },
         {
           "text": "their",
@@ -3658,12 +3680,11 @@
         },
         {
           "sourceTokens": [
-            3,
-            4
+            3
           ],
           "targetPhrases": [
             {
-              "text": "onyx stones",
+              "text": "stones",
               "occurrence": 0
             }
           ]
@@ -3719,6 +3740,17 @@
           "targetPhrases": [
             {
               "text": "and breastpiece",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "onyx",
               "occurrence": 0
             }
           ]

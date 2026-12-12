@@ -125,7 +125,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "on the tenth day",
+              "text": "on the tenth",
               "occurrence": 0
             }
           ]
@@ -143,7 +143,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "day",
+          "occurrence": 0,
+          "reason": "Supplied in the date; the Hebrew has no יוֹם (rule 34)."
+        }
+      ]
     },
     "24:2": {
       "sourceText": "בֶּן־אָדָ֗ם כתוב־לְךָ֙ אֶת־שֵׁ֣ם הַיּ֔וֹם אֶת־עֶ֖צֶם הַיּ֣וֹם הַזֶּ֑ה סָמַ֤ךְ מֶֽלֶךְ־בָּבֶל֙ אֶל־יְר֣וּשָׁלִַ֔ם בְּעֶ֖צֶם הַיּ֥וֹם הַזֶּֽה׃",
@@ -180,7 +186,8 @@
               "text": "write down",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written כתוב; read כְּתָב, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -421,8 +428,12 @@
           ],
           "targetPhrases": [
             {
-              "text": "put it on",
+              "text": "put",
               "occurrence": 0
+            },
+            {
+              "text": "on",
+              "occurrence": 1
             }
           ]
         },
@@ -537,8 +548,13 @@
             {
               "text": "the pot",
               "occurrence": 0
+            },
+            {
+              "text": "it",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB restates the object הַסִּיר with the second שְׁפֹת (rule 32)."
         }
       ],
       "unmappedSource": [],
@@ -1027,7 +1043,8 @@
         },
         {
           "sourceTokens": [
-            14
+            14,
+            15
           ],
           "targetPhrases": [
             {
@@ -1086,12 +1103,6 @@
             11
           ],
           "reason": "The location of the rust is implicit in rusted pot."
-        },
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "The direction from it is implicit in come off."
         }
       ],
       "unmappedTarget": [
@@ -1196,8 +1207,13 @@
             {
               "text": "the blood",
               "occurrence": 0
+            },
+            {
+              "text": "she",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the suffix of דָמָהּ \"her blood\" as \"the blood she shed\"."
         },
         {
           "sourceTokens": [
@@ -1288,9 +1304,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "she shed",
+          "text": "shed",
           "occurrence": 0,
-          "reason": "BSB explicitly supplies the origin of the blood."
+          "reason": "BSB supplies the verb for the suffix of דָמָהּ."
         },
         {
           "text": "still",
@@ -1958,7 +1974,8 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
@@ -1984,12 +2001,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "The destination away from the pot is implicit after removed."
-        },
         {
           "tokens": [
             8
@@ -2585,7 +2596,7 @@
               "occurrence": 0
             },
             {
-              "text": "must not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2596,7 +2607,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you",
+              "text": "you must",
               "occurrence": 0
             },
             {
@@ -2765,7 +2776,8 @@
         },
         {
           "sourceTokens": [
-            13
+            13,
+            14
           ],
           "targetPhrases": [
             {
@@ -2862,12 +2874,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "The target preposition is implicit in transitive English cover."
-        },
         {
           "tokens": [
             18
@@ -3758,11 +3764,13 @@
         },
         {
           "sourceTokens": [
-            13
+            12,
+            13,
+            14
           ],
           "targetPhrases": [
             {
-              "text": "among",
+              "text": "among yourselves",
               "occurrence": 0
             }
           ]
@@ -3800,18 +3808,6 @@
             },
             {
               "text": "mourn",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            12,
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "yourselves",
               "occurrence": 0
             }
           ]
@@ -4277,7 +4273,8 @@
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
@@ -4287,14 +4284,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "The ears of the hearer are implicit after English tell."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "and",

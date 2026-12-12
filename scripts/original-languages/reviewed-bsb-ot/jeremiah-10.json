@@ -95,7 +95,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
           ]
@@ -109,13 +109,7 @@
           "reason": "unrendered direct-object marker"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "10:2": {
       "sourceText": "כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה אֶל־דֶּ֤רֶךְ הַגּוֹיִם֙ אַל־תִּלְמָ֔דוּ וּמֵאֹת֥וֹת הַשָּׁמַ֖יִם אַל־תֵּחָ֑תּוּ כִּֽי־יֵחַ֥תּוּ הַגּוֹיִ֖ם מֵהֵֽמָּה׃",
@@ -499,7 +493,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and fasten it",
+              "text": "fasten it",
               "occurrence": 0
             }
           ]
@@ -562,7 +556,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "There is no conjunction before יְחַזְּקוּם."
+        }
+      ]
     },
     "10:5": {
       "sourceText": "כְּתֹ֨מֶר מִקְשָׁ֥ה הֵ֙מָּה֙ וְלֹ֣א יְדַבֵּ֔רוּ נָשׂ֥וֹא יִנָּשׂ֖וּא כִּ֣י לֹ֣א יִצְעָ֑דוּ אַל־תִּֽירְא֤וּ מֵהֶם֙ כִּי־לֹ֣א יָרֵ֔עוּ וְגַם־הֵיטֵ֖יב אֵ֥ין אוֹתָֽם׃",
@@ -685,6 +685,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "can",
+              "occurrence": 1
+            },
+            {
               "text": "do any good",
               "occurrence": 0
             }
@@ -770,7 +774,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "neither can",
+              "text": "neither",
               "occurrence": 0
             }
           ]
@@ -881,7 +885,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -889,11 +893,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
         {
           "text": "are",
           "occurrence": 0,
@@ -1041,7 +1040,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "King",
+              "text": "O King",
               "occurrence": 0
             }
           ]
@@ -1093,11 +1092,6 @@
           "text": "This is",
           "occurrence": 0,
           "reason": "supplied subject and copula"
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
         }
       ]
     },
@@ -1948,7 +1942,8 @@
               "text": "of the earth",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ארץ; read הָאָרֶץ, the earth, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2101,7 +2096,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and devoid of knowledge",
+              "text": "devoid of knowledge",
               "occurrence": 0
             }
           ]
@@ -2223,6 +2218,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "There is no conjunction before מִדַּעַת."
+        },
         {
           "text": "his",
           "occurrence": 0,
@@ -2544,7 +2544,8 @@
               "text": "you who live",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ישבתי; read יֹשֶׁבֶת; both mean you who live."
         },
         {
           "sourceTokens": [
@@ -2890,7 +2891,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "my sickness",
+              "text": "sickness",
               "occurrence": 0
             }
           ]
@@ -2898,6 +2899,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "my",
+          "occurrence": 2,
+          "reason": "חֳלִי has no suffix (rule 28)."
+        },
         {
           "text": "is",
           "occurrence": 0,
@@ -3484,7 +3490,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -3540,11 +3546,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
         {
           "text": "is",
           "occurrence": 0,
@@ -3644,20 +3645,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "10:25": {
       "sourceText": "שְׁפֹ֣ךְ חֲמָתְךָ֗ עַל־הַגּוֹיִם֙ אֲשֶׁ֣ר לֹֽא־יְדָע֔וּךָ וְעַל֙ מִשְׁפָּח֔וֹת אֲשֶׁ֥ר בְּשִׁמְךָ֖ לֹ֣א קָרָ֑אוּ כִּֽי־אָכְל֣וּ אֶֽת־יַעֲקֹ֗ב וַאֲכָלֻ֙הוּ֙ וַיְכַלֻּ֔הוּ וְאֶת־נָוֵ֖הוּ הֵשַֽׁמּוּ׃",

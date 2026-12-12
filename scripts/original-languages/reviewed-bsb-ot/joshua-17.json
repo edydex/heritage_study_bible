@@ -18,7 +18,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Now this was",
+              "text": "Now",
+              "occurrence": 0
+            },
+            {
+              "text": "was",
               "occurrence": 0
             }
           ]
@@ -245,6 +249,11 @@
       ],
       "unmappedTarget": [
         {
+          "text": "this",
+          "occurrence": 0,
+          "reason": "English supplies the demonstrative; the Hebrew has only the verb."
+        },
+        {
           "text": "namely",
           "occurrence": 0,
           "reason": "Supplied signal introducing the specific allotment."
@@ -325,6 +334,7 @@
         },
         {
           "sourceTokens": [
+            5,
             6
           ],
           "targetPhrases": [
@@ -332,10 +342,12 @@
               "text": "of Abiezer",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "לִבְנֵי (to the sons of) joins the clan name, which the BSB writes without \"sons\" (rule 58)."
         },
         {
           "sourceTokens": [
+            7,
             8
           ],
           "targetPhrases": [
@@ -347,6 +359,7 @@
         },
         {
           "sourceTokens": [
+            9,
             10
           ],
           "targetPhrases": [
@@ -358,6 +371,7 @@
         },
         {
           "sourceTokens": [
+            11,
             12
           ],
           "targetPhrases": [
@@ -369,6 +383,7 @@
         },
         {
           "sourceTokens": [
+            13,
             14
           ],
           "targetPhrases": [
@@ -380,22 +395,12 @@
         },
         {
           "sourceTokens": [
-            15
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            15,
             16
           ],
           "targetPhrases": [
             {
-              "text": "Shemida",
+              "text": "and Shemida",
               "occurrence": 0
             }
           ]
@@ -482,18 +487,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            5,
-            7,
-            9,
-            11,
-            13
-          ],
-          "reason": "The repeated affiliation of each named family is expressed once by “clans”."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "this allotment",
@@ -776,7 +770,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -1068,10 +1063,9 @@
       "unmappedSource": [
         {
           "tokens": [
-            1,
             4
           ],
-          "reason": "The approach before each person is implicit in the verb's direct object."
+          "reason": "The second “before” is absorbed in “approached”, whose objects are listed."
         },
         {
           "tokens": [

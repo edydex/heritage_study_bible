@@ -809,6 +809,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "but",
+              "occurrence": 0
+            },
+            {
               "text": "in seven",
               "occurrence": 0
             }
@@ -820,7 +824,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but flee",
+              "text": "flee",
               "occurrence": 0
             }
           ]
@@ -1888,7 +1892,8 @@
         },
         {
           "sourceTokens": [
-            12
+            12,
+            13
           ],
           "targetPhrases": [
             {
@@ -2066,12 +2071,6 @@
             9
           ],
           "reason": "BSB carries “move” forward in the negative clause."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "BSB uses “hear” with a direct object."
         }
       ],
       "unmappedTarget": []
@@ -2465,7 +2464,8 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
@@ -2502,12 +2502,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "BSB uses “obey” with the speaker and leaves “voice” implicit."
-        },
         {
           "tokens": [
             9
@@ -3056,7 +3050,7 @@
         {
           "text": "in forsaking Him",
           "occurrence": 0,
-          "reason": "Variant place deut-28-20: BSB prints the third-person object."
+          "reason": "Variant place deut-28-20: BSB prints the third-person object found in some Greek manuscripts."
         }
       ]
     },
@@ -3165,7 +3159,8 @@
         },
         {
           "sourceTokens": [
-            12
+            12,
+            13
           ],
           "targetPhrases": [
             {
@@ -3218,12 +3213,6 @@
             3
           ],
           "reason": "The object marker has no English counterpart."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "BSB uses “entering” with a direct object."
         }
       ],
       "unmappedTarget": []
@@ -3711,6 +3700,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "but",
+              "occurrence": 0
+            },
+            {
               "text": "in seven",
               "occurrence": 0
             }
@@ -3722,7 +3715,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but flee",
+              "text": "flee",
               "occurrence": 0
             }
           ]
@@ -4049,24 +4042,34 @@
         },
         {
           "sourceTokens": [
-            8,
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "you cannot",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             10
           ],
           "targetPhrases": [
             {
               "text": "be cured",
               "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "you",
+              "occurrence": 1
             }
           ]
         }
@@ -4228,7 +4231,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in your ways",
+              "text": "your ways",
               "occurrence": 0
             }
           ]
@@ -4298,7 +4301,7 @@
               "occurrence": 0
             },
             {
-              "text": "prosper",
+              "text": "prosper in",
               "occurrence": 0
             }
           ]
@@ -4365,7 +4368,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to a woman",
+              "text": "a woman",
               "occurrence": 0
             }
           ]
@@ -4376,7 +4379,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "You will be pledged in marriage",
+              "text": "You will be pledged in marriage to",
               "occurrence": 0
             }
           ]
@@ -4589,7 +4592,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -4739,14 +4743,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "BSB leaves the separate “from before you” implicit after “taken away.”"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "any",
@@ -5548,15 +5545,15 @@
         },
         {
           "tokens": [
-            7
-          ],
-          "reason": "BSB leaves the beneficiary implicit in “appoint.”"
-        },
-        {
-          "tokens": [
             10
           ],
           "reason": "BSB uses the relative clause without printing a relative marker."
+        },
+        {
+          "tokens": [
+            7
+          ],
+          "reason": "BSB leaves the beneficiary implicit in “appoint.”"
         }
       ],
       "unmappedTarget": []
@@ -5659,24 +5656,25 @@
           ],
           "targetPhrases": [
             {
-              "text": "to",
-              "occurrence": 0
-            },
-            {
               "text": "will drive you",
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             9
           ],
-          "reason": "BSB uses a single destination expression in the relative clause."
+          "targetPhrases": [
+            {
+              "text": "to",
+              "occurrence": 0
+            }
+          ],
+          "note": "שָׁמָּה “thither” with אֲשֶׁר gives “to which”."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "28:38": {
@@ -5837,6 +5835,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "but",
+              "occurrence": 0
+            },
+            {
               "text": "the wine",
               "occurrence": 0
             }
@@ -5902,10 +5904,6 @@
             4
           ],
           "targetPhrases": [
-            {
-              "text": "but",
-              "occurrence": 0
-            },
             {
               "text": "neither",
               "occurrence": 0
@@ -6035,6 +6033,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "but",
+              "occurrence": 0
+            },
+            {
               "text": "oil",
               "occurrence": 0
             }
@@ -6045,10 +6047,6 @@
             6
           ],
           "targetPhrases": [
-            {
-              "text": "but",
-              "occurrence": 0
-            },
             {
               "text": "never",
               "occurrence": 0
@@ -6302,25 +6300,16 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "higher",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            5,
             6
           ],
           "targetPhrases": [
             {
-              "text": "and higher",
+              "text": "higher and higher",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The doubled word is one expression (rule 42)."
         },
         {
           "sourceTokens": [
@@ -6346,25 +6335,16 @@
         },
         {
           "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "lower",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            9,
             10
           ],
           "targetPhrases": [
             {
-              "text": "and lower",
+              "text": "lower and lower",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The doubled word is one expression (rule 42)."
         },
         {
           "sourceTokens": [
@@ -6668,7 +6648,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and keep",
+              "text": "keep",
               "occurrence": 0
             }
           ]
@@ -6719,7 +6699,8 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12
           ],
           "targetPhrases": [
             {
@@ -6736,18 +6717,18 @@
       "unmappedSource": [
         {
           "tokens": [
-            12
-          ],
-          "reason": "BSB uses “obey” with the speaker and leaves “voice” implicit."
-        },
-        {
-          "tokens": [
             18
           ],
           "reason": "BSB leaves the relative marker implicit."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "Supplied coordinator; the infinitive לִשְׁמֹר has no ו."
+        }
+      ]
     },
     "28:46": {
       "sourceText": "וְהָי֣וּ בְךָ֔ לְא֖וֹת וּלְמוֹפֵ֑ת וּֽבְזַרְעֲךָ֖ עַד־עוֹלָֽם׃",
@@ -7371,7 +7352,8 @@
       "groups": [
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
@@ -7397,7 +7379,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "pity",
+              "text": "pity for",
               "occurrence": 0
             }
           ]
@@ -7450,7 +7432,7 @@
               "occurrence": 0
             },
             {
-              "text": "for the young",
+              "text": "the young",
               "occurrence": 0
             }
           ]
@@ -7473,12 +7455,6 @@
             3
           ],
           "reason": "BSB uses a prepositional phrase instead of the relative clause."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "The second face expression is implicit in the recast idiom “respect.”"
         }
       ],
       "unmappedTarget": []
@@ -8235,7 +8211,8 @@
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
@@ -8359,14 +8336,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "BSB renders the evil-eye idiom with “begrudge,” without naming the eye."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "28:55": {
@@ -8567,15 +8537,15 @@
         },
         {
           "tokens": [
-            9
-          ],
-          "reason": "BSB leaves the beneficiary implicit in the recast possessive construction."
-        },
-        {
-          "tokens": [
             10
           ],
           "reason": "BSB expresses the negative total through “nothing.”"
+        },
+        {
+          "tokens": [
+            9
+          ],
+          "reason": "BSB leaves the beneficiary implicit in the recast possessive construction."
         }
       ],
       "unmappedTarget": []
@@ -8667,7 +8637,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and refined",
+              "text": "refined",
               "occurrence": 1
             }
           ]
@@ -8678,14 +8648,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "so gentle",
+              "text": "so gentle and",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            13
+            13,
+            14
           ],
           "targetPhrases": [
             {
@@ -8782,12 +8753,6 @@
             3
           ],
           "reason": "BSB expresses the relative through an extended description."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "BSB renders the evil-eye idiom with “begrudge,” without naming the eye."
         }
       ],
       "unmappedTarget": [
@@ -9424,7 +9389,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -9509,12 +9475,6 @@
             6
           ],
           "reason": "BSB leaves the relative marker implicit."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "BSB recasts the object of dread without a separate pronominal phrase."
         }
       ],
       "unmappedTarget": []
@@ -10055,7 +10015,8 @@
         },
         {
           "sourceTokens": [
-            22
+            22,
+            23
           ],
           "targetPhrases": [
             {
@@ -10127,12 +10088,6 @@
             20
           ],
           "reason": "BSB leaves the relative marker implicit after “land.”"
-        },
-        {
-          "tokens": [
-            23
-          ],
-          "reason": "BSB uses “entering” with a direct object."
         }
       ],
       "unmappedTarget": []
@@ -10608,7 +10563,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "before you",
+              "text": "before",
               "occurrence": 0
             }
           ]
@@ -10715,16 +10670,20 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             3
           ],
-          "reason": "BSB leaves the affected person implicit in the first clause before “before you.”"
+          "targetPhrases": [
+            {
+              "text": "you",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "28:67": {

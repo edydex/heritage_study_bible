@@ -59,17 +59,6 @@
         },
         {
           "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "and he reigned",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             10
           ],
           "targetPhrases": [
@@ -108,7 +97,22 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
               "text": "fifty-five",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "he reigned",
               "occurrence": 0
             }
           ]
@@ -875,13 +879,23 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "in the Valley",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6,
             7
           ],
           "targetPhrases": [
             {
-              "text": "in the Valley of Hinnom",
+              "text": "of Hinnom",
               "occurrence": 0
             }
           ]
@@ -1214,7 +1228,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will never",
+              "text": "never",
               "occurrence": 0
             }
           ]
@@ -1224,6 +1238,10 @@
             1
           ],
           "targetPhrases": [
+            {
+              "text": "I will",
+              "occurrence": 0
+            },
             {
               "text": "again",
               "occurrence": 0
@@ -1734,7 +1752,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "but they did not",
+              "text": "but",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1744,6 +1766,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "they did",
+              "occurrence": 0
+            },
             {
               "text": "listen",
               "occurrence": 0
@@ -1867,7 +1893,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "put a hook in his nose",
+              "text": "a hook",
               "occurrence": 0
             }
           ]
@@ -1932,7 +1958,18 @@
           "reason": "English expresses the commander's relation to the king through the prepositional phrase."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "put",
+          "occurrence": 0,
+          "reason": "Supplied verb (rule 34)."
+        },
+        {
+          "text": "in his nose",
+          "occurrence": 0,
+          "reason": "Supplied location; בַּחֹחִים is \"with hooks\" (rule 34)."
+        }
+      ]
     },
     "33:12": {
       "sourceText": "וּכְהָצֵ֣ר ל֔וֹ חִלָּ֕ה אֶת־פְּנֵ֖י יְהוָ֣ה אֱלֹהָ֑יו וַיִּכָּנַ֣ע מְאֹ֔ד מִלִּפְנֵ֖י אֱלֹהֵ֥י אֲבֹתָֽיו׃",
@@ -2124,7 +2161,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "so He brought him back",
+              "text": "so He brought him back to",
               "occurrence": 0
             }
           ]
@@ -2135,7 +2172,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Jerusalem",
+              "text": "Jerusalem",
               "occurrence": 0
             }
           ]
@@ -2146,7 +2183,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and to his kingdom",
+              "text": "to his kingdom",
               "occurrence": 0
             }
           ]
@@ -2236,6 +2273,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "Supplied connective; לְמַלְכוּתוֹ has no ו."
+        },
         {
           "text": "the LORD",
           "occurrence": 0,
@@ -2374,6 +2416,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 3
+            },
+            {
               "text": "Gate",
               "occurrence": 0
             }
@@ -2385,18 +2431,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the Fish",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "and he brought it around",
+              "text": "the Fish",
               "occurrence": 0
             }
           ]
@@ -2407,11 +2442,19 @@
           ],
           "targetPhrases": [
             {
-              "text": "the",
-              "occurrence": 5
-            },
+              "text": "the hill of Ophel",
+              "occurrence": 0
+            }
+          ],
+          "note": "The BSB's English name \"the hill of Ophel\" renders הָעֹפֶל (rule 39)."
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
             {
-              "text": "Ophel",
+              "text": "and he brought it around",
               "occurrence": 0
             }
           ]
@@ -2522,11 +2565,6 @@
           "text": "Manasseh",
           "occurrence": 0,
           "reason": "English explicitly identifies the implied subject from context."
-        },
-        {
-          "text": "hill of",
-          "occurrence": 0,
-          "reason": "English provides the kind of place associated with Ophel."
         }
       ]
     },
@@ -2687,7 +2725,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he dumped them",
+              "text": "and he dumped",
               "occurrence": 0
             }
           ]
@@ -2735,7 +2773,13 @@
           "reason": "English describes the location as the temple mount and leaves the temple’s owner implicit."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "Supplied object (rule 27)."
+        }
+      ]
     },
     "33:16": {
       "sourceText": "ויכן אֶת־מִזְבַּ֣ח יְהוָ֔ה וַיִּזְבַּ֣ח עָלָ֔יו זִבְחֵ֥י שְׁלָמִ֖ים וְתוֹדָ֑ה וַיֹּ֙אמֶר֙ לִֽיהוּדָ֔ה לַעֲב֕וֹד אֶת־יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃",
@@ -2750,7 +2794,8 @@
               "text": "Then he restored",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ויכן \"and he set up\", which BSB renders \"restored\"; read וַיִּבֶן \"and he built\" (rule 38)."
         },
         {
           "sourceTokens": [
@@ -3167,7 +3212,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "they are indeed",
+              "text": "they",
+              "occurrence": 0
+            },
+            {
+              "text": "indeed",
               "occurrence": 0
             }
           ]
@@ -3219,6 +3268,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "are",
+          "occurrence": 0,
+          "reason": "Supplied copula; no participle follows הִנָּם (rule 30)."
+        },
         {
           "text": "written",
           "occurrence": 0,
@@ -3379,7 +3433,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "they are indeed",
+              "text": "they",
+              "occurrence": 0
+            },
+            {
+              "text": "indeed",
               "occurrence": 0
             }
           ]
@@ -3389,6 +3447,10 @@
             17
           ],
           "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            },
             {
               "text": "written",
               "occurrence": 0
@@ -3519,7 +3581,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and was buried",
+              "text": "and was buried at",
               "occurrence": 0
             }
           ]
@@ -3530,7 +3592,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at his palace",
+              "text": "his palace",
               "occurrence": 0
             }
           ]
@@ -3619,8 +3681,23 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
               "text": "two",
               "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "he reigned",
+              "occurrence": 0
             }
           ]
         },
@@ -3632,17 +3709,6 @@
             {
               "text": "years",
               "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "and he reigned",
-              "occurrence": 0
             }
           ]
         },
@@ -3865,18 +3931,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and sacrificed",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            15
-          ],
-          "targetPhrases": [
-            {
-              "text": "Amon",
+              "text": "sacrificed",
               "occurrence": 0
             }
           ]
@@ -3888,6 +3943,22 @@
           "targetPhrases": [
             {
               "text": "served",
+              "occurrence": 0
+            },
+            {
+              "text": "and",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"and\" renders the ו of וַיַּעַבְדֵם (rule 15)."
+        },
+        {
+          "sourceTokens": [
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "Amon",
               "occurrence": 0
             }
           ]
@@ -3906,7 +3977,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "but he did not",
+              "text": "but",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3917,7 +3992,22 @@
           ],
           "targetPhrases": [
             {
+              "text": "he did",
+              "occurrence": 0
+            },
+            {
               "text": "humble himself",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "guilt",
               "occurrence": 0
             }
           ]
@@ -3990,17 +4080,6 @@
         },
         {
           "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "his guilt",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -4034,7 +4113,13 @@
           "reason": "English expresses the subject with the following name and leaves the resumptive pronoun implicit."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 1,
+          "reason": "Supplied possessive; אַשְׁמָה has no suffix (rule 28)."
+        }
+      ]
     },
     "33:24": {
       "sourceText": "וַיִּקְשְׁר֤וּ עָלָיו֙ עֲבָדָ֔יו וַיְמִיתֻ֖הוּ בְּבֵיתֽוֹ׃",

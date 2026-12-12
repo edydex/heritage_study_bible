@@ -1294,18 +1294,6 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "day",
-              "occurrence": 0
-            }
-          ],
-          "note": "The English supplies the day unit in the calendrical phrase."
         }
       ],
       "unmappedSource": [
@@ -1314,6 +1302,12 @@
             2
           ],
           "reason": "BSB renders the horn blast with the verb and horn noun."
+        },
+        {
+          "tokens": [
+            6
+          ],
+          "reason": "BSB states the month once, with the first “month” (rule 42)."
         }
       ],
       "unmappedTarget": [
@@ -1321,6 +1315,11 @@
           "text": "far and wide",
           "occurrence": 0,
           "reason": "BSB makes explicit the range implied by causing the blast to pass through."
+        },
+        {
+          "text": "day",
+          "occurrence": 0,
+          "reason": "The date has no יוֹם (rule 34)."
         }
       ]
     },
@@ -1521,6 +1520,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "when",
+              "occurrence": 0
+            },
+            {
               "text": "is to return",
               "occurrence": 0
             }
@@ -1558,13 +1561,7 @@
           "reason": "BSB applies its first “return” to both destinations."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "when",
-          "occurrence": 0,
-          "reason": "BSB introduces the following instruction with a dependent clause."
-        }
-      ]
+      "unmappedTarget": []
     },
     "25:11": {
       "sourceText": "יוֹבֵ֣ל הִ֗וא שְׁנַ֛ת הַחֲמִשִּׁ֥ים שָׁנָ֖ה תִּהְיֶ֣ה לָכֶ֑ם לֹ֣א תִזְרָ֔עוּ וְלֹ֤א תִקְצְרוּ֙ אֶת־סְפִיחֶ֔יהָ וְלֹ֥א תִבְצְר֖וּ אֶת־נְזִרֶֽיהָ׃",
@@ -2215,7 +2212,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of harvest",
+              "text": "harvest",
               "occurrence": 0
             }
           ]
@@ -2262,6 +2259,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 1
+            },
             {
               "text": "years",
               "occurrence": 1
@@ -2403,6 +2404,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "or",
+              "occurrence": 0
+            },
+            {
               "text": "in proportion to",
               "occurrence": 1
             }
@@ -2436,7 +2441,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "or decrease",
+              "text": "decrease",
               "occurrence": 0
             }
           ]
@@ -4115,16 +4120,31 @@
         },
         {
           "sourceTokens": [
-            1,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             2,
             3
           ],
           "targetPhrases": [
             {
-              "text": "he cannot obtain",
+              "text": "he",
+              "occurrence": 0
+            },
+            {
+              "text": "obtain",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Hebrew \"his hand finds\" is rendered \"he obtains\"."
         }
       ],
       "unmappedSource": [
@@ -4170,17 +4190,6 @@
           "targetPhrases": [
             {
               "text": "sells",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "a house",
               "occurrence": 0
             }
           ]
@@ -4286,23 +4295,12 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "in",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "a",
-              "occurrence": 2
+              "text": "in a",
+              "occurrence": 0
             },
             {
               "text": "city",
@@ -4320,6 +4318,19 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "a house",
+              "occurrence": 0
+            }
+          ],
+          "note": "בֵּית־מוֹשַׁב “house of dwelling” is rendered by “house”."
         }
       ],
       "unmappedSource": [],
@@ -4488,7 +4499,7 @@
               "occurrence": 0
             }
           ],
-          "note": "The linked phrase uses qere לוֹ, written לא."
+          "note": "Written לא; read לוֹ, which BSB renders with חֹמָה as “walled”."
         },
         {
           "sourceTokens": [
@@ -4507,7 +4518,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "to its buyer",
+              "text": "to",
+              "occurrence": 0
+            },
+            {
+              "text": "buyer",
               "occurrence": 0
             }
           ]
@@ -4537,6 +4552,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "its",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -4552,12 +4578,6 @@
             12
           ],
           "reason": "BSB recasts the two relative clauses as a locative and an adjective."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "BSB names the buyer instead of repeating what the buyer bought."
         }
       ],
       "unmappedTarget": []
@@ -4616,7 +4636,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "around them",
+              "text": "around",
               "occurrence": 0
             }
           ]
@@ -4712,15 +4732,20 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "them",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "BSB recasts possession as “with no walls.”"
-        },
         {
           "tokens": [
             9
@@ -5040,23 +5065,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             14
           ],
-          "reason": "BSB uses the named houses as subject and leaves the independent pronoun implicit."
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            }
+          ],
+          "note": "The pronoun הִוא of the verbless clause is rendered by the copula (rule 35)."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "BSB supplies the copula in the possession clause."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "25:34": {
       "sourceText": "וּֽשְׂדֵ֛ה מִגְרַ֥שׁ עָרֵיהֶ֖ם לֹ֣א יִמָּכֵ֑ר כִּֽי־אֲחֻזַּ֥ת עוֹלָ֛ם ה֖וּא לָהֶֽם׃",
@@ -5149,7 +5173,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "may not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -5159,6 +5183,10 @@
             4
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 0
+            },
             {
               "text": "be sold",
               "occurrence": 0
@@ -5871,7 +5899,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "then you must",
+              "text": "you must",
               "occurrence": 0
             },
             {
@@ -5897,7 +5925,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "then",
+          "occurrence": 0,
+          "reason": "The clause has no ו (rule 15)."
+        }
+      ]
     },
     "25:40": {
       "sourceText": "כְּשָׂכִ֥יר כְּתוֹשָׁ֖ב יִהְיֶ֣ה עִמָּ֑ךְ עַד־שְׁנַ֥ת הַיֹּבֵ֖ל יַעֲבֹ֥ד עִמָּֽךְ׃",
@@ -6171,7 +6205,8 @@
               "text": "the Israelites",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the Israelites for the pronoun הֵם (rule 44)."
         },
         {
           "sourceTokens": [
@@ -6837,10 +6872,6 @@
             {
               "text": "no",
               "occurrence": 0
-            },
-            {
-              "text": "may",
-              "occurrence": 1
             }
           ]
         },
@@ -6849,6 +6880,10 @@
             15
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 1
+            },
             {
               "text": "rule",
               "occurrence": 0
@@ -7704,8 +7739,12 @@
           ],
           "targetPhrases": [
             {
-              "text": "his remaining years",
-              "occurrence": 0
+              "text": "his",
+              "occurrence": 1
+            },
+            {
+              "text": "years",
+              "occurrence": 1
             }
           ]
         },
@@ -7715,7 +7754,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and pay",
+              "text": "pay",
               "occurrence": 0
             }
           ]
@@ -7746,7 +7785,18 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "יָשִׁיב has no ו (rule 14)."
+        },
+        {
+          "text": "remaining",
+          "occurrence": 0,
+          "reason": "BSB specifies which years count, as in 25:15."
+        }
+      ]
     },
     "25:53": {
       "sourceText": "כִּשְׂכִ֥יר שָׁנָ֛ה בְּשָׁנָ֖ה יִהְיֶ֣ה עִמּ֑וֹ לֹֽא־יִרְדֶּ֥נּֽוּ בְּפֶ֖רֶךְ לְעֵינֶֽיךָ׃",

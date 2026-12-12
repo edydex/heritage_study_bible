@@ -18,10 +18,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "year",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB turns “in that year” into “of that same year”, so “of” renders the ב."
         },
         {
           "sourceTokens": [
@@ -29,7 +34,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of that same",
+              "text": "that same",
               "occurrence": 0
             }
           ]
@@ -62,6 +67,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 2
+            },
+            {
               "text": "Zedekiah",
               "occurrence": 0
             }
@@ -73,7 +82,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of King",
+              "text": "King",
               "occurrence": 0
             }
           ]
@@ -98,7 +107,8 @@
               "text": "year",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written בשנת; read בַּשָּׁנָה; BSB's “year” fits both."
         },
         {
           "sourceTokens": [
@@ -616,6 +626,7 @@
         },
         {
           "sourceTokens": [
+            19,
             20
           ],
           "targetPhrases": [
@@ -623,7 +634,8 @@
               "text": "here",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders “this place” as “here”."
         },
         {
           "sourceTokens": [
@@ -638,14 +650,16 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
               "text": "two years",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "שְׁנָתַיִם יָמִים is literally “two years of days”."
         },
         {
           "sourceTokens": [
@@ -677,21 +691,9 @@
       "unmappedSource": [
         {
           "tokens": [
-            2
-          ],
-          "reason": "The Hebrew idiom counts two full years with the additional noun days. The English expression says two years."
-        },
-        {
-          "tokens": [
             8
           ],
           "reason": "Hebrew marks the vessels as the direct object. English places them after the verb and the destination phrase."
-        },
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "BSB contracts “this place” to “here,” which is assigned to the demonstrative."
         }
       ],
       "unmappedTarget": []
@@ -948,7 +950,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "who went to",
+              "text": "who went",
               "occurrence": 0
             }
           ]
@@ -959,7 +961,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Babylon",
+              "text": "to Babylon",
               "occurrence": 0
             }
           ]
@@ -1324,7 +1326,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and may He restore",
+              "text": "may He restore",
               "occurrence": 0
             },
             {
@@ -1339,7 +1341,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "of His house",
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "house",
               "occurrence": 0
             }
           ]
@@ -1365,6 +1371,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "His",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders “the house of the LORD” as “His house”."
         }
       ],
       "unmappedSource": [
@@ -1385,15 +1403,15 @@
             11
           ],
           "reason": "BSB uses a contact relative, “the words you have prophesied.”"
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "BSB uses a possessive for the previously expressed name of the LORD."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB joins the infinitive to the wish with “and”; no ו stands here."
+        }
+      ]
     },
     "28:7": {
       "sourceText": "אַךְ־שְׁמַֽע־נָא֙ הַדָּבָ֣ר הַזֶּ֔ה אֲשֶׁ֥ר אָנֹכִ֖י דֹּבֵ֣ר בְּאָזְנֶ֑יךָ וּבְאָזְנֵ֖י כָּל־הָעָֽם׃",
@@ -2258,14 +2276,16 @@
         },
         {
           "sourceTokens": [
-            17
+            17,
+            18
           ],
           "targetPhrases": [
             {
               "text": "two years",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "שְׁנָתַיִם יָמִים is literally “two years of days”."
         },
         {
           "sourceTokens": [
@@ -2306,12 +2326,6 @@
             11
           ],
           "reason": "Hebrew marks the yoke as a definite object. English places it after break."
-        },
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "BSB expresses the full two-year interval without the otherwise redundant noun days."
         }
       ],
       "unmappedTarget": []
@@ -2455,6 +2469,19 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13,
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "his",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders “Jeremiah the prophet” as “his”."
         }
       ],
       "unmappedSource": [
@@ -2463,18 +2490,6 @@
             9
           ],
           "reason": "Hebrew marks the yoke as a definite direct object. English places it after broken."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "English uses a possessive for Jeremiah at the first mention of the neck and names him in the main clause."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "Jeremiah's second title is implicit where BSB uses the possessive."
         },
         {
           "tokens": [
@@ -2488,11 +2503,6 @@
           "text": "shortly",
           "occurrence": 0,
           "reason": "English specifies a short interval. The Hebrew preposition gives the order of events."
-        },
-        {
-          "text": "his",
-          "occurrence": 0,
-          "reason": "English specifies Jeremiah as possessor with this pronoun, summarizing the expressed name and title after neck."
         }
       ]
     },
@@ -2513,7 +2523,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -2649,12 +2660,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "The Hebrew addressee is introduced with a preposition, where English tell takes the person's name directly."
-        },
         {
           "tokens": [
             4
@@ -2845,7 +2850,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "to make them serve",
+              "text": "to",
+              "occurrence": 0
+            },
+            {
+              "text": "serve",
               "occurrence": 0
             }
           ]
@@ -2974,6 +2983,11 @@
       ],
       "unmappedTarget": [
         {
+          "text": "make them",
+          "occurrence": 0,
+          "reason": "BSB supplies the causative and its object; לַעֲבֹד is only “to serve”."
+        },
+        {
           "text": "control of",
           "occurrence": 0,
           "reason": "The BSB explicitly describes the authority conveyed by the grant. The Hebrew gives the animals as the object of the verb."
@@ -3056,7 +3070,8 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
@@ -3185,12 +3200,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "The Hebrew urging particle reinforces the command to listen. BSB uses a direct command and exclamation."
-        },
         {
           "tokens": [
             14
@@ -3427,10 +3436,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "year",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB turns “in that year” into “of that very year”, so “of” renders the ב."
         },
         {
           "sourceTokens": [
@@ -3438,7 +3452,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of that very",
+              "text": "that very",
               "occurrence": 0
             }
           ]

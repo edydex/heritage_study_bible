@@ -721,10 +721,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the princes",
+              "text": "some of the princes",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The partitive מִן is \"some of\"."
         },
         {
           "sourceTokens": [
@@ -746,13 +747,7 @@
           "reason": "object marker without a separate English word"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "some",
-          "occurrence": 0,
-          "reason": "BSB supplies the partitive subject"
-        }
-      ]
+      "unmappedTarget": []
     },
     "21:5": {
       "sourceText": "בֶּן־שְׁלֹשִׁ֥ים וּשְׁתַּ֛יִם שָׁנָ֖ה יְהוֹרָ֣ם בְּמָלְכ֑וֹ וּשְׁמוֹנֶ֣ה שָׁנִ֔ים מָלַ֖ךְ בִּירוּשָׁלִָֽם׃",
@@ -1217,8 +1212,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            1
+            0
           ],
           "targetPhrases": [
             {
@@ -1226,7 +1220,18 @@
               "occurrence": 0
             },
             {
-              "text": "was unwilling",
+              "text": "unwilling",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "was",
               "occurrence": 0
             }
           ]
@@ -2133,6 +2138,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "David",
               "occurrence": 0
             }
@@ -2144,18 +2153,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of your father",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "in the ways",
+              "text": "your father",
               "occurrence": 0
             }
           ]
@@ -2165,6 +2163,10 @@
             17
           ],
           "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 1
+            },
             {
               "text": "Jehoshaphat",
               "occurrence": 0
@@ -2177,8 +2179,19 @@
           ],
           "targetPhrases": [
             {
-              "text": "of your father",
+              "text": "your father",
               "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "in the ways",
+              "occurrence": 0
             }
           ]
         },
@@ -3443,7 +3456,7 @@
               "occurrence": 0
             },
             {
-              "text": "did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3453,6 +3466,10 @@
             16
           ],
           "targetPhrases": [
+            {
+              "text": "did",
+              "occurrence": 0
+            },
             {
               "text": "make",
               "occurrence": 0

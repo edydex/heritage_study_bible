@@ -583,7 +583,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and the wife",
+              "text": "the wife",
               "occurrence": 0
             }
           ]
@@ -620,6 +620,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "No ו stands before אֵשֶׁת (rule 14)."
+        },
         {
           "text": "is",
           "occurrence": 0,
@@ -758,6 +763,7 @@
         },
         {
           "sourceTokens": [
+            12,
             13
           ],
           "targetPhrases": [
@@ -783,14 +789,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "The direction is implicit in returned home."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "just",
@@ -1328,7 +1327,8 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12
           ],
           "targetPhrases": [
             {
@@ -1336,18 +1336,7 @@
               "occurrence": 1
             },
             {
-              "text": "followed",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "him",
+              "text": "followed him",
               "occurrence": 0
             }
           ]
@@ -1404,7 +1393,7 @@
               "occurrence": 0
             },
             {
-              "text": "slept",
+              "text": "slept at",
               "occurrence": 0
             }
           ]
@@ -1426,7 +1415,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at the door",
+              "text": "the door",
               "occurrence": 0
             }
           ]
@@ -1582,6 +1571,7 @@
         },
         {
           "sourceTokens": [
+            6,
             7
           ],
           "targetPhrases": [
@@ -1637,6 +1627,7 @@
         },
         {
           "sourceTokens": [
+            19,
             20
           ],
           "targetPhrases": [
@@ -1674,8 +1665,7 @@
         },
         {
           "sourceTokens": [
-            8,
-            10
+            8
           ],
           "targetPhrases": [
             {
@@ -1749,10 +1739,9 @@
         },
         {
           "tokens": [
-            6,
-            19
+            10
           ],
-          "reason": "Both destination prepositions are implicit in go home."
+          "reason": "English asked takes the addressee directly."
         }
       ],
       "unmappedTarget": [
@@ -2861,7 +2850,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "So as",
+              "text": "So",
               "occurrence": 0
             }
           ]
@@ -2871,6 +2860,10 @@
             1
           ],
           "targetPhrases": [
+            {
+              "text": "as",
+              "occurrence": 0
+            },
             {
               "text": "besieged",
               "occurrence": 0
@@ -4095,6 +4088,10 @@
             {
               "text": "and came out",
               "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 0
             }
           ]
         },
@@ -4115,7 +4112,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the field",
+              "text": "the field",
               "occurrence": 0
             }
           ]
@@ -4582,8 +4579,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            2
+            0
           ],
           "targetPhrases": [
             {
@@ -4642,6 +4638,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            2
+          ],
+          "reason": "English told takes the addressee directly."
+        },
         {
           "tokens": [
             11
@@ -4980,7 +4982,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "the time of mourning",
+              "text": "the",
+              "occurrence": 0
+            },
+            {
+              "text": "mourning",
               "occurrence": 0
             }
           ]
@@ -4999,7 +5005,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "time of",
+          "occurrence": 0,
+          "reason": "BSB supplies the noun; the Hebrew has only הָאֵבֶל (rule 34)."
+        }
+      ]
     }
   }
 }

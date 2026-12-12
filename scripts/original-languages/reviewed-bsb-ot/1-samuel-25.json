@@ -377,6 +377,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "which",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders צֹאנוֹ, \"his flock\", by the relative \"which\" (rule 36)."
         }
       ],
       "unmappedSource": [
@@ -385,20 +397,9 @@
             15
           ],
           "reason": "The direct-object marker has no separate English wording."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "BSB recasts the sheep as the antecedent of which."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "which",
-          "occurrence": 0,
-          "reason": "BSB supplies the relative word introducing the shearing clause."
-        },
         {
           "text": "there was",
           "occurrence": 0,
@@ -2268,21 +2269,6 @@
         },
         {
           "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 1
-            },
-            {
-              "text": "followed",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             18
           ],
           "targetPhrases": [
@@ -2399,6 +2385,23 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            16,
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "followed",
+              "occurrence": 0
+            }
+          ],
+          "note": "אַחֲרֵי, next to the verb, is absorbed by \"followed\" (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -2427,12 +2430,6 @@
             15
           ],
           "reason": "BSB states the swords once for the two groups."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "The relation behind is part of the English verb followed."
         }
       ],
       "unmappedTarget": [
@@ -3156,10 +3153,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "speak",
+              "text": "such",
+              "occurrence": 0
+            },
+            {
+              "text": "that nobody can speak",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The מ of מִדַּבֵּר, \"too … to speak\", is rendered \"such … that nobody can speak\" (rule 16)."
         }
       ],
       "unmappedSource": [],
@@ -3168,16 +3170,6 @@
           "text": "is",
           "occurrence": 0,
           "reason": "BSB supplies the copula before scoundrel."
-        },
-        {
-          "text": "such",
-          "occurrence": 0,
-          "reason": "BSB supplies a degree marker for the consequence clause."
-        },
-        {
-          "text": "that nobody can",
-          "occurrence": 0,
-          "reason": "BSB supplies a clause about the inability to speak."
         }
       ]
     },
@@ -3218,17 +3210,6 @@
           "targetPhrases": [
             {
               "text": "two hundred",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "of bread",
               "occurrence": 0
             }
           ]
@@ -3421,6 +3402,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "loaves",
+              "occurrence": 0
+            },
+            {
+              "text": "of bread",
+              "occurrence": 0
+            }
+          ],
+          "note": "Counted לֶחֶם is \"loaves of bread\", as in 17:17 and 21:3 (rule 19)."
         }
       ],
       "unmappedSource": [],
@@ -3429,11 +3426,6 @@
           "text": "them",
           "occurrence": 0,
           "reason": "BSB supplies the food from the preceding list as the object of loaded."
-        },
-        {
-          "text": "loaves",
-          "occurrence": 0,
-          "reason": "BSB supplies a counting unit for bread."
         }
       ]
     },
@@ -3712,17 +3704,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "riding",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -3742,16 +3723,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            2,
             3
           ],
-          "reason": "BSB uses a direct object with riding rather than a preposition."
+          "targetPhrases": [
+            {
+              "text": "riding",
+              "occurrence": 0
+            }
+          ],
+          "note": "עַל, next to the participle, is absorbed by \"riding\" (rule 57)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "her",
@@ -4044,21 +4031,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "May",
-              "occurrence": 0
-            },
-            {
-              "text": "punish",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -4117,15 +4089,26 @@
             }
           ],
           "note": "BSB renders the euphemism for males as men."
+        },
+        {
+          "sourceTokens": [
+            0,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "May",
+              "occurrence": 0
+            },
+            {
+              "text": "punish",
+              "occurrence": 0
+            }
+          ],
+          "note": "כֹּה־יַעֲשֶׂה, \"may he do so\", is rendered \"punish\", as in 20:13."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "BSB leaves the first thus implicit in the oath formula."
-        },
         {
           "tokens": [
             3,
@@ -4241,17 +4224,6 @@
         },
         {
           "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "and bowed",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -4294,6 +4266,19 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13,
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "and bowed",
+              "occurrence": 0
+            }
+          ],
+          "note": "אָרֶץ, next to the verb, is absorbed by \"bowed\" (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -4302,12 +4287,6 @@
             2
           ],
           "reason": "The direct-object marker has no separate English wording."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "BSB leaves the ground implicit in bowed."
         }
       ],
       "unmappedTarget": []
@@ -4573,17 +4552,6 @@
         },
         {
           "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "means Fool",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             17
           ],
           "targetPhrases": [
@@ -4683,38 +4651,6 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "should",
-              "occurrence": 0
-            },
-            {
-              "text": "no",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2,
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "pay",
-              "occurrence": 0
-            },
-            {
-              "text": "attention",
-              "occurrence": 0
-            }
-          ],
-          "note": "BSB renders the idiom of setting one's heart."
-        },
-        {
-          "sourceTokens": [
             7,
             8
           ],
@@ -4762,6 +4698,49 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "no",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "should",
+              "occurrence": 0
+            },
+            {
+              "text": "pay",
+              "occurrence": 0
+            },
+            {
+              "text": "attention",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders the idiom of setting one's heart; the modal of the prohibition goes with the verb (rule 56)."
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "Fool",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -4785,7 +4764,13 @@
           "reason": "BSB apposes Nabal to scoundrel without the second preposition."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "means",
+          "occurrence": 0,
+          "reason": "BSB supplies \"means\" to give the sense of the name (rule 34)."
+        }
+      ]
     },
     "25:26": {
       "sourceText": "וְעַתָּ֣ה אֲדֹנִ֗י חַי־יְהוָ֤ה וְחֵֽי־נַפְשְׁךָ֙ אֲשֶׁ֨ר מְנָעֲךָ֤ יְהוָה֙ מִבּ֣וֹא בְדָמִ֔ים וְהוֹשֵׁ֥עַ יָדְךָ֖ לָ֑ךְ וְעַתָּ֗ה יִֽהְי֤וּ כְנָבָל֙ אֹיְבֶ֔יךָ וְהַֽמְבַקְשִׁ֥ים אֶל־אֲדֹנִ֖י רָעָֽה׃",
@@ -4820,17 +4805,6 @@
           "targetPhrases": [
             {
               "text": "has held you back",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "bloodshed",
               "occurrence": 0
             }
           ]
@@ -4966,17 +4940,6 @@
         },
         {
           "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "from coming to",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -5026,6 +4989,29 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "from coming",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "to bloodshed",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ב of בְדָמִים carries \"to\" (rule 16)."
         }
       ],
       "unmappedSource": [
@@ -5869,17 +5855,6 @@
         },
         {
           "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "and revenge",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             16
           ],
           "targetPhrases": [
@@ -5989,6 +5964,20 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            11,
+            12,
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "and revenge",
+              "occurrence": 0
+            }
+          ],
+          "note": "וּלְהוֹשִׁיעַ אֲדֹנִי לוֹ, \"my lord saving himself\", is rendered \"revenge\" (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -6003,18 +5992,6 @@
             3
           ],
           "reason": "BSB leaves the first beneficiary implicit before naming the lord."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "BSB leaves the repeated lord implicit in revenge."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "The reflexive beneficiary is implicit in revenge."
         },
         {
           "tokens": [
@@ -6219,17 +6196,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "today",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             0
           ],
           "targetPhrases": [
@@ -6316,16 +6282,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            6,
             7
           ],
-          "reason": "BSB gives the day as today without repeating the demonstrative."
+          "targetPhrases": [
+            {
+              "text": "today",
+              "occurrence": 0
+            }
+          ],
+          "note": "הַיּוֹם הַזֶּה, \"this day\", is rendered \"today\" (rule 20)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "own",
@@ -6883,17 +6855,6 @@
         },
         {
           "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "in high",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             20
           ],
           "targetPhrases": [
@@ -7032,6 +6993,19 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12,
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "in high",
+              "occurrence": 0
+            }
+          ],
+          "note": "עָלָיו, next to טוֹב, is absorbed in \"in high spirits\" (rule 20)."
         }
       ],
       "unmappedSource": [
@@ -7040,12 +7014,6 @@
             11
           ],
           "reason": "BSB leaves the second occurrence of Nabal implicit in the description of his spirits."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "The relation to the person is implicit in the predicative phrase about his spirits."
         }
       ],
       "unmappedTarget": [
@@ -7442,28 +7410,6 @@
         },
         {
           "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "my cause",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "the reproach",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             13
           ],
           "targetPhrases": [
@@ -7663,17 +7609,6 @@
         },
         {
           "sourceTokens": [
-            29
-          ],
-          "targetPhrases": [
-            {
-              "text": "asking for her",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             31
           ],
           "targetPhrases": [
@@ -7682,6 +7617,46 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "cause",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "my",
+              "occurrence": 0
+            },
+            {
+              "text": "the reproach",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"my\" renders the suffix of חֶרְפָּתִי, \"my reproach\" (rule 16)."
+        },
+        {
+          "sourceTokens": [
+            29,
+            30
+          ],
+          "targetPhrases": [
+            {
+              "text": "asking for her",
+              "occurrence": 0
+            }
+          ],
+          "note": "לוֹ, next to the verb, is absorbed in \"asking for her\" (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -7690,12 +7665,6 @@
             10
           ],
           "reason": "The direct-object marker has no separate English wording."
-        },
-        {
-          "tokens": [
-            30
-          ],
-          "reason": "BSB leaves the intended beneficiary implicit in asking for her in marriage."
         }
       ],
       "unmappedTarget": [
@@ -8051,17 +8020,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "she followed",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             12
           ],
           "targetPhrases": [
@@ -8190,6 +8148,19 @@
             }
           ],
           "note": "BSB recasts walking at Abigail's feet as accompaniment."
+        },
+        {
+          "sourceTokens": [
+            10,
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "she followed",
+              "occurrence": 0
+            }
+          ],
+          "note": "אַחֲרֵי, next to the verb, is absorbed by \"followed\" (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -8198,12 +8169,6 @@
             1
           ],
           "reason": "BSB expresses the arising implicitly between hurried and got on."
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "BSB expresses the following relation through the verb followed."
         }
       ],
       "unmappedTarget": []

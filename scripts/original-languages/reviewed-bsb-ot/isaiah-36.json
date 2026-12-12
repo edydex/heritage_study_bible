@@ -41,10 +41,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "reign",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ל of לַמֶּלֶךְ gives \"of\"; BSB renders \"King Hezekiah\" as \"Hezekiah's reign\"."
         },
         {
           "sourceTokens": [
@@ -52,7 +57,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Hezekiah’s",
+              "text": "Hezekiah’s",
               "occurrence": 0
             }
           ]
@@ -627,7 +632,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that this is what",
+              "text": "this is what",
               "occurrence": 0
             }
           ]
@@ -748,6 +753,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "that",
+          "occurrence": 0,
+          "reason": "English introduces the indirect command"
+        },
         {
           "text": "is the basis of",
           "occurrence": 0,
@@ -912,7 +922,7 @@
           "tokens": [
             0
           ],
-          "reason": "installed אָמַרְתִּי means “I said” and the Isaiah Scroll has the second person"
+          "reason": "variant place isa-36-5: installed אָמַרְתִּי means “I said” and the Isaiah Scroll has the second person"
         }
       ],
       "unmappedTarget": [
@@ -1950,7 +1960,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "now",
+              "text": "So now",
               "occurrence": 0
             }
           ]
@@ -1991,11 +2001,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "So",
-          "occurrence": 0,
-          "reason": "English introduces the question with a discourse transition"
-        },
         {
           "text": "was it",
           "occurrence": 0,
@@ -2420,7 +2425,8 @@
               "text": "their own dung",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written חראיהם; read צוֹאָתָם; BSB's \"dung\" fits both."
         },
         {
           "sourceTokens": [
@@ -2442,7 +2448,8 @@
               "text": "their own urine",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שיניהם; read מֵימֵי רַגְלֵיהֶם; BSB's \"urine\" fits both."
         },
         {
           "sourceTokens": [
@@ -2821,12 +2828,22 @@
         },
         {
           "sourceTokens": [
-            8,
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             9
           ],
           "targetPhrases": [
             {
-              "text": "he cannot",
+              "text": "he",
               "occurrence": 0
             }
           ]
@@ -4248,7 +4265,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "with their clothes",
+              "text": "with",
+              "occurrence": 0
+            },
+            {
+              "text": "clothes",
               "occurrence": 0
             }
           ]
@@ -4339,7 +4360,13 @@
           "reason": "the direct-object marker has no spoken equivalent before the reported words"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "English supplies a possessive; בְגָדִים has no suffix"
+        }
+      ]
     }
   }
 }

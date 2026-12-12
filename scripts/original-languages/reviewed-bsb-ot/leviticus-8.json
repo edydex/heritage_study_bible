@@ -1176,7 +1176,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "on the front",
+              "text": "the front",
               "occurrence": 0
             }
           ]
@@ -1268,6 +1268,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "on",
+              "occurrence": 1
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1278,12 +1289,6 @@
             19
           ],
           "reason": "Untranslated direct-object markers."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "The first Hebrew location “on” is implicit in the more specific front-of-turban phrase."
         }
       ],
       "unmappedTarget": [
@@ -5311,11 +5316,10 @@
           ],
           "targetPhrases": [
             {
-              "text": "Aaron’s sons",
-              "occurrence": 0
+              "text": "sons",
+              "occurrence": 1
             }
-          ],
-          "note": "BSB spells out the referent of the Hebrew “his sons.”"
+          ]
         },
         {
           "sourceTokens": [
@@ -5374,6 +5378,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "Aaron’s",
+          "occurrence": 0,
+          "reason": "BSB supplies the name for the suffix of “his sons” (rule 36)."
+        },
         {
           "text": "was",
           "occurrence": 0,

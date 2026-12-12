@@ -60,7 +60,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Listen carefully",
+              "text": "Listen carefully to",
               "occurrence": 0
             }
           ]
@@ -71,7 +71,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to my words",
+              "text": "my words",
               "occurrence": 0
             }
           ]
@@ -203,17 +203,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "my",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -229,7 +218,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "complaint",
+              "text": "my complaint",
               "occurrence": 0
             }
           ]
@@ -285,7 +274,14 @@
           "note": "The idiom of the speaker's spirit becoming short is rendered as personal impatience."
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            0
+          ],
+          "reason": "The interrogative ה with the pronoun I (as for me) has no English of its own; BSB marks the question with Is."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "Is",
@@ -794,7 +790,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and do not",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -804,6 +804,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "do",
+              "occurrence": 0
+            },
             {
               "text": "miscarry",
               "occurrence": 0
@@ -1332,10 +1336,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "so",
-              "occurrence": 0
-            },
-            {
               "text": "stay far",
               "occurrence": 0
             }
@@ -1360,6 +1360,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "so",
+          "occurrence": 0,
+          "reason": "English adds the consequence; רָחֲקָה has no conjunction."
+        },
         {
           "text": "is",
           "occurrence": 0,
@@ -2160,7 +2165,11 @@
               "occurrence": 0
             },
             {
-              "text": "of his soul",
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "soul",
               "occurrence": 0
             }
           ]
@@ -2204,7 +2213,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "English supplies the possessive; נֶפֶשׁ has no suffix."
+        }
+      ]
     },
     "21:26": {
       "sourceText": "יַ֭חַד עַל־עָפָ֣ר יִשְׁכָּ֑בוּ וְ֝רִמָּ֗ה תְּכַסֶּ֥ה עֲלֵיהֶֽם׃",

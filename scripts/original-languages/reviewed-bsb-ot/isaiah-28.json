@@ -1158,6 +1158,10 @@
             {
               "text": "stumbling",
               "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 1
             }
           ]
         },
@@ -1166,10 +1170,6 @@
             19
           ],
           "targetPhrases": [
-            {
-              "text": "in",
-              "occurrence": 1
-            },
             {
               "text": "judgments",
               "occurrence": 0
@@ -1233,7 +1233,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "are covered",
+              "text": "are covered with",
               "occurrence": 0
             }
           ]
@@ -1244,7 +1244,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with vomit",
+              "text": "vomit",
               "occurrence": 0
             }
           ]
@@ -1329,7 +1329,8 @@
         },
         {
           "sourceTokens": [
-            2
+            2,
+            3
           ],
           "targetPhrases": [
             {
@@ -1422,12 +1423,6 @@
             0
           ],
           "reason": "direct-object marker before the first interrogative"
-        },
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "source noun knowledge is implicit in what is taught"
         },
         {
           "tokens": [
@@ -2235,7 +2230,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "scoffers",
+              "text": "O scoffers",
               "occurrence": 0
             }
           ]
@@ -2249,13 +2244,7 @@
           "reason": "relative marker implicit in the Jerusalem location"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative before scoffers"
-        }
-      ]
+      "unmappedTarget": []
     },
     "28:15": {
       "sourceText": "כִּ֣י אֲמַרְתֶּ֗ם כָּרַ֤תְנֽוּ בְרִית֙ אֶת־מָ֔וֶת וְעִם־שְׁא֖וֹל עָשִׂ֣ינוּ חֹזֶ֑ה שיט שׁוֹטֵ֤ף כִּֽי־עבר לֹ֣א יְבוֹאֵ֔נוּ כִּ֣י שַׂ֧מְנוּ כָזָ֛ב מַחְסֵ֖נוּ וּבַשֶּׁ֥קֶר נִסְתָּֽרְנוּ׃",
@@ -2391,7 +2380,8 @@
               "text": "passes through",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written עבר; read יַעֲבֹר; BSB's \"passes through\" renders both."
         },
         {
           "sourceTokens": [
@@ -2468,7 +2458,8 @@
               "text": "scourge",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שיט; read שׁוֹט, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2977,7 +2968,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2987,6 +2978,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 1
+            },
             {
               "text": "stand",
               "occurrence": 0
@@ -3278,7 +3273,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "is too short",
+              "text": "is",
+              "occurrence": 0
+            },
+            {
+              "text": "short",
               "occurrence": 0
             }
           ]
@@ -3300,10 +3299,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "too",
+              "occurrence": 0
+            },
+            {
               "text": "to stretch out on",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The comparative מ carries \"too … to\"."
         },
         {
           "sourceTokens": [
@@ -4432,8 +4436,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "do not",
-              "occurrence": 0
+              "text": "not",
+              "occurrence": 1
             }
           ]
         },
@@ -4442,6 +4446,10 @@
             12
           ],
           "targetPhrases": [
+            {
+              "text": "do",
+              "occurrence": 0
+            },
             {
               "text": "crush it",
               "occurrence": 0
@@ -4492,6 +4500,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "Though",
+              "occurrence": 0
+            },
+            {
               "text": "roll over",
               "occurrence": 0
             }
@@ -4511,11 +4523,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "Though",
-          "occurrence": 0,
-          "reason": "concessive connective supplied before the cart wheels"
-        },
         {
           "text": "it",
           "occurrence": 1,

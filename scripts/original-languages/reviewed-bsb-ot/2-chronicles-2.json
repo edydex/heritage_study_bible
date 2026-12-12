@@ -630,7 +630,7 @@
               "occurrence": 0
             },
             {
-              "text": "making burnt offerings",
+              "text": "burnt offerings",
               "occurrence": 0
             }
           ]
@@ -652,7 +652,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "as well as on the Sabbaths",
+              "text": "on the Sabbaths",
               "occurrence": 0
             }
           ]
@@ -798,14 +798,19 @@
           "reason": "English specifies what was arranged and displayed."
         },
         {
-          "text": "for",
-          "occurrence": 3,
-          "reason": "English supplies the connective before the purpose construction."
+          "text": "for making",
+          "occurrence": 0,
+          "reason": "English supplies the purpose verb before the burnt offerings (rule 34)."
         },
         {
           "text": "is ordained",
           "occurrence": 0,
           "reason": "English supplies the verb expressing the lasting obligation."
+        },
+        {
+          "text": "as well as",
+          "occurrence": 0,
+          "reason": "The Hebrew has no conjunction before לַשַּׁבָּתוֹת."
         }
       ]
     },
@@ -1631,7 +1636,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will work with",
+              "text": "with",
               "occurrence": 0
             }
           ]
@@ -1675,7 +1680,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "will work",
+          "occurrence": 0,
+          "reason": "English supplies the verb of the closing clause (rule 34)."
+        }
+      ]
     },
     "2:9": {
       "sourceText": "וּלְהָכִ֥ין לִ֛י עֵצִ֖ים לָרֹ֑ב כִּ֥י הַבַּ֛יִת אֲשֶׁר־אֲנִ֥י בוֹנֶ֖ה גָּד֥וֹל וְהַפְלֵֽא׃",
@@ -2025,8 +2036,13 @@
             {
               "text": "Then",
               "occurrence": 0
+            },
+            {
+              "text": "wrote",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"Said in writing\" is rendered \"wrote\"."
         },
         {
           "sourceTokens": [
@@ -2140,21 +2156,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "wrote",
-              "occurrence": 0
-            },
-            {
-              "text": "in reply",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -2183,12 +2184,24 @@
       "unmappedSource": [
         {
           "tokens": [
+            5
+          ],
+          "reason": "The sending is left implicit in \"a letter … to Solomon\"."
+        },
+        {
+          "tokens": [
             10
           ],
           "reason": "The direct-object marker has no separate English word."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "in reply",
+          "occurrence": 0,
+          "reason": "English supplies that the letter answers Solomon."
+        }
+      ]
     },
     "2:12": {
       "sourceText": "וַיֹּאמֶר֮ חוּרָם֒ בָּר֤וּךְ יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁ֣ר עָשָׂ֔ה אֶת־הַשָּׁמַ֖יִם וְאֶת־הָאָ֑רֶץ אֲשֶׁ֣ר נָתַן֩ לְדָוִ֨יד הַמֶּ֜לֶךְ בֵּ֣ן חָכָ֗ם יוֹדֵ֙עַ֙ שֵׂ֣כֶל וּבִינָ֔ה אֲשֶׁ֤ר יִבְנֶה־בַּ֙יִת֙ לַיהוָ֔ה וּבַ֖יִת לְמַלְכוּתֽוֹ׃",
@@ -2226,7 +2239,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Blessed",
+              "text": "Blessed be",
               "occurrence": 0
             }
           ]
@@ -2491,13 +2504,7 @@
           "reason": "The direct-object marker has no separate English word."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "be",
-          "occurrence": 0,
-          "reason": "English supplies the optative copula following the participle."
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:13": {
       "sourceText": "וְעַתָּ֗ה שָׁלַ֧חְתִּי אִישׁ־חָכָ֛ם יוֹדֵ֥עַ בִּינָ֖ה לְחוּרָ֥ם אָבִֽי׃",
@@ -2722,7 +2729,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and iron",
+              "text": "iron",
               "occurrence": 0
             }
           ]
@@ -2876,7 +2883,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and with those",
+              "text": "and",
+              "occurrence": 7
+            },
+            {
+              "text": "those",
               "occurrence": 0
             }
           ]
@@ -2931,7 +2942,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "is skilled",
+              "text": "skilled",
               "occurrence": 0
             }
           ]
@@ -2943,7 +2954,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "is experienced in",
+              "text": "experienced in",
               "occurrence": 0
             },
             {
@@ -2971,8 +2982,13 @@
             {
               "text": "with",
               "occurrence": 1
+            },
+            {
+              "text": "with",
+              "occurrence": 2
             }
-          ]
+          ],
+          "note": "BSB states \"with\" again before \"those\"."
         }
       ],
       "unmappedSource": [],
@@ -2988,19 +3004,24 @@
           "reason": "English supplies the copula before the father's origin."
         },
         {
-          "text": "He",
+          "text": "He is",
           "occurrence": 1,
-          "reason": "English supplies the explicit subject before the craft description."
+          "reason": "English supplies the subject and copula before the participle rendered as an adjective (rule 50)."
         },
         {
-          "text": "He",
+          "text": "He is",
           "occurrence": 2,
-          "reason": "English repeats the subject in the engraving clause."
+          "reason": "English supplies the subject and copula in the engraving clause."
         },
         {
           "text": "He will work",
           "occurrence": 0,
           "reason": "English supplies the predicate before the accompaniment phrase."
+        },
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "The Hebrew has no conjunction before בַּבַּרְזֶל."
         }
       ]
     },
@@ -3275,7 +3296,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Jerusalem",
+              "text": "Jerusalem",
               "occurrence": 0
             }
           ]
@@ -3301,7 +3322,7 @@
               "occurrence": 0
             },
             {
-              "text": "up",
+              "text": "up to",
               "occurrence": 0
             }
           ]

@@ -194,10 +194,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "me",
+              "occurrence": 0
+            },
+            {
               "text": "the pledge",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the suffix of עָרְבֵנִי as me."
         },
         {
           "sourceTokens": [
@@ -238,11 +243,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "me",
-          "occurrence": 0,
-          "reason": "English makes the recipient of the request explicit."
-        },
         {
           "text": "demand",
           "occurrence": 0,
@@ -306,12 +306,26 @@
         },
         {
           "sourceTokens": [
-            6,
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             7
           ],
           "targetPhrases": [
             {
-              "text": "You will not exalt them",
+              "text": "You will",
+              "occurrence": 0
+            },
+            {
+              "text": "exalt",
               "occurrence": 0
             }
           ]
@@ -325,7 +339,13 @@
           "reason": "English states the premise directly without its Hebrew connective."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "English supplies the object; תְרֹמֵם has no suffix."
+        }
+      ]
     },
     "17:5": {
       "sourceText": "לְ֭חֵלֶק יַגִּ֣יד רֵעִ֑ים וְעֵינֵ֖י בָנָ֣יו תִּכְלֶֽנָה׃",
@@ -348,7 +368,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his friends",
+              "text": "friends",
               "occurrence": 0
             }
           ]
@@ -392,7 +412,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "a man denounces",
+              "text": "denounces",
               "occurrence": 0
             }
           ]
@@ -400,6 +420,16 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "English supplies the possessive; רֵעִים has no suffix."
+        },
+        {
+          "text": "a man",
+          "occurrence": 0,
+          "reason": "English supplies the subject the Hebrew gives only by the verb ending."
+        },
         {
           "text": "If",
           "occurrence": 0,
@@ -678,7 +708,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to his way",
+              "text": "his way",
               "occurrence": 0
             }
           ]
@@ -715,7 +745,7 @@
               "occurrence": 0
             },
             {
-              "text": "holds",
+              "text": "holds to",
               "occurrence": 0
             }
           ]
@@ -823,12 +853,30 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "For",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "I will not find",
+              "text": "I will",
+              "occurrence": 0
+            },
+            {
+              "text": "find",
               "occurrence": 0
             }
           ]
@@ -842,13 +890,7 @@
           "reason": "English gives the force of the particle in the direct invitation."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "For",
-          "occurrence": 0,
-          "reason": "English makes the relationship of the second sentence to the first explicit."
-        }
-      ]
+      "unmappedTarget": []
     },
     "17:11": {
       "sourceText": "יָמַ֣י עָ֭בְרוּ זִמֹּתַ֣י נִתְּק֑וּ מ֖וֹרָשֵׁ֣י לְבָבִּֽי׃",
@@ -1033,8 +1075,13 @@
             {
               "text": "If",
               "occurrence": 0
+            },
+            {
+              "text": "if",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB states the condition again in the parallel line (rule 32)."
         },
         {
           "sourceTokens": [
@@ -1042,7 +1089,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I look",
+              "text": "I look for",
               "occurrence": 0
             }
           ]
@@ -1053,7 +1100,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "for Sheol",
+              "text": "Sheol",
               "occurrence": 0
             }
           ]
@@ -1104,13 +1151,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "if",
-          "occurrence": 0,
-          "reason": "English repeats the condition for the second action."
-        }
-      ]
+      "unmappedTarget": []
     },
     "17:14": {
       "sourceText": "לַשַּׁ֣חַת קָ֭רָאתִי אָ֣בִי אָ֑תָּה אִמִּ֥י וַ֝אֲחֹתִ֗י לָֽרִמָּֽה׃",

@@ -547,7 +547,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
           ]
@@ -558,25 +558,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "families",
+              "text": "you families",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
-        {
-          "text": "you",
-          "occurrence": 0,
-          "reason": "vocative addressees made explicit in English"
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:5": {
       "sourceText": "כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה מַה־מָּצְא֨וּ אֲבוֹתֵיכֶ֥ם בִּי֙ עָ֔וֶל כִּ֥י רָחֲק֖וּ מֵעָלָ֑י וַיֵּֽלְכ֛וּ אַחֲרֵ֥י הַהֶ֖בֶל וַיֶּהְבָּֽלוּ׃",
@@ -1024,20 +1013,26 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "where",
+              "occurrence": 0
+            }
+          ],
+          "note": "The resumptive בָּהּ, in it, is rendered by where."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            20
-          ],
-          "reason": "source locative implicit in the English relative construction"
-        },
-        {
-          "tokens": [
             25
           ],
-          "reason": "source location there implicit in the English relative construction"
+          "reason": "The resumptive שָׁם repeats the place already rendered by where."
         }
       ],
       "unmappedTarget": [
@@ -1045,11 +1040,6 @@
           "text": "is",
           "occurrence": 0,
           "reason": "supplied copula"
-        },
-        {
-          "text": "where",
-          "occurrence": 0,
-          "reason": "English introduces the relative clause"
         }
       ]
     },
@@ -1570,7 +1560,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Cross over",
+              "text": "Cross over to",
               "occurrence": 0
             }
           ]
@@ -1581,7 +1571,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the coasts",
+              "text": "the coasts",
               "occurrence": 0
             }
           ]
@@ -1614,7 +1604,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Kedar",
+              "text": "Kedar",
               "occurrence": 0
             }
           ]
@@ -1625,7 +1615,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "send",
+              "text": "send to",
               "occurrence": 0
             }
           ]
@@ -1933,7 +1923,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "heavens",
+              "text": "O heavens",
               "occurrence": 0
             }
           ]
@@ -1945,6 +1935,10 @@
           "targetPhrases": [
             {
               "text": "be shocked",
+              "occurrence": 0
+            },
+            {
+              "text": "and",
               "occurrence": 0
             }
           ]
@@ -1962,18 +1956,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
-        {
-          "text": "and",
-          "occurrence": 0,
-          "reason": "English coordination of the last two imperatives"
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:13": {
       "sourceText": "כִּֽי־שְׁתַּ֥יִם רָע֖וֹת עָשָׂ֣ה עַמִּ֑י אֹתִ֨י עָזְב֜וּ מְק֣וֹר׀ מַ֣יִם חַיִּ֗ים לַחְצֹ֤ב לָהֶם֙ בֹּאר֔וֹת בֹּארֹת֙ נִשְׁבָּרִ֔ים אֲשֶׁ֥ר לֹא־יָכִ֖לוּ הַמָּֽיִם׃",
@@ -2051,7 +2034,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and they have dug",
+              "text": "they have dug",
               "occurrence": 0
             }
           ]
@@ -2176,19 +2159,35 @@
         },
         {
           "sourceTokens": [
-            16,
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             17
           ],
           "targetPhrases": [
             {
-              "text": "cannot hold",
+              "text": "hold",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The infinitive לַחְצֹב has no conjunction."
+        }
+      ]
     },
     "2:14": {
       "sourceText": "הַעֶ֙בֶד֙ יִשְׂרָאֵ֔ל אִם־יְלִ֥יד בַּ֖יִת ה֑וּא מַדּ֖וּעַ הָיָ֥ה לָבַֽז׃",
@@ -2384,7 +2383,8 @@
               "text": "lie in ruins",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written נצתה; read נִצְּתוּ, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2483,7 +2483,8 @@
               "text": "and Tahpanhes",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ותחפנס; read וְתַחְפַּנְחֵס, the same city."
         },
         {
           "sourceTokens": [
@@ -2492,6 +2493,10 @@
           "targetPhrases": [
             {
               "text": "have shaved",
+              "occurrence": 0
+            },
+            {
+              "text": "your",
               "occurrence": 0
             }
           ]
@@ -2502,7 +2507,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "the crown of your head",
+              "text": "the crown of",
+              "occurrence": 0
+            },
+            {
+              "text": "head",
               "occurrence": 0
             }
           ]
@@ -2528,7 +2537,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Have you not",
+              "text": "Have",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2549,6 +2562,10 @@
             2
           ],
           "targetPhrases": [
+            {
+              "text": "you",
+              "occurrence": 0
+            },
             {
               "text": "brought",
               "occurrence": 0
@@ -2664,7 +2681,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "on your way",
+              "text": "on",
+              "occurrence": 0
+            },
+            {
+              "text": "way",
               "occurrence": 0
             }
           ]
@@ -2719,7 +2740,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "on your way",
+              "text": "on",
+              "occurrence": 1
+            },
+            {
+              "text": "way",
               "occurrence": 1
             }
           ]
@@ -2794,7 +2819,18 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "your",
+          "occurrence": 0,
+          "reason": "לְדֶרֶךְ has no suffix."
+        },
+        {
+          "text": "your",
+          "occurrence": 1,
+          "reason": "לְדֶרֶךְ has no suffix."
+        }
+      ]
     },
     "2:19": {
       "sourceText": "תְּיַסְּרֵ֣ךְ רָעָתֵ֗ךְ וּמְשֻֽׁבוֹתַ֙יִךְ֙ תּוֹכִחֻ֔ךְ וּדְעִ֤י וּרְאִי֙ כִּי־רַ֣ע וָמָ֔ר עָזְבֵ֖ךְ אֶת־יְהוָ֣ה אֱלֹהָ֑יִךְ וְלֹ֤א פַחְדָּתִי֙ אֵלַ֔יִךְ נְאֻם־אֲדֹנָ֥י יְהוִ֖ה צְבָאֽוֹת׃",
@@ -3263,38 +3299,40 @@
               "text": "serve",
               "occurrence": 0
             }
-          ]
-        }
-      ],
-      "unmappedSource": [
+          ],
+          "note": "BSB renders the written אעבד, serve; the qere is אֶעֱבוֹר, transgress."
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             2
           ],
-          "reason": "installed first-person broke differs from the second person printed in the BSB and Swete"
+          "targetPhrases": [
+            {
+              "text": "you broke",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB reads שָׁבַרְתִּי as the old second-person feminine form, not as I broke (rule 43)."
         },
         {
-          "tokens": [
+          "sourceTokens": [
             4
           ],
-          "reason": "installed first-person tore differs from the second person printed in the BSB and Swete"
+          "targetPhrases": [
+            {
+              "text": "tore off",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB reads נִתַּקְתִּי as the old second-person feminine form, not as I tore off (rule 43)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "you broke",
-          "occurrence": 0,
-          "reason": "BSB’s second person agrees with the Greek in contrast to the installed first person"
-        },
         {
           "text": "and",
           "occurrence": 0,
-          "reason": "English coordination of the parallel verbs"
-        },
-        {
-          "text": "tore off",
-          "occurrence": 0,
-          "reason": "second-person BSB and Greek clause distinct from the installed first-person verb"
+          "reason": "The two verbs stand without a conjunction."
         }
       ]
     },
@@ -3650,7 +3688,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Look",
+              "text": "Look at",
               "occurrence": 0
             }
           ]
@@ -3661,7 +3699,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at your behavior",
+              "text": "your behavior",
               "occurrence": 0
             }
           ]
@@ -3831,7 +3869,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at home in",
+              "text": "at home",
               "occurrence": 0
             }
           ]
@@ -3842,7 +3880,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the wilderness",
+              "text": "in the wilderness",
               "occurrence": 0
             }
           ]
@@ -3948,7 +3986,8 @@
               "text": "her",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written נפשו; read נַפְשָׁהּ, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -4048,7 +4087,8 @@
               "text": "and your throat",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וגורנך; read וּגְרוֹנֵךְ, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -4408,7 +4448,8 @@
               "text": "gave me birth",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the written ילדתני, me; the qere יְלִדְתָּנוּ reads us."
         },
         {
           "sourceTokens": [
@@ -4723,7 +4764,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Judah",
+              "text": "O Judah",
               "occurrence": 0
             }
           ]
@@ -4747,11 +4788,6 @@
           "text": "and",
           "occurrence": 0,
           "reason": "English coordination of rise and save"
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
         }
       ]
     },
@@ -5421,7 +5457,8 @@
               "text": "could learn",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written למדתי; read לִמַּדְתְּ, you taught, which BSB recasts as the women could learn."
         },
         {
           "sourceTokens": [
@@ -5443,6 +5480,10 @@
             {
               "text": "skillfully",
               "occurrence": 0
+            },
+            {
+              "text": "you",
+              "occurrence": 0
             }
           ]
         },
@@ -5452,7 +5493,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you pursue",
+              "text": "pursue",
               "occurrence": 0
             }
           ]
@@ -5529,6 +5570,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "poor",
               "occurrence": 0
             }
@@ -5540,7 +5585,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the innocent",
+              "text": "the innocent",
               "occurrence": 0
             }
           ]
@@ -6056,7 +6101,6 @@
         },
         {
           "sourceTokens": [
-            1,
             3
           ],
           "targetPhrases": [
@@ -6093,7 +6137,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "The sense of מֵאֵת, from, is in leave (rule 49)."
+        }
+      ],
       "unmappedTarget": []
     }
   }

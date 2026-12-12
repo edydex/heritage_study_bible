@@ -224,30 +224,16 @@
         },
         {
           "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "skin",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             13,
             14
           ],
           "targetPhrases": [
             {
-              "text": "an infectious",
-              "occurrence": 0
-            },
-            {
-              "text": "disease",
+              "text": "an infectious skin disease",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB's set rendering of נֶגַע צָרַעַת; “skin” belongs to it."
         },
         {
           "sourceTokens": [
@@ -356,9 +342,10 @@
       "unmappedSource": [
         {
           "tokens": [
+            11,
             12
           ],
-          "reason": "“Of the flesh” is implicit in the reference to the skin."
+          "reason": "The repeated “on the skin of his flesh” is stated once in BSB, as “on his skin” (rule 42)."
         }
       ],
       "unmappedTarget": [
@@ -943,7 +930,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that the infection",
+              "text": "the infection",
               "occurrence": 0
             }
           ]
@@ -965,10 +952,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "he sees",
+              "text": "he sees that",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "“In his eyes” is recast as “he sees that”."
         },
         {
           "sourceTokens": [
@@ -1498,7 +1486,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will reexamine him",
+              "text": "will reexamine",
               "occurrence": 0
             }
           ]
@@ -1605,6 +1593,11 @@
           "text": "he has",
           "occurrence": 0,
           "reason": "BSB supplies a possessive construction for the Hebrew nominal classification."
+        },
+        {
+          "text": "him",
+          "occurrence": 0,
+          "reason": "BSB supplies the object of the examination; the verb has no suffix."
         }
       ]
     },
@@ -5922,7 +5915,7 @@
               "occurrence": 0
             },
             {
-              "text": "appear to be",
+              "text": "appear",
               "occurrence": 0
             }
           ]
@@ -5944,7 +5937,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "deeper",
+              "text": "to be deeper",
               "occurrence": 0
             }
           ]
@@ -7510,7 +7503,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his mouth",
+              "text": "mouth",
               "occurrence": 0
             }
           ]
@@ -7579,7 +7572,13 @@
           "reason": "The additional mention of the infection is implicit in “diseased.”"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 1,
+          "reason": "שָׂפָם has no pronoun suffix; BSB supplies the possessive."
+        }
+      ]
     },
     "13:46": {
       "sourceText": "כָּל־יְמֵ֞י אֲשֶׁ֨ר הַנֶּ֥גַע בּ֛וֹ יִטְמָ֖א טָמֵ֣א ה֑וּא בָּדָ֣ד יֵשֵׁ֔ב מִח֥וּץ לַֽמַּחֲנֶ֖ה מוֹשָׁבֽוֹ׃",
@@ -8751,10 +8750,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "the article",
-              "occurrence": 0
+              "text": "is",
+              "occurrence": 2
             }
-          ]
+          ],
+          "note": "The pronoun of the verbless clause is rendered by the copula."
         },
         {
           "sourceTokens": [
@@ -8817,9 +8817,9 @@
           "reason": "BSB supplies a connective for the material alternatives."
         },
         {
-          "text": "is",
-          "occurrence": 2,
-          "reason": "Supplied copula before “harmful.”"
+          "text": "the article",
+          "occurrence": 0,
+          "reason": "BSB supplies a subject for the verb “must be burned up.”"
         }
       ]
     },
@@ -10072,6 +10072,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "in",
+              "occurrence": 0
+            },
+            {
               "text": "fabric",
               "occurrence": 0
             }
@@ -10083,7 +10087,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in wool",
+              "text": "wool",
               "occurrence": 0
             }
           ]

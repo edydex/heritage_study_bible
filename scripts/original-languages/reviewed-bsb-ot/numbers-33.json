@@ -960,14 +960,16 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
               "text": "and they journeyed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The folded דֶּרֶךְ \"a journey of\" is carried by \"journeyed\"."
         },
         {
           "sourceTokens": [
@@ -1024,6 +1026,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "hahiroth",
+              "occurrence": 0
+            }
+          ],
+          "note": "הַחִירֹת is common to both readings; only מִפְּנֵי differs at num-33-8."
         }
       ],
       "unmappedSource": [
@@ -1032,25 +1046,13 @@
             1
           ],
           "reason": "Variant place num-33-8: the installed Hebrew reads “from before”."
-        },
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "The Hebrew Hahiroth is part of a single BSB name, which uses the alternate form for its first element."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "The noun for journey is implicit in “journeyed”."
         }
       ],
       "unmappedTarget": [
         {
-          "text": "from Pi-hahiroth",
+          "text": "from Pi",
           "occurrence": 0,
-          "reason": "Variant place num-33-8: the BSB follows the form with Pi attested in SP and the other witnesses named in the BSB footnote."
+          "reason": "Variant place num-33-8: BSB follows the Samaritan Pentateuch, some Hebrew manuscripts and the Vulgate, which read מִפִּי."
         }
       ]
     },
@@ -3759,20 +3761,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "Jericho",
+              "text": "across from Jericho",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The construct יַרְדֵּן יְרֵחוֹ \"the Jordan of Jericho\" is rendered \"across from\" (rule 55), as in 31:12."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "across from",
-          "occurrence": 0,
-          "reason": "Supplied spatial description of the location by the Jordan."
-        }
-      ]
+      "unmappedTarget": []
     },
     "33:49": {
       "sourceText": "וַיַּחֲנ֤וּ עַל־הַיַּרְדֵּן֙ מִבֵּ֣ית הַיְשִׁמֹ֔ת עַ֖ד אָבֵ֣ל הַשִּׁטִּ֑ים בְּעַֽרְבֹ֖ת מוֹאָֽב׃",
@@ -3960,10 +3957,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Jericho",
+              "text": "across from Jericho",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The construct יַרְדֵּן יְרֵחוֹ \"the Jordan of Jericho\" is rendered \"across from\" (rule 55), as in 31:12."
         }
       ],
       "unmappedSource": [
@@ -3974,13 +3972,7 @@
           "reason": "The speech formula is implicit in the opening of the quotation."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "across from",
-          "occurrence": 0,
-          "reason": "Supplied spatial description of the location by the Jordan."
-        }
-      ]
+      "unmappedTarget": []
     },
     "33:51": {
       "sourceText": "דַּבֵּר֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל וְאָמַרְתָּ֖ אֲלֵהֶ֑ם כִּ֥י אַתֶּ֛ם עֹבְרִ֥ים אֶת־הַיַּרְדֵּ֖ן אֶל־אֶ֥רֶץ כְּנָֽעַן׃",
@@ -4564,17 +4556,7 @@
         },
         {
           "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "to",
-              "occurrence": 4
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            13,
             14
           ],
           "targetPhrases": [
@@ -4582,7 +4564,8 @@
               "text": "Whatever",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "אֶל אֲשֶׁר is one unit (rule 18)."
         },
         {
           "sourceTokens": [
@@ -4601,7 +4584,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "each one",
+              "text": "to each one",
               "occurrence": 0
             }
           ]

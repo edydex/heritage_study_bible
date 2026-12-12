@@ -25,7 +25,8 @@
         },
         {
           "sourceTokens": [
-            2
+            2,
+            3
           ],
           "targetPhrases": [
             {
@@ -151,12 +152,6 @@
             0
           ],
           "reason": "The introductory formula is implicit in the temporal clause."
-        },
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "The direction is implicit in the English verb “enter”."
         }
       ],
       "unmappedTarget": [
@@ -594,7 +589,8 @@
         },
         {
           "sourceTokens": [
-            14
+            14,
+            15
           ],
           "targetPhrases": [
             {
@@ -687,12 +683,6 @@
             0
           ],
           "reason": "The priestward movement is a continuation of the preceding “go”."
-        },
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "The direction is implicit in the English verb “entered”."
         }
       ],
       "unmappedTarget": [
@@ -1714,7 +1704,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -1808,13 +1798,7 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "Supplied vocative marker."
-        }
-      ]
+      "unmappedTarget": []
     },
     "26:11": {
       "sourceText": "וְשָׂמַחְתָּ֣ בְכָל־הַטּ֗וֹב אֲשֶׁ֧ר נָֽתַן־לְךָ֛ יְהוָ֥ה אֱלֹהֶ֖יךָ וּלְבֵיתֶ֑ךָ אַתָּה֙ וְהַלֵּוִ֔י וְהַגֵּ֖ר אֲשֶׁ֥ר בְּקִרְבֶּֽךָ׃",
@@ -2018,7 +2002,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of all",
+              "text": "all",
               "occurrence": 0
             }
           ]
@@ -2039,6 +2023,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            },
             {
               "text": "your produce",
               "occurrence": 0
@@ -2263,7 +2251,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the sacred",
+              "text": "the sacred portion",
               "occurrence": 0
             }
           ]
@@ -2462,11 +2450,6 @@
           "text": "my",
           "occurrence": 0,
           "reason": "Supplied possessive identifying whose house is meant."
-        },
-        {
-          "text": "portion",
-          "occurrence": 0,
-          "reason": "Supplied noun describing the sacred material."
         }
       ]
     },
@@ -3327,6 +3310,10 @@
             {
               "text": "has proclaimed",
               "occurrence": 0
+            },
+            {
+              "text": "you",
+              "occurrence": 0
             }
           ]
         },
@@ -3347,7 +3334,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "that you are",
+              "text": "that",
+              "occurrence": 0
+            },
+            {
+              "text": "are",
               "occurrence": 0
             }
           ]

@@ -133,25 +133,16 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "any",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            6,
             7
           ],
           "targetPhrases": [
             {
-              "text": "man",
+              "text": "any man",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The doubled אִישׁ אִישׁ is one expression (rule 42), as in 17:3."
         },
         {
           "sourceTokens": [
@@ -358,13 +349,8 @@
             {
               "text": "it",
               "occurrence": 0
-            },
-            {
-              "text": "his discharge",
-              "occurrence": 1
             }
-          ],
-          "note": "BSB gives the blocked discharge both as a pronoun and as the subject of its concluding clause."
+          ]
         },
         {
           "sourceTokens": [
@@ -376,6 +362,18 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "discharge",
+              "occurrence": 2
+            }
+          ],
+          "note": "BSB names the referent of the pronoun of the closing verbless clause."
         }
       ],
       "unmappedSource": [
@@ -390,12 +388,6 @@
             10
           ],
           "reason": "BSB carries the body forward as the subject without repeating it."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "BSB recasts the final nominal classification as a causal statement without an independent pronoun."
         }
       ],
       "unmappedTarget": [
@@ -413,6 +405,11 @@
           "text": "will bring about",
           "occurrence": 0,
           "reason": "English supplies a causal predicate in the nominal conclusion."
+        },
+        {
+          "text": "his",
+          "occurrence": 2,
+          "reason": "The pronoun הִוא has no suffix; BSB supplies the possessive."
         }
       ]
     },
@@ -3941,6 +3938,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "discharge",
               "occurrence": 1
             }
@@ -3952,7 +3953,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of her unclean",
+              "text": "her unclean",
               "occurrence": 0
             }
           ]
@@ -4118,8 +4119,12 @@
           ],
           "targetPhrases": [
             {
-              "text": "like her bed",
+              "text": "like",
               "occurrence": 0
+            },
+            {
+              "text": "bed",
+              "occurrence": 1
             }
           ]
         },
@@ -4234,7 +4239,13 @@
           "reason": "BSB gives the menstruation comparison once and carries it over to the furniture."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "her",
+          "occurrence": 1,
+          "reason": "מִשְׁכַּב has no suffix; BSB supplies the possessive."
+        }
+      ]
     },
     "15:27": {
       "sourceText": "וְכָל־הַנּוֹגֵ֥עַ בָּ֖ם יִטְמָ֑א וְכִבֶּ֧ס בְּגָדָ֛יו וְרָחַ֥ץ בַּמַּ֖יִם וְטָמֵ֥א עַד־הָעָֽרֶב׃",

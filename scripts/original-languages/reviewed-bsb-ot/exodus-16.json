@@ -482,7 +482,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "our fill",
+              "text": "fill",
               "occurrence": 0
             }
           ]
@@ -691,6 +691,11 @@
           "text": "There",
           "occurrence": 0,
           "reason": "BSB supplies a location from the preceding sentence."
+        },
+        {
+          "text": "our",
+          "occurrence": 0,
+          "reason": "Supplied possessive; לָשֹׂבַע (to satisfaction) has no suffix."
         },
         {
           "text": "and",
@@ -2997,6 +3002,7 @@
         },
         {
           "sourceTokens": [
+            1,
             2
           ],
           "targetPhrases": [
@@ -3004,7 +3010,8 @@
               "text": "what",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "הַדָּבָר אֲשֶׁר (the thing that) is rendered “what”."
         },
         {
           "sourceTokens": [
@@ -3111,12 +3118,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "as",
+              "text": "as much as",
               "occurrence": 0
-            },
-            {
-              "text": "as",
-              "occurrence": 1
             }
           ]
         },
@@ -3126,10 +3129,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "much",
-              "occurrence": 0
-            },
-            {
               "text": "he needs",
               "occurrence": 0
             }
@@ -3138,12 +3137,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "BSB uses “what” and omits the noun for the matter commanded."
-        },
         {
           "tokens": [
             6
@@ -3762,7 +3755,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "as much",
+              "text": "as much as",
               "occurrence": 0
             }
           ]
@@ -3773,7 +3766,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "as was needed",
+              "text": "was needed",
               "occurrence": 0
             }
           ]
@@ -4422,14 +4415,16 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12
           ],
           "targetPhrases": [
             {
               "text": "contain",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "בּוֹ (in it) is folded into “contain”."
         },
         {
           "sourceTokens": [
@@ -4499,14 +4494,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "The source relation “in it” is implicit in transitive “contain.”"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "any",
@@ -5563,6 +5551,7 @@
         },
         {
           "sourceTokens": [
+            3,
             4
           ],
           "targetPhrases": [
@@ -5570,7 +5559,8 @@
               "text": "what",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "הַדָּבָר אֲשֶׁר (the thing that) is rendered “what”."
         },
         {
           "sourceTokens": [
@@ -5755,12 +5745,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "BSB omits the noun in the introductory “what” clause."
-        },
         {
           "tokens": [
             14

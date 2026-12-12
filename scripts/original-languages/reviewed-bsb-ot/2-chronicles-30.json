@@ -77,7 +77,37 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he also",
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "also",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 0
+            },
+            {
+              "text": "wrote",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "to come",
               "occurrence": 0
             }
           ]
@@ -89,17 +119,6 @@
           "targetPhrases": [
             {
               "text": "letters",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "wrote",
               "occurrence": 0
             }
           ]
@@ -133,17 +152,6 @@
           "targetPhrases": [
             {
               "text": "and Manasseh",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "inviting them to come",
               "occurrence": 0
             }
           ]
@@ -250,6 +258,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "inviting them",
+          "occurrence": 0,
+          "reason": "Supplied verb and object (rule 34)."
+        },
         {
           "text": "word",
           "occurrence": 0,
@@ -475,8 +488,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "had not",
-              "occurrence": 0
+              "text": "not",
+              "occurrence": 1
             }
           ]
         },
@@ -485,6 +498,10 @@
             14
           ],
           "targetPhrases": [
+            {
+              "text": "had",
+              "occurrence": 2
+            },
             {
               "text": "been gathered",
               "occurrence": 0
@@ -504,12 +521,22 @@
         },
         {
           "sourceTokens": [
-            1,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "unable",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             2
           ],
           "targetPhrases": [
             {
-              "text": "they had been unable",
+              "text": "they had been",
               "occurrence": 0
             }
           ]
@@ -742,7 +769,37 @@
           ],
           "targetPhrases": [
             {
-              "text": "that the people should come",
+              "text": "that",
+              "occurrence": 0
+            },
+            {
+              "text": "should come",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "they had",
+              "occurrence": 0
+            },
+            {
+              "text": "observed it",
               "occurrence": 0
             }
           ]
@@ -826,28 +883,6 @@
         },
         {
           "sourceTokens": [
-            18
-          ],
-          "targetPhrases": [
-            {
-              "text": "they had not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            20
-          ],
-          "targetPhrases": [
-            {
-              "text": "observed it",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             19
           ],
           "targetPhrases": [
@@ -870,7 +905,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "the people",
+          "occurrence": 0,
+          "reason": "Supplied subject (rule 14)."
+        }
+      ]
     },
     "30:6": {
       "sourceText": "וַיֵּלְכוּ֩ הָרָצִ֨ים בָּֽאִגְּר֜וֹת מִיַּ֧ד הַמֶּ֣לֶךְ וְשָׂרָ֗יו בְּכָל־יִשְׂרָאֵל֙ וִֽיהוּדָ֔ה וּכְמִצְוַ֥ת הַמֶּ֖לֶךְ לֵאמֹ֑ר בְּנֵ֣י יִשְׂרָאֵ֗ל שׁ֚וּבוּ אֶל־יְהוָ֗ה אֱלֹהֵי֙ אַבְרָהָם֙ יִצְחָ֣ק וְיִשְׂרָאֵ֔ל וְיָשֹׁב֙ אֶל־הַפְּלֵיטָ֔ה הַנִּשְׁאֶ֣רֶת לָכֶ֔ם מִכַּ֖ף מַלְכֵ֥י אַשּֽׁוּר׃",
@@ -1775,7 +1816,37 @@
           ],
           "targetPhrases": [
             {
-              "text": "He will not",
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "He will",
+              "occurrence": 0
+            },
+            {
+              "text": "turn",
+              "occurrence": 0
+            },
+            {
+              "text": "away",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "face",
               "occurrence": 0
             }
           ]
@@ -1823,36 +1894,15 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            18
-          ],
-          "targetPhrases": [
-            {
-              "text": "turn",
-              "occurrence": 0
-            },
-            {
-              "text": "away",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            19
-          ],
-          "targetPhrases": [
-            {
-              "text": "His face",
-              "occurrence": 0
-            }
-          ]
         }
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "His",
+          "occurrence": 0,
+          "reason": "Supplied possessive; פָּנִים has no suffix (rule 28)."
+        },
         {
           "text": "is",
           "occurrence": 0,
@@ -2251,7 +2301,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and his officials",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "officials",
               "occurrence": 0
             }
           ]
@@ -2304,6 +2358,11 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "Supplied possessive; הַשָּׂרִים has no suffix (rule 28)."
+        },
+        {
           "text": "on the people",
           "occurrence": 0,
           "reason": "English supplies the object of the description of divine power."
@@ -2320,7 +2379,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "gathered",
+              "text": "gathered in",
               "occurrence": 0
             }
           ]
@@ -2331,7 +2390,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in Jerusalem",
+              "text": "Jerusalem",
               "occurrence": 0
             }
           ]
@@ -2515,7 +2574,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and throw them",
+              "text": "and throw",
               "occurrence": 0
             }
           ]
@@ -2589,7 +2648,13 @@
           "reason": "BSB leaves the explicit totality of the set implicit."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "Supplied object (rule 27)."
+        }
+      ]
     },
     "30:15": {
       "sourceText": "וַיִּשְׁחֲט֣וּ הַפֶּ֔סַח בְּאַרְבָּעָ֥ה עָשָׂ֖ר לַחֹ֣דֶשׁ הַשֵּׁנִ֑י וְהַכֹּהֲנִ֨ים וְהַלְוִיִּ֤ם נִכְלְמוּ֙ וַיִּֽתְקַדְּשׁ֔וּ וַיָּבִ֥יאוּ עֹל֖וֹת בֵּ֥ית יְהוָֽה׃",
@@ -2685,16 +2750,9 @@
             {
               "text": "and brought",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
+            },
             {
-              "text": "burnt offerings",
+              "text": "to",
               "occurrence": 0
             }
           ]
@@ -2705,7 +2763,18 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the house",
+              "text": "the house",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "burnt offerings",
               "occurrence": 0
             }
           ]
@@ -2979,7 +3048,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "had not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2989,6 +3058,10 @@
             5
           ],
           "targetPhrases": [
+            {
+              "text": "had",
+              "occurrence": 0
+            },
             {
               "text": "consecrated themselves",
               "occurrence": 0
@@ -3186,7 +3259,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "had not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3197,7 +3270,52 @@
           ],
           "targetPhrases": [
             {
+              "text": "had",
+              "occurrence": 0
+            },
+            {
               "text": "purified themselves",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            21
+          ],
+          "targetPhrases": [
+            {
+              "text": "the LORD",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            22
+          ],
+          "targetPhrases": [
+            {
+              "text": "who",
+              "occurrence": 0
+            },
+            {
+              "text": "good",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            23
+          ],
+          "targetPhrases": [
+            {
+              "text": "May",
+              "occurrence": 0
+            },
+            {
+              "text": "provide atonement",
               "occurrence": 0
             }
           ]
@@ -3314,39 +3432,6 @@
         },
         {
           "sourceTokens": [
-            21
-          ],
-          "targetPhrases": [
-            {
-              "text": "May the LORD",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            22
-          ],
-          "targetPhrases": [
-            {
-              "text": "who is good",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            23
-          ],
-          "targetPhrases": [
-            {
-              "text": "provide atonement",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             24
           ],
           "targetPhrases": [
@@ -3372,6 +3457,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "Supplied copula before the adjective (rule 29)."
+        },
         {
           "text": "everyone",
           "occurrence": 0,
@@ -3917,7 +4007,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their assigned portion",
+              "text": "assigned portion",
               "occurrence": 0
             }
           ]
@@ -4060,7 +4150,13 @@
           "reason": "The direct-object marker has no separate English word."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "Supplied possessive; הַמּוֹעֵד has no suffix (rule 28)."
+        }
+      ]
     },
     "30:23": {
       "sourceText": "וַיִּוָּֽעֲצוּ֙ כָּל־הַקָּהָ֔ל לַעֲשׂ֕וֹת שִׁבְעַ֥ת יָמִ֖ים אֲחֵרִ֑ים וַיַּֽעֲשׂ֥וּ שִׁבְעַת־יָמִ֖ים שִׂמְחָֽה׃",
@@ -4769,7 +4865,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "like this had happened",
+              "text": "like this",
               "occurrence": 0
             }
           ]
@@ -4787,7 +4883,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "had happened",
+          "occurrence": 0,
+          "reason": "Supplied verb (rule 34)."
+        }
+      ]
     },
     "30:27": {
       "sourceText": "וַיָּקֻ֜מוּ הַכֹּהֲנִ֤ים הַלְוִיִּם֙ וַיְבָרֲכ֣וּ אֶת־הָעָ֔ם וַיִּשָּׁמַ֖ע בְּקוֹלָ֑ם וַתָּב֧וֹא תְפִלָּתָ֛ם לִמְע֥וֹן קָדְשׁ֖וֹ לַשָּׁמָֽיִם׃",
@@ -4873,7 +4975,7 @@
               "occurrence": 0
             },
             {
-              "text": "holy dwelling",
+              "text": "dwelling place",
               "occurrence": 0
             }
           ]
@@ -4884,11 +4986,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "His",
-              "occurrence": 0
-            },
-            {
-              "text": "place",
+              "text": "His holy",
               "occurrence": 0
             }
           ]

@@ -176,11 +176,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "would not",
-              "occurrence": 0
-            },
-            {
-              "text": "go out",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -210,6 +206,16 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "would",
+          "occurrence": 0,
+          "reason": "The clause has no verb; BSB supplies \"would … go out\" for \"my soul is not toward\"."
+        },
+        {
+          "text": "go out",
+          "occurrence": 0,
+          "reason": "The clause has no verb; BSB supplies \"would … go out\" for \"my soul is not toward\"."
+        },
         {
           "text": "them",
           "occurrence": 0,
@@ -742,17 +748,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "a horror",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -863,8 +858,19 @@
         },
         {
           "sourceTokens": [
-            5,
-            11
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "a horror",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written לזועה; read לְזַעֲוָה, which BSB renders."
+        },
+        {
+          "sourceTokens": [
+            5
           ],
           "targetPhrases": [
             {
@@ -885,7 +891,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            11
+          ],
+          "reason": "Its sense is in \"because of\", which BSB states once for בִּגְלַל."
+        }
+      ],
       "unmappedTarget": []
     },
     "15:5": {
@@ -993,17 +1006,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "Jerusalem",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -1027,6 +1029,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "O Jerusalem",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1037,13 +1050,7 @@
           "reason": "explanatory transition implicit in the repeated questions"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "15:6": {
       "sourceText": "אַ֣תְּ נָטַ֥שְׁתְּ אֹתִ֛י נְאֻם־יְהוָ֖ה אָח֣וֹר תֵּלֵ֑כִי וָאַ֨ט אֶת־יָדִ֤י עָלַ֙יִךְ֙ וָֽאַשְׁחִיתֵ֔ךְ נִלְאֵ֖יתִי הִנָּחֵֽם׃",
@@ -1176,7 +1183,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "your back",
+              "text": "back",
               "occurrence": 0
             }
           ]
@@ -1201,7 +1208,13 @@
           "reason": "unrendered direct-object marker"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "your",
+          "occurrence": 0,
+          "reason": "The adverb אָחוֹר has no pronoun suffix behind \"your\"."
+        }
+      ]
     },
     "15:7": {
       "sourceText": "וָאֶזְרֵ֥ם בְּמִזְרֶ֖ה בְּשַׁעֲרֵ֣י הָאָ֑רֶץ שִׁכַּ֤לְתִּי אִבַּ֙דְתִּי֙ אֶת־עַמִּ֔י מִדַּרְכֵיהֶ֖ם לוֹא־שָֽׁבוּ׃",
@@ -1268,7 +1281,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and destroy",
+              "text": "destroy",
               "occurrence": 0
             }
           ]
@@ -1331,6 +1344,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The Hebrew joins the two verbs without ו."
+        },
         {
           "text": "who",
           "occurrence": 0,
@@ -1465,21 +1483,6 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "I will make",
-              "occurrence": 0
-            },
-            {
-              "text": "more numerous",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -1514,15 +1517,25 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "I will make",
+              "occurrence": 0
+            },
+            {
+              "text": "more numerous",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "first-person dative incorporated in the causative recast"
-        },
         {
           "tokens": [
             6
@@ -1593,17 +1606,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "will set",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -1615,11 +1617,27 @@
         },
         {
           "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "will set",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written באה; read בָּא, which BSB renders."
+        },
+        {
+          "sourceTokens": [
             7
           ],
           "targetPhrases": [
             {
-              "text": "while it is still",
+              "text": "while",
+              "occurrence": 0
+            },
+            {
+              "text": "still",
               "occurrence": 0
             }
           ]
@@ -1736,7 +1754,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it is",
+          "occurrence": 0,
+          "reason": "supplied subject and copula"
+        }
+      ]
     },
     "15:10": {
       "sourceText": "אֽוֹי־לִ֣י אִמִּ֔י כִּ֣י יְלִדְתִּ֗נִי אִ֥ישׁ רִ֛יב וְאִ֥ישׁ מָד֖וֹן לְכָל־הָאָ֑רֶץ לֹֽא־נָשִׁ֥יתִי וְלֹא־נָֽשׁוּ־בִ֖י כֻּלֹּ֥ה מְקַלְלַֽונִי׃",
@@ -1865,17 +1889,6 @@
         },
         {
           "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "borrowed",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             17
           ],
           "targetPhrases": [
@@ -1932,16 +1945,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            14,
             15
           ],
-          "reason": "Hebrew named speaker is the object of their lending, which BSB recasts as borrowing"
+          "targetPhrases": [
+            {
+              "text": "borrowed",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "yet",
@@ -1972,17 +1990,6 @@
           "targetPhrases": [
             {
               "text": "The LORD",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "I will deliver you",
               "occurrence": 0
             }
           ]
@@ -2087,18 +2094,38 @@
         },
         {
           "sourceTokens": [
-            15
+            4
           ],
           "targetPhrases": [
             {
-              "text": "with",
+              "text": "I will deliver you",
               "occurrence": 0
-            },
+            }
+          ],
+          "note": "Written שרותך; read שֵׁרִיתִיךָ, which BSB renders."
+        },
+        {
+          "sourceTokens": [
+            15
+          ],
+          "targetPhrases": [
             {
               "text": "enemy",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "with",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB reads אֶת as the preposition \"with\"."
         }
       ],
       "unmappedSource": [
@@ -2107,12 +2134,6 @@
             9
           ],
           "reason": "the beneficiary of intercession is implicit in the BSB"
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "object of meeting marked by direct-object particle"
         }
       ],
       "unmappedTarget": [
@@ -2461,7 +2482,7 @@
         {
           "text": "Then I will enslave you",
           "occurrence": 0,
-          "reason": "jer-15-14: BSB follows the enslavement reading attested by Swete"
+          "reason": "jer-15-14: BSB follows the Septuagint, the Syriac and some Hebrew manuscripts here."
         },
         {
           "text": "to",
@@ -2542,17 +2563,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "LORD",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -2586,17 +2596,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9,
             10
           ],
@@ -2609,13 +2608,31 @@
         },
         {
           "sourceTokens": [
-            11
+            2
           ],
           "targetPhrases": [
             {
-              "text": "do",
+              "text": "O LORD",
               "occurrence": 0
-            },
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "do not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
             {
               "text": "take me away",
               "occurrence": 0
@@ -2647,11 +2664,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
         {
           "text": "that",
           "occurrence": 0,
@@ -2709,17 +2721,6 @@
             {
               "text": "became",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "Your words",
-              "occurrence": 1
             }
           ]
         },
@@ -2817,13 +2818,35 @@
         },
         {
           "sourceTokens": [
-            10,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "Your words",
+              "occurrence": 1
+            }
+          ],
+          "note": "Written דבריך (your words), which BSB renders; read דְבָרְךָ (your word)."
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "bear",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             12
           ],
           "targetPhrases": [
             {
-              "text": "I bear",
-              "occurrence": 0
+              "text": "I",
+              "occurrence": 1
             }
           ]
         },
@@ -2833,20 +2856,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "15:17": {
       "sourceText": "לֹֽא־יָשַׁ֥בְתִּי בְסוֹד־מְשַׂחֲקִ֖ים וָֽאֶעְלֹ֑ז מִפְּנֵ֤י יָֽדְךָ֙ בָּדָ֣ד יָשַׁ֔בְתִּי כִּֽי־זַ֖עַם מִלֵּאתָֽנִי׃",
@@ -2909,28 +2926,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "with indignation",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "You have filled me",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             0
           ],
           "targetPhrases": [
@@ -2968,12 +2963,44 @@
         },
         {
           "sourceTokens": [
-            5,
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "indignation",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "You have filled me with",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "Because",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "Because Your hand was on me",
+              "text": "Your hand",
               "occurrence": 0
             }
           ]
@@ -2981,6 +3008,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "was on me",
+          "occurrence": 0,
+          "reason": "supplied verb and object"
+        },
         {
           "text": "with them",
           "occurrence": 0,

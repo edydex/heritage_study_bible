@@ -172,7 +172,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the fourth",
+              "text": "the fourth",
               "occurrence": 0
             }
           ]
@@ -183,10 +183,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "month",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ל of לַחֹדֶשׁ gives \"of\" (rule 16)."
         }
       ],
       "unmappedSource": [
@@ -1157,14 +1162,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "they had",
-              "occurrence": 0
-            },
-            {
               "text": "hands",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וידו \"his hands\"; read וִידֵי \"hands of\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1206,6 +1208,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "they had",
+          "occurrence": 0,
+          "reason": "supplied verb; the clause has no verb or ל of possession"
+        },
         {
           "text": "living creatures",
           "occurrence": 0,
@@ -1581,10 +1588,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "each",
+              "text": "each had",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ל of לְאִישׁ \"to each\" gives \"had\", as לְאַרְבַּעְתָּם in 1:8."
         },
         {
           "sourceTokens": [
@@ -1666,11 +1674,6 @@
           "text": "were",
           "occurrence": 0,
           "reason": "supplied copula"
-        },
-        {
-          "text": "had",
-          "occurrence": 0,
-          "reason": "supplied verb"
         },
         {
           "text": "wings",
@@ -1786,8 +1789,7 @@
         {
           "sourceTokens": [
             5,
-            6,
-            8
+            6
           ],
           "targetPhrases": [
             {
@@ -1798,18 +1800,35 @@
         },
         {
           "sourceTokens": [
-            7,
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "would",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             10
           ],
           "targetPhrases": [
             {
-              "text": "would go",
+              "text": "go",
               "occurrence": 0
             }
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            8
+          ],
+          "reason": "The resumptive שָׁמָּה \"there\" is covered by \"Wherever\"."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "creature",
@@ -2849,8 +2868,7 @@
         {
           "sourceTokens": [
             0,
-            1,
-            3
+            1
           ],
           "targetPhrases": [
             {
@@ -2861,18 +2879,34 @@
         },
         {
           "sourceTokens": [
-            2,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "would",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "would go",
+              "text": "go",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "The resumptive שָׁם \"there\" is covered by \"Wherever\"."
+        },
         {
           "tokens": [
             7,
@@ -2999,14 +3033,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "When",
-              "occurrence": 0
-            },
-            {
-              "text": "moved",
+              "text": "When the creatures moved",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix of בְּלֶכְתָּם \"their going\" (rule 36)."
         },
         {
           "sourceTokens": [
@@ -3029,10 +3060,15 @@
               "occurrence": 0
             },
             {
+              "text": "the creatures",
+              "occurrence": 1
+            },
+            {
               "text": "stood still",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix of וּבְעָמְדָם \"and in their standing\" (rule 36)."
         },
         {
           "sourceTokens": [
@@ -3055,38 +3091,28 @@
               "occurrence": 0
             },
             {
+              "text": "the creatures",
+              "occurrence": 2
+            },
+            {
               "text": "rose",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix of וּבְהִנָּשְׂאָם \"and in their rising\" (rule 36)."
         }
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "the creatures",
-          "occurrence": 0,
-          "reason": "English identifies the implied first movers"
-        },
         {
           "text": "the wheels",
           "occurrence": 0,
           "reason": "English identifies the responding movers"
         },
         {
-          "text": "the creatures",
-          "occurrence": 1,
-          "reason": "English identifies the implied subject of standing"
-        },
-        {
           "text": "the wheels",
           "occurrence": 1,
           "reason": "English identifies the responding wheels"
-        },
-        {
-          "text": "the creatures",
-          "occurrence": 2,
-          "reason": "English identifies the implied subject of rising"
         },
         {
           "text": "was",
@@ -3127,6 +3153,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "expanse",
               "occurrence": 0
             }
@@ -3138,7 +3168,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of an awesome",
+              "text": "an awesome",
               "occurrence": 0
             }
           ]
@@ -3178,7 +3208,7 @@
         },
         {
           "sourceTokens": [
-            9
+            1
           ],
           "targetPhrases": [
             {
@@ -3189,7 +3219,7 @@
         },
         {
           "sourceTokens": [
-            10
+            2
           ],
           "targetPhrases": [
             {
@@ -3208,10 +3238,10 @@
         },
         {
           "tokens": [
-            1,
-            2
+            9,
+            10
           ],
-          "reason": "repeated position of the expanse expressed once in the BSB"
+          "reason": "The repeated position עַל־רָאשֵׁיהֶם \"over their heads\" is stated once, on עַל־רָאשֵׁי (rule 42)."
         }
       ],
       "unmappedTarget": [
@@ -3469,10 +3499,15 @@
               "occurrence": 0
             },
             {
+              "text": "the creatures",
+              "occurrence": 0
+            },
+            {
               "text": "moved",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of the suffix of בְּלֶכְתָּם \"in their going\" (rule 36)."
         },
         {
           "sourceTokens": [
@@ -3576,13 +3611,7 @@
           "reason": "unrendered direct-object marker"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "the creatures",
-          "occurrence": 0,
-          "reason": "supplied identification of the movers"
-        }
-      ]
+      "unmappedTarget": []
     },
     "1:25": {
       "sourceText": "וַיְהִי־ק֕וֹל מֵעַ֕ל לָרָקִ֖יעַ אֲשֶׁ֣ר עַל־רֹאשָׁ֑ם בְּעָמְדָּֿ֖ם תְּרַפֶּ֥ינָה כַנְפֵיהֶֽן׃",
@@ -4236,7 +4265,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "And when I saw it",
+              "text": "And when I saw",
               "occurrence": 0
             }
           ]
@@ -4287,8 +4316,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            7
+            0
           ],
           "targetPhrases": [
             {
@@ -4346,6 +4374,12 @@
       "unmappedSource": [
         {
           "tokens": [
+            7
+          ],
+          "reason": "כֵּן \"so\" resumes the comparison that \"like that\" renders."
+        },
+        {
+          "tokens": [
             2,
             3
           ],
@@ -4353,6 +4387,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "supplied object (rule 27)"
+        },
         {
           "text": "Him",
           "occurrence": 0,

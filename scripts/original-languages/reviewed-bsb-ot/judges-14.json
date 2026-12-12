@@ -55,7 +55,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "where he saw",
+              "text": "he saw",
               "occurrence": 0
             }
           ]
@@ -74,6 +74,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "where",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders the repeated “in Timnah” by the relative “where”."
         },
         {
           "sourceTokens": [
@@ -98,14 +110,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "The repeated place name is expressed once."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "14:2": {
@@ -1029,7 +1034,8 @@
               "text": "and he tore the lion apart",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "“the lion” renders the verb's object suffix."
         },
         {
           "sourceTokens": [
@@ -1742,17 +1748,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "to",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -1845,12 +1840,19 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            2
+          ],
+          "reason": "The direction is carried by the supplied “to visit”."
+        }
+      ],
       "unmappedTarget": [
         {
-          "text": "visit",
+          "text": "to visit",
           "occurrence": 0,
-          "reason": "Supplied purpose of going to the woman."
+          "reason": "Supplied purpose of going to the woman; its “to” is the infinitive marker."
         }
       ]
     },
@@ -2072,7 +2074,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "seven",
+              "text": "the seven",
               "occurrence": 0
             }
           ]
@@ -2191,7 +2193,7 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "within the",
+          "text": "within",
           "occurrence": 0,
           "reason": "Supplied limit on the time allowed to solve the riddle."
         }
@@ -2208,18 +2210,6 @@
           "targetPhrases": [
             {
               "text": "But if",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1,
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "you cannot",
               "occurrence": 0
             }
           ]
@@ -2363,6 +2353,28 @@
           "targetPhrases": [
             {
               "text": "Let us hear it",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "you",
               "occurrence": 0
             }
           ]
@@ -3164,6 +3176,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "the",
+              "occurrence": 0
+            },
+            {
               "text": "seven",
               "occurrence": 0
             }
@@ -3174,10 +3190,6 @@
             3
           ],
           "targetPhrases": [
-            {
-              "text": "the",
-              "occurrence": 0
-            },
             {
               "text": "days",
               "occurrence": 0

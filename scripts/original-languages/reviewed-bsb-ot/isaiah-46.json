@@ -95,7 +95,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "are burdensome",
+              "text": "burdensome",
               "occurrence": 0
             }
           ]
@@ -144,6 +144,11 @@
       ],
       "unmappedTarget": [
         {
+          "text": "are",
+          "occurrence": 0,
+          "reason": "English supplies the copula before the participle rendered as an adjective"
+        },
+        {
           "text": "weigh down",
           "occurrence": 0,
           "reason": "English supplies the action of burdening the animals"
@@ -188,8 +193,7 @@
         },
         {
           "sourceTokens": [
-            3,
-            4
+            3
           ],
           "targetPhrases": [
             {
@@ -269,7 +273,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            4
+          ],
+          "reason": "Its sense “able” is in “unable” on לֹא (rule 62)."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "The gods",
@@ -431,20 +442,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English marks the address to the house of Jacob"
-        }
-      ]
+      "unmappedTarget": []
     },
     "46:4": {
       "sourceText": "וְעַד־זִקְנָה֙ אֲנִ֣י ה֔וּא וְעַד־שֵיבָ֖ה אֲנִ֣י אֶסְבֹּ֑ל אֲנִ֤י עָשִׂ֙יתִי֙ וַאֲנִ֣י אֶשָּׂ֔א וַאֲנִ֥י אֶסְבֹּ֖ל וַאֲמַלֵּֽט׃",
@@ -493,7 +498,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you turn gray",
+              "text": "turn gray",
               "occurrence": 0
             }
           ]
@@ -626,6 +631,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "you",
+          "occurrence": 1,
+          "reason": "English supplies the subject of turning gray; שֵׂיבָה has no suffix"
+        },
         {
           "text": "your",
           "occurrence": 0,
@@ -825,7 +835,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "so they can bow down",
+              "text": "they can bow down",
               "occurrence": 0
             }
           ]
@@ -893,6 +903,11 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
+          "text": "so",
+          "occurrence": 0,
+          "reason": "English supplies the purpose link; יִסְגְּדוּ has no conjunction"
+        },
+        {
           "text": "their",
           "occurrence": 0,
           "reason": "English supplies the owner of the bags"
@@ -909,7 +924,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and carry it along",
+              "text": "carry it along",
               "occurrence": 0
             }
           ]
@@ -1120,6 +1135,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "English supplies the connective; יִסְבְּלֻהוּ has no ו"
+        },
         {
           "text": "their",
           "occurrence": 0,
@@ -1615,7 +1635,8 @@
               "text": "for My purpose",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written עצתו; read עֲצָתִי, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1771,20 +1792,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "stubborn people",
+              "text": "you stubborn people",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "you",
-          "occurrence": 0,
-          "reason": "English marks the direct address to the stubborn"
-        }
-      ]
+      "unmappedTarget": []
     },
     "46:13": {
       "sourceText": "קֵרַ֤בְתִּי צִדְקָתִי֙ לֹ֣א תִרְחָ֔ק וּתְשׁוּעָתִ֖י לֹ֣א תְאַחֵ֑ר וְנָתַתִּ֤י בְצִיּוֹן֙ תְּשׁוּעָ֔ה לְיִשְׂרָאֵ֖ל תִּפְאַרְתִּֽי׃",

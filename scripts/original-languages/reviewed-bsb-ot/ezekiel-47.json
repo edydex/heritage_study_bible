@@ -737,22 +737,26 @@
         },
         {
           "sourceTokens": [
-            8
+            9
           ],
           "targetPhrases": [
             {
-              "text": "and led me",
+              "text": "water",
               "occurrence": 1
             }
           ]
         },
         {
           "sourceTokens": [
-            9
+            8
           ],
           "targetPhrases": [
             {
-              "text": "water",
+              "text": "and led me",
+              "occurrence": 1
+            },
+            {
+              "text": "through",
               "occurrence": 1
             }
           ]
@@ -776,11 +780,6 @@
           "text": "cubits",
           "occurrence": 1,
           "reason": "repeated unit carried forward from the preceding verse"
-        },
-        {
-          "text": "through",
-          "occurrence": 1,
-          "reason": "supplied preposition of the crossing"
         }
       ]
     },
@@ -889,28 +888,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "deep enough for swimming",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             12
           ],
           "targetPhrases": [
@@ -967,6 +944,19 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10,
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "deep enough for swimming",
+              "occurrence": 0
+            }
+          ],
+          "note": "מֵי שָׂחוּ, water to swim in."
         }
       ],
       "unmappedSource": [],
@@ -990,6 +980,11 @@
           "text": "on foot",
           "occurrence": 0,
           "reason": "supplied means of crossing"
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "English supplies a connective; מֵי has no ו."
         }
       ]
     },
@@ -1069,7 +1064,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "back",
+              "text": "back to",
               "occurrence": 0
             }
           ]
@@ -1080,7 +1075,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the bank",
+              "text": "the bank",
               "occurrence": 0
             }
           ]
@@ -1348,17 +1343,6 @@
         },
         {
           "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "into",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             16
           ],
           "targetPhrases": [
@@ -1366,18 +1350,8 @@
               "text": "becomes fresh",
               "occurrence": 0
             }
-          ]
-        },
-        {
-          "sourceTokens": [
-            12
           ],
-          "targetPhrases": [
-            {
-              "text": "the Sea",
-              "occurrence": 0
-            }
-          ]
+          "note": "Written ונרפאו; read וְנִרְפּוּ; both mean are healed, which BSB renders becomes fresh."
         },
         {
           "sourceTokens": [
@@ -1389,20 +1363,32 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "into the Sea",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            14
-          ],
-          "reason": "second Sea folded into its first rendering"
-        },
-        {
-          "tokens": [
             15
           ],
           "reason": "outflow implicit in empties"
+        },
+        {
+          "tokens": [
+            13,
+            14
+          ],
+          "reason": "The second אֶל־הַיָּמָּה repeats the first into the Sea."
         }
       ],
       "unmappedTarget": [
@@ -1485,17 +1471,6 @@
         },
         {
           "sourceTokens": [
-            23
-          ],
-          "targetPhrases": [
-            {
-              "text": "will flourish",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             24
           ],
           "targetPhrases": [
@@ -1529,44 +1504,11 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "of",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "creatures",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
               "text": "living",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "swarms",
               "occurrence": 0
             }
           ]
@@ -1644,6 +1586,44 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "creatures",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "swarms of",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            23
+          ],
+          "targetPhrases": [
+            {
+              "text": "so",
+              "occurrence": 0
+            },
+            {
+              "text": "will flourish",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1688,11 +1668,6 @@
           "text": "the waters",
           "occurrence": 0,
           "reason": "supplied explicit subject of becoming fresh, as object of the English causative paraphrase"
-        },
-        {
-          "text": "so",
-          "occurrence": 0,
-          "reason": "supplied result connective"
         }
       ]
     },
@@ -1709,7 +1684,8 @@
               "text": "will stand",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written יעמדו, they will stand, which BSB renders; read עָמְדוּ."
         },
         {
           "sourceTokens": [
@@ -1769,33 +1745,11 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "their nets",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15
           ],
           "targetPhrases": [
             {
               "text": "like the fish",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "Sea",
               "occurrence": 0
             }
           ]
@@ -1851,23 +1805,49 @@
         },
         {
           "sourceTokens": [
-            17
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the Great",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             18,
             19
           ],
           "targetPhrases": [
             {
               "text": "many",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "nets",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
+              "text": "Sea",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "the Great",
               "occurrence": 0
             }
           ]
@@ -1892,6 +1872,11 @@
           "text": "to catch",
           "occurrence": 0,
           "reason": "supplied purpose for spreading the nets"
+        },
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "English supplies the possessive; לַחֲרָמִים has no suffix."
         }
       ]
     },
@@ -1899,17 +1884,6 @@
       "sourceText": "בצאתו וּגְבָאָ֛יו וְלֹ֥א יֵרָפְא֖וּ לְמֶ֥לַח נִתָּֽנוּ׃",
       "targetText": "But the swamps and marshes will not become fresh; they will be left for salt.",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "But the swamps",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             1
@@ -1968,27 +1942,33 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "the swamps",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written בצאתו; read בִּצֹּאתָיו, its swamps; both give the swamps."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "But",
+          "occurrence": 0,
+          "reason": "English supplies a connective; the clause has no ו."
+        }
+      ]
     },
     "47:12": {
       "sourceText": "וְעַל־הַנַּ֣חַל יַעֲלֶ֣ה עַל־שְׂפָת֣וֹ מִזֶּ֣ה׀ וּמִזֶּ֣ה׀ כָּל־עֵֽץ־מַ֠אֲכָל לֹא־יִבּ֨וֹל עָלֵ֜הוּ וְלֹֽא־יִתֹּ֣ם פִּרְי֗וֹ לָֽחֳדָשָׁיו֙ יְבַכֵּ֔ר כִּ֣י מֵימָ֔יו מִן־הַמִּקְדָּ֖שׁ הֵ֣מָּה יֽוֹצְאִ֑ים והיו פִרְיוֹ֙ לְמַֽאֲכָ֔ל וְעָלֵ֖הוּ לִתְרוּפָֽה׃",
       "targetText": "Along both banks of the river, fruit trees of all kinds will grow. Their leaves will not wither, and their fruit will not fail. Each month they will bear fruit, because the water from the sanctuary flows to them. Their fruit will be used for food and their leaves for healing.”",
       "groups": [
-        {
-          "sourceTokens": [
-            0,
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "Along",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             1
@@ -2275,6 +2255,18 @@
               "text": "will be",
               "occurrence": 0
             }
+          ],
+          "note": "Written והיו, and they will be; read וְהָיָה, and it will be; both give will be."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Along",
+              "occurrence": 0
+            }
           ]
         }
       ],
@@ -2284,6 +2276,12 @@
             22
           ],
           "reason": "independent subject implicit in the earlier noun water"
+        },
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "The second עַל repeats the first before its bank."
         }
       ],
       "unmappedTarget": [
@@ -2516,28 +2514,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "equally",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "among them",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -2615,21 +2591,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "I swore",
-              "occurrence": 0
-            },
-            {
-              "text": "uplifted",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -2649,6 +2610,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "equally among them",
+              "occurrence": 0
+            }
+          ],
+          "note": "אִישׁ כְּאָחִיו, each like his brother."
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "I swore with an uplifted",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -2659,13 +2644,7 @@
           "reason": "unrendered direct-object marker"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "with an",
-          "occurrence": 0,
-          "reason": "supplied English introduction of the hand"
-        }
-      ]
+      "unmappedTarget": []
     },
     "47:15": {
       "sourceText": "וְזֶ֖ה גְּב֣וּל הָאָ֑רֶץ לִפְאַ֨ת צָפ֜וֹנָה מִן־הַיָּ֧ם הַגָּד֛וֹל הַדֶּ֥רֶךְ חֶתְלֹ֖ן לְב֥וֹא צְדָֽדָה׃",
@@ -2717,13 +2696,13 @@
             9,
             11
           ],
-          "reason": "shared boundary wording printed in BSB 47:16, outside this verse pair"
+          "reason": "BSB renders these words in 47:16, which carries the rest of this verse."
         },
         {
           "tokens": [
             10
           ],
-          "reason": "variant place ezek-47-15: the builder reserves the entrance anchor for the Septuagint addition of Hamath, printed in BSB 47:16"
+          "reason": "ezek-47-15: BSB follows the Septuagint's Lebo-hamath here, printed in its 47:16."
         }
       ],
       "unmappedTarget": [
@@ -2745,17 +2724,6 @@
           "targetPhrases": [
             {
               "text": "Berothah",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "and Sibraim",
               "occurrence": 0
             }
           ]
@@ -2881,6 +2849,17 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "Sibraim",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -2898,21 +2877,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "On the north side it will extend from the Great Sea by way of Hethlon",
-          "occurrence": 0,
-          "reason": "boundary material has Hebrew anchors in 47:15, outside this verse pair"
-        },
-        {
-          "text": "through Lebo-hamath",
-          "occurrence": 0,
-          "reason": "variant place ezek-47-15: shared entrance and added Hamath follow the Septuagint, printed here"
-        },
-        {
-          "text": "to Zedad",
-          "occurrence": 0,
-          "reason": "Zedad stands in Hebrew 47:15"
-        },
         {
           "text": "as far as",
           "occurrence": 0,
@@ -2932,6 +2896,26 @@
           "text": "on",
           "occurrence": 0,
           "reason": "supplied location of the relative clause"
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "English supplies the list connective; סִבְרַיִם has no ו."
+        },
+        {
+          "text": "On the north side it will extend from the Great Sea by way of Hethlon",
+          "occurrence": 0,
+          "reason": "These words render Hebrew 47:15, which BSB carries into this verse."
+        },
+        {
+          "text": "through Lebo-hamath",
+          "occurrence": 0,
+          "reason": "ezek-47-15: BSB follows the Septuagint's Lebo-hamath."
+        },
+        {
+          "text": "to Zedad",
+          "occurrence": 0,
+          "reason": "These words render צְדָדָה in Hebrew 47:15."
         }
       ]
     },
@@ -3045,30 +3029,6 @@
         },
         {
           "sourceTokens": [
-            8,
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "along",
-              "occurrence": 0
-            },
-            {
-              "text": "the northern",
-              "occurrence": 0
-            },
-            {
-              "text": "to",
-              "occurrence": 1
-            },
-            {
-              "text": "the north",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             13
           ],
           "targetPhrases": [
@@ -3090,6 +3050,32 @@
             {
               "text": "northern",
               "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "along",
+              "occurrence": 0
+            },
+            {
+              "text": "the northern",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "to the north",
+              "occurrence": 0
             }
           ]
         }
@@ -3386,17 +3372,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "and along the Brook",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -3507,6 +3482,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "along the Brook",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -3538,6 +3524,11 @@
           "text": "of Egypt",
           "occurrence": 0,
           "reason": "supplied geographical identification"
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "English supplies a connective; נַחֲלָה has no ו."
         }
       ]
     },
@@ -3860,17 +3851,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "and who",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -3991,6 +3971,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "who",
+              "occurrence": 1
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -4001,7 +3992,13 @@
           "reason": "repeated location implicit in the earlier among you"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "English supplies a connective; אֲשֶׁר has no ו."
+        }
+      ]
     },
     "47:23": {
       "sourceText": "וְהָיָ֣ה בַשֵּׁ֔בֶט אֲשֶׁר־גָּ֥ר הַגֵּ֖ר אִתּ֑וֹ שָׁ֚ם תִּתְּנ֣וּ נַחֲלָת֔וֹ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃",

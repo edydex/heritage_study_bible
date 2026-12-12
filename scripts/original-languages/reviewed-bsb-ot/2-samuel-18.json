@@ -85,20 +85,26 @@
         },
         {
           "sourceTokens": [
-            8,
-            10
+            8
           ],
           "targetPhrases": [
             {
               "text": "commanders",
               "occurrence": 0
-            },
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
             {
               "text": "and",
               "occurrence": 1
             }
           ],
-          "note": "The English reverses the order and gives the governing noun only once."
+          "note": "BSB states the repeated commanders once (rule 42)."
         },
         {
           "sourceTokens": [
@@ -1217,7 +1223,7 @@
               "occurrence": 0
             },
             {
-              "text": "marched",
+              "text": "marched into",
               "occurrence": 0
             }
           ]
@@ -1228,7 +1234,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "into the field",
+              "text": "the field",
               "occurrence": 0
             }
           ]
@@ -1772,7 +1778,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Absalom’s head",
+              "text": "head",
               "occurrence": 0
             }
           ]
@@ -1968,6 +1974,11 @@
           "text": "his",
           "occurrence": 0,
           "reason": "English supplies the rider as possessor of the mule."
+        },
+        {
+          "text": "Absalom’s",
+          "occurrence": 0,
+          "reason": "BSB names Absalom for the suffix of רֹאשׁוֹ."
         }
       ]
     },
@@ -2763,7 +2774,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "would have abandoned me",
+              "text": "would have abandoned",
               "occurrence": 0
             }
           ],
@@ -2771,7 +2782,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "me",
+          "occurrence": 0,
+          "reason": "BSB supplies the object of abandoned."
+        }
+      ]
     },
     "18:14": {
       "sourceText": "וַיֹּ֣אמֶר יוֹאָ֔ב לֹא־כֵ֖ן אֹחִ֣ילָה לְפָנֶ֑יךָ וַיִּקַּח֩ שְׁלֹשָׁ֨ה שְׁבָטִ֜ים בְּכַפּ֗וֹ וַיִּתְקָעֵם֙ בְּלֵ֣ב אַבְשָׁל֔וֹם עוֹדֶ֥נּוּ חַ֖י בְּלֵ֥ב הָאֵלָֽה׃",
@@ -2908,7 +2925,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "while he was still",
+              "text": "he",
+              "occurrence": 1
+            },
+            {
+              "text": "still",
               "occurrence": 0
             }
           ]
@@ -2965,7 +2986,18 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "while",
+          "occurrence": 0,
+          "reason": "BSB supplies the connective of the circumstantial clause."
+        },
+        {
+          "text": "was",
+          "occurrence": 0,
+          "reason": "BSB supplies the copula; עוֹדֶנּוּ has no verb."
+        }
+      ]
     },
     "18:15": {
       "sourceText": "וַיָּסֹ֙בּוּ֙ עֲשָׂרָ֣ה נְעָרִ֔ים נֹשְׂאֵ֖י כְּלֵ֣י יוֹאָ֑ב וַיַּכּ֥וּ אֶת־אַבְשָׁל֖וֹם וַיְמִיתֻֽהוּ׃",
@@ -3164,7 +3196,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their pursuit",
+              "text": "pursuit",
               "occurrence": 0
             }
           ]
@@ -3244,7 +3276,13 @@
           "reason": "Direct-object marker without separate English wording."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; מִרְדֹף has no suffix."
+        }
+      ]
     },
     "18:17": {
       "sourceText": "וַיִּקְח֣וּ אֶת־אַבְשָׁל֗וֹם וַיַּשְׁלִ֨יכוּ אֹת֤וֹ בַיַּ֙עַר֙ אֶל־הַפַּ֣חַת הַגָּד֔וֹל וַיַּצִּ֧בוּ עָלָ֛יו גַּל־אֲבָנִ֖ים גָּד֣וֹל מְאֹ֑ד וְכָל־יִשְׂרָאֵ֔ל נָ֖סוּ אִ֥ישׁ לאהלו׃",
@@ -3633,6 +3671,7 @@
         },
         {
           "sourceTokens": [
+            20,
             21
           ],
           "targetPhrases": [
@@ -3730,7 +3769,7 @@
               "occurrence": 0
             },
             {
-              "text": "it is called",
+              "text": "is called",
               "occurrence": 0
             }
           ]
@@ -3745,6 +3784,18 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            23
+          ],
+          "targetPhrases": [
+            {
+              "text": "it",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB makes לָהּ, to it, the subject of the passive."
         }
       ],
       "unmappedSource": [
@@ -3765,18 +3816,6 @@
             7
           ],
           "reason": "The relative particle introducing the location of the pillar is implicit in the English construction."
-        },
-        {
-          "tokens": [
-            20
-          ],
-          "reason": "Named it after his name is recast as gave the pillar his name."
-        },
-        {
-          "tokens": [
-            23
-          ],
-          "reason": "The dative to it is recast as the subject it of the passive."
         }
       ],
       "unmappedTarget": []
@@ -4454,7 +4493,8 @@
         },
         {
           "sourceTokens": [
-            18
+            18,
+            19
           ],
           "targetPhrases": [
             {
@@ -4599,14 +4639,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "The demonstrative adds emphasis to why without separate wording in English."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "18:23": {
@@ -4930,16 +4963,14 @@
         },
         {
           "sourceTokens": [
-            12,
-            14
+            12
           ],
           "targetPhrases": [
             {
               "text": "looked out",
               "occurrence": 0
             }
-          ],
-          "note": "The BSB gives one predicate for the lifting of the watchman's eyes."
+          ]
         },
         {
           "sourceTokens": [
@@ -4965,6 +4996,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            14
+          ],
+          "reason": "The sense of his eyes is in looked out, with the object marker between (rule 49)."
+        },
         {
           "tokens": [
             13
@@ -5698,7 +5735,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Blessed",
+              "text": "Blessed be",
               "occurrence": 0
             }
           ]
@@ -5841,13 +5878,7 @@
           "reason": "Direct-object markers without separate English wording."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "be",
-          "occurrence": 0,
-          "reason": "English supplies the optative copula in the blessing."
-        }
-      ]
+      "unmappedTarget": []
     },
     "18:29": {
       "sourceText": "וַיֹּ֣אמֶר הַמֶּ֔לֶךְ שָׁל֥וֹם לַנַּ֖עַר לְאַבְשָׁל֑וֹם וַיֹּ֣אמֶר אֲחִימַ֡עַץ רָאִיתִי֩ הֶהָמ֨וֹן הַגָּד֜וֹל לִ֠שְׁלֹחַ אֶת־עֶ֨בֶד הַמֶּ֤לֶךְ יוֹאָב֙ וְאֶת־עַבְדֶּ֔ךָ וְלֹ֥א יָדַ֖עְתִּי מָֽה׃",
@@ -6143,7 +6174,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and stand",
+              "text": "stand",
               "occurrence": 0
             }
           ]
@@ -6161,25 +6192,26 @@
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
               "text": "So he stepped aside",
               "occurrence": 0
             }
-          ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            6
           ],
-          "reason": "Standing is implicit after the English reports stepping aside."
+          "note": "Turned aside and stood is rendered by one verb (rule 57)."
         }
       ],
-      "unmappedTarget": []
+      "unmappedSource": [],
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB supplies the conjunction; the two imperatives stand without ו."
+        }
+      ]
     },
     "18:31": {
       "sourceText": "וְהִנֵּ֥ה הַכּוּשִׁ֖י בָּ֑א וַיֹּ֣אמֶר הַכּוּשִׁ֗י יִתְבַּשֵּׂר֙ אֲדֹנִ֣י הַמֶּ֔לֶךְ כִּֽי־שְׁפָטְךָ֤ יְהוָה֙ הַיּ֔וֹם מִיַּ֖ד כָּל־הַקָּמִ֥ים עָלֶֽיךָ׃",
@@ -6517,7 +6549,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to harm you",
+              "text": "to harm",
               "occurrence": 0
             }
           ]
@@ -6585,6 +6617,11 @@
           "text": "Is",
           "occurrence": 0,
           "reason": "English supplies a copula in the question about Absalom."
+        },
+        {
+          "text": "you",
+          "occurrence": 1,
+          "reason": "BSB supplies the object of harm."
         }
       ]
     },
@@ -6807,17 +6844,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "my son",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15,
             16
           ],
@@ -6831,29 +6857,29 @@
         },
         {
           "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "O my son",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             20
           ],
           "targetPhrases": [
             {
-              "text": "Absalom",
-              "occurrence": 2
+              "text": "O Absalom",
+              "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English supplies a marker for the first direct address."
-        },
-        {
-          "text": "O",
-          "occurrence": 1,
-          "reason": "English supplies a marker for the last direct address."
-        }
-      ]
+      "unmappedTarget": []
     }
   }
 }

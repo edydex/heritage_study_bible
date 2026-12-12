@@ -164,6 +164,10 @@
             {
               "text": "came",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 0
             }
           ]
         },
@@ -185,7 +189,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Bethel",
+              "text": "Bethel",
               "occurrence": 0
             }
           ]
@@ -2001,8 +2005,7 @@
         },
         {
           "sourceTokens": [
-            11,
-            13
+            11
           ],
           "targetPhrases": [
             {
@@ -2024,6 +2027,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            13
+          ],
+          "reason": "זָכָר (male) repeats אִישׁ, which BSB states once (rule 42)."
+        },
         {
           "tokens": [
             19
@@ -2131,8 +2140,7 @@
         },
         {
           "sourceTokens": [
-            3,
-            10
+            3
           ],
           "targetPhrases": [
             {
@@ -2155,6 +2163,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            10
+          ],
+          "reason": "וַיִּקְרְאוּ (and proclaimed) repeats the speaking, which BSB states once as “a message” (rule 42)."
+        },
         {
           "tokens": [
             11
@@ -2817,18 +2831,6 @@
         },
         {
           "sourceTokens": [
-            1,
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "cannot",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -2860,6 +2862,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -2868,6 +2881,12 @@
             11
           ],
           "reason": "The speech verb is implicit after sworn."
+        },
+        {
+          "tokens": [
+            2
+          ],
+          "reason": "The ability verb has no English of its own besides \"cannot\" on לֹא; its subject \"we\" is on וַאֲנַחְנוּ (rule 62)."
         }
       ],
       "unmappedTarget": []
@@ -2882,6 +2901,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "But",
+              "occurrence": 0
+            },
+            {
               "text": "they said",
               "occurrence": 0
             }
@@ -2893,7 +2916,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "But look",
+              "text": "look",
               "occurrence": 0
             }
           ]
@@ -3088,7 +3111,8 @@
               "text": "So they commanded",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ויצו; read וַיְצַוּוּ (they commanded), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3285,6 +3309,10 @@
             {
               "text": "and go",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 2
             }
           ]
         },
@@ -3294,7 +3322,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the land",
+              "text": "the land",
               "occurrence": 0
             }
           ]
@@ -3455,7 +3483,8 @@
               "text": "to complain",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written לרוב, read לָרִיב, both “to contend”, which BSB renders “to complain”."
         },
         {
           "sourceTokens": [
@@ -3569,13 +3598,23 @@
         },
         {
           "sourceTokens": [
-            10,
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "Do us a favor by helping",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             11
           ],
           "targetPhrases": [
             {
-              "text": "Do us a favor by helping them",
-              "occurrence": 0
+              "text": "them",
+              "occurrence": 1
             }
           ]
         },
@@ -4133,6 +4172,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "what",
+              "occurrence": 0
+            },
+            {
               "text": "right",
               "occurrence": 0
             }
@@ -4164,9 +4207,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "what was",
-          "occurrence": 0,
-          "reason": "BSB supplies a relative and copula for the substantival adjective."
+          "text": "was",
+          "occurrence": 1,
+          "reason": "Supplied copula before “right”, as in 17:6."
         }
       ]
     }

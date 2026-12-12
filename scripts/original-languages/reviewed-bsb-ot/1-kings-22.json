@@ -290,7 +290,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Do you not know",
+              "text": "Do you",
+              "occurrence": 0
+            },
+            {
+              "text": "know",
               "occurrence": 0
             }
           ]
@@ -405,22 +409,27 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             1,
             2
           ],
-          "reason": "BSB uses a relative for the king of Israel named in the preceding verse."
+          "targetPhrases": [
+            {
+              "text": "who",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders \"the king of Israel\" as the relative pronoun (rule 36)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "who",
+          "text": "not",
           "occurrence": 0,
-          "reason": "BSB supplies the relative subject."
+          "reason": "BSB supplies the rhetorical negation, as in 21:7."
         },
         {
           "text": "is",
@@ -435,14 +444,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
               "text": "So he asked",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent \"to\" is absorbed by \"asked\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -614,10 +625,9 @@
       "unmappedSource": [
         {
           "tokens": [
-            1,
             10
           ],
-          "reason": "English treats the addressees as direct objects of asked and answered."
+          "reason": "English treats the addressee as the direct object of answered."
         }
       ],
       "unmappedTarget": [
@@ -1302,7 +1312,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "should not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1428,10 +1438,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "should",
+              "occurrence": 0
+            },
+            {
               "text": "say",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The modal goes with the verb in a prohibition (rule 56)."
         }
       ],
       "unmappedSource": [
@@ -1704,10 +1719,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Dressed",
+              "text": "Dressed in",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The verb takes the preposition for its object (rule 55)."
         },
         {
           "sourceTokens": [
@@ -1813,10 +1829,6 @@
             10
           ],
           "targetPhrases": [
-            {
-              "text": "in",
-              "occurrence": 0
-            },
             {
               "text": "attire",
               "occurrence": 0
@@ -2100,10 +2112,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Go up",
+              "text": "Go up to",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The motion verb takes the destination preposition (rule 55)."
         },
         {
           "sourceTokens": [
@@ -2134,7 +2147,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Ramoth-gilead",
+              "text": "Ramoth-gilead",
               "occurrence": 0
             }
           ]
@@ -2413,7 +2426,8 @@
               "text": "your words",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB follows the written דבריך \"your words\" (read דְבָרְךָ \"your word\"; rule 38)."
         },
         {
           "sourceTokens": [
@@ -3142,10 +3156,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "These people",
+              "text": "These people have",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The possessive ל gives \"have\" (rule 19)."
         },
         {
           "sourceTokens": [
@@ -3228,7 +3243,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "have no",
+              "text": "no",
               "occurrence": 0
             }
           ]
@@ -4108,7 +4123,7 @@
               "occurrence": 0
             },
             {
-              "text": "entice him",
+              "text": "entice",
               "occurrence": 0
             }
           ]
@@ -4142,6 +4157,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "him",
+          "occurrence": 0,
+          "reason": "BSB supplies the object of \"entice\"; the verb has no suffix (rule 27)."
+        },
         {
           "text": "the LORD",
           "occurrence": 0,
@@ -4870,8 +4890,13 @@
             {
               "text": "Put",
               "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "A locative \"in\" before a bare noun goes with the verb (rule 55)."
         },
         {
           "sourceTokens": [
@@ -4968,7 +4993,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in prison",
+              "text": "prison",
               "occurrence": 0
             }
           ]
@@ -5246,10 +5271,11 @@
               "occurrence": 0
             },
             {
-              "text": "went up",
+              "text": "went up to",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The motion verb takes the destination preposition (rule 55)."
         },
         {
           "sourceTokens": [
@@ -5269,7 +5295,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Ramoth-gilead",
+              "text": "Ramoth-gilead",
               "occurrence": 0
             }
           ]
@@ -6232,8 +6258,7 @@
         },
         {
           "sourceTokens": [
-            8,
-            10
+            8
           ],
           "targetPhrases": [
             {
@@ -6256,6 +6281,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            10
+          ],
+          "reason": "The second \"between\" has no English of its own (rule 46)."
+        },
         {
           "tokens": [
             5
@@ -6713,10 +6744,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and was brought",
+              "text": "and was brought to",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The motion verb takes the destination preposition (rule 55)."
         },
         {
           "sourceTokens": [
@@ -6724,7 +6756,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Samaria",
+              "text": "Samaria",
               "occurrence": 0
             }
           ]
@@ -7097,10 +7129,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "written",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The passive auxiliary goes with the participle (rule 29)."
         },
         {
           "sourceTokens": [
@@ -7186,13 +7223,7 @@
           "reason": "The relative is implicit before he built."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "BSB supplies the passive auxiliary."
-        }
-      ]
+      "unmappedTarget": []
     },
     "22:40": {
       "sourceText": "וַיִּשְׁכַּ֥ב אַחְאָ֖ב עִם־אֲבֹתָ֑יו וַיִּמְלֹ֛ךְ אֲחַזְיָ֥הוּ בְנ֖וֹ תַּחְתָּֽיו׃",
@@ -7411,7 +7442,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "reign over",
+              "text": "reign",
               "occurrence": 0
             }
           ]
@@ -7422,7 +7453,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Israel",
+              "text": "over Israel",
               "occurrence": 0
             }
           ]
@@ -7575,10 +7606,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
               "text": "twenty-five",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of the number carries \"and\" (rule 15), as in 14:21."
         },
         {
           "sourceTokens": [
@@ -7586,7 +7622,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he reigned",
+              "text": "he reigned",
               "occurrence": 0
             }
           ]
@@ -7686,8 +7722,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "but did",
-              "occurrence": 0
+              "text": "did",
+              "occurrence": 1
             }
           ]
         },
@@ -7861,6 +7897,11 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
+          "text": "but",
+          "occurrence": 0,
+          "reason": "Supplied connective; the infinitive has no ו (rule 14)."
+        },
+        {
           "text": "Jehoshaphat",
           "occurrence": 0,
           "reason": "BSB names the subject of walked from context."
@@ -8033,10 +8074,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "written",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The passive auxiliary goes with the participle (rule 29)."
         },
         {
           "sourceTokens": [
@@ -8114,13 +8160,7 @@
           "reason": "The relative particle is implicit before he exercised."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "BSB supplies the passive auxiliary."
-        }
-      ]
+      "unmappedTarget": []
     },
     "22:46": {
       "sourceText": "וְיֶ֙תֶר֙ הַקָּדֵ֔שׁ אֲשֶׁ֣ר נִשְׁאַ֔ר בִּימֵ֖י אָסָ֣א אָבִ֑יו בִּעֵ֖ר מִן־הָאָֽרֶץ׃",
@@ -8327,7 +8367,8 @@
               "text": "built",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written עשר (ten); read עָשָׂה (made), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -8404,7 +8445,8 @@
               "text": "were wrecked",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written נשברה (singular); read נִשְׁבְּרוּ (plural), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -8949,7 +8991,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "reign over",
+              "text": "reign",
               "occurrence": 0
             }
           ]
@@ -8960,7 +9002,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Judah",
+              "text": "over Judah",
               "occurrence": 0
             }
           ]

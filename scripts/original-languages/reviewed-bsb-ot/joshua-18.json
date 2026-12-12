@@ -900,7 +900,7 @@
         },
         {
           "sourceTokens": [
-            8
+            12
           ],
           "targetPhrases": [
             {
@@ -979,15 +979,15 @@
       "unmappedSource": [
         {
           "tokens": [
-            2
+            8
           ],
-          "reason": "The object marker has no English counterpart."
+          "reason": "הֵנָּה (hither) is absorbed in “brought it to me”; “here” renders פֹּה in the next clause."
         },
         {
           "tokens": [
-            12
+            2
           ],
-          "reason": "The repeated “here” is expressed once."
+          "reason": "The object marker has no English counterpart."
         }
       ],
       "unmappedTarget": [
@@ -1963,17 +1963,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "of Benjamin",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -2071,16 +2060,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
-            3
+          "sourceTokens": [
+            3,
+            4
           ],
-          "reason": "The people of Benjamin are expressed by the named tribe."
+          "targetPhrases": [
+            {
+              "text": "of Benjamin",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "first",
@@ -3635,7 +3629,7 @@
           "tokens": [
             18
           ],
-          "reason": "The direction south is expressed in the following description of this border."
+          "reason": "The southern end of the Jordan is its mouth, so the direction has no separate English."
         }
       ],
       "unmappedTarget": [
@@ -3802,7 +3796,19 @@
           ],
           "targetPhrases": [
             {
-              "text": "These were",
+              "text": "were",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            3,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "of Benjamin",
               "occurrence": 0
             }
           ]
@@ -3831,17 +3837,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "of Benjamin",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -3855,12 +3850,6 @@
       "unmappedSource": [
         {
           "tokens": [
-            3
-          ],
-          "reason": "The people of Benjamin are expressed by the named tribe."
-        },
-        {
-          "tokens": [
             6,
             7,
             8,
@@ -3870,7 +3859,13 @@
           "reason": "Jericho, Beth-hoglah and Emek-keziz appear in the next displayed BSB verse."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "These",
+          "occurrence": 0,
+          "reason": "English supplies the demonstrative; the Hebrew subject is “the cities”."
+        }
+      ]
     },
     "18:22": {
       "sourceText": "וּבֵ֧ית הָֽעֲרָבָ֛ה וּצְמָרַ֖יִם וּבֵֽית־אֵֽל׃",

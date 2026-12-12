@@ -1288,14 +1288,16 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
               "text": "whether",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The oath formula אִם־לֹא is rendered by “whether”."
         },
         {
           "sourceTokens": [
@@ -1333,14 +1335,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "The Hebrew question contains a negative that BSB leaves implicit in whether."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "to determine",
@@ -1781,7 +1776,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "other animal",
+              "text": "animal",
               "occurrence": 0
             }
           ]
@@ -1889,6 +1884,11 @@
           "text": "while",
           "occurrence": 0,
           "reason": "English introduces the circumstance with an explicit temporal conjunction."
+        },
+        {
+          "text": "other",
+          "occurrence": 0,
+          "reason": "Supplied distinction from the animals already named."
         }
       ]
     },

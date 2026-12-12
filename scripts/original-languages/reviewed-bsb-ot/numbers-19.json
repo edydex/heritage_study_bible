@@ -165,7 +165,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -340,12 +341,6 @@
             6
           ],
           "reason": "The speech formula is implicit after commanded."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "English instruct takes its recipient as a direct object."
         },
         {
           "tokens": [
@@ -1019,7 +1014,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -1088,14 +1084,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "English enter takes the camp as a direct object."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "19:8": {
@@ -1369,6 +1358,7 @@
         },
         {
           "sourceTokens": [
+            13,
             14
           ],
           "targetPhrases": [
@@ -1444,12 +1434,6 @@
             3
           ],
           "reason": "The object marker has no English counterpart."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "BSB renders the designation of the people simply as Israel."
         }
       ],
       "unmappedTarget": [
@@ -1852,7 +1836,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "then he will be clean",
+              "text": "he will be clean",
               "occurrence": 0
             }
           ]
@@ -1970,7 +1954,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "then",
+          "occurrence": 0,
+          "reason": "BSB supplies the connective; יִטְהָר has no ו (rule 15)."
+        }
+      ]
     },
     "19:13": {
       "sourceText": "כָּֽל־הַנֹּגֵ֡עַ בְּמֵ֣ת בְּנֶפֶשׁ֩ הָאָדָ֨ם אֲשֶׁר־יָמ֜וּת וְלֹ֣א יִתְחַטָּ֗א אֶת־מִשְׁכַּ֤ן יְהוָה֙ טִמֵּ֔א וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מִיִּשְׂרָאֵ֑ל כִּי֩ מֵ֨י נִדָּ֜ה לֹא־זֹרַ֤ק עָלָיו֙ טָמֵ֣א יִהְיֶ֔ה ע֖וֹד טֻמְאָת֥וֹ בֽוֹ׃",
@@ -2357,7 +2347,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -2438,12 +2429,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "English enter takes the tent directly as its object."
-        },
         {
           "tokens": [
             11
@@ -2827,7 +2812,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the unclean person",
+              "text": "For",
+              "occurrence": 0
+            },
+            {
+              "text": "the unclean person",
               "occurrence": 0
             }
           ]
@@ -2945,9 +2934,9 @@
           "reason": "English supplies the ashes as the object of put."
         },
         {
-          "text": "For the purification",
+          "text": "the purification of",
           "occurrence": 0,
-          "reason": "English makes the purpose of preparing the water explicit."
+          "reason": "BSB supplies the purpose noun; the ל of לַטָּמֵא is its “For”."
         }
       ]
     },
@@ -3027,7 +3016,8 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
@@ -3205,16 +3195,26 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "also",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders the ו of וְעַל־הַנֹּגֵעַ as “also” in its new sentence."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            7,
-            9,
-            17
+            9
           ],
-          "reason": "English sprinkle takes these objects directly without repeating the preposition."
+          "reason": "English sprinkle takes this object directly without repeating the preposition."
         },
         {
           "tokens": [
@@ -3235,9 +3235,14 @@
           "reason": "English supplies a relative clause around the clean adjective."
         },
         {
-          "text": "He is also to",
+          "text": "He is",
           "occurrence": 0,
           "reason": "English supplies the subject and auxiliary when it repeats the sprinkling instruction."
+        },
+        {
+          "text": "to",
+          "occurrence": 1,
+          "reason": "English supplies the infinitive marker of the repeated instruction."
         }
       ]
     },
@@ -3474,7 +3479,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "But if a person",
+              "text": "But",
+              "occurrence": 0
+            },
+            {
+              "text": "a person",
               "occurrence": 0
             }
           ]
@@ -3711,6 +3720,11 @@
           "text": "is",
           "occurrence": 1,
           "reason": "Supplied copula where the independent pronoun renders he."
+        },
+        {
+          "text": "if",
+          "occurrence": 0,
+          "reason": "BSB makes the relative clause conditional; no Hebrew word carries “if”."
         }
       ]
     },

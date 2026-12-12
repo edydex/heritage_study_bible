@@ -613,17 +613,6 @@
         },
         {
           "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "or",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             19
           ],
           "targetPhrases": [
@@ -663,6 +652,12 @@
       "unmappedSource": [
         {
           "tokens": [
+            14
+          ],
+          "reason": "The ו and object marker have no English; BSB opens a new question with Whom."
+        },
+        {
+          "tokens": [
             7,
             17
           ],
@@ -689,6 +684,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "or",
+          "occurrence": 1,
+          "reason": "BSB joins the paired verbs; the second clause has no ו."
+        },
         {
           "text": "am",
           "occurrence": 0,
@@ -2960,7 +2960,8 @@
         {
           "sourceTokens": [
             1,
-            2
+            2,
+            3
           ],
           "targetPhrases": [
             {
@@ -2994,12 +2995,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "The voice idiom is implicit in disobey."
-        },
         {
           "tokens": [
             6
@@ -3315,18 +3310,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "by asking",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            20
-          ],
-          "targetPhrases": [
-            {
-              "text": "for",
+              "text": "by asking for",
               "occurrence": 0
             }
           ]
@@ -3388,6 +3372,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            20
+          ],
+          "reason": "BSB leaves the beneficiary (for yourselves) unexpressed; its for belongs to asking."
+        },
         {
           "tokens": [
             15
@@ -3796,19 +3786,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "of asking",
+              "text": "of asking for",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            20
-          ],
-          "targetPhrases": [
-            {
-              "text": "for",
-              "occurrence": 1
             }
           ]
         },
@@ -3866,6 +3845,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            20
+          ],
+          "reason": "BSB leaves the beneficiary (for us) unexpressed; its for belongs to asking."
+        },
         {
           "tokens": [
             1
@@ -4191,19 +4176,6 @@
         },
         {
           "sourceTokens": [
-            6,
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "cannot profit",
-              "occurrence": 0
-            }
-          ],
-          "note": "BSB contracts the negation and verbal ability into cannot."
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -4220,6 +4192,28 @@
           "targetPhrases": [
             {
               "text": "deliver",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "profit",
               "occurrence": 0
             }
           ]

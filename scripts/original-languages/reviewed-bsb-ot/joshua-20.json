@@ -77,7 +77,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -188,12 +189,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The direction is implicit in the indirect object of “tell”."
-        },
         {
           "tokens": [
             4
@@ -1119,21 +1114,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12,
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "serving",
+              "occurrence": 0
+            }
+          ],
+          "note": "אֲשֶׁר יִהְיֶה (who will be) is rendered “serving”."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "The relative is implicit in the participial modifier “serving”."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "The Hebrew being verb is implicit in the English description of holding office."
-        },
         {
           "tokens": [
             19,
@@ -1144,11 +1140,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "serving",
-          "occurrence": 0,
-          "reason": "Supplied description of the priest's function at that time."
-        },
         {
           "text": "and",
           "occurrence": 0,

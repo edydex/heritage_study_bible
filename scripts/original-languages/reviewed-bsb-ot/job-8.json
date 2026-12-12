@@ -36,8 +36,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            3
+            0
           ],
           "targetPhrases": [
             {
@@ -51,7 +50,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "וַיֹּאמַר \"and said\" has no English of its own after \"replied\" (rule 49)."
+        }
+      ],
       "unmappedTarget": []
     },
     "8:2": {
@@ -156,56 +162,12 @@
       "groups": [
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "pervert",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
             {
               "text": "justice",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "pervert",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Does God",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "Does",
-              "occurrence": 1
             }
           ]
         },
@@ -230,9 +192,57 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "God",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Does",
+              "occurrence": 0
+            },
+            {
+              "text": "pervert",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "Does",
+              "occurrence": 1
+            },
+            {
+              "text": "pervert",
+              "occurrence": 1
+            }
+          ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "The question particle וְאִם \"or\" has no English of its own; \"Does\" is the verb's auxiliary (rule 31)."
+        }
+      ],
       "unmappedTarget": []
     },
     "8:4": {
@@ -1368,17 +1378,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "he holds fast",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
@@ -1406,16 +1405,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            5,
             6
           ],
-          "reason": "object of holding fast implicit from the preceding web"
+          "targetPhrases": [
+            {
+              "text": "he holds fast",
+              "occurrence": 0
+            }
+          ],
+          "note": "יַחֲזִיק בּוֹ \"he holds fast to it\" (rule 57)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "8:16": {
@@ -1928,22 +1933,22 @@
         },
         {
           "sourceTokens": [
-            5
+            0
           ],
           "targetPhrases": [
             {
-              "text": "with a shout of joy",
+              "text": "yet",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            0
+            3
           ],
           "targetPhrases": [
             {
-              "text": "yet",
+              "text": "your mouth",
               "occurrence": 0
             }
           ]
@@ -1960,8 +1965,17 @@
             {
               "text": "fill",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "\"fill … with\" takes \"with\" for the bare nouns; BSB states it again for the second object (rules 32, 55)."
         },
         {
           "sourceTokens": [
@@ -1969,18 +1983,18 @@
           ],
           "targetPhrases": [
             {
-              "text": "with laughter",
+              "text": "laughter",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            3
+            5
           ],
           "targetPhrases": [
             {
-              "text": "your mouth",
+              "text": "a shout of joy",
               "occurrence": 0
             }
           ]
@@ -2000,28 +2014,6 @@
           "targetPhrases": [
             {
               "text": "Your enemies",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "will be clothed",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "in shame",
               "occurrence": 0
             }
           ]
@@ -2055,6 +2047,29 @@
           "targetPhrases": [
             {
               "text": "will be no more",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "will be clothed in",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"clothed in\" takes the Hebrew direct object בֹשֶׁת (rule 55)."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "shame",
               "occurrence": 0
             }
           ]

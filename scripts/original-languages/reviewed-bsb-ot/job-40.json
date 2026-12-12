@@ -29,15 +29,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Job",
+              "text": "Job",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            0,
-            4
+            0
           ],
           "targetPhrases": [
             {
@@ -45,13 +44,19 @@
               "occurrence": 0
             },
             {
-              "text": "said",
+              "text": "said to",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            4
+          ],
+          "reason": "The second speech verb (and he said) is already in \"said\" (rule 49)."
+        },
         {
           "tokens": [
             2
@@ -93,7 +98,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Let him who argues",
+              "text": "him who argues with",
               "occurrence": 0
             }
           ]
@@ -104,7 +109,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with God",
+              "text": "God",
               "occurrence": 0
             }
           ]
@@ -114,6 +119,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "Let",
+              "occurrence": 0
+            },
             {
               "text": "give an answer",
               "occurrence": 0
@@ -178,8 +187,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            4
+            0
           ],
           "targetPhrases": [
             {
@@ -194,6 +202,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            4
+          ],
+          "reason": "The second speech verb (and he said) is already in \"answered\" (rule 49)."
+        },
         {
           "tokens": [
             2
@@ -331,7 +345,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "but I have no",
+              "text": "but",
+              "occurrence": 0
+            },
+            {
+              "text": "no",
               "occurrence": 0
             }
           ]
@@ -341,6 +359,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "I have",
+              "occurrence": 1
+            },
             {
               "text": "answer",
               "occurrence": 0
@@ -364,7 +386,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "but I have nothing",
+              "text": "but",
+              "occurrence": 1
+            },
+            {
+              "text": "nothing",
               "occurrence": 0
             }
           ]
@@ -374,6 +400,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "I have",
+              "occurrence": 2
+            },
             {
               "text": "to add",
               "occurrence": 0
@@ -445,7 +475,8 @@
               "text": "the whirlwind",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מנ סערה; read מִן סְעָרָה (out of a whirlwind), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -543,7 +574,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Would you really",
+              "text": "Would",
+              "occurrence": 0
+            },
+            {
+              "text": "really",
               "occurrence": 0
             }
           ]
@@ -553,6 +588,10 @@
             1
           ],
           "targetPhrases": [
+            {
+              "text": "you",
+              "occurrence": 0
+            },
             {
               "text": "annul",
               "occurrence": 0
@@ -702,7 +741,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "adorn yourself",
+              "text": "adorn yourself with",
               "occurrence": 0
             }
           ]
@@ -757,6 +796,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 1
+            },
+            {
               "text": "honor",
               "occurrence": 0
             }
@@ -768,20 +811,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "and clothe yourself with",
+              "text": "clothe yourself with",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "with",
-          "occurrence": 0,
-          "reason": "English supplies the complement preposition after adorn."
-        }
-      ]
+      "unmappedTarget": []
     },
     "40:11": {
       "sourceText": "הָ֭פֵץ עֶבְר֣וֹת אַפֶּ֑ךָ וּרְאֵ֥ה כָל־גֵּ֝אֶ֗ה וְהַשְׁפִּילֵֽהוּ׃",
@@ -911,7 +948,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and humble him",
+              "text": "humble him",
               "occurrence": 0
             }
           ]
@@ -951,7 +988,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "no ו joins the two clauses; English supplies the conjunction."
+        }
+      ]
     },
     "40:13": {
       "sourceText": "טָמְנֵ֣ם בֶּעָפָ֣ר יָ֑חַד פְּ֝נֵיהֶ֗ם חֲבֹ֣שׁ בַּטָּמֽוּן׃",
@@ -1354,7 +1397,8 @@
               "text": "of his thighs",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written פחדו (his thigh); read פַחֲדָיו (his thighs), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1521,7 +1565,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "can",
+              "text": "can draw",
               "occurrence": 0
             },
             {
@@ -1553,11 +1597,6 @@
           "text": "only",
           "occurrence": 0,
           "reason": "English supplies the contextual restriction."
-        },
-        {
-          "text": "draw",
-          "occurrence": 0,
-          "reason": "English supplies the action with the sword, understood from the approach."
         }
       ]
     },
@@ -1571,7 +1610,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their produce",
+              "text": "produce",
               "occurrence": 0
             }
           ]
@@ -1673,7 +1712,13 @@
           "reason": "English starts directly with the description of the hills."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "בוּל has no suffix; English supplies the possessive."
+        }
+      ]
     },
     "40:21": {
       "sourceText": "תַּֽחַת־צֶאֱלִ֥ים יִשְׁכָּ֑ב בְּסֵ֖תֶר קָנֶ֣ה וּבִצָּֽה׃",
@@ -1718,7 +1763,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "hidden",
+              "text": "hidden among",
               "occurrence": 0
             }
           ]
@@ -1729,7 +1774,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "among the reeds",
+              "text": "the reeds",
               "occurrence": 0
             }
           ]
@@ -1991,7 +2036,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his nose",
+              "text": "nose",
               "occurrence": 0
             }
           ]
@@ -2010,6 +2055,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "אָף has no suffix; English supplies the possessive."
+        },
         {
           "text": "or",
           "occurrence": 0,

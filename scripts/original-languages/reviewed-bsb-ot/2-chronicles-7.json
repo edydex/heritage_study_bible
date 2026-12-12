@@ -413,7 +413,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "with their faces",
+              "text": "with",
+              "occurrence": 0
+            },
+            {
+              "text": "faces",
               "occurrence": 0
             }
           ]
@@ -559,6 +563,11 @@
           "text": "endures",
           "occurrence": 0,
           "reason": "English supplies a verb for the statement of the enduring devotion."
+        },
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "The Hebrew has no possessive suffix on אַפַּיִם (rule 28)."
         }
       ]
     },
@@ -1101,7 +1110,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "had offered praise, saying",
+              "text": "had offered praise",
               "occurrence": 0
             }
           ]
@@ -1152,6 +1161,11 @@
           "text": "endures",
           "occurrence": 0,
           "reason": "English supplies a verb in the refrain."
+        },
+        {
+          "text": "saying",
+          "occurrence": 0,
+          "reason": "English supplies a verb introducing the refrain (rule 34)."
         }
       ]
     },
@@ -1374,12 +1388,22 @@
         },
         {
           "sourceTokens": [
-            22,
+            22
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             23
           ],
           "targetPhrases": [
             {
-              "text": "could not",
+              "text": "could",
               "occurrence": 0
             }
           ]
@@ -2590,12 +2614,26 @@
         },
         {
           "sourceTokens": [
-            3,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "so",
+              "occurrence": 0
+            },
+            {
+              "text": "no",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             4
           ],
           "targetPhrases": [
             {
-              "text": "so there is no",
+              "text": "there is",
               "occurrence": 0
             }
           ]
@@ -3183,8 +3221,13 @@
             {
               "text": "if",
               "occurrence": 0
+            },
+            {
+              "text": "if",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states \"if\" again before the second condition."
         },
         {
           "sourceTokens": [
@@ -3331,13 +3374,7 @@
           "reason": "The English relative construction after all needs no separate connective."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "if",
-          "occurrence": 1,
-          "reason": "English repeats the conditional conjunction."
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:18": {
       "sourceText": "וַהֲקִ֣ימוֹתִ֔י אֵ֖ת כִּסֵּ֣א מַלְכוּתֶ֑ךָ כַּאֲשֶׁ֣ר כָּרַ֗תִּי לְדָוִ֤יד אָבִ֙יךָ֙ לֵאמֹ֔ר לֹֽא־יִכָּרֵ֤ת לְךָ֙ אִ֔ישׁ מוֹשֵׁ֖ל בְּיִשְׂרָאֵֽל׃",
@@ -3459,12 +3496,26 @@
         },
         {
           "sourceTokens": [
-            9,
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "never",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             10
           ],
           "targetPhrases": [
             {
-              "text": "will never fail",
+              "text": "will",
+              "occurrence": 1
+            },
+            {
+              "text": "fail",
               "occurrence": 0
             }
           ]
@@ -3518,8 +3569,13 @@
             {
               "text": "But if",
               "occurrence": 0
+            },
+            {
+              "text": "if",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states \"if\" again before the second condition."
         },
         {
           "sourceTokens": [
@@ -3672,13 +3728,7 @@
           "reason": "The BSB makes other gods the shared object of serving and worshiping."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "if",
-          "occurrence": 1,
-          "reason": "English restates the opening conditional."
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:20": {
       "sourceText": "וּנְתַשְׁתִּ֗ים מֵעַ֤ל אַדְמָתִי֙ אֲשֶׁ֣ר נָתַ֣תִּי לָהֶ֔ם וְאֶת־הַבַּ֤יִת הַזֶּה֙ אֲשֶׁ֣ר הִקְדַּ֣שְׁתִּי לִשְׁמִ֔י אַשְׁלִ֖יךְ מֵעַ֣ל פָּנָ֑י וְאֶתְּנֶ֛נּוּ לְמָשָׁ֥ל וְלִשְׁנִינָ֖ה בְּכָל־הָעַמִּֽים׃",

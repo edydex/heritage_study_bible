@@ -173,7 +173,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -183,6 +183,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "did",
+              "occurrence": 0
+            },
             {
               "text": "die",
               "occurrence": 0
@@ -214,8 +218,7 @@
         {
           "sourceTokens": [
             0,
-            1,
-            3
+            1
           ],
           "targetPhrases": [
             {
@@ -230,7 +233,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "city",
+              "text": "O city",
               "occurrence": 0
             }
           ]
@@ -241,7 +244,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "town",
+              "text": "O town",
               "occurrence": 0
             }
           ]
@@ -269,19 +272,15 @@
           ]
         }
       ],
-      "unmappedSource": [],
-      "unmappedTarget": [
+      "unmappedSource": [
         {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative before city"
-        },
-        {
-          "text": "O",
-          "occurrence": 1,
-          "reason": "English vocative before town"
+          "tokens": [
+            3
+          ],
+          "reason": "הוֹמִיָּה \"tumultuous\" restates the commotion already rendered by \"of commotion\" (rules 42, 49)"
         }
-      ]
+      ],
+      "unmappedTarget": []
     },
     "22:3": {
       "sourceText": "כָּל־קְצִינַ֥יִךְ נָֽדְדוּ־יַ֖חַד מִקֶּ֣שֶׁת אֻסָּ֑רוּ כָּל־נִמְצָאַ֙יִךְ֙ אֻסְּר֣וּ יַחְדָּ֔ו מֵרָח֖וֹק בָּרָֽחוּ׃",
@@ -1441,7 +1440,7 @@
               "occurrence": 0
             },
             {
-              "text": "did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1452,7 +1451,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you",
+              "text": "you did",
               "occurrence": 0
             },
             {
@@ -2064,7 +2063,8 @@
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
@@ -2130,12 +2130,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "second movement command implicit in the English Go"
-        },
         {
           "tokens": [
             9
@@ -2435,7 +2429,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "mighty man",
+              "text": "O mighty man",
               "occurrence": 0
             }
           ]
@@ -2454,13 +2448,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative before mighty man"
-        }
-      ]
+      "unmappedTarget": []
     },
     "22:18": {
       "sourceText": "צָנ֤וֹף יִצְנָפְךָ֙ צְנֵפָ֔ה כַּדּ֕וּר אֶל־אֶ֖רֶץ רַחֲבַ֣ת יָדָ֑יִם שָׁ֣מָּה תָמ֗וּת וְשָׁ֙מָּה֙ מַרְכְּב֣וֹת כְּבוֹדֶ֔ךָ קְל֖וֹן בֵּ֥ית אֲדֹנֶֽיךָ׃",

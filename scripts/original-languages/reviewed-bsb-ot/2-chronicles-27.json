@@ -362,7 +362,8 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12
           ],
           "targetPhrases": [
             {
@@ -373,7 +374,8 @@
               "text": "enter",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"enter\" absorbs אֶל (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -382,12 +384,6 @@
             5
           ],
           "reason": "relative marker implicit in the comparative sentence"
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "directional preposition implicit with enter"
         }
       ],
       "unmappedTarget": [
@@ -463,14 +459,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "at",
-              "occurrence": 0
-            },
-            {
-              "text": "Ophel",
+              "text": "at the hill of Ophel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The BSB's English name \"the hill of Ophel\" renders הָעֹפֶל (rule 39)."
         },
         {
           "sourceTokens": [
@@ -530,13 +523,7 @@
           "reason": "object marker without a separate English word"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "the hill of",
-          "occurrence": 0,
-          "reason": "BSB identifies the geographic feature at Ophel"
-        }
-      ]
+      "unmappedTarget": []
     },
     "27:4": {
       "sourceText": "וְעָרִ֥ים בָּנָ֖ה בְּהַר־יְהוּדָ֑ה וּבֶחֳרָשִׁ֣ים בָּנָ֔ה בִּֽירָינִיּ֖וֹת וּמִגְדָּלִֽים׃",
@@ -548,10 +535,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "also",
+              "occurrence": 0
+            },
+            {
               "text": "cities",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"also\" renders the ו of וְעָרִים (rule 15)."
         },
         {
           "sourceTokens": [
@@ -559,7 +551,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "He also built",
+              "text": "He",
+              "occurrence": 0
+            },
+            {
+              "text": "built",
               "occurrence": 0
             }
           ]
@@ -1152,6 +1148,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "are",
+              "occurrence": 0
+            },
+            {
               "text": "written",
               "occurrence": 0
             }
@@ -1214,13 +1214,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "supplied auxiliary in the written-record formula"
-        }
-      ]
+      "unmappedTarget": []
     },
     "27:8": {
       "sourceText": "בֶּן־עֶשְׂרִ֧ים וְחָמֵ֛שׁ שָׁנָ֖ה הָיָ֣ה בְמָלְכ֑וֹ וְשֵׁשׁ־עֶשְׂרֵ֣ה שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָֽם׃",

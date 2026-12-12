@@ -706,7 +706,7 @@
           "tokens": [
             31
           ],
-          "reason": "The qere repeats coming at 24 and BSB expresses that action only once."
+          "reason": "Written בה \"in it\"; read בָא \"he comes\", which BSB states once, on וּבָא (rule 42)."
         }
       ],
       "unmappedTarget": [
@@ -863,14 +863,16 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
               "text": "tell",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"tell\" absorbs the adjacent אֶל \"to\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1042,14 +1044,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "The preposition introducing the hearer is implicit after English tell."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "that",
@@ -1619,6 +1614,7 @@
         },
         {
           "sourceTokens": [
+            9,
             10
           ],
           "targetPhrases": [
@@ -1626,7 +1622,8 @@
               "text": "him",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "הַנָּבִיא הַהוּא \"that prophet\" is rendered \"him\" (rule 36)."
         },
         {
           "sourceTokens": [
@@ -1750,12 +1747,6 @@
             12
           ],
           "reason": "Direct-object markers without separate English words."
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "The second mention of the prophet becomes an object pronoun shared with that demonstrative."
         }
       ],
       "unmappedTarget": [
@@ -2475,7 +2466,8 @@
               "text": "Daniel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written דנאל; read דָּנִיֵּאל; both are \"Daniel\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2612,7 +2604,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Or if",
+              "text": "if",
               "occurrence": 0
             }
           ]
@@ -2678,7 +2670,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "passing through it",
+              "text": "passing through",
               "occurrence": 0
             }
           ]
@@ -2741,6 +2733,16 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "Or",
+          "occurrence": 0,
+          "reason": "connective with no אוֹ or ו behind it (rule 14)"
+        },
+        {
+          "text": "it",
+          "occurrence": 1,
+          "reason": "supplied object (rule 27)"
+        },
         {
           "text": "man",
           "occurrence": 0,
@@ -3598,7 +3600,8 @@
               "text": "Daniel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written דנאל; read דָּנִיֵּאל; both are \"Daniel\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -4333,14 +4336,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and",
-              "occurrence": 1
-            },
-            {
-              "text": "you see",
+              "text": "and when you see",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of וּרְאִיתֶם is rendered \"and when\" (rule 15)."
         }
       ],
       "unmappedSource": [
@@ -4358,13 +4358,7 @@
           "reason": "English contact relative omits its pronoun."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "when",
-          "occurrence": 0,
-          "reason": "BSB makes the subordinate temporal relation explicit."
-        }
-      ]
+      "unmappedTarget": []
     },
     "14:23": {
       "sourceText": "וְנִחֲמ֣וּ אֶתְכֶ֔ם כִּֽי־תִרְא֥וּ אֶת־דַּרְכָּ֖ם וְאֶת־עֲלִֽילוֹתָ֑ם וִֽידַעְתֶּ֗ם כִּי֩ לֹ֨א חִנָּ֤ם עָשִׂ֙יתִי֙ אֵ֣ת כָּל־אֲשֶׁר־עָשִׂ֣יתִי בָ֔הּ נְאֻ֖ם אֲדֹנָ֥י יְהֹוִֽה׃",

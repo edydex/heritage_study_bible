@@ -359,7 +359,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -428,14 +429,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "The two-word Hebrew conclusion marker gives a single English therefore."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "saying",
@@ -1073,7 +1067,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Behold",
+              "text": "Behold, I",
               "occurrence": 0
             }
           ]
@@ -1084,7 +1078,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will bring",
+              "text": "will bring",
               "occurrence": 0
             }
           ]
@@ -1212,7 +1206,8 @@
         },
         {
           "sourceTokens": [
-            16
+            16,
+            17
           ],
           "targetPhrases": [
             {
@@ -1250,12 +1245,6 @@
             13
           ],
           "reason": "The joining of the two groups is implicit in the English list. Hebrew adds “together.”"
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "BSB expresses the return and leaves the destination here implicit."
         }
       ],
       "unmappedTarget": [
@@ -1298,7 +1287,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and by their supplication",
+              "text": "and by",
+              "occurrence": 0
+            },
+            {
+              "text": "supplication",
               "occurrence": 0
             }
           ]
@@ -1486,21 +1479,26 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             19
           ],
-          "reason": "The Hebrew has a resumptive pronoun after firstborn. BSB has already named Ephraim."
+          "targetPhrases": [
+            {
+              "text": "is",
+              "occurrence": 0
+            }
+          ],
+          "note": "The pronoun הוּא serves as the copula."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "is",
+          "text": "their",
           "occurrence": 0,
-          "reason": "The identification of Ephraim as firstborn becomes a copular sentence in English."
+          "reason": "BSB supplies the possessive; תַחֲנוּנִים has no suffix."
         }
       ]
     },
@@ -1558,7 +1556,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and proclaim it",
+              "text": "and proclaim",
               "occurrence": 0
             }
           ]
@@ -1665,6 +1663,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "BSB supplies the object."
+        },
         {
           "text": "keeps",
           "occurrence": 0,
@@ -2907,15 +2910,26 @@
         },
         {
           "sourceTokens": [
-            4,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "You disciplined me",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "You disciplined me severely",
+              "text": "severely",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "“and I was disciplined” is rendered by “severely”."
         },
         {
           "sourceTokens": [
@@ -3081,7 +3095,8 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
@@ -3173,7 +3188,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "my thigh",
+              "text": "thigh",
               "occurrence": 0
             }
           ]
@@ -3185,15 +3200,14 @@
             0
           ],
           "reason": "BSB opens the response with the temporal clause. Hebrew starts it with a discourse conjunction."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "Hebrew gives the physical direction “on the thigh.” BSB uses the thigh as the direct object of the blow."
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "my",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; יָרֵךְ has no suffix."
+        },
         {
           "text": "in grief",
           "occurrence": 0,
@@ -3278,6 +3292,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "I",
+              "occurrence": 1
+            },
+            {
               "text": "remember him",
               "occurrence": 0
             }
@@ -3289,14 +3307,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "I still",
+              "text": "still",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            14
+            14,
+            15
           ],
           "targetPhrases": [
             {
@@ -3427,12 +3446,6 @@
             4
           ],
           "reason": "The Hebrew alternate-question marker is expressed in the parallel second title in English."
-        },
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "The second word of the conclusion expression contributes to the single English therefore."
         }
       ],
       "unmappedTarget": [
@@ -3494,7 +3507,8 @@
               "text": "you have traveled",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הלכתי; read הָלָכְתְּ “you have gone”, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3772,22 +3786,12 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "long",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            0,
             1
           ],
           "targetPhrases": [
             {
-              "text": "How",
+              "text": "How long",
               "occurrence": 0
             }
           ]
@@ -4228,7 +4232,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -4253,14 +4258,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "English gives the second occurrence of soul as the implied people in “all who are weak.”"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "31:26": {
@@ -5171,7 +5169,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I took them",
+              "text": "I took",
               "occurrence": 0
             }
           ]
@@ -5181,6 +5179,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "them",
+              "occurrence": 0
+            },
             {
               "text": "by the hand",
               "occurrence": 0
@@ -5314,7 +5316,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "be like the covenant",
+              "text": "like the covenant",
               "occurrence": 0
             }
           ]
@@ -5352,6 +5354,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "be",
+          "occurrence": 0,
+          "reason": "BSB supplies the copula; the clause has no verb."
+        },
         {
           "text": "It will",
           "occurrence": 0,
@@ -6535,6 +6542,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "descendants",
               "occurrence": 0
             }
@@ -6546,7 +6557,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Israel’s",
+              "text": "Israel’s",
               "occurrence": 0
             }
           ]
@@ -6818,7 +6829,8 @@
               "text": "line",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written קוה; read קָו; BSB's “line” fits both."
         },
         {
           "sourceTokens": [
@@ -6995,7 +7007,8 @@
               "text": "the fields",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written השרמות; read הַשְּׁדֵמוֹת “the fields”, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -7036,6 +7049,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "Gate",
               "occurrence": 0
             }
@@ -7047,7 +7064,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the Horse",
+              "text": "the Horse",
               "occurrence": 0
             }
           ]

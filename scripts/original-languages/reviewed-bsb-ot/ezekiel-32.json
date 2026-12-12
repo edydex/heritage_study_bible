@@ -586,7 +586,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the open",
+              "text": "open",
               "occurrence": 0
             }
           ]
@@ -596,6 +596,10 @@
             4
           ],
           "targetPhrases": [
+            {
+              "text": "the",
+              "occurrence": 1
+            },
             {
               "text": "field",
               "occurrence": 0
@@ -608,7 +612,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and hurl you",
+              "text": "hurl you",
               "occurrence": 0
             }
           ]
@@ -755,7 +759,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB joins the clauses with \"and\"; אֲטִילֶךָ has no ו (rule 14)."
+        }
+      ]
     },
     "32:5": {
       "sourceText": "וְנָתַתִּ֥י אֶת־בְּשָׂרְךָ֖ עַל־הֶֽהָרִ֑ים וּמִלֵּאתִ֥י הַגֵּאָי֖וֹת רָמוּתֶֽךָ׃",
@@ -1555,12 +1565,11 @@
         },
         {
           "sourceTokens": [
-            5,
-            7
+            5
           ],
           "targetPhrases": [
             {
-              "text": "will shudder in horror",
+              "text": "will shudder",
               "occurrence": 0
             }
           ]
@@ -1587,6 +1596,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "in horror",
+              "occurrence": 0
+            }
+          ],
+          "note": "The cognate noun שַׂעַר has its own English, \"in horror\" (rule 20)."
         }
       ],
       "unmappedSource": [],
@@ -1742,6 +1763,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "nations",
               "occurrence": 0
             }
@@ -1753,7 +1778,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of all",
+              "text": "all",
               "occurrence": 0
             }
           ]
@@ -3049,11 +3074,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Let",
-              "occurrence": 0
-            },
-            {
-              "text": "drag",
+              "text": "Let them drag",
               "occurrence": 0
             },
             {
@@ -3075,13 +3096,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "them",
-          "occurrence": 0,
-          "reason": "supplied designation of the agents of dragging"
-        }
-      ]
+      "unmappedTarget": []
     },
     "32:21": {
       "sourceText": "יְדַבְּרוּ־ל֞וֹ אֵלֵ֧י גִבּוֹרִ֛ים מִתּ֥וֹךְ שְׁא֖וֹל אֶת־עֹֽזְרָ֑יו יָֽרְד֛וּ שָׁכְב֥וּ הָעֲרֵלִ֖ים חַלְלֵי־חָֽרֶב׃",
@@ -4483,7 +4498,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "went down",
+              "text": "went down to",
               "occurrence": 0
             }
           ]
@@ -4494,7 +4509,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Sheol",
+              "text": "Sheol",
               "occurrence": 0
             }
           ]
@@ -4505,7 +4520,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "with their weapons",
+              "text": "with",
+              "occurrence": 1
+            },
+            {
+              "text": "weapons",
               "occurrence": 0
             }
           ]
@@ -4515,6 +4534,10 @@
             10
           ],
           "targetPhrases": [
+            {
+              "text": "their",
+              "occurrence": 0
+            },
             {
               "text": "of war",
               "occurrence": 0
@@ -5370,7 +5393,8 @@
               "text": "his multitude",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written המונה (her multitude); read הֲמוֹנוֹ (his multitude), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -5521,7 +5545,8 @@
               "text": "My terror",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written חתיתו (his terror); read חִתִּיתִי (my terror), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -5661,6 +5686,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "so that",
+              "occurrence": 0
+            },
+            {
               "text": "will be laid to rest",
               "occurrence": 0
             }
@@ -5686,13 +5715,7 @@
           "reason": "unrendered direct-object marker"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "so that",
-          "occurrence": 0,
-          "reason": "supplied English result connective"
-        }
-      ]
+      "unmappedTarget": []
     }
   }
 }

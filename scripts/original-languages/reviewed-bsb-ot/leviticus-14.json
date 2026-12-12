@@ -951,7 +951,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "into the open",
+              "text": "into",
+              "occurrence": 0
+            },
+            {
+              "text": "open",
               "occurrence": 0
             }
           ]
@@ -961,6 +965,10 @@
             14
           ],
           "targetPhrases": [
+            {
+              "text": "the",
+              "occurrence": 3
+            },
             {
               "text": "field",
               "occurrence": 0
@@ -3472,20 +3480,6 @@
         },
         {
           "sourceTokens": [
-            3,
-            4,
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "and cannot afford",
-              "occurrence": 0
-            }
-          ],
-          "note": "Hebrew “his hand cannot reach” expresses inability to afford it."
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -3645,6 +3639,30 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "and cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            4,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "afford",
+              "occurrence": 0
+            }
+          ],
+          "note": "Hebrew “his hand does not reach” expresses inability to afford it."
         }
       ],
       "unmappedSource": [
@@ -4670,7 +4688,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "shall also put",
+              "text": "shall",
+              "occurrence": 0
+            },
+            {
+              "text": "put",
               "occurrence": 0
             }
           ]
@@ -4924,7 +4946,13 @@
           "reason": "The Hebrew relative pronoun is implicit in “oil in his palm.”"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "also",
+          "occurrence": 0,
+          "reason": "BSB adds “also”; no Hebrew word stands behind it."
+        }
+      ]
     },
     "14:29": {
       "sourceText": "וְהַנּוֹתָ֗ר מִן־הַשֶּׁ֙מֶן֙ אֲשֶׁר֙ עַל־כַּ֣ף הַכֹּהֵ֔ן יִתֵּ֖ן עַל־רֹ֣אשׁ הַמִּטַּהֵ֑ר לְכַפֵּ֥ר עָלָ֖יו לִפְנֵ֥י יְהוָֽה׃",
@@ -4993,13 +5021,9 @@
             {
               "text": "his",
               "occurrence": 0
-            },
-            {
-              "text": "the priest",
-              "occurrence": 0
             }
           ],
-          "note": "BSB refers to the same named role with the possessive “his.”"
+          "note": "BSB uses a possessive pronoun for “of the priest,” as in 14:18."
         },
         {
           "sourceTokens": [
@@ -5098,7 +5122,13 @@
           "reason": "The Hebrew relative pronoun is implicit in “oil in his palm.”"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "the priest",
+          "occurrence": 0,
+          "reason": "BSB names the subject given only by the ending of יִתֵּן."
+        }
+      ]
     },
     "14:30": {
       "sourceText": "וְעָשָׂ֤ה אֶת־הָֽאֶחָד֙ מִן־הַתֹּרִ֔ים א֖וֹ מִן־בְּנֵ֣י הַיּוֹנָ֑ה מֵאֲשֶׁ֥ר תַּשִּׂ֖יג יָדֽוֹ׃",
@@ -5435,20 +5465,6 @@
         },
         {
           "sourceTokens": [
-            7,
-            8,
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "cannot afford",
-              "occurrence": 0
-            }
-          ],
-          "note": "Hebrew “his hand cannot reach” expresses inability to afford it."
-        },
-        {
-          "sourceTokens": [
             10
           ],
           "targetPhrases": [
@@ -5457,6 +5473,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8,
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "afford",
+              "occurrence": 0
+            }
+          ],
+          "note": "Hebrew “his hand does not reach” expresses inability to afford it."
         }
       ],
       "unmappedSource": [
@@ -6566,6 +6606,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "the",
+              "occurrence": 0
+            },
+            {
               "text": "stones",
               "occurrence": 0
             }
@@ -6579,7 +6623,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the contaminated",
+              "text": "contaminated",
               "occurrence": 0
             }
           ]
@@ -7261,17 +7305,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "the house",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -7287,13 +7320,21 @@
           ],
           "targetPhrases": [
             {
-              "text": "is",
+              "text": "the house",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB names the referent of the pronoun."
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            10
+          ],
+          "reason": "BSB states “in the house” once, in the condition (rule 42)."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "is",
@@ -7304,6 +7345,11 @@
           "text": "it",
           "occurrence": 0,
           "reason": "BSB supplies the object of “inspect.”"
+        },
+        {
+          "text": "is",
+          "occurrence": 1,
+          "reason": "Supplied copula after the pronoun rendered as “the house.”"
         }
       ]
     },
@@ -8627,7 +8673,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the open",
+              "text": "open",
               "occurrence": 0
             }
           ]
@@ -8637,6 +8683,10 @@
             9
           ],
           "targetPhrases": [
+            {
+              "text": "the",
+              "occurrence": 1
+            },
             {
               "text": "fields",
               "occurrence": 0

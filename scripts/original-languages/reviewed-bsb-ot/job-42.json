@@ -79,7 +79,8 @@
               "text": "I know",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ידעת (you know); read יָדַעְתִּי (I know), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -89,6 +90,10 @@
             {
               "text": "that",
               "occurrence": 0
+            },
+            {
+              "text": "that",
+              "occurrence": 1
             }
           ]
         },
@@ -164,13 +169,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "that",
-          "occurrence": 1,
-          "reason": "English repeats the clause introducer"
-        }
-      ]
+      "unmappedTarget": []
     },
     "42:3": {
       "sourceText": "מִ֤י זֶ֨ה׀ מַעְלִ֥ים עֵצָ֗ה בְּֽלִ֫י דָ֥עַת לָכֵ֣ן הִ֭גַּדְתִּי וְלֹ֣א אָבִ֑ין נִפְלָא֥וֹת מִ֝מֶּ֗נִּי וְלֹ֣א אֵדָֽע׃",
@@ -214,6 +213,10 @@
             9
           ],
           "targetPhrases": [
+            {
+              "text": "I did",
+              "occurrence": 0
+            },
             {
               "text": "understand",
               "occurrence": 0
@@ -303,7 +306,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -485,14 +488,20 @@
           ],
           "targetPhrases": [
             {
-              "text": "My ears",
+              "text": "ears",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "My",
+          "occurrence": 0,
+          "reason": "אֹזֶן has no suffix; English supplies the possessive."
+        }
+      ]
     },
     "42:6": {
       "sourceText": "עַל־כֵּ֭ן אֶמְאַ֣ס וְנִחַ֑מְתִּי עַל־עָפָ֥ר וָאֵֽפֶר׃",
@@ -791,7 +800,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you have not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -801,6 +810,10 @@
             21
           ],
           "targetPhrases": [
+            {
+              "text": "you have",
+              "occurrence": 0
+            },
             {
               "text": "spoken",
               "occurrence": 1
@@ -1141,8 +1154,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "you have not",
-              "occurrence": 0
+              "text": "not",
+              "occurrence": 1
             }
           ]
         },
@@ -1151,6 +1164,10 @@
             28
           ],
           "targetPhrases": [
+            {
+              "text": "you have",
+              "occurrence": 0
+            },
             {
               "text": "spoken",
               "occurrence": 0
@@ -1208,7 +1225,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1234,6 +1251,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "לְבִלְתִּי (so as not) has no ו; English supplies the conjunction."
+        },
         {
           "text": "according to your",
           "occurrence": 0,
@@ -1269,6 +1291,10 @@
             {
               "text": "Bildad",
               "occurrence": 0
+            },
+            {
+              "text": "and",
+              "occurrence": 0
             }
           ]
         },
@@ -1289,7 +1315,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and Zophar",
+              "text": "Zophar",
               "occurrence": 0
             }
           ]
@@ -1480,7 +1506,8 @@
               "text": "his prosperity",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שבית; read שְׁבוּת (fortunes); BSB's \"prosperity\" fits both."
         },
         {
           "sourceTokens": [
@@ -1650,7 +1677,8 @@
               "text": "sisters",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אחיתיו; read אַחְיוֹתָיו (his sisters); BSB's \"sisters\" fits both."
         },
         {
           "sourceTokens": [
@@ -2204,14 +2232,24 @@
           ],
           "targetPhrases": [
             {
-              "text": "And he also had",
+              "text": "And he",
+              "occurrence": 0
+            },
+            {
+              "text": "had",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "also",
+          "occurrence": 0,
+          "reason": "English adds that the children came with the flocks."
+        }
+      ]
     },
     "42:14": {
       "sourceText": "וַיִּקְרָ֤א שֵׁם־הָֽאַחַת֙ יְמִימָ֔ה וְשֵׁ֥ם הַשֵּׁנִ֖ית קְצִיעָ֑ה וְשֵׁ֥ם הַשְּׁלִישִׁ֖ית קֶ֥רֶן הַפּֽוּךְ׃",
@@ -2223,7 +2261,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his first",
+              "text": "first",
               "occurrence": 0
             }
           ]
@@ -2234,7 +2272,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his second",
+              "text": "second",
               "occurrence": 0
             }
           ]
@@ -2267,7 +2305,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his third",
+              "text": "third",
               "occurrence": 0
             }
           ]
@@ -2321,6 +2359,21 @@
           "text": "daughter",
           "occurrence": 0,
           "reason": "supplied from the preceding verse"
+        },
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "הָאַחַת has the article, not a suffix; English supplies the possessive."
+        },
+        {
+          "text": "his",
+          "occurrence": 1,
+          "reason": "הַשֵּׁנִית has the article, not a suffix; English supplies the possessive."
+        },
+        {
+          "text": "his",
+          "occurrence": 2,
+          "reason": "הַשְּׁלִישִׁית has the article, not a suffix; English supplies the possessive."
         }
       ]
     },
@@ -2562,7 +2615,8 @@
               "text": "and saw",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וירא; read וַיִּרְאֶה (and he saw); BSB's \"and saw\" fits both."
         },
         {
           "sourceTokens": [

@@ -36,8 +36,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            3
+            0
           ],
           "targetPhrases": [
             {
@@ -51,7 +50,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "וַיֹּאמַר \"and said\" has no English of its own after \"replied\" (rule 49)."
+        }
+      ],
       "unmappedTarget": []
     },
     "4:2": {
@@ -1540,17 +1546,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "with error",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -1597,6 +1592,22 @@
           "targetPhrases": [
             {
               "text": "He charges",
+              "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"charges … with\" takes the Hebrew direct object תָּהֳלָה (rule 55)."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "error",
               "occurrence": 0
             }
           ]
@@ -1694,17 +1705,6 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "can be crushed",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -1724,6 +1724,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "who can be crushed",
+              "occurrence": 0
+            }
+          ],
+          "note": "יְדַכְּאוּם \"they crush them\"; its suffix gives \"who\" (rule 16)."
         }
       ],
       "unmappedSource": [],
@@ -1732,11 +1744,6 @@
           "text": "are",
           "occurrence": 0,
           "reason": "supplied copula with the location of the foundations"
-        },
-        {
-          "text": "who",
-          "occurrence": 1,
-          "reason": "English relative connecting the independent Hebrew clause"
         }
       ]
     },

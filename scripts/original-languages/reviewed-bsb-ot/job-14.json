@@ -84,23 +84,24 @@
           ],
           "targetPhrases": [
             {
-              "text": "born",
+              "text": "is born",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The passive form יְלוּד \"born\"; \"is\" goes with it (rule 29)."
         }
       ],
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "who is",
-          "occurrence": 0,
-          "reason": "English turns the birth description into a finite relative clause."
-        },
-        {
           "text": "is",
           "occurrence": 1,
           "reason": "English supplies a copula before the man's brief and troubled life is described."
+        },
+        {
+          "text": "who",
+          "occurrence": 0,
+          "reason": "English relative with no Hebrew word behind it."
         }
       ]
     },
@@ -169,12 +170,26 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "he does not endure",
+              "text": "he does",
+              "occurrence": 0
+            },
+            {
+              "text": "endure",
               "occurrence": 0
             }
           ]
@@ -378,17 +393,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "determined",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -456,12 +460,38 @@
         },
         {
           "sourceTokens": [
-            8,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "are determined",
+              "occurrence": 0
+            }
+          ],
+          "note": "The passive participle חֲרוּצִים; \"are\" goes with it (rule 29)."
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             9
           ],
           "targetPhrases": [
             {
-              "text": "he cannot exceed",
+              "text": "he",
+              "occurrence": 0
+            },
+            {
+              "text": "exceed",
               "occurrence": 0
             }
           ]
@@ -483,11 +513,6 @@
           "text": "that",
           "occurrence": 0,
           "reason": "English introduces the description of the limits with a relative particle."
-        },
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "English supplies a finite auxiliary in the statement about his days."
         },
         {
           "text": "is",
@@ -686,12 +711,26 @@
         },
         {
           "sourceTokens": [
-            9,
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             10
           ],
           "targetPhrases": [
             {
-              "text": "will not fail",
+              "text": "will",
+              "occurrence": 1
+            },
+            {
+              "text": "fail",
               "occurrence": 0
             }
           ]
@@ -1121,36 +1160,78 @@
         },
         {
           "sourceTokens": [
-            2,
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             3
           ],
           "targetPhrases": [
             {
-              "text": "and does not rise",
+              "text": "does",
+              "occurrence": 0
+            },
+            {
+              "text": "rise",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            7,
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             8
           ],
           "targetPhrases": [
             {
-              "text": "he will not be awakened",
+              "text": "he will",
+              "occurrence": 0
+            },
+            {
+              "text": "be awakened",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            9,
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "or",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             10
           ],
           "targetPhrases": [
             {
-              "text": "or roused",
+              "text": "roused",
               "occurrence": 0
             }
           ]
@@ -1181,17 +1262,6 @@
           "targetPhrases": [
             {
               "text": "You would hide me",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "and conceal me",
               "occurrence": 0
             }
           ]
@@ -1253,18 +1323,6 @@
         },
         {
           "sourceTokens": [
-            0,
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "If only",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -1288,19 +1346,47 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "conceal me",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "If only",
+              "occurrence": 0
+            },
+            {
+              "text": "If only",
+              "occurrence": 1
+            }
+          ],
+          "note": "The BSB states the wish formula מִי יִתֵּן again for the second line (rule 32)."
         }
       ],
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "If only",
-          "occurrence": 1,
-          "reason": "English repeats the wish formula in the second part of the verse."
-        },
-        {
           "text": "then",
           "occurrence": 0,
           "reason": "English makes the sequence of appointment and remembrance explicit."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "Supplied; תַּסְתִּירֵנִי has no ו (rule 15)."
         }
       ]
     },
@@ -1585,19 +1671,39 @@
         },
         {
           "sourceTokens": [
-            4,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "but would not keep track",
+              "text": "would",
+              "occurrence": 1
+            },
+            {
+              "text": "keep track",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "but",
+          "occurrence": 0,
+          "reason": "Supplied; the clause has no ו (rule 15)."
+        }
+      ]
     },
     "14:17": {
       "sourceText": "חָתֻ֣ם בִּצְר֣וֹר פִּשְׁעִ֑י וַ֝תִּטְפֹּ֗ל עַל־עֲוֺנִֽי׃",
@@ -2009,24 +2115,38 @@
         },
         {
           "sourceTokens": [
-            2,
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "he does not know",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5,
             6
           ],
           "targetPhrases": [
             {
               "text": "he is unaware",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "he does",
+              "occurrence": 0
+            },
+            {
+              "text": "know",
               "occurrence": 0
             }
           ]
@@ -2064,17 +2184,6 @@
           "targetPhrases": [
             {
               "text": "of his own body",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "only",
               "occurrence": 0
             }
           ]
@@ -2126,6 +2235,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "only",
+              "occurrence": 0
+            },
+            {
+              "text": "only",
+              "occurrence": 1
+            }
+          ],
+          "note": "The BSB states אַךְ again for the second clause (rule 32)."
         }
       ],
       "unmappedSource": [
@@ -2136,13 +2261,7 @@
           "reason": "The BSB indicates the affected person through the subject and his own body."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "only",
-          "occurrence": 1,
-          "reason": "English repeats the restriction in the second clause."
-        }
-      ]
+      "unmappedTarget": []
     }
   }
 }

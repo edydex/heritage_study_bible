@@ -262,17 +262,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "and he owned",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2,
             3
           ],
@@ -476,15 +465,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "and he owned",
+              "occurrence": 0
+            }
+          ],
+          "note": "וַיְהִי מִקְנֵהוּ \"and his livestock was\" is recast as \"he owned\"; \"he\" renders the suffix."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "livestock category is implicit in the following inventory"
-        },
         {
           "tokens": [
             20
@@ -632,7 +628,7 @@
               "occurrence": 0
             }
           ],
-          "note": "read form for the plural kinship noun"
+          "note": "Written אחיתיהם; read אַחְיוֹתֵיהֶם, which BSB renders."
         }
       ],
       "unmappedSource": [],
@@ -958,17 +954,6 @@
       "groups": [
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "One day",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -1080,16 +1065,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
-            0
+          "sourceTokens": [
+            0,
+            1
           ],
-          "reason": "narrative frame is implicit in the temporal opening"
+          "targetPhrases": [
+            {
+              "text": "One day",
+              "occurrence": 0
+            }
+          ],
+          "note": "וַיְהִי הַיּוֹם \"and it was the day\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "1:7": {
@@ -1342,17 +1333,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "no one",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -1462,15 +1442,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "there is no one",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "there is",
-          "occurrence": 0,
-          "reason": "supplied existential clause before the comparison"
-        },
         {
           "text": "who is",
           "occurrence": 0,
@@ -1885,23 +1871,6 @@
         },
         {
           "sourceTokens": [
-            8,
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 1
-            },
-            {
-              "text": "surely",
-              "occurrence": 0
-            }
-          ],
-          "note": "emphatic idiom literally if not"
-        },
-        {
-          "sourceTokens": [
             12
           ],
           "targetPhrases": [
@@ -1915,6 +1884,19 @@
             }
           ],
           "note": "literal bless used euphemistically"
+        },
+        {
+          "sourceTokens": [
+            8,
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "surely",
+              "occurrence": 0
+            }
+          ],
+          "note": "The oath formula אִם־לֹא \"if not\"."
         }
       ],
       "unmappedSource": [
@@ -1925,7 +1907,13 @@
           "reason": "the urging particle is implicit in the command"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "The Hebrew has no ו before this clause (rule 15)."
+        }
+      ]
     },
     "1:12": {
       "sourceText": "וַיֹּ֨אמֶר יְהוָ֜ה אֶל־הַשָּׂטָ֗ן הִנֵּ֤ה כָל־אֲשֶׁר־לוֹ֙ בְּיָדֶ֔ךָ רַ֣ק אֵלָ֔יו אַל־תִּשְׁלַ֖ח יָדֶ֑ךָ וַיֵּצֵא֙ הַשָּׂטָ֔ן מֵעִ֖ם פְּנֵ֥י יְהוָֽה׃",
@@ -2080,47 +2068,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "on",
-              "occurrence": 0
-            },
-            {
-              "text": "himself",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "must not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "you",
-              "occurrence": 0
-            },
-            {
-              "text": "lay",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             16
           ],
           "targetPhrases": [
@@ -2140,6 +2087,44 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "on the man himself",
+              "occurrence": 0
+            }
+          ],
+          "note": "אֵלָיו \"on him\"; \"the man\" names the suffix's referent (rule 36)."
+        },
+        {
+          "sourceTokens": [
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "you must",
+              "occurrence": 0
+            },
+            {
+              "text": "lay",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -2152,11 +2137,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "the man",
-          "occurrence": 0,
-          "reason": "BSB names the referent of the preposition suffix generically"
-        },
-        {
           "text": "is",
           "occurrence": 0,
           "reason": "supplied copula before the possession phrase"
@@ -2167,17 +2147,6 @@
       "sourceText": "וַיְהִ֖י הַיּ֑וֹם וּבָנָ֨יו וּבְנֹתָ֤יו אֹֽכְלִים֙ וְשֹׁתִ֣ים יַ֔יִן בְּבֵ֖ית אֲחִיהֶ֥ם הַבְּכֽוֹר׃",
       "targetText": "One day, while Job’s sons and daughters were eating and drinking wine in their oldest brother’s house,",
       "groups": [
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "One day",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             3
@@ -2239,17 +2208,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "sons",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
@@ -2273,22 +2231,39 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "narrative frame implicit under the date"
-        }
-      ],
-      "unmappedTarget": [
-        {
-          "text": "while",
-          "occurrence": 0,
-          "reason": "BSB subordinates the scene to the next event"
         },
+        {
+          "sourceTokens": [
+            0,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "One day",
+              "occurrence": 0
+            }
+          ],
+          "note": "וַיְהִי הַיּוֹם \"and it was the day\"."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "while",
+              "occurrence": 0
+            },
+            {
+              "text": "sons",
+              "occurrence": 0
+            }
+          ],
+          "note": "The ו of the circumstantial clause gives \"while\" (rule 15)."
+        }
+      ],
+      "unmappedSource": [],
+      "unmappedTarget": [
         {
           "text": "Job’s",
           "occurrence": 0,
@@ -2401,23 +2376,23 @@
         },
         {
           "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "grazing",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             10,
             11
           ],
           "targetPhrases": [
             {
               "text": "nearby",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "were grazing",
               "occurrence": 0
             }
           ]
@@ -2429,11 +2404,6 @@
           "text": "While",
           "occurrence": 0,
           "reason": "BSB makes the relative timing explicit"
-        },
-        {
-          "text": "were",
-          "occurrence": 1,
-          "reason": "BSB supplies the second auxiliary, implicit with the shared time frame"
         }
       ]
     },
@@ -2558,7 +2528,6 @@
         },
         {
           "sourceTokens": [
-            9,
             11
           ],
           "targetPhrases": [
@@ -2575,6 +2544,12 @@
             3
           ],
           "reason": "Hebrew object marker and conjunction are implicit at the new English sentence"
+        },
+        {
+          "tokens": [
+            9
+          ],
+          "reason": "רַק \"only\" is two words from לְבַדִּי, whose \"alone\" already carries its sense (rule 49)."
         }
       ],
       "unmappedTarget": []
@@ -2784,17 +2759,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "another",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -2806,7 +2770,18 @@
         },
         {
           "sourceTokens": [
-            16,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "another messenger",
+              "occurrence": 0
+            }
+          ],
+          "note": "וְזֶה \"and this one\"; \"messenger\" names the pronoun's referent (rule 36)."
+        },
+        {
+          "sourceTokens": [
             18
           ],
           "targetPhrases": [
@@ -2817,14 +2792,15 @@
           ]
         }
       ],
-      "unmappedSource": [],
-      "unmappedTarget": [
+      "unmappedSource": [
         {
-          "text": "messenger",
-          "occurrence": 0,
-          "reason": "BSB names the bearer of the next report"
+          "tokens": [
+            16
+          ],
+          "reason": "רַק \"only\" is two words from לְבַדִּי, whose \"alone\" already carries its sense (rule 49)."
         }
-      ]
+      ],
+      "unmappedTarget": []
     },
     "1:17": {
       "sourceText": "ע֣וֹד׀ זֶ֣ה מְדַבֵּ֗ר וְזֶה֮ בָּ֣א וַיֹּאמַר֒ כַּשְׂדִּ֞ים שָׂ֣מוּ׀ שְׁלֹשָׁ֣ה רָאשִׁ֗ים וַֽיִּפְשְׁט֤וּ עַל־הַגְּמַלִּים֙ וַיִּקָּח֔וּם וְאֶת־הַנְּעָרִ֖ים הִכּ֣וּ לְפִי־חָ֑רֶב וָאִמָּ֨לְטָ֧ה רַק־אֲנִ֛י לְבַדִּ֖י לְהַגִּ֥יד לָֽךְ׃",
@@ -2881,17 +2857,6 @@
           "targetPhrases": [
             {
               "text": "bands",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "raided",
               "occurrence": 0
             }
           ]
@@ -3043,17 +3008,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "another",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -3065,7 +3019,31 @@
         },
         {
           "sourceTokens": [
-            20,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "another messenger",
+              "occurrence": 0
+            }
+          ],
+          "note": "וְזֶה \"and this one\"; \"messenger\" names the pronoun's referent (rule 36)."
+        },
+        {
+          "sourceTokens": [
+            10,
+            11
+          ],
+          "targetPhrases": [
+            {
+              "text": "raided",
+              "occurrence": 0
+            }
+          ],
+          "note": "וַיִּפְשְׁטוּ עַל \"made a raid on\" (rule 57)."
+        },
+        {
+          "sourceTokens": [
             22
           ],
           "targetPhrases": [
@@ -3079,24 +3057,18 @@
       "unmappedSource": [
         {
           "tokens": [
-            11
-          ],
-          "reason": "directional preposition implicit in the English action of raiding"
-        },
-        {
-          "tokens": [
             14
           ],
           "reason": "object marker and conjunction are implicit at the new English sentence"
+        },
+        {
+          "tokens": [
+            20
+          ],
+          "reason": "רַק \"only\" is two words from לְבַדִּי, whose \"alone\" already carries its sense (rule 49)."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "messenger",
-          "occurrence": 0,
-          "reason": "BSB names the bearer of the next report"
-        }
-      ]
+      "unmappedTarget": []
     },
     "1:18": {
       "sourceText": "עַ֚ד זֶ֣ה מְדַבֵּ֔ר וְזֶ֖ה בָּ֣א וַיֹּאמַ֑ר בָּנֶ֨יךָ וּבְנוֹתֶ֤יךָ אֹֽכְלִים֙ וְשֹׁתִ֣ים יַ֔יִן בְּבֵ֖ית אֲחִיהֶ֥ם הַבְּכֽוֹר׃",
@@ -3226,17 +3198,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "another",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -3271,16 +3232,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "another messenger",
+              "occurrence": 0
+            }
+          ],
+          "note": "וְזֶה \"and this one\"; \"messenger\" names the pronoun's referent (rule 36)."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "messenger",
-          "occurrence": 0,
-          "reason": "BSB names the bearer of the next report"
-        }
-      ]
+      "unmappedTarget": []
     },
     "1:19": {
       "sourceText": "וְהִנֵּה֩ ר֨וּחַ גְּדוֹלָ֜ה בָּ֣אָה׀ מֵעֵ֣בֶר הַמִּדְבָּ֗ר וַיִּגַּע֙ בְּאַרְבַּע֙ פִּנּ֣וֹת הַבַּ֔יִת וַיִּפֹּ֥ל עַל־הַנְּעָרִ֖ים וַיָּמ֑וּתוּ וָאִמָּ֨לְטָ֧ה רַק־אֲנִ֛י לְבַדִּ֖י לְהַגִּ֥יד לָֽךְ׃",
@@ -3490,7 +3457,6 @@
         },
         {
           "sourceTokens": [
-            15,
             17
           ],
           "targetPhrases": [
@@ -3501,7 +3467,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            15
+          ],
+          "reason": "רַק \"only\" is two words from לְבַדִּי, whose \"alone\" already carries its sense (rule 49)."
+        }
+      ],
       "unmappedTarget": []
     },
     "1:20": {
@@ -3777,12 +3750,23 @@
         },
         {
           "sourceTokens": [
-            12,
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "be",
+              "occurrence": 0
+            }
+          ],
+          "note": "The jussive יְהִי \"let it be\", as Psalm 113:2."
+        },
+        {
+          "sourceTokens": [
             15
           ],
           "targetPhrases": [
             {
-              "text": "Blessed be",
+              "text": "Blessed",
               "occurrence": 0
             }
           ]
@@ -3831,17 +3815,6 @@
           "targetPhrases": [
             {
               "text": "Job",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "with wrongdoing",
               "occurrence": 0
             }
           ]
@@ -3901,6 +3874,22 @@
           "targetPhrases": [
             {
               "text": "charge",
+              "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"charge … with\" takes the Hebrew direct object תִּפְלָה (rule 55)."
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "wrongdoing",
               "occurrence": 0
             }
           ]

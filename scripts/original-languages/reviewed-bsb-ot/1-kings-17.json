@@ -390,14 +390,16 @@
         },
         {
           "sourceTokens": [
-            2
+            2,
+            3
           ],
           "targetPhrases": [
             {
               "text": "turn",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent reflexive dative is absorbed by the verb (rule 57)."
         },
         {
           "sourceTokens": [
@@ -468,12 +470,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "The reflexive dative is implicit with turn."
-        },
         {
           "tokens": [
             8
@@ -1746,8 +1742,13 @@
             {
               "text": "and prepare",
               "occurrence": 0
+            },
+            {
+              "text": "a meal",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"a meal\" renders the object suffix \"it\" (rule 36)."
         },
         {
           "sourceTokens": [
@@ -1867,13 +1868,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "a meal",
-          "occurrence": 0,
-          "reason": "BSB spells out what she will prepare."
-        }
-      ]
+      "unmappedTarget": []
     },
     "17:13": {
       "sourceText": "וַיֹּ֨אמֶר אֵלֶ֤יהָ אֵלִיָּ֙הוּ֙ אַל־תִּ֣ירְאִ֔י בֹּ֖אִי עֲשִׂ֣י כִדְבָרֵ֑ךְ אַ֣ךְ עֲשִׂי־לִֽי־מִ֠שָּׁם עֻגָ֨ה קְטַנָּ֤ה בָרִאשֹׁנָה֙ וְהוֹצֵ֣אתְ לִ֔י וְלָ֣ךְ וְלִבְנֵ֔ךְ תַּעֲשִׂ֖י בָּאַחֲרֹנָֽה׃",
@@ -2017,7 +2012,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and bring it out",
+              "text": "and bring",
+              "occurrence": 0
+            },
+            {
+              "text": "out",
               "occurrence": 0
             }
           ]
@@ -2126,6 +2125,11 @@
           "text": "some",
           "occurrence": 0,
           "reason": "BSB supplies the object of make."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "BSB supplies the object of \"bring out\"; the verb has no suffix (rule 27)."
         }
       ]
     },
@@ -2274,7 +2278,8 @@
               "text": "sends",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written תתן; read תֵּת; BSB's \"sends\" fits both."
         },
         {
           "sourceTokens": [
@@ -2482,7 +2487,7 @@
               "occurrence": 1
             }
           ],
-          "note": "BSB names the referent of the masculine independent pronoun."
+          "note": "BSB follows the written order הוא והיא \"he and she\" (read הִיא וָהוּא \"she and he\") and names the pronoun (rules 38, 44)."
         },
         {
           "sourceTokens": [
@@ -2928,7 +2933,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to remind me",
+              "text": "to remind",
               "occurrence": 0
             }
           ]
@@ -3001,6 +3006,11 @@
           "text": "the woman",
           "occurrence": 0,
           "reason": "BSB names the subject from context."
+        },
+        {
+          "text": "me",
+          "occurrence": 1,
+          "reason": "BSB supplies the object of \"remind\"; the infinitive has no suffix (rule 27)."
         }
       ]
     },

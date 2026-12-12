@@ -334,17 +334,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "of your birth",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -478,15 +467,41 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "birth",
+              "occurrence": 0
+            }
+          ],
+          "note": "הוּלֶּדֶת is the second noun of the construct after בְּיוֹם (rule 4), as in 16:5."
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "your",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            2,
-            3
+            0
           ],
-          "reason": "The birth is expressed on the opening noun, with the following birth clause implicit."
+          "reason": "The opening וּמוֹלְדוֹתַיִךְ \"as for your birth\" has no English of its own; BSB states the birth once, in \"the day of your birth\" (as 16:5)."
         },
         {
           "tokens": [
@@ -1780,7 +1795,8 @@
               "text": "fine linen",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ששי; read שֵׁשׁ \"fine linen\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1846,7 +1862,8 @@
               "text": "You ate",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אכלתי \"I ate\"; read אָכָלְתְּ \"you ate\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2676,7 +2693,8 @@
               "text": "you set",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written נתתי; read נָתַתְּ \"you set\", which BSB renders."
         }
       ],
       "unmappedSource": [
@@ -2835,10 +2853,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "set",
+              "text": "you set",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "וּנְתַתִּיהוּ is second person feminine with a suffix (\"and you set it\"); the form is the same as the first person."
         },
         {
           "sourceTokens": [
@@ -2875,13 +2894,7 @@
           "reason": "English contact relative omits its pronoun."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "you",
-          "occurrence": 0,
-          "reason": "Swete has second-person ἔθηκας and BSB prints you where the displayed verb is first person."
-        }
-      ]
+      "unmappedTarget": []
     },
     "16:20": {
       "sourceText": "וַתִּקְחִ֞י אֶת־בָּנַ֤יִךְ וְאֶת־בְּנוֹתַ֙יִךְ֙ אֲשֶׁ֣ר יָלַ֣דְתְּ לִ֔י וַתִּזְבָּחִ֥ים לָהֶ֖ם לֶאֱכ֑וֹל הַמְעַ֖ט מתזנתך׃",
@@ -2973,7 +2986,8 @@
               "text": "your prostitution",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מתזנתך; read מִתַּזְנוּתָיִךְ \"than your prostitutions\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -3262,7 +3276,8 @@
               "text": "remember",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written זכרתי; read זָכַרְתְּ \"you remembered\", which BSB renders."
         }
       ],
       "unmappedSource": [
@@ -3639,7 +3654,8 @@
               "text": "promiscuity",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written תזנתך; read תַּזְנוּתָיִךְ \"your prostitutions\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -4118,17 +4134,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "to",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -4155,10 +4160,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Chaldea",
+              "text": "to Chaldea",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The directional ending of כַּשְׂדִּימָה gives \"to\" (rule 60)."
         },
         {
           "sourceTokens": [
@@ -4210,6 +4216,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "אֶל \"to\" is stated once, in \"to Chaldea\" on the directional ending of כַּשְׂדִּימָה (rule 60)."
+        },
         {
           "tokens": [
             1
@@ -4393,7 +4405,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "But when you built",
+              "text": "when you built",
               "occurrence": 0
             }
           ]
@@ -4473,7 +4485,8 @@
               "text": "you were",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הייתי; read הָיִית \"you were\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -4521,7 +4534,8 @@
               "text": "made",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written עשיתי; read עָשִׂית \"you made\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -4547,7 +4561,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "But",
+          "occurrence": 0,
+          "reason": "connective with no ו behind it (rule 14)"
+        }
+      ]
     },
     "16:32": {
       "sourceText": "הָאִשָּׁ֖ה הַמְּנָאָ֑פֶת תַּ֣חַת אִישָׁ֔הּ תִּקַּ֖ח אֶת־זָרִֽים׃",
@@ -4603,10 +4623,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "You",
+              "occurrence": 0
+            },
+            {
               "text": "wife",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "A supplied \"You\" before a vocative goes with it (rule 63)."
         },
         {
           "sourceTokens": [
@@ -4628,13 +4653,7 @@
           "reason": "Direct-object marker without a separate English word."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "You",
-          "occurrence": 0,
-          "reason": "BSB supplies an overt vocative pronoun."
-        }
-      ]
+      "unmappedTarget": []
     },
     "16:33": {
       "sourceText": "לְכָל־זֹנ֖וֹת יִתְּנוּ־נֵ֑דֶה וְאַ֨תְּ נָתַ֤תְּ אֶת־נְדָנַ֙יִךְ֙ לְכָל־מְאַֽהֲבַ֔יִךְ וַתִּשְׁחֳדִ֣י אוֹתָ֗ם לָב֥וֹא אֵלַ֛יִךְ מִסָּבִ֖יב בְּתַזְנוּתָֽיִךְ׃",
@@ -5090,20 +5109,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "prostitute",
+              "text": "O prostitute",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The vocative \"O\" goes with the vocative word (rule 63)."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker with no separate Hebrew form."
-        }
-      ]
+      "unmappedTarget": []
     },
     "16:36": {
       "sourceText": "כֹּֽה־אָמַ֞ר אֲדֹנָ֣י יְהֹוִ֗ה יַ֣עַן הִשָּׁפֵ֤ךְ נְחֻשְׁתֵּךְ֙ וַתִּגָּלֶ֣ה עֶרְוָתֵ֔ךְ כְּתַזְנוּתַ֖יִךְ עַל־מְאַהֲבָ֑יִךְ וְעַל֙ כָּל־גִּלּוּלֵ֣י תוֹעֲבוֹתַ֔יִךְ וְכִדְמֵ֣י בָנַ֔יִךְ אֲשֶׁ֥ר נָתַ֖תְּ לָהֶֽם׃",
@@ -6016,10 +6030,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "will stone",
+              "text": "who will stone",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of וְרָגְמוּ is rendered by the relative \"who\" (rule 15)."
         }
       ],
       "unmappedSource": [
@@ -6030,13 +6045,7 @@
           "reason": "The stone material is implicit in the verb stone."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "who",
-          "occurrence": 0,
-          "reason": "English recasts the next predicate as a relative clause."
-        }
-      ]
+      "unmappedTarget": []
     },
     "16:41": {
       "sourceText": "וְשָׂרְפ֤וּ בָתַּ֙יִךְ֙ בָּאֵ֔שׁ וְעָשׂוּ־בָ֣ךְ שְׁפָטִ֔ים לְעֵינֵ֖י נָשִׁ֣ים רַבּ֑וֹת וְהִשְׁבַּתִּיךְ֙ מִזּוֹנָ֔ה וְגַם־אֶתְנַ֖ן לֹ֥א תִתְּנִי־עֽוֹד׃",
@@ -6114,10 +6123,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "women",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"of\" goes on the second noun of the construct לְעֵינֵי נָשִׁים (rule 4)."
         },
         {
           "sourceTokens": [
@@ -6125,7 +6139,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of many",
+              "text": "many",
               "occurrence": 0
             }
           ]
@@ -6502,7 +6516,8 @@
               "text": "remember",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written זכרתי; read זָכַרְתְּ \"you remembered\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -6591,7 +6606,8 @@
               "text": "committed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written עשיתי; read עָשִׂית \"you committed\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -6727,8 +6743,13 @@
             {
               "text": "Like mother",
               "occurrence": 0
+            },
+            {
+              "text": "like",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The second \"like\" restates the כ of כְּאִמָּה (rule 32)."
         },
         {
           "sourceTokens": [
@@ -6750,13 +6771,7 @@
           "reason": "English introduces the direct speech with punctuation."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "like",
-          "occurrence": 0,
-          "reason": "BSB repeats the comparison marker in the second half of the proverb."
-        }
-      ]
+      "unmappedTarget": []
     },
     "16:45": {
       "sourceText": "בַּת־אִמֵּ֣ךְ אַ֔תְּ גֹּעֶ֥לֶת אִישָׁ֖הּ וּבָנֶ֑יהָ וַאֲח֨וֹת אֲחוֹתֵ֜ךְ אַ֗תְּ אֲשֶׁ֤ר גָּֽעֲ֙לוּ֙ אַנְשֵׁיהֶ֣ן וּבְנֵיהֶ֔ן אִמְּכֶ֣ן חִתִּ֔ית וַאֲבִיכֶ֖ן אֱמֹרִֽי׃",
@@ -7221,7 +7236,8 @@
               "text": "practiced",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written עשיתי; read עָשִׂית \"you practiced\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -7241,6 +7257,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "but",
+              "occurrence": 0
+            },
+            {
               "text": "you were",
               "occurrence": 0
             },
@@ -7248,7 +7268,8 @@
               "text": "more depraved",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of וַתַּשְׁחִתִי is rendered \"but\" (rule 15)."
         },
         {
           "sourceTokens": [
@@ -7271,13 +7292,7 @@
           "reason": "BSB leaves the closing manner phrase in all your ways implicit."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "but",
-          "occurrence": 0,
-          "reason": "English correlative response to not only."
-        }
-      ]
+      "unmappedTarget": []
     },
     "16:48": {
       "sourceText": "חַי־אָ֗נִי נְאֻם֙ אֲדֹנָ֣י יְהוִ֔ה אִם־עָֽשְׂתָה֙ סְדֹ֣ם אֲחוֹתֵ֔ךְ הִ֖יא וּבְנוֹתֶ֑יהָ כַּאֲשֶׁ֣ר עָשִׂ֔ית אַ֖תְּ וּבְנוֹתָֽיִךְ׃",
@@ -7733,7 +7748,8 @@
               "text": "you have seen",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "רָאִיתִי \"I saw\"; BSB reads the same letters as second person feminine (\"you have seen\"), as in the written forms of 16:43, 16:47, 16:51 (rule 43)."
         }
       ],
       "unmappedSource": [],
@@ -7840,7 +7856,8 @@
               "text": "you have committed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written עשיתי; read עָשִׂית \"you committed\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -7896,7 +7913,8 @@
               "text": "your sisters",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אחותך \"your sister\"; read אֲחוֹתַיִךְ \"your sisters\", which BSB renders."
         }
       ],
       "unmappedSource": [
@@ -8179,8 +8197,13 @@
             {
               "text": "But I will restore",
               "occurrence": 0
+            },
+            {
+              "text": "I will restore",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states \"I will restore\" again before \"you\" (rule 32)."
         },
         {
           "sourceTokens": [
@@ -8268,7 +8291,8 @@
               "text": "And",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ושבית, read וּשְׁבוּת \"and the captivity of\"; its noun is stated once, in \"from captivity\"."
         },
         {
           "sourceTokens": [
@@ -8295,16 +8319,10 @@
             4,
             8
           ],
-          "reason": "The two repeated captivity nouns are implicit after the first mention."
+          "reason": "Written שבית, read שְׁבוּת \"the captivity of\"; the repeated noun is stated once, in \"from captivity\" (rule 42)."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "I will restore",
-          "occurrence": 1,
-          "reason": "BSB supplies a second finite clause in place of the remaining coordinated noun."
-        }
-      ]
+      "unmappedTarget": []
     },
     "16:54": {
       "sourceText": "לְמַ֙עַן֙ תִּשְׂאִ֣י כְלִמָּתֵ֔ךְ וְנִכְלַ֕מְתְּ מִכֹּ֖ל אֲשֶׁ֣ר עָשִׂ֑ית בְּנַחֲמֵ֖ךְ אֹתָֽן׃",
@@ -8787,10 +8805,6 @@
             {
               "text": "by the daughters",
               "occurrence": 0
-            },
-            {
-              "text": "of",
-              "occurrence": 0
             }
           ]
         },
@@ -8832,9 +8846,9 @@
           "reason": "English subject and passive auxiliary for the nominal time-of-reproach clause."
         },
         {
-          "text": "Edom",
+          "text": "of Edom",
           "occurrence": 0,
-          "reason": "BSB's note names other Hebrew manuscripts and Syriac for this reading."
+          "reason": "BSB follows many Hebrew manuscripts and the Syriac (\"Edom\"); the Masoretic אֲרָם \"Aram\" is unlinked (rule 43)."
         },
         {
           "text": "and",
@@ -9014,7 +9028,8 @@
               "text": "I will deal",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ועשית \"and you will do\"; read וְעָשִׂיתִי \"and I will do\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -9660,18 +9675,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "for",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "all",
+              "text": "for all",
               "occurrence": 0
             }
           ]
@@ -9744,6 +9748,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            14
+          ],
+          "reason": "The relative אֲשֶׁר is not rendered (\"all you have done\")."
+        },
         {
           "tokens": [
             4

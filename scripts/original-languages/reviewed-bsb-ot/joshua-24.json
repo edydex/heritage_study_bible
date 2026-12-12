@@ -2224,7 +2224,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "two",
+              "text": "the two",
               "occurrence": 0
             }
           ]
@@ -2234,10 +2234,6 @@
             8
           ],
           "targetPhrases": [
-            {
-              "text": "the",
-              "occurrence": 1
-            },
             {
               "text": "kings",
               "occurrence": 0
@@ -2380,7 +2376,18 @@
           ],
           "targetPhrases": [
             {
-              "text": "from vineyards",
+              "text": "vineyards",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "eat from",
               "occurrence": 0
             }
           ]
@@ -2530,17 +2537,6 @@
             {
               "text": "you",
               "occurrence": 3
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            19
-          ],
-          "targetPhrases": [
-            {
-              "text": "eat",
-              "occurrence": 0
             }
           ]
         }
@@ -3470,21 +3466,6 @@
         },
         {
           "sourceTokens": [
-            25
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 2
-            },
-            {
-              "text": "all",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             27
           ],
           "targetPhrases": [
@@ -3496,13 +3477,20 @@
         },
         {
           "sourceTokens": [
-            29
+            25
           ],
           "targetPhrases": [
             {
-              "text": "among",
+              "text": "and among all",
               "occurrence": 0
-            },
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            29
+          ],
+          "targetPhrases": [
             {
               "text": "through",
               "occurrence": 0
@@ -5819,11 +5807,25 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12,
+            13
           ],
           "targetPhrases": [
             {
               "text": "outlived",
+              "occurrence": 0
+            }
+          ],
+          "note": "הֶאֱרִיכוּ יָמִים אַחֲרֵי (prolonged days after) is rendered “outlived”."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "of the elders",
               "occurrence": 0
             }
           ]
@@ -5907,28 +5909,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "of",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "the elders",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15
           ],
           "targetPhrases": [
@@ -5953,17 +5933,16 @@
       "unmappedSource": [
         {
           "tokens": [
+            8
+          ],
+          "reason": "The repeated יְמֵי (days of) is stated once as “the days”."
+        },
+        {
+          "tokens": [
             2,
             17
           ],
           "reason": "The object markers have no English counterparts."
-        },
-        {
-          "tokens": [
-            12,
-            13
-          ],
-          "reason": "BSB expresses “prolonged their days after” with the verb “outlived.”"
         }
       ],
       "unmappedTarget": []

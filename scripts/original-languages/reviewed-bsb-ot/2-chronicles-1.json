@@ -683,20 +683,29 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the place he had prepared",
+              "text": "to the place",
+              "occurrence": 0
+            },
+            {
+              "text": "had prepared",
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             9
           ],
-          "reason": "BSB recasts the second reference to David as the pronoun used with the preparation verb."
+          "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders the repeated name David as a pronoun."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "1:5": {
@@ -735,7 +744,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "made by",
+              "text": "made",
               "occurrence": 0
             }
           ]
@@ -746,10 +755,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Bezalel",
+              "text": "by Bezalel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The Hebrew subject recast as a passive agent."
         },
         {
           "sourceTokens": [
@@ -848,7 +858,8 @@
               "text": "in",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Pointed שָׂם \"he placed\"; BSB reads שָׁם \"there\" with the Septuagint, Vulgate and some Hebrew manuscripts."
         },
         {
           "sourceTokens": [
@@ -1041,17 +1052,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "where",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -1060,14 +1060,26 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "where",
+              "occurrence": 0
+            }
+          ],
+          "note": "עָלָיו \"on it\" (the altar) is rendered by the relative \"where\"."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            12
+            8
           ],
-          "reason": "English leaves the resumptive reference to the altar implicit in the location clause."
+          "reason": "English locates the altar with a prepositional phrase without a relative marker."
         }
       ],
       "unmappedTarget": []
@@ -1822,7 +1834,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "or wealth",
+              "text": "wealth",
               "occurrence": 0
             }
           ]
@@ -1866,6 +1878,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
               "text": "even",
               "occurrence": 0
             }
@@ -1899,7 +1915,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and since you have not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1909,6 +1925,10 @@
             21
           ],
           "targetPhrases": [
+            {
+              "text": "you have",
+              "occurrence": 0
+            },
             {
               "text": "requested",
               "occurrence": 0
@@ -1921,7 +1941,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but have asked",
+              "text": "but have asked for",
               "occurrence": 0
             }
           ]
@@ -1932,7 +1952,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "for wisdom",
+              "text": "wisdom",
               "occurrence": 0
             }
           ]
@@ -2012,8 +2032,13 @@
             {
               "text": "Since",
               "occurrence": 0
+            },
+            {
+              "text": "since",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB states \"since\" again before the second clause."
         },
         {
           "sourceTokens": [
@@ -2052,6 +2077,11 @@
           "text": "for yourself",
           "occurrence": 0,
           "reason": "English supplies the beneficiary for the first list of requests."
+        },
+        {
+          "text": "or",
+          "occurrence": 0,
+          "reason": "The Hebrew has no conjunction before נְכָסִים."
         }
       ]
     },
@@ -2098,6 +2128,14 @@
           ],
           "targetPhrases": [
             {
+              "text": "And",
+              "occurrence": 0
+            },
+            {
+              "text": "also",
+              "occurrence": 0
+            },
+            {
               "text": "riches",
               "occurrence": 0
             }
@@ -2131,7 +2169,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "And I will also give",
+              "text": "I will",
+              "occurrence": 0
+            },
+            {
+              "text": "give",
               "occurrence": 0
             }
           ]
@@ -2244,7 +2286,7 @@
               "occurrence": 0
             },
             {
-              "text": "went",
+              "text": "went to",
               "occurrence": 0
             }
           ]
@@ -2277,7 +2319,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Jerusalem",
+              "text": "Jerusalem",
               "occurrence": 0
             }
           ]
@@ -2912,8 +2954,13 @@
             {
               "text": "to all",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states \"to\" again before the second kings."
         },
         {
           "sourceTokens": [
@@ -2943,8 +2990,12 @@
           ],
           "targetPhrases": [
             {
-              "text": "and to the kings",
-              "occurrence": 0
+              "text": "and",
+              "occurrence": 2
+            },
+            {
+              "text": "the kings",
+              "occurrence": 1
             }
           ]
         },
@@ -2955,17 +3006,6 @@
           "targetPhrases": [
             {
               "text": "of Aram",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "they",
               "occurrence": 0
             }
           ]
@@ -3018,13 +3058,24 @@
           ],
           "targetPhrases": [
             {
+              "text": "they",
+              "occurrence": 0
+            },
+            {
               "text": "exported",
               "occurrence": 0
             }
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            16
+          ],
+          "reason": "\"By their hand\" (through the merchants) is left unsaid; the subject stays with the verb."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "them",

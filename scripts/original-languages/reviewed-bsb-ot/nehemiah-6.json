@@ -626,18 +626,6 @@
         },
         {
           "sourceTokens": [
-            8,
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "and cannot",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             12
           ],
           "targetPhrases": [
@@ -661,9 +649,27 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "and cannot",
+              "occurrence": 0
+            }
+          ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            9
+          ],
+          "reason": "The ability verb has no English of its own besides \"cannot\" on וְלֹא; its subject \"I\" is on אֲנִי (rule 62)."
+        }
+      ],
       "unmappedTarget": []
     },
     "6:4": {
@@ -2464,7 +2470,7 @@
               "occurrence": 1
             },
             {
-              "text": "could give me",
+              "text": "could give",
               "occurrence": 0
             }
           ]
@@ -2489,7 +2495,13 @@
           "reason": "The first purpose marker introduces the hiring statement; English states its purpose once in the following phrase."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "me",
+          "occurrence": 1,
+          "reason": "English supplies the object of give; the Hebrew has no first-person suffix here."
+        }
+      ]
     },
     "6:14": {
       "sourceText": "זָכְרָ֧ה אֱלֹהַ֛י לְטוֹבִיָּ֥ה וּלְסַנְבַלַּ֖ט כְּמַעֲשָׂ֣יו אֵ֑לֶּה וְגַ֨ם לְנוֹעַדְיָ֤ה הַנְּבִיאָה֙ וּלְיֶ֣תֶר הַנְּבִיאִ֔ים אֲשֶׁ֥ר הָי֖וּ מְיָֽרְאִ֥ים אוֹתִֽי׃",
@@ -2778,6 +2790,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "the",
+              "occurrence": 0
+            },
+            {
               "text": "nations",
               "occurrence": 0
             }
@@ -2789,7 +2805,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the surrounding",
+              "text": "surrounding",
               "occurrence": 0
             }
           ]

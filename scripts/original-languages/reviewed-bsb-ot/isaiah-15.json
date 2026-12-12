@@ -783,17 +783,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "as far as",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -837,6 +826,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "as far as",
+              "occurrence": 0
+            },
+            {
+              "text": "as far as",
+              "occurrence": 1
+            }
+          ],
+          "note": "BSB states עַד \"as far as\" again before the second name."
         }
       ],
       "unmappedSource": [
@@ -864,11 +869,6 @@
           "text": "flee",
           "occurrence": 0,
           "reason": "finite motion verb supplied after fugitives"
-        },
-        {
-          "text": "as far as",
-          "occurrence": 1,
-          "reason": "repeated distance expression before the second name"
         },
         {
           "text": "their",
@@ -1001,6 +1001,18 @@
               "occurrence": 2
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB joins the clauses with \"and\" where the Hebrew has כִּי."
         }
       ],
       "unmappedSource": [
@@ -1009,20 +1021,9 @@
             0
           ],
           "reason": "explanatory particle implicit at the start of the verse"
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "second explanatory particle introduces the evidence of the dried waters"
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "and",
-          "occurrence": 0,
-          "reason": "coordinate conjunction supplied before the withered grass"
-        },
         {
           "text": "and",
           "occurrence": 1,
@@ -1134,39 +1135,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "echoes",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "their outcry",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "to the border",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -1231,6 +1199,39 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "outcry",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "echoes to",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "the border",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1246,6 +1247,11 @@
           "text": "is heard",
           "occurrence": 0,
           "reason": "English predicate supplied for the repeated wailing at the second place"
+        },
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "supplied possessive; הַזְּעָקָה has no suffix"
         }
       ]
     },

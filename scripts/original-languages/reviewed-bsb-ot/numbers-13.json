@@ -3450,14 +3450,16 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
               "text": "large",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "גְּדֹלֹת מְאֹד “very great” is rendered “large.”"
         },
         {
           "sourceTokens": [
@@ -3519,14 +3521,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "“Very” is not stated separately in “large.”"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "are",
@@ -3845,10 +3840,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "we can certainly",
+              "text": "we can certainly conquer",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "יָכֹל with לְ is “prevail over”; the doubled verb gives “certainly.”"
         },
         {
           "sourceTokens": [
@@ -3870,13 +3866,7 @@
           "reason": "Direct-object marker has no English word."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "conquer",
-          "occurrence": 0,
-          "reason": "English supplies the action inferred from taking possession in the preceding clause."
-        }
-      ]
+      "unmappedTarget": []
     },
     "13:31": {
       "sourceText": "וְהָ֨אֲנָשִׁ֜ים אֲשֶׁר־עָל֤וּ עִמּוֹ֙ אָֽמְר֔וּ לֹ֥א נוּכַ֖ל לַעֲל֣וֹת אֶל־הָעָ֑ם כִּֽי־חָזָ֥ק ה֖וּא מִמֶּֽנּוּ׃",
@@ -3933,18 +3923,6 @@
           "targetPhrases": [
             {
               "text": "replied",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5,
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "We cannot",
               "occurrence": 0
             }
           ]
@@ -4022,6 +4000,28 @@
           "targetPhrases": [
             {
               "text": "than we",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "We",
               "occurrence": 0
             }
           ]

@@ -68,6 +68,10 @@
             {
               "text": "became king",
               "occurrence": 0
+            },
+            {
+              "text": "he reigned",
+              "occurrence": 0
             }
           ]
         },
@@ -175,9 +179,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "and he reigned",
+          "text": "and",
           "occurrence": 0,
-          "reason": "BSB repeats the reign verb in a new clause for the city and duration."
+          "reason": "BSB coordinates the repeated reign verb; the Hebrew has no ו here."
         }
       ]
     },
@@ -1411,8 +1415,13 @@
             {
               "text": "in the customs",
               "occurrence": 0
+            },
+            {
+              "text": "in the practices",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB states \"in the customs\" again as \"in the practices\" for the kings' customs (rule 32)."
         },
         {
           "sourceTokens": [
@@ -1442,21 +1451,16 @@
             }
           ],
           "note": "The conjunction opens the second practice phrase. The kings are agents in the BSB's passive relative."
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "in the practices",
-              "occurrence": 0
-            }
-          ],
-          "note": "The relative \"which they introduced\" is expanded into \"in the practices introduced\"."
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            11
+          ],
+          "reason": "BSB recasts the relative \"which they made\" as the participle \"introduced\"."
+        }
+      ],
       "unmappedTarget": []
     },
     "17:9": {
@@ -2079,7 +2083,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "shall not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2090,7 +2094,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "You",
+              "text": "You shall",
               "occurrence": 0
             },
             {
@@ -4408,7 +4412,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and settled them",
+              "text": "and settled",
               "occurrence": 0
             }
           ]
@@ -4527,6 +4531,11 @@
           "text": "people",
           "occurrence": 0,
           "reason": "BSB supplies the object of \"brought\" before the series of origins."
+        },
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "BSB supplies the object of \"settled\"; וַיֹּשֶׁב has no suffix (rule 27)."
         }
       ]
     },
@@ -6479,7 +6488,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with the Israelites",
+              "text": "with",
               "occurrence": 0
             }
           ]
@@ -6673,7 +6682,13 @@
           "reason": "The redundant speech verb is expressed by the quotation punctuation."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "the Israelites",
+          "occurrence": 0,
+          "reason": "BSB names the people for the suffix of אִתָּם \"with them\" (rule 36)."
+        }
+      ]
     },
     "17:36": {
       "sourceText": "כִּ֣י אִֽם־אֶת־יְהוָ֗ה אֲשֶׁר֩ הֶעֱלָ֨ה אֶתְכֶ֜ם מֵאֶ֧רֶץ מִצְרַ֛יִם בְּכֹ֧חַ גָּד֛וֹל וּבִזְר֥וֹעַ נְטוּיָ֖ה אֹת֣וֹ תִירָ֑אוּ וְל֥וֹ תִֽשְׁתַּחֲו֖וּ וְל֥וֹ תִזְבָּֽחוּ׃",

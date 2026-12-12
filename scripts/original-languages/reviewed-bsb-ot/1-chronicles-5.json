@@ -920,6 +920,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "the",
+              "occurrence": 3
+            },
+            {
               "text": "River",
               "occurrence": 0
             }
@@ -1016,7 +1020,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the edge of",
+              "text": "the edge",
               "occurrence": 0
             }
           ]
@@ -1027,7 +1031,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the desert",
+              "text": "of the desert",
               "occurrence": 0
             }
           ]
@@ -1049,7 +1053,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the Euphrates",
+              "text": "Euphrates",
               "occurrence": 0
             }
           ]
@@ -2355,6 +2359,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "And",
+              "occurrence": 0
+            },
+            {
               "text": "they were helped",
               "occurrence": 0
             }
@@ -2399,7 +2407,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "And because",
+              "text": "because",
               "occurrence": 0
             }
           ]
@@ -2467,8 +2475,13 @@
             {
               "text": "against",
               "occurrence": 0
+            },
+            {
+              "text": "enemies",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The suffix of עֲלֵיהֶם \"them\" is rendered by the noun \"enemies\" (rule 36)."
         },
         {
           "sourceTokens": [
@@ -2504,8 +2517,13 @@
             {
               "text": "He answered",
               "occurrence": 0
+            },
+            {
+              "text": "prayers",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "נַעְתּוֹר \"let Himself be entreated\"; \"answered … prayers\" is the verb's own English (rule 40)."
         },
         {
           "sourceTokens": [
@@ -2533,14 +2551,9 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "their enemies",
+          "text": "their",
           "occurrence": 0,
-          "reason": "BSB names the referent of the suffix"
-        },
-        {
-          "text": "prayers",
-          "occurrence": 0,
-          "reason": "BSB supplies an object for the response to their appeal"
+          "reason": "Supplied possessive in the noun BSB writes for the suffix (rules 28, 36)."
         },
         {
           "text": "God",
@@ -2671,6 +2684,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "also",
+              "occurrence": 0
+            },
+            {
               "text": "captives",
               "occurrence": 0
             }
@@ -2685,9 +2702,9 @@
           "reason": "BSB names the referent of the possessive suffix"
         },
         {
-          "text": "They also",
-          "occurrence": 0,
-          "reason": "BSB starts a second sentence for the restated seizure"
+          "text": "They",
+          "occurrence": 1,
+          "reason": "BSB restates the subject for the second sentence."
         }
       ]
     },
@@ -2903,10 +2920,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "that is",
+              "occurrence": 0
+            },
+            {
               "text": "Senir",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the ו of וּשְׂנִיר as an identification (rule 15)."
         },
         {
           "sourceTokens": [
@@ -2914,10 +2936,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Mount",
+              "text": "also known as Mount",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the ו of וְהַר as an identification (rule 15)."
         },
         {
           "sourceTokens": [
@@ -2974,18 +2997,7 @@
           "reason": "independent pronoun implicit in the subject of the recast first sentence"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "that is",
-          "occurrence": 0,
-          "reason": "BSB treats the following location as an identification"
-        },
-        {
-          "text": "also known as",
-          "occurrence": 0,
-          "reason": "BSB identifies the coordinate location with the preceding name"
-        }
-      ]
+      "unmappedTarget": []
     },
     "5:24": {
       "sourceText": "וְאֵ֖לֶּה רָאשֵׁ֣י בֵית־אֲבוֹתָ֑ם וְעֵ֡פֶר וְיִשְׁעִ֡י וֶאֱלִיאֵ֡ל וְ֠עַזְרִיאֵל וְיִרְמְיָ֨ה וְהוֹדַוְיָ֜ה וְיַחְדִּיאֵ֗ל אֲנָשִׁים֙ גִּבּ֣וֹרֵי חַ֔יִל אַנְשֵׁ֣י שֵׁמ֔וֹת רָאשִׁ֖ים לְבֵ֥ית אֲבוֹתָֽם׃",
@@ -3549,15 +3561,26 @@
               "occurrence": 2
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "that is",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders the ו of וְאֶת as an identification of Pul with Tiglath-pileser (rule 15)."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            3,
-            8
+            3
           ],
-          "reason": "grammatical object markers without separate English words"
+          "reason": "grammatical object marker without separate English word"
         },
         {
           "tokens": [
@@ -3567,11 +3590,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "that is",
-          "occurrence": 0,
-          "reason": "BSB identifies Pul with Tiglath-pileser"
-        },
         {
           "text": "where they remain",
           "occurrence": 0,

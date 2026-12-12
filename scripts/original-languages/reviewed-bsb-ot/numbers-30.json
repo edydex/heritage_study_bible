@@ -894,7 +894,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "then none",
+              "text": "none",
               "occurrence": 0
             }
           ]
@@ -935,6 +935,11 @@
           "text": "it",
           "occurrence": 0,
           "reason": "BSB supplies an object for what the father hears."
+        },
+        {
+          "text": "then",
+          "occurrence": 0,
+          "reason": "BSB supplies \"then\" before the main clause; the Hebrew has no ו here."
         }
       ]
     },
@@ -1005,10 +1010,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "while",
+              "occurrence": 0
+            },
+            {
               "text": "a vow",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The ו of the circumstantial clause is rendered \"while\"."
         },
         {
           "sourceTokens": [
@@ -1016,7 +1026,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "while under",
+              "text": "under",
               "occurrence": 0
             }
           ]
@@ -1801,10 +1811,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "and",
-              "occurrence": 1
-            },
-            {
               "text": "not",
               "occurrence": 0
             }
@@ -1882,6 +1888,11 @@
           "text": "it",
           "occurrence": 0,
           "reason": "BSB supplies an object for the husband's hearing."
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "BSB supplies \"and\"; לֹא הֵנִיא has no ו."
         }
       ]
     },
@@ -2046,17 +2057,6 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "then",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             10
           ],
           "targetPhrases": [
@@ -2068,6 +2068,7 @@
         },
         {
           "sourceTokens": [
+            7,
             13
           ],
           "targetPhrases": [
@@ -2075,7 +2076,8 @@
               "text": "nothing",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "כָּל … לֹא \"all … not\" is rendered together as \"nothing\"."
         },
         {
           "sourceTokens": [
@@ -2107,6 +2109,11 @@
           "text": "whether",
           "occurrence": 0,
           "reason": "BSB introduces the two types of spoken obligation."
+        },
+        {
+          "text": "then",
+          "occurrence": 0,
+          "reason": "BSB supplies \"then\" before the main clause; the Hebrew has no ו here."
         }
       ]
     },
@@ -2696,8 +2703,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "and between",
-              "occurrence": 0
+              "text": "between",
+              "occurrence": 1
             }
           ]
         },
@@ -2803,6 +2810,11 @@
           "text": "are",
           "occurrence": 0,
           "reason": "BSB supplies the copula identifying the statutes."
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "BSB supplies \"and\" between the two pairs; the second בֵּין has no ו."
         }
       ]
     }

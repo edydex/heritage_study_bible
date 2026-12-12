@@ -202,10 +202,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "they are already",
+              "text": "they",
+              "occurrence": 0
+            },
+            {
+              "text": "already",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "הִנֵּה \"behold\" with the suffix \"they\" (rule 30)."
         },
         {
           "sourceTokens": [
@@ -299,6 +304,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "are",
+          "occurrence": 0,
+          "reason": "Supplied copula; no participle follows הִנָּם (rule 30)."
+        },
         {
           "text": "some men",
           "occurrence": 0,
@@ -930,22 +940,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             6
           ],
-          "reason": "The emphatic pronoun “he” is included in the English identification."
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            }
+          ],
+          "note": "הוּא \"he\" serves as the copula of the verbless question (rule 35)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "Supplied copula in the first question."
-        },
         {
           "text": "who is",
           "occurrence": 0,
@@ -979,7 +989,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "did You",
+              "text": "You",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "did",
+              "occurrence": 0
+            },
+            {
+              "text": "drive out",
               "occurrence": 0
             }
           ]
@@ -991,17 +1016,6 @@
           "targetPhrases": [
             {
               "text": "Our God",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "drive out",
               "occurrence": 0
             }
           ]
@@ -1652,12 +1666,22 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "and Mount",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "and Mount Seir",
+              "text": "Seir",
               "occurrence": 0
             }
           ]
@@ -2946,7 +2970,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "need not",
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "need",
+              "occurrence": 0
+            },
+            {
+              "text": "fight",
               "occurrence": 0
             }
           ]
@@ -2958,17 +2997,6 @@
           "targetPhrases": [
             {
               "text": "You",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "fight",
               "occurrence": 0
             }
           ]
@@ -4982,19 +5010,23 @@
         },
         {
           "sourceTokens": [
-            12,
-            14
+            12
           ],
           "targetPhrases": [
             {
               "text": "is called",
               "occurrence": 0
             }
-          ],
-          "note": "The naming verb and the noun “name” produce the single English predicate."
+          ]
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            14
+          ],
+          "reason": "שֵׁם \"the name of\" has no English of its own; its sense is in \"is called\", with אֶת between (rule 47)."
+        },
         {
           "tokens": [
             5
@@ -6700,13 +6732,27 @@
         },
         {
           "sourceTokens": [
-            17,
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "unable",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             18
           ],
           "targetPhrases": [
             {
-              "text": "and were unable",
-              "occurrence": 0
+              "text": "were",
+              "occurrence": 1
             }
           ]
         },

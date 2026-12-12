@@ -982,7 +982,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Hannah’s womb",
+              "text": "womb",
               "occurrence": 0
             }
           ]
@@ -996,7 +996,13 @@
           "reason": "BSB expresses the relation of closing around the womb with its direct-object construction."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Hannah’s",
+          "occurrence": 0,
+          "reason": "BSB names the owner of the suffix on רַחְמָהּ (her womb)."
+        }
+      ]
     },
     "1:7": {
       "sourceText": "וְכֵ֨ן יַעֲשֶׂ֜ה שָׁנָ֣ה בְשָׁנָ֗ה מִדֵּ֤י עֲלֹתָהּ֙ בְּבֵ֣ית יְהוָ֔ה כֵּ֖ן תַּכְעִסֶ֑נָּה וַתִּבְכֶּ֖ה וְלֹ֥א תֹאכַֽל׃",
@@ -1637,7 +1643,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "In her bitter distress",
+              "text": "bitter distress",
               "occurrence": 0
             }
           ]
@@ -1655,7 +1661,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "In her",
+          "occurrence": 0,
+          "reason": "BSB recasts the clause she was bitter of soul as a phrase; no preposition or suffix stands behind these words."
+        }
+      ]
     },
     "1:11": {
       "sourceText": "וַתִּדֹּ֨ר נֶ֜דֶר וַתֹּאמַ֗ר יְהוָ֨ה צְבָא֜וֹת אִם־רָאֹ֥ה תִרְאֶ֣ה׀ בָּעֳנִ֣י אֲמָתֶ֗ךָ וּזְכַרְתַּ֙נִי֙ וְלֹֽא־תִשְׁכַּ֣ח אֶת־אֲמָתֶ֔ךָ וְנָתַתָּ֥ה לַאֲמָתְךָ֖ זֶ֣רַע אֲנָשִׁ֑ים וּנְתַתִּ֤יו לַֽיהוָה֙ כָּל־יְמֵ֣י חַיָּ֔יו וּמוֹרָ֖ה לֹא־יַעֲלֶ֥ה עַל־רֹאשֽׁוֹ׃",
@@ -3196,17 +3208,20 @@
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
               "text": "and then returned",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB's returned takes in both verbs, returned and came (rule 57)."
         },
         {
           "sourceTokens": [
+            7,
             8
           ],
           "targetPhrases": [
@@ -3218,18 +3233,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "The motion and arrival are given together in returned."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "The destination construction is implicit in returned home."
-        },
         {
           "tokens": [
             12
@@ -4032,8 +4035,13 @@
             {
               "text": "took",
               "occurrence": 0
+            },
+            {
+              "text": "the boy",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the object suffix of וַתַּעֲלֵהוּ (and she brought him up)."
         },
         {
           "sourceTokens": [
@@ -4163,6 +4171,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "Though",
+              "occurrence": 0
+            },
+            {
               "text": "the boy",
               "occurrence": 1
             }
@@ -4196,19 +4208,9 @@
           "reason": "BSB names the subject from context."
         },
         {
-          "text": "the boy",
-          "occurrence": 0,
-          "reason": "BSB names the male object suffix on took."
-        },
-        {
           "text": "along with a three-year-old bull",
           "occurrence": 0,
           "reason": "BSB follows the Dead Sea Scrolls, Septuagint and Syriac at 1sam-1-24."
-        },
-        {
-          "text": "Though",
-          "occurrence": 0,
-          "reason": "BSB supplies the concessive connection."
         },
         {
           "text": "was still",
@@ -4718,8 +4720,13 @@
             {
               "text": "dedicate",
               "occurrence": 0
+            },
+            {
+              "text": "the boy",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the object suffix of הִשְׁאִלְתִּהוּ (I have lent him)."
         },
         {
           "sourceTokens": [
@@ -4769,11 +4776,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "the boy",
-          "occurrence": 0,
-          "reason": "BSB names the object suffix on dedicate from context."
-        },
         {
           "text": "For",
           "occurrence": 0,

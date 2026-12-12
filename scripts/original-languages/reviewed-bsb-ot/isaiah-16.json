@@ -150,10 +150,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "so are",
+              "text": "are",
+              "occurrence": 0
+            },
+            {
+              "text": "at",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The locative \"at\" before the bare noun מַעְבָּרֹת goes with the verb (rule 55)."
         },
         {
           "sourceTokens": [
@@ -183,7 +188,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at the fords",
+              "text": "the fords",
               "occurrence": 0
             }
           ]
@@ -256,7 +261,13 @@
           "reason": "scene-opening and it will be, represented by the direct comparison"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "so",
+          "occurrence": 0,
+          "reason": "correlative of the comparison supplied by the English"
+        }
+      ]
     },
     "16:3": {
       "sourceText": "הביאו עֵצָה֙ עֲשׂ֣וּ פְלִילָ֔ה שִׁ֧יתִי כַלַּ֛יִל צִלֵּ֖ךְ בְּת֣וֹךְ צָהֳרָ֑יִם סַתְּרִי֙ נִדָּחִ֔ים נֹדֵ֖ד אַל־תְּגַלִּֽי׃",
@@ -381,7 +392,8 @@
               "text": "Give",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הביאו; read הָבִיאִי, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -808,7 +820,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "We have heard",
+              "text": "We have heard of",
               "occurrence": 0
             }
           ]
@@ -830,7 +842,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Moab’s",
+              "text": "Moab’s",
               "occurrence": 0
             }
           ]
@@ -1052,10 +1064,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "you who are",
-              "occurrence": 0
-            },
-            {
               "text": "stricken",
               "occurrence": 0
             }
@@ -1063,7 +1071,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "you who are",
+          "occurrence": 0,
+          "reason": "subject and copula supplied before the adjective (rule 33)"
+        }
+      ]
     },
     "16:8": {
       "sourceText": "כִּ֣י שַׁדְמוֹת֩ חֶשְׁבּ֨וֹן אֻמְלָ֜ל גֶּ֣פֶן שִׂבְמָ֗ה בַּעֲלֵ֤י גוֹיִם֙ הָלְמ֣וּ שְׂרוּקֶּ֔יהָ עַד־יַעְזֵ֥ר נָגָ֖עוּ תָּ֣עוּ מִדְבָּ֑ר שְׁלֻ֣חוֹתֶ֔יהָ נִטְּשׁ֖וּ עָ֥בְרוּ יָֽם׃",
@@ -1185,7 +1199,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and spread",
+              "text": "spread toward",
               "occurrence": 0
             }
           ]
@@ -1196,7 +1210,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "toward the desert",
+              "text": "the desert",
               "occurrence": 0
             }
           ]
@@ -1229,7 +1243,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and passed over",
+              "text": "passed over",
               "occurrence": 0
             }
           ]
@@ -1285,6 +1299,16 @@
           "text": "along with",
           "occurrence": 0,
           "reason": "connective supplied before the second subject of withered"
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "connective supplied; תָּעוּ has no ו"
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "connective supplied; עָבְרוּ has no ו"
         }
       ]
     },
@@ -1300,6 +1324,10 @@
             {
               "text": "I weep",
               "occurrence": 0
+            },
+            {
+              "text": "for",
+              "occurrence": 0
             }
           ]
         },
@@ -1309,7 +1337,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "for the vines",
+              "text": "the vines",
               "occurrence": 0
             }
           ]
@@ -1600,7 +1628,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the cheering",
+              "text": "the cheering",
               "occurrence": 0
             }
           ]
@@ -1611,7 +1639,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I have put an end",
+              "text": "I have put an end to",
               "occurrence": 0
             }
           ]
@@ -1845,7 +1873,8 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
@@ -1909,12 +1938,6 @@
             0
           ],
           "reason": "scene-opening it will be, represented by the English temporal clause"
-        },
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "direction marker implicit when the English makes enter transitive"
         }
       ],
       "unmappedTarget": []

@@ -608,22 +608,11 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "as well as",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
             {
-              "text": "of the",
+              "text": "of",
               "occurrence": 0
             },
             {
@@ -638,7 +627,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "covenant",
+              "text": "the covenant",
               "occurrence": 0
             }
           ]
@@ -655,17 +644,24 @@
           ]
         }
       ],
-      "unmappedSource": [],
-      "unmappedTarget": [
+      "unmappedSource": [
         {
-          "text": "Libya",
-          "occurrence": 0,
-          "reason": "BSB prints the alternative geographical identification, corresponding to the Greek Libyans in the variant register. The written proper name is Cub."
-        },
+          "tokens": [
+            5
+          ],
+          "reason": "Variant place ezek-30-5: the Masoretic וְכוּב (and Cub) stays unlinked because BSB prints the other reading."
+        }
+      ],
+      "unmappedTarget": [
         {
           "text": "Egypt",
           "occurrence": 0,
           "reason": "BSB names the country referred to in the Hebrew by a plural prepositional pronoun."
+        },
+        {
+          "text": "as well as Libya",
+          "occurrence": 0,
+          "reason": "Variant place ezek-30-5: BSB follows the Septuagint here (Libyans)."
         }
       ]
     },
@@ -863,10 +859,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Syene",
+              "text": "to Syene",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "סְוֵנֵה carries the directional ending \"to\" (rule 60)."
         }
       ],
       "unmappedSource": [],
@@ -875,11 +872,6 @@
           "text": "For",
           "occurrence": 0,
           "reason": "BSB supplies the discourse connector introducing the declaration. Hebrew starts directly with the speaking formula."
-        },
-        {
-          "text": "to",
-          "occurrence": 0,
-          "reason": "BSB makes the second endpoint of the range explicit. Hebrew gives the name directly after the starting point."
         }
       ]
     },
@@ -1614,6 +1606,10 @@
             {
               "text": "and fill",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 1
             }
           ]
         },
@@ -1634,7 +1630,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with the slain",
+              "text": "the slain",
               "occurrence": 0
             }
           ]
@@ -1737,7 +1733,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will bring desolation",
+              "text": "I will bring desolation upon",
               "occurrence": 0
             }
           ]
@@ -1748,8 +1744,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "upon the land",
-              "occurrence": 0
+              "text": "the land",
+              "occurrence": 1
             }
           ]
         },
@@ -2309,7 +2305,8 @@
               "text": "will writhe in anguish",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written תחיל; read תָּחוּל; both give \"will writhe\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2486,20 +2483,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "and those",
+              "text": "and those cities",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"those cities\" names the referent of הֵנָּה (rule 36)."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "cities",
-          "occurrence": 0,
-          "reason": "BSB specifies the feminine plural referent as the named cities. The Hebrew has an independent pronoun."
-        }
-      ]
+      "unmappedTarget": []
     },
     "30:18": {
       "sourceText": "וּבִֽתְחַפְנְחֵס֙ חָשַׂ֣ךְ הַיּ֔וֹם בְּשִׁבְרִי־שָׁם֙ אֶת־מֹט֣וֹת מִצְרַ֔יִם וְנִשְׁבַּת־בָּ֖הּ גְּא֣וֹן עֻזָּ֑הּ הִ֚יא עָנָ֣ן יְכַסֶּ֔נָּה וּבְנוֹתֶ֖יהָ בַּשְּׁבִ֥י תֵלַֽכְנָה׃",
@@ -2886,7 +2878,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "on the seventh day",
+              "text": "on the seventh",
               "occurrence": 0
             }
           ]
@@ -2915,7 +2907,13 @@
           "reason": "Hebrew frames the date with a discourse verb. BSB opens with the date itself."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "day",
+          "occurrence": 0,
+          "reason": "The Hebrew date has no יוֹם; BSB supplies \"day\" (rule 34)."
+        }
+      ]
     },
     "30:21": {
       "sourceText": "בֶּן־אָדָ֕ם אֶת־זְר֛וֹעַ פַּרְעֹ֥ה מֶֽלֶךְ־מִצְרַ֖יִם שָׁבָ֑רְתִּי וְהִנֵּ֣ה לֹֽא־חֻ֠בְּשָׁה לָתֵ֨ת רְפֻא֜וֹת לָשׂ֥וּם חִתּ֛וּל לְחָבְשָׁ֥הּ לְחָזְקָ֖הּ לִתְפֹּ֥שׂ בֶּחָֽרֶב׃",
@@ -3093,7 +3091,8 @@
         {
           "sourceTokens": [
             13,
-            14
+            14,
+            15
           ],
           "targetPhrases": [
             {
@@ -3109,12 +3108,6 @@
             2
           ],
           "reason": "Hebrew marks the arm as a definite direct object. English puts it after broken."
-        },
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "BSB expresses the result of the second binding with the splinting itself. The earlier binding verb is already aligned separately."
         }
       ],
       "unmappedTarget": [
@@ -3480,6 +3473,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "king",
               "occurrence": 0
             }
@@ -3491,7 +3488,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Babylon’s",
+              "text": "Babylon’s",
               "occurrence": 0
             }
           ]
@@ -3564,14 +3561,16 @@
         },
         {
           "sourceTokens": [
-            13
+            13,
+            14
           ],
           "targetPhrases": [
             {
-              "text": "will groan",
+              "text": "who will groan",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"who\" stands for the ו and the subject of וְנָאַק, and the adjacent cognate נַאֲקוֹת is absorbed (rules 2, 15, 57)."
         },
         {
           "sourceTokens": [
@@ -3614,20 +3613,9 @@
             10
           ],
           "reason": "Hebrew marks Pharaoh's arms as the definite direct object of breaking."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "The written noun for groanings repeats the verbal idea. English gives one occurrence."
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "who",
-          "occurrence": 0,
-          "reason": "BSB makes the last clause a relative about Pharaoh. Hebrew continues with a coordinated verb."
-        },
         {
           "text": "like",
           "occurrence": 0,
@@ -3667,6 +3655,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "king",
               "occurrence": 0
             }
@@ -3678,7 +3670,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Babylon’s",
+              "text": "Babylon’s",
               "occurrence": 0
             }
           ]
@@ -3781,6 +3773,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "king",
               "occurrence": 1
             }
@@ -3792,7 +3788,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Babylon’s",
+              "text": "Babylon’s",
               "occurrence": 1
             }
           ]

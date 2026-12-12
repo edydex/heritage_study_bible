@@ -51,6 +51,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "too",
+              "occurrence": 0
+            },
+            {
               "text": "to save",
               "occurrence": 0
             }
@@ -62,7 +66,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "too dull",
+              "text": "dull",
               "occurrence": 0
             }
           ]
@@ -72,6 +76,10 @@
             9
           ],
           "targetPhrases": [
+            {
+              "text": "too",
+              "occurrence": 1
+            },
             {
               "text": "to hear",
               "occurrence": 0
@@ -99,7 +107,7 @@
               "occurrence": 0
             },
             {
-              "text": "too short",
+              "text": "short",
               "occurrence": 0
             }
           ]
@@ -386,7 +394,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and your tongue",
+              "text": "your tongue",
               "occurrence": 0
             }
           ]
@@ -415,7 +423,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "English supplies the connective; לְשׁוֹנְכֶם has no ו"
+        }
+      ]
     },
     "59:4": {
       "sourceText": "אֵין־קֹרֵ֣א בְצֶ֔דֶק וְאֵ֥ין נִשְׁפָּ֖ט בֶּאֱמוּנָ֑ה בָּט֤וֹחַ עַל־תֹּ֙הוּ֙ וְדַבֶּר־שָׁ֔וְא הָר֥וֹ עָמָ֖ל וְהוֹלֵ֥יד אָֽוֶן׃",
@@ -798,8 +812,12 @@
           ],
           "targetPhrases": [
             {
-              "text": "and they cannot",
+              "text": "and",
               "occurrence": 0
+            },
+            {
+              "text": "cannot",
+              "occurrence": 1
             }
           ]
         },
@@ -808,6 +826,10 @@
             5
           ],
           "targetPhrases": [
+            {
+              "text": "they",
+              "occurrence": 0
+            },
             {
               "text": "cover themselves",
               "occurrence": 0
@@ -1100,7 +1122,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they have not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1110,6 +1132,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "they have",
+              "occurrence": 0
+            },
             {
               "text": "known",
               "occurrence": 0
@@ -1305,7 +1331,7 @@
               "occurrence": 0
             },
             {
-              "text": "does not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1315,6 +1341,10 @@
             6
           ],
           "targetPhrases": [
+            {
+              "text": "does",
+              "occurrence": 0
+            },
             {
               "text": "reach us",
               "occurrence": 0
@@ -1556,14 +1586,20 @@
           ],
           "targetPhrases": [
             {
-              "text": "we are like the dead",
+              "text": "like the dead",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "we are",
+          "occurrence": 0,
+          "reason": "English supplies the subject and copula in the verbless comparison (rule 33)"
+        }
+      ]
     },
     "59:11": {
       "sourceText": "נֶהֱמֶ֤ה כַדֻּבִּים֙ כֻּלָּ֔נוּ וְכַיּוֹנִ֖ים הָגֹ֣ה נֶהְגֶּ֑ה נְקַוֶּ֤ה לַמִּשְׁפָּט֙ וָאַ֔יִן לִֽישׁוּעָ֖ה רָחֲקָ֥ה מִמֶּֽנּוּ׃",
@@ -1656,7 +1692,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but it is far",
+              "text": "it is far",
               "occurrence": 0
             }
           ]
@@ -1702,6 +1738,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "but",
+          "occurrence": 1,
+          "reason": "English supplies the contrast; רָחֲקָה has no ו"
+        },
         {
           "text": "find",
           "occurrence": 0,
@@ -2153,8 +2194,7 @@
         },
         {
           "sourceTokens": [
-            11,
-            12
+            11
           ],
           "targetPhrases": [
             {
@@ -2164,7 +2204,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            12
+          ],
+          "reason": "Its sense “can” is in “cannot” on לֹא (rule 62)."
+        }
+      ],
       "unmappedTarget": []
     },
     "59:15": {
@@ -2650,7 +2697,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their deeds",
+              "text": "deeds",
               "occurrence": 0
             }
           ]
@@ -2661,7 +2708,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "So He will repay",
+              "text": "He will repay",
               "occurrence": 0
             }
           ]
@@ -2731,15 +2778,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "So",
+              "occurrence": 0
+            }
+          ],
+          "note": "The second כְּעַל, “accordingly”, answers the first."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "repeated comparative expression remains implicit after the first"
-        },
         {
           "tokens": [
             10
@@ -2752,6 +2805,11 @@
           "text": "and",
           "occurrence": 0,
           "reason": "English introduces the last item in the list"
+        },
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "English supplies the possessive; גְּמֻלוֹת has no suffix (rule 28)"
         }
       ]
     },
@@ -3185,16 +3243,33 @@
           ],
           "targetPhrases": [
             {
-              "text": "will not",
+              "text": "not",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the promise “will not depart” twice; the Hebrew has it once."
         },
         {
           "sourceTokens": [
             14
           ],
           "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 0
+            },
+            {
+              "text": "depart",
+              "occurrence": 0
+            },
+            {
+              "text": "will",
+              "occurrence": 1
+            },
             {
               "text": "depart",
               "occurrence": 1
@@ -3322,11 +3397,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "will not depart",
-          "occurrence": 0,
-          "reason": "BSB repeats the following promise in recasting the relative clause"
-        },
         {
           "text": "is",
           "occurrence": 0,

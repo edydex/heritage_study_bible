@@ -150,7 +150,19 @@
           ],
           "targetPhrases": [
             {
-              "text": "and go",
+              "text": "and go to",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16,
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "Ramoth-gilead",
               "occurrence": 0
             }
           ]
@@ -163,18 +175,6 @@
           "targetPhrases": [
             {
               "text": "Tuck your cloak under your belt",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            16,
-            17
-          ],
-          "targetPhrases": [
-            {
-              "text": "to Ramoth-gilead",
               "occurrence": 0
             }
           ]
@@ -301,6 +301,22 @@
             {
               "text": "and take",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            15,
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "an inner room",
+              "occurrence": 0
             }
           ]
         },
@@ -312,18 +328,6 @@
             {
               "text": "him",
               "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            15,
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "to an inner room",
-              "occurrence": 0
             }
           ]
         },
@@ -598,7 +602,19 @@
               "occurrence": 0
             },
             {
-              "text": "went",
+              "text": "went to",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            4,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "Ramoth-gilead",
               "occurrence": 0
             }
           ]
@@ -621,18 +637,6 @@
           "targetPhrases": [
             {
               "text": "the young",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4,
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "to Ramoth-gilead",
               "occurrence": 0
             }
           ]
@@ -1136,6 +1140,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "Ahab",
               "occurrence": 0
             }
@@ -1147,7 +1155,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of your master",
+              "text": "your master",
               "occurrence": 0
             }
           ]
@@ -1509,19 +1517,26 @@
         },
         {
           "sourceTokens": [
-            4,
-            8
+            4
           ],
           "targetPhrases": [
             {
               "text": "like the houses",
               "occurrence": 0
-            },
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
             {
               "text": "and",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "וּכְבֵית repeats \"like the house\"; BSB states \"houses\" once and keeps its ו (rule 42)."
         }
       ],
       "unmappedSource": [
@@ -2671,10 +2686,45 @@
           ],
           "targetPhrases": [
             {
-              "text": "their king",
+              "text": "king",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "their",
+              "occurrence": 0
+            }
+          ],
+          "note": "אֲרָם (Aram) is rendered by the pronoun \"their\" (rule 36)."
+        },
+        {
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "do not let",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            26
+          ],
+          "targetPhrases": [
+            {
+              "text": "and tell",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written לגיד; read לְהַגִּיד; both mean \"to tell\"."
         },
         {
           "sourceTokens": [
@@ -2748,17 +2798,6 @@
         },
         {
           "sourceTokens": [
-            26
-          ],
-          "targetPhrases": [
-            {
-              "text": "and tell",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             27
           ],
           "targetPhrases": [
@@ -2780,17 +2819,6 @@
             },
             {
               "text": "wish",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            20
-          ],
-          "targetPhrases": [
-            {
-              "text": "then do not let",
               "occurrence": 0
             }
           ]
@@ -2824,15 +2852,14 @@
             7
           ],
           "reason": "The relative particle is implicit before the clause about suffering."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "BSB gives the ruler with a possessive whose antecedent is the Arameans."
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "then",
+          "occurrence": 0,
+          "reason": "English supplies the conclusion marker of the condition."
+        },
         {
           "text": "commanders",
           "occurrence": 0,
@@ -3400,6 +3427,7 @@
         },
         {
           "sourceTokens": [
+            15,
             16
           ],
           "targetPhrases": [
@@ -3560,12 +3588,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "The destination marker is implicit with behind."
-        },
         {
           "tokens": [
             19
@@ -3739,6 +3761,7 @@
         },
         {
           "sourceTokens": [
+            17,
             18
           ],
           "targetPhrases": [
@@ -3794,14 +3817,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "The destination marker is implicit with behind."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "who",
@@ -3831,11 +3847,27 @@
       "groups": [
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
               "text": "He reached",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "And",
+              "occurrence": 0
+            },
+            {
+              "text": "is driving",
               "occurrence": 0
             }
           ]
@@ -3964,21 +3996,6 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "And",
-              "occurrence": 0
-            },
-            {
-              "text": "driving",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             9
           ],
           "targetPhrases": [
@@ -3998,12 +4015,6 @@
         },
         {
           "tokens": [
-            4
-          ],
-          "reason": "The boundary marker is implicit in reached."
-        },
-        {
-          "tokens": [
             13
           ],
           "reason": "The explanatory particle is implicit in the parallel clause."
@@ -4014,11 +4025,6 @@
           "text": "the charioteer",
           "occurrence": 0,
           "reason": "BSB identifies the driver in the recast."
-        },
-        {
-          "text": "is",
-          "occurrence": 1,
-          "reason": "BSB supplies the auxiliary in the driving description."
         }
       ]
     },
@@ -4245,8 +4251,7 @@
         },
         {
           "sourceTokens": [
-            15,
-            17
+            15
           ],
           "targetPhrases": [
             {
@@ -4256,7 +4261,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            17
+          ],
+          "reason": "וַיִּמְצָאֻהוּ (and they found him): its sense is in \"met\" (rule 49)."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "own",
@@ -4348,11 +4360,26 @@
         },
         {
           "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "Jezebel",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             14
           ],
           "targetPhrases": [
             {
-              "text": "of your mother",
+              "text": "your mother",
               "occurrence": 0
             }
           ]
@@ -4401,17 +4428,6 @@
           "targetPhrases": [
             {
               "text": "as long as",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "Jezebel",
               "occurrence": 0
             }
           ]
@@ -4549,8 +4565,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            2
+            0
           ],
           "targetPhrases": [
             {
@@ -4560,7 +4575,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            2
+          ],
+          "reason": "יָדָיו (his hands) further away: its sense is in \"turned around\" (rule 49)."
+        }
+      ],
       "unmappedTarget": []
     },
     "9:24": {
@@ -4684,10 +4706,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "drew",
+              "text": "drew his",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "מִלֵּא יָדוֹ (filled his hand) is rendered \"drew his\"."
         },
         {
           "sourceTokens": [
@@ -4709,13 +4732,7 @@
           "reason": "Direct-object marker."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "his",
-          "occurrence": 0,
-          "reason": "BSB supplies the possessor of the bow."
-        }
-      ]
+      "unmappedTarget": []
     },
     "9:25": {
       "sourceText": "וַיֹּ֗אמֶר אֶל־בִּדְקַר֙ שלשה שָׂ֚א הַשְׁלִכֵ֔הוּ בְּחֶלְקַ֕ת שְׂדֵ֖ה נָב֣וֹת הַיִּזְרְעֵאלִ֑י כִּֽי־זְכֹ֞ר אֲנִ֣י וָאַ֗תָּה אֵ֣ת רֹכְבִ֤ים צְמָדִים֙ אַֽחֲרֵי֙ אַחְאָ֣ב אָבִ֔יו וַֽיהוָה֙ נָשָׂ֣א עָלָ֔יו אֶת־הַמַּשָּׂ֖א הַזֶּֽה׃",
@@ -4767,7 +4784,8 @@
               "text": "his officer",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שלשה; read שָׁלִשׁוֹ (his officer), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -4775,7 +4793,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Pick him up",
+              "text": "Pick",
+              "occurrence": 0
+            },
+            {
+              "text": "up",
               "occurrence": 0
             }
           ]
@@ -5000,6 +5022,11 @@
       ],
       "unmappedTarget": [
         {
+          "text": "him",
+          "occurrence": 0,
+          "reason": "שָׂא has no suffix; English supplies the object (rule 27)."
+        },
+        {
           "text": "that when",
           "occurrence": 0,
           "reason": "BSB supplies the complementizer and time conjunction."
@@ -5195,7 +5222,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "pick him up",
+              "text": "pick",
+              "occurrence": 0
+            },
+            {
+              "text": "up",
               "occurrence": 0
             }
           ]
@@ -5277,6 +5308,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "him",
+          "occurrence": 0,
+          "reason": "שָׂא has no suffix; English supplies the object (rule 27)."
+        },
         {
           "text": "and",
           "occurrence": 1,
@@ -5423,11 +5459,37 @@
         },
         {
           "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "When",
+              "occurrence": 0
+            },
+            {
+              "text": "Ahaziah",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "saw",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             22
           ],
           "targetPhrases": [
             {
-              "text": "and he fled",
+              "text": "and he fled to",
               "occurrence": 0
             }
           ]
@@ -5438,7 +5500,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Megiddo",
+              "text": "Megiddo",
               "occurrence": 0
             }
           ]
@@ -5461,32 +5523,6 @@
           "targetPhrases": [
             {
               "text": "there",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Ahaziah",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "When",
-              "occurrence": 0
-            },
-            {
-              "text": "saw",
               "occurrence": 0
             }
           ]
@@ -6272,7 +6308,8 @@
               "text": "Throw her down",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שמטהו (throw him down); read שִׁמְטוּהָ (throw her down), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -6938,7 +6975,8 @@
               "text": "will lie",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written והית; read וְהָיְתָה (and will be); BSB has \"will lie\"."
         },
         {
           "sourceTokens": [

@@ -421,11 +421,24 @@
         },
         {
           "sourceTokens": [
+            2,
             3
           ],
           "targetPhrases": [
             {
               "text": "Please",
+              "occurrence": 0
+            }
+          ],
+          "note": "הוֹאֶל נָא (be willing, please) is rendered \"Please\"."
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "come",
               "occurrence": 0
             }
           ]
@@ -459,18 +472,6 @@
           "targetPhrases": [
             {
               "text": "he replied",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2,
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "come",
               "occurrence": 0
             }
           ]
@@ -721,15 +722,20 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "As",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "English gives the time directly with the following situation."
-        },
         {
           "tokens": [
             4
@@ -738,11 +744,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "As",
-          "occurrence": 0,
-          "reason": "English supplies the narrative timing conjunction."
-        },
         {
           "text": "axe head",
           "occurrence": 0,
@@ -1476,7 +1477,8 @@
               "text": "warned the king",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written והזהירה; read וְהִזְהִירוֹ (and he warned him), which BSB renders \"warned the king\"."
         },
         {
           "sourceTokens": [
@@ -1581,7 +1583,8 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -1714,12 +1717,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "The people called are direct objects in English."
-        },
         {
           "tokens": [
             12
@@ -2170,7 +2167,8 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
@@ -2213,14 +2211,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "English takes the surrounded place as a direct object."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "the king of Aram",
@@ -3507,7 +3498,26 @@
           ],
           "targetPhrases": [
             {
+              "text": "And",
+              "occurrence": 0
+            },
+            {
               "text": "he asked",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "when",
+              "occurrence": 0
+            },
+            {
+              "text": "saw",
               "occurrence": 0
             }
           ]
@@ -3585,21 +3595,6 @@
           "targetPhrases": [
             {
               "text": "the king",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "And when",
-              "occurrence": 0
-            },
-            {
-              "text": "saw",
               "occurrence": 0
             }
           ]
@@ -4186,7 +4181,8 @@
         },
         {
           "sourceTokens": [
-            12
+            12,
+            13
           ],
           "targetPhrases": [
             {
@@ -4208,12 +4204,6 @@
             8
           ],
           "reason": "The direct-object marker has no separate English word."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "English takes the besieged place as the verb's direct object."
         }
       ],
       "unmappedTarget": []
@@ -4285,8 +4275,26 @@
             {
               "text": "sold",
               "occurrence": 0
+            },
+            {
+              "text": "sold",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states \"sold\" again in the second price (rule 32)."
+        },
+        {
+          "sourceTokens": [
+            15,
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "of dove’s dung",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written חרי יונים (dove's dung), which BSB renders; read דִּבְיוֹנִים, a euphemism for it."
         },
         {
           "sourceTokens": [
@@ -4356,18 +4364,6 @@
         },
         {
           "sourceTokens": [
-            15,
-            16
-          ],
-          "targetPhrases": [
-            {
-              "text": "of dove’s dung",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             18
           ],
           "targetPhrases": [
@@ -4428,11 +4424,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "sold",
-          "occurrence": 1,
-          "reason": "English restates the sale verb in the second price."
-        },
         {
           "text": "shekels",
           "occurrence": 0,
@@ -5568,7 +5559,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but before",
+              "text": "before",
               "occurrence": 0
             }
           ]
@@ -5579,8 +5570,52 @@
           ],
           "targetPhrases": [
             {
+              "text": "but",
+              "occurrence": 0
+            },
+            {
               "text": "Elisha",
               "occurrence": 1
+            }
+          ],
+          "note": "וְהוּא (and he) is rendered \"but … Elisha\" (rule 44)."
+        },
+        {
+          "sourceTokens": [
+            20,
+            21
+          ],
+          "targetPhrases": [
+            {
+              "text": "murderer",
+              "occurrence": 0
+            }
+          ],
+          "note": "בֶּן־הַמְרַצֵּחַ (son of a murderer) is rendered \"murderer\"."
+        },
+        {
+          "sourceTokens": [
+            36
+          ],
+          "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
+              "text": "footsteps",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            37
+          ],
+          "targetPhrases": [
+            {
+              "text": "his master’s",
+              "occurrence": 0
             }
           ]
         },
@@ -5718,28 +5753,6 @@
         },
         {
           "sourceTokens": [
-            36
-          ],
-          "targetPhrases": [
-            {
-              "text": "footsteps",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            37
-          ],
-          "targetPhrases": [
-            {
-              "text": "of his master’s",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             38
           ],
           "targetPhrases": [
@@ -5778,17 +5791,6 @@
           "targetPhrases": [
             {
               "text": "he",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            21
-          ],
-          "targetPhrases": [
-            {
-              "text": "murderer",
               "occurrence": 0
             }
           ]
@@ -5874,12 +5876,6 @@
             12
           ],
           "reason": "English does not state where the messenger was going."
-        },
-        {
-          "tokens": [
-            20
-          ],
-          "reason": "The “son of” construction becomes a direct accusation about the murderer."
         },
         {
           "tokens": [

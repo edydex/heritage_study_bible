@@ -974,7 +974,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and get away",
+              "text": "get away",
               "occurrence": 0
             }
           ]
@@ -1180,7 +1180,13 @@
           "reason": "BSB uses an English direct object after warned."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB joins the imperatives; סֻרוּ has no ו."
+        }
+      ]
     },
     "15:7": {
       "sourceText": "וַיַּ֥ךְ שָׁא֖וּל אֶת־עֲמָלֵ֑ק מֵֽחֲוִילָה֙ בּוֹאֲךָ֣ שׁ֔וּר אֲשֶׁ֖ר עַל־פְּנֵ֥י מִצְרָֽיִם׃",
@@ -1607,6 +1613,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "but",
+              "occurrence": 0
+            },
+            {
               "text": "all",
               "occurrence": 0
             }
@@ -1641,7 +1651,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but they devoted to destruction",
+              "text": "they devoted to destruction",
               "occurrence": 0
             }
           ]
@@ -3234,6 +3244,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "them",
+              "occurrence": 1
+            }
+          ],
+          "note": "The object אֹתָם stands outside the variant place; the Greek has the same object."
         }
       ],
       "unmappedSource": [
@@ -3255,17 +3277,16 @@
             13
           ],
           "reason": "BSB follows the Greek second-person completion clause at 1sam-15-18."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "BSB prints the Greek-based completion phrase instead of linking the Hebrew object marker into it."
         }
       ],
       "unmappedTarget": [
         {
-          "text": "you have wiped them out",
+          "text": "you have wiped",
+          "occurrence": 0,
+          "reason": "BSB follows the Septuagint at 1sam-15-18."
+        },
+        {
+          "text": "out",
           "occurrence": 0,
           "reason": "BSB follows the Septuagint at 1sam-15-18."
         }
@@ -3380,7 +3401,8 @@
         },
         {
           "sourceTokens": [
-            2
+            2,
+            3
           ],
           "targetPhrases": [
             {
@@ -3405,14 +3427,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "BSB expresses the hearing-of-voice construction with obey."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "15:20": {
@@ -3553,7 +3568,8 @@
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
@@ -3613,12 +3629,6 @@
             4
           ],
           "reason": "The clause marker is implicit in BSB's direct speech."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "BSB expresses hearing of the voice with obey."
         },
         {
           "tokens": [

@@ -650,11 +650,22 @@
         },
         {
           "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "and honey",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             17
           ],
           "targetPhrases": [
             {
-              "text": "flowing",
+              "text": "flowing with",
               "occurrence": 0
             }
           ]
@@ -665,18 +676,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with milk",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            19
-          ],
-          "targetPhrases": [
-            {
-              "text": "and honey",
+              "text": "milk",
               "occurrence": 0
             }
           ]
@@ -1947,7 +1947,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "take your oaths",
+              "text": "take",
+              "occurrence": 0
+            },
+            {
+              "text": "oaths",
               "occurrence": 0
             }
           ]
@@ -1962,6 +1966,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "your",
+          "occurrence": 1,
+          "reason": "Supplied possessive; תִּשָּׁבֵעַ has no suffix."
+        },
         {
           "text": "only",
           "occurrence": 0,
@@ -1986,14 +1995,16 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
               "text": "follow",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "תֵלְכוּן אַחֲרֵי (walk after) is rendered by the one verb “follow.”"
         },
         {
           "sourceTokens": [
@@ -2052,12 +2063,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            2
-          ],
-          "reason": "“After” is lexical in “follow.”"
-        },
         {
           "tokens": [
             7
@@ -3533,7 +3538,22 @@
               "occurrence": 0
             },
             {
-              "text": "to this day",
+              "text": "to",
+              "occurrence": 2
+            },
+            {
+              "text": "day",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "this",
               "occurrence": 0
             }
           ]
@@ -3546,12 +3566,6 @@
             8
           ],
           "reason": "Direct-object markers have no English word."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "The demonstrative “this” is implicit in the day expression."
         }
       ],
       "unmappedTarget": [

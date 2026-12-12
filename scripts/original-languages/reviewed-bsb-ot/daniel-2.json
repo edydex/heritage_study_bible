@@ -44,6 +44,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "reign",
               "occurrence": 0
             }
@@ -99,10 +103,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "of his",
+              "text": "his",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the repeated name as a pronoun here."
         },
         {
           "sourceTokens": [
@@ -543,7 +548,8 @@
               "text": "your servants",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written לעבדיך; read לְעַבְדָךְ; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -551,8 +557,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "king",
-              "occurrence": 1
+              "text": "O king",
+              "occurrence": 0
             }
           ]
         },
@@ -584,13 +590,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:5": {
       "sourceText": "עָנֵ֤ה מַלְכָּא֙ וְאָמַ֣ר לכשדיא מִלְּתָ֖א מִנִּ֣י אַזְדָּ֑א הֵ֣ן לָ֤א תְהֽוֹדְעוּנַּ֙נִי֙ חֶלְמָ֣א וּפִשְׁרֵ֔הּ הַדָּמִין֙ תִּתְעַבְד֔וּן וּבָתֵּיכ֖וֹן נְוָלִ֥י יִתְּשָׂמֽוּן׃",
@@ -627,7 +627,8 @@
               "text": "to the astrologers",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written לכשדיא; read לְכַשְׂדָּאֵי; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -836,7 +837,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you tell me",
+              "text": "you tell",
               "occurrence": 0
             }
           ]
@@ -968,7 +969,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "me",
+          "occurrence": 0,
+          "reason": "supplied object; the verb has no suffix here"
+        }
+      ]
     },
     "2:7": {
       "sourceText": "עֲנ֥וֹ תִנְיָנ֖וּת וְאָמְרִ֑ין מַלְכָּ֕א חֶלְמָ֛א יֵאמַ֥ר לְעַבְד֖וֹהִי וּפִשְׁרָ֥ה נְהַחֲוֵֽה׃",
@@ -1168,7 +1175,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "for time",
+              "text": "time",
               "occurrence": 0
             }
           ]
@@ -1190,7 +1197,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "are stalling",
+              "text": "are stalling for",
               "occurrence": 0
             }
           ]
@@ -1323,7 +1330,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "there",
+              "text": "there is",
               "occurrence": 0
             }
           ]
@@ -1381,7 +1388,8 @@
               "text": "You have conspired",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written הזמנתון; read הִזְדְּמִנְתּוּן; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -1567,11 +1575,6 @@
           "text": "only",
           "occurrence": 0,
           "reason": "English adds exclusivity to one"
-        },
-        {
-          "text": "is",
-          "occurrence": 0,
-          "reason": "supplied copula"
         }
       ]
     },
@@ -1599,7 +1602,8 @@
               "text": "The astrologers",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written כשדיא; read כַשְׂדָּאֵי; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -2040,10 +2044,13 @@
         },
         {
           "sourceTokens": [
-            5,
-            7
+            5
           ],
           "targetPhrases": [
+            {
+              "text": "that",
+              "occurrence": 0
+            },
             {
               "text": "one",
               "occurrence": 0
@@ -2052,7 +2059,8 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
@@ -2082,11 +2090,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "that",
-          "occurrence": 0,
-          "reason": "supplied connector making the second statement a result"
-        },
         {
           "text": "is",
           "occurrence": 0,
@@ -2289,7 +2292,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the wise men",
+              "text": "that the wise men",
               "occurrence": 0
             }
           ]
@@ -2323,11 +2326,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "that",
-          "occurrence": 0,
-          "reason": "supplied link between decree and execution"
-        },
         {
           "text": "men",
           "occurrence": 1,
@@ -2405,6 +2403,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "guard",
               "occurrence": 0
             }
@@ -2456,17 +2458,7 @@
         },
         {
           "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "of",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            8,
             9
           ],
           "targetPhrases": [
@@ -2537,7 +2529,8 @@
         },
         {
           "sourceTokens": [
-            10
+            10,
+            11
           ],
           "targetPhrases": [
             {
@@ -2646,12 +2639,6 @@
             5
           ],
           "reason": "the addressee and his title omitted at the first speech verb"
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "second source preposition in the compound implicit after from"
         }
       ],
       "unmappedTarget": [
@@ -2690,7 +2677,8 @@
         },
         {
           "sourceTokens": [
-            2
+            2,
+            3
           ],
           "targetPhrases": [
             {
@@ -2778,12 +2766,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "preposition implicit in asked the king"
-        },
         {
           "tokens": [
             5
@@ -2929,7 +2911,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "for mercy",
+              "text": "mercy",
               "occurrence": 0
             }
           ]
@@ -3061,7 +3043,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to plead",
+              "text": "to plead for",
               "occurrence": 0
             }
           ]
@@ -3129,17 +3111,6 @@
       "sourceText": "אֱדַ֗יִן לְדָנִיֵּ֛אל בְּחֶזְוָ֥א דִֽי־לֵילְיָ֖א רָזָ֣ה גֲלִ֑י אֱדַ֙יִן֙ דָּֽנִיֵּ֔אל בָּרִ֖ךְ לֶאֱלָ֥הּ שְׁמַיָּֽא׃",
       "targetText": "During the night, the mystery was revealed to Daniel in a vision, and he blessed the God of heaven",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "During",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             1
@@ -3223,7 +3194,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the night",
+              "text": "During the night",
               "occurrence": 0
             }
           ]
@@ -3252,6 +3223,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            0
+          ],
+          "reason": "BSB leaves אֱדַיִן \"then\" unrendered at the start of this verse."
+        },
         {
           "tokens": [
             3
@@ -3664,7 +3641,8 @@
               "text": "and light",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ונהירא; read וּנְהוֹרָא; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -3906,7 +3884,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "God",
+              "text": "O God",
               "occurrence": 0
             }
           ]
@@ -3931,13 +3909,7 @@
           "reason": "recipient of the request is implicit"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:24": {
       "sourceText": "כָּל־קֳבֵ֣ל דְּנָ֗ה דָּֽנִיֵּאל֙ עַ֣ל עַל־אַרְי֔וֹךְ דִּ֚י מַנִּ֣י מַלְכָּ֔א לְהוֹבָדָ֖ה לְחַכִּימֵ֣י בָבֶ֑ל אֲזַ֣ל׀ וְכֵ֣ן אֲמַר־לֵ֗הּ לְחַכִּימֵ֤י בָבֶל֙ אַל־תְּהוֹבֵ֔ד הַעֵ֙לְנִי֙ קֳדָ֣ם מַלְכָּ֔א וּפִשְׁרָ֖א לְמַלְכָּ֥א אֲחַוֵּֽא׃",
@@ -4055,12 +4027,11 @@
         },
         {
           "sourceTokens": [
-            14,
-            15
+            14
           ],
           "targetPhrases": [
             {
-              "text": "and said",
+              "text": "and",
               "occurrence": 0
             }
           ]
@@ -4161,7 +4132,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "not",
+              "text": "Do not",
               "occurrence": 0
             }
           ]
@@ -4171,10 +4142,6 @@
             20
           ],
           "targetPhrases": [
-            {
-              "text": "Do",
-              "occurrence": 0
-            },
             {
               "text": "execute",
               "occurrence": 0
@@ -4203,6 +4170,17 @@
           "targetPhrases": [
             {
               "text": "I will give",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "said",
               "occurrence": 0
             }
           ]
@@ -4583,7 +4561,8 @@
               "text": "Are you",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written האיתיך; read הַאִיתָךְ; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -5018,16 +4997,20 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             20
           ],
-          "reason": "Hebrew identifying pronoun implicit in the demonstrative"
+          "targetPhrases": [
+            {
+              "text": "were",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "that came",
@@ -5038,11 +5021,6 @@
           "text": "as you lay",
           "occurrence": 0,
           "reason": "supplied description of being on the bed"
-        },
-        {
-          "text": "were",
-          "occurrence": 0,
-          "reason": "supplied copula"
         }
       ]
     },
@@ -5144,7 +5122,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "king",
+              "text": "O king",
               "occurrence": 0
             }
           ]
@@ -5205,11 +5183,6 @@
           "text": "lay",
           "occurrence": 0,
           "reason": "supplied action implicit on the bed"
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
         }
       ]
     },
@@ -5224,17 +5197,6 @@
           "targetPhrases": [
             {
               "text": "not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "because",
               "occurrence": 0
             }
           ]
@@ -5355,6 +5317,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "because",
+              "occurrence": 0
+            },
+            {
               "text": "wisdom",
               "occurrence": 0
             }
@@ -5415,6 +5381,10 @@
             {
               "text": "in order that",
               "occurrence": 0
+            },
+            {
+              "text": "that",
+              "occurrence": 1
             }
           ]
         },
@@ -5445,17 +5415,19 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "the relative is absorbed in BSB's \"I have\""
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "more",
           "occurrence": 0,
           "reason": "supplied comparative degree"
-        },
-        {
-          "text": "that",
-          "occurrence": 1,
-          "reason": "supplied subordinate connector"
         }
       ]
     },
@@ -5579,7 +5551,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "king",
+              "text": "O king",
               "occurrence": 0
             }
           ]
@@ -5643,11 +5615,6 @@
           "text": "As",
           "occurrence": 0,
           "reason": "supplied temporal subordination"
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
         },
         {
           "text": "was",
@@ -5837,7 +5804,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and its feet",
+              "text": "its feet",
               "occurrence": 0
             }
           ]
@@ -5862,7 +5829,8 @@
               "text": "and part",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ומנהון; read וּמִנְּהֵין; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -5884,7 +5852,8 @@
               "text": "part",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מנהון; read מִנְּהֵין; BSB's rendering fits both."
         }
       ],
       "unmappedSource": [
@@ -5907,6 +5876,11 @@
           "text": "were",
           "occurrence": 1,
           "reason": "supplied copula"
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "supplied connective; רַגְלוֹהִי has no ו"
         }
       ]
     },
@@ -6504,6 +6478,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "now",
+              "occurrence": 0
+            },
+            {
               "text": "its interpretation",
               "occurrence": 0
             }
@@ -6511,7 +6489,8 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
@@ -6521,24 +6500,12 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "BSB makes the recipient of telling direct"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "was",
           "occurrence": 0,
           "reason": "supplied copula"
-        },
-        {
-          "text": "now",
-          "occurrence": 0,
-          "reason": "supplied transition"
         }
       ]
     },
@@ -6662,7 +6629,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "king",
+              "text": "O king",
               "occurrence": 0
             }
           ]
@@ -6693,11 +6660,6 @@
       "unmappedSource": [],
       "unmappedTarget": [
         {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
-        {
           "text": "are",
           "occurrence": 0,
           "reason": "supplied copula"
@@ -6717,7 +6679,8 @@
               "text": "dwell",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written דארין; read דָיְרִין; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -6747,7 +6710,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "or beasts",
+              "text": "beasts",
               "occurrence": 0
             }
           ]
@@ -6908,6 +6871,11 @@
           "text": "them",
           "occurrence": 0,
           "reason": "supplied object of giving"
+        },
+        {
+          "text": "or",
+          "occurrence": 0,
+          "reason": "supplied connective; חֵיוַת has no ו"
         }
       ]
     },
@@ -6968,7 +6936,8 @@
               "text": "inferior",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ארעא \"the earth\"; read אֲרַע \"lower\", which BSB renders \"inferior\"."
         },
         {
           "sourceTokens": [
@@ -6990,7 +6959,8 @@
               "text": "third",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written תליתיא; read תְלִיתָאָה; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -7097,7 +7067,8 @@
               "text": "a fourth",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written רביעיה; read רְבִיעָאָה; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -7162,8 +7133,13 @@
             {
               "text": "all things",
               "occurrence": 0
+            },
+            {
+              "text": "all things",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the object again after \"crushes\" (rule 32)."
         },
         {
           "sourceTokens": [
@@ -7265,8 +7241,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "all things",
-              "occurrence": 1
+              "text": "all",
+              "occurrence": 2
             }
           ]
         },
@@ -7283,13 +7259,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "all",
-          "occurrence": 2,
-          "reason": "repeated English universal in the final result"
-        }
-      ]
+      "unmappedTarget": []
     },
     "2:41": {
       "sourceText": "וְדִֽי־חֲזַ֜יְתָה רַגְלַיָּ֣א וְאֶצְבְּעָתָ֗א מנהון חֲסַ֤ף דִּֽי־פֶחָר֙ ומנהון פַּרְזֶ֔ל מַלְכ֤וּ פְלִיגָה֙ תֶּהֱוֵ֔ה וּמִן־נִצְבְּתָ֥א דִֽי פַרְזְלָ֖א לֶֽהֱוֵא־בַ֑הּ כָּל־קֳבֵל֙ דִּ֣י חֲזַ֔יְתָה פַּ֨רְזְלָ֔א מְעָרַ֖ב בַּחֲסַ֥ף טִינָֽא׃",
@@ -7348,7 +7318,8 @@
               "text": "and partly of",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ומנהון; read וּמִנְּהֵין; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -7389,7 +7360,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "so this will be",
+              "text": "this will be",
               "occurrence": 0
             }
           ]
@@ -7455,10 +7426,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "partly",
+              "text": "partly of",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מנהון; read מִנְּהֵן; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -7473,17 +7445,7 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "of",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            6,
             7
           ],
           "targetPhrases": [
@@ -7573,6 +7535,11 @@
           "text": "were made",
           "occurrence": 0,
           "reason": "supplied copula and predicate"
+        },
+        {
+          "text": "so",
+          "occurrence": 0,
+          "reason": "supplied correlative"
         }
       ]
     },
@@ -7619,7 +7586,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "so this kingdom",
+              "text": "this kingdom",
               "occurrence": 0
             }
           ]
@@ -7692,7 +7659,8 @@
               "text": "partly",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מנהון; read מִנְּהֵין; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -7703,7 +7671,8 @@
               "text": "and partly",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ומנהון; read וּמִנְּהֵין; BSB's rendering fits both."
         },
         {
           "sourceTokens": [
@@ -7736,6 +7705,11 @@
           "text": "were",
           "occurrence": 0,
           "reason": "supplied copula"
+        },
+        {
+          "text": "so",
+          "occurrence": 0,
+          "reason": "supplied correlative"
         }
       ]
     },
@@ -7752,7 +7726,8 @@
               "text": "As",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written די; read וְדִי \"and as\"; BSB's \"As\" fits both."
         },
         {
           "sourceTokens": [
@@ -7930,7 +7905,6 @@
         },
         {
           "sourceTokens": [
-            19,
             20
           ],
           "targetPhrases": [
@@ -7941,7 +7915,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            19
+          ],
+          "reason": "the negative's sense is in \"any more than\" (rule 62 keeps it apart from the verb)"
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "so",
@@ -8085,7 +8066,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and bring them to an end",
+              "text": "and bring",
+              "occurrence": 0
+            },
+            {
+              "text": "to an end",
               "occurrence": 0
             }
           ]
@@ -8120,8 +8105,13 @@
             {
               "text": "kingdoms",
               "occurrence": 0
+            },
+            {
+              "text": "them",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB states the shared object again as a pronoun (rule 32)."
         },
         {
           "sourceTokens": [
@@ -8308,7 +8298,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "human hands",
+              "text": "hands",
               "occurrence": 0
             }
           ]
@@ -8464,7 +8454,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "And just as",
+              "text": "just as",
               "occurrence": 0
             }
           ]
@@ -8554,6 +8544,16 @@
           "text": "is",
           "occurrence": 1,
           "reason": "supplied copula"
+        },
+        {
+          "text": "And",
+          "occurrence": 0,
+          "reason": "supplied connective; the clause has no ו"
+        },
+        {
+          "text": "human",
+          "occurrence": 0,
+          "reason": "BSB identifies the implied owner of the hands"
         }
       ]
     },

@@ -275,7 +275,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "on that which is not",
+              "text": "on that which",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -308,8 +312,12 @@
           ],
           "targetPhrases": [
             {
-              "text": "on that which does not",
-              "occurrence": 0
+              "text": "on that which",
+              "occurrence": 1
+            },
+            {
+              "text": "not",
+              "occurrence": 1
             }
           ]
         },
@@ -318,6 +326,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "does",
+              "occurrence": 0
+            },
             {
               "text": "satisfy",
               "occurrence": 0
@@ -413,6 +425,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "supplied copula in the verbless clause with בְּלוֹא"
+        },
         {
           "text": "is",
           "occurrence": 1,
@@ -555,7 +572,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "My loving devotion",
+              "text": "loving devotion",
               "occurrence": 0
             }
           ]
@@ -584,7 +601,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "My",
+          "occurrence": 0,
+          "reason": "English supplies the possessive; חַסְדֵי has no suffix (rule 28)"
+        }
+      ]
     },
     "55:4": {
       "sourceText": "הֵ֛ן עֵ֥ד לְאוּמִּ֖ים נְתַתִּ֑יו נָגִ֥יד וּמְצַוֵּ֖ה לְאֻמִּֽים׃",
@@ -703,7 +726,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you do not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -713,6 +736,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "you do",
+              "occurrence": 0
+            },
             {
               "text": "know",
               "occurrence": 0
@@ -747,8 +774,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "who do not",
-              "occurrence": 0
+              "text": "not",
+              "occurrence": 1
             }
           ]
         },
@@ -757,6 +784,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "who do",
+              "occurrence": 0
+            },
             {
               "text": "know you",
               "occurrence": 0
@@ -1465,7 +1496,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and do not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1475,6 +1506,10 @@
             9
           ],
           "targetPhrases": [
+            {
+              "text": "do",
+              "occurrence": 0
+            },
             {
               "text": "return",
               "occurrence": 0
@@ -1591,15 +1626,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 1
+            }
+          ],
+          "note": "The ו is rendered; שָׁמָּה “there” has no English of its own."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "return destination implicit after from heaven"
-        },
         {
           "tokens": [
             13
@@ -1674,7 +1715,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1684,6 +1725,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 0
+            },
             {
               "text": "return",
               "occurrence": 0
@@ -1927,7 +1972,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "their hands",
+              "text": "hands",
               "occurrence": 0
             }
           ]
@@ -1986,7 +2031,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "English supplies the possessive; כָף has no suffix (rule 28)"
+        }
+      ]
     },
     "55:13": {
       "sourceText": "תַּ֤חַת הַֽנַּעֲצוּץ֙ יַעֲלֶ֣ה בְר֔וֹשׁ תחת הַסִּרְפַּ֖ד יַעֲלֶ֣ה הֲדַ֑ס וְהָיָ֤ה לַֽיהוָה֙ לְשֵׁ֔ם לְא֥וֹת עוֹלָ֖ם לֹ֥א יִכָּרֵֽת׃",
@@ -2133,7 +2184,8 @@
               "text": "and instead of",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written תחת; read וְתַחַת, which BSB renders."
         },
         {
           "sourceTokens": [

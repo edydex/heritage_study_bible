@@ -146,8 +146,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            2
+            0
           ],
           "targetPhrases": [
             {
@@ -174,6 +173,12 @@
             13
           ],
           "reason": "BSB leaves Saul's identity in this apposition implicit."
+        },
+        {
+          "tokens": [
+            2
+          ],
+          "reason": "BSB takes a direct object after \"ordered\"; אֶל, two words from the verb, adds only the \"to\" that English leaves unsaid (rule 49)."
         }
       ],
       "unmappedTarget": []
@@ -663,28 +668,6 @@
         },
         {
           "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "should not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "sin",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -773,17 +756,6 @@
         },
         {
           "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "In fact",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15
           ],
           "targetPhrases": [
@@ -807,14 +779,53 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "In fact",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"In fact\" opens the second clause, which וְכִי introduces."
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "should",
+              "occurrence": 0
+            },
+            {
+              "text": "sin",
+              "occurrence": 0
+            }
+          ],
+          "note": "The modal of the prohibition goes with the verb (rule 56)."
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            18
+            14
           ],
-          "reason": "BSB leaves the second explanatory conjunction implicit."
+          "reason": "BSB leaves the first explanatory כִּי implicit before \"he has not sinned\"."
         }
       ],
       "unmappedTarget": [
@@ -1556,10 +1567,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "they fled",
+              "text": "that they fled",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the ו of the result clause as \"that\" (rule 15)."
         }
       ],
       "unmappedSource": [],
@@ -1568,11 +1580,6 @@
           "text": "such",
           "occurrence": 0,
           "reason": "BSB supplies a degree term setting up the result."
-        },
-        {
-          "text": "that",
-          "occurrence": 0,
-          "reason": "BSB supplies the result connector."
         }
       ]
     },
@@ -1580,17 +1587,6 @@
       "sourceText": "וַתְּהִי֩ ר֨וּחַ יְהוָ֤ה׀ רָעָה֙ אֶל־שָׁא֔וּל וְהוּא֙ בְּבֵית֣וֹ יוֹשֵׁ֔ב וַחֲנִית֖וֹ בְּיָד֑וֹ וְדָוִ֖ד מְנַגֵּ֥ן בְּיָֽד׃",
       "targetText": "But as Saul was sitting in his house with his spear in his hand, a spirit of distress from the LORD came upon him. While David was playing the harp,",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "came",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             1
@@ -1642,17 +1638,6 @@
           "targetPhrases": [
             {
               "text": "him",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "But as Saul",
               "occurrence": 0
             }
           ]
@@ -1714,24 +1699,47 @@
         },
         {
           "sourceTokens": [
-            12
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "But",
+              "occurrence": 0
+            },
+            {
+              "text": "came",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"But\" opens the sentence whose main clause is וַתְּהִי (rule 15)."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "as Saul",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB names Saul for הוּא (rule 44)."
+        },
+        {
+          "sourceTokens": [
+            12,
+            13
           ],
           "targetPhrases": [
             {
               "text": "was playing",
               "occurrence": 0
             }
-          ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            13
           ],
-          "reason": "BSB leaves the hand phrase implicit after playing."
+          "note": "בְּיָד, \"with the hand\", next to the participle, is absorbed by \"playing\" (rule 57)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "the harp",
@@ -1773,17 +1781,6 @@
           "targetPhrases": [
             {
               "text": "to pin",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "with his spear",
               "occurrence": 0
             }
           ]
@@ -1925,6 +1922,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "with",
+              "occurrence": 0
+            },
+            {
+              "text": "spear",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1935,7 +1947,13 @@
           "reason": "Direct-object marker."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; בַּחֲנִית has no suffix (rule 28)."
+        }
+      ]
     },
     "19:11": {
       "sourceText": "וַיִּשְׁלַח֩ שָׁא֨וּל מַלְאָכִ֜ים אֶל־בֵּ֤ית דָּוִד֙ לְשָׁמְר֔וֹ וְלַהֲמִית֖וֹ בַּבֹּ֑קֶר וַתַּגֵּ֣ד לְדָוִ֗ד מִיכַ֤ל אִשְׁתּוֹ֙ לֵאמֹ֔ר אִם־אֵ֨ינְךָ֜ מְמַלֵּ֤ט אֶֽת־נַפְשְׁךָ֙ הַלַּ֔יְלָה מָחָ֖ר אַתָּ֥ה מוּמָֽת׃",
@@ -3327,7 +3345,7 @@
               "occurrence": 0
             }
           ],
-          "note": "BSB names the place earlier and then refers back to it."
+          "note": "Written בנוית; read בְּנָיוֹת (Naioth), which BSB names after \"went\" and refers back to with \"there\"."
         }
       ],
       "unmappedSource": [
@@ -3344,17 +3362,6 @@
       "sourceText": "וַיֻּגַּ֥ד לְשָׁא֖וּל לֵאמֹ֑ר הִנֵּ֣ה דָוִ֔ד בנוית בָּרָמָֽה׃",
       "targetText": "When Saul was told that David was at Naioth in Ramah,",
       "groups": [
-        {
-          "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "at Naioth",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             6
@@ -3402,6 +3409,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "at Naioth",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written בנוית; read בְּנָיוֹת, which BSB renders."
         }
       ],
       "unmappedSource": [
@@ -3891,17 +3910,6 @@
       "groups": [
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "Ramah",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -4001,22 +4009,22 @@
         },
         {
           "sourceTokens": [
-            17
+            18
           ],
           "targetPhrases": [
             {
-              "text": "At Naioth",
+              "text": "in Ramah",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            18
+            10
           ],
           "targetPhrases": [
             {
-              "text": "in Ramah",
+              "text": "he asked",
               "occurrence": 0
             }
           ]
@@ -4031,13 +4039,30 @@
               "occurrence": 0
             },
             {
-              "text": "left for",
+              "text": "left",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "for",
+              "occurrence": 0
+            },
+            {
+              "text": "Ramah",
+              "occurrence": 0
+            }
+          ],
+          "note": "The directional ending of הָרָמָתָה carries \"for\"."
+        },
+        {
+          "sourceTokens": [
+            1,
             2
           ],
           "targetPhrases": [
@@ -4046,27 +4071,22 @@
               "occurrence": 0
             }
           ],
-          "note": "BSB names the referent of the independent pronoun."
+          "note": "BSB names Saul for גַּם־הוּא, \"he too\", rendering גַּם as \"himself\" (rule 44)."
         },
         {
           "sourceTokens": [
-            10
+            17
           ],
           "targetPhrases": [
             {
-              "text": "he asked",
+              "text": "At Naioth",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written בנוית; read בְּנָיוֹת, which BSB renders."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "BSB makes the cumulative relation explicit with Finally."
-        },
         {
           "tokens": [
             8
@@ -4110,17 +4130,6 @@
           "targetPhrases": [
             {
               "text": "to",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "Naioth",
               "occurrence": 0
             }
           ]
@@ -4280,6 +4289,18 @@
         },
         {
           "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "Naioth",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written נָוֹית; read נָיוֹת, which BSB renders."
+        },
+        {
+          "sourceTokens": [
             16
           ],
           "targetPhrases": [
@@ -4287,7 +4308,8 @@
               "text": "to Naioth",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written בנוית; read בְּנָיוֹת, which BSB renders."
         }
       ],
       "unmappedSource": [

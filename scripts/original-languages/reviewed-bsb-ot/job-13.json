@@ -172,19 +172,36 @@
         },
         {
           "sourceTokens": [
-            4,
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             5
           ],
           "targetPhrases": [
             {
-              "text": "am not inferior",
+              "text": "inferior",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The participle נֹפֵל \"falling short\" rendered as an adjective (rule 50)."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "am",
+          "occurrence": 0,
+          "reason": "Supplied copula before the participle rendered as an adjective (rule 50)."
+        }
+      ]
     },
     "13:3": {
       "sourceText": "אוּלָ֗ם אֲ֭נִי אֶל־שַׁדַּ֣י אֲדַבֵּ֑ר וְהוֹכֵ֖חַ אֶל־אֵ֣ל אֶחְפָּֽץ׃",
@@ -517,7 +534,7 @@
               "occurrence": 0
             },
             {
-              "text": "to the plea",
+              "text": "the plea",
               "occurrence": 0
             }
           ]
@@ -528,10 +545,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "listen",
+              "text": "listen to",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"listen to\" takes the Hebrew direct object רִבוֹת (rule 55)."
         }
       ],
       "unmappedSource": [],
@@ -548,32 +566,6 @@
           "targetPhrases": [
             {
               "text": "wickedly",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Will",
-              "occurrence": 0
-            },
-            {
-              "text": "on God’s behalf",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "you speak",
               "occurrence": 0
             }
           ]
@@ -611,6 +603,28 @@
           "targetPhrases": [
             {
               "text": "deceitfully",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "on God’s behalf",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Will you speak",
               "occurrence": 0
             }
           ]
@@ -862,21 +876,6 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "Would",
-              "occurrence": 0
-            },
-            {
-              "text": "not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             1
           ],
           "targetPhrases": [
@@ -929,21 +928,34 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "Would",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
+              "occurrence": 0
+            },
+            {
+              "text": "Would",
+              "occurrence": 1
+            },
+            {
+              "text": "not",
+              "occurrence": 1
+            }
+          ],
+          "note": "The BSB states the question הֲלֹא again for the second line (rules 31, 32)."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "Would",
-          "occurrence": 1,
-          "reason": "English introduces the second description as a new question."
-        },
-        {
-          "text": "not",
-          "occurrence": 1,
-          "reason": "English repeats the negative qualification in the second question."
-        }
-      ]
+      "unmappedTarget": []
     },
     "13:12": {
       "sourceText": "זִֽ֭כְרֹנֵיכֶם מִשְׁלֵי־אֵ֑פֶר לְגַבֵּי־חֹ֝֗מֶר גַּבֵּיכֶֽם׃",
@@ -1423,29 +1435,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0,
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "Listen carefully",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "to my words",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -1462,6 +1451,30 @@
           "targetPhrases": [
             {
               "text": "in your ears",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "Listen carefully to",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"listen to\" takes the Hebrew direct object מִלָּתִי (rule 55)."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "my words",
               "occurrence": 0
             }
           ]
@@ -1503,17 +1516,6 @@
           "targetPhrases": [
             {
               "text": "I have prepared",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "my case",
               "occurrence": 0
             }
           ]
@@ -1572,6 +1574,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "case",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -1580,6 +1593,11 @@
           "text": "that",
           "occurrence": 0,
           "reason": "English introduces the preparation of the case as background to the next statement."
+        },
+        {
+          "text": "my",
+          "occurrence": 0,
+          "reason": "Supplied possessive; מִשְׁפָּט has no suffix (rule 28)."
         }
       ]
     },
@@ -1587,17 +1605,6 @@
       "sourceText": "מִי־ה֭וּא יָרִ֣יב עִמָּדִ֑י כִּֽי־עַתָּ֖ה אַחֲרִ֣ישׁ וְאֶגְוָֽע׃",
       "targetText": "Can anyone indict me? If so, I will be silent and die.",
       "groups": [
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "indict",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             3
@@ -1660,7 +1667,23 @@
           ],
           "targetPhrases": [
             {
-              "text": "Can anyone",
+              "text": "anyone",
+              "occurrence": 0
+            }
+          ],
+          "note": "מִי־הוּא \"who is he\"."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "Can",
+              "occurrence": 0
+            },
+            {
+              "text": "indict",
               "occurrence": 0
             }
           ]
@@ -1743,12 +1766,26 @@
         },
         {
           "sourceTokens": [
-            7,
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             8
           ],
           "targetPhrases": [
             {
-              "text": "I need not hide",
+              "text": "I need",
+              "occurrence": 0
+            },
+            {
+              "text": "hide",
               "occurrence": 0
             }
           ]
@@ -1817,14 +1854,20 @@
         },
         {
           "sourceTokens": [
-            4,
-            5
+            4
           ],
           "targetPhrases": [
             {
               "text": "do not let",
               "occurrence": 0
-            },
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
             {
               "text": "frighten me",
               "occurrence": 0
@@ -2138,10 +2181,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "Would",
-              "occurrence": 0
-            },
-            {
               "text": "leaf",
               "occurrence": 0
             }
@@ -2153,7 +2192,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "You frighten",
+              "text": "Would You frighten",
               "occurrence": 0
             }
           ]

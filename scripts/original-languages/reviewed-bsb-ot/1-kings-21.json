@@ -244,14 +244,16 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
               "text": "to use",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"Let it be for me\" is rendered by \"use\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -332,14 +334,16 @@
         },
         {
           "sourceTokens": [
-            22
+            22,
+            23
           ],
           "targetPhrases": [
             {
               "text": "a better",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"Better than it\" is one English comparative (rule 20)."
         },
         {
           "sourceTokens": [
@@ -470,18 +474,6 @@
             7
           ],
           "reason": "Direct-object marker."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "The beneficiary is implicit in the request to use the vineyard."
-        },
-        {
-          "tokens": [
-            23
-          ],
-          "reason": "The reference to the earlier vineyard is implicit in better."
         }
       ],
       "unmappedTarget": [
@@ -872,14 +864,16 @@
         {
           "sourceTokens": [
             26,
-            27
+            27,
+            28
           ],
           "targetPhrases": [
             {
               "text": "and refused to eat",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"Eat bread\" is rendered by \"eat\" (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -907,12 +901,6 @@
             24
           ],
           "reason": "Direct-object markers."
-        },
-        {
-          "tokens": [
-            28
-          ],
-          "reason": "The food object is implicit with eat."
         }
       ],
       "unmappedTarget": []
@@ -1000,14 +988,16 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12
           ],
           "targetPhrases": [
             {
               "text": "to eat",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"Eat bread\" is rendered by \"eat\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1048,12 +1038,6 @@
             5
           ],
           "reason": "The addressee is implicit after asked."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "The food object is implicit after eat."
         }
       ],
       "unmappedTarget": [
@@ -1697,7 +1681,8 @@
               "text": "them",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "Written הספרים; read סְפָרִים; BSB renders the noun as \"them\" (rule 36)."
         },
         {
           "sourceTokens": [
@@ -2491,14 +2476,16 @@
         },
         {
           "sourceTokens": [
-            22
+            22,
+            23
           ],
           "targetPhrases": [
             {
               "text": "and stoned him",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"Stone with stones\" is rendered by \"stoned\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -2580,12 +2567,6 @@
             10
           ],
           "reason": "Direct-object marker."
-        },
-        {
-          "tokens": [
-            23
-          ],
-          "reason": "The instrument is implicit in stoned."
         }
       ],
       "unmappedTarget": [
@@ -3499,7 +3480,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Have you not murdered",
+              "text": "Have you",
+              "occurrence": 0
+            },
+            {
+              "text": "murdered",
               "occurrence": 0
             }
           ]
@@ -3756,6 +3741,11 @@
       ],
       "unmappedTarget": [
         {
+          "text": "not",
+          "occurrence": 0,
+          "reason": "BSB supplies the rhetorical negation, as in 21:7."
+        },
+        {
           "text": "that",
           "occurrence": 0,
           "reason": "BSB supplies the first complementizer."
@@ -3980,14 +3970,27 @@
       "groups": [
         {
           "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
+            }
+          ],
+          "note": "The suffix of הִנְנִי gives \"I\" (rule 30)."
+        },
+        {
+          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
-              "text": "I will bring",
+              "text": "will bring",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written מבי; read מֵבִיא, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -4101,14 +4104,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            0
-          ],
-          "reason": "The Hebrew opening deictic is implicit in the recast introduction to the quotation."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "This is what the LORD says",
@@ -4253,7 +4249,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "My anger",
+              "text": "anger",
               "occurrence": 0
             }
           ]
@@ -4311,7 +4307,13 @@
           "reason": "The relative particle is implicit in the verb phrase."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "My",
+          "occurrence": 0,
+          "reason": "Supplied possessive; the noun has no suffix (rule 28)."
+        }
+      ]
     },
     "21:23": {
       "sourceText": "וְגַ֨ם־לְאִיזֶ֔בֶל דִּבֶּ֥ר יְהוָ֖ה לֵאמֹ֑ר הַכְּלָבִ֛ים יֹאכְל֥וּ אֶת־אִיזֶ֖בֶל בְּחֵ֥ל יִזְרְעֶֽאל׃",
@@ -5335,7 +5337,8 @@
               "text": "bring",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אבי; read אָבִיא, which BSB renders."
         },
         {
           "sourceTokens": [

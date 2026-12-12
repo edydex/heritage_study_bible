@@ -1240,14 +1240,16 @@
         },
         {
           "sourceTokens": [
-            10
+            10,
+            11
           ],
           "targetPhrases": [
             {
               "text": "abandon",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "תֶּרֶף יָדֶיךָ (let your hands drop) is \"abandon\"."
         },
         {
           "sourceTokens": [
@@ -1410,12 +1412,6 @@
             8
           ],
           "reason": "Quotation formula is implicit after “sent word.”"
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "The hand idiom is condensed to “abandon.”"
         },
         {
           "tokens": [
@@ -2623,7 +2619,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "took vengeance",
+              "text": "took vengeance upon",
               "occurrence": 0
             }
           ]
@@ -2645,7 +2641,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "upon its enemies",
+              "text": "its enemies",
               "occurrence": 0
             }
           ]
@@ -3117,7 +3113,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "five",
+              "text": "the five",
               "occurrence": 0
             }
           ]
@@ -3129,17 +3125,6 @@
           "targetPhrases": [
             {
               "text": "kings",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "the",
               "occurrence": 0
             }
           ]
@@ -3178,7 +3163,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "הָאֵלֶּה (these) has no English of its own; BSB writes \"the five kings\" (rule 58)."
+        }
+      ],
       "unmappedTarget": []
     },
     "10:17": {
@@ -3471,14 +3463,16 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
               "text": "Pursue",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "רִדְפוּ אַחֲרֵי (pursue after) is \"Pursue\"."
         },
         {
           "sourceTokens": [
@@ -3523,7 +3517,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Do not let",
+              "text": "Do not",
               "occurrence": 0
             }
           ]
@@ -3534,21 +3528,24 @@
           ],
           "targetPhrases": [
             {
-              "text": "them",
-              "occurrence": 1
+              "text": "let them",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "נָתַן (give, allow) is the \"let\"."
         },
         {
           "sourceTokens": [
-            10
+            10,
+            11
           ],
           "targetPhrases": [
             {
               "text": "reach",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "לָבוֹא אֶל (to come to) is \"reach\"."
         },
         {
           "sourceTokens": [
@@ -3617,20 +3614,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "“After” is lexical in “pursue.”"
-        },
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "English “reach” treats the destination as a direct object."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "there",
@@ -3716,14 +3700,16 @@
         },
         {
           "sourceTokens": [
-            7
+            7,
+            8
           ],
           "targetPhrases": [
             {
               "text": "terrible",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "גְדוֹלָה־מְאֹד (very great) is \"terrible\"."
         },
         {
           "sourceTokens": [
@@ -3819,12 +3805,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "“Very” is implicit in the intensive adjective “terrible.”"
-        },
         {
           "tokens": [
             13
@@ -4189,7 +4169,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "five",
+              "text": "the five",
               "occurrence": 0
             }
           ]
@@ -4201,17 +4181,6 @@
           "targetPhrases": [
             {
               "text": "kings",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "the",
               "occurrence": 0
             }
           ]
@@ -4306,6 +4275,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            7
+          ],
+          "reason": "הָאֵלֶּה (these) has no English of its own; BSB writes \"the five kings\" (rule 58)."
+        },
         {
           "tokens": [
             3
@@ -4955,10 +4930,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and killed",
+              "text": "and killed the kings",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the kings for the suffix of וַיְמִיתֵם (and killed them)."
         },
         {
           "sourceTokens": [
@@ -4969,7 +4945,8 @@
               "text": "and he hung their bodies",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders the suffix of וַיִּתְלֵם (and he hung them) as \"their bodies\"."
         },
         {
           "sourceTokens": [
@@ -5019,14 +4996,16 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12
           ],
           "targetPhrases": [
             {
               "text": "there",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "עַל־הָעֵצִים (on the trees) is \"there\"."
         },
         {
           "sourceTokens": [
@@ -5051,21 +5030,8 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "The trees are already identified and referenced by “there.”"
-        }
-      ],
-      "unmappedTarget": [
-        {
-          "text": "the kings",
-          "occurrence": 0,
-          "reason": "BSB names the referent of the striking and killing verbs' suffixes."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "10:27": {
       "sourceText": "וַיְהִ֞י לְעֵ֣ת׀ בּ֣וֹא הַשֶּׁ֗מֶשׁ צִוָּ֤ה יְהוֹשֻׁ֙עַ֙ וַיֹּֽרִידוּם֙ מֵעַ֣ל הָעֵצִ֔ים וַיַּ֨שְׁלִכֻ֔ם אֶל־הַמְּעָרָ֖ה אֲשֶׁ֣ר נֶחְבְּאוּ־שָׁ֑ם וַיָּשִׂ֜מוּ אֲבָנִ֤ים גְּדֹלוֹת֙ עַל־פִּ֣י הַמְּעָרָ֔ה עַד־עֶ֖צֶם הַיּ֥וֹם הַזֶּֽה׃",
@@ -5486,7 +5452,8 @@
               "text": "in the city",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the city for the suffix of בָּהּ (in it)."
         },
         {
           "sourceTokens": [
@@ -5799,7 +5766,8 @@
               "text": "that city",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB renders אוֹתָהּ (it) as \"that city\"."
         },
         {
           "sourceTokens": [
@@ -6819,7 +6787,8 @@
               "text": "in the city",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the city for the suffix of בָּהּ (in it)."
         },
         {
           "sourceTokens": [
@@ -7509,7 +7478,8 @@
               "text": "in the city",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the city for the suffix of בָּהּ (in it)."
         },
         {
           "sourceTokens": [

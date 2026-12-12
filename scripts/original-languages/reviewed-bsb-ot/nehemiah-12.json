@@ -75,8 +75,13 @@
             {
               "text": "with",
               "occurrence": 0
+            },
+            {
+              "text": "with",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states \"with\" again before Jeshua."
         },
         {
           "sourceTokens": [
@@ -117,7 +122,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and with Jeshua",
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "Jeshua",
               "occurrence": 0
             }
           ]
@@ -670,7 +679,8 @@
               "text": "and Unni",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וענו; read וְעֻנִּי, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -771,8 +781,13 @@
             {
               "text": "was the father of",
               "occurrence": 1
+            },
+            {
+              "text": "was the father of",
+              "occurrence": 2
             }
-          ]
+          ],
+          "note": "BSB states the verb again for Eliashib."
         },
         {
           "sourceTokens": [
@@ -818,13 +833,7 @@
           "reason": "The direct-object markers have no separate English words."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "was the father of",
-          "occurrence": 2,
-          "reason": "English supplies the repeated parentage phrase in the third clause."
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:11": {
       "sourceText": "וְיוֹיָדָע֙ הוֹלִ֣יד אֶת־יוֹנָתָ֔ן וְיוֹנָתָ֖ן הוֹלִ֥יד אֶת־יַדּֽוּעַ׃",
@@ -940,7 +949,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "these were",
+              "text": "were",
               "occurrence": 0
             }
           ]
@@ -951,7 +960,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the priestly",
+              "text": "priestly",
               "occurrence": 0
             }
           ]
@@ -972,6 +981,10 @@
             5
           ],
           "targetPhrases": [
+            {
+              "text": "of the",
+              "occurrence": 0
+            },
             {
               "text": "families",
               "occurrence": 0
@@ -1029,6 +1042,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "these",
+          "occurrence": 0,
+          "reason": "English supplies the subject."
+        },
         {
           "text": "the family of",
           "occurrence": 0,
@@ -1101,7 +1119,8 @@
               "text": "of Malluchi",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written למלוכי, which BSB follows; read לִמְלִיכוּ (Melicu)."
         },
         {
           "sourceTokens": [
@@ -1205,7 +1224,8 @@
               "text": "of Iddo",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written לעדיא; read לְעִדּוֹא, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1658,7 +1678,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the reign of",
+              "text": "the reign",
               "occurrence": 0
             }
           ]
@@ -1669,7 +1689,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Darius",
+              "text": "of Darius",
               "occurrence": 0
             }
           ]
@@ -1950,7 +1970,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and thanksgiving",
+              "text": "thanksgiving",
               "occurrence": 0
             }
           ]
@@ -2046,6 +2066,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "The two infinitives stand without ו; the conjunction is supplied."
+        },
         {
           "text": "who stood",
           "occurrence": 0,
@@ -2163,8 +2188,7 @@
         },
         {
           "sourceTokens": [
-            6,
-            8
+            6
           ],
           "targetPhrases": [
             {
@@ -2174,7 +2198,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            8
+          ],
+          "reason": "The cognate noun מִשְׁמָר (watch) adds nothing English leaves unsaid; its sense is in \"guarded\"."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "and",
@@ -2437,7 +2468,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and brought",
+              "text": "brought",
               "occurrence": 0
             }
           ]
@@ -2552,6 +2583,11 @@
       ],
       "unmappedTarget": [
         {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The infinitive לַהֲבִיאָם has no ו; the conjunction is supplied."
+        },
+        {
           "text": "accompanied by",
           "occurrence": 0,
           "reason": "English supplies the relationship between the instruments and the celebration."
@@ -2645,11 +2681,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "were",
-              "occurrence": 0
-            },
-            {
-              "text": "assembled",
+              "text": "were also assembled",
               "occurrence": 0
             }
           ]
@@ -2668,13 +2700,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "also",
-          "occurrence": 0,
-          "reason": "English supplies a connector introducing the additional group."
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:29": {
       "sourceText": "וּמִבֵּית֙ הַגִּלְגָּ֔ל וּמִשְּׂד֥וֹת גֶּ֖בַע וְעַזְמָ֑וֶת כִּ֣י חֲצֵרִ֗ים בָּנ֤וּ לָהֶם֙ הַמְשֹׁ֣רֲרִ֔ים סְבִיב֖וֹת יְרוּשָׁלִָֽם׃",
@@ -3642,8 +3668,13 @@
             {
               "text": "led",
               "occurrence": 0
+            },
+            {
+              "text": "the procession",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"the procession\" names the referent of the suffix of לִפְנֵיהֶם (before them)."
         }
       ],
       "unmappedSource": [],
@@ -3657,11 +3688,6 @@
           "text": "prescribed by",
           "occurrence": 0,
           "reason": "English spells out the relationship of David to the instruments."
-        },
-        {
-          "text": "the procession",
-          "occurrence": 0,
-          "reason": "English supplies the group implicitly led by Ezra."
         }
       ]
     },
@@ -3741,7 +3767,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and passed above",
+              "text": "above",
               "occurrence": 0
             }
           ]
@@ -3792,19 +3818,30 @@
         },
         {
           "sourceTokens": [
-            1,
-            2
+            1
           ],
           "targetPhrases": [
             {
-              "text": "the Fountain Gate",
+              "text": "Gate",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            4
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "the Fountain",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -3815,12 +3852,22 @@
         },
         {
           "sourceTokens": [
-            15,
+            15
+          ],
+          "targetPhrases": [
+            {
+              "text": "Gate",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             16
           ],
           "targetPhrases": [
             {
-              "text": "the Water Gate",
+              "text": "the Water",
               "occurrence": 0
             }
           ]
@@ -3832,15 +3879,15 @@
             3
           ],
           "reason": "English leaves the relative position of the procession implicit."
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "English uses the climbing verb transitively without a separate preposition."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and passed",
+          "occurrence": 0,
+          "reason": "English supplies the verb; מֵעַל is only \"above\"."
+        }
+      ]
     },
     "12:38": {
       "sourceText": "וְהַתּוֹדָ֧ה הַשֵּׁנִ֛ית הַהוֹלֶ֥כֶת לְמ֖וֹאל וַאֲנִ֣י אַחֲרֶ֑יהָ וַחֲצִ֨י הָעָ֜ם מֵעַ֣ל לְהַחוֹמָ֗ה מֵעַל֙ לְמִגְדַּ֣ל הַתַּנּוּרִ֔ים וְעַ֖ד הַחוֹמָ֥ה הָרְחָבָֽה׃",
@@ -3907,7 +3954,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "followed",
+              "text": "followed it",
               "occurrence": 0
             }
           ]
@@ -3918,7 +3965,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "it with half",
+              "text": "with half",
               "occurrence": 0
             }
           ]
@@ -4163,7 +4210,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "as far",
+              "text": "as far as",
               "occurrence": 0
             }
           ]
@@ -4185,7 +4232,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "as the Sheep",
+              "text": "the Sheep",
               "occurrence": 0
             }
           ]
@@ -4435,7 +4482,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "with their trumpets",
+              "text": "with",
+              "occurrence": 0
+            },
+            {
+              "text": "trumpets",
               "occurrence": 0
             }
           ]
@@ -4454,6 +4505,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "בַּחֲצֹצְרוֹת has no pronoun suffix; the possessive is supplied."
+        },
         {
           "text": "and",
           "occurrence": 0,
@@ -5004,10 +5060,6 @@
             {
               "text": "The portions",
               "occurrence": 0
-            },
-            {
-              "text": "by",
-              "occurrence": 0
             }
           ]
         },
@@ -5017,7 +5069,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the Law",
+              "text": "by the Law",
               "occurrence": 0
             }
           ]
@@ -5404,7 +5456,8 @@
               "text": "directors",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ראש (head); read רָאשֵׁי (heads), which BSB renders."
         }
       ],
       "unmappedSource": [],
@@ -5590,8 +5643,17 @@
             {
               "text": "portions",
               "occurrence": 0
+            },
+            {
+              "text": "portions",
+              "occurrence": 1
+            },
+            {
+              "text": "portions",
+              "occurrence": 2
             }
-          ]
+          ],
+          "note": "BSB states the portions again for the Levites and the priests."
         },
         {
           "sourceTokens": [
@@ -5603,6 +5665,14 @@
             {
               "text": "daily",
               "occurrence": 0
+            },
+            {
+              "text": "daily",
+              "occurrence": 1
+            },
+            {
+              "text": "daily",
+              "occurrence": 2
             }
           ]
         },
@@ -5619,18 +5689,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "daily portions",
-          "occurrence": 1,
-          "reason": "English repeats the understood object of the first setting aside."
-        },
-        {
-          "text": "daily portions",
-          "occurrence": 2,
-          "reason": "English repeats the understood object of the second setting aside."
-        }
-      ]
+      "unmappedTarget": []
     }
   }
 }

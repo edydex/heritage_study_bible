@@ -122,7 +122,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "day of",
+              "text": "of",
               "occurrence": 0
             },
             {
@@ -133,7 +133,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "day",
+          "occurrence": 0,
+          "reason": "The Hebrew date has no יוֹם; BSB supplies \"day\" (rule 34)."
+        }
+      ]
     },
     "29:2": {
       "sourceText": "בֶּן־אָדָ֕ם שִׂ֣ים פָּנֶ֔יךָ עַל־פַּרְעֹ֖ה מֶ֣לֶךְ מִצְרָ֑יִם וְהִנָּבֵ֣א עָלָ֔יו וְעַל־מִצְרַ֖יִם כֻּלָּֽהּ׃",
@@ -428,7 +434,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Speak to him",
+              "text": "Speak",
               "occurrence": 0
             }
           ]
@@ -439,7 +445,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and tell him",
+              "text": "and tell",
               "occurrence": 0
             }
           ]
@@ -566,6 +572,16 @@
           "text": "it",
           "occurrence": 0,
           "reason": "BSB identifies the implied object of the making as the Nile. The written suffix is first person."
+        },
+        {
+          "text": "to him",
+          "occurrence": 0,
+          "reason": "BSB supplies the addressee; דַּבֵּר has no object (rule 27)."
+        },
+        {
+          "text": "him",
+          "occurrence": 1,
+          "reason": "BSB supplies the object; וְאָמַרְתָּ has no suffix (rule 27)."
         }
       ]
     },
@@ -593,7 +609,8 @@
               "text": "hooks",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written חחיים; read חַחִים; both mean hooks, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -833,7 +850,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the open",
+              "text": "open",
               "occurrence": 0
             }
           ]
@@ -843,6 +860,10 @@
             9
           ],
           "targetPhrases": [
+            {
+              "text": "the",
+              "occurrence": 2
+            },
             {
               "text": "field",
               "occurrence": 0
@@ -980,10 +1001,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "and",
-              "occurrence": 1
-            },
-            {
               "text": "or",
               "occurrence": 0
             }
@@ -1007,6 +1024,11 @@
           "text": "for burial",
           "occurrence": 0,
           "reason": "BSB makes explicit the purpose of gathering the body. The written word names the act of collecting."
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "BSB joins the clauses with \"and\"; לֹא תֵאָסֵף has no ו (rule 14)."
         }
       ]
     },
@@ -1149,20 +1171,16 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "were",
-              "occurrence": 0
-            }
-          ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            8
+          ],
+          "reason": "Variant place ezek-29-6: the Masoretic הֱיוֹתָם (their being) stays unlinked because BSB prints the other reading."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "am",
@@ -1170,14 +1188,14 @@
           "reason": "BSB supplies a copula for the recognition formula."
         },
         {
-          "text": "you",
-          "occurrence": 0,
-          "reason": "BSB follows the second-person construction in Swete. The written verbal form has a third-person plural suffix."
-        },
-        {
           "text": "only",
           "occurrence": 0,
           "reason": "BSB supplies a restrictor characterizing Egypt as merely a reed staff. The written Hebrew has no separate equivalent."
+        },
+        {
+          "text": "you were",
+          "occurrence": 0,
+          "reason": "Variant place ezek-29-6: BSB follows the Septuagint here (you were)."
         }
       ]
     },
@@ -1312,18 +1330,8 @@
               "text": "hands",
               "occurrence": 0
             }
-          ]
-        },
-        {
-          "sourceTokens": [
-            11
           ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 0
-            }
-          ]
+          "note": "Written בכפך (with your hand); read בַכַּף (with the hand), which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1354,6 +1362,12 @@
             13
           ],
           "reason": "The Hebrew gives the quantity all before their backs. The BSB supplies only the plural body part."
+        },
+        {
+          "tokens": [
+            11
+          ],
+          "reason": "Variant place ezek-29-7: the Masoretic וְהַעֲמַדְתָּ (and you made stand) stays unlinked because BSB prints the other reading."
         }
       ],
       "unmappedTarget": [
@@ -1368,9 +1382,14 @@
           "reason": "The qere has a neutral “with the hand,” and the written word has a second-person suffix. BSB's third-person ownership agrees with Swete."
         },
         {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "Variant place ezek-29-7: BSB follows the Syriac, with the Septuagint and the Vulgate, here (and you broke)."
+        },
+        {
           "text": "were wrenched",
           "occurrence": 0,
-          "reason": "BSB's alternate clause follows the sense of the versional evidence named in its footnote. The written verb means to cause to stand, with the alternative sense mentioned in the footnote."
+          "reason": "Variant place ezek-29-7: BSB follows the Syriac, with the Septuagint and the Vulgate, here (and you broke)."
         }
       ]
     },
@@ -1439,7 +1458,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will bring",
+              "text": "will bring",
               "occurrence": 0
             }
           ]
@@ -1509,16 +1528,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             5
           ],
-          "reason": "BSB begins with the verb of bringing the sword. Hebrew starts the clause with a separate attention marker."
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
+            }
+          ],
+          "note": "The suffix of הִנְנִי carries \"I\" (rule 30)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "29:9": {
@@ -1674,24 +1698,20 @@
           ],
           "targetPhrases": [
             {
-              "text": "made it",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "said",
+              "text": "made",
               "occurrence": 0
             }
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            10
+          ],
+          "reason": "Variant place ezek-29-9: the Masoretic אָמַר (he said) stays unlinked because BSB prints the other reading."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "am",
@@ -1699,14 +1719,19 @@
           "reason": "BSB supplies the copula in the recognition formula."
         },
         {
-          "text": "you",
-          "occurrence": 0,
-          "reason": "BSB follows the second-person subject reflected in Swete. The written verb has third-person singular inflection."
-        },
-        {
           "text": "is",
           "occurrence": 0,
           "reason": "BSB supplies a copula for the claim to the Nile."
+        },
+        {
+          "text": "you said",
+          "occurrence": 0,
+          "reason": "Variant place ezek-29-9: BSB follows the Septuagint here (your saying)."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "BSB supplies the object; עָשִׂיתִי has no suffix (rule 27)."
         }
       ]
     },
@@ -1885,10 +1910,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Syene",
+              "text": "to Syene",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "סְוֵנֵה carries the directional ending \"to\" (rule 60)."
         }
       ],
       "unmappedSource": [
@@ -1904,11 +1930,6 @@
           "text": "am",
           "occurrence": 0,
           "reason": "BSB supplies a copula in the declaration that the LORD opposes Pharaoh."
-        },
-        {
-          "text": "to",
-          "occurrence": 0,
-          "reason": "BSB makes the end of the first stretch explicit before Syene. The Hebrew places that name immediately after the starting point."
         }
       ]
     },
@@ -1984,25 +2005,19 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "or",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             10
           ],
           "targetPhrases": [
             {
               "text": "and",
               "occurrence": 0
+            },
+            {
+              "text": "uninhabited",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"uninhabited\" fuses the negative (rule 62)."
         },
         {
           "sourceTokens": [
@@ -2028,11 +2043,23 @@
         },
         {
           "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "or",
+              "occurrence": 0
+            }
+          ],
+          "note": "The repeated noun is not restated; its ו is \"or\"."
+        },
+        {
+          "sourceTokens": [
             11
           ],
           "targetPhrases": [
             {
-              "text": "it will be uninhabited",
+              "text": "it will be",
               "occurrence": 0
             }
           ]
@@ -2041,9 +2068,9 @@
       "unmappedSource": [
         {
           "tokens": [
-            5
+            7
           ],
-          "reason": "BSB shares the first foot noun between man and beast. Hebrew repeats it for the beast."
+          "reason": "The second negation repeats the first; BSB states \"No … will pass through\" once (rule 42)."
         },
         {
           "tokens": [
@@ -2875,10 +2902,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "of",
-              "occurrence": 2
-            },
-            {
               "text": "iniquity",
               "occurrence": 0
             }
@@ -2993,8 +3016,12 @@
           ],
           "targetPhrases": [
             {
-              "text": "will remind them",
+              "text": "will remind",
               "occurrence": 0
+            },
+            {
+              "text": "of",
+              "occurrence": 2
             }
           ]
         },
@@ -3036,6 +3063,11 @@
           "text": "am",
           "occurrence": 0,
           "reason": "BSB supplies a copula in the recognition formula."
+        },
+        {
+          "text": "them",
+          "occurrence": 0,
+          "reason": "BSB supplies the object; מַזְכִּיר has no suffix (rule 27)."
         }
       ]
     },
@@ -3138,7 +3170,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "on the first day",
+              "text": "on the first",
               "occurrence": 0
             }
           ]
@@ -3167,7 +3199,13 @@
           "reason": "English opens with the date. Hebrew additionally uses a discourse verb to frame the timing."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "day",
+          "occurrence": 0,
+          "reason": "The Hebrew date has no יוֹם; BSB supplies \"day\" (rule 34)."
+        }
+      ]
     },
     "29:18": {
       "sourceText": "בֶּן־אָדָ֗ם נְבוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּ֠בֶל הֶעֱבִ֨יד אֶת־חֵיל֜וֹ עֲבֹדָ֤ה גְדֹלָה֙ אֶל־צֹ֔ר כָּל־רֹ֣אשׁ מֻקְרָ֔ח וְכָל־כָּתֵ֖ף מְרוּטָ֑ה וְ֠שָׂכָר לֹא־הָ֨יָה ל֤וֹ וּלְחֵילוֹ֙ מִצֹּ֔ר עַל־הָעֲבֹדָ֖ה אֲשֶׁר־עָבַ֥ד עָלֶֽיהָ׃",
@@ -3550,7 +3588,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will give",
+              "text": "will give",
               "occurrence": 0
             }
           ]
@@ -3708,15 +3746,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
+            }
+          ],
+          "note": "The suffix of הִנְנִי carries \"I\" (rule 30)."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "The Hebrew uses an attention particle before giving Egypt to Nebuchadnezzar. English states the gift directly."
-        },
         {
           "tokens": [
             10

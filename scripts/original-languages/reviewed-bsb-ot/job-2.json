@@ -135,21 +135,6 @@
         },
         {
           "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "On",
-              "occurrence": 0
-            },
-            {
-              "text": "day",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -173,16 +158,26 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
-            0
+          "sourceTokens": [
+            0,
+            1
           ],
-          "reason": "the narrative frame is implicit in the introductory day"
+          "targetPhrases": [
+            {
+              "text": "On",
+              "occurrence": 0
+            },
+            {
+              "text": "day",
+              "occurrence": 0
+            }
+          ],
+          "note": "וַיְהִי הַיּוֹם \"and it was the day\", as 1:6."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "another",
@@ -442,17 +437,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "no one",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -639,15 +623,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "there is no one",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "there is",
-          "occurrence": 0,
-          "reason": "supplied existential construction before the comparison"
-        },
         {
           "text": "who is",
           "occurrence": 0,
@@ -836,17 +826,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "and strike",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -902,22 +881,6 @@
         },
         {
           "sourceTokens": [
-            9,
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 2
-            },
-            {
-              "text": "surely",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             13
           ],
           "targetPhrases": [
@@ -931,6 +894,32 @@
             }
           ],
           "note": "the literal bless is used euphemistically"
+        },
+        {
+          "sourceTokens": [
+            4,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "and strike",
+              "occurrence": 0
+            }
+          ],
+          "note": "וְגַע אֶל \"and touch upon\" (rule 57)."
+        },
+        {
+          "sourceTokens": [
+            9,
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "surely",
+              "occurrence": 0
+            }
+          ],
+          "note": "The oath formula אִם־לֹא \"if not\"."
         }
       ],
       "unmappedSource": [
@@ -939,15 +928,15 @@
             2
           ],
           "reason": "urging particle is implicit in the imperative"
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "Hebrew preposition is implicit in the English transitive verb"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "The Hebrew has no ו before this clause (rule 15)."
+        }
+      ]
     },
     "2:6": {
       "sourceText": "וַיֹּ֧אמֶר יְהוָ֛ה אֶל־הַשָּׂטָ֖ן הִנּ֣וֹ בְיָדֶ֑ךָ אַ֖ךְ אֶת־נַפְשׁ֥וֹ שְׁמֹֽר׃",
@@ -1197,18 +1186,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "from",
-              "occurrence": 0
-            }
-          ],
-          "note": "comitative source construction H854"
-        },
-        {
-          "sourceTokens": [
             3
           ],
           "targetPhrases": [
@@ -1220,6 +1197,18 @@
         },
         {
           "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "from",
+              "occurrence": 0
+            }
+          ],
+          "note": "מֵאֵת \"from with\"."
+        },
+        {
+          "sourceTokens": [
             12
           ],
           "targetPhrases": [
@@ -1228,7 +1217,7 @@
               "occurrence": 0
             }
           ],
-          "note": "follows the read form with the same boundary"
+          "note": "Written עד; read וְעַד; BSB's \"to\" renders the preposition of both."
         }
       ],
       "unmappedSource": [
@@ -1924,17 +1913,6 @@
         },
         {
           "sourceTokens": [
-            22
-          ],
-          "targetPhrases": [
-            {
-              "text": "and sympathize",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             24
           ],
           "targetPhrases": [
@@ -1991,6 +1969,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            22
+          ],
+          "targetPhrases": [
+            {
+              "text": "sympathize",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -2006,6 +1995,11 @@
           "text": "Job",
           "occurrence": 0,
           "reason": "BSB names the recipient of the sympathy"
+        },
+        {
+          "text": "and",
+          "occurrence": 2,
+          "reason": "The Hebrew has no ו before לָנוּד (rule 15)."
         }
       ]
     },

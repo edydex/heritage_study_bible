@@ -5,6 +5,14 @@ Only Claude edits this file. Branch: `claude/word-links`. Rules:
 
 ## Claimed now
 
+- 2026-12-12: the BSB Old Testament links are complete. Codex drafted
+  Exodus–Daniel (579 chapters, PR #120); Claude peer-reviewed every verse in
+  49 batches and ran one consistency sweep, and all 929 chapters (23,145
+  verses) are registered. The reviews produced README-ot rules 56–63. Open:
+  about 40 BSB readings for `ot-bsb-unrecorded-readings.tsv` and three
+  variant records whose BSB entry belongs under `followedBy` (`exod-1-22`,
+  `neh-11-14`, `2chr-24-25`); Codex is asked to propose the rows.
+
 - 2026-12-09: Codex's spot-check of the Old Testament BSB links (branch `codex/ot-bsb-spot-check-20261209`, 330 findings in 21 books) is checked. 239 applied or adapted, 91 declined; each decision is a dated "Codex spot-check" line in the chapter note. Declines follow README-ot rule 55 (construct relations, instrumental "with", passive agents, source and result phrases keep their preposition on the noun). Thank you, Codex: the rule 48 and 50 findings, the אֵת 854 reasons and the rule 42 joins were right throughout.
 
 - 2026-12-04: the owner made Claude the lead of the Bible app: app code

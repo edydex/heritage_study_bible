@@ -25,17 +25,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "day",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             8
           ],
           "targetPhrases": [
@@ -212,12 +201,24 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "BSB states the month once in the date (with וּבַחֹדֶשׁ)."
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "and",
           "occurrence": 0,
           "reason": "BSB supplies a connector between the two instructions."
+        },
+        {
+          "text": "day",
+          "occurrence": 0,
+          "reason": "BSB supplies \"day\" in the date; the Hebrew has no יוֹם."
         }
       ]
     },
@@ -891,7 +892,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "On the tenth day",
+              "text": "On the tenth",
               "occurrence": 0
             }
           ]
@@ -1005,7 +1006,13 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "day",
+          "occurrence": 0,
+          "reason": "BSB supplies \"day\" in the date; the Hebrew has no יוֹם."
+        }
+      ]
     },
     "29:8": {
       "sourceText": "וְהִקְרַבְתֶּ֨ם עֹלָ֤ה לַֽיהוָה֙ רֵ֣יחַ נִיחֹ֔חַ פַּ֧ר בֶּן־בָּקָ֛ר אֶחָ֖ד אַ֣יִל אֶחָ֑ד כְּבָשִׂ֤ים בְּנֵֽי־שָׁנָה֙ שִׁבְעָ֔ה תְּמִימִ֖ם יִהְי֥וּ לָכֶֽם׃",
@@ -4950,25 +4957,20 @@
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
               "text": "all this",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
+            },
             {
               "text": "just as",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "כְּכֹל אֲשֶׁר \"according to all that\" is rendered as one unit."
         },
         {
           "sourceTokens": [

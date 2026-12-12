@@ -64,6 +64,10 @@
             {
               "text": "I would weep",
               "occurrence": 0
+            },
+            {
+              "text": "over",
+              "occurrence": 0
             }
           ]
         },
@@ -95,7 +99,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "over the slain",
+              "text": "the slain",
               "occurrence": 0
             }
           ]
@@ -314,6 +318,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "they",
+              "occurrence": 0
+            },
+            {
               "text": "all",
               "occurrence": 0
             }
@@ -330,9 +338,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "they are",
+          "text": "are",
           "occurrence": 0,
-          "reason": "supplied subject and copula"
+          "reason": "supplied copula"
         }
       ]
     },
@@ -368,7 +376,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "like bows",
+              "text": "bows",
               "occurrence": 0
             }
           ]
@@ -535,6 +543,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "like",
+          "occurrence": 0,
+          "reason": "supplied comparison; there is no כ."
+        },
         {
           "text": "prevail over truth",
           "occurrence": 0,
@@ -1290,7 +1303,8 @@
               "text": "deadly",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שוחט, slaughtering; read שָׁחוּט; BSB renders deadly."
         },
         {
           "sourceTokens": [
@@ -1757,10 +1771,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "Both",
+              "occurrence": 0
+            },
+            {
               "text": "the birds",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Both renders the מִן of the from … to range."
         }
       ],
       "unmappedSource": [],
@@ -1769,11 +1788,6 @@
           "text": "so",
           "occurrence": 0,
           "reason": "English recasts the result of the scorching"
-        },
-        {
-          "text": "Both",
-          "occurrence": 0,
-          "reason": "BSB marks the two ends of the Hebrew range"
         }
       ]
     },
@@ -2431,7 +2445,8 @@
         },
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -2439,21 +2454,15 @@
               "occurrence": 0
             },
             {
-              "text": "they have",
+              "text": "they have followed",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
+            },
             {
-              "text": "followed",
+              "text": "gone",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB states the verb again in and gone after (rule 32)."
         },
         {
           "sourceTokens": [
@@ -2461,7 +2470,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and gone after",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "after",
               "occurrence": 0
             }
           ]
@@ -3160,8 +3173,13 @@
             {
               "text": "How",
               "occurrence": 0
+            },
+            {
+              "text": "How",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB repeats How in the parallel exclamation (rule 32)."
         },
         {
           "sourceTokens": [
@@ -3191,7 +3209,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "How great",
+              "text": "great",
               "occurrence": 0
             }
           ]
@@ -3322,6 +3340,10 @@
             {
               "text": "Open",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 0
             }
           ]
         },
@@ -3342,8 +3364,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the word",
-              "occurrence": 0
+              "text": "the word",
+              "occurrence": 1
             }
           ]
         },
@@ -3430,20 +3452,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "women",
+              "text": "O women",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "9:21": {
       "sourceText": "כִּֽי־עָ֤לָה מָ֙וֶת֙ בְּחַלּוֹנֵ֔ינוּ בָּ֖א בְּאַרְמְנוֹתֵ֑ינוּ לְהַכְרִ֤ית עוֹלָל֙ מִח֔וּץ בַּחוּרִ֖ים מֵרְחֹבֽוֹת׃",
@@ -3584,7 +3600,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Declare that",
+              "text": "Declare",
               "occurrence": 0
             }
           ]
@@ -3749,14 +3765,25 @@
           ],
           "targetPhrases": [
             {
-              "text": "one to gather it",
+              "text": "one to gather",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "that",
+          "occurrence": 0,
+          "reason": "English introduces the reported message."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "supplied object (rule 27)."
+        }
+      ]
     },
     "9:23": {
       "sourceText": "כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה אַל־יִתְהַלֵּ֤ל חָכָם֙ בְּחָכְמָת֔וֹ וְאַל־יִתְהַלֵּ֥ל הַגִּבּ֖וֹר בִּגְבֽוּרָת֑וֹ אַל־יִתְהַלֵּ֥ל עָשִׁ֖יר בְּעָשְׁרֽוֹ׃",
@@ -4221,7 +4248,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "all who are",
+              "text": "all",
               "occurrence": 0
             }
           ]
@@ -4232,14 +4259,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "circumcised",
+              "text": "who are circumcised",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
@@ -4260,14 +4288,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "preposition implicit in the direct object of punish"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "9:26": {
@@ -4369,7 +4390,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "of their temples",
+              "text": "of",
+              "occurrence": 1
+            },
+            {
+              "text": "temples",
               "occurrence": 0
             }
           ]
@@ -4509,6 +4534,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "פֵאָה has no suffix (rule 28)."
+        },
         {
           "text": "these",
           "occurrence": 0,

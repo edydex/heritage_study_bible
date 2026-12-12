@@ -40,7 +40,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and well along",
+              "text": "well along",
               "occurrence": 0
             }
           ]
@@ -127,6 +127,11 @@
           "text": "was",
           "occurrence": 0,
           "reason": "English supplies a copula before the adjective."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "Supplied connective; בָּא has no conjunction."
         },
         {
           "text": "though",
@@ -862,7 +867,8 @@
               "text": "Adonijah",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names Adonijah for the pronoun הוּא."
         },
         {
           "sourceTokens": [
@@ -1983,12 +1989,11 @@
         },
         {
           "sourceTokens": [
-            2,
-            4
+            2
           ],
           "targetPhrases": [
             {
-              "text": "and let me advise you",
+              "text": "let me advise you",
               "occurrence": 0
             }
           ]
@@ -2012,12 +2017,23 @@
       "unmappedSource": [
         {
           "tokens": [
+            4
+          ],
+          "reason": "The cognate noun עֵצָה \"advice\" is rendered within \"advise\"."
+        },
+        {
+          "tokens": [
             6
           ],
           "reason": "The direct-object marker has no separate English word."
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "Supplied connective; אִיעָצֵךְ has no conjunction."
+        },
         {
           "text": "own",
           "occurrence": 0,
@@ -4482,7 +4498,8 @@
               "text": "your servant",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written עבדיך \"your servants\"; read עַבְדְּךָ \"your servant\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -5995,6 +6012,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "For",
+              "occurrence": 0
+            },
+            {
               "text": "him",
               "occurrence": 1
             }
@@ -6020,13 +6041,7 @@
           "reason": "English uses a single verb of appointment before ruler."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "For",
-          "occurrence": 0,
-          "reason": "English supplies the explanatory relation between sentences."
-        }
-      ]
+      "unmappedTarget": []
     },
     "1:36": {
       "sourceText": "וַיַּ֨עַן בְּנָיָ֧הוּ בֶן־יְהֽוֹיָדָ֛ע אֶת־הַמֶּ֖לֶךְ וַיֹּ֣אמֶר׀ אָמֵ֑ן כֵּ֚ן יֹאמַ֣ר יְהוָ֔ה אֱלֹהֵ֖י אֲדֹנִ֥י הַמֶּֽלֶךְ׃",
@@ -6271,7 +6286,8 @@
               "text": "may He be",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written יהי, read as the jussive \"may he be\"; the qere is יִהְיֶה \"he will be\"; BSB follows the written form."
         },
         {
           "sourceTokens": [
@@ -7858,7 +7874,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "That is",
+              "text": "That",
               "occurrence": 0
             }
           ]
@@ -7920,7 +7936,13 @@
           "reason": "English expresses the relative clause without an explicit relative marker."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "English supplies the copula after the pronoun."
+        }
+      ]
     },
     "1:46": {
       "sourceText": "וְגַם֙ יָשַׁ֣ב שְׁלֹמֹ֔ה עַ֖ל כִּסֵּ֥א הַמְּלוּכָֽה׃",
@@ -8090,7 +8112,8 @@
               "text": "your God",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אלהיך \"your God\", which BSB follows; read אֱלֹהִים \"God\"."
         },
         {
           "sourceTokens": [
@@ -8493,7 +8516,9 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7,
+            8
           ],
           "targetPhrases": [
             {
@@ -8535,13 +8560,6 @@
             4
           ],
           "reason": "English condenses the guests' identification to a phrase of possession."
-        },
-        {
-          "tokens": [
-            7,
-            8
-          ],
-          "reason": "English conveys separate paths through scattered."
         }
       ],
       "unmappedTarget": []
@@ -9254,20 +9272,25 @@
           ],
           "targetPhrases": [
             {
-              "text": "who said",
+              "text": "said",
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             12
           ],
-          "reason": "English refers to the previously named Solomon as the speaker."
+          "targetPhrases": [
+            {
+              "text": "who",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders the repeated name Solomon as the relative \"who\"."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "Adonijah",

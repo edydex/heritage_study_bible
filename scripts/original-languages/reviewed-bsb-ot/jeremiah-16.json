@@ -144,7 +144,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "must not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -156,7 +156,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "You",
+              "text": "You must",
               "occurrence": 0
             },
             {
@@ -1382,7 +1382,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "You must not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1392,6 +1392,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "You must",
+              "occurrence": 0
+            },
             {
               "text": "enter",
               "occurrence": 0
@@ -1404,7 +1408,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and sit down",
+              "text": "sit down",
               "occurrence": 0
             }
           ]
@@ -1456,6 +1460,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The infinitive לָשֶׁבֶת has no ו behind \"and\"."
+        },
         {
           "text": "where there is",
           "occurrence": 0,
@@ -2158,28 +2167,6 @@
         },
         {
           "sourceTokens": [
-            20
-          ],
-          "targetPhrases": [
-            {
-              "text": "and did not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            21
-          ],
-          "targetPhrases": [
-            {
-              "text": "keep",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             0
           ],
           "targetPhrases": [
@@ -2245,16 +2232,46 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
+            20
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            21
+          ],
+          "targetPhrases": [
+            {
+              "text": "did",
+              "occurrence": 0
+            },
+            {
+              "text": "keep",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             18
           ],
-          "reason": "direct-object marker before the instruction"
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 3
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "It is",
@@ -3106,12 +3123,22 @@
         },
         {
           "sourceTokens": [
-            13,
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "which",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             15
           ],
           "targetPhrases": [
             {
-              "text": "to which",
+              "text": "to",
               "occurrence": 0
             }
           ]
@@ -3142,17 +3169,6 @@
       "sourceText": "הִנְנִ֨י שֹׁלֵ֜חַ לדוגים רַבִּ֛ים נְאֻם־יְהוָ֖ה וְדִיג֑וּם וְאַֽחֲרֵי־כֵ֗ן אֶשְׁלַח֙ לְרַבִּ֣ים צַיָּדִ֔ים וְצָד֞וּם מֵעַ֤ל כָּל־הַר֙ וּמֵעַ֣ל כָּל־גִּבְעָ֔ה וּמִנְּקִיקֵ֖י הַסְּלָעִֽים׃",
       "targetText": "But for now I will send for many fishermen, declares the LORD, and they will catch them. After that I will send for many hunters, and they will hunt them down on every mountain and hill, even from the clefts of the rocks.",
       "groups": [
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "fishermen",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             3
@@ -3313,11 +3329,27 @@
         },
         {
           "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "for",
+              "occurrence": 1
+            },
+            {
+              "text": "fishermen",
+              "occurrence": 0
+            }
+          ],
+          "note": "Written לדוגים; read לְדַיָּגִים, which BSB renders."
+        },
+        {
+          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
-              "text": "will send for",
+              "text": "will send",
               "occurrence": 0
             }
           ]
@@ -3889,17 +3921,6 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "LORD",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             16
           ],
           "targetPhrases": [
@@ -3934,6 +3955,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "O LORD",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -3945,11 +3977,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative before the LORD"
-        },
         {
           "text": "idols",
           "occurrence": 0,

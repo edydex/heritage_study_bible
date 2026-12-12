@@ -18,7 +18,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -28,6 +28,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "I will",
+              "occurrence": 0
+            },
             {
               "text": "keep silent",
               "occurrence": 0
@@ -40,7 +44,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will not",
+              "text": "not",
               "occurrence": 1
             }
           ]
@@ -50,6 +54,10 @@
             7
           ],
           "targetPhrases": [
+            {
+              "text": "I will",
+              "occurrence": 1
+            },
             {
               "text": "keep still",
               "occurrence": 0
@@ -453,7 +461,8 @@
               "text": "diadem",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וצנוף; read וּצְנִיף, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -509,12 +518,22 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "your land",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "nor your land",
+              "text": "nor",
               "occurrence": 0
             }
           ]
@@ -786,7 +805,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "his bride",
+              "text": "bride",
               "occurrence": 0
             }
           ]
@@ -881,6 +900,11 @@
           "reason": "English introduces the first comparison"
         },
         {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "English supplies the possessive; כַּלָּה has no suffix (rule 28)"
+        },
+        {
           "text": "so",
           "occurrence": 0,
           "reason": "English introduces the result of the first comparison"
@@ -958,7 +982,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they will never",
+              "text": "never",
               "occurrence": 0
             }
           ]
@@ -968,6 +992,10 @@
             11
           ],
           "targetPhrases": [
+            {
+              "text": "they will",
+              "occurrence": 0
+            },
             {
               "text": "be silent",
               "occurrence": 0
@@ -980,7 +1008,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "shall take no",
+              "text": "no",
               "occurrence": 0
             }
           ]
@@ -1062,7 +1090,13 @@
           "reason": "object marker without separate English wording"
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "shall take",
+          "occurrence": 0,
+          "reason": "English supplies the verb; the Hebrew is the verbless אַל־דֳּמִי “no rest” (rule 34)"
+        }
+      ]
     },
     "62:7": {
       "sourceText": "וְאַֽל־תִּתְּנ֥וּ דֳמִ֖י ל֑וֹ עַד־יְכוֹנֵ֞ן וְעַד־יָשִׂ֧ים אֶת־יְרֽוּשָׁלִַ֛ם תְּהִלָּ֖ה בָּאָֽרֶץ׃",
@@ -1622,7 +1656,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Build it up",
+              "text": "Build",
+              "occurrence": 0
+            },
+            {
+              "text": "up",
               "occurrence": 0
             }
           ]
@@ -1717,7 +1755,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "English supplies the object; סֹלּוּ has no suffix (rule 27)"
+        }
+      ]
     },
     "62:11": {
       "sourceText": "הִנֵּ֣ה יְהוָ֗ה הִשְׁמִ֙יעַ֙ אֶל־קְצֵ֣ה הָאָ֔רֶץ אִמְרוּ֙ לְבַת־צִיּ֔וֹן הִנֵּ֥ה יִשְׁעֵ֖ךְ בָּ֑א הִנֵּ֤ה שְׂכָרוֹ֙ אִתּ֔וֹ וּפְעֻלָּת֖וֹ לְפָנָֽיו׃",
@@ -2041,12 +2085,26 @@
         },
         {
           "sourceTokens": [
-            0,
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "And",
+              "occurrence": 0
+            },
+            {
+              "text": "will be called",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             1
           ],
           "targetPhrases": [
             {
-              "text": "And they will be called",
+              "text": "they",
               "occurrence": 0
             }
           ]

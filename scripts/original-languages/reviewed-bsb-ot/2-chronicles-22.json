@@ -2266,7 +2266,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Athaliah",
+              "text": "When Athaliah",
               "occurrence": 0
             }
           ]
@@ -2276,10 +2276,6 @@
             3
           ],
           "targetPhrases": [
-            {
-              "text": "When",
-              "occurrence": 0
-            },
             {
               "text": "saw",
               "occurrence": 0
@@ -2450,7 +2446,22 @@
           ],
           "targetPhrases": [
             {
-              "text": "and the wife",
+              "text": "the wife",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            35
+          ],
+          "targetPhrases": [
+            {
+              "text": "so that",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2664,17 +2675,6 @@
         },
         {
           "sourceTokens": [
-            35
-          ],
-          "targetPhrases": [
-            {
-              "text": "not",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             36
           ],
           "targetPhrases": [
@@ -2705,6 +2705,11 @@
       ],
       "unmappedTarget": [
         {
+          "text": "and",
+          "occurrence": 3,
+          "reason": "Supplied connective; אֵשֶׁת has no ו."
+        },
+        {
           "text": "Jehoram",
           "occurrence": 0,
           "reason": "BSB names the first king from the later description in the same verse"
@@ -2713,11 +2718,6 @@
           "text": "Joash",
           "occurrence": 1,
           "reason": "BSB names the referent of the hiding verb's object suffix"
-        },
-        {
-          "text": "so that",
-          "occurrence": 0,
-          "reason": "BSB makes the consequence of hiding explicit"
         }
       ]
     },
@@ -2823,41 +2823,31 @@
           ],
           "targetPhrases": [
             {
-              "text": "Athaliah",
+              "text": "while Athaliah",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
               "text": "ruled",
               "occurrence": 0
             }
-          ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            9
           ],
-          "reason": "preposition implicit in BSB's transitive verb"
+          "note": "עַל \"over\" is absorbed into \"ruled\" (rule 57)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "for",
           "occurrence": 0,
           "reason": "BSB introduces the duration with a preposition"
-        },
-        {
-          "text": "while",
-          "occurrence": 0,
-          "reason": "BSB makes the time relation explicit"
         },
         {
           "text": "Joash",

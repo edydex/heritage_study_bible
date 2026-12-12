@@ -3554,12 +3554,23 @@
         },
         {
           "sourceTokens": [
-            10,
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "to",
+              "occurrence": 0
+            }
+          ],
+          "note": "The directional ending of אַרְצָה gives “to”; BSB leaves “land” unsaid (rules 16, 59)."
+        },
+        {
+          "sourceTokens": [
             11
           ],
           "targetPhrases": [
             {
-              "text": "to Egypt",
+              "text": "Egypt",
               "occurrence": 0
             }
           ]
@@ -3906,14 +3917,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
               "text": "Then tell",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent אֶל is folded into “tell Pharaoh” (rules 20, 57)."
         },
         {
           "sourceTokens": [
@@ -3997,14 +4010,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "BSB uses Pharaoh as the direct object of “tell” without a separate preposition."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "that",
@@ -4646,7 +4652,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and meet",
+              "text": "meet",
               "occurrence": 0
             }
           ]
@@ -4746,6 +4752,11 @@
           "text": "Moses",
           "occurrence": 1,
           "reason": "BSB gives the proper name for the object suffix of “met him.”"
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "English joins the purpose infinitive לִקְרַאת to “Go” with “and”; there is no ו."
         }
       ]
     },

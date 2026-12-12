@@ -974,7 +974,20 @@
         },
         {
           "sourceTokens": [
-            4
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "that",
+              "occurrence": 0
+            }
+          ],
+          "note": "The first כֹּה, which introduces the message, is rendered \"that\"."
+        },
+        {
+          "sourceTokens": [
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -1000,7 +1013,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that this is what",
+              "text": "this is what",
               "occurrence": 0
             }
           ]
@@ -1155,18 +1168,6 @@
             1
           ],
           "reason": "the people receiving the reply are implicit in the English"
-        },
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "the first “thus” is implicit in the imperative to deliver the message"
-        },
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "the Hebrew direction before “your master” is implicit in “Tell”"
         },
         {
           "tokens": [
@@ -2727,7 +2728,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -2753,15 +2754,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            }
+          ],
+          "note": "The pronoun הוּא serves as the copula."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "the independent third-person emphatic pronoun is implicit after “You”"
-        },
         {
           "tokens": [
             15
@@ -2769,18 +2776,7 @@
           "reason": "the direct-object marker before the heavens is unspoken"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English marks the LORD as the addressee of the prayer"
-        },
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "English adds a copula in the identification of God"
-        }
-      ]
+      "unmappedTarget": []
     },
     "37:17": {
       "sourceText": "הַטֵּ֨ה יְהוָ֤ה׀ אָזְנְךָ֙ וּֽשְׁמָ֔ע פְּקַ֧ח יְהוָ֛ה עֵינֶ֖ךָ וּרְאֵ֑ה וּשְׁמַ֗ע אֵ֚ת כָּל־דִּבְרֵ֣י סַנְחֵרִ֔יב אֲשֶׁ֣ר שָׁלַ֔ח לְחָרֵ֖ף אֱלֹהִ֥ים חָֽי׃",
@@ -2957,7 +2953,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -2968,7 +2964,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 1
             }
           ]
@@ -2982,18 +2978,7 @@
           "reason": "the direct-object marker before the words is unspoken"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English supplies the vocative marker in the plea for hearing"
-        },
-        {
-          "text": "O",
-          "occurrence": 1,
-          "reason": "English supplies the vocative marker in the plea for sight"
-        }
-      ]
+      "unmappedTarget": []
     },
     "37:18": {
       "sourceText": "אָמְנָ֖ם יְהוָ֑ה הֶחֱרִ֜יבוּ מַלְכֵ֥י אַשּׁ֛וּר אֶת־כָּל־הָאֲרָצ֖וֹת וְאֶת־אַרְצָֽם׃",
@@ -3082,7 +3067,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -3108,11 +3093,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English marks the vocative in the prayer"
-        },
         {
           "text": "these",
           "occurrence": 0,
@@ -3207,6 +3187,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "hands",
               "occurrence": 0
             }
@@ -3218,7 +3202,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of human",
+              "text": "human",
               "occurrence": 0
             }
           ]
@@ -3431,34 +3415,25 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            11
-          ],
-          "targetPhrases": [
-            {
-              "text": "LORD",
-              "occurrence": 1
             }
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            11
+          ],
+          "reason": "variant place isa-37-20: the anchor יְהוָה stays unlinked, because BSB adds \"God\" after it with 1QIsaᵃ (rule 12)"
+        }
+      ],
       "unmappedTarget": [
         {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English marks the initial address to the LORD"
-        },
-        {
-          "text": "O",
+          "text": "O LORD",
           "occurrence": 1,
-          "reason": "English marks the later explicit title as an address"
+          "reason": "variant place isa-37-20: BSB follows 1QIsaᵃ \"You, LORD, are God alone\""
         },
         {
           "text": "are",
@@ -3468,7 +3443,7 @@
         {
           "text": "God",
           "occurrence": 1,
-          "reason": "the BSB follows the extra noun אלוהים in 1QIsaᵃ, also written in the parallel Kings clause"
+          "reason": "variant place isa-37-20: BSB follows the noun אלוהים in 1QIsaᵃ, as in 2 Kings 19:19"
         }
       ]
     },
@@ -4472,20 +4447,16 @@
               "occurrence": 0
             }
           ]
-        },
-        {
-          "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "waters",
-              "occurrence": 0
-            }
-          ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "variant place isa-37-25: the anchor מָיִם stays unlinked, because BSB adds \"foreign\" with 1QIsaᵃ (rule 12)"
+        }
+      ],
       "unmappedTarget": [
         {
           "text": "wells",
@@ -4493,9 +4464,9 @@
           "reason": "English supplies the thing dug"
         },
         {
-          "text": "foreign",
+          "text": "foreign waters",
           "occurrence": 0,
-          "reason": "1QIsaᵃ adds זרים, as the BSB note states, while the Hebrew waters noun itself is present"
+          "reason": "variant place isa-37-25: BSB follows 1QIsaᵃ, which adds זרים \"foreign\""
         }
       ]
     },
@@ -4859,7 +4830,7 @@
           "tokens": [
             12
           ],
-          "reason": "installed וּשְׁדֵמָה denotes a field while the BSB uses the scorching reading"
+          "reason": "variant place isa-37-27a: installed וּשְׁדֵמָה denotes a field while the BSB uses the scorching reading"
         }
       ],
       "unmappedTarget": [
@@ -5308,7 +5279,8 @@
               "text": "and eat",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ואכול; read וְאִכְלוּ; BSB's \"eat\" fits both."
         },
         {
           "sourceTokens": [
@@ -5791,7 +5763,8 @@
         },
         {
           "sourceTokens": [
-            8
+            8,
+            9
           ],
           "targetPhrases": [
             {
@@ -5875,14 +5848,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            9
-          ],
-          "reason": "the preposition before the city is implicit in transitive “enter”"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "37:34": {
@@ -6026,7 +5992,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -6113,14 +6080,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "the Hebrew “over” is implicit in transitive “defend”"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "and",
@@ -6453,6 +6413,10 @@
             {
               "text": "was worshiping",
               "occurrence": 0
+            },
+            {
+              "text": "in",
+              "occurrence": 0
             }
           ]
         },
@@ -6462,7 +6426,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the temple",
+              "text": "the temple",
               "occurrence": 0
             }
           ]
@@ -6601,10 +6565,6 @@
             {
               "text": "put him",
               "occurrence": 0
-            },
-            {
-              "text": "to",
-              "occurrence": 0
             }
           ]
         },
@@ -6614,7 +6574,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "the sword",
+              "text": "to the sword",
               "occurrence": 0
             }
           ]

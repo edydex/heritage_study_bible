@@ -1339,14 +1339,16 @@
         },
         {
           "sourceTokens": [
-            6
+            6,
+            7
           ],
           "targetPhrases": [
             {
               "text": "instead, he consulted",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent \"with\" is absorbed by \"consulted\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1373,12 +1375,6 @@
             5
           ],
           "reason": "The source adds \"which they had advised him\", folded into \"advice of the elders\" in BSB."
-        },
-        {
-          "tokens": [
-            7
-          ],
-          "reason": "H854 \"with\" is implicit in the transitive English \"consulted\"."
         },
         {
           "tokens": [
@@ -1505,14 +1501,16 @@
         },
         {
           "sourceTokens": [
-            14
+            14,
+            15
           ],
           "targetPhrases": [
             {
               "text": "Lighten",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent \"from\" is absorbed by \"Lighten\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1613,12 +1611,6 @@
             7
           ],
           "reason": "Direct-object marker with no English word."
-        },
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "The source says \"lighten from\"; the BSB makes \"the yoke\" the direct object."
         },
         {
           "tokens": [
@@ -2319,7 +2311,7 @@
               "occurrence": 0
             }
           ],
-          "note": "Written ויבו and read וַיָּבוֹא have the same singular speech context; BSB renders the returning group."
+          "note": "Written ויבו (they came); read וַיָּבוֹא (he came); BSB's \"returned\" fits both."
         },
         {
           "sourceTokens": [
@@ -3615,7 +3607,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and escaped",
+              "text": "escaped",
               "occurrence": 0
             }
           ]
@@ -3679,6 +3671,11 @@
           "text": "his",
           "occurrence": 0,
           "reason": "BSB supplies possession where Hebrew has the definite article on \"chariot\"."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "Supplied conjunction before the infinitive \"escaped\"; the infinitive has no ו (as 12:33)."
         }
       ]
     },
@@ -4191,7 +4188,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and restore",
+              "text": "restore",
               "occurrence": 0
             }
           ]
@@ -4304,7 +4301,13 @@
           "reason": "Direct-object markers without English words."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "Supplied conjunction before the infinitive \"restore\"; the infinitive has no ו (as 12:33)."
+        }
+      ]
     },
     "12:22": {
       "sourceText": "וַיְהִי֙ דְּבַ֣ר הָֽאֱלֹהִ֔ים אֶל־שְׁמַעְיָ֥ה אִישׁ־הָאֱלֹהִ֖ים לֵאמֹֽר׃",
@@ -4408,14 +4411,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
               "text": "Tell",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent \"to\" is absorbed by \"Tell\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -4540,12 +4545,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "\"To\" is implicit in the verb \"Tell\"."
-        },
         {
           "tokens": [
             7
@@ -4714,11 +4713,10 @@
           ],
           "targetPhrases": [
             {
-              "text": "are not to",
+              "text": "not",
               "occurrence": 0
             }
-          ],
-          "note": "The negative directive owns the auxiliary expression."
+          ]
         },
         {
           "sourceTokens": [
@@ -4726,14 +4724,15 @@
           ],
           "targetPhrases": [
             {
-              "text": "You",
+              "text": "You are",
               "occurrence": 0
             },
             {
-              "text": "go up",
+              "text": "to go up",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The modal goes with the verb in a prohibition (rule 56)."
         },
         {
           "sourceTokens": [

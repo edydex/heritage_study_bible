@@ -1014,7 +1014,8 @@
               "text": "Nebai",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written נובי; read נֵיבָי, which BSB renders."
         }
       ],
       "unmappedSource": [],
@@ -1507,7 +1508,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "along with their wives",
+              "text": "their wives",
               "occurrence": 0
             }
           ]
@@ -1571,6 +1572,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "along with",
+          "occurrence": 0,
+          "reason": "No ו stands before נְשֵׁיהֶם; the connective is supplied."
+        },
         {
           "text": "obey",
           "occurrence": 0,
@@ -1847,7 +1853,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "We will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1857,6 +1863,10 @@
             2
           ],
           "targetPhrases": [
+            {
+              "text": "We will",
+              "occurrence": 0
+            },
             {
               "text": "give",
               "occurrence": 0
@@ -1902,8 +1912,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "and we will not",
-              "occurrence": 0
+              "text": "not",
+              "occurrence": 1
             }
           ]
         },
@@ -1912,6 +1922,10 @@
             9
           ],
           "targetPhrases": [
+            {
+              "text": "we will",
+              "occurrence": 0
+            },
             {
               "text": "take",
               "occurrence": 0
@@ -1939,6 +1953,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            }
+          ],
+          "note": "The \"and\" renders the ו that opens the clause."
         }
       ],
       "unmappedSource": [
@@ -1947,12 +1973,6 @@
             0
           ],
           "reason": "English begins the enumerated promises directly without the Hebrew connector."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "The object and list marker has no separate English word."
         }
       ],
       "unmappedTarget": [
@@ -2065,7 +2085,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "we will not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2075,6 +2095,10 @@
             11
           ],
           "targetPhrases": [
+            {
+              "text": "we will",
+              "occurrence": 0
+            },
             {
               "text": "buy",
               "occurrence": 0
@@ -2109,10 +2133,19 @@
           ],
           "targetPhrases": [
             {
-              "text": "we will let the fields lie fallow",
+              "text": "we will let",
+              "occurrence": 0
+            },
+            {
+              "text": "lie fallow",
+              "occurrence": 0
+            },
+            {
+              "text": "will cancel",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB states the verb again for the debts."
         },
         {
           "sourceTokens": [
@@ -2190,7 +2223,8 @@
         },
         {
           "sourceTokens": [
-            21
+            21,
+            22
           ],
           "targetPhrases": [
             {
@@ -2207,15 +2241,14 @@
             17
           ],
           "reason": "The direct-object markers have no separate English words."
-        },
-        {
-          "tokens": [
-            22
-          ],
-          "reason": "English states the universal debt forgiveness without specifying the party with the debt."
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "the fields",
+          "occurrence": 0,
+          "reason": "English supplies the object; the Hebrew says \"forgo the seventh year\"."
+        },
         {
           "text": "When",
           "occurrence": 0,
@@ -2225,11 +2258,6 @@
           "text": "Every",
           "occurrence": 0,
           "reason": "English supplies the recurrence term for the seventh year."
-        },
-        {
-          "text": "will cancel",
-          "occurrence": 0,
-          "reason": "English restates the governing verb with the sense of cancelling the debt."
         }
       ]
     },
@@ -2412,7 +2440,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and appointed feasts",
+              "text": "appointed feasts",
               "occurrence": 0
             }
           ]
@@ -2550,6 +2578,11 @@
       ],
       "unmappedTarget": [
         {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "No ו stands before לַמּוֹעֲדִים; the conjunction is supplied."
+        },
+        {
           "text": "offerings",
           "occurrence": 2,
           "reason": "English repeats the nature of the provision specified for the Sabbath."
@@ -2676,6 +2709,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "at",
+              "occurrence": 0
+            },
+            {
               "text": "times",
               "occurrence": 0
             }
@@ -2687,7 +2724,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "at the appointed",
+              "text": "the appointed",
               "occurrence": 0
             }
           ]
@@ -3086,8 +3123,13 @@
             {
               "text": "we will bring",
               "occurrence": 0
+            },
+            {
+              "text": "will bring",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the verb again for the second object."
         },
         {
           "sourceTokens": [
@@ -3162,11 +3204,6 @@
           "text": "it is",
           "occurrence": 0,
           "reason": "English supplies the subject and copula of the impersonal phrase."
-        },
-        {
-          "text": "will bring",
-          "occurrence": 1,
-          "reason": "English repeats the verb when introducing the second object."
         }
       ]
     },
@@ -3235,7 +3272,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of all our",
+              "text": "of all",
               "occurrence": 0
             }
           ]
@@ -3257,7 +3294,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and of our new wine",
+              "text": "of",
+              "occurrence": 6
+            },
+            {
+              "text": "new wine",
               "occurrence": 0
             }
           ]
@@ -3437,6 +3478,21 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "our",
+          "occurrence": 3,
+          "reason": "כָל־עֵץ has no pronoun suffix; the possessive is supplied."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "No ו stands before תִּירוֹשׁ; the conjunction is supplied."
+        },
+        {
+          "text": "our",
+          "occurrence": 4,
+          "reason": "תִּירוֹשׁ has no pronoun suffix; the possessive is supplied."
+        },
         {
           "text": "belongs",
           "occurrence": 0,
@@ -3751,8 +3807,13 @@
             {
               "text": "where",
               "occurrence": 0
+            },
+            {
+              "text": "where",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states \"where\" again for the second group."
         },
         {
           "sourceTokens": [
@@ -3781,6 +3842,10 @@
             16
           ],
           "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 2
+            },
             {
               "text": "priests",
               "occurrence": 0
@@ -3815,7 +3880,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Thus we will not",
+              "text": "Thus",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -3825,6 +3894,10 @@
             21
           ],
           "targetPhrases": [
+            {
+              "text": "we will",
+              "occurrence": 0
+            },
             {
               "text": "neglect",
               "occurrence": 0
@@ -3903,11 +3976,6 @@
           "text": "are kept",
           "occurrence": 0,
           "reason": "English supplies the location predicate for the sanctuary articles."
-        },
-        {
-          "text": "and where",
-          "occurrence": 0,
-          "reason": "English repeats the location connector before the groups."
         },
         {
           "text": "stay",

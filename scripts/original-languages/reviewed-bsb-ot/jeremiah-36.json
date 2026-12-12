@@ -204,14 +204,16 @@
         },
         {
           "sourceTokens": [
-            2
+            2,
+            3
           ],
           "targetPhrases": [
             {
               "text": "a scroll",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "מְגִלַּת־סֵפֶר, “a scroll of a book”, is rendered “a scroll”."
         },
         {
           "sourceTokens": [
@@ -434,12 +436,6 @@
             1
           ],
           "reason": "The Hebrew gives the addressee as beneficiary of taking. English simply commands him to take the scroll."
-        },
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "The second Hebrew writing-medium noun is implicit in the English scroll phrase."
         },
         {
           "tokens": [
@@ -845,14 +841,16 @@
         },
         {
           "sourceTokens": [
-            18
+            18,
+            19
           ],
           "targetPhrases": [
             {
               "text": "a scroll",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "מְגִלַּת־סֵפֶר, “a scroll of a book”, is rendered “a scroll”."
         },
         {
           "sourceTokens": [
@@ -904,12 +902,6 @@
             10
           ],
           "reason": "Hebrew marks the written words as the definite object of writing."
-        },
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "Hebrew adds its writing-medium noun to the scroll phrase. BSB says scroll."
         }
       ],
       "unmappedTarget": [
@@ -1011,20 +1003,30 @@
           ],
           "targetPhrases": [
             {
-              "text": "restricted",
+              "text": "am restricted",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            7,
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             8
           ],
           "targetPhrases": [
             {
-              "text": "I cannot",
-              "occurrence": 0
+              "text": "I",
+              "occurrence": 1
             }
           ]
         }
@@ -1043,13 +1045,7 @@
           "reason": "English announces the speech with punctuation after the named addressee."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "am",
-          "occurrence": 0,
-          "reason": "BSB supplies a copula for the description of the speaker's restriction."
-        }
-      ]
+      "unmappedTarget": []
     },
     "36:6": {
       "sourceText": "וּבָאתָ֣ אַתָּ֡ה וְקָרָ֣אתָ בַמְּגִלָּ֣ה אֲשֶׁר־כָּתַֽבְתָּ־מִפִּי֩ אֶת־דִּבְרֵ֨י יְהוָ֜ה בְּאָזְנֵ֥י הָעָ֛ם בֵּ֥ית יְהוָ֖ה בְּי֣וֹם צ֑וֹם וְגַ֨ם בְּאָזְנֵ֧י כָל־יְהוּדָ֛ה הַבָּאִ֥ים מֵעָרֵיהֶ֖ם תִּקְרָאֵֽם׃",
@@ -1660,6 +1656,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "In",
+              "occurrence": 0
+            },
+            {
               "text": "he read",
               "occurrence": 0
             }
@@ -1693,7 +1693,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "In the house",
+              "text": "the house",
               "occurrence": 0
             }
           ]
@@ -1745,10 +1745,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "year",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB turns “in the fifth year” into “of the fifth year”, so “of” renders the ב."
         },
         {
           "sourceTokens": [
@@ -1756,7 +1761,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the fifth",
+              "text": "the fifth",
               "occurrence": 0
             }
           ]
@@ -1910,7 +1915,8 @@
         },
         {
           "sourceTokens": [
-            17
+            17,
+            18
           ],
           "targetPhrases": [
             {
@@ -1975,14 +1981,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "English names the Jerusalem population as all the people, then refers to the second group relatively as “all who had come.”"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "to",
@@ -2151,28 +2150,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the house",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "of the LORD",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             13
           ],
           "targetPhrases": [
@@ -2222,26 +2199,43 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "of the house",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "of the LORD",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
+            6,
+            7
+          ],
+          "reason": "BSB leaves out the first בֵּית יְהוָה, “in the house of the LORD”, and names the house once, after “the New Gate”."
+        },
+        {
+          "tokens": [
             3
           ],
           "reason": "Hebrew marks the words as the definite direct object. BSB places them after the source of the reading."
-        },
-        {
-          "tokens": [
-            17
-          ],
-          "reason": "Hebrew repeats the house at the New Gate. BSB names the house once, anchored on its first occurrence."
-        },
-        {
-          "tokens": [
-            18
-          ],
-          "reason": "The second LORD completing the temple designation is implicit after the first occurrence."
         }
       ],
       "unmappedTarget": [
@@ -2413,6 +2407,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "in",
+              "occurrence": 0
+            },
+            {
               "text": "palace",
               "occurrence": 0
             }
@@ -2424,7 +2422,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the king’s",
+              "text": "the king’s",
               "occurrence": 0
             }
           ]
@@ -3024,7 +3022,8 @@
         },
         {
           "sourceTokens": [
-            20
+            20,
+            21
           ],
           "targetPhrases": [
             {
@@ -3171,12 +3170,6 @@
             17
           ],
           "reason": "Hebrew has “in it” after read. BSB leaves the mention of it implicit after already naming the scroll."
-        },
-        {
-          "tokens": [
-            21
-          ],
-          "reason": "The Hebrew directs Baruch to take the scroll in his hand. BSB includes the carrying activity in Bring."
         },
         {
           "tokens": [
@@ -3365,6 +3358,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "they",
+              "occurrence": 1
+            },
+            {
               "text": "in fear",
               "occurrence": 0
             }
@@ -3515,9 +3512,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "they turned",
+          "text": "turned",
           "occurrence": 0,
-          "reason": "BSB describes the officials' reaction as a turning. Hebrew gives their fear and the direction to one another without a motion verb."
+          "reason": "BSB supplies the verb; פָּחֲדוּ is “they feared”."
         }
       ]
     },
@@ -3950,6 +3947,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 1
+            },
+            {
               "text": "one",
               "occurrence": 0
             }
@@ -3972,7 +3973,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and tell",
+              "text": "tell",
               "occurrence": 0
             }
           ]
@@ -4169,7 +4170,8 @@
         },
         {
           "sourceTokens": [
-            14
+            14,
+            15
           ],
           "targetPhrases": [
             {
@@ -4185,12 +4187,6 @@
             13
           ],
           "reason": "Hebrew marks the words as the definite direct object of reporting. BSB uses the comprehensive object everything."
-        },
-        {
-          "tokens": [
-            15
-          ],
-          "reason": "The noun words is implicit in “everything,” which is anchored to the preceding totalizing word."
         }
       ],
       "unmappedTarget": [
@@ -4449,7 +4445,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "was sitting",
+              "text": "was sitting in",
               "occurrence": 0
             }
           ]
@@ -4492,10 +4488,6 @@
             2
           ],
           "targetPhrases": [
-            {
-              "text": "in his",
-              "occurrence": 0
-            },
             {
               "text": "quarters",
               "occurrence": 0
@@ -4560,6 +4552,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "his",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; בֵּית הַחֹרֶף has no suffix."
+        },
         {
           "text": "Since it was",
           "occurrence": 0,
@@ -4665,17 +4662,6 @@
         },
         {
           "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "the firepot",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             15
           ],
           "targetPhrases": [
@@ -4772,35 +4758,29 @@
           ],
           "targetPhrases": [
             {
-              "text": "would cut",
-              "occurrence": 0
-            },
-            {
-              "text": "off",
+              "text": "would cut them off",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB's “them” (the columns) renders the object suffix."
+        },
+        {
+          "sourceTokens": [
+            11,
+            12,
+            13,
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "the firepot",
+              "occurrence": 0
+            }
+          ],
+          "note": "הָאֵשׁ אֲשֶׁר אֶל־הָאָח, “the fire that was in the brazier”, is rendered “the firepot”."
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            11
-          ],
-          "reason": "BSB describes the fire and its container together as the firepot. The intervening fire noun is implicit."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "BSB contracts the relative introducing the brazier into the firepot phrase."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "BSB puts the direction of throwing on the firepot as the single destination."
-        },
         {
           "tokens": [
             21
@@ -4825,11 +4805,6 @@
           "text": "Jehoiakim",
           "occurrence": 0,
           "reason": "BSB names the king, who is the implicit subject of the Hebrew cutting action."
-        },
-        {
-          "text": "them",
-          "occurrence": 0,
-          "reason": "BSB identifies the columns as the things cut off. The Hebrew suffix refers to the scroll."
         },
         {
           "text": "them",
@@ -5895,7 +5870,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "that this is what",
+              "text": "this is what",
               "occurrence": 0
             }
           ]
@@ -5940,17 +5915,6 @@
           "targetPhrases": [
             {
               "text": "have burned",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "and said",
               "occurrence": 0
             }
           ]
@@ -6090,7 +6054,8 @@
         },
         {
           "sourceTokens": [
-            11
+            11,
+            12
           ],
           "targetPhrases": [
             {
@@ -6124,6 +6089,17 @@
               "occurrence": 2
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "said",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -6135,18 +6111,23 @@
         },
         {
           "tokens": [
-            12
-          ],
-          "reason": "BSB identifies the first demonstrative with the article in “the scroll.” The later “this” has a separate Hebrew anchor."
-        },
-        {
-          "tokens": [
             23
           ],
           "reason": "Hebrew marks the land as the definite direct object. BSB places it after destroy."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "that",
+          "occurrence": 0,
+          "reason": "BSB supplies the conjunction."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB joins the verb with “and”; לֵאמֹר has no ו."
+        }
+      ]
     },
     "36:30": {
       "sourceText": "לָכֵ֞ן כֹּֽה־אָמַ֣ר יְהוָ֗ה עַל־יְהֽוֹיָקִים֙ מֶ֣לֶךְ יְהוּדָ֔ה לֹא־יִֽהְיֶה־לּ֥וֹ יוֹשֵׁ֖ב עַל־כִּסֵּ֣א דָוִ֑ד וְנִבְלָתוֹ֙ תִּֽהְיֶ֣ה מֻשְׁלֶ֔כֶת לַחֹ֥רֶב בַּיּ֖וֹם וְלַקֶּ֥רַח בַּלָּֽיְלָה׃",
@@ -6416,6 +6397,10 @@
             {
               "text": "I will punish",
               "occurrence": 0
+            },
+            {
+              "text": "for",
+              "occurrence": 0
             }
           ]
         },
@@ -6480,7 +6465,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "for their iniquity",
+              "text": "their iniquity",
               "occurrence": 0
             }
           ]

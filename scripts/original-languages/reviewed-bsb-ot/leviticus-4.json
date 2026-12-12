@@ -77,14 +77,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
               "text": "Tell",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent word is absorbed by the English verb (rule 57)."
         },
         {
           "sourceTokens": [
@@ -222,12 +224,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The direction is implicit in the transitive verb “tell”."
-        },
         {
           "tokens": [
             4
@@ -470,12 +466,22 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "to the Tent",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "to the Tent of Meeting",
+              "text": "of Meeting",
               "occurrence": 0
             }
           ]
@@ -716,12 +722,22 @@
         },
         {
           "sourceTokens": [
-            8,
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "the Tent",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             9
           ],
           "targetPhrases": [
             {
-              "text": "the Tent of Meeting",
+              "text": "of Meeting",
               "occurrence": 0
             }
           ]
@@ -1042,12 +1058,22 @@
         },
         {
           "sourceTokens": [
-            12,
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "in the Tent",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             13
           ],
           "targetPhrases": [
             {
-              "text": "in the Tent of Meeting",
+              "text": "of Meeting",
               "occurrence": 0
             }
           ]
@@ -1168,13 +1194,23 @@
         },
         {
           "sourceTokens": [
-            25,
+            25
+          ],
+          "targetPhrases": [
+            {
+              "text": "to the Tent",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             26
           ],
           "targetPhrases": [
             {
-              "text": "to the Tent of Meeting",
-              "occurrence": 0
+              "text": "of Meeting",
+              "occurrence": 1
             }
           ]
         }
@@ -1289,14 +1325,16 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
               "text": "that covers",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent word is absorbed by the English verb (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1372,12 +1410,6 @@
             12
           ],
           "reason": "The object markers have no independent English counterpart."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "The preposition is implicit in the transitive “covers”."
         }
       ],
       "unmappedTarget": [
@@ -2306,14 +2338,16 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
               "text": "they have committed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent word is absorbed by the English verb (rule 57)."
         },
         {
           "sourceTokens": [
@@ -2400,12 +2434,22 @@
         },
         {
           "sourceTokens": [
-            14,
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "the Tent",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             15
           ],
           "targetPhrases": [
             {
-              "text": "the Tent of Meeting",
+              "text": "of Meeting",
               "occurrence": 0
             }
           ]
@@ -2417,12 +2461,6 @@
             2
           ],
           "reason": "The relative is implicit in the clause “the sin they have committed”."
-        },
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "“Regarding it” is implicit in the clause identifying the sin."
         }
       ],
       "unmappedTarget": []
@@ -2670,12 +2708,22 @@
         },
         {
           "sourceTokens": [
-            6,
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "the Tent",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             7
           ],
           "targetPhrases": [
             {
-              "text": "the Tent of Meeting",
+              "text": "of Meeting",
               "occurrence": 0
             }
           ]
@@ -2948,12 +2996,22 @@
         },
         {
           "sourceTokens": [
-            10,
+            10
+          ],
+          "targetPhrases": [
+            {
+              "text": "in the Tent",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             11
           ],
           "targetPhrases": [
             {
-              "text": "in the Tent of Meeting",
+              "text": "of Meeting",
               "occurrence": 0
             }
           ]
@@ -3059,13 +3117,23 @@
         },
         {
           "sourceTokens": [
-            22,
+            22
+          ],
+          "targetPhrases": [
+            {
+              "text": "to the Tent",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             23
           ],
           "targetPhrases": [
             {
-              "text": "to the Tent of Meeting",
-              "occurrence": 0
+              "text": "of Meeting",
+              "occurrence": 1
             }
           ]
         }
@@ -3298,10 +3366,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "and they will be forgiven",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "will be forgiven",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "they",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB makes the dative beneficiary the subject of the passive."
         }
       ],
       "unmappedSource": [
@@ -3311,12 +3395,6 @@
             8
           ],
           "reason": "The reiterated “shall do to it” is implicit in the comparison formula “just as he did”."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "The beneficiary of the passive is expressed as its English subject “they”."
         }
       ],
       "unmappedTarget": []
@@ -3349,7 +3427,6 @@
         },
         {
           "sourceTokens": [
-            3,
             4
           ],
           "targetPhrases": [
@@ -3471,6 +3548,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "“To outside” is rendered by the adverb “outside”."
+        },
         {
           "tokens": [
             1,
@@ -3682,14 +3765,16 @@
         },
         {
           "sourceTokens": [
-            5
+            5,
+            6
           ],
           "targetPhrases": [
             {
               "text": "he has committed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent word is absorbed by the English verb (rule 57)."
         },
         {
           "sourceTokens": [
@@ -3760,12 +3845,6 @@
             4
           ],
           "reason": "The relative is implicit in “the sin he has committed”."
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "“In it” is implicit in identifying the act as the sin committed."
         },
         {
           "tokens": [
@@ -4293,10 +4372,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he will be forgiven",
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "will be forgiven",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB makes the dative beneficiary the subject of the passive."
         }
       ],
       "unmappedSource": [
@@ -4305,12 +4400,6 @@
             0
           ],
           "reason": "The initial connective and object marker are unexpressed."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "The beneficiary of the Hebrew passive is expressed as its English subject “he”."
         }
       ],
       "unmappedTarget": []
@@ -5146,20 +5235,29 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he will be forgiven",
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "will be forgiven",
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             20
           ],
-          "reason": "The beneficiary of the Hebrew passive is expressed as its English subject “he”."
+          "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 1
+            }
+          ],
+          "note": "BSB makes the dative beneficiary the subject of the passive."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "it",
@@ -5874,10 +5972,26 @@
           ],
           "targetPhrases": [
             {
-              "text": "and he will be forgiven",
+              "text": "and",
+              "occurrence": 1
+            },
+            {
+              "text": "will be forgiven",
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            25
+          ],
+          "targetPhrases": [
+            {
+              "text": "he",
+              "occurrence": 3
+            }
+          ],
+          "note": "BSB makes the dative beneficiary the subject of the passive."
         }
       ],
       "unmappedSource": [
@@ -5886,12 +6000,6 @@
             22
           ],
           "reason": "The relative is implicit in “the sin he has committed”."
-        },
-        {
-          "tokens": [
-            25
-          ],
-          "reason": "The beneficiary of the Hebrew passive is expressed as its English subject “he”."
         }
       ],
       "unmappedTarget": []

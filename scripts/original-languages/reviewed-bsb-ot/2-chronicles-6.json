@@ -272,8 +272,7 @@
         },
         {
           "sourceTokens": [
-            0,
-            3
+            0
           ],
           "targetPhrases": [
             {
@@ -296,6 +295,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            3
+          ],
+          "reason": "The face (פָּנָיו) is in \"turned around\" (rule 49)."
+        },
         {
           "tokens": [
             2,
@@ -333,7 +338,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Blessed",
+              "text": "Blessed be",
               "occurrence": 0
             }
           ]
@@ -472,13 +477,7 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "be",
-          "occurrence": 0,
-          "reason": "English supplies the optative copula after the participle."
-        }
-      ]
+      "unmappedTarget": []
     },
     "6:5": {
       "sourceText": "מִן־הַיּ֗וֹם אֲשֶׁ֨ר הוֹצֵ֣אתִי אֶת־עַמִּי֮ מֵאֶ֣רֶץ מִצְרַיִם֒ לֹא־בָחַ֣רְתִּֽי בְעִ֗יר מִכֹּל֙ שִׁבְטֵ֣י יִשְׂרָאֵ֔ל לִבְנ֣וֹת בַּ֔יִת לִהְי֥וֹת שְׁמִ֖י שָׁ֑ם וְלֹא־בָחַ֣רְתִּֽי בְאִ֔ישׁ לִהְי֥וֹת נָגִ֖יד עַל־עַמִּ֥י יִשְׂרָאֵֽל׃",
@@ -556,7 +555,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I have not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -566,6 +565,10 @@
             9
           ],
           "targetPhrases": [
+            {
+              "text": "I have",
+              "occurrence": 0
+            },
             {
               "text": "chosen",
               "occurrence": 0
@@ -958,6 +961,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 0
+            },
+            {
               "text": "David",
               "occurrence": 0
             }
@@ -969,7 +976,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of my father",
+              "text": "my father",
               "occurrence": 0
             }
           ]
@@ -1266,7 +1273,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "are not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1276,6 +1283,10 @@
             3
           ],
           "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            },
             {
               "text": "the one to build",
               "occurrence": 0
@@ -2702,6 +2713,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "will",
+              "occurrence": 0
+            },
+            {
               "text": "fail",
               "occurrence": 0
             }
@@ -2889,7 +2904,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "will never",
+              "text": "never",
               "occurrence": 0
             }
           ]
@@ -4055,7 +4070,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "then may You",
+              "text": "then",
+              "occurrence": 0
+            },
+            {
+              "text": "You",
               "occurrence": 0
             }
           ]
@@ -4065,6 +4084,10 @@
             1
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 0
+            },
             {
               "text": "hear",
               "occurrence": 0
@@ -4469,7 +4492,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "then may You",
+              "text": "then",
+              "occurrence": 0
+            },
+            {
+              "text": "You",
               "occurrence": 0
             }
           ]
@@ -4479,6 +4506,10 @@
             1
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 0
+            },
             {
               "text": "hear",
               "occurrence": 0
@@ -4759,7 +4790,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and they turn",
+              "text": "they turn",
               "occurrence": 0
             }
           ]
@@ -4784,7 +4815,8 @@
               "text": "You have afflicted them",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB reads תַעֲנֵם as the causative \"You afflict them\" rather than \"You answer them\" (see variant 2chr-6-26)."
         },
         {
           "sourceTokens": [
@@ -4852,6 +4884,11 @@
           "text": "Your people",
           "occurrence": 0,
           "reason": "English identifies the implied subject of the sin."
+        },
+        {
+          "text": "and",
+          "occurrence": 3,
+          "reason": "The Hebrew has no conjunction on יְשׁוּבוּן."
         }
       ]
     },
@@ -4865,7 +4902,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "then may You",
+              "text": "then",
+              "occurrence": 0
+            },
+            {
+              "text": "You",
               "occurrence": 0
             }
           ]
@@ -4875,6 +4916,10 @@
             1
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 0
+            },
             {
               "text": "hear",
               "occurrence": 0
@@ -5851,7 +5896,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and walk",
+              "text": "walk",
               "occurrence": 0
             }
           ]
@@ -5976,7 +6021,13 @@
           "reason": "English uses a zero relative after the time expression."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The infinitive לָלֶכֶת has no conjunction."
+        }
+      ]
     },
     "6:32": {
       "sourceText": "וְגַ֣ם אֶל־הַנָּכְרִ֗י אֲ֠שֶׁר לֹ֥א מֵעַמְּךָ֣ יִשְׂרָאֵל֮ הוּא֒ וּבָ֣א׀ מֵאֶ֣רֶץ רְחוֹקָ֗ה לְמַ֨עַן שִׁמְךָ֤ הַגָּדוֹל֙ וְיָדְךָ֣ הַחֲזָקָ֔ה וּֽזְרֽוֹעֲךָ֖ הַנְּטוּיָ֑ה וּבָ֥אוּ וְהִֽתְפַּלְל֖וּ אֶל־הַבַּ֥יִת הַזֶּֽה׃",
@@ -6265,7 +6316,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "then may You",
+              "text": "then",
+              "occurrence": 0
+            },
+            {
+              "text": "You",
               "occurrence": 0
             }
           ]
@@ -6275,6 +6330,10 @@
             1
           ],
           "targetPhrases": [
+            {
+              "text": "may",
+              "occurrence": 0
+            },
             {
               "text": "hear",
               "occurrence": 0
@@ -6771,7 +6830,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in the direction of",
+              "text": "in the direction",
               "occurrence": 0
             }
           ]
@@ -6782,6 +6841,10 @@
             13
           ],
           "targetPhrases": [
+            {
+              "text": "of",
+              "occurrence": 0
+            },
             {
               "text": "the city",
               "occurrence": 0
@@ -6996,7 +7059,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "does not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -7006,6 +7069,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "does",
+              "occurrence": 0
+            },
             {
               "text": "sin",
               "occurrence": 1
@@ -7301,7 +7368,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and done wrong",
+              "text": "done wrong",
               "occurrence": 0
             }
           ]
@@ -7326,7 +7393,13 @@
           "reason": "English leaves the resumptive place adverb implicit after naming the land."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 3,
+          "reason": "The Hebrew has no conjunction on הֶעֱוִינוּ."
+        }
+      ]
     },
     "6:38": {
       "sourceText": "וְשָׁ֣בוּ אֵלֶ֗יךָ בְּכָל־לִבָּם֙ וּבְכָל־נַפְשָׁ֔ם בְּאֶ֥רֶץ שִׁבְיָ֖ם אֲשֶׁר־שָׁב֣וּ אֹתָ֑ם וְהִֽתְפַּֽלְל֗וּ דֶּ֤רֶךְ אַרְצָם֙ אֲשֶׁ֣ר נָתַ֣תָּה לַאֲבוֹתָ֔ם וְהָעִיר֙ אֲשֶׁ֣ר בָּחַ֔רְתָּ וְלַבַּ֖יִת אֲשֶׁר־בָּנִ֥יתִי לִשְׁמֶֽךָ׃",
@@ -7798,25 +7871,20 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "be",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            2,
             3
           ],
           "targetPhrases": [
             {
               "text": "may",
               "occurrence": 0
+            },
+            {
+              "text": "be",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The particle נָא joins the wish verb (rules 17, 20)."
         },
         {
           "sourceTokens": [
@@ -8018,7 +8086,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with salvation",
+              "text": "salvation",
               "occurrence": 0
             }
           ]
@@ -8066,7 +8134,7 @@
               "occurrence": 0
             },
             {
-              "text": "be clothed",
+              "text": "be clothed with",
               "occurrence": 0
             }
           ]
@@ -8187,6 +8255,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "to",
+              "occurrence": 0
+            },
+            {
               "text": "David",
               "occurrence": 0
             }
@@ -8198,7 +8270,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Your servant",
+              "text": "Your servant",
               "occurrence": 0
             }
           ]

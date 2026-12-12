@@ -449,6 +449,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            12
+          ],
+          "targetPhrases": [
+            {
+              "text": "or",
+              "occurrence": 0
+            }
+          ],
+          "note": "The first לֹא is rendered by \"or\" within the scope of \"never\"."
         }
       ],
       "unmappedSource": [
@@ -458,12 +470,6 @@
             8
           ],
           "reason": "The recurring reference to that city is expressed once."
-        },
-        {
-          "tokens": [
-            12
-          ],
-          "reason": "Negation of work is included in the single negative governing the two coordinated conditions."
         },
         {
           "tokens": [
@@ -478,13 +484,7 @@
           "reason": "The repeated relative is expressed once in the paired condition."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "or",
-          "occurrence": 0,
-          "reason": "Supplied conjunction combining two prohibited uses."
-        }
-      ]
+      "unmappedTarget": []
     },
     "21:4": {
       "sourceText": "וְהוֹרִ֡דוּ זִקְנֵי֩ הָעִ֨יר הַהִ֤וא אֶת־הָֽעֶגְלָה֙ אֶל־נַ֣חַל אֵיתָ֔ן אֲשֶׁ֛ר לֹא־יֵעָבֵ֥ד בּ֖וֹ וְלֹ֣א יִזָּרֵ֑עַ וְעָֽרְפוּ־שָׁ֥ם אֶת־הָעֶגְלָ֖ה בַּנָּֽחַל׃",
@@ -1162,7 +1162,7 @@
               "occurrence": 1
             },
             {
-              "text": "see it",
+              "text": "see",
               "occurrence": 0
             }
           ]
@@ -1176,7 +1176,13 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "Supplied object of \"see\" (rule 27)."
+        }
+      ]
     },
     "21:8": {
       "sourceText": "כַּפֵּר֩ לְעַמְּךָ֨ יִשְׂרָאֵ֤ל אֲשֶׁר־פָּדִ֙יתָ֙ יְהוָ֔ה וְאַל־תִּתֵּן֙ דָּ֣ם נָקִ֔י בְּקֶ֖רֶב עַמְּךָ֣ יִשְׂרָאֵ֑ל וְנִכַּפֵּ֥ר לָהֶ֖ם הַדָּֽם׃",
@@ -1243,7 +1249,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "LORD",
+              "text": "O LORD",
               "occurrence": 0
             }
           ]
@@ -1351,11 +1357,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "Supplied vocative marker."
-        },
         {
           "text": "the shedding of",
           "occurrence": 0,
@@ -1988,7 +1989,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "you may have relations with",
+              "text": "you may have relations",
               "occurrence": 0
             }
           ]
@@ -1999,10 +2000,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "her",
-              "occurrence": 2
+              "text": "with her",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The preposition of אֵלֶיהָ (to her) carries \"with\" (rule 41)."
         },
         {
           "sourceTokens": [
@@ -2480,9 +2482,13 @@
             {
               "text": "that man assigns",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 0
             }
           ],
-          "note": "The common noun identifies the person on the infinitive suffix."
+          "note": "The common noun identifies the person on the infinitive suffix; \"to\" is the English verb's preposition for the object בָּנָיו (rule 55)."
         },
         {
           "sourceTokens": [
@@ -2490,7 +2496,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to his sons",
+              "text": "his sons",
               "occurrence": 0
             }
           ]
@@ -2791,7 +2797,8 @@
               "text": "that son",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "BSB names the referent of הוּא (he) (rule 36)."
         },
         {
           "sourceTokens": [
@@ -3932,7 +3939,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "an inheritance",
+              "text": "as an inheritance",
               "occurrence": 0
             }
           ]
@@ -3956,11 +3963,6 @@
           "text": "is",
           "occurrence": 1,
           "reason": "Supplied copula linking the executed person and the curse."
-        },
-        {
-          "text": "as",
-          "occurrence": 0,
-          "reason": "Supplied description of the land’s function as an inheritance."
         }
       ]
     }

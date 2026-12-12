@@ -1455,16 +1455,25 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "became",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             7
           ],
           "targetPhrases": [
             {
-              "text": "became king",
+              "text": "king",
               "occurrence": 0
             }
-          ],
-          "note": "A single English expression combines the reign verb and the king title."
+          ]
         }
       ],
       "unmappedSource": [],
@@ -2267,7 +2276,7 @@
               "occurrence": 2
             }
           ],
-          "note": "BSB includes Asa in the dedicating subject. The written וקדשו makes explicit \"his dedicated thing\"; qere וְקָדְשֵׁי marks the dedication noun plural."
+          "note": "BSB follows the written וקדשו \"and his dedicated things\" (read וְקָדְשֵׁי \"the dedicated things of\"), rendering its suffix as \"he\" (rule 38)."
         },
         {
           "sourceTokens": [
@@ -4798,14 +4807,16 @@
         },
         {
           "sourceTokens": [
-            15
+            15,
+            16
           ],
           "targetPhrases": [
             {
               "text": "were besieging",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent preposition is absorbed by \"besieging\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -4836,12 +4847,6 @@
             10
           ],
           "reason": "The relative \"which belonged\" is compressed to the genitive \"of the Philistines\"."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "The preposition is implicit with the transitive verb \"besieging\"."
         }
       ],
       "unmappedTarget": [

@@ -1070,10 +1070,6 @@
             {
               "text": "the faces",
               "occurrence": 0
-            },
-            {
-              "text": "and",
-              "occurrence": 1
             }
           ]
         },
@@ -1082,6 +1078,10 @@
             18
           ],
           "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 1
+            },
             {
               "text": "as",
               "occurrence": 0
@@ -1098,10 +1098,6 @@
           ],
           "targetPhrases": [
             {
-              "text": "who were",
-              "occurrence": 0
-            },
-            {
               "text": "swift",
               "occurrence": 0
             }
@@ -1110,6 +1106,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "who were",
+          "occurrence": 0,
+          "reason": "English supplies the relative and the copula."
+        },
         {
           "text": "his",
           "occurrence": 0,
@@ -1631,7 +1632,8 @@
               "text": "its banks",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written גדיתיו; read גְּדוֹתָיו, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1806,6 +1808,10 @@
             {
               "text": "some",
               "occurrence": 0
+            },
+            {
+              "text": "from",
+              "occurrence": 0
             }
           ],
           "note": "The partitive preposition scopes across the coordinated tribal names."
@@ -1832,7 +1838,7 @@
               "occurrence": 0
             },
             {
-              "text": "from Judah",
+              "text": "Judah",
               "occurrence": 0
             }
           ]
@@ -2738,7 +2744,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and sent",
+              "text": "sent",
               "occurrence": 0
             },
             {
@@ -2761,6 +2767,11 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The Hebrew has no ו before שִׁלְּחֻהוּ."
+        },
         {
           "text": "David",
           "occurrence": 1,
@@ -3551,11 +3562,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "From Judah",
+              "text": "Judah",
               "occurrence": 0
             }
           ],
-          "note": "English describes the sons of Judah by their common origin."
+          "note": "בְּנֵי joins the tribal name the BSB writes as \"Judah\" (rule 58)."
         },
         {
           "sourceTokens": [
@@ -3574,7 +3585,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "From",
+          "occurrence": 0,
+          "reason": "The Hebrew has no מִן here; English supplies the heading's \"From\"."
+        }
+      ]
     },
     "12:25": {
       "sourceText": "מִן־בְּנֵ֣י שִׁמְע֗וֹן גִּבּ֤וֹרֵי חַ֙יִל֙ לַצָּבָ֔א שִׁבְעַ֥ת אֲלָפִ֖ים וּמֵאָֽה׃",
@@ -4175,7 +4192,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and make",
+              "text": "make",
               "occurrence": 0
             },
             {
@@ -4210,7 +4227,13 @@
           "reason": "Direct-object marker for David."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The Hebrew has no ו before לְהַמְלִיךְ."
+        }
+      ]
     },
     "12:32": {
       "sourceText": "וּמִבְּנֵ֣י יִשָּׂשכָ֗ר יוֹדְעֵ֤י בִינָה֙ לַֽעִתִּ֔ים לָדַ֖עַת מַה־יַּעֲשֶׂ֣ה יִשְׂרָאֵ֑ל רָאשֵׁיהֶ֣ם מָאתַ֔יִם וְכָל־אֲחֵיהֶ֖ם עַל־פִּיהֶֽם׃",
@@ -4233,7 +4256,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and knew",
+              "text": "knew",
               "occurrence": 0
             }
           ]
@@ -4364,7 +4387,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The Hebrew has no ו before לָדַעַת."
+        }
+      ]
     },
     "12:33": {
       "sourceText": "מִזְּבֻל֞וּן יוֹצְאֵ֣י צָבָ֗א עֹרְכֵ֧י מִלְחָמָ֛ה בְּכָל־כְּלֵ֥י מִלְחָמָ֖ה חֲמִשִּׁ֣ים אָ֑לֶף וְלַעֲדֹ֖ר בְּלֹא־לֵ֥ב וָלֵֽב׃",
@@ -4462,22 +4491,6 @@
         },
         {
           "sourceTokens": [
-            10
-          ],
-          "targetPhrases": [
-            {
-              "text": "who",
-              "occurrence": 0
-            },
-            {
-              "text": "were devoted",
-              "occurrence": 0
-            }
-          ],
-          "note": "The source infinitive provides the supporting action; its recipient is the variant addition."
-        },
-        {
-          "sourceTokens": [
             11,
             12,
             13
@@ -4491,17 +4504,29 @@
           "note": "BSB renders “without a heart and a heart” positively."
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            10
+          ],
+          "reason": "Variant place 1chr-12-33: the anchor וְלַעֲדֹר stays unlinked (rule 12)."
+        }
+      ],
       "unmappedTarget": [
+        {
+          "text": "who",
+          "occurrence": 0,
+          "reason": "Variant place 1chr-12-33: English for the clause of the unlinked anchor וְלַעֲדֹר (rule 12)."
+        },
+        {
+          "text": "were devoted to David",
+          "occurrence": 0,
+          "reason": "Variant place 1chr-12-33: BSB follows the Septuagint, which adds \"to David\" after the unlinked anchor וְלַעֲדֹר."
+        },
         {
           "text": "kinds",
           "occurrence": 0,
           "reason": "BSB supplies the head for “all kinds” in the weapons phrase."
-        },
-        {
-          "text": "to David",
-          "occurrence": 0,
-          "reason": "Variant 1chr-12-33: the LXX explicitly supplies the recipient, which the Hebrew leaves implicit."
         }
       ]
     },
@@ -5051,7 +5076,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "came to",
+              "text": "came",
               "occurrence": 0
             }
           ]
@@ -5062,10 +5087,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Hebron",
+              "text": "to Hebron",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The directional ה of חֶבְרוֹנָה carries \"to\"."
         },
         {
           "sourceTokens": [

@@ -106,7 +106,6 @@
         },
         {
           "sourceTokens": [
-            1,
             7
           ],
           "targetPhrases": [
@@ -186,6 +185,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "BSB renders the two words for the size of the herds once, as \"very large\" with עָצוּם מְאֹד."
+        },
         {
           "tokens": [
             10
@@ -1231,14 +1236,16 @@
         },
         {
           "sourceTokens": [
-            13
+            13,
+            14
           ],
           "targetPhrases": [
             {
               "text": "entering",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The folded אֶל is carried by \"entering\"."
         },
         {
           "sourceTokens": [
@@ -1321,12 +1328,6 @@
             9
           ],
           "reason": "English “discouraged” incorporates the effect on their hearts."
-        },
-        {
-          "tokens": [
-            14
-          ],
-          "reason": "BSB gives “entering” a direct object."
         }
       ],
       "unmappedTarget": [
@@ -1619,7 +1620,8 @@
         },
         {
           "sourceTokens": [
-            18
+            18,
+            19
           ],
           "targetPhrases": [
             {
@@ -1627,21 +1629,11 @@
               "occurrence": 0
             },
             {
-              "text": "wholeheartedly",
+              "text": "follow Me wholeheartedly",
               "occurrence": 0
             }
-          ]
-        },
-        {
-          "sourceTokens": [
-            19
           ],
-          "targetPhrases": [
-            {
-              "text": "follow Me",
-              "occurrence": 0
-            }
-          ]
+          "note": "The adjacent אַחֲרָי joins מִלְאוּ, \"follow … wholeheartedly\" (rule 57)."
         }
       ],
       "unmappedSource": [
@@ -1670,7 +1662,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "not one except",
+              "text": "except",
               "occurrence": 0
             }
           ]
@@ -1765,25 +1757,20 @@
         },
         {
           "sourceTokens": [
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "wholeheartedly",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            9,
             10
           ],
           "targetPhrases": [
             {
               "text": "they did follow",
               "occurrence": 0
+            },
+            {
+              "text": "wholeheartedly",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The adjacent אַחֲרֵי joins מִלְאוּ, \"follow … wholeheartedly\" (rule 57)."
         },
         {
           "sourceTokens": [
@@ -1798,7 +1785,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "not one",
+          "occurrence": 0,
+          "reason": "BSB restates \"not one\" from 32:11; בִּלְתִּי is only \"except\"."
+        }
+      ]
     },
     "32:13": {
       "sourceText": "וַיִּֽחַר־אַ֤ף יְהוָה֙ בְּיִשְׂרָאֵ֔ל וַיְנִעֵם֙ בַּמִּדְבָּ֔ר אַרְבָּעִ֖ים שָׁנָ֑ה עַד־תֹּם֙ כָּל־הַדּ֔וֹר הָעֹשֶׂ֥ה הָרַ֖ע בְּעֵינֵ֥י יְהוָֽה׃",
@@ -2291,7 +2284,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -2302,18 +2296,8 @@
               "text": "approached",
               "occurrence": 0
             }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
           ],
-          "targetPhrases": [
-            {
-              "text": "Moses",
-              "occurrence": 0
-            }
-          ]
+          "note": "The preposition of אֵלָיו is carried by \"approached\"."
         },
         {
           "sourceTokens": [
@@ -2400,6 +2384,11 @@
           "text": "the Gadites and Reubenites",
           "occurrence": 0,
           "reason": "BSB identifies the implicit parties."
+        },
+        {
+          "text": "Moses",
+          "occurrence": 0,
+          "reason": "BSB names Moses for the suffix of אֵלָיו (rule 44)."
         }
       ]
     },
@@ -2527,7 +2516,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and be ready",
+              "text": "be ready",
               "occurrence": 0
             }
           ]
@@ -2603,6 +2592,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB supplies \"and\" before חֻשִׁים, which has no ו."
+        },
         {
           "text": "to go",
           "occurrence": 0,
@@ -2903,17 +2897,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "replied",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -3010,15 +2993,20 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "replied",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The recipients are implicit after “replied.”"
-        },
         {
           "tokens": [
             5
@@ -3030,6 +3018,12 @@
             6
           ],
           "reason": "BSB uses the demonstrative for “this thing.”"
+        },
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": []
@@ -3606,6 +3600,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "but",
+              "occurrence": 0
+            },
+            {
               "text": "what you have promised",
               "occurrence": 0
             }
@@ -3631,13 +3629,7 @@
           "reason": "BSB gives the beneficiary in the following phrase for the children."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "but",
-          "occurrence": 0,
-          "reason": "BSB connects the warning to the construction instruction."
-        }
-      ]
+      "unmappedTarget": []
     },
     "32:25": {
       "sourceText": "וַיֹּ֤אמֶר בְּנֵי־גָד֙ וּבְנֵ֣י רְאוּבֵ֔ן אֶל־מֹשֶׁ֖ה לֵאמֹ֑ר עֲבָדֶ֣יךָ יַעֲשׂ֔וּ כַּאֲשֶׁ֥ר אֲדֹנִ֖י מְצַוֶּֽה׃",
@@ -5272,7 +5264,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "for their flocks",
+              "text": "for",
+              "occurrence": 0
+            },
+            {
+              "text": "flocks",
               "occurrence": 0
             }
           ]
@@ -5355,6 +5351,11 @@
           "text": "they built",
           "occurrence": 0,
           "reason": "BSB supplies the verb from the opening of the list."
+        },
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "BSB supplies the possessive; צֹאן has no suffix."
         }
       ]
     },

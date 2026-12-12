@@ -69,7 +69,8 @@
               "text": "will be removed",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ויציאו; read יוֹצִיאוּ, they will bring out, which BSB renders as a passive."
         },
         {
           "sourceTokens": [
@@ -403,7 +404,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but will become",
+              "text": "will become",
               "occurrence": 0
             }
           ]
@@ -498,6 +499,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "but",
+          "occurrence": 0,
+          "reason": "There is no conjunction before יִהְיוּ."
+        },
         {
           "text": "Their bones",
           "occurrence": 0,
@@ -654,9 +660,7 @@
           "sourceTokens": [
             10,
             11,
-            12,
-            13,
-            15
+            13
           ],
           "targetPhrases": [
             {
@@ -667,6 +671,18 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            12
+          ],
+          "reason": "The second participle remaining is not rendered in the BSB."
+        },
+        {
+          "tokens": [
+            15
+          ],
+          "reason": "The resumptive שָׁם adds nothing to wherever (rule 49)."
+        },
         {
           "tokens": [
             3
@@ -1129,7 +1145,8 @@
               "text": "his own course",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written במרצותם; read בִּמְרוּצָתָם, in their course, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1294,7 +1311,8 @@
               "text": "the swift",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וסוס; read וְסִיס, and the swift, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1493,7 +1511,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "when in fact",
+              "text": "in fact",
               "occurrence": 0
             }
           ]
@@ -1574,6 +1592,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "when",
+          "occurrence": 0,
+          "reason": "There is no conjunction before אָכֵן."
+        },
         {
           "text": "are",
           "occurrence": 0,
@@ -2251,8 +2274,13 @@
             {
               "text": "shame",
               "occurrence": 0
+            },
+            {
+              "text": "at all",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "at all renders the emphasis of the infinitive absolute, as in 6:15."
         },
         {
           "sourceTokens": [
@@ -2319,13 +2347,7 @@
           "reason": "emphatic force is represented in the English at-all phrase"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "at all",
-          "occurrence": 0,
-          "reason": "English makes the emphasis explicit"
-        }
-      ]
+      "unmappedTarget": []
     },
     "8:13": {
       "sourceText": "אָסֹ֥ף אֲסִיפֵ֖ם נְאֻם־יְהֹוָ֑ה אֵין֩ עֲנָבִ֨ים בַּגֶּ֜פֶן וְאֵ֧ין תְּאֵנִ֣ים בַּתְּאֵנָ֗ה וְהֶֽעָלֶה֙ נָבֵ֔ל וָאֶתֵּ֥ן לָהֶ֖ם יַעַבְרֽוּם׃",
@@ -3254,7 +3276,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "My sorrow",
+              "text": "sorrow",
               "occurrence": 0
             }
           ]
@@ -3275,6 +3297,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "My",
+          "occurrence": 0,
+          "reason": "יָגוֹן has no suffix (rule 28)."
+        },
         {
           "text": "beyond healing",
           "occurrence": 0,
@@ -3391,7 +3418,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Listen",
+              "text": "Listen to",
               "occurrence": 0
             }
           ]
@@ -3402,7 +3429,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to the cry",
+              "text": "the cry",
               "occurrence": 0
             }
           ]
@@ -3434,6 +3461,10 @@
             8
           ],
           "targetPhrases": [
+            {
+              "text": "Is",
+              "occurrence": 0
+            },
             {
               "text": "no longer",
               "occurrence": 0
@@ -3510,11 +3541,6 @@
           "text": "their",
           "occurrence": 1,
           "reason": "supplied possessive"
-        },
-        {
-          "text": "Is",
-          "occurrence": 0,
-          "reason": "supplied copula of the first question"
         }
       ]
     },

@@ -58,22 +58,26 @@
         },
         {
           "sourceTokens": [
-            0
+            1
           ],
           "targetPhrases": [
             {
-              "text": "Then the man brought me back",
+              "text": "to",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            1
+            0
           ],
           "targetPhrases": [
             {
-              "text": "to",
+              "text": "Then",
+              "occurrence": 0
+            },
+            {
+              "text": "brought me back",
               "occurrence": 0
             }
           ]
@@ -93,7 +97,13 @@
           "reason": "The direction noun is implicit before east."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "the man",
+          "occurrence": 0,
+          "reason": "English names the subject, whom the Hebrew gives only by the verb."
+        }
+      ]
     },
     "43:2": {
       "sourceText": "וְהִנֵּ֗ה כְּבוֹד֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל בָּ֖א מִדֶּ֣רֶךְ הַקָּדִ֑ים וְקוֹל֗וֹ כְּקוֹל֙ מַ֣יִם רַבִּ֔ים וְהָאָ֖רֶץ הֵאִ֥ירָה מִכְּבֹדֽוֹ׃",
@@ -372,39 +382,6 @@
         },
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "like",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "The vision",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "the vision",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -440,6 +417,30 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "The vision",
+              "occurrence": 0
+            }
+          ],
+          "note": "מַרְאֵה הַמַּרְאֶה, the appearance of the vision."
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "like the vision",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -453,15 +454,15 @@
         },
         {
           "tokens": [
-            7
-          ],
-          "reason": "Exact 26c8g has the first-person I came. The BSB footnotes Hebrew manuscripts and the Vulgate for the third person."
-        },
-        {
-          "tokens": [
             9
           ],
           "reason": "The object marker has no English counterpart."
+        },
+        {
+          "tokens": [
+            7
+          ],
+          "reason": "BSB follows some Hebrew manuscripts and the Vulgate, when He came, for בְּבֹאִי, when I came (its footnote)."
         }
       ],
       "unmappedTarget": [
@@ -499,17 +500,6 @@
           "targetPhrases": [
             {
               "text": "of the LORD",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "entered",
               "occurrence": 0
             }
           ]
@@ -568,15 +558,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            2,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "entered",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            3
-          ],
-          "reason": "English entered takes a direct object."
-        },
         {
           "tokens": [
             7
@@ -960,28 +956,6 @@
         },
         {
           "sourceTokens": [
-            18
-          ],
-          "targetPhrases": [
-            {
-              "text": "will never",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            19
-          ],
-          "targetPhrases": [
-            {
-              "text": "defile",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             20
           ],
           "targetPhrases": [
@@ -1092,17 +1066,6 @@
         },
         {
           "sourceTokens": [
-            30
-          ],
-          "targetPhrases": [
-            {
-              "text": "at their deaths",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -1134,6 +1097,44 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            18
+          ],
+          "targetPhrases": [
+            {
+              "text": "never",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "will",
+              "occurrence": 1
+            },
+            {
+              "text": "defile",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            30
+          ],
+          "targetPhrases": [
+            {
+              "text": "at their deaths",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB reads בְּמוֹתָם, at their deaths; the Masoretic vowels give בָּמוֹתָם, their high places, which its footnote gives."
         }
       ],
       "unmappedSource": [
@@ -1241,29 +1242,6 @@
         },
         {
           "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "with only a wall",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8,
-            9
-          ],
-          "targetPhrases": [
-            {
-              "text": "between Me and them",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             10
           ],
           "targetPhrases": [
@@ -1349,6 +1327,43 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "with",
+              "occurrence": 0
+            },
+            {
+              "text": "a wall",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "between Me",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            9
+          ],
+          "targetPhrases": [
+            {
+              "text": "and them",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1365,7 +1380,13 @@
           "reason": "English leaves the relative pronoun implicit."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "only",
+          "occurrence": 0,
+          "reason": "English adds the restriction."
+        }
+      ]
     },
     "43:9": {
       "sourceText": "עַתָּ֞ה יְרַחֲק֧וּ אֶת־זְנוּתָ֛ם וּפִגְרֵ֥י מַלְכֵיהֶ֖ם מִמֶּ֑נִּי וְשָׁכַנְתִּ֥י בְתוֹכָ֖ם לְעוֹלָֽם׃",
@@ -1378,17 +1399,6 @@
           "targetPhrases": [
             {
               "text": "Now",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "let them remove",
               "occurrence": 0
             }
           ]
@@ -1428,17 +1438,6 @@
         },
         {
           "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "far from Me",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7
           ],
           "targetPhrases": [
@@ -1466,6 +1465,28 @@
           "targetPhrases": [
             {
               "text": "forever",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "let them remove far",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "from Me",
               "occurrence": 0
             }
           ]
@@ -1783,7 +1804,8 @@
               "text": "laws",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written תורתו; read תּוֹרֹתָיו, its laws, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1803,17 +1825,6 @@
           "targetPhrases": [
             {
               "text": "to them",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            21
-          ],
-          "targetPhrases": [
-            {
-              "text": "Write it down",
               "occurrence": 0
             }
           ]
@@ -1915,7 +1926,8 @@
               "text": "forms",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written צורתי; read צוּרֹתָיו, its forms, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1957,6 +1969,21 @@
               "occurrence": 1
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            21
+          ],
+          "targetPhrases": [
+            {
+              "text": "Write",
+              "occurrence": 0
+            },
+            {
+              "text": "down",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1984,6 +2011,11 @@
           "text": "then",
           "occurrence": 0,
           "reason": "English states the transition to the result of the condition."
+        },
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "English supplies the object."
         }
       ]
     },
@@ -2210,17 +2242,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "in long cubits",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4,
             5
           ],
@@ -2238,17 +2259,6 @@
           "targetPhrases": [
             {
               "text": "and a handbreadth",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            7
-          ],
-          "targetPhrases": [
-            {
-              "text": "Its gutter",
               "occurrence": 0
             }
           ]
@@ -2282,17 +2292,6 @@
           "targetPhrases": [
             {
               "text": "with a rim",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "its edge",
               "occurrence": 0
             }
           ]
@@ -2373,16 +2372,47 @@
               "occurrence": 1
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
-            12
+          "sourceTokens": [
+            3
           ],
-          "reason": "The direction toward the lip is implicit in the surrounding rim phrase."
+          "targetPhrases": [
+            {
+              "text": "in",
+              "occurrence": 0
+            },
+            {
+              "text": "cubits",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "gutter",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            12,
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "its edge",
+              "occurrence": 0
+            }
+          ]
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "are",
@@ -2403,6 +2433,16 @@
           "text": "is",
           "occurrence": 0,
           "reason": "English supplies the closing identification copula."
+        },
+        {
+          "text": "long",
+          "occurrence": 0,
+          "reason": "English supplies the qualifier specifying the type of cubit."
+        },
+        {
+          "text": "Its",
+          "occurrence": 0,
+          "reason": "English supplies the possessive; וְחֵיק has no suffix."
         }
       ]
     },
@@ -2784,7 +2824,8 @@
               "text": "The altar hearth",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written והאראיל; read וְהָאֲרִיאֵל; both give the altar hearth."
         },
         {
           "sourceTokens": [
@@ -2806,18 +2847,6 @@
             {
               "text": "long",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4,
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "twelve",
-              "occurrence": 1
             }
           ]
         },
@@ -2879,6 +2908,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "and twelve",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -2894,11 +2935,6 @@
           "reason": "English supplies the first dimension's unit."
         },
         {
-          "text": "and",
-          "occurrence": 0,
-          "reason": "English joins the two dimensions."
-        },
-        {
           "text": "cubits",
           "occurrence": 1,
           "reason": "English supplies the second dimension's unit."
@@ -2909,17 +2945,6 @@
       "sourceText": "וְהָעֲזָרָ֞ה אַרְבַּ֧ע עֶשְׂרֵ֣ה אֹ֗רֶךְ בְּאַרְבַּ֤ע עֶשְׂרֵה֙ רֹ֔חַב אֶ֖ל אַרְבַּ֣עַת רְבָעֶ֑יהָ וְהַגְּבוּל֩ סָבִ֨יב אוֹתָ֜הּ חֲצִ֣י הָאַמָּ֗ה וְהַֽחֵיק־לָ֤הּ אַמָּה֙ סָבִ֔יב וּמַעֲלֹתֵ֖הוּ פְּנ֥וֹת קָדִֽים׃",
       "targetText": "The ledge shall also be square, fourteen cubits long and fourteen cubits wide, with a rim of half a cubit and a gutter of a cubit all around it. The steps of the altar shall face east.”",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "The ledge",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             1,
@@ -3089,6 +3114,21 @@
             }
           ],
           "note": "Four-corner wording is expressed as the square shape."
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "The ledge",
+              "occurrence": 0
+            },
+            {
+              "text": "also",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -3107,11 +3147,6 @@
       ],
       "unmappedTarget": [
         {
-          "text": "shall also be",
-          "occurrence": 0,
-          "reason": "English supplies the measurement copula and comparison marker."
-        },
-        {
           "text": "cubits",
           "occurrence": 0,
           "reason": "English supplies the first dimension's unit."
@@ -3125,6 +3160,16 @@
           "text": "shall",
           "occurrence": 1,
           "reason": "English supplies the future auxiliary for the orientation."
+        },
+        {
+          "text": "shall",
+          "occurrence": 0,
+          "reason": "English supplies the future of the measurement."
+        },
+        {
+          "text": "be",
+          "occurrence": 0,
+          "reason": "English supplies the measurement copula."
         }
       ]
     },
@@ -3549,23 +3594,22 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             5
           ],
-          "reason": "English leaves the subject pronoun implicit after who."
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 1
+            }
+          ],
+          "note": "הֵם in the verbless relative clause, rendered by the copula."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 1,
-          "reason": "English supplies the relative clause's nominal copula."
-        }
-      ]
+      "unmappedSource": [],
+      "unmappedTarget": []
     },
     "43:20": {
       "sourceText": "וְלָקַחְתָּ֣ מִדָּמ֗וֹ וְנָ֨תַתָּ֜ה עַל־אַרְבַּ֤ע קַרְנֹתָיו֙ וְאֶל־אַרְבַּע֙ פִּנּ֣וֹת הָעֲזָרָ֔ה וְאֶֽל־הַגְּב֖וּל סָבִ֑יב וְחִטֵּאתָ֥ אוֹת֖וֹ וְכִפַּרְתָּֽהוּ׃",
@@ -4382,28 +4426,6 @@
         },
         {
           "sourceTokens": [
-            13
-          ],
-          "targetPhrases": [
-            {
-              "text": "you are also to provide",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            6
-          ],
-          "targetPhrases": [
-            {
-              "text": "bull",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             7,
             8
           ],
@@ -4414,6 +4436,36 @@
             }
           ],
           "note": "English expresses the son-of-cattle construction as youth."
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "also",
+              "occurrence": 0
+            },
+            {
+              "text": "bull",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "you are",
+              "occurrence": 1
+            },
+            {
+              "text": "to provide",
+              "occurrence": 1
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -4447,28 +4499,6 @@
         },
         {
           "sourceTokens": [
-            2
-          ],
-          "targetPhrases": [
-            {
-              "text": "the priests are to make atonement",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "for the altar",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             5
           ],
           "targetPhrases": [
@@ -4491,6 +4521,28 @@
         },
         {
           "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "are to make atonement for",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "the altar",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             7,
             8
           ],
@@ -4500,7 +4552,7 @@
               "occurrence": 0
             }
           ],
-          "note": "The idiom fills the altar's hand or hands using the written word and its qere."
+          "note": "Fill its hand is the idiom for consecrate; written ידו, read יָדָיו, both its hand."
         }
       ],
       "unmappedSource": [
@@ -4511,7 +4563,13 @@
           "reason": "The object marker has no English counterpart."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "the priests",
+          "occurrence": 0,
+          "reason": "English names the subject, whom the Hebrew gives only by the verb."
+        }
+      ]
     },
     "43:27": {
       "sourceText": "וִֽיכַלּ֖וּ אֶת־הַיָּמִ֑ים וְהָיָה֩ בַיּ֨וֹם הַשְּׁמִינִ֜י וָהָ֗לְאָה יַעֲשׂ֨וּ הַכֹּהֲנִ֤ים עַל־הַמִּזְבֵּ֙חַ֙ אֶת־עוֹלֽוֹתֵיכֶם֙ וְאֶת־שַׁלְמֵיכֶ֔ם וְרָצִ֣אתִי אֶתְכֶ֔ם נְאֻ֖ם אֲדֹנָ֥י יְהֹוִֽה׃",

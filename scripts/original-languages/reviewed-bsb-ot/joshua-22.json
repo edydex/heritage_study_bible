@@ -548,14 +548,16 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
               "text": "you may return",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "פְּנוּ וּלְכוּ (turn and go) is rendered “may return”."
         },
         {
           "sourceTokens": [
@@ -711,12 +713,6 @@
             8
           ],
           "reason": "BSB states the time once at the beginning of the verse."
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "BSB renders the paired motion instructions with one verb."
         },
         {
           "tokens": [
@@ -2388,7 +2384,18 @@
           ],
           "targetPhrases": [
             {
-              "text": "assembled",
+              "text": "assembled at",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "Shiloh",
               "occurrence": 0
             }
           ]
@@ -2411,17 +2418,6 @@
           "targetPhrases": [
             {
               "text": "congregation",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
-            {
-              "text": "at Shiloh",
               "occurrence": 0
             }
           ]
@@ -2737,25 +2733,22 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "leader",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            4
+            3,
+            4,
+            5,
+            6
           ],
           "targetPhrases": [
             {
               "text": "one",
               "occurrence": 0
+            },
+            {
+              "text": "leader",
+              "occurrence": 0
             }
-          ]
+          ],
+          "note": "The doubled נָשִׂיא אֶחָד (one leader, one leader) is one distributive expression."
         },
         {
           "sourceTokens": [
@@ -2860,13 +2853,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            5,
-            6
-          ],
-          "reason": "BSB states the one-leader expression once."
-        },
         {
           "tokens": [
             16
@@ -3169,7 +3155,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and building",
+              "text": "building",
               "occurrence": 0
             }
           ]
@@ -3287,6 +3273,11 @@
         }
       ],
       "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The coordinator is supplied; בִּבְנוֹתְכֶם has no ו."
+        },
         {
           "text": "is",
           "occurrence": 0,
@@ -3761,6 +3752,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "possession",
               "occurrence": 0
             }
@@ -3772,7 +3767,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of the LORD’s",
+              "text": "the LORD’s",
               "occurrence": 0
             }
           ]
@@ -4154,6 +4149,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "Was",
+              "occurrence": 0
+            },
+            {
               "text": "not",
               "occurrence": 0
             }
@@ -4249,11 +4248,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "Was",
-          "occurrence": 0,
-          "reason": "BSB supplies a copula before the predicate in the question."
-        },
         {
           "text": "was",
           "occurrence": 0,
@@ -4377,7 +4371,7 @@
           "tokens": [
             9
           ],
-          "reason": "BSB uses “answered” with a direct object, leaving H854's separate relationship implicit."
+          "reason": "אֶת (with) is absorbed in “answered”, which takes a direct object."
         }
       ],
       "unmappedTarget": []
@@ -5290,7 +5284,8 @@
         },
         {
           "sourceTokens": [
-            1
+            1,
+            2
           ],
           "targetPhrases": [
             {
@@ -5380,12 +5375,6 @@
       "unmappedSource": [
         {
           "tokens": [
-            2
-          ],
-          "reason": "BSB carries the request particle in “Let us.”"
-        },
-        {
-          "tokens": [
             5
           ],
           "reason": "The object marker has no English counterpart."
@@ -5431,7 +5420,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "let it be",
+              "text": "it",
               "occurrence": 0
             }
           ]
@@ -5603,22 +5592,6 @@
         },
         {
           "sourceTokens": [
-            16,
-            17
-          ],
-          "targetPhrases": [
-            {
-              "text": "Then",
-              "occurrence": 0
-            },
-            {
-              "text": "cannot say",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             19
           ],
           "targetPhrases": [
@@ -5649,6 +5622,32 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "Then",
+              "occurrence": 0
+            },
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "say",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -5665,7 +5664,18 @@
           "reason": "BSB expresses “perform the service” with a single verb."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "let",
+          "occurrence": 0,
+          "reason": "The wish is supplied; the Hebrew states “it is a witness”."
+        },
+        {
+          "text": "be",
+          "occurrence": 0,
+          "reason": "BSB supplies the copula after the pronoun."
+        }
+      ]
     },
     "22:28": {
       "sourceText": "וַנֹּ֕אמֶר וְהָיָ֗ה כִּֽי־יֹאמְר֥וּ אֵלֵ֛ינוּ וְאֶל־דֹּרֹתֵ֖ינוּ מָחָ֑ר וְאָמַ֡רְנוּ רְא֣וּ אֶת־תַּבְנִית֩ מִזְבַּ֨ח יְהוָ֜ה אֲשֶׁר־עָשׂ֣וּ אֲבוֹתֵ֗ינוּ לֹ֤א לְעוֹלָה֙ וְלֹ֣א לְזֶ֔בַח כִּי־עֵ֣ד ה֔וּא בֵּינֵ֖ינוּ וּבֵינֵיכֶֽם׃",
@@ -6256,6 +6266,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "of",
+              "occurrence": 1
+            },
+            {
               "text": "clans",
               "occurrence": 0
             }
@@ -6267,7 +6281,31 @@
           ],
           "targetPhrases": [
             {
-              "text": "of Israel’s",
+              "text": "Israel’s",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            16,
+            17
+          ],
+          "targetPhrases": [
+            {
+              "text": "Gad",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            18,
+            19
+          ],
+          "targetPhrases": [
+            {
+              "text": "and Manasseh",
               "occurrence": 0
             }
           ]
@@ -6279,17 +6317,6 @@
           "targetPhrases": [
             {
               "text": "who",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            17
-          ],
-          "targetPhrases": [
-            {
-              "text": "Gad",
               "occurrence": 0
             }
           ]
@@ -6377,28 +6404,6 @@
         },
         {
           "sourceTokens": [
-            18
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 1
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            19
-          ],
-          "targetPhrases": [
-            {
-              "text": "Manasseh",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             20
           ],
           "targetPhrases": [
@@ -6432,12 +6437,6 @@
             12
           ],
           "reason": "BSB recasts the “words which” into a single free relative."
-        },
-        {
-          "tokens": [
-            16
-          ],
-          "reason": "BSB states “descendants” once for all three names."
         }
       ],
       "unmappedTarget": [

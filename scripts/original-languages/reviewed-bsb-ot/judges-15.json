@@ -329,7 +329,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "Is not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -418,7 +418,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "Is",
+          "occurrence": 0,
+          "reason": "Supplied copula in a question with הֲלֹא and no verb (rule 37)."
+        }
+      ]
     },
     "15:3": {
       "sourceText": "וַיֹּ֤אמֶר לָהֶם֙ שִׁמְשׁ֔וֹן נִקֵּ֥יתִי הַפַּ֖עַם מִפְּלִשְׁתִּ֑ים כִּֽי־עֹשֶׂ֥ה אֲנִ֛י עִמָּ֖ם רָעָֽה׃",
@@ -1624,7 +1630,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and pay",
+              "text": "pay",
               "occurrence": 0
             },
             {
@@ -1691,6 +1697,11 @@
           "text": "The Philistines",
           "occurrence": 0,
           "reason": "Supplied name identifying the implied subject."
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The Hebrew joins the two infinitives with no ו (rule 14)."
         }
       ]
     },
@@ -1829,7 +1840,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "Do you not",
+              "text": "Do",
+              "occurrence": 0
+            },
+            {
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1839,6 +1854,10 @@
             12
           ],
           "targetPhrases": [
+            {
+              "text": "you",
+              "occurrence": 0
+            },
             {
               "text": "realize",
               "occurrence": 0
@@ -2065,7 +2084,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and hand you over",
+              "text": "hand you over",
               "occurrence": 0
             }
           ]
@@ -2201,7 +2220,13 @@
           "reason": "The addressees are known from the dialogue."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The Hebrew joins the two infinitives with no ו (rule 14)."
+        }
+      ]
     },
     "15:13": {
       "sourceText": "וַיֹּ֧אמְרוּ ל֣וֹ לֵאמֹ֗ר לֹ֚א כִּֽי־אָסֹ֤ר נֶֽאֱסָרְךָ֙ וּנְתַנּ֣וּךָ בְיָדָ֔ם וְהָמֵ֖ת לֹ֣א נְמִיתֶ֑ךָ וַיַּאַסְרֻ֗הוּ בִּשְׁנַ֙יִם֙ עֲבֹתִ֣ים חֲדָשִׁ֔ים וַֽיַּעֲל֖וּהוּ מִן־הַסָּֽלַע׃",
@@ -2276,7 +2301,6 @@
         },
         {
           "sourceTokens": [
-            9,
             11
           ],
           "targetPhrases": [
@@ -2391,6 +2415,12 @@
             2
           ],
           "reason": "The introductory speech formula is implicit in “answered”."
+        },
+        {
+          "tokens": [
+            9
+          ],
+          "reason": "The infinitive absolute וְהָמֵת only adds emphasis; its sense is in “kill” (rule 49)."
         }
       ],
       "unmappedTarget": []
@@ -2461,7 +2491,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "came out shouting",
+              "text": "shouting",
               "occurrence": 0
             }
           ]
@@ -2472,10 +2502,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "came out",
+              "occurrence": 0
+            },
+            {
               "text": "against him",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "לִקְרָאתוֹ (to meet him) is rendered “came out … against him”, as in 14:5."
         },
         {
           "sourceTokens": [
@@ -2586,7 +2621,8 @@
         },
         {
           "sourceTokens": [
-            18
+            18,
+            19
           ],
           "targetPhrases": [
             {
@@ -2651,12 +2687,6 @@
             17
           ],
           "reason": "The relatives are implicit in the phrases “on his arms” and “burnt”."
-        },
-        {
-          "tokens": [
-            19
-          ],
-          "reason": "The use of fire is expressed by “burnt”."
         }
       ],
       "unmappedTarget": [

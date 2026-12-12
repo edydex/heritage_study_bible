@@ -439,22 +439,11 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "for",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "seven",
+              "text": "for seven",
               "occurrence": 0
             }
           ]
@@ -582,6 +571,12 @@
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            5
+          ],
+          "reason": "BSB leaves the beneficiary (for us) unexpressed; its for marks the duration."
+        },
         {
           "tokens": [
             1
@@ -1255,7 +1250,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "of anyone who",
+              "text": "anyone who",
               "occurrence": 0
             }
           ]
@@ -1323,8 +1318,13 @@
             {
               "text": "to the oxen",
               "occurrence": 0
+            },
+            {
+              "text": "of",
+              "occurrence": 2
             }
-          ]
+          ],
+          "note": "of renders the suffix of לִבְקָרוֹ (his oxen)."
         },
         {
           "sourceTokens": [

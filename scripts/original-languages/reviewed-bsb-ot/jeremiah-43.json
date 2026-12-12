@@ -14,14 +14,16 @@
       "groups": [
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
               "text": "telling",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The English verb absorbs the adjacent אֶל."
         },
         {
           "sourceTokens": [
@@ -175,12 +177,6 @@
             17
           ],
           "reason": "object markers without separate English wording"
-        },
-        {
-          "tokens": [
-            4
-          ],
-          "reason": "English follows telling with a direct recipient"
         },
         {
           "tokens": [
@@ -389,8 +385,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "You must not",
-              "occurrence": 0
+              "text": "not",
+              "occurrence": 1
             }
           ]
         },
@@ -400,7 +396,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "go",
+              "text": "You must",
+              "occurrence": 0
+            },
+            {
+              "text": "go to",
               "occurrence": 0
             }
           ]
@@ -411,7 +411,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Egypt",
+              "text": "Egypt",
               "occurrence": 0
             }
           ]
@@ -631,6 +631,10 @@
             {
               "text": "or exile",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 2
             }
           ]
         },
@@ -651,7 +655,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Babylon",
+              "text": "Babylon",
               "occurrence": 0
             }
           ]
@@ -1421,7 +1425,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "they did not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -1431,6 +1435,10 @@
             5
           ],
           "targetPhrases": [
+            {
+              "text": "they did",
+              "occurrence": 0
+            },
             {
               "text": "obey",
               "occurrence": 0
@@ -1587,14 +1595,16 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
               "text": "pick up",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The English verb absorbs the adjacent בְּיָדְךָ \"in your hand\"."
         },
         {
           "sourceTokens": [
@@ -1668,6 +1678,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "to",
+              "occurrence": 0
+            },
+            {
               "text": "palace",
               "occurrence": 0
             }
@@ -1679,7 +1693,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Pharaoh’s",
+              "text": "Pharaoh’s",
               "occurrence": 0
             }
           ]
@@ -1701,7 +1715,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "In the sight of",
+              "text": "In the sight",
               "occurrence": 0
             }
           ]
@@ -1713,19 +1727,13 @@
           ],
           "targetPhrases": [
             {
-              "text": "the Jews",
+              "text": "of the Jews",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "manual handling is implicit in the pick-up command"
-        },
         {
           "tokens": [
             7
@@ -1807,14 +1815,16 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10
           ],
           "targetPhrases": [
             {
-              "text": "I will send for",
+              "text": "will send for",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"send for\" renders שֹׁלֵחַ וְלָקַחְתִּי \"send and take\"."
         },
         {
           "sourceTokens": [
@@ -1957,7 +1967,8 @@
               "text": "his royal pavilion",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written שפרורו; read שַׁפְרִירוֹ, which BSB renders."
         },
         {
           "sourceTokens": [
@@ -1991,21 +2002,20 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            8
+          ],
+          "targetPhrases": [
+            {
+              "text": "I",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "attention marker implicit before the promise"
-        },
-        {
-          "tokens": [
-            10
-          ],
-          "reason": "taking or fetching is implicit after sending for someone"
-        },
         {
           "tokens": [
             11,
@@ -2035,7 +2045,8 @@
               "text": "He will come",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written ובאה; read וּבָא \"and he will come\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2288,7 +2299,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "wraps himself",
+              "text": "wraps himself in",
               "occurrence": 0
             }
           ]
@@ -2310,7 +2321,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "in his garment",
+              "text": "his garment",
               "occurrence": 0
             }
           ]
@@ -2369,7 +2380,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and take their gods as captives",
+              "text": "and take",
+              "occurrence": 0
+            },
+            {
+              "text": "gods as captives",
               "occurrence": 0
             }
           ]
@@ -2400,6 +2415,11 @@
           "text": "Nebuchadnezzar",
           "occurrence": 0,
           "reason": "BSB names the subject implied in the burning clause"
+        },
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "supplied possessive in the noun BSB writes for the suffix of וְשָׁבָם"
         }
       ]
     },
@@ -2509,14 +2529,16 @@
         },
         {
           "sourceTokens": [
-            12
+            12,
+            13
           ],
           "targetPhrases": [
             {
               "text": "he will burn down",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The English verb absorbs the adjacent בָּאֵשׁ."
         }
       ],
       "unmappedSource": [
@@ -2531,12 +2553,6 @@
             5
           ],
           "reason": "relative particle implicit in the temple's location phrase"
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "means of burning remains implicit in burn down"
         }
       ],
       "unmappedTarget": []

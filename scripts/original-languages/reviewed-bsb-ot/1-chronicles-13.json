@@ -745,14 +745,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "the",
-              "occurrence": 0
-            },
-            {
-              "text": "Shihor",
+              "text": "the River Shihor",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The BSB's English name for שִׁיחוֹר includes \"River\" (rule 39)."
         },
         {
           "sourceTokens": [
@@ -848,13 +845,7 @@
           "reason": "Direct-object marker for the ark."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "River",
-          "occurrence": 0,
-          "reason": "BSB supplies the geographic descriptor before the name Shihor."
-        }
-      ]
+      "unmappedTarget": []
     },
     "13:6": {
       "sourceText": "וַיַּ֨עַל דָּוִ֤יד וְכָל־יִשְׂרָאֵל֙ בַּעֲלָ֔תָה אֶל־קִרְיַ֥ת יְעָרִ֖ים אֲשֶׁ֣ר לִיהוּדָ֑ה לְהַעֲל֣וֹת מִשָּׁ֗ם אֵת֩ אֲר֨וֹן הָאֱלֹהִ֧ים׀ יְהוָ֛ה יוֹשֵׁ֥ב הַכְּרוּבִ֖ים אֲשֶׁר־נִקְרָ֥א שֵֽׁם׃",
@@ -1503,16 +1494,14 @@
         },
         {
           "sourceTokens": [
-            4,
-            7
+            4
           ],
           "targetPhrases": [
             {
               "text": "reached out",
               "occurrence": 0
             }
-          ],
-          "note": "“Sent his hand” is recast as the reaching motion."
+          ]
         },
         {
           "sourceTokens": [
@@ -1520,13 +1509,19 @@
           ],
           "targetPhrases": [
             {
-              "text": "and took hold of",
+              "text": "took hold of",
               "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [
+        {
+          "tokens": [
+            7
+          ],
+          "reason": "יָדוֹ \"his hand\" stands apart from the verb; its sense is in \"reached out\" (rule 49)."
+        },
         {
           "tokens": [
             6
@@ -1540,7 +1535,13 @@
           "reason": "Direct-object marker for the ark; “of” goes with the English verb phrase."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "The Hebrew has no ו before לֶאֱחֹז."
+        }
+      ]
     },
     "13:10": {
       "sourceText": "וַיִּֽחַר־אַ֤ף יְהוָה֙ בְּעֻזָּ֔א וַיַּכֵּ֕הוּ עַ֛ל אֲשֶׁר־שָׁלַ֥ח יָד֖וֹ עַל־הָאָר֑וֹן וַיָּ֥מָת שָׁ֖ם לִפְנֵ֥י אֱלֹהִֽים׃",
@@ -1831,16 +1832,14 @@
         },
         {
           "sourceTokens": [
-            3,
-            5
+            3
           ],
           "targetPhrases": [
             {
               "text": "had burst forth",
               "occurrence": 0
             }
-          ],
-          "note": "The cognate noun and verb both convey the outbreak."
+          ]
         },
         {
           "sourceTokens": [
@@ -1870,7 +1869,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            5
+          ],
+          "reason": "The cognate noun פֶּרֶץ stands apart from the verb; its sense is in \"burst forth\" (rule 49)."
+        }
+      ],
       "unmappedTarget": []
     },
     "13:12": {

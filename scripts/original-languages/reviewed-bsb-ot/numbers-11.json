@@ -40,7 +40,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "began to complain",
+              "text": "began to complain about",
               "occurrence": 0
             }
           ]
@@ -51,7 +51,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "about their hardship",
+              "text": "hardship",
               "occurrence": 0
             }
           ]
@@ -215,6 +215,11 @@
           "text": "them",
           "occurrence": 0,
           "reason": "Implied object of “heard.”"
+        },
+        {
+          "text": "their",
+          "occurrence": 0,
+          "reason": "Supplied possessive; רַע has no suffix (rule 28)."
         }
       ]
     },
@@ -665,7 +670,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "along with the cucumbers",
+              "text": "the cucumbers",
               "occurrence": 0
             }
           ]
@@ -749,7 +754,13 @@
           "reason": "English list punctuation compresses these repeated conjunctions and object markers."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "along with",
+          "occurrence": 0,
+          "reason": "BSB joins the list of vegetables to the fish; the Hebrew has only the object marker אֵת."
+        }
+      ]
     },
     "11:6": {
       "sourceText": "וְעַתָּ֛ה נַפְשֵׁ֥נוּ יְבֵשָׁ֖ה אֵ֣ין כֹּ֑ל בִּלְתִּ֖י אֶל־הַמָּ֥ן עֵינֵֽינוּ׃",
@@ -783,11 +794,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "is gone",
+              "text": "gone",
               "occurrence": 0
             }
           ],
-          "note": "The finite “has dried up” is rendered “is gone.”"
+          "note": "The adjective יְבֵשָׁה “dry” is rendered “gone.”"
         },
         {
           "sourceTokens": [
@@ -843,7 +854,13 @@
           "reason": "The direction towards the manna is implicit in the exception."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "Supplied copula before the adjective (rule 29)."
+        }
+      ]
     },
     "11:7": {
       "sourceText": "וְהַמָּ֕ן כִּזְרַע־גַּ֖ד ה֑וּא וְעֵינ֖וֹ כְּעֵ֥ין הַבְּדֹֽלַח׃",
@@ -1896,10 +1913,6 @@
             {
               "text": "You swore",
               "occurrence": 0
-            },
-            {
-              "text": "give",
-              "occurrence": 1
             }
           ]
         },
@@ -1926,9 +1939,9 @@
       ],
       "unmappedTarget": [
         {
-          "text": "to",
-          "occurrence": 1,
-          "reason": "English purpose infinitive “to give” is supplied after “swore.”"
+          "text": "to give",
+          "occurrence": 0,
+          "reason": "English supplies the purpose “to give” after “swore” (rule 34), as in 14:16."
         }
       ]
     },
@@ -2103,19 +2116,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0,
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "cannot",
-              "occurrence": 0
-            }
-          ],
-          "note": "BSB contracts the separately written negation and modal."
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -2201,6 +2201,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -2215,6 +2226,12 @@
             9
           ],
           "reason": "The causal connector is implicit at the semicolon."
+        },
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "The ability verb has no English of its own besides \"cannot\" on לֹא; its subject \"I\" is on אָנֹכִי (rule 62)."
         }
       ],
       "unmappedTarget": [
@@ -2246,7 +2263,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "this is how",
+              "text": "this",
+              "occurrence": 0
+            },
+            {
+              "text": "how",
               "occurrence": 0
             }
           ]
@@ -2405,7 +2426,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "is",
+          "occurrence": 0,
+          "reason": "Supplied copula in the “this is how” frame (rule 14), as in 8:7 and 8:26."
+        }
+      ]
     },
     "11:16": {
       "sourceText": "וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה אֶסְפָה־לִּ֞י שִׁבְעִ֣ים אִישׁ֮ מִזִּקְנֵ֣י יִשְׂרָאֵל֒ אֲשֶׁ֣ר יָדַ֔עְתָּ כִּי־הֵ֛ם זִקְנֵ֥י הָעָ֖ם וְשֹׁטְרָ֑יו וְלָקַחְתָּ֤ אֹתָם֙ אֶל־אֹ֣הֶל מוֹעֵ֔ד וְהִֽתְיַצְּב֥וּ שָׁ֖ם עִמָּֽךְ׃",
@@ -2864,7 +2891,7 @@
               "occurrence": 0
             },
             {
-              "text": "do not",
+              "text": "not",
               "occurrence": 0
             }
           ]
@@ -2874,6 +2901,10 @@
             16
           ],
           "targetPhrases": [
+            {
+              "text": "do",
+              "occurrence": 0
+            },
             {
               "text": "have to bear",
               "occurrence": 0
@@ -3393,7 +3424,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "but for",
+              "text": "for",
               "occurrence": 0
             }
           ]
@@ -3413,7 +3444,8 @@
         },
         {
           "sourceTokens": [
-            3
+            3,
+            4
           ],
           "targetPhrases": [
             {
@@ -3618,12 +3650,6 @@
       "unmappedSource": [
         {
           "tokens": [
-            4
-          ],
-          "reason": "The relative marker is absorbed by “until.”"
-        },
-        {
-          "tokens": [
             13
           ],
           "reason": "Direct-object marker has no English word."
@@ -3634,6 +3660,11 @@
           "text": "is",
           "occurrence": 0,
           "reason": "Supplied copula in the relative."
+        },
+        {
+          "text": "but",
+          "occurrence": 0,
+          "reason": "BSB supplies the contrast after the negatives of 11:19; עַד has no conjunction (rule 14)."
         }
       ]
     },
@@ -4081,10 +4112,15 @@
           ],
           "targetPhrases": [
             {
+              "text": "Is",
+              "occurrence": 0
+            },
+            {
               "text": "too short",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The verb תִּקְצָר “be short” is rendered with a copula and an adjective."
         },
         {
           "sourceTokens": [
@@ -4165,13 +4201,7 @@
           "reason": "“To” is implicit in the direct-object construction “answered Moses.”"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "Is",
-          "occurrence": 0,
-          "reason": "The Hebrew verb “will be short” is rendered by an English adjective with a copula."
-        }
-      ]
+      "unmappedTarget": []
     },
     "11:24": {
       "sourceText": "וַיֵּצֵ֣א מֹשֶׁ֔ה וַיְדַבֵּר֙ אֶל־הָעָ֔ם אֵ֖ת דִּבְרֵ֣י יְהוָ֑ה וַיֶּאֱסֹ֞ף שִׁבְעִ֥ים אִישׁ֙ מִזִּקְנֵ֣י הָעָ֔ם וַֽיַּעֲמֵ֥ד אֹתָ֖ם סְבִיבֹ֥ת הָאֹֽהֶל׃",
@@ -5128,21 +5158,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "But",
-              "occurrence": 0
-            },
-            {
-              "text": "replied",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -5248,8 +5263,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "and that",
-              "occurrence": 0
+              "text": "that",
+              "occurrence": 1
             }
           ]
         },
@@ -5296,20 +5311,35 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "But",
+              "occurrence": 0
+            },
+            {
+              "text": "replied",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
         {
           "tokens": [
-            1
-          ],
-          "reason": "“To him” is implicit in “replied.”"
-        },
-        {
-          "tokens": [
             15
           ],
           "reason": "Direct-object marker has no English word."
+        },
+        {
+          "tokens": [
+            1
+          ],
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": [
@@ -5317,6 +5347,11 @@
           "text": "were",
           "occurrence": 0,
           "reason": "Supplied copula before “prophets.”"
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB joins the second wish; כִּי has no conjunction (rule 14)."
         },
         {
           "text": "Are",
@@ -6086,24 +6121,19 @@
         },
         {
           "sourceTokens": [
-            14
+            14,
+            15
           ],
           "targetPhrases": [
             {
               "text": "severe",
               "occurrence": 0
             }
-          ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            15
           ],
-          "reason": "“Very” is implicit in the intensive “severe.”"
+          "note": "רַבָּה מְאֹד “very great” is rendered “severe.”"
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": [
         {
           "text": "But",

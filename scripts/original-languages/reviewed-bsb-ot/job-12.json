@@ -232,18 +232,6 @@
         },
         {
           "sourceTokens": [
-            4,
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "am not inferior",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             11
           ],
           "targetPhrases": [
@@ -267,6 +255,29 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "inferior",
+              "occurrence": 0
+            }
+          ],
+          "note": "The participle נֹפֵל \"falling short\" rendered as an adjective (rule 50)."
         }
       ],
       "unmappedSource": [
@@ -298,6 +309,11 @@
           "text": "things",
           "occurrence": 0,
           "reason": "English gives a noun for the referents of the demonstrative."
+        },
+        {
+          "text": "am",
+          "occurrence": 0,
+          "reason": "Supplied copula before the participle rendered as an adjective (rule 50)."
         }
       ]
     },
@@ -570,21 +586,6 @@
         },
         {
           "sourceTokens": [
-            3
-          ],
-          "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 0
-            },
-            {
-              "text": "are secure",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -626,6 +627,21 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
+              "text": "secure",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -634,6 +650,11 @@
           "text": "their",
           "occurrence": 0,
           "reason": "English relates the god to those carrying it."
+        },
+        {
+          "text": "are",
+          "occurrence": 1,
+          "reason": "Supplied copula before the noun בַטֻּחוֹת (rule 14)."
         }
       ]
     },
@@ -648,17 +669,6 @@
           "targetPhrases": [
             {
               "text": "But",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "ask",
               "occurrence": 0
             }
           ]
@@ -728,6 +738,22 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "ask",
+              "occurrence": 0
+            },
+            {
+              "text": "ask",
+              "occurrence": 1
+            }
+          ],
+          "note": "The BSB states the command again for the birds (rule 32)."
         }
       ],
       "unmappedSource": [
@@ -738,13 +764,7 @@
           "reason": "The BSB conveys the force of the entreaty through the direct imperative."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "ask",
-          "occurrence": 1,
-          "reason": "English restates the command to ask as it introduces the birds."
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:8": {
       "sourceText": "א֤וֹ שִׂ֣יחַ לָאָ֣רֶץ וְתֹרֶ֑ךָּ וִֽיסַפְּר֥וּ לְ֝ךָ֗ דְּגֵ֣י הַיָּֽם׃",
@@ -940,12 +960,26 @@
         },
         {
           "sourceTokens": [
-            1,
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "not",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             2
           ],
           "targetPhrases": [
             {
-              "text": "does not know",
+              "text": "does",
+              "occurrence": 0
+            },
+            {
+              "text": "know",
               "occurrence": 0
             }
           ]
@@ -1330,17 +1364,6 @@
         },
         {
           "sourceTokens": [
-            4
-          ],
-          "targetPhrases": [
-            {
-              "text": "He imprisons",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -1352,54 +1375,69 @@
         },
         {
           "sourceTokens": [
-            2,
-            3
+            4,
+            5
           ],
           "targetPhrases": [
             {
-              "text": "cannot be rebuilt",
+              "text": "He imprisons",
+              "occurrence": 0
+            }
+          ],
+          "note": "יִסְגֹּר עַל \"shuts in upon\" (rule 57)."
+        },
+        {
+          "sourceTokens": [
+            2
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
               "occurrence": 0
             }
           ]
         },
         {
           "sourceTokens": [
-            7,
+            3
+          ],
+          "targetPhrases": [
+            {
+              "text": "be rebuilt",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            7
+          ],
+          "targetPhrases": [
+            {
+              "text": "cannot",
+              "occurrence": 1
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             8
           ],
           "targetPhrases": [
             {
-              "text": "cannot be released",
+              "text": "be released",
               "occurrence": 0
             }
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "English imprisons takes a direct object without introducing it with the Hebrew preposition."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "12:15": {
       "sourceText": "הֵ֤ן יַעְצֹ֣ר בַּמַּ֣יִם וְיִבָ֑שׁוּ וִֽ֝ישַׁלְּחֵ֗ם וְיַ֖הַפְכוּ אָֽרֶץ׃",
       "targetText": "If He holds back the waters, they dry up, and if He releases them, they overwhelm the land.",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "If",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             1
@@ -1469,16 +1507,26 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "If",
+              "occurrence": 0
+            },
+            {
+              "text": "if",
+              "occurrence": 0
+            }
+          ],
+          "note": "The BSB states the condition again for the second clause (rule 32)."
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "if",
-          "occurrence": 0,
-          "reason": "English repeats the condition for the second clause."
-        }
-      ]
+      "unmappedTarget": []
     },
     "12:16": {
       "sourceText": "עִ֭מּוֹ עֹ֣ז וְתֽוּשִׁיָּ֑ה ל֝֗וֹ שֹׁגֵ֥ג וּמַשְׁגֶּֽה׃",
@@ -1615,7 +1663,7 @@
               "occurrence": 0
             },
             {
-              "text": "of judges",
+              "text": "judges",
               "occurrence": 0
             }
           ]
@@ -1626,10 +1674,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "makes fools",
+              "text": "makes fools of",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "\"makes fools of\" takes the Hebrew direct object שֹׁפְטִים (rule 55)."
         }
       ],
       "unmappedSource": [],
@@ -1792,28 +1841,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "He deprives",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "of speech",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -1856,6 +1883,33 @@
           "targetPhrases": [
             {
               "text": "takes away",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "He deprives",
+              "occurrence": 0
+            },
+            {
+              "text": "of",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"deprives … of\" takes the Hebrew direct object שָׂפָה (rule 55)."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "speech",
               "occurrence": 0
             }
           ]
@@ -2109,28 +2163,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "He deprives",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "of reason",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             4
           ],
           "targetPhrases": [
@@ -2189,6 +2221,33 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "He deprives",
+              "occurrence": 0
+            },
+            {
+              "text": "of",
+              "occurrence": 0
+            }
+          ],
+          "note": "\"deprives … of\" takes the Hebrew direct object לֵב (rule 55)."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "reason",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [],
@@ -2198,28 +2257,6 @@
       "sourceText": "יְמַֽשְׁשׁוּ־חֹ֥שֶׁךְ וְלֹא־א֑וֹר וַ֝יַּתְעֵ֗ם כַּשִּׁכּֽוֹר׃",
       "targetText": "They grope in the darkness without light; He makes them stagger like drunkards.",
       "groups": [
-        {
-          "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "They grope",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            1
-          ],
-          "targetPhrases": [
-            {
-              "text": "in the darkness",
-              "occurrence": 0
-            }
-          ]
-        },
         {
           "sourceTokens": [
             2
@@ -2260,6 +2297,29 @@
           "targetPhrases": [
             {
               "text": "like drunkards",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "They grope in",
+              "occurrence": 0
+            }
+          ],
+          "note": "A locative \"in\" before the bare noun חֹשֶׁךְ goes with the verb (rule 55)."
+        },
+        {
+          "sourceTokens": [
+            1
+          ],
+          "targetPhrases": [
+            {
+              "text": "the darkness",
               "occurrence": 0
             }
           ]

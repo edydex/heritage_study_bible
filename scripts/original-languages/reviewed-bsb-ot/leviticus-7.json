@@ -1168,6 +1168,7 @@
         },
         {
           "sourceTokens": [
+            13,
             14
           ],
           "targetPhrases": [
@@ -1175,17 +1176,11 @@
               "text": "belongs",
               "occurrence": 0
             }
-          ]
-        }
-      ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            13
           ],
-          "reason": "The repeated dative referring to the priest is expressed once."
+          "note": "The adjacent word is absorbed by the English verb (rule 57)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "7:10": {
@@ -1736,7 +1731,6 @@
         },
         {
           "sourceTokens": [
-            7,
             9
           ],
           "targetPhrases": [
@@ -1758,7 +1752,14 @@
           ]
         }
       ],
-      "unmappedSource": [],
+      "unmappedSource": [
+        {
+          "tokens": [
+            7
+          ],
+          "reason": "The sacrifice term two words away has no English of its own; its sense is in “peace offering” (rule 49)."
+        }
+      ],
       "unmappedTarget": []
     },
     "7:14": {
@@ -2335,6 +2336,7 @@
         },
         {
           "sourceTokens": [
+            1,
             2
           ],
           "targetPhrases": [
@@ -2342,7 +2344,8 @@
               "text": "is eaten",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The infinitive absolute joins its finite verb (rule 8)."
         },
         {
           "sourceTokens": [
@@ -2556,14 +2559,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The Hebrew verbal reinforcement is implicit in the condition built around “is eaten”."
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "7:19": {
@@ -2814,7 +2810,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "belongs to the LORD",
+              "text": "to the LORD",
               "occurrence": 0
             }
           ]
@@ -2877,7 +2873,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "belongs",
+          "occurrence": 0,
+          "reason": "Supplied verb; the possessive ל is rendered “to”."
+        }
+      ]
     },
     "7:21": {
       "sourceText": "וְנֶ֜פֶשׁ כִּֽי־תִגַּ֣ע בְּכָל־טָמֵ֗א בְּטֻמְאַ֤ת אָדָם֙ א֣וֹ׀ בִּבְהֵמָ֣ה טְמֵאָ֗ה א֚וֹ בְּכָל־שֶׁ֣קֶץ טָמֵ֔א וְאָכַ֛ל מִבְּשַׂר־זֶ֥בַח הַשְּׁלָמִ֖ים אֲשֶׁ֣ר לַיהוָ֑ה וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵעַמֶּֽיהָ׃",
@@ -3088,7 +3090,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "belongs to the LORD",
+              "text": "to the LORD",
               "occurrence": 0
             }
           ]
@@ -3139,7 +3141,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "belongs",
+          "occurrence": 0,
+          "reason": "Supplied verb; the possessive ל is rendered “to”."
+        }
+      ]
     },
     "7:22": {
       "sourceText": "וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃",
@@ -3625,7 +3633,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "who eats it",
+              "text": "who eats",
               "occurrence": 0
             }
           ]
@@ -3643,7 +3651,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "it",
+          "occurrence": 0,
+          "reason": "Supplied object of “eats” (rule 27)."
+        }
+      ]
     },
     "7:26": {
       "sourceText": "וְכָל־דָּם֙ לֹ֣א תֹאכְל֔וּ בְּכֹ֖ל מוֹשְׁבֹתֵיכֶ֑ם לָע֖וֹף וְלַבְּהֵמָֽה׃",
@@ -4499,6 +4513,7 @@
         },
         {
           "sourceTokens": [
+            8,
             9
           ],
           "targetPhrases": [
@@ -4506,7 +4521,8 @@
               "text": "shall have",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "The possessive לוֹ with the verb is rendered “shall have”."
         },
         {
           "sourceTokens": [
@@ -4548,12 +4564,6 @@
             1
           ],
           "reason": "The object marker has no English counterpart."
-        },
-        {
-          "tokens": [
-            8
-          ],
-          "reason": "The beneficiary of the Hebrew possessive is expressed as the subject of “shall have”."
         }
       ],
       "unmappedTarget": []
@@ -5275,12 +5285,22 @@
         },
         {
           "sourceTokens": [
-            5,
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "on Mount",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             6
           ],
           "targetPhrases": [
             {
-              "text": "on Mount Sinai",
+              "text": "Sinai",
               "occurrence": 0
             }
           ]
@@ -5354,12 +5374,22 @@
         },
         {
           "sourceTokens": [
-            16,
+            16
+          ],
+          "targetPhrases": [
+            {
+              "text": "in the Wilderness",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
             17
           ],
           "targetPhrases": [
             {
-              "text": "in the Wilderness of Sinai",
+              "text": "of Sinai",
               "occurrence": 0
             }
           ]

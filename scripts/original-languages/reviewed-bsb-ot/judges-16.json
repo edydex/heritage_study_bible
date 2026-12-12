@@ -947,7 +947,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and subdue him",
+              "text": "subdue him",
               "occurrence": 0
             }
           ]
@@ -1037,6 +1037,11 @@
           "text": "shekels",
           "occurrence": 0,
           "reason": "Conventional unit supplied with the stated weight of silver."
+        },
+        {
+          "text": "and",
+          "occurrence": 3,
+          "reason": "Supplied conjunction; לְעַנֹּתוֹ is a purpose infinitive with no ו (rule 14)."
         }
       ]
     },
@@ -1709,7 +1714,8 @@
         },
         {
           "sourceTokens": [
-            18
+            18,
+            19
           ],
           "targetPhrases": [
             {
@@ -1717,21 +1723,11 @@
               "occurrence": 0
             },
             {
-              "text": "unknown",
+              "text": "remained unknown",
               "occurrence": 0
             }
-          ]
-        },
-        {
-          "sourceTokens": [
-            19
           ],
-          "targetPhrases": [
-            {
-              "text": "remained",
-              "occurrence": 0
-            }
-          ]
+          "note": "וְלֹא נוֹדַע (and was not known) is rendered “remained unknown”."
         },
         {
           "sourceTokens": [
@@ -2040,7 +2036,9 @@
         },
         {
           "sourceTokens": [
-            9
+            9,
+            10,
+            11
           ],
           "targetPhrases": [
             {
@@ -2051,7 +2049,8 @@
               "text": "been used",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "נַעֲשָׂה בָהֶם מְלָאכָה (work has been done with them) is rendered “have been used”."
         },
         {
           "sourceTokens": [
@@ -2108,13 +2107,6 @@
             1
           ],
           "reason": "The addressee is established by the dialogue."
-        },
-        {
-          "tokens": [
-            10,
-            11
-          ],
-          "reason": "Working with the ropes is expressed by the passive predicate about their prior use."
         }
       ],
       "unmappedTarget": []
@@ -4035,7 +4027,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "as I did before",
+              "text": "as",
+              "occurrence": 0
+            },
+            {
+              "text": "before",
               "occurrence": 0
             }
           ]
@@ -4144,6 +4140,11 @@
           "text": "Samson",
           "occurrence": 1,
           "reason": "Supplied name identifying the implied subject of waking."
+        },
+        {
+          "text": "I did",
+          "occurrence": 0,
+          "reason": "Supplied subject and verb standing for the escape (rule 34)."
         }
       ]
     },
@@ -4291,7 +4292,7 @@
               "occurrence": 0
             }
           ],
-          "note": "Qere הָאֲסוּרִים differs from written האסירים. The BSB renders the whole expression for the place where prisoners are held."
+          "note": "Written האסירים, read הָאֲסוּרִים (both “the prisoners”); BSB renders בֵּית with it as “the prison”."
         }
       ],
       "unmappedSource": [
@@ -5446,17 +5447,6 @@
         },
         {
           "sourceTokens": [
-            5
-          ],
-          "targetPhrases": [
-            {
-              "text": "Lord",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             6
           ],
           "targetPhrases": [
@@ -5518,17 +5508,6 @@
           "targetPhrases": [
             {
               "text": "once more",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            14
-          ],
-          "targetPhrases": [
-            {
-              "text": "God",
               "occurrence": 0
             }
           ]
@@ -5614,6 +5593,28 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            5
+          ],
+          "targetPhrases": [
+            {
+              "text": "O Lord",
+              "occurrence": 0
+            }
+          ]
+        },
+        {
+          "sourceTokens": [
+            14
+          ],
+          "targetPhrases": [
+            {
+              "text": "O God",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -5630,18 +5631,7 @@
           "reason": "The second request marker is expressed once in “please”."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "Supplied first vocative marker."
-        },
-        {
-          "text": "O",
-          "occurrence": 1,
-          "reason": "Supplied second vocative marker."
-        }
-      ]
+      "unmappedTarget": []
     },
     "16:29": {
       "sourceText": "וַיִּלְפֹּ֨ת שִׁמְשׁ֜וֹן אֶת־שְׁנֵ֣י׀ עַמּוּדֵ֣י הַתָּ֗וֶךְ אֲשֶׁ֤ר הַבַּ֙יִת֙ נָכ֣וֹן עֲלֵיהֶ֔ם וַיִּסָּמֵ֖ךְ עֲלֵיהֶ֑ם אֶחָ֥ד בִּימִינ֖וֹ וְאֶחָ֥ד בִּשְׂמֹאלֽוֹ׃",

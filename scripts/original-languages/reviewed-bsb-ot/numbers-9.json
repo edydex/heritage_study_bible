@@ -605,25 +605,16 @@
         },
         {
           "sourceTokens": [
-            12
-          ],
-          "targetPhrases": [
-            {
-              "text": "everything",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
+            12,
             13
           ],
           "targetPhrases": [
             {
-              "text": "just as",
+              "text": "everything just as",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "כְּכֹל אֲשֶׁר together: “everything” for כֹּל, “just as” for the כ with אֲשֶׁר."
         },
         {
           "sourceTokens": [
@@ -1134,17 +1125,6 @@
       "groups": [
         {
           "sourceTokens": [
-            0
-          ],
-          "targetPhrases": [
-            {
-              "text": "replied",
-              "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
             2
           ],
           "targetPhrases": [
@@ -1219,6 +1199,17 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            0
+          ],
+          "targetPhrases": [
+            {
+              "text": "replied",
+              "occurrence": 0
+            }
+          ]
         }
       ],
       "unmappedSource": [
@@ -1226,7 +1217,7 @@
           "tokens": [
             1
           ],
-          "reason": "“To them” is implicit in the English “replied.”"
+          "reason": "The addressee is not rendered after the speech verb."
         }
       ],
       "unmappedTarget": []
@@ -1300,7 +1291,8 @@
       "groups": [
         {
           "sourceTokens": [
-            0
+            0,
+            1
           ],
           "targetPhrases": [
             {
@@ -1482,12 +1474,6 @@
         }
       ],
       "unmappedSource": [
-        {
-          "tokens": [
-            1
-          ],
-          "reason": "The addressee preposition is implicit in the English transitive “tell.”"
-        },
         {
           "tokens": [
             4
@@ -1781,7 +1767,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "its statutes",
+              "text": "statutes",
               "occurrence": 0
             }
           ]
@@ -1792,10 +1778,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "the Passover",
-              "occurrence": 0
+              "text": "its",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB refers to the Passover, named before, by a pronoun."
         },
         {
           "sourceTokens": [
@@ -1807,6 +1794,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            13
+          ],
+          "targetPhrases": [
+            {
+              "text": "the Passover",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB names the Passover for the suffixed object marker אֹתוֹ (rule 36)."
         }
       ],
       "unmappedSource": [
@@ -1815,12 +1814,6 @@
             6
           ],
           "reason": "The second “not” is shared in the English prohibition."
-        },
-        {
-          "tokens": [
-            13
-          ],
-          "reason": "The pronoun is implicit in the BSB reference to the Passover."
         }
       ],
       "unmappedTarget": []

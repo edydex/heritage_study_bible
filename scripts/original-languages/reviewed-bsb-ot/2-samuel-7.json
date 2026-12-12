@@ -121,7 +121,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "around him",
+              "text": "around",
               "occurrence": 0
             }
           ]
@@ -135,7 +135,13 @@
           "reason": "BSB expresses the opening narrative formula as a temporal clause."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "him",
+          "occurrence": 1,
+          "reason": "Supplied; מִסָּבִיב has no suffix (rule 27)."
+        }
+      ]
     },
     "7:2": {
       "sourceText": "וַיֹּ֤אמֶר הַמֶּ֙לֶךְ֙ אֶל־נָתָ֣ן הַנָּבִ֔יא רְאֵ֣ה נָ֔א אָנֹכִ֥י יוֹשֵׁ֖ב בְּבֵ֣ית אֲרָזִ֑ים וַֽאֲרוֹן֙ הָֽאֱלֹהִ֔ים יֹשֵׁ֖ב בְּת֥וֹךְ הַיְרִיעָֽה׃",
@@ -868,7 +874,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "as My dwelling",
+              "text": "as",
+              "occurrence": 0
+            },
+            {
+              "text": "dwelling",
               "occurrence": 0
             }
           ]
@@ -935,7 +945,13 @@
           "reason": "Direct-object marker."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "My",
+          "occurrence": 0,
+          "reason": "Supplied possessive; מִשְׁכָּן has no suffix (rule 28)."
+        }
+      ]
     },
     "7:7": {
       "sourceText": "בְּכֹ֥ל אֲשֶֽׁר־הִתְהַלַּכְתִּי֮ בְּכָל־בְּנֵ֣י יִשְׂרָאֵל֒ הֲדָבָ֣ר דִּבַּ֗רְתִּי אֶת־אַחַד֙ שִׁבְטֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁ֣ר צִוִּ֗יתִי לִרְע֛וֹת אֶת־עַמִּ֥י אֶת־יִשְׂרָאֵ֖ל לֵאמֹ֑ר לָ֛מָּה לֹֽא־בְנִיתֶ֥ם לִ֖י בֵּ֥ית אֲרָזִֽים׃",
@@ -1655,7 +1671,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "so that they may dwell in",
+              "text": "so that they may dwell",
               "occurrence": 0
             }
           ]
@@ -1666,7 +1682,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "a place of their own",
+              "text": "in a place of their own",
               "occurrence": 0
             }
           ]
@@ -1721,7 +1737,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "as they did",
+              "text": "as",
               "occurrence": 0
             }
           ]
@@ -1791,7 +1807,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "they did",
+          "occurrence": 0,
+          "reason": "A supplied pro-verb; כַּאֲשֶׁר בָּרִאשׁוֹנָה has no verb (rule 34)."
+        }
+      ]
     },
     "7:11": {
       "sourceText": "וּלְמִן־הַיּ֗וֹם אֲשֶׁ֨ר צִוִּ֤יתִי שֹֽׁפְטִים֙ עַל־עַמִּ֣י יִשְׂרָאֵ֔ל וַהֲנִיחֹ֥תִי לְךָ֖ מִכָּל־אֹיְבֶ֑יךָ וְהִגִּ֤יד לְךָ֙ יְהוָ֔ה כִּי־בַ֖יִת יַעֲשֶׂה־לְּךָ֥ יְהוָֽה׃",
@@ -2042,7 +2064,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "And when",
+              "text": "when",
               "occurrence": 0
             }
           ]
@@ -2200,7 +2222,13 @@
           "reason": "Direct-object markers."
         }
       ],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "And",
+          "occurrence": 0,
+          "reason": "No ו stands before כִּי (rule 14)."
+        }
+      ]
     },
     "7:13": {
       "sourceText": "ה֥וּא יִבְנֶה־בַּ֖יִת לִשְׁמִ֑י וְכֹנַנְתִּ֛י אֶת־כִּסֵּ֥א מַמְלַכְתּ֖וֹ עַד־עוֹלָֽם׃",
@@ -3473,7 +3501,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "to Your servant",
+              "text": "Your servant",
               "occurrence": 0
             }
           ]
@@ -3513,6 +3541,10 @@
             {
               "text": "revealed",
               "occurrence": 0
+            },
+            {
+              "text": "to",
+              "occurrence": 1
             }
           ]
         }
@@ -4718,20 +4750,12 @@
             {
               "text": "have revealed",
               "occurrence": 0
-            }
-          ]
-        },
-        {
-          "sourceTokens": [
-            8
-          ],
-          "targetPhrases": [
+            },
             {
               "text": "to",
               "occurrence": 0
             }
-          ],
-          "note": "BSB renders the idiomatic disclosure to the ear as a recipient."
+          ]
         },
         {
           "sourceTokens": [
@@ -4765,6 +4789,12 @@
             22
           ],
           "reason": "Direct-object markers."
+        },
+        {
+          "tokens": [
+            8
+          ],
+          "reason": "The ear of “uncovered the ear” is in the English “revealed to” (rule 49)."
         }
       ],
       "unmappedTarget": [
@@ -4822,6 +4852,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            4
+          ],
+          "targetPhrases": [
+            {
+              "text": "are",
+              "occurrence": 0
+            }
+          ],
+          "note": "הוּא serves as the copula (rule 35)."
         },
         {
           "sourceTokens": [
@@ -4926,24 +4968,12 @@
       "unmappedSource": [
         {
           "tokens": [
-            4
-          ],
-          "reason": "BSB expresses the pair of pronouns with the first You."
-        },
-        {
-          "tokens": [
             12
           ],
           "reason": "Direct-object marker."
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "are",
-          "occurrence": 0,
-          "reason": "BSB supplies the nominal copula."
-        }
-      ]
+      "unmappedTarget": []
     },
     "7:29": {
       "sourceText": "וְעַתָּ֗ה הוֹאֵל֙ וּבָרֵךְ֙ אֶת־בֵּ֣ית עַבְדְּךָ֔ לִהְי֥וֹת לְעוֹלָ֖ם לְפָנֶ֑יךָ כִּֽי־אַתָּ֞ה אֲדֹנָ֤י יְהוִה֙ דִּבַּ֔רְתָּ וּמִבִּרְכָ֣תְךָ֔ יְבֹרַ֥ךְ בֵּֽית־עַבְדְּךָ֖ לְעוֹלָֽם׃",

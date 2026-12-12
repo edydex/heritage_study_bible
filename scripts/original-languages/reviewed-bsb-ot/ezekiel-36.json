@@ -150,20 +150,14 @@
           ],
           "targetPhrases": [
             {
-              "text": "mountains",
-              "occurrence": 1
+              "text": "O mountains",
+              "occurrence": 0
             }
           ]
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        }
-      ]
+      "unmappedTarget": []
     },
     "36:2": {
       "sourceText": "כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה יַ֣עַן אָמַ֧ר הָאוֹיֵ֛ב עֲלֵיכֶ֖ם הֶאָ֑ח וּבָמ֣וֹת עוֹלָ֔ם לְמֽוֹרָשָׁ֖ה הָ֥יְתָה לָּֽנוּ׃",
@@ -431,9 +425,14 @@
           "targetPhrases": [
             {
               "text": "you",
+              "occurrence": 0
+            },
+            {
+              "text": "you",
               "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states the shared object אֶתְכֶם with both verbs (rule 32)."
         },
         {
           "sourceTokens": [
@@ -597,11 +596,6 @@
           "text": "that",
           "occurrence": 0,
           "reason": "supplied conjunction"
-        },
-        {
-          "text": "you",
-          "occurrence": 0,
-          "reason": "first English object supplied before the shared Hebrew object"
         },
         {
           "text": "their",
@@ -840,7 +834,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "mountains",
+              "text": "O mountains",
               "occurrence": 0
             }
           ]
@@ -918,11 +912,6 @@
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
         {
           "text": "you",
           "occurrence": 0,
@@ -1223,7 +1212,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and utter contempt",
+              "text": "utter contempt",
               "occurrence": 0
             }
           ]
@@ -1253,6 +1242,11 @@
           "text": "became",
           "occurrence": 0,
           "reason": "supplied by the English result clause"
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "BSB joins the two phrases with \"and\"; בִּשְׁאָט has no ו (rule 14)."
         }
       ]
     },
@@ -1815,7 +1809,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "mountains",
+              "text": "O mountains",
               "occurrence": 0
             }
           ]
@@ -1860,11 +1854,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
-        },
         {
           "text": "home",
           "occurrence": 0,
@@ -2076,20 +2065,29 @@
           ],
           "targetPhrases": [
             {
-              "text": "in its entirety",
+              "text": "in",
+              "occurrence": 0
+            },
+            {
+              "text": "entirety",
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             6
           ],
-          "reason": "repeated quantifier already rendered at the first occurrence"
+          "targetPhrases": [
+            {
+              "text": "its",
+              "occurrence": 0
+            }
+          ],
+          "note": "The suffix of the repeated כֻּלֹּה (all of it) is \"its\" (rules 16, 42)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "36:11": {
@@ -2103,6 +2101,10 @@
           "targetPhrases": [
             {
               "text": "I will fill",
+              "occurrence": 0
+            },
+            {
+              "text": "with",
               "occurrence": 0
             }
           ]
@@ -2212,7 +2214,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "with people",
+              "text": "people",
               "occurrence": 0
             }
           ]
@@ -2264,7 +2266,11 @@
           ],
           "targetPhrases": [
             {
-              "text": "and I will make you prosper",
+              "text": "and I will make",
+              "occurrence": 0
+            },
+            {
+              "text": "prosper",
               "occurrence": 0
             }
           ]
@@ -2276,6 +2282,11 @@
           "text": "am",
           "occurrence": 0,
           "reason": "supplied copula"
+        },
+        {
+          "text": "you",
+          "occurrence": 3,
+          "reason": "BSB supplies the object; וְהֵטִבֹתִי has no suffix (rule 27)."
         }
       ]
     },
@@ -2551,7 +2562,8 @@
               "text": "You",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written אתי; read אָתְּ; both mean \"you\", which BSB renders."
         },
         {
           "sourceTokens": [
@@ -2592,7 +2604,8 @@
               "text": "your nation",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written גויך (your nation); BSB follows the written form against the qere גּוֹיַיִךְ (your nations)."
         }
       ],
       "unmappedSource": [
@@ -2720,7 +2733,8 @@
               "text": "your nation",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וגויך (and your nation); BSB follows the written form against the qere וְגוֹיַיִךְ (and your nations)."
         },
         {
           "sourceTokens": [
@@ -2735,7 +2749,8 @@
               "text": "of its children",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written תכשלי (cause to stumble); read תְשַׁכְּלִי (bereave), which BSB renders."
         }
       ],
       "unmappedSource": [
@@ -2940,7 +2955,8 @@
               "text": "your nation",
               "occurrence": 0
             }
-          ]
+          ],
+          "note": "Written וגויך (and your nation); BSB follows the written form against the qere וְגוֹיַיִךְ (and your nations)."
         },
         {
           "sourceTokens": [
@@ -3269,8 +3285,13 @@
             {
               "text": "because of",
               "occurrence": 0
+            },
+            {
+              "text": "because",
+              "occurrence": 1
             }
-          ]
+          ],
+          "note": "BSB states עַל (because of) again before the second clause (rule 32)."
         },
         {
           "sourceTokens": [
@@ -3322,6 +3343,10 @@
           ],
           "targetPhrases": [
             {
+              "text": "and",
+              "occurrence": 0
+            },
+            {
               "text": "with their idols",
               "occurrence": 0
             }
@@ -3332,10 +3357,6 @@
             10
           ],
           "targetPhrases": [
-            {
-              "text": "and",
-              "occurrence": 0
-            },
             {
               "text": "they had defiled it",
               "occurrence": 0
@@ -3351,13 +3372,7 @@
           "reason": "relative implicit before the English clause"
         }
       ],
-      "unmappedTarget": [
-        {
-          "text": "because",
-          "occurrence": 1,
-          "reason": "supplied repetition of the cause"
-        }
-      ]
+      "unmappedTarget": []
     },
     "36:19": {
       "sourceText": "וָאָפִ֤יץ אֹתָם֙ בַּגּוֹיִ֔ם וַיִּזָּר֖וּ בָּאֲרָצ֑וֹת כְּדַרְכָּ֥ם וְכַעֲלִילוֹתָ֖ם שְׁפַטְתִּֽים׃",
@@ -3760,8 +3775,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "to which",
-              "occurrence": 0
+              "text": "which",
+              "occurrence": 1
             }
           ]
         },
@@ -3775,16 +3790,21 @@
               "occurrence": 0
             }
           ]
-        }
-      ],
-      "unmappedSource": [
+        },
         {
-          "tokens": [
+          "sourceTokens": [
             11
           ],
-          "reason": "resumptive location implicit in to which"
+          "targetPhrases": [
+            {
+              "text": "to",
+              "occurrence": 0
+            }
+          ],
+          "note": "שָׁמָּה carries the directional ending \"to\" (rule 60)."
         }
       ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "36:22": {
@@ -4021,8 +4041,8 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
-              "occurrence": 1
+              "text": "O house",
+              "occurrence": 0
             }
           ]
         },
@@ -4062,11 +4082,6 @@
           "text": "that",
           "occurrence": 1,
           "reason": "supplied relative in the cleft"
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
         }
       ]
     },
@@ -4279,6 +4294,18 @@
               "occurrence": 0
             }
           ]
+        },
+        {
+          "sourceTokens": [
+            6
+          ],
+          "targetPhrases": [
+            {
+              "text": "the name",
+              "occurrence": 0
+            }
+          ],
+          "note": "BSB renders the relative אֲשֶׁר by the noun it refers to (rule 36)."
         }
       ],
       "unmappedSource": [
@@ -4287,20 +4314,9 @@
             1
           ],
           "reason": "unrendered direct-object marker"
-        },
-        {
-          "tokens": [
-            6
-          ],
-          "reason": "relative represented by the English nominal repetition"
         }
       ],
       "unmappedTarget": [
-        {
-          "text": "the name",
-          "occurrence": 0,
-          "reason": "supplied repeated subject of profaning"
-        },
         {
           "text": "am",
           "occurrence": 0,
@@ -4417,7 +4433,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "I will take",
+              "text": "For I will take",
               "occurrence": 0
             }
           ]
@@ -4447,11 +4463,6 @@
       ],
       "unmappedSource": [],
       "unmappedTarget": [
-        {
-          "text": "For",
-          "occurrence": 0,
-          "reason": "supplied connective"
-        },
         {
           "text": "back",
           "occurrence": 0,
@@ -5115,7 +5126,8 @@
         },
         {
           "sourceTokens": [
-            4
+            4,
+            5
           ],
           "targetPhrases": [
             {
@@ -5214,14 +5226,7 @@
           ]
         }
       ],
-      "unmappedSource": [
-        {
-          "tokens": [
-            5
-          ],
-          "reason": "direction implicit in summon"
-        }
-      ],
+      "unmappedSource": [],
       "unmappedTarget": []
     },
     "36:30": {
@@ -5693,7 +5698,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "house",
+              "text": "O house",
               "occurrence": 0
             }
           ]
@@ -5710,11 +5715,6 @@
           "text": "that",
           "occurrence": 0,
           "reason": "supplied relative in the cleft"
-        },
-        {
-          "text": "O",
-          "occurrence": 0,
-          "reason": "English vocative marker"
         }
       ]
     },
@@ -6105,7 +6105,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and inhabited",
+              "text": "inhabited",
               "occurrence": 0
             }
           ]
@@ -6160,6 +6160,11 @@
           "text": "are now",
           "occurrence": 0,
           "reason": "supplied copula and time expression"
+        },
+        {
+          "text": "and",
+          "occurrence": 1,
+          "reason": "BSB joins the predicates with \"and\"; יָשָׁבוּ has no ו (rule 14)."
         }
       ]
     },
@@ -6287,7 +6292,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and I have replanted",
+              "text": "I have replanted",
               "occurrence": 0
             }
           ]
@@ -6354,6 +6359,11 @@
           "text": "it",
           "occurrence": 0,
           "reason": "supplied English object"
+        },
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB joins the clauses with \"and\"; נָטַעְתִּי has no ו (rule 14)."
         }
       ]
     },
@@ -6466,7 +6476,7 @@
           ],
           "targetPhrases": [
             {
-              "text": "and do",
+              "text": "do",
               "occurrence": 0
             }
           ]
@@ -6528,7 +6538,13 @@
         }
       ],
       "unmappedSource": [],
-      "unmappedTarget": []
+      "unmappedTarget": [
+        {
+          "text": "and",
+          "occurrence": 0,
+          "reason": "BSB joins the infinitive with \"and\"; לַעֲשׂוֹת has no ו (rule 14)."
+        }
+      ]
     },
     "36:38": {
       "sourceText": "כְּצֹ֣אן קָֽדָשִׁ֗ים כְּצֹ֤אן יְרוּשָׁלִַ֙ם֙ בְּמ֣וֹעֲדֶ֔יהָ כֵּ֤ן תִּהְיֶ֙ינָה֙ הֶעָרִ֣ים הֶחֳרֵב֔וֹת מְלֵא֖וֹת צֹ֣אן אָדָ֑ם וְיָדְע֖וּ כִּֽי־אֲנִ֥י יְהוָֽה׃",
