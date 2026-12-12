@@ -140,6 +140,10 @@
 
 ## Ready to merge
 
+- UKRK OT, Isaiah complete through both review passes. 1,293 installed verses in 66 chapters. The peer retained 15,281 groups and replaced 185 with 81. Checked 113 registered readings and followed 27. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- Isaiah witness observations for the Hebrew registry owner. The pinned Swete 11:6 names three animals (μοσχάριον καὶ ταῦρος καὶ λέων) and uses βοσκηθήσονται. The Scroll has ימרו and two animals. Ukrainian keeps three in the Hebrew order. At 15:9 Swete prints Δειμών twice, while 1Qisaa 13:16 has דיבון twice and Ukrainian follows the latter. The Ukrainian receipts identify the actual readings. The registry owner can reconcile the two Greek summaries.
+
 - UKRK OT, Jeremiah complete through both review passes. 1,364 installed verses in 52 chapters. The peer retained 19,596 groups and replaced 116 with 57. Checked 83 registered readings and followed 14. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
 
 - UKRK OT, Ezekiel complete through both review passes. 1,273 installed verses in 48 chapters. The peer retained 16,952 groups and replaced 59 with 36. Checked 124 registered readings and followed 20. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
