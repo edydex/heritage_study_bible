@@ -1,0 +1,8 @@
+# Proverbs 7 · UKRK-R first author
+
+I compared all 27 Ukrainian verses with their matching physical OSHB rows. Strict compilation and checking passed with 175 groups, 16 source-gap words and 27 target-gap words. Awaiting independent review.
+
+- 7:2 lacks the separate admonition verified in pinned Swete 7:1a, beginning τίμα τὸν κύριον. The registered decision is source-text. The title of a relative at 7:4, first-person framing at 7:6 and the woman’s repeated descriptions are anchored within their actual lines.
+- In 7:8 the Ukrainian names the road only in the second half. At 7:12 it gives alleys without the Hebrew quantifier every. At 7:13 it does not repeat to him after either the kiss or the statement. 7:20 the time corresponds to the full moon, but the Ukrainian adds the moon’s shining and Hebrew names the house. 7:21 keeps the two descriptions of speech and the two effects separate.
+- 7:22 has exactly two neighboring Greek similes in Ukrainian. The dog to chains follows pinned Swete 7:22 κύων ἐπὶ δεσμούς and is a separate unregistered gap. The deer follows ὡς ἔλαφος in the next physical Swete line, 7:23, so the registered decision is follow-G. Only the deer words and the registry’s Hebrew fool anchor carry that reading; the target’s shot phrase stays separate. The first clause of Ukrainian 7:23 still directly renders the installed Hebrew arrow piercing his liver, with its own anchors.
+- 7:26 separates wounding, felling, and slaying within the two clauses, with the different all and many quantifiers explicit. In 7:27 the added well-worn qualifier and emphasis stay separate from the common descent to the chambers of death.
