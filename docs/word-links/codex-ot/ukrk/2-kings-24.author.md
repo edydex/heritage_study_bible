@@ -1,0 +1,8 @@
+# UKRK-R 2 Kings 24 · author review
+
+I mapped all 20 verses and 280 groups against the installed Hebrew. The displayed and physical refs agree at `2Kgs.24.1`–`2Kgs.24.20`. Compile and installed-source checks pass.
+
+- `2kgs-24-2`, `source-text` at `12E3m`. Ukrainian explicitly makes the LORD the sender of the first raiding bands. Pinned Swete begins καὶ ἀπέστειλεν αὐτῷ without the divine name in that clause, but names the LORD later as the speaker, as does the Hebrew. The latter name stays independently linked in its own clause. At 24:4 Ukrainian describes the victims as innocent people where the Hebrew describes the blood as innocent.
+- In 24:10 the plural Ukrainian verb agrees with the qere עָלוּ anchored to written עלה. At 24:13 Ukrainian gives the temple and palace as the sources of removal without a separate from there. At 24:14 Ukrainian gives the departure into captivity once, before the list of people. The ten thousand still corresponds to the noun's actual numeral and thousand-unit anchors.
+- At 24:15 Ukrainian's notable people agrees with the qere אֵילֵי of written אולי, and the two Babylon destinations stay independently anchored. At 24:16 a single craftsmen category stands for the two named trades. Ukrainian expressly calls the captives strong and brave while Hebrew names strength and engagement in war. I preserved the stronger battle-activity wording as a source gap rather than treating bravery as that action.
+- At 24:18 Ukrainian's Hamutal follows the qere of written חמיטל. Its birth, reign and maternal details remain separate. At 24:20 the source gives divine anger as the reason for events. Ukrainian makes the anger itself the subject; the divine name, locations, rejection and Zedekiah's subsequent rebellion remain linkable.

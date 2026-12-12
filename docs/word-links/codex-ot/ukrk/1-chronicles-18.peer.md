@@ -1,0 +1,3 @@
+### 1 Chronicles 18 independent peer pass
+
+Read all 17 paired rows. Confirmed that main Swete in 18:6 explicitly has a garrison. The Ukrainian garrison agrees and remains witness-only, while the actual Hebrew garrison in 18:13 is linked in its own row. In 18:10 the different Joram and Hadoram forms remain separate at this locus, and Ukrainian explicit bringing does not have a Hebrew verb. Swete in 18:16 gives Ahimelech, unlike the Hebrew Abimelech, and both unchanged genealogical elements remain linked. In 18:4 kept the Hebrew hamstringing verb distinct from the Ukrainian breaking verb and separated its cavalry and infantry quantities. Strict chapter validation passed.

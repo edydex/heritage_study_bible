@@ -1,0 +1,3 @@
+# Psalm 10 · UKRK Old Testament author review
+
+Reviewed all 18 installed verses. Combined the two words of “why” at 10:13 and kept the successive clause relations in their own groups. At 10:5 the singular Ukrainian road is consistent with written דרכו against plural qere דְרָכָיו; the installed anchor remains in place. At 10:10 the native written ודכה and qere יִדְכֶּה stand behind the crouching clause. The Ukrainian “нещасні” renders the referent covered by the written חלכאים and expanded qere חֵיל כָּאִים. Its explicit claws extend the lion image instead of rendering the native power expression and remain unlinked. At 10:12 the target word for the needy is closer to written עניים than to the qere עֲנָוִים. Strict compile and check passed.

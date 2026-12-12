@@ -1,0 +1,6 @@
+# UKRK-R Deuteronomy 9 · independent review
+
+I checked all 29 Ukrainian verses and the corresponding physical Deut.9.1–29 refs against the installed Hebrew. Compile and source checks pass with 453 groups, 15 Hebrew gaps and 36 Ukrainian gaps.
+
+- In 9:4 Ukrainian says destruction instead of driving out and independently switches to first person in the final spatial phrase. I kept the shared spatial expression and separated the changed verb and pronoun. At 9:6 Ukrainian says as a dwelling rather than to possess it. At 9:21 Ukrainian explicitly says the pieces became dust where the Hebrew describes their fineness. The crushing, grinding and dust retain their own anchors and the differing descriptions are explicit gaps.
+- In 9:12 the Ukrainian cast image lacks the calf noun printed in the Dublin Samaritan text. At 9:16 Ukrainian and Hebrew both include the calf, while Swete gives the molten thing alone. In 9:24 Ukrainian and Hebrew both give the first person for knowing, where Dublin gives the third person and Swete the passive. All three registered decisions remain source-text. [Pinned Swete Deuteronomy main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg005/tlg0527.tlg005.1st1K-grc1.xml) · [CACCHT Samaritan dataset 7.5.0](https://github.com/DT-UCPH/sp/tree/master/tf/7.5.0)

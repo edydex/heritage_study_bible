@@ -1,0 +1,11 @@
+# 1 Kings 7 · UKRK-R first author
+
+All 51 Ukrainian verses were aligned against the same-numbered installed OSHB display and physical references. Compile and strict check passed with 673 groups, 81 explicitly unmatched Hebrew tokens and 123 explicitly unmatched target tokens. Awaiting independent semantic review.
+
+- 7:2 keeps four pillar rows as Hebrew. Swete relocates the royal structures after the furnishings, at 7:39 using `τριῶν` (three). The Ukrainian changes the building's forest name into a material description; the forest and cedar terms are not treated as equivalents.
+- 7:5 keeps doorposts against the alternate openings/windows of G7:42 `αἱ χῶραι`. 7:7 names ceiling where the Hebrew prints floor a second time.
+- 7:15 Ukrainian makes the twelve-cubit measure apply to both pillars. Hebrew expressly gives the second pillar. Swete 7:3 gives fourteen, thickness and hollow details, then the second pillar likewise. The common circumference action remains linked without choosing the alternate whole clause.
+- 7:17 keeps both sevens against the two occurrences of `δίκτυον` in G7:5. 7:18 keeps the Hebrew pillars in the first clause and additionally specifies two rows of pomegranates, without the Swete 7:6 bronze qualifier. In the second clause Ukrainian gives pillars where Hebrew gives pomegranates, but no counterpart occurs in pinned G7:6. Both registered decisions remain uncertain.
+- 7:20 links the qere network noun and leaves an omitted bulge explicitly unlinked. 7:23 links the qere cord. 7:27 retains the true ten-versus-four length difference in separate gaps. 7:36 Ukrainian corners are distinct from the panels given by the Hebrew qere.
+- 7:40 gives kettles as the registered `τοὺς λέβητας` in G7:26 rather than the Hebrew washbasins. Q 4Q54 f5 line 12 likewise has unbracketed `הסי`, followed by damaged `ר#` and reconstructed `ות`. The exact Ukrainian word attaches to the complete Greek alternate and sprinklers are an independent target gap.
+- 7:42 leaves the explicitly omitted two rows and the Hebrew capital globes separate from Ukrainian cords. 7:45 links the Hebrew demonstrative through the qere. 7:50 separates Hebrew door hardware from Ukrainian curtains, while linking the door and material terms.

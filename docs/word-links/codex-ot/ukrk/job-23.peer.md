@@ -1,0 +1,3 @@
+### Job 23 independent semantic review
+
+Checked all 17 installed pairs. In pinned Swete 23:2 the hand above the groaning is his. Hebrew names my hand, and Ukrainian names my sufferings, so the affected wording remains uncertain. In 23:12 Ukrainian uses my ordinances in the comparison. The Greek gives in my bosom instead, so the Hebrew-side decision stays in place. At 23:17 kept the explicit Ukrainian active agent separate from the shared action and first-person patient. The different time and cause of the darkness remain distinct. Strict compile and installed-source check passed all 17 verses.

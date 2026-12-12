@@ -1,0 +1,6 @@
+# UKRK-R Deuteronomy 12 · independent review
+
+I checked all 32 UKRK-R verses against the installed Hebrew. Display and physical references agree through 12:31. Display 12:32 uses physical Deut.13.1. Compile and source checks pass with 480 groups, 30 Hebrew gaps and 24 Ukrainian gaps.
+
+- In 12:29 Ukrainian gives expulsion three times. The Hebrew first says cutting off the nations, then uses the dispossession root at both of the later places. I separated the first action and retained both later links. At 12:31 I linked the relative directly to the Ukrainian relative, and linked both words of the Ukrainian “hateful to him” expression to the Hebrew hatred predicate.
+- The paired eating verbs and clauses retain separate occurrences wherever Ukrainian prints them. In 12:11 the Ukrainian name being hallowed remains distinct from the Hebrew name being made to dwell. In 12:26 Ukrainian has no additional invocation-of-the-name purpose, exactly the named variant present in pinned Swete. The registered choice stays source-text. [Pinned Swete Deuteronomy main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg005/tlg0527.tlg005.1st1K-grc1.xml)

@@ -1,0 +1,3 @@
+### Exodus 7 independent semantic review
+
+Reviewed all 25 installed pairs and checked every link and gap. Ukrainian 7:7 uses seventy-three for Aaron. Installed Hebrew, Dublin and pinned Swete's printed Aaron count give eighty-three, so just the differing tens remains separately unlinked in each language. In 7:13 Ukrainian adds the Lord as explicit agent in the hardening clause. The different causative form is still about the heart hardening. At 7:20 Ukrainian has Aaron taking the staff into his hand, while the Hebrew describes lifting it. Checked the several independent water and river mentions. Corrected bare direct-object markers. Strict compilation and installed source checks passed 25 verses and 335 groups.

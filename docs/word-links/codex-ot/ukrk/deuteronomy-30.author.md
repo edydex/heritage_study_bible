@@ -1,0 +1,7 @@
+# UKRK-R Deuteronomy 30 · first-author review
+
+I checked all 20 Ukrainian verses against matching physical Deut.30.1–20 refs. Compile and source checks pass with 291 groups, 29 Hebrew gaps and 24 Ukrainian gaps. Independent review is pending.
+
+- In 30:3 Ukrainian's “again” corresponds to the second return word, distinct from the initial return from captivity. The repeated sources of heart, soul, voice and each of the produce terms keep individual anchors where Ukrainian prints them. At 30:10 the separate statutes and the entire written-in-the-book qualification are absent in Ukrainian. The pinned Greek includes the qualification and an expanded list.
+- The two deliberations in 30:12–13 keep each heaven and sea occurrence, the preparatory action, obtaining the law and hearing it as distinct links. In 30:16 Ukrainian starts with the command participle and omits the Greek conditional prefix ἐὰν εἰσακούσῃς τὰς ἐντολάς. The registered addition is source-text, while the subsequent commands have their own source anchors. [Pinned Swete Deuteronomy main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg005/tlg0527.tlg005.1st1K-grc1.xml)
+- In 30:17 the Hebrew act of bowing has its own gap where Ukrainian gives listening to other gods. In 30:18 Hebrew's adjacent doubled destruction construction corresponds as one group to the Ukrainian warning of inescapable ruin. In 30:19–20 Ukrainian's “in the world” and the Hebrew final “to them” remain separately accounted for.

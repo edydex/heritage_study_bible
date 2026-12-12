@@ -1,0 +1,7 @@
+# 2 Kings 23 · independent second pass
+
+Read all 37 verse pairs and checked all 665 final groups against the installed text. Display and physical Hebrew references run from 2Kgs.23.1 through 2Kgs.23.37. Compile and installed-source check pass.
+
+- In 23:3 the Hebrew pillar and the Ukrainian steps are separate. In 23:4, 6 and 7 the target names Astarte where Hebrew has Asherah. In 23:14 and 15 the target gives a grove where Hebrew names Asherah cult objects. These names are distinct from 23:13, where Hebrew names Ashtoreth and the Ukrainian Astarte is its corresponding form.
+- Independently confirmed both variant decisions. In 23:15 Swete has συνέτριψεν τοὺς λίθους αὐτοῦ, breaking the stones, where Ukrainian retains the Hebrew's burning before grinding. In 23:16 the exact Greek adds the feast and the look at the tomb. It prints only Ἰ for the name at the feast. Ukrainian lacks that expansion and links the shared material without moving words into the variant locus. [Pinned Swete 2 Kings main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg014/tlg0527.tlg014.1st1K-grc1.xml)
+- The written plural sons of Hinnom in 23:10 and the qere forms about reigning and Zebudda in 23:33 and 36 agree with their target renderings. The Ukrainian of 23:33 preserves one gold talent, alongside the local hundred silver talents. Pinned Greek has a hundred gold as well. Compared the separate death and burial details in 2 Chronicles 35. The Megiddo locality and death wording remain attached to Kings.

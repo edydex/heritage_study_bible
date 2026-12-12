@@ -1,0 +1,7 @@
+### Numbers 15 first semantic pass
+
+Mapped all 40 installed Ukrainian verses and checked every word or gap. Ukrainian 15:40 contains all of physical Num.15.41 after the closing words of Num.15.40. Target indices 14–31 link once across the fourteen supplemental words, from 04NpM to 04hYW. Both declarations of the divine name retain their own distinct anchors. No installed Ukrainian 15:41 remains as a separate row.
+
+The measure at 15:5 differs as Ukrainian one hin versus the Hebrew quarter of a hin. At 15:6 Ukrainian counts three tenths of an ephah where Hebrew counts two. The relevant numbers themselves are separate source and target gaps, keeping the units linked. Dublin and pinned Swete independently corroborate the Hebrew amounts in these two verses. At 15:35 Hebrew names the Lord as speaker and Moses as addressee, while Ukrainian names Moses as speaker. The two roles are accounted for as gaps rather than joined. At 15:38 the blue material term links to блават and the repeated corner is absent in Ukrainian. At 15:39 the target describes the eyes and heart enticing the people toward infidelity while Hebrew speaks of the latter pursuing them unfaithfully. There are no active registered variants for these rows.
+
+Strict compilation and exact-source checks passed all 40 verses and 472 groups. [Pinned Swete Numbers main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg004/tlg0527.tlg004.1st1K-grc1.xml) [Samaritan Pentateuch 7.5.0](https://github.com/DT-UCPH/sp/tree/master/tf/7.5.0)

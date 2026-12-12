@@ -1,0 +1,8 @@
+# Judges 1 · independent second pass
+
+I read all 36 installed Hebrew and Ukrainian verses, inspected each link and gap, and independently checked the verse order. Display and physical references agree through `Judg.1.36`. The revised 440 groups pass compile and installed-source checks.
+
+- In 1:6 I added the shared Ukrainian dative possessor to the first corresponding body-part suffix. In 1:22 I separated the Hebrew subject pronoun from the Ukrainian ethical dative. In 1:32 and 1:34 the explicit Ukrainian objects now link to their correct Hebrew verbal suffixes. In 1:35 the note clarifies that the conjunction is present in Ukrainian and the Hebrew determination is implicit.
+- Confirmed all four witness decisions. At 1:14 pinned Swete's ἐπέσεισεν αὐτὴν and Ukrainian both make the man urge the woman. At 1:16 pinned Swete has Ἰοθὸρ and Ukrainian Етра, without a Hebrew personal name at that boundary. Ukrainian also retains Judah as the wilderness qualifier. At 1:18 Ukrainian affirms the capture where pinned Swete explicitly negates it.
+- At 1:7 pinned Swete and Hebrew both count seventy, versus Ukrainian seven. At 1:10 Ukrainian has a different spelling for Ahiman and adds descent from Anak. Pinned Swete names the same member of the group as Ἀχιναὰν and its printed descent construction is incomplete in the local XML. The additional Ukrainian wording remains gapped.
+- At 1:16 pinned Swete names a general people at the final location and Ukrainian specifically names Amalekites. In 1:24 and 1:25 the reversed direction and expanded battle descriptions stay gapped. At 1:27 the Ukrainian lack of Taanach and the written Dor qere anchor both remain in place.

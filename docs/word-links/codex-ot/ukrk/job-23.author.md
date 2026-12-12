@@ -1,0 +1,7 @@
+# UKRK-R Job 23 · first-author review
+
+I checked all 17 Ukrainian verses against matching physical Job.23.1–17. Strict compile and installed-source validation passed with 108 groups, 8 Hebrew-gap words and 45 Ukrainian-gap words. Awaiting independent review.
+
+- At 23:2 Ukrainian gives my sufferings. The native source has my hand, while Swete has ἡ χεὶρ αὐτοῦ, his hand. Ukrainian agrees with the source on first person and changes the noun. The registered decision remains uncertain and the shared comparison and groaning retain their own words. At 23:12 Ukrainian explicitly gives a comparative phrase involving my rules, corresponding to the native word. Swete has ἐν δὲ κόλπῳ μου, in my bosom, and the Ukrainian does not print that. The registered reading is source-text.
+- At 23:3 the wish and each act of knowing, finding and reaching are distinct. Ukrainian explicitly supplies God after the pronoun. At 23:7 Hebrew “there” and the Ukrainian “then” are separate. In 23:8 the meeting and discerning verbs remain distinct, while 23:9 has separate left and right terms on their own anchors. At 23:10 the extra purity adjective remains unlinked after the shared gold comparison.
+- At 23:15 the source's second reference to him is absent after Ukrainian's idiomatic fear expression. In 23:17 the two obscurity terms stay separate. Ukrainian expressly supplies the earlier time and the falling action and repeats the negative. Pinned Swete instead gives a negative knowing expression in its first clause.

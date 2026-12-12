@@ -1,0 +1,6 @@
+# UKRK-R Job 32 · first-author review
+
+I checked all 22 Ukrainian verses against matching physical Job.32.1–22. Compile and source checks pass with 175 groups, 16 Hebrew gaps and 43 Ukrainian gaps. Independent review is pending.
+
+- At 32:1 Ukrainian says Job regarded himself as righteous, agreeing with the native perspective in his own eyes. The pinned Greek instead gives ἐναντίον αὐτῶν, in their view. At 32:19 Ukrainian names a new bag, agreeing with the native new wineskin expression against Swete's φυσητὴρ χαλκέως, a smith's bellows. In the earlier comparison the Ukrainian explicitly adds young wine and a vessel. Both registered decisions remain source-text. [Pinned Swete Job main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg032/tlg0527.tlg032.1st1K-grc1.xml)
+- In 32:2 the two occurrences of wrath retain separate anchors for each clause. In 32:6 Ukrainian gives fear once, including the speech it prevented. The distinct native shrinking back and explicit addressees remain gaps. In 32:14 the first Hebrew negative clause is rephrased as an affirmative hypothetical, so its changed grammar is explicitly separated. At 32:17 the source's my share is absent, and the answer and knowledge expressions remain on their actual words.

@@ -1,0 +1,7 @@
+# UKRK-R Exodus 31 · first-author review
+
+I checked all 18 Ukrainian verses against the actual installed Hebrew. Strict compile and installed-source validation passed with 205 groups, 31 Hebrew-gap words and 17 Ukrainian-gap words. Awaiting independent review.
+
+- Ukrainian 31:9 ends after the burnt-offering altar and its furnishings. The basin and stand start Ukrainian 31:10 and link only to the final four words of actual physical Exod.31.9. The garments in Ukrainian 31:10 then link to physical Exod.31.10. Pinned Swete also places the basin and stand in 31:9.
+- At 31:2 Ukrainian names the person called without the independent by-name expression. In 31:5 the target specifies engraving precious stone without a separate act of setting it. In 31:6 Ukrainian names Oholiab's role as helper, and the two heart terms remain on independent anchors. At 31:7–10 every repeated vessel and garment stays on its own source word.
+- At 31:14 Ukrainian retains the punishment but omits removal from among the offender's people, a clause also present in Swete. In 31:16 it calls the matter a commandment, against Hebrew covenant and Swete διαθήκη. At 31:17 Ukrainian gives one resting verb for the first source verb and omits the second refreshed verb. At 31:18 the two tablet nouns remain separate and Ukrainian changes the writing construction to make the finger its overt agent. There is no registered textual variant in this chapter.

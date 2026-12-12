@@ -1,0 +1,7 @@
+# 2 Chronicles 10 · UKRK-R first author
+
+All 19 Ukrainian rows were checked against installed Hebrew. The editor compiles and passes strict checking with 279 groups, 38 Hebrew gaps including the cross-row bookkeeping, and 25 target gaps. Awaiting independent semantic review.
+
+- 10:13 ends with the speech introduction found at the beginning of physical Hebrew 10:14. It links exactly Hebrew 10:14 indices 0–4 to Ukrainian 10:13, without reusing any of those indices in Ukrainian 10:14. An explicit assertion confirmed this after compiling both rows.
+- 10:14 Ukrainian names the father and uses a completed action where Hebrew has first-person I will make heavy. This agrees with `Ὁ πατήρ μου ἐβάρυνεν` in pinned Swete 10:14. Only the differing action carries the registered Greek badge. Ukrainian retains your yoke, expressed as a heavy yoke imposed on you, where Swete gives our yoke. The "uncertain" decision on U10:13 merely records the builder's requirement for all variants in any included Hebrew row, including those belonging wholly to another Ukrainian row. The actual witness decision is follow-G at U10:14.
+- 10:16 keeps direct speech and David's house distinct from the introductory response. 10:18 Ukrainian's Adoniram agrees with pinned Swete `Ἀδωνειρὰμ` against Hebrew Hadoram. There is no registered variant at that name in this verse, so both spellings remain explicit separate gaps.

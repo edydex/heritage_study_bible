@@ -1,0 +1,9 @@
+# 2 Samuel 1 · first semantic pass
+
+Compared all 27 Ukrainian verses with the installed Hebrew at the same physical numbers. Each linked word uses the actual source anchor and target occurrence. Checked the registered differences in the pinned Swete main text in First1KGreek tlg0527.tlg012 at ed91552c52530c8f5a3ddf2dd767e899372a804c and, where relevant, ETCBC/dss TF 2.0.5.
+
+- **1:12 · 2sam-1-12 · source-text.** Ukrainian has the falling verb, as does installed Hebrew. Swete has ἐπλήγησαν. The 4Q51 f51 line 4 transcription preserves נכו#? outside reconstruction, with the final letter marked damaged. Separately, Ukrainian names Israel in its first of two people or house expressions, where installed Hebrew names the Lord and the pinned Greek names Judah. The first qualifier remains unlinked.
+- **1:18 · 2sam-1-18 · source-text.** Ukrainian contains the bow in the teaching instruction. It is absent from the pinned Swete main text. Ukrainian introduces the speech at the end of the verse and expressly adds the bow again in 1:19, where Hebrew has no bow.
+- **1:21 · 2sam-1-21 · source-text.** Ukrainian mentions fields and omits their offerings qualifier. Swete main text includes fields of firstfruits. The reported Lucianic alternative identifies mountains of death. The word for offerings has no Ukrainian link.
+- Changed actions remain separate in 1:6–10 where being pierced differs from leaning, acknowledgment differs from stating presence, and drawing near differs from standing over. Preserved the written and read forms distinctly in 1:8, 11 and 16.
+- In 1:22 the first weapon is a bow in the installed Hebrew and pinned Swete but a sword in Ukrainian. Saul's sword remains separately linked. In 1:26 the translation's comparative description of Jonathan differs from the Hebrew description of his love, so those phrases are left unlinked.

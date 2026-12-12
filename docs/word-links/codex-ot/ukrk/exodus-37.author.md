@@ -1,0 +1,7 @@
+# UKRK-R Exodus 37 · first-author review
+
+I checked all 29 Ukrainian verses against matching physical Exod.37.1–29 refs. Strict compile and installed-source validation passed with 330 groups, 29 Hebrew-gap words and 21 Ukrainian-gap words. Awaiting independent review.
+
+- I checked each length, width and height against the three distinct measurements for the ark, table and incense altar. At 37:3 Ukrainian corners are separate from native feet or supports. At 37:5 the Ukrainian gives corners for the ark's side relation and omits the independent purpose of carrying the ark. At 37:8 both ends and both cherubim retain separate anchors. The ends qere stays on its written source token. At 37:9 the first face orientation and the second orientation toward the cover remain distinct.
+- At 37:12 the first border's width is explicit in Ukrainian, while Hebrew also names its encircling relation. At 37:16 the small native dishes and the Ukrainian washing basins are explicitly separated. The other vessel names, their possessors and the pouring purpose retain the actual distinct anchors.
+- I checked all three branch-and-bud repetitions in 37:21, along with all six branch references elsewhere, and gave the final from-it phrase its own anchor. At 37:27 the Ukrainian corners and the native sides are separately accounted for, and the second sides expression stays independently linked. At 37:29 the holy anointing oil and the separate incense purpose keep their own links. No registered textual variant applies.

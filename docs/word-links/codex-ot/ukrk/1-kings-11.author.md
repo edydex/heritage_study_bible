@@ -1,0 +1,10 @@
+# 1 Kings 11 · UKRK-R first author
+
+All 43 Ukrainian verses were compared with the same-numbered installed OSHB display and physical references. Compile and strict checking passed with 611 link groups, 50 explicit Hebrew gaps and 71 explicit target gaps. Awaiting independent semantic review.
+
+- 11:3 Ukrainian gives actual wives where Hebrew calls them princesses or noblewomen. At 11:5 and 11:33 the Hebrew names Milcom and Ukrainian gives Molech, explicitly left apart. Both have the Molech name at 11:7.
+- 11:15 Ukrainian says David was in Edom, agreeing with the Hebrew rather than pinned Swete 11:15 `ἐν τῷ ἐξολεθρεῦσαι` (in destroying). 11:19 Ukrainian lacks the separate queen designation while calling the sister older. 11:20 compresses the repeated court information into one description.
+- 11:24 keeps David's killing within the sequence, as Hebrew does. Ukrainian names Hadadezer where Hebrew has them. The corresponding Rezon material in pinned Swete 11:14 omits that whole clause. Ukrainian says they took Damascus, while Swete 11:14 says `καὶ προκατελάβετο τὴν Δαμάσεκ` with a singular subject. Ukrainian also keeps the settling and resulting kingship missing from this Swete passage. The Hebrew going-to-Damascus verb and Ukrainian conquest remain explicit gaps, with the second registered locus uncertain.
+- 11:33 the singular Ukrainian forsook and walked follow exact `κατέλιπέν με` and `ἐπορεύθη` in Swete 11:33, where Hebrew has plural verbs. The matching negative still links to the actual Hebrew negative.
+- 11:36 links the lamp image to Ukrainian light while documenting that Ukrainian describes David himself as a light. Hebrew says David is to have a lamp. 11:39 keeps the Hebrew affliction clause absent from Swete, which relocates part of Hebrew 11:38 into its 11:39 and passes on to Solomon pursuing Jeroboam. Ukrainian repeats the word for subduing after the first anchor.
+- 11:43 ends with Solomon's burial and Rehoboam's succession. Pinned Swete 11:43 inserts the distinct notice about Jeroboam hearing in Egypt and returning. This extra notice does not occur in Ukrainian.

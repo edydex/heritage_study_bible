@@ -1,0 +1,7 @@
+# UKRK-R Job 33 · first-author review
+
+I checked all 33 Ukrainian verses against matching physical Job.33.1–33 refs. Compile and source checks pass with 223 groups, 23 Hebrew gaps and 48 Ukrainian gaps. Independent review is pending.
+
+- At 33:12 Ukrainian keeps God above mortals and omits the separate eternal element in Swete. At 33:16 Ukrainian gives impressing instruction, corresponding to the native sealing action, where Swete gives terrifying people. At 33:17 Ukrainian names an intention rather than the iniquity explicit in Swete. These three registered decisions remain source-text. [Pinned Swete Job main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg032/tlg0527.tlg032.1st1K-grc1.xml)
+- In 33:19 the second pain expression and the Hebrew enduring condition are separately accounted for. At 33:21 Ukrainian describes the bones projecting, consistent with the read form. At 33:23 guardian and mediator are separate. At 33:24 the Ukrainian reason for mercy replaces Hebrew's ransom, with the shared earlier act of mercy still on its own anchor. At 33:26 the shared face stays linked, but seeing with jubilation and shining a bright face are distinct.
+- In 33:28 the Ukrainian first-person soul agrees with the written noun over the third-person qere. The second Hebrew noun life is explicit, whereas Ukrainian resumes the soul with a pronoun. Both are independently accounted for. At 33:31–33 the separate speech verbs remain linked only where each is present.

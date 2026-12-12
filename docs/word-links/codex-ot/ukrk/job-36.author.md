@@ -1,0 +1,7 @@
+# UKRK-R Job 36 · first-author review
+
+I checked all 33 Ukrainian verses against matching physical Job.36.1–33 refs. Compile and source checks pass with 208 groups, 30 Hebrew gaps and 69 Ukrainian gaps. Independent review is pending.
+
+- At 36:3 Hebrew brings knowledge and ascribes justice. Ukrainian begins investigations and pledges to defend justice. The shared Maker, justice and distance terms keep their anchors. At 36:8 the first native binding verb remains explicit where Ukrainian simply gives the state of being in shackles. At 36:10 the difference between discipline and understanding remains separately accounted for.
+- In 36:12 Ukrainian names a divine missile and expresses lack of knowledge as blindness. The linked weapon and death actions represent the native clauses. At 36:18 the shared anger, blow and ransom stay linked, while enticement and inability to save are distinct. At 36:19 the difficult Hebrew terms for wealth and gold have contextual equivalents in Ukrainian, while the final strength and treasure are separately gapped.
+- In 36:24 singing of the work and seeing it are distinct. At 36:27 Ukrainian describes the force of the pouring and Hebrew names its mist. At 36:32 the shared lightning remains on its original noun and the acts of holding and covering are separated. At 36:33 the shared thunder and livestock are anchored, while the unspecified Ukrainian event differs from the native rising expression. The chapter has no registered variant decision.

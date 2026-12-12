@@ -1,0 +1,5 @@
+### Psalm 119 Ukrainian independent semantic review
+
+Read all 176 pairings against the physical Hebrew verses and the installed Ukrainian text. Checked all 176 Hebrew verse initials by eight-verse stanza. All 22 Ukrainian labels are explicit gaps, one in 119:1 and the others at the end of the preceding installed row from 119:8 through 119:168. Independently inspected preserved 11Q5 tokens in ETCBC 2.0.5. Fragment 8 line 1 has כ + דברכה and חונני, line 4 has חונני, fragment 11 line 15 has חשבתי, and fragment 13 lines 7 and 11 have חונני. The Ukrainian therefore keeps the native way at 119:37 and the native reviving at 119:37, 40, 156 and 159. At 119:119 it keeps the native removing action, while 11Q5 and main Swete 118:119 ἐλογισάμην use first-person reckoning. The target relative at 119:79 now accompanies the read participle on its written anchor. At 119:109 danger retains the idiomatic Hebrew palm anchor. Added written/read notes for the singular words in 119:147 and 161.
+
+Strict compilation and installed-source checks passed 176/176 verses and 1025 link groups.

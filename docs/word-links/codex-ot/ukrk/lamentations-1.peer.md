@@ -1,0 +1,8 @@
+# Lamentations 1 · UKRK Old Testament independent review
+
+Checked all 22 installed Ukrainian verses against the same display and physical Hebrew references. Compared every link and gap, all recorded qere decisions and the ten registered witness differences. The final chapter compiles and passes installed-source validation.
+
+- Confirmed the separate Swete introduction in the Greek edition. At 1:4 the Ukrainian women grieve where the Greek says they are led away. At 1:7 Ukrainian retains both Hebrew conditions of distress and uses Sabbaths with the vocabulary of cessation. The Greek retains the conditions and uses dwelling at the end.
+- 1:13 explicitly makes the fire envelop the bones. The Hebrew has the fire overcoming them. Swete instead has the sender bringing the fire down, while the registered scroll reading changes the object to the speaker. At 1:14 the Ukrainian keeps both the yoke and the upward placement on the neck. Swete's main text has watching and the plural upward action. The yoke noun variant at the second site belongs to 4Q111 and the alternative Greek tradition in the registry.
+- The Ukrainian “посеред мене” at 1:15 agrees with the Hebrew location and differs from Greek out of the midst. At 1:16 both Ukrainian eyes are explicitly present. At 1:21 past hearing at the first occurrence distinguishes the Hebrew wording from the Greek imperative. All ten witness decisions remain source-text.
+- 1:12 has two recipients named in separate clauses. The first keeps the Hebrew dative anchor and the second stays with the later Ukrainian action of sending. At 1:19 Ukrainian describes restoring life both by reviving and by retaining the soul, using one verb anchor.

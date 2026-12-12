@@ -1,0 +1,3 @@
+### Job 30 independent semantic review
+
+Checked all 31 installed pairs. In 30:15 Ukrainian preserves the dignity lost to wind, distinct from pinned Swete's hope. The registered reading remains source-text. At 30:18 its difficulty removing the garment differs from the Hebrew force and Swete taking hold. The uncertain decision and distinct phrases stand. Preserved the changed plant parts in 30:4 and open gaps for the reworked language in 30:24. In 30:31 joined the Hebrew instrument sounds with the corresponding Ukrainian wailing and weeping phrases. Strict compile and installed-source check passed all 31 verses.

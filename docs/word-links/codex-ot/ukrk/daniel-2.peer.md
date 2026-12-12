@@ -1,0 +1,7 @@
+# Daniel 2 · UKRK independent peer review
+
+All 49 verses were checked against matching display and witness references. All passed exact-source and complete gap validation. Retained 734 of 742 author groups and recorded 735 final groups. The chapter begins in Hebrew. Aramaic begins within 2:4 at the direct speech to the king.
+
+- 2:2 gives separate gaps to the Hebrew instruction to tell the dreams and the Ukrainian instruction to guess them. 2:9 and 2:21 distinguish the changing of the time from the Ukrainian passing of the time and the explicit use of years.
+- 2:16 keeps the entry of Daniel as in Aramaic and pinned Old Greek. Theodotion omits the entry. 2:34 confirms the added mountain directly in both pinned Greek editions. At 2:40 the Ukrainian retains the second iron comparison. Theodotion gives the first comparison and a conclusion. Old Greek gives a different second comparison involving trees. [Swete Old Greek](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg056/tlg0527.tlg056.1st1K-grc1.xml) [Swete Theodotion](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg057/tlg0527.tlg057.1st1K-grc1.xml)
+- 2:24 separates the causal and temporal introductions. 2:25 records the express Ukrainian ability to interpret as an addition. 2:35 separates threshing-floor chaff and dust. At 2:39, broad rule remains distinct from all the earth.

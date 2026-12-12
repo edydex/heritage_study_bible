@@ -1,0 +1,7 @@
+# UKRK-R Job 34 · first-author review
+
+I checked all 37 Ukrainian verses against matching physical Job.34.1–37. Compile and source checks pass with 265 groups, 22 Hebrew gaps and 69 Ukrainian gaps. Independent review is pending.
+
+- At 34:18 Ukrainian asks whether one can say the words to the king, as a question. Swete gives the one who says as the subject of its statement. At 34:36 the Ukrainian “I would wish” follows a volitional interpretation of the difficult Hebrew opening, whereas Swete starts with οὐ μὴν δὲ ἀλλά. The two registered decisions are source-text. [Pinned Swete Job main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg032/tlg0527.tlg032.1st1K-grc1.xml)
+- At 34:13 appointing versus caring is an explicit semantic gap. In 34:14 the feminine Ukrainian possessives on spirit and breath differ from the Hebrew masculine suffixes, while the common nouns and second return phrase retain their links. In 34:15 the two outcomes, return versus becoming dust and together versus immediately, stay explicit. In 34:25 Hebrew's recognizing and crushing remain distinct from Ukrainian's revealing and disappearing.
+- In 34:29 condemning and disturbing the quiet are independently gapped. Both repeated interrogatives stay on their own clauses. In 34:37 Ukrainian supplies the first divine object of the rebellion, and the last mention of God corresponds to the sole native noun at its true position.

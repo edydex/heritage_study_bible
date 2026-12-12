@@ -1,0 +1,9 @@
+# Nehemiah 9 · UKRK Old Testament first author review
+
+Reviewed all 38 Ukrainian verses against the installed Hebrew. Display numbers agree, while UKRK 9:38 is physically Neh.10.1 in the Hebrew edition. Swete's 2 Esdras 19:38 puts the covenant and signatures in this chapter. The addition in 9:6 is anchored at the close of the previous Hebrew verse.
+
+- **9:6 · neh-9-6 · follow-G.** The Greek and Ukrainian name Ezra as the speaker at the opening. Installed Hebrew begins with the second-person pronoun. The three additional Ukrainian words have target gaps, while the addition boundary is the final Hebrew anchor of 9:5 (16qDj). The second occurrence of the pronoun in 9:6 follows the qere אַתָּה for the written את. [Pinned Swete 2 Esdras 19:6](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg018/tlg0527.tlg018.1st1K-grc1.xml)
+- **9:17 · neh-9-17 · source-text.** Ukrainian has «в упрямості своїй» before the appointed leaders. The Hebrew names the group's rebellion. Greek gives «ἐν Αἰγύπτῳ» at this point. The mercy adjective follows the qere חֶסֶד for written וחסד.
+- **9:22 · neh-9-22 · source-text.** Ukrainian repeats «й землю» before the king of Heshbon as the Hebrew does. Swete's 19:22 goes from the land of Sihon directly to Og king of Bashan and omits the Heshbon title as well.
+- **9:26, 9:29–30.** The Hebrew image of casting the law behind one's back is rendered as neglect. Ukrainian replaces a turned shoulder with a stiff back and separately supplies waiting for their conversion at 9:30.
+- **9:36.** Ukrainian uses two different designations for the repeated Hebrew servants, first people in bondage and then hired workers. Both are anchored at their own occurrences; the second narrows the source's more general designation.

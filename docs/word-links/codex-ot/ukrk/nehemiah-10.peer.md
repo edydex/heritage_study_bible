@@ -1,0 +1,8 @@
+# Nehemiah 10 · independent peer review
+
+Checked all 39 verses against the exact installed Hebrew and Ukrainian. Display numbering agrees and physical Hebrew references run from Neh.10.2 to Neh.10.40. All 39 verses compiled with complete accounting and passed. No registered variants required decisions for this chapter.
+
+- 10:1–27 checked the individual names by position without merging similar names across the roster. At 10:19 the Ukrainian Невай agrees with the qere נֵיבָי, and the link uses the written נובי anchor. Swete 2 Esdras 20:19 has Βωναί. At 10:20 the Ukrainian spelling Магнїяш differs from the Hebrew spelling and Swete Βαγαφής while occupying the same roster position.
+- 10:29 Ukrainian gives two acts of keeping rather than differentiating keeping and doing as Hebrew and Swete do. The second Hebrew and Ukrainian verbs remain open. 10:31 preserves the separate Sabbath references, both categories of goods and the Ukrainian debt language, with the Hebrew hand image recorded as a gap.
+- 10:33 the whole main text of Swete 2 Esdras 20:33 continues past the regular burnt offering. It lists Sabbaths, new moons, festivals, holy things, atonement and the house's work. It agrees with the Hebrew on holy things, whereas the Ukrainian gives “other festival days” there. Kept both differing phrases unlinked.
+- 10:34 joined the household and ancestry words into the equivalent Ukrainian family phrase. 10:38 kept the two tenth expressions and the purpose of the storerooms distinct. In 10:39 the linked Levites phrase accounts for the Hebrew sons of Levi expression without giving the Hebrew sons noun a separate Ukrainian gloss.

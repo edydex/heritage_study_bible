@@ -1,0 +1,8 @@
+# UKRK-R Joshua 23 · author review
+
+I mapped all 16 verses and 254 groups against the installed Hebrew. The speech follows the same displayed order. The physical references are `Josh.23.1`–`Josh.23.16`. Compile and installed-source checks pass.
+
+- In 23:3 and 23:5 the repeated phrases before you and the later on your behalf remain distinct. In 23:4 the Hebrew makes the remaining nations part of the allotment expression. Ukrainian moves their remaining into a separate clause and adds many. The equivalent group of people and the remaining action still link. Ukrainian also explicitly names the eastern side of the Jordan.
+- In 23:6 the written law, its book and its author stay distinct from the right and left turns. In 23:7 both Hebrew demonstratives have only one Ukrainian equivalent. Serving and bowing to the gods are kept separate. In 23:10 the count remains one pursuing a thousand, with past aspect in Ukrainian and the extra direction before himself explicitly gapped.
+- In 23:12 Ukrainian recasts the emphatic turning back as being unfaithful and compresses the reciprocal relationships. In 23:13 its second object is a screen where Hebrew names a snare. The first net, side and eye images each have their own anchors.
+- In 23:14 the Joshua subject stands in Ukrainian and the world is said to travel the road. Hebrew directly gives Joshua's ongoing motion. The shared road and world terms align and the two distinct movement constructions remain separate. Both repetitions of the guarantee are preserved. In 23:15 the good-word promise and evil-word threat keep distinct groups. In 23:16 the final covenant violation, service, worship and threatened loss remain separate.

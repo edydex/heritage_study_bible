@@ -1,0 +1,3 @@
+### Job 28 independent semantic review
+
+Checked all 28 installed pairs. In 28:4 Ukrainian's mine shaft and suspended workers retain the common anchors. The main Swete dust phrase has no Ukrainian counterpart, and the distinct local phrase remains uncertain. In 28:11 Ukrainian stops the stream channels, while Swete uncovers the depths. In 28:13 it asks the value, while Swete gives the way. These two decisions stay source-text. Kept the Ukrainian repeated negation distinct at 28:17 and reviewed the precise scope of the separate nouns for jewels and materials in 28:15–19. Strict compile and installed-source check passed all 28 verses.

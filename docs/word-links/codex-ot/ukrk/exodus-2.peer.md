@@ -1,0 +1,3 @@
+### Exodus 2 independent semantic review
+
+Reviewed all 25 installed pairs and checked every link and gap. No wording crosses a verse boundary. In 2:3 the Ukrainian makes the chest, omits placing the child in it and keeps only the placement among reeds. In 2:9 the woman taking and nursing the child is absent, while 2:10 still starts with the child's growth. At 2:22 the first-person form is expressed by the overt Ukrainian subject, and the overt birth and naming subjects also go with their finite verbs. In 2:23 the complaint and the subsequent rising cry remain distinct. Corrected bare object anchors while preserving the comitative words in 2:21 and 24. Strict compilation and installed source checks passed 25 verses and 285 groups.

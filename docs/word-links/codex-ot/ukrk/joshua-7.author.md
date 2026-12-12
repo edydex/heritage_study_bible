@@ -1,0 +1,9 @@
+# Joshua 7 · first pass
+
+Compared all 26 Ukrainian verses with the installed Hebrew. Display and physical verse numbers match throughout this chapter. All 26 compiled with complete accounting and passed the builder check.
+
+- **7:1 · josh-7-1 · source-text.** Ukrainian gives Сабдїєвого, corresponding to Hebrew Zabdi. The pinned Swete main text (tlg006) preserves only ὶ at this point in 7:1. At 7:18 it names Ζαμβρεί in Achan's shortened genealogy, a different name from Ukrainian. The Ukrainian also explicitly says that Israel collectively took from what was banned before the named individual took from it. Greek has καὶ ἐνοσφίσαντο ἀπὸ τοῦ ἀναθέματος. The collective acquisition clause remains unlinked in Hebrew.
+- 7:2 Ukrainian omits the point of departure at Jericho. In 7:3 the shared unit thousand and the shared count noun men are linked at their first Hebrew occurrences. In 7:11 Ukrainian does not state the act of lying and gives fewer repeated additive particles.
+- 7:14 keeps the tribe, clan, household and men stages distinct. Ukrainian explicitly mentions selection by lot. In 7:15 it expressly says the person is burned alive. The repeated selection and family names in 7:16–18 use only the locally stated names and roles.
+- 7:21 retains the written form at the qere for seeing and preserves the units of silver and gold independently. In 7:24 Ukrainian retains the three objects of theft, unlike the pinned Greek list, but omits the explicit statement about all Israel accompanying Joshua.
+- **7:25 · josh-7-25 · source-text.** Ukrainian states both the burning and the subsequent application of stones. Swete's main text (tlg006) ends the verse after the first stoning. **7:26 · josh-7-26 · source-text.** Ukrainian expressly states that the stone heap stands there to this day, as in the Hebrew. The pinned Greek omits the time expression at the heap and retains it only at the end after the valley's name.

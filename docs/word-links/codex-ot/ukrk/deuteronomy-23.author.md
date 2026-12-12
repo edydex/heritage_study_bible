@@ -1,0 +1,8 @@
+# Deuteronomy 23 · UKRK-R first author
+
+I checked all 25 Ukrainian verses against the installed Hebrew words. Strict compilation and installed-source validation passed with 300 groups, 22 source-gap words and 31 target-gap words. Awaiting independent review.
+
+- Ukrainian 23:1–25 aligns with the matching display rows and physical OSHB Deut.23.2–26. The immediately preceding physical Deut.23.1 appears at display 22:30. Amounts, generations, and repetitions of the assembly title retain their actual word IDs.
+- 23:4 Ukrainian gives two actions, greeting and meeting, where Hebrew and pinned Swete συναντῆσαι give meeting. The recurring divine title appears three times at 23:5, and each Ukrainian instance has its own source link. At 23:9 the Hebrew gives going out as a camp, while Ukrainian and its corresponding state wording stay separate. 23:13 explicitly names a hole only in Ukrainian and retains the distinct act of covering.
+- In 23:14 Ukrainian says the enemies are given into your hands, where Hebrew gives before you. The common gift and enemy terms stay anchored. At 23:17 pinned Swete has a second pair of cult-related prohibitions after the ordinary pair. Only the ordinary two matching Ukrainian and Hebrew predicates have links. At 23:19–20 each expression of interest stays with its own act or commodity.
+- 23:24–25 Ukrainian retains Hebrew's vineyard-before-grain order, while pinned Swete has the grain provision at 23:24 and the grape provision at 23:25. Ukrainian's first field expression in 23:25 and the Hebrew standing-grain expression are separate, with the later matching crop linked. No registered variant or qere applies.

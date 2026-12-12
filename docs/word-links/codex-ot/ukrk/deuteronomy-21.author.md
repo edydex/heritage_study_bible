@@ -1,0 +1,8 @@
+# Deuteronomy 21 · UKRK-R first author
+
+I checked all 23 Ukrainian verses against the installed physical Hebrew words, Deut.21.1–23. Strict compilation and installed-source validation passed with 321 groups, 44 source-gap words and 31 target-gap words. Awaiting independent review.
+
+- 21:1–9 keeps the investigation, civic elders, two agricultural conditions, and prayer separate. At 21:2 Ukrainian independently states the measuring starting point at the body. At 21:5 it uses his after in the name of rather than repeating the LORD. At 21:7 verified that Ukrainian plural spilled corresponds to WLC's plural verb qere on the written word.
+- The Ukrainian verse division places the first five words of physical Hebrew 21:11 in Ukrainian 21:11, the rest of Hebrew 21:11 at the start of Ukrainian 21:12, and the bringing-into-the-house clause of Hebrew 21:12 at the end of Ukrainian 21:12. The remaining Hebrew 21:12 hair and nail clauses begin Ukrainian 21:13, which also contains the normal Hebrew 21:13. All borrowed tokens link once, at the actual Ukrainian printed rows.
+- 21:20 is source-text. Ukrainian gives the same civic-men phrase used for the elder office in 21:2–6 and 21:19, and differs from the ordinary Ukrainian men phrase in 21:21. Pinned Swete gives τοῖς ἀνδράσιν and the local MS Dublin 751 transcription gives אנשי at this locus. 21:21 is source-text because Ukrainian explicitly retains all Israel against pinned Swete καὶ οἱ ἐπίλοιποι, those remaining.
+- 21:22 separates the Ukrainian mortal sin wording from the specifically judicial death sentence term in Hebrew. At 21:23 both Hebrew forms of the emphatic burial expression correspond to the single obligatory Ukrainian action and stay within one group.

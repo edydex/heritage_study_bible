@@ -1,0 +1,7 @@
+# UKRK-R Exodus 33 · first-author review
+
+I checked all 23 Ukrainian verses against the installed Hebrew. Strict compile and installed-source validation passed with 318 groups, 42 Hebrew-gap words and 33 Ukrainian-gap words. Awaiting independent review.
+
+- In 33:2 Ukrainian lists the six native names, including Canaanites and excluding Girgashites. CACCHT Samaritan 7.5.0 records והגרגשי after the Hittites in MS Dublin CBL 751, with no Nablus 6 difference on that phrase. Pinned Swete has καὶ Γεργεσαῖον after the Perizzites and omits the Canaanites. The registered decision is source-text, with all six native names on their individual anchors.
+- In 33:3 and 33:5 the two descriptions of stiffness are represented by a single Ukrainian obstinacy word in each verse. In 33:8 Moses going from the tent differs from the native movement to it. The common tent keeps its anchor. At 33:9 Ukrainian explicitly gives the LORD as the speaker. In 33:11 the two face nouns keep their ordinary distinct links, and the second generic man is separate from the native fellow or friend.
+- The final said in Ukrainian 33:19 comes from the first word of physical Exod.33.20, as placed in native Hebrew and pinned Swete. Ukrainian 33:20 links only the rest of that row. At 33:20 Ukrainian explicitly repeats my face, while the corresponding Hebrew says see me. The earlier common face expression retains its exact anchor. At 33:22 Ukrainian gives the face again as what is covered, while Hebrew names covering the person with the palm.

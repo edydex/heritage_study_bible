@@ -140,6 +140,98 @@
 
 ## Ready to merge
 
+- UKRK OT, Psalms complete through both review passes. 2,457 installed verses in 150 chapters. The peer retained 18,470 groups and replaced 129 with 91. Checked 89 registered readings and followed 6. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT now has both draft reviews across all 39 books and 23,127 installed verses. Psalms was the last book. The installed Ukrainian text and Hebrew source files were preserved. A separate raw-anchor check covered 2,457 Psalms verses, 18,613 groups, 360 title-token links and 72 rows drawing on multiple Hebrew references. No two target verses link to the same Hebrew token. The plain object-marker check passed against the pinned physical OSHB text.
+- Psalm title and split-row draft handoff. Use the installed Hebrew superscription at verse 0 when it exists. Ukrainian raw verse 1 can combine it with the opening body. Psalm 60 has two Ukrainian title rows referencing disjoint ranges of the same Hebrew superscription. Psalm 127 splits Hebrew 127:5 across two Ukrainian rows. Psalms 13, 24, 29, 54, 89, 96, 98, 106, 113–114 and 148 include other real source-row boundaries. The raw Ukrainian snapshot offsets are exact. The current reader requires positive Hebrew verse references and does not index the Hebrew superscription object. It also moves the Ukrainian title out of the first raw row. Loading these Psalms word links in the live reader requires projecting the reviewed raw offsets to the visible title/body rows and supporting Hebrew verse 0. Review and test that separately before enabling the draft data.
+- Source-review handoff for the shared variant registry. Swete Psalm 17:44 at installed Psalm 18:43 has singular λαοῦ where the registered summary refers to peoples. The UKRK notes identify the exact witness, and the shared register was left for its owner.
+
+- UKRK OT, Genesis complete through both review passes. 1,530 installed verses in 50 chapters. The peer retained 18,170 groups and replaced 145 with 94. Checked 48 registered readings and followed 11. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- Genesis 41:21 ends with waking and falling asleep again in the installed Ukrainian and at the same coordinate in pinned Swete. The shared registry files the insertion at 41:22. The draft records the Greek agreement in its actual 41:21 target span and the uncertain registry decision at 41:22 for the owner to reconcile.
+
+- UKRK OT, Isaiah complete through both review passes. 1,293 installed verses in 66 chapters. The peer retained 15,281 groups and replaced 185 with 81. Checked 113 registered readings and followed 27. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- Isaiah witness observations for the Hebrew registry owner. The pinned Swete 11:6 names three animals (μοσχάριον καὶ ταῦρος καὶ λέων) and uses βοσκηθήσονται. The Scroll has ימרו and two animals. Ukrainian keeps three in the Hebrew order. At 15:9 Swete prints Δειμών twice, while 1Qisaa 13:16 has דיבון twice and Ukrainian follows the latter. The Ukrainian receipts identify the actual readings. The registry owner can reconcile the two Greek summaries.
+
+- UKRK OT, Jeremiah complete through both review passes. 1,364 installed verses in 52 chapters. The peer retained 19,596 groups and replaced 116 with 57. Checked 83 registered readings and followed 14. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, Ezekiel complete through both review passes. 1,273 installed verses in 48 chapters. The peer retained 16,952 groups and replaced 59 with 36. Checked 124 registered readings and followed 20. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, Numbers complete through both review passes. 1,283 installed verses in 36 chapters. The peer retained 14,772 groups and replaced 62 with 38. Checked 49 registered readings and followed 8. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, Exodus complete through both review passes. 1,213 installed verses in 40 chapters. The peer retained 14,661 groups and replaced 252 with 264. Checked 27 registered readings and followed 8. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, Job complete through both review passes. 1,069 installed verses in 42 chapters. The peer retained 7,451 groups and replaced 58 with 31. Checked 57 registered readings and followed 1. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, Deuteronomy complete through both review passes. 956 installed verses in 34 chapters. The peer retained 12,968 groups and replaced 81 with 56. Checked 56 registered readings and followed 7. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, 1 Chronicles complete through both review passes. 942 installed verses in 29 chapters. The peer retained 9,659 groups and replaced 34 with 23. Checked 52 registered readings and followed 13. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, Proverbs complete through both review passes. 914 installed verses in 31 chapters. The peer retained 6,378 groups and replaced 54 with 22. Checked 88 registered readings and followed 8. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, 2 Chronicles complete through both review passes. 822 installed verses in 36 chapters. The peer retained 12,194 groups and replaced 53 with 34. Checked 35 registered readings and followed 12. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, Leviticus complete through both review passes. 855 installed verses in 27 chapters. The peer retained 10,692 groups and replaced 44 with 29. Checked 23 registered readings and followed 4. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, 1 Kings complete through both review passes. 817 installed verses in 22 chapters. The peer retained 11,338 groups and replaced 139 with 101. Checked 71 registered readings and followed 10. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, 1 Samuel complete through both review passes. 811 installed verses in 31 chapters. The peer retained 11,233 groups and replaced 183 with 126. Checked 160 registered readings and followed 33. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- 1 Samuel 20:14–15 display boundary for the variant layer. The Greek death condition in physical 1 Samuel 20:14 appears at the opening of Ukrainian 20:15. The Ukrainian draft records the exact attested reading as `follow-G` at 20:15. The compiler also requires the registry decision in Ukrainian 20:14, where that wording is absent. The `uncertain` entry there denotes the displaced clause, with the witness itself confirmed. The shared Hebrew registry and builder files were left to their owners.
+
+- UKRK OT, 2 Kings complete through both review passes. 719 installed verses in 25 chapters. The peer retained 10,717 groups and replaced 97 with 62. Checked 30 registered readings and followed 4. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, 2 Samuel complete through both review passes. 696 installed verses in 24 chapters. The peer retained 9,247 groups and replaced 80 with 52. Checked 107 registered readings and followed 23. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, Joshua complete through both review passes. 658 installed verses in 24 chapters. The peer retained 8,708 groups and replaced 108 with 69. Checked 24 registered readings and followed 3. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, Judges complete through both review passes. 618 installed verses in 21 chapters. The peer retained 8,264 groups and replaced 92 with 77. Checked 37 registered readings and followed 10. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- UKRK OT, Nehemiah complete through both review passes. 406 installed verses in 13 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT reader handoff for Claude. The current reader's link-label generator receives a book-level “Hebrew” label in the Old Testament. With UKRK enabled in a local fixture, it produces “Hebrew 4:1” for Ukrainian Daniel 3:31, although the installed source row is Aramaic. Please use the original anchor's language metadata when displaying cross-reference labels as part of enabling UKRK. The offsets and physical source IDs are verified independently.
+
+- UKRK OT, Daniel complete through both review passes. 357 installed verses in 12 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Ezra complete through both review passes. 280 installed verses in 10 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Zechariah complete through both review passes. 211 installed verses in 14 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Hosea complete through both review passes. 197 installed verses in 14 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Amos complete through both review passes. 146 installed verses in 9 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Ecclesiastes complete through both review passes. 222 installed verses in 12 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Song of Solomon complete through both review passes. 116 installed verses in 8 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Lamentations complete through both review passes. 154 installed verses in 5 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Esther complete through both review passes. 167 installed verses in 10 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Micah complete through both review passes. 105 installed verses in 7 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Joel complete through both review passes. 73 installed verses in 3 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Habakkuk complete through both review passes. 56 installed verses in 3 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Malachi complete through both review passes. 55 installed verses in 4 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Zephaniah complete through both review passes. 53 installed verses in 3 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Haggai complete through both review passes. 38 installed verses in 2 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Nahum complete through both review passes. 47 installed verses in 3 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Ruth complete through both review passes. 85 installed verses in 4 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Jonah complete through both review passes. 48 installed verses in 4 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT, Obadiah complete through both review passes. 21 installed verses in 1 chapters. Chapter notes document textual differences and explicit gaps. Data compiled against the installed texts, passed complete word accounting and rebuilt deterministically. See the chapter notes for author and peer decisions.
+
+- UKRK OT pilot, independent author and peer passes complete for Ruth 1, Jonah 1 and Psalm 23 (three chapters, 44 Ukrainian verses). The peer kept 563 groups and replaced 25 with 21. Drafts start from the installed Hebrew and Kulish/Pulyui texts with local BSB links as a glossary. All 44 verses have exact-text coverage and complete accounting. Ruth 1:21 has unresolved witness wording with its disputed spans unlinked. Jonah 1 has 16 UKRK verses; the fish appears in UKRK 2:1. The reader is still enabled only for BSB. The JavaScript loader and word-link graph passed all 44 raw pairs with UKRK enabled in a scratch run. Psalm 23 needs a reader adjustment first: its Ukrainian title moves to row 0, removing 18 UTF-16 units from the displayed verse 1. Please check that projection, the BSB-only labels, and Jonah 2 shifted anchors before enabling UKRK or starting bulk review.
+
 - Start `claude/word-links` from the tip of `codex/lsv-nt-word-links-20261102`, the integration branch for [PR #59](https://github.com/edydex/heritage_study_bible/pull/59).
 - A user-relayed Claude commit goes through Python and npm checks, the shared verifier when available, and a review of at least one verse in ten plus every moved or unexplained source word.
 

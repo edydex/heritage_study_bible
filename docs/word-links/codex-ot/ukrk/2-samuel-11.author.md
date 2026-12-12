@@ -1,0 +1,9 @@
+# 2 Samuel 11 · first pass
+
+Compared all 27 Ukrainian verses with the installed Hebrew. Display and physical references agree. All 27 compiled with complete accounting and passed the builder check.
+
+- At 11:1 the installed Hebrew noun has a rafe-marked aleph and no separate qere entry. Ukrainian gives kings, as does pinned Swete main text (tlg012) with βασιλέων. The unusual written form and the Ukrainian noun are left separately documented.
+- **11:3 · 2sam-11-3 · source-text.** Ukrainian ends the identification of Uriah with Hittite, as do the installed Hebrew and pinned Swete. ETCBC/DSS 2.0.5 4Q51 f89_92 line 4 preserves the letters ושא כלי יואב outside brackets, with the initial nun supplied by reconstruction. The armor-bearer clause is absent from Ukrainian.
+- The three inquiries in 11:7 keep their own peaceful-condition words and subjects. At 11:11 the refusal and both parts of the life oath remain separate. Ukrainian puts David's invitation on the next morning in 11:13. Hebrew states evening within that verse and gives the morning for the subsequent writing at 11:14. These different occasions are kept at their own rows.
+- **11:21 · 2sam-11-21 · uncertain.** Ukrainian calls Abimelech son of Jerubbaal. Installed Hebrew has Jerubbesheth. The pinned Swete main text gives Ἰεροβοὰμ υἱοῦ Νήρ. The registry reports another Greek form without a primary line locally available. The incompatible name spans remain unlinked. The first wall phrase is implicit in Ukrainian, and the target gives the upper millstone without naming its piece.
+- 11:24 retains both written anchors and their arrow and archer qere readings, which correspond directly to the Ukrainian actions. Ukrainian calls the first group your servants where the Hebrew names the king's servants. Those modifiers stay distinct from the second explicit address to Uriah.

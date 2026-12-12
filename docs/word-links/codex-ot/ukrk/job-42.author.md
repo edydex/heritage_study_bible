@@ -1,0 +1,7 @@
+# UKRK-R Job 42 · first-author review
+
+I checked all 17 Ukrainian verses against matching physical Job.42.1–17 refs. Compile and source checks pass with 216 groups, 20 Hebrew gaps and 28 Ukrainian gaps. Independent review is pending.
+
+- In 42:2 the first-person Ukrainian know corresponds to the read יָדַעְתִּי. In 42:6 Ukrainian rejects his words and repents in dust and ashes. Swete gives ἐτάκην and the independent clause treating himself as earth and ash, neither printed in Ukrainian. Both decisions are source-text. The supplied object his words remains explicitly unlinked. [Pinned Swete Job main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg032/tlg0527.tlg032.1st1K-grc1.xml)
+- At 42:7 both native speaking verbs are accounted for, including the first speaking action in the Ukrainian transitional participle. The first native LORD and the explicit count of two friends are absent in Ukrainian. In 42:8 each separate servant and Job occurrence retains its own anchor. The final Ukrainian reject differs from the native action dealing in folly, with both spans gapped.
+- In 42:10 the native read form of restoration retains its installed anchor. At 42:11 the two consolation actions and the gifts remain distinct, with the separately repeated native numerals and distributive noun accounted for. At 42:14 all three names are on their native anchors, and Ukrainian's added name glosses are unlinked. The Greek epilogue after the death notice has no Ukrainian row here.

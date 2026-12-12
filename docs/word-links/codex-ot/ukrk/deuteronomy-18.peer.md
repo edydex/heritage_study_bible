@@ -1,0 +1,5 @@
+### Deuteronomy 18 independent peer pass
+
+Compared all 22 paired rows. Checked that the first six Hebrew words in 18:2 belong to Ukrainian 18:1, then attached the Hebrew possession structure to the corresponding combined Ukrainian phrase. Kept the Levites' remaining inheritance and promise clauses in their own row and documented their collective plural where Hebrew has the singular. In 18:16 placed the Ukrainian second-person subject with the request verb and both Hebrew comparative words with Ukrainian as.
+
+At 18:1 Ukrainian his gifts agrees with the Hebrew possessor, while main Swete has their portion. The actual gifts noun and the distinct inherited share remained unlinked at that locus. Verified the exact 18:5 addition both in main Swete and the Dublin manuscript transcription. Ukrainian omits it, and its rendering of before God at 18:7 retains that separate original anchor. At 18:10–11 checked the order of the ritual practices, preserving a separate entry for each Ukrainian activity and its original counterpart where sound. Strict chapter validation passed.

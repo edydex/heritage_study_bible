@@ -1,0 +1,3 @@
+### Deuteronomy 17 independent peer pass
+
+Compared all 20 Ukrainian rows to the exact Hebrew, keeping the three classes of difficult judgments and repeated appointment and kingship phrases distinct. In 17:7 documented the singular to plural reference on the condemned party. In 17:20 combined the Hebrew length of days to the Ukrainian live long phrase. Confirmed Ukrainian 17:6 omits the separately listed three witnesses while both Hebrew and main Swete have them. Checked 17:8 against both main Swete and its AF apparatus entry at the precise there location. The Ukrainian therefore remains source-text on the added name purpose. Strict chapter validation passed.

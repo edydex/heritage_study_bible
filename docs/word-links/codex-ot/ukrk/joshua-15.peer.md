@@ -1,0 +1,10 @@
+# Joshua 15 · independent second pass
+
+Compared all 63 Ukrainian verses with the installed Hebrew. Validated each repeated town name, district number and settlement clause against the exact Hebrew occurrences. Rechecked the relevant Swete main text in First1KGreek tlg0527.tlg006 at ed91552c52530c8f5a3ddf2dd767e899372a804c.
+
+- In 15:6 kept each compound destination together and included the allative preposition for Beth-hoglah. Preserved the river, pass and directional clauses in 15:1–12. The extra occurrence of opposite at 15:7 remains distinct.
+- **15:4 · josh-15-4 · uncertain.** Ukrainian names the boundary without the Hebrew your or the Greek their. **15:18 · josh-15-18 · uncertain.** Ukrainian states that Acsah was instructed, with no specified actor. The Hebrew says she urged him and the pinned Greek says she conferred with him and said she would ask. Retained the stable terms for what was sought and her relationship to her father.
+- In 15:16–17 the expression for giving her in marriage has a single Ukrainian prepositional construction. Kept the two giving events distinct and linked the recurring marriage idiom as a group. The three independently stated springs in 15:19 still point to separate occurrences.
+- In 15:28 grouped the two compound town names and kept Bizjothiah distinct from the added dependent settlements. The pinned Greek gives settlements with a different list at that locus. In 15:36 the alternative connective stays unlinked.
+- In 15:50 confirmed Anat differs from installed Anab and pinned Swete Anon. In 15:52 confirmed Ukrainian Dumah differs from installed Rumah and pinned Swete Remna. The name readings remain unlinked. The written variants and qere in 15:47, 53 and 63 still have exact anchors.
+- **15:59 · josh-15-59 · source-text.** Ukrainian and installed Hebrew end the district with the six towns and their settlements. The pinned Greek has a separate eleven-town district with Tekoa and Ephrathah. Its verse falls between these two ordinary installed rows.

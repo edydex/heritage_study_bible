@@ -1,0 +1,8 @@
+# 2 Samuel 4 · first semantic pass
+
+Compared all 12 Ukrainian verses with their installed Hebrew rows at the same physical references. Verified the active witness readings in Swete main text, First1KGreek tlg0527.tlg012 at ed91552c52530c8f5a3ddf2dd767e899372a804c and ETCBC/dss TF 2.0.5.
+
+- Ukrainian adds the personal name Ish-bosheth in 4:1–2. The explicit name in pinned Swete 4:1 is Mephibosheth, a distinct name. Ukrainian 4:4 agrees with Hebrew and Swete in naming Jonathan's son Mephibosheth. The repeated references to Ish-bosheth in 4:5 and 8 remain separate occurrences.
+- **4:6 · 2sam-4-6 · follow-G.** The opening gatekeeper clause in the Ukrainian matches the pinned Greek main text. Ukrainian then retains the entry to obtain wheat, independently of the gatekeeper. Hebrew has a different sequence ending with a stabbing and an escape. The registered alternate Hebrew span stays unlinked, and both Ukrainian components are separately recorded.
+- In 4:7 Ukrainian gives the killing but omits the independent strike. Each head reference has its own source anchor. Ukrainian 4:10 makes the taking and beheading an order from David, where Hebrew describes David as the actor. The extra order is explicit.
+- **4:12 · 2sam-4-12a · source-text.** The Ukrainian Ish-bosheth represents the same name as the Hebrew. Swete instead has Μεμφιβόσθε and 4Q51 f61ii+63_64a_b+65_67 line 7 preserves מפיבשת outside brackets. **2sam-4-12b · source-text.** Neither printed Ukrainian nor Hebrew includes son of Ner after Abner. Swete supplies the phrase. Line 8 of the same scroll fragment preserves Ner outside brackets and restores the preceding son in brackets.

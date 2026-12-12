@@ -1,0 +1,7 @@
+# UKRK-R Job 29 · first-author review
+
+I checked all 25 Ukrainian verses against matching physical Job.29.1–25 refs. Strict compile and installed-source validation passed with 150 groups, 14 Hebrew-gap words and 51 Ukrainian-gap words. Awaiting independent review.
+
+- In 29:18 the native death-in-the-nest and sand images both remain in Ukrainian. Swete gives Ἡ ἡλικία μου γηράσει and στέλεχος φοίνικος, a lifetime growing old and a palm stem. Neither is the Ukrainian reading. Both registered decisions remain source-text, with the two ordinary comparisons independently anchored. At 29:19 the Ukrainian branch term remains on Hebrew's cut growth reference, while Swete takes that word as harvest.
+- At 29:4 Ukrainian's hovering favor differs from the native companionship or counsel. In 29:9 Ukrainian gives fingers for the Hebrew palm. In 29:11 I separated the distinguishing second predicate, where Hebrew says to testify and Ukrainian instead says to praise. At 29:14 the robe keeps its anchor, while the Ukrainian crown is separate from the Hebrew headwrap or turban.
+- At 29:20 Ukrainian gives the bow remaining strong, distinct from the Hebrew renewing action. At 29:22 Hebrew's not speaking again differs from Ukrainian's non-disputation. At 29:23 Ukrainian retains the late rain and only that explicit rain noun. Its land comparison and the earlier native rain comparison are separately accounted for.

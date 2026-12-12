@@ -1,0 +1,7 @@
+### Numbers 11 first semantic pass
+
+Mapped all 35 Ukrainian verses and checked every word or gap. Display and physical references agree. At 11:8 the Ukrainian names oilseed press cake, while Hebrew denotes the richness of oil. Both keep the two taste expressions. At 11:20 Ukrainian retains the idea of the meat coming back up, and the Hebrew nostrils phrase remains an explicit gap. At 11:21 the printed Ukrainian gives sixty thousands. The separate Hebrew multiplier gives six hundred thousands. The count words that differ have separate gaps and thousands retains its own link. At 11:32 the second separated spreading anchor is unlinked and the explicit storage purpose is a target addition.
+
+11:4 follows source-text for the recorded verb. Ukrainian gives знов in the cluster of crying and speaking, with the adverb attached to the speech in Ukrainian order. Hebrew expresses doing it again before the crying. Pinned Swete instead directly prints καθίσαντες and describes sitting down. Ukrainian has no sitting word here. Swete and Dublin both give six hundred thousands at 11:21.
+
+Strict compilation and exact-source check passed all 35 verses and 501 groups. [Pinned Swete Numbers main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg004/tlg0527.tlg004.1st1K-grc1.xml) [Samaritan Pentateuch 7.5.0](https://github.com/DT-UCPH/sp/tree/master/tf/7.5.0)

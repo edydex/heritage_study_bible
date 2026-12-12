@@ -1,0 +1,9 @@
+# Joshua 8 · first pass
+
+Compared all 35 target verses with the installed Hebrew. All compiled with complete accounting and passed the builder check. Ukrainian 8:7 starts with the renewed flight from Hebrew 8:6. That verb is linked only in 8:7. Its direction before them is implicit in Ukrainian.
+
+- In 8:4 Ukrainian explicitly describes the rear of the city as west. At 8:11 Ai is called the city, and the written spelling of the between expression remains anchored alongside its installed qere. At 8:13 Ukrainian says Joshua stayed in the valley where the Hebrew describes his going there. At 8:14 Ukrainian specifies east of the plain and west of the city where Hebrew uses facing and behind.
+- 8:16 uses Ukrainian's city wording with the installed written בעיר and the qere בָּעַי. **8:17 · josh-8-17 · source-text.** Ukrainian keeps Bethel next to Ai. The pinned Swete main text (tlg006) has ἐν τῆ Γαῖ without Bethel. The compound Hebrew name has one corresponding target link.
+- 8:18 keeps both references to the spear and to its owner's hand. 8:21 leaves the source ambush force and separately supplied Ukrainian smoke cloud distinct. 8:23 does not duplicate the Hebrew king as object of bringing him when Ukrainian uses a passive.
+- **8:24 · josh-8-24 · source-text.** Ukrainian explicitly has the victims fall by the sword before the return to Ai. The pinned Swete main text (tlg006) has only εἰς τέλος there, though it separately gives ἐν στόματι ῥομφαίας for the attack after the return. Ukrainian does the reverse at the latter locus, keeping the second sword expression unlinked with its own reason.
+- 8:30–35 preserves the sequence of altar, copied law, speakers, and audiences in the installed Hebrew and Ukrainian. Swete's physical references for this sequence are 9:3–8. In 8:33 Ukrainian adds testimony to its first ark reference, before naming the ark again with the law. In 8:35 the same Israelite assembly is explicitly named twice in Ukrainian.
