@@ -1,0 +1,3 @@
+# Matthew 12 · BES first pass
+
+Read and anchored all 50 verses. Scrivener has the emphatic subject in 12:3 and the singular eating verb reflected in 12:4; the common eating verb itself retains its own anchor. Confirmed the existential in 12:10, the explicit crowds in 12:15, the repeated blind description in 12:22, Jesus in 12:25 and the heart phrase in 12:35. At 12:5 the working language freely restates the Greek clause about profaning the Sabbath, so there is no lexical anchor for working. Kept all repeated words for Sabbath, hand, demons, trees, fruits, signs, the three days and nights, and family relationships distinct. The native N1904 text physically contains 12:47 and it takes regular anchors.

@@ -1,0 +1,3 @@
+# Matthew 13 · BES first pass
+
+Read and anchored all 58 verses. Compared the extra hearing infinitive in 13:9 and 43, Scrivener’s explicit answer recipients in 13:11 and 37, the added demonstrative in 13:22, whole-world phrase in 13:35, Jesus in 13:36, and both additions in 13:51. The homeland possessive in 13:57 matches Scrivener, and the second possessive is anchored to the existing word for the house. The name José in 13:55 matches the actual N1904 Joseph form. Kept seed yield figures, sowing and harvest acts, repeated seeing and hearing, the three named soils, and the identities in the two parable explanations local to their source words. Explicit Spanish seed and fish nouns are accounted for where Greek leaves them implicit.

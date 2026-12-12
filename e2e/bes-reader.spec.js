@@ -339,3 +339,23 @@ test('the second mention of hands in Mark 16:18 alone has a source word', async 
   await expect(verse(page, 'BES', 20).locator('[data-word-paired="true"]').first()).toBeVisible()
   await expect(verse(page, 'BES', 99).locator('[data-word-paired="true"]')).toHaveCount(0)
 })
+
+test('Luke 1 keeps two Spanish clause openings attached to the previous Greek verses', async ({ page }) => {
+  await page.goto('/#/luke/1/25?t=BES,ORIGINAL')
+  const examples = [[25, 'decía', /λ[έέ]γουσα/], [74, 'concedió', /δοῦναι/]]
+  for (const [v, word, source] of examples) {
+    await verse(page, 'BES', v).locator('[data-word-paired="true"]').filter({ hasText: word }).click()
+    await expect(verse(page, 'ORIGINAL', v - 1).locator('.bible-word-link-active')).toHaveText(source)
+    await expect(verse(page, 'ORIGINAL', v).locator('.bible-word-link-active')).toHaveCount(0)
+  }
+})
+
+test('Luke 3:33 resumes at Esrom after a difference in genealogy names', async ({ page }) => {
+  await page.goto('/#/luke/3/33?t=BES,ORIGINAL')
+  const es = verse(page, 'BES', 33)
+  const gr = verse(page, 'ORIGINAL', 33)
+  await expect(es.locator('[data-word-link]').filter({ hasText: 'Aram' })).toHaveAttribute('data-word-paired', 'false')
+  await expect(gr.locator('[data-word-paired="false"]').filter({ hasText: /Ἀδμε|Ἀρνε/ })).toHaveCount(2)
+  await es.locator('[data-word-paired="true"]').filter({ hasText: 'Esrom' }).click()
+  await expect(gr.locator('.bible-word-link-active')).toHaveText(/Ἐσρὼμ/)
+})

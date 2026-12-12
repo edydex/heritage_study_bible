@@ -1,0 +1,3 @@
+# Matthew 15 · BES first pass
+
+Read and anchored all 39 verses. In 15:4 Scrivener has the explicit command verb and first father possessive, and in 15:8 it has the full added clause about approaching with the mouth. Confirmed the demonstrative in 15:15, Jesus in 15:16 and 30, and disciple possessives in 15:33 and 36. The elliptical gift expression in 15:5 supplies the act of giving and recipient in BES, and 15:17 replaces the literal destination in Greek with leaving the body. Kept clean and unclean, mouth and heart, the two bread sayings, the healing list, and the second feast’s units and servings independently anchored. At 15:39 Spanish names Magadan as in N1904, while Scrivener has Magdala.

@@ -1,0 +1,3 @@
+# Matthew 9 · BES first pass
+
+Read and anchored all 38 verses. Scrivener supplies the distinct recipient of forgiveness in 9:2, the dative at 9:5, the named speaker and recipient in 9:12, repentance in 9:13, frequent fasting in 9:14, and explicit recipients in 9:24 and 9:27. In 9:32 Scrivener expressly names the man while both sources have a pronoun for Jesus. In 9:36 the BES “cansadas” follows the Scrivener expression of exhaustion, while the second adjective retains its ordinary N1904 anchor. Preserved all occurrences of faith, forgiving, standing, calling, healing, the groom, and the different vessels and garments. In 9:10 and 9:25 Spanish relocates the exact named referents within the same verse and does not create new source words.
