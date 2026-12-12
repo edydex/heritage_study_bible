@@ -1,0 +1,8 @@
+# Deuteronomy 19 · UKRK-R first author
+
+I checked all 21 Ukrainian verses with their matching physical OSHB rows, Deut.19.1–21. Strict compilation and installed-source validation passed with 291 groups, 32 source-gap words and 28 target-gap words. Awaiting independent review.
+
+- 19:1 Ukrainian omits the repeated LORD your God in the relative, while keeping the donor's name in the first clause. At 19:3 Ukrainian omits the whole second relative about the LORD giving the land as an inheritance, present in both Hebrew and pinned Swete καταμερίζει σοι κύριος ὁ θεός σου. Both actual directions and the shared three-way division are accounted for.
+- 19:4–6 preserves the separate participants, the three wood references, the iron, and both causes of death. The Ukrainian criminal-law expression blood avenger corresponds to the two Hebrew words together. Both expressions of no prior hatred and the three conditional city scenarios retain their actual source occurrences.
+- Unlike the omitted alternative in 17:6, 19:15 explicitly names both two and three witnesses in Ukrainian. The witnesses, their counts and their two testimony expressions stay distinct. At 19:18 Ukrainian names the witness once, but gives two verbs of speaking where Hebrew repeats the noun and has one testimony verb. The actual noun and first testimony verb keep the shared anchors.
+- In 19:20 Hebrew and pinned Swete φοβηθήσονται say they will fear, while Ukrainian says they will see. The hearing remains directly anchored and the two different reactions remain separate. At 19:21 each item in the set of penalties retains its own source anchor. No registered variant decision or qere applies.

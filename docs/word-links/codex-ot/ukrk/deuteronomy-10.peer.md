@@ -1,0 +1,6 @@
+# UKRK-R Deuteronomy 10 · independent review
+
+I checked all 22 UKRK-R verses against the installed Hebrew at physical Deut.10.1–22. Compile and source checks pass with 298 groups, 6 Hebrew gaps and 19 Ukrainian gaps.
+
+- The two tablets, two mentions of Gudgodah, priestly succession and repeated divine names retain separate anchors. In 10:14 the prefixed source relation of belonging to the LORD appears in the Ukrainian resumption that all is his, while the Ukrainian separately says everything is from him. In 10:18 I separated the Hebrew executing justice and the Ukrainian providing in the first clause. Both recipients stay linked, as does the later independently shared giving to the foreigner.
+- In 10:22 the installed Ukrainian reads Двайцятеро and the Hebrew has seventy. The local Dublin text likewise prints שבעים and pinned Swete has ἑβδομήκοντα. The exact number terms stay unlinked. The chapter has no registered variant decision. [Pinned Swete Deuteronomy main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg005/tlg0527.tlg005.1st1K-grc1.xml) · [CACCHT Samaritan dataset 7.5.0](https://github.com/DT-UCPH/sp/tree/master/tf/7.5.0)

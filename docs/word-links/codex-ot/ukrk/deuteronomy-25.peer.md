@@ -1,0 +1,7 @@
+# UKRK-R Deuteronomy 25 · independent peer review
+
+I checked the Hebrew and Ukrainian words in all 19 verses and independently confirmed the first-author choices. Strict compile and installed-source validation passed with 237 groups, 27 Hebrew-gap words and 33 Ukrainian-gap words.
+
+- In 25:2 Hebrew explicitly counts the blows while the Ukrainian says to punish in proportion to the offense. Pinned Swete names deserving the blows but has neither the explicit measure according to the offense nor the final count. The separate maximum in 25:3 retains its own Hebrew link. The two source repetitions of adding blows in 25:3 link to separate більше expressions.
+- The two clauses about the reluctant brother-in-law remain distinct in 25:7. At 25:8–9 the first portion of actual Deut.25.8 links one time in the summons, and the later portion links one time to the man's explicit refusal at the start of Ukrainian 25:9. Pinned Swete has the refusal at 25:8. Barefoot in 25:10 is the conventional lexical counterpart of the two-word Hebrew expression referring to the removed shoe.
+- The two weights and two measures at 25:13–14 each remain an idiomatic group. The faithful weights and measures at 25:15 have distinct anchors. At 25:18 I confirmed the explicit Ukrainian rear ranks are expressed by the Hebrew verbal idiom, with stragglers and the rear kept on their respective later words. No registered alternate reading applies.

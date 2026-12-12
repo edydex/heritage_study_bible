@@ -1,0 +1,6 @@
+# UKRK-R Deuteronomy 11 · independent review
+
+I checked all 32 UKRK-R verses against the installed physical Deut.11.1–32 refs. Compile and source checks pass with 450 groups, 15 Hebrew gaps and 33 Ukrainian gaps.
+
+- In 11:12 Ukrainian uses an overt preposition with cares. The preposition now links to the Hebrew care verb, while the separate Hebrew resumptive object is implicit. At 11:25 the shared fear-of-you phrase now links to the first of the corresponding Hebrew nouns and the two nouns retain separate anchors. In 11:10 the Ukrainian irrigation action and device remain explicit additions.
+- At 11:14–15 Ukrainian preserves the first person. Swete and Dublin have the third person twice. ETCBC 8Q4 f1 line 33 preserves the 11:14 form, and line 34 preserves the 11:15 verb with uncertain conjunction. Both choices stay source-text. At 11:30 the Ukrainian grove continues the collective location and adds no Shechem. The singular oak in Swete and Dublin, and the Dublin Shechem phrase, are distinct alternate readings. [Pinned Swete Deuteronomy main text](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg005/tlg0527.tlg005.1st1K-grc1.xml) · [ETCBC DSS 2.0.5](https://github.com/ETCBC/dss/tree/master/tf/2.0.5) · [CACCHT Samaritan dataset 7.5.0](https://github.com/DT-UCPH/sp/tree/master/tf/7.5.0)

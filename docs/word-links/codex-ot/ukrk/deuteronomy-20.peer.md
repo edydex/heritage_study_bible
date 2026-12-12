@@ -1,0 +1,3 @@
+### Deuteronomy 20 independent peer pass
+
+Compared all 20 installed Ukrainian verses against the Hebrew. In 20:5 placed both Ukrainian preventive negatives under the one Hebrew lest. In 20:12 and 20:20 grouped doing battle as a Hebrew verb and noun with the matching Ukrainian verb. In 20:11 verified the explicit tribute liability in Hebrew and main Swete. Ukrainian gives more general subjection and independently promises service. In 20:17 confirmed both the six-name main Greek list and the exact Girgashite addition in the Dublin Samaritan manuscript. Ukrainian follows the six names and uses drive out rather than the Hebrew and Greek destruction-ban expression. Verified the tree and siege wording in 20:19–20 by local phrases. Strict chapter validation passed.
