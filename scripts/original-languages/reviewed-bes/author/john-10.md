@@ -1,0 +1,3 @@
+# John 10 · BES first pass
+
+Read all 42 verse pairs and kept sheep, hearing, knowing, giving, taking and repeated possessive relationships distinct. Scrivener supplies the explicit first sheep set in 10:4, the speech recipient in 10:7, the opening clause at 10:13, the final comparison at 10:26, and the Father’s possessives at 10:29 and 10:32. At 10:29 the Spanish relative follows Scrivener’s masculine reading, preserving the shared giving and comparative words. At 10:38 “crean” follows Scrivener’s believing verb where N1904 repeats knowing, while the second explicit Father term follows N1904. The “keep us in suspense” idiom at 10:24 is anchored to its full Greek construction rather than assigning one isolated Greek noun to “duda.”

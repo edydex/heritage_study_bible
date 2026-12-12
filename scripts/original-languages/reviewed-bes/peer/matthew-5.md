@@ -1,0 +1,3 @@
+# Matthew 5 · BES independent review
+
+Checked every span and gap in all 48 verses against installed N1904 and BES. Compared Scrivener for the conjunction in 5:13, the anger qualification left out by BES in 5:22, the additional court wording left out in 5:25, the thrown/going difference in 5:30, the expanded injunctions at 5:44 and the Gentiles at 5:47. “Con venganza” in 5:39 is an independent expansion in BES. Kept the individual beatitudes and every repeated law, brother, courtroom and body reference distinct. The Greek comparator in 5:20 now shares the full “es mayor” correspondence with the verb, across separate study heads.

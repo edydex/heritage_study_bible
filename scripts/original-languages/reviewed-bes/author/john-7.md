@@ -1,0 +1,3 @@
+# John 7 · BES first pass
+
+Read all 53 verses against the installed N1904. Scrivener explicitly has the object of saying in 7:33 and the time “at night” instead of “earlier” in 7:50. The added first-person object “me” in the finding clauses of 7:34 and 7:36 is supplied in Spanish in both installed source comparisons. Spanish “had been given” at 7:39 makes the sense explicit, while neither installed witness adds a giving verb. The repeated verbs for walking, seeking, speaking, knowing and believing use their own physical source positions, and the different hand and object forms in 7:30 and 7:44 are accounted for. John 7:53 is parenthesized but physically present in installed N1904 and takes normal anchors.

@@ -1,0 +1,3 @@
+# John 9 · BES first pass
+
+Read and anchored all 41 verses. The Spanish first person plural in 9:4 follows N1904, and “mendigo” in 9:8 follows its noun rather than Scrivener’s “blind.” Scrivener supplies the explicit blind man in 9:6 where N1904 has a possessive, the pool designation in 9:11, “again” in 9:26 and the object of speaking in 9:35. Kept the shared Son noun in 9:35 tied to its own Greek word while marking God as a substitution for Man. Separately anchored every instance of the eye-opening, sight restoration, knowing and direct-speech verbs in the narrative. Explicit subjects adopted from context remain distinguishable from source nouns.

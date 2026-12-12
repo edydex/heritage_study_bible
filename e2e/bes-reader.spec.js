@@ -293,3 +293,27 @@ test('Revelation 22:19 keeps the tree independent of the two occurrences of book
   await books.first().click()
   await expect(gr.locator('.bible-word-link-active')).toHaveText(/βιβλ[ίί]ου/)
 })
+
+test('the Lord’s Prayer keeps the Greek rescue verb apart from the BES closing doxology', async ({ page }) => {
+  await page.goto('/#/matthew/6/13?t=BES,ORIGINAL')
+  const es = verse(page, 'BES', 13)
+  await es.locator('[data-word-paired="true"]').filter({ hasText: /^líbranos$/ }).click()
+  await expect(verse(page, 'ORIGINAL', 13).locator('.bible-word-link-active')).toHaveCount(2)
+  await expect(verse(page, 'ORIGINAL', 13).locator('.bible-word-link-active').first()).toHaveText(/ῥῦσαι/)
+  await expect(es.locator('[data-textual-addition]')).toHaveCount(2)
+  for (const label of ['reino', 'gloria', 'Amén']) {
+    await expect(es.locator('[data-word-link]').filter({ hasText: label })).toHaveAttribute('data-word-paired', 'false')
+  }
+})
+
+test('Mark 9:44 and 46 cannot borrow the repeated clause at 9:48', async ({ page }) => {
+  await page.goto('/#/mark/9/48?t=BES,ORIGINAL')
+  for (const v of [44, 46]) {
+    const extra = verse(page, 'BES', v)
+    await expect(extra).toContainText('gusano')
+    await expect(extra.locator('[data-textual-addition]')).toHaveCount(2)
+    await expect(extra.locator('[data-word-paired="true"]')).toHaveCount(0)
+  }
+  await verse(page, 'BES', 48).locator('[data-word-paired="true"]').filter({ hasText: 'gusano' }).click()
+  await expect(verse(page, 'ORIGINAL', 48).locator('.bible-word-link-active')).toHaveText(/σκ[ώώ]ληξ/)
+})
