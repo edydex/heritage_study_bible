@@ -140,6 +140,10 @@
 
 ## Ready to merge
 
+- UKRK OT, Genesis complete through both review passes. 1,530 installed verses in 50 chapters. The peer retained 18,170 groups and replaced 145 with 94. Checked 48 registered readings and followed 11. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
+- Genesis 41:21 ends with waking and falling asleep again in the installed Ukrainian and at the same coordinate in pinned Swete. The shared registry files the insertion at 41:22. The draft records the Greek agreement in its actual 41:21 target span and the uncertain registry decision at 41:22 for the owner to reconcile.
+
 - UKRK OT, Isaiah complete through both review passes. 1,293 installed verses in 66 chapters. The peer retained 15,281 groups and replaced 185 with 81. Checked 113 registered readings and followed 27. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
 
 - Isaiah witness observations for the Hebrew registry owner. The pinned Swete 11:6 names three animals (μοσχάριον καὶ ταῦρος καὶ λέων) and uses βοσκηθήσονται. The Scroll has ימרו and two animals. Ukrainian keeps three in the Hebrew order. At 15:9 Swete prints Δειμών twice, while 1Qisaa 13:16 has דיבון twice and Ukrainian follows the latter. The Ukrainian receipts identify the actual readings. The registry owner can reconcile the two Greek summaries.
