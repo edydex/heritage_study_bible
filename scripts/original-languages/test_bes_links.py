@@ -56,3 +56,22 @@ class SpanishLinks(unittest.TestCase):
         text = marks['Colossians 1:14']
         self.assertEqual([text['text'][a:b] for a, b in text['ranges']], ['por medio de su sangre'])
         self.assertNotIn('Colossians 1:12', marks)
+
+    def test_marks_do_not_bridge_linked_or_supplied_words(self):
+        row = parse_verse('1 - 0 - | t0,2=variant: extra words', 'καί', 'uno y dos')
+        resource = {'book': 'Test', 'verses': {'1:1': row}}
+        with self.assertRaisesRegex(ValueError, 'Check addition'):
+            builder.addition_ranges([(None, None, resource)], {'Test 1:1': ['uno y dos']})
+        resource['verses']['1:1'] = parse_verse('1 - - - | s0=connective; t0,2=variant: extra words; t1=supplied',
+                                                'δὲ', 'uno y dos')
+        with self.assertRaisesRegex(ValueError, 'Check addition'):
+            builder.addition_ranges([(None, None, resource)], {'Test 1:1': ['uno y dos']})
+
+    def test_whole_verse_gap_and_addition_across_comma(self):
+        marks = read(builder.ROOT / 'src/data/besTextAdditions.json')
+        extra = marks['Romans 16:24']
+        self.assertEqual(extra['ranges'], [[0, len(extra['text'])]])
+        clause = marks['Romans 8:1']
+        self.assertEqual([clause['text'][a:b] for a, b in clause['ranges']],
+                         ['los que no andan conforme a la carne, sino conforme al Espíritu'])
+        self.assertNotIn('Romans 8:4', marks)

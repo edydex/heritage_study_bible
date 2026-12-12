@@ -174,3 +174,14 @@ test('Hebrews 6 keeps the two-verse shift separate from the second action', asyn
   await expect(verse(page, 'BES', 6).locator('.bible-word-link-active')).toHaveText(['vuelven', 'a', 'crucificar'])
   await expect(spanish.locator('.bible-word-link-active')).toHaveCount(0)
 })
+
+test('Romans 16:24 remains readable and has no borrowed Greek links', async ({ page }) => {
+  await page.goto('/#/romans/16/24?t=BES,ORIGINAL')
+  await expect(page.locator('[data-spanish-link-coverage]')).toContainText('27 of 27')
+  const extra = verse(page, 'BES', 24)
+  await expect(extra).toContainText('La gracia de nuestro Señor Jesucristo')
+  await expect(extra.locator('[data-textual-addition="start"]')).toHaveCount(1)
+  await expect(extra.locator('[data-textual-addition="end"]')).toHaveCount(1)
+  await expect(extra.locator('[data-word-paired="true"]')).toHaveCount(0)
+  await expect(verse(page, 'BES', 25).locator('[data-word-paired="true"]').first()).toBeVisible()
+})

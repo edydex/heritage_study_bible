@@ -1,0 +1,3 @@
+# Independent peer review · Romans 6
+
+Independently checked all 23 rows and passed the compiler. At 6:6 Spanish supplies the agent preposition for its added «dominado», while the actual article remains linked. At 6:16 the two relative clauses spell out the result of each preposition; both literal directional markers and the separate death and justice nouns stay anchored. In 6:17 the Greek describes the readers being delivered to the pattern, while BES describes them receiving the teaching. The two distinct predicates now have explicit gaps. Verified the additional Lord phrase in 6:11 against the TR.

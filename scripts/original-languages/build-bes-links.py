@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 
 from bes_reviews import read_chapter
@@ -85,6 +86,16 @@ def addition_ranges(approved, additions):
             spans = [compiler.phrase_range(text, note) for note in entry.get('unmappedTarget', [])
                      if note['reason'].startswith('variant:')]
             ranges = compiler.merge(spans)
+            # A single approved phrase can cross a comma, but never absorb
+            # intervening words. Preserve separate marks when requested.
+            if ranges and len(additions[key]) == 1:
+                if entry.get('sourceAbsent') and not entry['groups'] and additions[key] == [text]:
+                    # No source here or elsewhere. Include normal Spanish
+                    # grammar and punctuation within one whole-verse mark.
+                    ranges = [[0, len(text)]]
+                elif all(not re.search(r'\w', text[left[1]:right[0]])
+                         for left, right in zip(ranges, ranges[1:])):
+                    ranges = [[ranges[0][0], ranges[-1][1]]]
             require(ranges and [text[a:b] for a, b in ranges] == additions[key], f'Check addition in {key}')
             marks[key] = {'text': text, 'ranges': ranges}
     require(marks.keys() == additions.keys(), 'Unreviewed BES addition')
