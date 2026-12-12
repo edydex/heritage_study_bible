@@ -1,0 +1,10 @@
+# 2 Samuel 14 author review
+
+Author Codex genesis_review_41_48.
+
+Read all 33 installed Hebrew and Russian rows. The physical Hebrew rows are 2Sam.14.1–33. Canonical and native Russian wording coincide at every verse, and both installed maps give the same coordinates. The king's reply appears at the end of Hebrew 14:12 but begins Russian 14:13. The links in Russian 14:13 point to the two exact words in physical Hebrew 14:12, with both rows retaining their other anchors.
+
+- At 14:4 the woman's entrance and the repeated plea follow Swete. The Hebrew's later speech verb still anchors the Russian introduction of her plea. At 14:7 and 14:11 the written anchors שום and מהרבית preserve the read forms שִׂים and מֵהַרְבַּ֞ת in the correspondence notes. At 14:14 Russian keeps the Hebrew negative concerning the taking of life, casting it as an expression of God's desire, and keeps the second negative about banishment. Swete has positive forms in both places. At 14:15 Russian's statement that the people frighten her agrees with installed Hebrew, while Swete gives the people seeing her. [Swete 2 Samuel 14](https://biblehub.com/sepd/2_samuel/14.htm)
+- At 14:22 Russian follows the third-person possessive in written עבדו. The qere עַבְדֶּֽךָ reads a second-person possessive. At 14:27 Russian includes the registered Greek addition about Tamar's marriage and child. The online Swete text calls the child Abiathar where Russian has Abia. At 14:30 the plural command follows the read וְהַצִּית֣וּהָ on written והוצתיה. The report by Joab's servants with torn clothes follows a narrative addition present in both Swete and 4QSamᵃ. At 14:32 Russian requests a meeting with the king, following Hebrew. Swete describes the continuing absence of a meeting. [Swete 2 Samuel 14](https://biblehub.com/sepd/2_samuel/14.htm) · [NET 2 Samuel 14:27](https://classic.net.bible.org/passage.php?passage=2sa+14%3A27)
+
+The compiler checks all 33 verses, including the moved Hebrew anchors. Independent semantic review is pending.
