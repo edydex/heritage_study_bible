@@ -9,8 +9,9 @@ The review editor and compiler follow the Ukrainian example at `c8daca5c9d56de73
 - `g 0 1 = 2 3 + 8` links two Hebrew words to one Russian phrase and a separate target word.
 - `s 2 = reason` and `t 4 5 = reason` explain gaps.
 - `v <record-id> = source-text` records a comparison against the pinned registry. Use the relevant witness decision when SYNO-W follows that reading.
-- `m 2 = 1:7` defers accounting for a physical Hebrew word to the target row that renders it. The destination must link that exact Hebrew span. The book check rejects duplicate linked source spans, unverified moves and conflicts between source gaps and links.
+- `m 2 = 1:7` defers accounting for a physical Hebrew word to the target row that owns the exact link or explicit gap. The book check rejects duplicate source ownership and unverified moves.
 - When a target row combines Hebrew pieces, `@ 1:6 <- 1:6,1:7` exposes both physical source rows, and compiled links carry exact source anchors for the additional row.
+- A Psalms `chapter:0` target can be a detached native title. The title plan checks both installed maps and the preceding native rows. The resource records each native row and its own UTF-16 offsets. When a title has two native rows, use `+` between ranges on different rows. A title inline in a canonical body row uses that body row’s exact offsets.
 
 Run these commands from the worktree root.
 

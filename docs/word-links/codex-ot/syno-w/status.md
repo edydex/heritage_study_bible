@@ -7,10 +7,10 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | Genesis | 1,533 | 1,533 | 1,533 | 18,731 | 1,145 | 1,469 |
 | Exodus | 1,213 | 1,213 | 1,213 | 15,128 | 779 | 1,253 |
 | Leviticus | 859 | 859 | 859 | 10,804 | 621 | 737 |
-| Numbers | 1,288 | 1,288 | 1,288 | 14,906 | 660 | 910 |
+| Numbers | 1,288 | 1,288 | 1,288 | 14,905 | 662 | 909 |
 | Installed OT total | 23,145 | | | | | |
 
-Genesis through Numbers have complete registered drafts and independent review receipts for every chapter. Deuteronomy drafting and review are in progress.
+Genesis through Numbers have complete registered drafts and independent review receipts for every chapter. The four books cover 4,893 installed body verses, or 21.14% of the Old Testament. Deuteronomy drafting and review are in progress.
 
 Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
 
@@ -28,7 +28,11 @@ Two Leviticus builds were byte-identical and preserved the Genesis and Exodus bo
 
 Leviticus has 23 pinned variant decisions. Two are uncertain at 7:30 (`lev-7-30`) and 20:27 (`lev-20-27`). The [Leviticus witness notes](leviticus-variants.md) give their exact reasons and describe the installed ninth-day reading at 23:27.
 
-Two Numbers builds reproduced the same files and preserved the three preceding books. SHA-256 `66527019b7ad062452d457da82618a8eb55b201c213301b07c289f0727711af1` identifies the Numbers resource. A separate offset check covered 1288 verses, 16413 Hebrew offsets, 22958 Russian tokens. Canonical Numbers 12:9 and 29:21 duplicate the preceding Russian row. Both duplicates have target-only gaps. Numbers 12:16 and 29:40 preserve both native source rows. Eight Hebrew words from Numbers 8:16 link to their Russian rendering in 8:15. The [Numbers witness notes](numbers-variants.md) record the reference boundaries.
+Two Numbers builds reproduced the same files and preserved the three preceding books. SHA-256 `2575e9e80fdfbd3d3d9c6f8d6c7aba2be8bd67cee3c3e13180974c611b9d8d67` identifies the Numbers resource. A separate offset check covered 1,288 verses, 16,413 Hebrew offsets, and 22,958 Russian tokens. Canonical Numbers 12:9 and 29:21 duplicate the preceding Russian row. Both duplicates have target-only gaps. Numbers 12:16 and 29:40 preserve both native source rows. Eight Hebrew words from Numbers 8:16 link to their Russian rendering in 8:15. The [Numbers witness notes](numbers-variants.md) record the reference boundaries.
+
+The Numbers follow-up records the repeated Russian adjective in 5:27 as a target gap and limits the Hebrew effect phrase to ко вреду ее. The ownership check found a double-counted Hebrew object marker at 21:14–15. The source gap now belongs to 21:14 alone and is referenced from 21:15. At 25:15 separate Hebrew and Russian gaps distinguish the common Hebrew kinship noun and the Greek-supported Russian name Оммофа. Three registered readings remain uncertain at 14:10, 16:1 and 32:17. The chapter files and witness notes record the exact words.
+
+The Psalm title inventory contains 63 detached target titles using 67 installed native rows. Four titles occupy two native rows. At Psalm 90 the Russian title is native 89:1 and the Hebrew title is part of physical Ps.90.1. At Psalm 142 the title is inside canonical Russian 142:1, paired with separate Hebrew 142:0 and the opening body. The compiler’s native title projection was verified against both installed reference maps and the exact title spans in Psalms 51 and 90. These projection checks are preliminary to the book’s semantic reviews.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 
@@ -59,3 +63,4 @@ The Old Testament inventory found nonidentical Russian canonical-to-native refer
 - **Genesis 46:27, 47:21 and 49:10.** Russian combines the Hebrew two for Joseph’s sons with the Greek total of seventy-five at 46:27. Russian enslavement at 47:21 has both Samaritan and Greek support. The record uses the Samaritan witness because the Russian lacks the extra Greek reflexive. Russian Примиритель at 49:10 has no exact match to the installed written/read form or the registered Greek and Samaritan comparisons.
 - **Genesis 49:21, 26 and 50:19.** The exact witness for part of the Russian tree image at 49:21 remains open. Swete supports the ancient mountains at 49:26. The Russian fear phrasing at 50:19 has an Onkelos parallel. The Hebrew question about whether Joseph is in God’s place has its own gap.
 - **Psalms 9:0–1, 22:0–1 and 23:1.** Installed Hebrew 9:0 and 22:0 carry the superscriptions, while the canonical Russian first rows start with the bodies. The titles are separate rows at native SYNO-W Psalms 9:1 and 21:1. At Psalm 23:1 both canonical editions put the title and body in one row. Review the canonical/native target title projection before registering title links. Canonical Psalms 9 and 10 share native chapter 9. Canonical 114 and 115 share native chapter 113. Psalm 151 has no row in either installed canonical corpus or installed SYNO-W native Psalms.
+- **Deuteronomy 10:22.** Installed Russian gives seventy-five, while installed Hebrew and Swete’s Vaticanus main text give seventy. Alexandrinus and F add five in [Swete’s apparatus](https://openlxx.org/review/deuteronomy/10/22/). Proposed registry addition. The existing resource accounts for the five as a documented target gap.

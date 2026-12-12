@@ -1,9 +1,14 @@
-# Numbers 25 author review
+# Numbers 25 first semantic pass
 
-Author: Codex Exodus 6–10.
+Compared all 18 installed canonical SYNO-W verses with their installed Hebrew physical rows and confirmed identical native coordinates. BSB supplied sense hints. The compiler verified exact spans and complete accounting. Greek comparisons use the pinned Swete revision.
 
-I compared all 18 installed Hebrew and Russian verse pairs. The canonical and native Russian references coincide, and the physical Hebrew source rows are Num.25.1–18. The repeated references to Peor, the plague and the Israelite and Midianite participants retain their own anchors. At 25:2 Russian explicitly names the sacrifices eaten, as Greek does. At 25:5 Russian names Israel's judges with the installed Hebrew. Greek has the tribes. At 25:6 Russian follows Hebrew in bringing the woman before the man's relatives. Greek describes bringing a brother to the woman. [Rahlfs–Hanhart Numbers 25](https://www.die-bibel.de/en/bible/LXX/NUM.25)
+| Reference | Decision |
+| --- | --- |
+| 25:2 | Russian repeats жертвы их as the object of eating. Swete also repeats the sacrifices. Hebrew leaves the object implicit. |
+| 25:6 | Russian retains the Hebrew direction of bringing the Midianite woman to the brothers. Swete instead has bringing his brother to the Midianite woman. |
+| 25:8 | Спальню interprets the rare Hebrew קבה word for the enclosed space. Swete has κάμινον. The different Hebrew body noun remains anchored to чрево ее. |
+| 25:11–13 | Russian renders the first cognate zeal construction with возревновав по Мне, and the later בְּקִנְאָתִי separately as в ревности Моей. The two covenant descriptions and the act of atonement each retain their own anchors. |
+| 25:15 | Russian Оммофа has the Greek proper-name parallel ᾿Ομμόθ. Installed Hebrew has the common noun אֻמּוֹת for clans or peoples. The differing lexical spans receive separate gaps. |
 
-The two descriptions of zeal in 25:11 and the one in 25:13 keep separate anchors. At 25:15 Russian treats אֻמּוֹת as the proper name «Оммофа», agreeing with the Greek transliteration Ομμωθ. The installed Hebrew supplies the common plural for peoples or clans. The proper name interpretation remains linked to that lexical anchor with a note. The chapter has no pinned variant decisions or qere. [Rahlfs–Hanhart Numbers 25](https://www.die-bibel.de/en/bible/LXX/NUM.25)
-
-Independent semantic review is pending.
+- [Swete Numbers 25:2–8](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg004/tlg0527.tlg004.1st1K-grc1.xml#L5255-L5302)
+- [Swete Numbers 25:11–15](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg004/tlg0527.tlg004.1st1K-grc1.xml#L5312-L5335)

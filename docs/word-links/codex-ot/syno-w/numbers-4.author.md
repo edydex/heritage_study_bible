@@ -6,4 +6,4 @@ I compared all 49 installed Hebrew and Russian verse pairs. The canonical and na
 
 The Russian removes ashes at 4:13 with the installed Hebrew. At 4:14 it adds a packing instruction for the basin and stand. Greek and Samaritan both preserve the added instruction. The Russian detail of blue leather agrees with Greek. The added words have target gaps with the registered Greek witness. At 4:26 the screen of the court entrance stays linked to Hebrew. The Greek text omits that item. [Rahlfs–Hanhart Numbers 4](https://www.die-bibel.de/en/bible/LXX/NUM.4) · [Samaritan Numbers](https://fontes.page/texts/samaritan-numbers/)
 
-Independent semantic review is pending.
+[Independent review](numbers-4.peer.md)

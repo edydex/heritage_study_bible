@@ -6,4 +6,4 @@ I compared all 31 installed Hebrew and Russian verse pairs. The canonical and na
 
 The oath and its repeated curses stay attached to their own clauses. At 5:17 Russian describes the water as holy with the installed Hebrew. The Greek calls it pure and living. At 5:21–22 and 5:27 the notes record Russian «лоно» for the Hebrew term whose direct anatomical meaning is thigh or hip. The Greek uses its term for thigh. The water, abdomen, and affected body part stay distinct in each occurrence. [Rahlfs–Hanhart Numbers 5](https://www.die-bibel.de/en/bible/LXX/NUM.5)
 
-Independent semantic review is pending.
+[Independent review](numbers-5.peer.md)

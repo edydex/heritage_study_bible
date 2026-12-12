@@ -15,6 +15,10 @@ GLOSS = LANGUAGES / 'bsb-ot-word-links'
 REVIEWS = Path('scripts/original-languages/reviewed-syno-w-ot')
 NOTES = Path('docs/word-links/codex-ot/syno-w')
 REGISTRY = REVIEWS.with_name('syno-w-ot-review-status.json')
+PSALM_TITLES = REVIEWS.with_name('syno-w-ot-psalm-titles.json')
+NATIVE_TARGET = TRANSLATIONS / 'SYNO-W-native.json'
+FORWARD_MAP = Path('public/data/versification/SYNO-W.canonical-to-native.json')
+REVERSE_MAP = Path('public/data/versification/SYNO-W.native-to-canonical.json')
 VARIANTS = Path('scripts/original-languages/hebrew-variants.json')
 VARIANT_ANCHORS = Path('src/data/hebrewVariantAnchors.json')
 WITNESS_SNAPSHOT = {
@@ -127,12 +131,57 @@ class Corpus:
             for chapter in source_book['chapters']:
                 if heading := chapter.get('superscription'):
                     source_rows.setdefault(f"{chapter['number']}:0", heading)
-            self.books[name] = (source_rows, verse_index(target_book))
+            target_rows = verse_index(target_book)
+            if name == 'Psalms':
+                self.add_psalm_title_rows(source_rows, target_rows)
+            self.books[name] = (source_rows, target_rows)
         return self.books[name]
+
+    def add_psalm_title_rows(self, sources, targets):
+        native = read(self.root / NATIVE_TARGET)
+        require(native['translation'] == 'SYNO-NATIVE', 'Expected native Russian Psalm rows')
+        native_rows = verse_index(next(book for book in native['books'] if book['name'] == 'Psalms'))
+        native_order = list(native_rows)
+        forward = read(self.root / FORWARD_MAP)['map']
+        reverse = read(self.root / REVERSE_MAP)['map']
+        plan = read(self.root / PSALM_TITLES)
+        detached = {coord for coord, target in reverse.items() if coord.startswith('Psalms|') and not target}
+        seen = set()
+        assigned_headings = set()
+        for ref, decision in plan['detached'].items():
+            chapter, verse = ref_key(ref)
+            source = decision['source']
+            require(verse == 0 and ref not in targets and source in sources and ref_key(source)[0] == chapter,
+                    f'Psalm {ref}: invalid title coordinates')
+            require(source not in assigned_headings, f'Psalm {ref}: source heading used more than once')
+            assigned_headings.add(source)
+            body_native = ':'.join(forward[f'Psalms|{chapter}|1'][0].split('|')[1:])
+            offset = native_order.index(body_native)
+            refs = decision['native']
+            require(refs and native_order[offset - len(refs):offset] == refs,
+                    f'Psalm {ref}: native title must precede the opening body verse')
+            native_parts = []
+            for native_ref in refs:
+                native_key = f"Psalms|{native_ref.replace(':', '|')}"
+                require(native_key in detached and native_key not in seen, f'Psalm {ref}: native title already assigned')
+                seen.add(native_key)
+                native_parts.append((native_ref, visible(native_rows[native_ref]['text'])))
+            targets[ref] = {'text': '\n'.join(text for _, text in native_parts),
+                            'defaultSourceRefs': [source], 'nativeParts': native_parts}
+        require(seen == detached, 'The installed native Psalm title inventory changed')
+        for ref, refs in plan['inlineSources'].items():
+            require(ref in targets and refs[0] == ref and len(refs) > 1 and all(
+                    r in sources and ref_key(r) == (ref_key(ref)[0], 0) for r in refs[1:]),
+                    f'Psalm {ref}: invalid inline title source')
+            require(not (set(refs[1:]) & assigned_headings), f'Psalm {ref}: inline title already assigned')
+            assigned_headings.update(refs[1:])
+            targets[ref]['defaultSourceRefs'] = refs
+        require({ref for ref in sources if ref_key(ref)[1] == 0} <= assigned_headings,
+                'An installed Hebrew Psalm superscription is missing from the review plan')
 
     def chapter(self, book, chapter):
         _, targets = self.book(book)
-        rows = [ref for ref in targets if ref_key(ref)[0] == chapter]
+        rows = sorted((ref for ref in targets if ref_key(ref)[0] == chapter), key=ref_key)
         require(rows, f'{book}: no installed SYNO-W chapter {chapter}')
         return rows
 
@@ -170,10 +219,10 @@ def editor(corpus, book, chapter, reference_map):
     lines = [f'# SYNO-W OT {book} {chapter}',
              '# g Hebrew indices = Russian indices (+ between non-contiguous ranges)',
              '# s Hebrew indices = reason | t Russian indices = reason',
-             '# m Hebrew indices = target verse where these source words are linked',
+             '# m Hebrew indices = target verse where these source words are accounted for',
              '# v variant-id = source-text, follow-G, follow-Q, follow-S, or uncertain']
     for ref in chapter_refs:
-        src_ref = reference_map.get(ref, ref if ref in sources else None)
+        src_ref = reference_map.get(ref, targets[ref].get('defaultSourceRefs', ref if ref in sources else None))
         refs = src_ref if isinstance(src_ref, list) else [src_ref] if src_ref else []
         parts = selected_source_rows(sources, refs)
         target = visible(targets[ref]['text'])
@@ -182,6 +231,8 @@ def editor(corpus, book, chapter, reference_map):
         source_label = ','.join(refs) or 'absent'
         lines.extend(['', f'@ {ref} <- {source_label}', f'# HE: {words}',
                       f'# RU: {brief(target, target_words)}'])
+        for native_ref, native_text in targets[ref].get('nativeParts', []):
+            lines.append(f'# Native RU {native_ref}: {native_text}')
         base = 0
         for source_ref, source in parts:
             lines.append('# Source refs: ' + ', '.join(sources[source_ref].get('sourceRefs', [])))
@@ -205,7 +256,8 @@ def editor(corpus, book, chapter, reference_map):
                 read_form = reading.get('reading') or '(absent)'
                 lines.append(f'{label}: written {written}; read {read_form}')
             base = end
-        required = variant_records(corpus, book, refs[:1])
+        required_refs = [] if targets[ref].get('nativeParts') and refs and ref_key(refs[0])[1] else refs[:1]
+        required = variant_records(corpus, book, required_refs)
         supplemental = variant_records(corpus, book, refs[1:])
         ranged = ranged_variant_candidates(corpus, book, refs or [ref])
         for key, record in (required | supplemental | ranged).items():
@@ -230,13 +282,28 @@ def take(indices, words, used, side):
     return [words[i] for i in indices]
 
 
+def js_length(text):
+    return len(text.encode('utf-16-le')) // 2
+
+
 def js_range(text, start, end):
     # The reader slices a JavaScript string in UTF-16 code units.
-    return [len(text[:i].encode('utf-16-le')) // 2 for i in (start, end)]
+    return [js_length(text[:i]) for i in (start, end)]
 
 
 def span(text, word):
     return js_range(text, word.start(), word.end())
+
+
+def native_target_anchor(parts, start, end):
+    offset = 0
+    for ref, text in parts:
+        size = js_length(text)
+        if offset <= start < end <= offset + size:
+            chapter, verse = ref_key(ref)
+            return {'chapter': chapter, 'verse': verse, 'startOffset': start - offset, 'endOffset': end - offset}
+        offset += size + 1  # The combined review text uses one newline between native rows.
+    raise ValueError('A Russian title span must fit in one installed native row')
 
 
 def resolve_verse(corpus, book, ref, row):
@@ -249,6 +316,7 @@ def resolve_verse(corpus, book, ref, row):
     source_texts = dict(parts)
     source = source_texts.get(source_ref, '')
     target = visible(targets[ref]['text'])
+    native_parts = targets[ref].get('nativeParts', [])
     require(row['sourceText'] == source and row['targetText'] == target, 'Installed verse text changed')
     require(all(part['text'] == source_texts[part['reference']] for part in supplemental),
             'Installed supplemental Hebrew text changed')
@@ -274,6 +342,8 @@ def resolve_verse(corpus, book, ref, row):
             item['sourceRanges'] = source_ranges
         if len(targets_spans) > 1:
             item['targetRanges'] = targets_spans
+        if native_parts:
+            item['targetAnchors'] = [native_target_anchor(native_parts, *window) for window in targets_spans]
         if source_ref != ref or any(word_ref != source_ref for word_ref, _, _ in words):
             item['sourceAnchors'] = [
                 dict(zip(('chapter', 'verse'), ref_key(word_ref)),
@@ -297,7 +367,10 @@ def resolve_verse(corpus, book, ref, row):
                 else:
                     text, token, loc = target, word, {}
                 a, b = span(text, token)
-                notes.append({**loc, 'startOffset': a, 'endOffset': b, 'reason': note['reason']})
+                item = {**loc, 'startOffset': a, 'endOffset': b, 'reason': note['reason']}
+                if key == 'unmappedTarget' and native_parts:
+                    item['targetAnchor'] = native_target_anchor(native_parts, a, b)
+                notes.append(item)
     moves = []
     for move in row.get('movedSource', []):
         destination = move['destination']
@@ -313,10 +386,14 @@ def resolve_verse(corpus, book, ref, row):
              'review': {'sourceNotes': sorted(source_notes, key=lambda n: n['startOffset']),
                         'targetNotes': sorted(target_notes, key=lambda n: n['startOffset']),
                         'completeAccounting': True}}
+    if native_parts:
+        entry['targetVersification'] = 'native'
+        entry['targetReferences'] = [dict(zip(('chapter', 'verse'), ref_key(ref))) for ref, _ in native_parts]
     if moves:
         entry['review']['movedSource'] = moves
     decisions = row.get('variantReadings', {})
-    actual_variants = variant_records(corpus, book, refs[:1])
+    required_refs = [] if native_parts and refs and ref_key(refs[0])[1] else refs[:1]
+    actual_variants = variant_records(corpus, book, required_refs)
     optional = variant_records(corpus, book, refs[1:]) | ranged_variant_candidates(corpus, book, refs or [ref])
     require(actual_variants.keys() <= decisions.keys() <= (actual_variants | optional).keys(),
             'Record the SYNO-W decision for each registered Hebrew variant')
@@ -546,12 +623,19 @@ def build(corpus, registry, output):
         ).encode('utf-8')).hexdigest()
         book_provenance = {key: value for key, value in provenance.items() if key != 'reviewRegistrySha256'}
         book_provenance['bookReviewRecordsSha256'] = book_registry_digest
+        native_title_count = sum(row.get('targetVersification') == 'native' for row in ordered.values())
+        if native_title_count:
+            book_provenance['nativeTitleInputsSha256'] = {
+                str(path): sha(root / path) for path in (PSALM_TITLES, NATIVE_TARGET, FORWARD_MAP, REVERSE_MAP)
+            }
         resource = {**common, 'provenance': book_provenance, 'book': name, 'compact': True,
                     'groupDefaults': {'method': 'explicit-assistant-verse-review'}, 'verses': ordered,
                     'unavailable': unavailable, 'variantPlaces': variants}
         write_json(output / filename, resource, compact=True)
         manifest['books'][name] = {'file': filename, 'sha256': sha(output / filename),
-                                  'reviewedTargetVerses': len(verses)}
+                                  'reviewedTargetVerses': len(verses) - native_title_count}
+        if native_title_count:
+            manifest['books'][name]['reviewedNativeTitles'] = native_title_count
     write_json(output / 'index.json', manifest, compact=True)
     return sum(len(v) for v in books.values())
 
@@ -608,7 +692,7 @@ def main():
             count = register_book(corpus, args.book, read(args.reviewers), args.registry or args.root / REGISTRY)
             print(f'{count} independently reviewed chapters registered')
         else:
-            print(f'{build(corpus, args.registry or args.root / REGISTRY, args.output)} reviewed verses built')
+            print(f'{build(corpus, args.registry or args.root / REGISTRY, args.output)} reviewed rows built')
     except (KeyError, ValueError, OSError) as error:
         parser.exit(1, f'{error}\n')
 
