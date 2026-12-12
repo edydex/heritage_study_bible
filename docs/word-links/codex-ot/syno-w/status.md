@@ -27,9 +27,10 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | Ecclesiastes | 222 | 222 | 222 | 2,764 | 152 | 271 |
 | Song of Solomon | 117 | 117 | 117 | 1,197 | 47 | 97 |
 | Isaiah | 1,292 | 1,292 | 1,292 | 16,154 | 508 | 1,095 |
+| Jeremiah | 1,364 | 1,364 | 1,364 | 20,482 | 1,013 | 1,141 |
 | Installed OT total | 23,145 | | | | | |
 
-23 Old Testament books have registered drafts and independent review receipts for every chapter. They cover 18,947 installed body verses and 63 detached native Psalm titles. Drafting and review continue for the remaining books.
+24 Old Testament books have registered drafts and independent review receipts for every chapter. They cover 20,311 installed body verses and 63 detached native Psalm titles. Drafting and review continue for the remaining books.
 
 Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
 
@@ -90,6 +91,8 @@ Two Ecclesiastes builds produced identical files and preserved the preceding 20 
 Two Song of Solomon builds produced identical files and preserved the preceding 21 books. SHA-256 `dcb1fd59dc3e7cd77e5a51365e5ad540e1ceac0f5ebbf5f31da3f4b74909f37d` identifies the Song of Solomon resource. A separate offset check covered 117 verses, 1251 Hebrew offsets, 1948 Russian tokens and 11 movement records. Both Russian reference maps and physical source ownership were verified. The title, the duplicated Russian rows and the Hebrew hair clause at 6:5–6 retain exact physical offsets. The [Song of Solomon witness notes](song-of-solomon-variants.md) give the exact references.
 
 Two Isaiah builds produced identical files and preserved the preceding 22 books. SHA-256 `c855d705de9f3c81454d1604591a369deb3a8002a65044f5851535311eee9084` identifies the Isaiah resource. A separate offset check covered 1292 verses, 16932 Hebrew offsets, 25782 Russian tokens and 85 movement records. Both Russian reference maps and physical source ownership were verified. The exact split and repeated verse boundaries are documented alongside the manuscript decisions. The [Isaiah witness notes](isaiah-variants.md) give the exact references.
+
+Two Jeremiah builds produced identical files and preserved the preceding 23 books. SHA-256 `a007d27dd94df3d14eb5ae5f423e17ee30490e9372735bc2f2cac35d5dd12648` identifies the Jeremiah resource. A separate offset check covered 1364 verses, 21836 Hebrew offsets, 30433 Russian tokens and 57 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the shifted physical chapter boundary, the Aramaic verse, and three reciprocal word transfers. The [Jeremiah witness notes](jeremiah-variants.md) give the exact references.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 
