@@ -1,0 +1,7 @@
+# 2 Chronicles 9 first semantic pass
+
+Read all 31 installed Hebrew and Russian rows. Both installed maps and the physical Hebrew references are the identity. At 9:4 Russian describes Solomon's ascent or passage into the temple with Hebrew, while Swete and Rahlfs–Hanhart give burnt offerings. The two clothing references have distinct anchors. At 9:7 Russian follows Hebrew in referring to Solomon's people. The registered Swete reading gives wives, and Rahlfs–Hanhart prints the men. Both registered decisions are source-text. At 9:10 the Russian Hiram has the written Hebrew anchor with Huram as qere. At 9:15–16 Russian makes the unit shekels explicit, and the two different shield classes and amounts retain their own anchors.
+
+At 9:21 the Russian and Hebrew list the final bird, rendered peacocks in Russian. Rahlfs–Hanhart ends the cargo list with apes. At 9:24 Russian gives weapons as in Hebrew, while Swete and Rahlfs–Hanhart give aromatic resin. The decision is source-text. At 9:27 Russian includes gold with silver, also present in Rahlfs–Hanhart. Gold is separately accounted for in Russian because the physical Hebrew gives only silver. At 9:29 the Hebrew qere Iddo and the Russian Joel have separate local accounting, with Joel found in Rahlfs–Hanhart. The references to Nathan, Ahijah and the seer's visions remain distinct. [Rahlfs–Hanhart, 2 Chronicles 9](https://www.die-bibel.de/en/bible/LXX/2CH.9)
+
+All rows passed exact token accounting and physical Hebrew ownership checks. Independent review is pending.

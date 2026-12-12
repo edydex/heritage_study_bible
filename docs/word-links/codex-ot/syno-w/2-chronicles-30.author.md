@@ -1,0 +1,7 @@
+# 2 Chronicles 30 first semantic pass
+
+Author: Codex genesis_review_24_28. Read all 27 installed Russian and Hebrew passages. The installed canonical and native verse maps are identity. The Russian sentence boundary at 30:18–19 nonetheless puts all of Hebrew 30:18’s closing prayer introduction and first words of the prayer in Russian 30:19. The resource keeps Hebrew 30:19 as the primary row for Russian 30:19 and adds the physical 30:18 row. Reciprocal movement records leave each physical token’s ownership with exactly one destination. The prayer’s content corresponds across the split without inventing Russian words in verse 18.
+
+At 30:8 Russian gives submission where Hebrew uses the idiom of giving a hand. At 30:14 Russian agrees with the Greek in identifying idols as the recipients of incense. At 30:16 Russian mentions both sprinkling and receiving the blood, the first anchored to the installed Hebrew and the second with Greek support. At 30:20 Russian says the Lord forgave the people, where Greek and Hebrew have healing. At 30:24 the king’s gift is ten thousand small livestock in Russian and seven thousand in the installed Hebrew and Rahlfs–Hanhart. Both installed editions give ten thousand for the officials’ separate gift. At 30:27 Russian supplies the conjunction before Levites. [Rahlfs–Hanhart, 2 Chronicles 30](https://www.die-bibel.de/en/bible/LXX/2CH.30)
+
+All 27 passages passed compiler and physical source ownership checks. Independent review is pending.

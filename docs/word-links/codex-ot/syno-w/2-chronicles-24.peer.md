@@ -1,0 +1,9 @@
+# 2 Chronicles 24 independent review
+
+Reviewer Codex exodus_11_15. Independently read all 27 installed Hebrew and Russian verse pairs, then checked the proposed links and gaps. Canonical and native Synodal coordinates agree with physical Hebrew 2Chr.24.1–27.
+
+- At 24:6 verified the gap distinguishing the Russian tent of meeting from the Hebrew and Greek tent of testimony. At 24:10 the Russian says that the chest was filled, agreeing explicitly with Greek, while the Hebrew uses a verb of completion. At 24:11–14 checked distinct anchors for the officials, the collection of silver, and the temple work. [Rahlfs–Hanhart 2 Chronicles 24](https://www.die-bibel.de/en/bible/LXX/2CH.24)
+- At 24:20 Russian keeps the Hebrew prophet's name Zechariah, while the main Greek gives Azariah. Corrected the speech formula links to distinguish Hebrew God from Russian Lord, which agrees with Greek there. At 24:21 the added name Joash is also present in Greek. At 24:23 the place name still links directly, and the preposition is separately accounted for because Russian makes Damascus the destination while Hebrew identifies the king by Damascus. [Rahlfs–Hanhart 2 Chronicles 24](https://www.die-bibel.de/en/bible/LXX/2CH.24)
+- At 24:25 confirmed the written illnesses token and its read form, as well as the separate accounting for Greek and Russian singular son against the installed Hebrew plural. At 24:27 checked written ורב as the anchor for the Russian nominal «множестве» and the qere יִרֶב as a verbal reading. Russian gives the book directly, while Hebrew separately names its record or exposition. [Rahlfs–Hanhart 2 Chronicles 24](https://www.die-bibel.de/en/bible/LXX/2CH.24)
+
+All 27 verses passed structural checks. Independently reviewed chapter resource SHA-256 `3890cd878f65765931a0b5035937481e3c826b29bd0adf61fb835bed5e28d0c6`.

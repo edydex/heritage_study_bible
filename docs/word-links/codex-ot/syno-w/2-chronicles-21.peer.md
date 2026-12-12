@@ -1,0 +1,8 @@
+# 2 Chronicles 21 independent review
+
+Reviewer Codex exodus_11_15. Independently read all 20 installed Hebrew and Russian verse pairs, then checked the proposed links and gaps. Canonical and native Synodal coordinates agree with physical Hebrew 2Chr.21.1–20.
+
+- At 21:2 Russian follows the installed Hebrew in calling Jehoshaphat king of Israel. The main Greek uses Judah and explicitly counts the six brothers. At 21:9 the added Russian flight to the people's dwellings agrees with the main Greek and the parallel Hebrew at 2 Kings 8:21. At 21:11 the Russian place is the hills of Judah, as in Hebrew, while the main Greek gives the cities of Judah. [Rahlfs–Hanhart 2 Chronicles 21](https://www.die-bibel.de/en/bible/LXX/2CH.21) · [2 Kings 8](https://biblehub.com/wlc/2_kings/8.htm)
+- At 21:17 confirmed the registered Greek form Ahaziah and the installed Hebrew Jehoahaz. Both Hebrew and Russian include his wives among the captives, while the main Greek has daughters. At 21:19 joined the Hebrew number and time unit as the equivalent of «второго года». The Greek gives two days, and reading the Hebrew period as two years also has precedent in Rashi. Corrected the preposition links to distinguish Russian causation from Hebrew accompaniment. The Russian explicit aromatics retain their own gap. At 21:20 verified the separate descriptions of burial in David's city and exclusion from the royal tombs. [Rahlfs–Hanhart 2 Chronicles 21](https://www.die-bibel.de/en/bible/LXX/2CH.21) · [Rashi on 2 Chronicles 21:19](https://israel.fm/texts/ii-chronicles/21/19/)
+
+All 20 verses passed structural checks. Independently reviewed chapter resource SHA-256 `aca1538cab781589003703b3d79aba68c368a55c8d80d7279dd2be7aa5db0332`.
