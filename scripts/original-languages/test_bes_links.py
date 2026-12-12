@@ -51,6 +51,8 @@ class SpanishLinks(unittest.TestCase):
 
     def test_selected_additions_do_not_include_substitutions(self):
         marks = read(builder.ROOT / 'src/data/besTextAdditions.json')
+        mixed = marks['Hebrews 13:21']
+        self.assertEqual([mixed['text'][a:b] for a, b in mixed['ranges']], ['obra'])
         text = marks['Colossians 1:14']
         self.assertEqual([text['text'][a:b] for a, b in text['ranges']], ['por medio de su sangre'])
         self.assertNotIn('Colossians 1:12', marks)

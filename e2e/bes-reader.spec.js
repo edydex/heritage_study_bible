@@ -160,3 +160,17 @@ test('switching Greek editions removes BES links until Nestle 1904 is restored',
   await page.locator('label').filter({ hasText: /Nestle 1904/, has: page.locator('input[type=radio]') }).first().click()
   await expect(loved).toHaveAttribute('data-word-paired', 'true')
 })
+
+test('Hebrews 6 keeps the two-verse shift separate from the second action', async ({ page }) => {
+  await page.goto('/#/hebrews/6/4?t=BES,ORIGINAL')
+  const greek = verse(page, 'ORIGINAL', 6)
+  const spanish = verse(page, 'BES', 4)
+  for (const [name, anchor] of [['renovar', /ἀνακαιν/], ['arrepentimiento', /μετ[άά]νοιαν/]]) {
+    await spanish.locator('[data-word-paired="true"]').filter({ hasText: name }).click()
+    await expect(greek.locator('.bible-word-link-active')).toHaveText(anchor)
+    await expect(verse(page, 'ORIGINAL', 4).locator('.bible-word-link-active')).toHaveCount(0)
+  }
+  await greek.locator('[data-word-paired="true"]').filter({ hasText: /ἀνασταυρ/ }).click()
+  await expect(verse(page, 'BES', 6).locator('.bible-word-link-active')).toHaveText(['vuelven', 'a', 'crucificar'])
+  await expect(spanish.locator('.bible-word-link-active')).toHaveCount(0)
+})
