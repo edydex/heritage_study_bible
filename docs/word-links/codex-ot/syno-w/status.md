@@ -11,10 +11,10 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | Deuteronomy | 959 | 959 | 959 | 13,209 | 659 | 1,172 |
 | Joshua | 658 | 658 | 658 | 9,270 | 467 | 1,120 |
 | Judges | 618 | 618 | 618 | 8,966 | 524 | 697 |
-| Ruth | 85 | 85 | 85 | 1,195 | 60 | 83 |
-| 1 Samuel | 810 | 810 | 810 | 12,014 | 678 | 1,108 |
+| Ruth | 85 | 85 | 85 | 1,195 | 60 | 85 |
+| 1 Samuel | 810 | 810 | 810 | 12,014 | 678 | 1,109 |
 | 2 Samuel | 695 | 695 | 695 | 9,878 | 638 | 918 |
-| 1 Kings | 816 | 816 | 816 | 11,946 | 729 | 755 |
+| 1 Kings | 816 | 816 | 816 | 11,946 | 729 | 756 |
 | 2 Kings | 719 | 719 | 719 | 11,210 | 570 | 396 |
 | 1 Chronicles | 942 | 942 | 942 | 9,791 | 351 | 518 |
 | 2 Chronicles | 822 | 822 | 822 | 12,331 | 528 | 636 |
@@ -26,11 +26,11 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | Proverbs | 915 | 915 | 915 | 6,650 | 112 | 758 |
 | Ecclesiastes | 222 | 222 | 222 | 2,764 | 152 | 271 |
 | Song of Solomon | 117 | 117 | 117 | 1,197 | 47 | 97 |
-| Isaiah | 1,292 | 1,292 | 1,292 | 16,154 | 508 | 1,095 |
+| Isaiah | 1,292 | 1,292 | 1,292 | 16,153 | 508 | 1,095 |
 | Jeremiah | 1,364 | 1,364 | 1,364 | 20,482 | 1,013 | 1,141 |
 | Lamentations | 154 | 154 | 154 | 1,472 | 45 | 153 |
 | Ezekiel | 1,273 | 1,273 | 1,273 | 17,642 | 780 | 1,400 |
-| Daniel | 357 | 357 | 357 | 5,448 | 214 | 543 |
+| Daniel | 357 | 357 | 357 | 5,447 | 214 | 544 |
 | Hosea | 197 | 197 | 197 | 2,272 | 82 | 196 |
 | Joel | 73 | 73 | 73 | 915 | 22 | 41 |
 | Amos | 146 | 146 | 146 | 1,935 | 58 | 131 |
@@ -140,6 +140,48 @@ Two Zechariah builds produced identical files and preserved the preceding 37 boo
 Two Malachi builds produced identical files and preserved the preceding 38 books. SHA-256 `3f6e7456dd3d33e95fd874b0c77553adecf9367ba841d38c5a1f33b3e84cea28` identifies the Malachi resource. A separate offset check covered 55 verses, 876 Hebrew offsets, 1308 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the physical chapter boundary and the exact Hebrew and Russian numbering. The [Malachi witness notes](malachi-variants.md) give the exact references.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
+
+## Parallel follow-up
+
+Independent checks verified every Hebrew and Aramaic token and every Russian token against the installed text, including the offset boundaries and movement records. Two rebuilds produced identical files.
+
+- **Alignment corrections.** Ruth 3:5 and 3:17 now record the separate qere behind each Russian мне as a target gap. At 3:12 the written-only אם has its own gap reason. At 1 Samuel 25:22 the possessive phrase and supplied name are separated. At 1 Kings 18:33 the supplied object его is separate. Isaiah 10:6 combines the make verb and trampling noun. Daniel 3:25 combines the two Aramaic speech verbs and accounts for the Russian transition.
+- **Reading notes.** Job 2:9, Psalms 90:7, Jeremiah 2:27 and 2:33, Ezekiel 16:13, 16:18 and 16:22, Joel 3:1, Micah 1:10 and Zechariah 4:2 now record the relevant word senses and written or read forms on the link groups.
+- **Review records.** Cleaned reviewer labels that accidentally included receipt prose in 1 and 2 Chronicles. The chapter resources and receipts for both books retain their existing hashes.
+
+### Open reading decisions
+
+The pinned registry was used for 1,547 decisions. The 103 uncertain decisions retain their exact registry IDs and draft reasons.
+
+| Book | Registry IDs |
+| --- | --- |
+| Genesis | `gen-11-13c`, `gen-49-10` |
+| Exodus | `exod-13-5a` |
+| Leviticus | `lev-7-30`, `lev-20-27` |
+| Numbers | `num-14-10`, `num-16-1b`, `num-32-17` |
+| Deuteronomy | `deut-33-23`, `deut-34-6` |
+| Joshua | `josh-15-18` |
+| Judges | `judg-2-3`, `judg-8-16`, `judg-9-29`, `judg-10-12` |
+| Ruth | `ruth-1-21` |
+| 1 Samuel | `1sam-1-25b`, `1sam-1-28`, `1sam-2-10a`, `1sam-3-13`, `1sam-5-8`, `1sam-13-1`, `1sam-13-20`, `1sam-14-16`, `1sam-15-12a`, `1sam-20-14`, `1sam-21-2`, `1sam-21-4`, `1sam-30-23` |
+| 2 Samuel | `2sam-3-12`, `2sam-4-6`, `2sam-17-3`, `2sam-17-25a`, `2sam-17-28a`, `2sam-20-15`, `2sam-22-3`, `2sam-22-12`, `2sam-22-33b`, `2sam-23-8` |
+| 1 Kings | `1kgs-6-16`, `1kgs-12-2`, `1kgs-18-29` |
+| 2 Kings | `2kgs-1-11` |
+| 1 Chronicles | `1chr-1-41`, `1chr-21-12`, `1chr-27-24` |
+| 2 Chronicles | `2chr-32-22`, `2chr-33-8`, `2chr-35-22` |
+| Job | `job-8-17`, `job-22-9`, `job-23-2`, `job-27-19`, `job-28-4`, `job-30-15`, `job-30-18`, `job-38-10`, `job-41-13` |
+| Psalms | `ps-18-42`, `ps-24-6`, `ps-66-12`, `ps-107-29` |
+| Proverbs | `prov-2-18`, `prov-3-35`, `prov-12-12`, `prov-18-24`, `prov-19-18`, `prov-21-4`, `prov-30-31` |
+| Song of Solomon | `song-7-9` |
+| Isaiah | `isa-7-14`, `isa-14-4`, `isa-28-16`, `isa-33-1`, `isa-34-13`, `isa-40-6`, `isa-49-24`, `isa-52-5a`, `isa-53-9`, `isa-64-7` |
+| Jeremiah | `jer-11-15b`, `jer-14-3`, `jer-48-5`, `jer-48-32a`, `jer-50-11` |
+| Lamentations | `lam-1-7b`, `lam-3-17` |
+| Ezekiel | `ezek-22-4`, `ezek-41-17`, `ezek-42-16b`, `ezek-42-17b`, `ezek-44-7`, `ezek-44-26`, `ezek-45-5`, `ezek-47-13` |
+| Daniel | `dan-8-23`, `dan-9-27`, `dan-10-17`, `dan-11-6b` |
+| Amos | `amos-5-26d` |
+| Micah | `mic-6-9b` |
+| Zephaniah | `zeph-3-17` |
+| Malachi | `mal-2-3b` |
 
 ## Exact references for parallel threads
 

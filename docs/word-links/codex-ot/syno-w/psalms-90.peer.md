@@ -19,3 +19,7 @@ Independently reread all 17 canonical body rows and the detached title. I checke
 The first canonical body follows Greek refuge at 90:1, with exact gaps and the copula separated. At 90:7 I checked read שַׁתָּה on written שת at physical Ps.90.8 and noted that Russian retains the hidden thing where Greek gives our age. At 90:9 Russian has the sound image and Greek a spider. At 90:10 Russian's best time follows the Hebrew pride or boast sense. Rahlfs–Hanhart and the registered Swete reading refer to the greater part. I checked both petitions at 90:17. [Rahlfs–Hanhart, Psalm 89](https://www.die-bibel.de/en/bible/LXX/PSA.89)
 
 All 18 passages pass compiler and physical source ownership checks.
+
+The follow-up reviewer confirmed that the 90:7 note identifies the exact read form at physical Ps.90.8.
+
+Follow-up resource SHA-256 `68dc9698a8051dc34eeae4f2c2709a5578158433255da231136f4003eedecd8d`.
