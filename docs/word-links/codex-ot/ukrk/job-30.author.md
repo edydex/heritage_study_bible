@@ -1,0 +1,7 @@
+# UKRK-R Job 30 · first-author review
+
+I checked all 31 Ukrainian verses against matching physical Job.30.1–31 refs. Strict compile and installed-source validation passed with 195 groups, 30 Hebrew-gap words and 67 Ukrainian-gap words. Awaiting independent review.
+
+- At 30:15 Ukrainian names the speaker's greatness in the wind image, agreeing with the native dignity term. Pinned Swete instead names ἡ ἐλπὶς, hope. The case remains source-text, with the differing pursuing and dispersing verbs unlinked. At 30:18 Ukrainian talks about difficulty removing his own clothing. Hebrew gives a changed or disfigured garment, while Swete expressly gives ἐπελάβετό μου τῆς στολῆς. The action stays uncertain, and the garment and its collar retain separate ordinary links.
+- At 30:4 the Ukrainian juniper berries are separate from Hebrew broom roots. At 30:9 two Hebrew becoming verbs are reduced to one in Ukrainian. At 30:11 the first-person cord qere is on the installed written token. Swete gives φαρέτραν αὐτοῦ, a different object and possessor. At 30:22 the final qere noun has no separate Ukrainian equivalent.
+- At 30:16–17 the differing pouring and piercing actions are separately accounted for. At 30:20 the Hebrew answering and Ukrainian hearing verbs have distinct gaps. At 30:24 the difficult ruin phrase is distinct from the Ukrainian house of bones and the latter part's hypothetical destruction. At 30:31 the two instruments retain their actual anchors, while Ukrainian makes the second one itself weep and leaves the separate sound noun unexpressed.

@@ -1,0 +1,3 @@
+### Job 31 independent semantic review
+
+Checked all 40 installed pairs. Kept the added target negation at 31:1, the two parties in the justice language of 31:13–15, and the participants in the hand-to-mouth action at 31:27. At 31:35 Ukrainian reshapes the Hebrew sign, the adversary and the writ into desire and an advocate writing; main Swete differs again. At 31:39 joined the Hebrew no-payment to the Ukrainian verb for failing to pay, with the separate landowner-to-workers difference left explicit. Pinned Swete similarly distinguishes the payment and the landowner. Strict compile and installed-source check passed all 40 verses.

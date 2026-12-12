@@ -1,0 +1,3 @@
+### Job 25 independent semantic review
+
+Checked all six installed Ukrainian and Hebrew pairs. Ukrainian asks who can count the army and who is beyond the light, with the second expression rendered as he shines. Pinned Swete 25:3 gives an opening question about a possible delay or reprieve for brigands and a different final question. The registered source-text decision stands. In 25:6 Ukrainian distinguishes a worm and a moth, while the second Hebrew term specifically names a worm or grub. Kept that second comparison as an explicit difference. Strict compile and installed-source check passed all six verses.

@@ -1,0 +1,7 @@
+# UKRK-R Job 42 · independent peer review
+
+I reviewed all 17 Ukrainian verses against the installed Hebrew. Strict compile and installed-source validation passed with 215 groups, 20 Hebrew-gap words and 28 Ukrainian-gap words.
+
+- At 42:2 I checked the written and read forms of the first-person knowing verb. I grouped the source's relation from you and the plan noun with the Ukrainian possessive phrase your plans. This preserves the shared referent without equating the source preposition to a possessive in isolation.
+- At 42:6 Swete has ἐτάκην and a separate self-description with γῆν καὶ σποδόν. Ukrainian gives the native repentance expression and describes doing it in dust and ashes. Both registered readings remain source-text. At 42:7 Hebrew's after and speaking terms are jointly expressed by the first Ukrainian participle. The first native divine name and the explicit count of the friends remain omitted.
+- At 42:8 I checked each occurrence of the servant and Job independently, and verified that rejecting represents a different final action from the native folly expression. At 42:10–11 the restoring and sisters readings stay on the installed written anchors and the distinct singular gifts remain individually linked. The three names in 42:14 retain their transliterations and their additional Ukrainian descriptors are accounted for separately. Only the matching death notice occurs at the end of the Ukrainian text.

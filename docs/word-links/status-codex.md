@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT, Job complete through both review passes. 1,069 installed verses in 42 chapters. The peer retained 7,451 groups and replaced 58 with 31. Checked 57 registered readings and followed 1. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
 - UKRK OT, Deuteronomy complete through both review passes. 956 installed verses in 34 chapters. The peer retained 12,968 groups and replaced 81 with 56. Checked 56 registered readings and followed 7. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
 
 - UKRK OT, 1 Chronicles complete through both review passes. 942 installed verses in 29 chapters. The peer retained 9,659 groups and replaced 34 with 23. Checked 52 registered readings and followed 13. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
