@@ -4,7 +4,7 @@
 
 - Psalms 23, 6 installed verses. Both passes complete. 57 link groups. 0 registered witness decisions. The peer revised decisions in 0 verses.
 - Jonah 1, 2, 3, 4, 48 installed verses. Both passes complete. 667 link groups. 3 registered witness decisions. The peer revised decisions in 0 verses.
-- Ruth 1, 22 installed verses. Both passes complete. 316 link groups. 2 registered witness decisions. The peer revised decisions in 7 verses.
+- Ruth 1–4, 85 installed verses. Both passes complete. 1238 link groups. 7 registered witness decisions. The peer revised decisions in 22 verses.
 
 Psalm 23:1 is keyed to the raw installed text. The displayed title projection changes the offsets for both the title and the body. Reader support and admission require a separate integration check.
 
