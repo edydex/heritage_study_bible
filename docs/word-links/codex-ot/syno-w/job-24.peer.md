@@ -1,0 +1,11 @@
+# Job 24 independent semantic review
+
+Independent reviewer: Codex exodus_11_15.
+
+Read all 25 installed Hebrew and Russian verse pairs before comparing the resource and author note. Canonical and native Synodal references coincide with physical Hebrew Job.24.1–25.
+
+- At 24:1 confirmed the source-text decision and kept “those who know him” on written וידעו with qere וְ֝יֹדְעָ֗יו. At 24:2 confirmed both source-text decisions, which preserve an unnamed subject and the pasturing of the stolen flock. The Greek names the subject and mentions the flock’s shepherd. At 24:6 the harvesting verb retains its written anchor יקצירו, read יִקְצ֑וֹרוּ. Russian and Greek identify the field as belonging to others, which is now explicitly tagged in the target gap. [Rahlfs–Hanhart Job 24](https://www.die-bibel.de/en/bible/LXX/JOB.24)
+- At 24:10 the interpretation of a causative walk is possible in the Hebrew and has historical precedent. Russian feeding is already accounted for separately from Hebrew carrying the grain. At 24:11 linked the entire Russian olive oil expression to the Hebrew verb for pressing oil, a derivative of the fresh-oil noun. At 24:16 the Russian marking of houses has historical precedent as an interpretation of the sealing verb. The printed Greek instead explicitly seals the people inside. [Geneva Bible, Job 24](https://luna.dbs.org/bibles/ENGGNV/pdf/books/JOB.pdf#page=21) · [Brown–Driver–Briggs on צהר](https://www.blueletterbible.org/lexicon/h6671/csb/wlc/) · [Rahlfs–Hanhart Job 24](https://www.die-bibel.de/en/bible/LXX/JOB.24)
+- At 24:20 separated Hebrew injustice from the person who is broken in Russian and in the printed Greek. Confirmed the 24:21 decision, which keeps Russian and Hebrew oppression of the childless woman separate from the subsequent withholding of good from the widow. Confirmed the 24:24 decision, where Hebrew and Russian compare the falling people to everyone and to severed heads of grain, while Greek introduces the mallow simile before the grain. [NET Job 24:14–24](https://bible.org/sites/bible.org/resources/download/netbible/ondemand/bybook/job.pdf#page=71) · [Rahlfs–Hanhart Job 24](https://www.die-bibel.de/en/bible/LXX/JOB.24)
+
+All 25 verses passed structural checks. Final resource SHA-256: `2a338ae7f0ccdc6fb75d67ea310a6de07f12eb9bd858c951f060ad7b8ec362e1`.

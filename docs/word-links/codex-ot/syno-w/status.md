@@ -21,9 +21,10 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | Ezra | 280 | 280 | 280 | 3,503 | 58 | 144 |
 | Nehemiah | 406 | 406 | 406 | 4,973 | 190 | 298 |
 | Esther | 167 | 167 | 167 | 2,816 | 115 | 167 |
+| Job | 1,070 | 1,070 | 1,070 | 7,885 | 283 | 917 |
 | Installed OT total | 23,145 | | | | | |
 
-Genesis through Esther have complete registered drafts and independent review receipts for every chapter. The seventeen books cover 12,870 installed body verses. Job drafting and review are in progress.
+Genesis through Job have complete registered drafts and independent review receipts for every chapter. The eighteen books cover 13,940 installed body verses. Psalms drafting and review are in progress.
 
 Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
 
@@ -72,6 +73,8 @@ Two Ezra builds produced identical files and preserved the preceding fourteen bo
 Two Nehemiah builds produced identical files and preserved the preceding fifteen books. SHA-256 `ebf63fb77db2bf52c121965a76d6b79a3085a2d99303d2f6f74f351347a5b130` identifies the Nehemiah resource. A separate offset check covered 406 verses, 5312 Hebrew offsets, 7579 Russian tokens. Native Russian coordinates and wording match throughout. The [Nehemiah witness notes](nehemiah-variants.md) record the source-absent verse, the Hebrew numbering and the chapter boundary.
 
 Two Esther builds produced identical files and preserved the preceding sixteen books. SHA-256 `c3f3c9f3420abedc4ed19d0a50ea0b15c6139b5e0f678ecb2400f72b91debc01` identifies the Esther resource. A separate offset check covered 167 verses, 3045 Hebrew offsets, 4349 Russian tokens. Native Russian coordinates and wording match throughout. The [Esther witness notes](esther-variants.md) record the four verse boundaries and Greek-supported differences.
+
+Two Job builds produced identical files and preserved the preceding seventeen books. SHA-256 `5116c6ee6abf060767b4f716c34c3b86c4941cd37b8d93b844e1c31ab7e92d9d` identifies the Job resource. A separate offset check covered 1070 verses, 8343 Hebrew offsets, 13494 Russian tokens. Both Russian reference maps and physical Hebrew ownership were checked. The supplied wording matches its installed rows. The [Job witness notes](job-variants.md) record the native Russian boundaries, the four repeated canonical rows and Greek-supported differences.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 
