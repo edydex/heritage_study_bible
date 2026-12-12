@@ -1,0 +1,3 @@
+# Ephesians 1 · BES author review
+
+Reviewed all 23 installed verses. At 1:1 BES follows the installed bracketed location `ἐν Ἐφέσῳ`, placing it after the description of the readers. At 1:4–5 BES places `En amor` at the start of the later verse. Both words retain their physical Greek 1:4 anchors. At 1:10 the trailing Greek `ἐν αὐτῷ` is a repeated expression with no separate Spanish counterpart. BES 1:11 renders that verse's own `ἐν ᾧ` as `En Cristo`. The relative at 1:14 is made explicit as `El Espíritu`, and the ensuing clauses identify the implicit redemption agent and acquired people. The author syntax check passed for all 23 verses.

@@ -58,6 +58,10 @@ test('Spanish and Greek link the reviewed match and exclude extra words on a pho
   await expect(dialog.getByLabel('Verse wording')).toHaveValue('BES')
   const occurrence = dialog.locator('[data-occurrence-translation="BES"]').filter({ hasText: 'nos libró del poder' })
   await expect(occurrence.locator('mark')).toHaveText('libró')
+  for (const [reference, rendering] of [['2 Timothy 4:17', 'fui librado'], ['2 Timothy 4:18', 'librará']]) {
+    const row = dialog.locator('li').filter({ hasText: reference })
+    await expect(row.locator('[data-occurrence-translation="BES"] mark')).toHaveText(rendering)
+  }
   await dialog.getByRole('button', { name: 'Close word study' }).click()
   const extra = verse(page, 'BES', 14).locator('[data-word-link]').filter({ hasText: /^sangre$/ })
   await expect(extra).toHaveAttribute('data-word-paired', 'false')

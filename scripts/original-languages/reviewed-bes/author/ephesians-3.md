@@ -1,0 +1,3 @@
+# Ephesians 3 · BES author review
+
+Reviewed all 21 installed verse pairs. At 3:9, `a todos` matches Scrivener's explicit recipient and has no N1904 anchor. BES `administración` follows the N1904 noun there, and BES lacks Scrivener's additional creation phrase. At 3:14, `de nuestro Señor Jesucristo` is present in Scrivener and absent from N1904. The purpose marker `ἵνα` is physically in Greek 3:18 and linked to `para que` in BES 3:17. At 3:18 BES uses the Scrivener order for depth and height, with the corresponding Greek nouns linked at their actual positions. All 21 author rows passed syntax verification.
