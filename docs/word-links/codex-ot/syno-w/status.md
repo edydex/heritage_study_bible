@@ -1,64 +1,19 @@
 # SYNO-W Old Testament status
 
-Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559ac19f70b6694facaeea9399205834ea8ce`. Genesis is the first complete independently reviewed book on the branch. The source repository's Git metadata was read-only, so the separate worktree uses a local shared clone as its control repository.
+Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559ac19f70b6694facaeea9399205834ea8ce`. The separate worktree uses a local shared clone for Git metadata because the source repository metadata is read-only in the work environment.
 
-| Draft scope | Verses | Link groups | Hebrew gap words | Russian gap words |
-|---|---:|---:|---:|---:|
-| Genesis 1 | 31 | 407 | 23 | 66 |
-| Genesis 2 | 25 | 306 | 18 | 16 |
-| Genesis 3 | 24 | 325 | 13 | 6 |
-| Genesis 4 | 26 | 305 | 26 | 24 |
-| Genesis 5 | 32 | 299 | 45 | 7 |
-| Genesis 6 | 22 | 282 | 18 | 38 |
-| Genesis 7 | 24 | 302 | 17 | 52 |
-| Genesis 8 | 22 | 287 | 16 | 29 |
-| Genesis 9 | 29 | 324 | 23 | 25 |
-| Genesis 10 | 32 | 249 | 35 | 11 |
-| Genesis 11 | 32 | 337 | 42 | 56 |
-| Genesis 12 | 20 | 249 | 10 | 30 |
-| Genesis 13 | 18 | 221 | 12 | 15 |
-| Genesis 14 | 24 | 307 | 18 | 20 |
-| Genesis 15 | 21 | 233 | 19 | 17 |
-| Genesis 16 | 16 | 205 | 8 | 12 |
-| Genesis 17 | 27 | 323 | 22 | 26 |
-| Genesis 18 | 33 | 396 | 27 | 64 |
-| Genesis 19 | 38 | 508 | 38 | 56 |
-| Genesis 20 | 18 | 258 | 15 | 32 |
-| Genesis 21 | 34 | 382 | 29 | 33 |
-| Genesis 22 | 24 | 318 | 43 | 9 |
-| Genesis 23 | 20 | 243 | 19 | 13 |
-| Genesis 24 | 67 | 859 | 44 | 94 |
-| Genesis 25 | 34 | 368 | 28 | 29 |
-| Genesis 26 | 35 | 437 | 14 | 31 |
-| Genesis 27 | 46 | 578 | 24 | 22 |
-| Genesis 28 | 22 | 295 | 10 | 11 |
-| Genesis 29 | 35 | 430 | 30 | 43 |
-| Genesis 30 | 43 | 514 | 30 | 53 |
-| Genesis 31 | 55 | 709 | 53 | 120 |
-| Genesis 32 | 32 | 393 | 19 | 40 |
-| Genesis 33 | 20 | 228 | 16 | 15 |
-| Genesis 34 | 31 | 383 | 18 | 39 |
-| Genesis 35 | 29 | 344 | 11 | 33 |
-| Genesis 36 | 43 | 466 | 19 | 17 |
-| Genesis 37 | 36 | 439 | 28 | 19 |
-| Genesis 38 | 30 | 383 | 14 | 21 |
-| Genesis 39 | 23 | 310 | 11 | 14 |
-| Genesis 40 | 23 | 282 | 25 | 9 |
-| Genesis 41 | 57 | 707 | 36 | 36 |
-| Genesis 42 | 38 | 479 | 28 | 5 |
-| Genesis 43 | 34 | 448 | 18 | 25 |
-| Genesis 44 | 34 | 417 | 18 | 35 |
-| Genesis 45 | 28 | 362 | 21 | 20 |
-| Genesis 46 | 34 | 384 | 11 | 10 |
-| Genesis 47 | 31 | 453 | 31 | 18 |
-| Genesis 48 | 22 | 319 | 14 | 15 |
-| Genesis 49 | 33 | 340 | 14 | 21 |
-| Genesis 50 | 26 | 338 | 24 | 17 |
-| Total | 1,533 | 18,731 | 1,145 | 1,469 |
+| Book | Installed body verses | Authored | Independently reviewed | Link groups | Hebrew gap tokens | Russian gap tokens |
+|---|---:|---:|---:|---:|---:|---:|
+| Genesis | 1,533 | 1,533 | 1,533 | 18,731 | 1,145 | 1,469 |
+| Installed OT total | 23,145 | | | | | |
 
-Genesis 1–50 account for 1,533 of the 1,533 installed Genesis verses. The installed canonical target contains 23,145 Old Testament verses in 929 chapters across 39 books. All 50 Genesis chapters have independent review notes and are registered in the reviewed draft build. The build reproduced identical bytes across two runs.
+All 50 Genesis chapters have author and independent review receipts. Their resource and receipt hashes are pinned in the Synodal OT registry. Genesis coverage is 100% of the installed book and 6.62% of the installed OT body verses. Exodus authoring and independent review are in progress.
 
-The preview produced identical bytes with chapters in either direction. Its SHA-256 is `276556ba1ba0bf7528313248142e85d27e0f50b9b74746d4f4c3b589ad2c5fa2`. The offset check compared 20,612 Hebrew offsets and the coverage of 29,301 Russian tokens against the installed texts. All 1,533 canonical Russian rows matched their native counterparts. A synthetic split exercised moved-word ownership and duplicate-anchor rejection.
+Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
+
+During the independent pass, reviewers adjusted idiom groups, connective placement, repeated age units, implied copulas, qere notes and witness gaps. The Genesis 29 review separates supplied finite copulas at 29:2, 16, 17 and 31. The Genesis 40 review places the request particle at 40:14. The Genesis 45 review accounts for the two distinct time expressions at 45:26. Corrected Swete citations against the pinned XML blob `d8af91b234d30c5352d09c75dfb63bf60b7dd7a8`. No external SYNO-W OT pilot correction was visible in the review files at this checkpoint.
+
+Two clean Genesis builds were byte-identical. SHA-256 `d2a66352a339aaa1fb146ae207633106d664007d206ba7b9bb7dc340ab06f258` identifies the generated book. An independent JavaScript check verified 20,612 Hebrew source offsets and 29,301 Russian token spans and compared each canonical row with the native edition.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 
@@ -81,6 +36,11 @@ The Old Testament inventory found nonidentical Russian canonical-to-native refer
 - **Genesis 19:9, 17, 37–38.** The direction of the imperative is unresolved in SYNO-W 19:9 compared with the installed Hebrew and Swete. SYNO-W explicitly preserves the singular speaker in 19:17. Swete corroborates explicit name explanations in 19:37–38.
 - **Genesis 20:14, 16.** Russian duplicates the monetary amount at 20:14, where Swete likewise prints a payment item. The sole installed Hebrew amount is anchored to the Russian at 20:16.
 - **Genesis 31:47.** Иегар-Сагадуфа corresponds to the two written Aramaic words יְגַ֖ר שָׂהֲדוּתָ֑א inside a Hebrew row. The separately written Hebrew name גַּלְעֵֽד׃ corresponds to Галаадом.
-- **Genesis 11:12–13.** The installed native and canonical Russian rows both place parts of the expanded Cainan genealogy in 11:12, where Swete places them in 11:13. The Russian retains the Hebrew numbers 35 at 11:12 and 403 at 11:13. The added words and the adjacent Арфаксад Каинан in 11:13 each have separate decisions in the chapter review. [Swete Genesis 11](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg001/tlg0527.tlg001.1st1K-grc1.xml#L1210-L1229)
-- **Genesis 32:1, 32.** Physical Hebrew `Gen.32.2` and `Gen.32.33` are installed display rows 32:1 and 32:32 respectively. The Russian 32:1 has an extra host-of-God phrase requiring a witness comparison.
+- **Genesis 27:38; 29:32–33.** Swete D and E preserve an expanded close parallel to the Russian clause как Исаак молчал at 27:38. At 29:32, E has the clause behind и дал мне сына. Russian второго at 29:33 has no match in the installed Hebrew or the checked Greek evidence.
+- **Genesis 32:1, 32.** Physical Hebrew `Gen.32.2` and `Gen.32.33` are installed display rows 32:1 and 32:32 respectively. The Russian 32:1 has an extra host-of-God phrase attested in Swete. The second mention has its own installed Hebrew anchor at 32:2.
+- **Genesis 30:11, 32:29.** The written and read forms before Gad have the sense of fortune. Russian прибавилось remains unresolved. At 32:29, Russian оно чудно is absent from the installed Hebrew and Swete’s main text. Judges 13:18 offers a verbal parallel.
+- **Genesis 35:16, 21–22.** Russian repeats the tent and tower clause, where the only installed Hebrew occurrence is 35:21 and Swete has the earlier placement. The Reuben incident and the count of Jacob’s sons share one installed verse at 35:22.
+- **Genesis 43:16, 28 and 44:32.** Swete corroborates the additional description of Benjamin in 43:16, the blessing in 43:28 and the presentation clause in 44:32. The precise Russian spans are recorded as target gaps against the pinned Hebrew.
+- **Genesis 46:27, 47:21 and 49:10.** Russian combines the Hebrew two for Joseph’s sons with the Greek total of seventy-five at 46:27. Russian enslavement at 47:21 has both Samaritan and Greek support. The record uses the Samaritan witness because the Russian lacks the extra Greek reflexive. Russian Примиритель at 49:10 has no exact match to the installed written/read form or the registered Greek and Samaritan comparisons.
+- **Genesis 49:21, 26 and 50:19.** The exact witness for part of the Russian tree image at 49:21 remains open. Swete supports the ancient mountains at 49:26. The Russian fear phrasing at 50:19 has an Onkelos parallel. The Hebrew question about whether Joseph is in God’s place has its own gap.
 - **Psalms 9:0–1, 22:0–1 and 23:1.** Installed Hebrew 9:0 and 22:0 carry the superscriptions, while the canonical Russian first rows start with the bodies. The titles are separate rows at native SYNO-W Psalms 9:1 and 21:1. At Psalm 23:1 both canonical editions put the title and body in one row. Review the canonical/native target title projection before registering title links. Canonical Psalms 9 and 10 share native chapter 9. Canonical 114 and 115 share native chapter 113. Psalm 151 has no row in either installed canonical corpus or installed SYNO-W native Psalms.

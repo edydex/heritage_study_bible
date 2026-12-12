@@ -11,5 +11,5 @@ The first pass compared all 26 installed SYNO-W rows directly with their install
 | 50:19 | The Russian declaration of fear is an interpretive parallel to Onkelos, which has דַּחֲלָא דַיְיָ אֲנָא. Greek expresses belonging to God and the installed Hebrew asks whether Joseph is in God's place. The common אני and אלהים remain linked and the two predicates receive separate gaps. |
 | 50:24–25 | The emphatic infinitives absolute in the promise of God's visitation have explicit source gaps. The same finite посетит renders the finite Hebrew forms in both verses. |
 
-- [Swete, Genesis 50](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg001/tlg0527.tlg001.1st1K-grc1.xml#L8550-L8740)
+- [Swete, Genesis 50](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg001/tlg0527.tlg001.1st1K-grc1.xml#L8552-L8726)
 - [Targum Onkelos, Genesis 50:19, with the Aramaic and English](https://voices.sefaria.org/sheets/456729)

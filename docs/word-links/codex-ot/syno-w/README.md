@@ -23,6 +23,10 @@ python3 -I scripts/original-languages/build-syno-w-ot-links.py check \
 python3 -I scripts/original-languages/build-syno-w-ot-links.py preview \
   scripts/original-languages/reviewed-syno-w-ot/genesis-*.json \
   --output /tmp/syno-w-ot-preview
+python3 -I scripts/original-languages/build-syno-w-ot-links.py register-book Genesis \
+  --reviewers /tmp/syno-genesis-reviewers.json
+python3 -I scripts/original-languages/build-syno-w-ot-links.py build \
+  --output public/data/original-languages/syno-w-ot-word-links
 ```
 
-Keep an author note and a separate independent review note for each chapter. The registered build requires a distinct reviewer and exact hashes of the review resource and both notes. Its output belongs in `public/data/original-languages/syno-w-ot-word-links/`. Preview output carries `draft-preview` status and allows deterministic checks during authoring. Commit and push after the whole book completes review and verification.
+Keep an author note and a separate independent review note for each chapter. The registered build requires a distinct reviewer and exact hashes of the review resource and both notes. Supply a JSON object keyed by chapter number, with distinct `authorReviewer` and `peerReviewer` strings for each chapter. Each peer note includes the SHA-256 of the final chapter resource. The build output belongs in `public/data/original-languages/syno-w-ot-word-links/`. Preview output carries `draft-preview` status and allows deterministic checks during authoring. Commit and push after the whole book completes review and verification.
