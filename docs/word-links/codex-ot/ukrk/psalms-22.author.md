@@ -1,0 +1,3 @@
+### Psalm 22 Ukrainian first semantic review
+
+Read all 31 installed pairs. The title in raw Ukrainian 22:1 uses the exact supplemental Hebrew heading, with the opening cry kept in its body row. At 22:8 pinned Swete 21:9 confirms the third-person trust expression. The native imperative is explicitly separate. In 22:16 the Ukrainian digging matches ὤρυξαν in pinned Swete 21:17. ETCBC 5/6hev1b f8_9 line 12 physically preserves כארו outside brackets, whose interpretation remains disputed. Checked the different closing plea at 22:21 and retained the answering action in Ukrainian and Hebrew. Strict compilation and installed-source check passed.

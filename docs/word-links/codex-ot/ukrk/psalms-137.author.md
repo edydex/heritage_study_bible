@@ -1,0 +1,3 @@
+# Psalm 137 · UKRK Old Testament author review
+
+Reviewed all nine installed verses. At 137:3 both the captors and the ones tormenting them keep distinct source anchors. Verse 5 changes the second forgetting action to losing the hand, and those words remain unlinked. Both tearing-down verbs in 137:7 have separate anchors even though the Ukrainian puts the destruction-to-the-last phrase between them. At 137:9 the order changes around the children and striking, so each word is linked by its meaning and the supplied object pronoun stays separate. Strict compilation and installed-source checks passed.

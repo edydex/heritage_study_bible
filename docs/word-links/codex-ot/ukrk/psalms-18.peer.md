@@ -1,0 +1,7 @@
+### Psalm 18 Ukrainian independent semantic review
+
+Compared every target phrase with the installed words. In 18:1 the heading stays on physical Psalm 18:1 and the opening words on physical 18:2, with the separate names and the unexpressed marker accounted for. At 18:5 separated the action of confronting from the new enfolding action. At 18:15 the target changes the native blast of breath into anger raging. The water and channel words share the regrouped torrential-stream span. In 18:26 preserved the genuine adversative conjunction separately from the altered direction. In 18:32 and 18:39 the natural Ukrainian spans render the whole native phrases for leveling the way and being under the speaker. At 18:41 hearing follows Swete 17:42 εἰσήκουσεν αὐτῶν and stays separate from answering in the base. Preserved the native repeated hail and coals in 18:13, the native disposal action at 18:42, and the collective people at 18:43. The inherited Greek plural description for ps-18-43 disagrees with the pinned main text at 17:44, where λαοῦ is singular. At 18:45 the preposition specifies a different location and the fortresses remain linked. Checked the written and read forms of the deliverance predicate in 18:50.
+
+Strict compilation and installed-source checks passed 50/50 verses and 375 link groups.
+
+[Pinned Swete Psalms](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg027/tlg027.1st1K-grc1.xml).

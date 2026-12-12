@@ -1,0 +1,3 @@
+# Psalm 59 · UKRK Old Testament author review
+
+Reviewed all 17 installed verses with 144 groups. The Saul heading is separately anchored. At 59:1 the target gives the house a possessive, also found in Swete 58:1. At 59:9 the target has my strength as in main-text Swete 58:10, while the installed Hebrew has his. The Ukrainian changes watch or wait to turn. At 59:11 the target has my people like the installed Hebrew, while Swete 58:12 has your law. At 59:10 and 59:15 written חסדו and ינועון keep their installed anchors with the stated qeres. Ukrainian lodges at 59:15, a Hebrew lexical reading distinct from the grumbling in Swete 58:16. Strict compile and check passed.
