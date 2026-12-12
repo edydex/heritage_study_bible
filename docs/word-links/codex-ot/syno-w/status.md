@@ -5,15 +5,24 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | Book | Installed body verses | Authored | Independently reviewed | Link groups | Hebrew gap tokens | Russian gap tokens |
 |---|---:|---:|---:|---:|---:|---:|
 | Genesis | 1,533 | 1,533 | 1,533 | 18,731 | 1,145 | 1,469 |
+| Exodus | 1,213 | 1,213 | 1,213 | 15,128 | 779 | 1,253 |
+| Exodus | 1,213 | 1,213 | 1,213 | 15,128 | 779 | 1,253 |
+| Leviticus | 859 | 418 | 138 | 5,215 | 230 | 314 |
 | Installed OT total | 23,145 | | | | | |
 
-All 50 Genesis chapters have author and independent review receipts. Their resource and receipt hashes are pinned in the Synodal OT registry. Genesis coverage is 100% of the installed book and 6.62% of the installed OT body verses. Exodus authoring and independent review are in progress.
+Genesis and Exodus are complete registered drafts with independent review receipts for every chapter. Leviticus drafting and independent review are in progress.
 
 Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
 
 During the independent pass, reviewers adjusted idiom groups, connective placement, repeated age units, implied copulas, qere notes and witness gaps. The Genesis 29 review separates supplied finite copulas at 29:2, 16, 17 and 31. The Genesis 40 review places the request particle at 40:14. The Genesis 45 review accounts for the two distinct time expressions at 45:26. Corrected Swete citations against the pinned XML blob `d8af91b234d30c5352d09c75dfb63bf60b7dd7a8`. No external SYNO-W OT pilot correction was visible in the review files at this checkpoint.
 
 Two clean Genesis builds were byte-identical. SHA-256 `d2a66352a339aaa1fb146ae207633106d664007d206ba7b9bb7dc340ab06f258` identifies the generated book. An independent JavaScript check verified 20,612 Hebrew source offsets and 29,301 Russian token spans and compared each canonical row with the native edition.
+
+Exodus preserves Hebrew physical shifts in chapters 7–8 and records the split between Russian 14:31 and Hebrew 15:1. The introduction to the song uses 11 exact Hebrew anchors in Russian 14:31. The corresponding Hebrew row records those same 11 moves, and Russian 15:1 begins with the song. All 1,213 canonical Russian rows resolve to identical native Russian wording. Independent offset checks covered 23,713 Russian tokens.
+
+Two Exodus builds were byte-identical and preserved the Genesis book bytes. SHA-256 `2be23ed584f676b09e189b19037e58d4fd99d4aaff7a03a1c69118f212c55237` identifies the generated Exodus book. The independent JavaScript check covered 16,713 Hebrew offsets and 23,713 Russian tokens across all 1,213 canonical/native Russian rows. In Exodus 14:31, the Russian includes the opening of the Song of Moses. The resource anchors that opening to Hebrew 15:1 and retains the nine words of the song’s first line at Russian 15:1.
+
+Exodus has 27 pinned decisions, with the Perizzite placement at Exodus 13:5 (`exod-13-5a`) still uncertain. The [Exodus witness notes](exodus-variants.md) document that question and exact parallel references, including the installed illumination spelling discrepancy at Exodus 35:14 and 39:37.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 
