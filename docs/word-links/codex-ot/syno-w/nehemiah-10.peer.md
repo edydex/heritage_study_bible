@@ -1,0 +1,11 @@
+# Nehemiah 10 peer review
+
+Independent reviewer Codex genesis_review_30_34.
+
+Reviewed resource SHA-256 `200235a50c8ea3d23b202a9887baf666f2b0b76020e87cb8c4e931a26c7ae748`.
+
+Read all 39 verse pairs before checking the complete decision set. Canonical and native Russian coordinates and wording are identical. Every verse in Russian chapter 10 uses the following physical Hebrew verse in chapter 10, from 10:2 for display 10:1 through 10:40 for display 10:39. Physical 10:1 belongs to display 9:38. There are no transfers within those aligned display rows. All 39 verses passed compilation.
+
+- The signatories in 10:1–27 retain their own names and classes. Russian preserves the governor’s title in 10:1, which Rahlfs omits. The name «Невай» at 10:19 follows qere נֵיבָי at written נובי. In 10:28 Russian expresses the two Hebrew participles of knowledge and understanding through a single phrase. In 10:29 the imprecation and oath keep separate anchors despite Russian reversing their order. Both clauses about whose daughters are given or taken retain their separate subjects and objects in 10:30. [Rahlfs 2 Esdras 20](https://thekoinebible.com/text/rahlfs/2-esdras/20.html)
+- In 10:31 the Hebrew grain term and selling infinitive jointly correspond to the Russian general category of things for sale. Rahlfs also has a general sale term. Hebrew and Rahlfs express the seventh year and debt claims as objects of cessation. Russian makes the seventh year the time for leaving debts uncollected. At 10:32 the one-third measure and annual timing retain separate anchors. Russian keeps the Hebrew shekel, and Rahlfs gives a didrachm. [Rahlfs 2 Esdras 20](https://thekoinebible.com/text/rahlfs/2-esdras/20.html) · [NET and NRSV on Nehemiah 10:31](https://classic.net.bible.org/verse.php?book=neh&chapter=10&verse=31)
+- Each provision for the sanctuary in 10:33–39 retains its local wording. The two continual sacrifices, gifts for the various calendar occasions, wood delivery, firstfruits, firstborn, and each recipient of the tithes remain distinct. At 10:38 the priest accompanies the Levites in collecting the tithe, and the two occurrences of tithe in the remittance phrase account for a tithe from their tithes. At 10:39 the gifts, vessels and people in service remain distinct from the commitment to the house of God.

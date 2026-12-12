@@ -1,0 +1,11 @@
+# Nehemiah 9 peer review
+
+Independent reviewer Codex genesis_review_30_34.
+
+Reviewed resource SHA-256 `6935b96539253d02b25ecc1fefe1e5029b6a30988312e8f0d551368f494a06e8`.
+
+Read all 38 installed Russian and Hebrew pairs before checking every group, gap and pinned variant decision. Canonical and native Russian coordinates and wording agree. Hebrew display 9:1–37 uses physical Neh.9.1–37. Display 9:38 uses physical Neh.10.1. The Hebrew tokens stay local to their corresponding Russian display verses. All 38 verses passed compilation.
+
+- In 9:1 Russian has ashes and explicitly names the heads. Hebrew gives earth upon them and Rahlfs gives fasting and sackcloth. The two quarter-day periods in 9:3 are accounted for separately. In 9:6 Rahlfs verifies the addition introducing Ezra as speaker, and the second Russian «Ты» follows qere אַתָּה at written את. The blessing, the different domains of creation, the two names Abram and Abraham, the covenant and the peoples named in it retain local anchors. Rahlfs has the Chaldean country at 9:7, where Russian preserves Ur. [Rahlfs 2 Esdras 19](https://thekoinebible.com/text/rahlfs/2-esdras/19.html)
+- From 9:9 through 9:21 the two reports of the pillars, the actions at the sea, the named kinds of laws, both food and water provisions, both reasons for giving them, and the oath language retain their own accounting. In 9:17 Rahlfs has the return to slavery in Egypt, while Russian explicitly gives the Hebrew rebellion. The second word in the abundant-mercy expression reads qere חֶסֶד at written וחסד. At 9:22 Russian retains the second “land of” phrase in Hebrew, and Rahlfs makes Sihon king of Heshbon without it. [Rahlfs 2 Esdras 19](https://thekoinebible.com/text/rahlfs/2-esdras/19.html)
+- At 9:25 grouped vineyards and olive groves with their shared Russian head noun. At 9:26 «презрели» renders the idiom of casting the law behind their backs, now recorded in a single linked group. At 9:29 «отклонялись» and Hebrew’s verb of sinning retain the documented distinction. At 9:30 Russian explicitly states the purpose for God's delay. At 9:32–37 the several groups of sufferers, the testimony of the prophets, the charges and present servitude remain separately anchored. Checked the signing terms and all three groups in 9:38 against physical Neh.10.1.

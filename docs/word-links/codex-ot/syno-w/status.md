@@ -20,9 +20,10 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | 2 Chronicles | 822 | 822 | 822 | 12,331 | 528 | 636 |
 | Ezra | 280 | 280 | 280 | 3,503 | 58 | 144 |
 | Ezra | 280 | 280 | 280 | 3,503 | 58 | 144 |
+| Nehemiah | 406 | 406 | 406 | 4,973 | 190 | 298 |
 | Installed OT total | 23,145 | | | | | |
 
-Genesis through Ezra have complete registered drafts and independent review receipts for every chapter. The fifteen books cover 12,297 installed body verses. Nehemiah drafting and review are in progress.
+Genesis through Nehemiah have complete registered drafts and independent review receipts for every chapter. The sixteen books cover 12,703 installed body verses. Esther and Job drafting and review are in progress.
 
 Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
 
@@ -69,6 +70,8 @@ Two 2 Chronicles builds produced identical files and preserved the preceding thi
 Two Ezra builds produced identical files and preserved the preceding fourteen books. SHA-256 `ffb8334b113a8c853268b435afeb145caea2862d63022ca4aaf9ce069b7c9cf0` identifies the Ezra resource. A separate offset check covered 280 verses, 3754 Hebrew and Aramaic offsets, 5229 Russian tokens. Native Russian coordinates and wording match throughout. The [Ezra witness notes](ezra-variants.md) record the Aramaic sections and edition-specific variants.
 
 Two Ezra builds produced identical files and preserved the preceding fourteen books. SHA-256 `b7bb0177313f75300c28244ac85962e4f72931ef981e998a4b89903af3ec5039` identifies the Ezra resource. A separate offset check covered 280 verses, 3754 Hebrew and Aramaic offsets, 5229 Russian tokens. Native Russian coordinates and wording match throughout. The [Ezra witness notes](ezra-variants.md) record the Aramaic sections and edition-specific variants.
+
+Two Nehemiah builds produced identical files and preserved the preceding fifteen books. SHA-256 `ebf63fb77db2bf52c121965a76d6b79a3085a2d99303d2f6f74f351347a5b130` identifies the Nehemiah resource. A separate offset check covered 406 verses, 5312 Hebrew offsets, 7579 Russian tokens. Native Russian coordinates and wording match throughout. The [Nehemiah witness notes](nehemiah-variants.md) record the source-absent verse, the Hebrew numbering and the chapter boundary.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 
