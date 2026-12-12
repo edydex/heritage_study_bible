@@ -1,0 +1,1 @@
+Compared all 37 pairs. In 4:1,7,23 the apostles' names are contextual. Jerusalem occurs at the end of 4:5 in Nestle and BES. The elders of Israel and command recipient in 4:8,18 reflect Scrivener. The modal in 4:12 differs in force and is unpaired. The Spirit and the city in the prayer agree with Nestle, but the hand possessive is explicit in Scrivener. No moves.

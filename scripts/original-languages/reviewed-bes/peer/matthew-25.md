@@ -1,0 +1,3 @@
+# BES Matthew 25 independent review
+
+Read 46 Spanish and N1904 verse pairs and checked pertinent Scrivener wordings. The target word enseguida in 25:16 points to the final actual N1904 word at 25:15, and the two groups in 25:2 link by their descriptions despite reversed order. Scrivener gives separate possessives for lamps and jars in 25:3–4, the coming verb in 25:6, the closing clause in 25:13, and the receiving participle at 25:22. In 25:18 both Greek witnesses have earth and differ in construction, so that noun stays linked. I separated the destination preposition and the actual second-person clitic in 25:39.

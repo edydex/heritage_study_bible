@@ -404,3 +404,25 @@ test('Acts 3:1 juntos reaches the end of Greek 2:47 without borrowing the church
   await page.getByRole('button', { name: 'Show BES 3:1' }).click()
   await expect(verse(page, 'BES', 1)).toBeInViewport()
 })
+
+test('Matthew 21 maps the two replies in reverse order, leaving the changed ordinal unlinked', async ({ page }) => {
+  await page.goto('/#/matthew/21/29?t=BES,ORIGINAL')
+  const es = n => verse(page, 'BES', n)
+  const gr = n => verse(page, 'ORIGINAL', n)
+  await es(29).locator('[data-word-paired="true"]').filter({ hasText: 'quiero' }).click()
+  await expect(gr(30).locator('.bible-word-link-active')).toHaveText(/θ[έέ]λω/)
+  await expect(gr(29).locator('.bible-word-link-active')).toHaveCount(0)
+  await gr(29).locator('[data-word-paired="true"]').filter({ hasText: /κ[ύύ]ριε/ }).click()
+  await expect(es(30).locator('.bible-word-link-active')).toHaveText('señor')
+  await expect(es(31).locator('[data-word-link]').filter({ hasText: 'primero' })).toHaveAttribute('data-word-paired', 'false')
+})
+
+test('Acts 7:46 keeps the second Dios separate from God in the grace clause', async ({ page }) => {
+  await page.goto('/#/acts/7/46?t=BES,ORIGINAL')
+  const names = verse(page, 'BES', 46).locator('[data-word-link]').filter({ hasText: /^Dios$/ })
+  await expect(names).toHaveCount(2)
+  await expect(names.last()).toHaveAttribute('data-word-paired', 'false')
+  await names.first().click()
+  await expect(verse(page, 'ORIGINAL', 46).locator('.bible-word-link-active')).toHaveText(/Θεοῦ/)
+  await expect(names.last()).toHaveAttribute('aria-pressed', 'false')
+})

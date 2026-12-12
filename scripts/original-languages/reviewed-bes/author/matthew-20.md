@@ -1,0 +1,3 @@
+# BES Matthew 20 first author
+
+Read the 34 verses against N1904 and installed Scrivener. The answer about the workers going at the end of the BES and Scrivener 20:4 is physically the first three words of N1904 20:5. Links at 20:4 point to those exact verse-5 anchors. In 20:6 Scrivener names the hour and separately calls the workers idle before repeating this in the question. Its further promise at 20:7 is omitted from BES. Its clause at 20:16 is printed in BES, as are disciples at 20:17 and the baptism clauses at 20:22–23. The alternating first possessive at 20:21 and repeated second possessive at 20:23 are separately marked. At 20:34 the first equivalent eye nouns remain linked; BES does not repeat the explicit eyes as subject of the recovery as Scrivener does.
