@@ -1,0 +1,572 @@
+# Old Testament BSB review: Leviticus 6
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 6:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the beginning of the quotation.
+
+@ 6:2
+HE: נֶ֚פֶשׁ כִּ֣י תֶחֱטָ֔א וּמָעֲלָ֥ה מַ֖עַל בַּיהוָ֑ה וְכִחֵ֨שׁ בַּעֲמִית֜וֹ בְּפִקָּד֗וֹן אֽוֹ־בִתְשׂ֤וּמֶת יָד֙ א֣וֹ בְגָזֵ֔ל א֖וֹ עָשַׁ֥ק אֶת־עֲמִיתֽוֹ׃
+TOK: 0:נֶ֚פֶשׁ 1:כִּ֣י 2:תֶחֱטָ֔א 3:וּמָעֲלָ֥ה 4:מַ֖עַל 5:בַּיהוָ֑ה 6:וְכִחֵ֨שׁ 7:בַּעֲמִית֜וֹ 8:בְּפִקָּד֗וֹן 9:אֽוֹ־ 10:בִתְשׂ֤וּמֶת 11:יָד֙ 12:א֣וֹ 13:בְגָזֵ֔ל 14:א֖וֹ 15:עָשַׁ֥ק 16:אֶת־ 17:עֲמִיתֽוֹ׃
+EN: “If someone sins and acts unfaithfully against the LORD by deceiving his#0 neighbor#0 in regard to#0 a deposit or#0 security entrusted to#1 him or#1 stolen, or#2 if he extorts his#1 neighbor#1
+g 0 = someone
+g 1 = If
+g 2 = sins
+g 3 = and acts
+g 4 = unfaithfully
+g 5 = against the LORD
+g 6 = by deceiving
+g 7 = his#0 neighbor
+g 8 = in regard to a deposit
+g 9 = or#0
+g 10 = security
+g 11 = entrusted to him
+g 12 = or#1
+g 13 = stolen
+g 14 = or#2
+g 15 = if he extorts
+g 17 = his#1 neighbor
+s 16 = The object marker has no English counterpart.
+
+@ 6:3
+HE: אֽוֹ־מָצָ֧א אֲבֵדָ֛ה וְכִ֥חֶשׁ בָּ֖הּ וְנִשְׁבַּ֣ע עַל־שָׁ֑קֶר עַל־אַחַ֗ת מִכֹּ֛ל אֲשֶׁר־יַעֲשֶׂ֥ה הָאָדָ֖ם לַחֲטֹ֥א בָהֵֽנָּה׃
+TOK: 0:אֽוֹ־ 1:מָצָ֧א 2:אֲבֵדָ֛ה 3:וְכִ֥חֶשׁ 4:בָּ֖הּ 5:וְנִשְׁבַּ֣ע 6:עַל־ 7:שָׁ֑קֶר 8:עַל־ 9:אַחַ֗ת 10:מִכֹּ֛ל 11:אֲשֶׁר־ 12:יַעֲשֶׂ֥ה 13:הָאָדָ֖ם 14:לַחֲטֹ֥א 15:בָהֵֽנָּה׃
+EN: or#0 finds lost property and#0 lies about it and#1 swears falsely, or#1 if he commits any such sin that a man might commit—
+g 0 = or#0
+g 1 = finds
+g 2 = lost property
+g 3 = and#0 lies
+g 4 = about it
+g 5 = and#1 swears
+g 7 = falsely
+g 9 10 = any
+g 11 = that
+g 12 = might commit
+g 13 = a man
+g 14 = he commits + sin
+g 15 = such
+s 6 = The preposition before “falsely” is implicit in the English adverb.
+s 8 = The preposition is implicit in the recast list of wrongs.
+t or#1 if = Supplied introduction to the final general condition.
+
+@ 6:4
+HE: וְהָיָה֮ כִּֽי־יֶחֱטָ֣א וְאָשֵׁם֒ וְהֵשִׁ֨יב אֶת־הַגְּזֵלָ֜ה אֲשֶׁ֣ר גָּזָ֗ל א֤וֹ אֶת־הָעֹ֙שֶׁק֙ אֲשֶׁ֣ר עָשָׁ֔ק א֚וֹ אֶת־הַפִּקָּד֔וֹן אֲשֶׁ֥ר הָפְקַ֖ד אִתּ֑וֹ א֥וֹ אֶת־הָאֲבֵדָ֖ה אֲשֶׁ֥ר מָצָֽא׃
+TOK: 0:וְהָיָה֮ 1:כִּֽי־ 2:יֶחֱטָ֣א 3:וְאָשֵׁם֒ 4:וְהֵשִׁ֨יב 5:אֶת־ 6:הַגְּזֵלָ֜ה 7:אֲשֶׁ֣ר 8:גָּזָ֗ל 9:א֤וֹ 10:אֶת־ 11:הָעֹ֙שֶׁק֙ 12:אֲשֶׁ֣ר 13:עָשָׁ֔ק 14:א֚וֹ 15:אֶת־ 16:הַפִּקָּד֔וֹן 17:אֲשֶׁ֥ר 18:הָפְקַ֖ד 19:אִתּ֑וֹ 20:א֥וֹ 21:אֶת־ 22:הָאֲבֵדָ֖ה 23:אֲשֶׁ֥ר 24:מָצָֽא׃
+EN: once he#0 has#0 sinned and becomes guilty, he#1 must return what he#2 has#1 stolen or#0 taken by extortion, or#1 the#0 deposit entrusted to him, or#2 the#1 lost property he#3 found,
+g 1 = once
+g 2 = he#0 has sinned
+g 3 = and becomes guilty
+g 4 = he#1 must return
+g 7 = what
+g 8 = he#2 has stolen
+g 9 = or#0
+g 13 = taken by extortion
+g 14 = or#1
+g 16 = the#0 deposit
+g 18 = entrusted
+g 19 = to him
+g 20 = or#2
+g 22 = the#1 lost property
+g 24 = he#3 found
+s 0 = The opening verb of occurrence is implicit in “once”.
+s 5 10 15 21 = The object markers have no English counterpart.
+s 6 = “The stolen thing” is implicit in “what he has stolen”.
+s 11 = “The extorted thing” is implicit in “taken by extortion”.
+s 12 17 23 = The relative markers are implicit in the coordinated objects and the clauses describing them.
+
+@ 6:5
+HE: א֠וֹ מִכֹּ֞ל אֲשֶׁר־יִשָּׁבַ֣ע עָלָיו֮ לַשֶּׁקֶר֒ וְשִׁלַּ֤ם אֹתוֹ֙ בְּרֹאשׁ֔וֹ וַחֲמִשִׁתָ֖יו יֹסֵ֣ף עָלָ֑יו לַאֲשֶׁ֨ר ה֥וּא ל֛וֹ יִתְּנֶ֖נּוּ בְּי֥וֹם אַשְׁמָתֽוֹ׃
+TOK: 0:א֠וֹ 1:מִכֹּ֞ל 2:אֲשֶׁר־ 3:יִשָּׁבַ֣ע 4:עָלָיו֮ 5:לַשֶּׁקֶר֒ 6:וְשִׁלַּ֤ם 7:אֹתוֹ֙ 8:בְּרֹאשׁ֔וֹ 9:וַחֲמִשִׁתָ֖יו 10:יֹסֵ֣ף 11:עָלָ֑יו 12:לַאֲשֶׁ֨ר 13:ה֥וּא 14:ל֛וֹ 15:יִתְּנֶ֖נּוּ 16:בְּי֥וֹם 17:אַשְׁמָתֽוֹ׃
+EN: or anything else about which he#0 has sworn falsely.  He must make restitution in full, add a fifth of the#0 value, and pay it to the#1 owner on the#2 day he#1 acknowledges his guilt.
+g 0 = or
+g 1 = anything else
+g 2 = which
+g 3 = he#0 has sworn
+g 4 = about
+g 5 = falsely
+g 6 = He must make restitution
+g 8 = in full
+g 9 = a fifth of the value
+g 10 = add
+g 12 13 14 = to the owner
+g 15 = pay it
+g 16 = on the day
+g 17 = his guilt
+s 7 = The object of restitution is supplied by the preceding list of property.
+s 11 = The amount to which the fifth is added is implicit in “a fifth of the value”.
+t and = Supplied connector between the two consecutive instructions.
+t he#1 acknowledges = Supplied verb in the phrase identifying the day of his guilt.
+
+@ 6:6
+HE: וְאֶת־אֲשָׁמ֥וֹ יָבִ֖יא לַיהוָ֑ה אַ֣יִל תָּמִ֧ים מִן־הַצֹּ֛אן בְּעֶרְכְּךָ֥ לְאָשָׁ֖ם אֶל־הַכֹּהֵֽן׃
+TOK: 0:וְאֶת־ 1:אֲשָׁמ֥וֹ 2:יָבִ֖יא 3:לַיהוָ֑ה 4:אַ֣יִל 5:תָּמִ֧ים 6:מִן־ 7:הַצֹּ֛אן 8:בְּעֶרְכְּךָ֥ 9:לְאָשָׁ֖ם 10:אֶל־ 11:הַכֹּהֵֽן׃
+EN: Then he must bring to#0 the#0 priest his guilt offering to#1 the#1 LORD: an unblemished ram of proper value from the#2 flock.
+g 0 = Then
+g 1 = his guilt offering
+g 2 = he must bring
+g 3 = to#1 the LORD
+g 4 = ram
+g 5 = an unblemished
+g 6 = from
+g 7 = the#2 flock
+g 8 = of proper value
+g 10 = to#0
+g 11 = the#0 priest
+s 9 = Repeated “as a guilt offering” is implicit after the offering is named.
+
+@ 6:7
+HE: וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן לִפְנֵ֥י יְהוָ֖ה וְנִסְלַ֣ח ל֑וֹ עַל־אַחַ֛ת מִכֹּ֥ל אֲשֶֽׁר־יַעֲשֶׂ֖ה לְאַשְׁמָ֥ה בָֽהּ׃
+TOK: 0:וְכִפֶּ֨ר 1:עָלָ֧יו 2:הַכֹּהֵ֛ן 3:לִפְנֵ֥י 4:יְהוָ֖ה 5:וְנִסְלַ֣ח 6:ל֑וֹ 7:עַל־ 8:אַחַ֛ת 9:מִכֹּ֥ל 10:אֲשֶֽׁר־ 11:יַעֲשֶׂ֖ה 12:לְאַשְׁמָ֥ה 13:בָֽהּ׃
+EN: In this way the#0 priest will#0 make atonement for#0 him before the#1 LORD, and he#0 will#1 be forgiven for#1 anything he#1 may have done to incur guilt.”
+g 0 = In this way + will#0 make atonement
+g 1 = for#0 him
+g 2 = the#0 priest
+g 3 = before
+g 4 = the#1 LORD
+g 5 = and he will be forgiven
+g 7 = for#1
+g 8 9 = anything
+g 11 = he#1 may have done
+g 12 = to incur guilt
+s 6 = The beneficiary of the Hebrew passive is expressed as its English subject “he”.
+s 10 = The relative is implicit in “anything he may have done”.
+s 13 = “In it” is implicit in the specification of the act.
+
+@ 6:8
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the beginning of the quotation.
+
+@ 6:9
+HE: צַ֤ו אֶֽת־אַהֲרֹן֙ וְאֶת־בָּנָ֣יו לֵאמֹ֔ר זֹ֥את תּוֹרַ֖ת הָעֹלָ֑ה הִ֣וא הָעֹלָ֡ה עַל֩ מוֹקְדָ֨ה עַל־הַמִּזְבֵּ֤חַ כָּל־הַלַּ֙יְלָה֙ עַד־הַבֹּ֔קֶר וְאֵ֥שׁ הַמִּזְבֵּ֖חַ תּ֥וּקַד בּֽוֹ׃
+TOK: 0:צַ֤ו 1:אֶֽת־ 2:אַהֲרֹן֙ 3:וְאֶת־ 4:בָּנָ֣יו 5:לֵאמֹ֔ר 6:זֹ֥את 7:תּוֹרַ֖ת 8:הָעֹלָ֑ה 9:הִ֣וא 10:הָעֹלָ֡ה 11:עַל֩ 12:מוֹקְדָ֨ה 13:עַל־ 14:הַמִּזְבֵּ֤חַ 15:כָּל־ 16:הַלַּ֙יְלָה֙ 17:עַד־ 18:הַבֹּ֔קֶר 19:וְאֵ֥שׁ 20:הַמִּזְבֵּ֖חַ 21:תּ֥וּקַד 22:בּֽוֹ׃
+EN: “Command Aaron and#0 his sons that this is#0 the#0 law of#0 the#1 burnt#0 offering#0: The burnt#1 offering#1 is#1 to remain on#0 the#2 hearth of#1 the#3 altar#0 all night, until morning, and#1 the#4 fire must be kept burning on#1 the#5 altar#1.
+g 0 = Command
+g 2 = Aaron
+g 3 = and#0
+g 4 = his sons
+g 5 = that
+g 6 = this
+g 7 = the#0 law
+g 8 = of#0 the burnt offering
+g 10 = The burnt offering
+g 11 = on#0
+g 12 = the#2 hearth
+g 13 = of#1
+g 14 = the#3 altar
+g 15 = all
+g 16 = night
+g 17 = until
+g 18 = morning
+g 19 = and#1 the fire
+g 20 = the#5 altar
+g 21 = must be kept burning
+g 22 = on#1
+s 1 = The object marker has no English counterpart.
+s 9 = The resumptive pronoun is implicit after the identification of the offering.
+t is#0 = Supplied copula introducing the law.
+t is#1 to remain = Supplied verb and auxiliary in the statement of where the offering stays.
+
+@ 6:10
+HE: וְלָבַ֨שׁ הַכֹּהֵ֜ן מִדּ֣וֹ בַ֗ד וּמִֽכְנְסֵי־בַד֮ יִלְבַּ֣שׁ עַל־בְּשָׂרוֹ֒ וְהֵרִ֣ים אֶת־הַדֶּ֗שׁן אֲשֶׁ֨ר תֹּאכַ֥ל הָאֵ֛שׁ אֶת־הָעֹלָ֖ה עַל־הַמִּזְבֵּ֑חַ וְשָׂמ֕וֹ אֵ֖צֶל הַמִּזְבֵּֽחַ׃
+TOK: 0:וְלָבַ֨שׁ 1:הַכֹּהֵ֜ן 2:מִדּ֣וֹ 3:בַ֗ד 4:וּמִֽכְנְסֵי־ 5:בַד֮ 6:יִלְבַּ֣שׁ 7:עַל־ 8:בְּשָׂרוֹ֒ 9:וְהֵרִ֣ים 10:אֶת־ 11:הַדֶּ֗שׁן 12:אֲשֶׁ֨ר 13:תֹּאכַ֥ל 14:הָאֵ֛שׁ 15:אֶת־ 16:הָעֹלָ֖ה 17:עַל־ 18:הַמִּזְבֵּ֑חַ 19:וְשָׂמ֕וֹ 20:אֵ֖צֶל 21:הַמִּזְבֵּֽחַ׃
+EN: And the#0 priest shall#0 put on his linen#0 robe and#0 linen#1 undergarments, and#1 he shall#1 remove from the#1 altar the#2 ashes of the#3 burnt offering that the#4 fire has consumed and#2 place them beside it.
+g 0 = And + shall#0 put on
+g 1 = the#0 priest
+g 2 = his + robe
+g 3 = linen#0
+g 4 = and#0 + undergarments
+g 5 = linen#1
+g 9 = and#1 he shall remove
+g 11 = the#2 ashes
+g 12 = that
+g 13 = has consumed
+g 14 = the#4 fire
+g 16 = of the burnt offering
+g 17 = from
+g 18 = the#1 altar
+g 19 = and#2 place them
+g 20 = beside
+g 21 = it
+s 6 7 8 = The repeated act of putting on the undergarments is already described.
+s 10 15 = The object markers have no English counterpart.
+
+@ 6:11
+HE: וּפָשַׁט֙ אֶת־בְּגָדָ֔יו וְלָבַ֖שׁ בְּגָדִ֣ים אֲחֵרִ֑ים וְהוֹצִ֤יא אֶת־הַדֶּ֙שֶׁן֙ אֶל־מִח֣וּץ לַֽמַּחֲנֶ֔ה אֶל־מָק֖וֹם טָהֽוֹר׃
+TOK: 0:וּפָשַׁט֙ 1:אֶת־ 2:בְּגָדָ֔יו 3:וְלָבַ֖שׁ 4:בְּגָדִ֣ים 5:אֲחֵרִ֑ים 6:וְהוֹצִ֤יא 7:אֶת־ 8:הַדֶּ֙שֶׁן֙ 9:אֶל־ 10:מִח֣וּץ 11:לַֽמַּחֲנֶ֔ה 12:אֶל־ 13:מָק֖וֹם 14:טָהֽוֹר׃
+EN: Then he must take off his garments, put on other clothes, and carry the#0 ashes outside the#1 camp to a ceremonially clean place.
+g 0 = Then he must take off
+g 2 = his garments
+g 3 = put on
+g 4 = clothes
+g 5 = other
+g 6 = and carry
+g 8 = the#0 ashes
+g 10 = outside
+g 11 = the#1 camp
+g 12 = to
+g 13 = place
+g 14 = a ceremonially clean
+s 1 7 = The object markers have no English counterpart.
+s 9 = The direction “to outside” is expressed by “outside”.
+
+@ 6:12
+HE: וְהָאֵ֨שׁ עַל־הַמִּזְבֵּ֤חַ תּֽוּקַד־בּוֹ֙ לֹ֣א תִכְבֶּ֔ה וּבִעֵ֨ר עָלֶ֧יהָ הַכֹּהֵ֛ן עֵצִ֖ים בַּבֹּ֣קֶר בַּבֹּ֑קֶר וְעָרַ֤ךְ עָלֶ֙יהָ֙ הָֽעֹלָ֔ה וְהִקְטִ֥יר עָלֶ֖יהָ חֶלְבֵ֥י הַשְּׁלָמִֽים׃
+TOK: 0:וְהָאֵ֨שׁ 1:עַל־ 2:הַמִּזְבֵּ֤חַ 3:תּֽוּקַד־ 4:בּוֹ֙ 5:לֹ֣א 6:תִכְבֶּ֔ה 7:וּבִעֵ֨ר 8:עָלֶ֧יהָ 9:הַכֹּהֵ֛ן 10:עֵצִ֖ים 11:בַּבֹּ֣קֶר 12:בַּבֹּ֑קֶר 13:וְעָרַ֤ךְ 14:עָלֶ֙יהָ֙ 15:הָֽעֹלָ֔ה 16:וְהִקְטִ֥יר 17:עָלֶ֖יהָ 18:חֶלְבֵ֥י 19:הַשְּׁלָמִֽים׃
+EN: The fire#0 on#0 the#0 altar shall be#0 kept burning; it#0 must not be#1 extinguished. Every morning the#1 priest is to#0 add wood to#1 the#2 fire#1, arrange the#3 burnt offering on#1 it#1, and burn the#4 fat portions of the#5 peace offerings on#2 it#2.
+g 0 = The fire
+g 1 = on#0
+g 2 = the#0 altar
+g 3 = shall be kept burning
+g 5 = not
+g 6 = it#0 must + be#1 extinguished
+g 7 = is to add
+g 8 = to#1 the fire
+g 9 = the#1 priest
+g 10 = wood
+g 11 12 = Every morning
+g 13 = arrange
+g 14 = on#1 it
+g 15 = the#3 burnt offering
+g 16 = and burn
+g 17 = on#2 it
+g 18 = the#4 fat portions
+g 19 = of the peace offerings
+s 4 = The repeated location “on it” is expressed once as “on the altar”.
+
+@ 6:13
+HE: אֵ֗שׁ תָּמִ֛יד תּוּקַ֥ד עַל־הַמִּזְבֵּ֖חַ לֹ֥א תִכְבֶֽה׃
+TOK: 0:אֵ֗שׁ 1:תָּמִ֛יד 2:תּוּקַ֥ד 3:עַל־ 4:הַמִּזְבֵּ֖חַ 5:לֹ֥א 6:תִכְבֶֽה׃
+EN: The fire shall be#0 kept burning on the altar continually; it must not be#1 extinguished.
+g 0 = The fire
+g 1 = continually
+g 2 = shall be kept burning
+g 3 = on
+g 4 = the altar
+g 5 = not
+g 6 = it must + be#1 extinguished
+
+@ 6:14
+HE: וְזֹ֥את תּוֹרַ֖ת הַמִּנְחָ֑ה הַקְרֵ֨ב אֹתָ֤הּ בְּנֵֽי־אַהֲרֹן֙ לִפְנֵ֣י יְהוָ֔ה אֶל־פְּנֵ֖י הַמִּזְבֵּֽחַ׃
+TOK: 0:וְזֹ֥את 1:תּוֹרַ֖ת 2:הַמִּנְחָ֑ה 3:הַקְרֵ֨ב 4:אֹתָ֤הּ 5:בְּנֵֽי־ 6:אַהֲרֹן֙ 7:לִפְנֵ֣י 8:יְהוָ֔ה 9:אֶל־ 10:פְּנֵ֖י 11:הַמִּזְבֵּֽחַ׃
+EN: Now this is the#0 law of#0 the#1 grain offering: Aaron’s sons shall present it before the#2 LORD in front of#1 the#3 altar.
+g 0 = Now this
+g 1 = the#0 law
+g 2 = of#0 the grain offering
+g 3 = shall present
+g 4 = it
+g 5 = sons
+g 6 = Aaron’s
+g 7 = before
+g 8 = the#2 LORD
+g 9 10 = in front of
+g 11 = the#3 altar
+t is = Supplied copula introducing the law.
+
+@ 6:15
+HE: וְהֵרִ֨ים מִמֶּ֜נּוּ בְּקֻמְצ֗וֹ מִסֹּ֤לֶת הַמִּנְחָה֙ וּמִשַּׁמְנָ֔הּ וְאֵת֙ כָּל־הַלְּבֹנָ֔ה אֲשֶׁ֖ר עַל־הַמִּנְחָ֑ה וְהִקְטִ֣יר הַמִּזְבֵּ֗חַ רֵ֧יחַ נִיחֹ֛חַ אַזְכָּרָתָ֖הּ לַיהוָֽה׃
+TOK: 0:וְהֵרִ֨ים 1:מִמֶּ֜נּוּ 2:בְּקֻמְצ֗וֹ 3:מִסֹּ֤לֶת 4:הַמִּנְחָה֙ 5:וּמִשַּׁמְנָ֔הּ 6:וְאֵת֙ 7:כָּל־ 8:הַלְּבֹנָ֔ה 9:אֲשֶׁ֖ר 10:עַל־ 11:הַמִּנְחָ֑ה 12:וְהִקְטִ֣יר 13:הַמִּזְבֵּ֗חַ 14:רֵ֧יחַ 15:נִיחֹ֛חַ 16:אַזְכָּרָתָ֖הּ 17:לַיהוָֽה׃
+EN: The priest is to#0 remove a#0 handful of fine flour and#0 olive oil, together with all the#0 frankincense from the#1 grain offering, and#1 burn the#2 memorial portion on the#3 altar as a#1 pleasing aroma to#1 the#4 LORD.
+g 0 = is to remove
+g 2 = a#0 handful
+g 3 = of fine flour
+g 5 = and#0 olive oil
+g 6 = together with
+g 7 = all
+g 8 = the#0 frankincense
+g 10 = from
+g 11 = the#1 grain offering
+g 12 = and#1 burn
+g 13 = on the altar
+g 14 = as a + aroma
+g 15 = pleasing
+g 16 = the#2 memorial portion
+g 17 = to#1 the LORD
+s 1 4 = The first mention of the grain offering and its referring pronoun are expressed once with the list of ingredients.
+s 9 = The relative is implicit in “from the grain offering”.
+t The priest = Supplied explicit subject of “is to remove”.
+
+@ 6:16
+HE: וְהַנּוֹתֶ֣רֶת מִמֶּ֔נָּה יֹאכְל֖וּ אַהֲרֹ֣ן וּבָנָ֑יו מַצּ֤וֹת תֵּֽאָכֵל֙ בְּמָק֣וֹם קָדֹ֔שׁ בַּחֲצַ֥ר אֹֽהֶל־מוֹעֵ֖ד יֹאכְלֽוּהָ׃
+TOK: 0:וְהַנּוֹתֶ֣רֶת 1:מִמֶּ֔נָּה 2:יֹאכְל֖וּ 3:אַהֲרֹ֣ן 4:וּבָנָ֑יו 5:מַצּ֤וֹת 6:תֵּֽאָכֵל֙ 7:בְּמָק֣וֹם 8:קָדֹ֔שׁ 9:בַּחֲצַ֥ר 10:אֹֽהֶל־ 11:מוֹעֵ֖ד 12:יֹאכְלֽוּהָ׃
+EN: Aaron and his sons are#0 to#0 eat#0 the#0 remainder. It must be eaten without leaven in#0 a holy place; they are#1 to#1 eat#1 it in#1 the#1 courtyard of#0 the#2 Tent of#1 Meeting.
+g 0 = the#0 remainder
+g 2 = are#0 to eat
+g 3 = Aaron
+g 4 = and his sons
+g 5 = without leaven
+g 6 = It must be eaten
+g 7 = in#0 + place
+g 8 = a holy
+g 9 = in#1 the courtyard
+g 10 11 = of#0 the Tent of Meeting
+g 12 = they are to eat it
+s 1 = “Of it” is implicit in the description of the remainder.
+
+@ 6:17
+HE: לֹ֤א תֵאָפֶה֙ חָמֵ֔ץ חֶלְקָ֛ם נָתַ֥תִּי אֹתָ֖הּ מֵאִשָּׁ֑י קֹ֤דֶשׁ קָֽדָשִׁים֙ הִ֔וא כַּחַטָּ֖את וְכָאָשָֽׁם׃
+TOK: 0:לֹ֤א 1:תֵאָפֶה֙ 2:חָמֵ֔ץ 3:חֶלְקָ֛ם 4:נָתַ֥תִּי 5:אֹתָ֖הּ 6:מֵאִשָּׁ֑י 7:קֹ֤דֶשׁ 8:קָֽדָשִׁים֙ 9:הִ֔וא 10:כַּחַטָּ֖את 11:וְכָאָשָֽׁם׃
+EN: It#0 must not be baked with leaven; I have assigned it as their portion of My offerings made by fire. It#1 is most holy, like the#0 sin offering#0 and the#1 guilt offering#1.
+g 0 = not
+g 1 = It#0 must + be baked
+g 2 = with leaven
+g 3 = as their portion
+g 4 = I have assigned
+g 5 = it
+g 6 = of My offerings made by fire
+g 7 8 = most holy
+g 9 = It#1
+g 10 = like the sin offering
+g 11 = and the guilt offering
+t is = Supplied copula in the classification of the offering.
+
+@ 6:18
+HE: כָּל־זָכָ֞ר בִּבְנֵ֤י אַהֲרֹן֙ יֹֽאכֲלֶ֔נָּה חָק־עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם מֵאִשֵּׁ֖י יְהוָ֑ה כֹּ֛ל אֲשֶׁר־יִגַּ֥ע בָּהֶ֖ם יִקְדָּֽשׁ׃
+TOK: 0:כָּל־ 1:זָכָ֞ר 2:בִּבְנֵ֤י 3:אַהֲרֹן֙ 4:יֹֽאכֲלֶ֔נָּה 5:חָק־ 6:עוֹלָם֙ 7:לְדֹרֹ֣תֵיכֶ֔ם 8:מֵאִשֵּׁ֖י 9:יְהוָ֑ה 10:כֹּ֛ל 11:אֲשֶׁר־ 12:יִגַּ֥ע 13:בָּהֶ֖ם 14:יִקְדָּֽשׁ׃
+EN: Any male among the#0 sons of Aaron may eat it. This is a permanent portion from the#1 offerings made by fire to#0 the#2 LORD for the#3 generations to#1 come. Anything that touches them will become holy.”
+g 0 = Any
+g 1 = male
+g 2 = among the sons
+g 3 = of Aaron
+g 4 = may eat it
+g 5 = portion
+g 6 = a permanent
+g 7 = for the generations to come
+g 8 = from the offerings made by fire
+g 9 = to#0 the LORD
+g 10 = Anything
+g 11 = that
+g 12 = touches
+g 13 = them
+g 14 = will become holy
+t This is = Supplied subject and copula introducing the permanent portion.
+
+@ 6:19
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the beginning of the quotation.
+
+@ 6:20
+HE: זֶ֡ה קָרְבַּן֩ אַהֲרֹ֨ן וּבָנָ֜יו אֲשֶׁר־יַקְרִ֣יבוּ לַֽיהוָ֗ה בְּיוֹם֙ הִמָּשַׁ֣ח אֹת֔וֹ עֲשִׂירִ֨ת הָאֵפָ֥ה סֹ֛לֶת מִנְחָ֖ה תָּמִ֑יד מַחֲצִיתָ֣הּ בַּבֹּ֔קֶר וּמַחֲצִיתָ֖הּ בָּעָֽרֶב׃
+TOK: 0:זֶ֡ה 1:קָרְבַּן֩ 2:אַהֲרֹ֨ן 3:וּבָנָ֜יו 4:אֲשֶׁר־ 5:יַקְרִ֣יבוּ 6:לַֽיהוָ֗ה 7:בְּיוֹם֙ 8:הִמָּשַׁ֣ח 9:אֹת֔וֹ 10:עֲשִׂירִ֨ת 11:הָאֵפָ֥ה 12:סֹ֛לֶת 13:מִנְחָ֖ה 14:תָּמִ֑יד 15:מַחֲצִיתָ֣הּ 16:בַּבֹּ֔קֶר 17:וּמַחֲצִיתָ֖הּ 18:בָּעָֽרֶב׃
+EN: “This is#0 the#0 offering#0 that Aaron and#0 his sons must present to the#1 LORD on the#2 day he is#1 anointed: a#0 tenth of#0 an ephah of#1 fine flour as a#1 regular grain offering#1, half#0 of#2 it in#0 the#3 morning and#1 half#1 in#1 the#4 evening.
+g 0 = This
+g 1 = the#0 offering
+g 2 = Aaron
+g 3 = and#0 his sons
+g 4 = that
+g 5 = must present
+g 6 = to the LORD
+g 7 = on the day
+g 8 = is#1 anointed
+g 9 = he
+g 10 = a#0 tenth
+g 11 = of#0 an ephah
+g 12 = of#1 fine flour
+g 13 = grain offering
+g 14 = as a regular
+g 15 = half#0 of it
+g 16 = in#0 the morning
+g 17 = and#1 half
+g 18 = in#1 the evening
+t is#0 = Supplied copula introducing the offering.
+
+@ 6:21
+HE: עַֽל־מַחֲבַ֗ת בַּשֶּׁ֛מֶן תֵּעָשֶׂ֖ה מֻרְבֶּ֣כֶת תְּבִיאֶ֑נָּה תֻּפִינֵי֙ מִנְחַ֣ת פִּתִּ֔ים תַּקְרִ֥יב רֵֽיחַ־נִיחֹ֖חַ לַיהוָֽה׃
+TOK: 0:עַֽל־ 1:מַחֲבַ֗ת 2:בַּשֶּׁ֛מֶן 3:תֵּעָשֶׂ֖ה 4:מֻרְבֶּ֣כֶת 5:תְּבִיאֶ֑נָּה 6:תֻּפִינֵי֙ 7:מִנְחַ֣ת 8:פִּתִּ֔ים 9:תַּקְרִ֥יב 10:רֵֽיחַ־ 11:נִיחֹ֖חַ 12:לַיהוָֽה׃
+EN: It shall be prepared with oil on a#0 griddle; you are to#0 bring it#0 well-kneaded and present it#1 as a#1 grain offering broken in pieces, a#2 pleasing aroma to#1 the LORD.
+g 0 = on
+g 1 = a#0 griddle
+g 2 = with oil
+g 3 = It shall be prepared
+g 4 = well-kneaded
+g 5 = you are to bring it
+g 7 = as a grain offering
+g 8 = broken in pieces
+g 9 = present
+g 10 = a#2 + aroma
+g 11 = pleasing
+g 12 = to#1 the LORD
+s 6 = The additional preparation term is not separately expressed in the BSB's printed description.
+t and = Supplied connective joining the verbs “bring” and “present”.
+t it#1 = Supplied object of “present”.
+
+@ 6:22
+HE: וְהַכֹּהֵ֨ן הַמָּשִׁ֧יחַ תַּחְתָּ֛יו מִבָּנָ֖יו יַעֲשֶׂ֣ה אֹתָ֑הּ חָק־עוֹלָ֕ם לַיהוָ֖ה כָּלִ֥יל תָּקְטָֽר׃
+TOK: 0:וְהַכֹּהֵ֨ן 1:הַמָּשִׁ֧יחַ 2:תַּחְתָּ֛יו 3:מִבָּנָ֖יו 4:יַעֲשֶׂ֣ה 5:אֹתָ֑הּ 6:חָק־ 7:עוֹלָ֕ם 8:לַיהוָ֖ה 9:כָּלִ֥יל 10:תָּקְטָֽר׃
+EN: The priest, who is#0 one of Aaron’s sons and will be#0 anointed to#0 take his place, is#1 to#1 prepare it#0. As a permanent portion for the LORD, it#1 must be#1 burned completely.
+g 0 = The priest
+g 1 = will be anointed
+g 2 = to#0 take his place
+g 3 = who + one of + sons
+g 4 = is#1 to prepare
+g 5 = it#0
+g 6 = portion
+g 7 = As a permanent
+g 8 = for the LORD
+g 9 = completely
+g 10 = it#1 must be burned
+t is#0 = Supplied copula in the identifying phrase about the priest.
+t and = Supplied connective joining the two descriptions of the priest.
+t Aaron’s = Supplied proper name identifying the antecedent of the possessive suffix.
+
+@ 6:23
+HE: וְכָל־מִנְחַ֥ת כֹּהֵ֛ן כָּלִ֥יל תִּהְיֶ֖ה לֹ֥א תֵאָכֵֽל׃
+TOK: 0:וְכָל־ 1:מִנְחַ֥ת 2:כֹּהֵ֛ן 3:כָּלִ֥יל 4:תִּהְיֶ֖ה 5:לֹ֥א 6:תֵאָכֵֽל׃
+EN: Every grain offering for a priest shall be#0 burned completely; it is not to be#1 eaten.”
+g 0 = Every
+g 1 = grain offering
+g 2 = for a priest
+g 3 = completely
+g 4 = shall be burned
+g 5 = not
+g 6 = it is + to be eaten
+
+@ 6:24
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the beginning of the quotation.
+
+@ 6:25
+HE: דַּבֵּ֤ר אֶֽל־אַהֲרֹן֙ וְאֶל־בָּנָ֣יו לֵאמֹ֔ר זֹ֥את תּוֹרַ֖ת הַֽחַטָּ֑את בִּמְק֡וֹם אֲשֶׁר֩ תִּשָּׁחֵ֨ט הָעֹלָ֜ה תִּשָּׁחֵ֤ט הַֽחַטָּאת֙ לִפְנֵ֣י יְהוָ֔ה קֹ֥דֶשׁ קָֽדָשִׁ֖ים הִֽוא׃
+TOK: 0:דַּבֵּ֤ר 1:אֶֽל־ 2:אַהֲרֹן֙ 3:וְאֶל־ 4:בָּנָ֣יו 5:לֵאמֹ֔ר 6:זֹ֥את 7:תּוֹרַ֖ת 8:הַֽחַטָּ֑את 9:בִּמְק֡וֹם 10:אֲשֶׁר֩ 11:תִּשָּׁחֵ֨ט 12:הָעֹלָ֜ה 13:תִּשָּׁחֵ֤ט 14:הַֽחַטָּאת֙ 15:לִפְנֵ֣י 16:יְהוָ֔ה 17:קֹ֥דֶשׁ 18:קָֽדָשִׁ֖ים 19:הִֽוא׃
+EN: “Tell Aaron and his sons that this is#0 the#0 law of the#1 sin#0 offering#0: In the#2 place where the#3 burnt offering#1 is#1 slaughtered#0, the#4 sin#1 offering#2 shall be slaughtered#1 before the#5 LORD; it is#2 most holy.
+g 0 = Tell
+g 2 = Aaron
+g 3 = and
+g 4 = his sons
+g 5 = that
+g 6 = this
+g 7 = the#0 law
+g 8 = of the sin offering
+g 9 = In the place
+g 10 = where
+g 11 = is#1 slaughtered
+g 12 = the#3 burnt offering
+g 13 = shall be slaughtered
+g 14 = the#4 sin offering
+g 15 = before
+g 16 = the#5 LORD
+g 17 18 = most holy
+g 19 = it
+s 1 = The direction is implicit in the transitive verb “tell”.
+t is#0 = Supplied copula introducing the law.
+t is#2 = Supplied copula in the classification of the offering.
+
+@ 6:26
+HE: הַכֹּהֵ֛ן הַֽמְחַטֵּ֥א אֹתָ֖הּ יֹאכֲלֶ֑נָּה בְּמָק֤וֹם קָדֹשׁ֙ תֵּֽאָכֵ֔ל בַּחֲצַ֖ר אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:הַכֹּהֵ֛ן 1:הַֽמְחַטֵּ֥א 2:אֹתָ֖הּ 3:יֹאכֲלֶ֑נָּה 4:בְּמָק֤וֹם 5:קָדֹשׁ֙ 6:תֵּֽאָכֵ֔ל 7:בַּחֲצַ֖ר 8:אֹ֥הֶל 9:מוֹעֵֽד׃
+EN: The priest who offers it#0 shall eat it#1; it#2 must be eaten in#0 a holy place, in#1 the#0 courtyard of#0 the#1 Tent of#1 Meeting.
+g 0 = The priest
+g 1 = who offers
+g 2 = it#0
+g 3 = shall eat it
+g 4 = in#0 + place
+g 5 = a holy
+g 6 = it#2 must be eaten
+g 7 = in#1 the courtyard
+g 8 9 = of#0 the Tent of Meeting
+
+@ 6:27
+HE: כֹּ֛ל אֲשֶׁר־יִגַּ֥ע בִּבְשָׂרָ֖הּ יִקְדָּ֑שׁ וַאֲשֶׁ֨ר יִזֶּ֤ה מִדָּמָהּ֙ עַל־הַבֶּ֔גֶד אֲשֶׁר֙ יִזֶּ֣ה עָלֶ֔יהָ תְּכַבֵּ֖ס בְּמָק֥וֹם קָדֹֽשׁ׃
+TOK: 0:כֹּ֛ל 1:אֲשֶׁר־ 2:יִגַּ֥ע 3:בִּבְשָׂרָ֖הּ 4:יִקְדָּ֑שׁ 5:וַאֲשֶׁ֨ר 6:יִזֶּ֤ה 7:מִדָּמָהּ֙ 8:עַל־ 9:הַבֶּ֔גֶד 10:אֲשֶׁר֙ 11:יִזֶּ֣ה 12:עָלֶ֔יהָ 13:תְּכַבֵּ֖ס 14:בְּמָק֥וֹם 15:קָדֹֽשׁ׃
+EN: Anything that touches its flesh will become holy#0, and if any of the blood is spattered on a#0 garment, you must wash it in a#1 holy#1 place.
+g 0 = Anything
+g 1 = that
+g 2 = touches
+g 3 = its flesh
+g 4 = will become holy
+g 5 = and if
+g 6 = is spattered
+g 7 = any of the blood
+g 8 = on
+g 9 = a#0 garment
+g 10 = it
+g 13 = you must wash
+g 14 = in + place
+g 15 = a#1 holy
+s 11 12 = The second description of blood spattering on the garment is expressed once.
+
+@ 6:28
+HE: וּכְלִי־חֶ֛רֶשׂ אֲשֶׁ֥ר תְּבֻשַּׁל־בּ֖וֹ יִשָּׁבֵ֑ר וְאִם־בִּכְלִ֤י נְחֹ֙שֶׁת֙ בֻּשָּׁ֔לָה וּמֹרַ֥ק וְשֻׁטַּ֖ף בַּמָּֽיִם׃
+TOK: 0:וּכְלִי־ 1:חֶ֛רֶשׂ 2:אֲשֶׁ֥ר 3:תְּבֻשַּׁל־ 4:בּ֖וֹ 5:יִשָּׁבֵ֑ר 6:וְאִם־ 7:בִּכְלִ֤י 8:נְחֹ֙שֶׁת֙ 9:בֻּשָּׁ֔לָה 10:וּמֹרַ֥ק 11:וְשֻׁטַּ֖ף 12:בַּמָּֽיִם׃
+EN: The clay pot#0 in#0 which the#0 sin offering is#0 boiled#0 must#0 be#0 broken; if it is#1 boiled#1 in#1 a bronze pot#1, the#1 pot#2 must#1 be#1 scoured and rinsed with water.
+g 0 = pot#0
+g 1 = The clay
+g 2 = which
+g 3 = is#0 boiled
+g 4 = in#0
+g 5 = must#0 be broken
+g 6 = if
+g 7 = in#1 + pot#1
+g 8 = a bronze
+g 9 = it is boiled
+g 10 = must#1 be scoured
+g 11 = and rinsed
+g 12 = with water
+t the#0 sin offering = Supplied explicit subject of “is boiled”.
+t the#1 pot = Supplied explicit subject of “must be scoured”.
+
+@ 6:29
+HE: כָּל־זָכָ֥ר בַּכֹּהֲנִ֖ים יֹאכַ֣ל אֹתָ֑הּ קֹ֥דֶשׁ קָֽדָשִׁ֖ים הִֽוא׃
+TOK: 0:כָּל־ 1:זָכָ֥ר 2:בַּכֹּהֲנִ֖ים 3:יֹאכַ֣ל 4:אֹתָ֑הּ 5:קֹ֥דֶשׁ 6:קָֽדָשִׁ֖ים 7:הִֽוא׃
+EN: Any male among the priests may eat it#0; it#1 is most holy.
+g 0 = Any
+g 1 = male
+g 2 = among the priests
+g 3 = may eat
+g 4 = it#0
+g 5 6 = most holy
+g 7 = it#1
+t is = Supplied copula in the classification of the offering.
+
+@ 6:30
+HE: וְכָל־חַטָּ֡את אֲשֶׁר֩ יוּבָ֨א מִדָּמָ֜הּ אֶל־אֹ֧הֶל מוֹעֵ֛ד לְכַפֵּ֥ר בַּקֹּ֖דֶשׁ לֹ֣א תֵאָכֵ֑ל בָּאֵ֖שׁ תִּשָּׂרֵֽף׃
+TOK: 0:וְכָל־ 1:חַטָּ֡את 2:אֲשֶׁר֩ 3:יוּבָ֨א 4:מִדָּמָ֜הּ 5:אֶל־ 6:אֹ֧הֶל 7:מוֹעֵ֛ד 8:לְכַפֵּ֥ר 9:בַּקֹּ֖דֶשׁ 10:לֹ֣א 11:תֵאָכֵ֑ל 12:בָּאֵ֖שׁ 13:תִּשָּׂרֵֽף׃
+EN: But no sin offering may be#0 eaten if its blood has been brought into the#0 Tent of Meeting to make atonement in the#1 Holy Place; it must be#1 burned.
+g 0 = But
+g 1 = sin offering
+g 2 = if
+g 3 = has been brought
+g 4 = its blood
+g 5 = into
+g 6 7 = the#0 Tent of Meeting
+g 8 = to make atonement
+g 9 = in the Holy Place
+g 10 = no
+g 11 = may be eaten
+g 13 = it must be burned
+s 12 = “In the fire” is implicit in “burned”.

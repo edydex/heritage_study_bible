@@ -1,0 +1,713 @@
+# Old Testament BSB review: Ezekiel 48
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 48:1
+HE: וְאֵ֖לֶּה שְׁמ֣וֹת הַשְּׁבָטִ֑ים מִקְצֵ֣ה צָפ֡וֹנָה אֶל־יַ֣ד דֶּֽרֶךְ־חֶתְלֹ֣ן׀ לְֽבוֹא־חֲמָ֡ת חֲצַ֣ר עֵינָן֩ גְּב֨וּל דַּמֶּ֤שֶׂק צָפ֙וֹנָה֙ אֶל־יַ֣ד חֲמָ֔ת וְהָיוּ־ל֧וֹ פְאַת־קָדִ֛ים הַיָּ֖ם דָּ֥ן אֶחָֽד׃
+TOK: 0:וְאֵ֖לֶּה 1:שְׁמ֣וֹת 2:הַשְּׁבָטִ֑ים 3:מִקְצֵ֣ה 4:צָפ֡וֹנָה 5:אֶל־ 6:יַ֣ד 7:דֶּֽרֶךְ־ 8:חֶתְלֹ֣ן׀ 9:לְֽבוֹא־ 10:חֲמָ֡ת 11:חֲצַ֣ר 12:עֵינָן֩ 13:גְּב֨וּל 14:דַּמֶּ֤שֶׂק 15:צָפ֙וֹנָה֙ 16:אֶל־ 17:יַ֣ד 18:חֲמָ֔ת 19:וְהָיוּ־ 20:ל֧וֹ 21:פְאַת־ 22:קָדִ֛ים 23:הַיָּ֖ם 24:דָּ֥ן 25:אֶחָֽד׃
+EN: “Now these are the#0 names of#0 the#1 tribes:  At the#2 northern frontier, Dan will have one portion bordering the#3 road of#1 Hethlon to#0 Lebo-hamath and#0 running on#0 to#1 Hazar-enan on#1 the#4 border of#2 Damascus with Hamath to#2 the#5 north, and#1 extending from the#6 east side#0 to#3 the#7 west side#1.
+g 0 = Now these
+g 1 = the#0 names
+g 2 = of#0 the tribes
+g 7 = the#3 road
+g 8 = of#1 Hethlon
+g 13 = on#1 the border
+g 14 = of#2 Damascus
+g 15 = to#2 the north
+g 21 = side#0
+g 24 = Dan
+g 3 = At + the#2 + frontier
+g 4 = northern
+g 5 6 = bordering
+g 9 10 = to#0 Lebo-hamath
+g 11 12 = to#1 Hazar-enan
+g 16 17 = with
+g 18 = Hamath
+g 19 20 = will have
+g 22 = the#6 east
+g 23 = to#3 the west side
+g 25 = one portion
+t and#0 running on = supplied linkage of the place names
+t and#1 extending from = supplied framing of the east–west dimension
+t are = supplied copula
+
+@ 48:2
+HE: וְעַ֣ל׀ גְּב֣וּל דָּ֗ן מִפְּאַ֥ת קָדִ֛ים עַד־פְּאַת־יָ֖מָּה אָשֵׁ֥ר אֶחָֽד׃
+TOK: 0:וְעַ֣ל׀ 1:גְּב֣וּל 2:דָּ֗ן 3:מִפְּאַ֥ת 4:קָדִ֛ים 5:עַד־ 6:פְּאַת־ 7:יָ֖מָּה 8:אָשֵׁ֥ר 9:אֶחָֽד׃
+EN: Asher will have one portion bordering the territory of Dan from east to west.
+g 0 = bordering
+g 1 = the territory
+g 2 = of Dan
+g 5 = to
+g 7 = west
+g 8 = Asher
+g 9 = one portion
+g 3 = from
+g 4 = east
+s 6 = west-side category implicit in the direction
+t will have = supplied predicate of the allocation list
+
+@ 48:3
+HE: וְעַ֣ל׀ גְּב֣וּל אָשֵׁ֗ר מִפְּאַ֥ת קָדִ֛ימָה וְעַד־פְּאַת־יָ֖מָּה נַפְתָּלִ֥י אֶחָֽד׃
+TOK: 0:וְעַ֣ל׀ 1:גְּב֣וּל 2:אָשֵׁ֗ר 3:מִפְּאַ֥ת 4:קָדִ֛ימָה 5:וְעַד־ 6:פְּאַת־ 7:יָ֖מָּה 8:נַפְתָּלִ֥י 9:אֶחָֽד׃
+EN: Naphtali will have one portion bordering the territory of Asher from east to west.
+g 0 = bordering
+g 1 = the territory
+g 2 = of Asher
+g 5 = to
+g 7 = west
+g 8 = Naphtali
+g 3 = from
+g 4 = east
+g 9 = one portion
+s 6 = west-side category implicit in the direction
+t will have = supplied predicate of the allocation list
+
+@ 48:4
+HE: וְעַ֣ל׀ גְּב֣וּל נַפְתָּלִ֗י מִפְּאַ֥ת קָדִ֛מָה עַד־פְּאַת־יָ֖מָּה מְנַשֶּׁ֥ה אֶחָֽד׃
+TOK: 0:וְעַ֣ל׀ 1:גְּב֣וּל 2:נַפְתָּלִ֗י 3:מִפְּאַ֥ת 4:קָדִ֛מָה 5:עַד־ 6:פְּאַת־ 7:יָ֖מָּה 8:מְנַשֶּׁ֥ה 9:אֶחָֽד׃
+EN: Manasseh will have one portion bordering the territory of Naphtali from east to west.
+g 0 = bordering
+g 1 = the territory
+g 2 = of Naphtali
+g 5 = to
+g 7 = west
+g 8 = Manasseh
+g 3 = from
+g 4 = east
+g 9 = one portion
+s 6 = west-side category implicit in the direction
+t will have = supplied predicate of the allocation list
+
+@ 48:5
+HE: וְעַ֣ל׀ גְּב֣וּל מְנַשֶּׁ֗ה מִפְּאַ֥ת קָדִ֛מָה עַד־פְּאַת־יָ֖מָּה אֶפְרַ֥יִם אֶחָֽד׃
+TOK: 0:וְעַ֣ל׀ 1:גְּב֣וּל 2:מְנַשֶּׁ֗ה 3:מִפְּאַ֥ת 4:קָדִ֛מָה 5:עַד־ 6:פְּאַת־ 7:יָ֖מָּה 8:אֶפְרַ֥יִם 9:אֶחָֽד׃
+EN: Ephraim will have one portion bordering the territory of Manasseh from east to west.
+g 0 = bordering
+g 1 = the territory
+g 2 = of Manasseh
+g 5 = to
+g 7 = west
+g 8 = Ephraim
+g 3 = from
+g 4 = east
+g 9 = one portion
+s 6 = west-side category implicit in the direction
+t will have = supplied predicate of the allocation list
+
+@ 48:6
+HE: וְעַ֣ל׀ גְּב֣וּל אֶפְרַ֗יִם מִפְּאַ֥ת קָדִ֛ים וְעַד־פְּאַת־יָ֖מָּה רְאוּבֵ֥ן אֶחָֽד׃
+TOK: 0:וְעַ֣ל׀ 1:גְּב֣וּל 2:אֶפְרַ֗יִם 3:מִפְּאַ֥ת 4:קָדִ֛ים 5:וְעַד־ 6:פְּאַת־ 7:יָ֖מָּה 8:רְאוּבֵ֥ן 9:אֶחָֽד׃
+EN: Reuben will have one portion bordering the territory of Ephraim from east to west.
+g 0 = bordering
+g 1 = the territory
+g 2 = of Ephraim
+g 5 = to
+g 7 = west
+g 8 = Reuben
+g 3 = from
+g 4 = east
+g 9 = one portion
+s 6 = west-side category implicit in the direction
+t will have = supplied predicate of the allocation list
+
+@ 48:7
+HE: וְעַ֣ל׀ גְּב֣וּל רְאוּבֵ֗ן מִפְּאַ֥ת קָדִ֛ים עַד־פְּאַת־יָ֖מָּה יְהוּדָ֥ה אֶחָֽד׃
+TOK: 0:וְעַ֣ל׀ 1:גְּב֣וּל 2:רְאוּבֵ֗ן 3:מִפְּאַ֥ת 4:קָדִ֛ים 5:עַד־ 6:פְּאַת־ 7:יָ֖מָּה 8:יְהוּדָ֥ה 9:אֶחָֽד׃
+EN: Judah will have one portion bordering the territory of Reuben from east to west.
+g 0 = bordering
+g 1 = the territory
+g 2 = of Reuben
+g 5 = to
+g 7 = west
+g 8 = Judah
+g 3 = from
+g 4 = east
+g 9 = one portion
+s 6 = west-side category implicit in the direction
+t will have = supplied predicate of the allocation list
+
+@ 48:8
+HE: וְעַל֙ גְּב֣וּל יְהוּדָ֔ה מִפְּאַ֥ת קָדִ֖ים עַד־פְּאַת־יָ֑מָּה תִּהְיֶ֣ה הַתְּרוּמָ֣ה אֲֽשֶׁר־תָּרִ֡ימוּ חֲמִשָּׁה֩ וְעֶשְׂרִ֨ים אֶ֜לֶף רֹ֗חַב וְאֹ֜רֶךְ כְּאַחַ֤ד הַחֲלָקִים֙ מִפְּאַ֤ת קָדִ֙ימָה֙ עַד־פְּאַת־יָ֔מָּה וְהָיָ֥ה הַמִּקְדָּ֖שׁ בְּתוֹכֽוֹ׃
+TOK: 0:וְעַל֙ 1:גְּב֣וּל 2:יְהוּדָ֔ה 3:מִפְּאַ֥ת 4:קָדִ֖ים 5:עַד־ 6:פְּאַת־ 7:יָ֑מָּה 8:תִּהְיֶ֣ה 9:הַתְּרוּמָ֣ה 10:אֲֽשֶׁר־ 11:תָּרִ֡ימוּ 12:חֲמִשָּׁה֩ 13:וְעֶשְׂרִ֨ים 14:אֶ֜לֶף 15:רֹ֗חַב 16:וְאֹ֜רֶךְ 17:כְּאַחַ֤ד 18:הַחֲלָקִים֙ 19:מִפְּאַ֤ת 20:קָדִ֙ימָה֙ 21:עַד־ 22:פְּאַת־ 23:יָ֔מָּה 24:וְהָיָ֥ה 25:הַמִּקְדָּ֖שׁ 26:בְּתוֹכֽוֹ׃
+EN: Bordering the#0 territory of#0 Judah, from#0 east#0 to#0 west#0, will#0 be#0 the#1 portion#0 you are to#1 set apart. It will#1 be#1 25,000 cubits wide, and the#2 length of#1 a tribal portion#1 from#1 east#1 to#2 west#1. In the#3 center will#2 be#2 the#4 sanctuary.
+g 0 = Bordering
+g 1 = the#0 territory
+g 2 = of#0 Judah
+g 5 = to#0
+g 7 = west#0
+g 8 = will#0 be
+g 9 = the#1 portion
+g 11 = you are to set apart
+g 15 = wide
+g 16 = and the length
+g 19 = from#1
+g 20 = east#1
+g 21 = to#2
+g 23 = west#1
+g 24 = will#2 be
+g 25 = the#4 sanctuary
+g 26 = In the center
+g 3 = from#0
+g 4 = east#0
+g 12 13 14 = 25,000
+g 17 = of#1 a
+g 18 = tribal portion
+s 6 22 = west-side categories implicit in the directions
+s 10 = relative implicit in the English clause
+t It will be = supplied verbal frame for the measurement
+t cubits = supplied measure
+
+@ 48:9
+HE: הַתְּרוּמָ֕ה אֲשֶׁ֥ר תָּרִ֖ימוּ לַֽיהוָ֑ה אֹ֗רֶךְ חֲמִשָּׁ֤ה וְעֶשְׂרִים֙ אֶ֔לֶף וְרֹ֖חַב עֲשֶׂ֥רֶת אֲלָפִֽים׃
+TOK: 0:הַתְּרוּמָ֕ה 1:אֲשֶׁ֥ר 2:תָּרִ֖ימוּ 3:לַֽיהוָ֑ה 4:אֹ֗רֶךְ 5:חֲמִשָּׁ֤ה 6:וְעֶשְׂרִים֙ 7:אֶ֔לֶף 8:וְרֹ֖חַב 9:עֲשֶׂ֥רֶת 10:אֲלָפִֽים׃
+EN: The special portion you set apart to the LORD shall be 25,000#0 cubits#0 long and 10,000#1 cubits#1 wide.
+g 0 = The special portion
+g 2 = you set apart
+g 3 = to the LORD
+g 4 = long
+g 5 6 7 = 25,000
+g 8 = and + wide
+g 9 10 = 10,000
+s 1 = relative implicit in the English clause
+t shall be = supplied copula
+t cubits#0 = supplied measure
+t cubits#1 = supplied measure
+
+@ 48:10
+HE: וּ֠לְאֵ֜לֶּה תִּהְיֶ֣ה תְרֽוּמַת־הַקֹּדֶשׁ֮ לַכֹּֽהֲנִים֒ צָפ֜וֹנָה חֲמִשָּׁ֧ה וְעֶשְׂרִ֣ים אֶ֗לֶף וְיָ֙מָּה֙ רֹ֚חַב עֲשֶׂ֣רֶת אֲלָפִ֔ים וְקָדִ֗ימָה רֹ֚חַב עֲשֶׂ֣רֶת אֲלָפִ֔ים וְנֶ֕גְבָּה אֹ֕רֶךְ חֲמִשָּׁ֥ה וְעֶשְׂרִ֖ים אָ֑לֶף וְהָיָ֥ה מִקְדַּשׁ־יְהוָ֖ה בְּתוֹכֽוֹ׃
+TOK: 0:וּ֠לְאֵ֜לֶּה 1:תִּהְיֶ֣ה 2:תְרֽוּמַת־ 3:הַקֹּדֶשׁ֮ 4:לַכֹּֽהֲנִים֒ 5:צָפ֜וֹנָה 6:חֲמִשָּׁ֧ה 7:וְעֶשְׂרִ֣ים 8:אֶ֗לֶף 9:וְיָ֙מָּה֙ 10:רֹ֚חַב 11:עֲשֶׂ֣רֶת 12:אֲלָפִ֔ים 13:וְקָדִ֗ימָה 14:רֹ֚חַב 15:עֲשֶׂ֣רֶת 16:אֲלָפִ֔ים 17:וְנֶ֕גְבָּה 18:אֹ֕רֶךְ 19:חֲמִשָּׁ֥ה 20:וְעֶשְׂרִ֖ים 21:אָ֑לֶף 22:וְהָיָ֥ה 23:מִקְדַּשׁ־ 24:יְהוָ֖ה 25:בְּתוֹכֽוֹ׃
+EN: This will#0 be#0 the#0 holy portion for the#1 priests. It will#1 be#1 25#0,000#0 cubits#0 long#0 on#0 the#2 north side#0, 10#0,000#1 cubits#1 wide#0 on#1 the#3 west side#1, 10#1,000#2 cubits#2 wide#1 on#2 the#4 east side#2, and 25#1,000#3 cubits#3 long#1 on#3 the#5 south side#3. In the#6 center will#2 be#2 the#7 sanctuary of the#8 LORD.
+g 2 = portion
+g 3 = the#0 holy
+g 4 = for the priests
+g 5 = on#0 the north side
+g 9 = on#1 the west side
+g 10 = wide#0
+g 11 12 = 10#0,000
+g 13 = on#2 the east side
+g 14 = wide#1
+g 15 16 = 10#1,000
+g 17 = on#3 the south side
+g 18 = long#1
+g 22 = will#2 be
+g 23 = the#7 sanctuary
+g 24 = of the LORD
+g 25 = In the center
+g 0 = This
+g 1 = will#0 be
+g 6 7 8 = 25#0,000
+g 19 20 21 = 25#1,000
+t It will be = supplied verbal frame of the measurement
+t long#0 = supplied dimension for the first measurement
+t and = supplied list conjunction in English word order
+t cubits#0 = supplied measure
+t cubits#1 = supplied measure
+t cubits#2 = supplied measure
+t cubits#3 = supplied measure
+
+@ 48:11
+HE: לַכֹּהֲנִ֤ים הַֽמְקֻדָּשׁ֙ מִבְּנֵ֣י צָד֔וֹק אֲשֶׁ֥ר שָׁמְר֖וּ מִשְׁמַרְתִּ֑י אֲשֶׁ֣ר לֹֽא־תָע֗וּ בִּתְעוֹת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל כַּאֲשֶׁ֥ר תָּע֖וּ הַלְוִיִּֽם׃
+TOK: 0:לַכֹּהֲנִ֤ים 1:הַֽמְקֻדָּשׁ֙ 2:מִבְּנֵ֣י 3:צָד֔וֹק 4:אֲשֶׁ֥ר 5:שָׁמְר֖וּ 6:מִשְׁמַרְתִּ֑י 7:אֲשֶׁ֣ר 8:לֹֽא־ 9:תָע֗וּ 10:בִּתְעוֹת֙ 11:בְּנֵ֣י 12:יִשְׂרָאֵ֔ל 13:כַּאֲשֶׁ֥ר 14:תָּע֖וּ 15:הַלְוִיִּֽם׃
+EN: It will be for the#0 consecrated priests, the#1 descendants of Zadok, who kept My charge and did#0 not go astray#0 as the#2 Levites did#1 when the#3 Israelites went astray#1.
+g 2 = the#1 descendants
+g 3 = of Zadok
+g 4 = who
+g 5 = kept
+g 6 = My charge
+g 14 = did#1
+g 0 = for + priests
+g 1 = the#0 consecrated
+g 8 = not
+g 9 = did#0 + go astray
+g 10 = when + went astray
+g 11 12 = the#3 Israelites
+g 13 = as
+g 15 = the#2 Levites
+s 7 = second relative implicit in the English coordination
+t It will be = supplied predicate
+t and = supplied conjunction of the descriptions
+
+@ 48:12
+HE: וְהָיְתָ֨ה לָהֶ֧ם תְּרוּמִיָּ֛ה מִתְּרוּמַ֥ת הָאָ֖רֶץ קֹ֣דֶשׁ קָדָשִׁ֑ים אֶל־גְּב֖וּל הַלְוִיִּֽם׃
+TOK: 0:וְהָיְתָ֨ה 1:לָהֶ֧ם 2:תְּרוּמִיָּ֛ה 3:מִתְּרוּמַ֥ת 4:הָאָ֖רֶץ 5:קֹ֣דֶשׁ 6:קָדָשִׁ֑ים 7:אֶל־ 8:גְּב֖וּל 9:הַלְוִיִּֽם׃
+EN: It will be a#0 special portion#0 for them set apart from the#0 land, a#1 most holy portion#1 adjacent to the#1 territory of the#2 Levites.
+g 0 = It will be
+g 1 = for them
+g 2 = a#0 special portion
+g 5 6 = a#1 most holy portion
+g 7 = adjacent to
+g 8 = the#1 territory
+g 9 = of the Levites
+g 3 = set apart from
+g 4 = the#0 land
+
+@ 48:13
+HE: וְהַלְוִיִּ֗ם לְעֻמַּת֙ גְּב֣וּל הַכֹּהֲנִ֔ים חֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ אֹ֔רֶךְ וְרֹ֖חַב עֲשֶׂ֣רֶת אֲלָפִ֑ים כָּל־אֹ֗רֶךְ חֲמִשָּׁ֤ה וְעֶשְׂרִים֙ אֶ֔לֶף וְרֹ֖חַב עֲשֶׂ֥רֶת אֲלָפִֽים׃
+TOK: 0:וְהַלְוִיִּ֗ם 1:לְעֻמַּת֙ 2:גְּב֣וּל 3:הַכֹּהֲנִ֔ים 4:חֲמִשָּׁ֨ה 5:וְעֶשְׂרִ֥ים 6:אֶ֙לֶף֙ 7:אֹ֔רֶךְ 8:וְרֹ֖חַב 9:עֲשֶׂ֣רֶת 10:אֲלָפִ֑ים 11:כָּל־ 12:אֹ֗רֶךְ 13:חֲמִשָּׁ֤ה 14:וְעֶשְׂרִים֙ 15:אֶ֔לֶף 16:וְרֹ֖חַב 17:עֲשֶׂ֥רֶת 18:אֲלָפִֽים׃
+EN: Bordering the#0 territory of the#1 priests, the#2 Levites shall have an area 25#0,000#0 cubits#0 long and#0 10#0,000#1 cubits#1 wide. The whole length will be 25#1,000#2 cubits#2, and#1 the#3 width 10#1,000#3 cubits#3.
+g 0 = the#2 Levites
+g 1 = Bordering
+g 2 = the#0 territory
+g 3 = of the priests
+g 7 = long
+g 11 = The whole
+g 12 = length
+g 16 = and#1 the width
+g 17 18 = 10#1,000
+g 4 5 6 = 25#0,000
+g 8 = and#0 + wide
+g 9 10 = 10#0,000
+g 13 14 15 = 25#1,000
+t shall have an area = supplied predicate of the territorial allotment
+t will be = supplied copula
+t cubits#0 = supplied measure
+t cubits#1 = supplied measure
+t cubits#2 = supplied measure
+t cubits#3 = supplied measure
+
+@ 48:14
+HE: וְלֹא־יִמְכְּר֣וּ מִמֶּ֗נּוּ וְלֹ֥א יָמֵ֛ר וְלֹ֥א יעבור רֵאשִׁ֣ית הָאָ֑רֶץ כִּי־קֹ֖דֶשׁ לַיהוָֽה׃
+TOK: 0:וְלֹא־ 1:יִמְכְּר֣וּ 2:מִמֶּ֗נּוּ 3:וְלֹ֥א 4:יָמֵ֛ר 5:וְלֹ֥א 6:יעבור 7:רֵאשִׁ֣ית 8:הָאָ֑רֶץ 9:כִּי־ 10:קֹ֖דֶשׁ 11:לַיהוָֽה׃
+EN: They must#0 not#0 sell or exchange any of#0 it#0, and they must#1 not#1 transfer this best part of#1 the#0 land, for it#1 is holy to the#1 LORD.
+g 2 = any of it
+g 8 = of#1 the land
+g 9 = for
+g 10 = holy
+g 11 = to the LORD
+g 0 = not#0
+g 1 = They + must#0 + sell
+g 3 = or
+g 4 = exchange
+g 5 = and + not#1
+g 6 = they + must#1 + transfer
+g 7 = best part
+t this = supplied demonstrative
+t it#1 is = supplied subject and copula
+
+@ 48:15
+HE: וַחֲמֵ֨שֶׁת אֲלָפִ֜ים הַנּוֹתָ֣ר בָּרֹ֗חַב עַל־פְּנֵי֙ חֲמִשָּׁ֤ה וְעֶשְׂרִים֙ אֶ֔לֶף חֹֽל־ה֣וּא לָעִ֔יר לְמוֹשָׁ֖ב וּלְמִגְרָ֑שׁ וְהָיְתָ֥ה הָעִ֖יר בתוכה׃
+TOK: 0:וַחֲמֵ֨שֶׁת 1:אֲלָפִ֜ים 2:הַנּוֹתָ֣ר 3:בָּרֹ֗חַב 4:עַל־ 5:פְּנֵי֙ 6:חֲמִשָּׁ֤ה 7:וְעֶשְׂרִים֙ 8:אֶ֔לֶף 9:חֹֽל־ 10:ה֣וּא 11:לָעִ֔יר 12:לְמוֹשָׁ֖ב 13:וּלְמִגְרָ֑שׁ 14:וְהָיְתָ֥ה 15:הָעִ֖יר 16:בתוכה׃
+EN: The#0 remaining area, 5,000#0 cubits#0 wide and#0 25,000#1 cubits#1 long, will#0 be#0 for#0 common use by the#0 city#0, for#1 houses, and#1 for#2 pastureland. The#1 city#1 will#1 be#1 in the#1 center of it
+g 0 1 = 5,000
+g 2 = The#0 remaining area
+g 3 = wide
+g 11 = by the city
+g 12 = for#1 houses
+g 13 = and#1 for pastureland
+g 14 = will#1 be
+g 15 = The#1 city
+g 16 = in the center of it
+g 4 5 = long
+g 6 7 8 = 25,000
+g 9 = for#0 common use
+g 10 = will#0 be
+t and#0 = supplied English coordination of dimensions
+t cubits#0 = supplied measure
+t cubits#1 = supplied measure
+
+@ 48:16
+HE: וְאֵלֶּה֮ מִדּוֹתֶיהָ֒ פְּאַ֣ת צָפ֗וֹן חֲמֵ֤שׁ מֵאוֹת֙ וְאַרְבַּ֣עַת אֲלָפִ֔ים וּפְאַת־נֶ֕גֶב חֲמֵ֥שׁ חמש מֵא֖וֹת וְאַרְבַּ֣עַת אֲלָפִ֑ים וּמִפְּאַ֣ת קָדִ֗ים חֲמֵ֤שׁ מֵאוֹת֙ וְאַרְבַּ֣עַת אֲלָפִ֔ים וּפְאַת־יָ֕מָּה חֲמֵ֥שׁ מֵא֖וֹת וְאַרְבַּ֥עַת אֲלָפִֽים׃
+TOK: 0:וְאֵלֶּה֮ 1:מִדּוֹתֶיהָ֒ 2:פְּאַ֣ת 3:צָפ֗וֹן 4:חֲמֵ֤שׁ 5:מֵאוֹת֙ 6:וְאַרְבַּ֣עַת 7:אֲלָפִ֔ים 8:וּפְאַת־ 9:נֶ֕גֶב 10:חֲמֵ֥שׁ 11:חמש 12:מֵא֖וֹת 13:וְאַרְבַּ֣עַת 14:אֲלָפִ֑ים 15:וּמִפְּאַ֣ת 16:קָדִ֗ים 17:חֲמֵ֤שׁ 18:מֵאוֹת֙ 19:וְאַרְבַּ֣עַת 20:אֲלָפִ֔ים 21:וּפְאַת־ 22:יָ֕מָּה 23:חֲמֵ֥שׁ 24:מֵא֖וֹת 25:וְאַרְבַּ֥עַת 26:אֲלָפִֽים׃
+EN: and#0 will have these measurements: 4#0,500#0 cubits#0 on#0 the#0 north side#0, 4#1,500#1 cubits#1 on#1 the#1 south side#1, 4#2,500#2 cubits#2 on#2 the#2 east side#2, and#1 4#3,500#3 cubits#3 on#3 the#3 west side#3.
+g 1 = measurements
+g 2 = side#0
+g 3 = on#0 the north
+g 8 = side#1
+g 9 = on#1 the south
+g 15 = side#2
+g 16 = on#2 the east
+g 21 = side#3
+g 22 = on#3 the west
+g 0 = and#0 + these
+g 4 5 6 7 = 4#0,500
+g 10 12 13 14 = 4#1,500
+g 17 18 19 20 = 4#2,500
+g 23 24 25 26 = 4#3,500
+s 11 = second written five remains without a separate rendering
+t will have = supplied English verb
+t and#1 = supplied conjunction before the last dimension, with the corresponding Hebrew connective at the side phrase
+t cubits#0 = supplied measure
+t cubits#1 = supplied measure
+t cubits#2 = supplied measure
+t cubits#3 = supplied measure
+
+@ 48:17
+HE: וְהָיָ֣ה מִגְרָשׁ֮ לָעִיר֒ צָפ֙וֹנָה֙ חֲמִשִּׁ֣ים וּמָאתַ֔יִם וְנֶ֖גְבָּה חֲמִשִּׁ֣ים וּמָאתָ֑יִם וְקָדִ֙ימָה֙ חֲמִשִּׁ֣ים וּמָאתַ֔יִם וְיָ֖מָּה חֲמִשִּׁ֥ים וּמָאתָֽיִם׃
+TOK: 0:וְהָיָ֣ה 1:מִגְרָשׁ֮ 2:לָעִיר֒ 3:צָפ֙וֹנָה֙ 4:חֲמִשִּׁ֣ים 5:וּמָאתַ֔יִם 6:וְנֶ֖גְבָּה 7:חֲמִשִּׁ֣ים 8:וּמָאתָ֑יִם 9:וְקָדִ֙ימָה֙ 10:חֲמִשִּׁ֣ים 11:וּמָאתַ֔יִם 12:וְיָ֖מָּה 13:חֲמִשִּׁ֥ים 14:וּמָאתָֽיִם׃
+EN: The pastureland of the#0 city will extend 250#0 cubits#0 to#0 the#1 north, 250#1 cubits#1 to#1 the#2 south, 250#2 cubits#2 to#2 the#3 east, and 250#3 cubits#3 to#3 the#4 west.
+g 0 = will extend
+g 1 = The pastureland
+g 2 = of the city
+g 3 = to#0 the north
+g 6 = to#1 the south
+g 9 = to#2 the east
+g 12 = and + to#3 the west
+g 4 5 = 250#0
+g 7 8 = 250#1
+g 10 11 = 250#2
+g 13 14 = 250#3
+t cubits#0 = supplied measure
+t cubits#1 = supplied measure
+t cubits#2 = supplied measure
+t cubits#3 = supplied measure
+
+@ 48:18
+HE: וְהַנּוֹתָ֨ר בָּאֹ֜רֶךְ לְעֻמַּ֣ת׀ תְּרוּמַ֣ת הַקֹּ֗דֶשׁ עֲשֶׂ֨רֶת אֲלָפִ֤ים קָדִ֙ימָה֙ וַעֲשֶׂ֤רֶת אֲלָפִים֙ יָ֔מָּה וְהָיָ֕ה לְעֻמַּ֖ת תְּרוּמַ֣ת הַקֹּ֑דֶשׁ וְהָיְתָ֤ה תבואתה לְלֶ֔חֶם לְעֹבְדֵ֖י הָעִֽיר׃
+TOK: 0:וְהַנּוֹתָ֨ר 1:בָּאֹ֜רֶךְ 2:לְעֻמַּ֣ת׀ 3:תְּרוּמַ֣ת 4:הַקֹּ֗דֶשׁ 5:עֲשֶׂ֨רֶת 6:אֲלָפִ֤ים 7:קָדִ֙ימָה֙ 8:וַעֲשֶׂ֤רֶת 9:אֲלָפִים֙ 10:יָ֔מָּה 11:וְהָיָ֕ה 12:לְעֻמַּ֖ת 13:תְּרוּמַ֣ת 14:הַקֹּ֑דֶשׁ 15:וְהָיְתָ֤ה 16:תבואתה 17:לְלֶ֔חֶם 18:לְעֹבְדֵ֖י 19:הָעִֽיר׃
+EN: The remainder of#0 the#0 length bordering the#1 holy portion and#0 running adjacent to it will#0 be 10#0,000#0 cubits#0 on#0 the#2 east side#0 and#1 10#1,000#1 cubits#1 on#1 the#3 west side#1. Its produce will#1 supply food for the#4 workers of#1 the#5 city.
+g 0 = The remainder
+g 1 = of#0 the length
+g 2 = bordering
+g 3 = portion
+g 4 = the#1 holy
+g 7 = on#0 the east side
+g 8 9 = and#1 10,000
+g 10 = on#1 the west side
+g 12 = adjacent to
+g 15 = will#1 supply
+g 16 = Its produce
+g 17 = food
+g 18 = for the workers
+g 19 = of#1 the city
+g 5 6 = 10#0,000
+g 11 = and#0 + will#0 be
+g 13 14 = it
+t running = supplied description of the extent
+t cubits#0 = supplied measure
+t cubits#1 = supplied measure
+
+@ 48:19
+HE: וְהָעֹבֵ֖ד הָעִ֑יר יַעַבְד֕וּהוּ מִכֹּ֖ל שִׁבְטֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְהָעֹבֵ֖ד 1:הָעִ֑יר 2:יַעַבְד֕וּהוּ 3:מִכֹּ֖ל 4:שִׁבְטֵ֥י 5:יִשְׂרָאֵֽל׃
+EN: The workers of#0 the#0 city who cultivate it will come from all the#1 tribes of#1 Israel.
+g 0 = The workers
+g 1 = of#0 the city
+g 2 = who cultivate it
+g 4 = the#1 tribes
+g 5 = of#1 Israel
+g 3 = from all
+t will come = supplied English predicate
+
+@ 48:20
+HE: כָּל־הַתְּרוּמָ֗ה חֲמִשָּׁ֤ה וְעֶשְׂרִים֙ אֶ֔לֶף בַּחֲמִשָּׁ֥ה וְעֶשְׂרִ֖ים אָ֑לֶף רְבִיעִ֗ית תָּרִ֙ימוּ֙ אֶת־תְּרוּמַ֣ת הַקֹּ֔דֶשׁ אֶל־אֲחֻזַּ֖ת הָעִֽיר׃
+TOK: 0:כָּל־ 1:הַתְּרוּמָ֗ה 2:חֲמִשָּׁ֤ה 3:וְעֶשְׂרִים֙ 4:אֶ֔לֶף 5:בַּחֲמִשָּׁ֥ה 6:וְעֶשְׂרִ֖ים 7:אָ֑לֶף 8:רְבִיעִ֗ית 9:תָּרִ֙ימוּ֙ 10:אֶת־ 11:תְּרוּמַ֣ת 12:הַקֹּ֔דֶשׁ 13:אֶל־ 14:אֲחֻזַּ֖ת 15:הָעִֽיר׃
+EN: The entire portion#0 will be a square, 25#0,000#0 cubits#0 by 25#1,000#1 cubits#1. You are to set apart the#0 holy portion#1, along with the#1 city property.
+g 8 = a square
+g 9 = You are to set apart
+g 11 = portion#1
+g 12 = the#0 holy
+g 13 = along with
+g 14 = property
+g 15 = the#1 city
+g 0 = entire
+g 1 = The + portion#0
+g 2 3 4 = 25#0,000
+g 5 6 7 = by + 25#1,000
+s 10 = unrendered direct-object marker
+t will be = supplied copula
+t cubits#0 = supplied measure
+t cubits#1 = supplied measure
+
+@ 48:21
+HE: וְהַנּוֹתָ֣ר לַנָּשִׂ֣יא מִזֶּ֣ה׀ וּמִזֶּ֣ה׀ לִתְרֽוּמַת־הַקֹּ֣דֶשׁ וְלַאֲחֻזַּ֪ת הָעִ֟יר אֶל־פְּנֵ֣י חֲמִשָּׁה֩ וְעֶשְׂרִ֨ים אֶ֥לֶף׀ תְּרוּמָה֮ עַד־גְּב֣וּל קָדִימָה֒ וְיָ֗מָּה עַל־פְּ֠נֵי חֲמִשָּׁ֨ה וְעֶשְׂרִ֥ים אֶ֙לֶף֙ עַל־גְּב֣וּל יָ֔מָּה לְעֻמַּ֥ת חֲלָקִ֖ים לַנָּשִׂ֑יא וְהָֽיְתָה֙ תְּרוּמַ֣ת הַקֹּ֔דֶשׁ וּמִקְדַּ֥שׁ הַבַּ֖יִת בתוכה׃
+TOK: 0:וְהַנּוֹתָ֣ר 1:לַנָּשִׂ֣יא 2:מִזֶּ֣ה׀ 3:וּמִזֶּ֣ה׀ 4:לִתְרֽוּמַת־ 5:הַקֹּ֣דֶשׁ 6:וְלַאֲחֻזַּ֪ת 7:הָעִ֟יר 8:אֶל־ 9:פְּנֵ֣י 10:חֲמִשָּׁה֩ 11:וְעֶשְׂרִ֨ים 12:אֶ֥לֶף׀ 13:תְּרוּמָה֮ 14:עַד־ 15:גְּב֣וּל 16:קָדִימָה֒ 17:וְיָ֗מָּה 18:עַל־ 19:פְּ֠נֵי 20:חֲמִשָּׁ֨ה 21:וְעֶשְׂרִ֥ים 22:אֶ֙לֶף֙ 23:עַל־ 24:גְּב֣וּל 25:יָ֔מָּה 26:לְעֻמַּ֥ת 27:חֲלָקִ֖ים 28:לַנָּשִׂ֑יא 29:וְהָֽיְתָה֙ 30:תְּרוּמַ֣ת 31:הַקֹּ֔דֶשׁ 32:וּמִקְדַּ֥שׁ 33:הַבַּ֖יִת 34:בתוכה׃
+EN: The remaining area on both sides of#0 the#0 holy#0 portion#0 and#0 of#1 the#1 property of#2 the#2 city will#0 belong to#0 the#3 prince. He will#1 own the#4 land adjacent to#1 the#5 tribal portions, extending eastward from#0 the#6 25#0,000#0 cubits#0 of#3 the#7 holy#1 district toward the#8 eastern border#0, and#1 westward from#1 the#9 25#1,000#1 cubits#1 to#2 the#10 western border#1. And in the#11 center of#4 them will#2 be the#12 holy#2 portion#1 and#2 the#13 sanctuary of#5 the#14 temple.
+g 0 = The remaining area
+g 1 = will#0 belong to the prince
+g 2 3 = on both sides
+g 4 = portion#0
+g 5 = of#0 the holy
+g 6 = and#0 of the property
+g 7 = of#2 the city
+g 14 = toward
+g 17 = and#1 westward
+g 27 = the#5 + portions
+g 30 = portion#1
+g 31 = the#12 holy
+g 32 = and#2 the sanctuary
+g 33 = of#5 the temple
+g 8 9 = extending + from#0
+g 10 11 12 = the#6 + 25#0,000
+g 13 = of#3 the + district
+g 15 = the#8 + border#0
+g 16 = eastern
+g 18 19 = from#1
+g 20 21 22 = the#9 + 25#1,000
+g 23 = to#2
+g 24 = the#10 + border#1
+g 25 = western
+g 26 = adjacent to
+g 28 = He will own
+g 29 = And + will#2 be
+g 34 = in the center of them
+t the#4 land = supplied object of the ownership clause
+t tribal = supplied identification of the portions
+t eastward = supplied direction inferred from the eastern border
+t cubits#0 = supplied measure
+t holy#1 = supplied qualification of the district
+t cubits#1 = supplied measure
+
+@ 48:22
+HE: וּמֵאֲחֻזַּ֤ת הַלְוִיִּם֙ וּמֵאֲחֻזַּ֣ת הָעִ֔יר בְּת֛וֹךְ אֲשֶׁ֥ר לַנָּשִׂ֖יא יִֽהְיֶ֑ה בֵּ֣ין׀ גְּב֣וּל יְהוּדָ֗ה וּבֵין֙ גְּב֣וּל בִּנְיָמִ֔ן לַנָּשִׂ֖יא יִהְיֶֽה׃
+TOK: 0:וּמֵאֲחֻזַּ֤ת 1:הַלְוִיִּם֙ 2:וּמֵאֲחֻזַּ֣ת 3:הָעִ֔יר 4:בְּת֛וֹךְ 5:אֲשֶׁ֥ר 6:לַנָּשִׂ֖יא 7:יִֽהְיֶ֑ה 8:בֵּ֣ין׀ 9:גְּב֣וּל 10:יְהוּדָ֗ה 11:וּבֵין֙ 12:גְּב֣וּל 13:בִּנְיָמִ֔ן 14:לַנָּשִׂ֖יא 15:יִהְיֶֽה׃
+EN: So the#0 Levitical property#0 and#0 the#1 city property#1 will lie in the#2 center of#0 the#3 area#0 belonging to the#4 prince—the#5 area#1 between the#6 borders of#1 Judah and#1 Benjamin.
+g 0 = So + property#0
+g 1 = the#0 Levitical
+g 2 = and#0 + property#1
+g 3 = the#1 city
+g 4 = in the center
+g 9 = the#6 borders
+g 10 = of#1 Judah
+g 11 = and#1
+g 13 = Benjamin
+g 6 7 = belonging to the prince
+g 8 = between
+s 5 = Hebrew relative implicit in the English phrase
+s 12 = second border implicit in the first English rendering
+s 14 15 = second ownership statement implicit in the first English rendering
+t of#0 the area = supplied complement of center
+t the#5 area = supplied appositive heading
+t will lie = supplied English predicate of the location
+
+@ 48:23
+HE: וְיֶ֖תֶר הַשְּׁבָטִ֑ים מִפְּאַ֥ת קָדִ֛ימָה עַד־פְּאַת־יָ֖מָּה בִּנְיָמִ֥ן אֶחָֽד׃
+TOK: 0:וְיֶ֖תֶר 1:הַשְּׁבָטִ֑ים 2:מִפְּאַ֥ת 3:קָדִ֛ימָה 4:עַד־ 5:פְּאַת־ 6:יָ֖מָּה 7:בִּנְיָמִ֥ן 8:אֶחָֽד׃
+EN: As for the#0 rest of the#1 tribes:  Benjamin will have one portion extending from the#2 east side#0 to the#3 west side#1.
+g 0 = As for the rest
+g 1 = of the tribes
+g 4 = to
+g 7 = Benjamin
+g 2 = from + side#0
+g 3 = the#2 east
+g 5 = side#1
+g 6 = the#3 west
+g 8 = one portion
+t extending = supplied description of the portion
+t will have = supplied predicate of the allocation list
+
+@ 48:24
+HE: וְעַ֣ל׀ גְּב֣וּל בִּנְיָמִ֗ן מִפְּאַ֥ת קָדִ֛ימָה עַד־פְּאַת־יָ֖מָּה שִׁמְע֥וֹן אֶחָֽד׃
+TOK: 0:וְעַ֣ל׀ 1:גְּב֣וּל 2:בִּנְיָמִ֗ן 3:מִפְּאַ֥ת 4:קָדִ֛ימָה 5:עַד־ 6:פְּאַת־ 7:יָ֖מָּה 8:שִׁמְע֥וֹן 9:אֶחָֽד׃
+EN: Simeon will have one portion bordering the territory of Benjamin from east to west.
+g 0 = bordering
+g 1 = the territory
+g 2 = of Benjamin
+g 5 = to
+g 7 = west
+g 8 = Simeon
+g 3 = from
+g 4 = east
+g 9 = one portion
+s 6 = west-side category implicit in the direction
+t will have = supplied predicate of the allocation list
+
+@ 48:25
+HE: וְעַ֣ל׀ גְּב֣וּל שִׁמְע֗וֹן מִפְּאַ֥ת קָדִ֛ימָה עַד־פְּאַת־יָ֖מָּה יִשָׂשכָ֥ר אֶחָֽד׃
+TOK: 0:וְעַ֣ל׀ 1:גְּב֣וּל 2:שִׁמְע֗וֹן 3:מִפְּאַ֥ת 4:קָדִ֛ימָה 5:עַד־ 6:פְּאַת־ 7:יָ֖מָּה 8:יִשָׂשכָ֥ר 9:אֶחָֽד׃
+EN: Issachar will have one portion bordering the territory of Simeon from east to west.
+g 0 = bordering
+g 1 = the territory
+g 2 = of Simeon
+g 5 = to
+g 7 = west
+g 8 = Issachar
+g 3 = from
+g 4 = east
+g 9 = one portion
+s 6 = west-side category implicit in the direction
+t will have = supplied predicate of the allocation list
+
+@ 48:26
+HE: וְעַ֣ל׀ גְּב֣וּל יִשָׂשכָ֗ר מִפְּאַ֥ת קָדִ֛ימָה עַד־פְּאַת־יָ֖מָּה זְבוּלֻ֥ן אֶחָֽד׃
+TOK: 0:וְעַ֣ל׀ 1:גְּב֣וּל 2:יִשָׂשכָ֗ר 3:מִפְּאַ֥ת 4:קָדִ֛ימָה 5:עַד־ 6:פְּאַת־ 7:יָ֖מָּה 8:זְבוּלֻ֥ן 9:אֶחָֽד׃
+EN: Zebulun will have one portion bordering the territory of Issachar from east to west.
+g 0 = bordering
+g 1 = the territory
+g 2 = of Issachar
+g 5 = to
+g 7 = west
+g 8 = Zebulun
+g 3 = from
+g 4 = east
+g 9 = one portion
+s 6 = west-side category implicit in the direction
+t will have = supplied predicate of the allocation list
+
+@ 48:27
+HE: וְעַ֣ל׀ גְּב֣וּל זְבוּלֻ֗ן מִפְּאַ֥ת קָדִ֛מָה עַד־פְּאַת־יָ֖מָּה גָּ֥ד אֶחָֽד׃
+TOK: 0:וְעַ֣ל׀ 1:גְּב֣וּל 2:זְבוּלֻ֗ן 3:מִפְּאַ֥ת 4:קָדִ֛מָה 5:עַד־ 6:פְּאַת־ 7:יָ֖מָּה 8:גָּ֥ד 9:אֶחָֽד׃
+EN: And Gad will have one portion bordering the territory of Zebulun from east to west.
+g 1 = the territory
+g 2 = of Zebulun
+g 5 = to
+g 7 = west
+g 8 = Gad
+g 3 = from
+g 4 = east
+g 9 = one portion
+s 6 = west-side category implicit in the direction
+t will have = supplied predicate of the allocation list
+g 0 = And + bordering
+
+@ 48:28
+HE: וְעַל֙ גְּב֣וּל גָּ֔ד אֶל־פְּאַ֖ת נֶ֣גֶב תֵּימָ֑נָה וְהָיָ֨ה גְב֜וּל מִתָּמָ֗ר מֵ֚י מְרִיבַ֣ת קָדֵ֔שׁ נַחֲלָ֖ה עַל־הַיָּ֥ם הַגָּדֽוֹל׃
+TOK: 0:וְעַל֙ 1:גְּב֣וּל 2:גָּ֔ד 3:אֶל־ 4:פְּאַ֖ת 5:נֶ֣גֶב 6:תֵּימָ֑נָה 7:וְהָיָ֨ה 8:גְב֜וּל 9:מִתָּמָ֗ר 10:מֵ֚י 11:מְרִיבַ֣ת 12:קָדֵ֔שׁ 13:נַחֲלָ֖ה 14:עַל־ 15:הַיָּ֥ם 16:הַגָּדֽוֹל׃
+EN: The southern border of#0 Gad will run from Tamar to#0 the#0 waters of#1 Meribath-kadesh, then along the#1 Brook of#2 Egypt and out to#1 the#2 Great Sea.
+g 2 = of#0 Gad
+g 7 = will run
+g 9 = from Tamar
+g 13 = then along the Brook
+g 14 = and out to
+g 1 = The#0 + border
+g 5 = southern
+g 10 = to#0 the waters
+g 11 12 = of#1 Meribath-kadesh
+g 15 = the#2 + Sea
+g 16 = Great
+s 0 3 4 = locative construction implicit in the English boundary wording
+s 6 = adjacent second south designation folded into the first
+s 8 = second border implicit in the first English rendering
+t of#2 Egypt = supplied geographical identification
+
+@ 48:29
+HE: זֹ֥את הָאָ֛רֶץ אֲשֶׁר־תַּפִּ֥ילוּ מִֽנַּחֲלָ֖ה לְשִׁבְטֵ֣י יִשְׂרָאֵ֑ל וְאֵ֙לֶּה֙ מַחְלְקוֹתָ֔ם נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:זֹ֥את 1:הָאָ֛רֶץ 2:אֲשֶׁר־ 3:תַּפִּ֥ילוּ 4:מִֽנַּחֲלָ֖ה 5:לְשִׁבְטֵ֣י 6:יִשְׂרָאֵ֑ל 7:וְאֵ֙לֶּה֙ 8:מַחְלְקוֹתָ֔ם 9:נְאֻ֖ם 10:אֲדֹנָ֥י 11:יְהוִֽה׃
+EN: This is the#0 land you are to#0 allot as an inheritance to#1 the#1 tribes of Israel, and these will be their portions,” declares the#2 Lord GOD.
+g 0 = This
+g 3 = you are to allot
+g 4 = as an inheritance
+g 5 = to#1 the tribes
+g 6 = of Israel
+g 7 = and these
+g 9 = declares
+g 10 = the#2 Lord
+g 11 = GOD
+g 1 = the#0 land
+g 8 = their portions
+s 2 = relative implicit in the English clause
+t is = supplied copula
+t will be = supplied copula
+
+@ 48:30
+HE: וְאֵ֖לֶּה תּוֹצְאֹ֣ת הָעִ֑יר מִפְּאַ֣ת צָפ֔וֹן חֲמֵ֥שׁ מֵא֛וֹת וְאַרְבַּ֥עַת אֲלָפִ֖ים מִדָּֽה׃
+TOK: 0:וְאֵ֖לֶּה 1:תּוֹצְאֹ֣ת 2:הָעִ֑יר 3:מִפְּאַ֣ת 4:צָפ֔וֹן 5:חֲמֵ֥שׁ 6:מֵא֛וֹת 7:וְאַרְבַּ֥עַת 8:אֲלָפִ֖ים 9:מִדָּֽה׃
+EN: “These will be the#0 exits of the#1 city:
+g 0 = These
+g 2 = of the city
+g 1 = the#0 exits
+s 3 4 5 6 7 8 9 = the northern side and its measurement appear in BSB 48:31, outside this verse pair
+t will be = supplied copula
+
+@ 48:31
+HE: וְשַׁעֲרֵ֣י הָעִ֗יר עַל־שְׁמוֹת֙ שִׁבְטֵ֣י יִשְׂרָאֵ֔ל שְׁעָרִ֥ים שְׁלוֹשָׁ֖ה צָפ֑וֹנָה שַׁ֣עַר רְאוּבֵ֞ן אֶחָ֗ד שַׁ֤עַר יְהוּדָה֙ אֶחָ֔ד שַׁ֥עַר לֵוִ֖י אֶחָֽד׃
+TOK: 0:וְשַׁעֲרֵ֣י 1:הָעִ֗יר 2:עַל־ 3:שְׁמוֹת֙ 4:שִׁבְטֵ֣י 5:יִשְׂרָאֵ֔ל 6:שְׁעָרִ֥ים 7:שְׁלוֹשָׁ֖ה 8:צָפ֑וֹנָה 9:שַׁ֣עַר 10:רְאוּבֵ֞ן 11:אֶחָ֗ד 12:שַׁ֤עַר 13:יְהוּדָה֙ 14:אֶחָ֔ד 15:שַׁ֥עַר 16:לֵוִ֖י 17:אֶחָֽד׃
+EN: Beginning on the#0 north#0 side#0, which will#0 be#0 4,500 cubits long, the#1 gates#0 of#0 the#2 city will#1 be#1 named after the#3 tribes of#1 Israel. On the#4 north#1 side#1 there will#2 be#2 three gates#1: the#5 gate#0 of#2 Reuben, the#6 gate#1 of#3 Judah, and the#7 gate#2 of#4 Levi.
+g 1 = of#0 the city
+g 5 = of#1 Israel
+g 6 = gates#1
+g 7 = three
+g 9 = the#5 gate
+g 10 = of#2 Reuben
+g 12 = the#6 gate
+g 13 = of#3 Judah
+g 15 = and the gate
+g 16 = of#4 Levi
+g 0 = the#1 gates
+g 2 = after
+g 3 = will#1 be named
+g 4 = the#3 tribes
+g 8 = On the north side
+s 11 14 17 = ordinal allotments implicit in the list of individually named gates
+t Beginning on the north side, which will be 4,500 cubits long = north-side measurement has Hebrew anchors in 48:30
+t there will be = supplied existential predicate
+
+@ 48:32
+HE: וְאֶל־פְּאַ֣ת קָדִ֗ימָה חֲמֵ֤שׁ מֵאוֹת֙ וְאַרְבַּ֣עַת אֲלָפִ֔ים וּשְׁעָרִ֖ים שְׁלֹשָׁ֑ה וְשַׁ֨עַר יוֹסֵ֜ף אֶחָ֗ד שַׁ֤עַר בִּנְיָמִן֙ אֶחָ֔ד שַׁ֥עַר דָּ֖ן אֶחָֽד׃
+TOK: 0:וְאֶל־ 1:פְּאַ֣ת 2:קָדִ֗ימָה 3:חֲמֵ֤שׁ 4:מֵאוֹת֙ 5:וְאַרְבַּ֣עַת 6:אֲלָפִ֔ים 7:וּשְׁעָרִ֖ים 8:שְׁלֹשָׁ֑ה 9:וְשַׁ֨עַר 10:יוֹסֵ֜ף 11:אֶחָ֗ד 12:שַׁ֤עַר 13:בִּנְיָמִן֙ 14:אֶחָ֔ד 15:שַׁ֥עַר 16:דָּ֖ן 17:אֶחָֽד׃
+EN: On the#0 east side, which will#0 be#0 4,500 cubits long, there will#1 be#1 three gates: the#1 gate#0 of#0 Joseph, the#2 gate#1 of#1 Benjamin, and the#3 gate#2 of#2 Dan.
+g 0 = On
+g 1 = side
+g 2 = the#0 east
+g 7 = gates
+g 9 = the#1 gate
+g 10 = of#0 Joseph
+g 12 = the#2 gate
+g 13 = of#1 Benjamin
+g 15 = and the gate
+g 16 = of#2 Dan
+g 3 4 5 6 = 4,500
+g 8 = three
+s 11 14 17 = individual numbers implicit in the named gates
+t which will be = supplied relative and copula
+t there will be = supplied existential predicate
+t cubits long = supplied measure and dimension
+
+@ 48:33
+HE: וּפְאַת־נֶ֗גְבָּה חֲמֵ֨שׁ מֵא֜וֹת וְאַרְבַּ֤עַת אֲלָפִים֙ מִדָּ֔ה וּשְׁעָרִ֖ים שְׁלֹשָׁ֑ה שַׁ֣עַר שִׁמְע֞וֹן אֶחָ֗ד שַׁ֤עַר יִשָּׂשכָר֙ אֶחָ֔ד שַׁ֥עַר זְבוּלֻ֖ן אֶחָֽד׃
+TOK: 0:וּפְאַת־ 1:נֶ֗גְבָּה 2:חֲמֵ֨שׁ 3:מֵא֜וֹת 4:וְאַרְבַּ֤עַת 5:אֲלָפִים֙ 6:מִדָּ֔ה 7:וּשְׁעָרִ֖ים 8:שְׁלֹשָׁ֑ה 9:שַׁ֣עַר 10:שִׁמְע֞וֹן 11:אֶחָ֗ד 12:שַׁ֤עַר 13:יִשָּׂשכָר֙ 14:אֶחָ֔ד 15:שַׁ֥עַר 16:זְבוּלֻ֖ן 17:אֶחָֽד׃
+EN: On the#0 south side, which will#0 be#0 4,500 cubits long, there will#1 be#1 three gates: the#1 gate#0 of#0 Simeon, the#2 gate#1 of#1 Issachar, and the#3 gate#2 of#2 Zebulun.
+g 0 = side
+g 1 = On the south
+g 7 = gates
+g 9 = the#1 gate
+g 10 = of#0 Simeon
+g 12 = the#2 gate
+g 13 = of#1 Issachar
+g 15 = and the gate
+g 16 = of#2 Zebulun
+g 2 3 4 5 = 4,500
+g 6 = long
+g 8 = three
+s 11 14 17 = individual numbers implicit in the named gates
+t which will be = supplied relative and copula
+t there will be = supplied existential predicate
+t cubits = supplied measure
+
+@ 48:34
+HE: פְּאַת־יָ֗מָּה חֲמֵ֤שׁ מֵאוֹת֙ וְאַרְבַּ֣עַת אֲלָפִ֔ים שַֽׁעֲרֵיהֶ֖ם שְׁלֹשָׁ֑ה שַׁ֣עַר גָּ֞ד אֶחָ֗ד שַׁ֤עַר אָשֵׁר֙ אֶחָ֔ד שַׁ֥עַר נַפְתָּלִ֖י אֶחָֽד׃
+TOK: 0:פְּאַת־ 1:יָ֗מָּה 2:חֲמֵ֤שׁ 3:מֵאוֹת֙ 4:וְאַרְבַּ֣עַת 5:אֲלָפִ֔ים 6:שַֽׁעֲרֵיהֶ֖ם 7:שְׁלֹשָׁ֑ה 8:שַׁ֣עַר 9:גָּ֞ד 10:אֶחָ֗ד 11:שַׁ֤עַר 12:אָשֵׁר֙ 13:אֶחָ֔ד 14:שַׁ֥עַר 15:נַפְתָּלִ֖י 16:אֶחָֽד׃
+EN: And on the#0 west side, which will#0 be#0 4,500 cubits long, there will#1 be#1 three gates: the#1 gate#0 of#0 Gad, the#2 gate#1 of#1 Asher, and the#3 gate#2 of#2 Naphtali.
+g 0 = side
+g 1 = And on the west
+g 6 = gates
+g 8 = the#1 gate
+g 9 = of#0 Gad
+g 11 = the#2 gate
+g 12 = of#1 Asher
+g 14 = and the gate
+g 15 = of#2 Naphtali
+g 2 3 4 5 = 4,500
+g 7 = three
+s 10 13 16 = individual numbers implicit in the named gates
+t which will be = supplied relative and copula
+t there will be = supplied existential predicate
+t cubits long = supplied measure and dimension
+
+@ 48:35
+HE: סָבִ֕יב שְׁמֹנָ֥ה עָשָׂ֖ר אָ֑לֶף וְשֵׁם־הָעִ֥יר מִיּ֖וֹם יְהוָ֥ה׀ שָֽׁמָּה׃
+TOK: 0:סָבִ֕יב 1:שְׁמֹנָ֥ה 2:עָשָׂ֖ר 3:אָ֑לֶף 4:וְשֵׁם־ 5:הָעִ֥יר 6:מִיּ֖וֹם 7:יְהוָ֥ה׀ 8:שָֽׁמָּה׃
+EN: The perimeter of#0 the#0 city#0 will#0 be#0 18,000 cubits, and from that day on the#1 name of#1 the#2 city#1 will#1 be#1:  THE LORD IS THERE.”
+g 0 = The perimeter
+g 4 = and + the#1 name
+g 5 = of#1 the city
+g 6 = from + day on
+g 7 = THE LORD
+g 8 = THERE
+g 1 2 3 = 18,000
+t of#0 the city will be = supplied identification and copula of the first clause
+t cubits = supplied measure
+t that = supplied demonstrative
+t will#1 be = supplied copula of the name clause
+t IS = supplied copula in the translated city name

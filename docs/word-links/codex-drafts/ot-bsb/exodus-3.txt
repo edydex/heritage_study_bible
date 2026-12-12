@@ -1,0 +1,519 @@
+# Old Testament BSB review: Exodus 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: וּמֹשֶׁ֗ה הָיָ֥ה רֹעֶ֛ה אֶת־צֹ֛אן יִתְר֥וֹ חֹתְנ֖וֹ כֹּהֵ֣ן מִדְיָ֑ן וַיִּנְהַ֤ג אֶת־הַצֹּאן֙ אַחַ֣ר הַמִּדְבָּ֔ר וַיָּבֹ֛א אֶל־הַ֥ר הָאֱלֹהִ֖ים חֹרֵֽבָה׃
+TOK: 0:וּמֹשֶׁ֗ה 1:הָיָ֥ה 2:רֹעֶ֛ה 3:אֶת־ 4:צֹ֛אן 5:יִתְר֥וֹ 6:חֹתְנ֖וֹ 7:כֹּהֵ֣ן 8:מִדְיָ֑ן 9:וַיִּנְהַ֤ג 10:אֶת־ 11:הַצֹּאן֙ 12:אַחַ֣ר 13:הַמִּדְבָּ֔ר 14:וַיָּבֹ֛א 15:אֶל־ 16:הַ֥ר 17:הָאֱלֹהִ֖ים 18:חֹרֵֽבָה׃
+EN: Meanwhile, Moses was shepherding the#0 flock#0 of#0 his father-in-law Jethro, the#1 priest of#1 Midian. He led the#2 flock#1 to#0 the#3 far side of#2 the#4 wilderness and came to#1 Horeb, the#5 mountain of#3 God.
+g 0 = Meanwhile, Moses
+g 1 = was
+g 2 = shepherding
+s 3 10 = The object markers introduce the two occurrences of flock and have no English counterpart.
+g 4 = the#0 flock
+g 5 = of#0 + Jethro
+g 6 = his father-in-law
+g 7 = the#1 priest
+g 8 = of#1 Midian
+g 9 = He led
+g 11 = the#2 flock
+g 12 = to#0 the far side
+g 13 = of#2 the wilderness
+g 14 = and came
+g 15 = to#1
+g 16 = the#5 mountain
+g 17 = of#3 God
+g 18 = Horeb
+
+@ 3:2
+HE: וַ֠יֵּרָא מַלְאַ֨ךְ יְהֹוָ֥ה אֵלָ֛יו בְּלַבַּת־אֵ֖שׁ מִתּ֣וֹךְ הַסְּנֶ֑ה וַיַּ֗רְא וְהִנֵּ֤ה הַסְּנֶה֙ בֹּעֵ֣ר בָּאֵ֔שׁ וְהַסְּנֶ֖ה אֵינֶ֥נּוּ אֻכָּֽל׃
+TOK: 0:וַ֠יֵּרָא 1:מַלְאַ֨ךְ 2:יְהֹוָ֥ה 3:אֵלָ֛יו 4:בְּלַבַּת־ 5:אֵ֖שׁ 6:מִתּ֣וֹךְ 7:הַסְּנֶ֑ה 8:וַיַּ֗רְא 9:וְהִנֵּ֤ה 10:הַסְּנֶה֙ 11:בֹּעֵ֣ר 12:בָּאֵ֔שׁ 13:וְהַסְּנֶ֖ה 14:אֵינֶ֥נּוּ 15:אֻכָּֽל׃
+EN: There the#0 angel of the#1 LORD appeared to him in a#0 blazing fire#0 from within a#1 bush#0. Moses saw the#2 bush#1 ablaze with fire#1, but it was not consumed.
+g 0 = appeared
+g 1 = the#0 angel
+g 2 = of the LORD
+g 3 = to him
+g 4 = in a blazing
+g 5 = fire#0
+g 6 = from within
+g 7 = a#1 bush
+g 8 = saw
+s 9 = וְהִנֵּה draws attention to the sight, but BSB has no separate word for it.
+g 10 = the#2 bush
+g 11 = ablaze
+g 12 = with fire
+g 13 = but it // BSB renders the repeated “bush” as “it” and its conjunction as “but.”
+g 14 = not
+g 15 = was + consumed
+t There = BSB supplies a scene-setting adverb.
+t Moses = BSB names the subject that the Hebrew gives by the verb ending.
+
+@ 3:3
+HE: וַיֹּ֣אמֶר מֹשֶׁ֔ה אָסֻֽרָה־נָּ֣א וְאֶרְאֶ֔ה אֶת־הַמַּרְאֶ֥ה הַגָּדֹ֖ל הַזֶּ֑ה מַדּ֖וּעַ לֹא־יִבְעַ֥ר הַסְּנֶֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:מֹשֶׁ֔ה 2:אָסֻֽרָה־ 3:נָּ֣א 4:וְאֶרְאֶ֔ה 5:אֶת־ 6:הַמַּרְאֶ֥ה 7:הַגָּדֹ֖ל 8:הַזֶּ֑ה 9:מַדּ֖וּעַ 10:לֹא־ 11:יִבְעַ֥ר 12:הַסְּנֶֽה׃
+EN: So Moses thought, “I must go over and see this marvelous sight. Why is the bush not burning up?”
+g 0 = So + thought
+g 1 = Moses
+g 2 = I must go over
+s 3 = The entreaty particle נָא has no separate English in the question Moses asks himself.
+g 4 = and see
+s 5 = The object marker has no English counterpart.
+g 6 = sight
+g 7 = marvelous
+g 8 = this
+g 9 = Why
+g 10 = not
+g 11 = is + burning up
+g 12 = the bush
+
+@ 3:4
+HE: וַיַּ֥רְא יְהוָ֖ה כִּ֣י סָ֣ר לִרְא֑וֹת וַיִּקְרָא֩ אֵלָ֨יו אֱלֹהִ֜ים מִתּ֣וֹךְ הַסְּנֶ֗ה וַיֹּ֛אמֶר מֹשֶׁ֥ה מֹשֶׁ֖ה וַיֹּ֥אמֶר הִנֵּֽנִי׃
+TOK: 0:וַיַּ֥רְא 1:יְהוָ֖ה 2:כִּ֣י 3:סָ֣ר 4:לִרְא֑וֹת 5:וַיִּקְרָא֩ 6:אֵלָ֨יו 7:אֱלֹהִ֜ים 8:מִתּ֣וֹךְ 9:הַסְּנֶ֗ה 10:וַיֹּ֛אמֶר 11:מֹשֶׁ֥ה 12:מֹשֶׁ֖ה 13:וַיֹּ֥אמֶר 14:הִנֵּֽנִי׃
+EN: When the#0 LORD saw that he#0 had gone over to#0 look, God called out to#1 him from within the#1 bush, “Moses#0, Moses#1!”  “Here I am,” he#1 answered.
+g 0 = When + saw
+g 1 = the#0 LORD
+g 2 = that
+g 3 = he#0 had gone over
+g 4 = to#0 look
+g 5 = called out
+g 6 = to#1 him
+g 7 = God
+g 8 = from within
+g 9 = the#1 bush
+s 10 = BSB marks the introduction to the call with the quotation.
+g 11 = Moses#0
+g 12 = Moses#1
+g 13 = he#1 answered
+g 14 = Here I
+t am = English supplies the copula after הִנֵּנִי.
+
+@ 3:5
+HE: וַיֹּ֖אמֶר אַל־תִּקְרַ֣ב הֲלֹ֑ם שַׁל־נְעָלֶ֙יךָ֙ מֵעַ֣ל רַגְלֶ֔יךָ כִּ֣י הַמָּק֗וֹם אֲשֶׁ֤ר אַתָּה֙ עוֹמֵ֣ד עָלָ֔יו אַדְמַת־קֹ֖דֶשׁ הֽוּא׃
+TOK: 0:וַיֹּ֖אמֶר 1:אַל־ 2:תִּקְרַ֣ב 3:הֲלֹ֑ם 4:שַׁל־ 5:נְעָלֶ֙יךָ֙ 6:מֵעַ֣ל 7:רַגְלֶ֔יךָ 8:כִּ֣י 9:הַמָּק֗וֹם 10:אֲשֶׁ֤ר 11:אַתָּה֙ 12:עוֹמֵ֣ד 13:עָלָ֔יו 14:אַדְמַת־ 15:קֹ֖דֶשׁ 16:הֽוּא׃
+EN: “Do not come any closer,” God said. “Take off your sandals, for the place where you are standing is holy ground.”
+g 0 = said
+g 1 = Do not
+g 2 = come
+g 3 = any closer
+g 4 = Take off
+g 5 = your sandals
+s 6 7 = BSB leaves “from your feet” implicit in “take off your sandals.”
+g 8 = for
+g 9 = the place
+g 10 13 = where // אֲשֶׁר and the resumptive עָלָיו together supply “where.”
+g 11 = you
+g 12 = are standing
+g 14 = ground
+g 15 = holy
+g 16 = is // BSB renders the independent pronoun as the copula.
+t God = BSB supplies the name of the speaker from context.
+
+@ 3:6
+HE: וַיֹּ֗אמֶר אָנֹכִי֙ אֱלֹהֵ֣י אָבִ֔יךָ אֱלֹהֵ֧י אַבְרָהָ֛ם אֱלֹהֵ֥י יִצְחָ֖ק וֵאלֹהֵ֣י יַעֲקֹ֑ב וַיַּסְתֵּ֤ר מֹשֶׁה֙ פָּנָ֔יו כִּ֣י יָרֵ֔א מֵהַבִּ֖יט אֶל־הָאֱלֹהִֽים׃
+TOK: 0:וַיֹּ֗אמֶר 1:אָנֹכִי֙ 2:אֱלֹהֵ֣י 3:אָבִ֔יךָ 4:אֱלֹהֵ֧י 5:אַבְרָהָ֛ם 6:אֱלֹהֵ֥י 7:יִצְחָ֖ק 8:וֵאלֹהֵ֣י 9:יַעֲקֹ֑ב 10:וַיַּסְתֵּ֤ר 11:מֹשֶׁה֙ 12:פָּנָ֔יו 13:כִּ֣י 14:יָרֵ֔א 15:מֵהַבִּ֖יט 16:אֶל־ 17:הָאֱלֹהִֽים׃
+EN: Then He said, “I am the#0 God#0 of#0 your father, the#1 God#1 of#1 Abraham, the#2 God#2 of#2 Isaac, and the#3 God#3 of#3 Jacob.”  At this, Moses hid his face, for he was afraid to look at God#4.
+g 0 = Then He said
+g 1 = I
+g 2 = the#0 God
+g 3 = of#0 your father
+g 4 = the#1 God
+g 5 = of#1 Abraham
+g 6 = the#2 God
+g 7 = of#2 Isaac
+g 8 = and the God
+g 9 = of#3 Jacob
+g 10 = At this + hid // BSB renders the conjunction of וַיַּסְתֵּר as “At this.”
+g 11 = Moses
+g 12 = his face
+g 13 = for
+g 14 = he was afraid
+g 15 = to look
+g 16 = at
+g 17 = God#4
+t am = English supplies the copula in the nominal clause.
+
+@ 3:7
+HE: וַיֹּ֣אמֶר יְהוָ֔ה רָאֹ֥ה רָאִ֛יתִי אֶת־עֳנִ֥י עַמִּ֖י אֲשֶׁ֣ר בְּמִצְרָ֑יִם וְאֶת־צַעֲקָתָ֤ם שָׁמַ֙עְתִּי֙ מִפְּנֵ֣י נֹֽגְשָׂ֔יו כִּ֥י יָדַ֖עְתִּי אֶת־מַכְאֹבָֽיו׃
+TOK: 0:וַיֹּ֣אמֶר 1:יְהוָ֔ה 2:רָאֹ֥ה 3:רָאִ֛יתִי 4:אֶת־ 5:עֳנִ֥י 6:עַמִּ֖י 7:אֲשֶׁ֣ר 8:בְּמִצְרָ֑יִם 9:וְאֶת־ 10:צַעֲקָתָ֤ם 11:שָׁמַ֙עְתִּי֙ 12:מִפְּנֵ֣י 13:נֹֽגְשָׂ֔יו 14:כִּ֥י 15:יָדַ֖עְתִּי 16:אֶת־ 17:מַכְאֹבָֽיו׃
+EN: The LORD said, “I#0 have#0 indeed seen the affliction of#0 My people in Egypt. I#1 have#1 heard them crying out because of#1 their#0 oppressors, and I#2 am aware of#2 their#1 sufferings.
+g 0 = said
+g 1 = The LORD
+g 2 3 = I#0 have indeed seen
+s 4 16 = The object markers have no English counterpart.
+g 5 = the affliction
+g 6 = of#0 My people
+s 7 = BSB leaves the relative word implicit in “my people in Egypt.”
+g 8 = in Egypt
+s 9 = BSB begins a new sentence and leaves the conjunction and object marker unexpressed.
+g 10 = them + crying out // BSB renders “their cry” as “them crying out.”
+g 11 = I#1 have heard
+g 12 = because of
+g 13 = their#0 oppressors
+g 14 = and
+g 15 = I#2 am aware of
+g 17 = their#1 sufferings
+
+@ 3:8
+HE: וָאֵרֵ֞ד לְהַצִּיל֣וֹ׀ מִיַּ֣ד מִצְרַ֗יִם וּֽלְהַעֲלֹתוֹ֮ מִן־הָאָ֣רֶץ הַהִוא֒ אֶל־אֶ֤רֶץ טוֹבָה֙ וּרְחָבָ֔ה אֶל־אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָ֑שׁ אֶל־מְק֤וֹם הַֽכְּנַעֲנִי֙ וְהַ֣חִתִּ֔י וְהָֽאֱמֹרִי֙ וְהַפְּרִזִּ֔י וְהַחִוִּ֖י וְהַיְבוּסִֽי׃
+TOK: 0:וָאֵרֵ֞ד 1:לְהַצִּיל֣וֹ׀ 2:מִיַּ֣ד 3:מִצְרַ֗יִם 4:וּֽלְהַעֲלֹתוֹ֮ 5:מִן־ 6:הָאָ֣רֶץ 7:הַהִוא֒ 8:אֶל־ 9:אֶ֤רֶץ 10:טוֹבָה֙ 11:וּרְחָבָ֔ה 12:אֶל־ 13:אֶ֛רֶץ 14:זָבַ֥ת 15:חָלָ֖ב 16:וּדְבָ֑שׁ 17:אֶל־ 18:מְק֤וֹם 19:הַֽכְּנַעֲנִי֙ 20:וְהַ֣חִתִּ֔י 21:וְהָֽאֱמֹרִי֙ 22:וְהַפְּרִזִּ֔י 23:וְהַחִוִּ֖י 24:וְהַיְבוּסִֽי׃
+EN: I have come down to#0 rescue them#0 from the#0 hand of#0 the#1 Egyptians and#0 to#1 bring them#1 up out of#1 that land#0 to#2 a#0 good and#1 spacious land#1, a#1 land#2 flowing with milk and#2 honey—the#2 home of#2 the#3 Canaanites, Hittites, Amorites, Perizzites, Hivites, and#3 Jebusites.
+g 0 = I have come down
+g 1 = to#0 rescue them
+g 2 = from the hand
+g 3 = of#0 the Egyptians
+g 4 = and#0 to bring them up
+g 5 = out of
+g 6 = land#0
+g 7 = that
+g 8 = to#2
+g 9 = land#1
+g 10 = a#0 good
+g 11 = and#1 spacious
+s 12 17 = The second and third occurrences of אֶל introduce destinations in apposition that BSB sets off without repeating “to.”
+g 13 = a#1 land
+g 14 = flowing
+g 15 = with milk
+g 16 = and#2 honey
+g 18 = the#2 home
+g 19 = of#2 the Canaanites
+g 20 = Hittites
+g 21 = Amorites
+g 22 = Perizzites
+g 23 = Hivites
+g 24 = and#3 Jebusites
+
+@ 3:9
+HE: וְעַתָּ֕ה הִנֵּ֛ה צַעֲקַ֥ת בְּנֵי־יִשְׂרָאֵ֖ל בָּ֣אָה אֵלָ֑י וְגַם־רָאִ֙יתִי֙ אֶת־הַלַּ֔חַץ אֲשֶׁ֥ר מִצְרַ֖יִם לֹחֲצִ֥ים אֹתָֽם׃
+TOK: 0:וְעַתָּ֕ה 1:הִנֵּ֛ה 2:צַעֲקַ֥ת 3:בְּנֵי־ 4:יִשְׂרָאֵ֖ל 5:בָּ֣אָה 6:אֵלָ֑י 7:וְגַם־ 8:רָאִ֙יתִי֙ 9:אֶת־ 10:הַלַּ֔חַץ 11:אֲשֶׁ֥ר 12:מִצְרַ֖יִם 13:לֹחֲצִ֥ים 14:אֹתָֽם׃
+EN: And now the#0 cry of the#1 Israelites has reached Me, and I have seen how severely the#2 Egyptians are oppressing them.
+g 0 = And now
+s 1 = BSB leaves “behold” unexpressed.
+g 2 = the#0 cry
+g 3 4 = of the Israelites
+g 5 = has reached
+g 6 = Me
+g 7 = and
+g 8 = I have seen
+s 9 = The object marker has no English counterpart.
+g 10 = how severely
+s 11 = BSB turns the relative clause into “how severely the Egyptians are oppressing them.”
+g 12 = the#2 Egyptians
+g 13 = are oppressing
+g 14 = them
+
+@ 3:10
+HE: וְעַתָּ֣ה לְכָ֔ה וְאֶֽשְׁלָחֲךָ֖ אֶל־פַּרְעֹ֑ה וְהוֹצֵ֛א אֶת־עַמִּ֥י בְנֵֽי־יִשְׂרָאֵ֖ל מִמִּצְרָֽיִם׃
+TOK: 0:וְעַתָּ֣ה 1:לְכָ֔ה 2:וְאֶֽשְׁלָחֲךָ֖ 3:אֶל־ 4:פַּרְעֹ֑ה 5:וְהוֹצֵ֛א 6:אֶת־ 7:עַמִּ֥י 8:בְנֵֽי־ 9:יִשְׂרָאֵ֖ל 10:מִמִּצְרָֽיִם׃
+EN: Therefore, go! I am sending you to#0 Pharaoh to#1 bring My people the Israelites out of Egypt.”
+g 0 = Therefore
+g 1 = go
+g 2 = I am sending you
+g 3 = to#0
+g 4 = Pharaoh
+g 5 = to#1 bring
+s 6 = The object marker has no English counterpart.
+g 7 = My people
+g 8 9 = the Israelites
+g 10 = out of Egypt
+
+@ 3:11
+HE: וַיֹּ֤אמֶר מֹשֶׁה֙ אֶל־הָ֣אֱלֹהִ֔ים מִ֣י אָנֹ֔כִי כִּ֥י אֵלֵ֖ךְ אֶל־פַּרְעֹ֑ה וְכִ֥י אוֹצִ֛יא אֶת־בְּנֵ֥י יִשְׂרָאֵ֖ל מִמִּצְרָֽיִם׃
+TOK: 0:וַיֹּ֤אמֶר 1:מֹשֶׁה֙ 2:אֶל־ 3:הָ֣אֱלֹהִ֔ים 4:מִ֣י 5:אָנֹ֔כִי 6:כִּ֥י 7:אֵלֵ֖ךְ 8:אֶל־ 9:פַּרְעֹ֑ה 10:וְכִ֥י 11:אוֹצִ֛יא 12:אֶת־ 13:בְּנֵ֥י 14:יִשְׂרָאֵ֖ל 15:מִמִּצְרָֽיִם׃
+EN: But Moses asked God, “Who am I#0, that I#1 should go to Pharaoh and bring the Israelites out of Egypt?”
+g 0 = But + asked
+g 1 = Moses
+s 2 = BSB gives אֶל־הָאֱלֹהִים as the direct object of “asked” without a separate preposition.
+g 3 = God
+g 4 = Who
+g 5 = I#0
+g 6 = that
+g 7 = I#1 should go
+g 8 = to
+g 9 = Pharaoh
+g 10 = and
+g 11 = bring
+s 12 = The object marker has no English counterpart.
+g 13 14 = the Israelites
+g 15 = out of Egypt
+t am = English supplies a copula in the verbless question.
+
+@ 3:12
+HE: וַיֹּ֙אמֶר֙ כִּֽי־אֶֽהְיֶ֣ה עִמָּ֔ךְ וְזֶה־לְּךָ֣ הָא֔וֹת כִּ֥י אָנֹכִ֖י שְׁלַחְתִּ֑יךָ בְּהוֹצִֽיאֲךָ֤ אֶת־הָעָם֙ מִמִּצְרַ֔יִם תַּֽעַבְדוּן֙ אֶת־הָ֣אֱלֹהִ֔ים עַ֖ל הָהָ֥ר הַזֶּֽה׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:כִּֽי־ 2:אֶֽהְיֶ֣ה 3:עִמָּ֔ךְ 4:וְזֶה־ 5:לְּךָ֣ 6:הָא֔וֹת 7:כִּ֥י 8:אָנֹכִ֖י 9:שְׁלַחְתִּ֑יךָ 10:בְּהוֹצִֽיאֲךָ֤ 11:אֶת־ 12:הָעָם֙ 13:מִמִּצְרַ֔יִם 14:תַּֽעַבְדוּן֙ 15:אֶת־ 16:הָ֣אֱלֹהִ֔ים 17:עַ֖ל 18:הָהָ֥ר 19:הַזֶּֽה׃
+EN: “I#0 will#0 surely be#0 with you#0,” God#0 said, “and this#0 will#1 be#1 the#0 sign to you#1 that I#1 have#0 sent you#2: When you#3 have#1 brought the#1 people out of#0 Egypt, all of#1 you#4 will#2 worship God#1 on this#1 mountain.”
+g 0 = said
+g 1 = surely
+g 2 = I#0 will + be#0
+g 3 = with you
+g 4 = and this
+g 5 = to you
+g 6 = the#0 sign
+g 7 = that
+g 8 = I#1
+g 9 = have#0 sent you
+g 10 = When you have brought // The ב of בְּהוֹצִיאֲךָ marks the time clause.
+s 11 15 = The object markers have no English counterpart.
+g 12 = the#1 people
+g 13 = out of Egypt
+g 14 = you#4 will worship
+g 16 = God#1
+g 17 = on
+g 18 = mountain
+g 19 = this#1
+t God#0 = BSB supplies the name of the speaker from context.
+t will#1 be = English supplies the copula before “the sign.”
+t all of = BSB makes the plural subject explicit with “all of.”
+
+@ 3:13
+HE: וַיֹּ֨אמֶר מֹשֶׁ֜ה אֶל־הָֽאֱלֹהִ֗ים הִנֵּ֨ה אָנֹכִ֣י בָא֮ אֶל־בְּנֵ֣י יִשְׂרָאֵל֒ וְאָמַרְתִּ֣י לָהֶ֔ם אֱלֹהֵ֥י אֲבוֹתֵיכֶ֖ם שְׁלָחַ֣נִי אֲלֵיכֶ֑ם וְאָֽמְרוּ־לִ֣י מַה־שְּׁמ֔וֹ מָ֥ה אֹמַ֖ר אֲלֵהֶֽם׃
+TOK: 0:וַיֹּ֨אמֶר 1:מֹשֶׁ֜ה 2:אֶל־ 3:הָֽאֱלֹהִ֗ים 4:הִנֵּ֨ה 5:אָנֹכִ֣י 6:בָא֮ 7:אֶל־ 8:בְּנֵ֣י 9:יִשְׂרָאֵל֒ 10:וְאָמַרְתִּ֣י 11:לָהֶ֔ם 12:אֱלֹהֵ֥י 13:אֲבוֹתֵיכֶ֖ם 14:שְׁלָחַ֣נִי 15:אֲלֵיכֶ֑ם 16:וְאָֽמְרוּ־ 17:לִ֣י 18:מַה־ 19:שְּׁמ֔וֹ 20:מָ֥ה 21:אֹמַ֖ר 22:אֲלֵהֶֽם׃
+EN: Then Moses asked God#0, “Suppose I#0 go to#0 the Israelites and#0 say to#1 them#0, ‘The God#1 of your fathers has sent me#0 to#2 you,’ and#1 they ask me#1, ‘What#0 is His name?’ What#1 should I#1 tell them#1?”
+g 0 = Then + asked
+g 1 = Moses
+s 2 = BSB gives אֶל־הָאֱלֹהִים as the direct object of “asked” without a separate preposition.
+g 3 = God#0
+g 4 = Suppose
+g 5 = I#0
+g 6 = go
+g 7 = to#0
+g 8 9 = the Israelites
+g 10 = and#0 say
+g 11 = to#1 them
+g 12 = The God
+g 13 = of your fathers
+g 14 = has sent me
+g 15 = to#2 you
+g 16 = and#1 they ask
+g 17 = me#1
+g 18 = What#0
+g 19 = His name
+g 20 = What#1
+g 21 = should I tell
+g 22 = them#1
+t is = English supplies the copula in the verbless question.
+
+@ 3:14
+HE: וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־מֹשֶׁ֔ה אֶֽהְיֶ֖ה אֲשֶׁ֣ר אֶֽהְיֶ֑ה וַיֹּ֗אמֶר כֹּ֤ה תֹאמַר֙ לִבְנֵ֣י יִשְׂרָאֵ֔ל אֶֽהְיֶ֖ה שְׁלָחַ֥נִי אֲלֵיכֶֽם׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֱלֹהִים֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:אֶֽהְיֶ֖ה 5:אֲשֶׁ֣ר 6:אֶֽהְיֶ֑ה 7:וַיֹּ֗אמֶר 8:כֹּ֤ה 9:תֹאמַר֙ 10:לִבְנֵ֣י 11:יִשְׂרָאֵ֔ל 12:אֶֽהְיֶ֖ה 13:שְׁלָחַ֥נִי 14:אֲלֵיכֶֽם׃
+EN: God said to#0 Moses, “I#0 AM#0 WHO I#1 AM#1. This is what you#0 are to#1 say to#2 the Israelites: ‘I#2 AM#2 has sent me to#3 you#1.’”
+g 0 = said
+g 1 = God
+g 2 = to#0
+g 3 = Moses
+g 4 = I#0 AM
+g 5 = WHO
+g 6 = I#1 AM
+s 7 = BSB introduces the instruction with the quotation instead of repeating “he said.”
+g 8 = This is what
+g 9 = you#0 are to say
+g 10 11 = to#2 the Israelites
+g 12 = I#2 AM
+g 13 = has sent me
+g 14 = to#3 you
+
+@ 3:15
+HE: וַיֹּאמֶר֩ ע֨וֹד אֱלֹהִ֜ים אֶל־מֹשֶׁ֗ה כֹּֽה־תֹאמַר֮ אֶל־בְּנֵ֣י יִשְׂרָאֵל֒ יְהוָ֞ה אֱלֹהֵ֣י אֲבֹתֵיכֶ֗ם אֱלֹהֵ֨י אַבְרָהָ֜ם אֱלֹהֵ֥י יִצְחָ֛ק וֵאלֹהֵ֥י יַעֲקֹ֖ב שְׁלָחַ֣נִי אֲלֵיכֶ֑ם זֶה־שְּׁמִ֣י לְעֹלָ֔ם וְזֶ֥ה זִכְרִ֖י לְדֹ֥ר דֹּֽר׃
+TOK: 0:וַיֹּאמֶר֩ 1:ע֨וֹד 2:אֱלֹהִ֜ים 3:אֶל־ 4:מֹשֶׁ֗ה 5:כֹּֽה־ 6:תֹאמַר֮ 7:אֶל־ 8:בְּנֵ֣י 9:יִשְׂרָאֵל֒ 10:יְהוָ֞ה 11:אֱלֹהֵ֣י 12:אֲבֹתֵיכֶ֗ם 13:אֱלֹהֵ֨י 14:אַבְרָהָ֜ם 15:אֱלֹהֵ֥י 16:יִצְחָ֛ק 17:וֵאלֹהֵ֥י 18:יַעֲקֹ֖ב 19:שְׁלָחַ֣נִי 20:אֲלֵיכֶ֑ם 21:זֶה־ 22:שְּׁמִ֣י 23:לְעֹלָ֔ם 24:וְזֶ֥ה 25:זִכְרִ֖י 26:לְדֹ֥ר 27:דֹּֽר׃
+EN: God#0 also told Moses, “Say to#0 the#0 Israelites, ‘The LORD, the#1 God#1 of#0 your fathers—the#2 God#2 of#1 Abraham, the#3 God#3 of#2 Isaac, and#0 the#4 God#4 of#3 Jacob—has sent me to#1 you.’ This is#0 My name forever, and#1 this is#1 how I am to#2 be remembered in every generation.
+g 0 = told
+g 1 = also
+g 2 = God#0
+s 3 = BSB gives “Moses” as the direct object of “told” without a separate preposition.
+g 4 = Moses
+s 5 = BSB leaves “thus” implicit in the following instruction.
+g 6 = Say
+g 7 = to#0
+g 8 9 = the#0 Israelites
+g 10 = The LORD
+g 11 = the#1 God
+g 12 = of#0 your fathers
+g 13 = the#2 God
+g 14 = of#1 Abraham
+g 15 = the#3 God
+g 16 = of#2 Isaac
+g 17 = and#0 the God
+g 18 = of#3 Jacob
+g 19 = has sent me
+g 20 = to#1 you
+g 21 = This
+g 22 = My name
+g 23 = forever
+g 24 = and#1 this
+g 25 = how I + to#2 be remembered
+g 26 27 = in every generation
+t is#0 = English supplies a copula before “my name.”
+t is#1 = English supplies the copula before “how I am to be remembered.”
+t am = English supplies the auxiliary in its rendering of the noun “my remembrance.”
+
+@ 3:16
+HE: לֵ֣ךְ וְאָֽסַפְתָּ֞ אֶת־זִקְנֵ֣י יִשְׂרָאֵ֗ל וְאָמַרְתָּ֤ אֲלֵהֶם֙ יְהוָ֞ה אֱלֹהֵ֤י אֲבֹֽתֵיכֶם֙ נִרְאָ֣ה אֵלַ֔י אֱלֹהֵ֧י אַבְרָהָ֛ם יִצְחָ֥ק וְיַעֲקֹ֖ב לֵאמֹ֑ר פָּקֹ֤ד פָּקַ֙דְתִּי֙ אֶתְכֶ֔ם וְאֶת־הֶעָשׂ֥וּי לָכֶ֖ם בְּמִצְרָֽיִם׃
+TOK: 0:לֵ֣ךְ 1:וְאָֽסַפְתָּ֞ 2:אֶת־ 3:זִקְנֵ֣י 4:יִשְׂרָאֵ֗ל 5:וְאָמַרְתָּ֤ 6:אֲלֵהֶם֙ 7:יְהוָ֞ה 8:אֱלֹהֵ֤י 9:אֲבֹֽתֵיכֶם֙ 10:נִרְאָ֣ה 11:אֵלַ֔י 12:אֱלֹהֵ֧י 13:אַבְרָהָ֛ם 14:יִצְחָ֥ק 15:וְיַעֲקֹ֖ב 16:לֵאמֹ֑ר 17:פָּקֹ֤ד 18:פָּקַ֙דְתִּי֙ 19:אֶתְכֶ֔ם 20:וְאֶת־ 21:הֶעָשׂ֥וּי 22:לָכֶ֖ם 23:בְּמִצְרָֽיִם׃
+EN: Go, assemble the#0 elders of#0 Israel and#0 say to#0 them, ‘The LORD, the#1 God#0 of#1 your fathers—the#2 God#1 of#2 Abraham, Isaac, and#1 Jacob—has#0 appeared to#1 me and#2 said: I have#0 surely attended to#2 you#0 and#3 have#1 seen what has#1 been done to#3 you#1 in Egypt.
+g 0 = Go
+g 1 = assemble
+s 2 = The object marker has no English counterpart.
+g 3 = the#0 elders
+g 4 = of#0 Israel
+g 5 = and#0 say
+g 6 = to#0 them
+g 7 = The LORD
+g 8 = the#1 God
+g 9 = of#1 your fathers
+g 10 = has#0 appeared
+g 11 = to#1 me
+g 12 = the#2 God
+g 13 = of#2 Abraham
+g 14 = Isaac
+g 15 = and#1 Jacob
+g 16 = said
+g 17 18 = I have surely attended to
+g 19 = you#0
+g 20 = and#3
+g 21 = what has been done
+g 22 = to#3 you
+g 23 = in Egypt
+t have#1 seen = BSB supplies this verb for the second object of “attended.”
+t and#2 = English coordinates “said” with “has appeared”; the Hebrew has the bare infinitive לֵאמֹר.
+
+@ 3:17
+HE: וָאֹמַ֗ר אַעֲלֶ֣ה אֶתְכֶם֮ מֵעֳנִ֣י מִצְרַיִם֒ אֶל־אֶ֤רֶץ הַֽכְּנַעֲנִי֙ וְהַ֣חִתִּ֔י וְהָֽאֱמֹרִי֙ וְהַפְּרִזִּ֔י וְהַחִוִּ֖י וְהַיְבוּסִ֑י אֶל־אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃
+TOK: 0:וָאֹמַ֗ר 1:אַעֲלֶ֣ה 2:אֶתְכֶם֮ 3:מֵעֳנִ֣י 4:מִצְרַיִם֒ 5:אֶל־ 6:אֶ֤רֶץ 7:הַֽכְּנַעֲנִי֙ 8:וְהַ֣חִתִּ֔י 9:וְהָֽאֱמֹרִי֙ 10:וְהַפְּרִזִּ֔י 11:וְהַחִוִּ֖י 12:וְהַיְבוּסִ֑י 13:אֶל־ 14:אֶ֛רֶץ 15:זָבַ֥ת 16:חָלָ֖ב 17:וּדְבָֽשׁ׃
+EN: And I have promised to bring you up out of#0 your affliction in Egypt, into the#0 land#0 of#1 the#1 Canaanites, Hittites, Amorites, Perizzites, Hivites, and#0 Jebusites—a land#1 flowing with milk and#1 honey.’
+g 0 = And I have promised
+g 1 = to bring + up
+g 2 = you
+g 3 = out of + affliction
+g 4 = in Egypt
+g 5 = into
+g 6 = the#0 land
+g 7 = of#1 the Canaanites
+g 8 = Hittites
+g 9 = Amorites
+g 10 = Perizzites
+g 11 = Hivites
+g 12 = and#0 Jebusites
+s 13 = BSB leaves the repeated destination preposition unexpressed in the apposition.
+g 14 = a land
+g 15 = flowing
+g 16 = with milk
+g 17 = and#1 honey
+t your = BSB supplies a possessive for “affliction,” which has no possessive suffix.
+
+@ 3:18
+HE: וְשָׁמְע֖וּ לְקֹלֶ֑ךָ וּבָאתָ֡ אַתָּה֩ וְזִקְנֵ֨י יִשְׂרָאֵ֜ל אֶל־מֶ֣לֶךְ מִצְרַ֗יִם וַאֲמַרְתֶּ֤ם אֵלָיו֙ יְהוָ֞ה אֱלֹהֵ֤י הָֽעִבְרִיִּים֙ נִקְרָ֣ה עָלֵ֔ינוּ וְעַתָּ֗ה נֵֽלֲכָה־נָּ֞א דֶּ֣רֶךְ שְׁלֹ֤שֶׁת יָמִים֙ בַּמִּדְבָּ֔ר וְנִזְבְּחָ֖ה לַֽיהוָ֥ה אֱלֹהֵֽינוּ׃
+TOK: 0:וְשָׁמְע֖וּ 1:לְקֹלֶ֑ךָ 2:וּבָאתָ֡ 3:אַתָּה֩ 4:וְזִקְנֵ֨י 5:יִשְׂרָאֵ֜ל 6:אֶל־ 7:מֶ֣לֶךְ 8:מִצְרַ֗יִם 9:וַאֲמַרְתֶּ֤ם 10:אֵלָיו֙ 11:יְהוָ֞ה 12:אֱלֹהֵ֤י 13:הָֽעִבְרִיִּים֙ 14:נִקְרָ֣ה 15:עָלֵ֔ינוּ 16:וְעַתָּ֗ה 17:נֵֽלֲכָה־ 18:נָּ֞א 19:דֶּ֣רֶךְ 20:שְׁלֹ֤שֶׁת 21:יָמִים֙ 22:בַּמִּדְבָּ֔ר 23:וְנִזְבְּחָ֖ה 24:לַֽיהוָ֥ה 25:אֱלֹהֵֽינוּ׃
+EN: The#0 elders of#0 Israel will listen to#0 what you#0 say, and#0 you#1 must go with#0 them to#1 the#0 king of#1 Egypt and#1 tell him, ‘The#1 LORD#0, the#1 God#0 of#2 the#2 Hebrews, has met with#1 us#0. Now please let us#1 take a three-day journey into the#3 wilderness, so that we may sacrifice to#2 the#4 LORD#1 our God#1.’
+g 0 = will listen
+g 1 = to#0 what you say
+g 2 = and#0 + must go
+g 3 = you#1
+g 4 5 = with#0 them // BSB renders “and the elders of Israel” as an accompanying pronoun phrase.
+g 6 = to#1
+g 7 = the#0 king
+g 8 = of#1 Egypt
+g 9 = and#1 tell
+g 10 = him
+g 11 = The#1 LORD
+g 12 = the#1 God
+g 13 = of#2 the Hebrews
+g 14 = has met
+g 15 = with#1 us
+g 16 = Now
+g 17 = let us take
+g 18 = please
+g 19 = a + journey
+g 20 21 = three-day // Both the number and the unit are expressed in the English compound.
+g 22 = into the wilderness
+g 23 = so that we may sacrifice
+g 24 = to#2 the LORD
+g 25 = our God
+t The#0 elders of Israel = BSB supplies the subject from context before the Hebrew verb’s plural ending.
+
+@ 3:19
+HE: וַאֲנִ֣י יָדַ֔עְתִּי כִּ֠י לֹֽא־יִתֵּ֥ן אֶתְכֶ֛ם מֶ֥לֶךְ מִצְרַ֖יִם לַהֲלֹ֑ךְ וְלֹ֖א בְּיָ֥ד חֲזָקָֽה׃
+TOK: 0:וַאֲנִ֣י 1:יָדַ֔עְתִּי 2:כִּ֠י 3:לֹֽא־ 4:יִתֵּ֥ן 5:אֶתְכֶ֛ם 6:מֶ֥לֶךְ 7:מִצְרַ֖יִם 8:לַהֲלֹ֑ךְ 9:וְלֹ֖א 10:בְּיָ֥ד 11:חֲזָקָֽה׃
+EN: But I know that the king of Egypt will not allow you to go unless a mighty hand compels him.
+g 0 = But I
+g 1 = know
+g 2 = that
+g 3 = not
+g 4 = will + allow
+g 5 = you
+g 6 = the king
+g 7 = of Egypt
+g 8 = to go
+g 9 = unless
+g 10 = hand
+g 11 = a mighty
+t compels him = BSB supplies a verb and object in its rendering of “except by a mighty hand.”
+
+@ 3:20
+HE: וְשָׁלַחְתִּ֤י אֶת־יָדִי֙ וְהִכֵּיתִ֣י אֶת־מִצְרַ֔יִם בְּכֹל֙ נִפְלְאֹתַ֔י אֲשֶׁ֥ר אֶֽעֱשֶׂ֖ה בְּקִרְבּ֑וֹ וְאַחֲרֵי־כֵ֖ן יְשַׁלַּ֥ח אֶתְכֶֽם׃
+TOK: 0:וְשָׁלַחְתִּ֤י 1:אֶת־ 2:יָדִי֙ 3:וְהִכֵּיתִ֣י 4:אֶת־ 5:מִצְרַ֔יִם 6:בְּכֹל֙ 7:נִפְלְאֹתַ֔י 8:אֲשֶׁ֥ר 9:אֶֽעֱשֶׂ֖ה 10:בְּקִרְבּ֑וֹ 11:וְאַחֲרֵי־ 12:כֵ֖ן 13:יְשַׁלַּ֥ח 14:אֶתְכֶֽם׃
+EN: So I#0 will#0 stretch out My hand and strike the#0 Egyptians with all the#1 wonders I#1 will#1 perform among them. And after that, he will#2 release you.
+g 0 = So I will stretch out
+s 1 4 = The object markers have no English counterpart.
+g 2 = My hand
+g 3 = and strike
+g 5 = the#0 Egyptians
+g 6 = with all
+g 7 = the#1 wonders
+s 8 = English leaves the relative word implicit in “the wonders I will perform.”
+g 9 = I#1 will perform
+g 10 = among them
+g 11 = And after
+g 12 = that
+g 13 = he will release
+g 14 = you
+
+@ 3:21
+HE: וְנָתַתִּ֛י אֶת־חֵ֥ן הָֽעָם־הַזֶּ֖ה בְּעֵינֵ֣י מִצְרָ֑יִם וְהָיָה֙ כִּ֣י תֵֽלֵכ֔וּן לֹ֥א תֵלְכ֖וּ רֵיקָֽם׃
+TOK: 0:וְנָתַתִּ֛י 1:אֶת־ 2:חֵ֥ן 3:הָֽעָם־ 4:הַזֶּ֖ה 5:בְּעֵינֵ֣י 6:מִצְרָ֑יִם 7:וְהָיָה֙ 8:כִּ֣י 9:תֵֽלֵכ֔וּן 10:לֹ֥א 11:תֵלְכ֖וּ 12:רֵיקָֽם׃
+EN: And I will#0 grant this people such favor in the#0 sight of the#1 Egyptians that when you#0 leave, you#1 will#1 not go away empty-handed.
+g 0 = And I will grant
+s 1 = The object marker has no English counterpart.
+g 2 = such favor
+g 3 = people
+g 4 = this
+g 5 = in the sight
+g 6 = of the Egyptians
+g 7 = that // BSB expresses the extension of the first clause with “that.”
+g 8 = when
+g 9 = you#0 leave
+g 10 = not
+g 11 = you#1 will + go away
+g 12 = empty-handed
+
+@ 3:22
+HE: וְשָׁאֲלָ֨ה אִשָּׁ֤ה מִשְּׁכֶנְתָּהּ֙ וּמִגָּרַ֣ת בֵּיתָ֔הּ כְּלֵי־כֶ֛סֶף וּכְלֵ֥י זָהָ֖ב וּשְׂמָלֹ֑ת וְשַׂמְתֶּ֗ם עַל־בְּנֵיכֶם֙ וְעַל־בְּנֹ֣תֵיכֶ֔ם וְנִצַּלְתֶּ֖ם אֶת־מִצְרָֽיִם׃
+TOK: 0:וְשָׁאֲלָ֨ה 1:אִשָּׁ֤ה 2:מִשְּׁכֶנְתָּהּ֙ 3:וּמִגָּרַ֣ת 4:בֵּיתָ֔הּ 5:כְּלֵי־ 6:כֶ֛סֶף 7:וּכְלֵ֥י 8:זָהָ֖ב 9:וּשְׂמָלֹ֑ת 10:וְשַׂמְתֶּ֗ם 11:עַל־ 12:בְּנֵיכֶם֙ 13:וְעַל־ 14:בְּנֹ֣תֵיכֶ֔ם 15:וְנִצַּלְתֶּ֖ם 16:אֶת־ 17:מִצְרָֽיִם׃
+EN: Every woman#0 shall ask her#0 neighbor and#0 any woman#1 staying in her#1 house for silver and#1 gold jewelry and#2 clothing, and#3 you#0 will#0 put them on your sons and#4 daughters. So you#1 will#1 plunder the Egyptians.”
+g 0 = shall ask + for
+g 1 = Every woman
+g 2 = her#0 neighbor
+g 3 = and#0 any woman staying
+g 4 = in her house
+g 5 = jewelry
+g 6 = silver
+g 7 = and#1
+g 8 = gold
+g 9 = and#2 clothing
+g 10 = and#3 you will put them
+g 11 = on
+g 12 = your sons
+g 13 = and#4
+g 14 = daughters
+g 15 = So you will plunder
+s 16 = The object marker has no English counterpart.
+g 17 = the Egyptians

@@ -1,0 +1,526 @@
+# Old Testament BSB review: Job 38
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 38:1
+HE: וַיַּֽעַן־יְהוָ֣ה אֶת־אִ֭יּוֹב מנ הסערה וַיֹּאמַֽר׃
+TOK: 0:וַיַּֽעַן־ 1:יְהוָ֣ה 2:אֶת־ 3:אִ֭יּוֹב 4:מנ 5:הסערה 6:וַיֹּאמַֽר׃
+EN: Then the#0 LORD answered Job out of the#1 whirlwind and said:
+g 0 = Then + answered
+g 1 = the#0 LORD
+g 3 = Job
+g 4 = out of
+g 5 = the#1 whirlwind
+g 6 = and said
+s 2 = The direct-object marker has no separate English word.
+
+@ 38:2
+HE: מִ֤י זֶ֨ה׀ מַחְשִׁ֖יךְ עֵצָ֥ה בְמִלִּ֗ין בְּֽלִי־דָֽעַת׃
+TOK: 0:מִ֤י 1:זֶ֨ה׀ 2:מַחְשִׁ֖יךְ 3:עֵצָ֥ה 4:בְמִלִּ֗ין 5:בְּֽלִי־ 6:דָֽעַת׃
+EN: “Who is this who obscures My counsel by words without knowledge?
+g 0 = Who
+g 4 = by words
+g 5 = without
+g 6 = knowledge
+g 1 = this
+g 2 = obscures
+g 3 = counsel
+t is = English supplies the interrogative copula.
+t who = English supplies the relative marker.
+t My = English names the speaker's possessive relationship to the counsel.
+
+@ 38:3
+HE: אֱזָר־נָ֣א כְגֶ֣בֶר חֲלָצֶ֑יךָ וְ֝אֶשְׁאָלְךָ֗ וְהוֹדִיעֵֽנִי׃
+TOK: 0:אֱזָר־ 1:נָ֣א 2:כְגֶ֣בֶר 3:חֲלָצֶ֑יךָ 4:וְ֝אֶשְׁאָלְךָ֗ 5:וְהוֹדִיעֵֽנִי׃
+EN: Now brace yourself like a man; I will question you#0, and you#1 shall inform Me.
+g 1 = Now
+g 2 = like a man
+g 4 = I will question you
+g 5 = and you shall inform Me
+g 0 3 = brace yourself
+
+@ 38:4
+HE: אֵיפֹ֣ה הָ֭יִיתָ בְּיָסְדִי־אָ֑רֶץ הַ֝גֵּ֗ד אִם־יָדַ֥עְתָּ בִינָֽה׃
+TOK: 0:אֵיפֹ֣ה 1:הָ֭יִיתָ 2:בְּיָסְדִי־ 3:אָ֑רֶץ 4:הַ֝גֵּ֗ד 5:אִם־ 6:יָדַ֥עְתָּ 7:בִינָֽה׃
+EN: Where were you#0 when I laid the#0 foundations of the#1 earth? Tell Me, if you#1 have understanding.
+g 0 = Where
+g 1 = were you
+g 2 = when I laid the foundations
+g 3 = of the earth
+g 4 = Tell
+g 5 = if
+g 6 = you#1 have
+g 7 = understanding
+t Me = English supplies the addressee of telling.
+
+@ 38:5
+HE: מִי־שָׂ֣ם מְ֭מַדֶּיהָ כִּ֣י תֵדָ֑ע א֤וֹ מִֽי־נָטָ֖ה עָלֶ֣יהָ קָּֽו׃
+TOK: 0:מִי־ 1:שָׂ֣ם 2:מְ֭מַדֶּיהָ 3:כִּ֣י 4:תֵדָ֑ע 5:א֤וֹ 6:מִֽי־ 7:נָטָ֖ה 8:עָלֶ֣יהָ 9:קָּֽו׃
+EN: Who fixed its measurements? Surely you know! Or who stretched a measuring line across it?
+g 0 = Who
+g 1 = fixed
+g 2 = its measurements
+g 3 = Surely
+g 4 = you know
+g 5 = Or
+g 6 = who
+g 7 = stretched
+g 8 = across it
+g 9 = a measuring line
+
+@ 38:6
+HE: עַל־מָ֭ה אֲדָנֶ֣יהָ הָטְבָּ֑עוּ א֥וֹ מִֽי־יָ֝רָ֗ה אֶ֣בֶן פִּנָּתָֽהּ׃
+TOK: 0:עַל־ 1:מָ֭ה 2:אֲדָנֶ֣יהָ 3:הָטְבָּ֑עוּ 4:א֥וֹ 5:מִֽי־ 6:יָ֝רָ֗ה 7:אֶ֣בֶן 8:פִּנָּתָֽהּ׃
+EN: On what were its#0 foundations set, or who laid its#1 cornerstone,
+g 4 = or
+g 5 = who
+g 6 = laid
+g 7 8 = its#1 cornerstone
+g 0 = On
+g 1 = what
+g 2 = its#0 foundations
+g 3 = were + set
+
+@ 38:7
+HE: בְּרָן־יַ֭חַד כּ֣וֹכְבֵי בֹ֑קֶר וַ֝יָּרִ֗יעוּ כָּל־בְּנֵ֥י אֱלֹהִֽים׃
+TOK: 0:בְּרָן־ 1:יַ֭חַד 2:כּ֣וֹכְבֵי 3:בֹ֑קֶר 4:וַ֝יָּרִ֗יעוּ 5:כָּל־ 6:בְּנֵ֥י 7:אֱלֹהִֽים׃
+EN: while the#0 morning stars sang together and all the#1 sons of God shouted for joy?
+g 1 = together
+g 2 = stars
+g 4 = and + shouted for joy
+g 5 = all
+g 6 = the#1 sons
+g 7 = of God
+g 0 = while + sang
+g 3 = the#0 morning
+
+@ 38:8
+HE: וַיָּ֣סֶךְ בִּדְלָתַ֣יִם יָ֑ם בְּ֝גִיח֗וֹ מֵרֶ֥חֶם יֵצֵֽא׃
+TOK: 0:וַיָּ֣סֶךְ 1:בִּדְלָתַ֣יִם 2:יָ֑ם 3:בְּ֝גִיח֗וֹ 4:מֵרֶ֥חֶם 5:יֵצֵֽא׃
+EN: Who enclosed the#0 sea behind doors when it burst forth from the#1 womb,
+g 0 = Who enclosed
+g 1 = behind doors
+g 2 = the#0 sea
+g 4 = from the womb
+g 3 = when it burst
+g 5 = forth
+
+@ 38:9
+HE: בְּשׂוּמִ֣י עָנָ֣ן לְבֻשׁ֑וֹ וַ֝עֲרָפֶ֗ל חֲתֻלָּתֽוֹ׃
+TOK: 0:בְּשׂוּמִ֣י 1:עָנָ֣ן 2:לְבֻשׁ֑וֹ 3:וַ֝עֲרָפֶ֗ל 4:חֲתֻלָּתֽוֹ׃
+EN: when I made the clouds its#0 garment and thick darkness its#1 blanket,
+g 0 = when I made
+g 1 = the clouds
+g 2 = its#0 garment
+g 3 = and thick darkness
+g 4 = its#1 blanket
+
+@ 38:10
+HE: וָאֶשְׁבֹּ֣ר עָלָ֣יו חֻקִּ֑י וָֽ֝אָשִׂ֗ים בְּרִ֣יחַ וּדְלָתָֽיִם׃
+TOK: 0:וָאֶשְׁבֹּ֣ר 1:עָלָ֣יו 2:חֻקִּ֑י 3:וָֽ֝אָשִׂ֗ים 4:בְּרִ֣יחַ 5:וּדְלָתָֽיִם׃
+EN: when I fixed its#0 boundaries and#0 set in place its#1 bars and#1 doors,
+g 0 = when I fixed
+g 3 = and#0 set in place
+g 4 = its#1 bars
+g 5 = and#1 doors
+g 1 = its#0
+g 2 = boundaries
+
+@ 38:11
+HE: וָאֹמַ֗ר עַד־פֹּ֣ה תָ֭בוֹא וְלֹ֣א תֹסִ֑יף וּפֹ֥א־יָ֝שִׁ֗ית בִּגְא֥וֹן גַּלֶּֽיךָ׃
+TOK: 0:וָאֹמַ֗ר 1:עַד־ 2:פֹּ֣ה 3:תָ֭בוֹא 4:וְלֹ֣א 5:תֹסִ֑יף 6:וּפֹ֥א־ 7:יָ֝שִׁ֗ית 8:בִּגְא֥וֹן 9:גַּלֶּֽיךָ׃
+EN: and I declared: ‘You may come this far, but no farther; here your proud waves must stop’?
+g 0 = and I declared
+g 3 = You may come
+g 4 = but no
+g 5 = farther
+g 6 = here
+g 7 = must stop
+g 8 = proud
+g 9 = your + waves
+g 1 = far
+g 2 = this
+
+@ 38:12
+HE: הְֽ֭מִיָּמֶיךָ צִוִּ֣יתָ בֹּ֑קֶר ידעתה שחר מְקֹמֽוֹ׃
+TOK: 0:הְֽ֭מִיָּמֶיךָ 1:צִוִּ֣יתָ 2:בֹּ֑קֶר 3:ידעתה 4:שחר 5:מְקֹמֽוֹ׃
+EN: In your days, have you commanded the#0 morning or assigned the#1 dawn its place,
+g 0 = In your days
+g 1 = have you commanded
+g 2 = the#0 morning
+g 4 = the#1 dawn
+g 5 = its place
+g 3 = assigned
+t or = English supplies the connector between the questions.
+
+@ 38:13
+HE: לֶ֭אֱחֹז בְּכַנְפ֣וֹת הָאָ֑רֶץ וְיִנָּעֲר֖וּ רְשָׁעִ֣ים מִמֶּֽנָּה׃
+TOK: 0:לֶ֭אֱחֹז 1:בְּכַנְפ֣וֹת 2:הָאָ֑רֶץ 3:וְיִנָּעֲר֖וּ 4:רְשָׁעִ֣ים 5:מִמֶּֽנָּה׃
+EN: that it#0 might spread to the#0 ends of#0 the#1 earth and shake the#2 wicked out of#1 it#1?
+g 0 = that it might spread
+g 1 = to the ends
+g 2 = of#0 the earth
+g 3 = and shake
+g 4 = the#2 wicked
+g 5 = out of it
+
+@ 38:14
+HE: תִּ֭תְהַפֵּךְ כְּחֹ֣מֶר חוֹתָ֑ם וְ֝יִֽתְיַצְּב֗וּ כְּמ֣וֹ לְבֽוּשׁ׃
+TOK: 0:תִּ֭תְהַפֵּךְ 1:כְּחֹ֣מֶר 2:חוֹתָ֑ם 3:וְ֝יִֽתְיַצְּב֗וּ 4:כְּמ֣וֹ 5:לְבֽוּשׁ׃
+EN: The earth takes shape like#0 clay under a#0 seal; its hills stand out like#1 the folds of a#1 garment.
+g 1 = like#0 clay
+g 2 = a#0 seal
+g 4 = like#1
+g 0 = takes shape
+g 3 = stand out
+g 5 = a#1 garment
+t The earth = English names the earth as the contextual subject.
+t its hills = English names the features that stand out.
+t under = English supplies the relationship of the clay to the seal.
+t the folds of = English supplies the parts of the garment compared to the hills.
+
+@ 38:15
+HE: וְיִמָּנַ֣ע מֵרְשָׁעִ֣ים אוֹרָ֑ם וּזְר֥וֹעַ רָ֝מָ֗ה תִּשָּׁבֵֽר׃
+TOK: 0:וְיִמָּנַ֣ע 1:מֵרְשָׁעִ֣ים 2:אוֹרָ֑ם 3:וּזְר֥וֹעַ 4:רָ֝מָ֗ה 5:תִּשָּׁבֵֽר׃
+EN: Light is#0 withheld from the wicked, and their upraised arm is#1 broken.
+g 0 = is#0 withheld
+g 1 = from the wicked
+g 2 = Light
+g 5 = is#1 broken
+g 3 = and + arm
+g 4 = upraised
+t their = English supplies the possessive of the arm from the previous reference to the wicked.
+
+@ 38:16
+HE: הֲ֭בָאתָ עַד־נִבְכֵי־יָ֑ם וּבְחֵ֥קֶר תְּ֝ה֗וֹם הִתְהַלָּֽכְתָּ׃
+TOK: 0:הֲ֭בָאתָ 1:עַד־ 2:נִבְכֵי־ 3:יָ֑ם 4:וּבְחֵ֥קֶר 5:תְּ֝ה֗וֹם 6:הִתְהַלָּֽכְתָּ׃
+EN: Have you journeyed to the#0 vents of#0 the#1 sea or walked in the#2 trenches of#1 the#3 deep?
+g 0 = Have you journeyed
+g 1 = to
+g 2 = the#0 vents
+g 3 = of#0 the sea
+g 5 = of#1 the deep
+g 4 = or + in the trenches
+g 6 = walked
+
+@ 38:17
+HE: הֲנִגְל֣וּ לְ֭ךָ שַׁעֲרֵי־מָ֑וֶת וְשַׁעֲרֵ֖י צַלְמָּ֣וֶת תִּרְאֶֽה׃
+TOK: 0:הֲנִגְל֣וּ 1:לְ֭ךָ 2:שַׁעֲרֵי־ 3:מָ֑וֶת 4:וְשַׁעֲרֵ֖י 5:צַלְמָּ֣וֶת 6:תִּרְאֶֽה׃
+EN: Have#0 the#0 gates#0 of#0 death#0 been revealed to you#0? Have#1 you#1 seen the#1 gates#1 of#1 the#2 shadow of#2 death#1?
+g 1 = to you
+g 3 = of#0 death
+g 4 = the#1 gates
+g 5 = of#1 the shadow of death
+g 6 = Have#1 you seen
+g 0 = Have#0 + been revealed
+g 2 = the#0 gates
+
+@ 38:18
+HE: הִ֭תְבֹּנַנְתָּ עַד־רַחֲבֵי־אָ֑רֶץ הַ֝גֵּ֗ד אִם־יָדַ֥עְתָּ כֻלָּֽהּ׃
+TOK: 0:הִ֭תְבֹּנַנְתָּ 1:עַד־ 2:רַחֲבֵי־ 3:אָ֑רֶץ 4:הַ֝גֵּ֗ד 5:אִם־ 6:יָדַ֥עְתָּ 7:כֻלָּֽהּ׃
+EN: Have you#0 surveyed the#0 extent of the#1 earth? Tell Me, if you#1 know all this.
+g 0 = Have you surveyed
+g 2 = the#0 extent
+g 3 = of the earth
+g 4 = Tell
+g 5 = if
+g 6 = you#1 know
+g 7 = all this
+s 1 = English uses the surveying verb with a direct extent rather than a separate limit preposition.
+t Me = English supplies the addressee of telling.
+
+@ 38:19
+HE: אֵי־זֶ֣ה הַ֭דֶּרֶךְ יִשְׁכָּן־א֑וֹר וְ֝חֹ֗שֶׁךְ אֵי־זֶ֥ה מְקֹמֽוֹ׃
+TOK: 0:אֵי־ 1:זֶ֣ה 2:הַ֭דֶּרֶךְ 3:יִשְׁכָּן־ 4:א֑וֹר 5:וְ֝חֹ֗שֶׁךְ 6:אֵי־ 7:זֶ֥ה 8:מְקֹמֽוֹ׃
+EN: Where is the#0 way to the#1 home of light? Do you know where darkness resides,
+g 3 = to the home
+g 4 = of light
+g 5 = darkness
+g 8 = resides
+g 0 1 = Where
+g 2 = the#0 way
+g 6 7 = where
+t is = English supplies the copula in the first question.
+t Do you know = English supplies the second question frame.
+
+@ 38:20
+HE: כִּ֣י תִ֭קָּחֶנּוּ אֶל־גְּבוּל֑וֹ וְכִֽי־תָ֝בִין נְתִיב֥וֹת בֵּיתֽוֹ׃
+TOK: 0:כִּ֣י 1:תִ֭קָּחֶנּוּ 2:אֶל־ 3:גְּבוּל֑וֹ 4:וְכִֽי־ 5:תָ֝בִין 6:נְתִיב֥וֹת 7:בֵּיתֽוֹ׃
+EN: so you#0 can lead it back to#0 its#0 border? Do you#1 know the paths to#1 its#1 home?
+g 0 = so
+g 1 = you#0 can lead it back
+g 2 = to#0
+g 3 = its#0 border
+g 6 = the paths
+g 7 = to#1 its home
+g 4 = Do
+g 5 = you#1 know
+
+@ 38:21
+HE: יָ֭דַעְתָּ כִּי־אָ֣ז תִּוָּלֵ֑ד וּמִסְפַּ֖ר יָמֶ֣יךָ רַבִּֽים׃
+TOK: 0:יָ֭דַעְתָּ 1:כִּי־ 2:אָ֣ז 3:תִּוָּלֵ֑ד 4:וּמִסְפַּ֖ר 5:יָמֶ֣יךָ 6:רַבִּֽים׃
+EN: Surely you#0 know, for you#1 were already born! And the number of your days is great!
+g 0 = Surely you know
+g 1 = for
+g 4 = And the number
+g 5 = of your days
+g 6 = great
+g 2 = already
+g 3 = you#1 were + born
+t is = English supplies the copula before the measure of days.
+
+@ 38:22
+HE: הֲ֭בָאתָ אֶל־אֹצְר֣וֹת שָׁ֑לֶג וְאֹצְר֖וֹת בָּרָ֣ד תִּרְאֶֽה׃
+TOK: 0:הֲ֭בָאתָ 1:אֶל־ 2:אֹצְר֣וֹת 3:שָׁ֑לֶג 4:וְאֹצְר֖וֹת 5:בָּרָ֣ד 6:תִּרְאֶֽה׃
+EN: Have you entered the#0 storehouses#0 of#0 snow or observed the#1 storehouses#1 of#1 hail,
+g 0 = Have you entered
+g 2 = the#0 storehouses
+g 3 = of#0 snow
+g 4 = the#1 storehouses
+g 5 = of#1 hail
+g 6 = or observed
+s 1 = English uses entered transitively without a separate preposition.
+
+@ 38:23
+HE: אֲשֶׁר־חָשַׂ֥כְתִּי לְעֶת־צָ֑ר לְי֥וֹם קְ֝רָ֗ב וּמִלְחָמָֽה׃
+TOK: 0:אֲשֶׁר־ 1:חָשַׂ֥כְתִּי 2:לְעֶת־ 3:צָ֑ר 4:לְי֥וֹם 5:קְ֝רָ֗ב 6:וּמִלְחָמָֽה׃
+EN: which I hold in reserve for#0 times of#0 trouble, for#1 the day of#1 war and battle?
+g 0 = which
+g 1 = I hold in reserve
+g 2 = for#0 times
+g 3 = of#0 trouble
+g 4 = for#1 the day
+g 5 = of#1 war
+g 6 = and battle
+
+@ 38:24
+HE: אֵי־זֶ֣ה הַ֭דֶּרֶךְ יֵחָ֣לֶק א֑וֹר יָפֵ֖ץ קָדִ֣ים עֲלֵי־אָֽרֶץ׃
+TOK: 0:אֵי־ 1:זֶ֣ה 2:הַ֭דֶּרֶךְ 3:יֵחָ֣לֶק 4:א֑וֹר 5:יָפֵ֖ץ 6:קָדִ֣ים 7:עֲלֵי־ 8:אָֽרֶץ׃
+EN: In which direction is the#0 lightning dispersed, or the#1 east wind scattered over the#2 earth?
+g 2 = direction
+g 5 = scattered
+g 6 = or the east wind
+g 7 = over
+g 8 = the#2 earth
+g 0 1 = In which
+g 3 = is + dispersed
+g 4 = the#0 lightning
+
+@ 38:25
+HE: מִֽי־פִלַּ֣ג לַשֶּׁ֣טֶף תְּעָלָ֑ה וְ֝דֶ֗רֶךְ לַחֲזִ֥יז קֹלֽוֹת׃
+TOK: 0:מִֽי־ 1:פִלַּ֣ג 2:לַשֶּׁ֣טֶף 3:תְּעָלָ֑ה 4:וְ֝דֶ֗רֶךְ 5:לַחֲזִ֥יז 6:קֹלֽוֹת׃
+EN: Who cuts a#0 channel for#0 the#0 flood or clears a#1 path for#1 the#1 thunderbolt,
+g 0 = Who
+g 1 = cuts
+g 2 = for#0 the flood
+g 3 = a#0 channel
+g 5 = for#1
+g 6 = the#1 thunderbolt
+g 4 = or + a#1 path
+t clears = English supplies the action repeated from the previous question.
+
+@ 38:26
+HE: לְ֭הַמְטִיר עַל־אֶ֣רֶץ לֹא־אִ֑ישׁ מִ֝דְבָּ֗ר לֹא־אָדָ֥ם בּֽוֹ׃
+TOK: 0:לְ֭הַמְטִיר 1:עַל־ 2:אֶ֣רֶץ 3:לֹא־ 4:אִ֑ישׁ 5:מִ֝דְבָּ֗ר 6:לֹא־ 7:אָדָ֥ם 8:בּֽוֹ׃
+EN: to bring rain on#0 a#0 barren land, on#1 a#1 desert where no man lives,
+g 0 = to bring rain
+g 1 = on#0
+g 2 = land
+g 5 = on#1 a desert
+g 7 = man
+g 3 4 = a#0 barren
+g 6 = no
+g 8 = where
+t lives = English supplies the verb defining the place without people.
+
+@ 38:27
+HE: לְהַשְׂבִּ֣יעַ שֹׁ֖אָה וּמְשֹׁאָ֑ה וּ֝לְהַצְמִ֗יחַ מֹ֣צָא דֶֽשֶׁא׃
+TOK: 0:לְהַשְׂבִּ֣יעַ 1:שֹׁ֖אָה 2:וּמְשֹׁאָ֑ה 3:וּ֝לְהַצְמִ֗יחַ 4:מֹ֣צָא 5:דֶֽשֶׁא׃
+EN: to satisfy the parched wasteland and make it sprout with tender grass?
+g 0 = to satisfy
+g 1 = the parched
+g 2 = wasteland
+g 3 = and make it sprout
+g 4 5 = with tender grass
+
+@ 38:28
+HE: הֲיֵשׁ־לַמָּטָ֥ר אָ֑ב א֥וֹ מִי־ה֝וֹלִ֗יד אֶגְלֵי־טָֽל׃
+TOK: 0:הֲיֵשׁ־ 1:לַמָּטָ֥ר 2:אָ֑ב 3:א֥וֹ 4:מִי־ 5:ה֝וֹלִ֗יד 6:אֶגְלֵי־ 7:טָֽל׃
+EN: Does the#0 rain have a father? Who has begotten the#1 drops of dew?
+g 2 = a father
+g 4 = Who
+g 5 = has begotten
+g 6 = the#1 drops
+g 7 = of dew
+g 0 = Does + have
+g 1 = the#0 rain
+s 3 = English presents the second question as a separate sentence without a conjunction.
+
+@ 38:29
+HE: מִבֶּ֣טֶן מִ֭י יָצָ֣א הַקָּ֑רַח וּכְפֹ֥ר שָׁ֝מַיִם מִ֣י יְלָדֽוֹ׃
+TOK: 0:מִבֶּ֣טֶן 1:מִ֭י 2:יָצָ֣א 3:הַקָּ֑רַח 4:וּכְפֹ֥ר 5:שָׁ֝מַיִם 6:מִ֣י 7:יְלָדֽוֹ׃
+EN: From whose womb does the#0 ice emerge? Who gives birth to the#1 frost from heaven,
+g 0 = From + womb
+g 1 = whose
+g 4 = the#1 frost
+g 5 = from heaven
+g 6 = Who
+g 7 = gives birth to
+g 2 = does + emerge
+g 3 = the#0 ice
+
+@ 38:30
+HE: כָּ֭אֶבֶן מַ֣יִם יִתְחַבָּ֑אוּ וּפְנֵ֥י תְ֝ה֗וֹם יִתְלַכָּֽדוּ׃
+TOK: 0:כָּ֭אֶבֶן 1:מַ֣יִם 2:יִתְחַבָּ֑אוּ 3:וּפְנֵ֥י 4:תְ֝ה֗וֹם 5:יִתְלַכָּֽדוּ׃
+EN: when the#0 waters become hard as stone and the#1 surface of the#2 deep is frozen?
+g 0 = as stone
+g 2 = become hard
+g 3 = and the surface
+g 4 = of the deep
+g 5 = is frozen
+g 1 = the#0 waters
+t when = English supplies a temporal connector.
+
+@ 38:31
+HE: הַֽ֭תְקַשֵּׁר מַעֲדַנּ֣וֹת כִּימָ֑ה אֽוֹ־מֹשְׁכ֖וֹת כְּסִ֣יל תְּפַתֵּֽחַ׃
+TOK: 0:הַֽ֭תְקַשֵּׁר 1:מַעֲדַנּ֣וֹת 2:כִּימָ֑ה 3:אֽוֹ־ 4:מֹשְׁכ֖וֹת 5:כְּסִ֣יל 6:תְּפַתֵּֽחַ׃
+EN: Can you bind the#0 chains of#0 the#1 Pleiades or loosen the#2 belt of#1 Orion?
+g 0 = Can you bind
+g 1 = the#0 chains
+g 2 = of#0 the Pleiades
+g 3 = or
+g 4 = the#2 belt
+g 5 = of#1 Orion
+g 6 = loosen
+
+@ 38:32
+HE: הֲתֹצִ֣יא מַזָּר֣וֹת בְּעִתּ֑וֹ וְ֝עַ֗יִשׁ עַל־בָּנֶ֥יהָ תַנְחֵֽם׃
+TOK: 0:הֲתֹצִ֣יא 1:מַזָּר֣וֹת 2:בְּעִתּ֑וֹ 3:וְ֝עַ֗יִשׁ 4:עַל־ 5:בָּנֶ֥יהָ 6:תַנְחֵֽם׃
+EN: Can you bring forth the#0 constellations in their seasons or lead out the#1 Bear and her cubs?
+g 0 = Can you bring forth
+g 1 = the#0 constellations
+g 2 = in their seasons
+g 3 = the#1 Bear
+g 4 = and
+g 5 = her cubs
+g 6 = or lead out
+
+@ 38:33
+HE: הֲ֭יָדַעְתָּ חֻקּ֣וֹת שָׁמָ֑יִם אִם־תָּשִׂ֖ים מִשְׁטָר֣וֹ בָאָֽרֶץ׃
+TOK: 0:הֲ֭יָדַעְתָּ 1:חֻקּ֣וֹת 2:שָׁמָ֑יִם 3:אִם־ 4:תָּשִׂ֖ים 5:מִשְׁטָר֣וֹ 6:בָאָֽרֶץ׃
+EN: Do you#0 know the#0 laws of the#1 heavens? Can you#1 set their dominion over the#2 earth?
+g 0 = Do you know
+g 1 = the#0 laws
+g 2 = of the heavens
+g 5 = their dominion
+g 6 = over the earth
+g 3 = Can
+g 4 = you#1 set
+
+@ 38:34
+HE: הֲתָרִ֣ים לָעָ֣ב קוֹלֶ֑ךָ וְֽשִׁפְעַת־מַ֥יִם תְּכַסֶּֽךָּ׃
+TOK: 0:הֲתָרִ֣ים 1:לָעָ֣ב 2:קוֹלֶ֑ךָ 3:וְֽשִׁפְעַת־ 4:מַ֥יִם 5:תְּכַסֶּֽךָּ׃
+EN: Can you#0 command the clouds so that a flood of water covers you#1?
+g 1 = the clouds
+g 3 = so that a flood
+g 4 = of water
+g 5 = covers you
+g 0 2 = Can you command
+
+@ 38:35
+HE: הַֽתְשַׁלַּ֣ח בְּרָקִ֣ים וְיֵלֵ֑כוּ וְיֹאמְר֖וּ לְךָ֣ הִנֵּֽנוּ׃
+TOK: 0:הַֽתְשַׁלַּ֣ח 1:בְּרָקִ֣ים 2:וְיֵלֵ֑כוּ 3:וְיֹאמְר֖וּ 4:לְךָ֣ 5:הִנֵּֽנוּ׃
+EN: Can you#0 send the lightning bolts on their way? Do they report to you#1, ‘Here we are’?
+g 0 = Can you send
+g 1 = the lightning bolts
+g 2 = on their way
+g 3 = Do they report
+g 4 = to you
+g 5 = Here we are
+
+@ 38:36
+HE: מִי־שָׁ֭ת בַּטֻּח֣וֹת חָכְמָ֑ה א֤וֹ מִֽי־נָתַ֖ן לַשֶּׂ֣כְוִי בִינָֽה׃
+TOK: 0:מִי־ 1:שָׁ֭ת 2:בַּטֻּח֣וֹת 3:חָכְמָ֑ה 4:א֤וֹ 5:מִֽי־ 6:נָתַ֖ן 7:לַשֶּׂ֣כְוִי 8:בִינָֽה׃
+EN: Who has put wisdom in the#0 heart or given understanding to the#1 mind?
+g 0 = Who
+g 1 = has put
+g 2 = in the heart
+g 3 = wisdom
+g 4 = or
+g 6 = given
+g 7 = to the mind
+g 8 = understanding
+s 5 = English shares the interrogative subject between both verbs.
+
+@ 38:37
+HE: מִֽי־יְסַפֵּ֣ר שְׁחָקִ֣ים בְּחָכְמָ֑ה וְנִבְלֵ֥י שָׁ֝מַ֗יִם מִ֣י יַשְׁכִּֽיב׃
+TOK: 0:מִֽי־ 1:יְסַפֵּ֣ר 2:שְׁחָקִ֣ים 3:בְּחָכְמָ֑ה 4:וְנִבְלֵ֥י 5:שָׁ֝מַ֗יִם 6:מִ֣י 7:יַשְׁכִּֽיב׃
+EN: Who has the#0 wisdom to count the#1 clouds? Or who can tilt the#2 water jars of the#3 heavens
+g 0 = Who
+g 1 = to count
+g 2 = the#1 clouds
+g 3 = has the wisdom
+g 4 = the#2 water jars
+g 5 = of the heavens
+g 6 = Or who
+g 7 = can tilt
+
+@ 38:38
+HE: בְּצֶ֣קֶת עָ֭פָר לַמּוּצָ֑ק וּרְגָבִ֥ים יְדֻבָּֽקוּ׃
+TOK: 0:בְּצֶ֣קֶת 1:עָ֭פָר 2:לַמּוּצָ֑ק 3:וּרְגָבִ֥ים 4:יְדֻבָּֽקוּ׃
+EN: when the#0 dust hardens into a mass and the#1 clods of earth stick together?
+g 2 = into a mass
+g 3 = and the clods of earth
+g 4 = stick together
+g 0 = when + hardens
+g 1 = the#0 dust
+
+@ 38:39
+HE: הֲתָצ֣וּד לְלָבִ֣יא טָ֑רֶף וְחַיַּ֖ת כְּפִירִ֣ים תְּמַלֵּֽא׃
+TOK: 0:הֲתָצ֣וּד 1:לְלָבִ֣יא 2:טָ֑רֶף 3:וְחַיַּ֖ת 4:כְּפִירִ֣ים 5:תְּמַלֵּֽא׃
+EN: Can you hunt the#0 prey for a lioness or satisfy the#1 hunger of young lions
+g 0 = Can you hunt
+g 1 = for a lioness
+g 2 = the#0 prey
+g 3 = the#1 hunger
+g 4 = of young lions
+g 5 = or satisfy
+
+@ 38:40
+HE: כִּי־יָשֹׁ֥חוּ בַמְּעוֹנ֑וֹת יֵשְׁב֖וּ בַסֻּכָּ֣ה לְמוֹ־אָֽרֶב׃
+TOK: 0:כִּי־ 1:יָשֹׁ֥חוּ 2:בַמְּעוֹנ֑וֹת 3:יֵשְׁב֖וּ 4:בַסֻּכָּ֣ה 5:לְמוֹ־ 6:אָֽרֶב׃
+EN: when they crouch in#0 their dens and lie in#1 wait in#2 the thicket?
+g 0 = when
+g 1 = they crouch
+g 2 = in#0 their dens
+g 3 = and lie
+g 4 = in#2 the thicket
+g 5 6 = in#1 wait
+
+@ 38:41
+HE: מִ֤י יָכִ֥ין לָעֹרֵ֗ב צֵ֫יד֥וֹ כִּֽי־ילדו אֶל־אֵ֣ל יְשַׁוֵּ֑עוּ יִ֝תְע֗וּ לִבְלִי־אֹֽכֶל׃
+TOK: 0:מִ֤י 1:יָכִ֥ין 2:לָעֹרֵ֗ב 3:צֵ֫יד֥וֹ 4:כִּֽי־ 5:ילדו 6:אֶל־ 7:אֵ֣ל 8:יְשַׁוֵּ֑עוּ 9:יִ֝תְע֗וּ 10:לִבְלִי־ 11:אֹֽכֶל׃
+EN: Who provides food#0 for#0 the raven when its young cry out to God as they wander about for#1 lack of food#1?
+g 0 = Who
+g 1 = provides
+g 2 = for#0 the raven
+g 3 = food#0
+g 4 = when
+g 5 = its young
+g 8 = cry out
+g 9 = as they wander about
+g 10 = for#1 lack of
+g 11 = food#1
+g 6 = to
+g 7 = God

@@ -1,0 +1,596 @@
+# Old Testament BSB review: Ezekiel 39
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 39:1
+HE: וְאַתָּ֤ה בֶן־אָדָם֙ הִנָּבֵ֣א עַל־גּ֔וֹג וְאָ֣מַרְתָּ֔ כֹּ֥ה אָמַ֖ר אֲדֹנָ֣י יְהוִ֑ה הִנְנִ֤י אֵלֶ֙יךָ֙ גּ֔וֹג נְשִׂ֕יא רֹ֖אשׁ מֶ֥שֶׁךְ וְתֻבָֽל׃
+TOK: 0:וְאַתָּ֤ה 1:בֶן־ 2:אָדָם֙ 3:הִנָּבֵ֣א 4:עַל־ 5:גּ֔וֹג 6:וְאָ֣מַרְתָּ֔ 7:כֹּ֥ה 8:אָמַ֖ר 9:אֲדֹנָ֣י 10:יְהוִ֑ה 11:הִנְנִ֤י 12:אֵלֶ֙יךָ֙ 13:גּ֔וֹג 14:נְשִׂ֕יא 15:רֹ֖אשׁ 16:מֶ֥שֶׁךְ 17:וְתֻבָֽל׃
+EN: “As for you#0, O#0 son of#0 man, prophesy against#0 Gog#0 and#0 declare that this is what the Lord GOD says: Behold, I am against#1 you#1, O#1 Gog#1, chief prince of#1 Meshech and#1 Tubal.
+g 0 = As for you
+g 1 = O#0 son
+g 2 = of#0 man
+g 3 = prophesy
+g 4 = against#0
+g 5 = Gog#0
+g 6 = and#0 declare
+g 8 = says
+g 9 = the Lord
+g 10 = GOD
+g 13 = O#1 Gog
+g 14 = prince
+g 15 = chief
+g 16 = of#1 Meshech
+g 17 = and#1 Tubal
+g 7 = this is what
+g 11 = Behold I // The attention particle carries the first-person suffix.
+g 12 = against#1 you
+t that = English introduces the proclamation with a complementizer.
+t am = English supplies a nominal copula.
+
+@ 39:2
+HE: וְשֹׁבַבְתִּ֙יךָ֙ וְשִׁשֵּׁאתִ֔יךָ וְהַעֲלִיתִ֖יךָ מִיַּרְכְּתֵ֣י צָפ֑וֹן וַהֲבִאוֹתִ֖ךָ עַל־הָרֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְשֹׁבַבְתִּ֙יךָ֙ 1:וְשִׁשֵּׁאתִ֔יךָ 2:וְהַעֲלִיתִ֖יךָ 3:מִיַּרְכְּתֵ֣י 4:צָפ֑וֹן 5:וַהֲבִאוֹתִ֖ךָ 6:עַל־ 7:הָרֵ֥י 8:יִשְׂרָאֵֽל׃
+EN: I will turn you#0 around, drive you#1 along, bring you#2 up from the#0 far north, and send you#3 against the#1 mountains of Israel.
+g 0 = I will turn you around
+g 1 = drive you along
+g 2 = bring you up
+g 3 = from the far
+g 4 = north
+g 5 = and send you
+g 6 = against
+g 7 = the#1 mountains
+g 8 = of Israel
+
+@ 39:3
+HE: וְהִכֵּיתִ֥י קַשְׁתְּךָ֖ מִיַּ֣ד שְׂמֹאולֶ֑ךָ וְחִצֶּ֕יךָ מִיַּ֥ד יְמִינְךָ֖ אַפִּֽיל׃
+TOK: 0:וְהִכֵּיתִ֥י 1:קַשְׁתְּךָ֖ 2:מִיַּ֣ד 3:שְׂמֹאולֶ֑ךָ 4:וְחִצֶּ֕יךָ 5:מִיַּ֥ד 6:יְמִינְךָ֖ 7:אַפִּֽיל׃
+EN: Then I will strike the#0 bow from#0 your#0 left hand#0 and dash down the#1 arrows from#1 your#1 right hand#1.
+g 0 = Then I will strike
+g 1 = the#0 bow
+g 2 = from#0 + hand#0
+g 3 = your#0 left
+g 5 = from#1 + hand#1
+g 6 = your#1 right
+g 4 = and + the#1 arrows
+g 7 = dash down
+
+@ 39:4
+HE: עַל־הָרֵ֨י יִשְׂרָאֵ֜ל תִּפּ֗וֹל אַתָּה֙ וְכָל־אֲגַפֶּ֔יךָ וְעַמִּ֖ים אֲשֶׁ֣ר אִתָּ֑ךְ לְעֵ֨יט צִפּ֧וֹר כָּל־כָּנָ֛ף וְחַיַּ֥ת הַשָּׂדֶ֖ה נְתַתִּ֥יךָ לְאָכְלָֽה׃
+TOK: 0:עַל־ 1:הָרֵ֨י 2:יִשְׂרָאֵ֜ל 3:תִּפּ֗וֹל 4:אַתָּה֙ 5:וְכָל־ 6:אֲגַפֶּ֔יךָ 7:וְעַמִּ֖ים 8:אֲשֶׁ֣ר 9:אִתָּ֑ךְ 10:לְעֵ֨יט 11:צִפּ֧וֹר 12:כָּל־ 13:כָּנָ֛ף 14:וְחַיַּ֥ת 15:הַשָּׂדֶ֖ה 16:נְתַתִּ֥יךָ 17:לְאָכְלָֽה׃
+EN: On the#0 mountains of#0 Israel you#0 will#0 fall—you#1 and#0 all your troops and#1 the#1 nations with you#2. I will#1 give you#3 as food to every kind of#1 ravenous bird and#2 wild beast.
+g 0 = On
+g 1 = the#0 mountains
+g 2 = of#0 Israel
+g 3 = you#0 will fall
+g 4 = you#1
+g 5 = and#0 all
+g 6 = your troops
+g 7 = and#1 the nations
+g 9 = with you
+g 14 = and#2 + beast
+g 15 = wild
+g 16 = I will give you
+g 17 = as food
+g 10 = to + ravenous
+g 11 = bird
+g 12 = every
+g 13 = kind of // The wing expression specifies the bird kind.
+s 8 = English uses an attributive prepositional phrase.
+
+@ 39:5
+HE: עַל־פְּנֵ֥י הַשָּׂדֶ֖ה תִּפּ֑וֹל כִּ֚י אֲנִ֣י דִבַּ֔רְתִּי נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:עַל־ 1:פְּנֵ֥י 2:הַשָּׂדֶ֖ה 3:תִּפּ֑וֹל 4:כִּ֚י 5:אֲנִ֣י 6:דִבַּ֔רְתִּי 7:נְאֻ֖ם 8:אֲדֹנָ֥י 9:יְהוִֽה׃
+EN: You will fall in the#0 open field, for I have spoken, declares the#1 Lord GOD.
+g 0 = in
+g 3 = You will fall
+g 4 = for
+g 5 = I
+g 6 = have spoken
+g 7 = declares
+g 8 = the#1 Lord
+g 9 = GOD
+g 1 = open // The face of the field gives its open surface.
+g 2 = the#0 + field
+
+@ 39:6
+HE: וְשִׁלַּחְתִּי־אֵ֣שׁ בְּמָג֔וֹג וּבְיֹשְׁבֵ֥י הָאִיִּ֖ים לָבֶ֑טַח וְיָדְע֖וּ כִּי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְשִׁלַּחְתִּי־ 1:אֵ֣שׁ 2:בְּמָג֔וֹג 3:וּבְיֹשְׁבֵ֥י 4:הָאִיִּ֖ים 5:לָבֶ֑טַח 6:וְיָדְע֖וּ 7:כִּי־ 8:אֲנִ֥י 9:יְהוָֽה׃
+EN: I#0 will#0 send fire on#0 Magog and#0 on#1 those who dwell securely in the#0 coastlands, and#1 they will#1 know that I#1 am the#1 LORD.
+g 0 = I#0 will send
+g 1 = fire
+g 2 = on#0 Magog
+g 3 = and#0 on those who dwell
+g 4 = in the coastlands
+g 5 = securely
+g 6 = and#1 they will know
+g 7 = that
+g 8 = I#1
+g 9 = the#1 LORD
+t am = English supplies a nominal copula.
+
+@ 39:7
+HE: וְאֶת־שֵׁ֨ם קָדְשִׁ֜י אוֹדִ֗יעַ בְּתוֹךְ֙ עַמִּ֣י יִשְׂרָאֵ֔ל וְלֹֽא־אַחֵ֥ל אֶת־שֵׁם־קָדְשִׁ֖י ע֑וֹד וְיָדְע֤וּ הַגּוֹיִם֙ כִּי־אֲנִ֣י יְהוָ֔ה קָד֖וֹשׁ בְּיִשְׂרָאֵֽל׃
+TOK: 0:וְאֶת־ 1:שֵׁ֨ם 2:קָדְשִׁ֜י 3:אוֹדִ֗יעַ 4:בְּתוֹךְ֙ 5:עַמִּ֣י 6:יִשְׂרָאֵ֔ל 7:וְלֹֽא־ 8:אַחֵ֥ל 9:אֶת־ 10:שֵׁם־ 11:קָדְשִׁ֖י 12:ע֑וֹד 13:וְיָדְע֤וּ 14:הַגּוֹיִם֙ 15:כִּי־ 16:אֲנִ֣י 17:יְהוָ֔ה 18:קָד֖וֹשׁ 19:בְּיִשְׂרָאֵֽל׃
+EN: So I#0 will#0 make My#0 holy name known among My#1 people Israel#0 and will#1 no longer allow it to be profaned. Then the#0 nations will#2 know that I#1 am the#1 LORD, the#2 Holy One in Israel#1.
+g 0 = So
+g 1 = name
+g 4 = among
+g 5 = My#1 people
+g 6 = Israel#0
+g 12 = longer
+g 13 = Then + will#2 know
+g 14 = the#0 nations
+g 15 = that
+g 16 = I#1
+g 17 = the#1 LORD
+g 2 = My#0 holy
+g 3 = I#0 will make + known
+g 7 = and + no
+g 8 = will#1 + allow + to be profaned
+g 10 11 = it // English substitutes a pronoun for the repeated holy name.
+g 18 = the#2 Holy One
+g 19 = in Israel
+s 9 = The object marker has no English counterpart.
+t am = English supplies a nominal copula.
+
+@ 39:8
+HE: הִנֵּ֤ה בָאָה֙ וְנִֽהְיָ֔תָה נְאֻ֖ם אֲדֹנָ֣י יְהוִ֑ה ה֥וּא הַיּ֖וֹם אֲשֶׁ֥ר דִּבַּֽרְתִּי׃
+TOK: 0:הִנֵּ֤ה 1:בָאָה֙ 2:וְנִֽהְיָ֔תָה 3:נְאֻ֖ם 4:אֲדֹנָ֣י 5:יְהוִ֑ה 6:ה֥וּא 7:הַיּ֖וֹם 8:אֲשֶׁ֥ר 9:דִּבַּֽרְתִּי׃
+EN: Yes, it#0 is#0 coming, and it#1 will surely happen, declares the#0 Lord GOD. This is#1 the#1 day of which I have spoken.
+g 0 = Yes
+g 1 = it#0 is coming
+g 2 = and it will surely happen
+g 3 = declares
+g 4 = the#0 Lord
+g 5 = GOD
+g 6 = This
+g 7 = the#1 day
+g 8 = of which
+g 9 = I have spoken
+t is#1 = English supplies a nominal copula.
+
+@ 39:9
+HE: וְֽיָצְא֞וּ יֹשְׁבֵ֣י׀ עָרֵ֣י יִשְׂרָאֵ֗ל וּבִעֲר֡וּ וְ֠הִשִּׂיקוּ בְּנֶ֨שֶׁק וּמָגֵ֤ן וְצִנָּה֙ בְּקֶ֣שֶׁת וּבְחִצִּ֔ים וּבְמַקֵּ֥ל יָ֖ד וּבְרֹ֑מַח וּבִעֲר֥וּ בָהֶ֛ם אֵ֖שׁ שֶׁ֥בַע שָׁנִֽים׃
+TOK: 0:וְֽיָצְא֞וּ 1:יֹשְׁבֵ֣י׀ 2:עָרֵ֣י 3:יִשְׂרָאֵ֗ל 4:וּבִעֲר֡וּ 5:וְ֠הִשִּׂיקוּ 6:בְּנֶ֨שֶׁק 7:וּמָגֵ֤ן 8:וְצִנָּה֙ 9:בְּקֶ֣שֶׁת 10:וּבְחִצִּ֔ים 11:וּבְמַקֵּ֥ל 12:יָ֖ד 13:וּבְרֹ֑מַח 14:וּבִעֲר֥וּ 15:בָהֶ֛ם 16:אֵ֖שׁ 17:שֶׁ֥בַע 18:שָׁנִֽים׃
+EN: Then those who dwell in the#0 cities of Israel will#0 go out, kindle fires, and#0 burn up the#1 weapons—the#2 bucklers and#1 shields, the#3 bows and#2 arrows, the#4 clubs and#3 spears. For seven years they will#1 use them for fuel.
+g 2 = in the cities
+g 3 = of Israel
+g 4 = kindle fires
+g 5 = and#0 burn up
+g 6 = the#1 weapons
+g 7 = the#2 bucklers
+g 8 = and#1 shields
+g 9 = the#3 bows
+g 10 = and#2 arrows
+g 13 = and#3 spears
+g 17 = For seven
+g 18 = years
+g 0 = Then + will#0 go out
+g 1 = those who dwell
+g 11 12 = the#4 clubs // The hand-club construct is expressed idiomatically.
+g 14 = they will use + for
+g 15 = them
+g 16 = fuel // The burning is expressed by the separate verb and the fire noun gives its purpose.
+
+@ 39:10
+HE: וְלֹֽא־יִשְׂא֨וּ עֵצִ֜ים מִן־הַשָּׂדֶ֗ה וְלֹ֤א יַחְטְבוּ֙ מִן־הַיְּעָרִ֔ים כִּ֥י בַנֶּ֖שֶׁק יְבַֽעֲרוּ־אֵ֑שׁ וְשָׁלְל֣וּ אֶת־שֹׁלְלֵיהֶ֗ם וּבָֽזְזוּ֙ אֶת־בֹּ֣זְזֵיהֶ֔ם נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:וְלֹֽא־ 1:יִשְׂא֨וּ 2:עֵצִ֜ים 3:מִן־ 4:הַשָּׂדֶ֗ה 5:וְלֹ֤א 6:יַחְטְבוּ֙ 7:מִן־ 8:הַיְּעָרִ֔ים 9:כִּ֥י 10:בַנֶּ֖שֶׁק 11:יְבַֽעֲרוּ־ 12:אֵ֑שׁ 13:וְשָׁלְל֣וּ 14:אֶת־ 15:שֹׁלְלֵיהֶ֗ם 16:וּבָֽזְזוּ֙ 17:אֶת־ 18:בֹּ֣זְזֵיהֶ֔ם 19:נְאֻ֖ם 20:אֲדֹנָ֥י 21:יְהוִֽה׃
+EN: They#0 will#0 not gather wood from#0 the#0 countryside or cut it from#1 the#1 forests, for#0 they will#1 use the#2 weapons for#1 fuel. They#1 will#2 loot those#0 who#0 looted them#0 and plunder those#1 who#1 plundered them#1, declares the#3 Lord GOD.
+g 2 = wood
+g 3 = from#0
+g 4 = the#0 countryside
+g 7 = from#1
+g 8 = the#1 forests
+g 9 = for#0
+g 13 = They#1 will loot
+g 15 = those#0 who looted them
+g 16 = and plunder
+g 18 = those#1 who plundered them
+g 19 = declares
+g 20 = the#3 Lord
+g 21 = GOD
+g 0 = not
+g 1 = They#0 will + gather
+g 5 = or // English expresses the second waw and negative construction with a coordinator.
+g 6 = cut
+g 10 = the#2 weapons
+g 11 = they will use + for#1
+g 12 = fuel
+s 14 17 = The object markers have no English counterpart.
+t it = English repeats the wood as the object of cutting.
+
+@ 39:11
+HE: וְהָיָ֣ה בַיּ֣וֹם הַה֡וּא אֶתֵּ֣ן לְגוֹג֩׀ מְקֽוֹם־שָׁ֨ם קֶ֜בֶר בְּיִשְׂרָאֵ֗ל גֵּ֤י הָעֹֽבְרִים֙ קִדְמַ֣ת הַיָּ֔ם וְחֹסֶ֥מֶת הִ֖יא אֶת־הָעֹֽבְרִ֑ים וְקָ֣בְרוּ שָׁ֗ם אֶת־גּוֹג֙ וְאֶת־כָּל־הֲמוֹנֹ֔ה וְקָ֣רְא֔וּ גֵּ֖יא הֲמ֥וֹן גּֽוֹג׃
+TOK: 0:וְהָיָ֣ה 1:בַיּ֣וֹם 2:הַה֡וּא 3:אֶתֵּ֣ן 4:לְגוֹג֩׀ 5:מְקֽוֹם־ 6:שָׁ֨ם 7:קֶ֜בֶר 8:בְּיִשְׂרָאֵ֗ל 9:גֵּ֤י 10:הָעֹֽבְרִים֙ 11:קִדְמַ֣ת 12:הַיָּ֔ם 13:וְחֹסֶ֥מֶת 14:הִ֖יא 15:אֶת־ 16:הָעֹֽבְרִ֑ים 17:וְקָ֣בְרוּ 18:שָׁ֗ם 19:אֶת־ 20:גּוֹג֙ 21:וְאֶת־ 22:כָּל־ 23:הֲמוֹנֹ֔ה 24:וְקָ֣רְא֔וּ 25:גֵּ֖יא 26:הֲמ֥וֹן 27:גּֽוֹג׃
+EN: And on that day I will#0 give Gog#0 a burial place in Israel, the#0 Valley#0 of#0 the#1 Travelers, east of#1 the#2 Sea. It will#1 block those who travel through, because Gog#1 and all his hordes will#2 be#0 buried there. So it will#3 be#1 called the#3 Valley#1 of#2 Hamon-gog.
+g 0 = And
+g 1 = on + day
+g 2 = that
+g 3 = I will give
+g 4 = Gog#0
+g 5 = place
+g 7 = a burial
+g 8 = in Israel
+g 9 = the#0 Valley
+g 10 = of#0 the Travelers
+g 11 = east
+g 12 = of#1 the Sea
+g 13 = will#1 block
+g 14 = It
+g 16 = those who travel through
+g 18 = there
+g 21 = and
+g 22 = all
+g 23 = his hordes
+g 24 = So it will be called
+g 17 = will#2 be buried
+g 20 = Gog#1
+g 25 = the#3 Valley
+g 26 27 = of#2 Hamon-gog
+s 6 = The first location word is implicit alongside the following place description.
+s 15 19 = The object markers have no English counterpart.
+t because = English makes the explanatory connection explicit.
+
+@ 39:12
+HE: וּקְבָרוּם֙ בֵּ֣ית יִשְׂרָאֵ֔ל לְמַ֖עַן טַהֵ֣ר אֶת־הָאָ֑רֶץ שִׁבְעָ֖ה חֳדָשִֽׁים׃
+TOK: 0:וּקְבָרוּם֙ 1:בֵּ֣ית 2:יִשְׂרָאֵ֔ל 3:לְמַ֖עַן 4:טַהֵ֣ר 5:אֶת־ 6:הָאָ֑רֶץ 7:שִׁבְעָ֖ה 8:חֳדָשִֽׁים׃
+EN: For seven months the#0 house of Israel will be burying them in order to cleanse the#1 land.
+g 0 = will be burying them
+g 1 = the#0 house
+g 2 = of Israel
+g 3 = in order
+g 4 = to cleanse
+g 6 = the#1 land
+g 7 = For seven
+g 8 = months
+s 5 = The object marker has no English counterpart.
+
+@ 39:13
+HE: וְקָֽבְרוּ֙ כָּל־עַ֣ם הָאָ֔רֶץ וְהָיָ֥ה לָהֶ֖ם לְשֵׁ֑ם י֚וֹם הִכָּ֣בְדִ֔י נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:וְקָֽבְרוּ֙ 1:כָּל־ 2:עַ֣ם 3:הָאָ֔רֶץ 4:וְהָיָ֥ה 5:לָהֶ֖ם 6:לְשֵׁ֑ם 7:י֚וֹם 8:הִכָּ֣בְדִ֔י 9:נְאֻ֖ם 10:אֲדֹנָ֥י 11:יְהוִֽה׃
+EN: All the#0 people of the#1 land will#0 bury them#0, and it will#1 bring them#1 renown on the#2 day I display My glory, declares the#3 Lord GOD.
+g 1 = All
+g 2 = the#0 people
+g 3 = of the land
+g 6 = renown
+g 7 = on the day
+g 8 = I display My glory
+g 9 = declares
+g 10 = the#3 Lord
+g 11 = GOD
+g 0 = will#0 bury
+g 4 = and it will bring
+g 5 = them#1
+t them#0 = English resumes the object of burial from the preceding verse.
+
+@ 39:14
+HE: וְאַנְשֵׁ֨י תָמִ֤יד יַבְדִּ֙ילוּ֙ עֹבְרִ֣ים בָּאָ֔רֶץ מְקַבְּרִ֣ים אֶת־הָעֹבְרִ֗ים אֶת־הַנּוֹתָרִ֛ים עַל־פְּנֵ֥י הָאָ֖רֶץ לְטַֽהֲרָ֑הּ מִקְצֵ֥ה שִׁבְעָֽה־חֳדָשִׁ֖ים יַחְקֹֽרוּ׃
+TOK: 0:וְאַנְשֵׁ֨י 1:תָמִ֤יד 2:יַבְדִּ֙ילוּ֙ 3:עֹבְרִ֣ים 4:בָּאָ֔רֶץ 5:מְקַבְּרִ֣ים 6:אֶת־ 7:הָעֹבְרִ֗ים 8:אֶת־ 9:הַנּוֹתָרִ֛ים 10:עַל־ 11:פְּנֵ֥י 12:הָאָ֖רֶץ 13:לְטַֽהֲרָ֑הּ 14:מִקְצֵ֥ה 15:שִׁבְעָֽה־ 16:חֳדָשִׁ֖ים 17:יַחְקֹֽרוּ׃
+EN: And men will#0 be employed to#0 continually pass through the#0 land to#1 cleanse it by burying the#1 invaders who remain on the#2 ground. At the#3 end of the#4 seven months they will#1 begin their search.
+g 0 = And men
+g 2 = will#0 be employed
+g 4 = through the land
+g 5 = by burying
+g 7 = the#1 invaders
+g 9 = who remain
+g 10 = on
+g 11 12 = the#2 ground
+g 13 = to#1 cleanse it
+g 14 = At the end
+g 15 = of the seven
+g 16 = months
+g 17 = they will begin their search
+g 1 = continually
+g 3 = to#0 + pass
+s 6 8 = The object markers have no English counterpart.
+
+@ 39:15
+HE: וְעָבְר֤וּ הָעֹֽבְרִים֙ בָּאָ֔רֶץ וְרָאָה֙ עֶ֣צֶם אָדָ֔ם וּבָנָ֥ה אֶצְל֖וֹ צִיּ֑וּן עַ֣ד קָבְר֤וּ אֹתוֹ֙ הַֽמְקַבְּרִ֔ים אֶל־גֵּ֖יא הֲמ֥וֹן גּֽוֹג׃
+TOK: 0:וְעָבְר֤וּ 1:הָעֹֽבְרִים֙ 2:בָּאָ֔רֶץ 3:וְרָאָה֙ 4:עֶ֣צֶם 5:אָדָ֔ם 6:וּבָנָ֥ה 7:אֶצְל֖וֹ 8:צִיּ֑וּן 9:עַ֣ד 10:קָבְר֤וּ 11:אֹתוֹ֙ 12:הַֽמְקַבְּרִ֔ים 13:אֶל־ 14:גֵּ֖יא 15:הֲמ֥וֹן 16:גּֽוֹג׃
+EN: As they pass through the#0 land, anyone who sees a#0 human bone will set up a#1 pillar next to it#0, until the#1 gravediggers have buried it#1 in the#2 Valley of Hamon-gog.
+g 0 1 = As they pass
+g 2 = through the land
+g 3 = anyone who sees
+g 4 = bone
+g 5 = a#0 human
+g 6 = will set up
+g 7 = next to it
+g 8 = a#1 pillar
+g 9 = until
+g 10 = have buried
+g 11 = it#1
+g 12 = the#1 gravediggers
+g 13 = in
+g 14 = the#2 Valley
+g 15 16 = of Hamon-gog
+
+@ 39:16
+HE: וְגַ֥ם שֶׁם־עִ֛יר הֲמוֹנָ֖ה וְטִהֲר֥וּ הָאָֽרֶץ׃
+TOK: 0:וְגַ֥ם 1:שֶׁם־ 2:עִ֛יר 3:הֲמוֹנָ֖ה 4:וְטִהֲר֥וּ 5:הָאָֽרֶץ׃
+EN: (Even the#0 city will#0 be named Hamonah.) And so they will#1 cleanse the#1 land.
+g 1 = named
+g 3 = Hamonah
+g 4 = And so they will cleanse
+g 5 = the#1 land
+g 0 = Even
+g 2 = the#0 city
+t will#0 be = English supplies a verb of state for the statement of the city's name.
+
+@ 39:17
+HE: וְאַתָּ֨ה בֶן־אָדָ֜ם כֹּֽה־אָמַ֣ר׀ אֲדֹנָ֣י יְהֹוִ֗ה אֱמֹר֩ לְצִפּ֨וֹר כָּל־כָּנָ֜ף וּלְכֹ֣ל׀ חַיַּ֣ת הַשָּׂדֶ֗ה הִקָּבְצ֤וּ וָבֹ֙אוּ֙ הֵאָסְפ֣וּ מִסָּבִ֔יב עַל־זִבְחִ֗י אֲשֶׁ֨ר אֲנִ֜י זֹבֵ֤חַ לָכֶם֙ זֶ֣בַח גָּד֔וֹל עַ֖ל הָרֵ֣י יִשְׂרָאֵ֑ל וַאֲכַלְתֶּ֥ם בָּשָׂ֖ר וּשְׁתִ֥יתֶם דָּֽם׃
+TOK: 0:וְאַתָּ֨ה 1:בֶן־ 2:אָדָ֜ם 3:כֹּֽה־ 4:אָמַ֣ר׀ 5:אֲדֹנָ֣י 6:יְהֹוִ֗ה 7:אֱמֹר֩ 8:לְצִפּ֨וֹר 9:כָּל־ 10:כָּנָ֜ף 11:וּלְכֹ֣ל׀ 12:חַיַּ֣ת 13:הַשָּׂדֶ֗ה 14:הִקָּבְצ֤וּ 15:וָבֹ֙אוּ֙ 16:הֵאָסְפ֣וּ 17:מִסָּבִ֔יב 18:עַל־ 19:זִבְחִ֗י 20:אֲשֶׁ֨ר 21:אֲנִ֜י 22:זֹבֵ֤חַ 23:לָכֶם֙ 24:זֶ֣בַח 25:גָּד֔וֹל 26:עַ֖ל 27:הָרֵ֣י 28:יִשְׂרָאֵ֑ל 29:וַאֲכַלְתֶּ֥ם 30:בָּשָׂ֖ר 31:וּשְׁתִ֥יתֶם 32:דָּֽם׃
+EN: And as for#0 you#0, son of#0 man, this is what the#0 Lord GOD says: Call out to#0 every#0 kind of#1 bird and#0 to#1 every#1 beast of#2 the#1 field: ‘Assemble and#1 come together from all around to#2 the#2 sacrificial feast#0 that I am preparing for#1 you#1, a great feast#1 on the#3 mountains of#3 Israel. There you#2 will eat flesh and#2 drink blood.
+g 0 = And as for you
+g 1 = son
+g 2 = of#0 man
+g 3 = this is what
+g 4 = says
+g 5 = the#0 Lord
+g 6 = GOD
+g 11 = and#0 to every
+g 12 = beast
+g 13 = of#2 the field
+g 14 = Assemble
+g 15 = and#1 come
+g 16 = together
+g 17 = from all around
+g 18 = to#2
+g 19 = the#2 sacrificial feast
+g 20 = that
+g 21 = I
+g 22 = am preparing
+g 23 = for#1 you
+g 27 = the#3 mountains
+g 28 = of#3 Israel
+g 30 = flesh
+g 31 = and#2 drink
+g 32 = blood
+g 7 = Call out
+g 8 = to#0 + bird
+g 9 = every#0
+g 10 = kind of // The wing expression specifies the bird kind.
+g 24 = feast#1
+g 25 = a great
+g 26 = on
+g 29 = you#2 will eat
+t There = English resumes the feast location before the eating clause.
+
+@ 39:18
+HE: בְּשַׂ֤ר גִּבּוֹרִים֙ תֹּאכֵ֔לוּ וְדַם־נְשִׂיאֵ֥י הָאָ֖רֶץ תִּשְׁתּ֑וּ אֵילִ֨ים כָּרִ֤ים וְעַתּוּדִים֙ פָּרִ֔ים מְרִיאֵ֥י בָשָׁ֖ן כֻּלָּֽם׃
+TOK: 0:בְּשַׂ֤ר 1:גִּבּוֹרִים֙ 2:תֹּאכֵ֔לוּ 3:וְדַם־ 4:נְשִׂיאֵ֥י 5:הָאָ֖רֶץ 6:תִּשְׁתּ֑וּ 7:אֵילִ֨ים 8:כָּרִ֤ים 9:וְעַתּוּדִים֙ 10:פָּרִ֔ים 11:מְרִיאֵ֥י 12:בָשָׁ֖ן 13:כֻּלָּֽם׃
+EN: You will eat the#0 flesh of#0 the#1 mighty and#0 drink the#2 blood of#1 the#3 princes of#2 the#4 earth as though they were rams, lambs, goats, and#1 bulls—all the#5 fattened animals of#3 Bashan.
+g 0 = the#0 flesh
+g 1 = of#0 the mighty
+g 2 = You will eat
+g 4 = of#1 the princes
+g 5 = of#2 the earth
+g 7 = rams
+g 8 = lambs
+g 11 = the#5 fattened animals
+g 12 = of#3 Bashan
+g 13 = all
+g 3 = and#0 + the#2 blood
+g 6 = drink
+g 9 = goats + and#1
+g 10 = bulls
+t as though they were = English supplies the comparison formula.
+
+@ 39:19
+HE: וַאֲכַלְתֶּם־חֵ֣לֶב לְשָׂבְעָ֔ה וּשְׁתִ֥יתֶם דָּ֖ם לְשִׁכָּר֑וֹן מִזִּבְחִ֖י אֲשֶׁר־זָבַ֥חְתִּי לָכֶֽם׃
+TOK: 0:וַאֲכַלְתֶּם־ 1:חֵ֣לֶב 2:לְשָׂבְעָ֔ה 3:וּשְׁתִ֥יתֶם 4:דָּ֖ם 5:לְשִׁכָּר֑וֹן 6:מִזִּבְחִ֖י 7:אֲשֶׁר־ 8:זָבַ֥חְתִּי 9:לָכֶֽם׃
+EN: At the sacrifice I am preparing, you#0 will eat fat until#0 you#1 are#0 gorged and drink blood until#1 you#2 are#1 drunk.
+g 0 = you#0 will eat
+g 1 = fat
+g 3 = and drink
+g 4 = blood
+g 6 = At the sacrifice
+g 8 = I am preparing
+g 2 = until#0 + gorged
+g 5 = until#1 + drunk
+s 7 = English leaves the relative pronoun implicit.
+s 9 = English leaves the beneficiaries of the sacrifice implicit.
+t you#1 are = English supplies the subject and copula for the first result noun.
+t you#2 are = English supplies the subject and copula for the second result noun.
+
+@ 39:20
+HE: וּשְׂבַעְתֶּ֤ם עַל־שֻׁלְחָנִי֙ ס֣וּס וָרֶ֔כֶב גִּבּ֖וֹר וְכָל־אִ֣ישׁ מִלְחָמָ֑ה נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:וּשְׂבַעְתֶּ֤ם 1:עַל־ 2:שֻׁלְחָנִי֙ 3:ס֣וּס 4:וָרֶ֔כֶב 5:גִּבּ֖וֹר 6:וְכָל־ 7:אִ֣ישׁ 8:מִלְחָמָ֑ה 9:נְאֻ֖ם 10:אֲדֹנָ֥י 11:יְהוִֽה׃
+EN: And at My table you will eat your fill of#0 horses and#0 riders, of#1 mighty men and#1 warriors of#2 every kind,’ declares the Lord GOD.
+g 2 = My table
+g 3 = of#0 horses
+g 4 = and#0 riders
+g 5 = of#1 mighty men
+g 6 = and#1 + of#2 every kind
+g 9 = declares
+g 10 = the Lord
+g 11 = GOD
+g 0 = And + you will eat your fill
+g 1 = at
+g 7 8 = warriors // One noun represents man of war.
+
+@ 39:21
+HE: וְנָתַתִּ֥י אֶת־כְּבוֹדִ֖י בַּגּוֹיִ֑ם וְרָא֣וּ כָל־הַגּוֹיִ֗ם אֶת־מִשְׁפָּטִי֙ אֲשֶׁ֣ר עָשִׂ֔יתִי וְאֶת־יָדִ֖י אֲשֶׁר־שַׂ֥מְתִּי בָהֶֽם׃
+TOK: 0:וְנָתַתִּ֥י 1:אֶת־ 2:כְּבוֹדִ֖י 3:בַּגּוֹיִ֑ם 4:וְרָא֣וּ 5:כָל־ 6:הַגּוֹיִ֗ם 7:אֶת־ 8:מִשְׁפָּטִי֙ 9:אֲשֶׁ֣ר 10:עָשִׂ֔יתִי 11:וְאֶת־ 12:יָדִ֖י 13:אֲשֶׁר־ 14:שַׂ֥מְתִּי 15:בָהֶֽם׃
+EN: I#0 will#0 display My glory among the#0 nations#0, and#0 all the#1 nations#1 will#1 see the#2 judgment that#0 I#1 execute and#1 the#3 hand that#1 I#2 lay upon them.
+g 0 = I#0 will display
+g 2 = My glory
+g 3 = among the nations
+g 4 = and#0 + will#1 see
+g 5 = all
+g 6 = the#1 nations
+g 8 = the#2 judgment
+g 9 = that#0
+g 10 = I#1 execute
+g 11 = and#1
+g 12 = the#3 hand
+g 13 = that#1
+g 14 = I#2 lay
+g 15 = upon them
+s 1 7 = The object markers have no English counterpart.
+
+@ 39:22
+HE: וְיָֽדְעוּ֙ בֵּ֣ית יִשְׂרָאֵ֔ל כִּ֛י אֲנִ֥י יְהוָ֖ה אֱלֹֽהֵיהֶ֑ם מִן־הַיּ֥וֹם הַה֖וּא וָהָֽלְאָה׃
+TOK: 0:וְיָֽדְעוּ֙ 1:בֵּ֣ית 2:יִשְׂרָאֵ֔ל 3:כִּ֛י 4:אֲנִ֥י 5:יְהוָ֖ה 6:אֱלֹֽהֵיהֶ֑ם 7:מִן־ 8:הַיּ֥וֹם 9:הַה֖וּא 10:וָהָֽלְאָה׃
+EN: From that#0 day forward the#0 house of Israel will know that#1 I am the#1 LORD their God.
+g 0 = will know
+g 1 = the#0 house
+g 2 = of Israel
+g 3 = that#1
+g 4 = I
+g 5 = the#1 LORD
+g 6 = their God
+g 7 = From
+g 8 = day
+g 9 = that#0
+g 10 = forward
+t am = English supplies a nominal copula.
+
+@ 39:23
+HE: וְיָדְע֣וּ הַ֠גּוֹיִם כִּ֣י בַעֲוֺנָ֞ם גָּל֣וּ בֵֽית־יִשְׂרָאֵ֗ל עַ֚ל אֲשֶׁ֣ר מָֽעֲלוּ־בִ֔י וָאַסְתִּ֥ר פָּנַ֖י מֵהֶ֑ם וָֽאֶתְּנֵם֙ בְּיַ֣ד צָרֵיהֶ֔ם וַיִּפְּל֥וּ בַחֶ֖רֶב כֻּלָּֽם׃
+TOK: 0:וְיָדְע֣וּ 1:הַ֠גּוֹיִם 2:כִּ֣י 3:בַעֲוֺנָ֞ם 4:גָּל֣וּ 5:בֵֽית־ 6:יִשְׂרָאֵ֗ל 7:עַ֚ל 8:אֲשֶׁ֣ר 9:מָֽעֲלוּ־ 10:בִ֔י 11:וָאַסְתִּ֥ר 12:פָּנַ֖י 13:מֵהֶ֑ם 14:וָֽאֶתְּנֵם֙ 15:בְּיַ֣ד 16:צָרֵיהֶ֔ם 17:וַיִּפְּל֥וּ 18:בַחֶ֖רֶב 19:כֻּלָּֽם׃
+EN: And the#0 nations will know that#0 the#1 house of#0 Israel went into#0 exile for their#0 iniquity, because they#0 were unfaithful to Me. So I hid My face from them#0 and delivered them#1 into#1 the#2 hands of#1 their#1 enemies, so that#1 they#1 all fell by the#3 sword.
+g 0 = And + will know
+g 1 = the#0 nations
+g 2 = that#0
+g 3 = for their iniquity
+g 4 = went into exile
+g 5 = the#1 house
+g 6 = of#0 Israel
+g 9 = they#0 were unfaithful
+g 10 = to Me
+g 11 = So I hid
+g 12 = My face
+g 13 = from them
+g 14 = and delivered them
+g 15 = into#1 the hands
+g 16 = of#1 their enemies
+g 18 = by the sword
+g 7 8 = because
+g 17 = so that they + fell
+g 19 = all
+
+@ 39:24
+HE: כְּטֻמְאָתָ֥ם וּכְפִשְׁעֵיהֶ֖ם עָשִׂ֣יתִי אֹתָ֑ם וָאַסְתִּ֥ר פָּנַ֖י מֵהֶֽם׃
+TOK: 0:כְּטֻמְאָתָ֥ם 1:וּכְפִשְׁעֵיהֶ֖ם 2:עָשִׂ֣יתִי 3:אֹתָ֑ם 4:וָאַסְתִּ֥ר 5:פָּנַ֖י 6:מֵהֶֽם׃
+EN: I#0 dealt with them#0 according to their uncleanness and#0 transgressions, and#1 I#1 hid My face from them#1.
+g 0 = according to their uncleanness
+g 1 = and#0 transgressions
+g 2 = I#0 dealt
+g 3 = with them
+g 4 = and#1 I hid
+g 5 = My face
+g 6 = from them
+
+@ 39:25
+HE: לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה עַתָּ֗ה אָשִׁיב֙ אֶת־שבית יַֽעֲקֹ֔ב וְרִֽחַמְתִּ֖י כָּל־בֵּ֣ית יִשְׂרָאֵ֑ל וְקִנֵּאתִ֖י לְשֵׁ֥ם קָדְשִֽׁי׃
+TOK: 0:לָכֵ֗ן 1:כֹּ֤ה 2:אָמַר֙ 3:אֲדֹנָ֣י 4:יְהוִ֔ה 5:עַתָּ֗ה 6:אָשִׁיב֙ 7:אֶת־ 8:שבית 9:יַֽעֲקֹ֔ב 10:וְרִֽחַמְתִּ֖י 11:כָּל־ 12:בֵּ֣ית 13:יִשְׂרָאֵ֑ל 14:וְקִנֵּאתִ֖י 15:לְשֵׁ֥ם 16:קָדְשִֽׁי׃
+EN: Therefore this is what the#0 Lord GOD says: Now I#0 will#0 restore Jacob from captivity and#0 will#1 have compassion on the#1 whole house of Israel, and#1 I#1 will#2 be jealous for My holy name.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 5 = Now
+g 6 = I#0 will restore
+g 8 = from captivity
+g 9 = Jacob
+g 12 = house
+g 13 = of Israel
+g 14 = and#1 I will be jealous
+g 15 = for + name
+g 16 = My holy
+g 10 = and#0 will have compassion on
+g 11 = the#1 whole
+s 7 = The object marker has no English counterpart.
+
+@ 39:26
+HE: וְנָשׂוּ֙ אֶת־כְּלִמָּתָ֔ם וְאֶת־כָּל־מַעֲלָ֖ם אֲשֶׁ֣ר מָעֲלוּ־בִ֑י בְּשִׁבְתָּ֧ם עַל־אַדְמָתָ֛ם לָבֶ֖טַח וְאֵ֥ין מַחֲרִֽיד׃
+TOK: 0:וְנָשׂוּ֙ 1:אֶת־ 2:כְּלִמָּתָ֔ם 3:וְאֶת־ 4:כָּל־ 5:מַעֲלָ֖ם 6:אֲשֶׁ֣ר 7:מָעֲלוּ־ 8:בִ֑י 9:בְּשִׁבְתָּ֧ם 10:עַל־ 11:אַדְמָתָ֛ם 12:לָבֶ֖טַח 13:וְאֵ֥ין 14:מַחֲרִֽיד׃
+EN: They will forget their#0 disgrace and all the treachery they#0 committed against Me, when they#1 dwell securely in their#1 land, with no one to frighten them.
+g 2 = their#0 disgrace
+g 3 = and
+g 4 = all
+g 8 = against Me
+g 9 = when they dwell
+g 10 = in
+g 11 = their#1 land
+g 12 = securely
+g 13 = with no
+g 14 = one to frighten them
+g 0 = They will forget // The BSB follows the Hebrew manuscript pointing with shin for forgetting. The same written consonants are pointed with sin for bearing in MT.
+g 5 = the treachery
+g 7 = they#0 committed
+s 1 = The object marker has no English counterpart.
+s 6 = English leaves the relative pronoun implicit.
+
+@ 39:27
+HE: בְּשׁוֹבְבִ֤י אוֹתָם֙ מִן־הָ֣עַמִּ֔ים וְקִבַּצְתִּ֣י אֹתָ֔ם מֵֽאַרְצ֖וֹת אֹֽיְבֵיהֶ֑ם וְנִקְדַּ֣שְׁתִּי בָ֔ם לְעֵינֵ֖י הַגּוֹיִ֥ם רַבִּֽים׃
+TOK: 0:בְּשׁוֹבְבִ֤י 1:אוֹתָם֙ 2:מִן־ 3:הָ֣עַמִּ֔ים 4:וְקִבַּצְתִּ֣י 5:אֹתָ֔ם 6:מֵֽאַרְצ֖וֹת 7:אֹֽיְבֵיהֶ֑ם 8:וְנִקְדַּ֣שְׁתִּי 9:בָ֔ם 10:לְעֵינֵ֖י 11:הַגּוֹיִ֥ם 12:רַבִּֽים׃
+EN: When I#0 bring them#0 back from the#0 peoples and gather them#1 out of#0 the#1 lands of#1 their enemies, I#1 will show My holiness in#0 them#2 in#1 the#2 sight of#2 many nations.
+g 2 = from
+g 3 = the#0 peoples
+g 4 = and gather
+g 5 = them#1
+g 6 = out of the lands
+g 7 = of#1 their enemies
+g 8 = I#1 will show My holiness
+g 9 = in#0 them
+g 10 = in#1 the sight
+g 0 = When I bring + back
+g 1 = them#0
+g 11 = of#2 + nations
+g 12 = many
+
+@ 39:28
+HE: וְיָדְע֗וּ כִּ֣י אֲנִ֤י יְהוָה֙ אֱלֹ֣הֵיהֶ֔ם בְּהַגְלוֹתִ֤י אֹתָם֙ אֶל־הַגּוֹיִ֔ם וְכִנַּסְתִּ֖ים עַל־אַדְמָתָ֑ם וְלֹֽא־אוֹתִ֥יר ע֛וֹד מֵהֶ֖ם שָֽׁם׃
+TOK: 0:וְיָדְע֗וּ 1:כִּ֣י 2:אֲנִ֤י 3:יְהוָה֙ 4:אֱלֹ֣הֵיהֶ֔ם 5:בְּהַגְלוֹתִ֤י 6:אֹתָם֙ 7:אֶל־ 8:הַגּוֹיִ֔ם 9:וְכִנַּסְתִּ֖ים 10:עַל־ 11:אַדְמָתָ֑ם 12:וְלֹֽא־ 13:אוֹתִ֥יר 14:ע֛וֹד 15:מֵהֶ֖ם 16:שָֽׁם׃
+EN: Then they will know that I#0 am the#0 LORD their#0 God, when I#1 regather them#0 to their#1 own land, not leaving any of them#1 behind after their#2 exile among the#1 nations.
+g 0 = Then they will know
+g 1 = that
+g 2 = I#0
+g 3 = the#0 LORD
+g 4 = their#0 God
+g 7 = among
+g 8 = the#1 nations
+g 9 = when I regather them
+g 10 = to
+g 11 = their#1 own land
+g 14 = any
+g 15 = of them
+g 5 = after + exile
+g 6 = their#2 // English expresses the object of exile as the experiencer of the nominalization.
+g 12 = not
+g 13 = leaving
+g 16 = behind
+t am = English supplies a nominal copula.
+
+@ 39:29
+HE: וְלֹֽא־אַסְתִּ֥יר ע֛וֹד פָּנַ֖י מֵהֶ֑ם אֲשֶׁ֨ר שָׁפַ֤כְתִּי אֶת־רוּחִי֙ עַל־בֵּ֣ית יִשְׂרָאֵ֔ל נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:וְלֹֽא־ 1:אַסְתִּ֥יר 2:ע֛וֹד 3:פָּנַ֖י 4:מֵהֶ֑ם 5:אֲשֶׁ֨ר 6:שָׁפַ֤כְתִּי 7:אֶת־ 8:רוּחִי֙ 9:עַל־ 10:בֵּ֣ית 11:יִשְׂרָאֵ֔ל 12:נְאֻ֖ם 13:אֲדֹנָ֥י 14:יְהוִֽה׃
+EN: And I#0 will#0 no longer hide My#0 face from them, for I#1 will#1 pour out My#1 Spirit on the#0 house of Israel, declares the#1 Lord GOD.”
+g 2 = longer
+g 3 = My#0 face
+g 4 = from them
+g 5 = for
+g 6 = I#1 will pour out
+g 8 = My#1 Spirit
+g 9 = on
+g 10 = the#0 house
+g 11 = of Israel
+g 12 = declares
+g 13 = the#1 Lord
+g 14 = GOD
+g 0 = And + no
+g 1 = I#0 will + hide
+s 7 = The object marker has no English counterpart.

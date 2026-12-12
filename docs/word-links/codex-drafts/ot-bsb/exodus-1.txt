@@ -1,0 +1,369 @@
+# Old Testament BSB review: Exodus 1
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 1:1
+HE: וְאֵ֗לֶּה שְׁמוֹת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל הַבָּאִ֖ים מִצְרָ֑יְמָה אֵ֣ת יַעֲקֹ֔ב אִ֥ישׁ וּבֵית֖וֹ בָּֽאוּ׃
+TOK: 0:וְאֵ֗לֶּה 1:שְׁמוֹת֙ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:הַבָּאִ֖ים 5:מִצְרָ֑יְמָה 6:אֵ֣ת 7:יַעֲקֹ֔ב 8:אִ֥ישׁ 9:וּבֵית֖וֹ 10:בָּֽאוּ׃
+EN: These are the#0 names of#0 the#1 sons of#1 Israel who went to Egypt with#0 Jacob, each with#1 his family:
+g 0 = These
+g 1 = the#0 names
+g 2 = of#0 the sons
+g 3 = of#1 Israel
+g 4 = who went
+g 5 = to Egypt
+g 6 = with#0
+g 7 = Jacob
+g 8 = each
+g 9 = with#1 his family
+s 10 = The second verb of coming repeats the arrival already rendered by “went.”
+t are = BSB supplies the copula after the demonstrative.
+
+@ 1:2
+HE: רְאוּבֵ֣ן שִׁמְע֔וֹן לֵוִ֖י וִיהוּדָֽה׃
+TOK: 0:רְאוּבֵ֣ן 1:שִׁמְע֔וֹן 2:לֵוִ֖י 3:וִיהוּדָֽה׃
+EN: Reuben, Simeon, Levi, and Judah;
+g 0 = Reuben
+g 1 = Simeon
+g 2 = Levi
+g 3 = and Judah
+
+@ 1:3
+HE: יִשָּׂשכָ֥ר זְבוּלֻ֖ן וּבְנְיָמִֽן׃
+TOK: 0:יִשָּׂשכָ֥ר 1:זְבוּלֻ֖ן 2:וּבְנְיָמִֽן׃
+EN: Issachar, Zebulun, and Benjamin;
+g 0 = Issachar
+g 1 = Zebulun
+g 2 = and Benjamin
+
+@ 1:4
+HE: דָּ֥ן וְנַפְתָּלִ֖י גָּ֥ד וְאָשֵֽׁר׃
+TOK: 0:דָּ֥ן 1:וְנַפְתָּלִ֖י 2:גָּ֥ד 3:וְאָשֵֽׁר׃
+EN: Dan and#0 Naphtali;   Gad and#1 Asher.
+g 0 = Dan
+g 1 = and#0 Naphtali
+g 2 = Gad
+g 3 = and#1 Asher
+
+@ 1:5
+HE: וַֽיְהִ֗י כָּל־נֶ֛פֶשׁ יֹצְאֵ֥י יֶֽרֶךְ־יַעֲקֹ֖ב שִׁבְעִ֣ים נָ֑פֶשׁ וְיוֹסֵ֖ף הָיָ֥ה בְמִצְרָֽיִם׃
+TOK: 0:וַֽיְהִ֗י 1:כָּל־ 2:נֶ֛פֶשׁ 3:יֹצְאֵ֥י 4:יֶֽרֶךְ־ 5:יַעֲקֹ֖ב 6:שִׁבְעִ֣ים 7:נָ֑פֶשׁ 8:וְיוֹסֵ֖ף 9:הָיָ֥ה 10:בְמִצְרָֽיִם׃
+EN: The descendants of Jacob numbered seventy in#0 all, including Joseph, who was already in#1 Egypt.
+g 0 = numbered
+g 1 = in#0 all
+g 5 = of Jacob
+g 6 = seventy
+g 8 = including Joseph
+g 2 3 4 = The descendants // “People issuing from the loins” identifies the descendants.
+g 9 = was
+g 10 = in#1 Egypt
+s 7 = BSB states the counted people once as “descendants.”
+t who = BSB makes the Joseph clause relative.
+t already = BSB supplies the temporal adverb.
+
+@ 1:6
+HE: וַיָּ֤מָת יוֹסֵף֙ וְכָל־אֶחָ֔יו וְכֹ֖ל הַדּ֥וֹר הַהֽוּא׃
+TOK: 0:וַיָּ֤מָת 1:יוֹסֵף֙ 2:וְכָל־ 3:אֶחָ֔יו 4:וְכֹ֖ל 5:הַדּ֥וֹר 6:הַהֽוּא׃
+EN: Now Joseph and#0 all#0 his brothers and#1 all#1 that generation died,
+g 2 = and#0 all
+g 3 = his brothers
+g 4 = and#1 all
+g 5 = generation
+g 6 = that
+g 0 = Now + died
+g 1 = Joseph
+
+@ 1:7
+HE: וּבְנֵ֣י יִשְׂרָאֵ֗ל פָּר֧וּ וַֽיִּשְׁרְצ֛וּ וַיִּרְבּ֥וּ וַיַּֽעַצְמ֖וּ בִּמְאֹ֣ד מְאֹ֑ד וַתִּמָּלֵ֥א הָאָ֖רֶץ אֹתָֽם׃
+TOK: 0:וּבְנֵ֣י 1:יִשְׂרָאֵ֗ל 2:פָּר֧וּ 3:וַֽיִּשְׁרְצ֛וּ 4:וַיִּרְבּ֥וּ 5:וַיַּֽעַצְמ֖וּ 6:בִּמְאֹ֣ד 7:מְאֹ֑ד 8:וַתִּמָּלֵ֥א 9:הָאָ֖רֶץ 10:אֹתָֽם׃
+EN: but the#0 Israelites were fruitful and#0 increased rapidly; they multiplied and#1 became exceedingly numerous, so that the#1 land was filled with them.
+g 2 = were fruitful
+g 3 = and#0 increased rapidly
+g 4 = they multiplied
+g 9 = the#1 land
+g 0 1 = but the Israelites // בְּנֵי יִשְׂרָאֵל is the people name.
+g 5 = and#1 became + numerous
+g 6 7 = exceedingly // The doubled adverb expresses intensity.
+g 8 = so that + was filled with
+g 10 = them // The suffixed object marker supplies the pronoun.
+
+@ 1:8
+HE: וַיָּ֥קָם מֶֽלֶךְ־חָדָ֖שׁ עַל־מִצְרָ֑יִם אֲשֶׁ֥ר לֹֽא־יָדַ֖ע אֶת־יוֹסֵֽף׃
+TOK: 0:וַיָּ֥קָם 1:מֶֽלֶךְ־ 2:חָדָ֖שׁ 3:עַל־ 4:מִצְרָ֑יִם 5:אֲשֶׁ֥ר 6:לֹֽא־ 7:יָדַ֖ע 8:אֶת־ 9:יוֹסֵֽף׃
+EN: Then a new king, who did not know Joseph, came to power in Egypt.
+g 1 = king
+g 3 = in
+g 4 = Egypt
+g 5 = who
+g 9 = Joseph
+g 0 = Then + came to power
+g 2 = a new
+g 6 = not
+g 7 = did + know
+s 8 = The object marker has no English counterpart.
+
+@ 1:9
+HE: וַיֹּ֖אמֶר אֶל־עַמּ֑וֹ הִנֵּ֗ה עַ֚ם בְּנֵ֣י יִשְׂרָאֵ֔ל רַ֥ב וְעָצ֖וּם מִמֶּֽנּוּ׃
+TOK: 0:וַיֹּ֖אמֶר 1:אֶל־ 2:עַמּ֑וֹ 3:הִנֵּ֗ה 4:עַ֚ם 5:בְּנֵ֣י 6:יִשְׂרָאֵ֔ל 7:רַ֥ב 8:וְעָצ֖וּם 9:מִמֶּֽנּוּ׃
+EN: “Look,” he said to his people, “the Israelites have become too#0 numerous and too#1 powerful for us.
+g 0 = he said
+g 1 = to
+g 2 = his people
+g 3 = Look
+g 4 5 6 = the Israelites // The people designation translates the whole phrase עַם בְּנֵי יִשְׂרָאֵל.
+g 7 = numerous
+g 8 = and + powerful
+g 9 = too#0 + too#1 + for us // BSB renders the comparison with “too … for us” in both adjectives.
+t have become = BSB adds a finite predicate to the verbless description.
+
+@ 1:10
+HE: הָ֥בָה נִֽתְחַכְּמָ֖ה ל֑וֹ פֶּן־יִרְבֶּ֗ה וְהָיָ֞ה כִּֽי־תִקְרֶ֤אנָה מִלְחָמָה֙ וְנוֹסַ֤ף גַּם־הוּא֙ עַל־שֹׂ֣נְאֵ֔ינוּ וְנִלְחַם־בָּ֖נוּ וְעָלָ֥ה מִן־הָאָֽרֶץ׃
+TOK: 0:הָ֥בָה 1:נִֽתְחַכְּמָ֖ה 2:ל֑וֹ 3:פֶּן־ 4:יִרְבֶּ֗ה 5:וְהָיָ֞ה 6:כִּֽי־ 7:תִקְרֶ֤אנָה 8:מִלְחָמָה֙ 9:וְנוֹסַ֤ף 10:גַּם־ 11:הוּא֙ 12:עַל־ 13:שֹׂ֣נְאֵ֔ינוּ 14:וְנִלְחַם־ 15:בָּ֖נוּ 16:וְעָלָ֥ה 17:מִן־ 18:הָאָֽרֶץ׃
+EN: Come, let us#0 deal shrewdly with them, or they#0 will increase even more; and#0 if a war breaks out, they#1 may join our enemies, fight against us#1, and#1 leave the country.”
+g 0 = Come
+g 1 = let us deal shrewdly
+g 2 = with them
+g 3 = or
+g 4 = they#0 will increase even more
+g 7 = breaks out
+g 8 = a war
+g 9 = may join
+g 11 = they#1
+g 13 = our enemies
+g 14 = fight
+g 15 = against us
+g 16 = and#1 leave
+g 18 = the country
+g 5 = and#0
+g 6 = if
+s 10 = The emphatic “also” has no separate English in the second threat.
+s 12 = The relation marked by עַל is implicit in transitive “join.”
+s 17 = The source relation expressed by מִן is implicit in transitive “leave.”
+
+@ 1:11
+HE: וַיָּשִׂ֤ימוּ עָלָיו֙ שָׂרֵ֣י מִסִּ֔ים לְמַ֥עַן עַנֹּת֖וֹ בְּסִבְלֹתָ֑ם וַיִּ֜בֶן עָרֵ֤י מִסְכְּנוֹת֙ לְפַרְעֹ֔ה אֶת־פִּתֹ֖ם וְאֶת־רַעַמְסֵֽס׃
+TOK: 0:וַיָּשִׂ֤ימוּ 1:עָלָיו֙ 2:שָׂרֵ֣י 3:מִסִּ֔ים 4:לְמַ֥עַן 5:עַנֹּת֖וֹ 6:בְּסִבְלֹתָ֑ם 7:וַיִּ֜בֶן 8:עָרֵ֤י 9:מִסְכְּנוֹת֙ 10:לְפַרְעֹ֔ה 11:אֶת־ 12:פִּתֹ֖ם 13:וְאֶת־ 14:רַעַמְסֵֽס׃
+EN: So the#0 Egyptians appointed taskmasters over the#1 Israelites to oppress them with forced labor. As a result, they built Pithom and Rameses as store cities for Pharaoh.
+g 0 = So + appointed
+g 1 = over
+g 5 = oppress them
+g 6 = with forced labor
+g 7 = As a result, they built
+g 8 = cities
+g 10 = for Pharaoh
+g 12 = Pithom
+g 13 = and
+g 14 = Rameses
+g 2 3 = taskmasters // The construct “overseers of forced labor” gives the compound.
+g 4 = to
+g 9 = store
+s 11 = The object marker has no English counterpart.
+t the#0 Egyptians = BSB names the subject implied by the verb ending.
+t the#1 Israelites = BSB names the collective referent of the suffix of עָלָיו.
+t as = BSB adds an appositional marker before “store cities.”
+
+@ 1:12
+HE: וְכַאֲשֶׁר֙ יְעַנּ֣וּ אֹת֔וֹ כֵּ֥ן יִרְבֶּ֖ה וְכֵ֣ן יִפְרֹ֑ץ וַיָּקֻ֕צוּ מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְכַאֲשֶׁר֙ 1:יְעַנּ֣וּ 2:אֹת֔וֹ 3:כֵּ֥ן 4:יִרְבֶּ֖ה 5:וְכֵ֣ן 6:יִפְרֹ֑ץ 7:וַיָּקֻ֕צוּ 8:מִפְּנֵ֖י 9:בְּנֵ֥י 10:יִשְׂרָאֵֽל׃
+EN: But the#0 more#0 they#0 were oppressed, the#1 more#1 they#1 multiplied and flourished; so the#2 Egyptians came to dread the#3 Israelites.
+g 0 = But the more
+g 1 = were oppressed
+g 2 = they#0 // The object becomes the subject of the English passive.
+g 3 = the#1 more
+g 4 = they#1 multiplied
+g 5 = and // BSB expresses the parallel comparison once and retains the conjunction here.
+g 6 = flourished
+g 7 = so + came to dread
+g 9 10 = the#3 Israelites
+s 8 = BSB expresses the relation “before” through transitive “dread.”
+t the#2 Egyptians = BSB names the subject implied by the verb ending.
+
+@ 1:13
+HE: וַיַּעֲבִ֧דוּ מִצְרַ֛יִם אֶת־בְּנֵ֥י יִשְׂרָאֵ֖ל בְּפָֽרֶךְ׃
+TOK: 0:וַיַּעֲבִ֧דוּ 1:מִצְרַ֛יִם 2:אֶת־ 3:בְּנֵ֥י 4:יִשְׂרָאֵ֖ל 5:בְּפָֽרֶךְ׃
+EN: They worked the Israelites ruthlessly
+g 5 = ruthlessly
+g 0 = worked
+g 1 = They // BSB replaces the printed name Egypt with a pronoun.
+g 3 4 = the Israelites
+s 2 = The object marker has no English counterpart.
+
+@ 1:14
+HE: וַיְמָרְר֨וּ אֶת־חַיֵּיהֶ֜ם בַּעֲבֹדָ֣ה קָשָׁ֗ה בְּחֹ֙מֶר֙ וּבִלְבֵנִ֔ים וּבְכָל־עֲבֹדָ֖ה בַּשָּׂדֶ֑ה אֵ֚ת כָּל־עֲבֹ֣דָתָ֔ם אֲשֶׁר־עָבְד֥וּ בָהֶ֖ם בְּפָֽרֶךְ׃
+TOK: 0:וַיְמָרְר֨וּ 1:אֶת־ 2:חַיֵּיהֶ֜ם 3:בַּעֲבֹדָ֣ה 4:קָשָׁ֗ה 5:בְּחֹ֙מֶר֙ 6:וּבִלְבֵנִ֔ים 7:וּבְכָל־ 8:עֲבֹדָ֖ה 9:בַּשָּׂדֶ֑ה 10:אֵ֚ת 11:כָּל־ 12:עֲבֹ֣דָתָ֔ם 13:אֲשֶׁר־ 14:עָבְד֥וּ 15:בָהֶ֖ם 16:בְּפָֽרֶךְ׃
+EN: and#0 made their lives bitter with#0 hard labor in#0 brick and#1 mortar, and#2 with#1 all kinds of work in#1 the fields. Every service they imposed was harsh.
+g 3 = with#0 + labor
+g 4 = hard
+g 7 = and#2 with all kinds
+g 8 = of work
+g 9 = in#1 the fields
+g 11 = Every
+g 12 = service
+g 14 = they imposed
+g 16 = harsh
+g 0 = and#0 made + bitter
+g 2 = their lives
+g 5 = mortar
+g 6 = in#0 brick + and#1 // BSB reverses the pair and renders its preposition once.
+s 1 10 = The object markers have no English counterparts.
+s 13 = The relative marker has no separate English in “they imposed.”
+s 15 = The affected people are implicit in “service they imposed.”
+t was = BSB supplies a copula for “harsh.”
+
+@ 1:15
+HE: וַיֹּ֙אמֶר֙ מֶ֣לֶך מִצְרַ֔יִם לַֽמְיַלְּדֹ֖ת הָֽעִבְרִיֹּ֑ת אֲשֶׁ֨ר שֵׁ֤ם הָֽאַחַת֙ שִׁפְרָ֔ה וְשֵׁ֥ם הַשֵּׁנִ֖ית פּוּעָֽה׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:מֶ֣לֶך 2:מִצְרַ֔יִם 3:לַֽמְיַלְּדֹ֖ת 4:הָֽעִבְרִיֹּ֑ת 5:אֲשֶׁ֨ר 6:שֵׁ֤ם 7:הָֽאַחַת֙ 8:שִׁפְרָ֔ה 9:וְשֵׁ֥ם 10:הַשֵּׁנִ֖ית 11:פּוּעָֽה׃
+EN: Then the#0 king of Egypt said to the#1 Hebrew midwives, whose names were Shiphrah and Puah,
+g 0 = Then + said
+g 1 = the#0 king
+g 2 = of Egypt
+g 5 = whose
+g 6 = names
+g 8 = Shiphrah
+g 9 = and
+g 11 = Puah
+g 3 = to the + midwives
+g 4 = Hebrew
+s 7 = BSB gives the first midwife’s name without numbering her.
+s 10 = BSB gives the second midwife’s name without numbering her.
+t were = BSB supplies a copula in the naming clause.
+
+@ 1:16
+HE: וַיֹּ֗אמֶר בְּיַלֶּדְכֶן֙ אֶת־הָֽעִבְרִיּ֔וֹת וּרְאִיתֶ֖ן עַל־הָאָבְנָ֑יִם אִם־בֵּ֥ן הוּא֙ וַהֲמִתֶּ֣ן אֹת֔וֹ וְאִם־בַּ֥ת הִ֖יא וָחָֽיָה׃
+TOK: 0:וַיֹּ֗אמֶר 1:בְּיַלֶּדְכֶן֙ 2:אֶת־ 3:הָֽעִבְרִיּ֔וֹת 4:וּרְאִיתֶ֖ן 5:עַל־ 6:הָאָבְנָ֑יִם 7:אִם־ 8:בֵּ֥ן 9:הוּא֙ 10:וַהֲמִתֶּ֣ן 11:אֹת֔וֹ 12:וְאִם־ 13:בַּ֥ת 14:הִ֖יא 15:וָחָֽיָה׃
+EN: “When you help the#0 Hebrew women give birth, observe them on the#1 birthstools. If the#2 child is#0 a#0 son, kill him; but if it is#1 a#1 daughter, let her live.”
+g 4 = observe
+g 5 = on
+g 6 = the#1 birthstools
+g 7 = If
+g 9 = the#2 child
+g 10 = kill
+g 11 = him
+g 12 = but if
+g 13 = a#1 daughter
+g 15 = let her live
+g 1 = When you help + give birth
+g 3 = the#0 Hebrew women
+g 8 = a#0 son
+g 14 = it
+s 0 = BSB opens direct speech without repeating the preceding reporting verb.
+s 2 = The object marker has no English counterpart.
+t them = BSB supplies the object of “observe.”
+t is#0 = BSB supplies a copula between “child” and “son.”
+t is#1 = BSB supplies a copula between “it” and “daughter.”
+
+@ 1:17
+HE: וַתִּירֶ֤אןָ הַֽמְיַלְּדֹת֙ אֶת־הָ֣אֱלֹהִ֔ים וְלֹ֣א עָשׂ֔וּ כַּאֲשֶׁ֛ר דִּבֶּ֥ר אֲלֵיהֶ֖ן מֶ֣לֶךְ מִצְרָ֑יִם וַתְּחַיֶּ֖יןָ אֶת־הַיְלָדִֽים׃
+TOK: 0:וַתִּירֶ֤אןָ 1:הַֽמְיַלְּדֹת֙ 2:אֶת־ 3:הָ֣אֱלֹהִ֔ים 4:וְלֹ֣א 5:עָשׂ֔וּ 6:כַּאֲשֶׁ֛ר 7:דִּבֶּ֥ר 8:אֲלֵיהֶ֖ן 9:מֶ֣לֶךְ 10:מִצְרָ֑יִם 11:וַתְּחַיֶּ֖יןָ 12:אֶת־ 13:הַיְלָדִֽים׃
+EN: The midwives, however, feared God and did not do as the#0 king of Egypt had instructed; they let the#1 boys live.
+g 3 = God
+g 6 = as
+g 7 = had instructed
+g 9 = the#0 king
+g 10 = of Egypt
+g 0 = however + feared
+g 1 = The midwives
+g 4 = and + not
+g 5 = did + do
+g 11 = they let + live
+g 13 = the#1 boys
+s 2 12 = The object markers have no English counterparts.
+s 8 = BSB leaves the recipients of the instruction implicit.
+
+@ 1:18
+HE: וַיִּקְרָ֤א מֶֽלֶךְ־מִצְרַ֙יִם֙ לַֽמְיַלְּדֹ֔ת וַיֹּ֣אמֶר לָהֶ֔ן מַדּ֥וּעַ עֲשִׂיתֶ֖ן הַדָּבָ֣ר הַזֶּ֑ה וַתְּחַיֶּ֖יןָ אֶת־הַיְלָדִֽים׃
+TOK: 0:וַיִּקְרָ֤א 1:מֶֽלֶךְ־ 2:מִצְרַ֙יִם֙ 3:לַֽמְיַלְּדֹ֔ת 4:וַיֹּ֣אמֶר 5:לָהֶ֔ן 6:מַדּ֥וּעַ 7:עֲשִׂיתֶ֖ן 8:הַדָּבָ֣ר 9:הַזֶּ֑ה 10:וַתְּחַיֶּ֖יןָ 11:אֶת־ 12:הַיְלָדִֽים׃
+EN: So the#0 king of Egypt summoned the#1 midwives and asked them, “Why#0 have#0 you#0 done this? Why#1 have#1 you#1 let the#2 boys live?”
+g 0 = So + summoned
+g 1 = the#0 king
+g 2 = of Egypt
+g 3 = the#1 midwives
+g 4 = and asked
+g 5 = them
+g 7 = have#0 you done
+g 9 = this
+g 6 = Why#0 + Why#1 // BSB repeats the question in the second line.
+g 10 = have#1 you let + live
+g 12 = the#2 boys
+s 8 = “This” conveys the phrase referring to the deed without an English noun.
+s 11 = The object marker has no English counterpart.
+
+@ 1:19
+HE: וַתֹּאמַ֤רְןָ הַֽמְיַלְּדֹת֙ אֶל־פַּרְעֹ֔ה כִּ֣י לֹ֧א כַנָּשִׁ֛ים הַמִּצְרִיֹּ֖ת הָֽעִבְרִיֹּ֑ת כִּֽי־חָי֣וֹת הֵ֔נָּה בְּטֶ֨רֶם תָּב֧וֹא אֲלֵהֶ֛ן הַמְיַלֶּ֖דֶת וְיָלָֽדוּ׃
+TOK: 0:וַתֹּאמַ֤רְןָ 1:הַֽמְיַלְּדֹת֙ 2:אֶל־ 3:פַּרְעֹ֔ה 4:כִּ֣י 5:לֹ֧א 6:כַנָּשִׁ֛ים 7:הַמִּצְרִיֹּ֖ת 8:הָֽעִבְרִיֹּ֑ת 9:כִּֽי־ 10:חָי֣וֹת 11:הֵ֔נָּה 12:בְּטֶ֨רֶם 13:תָּב֧וֹא 14:אֲלֵהֶ֛ן 15:הַמְיַלֶּ֖דֶת 16:וְיָלָֽדוּ׃
+EN: The#0 midwives answered Pharaoh, “The#1 Hebrew women#0 are#0 not like the Egyptian women#1, for they are#1 vigorous and give birth before a midwife arrives.”
+g 0 = answered
+g 1 = The#0 midwives
+g 3 = Pharaoh
+g 6 = like + women#1
+g 7 = the Egyptian
+g 8 = The#1 Hebrew women
+g 11 = they
+g 12 = before
+g 13 = arrives
+g 15 = a midwife
+g 16 = and give birth
+g 5 = not
+g 9 = for
+g 10 = vigorous
+s 2 = BSB makes “answered” transitive and leaves the direction implicit.
+s 4 = BSB opens direct speech without a complementizer.
+s 14 = BSB omits “to them” after “arrives.”
+t are#0 = BSB supplies the copula in the comparison.
+t are#1 = BSB supplies the copula before “vigorous.”
+
+@ 1:20
+HE: וַיֵּ֥יטֶב אֱלֹהִ֖ים לַֽמְיַלְּדֹ֑ת וַיִּ֧רֶב הָעָ֛ם וַיַּֽעַצְמ֖וּ מְאֹֽד׃
+TOK: 0:וַיֵּ֥יטֶב 1:אֱלֹהִ֖ים 2:לַֽמְיַלְּדֹ֑ת 3:וַיִּ֧רֶב 4:הָעָ֛ם 5:וַיַּֽעַצְמ֖וּ 6:מְאֹֽד׃
+EN: So God was good to the#0 midwives, and#0 the#1 people multiplied and#1 became even more numerous.
+g 0 = So + was good
+g 1 = God
+g 2 = to the midwives
+g 3 = and#0 + multiplied
+g 4 = the#1 people
+g 5 = and#1 became + numerous
+g 6 = even more
+
+@ 1:21
+HE: וַיְהִ֕י כִּֽי־יָֽרְא֥וּ הַֽמְיַלְּדֹ֖ת אֶת־הָאֱלֹהִ֑ים וַיַּ֥עַשׂ לָהֶ֖ם בָּתִּֽים׃
+TOK: 0:וַיְהִ֕י 1:כִּֽי־ 2:יָֽרְא֥וּ 3:הַֽמְיַלְּדֹ֖ת 4:אֶת־ 5:הָאֱלֹהִ֑ים 6:וַיַּ֥עַשׂ 7:לָהֶ֖ם 8:בָּתִּֽים׃
+EN: And because the midwives feared God, He gave them families of their own.
+g 2 = feared
+g 3 = the midwives
+g 5 = God
+g 6 = He gave
+g 0 = And
+g 1 = because
+g 7 = them + of their own // BSB restates the beneficiaries as possessors.
+g 8 = families
+s 4 = The object marker has no English counterpart.
+
+@ 1:22
+HE: וַיְצַ֣ו פַּרְעֹ֔ה לְכָל־עַמּ֖וֹ לֵאמֹ֑ר כָּל־הַבֵּ֣ן הַיִּלּ֗וֹד הַיְאֹ֙רָה֙ תַּשְׁלִיכֻ֔הוּ וְכָל־הַבַּ֖ת תְּחַיּֽוּן׃
+TOK: 0:וַיְצַ֣ו 1:פַּרְעֹ֔ה 2:לְכָל־ 3:עַמּ֖וֹ 4:לֵאמֹ֑ר 5:כָּל־ 6:הַבֵּ֣ן 7:הַיִּלּ֗וֹד 8:הַיְאֹ֙רָה֙ 9:תַּשְׁלִיכֻ֔הוּ 10:וְכָל־ 11:הַבַּ֖ת 12:תְּחַיּֽוּן׃
+EN: Then Pharaoh commanded all his people: “Every son born to#0 the#0 Hebrews you#0 must throw into the#1 Nile, but every daughter you#1 may allow to#1 live.”
+g 0 = Then + commanded
+g 1 = Pharaoh
+g 2 = all
+g 3 = his people
+g 5 = Every
+g 6 = son
+g 7 = born
+g 8 = into the Nile
+g 9 = you#0 must throw
+g 10 = but every
+g 11 = daughter
+g 12 = you#1 may allow to live
+s 4 = BSB marks the quoted speech with punctuation.
+t to#0 the Hebrews = BSB includes the Samaritan, Septuagint and Targum wording noted at exod-1-22.

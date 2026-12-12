@@ -1,0 +1,235 @@
+# Old Testament BSB review: Exodus 11
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 11:1
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה ע֣וֹד נֶ֤גַע אֶחָד֙ אָבִ֤יא עַל־פַּרְעֹה֙ וְעַל־מִצְרַ֔יִם אַֽחֲרֵי־כֵ֕ן יְשַׁלַּ֥ח אֶתְכֶ֖ם מִזֶּ֑ה כְּשַׁ֨לְּח֔וֹ כָּלָ֕ה גָּרֵ֛שׁ יְגָרֵ֥שׁ אֶתְכֶ֖ם מִזֶּֽה׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:ע֣וֹד 5:נֶ֤גַע 6:אֶחָד֙ 7:אָבִ֤יא 8:עַל־ 9:פַּרְעֹה֙ 10:וְעַל־ 11:מִצְרַ֔יִם 12:אַֽחֲרֵי־ 13:כֵ֕ן 14:יְשַׁלַּ֥ח 15:אֶתְכֶ֖ם 16:מִזֶּ֑ה 17:כְּשַׁ֨לְּח֔וֹ 18:כָּלָ֕ה 19:גָּרֵ֛שׁ 20:יְגָרֵ֥שׁ 21:אֶתְכֶ֖ם 22:מִזֶּֽה׃
+EN: Then the LORD said to#0 Moses, “I will#0 bring upon Pharaoh and Egypt one more plague. After that, he#0 will#1 allow you#0 to#1 leave this place. And when he#1 lets you#1 go, he#2 will#2 drive you#2 out completely.
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = more
+g 5 = plague
+g 6 = one
+g 7 = I will bring
+g 8 = upon
+g 9 = Pharaoh
+g 10 = and
+g 11 = Egypt
+g 12 = After
+g 13 = that
+g 14 = he#0 will allow + to#1 leave
+g 15 = you#0
+g 16 = this place
+g 17 = when he lets + go
+g 18 = completely
+g 19 20 = he#2 will drive // The infinitive absolute גָּרֵשׁ intensifies יְגָרֵשׁ.
+g 21 = you#2
+g 22 = out // BSB renders מִזֶּה (from here) as “out”.
+t And = Supplied connective before a clause without waw.
+t you#1 = Supplied object of “lets … go”; the suffix of כְּשַׁלְּחוֹ gives its subject.
+
+@ 11:2
+HE: דַּבֶּר־נָ֖א בְּאָזְנֵ֣י הָעָ֑ם וְיִשְׁאֲל֞וּ אִ֣ישׁ׀ מֵאֵ֣ת רֵעֵ֗הוּ וְאִשָּׁה֙ מֵאֵ֣ת רְעוּתָ֔הּ כְּלֵי־כֶ֖סֶף וּכְלֵ֥י זָהָֽב׃
+TOK: 0:דַּבֶּר־ 1:נָ֖א 2:בְּאָזְנֵ֣י 3:הָעָ֑ם 4:וְיִשְׁאֲל֞וּ 5:אִ֣ישׁ׀ 6:מֵאֵ֣ת 7:רֵעֵ֗הוּ 8:וְאִשָּׁה֙ 9:מֵאֵ֣ת 10:רְעוּתָ֔הּ 11:כְּלֵי־ 12:כֶ֖סֶף 13:וּכְלֵ֥י 14:זָהָֽב׃
+EN: Now announce to the people that men and#0 women alike should ask their neighbors for articles of silver and#1 gold.”
+g 0 = announce
+g 1 = Now
+g 2 = to // BSB renders speaking “in the ears of” the people as announcing “to” them.
+g 3 = the people
+g 4 = that + should ask + for
+g 5 = men
+g 7 = their neighbors
+g 8 = and#0 women
+g 11 = articles
+g 12 = of silver
+g 13 = and#1
+g 14 = gold
+s 6 9 = BSB makes the person asked a direct object, leaving the repeated מֵאֵת (from) implicit.
+s 10 = The second neighbor is stated once in the BSB's collective “their neighbors”.
+t alike = Supplied emphasis on the two parallel groups.
+
+@ 11:3
+HE: וַיִּתֵּ֧ן יְהוָ֛ה אֶת־חֵ֥ן הָעָ֖ם בְּעֵינֵ֣י מִצְרָ֑יִם גַּ֣ם׀ הָאִ֣ישׁ מֹשֶׁ֗ה גָּד֤וֹל מְאֹד֙ בְּאֶ֣רֶץ מִצְרַ֔יִם בְּעֵינֵ֥י עַבְדֵֽי־פַרְעֹ֖ה וּבְעֵינֵ֥י הָעָֽם׃
+TOK: 0:וַיִּתֵּ֧ן 1:יְהוָ֛ה 2:אֶת־ 3:חֵ֥ן 4:הָעָ֖ם 5:בְּעֵינֵ֣י 6:מִצְרָ֑יִם 7:גַּ֣ם׀ 8:הָאִ֣ישׁ 9:מֹשֶׁ֗ה 10:גָּד֤וֹל 11:מְאֹד֙ 12:בְּאֶ֣רֶץ 13:מִצְרַ֔יִם 14:בְּעֵינֵ֥י 15:עַבְדֵֽי־ 16:פַרְעֹ֖ה 17:וּבְעֵינֵ֥י 18:הָעָֽם׃
+EN: And the#0 LORD gave the#1 people#0 favor in#0 the#2 sight of the#3 Egyptians. Moreover, Moses himself was highly regarded in#1 Egypt by#0 Pharaoh’s officials and by#1 the#4 people#1.
+g 0 = And + gave
+g 1 = the#0 LORD
+g 3 = favor
+g 4 = the#1 people
+g 5 = in#0 the sight
+g 6 = of the Egyptians
+g 7 = Moreover
+g 8 = himself
+g 9 = Moses
+g 10 = regarded
+g 11 = highly
+g 12 = in#1
+g 13 = Egypt
+g 14 = by#0
+g 15 = officials
+g 16 = Pharaoh’s
+g 17 = and by
+g 18 = the#4 people
+s 2 = The object marker has no English counterpart.
+t was = Supplied copula before the predicate גָּדוֹל (great).
+
+@ 11:4
+HE: וַיֹּ֣אמֶר מֹשֶׁ֔ה כֹּ֖ה אָמַ֣ר יְהוָ֑ה כַּחֲצֹ֣ת הַלַּ֔יְלָה אֲנִ֥י יוֹצֵ֖א בְּת֥וֹךְ מִצְרָֽיִם׃
+TOK: 0:וַיֹּ֣אמֶר 1:מֹשֶׁ֔ה 2:כֹּ֖ה 3:אָמַ֣ר 4:יְהוָ֑ה 5:כַּחֲצֹ֣ת 6:הַלַּ֔יְלָה 7:אֲנִ֥י 8:יוֹצֵ֖א 9:בְּת֥וֹךְ 10:מִצְרָֽיִם׃
+EN: So Moses declared, “This is what the LORD says: ‘About midnight I will go throughout Egypt,
+g 0 = So + declared
+g 1 = Moses
+g 2 = This is what
+g 3 = says
+g 4 = the LORD
+g 5 6 = About midnight // כַּחֲצֹת הַלַּיְלָה is “about the middle of the night”.
+g 7 = I
+g 8 = will go
+g 9 = throughout
+g 10 = Egypt
+
+@ 11:5
+HE: וּמֵ֣ת כָּל־בְּכוֹר֮ בְּאֶ֣רֶץ מִצְרַיִם֒ מִבְּכ֤וֹר פַּרְעֹה֙ הַיֹּשֵׁ֣ב עַל־כִּסְא֔וֹ עַ֚ד בְּכ֣וֹר הַשִּׁפְחָ֔ה אֲשֶׁ֖ר אַחַ֣ר הָרֵחָ֑יִם וְכֹ֖ל בְּכ֥וֹר בְּהֵמָֽה׃
+TOK: 0:וּמֵ֣ת 1:כָּל־ 2:בְּכוֹר֮ 3:בְּאֶ֣רֶץ 4:מִצְרַיִם֒ 5:מִבְּכ֤וֹר 6:פַּרְעֹה֙ 7:הַיֹּשֵׁ֣ב 8:עַל־ 9:כִּסְא֔וֹ 10:עַ֚ד 11:בְּכ֣וֹר 12:הַשִּׁפְחָ֔ה 13:אֲשֶׁ֖ר 14:אַחַ֣ר 15:הָרֵחָ֑יִם 16:וְכֹ֖ל 17:בְּכ֥וֹר 18:בְּהֵמָֽה׃
+EN: and every firstborn#0 son in the#0 land of#0 Egypt will die, from the#1 firstborn#1 of#1 Pharaoh who sits on his throne, to the#2 firstborn#2 of#2 the#3 servant girl behind the#4 hand mill, as#0 well as#1 the#5 firstborn#3 of#3 all the#6 cattle.
+g 0 = and + will die
+g 1 = every
+g 2 = firstborn#0 son
+g 3 = in the land
+g 4 = of#0 Egypt
+g 5 = from the firstborn
+g 6 = of#1 Pharaoh
+g 7 = who sits
+g 8 = on
+g 9 = his throne
+g 10 = to
+g 11 = the#2 firstborn
+g 12 = of#2 the servant girl
+g 14 = behind
+g 15 = the#4 hand mill
+g 16 = as#0 well as + all
+g 17 = the#5 firstborn
+g 18 = of#3 + the#6 cattle
+s 13 = The relative marker is implicit in “the servant girl behind the hand mill”.
+
+@ 11:6
+HE: וְהָֽיְתָ֛ה צְעָקָ֥ה גְדֹלָ֖ה בְּכָל־אֶ֣רֶץ מִצְרָ֑יִם אֲשֶׁ֤ר כָּמֹ֙הוּ֙ לֹ֣א נִהְיָ֔תָה וְכָמֹ֖הוּ לֹ֥א תֹסִֽף׃
+TOK: 0:וְהָֽיְתָ֛ה 1:צְעָקָ֥ה 2:גְדֹלָ֖ה 3:בְּכָל־ 4:אֶ֣רֶץ 5:מִצְרָ֑יִם 6:אֲשֶׁ֤ר 7:כָּמֹ֙הוּ֙ 8:לֹ֣א 9:נִהְיָ֔תָה 10:וְכָמֹ֖הוּ 11:לֹ֥א 12:תֹסִֽף׃
+EN: Then a great cry will#0 go out over all the land of Egypt. Such an outcry has never#0 been heard#0 before and will#1 never#1 be heard#1 again.
+g 0 = Then + will#0 go out
+g 1 = cry
+g 2 = a great
+g 3 = over all
+g 4 = the land
+g 5 = of Egypt
+g 6 7 = Such an outcry // אֲשֶׁר כָּמֹהוּ (such as it) resumes the cry in the first sentence.
+g 8 = never#0
+g 9 = has + been heard before
+g 10 = and // BSB uses the conjunction of וְכָמֹהוּ and leaves its comparison implicit.
+g 11 = never#1
+g 12 = will#1 + be heard again // תֹסִף (will occur again) is rendered with a repetition of “be heard”.
+
+@ 11:7
+HE: וּלְכֹ֣ל׀ בְּנֵ֣י יִשְׂרָאֵ֗ל לֹ֤א יֶֽחֱרַץ־כֶּ֙לֶב֙ לְשֹׁנ֔וֹ לְמֵאִ֖ישׁ וְעַד־בְּהֵמָ֑ה לְמַ֙עַן֙ תֵּֽדְע֔וּן אֲשֶׁר֙ יַפְלֶ֣ה יְהוָ֔ה בֵּ֥ין מִצְרַ֖יִם וּבֵ֥ין יִשְׂרָאֵֽל׃
+TOK: 0:וּלְכֹ֣ל׀ 1:בְּנֵ֣י 2:יִשְׂרָאֵ֗ל 3:לֹ֤א 4:יֶֽחֱרַץ־ 5:כֶּ֙לֶב֙ 6:לְשֹׁנ֔וֹ 7:לְמֵאִ֖ישׁ 8:וְעַד־ 9:בְּהֵמָ֑ה 10:לְמַ֙עַן֙ 11:תֵּֽדְע֔וּן 12:אֲשֶׁר֙ 13:יַפְלֶ֣ה 14:יְהוָ֔ה 15:בֵּ֥ין 16:מִצְרַ֖יִם 17:וּבֵ֥ין 18:יִשְׂרָאֵֽל׃
+EN: But among all the#0 Israelites, not even a#0 dog will#0 snarl at man or beast.’  Then you will#1 know that the#1 LORD makes a#1 distinction between Egypt and Israel.
+g 0 = But among all
+g 1 2 = the#0 Israelites
+g 3 = not
+g 4 = will#0 snarl
+g 5 = even a dog
+g 7 = at man
+g 8 = or
+g 9 = beast
+g 10 = Then
+g 11 = you will know
+g 12 = that
+g 13 = makes a distinction
+g 14 = the#1 LORD
+g 15 = between
+g 16 = Egypt
+g 17 = and
+g 18 = Israel
+s 6 = The tongue is implicit in the BSB's “snarl”, two words from the verb.
+
+@ 11:8
+HE: וְיָרְד֣וּ כָל־עֲבָדֶיךָ֩ אֵ֨לֶּה אֵלַ֜י וְהִשְׁתַּֽחֲוּוּ־לִ֣י לֵאמֹ֗ר צֵ֤א אַתָּה֙ וְכָל־הָעָ֣ם אֲשֶׁר־בְּרַגְלֶ֔יךָ וְאַחֲרֵי־כֵ֖ן אֵצֵ֑א וַיֵּצֵ֥א מֵֽעִם־פַּרְעֹ֖ה בָּחֳרִי־אָֽף׃
+TOK: 0:וְיָרְד֣וּ 1:כָל־ 2:עֲבָדֶיךָ֩ 3:אֵ֨לֶּה 4:אֵלַ֜י 5:וְהִשְׁתַּֽחֲוּוּ־ 6:לִ֣י 7:לֵאמֹ֗ר 8:צֵ֤א 9:אַתָּה֙ 10:וְכָל־ 11:הָעָ֣ם 12:אֲשֶׁר־ 13:בְּרַגְלֶ֔יךָ 14:וְאַחֲרֵי־ 15:כֵ֖ן 16:אֵצֵ֑א 17:וַיֵּצֵ֥א 18:מֵֽעִם־ 19:פַּרְעֹ֖ה 20:בָּחֳרִי־ 21:אָֽף׃
+EN: And#0 all#0 these officials of yours will#0 come and#0 bow before me, saying, ‘Go, you#0 and#1 all#1 the people who follow you#1!’ After that, I will#1 depart.”  And#1 hot with anger, Moses left Pharaoh’s presence.
+g 0 = And#0 + will#0 come
+g 1 = all#0
+g 2 = officials of yours
+g 3 = these
+g 5 = and#0 bow
+g 6 = before me
+g 7 = saying
+g 8 = Go
+g 9 = you#0
+g 10 = and#1 all
+g 11 = the people
+g 12 = who
+g 13 = follow you
+g 14 = After
+g 15 = that
+g 16 = I will depart
+g 17 = And#1 + left
+g 18 = presence
+g 19 = Pharaoh’s
+g 20 = hot
+g 21 = with anger
+s 4 = אֵלַי (to me) is implicit in the officials' approach.
+t Moses = Supplied name for the subject expressed only by the verb ending.
+
+@ 11:9
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה לֹא־יִשְׁמַ֥ע אֲלֵיכֶ֖ם פַּרְעֹ֑ה לְמַ֛עַן רְב֥וֹת מוֹפְתַ֖י בְּאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:לֹא־ 5:יִשְׁמַ֥ע 6:אֲלֵיכֶ֖ם 7:פַּרְעֹ֑ה 8:לְמַ֛עַן 9:רְב֥וֹת 10:מוֹפְתַ֖י 11:בְּאֶ֥רֶץ 12:מִצְרָֽיִם׃
+EN: The LORD said to#0 Moses, “Pharaoh will not listen to#1 you, so that My wonders may be multiplied in the land of Egypt.”
+g 0 = said
+g 1 = The LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = not
+g 5 = will + listen
+g 6 = to#1 you
+g 7 = Pharaoh
+g 8 = so that
+g 9 = may be multiplied
+g 10 = My wonders
+g 11 = in the land
+g 12 = of Egypt
+
+@ 11:10
+HE: וּמֹשֶׁ֣ה וְאַהֲרֹ֗ן עָשׂ֛וּ אֶת־כָּל־הַמֹּפְתִ֥ים הָאֵ֖לֶּה לִפְנֵ֣י פַרְעֹ֑ה וַיְחַזֵּ֤ק יְהוָה֙ אֶת־לֵ֣ב פַּרְעֹ֔ה וְלֹֽא־שִׁלַּ֥ח אֶת־בְּנֵֽי־יִשְׂרָאֵ֖ל מֵאַרְצֽוֹ׃
+TOK: 0:וּמֹשֶׁ֣ה 1:וְאַהֲרֹ֗ן 2:עָשׂ֛וּ 3:אֶת־ 4:כָּל־ 5:הַמֹּפְתִ֥ים 6:הָאֵ֖לֶּה 7:לִפְנֵ֣י 8:פַרְעֹ֑ה 9:וַיְחַזֵּ֤ק 10:יְהוָה֙ 11:אֶת־ 12:לֵ֣ב 13:פַּרְעֹ֔ה 14:וְלֹֽא־ 15:שִׁלַּ֥ח 16:אֶת־ 17:בְּנֵֽי־ 18:יִשְׂרָאֵ֖ל 19:מֵאַרְצֽוֹ׃
+EN: Moses and Aaron did all these wonders before Pharaoh, but the#0 LORD hardened Pharaoh’s heart so that he would not let the#1 Israelites go out of his land.
+g 0 = Moses
+g 1 = and Aaron
+g 2 = did
+g 4 = all
+g 5 = wonders
+g 6 = these
+g 7 = before
+g 8 = Pharaoh
+g 9 = but + hardened
+g 10 = the#0 LORD
+g 12 = heart
+g 13 = Pharaoh’s
+g 14 = so that + not
+g 15 = he would + let + go out
+g 17 18 = the#1 Israelites
+g 19 = of his land
+s 3 11 16 = The object markers have no English counterpart.

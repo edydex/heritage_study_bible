@@ -1,0 +1,541 @@
+# Old Testament BSB review: Ezekiel 41
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 41:1
+HE: וַיְבִיאֵ֖נִי אֶל־הַהֵיכָ֑ל וַיָּ֣מָד אֶת־הָאֵילִ֗ים שֵׁשׁ־אַמּ֨וֹת רֹ֧חַב מִפּ֛וֹ וְשֵׁשׁ־אַמּֽוֹת־רֹ֥חַב מִפּ֖וֹ רֹ֥חַב הָאֹֽהֶל׃
+TOK: 0:וַיְבִיאֵ֖נִי 1:אֶל־ 2:הַהֵיכָ֑ל 3:וַיָּ֣מָד 4:אֶת־ 5:הָאֵילִ֗ים 6:שֵׁשׁ־ 7:אַמּ֨וֹת 8:רֹ֧חַב 9:מִפּ֛וֹ 10:וְשֵׁשׁ־ 11:אַמּֽוֹת־ 12:רֹ֥חַב 13:מִפּ֖וֹ 14:רֹ֥חַב 15:הָאֹֽהֶל׃
+EN: Then the#0 man brought me into the#1 outer sanctuary and measured the#2 side#0 pillars to be six cubits wide on each side#1.
+g 0 = Then + brought me
+g 1 = into
+g 2 = the#1 outer sanctuary
+g 3 = and measured
+g 5 = the#2 side pillars
+g 6 = six
+g 7 = cubits
+g 8 = wide
+g 9 = on each side
+s 4 = The object marker has no English counterpart.
+s 10 11 12 13 = The second six-cubit dimension and side are implicit after the first measurement.
+s 14 = The standalone final width noun is implicit in the first dimension.
+s 15 = ezek-41-1: the BSB follows the Greek and Hebrew manuscript wording involving the jambs.
+t the#0 man = English identifies the subject of the bringing verb.
+t to be = English connects the pillars to their measurement.
+
+@ 41:2
+HE: וְרֹ֣חַב הַפֶּתַח֮ עֶ֣שֶׂר אַמּוֹת֒ וְכִתְפ֣וֹת הַפֶּ֔תַח חָמֵ֤שׁ אַמּוֹת֙ מִפּ֔וֹ וְחָמֵ֥שׁ אַמּ֖וֹת מִפּ֑וֹ וַיָּ֤מָד אָרְכּוֹ֙ אַרְבָּעִ֣ים אַמָּ֔ה וְרֹ֖חַב עֶשְׂרִ֥ים אַמָּֽה׃
+TOK: 0:וְרֹ֣חַב 1:הַפֶּתַח֮ 2:עֶ֣שֶׂר 3:אַמּוֹת֒ 4:וְכִתְפ֣וֹת 5:הַפֶּ֔תַח 6:חָמֵ֤שׁ 7:אַמּוֹת֙ 8:מִפּ֔וֹ 9:וְחָמֵ֥שׁ 10:אַמּ֖וֹת 11:מִפּ֑וֹ 12:וַיָּ֤מָד 13:אָרְכּוֹ֙ 14:אַרְבָּעִ֣ים 15:אַמָּ֔ה 16:וְרֹ֖חַב 17:עֶשְׂרִ֥ים 18:אַמָּֽה׃
+EN: The width#0 of#0 the#0 entrance#0 was ten cubits#0, and#0 the#1 sides of#1 the#2 entrance#1 were five cubits#1 on each side. He also measured the#3 length of#2 the#4 outer sanctuary to#0 be#0 forty cubits#2, and#1 the#5 width#1 to#1 be#1 twenty cubits#3.
+g 0 = The width
+g 1 = of#0 the entrance
+g 2 = ten
+g 3 = cubits#0
+g 4 = and#0 the sides
+g 5 = of#1 the entrance
+g 6 = five
+g 7 = cubits#1
+g 12 = He also measured
+g 13 = the#3 length of the outer sanctuary
+g 14 = forty
+g 16 = and#1 the width
+g 17 = twenty
+g 8 = on each side
+g 15 = cubits#2
+g 18 = cubits#3
+s 9 10 11 = The second five-cubit side is implicit after the first measurement.
+t was = English supplies the entrance copula.
+t were = English supplies the side copula.
+t to#0 be = English connects the sanctuary length to the measurement.
+t to#1 be = English connects the sanctuary width to the measurement.
+
+@ 41:3
+HE: וּבָ֣א לִפְנִ֔ימָה וַיָּ֥מָד אֵֽיל־הַפֶּ֖תַח שְׁתַּ֣יִם אַמּ֑וֹת וְהַפֶּ֙תַח֙ שֵׁ֣שׁ אַמּ֔וֹת וְרֹ֥חַב הַפֶּ֖תַח שֶׁ֥בַע אַמּֽוֹת׃
+TOK: 0:וּבָ֣א 1:לִפְנִ֔ימָה 2:וַיָּ֥מָד 3:אֵֽיל־ 4:הַפֶּ֖תַח 5:שְׁתַּ֣יִם 6:אַמּ֑וֹת 7:וְהַפֶּ֙תַח֙ 8:שֵׁ֣שׁ 9:אַמּ֔וֹת 10:וְרֹ֥חַב 11:הַפֶּ֖תַח 12:שֶׁ֥בַע 13:אַמּֽוֹת׃
+EN: And he went into the#0 inner sanctuary and#0 measured the#1 side#0 pillars at the#2 entrance#0 to be two cubits#0 wide#0. The entrance#1 was six cubits#1 wide#1, and#1 the#3 walls on each side#1 were seven cubits#2 wide#2.
+g 0 = And he went
+g 1 = into the inner sanctuary
+g 2 = and#0 measured
+g 3 = the#1 side pillars
+g 4 = at the entrance
+g 5 = two
+g 6 = cubits#0
+g 7 = The entrance
+g 8 = six
+g 9 = cubits#1
+g 12 = seven
+g 13 = cubits#2
+s 10 = ezek-41-3: the BSB follows the Greek side walls in place of the Hebrew width.
+s 11 = The repeated MT entrance is implicit beside the alternate-witness description of the sides.
+t and#1 the walls on each side = ezek-41-3: the Greek reading supplies the side walls.
+t to be = English connects the first measurement to the measured pillars.
+t wide#0 = English specifies the pillar measurement.
+t was = English supplies the entrance copula.
+t wide#1 = English specifies the entrance measurement.
+t were = English supplies the side-wall copula.
+t wide#2 = English specifies the side-wall measurement.
+
+@ 41:4
+HE: וַיָּ֨מָד אֶת־אָרְכּ֜וֹ עֶשְׂרִ֣ים אַמָּ֗ה וְרֹ֛חַב עֶשְׂרִ֥ים אַמָּ֖ה אֶל־פְּנֵ֣י הַֽהֵיכָ֑ל וַיֹּ֣אמֶר אֵלַ֔י זֶ֖ה קֹ֥דֶשׁ הַקֳּדָשִֽׁים׃
+TOK: 0:וַיָּ֨מָד 1:אֶת־ 2:אָרְכּ֜וֹ 3:עֶשְׂרִ֣ים 4:אַמָּ֗ה 5:וְרֹ֛חַב 6:עֶשְׂרִ֥ים 7:אַמָּ֖ה 8:אֶל־ 9:פְּנֵ֣י 10:הַֽהֵיכָ֑ל 11:וַיֹּ֣אמֶר 12:אֵלַ֔י 13:זֶ֖ה 14:קֹ֥דֶשׁ 15:הַקֳּדָשִֽׁים׃
+EN: Then he#0 measured the#0 room adjacent to#0 the#1 inner sanctuary to#1 be twenty#0 cubits#0 long and twenty#1 cubits#1 wide. And he#1 said to#2 me, “This is the#2 Most Holy Place.”
+g 0 = Then he measured
+g 3 = twenty#0
+g 4 = cubits#0
+g 6 = twenty#1
+g 7 = cubits#1
+g 10 = the#1 inner sanctuary
+g 11 = And he said
+g 12 = to#2 me
+g 13 = This
+g 14 15 = the#2 Most Holy Place
+g 2 = the#0 room + long // English identifies the referent of the length suffix.
+g 5 = and + wide
+g 8 9 = adjacent to
+s 1 = The object marker has no English counterpart.
+t to#1 be = English connects the room to its measurement.
+t is = English supplies a nominal copula.
+
+@ 41:5
+HE: וַיָּ֥מָד קִֽיר־הַבַּ֖יִת שֵׁ֣שׁ אַמּ֑וֹת וְרֹ֣חַב הַצֵּלָע֩ אַרְבַּ֨ע אַמּ֜וֹת סָבִ֧יב׀ סָבִ֛יב לַבַּ֖יִת סָבִֽיב׃
+TOK: 0:וַיָּ֥מָד 1:קִֽיר־ 2:הַבַּ֖יִת 3:שֵׁ֣שׁ 4:אַמּ֑וֹת 5:וְרֹ֣חַב 6:הַצֵּלָע֩ 7:אַרְבַּ֨ע 8:אַמּ֜וֹת 9:סָבִ֧יב׀ 10:סָבִ֛יב 11:לַבַּ֖יִת 12:סָבִֽיב׃
+EN: Next he measured the#0 wall of#0 the#1 temple#0 to be six cubits#0 thick, and the#2 width of#1 each side room around the#3 temple#1 was four cubits#1.
+g 0 = Next he measured
+g 1 = the#0 wall
+g 2 = of#0 the temple
+g 3 = six
+g 4 = cubits#0
+g 5 = and the width
+g 7 = four
+g 8 = cubits#1
+g 9 10 = around
+g 6 = of#1 each side room
+g 11 = the#3 temple
+s 12 = The second surrounding expression is implicit after the repeated pair.
+t to be = English connects the wall to its measurement.
+t thick = English specifies the wall measurement.
+t was = English supplies the room copula.
+
+@ 41:6
+HE: וְהַצְּלָעוֹת֩ צֵלָ֨ע אֶל־צֵלָ֜ע שָׁל֧וֹשׁ וּשְׁלֹשִׁ֣ים פְּעָמִ֗ים וּ֠בָאוֹת בַּקִּ֨יר אֲשֶׁר־לַבַּ֧יִת לַצְּלָע֛וֹת סָבִ֥יב׀ סָבִ֖יב לִהְי֣וֹת אֲחוּזִ֑ים וְלֹֽא־יִהְי֥וּ אֲחוּזִ֖ים בְּקִ֥יר הַבָּֽיִת׃
+TOK: 0:וְהַצְּלָעוֹת֩ 1:צֵלָ֨ע 2:אֶל־ 3:צֵלָ֜ע 4:שָׁל֧וֹשׁ 5:וּשְׁלֹשִׁ֣ים 6:פְּעָמִ֗ים 7:וּ֠בָאוֹת 8:בַּקִּ֨יר 9:אֲשֶׁר־ 10:לַבַּ֧יִת 11:לַצְּלָע֛וֹת 12:סָבִ֥יב׀ 13:סָבִ֖יב 14:לִהְי֣וֹת 15:אֲחוּזִ֑ים 16:וְלֹֽא־ 17:יִהְי֥וּ 18:אֲחוּזִ֖ים 19:בְּקִ֥יר 20:הַבָּֽיִת׃
+EN: The side#0 rooms#0 were#0 arranged one above another in three levels of#0 thirty rooms#1 each. There were#1 ledges all around the#0 wall#0 of#1 the#1 temple#0 to serve as supports#0 for the#2 side#1 rooms#2, so that the#3 supports#1 would not be fastened into the#4 wall#1 of#2 the#5 temple#1 itself.
+g 0 = The side rooms
+g 10 = of#1 the temple
+g 11 = for the side rooms
+g 12 13 = all around
+g 14 = to serve as
+g 15 = supports#0
+g 16 = so that + would not
+g 20 = of#2 the temple itself
+g 1 2 3 = arranged one above another
+g 4 = in three
+g 5 = of#0 thirty
+g 6 = each // The counting expression distributes the thirty across the series.
+g 8 = the#0 wall
+g 17 = be
+g 18 = fastened
+g 19 = into the wall
+s 7 = The motion into the wall is implicit in the English description of the ledges and supports.
+s 9 = English leaves the relative pronoun implicit.
+t were#0 = English supplies the room copula.
+t levels = English supplies the term identifying the stacked rows.
+t rooms#1 = English repeats the counted noun.
+t There were ledges = English specifies the supporting structures.
+t the#3 supports = English names the subject of the fastening clause.
+
+@ 41:7
+HE: וְֽרָחֲבָ֡ה וְֽנָסְבָה֩ לְמַ֨עְלָה לְמַ֜עְלָה לַצְּלָע֗וֹת כִּ֣י מֽוּסַב־הַ֠בַּיִת לְמַ֨עְלָה לְמַ֜עְלָה סָבִ֤יב׀ סָבִיב֙ לַבַּ֔יִת עַל־כֵּ֥ן רֹֽחַב־לַבַּ֖יִת לְמָ֑עְלָה וְכֵ֧ן הַתַּחְתּוֹנָ֛ה יַעֲלֶ֥ה עַל־הָעֶלְיוֹנָ֖ה לַתִּיכוֹנָֽה׃
+TOK: 0:וְֽרָחֲבָ֡ה 1:וְֽנָסְבָה֩ 2:לְמַ֨עְלָה 3:לְמַ֜עְלָה 4:לַצְּלָע֗וֹת 5:כִּ֣י 6:מֽוּסַב־ 7:הַ֠בַּיִת 8:לְמַ֨עְלָה 9:לְמַ֜עְלָה 10:סָבִ֤יב׀ 11:סָבִיב֙ 12:לַבַּ֔יִת 13:עַל־ 14:כֵּ֥ן 15:רֹֽחַב־ 16:לַבַּ֖יִת 17:לְמָ֑עְלָה 18:וְכֵ֧ן 19:הַתַּחְתּוֹנָ֛ה 20:יַעֲלֶ֥ה 21:עַל־ 22:הָעֶלְיוֹנָ֖ה 23:לַתִּיכוֹנָֽה׃
+EN: The side rooms surrounding#0 the#0 temple#0 widened at each successive level, because the#1 structure surrounding#1 the#2 temple#1 ascended by stages corresponding to#0 the#3 narrowing of the#4 temple#2 wall as it rose upward. And so a stairway went up from the#5 lowest story to#1 the#6 highest, through the#7 middle one.
+g 4 = The side rooms
+g 17 = as it rose upward
+g 18 = And so
+g 19 = from the lowest story
+g 21 = to#1
+g 22 = the#6 highest
+g 23 = through the middle one
+g 0 = widened
+g 1 = surrounding#0
+g 2 3 = at each successive level
+g 5 = because
+g 6 = the#1 structure surrounding
+g 7 = the#2 temple
+g 8 9 = ascended by stages
+g 13 14 = corresponding to
+g 15 = the#3 narrowing // English expresses the widening in relation to the wall.
+g 16 = of the temple
+g 20 = went up
+s 10 11 = The second encircling expression is implicit after surrounding.
+s 12 = The second temple in the same surrounding clause is implicit.
+t the#0 temple = English specifies the object of the first surrounding verb from context.
+t wall = English specifies the structural feature whose profile changes.
+t a stairway = English supplies the subject of the ascent verb.
+
+@ 41:8
+HE: וְרָאִ֧יתִי לַבַּ֛יִת גֹּ֖בַהּ סָבִ֣יב׀ סָבִ֑יב מיסדות הַצְּלָעוֹת֙ מְל֣וֹ הַקָּנֶ֔ה שֵׁ֥שׁ אַמּ֖וֹת אַצִּֽילָה׃
+TOK: 0:וְרָאִ֧יתִי 1:לַבַּ֛יִת 2:גֹּ֖בַהּ 3:סָבִ֣יב׀ 4:סָבִ֑יב 5:מיסדות 6:הַצְּלָעוֹת֙ 7:מְל֣וֹ 8:הַקָּנֶ֔ה 9:שֵׁ֥שׁ 10:אַמּ֖וֹת 11:אַצִּֽילָה׃
+EN: I saw that the#0 temple had a#0 raised base all around it, forming the#1 foundation of#0 the#2 side rooms. It was the#3 full length of#1 a#1 rod, six long cubits.
+g 0 = I saw
+g 5 = forming the foundation
+g 6 = of#0 the side rooms
+g 7 = the#3 full length of
+g 8 = a#1 rod
+g 9 = six
+g 10 = cubits
+g 11 = long
+g 1 = the#0 temple + had
+g 2 = a#0 raised base
+g 3 4 = all around
+t that = English connects the perception to the description.
+t it = English resumes the temple as the object of around.
+t It was = English supplies a measurement subject and copula.
+
+@ 41:9
+HE: רֹ֣חַב הַקִּ֧יר אֲֽשֶׁר־לַצֵּלָ֛ע אֶל־הַח֖וּץ חָמֵ֣שׁ אַמּ֑וֹת וַאֲשֶׁ֣ר מֻנָּ֔ח בֵּ֥ית צְלָע֖וֹת אֲשֶׁ֥ר לַבָּֽיִת׃
+TOK: 0:רֹ֣חַב 1:הַקִּ֧יר 2:אֲֽשֶׁר־ 3:לַצֵּלָ֛ע 4:אֶל־ 5:הַח֖וּץ 6:חָמֵ֣שׁ 7:אַמּ֑וֹת 8:וַאֲשֶׁ֣ר 9:מֻנָּ֔ח 10:בֵּ֥ית 11:צְלָע֖וֹת 12:אֲשֶׁ֥ר 13:לַבָּֽיִת׃
+EN: The outer wall of#0 the#0 side#0 rooms#0 was five cubits thick, and the#1 open area between the#2 side#1 rooms#1 of#1 the#3 temple
+g 0 = thick
+g 1 = wall
+g 3 = of#0 the side rooms
+g 6 = five
+g 7 = cubits
+g 8 = and
+g 9 = the#1 open area
+g 11 = the#2 side rooms
+g 13 = of#1 the temple
+g 4 5 = The outer
+s 2 12 = English leaves the relative pronouns implicit in the place descriptions.
+s 10 = The Hebrew house noun is implicit in the description of the temple rooms.
+t between = English presents the spatial relationship here. The corresponding Hebrew preposition is at the start of the following verse.
+t was = English supplies the wall copula.
+
+@ 41:10
+HE: וּבֵ֨ין הַלְּשָׁכ֜וֹת רֹ֣חַב עֶשְׂרִ֥ים אַמָּ֛ה סָבִ֥יב לַבַּ֖יִת סָבִ֥יב׀ סָבִֽיב׃
+TOK: 0:וּבֵ֨ין 1:הַלְּשָׁכ֜וֹת 2:רֹ֣חַב 3:עֶשְׂרִ֥ים 4:אַמָּ֛ה 5:סָבִ֥יב 6:לַבַּ֖יִת 7:סָבִ֥יב׀ 8:סָבִֽיב׃
+EN: and the#0 outer chambers was twenty cubits wide all around the#1 temple.
+g 0 = and
+g 1 = the#0 outer chambers
+g 2 = wide
+g 3 = twenty
+g 4 = cubits
+g 6 = the#1 temple
+g 5 7 8 = all around
+t was = English supplies the opening-area copula.
+
+@ 41:11
+HE: וּפֶ֤תַח הַצֵּלָע֙ לַמֻּנָּ֔ח פֶּ֤תַח אֶחָד֙ דֶּ֣רֶךְ הַצָּפ֔וֹן וּפֶ֥תַח אֶחָ֖ד לַדָּר֑וֹם וְרֹ֙חַב֙ מְק֣וֹם הַמֻּנָּ֔ח חָמֵ֥שׁ אַמּ֖וֹת סָבִ֥יב׀ סָבִֽיב׃
+TOK: 0:וּפֶ֤תַח 1:הַצֵּלָע֙ 2:לַמֻּנָּ֔ח 3:פֶּ֤תַח 4:אֶחָד֙ 5:דֶּ֣רֶךְ 6:הַצָּפ֔וֹן 7:וּפֶ֥תַח 8:אֶחָ֖ד 9:לַדָּר֑וֹם 10:וְרֹ֙חַב֙ 11:מְק֣וֹם 12:הַמֻּנָּ֔ח 13:חָמֵ֥שׁ 14:אַמּ֖וֹת 15:סָבִ֥יב׀ 16:סָבִֽיב׃
+EN: The#0 side rooms opened into this area#0, with one entrance on#0 the#0 north and another on#1 the#1 south. The#1 open area#1 was five cubits wide all around.
+g 1 = The#0 side rooms
+g 5 = on#0
+g 6 = the#0 north
+g 7 = and
+g 8 = another
+g 9 = on#1 the south
+g 10 = wide
+g 13 = five
+g 14 = cubits
+g 0 = opened
+g 2 = into this area
+g 3 = entrance
+g 4 = one
+g 11 12 = The#1 open area
+g 15 16 = all around
+t with = English supplies the descriptive connector.
+t was = English supplies the opening-area copula.
+
+@ 41:12
+HE: וְהַבִּנְיָ֡ן אֲשֶׁר֩ אֶל־פְּנֵ֨י הַגִּזְרָ֜ה פְּאַ֣ת דֶּֽרֶךְ־הַיָּ֗ם רֹ֚חַב שִׁבְעִ֣ים אַמָּ֔ה וְקִ֧יר הַבִּנְיָ֛ן חָֽמֵשׁ־אַמּ֥וֹת רֹ֖חַב סָבִ֣יב׀ סָבִ֑יב וְאָרְכּ֖וֹ תִּשְׁעִ֥ים אַמָּֽה׃
+TOK: 0:וְהַבִּנְיָ֡ן 1:אֲשֶׁר֩ 2:אֶל־ 3:פְּנֵ֨י 4:הַגִּזְרָ֜ה 5:פְּאַ֣ת 6:דֶּֽרֶךְ־ 7:הַיָּ֗ם 8:רֹ֚חַב 9:שִׁבְעִ֣ים 10:אַמָּ֔ה 11:וְקִ֧יר 12:הַבִּנְיָ֛ן 13:חָֽמֵשׁ־ 14:אַמּ֥וֹת 15:רֹ֖חַב 16:סָבִ֣יב׀ 17:סָבִ֑יב 18:וְאָרְכּ֖וֹ 19:תִּשְׁעִ֥ים 20:אַמָּֽה׃
+EN: Now the#0 building#0 that faced the#1 temple courtyard on the#2 west was#0 seventy cubits#0 wide, and the#3 wall of#0 the#4 building#1 was#1 five cubits#1 thick all around, with a length of#1 ninety cubits#2.
+g 0 = Now the building
+g 1 = that
+g 4 = the#1 temple courtyard
+g 7 = the#2 west
+g 8 = wide
+g 9 = seventy
+g 10 = cubits#0
+g 11 = and the wall
+g 12 = of#0 the building
+g 13 = five
+g 14 = cubits#1
+g 15 = thick
+g 18 = with a length
+g 19 = of#1 ninety
+g 20 = cubits#2
+g 2 3 = faced
+g 5 6 = on
+g 16 17 = all around
+t was#0 = English supplies the building copula.
+t was#1 = English supplies the wall copula.
+
+@ 41:13
+HE: וּמָדַ֣ד אֶת־הַבַּ֔יִת אֹ֖רֶךְ מֵאָ֣ה אַמָּ֑ה וְהַגִּזְרָ֤ה וְהַבִּנְיָה֙ וְקִ֣ירוֹתֶ֔יהָ אֹ֖רֶךְ מֵאָ֥ה אַמָּֽה׃
+TOK: 0:וּמָדַ֣ד 1:אֶת־ 2:הַבַּ֔יִת 3:אֹ֖רֶךְ 4:מֵאָ֣ה 5:אַמָּ֑ה 6:וְהַגִּזְרָ֤ה 7:וְהַבִּנְיָה֙ 8:וְקִ֣ירוֹתֶ֔יהָ 9:אֹ֖רֶךְ 10:מֵאָ֥ה 11:אַמָּֽה׃
+EN: Then he measured the#0 temple#0 to be a#0 hundred#0 cubits#0 long#0, and#0 the#1 temple#1 courtyard and#1 the#2 building with its walls were also a#1 hundred#1 cubits#1 long#1.
+g 0 = Then he measured
+g 2 = the#0 temple
+g 3 = long#0
+g 4 = a#0 hundred
+g 5 = cubits#0
+g 6 = and#0 the temple courtyard
+g 7 = and#1 the building
+g 8 = with its walls
+g 9 = long#1
+g 11 = cubits#1
+g 10 = a#1 hundred
+s 1 = The object marker has no English counterpart.
+t to be = English connects the temple to its measurement.
+t were = English supplies the courtyard-and-building copula.
+t also = English supplies the marker for the repeated measurement.
+
+@ 41:14
+HE: וְרֹחַב֩ פְּנֵ֨י הַבַּ֧יִת וְהַגִּזְרָ֛ה לַקָּדִ֖ים מֵאָ֥ה אַמָּֽה׃
+TOK: 0:וְרֹחַב֩ 1:פְּנֵ֨י 2:הַבַּ֧יִת 3:וְהַגִּזְרָ֛ה 4:לַקָּדִ֖ים 5:מֵאָ֥ה 6:אַמָּֽה׃
+EN: The width of#0 the#0 temple#0 courtyard on the#1 east, including the#2 front of#1 the#3 temple#1, was a hundred cubits.
+g 0 = The width
+g 2 = of#1 the temple
+g 4 = on the east
+g 5 = a hundred
+g 6 = cubits
+g 1 = the#2 front
+g 3 = including + of#0 the temple courtyard // English reorders the coordinated features.
+t was = English supplies the measurement copula.
+
+@ 41:15
+HE: וּמָדַ֣ד אֹֽרֶךְ־הַ֠בִּנְיָן אֶל־פְּנֵ֨י הַגִּזְרָ֜ה אֲשֶׁ֨ר עַל־אַחֲרֶ֧יהָ ואתוקיהא מִפּ֥וֹ וּמִפּ֖וֹ מֵאָ֣ה אַמָּ֑ה וְהַֽהֵיכָל֙ הַפְּנִימִ֔י וְאֻֽלַמֵּ֖י הֶחָצֵֽר׃
+TOK: 0:וּמָדַ֣ד 1:אֹֽרֶךְ־ 2:הַ֠בִּנְיָן 3:אֶל־ 4:פְּנֵ֨י 5:הַגִּזְרָ֜ה 6:אֲשֶׁ֨ר 7:עַל־ 8:אַחֲרֶ֧יהָ 9:ואתוקיהא 10:מִפּ֥וֹ 11:וּמִפּ֖וֹ 12:מֵאָ֣ה 13:אַמָּ֑ה 14:וְהַֽהֵיכָל֙ 15:הַפְּנִימִ֔י 16:וְאֻֽלַמֵּ֖י 17:הֶחָצֵֽר׃
+EN: Next he measured the#0 length of#0 the#1 building facing#0 the#2 temple#0 courtyard at the#3 rear of#1 the#4 temple#1, including its galleries on each side; it was a hundred cubits. The outer sanctuary#0, the#5 inner sanctuary#1, and the#6 porticoes facing#1 the#7 court,
+g 0 = Next he measured
+g 1 = the#0 length
+g 2 = of#0 the building
+g 5 = the#2 temple courtyard
+g 7 = at
+g 8 = the#3 rear of the temple
+g 9 = including its galleries
+g 10 11 = on each side
+g 12 = a hundred
+g 13 = cubits
+g 16 = and the porticoes
+g 17 = facing#1 the court
+g 3 4 = facing#0
+g 14 = The + sanctuary#0
+g 15 = the#5 inner
+s 6 = English leaves the relative pronoun implicit in the location.
+t outer = English supplies the contrastive qualifier for the first sanctuary.
+t sanctuary#1 = English repeats the noun after the second qualifier.
+t it was = English supplies a measurement subject and copula.
+
+@ 41:16
+HE: הַסִּפִּ֡ים וְהַחַלּוֹנִ֣ים הָ֠אֲטֻמוֹת וְהָאַתִּיקִ֤ים׀ סָבִיב֙ לִשְׁלָשְׁתָּ֔ם נֶ֧גֶד הַסַּ֛ף שְׂחִ֥יף עֵ֖ץ סָבִ֣יב׀ סָבִ֑יב וְהָאָ֙רֶץ֙ עַד־הַֽחַלֹּנ֔וֹת וְהַֽחַלֹּנ֖וֹת מְכֻסּֽוֹת׃
+TOK: 0:הַסִּפִּ֡ים 1:וְהַחַלּוֹנִ֣ים 2:הָ֠אֲטֻמוֹת 3:וְהָאַתִּיקִ֤ים׀ 4:סָבִיב֙ 5:לִשְׁלָשְׁתָּ֔ם 6:נֶ֧גֶד 7:הַסַּ֛ף 8:שְׂחִ֥יף 9:עֵ֖ץ 10:סָבִ֣יב׀ 11:סָבִ֑יב 12:וְהָאָ֙רֶץ֙ 13:עַד־ 14:הַֽחַלֹּנ֔וֹת 15:וְהַֽחַלֹּנ֖וֹת 16:מְכֻסּֽוֹת׃
+EN: as#0 well as#1 the#0 thresholds and#0 the#1 beveled windows#0 and#1 the#2 galleries all#0 around with#0 their three levels opposite the#3 threshold, were#0 overlaid with#1 wood on all#1 sides. They were#1 paneled from the#4 ground to the#5 windows#1, and#2 the#6 windows#2 were#2 covered.
+g 3 = and#1 the galleries
+g 4 = all#0 around
+g 7 = the#3 threshold
+g 9 = wood
+g 10 11 = on all sides
+g 13 = to
+g 14 = the#5 windows
+g 15 = and#2 the windows
+g 16 = were#2 covered
+g 0 = the#0 thresholds
+g 1 = and#0 + windows#0
+g 2 = the#1 beveled
+g 5 = with#0 their three
+g 6 = opposite
+g 8 = were#0 overlaid with + were#1 paneled // English restates the same paneling when it introduces the extent.
+g 12 = from the ground
+t as#0 well as = English introduces the continued list.
+t levels = English identifies what is counted in the galleries.
+t They = English supplies the resumptive subject of the second paneling clause.
+
+@ 41:17
+HE: עַל־מֵעַ֣ל הַפֶּ֡תַח וְעַד־הַבַּיִת֩ הַפְּנִימִ֨י וְלַח֜וּץ וְאֶל־כָּל־הַקִּ֨יר סָבִ֧יב׀ סָבִ֛יב בַּפְּנִימִ֥י וּבַחִיצ֖וֹן מִדּֽוֹת׃
+TOK: 0:עַל־ 1:מֵעַ֣ל 2:הַפֶּ֡תַח 3:וְעַד־ 4:הַבַּיִת֩ 5:הַפְּנִימִ֨י 6:וְלַח֜וּץ 7:וְאֶל־ 8:כָּל־ 9:הַקִּ֨יר 10:סָבִ֧יב׀ 11:סָבִ֛יב 12:בַּפְּנִימִ֥י 13:וּבַחִיצ֖וֹן 14:מִדּֽוֹת׃
+EN: In the#0 space above the#1 outside of the#2 entrance to the#3 inner#0 sanctuary#0 on all the#4 walls, spaced evenly around the#5 inner#1 and outer sanctuary#1,
+g 0 1 = In the space above
+g 3 = to
+g 4 = sanctuary#0
+g 5 = the#3 inner
+g 8 = all
+g 9 = the#4 walls
+g 10 11 = around
+g 14 = spaced evenly
+g 2 = the#2 entrance
+g 6 = the#1 outside of
+g 7 = on
+g 12 = the#5 inner
+g 13 = and outer
+t sanctuary#1 = English supplies the repeated noun for the inside and outside pair.
+
+@ 41:18
+HE: וְעָשׂ֥וּי כְּרוּבִ֖ים וְתִֽמֹרִ֑ים וְתִֽמֹרָה֙ בֵּין־כְּר֣וּב לִכְר֔וּב וּשְׁנַ֥יִם פָּנִ֖ים לַכְּרֽוּב׃
+TOK: 0:וְעָשׂ֥וּי 1:כְּרוּבִ֖ים 2:וְתִֽמֹרִ֑ים 3:וְתִֽמֹרָה֙ 4:בֵּין־ 5:כְּר֣וּב 6:לִכְר֔וּב 7:וּשְׁנַ֥יִם 8:פָּנִ֖ים 9:לַכְּרֽוּב׃
+EN: were alternating carved cherubim and palm trees. Each cherub had two faces:
+g 1 = cherubim
+g 2 = and palm trees
+g 8 = faces
+g 0 = were + carved
+g 3 4 5 6 = alternating // The palm tree between successive cherubim is the alternating construction.
+g 7 = two
+g 9 = Each cherub had // The dative noun supplies the possessor.
+
+@ 41:19
+HE: וּפְנֵ֨י אָדָ֤ם אֶל־הַתִּֽמֹרָה֙ מִפּ֔וֹ וּפְנֵֽי־כְפִ֥יר אֶל־הַתִּֽמֹרָ֖ה מִפּ֑וֹ עָשׂ֥וּי אֶל־כָּל־הַבַּ֖יִת סָבִ֥יב׀ סָבִֽיב׃
+TOK: 0:וּפְנֵ֨י 1:אָדָ֤ם 2:אֶל־ 3:הַתִּֽמֹרָה֙ 4:מִפּ֔וֹ 5:וּפְנֵֽי־ 6:כְפִ֥יר 7:אֶל־ 8:הַתִּֽמֹרָ֖ה 9:מִפּ֑וֹ 10:עָשׂ֥וּי 11:אֶל־ 12:כָּל־ 13:הַבַּ֖יִת 14:סָבִ֥יב׀ 15:סָבִֽיב׃
+EN: the#0 face#0 of#0 a#0 man was#0 toward#0 the#1 palm#0 tree#0 on#0 one side#0, and the#2 face#1 of#1 a#1 young lion was#1 toward#1 the#3 palm#1 tree#1 on#1 the#4 other side#1. They were carved all the#5 way around the#6 temple.
+g 0 = the#0 face
+g 1 = of#0 a man
+g 2 = toward#0
+g 3 = the#1 palm tree
+g 4 = on#0 one side
+g 5 = and the face
+g 6 = of#1 a young lion
+g 7 = toward#1
+g 8 = the#3 palm tree
+g 9 = on#1 the other side
+g 10 = They were carved
+g 13 = the#6 temple
+g 12 = all the way
+g 14 15 = around
+s 11 = The locative preposition is implicit in the extent phrase.
+t was#0 = English supplies the first face copula.
+t was#1 = English supplies the second face copula.
+
+@ 41:20
+HE: מֵהָאָ֙רֶץ֙ עַד־מֵעַ֣ל הַפֶּ֔תַח הַכְּרוּבִ֥ים וְהַתִּֽמֹרִ֖ים עֲשׂוּיִ֑ם וְקִ֖יר הַׄהֵׄיׄכָֽׄלׄ׃
+TOK: 0:מֵהָאָ֙רֶץ֙ 1:עַד־ 2:מֵעַ֣ל 3:הַפֶּ֔תַח 4:הַכְּרוּבִ֥ים 5:וְהַתִּֽמֹרִ֖ים 6:עֲשׂוּיִ֑ם 7:וְקִ֖יר 8:הַׄהֵׄיׄכָֽׄלׄ׃
+EN: Cherubim and palm trees were carved on the#0 wall of the#1 outer sanctuary from the#2 floor to the#3 space above the#4 entrance.
+g 0 = from the floor
+g 1 = to
+g 2 = the#3 space above
+g 3 = the#4 entrance
+g 4 = Cherubim
+g 5 = and palm trees
+g 6 = were carved
+g 7 = on the wall
+g 8 = of the outer sanctuary
+
+@ 41:21
+HE: הַֽהֵיכָ֖ל מְזוּזַ֣ת רְבֻעָ֑ה וּפְנֵ֣י הַקֹּ֔דֶשׁ הַמַּרְאֶ֖ה כַּמַּרְאֶֽה׃
+TOK: 0:הַֽהֵיכָ֖ל 1:מְזוּזַ֣ת 2:רְבֻעָ֑ה 3:וּפְנֵ֣י 4:הַקֹּ֔דֶשׁ 5:הַמַּרְאֶ֖ה 6:כַּמַּרְאֶֽה׃
+EN: The outer sanctuary#0 had a rectangular doorframe#0, and the#0 doorframe#1 of the#1 sanctuary#1 was similar.
+g 0 = The outer sanctuary
+g 1 = doorframe#0
+g 3 = and the doorframe
+g 4 = of the sanctuary
+g 5 6 = similar
+g 2 = a rectangular
+t had = English supplies the sanctuary's possessive predicate.
+t was = English supplies the comparison copula.
+
+@ 41:22
+HE: הַמִּזְבֵּ֡חַ עֵ֣ץ שָׁלוֹשׁ֩ אַמּ֨וֹת גָּבֹ֜הַּ וְאָרְכּ֣וֹ שְׁתַּֽיִם־אַמּ֗וֹת וּמִקְצֹֽעוֹתָיו֙ ל֔וֹ וְאָרְכּ֥וֹ וְקִֽירֹתָ֖יו עֵ֑ץ וַיְדַבֵּ֣ר אֵלַ֔י זֶ֚ה הַשֻּׁלְחָ֔ן אֲשֶׁ֖ר לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:הַמִּזְבֵּ֡חַ 1:עֵ֣ץ 2:שָׁלוֹשׁ֩ 3:אַמּ֨וֹת 4:גָּבֹ֜הַּ 5:וְאָרְכּ֣וֹ 6:שְׁתַּֽיִם־ 7:אַמּ֗וֹת 8:וּמִקְצֹֽעוֹתָיו֙ 9:ל֔וֹ 10:וְאָרְכּ֥וֹ 11:וְקִֽירֹתָ֖יו 12:עֵ֑ץ 13:וַיְדַבֵּ֣ר 14:אֵלַ֔י 15:זֶ֚ה 16:הַשֻּׁלְחָ֔ן 17:אֲשֶׁ֖ר 18:לִפְנֵ֥י 19:יְהוָֽה׃
+EN: There was an altar of#0 wood#0 three cubits#0 high and#0 two cubits#1 square. Its corners, base, and#1 sides were of#1 wood#1. And the#0 man told me, “This is#0 the#1 table that is#1 before the#2 LORD.”
+g 1 = of#0 wood
+g 2 = three
+g 3 = cubits#0
+g 4 = high
+g 6 = two
+g 8 = Its corners
+g 11 = and#1 sides
+g 12 = of#1 wood
+g 13 = And the man told
+g 14 = me
+g 15 = This
+g 16 = the#1 table
+g 17 = that
+g 18 = before
+g 19 = the#2 LORD
+g 0 = an altar
+g 5 = and#0
+s 7 = ezek-41-22a: the registered neighbor is reserved for the added Greek width dimension.
+s 9 = English leaves the repetition of altar possession implicit after its corners.
+s 10 = ezek-41-22b: BSB follows Greek base in place of the second Hebrew length.
+t There was = English supplies the altar's existential predicate.
+t cubits#1 square = ezek-41-22a: the Greek width combined with the preceding length supports the description of a square.
+t base = ezek-41-22b: the printed base comes from the Greek reading.
+t were = English supplies the material copula.
+t is#0 = English supplies the identification copula.
+t is#1 = English supplies the table's location copula.
+
+@ 41:23
+HE: וּשְׁתַּ֧יִם דְּלָת֛וֹת לַֽהֵיכָ֖ל וְלַקֹּֽדֶשׁ׃
+TOK: 0:וּשְׁתַּ֧יִם 1:דְּלָת֛וֹת 2:לַֽהֵיכָ֖ל 3:וְלַקֹּֽדֶשׁ׃
+EN: Both the#0 outer sanctuary#0 and the#1 inner sanctuary#1 had double doors,
+g 1 = doors
+g 3 = and the inner sanctuary
+g 0 = double
+g 2 = the#0 outer sanctuary + had
+t Both = English supplies the distributive determiner.
+
+@ 41:24
+HE: וּשְׁתַּ֥יִם דְּלָת֖וֹת לַדְּלָת֑וֹת שְׁ֚תַּיִם מוּסַבּ֣וֹת דְּלָת֔וֹת שְׁ֚תַּיִם לְדֶ֣לֶת אֶחָ֔ת וּשְׁתֵּ֥י דְלָת֖וֹת לָאַחֶֽרֶת׃
+TOK: 0:וּשְׁתַּ֥יִם 1:דְּלָת֖וֹת 2:לַדְּלָת֑וֹת 3:שְׁ֚תַּיִם 4:מוּסַבּ֣וֹת 5:דְּלָת֔וֹת 6:שְׁ֚תַּיִם 7:לְדֶ֣לֶת 8:אֶחָ֔ת 9:וּשְׁתֵּ֥י 10:דְלָת֖וֹת 11:לָאַחֶֽרֶת׃
+EN: and#0 each door#0 had two#0 swinging panels#0. There were two#1 panels#1 for#0 one door#1 and#1 two#2 for#1 the other.
+g 4 = swinging
+g 7 = for#0 + door#1
+g 8 = one
+g 9 = and#1 two
+g 11 = for#1 the other
+g 0 = and#0 + two#0
+g 1 = panels#0
+g 2 = each door had // The dative noun supplies the possessor.
+g 6 = two#1
+s 3 = The repeated number is implicit after the first pair of panels.
+s 5 = The repeated leaf noun is implicit in the first swinging-panel phrase.
+s 10 = The final repetition of panels is implicit after the previous object.
+t There were = English supplies the existential construction.
+t panels#1 = English repeats the leaf noun after the second two.
+
+@ 41:25
+HE: וַעֲשׂוּיָ֨ה אֲלֵיהֶ֜ן אֶל־דַּלְת֤וֹת הַֽהֵיכָל֙ כְּרוּבִ֣ים וְתִֽמֹרִ֔ים כַּאֲשֶׁ֥ר עֲשׂוּיִ֖ם לַקִּיר֑וֹת וְעָ֥ב עֵ֛ץ אֶל־פְּנֵ֥י הָאוּלָ֖ם מֵהַחֽוּץ׃
+TOK: 0:וַעֲשׂוּיָ֨ה 1:אֲלֵיהֶ֜ן 2:אֶל־ 3:דַּלְת֤וֹת 4:הַֽהֵיכָל֙ 5:כְּרוּבִ֣ים 6:וְתִֽמֹרִ֔ים 7:כַּאֲשֶׁ֥ר 8:עֲשׂוּיִ֖ם 9:לַקִּיר֑וֹת 10:וְעָ֥ב 11:עֵ֛ץ 12:אֶל־ 13:פְּנֵ֥י 14:הָאוּלָ֖ם 15:מֵהַחֽוּץ׃
+EN: Cherubim and#0 palm trees like those on#0 the#0 walls were carved on#1 the#1 doors of#0 the#2 outer sanctuary, and#1 there was a wooden canopy outside, on#2 the#3 front of#1 the#4 portico.
+g 0 = were carved
+g 1 = on#1
+g 3 = the#1 doors
+g 4 = of#0 the outer sanctuary
+g 5 = Cherubim
+g 6 = and#0 palm trees
+g 7 = like those
+g 9 = on#0 the walls
+g 10 = and#1 + canopy
+g 12 = on#2
+g 13 = the#3 front
+g 14 = of#1 the portico
+g 15 = outside
+g 11 = a wooden
+s 2 = The second preposition is implicit after the first doorward connection.
+s 8 = The repeated making participle is implicit after the first carving verb.
+t there was = English supplies the existential construction.
+
+@ 41:26
+HE: וְחַלּוֹנִ֨ים אֲטֻמ֤וֹת וְתִֽמֹרִים֙ מִפּ֣וֹ וּמִפּ֔וֹ אֶל־כִּתְפ֖וֹת הָֽאוּלָ֑ם וְצַלְע֥וֹת הַבַּ֖יִת וְהָעֻבִּֽים׃
+TOK: 0:וְחַלּוֹנִ֨ים 1:אֲטֻמ֤וֹת 2:וְתִֽמֹרִים֙ 3:מִפּ֣וֹ 4:וּמִפּ֔וֹ 5:אֶל־ 6:כִּתְפ֖וֹת 7:הָֽאוּלָ֑ם 8:וְצַלְע֥וֹת 9:הַבַּ֖יִת 10:וְהָעֻבִּֽים׃
+EN: There were beveled windows and palm trees on the#0 sidewalls of#0 the#1 portico. The side rooms of#1 the#2 temple also had canopies.
+g 0 = windows
+g 2 = and palm trees
+g 5 = on
+g 6 = the#0 sidewalls
+g 7 = of#0 the portico
+g 8 = The side rooms
+g 9 = of#1 the temple
+g 1 = beveled
+g 10 = canopies
+s 3 4 = The paired locations are implicit in the plural sidewalls.
+t There were = English supplies the initial existential construction.
+t also had = English supplies the predicate of the side-room clause.

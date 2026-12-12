@@ -1,0 +1,515 @@
+# Old Testament BSB review: 1 Kings 19
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 19:1
+HE: וַיַּגֵּ֤ד אַחְאָב֙ לְאִיזֶ֔בֶל אֵ֛ת כָּל־אֲשֶׁ֥ר עָשָׂ֖ה אֵלִיָּ֑הוּ וְאֵ֨ת כָּל־אֲשֶׁ֥ר הָרַ֛ג אֶת־כָּל־הַנְּבִיאִ֖ים בֶּחָֽרֶב׃
+TOK: 0:וַיַּגֵּ֤ד 1:אַחְאָב֙ 2:לְאִיזֶ֔בֶל 3:אֵ֛ת 4:כָּל־ 5:אֲשֶׁ֥ר 6:עָשָׂ֖ה 7:אֵלִיָּ֑הוּ 8:וְאֵ֨ת 9:כָּל־ 10:אֲשֶׁ֥ר 11:הָרַ֛ג 12:אֶת־ 13:כָּל־ 14:הַנְּבִיאִ֖ים 15:בֶּחָֽרֶב׃
+EN: Now Ahab told Jezebel everything that Elijah had#0 done and how he had#1 killed all the#0 prophets with the#1 sword.
+g 0 = Now + told
+g 1 = Ahab
+g 2 = Jezebel
+g 4 = everything
+g 5 = that
+g 6 = had#0 done
+g 7 = Elijah
+g 11 = he had killed
+g 14 = the#0 prophets
+g 15 = with the sword
+g 8 = and
+g 10 = how
+g 13 = all
+s 3 12 = Direct-object markers.
+s 9 = The earlier everything and the following how carry the second quantifier.
+
+@ 19:2
+HE: וַתִּשְׁלַ֤ח אִיזֶ֙בֶל֙ מַלְאָ֔ךְ אֶל־אֵלִיָּ֖הוּ לֵאמֹ֑ר כֹּֽה־יַעֲשׂ֤וּן אֱלֹהִים֙ וְכֹ֣ה יוֹסִפ֔וּן כִּֽי־כָעֵ֤ת מָחָר֙ אָשִׂ֣ים אֶֽת־נַפְשְׁךָ֔ כְּנֶ֖פֶשׁ אַחַ֥ד מֵהֶֽם׃
+TOK: 0:וַתִּשְׁלַ֤ח 1:אִיזֶ֙בֶל֙ 2:מַלְאָ֔ךְ 3:אֶל־ 4:אֵלִיָּ֖הוּ 5:לֵאמֹ֑ר 6:כֹּֽה־ 7:יַעֲשׂ֤וּן 8:אֱלֹהִים֙ 9:וְכֹ֣ה 10:יוֹסִפ֔וּן 11:כִּֽי־ 12:כָעֵ֤ת 13:מָחָר֙ 14:אָשִׂ֣ים 15:אֶֽת־ 16:נַפְשְׁךָ֔ 17:כְּנֶ֖פֶשׁ 18:אַחַ֥ד 19:מֵהֶֽם׃
+EN: So Jezebel sent a messenger to Elijah, saying, “May the#0 gods deal with me, and ever so severely, if by this time tomorrow I do not make your life like the#1 lives of those you killed!”
+g 0 = So + sent
+g 1 = Jezebel
+g 2 = a messenger
+g 3 = to
+g 4 = Elijah
+g 5 = saying
+g 8 = the#0 gods
+g 11 = if
+g 12 = by this time
+g 13 = tomorrow
+g 16 = your life
+g 17 = like the lives
+g 6 7 = May + deal
+t with me = BSB states the object of the oath from context.
+g 9 10 = and ever so severely
+g 14 = I do + make
+s 15 = Direct-object marker.
+s 18 = The singular member is implicit in the English plural comparison.
+g 19 = of those
+t not = The English makes the negation implicit in the oath explicit.
+t you killed = BSB specifies the referent from 19:1.
+
+@ 19:3
+HE: וַיַּ֗רְא וַיָּ֙קָם֙ וַיֵּ֣לֶךְ אֶל־נַפְשׁ֔וֹ וַיָּבֹ֕א בְּאֵ֥ר שֶׁ֖בַע אֲשֶׁ֣ר לִֽיהוּדָ֑ה וַיַּנַּ֥ח אֶֽת־נַעֲר֖וֹ שָֽׁם׃
+TOK: 0:וַיַּ֗רְא 1:וַיָּ֙קָם֙ 2:וַיֵּ֣לֶךְ 3:אֶל־ 4:נַפְשׁ֔וֹ 5:וַיָּבֹ֕א 6:בְּאֵ֥ר 7:שֶׁ֖בַע 8:אֲשֶׁ֣ר 9:לִֽיהוּדָ֑ה 10:וַיַּנַּ֥ח 11:אֶֽת־ 12:נַעֲר֖וֹ 13:שָֽׁם׃
+EN: And Elijah was afraid and ran for his#0 life. When he#0 came to Beersheba in Judah, he#1 left his#1 servant there,
+g 2 = and ran
+g 3 = for
+g 4 = his#0 life
+g 5 = When he came
+g 6 7 = to Beersheba
+g 9 = in Judah
+g 10 = he#1 left
+g 12 = his#1 servant
+g 13 = there
+s 0 = The installed verb of seeing differs from the reading at 1kgs-19-3.
+s 1 = The preliminary rising is implicit in the flight.
+s 8 = The relative particle is implicit in the location expression.
+s 11 = Direct-object marker.
+t And Elijah was afraid = BSB prints the fear reading recorded at 1kgs-19-3.
+
+@ 19:4
+HE: וְהֽוּא־הָלַ֤ךְ בַּמִּדְבָּר֙ דֶּ֣רֶךְ י֔וֹם וַיָּבֹ֕א וַיֵּ֕שֶׁב תַּ֖חַת רֹ֣תֶם אחת וַיִּשְׁאַ֤ל אֶת־נַפְשׁוֹ֙ לָמ֔וּת וַיֹּ֣אמֶר׀ רַ֗ב עַתָּ֤ה יְהוָה֙ קַ֣ח נַפְשִׁ֔י כִּֽי־לֹא־ט֥וֹב אָנֹכִ֖י מֵאֲבֹתָֽי׃
+TOK: 0:וְהֽוּא־ 1:הָלַ֤ךְ 2:בַּמִּדְבָּר֙ 3:דֶּ֣רֶךְ 4:י֔וֹם 5:וַיָּבֹ֕א 6:וַיֵּ֕שֶׁב 7:תַּ֖חַת 8:רֹ֣תֶם 9:אחת 10:וַיִּשְׁאַ֤ל 11:אֶת־ 12:נַפְשׁוֹ֙ 13:לָמ֔וּת 14:וַיֹּ֣אמֶר׀ 15:רַ֗ב 16:עַתָּ֤ה 17:יְהוָה֙ 18:קַ֣ח 19:נַפְשִׁ֔י 20:כִּֽי־ 21:לֹא־ 22:ט֥וֹב 23:אָנֹכִ֖י 24:מֵאֲבֹתָֽי׃
+EN: while he#0 himself traveled on a#0 day’s journey into the wilderness. He sat down under a#1 broom tree and prayed that he#1 might die. “I#0 have had enough, LORD,” he#2 said. “Take my#0 life, for I#1 am no better than my#1 fathers.”
+g 0 = while he himself
+g 2 = into the wilderness
+g 3 = journey
+g 4 = a#0 day’s
+g 6 = He sat down
+g 7 = under
+g 8 = broom tree
+g 9 = a#1
+g 10 = and prayed
+g 13 = might die
+g 14 = he#2 said
+g 17 = LORD
+g 18 = Take
+g 19 = my#0 life
+g 20 = for
+g 21 = no
+g 22 = better
+g 23 = I#1
+g 24 = than my fathers
+g 1 = traveled on
+g 15 = enough
+s 5 = The coming is implicit in sitting down.
+s 11 = Direct-object marker.
+s 12 = The life noun is implicit in the reference to his dying.
+s 16 = The time adverb is implicit with the current state of sufficiency.
+t that he = BSB supplies the clause subject and conjunction.
+t I#0 have had = BSB supplies the predicate construction of the exclamation.
+t am = BSB supplies the copula.
+
+@ 19:5
+HE: וַיִּשְׁכַּב֙ וַיִּישַׁ֔ן תַּ֖חַת רֹ֣תֶם אֶחָ֑ד וְהִנֵּֽה־זֶ֤ה מַלְאָךְ֙ נֹגֵ֣עַ בּ֔וֹ וַיֹּ֥אמֶר ל֖וֹ ק֥וּם אֱכֽוֹל׃
+TOK: 0:וַיִּשְׁכַּב֙ 1:וַיִּישַׁ֔ן 2:תַּ֖חַת 3:רֹ֣תֶם 4:אֶחָ֑ד 5:וְהִנֵּֽה־ 6:זֶ֤ה 7:מַלְאָךְ֙ 8:נֹגֵ֣עַ 9:בּ֔וֹ 10:וַיֹּ֥אמֶר 11:ל֖וֹ 12:ק֥וּם 13:אֱכֽוֹל׃
+EN: Then he lay down under the broom tree and#0 fell asleep.  Suddenly an angel touched him and#1 said, “Get up and#2 eat.”
+g 0 = Then he lay down
+g 1 = and#0 fell asleep
+g 2 = under
+g 3 = the broom tree
+g 7 = an angel
+g 8 = touched
+g 9 = him
+g 10 = and#1 said
+g 12 = Get up
+s 4 = The previous verse already identifies the broom tree.
+g 5 6 = Suddenly
+g 13 = eat
+s 11 = The recipient is implicit in the command.
+t and#2 = BSB coordinates the two unjoined commands.
+
+@ 19:6
+HE: וַיַּבֵּ֕ט וְהִנֵּ֧ה מְרַאֲשֹׁתָ֛יו עֻגַ֥ת רְצָפִ֖ים וְצַפַּ֣חַת מָ֑יִם וַיֹּ֣אכַל וַיֵּ֔שְׁתְּ וַיָּ֖שָׁב וַיִּשְׁכָּֽב׃
+TOK: 0:וַיַּבֵּ֕ט 1:וְהִנֵּ֧ה 2:מְרַאֲשֹׁתָ֛יו 3:עֻגַ֥ת 4:רְצָפִ֖ים 5:וְצַפַּ֣חַת 6:מָ֑יִם 7:וַיֹּ֣אכַל 8:וַיֵּ֔שְׁתְּ 9:וַיָּ֖שָׁב 10:וַיִּשְׁכָּֽב׃
+EN: And he#0 looked around, and#0 there by his head was a#0 cake of#0 bread baked over hot coals, and#1 a#1 jar of#1 water. So he#1 ate and#2 drank and#3 lay down again.
+g 0 = And he looked around
+g 1 = and#0 there
+g 2 = by his head
+g 3 = a#0 cake of bread
+g 4 = baked over hot coals
+g 5 = and#1 a jar
+g 6 = of#1 water
+g 7 = So he ate
+g 8 = and#2 drank
+g 9 = and#3 + again
+g 10 = lay down
+t was = BSB supplies the copula.
+
+@ 19:7
+HE: וַיָּשָׁב֩ מַלְאַ֨ךְ יְהוָ֤ה׀ שֵׁנִית֙ וַיִּגַּע־בּ֔וֹ וַיֹּ֖אמֶר ק֣וּם אֱכֹ֑ל כִּ֛י רַ֥ב מִמְּךָ֖ הַדָּֽרֶךְ׃
+TOK: 0:וַיָּשָׁב֩ 1:מַלְאַ֨ךְ 2:יְהוָ֤ה׀ 3:שֵׁנִית֙ 4:וַיִּגַּע־ 5:בּ֔וֹ 6:וַיֹּ֖אמֶר 7:ק֣וּם 8:אֱכֹ֑ל 9:כִּ֛י 10:רַ֥ב 11:מִמְּךָ֖ 12:הַדָּֽרֶךְ׃
+EN: A second time the#0 angel of the#1 LORD returned and#0 touched him, saying, “Get up and#1 eat, or the#2 journey will be too much for you.”
+g 0 = returned
+g 1 = the#0 angel
+g 2 = of the LORD
+g 4 = and#0 touched
+g 5 = him
+g 6 = saying
+g 7 = Get up
+g 11 = for you
+g 3 = A second time
+g 8 = eat
+g 9 = or
+g 10 = too much
+g 12 = the#2 journey
+t and#1 = BSB coordinates the two unjoined commands.
+t will be = BSB supplies the future copula.
+
+@ 19:8
+HE: וַיָּ֖קָם וַיֹּ֣אכַל וַיִּשְׁתֶּ֑ה וַיֵּ֜לֶךְ בְּכֹ֣חַ׀ הָאֲכִילָ֣ה הַהִ֗יא אַרְבָּעִ֥ים יוֹם֙ וְאַרְבָּעִ֣ים לַ֔יְלָה עַ֛ד הַ֥ר הָאֱלֹהִ֖ים חֹרֵֽב׃
+TOK: 0:וַיָּ֖קָם 1:וַיֹּ֣אכַל 2:וַיִּשְׁתֶּ֑ה 3:וַיֵּ֜לֶךְ 4:בְּכֹ֣חַ׀ 5:הָאֲכִילָ֣ה 6:הַהִ֗יא 7:אַרְבָּעִ֥ים 8:יוֹם֙ 9:וְאַרְבָּעִ֣ים 10:לַ֔יְלָה 11:עַ֛ד 12:הַ֥ר 13:הָאֱלֹהִ֖ים 14:חֹרֵֽב׃
+EN: So he#0 got up and#0 ate and#1 drank. And strengthened by that food, he#1 walked forty#0 days and#2 forty#1 nights until he#2 reached Horeb, the mountain of God.
+g 0 = So he got up
+g 1 = and#0 ate
+g 2 = and#1 drank
+g 5 = food
+g 7 = forty#0
+g 8 = days
+g 9 = and#2 forty
+g 10 = nights
+g 12 = the mountain
+g 13 = of God
+g 14 = Horeb
+g 3 = And + he#1 walked
+g 4 = strengthened by
+g 6 = that
+g 11 = until
+t he#2 reached = BSB supplies the destination verb.
+
+@ 19:9
+HE: וַיָּבֹא־שָׁ֥ם אֶל־הַמְּעָרָ֖ה וַיָּ֣לֶן שָׁ֑ם וְהִנֵּ֤ה דְבַר־יְהוָה֙ אֵלָ֔יו וַיֹּ֣אמֶר ל֔וֹ מַה־לְּךָ֥ פֹ֖ה אֵלִיָּֽהוּ׃
+TOK: 0:וַיָּבֹא־ 1:שָׁ֥ם 2:אֶל־ 3:הַמְּעָרָ֖ה 4:וַיָּ֣לֶן 5:שָׁ֑ם 6:וְהִנֵּ֤ה 7:דְבַר־ 8:יְהוָה֙ 9:אֵלָ֔יו 10:וַיֹּ֣אמֶר 11:ל֔וֹ 12:מַה־ 13:לְּךָ֥ 14:פֹ֖ה 15:אֵלִיָּֽהוּ׃
+EN: There Elijah#0 entered a cave and spent the#0 night. And the#1 word of the#2 LORD came to him, saying, “What are you doing here, Elijah#1?”
+g 0 = entered
+g 3 = a cave
+g 4 = and spent the night
+g 6 = And
+g 7 = the#1 word
+g 8 = of the LORD
+g 10 = saying
+g 12 = What
+g 13 = are you doing
+g 14 = here
+g 15 = Elijah#1
+g 1 = There
+s 2 = Entered takes the cave as its direct object.
+s 5 = BSB states the second occurrence of there once.
+g 9 = to him
+s 11 = The recipient of the speech is implicit.
+t came = BSB supplies the motion verb.
+t Elijah#0 = BSB names the subject of entered from context.
+
+@ 19:10
+HE: וַיֹּאמֶר֩ קַנֹּ֨א קִנֵּ֜אתִי לַיהוָ֣ה׀ אֱלֹהֵ֣י צְבָא֗וֹת כִּֽי־עָזְב֤וּ בְרִֽיתְךָ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֶת־מִזְבְּחֹתֶ֣יךָ הָרָ֔סוּ וְאֶת־נְבִיאֶ֖יךָ הָרְג֣וּ בֶחָ֑רֶב וָֽאִוָּתֵ֤ר אֲנִי֙ לְבַדִּ֔י וַיְבַקְשׁ֥וּ אֶת־נַפְשִׁ֖י לְקַחְתָּֽהּ׃
+TOK: 0:וַיֹּאמֶר֩ 1:קַנֹּ֨א 2:קִנֵּ֜אתִי 3:לַיהוָ֣ה׀ 4:אֱלֹהֵ֣י 5:צְבָא֗וֹת 6:כִּֽי־ 7:עָזְב֤וּ 8:בְרִֽיתְךָ֙ 9:בְּנֵ֣י 10:יִשְׂרָאֵ֔ל 11:אֶת־ 12:מִזְבְּחֹתֶ֣יךָ 13:הָרָ֔סוּ 14:וְאֶת־ 15:נְבִיאֶ֖יךָ 16:הָרְג֣וּ 17:בֶחָ֑רֶב 18:וָֽאִוָּתֵ֤ר 19:אֲנִי֙ 20:לְבַדִּ֔י 21:וַיְבַקְשׁ֥וּ 22:אֶת־ 23:נַפְשִׁ֖י 24:לְקַחְתָּֽהּ׃
+EN: “I#0 have#0 been very zealous for the#0 LORD, the#1 God of Hosts,” he replied, “but the#2 Israelites have#1 forsaken Your#0 covenant, torn down Your#1 altars, and#0 killed Your#2 prophets with the#3 sword. I#1 am the#4 only one left, and#1 they are seeking my life as well.”
+g 0 = he replied
+g 1 2 = I#0 have been very zealous
+g 3 = for the LORD
+g 4 = the#1 God
+g 5 = of Hosts
+g 6 = but
+g 7 = have#1 forsaken
+g 8 = Your#0 covenant
+g 12 = Your#1 altars
+g 13 = torn down
+g 15 = Your#2 prophets
+g 17 = with the sword
+g 18 = left
+g 19 = I#1
+g 21 = and#1 they are seeking
+g 9 10 = the#2 Israelites
+g 14 = and#0
+g 16 = killed
+g 20 = the#4 only one
+g 23 = my life
+s 11 22 = Direct-object markers.
+s 24 = Taking the life is implicit in the description of seeking it.
+t am = BSB supplies the auxiliary for the state of being left.
+t as well = BSB adds the additive link to the previously killed prophets.
+
+@ 19:11
+HE: וַיֹּ֗אמֶר צֵ֣א וְעָמַדְתָּ֣ בָהָר֮ לִפְנֵ֣י יְהוָה֒ וְהִנֵּ֧ה יְהוָ֣ה עֹבֵ֗ר וְר֣וּחַ גְּדוֹלָ֡ה וְחָזָ֞ק מְפָרֵק֩ הָרִ֨ים וּמְשַׁבֵּ֤ר סְלָעִים֙ לִפְנֵ֣י יְהוָ֔ה לֹ֥א בָר֖וּחַ יְהוָ֑ה וְאַחַ֤ר הָר֨וּחַ רַ֔עַשׁ לֹ֥א בָרַ֖עַשׁ יְהוָֽה׃
+TOK: 0:וַיֹּ֗אמֶר 1:צֵ֣א 2:וְעָמַדְתָּ֣ 3:בָהָר֮ 4:לִפְנֵ֣י 5:יְהוָה֒ 6:וְהִנֵּ֧ה 7:יְהוָ֣ה 8:עֹבֵ֗ר 9:וְר֣וּחַ 10:גְּדוֹלָ֡ה 11:וְחָזָ֞ק 12:מְפָרֵק֩ 13:הָרִ֨ים 14:וּמְשַׁבֵּ֤ר 15:סְלָעִים֙ 16:לִפְנֵ֣י 17:יְהוָ֔ה 18:לֹ֥א 19:בָר֖וּחַ 20:יְהוָ֑ה 21:וְאַחַ֤ר 22:הָר֨וּחַ 23:רַ֔עַשׁ 24:לֹ֥א 25:בָרַ֖עַשׁ 26:יְהוָֽה׃
+EN: Then the#0 LORD#0 said, “Go out and#0 stand on the#1 mountain before#0 the#2 LORD#1. Behold, the#3 LORD#2 is about to pass by.”  And a great and#1 mighty wind#0 tore into the#4 mountains and#2 shattered the#5 rocks before#1 the#6 LORD#3, but#0 the#7 LORD#4 was#0 not#0 in#0 the#8 wind#1.  After the#9 wind#2 there was#1 an earthquake#0, but#1 the#10 LORD#5 was#2 not#1 in#1 the#11 earthquake#1.
+g 0 = Then + said
+g 1 = Go out
+g 2 = and#0 stand
+g 3 = on the mountain
+g 4 = before#0
+g 5 = the#2 LORD
+g 6 = Behold
+g 7 = the#3 LORD
+g 8 = is about to pass by
+g 11 = and#1 mighty
+g 12 = tore into
+g 13 = the#4 mountains
+g 14 = and#2 shattered
+g 15 = the#5 rocks
+g 16 = before#1
+g 17 = the#6 LORD
+g 19 = in#0 the wind
+g 21 = After
+g 22 = the#9 wind
+g 25 = in#1 the earthquake
+g 9 = And + wind#0
+g 10 = a great
+g 18 = not#0
+g 20 = the#7 LORD
+g 23 = an earthquake
+g 24 = not#1
+g 26 = the#10 LORD
+t the#0 LORD = BSB names the first speaker from context.
+t but#0 = BSB supplies the adversative link.
+t but#1 = BSB supplies the adversative link.
+t was#0 = BSB supplies the copula in the wind clause.
+t there was = BSB supplies the earthquake's existential predicate.
+t was#2 = BSB supplies the copula in the earthquake clause.
+
+@ 19:12
+HE: וְאַחַ֤ר הָרַ֙עַשׁ֙ אֵ֔שׁ לֹ֥א בָאֵ֖שׁ יְהוָ֑ה וְאַחַ֣ר הָאֵ֔שׁ ק֖וֹל דְּמָמָ֥ה דַקָּֽה׃
+TOK: 0:וְאַחַ֤ר 1:הָרַ֙עַשׁ֙ 2:אֵ֔שׁ 3:לֹ֥א 4:בָאֵ֖שׁ 5:יְהוָ֑ה 6:וְאַחַ֣ר 7:הָאֵ֔שׁ 8:ק֖וֹל 9:דְּמָמָ֥ה 10:דַקָּֽה׃
+EN: After the#0 earthquake there was#0 a#0 fire#0, but the#1 LORD was#1 not in the#2 fire#1.  And after the#3 fire#2 came a#1 still, small voice.
+g 0 = After
+g 1 = the#0 earthquake
+g 6 = And after
+g 7 = the#3 fire
+g 10 = small
+g 2 = a#0 fire
+g 3 = not
+g 4 = in the fire
+g 5 = the#1 LORD
+g 8 = a#1 + voice
+g 9 = still
+t but = BSB supplies the adversative link.
+t there was = BSB supplies the existential predicate.
+t was#1 = BSB supplies the copula.
+t came = BSB supplies a verb for the voice.
+
+@ 19:13
+HE: וַיְהִ֣י׀ כִּשְׁמֹ֣עַ אֵלִיָּ֗הוּ וַיָּ֤לֶט פָּנָיו֙ בְּאַדַּרְתּ֔וֹ וַיֵּצֵ֕א וַֽיַּעֲמֹ֖ד פֶּ֣תַח הַמְּעָרָ֑ה וְהִנֵּ֤ה אֵלָיו֙ ק֔וֹל וַיֹּ֕אמֶר מַה־לְּךָ֥ פֹ֖ה אֵלִיָּֽהוּ׃
+TOK: 0:וַיְהִ֣י׀ 1:כִּשְׁמֹ֣עַ 2:אֵלִיָּ֗הוּ 3:וַיָּ֤לֶט 4:פָּנָיו֙ 5:בְּאַדַּרְתּ֔וֹ 6:וַיֵּצֵ֕א 7:וַֽיַּעֲמֹ֖ד 8:פֶּ֣תַח 9:הַמְּעָרָ֑ה 10:וְהִנֵּ֤ה 11:אֵלָיו֙ 12:ק֔וֹל 13:וַיֹּ֕אמֶר 14:מַה־ 15:לְּךָ֥ 16:פֹ֖ה 17:אֵלִיָּֽהוּ׃
+EN: When Elijah#0 heard it, he wrapped his#0 face in his#1 cloak and#0 went out and#1 stood at the#0 mouth of the#1 cave. Suddenly a voice came to him and#2 said, “What are you doing here, Elijah#1?”
+g 3 = he wrapped
+g 4 = his#0 face
+g 5 = in his cloak
+g 6 = and#0 went out
+g 9 = of the cave
+g 10 = Suddenly
+g 11 = to him
+g 12 = a voice
+g 13 = and#2 said
+g 14 = What
+g 15 = are you doing
+g 16 = here
+g 17 = Elijah#1
+g 1 = When + heard
+g 2 = Elijah#0
+g 7 = and#1 stood at
+g 8 = the#0 mouth
+s 0 = The opening narrative expression is implicit in the time clause.
+t it = BSB supplies the object of heard.
+t came = BSB supplies the verb of motion.
+
+@ 19:14
+HE: וַיֹּאמֶר֩ קַנֹּ֨א קִנֵ֜אתִי לַיהוָ֣ה׀ אֱלֹהֵ֣י צְבָא֗וֹת כִּֽי־עָזְב֤וּ בְרִֽיתְךָ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֶת־מִזְבְּחֹתֶ֣יךָ הָרָ֔סוּ וְאֶת־נְבִיאֶ֖יךָ הָרְג֣וּ בֶחָ֑רֶב וָאִוָּתֵ֤ר אֲנִי֙ לְבַדִּ֔י וַיְבַקְשׁ֥וּ אֶת־נַפְשִׁ֖י לְקַחְתָּֽהּ׃
+TOK: 0:וַיֹּאמֶר֩ 1:קַנֹּ֨א 2:קִנֵ֜אתִי 3:לַיהוָ֣ה׀ 4:אֱלֹהֵ֣י 5:צְבָא֗וֹת 6:כִּֽי־ 7:עָזְב֤וּ 8:בְרִֽיתְךָ֙ 9:בְּנֵ֣י 10:יִשְׂרָאֵ֔ל 11:אֶת־ 12:מִזְבְּחֹתֶ֣יךָ 13:הָרָ֔סוּ 14:וְאֶת־ 15:נְבִיאֶ֖יךָ 16:הָרְג֣וּ 17:בֶחָ֑רֶב 18:וָאִוָּתֵ֤ר 19:אֲנִי֙ 20:לְבַדִּ֔י 21:וַיְבַקְשׁ֥וּ 22:אֶת־ 23:נַפְשִׁ֖י 24:לְקַחְתָּֽהּ׃
+EN: “I#0 have#0 been very zealous for the#0 LORD, the#1 God of Hosts,” he replied, “but the#2 Israelites have#1 forsaken Your#0 covenant, torn down Your#1 altars, and#0 killed Your#2 prophets with the#3 sword. I#1 am the#4 only one left, and#1 they are seeking my life as well.”
+g 0 = he replied
+g 1 2 = I#0 have been very zealous
+g 3 = for the LORD
+g 4 = the#1 God
+g 5 = of Hosts
+g 6 = but
+g 7 = have#1 forsaken
+g 8 = Your#0 covenant
+g 12 = Your#1 altars
+g 13 = torn down
+g 15 = Your#2 prophets
+g 17 = with the sword
+g 18 = left
+g 19 = I#1
+g 21 = and#1 they are seeking
+g 9 10 = the#2 Israelites
+g 14 = and#0
+g 16 = killed
+g 20 = the#4 only one
+g 23 = my life
+s 11 22 = Direct-object markers.
+s 24 = Taking the life is implicit in the description of seeking it.
+t am = BSB supplies the auxiliary for the state of being left.
+t as well = BSB adds the additive link to the previously killed prophets.
+
+@ 19:15
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֵלָ֔יו לֵ֛ךְ שׁ֥וּב לְדַרְכְּךָ֖ מִדְבַּ֣רָה דַמָּ֑שֶׂק וּבָ֗אתָ וּמָשַׁחְתָּ֧ אֶת־חֲזָאֵ֛ל לְמֶ֖לֶךְ עַל־אֲרָֽם׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֵלָ֔יו 3:לֵ֛ךְ 4:שׁ֥וּב 5:לְדַרְכְּךָ֖ 6:מִדְבַּ֣רָה 7:דַמָּ֑שֶׂק 8:וּבָ֗אתָ 9:וּמָשַׁחְתָּ֧ 10:אֶת־ 11:חֲזָאֵ֛ל 12:לְמֶ֖לֶךְ 13:עַל־ 14:אֲרָֽם׃
+EN: Then the#0 LORD said to#0 him, “Go back by the#1 way you#0 came, and go to#1 the#2 Desert of Damascus. When you#1 arrive, you#2 are to#2 anoint Hazael as king over Aram.
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to#0 him
+g 4 = back
+g 7 = of Damascus
+g 8 = When you arrive
+g 9 = you#2 are to anoint
+g 11 = Hazael
+g 12 = as king
+g 13 = over
+g 14 = Aram
+g 3 = Go + go
+g 5 = by the way
+g 6 = to#1 the Desert
+s 10 = Direct-object marker.
+t you#0 came = BSB explains which way is meant.
+t and = BSB supplies the connective in the repeated English motion clause.
+
+@ 19:16
+HE: וְאֵת֙ יֵה֣וּא בֶן־נִמְשִׁ֔י תִּמְשַׁ֥ח לְמֶ֖לֶךְ עַל־יִשְׂרָאֵ֑ל וְאֶת־אֱלִישָׁ֤ע בֶּן־שָׁפָט֙ מֵאָבֵ֣ל מְחוֹלָ֔ה תִּמְשַׁ֥ח לְנָבִ֖יא תַּחְתֶּֽיךָ׃
+TOK: 0:וְאֵת֙ 1:יֵה֣וּא 2:בֶן־ 3:נִמְשִׁ֔י 4:תִּמְשַׁ֥ח 5:לְמֶ֖לֶךְ 6:עַל־ 7:יִשְׂרָאֵ֑ל 8:וְאֶת־ 9:אֱלִישָׁ֤ע 10:בֶּן־ 11:שָׁפָט֙ 12:מֵאָבֵ֣ל 13:מְחוֹלָ֔ה 14:תִּמְשַׁ֥ח 15:לְנָבִ֖יא 16:תַּחְתֶּֽיךָ׃
+EN: You are also to#0 anoint Jehu son#0 of#0 Nimshi as#0 king over Israel and Elisha son#1 of#1 Shaphat from Abel-meholah to#1 succeed you as#1 prophet.
+g 1 = Jehu
+g 2 = son#0
+g 3 = of#0 Nimshi
+g 5 = as#0 king
+g 6 = over
+g 7 = Israel
+g 8 = and
+g 9 = Elisha
+g 10 = son#1
+g 11 = of#1 Shaphat
+g 12 13 = from Abel-meholah
+g 15 = as#1 prophet
+g 16 = to#1 succeed you
+g 0 = also
+g 4 = You are + to#0 anoint
+s 14 = BSB states the repeated anointing verb once.
+
+@ 19:17
+HE: וְהָיָ֗ה הַנִּמְלָ֛ט מֵחֶ֥רֶב חֲזָאֵ֖ל יָמִ֣ית יֵה֑וּא וְהַנִּמְלָ֛ט מֵחֶ֥רֶב יֵה֖וּא יָמִ֥ית אֱלִישָֽׁע׃
+TOK: 0:וְהָיָ֗ה 1:הַנִּמְלָ֛ט 2:מֵחֶ֥רֶב 3:חֲזָאֵ֖ל 4:יָמִ֣ית 5:יֵה֑וּא 6:וְהַנִּמְלָ֛ט 7:מֵחֶ֥רֶב 8:יֵה֖וּא 9:יָמִ֥ית 10:אֱלִישָֽׁע׃
+EN: Then Jehu#0 will#0 put#0 to#0 death#0 whoever#0 escapes#0 the#0 sword#0 of#0 Hazael, and Elisha will#1 put#1 to#1 death#1 whoever#1 escapes#1 the#1 sword#1 of#1 Jehu#1.
+g 0 = Then
+g 1 = whoever#0 escapes
+g 3 = of#0 Hazael
+g 4 = will#0 put to death
+g 5 = Jehu#0
+g 6 = and + whoever#1 escapes
+g 8 = of#1 Jehu
+g 9 = will#1 put to death
+g 10 = Elisha
+g 2 = the#0 sword
+g 7 = the#1 sword
+
+@ 19:18
+HE: וְהִשְׁאַרְתִּ֥י בְיִשְׂרָאֵ֖ל שִׁבְעַ֣ת אֲלָפִ֑ים כָּל־הַבִּרְכַּ֗יִם אֲשֶׁ֤ר לֹֽא־כָֽרְעוּ֙ לַבַּ֔עַל וְכָ֨ל־הַפֶּ֔ה אֲשֶׁ֥ר לֹֽא־נָשַׁ֖ק לֽוֹ׃
+TOK: 0:וְהִשְׁאַרְתִּ֥י 1:בְיִשְׂרָאֵ֖ל 2:שִׁבְעַ֣ת 3:אֲלָפִ֑ים 4:כָּל־ 5:הַבִּרְכַּ֗יִם 6:אֲשֶׁ֤ר 7:לֹֽא־ 8:כָֽרְעוּ֙ 9:לַבַּ֔עַל 10:וְכָ֨ל־ 11:הַפֶּ֔ה 12:אֲשֶׁ֥ר 13:לֹֽא־ 14:נָשַׁ֖ק 15:לֽוֹ׃
+EN: Nevertheless, I have#0 reserved seven thousand in Israel—all whose#0 knees have#1 not#0 bowed to Baal and whose#1 mouths have#2 not#1 kissed him.”
+g 0 = Nevertheless, I have reserved
+g 1 = in Israel
+g 4 = all
+g 5 = knees
+g 6 = whose#0
+g 9 = to Baal
+g 11 = mouths
+g 15 = him
+g 2 3 = seven thousand
+g 7 = not#0
+g 8 = have#1 + bowed
+g 10 = and
+g 12 = whose#1
+g 13 = not#1
+g 14 = have#2 + kissed
+
+@ 19:19
+HE: וַיֵּ֣לֶךְ מִ֠שָּׁם וַיִּמְצָ֞א אֶת־אֱלִישָׁ֤ע בֶּן־שָׁפָט֙ וְה֣וּא חֹרֵ֔שׁ שְׁנֵים־עָשָׂ֤ר צְמָדִים֙ לְפָנָ֔יו וְה֖וּא בִּשְׁנֵ֣ים הֶעָשָׂ֑ר וַיַּעֲבֹ֤ר אֵלִיָּ֙הוּ֙ אֵלָ֔יו וַיַּשְׁלֵ֥ךְ אַדַּרְתּ֖וֹ אֵלָֽיו׃
+TOK: 0:וַיֵּ֣לֶךְ 1:מִ֠שָּׁם 2:וַיִּמְצָ֞א 3:אֶת־ 4:אֱלִישָׁ֤ע 5:בֶּן־ 6:שָׁפָט֙ 7:וְה֣וּא 8:חֹרֵ֔שׁ 9:שְׁנֵים־ 10:עָשָׂ֤ר 11:צְמָדִים֙ 12:לְפָנָ֔יו 13:וְה֖וּא 14:בִּשְׁנֵ֣ים 15:הֶעָשָׂ֑ר 16:וַיַּעֲבֹ֤ר 17:אֵלִיָּ֙הוּ֙ 18:אֵלָ֔יו 19:וַיַּשְׁלֵ֥ךְ 20:אַדַּרְתּ֖וֹ 21:אֵלָֽיו׃
+EN: So Elijah#0 departed and#0 found Elisha son of#0 Shaphat. He was#0 plowing with#0 twelve teams of#1 oxen, and#1 he was#1 with#1 the twelfth team. Elijah#1 passed by him#0 and#2 threw his cloak around him#1.
+g 2 = and#0 found
+g 4 = Elisha
+g 5 = son
+g 6 = of#0 Shaphat
+g 7 = He
+g 8 = was#0 plowing
+g 13 = and#1 he
+g 16 = passed
+g 17 = Elijah#1
+g 18 = by him
+g 19 = and#2 threw
+g 20 = his cloak
+g 21 = around him
+g 0 = So + departed
+g 9 10 = twelve
+g 11 = teams of oxen
+g 12 = with#0
+g 14 15 = with#1 the twelfth
+s 1 = BSB leaves the point of departure implicit.
+s 3 = Direct-object marker.
+t Elijah#0 = BSB names the subject of departed from context.
+t was#1 = BSB supplies the copula.
+t team = BSB specifies the unit of the ordinal.
+
+@ 19:20
+HE: וַיַּעֲזֹ֣ב אֶת־הַבָּקָ֗ר וַיָּ֙רָץ֙ אַחֲרֵ֣י אֵֽלִיָּ֔הוּ וַיֹּ֗אמֶר אֶשְּׁקָה־נָּא֙ לְאָבִ֣י וּלְאִמִּ֔י וְאֵלְכָ֖ה אַחֲרֶ֑יךָ וַיֹּ֤אמֶר לוֹ֙ לֵ֣ךְ שׁ֔וּב כִּ֥י מֶה־עָשִׂ֖יתִי לָֽךְ׃
+TOK: 0:וַיַּעֲזֹ֣ב 1:אֶת־ 2:הַבָּקָ֗ר 3:וַיָּ֙רָץ֙ 4:אַחֲרֵ֣י 5:אֵֽלִיָּ֔הוּ 6:וַיֹּ֗אמֶר 7:אֶשְּׁקָה־ 8:נָּא֙ 9:לְאָבִ֣י 10:וּלְאִמִּ֔י 11:וְאֵלְכָ֖ה 12:אַחֲרֶ֑יךָ 13:וַיֹּ֤אמֶר 14:לוֹ֙ 15:לֵ֣ךְ 16:שׁ֔וּב 17:כִּ֥י 18:מֶה־ 19:עָשִׂ֖יתִי 20:לָֽךְ׃
+EN: So Elisha left the oxen, ran after Elijah#0, and#0 said, “Please let me kiss my father and#1 mother goodbye, and#2 then I#0 will follow you#0.”  “Go on back,” Elijah#1 replied, “for what have I#1 done to you#1?”
+g 2 = the oxen
+g 3 = ran
+g 4 = after
+g 5 = Elijah#0
+g 6 = and#0 said
+g 7 = let me kiss
+g 8 = Please
+g 9 = my father
+g 13 = replied
+g 15 = Go on
+g 16 = back
+g 17 = for
+g 18 = what
+g 19 = have I done
+g 20 = to you
+g 0 = So + left
+g 10 = and#1 mother
+g 11 = and#2 then I will
+g 12 = follow you
+s 1 = Direct-object marker.
+s 14 = The recipient of the reply is implicit.
+t Elisha = BSB names the subject of left from context.
+t goodbye = BSB specifies the purpose of the kiss.
+t Elijah#1 = BSB names the subject of replied from context.
+
+@ 19:21
+HE: וַיָּ֨שָׁב מֵאַחֲרָ֜יו וַיִּקַּ֣ח אֶת־צֶ֧מֶד הַבָּקָ֣ר וַיִּזְבָּחֵ֗הוּ וּבִכְלִ֤י הַבָּקָר֙ בִּשְּׁלָ֣ם הַבָּשָׂ֔ר וַיִּתֵּ֥ן לָעָ֖ם וַיֹּאכֵ֑לוּ וַיָּ֗קָם וַיֵּ֛לֶךְ אַחֲרֵ֥י אֵלִיָּ֖הוּ וַיְשָׁרְתֵֽהוּ׃
+TOK: 0:וַיָּ֨שָׁב 1:מֵאַחֲרָ֜יו 2:וַיִּקַּ֣ח 3:אֶת־ 4:צֶ֧מֶד 5:הַבָּקָ֣ר 6:וַיִּזְבָּחֵ֗הוּ 7:וּבִכְלִ֤י 8:הַבָּקָר֙ 9:בִּשְּׁלָ֣ם 10:הַבָּשָׂ֔ר 11:וַיִּתֵּ֥ן 12:לָעָ֖ם 13:וַיֹּאכֵ֑לוּ 14:וַיָּ֗קָם 15:וַיֵּ֛לֶךְ 16:אַחֲרֵ֥י 17:אֵלִיָּ֖הוּ 18:וַיְשָׁרְתֵֽהוּ׃
+EN: So Elisha turned back from him, took his pair of oxen, and#0 slaughtered them. With the#0 oxen’s equipment, he#0 cooked the#1 meat and#1 gave it to#0 the#2 people, and#2 they ate. Then he#1 set out to#1 follow and#3 serve Elijah.
+g 0 = So + turned back
+g 1 = from him
+g 2 = took
+g 5 = of oxen
+g 6 = and#0 slaughtered them
+g 9 = he#0 cooked
+g 10 = the#1 meat
+g 11 = and#1 gave
+g 13 = and#2 they ate
+g 14 = Then he set out
+g 17 = Elijah
+g 18 = and#3 serve
+g 4 = pair
+g 7 = With + equipment
+g 8 = the#0 oxen’s
+g 12 = to#0 the people
+g 15 16 = to#1 follow
+s 3 = Direct-object marker.
+t Elisha = BSB names the subject of turned back from context.
+t his = BSB supplies the possessor of the pair.
+t it = BSB supplies the object of gave.

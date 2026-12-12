@@ -1,0 +1,387 @@
+# Old Testament BSB review: 2 Chronicles 8
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 8:1
+HE: וַיְהִ֞י מִקֵּ֣ץ׀ עֶשְׂרִ֣ים שָׁנָ֗ה אֲשֶׁ֨ר בָּנָ֧ה שְׁלֹמֹ֛ה אֶת־בֵּ֥ית יְהוָ֖ה וְאֶת־בֵּיתֽוֹ׃
+TOK: 0:וַיְהִ֞י 1:מִקֵּ֣ץ׀ 2:עֶשְׂרִ֣ים 3:שָׁנָ֗ה 4:אֲשֶׁ֨ר 5:בָּנָ֧ה 6:שְׁלֹמֹ֛ה 7:אֶת־ 8:בֵּ֥ית 9:יְהוָ֖ה 10:וְאֶת־ 11:בֵּיתֽוֹ׃
+EN: Now at the#0 end of#0 the#1 twenty years during which Solomon had built the#2 house of#1 the#3 LORD and his own palace,
+g 0 = Now
+g 3 = years
+g 4 = during which
+g 5 = had built
+g 6 = Solomon
+g 8 = the#2 house
+g 9 = of#1 the LORD
+g 10 = and
+g 11 = his own palace
+g 1 = at the end of
+g 2 = the#1 twenty
+s 7 = Direct-object marker without separate English wording.
+
+@ 8:2
+HE: וְהֶעָרִ֗ים אֲשֶׁ֨ר נָתַ֤ן חוּרָם֙ לִשְׁלֹמֹ֔ה בָּנָ֥ה שְׁלֹמֹ֖ה אֹתָ֑ם וַיּ֥וֹשֶׁב שָׁ֖ם אֶת־בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְהֶעָרִ֗ים 1:אֲשֶׁ֨ר 2:נָתַ֤ן 3:חוּרָם֙ 4:לִשְׁלֹמֹ֔ה 5:בָּנָ֥ה 6:שְׁלֹמֹ֖ה 7:אֹתָ֑ם 8:וַיּ֥וֹשֶׁב 9:שָׁ֖ם 10:אֶת־ 11:בְּנֵ֥י 12:יִשְׂרָאֵֽל׃
+EN: Solomon rebuilt the cities Hiram had given him and settled Israelites there.
+g 0 = the cities
+g 2 = had given
+g 3 = Hiram
+g 5 = rebuilt
+g 8 = and settled
+g 9 = there
+g 4 = him
+g 6 = Solomon
+g 11 12 = Israelites
+s 1 = The BSB omits the relative particle before Hiram had given him.
+s 7 = The BSB states the cities as the direct object without a resumed pronoun.
+s 10 = Direct-object marker without separate English wording.
+
+@ 8:3
+HE: וַיֵּ֤לֶךְ שְׁלֹמֹה֙ חֲמָ֣ת צוֹבָ֔ה וַיֶּחֱזַ֖ק עָלֶֽיהָ׃
+TOK: 0:וַיֵּ֤לֶךְ 1:שְׁלֹמֹה֙ 2:חֲמָ֣ת 3:צוֹבָ֔ה 4:וַיֶּחֱזַ֖ק 5:עָלֶֽיהָ׃
+EN: Then Solomon went to Hamath-zobah and captured it.
+g 1 = Solomon
+g 4 = and captured
+g 5 = it
+g 0 = Then + went to
+g 2 3 = Hamath-zobah
+
+@ 8:4
+HE: וַיִּ֥בֶן אֶת־תַּדְמֹ֖ר בַּמִּדְבָּ֑ר וְאֵת֙ כָּל־עָרֵ֣י הַֽמִּסְכְּנ֔וֹת אֲשֶׁ֥ר בָּנָ֖ה בַּחֲמָֽת׃
+TOK: 0:וַיִּ֥בֶן 1:אֶת־ 2:תַּדְמֹ֖ר 3:בַּמִּדְבָּ֑ר 4:וְאֵת֙ 5:כָּל־ 6:עָרֵ֣י 7:הַֽמִּסְכְּנ֔וֹת 8:אֲשֶׁ֥ר 9:בָּנָ֖ה 10:בַּחֲמָֽת׃
+EN: He built#0 Tadmor in#0 the#0 wilderness, in#1 addition to all the#1 store cities that he had built#1 in#2 Hamath.
+g 0 = He built
+g 2 = Tadmor
+g 3 = in#0 the wilderness
+g 6 = cities
+g 7 = the#1 store
+g 8 = that
+g 9 = he had built
+g 10 = in#2 Hamath
+g 4 = in#1 addition to
+g 5 = all
+s 1 = Direct-object marker without separate English wording.
+
+@ 8:5
+HE: וַיִּ֜בֶן אֶת־בֵּ֤ית חוֹרוֹן֙ הָֽעֶלְי֔וֹן וְאֶת־בֵּ֥ית חוֹר֖וֹן הַתַּחְתּ֑וֹן עָרֵ֣י מָצ֔וֹר חוֹמ֖וֹת דְּלָתַ֥יִם וּבְרִֽיחַ׃
+TOK: 0:וַיִּ֜בֶן 1:אֶת־ 2:בֵּ֤ית 3:חוֹרוֹן֙ 4:הָֽעֶלְי֔וֹן 5:וְאֶת־ 6:בֵּ֥ית 7:חוֹר֖וֹן 8:הַתַּחְתּ֑וֹן 9:עָרֵ֣י 10:מָצ֔וֹר 11:חוֹמ֖וֹת 12:דְּלָתַ֥יִם 13:וּבְרִֽיחַ׃
+EN: He rebuilt Upper and#0 Lower Beth-horon as fortified cities with walls, gates, and#1 bars,
+g 0 = He rebuilt
+g 4 = Upper
+g 9 = cities
+g 10 = as fortified
+g 11 = with walls
+g 12 = gates
+g 13 = and#1 bars
+g 5 = and#0
+g 6 7 = Beth-horon
+g 8 = Lower
+s 1 = Direct-object marker without separate English wording.
+s 2 3 = The BSB states Beth-horon once for both locations.
+
+@ 8:6
+HE: וְאֶֽת־בַּעֲלָ֗ת וְאֵ֨ת כָּל־עָרֵ֤י הַֽמִּסְכְּנוֹת֙ אֲשֶׁ֣ר הָי֣וּ לִשְׁלֹמֹ֔ה וְאֵת֙ כָּל־עָרֵ֣י הָרֶ֔כֶב וְאֵ֖ת עָרֵ֣י הַפָּרָשִׁ֑ים וְאֵ֣ת׀ כָּל־חֵ֣שֶׁק שְׁלֹמֹ֗ה אֲשֶׁ֤ר חָשַׁק֙ לִבְנ֤וֹת בִּירֽוּשָׁלִַ֙ם֙ וּבַלְּבָנ֔וֹן וּבְכֹ֖ל אֶ֥רֶץ מֶמְשַׁלְתּֽוֹ׃
+TOK: 0:וְאֶֽת־ 1:בַּעֲלָ֗ת 2:וְאֵ֨ת 3:כָּל־ 4:עָרֵ֤י 5:הַֽמִּסְכְּנוֹת֙ 6:אֲשֶׁ֣ר 7:הָי֣וּ 8:לִשְׁלֹמֹ֔ה 9:וְאֵת֙ 10:כָּל־ 11:עָרֵ֣י 12:הָרֶ֔כֶב 13:וְאֵ֖ת 14:עָרֵ֣י 15:הַפָּרָשִׁ֑ים 16:וְאֵ֣ת׀ 17:כָּל־ 18:חֵ֣שֶׁק 19:שְׁלֹמֹ֗ה 20:אֲשֶׁ֤ר 21:חָשַׁק֙ 22:לִבְנ֤וֹת 23:בִּירֽוּשָׁלִַ֙ם֙ 24:וּבַלְּבָנ֔וֹן 25:וּבְכֹ֖ל 26:אֶ֥רֶץ 27:מֶמְשַׁלְתּֽוֹ׃
+EN: as#0 well as#1 Baalath, all#0 the#0 store cities#0 that belonged to#0 Solomon, and#0 all#1 the#1 cities#1 for his#0 chariots and#1 horses—whatever he desired to#1 build in Jerusalem, Lebanon, and#2 throughout the#2 land of his#1 dominion.
+g 0 = as#0 well as
+g 1 = Baalath
+g 3 = all#0
+g 4 = cities#0
+g 5 = the#0 store
+g 6 = that
+g 9 = and#0
+g 10 = all#1
+g 11 = the#1 cities
+g 13 = and#1
+g 15 = horses
+g 19 = he
+g 21 = desired
+g 22 = to#1 build
+g 23 = in Jerusalem
+g 24 = Lebanon
+g 25 = and#2 throughout
+g 26 = the#2 land
+g 27 = of his dominion
+g 7 = belonged
+g 8 = to#0 Solomon
+g 12 = for + chariots
+g 17 18 = whatever
+s 2 16 = The BSB does not repeat these list coordinators.
+s 14 = The BSB states cities once for both troops.
+s 20 = The relative particle is implicit in whatever he desired.
+t his#0 = English expresses the ownership of the chariots from context.
+
+@ 8:7
+HE: כָּל־הָ֠עָם הַנּוֹתָ֨ר מִן־הַחִתִּ֜י וְהָאֱמֹרִ֤י וְהַפְּרִזִּי֙ וְהַחִוִּ֣י וְהַיְבוּסִ֔י אֲשֶׁ֛ר לֹ֥א מִיִּשְׂרָאֵ֖ל הֵֽמָּה׃
+TOK: 0:כָּל־ 1:הָ֠עָם 2:הַנּוֹתָ֨ר 3:מִן־ 4:הַחִתִּ֜י 5:וְהָאֱמֹרִ֤י 6:וְהַפְּרִזִּי֙ 7:וְהַחִוִּ֣י 8:וְהַיְבוּסִ֔י 9:אֲשֶׁ֛ר 10:לֹ֥א 11:מִיִּשְׂרָאֵ֖ל 12:הֵֽמָּה׃
+EN: As for all the#0 people#0 who#0 remained of the#1 Hittites, Amorites, Perizzites, Hivites, and Jebusites (the#2 people#1 who#1 were not Israelites)—
+g 0 = As for all
+g 1 = the#0 people
+g 2 = who#0 remained
+g 3 = of
+g 4 = the#1 Hittites
+g 5 = Amorites
+g 6 = Perizzites
+g 7 = Hivites
+g 8 = and Jebusites
+g 11 = Israelites
+g 9 = who#1
+g 10 = not
+g 12 = were
+t the#2 people = English restates the identity of the preceding group.
+
+@ 8:8
+HE: מִן־בְּנֵיהֶ֗ם אֲשֶׁ֨ר נוֹתְר֤וּ אַחֲרֵיהֶם֙ בָּאָ֔רֶץ אֲשֶׁ֥ר לֹֽא־כִלּ֖וּם בְּנֵ֣י יִשְׂרָאֵ֑ל וַיַּעֲלֵ֤ם שְׁלֹמֹה֙ לְמַ֔ס עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:מִן־ 1:בְּנֵיהֶ֗ם 2:אֲשֶׁ֨ר 3:נוֹתְר֤וּ 4:אַחֲרֵיהֶם֙ 5:בָּאָ֔רֶץ 6:אֲשֶׁ֥ר 7:לֹֽא־ 8:כִלּ֖וּם 9:בְּנֵ֣י 10:יִשְׂרָאֵ֑ל 11:וַיַּעֲלֵ֤ם 12:שְׁלֹמֹה֙ 13:לְמַ֔ס 14:עַ֖ד 15:הַיּ֥וֹם 16:הַזֶּֽה׃
+EN: their descendants who remained in the#0 land, those whom the#1 Israelites were unable to#0 destroy—Solomon conscripted these people to#1 be forced laborers, as they are to#2 this day.
+g 1 = their descendants
+g 2 = who
+g 3 = remained
+g 5 = in the land
+g 6 = those whom
+g 11 = conscripted these people
+g 12 = Solomon
+g 13 = to#1 be forced laborers
+g 7 8 = were unable to destroy
+g 9 10 = the#1 Israelites
+g 14 = to#2
+g 15 = day
+g 16 = this
+s 0 = In English the descendants are in apposition to the previous verse's people.
+s 4 = English says the descendants remained without specifying after whom.
+t as they are = English supplies a finite phrase to show that the situation continued.
+
+@ 8:9
+HE: וּמִן־בְּנֵי֙ יִשְׂרָאֵ֔ל אֲ֠שֶׁר לֹא־נָתַ֧ן שְׁלֹמֹ֛ה לַעֲבָדִ֖ים לִמְלַאכְתּ֑וֹ כִּי־הֵ֜מָּה אַנְשֵׁ֤י מִלְחָמָה֙ וְשָׂרֵ֣י שָׁלִישָׁ֔יו וְשָׂרֵ֥י רִכְבּ֖וֹ וּפָרָשָֽׁיו׃
+TOK: 0:וּמִן־ 1:בְּנֵי֙ 2:יִשְׂרָאֵ֔ל 3:אֲ֠שֶׁר 4:לֹא־ 5:נָתַ֧ן 6:שְׁלֹמֹ֛ה 7:לַעֲבָדִ֖ים 8:לִמְלַאכְתּ֑וֹ 9:כִּי־ 10:הֵ֜מָּה 11:אַנְשֵׁ֤י 12:מִלְחָמָה֙ 13:וְשָׂרֵ֣י 14:שָׁלִישָׁ֔יו 15:וְשָׂרֵ֥י 16:רִכְבּ֖וֹ 17:וּפָרָשָֽׁיו׃
+EN: But Solomon did not consign any of#0 the#0 Israelites to slave labor, because they were his#0 men of#1 war, his#1 officers and#0 captains, and#1 the#1 commanders of#2 his#2 chariots and#2 cavalry.
+g 6 = Solomon
+g 7 = to slave
+g 8 = labor
+g 9 = because
+g 10 = they
+g 12 = of#1 war
+g 15 = and#1 the commanders
+g 16 = of#2 his chariots
+g 17 = and#2 cavalry
+g 0 = But + any of
+g 1 2 = the#0 Israelites
+g 4 5 = did not consign
+g 11 = men
+g 13 = and#0 captains
+g 14 = his#1 officers
+s 3 = The BSB does not introduce Israelites with a relative particle.
+t were = English supplies a finite copula for the description.
+t his#0 = The soldiers' relationship to Solomon is inferred from context.
+
+@ 8:10
+HE: וְאֵ֨לֶּה שָׂרֵ֧י הנציבים אֲשֶׁר־לַמֶּ֥לֶךְ שְׁלֹמֹ֖ה חֲמִשִּׁ֣ים וּמָאתָ֑יִם הָרֹדִ֖ים בָּעָֽם׃
+TOK: 0:וְאֵ֨לֶּה 1:שָׂרֵ֧י 2:הנציבים 3:אֲשֶׁר־ 4:לַמֶּ֥לֶךְ 5:שְׁלֹמֹ֖ה 6:חֲמִשִּׁ֣ים 7:וּמָאתָ֑יִם 8:הָרֹדִ֖ים 9:בָּעָֽם׃
+EN: They were also the chief officers for King Solomon: 250 supervisors.
+g 1 = the chief
+g 4 = for King
+g 5 = Solomon
+g 8 = supervisors
+g 0 = They + also
+g 2 = officers // Written הנציבים; qere הַנִּצָּבִים gives the appointed officials.
+g 6 7 = 250
+s 3 = The BSB gives the officers' service relationship directly.
+s 9 = The BSB names the supervisors without repeating the group under their charge.
+t were = English supplies a finite copula for the identification.
+
+@ 8:11
+HE: וְאֶת־בַּת־פַּרְעֹ֗ה הֶעֱלָ֤ה שְׁלֹמֹה֙ מֵעִ֣יר דָּוִ֔יד לַבַּ֖יִת אֲשֶׁ֣ר בָּֽנָה־לָ֑הּ כִּ֣י אָמַ֗ר לֹא־תֵשֵׁ֨ב אִשָּׁ֥ה לִי֙ בְּבֵית֙ דָּוִ֣יד מֶֽלֶךְ־יִשְׂרָאֵ֔ל כִּי־קֹ֣דֶשׁ הֵ֔מָּה אֲשֶׁר־בָּֽאָ֥ה אֲלֵיהֶ֖ם אֲר֥וֹן יְהוָֽה׃
+TOK: 0:וְאֶת־ 1:בַּת־ 2:פַּרְעֹ֗ה 3:הֶעֱלָ֤ה 4:שְׁלֹמֹה֙ 5:מֵעִ֣יר 6:דָּוִ֔יד 7:לַבַּ֖יִת 8:אֲשֶׁ֣ר 9:בָּֽנָה־ 10:לָ֑הּ 11:כִּ֣י 12:אָמַ֗ר 13:לֹא־ 14:תֵשֵׁ֨ב 15:אִשָּׁ֥ה 16:לִי֙ 17:בְּבֵית֙ 18:דָּוִ֣יד 19:מֶֽלֶךְ־ 20:יִשְׂרָאֵ֔ל 21:כִּי־ 22:קֹ֣דֶשׁ 23:הֵ֔מָּה 24:אֲשֶׁר־ 25:בָּֽאָ֥ה 26:אֲלֵיהֶ֖ם 27:אֲר֥וֹן 28:יְהוָֽה׃
+EN: Solomon brought the#0 daughter of#0 Pharaoh up from the#1 City of#1 David#0 to the#2 palace he#0 had built for her. For he#1 said, “My wife must not live in the#3 house of#2 David#1 king of#3 Israel, because the#4 places the#5 ark of#4 the#6 LORD has entered are holy.”
+g 1 = the#0 daughter
+g 2 = of#0 Pharaoh
+g 4 = Solomon
+g 6 = of#1 David
+g 7 = to the palace
+g 9 = he#0 had built
+g 10 = for her
+g 11 = For
+g 12 = he#1 said
+g 13 = must not
+g 14 = live
+g 17 = in the house
+g 18 = of#2 David
+g 19 = king
+g 20 = of#3 Israel
+g 21 = because
+g 22 = holy
+g 25 = has entered
+g 27 = the#5 ark
+g 28 = of#4 the LORD
+g 3 = brought + up
+g 5 = from the City
+g 15 = wife
+g 16 = My
+g 23 24 = the#4 places + are // The pronoun and relative clause designate the places of the ark's entry.
+s 0 = The object marker and its initial coordinator have no separate English wording.
+s 8 = English omits the relative particle in he had built.
+s 26 = English entered makes the movement toward the places explicit without a separate to them.
+
+@ 8:12
+HE: אָ֣ז הֶעֱלָ֧ה שְׁלֹמֹ֛ה עֹל֖וֹת לַיהוָ֑ה עַ֚ל מִזְבַּ֣ח יְהוָ֔ה אֲשֶׁ֥ר בָּנָ֖ה לִפְנֵ֥י הָאוּלָֽם׃
+TOK: 0:אָ֣ז 1:הֶעֱלָ֧ה 2:שְׁלֹמֹ֛ה 3:עֹל֖וֹת 4:לַיהוָ֑ה 5:עַ֚ל 6:מִזְבַּ֣ח 7:יְהוָ֔ה 8:אֲשֶׁ֥ר 9:בָּנָ֖ה 10:לִפְנֵ֥י 11:הָאוּלָֽם׃
+EN: At that time Solomon offered burnt offerings to the#0 LORD#0 on the#1 altar of#0 the#2 LORD#1 he had built in front of#1 the#3 portico.
+g 0 = At that time
+g 1 = offered
+g 2 = Solomon
+g 3 = burnt offerings
+g 4 = to the LORD
+g 5 = on
+g 6 = the#1 altar
+g 7 = of#0 the LORD
+g 9 = he had built
+g 10 = in front of
+g 11 = the#3 portico
+s 8 = The BSB omits the relative particle before he had built.
+
+@ 8:13
+HE: וּבִדְבַר־י֣וֹם בְּי֗וֹם לְהַעֲלוֹת֙ כְּמִצְוַ֣ת מֹשֶׁ֔ה לַשַּׁבָּתוֹת֙ וְלֶ֣חֳדָשִׁ֔ים וְלַמּ֣וֹעֲד֔וֹת שָׁל֥וֹשׁ פְּעָמִ֖ים בַּשָּׁנָ֑ה בְּחַ֧ג הַמַּצּ֛וֹת וּבְחַ֥ג הַשָּׁבֻע֖וֹת וּבְחַ֥ג הַסֻּכּֽוֹת׃
+TOK: 0:וּבִדְבַר־ 1:י֣וֹם 2:בְּי֗וֹם 3:לְהַעֲלוֹת֙ 4:כְּמִצְוַ֣ת 5:מֹשֶׁ֔ה 6:לַשַּׁבָּתוֹת֙ 7:וְלֶ֣חֳדָשִׁ֔ים 8:וְלַמּ֣וֹעֲד֔וֹת 9:שָׁל֥וֹשׁ 10:פְּעָמִ֖ים 11:בַּשָּׁנָ֑ה 12:בְּחַ֧ג 13:הַמַּצּ֛וֹת 14:וּבְחַ֥ג 15:הַשָּׁבֻע֖וֹת 16:וּבְחַ֥ג 17:הַסֻּכּֽוֹת׃
+EN: He observed the#0 daily requirement for#0 offerings according to the#1 commandment of#0 Moses for#1 Sabbaths, New Moons, and#0 the#2 three annual appointed feasts—the#3 Feast#0 of#1 Unleavened Bread, the#4 Feast#1 of#2 Weeks, and#1 the#5 Feast#2 of#3 Tabernacles.
+g 3 = for#0 offerings
+g 4 = according to the commandment
+g 5 = of#0 Moses
+g 6 = for#1 Sabbaths
+g 7 = New Moons
+g 8 = and#0 + appointed feasts
+g 11 = annual
+g 12 = the#3 Feast
+g 13 = of#1 Unleavened Bread
+g 14 = the#4 Feast
+g 15 = of#2 Weeks
+g 16 = and#1 the Feast
+g 17 = of#3 Tabernacles
+g 0 = the#0 + requirement
+g 1 2 = daily
+g 9 10 = the#2 three
+t He observed = English supplies a finite verb to carry the prior description into this verse.
+
+@ 8:14
+HE: וַיַּעֲמֵ֣ד כְּמִשְׁפַּ֣ט דָּֽוִיד־אָ֠בִיו אֶת־מַחְלְק֨וֹת הַכֹּהֲנִ֜ים עַל־עֲבֹדָתָ֗ם וְהַלְוִיִּ֣ם עַל־מִ֠שְׁמְרוֹתָם לְהַלֵּ֨ל וּלְשָׁרֵ֜ת נֶ֤גֶד הַכֹּֽהֲנִים֙ לִדְבַר־י֣וֹם בְּיוֹמ֔וֹ וְהַשּׁוֹעֲרִ֥ים בְּמַחְלְקוֹתָ֖ם לְשַׁ֣עַר וָשָׁ֑עַר כִּ֣י כֵ֔ן מִצְוַ֖ת דָּוִ֥יד אִישׁ־הָאֱלֹהִֽים׃
+TOK: 0:וַיַּעֲמֵ֣ד 1:כְּמִשְׁפַּ֣ט 2:דָּֽוִיד־ 3:אָ֠בִיו 4:אֶת־ 5:מַחְלְק֨וֹת 6:הַכֹּהֲנִ֜ים 7:עַל־ 8:עֲבֹדָתָ֗ם 9:וְהַלְוִיִּ֣ם 10:עַל־ 11:מִ֠שְׁמְרוֹתָם 12:לְהַלֵּ֨ל 13:וּלְשָׁרֵ֜ת 14:נֶ֤גֶד 15:הַכֹּֽהֲנִים֙ 16:לִדְבַר־ 17:י֣וֹם 18:בְּיוֹמ֔וֹ 19:וְהַשּׁוֹעֲרִ֥ים 20:בְּמַחְלְקוֹתָ֖ם 21:לְשַׁ֣עַר 22:וָשָׁ֑עַר 23:כִּ֣י 24:כֵ֔ן 25:מִצְוַ֖ת 26:דָּוִ֥יד 27:אִישׁ־ 28:הָאֱלֹהִֽים׃
+EN: In keeping with the#0 ordinances of#0 his father David#0, Solomon appointed#0 the#1 divisions#0 of#1 the#2 priests#0 over their#0 service, and#0 the#3 Levites for#0 their#1 duties to#0 offer praise and#1 to#1 minister before the#4 priests#1 according to#2 the#5 daily requirement. He also appointed#1 gatekeepers by their#2 divisions#1 at each gate, for#1 this had been the#6 command of#2 David#1, the#7 man of#3 God.
+g 1 = In keeping with the ordinances
+g 2 = David#0
+g 3 = of#0 his father
+g 5 = the#1 divisions
+g 6 = of#1 the priests
+g 7 = over
+g 8 = their#0 service
+g 9 = and#0 the Levites
+g 10 = for#0
+g 11 = their#1 duties
+g 12 = to#0 offer praise
+g 13 = and#1 to minister
+g 14 = before
+g 15 = the#4 priests
+g 20 = by their divisions
+g 21 22 = at each gate
+g 23 = for#1
+g 24 = this
+g 26 = of#2 David
+g 27 = the#7 man
+g 28 = of#3 God
+g 0 = appointed#0 + appointed#1
+g 16 = according to + requirement
+g 17 18 = the#5 daily
+g 19 = also + gatekeepers
+g 25 = the#6 command
+s 4 = Direct-object marker without separate English wording.
+t Solomon = English names the subject carried from the preceding verses.
+t He = The BSB repeats the implicit subject with the appointment of gatekeepers.
+t had been = English supplies a finite copula for the explanation.
+
+@ 8:15
+HE: וְלֹ֣א סָרוּ֩ מִצְוַ֨ת הַמֶּ֜לֶךְ עַל־הַכֹּהֲנִ֧ים וְהַלְוִיִּ֛ם לְכָל־דָּבָ֖ר וְלָאֹצָרֽוֹת׃
+TOK: 0:וְלֹ֣א 1:סָרוּ֩ 2:מִצְוַ֨ת 3:הַמֶּ֜לֶךְ 4:עַל־ 5:הַכֹּהֲנִ֧ים 6:וְהַלְוִיִּ֛ם 7:לְכָל־ 8:דָּבָ֖ר 9:וְלָאֹצָרֽוֹת׃
+EN: They did not turn aside from the#0 king’s command regarding the#1 priests or#0 the#2 Levites or#1 any matter concerning the#3 treasuries.
+g 4 = regarding
+g 5 = the#1 priests
+g 6 = or#0 the Levites
+g 8 = matter
+g 0 1 = They did not turn aside
+g 2 = from + command
+g 3 = the#0 king’s
+g 7 = any
+g 9 = concerning the treasuries
+t or#1 = English supplies the disjunction that introduces the final category.
+
+@ 8:16
+HE: וַתִּכֹּן֙ כָּל־מְלֶ֣אכֶת שְׁלֹמֹ֔ה עַד־הַיּ֛וֹם מוּסַ֥ד בֵּית־יְהוָ֖ה וְעַד־כְּלֹת֑וֹ שָׁלֵ֖ם בֵּ֥ית יְהוָֽה׃
+TOK: 0:וַתִּכֹּן֙ 1:כָּל־ 2:מְלֶ֣אכֶת 3:שְׁלֹמֹ֔ה 4:עַד־ 5:הַיּ֛וֹם 6:מוּסַ֥ד 7:בֵּית־ 8:יְהוָ֖ה 9:וְעַד־ 10:כְּלֹת֑וֹ 11:שָׁלֵ֖ם 12:בֵּ֥ית 13:יְהוָֽה׃
+EN: Thus all the#0 work of#0 Solomon was#0 carried out, from the#1 day the#2 foundation was#1 laid for the#3 house#0 of#1 the#4 LORD#0 until it was#2 finished. So the#5 house#1 of#2 the#6 LORD#1 was#3 completed.
+g 2 = the#0 work
+g 3 = of#0 Solomon
+g 6 = the#2 foundation + laid
+g 7 = for the house
+g 8 = of#1 the LORD
+g 9 = until
+g 10 = it was finished
+g 11 = completed
+g 13 = of#2 the LORD
+g 0 = Thus + was#0 carried out
+g 1 = all
+g 12 = the#5 house
+s 4 5 = Registered 2chr-8-16, where the BSB prints the Septuagint's from the day in place of Hebrew until the day.
+t from the day = Registered 2chr-8-16, where the BSB follows the Septuagint.
+t So = English marks the summary clause as a consequence.
+t was#1 = English supplies a finite auxiliary in the foundation clause.
+t was#3 = English supplies a finite auxiliary in the summary of completion.
+
+@ 8:17
+HE: אָז֩ הָלַ֨ךְ שְׁלֹמֹ֜ה לְעֶצְיֽוֹן־גֶּ֧בֶר וְאֶל־אֵיל֛וֹת עַל־שְׂפַ֥ת הַיָּ֖ם בְּאֶ֥רֶץ אֱדֽוֹם׃
+TOK: 0:אָז֩ 1:הָלַ֨ךְ 2:שְׁלֹמֹ֜ה 3:לְעֶצְיֽוֹן־ 4:גֶּ֧בֶר 5:וְאֶל־ 6:אֵיל֛וֹת 7:עַל־ 8:שְׂפַ֥ת 9:הַיָּ֖ם 10:בְּאֶ֥רֶץ 11:אֱדֽוֹם׃
+EN: Then Solomon went to#0 Ezion-geber and to#1 Eloth on the coast of Edom.
+g 0 = Then
+g 1 = went
+g 2 = Solomon
+g 3 4 = to#0 Ezion-geber
+g 5 = and to
+g 6 = Eloth
+g 7 = on
+g 8 9 = the coast
+g 10 = of
+g 11 = Edom
+
+@ 8:18
+HE: וַיִּֽשְׁלַֽח־לוֹ֩ חוּרָ֨ם בְּיַד־עֲבָדָ֜יו אוניות וַעֲבָדִים֮ י֣וֹדְעֵי יָם֒ וַיָּבֹ֜אוּ עִם־עַבְדֵ֤י שְׁלֹמֹה֙ אוֹפִ֔ירָה וַיִּקְח֣וּ מִשָּׁ֔ם אַרְבַּע־מֵא֥וֹת וַחֲמִשִּׁ֖ים כִּכַּ֣ר זָהָ֑ב וַיָּבִ֖יאוּ אֶל־הַמֶּ֥לֶךְ שְׁלֹמֹֽה׃
+TOK: 0:וַיִּֽשְׁלַֽח־ 1:לוֹ֩ 2:חוּרָ֨ם 3:בְּיַד־ 4:עֲבָדָ֜יו 5:אוניות 6:וַעֲבָדִים֮ 7:י֣וֹדְעֵי 8:יָם֒ 9:וַיָּבֹ֜אוּ 10:עִם־ 11:עַבְדֵ֤י 12:שְׁלֹמֹה֙ 13:אוֹפִ֔ירָה 14:וַיִּקְח֣וּ 15:מִשָּׁ֔ם 16:אַרְבַּע־ 17:מֵא֥וֹת 18:וַחֲמִשִּׁ֖ים 19:כִּכַּ֣ר 20:זָהָ֑ב 21:וַיָּבִ֖יאוּ 22:אֶל־ 23:הַמֶּ֥לֶךְ 24:שְׁלֹמֹֽה׃
+EN: So Hiram sent him ships captained by his servants#0, along with#0 crews of#0 experienced sailors. They went with#1 Solomon’s servants#1 to#0 Ophir and acquired from there 450 talents of#1 gold, which they delivered to#1 King Solomon.
+g 0 = So + sent
+g 1 = him
+g 2 = Hiram
+g 3 = captained by
+g 4 = his servants
+g 6 = along with crews
+g 9 = They went
+g 10 = with#1
+g 11 = servants#1
+g 12 = Solomon’s
+g 13 = to#0 Ophir
+g 14 = and acquired
+g 15 = from there
+g 19 = talents
+g 20 = of#1 gold
+g 21 = which they delivered
+g 22 = to#1
+g 23 = King
+g 24 = Solomon
+g 5 = ships // Written אוניות; qere אֳנִיּוֹת denotes the same ships.
+g 7 8 = of#0 experienced sailors
+g 16 17 18 = 450

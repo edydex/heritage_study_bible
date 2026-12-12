@@ -1,0 +1,356 @@
+# Old Testament BSB review: Job 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: אַחֲרֵי־כֵ֗ן פָּתַ֤ח אִיּוֹב֙ אֶת־פִּ֔יהוּ וַיְקַלֵּ֖ל אֶת־יוֹמֽוֹ׃
+TOK: 0:אַחֲרֵי־ 1:כֵ֗ן 2:פָּתַ֤ח 3:אִיּוֹב֙ 4:אֶת־ 5:פִּ֔יהוּ 6:וַיְקַלֵּ֖ל 7:אֶת־ 8:יוֹמֽוֹ׃
+EN: After this, Job opened his#0 mouth and cursed the day of his#1 birth.
+g 0 = After
+g 1 = this
+g 2 = opened
+g 3 = Job
+g 5 = his#0 mouth
+g 6 = and cursed
+g 8 = the day
+s 4 7 = unrendered direct-object markers
+t of his birth = explicit rendering of his day
+
+@ 3:2
+HE: וַיַּ֥עַן אִיּ֗וֹב וַיֹּאמַֽר׃
+TOK: 0:וַיַּ֥עַן 1:אִיּ֗וֹב 2:וַיֹּאמַֽר׃
+EN: And this is what he said:
+g 1 = he
+g 2 = said
+g 0 = And
+t this is what = English speech frame for the two Hebrew speech verbs
+
+@ 3:3
+HE: יֹ֣אבַד י֭וֹם אִוָּ֣לֶד בּ֑וֹ וְהַלַּ֥יְלָה אָ֝מַ֗ר הֹ֣רָה גָֽבֶר׃
+TOK: 0:יֹ֣אבַד 1:י֭וֹם 2:אִוָּ֣לֶד 3:בּ֑וֹ 4:וְהַלַּ֥יְלָה 5:אָ֝מַ֗ר 6:הֹ֣רָה 7:גָֽבֶר׃
+EN: “May the#0 day of my birth perish, and the#1 night it was said, ‘A boy is conceived.’
+g 2 = of my birth
+g 4 = and the night
+g 5 = it was said
+g 6 = is conceived
+g 7 = A boy
+g 0 = May + perish
+g 1 = the#0 day
+s 3 = relative locative is implicit in the phrase of my birth
+
+@ 3:4
+HE: הַיּ֥וֹם הַה֗וּא יְֽהִ֫י חֹ֥שֶׁךְ אַֽל־יִדְרְשֵׁ֣הוּ אֱל֣וֹהַּ מִמָּ֑עַל וְאַל־תּוֹפַ֖ע עָלָ֣יו נְהָרָֽה׃
+TOK: 0:הַיּ֥וֹם 1:הַה֗וּא 2:יְֽהִ֫י 3:חֹ֥שֶׁךְ 4:אַֽל־ 5:יִדְרְשֵׁ֣הוּ 6:אֱל֣וֹהַּ 7:מִמָּ֑עַל 8:וְאַל־ 9:תּוֹפַ֖ע 10:עָלָ֣יו 11:נְהָרָֽה׃
+EN: If only that day had turned to darkness! May God above disregard it#0; may no light shine upon it#1.
+g 0 = day
+g 3 = to darkness
+g 6 = God
+g 7 = above
+g 9 = shine
+g 11 = light
+g 1 = that
+g 2 = If only + had turned
+g 4 5 = May + disregard it
+g 8 = may no
+g 10 = upon it
+
+@ 3:5
+HE: יִגְאָלֻ֡הוּ חֹ֣שֶׁךְ וְ֭צַלְמָוֶת תִּשְׁכָּן־עָלָ֣יו עֲנָנָ֑ה יְ֝בַעֲתֻ֗הוּ כִּֽמְרִ֥ירֵי יֽוֹם׃
+TOK: 0:יִגְאָלֻ֡הוּ 1:חֹ֣שֶׁךְ 2:וְ֭צַלְמָוֶת 3:תִּשְׁכָּן־ 4:עָלָ֣יו 5:עֲנָנָ֑ה 6:יְ֝בַעֲתֻ֗הוּ 7:כִּֽמְרִ֥ירֵי 8:יֽוֹם׃
+EN: May darkness and#0 gloom reclaim it#0, and#1 a cloud settle over it#1; may the#0 blackness of the#1 day overwhelm it#2.
+g 2 = and#0 gloom
+g 3 = settle
+g 7 = the#0 blackness
+g 8 = of the day
+g 0 = May + reclaim it
+g 1 = darkness
+g 4 = over it
+g 5 = a cloud
+g 6 = may + overwhelm it
+t and#1 = English coordination between two jussives
+
+@ 3:6
+HE: הַלַּ֥יְלָה הַהוּא֮ יִקָּחֵ֢ה֫וּ אֹ֥פֶל אַל־יִ֭חַדְּ בִּימֵ֣י שָׁנָ֑ה בְּמִסְפַּ֥ר יְ֝רָחִ֗ים אַל־יָבֹֽא׃
+TOK: 0:הַלַּ֥יְלָה 1:הַהוּא֮ 2:יִקָּחֵ֢ה֫וּ 3:אֹ֥פֶל 4:אַל־ 5:יִ֭חַדְּ 6:בִּימֵ֣י 7:שָׁנָ֑ה 8:בְּמִסְפַּ֥ר 9:יְ֝רָחִ֗ים 10:אַל־ 11:יָבֹֽא׃
+EN: If only darkness had taken that night away! May it#0 not appear among the#0 days of#0 the#1 year; may it#1 never be entered in any of#1 the#2 months.
+g 6 = among the days
+g 7 = of#0 the year
+g 8 = in any
+g 9 = of#1 the months
+g 0 = night
+g 1 = that
+g 2 = If only + had taken + away
+g 3 = darkness
+g 4 = May + not
+s 5 = BSB follows the alternate reading recorded at job-3-6
+t it#0 = subject of the English alternate verb
+t appear = BSB follows the alternate reading recorded at job-3-6
+g 10 = may + never
+g 11 = it#1 + be entered
+
+@ 3:7
+HE: הִנֵּ֤ה הַלַּ֣יְלָה הַ֭הוּא יְהִ֣י גַלְמ֑וּד אַל־תָּבֹ֖א רְנָנָ֣ה בֽוֹ׃
+TOK: 0:הִנֵּ֤ה 1:הַלַּ֣יְלָה 2:הַ֭הוּא 3:יְהִ֣י 4:גַלְמ֑וּד 5:אַל־ 6:תָּבֹ֖א 7:רְנָנָ֣ה 8:בֽוֹ׃
+EN: Behold, may#0 that night be barren; may#1 no joyful voice come into it.
+g 0 = Behold
+g 1 = night
+g 2 = that
+g 3 = may#0 + be
+g 4 = barren
+g 7 = joyful voice
+g 8 = into it
+g 5 = may#1 no
+g 6 = come
+
+@ 3:8
+HE: יִקְּבֻ֥הוּ אֹרְרֵי־י֑וֹם הָ֝עֲתִידִ֗ים עֹרֵ֥ר לִוְיָתָֽן׃
+TOK: 0:יִקְּבֻ֥הוּ 1:אֹרְרֵי־ 2:י֑וֹם 3:הָ֝עֲתִידִ֗ים 4:עֹרֵ֥ר 5:לִוְיָתָֽן׃
+EN: May it be cursed by those#0 who curse the day— those#1 prepared to rouse Leviathan.
+g 2 = the day
+g 3 = those#1 prepared
+g 4 = to rouse
+g 5 = Leviathan
+g 0 = May it be cursed
+g 1 = by those who curse
+
+@ 3:9
+HE: יֶחְשְׁכוּ֮ כּוֹכְבֵ֢י נִ֫שְׁפּ֥וֹ יְקַו־לְא֥וֹר וָאַ֑יִן וְאַל־יִ֝רְאֶ֗ה בְּעַפְעַפֵּי־שָֽׁחַר׃
+TOK: 0:יֶחְשְׁכוּ֮ 1:כּוֹכְבֵ֢י 2:נִ֫שְׁפּ֥וֹ 3:יְקַו־ 4:לְא֥וֹר 5:וָאַ֑יִן 6:וְאַל־ 7:יִ֝רְאֶ֗ה 8:בְּעַפְעַפֵּי־ 9:שָֽׁחַר׃
+EN: May its morning stars grow dark; may#0 it#0 wait in vain for daylight; may#1 it#1 not see the breaking of dawn.
+g 1 = stars
+g 3 = may#0 it wait
+g 4 = for daylight
+g 5 = in vain
+g 8 = the breaking
+g 9 = of dawn
+g 0 = May + grow dark
+g 2 = its morning
+g 6 = may#1 + not
+g 7 = it#1 + see
+
+@ 3:10
+HE: כִּ֤י לֹ֣א סָ֭גַר דַּלְתֵ֣י בִטְנִ֑י וַיַּסְתֵּ֥ר עָ֝מָ֗ל מֵעֵינָֽי׃
+TOK: 0:כִּ֤י 1:לֹ֣א 2:סָ֭גַר 3:דַּלְתֵ֣י 4:בִטְנִ֑י 5:וַיַּסְתֵּ֥ר 6:עָ֝מָ֗ל 7:מֵעֵינָֽי׃
+EN: For that night did not shut the#0 doors of the#1 womb to hide the#2 sorrow from my eyes.
+g 0 = For
+g 3 = the#0 doors
+g 4 = of the womb
+g 5 = to hide
+g 6 = the#2 sorrow
+g 7 = from my eyes
+g 1 = not
+g 2 = did + shut
+t that night = supplied antecedent of the masculine singular verb
+
+@ 3:11
+HE: לָ֤מָּה לֹּ֣א מֵרֶ֣חֶם אָמ֑וּת מִבֶּ֖טֶן יָצָ֣אתִי וְאֶגְוָֽע׃
+TOK: 0:לָ֤מָּה 1:לֹּ֣א 2:מֵרֶ֣חֶם 3:אָמ֑וּת 4:מִבֶּ֖טֶן 5:יָצָ֣אתִי 6:וְאֶגְוָֽע׃
+EN: Why did#0 I#0 not#0 perish at birth; why did#1 I#1 not#1 die as I#2 came from the womb?
+g 2 = at birth
+g 4 = from the womb
+g 5 = as I came
+g 0 = Why + why
+g 1 = not#0 + not#1
+g 3 = did#0 I + perish
+g 6 = did#1 I + die
+
+@ 3:12
+HE: מַ֭דּוּעַ קִדְּמ֣וּנִי בִרְכָּ֑יִם וּמַה־שָּׁ֝דַ֗יִם כִּ֣י אִינָֽק׃
+TOK: 0:מַ֭דּוּעַ 1:קִדְּמ֣וּנִי 2:בִרְכָּ֑יִם 3:וּמַה־ 4:שָּׁ֝דַ֗יִם 5:כִּ֣י 6:אִינָֽק׃
+EN: Why were there knees to receive me, and breasts that I should be nursed?
+g 0 = Why
+g 1 = to receive me
+g 3 = and
+g 4 = breasts
+g 5 = that
+g 6 = I should be nursed
+g 2 = knees
+t were there = supplied existential construction
+
+@ 3:13
+HE: כִּֽי־עַ֭תָּה שָׁכַ֣בְתִּי וְאֶשְׁק֑וֹט יָ֝שַׁ֗נְתִּי אָ֤ז׀ יָנ֬וּחַֽ לִֽי׃
+TOK: 0:כִּֽי־ 1:עַ֭תָּה 2:שָׁכַ֣בְתִּי 3:וְאֶשְׁק֑וֹט 4:יָ֝שַׁ֗נְתִּי 5:אָ֤ז׀ 6:יָנ֬וּחַֽ 7:לִֽי׃
+EN: For now I#0 would#0 be#0 lying down in peace; I#1 would#1 be#1 asleep and at rest
+g 0 = For
+g 1 = now
+g 2 = I#0 would be lying down
+g 3 = in peace
+g 4 = I#1 would be asleep
+s 5 = the Hebrew then is implicit in the conditional result
+g 6 7 = at rest
+t and = English coordination
+
+@ 3:14
+HE: עִם־מְ֭לָכִים וְיֹ֣עֲצֵי אָ֑רֶץ הַבֹּנִ֖ים חֳרָב֣וֹת לָֽמוֹ׃
+TOK: 0:עִם־ 1:מְ֭לָכִים 2:וְיֹ֣עֲצֵי 3:אָ֑רֶץ 4:הַבֹּנִ֖ים 5:חֳרָב֣וֹת 6:לָֽמוֹ׃
+EN: with kings and counselors of the earth, who built for themselves cities now in ruins,
+g 0 = with
+g 1 = kings
+g 2 = and counselors
+g 3 = of the earth
+g 4 = who built
+g 6 = for themselves
+g 5 = in ruins
+t cities now = English clarification of what was built
+
+@ 3:15
+HE: א֣וֹ עִם־שָׂ֭רִים זָהָ֣ב לָהֶ֑ם הַֽמְמַלְאִ֖ים בָּתֵּיהֶ֣ם כָּֽסֶף׃
+TOK: 0:א֣וֹ 1:עִם־ 2:שָׂ֭רִים 3:זָהָ֣ב 4:לָהֶ֑ם 5:הַֽמְמַלְאִ֖ים 6:בָּתֵּיהֶ֣ם 7:כָּֽסֶף׃
+EN: or with#0 princes who#0 had gold, who#1 filled their houses with#1 silver.
+g 0 = or
+g 1 = with#0
+g 2 = princes
+g 5 = who#1 filled
+g 6 = their houses
+g 7 = with#1 silver
+g 3 = gold
+g 4 = who#0 had
+
+@ 3:16
+HE: א֤וֹ כְנֵ֣פֶל טָ֭מוּן לֹ֣א אֶהְיֶ֑ה כְּ֝עֹלְלִ֗ים לֹא־רָ֥אוּ אֽוֹר׃
+TOK: 0:א֤וֹ 1:כְנֵ֣פֶל 2:טָ֭מוּן 3:לֹ֣א 4:אֶהְיֶ֑ה 5:כְּ֝עֹלְלִ֗ים 6:לֹא־ 7:רָ֥אוּ 8:אֽוֹר׃
+EN: Or why was I not hidden like#0 a stillborn child, like#1 an infant who never sees daylight?
+g 0 = Or
+g 1 = like#0 a stillborn child
+g 2 = hidden
+g 5 = like#1 an infant
+g 8 = daylight
+g 3 = not
+g 4 = was I
+g 6 = never
+g 7 = who + sees
+t why = question continued from verse 11
+
+@ 3:17
+HE: שָׁ֣ם רְ֭שָׁעִים חָ֣דְלוּ רֹ֑גֶז וְשָׁ֥ם יָ֝נ֗וּחוּ יְגִ֣יעֵי כֹֽחַ׃
+TOK: 0:שָׁ֣ם 1:רְ֭שָׁעִים 2:חָ֣דְלוּ 3:רֹ֑גֶז 4:וְשָׁ֥ם 5:יָ֝נ֗וּחוּ 6:יְגִ֣יעֵי 7:כֹֽחַ׃
+EN: There the#0 wicked cease from raging, and there the#1 weary find rest.
+g 0 = There
+g 1 = the#0 wicked
+g 2 = cease
+g 3 = from raging
+g 4 = and there
+g 5 = find rest
+g 6 7 = the#1 weary
+
+@ 3:18
+HE: יַ֭חַד אֲסִירִ֣ים שַׁאֲנָ֑נוּ לֹ֥א שָׁ֝מְע֗וּ ק֣וֹל נֹגֵֽשׂ׃
+TOK: 0:יַ֭חַד 1:אֲסִירִ֣ים 2:שַׁאֲנָ֑נוּ 3:לֹ֥א 4:שָׁ֝מְע֗וּ 5:ק֣וֹל 6:נֹגֵֽשׂ׃
+EN: The captives enjoy their ease; they do not hear the#0 voice of the#1 oppressor.
+g 1 = The captives
+g 5 = the#0 voice
+g 6 = of the oppressor
+s 0 = together is implicit in the plural scene
+g 2 = enjoy their ease
+g 3 = not
+g 4 = they do + hear
+
+@ 3:19
+HE: קָטֹ֣ן וְ֭גָדוֹל שָׁ֣ם ה֑וּא וְ֝עֶ֗בֶד חָפְשִׁ֥י מֵאֲדֹנָֽיו׃
+TOK: 0:קָטֹ֣ן 1:וְ֭גָדוֹל 2:שָׁ֣ם 3:ה֑וּא 4:וְ֝עֶ֗בֶד 5:חָפְשִׁ֥י 6:מֵאֲדֹנָֽיו׃
+EN: Both small and#0 great are there, and#1 the slave is freed from his master.
+g 1 = and#0 great
+g 4 = and#1 the slave
+g 5 = freed
+g 6 = from his master
+g 0 = small
+g 2 = there
+g 3 = are
+t Both = English construction for the coordinated subjects
+t is = supplied English copula
+
+@ 3:20
+HE: לָ֤מָּה יִתֵּ֣ן לְעָמֵ֣ל א֑וֹר וְ֝חַיִּ֗ים לְמָ֣רֵי נָֽפֶשׁ׃
+TOK: 0:לָ֤מָּה 1:יִתֵּ֣ן 2:לְעָמֵ֣ל 3:א֑וֹר 4:וְ֝חַיִּ֗ים 5:לְמָ֣רֵי 6:נָֽפֶשׁ׃
+EN: Why is light given to#0 the#0 miserable, and life to#1 the#1 bitter of soul,
+g 0 = Why
+g 2 = to#0 the miserable
+g 4 = and life
+g 5 = to#1 the bitter
+g 6 = of soul
+g 1 = is + given
+g 3 = light
+
+@ 3:21
+HE: הַֽמְחַכִּ֣ים לַמָּ֣וֶת וְאֵינֶ֑נּוּ וַֽ֝יַּחְפְּרֻ֗הוּ מִמַּטְמוֹנִֽים׃
+TOK: 0:הַֽמְחַכִּ֣ים 1:לַמָּ֣וֶת 2:וְאֵינֶ֑נּוּ 3:וַֽ֝יַּחְפְּרֻ֗הוּ 4:מִמַּטְמוֹנִֽים׃
+EN: who long for#0 death that does not come, and search for#1 it like hidden treasure,
+g 0 = who long
+g 1 = for#0 death
+g 2 = that does not come
+g 3 = and search for it
+g 4 = like hidden treasure
+
+@ 3:22
+HE: הַשְּׂמֵחִ֥ים אֱלֵי־גִ֑יל יָ֝שִׂ֗ישׂוּ כִּ֣י יִמְצְאוּ־קָֽבֶר׃
+TOK: 0:הַשְּׂמֵחִ֥ים 1:אֱלֵי־ 2:גִ֑יל 3:יָ֝שִׂ֗ישׂוּ 4:כִּ֣י 5:יִמְצְאוּ־ 6:קָֽבֶר׃
+EN: who rejoice and greatly exult when they can find the grave?
+g 0 = who rejoice
+g 3 = exult
+g 4 = when
+g 6 = the grave
+g 1 2 = greatly
+g 5 = they can find
+t and = English coordination between clauses
+
+@ 3:23
+HE: לְ֭גֶבֶר אֲשֶׁר־דַּרְכּ֣וֹ נִסְתָּ֑רָה וַיָּ֖סֶךְ אֱל֣וֹהַּ בַּעֲדֽוֹ׃
+TOK: 0:לְ֭גֶבֶר 1:אֲשֶׁר־ 2:דַּרְכּ֣וֹ 3:נִסְתָּ֑רָה 4:וַיָּ֖סֶךְ 5:אֱל֣וֹהַּ 6:בַּעֲדֽוֹ׃
+EN: Why is#0 life given to a man whose way is#1 hidden, whom God has hedged in?
+g 1 = whose
+g 2 = way
+g 3 = is#1 hidden
+g 0 = to a man
+g 4 6 = whom + has hedged in
+g 5 = God
+t Why is life given = opening question repeated from verse 20
+
+@ 3:24
+HE: כִּֽי־לִפְנֵ֣י לַ֭חְמִי אַנְחָתִ֣י תָבֹ֑א וַֽיִּתְּכ֥וּ כַ֝מַּ֗יִם שַׁאֲגֹתָֽי׃
+TOK: 0:כִּֽי־ 1:לִפְנֵ֣י 2:לַ֭חְמִי 3:אַנְחָתִ֣י 4:תָבֹ֑א 5:וַֽיִּתְּכ֥וּ 6:כַ֝מַּ֗יִם 7:שַׁאֲגֹתָֽי׃
+EN: I sigh when food is put before me, and my groans pour out like water.
+g 1 = before me
+g 2 = food
+g 5 = and + pour out
+g 6 = like water
+g 7 = my groans
+s 0 = clause connection implicit in the English reordering
+g 3 4 = I sigh
+t when = English recasting of the event
+t is put = English recasting of food before me
+
+@ 3:25
+HE: כִּ֤י פַ֣חַד פָּ֭חַדְתִּי וַיֶּאֱתָיֵ֑נִי וַאֲשֶׁ֥ר יָ֝גֹ֗רְתִּי יָ֣בֹא לִֽי׃
+TOK: 0:כִּ֤י 1:פַ֣חַד 2:פָּ֭חַדְתִּי 3:וַיֶּאֱתָיֵ֑נִי 4:וַאֲשֶׁ֥ר 5:יָ֝גֹ֗רְתִּי 6:יָ֣בֹא 7:לִֽי׃
+EN: For the thing I#0 feared has#0 overtaken me#0, and what I#1 dreaded has#1 befallen me#1.
+g 0 = For
+g 3 = has#0 overtaken me
+g 4 = and what
+g 5 = I#1 dreaded
+g 6 = has#1 befallen
+g 7 = me#1
+g 1 2 = the thing I feared
+
+@ 3:26
+HE: לֹ֤א שָׁלַ֨וְתִּי׀ וְלֹ֖א שָׁקַ֥טְתִּי וְֽלֹא־נָ֗חְתִּי וַיָּ֥בֹא רֹֽגֶז׃
+TOK: 0:לֹ֤א 1:שָׁלַ֨וְתִּי׀ 2:וְלֹ֖א 3:שָׁקַ֥טְתִּי 4:וְֽלֹא־ 5:נָ֗חְתִּי 6:וַיָּ֥בֹא 7:רֹֽגֶז׃
+EN: I#0 am not at ease or quiet; I#1 have no rest, for trouble has come.”
+g 0 = not
+g 1 = I#0 am + at ease
+g 2 = or
+g 3 = quiet
+g 4 = no
+g 5 = I#1 have + rest
+g 6 = for + has come
+g 7 = trouble

@@ -1,0 +1,671 @@
+# Old Testament BSB review: 2 Kings 5
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 5:1
+HE: וְ֠נַעֲמָן שַׂר־צְבָ֨א מֶֽלֶךְ־אֲרָ֜ם הָיָ֣ה אִישׁ֩ גָּד֨וֹל לִפְנֵ֤י אֲדֹנָיו֙ וּנְשֻׂ֣א פָנִ֔ים כִּֽי־ב֛וֹ נָֽתַן־יְהוָ֥ה תְּשׁוּעָ֖ה לַאֲרָ֑ם וְהָאִ֗ישׁ הָיָ֛ה גִּבּ֥וֹר חַ֖יִל מְצֹרָֽע׃
+TOK: 0:וְ֠נַעֲמָן 1:שַׂר־ 2:צְבָ֨א 3:מֶֽלֶךְ־ 4:אֲרָ֜ם 5:הָיָ֣ה 6:אִישׁ֩ 7:גָּד֨וֹל 8:לִפְנֵ֤י 9:אֲדֹנָיו֙ 10:וּנְשֻׂ֣א 11:פָנִ֔ים 12:כִּֽי־ 13:ב֛וֹ 14:נָֽתַן־ 15:יְהוָ֥ה 16:תְּשׁוּעָ֖ה 17:לַאֲרָ֑ם 18:וְהָאִ֗ישׁ 19:הָיָ֛ה 20:גִּבּ֥וֹר 21:חַ֖יִל 22:מְצֹרָֽע׃
+EN: Now Naaman, the#0 commander of#0 the#1 army of#1 the#2 king of#2 Aram#0, was#0 a#0 great man#0 in his master’s sight and highly regarded, for through him the#3 LORD had given victory to Aram#1. And he#0 was#1 a#1 mighty man#1 of#3 valor, but he#1 was#2 a#2 leper.
+g 0 = Now Naaman
+g 1 = the#0 commander
+g 2 = of#0 the army
+g 3 = of#1 the king
+g 4 = of#2 Aram
+g 5 = was#0
+g 12 = for
+g 13 = through him
+g 14 = had given
+g 15 = the#3 LORD
+g 16 = victory
+g 17 = to Aram
+g 21 = of#3 valor
+g 22 = a#2 leper
+g 6 = a#0 + man#0
+g 7 = great
+g 8 = in + sight
+g 9 = his master’s
+g 10 11 = and highly regarded
+g 18 = And he
+g 19 = was#1
+g 20 = a#1 mighty man
+t but he was = English supplies a separate adversative clause before the noun leper.
+
+@ 5:2
+HE: וַאֲרָם֙ יָצְא֣וּ גְדוּדִ֔ים וַיִּשְׁבּ֛וּ מֵאֶ֥רֶץ יִשְׂרָאֵ֖ל נַעֲרָ֣ה קְטַנָּ֑ה וַתְּהִ֕י לִפְנֵ֖י אֵ֥שֶׁת נַעֲמָֽן׃
+TOK: 0:וַאֲרָם֙ 1:יָצְא֣וּ 2:גְדוּדִ֔ים 3:וַיִּשְׁבּ֛וּ 4:מֵאֶ֥רֶץ 5:יִשְׂרָאֵ֖ל 6:נַעֲרָ֣ה 7:קְטַנָּ֑ה 8:וַתְּהִ֕י 9:לִפְנֵ֖י 10:אֵ֥שֶׁת 11:נַעֲמָֽן׃
+EN: At this time the#0 Arameans had#0 gone out in bands and#0 had#1 taken a young girl from the#1 land of Israel, and#1 she was serving Naaman’s wife.
+g 0 = At this time the Arameans
+g 1 = had#0 gone out
+g 2 = in bands
+g 3 = and#0 had taken
+g 4 = from the land
+g 5 = of Israel
+g 10 = wife
+g 11 = Naaman’s
+g 6 = a + girl
+g 7 = young
+g 8 9 = and#1 she was serving
+
+@ 5:3
+HE: וַתֹּ֙אמֶר֙ אֶל־גְּבִרְתָּ֔הּ אַחֲלֵ֣י אֲדֹנִ֔י לִפְנֵ֥י הַנָּבִ֖יא אֲשֶׁ֣ר בְּשֹׁמְר֑וֹן אָ֛ז יֶאֱסֹ֥ף אֹת֖וֹ מִצָּרַעְתּֽוֹ׃
+TOK: 0:וַתֹּ֙אמֶר֙ 1:אֶל־ 2:גְּבִרְתָּ֔הּ 3:אַחֲלֵ֣י 4:אֲדֹנִ֔י 5:לִפְנֵ֥י 6:הַנָּבִ֖יא 7:אֲשֶׁ֣ר 8:בְּשֹׁמְר֑וֹן 9:אָ֛ז 10:יֶאֱסֹ֥ף 11:אֹת֖וֹ 12:מִצָּרַעְתּֽוֹ׃
+EN: She said to#0 her mistress, “If only my master would#0 go to#1 the prophet who is in Samaria, he would#1 cure him of his leprosy.”
+g 0 = She said
+g 1 = to#0
+g 2 = her mistress
+g 3 = If only
+g 4 = my master
+g 7 = who
+g 10 = he would cure
+g 11 = him
+g 12 = of his leprosy
+g 5 = to#1
+g 6 = the prophet
+g 8 = in Samaria
+s 9 = English gives the resulting cure without stating then.
+t would#0 go = English supplies a motion verb for the express wish.
+t is = English supplies the copula before the prophet's location.
+
+@ 5:4
+HE: וַיָּבֹ֕א וַיַּגֵּ֥ד לַאדֹנָ֖יו לֵאמֹ֑ר כָּזֹ֤את וְכָזֹאת֙ דִּבְּרָ֣ה הַֽנַּעֲרָ֔ה אֲשֶׁ֖ר מֵאֶ֥רֶץ יִשְׂרָאֵֽל׃
+TOK: 0:וַיָּבֹ֕א 1:וַיַּגֵּ֥ד 2:לַאדֹנָ֖יו 3:לֵאמֹ֑ר 4:כָּזֹ֤את 5:וְכָזֹאת֙ 6:דִּבְּרָ֣ה 7:הַֽנַּעֲרָ֔ה 8:אֲשֶׁ֖ר 9:מֵאֶ֥רֶץ 10:יִשְׂרָאֵֽל׃
+EN: And Naaman went and told his master what the#0 girl from the#1 land of Israel had said.
+g 1 = and told
+g 2 = his master
+g 4 5 = what
+g 6 = had said
+g 7 = the#0 girl
+g 9 = from the land
+g 10 = of Israel
+g 0 = And + went
+s 3 = English recasts the reported speech as the content of what he told the king.
+s 8 = The origin is expressed without an explicit relative marker.
+t Naaman = English names the implicit subject of the report.
+
+@ 5:5
+HE: וַיֹּ֤אמֶר מֶֽלֶךְ־אֲרָם֙ לֶךְ־בֹּ֔א וְאֶשְׁלְחָ֥ה סֵ֖פֶר אֶל־מֶ֣לֶךְ יִשְׂרָאֵ֑ל וַיֵּלֶךְ֩ וַיִּקַּ֨ח בְּיָד֜וֹ עֶ֣שֶׂר כִּכְּרֵי־כֶ֗סֶף וְשֵׁ֤שֶׁת אֲלָפִים֙ זָהָ֔ב וְעֶ֖שֶׂר חֲלִיפ֥וֹת בְּגָדִֽים׃
+TOK: 0:וַיֹּ֤אמֶר 1:מֶֽלֶךְ־ 2:אֲרָם֙ 3:לֶךְ־ 4:בֹּ֔א 5:וְאֶשְׁלְחָ֥ה 6:סֵ֖פֶר 7:אֶל־ 8:מֶ֣לֶךְ 9:יִשְׂרָאֵ֑ל 10:וַיֵּלֶךְ֩ 11:וַיִּקַּ֨ח 12:בְּיָד֜וֹ 13:עֶ֣שֶׂר 14:כִּכְּרֵי־ 15:כֶ֗סֶף 16:וְשֵׁ֤שֶׁת 17:אֲלָפִים֙ 18:זָהָ֔ב 19:וְעֶ֖שֶׂר 20:חֲלִיפ֥וֹת 21:בְּגָדִֽים׃
+EN: “Go now,” said the#0 king#0 of#0 Aram, “and#0 I will send you with#0 a letter to the#1 king#1 of#1 Israel.”  So Naaman departed, taking with#1 him ten#0 talents of#2 silver, six thousand shekels of#3 gold, and#1 ten#1 sets of#4 clothing.
+g 0 = said
+g 1 = the#0 king
+g 2 = of#0 Aram
+g 6 = a letter
+g 7 = to
+g 8 = the#1 king
+g 9 = of#1 Israel
+g 10 = So + departed
+g 11 = taking
+g 12 = with#1 him
+g 13 = ten#0
+g 14 = talents
+g 15 = of#2 silver
+g 18 = of#3 gold
+g 19 = and#1 ten
+g 20 = sets
+g 21 = of#4 clothing
+g 3 4 = Go now
+g 5 = and#0 I will send
+g 16 17 = six thousand
+t you = English makes the addressee the direct object of send.
+t with#0 = English supplies the preposition to recast the letter as an accompaniment.
+t Naaman = English names the implicit traveler.
+t shekels = English specifies the implied weighing unit for the gold.
+
+@ 5:6
+HE: וַיָּבֵ֣א הַסֵּ֔פֶר אֶל־מֶ֥לֶךְ יִשְׂרָאֵ֖ל לֵאמֹ֑ר וְעַתָּ֗ה כְּב֨וֹא הַסֵּ֤פֶר הַזֶּה֙ אֵלֶ֔יךָ הִנֵּ֨ה שָׁלַ֤חְתִּי אֵלֶ֙יךָ֙ אֶת־נַעֲמָ֣ן עַבְדִּ֔י וַאֲסַפְתּ֖וֹ מִצָּרַעְתּֽוֹ׃
+TOK: 0:וַיָּבֵ֣א 1:הַסֵּ֔פֶר 2:אֶל־ 3:מֶ֥לֶךְ 4:יִשְׂרָאֵ֖ל 5:לֵאמֹ֑ר 6:וְעַתָּ֗ה 7:כְּב֨וֹא 8:הַסֵּ֤פֶר 9:הַזֶּה֙ 10:אֵלֶ֔יךָ 11:הִנֵּ֨ה 12:שָׁלַ֤חְתִּי 13:אֵלֶ֙יךָ֙ 14:אֶת־ 15:נַעֲמָ֣ן 16:עַבְדִּ֔י 17:וַאֲסַפְתּ֖וֹ 18:מִצָּרַעְתּֽוֹ׃
+EN: And the#0 letter#0 that#0 he took to the#1 king of#0 Israel stated: “With this letter#1 I am sending my servant Naaman, so that#1 you may cure him of#1 his leprosy.”
+g 1 = the#0 letter
+g 2 = to
+g 3 = the#1 king
+g 4 = of#0 Israel
+g 8 = letter#1
+g 9 = this
+g 12 = I am sending
+g 15 = Naaman
+g 16 = my servant
+g 17 = so that you may cure him
+g 18 = of#1 his leprosy
+g 0 = And + he took
+g 7 10 = With
+s 5 = English identifies the letter as the source of the quotation.
+s 6 = English leaves the transition now unstated in the letter.
+s 11 = English gives the content without a separate attention marker.
+s 13 = The recipient of the sending is implicit in the letter.
+s 14 = The direct-object marker has no separate English word.
+t that#0 = English supplies a relative clause connector before he took.
+t stated = English recasts the speech introduction by naming what the letter does.
+
+@ 5:7
+HE: וַיְהִ֡י כִּקְרֹא֩ מֶֽלֶךְ־יִשְׂרָאֵ֨ל אֶת־הַסֵּ֜פֶר וַיִּקְרַ֣ע בְּגָדָ֗יו וַיֹּ֙אמֶר֙ הַאֱלֹהִ֥ים אָ֙נִי֙ לְהָמִ֣ית וּֽלְהַחֲי֔וֹת כִּֽי־זֶה֙ שֹׁלֵ֣חַ אֵלַ֔י לֶאֱסֹ֥ף אִ֖ישׁ מִצָּֽרַעְתּ֑וֹ כִּ֤י אַךְ־דְּעֽוּ־נָא֙ וּרְא֔וּ כִּֽי־מִתְאַנֶּ֥ה ה֖וּא לִֽי׃
+TOK: 0:וַיְהִ֡י 1:כִּקְרֹא֩ 2:מֶֽלֶךְ־ 3:יִשְׂרָאֵ֨ל 4:אֶת־ 5:הַסֵּ֜פֶר 6:וַיִּקְרַ֣ע 7:בְּגָדָ֗יו 8:וַיֹּ֙אמֶר֙ 9:הַאֱלֹהִ֥ים 10:אָ֙נִי֙ 11:לְהָמִ֣ית 12:וּֽלְהַחֲי֔וֹת 13:כִּֽי־ 14:זֶה֙ 15:שֹׁלֵ֣חַ 16:אֵלַ֔י 17:לֶאֱסֹ֥ף 18:אִ֖ישׁ 19:מִצָּֽרַעְתּ֑וֹ 20:כִּ֤י 21:אַךְ־ 22:דְּעֽוּ־ 23:נָא֙ 24:וּרְא֔וּ 25:כִּֽי־ 26:מִתְאַנֶּ֥ה 27:ה֖וּא 28:לִֽי׃
+EN: When the#0 king of Israel read the#1 letter, he#0 tore his clothes and#0 asked, “Am I God, killing and#1 giving life, that#0 this man expects me#0 to cure a#0 leper? Surely you can see that#1 he#1 is seeking a#1 quarrel with me#1!”
+g 3 = of Israel
+g 5 = the#1 letter
+g 6 = he#0 tore
+g 7 = his clothes
+g 8 = and#0 asked
+g 9 = God
+g 10 = I
+g 11 = killing
+g 12 = and#1 giving life
+g 13 = that#0
+g 14 = this man
+g 15 = expects
+g 16 = me#0
+g 17 = to cure
+g 18 19 = a#0 leper
+g 24 = see
+g 25 = that#1
+g 26 = is seeking a quarrel
+g 27 = he#1
+g 28 = with me
+g 1 = When + read
+g 2 = the#0 king
+g 21 = Surely
+g 22 = you can
+s 0 = English gives the timing with the reading verb.
+s 4 = The direct-object marker has no separate English word.
+s 20 23 = The emphatic force is conveyed in the recast appeal.
+t Am = English supplies the copula in this question of identity.
+
+@ 5:8
+HE: וַיְהִ֞י כִּשְׁמֹ֣עַ׀ אֱלִישָׁ֣ע אִישׁ־הָאֱלֹהִ֗ים כִּֽי־קָרַ֤ע מֶֽלֶךְ־יִשְׂרָאֵל֙ אֶת־בְּגָדָ֔יו וַיִּשְׁלַח֙ אֶל־הַמֶּ֣לֶךְ לֵאמֹ֔ר לָ֥מָּה קָרַ֖עְתָּ בְּגָדֶ֑יךָ יָבֹֽא־נָ֣א אֵלַ֔י וְיֵדַ֕ע כִּ֛י יֵ֥שׁ נָבִ֖יא בְּיִשְׂרָאֵֽל׃
+TOK: 0:וַיְהִ֞י 1:כִּשְׁמֹ֣עַ׀ 2:אֱלִישָׁ֣ע 3:אִישׁ־ 4:הָאֱלֹהִ֗ים 5:כִּֽי־ 6:קָרַ֤ע 7:מֶֽלֶךְ־ 8:יִשְׂרָאֵל֙ 9:אֶת־ 10:בְּגָדָ֔יו 11:וַיִּשְׁלַח֙ 12:אֶל־ 13:הַמֶּ֣לֶךְ 14:לֵאמֹ֔ר 15:לָ֥מָּה 16:קָרַ֖עְתָּ 17:בְּגָדֶ֑יךָ 18:יָבֹֽא־ 19:נָ֣א 20:אֵלַ֔י 21:וְיֵדַ֕ע 22:כִּ֛י 23:יֵ֥שׁ 24:נָבִ֖יא 25:בְּיִשְׂרָאֵֽל׃
+EN: Now when Elisha the#0 man#0 of#0 God heard that#0 the#1 king#0 of#1 Israel#0 had torn#0 his clothes#0, he#0 sent a#0 message to#0 the#2 king#1: “Why have you torn#1 your clothes#1? Please let the#3 man#1 come to#1 me, and he#1 will know that#1 there is a#1 prophet in Israel#1.”
+g 0 = Now
+g 3 = the#0 man
+g 4 = of#0 God
+g 5 = that#0
+g 6 = had torn
+g 7 = the#1 king
+g 8 = of#1 Israel
+g 10 = his clothes
+g 11 = he#0 sent
+g 13 = the#2 king
+g 15 = Why
+g 16 = have you torn
+g 17 = your clothes
+g 18 = let + come
+g 19 = Please
+g 20 = to#1 me
+g 21 = and he will know
+g 22 = that#1
+g 23 = there is
+g 24 = a#1 prophet
+g 25 = in Israel
+g 1 = when + heard
+g 2 = Elisha
+g 12 = to#0
+s 9 = The direct-object marker has no separate English word.
+s 14 = English opens the message after the sending verb.
+t a#0 message = English supplies the object of sending from context.
+t the#3 man = English specifies the subject of the coming command.
+
+@ 5:9
+HE: וַיָּבֹ֥א נַעֲמָ֖ן בסוסו וּבְרִכְבּ֑וֹ וַיַּעֲמֹ֥ד פֶּֽתַח־הַבַּ֖יִת לֶאֱלִישָֽׁע׃
+TOK: 0:וַיָּבֹ֥א 1:נַעֲמָ֖ן 2:בסוסו 3:וּבְרִכְבּ֑וֹ 4:וַיַּעֲמֹ֥ד 5:פֶּֽתַח־ 6:הַבַּ֖יִת 7:לֶאֱלִישָֽׁע׃
+EN: So Naaman came with his horses and#0 chariots and#1 stood at the door of Elisha’s house.
+g 0 = So + came
+g 1 = Naaman
+g 2 = with his horses
+g 3 = and#0 chariots
+g 4 = and#1 stood
+g 5 = at the door
+g 6 = of + house
+g 7 = Elisha’s
+
+@ 5:10
+HE: וַיִּשְׁלַ֥ח אֵלָ֛יו אֱלִישָׁ֖ע מַלְאָ֣ךְ לֵאמֹ֑ר הָל֗וֹךְ וְרָחַצְתָּ֤ שֶֽׁבַע־פְּעָמִים֙ בַּיַּרְדֵּ֔ן וְיָשֹׁ֧ב בְּשָׂרְךָ֛ לְךָ֖ וּטְהָֽר׃
+TOK: 0:וַיִּשְׁלַ֥ח 1:אֵלָ֛יו 2:אֱלִישָׁ֖ע 3:מַלְאָ֣ךְ 4:לֵאמֹ֑ר 5:הָל֗וֹךְ 6:וְרָחַצְתָּ֤ 7:שֶֽׁבַע־ 8:פְּעָמִים֙ 9:בַּיַּרְדֵּ֔ן 10:וְיָשֹׁ֧ב 11:בְּשָׂרְךָ֛ 12:לְךָ֖ 13:וּטְהָֽר׃
+EN: Then Elisha sent him a messenger, who said, “Go and#0 wash yourself seven times in the Jordan, and#1 your flesh will#0 be#0 restored, and#2 you will#1 be#1 clean.”
+g 0 = Then + sent
+g 1 = him
+g 2 = Elisha
+g 3 = a messenger
+g 5 = Go
+g 6 = and#0 wash yourself
+g 7 = seven
+g 8 = times
+g 9 = in the Jordan
+g 10 = and#1 + will#0 be restored
+g 11 = your flesh
+g 13 = and#2 you will be clean
+g 4 = said
+s 12 = The flesh's relation to the addressee is expressed by its possessive.
+t who = English supplies the relative connector attaching the clause to messenger.
+
+@ 5:11
+HE: וַיִּקְצֹ֥ף נַעֲמָ֖ן וַיֵּלַ֑ךְ וַיֹּאמֶר֩ הִנֵּ֨ה אָמַ֜רְתִּי אֵלַ֣י׀ יֵצֵ֣א יָצ֗וֹא וְעָמַד֙ וְקָרָא֙ בְּשֵׁם־יְהוָ֣ה אֱלֹהָ֔יו וְהֵנִ֥יף יָד֛וֹ אֶל־הַמָּק֖וֹם וְאָסַ֥ף הַמְּצֹרָֽע׃
+TOK: 0:וַיִּקְצֹ֥ף 1:נַעֲמָ֖ן 2:וַיֵּלַ֑ךְ 3:וַיֹּאמֶר֩ 4:הִנֵּ֨ה 5:אָמַ֜רְתִּי 6:אֵלַ֣י׀ 7:יֵצֵ֣א 8:יָצ֗וֹא 9:וְעָמַד֙ 10:וְקָרָא֙ 11:בְּשֵׁם־ 12:יְהוָ֣ה 13:אֱלֹהָ֔יו 14:וְהֵנִ֥יף 15:יָד֛וֹ 16:אֶל־ 17:הַמָּק֖וֹם 18:וְאָסַ֥ף 19:הַמְּצֹרָֽע׃
+EN: But Naaman went away angry, saying, “I thought that he would surely come out, stand and#0 call on the#0 name of the#1 LORD his#0 God, and#1 wave his#1 hand over the#2 spot to cure my leprosy.
+g 0 = But + angry
+g 1 = Naaman
+g 2 = went away
+g 3 = saying
+g 7 8 = he would surely come out
+g 9 = stand
+g 10 = and#0 call
+g 11 = on the name
+g 12 = of the LORD
+g 13 = his#0 God
+g 14 = and#1 wave
+g 15 = his#1 hand
+g 16 = over
+g 17 = the#2 spot
+g 18 = to cure
+g 5 6 = I thought
+g 19 = leprosy
+s 4 = English leaves the thought's attention marker implicit.
+t that = English supplies the connector introducing the thought.
+t my = English supplies the possessive of the recast disease noun.
+
+@ 5:12
+HE: הֲלֹ֡א טוֹב֩ אבנה וּפַרְפַּ֜ר נַהֲר֣וֹת דַּמֶּ֗שֶׂק מִכֹּל֙ מֵימֵ֣י יִשְׂרָאֵ֔ל הֲלֹֽא־אֶרְחַ֥ץ בָּהֶ֖ם וְטָהָ֑רְתִּי וַיִּ֖פֶן וַיֵּ֥לֶךְ בְּחֵמָֽה׃
+TOK: 0:הֲלֹ֡א 1:טוֹב֩ 2:אבנה 3:וּפַרְפַּ֜ר 4:נַהֲר֣וֹת 5:דַּמֶּ֗שֶׂק 6:מִכֹּל֙ 7:מֵימֵ֣י 8:יִשְׂרָאֵ֔ל 9:הֲלֹֽא־ 10:אֶרְחַ֥ץ 11:בָּהֶ֖ם 12:וְטָהָ֑רְתִּי 13:וַיִּ֖פֶן 14:וַיֵּ֥לֶךְ 15:בְּחֵמָֽה׃
+EN: Are not#0 the#0 Abanah and#0 Pharpar, the#1 rivers of#0 Damascus, better than all the#2 waters of#1 Israel? Could I not#1 have washed in#0 them and#1 been cleansed?” So he turned and#2 went away in#1 a rage.
+g 0 = not#0
+g 1 = better
+g 2 = the#0 Abanah
+g 3 = and#0 Pharpar
+g 4 = the#1 rivers
+g 5 = of#0 Damascus
+g 6 = than all
+g 7 = the#2 waters
+g 8 = of#1 Israel
+g 11 = in#0 them
+g 12 = and#1 been cleansed
+g 13 = So he turned
+g 14 = and#2 went away
+g 15 = in#1 a rage
+g 9 = not#1
+g 10 = Could I + have washed
+t Are = English supplies the copula in the first question.
+
+@ 5:13
+HE: וַיִּגְּשׁ֣וּ עֲבָדָיו֮ וַיְדַבְּר֣וּ אֵלָיו֒ וַיֹּאמְר֗וּ אָבִי֙ דָּבָ֣ר גָּד֗וֹל הַנָּבִ֛יא דִּבֶּ֥ר אֵלֶ֖יךָ הֲל֣וֹא תַעֲשֶׂ֑ה וְאַ֛ף כִּֽי־אָמַ֥ר אֵלֶ֖יךָ רְחַ֥ץ וּטְהָֽר׃
+TOK: 0:וַיִּגְּשׁ֣וּ 1:עֲבָדָיו֮ 2:וַיְדַבְּר֣וּ 3:אֵלָיו֒ 4:וַיֹּאמְר֗וּ 5:אָבִי֙ 6:דָּבָ֣ר 7:גָּד֗וֹל 8:הַנָּבִ֛יא 9:דִּבֶּ֥ר 10:אֵלֶ֖יךָ 11:הֲל֣וֹא 12:תַעֲשֶׂ֑ה 13:וְאַ֛ף 14:כִּֽי־ 15:אָמַ֥ר 16:אֵלֶ֖יךָ 17:רְחַ֥ץ 18:וּטְהָֽר׃
+EN: Naaman’s servants, however, approached him and#0 said, “My father, if the prophet had told you#0 to do some great thing, would you#1 not have done it? How much more, then, when he tells you#2, ‘Wash and#1 be cleansed’?”
+g 5 = My father
+g 10 = you#0
+g 13 = How much more, then
+g 14 = when
+g 15 = he tells
+g 16 = you#2
+g 17 = Wash
+g 18 = and#1 be cleansed
+g 0 = however + approached
+g 1 = servants
+g 2 4 = and#0 said
+g 3 = him
+g 6 = some + thing
+g 7 = great
+g 8 = the prophet
+g 9 = had told + to do
+g 11 = not
+g 12 = would you + have done
+t Naaman’s = English names the referent of the possessive suffix.
+t if = English supplies the opening particle of the hypothetical clause.
+t it = English supplies the object of doing from context.
+
+@ 5:14
+HE: וַיֵּ֗רֶד וַיִּטְבֹּ֤ל בַּיַּרְדֵּן֙ שֶׁ֣בַע פְּעָמִ֔ים כִּדְבַ֖ר אִ֣ישׁ הָאֱלֹהִ֑ים וַיָּ֣שָׁב בְּשָׂר֗וֹ כִּבְשַׂ֛ר נַ֥עַר קָטֹ֖ן וַיִּטְהָֽר׃
+TOK: 0:וַיֵּ֗רֶד 1:וַיִּטְבֹּ֤ל 2:בַּיַּרְדֵּן֙ 3:שֶׁ֣בַע 4:פְּעָמִ֔ים 5:כִּדְבַ֖ר 6:אִ֣ישׁ 7:הָאֱלֹהִ֑ים 8:וַיָּ֣שָׁב 9:בְּשָׂר֗וֹ 10:כִּבְשַׂ֛ר 11:נַ֥עַר 12:קָטֹ֖ן 13:וַיִּטְהָֽר׃
+EN: So Naaman went down and#0 dipped himself in the#0 Jordan seven times, according to the#1 word of#0 the#2 man of#1 God, and#1 his flesh was#0 restored and#2 became like that of#2 a little child, and#3 he was#1 clean.
+g 1 = and#0 dipped himself
+g 2 = in the Jordan
+g 3 = seven
+g 4 = times
+g 5 = according to the word
+g 6 = of#0 the man
+g 7 = of#1 God
+g 8 = and#1 + was#0 restored
+g 9 = his flesh
+g 13 = and#3 he was clean
+g 0 = So + went down
+g 10 = like that of
+g 11 = a + child
+g 12 = little
+t and#2 became = English supplies a second verb for the resulting comparison.
+t Naaman = English names the implicit subject of descent.
+
+@ 5:15
+HE: וַיָּשָׁב֩ אֶל־אִ֨ישׁ הָאֱלֹהִ֜ים ה֣וּא וְכָֽל־מַחֲנֵ֗הוּ וַיָּבֹא֮ וַיַּעֲמֹ֣ד לְפָנָיו֒ וַיֹּ֗אמֶר הִנֵּה־נָ֤א יָדַ֙עְתִּי֙ כִּ֣י אֵ֤ין אֱלֹהִים֙ בְּכָל־הָאָ֔רֶץ כִּ֖י אִם־בְּיִשְׂרָאֵ֑ל וְעַתָּ֛ה קַח־נָ֥א בְרָכָ֖ה מֵאֵ֥ת עַבְדֶּֽךָ׃
+TOK: 0:וַיָּשָׁב֩ 1:אֶל־ 2:אִ֨ישׁ 3:הָאֱלֹהִ֜ים 4:ה֣וּא 5:וְכָֽל־ 6:מַחֲנֵ֗הוּ 7:וַיָּבֹא֮ 8:וַיַּעֲמֹ֣ד 9:לְפָנָיו֒ 10:וַיֹּ֗אמֶר 11:הִנֵּה־ 12:נָ֤א 13:יָדַ֙עְתִּי֙ 14:כִּ֣י 15:אֵ֤ין 16:אֱלֹהִים֙ 17:בְּכָל־ 18:הָאָ֔רֶץ 19:כִּ֖י 20:אִם־ 21:בְּיִשְׂרָאֵ֑ל 22:וְעַתָּ֛ה 23:קַח־ 24:נָ֥א 25:בְרָכָ֖ה 26:מֵאֵ֥ת 27:עַבְדֶּֽךָ׃
+EN: Then Naaman and#0 all#0 his attendants went back to the#0 man of God#0, stood before him, and#1 declared, “Now I know for sure that there is no God#1 in#0 all#1 the#1 earth except in#1 Israel. So please accept a gift from your servant.”
+g 1 = to
+g 2 = the#0 man
+g 3 = of God
+g 5 = and#0 all
+g 6 = his attendants
+g 8 = stood
+g 9 = before him
+g 10 = and#1 declared
+g 13 = I know
+g 14 = that
+g 15 = there is no
+g 16 = God#1
+g 17 = in#0 all
+g 18 = the#1 earth
+g 21 = in#1 Israel
+g 22 = So
+g 23 = accept
+g 24 = please
+g 25 = a gift
+g 26 = from
+g 27 = your servant
+g 0 = Then + went back
+g 4 = Naaman
+g 11 = Now
+g 12 = for sure
+g 19 20 = except
+s 7 = English does not repeat the movement verb before stood.
+
+@ 5:16
+HE: וַיֹּ֕אמֶר חַי־יְהוָ֛ה אֲשֶׁר־עָמַ֥דְתִּי לְפָנָ֖יו אִם־אֶקָּ֑ח וַיִּפְצַר־בּ֥וֹ לָקַ֖חַת וַיְמָאֵֽן׃
+TOK: 0:וַיֹּ֕אמֶר 1:חַי־ 2:יְהוָ֛ה 3:אֲשֶׁר־ 4:עָמַ֥דְתִּי 5:לְפָנָ֖יו 6:אִם־ 7:אֶקָּ֑ח 8:וַיִּפְצַר־ 9:בּ֥וֹ 10:לָקַ֖חַת 11:וַיְמָאֵֽן׃
+EN: But Elisha replied, “As surely as the LORD lives, before whom I#0 stand, I#1 will not accept#0 it#0.” And although Naaman urged him to accept#1 it#1, he refused.
+g 4 = I#0 stand
+g 9 = him
+g 11 = he refused
+g 0 = But + replied
+g 1 = As surely as + lives
+g 2 = the LORD
+g 3 = whom
+g 5 = before
+g 6 = not
+g 7 = I#1 will + accept#0
+g 8 = And although + urged
+g 10 = to accept
+t Elisha = English names the implicit speaker.
+t Naaman = English names the implicit subject of urged.
+t it#0 = English supplies the object of the first acceptance verb.
+t it#1 = English supplies the object of the second acceptance verb.
+
+@ 5:17
+HE: וַיֹּאמֶר֮ נַעֲמָן֒ וָלֹ֕א יֻתַּן־נָ֣א לְעַבְדְּךָ֔ מַשָּׂ֥א צֶֽמֶד־פְּרָדִ֖ים אֲדָמָ֑ה כִּ֡י לֽוֹא־יַעֲשֶׂה֩ ע֨וֹד עַבְדְּךָ֜ עֹלָ֤ה וָזֶ֙בַח֙ לֵאלֹהִ֣ים אֲחֵרִ֔ים כִּ֖י אִם־לַיהוָֽה׃
+TOK: 0:וַיֹּאמֶר֮ 1:נַעֲמָן֒ 2:וָלֹ֕א 3:יֻתַּן־ 4:נָ֣א 5:לְעַבְדְּךָ֔ 6:מַשָּׂ֥א 7:צֶֽמֶד־ 8:פְּרָדִ֖ים 9:אֲדָמָ֑ה 10:כִּ֡י 11:לֽוֹא־ 12:יַעֲשֶׂה֩ 13:ע֨וֹד 14:עַבְדְּךָ֜ 15:עֹלָ֤ה 16:וָזֶ֙בַח֙ 17:לֵאלֹהִ֣ים 18:אֲחֵרִ֔ים 19:כִּ֖י 20:אִם־ 21:לַיהוָֽה׃
+EN: “If you will#0 not,” said Naaman, “please let me, your#0 servant#0, be given as#0 much soil as#1 a#0 pair of mules can carry. For your#1 servant#1 will#1 never again make a#1 burnt offering or a#2 sacrifice to any other god but the LORD.
+g 0 = said
+g 1 = Naaman
+g 4 = please
+g 6 = can carry
+g 7 = as#1 a pair
+g 8 = of mules
+g 9 = as#0 much soil
+g 10 = For
+g 13 = again
+g 14 = your#1 servant
+g 15 = a#1 burnt offering
+g 16 = or a sacrifice
+g 17 = to + god
+g 18 = any other
+g 21 = the LORD
+g 2 = If + not
+g 3 = let + be given
+g 5 = me, your servant
+g 11 = never
+g 12 = will#1 + make
+g 19 20 = but
+t you will = English supplies the subject and auxiliary in the elliptical condition.
+
+@ 5:18
+HE: לַדָּבָ֣ר הַזֶּ֔ה יִסְלַ֥ח יְהוָ֖ה לְעַבְדֶּ֑ךָ בְּב֣וֹא אֲדֹנִ֣י בֵית־רִמּוֹן֩ לְהִשְׁתַּחֲוֺ֨ת שָׁ֜מָּה וְה֣וּא׀ נִשְׁעָ֣ן עַל־יָדִ֗י וְהִֽשְׁתַּחֲוֵ֙יתִי֙ בֵּ֣ית רִמֹּ֔ן בְּהִשְׁתַּחֲוָיָ֙תִי֙ בֵּ֣ית רִמֹּ֔ן יִסְלַח־נא יְהוָ֥ה לְעַבְדְּךָ֖ בַּדָּבָ֥ר הַזֶּֽה׃
+TOK: 0:לַדָּבָ֣ר 1:הַזֶּ֔ה 2:יִסְלַ֥ח 3:יְהוָ֖ה 4:לְעַבְדֶּ֑ךָ 5:בְּב֣וֹא 6:אֲדֹנִ֣י 7:בֵית־ 8:רִמּוֹן֩ 9:לְהִשְׁתַּחֲוֺ֨ת 10:שָׁ֜מָּה 11:וְה֣וּא׀ 12:נִשְׁעָ֣ן 13:עַל־ 14:יָדִ֗י 15:וְהִֽשְׁתַּחֲוֵ֙יתִי֙ 16:בֵּ֣ית 17:רִמֹּ֔ן 18:בְּהִשְׁתַּחֲוָיָ֙תִי֙ 19:בֵּ֣ית 20:רִמֹּ֔ן 21:יִסְלַח־ 22:נא 23:יְהוָ֥ה 24:לְעַבְדְּךָ֖ 25:בַּדָּבָ֥ר 26:הַזֶּֽה׃
+EN: Yet may#0 the#0 LORD#0 forgive#0 your#0 servant#0 this#0 one thing: When my#0 master goes into the#1 temple#0 of#0 Rimmon#0 to worship there, and#0 he leans on my#1 arm, and#1 I bow down in#0 the#2 temple#1 of#1 Rimmon#1, may#1 the#3 LORD#1 forgive#1 your#1 servant#1 in#1 this#1 matter.”
+g 0 = one thing
+g 1 = this#0
+g 4 = your#0 servant
+g 7 = the#1 temple
+g 8 = of#0 Rimmon
+g 9 = to worship
+g 10 = there
+g 11 = and#0 he
+g 12 = leans
+g 13 = on
+g 14 = my#1 arm
+g 15 = and#1 I bow down
+g 16 = in#0 the temple
+g 17 = of#1 Rimmon
+g 23 = the#3 LORD
+g 24 = your#1 servant
+g 25 = in#1 + matter
+g 26 = this#1
+g 2 = may#0 + forgive#0
+g 3 = the#0 LORD
+g 5 = When + goes into
+g 6 = my#0 master
+g 21 = may#1 + forgive#1
+s 18 19 20 = English states Naaman's bowing in the temple once.
+s 22 = English gives the polite appeal through the wish.
+t Yet = English supplies the concessive opening of the petition.
+
+@ 5:19
+HE: וַיֹּ֥אמֶר ל֖וֹ לֵ֣ךְ לְשָׁל֑וֹם וַיֵּ֥לֶךְ מֵאִתּ֖וֹ כִּבְרַת־אָֽרֶץ׃
+TOK: 0:וַיֹּ֥אמֶר 1:ל֖וֹ 2:לֵ֣ךְ 3:לְשָׁל֑וֹם 4:וַיֵּ֥לֶךְ 5:מֵאִתּ֖וֹ 6:כִּבְרַת־ 7:אָֽרֶץ׃
+EN: “Go in peace,” said Elisha.  But after Naaman had traveled a short distance,
+g 0 = said
+g 2 = Go
+g 3 = in peace
+g 4 = But after + had traveled
+g 6 7 = a short distance
+s 1 = The addressee of the dismissal is implicit in English.
+s 5 = The departure from Elisha is conveyed through the movement and distance.
+t Elisha = English names the implicit speaker.
+t Naaman = English names the implicit subject of traveling.
+
+@ 5:20
+HE: וַיֹּ֣אמֶר גֵּיחֲזִ֗י נַעַר֮ אֱלִישָׁ֣ע אִישׁ־הָאֱלֹהִים֒ הִנֵּ֣ה׀ חָשַׂ֣ךְ אֲדֹנִ֗י אֶֽת־נַעֲמָ֤ן הָֽאֲרַמִּי֙ הַזֶּ֔ה מִקַּ֥חַת מִיָּד֖וֹ אֵ֣ת אֲשֶׁר־הֵבִ֑יא חַי־יְהוָה֙ כִּֽי־אִם־רַ֣צְתִּי אַחֲרָ֔יו וְלָקַחְתִּ֥י מֵאִתּ֖וֹ מְאֽוּמָה׃
+TOK: 0:וַיֹּ֣אמֶר 1:גֵּיחֲזִ֗י 2:נַעַר֮ 3:אֱלִישָׁ֣ע 4:אִישׁ־ 5:הָאֱלֹהִים֒ 6:הִנֵּ֣ה׀ 7:חָשַׂ֣ךְ 8:אֲדֹנִ֗י 9:אֶֽת־ 10:נַעֲמָ֤ן 11:הָֽאֲרַמִּי֙ 12:הַזֶּ֔ה 13:מִקַּ֥חַת 14:מִיָּד֖וֹ 15:אֵ֣ת 16:אֲשֶׁר־ 17:הֵבִ֑יא 18:חַי־ 19:יְהוָה֙ 20:כִּֽי־ 21:אִם־ 22:רַ֣צְתִּי 23:אַחֲרָ֔יו 24:וְלָקַחְתִּ֥י 25:מֵאִתּ֖וֹ 26:מְאֽוּמָה׃
+EN: Gehazi, the#0 servant of#0 Elisha the#1 man of#1 God, said, “Look, my master has spared this Aramean, Naaman, while not accepting what he brought. As surely as the#2 LORD lives, I will run after him#0 and get something from him#1.”
+g 0 = said
+g 1 = Gehazi
+g 2 = the#0 servant
+g 3 = of#0 Elisha
+g 4 = the#1 man
+g 5 = of#1 God
+g 6 = Look
+g 7 = has spared
+g 8 = my master
+g 10 = Naaman
+g 11 = Aramean
+g 12 = this
+g 16 = what
+g 17 = he brought
+g 22 = I will run
+g 23 = after him
+g 24 = and get
+g 25 = from him
+g 26 = something
+g 13 = not accepting
+g 18 = As surely as + lives
+g 19 = the#2 LORD
+s 9 15 = These direct-object markers have no separate English words.
+s 14 = The origin from Naaman's hand is implicit in what he brought.
+s 20 21 = English gives the affirmative oath's force through its promise.
+t while = English supplies the relationship connecting the clauses.
+
+@ 5:21
+HE: וַיִּרְדֹּ֥ף גֵּיחֲזִ֖י אַחֲרֵ֣י נַֽעֲמָ֑ן וַיִּרְאֶ֤ה נַֽעֲמָן֙ רָ֣ץ אַחֲרָ֔יו וַיִּפֹּ֞ל מֵעַ֧ל הַמֶּרְכָּבָ֛ה לִקְרָאת֖וֹ וַיֹּ֥אמֶר הֲשָׁלֽוֹם׃
+TOK: 0:וַיִּרְדֹּ֥ף 1:גֵּיחֲזִ֖י 2:אַחֲרֵ֣י 3:נַֽעֲמָ֑ן 4:וַיִּרְאֶ֤ה 5:נַֽעֲמָן֙ 6:רָ֣ץ 7:אַחֲרָ֔יו 8:וַיִּפֹּ֞ל 9:מֵעַ֧ל 10:הַמֶּרְכָּבָ֛ה 11:לִקְרָאת֖וֹ 12:וַיֹּ֥אמֶר 13:הֲשָׁלֽוֹם׃
+EN: So Gehazi pursued Naaman#0. And when Naaman#1 saw him#0 running toward him#1, he got down from the chariot to meet him#2 and asked, “Is everything all right?”
+g 0 = So + pursued
+g 1 = Gehazi
+g 3 = Naaman#0
+g 6 = running
+g 7 = toward him
+g 8 = he got down
+g 9 = from
+g 10 = the chariot
+g 11 = to meet him
+g 12 = and asked
+g 4 = And when + saw
+g 5 = Naaman#1
+g 13 = all right
+s 2 = English uses a transitive pursuit verb without the relational preposition.
+t him#0 = English supplies the object of sight from the scene.
+t Is everything = English supplies the subject and copula in the question.
+
+@ 5:22
+HE: וַיֹּ֣אמֶר׀ שָׁל֗וֹם אֲדֹנִי֮ שְׁלָחַ֣נִי לֵאמֹר֒ הִנֵּ֣ה עַתָּ֡ה זֶ֠ה בָּ֣אוּ אֵלַ֧י שְׁנֵֽי־נְעָרִ֛ים מֵהַ֥ר אֶפְרַ֖יִם מִבְּנֵ֣י הַנְּבִיאִ֑ים תְּנָה־נָּ֤א לָהֶם֙ כִּכַּר־כֶּ֔סֶף וּשְׁתֵּ֖י חֲלִפ֥וֹת בְּגָדִֽים׃
+TOK: 0:וַיֹּ֣אמֶר׀ 1:שָׁל֗וֹם 2:אֲדֹנִי֮ 3:שְׁלָחַ֣נִי 4:לֵאמֹר֒ 5:הִנֵּ֣ה 6:עַתָּ֡ה 7:זֶ֠ה 8:בָּ֣אוּ 9:אֵלַ֧י 10:שְׁנֵֽי־ 11:נְעָרִ֛ים 12:מֵהַ֥ר 13:אֶפְרַ֖יִם 14:מִבְּנֵ֣י 15:הַנְּבִיאִ֑ים 16:תְּנָה־ 17:נָּ֤א 18:לָהֶם֙ 19:כִּכַּר־ 20:כֶּ֔סֶף 21:וּשְׁתֵּ֖י 22:חֲלִפ֥וֹת 23:בְּגָדִֽים׃
+EN: “Everything is all right,” Gehazi replied. “My master has sent me#0 to#0 say, ‘I have#0 just now discovered that two#0 young men from#0 the#0 sons of#0 the#1 prophets have#1 come to#1 me#1 from#1 the#2 hill country of#1 Ephraim. Please give them a talent of#2 silver and two#1 sets of#3 clothing.’”
+g 2 = My master
+g 3 = has sent me
+g 4 = to#0 say
+g 9 = to#1 me
+g 10 = two#0
+g 11 = young men
+g 12 = from#1 the hill country
+g 13 = of#1 Ephraim
+g 14 = from#0 the sons
+g 15 = of#0 the prophets
+g 16 = give
+g 17 = Please
+g 18 = them
+g 19 = a talent
+g 20 = of#2 silver
+g 21 = and two
+g 22 = sets
+g 23 = of#3 clothing
+g 0 = replied
+g 1 = all right
+g 5 = that
+g 6 7 = just now
+g 8 = have#1 come
+t Everything is = English supplies the subject and copula in the reassurance.
+t Gehazi = English names the implicit speaker.
+t I have = English supplies the subject and auxiliary for the inserted discovery.
+t discovered = English supplies a verb of discovery in the presentational clause.
+
+@ 5:23
+HE: וַיֹּ֣אמֶר נַעֲמָ֔ן הוֹאֵ֖ל קַ֣ח כִּכָּרָ֑יִם וַיִּפְרָץ־בּ֗וֹ וַיָּצַר֩ כִּכְּרַ֨יִם כֶּ֜סֶף בִּשְׁנֵ֣י חֲרִטִ֗ים וּשְׁתֵּי֙ חֲלִפ֣וֹת בְּגָדִ֔ים וַיִּתֵּן֙ אֶל־שְׁנֵ֣י נְעָרָ֔יו וַיִּשְׂא֖וּ לְפָנָֽיו׃
+TOK: 0:וַיֹּ֣אמֶר 1:נַעֲמָ֔ן 2:הוֹאֵ֖ל 3:קַ֣ח 4:כִּכָּרָ֑יִם 5:וַיִּפְרָץ־ 6:בּ֗וֹ 7:וַיָּצַר֩ 8:כִּכְּרַ֨יִם 9:כֶּ֜סֶף 10:בִּשְׁנֵ֣י 11:חֲרִטִ֗ים 12:וּשְׁתֵּי֙ 13:חֲלִפ֣וֹת 14:בְּגָדִ֔ים 15:וַיִּתֵּן֙ 16:אֶל־ 17:שְׁנֵ֣י 18:נְעָרָ֔יו 19:וַיִּשְׂא֖וּ 20:לְפָנָֽיו׃
+EN: But Naaman insisted, “Please, take two#0 talents#0.” And he#0 urged Gehazi#0 to#0 accept them#0. Then he#1 tied up two#1 talents#1 of#0 silver in two#2 bags along with two#3 sets of#1 clothing and gave them#1 to#1 two#4 of#2 his servants, who carried them#2 ahead of#3 Gehazi#1.
+g 0 = But + insisted
+g 1 = Naaman
+g 2 = Please
+g 3 = take
+g 4 = two#0 talents
+g 7 = Then he tied up
+g 8 = two#1 talents
+g 9 = of#0 silver
+g 10 = in two
+g 11 = bags
+g 12 = along with two
+g 13 = sets
+g 14 = of#1 clothing
+g 16 = to#1
+g 17 = two#4
+g 18 = of#2 his servants
+g 5 = And he urged
+g 15 = and gave
+g 19 = carried
+g 20 = ahead of
+s 6 = English names the person given by the pronominal suffix.
+t Gehazi#0 = English names the recipient for a suffixed preposition.
+t Gehazi#1 = English names the person given by the possessive suffix.
+t to#0 accept them = English supplies what he urged Gehazi to do.
+t them#1 = English supplies the object of giving.
+t who = English recasts the action of the servants as a relative.
+t them#2 = English supplies the object of carrying.
+
+@ 5:24
+HE: וַיָּבֹא֙ אֶל־הָעֹ֔פֶל וַיִּקַּ֥ח מִיָּדָ֖ם וַיִּפְקֹ֣ד בַּבָּ֑יִת וַיְשַׁלַּ֥ח אֶת־הָאֲנָשִׁ֖ים וַיֵּלֵֽכוּ׃
+TOK: 0:וַיָּבֹא֙ 1:אֶל־ 2:הָעֹ֔פֶל 3:וַיִּקַּ֥ח 4:מִיָּדָ֖ם 5:וַיִּפְקֹ֣ד 6:בַּבָּ֑יִת 7:וַיְשַׁלַּ֥ח 8:אֶת־ 9:הָאֲנָשִׁ֖ים 10:וַיֵּלֵֽכוּ׃
+EN: When Gehazi came to the#0 hill, he#0 took the#1 gifts from the#2 servants and#0 stored them in the#3 house. Then he#1 dismissed the#4 men, and#1 they departed.
+g 1 = to
+g 2 = the#0 hill
+g 3 = he#0 took
+g 6 = in the house
+g 7 = Then he dismissed
+g 9 = the#4 men
+g 10 = and#1 they departed
+g 0 = When + came
+g 4 = from the servants
+g 5 = and#0 stored
+s 8 = The direct-object marker has no separate English word.
+t Gehazi = English names the subject of coming.
+t the#1 gifts = English supplies the object of taking.
+t them = English supplies the object of storing.
+
+@ 5:25
+HE: וְהוּא־בָא֙ וַיַּעֲמֹ֣ד אֶל־אֲדֹנָ֔יו וַיֹּ֤אמֶר אֵלָיו֙ אֱלִישָׁ֔ע מאן גֵּחֲזִ֑י וַיֹּ֕אמֶר לֹֽא־הָלַ֥ךְ עַבְדְּךָ֖ אָ֥נֶה וָאָֽנָה׃
+TOK: 0:וְהוּא־ 1:בָא֙ 2:וַיַּעֲמֹ֣ד 3:אֶל־ 4:אֲדֹנָ֔יו 5:וַיֹּ֤אמֶר 6:אֵלָיו֙ 7:אֱלִישָׁ֔ע 8:מאן 9:גֵּחֲזִ֑י 10:וַיֹּ֕אמֶר 11:לֹֽא־ 12:הָלַ֥ךְ 13:עַבְדְּךָ֖ 14:אָ֥נֶה 15:וָאָֽנָה׃
+EN: When Gehazi#0 went in and stood before his master, Elisha asked him, “Gehazi#1, where have you been?”  “Your servant did not go anywhere,” he replied.
+g 0 = When Gehazi
+g 1 = went in
+g 2 = and stood
+g 3 = before
+g 4 = his master
+g 5 = asked
+g 6 = him
+g 7 = Elisha
+g 8 = where
+g 9 = Gehazi#1
+g 10 = he replied
+g 13 = Your servant
+g 14 15 = anywhere
+g 11 = not
+g 12 = did + go
+t have you been = English supplies a finite predicate in the question about his whereabouts.
+
+@ 5:26
+HE: וַיֹּ֤אמֶר אֵלָיו֙ לֹא־לִבִּ֣י הָלַ֔ךְ כַּאֲשֶׁ֧ר הָֽפַךְ־אִ֛ישׁ מֵעַ֥ל מֶרְכַּבְתּ֖וֹ לִקְרָאתֶ֑ךָ הַעֵ֞ת לָקַ֤חַת אֶת־הַכֶּ֙סֶף֙ וְלָקַ֣חַת בְּגָדִ֔ים וְזֵיתִ֤ים וּכְרָמִים֙ וְצֹ֣אן וּבָקָ֔ר וַעֲבָדִ֖ים וּשְׁפָחֽוֹת׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֵלָיו֙ 2:לֹא־ 3:לִבִּ֣י 4:הָלַ֔ךְ 5:כַּאֲשֶׁ֧ר 6:הָֽפַךְ־ 7:אִ֛ישׁ 8:מֵעַ֥ל 9:מֶרְכַּבְתּ֖וֹ 10:לִקְרָאתֶ֑ךָ 11:הַעֵ֞ת 12:לָקַ֤חַת 13:אֶת־ 14:הַכֶּ֙סֶף֙ 15:וְלָקַ֣חַת 16:בְּגָדִ֔ים 17:וְזֵיתִ֤ים 18:וּכְרָמִים֙ 19:וְצֹ֣אן 20:וּבָקָ֔ר 21:וַעֲבָדִ֖ים 22:וּשְׁפָחֽוֹת׃
+EN: But Elisha questioned him, “Did not my spirit go with you#0 when the#0 man got down from his chariot to#0 meet you#1? Is this the#1 time to#1 accept money and#0 clothing, olive groves and#1 vineyards, sheep and#2 oxen, menservants and#3 maidservants?
+g 3 = my spirit
+g 5 = when
+g 6 = got down
+g 7 = the#0 man
+g 8 = from
+g 9 = his chariot
+g 10 = to#0 meet you
+g 12 = to#1 accept
+g 14 = money
+g 15 = and#0
+g 16 = clothing
+g 17 = olive groves
+g 18 = and#1 vineyards
+g 19 = sheep
+g 20 = and#2 oxen
+g 21 = menservants
+g 22 = and#3 maidservants
+g 0 = But + questioned
+g 1 = him
+g 2 = not
+g 4 = Did + go
+g 11 = the#1 time
+s 13 = The direct-object marker has no separate English word.
+t Elisha = English names the implicit speaker.
+t Is this = English supplies the subject and copula in the question.
+t with you = English supplies the companion of the spirit's going.
+
+@ 5:27
+HE: וְצָרַ֤עַת נַֽעֲמָן֙ תִּֽדְבַּק־בְּךָ֔ וּֽבְזַרְעֲךָ לְעוֹלָ֑ם וַיֵּצֵ֥א מִלְּפָנָ֖יו מְצֹרָ֥ע כַּשָּֽׁלֶג׃
+TOK: 0:וְצָרַ֤עַת 1:נַֽעֲמָן֙ 2:תִּֽדְבַּק־ 3:בְּךָ֔ 4:וּֽבְזַרְעֲךָ 5:לְעוֹלָ֑ם 6:וַיֵּצֵ֥א 7:מִלְּפָנָ֖יו 8:מְצֹרָ֥ע 9:כַּשָּֽׁלֶג׃
+EN: Therefore, the leprosy of Naaman will cling to you and your descendants forever!”  And as#0 Gehazi left his presence, he was leprous—as#1 white as#2 snow.
+g 0 = Therefore, the leprosy
+g 1 = of Naaman
+g 2 = will cling
+g 3 = to you
+g 4 = and your descendants
+g 5 = forever
+g 8 = leprous
+g 9 = as#2 snow
+g 6 = And as + left
+g 7 = his presence
+t Gehazi = English names the implicit subject of leaving.
+t he was = English supplies the subject and copula before the description.
+t as#1 white = English supplies the color invoked in the comparison.

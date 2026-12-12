@@ -1,0 +1,668 @@
+# Old Testament BSB review: 2 Samuel 22
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 22:1
+HE: וַיְדַבֵּ֤ר דָּוִד֙ לַֽיהוָ֔ה אֶת־דִּבְרֵ֖י הַשִּׁירָ֣ה הַזֹּ֑את בְּיוֹם֩ הִצִּ֨יל יְהוָ֥ה אֹת֛וֹ מִכַּ֥ף כָּל־אֹיְבָ֖יו וּמִכַּ֥ף שָׁאֽוּל׃
+TOK: 0:וַיְדַבֵּ֤ר 1:דָּוִד֙ 2:לַֽיהוָ֔ה 3:אֶת־ 4:דִּבְרֵ֖י 5:הַשִּׁירָ֣ה 6:הַזֹּ֑את 7:בְּיוֹם֩ 8:הִצִּ֨יל 9:יְהוָ֥ה 10:אֹת֛וֹ 11:מִכַּ֥ף 12:כָּל־ 13:אֹיְבָ֖יו 14:וּמִכַּ֥ף 15:שָׁאֽוּל׃
+EN: And David sang this song to the#0 LORD#0 on the#1 day the#2 LORD#1 had delivered him from#0 the#3 hand#0 of#0 all his enemies and from#1 the#4 hand#1 of#1 Saul.
+g 0 = And + sang
+g 1 = David
+g 2 = to the LORD
+g 6 = this
+g 7 = on the day
+g 8 = had delivered
+g 9 = the#2 LORD
+g 10 = him
+g 11 = from#0 the hand
+g 13 = his enemies
+g 4 5 = song // דִּבְרֵי הַשִּׁירָה "words of the song" is compressed into "song".
+g 12 = of#0 all
+g 14 = and from the hand
+g 15 = of#1 Saul
+s 3 = Direct-object marker with no English word.
+
+@ 22:2
+HE: וַיֹּאמַ֑ר יְהוָ֛ה סַֽלְעִ֥י וּמְצֻדָתִ֖י וּמְפַלְטִי־לִֽי׃
+TOK: 0:וַיֹּאמַ֑ר 1:יְהוָ֛ה 2:סַֽלְעִ֥י 3:וּמְצֻדָתִ֖י 4:וּמְפַלְטִי־ 5:לִֽי׃
+EN: He said:  “The LORD is my#0 rock, my#1 fortress, and my#2 deliverer.
+g 0 = He said
+g 1 = The LORD
+g 2 = my#0 rock
+g 3 = my#1 fortress
+g 4 5 = and my deliverer // The pleonastic לִי adds "for me" to the possessive in the deliverer expression.
+t is = Supplied copula in the nominal clause.
+
+@ 22:3
+HE: אֱלֹהֵ֥י צוּרִ֖י אֶחֱסֶה־בּ֑וֹ מָגִנִּ֞י וְקֶ֣רֶן יִשְׁעִ֗י מִשְׂגַּבִּי֙ וּמְנוּסִ֔י מֹשִׁעִ֕י מֵחָמָ֖ס תֹּשִׁעֵֽנִי׃
+TOK: 0:אֱלֹהֵ֥י 1:צוּרִ֖י 2:אֶחֱסֶה־ 3:בּ֑וֹ 4:מָגִנִּ֞י 5:וְקֶ֣רֶן 6:יִשְׁעִ֗י 7:מִשְׂגַּבִּי֙ 8:וּמְנוּסִ֔י 9:מֹשִׁעִ֕י 10:מֵחָמָ֖ס 11:תֹּשִׁעֵֽנִי׃
+EN: My#0 God is my#0 rock, in whom I take refuge#0, my#1 shield, and#0 the horn of my#2 salvation. My#1 stronghold, my#3 refuge#1, and#1 my#4 Savior, You save me from violence.
+g 1 = my#0 rock
+g 4 = my#1 shield
+g 5 = and#0 the horn
+g 6 = of my salvation
+g 7 = My#1 stronghold
+g 8 = my#3 refuge
+g 9 = and#1 my Savior
+g 10 = from violence
+g 11 = You save me
+g 2 = I take refuge
+g 3 = in whom // Relative equivalent of "in Him" on the suffix of בּוֹ.
+s 0 = Variant 2sam-22-3: the construct אֱלֹהֵי differs from Swete's "my God".
+t My#0 God = Variant 2sam-22-3: BSB has the independent expression corresponding to Greek ὁ θεός μου.
+t is = Supplied copula.
+
+@ 22:4
+HE: מְהֻלָּ֖ל אֶקְרָ֣א יְהוָ֑ה וּמֵאֹיְבַ֖י אִוָּשֵֽׁעַ׃
+TOK: 0:מְהֻלָּ֖ל 1:אֶקְרָ֣א 2:יְהוָ֑ה 3:וּמֵאֹיְבַ֖י 4:אִוָּשֵֽׁעַ׃
+EN: I#0 will call upon the LORD, who is worthy to be#0 praised; so shall I#1 be#1 saved from my enemies.
+g 0 = to be praised
+g 1 = I#0 will call upon
+g 2 = the LORD
+g 3 = so + from my enemies // The ו of וּמֵאֹיְבַי supplies the consequence.
+g 4 = shall I be saved
+t who is worthy = BSB supplies a relative clause around the passive participle "praised".
+
+@ 22:5
+HE: כִּ֥י אֲפָפֻ֖נִי מִשְׁבְּרֵי־מָ֑וֶת נַחֲלֵ֥י בְלִיַּ֖עַל יְבַעֲתֻֽנִי׃
+TOK: 0:כִּ֥י 1:אֲפָפֻ֖נִי 2:מִשְׁבְּרֵי־ 3:מָ֑וֶת 4:נַחֲלֵ֥י 5:בְלִיַּ֖עַל 6:יְבַעֲתֻֽנִי׃
+EN: For the#0 waves of#0 death engulfed me#0; the#1 torrents of#1 chaos overwhelmed me#1.
+g 0 = For
+g 1 = engulfed me
+g 2 = the#0 waves
+g 3 = of#0 death
+g 4 = the#1 torrents
+g 5 = of#1 chaos
+g 6 = overwhelmed me
+
+@ 22:6
+HE: חֶבְלֵ֥י שְׁא֖וֹל סַבֻּ֑נִי קִדְּמֻ֖נִי מֹֽקְשֵׁי מָֽוֶת׃
+TOK: 0:חֶבְלֵ֥י 1:שְׁא֖וֹל 2:סַבֻּ֑נִי 3:קִדְּמֻ֖נִי 4:מֹֽקְשֵׁי 5:מָֽוֶת׃
+EN: The cords of#0 Sheol entangled me#0; the snares of#1 death confronted me#1.
+g 0 = The cords
+g 1 = of#0 Sheol
+g 2 = entangled me
+g 3 = confronted me
+g 4 = the snares
+g 5 = of#1 death
+
+@ 22:7
+HE: בַּצַּר־לִי֙ אֶקְרָ֣א יְהוָ֔ה וְאֶל־אֱלֹהַ֖י אֶקְרָ֑א וַיִּשְׁמַ֤ע מֵהֵֽיכָלוֹ֙ קוֹלִ֔י וְשַׁוְעָתִ֖י בְּאָזְנָֽיו׃
+TOK: 0:בַּצַּר־ 1:לִי֙ 2:אֶקְרָ֣א 3:יְהוָ֔ה 4:וְאֶל־ 5:אֱלֹהַ֖י 6:אֶקְרָ֑א 7:וַיִּשְׁמַ֤ע 8:מֵהֵֽיכָלוֹ֙ 9:קוֹלִ֔י 10:וְשַׁוְעָתִ֖י 11:בְּאָזְנָֽיו׃
+EN: In my#0 distress I#0 called upon the LORD; I#1 cried out to my#1 God. And from His#0 temple He heard my#2 voice, and my#3 cry for help reached His#1 ears.
+g 2 = I#0 called upon
+g 3 = the LORD
+g 4 = to
+g 5 = my#1 God
+g 6 = I#1 cried out
+g 7 = And + He heard
+g 8 = from His temple
+g 9 = my#2 voice
+g 10 = and my cry for help
+g 0 = In + distress
+g 1 = my#0 // The dative "to me" gives the English possessive.
+g 11 = His#1 ears
+t reached = The BSB verbalizes the position "in His ears"; Samuel has no verb here as Psalm 18:6 does.
+
+@ 22:8
+HE: ותגעש וַתִּרְעַשׁ֙ הָאָ֔רֶץ מוֹסְד֥וֹת הַשָּׁמַ֖יִם יִרְגָּ֑זוּ וַיִּֽתְגָּעֲשׁ֖וּ כִּֽי־חָ֥רָה לֽוֹ׃
+TOK: 0:ותגעש 1:וַתִּרְעַשׁ֙ 2:הָאָ֔רֶץ 3:מוֹסְד֥וֹת 4:הַשָּׁמַ֖יִם 5:יִרְגָּ֑זוּ 6:וַיִּֽתְגָּעֲשׁ֖וּ 7:כִּֽי־ 8:חָ֥רָה 9:לֽוֹ׃
+EN: Then the#0 earth shook and quaked; the#1 foundations of the#2 heavens trembled; they were shaken because He burned with anger.
+g 1 = and quaked
+g 3 = the#1 foundations
+g 4 = of the heavens
+g 5 = trembled
+g 6 = they were shaken
+g 7 = because
+g 0 = Then + shook // BSB matches the sense of the written ותגעש and read וַיִּתְגָּעַשׁ; its ו gives "Then".
+g 2 = the#0 earth
+g 8 = burned with anger
+g 9 = He // In חָרָה לוֹ "it was hot to Him", לוֹ gives the subject in English.
+
+@ 22:9
+HE: עָלָ֤ה עָשָׁן֙ בְּאַפּ֔וֹ וְאֵ֥שׁ מִפִּ֖יו תֹּאכֵ֑ל גֶּחָלִ֖ים בָּעֲר֥וּ מִמֶּֽנּוּ׃
+TOK: 0:עָלָ֤ה 1:עָשָׁן֙ 2:בְּאַפּ֔וֹ 3:וְאֵ֥שׁ 4:מִפִּ֖יו 5:תֹּאכֵ֑ל 6:גֶּחָלִ֖ים 7:בָּעֲר֥וּ 8:מִמֶּֽנּוּ׃
+EN: Smoke rose from#0 His#0 nostrils, and consuming fire came from#1 His#1 mouth; glowing coals blazed forth.
+g 0 = rose
+g 1 = Smoke
+g 2 = from#0 His nostrils
+g 6 = glowing coals
+g 3 = and + fire
+g 4 = from#1 His mouth
+g 5 = consuming
+g 7 = blazed
+g 8 = forth // "From Him" gives the direction "forth", as in Psalm 18:8.
+t came = Supplied verb in a clause whose source predicate is "consuming".
+
+@ 22:10
+HE: וַיֵּ֥ט שָׁמַ֖יִם וַיֵּרַ֑ד וַעֲרָפֶ֖ל תַּ֥חַת רַגְלָֽיו׃
+TOK: 0:וַיֵּ֥ט 1:שָׁמַ֖יִם 2:וַיֵּרַ֑ד 3:וַעֲרָפֶ֖ל 4:תַּ֥חַת 5:רַגְלָֽיו׃
+EN: He parted the heavens and came down with dark clouds beneath His feet.
+g 0 = He parted
+g 1 = the heavens
+g 2 = and came down
+g 3 = with dark clouds
+g 4 = beneath
+g 5 = His feet
+
+@ 22:11
+HE: וַיִּרְכַּ֥ב עַל־כְּר֖וּב וַיָּעֹ֑ף וַיֵּרָ֖א עַל־כַּנְפֵי־רֽוּחַ׃
+TOK: 0:וַיִּרְכַּ֥ב 1:עַל־ 2:כְּר֖וּב 3:וַיָּעֹ֑ף 4:וַיֵּרָ֖א 5:עַל־ 6:כַּנְפֵי־ 7:רֽוּחַ׃
+EN: He#0 mounted a cherub and flew; He#1 soared on the#0 wings of the#1 wind.
+g 2 = a cherub
+g 3 = and flew
+g 5 = on
+g 6 = the#0 wings
+g 7 = of the wind
+g 0 1 = He#0 mounted // "Ride upon" is compressed into "mounted".
+s 4 = Installed וַיֵּרָא means "He was seen"; the BSB footnote attributes "soared" to many Hebrew manuscripts and cites Psalm 18:10 (rule 43).
+t He#1 soared = Alternate Hebrew reading corresponding to וַיֵּדֶא in Psalm 18:10, as identified by the BSB footnote (rule 43).
+
+@ 22:12
+HE: וַיָּ֥שֶׁת חֹ֛שֶׁךְ סְבִיבֹתָ֖יו סֻכּ֑וֹת חַֽשְׁרַת־מַ֖יִם עָבֵ֥י שְׁחָקִֽים׃
+TOK: 0:וַיָּ֥שֶׁת 1:חֹ֛שֶׁךְ 2:סְבִיבֹתָ֖יו 3:סֻכּ֑וֹת 4:חַֽשְׁרַת־ 5:מַ֖יִם 6:עָבֵ֥י 7:שְׁחָקִֽים׃
+EN: He made darkness a#0 canopy around Him, a#1 gathering of water and thick clouds.
+g 0 = He made
+g 1 = darkness
+g 2 = around Him
+g 3 = a#0 canopy
+g 4 = a#1 gathering
+g 5 = of water
+g 6 = thick clouds
+s 7 = "Skies" is absorbed in the description of clouds; the English has no separate equivalent.
+t and = Supplied conjunction before "thick clouds". No conjunction joins these nouns in Hebrew.
+
+@ 22:13
+HE: מִנֹּ֖גַהּ נֶגְדּ֑וֹ בָּעֲר֖וּ גַּחֲלֵי־אֵֽשׁ׃
+TOK: 0:מִנֹּ֖גַהּ 1:נֶגְדּ֑וֹ 2:בָּעֲר֖וּ 3:גַּחֲלֵי־ 4:אֵֽשׁ׃
+EN: From the brightness of#0 His presence coals of#1 fire blazed forth.
+g 0 = From the brightness
+g 1 = of#0 His presence
+g 2 = blazed forth
+g 3 = coals
+g 4 = of#1 fire
+
+@ 22:14
+HE: יַרְעֵ֥ם מִן־שָׁמַ֖יִם יְהוָ֑ה וְעֶלְי֖וֹן יִתֵּ֥ן קוֹלֽוֹ׃
+TOK: 0:יַרְעֵ֥ם 1:מִן־ 2:שָׁמַ֖יִם 3:יְהוָ֑ה 4:וְעֶלְי֖וֹן 5:יִתֵּ֥ן 6:קוֹלֽוֹ׃
+EN: The LORD thundered from heaven; the#0 voice of the#1 Most High resounded.
+g 0 = thundered
+g 1 = from
+g 2 = heaven
+g 3 = The LORD
+g 4 = of the Most High
+g 5 = resounded
+g 6 = the#0 voice
+
+@ 22:15
+HE: וַיִּשְׁלַ֥ח חִצִּ֖ים וַיְפִיצֵ֑ם בָּרָ֖ק ויהמם׃
+TOK: 0:וַיִּשְׁלַ֥ח 1:חִצִּ֖ים 2:וַיְפִיצֵ֑ם 3:בָּרָ֖ק 4:ויהמם׃
+EN: He#0 shot His arrows and#0 scattered the foes; He#1 hurled lightning and#1 routed them.
+g 0 = He#0 shot
+g 1 = arrows
+g 2 = and#0 scattered the foes // "The foes" renders the common-object suffix on this verb.
+g 3 = lightning
+g 4 = and#1 routed them // BSB renders the object suffix of ketiv ויהמם. Qere וַיָּהֹם lacks it.
+t His = The bare "arrows" in Samuel lacks the possessive suffix found in Psalm 18:14.
+t He#1 hurled = Syntactically supplied verb and subject before the Hebrew noun "lightning"; Psalm 18:14 has a second verb.
+
+@ 22:16
+HE: וַיֵּֽרָאוּ֙ אֲפִ֣קֵי יָ֔ם יִגָּל֖וּ מֹסְד֣וֹת תֵּבֵ֑ל בְּגַעֲרַ֣ת יְהוָ֔ה מִנִּשְׁמַ֖ת ר֥וּחַ אַפּֽוֹ׃
+TOK: 0:וַיֵּֽרָאוּ֙ 1:אֲפִ֣קֵי 2:יָ֔ם 3:יִגָּל֖וּ 4:מֹסְד֣וֹת 5:תֵּבֵ֑ל 6:בְּגַעֲרַ֣ת 7:יְהוָ֔ה 8:מִנִּשְׁמַ֖ת 9:ר֥וּחַ 10:אַפּֽוֹ׃
+EN: The channels of#0 the#0 sea appeared, and the#1 foundations of#1 the#2 world were exposed at#0 the#3 rebuke of#2 the#4 LORD, at#1 the#5 blast of#3 the#6 breath of#4 His nostrils.
+g 0 = appeared
+g 1 = The channels
+g 2 = of#0 the sea
+g 3 = were exposed
+g 4 = the#1 foundations
+g 5 = of#1 the world
+g 6 = at#0 the rebuke
+g 7 = of#2 the LORD
+g 8 = at#1 the blast
+g 9 = of#3 the breath
+g 10 = of#4 His nostrils
+t and = Supplied conjunction. The Hebrew verb יִגָּלוּ has no ו, unlike Psalm 18:15.
+
+@ 22:17
+HE: יִשְׁלַ֥ח מִמָּר֖וֹם יִקָּחֵ֑נִי יַֽמְשֵׁ֖נִי מִמַּ֥יִם רַבִּֽים׃
+TOK: 0:יִשְׁלַ֥ח 1:מִמָּר֖וֹם 2:יִקָּחֵ֑נִי 3:יַֽמְשֵׁ֖נִי 4:מִמַּ֥יִם 5:רַבִּֽים׃
+EN: He#0 reached down from on high and took hold of#0 me#0; He#1 drew me#1 out of#1 deep waters.
+g 0 = He#0 reached down
+g 1 = from on high
+g 3 = He#1 drew me
+g 2 = took hold of me
+g 4 = out of + waters // The מ of מִמַּיִם contributes "out of".
+g 5 = deep
+t and = Supplied conjunction. Hebrew יִקָּחֵנִי has no ו.
+
+@ 22:18
+HE: יַצִּילֵ֕נִי מֵאֹיְבִ֖י עָ֑ז מִשֹּׂ֣נְאַ֔י כִּ֥י אָמְצ֖וּ מִמֶּֽנִּי׃
+TOK: 0:יַצִּילֵ֕נִי 1:מֵאֹיְבִ֖י 2:עָ֑ז 3:מִשֹּׂ֣נְאַ֔י 4:כִּ֥י 5:אָמְצ֖וּ 6:מִמֶּֽנִּי׃
+EN: He rescued me#0 from#0 my powerful enemy, from#1 foes too mighty for me#1.
+g 0 = He rescued me
+g 3 = from#1 foes
+g 5 = too mighty
+g 6 = for me
+g 1 = from#0 my + enemy // The source suffix gives "my".
+g 2 = powerful
+s 4 = "For" introduces the cause; BSB renders the clause as an apposition "foes too mighty for me".
+
+@ 22:19
+HE: יְקַדְּמֻ֖נִי בְּי֣וֹם אֵידִ֑י וַיְהִ֧י יְהוָ֛ה מִשְׁעָ֖ן לִֽי׃
+TOK: 0:יְקַדְּמֻ֖נִי 1:בְּי֣וֹם 2:אֵידִ֑י 3:וַיְהִ֧י 4:יְהוָ֛ה 5:מִשְׁעָ֖ן 6:לִֽי׃
+EN: They confronted me in my#0 day of calamity, but the LORD was my#1 support.
+g 0 = They confronted me
+g 3 = but + was
+g 4 = the LORD
+g 1 = in + day
+g 2 = my#0 + of calamity
+g 5 = support
+g 6 = my#1 // The dative "to me" gives the second possessive.
+
+@ 22:20
+HE: וַיֹּצֵ֥א לַמֶּרְחָ֖ב אֹתִ֑י יְחַלְּצֵ֖נִי כִּי־חָ֥פֵֽץ בִּֽי׃
+TOK: 0:וַיֹּצֵ֥א 1:לַמֶּרְחָ֖ב 2:אֹתִ֑י 3:יְחַלְּצֵ֖נִי 4:כִּי־ 5:חָ֥פֵֽץ 6:בִּֽי׃
+EN: He#0 brought me#0 out into the open; He#1 rescued me#1 because He#2 delighted in me#2.
+g 1 = into the open
+g 3 = He#1 rescued me
+g 4 = because
+g 5 = He#2 delighted
+g 6 = in me
+g 0 = He#0 brought + out
+g 2 = me#0 // The suffixed object marker explicitly supplies "me".
+
+@ 22:21
+HE: יִגְמְלֵ֥נִי יְהוָ֖ה כְּצִדְקָתִ֑י כְּבֹ֥ר יָדַ֖י יָשִׁ֥יב לִֽי׃
+TOK: 0:יִגְמְלֵ֥נִי 1:יְהוָ֖ה 2:כְּצִדְקָתִ֑י 3:כְּבֹ֥ר 4:יָדַ֖י 5:יָשִׁ֥יב 6:לִֽי׃
+EN: The LORD has#0 rewarded me#0 according#0 to#0 my#0 righteousness; He has#1 repaid me#1 according#1 to#1 the cleanness of my#1 hands.
+g 0 = has#0 rewarded me
+g 1 = The LORD
+g 2 = according#0 to my righteousness
+g 3 = according#1 to the cleanness
+g 4 = of my hands
+g 5 = He has repaid
+g 6 = me#1
+
+@ 22:22
+HE: כִּ֥י שָׁמַ֖רְתִּי דַּרְכֵ֣י יְהוָ֑ה וְלֹ֥א רָשַׁ֖עְתִּי מֵאֱלֹהָֽי׃
+TOK: 0:כִּ֥י 1:שָׁמַ֖רְתִּי 2:דַּרְכֵ֣י 3:יְהוָ֑ה 4:וְלֹ֥א 5:רָשַׁ֖עְתִּי 6:מֵאֱלֹהָֽי׃
+EN: For I have#0 kept the#0 ways of the#1 LORD and have#1 not wickedly departed from my God.
+g 0 = For
+g 1 = I have kept
+g 2 = the#0 ways
+g 3 = of the LORD
+g 6 = from my God
+g 4 = and + not
+g 5 = have#1 + wickedly departed
+
+@ 22:23
+HE: כִּ֥י כָל־משפטו לְנֶגְדִּ֑י וְחֻקֹּתָ֖יו לֹא־אָס֥וּר מִמֶּֽנָּה׃
+TOK: 0:כִּ֥י 1:כָל־ 2:משפטו 3:לְנֶגְדִּ֑י 4:וְחֻקֹּתָ֖יו 5:לֹא־ 6:אָס֥וּר 7:מִמֶּֽנָּה׃
+EN: For all His#0 ordinances are before me; I have not disregarded His#1 statutes.
+g 0 = For
+g 1 = all
+g 3 = before me
+g 4 = His#1 statutes
+g 2 = His#0 ordinances // BSB plural matches qere מִשְׁפָּטָיו; ketiv משפטו is singular as read in OSHB.
+g 5 = not
+g 6 7 = I have + disregarded // "Turn away from it" underlies the BSB verb; the preposition's object is recast as the direct object.
+t are = Supplied copula before "before me".
+
+@ 22:24
+HE: וָאֶהְיֶ֥ה תָמִ֖ים ל֑וֹ וָאֶשְׁתַּמְּרָ֖ה מֵעֲוֺנִֽי׃
+TOK: 0:וָאֶהְיֶ֥ה 1:תָמִ֖ים 2:ל֑וֹ 3:וָאֶשְׁתַּמְּרָ֖ה 4:מֵעֲוֺנִֽי׃
+EN: And I have been blameless before Him and kept myself from iniquity.
+g 2 = before Him
+g 3 = and kept myself
+g 4 = from iniquity
+g 0 = And I have been
+g 1 = blameless
+
+@ 22:25
+HE: וַיָּ֧שֶׁב יְהוָ֛ה לִ֖י כְּצִדְקָתִ֑י כְּבֹרִ֖י לְנֶ֥גֶד עֵינָֽיו׃
+TOK: 0:וַיָּ֧שֶׁב 1:יְהוָ֛ה 2:לִ֖י 3:כְּצִדְקָתִ֑י 4:כְּבֹרִ֖י 5:לְנֶ֥גֶד 6:עֵינָֽיו׃
+EN: So the LORD has repaid me according#0 to#0 my#0 righteousness, according#1 to#1 my#1 cleanness in His sight.
+g 0 = So + has repaid
+g 1 = the LORD
+g 2 = me
+g 3 = according#0 to my righteousness
+g 4 = according#1 to my cleanness
+g 5 = in
+g 6 = His sight
+
+@ 22:26
+HE: עִם־חָסִ֖יד תִּתְחַסָּ֑ד עִם־גִּבּ֥וֹר תָּמִ֖ים תִּתַּמָּֽם׃
+TOK: 0:עִם־ 1:חָסִ֖יד 2:תִּתְחַסָּ֑ד 3:עִם־ 4:גִּבּ֥וֹר 5:תָּמִ֖ים 6:תִּתַּמָּֽם׃
+EN: To the#0 faithful#0 You#0 show#0 Yourself#0 faithful#1, to the#1 blameless#0 You#1 show#1 Yourself#1 blameless#1;
+g 0 = To
+g 1 = the#0 faithful
+g 2 = You#0 show Yourself faithful
+g 3 = to
+g 6 = You#1 show Yourself blameless
+g 4 5 = the#1 blameless // "Blameless man" is condensed to "the blameless".
+
+@ 22:27
+HE: עִם־נָבָ֖ר תִּתָּבָ֑ר וְעִם־עִקֵּ֖שׁ תִּתַּפָּֽל׃
+TOK: 0:עִם־ 1:נָבָ֖ר 2:תִּתָּבָ֑ר 3:וְעִם־ 4:עִקֵּ֖שׁ 5:תִּתַּפָּֽל׃
+EN: to#0 the#0 pure#0 You#0 show#0 Yourself#0 pure#1, but to#1 the#1 crooked You#1 show#1 Yourself#1 shrewd.
+g 0 = to#0
+g 1 = the#0 pure
+g 2 = You#0 show Yourself pure
+g 3 = but to
+g 4 = the#1 crooked
+g 5 = You#1 show Yourself shrewd
+
+@ 22:28
+HE: וְאֶת־עַ֥ם עָנִ֖י תּוֹשִׁ֑יעַ וְעֵינֶ֥יךָ עַל־רָמִ֖ים תַּשְׁפִּֽיל׃
+TOK: 0:וְאֶת־ 1:עַ֥ם 2:עָנִ֖י 3:תּוֹשִׁ֑יעַ 4:וְעֵינֶ֥יךָ 5:עַל־ 6:רָמִ֖ים 7:תַּשְׁפִּֽיל׃
+EN: You save an afflicted people, but Your eyes are on the haughty to bring them down.
+g 1 = people
+g 2 = an afflicted
+g 3 = You save
+g 4 = but Your eyes
+g 6 = the haughty
+g 7 = to bring + down
+s 0 = Direct-object marker with a connective English leaves implicit at the start.
+g 5 = on
+t are = Copula supplied to express the locative predicate.
+t them = Object supplied for the lowering verb, with no Hebrew suffix.
+
+@ 22:29
+HE: כִּֽי־אַתָּ֥ה נֵירִ֖י יְהוָ֑ה וַיהוָ֖ה יַגִּ֥יהַּ חָשְׁכִּֽי׃
+TOK: 0:כִּֽי־ 1:אַתָּ֥ה 2:נֵירִ֖י 3:יְהוָ֑ה 4:וַיהוָ֖ה 5:יַגִּ֥יהַּ 6:חָשְׁכִּֽי׃
+EN: For You, O LORD#0, are my#0 lamp; the LORD#1 lights up my#1 darkness.
+g 0 = For
+g 1 = You
+g 2 = my#0 lamp
+g 3 = O LORD
+g 4 = the LORD
+g 5 = lights up
+g 6 = my#1 darkness
+t are = Supplied copula. BSB has the Hebrew lamp as a predicate noun.
+
+@ 22:30
+HE: כִּ֥י בְכָ֖ה אָר֣וּץ גְּד֑וּד בֵּאלֹהַ֖י אֲדַלֶּג־שֽׁוּר׃
+TOK: 0:כִּ֥י 1:בְכָ֖ה 2:אָר֣וּץ 3:גְּד֑וּד 4:בֵּאלֹהַ֖י 5:אֲדַלֶּג־ 6:שֽׁוּר׃
+EN: For in You I#0 can#0 charge an army; with my God I#1 can#1 scale a wall.
+g 0 = For
+g 1 = in You
+g 2 = I#0 can charge
+g 3 = an army
+g 4 = with my God
+g 5 = I#1 can scale
+g 6 = a wall
+
+@ 22:31
+HE: הָאֵ֖ל תָּמִ֣ים דַּרְכּ֑וֹ אִמְרַ֤ת יְהוָה֙ צְרוּפָ֔ה מָגֵ֣ן ה֔וּא לְכֹ֖ל הַחֹסִ֥ים בּֽוֹ׃
+TOK: 0:הָאֵ֖ל 1:תָּמִ֣ים 2:דַּרְכּ֑וֹ 3:אִמְרַ֤ת 4:יְהוָה֙ 5:צְרוּפָ֔ה 6:מָגֵ֣ן 7:ה֔וּא 8:לְכֹ֖ל 9:הַחֹסִ֥ים 10:בּֽוֹ׃
+EN: As for God, His way is#0 perfect; the#0 word of the#1 LORD is#1 flawless. He is#2 a shield to all who take refuge in Him.
+g 0 = God
+g 1 = perfect
+g 2 = His way
+g 3 = the#0 word
+g 4 = of the LORD
+g 6 = a shield
+g 7 = He
+g 8 = to all
+g 9 = who take refuge
+g 10 = in Him
+g 5 = flawless // The participle "refined" is rendered adjectivally.
+t As for = BSB marks the fronted topic with a phrase that has no source word.
+t is#0 = Supplied copula before the adjective "perfect".
+t is#1 = Supplied copula before the adjective "flawless".
+t is#2 = Supplied copula. הוּא is translated as the separate pronoun "He".
+
+@ 22:32
+HE: כִּ֥י מִי־אֵ֖ל מִבַּלְעֲדֵ֣י יְהוָ֑ה וּמִ֥י צ֖וּר מִֽבַּלְעֲדֵ֥י אֱלֹהֵֽינוּ׃
+TOK: 0:כִּ֥י 1:מִי־ 2:אֵ֖ל 3:מִבַּלְעֲדֵ֣י 4:יְהוָ֑ה 5:וּמִ֥י 6:צ֖וּר 7:מִֽבַּלְעֲדֵ֥י 8:אֱלֹהֵֽינוּ׃
+EN: For who#0 is#0 God#0 besides the#0 LORD? And who#1 is#1 the#1 Rock except our God#1?
+g 0 = For
+g 1 = who#0
+g 2 = God#0
+g 3 = besides
+g 4 = the#0 LORD
+g 5 = And who
+g 6 = the#1 Rock
+g 7 = except
+g 8 = our God
+t is#0 = Supplied copula in the first question.
+t is#1 = Supplied copula in the second question.
+
+@ 22:33
+HE: הָאֵ֥ל מָעוּזִּ֖י חָ֑יִל וַיַּתֵּ֥ר תָּמִ֖ים דרכו׃
+TOK: 0:הָאֵ֥ל 1:מָעוּזִּ֖י 2:חָ֑יִל 3:וַיַּתֵּ֥ר 4:תָּמִ֖ים 5:דרכו׃
+EN: God is my#0 strong fortress and He makes my#1 way clear.
+g 0 = God
+g 2 = strong
+g 3 = and He makes
+g 4 = clear
+g 1 = my#0 + fortress
+g 5 = my#1 way // BSB follows qere דַּרְכִּי "my way" over written דרכו "his way".
+t is = Supplied copula in the fortress clause.
+
+@ 22:34
+HE: מְשַׁוֶּ֥ה רגליו כָּאַיָּל֑וֹת וְעַ֥ל בָּמוֹתַ֖י יַעֲמִדֵֽנִי׃
+TOK: 0:מְשַׁוֶּ֥ה 1:רגליו 2:כָּאַיָּל֑וֹת 3:וְעַ֥ל 4:בָּמוֹתַ֖י 5:יַעֲמִדֵֽנִי׃
+EN: He makes my feet like those of a deer and stations me upon the heights.
+g 0 = He makes
+g 2 = like those of a deer
+g 4 = the heights
+g 1 = my feet // BSB follows qere רַגְלַי "my feet"; ketiv רגליו reads "his feet".
+g 3 = and + upon
+g 5 = stations me
+
+@ 22:35
+HE: מְלַמֵּ֥ד יָדַ֖י לַמִּלְחָמָ֑ה וְנִחַ֥ת קֶֽשֶׁת־נְחוּשָׁ֖ה זְרֹעֹתָֽי׃
+TOK: 0:מְלַמֵּ֥ד 1:יָדַ֖י 2:לַמִּלְחָמָ֑ה 3:וְנִחַ֥ת 4:קֶֽשֶׁת־ 5:נְחוּשָׁ֖ה 6:זְרֹעֹתָֽי׃
+EN: He trains my#0 hands for battle; my#1 arms can bend a bow of bronze.
+g 0 = He trains
+g 1 = my#0 hands
+g 2 = for battle
+g 3 = can bend
+g 4 = a bow
+g 5 = of bronze
+g 6 = my#1 arms
+
+@ 22:36
+HE: וַתִּתֶּן־לִ֖י מָגֵ֣ן יִשְׁעֶ֑ךָ וַעֲנֹתְךָ֖ תַּרְבֵּֽנִי׃
+TOK: 0:וַתִּתֶּן־ 1:לִ֖י 2:מָגֵ֣ן 3:יִשְׁעֶ֑ךָ 4:וַעֲנֹתְךָ֖ 5:תַּרְבֵּֽנִי׃
+EN: You have given me#0 Your#0 shield of salvation, and Your#1 gentleness exalts me#1.
+g 0 = You have given
+g 1 = me#0
+g 4 = and Your gentleness
+g 5 = exalts me
+g 2 = shield
+g 3 = Your#0 + of salvation // The suffix of יִשְׁעֶךָ "Your salvation" supplies "Your".
+
+@ 22:37
+HE: תַּרְחִ֥יב צַעֲדִ֖י תַּחְתֵּ֑נִי וְלֹ֥א מָעֲד֖וּ קַרְסֻלָּֽי׃
+TOK: 0:תַּרְחִ֥יב 1:צַעֲדִ֖י 2:תַּחְתֵּ֑נִי 3:וְלֹ֥א 4:מָעֲד֖וּ 5:קַרְסֻלָּֽי׃
+EN: You broaden the path beneath me so that my ankles do not give way.
+g 0 = You broaden
+g 1 = the path
+g 2 = beneath me
+g 5 = my ankles
+g 3 = so that + not
+g 4 = do + give way
+
+@ 22:38
+HE: אֶרְדְּפָ֥ה אֹיְבַ֖י וָאַשְׁמִידֵ֑ם וְלֹ֥א אָשׁ֖וּב עַד־כַּלּוֹתָֽם׃
+TOK: 0:אֶרְדְּפָ֥ה 1:אֹיְבַ֖י 2:וָאַשְׁמִידֵ֑ם 3:וְלֹ֥א 4:אָשׁ֖וּב 5:עַד־ 6:כַּלּוֹתָֽם׃
+EN: I#0 pursued my enemies and destroyed them; I#1 did not turn back until they were consumed.
+g 0 = I#0 pursued
+g 1 = my enemies
+g 2 = and destroyed them
+g 5 = until
+g 6 = they were consumed
+g 3 = not
+g 4 = I#1 did + turn back
+
+@ 22:39
+HE: וָאֲכַלֵּ֥ם וָאֶמְחָצֵ֖ם וְלֹ֣א יְקוּמ֑וּן וַֽיִּפְּל֖וּ תַּ֥חַת רַגְלָֽי׃
+TOK: 0:וָאֲכַלֵּ֥ם 1:וָאֶמְחָצֵ֖ם 2:וְלֹ֣א 3:יְקוּמ֑וּן 4:וַֽיִּפְּל֖וּ 5:תַּ֥חַת 6:רַגְלָֽי׃
+EN: I devoured and crushed them so they#0 could not rise; they#1 have fallen under my feet.
+g 0 = I devoured
+g 1 = and crushed them
+g 4 = they#1 have fallen
+g 5 = under
+g 6 = my feet
+g 2 = so + not
+g 3 = they#0 could + rise // BSB expresses the modal force of the finite verb; Samuel has no separate "be able" as in Psalm 18:38.
+
+@ 22:40
+HE: וַתַּזְרֵ֥נִי חַ֖יִל לַמִּלְחָמָ֑ה תַּכְרִ֥יעַ קָמַ֖י תַּחְתֵּֽנִי׃
+TOK: 0:וַתַּזְרֵ֥נִי 1:חַ֖יִל 2:לַמִּלְחָמָ֑ה 3:תַּכְרִ֥יעַ 4:קָמַ֖י 5:תַּחְתֵּֽנִי׃
+EN: You#0 have#0 armed me#0 with strength for battle; You#1 have#1 subdued my foes beneath me#1.
+g 0 = You#0 have armed me
+g 1 = with strength
+g 2 = for battle
+g 3 = You#1 have subdued
+g 4 = my foes
+g 5 = beneath me
+
+@ 22:41
+HE: וְאֹ֣יְבַ֔י תַּ֥תָּה לִּ֖י עֹ֑רֶף מְשַׂנְאַ֖י וָאַצְמִיתֵֽם׃
+TOK: 0:וְאֹ֣יְבַ֔י 1:תַּ֥תָּה 2:לִּ֖י 3:עֹ֑רֶף 4:מְשַׂנְאַ֖י 5:וָאַצְמִיתֵֽם׃
+EN: You have made my enemies retreat before me#0; I put an end to those who hated me#1.
+g 0 = my enemies
+g 1 = You have made
+g 2 = before me
+g 3 = retreat
+g 4 = those who hated me
+g 5 = I put an end to // The verb's pronominal object refers to "those who hated me", the preceding Hebrew expression.
+
+@ 22:42
+HE: יִשְׁע֖וּ וְאֵ֣ין מֹשִׁ֑יעַ אֶל־יְהוָ֖ה וְלֹ֥א עָנָֽם׃
+TOK: 0:יִשְׁע֖וּ 1:וְאֵ֣ין 2:מֹשִׁ֑יעַ 3:אֶל־ 4:יְהוָ֖ה 5:וְלֹ֥א 6:עָנָֽם׃
+EN: They looked, but#0 there was no one to#0 save them— to#1 the LORD, but#1 He did not answer.
+g 0 = They looked
+g 3 = to#1
+g 4 = the LORD
+g 1 = but#0 there was no
+g 2 = one to save // The participle means "one who saves".
+g 5 = but#1 + not
+g 6 = He did + answer
+t them = The saving participle has no object suffix.
+
+@ 22:43
+HE: וְאֶשְׁחָקֵ֖ם כַּעֲפַר־אָ֑רֶץ כְּטִיט־חוּצ֥וֹת אֲדִקֵּ֖ם אֶרְקָעֵֽם׃
+TOK: 0:וְאֶשְׁחָקֵ֖ם 1:כַּעֲפַר־ 2:אָ֑רֶץ 3:כְּטִיט־ 4:חוּצ֥וֹת 5:אֲדִקֵּ֖ם 6:אֶרְקָעֵֽם׃
+EN: I#0 ground them#0 as the#0 dust of the#1 earth; I#1 crushed and trampled them#1 like mud in the#2 streets.
+g 0 = I#0 ground them
+g 1 = as the dust
+g 2 = of the earth
+g 3 = like mud
+g 4 = in the streets
+g 5 = I#1 crushed
+g 6 = trampled them
+t and = Supplied connective between adjacent Hebrew verbs without ו.
+
+@ 22:44
+HE: וַֽתְּפַלְּטֵ֔נִי מֵרִיבֵ֖י עַמִּ֑י תִּשְׁמְרֵ֙נִי֙ לְרֹ֣אשׁ גּוֹיִ֔ם עַ֥ם לֹא־יָדַ֖עְתִּי יַעַבְדֻֽנִי׃
+TOK: 0:וַֽתְּפַלְּטֵ֔נִי 1:מֵרִיבֵ֖י 2:עַמִּ֑י 3:תִּשְׁמְרֵ֙נִי֙ 4:לְרֹ֣אשׁ 5:גּוֹיִ֔ם 6:עַ֥ם 7:לֹא־ 8:יָדַ֖עְתִּי 9:יַעַבְדֻֽנִי׃
+EN: You#0 have#0 delivered me#0 from the#0 strife of#0 my people#0; You#1 have#1 preserved me#1 as the#1 head of#1 nations; a people#1 I had not known shall serve me#2.
+g 0 = You#0 have delivered me
+g 1 = from the strife
+g 2 = of#0 my people
+g 3 = You#1 have preserved me
+g 4 = as the head
+g 5 = of#1 nations
+g 6 = a people
+g 9 = shall serve me
+g 7 = not
+g 8 = I had + known
+
+@ 22:45
+HE: בְּנֵ֥י נֵכָ֖ר יִתְכַּֽחֲשׁוּ־לִ֑י לִשְׁמ֥וֹעַ אֹ֖זֶן יִשָּׁ֥מְעוּ לִֽי׃
+TOK: 0:בְּנֵ֥י 1:נֵכָ֖ר 2:יִתְכַּֽחֲשׁוּ־ 3:לִ֑י 4:לִשְׁמ֥וֹעַ 5:אֹ֖זֶן 6:יִשָּׁ֥מְעוּ 7:לִֽי׃
+EN: Foreigners cower before me#0; when they#0 hear me#1, they#1 obey me#2.
+g 2 = cower
+g 3 = before me
+g 6 = they#1 obey
+g 7 = me#2
+g 0 1 = Foreigners // The two-word expression means "people of foreign origin".
+g 4 5 = when + hear // "At the hearing of the ear" links as one expression.
+t they#0 = The infinitive lacks an explicit subject; the BSB repeats it from context.
+t me#1 = The hearing expression has no object.
+
+@ 22:46
+HE: בְּנֵ֥י נֵכָ֖ר יִבֹּ֑לוּ וְיַחְגְּר֖וּ מִמִּסְגְּרוֹתָֽם׃
+TOK: 0:בְּנֵ֥י 1:נֵכָ֖ר 2:יִבֹּ֑לוּ 3:וְיַחְגְּר֖וּ 4:מִמִּסְגְּרוֹתָֽם׃
+EN: Foreigners lose heart and come trembling from their strongholds.
+g 2 = lose heart
+g 4 = from their strongholds
+g 0 1 = Foreigners // The two-word expression means "people of foreign origin".
+s 3 = Installed וְיַחְגְּרוּ means "and they gird/arm themselves"; BSB follows some Greek manuscripts and Vulgate, citing Psalm 18:45 (rule 43).
+t and come trembling = The BSB footnote identifies another reading; Hebrew has "and they gird themselves" (rule 43).
+
+@ 22:47
+HE: חַי־יְהוָ֖ה וּבָר֣וּךְ צוּרִ֑י וְיָרֻ֕ם אֱלֹהֵ֖י צ֥וּר יִשְׁעִֽי׃
+TOK: 0:חַי־ 1:יְהוָ֖ה 2:וּבָר֣וּךְ 3:צוּרִ֑י 4:וְיָרֻ֕ם 5:אֱלֹהֵ֖י 6:צ֥וּר 7:יִשְׁעִֽי׃
+EN: The LORD lives, and blessed be#0 my#0 Rock#0! And may God, the Rock#1 of my#1 salvation, be#1 exalted—
+g 0 = lives
+g 1 = The LORD
+g 3 = my#0 Rock
+g 6 = the Rock
+g 7 = of my salvation
+g 2 = and blessed be // The blessing formula carries its auxiliary (rule 52).
+g 4 = And may + be#1 exalted
+g 5 = God
+
+@ 22:48
+HE: הָאֵ֕ל הַנֹּתֵ֥ן נְקָמֹ֖ת לִ֑י וּמוֹרִ֥יד עַמִּ֖ים תַּחְתֵּֽנִי׃
+TOK: 0:הָאֵ֕ל 1:הַנֹּתֵ֥ן 2:נְקָמֹ֖ת 3:לִ֑י 4:וּמוֹרִ֥יד 5:עַמִּ֖ים 6:תַּחְתֵּֽנִי׃
+EN: the God who avenges me#0 and brings down nations beneath me#1,
+g 0 = the God
+g 3 = me#0
+g 4 = and brings down
+g 5 = nations
+g 6 = beneath me
+g 1 2 = who avenges // The idiom means "who gives vengeance".
+
+@ 22:49
+HE: וּמוֹצִיאִ֖י מֵאֹֽיְבָ֑י וּמִקָּמַי֙ תְּר֣וֹמְמֵ֔נִי מֵאִ֥ישׁ חֲמָסִ֖ים תַּצִּילֵֽנִי׃
+TOK: 0:וּמוֹצִיאִ֖י 1:מֵאֹֽיְבָ֑י 2:וּמִקָּמַי֙ 3:תְּר֣וֹמְמֵ֔נִי 4:מֵאִ֥ישׁ 5:חֲמָסִ֖ים 6:תַּצִּילֵֽנִי׃
+EN: who frees me#0 from#0 my#0 enemies. You#0 exalt me#1 above my#1 foes; You#1 rescue me#2 from#1 violent men.
+g 2 = above my foes
+g 3 = You#0 exalt me
+g 4 = from#1 + men
+g 5 = violent
+g 6 = You#1 rescue me
+g 0 = who frees me
+g 1 = from#0 my enemies // The preposition is the מ on the noun.
+
+@ 22:50
+HE: עַל־כֵּ֛ן אוֹדְךָ֥ יְהוָ֖ה בַּגּוֹיִ֑ם וּלְשִׁמְךָ֖ אֲזַמֵּֽר׃
+TOK: 0:עַל־ 1:כֵּ֛ן 2:אוֹדְךָ֥ 3:יְהוָ֖ה 4:בַּגּוֹיִ֑ם 5:וּלְשִׁמְךָ֖ 6:אֲזַמֵּֽר׃
+EN: Therefore I#0 will#0 praise You, O LORD, among the nations; I#1 will#1 sing praises to Your name.
+g 2 = I#0 will praise You
+g 3 = O LORD
+g 4 = among the nations
+g 5 = to Your name
+g 6 = I#1 will sing praises
+g 0 1 = Therefore // The two source words form one conjunction.
+
+@ 22:51
+HE: מגדיל יְשׁוּע֣וֹת מַלְכּ֑וֹ וְעֹֽשֶׂה־חֶ֧סֶד לִמְשִׁיח֛וֹ לְדָוִ֥ד וּלְזַרְע֖וֹ עַד־עוֹלָֽם׃
+TOK: 0:מגדיל 1:יְשׁוּע֣וֹת 2:מַלְכּ֑וֹ 3:וְעֹֽשֶׂה־ 4:חֶ֧סֶד 5:לִמְשִׁיח֛וֹ 6:לְדָוִ֥ד 7:וּלְזַרְע֖וֹ 8:עַד־ 9:עוֹלָֽם׃
+EN: Great salvation He#0 brings to#0 His#0 king. He#1 shows loving devotion to#1 His#1 anointed, to#2 David and his descendants forever.”
+g 1 = salvation
+g 3 = He#1 shows
+g 4 = loving devotion
+g 5 = to#1 His anointed
+g 6 = to#2 David
+g 7 = and his descendants
+g 0 = Great + He#0 brings // BSB follows the verbal ketiv מגדיל; qere מִגְדּוֹל is "tower".
+g 2 = to#0 His king
+g 8 9 = forever // The preposition and noun form a single duration expression.

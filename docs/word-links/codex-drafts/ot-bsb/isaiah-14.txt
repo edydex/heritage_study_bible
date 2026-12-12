@@ -1,0 +1,562 @@
+# Old Testament BSB review: Isaiah 14
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 14:1
+HE: כִּי֩ יְרַחֵ֨ם יְהוָ֜ה אֶֽת־יַעֲקֹ֗ב וּבָחַ֥ר עוֹד֙ בְּיִשְׂרָאֵ֔ל וְהִנִּיחָ֖ם עַל־אַדְמָתָ֑ם וְנִלְוָ֤ה הַגֵּר֙ עֲלֵיהֶ֔ם וְנִסְפְּח֖וּ עַל־בֵּ֥ית יַעֲקֹֽב׃
+TOK: 0:כִּי֩ 1:יְרַחֵ֨ם 2:יְהוָ֜ה 3:אֶֽת־ 4:יַעֲקֹ֗ב 5:וּבָחַ֥ר 6:עוֹד֙ 7:בְּיִשְׂרָאֵ֔ל 8:וְהִנִּיחָ֖ם 9:עַל־ 10:אַדְמָתָ֑ם 11:וְנִלְוָ֤ה 12:הַגֵּר֙ 13:עֲלֵיהֶ֔ם 14:וְנִסְפְּח֖וּ 15:עַל־ 16:בֵּ֥ית 17:יַעֲקֹֽב׃
+EN: For the#0 LORD will#0 have compassion on Jacob#0; once again He will#1 choose Israel and#0 settle them#0 in their own land. The foreigner will#2 join them#1 and#1 unite with the#1 house of Jacob#1.
+g 0 = For
+g 1 = will#0 have compassion
+g 2 = the#0 LORD
+g 4 = on Jacob
+g 5 = He will choose
+g 6 = once again
+g 7 = Israel
+g 8 = and#0 settle them
+g 9 = in
+g 10 = their own land
+g 12 = The foreigner
+g 16 = the#1 house
+g 17 = of Jacob
+g 11 13 = will#2 join them
+g 14 = and#1 unite
+g 15 = with
+s 3 = direct-object marker before Jacob
+
+@ 14:2
+HE: וּלְקָח֣וּם עַמִּים֮ וֶהֱבִיא֣וּם אֶל־מְקוֹמָם֒ וְהִֽתְנַחֲל֣וּם בֵּֽית־יִשְׂרָאֵ֗ל עַ֚ל אַדְמַ֣ת יְהוָ֔ה לַעֲבָדִ֖ים וְלִשְׁפָח֑וֹת וְהָיוּ֙ שֹׁבִ֣ים לְשֹֽׁבֵיהֶ֔ם וְרָד֖וּ בְּנֹגְשֵׂיהֶֽם׃
+TOK: 0:וּלְקָח֣וּם 1:עַמִּים֮ 2:וֶהֱבִיא֣וּם 3:אֶל־ 4:מְקוֹמָם֒ 5:וְהִֽתְנַחֲל֣וּם 6:בֵּֽית־ 7:יִשְׂרָאֵ֗ל 8:עַ֚ל 9:אַדְמַ֣ת 10:יְהוָ֔ה 11:לַעֲבָדִ֖ים 12:וְלִשְׁפָח֑וֹת 13:וְהָיוּ֙ 14:שֹׁבִ֣ים 15:לְשֹֽׁבֵיהֶ֔ם 16:וְרָד֖וּ 17:בְּנֹגְשֵׂיהֶֽם׃
+EN: The nations#0 will#0 escort Israel#0 and#0 bring it to its homeland.  Then the#0 house of#0 Israel#1 will#1 possess the#1 nations#1 as menservants and#1 maidservants in the#2 LORD’s land. They will#2 make captives of#1 their#0 captors and#2 rule over their#1 oppressors.
+g 0 = will#0 escort
+g 1 = The nations
+g 4 = its homeland
+g 6 = the#0 house
+g 7 = of#0 Israel
+g 8 = in
+g 9 = land
+g 10 = the#2 LORD’s
+g 11 = as menservants
+g 12 = and#1 maidservants
+g 13 = They will make
+g 14 = captives
+g 15 = of#1 their captors
+g 16 = and#2 rule
+g 17 = over their oppressors
+g 2 = and#0 bring it
+g 3 = to
+g 5 = Then + will#1 possess the nations
+t Israel#0 = proper name supplied for the object suffix on will escort
+
+@ 14:3
+HE: וְהָיָ֗ה בְּי֨וֹם הָנִ֤יחַ יְהוָה֙ לְךָ֔ מֵֽעָצְבְּךָ֖ וּמֵרָגְזֶ֑ךָ וּמִן־הָעֲבֹדָ֥ה הַקָּשָׁ֖ה אֲשֶׁ֥ר עֻבַּד־בָּֽךְ׃
+TOK: 0:וְהָיָ֗ה 1:בְּי֨וֹם 2:הָנִ֤יחַ 3:יְהוָה֙ 4:לְךָ֔ 5:מֵֽעָצְבְּךָ֖ 6:וּמֵרָגְזֶ֑ךָ 7:וּמִן־ 8:הָעֲבֹדָ֥ה 9:הַקָּשָׁ֖ה 10:אֲשֶׁ֥ר 11:עֻבַּד־ 12:בָּֽךְ׃
+EN: On the#0 day that the#1 LORD gives you#0 rest from#0 your pain and#0 torment, and#1 from#1 the#2 hard labor into which you#1 were forced,
+g 1 = On the day that
+g 3 = the#1 LORD
+g 6 = and#0 torment
+g 8 = labor
+g 10 = into which
+g 2 = gives + rest
+g 4 = you#0
+g 5 = from#0 your pain
+g 7 = and#1 from
+g 9 = the#2 hard
+g 11 12 = you#1 were forced
+s 0 = scene-opening it will happen, implicit as the sentence begins with the temporal phrase
+
+@ 14:4
+HE: וְנָשָׂ֜אתָ הַמָּשָׁ֥ל הַזֶּ֛ה עַל־מֶ֥לֶךְ בָּבֶ֖ל וְאָמָ֑רְתָּ אֵ֚יךְ שָׁבַ֣ת נֹגֵ֔שׂ שָׁבְתָ֖ה מַדְהֵבָֽה׃
+TOK: 0:וְנָשָׂ֜אתָ 1:הַמָּשָׁ֥ל 2:הַזֶּ֛ה 3:עַל־ 4:מֶ֥לֶךְ 5:בָּבֶ֖ל 6:וְאָמָ֑רְתָּ 7:אֵ֚יךְ 8:שָׁבַ֣ת 9:נֹגֵ֔שׂ 10:שָׁבְתָ֖ה 11:מַדְהֵבָֽה׃
+EN: you will sing this song of#0 contempt against the#0 king of#1 Babylon:  How the#1 oppressor has#0 ceased, and how his fury has#1 ended!
+g 0 = you will sing
+g 1 = song of contempt
+g 2 = this
+g 3 = against
+g 4 = the#0 king
+g 5 = of#1 Babylon
+g 7 = How
+g 8 = has#0 ceased
+g 9 = the#1 oppressor
+g 10 = has#1 ended
+s 6 = speech introduction and you will say, represented by the start of the quotation
+s 11 = active variant isa-14-4: BSB follows “fury” in 1QIsaᵃ, with Greek and Syriac also cited in its note
+t and how = connective and repeated exclamation supplied in the second clause
+t his fury = active variant isa-14-4: BSB follows the alternate reading cited in its note
+
+@ 14:5
+HE: שָׁבַ֥ר יְהוָ֖ה מַטֵּ֣ה רְשָׁעִ֑ים שֵׁ֖בֶט מֹשְׁלִֽים׃
+TOK: 0:שָׁבַ֥ר 1:יְהוָ֖ה 2:מַטֵּ֣ה 3:רְשָׁעִ֑ים 4:שֵׁ֖בֶט 5:מֹשְׁלִֽים׃
+EN: The LORD has broken the#0 staff of#0 the#1 wicked, the#2 scepter of#1 the#3 rulers.
+g 0 = has broken
+g 1 = The LORD
+g 2 = the#0 staff
+g 3 = of#0 the wicked
+g 4 = the#2 scepter
+g 5 = of#1 the rulers
+
+@ 14:6
+HE: מַכֶּ֤ה עַמִּים֙ בְּעֶבְרָ֔ה מַכַּ֖ת בִּלְתִּ֣י סָרָ֑ה רֹדֶ֤ה בָאַף֙ גּוֹיִ֔ם מֻרְדָּ֖ף בְּלִ֥י חָשָֽׂךְ׃
+TOK: 0:מַכֶּ֤ה 1:עַמִּים֙ 2:בְּעֶבְרָ֔ה 3:מַכַּ֖ת 4:בִּלְתִּ֣י 5:סָרָ֑ה 6:רֹדֶ֤ה 7:בָאַף֙ 8:גּוֹיִ֔ם 9:מֻרְדָּ֖ף 10:בְּלִ֥י 11:חָשָֽׂךְ׃
+EN: It struck the#0 peoples in#0 anger with#0 unceasing blows; it subdued the#1 nations in#1 rage with#1 relentless persecution.
+g 0 = It struck
+g 1 = the#0 peoples
+g 2 = in#0 anger
+g 6 = it subdued
+g 7 = in#1 rage
+g 8 = the#1 nations
+g 3 = with#0 + blows
+g 4 5 = unceasing
+g 9 = with#1 + persecution
+g 10 11 = relentless
+
+@ 14:7
+HE: נָ֥חָה שָׁקְטָ֖ה כָּל־הָאָ֑רֶץ פָּצְח֖וּ רִנָּֽה׃
+TOK: 0:נָ֥חָה 1:שָׁקְטָ֖ה 2:כָּל־ 3:הָאָ֑רֶץ 4:פָּצְח֖וּ 5:רִנָּֽה׃
+EN: All the earth is at#0 peace and at#1 rest; they break out in song.
+g 1 = is at peace
+g 2 = All
+g 3 = the earth
+g 4 = they break out
+g 5 = in song
+g 0 = at#1 rest
+t and = connective between the adjacent Hebrew predicates
+
+@ 14:8
+HE: גַּם־בְּרוֹשִׁ֛ים שָׂמְח֥וּ לְךָ֖ אַרְזֵ֣י לְבָנ֑וֹן מֵאָ֣ז שָׁכַ֔בְתָּ לֹֽא־יַעֲלֶ֥ה הַכֹּרֵ֖ת עָלֵֽינוּ׃
+TOK: 0:גַּם־ 1:בְּרוֹשִׁ֛ים 2:שָׂמְח֥וּ 3:לְךָ֖ 4:אַרְזֵ֣י 5:לְבָנ֑וֹן 6:מֵאָ֣ז 7:שָׁכַ֔בְתָּ 8:לֹֽא־ 9:יַעֲלֶ֥ה 10:הַכֹּרֵ֖ת 11:עָלֵֽינוּ׃
+EN: Even the cypresses and cedars of Lebanon exult over you#0: “Since you#1 have been laid low, no woodcutter comes against us.”
+g 0 = Even
+g 1 = the cypresses
+g 2 = exult
+g 3 = over you
+g 5 = of Lebanon
+g 6 = Since
+g 7 = you#1 have been laid low
+g 8 = no
+g 9 = comes
+g 10 = woodcutter
+g 11 = against us
+g 4 = cedars
+t and = English connective before the second kind of tree
+
+@ 14:9
+HE: שְׁא֗וֹל מִתַּ֛חַת רָגְזָ֥ה לְךָ֖ לִקְרַ֣את בּוֹאֶ֑ךָ עוֹרֵ֨ר לְךָ֤ רְפָאִים֙ כָּל־עַתּ֣וּדֵי אָ֔רֶץ הֵקִים֙ מִכִּסְאוֹתָ֔ם כֹּ֖ל מַלְכֵ֥י גוֹיִֽם׃
+TOK: 0:שְׁא֗וֹל 1:מִתַּ֛חַת 2:רָגְזָ֥ה 3:לְךָ֖ 4:לִקְרַ֣את 5:בּוֹאֶ֑ךָ 6:עוֹרֵ֨ר 7:לְךָ֤ 8:רְפָאִים֙ 9:כָּל־ 10:עַתּ֣וּדֵי 11:אָ֔רֶץ 12:הֵקִים֙ 13:מִכִּסְאוֹתָ֔ם 14:כֹּ֖ל 15:מַלְכֵ֥י 16:גוֹיִֽם׃
+EN: Sheol beneath is eager to#0 meet you#0 upon your arrival. It#0 stirs the#0 spirits of#0 the#1 dead to#1 greet you#1— all#0 the#2 rulers of#1 the#3 earth. It#1 makes all#1 the#4 kings of#2 the#5 nations rise from their thrones.
+g 0 = Sheol
+g 1 = beneath
+g 2 = is eager
+g 3 = you#0
+g 4 = to#0 meet
+g 5 = upon your arrival
+g 6 = It#0 stirs
+g 7 = to#1 greet you
+g 8 = the#0 spirits of the dead
+g 9 = all#0
+g 10 = the#2 rulers
+g 11 = of#1 the earth
+g 13 = from their thrones
+g 15 = the#4 kings
+g 16 = of#2 the nations
+g 12 = It#1 makes + rise
+g 14 = all#1
+
+@ 14:10
+HE: כֻּלָּ֣ם יַֽעֲנ֔וּ וְיֹאמְר֖וּ אֵלֶ֑יךָ גַּם־אַתָּ֛ה חֻלֵּ֥יתָ כָמ֖וֹנוּ אֵלֵ֥ינוּ נִמְשָֽׁלְתָּ׃
+TOK: 0:כֻּלָּ֣ם 1:יַֽעֲנ֔וּ 2:וְיֹאמְר֖וּ 3:אֵלֶ֑יךָ 4:גַּם־ 5:אַתָּ֛ה 6:חֻלֵּ֥יתָ 7:כָמ֖וֹנוּ 8:אֵלֵ֥ינוּ 9:נִמְשָֽׁלְתָּ׃
+EN: They will all respond to you#0, saying, “You too have#0 become#0 weak, as we are; you#1 have#1 become#1 like us!”
+g 2 = saying
+g 3 = to you
+g 4 = too
+g 5 = You
+g 6 = have#0 become weak
+g 0 = all
+g 1 = They will + respond
+g 7 = as we are
+g 8 = like us
+g 9 = you#1 have become
+
+@ 14:11
+HE: הוּרַ֥ד שְׁא֛וֹל גְּאוֹנֶ֖ךָ הֶמְיַ֣ת נְבָלֶ֑יךָ תַּחְתֶּ֙יךָ֙ יֻצַּ֣ע רִמָּ֔ה וּמְכַסֶּ֖יךָ תּוֹלֵעָֽה׃
+TOK: 0:הוּרַ֥ד 1:שְׁא֛וֹל 2:גְּאוֹנֶ֖ךָ 3:הֶמְיַ֣ת 4:נְבָלֶ֑יךָ 5:תַּחְתֶּ֙יךָ֙ 6:יֻצַּ֣ע 7:רִמָּ֔ה 8:וּמְכַסֶּ֖יךָ 9:תּוֹלֵעָֽה׃
+EN: Your pomp has been brought down to Sheol, along with the music of your#0 harps. Maggots are your#1 bed and worms your#2 blanket.
+g 0 = has been brought down
+g 1 = to Sheol
+g 2 = Your pomp
+g 3 = along with the music
+g 4 = of your harps
+g 7 = Maggots
+g 8 = and + your#2 blanket
+g 9 = worms
+g 5 6 = are your bed
+
+@ 14:12
+HE: אֵ֛יךְ נָפַ֥לְתָּ מִשָּׁמַ֖יִם הֵילֵ֣ל בֶּן־שָׁ֑חַר נִגְדַּ֣עְתָּ לָאָ֔רֶץ חוֹלֵ֖שׁ עַל־גּוֹיִֽם׃
+TOK: 0:אֵ֛יךְ 1:נָפַ֥לְתָּ 2:מִשָּׁמַ֖יִם 3:הֵילֵ֣ל 4:בֶּן־ 5:שָׁ֑חַר 6:נִגְדַּ֣עְתָּ 7:לָאָ֔רֶץ 8:חוֹלֵ֖שׁ 9:עַל־ 10:גּוֹיִֽם׃
+EN: How you have#0 fallen from heaven, O#0 day star, son of#0 the#0 dawn! You have#1 been cut down to the#1 ground, O#1 destroyer of#1 nations.
+g 0 = How
+g 1 = you have fallen
+g 2 = from heaven
+g 4 = son
+g 5 = of#0 the dawn
+g 6 = You have been cut down
+g 7 = to the ground
+g 9 = of#1
+g 10 = nations
+g 3 = day star
+g 8 = destroyer
+t O#0 = English vocative before day star
+t O#1 = English vocative before destroyer
+
+@ 14:13
+HE: וְאַתָּ֞ה אָמַ֤רְתָּ בִֽלְבָבְךָ֙ הַשָּׁמַ֣יִם אֶֽעֱלֶ֔ה מִמַּ֥עַל לְכֽוֹכְבֵי־אֵ֖ל אָרִ֣ים כִּסְאִ֑י וְאֵשֵׁ֥ב בְּהַר־מוֹעֵ֖ד בְּיַרְכְּתֵ֥י צָפֽוֹן׃
+TOK: 0:וְאַתָּ֞ה 1:אָמַ֤רְתָּ 2:בִֽלְבָבְךָ֙ 3:הַשָּׁמַ֣יִם 4:אֶֽעֱלֶ֔ה 5:מִמַּ֥עַל 6:לְכֽוֹכְבֵי־ 7:אֵ֖ל 8:אָרִ֣ים 9:כִּסְאִ֑י 10:וְאֵשֵׁ֥ב 11:בְּהַר־ 12:מוֹעֵ֖ד 13:בְּיַרְכְּתֵ֥י 14:צָפֽוֹן׃
+EN: You said in#0 your heart: “I#0 will#0 ascend to the#0 heavens; I#1 will#1 raise my throne above the#1 stars of#0 God. I#2 will#2 sit on the#2 mount of#1 assembly, in#1 the#3 far reaches of#2 the#4 north.
+g 0 = You
+g 1 = said
+g 2 = in#0 your heart
+g 5 = above
+g 6 = the#1 stars
+g 7 = of#0 God
+g 8 = I#1 will raise
+g 9 = my throne
+g 10 = I#2 will sit
+g 11 = on the mount
+g 12 = of#1 assembly
+g 13 = in#1 the far reaches
+g 14 = of#2 the north
+g 3 = the#0 heavens
+g 4 = I#0 will ascend to
+
+@ 14:14
+HE: אֶעֱלֶ֖ה עַל־בָּ֣מֳתֵי עָ֑ב אֶדַּמֶּ֖ה לְעֶלְיֽוֹן׃
+TOK: 0:אֶעֱלֶ֖ה 1:עַל־ 2:בָּ֣מֳתֵי 3:עָ֑ב 4:אֶדַּמֶּ֖ה 5:לְעֶלְיֽוֹן׃
+EN: I#0 will#0 ascend above the#0 tops of the#1 clouds; I#1 will#1 make myself like the#2 Most High.”
+g 0 = I#0 will ascend
+g 1 = above
+g 2 = the#0 tops
+g 3 = of the clouds
+g 4 = I#1 will make myself like
+g 5 = the#2 Most High
+
+@ 14:15
+HE: אַ֧ךְ אֶל־שְׁא֛וֹל תּוּרָ֖ד אֶל־יַרְכְּתֵי־בֽוֹר׃
+TOK: 0:אַ֧ךְ 1:אֶל־ 2:שְׁא֛וֹל 3:תּוּרָ֖ד 4:אֶל־ 5:יַרְכְּתֵי־ 6:בֽוֹר׃
+EN: But you will be brought down to#0 Sheol, to#1 the#0 lowest depths of the#1 Pit.
+g 0 = But
+g 1 = to#0
+g 2 = Sheol
+g 3 = you will be brought down
+g 4 = to#1
+g 5 = the#0 lowest depths
+g 6 = of the Pit
+
+@ 14:16
+HE: רֹאֶ֙יךָ֙ אֵלֶ֣יךָ יַשְׁגִּ֔יחוּ אֵלֶ֖יךָ יִתְבּוֹנָ֑נוּ הֲזֶ֤ה הָאִישׁ֙ מַרְגִּ֣יז הָאָ֔רֶץ מַרְעִ֖ישׁ מַמְלָכֽוֹת׃
+TOK: 0:רֹאֶ֙יךָ֙ 1:אֵלֶ֣יךָ 2:יַשְׁגִּ֔יחוּ 3:אֵלֶ֖יךָ 4:יִתְבּוֹנָ֑נוּ 5:הֲזֶ֤ה 6:הָאִישׁ֙ 7:מַרְגִּ֣יז 8:הָאָ֔רֶץ 9:מַרְעִ֖ישׁ 10:מַמְלָכֽוֹת׃
+EN: Those who#0 see you will#0 stare; they will#1 ponder your fate: “Is this the#0 man who#1 shook the#1 earth and made the#2 kingdoms tremble,
+g 0 = Those who see you
+g 2 = will#0 stare
+g 3 = your fate
+g 4 = they will ponder
+g 5 = this
+g 6 = the#0 man
+g 7 = who#1 shook
+g 8 = the#1 earth
+g 9 = made + tremble
+g 10 = the#2 kingdoms
+s 1 = first directional reference to the subject of scrutiny, implicit in the English stare
+t Is = copula supplied for the yes-no question
+t and = English connective before the second participle
+
+@ 14:17
+HE: שָׂ֥ם תֵּבֵ֛ל כַּמִּדְבָּ֖ר וְעָרָ֣יו הָרָ֑ס אֲסִירָ֖יו לֹא־פָ֥תַח בָּֽיְתָה׃
+TOK: 0:שָׂ֥ם 1:תֵּבֵ֛ל 2:כַּמִּדְבָּ֖ר 3:וְעָרָ֣יו 4:הָרָ֑ס 5:אֲסִירָ֖יו 6:לֹא־ 7:פָ֥תַח 8:בָּֽיְתָה׃
+EN: who#0 turned the#0 world into a desert and destroyed its cities, who#1 refused to#0 let the#1 captives return to#1 their homes?”
+g 0 = who#0 turned
+g 1 = the#0 world
+g 2 = into a desert
+g 5 = the#1 captives
+g 3 = and + its cities
+g 4 = destroyed
+g 6 7 = who#1 refused to let
+g 8 = return to + homes
+t their = English possessive supplied with the destination home
+
+@ 14:18
+HE: כָּל־מַלְכֵ֥י גוֹיִ֖ם כֻּלָּ֑ם שָׁכְב֥וּ בְכָב֖וֹד אִ֥ישׁ בְּבֵיתֽוֹ׃
+TOK: 0:כָּל־ 1:מַלְכֵ֥י 2:גוֹיִ֖ם 3:כֻּלָּ֑ם 4:שָׁכְב֥וּ 5:בְכָב֖וֹד 6:אִ֥ישׁ 7:בְּבֵיתֽוֹ׃
+EN: All the#0 kings of the#1 nations lie in#0 state, each in#1 his own tomb.
+g 0 = All
+g 1 = the#0 kings
+g 2 = of the nations
+g 4 = lie
+g 5 = in#0 state
+g 6 = each
+g 7 = in#1 his own tomb
+s 3 = repeated all is represented by the opening quantifier
+
+@ 14:19
+HE: וְאַתָּ֞ה הָשְׁלַ֤כְתָּ מִֽקִּבְרְךָ֙ כְּנֵ֣צֶר נִתְעָ֔ב לְב֥וּשׁ הֲרֻגִ֖ים מְטֹ֣עֲנֵי חָ֑רֶב יוֹרְדֵ֥י אֶל־אַבְנֵי־ב֖וֹר כְּפֶ֥גֶר מוּבָֽס׃
+TOK: 0:וְאַתָּ֞ה 1:הָשְׁלַ֤כְתָּ 2:מִֽקִּבְרְךָ֙ 3:כְּנֵ֣צֶר 4:נִתְעָ֔ב 5:לְב֥וּשׁ 6:הֲרֻגִ֖ים 7:מְטֹ֣עֲנֵי 8:חָ֑רֶב 9:יוֹרְדֵ֥י 10:אֶל־ 11:אַבְנֵי־ 12:ב֖וֹר 13:כְּפֶ֥גֶר 14:מוּבָֽס׃
+EN: But you are cast out of your grave like#0 a#0 rejected branch, covered by those slain with the sword, and dumped into a#1 rocky pit like#1 a#2 carcass trampled underfoot.
+g 0 = But you
+g 1 = are cast out
+g 2 = of your grave
+g 5 = covered
+g 6 = by those slain
+g 10 = into
+g 11 = a#1 rocky
+g 12 = pit
+g 13 = like#1 a carcass
+g 14 = trampled underfoot
+g 3 = like#0 a + branch
+g 4 = rejected
+g 7 8 = with the sword
+g 9 = dumped
+t and = connective supplied before the descending participle
+
+@ 14:20
+HE: לֹֽא־תֵחַ֤ד אִתָּם֙ בִּקְבוּרָ֔ה כִּֽי־אַרְצְךָ֥ שִׁחַ֖תָּ עַמְּךָ֣ הָרָ֑גְתָּ לֹֽא־יִקָּרֵ֥א לְעוֹלָ֖ם זֶ֥רַע מְרֵעִֽים׃
+TOK: 0:לֹֽא־ 1:תֵחַ֤ד 2:אִתָּם֙ 3:בִּקְבוּרָ֔ה 4:כִּֽי־ 5:אַרְצְךָ֥ 6:שִׁחַ֖תָּ 7:עַמְּךָ֣ 8:הָרָ֑גְתָּ 9:לֹֽא־ 10:יִקָּרֵ֥א 11:לְעוֹלָ֖ם 12:זֶ֥רַע 13:מְרֵעִֽים׃
+EN: You will#0 not join them in burial, since you have destroyed your#0 land and slaughtered your#1 own people. The offspring of the wicked will#1 never again be mentioned.
+g 3 = in burial
+g 4 = since
+g 5 = your#0 land
+g 6 = you have destroyed
+g 7 = your#1 own people
+g 12 = The offspring
+g 13 = of the wicked
+g 0 = not
+g 1 = You will + join
+g 2 = them
+g 8 = slaughtered
+g 9 11 = never again
+g 10 = will#1 + be mentioned
+t and = connective supplied between the two past actions
+
+@ 14:21
+HE: הָכִ֧ינוּ לְבָנָ֛יו מַטְבֵּ֖חַ בַּעֲוֺ֣ן אֲבוֹתָ֑ם בַּל־יָקֻ֙מוּ֙ וְיָ֣רְשׁוּ אָ֔רֶץ וּמָלְא֥וּ פְנֵֽי־תֵבֵ֖ל עָרִֽים׃
+TOK: 0:הָכִ֧ינוּ 1:לְבָנָ֛יו 2:מַטְבֵּ֖חַ 3:בַּעֲוֺ֣ן 4:אֲבוֹתָ֑ם 5:בַּל־ 6:יָקֻ֙מוּ֙ 7:וְיָ֣רְשׁוּ 8:אָ֔רֶץ 9:וּמָלְא֥וּ 10:פְנֵֽי־ 11:תֵבֵ֖ל 12:עָרִֽים׃
+EN: Prepare a#0 place to#0 slaughter his sons for the#0 iniquities of their#0 forefathers. They will never rise up to#1 possess a#1 land or cover the#1 earth with their#1 cities.
+g 0 = Prepare
+g 1 = his sons
+g 2 = a#0 place to slaughter
+g 3 = for the iniquities
+g 4 = of their forefathers
+g 5 = They will never
+g 6 = rise up
+g 7 = to#1 possess
+g 8 = a#1 land
+g 9 = or cover
+g 10 11 = the#1 earth
+g 12 = with + cities
+t their#1 = possessive supplied with cities
+
+@ 14:22
+HE: וְקַמְתִּ֣י עֲלֵיהֶ֔ם נְאֻ֖ם יְהוָ֣ה צְבָא֑וֹת וְהִכְרַתִּ֨י לְבָבֶ֜ל שֵׁ֥ם וּשְׁאָ֛ר וְנִ֥ין וָנֶ֖כֶד נְאֻם־יְהוָֽה׃
+TOK: 0:וְקַמְתִּ֣י 1:עֲלֵיהֶ֔ם 2:נְאֻ֖ם 3:יְהוָ֣ה 4:צְבָא֑וֹת 5:וְהִכְרַתִּ֨י 6:לְבָבֶ֜ל 7:שֵׁ֥ם 8:וּשְׁאָ֛ר 9:וְנִ֥ין 10:וָנֶ֖כֶד 11:נְאֻם־ 12:יְהוָֽה׃
+EN: “I#0 will#0 rise up against them,” declares#0 the#0 LORD#0 of Hosts. “I#1 will#1 cut off from Babylon her#0 name and#0 her#1 remnant, her#2 offspring and#1 her#3 posterity,” declares#1 the#1 LORD#1.
+g 0 = I#0 will rise up
+g 1 = against them
+g 2 = declares#0
+g 3 = the#0 LORD
+g 4 = of Hosts
+g 5 = I#1 will cut off
+g 6 = from Babylon
+g 11 = declares#1
+g 12 = the#1 LORD
+g 7 = name
+g 8 = and#0 + remnant
+g 9 = offspring
+g 10 = and#1 + posterity
+t her#0 = possessive supplied with name
+t her#1 = possessive supplied with remnant
+t her#2 = possessive supplied with offspring
+t her#3 = possessive supplied with posterity
+
+@ 14:23
+HE: וְשַׂמְתִּ֛יהָ לְמוֹרַ֥שׁ קִפֹּ֖ד וְאַגְמֵי־מָ֑יִם וְטֵֽאטֵאתִ֙יהָ֙ בְּמַטְאֲטֵ֣א הַשְׁמֵ֔ד נְאֻ֖ם יְהוָ֥ה צְבָאֽוֹת׃
+TOK: 0:וְשַׂמְתִּ֛יהָ 1:לְמוֹרַ֥שׁ 2:קִפֹּ֖ד 3:וְאַגְמֵי־ 4:מָ֑יִם 5:וְטֵֽאטֵאתִ֙יהָ֙ 6:בְּמַטְאֲטֵ֣א 7:הַשְׁמֵ֔ד 8:נְאֻ֖ם 9:יְהוָ֥ה 10:צְבָאֽוֹת׃
+EN: “I#0 will#0 make her#0 a place for#0 owls and for#1 swamplands; I#1 will#1 sweep her#1 away with the#0 broom of#0 destruction,” declares the#1 LORD of#1 Hosts.
+g 0 = I#0 will make her
+g 5 = I#1 will sweep her away
+g 6 = with the broom
+g 7 = of#0 destruction
+g 8 = declares
+g 9 = the#1 LORD
+g 10 = of#1 Hosts
+g 1 = a place for
+g 2 = owls
+g 3 4 = and for swamplands
+
+@ 14:24
+HE: נִשְׁבַּ֛ע יְהוָ֥ה צְבָא֖וֹת לֵאמֹ֑ר אִם־לֹ֞א כַּאֲשֶׁ֤ר דִּמִּ֙יתִי֙ כֵּ֣ן הָיָ֔תָה וְכַאֲשֶׁ֥ר יָעַ֖צְתִּי הִ֥יא תָקֽוּם׃
+TOK: 0:נִשְׁבַּ֛ע 1:יְהוָ֥ה 2:צְבָא֖וֹת 3:לֵאמֹ֑ר 4:אִם־ 5:לֹ֞א 6:כַּאֲשֶׁ֤ר 7:דִּמִּ֙יתִי֙ 8:כֵּ֣ן 9:הָיָ֔תָה 10:וְכַאֲשֶׁ֥ר 11:יָעַ֖צְתִּי 12:הִ֥יא 13:תָקֽוּם׃
+EN: The LORD of Hosts has sworn:  “Surely, as#0 I#0 have#0 planned, so#0 will#0 it#0 be; as#1 I#1 have#1 purposed, so#1 will#1 it#1 stand.
+g 0 = has sworn
+g 1 = The LORD
+g 2 = of Hosts
+g 6 = as#0
+g 7 = I#0 have planned
+g 8 = so#0
+g 9 = will#0 it be
+g 10 = as#1
+g 11 = I#1 have purposed
+g 4 5 = Surely
+g 12 = it#1
+g 13 = will#1 + stand
+s 3 = verb of quotation represented by the start of direct speech
+t so#1 = English repeats the pattern of the first comparison
+
+@ 14:25
+HE: לִשְׁבֹּ֤ר אַשּׁוּר֙ בְּאַרְצִ֔י וְעַל־הָרַ֖י אֲבוּסֶ֑נּוּ וְסָ֤ר מֵֽעֲלֵיהֶם֙ עֻלּ֔וֹ וְסֻ֨בֳּל֔וֹ מֵעַ֥ל שִׁכְמ֖וֹ יָסֽוּר׃
+TOK: 0:לִשְׁבֹּ֤ר 1:אַשּׁוּר֙ 2:בְּאַרְצִ֔י 3:וְעַל־ 4:הָרַ֖י 5:אֲבוּסֶ֑נּוּ 6:וְסָ֤ר 7:מֵֽעֲלֵיהֶם֙ 8:עֻלּ֔וֹ 9:וְסֻ֨בֳּל֔וֹ 10:מֵעַ֥ל 11:שִׁכְמ֖וֹ 12:יָסֽוּר׃
+EN: I#0 will#0 break Assyria in My#0 land; I#1 will#1 trample him on My#1 mountain. His yoke will#2 be taken off My#2 people, and his burden removed from their shoulders.”
+g 0 = I#0 will break
+g 1 = Assyria
+g 2 = in My land
+g 3 = on
+g 4 = My#1 mountain
+g 5 = I#1 will trample him
+g 6 = will#2 be taken
+g 8 = His yoke
+g 9 = and his burden
+g 10 = from
+g 11 = their shoulders
+g 12 = removed
+g 7 = off + people
+t My#2 = possessive supplied with people, which renders the Hebrew plural object suffix
+
+@ 14:26
+HE: זֹ֛את הָעֵצָ֥ה הַיְּעוּצָ֖ה עַל־כָּל־הָאָ֑רֶץ וְזֹ֛את הַיָּ֥ד הַנְּטוּיָ֖ה עַל־כָּל־הַגּוֹיִֽם׃
+TOK: 0:זֹ֛את 1:הָעֵצָ֥ה 2:הַיְּעוּצָ֖ה 3:עַל־ 4:כָּל־ 5:הָאָ֑רֶץ 6:וְזֹ֛את 7:הַיָּ֥ד 8:הַנְּטוּיָ֖ה 9:עַל־ 10:כָּל־ 11:הַגּוֹיִֽם׃
+EN: This is#0 the#0 plan devised for the#1 whole earth, and this is#1 the#2 hand stretched out over all the#3 nations.
+g 0 = This
+g 2 = devised
+g 3 = for
+g 4 = the#1 whole
+g 5 = earth
+g 6 = and this
+g 8 = stretched out
+g 9 = over
+g 10 = all
+g 11 = the#3 nations
+g 1 = the#0 plan
+g 7 = the#2 hand
+t is#0 = copula supplied after the first demonstrative
+t is#1 = copula supplied after the second demonstrative
+
+@ 14:27
+HE: כִּֽי־יְהוָ֧ה צְבָא֛וֹת יָעָ֖ץ וּמִ֣י יָפֵ֑ר וְיָד֥וֹ הַנְּטוּיָ֖ה וּֽמִ֥י יְשִׁיבֶֽנָּה׃
+TOK: 0:כִּֽי־ 1:יְהוָ֧ה 2:צְבָא֛וֹת 3:יָעָ֖ץ 4:וּמִ֣י 5:יָפֵ֑ר 6:וְיָד֥וֹ 7:הַנְּטוּיָ֖ה 8:וּֽמִ֥י 9:יְשִׁיבֶֽנָּה׃
+EN: The LORD of Hosts has purposed, and who#0 can#0 thwart Him? His hand is outstretched, so who#1 can#1 turn it back?
+g 1 = The LORD
+g 2 = of Hosts
+g 3 = has purposed
+g 4 = and who
+g 5 = can#0 thwart Him
+g 6 = His hand
+g 8 = so who
+g 9 = can#1 turn it back
+g 7 = outstretched
+s 0 = causal introduction implicit in the English assertion
+t is = copula supplied with the adjectival participle
+
+@ 14:28
+HE: בִּשְׁנַת־מ֖וֹת הַמֶּ֣לֶךְ אָחָ֑ז הָיָ֖ה הַמַּשָּׂ֥א הַזֶּֽה׃
+TOK: 0:בִּשְׁנַת־ 1:מ֖וֹת 2:הַמֶּ֣לֶךְ 3:אָחָ֑ז 4:הָיָ֖ה 5:הַמַּשָּׂ֥א 6:הַזֶּֽה׃
+EN: In the year that King Ahaz died, this burden was received:
+g 0 = In the year
+g 3 = Ahaz
+g 4 = was received
+g 5 = burden
+g 6 = this
+g 1 = that + died
+g 2 = King
+
+@ 14:29
+HE: אַֽל־תִּשְׂמְחִ֤י פְלֶ֙שֶׁת֙ כֻּלֵּ֔ךְ כִּ֥י נִשְׁבַּ֖ר שֵׁ֣בֶט מַכֵּ֑ךְ כִּֽי־מִשֹּׁ֤רֶשׁ נָחָשׁ֙ יֵ֣צֵא צֶ֔פַע וּפִרְי֖וֹ שָׂרָ֥ף מְעוֹפֵֽף׃
+TOK: 0:אַֽל־ 1:תִּשְׂמְחִ֤י 2:פְלֶ֙שֶׁת֙ 3:כֻּלֵּ֔ךְ 4:כִּ֥י 5:נִשְׁבַּ֖ר 6:שֵׁ֣בֶט 7:מַכֵּ֑ךְ 8:כִּֽי־ 9:מִשֹּׁ֤רֶשׁ 10:נָחָשׁ֙ 11:יֵ֣צֵא 12:צֶ֔פַע 13:וּפִרְי֖וֹ 14:שָׂרָ֥ף 15:מְעוֹפֵֽף׃
+EN: Do not rejoice, all you#0 Philistines, that#0 the#0 rod that#1 struck you#1 is broken. For a#0 viper will spring from#0 the#1 root of the#2 snake, and a#1 flying serpent from#1 its egg.
+g 0 = Do not
+g 1 = rejoice
+g 2 = you#0 Philistines
+g 3 = all
+g 4 = that#0
+g 5 = is broken
+g 6 = the#0 rod
+g 7 = that#1 struck you
+g 8 = For
+g 9 = from#0 the root
+g 10 = of the snake
+g 11 = will spring
+g 12 = a#0 viper
+g 13 = and + from#1 its egg
+g 14 = a#1 + serpent
+g 15 = flying
+
+@ 14:30
+HE: וְרָעוּ֙ בְּכוֹרֵ֣י דַלִּ֔ים וְאֶבְיוֹנִ֖ים לָבֶ֣טַח יִרְבָּ֑צוּ וְהֵמַתִּ֤י בָֽרָעָב֙ שָׁרְשֵׁ֔ךְ וּשְׁאֵרִיתֵ֖ךְ יַהֲרֹֽג׃
+TOK: 0:וְרָעוּ֙ 1:בְּכוֹרֵ֣י 2:דַלִּ֔ים 3:וְאֶבְיוֹנִ֖ים 4:לָבֶ֣טַח 5:יִרְבָּ֑צוּ 6:וְהֵמַתִּ֤י 7:בָֽרָעָב֙ 8:שָׁרְשֵׁ֔ךְ 9:וּשְׁאֵרִיתֵ֖ךְ 10:יַהֲרֹֽג׃
+EN: Then the#0 firstborn of the#1 poor will#0 find pasture, and#0 the#2 needy will#1 lie down in safety, but I will#2 kill your#0 root by famine, and#1 your#1 remnant will#3 be slain.
+g 0 = Then + will#0 find pasture
+g 1 = the#0 firstborn
+g 2 = of the poor
+g 3 = and#0 the needy
+g 4 = in safety
+g 5 = will#1 lie down
+g 6 = but I will kill
+g 7 = by famine
+g 8 = your#0 root
+g 9 = and#1 your remnant
+g 10 = will#3 be slain
+
+@ 14:31
+HE: הֵילִ֤ילִֽי שַׁ֙עַר֙ זַֽעֲקִי־עִ֔יר נָמ֖וֹג פְּלֶ֣שֶׁת כֻּלֵּ֑ךְ כִּ֤י מִצָּפוֹן֙ עָשָׁ֣ן בָּ֔א וְאֵ֥ין בּוֹדֵ֖ד בְּמוֹעָדָֽיו׃
+TOK: 0:הֵילִ֤ילִֽי 1:שַׁ֙עַר֙ 2:זַֽעֲקִי־ 3:עִ֔יר 4:נָמ֖וֹג 5:פְּלֶ֣שֶׁת 6:כֻּלֵּ֑ךְ 7:כִּ֤י 8:מִצָּפוֹן֙ 9:עָשָׁ֣ן 10:בָּ֔א 11:וְאֵ֥ין 12:בּוֹדֵ֖ד 13:בְּמוֹעָדָֽיו׃
+EN: Wail, O#0 gate! Cry out, O#1 city! Melt away, all you Philistines! For a cloud of smoke comes from the north, and there are no stragglers in its ranks.
+g 0 = Wail
+g 1 = O#0 gate
+g 2 = Cry out
+g 3 = O#1 city
+g 4 = Melt away
+g 5 = you Philistines
+g 6 = all
+g 7 = For
+g 8 = from the north
+g 10 = comes
+g 11 = and there are no
+g 12 = stragglers
+g 13 = in its ranks
+g 9 = smoke
+t a cloud of = expanded description of the singular smoke noun
+
+@ 14:32
+HE: וּמַֽה־יַּעֲנֶ֖ה מַלְאֲכֵי־ג֑וֹי כִּ֤י יְהוָה֙ יִסַּ֣ד צִיּ֔וֹן וּבָ֥הּ יֶחֱס֖וּ עֲנִיֵּ֥י עַמּֽוֹ׃
+TOK: 0:וּמַֽה־ 1:יַּעֲנֶ֖ה 2:מַלְאֲכֵי־ 3:ג֑וֹי 4:כִּ֤י 5:יְהוָה֙ 6:יִסַּ֣ד 7:צִיּ֔וֹן 8:וּבָ֥הּ 9:יֶחֱס֖וּ 10:עֲנִיֵּ֥י 11:עַמּֽוֹ׃
+EN: What answer will#0 be given to the envoys of that nation? “The LORD has founded Zion, where His afflicted people will#1 find refuge.”
+g 0 = What
+g 1 = answer will be given
+g 2 = to the envoys
+g 3 = of that nation
+g 5 = The LORD
+g 6 = has founded
+g 7 = Zion
+g 9 = will#1 find refuge
+g 8 = where
+g 10 = afflicted
+g 11 = His + people
+s 4 = answer-introducing particle represented by the start of the quotation

@@ -1,0 +1,646 @@
+# Old Testament BSB review: Nehemiah 13
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 13:1
+HE: בַּיּ֣וֹם הַה֗וּא נִקְרָ֛א בְּסֵ֥פֶר מֹשֶׁ֖ה בְּאָזְנֵ֣י הָעָ֑ם וְנִמְצָא֙ כָּת֣וּב בּ֔וֹ אֲ֠שֶׁר לֹא־יָב֨וֹא עַמֹּנִ֧י וּמֹאָבִ֛י בִּקְהַ֥ל הָאֱלֹהִ֖ים עַד־עוֹלָֽם׃
+TOK: 0:בַּיּ֣וֹם 1:הַה֗וּא 2:נִקְרָ֛א 3:בְּסֵ֥פֶר 4:מֹשֶׁ֖ה 5:בְּאָזְנֵ֣י 6:הָעָ֑ם 7:וְנִמְצָא֙ 8:כָּת֣וּב 9:בּ֔וֹ 10:אֲ֠שֶׁר 11:לֹא־ 12:יָב֨וֹא 13:עַמֹּנִ֧י 14:וּמֹאָבִ֛י 15:בִּקְהַ֥ל 16:הָאֱלֹהִ֖ים 17:עַד־ 18:עוֹלָֽם׃
+EN: At that#0 time the#0 Book of#0 Moses was read aloud in#0 the#1 hearing of#1 the#2 people, and in#1 it they found the#3 passage stating that#1 no Ammonite or Moabite should ever enter the#4 assembly of#2 God,
+g 0 = At + time
+g 1 = that#0
+g 2 = was read aloud
+g 3 = the#0 Book
+g 4 = of#0 Moses
+g 5 = in#0 the hearing
+g 6 = of#1 the people
+g 8 = the#3 passage stating
+g 10 = that#1
+g 11 = no
+g 13 = Ammonite
+g 14 = or Moabite
+g 15 = the#4 assembly
+g 16 = of#2 God
+g 7 = and + they found
+g 9 = in#1 it
+g 12 = should + enter
+g 17 18 = ever
+
+@ 13:2
+HE: כִּ֣י לֹ֧א קִדְּמ֛וּ אֶת־בְּנֵ֥י יִשְׂרָאֵ֖ל בַּלֶּ֣חֶם וּבַמָּ֑יִם וַיִּשְׂכֹּ֨ר עָלָ֤יו אֶת־בִּלְעָם֙ לְקַֽלְל֔וֹ וַיַּהֲפֹ֧ךְ אֱלֹהֵ֛ינוּ הַקְּלָלָ֖ה לִבְרָכָֽה׃
+TOK: 0:כִּ֣י 1:לֹ֧א 2:קִדְּמ֛וּ 3:אֶת־ 4:בְּנֵ֥י 5:יִשְׂרָאֵ֖ל 6:בַּלֶּ֣חֶם 7:וּבַמָּ֑יִם 8:וַיִּשְׂכֹּ֨ר 9:עָלָ֤יו 10:אֶת־ 11:בִּלְעָם֙ 12:לְקַֽלְל֔וֹ 13:וַיַּהֲפֹ֧ךְ 14:אֱלֹהֵ֛ינוּ 15:הַקְּלָלָ֖ה 16:לִבְרָכָֽה׃
+EN: because they had#0 not met the#0 Israelites with food and water, but had#1 hired Balaam to call down a#0 curse#0 against them (although our God had#2 turned the#1 curse#1 into a#1 blessing).
+g 0 = because
+g 1 = they had not
+g 2 = met
+g 6 = with food
+g 7 = and water
+g 8 = but had hired
+g 9 = against them
+g 11 = Balaam
+g 12 = to call down a curse
+g 13 = had#2 turned
+g 14 = although our God
+g 15 = the#1 curse
+g 16 = into a blessing
+g 4 5 = the#0 Israelites
+s 3 10 = The direct-object markers have no separate English words.
+
+@ 13:3
+HE: וַיְהִ֖י כְּשָׁמְעָ֣ם אֶת־הַתּוֹרָ֑ה וַיַּבְדִּ֥ילוּ כָל־עֵ֖רֶב מִיּשְׂרָאֵֽל׃
+TOK: 0:וַיְהִ֖י 1:כְּשָׁמְעָ֣ם 2:אֶת־ 3:הַתּוֹרָ֑ה 4:וַיַּבְדִּ֥ילוּ 5:כָל־ 6:עֵ֖רֶב 7:מִיּשְׂרָאֵֽל׃
+EN: As soon as the people heard this law, they excluded from Israel all of foreign descent.
+g 3 = this law
+g 4 = they excluded
+g 5 = all
+g 6 = of foreign descent
+g 7 = from Israel
+g 1 = As soon as + heard
+s 0 = English starts directly with the time clause without the Hebrew narrative formula.
+s 2 = The direct-object marker has no separate English word.
+t the people = English specifies the subject of the hearing from context.
+
+@ 13:4
+HE: וְלִפְנֵ֣י מִזֶּ֔ה אֶלְיָשִׁיב֙ הַכֹּהֵ֔ן נָת֖וּן בְּלִשְׁכַּ֣ת בֵּית־אֱלֹהֵ֑ינוּ קָר֖וֹב לְטוֹבִיָּֽה׃
+TOK: 0:וְלִפְנֵ֣י 1:מִזֶּ֔ה 2:אֶלְיָשִׁיב֙ 3:הַכֹּהֵ֔ן 4:נָת֖וּן 5:בְּלִשְׁכַּ֣ת 6:בֵּית־ 7:אֱלֹהֵ֑ינוּ 8:קָר֖וֹב 9:לְטוֹבִיָּֽה׃
+EN: Now before this, Eliashib the#0 priest, a relative of#0 Tobiah, had been put in charge of#1 the#1 storerooms of#2 the#2 house of#3 our God
+g 0 = Now before
+g 1 = this
+g 2 = Eliashib
+g 3 = the#0 priest
+g 4 = had been put in charge of
+g 5 = the#1 storerooms
+g 6 = of#2 the house
+g 7 = of#3 our God
+g 8 = a relative
+g 9 = of#0 Tobiah
+
+@ 13:5
+HE: וַיַּ֨עַשׂ ל֜וֹ לִשְׁכָּ֣ה גְדוֹלָ֗ה וְשָׁ֣ם הָי֪וּ לְפָנִ֟ים נֹ֠תְנִים אֶת־הַמִּנְחָ֨ה הַלְּבוֹנָ֜ה וְהַכֵּלִ֗ים וּמַעְשַׂ֤ר הַדָּגָן֙ הַתִּיר֣וֹשׁ וְהַיִּצְהָ֔ר מִצְוַת֙ הַלְוִיִּ֔ם וְהַמְשֹׁרְרִ֖ים וְהַשֹּׁעֲרִ֑ים וּתְרוּמַ֖ת הַכֹּהֲנִֽים׃
+TOK: 0:וַיַּ֨עַשׂ 1:ל֜וֹ 2:לִשְׁכָּ֣ה 3:גְדוֹלָ֗ה 4:וְשָׁ֣ם 5:הָי֪וּ 6:לְפָנִ֟ים 7:נֹ֠תְנִים 8:אֶת־ 9:הַמִּנְחָ֨ה 10:הַלְּבוֹנָ֜ה 11:וְהַכֵּלִ֗ים 12:וּמַעְשַׂ֤ר 13:הַדָּגָן֙ 14:הַתִּיר֣וֹשׁ 15:וְהַיִּצְהָ֔ר 16:מִצְוַת֙ 17:הַלְוִיִּ֔ם 18:וְהַמְשֹׁרְרִ֖ים 19:וְהַשֹּׁעֲרִ֑ים 20:וּתְרוּמַ֖ת 21:הַכֹּהֲנִֽים׃
+EN: and#0 had#0 prepared for#0 Tobiah a large room where they had#1 previously stored the#0 grain#0 offerings, the#1 frankincense, the#2 temple articles, and#1 the#3 tithes of grain#1, new wine, and#2 oil prescribed for#1 the#4 Levites, singers, and#3 gatekeepers, along with the#5 contributions for#2 the#6 priests.
+g 0 = and#0 had prepared
+g 2 = room
+g 3 = a large
+g 4 = where
+g 7 = stored
+g 9 = the#0 grain offerings
+g 10 = the#1 frankincense
+g 11 = the#2 + articles
+g 12 = and#1 the tithes
+g 13 = of grain
+g 14 = new wine
+g 15 = and#2 oil
+g 16 = prescribed
+g 17 = for#1 the Levites
+g 18 = singers
+g 19 = and#3 gatekeepers
+g 20 = along with the contributions
+g 21 = for#2 the priests
+g 1 = for#0
+g 5 = they had
+g 6 = previously
+s 8 = The direct-object marker has no separate English word.
+t Tobiah = English specifies the recipient of the room named by the Hebrew suffix.
+t temple = English identifies the kind of articles from context.
+
+@ 13:6
+HE: וּבְכָל־זֶ֕ה לֹ֥א הָיִ֖יתִי בִּֽירוּשָׁלִָ֑ם כִּ֡י בִּשְׁנַת֩ שְׁלֹשִׁ֨ים וּשְׁתַּ֜יִם לְאַרְתַּחְשַׁ֤סְתְּא מֶֽלֶךְ־בָּבֶל֙ בָּ֣אתִי אֶל־הַמֶּ֔לֶךְ וּלְקֵ֥ץ יָמִ֖ים נִשְׁאַ֥לְתִּי מִן־הַמֶּֽלֶךְ׃
+TOK: 0:וּבְכָל־ 1:זֶ֕ה 2:לֹ֥א 3:הָיִ֖יתִי 4:בִּֽירוּשָׁלִָ֑ם 5:כִּ֡י 6:בִּשְׁנַת֩ 7:שְׁלֹשִׁ֨ים 8:וּשְׁתַּ֜יִם 9:לְאַרְתַּחְשַׁ֤סְתְּא 10:מֶֽלֶךְ־ 11:בָּבֶל֙ 12:בָּ֣אתִי 13:אֶל־ 14:הַמֶּ֔לֶךְ 15:וּלְקֵ֥ץ 16:יָמִ֖ים 17:נִשְׁאַ֥לְתִּי 18:מִן־ 19:הַמֶּֽלֶךְ׃
+EN: While all this was#0 happening, I#0 was#1 not in#0 Jerusalem, because I#1 had returned to Artaxerxes king#0 of#0 Babylon in#1 the#0 thirty-second year of#1 his reign. Some time later I#2 obtained leave from the#1 king#1
+g 0 = While all
+g 1 = this
+g 4 = in#0 Jerusalem
+g 5 = because
+g 6 = in#1 + year
+g 10 = king#0
+g 11 = of#0 Babylon
+g 12 = I#1 had returned
+g 13 = to
+g 17 = I#2 obtained leave
+g 18 = from
+g 19 = the#1 king
+g 2 = not
+g 3 = I#0 was
+g 7 8 = the#0 thirty-second
+g 9 = of#1 + Artaxerxes
+g 15 16 = Some time later
+s 14 = English names the king once and leaves the repeated title unstated.
+t was#0 happening = English supplies the event predicate of the opening time clause.
+t his reign = English spells out the relation of the year to Artaxerxes.
+
+@ 13:7
+HE: וָאָב֖וֹא לִֽירוּשָׁלִָ֑ם וָאָבִ֣ינָה בָרָעָ֗ה אֲשֶׁ֨ר עָשָׂ֤ה אֶלְיָשִׁיב֙ לְט֣וֹבִיָּ֔ה לַעֲשׂ֥וֹת לוֹ֙ נִשְׁכָּ֔ה בְּחַצְרֵ֖י בֵּ֥ית הָאֱלֹהִֽים׃
+TOK: 0:וָאָב֖וֹא 1:לִֽירוּשָׁלִָ֑ם 2:וָאָבִ֣ינָה 3:בָרָעָ֗ה 4:אֲשֶׁ֨ר 5:עָשָׂ֤ה 6:אֶלְיָשִׁיב֙ 7:לְט֣וֹבִיָּ֔ה 8:לַעֲשׂ֥וֹת 9:לוֹ֙ 10:נִשְׁכָּ֔ה 11:בְּחַצְרֵ֖י 12:בֵּ֥ית 13:הָאֱלֹהִֽים׃
+EN: to#0 return to#1 Jerusalem. Then I discovered the#0 evil that Eliashib had done on behalf of#0 Tobiah by providing him a room in the#1 courts of#1 the#2 house of#2 God.
+g 0 = to#0 return
+g 1 = to#1 Jerusalem
+g 2 = Then I discovered
+g 3 = the#0 evil
+g 4 = that
+g 5 = had done
+g 6 = Eliashib
+g 7 = on behalf of Tobiah
+g 8 = by providing
+g 9 = him
+g 10 = a room
+g 11 = in the courts
+g 12 = of#1 the house
+g 13 = of#2 God
+
+@ 13:8
+HE: וַיֵּ֥רַֽע לִ֖י מְאֹ֑ד וָֽאַשְׁלִ֜יכָה אֶֽת־כָּל־כְּלֵ֧י בֵית־טוֹבִיָּ֛ה הַח֖וּץ מִן־הַלִּשְׁכָּֽה׃
+TOK: 0:וַיֵּ֥רַֽע 1:לִ֖י 2:מְאֹ֑ד 3:וָֽאַשְׁלִ֜יכָה 4:אֶֽת־ 5:כָּל־ 6:כְּלֵ֧י 7:בֵית־ 8:טוֹבִיָּ֛ה 9:הַח֖וּץ 10:מִן־ 11:הַלִּשְׁכָּֽה׃
+EN: And I was greatly displeased and threw all of#0 Tobiah’s household goods out of#1 the room.
+g 3 = and threw
+g 6 = goods
+g 7 = household
+g 9 = out
+g 10 = of#1
+g 11 = the room
+g 0 = And + was + displeased
+g 1 = I
+g 2 = greatly
+g 5 = all of
+g 8 = Tobiah’s
+s 4 = The direct-object marker has no separate English word.
+
+@ 13:9
+HE: וָאֹ֣מְרָ֔ה וַֽיְטַהֲר֖וּ הַלְּשָׁכ֑וֹת וָאָשִׁ֣יבָה שָּׁ֗ם כְּלֵי֙ בֵּ֣ית הָאֱלֹהִ֔ים אֶת־הַמִּנְחָ֖ה וְהַלְּבוֹנָֽה׃
+TOK: 0:וָאֹ֣מְרָ֔ה 1:וַֽיְטַהֲר֖וּ 2:הַלְּשָׁכ֑וֹת 3:וָאָשִׁ֣יבָה 4:שָּׁ֗ם 5:כְּלֵי֙ 6:בֵּ֣ית 7:הָאֱלֹהִ֔ים 8:אֶת־ 9:הַמִּנְחָ֖ה 10:וְהַלְּבוֹנָֽה׃
+EN: Then I#0 ordered that the#0 rooms be purified, and#0 I#1 had the#1 articles of#0 the#2 house of#1 God restored to them, along with the#3 grain offerings and#1 frankincense.
+g 0 = Then I ordered
+g 1 = be purified
+g 2 = that the rooms
+g 4 = to them
+g 6 = of#0 the house
+g 7 = of#1 God
+g 10 = and#1 frankincense
+g 3 = and#0 I had + restored
+g 5 = the#1 articles
+g 8 = along with
+g 9 = the#3 grain offerings
+
+@ 13:10
+HE: וָאֵ֣דְעָ֔ה כִּֽי־מְנָי֥וֹת הַלְוִיִּ֖ם לֹ֣א נִתָּ֑נָה וַיִּבְרְח֧וּ אִישׁ־לְשָׂדֵ֛הוּ הַלְוִיִּ֥ם וְהַמְשֹׁרְרִ֖ים עֹשֵׂ֥י הַמְּלָאכָֽה׃
+TOK: 0:וָאֵ֣דְעָ֔ה 1:כִּֽי־ 2:מְנָי֥וֹת 3:הַלְוִיִּ֖ם 4:לֹ֣א 5:נִתָּ֑נָה 6:וַיִּבְרְח֧וּ 7:אִישׁ־ 8:לְשָׂדֵ֛הוּ 9:הַלְוִיִּ֥ם 10:וְהַמְשֹׁרְרִ֖ים 11:עֹשֵׂ֥י 12:הַמְּלָאכָֽה׃
+EN: I also learned that because the#0 portions for#0 the#1 Levites#0 had#0 not been given to#0 them, all the#2 Levites#1 and singers responsible for#1 performing the#3 service had#1 gone back to#1 their own fields.
+g 0 = I also learned
+g 1 = that
+g 3 = for#0 the Levites
+g 4 = had#0 not
+g 6 = had#1 gone back
+g 7 = all
+g 8 = to#1 their own fields
+g 9 = the#2 Levites
+g 10 = and singers
+g 11 = responsible for performing
+g 12 = the#3 service
+g 2 = the#0 portions
+g 5 = been given
+t because = English supplies the causal connector between the two clauses.
+t to#0 them = English supplies the recipient understood from the first mention of the Levites.
+
+@ 13:11
+HE: וָאָרִ֙יבָה֙ אֶת־הַסְּגָנִ֔ים וָאֹ֣מְרָ֔ה מַדּ֖וּעַ נֶעֱזַ֣ב בֵּית־הָאֱלֹהִ֑ים וָֽאֶ֨קְבְּצֵ֔ם וָֽאַעֲמִדֵ֖ם עַל־עָמְדָֽם׃
+TOK: 0:וָאָרִ֙יבָה֙ 1:אֶת־ 2:הַסְּגָנִ֔ים 3:וָאֹ֣מְרָ֔ה 4:מַדּ֖וּעַ 5:נֶעֱזַ֣ב 6:בֵּית־ 7:הָאֱלֹהִ֑ים 8:וָֽאֶ֨קְבְּצֵ֔ם 9:וָֽאַעֲמִדֵ֖ם 10:עַל־ 11:עָמְדָֽם׃
+EN: So I#0 rebuked the#0 officials and#0 asked, “Why has the#1 house of God been neglected?”  Then I#1 gathered the#2 Levites and#1 singers together and#2 stationed them at their posts,
+g 0 = So I rebuked
+g 2 = the#0 officials
+g 3 = and#0 asked
+g 4 = Why
+g 7 = of God
+g 8 = Then I gathered the Levites and singers together
+g 9 = and#2 stationed them
+g 10 = at
+g 11 = their posts
+g 5 = has + been neglected
+g 6 = the#1 house
+s 1 = English uses rebuke transitively without a separate comitative preposition.
+
+@ 13:12
+HE: וְכָל־יְהוּדָ֗ה הֵבִ֜יאוּ מַעְשַׂ֧ר הַדָּגָ֛ן וְהַתִּיר֥וֹשׁ וְהַיִּצְהָ֖ר לָאוֹצָרֽוֹת׃
+TOK: 0:וְכָל־ 1:יְהוּדָ֗ה 2:הֵבִ֜יאוּ 3:מַעְשַׂ֧ר 4:הַדָּגָ֛ן 5:וְהַתִּיר֥וֹשׁ 6:וְהַיִּצְהָ֖ר 7:לָאוֹצָרֽוֹת׃
+EN: and#0 all Judah brought a tenth of the#0 grain, new wine, and#1 oil into the#1 storerooms.
+g 0 = and#0 all
+g 1 = Judah
+g 2 = brought
+g 3 = a tenth
+g 4 = of the grain
+g 5 = new wine
+g 6 = and#1 oil
+g 7 = into the storerooms
+
+@ 13:13
+HE: וָאוֹצְרָ֣ה עַל־א֠וֹצָרוֹת שֶׁלֶמְיָ֨ה הַכֹּהֵ֜ן וְצָד֣וֹק הַסּוֹפֵ֗ר וּפְדָיָה֙ מִן־הַלְוִיִּ֔ם וְעַל־יָדָ֔ם חָנָ֥ן בֶּן־זַכּ֖וּר בֶּן־מַתַּנְיָ֑ה כִּ֤י נֶאֱמָנִים֙ נֶחְשָׁ֔בוּ וַעֲלֵיהֶ֖ם לַחֲלֹ֥ק לַאֲחֵיהֶֽם׃
+TOK: 0:וָאוֹצְרָ֣ה 1:עַל־ 2:א֠וֹצָרוֹת 3:שֶׁלֶמְיָ֨ה 4:הַכֹּהֵ֜ן 5:וְצָד֣וֹק 6:הַסּוֹפֵ֗ר 7:וּפְדָיָה֙ 8:מִן־ 9:הַלְוִיִּ֔ם 10:וְעַל־ 11:יָדָ֔ם 12:חָנָ֥ן 13:בֶּן־ 14:זַכּ֖וּר 15:בֶּן־ 16:מַתַּנְיָ֑ה 17:כִּ֤י 18:נֶאֱמָנִים֙ 19:נֶחְשָׁ֔בוּ 20:וַעֲלֵיהֶ֖ם 21:לַחֲלֹ֥ק 22:לַאֲחֵיהֶֽם׃
+EN: I appointed as treasurers over the#0 storerooms Shelemiah the#1 priest, Zadok the#2 scribe, and Pedaiah of#0 the#3 Levites#0, with Hanan son#0 of#1 Zaccur, the#4 son#1 of#2 Mattaniah, to#0 assist them, because they were#0 considered trustworthy. They were#1 responsible for distributing the#5 supplies to#1 their fellow Levites#1.
+g 0 = I appointed as treasurers
+g 1 = over
+g 2 = the#0 storerooms
+g 3 = Shelemiah
+g 4 = the#1 priest
+g 5 = Zadok
+g 6 = the#2 scribe
+g 7 = and Pedaiah
+g 8 = of#0
+g 9 = the#3 Levites
+g 13 = son#0
+g 14 = of#1 Zaccur
+g 15 = the#4 son
+g 16 = of#2 Mattaniah
+g 17 = because
+g 18 = trustworthy
+g 19 = they were considered
+g 20 = They were responsible for
+g 22 = to#1 their fellow Levites
+g 10 11 = with + to#0 assist them
+g 12 = Hanan
+g 21 = distributing
+t the#5 supplies = English supplies the object of distribution from the stored gifts.
+
+@ 13:14
+HE: זָכְרָה־לִּ֥י אֱלֹהַ֖י עַל־זֹ֑את וְאַל־תֶּ֣מַח חֲסָדַ֗י אֲשֶׁ֥ר עָשִׂ֛יתִי בְּבֵ֥ית אֱלֹהַ֖י וּבְמִשְׁמָרָֽיו׃
+TOK: 0:זָכְרָה־ 1:לִּ֥י 2:אֱלֹהַ֖י 3:עַל־ 4:זֹ֑את 5:וְאַל־ 6:תֶּ֣מַח 7:חֲסָדַ֗י 8:אֲשֶׁ֥ר 9:עָשִׂ֛יתִי 10:בְּבֵ֥ית 11:אֱלֹהַ֖י 12:וּבְמִשְׁמָרָֽיו׃
+EN: Remember me for#0 this, O my#0 God#0, and#0 do not blot out my#1 deeds of#0 loving devotion for#1 the house of#1 my#2 God#1 and#1 for#2 its services.
+g 0 = Remember
+g 1 = me
+g 2 = O my God
+g 3 = for#0
+g 4 = this
+g 5 = and#0 do not
+g 6 = blot out
+g 10 = for#1 the house
+g 11 = of#1 my God
+g 12 = and#1 for its services
+g 7 = my#1 + of#0 loving devotion
+g 9 = deeds
+s 8 = English compresses the relative clause into the possessive description.
+
+@ 13:15
+HE: בַּיָּמִ֣ים הָהֵ֡מָּה רָאִ֣יתִי בִֽיהוּדָ֣ה׀ דֹּֽרְכִֽים־גִּתּ֣וֹת׀ בַּשַּׁבָּ֡ת וּמְבִיאִ֣ים הָעֲרֵמ֣וֹת וְֽעֹמְסִ֪ים עַל־הַחֲמֹרִ֟ים וְאַף־יַ֜יִן עֲנָבִ֤ים וּתְאֵנִים֙ וְכָל־מַשָּׂ֔א וּמְבִיאִ֥ים יְרוּשָׁלִַ֖ם בְּי֣וֹם הַשַּׁבָּ֑ת וָאָעִ֕יד בְּי֖וֹם מִכְרָ֥ם צָֽיִד׃
+TOK: 0:בַּיָּמִ֣ים 1:הָהֵ֡מָּה 2:רָאִ֣יתִי 3:בִֽיהוּדָ֣ה׀ 4:דֹּֽרְכִֽים־ 5:גִּתּ֣וֹת׀ 6:בַּשַּׁבָּ֡ת 7:וּמְבִיאִ֣ים 8:הָעֲרֵמ֣וֹת 9:וְֽעֹמְסִ֪ים 10:עַל־ 11:הַחֲמֹרִ֟ים 12:וְאַף־ 13:יַ֜יִן 14:עֲנָבִ֤ים 15:וּתְאֵנִים֙ 16:וְכָל־ 17:מַשָּׂ֔א 18:וּמְבִיאִ֥ים 19:יְרוּשָׁלִַ֖ם 20:בְּי֣וֹם 21:הַשַּׁבָּ֑ת 22:וָאָעִ֕יד 23:בְּי֖וֹם 24:מִכְרָ֥ם 25:צָֽיִד׃
+EN: In those days I#0 saw people in#0 Judah treading winepresses on#0 the#0 Sabbath#0 and#0 bringing in#1 grain and#1 loading it on#1 donkeys, along with wine, grapes, and#2 figs. All kinds of goods were being brought into Jerusalem on#2 the#1 Sabbath#1 day#0. So I#1 warned them against selling food on#3 that day#1.
+g 0 = In + days
+g 1 = those
+g 2 = I#0 saw
+g 4 = treading
+g 5 = winepresses
+g 6 = on#0 the Sabbath
+g 7 = and#0 bringing in
+g 8 = grain
+g 9 = and#1 loading it
+g 10 = on#1
+g 11 = donkeys
+g 12 = along with
+g 13 = wine
+g 14 = grapes
+g 15 = and#2 figs
+g 16 = All kinds
+g 17 = of goods
+g 18 = were being brought
+g 19 = into Jerusalem
+g 20 = on#2 + day#0
+g 21 = the#1 Sabbath
+g 22 = So I warned them
+g 23 = on#3 that day
+g 24 = against selling
+g 25 = food
+g 3 = in#0 Judah
+t people = English names the implied participants of the following action.
+
+@ 13:16
+HE: וְהַצֹּרִים֙ יָ֣שְׁבוּ בָ֔הּ מְבִיאִ֥ים דָּ֖אג וְכָל־מֶ֑כֶר וּמֹכְרִ֧ים בַּשַּׁבָּ֛ת לִבְנֵ֥י יְהוּדָ֖ה וּבִירוּשָׁלִָֽם׃
+TOK: 0:וְהַצֹּרִים֙ 1:יָ֣שְׁבוּ 2:בָ֔הּ 3:מְבִיאִ֥ים 4:דָּ֖אג 5:וְכָל־ 6:מֶ֑כֶר 7:וּמֹכְרִ֧ים 8:בַּשַּׁבָּ֛ת 9:לִבְנֵ֥י 10:יְהוּדָ֖ה 11:וּבִירוּשָׁלִָֽם׃
+EN: Additionally, men of#0 Tyre who lived there were importing fish and#0 all kinds of#1 merchandise and#1 selling them on the#0 Sabbath to the#1 people of#2 Judah in Jerusalem.
+g 1 = who lived
+g 2 = there
+g 3 = were importing
+g 4 = fish
+g 5 = and#0 all kinds
+g 6 = of#1 merchandise
+g 8 = on the Sabbath
+g 9 = to the people
+g 10 = of#2 Judah
+g 11 = in Jerusalem
+g 0 = Additionally + men of Tyre
+g 7 = and#1 selling
+t them = English supplies the goods as the object of selling.
+
+@ 13:17
+HE: וָאָרִ֕יבָה אֵ֖ת חֹרֵ֣י יְהוּדָ֑ה וָאֹמְרָ֣ה לָהֶ֗ם מָֽה־הַדָּבָ֨ר הָרָ֤ע הַזֶּה֙ אֲשֶׁ֣ר אַתֶּ֣ם עֹשִׂ֔ים וּֽמְחַלְּלִ֖ים אֶת־י֥וֹם הַשַׁבָּֽת׃
+TOK: 0:וָאָרִ֕יבָה 1:אֵ֖ת 2:חֹרֵ֣י 3:יְהוּדָ֑ה 4:וָאֹמְרָ֣ה 5:לָהֶ֗ם 6:מָֽה־ 7:הַדָּבָ֨ר 8:הָרָ֤ע 9:הַזֶּה֙ 10:אֲשֶׁ֣ר 11:אַתֶּ֣ם 12:עֹשִׂ֔ים 13:וּֽמְחַלְּלִ֖ים 14:אֶת־ 15:י֥וֹם 16:הַשַׁבָּֽת׃
+EN: Then I rebuked the#0 nobles of Judah and asked, “What is this evil you are doing—profaning the#1 Sabbath day?
+g 0 = Then I rebuked
+g 2 = the#0 nobles
+g 3 = of Judah
+g 4 = and asked
+g 6 = What
+g 9 = this
+g 11 = you
+g 12 = are doing
+g 13 = profaning
+g 15 = day
+g 16 = the#1 Sabbath
+g 7 8 = evil
+s 1 = English uses rebuke transitively without a separate comitative preposition.
+s 5 = English leaves the recipients of the question implicit.
+s 10 = English uses a zero relative after the characterization.
+s 14 = The direct-object marker has no separate English word.
+t is = English supplies the interrogative copula.
+
+@ 13:18
+HE: הֲל֨וֹא כֹ֤ה עָשׂוּ֙ אֲבֹ֣תֵיכֶ֔ם וַיָּבֵ֨א אֱלֹהֵ֜ינוּ עָלֵ֗ינוּ אֵ֚ת כָּל־הָרָעָ֣ה הַזֹּ֔את וְעַ֖ל הָעִ֣יר הַזֹּ֑את וְאַתֶּ֞ם מוֹסִיפִ֤ים חָרוֹן֙ עַל־יִשְׂרָאֵ֔ל לְחַלֵּ֖ל אֶת־הַשַּׁבָּֽת׃
+TOK: 0:הֲל֨וֹא 1:כֹ֤ה 2:עָשׂוּ֙ 3:אֲבֹ֣תֵיכֶ֔ם 4:וַיָּבֵ֨א 5:אֱלֹהֵ֜ינוּ 6:עָלֵ֗ינוּ 7:אֵ֚ת 8:כָּל־ 9:הָרָעָ֣ה 10:הַזֹּ֔את 11:וְעַ֖ל 12:הָעִ֣יר 13:הַזֹּ֑את 14:וְאַתֶּ֞ם 15:מוֹסִיפִ֤ים 16:חָרוֹן֙ 17:עַל־ 18:יִשְׂרָאֵ֔ל 19:לְחַלֵּ֖ל 20:אֶת־ 21:הַשַּׁבָּֽת׃
+EN: Did not your forefathers do the#0 same things, so that our God brought all this#0 disaster on#0 us and on#1 this#1 city? And now you are rekindling His wrath against Israel by profaning the#1 Sabbath!”
+g 0 = Did not
+g 1 = the#0 same things
+g 2 = do
+g 3 = your forefathers
+g 4 = so that + brought
+g 5 = our God
+g 6 = on#0 us
+g 8 = all
+g 9 = disaster
+g 10 = this#0
+g 11 = and on
+g 12 = city
+g 13 = this#1
+g 17 = against
+g 18 = Israel
+g 19 = by profaning
+g 21 = the#1 Sabbath
+g 14 = And now + you
+g 15 = are rekindling
+g 16 = wrath
+s 7 20 = The direct-object markers have no separate English words.
+t His = English identifies the possessor of the wrath from context.
+
+@ 13:19
+HE: וַיְהִ֡י כַּאֲשֶׁ֣ר צָֽלֲלוּ֩ שַׁעֲרֵ֨י יְרוּשָׁלִַ֜ם לִפְנֵ֣י הַשַׁבָּ֗ת וָאֹֽמְרָה֙ וַיִּסָּגְר֣וּ הַדְּלָת֔וֹת וָאֹ֣מְרָ֔ה אֲשֶׁר֙ לֹ֣א יִפְתָּח֔וּם עַ֖ד אַחַ֣ר הַשַּׁבָּ֑ת וּמִנְּעָרַ֗י הֶֽעֱמַ֙דְתִּי֙ עַל־הַשְּׁעָרִ֔ים לֹא־יָב֥וֹא מַשָּׂ֖א בְּי֥וֹם הַשַבָּֽת׃
+TOK: 0:וַיְהִ֡י 1:כַּאֲשֶׁ֣ר 2:צָֽלֲלוּ֩ 3:שַׁעֲרֵ֨י 4:יְרוּשָׁלִַ֜ם 5:לִפְנֵ֣י 6:הַשַׁבָּ֗ת 7:וָאֹֽמְרָה֙ 8:וַיִּסָּגְר֣וּ 9:הַדְּלָת֔וֹת 10:וָאֹ֣מְרָ֔ה 11:אֲשֶׁר֙ 12:לֹ֣א 13:יִפְתָּח֔וּם 14:עַ֖ד 15:אַחַ֣ר 16:הַשַּׁבָּ֑ת 17:וּמִנְּעָרַ֗י 18:הֶֽעֱמַ֙דְתִּי֙ 19:עַל־ 20:הַשְּׁעָרִ֔ים 21:לֹא־ 22:יָב֥וֹא 23:מַשָּׂ֖א 24:בְּי֥וֹם 25:הַשַבָּֽת׃
+EN: When the#0 evening shadows began to fall on#0 the#1 gates#0 of#0 Jerusalem, just before the#2 Sabbath#0, I#0 ordered that#0 the#3 gates#1 be shut and not opened until after the#4 Sabbath#1. I#1 posted some of#1 my servants at the#5 gates#2 so that#1 no load could enter on#1 the#6 Sabbath#2 day.
+g 1 = When
+g 4 = of#0 Jerusalem
+g 5 = just before
+g 6 = the#2 Sabbath
+g 7 = I#0 ordered
+g 8 = be shut
+g 9 = that#0 the gates
+g 12 = and not
+g 13 = opened
+g 14 = until
+g 15 = after
+g 16 = the#4 Sabbath
+g 17 = some of my servants
+g 18 = I#1 posted
+g 19 = at
+g 20 = the#5 gates
+g 21 = so that no
+g 22 = could enter
+g 23 = load
+g 24 = on#1 + day
+g 25 = the#6 Sabbath
+g 2 = the#0 evening shadows began to fall on
+g 3 = the#1 gates
+s 0 = English begins directly with the time clause without the Hebrew narrative formula.
+s 10 = English states the order verb once for both required actions.
+s 11 = English uses the second predicate without a repeated subordinating marker.
+
+@ 13:20
+HE: וַיָּלִ֨ינוּ הָרֹכְלִ֜ים וּמֹכְרֵ֧י כָל־מִמְכָּ֛ר מִח֥וּץ לִירוּשָׁלִָ֖ם פַּ֥עַם וּשְׁתָּֽיִם׃
+TOK: 0:וַיָּלִ֨ינוּ 1:הָרֹכְלִ֜ים 2:וּמֹכְרֵ֧י 3:כָל־ 4:מִמְכָּ֛ר 5:מִח֥וּץ 6:לִירוּשָׁלִָ֖ם 7:פַּ֥עַם 8:וּשְׁתָּֽיִם׃
+EN: Once or twice, the merchants and those who sell all kinds of goods camped outside Jerusalem,
+g 0 = camped
+g 1 = the merchants
+g 2 = and those who sell
+g 3 = all kinds
+g 4 = of goods
+g 5 = outside
+g 6 = Jerusalem
+g 7 = Once
+g 8 = or twice
+
+@ 13:21
+HE: וָאָעִ֣ידָה בָהֶ֗ם וָאֹמְרָ֤ה אֲלֵיהֶם֙ מַדּ֜וּעַ אַתֶּ֤ם לֵנִים֙ נֶ֣גֶד הַחוֹמָ֔ה אִם־תִּשְׁנ֕וּ יָ֖ד אֶשְׁלַ֣ח בָּכֶ֑ם מִן־הָעֵ֣ת הַהִ֔יא לֹא־בָ֖אוּ בַּשַׁבָּֽת׃
+TOK: 0:וָאָעִ֣ידָה 1:בָהֶ֗ם 2:וָאֹמְרָ֤ה 3:אֲלֵיהֶם֙ 4:מַדּ֜וּעַ 5:אַתֶּ֤ם 6:לֵנִים֙ 7:נֶ֣גֶד 8:הַחוֹמָ֔ה 9:אִם־ 10:תִּשְׁנ֕וּ 11:יָ֖ד 12:אֶשְׁלַ֣ח 13:בָּכֶ֑ם 14:מִן־ 15:הָעֵ֣ת 16:הַהִ֔יא 17:לֹא־ 18:בָ֖אוּ 19:בַּשַׁבָּֽת׃
+EN: but I#0 warned them, “Why are you#0 camping in front of the#0 wall? If you#1 do it again, I#1 will lay hands on#0 you#2.” From that time on#1, they did not return on#2 the#1 Sabbath.
+g 0 = but I warned
+g 1 = them
+g 4 = Why
+g 5 = are you
+g 6 = camping
+g 7 = in front of
+g 8 = the#0 wall
+g 9 = If
+g 10 = you#1 do it again
+g 11 = hands
+g 12 = I#1 will lay
+g 13 = on#0 you
+g 14 = From
+g 15 = time on
+g 16 = that
+g 17 = they did not
+g 18 = return
+g 19 = on#2 the Sabbath
+s 2 3 = English introduces the quotation without repeating the speech verb or the recipients.
+
+@ 13:22
+HE: וָאֹמְרָ֣ה לַלְוִיִּ֗ם אֲשֶׁ֨ר יִֽהְי֤וּ מִֽטַּהֲרִים֙ וּבָאִים֙ שֹׁמְרִ֣ים הַשְּׁעָרִ֔ים לְקַדֵּ֖שׁ אֶת־י֣וֹם הַשַׁבָּ֑ת גַּם־זֹאת֙ זָכְרָה־לִּ֣י אֱלֹהַ֔י וְח֥וּסָה עָלַ֖י כְּרֹ֥ב חַסְדֶּֽךָ׃
+TOK: 0:וָאֹמְרָ֣ה 1:לַלְוִיִּ֗ם 2:אֲשֶׁ֨ר 3:יִֽהְי֤וּ 4:מִֽטַּהֲרִים֙ 5:וּבָאִים֙ 6:שֹׁמְרִ֣ים 7:הַשְּׁעָרִ֔ים 8:לְקַדֵּ֖שׁ 9:אֶת־ 10:י֣וֹם 11:הַשַׁבָּ֑ת 12:גַּם־ 13:זֹאת֙ 14:זָכְרָה־ 15:לִּ֣י 16:אֱלֹהַ֔י 17:וְח֥וּסָה 18:עָלַ֖י 19:כְּרֹ֥ב 20:חַסְדֶּֽךָ׃
+EN: Then I instructed the#0 Levites to#0 purify themselves and#0 guard the#1 gates in order to#1 keep the#2 Sabbath day holy.  Remember me#0 for this as well, O my God, and#1 show me#1 mercy according to#2 Your abundant loving devotion.
+g 0 = Then I instructed
+g 1 = the#0 Levites
+g 4 = to#0 purify themselves
+g 6 = and#0 guard
+g 7 = the#1 gates
+g 10 = day
+g 12 = as well
+g 13 = for this
+g 14 = Remember
+g 15 = me#0
+g 16 = O my God
+g 19 = according to + abundant
+g 20 = Your + loving devotion
+g 8 = in order to keep + holy
+g 11 = the#2 Sabbath
+g 17 = and#1 show + mercy
+g 18 = me#1
+s 2 3 = English states the first part of the instruction with an infinitive without a relative or auxiliary.
+s 5 = English specifies the duty directly without mentioning coming.
+s 9 = The direct-object marker has no separate English word.
+
+@ 13:23
+HE: גַּ֣ם׀ בַּיָּמִ֣ים הָהֵ֗ם רָאִ֤יתִי אֶת־הַיְּהוּדִים֙ הֹשִׁ֗יבוּ נָשִׁים֙ אשדודיות עמוניות מוֹאֲבִיּֽוֹת׃
+TOK: 0:גַּ֣ם׀ 1:בַּיָּמִ֣ים 2:הָהֵ֗ם 3:רָאִ֤יתִי 4:אֶת־ 5:הַיְּהוּדִים֙ 6:הֹשִׁ֗יבוּ 7:נָשִׁים֙ 8:אשדודיות 9:עמוניות 10:מוֹאֲבִיּֽוֹת׃
+EN: In those days I also saw Jews who had married women from Ashdod, Ammon, and Moab.
+g 1 = In + days
+g 2 = those
+g 5 = Jews
+g 6 = who had married
+g 7 = women
+g 8 = from Ashdod
+g 9 = Ammon
+g 0 = also
+g 3 = I + saw
+g 10 = Moab
+s 4 = The direct-object marker has no separate English word.
+t and = English supplies the last list conjunction.
+
+@ 13:24
+HE: וּבְנֵיהֶ֗ם חֲצִי֙ מְדַבֵּ֣ר אַשְׁדּוֹדִ֔ית וְאֵינָ֥ם מַכִּירִ֖ים לְדַבֵּ֣ר יְהוּדִ֑ית וְכִלְשׁ֖וֹן עַ֥ם וָעָֽם׃
+TOK: 0:וּבְנֵיהֶ֗ם 1:חֲצִי֙ 2:מְדַבֵּ֣ר 3:אַשְׁדּוֹדִ֔ית 4:וְאֵינָ֥ם 5:מַכִּירִ֖ים 6:לְדַבֵּ֣ר 7:יְהוּדִ֑ית 8:וְכִלְשׁ֖וֹן 9:עַ֥ם 10:וָעָֽם׃
+EN: Half of#0 their children spoke the#0 language#0 of#1 Ashdod or of#2 the#1 other peoples, but could not speak the#2 language#1 of#3 Judah.
+g 0 = of#0 their children
+g 1 = Half
+g 2 = spoke
+g 3 = the#0 language of Ashdod
+g 4 = not
+g 5 = but could
+g 6 = speak
+g 7 = the#2 language of Judah
+g 8 = or of
+g 9 10 = the#1 other peoples
+
+@ 13:25
+HE: וָאָרִ֤יב עִמָּם֙ וָאֲקַֽלְלֵ֔ם וָאַכֶּ֥ה מֵהֶ֛ם אֲנָשִׁ֖ים וָֽאֶמְרְטֵ֑ם וָאַשְׁבִּיעֵ֣ם בֵּֽאלֹהִ֗ים אִם־תִּתְּנ֤וּ בְנֹֽתֵיכֶם֙ לִבְנֵיהֶ֔ם וְאִם־תִּשְׂאוּ֙ מִבְּנֹ֣תֵיהֶ֔ם לִבְנֵיכֶ֖ם וְלָכֶֽם׃
+TOK: 0:וָאָרִ֤יב 1:עִמָּם֙ 2:וָאֲקַֽלְלֵ֔ם 3:וָאַכֶּ֥ה 4:מֵהֶ֛ם 5:אֲנָשִׁ֖ים 6:וָֽאֶמְרְטֵ֑ם 7:וָאַשְׁבִּיעֵ֣ם 8:בֵּֽאלֹהִ֗ים 9:אִם־ 10:תִּתְּנ֤וּ 11:בְנֹֽתֵיכֶם֙ 12:לִבְנֵיהֶ֔ם 13:וְאִם־ 14:תִּשְׂאוּ֙ 15:מִבְּנֹ֣תֵיהֶ֔ם 16:לִבְנֵיכֶ֖ם 17:וְלָכֶֽם׃
+EN: I#0 rebuked them#0 and#0 called down curses on them#1. I#1 beat some of these men and#1 pulled out their#0 hair.  Then I#2 made them#2 take#0 an oath before God and#2 said, “You must not give your#0 daughters#0 in marriage to their#1 sons#0 or#0 take#1 their#2 daughters#1 as wives for#0 your#1 sons#1 or#1 for#1 yourselves!
+g 2 = and#0 called down curses on them
+g 3 = I#1 beat
+g 4 = some of
+g 5 = these men
+g 6 = and#1 pulled out their hair
+g 7 = Then I made them take an oath
+g 8 = before God
+g 9 = You must not
+g 12 = to their sons
+g 15 = their#2 daughters
+g 17 = or#1 for yourselves
+g 0 = I#0 rebuked
+g 1 = them#0
+g 10 = give
+g 11 = your#0 daughters
+g 13 = or#0
+g 14 = take#1
+g 16 = for#0 your sons
+t in marriage = English spells out the nature of the giving.
+t as wives = English specifies the role of the daughters being taken.
+t and#2 said = English supplies the introduction to the quotation.
+
+@ 13:26
+HE: הֲל֣וֹא עַל־אֵ֣לֶּה חָטָֽא־שְׁלֹמֹ֣ה מֶ֣לֶךְ יִשְׂרָאֵ֡ל וּבַגּוֹיִ֣ם הָרַבִּים֩ לֹֽא־הָיָ֨ה מֶ֜לֶךְ כָּמֹ֗הוּ וְאָה֤וּב לֵֽאלֹהָיו֙ הָיָ֔ה וַיִּתְּנֵ֣הוּ אֱלֹהִ֔ים מֶ֖לֶךְ עַל־כָּל־יִשְׂרָאֵ֑ל גַּם־אוֹת֣וֹ הֶחֱטִ֔יאוּ הַנָּשִׁ֖ים הַנָּכְרִיּֽוֹת׃
+TOK: 0:הֲל֣וֹא 1:עַל־ 2:אֵ֣לֶּה 3:חָטָֽא־ 4:שְׁלֹמֹ֣ה 5:מֶ֣לֶךְ 6:יִשְׂרָאֵ֡ל 7:וּבַגּוֹיִ֣ם 8:הָרַבִּים֩ 9:לֹֽא־ 10:הָיָ֨ה 11:מֶ֜לֶךְ 12:כָּמֹ֗הוּ 13:וְאָה֤וּב 14:לֵֽאלֹהָיו֙ 15:הָיָ֔ה 16:וַיִּתְּנֵ֣הוּ 17:אֱלֹהִ֔ים 18:מֶ֖לֶךְ 19:עַל־ 20:כָּל־ 21:יִשְׂרָאֵ֑ל 22:גַּם־ 23:אוֹת֣וֹ 24:הֶחֱטִ֔יאוּ 25:הַנָּשִׁ֖ים 26:הַנָּכְרִיּֽוֹת׃
+EN: Did not#0 King Solomon of Israel#0 sin#0 in matters like#0 this? There was#0 not#1 a king#0 like#1 him#0 among many nations, and he was#1 loved by his God, who made him#1 king#1 over all Israel#1—yet foreign women drew him#2 into sin#1.
+g 0 = Did not
+g 1 = in
+g 2 = matters like this
+g 3 = sin#0
+g 4 = Solomon
+g 5 = King
+g 6 = of Israel
+g 7 = among + nations
+g 8 = many
+g 9 = not#1
+g 10 = There was
+g 11 = a king
+g 12 = like#1 him
+g 13 = loved
+g 14 = by his God
+g 15 = and he was
+g 16 = made him
+g 17 = who
+g 18 = king#1
+g 19 = over
+g 20 = all
+g 21 = Israel#1
+g 22 = yet
+g 23 24 = drew him into sin
+g 25 = women
+g 26 = foreign
+
+@ 13:27
+HE: וְלָכֶ֣ם הֲנִשְׁמַ֗ע לַעֲשֹׂת֙ אֵ֣ת כָּל־הָרָעָ֤ה הַגְּדוֹלָה֙ הזֹּ֔את לִמְעֹ֖ל בֵּֽאלֹהֵ֑ינוּ לְהֹשִׁ֖יב נָשִׁ֥ים נָכְרִיּֽוֹת׃
+TOK: 0:וְלָכֶ֣ם 1:הֲנִשְׁמַ֗ע 2:לַעֲשֹׂת֙ 3:אֵ֣ת 4:כָּל־ 5:הָרָעָ֤ה 6:הַגְּדוֹלָה֙ 7:הזֹּ֔את 8:לִמְעֹ֖ל 9:בֵּֽאלֹהֵ֑ינוּ 10:לְהֹשִׁ֖יב 11:נָשִׁ֥ים 12:נָכְרִיּֽוֹת׃
+EN: Must we now hear that you too are doing all this terrible evil and acting unfaithfully against our God by marrying foreign women?”
+g 0 1 = Must we now hear
+g 2 = that you too are doing
+g 4 = all
+g 5 = evil
+g 6 = terrible
+g 7 = this
+g 8 = and acting unfaithfully
+g 9 = against our God
+g 10 = by marrying
+g 11 = women
+g 12 = foreign
+s 3 = The direct-object marker has no separate English word.
+
+@ 13:28
+HE: וּמִבְּנֵ֨י יוֹיָדָ֤ע בֶּן־אֶלְיָשִׁיב֙ הַכֹּהֵ֣ן הַגָּד֔וֹל חָתָ֖ן לְסַנְבַלַּ֣ט הַחֹרֹנִ֑י וָאַבְרִיחֵ֖הוּ מֵעָלָֽי׃
+TOK: 0:וּמִבְּנֵ֨י 1:יוֹיָדָ֤ע 2:בֶּן־ 3:אֶלְיָשִׁיב֙ 4:הַכֹּהֵ֣ן 5:הַגָּד֔וֹל 6:חָתָ֖ן 7:לְסַנְבַלַּ֣ט 8:הַחֹרֹנִ֑י 9:וָאַבְרִיחֵ֖הוּ 10:מֵעָלָֽי׃
+EN: Even one of#0 the#0 sons of#1 Jehoiada son#0 of#2 Eliashib the#1 high priest had become a son#1-in-law to Sanballat the#2 Horonite. Therefore I drove him away from me.
+g 0 = Even one of the sons
+g 1 = of#1 Jehoiada
+g 2 = son#0
+g 3 = of#2 Eliashib
+g 4 = priest
+g 5 = the#1 high
+g 6 = had become a son-in-law
+g 7 = to Sanballat
+g 8 = the#2 Horonite
+g 9 = Therefore I drove him away
+g 10 = from me
+
+@ 13:29
+HE: זָכְרָ֥ה לָהֶ֖ם אֱלֹהָ֑י עַ֚ל גָּאֳלֵ֣י הַכְּהֻנָּ֔ה וּבְרִ֥ית הַכְּהֻנָּ֖ה וְהַלְוִיִּֽם׃
+TOK: 0:זָכְרָ֥ה 1:לָהֶ֖ם 2:אֱלֹהָ֑י 3:עַ֚ל 4:גָּאֳלֵ֣י 5:הַכְּהֻנָּ֔ה 6:וּבְרִ֥ית 7:הַכְּהֻנָּ֖ה 8:וְהַלְוִיִּֽם׃
+EN: Remember them, O my God, because they have defiled the#0 priesthood#0 and#0 the#1 covenant of#0 the#2 priesthood#1 and#1 of#1 the#3 Levites.
+g 0 = Remember
+g 1 = them
+g 2 = O my God
+g 3 = because
+g 4 = they have defiled
+g 5 = the#0 priesthood
+g 6 = and#0 the covenant
+g 7 = of#0 the priesthood
+g 8 = and#1 of the Levites
+
+@ 13:30
+HE: וְטִֽהַרְתִּ֖ים מִכָּל־נֵכָ֑ר וָאַעֲמִ֧ידָה מִשְׁמָר֛וֹת לַכֹּהֲנִ֥ים וְלַלְוִיִּ֖ם אִ֥ישׁ בִּמְלַאכְתּֽוֹ׃
+TOK: 0:וְטִֽהַרְתִּ֖ים 1:מִכָּל־ 2:נֵכָ֑ר 3:וָאַעֲמִ֧ידָה 4:מִשְׁמָר֛וֹת 5:לַכֹּהֲנִ֥ים 6:וְלַלְוִיִּ֖ם 7:אִ֥ישׁ 8:בִּמְלַאכְתּֽוֹ׃
+EN: Thus I#0 purified the#0 priests#0 and#0 Levites#0 from everything foreign, and#1 I#1 assigned specific duties to each of the#1 priests#1 and#2 Levites#1.
+g 1 = from everything
+g 2 = foreign
+g 3 = and#1 I assigned
+g 4 = duties
+g 5 = of the priests
+g 6 = and#2 Levites
+g 7 = to each
+g 8 = specific
+g 0 = Thus I purified the priests and Levites
+
+@ 13:31
+HE: וּלְקֻרְבַּ֧ן הָעֵצִ֛ים בְּעִתִּ֥ים מְזֻמָּנ֖וֹת וְלַבִּכּוּרִ֑ים זָכְרָה־לִּ֥י אֱלֹהַ֖י לְטוֹבָֽה׃
+TOK: 0:וּלְקֻרְבַּ֧ן 1:הָעֵצִ֛ים 2:בְּעִתִּ֥ים 3:מְזֻמָּנ֖וֹת 4:וְלַבִּכּוּרִ֑ים 5:זָכְרָה־ 6:לִּ֥י 7:אֱלֹהַ֖י 8:לְטוֹבָֽה׃
+EN: I also arranged for#0 contributions of wood at the#0 appointed times, and for#1 the#1 firstfruits.  Remember me, O my God, with favor.
+g 1 = of wood
+g 2 = times
+g 3 = at the appointed
+g 4 = and for the firstfruits
+g 5 = Remember
+g 6 = me
+g 7 = O my God
+g 8 = with favor
+g 0 = for#0 contributions
+t I also arranged = English supplies the predicate carried forward from the preceding sentence.

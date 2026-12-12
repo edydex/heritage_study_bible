@@ -1,0 +1,193 @@
+# Old Testament BSB review: Isaiah 35
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 35:1
+HE: יְשֻׂשׂ֥וּם מִדְבָּ֖ר וְצִיָּ֑ה וְתָגֵ֧ל עֲרָבָ֛ה וְתִפְרַ֖ח כַּחֲבַצָּֽלֶת׃
+TOK: 0:יְשֻׂשׂ֥וּם 1:מִדְבָּ֖ר 2:וְצִיָּ֑ה 3:וְתָגֵ֧ל 4:עֲרָבָ֛ה 5:וְתִפְרַ֖ח 6:כַּחֲבַצָּֽלֶת׃
+EN: The wilderness and#0 the#0 land will#0 be glad; the#1 desert will#1 rejoice and#1 blossom like a rose.
+g 0 = will#0 be glad
+g 1 = The wilderness
+g 3 = will#1 rejoice
+g 4 = the#1 desert
+g 5 = and#1 blossom
+g 6 = like a rose
+g 2 = and#0 the land
+
+@ 35:2
+HE: פָּרֹ֨חַ תִּפְרַ֜ח וְתָגֵ֗ל אַ֚ף גִּילַ֣ת וְרַנֵּ֔ן כְּב֤וֹד הַלְּבָנוֹן֙ נִתַּן־לָ֔הּ הֲדַ֥ר הַכַּרְמֶ֖ל וְהַשָּׁר֑וֹן הֵ֛מָּה יִרְא֥וּ כְבוֹד־יְהוָ֖ה הֲדַ֥ר אֱלֹהֵֽינוּ׃
+TOK: 0:פָּרֹ֨חַ 1:תִּפְרַ֜ח 2:וְתָגֵ֗ל 3:אַ֚ף 4:גִּילַ֣ת 5:וְרַנֵּ֔ן 6:כְּב֤וֹד 7:הַלְּבָנוֹן֙ 8:נִתַּן־ 9:לָ֔הּ 10:הֲדַ֥ר 11:הַכַּרְמֶ֖ל 12:וְהַשָּׁר֑וֹן 13:הֵ֛מָּה 14:יִרְא֥וּ 15:כְבוֹד־ 16:יְהוָ֖ה 17:הֲדַ֥ר 18:אֱלֹהֵֽינוּ׃
+EN: It will#0 bloom profusely and#0 rejoice with joy and#1 singing. The glory#0 of#0 Lebanon will#1 be given to it, the#0 splendor#0 of#1 Carmel and#2 Sharon. They will#2 see the#1 glory#1 of#2 the#2 LORD, the#3 splendor#1 of#3 our God.
+g 0 1 = It will bloom profusely
+g 4 = with joy
+g 5 = and#1 singing
+g 6 = The glory
+g 7 = of#0 Lebanon
+g 8 = will#1 be given
+g 9 = to it
+g 10 = the#0 splendor
+g 11 = of#1 Carmel
+g 12 = and#2 Sharon
+g 13 = They
+g 14 = will#2 see
+g 15 = the#1 glory
+g 16 = of#2 the LORD
+g 17 = the#3 splendor
+g 18 = of#3 our God
+g 2 = and#0 rejoice
+s 3 = the Hebrew “indeed” is implicit in the emphatic “rejoice with joy”
+
+@ 35:3
+HE: חַזְּק֖וּ יָדַ֣יִם רָפ֑וֹת וּבִרְכַּ֥יִם כֹּשְׁל֖וֹת אַמֵּֽצוּ׃
+TOK: 0:חַזְּק֖וּ 1:יָדַ֣יִם 2:רָפ֑וֹת 3:וּבִרְכַּ֥יִם 4:כֹּשְׁל֖וֹת 5:אַמֵּֽצוּ׃
+EN: Strengthen the#0 limp hands and steady the#1 feeble knees!
+g 0 = Strengthen
+g 1 = hands
+g 2 = the#0 limp
+g 4 = the#1 feeble
+g 3 = and + knees
+g 5 = steady
+
+@ 35:4
+HE: אִמְרוּ֙ לְנִמְהֲרֵי־לֵ֔ב חִזְק֖וּ אַל־תִּירָ֑אוּ הִנֵּ֤ה אֱלֹֽהֵיכֶם֙ נָקָ֣ם יָב֔וֹא גְּמ֣וּל אֱלֹהִ֔ים ה֥וּא יָב֖וֹא וְיֹשַׁעֲכֶֽם׃
+TOK: 0:אִמְרוּ֙ 1:לְנִמְהֲרֵי־ 2:לֵ֔ב 3:חִזְק֖וּ 4:אַל־ 5:תִּירָ֑אוּ 6:הִנֵּ֤ה 7:אֱלֹֽהֵיכֶם֙ 8:נָקָ֣ם 9:יָב֔וֹא 10:גְּמ֣וּל 11:אֱלֹהִ֔ים 12:ה֥וּא 13:יָב֖וֹא 14:וְיֹשַׁעֲכֶֽם׃
+EN: Say to#0 those with#0 anxious hearts: “Be strong, do not fear! Behold, your God will#0 come#0 with#1 vengeance. With divine retribution He will#1 come#1 to#1 save you.”
+g 0 = Say
+g 3 = Be strong
+g 4 = do not
+g 5 = fear
+g 6 = Behold
+g 7 = your God
+g 8 = with#1 vengeance
+g 9 = will#0 come
+g 12 = He
+g 13 = will#1 come
+g 14 = to#1 save you
+g 1 = to#0 those + anxious
+g 2 = with#0 + hearts
+g 10 = With + retribution
+g 11 = divine
+
+@ 35:5
+HE: אָ֥ז תִּפָּקַ֖חְנָה עֵינֵ֣י עִוְרִ֑ים וְאָזְנֵ֥י חֵרְשִׁ֖ים תִּפָּתַֽחְנָה׃
+TOK: 0:אָ֥ז 1:תִּפָּקַ֖חְנָה 2:עֵינֵ֣י 3:עִוְרִ֑ים 4:וְאָזְנֵ֥י 5:חֵרְשִׁ֖ים 6:תִּפָּתַֽחְנָה׃
+EN: Then the#0 eyes of#0 the#1 blind will be opened and the#2 ears of#1 the#3 deaf unstopped.
+g 0 = Then
+g 1 = will be opened
+g 2 = the#0 eyes
+g 3 = of#0 the blind
+g 4 = and the ears
+g 5 = of#1 the deaf
+g 6 = unstopped
+
+@ 35:6
+HE: אָ֣ז יְדַלֵּ֤ג כָּֽאַיָּל֙ פִּסֵּ֔חַ וְתָרֹ֖ן לְשׁ֣וֹן אִלֵּ֑ם כִּֽי־נִבְקְע֤וּ בַמִּדְבָּר֙ מַ֔יִם וּנְחָלִ֖ים בָּעֲרָבָֽה׃
+TOK: 0:אָ֣ז 1:יְדַלֵּ֤ג 2:כָּֽאַיָּל֙ 3:פִּסֵּ֔חַ 4:וְתָרֹ֖ן 5:לְשׁ֣וֹן 6:אִלֵּ֑ם 7:כִּֽי־ 8:נִבְקְע֤וּ 9:בַמִּדְבָּר֙ 10:מַ֔יִם 11:וּנְחָלִ֖ים 12:בָּעֲרָבָֽה׃
+EN: Then the#0 lame will#0 leap like a deer and#0 the#1 mute tongue will#1 shout for joy. For waters will#2 gush forth in#0 the#2 wilderness, and#1 streams in#1 the#3 desert.
+g 0 = Then
+g 1 = will#0 leap
+g 2 = like a deer
+g 3 = the#0 lame
+g 4 = and#0 + will#1 shout for joy
+g 7 = For
+g 8 = will#2 gush forth
+g 9 = in#0 the wilderness
+g 10 = waters
+g 11 = and#1 streams
+g 12 = in#1 the desert
+g 5 = the#1 + tongue
+g 6 = mute
+
+@ 35:7
+HE: וְהָיָ֤ה הַשָּׁרָב֙ לַאֲגַ֔ם וְצִמָּא֖וֹן לְמַבּ֣וּעֵי מָ֑יִם בִּנְוֵ֤ה תַנִּים֙ רִבְצָ֔הּ חָצִ֖יר לְקָנֶ֥ה וָגֹֽמֶא׃
+TOK: 0:וְהָיָ֤ה 1:הַשָּׁרָב֙ 2:לַאֲגַ֔ם 3:וְצִמָּא֖וֹן 4:לְמַבּ֣וּעֵי 5:מָ֑יִם 6:בִּנְוֵ֤ה 7:תַנִּים֙ 8:רִבְצָ֔הּ 9:חָצִ֖יר 10:לְקָנֶ֥ה 11:וָגֹֽמֶא׃
+EN: The parched ground will#0 become a pool, the#0 thirsty land springs of water. In the#1 haunt where jackals once lay, there will#1 be grass and#0 reeds and#1 papyrus.
+g 0 = will#0 become
+g 1 = The parched ground
+g 2 = a pool
+g 3 = the#0 thirsty land
+g 4 = springs
+g 5 = of water
+g 6 = In the haunt
+g 10 = reeds
+g 11 = and#1 papyrus
+g 7 = jackals
+g 8 = where + lay
+g 9 = grass
+t once = English adds a time reference contrasting the former haunt with the coming transformation
+t there will be = English supplies an existential clause to introduce the grass
+t and#0 = English coordinates the grass and the reeds
+
+@ 35:8
+HE: וְהָיָה־שָׁ֞ם מַסְל֣וּל וָדֶ֗רֶךְ וְדֶ֤רֶךְ הַקֹּ֙דֶשׁ֙ יִקָּ֣רֵא לָ֔הּ לֹֽא־יַעַבְרֶ֥נּוּ טָמֵ֖א וְהוּא־לָ֑מוֹ הֹלֵ֥ךְ דֶּ֛רֶךְ וֶאֱוִילִ֖ים לֹ֥א יִתְעֽוּ׃
+TOK: 0:וְהָיָה־ 1:שָׁ֞ם 2:מַסְל֣וּל 3:וָדֶ֗רֶךְ 4:וְדֶ֤רֶךְ 5:הַקֹּ֙דֶשׁ֙ 6:יִקָּ֣רֵא 7:לָ֔הּ 8:לֹֽא־ 9:יַעַבְרֶ֥נּוּ 10:טָמֵ֖א 11:וְהוּא־ 12:לָ֑מוֹ 13:הֹלֵ֥ךְ 14:דֶּ֛רֶךְ 15:וֶאֱוִילִ֖ים 16:לֹ֥א 17:יִתְעֽוּ׃
+EN: And there will#0 be a highway called the#0 Way#0 of Holiness. The unclean will#1 not#0 travel it#0— only those who walk in the#1 Way#1— and fools will#2 not#1 stray onto it#1.
+g 2 = a highway
+g 4 = the#0 Way
+g 5 = of Holiness
+g 6 = called
+g 10 = The unclean
+g 15 = and fools
+g 0 = And + will#0 be
+g 1 = there
+s 3 = the BSB has one word for the road before its name and leaves the second Hebrew road noun implicit
+s 7 = the naming pronoun “for it” is absorbed when the BSB uses a passive naming phrase
+g 8 = not#0
+g 9 = will#1 + travel it
+g 11 12 = only
+g 13 = those who walk in
+g 14 = the#1 Way
+g 16 = not#1
+g 17 = will#2 + stray onto
+t it#1 = English specifies the road as object of the final motion without a Hebrew suffix
+
+@ 35:9
+HE: לֹא־יִהְיֶ֨ה שָׁ֜ם אַרְיֵ֗ה וּפְרִ֤יץ חַיּוֹת֙ בַּֽל־יַעֲלֶ֔נָּה לֹ֥א תִמָּצֵ֖א שָׁ֑ם וְהָלְכ֖וּ גְּאוּלִֽים׃
+TOK: 0:לֹא־ 1:יִהְיֶ֨ה 2:שָׁ֜ם 3:אַרְיֵ֗ה 4:וּפְרִ֤יץ 5:חַיּוֹת֙ 6:בַּֽל־ 7:יַעֲלֶ֔נָּה 8:לֹ֥א 9:תִמָּצֵ֖א 10:שָׁ֑ם 11:וְהָלְכ֖וּ 12:גְּאוּלִֽים׃
+EN: No lion will#0 be#0 there#0, and no vicious beast will#1 go up on it#0. Such will#2 not be#1 found there#1, but the redeemed will#3 walk upon it#1.
+g 0 = No
+g 1 = will#0 be
+g 2 = there#0
+g 3 = lion
+g 5 = beast
+g 7 = will#1 go up on it
+g 10 = there#1
+g 4 = and + vicious
+g 6 = no
+g 8 = not
+g 9 = will#2 + be#1 found
+g 11 = but + will#3 walk upon
+g 12 = the redeemed
+t Such = English supplies the subject of being found from the two animals just mentioned
+t it#1 = English repeats the road as the place of walking without a matching Hebrew object
+
+@ 35:10
+HE: וּפְדוּיֵ֨י יְהוָ֜ה יְשֻׁב֗וּן וּבָ֤אוּ צִיּוֹן֙ בְּרִנָּ֔ה וְשִׂמְחַ֥ת עוֹלָ֖ם עַל־רֹאשָׁ֑ם שָׂשׂ֤וֹן וְשִׂמְחָה֙ יַשִּׂ֔יגוּ וְנָ֖סוּ יָג֥וֹן וַאֲנָחָֽה׃
+TOK: 0:וּפְדוּיֵ֨י 1:יְהוָ֜ה 2:יְשֻׁב֗וּן 3:וּבָ֤אוּ 4:צִיּוֹן֙ 5:בְּרִנָּ֔ה 6:וְשִׂמְחַ֥ת 7:עוֹלָ֖ם 8:עַל־ 9:רֹאשָׁ֑ם 10:שָׂשׂ֤וֹן 11:וְשִׂמְחָה֙ 12:יַשִּׂ֔יגוּ 13:וְנָ֖סוּ 14:יָג֥וֹן 15:וַאֲנָחָֽה׃
+EN: So the#0 redeemed of the#1 LORD will#0 return and#0 enter Zion with#0 singing, crowned with#1 everlasting joy#0. Gladness and#1 joy#1 will#1 overtake them, and#2 sorrow and#3 sighing will#2 flee.
+g 0 = So the redeemed
+g 1 = of the LORD
+g 2 = will#0 return
+g 3 = and#0 enter
+g 4 = Zion
+g 5 = with#0 singing
+g 10 = Gladness
+g 11 = and#1 joy
+g 12 = will#1 overtake them
+g 15 = and#3 sighing
+g 6 = with#1 + joy#0
+g 7 = everlasting
+g 8 9 = crowned
+g 13 = and#2 + will#2 flee
+g 14 = sorrow

@@ -1,0 +1,485 @@
+# Old Testament BSB review: 2 Samuel 5
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 5:1
+HE: וַיָּבֹ֜אוּ כָּל־שִׁבְטֵ֧י יִשְׂרָאֵ֛ל אֶל־דָּוִ֖ד חֶבְר֑וֹנָה וַיֹּאמְר֣וּ לֵאמֹ֔ר הִנְנ֛וּ עַצְמְךָ֥ וּֽבְשָׂרְךָ֖ אֲנָֽחְנוּ׃
+TOK: 0:וַיָּבֹ֜אוּ 1:כָּל־ 2:שִׁבְטֵ֧י 3:יִשְׂרָאֵ֛ל 4:אֶל־ 5:דָּוִ֖ד 6:חֶבְר֑וֹנָה 7:וַיֹּאמְר֣וּ 8:לֵאמֹ֔ר 9:הִנְנ֛וּ 10:עַצְמְךָ֥ 11:וּֽבְשָׂרְךָ֖ 12:אֲנָֽחְנוּ׃
+EN: Then all the tribes of Israel came to David at Hebron and#0 said, “Here we are, your own flesh and#1 blood.
+g 0 = Then + came
+g 1 = all
+g 2 = the tribes
+g 3 = of Israel
+g 4 = to
+g 5 = David
+g 6 = at Hebron
+g 7 8 = and#0 said
+g 9 = Here we
+g 10 11 = your + flesh and blood
+s 12 = The independent pronoun repeats the first-person plural already represented in Here we.
+t own = English emphasizes the shared kinship.
+t are = English supplies the copula after the presentative.
+
+@ 5:2
+HE: גַּם־אֶתְמ֣וֹל גַּם־שִׁלְשׁ֗וֹם בִּהְי֨וֹת שָׁא֥וּל מֶ֙לֶךְ֙ עָלֵ֔ינוּ אַתָּ֗ה הייתה מוציא והמבי אֶת־יִשְׂרָאֵ֑ל וַיֹּ֨אמֶר יְהוָ֜ה לְךָ֗ אַתָּ֨ה תִרְעֶ֤ה אֶת־עַמִּי֙ אֶת־יִשְׂרָאֵ֔ל וְאַתָּ֛ה תִּהְיֶ֥ה לְנָגִ֖יד עַל־יִשְׂרָאֵֽל׃
+TOK: 0:גַּם־ 1:אֶתְמ֣וֹל 2:גַּם־ 3:שִׁלְשׁ֗וֹם 4:בִּהְי֨וֹת 5:שָׁא֥וּל 6:מֶ֙לֶךְ֙ 7:עָלֵ֔ינוּ 8:אַתָּ֗ה 9:הייתה 10:מוציא 11:והמבי 12:אֶת־ 13:יִשְׂרָאֵ֑ל 14:וַיֹּ֨אמֶר 15:יְהוָ֜ה 16:לְךָ֗ 17:אַתָּ֨ה 18:תִרְעֶ֤ה 19:אֶת־ 20:עַמִּי֙ 21:אֶת־ 22:יִשְׂרָאֵ֔ל 23:וְאַתָּ֛ה 24:תִּהְיֶ֥ה 25:לְנָגִ֖יד 26:עַל־ 27:יִשְׂרָאֵֽל׃
+EN: Even in times past, while Saul was king over#0 us, you#0 were the#0 one who led Israel#0 out and#0 brought them#0 back. And to you#1 the#1 LORD said, ‘You will#0 shepherd My people Israel#1, and#1 you#2 will#1 be ruler over#1 them#1.’”
+g 0 = Even
+g 6 = king
+g 7 = over#0 us
+g 8 = you#0
+g 11 = and#0 brought them back
+g 15 = the#1 LORD
+g 17 = You
+g 18 = will#0 shepherd
+g 20 = My people
+g 22 = Israel#1
+g 23 = and#1 you
+g 24 = will#1 be
+g 25 = ruler
+g 26 = over#1
+g 27 = them#1
+g 1 2 3 = in times past
+g 4 = while + was
+g 5 = Saul
+g 9 = were
+g 10 = the#0 one who led + out
+g 13 = Israel#0
+g 14 = And + said
+g 16 = to you
+s 12 19 21 = These direct-object markers have no separate English words.
+
+@ 5:3
+HE: וַ֠יָּבֹאוּ כָּל־זִקְנֵ֨י יִשְׂרָאֵ֤ל אֶל־הַמֶּ֙לֶךְ֙ חֶבְר֔וֹנָה וַיִּכְרֹ֣ת לָהֶם֩ הַמֶּ֨לֶךְ דָּוִ֥ד בְּרִ֛ית בְּחֶבְר֖וֹן לִפְנֵ֣י יְהוָ֑ה וַיִּמְשְׁח֧וּ אֶת־דָּוִ֛ד לְמֶ֖לֶךְ עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וַ֠יָּבֹאוּ 1:כָּל־ 2:זִקְנֵ֨י 3:יִשְׂרָאֵ֤ל 4:אֶל־ 5:הַמֶּ֙לֶךְ֙ 6:חֶבְר֔וֹנָה 7:וַיִּכְרֹ֣ת 8:לָהֶם֩ 9:הַמֶּ֨לֶךְ 10:דָּוִ֥ד 11:בְּרִ֛ית 12:בְּחֶבְר֖וֹן 13:לִפְנֵ֣י 14:יְהוָ֑ה 15:וַיִּמְשְׁח֧וּ 16:אֶת־ 17:דָּוִ֛ד 18:לְמֶ֖לֶךְ 19:עַל־ 20:יִשְׂרָאֵֽל׃
+EN: So all the#0 elders of Israel#0 came to the#1 king#0 at Hebron, where King David made with them a covenant before the#2 LORD. And they anointed him king#1 over Israel#1.
+g 0 = So + came
+g 1 = all
+g 2 = the#0 elders
+g 3 = of Israel
+g 4 = to
+g 5 = the#1 king
+g 6 = at Hebron
+g 7 = made
+g 8 = with them
+g 9 = King
+g 10 = David
+g 11 = a covenant
+g 12 = where
+g 13 = before
+g 14 = the#2 LORD
+g 15 = And they anointed
+g 17 = him
+g 18 = king#1
+g 19 = over
+g 20 = Israel#1
+s 16 = The direct-object marker has no separate English word.
+
+@ 5:4
+HE: בֶּן־שְׁלֹשִׁ֥ים שָׁנָ֛ה דָּוִ֖ד בְּמָלְכ֑וֹ אַרְבָּעִ֥ים שָׁנָ֖ה מָלָֽךְ׃
+TOK: 0:בֶּן־ 1:שְׁלֹשִׁ֥ים 2:שָׁנָ֛ה 3:דָּוִ֖ד 4:בְּמָלְכ֑וֹ 5:אַרְבָּעִ֥ים 6:שָׁנָ֖ה 7:מָלָֽךְ׃
+EN: David was thirty years#0 old when he#0 became king, and he#1 reigned forty years#1.
+g 3 = David
+g 4 = when he became king
+g 5 = forty
+g 6 = years#1
+g 7 = he#1 reigned
+g 0 = old
+g 1 = thirty
+g 2 = years#0
+t was = English supplies the copula of the age statement.
+t and = English supplies a conjunction between the statements of age and duration.
+
+@ 5:5
+HE: בְּחֶבְרוֹן֙ מָלַ֣ךְ עַל־יְהוּדָ֔ה שֶׁ֥בַע שָׁנִ֖ים וְשִׁשָּׁ֣ה חֳדָשִׁ֑ים וּבִירוּשָׁלִַ֣ם מָלַ֗ךְ שְׁלֹשִׁ֤ים וְשָׁלֹשׁ֙ שָׁנָ֔ה עַ֥ל כָּל־יִשְׂרָאֵ֖ל וִיהוּדָֽה׃
+TOK: 0:בְּחֶבְרוֹן֙ 1:מָלַ֣ךְ 2:עַל־ 3:יְהוּדָ֔ה 4:שֶׁ֥בַע 5:שָׁנִ֖ים 6:וְשִׁשָּׁ֣ה 7:חֳדָשִׁ֑ים 8:וּבִירוּשָׁלִַ֣ם 9:מָלַ֗ךְ 10:שְׁלֹשִׁ֤ים 11:וְשָׁלֹשׁ֙ 12:שָׁנָ֔ה 13:עַ֥ל 14:כָּל־ 15:יִשְׂרָאֵ֖ל 16:וִיהוּדָֽה׃
+EN: In Hebron he#0 reigned#0 over#0 Judah#0 seven years#0 and#0 six months, and#1 in Jerusalem he#1 reigned#1 thirty-three years#1 over#1 all Israel and#2 Judah#1.
+g 0 = In Hebron
+g 1 = he#0 reigned
+g 2 = over#0
+g 3 = Judah#0
+g 4 = seven
+g 5 = years#0
+g 6 = and#0 six
+g 7 = months
+g 8 = and#1 in Jerusalem
+g 9 = he#1 reigned
+g 12 = years#1
+g 13 = over#1
+g 14 = all
+g 15 = Israel
+g 16 = and#2 Judah
+g 10 11 = thirty-three
+
+@ 5:6
+HE: וַיֵּ֨לֶךְ הַמֶּ֤לֶךְ וַֽאֲנָשָׁיו֙ יְר֣וּשָׁלִַ֔ם אֶל־הַיְבֻסִ֖י יוֹשֵׁ֣ב הָאָ֑רֶץ וַיֹּ֨אמֶר לְדָוִ֤ד לֵאמֹר֙ לֹא־תָב֣וֹא הֵ֔נָּה כִּ֣י אִם־הֱסִֽירְךָ֗ הַעִוְרִ֤ים וְהַפִּסְחִים֙ לֵאמֹ֔ר לֹֽא־יָב֥וֹא דָוִ֖ד הֵֽנָּה׃
+TOK: 0:וַיֵּ֨לֶךְ 1:הַמֶּ֤לֶךְ 2:וַֽאֲנָשָׁיו֙ 3:יְר֣וּשָׁלִַ֔ם 4:אֶל־ 5:הַיְבֻסִ֖י 6:יוֹשֵׁ֣ב 7:הָאָ֑רֶץ 8:וַיֹּ֨אמֶר 9:לְדָוִ֤ד 10:לֵאמֹר֙ 11:לֹא־ 12:תָב֣וֹא 13:הֵ֔נָּה 14:כִּ֣י 15:אִם־ 16:הֱסִֽירְךָ֗ 17:הַעִוְרִ֤ים 18:וְהַפִּסְחִים֙ 19:לֵאמֹ֔ר 20:לֹֽא־ 21:יָב֥וֹא 22:דָוִ֖ד 23:הֵֽנָּה׃
+EN: Now the#0 king and#0 his men marched to#0 Jerusalem against the#1 Jebusites#0 who inhabited the#2 land. The Jebusites#1 said to#1 David#0: “You will never get#0 in#0 here#0. Even the#3 blind and#1 lame can repel you.” For they thought, “David#1 cannot get#1 in#1 here#1.”
+g 2 = and#0 his men
+g 3 = to#0 Jerusalem
+g 4 = against
+g 5 = the#1 Jebusites
+g 6 = who inhabited
+g 7 = the#2 land
+g 9 = to#1 David
+g 10 = For they thought
+g 13 = here#0
+g 16 = can repel you
+g 17 = the#3 blind
+g 18 = and#1 lame
+g 20 = cannot
+g 21 = get#1 in
+g 22 = David#1
+g 23 = here#1
+g 0 = Now + marched
+g 1 = the#0 king
+g 8 = said
+g 11 = never
+g 12 = You will + get#0 in
+g 14 15 = Even
+s 19 = English already introduces the second speech with they thought.
+t The Jebusites = English supplies the speakers' name in the next clause.
+
+@ 5:7
+HE: וַיִּלְכֹּ֣ד דָּוִ֔ד אֵ֖ת מְצֻדַ֣ת צִיּ֑וֹן הִ֖יא עִ֥יר דָּוִֽד׃
+TOK: 0:וַיִּלְכֹּ֣ד 1:דָּוִ֔ד 2:אֵ֖ת 3:מְצֻדַ֣ת 4:צִיּ֑וֹן 5:הִ֖יא 6:עִ֥יר 7:דָּוִֽד׃
+EN: Nevertheless, David#0 captured the#0 fortress of#0 Zion (that is, the#1 City of#1 David#1).
+g 3 = the#0 fortress
+g 4 = of#0 Zion
+g 5 = that is
+g 6 = the#1 City
+g 7 = of#1 David
+g 0 = Nevertheless, + captured
+g 1 = David#0
+s 2 = The direct-object marker has no separate English word.
+
+@ 5:8
+HE: וַיֹּ֨אמֶר דָּוִ֜ד בַּיּ֣וֹם הַה֗וּא כָּל־מַכֵּ֤ה יְבֻסִי֙ וְיִגַּ֣ע בַּצִּנּ֔וֹר וְאֶת־הַפִּסְחִים֙ וְאֶת־הַ֣עִוְרִ֔ים שנאו נֶ֣פֶשׁ דָּוִ֑ד עַל־כֵּן֙ יֹֽאמְר֔וּ עִוֵּ֣ר וּפִסֵּ֔חַ לֹ֥א יָב֖וֹא אֶל־הַבָּֽיִת׃
+TOK: 0:וַיֹּ֨אמֶר 1:דָּוִ֜ד 2:בַּיּ֣וֹם 3:הַה֗וּא 4:כָּל־ 5:מַכֵּ֤ה 6:יְבֻסִי֙ 7:וְיִגַּ֣ע 8:בַּצִּנּ֔וֹר 9:וְאֶת־ 10:הַפִּסְחִים֙ 11:וְאֶת־ 12:הַ֣עִוְרִ֔ים 13:שנאו 14:נֶ֣פֶשׁ 15:דָּוִ֑ד 16:עַל־ 17:כֵּן֙ 18:יֹֽאמְר֔וּ 19:עִוֵּ֣ר 20:וּפִסֵּ֔חַ 21:לֹ֥א 22:יָב֖וֹא 23:אֶל־ 24:הַבָּֽיִת׃
+EN: On that day he said#0, “Whoever attacks the#0 Jebusites must use the#1 water shaft to reach the#2 lame#0 and#0 blind#0 who are despised by David.” That is#0 why it is#1 said#1, “The blind#1 and#1 the#3 lame#1 will never enter the#4 palace.”
+g 0 = said#0
+g 1 = he
+g 2 = On + day
+g 3 = that
+g 6 = the#0 Jebusites
+g 7 = to reach
+g 10 = the#2 lame
+g 11 = and#0
+g 12 = blind#0
+g 13 = who are despised
+g 15 = by David
+g 18 = it is said
+g 19 = The blind
+g 20 = and#1 the lame
+g 24 = the#4 palace
+g 4 = Whoever
+g 5 = attacks
+g 8 = the#1 water shaft
+g 16 17 = That is why
+g 21 = never
+g 22 = will + enter
+s 9 = This object marker has no separate English word.
+s 14 = English names David directly as the agent rather than including the literal soul expression.
+s 23 = English enter takes the destination directly.
+t must use = English supplies an instrumental verb in its construal of the water-shaft instruction.
+
+@ 5:9
+HE: וַיֵּ֤שֶׁב דָּוִד֙ בַּמְּצֻדָ֔ה וַיִּקְרָא־לָ֖הּ עִ֣יר דָּוִ֑ד וַיִּ֤בֶן דָּוִד֙ סָבִ֔יב מִן־הַמִּלּ֖וֹא וָבָֽיְתָה׃
+TOK: 0:וַיֵּ֤שֶׁב 1:דָּוִד֙ 2:בַּמְּצֻדָ֔ה 3:וַיִּקְרָא־ 4:לָ֖הּ 5:עִ֣יר 6:דָּוִ֑ד 7:וַיִּ֤בֶן 8:דָּוִד֙ 9:סָבִ֔יב 10:מִן־ 11:הַמִּלּ֖וֹא 12:וָבָֽיְתָה׃
+EN: So David#0 took up#0 residence in the#0 fortress and called it#0 the#1 City of David#1. He built it#1 up#1 all the#2 way around, from the#3 supporting terraces inward.
+g 0 = So + took up residence
+g 1 = David#0
+g 2 = in the fortress
+g 3 = and called
+g 4 = it#0
+g 5 = the#1 City
+g 6 = of David
+g 8 = He
+g 9 = all the way around
+g 10 = from
+g 11 = the#3 supporting terraces
+g 12 = inward
+g 7 = built + up#1
+t it#1 = English supplies the object of built up.
+
+@ 5:10
+HE: וַיֵּ֥לֶךְ דָּוִ֖ד הָל֣וֹךְ וְגָד֑וֹל וַיהוָ֛ה אֱלֹהֵ֥י צְבָא֖וֹת עִמּֽוֹ׃
+TOK: 0:וַיֵּ֥לֶךְ 1:דָּוִ֖ד 2:הָל֣וֹךְ 3:וְגָד֑וֹל 4:וַיהוָ֛ה 5:אֱלֹהֵ֥י 6:צְבָא֖וֹת 7:עִמּֽוֹ׃
+EN: And David became greater#0 and greater#1, for the LORD God of Hosts was with him.
+g 1 = David
+g 4 = for the LORD
+g 5 = God
+g 6 = of Hosts
+g 0 2 = And + became
+g 3 = greater#0 and greater
+g 7 = with him
+t was = English supplies the copula in the reason clause.
+
+@ 5:11
+HE: וַ֠יִּשְׁלַח חִירָ֨ם מֶֽלֶךְ־צֹ֥ר מַלְאָכִים֮ אֶל־דָּוִד֒ וַעֲצֵ֣י אֲרָזִ֔ים וְחָרָשֵׁ֣י עֵ֔ץ וְחָֽרָשֵׁ֖י אֶ֣בֶן קִ֑יר וַיִּבְנֽוּ־בַ֖יִת לְדָוִֽד׃
+TOK: 0:וַ֠יִּשְׁלַח 1:חִירָ֨ם 2:מֶֽלֶךְ־ 3:צֹ֥ר 4:מַלְאָכִים֮ 5:אֶל־ 6:דָּוִד֒ 7:וַעֲצֵ֣י 8:אֲרָזִ֔ים 9:וְחָרָשֵׁ֣י 10:עֵ֔ץ 11:וְחָֽרָשֵׁ֖י 12:אֶ֣בֶן 13:קִ֑יר 14:וַיִּבְנֽוּ־ 15:בַ֖יִת 16:לְדָוִֽד׃
+EN: Now Hiram king of Tyre sent envoys to David#0, along with cedar logs, carpenters, and#0 stonemasons, and#1 they built a palace for David#1.
+g 0 = Now + sent
+g 1 = Hiram
+g 2 = king
+g 3 = of Tyre
+g 4 = envoys
+g 5 = to
+g 6 = David#0
+g 14 = and#1 they built
+g 15 = a palace
+g 16 = for David
+g 7 = along with + logs
+g 8 = cedar
+g 9 10 = carpenters
+g 11 12 = and#0 stonemasons
+s 13 = English omits the particular reference to wall-building.
+
+@ 5:12
+HE: וַיֵּ֣דַע דָּוִ֔ד כִּֽי־הֱכִינ֧וֹ יְהוָ֛ה לְמֶ֖לֶךְ עַל־יִשְׂרָאֵ֑ל וְכִי֙ נִשֵּׂ֣א מַמְלַכְתּ֔וֹ בַּעֲב֖וּר עַמּ֥וֹ יִשְׂרָאֵֽל׃
+TOK: 0:וַיֵּ֣דַע 1:דָּוִ֔ד 2:כִּֽי־ 3:הֱכִינ֧וֹ 4:יְהוָ֛ה 5:לְמֶ֖לֶךְ 6:עַל־ 7:יִשְׂרָאֵ֑ל 8:וְכִי֙ 9:נִשֵּׂ֣א 10:מַמְלַכְתּ֔וֹ 11:בַּעֲב֖וּר 12:עַמּ֥וֹ 13:יִשְׂרָאֵֽל׃
+EN: And David realized that the#0 LORD had#0 established him as king over Israel#0 and had#1 exalted his kingdom for the#1 sake of His people Israel#1.
+g 0 = And + realized
+g 1 = David
+g 2 = that
+g 3 = had#0 established him
+g 4 = the#0 LORD
+g 5 = as king
+g 6 = over
+g 7 = Israel#0
+g 10 = his kingdom
+g 11 = for the sake of
+g 12 = His people
+g 13 = Israel#1
+g 8 = and
+g 9 = had#1 exalted
+
+@ 5:13
+HE: וַיִּקַּח֩ דָּוִ֨ד ע֜וֹד פִּֽלַגְשִׁ֤ים וְנָשִׁים֙ מִיר֣וּשָׁלִַ֔ם אַחֲרֵ֖י בֹּא֣וֹ מֵחֶבְר֑וֹן וַיִוָּ֥לְדֿוּ ע֛וֹד לְדָוִ֖ד בָּנִ֥ים וּבָנֽוֹת׃
+TOK: 0:וַיִּקַּח֩ 1:דָּוִ֨ד 2:ע֜וֹד 3:פִּֽלַגְשִׁ֤ים 4:וְנָשִׁים֙ 5:מִיר֣וּשָׁלִַ֔ם 6:אַחֲרֵ֖י 7:בֹּא֣וֹ 8:מֵחֶבְר֑וֹן 9:וַיִוָּ֥לְדֿוּ 10:ע֛וֹד 11:לְדָוִ֖ד 12:בָּנִ֥ים 13:וּבָנֽוֹת׃
+EN: After he had arrived from#0 Hebron, David took more#0 concubines and#0 wives from#1 Jerusalem, and#1 more#1 sons and#2 daughters were born to him.
+g 0 = took
+g 1 = David
+g 2 = more#0
+g 3 = concubines
+g 4 = and#0 wives
+g 5 = from#1 Jerusalem
+g 6 = After
+g 7 = he had arrived
+g 8 = from#0 Hebron
+g 11 = to him
+g 12 = sons
+g 13 = and#2 daughters
+g 9 = and#1 + were born
+g 10 = more#1
+
+@ 5:14
+HE: וְאֵ֗לֶּה שְׁמ֛וֹת הַיִּלֹּדִ֥ים ל֖וֹ בִּירוּשָׁלִָ֑ם שַׁמּ֣וּעַ וְשׁוֹבָ֔ב וְנָתָ֖ן וּשְׁלֹמֹֽה׃
+TOK: 0:וְאֵ֗לֶּה 1:שְׁמ֛וֹת 2:הַיִּלֹּדִ֥ים 3:ל֖וֹ 4:בִּירוּשָׁלִָ֑ם 5:שַׁמּ֣וּעַ 6:וְשׁוֹבָ֔ב 7:וְנָתָ֖ן 8:וּשְׁלֹמֹֽה׃
+EN: These are the#0 names of the#1 children born to him in Jerusalem: Shammua, Shobab, Nathan, Solomon,
+g 0 = These
+g 1 = the#0 names
+g 2 = of the children born
+g 3 = to him
+g 4 = in Jerusalem
+g 5 = Shammua
+g 6 = Shobab
+g 7 = Nathan
+g 8 = Solomon
+t are = English supplies the copula before the names.
+
+@ 5:15
+HE: וְיִבְחָ֥ר וֶאֱלִישׁ֖וּעַ וְנֶ֥פֶג וְיָפִֽיעַ׃
+TOK: 0:וְיִבְחָ֥ר 1:וֶאֱלִישׁ֖וּעַ 2:וְנֶ֥פֶג 3:וְיָפִֽיעַ׃
+EN: Ibhar, Elishua, Nepheg, Japhia,
+g 0 = Ibhar
+g 1 = Elishua
+g 2 = Nepheg
+g 3 = Japhia
+
+@ 5:16
+HE: וֶאֱלִישָׁמָ֥ע וְאֶלְיָדָ֖ע וֶאֱלִיפָֽלֶט׃
+TOK: 0:וֶאֱלִישָׁמָ֥ע 1:וְאֶלְיָדָ֖ע 2:וֶאֱלִיפָֽלֶט׃
+EN: Elishama, Eliada, and Eliphelet.
+g 0 = Elishama
+g 1 = Eliada
+g 2 = and Eliphelet
+
+@ 5:17
+HE: וַיִּשְׁמְע֣וּ פְלִשְׁתִּ֗ים כִּי־מָשְׁח֨וּ אֶת־דָּוִ֤ד לְמֶ֙לֶךְ֙ עַל־יִשְׂרָאֵ֔ל וַיַּעֲל֥וּ כָל־פְּלִשְׁתִּ֖ים לְבַקֵּ֣שׁ אֶת־דָּוִ֑ד וַיִּשְׁמַ֣ע דָּוִ֔ד וַיֵּ֖רֶד אֶל־הַמְּצוּדָֽה׃
+TOK: 0:וַיִּשְׁמְע֣וּ 1:פְלִשְׁתִּ֗ים 2:כִּי־ 3:מָשְׁח֨וּ 4:אֶת־ 5:דָּוִ֤ד 6:לְמֶ֙לֶךְ֙ 7:עַל־ 8:יִשְׂרָאֵ֔ל 9:וַיַּעֲל֥וּ 10:כָל־ 11:פְּלִשְׁתִּ֖ים 12:לְבַקֵּ֣שׁ 13:אֶת־ 14:דָּוִ֑ד 15:וַיִּשְׁמַ֣ע 16:דָּוִ֔ד 17:וַיֵּ֖רֶד 18:אֶל־ 19:הַמְּצוּדָֽה׃
+EN: When the#0 Philistines heard that David#0 had been anointed king over Israel, they all went#0 in search of#0 him; but David#1 learned of#1 this and went#1 down to the#1 stronghold.
+g 0 = When + heard
+g 1 = the#0 Philistines
+g 2 = that
+g 3 = had been anointed
+g 5 = David#0
+g 6 = king
+g 7 = over
+g 8 = Israel
+g 9 = went#0
+g 10 = all
+g 11 = they
+g 12 = in search of
+g 14 = him
+g 15 = but + learned
+g 16 = David#1
+g 17 = and went down
+g 18 = to
+g 19 = the#1 stronghold
+s 4 13 = These direct-object markers have no separate English words.
+t of#1 this = English states what David learned.
+
+@ 5:18
+HE: וּפְלִשְׁתִּ֖ים בָּ֑אוּ וַיִּנָּטְשׁ֖וּ בְּעֵ֥מֶק רְפָאִֽים׃
+TOK: 0:וּפְלִשְׁתִּ֖ים 1:בָּ֑אוּ 2:וַיִּנָּטְשׁ֖וּ 3:בְּעֵ֥מֶק 4:רְפָאִֽים׃
+EN: Now the#0 Philistines had come and spread out in the#1 Valley of Rephaim.
+g 0 = Now the Philistines
+g 1 = had come
+g 2 = and spread out
+g 3 = in the Valley
+g 4 = of Rephaim
+
+@ 5:19
+HE: וַיִּשְׁאַ֨ל דָּוִ֤ד בַּֽיהוָה֙ לֵאמֹ֔ר הַאֶֽעֱלֶה֙ אֶל־פְּלִשְׁתִּ֔ים הֲתִתְּנֵ֖ם בְּיָדִ֑י וַיֹּ֨אמֶר יְהוָ֤ה אֶל־דָּוִד֙ עֲלֵ֔ה כִּֽי־נָתֹ֥ן אֶתֵּ֛ן אֶת־הַפְּלִשְׁתִּ֖ים בְּיָדֶֽךָ׃
+TOK: 0:וַיִּשְׁאַ֨ל 1:דָּוִ֤ד 2:בַּֽיהוָה֙ 3:לֵאמֹ֔ר 4:הַאֶֽעֱלֶה֙ 5:אֶל־ 6:פְּלִשְׁתִּ֔ים 7:הֲתִתְּנֵ֖ם 8:בְּיָדִ֑י 9:וַיֹּ֨אמֶר 10:יְהוָ֤ה 11:אֶל־ 12:דָּוִד֙ 13:עֲלֵ֔ה 14:כִּֽי־ 15:נָתֹ֥ן 16:אֶתֵּ֛ן 17:אֶת־ 18:הַפְּלִשְׁתִּ֖ים 19:בְּיָדֶֽךָ׃
+EN: So David inquired of the#0 LORD#0, “Should I#0 go up against the#1 Philistines#0? Will You deliver#0 them into#0 my hand#0?”  “Go,” replied the#2 LORD#1, “for I#1 will surely deliver#1 the#3 Philistines#1 into#1 your hand#1.”
+g 0 = So + inquired
+g 1 = David
+g 2 = of the LORD
+g 4 = Should I go up
+g 5 = against
+g 6 = the#1 Philistines
+g 7 = Will You deliver them
+g 8 = into#0 my hand
+g 9 = replied
+g 10 = the#2 LORD
+g 14 = for
+g 15 16 = I#1 will surely deliver
+g 18 = the#3 Philistines
+g 19 = into#1 your hand
+g 13 = Go
+s 3 = English introduces the questions directly after inquired.
+s 11 12 = The answer does not repeat the recipient's name.
+s 17 = The direct-object marker has no separate English word.
+
+@ 5:20
+HE: וַיָּבֹ֨א דָוִ֥ד בְּבַֽעַל־פְּרָצִים֮ וַיַּכֵּ֣ם שָׁ֣ם דָּוִד֒ וַיֹּ֕אמֶר פָּרַ֨ץ יְהוָ֧ה אֶת־אֹיְבַ֛י לְפָנַ֖י כְּפֶ֣רֶץ מָ֑יִם עַל־כֵּ֗ן קָרָ֛א שֵֽׁם־הַמָּק֥וֹם הַה֖וּא בַּ֥עַל פְּרָצִֽים׃
+TOK: 0:וַיָּבֹ֨א 1:דָוִ֥ד 2:בְּבַֽעַל־ 3:פְּרָצִים֮ 4:וַיַּכֵּ֣ם 5:שָׁ֣ם 6:דָּוִד֒ 7:וַיֹּ֕אמֶר 8:פָּרַ֨ץ 9:יְהוָ֧ה 10:אֶת־ 11:אֹיְבַ֛י 12:לְפָנַ֖י 13:כְּפֶ֣רֶץ 14:מָ֑יִם 15:עַל־ 16:כֵּ֗ן 17:קָרָ֛א 18:שֵֽׁם־ 19:הַמָּק֥וֹם 20:הַה֖וּא 21:בַּ֥עַל 22:פְּרָצִֽים׃
+EN: So#0 David went to Baal#0-perazim#0, where he#0 defeated the#0 Philistines and said, “Like a bursting flood, the#1 LORD has burst out against my enemies before me.” So#1 he#1 called that place Baal#1-perazim#1.
+g 0 = So#0 + went
+g 1 = David
+g 2 3 = to Baal-perazim
+g 7 = and said
+g 9 = the#1 LORD
+g 12 = before me
+g 13 = Like a bursting
+g 14 = flood
+g 17 = he#1 called
+g 19 = place
+g 20 = that
+g 4 = defeated
+g 5 = where
+g 6 = he#0
+g 8 = has burst out against
+g 11 = my enemies
+g 15 16 = So#1
+g 21 22 = Baal#1-perazim
+s 10 = The direct-object marker has no separate English word.
+s 18 = English gives the act of naming with called.
+t the#0 Philistines = English names the referent of the object suffix on defeated.
+
+@ 5:21
+HE: וַיַּעַזְבוּ שָׁ֖ם אֶת־עֲצַבֵּיהֶ֑ם וַיִּשָּׂאֵ֥ם דָּוִ֖ד וַאֲנָשָֽׁיו׃
+TOK: 0:וַיַּעַזְבוּ 1:שָׁ֖ם 2:אֶת־ 3:עֲצַבֵּיהֶ֑ם 4:וַיִּשָּׂאֵ֥ם 5:דָּוִ֖ד 6:וַאֲנָשָֽׁיו׃
+EN: There the Philistines abandoned their idols, and#0 David and#1 his men carried them away.
+g 1 = There
+g 3 = their idols
+g 6 = and#1 his men
+g 0 = abandoned
+g 4 = and#0 + carried them away
+g 5 = David
+s 2 = The direct-object marker has no separate English word.
+t the Philistines = English supplies the subject's name from context.
+
+@ 5:22
+HE: וַיֹּסִ֥פוּ ע֛וֹד פְּלִשְׁתִּ֖ים לַֽעֲל֑וֹת וַיִּנָּֽטְשׁ֖וּ בְּעֵ֥מֶק רְפָאִֽים׃
+TOK: 0:וַיֹּסִ֥פוּ 1:ע֛וֹד 2:פְּלִשְׁתִּ֖ים 3:לַֽעֲל֑וֹת 4:וַיִּנָּֽטְשׁ֖וּ 5:בְּעֵ֥מֶק 6:רְפָאִֽים׃
+EN: Once again the#0 Philistines came up and spread out in the#1 Valley of Rephaim.
+g 2 = the#0 Philistines
+g 3 = came up
+g 4 = and spread out
+g 5 = in the Valley
+g 6 = of Rephaim
+g 0 1 = Once again
+
+@ 5:23
+HE: וַיִּשְׁאַ֤ל דָּוִד֙ בַּֽיהוָ֔ה וַיֹּ֖אמֶר לֹ֣א תַעֲלֶ֑ה הָסֵב֙ אֶל־אַ֣חֲרֵיהֶ֔ם וּבָ֥אתָ לָהֶ֖ם מִמּ֥וּל בְּכָאִֽים׃
+TOK: 0:וַיִּשְׁאַ֤ל 1:דָּוִד֙ 2:בַּֽיהוָ֔ה 3:וַיֹּ֖אמֶר 4:לֹ֣א 5:תַעֲלֶ֑ה 6:הָסֵב֙ 7:אֶל־ 8:אַ֣חֲרֵיהֶ֔ם 9:וּבָ֥אתָ 10:לָהֶ֖ם 11:מִמּ֥וּל 12:בְּכָאִֽים׃
+EN: So David inquired of#0 the#0 LORD, who answered, “Do not march straight up, but circle around behind them#0 and attack them#1 in front of#1 the#1 balsam trees.
+g 0 = So + inquired
+g 1 = David
+g 2 = of#0 the LORD
+g 3 = who answered
+g 4 = Do not
+g 9 = and attack
+g 10 = them#1
+g 11 = in front
+g 12 = of#1 the balsam trees
+g 5 = march + up
+g 6 = circle around
+g 7 8 = behind them
+t straight = English supplies the degree of directness in the command.
+t but = English marks the contrast with the second instruction.
+
+@ 5:24
+HE: וִ֠יהִי בשמעך אֶת־ק֧וֹל צְעָדָ֛ה בְּרָאשֵׁ֥י הַבְּכָאִ֖ים אָ֣ז תֶּחֱרָ֑ץ כִּ֣י אָ֗ז יָצָ֤א יְהוָה֙ לְפָנֶ֔יךָ לְהַכּ֖וֹת בְּמַחֲנֵ֥ה פְלִשְׁתִּֽים׃
+TOK: 0:וִ֠יהִי 1:בשמעך 2:אֶת־ 3:ק֧וֹל 4:צְעָדָ֛ה 5:בְּרָאשֵׁ֥י 6:הַבְּכָאִ֖ים 7:אָ֣ז 8:תֶּחֱרָ֑ץ 9:כִּ֣י 10:אָ֗ז 11:יָצָ֤א 12:יְהוָה֙ 13:לְפָנֶ֔יךָ 14:לְהַכּ֖וֹת 15:בְּמַחֲנֵ֥ה 16:פְלִשְׁתִּֽים׃
+EN: As soon as you#0 hear the#0 sound of#0 marching in the#1 tops of#1 the#2 balsam trees, move quickly, because this will mean that the#3 LORD has marched out before you#1 to strike the#4 camp of#2 the#5 Philistines.”
+g 3 = the#0 sound
+g 4 = of#0 marching
+g 5 = in the tops
+g 6 = of#1 the balsam trees
+g 8 = move quickly
+g 9 = because
+g 12 = the#3 LORD
+g 13 = before you
+g 14 = to strike
+g 15 = the#4 camp
+g 16 = of#2 the Philistines
+g 1 = As soon as + you#0 hear
+g 11 = has marched out
+s 0 = The narrative setup is implicit at the start of the instruction.
+s 2 = The direct-object marker has no separate English word.
+s 7 10 = English expresses the consequence with a separate inference rather than repeating then.
+t this will mean that = English supplies an inference linking the sound to the LORD's advance.
+
+@ 5:25
+HE: וַיַּ֤עַשׂ דָּוִד֙ כֵּ֔ן כַּאֲשֶׁ֥ר צִוָּ֖הוּ יְהוָ֑ה וַיַּךְ֙ אֶת־פְּלִשְׁתִּ֔ים מִגֶּ֖בַע עַד־בֹּאֲךָ֥ גָֽזֶר׃
+TOK: 0:וַיַּ֤עַשׂ 1:דָּוִד֙ 2:כֵּ֔ן 3:כַּאֲשֶׁ֥ר 4:צִוָּ֖הוּ 5:יְהוָ֑ה 6:וַיַּךְ֙ 7:אֶת־ 8:פְּלִשְׁתִּ֔ים 9:מִגֶּ֖בַע 10:עַד־ 11:בֹּאֲךָ֥ 12:גָֽזֶר׃
+EN: So David did as the#0 LORD had commanded him, and he struck down the#1 Philistines all the#2 way from Gibeon to Gezer.
+g 0 = So + did
+g 1 = David
+g 3 = as
+g 4 = had commanded him
+g 5 = the#0 LORD
+g 6 = and he struck down
+g 8 = the#1 Philistines
+g 10 = to
+g 12 = Gezer
+g 11 = all the way
+s 2 = The reference to doing so is implicit in did as.
+s 7 = The direct-object marker has no separate English word.
+s 9 = The installed Hebrew names Geba instead of the place followed by BSB (2sam-5-25).
+t from Gibeon = BSB follows the Septuagint at 2sam-5-25.

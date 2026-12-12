@@ -1,0 +1,290 @@
+# Old Testament BSB review: 1 Chronicles 14
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 14:1
+HE: וַ֠יִּשְׁלַח חירם מֶֽלֶךְ־צֹ֥ר מַלְאָכִים֮ אֶל־דָּוִיד֒ וַעֲצֵ֣י אֲרָזִ֔ים וְחָרָשֵׁ֣י קִ֔יר וְחָרָשֵׁ֖י עֵצִ֑ים לִבְנ֥וֹת ל֖וֹ בָּֽיִת׃
+TOK: 0:וַ֠יִּשְׁלַח 1:חירם 2:מֶֽלֶךְ־ 3:צֹ֥ר 4:מַלְאָכִים֮ 5:אֶל־ 6:דָּוִיד֒ 7:וַעֲצֵ֣י 8:אֲרָזִ֔ים 9:וְחָרָשֵׁ֣י 10:קִ֔יר 11:וְחָרָשֵׁ֖י 12:עֵצִ֑ים 13:לִבְנ֥וֹת 14:ל֖וֹ 15:בָּֽיִת׃
+EN: Now Hiram king of Tyre sent envoys to#0 David, along with cedar logs, stonemasons, and carpenters, to#1 build a palace for him.
+g 0 = Now + sent
+g 2 = king
+g 3 = of Tyre
+g 4 = envoys
+g 5 = to#0
+g 6 = David
+g 13 = to#1 build
+g 14 = for him
+g 15 = a palace
+g 1 = Hiram // BSB gives the conventional written name; the qere reads Huram.
+g 7 = along with + logs
+g 8 = cedar
+g 9 10 = stonemasons // The craftsmen and their stone-wall material form one occupation.
+g 11 12 = and carpenters // The craftsmen and their wood material form one occupation.
+
+@ 14:2
+HE: וַיֵּ֣דַע דָּוִ֔יד כִּֽי־הֱכִינ֧וֹ יְהוָ֛ה לְמֶ֖לֶךְ עַל־יִשְׂרָאֵ֑ל כִּֽי־נִשֵּׂ֤את לְמַ֙עְלָה֙ מַלְכוּת֔וֹ בַּעֲב֖וּר עַמּ֥וֹ יִשְׂרָאֵֽל׃
+TOK: 0:וַיֵּ֣דַע 1:דָּוִ֔יד 2:כִּֽי־ 3:הֱכִינ֧וֹ 4:יְהוָ֛ה 5:לְמֶ֖לֶךְ 6:עַל־ 7:יִשְׂרָאֵ֑ל 8:כִּֽי־ 9:נִשֵּׂ֤את 10:לְמַ֙עְלָה֙ 11:מַלְכוּת֔וֹ 12:בַּעֲב֖וּר 13:עַמּ֥וֹ 14:יִשְׂרָאֵֽל׃
+EN: And David realized that the#0 LORD had#0 established him as king over Israel#0 and had#1 highly exalted his kingdom for the#1 sake of His people Israel#1.
+g 0 = And + realized
+g 1 = David
+g 2 = that
+g 3 = had#0 established him
+g 4 = the#0 LORD
+g 5 = as king
+g 6 = over
+g 7 = Israel#0
+g 8 = and
+g 11 = his kingdom
+g 12 = for the sake
+g 13 = of His people
+g 14 = Israel#1
+g 9 = had#1 + exalted // The passive Hebrew verb becomes an active predicate in the English.
+g 10 = highly
+
+@ 14:3
+HE: וַיִּקַּ֨ח דָּוִ֥יד ע֛וֹד נָשִׁ֖ים בִּירוּשָׁלִָ֑ם וַיּ֧וֹלֶד דָּוִ֛יד ע֖וֹד בָּנִ֥ים וּבָנֽוֹת׃
+TOK: 0:וַיִּקַּ֨ח 1:דָּוִ֥יד 2:ע֛וֹד 3:נָשִׁ֖ים 4:בִּירוּשָׁלִָ֑ם 5:וַיּ֧וֹלֶד 6:דָּוִ֛יד 7:ע֖וֹד 8:בָּנִ֥ים 9:וּבָנֽוֹת׃
+EN: And David took more#0 wives in Jerusalem and#0 became the father of more#1 sons and#1 daughters.
+g 0 = And + took
+g 1 = David
+g 2 = more#0
+g 3 = wives
+g 4 = in Jerusalem
+g 8 = sons
+g 9 = and#1 daughters
+g 5 = and#0 became the father of
+g 7 = more#1
+s 6 = The Hebrew repeats David with the second verb; the BSB shares the first naming across the coordinated predicates.
+
+@ 14:4
+HE: וְאֵ֙לֶּה֙ שְׁמ֣וֹת הַיְלוּדִ֔ים אֲשֶׁ֥ר הָיוּ־ל֖וֹ בִּירוּשָׁלִָ֑ם שַׁמּ֣וּעַ וְשׁוֹבָ֔ב נָתָ֖ן וּשְׁלֹמֹֽה׃
+TOK: 0:וְאֵ֙לֶּה֙ 1:שְׁמ֣וֹת 2:הַיְלוּדִ֔ים 3:אֲשֶׁ֥ר 4:הָיוּ־ 5:ל֖וֹ 6:בִּירוּשָׁלִָ֑ם 7:שַׁמּ֣וּעַ 8:וְשׁוֹבָ֔ב 9:נָתָ֖ן 10:וּשְׁלֹמֹֽה׃
+EN: These are the#0 names of the#1 children born to him in Jerusalem: Shammua, Shobab, Nathan, Solomon,
+g 0 = These
+g 2 = of the children born
+g 5 = to him
+g 6 = in Jerusalem
+g 7 = Shammua
+g 8 = Shobab
+g 9 = Nathan
+g 10 = Solomon
+g 1 = the#0 names
+s 3 4 = The Hebrew “who were to him” is reduced to “to him” after the already stated birth descriptor.
+t are = The opening identification has no Hebrew copula.
+
+@ 14:5
+HE: וְיִבְחָ֥ר וֶאֱלִישׁ֖וּעַ וְאֶלְפָּֽלֶט׃
+TOK: 0:וְיִבְחָ֥ר 1:וֶאֱלִישׁ֖וּעַ 2:וְאֶלְפָּֽלֶט׃
+EN: Ibhar, Elishua, Elpelet,
+g 0 = Ibhar
+g 1 = Elishua
+g 2 = Elpelet
+
+@ 14:6
+HE: וְנֹ֥גַהּ וְנֶ֖פֶג וְיָפִֽיעַ׃
+TOK: 0:וְנֹ֥גַהּ 1:וְנֶ֖פֶג 2:וְיָפִֽיעַ׃
+EN: Nogah, Nepheg, Japhia,
+g 0 = Nogah
+g 1 = Nepheg
+g 2 = Japhia
+
+@ 14:7
+HE: וֶאֱלִישָׁמָ֥ע וּבְעֶלְיָדָ֖ע וֶאֱלִיפָֽלֶט׃
+TOK: 0:וֶאֱלִישָׁמָ֥ע 1:וּבְעֶלְיָדָ֖ע 2:וֶאֱלִיפָֽלֶט׃
+EN: Elishama, Beeliada, and Eliphelet.
+g 0 = Elishama
+g 1 = Beeliada
+g 2 = and Eliphelet
+
+@ 14:8
+HE: וַיִּשְׁמְע֣וּ פְלִשְׁתִּ֗ים כִּי־נִמְשַׁ֨ח דָּוִ֤יד לְמֶ֙לֶךְ֙ עַל־כָּל־יִשְׂרָאֵ֔ל וַיַּעֲל֥וּ כָל־פְּלִשְׁתִּ֖ים לְבַקֵּ֣שׁ אֶת־דָּוִ֑יד וַיִּשְׁמַ֣ע דָּוִ֔יד וַיֵּצֵ֖א לִפְנֵיהֶֽם׃
+TOK: 0:וַיִּשְׁמְע֣וּ 1:פְלִשְׁתִּ֗ים 2:כִּי־ 3:נִמְשַׁ֨ח 4:דָּוִ֤יד 5:לְמֶ֙לֶךְ֙ 6:עַל־ 7:כָּל־ 8:יִשְׂרָאֵ֔ל 9:וַיַּעֲל֥וּ 10:כָל־ 11:פְּלִשְׁתִּ֖ים 12:לְבַקֵּ֣שׁ 13:אֶת־ 14:דָּוִ֑יד 15:וַיִּשְׁמַ֣ע 16:דָּוִ֔יד 17:וַיֵּצֵ֖א 18:לִפְנֵיהֶֽם׃
+EN: When the Philistines heard that David#0 had been anointed king over all#0 Israel, they all#1 went#0 in search of#0 him; but David#1 learned of#1 this and went#1 out to face them.
+g 0 = When + heard
+g 1 = the Philistines
+g 2 = that
+g 3 = had been anointed
+g 4 = David#0
+g 5 = king
+g 6 = over
+g 7 = all#0
+g 8 = Israel
+g 9 = went#0
+g 10 = all#1
+g 11 = they
+g 16 = David#1
+g 17 = and went out
+g 18 = to face them
+g 12 = in search of
+g 14 = him // BSB pronominalizes the Hebrew David.
+g 15 = but + learned of
+s 13 = Direct-object marker for David.
+t this = BSB states what David learned; no explicit object appears with the hearing verb.
+
+@ 14:9
+HE: וּפְלִשְׁתִּ֖ים בָּ֑אוּ וַֽיִּפְשְׁט֖וּ בְּעֵ֥מֶק רְפָאִֽים׃
+TOK: 0:וּפְלִשְׁתִּ֖ים 1:בָּ֑אוּ 2:וַֽיִּפְשְׁט֖וּ 3:בְּעֵ֥מֶק 4:רְפָאִֽים׃
+EN: Now the#0 Philistines had come and raided the#1 Valley of Rephaim.
+g 0 = Now the Philistines
+g 1 = had come
+g 2 = and raided
+g 3 = the#1 Valley
+g 4 = of Rephaim
+
+@ 14:10
+HE: וַיִּשְׁאַ֨ל דָּוִ֤יד בֵּאלֹהִים֙ לֵאמֹ֔ר הַאֶֽעֱלֶה֙ עַל־פלשתיים וּנְתַתָּ֖ם בְּיָדִ֑י וַיֹּ֨אמֶר ל֤וֹ יְהוָה֙ עֲלֵ֔ה וּנְתַתִּ֖ים בְּיָדֶֽךָ׃
+TOK: 0:וַיִּשְׁאַ֨ל 1:דָּוִ֤יד 2:בֵּאלֹהִים֙ 3:לֵאמֹ֔ר 4:הַאֶֽעֱלֶה֙ 5:עַל־ 6:פלשתיים 7:וּנְתַתָּ֖ם 8:בְּיָדִ֑י 9:וַיֹּ֨אמֶר 10:ל֤וֹ 11:יְהוָה֙ 12:עֲלֵ֔ה 13:וּנְתַתִּ֖ים 14:בְּיָדֶֽךָ׃
+EN: So David inquired of God, “Should I#0 go up against the#0 Philistines? Will You deliver#0 them#0 into#0 my hand#0?”  “Go,” replied the#1 LORD, “for I#1 will deliver#1 them#1 into#1 your hand#1.”
+g 0 = So + inquired
+g 1 = David
+g 2 = of God
+g 4 = Should I go up
+g 5 = against
+g 7 = Will You deliver them
+g 8 = into#0 my hand
+g 9 = replied
+g 11 = the#1 LORD
+g 12 = Go
+g 13 = for I will deliver them
+g 14 = into#1 your hand
+g 6 = the#0 Philistines // The read form פְּלִשְׁתִּים preserves the same people as the written spelling.
+s 3 = The quotation directly follows the inquiry in English, without an additional “saying.”
+s 10 = The prepositional addressee of “replied” is left implicit.
+
+@ 14:11
+HE: וַיַּעֲל֥וּ בְּבַֽעַל־פְּרָצִים֮ וַיַּכֵּ֣ם שָׁ֣ם דָּוִיד֒ וַיֹּ֣אמֶר דָּוִ֔יד פָּרַ֨ץ הָֽאֱלֹהִ֧ים אֶת־אוֹיְבַ֛י בְּיָדִ֖י כְּפֶ֣רֶץ מָ֑יִם עַל־כֵּ֗ן קָ֥רְא֛וּ שֵֽׁם־הַמָּק֥וֹם הַה֖וּא בַּ֥עַל פְּרָצִֽים׃
+TOK: 0:וַיַּעֲל֥וּ 1:בְּבַֽעַל־ 2:פְּרָצִים֮ 3:וַיַּכֵּ֣ם 4:שָׁ֣ם 5:דָּוִיד֒ 6:וַיֹּ֣אמֶר 7:דָּוִ֔יד 8:פָּרַ֨ץ 9:הָֽאֱלֹהִ֧ים 10:אֶת־ 11:אוֹיְבַ֛י 12:בְּיָדִ֖י 13:כְּפֶ֣רֶץ 14:מָ֑יִם 15:עַל־ 16:כֵּ֗ן 17:קָ֥רְא֛וּ 18:שֵֽׁם־ 19:הַמָּק֥וֹם 20:הַה֖וּא 21:בַּ֥עַל 22:פְּרָצִֽים׃
+EN: So#0 David and#0 his men went up to Baal#0-perazim#0, where he defeated the Philistines and#1 said, “Like a bursting flood, God has burst out against my#0 enemies by my#1 hand.” So#1 they called that place Baal#1-perazim#1.
+g 0 = So#0 + went up
+g 1 2 = to Baal-perazim
+g 6 = and#1 said
+g 9 = God
+g 12 = by my hand
+g 13 = Like a bursting
+g 14 = flood
+g 19 = place
+g 20 = that
+g 3 = defeated the Philistines // The BSB names the referent of the plural object suffix.
+g 4 = where
+g 5 = he // The explicit David is a pronoun in the defeat clause.
+g 8 = has burst out against
+g 11 = my#0 enemies
+g 15 16 = So#1
+g 17 18 = they called // The adjacent “name” completes the construction rendered as “called.”
+g 21 22 = Baal#1-perazim
+s 7 = BSB shares David across the defeat and speech clauses without restating him as the subject of “said.”
+s 10 = Direct-object marker for the enemies; “against” belongs to the English verb phrase.
+t David and his men = BSB gives a named subject and his company for the opening plural motion verb.
+
+@ 14:12
+HE: וַיַּעַזְבוּ־שָׁ֖ם אֶת־אֱלֹֽהֵיהֶ֑ם וַיֹּ֣אמֶר דָּוִ֔יד וַיִּשָּׂרְפ֖וּ בָּאֵֽשׁ׃
+TOK: 0:וַיַּעַזְבוּ־ 1:שָׁ֖ם 2:אֶת־ 3:אֱלֹֽהֵיהֶ֑ם 4:וַיֹּ֣אמֶר 5:דָּוִ֔יד 6:וַיִּשָּׂרְפ֖וּ 7:בָּאֵֽשׁ׃
+EN: There the#0 Philistines abandoned their gods, and David ordered that they be burned in the#1 fire.
+g 0 = the#0 Philistines abandoned
+g 1 = There
+g 3 = their gods
+g 4 = and + ordered
+g 5 = David
+g 6 = that they be burned
+g 7 = in the fire
+s 2 = Direct-object marker for the gods left behind.
+
+@ 14:13
+HE: וַיֹּסִ֤יפוּ עוֹד֙ פְּלִשְׁתִּ֔ים וַֽיִּפְשְׁט֖וּ בָּעֵֽמֶק׃
+TOK: 0:וַיֹּסִ֤יפוּ 1:עוֹד֙ 2:פְּלִשְׁתִּ֔ים 3:וַֽיִּפְשְׁט֖וּ 4:בָּעֵֽמֶק׃
+EN: Once again the#0 Philistines raided the#1 valley.
+g 2 = the#0 Philistines
+g 3 = raided
+g 4 = the#1 valley
+g 0 1 = Once again // Both source words mark the repetition of the raiding.
+
+@ 14:14
+HE: וַיִּשְׁאַ֨ל ע֤וֹד דָּוִיד֙ בֵּֽאלֹהִ֔ים וַיֹּ֤אמֶר לוֹ֙ הָֽאֱלֹהִ֔ים לֹ֥א תַֽעֲלֶ֖ה אַֽחֲרֵיהֶ֑ם הָסֵב֙ מֵֽעֲלֵיהֶ֔ם וּבָ֥אתָ לָהֶ֖ם מִמּ֥וּל הַבְּכָאִֽים׃
+TOK: 0:וַיִּשְׁאַ֨ל 1:ע֤וֹד 2:דָּוִיד֙ 3:בֵּֽאלֹהִ֔ים 4:וַיֹּ֤אמֶר 5:לוֹ֙ 6:הָֽאֱלֹהִ֔ים 7:לֹ֥א 8:תַֽעֲלֶ֖ה 9:אַֽחֲרֵיהֶ֑ם 10:הָסֵב֙ 11:מֵֽעֲלֵיהֶ֔ם 12:וּבָ֥אתָ 13:לָהֶ֖ם 14:מִמּ֥וּל 15:הַבְּכָאִֽים׃
+EN: So David again inquired of#0 God, who answered him, “Do not march up after them#0, but circle around them#1 and attack them#2 in front of#1 the balsam trees.
+g 0 = So + inquired
+g 1 = again
+g 2 = David
+g 3 = of#0 God
+g 4 = answered
+g 5 = him
+g 6 = who
+g 7 = Do not
+g 8 = march up
+g 9 = after them
+g 12 = and attack
+g 13 = them#2
+g 14 = in front of
+g 15 = the balsam trees
+g 10 = circle
+g 11 = around them
+t but = BSB supplies an adversative connector before the positive command.
+
+@ 14:15
+HE: וִ֠יהִי כְּֽשָׁמְעֲךָ֞ אֶת־ק֤וֹל הַצְּעָדָה֙ בְּרָאשֵׁ֣י הַבְּכָאִ֔ים אָ֖ז תֵּצֵ֣א בַמִּלְחָמָ֑ה כִּֽי־יָצָ֤א הָֽאֱלֹהִים֙ לְפָנֶ֔יךָ לְהַכּ֖וֹת אֶת־מַחֲנֵ֥ה פְלִשְׁתִּֽים׃
+TOK: 0:וִ֠יהִי 1:כְּֽשָׁמְעֲךָ֞ 2:אֶת־ 3:ק֤וֹל 4:הַצְּעָדָה֙ 5:בְּרָאשֵׁ֣י 6:הַבְּכָאִ֔ים 7:אָ֖ז 8:תֵּצֵ֣א 9:בַמִּלְחָמָ֑ה 10:כִּֽי־ 11:יָצָ֤א 12:הָֽאֱלֹהִים֙ 13:לְפָנֶ֔יךָ 14:לְהַכּ֖וֹת 15:אֶת־ 16:מַחֲנֵ֥ה 17:פְלִשְׁתִּֽים׃
+EN: As soon as you#0 hear the#0 sound of#0 marching in the#1 tops of#1 the#2 balsam trees, move out#0 to#0 battle, because this will mean that God has marched out#1 before you#1 to#1 strike the#3 camp of#2 the#4 Philistines.”
+g 3 = the#0 sound
+g 4 = of#0 marching
+g 5 = in the tops
+g 6 = of#1 the balsam trees
+g 9 = to#0 battle
+g 12 = God
+g 13 = before you
+g 14 = to#1 strike
+g 16 = the#3 camp
+g 17 = of#2 the Philistines
+g 1 = As soon as you hear
+g 8 = move out
+g 10 = because
+g 11 = has marched out
+s 0 = The opening “and it shall be” is absorbed into the temporal construction.
+s 2 = Direct-object marker for the sound.
+s 7 = The source “then” is implied by the ordering of the English clauses.
+s 15 = Direct-object marker for the camp.
+t this will mean that = English explains the significance of the sound in a new clause.
+
+@ 14:16
+HE: וַיַּ֣עַשׂ דָּוִ֔יד כַּֽאֲשֶׁ֥ר צִוָּ֖הוּ הָֽאֱלֹהִ֑ים וַיַּכּוּ֙ אֶת־מַחֲנֵ֣ה פְלִשְׁתִּ֔ים מִגִּבְע֖וֹן וְעַד־גָּֽזְרָה׃
+TOK: 0:וַיַּ֣עַשׂ 1:דָּוִ֔יד 2:כַּֽאֲשֶׁ֥ר 3:צִוָּ֖הוּ 4:הָֽאֱלֹהִ֑ים 5:וַיַּכּוּ֙ 6:אֶת־ 7:מַחֲנֵ֣ה 8:פְלִשְׁתִּ֔ים 9:מִגִּבְע֖וֹן 10:וְעַד־ 11:גָּֽזְרָה׃
+EN: So David did as God had commanded him, and they struck down the#0 army of the#1 Philistines all the#2 way from Gibeon to Gezer.
+g 0 = So + did
+g 1 = David
+g 2 = as
+g 3 = had commanded him
+g 4 = God
+g 5 = and they struck down
+g 9 = from Gibeon
+g 7 = the#0 army
+g 8 = of the Philistines
+g 10 = all the way + to
+g 11 = Gezer
+s 6 = Direct-object marker for the army.
+
+@ 14:17
+HE: וַיֵּצֵ֥א שֵׁם־דָּוִ֖יד בְּכָל־הָֽאֲרָצ֑וֹת וַֽיהוָ֛ה נָתַ֥ן אֶת־פַּחְדּ֖וֹ עַל־כָּל־הַגּוֹיִֽם׃
+TOK: 0:וַיֵּצֵ֥א 1:שֵׁם־ 2:דָּוִ֖יד 3:בְּכָל־ 4:הָֽאֲרָצ֑וֹת 5:וַֽיהוָ֛ה 6:נָתַ֥ן 7:אֶת־ 8:פַּחְדּ֖וֹ 9:עַל־ 10:כָּל־ 11:הַגּוֹיִֽם׃
+EN: And David’s fame went out into every land, and the LORD caused all nations to fear him.
+g 0 = And + went out
+g 1 = fame
+g 2 = David’s
+g 3 = into every
+g 4 = land
+g 5 = and the LORD
+g 6 = caused
+g 8 = to fear him
+g 10 = all
+g 11 = nations
+s 7 = Direct-object marker for the fear.
+s 9 = The “upon” relation is recast in English by making the nations the people who fear David.

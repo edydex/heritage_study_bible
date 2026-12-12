@@ -1,0 +1,556 @@
+# Old Testament BSB review: Isaiah 1
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 1:1
+HE: חֲזוֹן֙ יְשַֽׁעְיָ֣הוּ בֶן־אָמ֔וֹץ אֲשֶׁ֣ר חָזָ֔ה עַל־יְהוּדָ֖ה וִירוּשָׁלִָ֑ם בִּימֵ֨י עֻזִּיָּ֧הוּ יוֹתָ֛ם אָחָ֥ז יְחִזְקִיָּ֖הוּ מַלְכֵ֥י יְהוּדָֽה׃
+TOK: 0:חֲזוֹן֙ 1:יְשַֽׁעְיָ֣הוּ 2:בֶן־ 3:אָמ֔וֹץ 4:אֲשֶׁ֣ר 5:חָזָ֔ה 6:עַל־ 7:יְהוּדָ֖ה 8:וִירוּשָׁלִָ֑ם 9:בִּימֵ֨י 10:עֻזִּיָּ֧הוּ 11:יוֹתָ֛ם 12:אָחָ֥ז 13:יְחִזְקִיָּ֖הוּ 14:מַלְכֵ֥י 15:יְהוּדָֽה׃
+EN: This is the#0 vision concerning Judah#0 and#0 Jerusalem that Isaiah son of#0 Amoz saw during the#1 reigns of#1 Uzziah, Jotham, Ahaz, and#1 Hezekiah, kings of#2 Judah#1.
+g 0 = the#0 vision
+g 1 = Isaiah
+g 2 = son
+g 3 = of#0 Amoz
+g 4 = that
+g 5 = saw
+g 6 = concerning
+g 7 = Judah#0
+g 8 = and#0 Jerusalem
+g 9 = during the reigns
+g 10 = of#1 Uzziah
+g 11 = Jotham
+g 12 = Ahaz
+g 14 = kings
+g 15 = of#2 Judah
+g 13 = Hezekiah
+t and#1 = English coordination of the final name in the list
+t This is = English introduction of the Hebrew vision heading
+
+@ 1:2
+HE: שִׁמְע֤וּ שָׁמַ֙יִם֙ וְהַאֲזִ֣ינִי אֶ֔רֶץ כִּ֥י יְהוָ֖ה דִּבֵּ֑ר בָּנִים֙ גִּדַּ֣לְתִּי וְרוֹמַ֔מְתִּי וְהֵ֖ם פָּ֥שְׁעוּ בִֽי׃
+TOK: 0:שִׁמְע֤וּ 1:שָׁמַ֙יִם֙ 2:וְהַאֲזִ֣ינִי 3:אֶ֔רֶץ 4:כִּ֥י 5:יְהוָ֖ה 6:דִּבֵּ֑ר 7:בָּנִים֙ 8:גִּדַּ֣לְתִּי 9:וְרוֹמַ֔מְתִּי 10:וְהֵ֖ם 11:פָּ֥שְׁעוּ 12:בִֽי׃
+EN: Listen, O#0 heavens, and#0 give ear, O#1 earth, for the LORD has spoken:   “I have#0 raised children and#1 brought them up, but they have#1 rebelled against Me.
+g 0 = Listen
+g 2 = and#0 give ear
+g 4 = for
+g 5 = the LORD
+g 6 = has spoken
+g 7 = children
+g 8 = I have raised
+g 9 = and#1 brought them up
+g 10 = but they
+g 11 = have#1 rebelled
+g 12 = against Me
+g 1 = heavens
+g 3 = earth
+t O#0 = English vocative marker
+t O#1 = English vocative marker
+
+@ 1:3
+HE: יָדַ֥ע שׁוֹר֙ קֹנֵ֔הוּ וַחֲמ֖וֹר אֵב֣וּס בְּעָלָ֑יו יִשְׂרָאֵל֙ לֹ֣א יָדַ֔ע עַמִּ֖י לֹ֥א הִתְבּוֹנָֽן׃
+TOK: 0:יָדַ֥ע 1:שׁוֹר֙ 2:קֹנֵ֔הוּ 3:וַחֲמ֖וֹר 4:אֵב֣וּס 5:בְּעָלָ֑יו 6:יִשְׂרָאֵל֙ 7:לֹ֣א 8:יָדַ֔ע 9:עַמִּ֖י 10:לֹ֥א 11:הִתְבּוֹנָֽן׃
+EN: The ox knows its#0 owner, and the donkey its#1 master’s manger, but Israel does not#0 know; My people do not#1 understand.”
+g 0 = knows
+g 1 = The ox
+g 2 = its#0 owner
+g 3 = and the donkey
+g 4 = manger
+g 5 = its#1 master’s
+g 9 = My people
+g 6 = Israel
+g 7 = not#0
+g 8 = does + know
+g 10 = not#1
+g 11 = do + understand
+t but = English transition to the contrasting example
+
+@ 1:4
+HE: ה֣וֹי׀ גּ֣וֹי חֹטֵ֗א עַ֚ם כֶּ֣בֶד עָוֺ֔ן זֶ֣רַע מְרֵעִ֔ים בָּנִ֖ים מַשְׁחִיתִ֑ים עָזְב֣וּ אֶת־יְהוָ֗ה נִֽאֲצ֛וּ אֶת־קְד֥וֹשׁ יִשְׂרָאֵ֖ל נָזֹ֥רוּ אָחֽוֹר׃
+TOK: 0:ה֣וֹי׀ 1:גּ֣וֹי 2:חֹטֵ֗א 3:עַ֚ם 4:כֶּ֣בֶד 5:עָוֺ֔ן 6:זֶ֣רַע 7:מְרֵעִ֔ים 8:בָּנִ֖ים 9:מַשְׁחִיתִ֑ים 10:עָזְב֣וּ 11:אֶת־ 12:יְהוָ֗ה 13:נִֽאֲצ֛וּ 14:אֶת־ 15:קְד֥וֹשׁ 16:יִשְׂרָאֵ֖ל 17:נָזֹ֥רוּ 18:אָחֽוֹר׃
+EN: Alas, O sinful nation, a#0 people laden with iniquity, a#1 brood of#0 evildoers, children of#1 depravity! They have#0 forsaken the#0 LORD; they have#1 despised the#1 Holy One of#2 Israel and turned their backs on Him.
+g 0 = Alas
+g 1 = nation
+g 3 = a#0 people
+g 4 = laden
+g 5 = with iniquity
+g 6 = a#1 brood
+g 7 = of#0 evildoers
+g 8 = children
+g 10 = They have forsaken
+g 12 = the#0 LORD
+g 13 = they have despised
+g 2 = sinful
+g 9 = of#1 depravity
+g 15 = the#1 Holy One
+g 16 = of#2 Israel
+g 17 18 = turned their backs on Him
+s 11 14 = unrendered direct-object markers
+t O = English vocative marker
+t and = English coordination of the closing clause
+
+@ 1:5
+HE: עַ֣ל מֶ֥ה תֻכּ֛וּ ע֖וֹד תּוֹסִ֣יפוּ סָרָ֑ה כָּל־רֹ֣אשׁ לָחֳלִ֔י וְכָל־לֵבָ֖ב דַּוָּֽי׃
+TOK: 0:עַ֣ל 1:מֶ֥ה 2:תֻכּ֛וּ 3:ע֖וֹד 4:תּוֹסִ֣יפוּ 5:סָרָ֑ה 6:כָּל־ 7:רֹ֣אשׁ 8:לָחֳלִ֔י 9:וְכָל־ 10:לֵבָ֖ב 11:דַּוָּֽי׃
+EN: Why#0 do#0 you#0 want more beatings? Why#1 do#1 you#1 keep rebelling? Your head has a massive wound, and your whole heart is afflicted.
+g 5 = rebelling
+g 11 = afflicted
+g 0 1 = Why#0
+g 2 = beatings
+g 3 = more
+g 4 = do#1 you keep
+g 6 = massive
+g 7 = head
+g 8 = wound
+g 9 = and + whole
+g 10 = heart
+t do#0 you want = BSB renders the passive question as an active desire
+t Why#1 = English repeats the interrogative for the second clause
+t Your = implied possessor of the head
+t has a = English expands the Hebrew injury phrase
+t your = implied possessor of the heart
+t is = supplied copula
+
+@ 1:6
+HE: מִכַּף־רֶ֤גֶל וְעַד־רֹאשׁ֙ אֵֽין־בּ֣וֹ מְתֹ֔ם פֶּ֥צַע וְחַבּוּרָ֖ה וּמַכָּ֣ה טְרִיָּ֑ה לֹא־זֹ֙רוּ֙ וְלֹ֣א חֻבָּ֔שׁוּ וְלֹ֥א רֻכְּכָ֖ה בַּשָּֽׁמֶן׃
+TOK: 0:מִכַּף־ 1:רֶ֤גֶל 2:וְעַד־ 3:רֹאשׁ֙ 4:אֵֽין־ 5:בּ֣וֹ 6:מְתֹ֔ם 7:פֶּ֥צַע 8:וְחַבּוּרָ֖ה 9:וּמַכָּ֣ה 10:טְרִיָּ֑ה 11:לֹא־ 12:זֹ֙רוּ֙ 13:וְלֹ֣א 14:חֻבָּ֔שׁוּ 15:וְלֹ֥א 16:רֻכְּכָ֖ה 17:בַּשָּֽׁמֶן׃
+EN: From the#0 sole of#0 your#0 foot to the#1 top of#1 your#1 head, there is no soundness— only wounds and#0 welts and#1 festering sores neither cleansed nor#0 bandaged nor#1 soothed with oil.
+g 0 = From the sole
+g 6 = soundness
+g 8 = and#0 welts
+g 9 = and#1 + sores
+g 10 = festering
+g 11 = neither
+g 12 = cleansed
+g 13 = nor#0
+g 14 = bandaged
+g 15 = nor#1
+g 16 = soothed
+g 17 = with oil
+g 1 = of#0 + foot
+g 2 = to
+g 3 = of#1 + head
+g 4 = there is no
+g 7 = wounds
+s 5 = reference to soundness in the body implicit in English
+t your#0 = supplied possessive
+t your#1 = supplied possessive
+t the#1 top = supplied anatomical noun
+t only = supplied restriction
+
+@ 1:7
+HE: אַרְצְכֶ֣ם שְׁמָמָ֔ה עָרֵיכֶ֖ם שְׂרֻפ֣וֹת אֵ֑שׁ אַדְמַתְכֶ֗ם לְנֶגְדְּכֶם֙ זָרִים֙ אֹכְלִ֣ים אֹתָ֔הּ וּשְׁמָמָ֖ה כְּמַהְפֵּכַ֥ת זָרִֽים׃
+TOK: 0:אַרְצְכֶ֣ם 1:שְׁמָמָ֔ה 2:עָרֵיכֶ֖ם 3:שְׂרֻפ֣וֹת 4:אֵ֑שׁ 5:אַדְמַתְכֶ֗ם 6:לְנֶגְדְּכֶם֙ 7:זָרִים֙ 8:אֹכְלִ֣ים 9:אֹתָ֔הּ 10:וּשְׁמָמָ֖ה 11:כְּמַהְפֵּכַ֥ת 12:זָרִֽים׃
+EN: Your land is desolate; your#0 cities are burned with fire. Foreigners devour your#1 fields before you— a desolation demolished by strangers.
+g 0 = Your land
+g 2 = your#0 cities
+g 4 = with fire
+g 5 = your#1 fields
+g 6 = before you
+g 7 = Foreigners
+g 8 = devour
+g 10 = a desolation
+g 11 = demolished
+g 12 = by strangers
+g 1 = desolate
+g 3 = are burned
+s 9 = object pronoun replaced by its English topic earlier in the clause
+t is = supplied copula
+
+@ 1:8
+HE: וְנוֹתְרָ֥ה בַת־צִיּ֖וֹן כְּסֻכָּ֣ה בְכָ֑רֶם כִּמְלוּנָ֥ה בְמִקְשָׁ֖ה כְּעִ֥יר נְצוּרָֽה׃
+TOK: 0:וְנוֹתְרָ֥ה 1:בַת־ 2:צִיּ֖וֹן 3:כְּסֻכָּ֣ה 4:בְכָ֑רֶם 5:כִּמְלוּנָ֥ה 6:בְמִקְשָׁ֖ה 7:כְּעִ֥יר 8:נְצוּרָֽה׃
+EN: And the Daughter of Zion is abandoned like#0 a#0 shelter in#0 a#1 vineyard, like#1 a#2 shack in#1 a#3 cucumber field, like#2 a#4 city besieged.
+g 0 = And + is abandoned
+g 1 = the Daughter
+g 2 = of Zion
+g 3 = like#0 a shelter
+g 4 = in#0 a vineyard
+g 5 = like#1 a shack
+g 6 = in#1 a cucumber field
+g 7 = like#2 a city
+g 8 = besieged
+
+@ 1:9
+HE: לוּלֵי֙ יְהוָ֣ה צְבָא֔וֹת הוֹתִ֥יר לָ֛נוּ שָׂרִ֖יד כִּמְעָ֑ט כִּסְדֹ֣ם הָיִ֔ינוּ לַעֲמֹרָ֖ה דָּמִֽינוּ׃
+TOK: 0:לוּלֵי֙ 1:יְהוָ֣ה 2:צְבָא֔וֹת 3:הוֹתִ֥יר 4:לָ֛נוּ 5:שָׂרִ֖יד 6:כִּמְעָ֑ט 7:כִּסְדֹ֣ם 8:הָיִ֔ינוּ 9:לַעֲמֹרָ֖ה 10:דָּמִֽינוּ׃
+EN: Unless the LORD of Hosts had left us a few survivors, we#0 would#0 have#0 become like Sodom, we#1 would#1 have#1 resembled Gomorrah.
+g 0 = Unless
+g 1 = the LORD
+g 2 = of Hosts
+g 3 = had left
+g 4 = us
+g 5 = survivors
+g 6 = a few
+g 7 = like Sodom
+g 8 = we#0 would have become
+g 9 = Gomorrah
+g 10 = we#1 would have resembled
+
+@ 1:10
+HE: שִׁמְע֥וּ דְבַר־יְהוָ֖ה קְצִינֵ֣י סְדֹ֑ם הַאֲזִ֛ינוּ תּוֹרַ֥ת אֱלֹהֵ֖ינוּ עַ֥ם עֲמֹרָֽה׃
+TOK: 0:שִׁמְע֥וּ 1:דְבַר־ 2:יְהוָ֖ה 3:קְצִינֵ֣י 4:סְדֹ֑ם 5:הַאֲזִ֛ינוּ 6:תּוֹרַ֥ת 7:אֱלֹהֵ֖ינוּ 8:עַ֥ם 9:עֲמֹרָֽה׃
+EN: Hear the#0 word of#0 the#1 LORD, you#0 rulers of#1 Sodom; listen to the#2 instruction of#2 our God, you#1 people of#3 Gomorrah!
+g 0 = Hear
+g 1 = the#0 word
+g 2 = of#0 the LORD
+g 3 = you#0 rulers
+g 4 = of#1 Sodom
+g 5 = listen
+g 6 = to the instruction
+g 7 = of#2 our God
+g 8 = you#1 people
+g 9 = of#3 Gomorrah
+
+@ 1:11
+HE: לָמָּה־לִּ֤י רֹב־זִבְחֵיכֶם֙ יֹאמַ֣ר יְהוָ֔ה שָׂבַ֛עְתִּי עֹל֥וֹת אֵילִ֖ים וְחֵ֣לֶב מְרִיאִ֑ים וְדַ֨ם פָּרִ֧ים וּכְבָשִׂ֛ים וְעַתּוּדִ֖ים לֹ֥א חָפָֽצְתִּי׃
+TOK: 0:לָמָּה־ 1:לִּ֤י 2:רֹב־ 3:זִבְחֵיכֶם֙ 4:יֹאמַ֣ר 5:יְהוָ֔ה 6:שָׂבַ֛עְתִּי 7:עֹל֥וֹת 8:אֵילִ֖ים 9:וְחֵ֣לֶב 10:מְרִיאִ֑ים 11:וְדַ֨ם 12:פָּרִ֧ים 13:וּכְבָשִׂ֛ים 14:וְעַתּוּדִ֖ים 15:לֹ֥א 16:חָפָֽצְתִּי׃
+EN: “What good to Me is your multitude of#0 sacrifices?” says the#0 LORD. “I#0 am full from the#1 burnt offerings of#1 rams and#0 the#2 fat of#2 well-fed cattle; I#1 take no delight in the#3 blood of#3 bulls and#1 lambs and#2 goats.
+g 0 = What
+g 1 = to Me
+g 4 = says
+g 5 = the#0 LORD
+g 6 = I#0 am full
+g 7 = from the burnt offerings
+g 8 = of#1 rams
+g 9 = and#0 the fat
+g 10 = of#2 well-fed cattle
+g 12 = of#3 bulls
+g 13 = and#1 lambs
+g 14 = and#2 goats
+g 2 = multitude
+g 3 = your + of#0 sacrifices
+g 11 = in the blood
+g 15 = no
+g 16 = I#1 take + delight
+t good = English makes the question about value explicit
+t is = supplied copula
+
+@ 1:12
+HE: כִּ֣י תָבֹ֔אוּ לֵרָא֖וֹת פָּנָ֑י מִי־בִקֵּ֥שׁ זֹ֛את מִיֶּדְכֶ֖ם רְמֹ֥ס חֲצֵרָֽי׃
+TOK: 0:כִּ֣י 1:תָבֹ֔אוּ 2:לֵרָא֖וֹת 3:פָּנָ֑י 4:מִי־ 5:בִקֵּ֥שׁ 6:זֹ֛את 7:מִיֶּדְכֶ֖ם 8:רְמֹ֥ס 9:חֲצֵרָֽי׃
+EN: When you#0 come to appear before Me, who has required this#0 of#0 you#1— this#1 trampling of#1 My courts?
+g 0 = When
+g 1 = you#0 come
+g 2 = to appear
+g 3 = before Me
+g 4 = who
+g 5 = has required
+g 7 = of#0 you
+g 9 = of#1 My courts
+g 6 = this#0 + this#1
+g 8 = trampling
+
+@ 1:13
+HE: לֹ֣א תוֹסִ֗יפוּ הָבִיא֙ מִנְחַת־שָׁ֔וְא קְטֹ֧רֶת תּוֹעֵבָ֛ה הִ֖יא לִ֑י חֹ֤דֶשׁ וְשַׁבָּת֙ קְרֹ֣א מִקְרָ֔א לֹא־אוּכַ֥ל אָ֖וֶן וַעֲצָרָֽה׃
+TOK: 0:לֹ֣א 1:תוֹסִ֗יפוּ 2:הָבִיא֙ 3:מִנְחַת־ 4:שָׁ֔וְא 5:קְטֹ֧רֶת 6:תּוֹעֵבָ֛ה 7:הִ֖יא 8:לִ֑י 9:חֹ֤דֶשׁ 10:וְשַׁבָּת֙ 11:קְרֹ֣א 12:מִקְרָ֔א 13:לֹא־ 14:אוּכַ֥ל 15:אָ֖וֶן 16:וַעֲצָרָֽה׃
+EN: Bring your#0 worthless offerings no more; your#1 incense is detestable to Me— your#2 New Moons, Sabbaths, and convocations. I cannot endure iniquity in a solemn assembly.
+g 0 = no
+g 1 = more
+g 2 = Bring
+g 6 = detestable
+g 8 = to Me
+g 9 = New Moons
+g 15 = iniquity
+g 3 = offerings
+g 4 = worthless
+g 5 = incense
+g 7 = is
+g 10 = and + Sabbaths
+g 11 12 = convocations
+g 13 14 = I cannot endure
+g 16 = in a solemn assembly
+t your#0 = supplied possessive
+t your#1 = supplied possessive
+t your#2 = supplied possessive
+
+@ 1:14
+HE: חָדְשֵׁיכֶ֤ם וּמוֹעֲדֵיכֶם֙ שָׂנְאָ֣ה נַפְשִׁ֔י הָי֥וּ עָלַ֖י לָטֹ֑רַח נִלְאֵ֖יתִי נְשֹֽׂא׃
+TOK: 0:חָדְשֵׁיכֶ֤ם 1:וּמוֹעֲדֵיכֶם֙ 2:שָׂנְאָ֣ה 3:נַפְשִׁ֔י 4:הָי֥וּ 5:עָלַ֖י 6:לָטֹ֑רַח 7:נִלְאֵ֖יתִי 8:נְשֹֽׂא׃
+EN: I#0 hate your#0 New Moons and your#1 appointed feasts. They have become a burden to Me; I#1 am weary of bearing them.
+g 0 = your#0 New Moons
+g 1 = and your appointed feasts
+g 2 = hate
+g 3 = I#0
+g 4 = They have become
+g 5 = to Me
+g 6 = a burden
+g 7 = I#1 am weary
+g 8 = of bearing them
+
+@ 1:15
+HE: וּבְפָרִשְׂכֶ֣ם כַּפֵּיכֶ֗ם אַעְלִ֤ים עֵינַי֙ מִכֶּ֔ם גַּ֛ם כִּֽי־תַרְבּ֥וּ תְפִלָּ֖ה אֵינֶ֣נִּי שֹׁמֵ֑עַ יְדֵיכֶ֖ם דָּמִ֥ים מָלֵֽאוּ׃
+TOK: 0:וּבְפָרִשְׂכֶ֣ם 1:כַּפֵּיכֶ֗ם 2:אַעְלִ֤ים 3:עֵינַי֙ 4:מִכֶּ֔ם 5:גַּ֛ם 6:כִּֽי־ 7:תַרְבּ֥וּ 8:תְפִלָּ֖ה 9:אֵינֶ֣נִּי 10:שֹׁמֵ֑עַ 11:יְדֵיכֶ֖ם 12:דָּמִ֥ים 13:מָלֵֽאוּ׃
+EN: When you#0 spread out your#0 hands#0 in prayer, I#0 will#0 hide My eyes from you#1; even though you#2 multiply your#1 prayers, I#1 will#1 not listen. Your hands#1 are covered with blood.
+g 0 = When you spread out
+g 2 = I#0 will hide
+g 3 = My eyes
+g 4 = from you
+g 5 = even
+g 6 = though
+g 7 = you#2 multiply
+g 11 = Your hands
+g 12 = with blood
+g 13 = are covered
+g 1 = your#0 hands
+g 8 = prayers
+g 9 = not
+g 10 = I#1 will + listen
+t in prayer = context of the gesture supplied in English
+t your#1 = supplied possessive
+
+@ 1:16
+HE: רַחֲצוּ֙ הִזַּכּ֔וּ הָסִ֛ירוּ רֹ֥עַ מַעַלְלֵיכֶ֖ם מִנֶּ֣גֶד עֵינָ֑י חִדְל֖וּ הָרֵֽעַ׃
+TOK: 0:רַחֲצוּ֙ 1:הִזַּכּ֔וּ 2:הָסִ֛ירוּ 3:רֹ֥עַ 4:מַעַלְלֵיכֶ֖ם 5:מִנֶּ֣גֶד 6:עֵינָ֑י 7:חִדְל֖וּ 8:הָרֵֽעַ׃
+EN: Wash and cleanse yourselves. Remove your evil#0 deeds from My sight. Stop doing evil#1!
+g 2 = Remove
+g 3 = evil#0
+g 4 = your + deeds
+g 5 = from
+g 6 = My sight
+g 7 = Stop
+g 8 = doing evil
+g 0 = Wash
+g 1 = cleanse yourselves
+t and = English coordination of the two imperatives
+
+@ 1:17
+HE: לִמְד֥וּ הֵיטֵ֛ב דִּרְשׁ֥וּ מִשְׁפָּ֖ט אַשְּׁר֣וּ חָמ֑וֹץ שִׁפְט֣וּ יָת֔וֹם רִ֖יבוּ אַלְמָנָֽה׃
+TOK: 0:לִמְד֥וּ 1:הֵיטֵ֛ב 2:דִּרְשׁ֥וּ 3:מִשְׁפָּ֖ט 4:אַשְּׁר֣וּ 5:חָמ֑וֹץ 6:שִׁפְט֣וּ 7:יָת֔וֹם 8:רִ֖יבוּ 9:אַלְמָנָֽה׃
+EN: Learn to do right; seek justice and#0 correct the#0 oppressor. Defend the#1 fatherless and#1 plead the#2 case of the#3 widow.”
+g 0 = Learn
+g 1 = to do right
+g 2 = seek
+g 3 = justice
+g 4 = correct
+g 5 = the#0 oppressor
+g 6 = Defend
+g 7 = the#1 fatherless
+g 8 = plead the case
+g 9 = of the widow
+t and#0 = English coordination between commands
+t and#1 = English coordination between commands
+
+@ 1:18
+HE: לְכוּ־נָ֛א וְנִוָּֽכְחָ֖ה יֹאמַ֣ר יְהוָ֑ה אִם־יִֽהְי֨וּ חֲטָאֵיכֶ֤ם כַּשָּׁנִים֙ כַּשֶּׁ֣לֶג יַלְבִּ֔ינוּ אִם־יַאְדִּ֥ימוּ כַתּוֹלָ֖ע כַּצֶּ֥מֶר יִהְיֽוּ׃
+TOK: 0:לְכוּ־ 1:נָ֛א 2:וְנִוָּֽכְחָ֖ה 3:יֹאמַ֣ר 4:יְהוָ֑ה 5:אִם־ 6:יִֽהְי֨וּ 7:חֲטָאֵיכֶ֤ם 8:כַּשָּׁנִים֙ 9:כַּשֶּׁ֣לֶג 10:יַלְבִּ֔ינוּ 11:אִם־ 12:יַאְדִּ֥ימוּ 13:כַתּוֹלָ֖ע 14:כַּצֶּ֥מֶר 15:יִהְיֽוּ׃
+EN: “Come now, let us reason together,” says the LORD. “Though your sins are#0 like#0 scarlet, they#0 will#0 be as#0 white as#1 snow; though they#1 are#1 as#2 red as#3 crimson, they#2 will#1 become like#1 wool.
+g 0 = Come
+g 1 = now
+g 2 = let us reason together
+g 3 = says
+g 4 = the LORD
+g 5 = Though
+g 6 = are#0
+g 7 = your sins
+g 8 = like#0 scarlet
+g 9 = as#1 snow
+g 10 = they#0 will be as white
+g 11 = though
+g 12 = they#1 are as red
+g 13 = as#3 crimson
+g 14 = like#1 wool
+g 15 = they#2 will become
+
+@ 1:19
+HE: אִם־תֹּאב֖וּ וּשְׁמַעְתֶּ֑ם ט֥וּב הָאָ֖רֶץ תֹּאכֵֽלוּ׃
+TOK: 0:אִם־ 1:תֹּאב֖וּ 2:וּשְׁמַעְתֶּ֑ם 3:ט֥וּב 4:הָאָ֖רֶץ 5:תֹּאכֵֽלוּ׃
+EN: If you#0 are willing and obedient, you#1 will eat the#0 best of the#1 land.
+g 0 = If
+g 1 = you#0 are willing
+g 2 = and obedient
+g 3 = the#0 best
+g 4 = of the land
+g 5 = you#1 will eat
+
+@ 1:20
+HE: וְאִם־תְּמָאֲנ֖וּ וּמְרִיתֶ֑ם חֶ֣רֶב תְּאֻכְּל֔וּ כִּ֛י פִּ֥י יְהוָ֖ה דִּבֵּֽר׃
+TOK: 0:וְאִם־ 1:תְּמָאֲנ֖וּ 2:וּמְרִיתֶ֑ם 3:חֶ֣רֶב 4:תְּאֻכְּל֔וּ 5:כִּ֛י 6:פִּ֥י 7:יְהוָ֖ה 8:דִּבֵּֽר׃
+EN: But if you#0 resist and rebel, you#1 will be devoured by the#0 sword.” For the#1 mouth of the#2 LORD has spoken.
+g 0 = But if
+g 1 = you#0 resist
+g 2 = and rebel
+g 3 = by the sword
+g 4 = you#1 will be devoured
+g 5 = For
+g 6 = the#1 mouth
+g 7 = of the LORD
+g 8 = has spoken
+
+@ 1:21
+HE: אֵיכָה֙ הָיְתָ֣ה לְזוֹנָ֔ה קִרְיָ֖ה נֶאֱמָנָ֑ה מְלֵאֲתִ֣י מִשְׁפָּ֗ט צֶ֛דֶק יָלִ֥ין בָּ֖הּ וְעַתָּ֥ה מְרַצְּחִֽים׃
+TOK: 0:אֵיכָה֙ 1:הָיְתָ֣ה 2:לְזוֹנָ֔ה 3:קִרְיָ֖ה 4:נֶאֱמָנָ֑ה 5:מְלֵאֲתִ֣י 6:מִשְׁפָּ֗ט 7:צֶ֛דֶק 8:יָלִ֥ין 9:בָּ֖הּ 10:וְעַתָּ֥ה 11:מְרַצְּחִֽים׃
+EN: See how the faithful city has become a harlot! She once was full of justice; righteousness resided within her, but now only murderers!
+g 0 = how
+g 1 = has become
+g 2 = a harlot
+g 3 = city
+g 4 = the faithful
+g 7 = righteousness
+g 8 = resided
+g 9 = within her
+g 11 = murderers
+g 5 = full
+g 6 = of justice
+g 10 = but now
+t See = English attention marker
+t She once was = supplied subject, time and copula
+t only = supplied emphasis
+
+@ 1:22
+HE: כַּסְפֵּ֖ךְ הָיָ֣ה לְסִיגִ֑ים סָבְאֵ֖ךְ מָה֥וּל בַּמָּֽיִם׃
+TOK: 0:כַּסְפֵּ֖ךְ 1:הָיָ֣ה 2:לְסִיגִ֑ים 3:סָבְאֵ֖ךְ 4:מָה֥וּל 5:בַּמָּֽיִם׃
+EN: Your silver has become dross; your fine wine is diluted with water.
+g 0 = Your silver
+g 1 = has become
+g 2 = dross
+g 3 = your fine wine
+g 4 = is diluted
+g 5 = with water
+
+@ 1:23
+HE: שָׂרַ֣יִךְ סוֹרְרִ֗ים וְחַבְרֵי֙ גַּנָּבִ֔ים כֻּלּוֹ֙ אֹהֵ֣ב שֹׁ֔חַד וְרֹדֵ֖ף שַׁלְמֹנִ֑ים יָתוֹם֙ לֹ֣א יִשְׁפֹּ֔טוּ וְרִ֥יב אַלְמָנָ֖ה לֹֽא־יָב֥וֹא אֲלֵיהֶֽם׃
+TOK: 0:שָׂרַ֣יִךְ 1:סוֹרְרִ֗ים 2:וְחַבְרֵי֙ 3:גַּנָּבִ֔ים 4:כֻּלּוֹ֙ 5:אֹהֵ֣ב 6:שֹׁ֔חַד 7:וְרֹדֵ֖ף 8:שַׁלְמֹנִ֑ים 9:יָתוֹם֙ 10:לֹ֣א 11:יִשְׁפֹּ֔טוּ 12:וְרִ֥יב 13:אַלְמָנָ֖ה 14:לֹֽא־ 15:יָב֥וֹא 16:אֲלֵיהֶֽם׃
+EN: Your rulers are rebels, friends of#0 thieves. They#0 all love bribes and#0 chasing after rewards. They#1 do not defend the#0 fatherless, and#1 the#1 plea of#1 the#2 widow never comes before them.
+g 0 = Your rulers
+g 2 = friends
+g 3 = of#0 thieves
+g 4 = They#0 all
+g 5 = love
+g 6 = bribes
+g 7 = and#0 chasing after
+g 8 = rewards
+g 9 = the#0 fatherless
+g 12 = and#1 the plea
+g 13 = of#1 the widow
+g 14 = never
+g 15 = comes
+g 16 = before them
+g 1 = rebels
+g 10 = not
+g 11 = They#1 do + defend
+t are = supplied copula
+
+@ 1:24
+HE: לָכֵ֗ן נְאֻ֤ם הָֽאָדוֹן֙ יְהוָ֣ה צְבָא֔וֹת אֲבִ֖יר יִשְׂרָאֵ֑ל ה֚וֹי אֶנָּחֵ֣ם מִצָּרַ֔י וְאִנָּקְמָ֖ה מֵאוֹיְבָֽי׃
+TOK: 0:לָכֵ֗ן 1:נְאֻ֤ם 2:הָֽאָדוֹן֙ 3:יְהוָ֣ה 4:צְבָא֔וֹת 5:אֲבִ֖יר 6:יִשְׂרָאֵ֑ל 7:ה֚וֹי 8:אֶנָּחֵ֣ם 9:מִצָּרַ֔י 10:וְאִנָּקְמָ֖ה 11:מֵאוֹיְבָֽי׃
+EN: Therefore the#0 Lord GOD of#0 Hosts, the#1 Mighty One of#1 Israel, declares:   “Ah, I will be relieved of#2 My#0 foes and avenge Myself on My#1 enemies.
+g 0 = Therefore
+g 1 = declares
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = of#0 Hosts
+g 7 = Ah
+g 8 = I will be relieved
+g 9 = of#2 My foes
+g 10 = and avenge Myself
+g 11 = on My enemies
+g 5 = the#1 Mighty One
+g 6 = of#1 Israel
+
+@ 1:25
+HE: וְאָשִׁ֤יבָה יָדִי֙ עָלַ֔יִךְ וְאֶצְרֹ֥ף כַּבֹּ֖ר סִיגָ֑יִךְ וְאָסִ֖ירָה כָּל־בְּדִילָֽיִךְ׃
+TOK: 0:וְאָשִׁ֤יבָה 1:יָדִי֙ 2:עָלַ֔יִךְ 3:וְאֶצְרֹ֥ף 4:כַּבֹּ֖ר 5:סִיגָ֑יִךְ 6:וְאָסִ֖ירָה 7:כָּל־ 8:בְּדִילָֽיִךְ׃
+EN: I#0 will#0 turn My hand against you; I#1 will#1 thoroughly purge your#0 dross; I#2 will#2 remove all your#1 impurities.
+g 0 = I#0 will turn
+g 1 = My hand
+g 2 = against you
+g 5 = your#0 dross
+g 6 = I#2 will remove
+g 7 = all
+g 8 = your#1 impurities
+g 3 = I#1 will + purge
+g 4 = thoroughly
+
+@ 1:26
+HE: וְאָשִׁ֤יבָה שֹׁפְטַ֙יִךְ֙ כְּבָרִ֣אשֹׁנָ֔ה וְיֹעֲצַ֖יִךְ כְּבַתְּחִלָּ֑ה אַחֲרֵי־כֵ֗ן יִקָּ֤רֵא לָךְ֙ עִ֣יר הַצֶּ֔דֶק קִרְיָ֖ה נֶאֱמָנָֽה׃
+TOK: 0:וְאָשִׁ֤יבָה 1:שֹׁפְטַ֙יִךְ֙ 2:כְּבָרִ֣אשֹׁנָ֔ה 3:וְיֹעֲצַ֖יִךְ 4:כְּבַתְּחִלָּ֑ה 5:אַחֲרֵי־ 6:כֵ֗ן 7:יִקָּ֤רֵא 8:לָךְ֙ 9:עִ֣יר 10:הַצֶּ֔דֶק 11:קִרְיָ֖ה 12:נֶאֱמָנָֽה׃
+EN: I will#0 restore your#0 judges as#0 at#0 first, and your#1 counselors as#1 at#1 the#0 beginning. After that you will#1 be called the#1 City#0 of Righteousness, the#2 Faithful City#1.”
+g 0 = I will restore
+g 1 = your#0 judges
+g 2 = as#0 at first
+g 3 = and your counselors
+g 4 = as#1 at the beginning
+g 9 = the#1 City
+g 10 = of Righteousness
+g 11 = City#1
+g 12 = the#2 Faithful
+g 5 6 = After that
+g 7 = will#1 be called
+g 8 = you
+
+@ 1:27
+HE: צִיּ֖וֹן בְּמִשְׁפָּ֣ט תִּפָּדֶ֑ה וְשָׁבֶ֖יהָ בִּצְדָקָֽה׃
+TOK: 0:צִיּ֖וֹן 1:בְּמִשְׁפָּ֣ט 2:תִּפָּדֶ֑ה 3:וְשָׁבֶ֖יהָ 4:בִּצְדָקָֽה׃
+EN: Zion will be redeemed with#0 justice, her repentant ones with#1 righteousness.
+g 0 = Zion
+g 1 = with#0 justice
+g 2 = will be redeemed
+g 3 = her repentant ones
+g 4 = with#1 righteousness
+
+@ 1:28
+HE: וְשֶׁ֧בֶר פֹּשְׁעִ֛ים וְחַטָּאִ֖ים יַחְדָּ֑ו וְעֹזְבֵ֥י יְהוָ֖ה יִכְלֽוּ׃
+TOK: 0:וְשֶׁ֧בֶר 1:פֹּשְׁעִ֛ים 2:וְחַטָּאִ֖ים 3:יַחְדָּ֑ו 4:וְעֹזְבֵ֥י 5:יְהוָ֖ה 6:יִכְלֽוּ׃
+EN: But rebels and#0 sinners will#0 together be shattered, and#1 those who forsake the LORD will#1 perish.
+g 2 = and#0 sinners
+g 4 = and#1 those who forsake
+g 5 = the LORD
+g 6 = will#1 perish
+g 0 = But + will#0 + be shattered
+g 1 = rebels
+g 3 = together
+
+@ 1:29
+HE: כִּ֣י יֵבֹ֔שׁוּ מֵאֵילִ֖ים אֲשֶׁ֣ר חֲמַדְתֶּ֑ם וְתַ֨חְפְּר֔וּ מֵהַגַּנּ֖וֹת אֲשֶׁ֥ר בְּחַרְתֶּֽם׃
+TOK: 0:כִּ֣י 1:יֵבֹ֔שׁוּ 2:מֵאֵילִ֖ים 3:אֲשֶׁ֣ר 4:חֲמַדְתֶּ֑ם 5:וְתַ֨חְפְּר֔וּ 6:מֵהַגַּנּ֖וֹת 7:אֲשֶׁ֥ר 8:בְּחַרְתֶּֽם׃
+EN: Surely you#0 will#0 be#0 ashamed of the#0 sacred oaks in which you#1 have#0 delighted; you#2 will#1 be#1 embarrassed by the#1 gardens that you#3 have#1 chosen.
+g 0 = Surely
+g 1 = you#0 will be ashamed
+g 5 = you#2 will be embarrassed
+g 6 = by the gardens
+g 7 = that
+g 8 = you#3 have chosen
+g 2 = of the + oaks
+g 3 = in which
+g 4 = you#1 have delighted
+t sacred = BSB explicates the use of the oaks
+
+@ 1:30
+HE: כִּ֣י תִֽהְי֔וּ כְּאֵלָ֖ה נֹבֶ֣לֶת עָלֶ֑הָ וּֽכְגַנָּ֔ה אֲשֶׁר־מַ֖יִם אֵ֥ין לָֽהּ׃
+TOK: 0:כִּ֣י 1:תִֽהְי֔וּ 2:כְּאֵלָ֖ה 3:נֹבֶ֣לֶת 4:עָלֶ֑הָ 5:וּֽכְגַנָּ֔ה 6:אֲשֶׁר־ 7:מַ֖יִם 8:אֵ֥ין 9:לָֽהּ׃
+EN: For you will become like#0 an oak whose leaves are withered, like#1 a garden without water.
+g 0 = For
+g 1 = you will become
+g 2 = like#0 an oak
+g 3 = are withered
+g 4 = whose leaves
+g 5 = like#1 a garden
+g 7 = water
+g 6 8 9 = without
+
+@ 1:31
+HE: וְהָיָ֤ה הֶחָסֹן֙ לִנְעֹ֔רֶת וּפֹעֲל֖וֹ לְנִיצ֑וֹץ וּבָעֲר֧וּ שְׁנֵיהֶ֛ם יַחְדָּ֖ו וְאֵ֥ין מְכַבֶּֽה׃
+TOK: 0:וְהָיָ֤ה 1:הֶחָסֹן֙ 2:לִנְעֹ֔רֶת 3:וּפֹעֲל֖וֹ 4:לְנִיצ֑וֹץ 5:וּבָעֲר֧וּ 6:שְׁנֵיהֶ֛ם 7:יַחְדָּ֖ו 8:וְאֵ֥ין 9:מְכַבֶּֽה׃
+EN: The strong man will#0 become tinder and his work will#1 be a spark; both will#2 burn together, with no one to quench the flames.
+g 0 = will#0 become
+g 1 = The strong man
+g 2 = tinder
+g 3 = and his work
+g 5 = will#2 burn
+g 6 = both
+g 7 = together
+g 8 = with no one
+g 4 = a spark
+g 9 = to quench
+t the flames = implicit object of the quenching verb
+t will#1 be = English supplies the verb carried over from the first clause

@@ -1,0 +1,227 @@
+# Old Testament BSB review: Job 23
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 23:1
+HE: וַיַּ֥עַן אִיּ֗וֹב וַיֹּאמַֽר׃
+TOK: 0:וַיַּ֥עַן 1:אִיּ֗וֹב 2:וַיֹּאמַֽר׃
+EN: Then Job answered:
+g 0 = Then + answered
+g 1 = Job
+s 2 = the second speech verb “and said” is omitted after “answered”
+
+@ 23:2
+HE: גַּם־הַ֭יּוֹם מְרִ֣י שִׂחִ֑י יָ֝דִ֗י כָּבְדָ֥ה עַל־אַנְחָתִֽי׃
+TOK: 0:גַּם־ 1:הַ֭יּוֹם 2:מְרִ֣י 3:שִׂחִ֑י 4:יָ֝דִ֗י 5:כָּבְדָ֥ה 6:עַל־ 7:אַנְחָתִֽי׃
+EN: “Even today my#0 complaint is#0 bitter. His hand is#1 heavy despite my#1 groaning.
+g 0 = Even
+g 1 = today
+g 2 = bitter
+g 3 = my#0 complaint
+g 5 = is#1 heavy
+g 6 = despite
+g 7 = my#1 groaning
+s 4 = installed “my hand” has first person, while this clause of the BSB uses the registered Greek third person
+t is#0 = English adds a copula in the nominal clause describing the complaint
+t His hand = agrees with registered Greek “his hand” where the Hebrew reads “my hand”
+
+@ 23:3
+HE: מִֽי־יִתֵּ֣ן יָ֭דַעְתִּי וְאֶמְצָאֵ֑הוּ אָ֝ב֗וֹא עַד־תְּכוּנָתֽוֹ׃
+TOK: 0:מִֽי־ 1:יִתֵּ֣ן 2:יָ֭דַעְתִּי 3:וְאֶמְצָאֵ֑הוּ 4:אָ֝ב֗וֹא 5:עַד־ 6:תְּכוּנָתֽוֹ׃
+EN: If only I#0 knew where to#0 find Him, so that I#1 could go to#1 His seat.
+g 2 = I#0 knew
+g 4 = so that I could go
+g 5 = to#1
+g 6 = His seat
+g 0 1 = If only
+g 3 = find Him
+t where to = English builds an indirect question under “knew” from the Hebrew “and I would find him”
+
+@ 23:4
+HE: אֶעֶרְכָ֣ה לְפָנָ֣יו מִשְׁפָּ֑ט וּ֝פִ֗י אֲמַלֵּ֥א תוֹכָחֽוֹת׃
+TOK: 0:אֶעֶרְכָ֣ה 1:לְפָנָ֣יו 2:מִשְׁפָּ֑ט 3:וּ֝פִ֗י 4:אֲמַלֵּ֥א 5:תוֹכָחֽוֹת׃
+EN: I would plead my#0 case before Him and fill my#1 mouth with arguments.
+g 0 = I would plead
+g 1 = before Him
+g 5 = arguments
+g 2 = case
+g 3 = and + my#1 mouth
+g 4 = fill + with
+t my#0 = “case” has no possessive suffix and English specifies it as the speaker's case
+
+@ 23:5
+HE: אֵ֭דְעָה מִלִּ֣ים יַעֲנֵ֑נִי וְ֝אָבִ֗ינָה מַה־יֹּ֥אמַר לִֽי׃
+TOK: 0:אֵ֭דְעָה 1:מִלִּ֣ים 2:יַעֲנֵ֑נִי 3:וְ֝אָבִ֗ינָה 4:מַה־ 5:יֹּ֥אמַר 6:לִֽי׃
+EN: I would#0 learn how He#0 would#1 answer, and consider what He#1 would#2 say.
+g 0 = I would learn
+g 1 = how
+g 2 = He#0 would answer
+g 3 = and consider
+g 4 = what
+g 5 = He#1 would say
+s 6 = “to me” is understood with the English reply verbs
+
+@ 23:6
+HE: הַבְּרָב־כֹּ֭חַ יָרִ֣יב עִמָּדִ֑י לֹ֥א אַךְ־ה֝֗וּא יָשִׂ֥ם בִּֽי׃
+TOK: 0:הַבְּרָב־ 1:כֹּ֭חַ 2:יָרִ֣יב 3:עִמָּדִ֑י 4:לֹ֥א 5:אַךְ־ 6:ה֝֗וּא 7:יָשִׂ֥ם 8:בִּֽי׃
+EN: Would He#0 contend with me#0 in His great power? No, He#1 would certainly take note of me#1.
+g 1 = power
+g 2 = Would He contend
+g 3 = with me
+g 4 = No
+g 6 = He#1
+g 8 = of me
+g 0 = in + great
+g 5 = certainly
+g 7 = would + take
+t His = “great power” has no possessive suffix and English makes God's ownership explicit
+t note = English supplies the object of “put” to express the context as “take note”
+
+@ 23:7
+HE: שָׁ֗ם יָ֭שָׁר נוֹכָ֣ח עִמּ֑וֹ וַאֲפַלְּטָ֥ה לָ֝נֶ֗צַח מִשֹּׁפְטִֽי׃
+TOK: 0:שָׁ֗ם 1:יָ֭שָׁר 2:נוֹכָ֣ח 3:עִמּ֑וֹ 4:וַאֲפַלְּטָ֥ה 5:לָ֝נֶ֗צַח 6:מִשֹּׁפְטִֽי׃
+EN: Then an upright man could reason with Him, and I would be delivered forever from my Judge.
+g 0 = Then
+g 1 = an upright man
+g 2 = could reason
+g 3 = with Him
+g 4 = and I would be delivered
+g 5 = forever
+g 6 = from my Judge
+
+@ 23:8
+HE: הֵ֤ן קֶ֣דֶם אֶהֱלֹ֣ךְ וְאֵינֶ֑נּוּ וְ֝אָח֗וֹר וְֽלֹא־אָבִ֥ין לֽוֹ׃
+TOK: 0:הֵ֤ן 1:קֶ֣דֶם 2:אֶהֱלֹ֣ךְ 3:וְאֵינֶ֑נּוּ 4:וְ֝אָח֗וֹר 5:וְֽלֹא־ 6:אָבִ֥ין 7:לֽוֹ׃
+EN: If I#0 go#0 east, He is not there, and if I#1 go#1 west, I#2 cannot find Him.
+g 1 = east
+g 3 = He is not there
+g 7 = Him
+g 0 = If + if
+g 2 = I#0 go + I#1 go
+g 4 = and + west
+g 5 = cannot
+g 6 = I#2 + find
+
+@ 23:9
+HE: שְׂמֹ֣אול בַּעֲשֹׂת֣וֹ וְלֹא־אָ֑חַז יַעְטֹ֥ף יָ֝מִ֗ין וְלֹ֣א אֶרְאֶֽה׃
+TOK: 0:שְׂמֹ֣אול 1:בַּעֲשֹׂת֣וֹ 2:וְלֹא־ 3:אָ֑חַז 4:יַעְטֹ֥ף 5:יָ֝מִ֗ין 6:וְלֹ֣א 7:אֶרְאֶֽה׃
+EN: When He#0 is at work in the#0 north, I#0 cannot#0 behold Him#0; when He#1 turns to the#1 south, I#1 cannot#1 see Him#1.
+g 0 = the#0 north
+g 1 = When He is at work + in
+g 2 = cannot#0
+g 3 = I#0 + behold
+g 4 = when He turns to
+g 5 = the#1 south
+g 6 = cannot#1
+g 7 = I#1 + see
+t Him#0 = the object of “behold” is supplied for the stated subject of the first Hebrew clause
+t Him#1 = the object of “see” is supplied for the subject just described as turning
+
+@ 23:10
+HE: כִּֽי־יָ֭דַע דֶּ֣רֶךְ עִמָּדִ֑י בְּ֝חָנַ֗נִי כַּזָּהָ֥ב אֵצֵֽא׃
+TOK: 0:כִּֽי־ 1:יָ֭דַע 2:דֶּ֣רֶךְ 3:עִמָּדִ֑י 4:בְּ֝חָנַ֗נִי 5:כַּזָּהָ֥ב 6:אֵצֵֽא׃
+EN: Yet He#0 knows the way I#0 have taken; when He#1 has tested me, I#1 will come forth as gold.
+g 0 = Yet
+g 1 = He#0 knows
+g 4 = when He has tested me
+g 5 = as gold
+g 6 = I#1 will come forth
+g 2 = the way
+g 3 = I#0 have taken
+
+@ 23:11
+HE: בַּ֭אֲשֻׁרוֹ אָחֲזָ֣ה רַגְלִ֑י דַּרְכּ֖וֹ שָׁמַ֣רְתִּי וְלֹא־אָֽט׃
+TOK: 0:בַּ֭אֲשֻׁרוֹ 1:אָחֲזָ֣ה 2:רַגְלִ֑י 3:דַּרְכּ֖וֹ 4:שָׁמַ֣רְתִּי 5:וְלֹא־ 6:אָֽט׃
+EN: My feet have#0 followed in His#0 tracks; I have#1 kept His#1 way without turning aside.
+g 0 = in His tracks
+g 1 = have#0 followed
+g 2 = My feet
+g 3 = His#1 way
+g 4 = I have kept
+g 5 = without
+g 6 = turning aside
+
+@ 23:12
+HE: מִצְוַ֣ת שְׂ֭פָתָיו וְלֹ֣א אָמִ֑ישׁ מֵ֝חֻקִּ֗י צָפַ֥נְתִּי אִמְרֵי־פִֽיו׃
+TOK: 0:מִצְוַ֣ת 1:שְׂ֭פָתָיו 2:וְלֹ֣א 3:אָמִ֑ישׁ 4:מֵ֝חֻקִּ֗י 5:צָפַ֥נְתִּי 6:אִמְרֵי־ 7:פִֽיו׃
+EN: I#0 have#0 not departed from the#0 command of#0 His#0 lips; I#1 have#1 treasured the#1 words of#1 His#1 mouth more than my daily bread.
+g 1 = of#0 His lips
+g 4 = more than my daily bread
+g 5 = I#1 have treasured
+g 6 = the#1 words
+g 7 = of#1 His mouth
+g 0 = the#0 command
+g 2 = not
+g 3 = I#0 have + departed from
+
+@ 23:13
+HE: וְה֣וּא בְ֭אֶחָד וּמִ֣י יְשִׁיבֶ֑נּוּ וְנַפְשׁ֖וֹ אִוְּתָ֣ה וַיָּֽעַשׂ׃
+TOK: 0:וְה֣וּא 1:בְ֭אֶחָד 2:וּמִ֣י 3:יְשִׁיבֶ֑נּוּ 4:וְנַפְשׁ֖וֹ 5:אִוְּתָ֣ה 6:וַיָּֽעַשׂ׃
+EN: But He#0 is unchangeable, and who can oppose Him? He#1 does what He#2 desires.
+g 2 = and who
+g 3 = can oppose Him
+g 4 = what He
+g 5 = desires
+g 6 = He#1 does
+g 0 = But He
+g 1 = unchangeable
+t is = English adds a copula to the Hebrew description “in one”
+
+@ 23:14
+HE: כִּ֭י יַשְׁלִ֣ים חֻקִּ֑י וְכָהֵ֖נָּה רַבּ֣וֹת עִמּֽוֹ׃
+TOK: 0:כִּ֭י 1:יַשְׁלִ֣ים 2:חֻקִּ֑י 3:וְכָהֵ֖נָּה 4:רַבּ֣וֹת 5:עִמּֽוֹ׃
+EN: For He#0 carries out His decree against me, and He#1 has many such plans.
+g 0 = For
+g 1 = He#0 carries out
+g 4 = many
+g 2 = decree against me
+g 3 = and + such
+g 5 = He#1 has
+t His = the possessive is supplied for the one who executes the decree while the Hebrew suffix is “my”
+t plans = English supplies a noun for the Hebrew comparison “such things”
+
+@ 23:15
+HE: עַל־כֵּ֭ן מִפָּנָ֣יו אֶבָּהֵ֑ל אֶ֝תְבּוֹנֵ֗ן וְאֶפְחַ֥ד מִמֶּֽנּוּ׃
+TOK: 0:עַל־ 1:כֵּ֭ן 2:מִפָּנָ֣יו 3:אֶבָּהֵ֑ל 4:אֶ֝תְבּוֹנֵ֗ן 5:וְאֶפְחַ֥ד 6:מִמֶּֽנּוּ׃
+EN: Therefore I#0 am terrified in His presence; when I#1 consider this, I#2 fear Him.
+g 2 = in His presence
+g 3 = I#0 am terrified
+g 5 = I#2 fear
+g 6 = Him
+g 0 1 = Therefore
+g 4 = when I consider
+t this = the object of “consider” is supplied from the prior statement
+
+@ 23:16
+HE: וְ֭אֵל הֵרַ֣ךְ לִבִּ֑י וְ֝שַׁדַּ֗י הִבְהִילָֽנִי׃
+TOK: 0:וְ֭אֵל 1:הֵרַ֣ךְ 2:לִבִּ֑י 3:וְ֝שַׁדַּ֗י 4:הִבְהִילָֽנִי׃
+EN: God has#0 made my heart faint; the Almighty has#1 terrified me.
+g 0 = God
+g 3 = the Almighty
+g 4 = has#1 terrified me
+g 1 = has#0 made + faint
+g 2 = my heart
+
+@ 23:17
+HE: כִּֽי־לֹ֣א נִ֭צְמַתִּי מִפְּנֵי־חֹ֑שֶׁךְ וּ֝מִפָּנַ֗י כִּסָּה־אֹֽפֶל׃
+TOK: 0:כִּֽי־ 1:לֹ֣א 2:נִ֭צְמַתִּי 3:מִפְּנֵי־ 4:חֹ֑שֶׁךְ 5:וּ֝מִפָּנַ֗י 6:כִּסָּה־ 7:אֹֽפֶל׃
+EN: Yet I am not silenced by#0 the#0 darkness#0, by#1 the#1 thick darkness#1 that covers my face.
+g 0 = Yet
+g 3 = by#0
+g 4 = the#0 darkness
+g 6 = that covers
+g 1 = not
+g 2 = I am + silenced
+g 5 = by#1 + my face
+g 7 = the#1 thick darkness

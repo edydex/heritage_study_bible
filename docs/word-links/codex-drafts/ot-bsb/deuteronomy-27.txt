@@ -1,0 +1,472 @@
+# Old Testament BSB review: Deuteronomy 27
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 27:1
+HE: וַיְצַ֤ו מֹשֶׁה֙ וְזִקְנֵ֣י יִשְׂרָאֵ֔ל אֶת־הָעָ֖ם לֵאמֹ֑ר שָׁמֹר֙ אֶת־כָּל־הַמִּצְוָ֔ה אֲשֶׁ֧ר אָנֹכִ֛י מְצַוֶּ֥ה אֶתְכֶ֖ם הַיּֽוֹם׃
+TOK: 0:וַיְצַ֤ו 1:מֹשֶׁה֙ 2:וְזִקְנֵ֣י 3:יִשְׂרָאֵ֔ל 4:אֶת־ 5:הָעָ֖ם 6:לֵאמֹ֑ר 7:שָׁמֹר֙ 8:אֶת־ 9:כָּל־ 10:הַמִּצְוָ֔ה 11:אֲשֶׁ֧ר 12:אָנֹכִ֛י 13:מְצַוֶּ֥ה 14:אֶתְכֶ֖ם 15:הַיּֽוֹם׃
+EN: Then Moses and the#0 elders of Israel commanded the#1 people: “Keep all the#2 commandments I am giving you today.
+g 2 = and the elders
+g 3 = of Israel
+g 5 = the#1 people
+g 7 = Keep
+g 9 = all
+g 10 = the#2 commandments
+g 12 = I
+g 13 = am giving
+g 14 = you
+g 15 = today
+g 0 = Then + commanded
+g 1 = Moses
+s 4 8 = The object markers have no English counterparts.
+s 6 = BSB introduces the command without a separate speech verb.
+s 11 = BSB leaves the relative marker implicit before “I am giving.”
+
+@ 27:2
+HE: וְהָיָ֗ה בַּיּוֹם֮ אֲשֶׁ֣ר תַּעַבְר֣וּ אֶת־הַיַּרְדֵּן֒ אֶל־הָאָ֕רֶץ אֲשֶׁר־יְהוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֣ן לָ֑ךְ וַהֲקֵמֹתָ֤ לְךָ֙ אֲבָנִ֣ים גְּדֹל֔וֹת וְשַׂדְתָּ֥ אֹתָ֖ם בַּשִּֽׂיד׃
+TOK: 0:וְהָיָ֗ה 1:בַּיּוֹם֮ 2:אֲשֶׁ֣ר 3:תַּעַבְר֣וּ 4:אֶת־ 5:הַיַּרְדֵּן֒ 6:אֶל־ 7:הָאָ֕רֶץ 8:אֲשֶׁר־ 9:יְהוָ֥ה 10:אֱלֹהֶ֖יךָ 11:נֹתֵ֣ן 12:לָ֑ךְ 13:וַהֲקֵמֹתָ֤ 14:לְךָ֙ 15:אֲבָנִ֣ים 16:גְּדֹל֔וֹת 17:וְשַׂדְתָּ֥ 18:אֹתָ֖ם 19:בַּשִּֽׂיד׃
+EN: And on the#0 day you#0 cross the#1 Jordan into the#2 land that the#3 LORD your God is giving you#1, set up large stones and coat them with plaster.
+g 0 = And
+g 1 = on the day
+g 3 = you#0 cross
+g 5 = the#1 Jordan
+g 6 = into
+g 7 = the#2 land
+g 8 = that
+g 9 = the#3 LORD
+g 10 = your God
+g 11 = is giving
+g 12 = you#1
+g 13 = set up
+g 15 = stones
+g 16 = large
+g 17 = and coat
+g 18 = them
+g 19 = with plaster
+s 2 = BSB leaves the relative marker implicit after “day.”
+s 4 = The object marker has no English counterpart.
+s 14 = BSB leaves the beneficiary of setting up the stones implicit.
+
+@ 27:3
+HE: וְכָתַבְתָּ֣ עֲלֵיהֶ֗ן אֶֽת־כָּל־דִּבְרֵ֛י הַתּוֹרָ֥ה הַזֹּ֖את בְּעָבְרֶ֑ךָ לְמַ֡עַן אֲשֶׁר֩ תָּבֹ֨א אֶל־הָאָ֜רֶץ אֲֽשֶׁר־יְהוָ֥ה אֱלֹהֶ֣יךָ׀ נֹתֵ֣ן לְךָ֗ אֶ֣רֶץ זָבַ֤ת חָלָב֙ וּדְבַ֔שׁ כַּאֲשֶׁ֥ר דִּבֶּ֛ר יְהוָ֥ה אֱלֹהֵֽי־אֲבֹתֶ֖יךָ לָֽךְ׃
+TOK: 0:וְכָתַבְתָּ֣ 1:עֲלֵיהֶ֗ן 2:אֶֽת־ 3:כָּל־ 4:דִּבְרֵ֛י 5:הַתּוֹרָ֥ה 6:הַזֹּ֖את 7:בְּעָבְרֶ֑ךָ 8:לְמַ֡עַן 9:אֲשֶׁר֩ 10:תָּבֹ֨א 11:אֶל־ 12:הָאָ֜רֶץ 13:אֲֽשֶׁר־ 14:יְהוָ֥ה 15:אֱלֹהֶ֣יךָ׀ 16:נֹתֵ֣ן 17:לְךָ֗ 18:אֶ֣רֶץ 19:זָבַ֤ת 20:חָלָב֙ 21:וּדְבַ֔שׁ 22:כַּאֲשֶׁ֥ר 23:דִּבֶּ֛ר 24:יְהוָ֥ה 25:אֱלֹהֵֽי־ 26:אֲבֹתֶ֖יךָ 27:לָֽךְ׃
+EN: Write on them all the#0 words of#0 this law when you#0 have crossed over to enter the#1 land#0 that the#2 LORD#0 your#0 God#0 is giving you#1, a land#1 flowing with milk and honey, just as the#3 LORD#1, the#4 God#1 of#1 your#1 fathers, has promised you#2.
+g 0 = Write
+g 1 = on them
+g 3 = all
+g 4 = the#0 words
+g 7 = when you have crossed over
+g 12 = the#1 land
+g 13 = that
+g 14 = the#2 LORD
+g 15 = your#0 God
+g 16 = is giving
+g 17 = you#1
+g 18 = a land
+g 19 = flowing
+g 20 = with milk
+g 21 = and honey
+g 22 = just as
+g 24 = the#3 LORD
+g 25 = the#4 God
+g 26 = of#1 your fathers
+g 5 = of#0 + law
+g 6 = this
+g 8 = to
+g 10 = enter
+g 23 = has promised
+g 27 = you#2
+s 2 = The object marker has no English counterpart.
+s 9 = BSB expresses the purpose through the preceding marker.
+s 11 = BSB uses “enter” with a direct object.
+
+@ 27:4
+HE: וְהָיָה֮ בְּעָבְרְכֶ֣ם אֶת־הַיַּרְדֵּן֒ תָּקִ֜ימוּ אֶת־הָאֲבָנִ֣ים הָאֵ֗לֶּה אֲשֶׁ֨ר אָנֹכִ֜י מְצַוֶּ֥ה אֶתְכֶ֛ם הַיּ֖וֹם בְּהַ֣ר עֵיבָ֑ל וְשַׂדְתָּ֥ אוֹתָ֖ם בַּשִּֽׂיד׃
+TOK: 0:וְהָיָה֮ 1:בְּעָבְרְכֶ֣ם 2:אֶת־ 3:הַיַּרְדֵּן֒ 4:תָּקִ֜ימוּ 5:אֶת־ 6:הָאֲבָנִ֣ים 7:הָאֵ֗לֶּה 8:אֲשֶׁ֨ר 9:אָנֹכִ֜י 10:מְצַוֶּ֥ה 11:אֶתְכֶ֛ם 12:הַיּ֖וֹם 13:בְּהַ֣ר 14:עֵיבָ֑ל 15:וְשַׂדְתָּ֥ 16:אוֹתָ֖ם 17:בַּשִּֽׂיד׃
+EN: And when you#0 have crossed the Jordan, you#1 are#0 to#0 set up these stones on Mount Ebal, as I am commanding you#2 today, and you#3 are#1 to#1 coat them with plaster.
+g 0 = And
+g 1 = when you have crossed
+g 3 = the Jordan
+g 4 = you#1 are to set up
+g 6 = stones
+g 7 = these
+g 8 = as
+g 9 = I
+g 13 = on Mount
+g 14 = Ebal
+g 15 = and you are to coat
+g 16 = them
+g 17 = with plaster
+g 10 = am commanding
+g 11 = you#2
+g 12 = today
+s 2 5 = The object markers have no English counterparts.
+
+@ 27:5
+HE: וּבָנִ֤יתָ שָּׁם֙ מִזְבֵּ֔חַ לַיהוָ֖ה אֱלֹהֶ֑יךָ מִזְבַּ֣ח אֲבָנִ֔ים לֹא־תָנִ֥יף עֲלֵיהֶ֖ם בַּרְזֶֽל׃
+TOK: 0:וּבָנִ֤יתָ 1:שָּׁם֙ 2:מִזְבֵּ֔חַ 3:לַיהוָ֖ה 4:אֱלֹהֶ֑יךָ 5:מִזְבַּ֣ח 6:אֲבָנִ֔ים 7:לֹא־ 8:תָנִ֥יף 9:עֲלֵיהֶ֖ם 10:בַּרְזֶֽל׃
+EN: Moreover, you are to#0 build there an#0 altar#0 to#1 the LORD your God, an#1 altar#1 of stones. You must not use any iron tool on them.
+g 0 = Moreover, you are to build
+g 1 = there
+g 2 = an#0 altar
+g 3 = to#1 the LORD
+g 4 = your God
+g 9 = on them
+g 10 = any iron tool
+g 5 = an#1 altar
+g 6 = of stones
+g 7 = not
+g 8 = You must + use
+
+@ 27:6
+HE: אֲבָנִ֤ים שְׁלֵמוֹת֙ תִּבְנֶ֔ה אֶת־מִזְבַּ֖ח יְהוָ֣ה אֱלֹהֶ֑יךָ וְהַעֲלִ֤יתָ עָלָיו֙ עוֹלֹ֔ת לַיהוָ֖ה אֱלֹהֶֽיךָ׃
+TOK: 0:אֲבָנִ֤ים 1:שְׁלֵמוֹת֙ 2:תִּבְנֶ֔ה 3:אֶת־ 4:מִזְבַּ֖ח 5:יְהוָ֣ה 6:אֱלֹהֶ֑יךָ 7:וְהַעֲלִ֤יתָ 8:עָלָיו֙ 9:עוֹלֹ֔ת 10:לַיהוָ֖ה 11:אֱלֹהֶֽיךָ׃
+EN: You shall build the#0 altar of the#1 LORD#0 your#0 God#0 with uncut stones and offer upon it burnt offerings to the#2 LORD#1 your#1 God#1.
+g 2 = You shall build
+g 4 = the#0 altar
+g 5 = of the LORD
+g 6 = your#0 God
+g 7 = and offer
+g 8 = upon it
+g 9 = burnt offerings
+g 10 = to the LORD
+g 11 = your#1 God
+g 0 = with + stones
+g 1 = uncut
+s 3 = The object marker has no English counterpart.
+
+@ 27:7
+HE: וְזָבַחְתָּ֥ שְׁלָמִ֖ים וְאָכַ֣לְתָּ שָּׁ֑ם וְשָׂ֣מַחְתָּ֔ לִפְנֵ֖י יְהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:וְזָבַחְתָּ֥ 1:שְׁלָמִ֖ים 2:וְאָכַ֣לְתָּ 3:שָּׁ֑ם 4:וְשָׂ֣מַחְתָּ֔ 5:לִפְנֵ֖י 6:יְהוָ֥ה 7:אֱלֹהֶֽיךָ׃
+EN: There you are to sacrifice your#0 peace offerings, eating them and rejoicing in the#0 presence of the#1 LORD your#1 God.
+g 0 = you are to sacrifice
+g 1 = peace offerings
+g 3 = There
+g 4 = and rejoicing
+g 5 = in the presence
+g 6 = of the LORD
+g 7 = your#1 God
+g 2 = eating
+t them = BSB supplies the object of the eating verb.
+t your#0 = BSB supplies the first possessive.
+
+@ 27:8
+HE: וְכָתַבְתָּ֣ עַל־הָאֲבָנִ֗ים אֶֽת־כָּל־דִּבְרֵ֛י הַתּוֹרָ֥ה הַזֹּ֖את בַּאֵ֥ר הֵיטֵֽב׃
+TOK: 0:וְכָתַבְתָּ֣ 1:עַל־ 2:הָאֲבָנִ֗ים 3:אֶֽת־ 4:כָּל־ 5:דִּבְרֵ֛י 6:הַתּוֹרָ֥ה 7:הַזֹּ֖את 8:בַּאֵ֥ר 9:הֵיטֵֽב׃
+EN: And you shall write distinctly upon these stones all the words of this law.”
+g 0 = And you shall write
+g 1 = upon
+g 4 = all
+g 5 = the words
+g 2 = stones
+g 6 = of + law
+g 7 = this
+g 8 9 = distinctly
+s 3 = The object marker has no English counterpart.
+t these = BSB supplies the first demonstrative.
+
+@ 27:9
+HE: וַיְדַבֵּ֤ר מֹשֶׁה֙ וְהַכֹּהֲנִ֣ים הַלְוִיִּ֔ם אֶ֥ל כָּל־יִשְׂרָאֵ֖ל לֵאמֹ֑ר הַסְכֵּ֤ת׀ וּשְׁמַע֙ יִשְׂרָאֵ֔ל הַיּ֤וֹם הַזֶּה֙ נִהְיֵ֣יתָֽ לְעָ֔ם לַיהוָ֖ה אֱלֹהֶֽיךָ׃
+TOK: 0:וַיְדַבֵּ֤ר 1:מֹשֶׁה֙ 2:וְהַכֹּהֲנִ֣ים 3:הַלְוִיִּ֔ם 4:אֶ֥ל 5:כָּל־ 6:יִשְׂרָאֵ֖ל 7:לֵאמֹ֑ר 8:הַסְכֵּ֤ת׀ 9:וּשְׁמַע֙ 10:יִשְׂרָאֵ֔ל 11:הַיּ֤וֹם 12:הַזֶּה֙ 13:נִהְיֵ֣יתָֽ 14:לְעָ֔ם 15:לַיהוָ֖ה 16:אֱלֹהֶֽיךָ׃
+EN: Then Moses and#0 the#0 Levitical priests spoke to all Israel#0: “Be silent, O Israel#1, and#1 listen! This day you have become the#1 people of the#2 LORD your God.
+g 4 = to
+g 5 = all
+g 6 = Israel#0
+g 8 = Be silent
+g 9 = and#1 listen
+g 10 = O Israel
+g 11 = day
+g 12 = This
+g 13 = you have become
+g 14 = the#1 people
+g 15 = of the LORD
+g 16 = your God
+g 0 = Then + spoke
+g 1 = Moses
+g 2 = and#0 the + priests
+g 3 = Levitical
+s 7 = BSB introduces the speech without a separate speech verb.
+
+@ 27:10
+HE: וְשָׁ֣מַעְתָּ֔ בְּק֖וֹל יְהוָ֣ה אֱלֹהֶ֑יךָ וְעָשִׂ֤יתָ אֶת־מִצְוֺתָו֙ וְאֶת־חֻקָּ֔יו אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּֽוֹם׃
+TOK: 0:וְשָׁ֣מַעְתָּ֔ 1:בְּק֖וֹל 2:יְהוָ֣ה 3:אֱלֹהֶ֑יךָ 4:וְעָשִׂ֤יתָ 5:אֶת־ 6:מִצְוֺתָו֙ 7:וְאֶת־ 8:חֻקָּ֔יו 9:אֲשֶׁ֛ר 10:אָנֹכִ֥י 11:מְצַוְּךָ֖ 12:הַיּֽוֹם׃
+EN: You shall therefore obey the#0 voice of the#1 LORD your God and#0 follow His commandments and#1 statutes I am giving you today.”
+g 0 = You shall therefore obey
+g 1 = the#0 voice
+g 2 = of the LORD
+g 3 = your God
+g 4 = and#0 follow
+g 6 = His commandments
+g 7 = and#1
+g 8 = statutes
+g 10 = I
+g 11 = am giving you
+g 12 = today
+s 5 = The object marker has no English counterpart.
+s 9 = BSB leaves the relative marker implicit after the instructions.
+
+@ 27:11
+HE: וַיְצַ֤ו מֹשֶׁה֙ אֶת־הָעָ֔ם בַּיּ֥וֹם הַה֖וּא לֵאמֹֽר׃
+TOK: 0:וַיְצַ֤ו 1:מֹשֶׁה֙ 2:אֶת־ 3:הָעָ֔ם 4:בַּיּ֥וֹם 5:הַה֖וּא 6:לֵאמֹֽר׃
+EN: On that day Moses commanded the people:
+g 0 = commanded
+g 1 = Moses
+g 3 = the people
+g 4 = On + day
+g 5 = that
+s 2 = The object marker has no English counterpart.
+s 6 = BSB introduces the speech without a separate speech verb.
+
+@ 27:12
+HE: אֵ֠לֶּה יַֽעַמְד֞וּ לְבָרֵ֤ךְ אֶת־הָעָם֙ עַל־הַ֣ר גְּרִזִ֔ים בְּעָבְרְכֶ֖ם אֶת־הַיַּרְדֵּ֑ן שִׁמְעוֹן֙ וְלֵוִ֣י וִֽיהוּדָ֔ה וְיִשָּׂשכָ֖ר וְיוֹסֵ֥ף וּבִנְיָמִֽן׃
+TOK: 0:אֵ֠לֶּה 1:יַֽעַמְד֞וּ 2:לְבָרֵ֤ךְ 3:אֶת־ 4:הָעָם֙ 5:עַל־ 6:הַ֣ר 7:גְּרִזִ֔ים 8:בְּעָבְרְכֶ֖ם 9:אֶת־ 10:הַיַּרְדֵּ֑ן 11:שִׁמְעוֹן֙ 12:וְלֵוִ֣י 13:וִֽיהוּדָ֔ה 14:וְיִשָּׂשכָ֖ר 15:וְיוֹסֵ֥ף 16:וּבִנְיָמִֽן׃
+EN: “When you have crossed the#0 Jordan, these tribes shall stand on Mount Gerizim to bless the#1 people: Simeon, Levi, Judah, Issachar, Joseph, and Benjamin.
+g 1 = shall stand
+g 2 = to bless
+g 4 = the#1 people
+g 5 = on
+g 6 = Mount
+g 7 = Gerizim
+g 8 = When you have crossed
+g 10 = the#0 Jordan
+g 11 = Simeon
+g 12 = Levi
+g 13 = Judah
+g 14 = Issachar
+g 15 = Joseph
+g 16 = and Benjamin
+g 0 = these
+s 3 9 = The object markers have no English counterparts.
+t tribes = BSB supplies the noun underlying the demonstrative.
+
+@ 27:13
+HE: וְאֵ֛לֶּה יַֽעַמְד֥וּ עַל־הַקְּלָלָ֖ה בְּהַ֣ר עֵיבָ֑ל רְאוּבֵן֙ גָּ֣ד וְאָשֵׁ֔ר וּזְבוּלֻ֖ן דָּ֥ן וְנַפְתָּלִֽי׃
+TOK: 0:וְאֵ֛לֶּה 1:יַֽעַמְד֥וּ 2:עַל־ 3:הַקְּלָלָ֖ה 4:בְּהַ֣ר 5:עֵיבָ֑ל 6:רְאוּבֵן֙ 7:גָּ֣ד 8:וְאָשֵׁ֔ר 9:וּזְבוּלֻ֖ן 10:דָּ֥ן 11:וְנַפְתָּלִֽי׃
+EN: And these tribes shall stand on Mount Ebal to deliver the curse: Reuben, Gad, Asher, Zebulun, Dan, and Naphtali.
+g 1 = shall stand
+g 2 = to
+g 4 = on Mount
+g 5 = Ebal
+g 6 = Reuben
+g 7 = Gad
+g 8 = Asher
+g 9 = Zebulun
+g 10 = Dan
+g 11 = and Naphtali
+g 0 = And these
+g 3 = the curse
+t tribes = BSB supplies the noun underlying the demonstrative.
+t deliver = BSB supplies the verb governing “the curse.”
+
+@ 27:14
+HE: וְעָנ֣וּ הַלְוִיִּ֗ם וְאָ֥מְר֛וּ אֶל־כָּל־אִ֥ישׁ יִשְׂרָאֵ֖ל ק֥וֹל רָֽם׃
+TOK: 0:וְעָנ֣וּ 1:הַלְוִיִּ֗ם 2:וְאָ֥מְר֛וּ 3:אֶל־ 4:כָּל־ 5:אִ֥ישׁ 6:יִשְׂרָאֵ֖ל 7:ק֥וֹל 8:רָֽם׃
+EN: Then the Levites shall proclaim in a loud voice to every Israelite:
+g 1 = the Levites
+g 3 = to
+g 4 = every
+g 0 = Then
+g 2 = shall proclaim
+g 5 6 = Israelite
+g 7 = in a + voice
+g 8 = loud
+
+@ 27:15
+HE: אָר֣וּר הָאִ֡ישׁ אֲשֶׁ֣ר יַעֲשֶׂה֩ פֶ֨סֶל וּמַסֵּכָ֜ה תּוֹעֲבַ֣ת יְהוָ֗ה מַעֲשֵׂ֛ה יְדֵ֥י חָרָ֖שׁ וְשָׂ֣ם בַּסָּ֑תֶר וְעָנ֧וּ כָל־הָעָ֛ם וְאָמְר֖וּ אָמֵֽן׃
+TOK: 0:אָר֣וּר 1:הָאִ֡ישׁ 2:אֲשֶׁ֣ר 3:יַעֲשֶׂה֩ 4:פֶ֨סֶל 5:וּמַסֵּכָ֜ה 6:תּוֹעֲבַ֣ת 7:יְהוָ֗ה 8:מַעֲשֵׂ֛ה 9:יְדֵ֥י 10:חָרָ֖שׁ 11:וְשָׂ֣ם 12:בַּסָּ֑תֶר 13:וְעָנ֧וּ 14:כָל־ 15:הָעָ֛ם 16:וְאָמְר֖וּ 17:אָמֵֽן׃
+EN: ‘Cursed is the#0 man who makes a#0 carved idol or molten image—an abomination to the#1 LORD, the#2 work of#0 the#3 hands of#1 a#1 craftsman—and sets it up in secret.’   And let all the#4 people say, ‘Amen!’
+g 0 = Cursed is
+g 1 = the#0 man
+g 2 = who
+g 3 = makes
+g 4 = a#0 carved idol
+g 5 = or molten image
+g 6 = an abomination
+g 7 = to the LORD
+g 10 = of#1 a craftsman
+g 12 = in secret
+g 15 = the#4 people
+g 17 = Amen
+g 8 = the#2 work
+g 9 = of#0 the hands
+g 11 = and sets + up
+g 13 = And + let + say
+g 14 = all
+s 16 = BSB states “answer and say” with a single speech verb.
+t it = BSB supplies the object of setting up.
+
+@ 27:16
+HE: אָר֕וּר מַקְלֶ֥ה אָבִ֖יו וְאִמּ֑וֹ וְאָמַ֥ר כָּל־הָעָ֖ם אָמֵֽן׃
+TOK: 0:אָר֕וּר 1:מַקְלֶ֥ה 2:אָבִ֖יו 3:וְאִמּ֑וֹ 4:וְאָמַ֥ר 5:כָּל־ 6:הָעָ֖ם 7:אָמֵֽן׃
+EN: ‘Cursed is he who dishonors his father or mother.’   And let all the people say, ‘Amen!’
+g 0 = Cursed is
+g 1 = he who dishonors
+g 2 = his father
+g 3 = or mother
+g 6 = the people
+g 7 = Amen
+g 4 = And let + say
+g 5 = all
+
+@ 27:17
+HE: אָר֕וּר מַסִּ֖יג גְּב֣וּל רֵעֵ֑הוּ וְאָמַ֥ר כָּל־הָעָ֖ם אָמֵֽן׃
+TOK: 0:אָר֕וּר 1:מַסִּ֖יג 2:גְּב֣וּל 3:רֵעֵ֑הוּ 4:וְאָמַ֥ר 5:כָּל־ 6:הָעָ֖ם 7:אָמֵֽן׃
+EN: ‘Cursed is he who moves his neighbor’s boundary stone.’   And let all the people say, ‘Amen!’
+g 0 = Cursed is
+g 1 = he who moves
+g 2 = boundary stone
+g 3 = his neighbor’s
+g 6 = the people
+g 7 = Amen
+g 4 = And let + say
+g 5 = all
+
+@ 27:18
+HE: אָר֕וּר מַשְׁגֶּ֥ה עִוֵּ֖ר בַּדָּ֑רֶךְ וְאָמַ֥ר כָּל־הָעָ֖ם אָמֵֽן׃
+TOK: 0:אָר֕וּר 1:מַשְׁגֶּ֥ה 2:עִוֵּ֖ר 3:בַּדָּ֑רֶךְ 4:וְאָמַ֥ר 5:כָּל־ 6:הָעָ֖ם 7:אָמֵֽן׃
+EN: ‘Cursed is he who lets a blind man wander in the#0 road.’   And let all the#1 people say, ‘Amen!’
+g 0 = Cursed is
+g 3 = in the road
+g 6 = the#1 people
+g 7 = Amen
+g 1 = he who lets + wander
+g 2 = a blind man
+g 4 = And let + say
+g 5 = all
+
+@ 27:19
+HE: אָר֗וּר מַטֶּ֛ה מִשְׁפַּ֥ט גֵּר־יָת֖וֹם וְאַלְמָנָ֑ה וְאָמַ֥ר כָּל־הָעָ֖ם אָמֵֽן׃
+TOK: 0:אָר֗וּר 1:מַטֶּ֛ה 2:מִשְׁפַּ֥ט 3:גֵּר־ 4:יָת֖וֹם 5:וְאַלְמָנָ֑ה 6:וְאָמַ֥ר 7:כָּל־ 8:הָעָ֖ם 9:אָמֵֽן׃
+EN: ‘Cursed is he who withholds justice from the#0 foreigner, the#1 fatherless, or the#2 widow.’   And let all the#3 people say, ‘Amen!’
+g 0 = Cursed is
+g 1 = he who withholds
+g 2 = justice
+g 3 = from the foreigner
+g 4 = the#1 fatherless
+g 5 = or the widow
+g 8 = the#3 people
+g 9 = Amen
+g 6 = And let + say
+g 7 = all
+
+@ 27:20
+HE: אָר֗וּר שֹׁכֵב֙ עִם־אֵ֣שֶׁת אָבִ֔יו כִּ֥י גִלָּ֖ה כְּנַ֣ף אָבִ֑יו וְאָמַ֥ר כָּל־הָעָ֖ם אָמֵֽן׃
+TOK: 0:אָר֗וּר 1:שֹׁכֵב֙ 2:עִם־ 3:אֵ֣שֶׁת 4:אָבִ֔יו 5:כִּ֥י 6:גִלָּ֖ה 7:כְּנַ֣ף 8:אָבִ֑יו 9:וְאָמַ֥ר 10:כָּל־ 11:הָעָ֖ם 12:אָמֵֽן׃
+EN: ‘Cursed is he#0 who sleeps with his#0 father’s#0 wife, for he#1 has violated his#1 father’s#1 marriage bed.’   And let all the people say, ‘Amen!’
+g 0 = Cursed is
+g 1 = he#0 who sleeps
+g 2 = with
+g 3 = wife
+g 4 = his#0 father’s
+g 5 = for
+g 6 = he#1 has violated
+g 7 = marriage bed
+g 8 = his#1 father’s
+g 11 = the people
+g 12 = Amen
+g 9 = And let + say
+g 10 = all
+
+@ 27:21
+HE: אָר֕וּר שֹׁכֵ֖ב עִם־כָּל־בְּהֵמָ֑ה וְאָמַ֥ר כָּל־הָעָ֖ם אָמֵֽן׃
+TOK: 0:אָר֕וּר 1:שֹׁכֵ֖ב 2:עִם־ 3:כָּל־ 4:בְּהֵמָ֑ה 5:וְאָמַ֥ר 6:כָּל־ 7:הָעָ֖ם 8:אָמֵֽן׃
+EN: ‘Cursed is he who lies with any animal.’   And let all the people say, ‘Amen!’
+g 0 = Cursed is
+g 1 = he who lies
+g 2 = with
+g 3 = any
+g 4 = animal
+g 7 = the people
+g 8 = Amen
+g 5 = And let + say
+g 6 = all
+
+@ 27:22
+HE: אָר֗וּר שֹׁכֵב֙ עִם־אֲחֹת֔וֹ בַּת־אָבִ֖יו א֣וֹ בַת־אִמּ֑וֹ וְאָמַ֥ר כָּל־הָעָ֖ם אָמֵֽן׃
+TOK: 0:אָר֗וּר 1:שֹׁכֵב֙ 2:עִם־ 3:אֲחֹת֔וֹ 4:בַּת־ 5:אָבִ֖יו 6:א֣וֹ 7:בַת־ 8:אִמּ֑וֹ 9:וְאָמַ֥ר 10:כָּל־ 11:הָעָ֖ם 12:אָמֵֽן׃
+EN: ‘Cursed is he who sleeps with his#0 sister, the#0 daughter#0 of#0 his#1 father or the#1 daughter#1 of#1 his#2 mother.’   And let all the#2 people say, ‘Amen!’
+g 0 = Cursed is
+g 1 = he who sleeps
+g 2 = with
+g 3 = his#0 sister
+g 6 = or
+g 11 = the#2 people
+g 12 = Amen
+g 4 = the#0 daughter
+g 5 = of#0 his father
+g 7 = the#1 daughter
+g 8 = of#1 his mother
+g 9 = And let + say
+g 10 = all
+
+@ 27:23
+HE: אָר֕וּר שֹׁכֵ֖ב עִם־חֹֽתַנְתּ֑וֹ וְאָמַ֥ר כָּל־הָעָ֖ם אָמֵֽן׃
+TOK: 0:אָר֕וּר 1:שֹׁכֵ֖ב 2:עִם־ 3:חֹֽתַנְתּ֑וֹ 4:וְאָמַ֥ר 5:כָּל־ 6:הָעָ֖ם 7:אָמֵֽן׃
+EN: ‘Cursed is he who sleeps with his mother-in-law.’   And let all the people say, ‘Amen!’
+g 0 = Cursed is
+g 1 = he who sleeps
+g 2 = with
+g 3 = his mother-in-law
+g 6 = the people
+g 7 = Amen
+g 4 = And let + say
+g 5 = all
+
+@ 27:24
+HE: אָר֕וּר מַכֵּ֥ה רֵעֵ֖הוּ בַּסָּ֑תֶר וְאָמַ֥ר כָּל־הָעָ֖ם אָמֵֽן׃
+TOK: 0:אָר֕וּר 1:מַכֵּ֥ה 2:רֵעֵ֖הוּ 3:בַּסָּ֑תֶר 4:וְאָמַ֥ר 5:כָּל־ 6:הָעָ֖ם 7:אָמֵֽן׃
+EN: ‘Cursed is he who strikes down his neighbor in secret.’   And let all the people say, ‘Amen!’
+g 0 = Cursed is
+g 1 = he who strikes down
+g 2 = his neighbor
+g 3 = in secret
+g 6 = the people
+g 7 = Amen
+g 4 = And let + say
+g 5 = all
+
+@ 27:25
+HE: אָרוּר֙ לֹקֵ֣חַ שֹׁ֔חַד לְהַכּ֥וֹת נֶ֖פֶשׁ דָּ֣ם נָקִ֑י וְאָמַ֥ר כָּל־הָעָ֖ם אָמֵֽן׃
+TOK: 0:אָרוּר֙ 1:לֹקֵ֣חַ 2:שֹׁ֔חַד 3:לְהַכּ֥וֹת 4:נֶ֖פֶשׁ 5:דָּ֣ם 6:נָקִ֑י 7:וְאָמַ֥ר 8:כָּל־ 9:הָעָ֖ם 10:אָמֵֽן׃
+EN: ‘Cursed is he who accepts a bribe to kill an innocent person.’   And let all the people say, ‘Amen!’
+g 0 = Cursed is
+g 1 = he who accepts
+g 2 = a bribe
+g 3 = to kill
+g 9 = the people
+g 10 = Amen
+g 4 = person
+g 6 = an innocent
+g 7 = And let + say
+g 8 = all
+s 5 = BSB gives the person as the direct object, without stating the Hebrew reference to blood.
+
+@ 27:26
+HE: אָר֗וּר אֲשֶׁ֧ר לֹא־יָקִ֛ים אֶת־דִּבְרֵ֥י הַתּוֹרָֽה־הַזֹּ֖את לַעֲשׂ֣וֹת אוֹתָ֑ם וְאָמַ֥ר כָּל־הָעָ֖ם אָמֵֽן׃
+TOK: 0:אָר֗וּר 1:אֲשֶׁ֧ר 2:לֹא־ 3:יָקִ֛ים 4:אֶת־ 5:דִּבְרֵ֥י 6:הַתּוֹרָֽה־ 7:הַזֹּ֖את 8:לַעֲשׂ֣וֹת 9:אוֹתָ֑ם 10:וְאָמַ֥ר 11:כָּל־ 12:הָעָ֖ם 13:אָמֵֽן׃
+EN: ‘Cursed is he who does not put the#0 words of this law into practice.’   And let all the#1 people say, ‘Amen!’
+g 0 = Cursed is
+g 1 = he who
+g 5 = the#0 words
+g 8 = into practice
+g 12 = the#1 people
+g 13 = Amen
+g 2 = not
+g 3 = does + put
+g 6 = of + law
+g 7 = this
+g 10 = And let + say
+g 11 = all
+s 4 = The object marker has no English counterpart.
+s 9 = BSB states the object only once in its single construction.

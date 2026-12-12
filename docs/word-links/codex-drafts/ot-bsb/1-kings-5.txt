@@ -1,0 +1,398 @@
+# Old Testament BSB review: 1 Kings 5
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 5:1
+HE: וַ֠יִּשְׁלַח חִירָ֨ם מֶֽלֶךְ־צ֤וֹר אֶת־עֲבָדָיו֙ אֶל־שְׁלֹמֹ֔ה כִּ֣י שָׁמַ֔ע כִּ֥י אֹת֛וֹ מָשְׁח֥וּ לְמֶ֖לֶךְ תַּ֣חַת אָבִ֑יהוּ כִּ֣י אֹהֵ֗ב הָיָ֥ה חִירָ֛ם לְדָוִ֖ד כָּל־הַיָּמִֽים׃
+TOK: 0:וַ֠יִּשְׁלַח 1:חִירָ֨ם 2:מֶֽלֶךְ־ 3:צ֤וֹר 4:אֶת־ 5:עֲבָדָיו֙ 6:אֶל־ 7:שְׁלֹמֹ֔ה 8:כִּ֣י 9:שָׁמַ֔ע 10:כִּ֥י 11:אֹת֛וֹ 12:מָשְׁח֥וּ 13:לְמֶ֖לֶךְ 14:תַּ֣חַת 15:אָבִ֑יהוּ 16:כִּ֣י 17:אֹהֵ֗ב 18:הָיָ֥ה 19:חִירָ֛ם 20:לְדָוִ֖ד 21:כָּל־ 22:הַיָּמִֽים׃
+EN: Now when Hiram#0 king#0 of#0 Tyre heard that Solomon#0 had#0 been#0 anointed king#1 in his father’s place, he sent envoys to Solomon#1; for Hiram#1 had#1 always been#1 a friend of#1 David.
+g 2 = king#0
+g 3 = of#0 Tyre
+g 5 = envoys
+g 6 = to
+g 7 = Solomon#1
+g 10 = that
+g 12 = had#0 been anointed
+g 13 = king#1
+g 16 = for
+g 17 = a friend
+g 19 = Hiram#1
+g 20 = of#1 David
+g 0 = Now + he sent
+g 1 = Hiram#0
+g 8 9 = when + heard
+g 11 = Solomon#0
+g 14 = in + place
+g 15 = his father’s
+g 18 = had#1 + been#1
+g 21 22 = always
+s 4 = The direct-object marker has no separate English word.
+
+@ 5:2
+HE: וַיִּשְׁלַ֣ח שְׁלֹמֹ֔ה אֶל־חִירָ֖ם לֵאמֹֽר׃
+TOK: 0:וַיִּשְׁלַ֣ח 1:שְׁלֹמֹ֔ה 2:אֶל־ 3:חִירָ֖ם 4:לֵאמֹֽר׃
+EN: And Solomon relayed this message to Hiram:
+g 0 = And + relayed
+g 1 = Solomon
+g 2 = to
+g 3 = Hiram
+s 4 = English opens the message after the sending verb.
+t this message = English supplies a nominal object for the act of relaying.
+
+@ 5:3
+HE: אַתָּ֨ה יָדַ֜עְתָּ אֶת־דָּוִ֣ד אָבִ֗י כִּ֣י לֹ֤א יָכֹל֙ לִבְנ֣וֹת בַּ֗יִת לְשֵׁם֙ יְהוָ֣ה אֱלֹהָ֔יו מִפְּנֵ֥י הַמִּלְחָמָ֖ה אֲשֶׁ֣ר סְבָבֻ֑הוּ עַ֤ד תֵּת־יְהוָה֙ אֹתָ֔ם תַּ֖חַת כַּפּ֥וֹת רגלו׃
+TOK: 0:אַתָּ֨ה 1:יָדַ֜עְתָּ 2:אֶת־ 3:דָּוִ֣ד 4:אָבִ֗י 5:כִּ֣י 6:לֹ֤א 7:יָכֹל֙ 8:לִבְנ֣וֹת 9:בַּ֗יִת 10:לְשֵׁם֙ 11:יְהוָ֣ה 12:אֱלֹהָ֔יו 13:מִפְּנֵ֥י 14:הַמִּלְחָמָ֖ה 15:אֲשֶׁ֣ר 16:סְבָבֻ֑הוּ 17:עַ֤ד 18:תֵּת־ 19:יְהוָה֙ 20:אֹתָ֔ם 21:תַּ֖חַת 22:כַּפּ֥וֹת 23:רגלו׃
+EN: “As you are well aware, due to the#0 wars waged on all sides against my father David, he could not build a house for the#1 Name of the#2 LORD#0 his#0 God until the#3 LORD#1 had put his#1 enemies under his#2 feet.
+g 1 = are well aware
+g 3 = David
+g 6 = not
+g 7 = he could
+g 8 = build
+g 9 = a house
+g 10 = for the Name
+g 11 = of the LORD
+g 12 = his#0 God
+g 13 = due to
+g 17 = until
+g 18 = had put
+g 19 = the#3 LORD
+g 0 = you
+g 4 = my father
+g 14 = the#0 wars
+g 16 = on all sides against
+g 20 = enemies
+g 21 = under
+g 22 23 = his#2 feet
+s 2 = The direct-object marker has no separate English word.
+s 5 = The English clause order makes the causal relation explicit separately.
+s 15 = English compresses the relative clause into an account of warfare.
+t As = English supplies the connective before the awareness clause.
+t waged = English supplies a verb for the wars that surrounded David.
+t his#1 = English supplies the possessive for the enemies named for the object pronoun.
+
+@ 5:4
+HE: וְעַתָּ֕ה הֵנִ֨יחַ יְהוָ֧ה אֱלֹהַ֛י לִ֖י מִסָּבִ֑יב אֵ֣ין שָׂטָ֔ן וְאֵ֖ין פֶּ֥גַע רָֽע׃
+TOK: 0:וְעַתָּ֕ה 1:הֵנִ֨יחַ 2:יְהוָ֧ה 3:אֱלֹהַ֛י 4:לִ֖י 5:מִסָּבִ֑יב 6:אֵ֣ין 7:שָׂטָ֔ן 8:וְאֵ֖ין 9:פֶּ֥גַע 10:רָֽע׃
+EN: But now the LORD my God has given me rest on every side, and there is no adversary or crisis.
+g 0 = But now
+g 2 = the LORD
+g 3 = my God
+g 5 = on every side
+g 7 = adversary
+g 1 = has given + rest
+g 4 = me
+g 6 = there is no
+g 8 = or
+g 9 10 = crisis
+t and = English supplies the conjunction before the first negative assertion.
+
+@ 5:5
+HE: וְהִנְנִ֣י אֹמֵ֔ר לִבְנ֣וֹת בַּ֔יִת לְשֵׁ֖ם יְהוָ֣ה אֱלֹהָ֑י כַּאֲשֶׁ֣ר׀ דִּבֶּ֣ר יְהוָ֗ה אֶל־דָּוִ֤ד אָבִי֙ לֵאמֹ֔ר בִּנְךָ֗ אֲשֶׁ֨ר אֶתֵּ֤ן תַּחְתֶּ֙יךָ֙ עַל־כִּסְאֶ֔ךָ הֽוּא־יִבְנֶ֥ה הַבַּ֖יִת לִשְׁמִֽי׃
+TOK: 0:וְהִנְנִ֣י 1:אֹמֵ֔ר 2:לִבְנ֣וֹת 3:בַּ֔יִת 4:לְשֵׁ֖ם 5:יְהוָ֣ה 6:אֱלֹהָ֑י 7:כַּאֲשֶׁ֣ר׀ 8:דִּבֶּ֣ר 9:יְהוָ֗ה 10:אֶל־ 11:דָּוִ֤ד 12:אָבִי֙ 13:לֵאמֹ֔ר 14:בִּנְךָ֗ 15:אֲשֶׁ֨ר 16:אֶתֵּ֤ן 17:תַּחְתֶּ֙יךָ֙ 18:עַל־ 19:כִּסְאֶ֔ךָ 20:הֽוּא־ 21:יִבְנֶ֥ה 22:הַבַּ֖יִת 23:לִשְׁמִֽי׃
+EN: So behold, I#0 plan to#0 build#0 a house#0 for#0 the#0 Name#0 of the#1 LORD#0 my#0 God, according to#1 what the#2 LORD#1 said to#2 my#1 father David: ‘I#1 will#0 put your#0 son on your#1 throne in your#2 place, and he will#1 build#1 the#3 house#1 for#1 My Name#1.’
+g 2 = to#0 build
+g 3 = a house
+g 4 = for#0 the Name
+g 5 = of the LORD
+g 6 = my#0 God
+g 7 = according to what
+g 8 = said
+g 9 = the#2 LORD
+g 10 = to#2
+g 11 = David
+g 12 = my#1 father
+g 14 = your#0 son
+g 16 = I#1 will put
+g 17 = in your place
+g 18 = on
+g 19 = your#1 throne
+g 21 = will#1 build
+g 22 = the#3 house
+g 23 = for#1 My Name
+g 0 = So behold, I
+g 1 = plan
+g 20 = he
+s 13 = English opens the quotation after the preceding said.
+s 15 = English recasts the relative clause as the first finite clause of the promise.
+t and = English coordinates the recast clauses of the promise.
+
+@ 5:6
+HE: וְעַתָּ֡ה צַוֵּה֩ וְיִכְרְתוּ־לִ֨י אֲרָזִ֜ים מִן־הַלְּבָנ֗וֹן וַֽעֲבָדַי֙ יִהְי֣וּ עִם־עֲבָדֶ֔יךָ וּשְׂכַ֤ר עֲבָדֶ֙יךָ֙ אֶתֵּ֣ן לְךָ֔ כְּכֹ֖ל אֲשֶׁ֣ר תֹּאמֵ֑ר כִּ֣י׀ אַתָּ֣ה יָדַ֗עְתָּ כִּ֣י אֵ֥ין בָּ֛נוּ אִ֛ישׁ יֹדֵ֥עַ לִכְרָת־עֵצִ֖ים כַּצִּדֹנִֽים׃
+TOK: 0:וְעַתָּ֡ה 1:צַוֵּה֩ 2:וְיִכְרְתוּ־ 3:לִ֨י 4:אֲרָזִ֜ים 5:מִן־ 6:הַלְּבָנ֗וֹן 7:וַֽעֲבָדַי֙ 8:יִהְי֣וּ 9:עִם־ 10:עֲבָדֶ֔יךָ 11:וּשְׂכַ֤ר 12:עֲבָדֶ֙יךָ֙ 13:אֶתֵּ֣ן 14:לְךָ֔ 15:כְּכֹ֖ל 16:אֲשֶׁ֣ר 17:תֹּאמֵ֑ר 18:כִּ֣י׀ 19:אַתָּ֣ה 20:יָדַ֗עְתָּ 21:כִּ֣י 22:אֵ֥ין 23:בָּ֛נוּ 24:אִ֛ישׁ 25:יֹדֵ֥עַ 26:לִכְרָת־ 27:עֵצִ֖ים 28:כַּצִּדֹנִֽים׃
+EN: Now therefore, order that#0 cedars of Lebanon be#0 cut down for#0 me. My servants#0 will#0 be#1 with your#0 servants#1, and I will#1 pay your#1 servants#2 whatever wages you#0 set, for#1 you#1 know that#1 there are none among us as#0 skilled in logging as#1 the Sidonians.”
+g 0 = Now therefore
+g 2 = be#0 cut down
+g 3 = for#0 me
+g 5 = of
+g 6 = Lebanon
+g 7 = My servants
+g 8 = will#0 be
+g 9 = with
+g 10 = your#0 servants
+g 17 = you#0 set
+g 18 = for#1
+g 19 = you#1
+g 20 = know
+g 21 = that#1
+g 23 = among us
+g 25 = as#0 skilled
+g 28 = as#1 the Sidonians
+g 1 = order that
+g 4 = cedars
+g 11 = and + wages
+g 12 = your#1 servants
+g 13 = I will pay
+g 15 16 = whatever
+g 22 24 = there are none
+g 26 27 = in logging
+s 14 = The request remains addressed to Hiram without restating the indirect object.
+
+@ 5:7
+HE: וַיְהִ֞י כִּשְׁמֹ֧עַ חִירָ֛ם אֶת־דִּבְרֵ֥י שְׁלֹמֹ֖ה וַיִּשְׂמַ֣ח מְאֹ֑ד וַיֹּ֗אמֶר בָּר֤וּךְ יְהוָה֙ הַיּ֔וֹם אֲשֶׁ֨ר נָתַ֤ן לְדָוִד֙ בֵּ֣ן חָכָ֔ם עַל־הָעָ֥ם הָרָ֖ב הַזֶּֽה׃
+TOK: 0:וַיְהִ֞י 1:כִּשְׁמֹ֧עַ 2:חִירָ֛ם 3:אֶת־ 4:דִּבְרֵ֥י 5:שְׁלֹמֹ֖ה 6:וַיִּשְׂמַ֣ח 7:מְאֹ֑ד 8:וַיֹּ֗אמֶר 9:בָּר֤וּךְ 10:יְהוָה֙ 11:הַיּ֔וֹם 12:אֲשֶׁ֨ר 13:נָתַ֤ן 14:לְדָוִד֙ 15:בֵּ֣ן 16:חָכָ֔ם 17:עַל־ 18:הָעָ֥ם 19:הָרָ֖ב 20:הַזֶּֽה׃
+EN: When Hiram received Solomon’s message, he rejoiced greatly and said, “Blessed be the LORD this#0 day! He has given David a wise son over this#1 great people!”
+g 4 = message
+g 5 = Solomon’s
+g 6 = he rejoiced
+g 7 = greatly
+g 8 = and said
+g 10 = the LORD
+g 11 = this#0 day
+g 12 = He
+g 13 = has given
+g 14 = David
+g 15 = son
+g 16 = a wise
+g 17 = over
+g 18 = people
+g 19 = great
+g 20 = this#1
+g 1 = When + received
+g 2 = Hiram
+g 9 = Blessed be
+s 0 = The narrative formula is implicit in the English time clause.
+s 3 = The direct-object marker has no separate English word.
+
+@ 5:8
+HE: וַיִּשְׁלַ֤ח חִירָם֙ אֶל־שְׁלֹמֹ֣ה לֵאמֹ֔ר שָׁמַ֕עְתִּי אֵ֥ת אֲשֶׁר־שָׁלַ֖חְתָּ אֵלָ֑י אֲנִ֤י אֶֽעֱשֶׂה֙ אֶת־כָּ֨ל־חֶפְצְךָ֔ בַּעֲצֵ֥י אֲרָזִ֖ים וּבַעֲצֵ֥י בְרוֹשִֽׁים׃
+TOK: 0:וַיִּשְׁלַ֤ח 1:חִירָם֙ 2:אֶל־ 3:שְׁלֹמֹ֣ה 4:לֵאמֹ֔ר 5:שָׁמַ֕עְתִּי 6:אֵ֥ת 7:אֲשֶׁר־ 8:שָׁלַ֖חְתָּ 9:אֵלָ֑י 10:אֲנִ֤י 11:אֶֽעֱשֶׂה֙ 12:אֶת־ 13:כָּ֨ל־ 14:חֶפְצְךָ֔ 15:בַּעֲצֵ֥י 16:אֲרָזִ֖ים 17:וּבַעֲצֵ֥י 18:בְרוֹשִֽׁים׃
+EN: Then Hiram sent a reply to Solomon, saying:  “I#0 have received your message; I#1 will do all you desire regarding the cedar and cypress timber.
+g 0 = Then + sent
+g 1 = Hiram
+g 3 = Solomon
+g 4 = saying
+g 5 = I#0 have received
+g 10 = I#1
+g 11 = will do
+g 13 = all
+g 14 = you desire
+g 17 = and
+g 18 = cypress
+g 2 = to
+g 7 8 = your message
+g 15 = regarding the + timber
+g 16 = cedar
+s 6 12 = These direct-object markers have no separate English words.
+s 9 = Hiram is implicit as the recipient in the following report of receiving.
+t a reply = English supplies the object of sent.
+
+@ 5:9
+HE: עֲ֠בָדַי יֹרִ֨דוּ מִן־הַלְּבָנ֜וֹן יָ֗מָּה וַ֠אֲנִי אֲשִׂימֵ֨ם דֹּבְר֤וֹת בַּיָּם֙ עַֽד־הַמָּק֞וֹם אֲשֶׁר־תִּשְׁלַ֥ח אֵלַ֛י וְנִפַּצְתִּ֥ים שָׁ֖ם וְאַתָּ֣ה תִשָּׂ֑א וְאַתָּה֙ תַּעֲשֶׂ֣ה אֶת־חֶפְצִ֔י לָתֵ֖ת לֶ֥חֶם בֵּיתִֽי׃
+TOK: 0:עֲ֠בָדַי 1:יֹרִ֨דוּ 2:מִן־ 3:הַלְּבָנ֜וֹן 4:יָ֗מָּה 5:וַ֠אֲנִי 6:אֲשִׂימֵ֨ם 7:דֹּבְר֤וֹת 8:בַּיָּם֙ 9:עַֽד־ 10:הַמָּק֞וֹם 11:אֲשֶׁר־ 12:תִּשְׁלַ֥ח 13:אֵלַ֛י 14:וְנִפַּצְתִּ֥ים 15:שָׁ֖ם 16:וְאַתָּ֣ה 17:תִשָּׂ֑א 18:וְאַתָּה֙ 19:תַּעֲשֶׂ֣ה 20:אֶת־ 21:חֶפְצִ֔י 22:לָתֵ֖ת 23:לֶ֥חֶם 24:בֵּיתִֽי׃
+EN: My servants will#0 haul the#0 logs#0 from Lebanon to#0 the#1 Sea, and#0 I#0 will#1 float them#0 as rafts by#0 sea to#1 the#2 place you#0 specify. There I#1 will#2 separate the#3 logs#1, and#1 you#1 can#0 take them#1 away. And in exchange, you#2 can#1 meet my#0 needs by#1 providing my#1 household with food.”
+g 0 = My servants
+g 2 = from
+g 3 = Lebanon
+g 4 = to#0 the Sea
+g 5 = and#0 I
+g 6 = will#1 float them
+g 7 = as rafts
+g 8 = by#0 sea
+g 9 = to#1
+g 10 = the#2 place
+g 12 = you#0 specify
+g 15 = There
+g 16 = and#1 you
+g 17 = can#0 take them away
+g 19 = can#1 meet
+g 21 = my#0 needs
+g 24 = my#1 household
+g 1 = will#0 haul
+g 14 = I#1 will separate the logs
+g 18 = And + you#2
+g 22 = by#1 providing + with
+g 23 = food
+s 11 = English expresses the local relative clause without the relative marker.
+s 13 = The addressee of the instructions is implicit in the agreement.
+s 20 = The direct-object marker has no separate English word.
+t the#0 logs = English supplies the object of the first transport verb.
+t in exchange = English supplies the relation between the two halves of the arrangement.
+
+@ 5:10
+HE: וַיְהִ֨י חִיר֜וֹם נֹתֵ֣ן לִשְׁלֹמֹ֗ה עֲצֵ֧י אֲרָזִ֛ים וַעֲצֵ֥י בְרוֹשִׁ֖ים כָּל־חֶפְצֽוֹ׃
+TOK: 0:וַיְהִ֨י 1:חִיר֜וֹם 2:נֹתֵ֣ן 3:לִשְׁלֹמֹ֗ה 4:עֲצֵ֧י 5:אֲרָזִ֛ים 6:וַעֲצֵ֥י 7:בְרוֹשִׁ֖ים 8:כָּל־ 9:חֶפְצֽוֹ׃
+EN: So Hiram provided Solomon with all the cedar and cypress timber he wanted,
+g 0 = So
+g 1 = Hiram
+g 3 = Solomon
+g 6 = and
+g 7 = cypress
+g 9 = he wanted
+g 2 = provided + with
+g 4 = the + timber
+g 5 = cedar
+g 8 = all
+
+@ 5:11
+HE: וּשְׁלֹמֹה֩ נָתַ֨ן לְחִירָ֜ם עֶשְׂרִים֩ אֶ֨לֶף כֹּ֤ר חִטִּים֙ מַכֹּ֣לֶת לְבֵית֔וֹ וְעֶשְׂרִ֥ים כֹּ֖ר שֶׁ֣מֶן כָּתִ֑ית כֹּֽה־יִתֵּ֧ן שְׁלֹמֹ֛ה לְחִירָ֖ם שָׁנָ֥ה בְשָׁנָֽה׃
+TOK: 0:וּשְׁלֹמֹה֩ 1:נָתַ֨ן 2:לְחִירָ֜ם 3:עֶשְׂרִים֩ 4:אֶ֨לֶף 5:כֹּ֤ר 6:חִטִּים֙ 7:מַכֹּ֣לֶת 8:לְבֵית֔וֹ 9:וְעֶשְׂרִ֥ים 10:כֹּ֖ר 11:שֶׁ֣מֶן 12:כָּתִ֑ית 13:כֹּֽה־ 14:יִתֵּ֧ן 15:שְׁלֹמֹ֛ה 16:לְחִירָ֖ם 17:שָׁנָ֥ה 18:בְשָׁנָֽה׃
+EN: and year#0 after year#1 Solomon would provide Hiram with 20#0,000#0 cors of#0 wheat as#0 food for his household, as#1 well as#2 20#1,000#1 baths of#1 pure olive oil.
+g 1 = would provide
+g 2 = Hiram
+g 5 = cors
+g 6 = of#0 wheat
+g 7 = as#0 food
+g 8 = for his household
+g 18 = after year
+g 0 = and + Solomon
+g 3 4 = 20#0,000
+g 11 = of#1 + olive oil
+g 12 = pure
+g 17 = year#0
+s 9 = BSB follows Swete's added thousand for the oil count at 1kgs-5-11a. The printed number represents the full alternate count.
+s 10 = BSB follows Swete's liquid unit at 1kgs-5-11b in place of cors.
+s 13 = The manner introduces a repeated supply clause compressed in English.
+s 14 15 16 = English expresses the supplier, recipient and provision once.
+t as#1 well as 20,000 = BSB follows the Septuagint oil amount at 1kgs-5-11a.
+t baths = BSB follows the Septuagint oil measure at 1kgs-5-11b.
+t with = English supplies the object preposition after provide.
+
+@ 5:12
+HE: וַיהוָ֗ה נָתַ֤ן חָכְמָה֙ לִשְׁלֹמֹ֔ה כַּאֲשֶׁ֖ר דִּבֶּר־ל֑וֹ וַיְהִ֣י שָׁלֹ֗ם בֵּ֤ין חִירָם֙ וּבֵ֣ין שְׁלֹמֹ֔ה וַיִּכְרְת֥וּ בְרִ֖ית שְׁנֵיהֶֽם׃
+TOK: 0:וַיהוָ֗ה 1:נָתַ֤ן 2:חָכְמָה֙ 3:לִשְׁלֹמֹ֔ה 4:כַּאֲשֶׁ֖ר 5:דִּבֶּר־ 6:ל֑וֹ 7:וַיְהִ֣י 8:שָׁלֹ֗ם 9:בֵּ֤ין 10:חִירָם֙ 11:וּבֵ֣ין 12:שְׁלֹמֹ֔ה 13:וַיִּכְרְת֥וּ 14:בְרִ֖ית 15:שְׁנֵיהֶֽם׃
+EN: And the#0 LORD gave Solomon#0 wisdom, as He had promised him. There was peace between Hiram and#0 Solomon#1, and#1 the#1 two of them made a treaty.
+g 0 = And the LORD
+g 1 = gave
+g 2 = wisdom
+g 3 = Solomon#0
+g 4 = as
+g 5 = He had promised
+g 6 = him
+g 7 = There was
+g 8 = peace
+g 9 = between
+g 10 = Hiram
+g 11 = and#0
+g 12 = Solomon#1
+g 14 = a treaty
+g 13 = and#1 + made
+g 15 = the#1 two of them
+
+@ 5:13
+HE: וַיַּ֨עַל הַמֶּ֧לֶךְ שְׁלֹמֹ֛ה מַ֖ס מִכָּל־יִשְׂרָאֵ֑ל וַיְהִ֣י הַמַּ֔ס שְׁלֹשִׁ֥ים אֶ֖לֶף אִֽישׁ׃
+TOK: 0:וַיַּ֨עַל 1:הַמֶּ֧לֶךְ 2:שְׁלֹמֹ֛ה 3:מַ֖ס 4:מִכָּל־ 5:יִשְׂרָאֵ֑ל 6:וַיְהִ֣י 7:הַמַּ֔ס 8:שְׁלֹשִׁ֥ים 9:אֶ֖לֶף 10:אִֽישׁ׃
+EN: Then King Solomon conscripted a labor force of 30,000 men from all Israel.
+g 0 = Then + conscripted
+g 1 = King
+g 2 = Solomon
+g 3 = a labor force
+g 4 = from all
+g 5 = Israel
+g 10 = men
+g 8 9 = 30,000
+s 6 = English integrates the separate count clause into the phrase describing the force.
+s 7 = English does not repeat labor force before its count.
+t of = English introduces the combined headcount as part of the noun phrase.
+
+@ 5:14
+HE: וַיִּשְׁלָחֵ֣ם לְבָנ֗וֹנָה עֲשֶׂ֨רֶת אֲלָפִ֤ים בַּחֹ֙דֶשׁ֙ חֲלִיפ֔וֹת חֹ֚דֶשׁ יִהְי֣וּ בַלְּבָנ֔וֹן שְׁנַ֥יִם חֳדָשִׁ֖ים בְּבֵית֑וֹ וַאֲדֹנִירָ֖ם עַל־הַמַּֽס׃
+TOK: 0:וַיִּשְׁלָחֵ֣ם 1:לְבָנ֗וֹנָה 2:עֲשֶׂ֨רֶת 3:אֲלָפִ֤ים 4:בַּחֹ֙דֶשׁ֙ 5:חֲלִיפ֔וֹת 6:חֹ֚דֶשׁ 7:יִהְי֣וּ 8:בַלְּבָנ֔וֹן 9:שְׁנַ֥יִם 10:חֳדָשִׁ֖ים 11:בְּבֵית֑וֹ 12:וַאֲדֹנִירָ֖ם 13:עַל־ 14:הַמַּֽס׃
+EN: He sent them to Lebanon#0 in#0 monthly shifts of#0 10,000 men, so that they would spend one month in#1 Lebanon#1 and two months at home. And Adoniram was in#2 charge of#1 the forced labor.
+g 0 = He sent them
+g 1 = to Lebanon
+g 2 3 = of#0 10,000
+g 4 = in#0 monthly
+g 5 = shifts
+g 6 = one month
+g 8 = in#1 Lebanon
+g 9 = two
+g 10 = months
+g 11 = at home
+g 12 = And Adoniram
+g 7 = they would spend
+g 13 = in#2 charge of
+g 14 = the forced labor
+t men = English supplies the counting noun.
+t and = English supplies the conjunction between the periods at work and at home.
+t so that = English makes the purpose of the schedule explicit.
+t was = English supplies the copula before Adoniram's role.
+
+@ 5:15
+HE: וַיְהִ֧י לִשְׁלֹמֹ֛ה שִׁבְעִ֥ים אֶ֖לֶף נֹשֵׂ֣א סַבָּ֑ל וּשְׁמֹנִ֥ים אֶ֖לֶף חֹצֵ֥ב בָּהָֽר׃
+TOK: 0:וַיְהִ֧י 1:לִשְׁלֹמֹ֛ה 2:שִׁבְעִ֥ים 3:אֶ֖לֶף 4:נֹשֵׂ֣א 5:סַבָּ֑ל 6:וּשְׁמֹנִ֥ים 7:אֶ֖לֶף 8:חֹצֵ֥ב 9:בָּהָֽר׃
+EN: Solomon had 70,000#0 porters and 80,000#1 stonecutters in the mountains,
+g 0 = had
+g 1 = Solomon
+g 2 3 = 70,000
+g 6 7 = and 80,000
+g 8 = stonecutters
+g 9 = in the mountains
+g 4 5 = porters
+
+@ 5:16
+HE: לְ֠בַד מִשָּׂרֵ֨י הַנִצָּבִ֤ים לִשְׁלֹמֹה֙ אֲשֶׁ֣ר עַל־הַמְּלָאכָ֔ה שְׁלֹ֥שֶׁת אֲלָפִ֖ים וּשְׁלֹ֣שׁ מֵא֑וֹת הָרֹדִ֣ים בָּעָ֔ם הָעֹשִׂ֖ים בַּמְּלָאכָֽה׃
+TOK: 0:לְ֠בַד 1:מִשָּׂרֵ֨י 2:הַנִצָּבִ֤ים 3:לִשְׁלֹמֹה֙ 4:אֲשֶׁ֣ר 5:עַל־ 6:הַמְּלָאכָ֔ה 7:שְׁלֹ֥שֶׁת 8:אֲלָפִ֖ים 9:וּשְׁלֹ֣שׁ 10:מֵא֑וֹת 11:הָרֹדִ֣ים 12:בָּעָ֔ם 13:הָעֹשִׂ֖ים 14:בַּמְּלָאכָֽה׃
+EN: not including his 3,300 foremen who supervised the workers.
+g 0 = not including
+g 3 = his
+g 11 = who supervised
+g 1 2 = foremen
+g 7 8 9 10 = 3,300
+g 12 13 = the workers
+s 4 5 6 = The first description of supervision is implicit in the job title and the following clause.
+s 14 = The workers are identified by their work without a second mention of it.
+
+@ 5:17
+HE: וַיְצַ֣ו הַמֶּ֡לֶךְ וַיַּסִּעוּ֩ אֲבָנִ֨ים גְּדֹל֜וֹת אֲבָנִ֧ים יְקָר֛וֹת לְיַסֵּ֥ד הַבָּ֖יִת אַבְנֵ֥י גָזִֽית׃
+TOK: 0:וַיְצַ֣ו 1:הַמֶּ֡לֶךְ 2:וַיַּסִּעוּ֩ 3:אֲבָנִ֨ים 4:גְּדֹל֜וֹת 5:אֲבָנִ֧ים 6:יְקָר֛וֹת 7:לְיַסֵּ֥ד 8:הַבָּ֖יִת 9:אַבְנֵ֥י 10:גָזִֽית׃
+EN: And the#0 king commanded them to#0 quarry large, costly stones#0 to#1 lay the#1 foundation of the#2 temple with dressed stones#1.
+g 1 = the#0 king
+g 2 = to#0 quarry
+g 3 = stones#0
+g 4 = large
+g 6 = costly
+g 7 = to#1 lay the foundation
+g 8 = of the temple
+g 0 = And + commanded
+g 9 = with + stones#1
+g 10 = dressed
+s 5 = English states the first quarrying object's head noun once across both modifiers.
+t them = English supplies the recipient object of the command.
+
+@ 5:18
+HE: וַֽיִּפְסְל֞וּ בֹּנֵ֧י שְׁלֹמֹ֛ה וּבֹנֵ֥י חִיר֖וֹם וְהַגִּבְלִ֑ים וַיָּכִ֛ינוּ הָעֵצִ֥ים וְהָאֲבָנִ֖ים לִבְנ֥וֹת הַבָּֽיִת׃
+TOK: 0:וַֽיִּפְסְל֞וּ 1:בֹּנֵ֧י 2:שְׁלֹמֹ֛ה 3:וּבֹנֵ֥י 4:חִיר֖וֹם 5:וְהַגִּבְלִ֑ים 6:וַיָּכִ֛ינוּ 7:הָעֵצִ֥ים 8:וְהָאֲבָנִ֖ים 9:לִבְנ֥וֹת 10:הַבָּֽיִת׃
+EN: So Solomon’s and#0 Hiram’s builders, along with the#0 Gebalites, quarried the#1 stone#0 and#1 prepared the#2 timber and#2 stone#1 for the#3 construction of the#4 temple.
+g 4 = Hiram’s
+g 5 = along with the Gebalites
+g 6 = and#1 prepared
+g 7 = the#2 timber
+g 8 = and#2 stone
+g 9 = for the construction
+g 10 = of the temple
+g 0 = So + quarried
+g 1 = builders
+g 2 = Solomon’s
+g 3 = and#0
+t the#1 stone = English supplies the object of quarrying from the context.

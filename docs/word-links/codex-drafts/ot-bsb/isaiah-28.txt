@@ -1,0 +1,567 @@
+# Old Testament BSB review: Isaiah 28
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 28:1
+HE: ה֗וֹי עֲטֶ֤רֶת גֵּאוּת֙ שִׁכֹּרֵ֣י אֶפְרַ֔יִם וְצִ֥יץ נֹבֵ֖ל צְבִ֣י תִפְאַרְתּ֑וֹ אֲשֶׁ֛ר עַל־רֹ֥אשׁ גֵּֽיא־שְׁמָנִ֖ים הֲל֥וּמֵי יָֽיִן׃
+TOK: 0:ה֗וֹי 1:עֲטֶ֤רֶת 2:גֵּאוּת֙ 3:שִׁכֹּרֵ֣י 4:אֶפְרַ֔יִם 5:וְצִ֥יץ 6:נֹבֵ֖ל 7:צְבִ֣י 8:תִפְאַרְתּ֑וֹ 9:אֲשֶׁ֛ר 10:עַל־ 11:רֹ֥אשׁ 12:גֵּֽיא־ 13:שְׁמָנִ֖ים 14:הֲל֥וּמֵי 15:יָֽיִן׃
+EN: Woe to#0 the#0 majestic crown of#0 Ephraim’s drunkards, to#1 the#1 fading flower of#1 his glorious splendor, set on the#2 summit above the#3 fertile valley, the#4 pride of#2 those overcome by wine.
+g 0 = Woe
+g 7 = of#1 + glorious
+g 8 = his + splendor
+g 10 = on
+g 11 = the#2 summit
+g 14 = of#2 those overcome
+g 15 = by wine
+g 1 = to#0 the + crown
+g 2 = majestic
+g 3 = of#0 + drunkards
+g 4 = Ephraim’s
+g 5 = to#1 the + flower
+g 6 = fading
+g 12 = above the + valley
+g 13 = fertile
+s 9 = relative marker is implicit when the location becomes a participial phrase
+t set = action supplied in the locative description
+t the#4 pride = description supplied before the people overcome by wine
+
+@ 28:2
+HE: הִנֵּ֨ה חָזָ֤ק וְאַמִּץ֙ לַֽאדֹנָ֔י כְּזֶ֥רֶם בָּרָ֖ד שַׂ֣עַר קָ֑טֶב כְּ֠זֶרֶם מַ֣יִם כַּבִּירִ֥ים שֹׁטְפִ֛ים הִנִּ֥יחַ לָאָ֖רֶץ בְּיָֽד׃
+TOK: 0:הִנֵּ֨ה 1:חָזָ֤ק 2:וְאַמִּץ֙ 3:לַֽאדֹנָ֔י 4:כְּזֶ֥רֶם 5:בָּרָ֖ד 6:שַׂ֣עַר 7:קָ֑טֶב 8:כְּ֠זֶרֶם 9:מַ֣יִם 10:כַּבִּירִ֥ים 11:שֹׁטְפִ֛ים 12:הִנִּ֥יחַ 13:לָאָ֖רֶץ 14:בְּיָֽד׃
+EN: Behold, the#0 Lord has one who is strong and mighty. Like a#0 hailstorm or#0 destructive tempest, like a#1 driving rain or#1 flooding downpour, he will smash that crown to the#1 ground.
+g 0 = Behold
+g 1 = strong
+g 2 = and mighty
+g 4 5 = Like a hailstorm
+g 12 = he will smash
+g 13 = to the ground
+g 3 = the#0 Lord has
+g 6 = tempest
+g 7 = destructive
+g 8 9 10 11 = like a driving rain + flooding downpour
+s 14 = the Hebrew specifies by hand, implicit in the manner of smashing
+t one who is = subject and copula supplied for the two adjectives
+t or#0 = conjunction supplied between the first pair of storm images
+t or#1 = conjunction supplied as the flowing-water image is rendered by two English expressions
+t that crown = object supplied from the preceding context
+
+@ 28:3
+HE: בְּרַגְלַ֖יִם תֵּֽרָמַ֑סְנָה עֲטֶ֥רֶת גֵּא֖וּת שִׁכּוֹרֵ֥י אֶפְרָֽיִם׃
+TOK: 0:בְּרַגְלַ֖יִם 1:תֵּֽרָמַ֑סְנָה 2:עֲטֶ֥רֶת 3:גֵּא֖וּת 4:שִׁכּוֹרֵ֥י 5:אֶפְרָֽיִם׃
+EN: The majestic crown of Ephraim’s drunkards will be trampled underfoot.
+g 0 = underfoot
+g 1 = will be trampled
+g 2 = The + crown
+g 3 = majestic
+g 4 = of + drunkards
+g 5 = Ephraim’s
+
+@ 28:4
+HE: וְֽהָ֨יְתָ֜ה צִיצַ֤ת נֹבֵל֙ צְבִ֣י תִפְאַרְתּ֔וֹ אֲשֶׁ֥ר עַל־רֹ֖אשׁ גֵּ֣יא שְׁמָנִ֑ים כְּבִכּוּרָהּ֙ בְּטֶ֣רֶם קַ֔יִץ אֲשֶׁ֨ר יִרְאֶ֤ה הָֽרֹאֶה֙ אוֹתָ֔הּ בְּעוֹדָ֥הּ בְּכַפּ֖וֹ יִבְלָעֶֽנָּה׃
+TOK: 0:וְֽהָ֨יְתָ֜ה 1:צִיצַ֤ת 2:נֹבֵל֙ 3:צְבִ֣י 4:תִפְאַרְתּ֔וֹ 5:אֲשֶׁ֥ר 6:עַל־ 7:רֹ֖אשׁ 8:גֵּ֣יא 9:שְׁמָנִ֑ים 10:כְּבִכּוּרָהּ֙ 11:בְּטֶ֣רֶם 12:קַ֔יִץ 13:אֲשֶׁ֨ר 14:יִרְאֶ֤ה 15:הָֽרֹאֶה֙ 16:אוֹתָ֔הּ 17:בְּעוֹדָ֥הּ 18:בְּכַפּ֖וֹ 19:יִבְלָעֶֽנָּה׃
+EN: The fading flower of his#0 beautiful splendor, set on the#0 summit above the#1 fertile valley, will#0 be like a ripe fig before the#2 summer harvest: Whoever sees it#0 will#1 take it#1 in his#1 hand and swallow it#2.
+g 0 = will#0 be
+g 3 = of + beautiful
+g 4 = his#0 + splendor
+g 6 = on
+g 7 = the#0 summit
+g 10 = like a ripe fig
+g 11 = before
+g 12 = the#2 summer harvest
+g 18 = in his hand
+g 19 = swallow it
+g 1 = The + flower
+g 2 = fading
+g 8 = above the + valley
+g 9 = fertile
+g 13 = Whoever
+g 14 15 = sees
+g 16 = it#0
+s 5 = relative marker is implicit in the recast location of the flower
+s 17 = Hebrew while it is still accompanies the hand, recast in English as taking the fig
+t set = supplied action for the location phrase
+t will#1 take it = explicit taking action supplied before in his hand
+t and = supplied connective before the last verb
+
+@ 28:5
+HE: בַּיּ֣וֹם הַה֗וּא יִֽהְיֶה֙ יְהוָ֣ה צְבָא֔וֹת לַעֲטֶ֣רֶת צְבִ֔י וְלִצְפִירַ֖ת תִּפְאָרָ֑ה לִשְׁאָ֖ר עַמּֽוֹ׃
+TOK: 0:בַּיּ֣וֹם 1:הַה֗וּא 2:יִֽהְיֶה֙ 3:יְהוָ֣ה 4:צְבָא֔וֹת 5:לַעֲטֶ֣רֶת 6:צְבִ֔י 7:וְלִצְפִירַ֖ת 8:תִּפְאָרָ֑ה 9:לִשְׁאָ֖ר 10:עַמּֽוֹ׃
+EN: On that day the#0 LORD of#0 Hosts will be a#0 crown of#1 glory, a#1 diadem of#2 splendor to the#1 remnant of#3 His people,
+g 0 = On + day
+g 1 = that
+g 2 = will be
+g 3 = the#0 LORD
+g 4 = of#0 Hosts
+g 5 = a#0 crown
+g 6 = of#1 glory
+g 7 = a#1 diadem
+g 8 = of#2 splendor
+g 9 = to the remnant
+g 10 = of#3 His people
+
+@ 28:6
+HE: וּלְר֖וּחַ מִשְׁפָּ֑ט לַיּוֹשֵׁב֙ עַל־הַמִּשְׁפָּ֔ט וְלִ֨גְבוּרָ֔ה מְשִׁיבֵ֥י מִלְחָמָ֖ה שָֽׁעְרָה׃
+TOK: 0:וּלְר֖וּחַ 1:מִשְׁפָּ֑ט 2:לַיּוֹשֵׁב֙ 3:עַל־ 4:הַמִּשְׁפָּ֔ט 5:וְלִ֨גְבוּרָ֔ה 6:מְשִׁיבֵ֥י 7:מִלְחָמָ֖ה 8:שָֽׁעְרָה׃
+EN: a#0 spirit of justice to#0 him who#0 sits in judgment, and a#1 strength to#1 those who#1 repel the#0 onslaught at the#1 gate.
+g 0 = a#0 spirit
+g 1 = of justice
+g 2 = to#0 him who sits
+g 3 = in
+g 4 = judgment
+g 5 = and a strength
+g 6 = to#1 those who repel
+g 7 = the#0 onslaught
+g 8 = at the gate
+
+@ 28:7
+HE: וְגַם־אֵ֙לֶּה֙ בַּיַּ֣יִן שָׁג֔וּ וּבַשֵּׁכָ֖ר תָּע֑וּ כֹּהֵ֣ן וְנָבִיא֩ שָׁג֨וּ בַשֵּׁכָ֜ר נִבְלְע֣וּ מִן־הַיַּ֗יִן תָּעוּ֙ מִן־הַשֵּׁכָ֔ר שָׁגוּ֙ בָּֽרֹאֶ֔ה פָּק֖וּ פְּלִילִיָּֽה׃
+TOK: 0:וְגַם־ 1:אֵ֙לֶּה֙ 2:בַּיַּ֣יִן 3:שָׁג֔וּ 4:וּבַשֵּׁכָ֖ר 5:תָּע֑וּ 6:כֹּהֵ֣ן 7:וְנָבִיא֩ 8:שָׁג֨וּ 9:בַשֵּׁכָ֜ר 10:נִבְלְע֣וּ 11:מִן־ 12:הַיַּ֗יִן 13:תָּעוּ֙ 14:מִן־ 15:הַשֵּׁכָ֔ר 16:שָׁגוּ֙ 17:בָּֽרֹאֶ֔ה 18:פָּק֖וּ 19:פְּלִילִיָּֽה׃
+EN: These also stagger from#0 wine#0 and#0 stumble#0 from#1 strong#0 drink#0: Priests and#1 prophets reel from#2 strong#1 drink#1 and#2 are befuddled by wine#1. They stumble#1 because of strong#2 drink#2, muddled in#0 their#0 visions and#3 stumbling in#1 their#1 judgments.
+g 0 = also
+g 1 = These
+g 2 = from#0 wine
+g 3 = stagger
+g 6 = Priests
+g 7 = and#1 prophets
+g 8 = reel
+g 9 = from#2 strong drink
+g 11 = by
+g 12 = wine#1
+g 13 = They stumble
+g 14 = because of
+g 15 = strong#2 drink
+g 16 = muddled
+g 4 = and#0 + from#1 strong drink
+g 5 = stumble#0
+g 10 = are befuddled
+g 17 = in#0 + visions
+g 18 = stumbling
+g 19 = in#1 + judgments
+t and#2 = English connective supplied before the befuddled clause
+t and#3 = English connective supplied before stumbling in judgments
+t their#0 = possessive supplied with visions
+t their#1 = possessive supplied with judgments
+
+@ 28:8
+HE: כִּ֚י כָּל־שֻׁלְחָנ֔וֹת מָלְא֖וּ קִ֣יא צֹאָ֑ה בְּלִ֖י מָקֽוֹם׃
+TOK: 0:כִּ֚י 1:כָּל־ 2:שֻׁלְחָנ֔וֹת 3:מָלְא֖וּ 4:קִ֣יא 5:צֹאָ֑ה 6:בְּלִ֖י 7:מָקֽוֹם׃
+EN: For all their tables are covered with vomit; there is not a place without filth.
+g 0 = For
+g 1 = all
+g 3 = are covered
+g 4 = with vomit
+g 5 = filth
+g 2 = tables
+g 6 = not + without
+g 7 = a place
+t there is = existential phrase supplied to recast the absence of space
+t their = possessive supplied with tables
+
+@ 28:9
+HE: אֶת־מִי֙ יוֹרֶ֣ה דֵעָ֔ה וְאֶת־מִ֖י יָבִ֣ין שְׁמוּעָ֑ה גְּמוּלֵי֙ מֵֽחָלָ֔ב עַתִּיקֵ֖י מִשָּׁדָֽיִם׃
+TOK: 0:אֶת־ 1:מִי֙ 2:יוֹרֶ֣ה 3:דֵעָ֔ה 4:וְאֶת־ 5:מִ֖י 6:יָבִ֣ין 7:שְׁמוּעָ֑ה 8:גְּמוּלֵי֙ 9:מֵֽחָלָ֔ב 10:עַתִּיקֵ֖י 11:מִשָּׁדָֽיִם׃
+EN: Whom is#0 He#0 trying to teach? To#0 whom is#1 He#1 explaining His message? To#1 infants just weaned from#0 milk? To#2 babies removed from#1 the breast?
+g 1 = Whom
+g 2 = is#0 He trying to teach
+g 5 = To#0 whom
+g 6 = is#1 He explaining
+g 9 = from#0 milk
+g 11 = from#1 the breast
+g 7 = message
+g 8 = just weaned
+g 10 = removed
+s 0 = direct-object marker before the first interrogative
+s 3 = source noun knowledge is implicit in what is taught
+s 4 = object marker before the second interrogative
+t His = possessive supplied with message
+t To#1 infants = identifies the ones weaned and repeats the question's preposition
+t To#2 babies = identifies those removed from the breast and repeats the preposition
+
+@ 28:10
+HE: כִּ֣י צַ֤ו לָצָו֙ צַ֣ו לָצָ֔ו קַ֥ו לָקָ֖ו קַ֣ו לָקָ֑ו זְעֵ֥יר שָׁ֖ם זְעֵ֥יר שָֽׁם׃
+TOK: 0:כִּ֣י 1:צַ֤ו 2:לָצָו֙ 3:צַ֣ו 4:לָצָ֔ו 5:קַ֥ו 6:לָקָ֖ו 7:קַ֣ו 8:לָקָ֑ו 9:זְעֵ֥יר 10:שָׁ֖ם 11:זְעֵ֥יר 12:שָֽׁם׃
+EN: For they hear: “Order on#0 order#0, order#1 on#1 order#2, line#0 on#2 line#1, line#2 on#3 line#3; a#0 little#0 here, a#1 little#1 there.”
+g 1 = Order
+g 2 = on#0 order
+g 3 = order#1
+g 4 = on#1 order
+g 5 = line#0
+g 6 = on#2 line
+g 7 = line#2
+g 8 = on#3 line
+g 9 = a#0 little
+g 10 = here
+g 11 = a#1 little
+g 12 = there
+g 0 = For
+t they hear = supplied introduction to the repeated sounds
+
+@ 28:11
+HE: כִּ֚י בְּלַעֲגֵ֣י שָׂפָ֔ה וּבְלָשׁ֖וֹן אַחֶ֑רֶת יְדַבֵּ֖ר אֶל־הָעָ֥ם הַזֶּֽה׃
+TOK: 0:כִּ֚י 1:בְּלַעֲגֵ֣י 2:שָׂפָ֔ה 3:וּבְלָשׁ֖וֹן 4:אַחֶ֑רֶת 5:יְדַבֵּ֖ר 6:אֶל־ 7:הָעָ֥ם 8:הַזֶּֽה׃
+EN: Indeed, with mocking lips and foreign tongues, He will speak to this people
+g 0 = Indeed
+g 1 = with mocking
+g 2 = lips
+g 3 = and + tongues
+g 4 = foreign
+g 5 = He will speak
+g 6 = to
+g 7 = people
+g 8 = this
+
+@ 28:12
+HE: אֲשֶׁ֣ר׀ אָמַ֣ר אֲלֵיהֶ֗ם זֹ֤את הַמְּנוּחָה֙ הָנִ֣יחוּ לֶֽעָיֵ֔ף וְזֹ֖את הַמַּרְגֵּעָ֑ה וְלֹ֥א אָב֖וּא שְׁמֽוֹעַ׃
+TOK: 0:אֲשֶׁ֣ר׀ 1:אָמַ֣ר 2:אֲלֵיהֶ֗ם 3:זֹ֤את 4:הַמְּנוּחָה֙ 5:הָנִ֣יחוּ 6:לֶֽעָיֵ֔ף 7:וְזֹ֖את 8:הַמַּרְגֵּעָ֑ה 9:וְלֹ֥א 10:אָב֖וּא 11:שְׁמֽוֹעַ׃
+EN: to whom He has said: “This is#0 the#0 place#0 of#0 rest#0, let the#1 weary rest#1; this is#1 the#2 place#1 of#1 repose.”   But they would not listen.
+g 1 = He has said
+g 3 = This
+g 4 = the#0 place of rest
+g 7 = this
+g 11 = listen
+g 0 2 = to whom
+g 5 = let + rest#1
+g 6 = the#1 weary
+g 8 = the#2 place of repose
+g 9 = But + not
+g 10 = they would
+t is#0 = copula supplied after the first demonstrative
+t is#1 = copula supplied after the second demonstrative
+
+@ 28:13
+HE: וְהָיָ֨ה לָהֶ֜ם דְּבַר־יְהוָ֗ה צַ֣ו לָצָ֞ו צַ֤ו לָצָו֙ קַ֤ו לָקָו֙ קַ֣ו לָקָ֔ו זְעֵ֥יר שָׁ֖ם זְעֵ֣יר שָׁ֑ם לְמַ֨עַן יֵלְכ֜וּ וְכָשְׁל֤וּ אָחוֹר֙ וְנִשְׁבָּ֔רוּ וְנוֹקְשׁ֖וּ וְנִלְכָּֽדוּ׃
+TOK: 0:וְהָיָ֨ה 1:לָהֶ֜ם 2:דְּבַר־ 3:יְהוָ֗ה 4:צַ֣ו 5:לָצָ֞ו 6:צַ֤ו 7:לָצָו֙ 8:קַ֤ו 9:לָקָו֙ 10:קַ֣ו 11:לָקָ֔ו 12:זְעֵ֥יר 13:שָׁ֖ם 14:זְעֵ֣יר 15:שָׁ֑ם 16:לְמַ֨עַן 17:יֵלְכ֜וּ 18:וְכָשְׁל֤וּ 19:אָחוֹר֙ 20:וְנִשְׁבָּ֔רוּ 21:וְנוֹקְשׁ֖וּ 22:וְנִלְכָּֽדוּ׃
+EN: Then the#0 word of the#1 LORD to them will#0 become: “Order on#0 order#0, order#1 on#1 order#2, line#0 on#2 line#1, line#2 on#3 line#3; a#0 little#0 here, a#1 little#1 there,” so that they will#1 go stumbling backward and#0 will#2 be injured, ensnared, and#1 captured.
+g 0 = Then + will#0 become
+g 1 = to them
+g 2 = the#0 word
+g 3 = of the LORD
+g 4 = Order
+g 5 = on#0 order
+g 6 = order#1
+g 7 = on#1 order
+g 8 = line#0
+g 9 = on#2 line
+g 10 = line#2
+g 11 = on#3 line
+g 12 = a#0 little
+g 13 = here
+g 14 = a#1 little
+g 15 = there
+g 16 = so that
+g 17 = they will go
+g 18 = stumbling
+g 19 = backward
+g 20 = and#0 will be injured
+g 21 = ensnared
+g 22 = and#1 captured
+
+@ 28:14
+HE: לָכֵ֛ן שִׁמְע֥וּ דְבַר־יְהוָ֖ה אַנְשֵׁ֣י לָצ֑וֹן מֹֽשְׁלֵי֙ הָעָ֣ם הַזֶּ֔ה אֲשֶׁ֖ר בִּירוּשָׁלִָֽם׃
+TOK: 0:לָכֵ֛ן 1:שִׁמְע֥וּ 2:דְבַר־ 3:יְהוָ֖ה 4:אַנְשֵׁ֣י 5:לָצ֑וֹן 6:מֹֽשְׁלֵי֙ 7:הָעָ֣ם 8:הַזֶּ֔ה 9:אֲשֶׁ֖ר 10:בִּירוּשָׁלִָֽם׃
+EN: Therefore hear the#0 word of the#1 LORD, O scoffers who rule this people in Jerusalem.
+g 0 = Therefore
+g 1 = hear
+g 2 = the#0 word
+g 3 = of the LORD
+g 6 = who rule
+g 7 = people
+g 8 = this
+g 10 = in Jerusalem
+g 4 5 = scoffers
+s 9 = relative marker implicit in the Jerusalem location
+t O = English vocative before scoffers
+
+@ 28:15
+HE: כִּ֣י אֲמַרְתֶּ֗ם כָּרַ֤תְנֽוּ בְרִית֙ אֶת־מָ֔וֶת וְעִם־שְׁא֖וֹל עָשִׂ֣ינוּ חֹזֶ֑ה שיט שׁוֹטֵ֤ף כִּֽי־עבר לֹ֣א יְבוֹאֵ֔נוּ כִּ֣י שַׂ֧מְנוּ כָזָ֛ב מַחְסֵ֖נוּ וּבַשֶּׁ֥קֶר נִסְתָּֽרְנוּ׃
+TOK: 0:כִּ֣י 1:אֲמַרְתֶּ֗ם 2:כָּרַ֤תְנֽוּ 3:בְרִית֙ 4:אֶת־ 5:מָ֔וֶת 6:וְעִם־ 7:שְׁא֖וֹל 8:עָשִׂ֣ינוּ 9:חֹזֶ֑ה 10:שיט 11:שׁוֹטֵ֤ף 12:כִּֽי־ 13:עבר 14:לֹ֣א 15:יְבוֹאֵ֔נוּ 16:כִּ֣י 17:שַׂ֧מְנוּ 18:כָזָ֛ב 19:מַחְסֵ֖נוּ 20:וּבַשֶּׁ֥קֶר 21:נִסְתָּֽרְנוּ׃
+EN: For you said, “We have#0 made#0 a covenant with#0 death; we#0 have#1 fashioned an agreement with#1 Sheol. When the overwhelming scourge passes through it will not touch us, because we#1 have#2 made#1 lies our#0 refuge and falsehood our#1 hiding place.”
+g 0 = For
+g 1 = you said
+g 2 = We have made
+g 3 = a covenant
+g 4 = with#0
+g 5 = death
+g 6 = with#1
+g 7 = Sheol
+g 8 = we#0 have fashioned
+g 9 = an agreement
+g 12 = When
+g 13 = passes through
+g 16 = because
+g 17 = we#1 have made
+g 18 = lies
+g 19 = our#0 refuge
+g 20 = and falsehood
+g 21 = our#1 hiding place
+g 10 = scourge
+g 11 = the overwhelming
+g 14 = not
+g 15 = it will + touch us
+
+@ 28:16
+HE: לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה הִנְנִ֛י יִסַּ֥ד בְּצִיּ֖וֹן אָ֑בֶן אֶ֣בֶן בֹּ֜חַן פִּנַּ֤ת יִקְרַת֙ מוּסָ֣ד מוּסָּ֔ד הַֽמַּאֲמִ֖ין לֹ֥א יָחִֽישׁ׃
+TOK: 0:לָכֵ֗ן 1:כֹּ֤ה 2:אָמַר֙ 3:אֲדֹנָ֣י 4:יְהוִ֔ה 5:הִנְנִ֛י 6:יִסַּ֥ד 7:בְּצִיּ֖וֹן 8:אָ֑בֶן 9:אֶ֣בֶן 10:בֹּ֜חַן 11:פִּנַּ֤ת 12:יִקְרַת֙ 13:מוּסָ֣ד 14:מוּסָּ֔ד 15:הַֽמַּאֲמִ֖ין 16:לֹ֥א 17:יָחִֽישׁ׃
+EN: So this is what the#0 Lord GOD says:  “See, I lay a#0 stone#0 in Zion, a#1 tested stone#1, a#2 precious cornerstone, a#3 sure foundation; the#1 one who believes will never be shaken.
+g 0 = So
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 7 = in Zion
+g 8 = a#0 stone
+g 15 = the#1 one who believes
+g 5 = See I
+g 9 = a#1 + stone#1
+g 10 = tested
+g 11 = a#2 + cornerstone
+g 12 = precious
+g 13 = a#3 + foundation
+g 14 = sure
+g 16 = never
+g 17 = will + be shaken
+s 6 = active variant isa-28-16: the installed founded form differs from the first-person construction found in the scrolls and Greek
+t lay = active variant isa-28-16: the verb follows the forms in 1QIsaᵃ, 1QIsaᵇ and the Greek
+
+@ 28:17
+HE: וְשַׂמְתִּ֤י מִשְׁפָּט֙ לְקָ֔ו וּצְדָקָ֖ה לְמִשְׁקָ֑לֶת וְיָעָ֤ה בָרָד֙ מַחְסֵ֣ה כָזָ֔ב וְסֵ֥תֶר מַ֖יִם יִשְׁטֹֽפוּ׃
+TOK: 0:וְשַׂמְתִּ֤י 1:מִשְׁפָּט֙ 2:לְקָ֔ו 3:וּצְדָקָ֖ה 4:לְמִשְׁקָ֑לֶת 5:וְיָעָ֤ה 6:בָרָד֙ 7:מַחְסֵ֣ה 8:כָזָ֔ב 9:וְסֵ֥תֶר 10:מַ֖יִם 11:יִשְׁטֹֽפוּ׃
+EN: I will#0 make justice the#0 measuring line and#0 righteousness the#1 level. Hail will#1 sweep away your#0 refuge of lies, and#1 water will#2 flood your#1 hiding place.
+g 0 = I will make
+g 1 = justice
+g 2 = the#0 measuring line
+g 3 = and#0 righteousness
+g 4 = the#1 level
+g 5 = will#1 sweep away
+g 6 = Hail
+g 8 = of lies
+g 10 = water
+g 11 = will#2 flood
+g 7 = refuge
+g 9 = and#1 + hiding place
+t your#0 = possessive supplied with refuge
+t your#1 = possessive supplied with hiding place
+
+@ 28:18
+HE: וְכֻפַּ֤ר בְּרִֽיתְכֶם֙ אֶת־מָ֔וֶת וְחָזוּתְכֶ֥ם אֶת־שְׁא֖וֹל לֹ֣א תָק֑וּם שׁ֤וֹט שׁוֹטֵף֙ כִּ֣י יַֽעֲבֹ֔ר וִהְיִ֥יתֶם ל֖וֹ לְמִרְמָֽס׃
+TOK: 0:וְכֻפַּ֤ר 1:בְּרִֽיתְכֶם֙ 2:אֶת־ 3:מָ֔וֶת 4:וְחָזוּתְכֶ֥ם 5:אֶת־ 6:שְׁא֖וֹל 7:לֹ֣א 8:תָק֑וּם 9:שׁ֤וֹט 10:שׁוֹטֵף֙ 11:כִּ֣י 12:יַֽעֲבֹ֔ר 13:וִהְיִ֥יתֶם 14:ל֖וֹ 15:לְמִרְמָֽס׃
+EN: Your covenant with#0 death will#0 be#0 dissolved, and your agreement with#1 Sheol will#1 not stand. When the overwhelming scourge passes through, you will#2 be#1 trampled by it.
+g 0 = will#0 be dissolved
+g 1 = Your covenant
+g 2 = with#0
+g 3 = death
+g 4 = and your agreement
+g 5 = with#1
+g 6 = Sheol
+g 7 = will#1 not
+g 8 = stand
+g 9 = scourge
+g 10 = the overwhelming
+g 11 = When
+g 12 = passes through
+g 13 = you will be
+g 14 = by it
+g 15 = trampled
+
+@ 28:19
+HE: מִדֵּ֤י עָבְרוֹ֙ יִקַּ֣ח אֶתְכֶ֔ם כִּֽי־בַבֹּ֧קֶר בַּבֹּ֛קֶר יַעֲבֹ֖ר בַּיּ֣וֹם וּבַלָּ֑יְלָה וְהָיָ֥ה רַק־זְוָעָ֖ה הָבִ֥ין שְׁמוּעָֽה׃
+TOK: 0:מִדֵּ֤י 1:עָבְרוֹ֙ 2:יִקַּ֣ח 3:אֶתְכֶ֔ם 4:כִּֽי־ 5:בַבֹּ֧קֶר 6:בַּבֹּ֛קֶר 7:יַעֲבֹ֖ר 8:בַּיּ֣וֹם 9:וּבַלָּ֑יְלָה 10:וְהָיָ֥ה 11:רַק־ 12:זְוָעָ֖ה 13:הָבִ֥ין 14:שְׁמוּעָֽה׃
+EN: As often as it#0 passes through#0, it#1 will#0 carry you away; it#2 will#1 sweep through#1 morning#0 after morning#1, by#0 day and by#1 night.”   The understanding of this message will#2 bring sheer terror.
+g 0 = As often as
+g 1 = it#0 passes through
+g 5 = morning#0
+g 6 = after morning
+g 7 = it#2 will sweep through
+g 8 = by#0 day
+g 9 = and by night
+g 11 = sheer
+g 12 = terror
+g 13 = The understanding
+g 14 = of + message
+g 2 = it#1 will carry + away
+g 3 = you
+s 4 = connective implicit before the repeated sweeps
+s 10 = source says it will be terror, which the English recasts as bringing terror
+t this = demonstrative supplied before message
+t will#2 bring = causative action supplied when terror is made the outcome of understanding
+
+@ 28:20
+HE: כִּֽי־קָצַ֥ר הַמַּצָּ֖ע מֵֽהִשְׂתָּרֵ֑עַ וְהַמַסֵּכָ֥ה צָ֖רָה כְּהִתְכַּנֵּֽס׃
+TOK: 0:כִּֽי־ 1:קָצַ֥ר 2:הַמַּצָּ֖ע 3:מֵֽהִשְׂתָּרֵ֑עַ 4:וְהַמַסֵּכָ֥ה 5:צָ֖רָה 6:כְּהִתְכַּנֵּֽס׃
+EN: Indeed, the#0 bed is too#0 short to#0 stretch out on, and the#1 blanket too#1 small to#1 wrap around you.
+g 0 = Indeed
+g 1 = is too short
+g 2 = the#0 bed
+g 3 = to#0 stretch out on
+g 4 = and the blanket
+g 5 = too#1 small
+g 6 = to#1 wrap around you
+
+@ 28:21
+HE: כִּ֤י כְהַר־פְּרָצִים֙ יָק֣וּם יְהוָ֔ה כְּעֵ֖מֶק בְּגִבְע֣וֹן יִרְגָּ֑ז לַעֲשׂ֤וֹת מַעֲשֵׂ֙הוּ֙ זָ֣ר מַעֲשֵׂ֔הוּ וְלַֽעֲבֹד֙ עֲבֹ֣דָת֔וֹ נָכְרִיָּ֖ה עֲבֹדָתֽוֹ׃
+TOK: 0:כִּ֤י 1:כְהַר־ 2:פְּרָצִים֙ 3:יָק֣וּם 4:יְהוָ֔ה 5:כְּעֵ֖מֶק 6:בְּגִבְע֣וֹן 7:יִרְגָּ֑ז 8:לַעֲשׂ֤וֹת 9:מַעֲשֵׂ֙הוּ֙ 10:זָ֣ר 11:מַעֲשֵׂ֔הוּ 12:וְלַֽעֲבֹד֙ 13:עֲבֹ֣דָת֔וֹ 14:נָכְרִיָּ֖ה 15:עֲבֹדָתֽוֹ׃
+EN: For the#0 LORD will#0 rise up as#0 at Mount Perazim. He will#1 rouse Himself as#1 in the#1 Valley of Gibeon, to#0 do His#0 work#0, His#1 strange work#1, and to#1 perform His#2 task#0, His#3 disturbing task#1.
+g 0 = For
+g 2 = Perazim
+g 3 = will#0 rise up
+g 4 = the#0 LORD
+g 5 = as#1 + the#1 Valley
+g 6 = of Gibeon
+g 7 = He will rouse Himself
+g 8 = to#0 do
+g 9 = His#0 work
+g 10 = strange
+g 11 = His#1 + work#1
+g 12 = and to perform
+g 13 = His#2 task
+g 14 = disturbing
+g 15 = His#3 + task#1
+g 1 = as#0 + Mount
+t at = location preposition supplied in the comparison to Mount Perazim
+t in = location preposition supplied in the comparison to the Valley of Gibeon
+
+@ 28:22
+HE: וְעַתָּה֙ אַל־תִּתְלוֹצָ֔צוּ פֶּֽן־יֶחְזְק֖וּ מֽוֹסְרֵיכֶ֑ם כִּֽי־כָלָ֨ה וְנֶחֱרָצָ֜ה שָׁמַ֗עְתִּי מֵאֵ֨ת אֲדֹנָ֧י יְהוִ֛ה צְבָא֖וֹת עַל־כָּל־הָאָֽרֶץ׃
+TOK: 0:וְעַתָּה֙ 1:אַל־ 2:תִּתְלוֹצָ֔צוּ 3:פֶּֽן־ 4:יֶחְזְק֖וּ 5:מֽוֹסְרֵיכֶ֑ם 6:כִּֽי־ 7:כָלָ֨ה 8:וְנֶחֱרָצָ֜ה 9:שָׁמַ֗עְתִּי 10:מֵאֵ֨ת 11:אֲדֹנָ֧י 12:יְהוִ֛ה 13:צְבָא֖וֹת 14:עַל־ 15:כָּל־ 16:הָאָֽרֶץ׃
+EN: So now, do not mock, or your shackles will become heavier. Indeed, I have heard from the#0 Lord GOD of#0 Hosts a decree of#1 destruction against the#1 whole land.
+g 0 = So now
+g 1 = do not
+g 2 = mock
+g 3 = or
+g 4 = will become heavier
+g 5 = your shackles
+g 6 = Indeed
+g 7 = of#1 destruction
+g 8 = a decree
+g 9 = I have heard
+g 12 = GOD
+g 13 = of#0 Hosts
+g 14 = against
+g 15 = the#1 whole
+g 16 = land
+g 10 = from
+g 11 = the#0 Lord
+
+@ 28:23
+HE: הַאֲזִ֥ינוּ וְשִׁמְע֖וּ קוֹלִ֑י הַקְשִׁ֥יבוּ וְשִׁמְע֖וּ אִמְרָתִֽי׃
+TOK: 0:הַאֲזִ֥ינוּ 1:וְשִׁמְע֖וּ 2:קוֹלִ֑י 3:הַקְשִׁ֥יבוּ 4:וְשִׁמְע֖וּ 5:אִמְרָתִֽי׃
+EN: Listen and#0 hear#0 my voice. Pay attention and#1 hear#1 what I say.
+g 0 = Listen
+g 1 = and#0 hear
+g 2 = my voice
+g 3 = Pay attention
+g 4 = and#1 hear
+g 5 = what I say
+
+@ 28:24
+HE: הֲכֹ֣ל הַיּ֔וֹם יַחֲרֹ֥שׁ הַחֹרֵ֖שׁ לִזְרֹ֑עַ יְפַתַּ֥ח וִֽיַשַׂדֵּ֖ד אַדְמָתֽוֹ׃
+TOK: 0:הֲכֹ֣ל 1:הַיּ֔וֹם 2:יַחֲרֹ֥שׁ 3:הַחֹרֵ֖שׁ 4:לִזְרֹ֑עַ 5:יְפַתַּ֥ח 6:וִֽיַשַׂדֵּ֖ד 7:אַדְמָתֽוֹ׃
+EN: Does#0 the#0 plowman plow for planting every day? Does#1 he continuously loosen and harrow the#1 soil?
+g 0 = every
+g 1 = day
+g 4 = for planting
+g 6 = and harrow
+g 7 = the#1 soil
+g 2 = Does#0 + plow
+g 3 = the#0 plowman
+g 5 = Does#1 he + loosen
+t continuously = supplied time adverb in the continuation of the every-day question
+
+@ 28:25
+HE: הֲלוֹא֙ אִם־שִׁוָּ֣ה פָנֶ֔יהָ וְהֵפִ֥יץ קֶ֖צַח וְכַמֹּ֣ן יִזְרֹ֑ק וְשָׂ֨ם חִטָּ֤ה שׂוֹרָה֙ וּשְׂעֹרָ֣ה נִסְמָ֔ן וְכֻסֶּ֖מֶת גְּבֻלָתֽוֹ׃
+TOK: 0:הֲלוֹא֙ 1:אִם־ 2:שִׁוָּ֣ה 3:פָנֶ֔יהָ 4:וְהֵפִ֥יץ 5:קֶ֖צַח 6:וְכַמֹּ֣ן 7:יִזְרֹ֑ק 8:וְשָׂ֨ם 9:חִטָּ֤ה 10:שׂוֹרָה֙ 11:וּשְׂעֹרָ֣ה 12:נִסְמָ֔ן 13:וְכֻסֶּ֖מֶת 14:גְּבֻלָתֽוֹ׃
+EN: When he#0 has leveled its#0 surface, does he#1 not sow caraway and#0 scatter cumin? He plants wheat in#0 rows and#1 barley in#1 plots, and#2 rye within its#1 border.
+g 0 = does he not
+g 1 = When
+g 2 = he#0 has leveled
+g 3 = its#0 surface
+g 5 = caraway
+g 8 = He plants
+g 9 = wheat
+g 10 = in#0 rows
+g 11 = and#1 barley
+g 12 = in#1 plots
+g 13 = and#2 rye
+g 14 = within its border
+g 4 = sow
+g 6 = and#0 + cumin
+g 7 = scatter
+
+@ 28:26
+HE: וְיִסְּר֥וֹ לַמִּשְׁפָּ֖ט אֱלֹהָ֥יו יוֹרֶֽנּוּ׃
+TOK: 0:וְיִסְּר֥וֹ 1:לַמִּשְׁפָּ֖ט 2:אֱלֹהָ֥יו 3:יוֹרֶֽנּוּ׃
+EN: For his God instructs and teaches him properly.
+g 1 = properly
+g 0 = For + instructs
+g 2 = his God
+g 3 = teaches him
+t and = English connective between the two instruction verbs
+
+@ 28:27
+HE: כִּ֣י לֹ֤א בֶֽחָרוּץ֙ י֣וּדַשׁ קֶ֔צַח וְאוֹפַ֣ן עֲגָלָ֔ה עַל־כַּמֹּ֖ן יוּסָּ֑ב כִּ֧י בַמַּטֶּ֛ה יֵחָ֥בֶט קֶ֖צַח וְכַמֹּ֥ן בַּשָּֽׁבֶט׃
+TOK: 0:כִּ֣י 1:לֹ֤א 2:בֶֽחָרוּץ֙ 3:י֣וּדַשׁ 4:קֶ֔צַח 5:וְאוֹפַ֣ן 6:עֲגָלָ֔ה 7:עַל־ 8:כַּמֹּ֖ן 9:יוּסָּ֑ב 10:כִּ֧י 11:בַמַּטֶּ֛ה 12:יֵחָ֥בֶט 13:קֶ֖צַח 14:וְכַמֹּ֥ן 15:בַּשָּֽׁבֶט׃
+EN: Surely caraway#0 is#0 not#0 threshed with#0 a#0 sledge, and#0 the#0 wheel of a#1 cart is#1 not#1 rolled over the#1 cumin#0. But caraway#1 is#2 beaten out with#1 a#2 stick, and#1 cumin#1 with#2 a#3 rod.
+g 0 = Surely
+g 2 = with#0 a sledge
+g 4 = caraway#0
+g 5 = and#0 the wheel
+g 6 = of a cart
+g 7 = over
+g 8 = the#1 cumin
+g 10 = But
+g 11 = with#1 a stick
+g 12 = is#2 beaten out
+g 13 = caraway#1
+g 14 = and#1 cumin
+g 15 = with#2 a rod
+g 1 = not#0 + not#1
+g 3 = is#0 + threshed
+g 9 = is#1 + rolled
+
+@ 28:28
+HE: לֶ֣חֶם יוּדָ֔ק כִּ֛י לֹ֥א לָנֶ֖צַח אָד֣וֹשׁ יְדוּשֶׁ֑נּוּ וְ֠הָמַם גִּלְגַּ֧ל עֶגְלָת֛וֹ וּפָרָשָׁ֖יו לֹֽא־יְדֻקֶּֽנּוּ׃
+TOK: 0:לֶ֣חֶם 1:יוּדָ֔ק 2:כִּ֛י 3:לֹ֥א 4:לָנֶ֖צַח 5:אָד֣וֹשׁ 6:יְדוּשֶׁ֑נּוּ 7:וְ֠הָמַם 8:גִּלְגַּ֧ל 9:עֶגְלָת֛וֹ 10:וּפָרָשָׁ֖יו 11:לֹֽא־ 12:יְדֻקֶּֽנּוּ׃
+EN: Grain for bread must be ground, but it#0 is not#0 endlessly threshed. Though the#0 wheels of the#1 cart roll over it#1, the#2 horses do not#1 crush it#2.
+g 0 = Grain for bread
+g 1 = must be ground
+g 2 = but
+g 9 = of the cart
+g 10 = the#2 horses
+g 11 = do not
+g 12 = crush it
+g 3 = not#0
+g 4 = endlessly
+g 5 6 = it#0 is + threshed
+g 7 = roll over
+g 8 = the#0 wheels
+t Though = concessive connective supplied before the cart wheels
+t it#1 = supplied object of the rolling action
+
+@ 28:29
+HE: גַּם־זֹ֕את מֵעִ֛ם יְהוָ֥ה צְבָא֖וֹת יָצָ֑אָה הִפְלִ֣יא עֵצָ֔ה הִגְדִּ֖יל תּוּשִׁיָּֽה׃
+TOK: 0:גַּם־ 1:זֹ֕את 2:מֵעִ֛ם 3:יְהוָ֥ה 4:צְבָא֖וֹת 5:יָצָ֑אָה 6:הִפְלִ֣יא 7:עֵצָ֔ה 8:הִגְדִּ֖יל 9:תּוּשִׁיָּֽה׃
+EN: This also comes from the LORD of Hosts, who is wonderful in#0 counsel and excellent in#1 wisdom.
+g 0 = also
+g 1 = This
+g 2 = from
+g 3 = the LORD
+g 4 = of Hosts
+g 5 = comes
+g 7 = in#0 counsel
+g 8 = excellent
+g 9 = in#1 wisdom
+g 6 = wonderful
+t who = English relative marker before the two parallel descriptions
+t is = copula supplied in the English adjectival predicate
+t and = English connective between the parallel predicates

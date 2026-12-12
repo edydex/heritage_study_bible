@@ -1,0 +1,668 @@
+# Old Testament BSB review: 1 Chronicles 29
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 29:1
+HE: וַיֹּ֨אמֶר דָּוִ֤יד הַמֶּ֙לֶךְ֙ לְכָל־הַקָּהָ֔ל שְׁלֹמֹ֨ה בְנִ֥י אֶחָ֛ד בָּֽחַר־בּ֥וֹ אֱלֹהִ֖ים נַ֣עַר וָרָ֑ךְ וְהַמְּלָאכָ֣ה גְדוֹלָ֔ה כִּ֣י לֹ֤א לְאָדָם֙ הַבִּירָ֔ה כִּ֖י לַיהוָ֥ה אֱלֹהִֽים׃
+TOK: 0:וַיֹּ֨אמֶר 1:דָּוִ֤יד 2:הַמֶּ֙לֶךְ֙ 3:לְכָל־ 4:הַקָּהָ֔ל 5:שְׁלֹמֹ֨ה 6:בְנִ֥י 7:אֶחָ֛ד 8:בָּֽחַר־ 9:בּ֥וֹ 10:אֱלֹהִ֖ים 11:נַ֣עַר 12:וָרָ֑ךְ 13:וְהַמְּלָאכָ֣ה 14:גְדוֹלָ֔ה 15:כִּ֣י 16:לֹ֤א 17:לְאָדָם֙ 18:הַבִּירָ֔ה 19:כִּ֖י 20:לַיהוָ֥ה 21:אֱלֹהִֽים׃
+EN: Then King David said to the#0 whole assembly, “My son Solomon, the#1 one whom God#0 has chosen, is#0 young and inexperienced. The task is#1 great because this palace is#2 not for#0 man, but for#1 the#2 LORD God#1.
+g 0 = Then + said
+g 1 = David
+g 2 = King
+g 3 = to the whole
+g 4 = assembly
+g 5 = Solomon
+g 6 = My son
+g 7 = the#1 one
+g 8 = has chosen
+g 9 = whom
+g 10 = God#0
+g 11 = young
+g 12 = and inexperienced
+g 13 = The task
+g 14 = great
+g 15 = because
+g 17 = for#0 man
+g 19 = but
+g 20 = for#1 the LORD
+g 21 = God#1
+g 16 = not
+g 18 = palace
+t is#0 = supplied copula before the description of Solomon
+t is#1 = supplied copula before great
+t is#2 = supplied copula before the palace purpose
+t this = supplied demonstrative for the palace
+
+@ 29:2
+HE: וּֽכֲכָל־כֹּחִ֞י הֲכִינ֣וֹתִי לְבֵית־אֱלֹהַ֗י הַזָּהָ֣ב׀ לַ֠זָּהָב וְהַכֶּ֨סֶף לַכֶּ֜סֶף וְהַנְּחֹ֣שֶׁת לַנְּחֹ֗שֶׁת הַבַּרְזֶל֙ לַבַּרְזֶ֔ל וְהָעֵצִ֖ים לָעֵצִ֑ים אַבְנֵי־שֹׁ֨הַם וּמִלּוּאִ֜ים אַבְנֵי־פ֣וּךְ וְרִקְמָ֗ה וְכֹ֨ל אֶ֧בֶן יְקָרָ֛ה וְאַבְנֵי־שַׁ֖יִשׁ לָרֹֽב׃
+TOK: 0:וּֽכֲכָל־ 1:כֹּחִ֞י 2:הֲכִינ֣וֹתִי 3:לְבֵית־ 4:אֱלֹהַ֗י 5:הַזָּהָ֣ב׀ 6:לַ֠זָּהָב 7:וְהַכֶּ֨סֶף 8:לַכֶּ֜סֶף 9:וְהַנְּחֹ֣שֶׁת 10:לַנְּחֹ֗שֶׁת 11:הַבַּרְזֶל֙ 12:לַבַּרְזֶ֔ל 13:וְהָעֵצִ֖ים 14:לָעֵצִ֑ים 15:אַבְנֵי־ 16:שֹׁ֨הַם 17:וּמִלּוּאִ֜ים 18:אַבְנֵי־ 19:פ֣וּךְ 20:וְרִקְמָ֗ה 21:וְכֹ֨ל 22:אֶ֧בֶן 23:יְקָרָ֛ה 24:וְאַבְנֵי־ 25:שַׁ֖יִשׁ 26:לָרֹֽב׃
+EN: Now with all#0 my#0 ability I have made provision for#0 the#0 house of#0 my#1 God—gold#0 for#1 the#1 gold#1 articles, silver#0 for#2 the#2 silver#1, bronze#0 for#3 the#3 bronze#1, iron#0 for#4 the#4 iron#1, and#0 wood#0 for#5 the#5 wood#1, as#0 well as#1 onyx for#6 the#6 settings, turquoise, stones#0 of#1 various colors, all#1 kinds of#2 precious stones#1, and#1 slabs of#3 marble—all#2 in abundance.
+g 0 = Now with all
+g 1 = my#0 ability
+g 2 = I have made provision
+g 3 = for#0 the house
+g 4 = of#0 my God
+g 5 = gold#0
+g 7 = silver#0
+g 8 = for#2 the silver
+g 9 = bronze#0
+g 10 = for#3 the bronze
+g 11 = iron#0
+g 12 = for#4 the iron
+g 13 = and#0 wood
+g 14 = for#5 the wood
+g 17 = for#6 the settings
+g 21 = all#1 kinds
+g 22 = stones#1
+g 23 = of#2 precious
+g 24 = and#1 slabs
+g 25 = of#3 marble
+g 6 = for#1 the gold
+g 15 16 = onyx
+g 18 19 = turquoise
+g 20 = stones#0 of various colors
+g 26 = in abundance
+t articles = BSB names what is to be made from gold
+t as#0 well as = BSB connects the materials in its list
+t all#2 = BSB makes the scope of the closing abundance explicit
+
+@ 29:3
+HE: וְע֗וֹד בִּרְצוֹתִי֙ בְּבֵ֣ית אֱלֹהַ֔י יֶשׁ־לִ֥י סְגֻלָּ֖ה זָהָ֣ב וָכָ֑סֶף נָתַ֤תִּי לְבֵית־אֱלֹהַי֙ לְמַ֔עְלָה מִכָּל־הֲכִינ֖וֹתִי לְבֵ֥ית הַקֹּֽדֶשׁ׃
+TOK: 0:וְע֗וֹד 1:בִּרְצוֹתִי֙ 2:בְּבֵ֣ית 3:אֱלֹהַ֔י 4:יֶשׁ־ 5:לִ֥י 6:סְגֻלָּ֖ה 7:זָהָ֣ב 8:וָכָ֑סֶף 9:נָתַ֤תִּי 10:לְבֵית־ 11:אֱלֹהַי֙ 12:לְמַ֔עְלָה 13:מִכָּל־ 14:הֲכִינ֖וֹתִי 15:לְבֵ֥ית 16:הַקֹּֽדֶשׁ׃
+EN: Moreover, because of#0 my#0 delight in the house of#1 my#1 God, I#0 now give for#0 it my#2 personal treasures of#2 gold and#0 silver, over and#1 above all that I#1 have provided for#1 this holy temple:
+g 0 = Moreover
+g 1 = because of my delight
+g 2 = in the house
+g 3 = of#1 my God
+g 7 = of#2 gold
+g 8 = and#0 silver
+g 12 = over and above
+g 13 = all
+g 14 = that I have provided
+g 15 = for#1 + temple
+g 5 = my#2
+g 6 = personal treasures
+g 9 = I#0 + give
+g 10 = for#0
+g 16 = holy
+s 4 = Hebrew states possession separately before BSB's possessed object
+s 11 = Hebrew repeats my God, while BSB uses the pronoun for the building
+t it = English substitutes for the repeated house phrase
+t now = BSB specifies the timing of the gift
+t this = supplied demonstrative for the sanctuary
+
+@ 29:4
+HE: שְׁלֹ֧שֶׁת אֲלָפִ֛ים כִּכְּרֵ֥י זָהָ֖ב מִזְּהַ֣ב אוֹפִ֑יר וְשִׁבְעַ֨ת אֲלָפִ֤ים כִּכַּר־כֶּ֙סֶף֙ מְזֻקָּ֔ק לָט֖וּחַ קִיר֥וֹת הַבָּתִּֽים׃
+TOK: 0:שְׁלֹ֧שֶׁת 1:אֲלָפִ֛ים 2:כִּכְּרֵ֥י 3:זָהָ֖ב 4:מִזְּהַ֣ב 5:אוֹפִ֑יר 6:וְשִׁבְעַ֨ת 7:אֲלָפִ֤ים 8:כִּכַּר־ 9:כֶּ֙סֶף֙ 10:מְזֻקָּ֔ק 11:לָט֖וּחַ 12:קִיר֥וֹת 13:הַבָּתִּֽים׃
+EN: three thousand#0 talents#0 of#0 gold#0 (the#0 gold#1 of#1 Ophir) and seven thousand#1 talents#1 of#2 refined silver, to overlay the#1 walls of#3 the#2 buildings,
+g 0 = three
+g 1 = thousand#0
+g 2 = talents#0
+g 3 = of#0 gold
+g 4 = the#0 gold
+g 5 = of#1 Ophir
+g 6 = and seven
+g 7 = thousand#1
+g 8 = talents#1
+g 9 = silver
+g 10 = of#2 refined
+g 11 = to overlay
+g 12 = the#1 walls
+g 13 = of#3 the buildings
+
+@ 29:5
+HE: לַזָּהָ֤ב לַזָּהָב֙ וְלַכֶּ֣סֶף לַכֶּ֔סֶף וּלְכָל־מְלָאכָ֖ה בְּיַ֣ד חָרָשִׁ֑ים וּמִ֣י מִתְנַדֵּ֔ב לְמַלֹּ֥אות יָד֛וֹ הַיּ֖וֹם לַיהוָֽה׃
+TOK: 0:לַזָּהָ֤ב 1:לַזָּהָב֙ 2:וְלַכֶּ֣סֶף 3:לַכֶּ֔סֶף 4:וּלְכָל־ 5:מְלָאכָ֖ה 6:בְּיַ֣ד 7:חָרָשִׁ֑ים 8:וּמִ֣י 9:מִתְנַדֵּ֔ב 10:לְמַלֹּ֥אות 11:יָד֛וֹ 12:הַיּ֖וֹם 13:לַיהוָֽה׃
+EN: for#0 the#0 gold work#0 and#0 the#1 silver work#1, and#1 for#1 all the#2 work#2 to#0 be done by the#3 craftsmen. Now who will volunteer to#1 consecrate himself to#2 the#4 LORD today?”
+g 0 1 = for#0 the gold work
+g 2 3 = and#0 the silver work
+g 4 = and#1 for all
+g 5 = the#2 work
+g 7 = the#3 craftsmen
+g 8 = Now who
+g 12 = today
+g 13 = to#2 the LORD
+g 6 = by
+g 9 = will volunteer
+g 10 11 = to#1 consecrate himself // idiom literally filling one's hand
+t to#0 be done = BSB makes the work of the craftsmen a passive clause
+
+@ 29:6
+HE: וַיִּֽתְנַדְּבוּ֩ שָׂרֵ֨י הָאָב֜וֹת וְשָׂרֵ֣י׀ שִׁבְטֵ֣י יִשְׂרָאֵ֗ל וְשָׂרֵ֤י הָאֲלָפִים֙ וְהַמֵּא֔וֹת וּלְשָׂרֵ֖י מְלֶ֥אכֶת הַמֶּֽלֶךְ׃
+TOK: 0:וַיִּֽתְנַדְּבוּ֩ 1:שָׂרֵ֨י 2:הָאָב֜וֹת 3:וְשָׂרֵ֣י׀ 4:שִׁבְטֵ֣י 5:יִשְׂרָאֵ֗ל 6:וְשָׂרֵ֤י 7:הָאֲלָפִים֙ 8:וְהַמֵּא֔וֹת 9:וּלְשָׂרֵ֖י 10:מְלֶ֥אכֶת 11:הַמֶּֽלֶךְ׃
+EN: Then the#0 leaders of#0 the#1 households, the#2 officers of#1 the#3 tribes of#2 Israel, the#4 commanders of#3 thousands and#0 of#4 hundreds, and#1 the#5 officials in charge of#5 the#6 king’s work gave willingly.
+g 3 = the#2 officers
+g 4 = of#1 the tribes
+g 5 = of#2 Israel
+g 6 = the#4 commanders
+g 7 = of#3 thousands
+g 8 = and#0 of hundreds
+g 10 = work
+g 0 = Then + gave willingly
+g 1 = the#0 leaders
+g 2 = of#0 the households
+g 9 = and#1 the officials + in charge of
+g 11 = the#6 king’s
+
+@ 29:7
+HE: וַֽיִּתְּנ֞וּ לַעֲבוֹדַ֣ת בֵּית־הָאֱלֹהִ֗ים זָהָ֞ב כִּכָּרִ֣ים חֲמֵֽשֶׁת־אֲלָפִים֮ וַאֲדַרְכֹנִ֣ים רִבּוֹ֒ וְכֶ֗סֶף כִּכָּרִים֙ עֲשֶׂ֣רֶת אֲלָפִ֔ים וּנְחֹ֕שֶׁת רִבּ֛וֹ וּשְׁמוֹנַ֥ת אֲלָפִ֖ים כִּכָּרִ֑ים וּבַרְזֶ֖ל מֵֽאָה־אֶ֥לֶף כִּכָּרִֽים׃
+TOK: 0:וַֽיִּתְּנ֞וּ 1:לַעֲבוֹדַ֣ת 2:בֵּית־ 3:הָאֱלֹהִ֗ים 4:זָהָ֞ב 5:כִּכָּרִ֣ים 6:חֲמֵֽשֶׁת־ 7:אֲלָפִים֮ 8:וַאֲדַרְכֹנִ֣ים 9:רִבּוֹ֒ 10:וְכֶ֗סֶף 11:כִּכָּרִים֙ 12:עֲשֶׂ֣רֶת 13:אֲלָפִ֔ים 14:וּנְחֹ֕שֶׁת 15:רִבּ֛וֹ 16:וּשְׁמוֹנַ֥ת 17:אֲלָפִ֖ים 18:כִּכָּרִ֑ים 19:וּבַרְזֶ֖ל 20:מֵֽאָה־ 21:אֶ֥לֶף 22:כִּכָּרִֽים׃
+EN: Toward the service of#0 God’s house they gave 5,000#0 talents#0 and#0 10#0,000#1 darics of#1 gold, 10#1,000#2 talents#1 of#2 silver, 18,000#3 talents#2 of#3 bronze, and#1 100,000#4 talents#3 of#4 iron.
+g 0 = they gave
+g 1 = Toward the service
+g 2 = house
+g 3 = of#0 God’s
+g 4 = of#1 gold
+g 5 = talents#0
+g 6 7 = 5,000
+g 10 = of#2 silver
+g 11 = talents#1
+g 12 13 = 10#1,000
+g 14 = of#3 bronze
+g 18 = talents#2
+g 22 = talents#3
+g 8 = and#0 + darics
+g 9 = 10#0,000
+g 15 16 17 = 18,000
+g 19 = and#1 + of#4 iron
+g 20 21 = 100,000
+
+@ 29:8
+HE: וְהַנִּמְצָ֤א אִתּוֹ֙ אֲבָנִ֔ים נָתְנ֖וּ לְאוֹצַ֣ר בֵּית־יְהוָ֑ה עַ֥ל יַד־יְחִיאֵ֖ל הַגֵּרְשֻׁנִּֽי׃
+TOK: 0:וְהַנִּמְצָ֤א 1:אִתּוֹ֙ 2:אֲבָנִ֔ים 3:נָתְנ֖וּ 4:לְאוֹצַ֣ר 5:בֵּית־ 6:יְהוָ֑ה 7:עַ֥ל 8:יַד־ 9:יְחִיאֵ֖ל 10:הַגֵּרְשֻׁנִּֽי׃
+EN: Whoever had precious stones gave them to the#0 treasury of#0 the#1 house of#1 the#2 LORD, under the#3 care of#2 Jehiel the#4 Gershonite.
+g 4 = to the treasury
+g 5 = of#0 the house
+g 6 = of#1 the LORD
+g 7 = under
+g 8 = the#3 care
+g 9 = of#2 Jehiel
+g 10 = the#4 Gershonite
+g 0 = Whoever
+g 1 = had // comitative possession in the relative clause
+g 2 = stones
+g 3 = gave
+t precious = BSB supplies a quality for the stones from the context
+t them = BSB supplies the object of the giving verb from the previous clause
+
+@ 29:9
+HE: וַיִּשְׂמְח֤וּ הָעָם֙ עַל־הִֽתְנַדְּבָ֔ם כִּ֚י בְּלֵ֣ב שָׁלֵ֔ם הִֽתְנַדְּב֖וּ לַיהוָ֑ה וְגַם֙ דָּוִ֣יד הַמֶּ֔לֶךְ שָׂמַ֖ח שִׂמְחָ֥ה גְדוֹלָֽה׃
+TOK: 0:וַיִּשְׂמְח֤וּ 1:הָעָם֙ 2:עַל־ 3:הִֽתְנַדְּבָ֔ם 4:כִּ֚י 5:בְּלֵ֣ב 6:שָׁלֵ֔ם 7:הִֽתְנַדְּב֖וּ 8:לַיהוָ֑ה 9:וְגַם֙ 10:דָּוִ֣יד 11:הַמֶּ֔לֶךְ 12:שָׂמַ֖ח 13:שִׂמְחָ֥ה 14:גְדוֹלָֽה׃
+EN: And#0 the#0 people rejoiced#0 at the#1 willing response of their leaders, for they had given to the#2 LORD freely and wholeheartedly. And#1 King David also rejoiced#1 greatly.
+g 0 = And#0 + rejoiced#0
+g 1 = the#0 people
+g 2 = at
+g 4 = for
+g 5 6 = and wholeheartedly
+g 10 = David
+g 14 = greatly
+g 3 = the#1 willing response
+g 7 = they had given + freely
+g 8 = to the LORD
+g 9 = And#1 + also
+g 11 = King
+g 12 13 = rejoiced#1
+t of their leaders = BSB names the referent of the suffix on volunteering
+
+@ 29:10
+HE: וַיְבָ֤רֶךְ דָּוִיד֙ אֶת־יְהוָ֔ה לְעֵינֵ֖י כָּל־הַקָּהָ֑ל וַיֹּ֣אמֶר דָּוִ֗יד בָּר֨וּךְ אַתָּ֤ה יְהוָה֙ אֱלֹהֵי֙ יִשְׂרָאֵ֣ל אָבִ֔ינוּ מֵעוֹלָ֖ם וְעַד־עוֹלָֽם׃
+TOK: 0:וַיְבָ֤רֶךְ 1:דָּוִיד֙ 2:אֶת־ 3:יְהוָ֔ה 4:לְעֵינֵ֖י 5:כָּל־ 6:הַקָּהָ֑ל 7:וַיֹּ֣אמֶר 8:דָּוִ֗יד 9:בָּר֨וּךְ 10:אַתָּ֤ה 11:יְהוָה֙ 12:אֱלֹהֵי֙ 13:יִשְׂרָאֵ֣ל 14:אָבִ֔ינוּ 15:מֵעוֹלָ֖ם 16:וְעַד־ 17:עוֹלָֽם׃
+EN: Then David blessed#0 the#0 LORD#0 in the#1 sight of#0 all the#2 assembly and said:  “May You be blessed#1, O LORD#1, God of#1 our father Israel, from everlasting#0 to everlasting#1.
+g 0 = Then + blessed#0
+g 1 = David
+g 3 = the#0 LORD
+g 4 = in the sight
+g 5 = of#0 all
+g 6 = the#2 assembly
+g 7 = and said
+g 11 = O LORD
+g 12 = God
+g 13 = Israel
+g 14 = of#1 our father
+g 15 = from everlasting
+g 16 = to
+g 17 = everlasting#1
+g 9 = May + be blessed
+g 10 = You
+s 2 = object marker without a separate English word
+s 8 = BSB does not repeat David after the second speech verb
+
+@ 29:11
+HE: לְךָ֣ יְ֠הוָה הַגְּדֻלָּ֨ה וְהַגְּבוּרָ֤ה וְהַתִּפְאֶ֙רֶת֙ וְהַנֵּ֣צַח וְהַה֔וֹד כִּי־כֹ֖ל בַּשָּׁמַ֣יִם וּבָאָ֑רֶץ לְךָ֤ יְהוָה֙ הַמַּמְלָכָ֔ה וְהַמִּתְנַשֵּׂ֖א לְכֹ֥ל׀ לְרֹֽאשׁ׃
+TOK: 0:לְךָ֣ 1:יְ֠הוָה 2:הַגְּדֻלָּ֨ה 3:וְהַגְּבוּרָ֤ה 4:וְהַתִּפְאֶ֙רֶת֙ 5:וְהַנֵּ֣צַח 6:וְהַה֔וֹד 7:כִּי־ 8:כֹ֖ל 9:בַּשָּׁמַ֣יִם 10:וּבָאָ֑רֶץ 11:לְךָ֤ 12:יְהוָה֙ 13:הַמַּמְלָכָ֔ה 14:וְהַמִּתְנַשֵּׂ֖א 15:לְכֹ֥ל׀ 16:לְרֹֽאשׁ׃
+EN: Yours#0, O#0 LORD#0, is#0 the#0 greatness and#0 the#1 power and#1 the#2 glory and#2 the#3 splendor and#3 the#4 majesty, for everything in heaven and#4 on earth belongs to You#0.  Yours#1, O#1 LORD#1, is#1 the#5 kingdom, and#5 You#1 are exalted as head over all.
+g 0 = Yours#0
+g 1 = O#0 LORD
+g 2 = the#0 greatness
+g 3 = and#0 the power
+g 4 = and#1 the glory
+g 7 = for
+g 8 = everything
+g 9 = in heaven
+g 11 = Yours#1
+g 12 = O#1 LORD
+g 14 = and#5 You are exalted
+g 15 = over all
+g 16 = as head
+g 5 = and#2 the splendor
+g 6 = and#3 the majesty
+g 10 = and#4 on earth
+g 13 = the#5 kingdom
+t is#0 = supplied copula before greatness
+t is#1 = supplied copula before kingdom
+t belongs to You = BSB makes the first possession relation explicit again
+
+@ 29:12
+HE: וְהָעֹ֤שֶׁר וְהַכָּבוֹד֙ מִלְּפָנֶ֔יךָ וְאַתָּה֙ מוֹשֵׁ֣ל בַּכֹּ֔ל וּבְיָדְךָ֖ כֹּ֣חַ וּגְבוּרָ֑ה וּבְיָ֣דְךָ֔ לְגַדֵּ֥ל וּלְחַזֵּ֖ק לַכֹּֽל׃
+TOK: 0:וְהָעֹ֤שֶׁר 1:וְהַכָּבוֹד֙ 2:מִלְּפָנֶ֔יךָ 3:וְאַתָּה֙ 4:מוֹשֵׁ֣ל 5:בַּכֹּ֔ל 6:וּבְיָדְךָ֖ 7:כֹּ֣חַ 8:וּגְבוּרָ֑ה 9:וּבְיָ֣דְךָ֔ 10:לְגַדֵּ֥ל 11:וּלְחַזֵּ֖ק 12:לַכֹּֽל׃
+EN: Both riches and#0 honor come from You#0, and#1 You#1 are#0 the ruler over all#0. In Your hands are#1 power and#2 might to#0 exalt and#3 give strength to#1 all#1.
+g 1 = and#0 honor
+g 3 = and#1 You
+g 5 = over all
+g 6 = In Your hands
+g 7 = power
+g 8 = and#2 might
+g 10 = to#0 exalt
+g 11 = and#3 give strength
+g 12 = to#1 all
+g 0 = riches
+g 2 = from You
+g 4 = the ruler
+s 9 = BSB mentions the repeated power in your hand expression once
+t Both = BSB makes the paired subjects explicit
+t come = BSB supplies a verb of source
+t are#0 = supplied copula before ruler
+t are#1 = supplied copula before might
+
+@ 29:13
+HE: וְעַתָּ֣ה אֱלֹהֵ֔ינוּ מוֹדִ֥ים אֲנַ֖חְנוּ לָ֑ךְ וּֽמְהַֽלְלִ֖ים לְשֵׁ֥ם תִּפְאַרְתֶּֽךָ׃
+TOK: 0:וְעַתָּ֣ה 1:אֱלֹהֵ֔ינוּ 2:מוֹדִ֥ים 3:אֲנַ֖חְנוּ 4:לָ֑ךְ 5:וּֽמְהַֽלְלִ֖ים 6:לְשֵׁ֥ם 7:תִּפְאַרְתֶּֽךָ׃
+EN: Now therefore, our God, we#0 give You thanks, and we#1 praise Your glorious name.
+g 0 = Now therefore
+g 1 = our God
+g 3 = we#0
+g 5 = and we praise
+g 6 = name
+g 7 = Your glorious
+g 2 = give + thanks
+g 4 = You
+
+@ 29:14
+HE: וְכִ֨י מִ֤י אֲנִי֙ וּמִ֣י עַמִּ֔י כִּֽי־נַעְצֹ֣ר כֹּ֔חַ לְהִתְנַדֵּ֖ב כָּזֹ֑את כִּֽי־מִמְּךָ֣ הַכֹּ֔ל וּמִיָּדְךָ֖ נָתַ֥נּוּ לָֽךְ׃
+TOK: 0:וְכִ֨י 1:מִ֤י 2:אֲנִי֙ 3:וּמִ֣י 4:עַמִּ֔י 5:כִּֽי־ 6:נַעְצֹ֣ר 7:כֹּ֔חַ 8:לְהִתְנַדֵּ֖ב 9:כָּזֹ֑את 10:כִּֽי־ 11:מִמְּךָ֣ 12:הַכֹּ֔ל 13:וּמִיָּדְךָ֖ 14:נָתַ֥נּוּ 15:לָֽךְ׃
+EN: But who#0 am I, and#0 who#1 are my people, that we#0 should be able to#0 give as#0 generously as#1 this? For everything comes from#0 You#0, and#1 from#1 Your own hand we#1 have given to#1 You#1.
+g 0 = But
+g 1 = who#0
+g 2 = I
+g 3 = and#0 who
+g 4 = my people
+g 5 = that
+g 8 = to#0 give as generously
+g 9 = as#1 this
+g 10 = For
+g 12 = everything
+g 14 = we#1 have given
+g 15 = to#1 You
+g 6 7 = we#0 should be able
+g 11 = from#0 You
+g 13 = and#1 from Your + hand
+t am = supplied copula before the first subject
+t are = supplied copula before the second subject
+t comes = BSB supplies a verb of source
+t own = BSB emphasizes the explicit possessive suffix
+
+@ 29:15
+HE: כִּֽי־גֵרִ֨ים אֲנַ֧חְנוּ לְפָנֶ֛יךָ וְתוֹשָׁבִ֖ים כְּכָל־אֲבֹתֵ֑ינוּ כַּצֵּ֧ל׀ יָמֵ֛ינוּ עַל־הָאָ֖רֶץ וְאֵ֥ין מִקְוֶֽה׃
+TOK: 0:כִּֽי־ 1:גֵרִ֨ים 2:אֲנַ֧חְנוּ 3:לְפָנֶ֛יךָ 4:וְתוֹשָׁבִ֖ים 5:כְּכָל־ 6:אֲבֹתֵ֑ינוּ 7:כַּצֵּ֧ל׀ 8:יָמֵ֛ינוּ 9:עַל־ 10:הָאָ֖רֶץ 11:וְאֵ֥ין 12:מִקְוֶֽה׃
+EN: For we are#0 foreigners and strangers in Your presence, as were all our forefathers. Our days on earth are#1 like a shadow, without hope.
+g 0 = For
+g 1 = foreigners
+g 2 = we
+g 3 = in Your presence
+g 4 = and strangers
+g 5 = as + all
+g 6 = our forefathers
+g 7 = like a shadow
+g 8 = Our days
+g 9 = on
+g 10 = earth
+g 11 = without
+g 12 = hope
+t are#0 = supplied copula before foreigners
+t are#1 = supplied copula before the shadow comparison
+t were = BSB adds a verb for the comparison with the ancestors
+
+@ 29:16
+HE: יְהוָ֣ה אֱלֹהֵ֔ינוּ כֹּ֣ל הֶהָמ֤וֹן הַזֶּה֙ אֲשֶׁ֣ר הֲכִינֹ֔נוּ לִבְנֽוֹת־לְךָ֥ בַ֖יִת לְשֵׁ֣ם קָדְשֶׁ֑ךָ מִיָּדְךָ֥ היא וּלְךָ֥ הַכֹּֽל׃
+TOK: 0:יְהוָ֣ה 1:אֱלֹהֵ֔ינוּ 2:כֹּ֣ל 3:הֶהָמ֤וֹן 4:הַזֶּה֙ 5:אֲשֶׁ֣ר 6:הֲכִינֹ֔נוּ 7:לִבְנֽוֹת־ 8:לְךָ֥ 9:בַ֖יִת 10:לְשֵׁ֣ם 11:קָדְשֶׁ֑ךָ 12:מִיָּדְךָ֥ 13:היא 14:וּלְךָ֥ 15:הַכֹּֽל׃
+EN: O LORD our God, from Your#0 hand comes all#0 this abundance that we have provided to#0 build You#0 a house for Your#1 holy Name, and all#1 of it belongs to#1 You#1.
+g 0 = O LORD
+g 1 = our God
+g 2 = all#0
+g 3 = abundance
+g 4 = this
+g 5 = that
+g 6 = we have provided
+g 7 = to#0 build
+g 8 = You#0
+g 9 = a house
+g 10 = for + Name
+g 11 = Your#1 holy
+g 12 = from Your hand
+g 14 = and + belongs to You
+s 13 = written feminine pronoun, read masculine; the identified abundance is already explicit in English
+g 15 = all#1
+t comes = BSB supplies a verb of source
+t of it = BSB makes the partitive relation explicit
+
+@ 29:17
+HE: וְיָדַ֣עְתִּי אֱלֹהַ֔י כִּ֤י אַתָּה֙ בֹּחֵ֣ן לֵבָ֔ב וּמֵישָׁרִ֖ים תִּרְצֶ֑ה אֲנִ֗י בְּיֹ֤שֶׁר לְבָבִי֙ הִתְנַדַּ֣בְתִּי כָל־אֵ֔לֶּה וְעַתָּ֗ה עַמְּךָ֙ הַנִּמְצְאוּ־פֹ֔ה רָאִ֥יתִי בְשִׂמְחָ֖ה לְהִֽתְנַדֶּב־לָֽךְ׃
+TOK: 0:וְיָדַ֣עְתִּי 1:אֱלֹהַ֔י 2:כִּ֤י 3:אַתָּה֙ 4:בֹּחֵ֣ן 5:לֵבָ֔ב 6:וּמֵישָׁרִ֖ים 7:תִּרְצֶ֑ה 8:אֲנִ֗י 9:בְּיֹ֤שֶׁר 10:לְבָבִי֙ 11:הִתְנַדַּ֣בְתִּי 12:כָל־ 13:אֵ֔לֶּה 14:וְעַתָּ֗ה 15:עַמְּךָ֙ 16:הַנִּמְצְאוּ־ 17:פֹ֔ה 18:רָאִ֥יתִי 19:בְשִׂמְחָ֖ה 20:לְהִֽתְנַדֶּב־ 21:לָֽךְ׃
+EN: I#0 know, my God, that You#0 test the heart#0 and#0 delight in uprightness. All these things I#1 have#0 given willingly#0 and#1 with an upright heart#1, and#2 now I#2 have#1 seen Your people who are present here giving joyfully and#3 willingly#1 to You#1.
+g 0 = I#0 know
+g 1 = my God
+g 2 = that
+g 3 = You#0
+g 4 = test
+g 5 = the heart
+g 8 = I#1
+g 10 = heart#1
+g 11 = have#0 given willingly
+g 12 = All
+g 14 = and#2 now
+g 15 = Your people
+g 16 = who are present
+g 17 = here
+g 18 = I#2 have seen
+g 21 = to You
+g 6 = and#0 + in uprightness
+g 7 = delight
+g 9 = with an upright
+g 13 = these
+g 19 = joyfully
+g 20 = giving + willingly#1
+t and#1 = BSB adds a conjunction before the first quality of the giving
+t things = BSB names what the demonstrative points to
+t and#3 = BSB coordinates the two qualities of the giving
+
+@ 29:18
+HE: יְהוָ֗ה אֱ֠לֹהֵי אַבְרָהָ֞ם יִצְחָ֤ק וְיִשְׂרָאֵל֙ אֲבֹתֵ֔ינוּ שֳׁמְרָה־זֹּ֣את לְעוֹלָ֔ם לְיֵ֥צֶר מַחְשְׁב֖וֹת לְבַ֣ב עַמֶּ֑ךָ וְהָכֵ֥ן לְבָבָ֖ם אֵלֶֽיךָ׃
+TOK: 0:יְהוָ֗ה 1:אֱ֠לֹהֵי 2:אַבְרָהָ֞ם 3:יִצְחָ֤ק 4:וְיִשְׂרָאֵל֙ 5:אֲבֹתֵ֔ינוּ 6:שֳׁמְרָה־ 7:זֹּ֣את 8:לְעוֹלָ֔ם 9:לְיֵ֥צֶר 10:מַחְשְׁב֖וֹת 11:לְבַ֣ב 12:עַמֶּ֑ךָ 13:וְהָכֵ֥ן 14:לְבָבָ֖ם 15:אֵלֶֽיךָ׃
+EN: O LORD, God of#0 our fathers Abraham, Isaac, and#0 Israel, keep this desire forever in the#0 intentions of#1 the#1 hearts#0 of#2 Your people, and#1 direct their hearts#1 toward You.
+g 0 = O LORD
+g 1 = God
+g 2 = Abraham
+g 3 = Isaac
+g 4 = and#0 Israel
+g 5 = of#0 our fathers
+g 6 = keep
+g 7 = this
+g 8 = forever
+g 9 = desire
+g 10 = in the intentions
+g 11 = of#1 the hearts
+g 12 = of#2 Your people
+g 13 = and#1 direct
+g 14 = their hearts
+g 15 = toward You
+
+@ 29:19
+HE: וְלִשְׁלֹמֹ֣ה בְנִ֗י תֵּ֚ן לֵבָ֣ב שָׁלֵ֔ם לִשְׁמוֹר֙ מִצְוֺתֶ֔יךָ עֵדְוֺתֶ֖יךָ וְחֻקֶּ֑יךָ וְלַעֲשׂ֣וֹת הַכֹּ֔ל וְלִבְנ֖וֹת הַבִּירָ֥ה אֲשֶׁר־הֲכִינֽוֹתִי׃
+TOK: 0:וְלִשְׁלֹמֹ֣ה 1:בְנִ֗י 2:תֵּ֚ן 3:לֵבָ֣ב 4:שָׁלֵ֔ם 5:לִשְׁמוֹר֙ 6:מִצְוֺתֶ֔יךָ 7:עֵדְוֺתֶ֖יךָ 8:וְחֻקֶּ֑יךָ 9:וְלַעֲשׂ֣וֹת 10:הַכֹּ֔ל 11:וְלִבְנ֖וֹת 12:הַבִּירָ֥ה 13:אֲשֶׁר־ 14:הֲכִינֽוֹתִי׃
+EN: And give my son Solomon a whole heart to#0 keep and#0 carry out all Your#0 commandments, decrees, and#1 statutes, and#2 to#1 build Your#1 palace for which I have made provision.”
+g 1 = my son
+g 3 = heart
+g 4 = a whole
+g 5 = to#0 keep
+g 6 = Your#0 commandments
+g 7 = decrees
+g 8 = and#1 statutes
+g 9 = and#0 carry out
+g 10 = all
+g 11 = and#2 to build
+g 12 = palace
+g 13 = for which
+g 14 = I have made provision
+g 0 = And + Solomon
+g 2 = give
+t Your#1 = BSB identifies the palace as God's from the context
+
+@ 29:20
+HE: וַיֹּ֤אמֶר דָּוִיד֙ לְכָל־הַקָּהָ֔ל בָּ֥רְכוּ נָ֖א אֶת־יְהוָ֣ה אֱלֹהֵיכֶ֑ם וַיְבָרֲכ֣וּ כָֽל־הַקָּהָ֗ל לַיהוָה֙ אֱלֹהֵ֣י אֲבֹֽתֵיהֶ֔ם וַיִּקְּד֧וּ וַיִּֽשְׁתַּחֲו֛וּ לַיהוָ֖ה וְלַמֶּֽלֶךְ׃
+TOK: 0:וַיֹּ֤אמֶר 1:דָּוִיד֙ 2:לְכָל־ 3:הַקָּהָ֔ל 4:בָּ֥רְכוּ 5:נָ֖א 6:אֶת־ 7:יְהוָ֣ה 8:אֱלֹהֵיכֶ֑ם 9:וַיְבָרֲכ֣וּ 10:כָֽל־ 11:הַקָּהָ֗ל 12:לַיהוָה֙ 13:אֱלֹהֵ֣י 14:אֲבֹֽתֵיהֶ֔ם 15:וַיִּקְּד֧וּ 16:וַיִּֽשְׁתַּחֲו֛וּ 17:לַיהוָ֖ה 18:וְלַמֶּֽלֶךְ׃
+EN: Then David said to#0 the#0 whole#0 assembly#0, “Blessed be the#1 LORD#0 your God#0.”  So the#2 whole#1 assembly#1 blessed the#3 LORD#1, the#4 God#1 of their fathers. They bowed down and#0 paid homage to#1 the#5 LORD#2 and#1 to#2 the#6 king.
+g 0 = Then + said
+g 1 = David
+g 2 = to#0 the whole
+g 3 = assembly#0
+g 7 = the#1 LORD
+g 8 = your God
+g 9 = So + blessed
+g 10 = the#2 whole
+g 11 = assembly#1
+g 12 = the#3 LORD
+g 13 = the#4 God
+g 14 = of their fathers
+g 15 = They bowed down
+g 16 = and#0 paid homage
+g 17 = to#1 the LORD
+g 18 = and#1 to the king
+g 4 = Blessed be
+s 5 = the polite particle is implicit in BSB's exhortation
+s 6 = object marker without a separate English word
+
+@ 29:21
+HE: וַיִּזְבְּח֣וּ לַיהוָ֣ה׀ זְ֠בָחִים וַיַּעֲל֨וּ עֹל֜וֹת לַיהוָ֗ה לְֽמָחֳרַת֮ הַיּ֣וֹם הַהוּא֒ פָּרִ֨ים אֶ֜לֶף אֵילִ֥ים אֶ֛לֶף כְּבָשִׂ֥ים אֶ֖לֶף וְנִסְכֵּיהֶ֑ם וּזְבָחִ֥ים לָרֹ֖ב לְכָל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּזְבְּח֣וּ 1:לַיהוָ֣ה׀ 2:זְ֠בָחִים 3:וַיַּעֲל֨וּ 4:עֹל֜וֹת 5:לַיהוָ֗ה 6:לְֽמָחֳרַת֮ 7:הַיּ֣וֹם 8:הַהוּא֒ 9:פָּרִ֨ים 10:אֶ֜לֶף 11:אֵילִ֥ים 12:אֶ֛לֶף 13:כְּבָשִׂ֥ים 14:אֶ֖לֶף 15:וְנִסְכֵּיהֶ֑ם 16:וּזְבָחִ֥ים 17:לָרֹ֖ב 18:לְכָל־ 19:יִשְׂרָאֵֽל׃
+EN: The next day they offered sacrifices#0 and#0 presented burnt offerings#0 to the LORD: a#0 thousand#0 bulls, a#1 thousand#1 rams, and#1 a#2 thousand#2 lambs, along with their drink offerings#1, and#2 other sacrifices#1 in abundance for all Israel.
+g 0 = they offered
+g 2 = sacrifices#0
+g 9 = bulls
+g 10 = a#0 thousand
+g 11 = rams
+g 12 = a#1 thousand
+g 13 = lambs
+g 15 = along with their drink offerings
+g 17 = in abundance
+g 18 = for all
+g 19 = Israel
+g 3 = and#0 presented
+g 4 = burnt offerings
+g 6 7 8 = The next day
+g 14 = a#2 thousand
+g 16 = and#2 + sacrifices#1
+g 1 = to the LORD
+s 5 = the LORD is repeated in Hebrew; BSB states Him once after both verbs
+t and#1 = BSB closes the animal list with a conjunction
+t other = BSB distinguishes the additional sacrifices from the listed animals
+
+@ 29:22
+HE: וַיֹּאכְל֨וּ וַיִּשְׁתּ֜וּ לִפְנֵ֧י יְהוָ֛ה בַּיּ֥וֹם הַה֖וּא בְּשִׂמְחָ֣ה גְדוֹלָ֑ה וַיַּמְלִ֤יכוּ שֵׁנִית֙ לִשְׁלֹמֹ֣ה בֶן־דָּוִ֔יד וַיִּמְשְׁח֧וּ לַיהוָ֛ה לְנָגִ֥יד וּלְצָד֖וֹק לְכֹהֵֽן׃
+TOK: 0:וַיֹּאכְל֨וּ 1:וַיִּשְׁתּ֜וּ 2:לִפְנֵ֧י 3:יְהוָ֛ה 4:בַּיּ֥וֹם 5:הַה֖וּא 6:בְּשִׂמְחָ֣ה 7:גְדוֹלָ֑ה 8:וַיַּמְלִ֤יכוּ 9:שֵׁנִית֙ 10:לִשְׁלֹמֹ֣ה 11:בֶן־ 12:דָּוִ֔יד 13:וַיִּמְשְׁח֧וּ 14:לַיהוָ֛ה 15:לְנָגִ֥יד 16:וּלְצָד֖וֹק 17:לְכֹהֵֽן׃
+EN: That day they#0 ate and#0 drank with great joy in the#0 presence of the#1 LORD#0.  Then, for a second time, they#1 designated David’s son Solomon as#0 king, anointing him before the#2 LORD#1 as#1 ruler, and#1 Zadok as#2 the#3 priest.
+g 0 = they#0 ate
+g 1 = and#0 drank
+g 2 = in the presence
+g 3 = of the LORD
+g 4 = day
+g 5 = That
+g 6 = with + joy
+g 7 = great
+g 10 = Solomon
+g 11 = son
+g 13 = anointing him
+g 14 = before the LORD
+g 15 = as#1 ruler
+g 16 = and#1 Zadok
+g 17 = as#2 the priest
+g 8 = Then + they#1 designated + as#0 king
+g 9 = for a second time
+g 12 = David’s
+
+@ 29:23
+HE: וַיֵּ֣שֶׁב שְׁ֠לֹמֹה עַל־כִּסֵּ֨א יְהוָ֧ה׀ לְמֶ֛לֶךְ תַּֽחַת־דָּוִ֥יד אָבִ֖יו וַיַּצְלַ֑ח וַיִּשְׁמְע֥וּ אֵלָ֖יו כָּל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיֵּ֣שֶׁב 1:שְׁ֠לֹמֹה 2:עַל־ 3:כִּסֵּ֨א 4:יְהוָ֧ה׀ 5:לְמֶ֛לֶךְ 6:תַּֽחַת־ 7:דָּוִ֥יד 8:אָבִ֖יו 9:וַיַּצְלַ֑ח 10:וַיִּשְׁמְע֥וּ 11:אֵלָ֖יו 12:כָּל־ 13:יִשְׂרָאֵֽל׃
+EN: So Solomon sat on the#0 throne of#0 the#1 LORD as king in place of#1 his father David. He prospered, and all Israel obeyed him.
+g 0 = So + sat
+g 1 = Solomon
+g 2 = on
+g 3 = the#0 throne
+g 4 = of#0 the LORD
+g 5 = as king
+g 6 = in place of
+g 7 = David
+g 8 = his father
+g 9 = He prospered
+g 12 = all
+g 13 = Israel
+g 10 = and + obeyed
+g 11 = him
+
+@ 29:24
+HE: וְכָל־הַשָּׂרִים֙ וְהַגִּבֹּרִ֔ים וְגַ֕ם כָּל־בְּנֵ֖י הַמֶּ֣לֶךְ דָּוִ֑יד נָ֣תְנוּ יָ֔ד תַּ֖חַת שְׁלֹמֹ֥ה הַמֶּֽלֶךְ׃
+TOK: 0:וְכָל־ 1:הַשָּׂרִים֙ 2:וְהַגִּבֹּרִ֔ים 3:וְגַ֕ם 4:כָּל־ 5:בְּנֵ֖י 6:הַמֶּ֣לֶךְ 7:דָּוִ֑יד 8:נָ֣תְנוּ 9:יָ֔ד 10:תַּ֖חַת 11:שְׁלֹמֹ֥ה 12:הַמֶּֽלֶךְ׃
+EN: All the officials and mighty men, as#0 well as#1 all of King#0 David’s sons, pledged their allegiance to King#1 Solomon.
+g 0 = All
+g 1 = the officials
+g 2 = and mighty men
+g 3 = as#0 well as
+g 4 = all
+g 5 = sons
+g 6 = of King
+g 7 = David’s
+g 10 = to
+g 11 = Solomon
+g 12 = King#1
+g 8 9 = pledged their allegiance // Hebrew idiom giving a hand
+
+@ 29:25
+HE: וַיְגַדֵּ֨ל יְהוָ֤ה אֶת־שְׁלֹמֹה֙ לְמַ֔עְלָה לְעֵינֵ֖י כָּל־יִשְׂרָאֵ֑ל וַיִּתֵּ֤ן עָלָיו֙ ה֣וֹד מַלְכ֔וּת אֲ֠שֶׁר לֹֽא־הָיָ֧ה עַל־כָּל־מֶ֛לֶךְ לְפָנָ֖יו עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיְגַדֵּ֨ל 1:יְהוָ֤ה 2:אֶת־ 3:שְׁלֹמֹה֙ 4:לְמַ֔עְלָה 5:לְעֵינֵ֖י 6:כָּל־ 7:יִשְׂרָאֵ֑ל 8:וַיִּתֵּ֤ן 9:עָלָיו֙ 10:ה֣וֹד 11:מַלְכ֔וּת 12:אֲ֠שֶׁר 13:לֹֽא־ 14:הָיָ֧ה 15:עַל־ 16:כָּל־ 17:מֶ֛לֶךְ 18:לְפָנָ֖יו 19:עַל־ 20:יִשְׂרָאֵֽל׃
+EN: The LORD highly exalted Solomon in#0 the sight of all Israel#0 and bestowed#0 on#0 him#0 royal majesty such as had not been bestowed#1 on#1 any king in#1 Israel#1 before him#1.
+g 0 = exalted
+g 1 = The LORD
+g 3 = Solomon
+g 4 = highly
+g 5 = in#0 the sight
+g 6 = of all
+g 7 = Israel#0
+g 8 = and bestowed
+g 9 = on#0 him
+g 10 = majesty
+g 11 = royal
+g 12 = such as
+g 13 = had not
+g 14 = been
+g 16 = any
+g 17 = king
+g 18 = before him
+g 19 = in#1
+g 20 = Israel#1
+g 15 = on#1
+s 2 = object marker without a separate English word
+t bestowed#1 = BSB repeats the first granting verb in the description of earlier kings
+
+@ 29:26
+HE: וְדָוִיד֙ בֶּן־יִשָׁ֔י מָלַ֖ךְ עַל־כָּל־יִשְׂרָאֵֽל׃
+TOK: 0:וְדָוִיד֙ 1:בֶּן־ 2:יִשָׁ֔י 3:מָלַ֖ךְ 4:עַל־ 5:כָּל־ 6:יִשְׂרָאֵֽל׃
+EN: David son of Jesse was king over all Israel.
+g 0 = David
+g 1 = son
+g 2 = of Jesse
+g 3 = was king
+g 4 = over
+g 5 = all
+g 6 = Israel
+
+@ 29:27
+HE: וְהַיָּמִ֗ים אֲשֶׁ֤ר מָלַךְ֙ עַל־יִשְׂרָאֵ֔ל אַרְבָּעִ֖ים שָׁנָ֑ה בְּחֶבְר֤וֹן מָלַךְ֙ שֶׁ֣בַע שָׁנִ֔ים וּבִירוּשָׁלִַ֥ם מָלַ֖ךְ שְׁלֹשִׁ֥ים וְשָׁלֽוֹשׁ׃
+TOK: 0:וְהַיָּמִ֗ים 1:אֲשֶׁ֤ר 2:מָלַךְ֙ 3:עַל־ 4:יִשְׂרָאֵ֔ל 5:אַרְבָּעִ֖ים 6:שָׁנָ֑ה 7:בְּחֶבְר֤וֹן 8:מָלַךְ֙ 9:שֶׁ֣בַע 10:שָׁנִ֔ים 11:וּבִירוּשָׁלִַ֥ם 12:מָלַ֖ךְ 13:שְׁלֹשִׁ֥ים 14:וְשָׁלֽוֹשׁ׃
+EN: The length of David’s reign over Israel was forty years#0—seven years#1 in#0 Hebron and thirty-three years#2 in#1 Jerusalem.
+g 0 = The length
+g 2 = reign
+g 3 = over
+g 4 = Israel
+g 5 = forty
+g 6 = years#0
+g 7 = in#0 Hebron
+g 9 = seven
+g 10 = years#1
+g 11 = and + in#1 Jerusalem
+g 13 14 = thirty-three
+s 1 = Hebrew relative clause is expressed by the BSB possessive construction
+s 8 12 = BSB states reign once and omits the repeated verbs in the two locations
+t of David’s = BSB names the contextual subject of the reign
+t years#2 = BSB carries the unit forward to the final count
+t was = supplied copula before forty years
+
+@ 29:28
+HE: וַיָּ֙מָת֙ בְּשֵׂיבָ֣ה טוֹבָ֔ה שְׂבַ֥ע יָמִ֖ים עֹ֣שֶׁר וְכָב֑וֹד וַיִּמְלֹ֛ךְ שְׁלֹמֹ֥ה בְנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיָּ֙מָת֙ 1:בְּשֵׂיבָ֣ה 2:טוֹבָ֔ה 3:שְׂבַ֥ע 4:יָמִ֖ים 5:עֹ֣שֶׁר 6:וְכָב֑וֹד 7:וַיִּמְלֹ֛ךְ 8:שְׁלֹמֹ֥ה 9:בְנ֖וֹ 10:תַּחְתָּֽיו׃
+EN: He died at a ripe old age, full of years, riches, and#0 honor, and#1 his#0 son Solomon reigned in his#1 place.
+g 0 = He died
+g 1 = at + old age
+g 2 = a ripe
+g 3 = full
+g 4 = of years
+g 5 = riches
+g 6 = and#0 honor
+g 7 = and#1 + reigned
+g 8 = Solomon
+g 9 = his#0 son
+g 10 = in his place
+
+@ 29:29
+HE: וְדִבְרֵי֙ דָּוִ֣יד הַמֶּ֔לֶךְ הָרִאשֹׁנִ֖ים וְהָאֲחרֹנִ֑ים הִנָּ֣ם כְּתוּבִ֗ים עַל־דִּבְרֵי֙ שְׁמוּאֵ֣ל הָרֹאֶ֔ה וְעַל־דִּבְרֵי֙ נָתָ֣ן הַנָּבִ֔יא וְעַל־דִּבְרֵ֖י גָּ֥ד הַחֹזֶֽה׃
+TOK: 0:וְדִבְרֵי֙ 1:דָּוִ֣יד 2:הַמֶּ֔לֶךְ 3:הָרִאשֹׁנִ֖ים 4:וְהָאֲחרֹנִ֑ים 5:הִנָּ֣ם 6:כְּתוּבִ֗ים 7:עַל־ 8:דִּבְרֵי֙ 9:שְׁמוּאֵ֣ל 10:הָרֹאֶ֔ה 11:וְעַל־ 12:דִּבְרֵי֙ 13:נָתָ֣ן 14:הַנָּבִ֔יא 15:וְעַל־ 16:דִּבְרֵ֖י 17:גָּ֥ד 18:הַחֹזֶֽה׃
+EN: Now the#0 acts of#0 King David, from first to last, are indeed written in the#1 Chronicles#0 of#1 Samuel the#2 Seer#0, the#3 Chronicles#1 of#2 Nathan the#4 Prophet, and the#5 Chronicles#2 of#3 Gad the#6 Seer#1,
+g 0 = Now the acts
+g 1 = David
+g 2 = of#0 King
+g 3 = from first
+g 4 = to last
+g 6 = written
+g 7 = in
+g 8 = the#1 Chronicles
+g 9 = of#1 Samuel
+g 10 = the#2 Seer
+g 12 = the#3 Chronicles
+g 13 = of#2 Nathan
+g 14 = the#4 Prophet
+g 15 = and
+g 16 = the#5 Chronicles
+g 17 = of#3 Gad
+g 18 = the#6 Seer
+g 5 = indeed
+s 11 = BSB does not repeat in at the second source
+t are = supplied auxiliary before the participle
+
+@ 29:30
+HE: עִ֥ם כָּל־מַלְכוּת֖וֹ וּגְבוּרָת֑וֹ וְהָעִתִּ֗ים אֲשֶׁ֨ר עָבְר֤וּ עָלָיו֙ וְעַל־יִשְׂרָאֵ֔ל וְעַ֖ל כָּל־מַמְלְכ֥וֹת הָאֲרָצֽוֹת׃
+TOK: 0:עִ֥ם 1:כָּל־ 2:מַלְכוּת֖וֹ 3:וּגְבוּרָת֑וֹ 4:וְהָעִתִּ֗ים 5:אֲשֶׁ֨ר 6:עָבְר֤וּ 7:עָלָיו֙ 8:וְעַל־ 9:יִשְׂרָאֵ֔ל 10:וְעַ֖ל 11:כָּל־ 12:מַמְלְכ֥וֹת 13:הָאֲרָצֽוֹת׃
+EN: together with all#0 the#0 details of#0 his#0 reign, his#1 might, and#0 the#1 circumstances that came upon him and#1 Israel and#2 all#1 the#2 kingdoms of#1 the#3 lands.
+g 0 = together with
+g 2 = of#0 his reign
+g 3 = his#1 might
+g 4 = and#0 the circumstances
+g 5 = that
+g 6 = came
+g 7 = upon him
+g 8 = and#1
+g 9 = Israel
+g 10 = and#2
+g 11 = all#1
+g 12 = the#2 kingdoms
+g 13 = of#1 the lands
+g 1 = all#0
+t the#0 details = BSB names the contents covered by the reign

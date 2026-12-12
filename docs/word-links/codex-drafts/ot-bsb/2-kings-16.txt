@@ -1,0 +1,475 @@
+# Old Testament BSB review: 2 Kings 16
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 16:1
+HE: בִּשְׁנַת֙ שְׁבַֽע־עֶשְׂרֵ֣ה שָׁנָ֔ה לְפֶ֖קַח בֶּן־רְמַלְיָ֑הוּ מָלַ֛ךְ אָחָ֥ז בֶּן־יוֹתָ֖ם מֶ֥לֶךְ יְהוּדָֽה׃
+TOK: 0:בִּשְׁנַת֙ 1:שְׁבַֽע־ 2:עֶשְׂרֵ֣ה 3:שָׁנָ֔ה 4:לְפֶ֖קַח 5:בֶּן־ 6:רְמַלְיָ֑הוּ 7:מָלַ֛ךְ 8:אָחָ֥ז 9:בֶּן־ 10:יוֹתָ֖ם 11:מֶ֥לֶךְ 12:יְהוּדָֽה׃
+EN: In the seventeenth year of#0 Pekah son#0 of#1 Remaliah, Ahaz son#1 of#2 Jotham became king of#3 Judah.
+g 0 = In + year
+g 1 2 = the seventeenth
+g 4 = of#0 Pekah
+g 5 = son#0
+g 6 = of#1 Remaliah
+g 8 = Ahaz
+g 9 = son#1
+g 10 = of#2 Jotham
+g 12 = of#3 Judah
+g 7 11 = became king
+s 3 = English states the regnal time unit once.
+
+@ 16:2
+HE: בֶּן־עֶשְׂרִ֤ים שָׁנָה֙ אָחָ֣ז בְּמָלְכ֔וֹ וְשֵׁשׁ־עֶשְׂרֵ֣ה שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְלֹא־עָשָׂ֣ה הַיָּשָׁ֗ר בְּעֵינֵ֛י יְהוָ֥ה אֱלֹהָ֖יו כְּדָוִ֥ד אָבִֽיו׃
+TOK: 0:בֶּן־ 1:עֶשְׂרִ֤ים 2:שָׁנָה֙ 3:אָחָ֣ז 4:בְּמָלְכ֔וֹ 5:וְשֵׁשׁ־ 6:עֶשְׂרֵ֣ה 7:שָׁנָ֔ה 8:מָלַ֖ךְ 9:בִּירוּשָׁלִָ֑ם 10:וְלֹא־ 11:עָשָׂ֣ה 12:הַיָּשָׁ֗ר 13:בְּעֵינֵ֛י 14:יְהוָ֥ה 15:אֱלֹהָ֖יו 16:כְּדָוִ֥ד 17:אָבִֽיו׃
+EN: Ahaz was#0 twenty years#0 old when he#0 became king, and he#1 reigned in#0 Jerusalem sixteen years#1. And unlike David his#0 father, he#2 did not do what was#1 right in#1 the#0 eyes of the#1 LORD his#1 God.
+g 3 = Ahaz
+g 4 = when he became king
+g 5 6 = sixteen
+g 7 = years#1
+g 8 = and he reigned
+g 9 = in#0 Jerusalem
+g 12 = right
+g 13 = in#1 the eyes
+g 14 = of the LORD
+g 15 = his#1 God
+g 17 = his#0 father
+s 0 = English conveys the age relationship with the year unit.
+g 1 = twenty
+g 2 = years#0
+g 10 = And + not
+g 11 = he#2 did + do
+g 16 = unlike David
+t was#0 = English supplies the copula before the age.
+t old = English supplies the age adjective.
+t what was = English supplies the relative form and copula before right.
+
+@ 16:3
+HE: וַיֵּ֕לֶךְ בְּדֶ֖רֶךְ מַלְכֵ֣י יִשְׂרָאֵ֑ל וְגַ֤ם אֶת־בְּנוֹ֙ הֶעֱבִ֣יר בָּאֵ֔שׁ כְּתֹֽעֲבוֹת֙ הַגּוֹיִ֔ם אֲשֶׁ֨ר הוֹרִ֤ישׁ יְהוָה֙ אֹתָ֔ם מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיֵּ֕לֶךְ 1:בְּדֶ֖רֶךְ 2:מַלְכֵ֣י 3:יִשְׂרָאֵ֑ל 4:וְגַ֤ם 5:אֶת־ 6:בְּנוֹ֙ 7:הֶעֱבִ֣יר 8:בָּאֵ֔שׁ 9:כְּתֹֽעֲבוֹת֙ 10:הַגּוֹיִ֔ם 11:אֲשֶׁ֨ר 12:הוֹרִ֤ישׁ 13:יְהוָה֙ 14:אֹתָ֔ם 15:מִפְּנֵ֖י 16:בְּנֵ֥י 17:יִשְׂרָאֵֽל׃
+EN: Instead, he walked in#0 the#0 ways of#0 the#1 kings of#1 Israel and even sacrificed his son in#1 the#2 fire, according to the#3 abominations of#2 the#4 nations that the#5 LORD had driven out before the#6 Israelites.
+g 0 = Instead, he walked
+g 1 = in#0 the ways
+g 2 = of#0 the kings
+g 3 = of#1 Israel
+g 4 = and even
+g 6 = his son
+g 7 = sacrificed
+g 8 = in#1 the fire
+g 9 = according to the abominations
+g 10 = of#2 the nations
+g 11 = that
+g 12 = had driven out
+g 13 = the#5 LORD
+g 15 = before
+g 16 17 = the#6 Israelites
+s 5 = The direct-object marker has no separate English word.
+s 14 = English uses the relative pronoun alone as the object of driving.
+
+@ 16:4
+HE: וַיְזַבֵּ֧חַ וַיְקַטֵּ֛ר בַּבָּמ֖וֹת וְעַל־הַגְּבָע֑וֹת וְתַ֖חַת כָּל־עֵ֥ץ רַעֲנָֽן׃
+TOK: 0:וַיְזַבֵּ֧חַ 1:וַיְקַטֵּ֛ר 2:בַּבָּמ֖וֹת 3:וְעַל־ 4:הַגְּבָע֑וֹת 5:וְתַ֖חַת 6:כָּל־ 7:עֵ֥ץ 8:רַעֲנָֽן׃
+EN: And he sacrificed and#0 burned incense on#0 the#0 high places, on#1 the#1 hills, and#1 under every green tree.
+g 0 = And he sacrificed
+g 1 = and#0 burned incense
+g 2 = on#0 the high places
+g 3 = on#1
+g 4 = the#1 hills
+g 5 = and#1 under
+g 6 = every
+g 7 = tree
+g 8 = green
+
+@ 16:5
+HE: אָ֣ז יַעֲלֶ֣ה רְצִ֣ין מֶֽלֶךְ־אֲ֠רָם וּפֶ֨קַח בֶּן־רְמַלְיָ֧הוּ מֶֽלֶךְ־יִשְׂרָאֵ֛ל יְרוּשָׁלִַ֖ם לַמִּלְחָמָ֑ה וַיָּצֻ֙רוּ֙ עַל־אָחָ֔ז וְלֹ֥א יָכְל֖וּ לְהִלָּחֵֽם׃
+TOK: 0:אָ֣ז 1:יַעֲלֶ֣ה 2:רְצִ֣ין 3:מֶֽלֶךְ־ 4:אֲ֠רָם 5:וּפֶ֨קַח 6:בֶּן־ 7:רְמַלְיָ֧הוּ 8:מֶֽלֶךְ־ 9:יִשְׂרָאֵ֛ל 10:יְרוּשָׁלִַ֖ם 11:לַמִּלְחָמָ֑ה 12:וַיָּצֻ֙רוּ֙ 13:עַל־ 14:אָחָ֔ז 15:וְלֹ֥א 16:יָכְל֖וּ 17:לְהִלָּחֵֽם׃
+EN: Then Rezin king#0 of#0 Aram and Pekah son of#1 Remaliah king#1 of#2 Israel came up to wage war against Jerusalem. They besieged Ahaz but could not overcome him.
+g 0 = Then
+g 1 = came up
+g 2 = Rezin
+g 3 = king#0
+g 4 = of#0 Aram
+g 5 = and Pekah
+g 6 = son
+g 7 = of#1 Remaliah
+g 8 = king#1
+g 9 = of#2 Israel
+g 10 = against Jerusalem
+g 11 = to wage war
+g 12 = They besieged
+g 14 = Ahaz
+g 17 = overcome
+g 15 = but + not
+g 16 = could
+s 13 = English takes the besieged person as a direct object.
+t him = English supplies the object of the final verb from the context.
+
+@ 16:6
+HE: בָּעֵ֣ת הַהִ֗יא הֵ֠שִׁיב רְצִ֨ין מֶֽלֶךְ־אֲרָ֤ם אֶת־אֵילַת֙ לַֽאֲרָ֔ם וַיְנַשֵּׁ֥ל אֶת־הַיְהוּדִ֖ים מֵֽאֵיל֑וֹת וארמים בָּ֣אוּ אֵילַ֔ת וַיֵּ֣שְׁבוּ שָׁ֔ם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:בָּעֵ֣ת 1:הַהִ֗יא 2:הֵ֠שִׁיב 3:רְצִ֨ין 4:מֶֽלֶךְ־ 5:אֲרָ֤ם 6:אֶת־ 7:אֵילַת֙ 8:לַֽאֲרָ֔ם 9:וַיְנַשֵּׁ֥ל 10:אֶת־ 11:הַיְהוּדִ֖ים 12:מֵֽאֵיל֑וֹת 13:וארמים 14:בָּ֣אוּ 15:אֵילַ֔ת 16:וַיֵּ֣שְׁבוּ 17:שָׁ֔ם 18:עַ֖ד 19:הַיּ֥וֹם 20:הַזֶּֽה׃
+EN: At that time Rezin king of#0 Aram#0 recovered Elath#0 for Aram#1, drove out the#0 men of#1 Judah, and sent the#1 Edomites into Elath#1, where they live to this day.
+g 0 = At + time
+g 1 = that
+g 2 = recovered
+g 3 = Rezin
+g 4 = king
+g 5 = of#0 Aram
+g 7 = Elath#0
+g 8 = for Aram
+g 9 = drove out
+g 11 = the#0 men of Judah
+g 16 = they live
+g 17 = where
+g 18 = to
+g 19 = day
+g 20 = this
+g 13 = and + the#1 Edomites
+g 14 = sent + into
+g 15 = Elath#1
+s 6 10 = These direct-object markers have no separate English words.
+s 12 = English leaves the town implicit as the origin of those driven out.
+
+@ 16:7
+HE: וַיִּשְׁלַ֨ח אָחָ֜ז מַלְאָכִ֗ים אֶל־תִּ֠גְלַת פְּלֶ֤סֶר מֶֽלֶךְ־אַשּׁוּר֙ לֵאמֹ֔ר עַבְדְּךָ֥ וּבִנְךָ֖ אָ֑נִי עֲלֵ֨ה וְהוֹשִׁעֵ֜נִי מִכַּ֣ף מֶֽלֶךְ־אֲרָ֗ם וּמִכַּף֙ מֶ֣לֶךְ יִשְׂרָאֵ֔ל הַקּוֹמִ֖ים עָלָֽי׃
+TOK: 0:וַיִּשְׁלַ֨ח 1:אָחָ֜ז 2:מַלְאָכִ֗ים 3:אֶל־ 4:תִּ֠גְלַת 5:פְּלֶ֤סֶר 6:מֶֽלֶךְ־ 7:אַשּׁוּר֙ 8:לֵאמֹ֔ר 9:עַבְדְּךָ֥ 10:וּבִנְךָ֖ 11:אָ֑נִי 12:עֲלֵ֨ה 13:וְהוֹשִׁעֵ֜נִי 14:מִכַּ֣ף 15:מֶֽלֶךְ־ 16:אֲרָ֗ם 17:וּמִכַּף֙ 18:מֶ֣לֶךְ 19:יִשְׂרָאֵ֔ל 20:הַקּוֹמִ֖ים 21:עָלָֽי׃
+EN: So Ahaz sent messengers to Tiglath-pileser king of#0 Assyria, saying, “I am your#0 servant and#0 your#1 son. Come up#0 and#1 save me#0 from the#0 hands of#1 the#1 kings of#2 Aram and#2 Israel, who are rising up#1 against me#1.”
+g 0 = So + sent
+g 1 = Ahaz
+g 2 = messengers
+g 3 = to
+g 4 5 = Tiglath-pileser
+g 6 = king
+g 7 = of#0 Assyria
+g 8 = saying
+g 9 = your#0 servant
+g 10 = and#0 your son
+g 11 = I
+g 12 = Come up
+g 13 = and#1 save me
+g 14 = from the hands
+g 15 = of#1 the kings
+g 16 = of#2 Aram
+g 17 = and#2
+g 19 = Israel
+g 20 = who are rising up
+g 21 = against me
+s 18 = English states the shared title kings once for both names.
+t am = English supplies the copula before the nominal predicate.
+
+@ 16:8
+HE: וַיִּקַּ֨ח אָחָ֜ז אֶת־הַכֶּ֣סֶף וְאֶת־הַזָּהָ֗ב הַנִּמְצָא֙ בֵּ֣ית יְהוָ֔ה וּבְאֹֽצְר֖וֹת בֵּ֣ית הַמֶּ֑לֶךְ וַיִּשְׁלַ֥ח לְמֶֽלֶךְ־אַשּׁ֖וּר שֹֽׁחַד׃
+TOK: 0:וַיִּקַּ֨ח 1:אָחָ֜ז 2:אֶת־ 3:הַכֶּ֣סֶף 4:וְאֶת־ 5:הַזָּהָ֗ב 6:הַנִּמְצָא֙ 7:בֵּ֣ית 8:יְהוָ֔ה 9:וּבְאֹֽצְר֖וֹת 10:בֵּ֣ית 11:הַמֶּ֑לֶךְ 12:וַיִּשְׁלַ֥ח 13:לְמֶֽלֶךְ־ 14:אַשּׁ֖וּר 15:שֹֽׁחַד׃
+EN: Ahaz also took the#0 silver and#0 gold found in#0 the#1 house of#0 the#2 LORD and#1 in#1 the#3 treasuries of#1 the#4 king’s palace, and#2 he sent it as a gift to the#5 king of#2 Assyria.
+g 0 = also took
+g 1 = Ahaz
+g 3 = the#0 silver
+g 4 = and#0
+g 5 = gold
+g 8 = of#0 the LORD
+g 9 = and#1 in the treasuries
+g 13 = to the king
+g 14 = of#2 Assyria
+g 15 = as a gift
+g 6 = found in
+g 7 = the#1 house
+g 10 = of#1 + palace
+g 11 = the#4 king’s
+g 12 = and#2 he sent
+s 2 = The direct-object marker has no separate English word.
+t it = English supplies the object of sending from the preceding list.
+
+@ 16:9
+HE: וַיִּשְׁמַ֤ע אֵלָיו֙ מֶ֣לֶךְ אַשּׁ֔וּר וַיַּעַל֩ מֶ֨לֶךְ אַשּׁ֤וּר אֶל־דַּמֶּ֙שֶׂק֙ וַֽיִּתְפְּשֶׂ֔הָ וַיַּגְלֶ֖הָ קִ֑ירָה וְאֶת־רְצִ֖ין הֵמִֽית׃
+TOK: 0:וַיִּשְׁמַ֤ע 1:אֵלָיו֙ 2:מֶ֣לֶךְ 3:אַשּׁ֔וּר 4:וַיַּעַל֩ 5:מֶ֨לֶךְ 6:אַשּׁ֤וּר 7:אֶל־ 8:דַּמֶּ֙שֶׂק֙ 9:וַֽיִּתְפְּשֶׂ֔הָ 10:וַיַּגְלֶ֖הָ 11:קִ֑ירָה 12:וְאֶת־ 13:רְצִ֖ין 14:הֵמִֽית׃
+EN: So the king of Assyria responded to#0 him, marched up to#1 Damascus, and#0 captured it. He took its people to#2 Kir as captives and#1 put Rezin to#3 death.
+g 0 = So + responded
+g 1 = to#0 him
+g 2 = the king
+g 3 = of Assyria
+g 4 = marched up
+g 7 = to#1
+g 8 = Damascus
+g 9 = and#0 captured it
+g 12 = and#1
+g 10 = He took its people + as captives
+g 11 = to#2 Kir
+g 13 = Rezin
+g 14 = put + to#3 death
+s 5 6 = English carries the same king as subject of the movement.
+
+@ 16:10
+HE: וַיֵּ֣לֶךְ הַמֶּ֣לֶךְ אָחָ֡ז לִ֠קְרַאת תִּגְלַ֨ת פִּלְאֶ֤סֶר מֶֽלֶךְ־אַשּׁוּר֙ דּוּמֶּ֔שֶׂק וַיַּ֥רְא אֶת־הַמִּזְבֵּ֖חַ אֲשֶׁ֣ר בְּדַמָּ֑שֶׂק וַיִּשְׁלַח֩ הַמֶּ֨לֶךְ אָחָ֜ז אֶל־אוּרִיָּ֣ה הַכֹּהֵ֗ן אֶת־דְּמ֧וּת הַמִּזְבֵּ֛חַ וְאֶת־תַּבְנִית֖וֹ לְכָֽל־מַעֲשֵֽׂהוּ׃
+TOK: 0:וַיֵּ֣לֶךְ 1:הַמֶּ֣לֶךְ 2:אָחָ֡ז 3:לִ֠קְרַאת 4:תִּגְלַ֨ת 5:פִּלְאֶ֤סֶר 6:מֶֽלֶךְ־ 7:אַשּׁוּר֙ 8:דּוּמֶּ֔שֶׂק 9:וַיַּ֥רְא 10:אֶת־ 11:הַמִּזְבֵּ֖חַ 12:אֲשֶׁ֣ר 13:בְּדַמָּ֑שֶׂק 14:וַיִּשְׁלַח֩ 15:הַמֶּ֨לֶךְ 16:אָחָ֜ז 17:אֶל־ 18:אוּרִיָּ֣ה 19:הַכֹּהֵ֗ן 20:אֶת־ 21:דְּמ֧וּת 22:הַמִּזְבֵּ֛חַ 23:וְאֶת־ 24:תַּבְנִית֖וֹ 25:לְכָֽל־ 26:מַעֲשֵֽׂהוּ׃
+EN: Then King#0 Ahaz#0 went to#0 Damascus#0 to#1 meet Tiglath-pileser king of#0 Assyria. On seeing the#0 altar#0 in Damascus#1, King#1 Ahaz#1 sent Uriah the#1 priest a model of#1 the#2 altar#1 and complete plans for its construction.
+g 1 = King#0
+g 2 = Ahaz#0
+g 3 = to#1 meet
+g 4 5 = Tiglath-pileser
+g 6 = king
+g 7 = of#0 Assyria
+g 9 = On seeing
+g 11 = the#0 altar
+g 13 = in Damascus
+g 14 = sent
+g 15 = King#1
+g 16 = Ahaz#1
+g 18 = Uriah
+g 19 = the#1 priest
+g 21 = a model
+g 22 = of#1 the altar
+g 23 = and
+g 0 = Then + went to
+g 8 = Damascus#0
+g 24 = plans
+g 25 = complete
+g 26 = for its construction
+s 10 20 = These direct-object markers have no separate English words.
+s 12 = English gives the location in a reduced relative phrase.
+s 17 = English takes the recipient of the plans as an indirect object.
+
+@ 16:11
+HE: וַיִּ֛בֶן אוּרִיָּ֥ה הַכֹּהֵ֖ן אֶת־הַמִּזְבֵּ֑חַ כְּכֹ֣ל אֲשֶׁר־שָׁלַח֩ הַמֶּ֨לֶךְ אָחָ֜ז מִדַּמֶּ֗שֶׂק כֵּ֤ן עָשָׂה֙ אוּרִיָּ֣ה הַכֹּהֵ֔ן עַד־בּ֥וֹא הַמֶּֽלֶךְ־אָחָ֖ז מִדַּמָּֽשֶׂק׃
+TOK: 0:וַיִּ֛בֶן 1:אוּרִיָּ֥ה 2:הַכֹּהֵ֖ן 3:אֶת־ 4:הַמִּזְבֵּ֑חַ 5:כְּכֹ֣ל 6:אֲשֶׁר־ 7:שָׁלַח֩ 8:הַמֶּ֨לֶךְ 9:אָחָ֜ז 10:מִדַּמֶּ֗שֶׂק 11:כֵּ֤ן 12:עָשָׂה֙ 13:אוּרִיָּ֣ה 14:הַכֹּהֵ֔ן 15:עַד־ 16:בּ֥וֹא 17:הַמֶּֽלֶךְ־ 18:אָחָ֖ז 19:מִדַּמָּֽשֶׂק׃
+EN: And Uriah the#0 priest built the#1 altar according to all the#2 instructions King#0 Ahaz#0 had#0 sent from Damascus, and he completed it by the#3 time King#1 Ahaz#1 had#1 returned.
+g 0 = And + built
+g 1 = Uriah
+g 2 = the#0 priest
+g 4 = the#1 altar
+g 5 = according to all
+g 6 = the#2 instructions
+g 7 = had#0 sent
+g 8 = King#0
+g 9 = Ahaz#0
+g 10 = from Damascus
+g 17 = King#1
+g 18 = Ahaz#1
+g 11 = and
+g 12 = completed
+g 15 = by the time
+g 16 = had#1 returned
+s 3 = The direct-object marker has no separate English word.
+s 13 14 = English does not repeat the subject's name and role before the second act.
+s 19 = English leaves the origin of the return implicit after naming it earlier.
+t he = English supplies the subject of completed.
+t it = English supplies the object of completing.
+
+@ 16:12
+HE: וַיָּבֹ֤א הַמֶּ֙לֶךְ֙ מִדַּמֶּ֔שֶׂק וַיַּ֥רְא הַמֶּ֖לֶךְ אֶת־הַמִּזְבֵּ֑חַ וַיִּקְרַ֥ב הַמֶּ֛לֶךְ עַל־הַמִּזְבֵּ֖חַ וַיַּ֥עַל עָלָֽיו׃
+TOK: 0:וַיָּבֹ֤א 1:הַמֶּ֙לֶךְ֙ 2:מִדַּמֶּ֔שֶׂק 3:וַיַּ֥רְא 4:הַמֶּ֖לֶךְ 5:אֶת־ 6:הַמִּזְבֵּ֑חַ 7:וַיִּקְרַ֥ב 8:הַמֶּ֛לֶךְ 9:עַל־ 10:הַמִּזְבֵּ֖חַ 11:וַיַּ֥עַל 12:עָלָֽיו׃
+EN: When the#0 king came back from Damascus and#0 saw the#1 altar, he approached it#0 and#1 presented offerings on it#1.
+g 0 = When + came back
+g 1 = the#0 king
+g 2 = from Damascus
+g 3 = and#0 saw
+g 6 = the#1 altar
+g 7 = approached
+g 8 = he
+g 10 = it#0
+g 12 = on it
+g 11 = and#1 presented
+s 4 = English leaves the repeated king as the understood subject.
+s 5 = The direct-object marker has no separate English word.
+s 9 = English takes the approached altar directly as an object.
+t offerings = English specifies the object of the verb of offering.
+
+@ 16:13
+HE: וַיַּקְטֵ֤ר אֶת־עֹֽלָתוֹ֙ וְאֶת־מִנְחָת֔וֹ וַיַּסֵּ֖ךְ אֶת־נִסְכּ֑וֹ וַיִּזְרֹ֛ק אֶת־דַּֽם־הַשְּׁלָמִ֥ים אֲשֶׁר־ל֖וֹ עַל־הַמִּזְבֵּֽחַ׃
+TOK: 0:וַיַּקְטֵ֤ר 1:אֶת־ 2:עֹֽלָתוֹ֙ 3:וְאֶת־ 4:מִנְחָת֔וֹ 5:וַיַּסֵּ֖ךְ 6:אֶת־ 7:נִסְכּ֑וֹ 8:וַיִּזְרֹ֛ק 9:אֶת־ 10:דַּֽם־ 11:הַשְּׁלָמִ֥ים 12:אֲשֶׁר־ 13:ל֖וֹ 14:עַל־ 15:הַמִּזְבֵּֽחַ׃
+EN: He offered his#0 burnt offering#0 and#0 his#1 grain offering#1, poured out his#2 drink offering#2, and#1 sprinkled the#0 blood of his#3 peace offerings on the#1 altar.
+g 0 = He offered
+g 2 = his#0 burnt offering
+g 3 = and#0
+g 4 = his#1 grain offering
+g 5 = poured out
+g 7 = his#2 drink offering
+g 10 = the#0 blood
+g 14 = on
+g 15 = the#1 altar
+g 8 = and#1 sprinkled
+g 11 = of + peace offerings
+g 13 = his#3
+s 1 6 9 = These direct-object markers have no separate English words.
+s 12 = English gives the relation as possession rather than a relative clause.
+
+@ 16:14
+HE: וְאֵ֨ת הַמִּזְבַּ֣ח הַנְּחֹשֶׁת֮ אֲשֶׁ֣ר לִפְנֵ֣י יְהוָה֒ וַיַּקְרֵ֗ב מֵאֵת֙ פְּנֵ֣י הַבַּ֔יִת מִבֵּין֙ הַמִּזְבֵּ֔חַ וּמִבֵּ֖ין בֵּ֣ית יְהוָ֑ה וַיִּתֵּ֥ן אֹת֛וֹ עַל־יֶ֥רֶךְ הַמִּזְבֵּ֖חַ צָפֽוֹנָה׃
+TOK: 0:וְאֵ֨ת 1:הַמִּזְבַּ֣ח 2:הַנְּחֹשֶׁת֮ 3:אֲשֶׁ֣ר 4:לִפְנֵ֣י 5:יְהוָה֒ 6:וַיַּקְרֵ֗ב 7:מֵאֵת֙ 8:פְּנֵ֣י 9:הַבַּ֔יִת 10:מִבֵּין֙ 11:הַמִּזְבֵּ֔חַ 12:וּמִבֵּ֖ין 13:בֵּ֣ית 14:יְהוָ֑ה 15:וַיִּתֵּ֥ן 16:אֹת֛וֹ 17:עַל־ 18:יֶ֥רֶךְ 19:הַמִּזְבֵּ֖חַ 20:צָפֽוֹנָה׃
+EN: He also took the#0 bronze altar#0 that stood before the#1 LORD#0 from the#2 front of#0 the#3 temple (between the#4 new#0 altar#1 and#0 the#5 house of#1 the#6 LORD#1) and#1 he put it on the#7 north side of#2 the#8 new#1 altar#2.
+g 3 = that
+g 5 = the#1 LORD
+g 6 = He also took
+g 9 = of#0 the temple
+g 10 = between
+g 11 = the#4 + altar#1
+g 12 = and#0
+g 13 = the#5 house
+g 14 = of#1 the LORD
+g 15 = and#1 he put
+g 19 = of#2 the + altar#2
+g 1 = the#0 + altar#0
+g 2 = bronze
+g 4 = before
+g 7 = from
+g 8 = the#2 front
+g 16 = it
+g 17 = on
+g 18 = the#7 + side
+g 20 = north
+s 0 = The direct-object marker has no separate English word.
+t stood = English supplies the verb for the altar's former location.
+t new#0 = English distinguishes the second altar from the bronze one.
+t new#1 = English specifies the altar used as the reference point for the move.
+
+@ 16:15
+HE: ויצוהו הַמֶּֽלֶךְ־אָ֠חָז אֶת־אוּרִיָּ֨ה הַכֹּהֵ֜ן לֵאמֹ֗ר עַ֣ל הַמִּזְבֵּ֣חַ הַגָּד֡וֹל הַקְטֵ֣ר אֶת־עֹֽלַת־הַבֹּקֶר֩ וְאֶת־מִנְחַ֨ת הָעֶ֜רֶב וְֽאֶת־עֹלַ֧ת הַמֶּ֣לֶךְ וְאֶת־מִנְחָת֗וֹ וְ֠אֵת עֹלַ֞ת כָּל־עַ֤ם הָאָ֙רֶץ֙ וּמִנְחָתָ֣ם וְנִסְכֵּיהֶ֔ם וְכָל־דַּ֥ם עֹלָ֛ה וְכָל־דַּם־זֶ֖בַח עָלָ֣יו תִּזְרֹ֑ק וּמִזְבַּ֧ח הַנְּחֹ֛שֶׁת יִֽהְיֶה־לִּ֖י לְבַקֵּֽר׃
+TOK: 0:ויצוהו 1:הַמֶּֽלֶךְ־ 2:אָ֠חָז 3:אֶת־ 4:אוּרִיָּ֨ה 5:הַכֹּהֵ֜ן 6:לֵאמֹ֗ר 7:עַ֣ל 8:הַמִּזְבֵּ֣חַ 9:הַגָּד֡וֹל 10:הַקְטֵ֣ר 11:אֶת־ 12:עֹֽלַת־ 13:הַבֹּקֶר֩ 14:וְאֶת־ 15:מִנְחַ֨ת 16:הָעֶ֜רֶב 17:וְֽאֶת־ 18:עֹלַ֧ת 19:הַמֶּ֣לֶךְ 20:וְאֶת־ 21:מִנְחָת֗וֹ 22:וְ֠אֵת 23:עֹלַ֞ת 24:כָּל־ 25:עַ֤ם 26:הָאָ֙רֶץ֙ 27:וּמִנְחָתָ֣ם 28:וְנִסְכֵּיהֶ֔ם 29:וְכָל־ 30:דַּ֥ם 31:עֹלָ֛ה 32:וְכָל־ 33:דַּם־ 34:זֶ֖בַח 35:עָלָ֣יו 36:תִּזְרֹ֑ק 37:וּמִזְבַּ֧ח 38:הַנְּחֹ֛שֶׁת 39:יִֽהְיֶה־ 40:לִּ֖י 41:לְבַקֵּֽר׃
+EN: Then King Ahaz commanded Uriah the#0 priest, “Offer on#0 the#1 great altar#0 the#2 morning burnt#0 offering#0, the#3 evening grain#0 offering#1, and#0 the#4 king’s burnt#1 offering#2 and#1 grain#1 offering#3, as#0 well as#1 the#5 burnt#2 offerings#0, grain#2 offerings#1, and#2 drink offerings#2 of#0 all#0 the#6 people of#1 the#7 land. Sprinkle on#1 the#8 altar#1 all#1 the#9 blood of#2 the#10 burnt#3 offerings#3 and#3 sacrifices. But I will use the#11 bronze altar#2 to seek guidance.”
+g 0 = Then + commanded
+g 1 = King
+g 2 = Ahaz
+g 4 = Uriah
+g 5 = the#0 priest
+g 7 = on#0
+g 10 = Offer
+g 12 = burnt#0 offering
+g 13 = the#2 morning
+g 15 = grain#0 offering
+g 16 = the#3 evening
+g 18 = burnt#1 offering
+g 20 = and#1
+g 21 = grain#1 offering
+g 24 = of#0 all
+g 25 = the#6 people
+g 26 = of#1 the land
+g 27 = grain#2 offerings
+g 28 = and#2 drink offerings
+g 29 = all#1
+g 30 = the#9 blood
+g 31 = of#2 the burnt offerings
+g 32 = and#3
+g 34 = sacrifices
+g 41 = to seek guidance
+g 8 = the#1 + altar#0
+g 9 = great
+g 17 = and#0
+g 19 = the#4 king’s
+g 22 = as#0 well as
+g 23 = the#5 burnt offerings
+g 35 = on#1 the altar
+g 36 = Sprinkle
+g 37 = But + the#11 + altar#2
+g 38 = bronze
+g 39 40 = I will use
+s 3 11 14 = These direct-object markers have no separate English words.
+s 6 = English opens the instruction after commanded.
+s 33 = English states the shared blood noun once before both kinds of offering.
+
+@ 16:16
+HE: וַיַּ֖עַשׂ אוּרִיָּ֣ה הַכֹּהֵ֑ן כְּכֹ֥ל אֲשֶׁר־צִוָּ֖ה הַמֶּ֥לֶךְ אָחָֽז׃
+TOK: 0:וַיַּ֖עַשׂ 1:אוּרִיָּ֣ה 2:הַכֹּהֵ֑ן 3:כְּכֹ֥ל 4:אֲשֶׁר־ 5:צִוָּ֖ה 6:הַמֶּ֥לֶךְ 7:אָחָֽז׃
+EN: So Uriah the priest did just as King Ahaz had commanded.
+g 0 = So + did
+g 1 = Uriah
+g 2 = the priest
+g 3 = just as
+g 5 = had commanded
+g 6 = King
+g 7 = Ahaz
+s 4 = English presents the act and command without a relative marker.
+
+@ 16:17
+HE: וַיְקַצֵּץ֩ הַמֶּ֨לֶךְ אָחָ֜ז אֶת־הַמִּסְגְּר֣וֹת הַמְּכֹנ֗וֹת וַיָּ֤סַר מֵֽעֲלֵיהֶם֙ ואת־הַכִּיֹּ֔ר וְאֶת־הַיָּ֣ם הוֹרִ֔ד מֵעַ֛ל הַבָּקָ֥ר הַנְּחֹ֖שֶׁת אֲשֶׁ֣ר תַּחְתֶּ֑יהָ וַיִּתֵּ֣ן אֹת֔וֹ עַ֖ל מַרְצֶ֥פֶת אֲבָנִֽים׃
+TOK: 0:וַיְקַצֵּץ֩ 1:הַמֶּ֨לֶךְ 2:אָחָ֜ז 3:אֶת־ 4:הַמִּסְגְּר֣וֹת 5:הַמְּכֹנ֗וֹת 6:וַיָּ֤סַר 7:מֵֽעֲלֵיהֶם֙ 8:ואת־ 9:הַכִּיֹּ֔ר 10:וְאֶת־ 11:הַיָּ֣ם 12:הוֹרִ֔ד 13:מֵעַ֛ל 14:הַבָּקָ֥ר 15:הַנְּחֹ֖שֶׁת 16:אֲשֶׁ֣ר 17:תַּחְתֶּ֑יהָ 18:וַיִּתֵּ֣ן 19:אֹת֔וֹ 20:עַ֖ל 21:מַרְצֶ֥פֶת 22:אֲבָנִֽים׃
+EN: King Ahaz also cut off the#0 frames of#0 the#1 movable stands and#0 removed the#2 bronze#0 basin from#0 each of#1 them. He took down the#3 Sea from#1 the#4 bronze#1 oxen that were under it#0 and#1 put it#1 on a stone base.
+g 1 = King
+g 4 = the#0 frames
+g 5 = of#0 the movable stands
+g 6 = and#0 removed
+g 9 = the#2 + basin
+g 11 = the#3 Sea
+g 12 = He took down
+g 13 = from#1
+g 16 = that
+g 18 = and#1 put
+g 19 = it#1
+g 20 = on
+g 0 = also + cut off
+g 2 = Ahaz
+g 7 = from#0 + them
+g 14 = the#4 + oxen
+g 15 = bronze#1
+g 17 = under it
+g 21 = a + base
+g 22 = stone
+s 3 8 10 = These direct-object markers have no separate English words.
+t each of = English makes the distribution explicit.
+t were = English supplies the copula in the relative place phrase.
+t bronze#0 = English supplies the basin's material from the surrounding account.
+
+@ 16:18
+HE: וְאֶת־מיסך הַשַּׁבָּ֜ת אֲשֶׁר־בָּנ֣וּ בַבַּ֗יִת וְאֶת־מְב֤וֹא הַמֶּ֙לֶךְ֙ הַֽחִיצ֔וֹנָה הֵסֵ֖ב בֵּ֣ית יְהוָ֑ה מִפְּנֵ֖י מֶ֥לֶךְ אַשּֽׁוּר׃
+TOK: 0:וְאֶת־ 1:מיסך 2:הַשַּׁבָּ֜ת 3:אֲשֶׁר־ 4:בָּנ֣וּ 5:בַבַּ֗יִת 6:וְאֶת־ 7:מְב֤וֹא 8:הַמֶּ֙לֶךְ֙ 9:הַֽחִיצ֔וֹנָה 10:הֵסֵ֖ב 11:בֵּ֣ית 12:יְהוָ֑ה 13:מִפְּנֵ֖י 14:מֶ֥לֶךְ 15:אַשּֽׁוּר׃
+EN: And on account of#0 the#0 king of#1 Assyria, he removed the#1 Sabbath canopy they had built in the#2 temple and closed the#3 royal entryway outside the#4 house of#2 the#5 LORD.
+g 0 = And
+g 1 = canopy
+g 2 = the#1 Sabbath
+g 4 = they had built
+g 5 = in the temple
+g 11 = the#4 house
+g 12 = of#2 the LORD
+g 15 = of#1 Assyria
+g 6 = and
+g 7 = the#3 + entryway
+g 8 = royal
+g 9 = outside
+g 10 = he removed + closed
+g 13 = on account of
+g 14 = the#0 king
+s 3 = English uses the relative construction without the marker.
+
+@ 16:19
+HE: וְיֶ֛תֶר דִּבְרֵ֥י אָחָ֖ז אֲשֶׁ֣ר עָשָׂ֑ה הֲלֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יְהוּדָֽה׃
+TOK: 0:וְיֶ֛תֶר 1:דִּבְרֵ֥י 2:אָחָ֖ז 3:אֲשֶׁ֣ר 4:עָשָׂ֑ה 5:הֲלֹא־ 6:הֵ֣ם 7:כְּתוּבִ֗ים 8:עַל־ 9:סֵ֛פֶר 10:דִּבְרֵ֥י 11:הַיָּמִ֖ים 12:לְמַלְכֵ֥י 13:יְהוּדָֽה׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Ahaz, along with his accomplishments, are they not written in the#2 Book of#2 the#3 Chronicles of#3 the#4 Kings of#4 Judah?
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Ahaz
+g 5 = not
+g 6 = they
+g 8 = in
+g 9 = the#2 Book
+g 12 = of#3 the Kings
+g 13 = of#4 Judah
+g 4 = his accomplishments
+g 7 = are + written
+g 10 11 = of#2 the Chronicles
+s 3 = English gives the relative construction as a noun phrase.
+t along with = English supplies the connector preceding the accomplishments.
+
+@ 16:20
+HE: וַיִּשְׁכַּ֤ב אָחָז֙ עִם־אֲבֹתָ֔יו וַיִּקָּבֵ֥ר עִם־אֲבֹתָ֖יו בְּעִ֣יר דָּוִ֑ד וַיִּמְלֹ֛ךְ חִזְקִיָּ֥הוּ בְנ֖וֹ תַּחְתָּֽיו׃
+TOK: 0:וַיִּשְׁכַּ֤ב 1:אָחָז֙ 2:עִם־ 3:אֲבֹתָ֔יו 4:וַיִּקָּבֵ֥ר 5:עִם־ 6:אֲבֹתָ֖יו 7:בְּעִ֣יר 8:דָּוִ֑ד 9:וַיִּמְלֹ֛ךְ 10:חִזְקִיָּ֥הוּ 11:בְנ֖וֹ 12:תַּחְתָּֽיו׃
+EN: And Ahaz rested with#0 his#0 fathers and#0 was buried with#1 them in#0 the City of David, and#1 his#1 son Hezekiah reigned in#1 his#2 place.
+g 0 = And + rested
+g 1 = Ahaz
+g 2 = with#0
+g 3 = his#0 fathers
+g 4 = and#0 was buried
+g 5 = with#1
+g 6 = them
+g 7 = in#0 the City
+g 8 = of David
+g 9 = and#1 + reigned
+g 10 = Hezekiah
+g 11 = his#1 son
+g 12 = in#1 his place

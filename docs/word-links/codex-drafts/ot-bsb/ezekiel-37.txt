@@ -1,0 +1,597 @@
+# Old Testament BSB review: Ezekiel 37
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 37:1
+HE: הָיְתָ֣ה עָלַי֮ יַד־יְהוָה֒ וַיּוֹצִאֵ֤נִי בְר֙וּחַ֙ יְהוָ֔ה וַיְנִיחֵ֖נִי בְּת֣וֹךְ הַבִּקְעָ֑ה וְהִ֖יא מְלֵאָ֥ה עֲצָמֽוֹת׃
+TOK: 0:הָיְתָ֣ה 1:עָלַי֮ 2:יַד־ 3:יְהוָה֒ 4:וַיּוֹצִאֵ֤נִי 5:בְר֙וּחַ֙ 6:יְהוָ֔ה 7:וַיְנִיחֵ֖נִי 8:בְּת֣וֹךְ 9:הַבִּקְעָ֑ה 10:וְהִ֖יא 11:מְלֵאָ֥ה 12:עֲצָמֽוֹת׃
+EN: The hand of#0 the#0 LORD was#0 upon me#0, and#0 He brought me#1 out by His Spirit and#1 set me#2 down in the#1 middle of#1 the#2 valley, and#2 it was#1 full of#2 bones.
+g 0 = was#0
+g 1 = upon me
+g 2 = The hand
+g 3 = of#0 the LORD
+g 4 = and#0 He brought me out
+g 5 = by + Spirit
+g 6 = His
+g 7 = and#1 set me down
+g 8 = in the middle
+g 9 = of#1 the valley
+g 10 = and#2 it
+g 11 = full of
+g 12 = bones
+t was#1 = supplied copula in the description of the valley
+
+@ 37:2
+HE: וְהֶעֱבִירַ֥נִי עֲלֵיהֶ֖ם סָבִ֣יב׀ סָבִ֑יב וְהִנֵּ֨ה רַבּ֤וֹת מְאֹד֙ עַל־פְּנֵ֣י הַבִּקְעָ֔ה וְהִנֵּ֖ה יְבֵשׁ֥וֹת מְאֹֽד׃
+TOK: 0:וְהֶעֱבִירַ֥נִי 1:עֲלֵיהֶ֖ם 2:סָבִ֣יב׀ 3:סָבִ֑יב 4:וְהִנֵּ֨ה 5:רַבּ֤וֹת 6:מְאֹד֙ 7:עַל־ 8:פְּנֵ֣י 9:הַבִּקְעָ֔ה 10:וְהִנֵּ֖ה 11:יְבֵשׁ֥וֹת 12:מְאֹֽד׃
+EN: He led me all around among them, and#0 I saw a great many bones on the#0 floor of the#1 valley, and#1 indeed, they were very dry.
+g 0 = He led me
+g 1 = among them
+g 4 = and#0 I saw
+g 5 = many
+g 6 = a great
+g 7 = on
+g 8 = the#0 floor
+g 9 = of the valley
+g 10 = and#1 indeed
+g 2 3 = all around
+g 11 = dry
+g 12 = very
+t they were = English supplies the resumed subject and copula
+t bones = English repeats the objects seen from the previous verse
+
+@ 37:3
+HE: וַיֹּ֣אמֶר אֵלַ֔י בֶּן־אָדָ֕ם הֲתִחְיֶ֖ינָה הָעֲצָמ֣וֹת הָאֵ֑לֶּה וָאֹמַ֕ר אֲדֹנָ֥י יְהוִ֖ה אַתָּ֥ה יָדָֽעְתָּ׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֔י 2:בֶּן־ 3:אָדָ֕ם 4:הֲתִחְיֶ֖ינָה 5:הָעֲצָמ֣וֹת 6:הָאֵ֑לֶּה 7:וָאֹמַ֕ר 8:אֲדֹנָ֥י 9:יְהוִ֖ה 10:אַתָּ֥ה 11:יָדָֽעְתָּ׃
+EN: Then He asked me, “Son of man, can these bones come to life?”  “O Lord GOD,” I replied, “only You know.”
+g 0 = Then He asked
+g 1 = me
+g 2 = Son
+g 3 = of man
+g 5 = bones
+g 7 = I replied
+g 8 = O Lord
+g 9 = GOD
+g 10 = only You
+g 11 = know
+g 4 = can + come to life
+g 6 = these
+
+@ 37:4
+HE: וַיֹּ֣אמֶר אֵלַ֔י הִנָּבֵ֖א עַל־הָעֲצָמ֣וֹת הָאֵ֑לֶּה וְאָמַרְתָּ֣ אֲלֵיהֶ֔ם הָעֲצָמוֹת֙ הַיְבֵשׁ֔וֹת שִׁמְע֖וּ דְּבַר־יְהוָֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֔י 2:הִנָּבֵ֖א 3:עַל־ 4:הָעֲצָמ֣וֹת 5:הָאֵ֑לֶּה 6:וְאָמַרְתָּ֣ 7:אֲלֵיהֶ֔ם 8:הָעֲצָמוֹת֙ 9:הַיְבֵשׁ֔וֹת 10:שִׁמְע֖וּ 11:דְּבַר־ 12:יְהוָֽה׃
+EN: And He said to me, “Prophesy concerning these bones#0 and tell them, ‘Dry bones#1, hear the#0 word of the#1 LORD!
+g 0 = And He said
+g 1 = to me
+g 2 = Prophesy
+g 3 = concerning
+g 4 = bones#0
+g 5 = these
+g 6 = and tell
+g 7 = them
+g 8 = bones#1
+g 9 = Dry
+g 10 = hear
+g 11 = the#0 word
+g 12 = of the LORD
+
+@ 37:5
+HE: כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה לָעֲצָמ֖וֹת הָאֵ֑לֶּה הִנֵּ֨ה אֲנִ֜י מֵבִ֥יא בָכֶ֛ם ר֖וּחַ וִחְיִיתֶֽם׃
+TOK: 0:כֹּ֤ה 1:אָמַר֙ 2:אֲדֹנָ֣י 3:יְהוִ֔ה 4:לָעֲצָמ֖וֹת 5:הָאֵ֑לֶּה 6:הִנֵּ֨ה 7:אֲנִ֜י 8:מֵבִ֥יא 9:בָכֶ֛ם 10:ר֖וּחַ 11:וִחְיִיתֶֽם׃
+EN: This is what the Lord GOD says to#0 these bones: I will#0 cause breath to#1 enter you#0, and you#1 will#1 come to#2 life.
+g 0 = This is what
+g 1 = says
+g 2 = the Lord
+g 3 = GOD
+g 4 = to#0 + bones
+g 5 = these
+g 9 = you#0
+g 11 = and you will come to life
+g 6 = I
+g 8 = will#0 cause + to#1 enter
+g 10 = breath
+s 7 = second independent I is implicit after the suffix of the attention particle
+
+@ 37:6
+HE: וְנָתַתִּי֩ עֲלֵיכֶ֨ם גִּדִ֜ים וְֽהַעֲלֵתִ֧י עֲלֵיכֶ֣ם בָּשָׂ֗ר וְקָרַמְתִּ֤י עֲלֵיכֶם֙ ע֔וֹר וְנָתַתִּ֥י בָכֶ֛ם ר֖וּחַ וִחְיִיתֶ֑ם וִידַעְתֶּ֖ם כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְנָתַתִּי֩ 1:עֲלֵיכֶ֨ם 2:גִּדִ֜ים 3:וְֽהַעֲלֵתִ֧י 4:עֲלֵיכֶ֣ם 5:בָּשָׂ֗ר 6:וְקָרַמְתִּ֤י 7:עֲלֵיכֶם֙ 8:ע֔וֹר 9:וְנָתַתִּ֥י 10:בָכֶ֛ם 11:ר֖וּחַ 12:וִחְיִיתֶ֑ם 13:וִידַעְתֶּ֖ם 14:כִּֽי־ 15:אֲנִ֥י 16:יְהוָֽה׃
+EN: I#0 will#0 attach tendons to#0 you#0 and#0 make flesh grow upon you#1 and#1 cover you#2 with skin. I#1 will#1 put breath within you#3 so that#0 you#4 will#2 come to#1 life. Then you#5 will#3 know that#1 I#2 am the LORD.’”
+g 0 = I#0 will attach
+g 1 = to#0 you
+g 2 = tendons
+g 4 = upon you
+g 6 = and#1 cover
+g 7 = you#2
+g 8 = with skin
+g 9 = I#1 will put
+g 10 = within you
+g 11 = breath
+g 12 = so that you will come to life
+g 13 = Then you will know
+g 14 = that#1
+g 15 = I#2
+g 16 = the LORD
+g 3 = and#0 make + grow
+g 5 = flesh
+t am = supplied copula in the declaration
+
+@ 37:7
+HE: וְנִבֵּ֖אתִי כַּאֲשֶׁ֣ר צֻוֵּ֑יתִי וַֽיְהִי־ק֤וֹל כְּהִנָּֽבְאִי֙ וְהִנֵּה־רַ֔עַשׁ וַתִּקְרְב֣וּ עֲצָמ֔וֹת עֶ֖צֶם אֶל־עַצְמֽוֹ׃
+TOK: 0:וְנִבֵּ֖אתִי 1:כַּאֲשֶׁ֣ר 2:צֻוֵּ֑יתִי 3:וַֽיְהִי־ 4:ק֤וֹל 5:כְּהִנָּֽבְאִי֙ 6:וְהִנֵּה־ 7:רַ֔עַשׁ 8:וַתִּקְרְב֣וּ 9:עֲצָמ֔וֹת 10:עֶ֖צֶם 11:אֶל־ 12:עַצְמֽוֹ׃
+EN: So I#0 prophesied#0 as#0 I#1 had been commanded. And as#1 I#2 prophesied#1, there was suddenly a#0 noise, a#1 rattling, and the bones came together, bone#0 to bone#1.
+g 0 = So I prophesied
+g 1 = as#0
+g 2 = I#1 had been commanded
+g 3 = there was
+g 4 = a#0 noise
+g 5 = And as I prophesied
+g 6 = suddenly
+g 7 = a#1 rattling
+g 8 = and + came together
+g 9 = the bones
+g 10 = bone#0
+g 11 = to
+g 12 = bone#1
+
+@ 37:8
+HE: וְרָאִ֜יתִי וְהִנֵּֽה־עֲלֵיהֶ֤ם גִּדִים֙ וּבָשָׂ֣ר עָלָ֔ה וַיִּקְרַ֧ם עֲלֵיהֶ֛ם ע֖וֹר מִלְמָ֑עְלָה וְר֖וּחַ אֵ֥ין בָּהֶֽם׃
+TOK: 0:וְרָאִ֜יתִי 1:וְהִנֵּֽה־ 2:עֲלֵיהֶ֤ם 3:גִּדִים֙ 4:וּבָשָׂ֣ר 5:עָלָ֔ה 6:וַיִּקְרַ֧ם 7:עֲלֵיהֶ֛ם 8:ע֖וֹר 9:מִלְמָ֑עְלָה 10:וְר֖וּחַ 11:אֵ֥ין 12:בָּהֶֽם׃
+EN: As I looked on#0, tendons appeared on#1 them#0, flesh grew, and skin covered them#1; but there was no breath in them#2.
+g 0 = As I looked on
+g 1 = appeared
+g 2 = on#1 them
+g 3 = tendons
+g 4 = flesh
+g 5 = grew
+g 8 = skin
+g 10 = breath
+g 11 = but there was no
+g 12 = in them
+g 6 = and + covered
+g 7 = them#1
+s 9 = direction from above implicit in covered
+
+@ 37:9
+HE: וַיֹּ֣אמֶר אֵלַ֔י הִנָּבֵ֖א אֶל־הָר֑וּחַ הִנָּבֵ֣א בֶן־אָ֠דָם וְאָמַרְתָּ֨ אֶל־הָר֜וּחַ כֹּֽה־אָמַ֣ר׀ אֲדֹנָ֣י יְהוִ֗ה מֵאַרְבַּ֤ע רוּחוֹת֙ בֹּ֣אִי הָר֔וּחַ וּפְחִ֛י בַּהֲרוּגִ֥ים הָאֵ֖לֶּה וְיִֽחְיֽוּ׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֔י 2:הִנָּבֵ֖א 3:אֶל־ 4:הָר֑וּחַ 5:הִנָּבֵ֣א 6:בֶן־ 7:אָ֠דָם 8:וְאָמַרְתָּ֨ 9:אֶל־ 10:הָר֜וּחַ 11:כֹּֽה־ 12:אָמַ֣ר׀ 13:אֲדֹנָ֣י 14:יְהוִ֗ה 15:מֵאַרְבַּ֤ע 16:רוּחוֹת֙ 17:בֹּ֣אִי 18:הָר֔וּחַ 19:וּפְחִ֛י 20:בַּהֲרוּגִ֥ים 21:הָאֵ֖לֶּה 22:וְיִֽחְיֽוּ׃
+EN: Then He said to#0 me, “Prophesy to#1 the#0 breath#0; prophesy, son of man, and#0 tell the#1 breath#1 that#0 this is what the#2 Lord GOD says: Come from the#3 four winds, O breath#2, and#1 breathe into these slain, so that#1 they may live!”
+g 0 = Then He said
+g 1 = to#0 me
+g 2 = Prophesy
+g 3 = to#1
+g 4 = the#0 breath
+g 5 = prophesy
+g 6 = son
+g 7 = of man
+g 8 = and#0 tell
+g 10 = the#1 breath
+g 12 = says
+g 13 = the#2 Lord
+g 14 = GOD
+g 15 = from the four
+g 17 = Come
+g 19 = and#1 breathe
+g 20 = into + slain
+g 21 = these
+g 22 = so that they may live
+g 11 = this is what
+g 16 = winds
+g 18 = O breath
+s 9 = direction expressed with a direct English object after tell
+t that#0 = English connects the two speech formulas
+
+@ 37:10
+HE: וְהִנַּבֵּ֖אתִי כַּאֲשֶׁ֣ר צִוָּ֑נִי וַתָּבוֹא֩ בָהֶ֨ם הָר֜וּחַ וַיִּֽחְי֗וּ וַיַּֽעַמְדוּ֙ עַל־רַגְלֵיהֶ֔ם חַ֖יִל גָּד֥וֹל מְאֹד־מְאֹֽד׃
+TOK: 0:וְהִנַּבֵּ֖אתִי 1:כַּאֲשֶׁ֣ר 2:צִוָּ֑נִי 3:וַתָּבוֹא֩ 4:בָהֶ֨ם 5:הָר֜וּחַ 6:וַיִּֽחְי֗וּ 7:וַיַּֽעַמְדוּ֙ 8:עַל־ 9:רַגְלֵיהֶ֔ם 10:חַ֖יִל 11:גָּד֥וֹל 12:מְאֹד־ 13:מְאֹֽד׃
+EN: So I prophesied as He had commanded me, and#0 the breath entered them, and#1 they came to life and#2 stood on their feet—a vast army.
+g 0 = So I prophesied
+g 1 = as
+g 2 = He had commanded me
+g 3 = and#0 + entered
+g 4 = them
+g 5 = the breath
+g 6 = and#1 they came to life
+g 7 = and#2 stood
+g 8 = on
+g 9 = their feet
+g 10 = army
+g 11 12 13 = a vast
+
+@ 37:11
+HE: וַיֹּאמֶר֮ אֵלַי֒ בֶּן־אָדָ֕ם הָעֲצָמ֣וֹת הָאֵ֔לֶּה כָּל־בֵּ֥ית יִשְׂרָאֵ֖ל הֵ֑מָּה הִנֵּ֣ה אֹמְרִ֗ים יָבְשׁ֧וּ עַצְמוֹתֵ֛ינוּ וְאָבְדָ֥ה תִקְוָתֵ֖נוּ נִגְזַ֥רְנוּ לָֽנוּ׃
+TOK: 0:וַיֹּאמֶר֮ 1:אֵלַי֒ 2:בֶּן־ 3:אָדָ֕ם 4:הָעֲצָמ֣וֹת 5:הָאֵ֔לֶּה 6:כָּל־ 7:בֵּ֥ית 8:יִשְׂרָאֵ֖ל 9:הֵ֑מָּה 10:הִנֵּ֣ה 11:אֹמְרִ֗ים 12:יָבְשׁ֧וּ 13:עַצְמוֹתֵ֛ינוּ 14:וְאָבְדָ֥ה 15:תִקְוָתֵ֖נוּ 16:נִגְזַ֥רְנוּ 17:לָֽנוּ׃
+EN: Then He said to me, “Son of#0 man, these bones#0 are#0 the whole house of#1 Israel. Look, they are#1 saying, ‘Our bones#1 are#2 dried up, and our hope has perished; we are#3 cut off.’
+g 0 = Then He said
+g 1 = to me
+g 2 = Son
+g 3 = of#0 man
+g 4 = bones#0
+g 5 = these
+g 6 = the whole
+g 7 = house
+g 8 = of#1 Israel
+g 10 = Look
+g 12 = are#2 dried up
+g 13 = Our bones
+g 14 = and + has perished
+g 15 = our hope
+g 16 = we are cut off
+g 9 = are#0
+g 11 = they are saying
+s 17 = relation to the afflicted group implicit in the cut-off description
+
+@ 37:12
+HE: לָכֵן֩ הִנָּבֵ֨א וְאָמַרְתָּ֜ אֲלֵיהֶ֗ם כֹּֽה־אָמַר֮ אֲדֹנָ֣י יְהוִה֒ הִנֵּה֩ אֲנִ֨י פֹתֵ֜חַ אֶת־קִבְרֽוֹתֵיכֶ֗ם וְהַעֲלֵיתִ֥י אֶתְכֶ֛ם מִקִּבְרוֹתֵיכֶ֖ם עַמִּ֑י וְהֵבֵאתִ֥י אֶתְכֶ֖ם אֶל־אַדְמַ֥ת יִשְׂרָאֵֽל׃
+TOK: 0:לָכֵן֩ 1:הִנָּבֵ֨א 2:וְאָמַרְתָּ֜ 3:אֲלֵיהֶ֗ם 4:כֹּֽה־ 5:אָמַר֮ 6:אֲדֹנָ֣י 7:יְהוִה֒ 8:הִנֵּה֩ 9:אֲנִ֨י 10:פֹתֵ֜חַ 11:אֶת־ 12:קִבְרֽוֹתֵיכֶ֗ם 13:וְהַעֲלֵיתִ֥י 14:אֶתְכֶ֛ם 15:מִקִּבְרוֹתֵיכֶ֖ם 16:עַמִּ֑י 17:וְהֵבֵאתִ֥י 18:אֶתְכֶ֖ם 19:אֶל־ 20:אַדְמַ֥ת 21:יִשְׂרָאֵֽל׃
+EN: Therefore prophesy and#0 tell them#0 that this is what the#0 Lord GOD says: ‘O My people, I#0 will#0 open your graves and#1 bring#0 you#0 up from them#1, and#2 I#1 will#1 bring#1 you#1 back to the#1 land of Israel.
+g 0 = Therefore
+g 1 = prophesy
+g 2 = and#0 tell
+g 3 = them#0
+g 4 = that this is what
+g 5 = says
+g 6 = the#0 Lord
+g 7 = GOD
+g 9 = I#0
+g 10 = will#0 open
+g 12 = your graves
+g 19 = to
+g 20 = the#1 land
+g 21 = of Israel
+g 13 = and#1 bring + up
+g 14 = you#0
+g 15 = from them
+g 16 = O My people
+g 17 = and#2 I will bring + back
+g 18 = you#1
+s 8 = attention particle implicit before the first promise
+s 11 = object marker without separate English wording
+
+@ 37:13
+HE: וִֽידַעְתֶּ֖ם כִּֽי־אֲנִ֣י יְהוָ֑ה בְּפִתְחִ֣י אֶת־קִבְרֽוֹתֵיכֶ֗ם וּבְהַעֲלוֹתִ֥י אֶתְכֶ֛ם מִקִּבְרוֹתֵיכֶ֖ם עַמִּֽי׃
+TOK: 0:וִֽידַעְתֶּ֖ם 1:כִּֽי־ 2:אֲנִ֣י 3:יְהוָ֑ה 4:בְּפִתְחִ֣י 5:אֶת־ 6:קִבְרֽוֹתֵיכֶ֗ם 7:וּבְהַעֲלוֹתִ֥י 8:אֶתְכֶ֛ם 9:מִקִּבְרוֹתֵיכֶ֖ם 10:עַמִּֽי׃
+EN: Then you#0, My people, will know that I#0 am the LORD, when I#1 open your graves and bring you#1 up from them.
+g 1 = that
+g 2 = I#0
+g 4 = when I open
+g 6 = your graves
+g 9 = from them
+g 0 = Then you + will know
+g 3 = the LORD
+g 7 = and bring + up
+g 8 = you#1
+g 10 = My people
+s 5 = object marker without separate English wording
+t am = supplied copula in the declaration
+
+@ 37:14
+HE: וְנָתַתִּ֨י רוּחִ֤י בָכֶם֙ וִחְיִיתֶ֔ם וְהִנַּחְתִּ֥י אֶתְכֶ֖ם עַל־אַדְמַתְכֶ֑ם וִידַעְתֶּ֞ם כִּי־אֲנִ֧י יְהוָ֛ה דִּבַּ֥רְתִּי וְעָשִׂ֖יתִי נְאֻם־יְהוָֽה׃
+TOK: 0:וְנָתַתִּ֨י 1:רוּחִ֤י 2:בָכֶם֙ 3:וִחְיִיתֶ֔ם 4:וְהִנַּחְתִּ֥י 5:אֶתְכֶ֖ם 6:עַל־ 7:אַדְמַתְכֶ֑ם 8:וִידַעְתֶּ֞ם 9:כִּי־ 10:אֲנִ֧י 11:יְהוָ֛ה 12:דִּבַּ֥רְתִּי 13:וְעָשִׂ֖יתִי 14:נְאֻם־ 15:יְהוָֽה׃
+EN: I#0 will#0 put My Spirit in#0 you#0 and#0 you#1 will#1 live, and#1 I#1 will#2 settle you#2 in#1 your own land. Then you#3 will#3 know that I#2, the#0 LORD#0, have spoken, and#2 I#3 will#4 do it, declares the#1 LORD#1.’”
+g 0 = I#0 will put
+g 1 = My Spirit
+g 2 = in#0 you
+g 3 = and#0 you will live
+g 4 = and#1 I will settle
+g 5 = you#2
+g 6 = in#1
+g 7 = your own land
+g 8 = Then you will know
+g 9 = that
+g 10 = I#2
+g 11 = the#0 LORD
+g 12 = have spoken
+g 13 = and#2 I will do it
+g 14 = declares
+g 15 = the#1 LORD
+
+@ 37:15
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Again the#0 word of the#1 LORD came to me, saying,
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+g 0 = Again + came
+g 1 = the word
+
+@ 37:16
+HE: וְאַתָּ֣ה בֶן־אָדָ֗ם קַח־לְךָ֙ עֵ֣ץ אֶחָ֔ד וּכְתֹ֤ב עָלָיו֙ לִֽיהוּדָ֔ה וְלִבְנֵ֥י יִשְׂרָאֵ֖ל חברו וּלְקַח֙ עֵ֣ץ אֶחָ֔ד וּכְת֣וֹב עָלָ֗יו לְיוֹסֵף֙ עֵ֣ץ אֶפְרַ֔יִם וְכָל־בֵּ֥ית יִשְׂרָאֵ֖ל חברו׃
+TOK: 0:וְאַתָּ֣ה 1:בֶן־ 2:אָדָ֗ם 3:קַח־ 4:לְךָ֙ 5:עֵ֣ץ 6:אֶחָ֔ד 7:וּכְתֹ֤ב 8:עָלָיו֙ 9:לִֽיהוּדָ֔ה 10:וְלִבְנֵ֥י 11:יִשְׂרָאֵ֖ל 12:חברו 13:וּלְקַח֙ 14:עֵ֣ץ 15:אֶחָ֔ד 16:וּכְת֣וֹב 17:עָלָ֗יו 18:לְיוֹסֵף֙ 19:עֵ֣ץ 20:אֶפְרַ֔יִם 21:וְכָל־ 22:בֵּ֥ית 23:יִשְׂרָאֵ֖ל 24:חברו׃
+EN: “And you, son of#0 man, take#0 a single stick#0 and#0 write#0 on#0 it#0: ‘Belonging#0 to#0 Judah and#1 to#1 the#0 Israelites associated#0 with#0 him#0.’ Then take#1 another stick#1 and#2 write#1 on#1 it#1: ‘Belonging#1 to#2 Joseph—the#1 stick#2 of#1 Ephraim—and#3 to#3 all the#2 house of#2 Israel associated#1 with#1 him#1.’
+g 0 = And you
+g 1 = son
+g 2 = of#0 man
+g 3 = take#0
+g 5 = stick#0
+g 6 = a single
+g 7 = and#0 write
+g 8 = on#0 it
+g 9 = Belonging#0 to Judah
+g 12 = associated#0 with him
+g 13 = Then take
+g 14 = stick#1
+g 15 = another
+g 16 = and#2 write
+g 17 = on#1 it
+g 18 = Belonging#1 to Joseph
+g 19 = the#1 stick
+g 20 = of#1 Ephraim
+g 21 = and#3 to all
+g 22 = the#2 house
+g 23 = of#2 Israel
+g 24 = associated#1 with him
+g 10 11 = and#1 to the Israelites
+s 4 = reflexive relation implicit in the taking command
+
+@ 37:17
+HE: וְקָרַ֨ב אֹתָ֜ם אֶחָ֧ד אֶל־אֶחָ֛ד לְךָ֖ לְעֵ֣ץ אֶחָ֑ד וְהָי֥וּ לַאֲחָדִ֖ים בְּיָדֶֽךָ׃
+TOK: 0:וְקָרַ֨ב 1:אֹתָ֜ם 2:אֶחָ֧ד 3:אֶל־ 4:אֶחָ֛ד 5:לְךָ֖ 6:לְעֵ֣ץ 7:אֶחָ֑ד 8:וְהָי֥וּ 9:לַאֲחָדִ֖ים 10:בְּיָדֶֽךָ׃
+EN: Then join them together into one#0 stick, so that they become one#1 in your hand.
+g 0 = Then join
+g 1 = them
+g 6 = into + stick
+g 7 = one#0
+g 8 = so that they become
+g 9 = one#1
+g 10 = in your hand
+g 2 3 4 = together
+s 5 = reflexive beneficiary implicit in the joining command
+
+@ 37:18
+HE: וְכַֽאֲשֶׁר֙ יֹאמְר֣וּ אֵלֶ֔יךָ בְּנֵ֥י עַמְּךָ֖ לֵאמֹ֑ר הֲלֽוֹא־תַגִּ֥יד לָ֖נוּ מָה־אֵ֥לֶּה לָּֽךְ׃
+TOK: 0:וְכַֽאֲשֶׁר֙ 1:יֹאמְר֣וּ 2:אֵלֶ֔יךָ 3:בְּנֵ֥י 4:עַמְּךָ֖ 5:לֵאמֹ֑ר 6:הֲלֽוֹא־ 7:תַגִּ֥יד 8:לָ֖נוּ 9:מָה־ 10:אֵ֥לֶּה 11:לָּֽךְ׃
+EN: When your people ask you#0, ‘Won’t you#1 explain to us what you#2 mean by these?’
+g 0 = When
+g 1 = ask
+g 2 = you#0
+g 6 = Won’t
+g 7 = you#1 explain
+g 8 = to us
+g 9 = what
+g 10 = these
+g 11 = you#2 mean by
+g 3 4 = your people
+s 5 = speech formula implicit before the question
+
+@ 37:19
+HE: דַּבֵּ֣ר אֲלֵהֶ֗ם כֹּֽה־אָמַר֮ אֲדֹנָ֣י יְהוִה֒ הִנֵּה֩ אֲנִ֨י לֹקֵ֜חַ אֶת־עֵ֤ץ יוֹסֵף֙ אֲשֶׁ֣ר בְּיַד־אֶפְרַ֔יִם וְשִׁבְטֵ֥י יִשְׂרָאֵ֖ל חברו וְנָתַתִּי֩ אוֹתָ֨ם עָלָ֜יו אֶת־עֵ֣ץ יְהוּדָ֗ה וַֽעֲשִׂיתִם֙ לְעֵ֣ץ אֶחָ֔ד וְהָי֥וּ אֶחָ֖ד בְּיָדִֽי׃
+TOK: 0:דַּבֵּ֣ר 1:אֲלֵהֶ֗ם 2:כֹּֽה־ 3:אָמַר֮ 4:אֲדֹנָ֣י 5:יְהוִה֒ 6:הִנֵּה֩ 7:אֲנִ֨י 8:לֹקֵ֜חַ 9:אֶת־ 10:עֵ֤ץ 11:יוֹסֵף֙ 12:אֲשֶׁ֣ר 13:בְּיַד־ 14:אֶפְרַ֔יִם 15:וְשִׁבְטֵ֥י 16:יִשְׂרָאֵ֖ל 17:חברו 18:וְנָתַתִּי֩ 19:אוֹתָ֨ם 20:עָלָ֜יו 21:אֶת־ 22:עֵ֣ץ 23:יְהוּדָ֗ה 24:וַֽעֲשִׂיתִם֙ 25:לְעֵ֣ץ 26:אֶחָ֔ד 27:וְהָי֥וּ 28:אֶחָ֖ד 29:בְּיָדִֽי׃
+EN: you are to tell them#0 that this is#0 what the#0 Lord GOD says: ‘I#0 will#0 take the#1 stick#0 of#0 Joseph, which is#1 in#0 the#2 hand#0 of#1 Ephraim, and#0 the#3 tribes of#2 Israel associated with#0 him, and#1 I#1 will#1 put them#1 together with#1 the#4 stick#1 of#3 Judah. I#2 will#2 make them#2 into a single stick#2, and#2 they will#3 become one in#1 My hand#1.’
+g 0 = you are to tell
+g 1 = them#0
+g 2 = that this is what
+g 3 = says
+g 4 = the#0 Lord
+g 5 = GOD
+g 7 = I#0
+g 8 = will#0 take
+g 10 = the#1 stick
+g 11 = of#0 Joseph
+g 12 = which
+g 13 = in#0 the hand
+g 14 = of#1 Ephraim
+g 15 = and#0 the tribes
+g 16 = of#2 Israel
+g 17 = associated with him
+g 18 = and#1 I will put
+g 19 = them#1
+g 22 = the#4 stick
+g 23 = of#3 Judah
+g 24 = I#2 will make them
+g 25 = into + stick#2
+g 26 = a single
+g 27 = and#2 they will become
+g 28 = one
+g 29 = in#1 My hand
+g 20 = together
+g 21 = with#1
+s 6 = introductory attention particle implicit in the quoted words
+s 9 = object marker without separate English wording
+t is#1 = supplied copula in the location phrase
+
+@ 37:20
+HE: וְהָי֨וּ הָעֵצִ֜ים אֲֽשֶׁר־תִּכְתֹּ֧ב עֲלֵיהֶ֛ם בְּיָדְךָ֖ לְעֵינֵיהֶֽם׃
+TOK: 0:וְהָי֨וּ 1:הָעֵצִ֜ים 2:אֲֽשֶׁר־ 3:תִּכְתֹּ֧ב 4:עֲלֵיהֶ֛ם 5:בְּיָדְךָ֖ 6:לְעֵינֵיהֶֽם׃
+EN: When the#0 sticks on which you write are in#0 your hand and in#1 full view of the#1 people,
+g 0 = When + are
+g 1 = the#0 sticks
+g 3 = you write
+g 5 = in#0 your hand
+g 2 4 = on which
+g 6 = in#1 full view of the people
+t and = English coordinates the two location phrases
+
+@ 37:21
+HE: וְדַבֵּ֣ר אֲלֵיהֶ֗ם כֹּֽה־אָמַר֮ אֲדֹנָ֣י יְהוִה֒ הִנֵּ֨ה אֲנִ֤י לֹקֵ֙חַ֙ אֶת־בְּנֵ֣י יִשְׂרָאֵ֔ל מִבֵּ֥ין הַגּוֹיִ֖ם אֲשֶׁ֣ר הָֽלְכוּ־שָׁ֑ם וְקִבַּצְתִּ֤י אֹתָם֙ מִסָּבִ֔יב וְהֵבֵאתִ֥י אוֹתָ֖ם אֶל־אַדְמָתָֽם׃
+TOK: 0:וְדַבֵּ֣ר 1:אֲלֵיהֶ֗ם 2:כֹּֽה־ 3:אָמַר֮ 4:אֲדֹנָ֣י 5:יְהוִה֒ 6:הִנֵּ֨ה 7:אֲנִ֤י 8:לֹקֵ֙חַ֙ 9:אֶת־ 10:בְּנֵ֣י 11:יִשְׂרָאֵ֔ל 12:מִבֵּ֥ין 13:הַגּוֹיִ֖ם 14:אֲשֶׁ֣ר 15:הָֽלְכוּ־ 16:שָׁ֑ם 17:וְקִבַּצְתִּ֤י 18:אֹתָם֙ 19:מִסָּבִ֔יב 20:וְהֵבֵאתִ֥י 21:אוֹתָ֖ם 22:אֶל־ 23:אַדְמָתָֽם׃
+EN: you are to#0 tell them#0 that this is what the#0 Lord GOD says: ‘I#0 will#0 take the#1 Israelites out of the#2 nations to#1 which they have gone, and#0 I#1 will#1 gather them#1 from all around and#1 bring them#2 into their own land.
+g 0 = you are to tell
+g 1 = them#0
+g 2 = that this is what
+g 3 = says
+g 4 = the#0 Lord
+g 5 = GOD
+g 7 = I#0
+g 8 = will#0 take
+g 12 = out of
+g 13 = the#2 nations
+g 14 = to#1 which
+g 15 = they have gone
+g 20 = and#1 bring
+g 21 = them#2
+g 22 = into
+g 23 = their own land
+g 10 11 = the#1 Israelites
+g 17 = and#0 I will gather
+g 18 = them#1
+g 19 = from all around
+s 6 = introductory attention particle implicit in the quoted words
+s 9 = object marker without separate English wording
+s 16 = direction already expressed by to which
+
+@ 37:22
+HE: וְעָשִׂ֣יתִי אֹ֠תָם לְג֨וֹי אֶחָ֤ד בָּאָ֙רֶץ֙ בְּהָרֵ֣י יִשְׂרָאֵ֔ל וּמֶ֧לֶךְ אֶחָ֛ד יִֽהְיֶ֥ה לְכֻלָּ֖ם לְמֶ֑לֶךְ וְלֹ֤א יהיה־עוֹד֙ לִשְׁנֵ֣י גוֹיִ֔ם וְלֹ֨א יֵחָ֥צוּ ע֛וֹד לִשְׁתֵּ֥י מַמְלָכ֖וֹת עֽוֹד׃
+TOK: 0:וְעָשִׂ֣יתִי 1:אֹ֠תָם 2:לְג֨וֹי 3:אֶחָ֤ד 4:בָּאָ֙רֶץ֙ 5:בְּהָרֵ֣י 6:יִשְׂרָאֵ֔ל 7:וּמֶ֧לֶךְ 8:אֶחָ֛ד 9:יִֽהְיֶ֥ה 10:לְכֻלָּ֖ם 11:לְמֶ֑לֶךְ 12:וְלֹ֤א 13:יהיה־ 14:עוֹד֙ 15:לִשְׁנֵ֣י 16:גוֹיִ֔ם 17:וְלֹ֨א 18:יֵחָ֥צוּ 19:ע֛וֹד 20:לִשְׁתֵּ֥י 21:מַמְלָכ֖וֹת 22:עֽוֹד׃
+EN: I will#0 make them#0 one#0 nation in the#0 land, on the#1 mountains of#0 Israel, and#0 one#1 king will#1 rule over all of#1 them#1. Then they will#2 no longer be#0 two#0 nations and#1 will#3 never again be#1 divided into two#1 kingdoms.
+g 0 = I will make
+g 1 = them#0
+g 2 = nation
+g 3 = one#0
+g 4 = in the land
+g 5 = on the mountains
+g 6 = of#0 Israel
+g 7 = and#0 + king
+g 8 = one#1
+g 9 = will#1 rule over
+g 10 = all of them
+g 15 = two#0
+g 16 = nations
+g 20 = into two
+g 21 = kingdoms
+g 12 = Then + no
+g 13 = they will + be#0
+g 14 = longer
+g 17 = and#1 + never
+g 18 = will#3 + be#1 divided
+g 19 = again
+s 11 = kingship already expressed by the first occurrence of king
+s 22 = second again in the closing clause remains implicit after the earlier occurrence
+
+@ 37:23
+HE: וְלֹ֧א יִֽטַמְּא֣וּ ע֗וֹד בְּגִלּֽוּלֵיהֶם֙ וּבְשִׁקּ֣וּצֵיהֶ֔ם וּבְכֹ֖ל פִּשְׁעֵיהֶ֑ם וְהוֹשַׁעְתִּ֣י אֹתָ֗ם מִכֹּ֤ל מוֹשְׁבֹֽתֵיהֶם֙ אֲשֶׁ֣ר חָטְא֣וּ בָהֶ֔ם וְטִהַרְתִּ֤י אוֹתָם֙ וְהָיוּ־לִ֣י לְעָ֔ם וַאֲנִ֕י אֶהְיֶ֥ה לָהֶ֖ם לֵאלֹהִֽים׃
+TOK: 0:וְלֹ֧א 1:יִֽטַמְּא֣וּ 2:ע֗וֹד 3:בְּגִלּֽוּלֵיהֶם֙ 4:וּבְשִׁקּ֣וּצֵיהֶ֔ם 5:וּבְכֹ֖ל 6:פִּשְׁעֵיהֶ֑ם 7:וְהוֹשַׁעְתִּ֣י 8:אֹתָ֗ם 9:מִכֹּ֤ל 10:מוֹשְׁבֹֽתֵיהֶם֙ 11:אֲשֶׁ֣ר 12:חָטְא֣וּ 13:בָהֶ֔ם 14:וְטִהַרְתִּ֤י 15:אוֹתָם֙ 16:וְהָיוּ־ 17:לִ֣י 18:לְעָ֔ם 19:וַאֲנִ֕י 20:אֶהְיֶ֥ה 21:לָהֶ֖ם 22:לֵאלֹהִֽים׃
+EN: They will#0 no longer defile themselves with#0 their#0 idols or#0 detestable images, or#1 with#1 any of their#1 transgressions. I#0 will#1 save them#0 from all their#2 apostasies by which they#0 sinned, and#0 I#1 will#2 cleanse them#1. Then they#1 will#3 be#0 My people, and#1 I#2 will#4 be#1 their#3 God.
+g 0 = They will no
+g 1 = defile themselves
+g 2 = longer
+g 3 = with#0 their idols
+g 4 = or#0 detestable images
+g 5 = or#1 with any
+g 6 = of their transgressions
+g 7 = I#0 will save
+g 8 = them#0
+g 9 = from all
+g 12 = they#0 sinned
+g 16 = Then they will be
+g 17 = My
+g 18 = people
+g 19 = and#1 I
+g 20 = will#4 be
+g 21 = their#3
+g 22 = God
+g 11 13 = by which
+g 14 = and#0 I will cleanse
+g 15 = them#1
+s 10 = ezek-37-23: the BSB prints the witnesses' apostasies wording
+t their#2 apostasies = ezek-37-23: the BSB prints the witnesses' apostasies wording
+
+@ 37:24
+HE: וְעַבְדִּ֤י דָוִד֙ מֶ֣לֶךְ עֲלֵיהֶ֔ם וְרוֹעֶ֥ה אֶחָ֖ד יִהְיֶ֣ה לְכֻלָּ֑ם וּבְמִשְׁפָּטַ֣י יֵלֵ֔כוּ וְחֻקֹּתַ֥י יִשְׁמְר֖וּ וְעָשׂ֥וּ אוֹתָֽם׃
+TOK: 0:וְעַבְדִּ֤י 1:דָוִד֙ 2:מֶ֣לֶךְ 3:עֲלֵיהֶ֔ם 4:וְרוֹעֶ֥ה 5:אֶחָ֖ד 6:יִהְיֶ֣ה 7:לְכֻלָּ֑ם 8:וּבְמִשְׁפָּטַ֣י 9:יֵלֵ֔כוּ 10:וְחֻקֹּתַ֥י 11:יִשְׁמְר֖וּ 12:וְעָשׂ֥וּ 13:אוֹתָֽם׃
+EN: My#0 servant David will#0 be#0 king over them#0, and#0 there will#1 be#1 one shepherd for all of them#1. They will#2 follow My#1 ordinances and#1 keep and#2 observe My#2 statutes.
+g 0 = My#0 servant
+g 1 = David
+g 2 = will#0 be king
+g 3 = over them
+g 5 = one
+g 7 = for all of them
+g 8 = My#1 ordinances
+g 9 = They will follow
+g 12 = and#2 observe
+g 4 = and#0 + shepherd
+g 6 = there will be
+g 10 = and#1 + My#2 statutes
+g 11 = keep
+s 13 = the shared object already expressed by the statutes
+
+@ 37:25
+HE: וְיָשְׁב֣וּ עַל־הָאָ֗רֶץ אֲשֶׁ֤ר נָתַ֙תִּי֙ לְעַבְדִּ֣י לְיַֽעֲקֹ֔ב אֲשֶׁ֥ר יָֽשְׁבוּ־בָ֖הּ אֲבֽוֹתֵיכֶ֑ם וְיָשְׁב֣וּ עָלֶ֡יהָ הֵ֠מָּה וּבְנֵיהֶ֞ם וּבְנֵ֤י בְנֵיהֶם֙ עַד־עוֹלָ֔ם וְדָוִ֣ד עַבְדִּ֔י נָשִׂ֥יא לָהֶ֖ם לְעוֹלָֽם׃
+TOK: 0:וְיָשְׁב֣וּ 1:עַל־ 2:הָאָ֗רֶץ 3:אֲשֶׁ֤ר 4:נָתַ֙תִּי֙ 5:לְעַבְדִּ֣י 6:לְיַֽעֲקֹ֔ב 7:אֲשֶׁ֥ר 8:יָֽשְׁבוּ־ 9:בָ֖הּ 10:אֲבֽוֹתֵיכֶ֑ם 11:וְיָשְׁב֣וּ 12:עָלֶ֡יהָ 13:הֵ֠מָּה 14:וּבְנֵיהֶ֞ם 15:וּבְנֵ֤י 16:בְנֵיהֶם֙ 17:עַד־ 18:עוֹלָ֔ם 19:וְדָוִ֣ד 20:עַבְדִּ֔י 21:נָשִׂ֥יא 22:לָהֶ֖ם 23:לְעוֹלָֽם׃
+EN: They#0 will#0 live#0 in the land that I gave to My#0 servant#0 Jacob, where your fathers lived. They#1 will#1 live#1 there forever#0 with their#0 children and#0 grandchildren, and#1 My#1 servant#1 David will#2 be their#1 prince forever#1.
+g 0 = They#0 will live
+g 1 = in
+g 2 = the land
+g 3 = that
+g 4 = I gave
+g 5 = to My servant
+g 6 = Jacob
+g 8 = lived
+g 10 = your fathers
+g 11 = They#1 will live
+g 12 = there
+g 14 = with their children
+g 15 16 = and#0 grandchildren
+g 19 = and#1 + David
+g 20 = My#1 servant
+g 23 = forever#1
+g 7 9 = where
+g 17 18 = forever#0
+g 21 = prince
+g 22 = their#1
+s 13 = independent pronoun implicit after the verb's plural subject
+t will#2 be = supplied copula in the prince clause
+
+@ 37:26
+HE: וְכָרַתִּ֤י לָהֶם֙ בְּרִ֣ית שָׁל֔וֹם בְּרִ֥ית עוֹלָ֖ם יִהְיֶ֣ה אוֹתָ֑ם וּנְתַתִּים֙ וְהִרְבֵּיתִ֣י אוֹתָ֔ם וְנָתַתִּ֧י אֶת־מִקְדָּשִׁ֛י בְּתוֹכָ֖ם לְעוֹלָֽם׃
+TOK: 0:וְכָרַתִּ֤י 1:לָהֶם֙ 2:בְּרִ֣ית 3:שָׁל֔וֹם 4:בְּרִ֥ית 5:עוֹלָ֖ם 6:יִהְיֶ֣ה 7:אוֹתָ֑ם 8:וּנְתַתִּים֙ 9:וְהִרְבֵּיתִ֣י 10:אוֹתָ֔ם 11:וְנָתַתִּ֧י 12:אֶת־ 13:מִקְדָּשִׁ֛י 14:בְּתוֹכָ֖ם 15:לְעוֹלָֽם׃
+EN: And I#0 will#0 make a covenant#0 of peace with them#0; it will#1 be an everlasting covenant#1. I#1 will#2 establish them#1 and#0 multiply them#2, and#1 I#2 will#3 set My sanctuary among them#3 forever.
+g 0 = And I will make
+g 1 = with them
+g 2 = a covenant
+g 3 = of peace
+g 4 = covenant#1
+g 5 = an everlasting
+g 6 = it will be
+g 8 = I#1 will establish them
+g 9 = and#0 multiply
+g 10 = them#2
+g 11 = and#1 I will set
+g 13 = My sanctuary
+g 14 = among them
+g 15 = forever
+s 7 = second reference to with them remains implicit after the first
+s 12 = object marker without separate English wording
+
+@ 37:27
+HE: וְהָיָ֤ה מִשְׁכָּנִי֙ עֲלֵיהֶ֔ם וְהָיִ֥יתִי לָהֶ֖ם לֵֽאלֹהִ֑ים וְהֵ֖מָּה יִֽהְיוּ־לִ֥י לְעָֽם׃
+TOK: 0:וְהָיָ֤ה 1:מִשְׁכָּנִי֙ 2:עֲלֵיהֶ֔ם 3:וְהָיִ֥יתִי 4:לָהֶ֖ם 5:לֵֽאלֹהִ֑ים 6:וְהֵ֖מָּה 7:יִֽהְיוּ־ 8:לִ֥י 9:לְעָֽם׃
+EN: My#0 dwelling place will#0 be#0 with them; I will#1 be#1 their God, and they will#2 be#2 My#1 people.
+g 0 = will#0 be
+g 1 = My#0 dwelling place
+g 2 = with them
+g 3 = I will be
+g 4 = their
+g 5 = God
+g 6 = and they
+g 7 = will#2 be
+g 8 = My#1
+g 9 = people
+
+@ 37:28
+HE: וְיָֽדְעוּ֙ הַגּוֹיִ֔ם כִּ֚י אֲנִ֣י יְהוָ֔ה מְקַדֵּ֖שׁ אֶת־יִשְׂרָאֵ֑ל בִּהְי֧וֹת מִקְדָּשִׁ֛י בְּתוֹכָ֖ם לְעוֹלָֽם׃
+TOK: 0:וְיָֽדְעוּ֙ 1:הַגּוֹיִ֔ם 2:כִּ֚י 3:אֲנִ֣י 4:יְהוָ֔ה 5:מְקַדֵּ֖שׁ 6:אֶת־ 7:יִשְׂרָאֵ֑ל 8:בִּהְי֧וֹת 9:מִקְדָּשִׁ֛י 10:בְּתוֹכָ֖ם 11:לְעוֹלָֽם׃
+EN: Then the#0 nations will know that I the#1 LORD sanctify Israel, when My sanctuary is among them forever.’”
+g 0 = Then + will know
+g 1 = the#0 nations
+g 2 = that
+g 3 = I
+g 4 = the#1 LORD
+g 5 = sanctify
+g 7 = Israel
+g 10 = among them
+g 11 = forever
+g 8 = when + is
+g 9 = My sanctuary
+s 6 = object marker without separate English wording

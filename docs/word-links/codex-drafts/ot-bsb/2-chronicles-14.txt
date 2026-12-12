@@ -1,0 +1,329 @@
+# Old Testament BSB review: 2 Chronicles 14
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 14:1
+HE: וַיִּשְׁכַּ֨ב אֲבִיָּ֜ה עִם־אֲבֹתָ֗יו וַיִּקְבְּר֤וּ אֹתוֹ֙ בְּעִ֣יר דָּוִ֔יד וַיִּמְלֹ֛ךְ אָסָ֥א בְנ֖וֹ תַּחְתָּ֑יו בְּיָמָ֛יו שָׁקְטָ֥ה הָאָ֖רֶץ עֶ֥שֶׂר שָׁנִֽים׃
+TOK: 0:וַיִּשְׁכַּ֨ב 1:אֲבִיָּ֜ה 2:עִם־ 3:אֲבֹתָ֗יו 4:וַיִּקְבְּר֤וּ 5:אֹתוֹ֙ 6:בְּעִ֣יר 7:דָּוִ֔יד 8:וַיִּמְלֹ֛ךְ 9:אָסָ֥א 10:בְנ֖וֹ 11:תַּחְתָּ֑יו 12:בְּיָמָ֛יו 13:שָׁקְטָ֥ה 14:הָאָ֖רֶץ 15:עֶ֥שֶׂר 16:שָׁנִֽים׃
+EN: Then Abijah rested with his#0 fathers and#0 was#0 buried in#0 the#0 City of David. And his#1 son Asa reigned in#1 his#2 place, and#1 in#2 his#3 days the#1 land was#1 at peace for ten years.
+g 0 = Then + rested
+g 1 = Abijah
+g 2 = with
+g 3 = his#0 fathers
+g 4 = and#0 was buried
+g 6 = in#0 the City
+g 7 = of David
+g 8 = And + reigned
+g 9 = Asa
+g 10 = his#1 son
+g 11 = in#1 his place
+g 13 = was#1 at peace
+g 14 = the#1 land
+g 15 = ten
+g 16 = years
+g 12 = in#2 his days
+s 5 = The Hebrew object's referent is Abijah, already the shared subject of the passive English burial phrase.
+t and#1 = English joins the account of peace to the reign statement without a Hebrew conjunction on the time phrase.
+t for = English adds a duration marker before the number of years.
+
+@ 14:2
+HE: וַיַּ֤עַשׂ אָסָא֙ הַטּ֣וֹב וְהַיָּשָׁ֔ר בְּעֵינֵ֖י יְהוָ֥ה אֱלֹהָֽיו׃
+TOK: 0:וַיַּ֤עַשׂ 1:אָסָא֙ 2:הַטּ֣וֹב 3:וְהַיָּשָׁ֔ר 4:בְּעֵינֵ֖י 5:יְהוָ֥ה 6:אֱלֹהָֽיו׃
+EN: And Asa did what was good and right in the#0 eyes of the#1 LORD his God.
+g 0 = And + did
+g 1 = Asa
+g 2 = what + good
+g 3 = and right
+g 4 = in the eyes
+g 5 = of the LORD
+g 6 = his God
+t was = English uses a copula with the two Hebrew adjectives.
+
+@ 14:3
+HE: וַיָּ֛סַר אֶת־מִזְבְּח֥וֹת הַנֵּכָ֖ר וְהַבָּמ֑וֹת וַיְשַׁבֵּר֙ אֶת־הַמַּצֵּב֔וֹת וַיְגַדַּ֖ע אֶת־הָאֲשֵׁרִֽים׃
+TOK: 0:וַיָּ֛סַר 1:אֶת־ 2:מִזְבְּח֥וֹת 3:הַנֵּכָ֖ר 4:וְהַבָּמ֑וֹת 5:וַיְשַׁבֵּר֙ 6:אֶת־ 7:הַמַּצֵּב֔וֹת 8:וַיְגַדַּ֖ע 9:אֶת־ 10:הָאֲשֵׁרִֽים׃
+EN: He removed the#0 foreign altars and#0 high places, shattered the#1 sacred pillars, and#1 chopped down the#2 Asherah poles.
+g 0 = He removed
+g 2 = altars
+g 3 = the#0 foreign
+g 4 = and#0 high places
+g 5 = shattered
+g 7 = the#1 sacred pillars
+g 8 = and#1 chopped down
+g 10 = the#2 Asherah poles
+s 1 = Direct-object marker before the altars.
+s 6 = Direct-object marker before the pillars.
+s 9 = Direct-object marker before the Asherah poles.
+
+@ 14:4
+HE: וַיֹּ֙אמֶר֙ לִֽיהוּדָ֔ה לִדְר֕וֹשׁ אֶת־יְהוָ֖ה אֱלֹהֵ֣י אֲבוֹתֵיהֶ֑ם וְלַעֲשׂ֖וֹת הַתּוֹרָ֥ה וְהַמִּצְוָֽה׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:לִֽיהוּדָ֔ה 2:לִדְר֕וֹשׁ 3:אֶת־ 4:יְהוָ֖ה 5:אֱלֹהֵ֣י 6:אֲבוֹתֵיהֶ֑ם 7:וְלַעֲשׂ֖וֹת 8:הַתּוֹרָ֥ה 9:וְהַמִּצְוָֽה׃
+EN: He commanded the#0 people of#0 Judah to#0 seek the#1 LORD, the#2 God of#1 their fathers, and#0 to#1 observe the#3 law and#1 the#4 commandments.
+g 0 = He commanded
+g 1 = the#0 people of Judah
+g 2 = to#0 seek
+g 4 = the#1 LORD
+g 5 = the#2 God
+g 6 = of#1 their fathers
+g 7 = and#0 to observe
+g 8 = the#3 law
+g 9 = and#1 the commandments
+s 3 = Direct-object marker before the LORD.
+
+@ 14:5
+HE: וַיָּ֙סַר֙ מִכָּל־עָרֵ֣י יְהוּדָ֔ה אֶת־הַבָּמ֖וֹת וְאֶת־הַֽחַמָּנִ֑ים וַתִּשְׁקֹ֥ט הַמַּמְלָכָ֖ה לְפָנָֽיו׃
+TOK: 0:וַיָּ֙סַר֙ 1:מִכָּל־ 2:עָרֵ֣י 3:יְהוּדָ֔ה 4:אֶת־ 5:הַבָּמ֖וֹת 6:וְאֶת־ 7:הַֽחַמָּנִ֑ים 8:וַתִּשְׁקֹ֥ט 9:הַמַּמְלָכָ֖ה 10:לְפָנָֽיו׃
+EN: He also removed the#0 high places and#0 incense altars from all the#1 cities of Judah, and#1 under him the#2 kingdom was at peace.
+g 0 = He also removed
+g 1 = from all
+g 2 = the#1 cities
+g 3 = of Judah
+g 5 = the#0 high places
+g 6 = and#0
+g 7 = incense altars
+g 8 = and#1 + was at peace
+g 9 = the#2 kingdom
+g 10 = under him
+s 4 = Direct-object marker before the high places.
+
+@ 14:6
+HE: וַיִּ֛בֶן עָרֵ֥י מְצוּרָ֖ה בִּיהוּדָ֑ה כִּֽי־שָׁקְטָ֣ה הָאָ֗רֶץ וְאֵין־עִמּ֤וֹ מִלְחָמָה֙ בַּשָּׁנִ֣ים הָאֵ֔לֶּה כִּֽי־הֵנִ֥יחַ יְהוָ֖ה לֽוֹ׃
+TOK: 0:וַיִּ֛בֶן 1:עָרֵ֥י 2:מְצוּרָ֖ה 3:בִּיהוּדָ֑ה 4:כִּֽי־ 5:שָׁקְטָ֣ה 6:הָאָ֗רֶץ 7:וְאֵין־ 8:עִמּ֤וֹ 9:מִלְחָמָה֙ 10:בַּשָּׁנִ֣ים 11:הָאֵ֔לֶּה 12:כִּֽי־ 13:הֵנִ֥יחַ 14:יְהוָ֖ה 15:לֽוֹ׃
+EN: Because the#0 land was at peace, Asa built fortified cities in Judah. In those days no one made war with him#0, because the#1 LORD had given him#1 rest.
+g 1 = cities
+g 2 = fortified
+g 3 = in Judah
+g 4 = Because
+g 5 = was at peace
+g 6 = the#0 land
+g 7 = no one
+g 8 = with him
+g 9 = made war
+g 10 = In + days
+g 11 = those
+g 12 = because
+g 14 = the#1 LORD
+g 0 = built
+g 13 = had given + rest
+g 15 = him#1
+t Asa = BSB names the subject of the initial third-person verb.
+
+@ 14:7
+HE: וַיֹּ֨אמֶר לִֽיהוּדָ֜ה נִבְנֶ֣ה׀ אֶת־הֶעָרִ֣ים הָאֵ֗לֶּה וְנָסֵ֨ב חוֹמָ֣ה וּמִגְדָּלִים֮ דְּלָתַ֣יִם וּבְרִיחִים֒ עוֹדֶ֨נּוּ הָאָ֜רֶץ לְפָנֵ֗ינוּ כִּ֤י דָרַ֙שְׁנוּ֙ אֶת־יְהוָ֣ה אֱלֹהֵ֔ינוּ דָּרַ֕שְׁנוּ וַיָּ֥נַֽח לָ֖נוּ מִסָּבִ֑יב וַיִּבְנ֖וּ וַיַּצְלִֽיחוּ׃
+TOK: 0:וַיֹּ֨אמֶר 1:לִֽיהוּדָ֜ה 2:נִבְנֶ֣ה׀ 3:אֶת־ 4:הֶעָרִ֣ים 5:הָאֵ֗לֶּה 6:וְנָסֵ֨ב 7:חוֹמָ֣ה 8:וּמִגְדָּלִים֮ 9:דְּלָתַ֣יִם 10:וּבְרִיחִים֒ 11:עוֹדֶ֨נּוּ 12:הָאָ֜רֶץ 13:לְפָנֵ֗ינוּ 14:כִּ֤י 15:דָרַ֙שְׁנוּ֙ 16:אֶת־ 17:יְהוָ֣ה 18:אֱלֹהֵ֔ינוּ 19:דָּרַ֕שְׁנוּ 20:וַיָּ֥נַֽח 21:לָ֖נוּ 22:מִסָּבִ֑יב 23:וַיִּבְנ֖וּ 24:וַיַּצְלִֽיחוּ׃
+EN: So#0 he said to the#0 people of Judah, “Let us#0 build these cities and#0 surround them with#0 walls and#1 towers, with#1 doors and#2 bars. The land is still ours because we have#0 sought#0 the#1 LORD our God. We have#1 sought#1 Him and#3 He has given us#1 rest on every side.” So#1 they built and#4 prospered.
+g 0 = So#0 he said
+g 1 = to the people of Judah
+g 2 = Let us build
+g 4 = cities
+g 5 = these
+g 8 = and#1 towers
+g 10 = and#2 bars
+g 12 = The land
+g 13 = ours
+g 14 = because
+g 15 = we have sought
+g 17 = the#1 LORD
+g 18 = our God
+g 19 = We have sought
+g 23 = So#1 they built
+g 24 = and#4 prospered
+g 6 = and#0 surround + with#0 + with#1 // The English repeats the complement relation before the second pair of fortifications.
+g 7 = walls
+g 9 = doors
+g 11 = still
+g 20 = and#3 He has given + rest
+g 21 = us#1
+g 22 = on every side
+s 3 = Direct-object marker before the cities.
+s 16 = Direct-object marker before the LORD.
+t them = BSB supplies the antecedent cities as the objects of “surround.”
+t is = Supplied copula before the adverb expressing possession of the land.
+t Him = BSB repeats the object of seeking where the second Hebrew verb has no object.
+
+@ 14:8
+HE: וַיְהִ֣י לְאָסָ֗א חַיִל֮ נֹשֵׂ֣א צִנָּ֣ה וָרֹמַח֒ מִֽיהוּדָה֙ שְׁלֹ֣שׁ מֵא֣וֹת אֶ֔לֶף וּמִבִּנְיָמִ֗ן נֹשְׂאֵ֤י מָגֵן֙ וְדֹ֣רְכֵי קֶ֔שֶׁת מָאתַ֥יִם וּשְׁמוֹנִ֖ים אָ֑לֶף כָּל־אֵ֖לֶּה גִּבּ֥וֹרֵי חָֽיִל׃
+TOK: 0:וַיְהִ֣י 1:לְאָסָ֗א 2:חַיִל֮ 3:נֹשֵׂ֣א 4:צִנָּ֣ה 5:וָרֹמַח֒ 6:מִֽיהוּדָה֙ 7:שְׁלֹ֣שׁ 8:מֵא֣וֹת 9:אֶ֔לֶף 10:וּמִבִּנְיָמִ֗ן 11:נֹשְׂאֵ֤י 12:מָגֵן֙ 13:וְדֹ֣רְכֵי 14:קֶ֔שֶׁת 15:מָאתַ֥יִם 16:וּשְׁמוֹנִ֖ים 17:אָ֑לֶף 18:כָּל־ 19:אֵ֖לֶּה 20:גִּבּ֥וֹרֵי 21:חָֽיִל׃
+EN: Asa had an army of#0 300,000#0 men#0 from#0 Judah bearing#0 large shields#0 and#0 spears, and#1 280,000#1 men#1 from#1 Benjamin bearing#1 small shields#1 and#2 drawing the bow. All these were mighty men#2 of#1 valor.
+g 0 = had
+g 1 = Asa
+g 2 = an army
+g 3 = bearing#0
+g 4 = large shields
+g 5 = and#0 spears
+g 6 = from#0 Judah
+g 11 = bearing#1
+g 12 = small shields
+g 13 = and#2 drawing
+g 14 = the bow
+g 18 = All
+g 19 = these
+g 20 = mighty men
+g 21 = of#1 valor
+g 7 8 9 = of#0 300,000
+g 10 = and#1 + from#1 Benjamin
+g 15 16 17 = 280,000
+t men#0 = BSB states the people counted for the Judah contingent.
+t men#1 = BSB likewise states the unit of the second count.
+t were = Supplied copula before the final description.
+
+@ 14:9
+HE: וַיֵּצֵ֨א אֲלֵיהֶ֜ם זֶ֣רַח הַכּוּשִׁ֗י בְּחַ֙יִל֙ אֶ֣לֶף אֲלָפִ֔ים וּמַרְכָּב֖וֹת שְׁלֹ֣שׁ מֵא֑וֹת וַיָּבֹ֖א עַד־מָרֵשָֽׁה׃
+TOK: 0:וַיֵּצֵ֨א 1:אֲלֵיהֶ֜ם 2:זֶ֣רַח 3:הַכּוּשִׁ֗י 4:בְּחַ֙יִל֙ 5:אֶ֣לֶף 6:אֲלָפִ֔ים 7:וּמַרְכָּב֖וֹת 8:שְׁלֹ֣שׁ 9:מֵא֑וֹת 10:וַיָּבֹ֖א 11:עַד־ 12:מָרֵשָֽׁה׃
+EN: Then Zerah the Cushite came against them with an army of 1,000#0,000#1 men and#0 300 chariots, and#1 they advanced as#0 far as#1 Mareshah.
+g 0 = Then + came
+g 1 = against them
+g 2 = Zerah
+g 3 = the Cushite
+g 4 = with an army
+g 8 9 = 300
+g 10 = and#1 they advanced
+g 11 = as#0 far as
+g 12 = Mareshah
+g 5 6 = of 1,000,000 // BSB's number is the Hebrew “a thousand thousands.”
+g 7 = and#0 + chariots
+t men = BSB supplies the units of the stated army total.
+
+@ 14:10
+HE: וַיֵּצֵ֥א אָסָ֖א לְפָנָ֑יו וַיַּֽעַרְכוּ֙ מִלְחָמָ֔ה בְּגֵ֥יא צְפַ֖תָה לְמָרֵשָֽׁה׃
+TOK: 0:וַיֵּצֵ֥א 1:אָסָ֖א 2:לְפָנָ֑יו 3:וַיַּֽעַרְכוּ֙ 4:מִלְחָמָ֔ה 5:בְּגֵ֥יא 6:צְפַ֖תָה 7:לְמָרֵשָֽׁה׃
+EN: So Asa marched out against him and lined up in#0 battle formation in#1 the Valley of Zephathah near Mareshah.
+g 0 = So + marched out
+g 1 = Asa
+g 2 = against him
+g 3 = and lined up
+g 4 = in#0 battle formation
+g 5 = in#1 the Valley
+g 6 = of Zephathah
+g 7 = near Mareshah
+
+@ 14:11
+HE: וַיִּקְרָ֨א אָסָ֜א אֶל־יְהוָ֣ה אֱלֹהָיו֮ וַיֹּאמַר֒ יְהוָ֗ה אֵֽין־עִמְּךָ֤ לַעְזוֹר֙ בֵּ֥ין רַב֙ לְאֵ֣ין כֹּ֔חַ עָזְרֵ֜נוּ יְהוָ֤ה אֱלֹהֵ֙ינוּ֙ כִּֽי־עָלֶ֣יךָ נִשְׁעַ֔נּוּ וּבְשִׁמְךָ֣ בָ֔אנוּ עַל־הֶהָמ֖וֹן הַזֶּ֑ה יְהוָ֤ה אֱלֹהֵ֙ינוּ֙ אַ֔תָּה אַל־יַעְצֹ֥ר עִמְּךָ֖ אֱנֽוֹשׁ׃
+TOK: 0:וַיִּקְרָ֨א 1:אָסָ֜א 2:אֶל־ 3:יְהוָ֣ה 4:אֱלֹהָיו֮ 5:וַיֹּאמַר֒ 6:יְהוָ֗ה 7:אֵֽין־ 8:עִמְּךָ֤ 9:לַעְזוֹר֙ 10:בֵּ֥ין 11:רַב֙ 12:לְאֵ֣ין 13:כֹּ֔חַ 14:עָזְרֵ֜נוּ 15:יְהוָ֤ה 16:אֱלֹהֵ֙ינוּ֙ 17:כִּֽי־ 18:עָלֶ֣יךָ 19:נִשְׁעַ֔נּוּ 20:וּבְשִׁמְךָ֣ 21:בָ֔אנוּ 22:עַל־ 23:הֶהָמ֖וֹן 24:הַזֶּ֑ה 25:יְהוָ֤ה 26:אֱלֹהֵ֙ינוּ֙ 27:אַ֔תָּה 28:אַל־ 29:יַעְצֹ֥ר 30:עִמְּךָ֖ 31:אֱנֽוֹשׁ׃
+EN: Then Asa cried out to#0 the#0 LORD#0 his God#0: “O#0 LORD#1, there is no one besides You#0 to#1 help the#1 powerless against#0 the#2 mighty. Help us, O#1 LORD#2 our#0 God#1, for we#0 rely on You#1, and in Your name we#1 have come against#1 this multitude. O#2 LORD#3, You#2 are our#1 God#2. Do not let a mere mortal prevail against#2 You#3.”
+g 0 = Then + cried out
+g 1 = Asa
+g 2 = to#0
+g 3 = the#0 LORD
+g 4 = his God
+g 6 = O#0 LORD
+g 7 = there is no one
+g 8 = besides You
+g 9 = to#1 help
+g 14 = Help us
+g 15 = O#1 LORD
+g 16 = our#0 God
+g 17 = for
+g 18 = on You
+g 19 = we#0 rely
+g 20 = and in Your name
+g 21 = we#1 have come
+g 22 = against#1
+g 23 = multitude
+g 24 = this
+g 25 = O#2 LORD
+g 26 = our#1 God
+g 27 = You#2
+g 29 = prevail
+g 30 = against#2 You
+g 10 = against#0 // The relation marked by “between” in the source is recast as opposition in BSB.
+g 11 = the#2 mighty
+g 12 13 = the#1 powerless
+g 28 = Do not let
+g 31 = a mere mortal
+s 5 = The opening speech verb has no independent rendering before the quotation.
+t are = Supplied copula of the identification of God.
+
+@ 14:12
+HE: וַיִּגֹּ֤ף יְהוָה֙ אֶת־הַכּוּשִׁ֔ים לִפְנֵ֥י אָסָ֖א וְלִפְנֵ֣י יְהוּדָ֑ה וַיָּנֻ֖סוּ הַכּוּשִֽׁים׃
+TOK: 0:וַיִּגֹּ֤ף 1:יְהוָה֙ 2:אֶת־ 3:הַכּוּשִׁ֔ים 4:לִפְנֵ֥י 5:אָסָ֖א 6:וְלִפְנֵ֣י 7:יְהוּדָ֑ה 8:וַיָּנֻ֖סוּ 9:הַכּוּשִֽׁים׃
+EN: So the#0 LORD struck down the#1 Cushites#0 before Asa and#0 Judah, and#1 the#2 Cushites#1 fled.
+g 0 = So + struck down
+g 1 = the#0 LORD
+g 3 = the#1 Cushites
+g 4 = before
+g 5 = Asa
+g 6 = and#0
+g 7 = Judah
+g 8 = and#1 + fled
+g 9 = the#2 Cushites
+s 2 = Direct-object marker before the first mention of the Cushites.
+
+@ 14:13
+HE: וַיִּרְדְּפֵ֨ם אָסָ֜א וְהָעָ֣ם אֲשֶׁר־עִמּוֹ֮ עַד־לִגְרָר֒ וַיִּפֹּ֤ל מִכּוּשִׁים֙ לְאֵ֣ין לָהֶ֣ם מִֽחְיָ֔ה כִּֽי־נִשְׁבְּר֥וּ לִפְנֵֽי־יְהוָ֖ה וְלִפְנֵ֣י מַחֲנֵ֑הוּ וַיִּשְׂא֥וּ שָׁלָ֖ל הַרְבֵּ֥ה מְאֹֽד׃
+TOK: 0:וַיִּרְדְּפֵ֨ם 1:אָסָ֜א 2:וְהָעָ֣ם 3:אֲשֶׁר־ 4:עִמּוֹ֮ 5:עַד־ 6:לִגְרָר֒ 7:וַיִּפֹּ֤ל 8:מִכּוּשִׁים֙ 9:לְאֵ֣ין 10:לָהֶ֣ם 11:מִֽחְיָ֔ה 12:כִּֽי־ 13:נִשְׁבְּר֥וּ 14:לִפְנֵֽי־ 15:יְהוָ֖ה 16:וְלִפְנֵ֣י 17:מַחֲנֵ֑הוּ 18:וַיִּשְׂא֥וּ 19:שָׁלָ֖ל 20:הַרְבֵּ֥ה 21:מְאֹֽד׃
+EN: Then Asa and#0 his army#0 pursued them as#0 far as#1 Gerar. The Cushites fell and#1 could not recover, for they were crushed before the#0 LORD and#2 His army#1. So the#1 people of#0 Judah carried off a great amount of#1 plunder
+g 5 = as#0 far as
+g 6 = Gerar
+g 7 = fell
+g 8 = The Cushites
+g 12 = for
+g 13 = they were crushed
+g 14 = before
+g 15 = the#0 LORD
+g 16 = and#2
+g 17 = His army
+g 19 = plunder
+g 0 = Then + pursued them
+g 1 = Asa
+g 2 = and#0 + army#0
+g 4 = his // The descriptor “with him” becomes possessive in the English.
+g 9 = not
+g 11 = could + recover
+g 18 = So + carried off
+g 20 21 = a great amount of
+s 3 = The English possessive compresses the relative “who were with him.”
+s 10 = The Hebrew “for them” is implicit in the English predicate about the Cushites.
+t and#1 = English coordinates the collapse and the absence of recovery.
+t the#1 people of Judah = BSB names the people implied by the plural verb.
+
+@ 14:14
+HE: וַיַּכּ֗וּ אֵ֤ת כָּל־הֶֽעָרִים֙ סְבִיב֣וֹת גְּרָ֔ר כִּי־הָיָ֥ה פַֽחַד־יְהוָ֖ה עֲלֵיהֶ֑ם וַיָּבֹ֙זּוּ֙ אֶת־כָּל־הֶ֣עָרִ֔ים כִּֽי־בִזָּ֥ה רַבָּ֖ה הָיְתָ֥ה בָהֶֽם׃
+TOK: 0:וַיַּכּ֗וּ 1:אֵ֤ת 2:כָּל־ 3:הֶֽעָרִים֙ 4:סְבִיב֣וֹת 5:גְּרָ֔ר 6:כִּי־ 7:הָיָ֥ה 8:פַֽחַד־ 9:יְהוָ֖ה 10:עֲלֵיהֶ֑ם 11:וַיָּבֹ֙זּוּ֙ 12:אֶת־ 13:כָּל־ 14:הֶ֣עָרִ֔ים 15:כִּֽי־ 16:בִזָּ֥ה 17:רַבָּ֖ה 18:הָיְתָ֥ה 19:בָהֶֽם׃
+EN: and attacked all#0 the#0 cities#0 around Gerar, because the#1 terror of the#2 LORD had fallen upon them. They plundered all#1 the#3 cities#1, since there#0 was much plunder there#1.
+g 0 = and attacked
+g 2 = all#0
+g 3 = the#0 cities
+g 4 = around
+g 5 = Gerar
+g 6 = because
+g 7 = had fallen
+g 8 = the#1 terror
+g 9 = of the LORD
+g 10 = upon them
+g 11 = They plundered
+g 13 = all#1
+g 14 = the#3 cities
+g 15 = since
+g 16 = plunder
+g 17 = much
+g 18 = there#0 was
+g 19 = there#1
+s 1 = Direct-object marker before the cities being attacked.
+s 12 = Direct-object marker before the cities being plundered.
+
+@ 14:15
+HE: וְגַם־אָהֳלֵ֥י מִקְנֶ֖ה הִכּ֑וּ וַיִּשְׁבּ֨וּ צֹ֤אן לָרֹב֙ וּגְמַלִּ֔ים וַיָּשֻׁ֖בוּ יְרוּשָׁלִָֽם׃
+TOK: 0:וְגַם־ 1:אָהֳלֵ֥י 2:מִקְנֶ֖ה 3:הִכּ֑וּ 4:וַיִּשְׁבּ֨וּ 5:צֹ֤אן 6:לָרֹב֙ 7:וּגְמַלִּ֔ים 8:וַיָּשֻׁ֖בוּ 9:יְרוּשָׁלִָֽם׃
+EN: They also attacked the#0 tents of the#1 herdsmen and#0 carried off many sheep and#1 camels. Then they returned to Jerusalem.
+g 1 = the#0 tents
+g 2 = of the herdsmen
+g 4 = and#0 carried off
+g 5 = sheep
+g 6 = many
+g 7 = and#1 camels
+g 0 = also
+g 3 = They + attacked
+g 8 = Then they returned to
+g 9 = Jerusalem

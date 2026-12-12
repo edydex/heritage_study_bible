@@ -1,0 +1,731 @@
+# Old Testament BSB review: Exodus 34
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 34:1
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה פְּסָל־לְךָ֛ שְׁנֵֽי־לֻחֹ֥ת אֲבָנִ֖ים כָּרִאשֹׁנִ֑ים וְכָתַבְתִּי֙ עַל־הַלֻּחֹ֔ת אֶת־הַדְּבָרִ֔ים אֲשֶׁ֥ר הָי֛וּ עַל־הַלֻּחֹ֥ת הָרִאשֹׁנִ֖ים אֲשֶׁ֥ר שִׁבַּֽרְתָּ׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:פְּסָל־ 5:לְךָ֛ 6:שְׁנֵֽי־ 7:לֻחֹ֥ת 8:אֲבָנִ֖ים 9:כָּרִאשֹׁנִ֑ים 10:וְכָתַבְתִּי֙ 11:עַל־ 12:הַלֻּחֹ֔ת 13:אֶת־ 14:הַדְּבָרִ֔ים 15:אֲשֶׁ֥ר 16:הָי֛וּ 17:עַל־ 18:הַלֻּחֹ֥ת 19:הָרִאשֹׁנִ֖ים 20:אֲשֶׁ֥ר 21:שִׁבַּֽרְתָּ׃
+EN: Then the#0 LORD said to Moses, “Chisel out two stone tablets#0 like the#1 originals, and I will write on#0 them the#2 words that were on#1 the#3 first tablets#1, which you broke.
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Moses
+g 4 = Chisel out
+g 6 = two
+g 7 = tablets#0
+g 8 = stone
+g 9 = like the originals
+g 10 = and I will write
+g 11 = on#0
+g 12 = them
+g 14 = the#2 words
+g 15 = that
+g 16 = were
+g 17 = on#1
+g 18 = tablets#1
+g 19 = the#3 first
+g 20 = which
+g 21 = you broke
+s 5 = BSB leaves the reflexive beneficiary implicit.
+s 13 = The object marker has no English counterpart.
+
+@ 34:2
+HE: וֶהְיֵ֥ה נָכ֖וֹן לַבֹּ֑קֶר וְעָלִ֤יתָ בַבֹּ֙קֶר֙ אֶל־הַ֣ר סִינַ֔י וְנִצַּבְתָּ֥ לִ֛י שָׁ֖ם עַל־רֹ֥אשׁ הָהָֽר׃
+TOK: 0:וֶהְיֵ֥ה 1:נָכ֖וֹן 2:לַבֹּ֑קֶר 3:וְעָלִ֤יתָ 4:בַבֹּ֙קֶר֙ 5:אֶל־ 6:הַ֣ר 7:סִינַ֔י 8:וְנִצַּבְתָּ֥ 9:לִ֛י 10:שָׁ֖ם 11:עַל־ 12:רֹ֥אשׁ 13:הָהָֽר׃
+EN: Be ready in the#0 morning, and come up on#0 Mount Sinai to present yourself before Me on#1 the#1 mountaintop.
+g 0 = Be
+g 1 = ready
+g 2 = in the morning
+g 3 = and come up
+g 5 = on#0
+g 6 = Mount
+g 7 = Sinai
+g 8 = to present yourself
+g 9 = before Me
+g 11 = on#1
+g 12 13 = the#1 mountaintop
+s 4 = BSB gives the morning time reference once.
+s 10 = The location there is implicit in the stated mountaintop.
+
+@ 34:3
+HE: וְאִישׁ֙ לֹֽא־יַעֲלֶ֣ה עִמָּ֔ךְ וְגַם־אִ֥ישׁ אַל־יֵרָ֖א בְּכָל־הָהָ֑ר גַּם־הַצֹּ֤אן וְהַבָּקָר֙ אַל־יִרְע֔וּ אֶל־מ֖וּל הָהָ֥ר הַהֽוּא׃
+TOK: 0:וְאִישׁ֙ 1:לֹֽא־ 2:יַעֲלֶ֣ה 3:עִמָּ֔ךְ 4:וְגַם־ 5:אִ֥ישׁ 6:אַל־ 7:יֵרָ֖א 8:בְּכָל־ 9:הָהָ֑ר 10:גַּם־ 11:הַצֹּ֤אן 12:וְהַבָּקָר֙ 13:אַל־ 14:יִרְע֔וּ 15:אֶל־ 16:מ֖וּל 17:הָהָ֥ר 18:הַהֽוּא׃
+EN: No one#0 may#0 go up with you; in#0 fact, no one#1 may#1 be seen anywhere on the#0 mountain#0—not even the#1 flocks or herds may#2 graze in#1 front of the#2 mountain#1.”
+g 0 = one#0
+g 1 = No
+g 2 = may#0 go up
+g 3 = with you
+g 4 = in#0 fact
+g 5 = one#1
+g 6 = no
+g 7 = may#1 be seen
+g 8 = anywhere on
+g 9 = the#0 mountain
+g 10 = even
+g 11 = the#1 flocks
+g 12 = or herds
+g 13 = not
+g 14 = may#2 graze
+g 15 16 = in#1 front of
+g 17 = the#2 mountain
+s 18 = English uses a definite article without a separate demonstrative.
+
+@ 34:4
+HE: וַיִּפְסֹ֡ל שְׁנֵֽי־לֻחֹ֨ת אֲבָנִ֜ים כָּרִאשֹׁנִ֗ים וַיַּשְׁכֵּ֨ם מֹשֶׁ֤ה בַבֹּ֙קֶר֙ וַיַּ֙עַל֙ אֶל־הַ֣ר סִינַ֔י כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֹת֑וֹ וַיִּקַּ֣ח בְּיָד֔וֹ שְׁנֵ֖י לֻחֹ֥ת אֲבָנִֽים׃
+TOK: 0:וַיִּפְסֹ֡ל 1:שְׁנֵֽי־ 2:לֻחֹ֨ת 3:אֲבָנִ֜ים 4:כָּרִאשֹׁנִ֗ים 5:וַיַּשְׁכֵּ֨ם 6:מֹשֶׁ֤ה 7:בַבֹּ֙קֶר֙ 8:וַיַּ֙עַל֙ 9:אֶל־ 10:הַ֣ר 11:סִינַ֔י 12:כַּאֲשֶׁ֛ר 13:צִוָּ֥ה 14:יְהוָ֖ה 15:אֹת֑וֹ 16:וַיִּקַּ֣ח 17:בְּיָד֔וֹ 18:שְׁנֵ֖י 19:לֻחֹ֥ת 20:אֲבָנִֽים׃
+EN: So Moses chiseled out two#0 stone#0 tablets#0 like the#0 originals. He rose early in#0 the#1 morning, and taking the#2 two#1 stone#1 tablets#1 in#1 his hands, he went up Mount Sinai as the#3 LORD had commanded him.
+g 0 = So + chiseled out
+g 1 = two#0
+g 2 = tablets#0
+g 3 = stone#0
+g 4 = like the originals
+g 5 = He rose early
+g 6 = Moses
+g 7 = in#0 the morning
+g 8 = he went up
+g 10 = Mount
+g 11 = Sinai
+g 12 = as
+g 13 = had commanded
+g 14 = the#3 LORD
+g 15 = him
+g 16 = and taking
+g 17 = in#1 his hands
+g 18 = the#2 two
+g 19 = tablets#1
+g 20 = stone#1
+s 9 = The destination preposition is implicit after went up.
+
+@ 34:5
+HE: וַיֵּ֤רֶד יְהוָה֙ בֶּֽעָנָ֔ן וַיִּתְיַצֵּ֥ב עִמּ֖וֹ שָׁ֑ם וַיִּקְרָ֥א בְשֵׁ֖ם יְהוָֽה׃
+TOK: 0:וַיֵּ֤רֶד 1:יְהוָה֙ 2:בֶּֽעָנָ֔ן 3:וַיִּתְיַצֵּ֥ב 4:עִמּ֖וֹ 5:שָׁ֑ם 6:וַיִּקְרָ֥א 7:בְשֵׁ֖ם 8:יְהוָֽה׃
+EN: And the#0 LORD#0 descended in a cloud, stood with him there, and proclaimed His name, the#1 LORD#1.
+g 0 = And + descended
+g 1 = the#0 LORD
+g 2 = in a cloud
+g 3 = stood
+g 4 = with him
+g 5 = there
+g 6 = and proclaimed
+g 7 = name
+g 8 = the#1 LORD
+t His = English supplies the possessive from the named speaker.
+
+@ 34:6
+HE: וַיַּעֲבֹ֨ר יְהוָ֥ה׀ עַל־פָּנָיו֮ וַיִּקְרָא֒ יְהוָ֣ה׀ יְהוָ֔ה אֵ֥ל רַח֖וּם וְחַנּ֑וּן אֶ֥רֶךְ אַפַּ֖יִם וְרַב־חֶ֥סֶד וֶאֱמֶֽת׀
+TOK: 0:וַיַּעֲבֹ֨ר 1:יְהוָ֥ה׀ 2:עַל־ 3:פָּנָיו֮ 4:וַיִּקְרָא֒ 5:יְהוָ֣ה׀ 6:יְהוָ֔ה 7:אֵ֥ל 8:רַח֖וּם 9:וְחַנּ֑וּן 10:אֶ֥רֶךְ 11:אַפַּ֖יִם 12:וְרַב־ 13:חֶ֥סֶד 14:וֶאֱמֶֽת׀
+EN: Then the#0 LORD#0 passed in#0 front of Moses and#0 called out:  “The LORD#1, the#1 LORD#2 God, is compassionate and#1 gracious, slow to anger, abounding in#1 loving devotion and#2 faithfulness,
+g 0 = Then + passed
+g 1 = the#0 LORD
+g 2 = in#0
+g 3 = front of
+g 4 = and#0 called out
+g 5 = The LORD
+g 6 = the#1 LORD
+g 7 = God
+g 8 = compassionate
+g 9 = and#1 gracious
+g 10 = slow
+g 11 = to anger
+g 12 = abounding
+g 13 = in#1 loving devotion
+g 14 = and#2 faithfulness
+t Moses = English names the referent of the suffix on the source face noun.
+t is = Supplied copula in the divine description.
+
+@ 34:7
+HE: נֹצֵ֥ר חֶ֙סֶד֙ לָאֲלָפִ֔ים נֹשֵׂ֥א עָוֺ֛ן וָפֶ֖שַׁע וְחַטָּאָ֑ה וְנַקֵּה֙ לֹ֣א יְנַקֶּ֔ה פֹּקֵ֣ד׀ עֲוֺ֣ן אָב֗וֹת עַל־בָּנִים֙ וְעַל־בְּנֵ֣י בָנִ֔ים עַל־שִׁלֵּשִׁ֖ים וְעַל־רִבֵּעִֽים׃
+TOK: 0:נֹצֵ֥ר 1:חֶ֙סֶד֙ 2:לָאֲלָפִ֔ים 3:נֹשֵׂ֥א 4:עָוֺ֛ן 5:וָפֶ֖שַׁע 6:וְחַטָּאָ֑ה 7:וְנַקֵּה֙ 8:לֹ֣א 9:יְנַקֶּ֔ה 10:פֹּקֵ֣ד׀ 11:עֲוֺ֣ן 12:אָב֗וֹת 13:עַל־ 14:בָּנִים֙ 15:וְעַל־ 16:בְּנֵ֣י 17:בָנִ֔ים 18:עַל־ 19:שִׁלֵּשִׁ֖ים 20:וְעַל־ 21:רִבֵּעִֽים׃
+EN: maintaining loving devotion to#0 a thousand generations#0, forgiving iniquity#0, transgression, and#0 sin. Yet He#0 will#0 by no means leave the#0 guilty unpunished; He#1 will#1 visit the#1 iniquity#1 of the#2 fathers on their children and#1 grandchildren to#1 the#3 third and#2 fourth generations#1.”
+g 0 = maintaining
+g 1 = loving devotion
+g 2 = to#0 a thousand
+g 3 = forgiving
+g 4 = iniquity#0
+g 5 = transgression
+g 6 = and#0 sin
+g 7 8 = Yet + by no means // The infinitive absolute intensifies the accompanying negation.
+g 9 = He#0 will + leave + unpunished
+g 10 = He#1 will visit
+g 11 = the#1 iniquity
+g 12 = of the fathers
+g 13 = on
+g 14 = children
+g 15 = and#1
+g 16 17 = grandchildren
+g 18 = to#1
+g 19 = the#3 third
+g 20 = and#2
+g 21 = fourth
+t generations#0 = English supplies the unit of the Hebrew thousands.
+t the#0 guilty = English supplies the object of the verb for acquitting.
+t their = English specifies the possessive relationship of the descendants.
+t generations#1 = English makes the unit of the ordinals explicit.
+
+@ 34:8
+HE: וַיְמַהֵ֖ר מֹשֶׁ֑ה וַיִּקֹּ֥ד אַ֖רְצָה וַיִּשְׁתָּֽחוּ׃
+TOK: 0:וַיְמַהֵ֖ר 1:מֹשֶׁ֑ה 2:וַיִּקֹּ֥ד 3:אַ֖רְצָה 4:וַיִּשְׁתָּֽחוּ׃
+EN: Moses immediately bowed down to the ground and worshiped.
+g 0 = immediately
+g 1 = Moses
+g 2 = bowed down
+g 3 = to the ground
+g 4 = and worshiped
+
+@ 34:9
+HE: וַיֹּ֡אמֶר אִם־נָא֩ מָצָ֨אתִי חֵ֤ן בְּעֵינֶ֙יךָ֙ אֲדֹנָ֔י יֵֽלֶךְ־נָ֥א אֲדֹנָ֖י בְּקִרְבֵּ֑נוּ כִּ֤י עַם־קְשֵׁה־עֹ֙רֶף֙ ה֔וּא וְסָלַחְתָּ֛ לַעֲוֺנֵ֥נוּ וּלְחַטָּאתֵ֖נוּ וּנְחַלְתָּֽנוּ׃
+TOK: 0:וַיֹּ֡אמֶר 1:אִם־ 2:נָא֩ 3:מָצָ֨אתִי 4:חֵ֤ן 5:בְּעֵינֶ֙יךָ֙ 6:אֲדֹנָ֔י 7:יֵֽלֶךְ־ 8:נָ֥א 9:אֲדֹנָ֖י 10:בְּקִרְבֵּ֑נוּ 11:כִּ֤י 12:עַם־ 13:קְשֵׁה־ 14:עֹ֙רֶף֙ 15:ה֔וּא 16:וְסָלַחְתָּ֛ 17:לַעֲוֺנֵ֥נוּ 18:וּלְחַטָּאתֵ֖נוּ 19:וּנְחַלְתָּֽנוּ׃
+EN: “O Lord#0,” he said, “if I have indeed found favor in Your#0 sight, my Lord#1, please go with us#0. Although this is a stiff-necked people, forgive our iniquity and#0 sin, and#1 take us#1 as Your#1 inheritance.”
+g 0 = he said
+g 1 = if
+g 2 = indeed
+g 3 = I have + found
+g 4 = favor
+g 5 = in Your sight
+g 6 = O Lord
+g 7 = go
+g 8 = please
+g 9 = my Lord
+g 10 = with us
+g 11 = Although
+g 12 = a + people
+g 13 14 = stiff-necked
+g 15 = this
+g 16 = forgive
+g 17 = our iniquity
+g 18 = and#0 sin
+g 19 = and#1 take us as Your inheritance
+t is = Supplied copula in the description of the people.
+
+@ 34:10
+HE: וַיֹּ֗אמֶר הִנֵּ֣ה אָנֹכִי֮ כֹּרֵ֣ת בְּרִית֒ נֶ֤גֶד כָּֽל־עַמְּךָ֙ אֶעֱשֶׂ֣ה נִפְלָאֹ֔ת אֲשֶׁ֛ר לֹֽא־נִבְרְא֥וּ בְכָל־הָאָ֖רֶץ וּבְכָל־הַגּוֹיִ֑ם וְרָאָ֣ה כָל־הָ֠עָם אֲשֶׁר־אַתָּ֨ה בְקִרְבּ֜וֹ אֶת־מַעֲשֵׂ֤ה יְהוָה֙ כִּֽי־נוֹרָ֣א ה֔וּא אֲשֶׁ֥ר אֲנִ֖י עֹשֶׂ֥ה עִמָּֽךְ׃
+TOK: 0:וַיֹּ֗אמֶר 1:הִנֵּ֣ה 2:אָנֹכִי֮ 3:כֹּרֵ֣ת 4:בְּרִית֒ 5:נֶ֤גֶד 6:כָּֽל־ 7:עַמְּךָ֙ 8:אֶעֱשֶׂ֣ה 9:נִפְלָאֹ֔ת 10:אֲשֶׁ֛ר 11:לֹֽא־ 12:נִבְרְא֥וּ 13:בְכָל־ 14:הָאָ֖רֶץ 15:וּבְכָל־ 16:הַגּוֹיִ֑ם 17:וְרָאָ֣ה 18:כָל־ 19:הָ֠עָם 20:אֲשֶׁר־ 21:אַתָּ֨ה 22:בְקִרְבּ֜וֹ 23:אֶת־ 24:מַעֲשֵׂ֤ה 25:יְהוָה֙ 26:כִּֽי־ 27:נוֹרָ֣א 28:ה֔וּא 29:אֲשֶׁ֥ר 30:אֲנִ֖י 31:עֹשֶׂ֥ה 32:עִמָּֽךְ׃
+EN: And the#0 LORD said, “Behold, I#0 am#0 making a covenant. Before all#0 your people#0 I#1 will#0 perform wonders that#0 have never been done in#0 any nation in#1 all#1 the#1 world. All the#2 people#1 among whom you#0 live will#1 see the#3 LORD’s work, for it is an awesome thing that#1 I#2 am#1 doing with you#1.
+g 0 = And + said
+g 1 = Behold
+g 2 = I#0
+g 3 = am#0 making
+g 4 = a covenant
+g 5 = Before
+g 6 = all#0
+g 7 = your people
+g 8 = I#1 will perform
+g 9 = wonders
+g 10 = that#0
+g 11 = never
+g 12 = have + been done
+g 13 = in#1 all
+g 14 = the#1 world
+g 15 = in#0 any
+g 16 = nation
+g 17 = will#1 see
+g 18 = All
+g 19 = the#2 people
+g 20 = whom
+g 21 = you#0
+g 22 = among
+g 24 = work
+g 25 = the#3 LORD’s
+g 26 = for
+g 27 = an awesome
+g 28 = it
+g 29 = that#1
+g 30 = I#2
+g 31 = am#1 doing
+g 32 = with you
+s 23 = The object marker has no English counterpart.
+t live = English makes the source location into a separate predicate.
+t the#0 LORD = English names the speaker represented by the finite verb ending.
+t is = Supplied copula in the description of the work.
+t thing = English supplies a noun for the substantival adjective.
+
+@ 34:11
+HE: שְׁמָ֨ר־לְךָ֔ אֵ֛ת אֲשֶׁ֥ר אָנֹכִ֖י מְצַוְּךָ֣ הַיּ֑וֹם הִנְנִ֧י גֹרֵ֣שׁ מִפָּנֶ֗יךָ אֶת־הָאֱמֹרִי֙ וְהַֽכְּנַעֲנִ֔י וְהַחִתִּי֙ וְהַפְּרִזִּ֔י וְהַחִוִּ֖י וְהַיְבוּסִֽי׃
+TOK: 0:שְׁמָ֨ר־ 1:לְךָ֔ 2:אֵ֛ת 3:אֲשֶׁ֥ר 4:אָנֹכִ֖י 5:מְצַוְּךָ֣ 6:הַיּ֑וֹם 7:הִנְנִ֧י 8:גֹרֵ֣שׁ 9:מִפָּנֶ֗יךָ 10:אֶת־ 11:הָאֱמֹרִי֙ 12:וְהַֽכְּנַעֲנִ֔י 13:וְהַחִתִּי֙ 14:וְהַפְּרִזִּ֔י 15:וְהַחִוִּ֖י 16:וְהַיְבוּסִֽי׃
+EN: Observe what I#0 command you#0 this day. I#1 will drive out before you#1 the Amorites, Canaanites, Hittites, Perizzites, Hivites, and Jebusites.
+g 0 = Observe
+g 3 = what
+g 4 = I#0
+g 5 = command you
+g 6 = this day
+g 7 = I#1 // The attention particle carries the first-person suffix.
+g 8 = will drive out
+g 9 = before you
+g 11 = the Amorites
+g 12 = Canaanites
+g 13 = Hittites
+g 14 = Perizzites
+g 15 = Hivites
+g 16 = and Jebusites
+s 1 = English leaves the reflexive construction implicit after Observe.
+s 2 10 = The object marker has no English counterpart.
+
+@ 34:12
+HE: הִשָּׁ֣מֶר לְךָ֗ פֶּן־תִּכְרֹ֤ת בְּרִית֙ לְיוֹשֵׁ֣ב הָאָ֔רֶץ אֲשֶׁ֥ר אַתָּ֖ה בָּ֣א עָלֶ֑יהָ פֶּן־יִהְיֶ֥ה לְמוֹקֵ֖שׁ בְּקִרְבֶּֽךָ׃
+TOK: 0:הִשָּׁ֣מֶר 1:לְךָ֗ 2:פֶּן־ 3:תִּכְרֹ֤ת 4:בְּרִית֙ 5:לְיוֹשֵׁ֣ב 6:הָאָ֔רֶץ 7:אֲשֶׁ֥ר 8:אַתָּ֖ה 9:בָּ֣א 10:עָלֶ֑יהָ 11:פֶּן־ 12:יִהְיֶ֥ה 13:לְמוֹקֵ֖שׁ 14:בְּקִרְבֶּֽךָ׃
+EN: Be careful not to make a#0 treaty with the#0 inhabitants of the#1 land you are entering, lest they become a#1 snare in your midst.
+g 0 = Be careful
+g 2 = not
+g 3 = to make
+g 4 = a#0 treaty
+g 5 = with the inhabitants
+g 6 = of the land
+g 8 = you
+g 9 = are entering
+g 11 = lest
+g 12 = they become
+g 13 = a#1 snare
+g 14 = in your midst
+s 1 = English Be careful leaves the reflexive beneficiary implicit.
+s 7 = The English relative clause leaves that unspoken.
+s 10 = The Hebrew direction into the land is implicit in transitive entering.
+
+@ 34:13
+HE: כִּ֤י אֶת־מִזְבְּחֹתָם֙ תִּתֹּצ֔וּן וְאֶת־מַצֵּבֹתָ֖ם תְּשַׁבֵּר֑וּן וְאֶת־אֲשֵׁרָ֖יו תִּכְרֹתֽוּן׃
+TOK: 0:כִּ֤י 1:אֶת־ 2:מִזְבְּחֹתָם֙ 3:תִּתֹּצ֔וּן 4:וְאֶת־ 5:מַצֵּבֹתָ֖ם 6:תְּשַׁבֵּר֑וּן 7:וְאֶת־ 8:אֲשֵׁרָ֖יו 9:תִּכְרֹתֽוּן׃
+EN: Rather, you must tear down#0 their#0 altars, smash their#1 sacred stones, and chop down#1 their#2 Asherah poles.
+g 0 = Rather
+g 2 = their#0 altars
+g 3 = you must tear down
+g 5 = their#1 sacred stones
+g 6 = smash
+g 7 = and
+g 8 = their#2 Asherah poles
+g 9 = chop down
+s 1 = The object marker has no English counterpart.
+s 4 = The object marker and its conjunction are implicit in the English list.
+
+@ 34:14
+HE: כִּ֛י לֹ֥א תִֽשְׁתַּחֲוֶ֖ה לְאֵ֣ל אַחֵ֑ר כִּ֤י יְהוָה֙ קַנָּ֣א שְׁמ֔וֹ אֵ֥ל קַנָּ֖א הֽוּא׃
+TOK: 0:כִּ֛י 1:לֹ֥א 2:תִֽשְׁתַּחֲוֶ֖ה 3:לְאֵ֣ל 4:אַחֵ֑ר 5:כִּ֤י 6:יְהוָה֙ 7:קַנָּ֣א 8:שְׁמ֔וֹ 9:אֵ֥ל 10:קַנָּ֖א 11:הֽוּא׃
+EN: For you must not worship any other god, for the LORD, whose name is#0 Jealous, is#1 a jealous God.
+g 0 = For
+g 1 = not
+g 2 = you must + worship
+g 3 = god
+g 4 = other
+g 5 = for
+g 6 = the LORD
+g 7 = Jealous
+g 8 = whose name
+g 9 = God
+g 10 = a jealous
+g 11 = is#1 // The English copula alone renders the independent pronoun.
+t any = English supplies a determiner for the other god.
+t is#0 = Supplied copula in the name clause.
+
+@ 34:15
+HE: פֶּן־תִּכְרֹ֥ת בְּרִ֖ית לְיוֹשֵׁ֣ב הָאָ֑רֶץ וְזָנ֣וּ׀ אַחֲרֵ֣י אֱלֹֽהֵיהֶ֗ם וְזָבְחוּ֙ לֵאלֹ֣הֵיהֶ֔ם וְקָרָ֣א לְךָ֔ וְאָכַלְתָּ֖ מִזִּבְחֽוֹ׃
+TOK: 0:פֶּן־ 1:תִּכְרֹ֥ת 2:בְּרִ֖ית 3:לְיוֹשֵׁ֣ב 4:הָאָ֑רֶץ 5:וְזָנ֣וּ׀ 6:אַחֲרֵ֣י 7:אֱלֹֽהֵיהֶ֗ם 8:וְזָבְחוּ֙ 9:לֵאלֹ֣הֵיהֶ֔ם 10:וְקָרָ֣א 11:לְךָ֔ 12:וְאָכַלְתָּ֖ 13:מִזִּבְחֽוֹ׃
+EN: Do not make a covenant with the#0 inhabitants of the#1 land, for when they#0 prostitute themselves to#0 their#0 gods and#0 sacrifice to#1 them, they#1 will#0 invite you#0, and#1 you#1 will#1 eat their#1 sacrifices.
+g 0 = Do not
+g 1 = make
+g 2 = a covenant
+g 3 = with the inhabitants
+g 4 = of the land
+g 5 = for when they prostitute themselves
+g 6 = to#0
+g 7 = their#0 gods
+g 8 = and#0 sacrifice
+g 9 = to#1 them
+g 10 = they#1 will invite
+g 11 = you#0
+g 12 = and#1 you will eat
+g 13 = their#1 sacrifices
+
+@ 34:16
+HE: וְלָקַחְתָּ֥ מִבְּנֹתָ֖יו לְבָנֶ֑יךָ וְזָנ֣וּ בְנֹתָ֗יו אַחֲרֵי֙ אֱלֹ֣הֵיהֶ֔ן וְהִזְנוּ֙ אֶת־בָּנֶ֔יךָ אַחֲרֵ֖י אֱלֹהֵיהֶֽן׃
+TOK: 0:וְלָקַחְתָּ֥ 1:מִבְּנֹתָ֖יו 2:לְבָנֶ֑יךָ 3:וְזָנ֣וּ 4:בְנֹתָ֗יו 5:אַחֲרֵי֙ 6:אֱלֹ֣הֵיהֶ֔ן 7:וְהִזְנוּ֙ 8:אֶת־ 9:בָּנֶ֔יךָ 10:אַחֲרֵ֖י 11:אֱלֹהֵיהֶֽן׃
+EN: And when you take some of their#0 daughters#0 as brides for your#0 sons#0, their#1 daughters#1 will prostitute themselves to#0 their#2 gods and cause your#1 sons#1 to#1 do the same.
+g 0 = And when you take
+g 1 = some of their daughters
+g 2 = for your sons
+g 3 = will prostitute themselves
+g 4 = their#1 daughters
+g 5 = to#0
+g 6 = their#2 gods
+g 7 = and cause + to#1 do the same
+g 9 = your#1 sons
+s 8 = The object marker has no English counterpart.
+s 10 11 = BSB includes the relation to their gods within the reference to doing the same.
+t as brides = English makes the role of the daughters explicit.
+
+@ 34:17
+HE: אֱלֹהֵ֥י מַסֵּכָ֖ה לֹ֥א תַעֲשֶׂה־לָּֽךְ׃
+TOK: 0:אֱלֹהֵ֥י 1:מַסֵּכָ֖ה 2:לֹ֥א 3:תַעֲשֶׂה־ 4:לָּֽךְ׃
+EN: You shall make no molten gods for yourselves.
+g 0 = gods
+g 1 = molten
+g 2 = no
+g 3 = You shall make
+g 4 = for yourselves
+
+@ 34:18
+HE: אֶת־חַ֣ג הַמַּצּוֹת֮ תִּשְׁמֹר֒ שִׁבְעַ֨ת יָמִ֜ים תֹּאכַ֤ל מַצּוֹת֙ אֲשֶׁ֣ר צִוִּיתִ֔ךָ לְמוֹעֵ֖ד חֹ֣דֶשׁ הָאָבִ֑יב כִּ֚י בְּחֹ֣דֶשׁ הָֽאָבִ֔יב יָצָ֖אתָ מִמִּצְרָֽיִם׃
+TOK: 0:אֶת־ 1:חַ֣ג 2:הַמַּצּוֹת֮ 3:תִּשְׁמֹר֒ 4:שִׁבְעַ֨ת 5:יָמִ֜ים 6:תֹּאכַ֤ל 7:מַצּוֹת֙ 8:אֲשֶׁ֣ר 9:צִוִּיתִ֔ךָ 10:לְמוֹעֵ֖ד 11:חֹ֣דֶשׁ 12:הָאָבִ֑יב 13:כִּ֚י 14:בְּחֹ֣דֶשׁ 15:הָֽאָבִ֔יב 16:יָצָ֖אתָ 17:מִמִּצְרָֽיִם׃
+EN: You are#0 to#0 keep the#0 Feast of#0 Unleavened Bread. For#0 seven days at the#1 appointed time in#0 the#2 month#0 of#1 Abib#0, you#0 are#1 to#1 eat unleavened bread as I commanded you#1. For#1 in#1 the#3 month#1 of#2 Abib#1 you#2 came out of#3 Egypt.
+g 1 = the#0 Feast
+g 2 = of#0 Unleavened Bread
+g 3 = You are to keep
+g 4 = seven
+g 5 = For#0 + days
+g 6 = you#0 are to eat
+g 7 = unleavened bread
+g 8 = as
+g 9 = I commanded you
+g 10 = at the appointed time
+g 11 = in#0 the month
+g 12 = of#1 Abib
+g 13 = For#1
+g 14 = in#1 the month
+g 15 = of#2 Abib
+g 16 = you#2 came out
+g 17 = of#3 Egypt
+s 0 = The object marker has no English counterpart.
+
+@ 34:19
+HE: כָּל־פֶּ֥טֶר רֶ֖חֶם לִ֑י וְכָֽל־מִקְנְךָ֙ תִּזָּכָ֔ר פֶּ֖טֶר שׁ֥וֹר וָשֶֽׁה׃
+TOK: 0:כָּל־ 1:פֶּ֥טֶר 2:רֶ֖חֶם 3:לִ֑י 4:וְכָֽל־ 5:מִקְנְךָ֙ 6:תִּזָּכָ֔ר 7:פֶּ֖טֶר 8:שׁ֥וֹר 9:וָשֶֽׁה׃
+EN: The first offspring of every womb belongs to Me, including all the firstborn males among your livestock, whether cattle or sheep.
+g 0 = every
+g 1 = The first offspring
+g 2 = of + womb
+g 3 = belongs to Me
+g 4 = including all
+g 5 = among your livestock
+g 6 = males
+g 7 = the firstborn
+g 8 = cattle
+g 9 = or sheep
+t whether = English introduces the alternatives as an explicit choice.
+
+@ 34:20
+HE: וּפֶ֤טֶר חֲמוֹר֙ תִּפְדֶּ֣ה בְשֶׂ֔ה וְאִם־לֹ֥א תִפְדֶּ֖ה וַעֲרַפְתּ֑וֹ כֹּ֣ל בְּכ֤וֹר בָּנֶ֙יךָ֙ תִּפְדֶּ֔ה וְלֹֽא־יֵרָא֥וּ פָנַ֖י רֵיקָֽם׃
+TOK: 0:וּפֶ֤טֶר 1:חֲמוֹר֙ 2:תִּפְדֶּ֣ה 3:בְשֶׂ֔ה 4:וְאִם־ 5:לֹ֥א 6:תִפְדֶּ֖ה 7:וַעֲרַפְתּ֑וֹ 8:כֹּ֣ל 9:בְּכ֤וֹר 10:בָּנֶ֙יךָ֙ 11:תִּפְדֶּ֔ה 12:וְלֹֽא־ 13:יֵרָא֥וּ 14:פָנַ֖י 15:רֵיקָֽם׃
+EN: You#0 must#0 redeem#0 the#0 firstborn#0 of#0 a#0 donkey with a#1 lamb; but if you#0 do not redeem#1 it, you#1 are to break its neck. You#1 must#1 redeem#2 all the#1 firstborn#1 of#1 your sons. No one shall appear before Me empty-handed.
+g 0 = the#0 firstborn
+g 1 = of#0 a donkey
+g 2 = You#0 must redeem
+g 3 = with a lamb
+g 4 = but if
+g 5 = not
+g 6 = you#0 do + redeem#1
+g 7 = you#1 are to break its neck
+g 8 = all
+g 9 = the#1 firstborn
+g 10 = of#1 your sons
+g 11 = You#1 must redeem
+g 12 = No
+g 13 = shall appear
+g 14 = before Me
+g 15 = empty-handed
+t it = English supplies the repeated object of redeem.
+t one = English expresses the generic subject of the prohibition with an independent noun.
+
+@ 34:21
+HE: שֵׁ֤שֶׁת יָמִים֙ תַּעֲבֹ֔ד וּבַיּ֥וֹם הַשְּׁבִיעִ֖י תִּשְׁבֹּ֑ת בֶּחָרִ֥ישׁ וּבַקָּצִ֖יר תִּשְׁבֹּֽת׃
+TOK: 0:שֵׁ֤שֶׁת 1:יָמִים֙ 2:תַּעֲבֹ֔ד 3:וּבַיּ֥וֹם 4:הַשְּׁבִיעִ֖י 5:תִּשְׁבֹּ֑ת 6:בֶּחָרִ֥ישׁ 7:וּבַקָּצִ֖יר 8:תִּשְׁבֹּֽת׃
+EN: Six days you#0 shall#0 labor, but on the#0 seventh day you#1 shall#1 rest#0; even in the#1 seasons of plowing and harvesting, you#2 must rest#1.
+g 0 = Six
+g 1 = days
+g 2 = you#0 shall labor
+g 3 = but on + day
+g 4 = the#0 seventh
+g 5 = you#1 shall rest
+g 6 = in + plowing
+g 7 = and harvesting
+g 8 = you#2 must rest
+t even = English makes the concessive force explicit.
+t the#1 seasons of = English names the times associated with plowing and harvesting.
+
+@ 34:22
+HE: וְחַ֤ג שָׁבֻעֹת֙ תַּעֲשֶׂ֣ה לְךָ֔ בִּכּוּרֵ֖י קְצִ֣יר חִטִּ֑ים וְחַג֙ הָֽאָסִ֔יף תְּקוּפַ֖ת הַשָּׁנָֽה׃
+TOK: 0:וְחַ֤ג 1:שָׁבֻעֹת֙ 2:תַּעֲשֶׂ֣ה 3:לְךָ֔ 4:בִּכּוּרֵ֖י 5:קְצִ֣יר 6:חִטִּ֑ים 7:וְחַג֙ 8:הָֽאָסִ֔יף 9:תְּקוּפַ֖ת 10:הַשָּׁנָֽה׃
+EN: And you are to celebrate the#0 Feast#0 of#0 Weeks with the#1 firstfruits of#1 the#2 wheat harvest, and the#3 Feast#1 of#2 Ingathering at the#4 turn of#3 the#5 year.
+g 0 = And + the#0 Feast
+g 1 = of#0 Weeks
+g 2 = you are to celebrate
+g 4 = with the firstfruits
+g 5 = of#1 the + harvest
+g 6 = wheat
+g 7 = and the Feast
+g 8 = of#2 Ingathering
+g 9 = at the turn
+g 10 = of#3 the year
+s 3 = English leaves the reflexive beneficiary implicit.
+
+@ 34:23
+HE: שָׁלֹ֥שׁ פְּעָמִ֖ים בַּשָּׁנָ֑ה יֵרָאֶה֙ כָּל־זְכ֣וּרְךָ֔ אֶת־פְּנֵ֛י הָֽאָדֹ֥ן׀ יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:שָׁלֹ֥שׁ 1:פְּעָמִ֖ים 2:בַּשָּׁנָ֑ה 3:יֵרָאֶה֙ 4:כָּל־ 5:זְכ֣וּרְךָ֔ 6:אֶת־ 7:פְּנֵ֛י 8:הָֽאָדֹ֥ן׀ 9:יְהוָ֖ה 10:אֱלֹהֵ֥י 11:יִשְׂרָאֵֽל׃
+EN: Three times a year all your males are to appear before the#0 Lord GOD, the#1 God of Israel.
+g 0 = Three
+g 1 = times
+g 2 = a year
+g 3 = are to appear
+g 4 = all
+g 5 = your males
+g 7 = before
+g 8 = the#0 Lord
+g 9 = GOD
+g 10 = the#1 God
+g 11 = of Israel
+s 6 = The object marker has no English counterpart.
+
+@ 34:24
+HE: כִּֽי־אוֹרִ֤ישׁ גּוֹיִם֙ מִפָּנֶ֔יךָ וְהִרְחַבְתִּ֖י אֶת־גְּבוּלֶ֑ךָ וְלֹא־יַחְמֹ֥ד אִישׁ֙ אֶֽת־אַרְצְךָ֔ בַּעֲלֹֽתְךָ֗ לֵרָאוֹת֙ אֶת־פְּנֵי֙ יְהוָ֣ה אֱלֹהֶ֔יךָ שָׁלֹ֥שׁ פְּעָמִ֖ים בַּשָּׁנָֽה׃
+TOK: 0:כִּֽי־ 1:אוֹרִ֤ישׁ 2:גּוֹיִם֙ 3:מִפָּנֶ֔יךָ 4:וְהִרְחַבְתִּ֖י 5:אֶת־ 6:גְּבוּלֶ֑ךָ 7:וְלֹא־ 8:יַחְמֹ֥ד 9:אִישׁ֙ 10:אֶֽת־ 11:אַרְצְךָ֔ 12:בַּעֲלֹֽתְךָ֗ 13:לֵרָאוֹת֙ 14:אֶת־ 15:פְּנֵי֙ 16:יְהוָ֣ה 17:אֱלֹהֶ֔יךָ 18:שָׁלֹ֥שׁ 19:פְּעָמִ֖ים 20:בַּשָּׁנָֽה׃
+EN: For I will#0 drive out the#0 nations before#0 you#0 and#0 enlarge your#0 borders, and#1 no one will#1 covet your#1 land when you#1 go up three times a year to appear before#1 the#1 LORD your#2 God.
+g 0 = For
+g 1 = I will drive out
+g 2 = the#0 nations
+g 3 = before#0 you
+g 4 = and#0 enlarge
+g 6 = your#0 borders
+g 7 = and#1 no
+g 8 = will#1 covet
+g 9 = one
+g 11 = your#1 land
+g 12 = when you go up
+g 13 = to appear
+g 15 = before#1
+g 16 = the#1 LORD
+g 17 = your#2 God
+g 18 = three
+g 19 = times
+g 20 = a year
+s 5 10 14 = The object marker has no English counterpart.
+
+@ 34:25
+HE: לֹֽא־תִשְׁחַ֥ט עַל־חָמֵ֖ץ דַּם־זִבְחִ֑י וְלֹא־יָלִ֣ין לַבֹּ֔קֶר זֶ֖בַח חַ֥ג הַפָּֽסַח׃
+TOK: 0:לֹֽא־ 1:תִשְׁחַ֥ט 2:עַל־ 3:חָמֵ֖ץ 4:דַּם־ 5:זִבְחִ֑י 6:וְלֹא־ 7:יָלִ֣ין 8:לַבֹּ֔קֶר 9:זֶ֖בַח 10:חַ֥ג 11:הַפָּֽסַח׃
+EN: Do not#0 offer the#0 blood of#0 a sacrifice#0 to Me along with anything leavened, and do not#1 let any of#1 the#1 sacrifice#1 from the#2 Passover Feast remain until morning.
+g 0 = Do not
+g 1 = offer
+g 2 = along with
+g 3 = anything leavened
+g 4 = the#0 blood
+g 5 = of#0 a sacrifice to Me
+g 6 = and do not let
+g 7 = remain
+g 8 = until morning
+g 9 = the#1 sacrifice
+g 10 = from the + Feast
+g 11 = Passover
+t any of = English supplies a partitive quantifier for what must not remain.
+
+@ 34:26
+HE: רֵאשִׁ֗ית בִּכּוּרֵי֙ אַדְמָ֣תְךָ֔ תָּבִ֕יא בֵּ֖ית יְהוָ֣ה אֱלֹהֶ֑יךָ לֹא־תְבַשֵּׁ֥ל גְּדִ֖י בַּחֲלֵ֥ב אִמּֽוֹ׃
+TOK: 0:רֵאשִׁ֗ית 1:בִּכּוּרֵי֙ 2:אַדְמָ֣תְךָ֔ 3:תָּבִ֕יא 4:בֵּ֖ית 5:יְהוָ֣ה 6:אֱלֹהֶ֑יךָ 7:לֹא־ 8:תְבַשֵּׁ֥ל 9:גְּדִ֖י 10:בַּחֲלֵ֥ב 11:אִמּֽוֹ׃
+EN: Bring the#0 best of#0 the#1 firstfruits of#1 your#0 soil to the#2 house of#2 the#3 LORD your#1 God.  You must not cook a young goat in its mother’s milk.”
+g 0 = the#0 best
+g 1 = of#0 the firstfruits
+g 2 = of#1 your soil
+g 3 = Bring + to
+g 4 = the#2 house
+g 5 = of#2 the LORD
+g 6 = your#1 God
+g 7 = not
+g 8 = You must + cook
+g 9 = a young goat
+g 10 = in + milk
+g 11 = its mother’s
+
+@ 34:27
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה כְּתָב־לְךָ֖ אֶת־הַדְּבָרִ֣ים הָאֵ֑לֶּה כִּ֞י עַל־פִּ֣י׀ הַדְּבָרִ֣ים הָאֵ֗לֶּה כָּרַ֧תִּי אִתְּךָ֛ בְּרִ֖ית וְאֶת־יִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:כְּתָב־ 5:לְךָ֖ 6:אֶת־ 7:הַדְּבָרִ֣ים 8:הָאֵ֑לֶּה 9:כִּ֞י 10:עַל־ 11:פִּ֣י׀ 12:הַדְּבָרִ֣ים 13:הָאֵ֗לֶּה 14:כָּרַ֧תִּי 15:אִתְּךָ֛ 16:בְּרִ֖ית 17:וְאֶת־ 18:יִשְׂרָאֵֽל׃
+EN: The LORD also said to Moses, “Write down these#0 words#0, for in accordance with#0 these#1 words#1 I have made a covenant with#1 you and with#2 Israel.”
+g 0 = also said
+g 1 = The LORD
+g 2 = to
+g 3 = Moses
+g 4 = Write down
+g 7 = words#0
+g 8 = these#0
+g 9 = for
+g 10 11 = in accordance with
+g 12 = words#1
+g 13 = these#1
+g 14 = I have made
+g 15 = with#1 you
+g 16 = a covenant
+g 17 = and with // The preposition is H854 here.
+g 18 = Israel
+s 5 = English leaves the reflexive beneficiary implicit.
+s 6 = The object marker has no English counterpart.
+
+@ 34:28
+HE: וַֽיְהִי־שָׁ֣ם עִם־יְהוָ֗ה אַרְבָּעִ֥ים יוֹם֙ וְאַרְבָּעִ֣ים לַ֔יְלָה לֶ֚חֶם לֹ֣א אָכַ֔ל וּמַ֖יִם לֹ֣א שָׁתָ֑ה וַיִּכְתֹּ֣ב עַל־הַלֻּחֹ֗ת אֵ֚ת דִּבְרֵ֣י הַבְּרִ֔ית עֲשֶׂ֖רֶת הַדְּבָרִֽים׃
+TOK: 0:וַֽיְהִי־ 1:שָׁ֣ם 2:עִם־ 3:יְהוָ֗ה 4:אַרְבָּעִ֥ים 5:יוֹם֙ 6:וְאַרְבָּעִ֣ים 7:לַ֔יְלָה 8:לֶ֚חֶם 9:לֹ֣א 10:אָכַ֔ל 11:וּמַ֖יִם 12:לֹ֣א 13:שָׁתָ֑ה 14:וַיִּכְתֹּ֣ב 15:עַל־ 16:הַלֻּחֹ֗ת 17:אֵ֚ת 18:דִּבְרֵ֣י 19:הַבְּרִ֔ית 20:עֲשֶׂ֖רֶת 21:הַדְּבָרִֽים׃
+EN: So Moses was there with the#0 LORD forty#0 days and forty#1 nights without eating bread or drinking water. He wrote on the#1 tablets the#2 words of the#3 covenant—the#4 Ten Commandments.
+g 0 = So + was
+g 1 = there
+g 2 = with
+g 3 = the#0 LORD
+g 4 = forty#0
+g 5 = days
+g 6 = and forty
+g 7 = nights
+g 8 = bread
+g 9 = without
+g 10 = eating
+g 11 = or + water
+g 13 = drinking
+g 14 = He wrote
+g 15 = on
+g 16 = the#1 tablets
+g 18 = the#2 words
+g 19 = of the covenant
+g 20 = the#4 Ten
+g 21 = Commandments
+s 12 = English gives one negation scope over both actions.
+s 17 = The object marker has no English counterpart.
+t Moses = English names the person represented by the finite verb ending.
+
+@ 34:29
+HE: וַיְהִ֗י בְּרֶ֤דֶת מֹשֶׁה֙ מֵהַ֣ר סִינַ֔י וּשְׁנֵ֨י לֻחֹ֤ת הָֽעֵדֻת֙ בְּיַד־מֹשֶׁ֔ה בְּרִדְתּ֖וֹ מִן־הָהָ֑ר וּמֹשֶׁ֣ה לֹֽא־יָדַ֗ע כִּ֥י קָרַ֛ן ע֥וֹר פָּנָ֖יו בְּדַבְּר֥וֹ אִתּֽוֹ׃
+TOK: 0:וַיְהִ֗י 1:בְּרֶ֤דֶת 2:מֹשֶׁה֙ 3:מֵהַ֣ר 4:סִינַ֔י 5:וּשְׁנֵ֨י 6:לֻחֹ֤ת 7:הָֽעֵדֻת֙ 8:בְּיַד־ 9:מֹשֶׁ֔ה 10:בְּרִדְתּ֖וֹ 11:מִן־ 12:הָהָ֑ר 13:וּמֹשֶׁ֣ה 14:לֹֽא־ 15:יָדַ֗ע 16:כִּ֥י 17:קָרַ֛ן 18:ע֥וֹר 19:פָּנָ֖יו 20:בְּדַבְּר֥וֹ 21:אִתּֽוֹ׃
+EN: And when Moses came down from#0 Mount Sinai with#0 the#0 two tablets of the#1 Testimony in his#0 hands, he was unaware that his#1 face had become radiant from#1 speaking with#1 the#2 LORD.
+g 0 = And
+g 1 = when + came down
+g 2 = Moses
+g 3 = from#0 Mount
+g 4 = Sinai
+g 5 = with#0 the two
+g 6 = tablets
+g 7 = of the Testimony
+g 8 = in + hands
+g 9 = his#0
+g 13 = he
+g 14 15 = was unaware
+g 16 = that
+g 17 = had become radiant
+g 18 19 = his#1 face
+g 20 = from#1 speaking
+g 21 = with#1 // H854 retains the relationship and English names the referent of its suffix.
+s 10 11 12 = BSB states the movement down the mountain once.
+t the#2 LORD = English names the referent of the prepositional suffix.
+
+@ 34:30
+HE: וַיַּ֨רְא אַהֲרֹ֜ן וְכָל־בְּנֵ֤י יִשְׂרָאֵל֙ אֶת־מֹשֶׁ֔ה וְהִנֵּ֥ה קָרַ֖ן ע֣וֹר פָּנָ֑יו וַיִּֽירְא֖וּ מִגֶּ֥שֶׁת אֵלָֽיו׃
+TOK: 0:וַיַּ֨רְא 1:אַהֲרֹ֜ן 2:וְכָל־ 3:בְּנֵ֤י 4:יִשְׂרָאֵל֙ 5:אֶת־ 6:מֹשֶׁ֔ה 7:וְהִנֵּ֥ה 8:קָרַ֖ן 9:ע֣וֹר 10:פָּנָ֑יו 11:וַיִּֽירְא֖וּ 12:מִגֶּ֥שֶׁת 13:אֵלָֽיו׃
+EN: Aaron and#0 all the Israelites looked at Moses, and#1 behold, his face was radiant. And they were afraid to approach him.
+g 0 = looked at
+g 1 = Aaron
+g 2 = and#0 all
+g 3 4 = the Israelites
+g 6 = Moses
+g 7 = and#1 behold
+g 8 = was radiant
+g 9 10 = his face
+g 11 = And they were afraid
+g 12 = to approach
+g 13 = him
+s 5 = The object marker has no English counterpart.
+
+@ 34:31
+HE: וַיִּקְרָ֤א אֲלֵהֶם֙ מֹשֶׁ֔ה וַיָּשֻׁ֧בוּ אֵלָ֛יו אַהֲרֹ֥ן וְכָל־הַנְּשִׂאִ֖ים בָּעֵדָ֑ה וַיְדַבֵּ֥ר מֹשֶׁ֖ה אֲלֵהֶֽם׃
+TOK: 0:וַיִּקְרָ֤א 1:אֲלֵהֶם֙ 2:מֹשֶׁ֔ה 3:וַיָּשֻׁ֧בוּ 4:אֵלָ֛יו 5:אַהֲרֹ֥ן 6:וְכָל־ 7:הַנְּשִׂאִ֖ים 8:בָּעֵדָ֑ה 9:וַיְדַבֵּ֥ר 10:מֹשֶׁ֖ה 11:אֲלֵהֶֽם׃
+EN: But Moses#0 called out to#0 them#0; so Aaron and#0 all the#0 leaders of the#1 congregation returned to#1 him, and#1 Moses#1 spoke to#2 them#1.
+g 0 = But + called out
+g 1 = to#0 them
+g 2 = Moses#0
+g 3 = so + returned
+g 4 = to#1 him
+g 5 = Aaron
+g 6 = and#0 all
+g 7 = the#0 leaders
+g 8 = of the congregation
+g 9 = and#1 + spoke
+g 10 = Moses#1
+g 11 = to#2 them
+
+@ 34:32
+HE: וְאַחֲרֵי־כֵ֥ן נִגְּשׁ֖וּ כָּל־בְּנֵ֣י יִשְׂרָאֵ֑ל וַיְצַוֵּ֕ם אֵת֩ כָּל־אֲשֶׁ֨ר דִּבֶּ֧ר יְהוָ֛ה אִתּ֖וֹ בְּהַ֥ר סִינָֽי׃
+TOK: 0:וְאַחֲרֵי־ 1:כֵ֥ן 2:נִגְּשׁ֖וּ 3:כָּל־ 4:בְּנֵ֣י 5:יִשְׂרָאֵ֑ל 6:וַיְצַוֵּ֕ם 7:אֵת֩ 8:כָּל־ 9:אֲשֶׁ֨ר 10:דִּבֶּ֧ר 11:יְהוָ֛ה 12:אִתּ֖וֹ 13:בְּהַ֥ר 14:סִינָֽי׃
+EN: And after this all the#0 Israelites came near, and Moses commanded them to do everything that the#1 LORD had told him on Mount Sinai.
+g 0 = And after
+g 1 = this
+g 2 = came near
+g 3 = all
+g 4 5 = the#0 Israelites
+g 6 = and + commanded them
+g 8 = everything
+g 9 = that
+g 10 = had told
+g 11 = the#1 LORD
+g 12 = him // The H854 relationship is expressed by the English direct object.
+g 13 = on Mount
+g 14 = Sinai
+s 7 = The object marker has no English counterpart.
+t to do = English supplies the action of carrying out the commands.
+t Moses = English names the person represented by the finite verb ending.
+
+@ 34:33
+HE: וַיְכַ֣ל מֹשֶׁ֔ה מִדַּבֵּ֖ר אִתָּ֑ם וַיִּתֵּ֥ן עַל־פָּנָ֖יו מַסְוֶֽה׃
+TOK: 0:וַיְכַ֣ל 1:מֹשֶׁ֔ה 2:מִדַּבֵּ֖ר 3:אִתָּ֑ם 4:וַיִּתֵּ֥ן 5:עַל־ 6:פָּנָ֖יו 7:מַסְוֶֽה׃
+EN: When Moses had finished speaking with them, he put a veil over his face.
+g 0 = When + had finished
+g 1 = Moses
+g 2 = speaking
+g 3 = with them
+g 4 = he put
+g 5 = over
+g 6 = his face
+g 7 = a veil
+
+@ 34:34
+HE: וּבְבֹ֨א מֹשֶׁ֜ה לִפְנֵ֤י יְהוָה֙ לְדַבֵּ֣ר אִתּ֔וֹ יָסִ֥יר אֶת־הַמַּסְוֶ֖ה עַד־צֵאת֑וֹ וְיָצָ֗א וְדִבֶּר֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל אֵ֖ת אֲשֶׁ֥ר יְצֻוֶּֽה׃
+TOK: 0:וּבְבֹ֨א 1:מֹשֶׁ֜ה 2:לִפְנֵ֤י 3:יְהוָה֙ 4:לְדַבֵּ֣ר 5:אִתּ֔וֹ 6:יָסִ֥יר 7:אֶת־ 8:הַמַּסְוֶ֖ה 9:עַד־ 10:צֵאת֑וֹ 11:וְיָצָ֗א 12:וְדִבֶּר֙ 13:אֶל־ 14:בְּנֵ֣י 15:יִשְׂרָאֵ֔ל 16:אֵ֖ת 17:אֲשֶׁ֥ר 18:יְצֻוֶּֽה׃
+EN: But whenever Moses went in before the#0 LORD to speak with Him, he#0 would#0 remove the#1 veil until he#1 came#0 out#0. And when he#2 came#1 out#1, he#3 would#1 tell the#2 Israelites what he#4 had been commanded,
+g 0 = But whenever + went in
+g 1 = Moses
+g 2 = before
+g 3 = the#0 LORD
+g 4 = to speak
+g 5 = with Him
+g 6 = he#0 would remove
+g 8 = the#1 veil
+g 9 = until
+g 10 = he#1 came out
+g 11 = And when he came out
+g 12 = he#3 would tell
+g 14 15 = the#2 Israelites
+g 17 = what
+g 18 = he#4 had been commanded
+s 7 16 = The object marker has no English counterpart.
+s 13 = The recipient preposition is implicit after transitive tell.
+
+@ 34:35
+HE: וְרָא֤וּ בְנֵֽי־יִשְׂרָאֵל֙ אֶת־פְּנֵ֣י מֹשֶׁ֔ה כִּ֣י קָרַ֔ן ע֖וֹר פְּנֵ֣י מֹשֶׁ֑ה וְהֵשִׁ֨יב מֹשֶׁ֤ה אֶת־הַמַּסְוֶה֙ עַל־פָּנָ֔יו עַד־בֹּא֖וֹ לְדַבֵּ֥ר אִתּֽוֹ׃
+TOK: 0:וְרָא֤וּ 1:בְנֵֽי־ 2:יִשְׂרָאֵל֙ 3:אֶת־ 4:פְּנֵ֣י 5:מֹשֶׁ֔ה 6:כִּ֣י 7:קָרַ֔ן 8:ע֖וֹר 9:פְּנֵ֣י 10:מֹשֶׁ֑ה 11:וְהֵשִׁ֨יב 12:מֹשֶׁ֤ה 13:אֶת־ 14:הַמַּסְוֶה֙ 15:עַל־ 16:פָּנָ֔יו 17:עַד־ 18:בֹּא֖וֹ 19:לְדַבֵּ֥ר 20:אִתּֽוֹ׃
+EN: and the#0 Israelites would#0 see that the#1 face#0 of Moses#0 was radiant. So Moses#1 would#1 put the#2 veil back over his face#1 until he went in to speak with the#3 LORD.
+g 0 = and + would#0 see
+g 1 2 = the#0 Israelites
+g 4 = the#1 face
+g 5 = of Moses
+g 6 = that
+g 7 = was radiant
+g 11 = So + would#1 put + back
+g 12 = Moses#1
+g 14 = the#2 veil
+g 15 = over
+g 16 = his face
+g 17 = until
+g 18 = he went in
+g 19 = to speak
+g 20 = with // H854 retains the relationship and English names the referent of its suffix.
+s 3 13 = The object marker has no English counterpart.
+s 8 = English describes the face's radiance without repeating the skin noun.
+s 9 10 = BSB identifies Moses's face once before giving the radiance predicate.
+t the#3 LORD = English names the referent of the prepositional suffix.

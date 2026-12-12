@@ -1,0 +1,572 @@
+# Old Testament BSB review: Ezekiel 22
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 22:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to me, saying,
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 22:2
+HE: וְאַתָּ֣ה בֶן־אָדָ֔ם הֲתִשְׁפֹּ֥ט הֲתִשְׁפֹּ֖ט אֶת־עִ֣יר הַדָּמִ֑ים וְה֣וֹדַעְתָּ֔הּ אֵ֖ת כָּל־תּוֹעֲבוֹתֶֽיהָ׃
+TOK: 0:וְאַתָּ֣ה 1:בֶן־ 2:אָדָ֔ם 3:הֲתִשְׁפֹּ֥ט 4:הֲתִשְׁפֹּ֖ט 5:אֶת־ 6:עִ֣יר 7:הַדָּמִ֑ים 8:וְה֣וֹדַעְתָּ֔הּ 9:אֵ֖ת 10:כָּל־ 11:תּוֹעֲבוֹתֶֽיהָ׃
+EN: “As for you#0, son of#0 man, will you#1 judge her#0? Will you#2 pass judgment on the city of#1 bloodshed? Then confront her#1 with all her#2 abominations
+g 0 = As for you
+g 1 = son
+g 2 = of#0 man
+g 7 = of#1 bloodshed
+g 11 = her#2 abominations
+g 3 = will you judge
+g 4 = Will you pass judgment on
+g 6 = the city
+g 8 = Then confront her with
+g 10 = all
+s 5 9 = Direct-object markers without separate English words.
+t her#0 = English supplies the implicit object of the first question.
+
+@ 22:3
+HE: וְאָמַרְתָּ֗ כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה עִ֣יר שֹׁפֶ֥כֶת דָּ֛ם בְּתוֹכָ֖הּ לָב֣וֹא עִתָּ֑הּ וְעָשְׂתָ֧ה גִלּוּלִ֛ים עָלֶ֖יהָ לְטָמְאָֽה׃
+TOK: 0:וְאָמַרְתָּ֗ 1:כֹּ֤ה 2:אָמַר֙ 3:אֲדֹנָ֣י 4:יְהוִ֔ה 5:עִ֣יר 6:שֹׁפֶ֥כֶת 7:דָּ֛ם 8:בְּתוֹכָ֖הּ 9:לָב֣וֹא 10:עִתָּ֑הּ 11:וְעָשְׂתָ֧ה 12:גִלּוּלִ֛ים 13:עָלֶ֖יהָ 14:לְטָמְאָֽה׃
+EN: and#0 tell her#0 that this is what the Lord GOD says: ‘O city who brings her#1 own doom by shedding blood within her#2 walls and#1 making idols to defile herself,
+g 2 = says
+g 3 = the Lord
+g 4 = GOD
+g 6 = by shedding
+g 7 = blood
+g 11 = and#1 making
+g 12 = idols
+g 13 14 = to defile herself
+g 0 = and#0 tell
+g 1 = this is what
+g 5 = city
+g 8 = within her
+g 9 = who brings
+g 10 = her#1 own doom
+t her#0 that = English supplies the addressee and complement marker.
+t O = English vocative marker without a separate Hebrew form.
+t walls = The Hebrew locative specifies the interior but has no word for walls.
+
+@ 22:4
+HE: בְּדָמֵ֨ךְ אֲשֶׁר־שָׁפַ֜כְתְּ אָשַׁ֗מְתְּ וּבְגִלּוּלַ֤יִךְ אֲשֶׁר־עָשִׂית֙ טָמֵ֔את וַתַּקְרִ֣יבִי יָמַ֔יִךְ וַתָּב֖וֹא עַד־שְׁנוֹתָ֑יִךְ עַל־כֵּ֗ן נְתַתִּ֤יךְ חֶרְפָּה֙ לַגּוֹיִ֔ם וְקַלָּסָ֖ה לְכָל־הָאֲרָצֽוֹת׃
+TOK: 0:בְּדָמֵ֨ךְ 1:אֲשֶׁר־ 2:שָׁפַ֜כְתְּ 3:אָשַׁ֗מְתְּ 4:וּבְגִלּוּלַ֤יִךְ 5:אֲשֶׁר־ 6:עָשִׂית֙ 7:טָמֵ֔את 8:וַתַּקְרִ֣יבִי 9:יָמַ֔יִךְ 10:וַתָּב֖וֹא 11:עַד־ 12:שְׁנוֹתָ֑יִךְ 13:עַל־ 14:כֵּ֗ן 15:נְתַתִּ֤יךְ 16:חֶרְפָּה֙ 17:לַגּוֹיִ֔ם 18:וְקַלָּסָ֖ה 19:לְכָל־ 20:הָאֲרָצֽוֹת׃
+EN: you#0 are#0 guilty of#0 the#0 blood you#1 have#0 shed, and#0 you#2 are#1 defiled by the#1 idols you#3 have#1 made#0. You have#2 brought your#0 days to#0 a#0 close and#1 have#3 come to#1 the#2 end of#1 your#1 years. Therefore I have#4 made#1 you#4 a#1 reproach to#2 the#3 nations and#2 a#2 mockery to#3 all the#4 lands.
+g 0 = of#0 the blood
+g 2 = you#1 have shed
+g 3 = you#0 are guilty
+g 6 = you#3 have made
+g 10 = and#1 have come
+g 15 = I have made you
+g 16 = a#1 reproach
+g 17 = to#2 the nations
+g 18 = and#2 a mockery
+g 19 = to#3 all
+g 20 = the#4 lands
+g 4 = and#0 + by the idols
+g 7 = you#2 are defiled
+g 8 = You have brought + to#0 a close
+g 9 = your#0 days
+g 11 = to#1 the end of
+g 12 = your#1 years
+g 13 14 = Therefore
+s 1 5 = English contact relatives omit their pronouns.
+
+@ 22:5
+HE: הַקְּרֹב֛וֹת וְהָרְחֹק֥וֹת מִמֵּ֖ךְ יִתְקַּלְּסוּ־בָ֑ךְ טְמֵאַ֣ת הַשֵּׁ֔ם רַבַּ֖ת הַמְּהוּמָֽה׃
+TOK: 0:הַקְּרֹב֛וֹת 1:וְהָרְחֹק֥וֹת 2:מִמֵּ֖ךְ 3:יִתְקַּלְּסוּ־ 4:בָ֑ךְ 5:טְמֵאַ֣ת 6:הַשֵּׁ֔ם 7:רַבַּ֖ת 8:הַמְּהוּמָֽה׃
+EN: Those near and far will mock you, O infamous city, full of turmoil.
+g 0 = Those near
+g 1 = and far
+g 3 = will mock
+g 4 = you
+g 7 = full
+g 8 = of turmoil
+g 5 6 = infamous
+s 2 = The point of comparison from you is implicit in near and far.
+t O = English vocative marker without a separate Hebrew form.
+t city = BSB identifies the addressed place explicitly.
+
+@ 22:6
+HE: הִנֵּה֙ נְשִׂיאֵ֣י יִשְׂרָאֵ֔ל אִ֥ישׁ לִזְרֹע֖וֹ הָ֣יוּ בָ֑ךְ לְמַ֖עַן שְׁפָךְ־דָּֽם׃
+TOK: 0:הִנֵּה֙ 1:נְשִׂיאֵ֣י 2:יִשְׂרָאֵ֔ל 3:אִ֥ישׁ 4:לִזְרֹע֖וֹ 5:הָ֣יוּ 6:בָ֑ךְ 7:לְמַ֖עַן 8:שְׁפָךְ־ 9:דָּֽם׃
+EN: See how every prince of Israel within you has used his power to shed blood.
+g 0 = See how
+g 1 = prince
+g 2 = of Israel
+g 3 = every
+g 4 = his power
+g 6 = within you
+g 7 = to
+g 8 = shed
+g 9 = blood
+g 5 = has
+t used = English makes the action involving their power explicit.
+
+@ 22:7
+HE: אָ֤ב וָאֵם֙ הֵקַ֣לּוּ בָ֔ךְ לַגֵּ֛ר עָשׂ֥וּ בַעֹ֖שֶׁק בְּתוֹכֵ֑ךְ יָת֥וֹם וְאַלְמָנָ֖ה ה֥וֹנוּ בָֽךְ׃
+TOK: 0:אָ֤ב 1:וָאֵם֙ 2:הֵקַ֣לּוּ 3:בָ֔ךְ 4:לַגֵּ֛ר 5:עָשׂ֥וּ 6:בַעֹ֖שֶׁק 7:בְּתוֹכֵ֑ךְ 8:יָת֥וֹם 9:וְאַלְמָנָ֖ה 10:ה֥וֹנוּ 11:בָֽךְ׃
+EN: Father and#0 mother are#0 treated with contempt. Within your walls the#0 foreign resident is exploited, the#1 fatherless and#1 the#2 widow are#1 oppressed.
+g 0 = Father
+g 1 = and#0 mother
+g 2 = are#0 treated with contempt
+g 4 = the#0 foreign resident
+g 8 = the#1 fatherless
+g 9 = and#1 the widow
+g 10 = are#1 oppressed
+g 5 6 = is exploited
+g 7 = Within your walls
+s 3 = BSB omits the first in you at the treatment of parents.
+s 11 = The location of the third act is already understood from the second.
+
+@ 22:8
+HE: קָדָשַׁ֖י בָּזִ֑ית וְאֶת־שַׁבְּתֹתַ֖י חִלָּֽלְתְּ׃
+TOK: 0:קָדָשַׁ֖י 1:בָּזִ֑ית 2:וְאֶת־ 3:שַׁבְּתֹתַ֖י 4:חִלָּֽלְתְּ׃
+EN: You have despised My#0 holy things and profaned My#1 Sabbaths.
+g 0 = My#0 holy things
+g 1 = You have despised
+g 2 = and
+g 3 = My#1 Sabbaths
+g 4 = profaned
+
+@ 22:9
+HE: אַנְשֵׁ֥י רָכִ֛יל הָ֥יוּ בָ֖ךְ לְמַ֣עַן שְׁפָךְ־דָּ֑ם וְאֶל־הֶֽהָרִים֙ אָ֣כְלוּ בָ֔ךְ זִמָּ֖ה עָשׂ֥וּ בְתוֹכֵֽךְ׃
+TOK: 0:אַנְשֵׁ֥י 1:רָכִ֛יל 2:הָ֥יוּ 3:בָ֖ךְ 4:לְמַ֣עַן 5:שְׁפָךְ־ 6:דָּ֑ם 7:וְאֶל־ 8:הֶֽהָרִים֙ 9:אָ֣כְלוּ 10:בָ֔ךְ 11:זִמָּ֖ה 12:עָשׂ֥וּ 13:בְתוֹכֵֽךְ׃
+EN: Among you#0 are#0 slanderous men bent on#0 bloodshed; within you#1 are#1 those who eat on#1 the mountain shrines and commit acts of indecency.
+g 0 = men
+g 1 = slanderous
+g 2 = are#0
+g 3 = Among you
+g 4 = bent on
+g 7 = on#1
+g 8 = the mountain
+g 10 = within you
+g 11 = acts of indecency
+g 5 6 = bloodshed
+g 9 = eat
+g 12 = commit
+s 13 = The third reference to the location is implicit after the first two.
+t are#1 those who = English supplies the relative scaffolding for the finite Hebrew eat.
+t shrines = BSB specifies the use of the mountains mentioned in the Hebrew.
+t and = English supplies a connector before the final action.
+
+@ 22:10
+HE: עֶרְוַת־אָ֖ב גִּלָּה־בָ֑ךְ טְמֵאַ֥ת הַנִּדָּ֖ה עִנּוּ־בָֽךְ׃
+TOK: 0:עֶרְוַת־ 1:אָ֖ב 2:גִּלָּה־ 3:בָ֑ךְ 4:טְמֵאַ֥ת 5:הַנִּדָּ֖ה 6:עִנּוּ־ 7:בָֽךְ׃
+EN: In you#0 they#0 have uncovered the nakedness of their#0 fathers; in you#1 they#1 violate women during their#1 menstrual impurity.
+g 0 = the nakedness
+g 2 = they#0 have uncovered
+g 3 = In you
+g 6 = they#1 violate
+g 7 = in you
+g 1 = of + fathers
+g 4 = women
+g 5 = during + menstrual impurity
+t their#0 = The father noun has no overt possessive.
+t their#1 = The menstrual noun has no overt possessive.
+
+@ 22:11
+HE: וְאִ֣ישׁ׀ אֶת־אֵ֣שֶׁת רֵעֵ֗הוּ עָשָׂה֙ תּֽוֹעֵבָ֔ה וְאִ֥ישׁ אֶת־כַּלָּת֖וֹ טִמֵּ֣א בְזִמָּ֑ה וְאִ֛ישׁ אֶת־אֲחֹת֥וֹ בַת־אָבִ֖יו עִנָּה־בָֽךְ׃
+TOK: 0:וְאִ֣ישׁ׀ 1:אֶת־ 2:אֵ֣שֶׁת 3:רֵעֵ֗הוּ 4:עָשָׂה֙ 5:תּֽוֹעֵבָ֔ה 6:וְאִ֥ישׁ 7:אֶת־ 8:כַּלָּת֖וֹ 9:טִמֵּ֣א 10:בְזִמָּ֑ה 11:וְאִ֛ישׁ 12:אֶת־ 13:אֲחֹת֥וֹ 14:בַת־ 15:אָבִ֖יו 16:עִנָּה־ 17:בָֽךְ׃
+EN: One man commits an abomination with his#0 neighbor’s wife; another#0 wickedly defiles his#1 daughter#0-in-law; and yet another#1 violates his#2 sister, his#3 own father’s daughter#1.
+g 0 = One man
+g 1 = with
+g 2 = wife
+g 3 = his#0 neighbor’s
+g 4 = commits
+g 5 = an abomination
+g 6 = another#0
+g 8 = his#1 daughter-in-law
+g 9 = defiles
+g 10 = wickedly
+g 11 = and yet another
+g 13 = his#2 sister
+g 14 = daughter#1
+g 15 = his#3 own father’s
+g 16 = violates
+s 7 12 = Direct-object markers without separate English words.
+s 17 = The location in the city is implicit in English.
+
+@ 22:12
+HE: שֹׁ֥חַד לָֽקְחוּ־בָ֖ךְ לְמַ֣עַן שְׁפָךְ־דָּ֑ם נֶ֧שֶׁךְ וְתַרְבִּ֣ית לָקַ֗חַתְּ וַתְּבַצְּעִ֤י רֵעַ֙יִךְ֙ בַּעֹ֔שֶׁק וְאֹתִ֣י שָׁכַ֔חַתְּ נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:שֹׁ֥חַד 1:לָֽקְחוּ־ 2:בָ֖ךְ 3:לְמַ֣עַן 4:שְׁפָךְ־ 5:דָּ֑ם 6:נֶ֧שֶׁךְ 7:וְתַרְבִּ֣ית 8:לָקַ֗חַתְּ 9:וַתְּבַצְּעִ֤י 10:רֵעַ֙יִךְ֙ 11:בַּעֹ֔שֶׁק 12:וְאֹתִ֣י 13:שָׁכַ֔חַתְּ 14:נְאֻ֖ם 15:אֲדֹנָ֥י 16:יְהוִֽה׃
+EN: In you#0 they take#0 bribes to shed blood. You engage in usury, take#1 excess interest, and extort your neighbors. But Me you#1 have forgotten, declares the Lord GOD.
+g 0 = bribes
+g 1 = they take
+g 2 = In you
+g 3 = to
+g 4 = shed
+g 5 = blood
+g 6 = in usury
+g 7 = excess interest
+g 10 = your neighbors
+g 12 = But Me
+g 13 = you#1 have forgotten
+g 14 = declares
+g 15 = the Lord
+g 16 = GOD
+g 8 = You engage + take#1
+g 9 11 = and extort
+
+@ 22:13
+HE: וְהִנֵּה֙ הִכֵּ֣יתִי כַפִּ֔י אֶל־בִּצְעֵ֖ךְ אֲשֶׁ֣ר עָשִׂ֑ית וְעַל־דָּמֵ֔ךְ אֲשֶׁ֥ר הָי֖וּ בְּתוֹכֵֽךְ׃
+TOK: 0:וְהִנֵּה֙ 1:הִכֵּ֣יתִי 2:כַפִּ֔י 3:אֶל־ 4:בִּצְעֵ֖ךְ 5:אֲשֶׁ֣ר 6:עָשִׂ֑ית 7:וְעַל־ 8:דָּמֵ֔ךְ 9:אֲשֶׁ֥ר 10:הָי֖וּ 11:בְּתוֹכֵֽךְ׃
+EN: Now look, I strike My hands together against#0 your#0 unjust gain and against#1 the blood you have shed in your#1 midst.
+g 0 = Now look
+g 2 = My hands
+g 4 = your#0 unjust gain
+g 7 = and against
+g 11 = in your midst
+g 1 = I strike + together
+g 3 = against#0
+g 8 = the blood
+s 5 6 = BSB leaves the relative clause of acquiring the gain implicit.
+s 9 10 = BSB expresses the blood's presence with a different explicit action.
+t you have shed = BSB specifies the origin of the blood present in the city.
+
+@ 22:14
+HE: הֲיַעֲמֹ֤ד לִבֵּךְ֙ אִם־תֶּחֱזַ֣קְנָה יָדַ֔יִךְ לַיָּמִ֕ים אֲשֶׁ֥ר אֲנִ֖י עֹשֶׂ֣ה אוֹתָ֑ךְ אֲנִ֥י יְהוָ֖ה דִּבַּ֥רְתִּי וְעָשִֽׂיתִי׃
+TOK: 0:הֲיַעֲמֹ֤ד 1:לִבֵּךְ֙ 2:אִם־ 3:תֶּחֱזַ֣קְנָה 4:יָדַ֔יִךְ 5:לַיָּמִ֕ים 6:אֲשֶׁ֥ר 7:אֲנִ֖י 8:עֹשֶׂ֣ה 9:אוֹתָ֑ךְ 10:אֲנִ֥י 11:יְהוָ֖ה 12:דִּבַּ֥רְתִּי 13:וְעָשִֽׂיתִי׃
+EN: Will your#0 courage endure or your#1 hands be strong in the#0 day I#0 deal with you? I#1, the#1 LORD, have spoken, and I#2 will act.
+g 2 = or
+g 3 = be strong
+g 4 = your#1 hands
+g 5 = in the day
+g 7 = I#0
+g 8 = deal
+g 9 = with you
+g 10 = I#1
+g 11 = the#1 LORD
+g 12 = have spoken
+g 13 = and I will act
+g 0 = Will + endure
+g 1 = your#0 courage
+s 6 = English contact relative omits its pronoun.
+
+@ 22:15
+HE: וַהֲפִיצוֹתִ֤י אוֹתָךְ֙ בַּגּוֹיִ֔ם וְזֵרִיתִ֖יךְ בָּאֲרָצ֑וֹת וַהֲתִמֹּתִ֥י טֻמְאָתֵ֖ךְ מִמֵּֽךְ׃
+TOK: 0:וַהֲפִיצוֹתִ֤י 1:אוֹתָךְ֙ 2:בַּגּוֹיִ֔ם 3:וְזֵרִיתִ֖יךְ 4:בָּאֲרָצ֑וֹת 5:וַהֲתִמֹּתִ֥י 6:טֻמְאָתֵ֖ךְ 7:מִמֵּֽךְ׃
+EN: I#0 will#0 disperse you#0 among the#0 nations and scatter you#1 throughout the#1 lands; I#1 will#1 purge your uncleanness.
+g 0 = I#0 will disperse
+g 3 = and scatter you
+g 4 = throughout the lands
+g 5 = I#1 will purge
+g 6 = your uncleanness
+g 1 = you#0
+g 2 = among the nations
+s 7 = Removing impurity from the addressee is implicit in English purge.
+
+@ 22:16
+HE: וְנִחַ֥לְתְּ בָּ֖ךְ לְעֵינֵ֣י גוֹיִ֑ם וְיָדַ֖עַתְּ כִּֽי־אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְנִחַ֥לְתְּ 1:בָּ֖ךְ 2:לְעֵינֵ֣י 3:גוֹיִ֑ם 4:וְיָדַ֖עַתְּ 5:כִּֽי־ 6:אֲנִ֥י 7:יְהוָֽה׃
+EN: And when you#0 have defiled yourself in the#0 eyes of the#1 nations, then you#1 will know that I am the#2 LORD.’”
+g 0 = And when you have defiled
+g 1 = yourself
+g 2 = in the eyes
+g 3 = of the nations
+g 4 = then you will know
+g 5 = that
+g 6 = I
+g 7 = the#2 LORD
+t am = English copula supplied in the source identification.
+
+@ 22:17
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to me, saying,
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 22:18
+HE: בֶּן־אָדָ֕ם הָיוּ־לִ֥י בֵֽית־יִשְׂרָאֵ֖ל לסוג כֻּלָּ֡ם נְ֠חֹשֶׁת וּבְדִ֨יל וּבַרְזֶ֤ל וְעוֹפֶ֙רֶת֙ בְּת֣וֹךְ כּ֔וּר סִגִ֥ים כֶּ֖סֶף הָיֽוּ׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:הָיוּ־ 3:לִ֥י 4:בֵֽית־ 5:יִשְׂרָאֵ֖ל 6:לסוג 7:כֻּלָּ֡ם 8:נְ֠חֹשֶׁת 9:וּבְדִ֨יל 10:וּבַרְזֶ֤ל 11:וְעוֹפֶ֙רֶת֙ 12:בְּת֣וֹךְ 13:כּ֔וּר 14:סִגִ֥ים 15:כֶּ֖סֶף 16:הָיֽוּ׃
+EN: “Son of#0 man, the#0 house of#1 Israel has become dross#0 to Me. All of#2 them are#0 copper, tin, iron, and lead inside the#1 furnace; they are#1 but the#2 dross#1 of#3 silver.
+g 0 = Son
+g 1 = of#0 man
+g 2 = has become
+g 3 = to Me
+g 4 = the#0 house
+g 5 = of#1 Israel
+g 6 = dross#0
+g 9 = tin
+g 10 = iron
+g 11 = and lead
+g 12 = inside
+g 13 = the#1 furnace
+g 14 = the#2 dross
+g 15 = of#3 silver
+g 7 = All of them
+g 8 = copper
+g 16 = they are
+t are#0 = English supplies the copula introducing the metals.
+t but = English makes the emphasis on dross explicit.
+
+@ 22:19
+HE: לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה יַ֛עַן הֱי֥וֹת כֻּלְּכֶ֖ם לְסִגִ֑ים לָכֵן֙ הִנְנִ֣י קֹבֵ֣ץ אֶתְכֶ֔ם אֶל־תּ֖וֹךְ יְרוּשָׁלִָֽם׃
+TOK: 0:לָכֵ֗ן 1:כֹּ֤ה 2:אָמַר֙ 3:אֲדֹנָ֣י 4:יְהוִ֔ה 5:יַ֛עַן 6:הֱי֥וֹת 7:כֻּלְּכֶ֖ם 8:לְסִגִ֑ים 9:לָכֵן֙ 10:הִנְנִ֣י 11:קֹבֵ֣ץ 12:אֶתְכֶ֔ם 13:אֶל־ 14:תּ֖וֹךְ 15:יְרוּשָׁלִָֽם׃
+EN: Therefore this is what the Lord GOD says: ‘Because all of you#0 have become dross, behold, I will gather you#1 into Jerusalem.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the Lord
+g 4 = GOD
+g 5 = Because
+g 8 = dross
+g 12 = you#1
+g 13 = into
+g 15 = Jerusalem
+g 6 = have become
+g 7 = all of you
+g 10 = behold + I
+g 11 = will gather
+s 9 = The first Therefore remains overt, with its later repetition implicit.
+s 14 = The internal destination is implicit in English into.
+
+@ 22:20
+HE: קְבֻ֣צַת כֶּ֡סֶף וּ֠נְחֹשֶׁת וּבַרְזֶ֨ל וְעוֹפֶ֤רֶת וּבְדִיל֙ אֶל־תּ֣וֹךְ כּ֔וּר לָפַֽחַת־עָלָ֥יו אֵ֖שׁ לְהַנְתִּ֑יךְ כֵּ֤ן אֶקְבֹּץ֙ בְּאַפִּ֣י וּבַחֲמָתִ֔י וְהִנַּחְתִּ֥י וְהִתַּכְתִּ֖י אֶתְכֶֽם׃
+TOK: 0:קְבֻ֣צַת 1:כֶּ֡סֶף 2:וּ֠נְחֹשֶׁת 3:וּבַרְזֶ֨ל 4:וְעוֹפֶ֤רֶת 5:וּבְדִיל֙ 6:אֶל־ 7:תּ֣וֹךְ 8:כּ֔וּר 9:לָפַֽחַת־ 10:עָלָ֥יו 11:אֵ֖שׁ 12:לְהַנְתִּ֑יךְ 13:כֵּ֤ן 14:אֶקְבֹּץ֙ 15:בְּאַפִּ֣י 16:וּבַחֲמָתִ֔י 17:וְהִנַּחְתִּ֥י 18:וְהִתַּכְתִּ֖י 19:אֶתְכֶֽם׃
+EN: Just as one gathers silver, copper, iron, lead, and#0 tin into the furnace to melt#0 with a fiery blast, so I will gather you#0 in My anger and#1 wrath, leave you#1 there, and#2 melt#1 you#2.
+g 0 = Just as one gathers
+g 1 = silver
+g 2 = copper
+g 3 = iron
+g 4 = lead
+g 5 = and#0 tin
+g 6 = into
+g 8 = the furnace
+g 12 = to melt
+g 13 = so
+g 16 = and#1 wrath
+g 17 = leave
+g 18 = and#2 melt
+g 19 = you#2
+g 9 = with a + blast
+g 11 = fiery
+g 14 = I will gather you
+g 15 = in My anger
+s 7 = The interior destination is implicit in into.
+s 10 = The object of blowing is implicit in the English comparative clause.
+t you#1 there = BSB supplies the object and location of leaving.
+
+@ 22:21
+HE: וְכִנַּסְתִּ֣י אֶתְכֶ֔ם וְנָפַחְתִּ֥י עֲלֵיכֶ֖ם בְּאֵ֣שׁ עֶבְרָתִ֑י וְנִתַּכְתֶּ֖ם בְּתוֹכָֽהּ׃
+TOK: 0:וְכִנַּסְתִּ֣י 1:אֶתְכֶ֔ם 2:וְנָפַחְתִּ֥י 3:עֲלֵיכֶ֖ם 4:בְּאֵ֣שׁ 5:עֶבְרָתִ֑י 6:וְנִתַּכְתֶּ֖ם 7:בְּתוֹכָֽהּ׃
+EN: Yes, I will#0 gather you#0 together and#0 blow on you#1 with the#0 fire of My wrath, and#1 you#2 will#1 be melted within the#1 city.
+g 2 = and#0 blow
+g 3 = on you
+g 4 = with the fire
+g 5 = of My wrath
+g 6 = and#1 you will be melted
+g 7 = within the city
+g 0 = Yes + I will gather + together
+g 1 = you#0
+
+@ 22:22
+HE: כְּהִתּ֥וּךְ כֶּ֙סֶף֙ בְּת֣וֹךְ כּ֔וּר כֵּ֖ן תֻּתְּכ֣וּ בְתוֹכָ֑הּ וִֽידַעְתֶּם֙ כִּֽי־אֲנִ֣י יְהוָ֔ה שָׁפַ֥כְתִּי חֲמָתִ֖י עֲלֵיכֶֽם׃
+TOK: 0:כְּהִתּ֥וּךְ 1:כֶּ֙סֶף֙ 2:בְּת֣וֹךְ 3:כּ֔וּר 4:כֵּ֖ן 5:תֻּתְּכ֣וּ 6:בְתוֹכָ֑הּ 7:וִֽידַעְתֶּם֙ 8:כִּֽי־ 9:אֲנִ֣י 10:יְהוָ֔ה 11:שָׁפַ֥כְתִּי 12:חֲמָתִ֖י 13:עֲלֵיכֶֽם׃
+EN: As silver is melted#0 in a furnace, so you#0 will#0 be melted#1 within the#0 city. Then you#1 will#1 know that I, the#1 LORD, have poured out My wrath upon you#2.’”
+g 2 = in
+g 3 = a furnace
+g 4 = so
+g 5 = you#0 will be melted
+g 6 = within the city
+g 7 = Then you will know
+g 8 = that
+g 9 = I
+g 10 = the#1 LORD
+g 11 = have poured out
+g 12 = My wrath
+g 13 = upon you
+g 0 = As + is melted
+g 1 = silver
+
+@ 22:23
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: And the#0 word of the#1 LORD came to me, saying,
+g 0 = And + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 22:24
+HE: בֶּן־אָדָ֕ם אֱמָר־לָ֕הּ אַ֣תְּ אֶ֔רֶץ לֹ֥א מְטֹהָרָ֖ה הִ֑יא לֹ֥א גֻשְׁמָ֖הּ בְּי֥וֹם זָֽעַם׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:אֱמָר־ 3:לָ֕הּ 4:אַ֣תְּ 5:אֶ֔רֶץ 6:לֹ֥א 7:מְטֹהָרָ֖ה 8:הִ֑יא 9:לֹ֥א 10:גֻשְׁמָ֖הּ 11:בְּי֥וֹם 12:זָֽעַם׃
+EN: “Son of#0 man, say to her, ‘In the day of#1 indignation, you are a land that has#0 not been cleansed, upon which no rain has#1 fallen.’
+g 0 = Son
+g 1 = of#0 man
+g 2 = say
+g 3 = to her
+g 4 = you
+g 5 = a land
+g 8 = upon which
+g 11 = In the day
+g 12 = of#1 indignation
+g 6 = not
+g 7 = has#0 + been cleansed
+g 9 = no
+g 10 = rain has fallen
+t that = English supplies a relative marker before the cleansing clause.
+t are = English supplies the copula in the identification.
+
+@ 22:25
+HE: קֶ֤שֶׁר נְבִיאֶ֙יהָ֙ בְּתוֹכָ֔הּ כַּאֲרִ֥י שׁוֹאֵ֖ג טֹ֣רֵֽף טָ֑רֶף נֶ֣פֶשׁ אָכָ֗לוּ חֹ֤סֶן וִיקָר֙ יִקָּ֔חוּ אַלְמְנוֹתֶ֖יהָ הִרְבּ֥וּ בְתוֹכָֽהּ׃
+TOK: 0:קֶ֤שֶׁר 1:נְבִיאֶ֙יהָ֙ 2:בְּתוֹכָ֔הּ 3:כַּאֲרִ֥י 4:שׁוֹאֵ֖ג 5:טֹ֣רֵֽף 6:טָ֑רֶף 7:נֶ֣פֶשׁ 8:אָכָ֗לוּ 9:חֹ֤סֶן 10:וִיקָר֙ 11:יִקָּ֔חוּ 12:אַלְמְנוֹתֶ֖יהָ 13:הִרְבּ֥וּ 14:בְתוֹכָֽהּ׃
+EN: The conspiracy of the#0 princes in her#0 midst is like a roaring lion tearing its prey. They devour the#1 people, seize the#2 treasures and#0 precious things, and#1 multiply the#3 widows within her#1.
+g 2 = in her midst
+g 5 = tearing
+g 7 = the#1 people
+g 8 = They devour
+g 9 = the#2 treasures
+g 10 = and#0 precious things
+g 11 = seize
+g 12 = the#3 widows
+g 13 = and#1 multiply
+g 14 = within her
+g 0 = The conspiracy + of
+g 3 = like a + lion
+g 4 = roaring
+g 6 = prey
+s 1 = Active variant ezek-22-25b. Installed Hebrew prophets differs from BSB's rendering of Swete's leaders.
+t the#0 princes = Active variant ezek-22-25b. BSB follows Swete's leaders and its note gives the Hebrew prophets.
+t is = English supplies a copula in the comparison.
+t its = The prey noun has no overt possessor.
+
+@ 22:26
+HE: כֹּהֲנֶ֜יהָ חָמְס֣וּ תוֹרָתִי֮ וַיְחַלְּל֣וּ קָדָשַׁי֒ בֵּֽין־קֹ֤דֶשׁ לְחֹל֙ לֹ֣א הִבְדִּ֔ילוּ וּבֵין־הַטָּמֵ֥א לְטָה֖וֹר לֹ֣א הוֹדִ֑יעוּ וּמִשַׁבְּתוֹתַי֙ הֶעְלִ֣ימוּ עֵֽינֵיהֶ֔ם וָאֵחַ֖ל בְּתוֹכָֽם׃
+TOK: 0:כֹּהֲנֶ֜יהָ 1:חָמְס֣וּ 2:תוֹרָתִי֮ 3:וַיְחַלְּל֣וּ 4:קָדָשַׁי֒ 5:בֵּֽין־ 6:קֹ֤דֶשׁ 7:לְחֹל֙ 8:לֹ֣א 9:הִבְדִּ֔ילוּ 10:וּבֵין־ 11:הַטָּמֵ֥א 12:לְטָה֖וֹר 13:לֹ֣א 14:הוֹדִ֑יעוּ 15:וּמִשַׁבְּתוֹתַי֙ 16:הֶעְלִ֣ימוּ 17:עֵֽינֵיהֶ֔ם 18:וָאֵחַ֖ל 19:בְּתוֹכָֽם׃
+EN: Her priests do violence to#0 My#0 law and#0 profane My#1 holy#0 things. They#0 make no distinction between#0 the#0 holy#1 and#1 the#1 common, and#2 they fail to#1 distinguish between#1 the#2 clean and#3 the#3 unclean. They#1 disregard My#2 Sabbaths, so that I am profaned among them.
+g 0 = Her priests
+g 1 = do violence to
+g 2 = My#0 law
+g 3 = and#0 profane
+g 4 = My#1 holy things
+g 5 = between#0
+g 6 = the#0 holy
+g 7 = and#1 the common
+g 11 = and#3 the unclean
+g 12 = the#2 clean
+g 15 = My#2 Sabbaths
+g 16 = They#1 disregard
+g 18 = so that I am profaned
+g 19 = among them
+g 8 = no
+g 9 = They#0 make + distinction
+g 10 = and#2 + between#1
+g 13 = fail
+g 14 = they + to#1 distinguish
+s 17 = The closed eyes are implicit when English renders the whole action as disregard.
+
+@ 22:27
+HE: שָׂרֶ֣יהָ בְקִרְבָּ֔הּ כִּזְאֵבִ֖ים טֹ֣רְפֵי טָ֑רֶף לִשְׁפָּךְ־דָּם֙ לְאַבֵּ֣ד נְפָשׁ֔וֹת לְמַ֖עַן בְּצֹ֥עַ בָּֽצַע׃
+TOK: 0:שָׂרֶ֣יהָ 1:בְקִרְבָּ֔הּ 2:כִּזְאֵבִ֖ים 3:טֹ֣רְפֵי 4:טָ֑רֶף 5:לִשְׁפָּךְ־ 6:דָּם֙ 7:לְאַבֵּ֣ד 8:נְפָשׁ֔וֹת 9:לְמַ֖עַן 10:בְּצֹ֥עַ 11:בָּֽצַע׃
+EN: Her officials within her are like wolves tearing their prey, shedding blood, and destroying lives for dishonest gain.
+g 0 = Her officials
+g 1 = within her
+g 3 = tearing
+g 5 = shedding
+g 6 = blood
+g 8 = lives
+g 9 = for
+g 2 = like wolves
+g 4 = prey
+g 7 = destroying
+g 10 11 = dishonest gain
+t are = English supplies a copula in the comparison.
+t their = The prey noun has no overt possessor.
+t and = English adds a conjunction before the final destructive action.
+
+@ 22:28
+HE: וּנְבִיאֶ֗יהָ טָח֤וּ לָהֶם֙ תָּפֵ֔ל חֹזִ֣ים שָׁ֔וְא וְקֹסְמִ֥ים לָהֶ֖ם כָּזָ֑ב אֹמְרִ֗ים כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה וַֽיהוָ֖ה לֹ֥א דִבֵּֽר׃
+TOK: 0:וּנְבִיאֶ֗יהָ 1:טָח֤וּ 2:לָהֶם֙ 3:תָּפֵ֔ל 4:חֹזִ֣ים 5:שָׁ֔וְא 6:וְקֹסְמִ֥ים 7:לָהֶ֖ם 8:כָּזָ֑ב 9:אֹמְרִ֗ים 10:כֹּ֤ה 11:אָמַר֙ 12:אֲדֹנָ֣י 13:יְהוִ֔ה 14:וַֽיהוָ֖ה 15:לֹ֥א 16:דִבֵּֽר׃
+EN: Her prophets whitewash these deeds by false visions and lying divinations, saying, ‘This is what the#0 Lord GOD says,’ when the#1 LORD has not spoken.
+g 0 = Her prophets
+g 6 = and + divinations
+g 8 = lying
+g 9 = saying
+g 10 = This is what
+g 11 = says
+g 12 = the#0 Lord
+g 13 = GOD
+g 14 = when the LORD
+g 1 3 = whitewash
+g 4 = by + visions
+g 5 = false
+g 15 = not
+g 16 = has + spoken
+s 2 7 = The source repeats a recipient for them. BSB explicitly names the associated deeds.
+t these deeds = BSB supplies the object of whitewashing.
+
+@ 22:29
+HE: עַ֤ם הָאָ֙רֶץ֙ עָ֣שְׁקוּ עֹ֔שֶׁק וְגָזְל֖וּ גָּזֵ֑ל וְעָנִ֤י וְאֶבְיוֹן֙ הוֹנ֔וּ וְאֶת־הַגֵּ֥ר עָשְׁק֖וּ בְּלֹ֥א מִשְׁפָּֽט׃
+TOK: 0:עַ֤ם 1:הָאָ֙רֶץ֙ 2:עָ֣שְׁקוּ 3:עֹ֔שֶׁק 4:וְגָזְל֖וּ 5:גָּזֵ֑ל 6:וְעָנִ֤י 7:וְאֶבְיוֹן֙ 8:הוֹנ֔וּ 9:וְאֶת־ 10:הַגֵּ֥ר 11:עָשְׁק֖וּ 12:בְּלֹ֥א 13:מִשְׁפָּֽט׃
+EN: The people of the#0 land have#0 practiced extortion and#0 committed robbery. They have#1 oppressed the#1 poor and#1 needy and#2 have#2 exploited the#2 foreign resident without justice.
+g 0 = The people
+g 1 = of the land
+g 2 = have#0 practiced
+g 3 = extortion
+g 6 = the#1 poor
+g 7 = and#1 needy
+g 8 = They have oppressed
+g 10 = the#2 foreign resident
+g 12 = without
+g 13 = justice
+g 4 = and#0 committed
+g 5 = robbery
+g 9 = and#2
+g 11 = have#2 exploited
+
+@ 22:30
+HE: וָאֲבַקֵּ֣שׁ מֵהֶ֡ם אִ֣ישׁ גֹּֽדֵר־גָּדֵר֩ וְעֹמֵ֨ד בַּפֶּ֧רֶץ לְפָנַ֛י בְּעַ֥ד הָאָ֖רֶץ לְבִלְתִּ֣י שַׁחֲתָ֑הּ וְלֹ֖א מָצָֽאתִי׃
+TOK: 0:וָאֲבַקֵּ֣שׁ 1:מֵהֶ֡ם 2:אִ֣ישׁ 3:גֹּֽדֵר־ 4:גָּדֵר֩ 5:וְעֹמֵ֨ד 6:בַּפֶּ֧רֶץ 7:לְפָנַ֛י 8:בְּעַ֥ד 9:הָאָ֖רֶץ 10:לְבִלְתִּ֣י 11:שַׁחֲתָ֑הּ 12:וְלֹ֖א 13:מָצָֽאתִי׃
+EN: I#0 searched for a man among them to repair the#0 wall and stand in the#1 gap before Me on behalf of the#2 land, so that I#1 should not destroy it. But I#2 found no one.
+g 0 = I#0 searched for
+g 1 = among them
+g 2 = a man
+g 3 = to repair
+g 4 = the#0 wall
+g 5 = and stand
+g 6 = in the gap
+g 7 = before Me
+g 8 = on behalf of
+g 9 = the#2 land
+g 10 = so that + not
+g 11 = I#1 should + destroy it
+g 12 = But + no
+g 13 = I#2 found
+t one = English supplies the indefinite pronoun after the negative.
+
+@ 22:31
+HE: וָאֶשְׁפֹּ֤ךְ עֲלֵיהֶם֙ זַעְמִ֔י בְּאֵ֥שׁ עֶבְרָתִ֖י כִּלִּיתִ֑ים דַּרְכָּם֙ בְּרֹאשָׁ֣ם נָתַ֔תִּי נְאֻ֖ם אֲדֹנָ֥י יְהֹוִֽה׃
+TOK: 0:וָאֶשְׁפֹּ֤ךְ 1:עֲלֵיהֶם֙ 2:זַעְמִ֔י 3:בְּאֵ֥שׁ 4:עֶבְרָתִ֖י 5:כִּלִּיתִ֑ים 6:דַּרְכָּם֙ 7:בְּרֹאשָׁ֣ם 8:נָתַ֔תִּי 9:נְאֻ֖ם 10:אֲדֹנָ֥י 11:יְהֹוִֽה׃
+EN: So I#0 have#0 poured out My#0 indignation upon#0 them#0 and consumed them#1 with the#0 fire of My#1 fury. I#1 have#1 brought their#0 ways down upon#1 their#1 own heads, declares the#1 Lord GOD.”
+g 0 = So I have poured out
+g 1 = upon#0 them
+g 2 = My#0 indignation
+g 3 = with the fire
+g 4 = of My fury
+g 5 = and consumed them
+g 6 = their#0 ways
+g 9 = declares
+g 10 = the#1 Lord
+g 11 = GOD
+g 7 = upon#1 their own heads
+g 8 = I#1 have brought + down

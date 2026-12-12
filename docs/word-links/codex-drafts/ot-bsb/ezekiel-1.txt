@@ -1,0 +1,546 @@
+# Old Testament BSB review: Ezekiel 1
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 1:1
+HE: וַיְהִ֣י׀ בִּשְׁלֹשִׁ֣ים שָׁנָ֗ה בָּֽרְבִיעִי֙ בַּחֲמִשָּׁ֣ה לַחֹ֔דֶשׁ וַאֲנִ֥י בְתֽוֹךְ־הַגּוֹלָ֖ה עַל־נְהַר־כְּבָ֑ר נִפְתְּחוּ֙ הַשָּׁמַ֔יִם וָאֶרְאֶ֖ה מַרְא֥וֹת אֱלֹהִֽים׃
+TOK: 0:וַיְהִ֣י׀ 1:בִּשְׁלֹשִׁ֣ים 2:שָׁנָ֗ה 3:בָּֽרְבִיעִי֙ 4:בַּחֲמִשָּׁ֣ה 5:לַחֹ֔דֶשׁ 6:וַאֲנִ֥י 7:בְתֽוֹךְ־ 8:הַגּוֹלָ֖ה 9:עַל־ 10:נְהַר־ 11:כְּבָ֑ר 12:נִפְתְּחוּ֙ 13:הַשָּׁמַ֔יִם 14:וָאֶרְאֶ֖ה 15:מַרְא֥וֹת 16:אֱלֹהִֽים׃
+EN: In the#0 thirtieth year, on the#1 fifth day of#0 the#2 fourth month, while I#0 was among the#3 exiles by the#4 River Kebar, the#5 heavens opened and I#1 saw visions of#1 God.
+g 1 = In the thirtieth
+g 2 = year
+g 4 = on the fifth
+g 6 = while I
+g 7 = among
+g 8 = the#3 exiles
+g 9 = by
+g 10 = the#4 River
+g 11 = Kebar
+g 12 = opened
+g 13 = the#5 heavens
+g 14 = and I saw
+g 15 = visions
+g 16 = of#1 God
+g 3 = of#0 the fourth
+g 5 = month
+s 0 = Hebrew narrative introduction implicit at the beginning of the vision
+t day = supplied unit of the ordinal
+t was = supplied copula
+
+@ 1:2
+HE: בַּחֲמִשָּׁ֖ה לַחֹ֑דֶשׁ הִ֚יא הַשָּׁנָ֣ה הַחֲמִישִׁ֔ית לְגָל֖וּת הַמֶּ֥לֶךְ יוֹיָכִֽין׃
+TOK: 0:בַּחֲמִשָּׁ֖ה 1:לַחֹ֑דֶשׁ 2:הִ֚יא 3:הַשָּׁנָ֣ה 4:הַחֲמִישִׁ֔ית 5:לְגָל֖וּת 6:הַמֶּ֥לֶךְ 7:יוֹיָכִֽין׃
+EN: On the#0 fifth#0 day of#0 the#1 month—it was the#2 fifth#1 year of#1 the#3 exile of#2 King Jehoiachin—
+g 0 = On the fifth
+g 2 = it
+g 3 = year
+g 4 = the#2 fifth
+g 5 = of#1 the exile
+g 6 = of#2 King
+g 7 = Jehoiachin
+g 1 = of#0 the month
+t day = supplied unit of the ordinal
+t was = supplied copula
+
+@ 1:3
+HE: הָיֹ֣ה הָיָ֣ה דְבַר־יְ֠הוָה אֶל־יְחֶזְקֵ֨אל בֶּן־בּוּזִ֧י הַכֹּהֵ֛ן בְּאֶ֥רֶץ כַּשְׂדִּ֖ים עַל־נְהַר־כְּבָ֑ר וַתְּהִ֥י עָלָ֛יו שָׁ֖ם יַד־יְהוָֽה׃
+TOK: 0:הָיֹ֣ה 1:הָיָ֣ה 2:דְבַר־ 3:יְ֠הוָה 4:אֶל־ 5:יְחֶזְקֵ֨אל 6:בֶּן־ 7:בּוּזִ֧י 8:הַכֹּהֵ֛ן 9:בְּאֶ֥רֶץ 10:כַּשְׂדִּ֖ים 11:עַל־ 12:נְהַר־ 13:כְּבָ֑ר 14:וַתְּהִ֥י 15:עָלָ֛יו 16:שָׁ֖ם 17:יַד־ 18:יְהוָֽה׃
+EN: the#0 word of#0 the#1 LORD came directly to Ezekiel the#2 priest, the#3 son of#1 Buzi, in the#4 land of#2 the#5 Chaldeans by the#6 River Kebar. And there the#7 LORD’s hand was upon him.
+g 0 1 = came directly
+g 2 = the#0 word
+g 3 = of#0 the LORD
+g 4 = to
+g 5 = Ezekiel
+g 6 = the#3 son
+g 7 = of#1 Buzi
+g 8 = the#2 priest
+g 9 = in the land
+g 10 = of#2 the Chaldeans
+g 11 = by
+g 12 = the#6 River
+g 13 = Kebar
+g 15 = upon him
+g 17 = hand
+g 18 = the#7 LORD’s
+g 14 = And + was
+g 16 = there
+
+@ 1:4
+HE: וָאֵ֡רֶא וְהִנֵּה֩ ר֨וּחַ סְעָרָ֜ה בָּאָ֣ה מִן־הַצָּפ֗וֹן עָנָ֤ן גָּדוֹל֙ וְאֵ֣שׁ מִתְלַקַּ֔חַת וְנֹ֥גַֽהּ ל֖וֹ סָבִ֑יב וּמִ֨תּוֹכָ֔הּ כְּעֵ֥ין הַחַשְׁמַ֖ל מִתּ֥וֹךְ הָאֵֽשׁ׃
+TOK: 0:וָאֵ֡רֶא 1:וְהִנֵּה֩ 2:ר֨וּחַ 3:סְעָרָ֜ה 4:בָּאָ֣ה 5:מִן־ 6:הַצָּפ֗וֹן 7:עָנָ֤ן 8:גָּדוֹל֙ 9:וְאֵ֣שׁ 10:מִתְלַקַּ֔חַת 11:וְנֹ֥גַֽהּ 12:ל֖וֹ 13:סָבִ֑יב 14:וּמִ֨תּוֹכָ֔הּ 15:כְּעֵ֥ין 16:הַחַשְׁמַ֖ל 17:מִתּ֥וֹךְ 18:הָאֵֽשׁ׃
+EN: I looked and#0 saw a#0 whirlwind coming from the#0 north, a#1 great cloud with fire#0 flashing back and#1 forth and#2 brilliant light all around it. In the#1 center of the#2 fire#1 was a#2 gleam like amber,
+g 0 = I looked
+g 1 = and#0 saw
+g 4 = coming
+g 5 = from
+g 6 = the#0 north
+g 7 = cloud
+g 8 = a#1 great
+g 10 = flashing back and forth
+g 11 = and#2 brilliant light
+g 12 = it
+g 13 = all around
+g 2 3 = a#0 whirlwind
+g 9 = with fire
+g 14 = In the center
+s 17 = repeated center expression made explicit once in English
+g 15 = a#2 gleam like
+g 16 = amber
+g 18 = of the fire
+t was = supplied copula
+
+@ 1:5
+HE: וּמִ֨תּוֹכָ֔הּ דְּמ֖וּת אַרְבַּ֣ע חַיּ֑וֹת וְזֶה֙ מַרְאֵֽיהֶ֔ן דְּמ֥וּת אָדָ֖ם לָהֵֽנָּה׃
+TOK: 0:וּמִ֨תּוֹכָ֔הּ 1:דְּמ֖וּת 2:אַרְבַּ֣ע 3:חַיּ֑וֹת 4:וְזֶה֙ 5:מַרְאֵֽיהֶ֔ן 6:דְּמ֥וּת 7:אָדָ֖ם 8:לָהֵֽנָּה׃
+EN: and within it was#0 the form#0 of four living creatures.  And this was#1 their appearance: They had a human form#1,
+g 0 = and within it
+g 1 = the form
+g 2 = of four
+g 3 = living creatures
+g 4 = And this
+g 5 = their appearance
+g 6 = form#1
+g 7 = a human
+g 8 = They had
+t was#0 = supplied copula
+t was#1 = supplied copula
+
+@ 1:6
+HE: וְאַרְבָּעָ֥ה פָנִ֖ים לְאֶחָ֑ת וְאַרְבַּ֥ע כְּנָפַ֖יִם לְאַחַ֥ת לָהֶֽם׃
+TOK: 0:וְאַרְבָּעָ֥ה 1:פָנִ֖ים 2:לְאֶחָ֑ת 3:וְאַרְבַּ֥ע 4:כְּנָפַ֖יִם 5:לְאַחַ֥ת 6:לָהֶֽם׃
+EN: but each had four#0 faces and four#1 wings.
+g 1 = faces
+g 3 = and four
+g 4 = wings
+g 0 = but + four#0
+g 2 = each
+s 5 = second each implicit in the shared possessive construction
+g 6 = had
+
+@ 1:7
+HE: וְרַגְלֵיהֶ֖ם רֶ֣גֶל יְשָׁרָ֑ה וְכַ֣ף רַגְלֵיהֶ֗ם כְּכַף֙ רֶ֣גֶל עֵ֔גֶל וְנֹ֣צְצִ֔ים כְּעֵ֖ין נְחֹ֥שֶׁת קָלָֽל׃
+TOK: 0:וְרַגְלֵיהֶ֖ם 1:רֶ֣גֶל 2:יְשָׁרָ֑ה 3:וְכַ֣ף 4:רַגְלֵיהֶ֗ם 5:כְּכַף֙ 6:רֶ֣גֶל 7:עֵ֔גֶל 8:וְנֹ֣צְצִ֔ים 9:כְּעֵ֖ין 10:נְחֹ֥שֶׁת 11:קָלָֽל׃
+EN: Their legs were#0 straight, and the#0 soles of#0 their feet were#1 like#0 the#1 hooves of#1 a calf, gleaming like#1 polished bronze.
+g 0 = Their legs
+g 2 = straight
+g 3 = and the soles
+g 7 = of#1 a calf
+g 8 = gleaming
+g 9 = like#1
+g 10 = bronze
+g 11 = polished
+g 4 = of#0 their feet
+g 5 6 = like#0 the hooves
+s 1 = singular leg predicate folded into the straight-legs wording
+t were#0 = supplied copula
+t were#1 = supplied copula
+
+@ 1:8
+HE: וידו אָדָ֗ם מִתַּ֙חַת֙ כַּנְפֵיהֶ֔ם עַ֖ל אַרְבַּ֣עַת רִבְעֵיהֶ֑ם וּפְנֵיהֶ֥ם וְכַנְפֵיהֶ֖ם לְאַרְבַּעְתָּֽם׃
+TOK: 0:וידו 1:אָדָ֗ם 2:מִתַּ֙חַת֙ 3:כַּנְפֵיהֶ֔ם 4:עַ֖ל 5:אַרְבַּ֣עַת 6:רִבְעֵיהֶ֑ם 7:וּפְנֵיהֶ֥ם 8:וְכַנְפֵיהֶ֖ם 9:לְאַרְבַּעְתָּֽם׃
+EN: Under their#0 wings#0 on their#1 four#0 sides they had#0 human hands. All four#1 living creatures had#1 faces and wings#1,
+g 2 = Under
+g 3 = their#0 wings
+g 4 = on
+g 5 = four#0
+g 6 = their#1 + sides
+g 8 = and wings
+g 0 = they had + hands
+g 1 = human
+g 7 = faces
+g 9 = All four + had#1
+t living creatures = supplied identification of the four
+
+@ 1:9
+HE: חֹֽבְרֹ֛ת אִשָּׁ֥ה אֶל־אֲחוֹתָ֖הּ כַּנְפֵיהֶ֑ם לֹא־יִסַּ֣בּוּ בְלֶכְתָּ֔ן אִ֛ישׁ אֶל־עֵ֥בֶר פָּנָ֖יו יֵלֵֽכוּ׃
+TOK: 0:חֹֽבְרֹ֛ת 1:אִשָּׁ֥ה 2:אֶל־ 3:אֲחוֹתָ֖הּ 4:כַּנְפֵיהֶ֑ם 5:לֹא־ 6:יִסַּ֣בּוּ 7:בְלֶכְתָּ֔ן 8:אִ֛ישׁ 9:אֶל־ 10:עֵ֥בֶר 11:פָּנָ֖יו 12:יֵלֵֽכוּ׃
+EN: and their wings were touching one#0 another. They did not turn as they moved; each one#1 went straight ahead.
+g 0 = were touching
+g 7 = as they moved
+g 1 2 3 = one#0 another
+g 4 = their wings
+g 5 = not
+g 6 = They did + turn
+g 8 = each one
+g 9 10 11 = straight ahead
+g 12 = went
+t and = supplied continuation from the previous verse
+
+@ 1:10
+HE: וּדְמ֣וּת פְּנֵיהֶם֮ פְּנֵ֣י אָדָם֒ וּפְנֵ֨י אַרְיֵ֤ה אֶל־הַיָּמִין֙ לְאַרְבַּעְתָּ֔ם וּפְנֵי־שׁ֥וֹר מֵֽהַשְּׂמֹ֖אול לְאַרְבַּעְתָּ֑ן וּפְנֵי־נֶ֖שֶׁר לְאַרְבַּעְתָּֽן׃
+TOK: 0:וּדְמ֣וּת 1:פְּנֵיהֶם֮ 2:פְּנֵ֣י 3:אָדָם֒ 4:וּפְנֵ֨י 5:אַרְיֵ֤ה 6:אֶל־ 7:הַיָּמִין֙ 8:לְאַרְבַּעְתָּ֔ם 9:וּפְנֵי־ 10:שׁ֥וֹר 11:מֵֽהַשְּׂמֹ֖אול 12:לְאַרְבַּעְתָּ֑ן 13:וּפְנֵי־ 14:נֶ֖שֶׁר 15:לְאַרְבַּעְתָּֽן׃
+EN: The form of#0 their faces was that of#1 a#0 man, and#0 each of#2 the#0 four had the#1 face#0 of#3 a#1 lion on#0 the#2 right side#0, the#3 face#1 of#4 an#0 ox on#1 the#4 left side#1, and#1 also the#5 face#2 of#5 an#1 eagle.
+g 0 = The form
+g 1 = of#0 their faces
+g 2 = that
+g 3 = of#1 a man
+g 5 = of#3 a lion
+g 6 = on#0
+g 7 = the#2 right side
+g 10 = of#4 an ox
+g 11 = on#1 the left side
+g 14 = of#5 an eagle
+g 4 = and#0 + the#1 face
+g 8 = each of the four had
+g 9 = the#3 face
+g 13 = and#1 + the#5 face
+s 12 15 = repeated expression of the four carried over from the first animal face
+t also = supplied connective emphasis
+t was = supplied copula
+
+@ 1:11
+HE: וּפְנֵיהֶ֕ם וְכַנְפֵיהֶ֥ם פְּרֻד֖וֹת מִלְמָ֑עְלָה לְאִ֗ישׁ שְׁ֚תַּיִם חֹבְר֣וֹת אִ֔ישׁ וּשְׁתַּ֣יִם מְכַסּ֔וֹת אֵ֖ת גְּוִיֹתֵיהֶֽנָה׃
+TOK: 0:וּפְנֵיהֶ֕ם 1:וְכַנְפֵיהֶ֥ם 2:פְּרֻד֖וֹת 3:מִלְמָ֑עְלָה 4:לְאִ֗ישׁ 5:שְׁ֚תַּיִם 6:חֹבְר֣וֹת 7:אִ֔ישׁ 8:וּשְׁתַּ֣יִם 9:מְכַסּ֔וֹת 10:אֵ֖ת 11:גְּוִיֹתֵיהֶֽנָה׃
+EN: Such were#0 their faces.  Their wings#0 were#1 spread upward; each had two#0 wings#1 touching the#0 wings#2 of the#1 creature on either side, and two#1 wings#3 covering its body.
+g 0 = Such + their faces
+g 1 = Their wings
+g 2 = were#1 spread
+g 3 = upward
+g 4 = each
+g 5 = two#0
+g 6 = touching
+g 8 = and two
+g 7 = of the creature on either side
+g 9 = covering
+g 11 = its body
+s 10 = unrendered direct-object marker
+t were#0 = supplied copula
+t had = supplied verb
+t wings#1 = supplied unit of the first pair
+t the#0 wings = supplied object in the adjacency expression
+t wings#3 = supplied unit of the second pair
+
+@ 1:12
+HE: וְאִ֛ישׁ אֶל־עֵ֥בֶר פָּנָ֖יו יֵלֵ֑כוּ אֶ֣ל אֲשֶׁר֩ יִֽהְיֶה־שָׁ֨מָּה הָר֤וּחַ לָלֶ֙כֶת֙ יֵלֵ֔כוּ לֹ֥א יִסַּ֖בּוּ בְּלֶכְתָּֽן׃
+TOK: 0:וְאִ֛ישׁ 1:אֶל־ 2:עֵ֥בֶר 3:פָּנָ֖יו 4:יֵלֵ֑כוּ 5:אֶ֣ל 6:אֲשֶׁר֩ 7:יִֽהְיֶה־ 8:שָׁ֨מָּה 9:הָר֤וּחַ 10:לָלֶ֙כֶת֙ 11:יֵלֵ֔כוּ 12:לֹ֥א 13:יִסַּ֖בּוּ 14:בְּלֶכְתָּֽן׃
+EN: Each creature went straight ahead. Wherever the spirit would#0 go#0, they#0 would#1 go#1, without turning as they#1 moved.
+g 0 = Each
+g 4 = went
+g 9 = the spirit
+g 11 = they#0 would go
+g 12 = without
+g 13 = turning
+g 14 = as they moved
+g 1 2 3 = straight ahead
+g 5 6 8 = Wherever
+g 7 10 = would#0 go
+t creature = supplied distributive subject
+
+@ 1:13
+HE: וּדְמ֨וּת הַחַיּ֜וֹת מַרְאֵיהֶ֣ם כְּגַחֲלֵי־אֵ֗שׁ בֹּֽעֲרוֹת֙ כְּמַרְאֵ֣ה הַלַּפִּדִ֔ים הִ֕יא מִתְהַלֶּ֖כֶת בֵּ֣ין הַחַיּ֑וֹת וְנֹ֣גַהּ לָאֵ֔שׁ וּמִן־הָאֵ֖שׁ יוֹצֵ֥א בָרָֽק׃
+TOK: 0:וּדְמ֨וּת 1:הַחַיּ֜וֹת 2:מַרְאֵיהֶ֣ם 3:כְּגַחֲלֵי־ 4:אֵ֗שׁ 5:בֹּֽעֲרוֹת֙ 6:כְּמַרְאֵ֣ה 7:הַלַּפִּדִ֔ים 8:הִ֕יא 9:מִתְהַלֶּ֖כֶת 10:בֵּ֣ין 11:הַחַיּ֑וֹת 12:וְנֹ֣גַהּ 13:לָאֵ֔שׁ 14:וּמִן־ 15:הָאֵ֖שׁ 16:יוֹצֵ֥א 17:בָרָֽק׃
+EN: In the#0 midst of#0 the#1 living#0 creatures#0 was#0 the#2 appearance of#1 glowing coals of#2 fire, or of#3 torches. Fire moved back and#0 forth between the#3 living#1 creatures#1; it#0 was#1 bright, and#1 lightning flashed out of#4 it#1.
+g 1 = of#0 the living creatures
+g 7 = of#3 torches
+g 9 = moved back and forth
+g 10 = between
+g 11 = the#3 living creatures
+g 14 = and#1 + out of
+g 16 = flashed
+g 17 = lightning
+g 2 = the#2 appearance of
+g 3 = coals
+g 4 = of#2 fire
+g 5 = glowing
+g 6 = or
+g 8 = Fire
+g 12 = bright
+g 13 = it#0
+g 15 = it#1
+s 0 = ezek-1-13a: BSB follows the Greek location in place of Hebrew likeness
+t In the midst = ezek-1-13a: printed location reflecting the Greek
+t was#0 = supplied copula
+t was#1 = supplied copula
+
+@ 1:14
+HE: וְהַחַיּ֖וֹת רָצ֣וֹא וָשׁ֑וֹב כְּמַרְאֵ֖ה הַבָּזָֽק׃
+TOK: 0:וְהַחַיּ֖וֹת 1:רָצ֣וֹא 2:וָשׁ֑וֹב 3:כְּמַרְאֵ֖ה 4:הַבָּזָֽק׃
+EN: The creatures were darting back and forth as#0 quickly as#1 flashes of lightning.
+g 0 = The creatures
+g 4 = flashes of lightning
+g 1 = were darting
+g 2 = back and forth
+g 3 = as#0 quickly as
+
+@ 1:15
+HE: וָאֵ֖רֶא הַחַיּ֑וֹת וְהִנֵּה֩ אוֹפַ֨ן אֶחָ֥ד בָּאָ֛רֶץ אֵ֥צֶל הַחַיּ֖וֹת לְאַרְבַּ֥עַת פָּנָֽיו׃
+TOK: 0:וָאֵ֖רֶא 1:הַחַיּ֑וֹת 2:וְהִנֵּה֩ 3:אוֹפַ֨ן 4:אֶחָ֥ד 5:בָּאָ֛רֶץ 6:אֵ֥צֶל 7:הַחַיּ֖וֹת 8:לְאַרְבַּ֥עַת 9:פָּנָֽיו׃
+EN: When I#0 looked at the#0 living creatures, I#1 saw a wheel on the#1 ground beside each creature with its four faces.
+g 2 = I#1 saw
+g 3 = wheel
+g 4 = a
+g 5 = on the ground
+g 6 = beside
+g 7 = each creature
+g 8 = with + four
+g 9 = its + faces
+g 0 = When I looked at
+g 1 = the#0 living creatures
+
+@ 1:16
+HE: מַרְאֵ֨ה הָאוֹפַנִּ֤ים וּמַעֲשֵׂיהֶם֙ כְּעֵ֣ין תַּרְשִׁ֔ישׁ וּדְמ֥וּת אֶחָ֖ד לְאַרְבַּעְתָּ֑ן וּמַרְאֵיהֶם֙ וּמַ֣עֲשֵׂיהֶ֔ם כַּאֲשֶׁ֛ר יִהְיֶ֥ה הָאוֹפַ֖ן בְּת֥וֹךְ הָאוֹפָֽן׃
+TOK: 0:מַרְאֵ֨ה 1:הָאוֹפַנִּ֤ים 2:וּמַעֲשֵׂיהֶם֙ 3:כְּעֵ֣ין 4:תַּרְשִׁ֔ישׁ 5:וּדְמ֥וּת 6:אֶחָ֖ד 7:לְאַרְבַּעְתָּ֑ן 8:וּמַרְאֵיהֶם֙ 9:וּמַ֣עֲשֵׂיהֶ֔ם 10:כַּאֲשֶׁ֛ר 11:יִהְיֶ֥ה 12:הָאוֹפַ֖ן 13:בְּת֥וֹךְ 14:הָאוֹפָֽן׃
+EN: The workmanship#0 of#0 the#0 wheels looked#0 like#0 the#1 gleam of#1 beryl, and all four had the#2 same likeness. Their workmanship#1 looked#1 like#1 a#0 wheel#0 within a#1 wheel#1.
+g 1 = of#0 the wheels
+g 2 = The workmanship
+g 4 = of#1 beryl
+g 9 = Their workmanship
+g 12 = a#0 wheel
+g 13 = within
+g 14 = a#1 wheel
+g 0 = looked#0
+g 3 = like#0 the gleam
+g 5 = and + likeness
+g 6 = the#2 same
+g 7 = all four had
+g 8 = looked#1
+g 10 11 = like#1
+
+@ 1:17
+HE: עַל־אַרְבַּ֥עַת רִבְעֵיהֶ֖ן בְּלֶכְתָּ֣ם יֵלֵ֑כוּ לֹ֥א יִסַּ֖בּוּ בְּלֶכְתָּֽן׃
+TOK: 0:עַל־ 1:אַרְבַּ֥עַת 2:רִבְעֵיהֶ֖ן 3:בְּלֶכְתָּ֣ם 4:יֵלֵ֑כוּ 5:לֹ֥א 6:יִסַּ֖בּוּ 7:בְּלֶכְתָּֽן׃
+EN: As they#0 moved#0, they#1 went in any of the four directions, without pivoting as they#2 moved#1.
+g 0 = in
+g 1 = any of the four
+g 2 = directions
+g 3 = As they moved
+g 4 = they#1 went
+g 5 = without
+g 6 = pivoting
+g 7 = as they moved
+
+@ 1:18
+HE: וְגַ֨בֵּיהֶ֔ן וְגֹ֥בַהּ לָהֶ֖ם וְיִרְאָ֣ה לָהֶ֑ם וְגַבֹּתָ֗ם מְלֵאֹ֥ת עֵינַ֛יִם סָבִ֖יב לְאַרְבַּעְתָּֽן׃
+TOK: 0:וְגַ֨בֵּיהֶ֔ן 1:וְגֹ֥בַהּ 2:לָהֶ֖ם 3:וְיִרְאָ֣ה 4:לָהֶ֑ם 5:וְגַבֹּתָ֗ם 6:מְלֵאֹ֥ת 7:עֵינַ֛יִם 8:סָבִ֖יב 9:לְאַרְבַּעְתָּֽן׃
+EN: Their rims#0 were#0 high and#0 awesome, and#1 all#0 four rims#1 were#1 full of eyes all#1 around.
+g 0 = Their rims
+g 5 = and#1 + rims#1
+g 6 = full of
+g 7 = eyes
+g 8 = all#1 around
+g 9 = all#0 four
+g 1 2 = were#0 high
+g 3 4 = and#0 awesome
+t were#1 = supplied copula
+
+@ 1:19
+HE: וּבְלֶ֙כֶת֙ הַֽחַיּ֔וֹת יֵלְכ֥וּ הָאוֹפַנִּ֖ים אֶצְלָ֑ם וּבְהִנָּשֵׂ֤א הַֽחַיּוֹת֙ מֵעַ֣ל הָאָ֔רֶץ יִנָּשְׂא֖וּ הָאוֹפַנִּֽים׃
+TOK: 0:וּבְלֶ֙כֶת֙ 1:הַֽחַיּ֔וֹת 2:יֵלְכ֥וּ 3:הָאוֹפַנִּ֖ים 4:אֶצְלָ֑ם 5:וּבְהִנָּשֵׂ֤א 6:הַֽחַיּוֹת֙ 7:מֵעַ֣ל 8:הָאָ֔רֶץ 9:יִנָּשְׂא֖וּ 10:הָאוֹפַנִּֽים׃
+EN: So as the#0 living creatures#0 moved#0, the#1 wheels#0 moved#1 beside them, and when the#2 creatures#1 rose#0 from the#3 ground, the#4 wheels#1 also rose#1.
+g 0 = So as + moved#0
+g 1 = the#0 living creatures
+g 2 = moved#1
+g 3 = the#1 wheels
+g 4 = beside them
+g 5 = and when + rose#0
+g 6 = the#2 creatures
+g 7 = from
+g 8 = the#3 ground
+g 10 = the#4 wheels
+g 9 = rose#1
+t also = supplied indication of simultaneity
+
+@ 1:20
+HE: עַ֣ל אֲשֶׁר֩ יִֽהְיֶה־שָּׁ֨ם הָר֤וּחַ לָלֶ֙כֶת֙ יֵלֵ֔כוּ שָׁ֥מָּה הָר֖וּחַ לָלֶ֑כֶת וְהָאוֹפַנִּ֗ים יִנָּשְׂאוּ֙ לְעֻמָּתָ֔ם כִּ֛י ר֥וּחַ הַחַיָּ֖ה בָּאוֹפַנִּֽים׃
+TOK: 0:עַ֣ל 1:אֲשֶׁר֩ 2:יִֽהְיֶה־ 3:שָּׁ֨ם 4:הָר֤וּחַ 5:לָלֶ֙כֶת֙ 6:יֵלֵ֔כוּ 7:שָׁ֥מָּה 8:הָר֖וּחַ 9:לָלֶ֑כֶת 10:וְהָאוֹפַנִּ֗ים 11:יִנָּשְׂאוּ֙ 12:לְעֻמָּתָ֔ם 13:כִּ֛י 14:ר֥וּחַ 15:הַחַיָּ֖ה 16:בָּאוֹפַנִּֽים׃
+EN: Wherever the#0 spirit#0 would#0 go#0, they would#1 go#1, and the#1 wheels#0 would#2 rise alongside them, because the#2 spirit#1 of the#3 living creatures was in the#4 wheels#1.
+g 4 = the#0 spirit
+g 6 = they would go
+g 10 = and the wheels
+g 11 = would#2 rise
+g 12 = alongside them
+g 13 = because
+g 14 = the#2 spirit
+g 15 = of the living creatures
+g 16 = in the wheels
+g 0 1 3 = Wherever
+g 2 5 = would#0 go
+s 7 8 9 = repeated destination of the spirit implicit after the first motion clause
+t was = supplied copula
+
+@ 1:21
+HE: בְּלֶכְתָּ֣ם יֵלֵ֔כוּ וּבְעָמְדָ֖ם יַֽעֲמֹ֑דוּ וּֽבְהִנָּשְׂאָ֞ם מֵעַ֣ל הָאָ֗רֶץ יִנָּשְׂא֤וּ הָאֽוֹפַנִּים֙ לְעֻמָּתָ֔ם כִּ֛י ר֥וּחַ הַחַיָּ֖ה בָּאוֹפַנִּֽים׃
+TOK: 0:בְּלֶכְתָּ֣ם 1:יֵלֵ֔כוּ 2:וּבְעָמְדָ֖ם 3:יַֽעֲמֹ֑דוּ 4:וּֽבְהִנָּשְׂאָ֞ם 5:מֵעַ֣ל 6:הָאָ֗רֶץ 7:יִנָּשְׂא֤וּ 8:הָאֽוֹפַנִּים֙ 9:לְעֻמָּתָ֔ם 10:כִּ֛י 11:ר֥וּחַ 12:הַחַיָּ֖ה 13:בָּאוֹפַנִּֽים׃
+EN: When the#0 creatures#0 moved#0, the#1 wheels#0 moved#1; when#0 the#2 creatures#1 stood#0 still#0, the#3 wheels#1 stood#1 still#1; and when#1 the#4 creatures#2 rose#0 from the#5 ground, the#6 wheels#2 rose#1 alongside them, because the#7 spirit of the#8 living creatures#3 was in the#9 wheels#3.
+g 5 = from
+g 6 = the#5 ground
+g 7 = rose#1
+g 8 = the#6 wheels
+g 9 = alongside them
+g 10 = because
+g 11 = the#7 spirit
+g 12 = of the living creatures
+g 13 = in the wheels
+g 0 = When + moved#0
+g 1 = moved#1
+g 2 = when#0 + stood#0 still
+g 3 = stood#1 still
+g 4 = and when + rose#0
+t the#0 creatures = English identifies the implied first movers
+t the#1 wheels = English identifies the responding movers
+t the#2 creatures = English identifies the implied subject of standing
+t the#3 wheels = English identifies the responding wheels
+t the#4 creatures = English identifies the implied subject of rising
+t was = supplied copula
+
+@ 1:22
+HE: וּדְמ֞וּת עַל־רָאשֵׁ֤י הַחַיָּה֙ רָקִ֔יעַ כְּעֵ֖ין הַקֶּ֣רַח הַנּוֹרָ֑א נָט֥וּי עַל־רָאשֵׁיהֶ֖ם מִלְמָֽעְלָה׃
+TOK: 0:וּדְמ֞וּת 1:עַל־ 2:רָאשֵׁ֤י 3:הַחַיָּה֙ 4:רָקִ֔יעַ 5:כְּעֵ֖ין 6:הַקֶּ֣רַח 7:הַנּוֹרָ֑א 8:נָט֥וּי 9:עַל־ 10:רָאשֵׁיהֶ֖ם 11:מִלְמָֽעְלָה׃
+EN: Spread out above the#0 heads of#0 the#1 living creatures was the#2 likeness of#1 an awesome expanse, gleaming like crystal.
+g 0 = the#2 likeness
+g 3 = of#0 the living creatures
+g 4 = expanse
+g 7 = of#1 an awesome
+g 8 = Spread out
+g 5 = gleaming like
+g 6 = crystal
+g 9 = above
+s 11 = repeated upper location implicit after above
+g 10 = the#0 heads
+s 1 2 = repeated position of the expanse expressed once in the BSB
+t was = supplied copula
+
+@ 1:23
+HE: וְתַ֙חַת֙ הָרָקִ֔יעַ כַּנְפֵיהֶ֣ם יְשָׁר֔וֹת אִשָּׁ֖ה אֶל־אֲחוֹתָ֑הּ לְאִ֗ישׁ שְׁתַּ֤יִם מְכַסּוֹת֙ לָהֵ֔נָּה וּלְאִ֗ישׁ שְׁתַּ֤יִם מְכַסּוֹת֙ לָהֵ֔נָּה אֵ֖ת גְּוִיֹּתֵיהֶֽם׃
+TOK: 0:וְתַ֙חַת֙ 1:הָרָקִ֔יעַ 2:כַּנְפֵיהֶ֣ם 3:יְשָׁר֔וֹת 4:אִשָּׁ֖ה 5:אֶל־ 6:אֲחוֹתָ֑הּ 7:לְאִ֗ישׁ 8:שְׁתַּ֤יִם 9:מְכַסּוֹת֙ 10:לָהֵ֔נָּה 11:וּלְאִ֗ישׁ 12:שְׁתַּ֤יִם 13:מְכַסּוֹת֙ 14:לָהֵ֔נָּה 15:אֵ֖ת 16:גְּוִיֹּתֵיהֶֽם׃
+EN: And under the expanse, their wings#0 stretched out toward one#0 another. Each one#1 also had two wings#1 covering its body.
+g 0 = And under
+g 1 = the expanse
+g 2 = their wings
+g 3 = stretched out
+g 4 = one#0
+g 5 = toward
+g 6 = another
+g 16 = its body
+g 7 = Each one
+g 8 = two
+g 9 = covering
+g 10 = had
+s 11 12 13 14 = repeated wing-covering clause stated once in the BSB
+s 15 = unrendered direct-object marker
+t also = English adds the statement to the preceding wing action
+t wings#1 = supplied unit of the pair
+
+@ 1:24
+HE: וָאֶשְׁמַ֣ע אֶת־ק֣וֹל כַּנְפֵיהֶ֡ם כְּקוֹל֩ מַ֨יִם רַבִּ֤ים כְּקוֹל־שַׁדַּי֙ בְּלֶכְתָּ֔ם ק֥וֹל הֲמֻלָּ֖ה כְּק֣וֹל מַחֲנֶ֑ה בְּעָמְדָ֖ם תְּרַפֶּ֥ינָה כַנְפֵיהֶֽן׃
+TOK: 0:וָאֶשְׁמַ֣ע 1:אֶת־ 2:ק֣וֹל 3:כַּנְפֵיהֶ֡ם 4:כְּקוֹל֩ 5:מַ֨יִם 6:רַבִּ֤ים 7:כְּקוֹל־ 8:שַׁדַּי֙ 9:בְּלֶכְתָּ֔ם 10:ק֥וֹל 11:הֲמֻלָּ֖ה 12:כְּק֣וֹל 13:מַחֲנֶ֑ה 14:בְּעָמְדָ֖ם 15:תְּרַפֶּ֥ינָה 16:כַנְפֵיהֶֽן׃
+EN: When#0 the#0 creatures moved, I heard the#1 sound of#0 their#0 wings#0 like#0 the#2 roar of#1 many waters, like#1 the#3 voice of#2 the#4 Almighty, like#2 the#5 tumult of#3 an army.  When#1 they#0 stood still, they#1 lowered their#1 wings#1.
+g 0 = I heard
+g 2 = the#1 sound
+g 3 = of#0 their wings
+g 4 = like#0 the roar
+g 7 = like#1 the voice
+g 8 = of#2 the Almighty
+g 9 = When#0 + moved
+g 13 = of#3 an army
+g 14 = When#1 they stood still
+g 15 = they#1 lowered
+g 16 = their#1 wings
+g 5 = of#1 + waters
+g 6 = many
+g 10 11 = the#5 tumult
+g 12 = like#2
+s 1 = unrendered direct-object marker
+t the#0 creatures = supplied identification of the movers
+
+@ 1:25
+HE: וַיְהִי־ק֕וֹל מֵעַ֕ל לָרָקִ֖יעַ אֲשֶׁ֣ר עַל־רֹאשָׁ֑ם בְּעָמְדָּֿ֖ם תְּרַפֶּ֥ינָה כַנְפֵיהֶֽן׃
+TOK: 0:וַיְהִי־ 1:ק֕וֹל 2:מֵעַ֕ל 3:לָרָקִ֖יעַ 4:אֲשֶׁ֣ר 5:עַל־ 6:רֹאשָׁ֑ם 7:בְּעָמְדָּֿ֖ם 8:תְּרַפֶּ֥ינָה 9:כַנְפֵיהֶֽן׃
+EN: And there came a voice from above the expanse over their#0 heads as they stood still with their#1 wings lowered.
+g 0 = And there came
+g 1 = a voice
+g 2 = from above
+g 3 = the expanse
+g 6 = their#0 heads
+g 7 = as they stood still
+g 5 = over
+g 8 = with + lowered
+g 9 = their#1 wings
+s 4 = implicit relative after expanse
+
+@ 1:26
+HE: וּמִמַּ֗עַל לָרָקִ֙יעַ֙ אֲשֶׁ֣ר עַל־רֹאשָׁ֔ם כְּמַרְאֵ֥ה אֶֽבֶן־סַפִּ֖יר דְּמ֣וּת כִּסֵּ֑א וְעַל֙ דְּמ֣וּת הַכִּסֵּ֔א דְּמ֞וּת כְּמַרְאֵ֥ה אָדָ֛ם עָלָ֖יו מִלְמָֽעְלָה׃
+TOK: 0:וּמִמַּ֗עַל 1:לָרָקִ֙יעַ֙ 2:אֲשֶׁ֣ר 3:עַל־ 4:רֹאשָׁ֔ם 5:כְּמַרְאֵ֥ה 6:אֶֽבֶן־ 7:סַפִּ֖יר 8:דְּמ֣וּת 9:כִּסֵּ֑א 10:וְעַל֙ 11:דְּמ֣וּת 12:הַכִּסֵּ֔א 13:דְּמ֞וּת 14:כְּמַרְאֵ֥ה 15:אָדָ֛ם 16:עָלָ֖יו 17:מִלְמָֽעְלָה׃
+EN: Above the#0 expanse over their heads was#0 the#1 likeness of#0 a#0 throne#0 with the#2 appearance of#1 sapphire, and on the#3 throne#1 high above was#1 a#1 figure like that of#2 a#2 man.
+g 0 = Above
+g 1 = the#0 expanse
+g 3 = over
+g 4 = their heads
+g 8 = the#1 likeness
+g 9 = of#0 a throne
+g 15 = of#2 a man
+g 5 = with the appearance
+g 6 7 = of#1 sapphire
+g 10 = and on
+s 16 = resumptive location implicit after on the throne
+g 12 = the#3 throne
+g 13 = a#1 figure
+g 14 = like that
+g 17 = high above
+s 2 = implicit relative in the expanse description
+s 11 = second likeness implicit in the English throne reference
+t was#0 = supplied copula
+t was#1 = supplied copula
+
+@ 1:27
+HE: וָאֵ֣רֶא׀ כְּעֵ֣ין חַשְׁמַ֗ל כְּמַרְאֵה־אֵ֤שׁ בֵּֽית־לָהּ֙ סָבִ֔יב מִמַּרְאֵ֥ה מָתְנָ֖יו וּלְמָ֑עְלָה וּמִמַּרְאֵ֤ה מָתְנָיו֙ וּלְמַ֔טָּה רָאִ֙יתִי֙ כְּמַרְאֵה־אֵ֔שׁ וְנֹ֥גַֽהּ ל֖וֹ סָבִֽיב׃
+TOK: 0:וָאֵ֣רֶא׀ 1:כְּעֵ֣ין 2:חַשְׁמַ֗ל 3:כְּמַרְאֵה־ 4:אֵ֤שׁ 5:בֵּֽית־ 6:לָהּ֙ 7:סָבִ֔יב 8:מִמַּרְאֵ֥ה 9:מָתְנָ֖יו 10:וּלְמָ֑עְלָה 11:וּמִמַּרְאֵ֤ה 12:מָתְנָיו֙ 13:וּלְמַ֔טָּה 14:רָאִ֙יתִי֙ 15:כְּמַרְאֵה־ 16:אֵ֔שׁ 17:וְנֹ֥גַֽהּ 18:ל֖וֹ 19:סָבִֽיב׃
+EN: From what#0 seemed#0 to#0 be#0 His#0 waist#0 up, I#0 saw#0 a gleam like#0 amber, with what#1 looked#0 like#1 fire#0 within it all around. And from what#2 seemed#1 to#1 be#1 His#1 waist#1 down, I#1 saw#1 what#3 looked#1 like#2 fire#1; and brilliant light surrounded Him.
+g 0 = I#0 saw
+g 5 = within
+g 6 = it
+g 7 = all around
+g 14 = I#1 saw
+g 17 = and brilliant light
+g 1 = a gleam like
+g 2 = amber
+g 3 = with what looked like
+g 4 = fire#0
+g 8 = From what seemed to be
+g 9 = His#0 waist
+g 10 = up
+g 11 = And from what seemed to be
+g 12 = His#1 waist
+g 13 = down
+g 15 = what#3 looked like
+g 16 = fire#1
+g 18 = Him
+g 19 = surrounded
+
+@ 1:28
+HE: כְּמַרְאֵ֣ה הַקֶּ֡שֶׁת אֲשֶׁר֩ יִֽהְיֶ֨ה בֶעָנָ֜ן בְּי֣וֹם הַגֶּ֗שֶׁם כֵּ֣ן מַרְאֵ֤ה הַנֹּ֙גַהּ֙ סָבִ֔יב ה֕וּא מַרְאֵ֖ה דְּמ֣וּת כְּבוֹד־יְהוָ֑ה וָֽאֶרְאֶה֙ וָאֶפֹּ֣ל עַל־פָּנַ֔י וָאֶשְׁמַ֖ע ק֥וֹל מְדַבֵּֽר׃
+TOK: 0:כְּמַרְאֵ֣ה 1:הַקֶּ֡שֶׁת 2:אֲשֶׁר֩ 3:יִֽהְיֶ֨ה 4:בֶעָנָ֜ן 5:בְּי֣וֹם 6:הַגֶּ֗שֶׁם 7:כֵּ֣ן 8:מַרְאֵ֤ה 9:הַנֹּ֙גַהּ֙ 10:סָבִ֔יב 11:ה֕וּא 12:מַרְאֵ֖ה 13:דְּמ֣וּת 14:כְּבוֹד־ 15:יְהוָ֑ה 16:וָֽאֶרְאֶה֙ 17:וָאֶפֹּ֣ל 18:עַל־ 19:פָּנַ֔י 20:וָאֶשְׁמַ֖ע 21:ק֥וֹל 22:מְדַבֵּֽר׃
+EN: The appearance#0 of#0 the#0 brilliant light all around Him was#0 like that of#1 a#0 rainbow in a#1 cloud on a#2 rainy day. This was#1 the#1 appearance#1 of#2 the#2 likeness of#3 the#3 glory of#4 the#4 LORD. And when I#0 saw it, I#1 fell facedown and heard a#3 voice speaking.
+g 4 = in a cloud
+g 5 = on + day
+g 6 = a#2 rainy
+g 9 = of#0 the brilliant light
+g 11 = This
+g 12 = the#1 appearance
+g 13 = of#2 the likeness
+g 14 = of#3 the glory
+g 15 = of#4 the LORD
+g 16 = And when I saw it
+g 17 = I#1 fell
+g 20 = and heard
+g 21 = a#3 voice
+g 22 = speaking
+g 0 7 = like that
+g 1 = of#1 a rainbow
+g 8 = The appearance
+g 10 = all around
+g 18 19 = facedown
+s 2 3 = Hebrew relative existence clause implicit in the rainbow comparison
+t Him = supplied object of around
+t was#0 = supplied copula
+t was#1 = supplied copula

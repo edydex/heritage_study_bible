@@ -1,0 +1,574 @@
+# Old Testament BSB review: 1 Samuel 12
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 12:1
+HE: וַיֹּ֤אמֶר שְׁמוּאֵל֙ אֶל־כָּל־יִשְׂרָאֵ֔ל הִנֵּה֙ שָׁמַ֣עְתִּי בְקֹֽלְכֶ֔ם לְכֹ֥ל אֲשֶׁר־אֲמַרְתֶּ֖ם לִ֑י וָאַמְלִ֥יךְ עֲלֵיכֶ֖ם מֶֽלֶךְ׃
+TOK: 0:וַיֹּ֤אמֶר 1:שְׁמוּאֵל֙ 2:אֶל־ 3:כָּל־ 4:יִשְׂרָאֵ֔ל 5:הִנֵּה֙ 6:שָׁמַ֣עְתִּי 7:בְקֹֽלְכֶ֔ם 8:לְכֹ֥ל 9:אֲשֶׁר־ 10:אֲמַרְתֶּ֖ם 11:לִ֑י 12:וָאַמְלִ֥יךְ 13:עֲלֵיכֶ֖ם 14:מֶֽלֶךְ׃
+EN: Then Samuel said#0 to#0 all#0 Israel, “I#0 have#0 listened to#1 your voice in all#1 that you#0 have#1 said#1 to#2 me, and I#1 have#2 set over you#1 a king.
+g 0 = Then + said#0
+g 1 = Samuel
+g 2 = to#0
+g 3 = all#0
+g 4 = Israel
+g 6 = I#0 have listened
+g 7 = to#1 your voice
+g 8 = in all
+g 11 = to#2 me
+g 12 = and I have set
+g 13 = over you
+g 14 = a king
+g 9 = that
+g 10 = you#0 have said
+s 5 = BSB leaves the attention marker implicit.
+
+@ 12:2
+HE: וְעַתָּ֞ה הִנֵּ֥ה הַמֶּ֣לֶךְ׀ מִתְהַלֵּ֣ךְ לִפְנֵיכֶ֗ם וַאֲנִי֙ זָקַ֣נְתִּי וָשַׂ֔בְתִּי וּבָנַ֖י הִנָּ֣ם אִתְּכֶ֑ם וַאֲנִי֙ הִתְהַלַּ֣כְתִּי לִפְנֵיכֶ֔ם מִנְּעֻרַ֖י עַד־הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וְעַתָּ֞ה 1:הִנֵּ֥ה 2:הַמֶּ֣לֶךְ׀ 3:מִתְהַלֵּ֣ךְ 4:לִפְנֵיכֶ֗ם 5:וַאֲנִי֙ 6:זָקַ֣נְתִּי 7:וָשַׂ֔בְתִּי 8:וּבָנַ֖י 9:הִנָּ֣ם 10:אִתְּכֶ֑ם 11:וַאֲנִי֙ 12:הִתְהַלַּ֣כְתִּי 13:לִפְנֵיכֶ֔ם 14:מִנְּעֻרַ֖י 15:עַד־ 16:הַיּ֥וֹם 17:הַזֶּֽה׃
+EN: Now here#0 is the king walking before#0 you#0, and#0 I#0 am old and#1 gray, and#2 my#0 sons are here#1 with you#1. I#1 have walked before#1 you#2 from my#1 youth until this day.
+g 0 = Now
+g 2 = the king
+g 3 = walking
+g 4 = before#0 you
+g 5 = and#0 I
+g 6 = am old
+g 7 = and#1 gray
+g 8 = and#2 my sons
+g 10 = with you
+g 11 = I#1
+g 12 = have walked
+g 13 = before#1 you
+g 14 = from my youth
+g 15 = until
+g 16 = day
+g 17 = this
+g 1 = here#0
+g 9 = here#1
+t is = BSB supplies the copula with the first attention marker.
+t are = BSB supplies the copula before the second here.
+
+@ 12:3
+HE: הִנְנִ֣י עֲנ֣וּ בִי֩ נֶ֨גֶד יְהוָ֜ה וְנֶ֣גֶד מְשִׁיח֗וֹ אֶת־שׁוֹר֩׀ מִ֨י לָקַ֜חְתִּי וַחֲמ֧וֹר מִ֣י לָקַ֗חְתִּי וְאֶת־מִ֤י עָשַׁ֙קְתִּי֙ אֶת־מִ֣י רַצּ֔וֹתִי וּמִיַּד־מִי֙ לָקַ֣חְתִּי כֹ֔פֶר וְאַעְלִ֥ים עֵינַ֖י בּ֑וֹ וְאָשִׁ֖יב לָכֶֽם׃
+TOK: 0:הִנְנִ֣י 1:עֲנ֣וּ 2:בִי֩ 3:נֶ֨גֶד 4:יְהוָ֜ה 5:וְנֶ֣גֶד 6:מְשִׁיח֗וֹ 7:אֶת־ 8:שׁוֹר֩׀ 9:מִ֨י 10:לָקַ֜חְתִּי 11:וַחֲמ֧וֹר 12:מִ֣י 13:לָקַ֗חְתִּי 14:וְאֶת־ 15:מִ֤י 16:עָשַׁ֙קְתִּי֙ 17:אֶת־ 18:מִ֣י 19:רַצּ֔וֹתִי 20:וּמִיַּד־ 21:מִי֙ 22:לָקַ֣חְתִּי 23:כֹ֔פֶר 24:וְאַעְלִ֥ים 25:עֵינַ֖י 26:בּ֑וֹ 27:וְאָשִׁ֖יב 28:לָכֶֽם׃
+EN: Here I#0 am. Bear witness against me#0 before#0 the LORD and#0 before#1 His anointed: Whose ox or#0 donkey have#0 I#1 taken? Whom have#1 I#2 cheated or#1 oppressed? From whose hand have#2 I#3 accepted a bribe and#1 closed my eyes? Tell me#1, and#2 I#4 will restore it to you.”
+g 1 = Bear witness
+g 2 = against me
+g 3 = before#0
+g 4 = the LORD
+g 5 = and#0 before
+g 6 = His anointed
+g 8 = ox
+g 9 = Whose
+g 10 = have#0 I taken
+g 11 = or#0 donkey
+g 22 = have#2 I accepted
+g 23 = a bribe
+g 24 = and#1 closed
+g 25 = my eyes
+g 27 = and#2 I will restore
+g 28 = to you
+g 0 = Here I
+g 15 = Whom
+g 16 = have#1 I cheated
+g 14 = or#1
+g 19 = oppressed
+g 20 = From + hand
+g 21 = whose
+s 7 17 = Direct-object markers.
+s 12 13 = BSB joins the donkey question to the first question using one possessive interrogative and one verb.
+s 18 = BSB gives the repeated interrogative only once before the paired verbs.
+s 26 = BSB leaves the causal prepositional pronoun implicit in the expression for shutting one's eyes.
+t am = BSB supplies the copula with the attention marker.
+t Tell me = BSB adds a request before the promise of restitution.
+t it = BSB supplies the object of restore from the question about a bribe.
+
+@ 12:4
+HE: וַיֹּ֣אמְר֔וּ לֹ֥א עֲשַׁקְתָּ֖נוּ וְלֹ֣א רַצּוֹתָ֑נוּ וְלֹֽא־לָקַ֥חְתָּ מִיַּד־אִ֖ישׁ מְאֽוּמָה׃
+TOK: 0:וַיֹּ֣אמְר֔וּ 1:לֹ֥א 2:עֲשַׁקְתָּ֖נוּ 3:וְלֹ֣א 4:רַצּוֹתָ֑נוּ 5:וְלֹֽא־ 6:לָקַ֥חְתָּ 7:מִיַּד־ 8:אִ֖ישׁ 9:מְאֽוּמָה׃
+EN: “You have#0 not wronged us#0 or oppressed us#1,” they replied, “nor have#1 you taken anything from the hand of man.”
+g 0 = they replied
+g 3 = or
+g 4 = oppressed us
+g 5 = nor
+g 6 = have#1 you taken
+g 7 = from the hand
+g 8 = of man
+g 9 = anything
+g 1 = not
+g 2 = You have + wronged us
+
+@ 12:5
+HE: וַיֹּ֨אמֶר אֲלֵיהֶ֜ם עֵ֧ד יְהוָ֣ה בָּכֶ֗ם וְעֵ֤ד מְשִׁיחוֹ֙ הַיּ֣וֹם הַזֶּ֔ה כִּ֣י לֹ֧א מְצָאתֶ֛ם בְּיָדִ֖י מְא֑וּמָה וַיֹּ֖אמֶר עֵֽד׃
+TOK: 0:וַיֹּ֨אמֶר 1:אֲלֵיהֶ֜ם 2:עֵ֧ד 3:יְהוָ֣ה 4:בָּכֶ֗ם 5:וְעֵ֤ד 6:מְשִׁיחוֹ֙ 7:הַיּ֣וֹם 8:הַזֶּ֔ה 9:כִּ֣י 10:לֹ֧א 11:מְצָאתֶ֛ם 12:בְּיָדִ֖י 13:מְא֑וּמָה 14:וַיֹּ֖אמֶר 15:עֵֽד׃
+EN: Samuel said to them, “The LORD is#0 a#0 witness#0 against you#0, and His anointed is#1 a#1 witness#1 today, that you#1 have not found anything in my hand.”  “He is#2 a#2 witness#2,” they replied.
+g 1 = to them
+g 2 = a#0 witness
+g 3 = The LORD
+g 4 = against you
+g 5 = and + a#1 witness
+g 6 = His anointed
+g 9 = that
+g 12 = in my hand
+g 13 = anything
+g 14 = they replied
+g 0 = said
+g 7 8 = today
+g 10 = not
+g 11 = you#1 have + found
+g 15 = a#2 witness
+t Samuel = BSB names the speaker from the earlier context.
+t is#0 = BSB supplies the copula in the LORD clause.
+t is#1 = BSB supplies the copula in the anointed clause.
+t He is = BSB supplies a subject and copula in the response.
+
+@ 12:6
+HE: וַיֹּ֥אמֶר שְׁמוּאֵ֖ל אֶל־הָעָ֑ם יְהוָ֗ה אֲשֶׁ֤ר עָשָׂה֙ אֶת־מֹשֶׁ֣ה וְאֶֽת־אַהֲרֹ֔ן וַאֲשֶׁ֧ר הֶעֱלָ֛ה אֶת־אֲבֹתֵיכֶ֖ם מֵאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וַיֹּ֥אמֶר 1:שְׁמוּאֵ֖ל 2:אֶל־ 3:הָעָ֑ם 4:יְהוָ֗ה 5:אֲשֶׁ֤ר 6:עָשָׂה֙ 7:אֶת־ 8:מֹשֶׁ֣ה 9:וְאֶֽת־ 10:אַהֲרֹ֔ן 11:וַאֲשֶׁ֧ר 12:הֶעֱלָ֛ה 13:אֶת־ 14:אֲבֹתֵיכֶ֖ם 15:מֵאֶ֥רֶץ 16:מִצְרָֽיִם׃
+EN: Then Samuel said to the#0 people, “The LORD is the#1 One who#0 appointed Moses and#0 Aaron, and#1 who#1 brought your fathers up out of#0 the#2 land of#1 Egypt.
+g 0 = Then + said
+g 1 = Samuel
+g 2 = to
+g 3 = the#0 people
+g 4 = The LORD
+g 6 = appointed
+g 8 = Moses
+g 9 = and#0
+g 10 = Aaron
+g 11 = and#1 who
+g 15 = out of the land
+g 16 = of#1 Egypt
+g 5 = the#1 One who
+g 12 = brought + up
+g 14 = your fathers
+s 7 13 = Direct-object markers.
+t is = BSB supplies the copula before the relative construction.
+
+@ 12:7
+HE: וְעַתָּ֗ה הִֽתְיַצְּב֛וּ וְאִשָּׁפְטָ֥ה אִתְּכֶ֖ם לִפְנֵ֣י יְהוָ֑ה אֵ֚ת כָּל־צִדְק֣וֹת יְהוָ֔ה אֲשֶׁר־עָשָׂ֥ה אִתְּכֶ֖ם וְאֶת־אֲבוֹתֵיכֶֽם׃
+TOK: 0:וְעַתָּ֗ה 1:הִֽתְיַצְּב֛וּ 2:וְאִשָּׁפְטָ֥ה 3:אִתְּכֶ֖ם 4:לִפְנֵ֣י 5:יְהוָ֑ה 6:אֵ֚ת 7:כָּל־ 8:צִדְק֣וֹת 9:יְהוָ֔ה 10:אֲשֶׁר־ 11:עָשָׂ֥ה 12:אִתְּכֶ֖ם 13:וְאֶת־ 14:אֲבוֹתֵיכֶֽם׃
+EN: Now present yourselves, so that I may confront you#0 before the#0 LORD with all the#1 righteous acts He has done for you#1 and your fathers.
+g 0 = Now
+g 1 = present yourselves
+g 3 = you#0
+g 4 = before
+g 5 = the#0 LORD
+g 8 = the#1 righteous acts
+g 9 = He
+g 11 = has done
+g 12 = for you
+g 13 = and
+g 14 = your fathers
+g 2 = so that I may confront + with
+g 7 = all
+s 6 = Direct-object marker.
+s 10 = The relative link is implicit before He has done.
+
+@ 12:8
+HE: כַּֽאֲשֶׁר־בָּ֥א יַעֲקֹ֖ב מִצְרָ֑יִם וַיִּזְעֲק֤וּ אֲבֽוֹתֵיכֶם֙ אֶל־יְהוָ֔ה וַיִּשְׁלַ֨ח יְהוָ֜ה אֶת־מֹשֶׁ֣ה וְאֶֽת־אַהֲרֹ֗ן וַיּוֹצִ֤יאוּ אֶת־אֲבֹֽתֵיכֶם֙ מִמִּצְרַ֔יִם וַיֹּשִׁב֖וּם בַּמָּק֥וֹם הַזֶּֽה׃
+TOK: 0:כַּֽאֲשֶׁר־ 1:בָּ֥א 2:יַעֲקֹ֖ב 3:מִצְרָ֑יִם 4:וַיִּזְעֲק֤וּ 5:אֲבֽוֹתֵיכֶם֙ 6:אֶל־ 7:יְהוָ֔ה 8:וַיִּשְׁלַ֨ח 9:יְהוָ֜ה 10:אֶת־ 11:מֹשֶׁ֣ה 12:וְאֶֽת־ 13:אַהֲרֹ֗ן 14:וַיּוֹצִ֤יאוּ 15:אֶת־ 16:אֲבֹֽתֵיכֶם֙ 17:מִמִּצְרַ֔יִם 18:וַיֹּשִׁב֖וּם 19:בַּמָּק֥וֹם 20:הַזֶּֽה׃
+EN: When Jacob went to#0 Egypt#0, your#0 fathers#0 cried out#0 to#1 the LORD, and#0 He sent them#0 Moses and#1 Aaron, who brought your#1 fathers#1 out#1 of Egypt#1 and#2 settled them#1 in this place.
+g 0 = When
+g 2 = Jacob
+g 4 = cried out
+g 5 = your#0 fathers
+g 6 = to#1
+g 7 = the LORD
+g 9 = He
+g 11 = Moses
+g 12 = and#1
+g 13 = Aaron
+g 16 = your#1 fathers
+g 17 = out#1 of Egypt
+g 18 = and#2 settled them
+g 19 = in + place
+g 20 = this
+g 1 = went to
+g 3 = Egypt#0
+g 8 = and#0 + sent
+g 14 = brought
+s 10 15 = Direct-object markers.
+t them#0 = BSB supplies the recipient of the sending.
+t who = BSB uses a relative connector for the bringing-out clause.
+
+@ 12:9
+HE: וַֽיִּשְׁכְּח֖וּ אֶת־יְהוָ֣ה אֱלֹהֵיהֶ֑ם וַיִּמְכֹּ֣ר אֹתָ֡ם בְּיַ֣ד סִֽיסְרָא֩ שַׂר־צְבָ֨א חָצ֜וֹר וּבְיַד־פְּלִשְׁתִּ֗ים וּבְיַד֙ מֶ֣לֶךְ מוֹאָ֔ב וַיִּֽלָּחֲמ֖וּ בָּֽם׃
+TOK: 0:וַֽיִּשְׁכְּח֖וּ 1:אֶת־ 2:יְהוָ֣ה 3:אֱלֹהֵיהֶ֑ם 4:וַיִּמְכֹּ֣ר 5:אֹתָ֡ם 6:בְּיַ֣ד 7:סִֽיסְרָא֩ 8:שַׂר־ 9:צְבָ֨א 10:חָצ֜וֹר 11:וּבְיַד־ 12:פְּלִשְׁתִּ֗ים 13:וּבְיַד֙ 14:מֶ֣לֶךְ 15:מוֹאָ֔ב 16:וַיִּֽלָּחֲמ֖וּ 17:בָּֽם׃
+EN: But they forgot the#0 LORD their God, and#0 He sold them#0 into#0 the#1 hand of#0 Sisera the#2 commander of#1 the#3 army of#2 Hazor, and#1 into#1 the#4 hands of#3 the#5 Philistines and#2 the#6 king of#4 Moab, who fought against them#1.
+g 0 = But they forgot
+g 2 = the#0 LORD
+g 3 = their God
+g 4 = and#0 He sold
+g 5 = them#0
+g 6 = into#0 the hand
+g 7 = of#0 Sisera
+g 8 = the#2 commander
+g 9 = of#1 the army
+g 10 = of#2 Hazor
+g 11 = and#1 into the hands
+g 12 = of#3 the Philistines
+g 13 = and#2
+g 14 = the#6 king
+g 15 = of#4 Moab
+g 17 = against them
+g 16 = fought
+s 1 = Direct-object marker.
+t who = BSB recasts the coordinated clause with a relative connector.
+
+@ 12:10
+HE: וַיִּזְעֲק֤וּ אֶל־יְהוָה֙ ויאמר חָטָ֔אנוּ כִּ֤י עָזַ֙בְנוּ֙ אֶת־יְהוָ֔ה וַנַּעֲבֹ֥ד אֶת־הַבְּעָלִ֖ים וְאֶת־הָעַשְׁתָּר֑וֹת וְעַתָּ֗ה הַצִּילֵ֛נוּ מִיַּ֥ד אֹיְבֵ֖ינוּ וְנַעַבְדֶֽךָּ׃
+TOK: 0:וַיִּזְעֲק֤וּ 1:אֶל־ 2:יְהוָה֙ 3:ויאמר 4:חָטָ֔אנוּ 5:כִּ֤י 6:עָזַ֙בְנוּ֙ 7:אֶת־ 8:יְהוָ֔ה 9:וַנַּעֲבֹ֥ד 10:אֶת־ 11:הַבְּעָלִ֖ים 12:וְאֶת־ 13:הָעַשְׁתָּר֑וֹת 14:וְעַתָּ֗ה 15:הַצִּילֵ֛נוּ 16:מִיַּ֥ד 17:אֹיְבֵ֖ינוּ 18:וְנַעַבְדֶֽךָּ׃
+EN: Then they cried out to the#0 LORD#0 and#0 said, ‘We have#0 sinned, for we#0 have#1 forsaken the#1 LORD#1 and#1 served the#2 Baals and#2 Ashtoreths. Now deliver us from the#3 hands of our enemies, that we#1 may serve You.’
+g 0 = Then they cried out
+g 1 = to
+g 2 = the#0 LORD
+g 4 = We have sinned
+g 5 = for
+g 6 = we#0 have forsaken
+g 8 = the#1 LORD
+g 9 = and#1 served
+g 11 = the#2 Baals
+g 12 = and#2
+g 13 = Ashtoreths
+g 14 = Now
+g 15 = deliver us
+g 16 = from the hands
+g 17 = of our enemies
+g 18 = that we may serve You
+g 3 = and#0 said // Written ויאמר; read וַיֹּאמְרוּ, consistent with the plural speaker in the BSB context.
+s 7 10 = Direct-object markers.
+
+@ 12:11
+HE: וַיִּשְׁלַ֤ח יְהוָה֙ אֶת־יְרֻבַּ֣עַל וְאֶת־בְּדָ֔ן וְאֶת־יִפְתָּ֖ח וְאֶת־שְׁמוּאֵ֑ל וַיַּצֵּ֨ל אֶתְכֶ֜ם מִיַּ֤ד אֹֽיְבֵיכֶם֙ מִסָּבִ֔יב וַתֵּשְׁב֖וּ בֶּֽטַח׃
+TOK: 0:וַיִּשְׁלַ֤ח 1:יְהוָה֙ 2:אֶת־ 3:יְרֻבַּ֣עַל 4:וְאֶת־ 5:בְּדָ֔ן 6:וְאֶת־ 7:יִפְתָּ֖ח 8:וְאֶת־ 9:שְׁמוּאֵ֑ל 10:וַיַּצֵּ֨ל 11:אֶתְכֶ֜ם 12:מִיַּ֤ד 13:אֹֽיְבֵיכֶם֙ 14:מִסָּבִ֔יב 15:וַתֵּשְׁב֖וּ 16:בֶּֽטַח׃
+EN: So the#0 LORD sent Jerubbaal, Barak, Jephthah, and#0 Samuel, and#1 He delivered you#0 from the#1 hands of your enemies on every side, and#2 you#1 dwelt securely.
+g 0 = So + sent
+g 1 = the#0 LORD
+g 3 = Jerubbaal
+g 7 = Jephthah
+g 8 = and#0
+g 9 = Samuel
+g 10 = and#1 He delivered
+g 11 = you#0
+g 12 = from the hands
+g 13 = of your enemies
+g 14 = on every side
+g 15 = and#2 you dwelt
+g 16 = securely
+s 2 4 6 = Direct-object markers, with BSB leaving the early list conjunctions implicit.
+s 5 = The installed Hebrew has Bedan at 1sam-12-11a (rule 12).
+t Barak = BSB follows the Septuagint and Syriac at 1sam-12-11a (rule 12).
+
+@ 12:12
+HE: וַתִּרְא֗וּ כִּֽי־נָחָ֞שׁ מֶ֣לֶךְ בְּנֵֽי־עַמּוֹן֮ בָּ֣א עֲלֵיכֶם֒ וַתֹּ֣אמְרוּ לִ֔י לֹ֕א כִּי־מֶ֖לֶךְ יִמְלֹ֣ךְ עָלֵ֑ינוּ וַיהוָ֥ה אֱלֹהֵיכֶ֖ם מַלְכְּכֶֽם׃
+TOK: 0:וַתִּרְא֗וּ 1:כִּֽי־ 2:נָחָ֞שׁ 3:מֶ֣לֶךְ 4:בְּנֵֽי־ 5:עַמּוֹן֮ 6:בָּ֣א 7:עֲלֵיכֶם֒ 8:וַתֹּ֣אמְרוּ 9:לִ֔י 10:לֹ֕א 11:כִּי־ 12:מֶ֖לֶךְ 13:יִמְלֹ֣ךְ 14:עָלֵ֑ינוּ 15:וַיהוָ֥ה 16:אֱלֹהֵיכֶ֖ם 17:מַלְכְּכֶֽם׃
+EN: But when you#0 saw that Nahash king#0 of the#0 Ammonites was#0 moving against you#1, you#2 said to#0 me, ‘No, we must have a king#1 to#1 rule over us’—even though the#1 LORD your#0 God was#1 your#1 king#2.
+g 0 = But when you saw
+g 1 = that
+g 2 = Nahash
+g 3 = king#0
+g 6 = was#0 moving
+g 7 = against you
+g 8 = you#2 said
+g 9 = to#0 me
+g 10 = No
+g 14 = over us
+g 15 = even though the LORD
+g 16 = your#0 God
+g 17 = your#1 king
+g 4 5 = of the Ammonites
+g 11 = must
+g 12 = a king
+g 13 = to#1 rule
+t we = BSB supplies the group for the recast demand.
+t have = BSB builds a possessive clause out of the demand for a king to reign.
+t was#1 = BSB supplies the copula in the clause about the LORD as king.
+
+@ 12:13
+HE: וְעַתָּ֗ה הִנֵּ֥ה הַמֶּ֛לֶךְ אֲשֶׁ֥ר בְּחַרְתֶּ֖ם אֲשֶׁ֣ר שְׁאֶלְתֶּ֑ם וְהִנֵּ֨ה נָתַ֧ן יְהוָ֛ה עֲלֵיכֶ֖ם מֶֽלֶךְ׃
+TOK: 0:וְעַתָּ֗ה 1:הִנֵּ֥ה 2:הַמֶּ֛לֶךְ 3:אֲשֶׁ֥ר 4:בְּחַרְתֶּ֖ם 5:אֲשֶׁ֣ר 6:שְׁאֶלְתֶּ֑ם 7:וְהִנֵּ֨ה 8:נָתַ֧ן 9:יְהוָ֛ה 10:עֲלֵיכֶ֖ם 11:מֶֽלֶךְ׃
+EN: Now here is the#0 king#0 you#0 have chosen, the#1 one you#1 requested. Behold, the#2 LORD has placed a king#1 over you#2.
+g 0 = Now
+g 2 = the#0 king
+g 4 = you#0 have chosen
+g 6 = you#1 requested
+g 7 = Behold
+g 8 = has placed
+g 9 = the#2 LORD
+g 10 = over you
+g 11 = a king
+g 1 = here
+g 5 = the#1 one
+s 3 = The first relative marker is implicit in the English relative clause.
+t is = BSB supplies the copula.
+
+@ 12:14
+HE: אִם־תִּֽירְא֣וּ אֶת־יְהוָ֗ה וַעֲבַדְתֶּ֤ם אֹתוֹ֙ וּשְׁמַעְתֶּ֣ם בְּקֹל֔וֹ וְלֹ֥א תַמְר֖וּ אֶת־פִּ֣י יְהוָ֑ה וִהְיִתֶ֣ם גַּם־אַתֶּ֗ם וְגַם־הַמֶּ֙לֶךְ֙ אֲשֶׁ֣ר מָלַ֣ךְ עֲלֵיכֶ֔ם אַחַ֖ר יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:אִם־ 1:תִּֽירְא֣וּ 2:אֶת־ 3:יְהוָ֗ה 4:וַעֲבַדְתֶּ֤ם 5:אֹתוֹ֙ 6:וּשְׁמַעְתֶּ֣ם 7:בְּקֹל֔וֹ 8:וְלֹ֥א 9:תַמְר֖וּ 10:אֶת־ 11:פִּ֣י 12:יְהוָ֑ה 13:וִהְיִתֶ֣ם 14:גַּם־ 15:אַתֶּ֗ם 16:וְגַם־ 17:הַמֶּ֙לֶךְ֙ 18:אֲשֶׁ֣ר 19:מָלַ֣ךְ 20:עֲלֵיכֶ֔ם 21:אַחַ֖ר 22:יְהוָ֥ה 23:אֱלֹהֵיכֶֽם׃
+EN: If you#0 fear the#0 LORD#0 and#0 serve Him and#1 obey His voice, and#2 if#0 you#1 do not rebel against the#1 command of the#2 LORD#1, and#3 if#1 both you#2 and#4 the#3 king who reigns over you#3 follow the#4 LORD#2 your God, then all will be well.
+g 0 = If
+g 1 = you#0 fear
+g 3 = the#0 LORD
+g 4 = and#0 serve
+g 5 = Him
+g 6 = and#1 obey
+g 7 = His voice
+g 11 = the#1 command
+g 12 = of the LORD
+g 13 = and#3 if
+g 14 = both
+g 15 = you#2
+g 16 = and#4
+g 17 = the#3 king
+g 18 = who
+g 20 = over you
+g 21 = follow
+g 22 = the#4 LORD
+g 23 = your God
+g 8 = and#2 + not
+g 9 = you#1 do + rebel against
+g 19 = reigns
+s 2 10 = Direct-object markers.
+t if#0 = BSB restates the overt condition before the negated clause.
+t then all will be well = BSB supplies the consequence of the conditions it prints, as its footnote explains.
+
+@ 12:15
+HE: וְאִם־לֹ֤א תִשְׁמְעוּ֙ בְּק֣וֹל יְהוָ֔ה וּמְרִיתֶ֖ם אֶת־פִּ֣י יְהוָ֑ה וְהָיְתָ֧ה יַד־יְהוָ֛ה בָּכֶ֖ם וּבַאֲבֹתֵיכֶֽם׃
+TOK: 0:וְאִם־ 1:לֹ֤א 2:תִשְׁמְעוּ֙ 3:בְּק֣וֹל 4:יְהוָ֔ה 5:וּמְרִיתֶ֖ם 6:אֶת־ 7:פִּ֣י 8:יְהוָ֑ה 9:וְהָיְתָ֧ה 10:יַד־ 11:יְהוָ֛ה 12:בָּכֶ֖ם 13:וּבַאֲבֹתֵיכֶֽם׃
+EN: But if you#0 disobey the#0 LORD#0 and rebel against#0 His command, then the#1 hand of the#2 LORD#1 will be against#1 you#1 as it was against#2 your fathers.
+g 0 = But if
+g 4 = the#0 LORD
+g 7 = command
+g 9 = then + will be
+g 10 = the#1 hand
+g 11 = of the LORD
+g 12 = against#1 you
+g 13 = as + against#2 your fathers
+g 1 2 = you#0 disobey
+g 5 = and rebel against
+g 8 = His // BSB uses a possessive pronoun for the written divine name.
+s 3 = The voice idiom is implicit in disobey.
+s 6 = Direct-object marker.
+t it was = BSB supplies the predicate of the comparison.
+
+@ 12:16
+HE: גַּם־עַתָּה֙ הִתְיַצְּב֣וּ וּרְא֔וּ אֶת־הַדָּבָ֥ר הַגָּד֖וֹל הַזֶּ֑ה אֲשֶׁ֣ר יְהוָ֔ה עֹשֶׂ֖ה לְעֵינֵיכֶֽם׃
+TOK: 0:גַּם־ 1:עַתָּה֙ 2:הִתְיַצְּב֣וּ 3:וּרְא֔וּ 4:אֶת־ 5:הַדָּבָ֥ר 6:הַגָּד֖וֹל 7:הַזֶּ֑ה 8:אֲשֶׁ֣ר 9:יְהוָ֔ה 10:עֹשֶׂ֖ה 11:לְעֵינֵיכֶֽם׃
+EN: Now, therefore, stand and see this great thing that the LORD will do before your eyes.
+g 0 = therefore
+g 1 = Now
+g 3 = and see
+g 5 = thing
+g 6 = great
+g 7 = this
+g 8 = that
+g 9 = the LORD
+g 10 = will do
+g 11 = before your eyes
+g 2 = stand
+s 4 = Direct-object marker.
+
+@ 12:17
+HE: הֲל֤וֹא קְצִיר־חִטִּים֙ הַיּ֔וֹם אֶקְרָא֙ אֶל־יְהוָ֔ה וְיִתֵּ֥ן קֹל֖וֹת וּמָטָ֑ר וּדְע֣וּ וּרְא֗וּ כִּֽי־רָעַתְכֶ֤ם רַבָּה֙ אֲשֶׁ֤ר עֲשִׂיתֶם֙ בְּעֵינֵ֣י יְהוָ֔ה לִשְׁא֥וֹל לָכֶ֖ם מֶֽלֶךְ׃
+TOK: 0:הֲל֤וֹא 1:קְצִיר־ 2:חִטִּים֙ 3:הַיּ֔וֹם 4:אֶקְרָא֙ 5:אֶל־ 6:יְהוָ֔ה 7:וְיִתֵּ֥ן 8:קֹל֖וֹת 9:וּמָטָ֑ר 10:וּדְע֣וּ 11:וּרְא֗וּ 12:כִּֽי־ 13:רָעַתְכֶ֤ם 14:רַבָּה֙ 15:אֲשֶׁ֤ר 16:עֲשִׂיתֶם֙ 17:בְּעֵינֵ֣י 18:יְהוָ֔ה 19:לִשְׁא֥וֹל 20:לָכֶ֖ם 21:מֶֽלֶךְ׃
+EN: Is it not the#0 wheat harvest today? I will#0 call on the#1 LORD#0 to send thunder and#0 rain, so that you#0 will#1 know and#1 see what a#0 great evil you#1 have committed in the#2 sight of the#3 LORD#1 by asking for a#1 king.”
+g 1 = harvest
+g 2 = the#0 wheat
+g 3 = today
+g 4 = I will call
+g 5 = on
+g 6 = the#1 LORD
+g 7 = to send
+g 8 = thunder
+g 9 = and#0 rain
+g 11 = and#1 see
+g 13 = evil
+g 16 = you#1 have committed
+g 17 = in the sight
+g 18 = of the LORD
+g 19 = by asking
+g 20 = for
+g 21 = a#1 king
+g 0 = not
+g 10 = so that you will know
+g 12 = what
+g 14 = a#0 great
+s 15 = BSB leaves the relative link implicit before you have committed.
+t Is it = BSB supplies the copula and its subject in the verbless question.
+
+@ 12:18
+HE: וַיִּקְרָ֤א שְׁמוּאֵל֙ אֶל־יְהוָ֔ה וַיִּתֵּ֧ן יְהוָ֛ה קֹלֹ֥ת וּמָטָ֖ר בַּיּ֣וֹם הַה֑וּא וַיִּירָ֨א כָל־הָעָ֥ם מְאֹ֛ד אֶת־יְהוָ֖ה וְאֶת־שְׁמוּאֵֽל׃
+TOK: 0:וַיִּקְרָ֤א 1:שְׁמוּאֵל֙ 2:אֶל־ 3:יְהוָ֔ה 4:וַיִּתֵּ֧ן 5:יְהוָ֛ה 6:קֹלֹ֥ת 7:וּמָטָ֖ר 8:בַּיּ֣וֹם 9:הַה֑וּא 10:וַיִּירָ֨א 11:כָל־ 12:הָעָ֥ם 13:מְאֹ֛ד 14:אֶת־ 15:יְהוָ֖ה 16:וְאֶת־ 17:שְׁמוּאֵֽל׃
+EN: So Samuel#0 called to the#0 LORD#0, and#0 on that day the#1 LORD#1 sent thunder and#1 rain.  As a result, all the#2 people greatly feared the#3 LORD#2 and#2 Samuel#1.
+g 0 = So + called
+g 1 = Samuel#0
+g 2 = to
+g 3 = the#0 LORD
+g 5 = the#1 LORD
+g 6 = thunder
+g 7 = and#1 rain
+g 8 = on + day
+g 12 = the#2 people
+g 13 = greatly
+g 15 = the#3 LORD
+g 16 = and#2
+g 17 = Samuel#1
+g 4 = and#0 + sent
+g 9 = that
+g 10 = As a result + feared
+g 11 = all
+s 14 = Direct-object marker.
+
+@ 12:19
+HE: וַיֹּאמְר֨וּ כָל־הָעָ֜ם אֶל־שְׁמוּאֵ֗ל הִתְפַּלֵּ֧ל בְּעַד־עֲבָדֶ֛יךָ אֶל־יְהוָ֥ה אֱלֹהֶ֖יךָ וְאַל־נָמ֑וּת כִּֽי־יָסַ֤פְנוּ עַל־כָּל־חַטֹּאתֵ֙ינוּ֙ רָעָ֔ה לִשְׁאֹ֥ל לָ֖נוּ מֶֽלֶךְ׃
+TOK: 0:וַיֹּאמְר֨וּ 1:כָל־ 2:הָעָ֜ם 3:אֶל־ 4:שְׁמוּאֵ֗ל 5:הִתְפַּלֵּ֧ל 6:בְּעַד־ 7:עֲבָדֶ֛יךָ 8:אֶל־ 9:יְהוָ֥ה 10:אֱלֹהֶ֖יךָ 11:וְאַל־ 12:נָמ֑וּת 13:כִּֽי־ 14:יָסַ֤פְנוּ 15:עַל־ 16:כָּל־ 17:חַטֹּאתֵ֙ינוּ֙ 18:רָעָ֔ה 19:לִשְׁאֹ֥ל 20:לָ֖נוּ 21:מֶֽלֶךְ׃
+EN: They pleaded with Samuel, “Pray to#0 the#0 LORD your#0 God for#0 your#1 servants so that we#0 will not die! For we#1 have added to#1 all our sins the#1 evil of asking for#1 a king.”
+g 0 = pleaded
+g 3 = with
+g 4 = Samuel
+g 5 = Pray
+g 6 = for#0
+g 7 = your#1 servants
+g 8 = to#0
+g 9 = the#0 LORD
+g 10 = your#0 God
+g 13 = For
+g 14 = we#1 have added
+g 15 = to#1
+g 16 = all
+g 17 = our sins
+g 18 = the#1 evil
+g 19 = of asking
+g 20 = for#1
+g 21 = a king
+g 2 = They
+g 11 = so that + not
+g 12 = we#0 will + die
+s 1 = BSB leaves the totality implicit when it uses a pronoun for the people.
+
+@ 12:20
+HE: וַיֹּ֨אמֶר שְׁמוּאֵ֤ל אֶל־הָעָם֙ אַל־תִּירָ֔אוּ אַתֶּ֣ם עֲשִׂיתֶ֔ם אֵ֥ת כָּל־הָרָעָ֖ה הַזֹּ֑את אַ֗ךְ אַל־תָּס֙וּרוּ֙ מֵאַחֲרֵ֣י יְהוָ֔ה וַעֲבַדְתֶּ֥ם אֶת־יְהוָ֖ה בְּכָל־לְבַבְכֶֽם׃
+TOK: 0:וַיֹּ֨אמֶר 1:שְׁמוּאֵ֤ל 2:אֶל־ 3:הָעָם֙ 4:אַל־ 5:תִּירָ֔אוּ 6:אַתֶּ֣ם 7:עֲשִׂיתֶ֔ם 8:אֵ֥ת 9:כָּל־ 10:הָרָעָ֖ה 11:הַזֹּ֑את 12:אַ֗ךְ 13:אַל־ 14:תָּס֙וּרוּ֙ 15:מֵאַחֲרֵ֣י 16:יְהוָ֔ה 17:וַעֲבַדְתֶּ֥ם 18:אֶת־ 19:יְהוָ֖ה 20:בְּכָל־ 21:לְבַבְכֶֽם׃
+EN: “Do not#0 be afraid,” Samuel replied. “Even though you have committed all#0 this evil, do not#1 turn aside from following the#0 LORD#0, but serve the#1 LORD#1 with all#1 your heart.
+g 0 = replied
+g 1 = Samuel
+g 4 = Do not
+g 5 = be afraid
+g 7 = have committed
+g 9 = all#0
+g 10 = evil
+g 11 = this
+g 13 = do not
+g 14 = turn aside
+g 15 = from following
+g 16 = the#0 LORD
+g 17 = but serve
+g 19 = the#1 LORD
+g 20 = with all
+g 21 = your heart
+g 6 = you
+s 2 3 = BSB leaves the recipient phrase implicit in replied.
+s 8 18 = Direct-object markers.
+s 12 = The restriction is rendered by the commands that follow.
+t Even though = BSB supplies the connective to express concessive structure.
+
+@ 12:21
+HE: וְלֹ֖א תָּס֑וּרוּ כִּ֣י׀ אַחֲרֵ֣י הַתֹּ֗הוּ אֲשֶׁ֧ר לֹֽא־יוֹעִ֛ילוּ וְלֹ֥א יַצִּ֖ילוּ כִּי־תֹ֥הוּ הֵֽמָּה׃
+TOK: 0:וְלֹ֖א 1:תָּס֑וּרוּ 2:כִּ֣י׀ 3:אַחֲרֵ֣י 4:הַתֹּ֗הוּ 5:אֲשֶׁ֧ר 6:לֹֽא־ 7:יוֹעִ֛ילוּ 8:וְלֹ֥א 9:יַצִּ֖ילוּ 10:כִּי־ 11:תֹ֥הוּ 12:הֵֽמָּה׃
+EN: Do not turn aside after worthless things that cannot profit you#0 or deliver you#1, for they are empty.
+g 0 = Do not
+g 1 = turn aside
+g 3 = after
+g 10 = for
+g 11 = empty
+g 12 = they
+g 4 = worthless things
+g 5 = that
+g 6 7 = cannot profit // BSB contracts the negation and verbal ability into cannot.
+g 8 = or
+g 9 = deliver
+s 2 = BSB attaches the explanatory phrase directly to the command.
+t you#0 = BSB supplies the object of profit.
+t you#1 = BSB supplies the object of deliver.
+t are = BSB supplies the copula before the predicate adjective.
+
+@ 12:22
+HE: כִּ֠י לֹֽא־יִטֹּ֤שׁ יְהוָה֙ אֶת־עַמּ֔וֹ בַּעֲב֖וּר שְׁמ֣וֹ הַגָּד֑וֹל כִּ֚י הוֹאִ֣יל יְהוָ֔ה לַעֲשׂ֥וֹת אֶתְכֶ֛ם ל֖וֹ לְעָֽם׃
+TOK: 0:כִּ֠י 1:לֹֽא־ 2:יִטֹּ֤שׁ 3:יְהוָה֙ 4:אֶת־ 5:עַמּ֔וֹ 6:בַּעֲב֖וּר 7:שְׁמ֣וֹ 8:הַגָּד֑וֹל 9:כִּ֚י 10:הוֹאִ֣יל 11:יְהוָ֔ה 12:לַעֲשׂ֥וֹת 13:אֶתְכֶ֛ם 14:ל֖וֹ 15:לְעָֽם׃
+EN: Indeed, for the#0 sake of His#0 great name, the#1 LORD will not abandon His#1 people, because He was pleased to make you His#2 own.
+g 0 = Indeed
+g 3 = the#1 LORD
+g 5 = His#1 people
+g 6 = for the sake
+g 9 = because
+g 10 = was pleased
+g 11 = He
+g 12 = to make
+g 13 = you
+g 1 = not
+g 2 = will + abandon
+g 7 = of + His#0 + name
+g 8 = great
+g 14 15 = His#2 own // The dative and purpose phrase are expressed as belonging to the LORD.
+s 4 = Direct-object marker.
+
+@ 12:23
+HE: גַּ֣ם אָנֹכִ֗י חָלִ֤ילָה לִּי֙ מֵחֲטֹ֣א לַֽיהוָ֔ה מֵחֲדֹ֖ל לְהִתְפַּלֵּ֣ל בַּעַדְכֶ֑ם וְהוֹרֵיתִ֣י אֶתְכֶ֔ם בְּדֶ֥רֶךְ הַטּוֹבָ֖ה וְהַיְשָׁרָֽה׃
+TOK: 0:גַּ֣ם 1:אָנֹכִ֗י 2:חָלִ֤ילָה 3:לִּי֙ 4:מֵחֲטֹ֣א 5:לַֽיהוָ֔ה 6:מֵחֲדֹ֖ל 7:לְהִתְפַּלֵּ֣ל 8:בַּעַדְכֶ֑ם 9:וְהוֹרֵיתִ֣י 10:אֶתְכֶ֔ם 11:בְּדֶ֥רֶךְ 12:הַטּוֹבָ֖ה 13:וְהַיְשָׁרָֽה׃
+EN: As for#0 me#0, far be it from me#1 that I#0 should sin against the#0 LORD by ceasing to#0 pray for#1 you#0. And I#1 will continue to#1 teach you#1 the#1 good and right way.
+g 0 = As for
+g 1 = me#0
+g 5 = against the LORD
+g 6 = by ceasing
+g 7 = to#0 pray
+g 8 = for#1 you
+g 10 = you#1
+g 13 = and right
+g 2 = far be it
+g 3 = from me
+g 4 = that I should sin
+g 9 = And I will + to#1 teach
+g 11 = the#1 + way
+g 12 = good
+t continue = BSB makes the continuation of teaching explicit.
+
+@ 12:24
+HE: אַ֣ךְ׀ יְר֣אוּ אֶת־יְהוָ֗ה וַעֲבַדְתֶּ֥ם אֹת֛וֹ בֶּאֱמֶ֖ת בְּכָל־לְבַבְכֶ֑ם כִּ֣י רְא֔וּ אֵ֥ת אֲשֶׁר־הִגְדִּ֖ל עִמָּכֶֽם׃
+TOK: 0:אַ֣ךְ׀ 1:יְר֣אוּ 2:אֶת־ 3:יְהוָ֗ה 4:וַעֲבַדְתֶּ֥ם 5:אֹת֛וֹ 6:בֶּאֱמֶ֖ת 7:בְּכָל־ 8:לְבַבְכֶ֑ם 9:כִּ֣י 10:רְא֔וּ 11:אֵ֥ת 12:אֲשֶׁר־ 13:הִגְדִּ֖ל 14:עִמָּכֶֽם׃
+EN: Above all#0, fear the LORD and serve Him faithfully with all#1 your heart; consider what great things He has done for you.
+g 0 = Above all
+g 1 = fear
+g 3 = the LORD
+g 4 = and serve
+g 5 = Him
+g 6 = faithfully
+g 7 = with all
+g 8 = your heart
+g 10 = consider
+g 12 = what
+g 13 = great things He has done
+g 14 = for you
+s 2 11 = Direct-object markers.
+s 9 = BSB leaves the explanatory connective implicit before consider.
+
+@ 12:25
+HE: וְאִם־הָרֵ֖עַ תָּרֵ֑עוּ גַּם־אַתֶּ֥ם גַּֽם־מַלְכְּכֶ֖ם תִּסָּפֽוּ׃
+TOK: 0:וְאִם־ 1:הָרֵ֖עַ 2:תָּרֵ֑עוּ 3:גַּם־ 4:אַתֶּ֥ם 5:גַּֽם־ 6:מַלְכְּכֶ֖ם 7:תִּסָּפֽוּ׃
+EN: But if you#0 persist in doing evil, both you#1 and your king will be swept away.”
+g 0 = But if
+g 1 2 = you#0 persist in doing evil
+g 3 = both
+g 4 = you#1
+g 5 = and
+g 6 = your king
+g 7 = will be swept away

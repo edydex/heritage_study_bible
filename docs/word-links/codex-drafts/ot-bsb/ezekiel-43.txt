@@ -1,0 +1,576 @@
+# Old Testament BSB review: Ezekiel 43
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 43:1
+HE: וַיּוֹלִכֵ֖נִי אֶל־הַשָּׁ֑עַר שַׁ֕עַר אֲשֶׁ֥ר פֹּנֶ֖ה דֶּ֥רֶךְ הַקָּדִֽים׃
+TOK: 0:וַיּוֹלִכֵ֖נִי 1:אֶל־ 2:הַשָּׁ֑עַר 3:שַׁ֕עַר 4:אֲשֶׁ֥ר 5:פֹּנֶ֖ה 6:דֶּ֥רֶךְ 7:הַקָּדִֽים׃
+EN: Then the#0 man brought me back to the#1 gate that faces east,
+g 2 = the#1 gate
+g 4 = that
+g 5 = faces
+g 7 = east
+g 0 = Then the man brought me back
+g 1 = to
+s 3 = The repeated gate noun is implicit after the first gate noun.
+s 6 = The direction noun is implicit before east.
+
+@ 43:2
+HE: וְהִנֵּ֗ה כְּבוֹד֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל בָּ֖א מִדֶּ֣רֶךְ הַקָּדִ֑ים וְקוֹל֗וֹ כְּקוֹל֙ מַ֣יִם רַבִּ֔ים וְהָאָ֖רֶץ הֵאִ֥ירָה מִכְּבֹדֽוֹ׃
+TOK: 0:וְהִנֵּ֗ה 1:כְּבוֹד֙ 2:אֱלֹהֵ֣י 3:יִשְׂרָאֵ֔ל 4:בָּ֖א 5:מִדֶּ֣רֶךְ 6:הַקָּדִ֑ים 7:וְקוֹל֗וֹ 8:כְּקוֹל֙ 9:מַ֣יִם 10:רַבִּ֔ים 11:וְהָאָ֖רֶץ 12:הֵאִ֥ירָה 13:מִכְּבֹדֽוֹ׃
+EN: and#0 I saw the#0 glory#0 of#0 the#1 God of#1 Israel coming from the#2 east. His#0 voice was like the#3 roar of#2 many waters, and#1 the#4 earth shone with His#1 glory#1.
+g 0 = and#0 I saw
+g 1 = the#0 glory
+g 2 = of#0 the God
+g 3 = of#1 Israel
+g 4 = coming
+g 5 = from
+g 6 = the#2 east
+g 8 = like the roar
+g 11 = and#1 the earth
+g 12 = shone
+g 13 = with His glory
+g 7 = His#0 voice
+g 9 = of#2 + waters
+g 10 = many
+t was = English supplies the comparison copula.
+
+@ 43:3
+HE: וּכְמַרְאֵ֨ה הַמַּרְאֶ֜ה אֲשֶׁ֣ר רָאִ֗יתִי כַּמַּרְאֶ֤ה אֲשֶׁר־רָאִ֙יתִי֙ בְּבֹאִי֙ לְשַׁחֵ֣ת אֶת־הָעִ֔יר וּמַרְא֕וֹת כַּמַּרְאֶ֕ה אֲשֶׁ֥ר רָאִ֖יתִי אֶל־נְהַר־כְּבָ֑ר וָאֶפֹּ֖ל אֶל־פָּנָֽי׃
+TOK: 0:וּכְמַרְאֵ֨ה 1:הַמַּרְאֶ֜ה 2:אֲשֶׁ֣ר 3:רָאִ֗יתִי 4:כַּמַּרְאֶ֤ה 5:אֲשֶׁר־ 6:רָאִ֙יתִי֙ 7:בְּבֹאִי֙ 8:לְשַׁחֵ֣ת 9:אֶת־ 10:הָעִ֔יר 11:וּמַרְא֕וֹת 12:כַּמַּרְאֶ֕ה 13:אֲשֶׁ֥ר 14:רָאִ֖יתִי 15:אֶל־ 16:נְהַר־ 17:כְּבָ֑ר 18:וָאֶפֹּ֖ל 19:אֶל־ 20:פָּנָֽי׃
+EN: The vision#0 I#0 saw was like#0 the#0 vision#1 I#1 had#0 seen#0 when He came to destroy the#1 city and like#1 the#2 visions I#2 had#1 seen#1 by the#3 River Kebar. I#3 fell facedown,
+g 3 = I#0 saw
+g 6 = I#1 had seen
+g 8 = to destroy
+g 10 = the#1 city
+g 14 = I#2 had seen
+g 15 = by
+g 16 = the#3 River
+g 17 = Kebar
+g 18 = I#3 fell
+g 0 = like#0
+g 1 = The vision
+g 4 = the#0 vision
+g 11 = and + the#2 visions
+g 12 = like#1
+g 19 20 = facedown
+s 2 5 13 = English leaves the relative pronouns implicit after the visions.
+s 7 = Exact 26c8g has the first-person I came. The BSB footnotes Hebrew manuscripts and the Vulgate for the third person.
+s 9 = The object marker has no English counterpart.
+t was = English supplies the comparison copula.
+t when He came = BSB follows some Hebrew manuscripts and the Vulgate for the third-person coming.
+
+@ 43:4
+HE: וּכְב֥וֹד יְהוָ֖ה בָּ֣א אֶל־הַבָּ֑יִת דֶּ֣רֶךְ שַׁ֔עַר אֲשֶׁ֥ר פָּנָ֖יו דֶּ֥רֶךְ הַקָּדִֽים׃
+TOK: 0:וּכְב֥וֹד 1:יְהוָ֖ה 2:בָּ֣א 3:אֶל־ 4:הַבָּ֑יִת 5:דֶּ֣רֶךְ 6:שַׁ֔עַר 7:אֲשֶׁ֥ר 8:פָּנָ֖יו 9:דֶּ֥רֶךְ 10:הַקָּדִֽים׃
+EN: and the#0 glory of the#1 LORD entered the#2 temple through the#3 gate facing east.
+g 0 = and the glory
+g 1 = of the LORD
+g 2 = entered
+g 4 = the#2 temple
+g 5 = through
+g 6 = the#3 gate
+g 8 = facing
+g 10 = east
+s 3 = English entered takes a direct object.
+s 7 = English leaves the relative pronoun implicit before facing.
+s 9 = The direction noun is implicit before east.
+
+@ 43:5
+HE: וַתִּשָּׂאֵ֣נִי ר֔וּחַ וַתְּבִיאֵ֕נִי אֶל־הֶֽחָצֵ֖ר הַפְּנִימִ֑י וְהִנֵּ֛ה מָלֵ֥א כְבוֹד־יְהוָ֖ה הַבָּֽיִת׃
+TOK: 0:וַתִּשָּׂאֵ֣נִי 1:ר֔וּחַ 2:וַתְּבִיאֵ֕נִי 3:אֶל־ 4:הֶֽחָצֵ֖ר 5:הַפְּנִימִ֑י 6:וְהִנֵּ֛ה 7:מָלֵ֥א 8:כְבוֹד־ 9:יְהוָ֖ה 10:הַבָּֽיִת׃
+EN: Then the#0 Spirit lifted me#0 up and#0 brought me#1 into the#1 inner court, and#1 the#2 glory of the#3 LORD filled the#4 temple.
+g 0 = Then + lifted me up
+g 1 = the#0 Spirit
+g 2 = and#0 brought me
+g 3 = into
+g 4 = court
+g 5 = the#1 inner
+g 7 = filled
+g 9 = of the LORD
+g 10 = the#4 temple
+g 6 = and#1 // English expresses the second clause's connection through the attention particle's waw.
+g 8 = the#2 glory
+
+@ 43:6
+HE: וָאֶשְׁמַ֛ע מִדַּבֵּ֥ר אֵלַ֖י מֵהַבָּ֑יִת וְאִ֕ישׁ הָיָ֥ה עֹמֵ֖ד אֶצְלִֽי׃
+TOK: 0:וָאֶשְׁמַ֛ע 1:מִדַּבֵּ֥ר 2:אֵלַ֖י 3:מֵהַבָּ֑יִת 4:וְאִ֕ישׁ 5:הָיָ֥ה 6:עֹמֵ֖ד 7:אֶצְלִֽי׃
+EN: While the#0 man was standing beside me#0, I heard someone speaking to me#1 from inside the#1 temple,
+g 0 = I heard
+g 1 = someone speaking
+g 2 = to me
+g 3 = from inside the temple
+g 4 = While the man
+g 5 = was
+g 6 = standing
+g 7 = beside me
+
+@ 43:7
+HE: וַיֹּ֣אמֶר אֵלַ֗י בֶּן־אָדָם֙ אֶת־מְק֣וֹם כִּסְאִ֗י וְאֶת־מְקוֹם֙ כַּפּ֣וֹת רַגְלַ֔י אֲשֶׁ֧ר אֶשְׁכָּן־שָׁ֛ם בְּת֥וֹךְ בְּנֵֽי־יִשְׂרָאֵ֖ל לְעוֹלָ֑ם וְלֹ֣א יְטַמְּא֣וּ ע֣וֹד בֵּֽית־יִ֠שְׂרָאֵל שֵׁ֣ם קָדְשִׁ֞י הֵ֤מָּה וּמַלְכֵיהֶם֙ בִּזְנוּתָ֔ם וּבְפִגְרֵ֥י מַלְכֵיהֶ֖ם בָּמוֹתָֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֗י 2:בֶּן־ 3:אָדָם֙ 4:אֶת־ 5:מְק֣וֹם 6:כִּסְאִ֗י 7:וְאֶת־ 8:מְקוֹם֙ 9:כַּפּ֣וֹת 10:רַגְלַ֔י 11:אֲשֶׁ֧ר 12:אֶשְׁכָּן־ 13:שָׁ֛ם 14:בְּת֥וֹךְ 15:בְּנֵֽי־ 16:יִשְׂרָאֵ֖ל 17:לְעוֹלָ֑ם 18:וְלֹ֣א 19:יְטַמְּא֣וּ 20:ע֣וֹד 21:בֵּֽית־ 22:יִ֠שְׂרָאֵל 23:שֵׁ֣ם 24:קָדְשִׁ֞י 25:הֵ֤מָּה 26:וּמַלְכֵיהֶם֙ 27:בִּזְנוּתָ֔ם 28:וּבְפִגְרֵ֥י 29:מַלְכֵיהֶ֖ם 30:בָּמוֹתָֽם׃
+EN: and#0 He said to me, “Son of#0 man, this is the#0 place#0 of#1 My#0 throne and#1 the#1 place#1 for#0 the#2 soles of#2 My#1 feet, where I will#0 dwell among the#3 Israelites forever. The house of#3 Israel will#1 never again defile My#2 holy name—neither they nor their#0 kings#0—by#0 their#1 prostitution and#2 by#1 the#4 funeral offerings for#1 their#2 kings#1 at their#3 deaths.
+g 0 = and#0 He said
+g 1 = to me
+g 2 = Son
+g 3 = of#0 man
+g 6 = of#1 My throne
+g 7 = and#1
+g 8 = the#1 place
+g 9 = for#0 the soles
+g 10 = of#2 My feet
+g 11 = where
+g 12 = I will dwell
+g 14 = among
+g 18 = will#1 never
+g 19 = defile
+g 20 = again
+g 21 = The house
+g 22 = of#3 Israel
+g 23 = name
+g 24 = My#2 holy
+g 25 = neither they
+g 26 = nor their kings
+g 27 = by#0 their prostitution
+g 28 = and#2 by the funeral offerings
+g 29 = for#1 their kings
+g 30 = at their deaths
+g 5 = the#0 place
+g 15 16 = the#3 Israelites
+g 17 = forever
+s 4 = The object marker has no English counterpart.
+s 13 = English withholds the resumptive location after the opening where.
+t this is = English supplies the subject and nominal copula.
+
+@ 43:8
+HE: בְּתִתָּ֨ם סִפָּ֜ם אֶת־סִפִּ֗י וּמְזֽוּזָתָם֙ אֵ֣צֶל מְזוּזָתִ֔י וְהַקִּ֖יר בֵּינִ֣י וּבֵֽינֵיהֶ֑ם וְטִמְּא֣וּ׀ אֶת־שֵׁ֣ם קָדְשִׁ֗י בְּתֽוֹעֲבוֹתָם֙ אֲשֶׁ֣ר עָשׂ֔וּ וָאֲכַ֥ל אֹתָ֖ם בְּאַפִּֽי׃
+TOK: 0:בְּתִתָּ֨ם 1:סִפָּ֜ם 2:אֶת־ 3:סִפִּ֗י 4:וּמְזֽוּזָתָם֙ 5:אֵ֣צֶל 6:מְזוּזָתִ֔י 7:וְהַקִּ֖יר 8:בֵּינִ֣י 9:וּבֵֽינֵיהֶ֑ם 10:וְטִמְּא֣וּ׀ 11:אֶת־ 12:שֵׁ֣ם 13:קָדְשִׁ֗י 14:בְּתֽוֹעֲבוֹתָם֙ 15:אֲשֶׁ֣ר 16:עָשׂ֔וּ 17:וָאֲכַ֥ל 18:אֹתָ֖ם 19:בְּאַפִּֽי׃
+EN: When they#0 placed their#0 threshold#0 next to My#0 threshold#1 and#0 their#1 doorposts#0 beside My#1 doorposts#1, with only a wall between Me and#1 them#0, they#1 defiled My#2 holy name by the abominations they#2 committed. Therefore I have consumed them#1 in My#3 anger.
+g 0 = When they placed
+g 1 = their#0 threshold
+g 2 = next to
+g 3 = My#0 threshold
+g 4 = and#0 their doorposts
+g 5 = beside
+g 6 = My#1 doorposts
+g 7 = with only a wall
+g 8 9 = between Me and them
+g 10 = they#1 defiled
+g 12 = name
+g 13 = My#2 holy
+g 14 = by the abominations
+g 16 = they#2 committed
+g 17 = Therefore I have consumed
+g 18 = them#1
+g 19 = in My anger
+s 11 = The object marker has no English counterpart.
+s 15 = English leaves the relative pronoun implicit.
+
+@ 43:9
+HE: עַתָּ֞ה יְרַחֲק֧וּ אֶת־זְנוּתָ֛ם וּפִגְרֵ֥י מַלְכֵיהֶ֖ם מִמֶּ֑נִּי וְשָׁכַנְתִּ֥י בְתוֹכָ֖ם לְעוֹלָֽם׃
+TOK: 0:עַתָּ֞ה 1:יְרַחֲק֧וּ 2:אֶת־ 3:זְנוּתָ֛ם 4:וּפִגְרֵ֥י 5:מַלְכֵיהֶ֖ם 6:מִמֶּ֑נִּי 7:וְשָׁכַנְתִּ֥י 8:בְתוֹכָ֖ם 9:לְעוֹלָֽם׃
+EN: Now let them#0 remove far from Me their#0 prostitution and#0 the funeral offerings for their#1 kings, and#1 I will dwell among them#1 forever.
+g 0 = Now
+g 1 = let them remove
+g 3 = their#0 prostitution
+g 4 = and#0 the funeral offerings
+g 5 = for their kings
+g 6 = far from Me
+g 7 = and#1 I will dwell
+g 8 = among them
+g 9 = forever
+s 2 = The object marker has no English counterpart.
+
+@ 43:10
+HE: אַתָּ֣ה בֶן־אָדָ֗ם הַגֵּ֤ד אֶת־בֵּֽית־יִשְׂרָאֵל֙ אֶת־הַבַּ֔יִת וְיִכָּלְמ֖וּ מֵעֲוֺנֽוֹתֵיהֶ֑ם וּמָדְד֖וּ אֶת־תָּכְנִֽית׃
+TOK: 0:אַתָּ֣ה 1:בֶן־ 2:אָדָ֗ם 3:הַגֵּ֤ד 4:אֶת־ 5:בֵּֽית־ 6:יִשְׂרָאֵל֙ 7:אֶת־ 8:הַבַּ֔יִת 9:וְיִכָּלְמ֖וּ 10:מֵעֲוֺנֽוֹתֵיהֶ֑ם 11:וּמָדְד֖וּ 12:אֶת־ 13:תָּכְנִֽית׃
+EN: As for you, son of#0 man, describe the#0 temple to the#1 people of#1 Israel, so that they may be ashamed of#2 their iniquities. Let them measure the#2 plan,
+g 0 = As for you
+g 1 = son
+g 2 = of#0 man
+g 6 = of#1 Israel
+g 9 = so that they may be ashamed
+g 10 = of#2 their iniquities
+g 11 = Let them measure
+g 13 = the#2 plan
+g 3 = describe + to
+g 5 = the#1 people
+g 8 = the#0 temple
+s 4 7 12 = The object markers have no English counterpart.
+
+@ 43:11
+HE: וְאִֽם־נִכְלְמ֞וּ מִכֹּ֣ל אֲשֶׁר־עָשׂ֗וּ צוּרַ֣ת הַבַּ֡יִת וּתְכוּנָת֡וֹ וּמוֹצָאָ֡יו וּמוֹבָאָ֣יו וְֽכָל־צֽוּרֹתָ֡ו וְאֵ֣ת כָּל־חֻקֹּתָיו֩ וְכָל־צורתי וְכָל־תורתו הוֹדַ֣ע אוֹתָ֔ם וּכְתֹ֖ב לְעֵֽינֵיהֶ֑ם וְיִשְׁמְר֞וּ אֶת־כָּל־צוּרָת֛וֹ וְאֶת־כָּל־חֻקֹּתָ֖יו וְעָשׂ֥וּ אוֹתָֽם׃
+TOK: 0:וְאִֽם־ 1:נִכְלְמ֞וּ 2:מִכֹּ֣ל 3:אֲשֶׁר־ 4:עָשׂ֗וּ 5:צוּרַ֣ת 6:הַבַּ֡יִת 7:וּתְכוּנָת֡וֹ 8:וּמוֹצָאָ֡יו 9:וּמוֹבָאָ֣יו 10:וְֽכָל־ 11:צֽוּרֹתָ֡ו 12:וְאֵ֣ת 13:כָּל־ 14:חֻקֹּתָיו֩ 15:וְכָל־ 16:צורתי 17:וְכָל־ 18:תורתו 19:הוֹדַ֣ע 20:אוֹתָ֔ם 21:וּכְתֹ֖ב 22:לְעֵֽינֵיהֶ֑ם 23:וְיִשְׁמְר֞וּ 24:אֶת־ 25:כָּל־ 26:צוּרָת֛וֹ 27:וְאֶת־ 28:כָּל־ 29:חֻקֹּתָ֖יו 30:וְעָשׂ֥וּ 31:אוֹתָֽם׃
+EN: and#0 if they#0 are ashamed of#0 all#0 they#1 have done, then make known to them#0 the#0 design#0 of#1 the#1 temple—its#0 arrangement and#1 its#1 exits and#2 entrances—its#2 whole design#1 along with all#1 its#3 statutes#0, forms, and#3 laws. Write it down in their sight, so that they#2 may#0 keep its#4 complete design#2 and#4 all#2 its#5 statutes#1 and#5 may#1 carry them#1 out.
+g 0 = and#0 if
+g 1 = they#0 are ashamed
+g 2 = of#0 all
+g 4 = they#1 have done
+g 5 = the#0 design
+g 6 = of#1 the temple
+g 7 = its#0 arrangement
+g 8 = and#1 its exits
+g 9 = and#2 entrances
+g 10 = whole
+g 11 = its#2 + design#1
+g 14 = its#3 statutes
+g 17 = and#3
+g 18 = laws
+g 19 = make known
+g 20 = to them
+g 21 = Write it down
+g 22 = in their sight
+g 23 = so that they may keep
+g 25 = complete
+g 27 = and#4
+g 28 = all#2
+g 29 = its#5 statutes
+g 12 = along with
+g 13 = all#1
+g 16 = forms
+g 26 = its#4 + design#2
+g 30 = and#5 may carry + out
+g 31 = them#1
+s 3 = English leaves the relative pronoun implicit.
+s 15 = The second all is implicit after the first all in the coordinated list.
+s 24 = The object marker has no English counterpart.
+t then = English states the transition to the result of the condition.
+
+@ 43:12
+HE: זֹ֖את תּוֹרַ֣ת הַבָּ֑יִת עַל־רֹ֣אשׁ הָ֠הָר כָּל־גְּבֻל֞וֹ סָבִ֤יב׀ סָבִיב֙ קֹ֣דֶשׁ קָדָשִׁ֔ים הִנֵּה־זֹ֖את תּוֹרַ֥ת הַבָּֽיִת׃
+TOK: 0:זֹ֖את 1:תּוֹרַ֣ת 2:הַבָּ֑יִת 3:עַל־ 4:רֹ֣אשׁ 5:הָ֠הָר 6:כָּל־ 7:גְּבֻל֞וֹ 8:סָבִ֤יב׀ 9:סָבִיב֙ 10:קֹ֣דֶשׁ 11:קָדָשִׁ֔ים 12:הִנֵּה־ 13:זֹ֖את 14:תּוֹרַ֥ת 15:הַבָּֽיִת׃
+EN: This is#0 the#0 law#0 of#0 the#1 temple#0: All its surrounding territory on top of#1 the#2 mountain will be most holy. Yes, this is#1 the#3 law#1 of#2 the#4 temple#1.
+g 0 = This
+g 1 = the#0 law
+g 2 = of#0 the temple
+g 3 = on
+g 4 = top
+g 5 = of#1 the mountain
+g 6 = All
+g 7 = its + territory
+g 8 9 = surrounding
+g 12 = Yes
+g 13 = this
+g 14 = the#3 law
+g 15 = of#2 the temple
+g 10 11 = most holy
+t will be = English supplies the first description copula.
+t is#0 = English supplies the nominal copula in the opening statement.
+t is#1 = English supplies the nominal copula in the concluding statement.
+
+@ 43:13
+HE: וְאֵ֨לֶּה מִדּ֤וֹת הַמִּזְבֵּ֙חַ֙ בָּֽאַמּ֔וֹת אַמָּ֥ה אַמָּ֖ה וָטֹ֑פַח וְחֵ֨יק הָאַמָּ֜ה וְאַמָּה־רֹ֗חַב וּגְבוּלָ֨הּ אֶל־שְׂפָתָ֤הּ סָבִיב֙ זֶ֣רֶת הָאֶחָ֔ד וְזֶ֖ה גַּ֥ב הַמִּזְבֵּֽחַ׃
+TOK: 0:וְאֵ֨לֶּה 1:מִדּ֤וֹת 2:הַמִּזְבֵּ֙חַ֙ 3:בָּֽאַמּ֔וֹת 4:אַמָּ֥ה 5:אַמָּ֖ה 6:וָטֹ֑פַח 7:וְחֵ֨יק 8:הָאַמָּ֜ה 9:וְאַמָּה־ 10:רֹ֗חַב 11:וּגְבוּלָ֨הּ 12:אֶל־ 13:שְׂפָתָ֤הּ 14:סָבִיב֙ 15:זֶ֣רֶת 16:הָאֶחָ֔ד 17:וְזֶ֖ה 18:גַּ֥ב 19:הַמִּזְבֵּֽחַ׃
+EN: These are the#0 measurements of#0 the#1 altar#0 in long cubits (a#0 cubit#0 and#0 a#1 handbreadth): Its gutter shall be a#2 cubit#1 deep and#1 a#3 cubit#2 wide, with a#4 rim of#1 one span around its edge.  And this is the#2 height of#2 the#3 altar#1:
+g 0 = These
+g 1 = the#0 measurements
+g 2 = of#0 the altar
+g 3 = in long cubits
+g 4 5 = a#0 cubit
+g 6 = and#0 a handbreadth
+g 7 = Its gutter
+g 9 = and#1 a cubit
+g 10 = wide
+g 11 = with a rim
+g 13 = its edge
+g 14 = around
+g 15 = span
+g 16 = of#1 one
+g 17 = And this
+g 18 = the#2 height
+g 19 = of#2 the altar
+g 8 = a#2 cubit
+s 12 = The direction toward the lip is implicit in the surrounding rim phrase.
+t are = English supplies the opening measurement copula.
+t shall be = English supplies the gutter copula.
+t deep = English supplies the gutter dimension.
+t is = English supplies the closing identification copula.
+
+@ 43:14
+HE: וּמֵחֵ֨יק הָאָ֜רֶץ עַד־הָעֲזָרָ֤ה הַתַּחְתּוֹנָה֙ שְׁתַּ֣יִם אַמּ֔וֹת וְרֹ֖חַב אַמָּ֣ה אֶחָ֑ת וּמֵהֳעֲזָרָ֨ה הַקְּטַנָּ֜ה עַד־הָעֲזָרָ֤ה הַגְּדוֹלָה֙ אַרְבַּ֣ע אַמּ֔וֹת וְרֹ֖חַב הָאַמָּֽה׃
+TOK: 0:וּמֵחֵ֨יק 1:הָאָ֜רֶץ 2:עַד־ 3:הָעֲזָרָ֤ה 4:הַתַּחְתּוֹנָה֙ 5:שְׁתַּ֣יִם 6:אַמּ֔וֹת 7:וְרֹ֖חַב 8:אַמָּ֣ה 9:אֶחָ֑ת 10:וּמֵהֳעֲזָרָ֨ה 11:הַקְּטַנָּ֜ה 12:עַד־ 13:הָעֲזָרָ֤ה 14:הַגְּדוֹלָה֙ 15:אַרְבַּ֣ע 16:אַמּ֔וֹת 17:וְרֹ֖חַב 18:הָאַמָּֽה׃
+EN: The#0 space#0 from#0 the#0 gutter on the#1 ground to#0 the#2 lower ledge#0 shall#0 be#0 two cubits#0, and#0 the#3 ledge#1 one#0 cubit#0 wide#0. The#1 space#1 from#1 the#4 smaller ledge#2 to#1 the#5 larger ledge#3 shall#1 be#1 four cubits#1, and#1 the#6 ledge#4 one#1 cubit#1 wide#1.
+g 1 = on the ground
+g 2 = to#0
+g 3 = ledge#0
+g 4 = the#2 lower
+g 5 = two
+g 6 = cubits#0
+g 7 = and#0 + wide#0
+g 8 = cubit#0
+g 9 = one#0
+g 10 = from#1 + ledge#2
+g 11 = the#4 smaller
+g 12 = to#1
+g 13 = ledge#3
+g 14 = the#5 larger
+g 15 = four
+g 16 = cubits#1
+g 17 = and#1 + wide#1
+g 18 = one#1 cubit
+g 0 = from#0 the gutter
+t The#0 space = English supplies the first measured extent.
+t shall#0 be = English supplies the first measurement copula.
+t the#3 ledge = English repeats the ledge as the subject of the width.
+t The#1 space = English supplies the second measured extent.
+t shall#1 be = English supplies the second measurement copula.
+t the#6 ledge = English repeats the ledge as the subject of the width.
+
+@ 43:15
+HE: וְהַֽהַרְאֵ֖ל אַרְבַּ֣ע אַמּ֑וֹת וּמֵהָאֲרִאֵ֣יל וּלְמַ֔עְלָה הַקְּרָנ֖וֹת אַרְבַּֽע׃
+TOK: 0:וְהַֽהַרְאֵ֖ל 1:אַרְבַּ֣ע 2:אַמּ֑וֹת 3:וּמֵהָאֲרִאֵ֣יל 4:וּלְמַ֔עְלָה 5:הַקְּרָנ֖וֹת 6:אַרְבַּֽע׃
+EN: The altar hearth#0 shall#0 be four#0 cubits high, and four#1 horns shall#1 project upward from the hearth#1.
+g 0 = The altar hearth
+g 1 = four#0
+g 2 = cubits
+g 3 = from the hearth
+g 5 = horns
+g 6 = four#1
+g 4 = and + upward
+t shall#0 be = English supplies the hearth copula.
+t high = English specifies the first measure's dimension.
+t shall#1 project = English supplies the horn predicate.
+
+@ 43:16
+HE: והאראיל שְׁתֵּ֤ים עֶשְׂרֵה֙ אֹ֔רֶךְ בִּשְׁתֵּ֥ים עֶשְׂרֵ֖ה רֹ֑חַב רָב֕וּעַ אֶ֖ל אַרְבַּ֥עַת רְבָעָֽיו׃
+TOK: 0:והאראיל 1:שְׁתֵּ֤ים 2:עֶשְׂרֵה֙ 3:אֹ֔רֶךְ 4:בִּשְׁתֵּ֥ים 5:עֶשְׂרֵ֖ה 6:רֹ֑חַב 7:רָב֕וּעַ 8:אֶ֖ל 9:אַרְבַּ֥עַת 10:רְבָעָֽיו׃
+EN: The altar hearth shall be square at its four corners, twelve#0 cubits#0 long and twelve#1 cubits#1 wide.
+g 0 = The altar hearth
+g 1 2 = twelve#0
+g 3 = long
+g 4 5 = twelve#1
+g 6 = wide
+g 7 = square
+g 8 = at
+g 9 = four
+g 10 = its + corners
+t shall be = English supplies the altar-hearth copula.
+t cubits#0 = English supplies the first dimension's unit.
+t and = English joins the two dimensions.
+t cubits#1 = English supplies the second dimension's unit.
+
+@ 43:17
+HE: וְהָעֲזָרָ֞ה אַרְבַּ֧ע עֶשְׂרֵ֣ה אֹ֗רֶךְ בְּאַרְבַּ֤ע עֶשְׂרֵה֙ רֹ֔חַב אֶ֖ל אַרְבַּ֣עַת רְבָעֶ֑יהָ וְהַגְּבוּל֩ סָבִ֨יב אוֹתָ֜הּ חֲצִ֣י הָאַמָּ֗ה וְהַֽחֵיק־לָ֤הּ אַמָּה֙ סָבִ֔יב וּמַעֲלֹתֵ֖הוּ פְּנ֥וֹת קָדִֽים׃
+TOK: 0:וְהָעֲזָרָ֞ה 1:אַרְבַּ֧ע 2:עֶשְׂרֵ֣ה 3:אֹ֗רֶךְ 4:בְּאַרְבַּ֤ע 5:עֶשְׂרֵה֙ 6:רֹ֔חַב 7:אֶ֖ל 8:אַרְבַּ֣עַת 9:רְבָעֶ֑יהָ 10:וְהַגְּבוּל֩ 11:סָבִ֨יב 12:אוֹתָ֜הּ 13:חֲצִ֣י 14:הָאַמָּ֗ה 15:וְהַֽחֵיק־ 16:לָ֤הּ 17:אַמָּה֙ 18:סָבִ֔יב 19:וּמַעֲלֹתֵ֖הוּ 20:פְּנ֥וֹת 21:קָדִֽים׃
+EN: The#0 ledge shall#0 also be square, fourteen#0 cubits#0 long and#0 fourteen#1 cubits#1 wide, with a#0 rim of#0 half a#1 cubit#0 and#1 a#2 gutter of#1 a#3 cubit#1 all around it. The#1 steps of#2 the altar shall#1 face east.”
+g 0 = The#0 ledge
+g 1 2 = fourteen#0
+g 3 = long
+g 4 5 = and#0 fourteen
+g 6 = wide
+g 10 = with a rim
+g 11 = all around
+g 12 = it
+g 13 = of#0 half
+g 14 = a#1 cubit
+g 15 = and#1 a gutter
+g 17 = of#1 a cubit
+g 19 = The#1 steps of the altar
+g 20 = face
+g 21 = east
+g 7 8 9 = square // Four-corner wording is expressed as the square shape.
+s 16 = English leaves the resumed possessive relation implicit in the gutter phrase.
+s 18 = The second surrounding word is implicit after the first in the rim and gutter description.
+t shall#0 also be = English supplies the measurement copula and comparison marker.
+t cubits#0 = English supplies the first dimension's unit.
+t cubits#1 = English supplies the second dimension's unit.
+t shall#1 = English supplies the future auxiliary for the orientation.
+
+@ 43:18
+HE: וַיֹּ֣אמֶר אֵלַ֗י בֶּן־אָדָם֙ כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה אֵ֚לֶּה חֻקּ֣וֹת הַמִּזְבֵּ֔חַ בְּי֖וֹם הֵעָֽשׂוֹת֑וֹ לְהַעֲל֤וֹת עָלָיו֙ עוֹלָ֔ה וְלִזְרֹ֥ק עָלָ֖יו דָּֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֗י 2:בֶּן־ 3:אָדָם֙ 4:כֹּ֤ה 5:אָמַר֙ 6:אֲדֹנָ֣י 7:יְהוִ֔ה 8:אֵ֚לֶּה 9:חֻקּ֣וֹת 10:הַמִּזְבֵּ֔חַ 11:בְּי֖וֹם 12:הֵעָֽשׂוֹת֑וֹ 13:לְהַעֲל֤וֹת 14:עָלָיו֙ 15:עוֹלָ֔ה 16:וְלִזְרֹ֥ק 17:עָלָ֖יו 18:דָּֽם׃
+EN: Then He said to me: “Son of man, this is#0 what the#0 Lord GOD says: ‘These are the#1 statutes for the#2 altar on#0 the#3 day it#0 is#1 constructed, so that burnt offerings may#0 be#0 sacrificed on#1 it#1 and blood may#1 be#1 sprinkled on#2 it#2:
+g 0 = Then He said
+g 1 = to me
+g 2 = Son
+g 3 = of man
+g 4 = this is what
+g 5 = says
+g 6 = the#0 Lord
+g 7 = GOD
+g 8 = These
+g 9 = the#1 statutes
+g 10 = for the altar
+g 11 = on#0 the day
+g 12 = it#0 is constructed
+g 14 = on#1 it
+g 17 = on#2 it
+g 13 = so that + may#0 be sacrificed
+g 15 = burnt offerings
+g 16 = and + may#1 be sprinkled
+g 18 = blood
+t are = English supplies the statute copula.
+
+@ 43:19
+HE: וְנָתַתָּ֣ה אֶל־הַכֹּהֲנִ֣ים הַלְוִיִּ֡ם אֲשֶׁ֣ר הֵם֩ מִזֶּ֨רַע צָד֜וֹק הַקְּרֹבִ֣ים אֵלַ֗י נְאֻ֛ם אֲדֹנָ֥י יְהוִ֖ה לְשָֽׁרְתֵ֑נִי פַּ֥ר בֶּן־בָּקָ֖ר לְחַטָּֽאת׃
+TOK: 0:וְנָתַתָּ֣ה 1:אֶל־ 2:הַכֹּהֲנִ֣ים 3:הַלְוִיִּ֡ם 4:אֲשֶׁ֣ר 5:הֵם֩ 6:מִזֶּ֨רַע 7:צָד֜וֹק 8:הַקְּרֹבִ֣ים 9:אֵלַ֗י 10:נְאֻ֛ם 11:אֲדֹנָ֥י 12:יְהוִ֖ה 13:לְשָֽׁרְתֵ֑נִי 14:פַּ֥ר 15:בֶּן־ 16:בָּקָ֖ר 17:לְחַטָּֽאת׃
+EN: You are#0 to#0 give a#0 young bull from the#0 herd as a#1 sin offering to#1 the#1 Levitical priests who#0 are#1 of#0 the#2 family of#1 Zadok, who#1 approach Me#0 to#2 minister before Me#1, declares the#3 Lord GOD.
+g 0 = You are to give
+g 1 = to#1
+g 2 = priests
+g 3 = the#1 Levitical
+g 4 = who#0
+g 7 = of#1 Zadok
+g 8 = who#1 approach
+g 9 = Me#0
+g 10 = declares
+g 11 = the#3 Lord
+g 12 = GOD
+g 13 = to#2 minister before Me
+g 14 = bull
+g 15 = a#0 young
+g 16 = from the herd
+g 17 = as a sin offering
+g 6 = of#0 the family
+s 5 = English leaves the subject pronoun implicit after who.
+t are#1 = English supplies the relative clause's nominal copula.
+
+@ 43:20
+HE: וְלָקַחְתָּ֣ מִדָּמ֗וֹ וְנָ֨תַתָּ֜ה עַל־אַרְבַּ֤ע קַרְנֹתָיו֙ וְאֶל־אַרְבַּע֙ פִּנּ֣וֹת הָעֲזָרָ֔ה וְאֶֽל־הַגְּב֖וּל סָבִ֑יב וְחִטֵּאתָ֥ אוֹת֖וֹ וְכִפַּרְתָּֽהוּ׃
+TOK: 0:וְלָקַחְתָּ֣ 1:מִדָּמ֗וֹ 2:וְנָ֨תַתָּ֜ה 3:עַל־ 4:אַרְבַּ֤ע 5:קַרְנֹתָיו֙ 6:וְאֶל־ 7:אַרְבַּע֙ 8:פִּנּ֣וֹת 9:הָעֲזָרָ֔ה 10:וְאֶֽל־ 11:הַגְּב֖וּל 12:סָבִ֑יב 13:וְחִטֵּאתָ֥ 14:אוֹת֖וֹ 15:וְכִפַּרְתָּֽהוּ׃
+EN: You are to take some of#0 its blood and#0 put it#0 on#0 the#0 four#0 horns of#1 the#1 altar#0, on#1 the#2 four#1 corners of#2 the#3 ledge, and#1 all around the#4 rim; thus you will cleanse the#5 altar#1 and#2 make atonement for it#1.
+g 0 = You are to take
+g 1 = some of its blood
+g 2 = and#0 put
+g 3 = on#0
+g 4 = the#0 four
+g 5 = horns of the altar
+g 6 = on#1
+g 7 = the#2 four
+g 8 = corners
+g 9 = of#2 the ledge
+g 11 = the#4 rim
+g 13 = thus you will cleanse
+g 10 = and#1
+g 12 = all around
+g 14 = the#5 altar // English names the referent of the object-marker suffix.
+g 15 = and#2 make atonement for it
+t it#0 = English supplies the pronoun for the previously named blood.
+
+@ 43:21
+HE: וְלָ֣קַחְתָּ֔ אֵ֖ת הַפָּ֣ר הַֽחַטָּ֑את וּשְׂרָפוֹ֙ בְּמִפְקַ֣ד הַבַּ֔יִת מִח֖וּץ לַמִּקְדָּֽשׁ׃
+TOK: 0:וְלָ֣קַחְתָּ֔ 1:אֵ֖ת 2:הַפָּ֣ר 3:הַֽחַטָּ֑את 4:וּשְׂרָפוֹ֙ 5:בְּמִפְקַ֣ד 6:הַבַּ֔יִת 7:מִח֖וּץ 8:לַמִּקְדָּֽשׁ׃
+EN: Then you are to take away the#0 bull for the#1 sin offering and burn it in the#2 appointed part of the#3 temple area outside the#4 sanctuary.
+g 0 = Then you are to take away
+g 2 = the#0 bull
+g 3 = for the sin offering
+g 4 = and burn it
+g 5 = in the appointed part
+g 6 = of the temple area
+g 7 = outside
+g 8 = the#4 sanctuary
+s 1 = The object marker has no English counterpart.
+
+@ 43:22
+HE: וּבַיּוֹם֙ הַשֵּׁנִ֔י תַּקְרִ֛יב שְׂעִיר־עִזִּ֥ים תָּמִ֖ים לְחַטָּ֑את וְחִטְּאוּ֙ אֶת־הַמִּזְבֵ֔חַ כַּאֲשֶׁ֥ר חִטְּא֖וּ בַּפָּֽר׃
+TOK: 0:וּבַיּוֹם֙ 1:הַשֵּׁנִ֔י 2:תַּקְרִ֛יב 3:שְׂעִיר־ 4:עִזִּ֥ים 5:תָּמִ֖ים 6:לְחַטָּ֑את 7:וְחִטְּאוּ֙ 8:אֶת־ 9:הַמִּזְבֵ֔חַ 10:כַּאֲשֶׁ֥ר 11:חִטְּא֖וּ 12:בַּפָּֽר׃
+EN: On the#0 second day you are to#0 present an unblemished male goat as#0 a sin offering, and the#1 altar is to#1 be cleansed as#1 it was with the#2 bull.
+g 0 = On + day
+g 1 = the#0 second
+g 2 = you are to present
+g 5 = an unblemished
+g 6 = as#0 a sin offering
+g 7 = and + is to be cleansed
+g 9 = the#1 altar
+g 12 = with the bull
+g 3 4 = male goat
+g 10 = as#1
+g 11 = was // English carries the second cleansing verb with the elliptical passive.
+s 8 = The object marker has no English counterpart.
+t it = English supplies the subject of the elliptical passive.
+
+@ 43:23
+HE: בְּכַלּוֹתְךָ֖ מֵֽחַטֵּ֑א תַּקְרִיב֙ פַּ֣ר בֶּן־בָּקָ֣ר תָּמִ֔ים וְאַ֥יִל מִן־הַצֹּ֖אן תָּמִֽים׃
+TOK: 0:בְּכַלּוֹתְךָ֖ 1:מֵֽחַטֵּ֑א 2:תַּקְרִיב֙ 3:פַּ֣ר 4:בֶּן־ 5:בָּקָ֣ר 6:תָּמִ֔ים 7:וְאַ֥יִל 8:מִן־ 9:הַצֹּ֖אן 10:תָּמִֽים׃
+EN: When you#0 have finished the#0 purification, you#1 are to present a young, unblemished#0 bull and an unblemished#1 ram from the#1 flock.
+g 0 = When you have finished
+g 1 = the#0 purification
+g 2 = you#1 are to present
+g 3 = bull
+g 6 = unblemished#0
+g 7 = and + ram
+g 8 = from
+g 9 = the#1 flock
+g 10 = an unblemished
+g 4 5 = a young // English expresses the son-of-cattle construction as youth.
+
+@ 43:24
+HE: וְהִקְרַבְתָּ֖ם לִפְנֵ֣י יְהוָ֑ה וְהִשְׁלִ֨יכוּ הַכֹּהֲנִ֤ים עֲלֵיהֶם֙ מֶ֔לַח וְהֶעֱל֥וּ אוֹתָ֛ם עֹלָ֖ה לַֽיהוָֽה׃
+TOK: 0:וְהִקְרַבְתָּ֖ם 1:לִפְנֵ֣י 2:יְהוָ֑ה 3:וְהִשְׁלִ֨יכוּ 4:הַכֹּהֲנִ֤ים 5:עֲלֵיהֶם֙ 6:מֶ֔לַח 7:וְהֶעֱל֥וּ 8:אוֹתָ֛ם 9:עֹלָ֖ה 10:לַֽיהוָֽה׃
+EN: You must present them#0 before the#0 LORD#0; the#1 priests are to#0 sprinkle salt on them#1 and sacrifice them#2 as a burnt offering to#1 the#2 LORD#1.
+g 0 = You must present them
+g 1 = before
+g 2 = the#0 LORD
+g 3 = are to sprinkle
+g 4 = the#1 priests
+g 5 = on them
+g 6 = salt
+g 7 = and sacrifice
+g 8 = them#2
+g 10 = to#1 the LORD
+g 9 = as a burnt offering
+
+@ 43:25
+HE: שִׁבְעַ֣ת יָמִ֔ים תַּעֲשֶׂ֥ה שְׂעִיר־חַטָּ֖את לַיּ֑וֹם וּפַ֧ר בֶּן־בָּקָ֛ר וְאַ֥יִל מִן־הַצֹּ֖אן תְּמִימִ֥ים יַעֲשֽׂוּ׃
+TOK: 0:שִׁבְעַ֣ת 1:יָמִ֔ים 2:תַּעֲשֶׂ֥ה 3:שְׂעִיר־ 4:חַטָּ֖את 5:לַיּ֑וֹם 6:וּפַ֧ר 7:בֶּן־ 8:בָּקָ֛ר 9:וְאַ֥יִל 10:מִן־ 11:הַצֹּ֖אן 12:תְּמִימִ֥ים 13:יַעֲשֽׂוּ׃
+EN: For seven days you#0 are#0 to#0 provide#0 a#0 male goat daily for a#1 sin offering; you#1 are#1 also to#1 provide#1 a#2 young bull and a#3 ram from the flock, both unblemished.
+g 0 = For seven
+g 1 = days
+g 2 = you#0 are to provide
+g 3 = a#0 male goat
+g 4 = for a sin offering
+g 5 = daily
+g 9 = and a ram
+g 10 = from
+g 11 = the flock
+g 12 = both unblemished
+g 13 = you#1 are also to provide
+g 6 = bull
+g 7 8 = a#2 young // English expresses the son-of-cattle construction as youth.
+
+@ 43:26
+HE: שִׁבְעַ֣ת יָמִ֗ים יְכַפְּרוּ֙ אֶת־הַמִּזְבֵּ֔חַ וְטִֽהֲר֖וּ אֹת֑וֹ וּמִלְא֖וּ ידו׃
+TOK: 0:שִׁבְעַ֣ת 1:יָמִ֗ים 2:יְכַפְּרוּ֙ 3:אֶת־ 4:הַמִּזְבֵּ֔חַ 5:וְטִֽהֲר֖וּ 6:אֹת֑וֹ 7:וּמִלְא֖וּ 8:ידו׃
+EN: For seven days the#0 priests are to make atonement for the#1 altar and cleanse it#0; so they shall consecrate it#1.
+g 0 = For seven
+g 1 = days
+g 2 = the#0 priests are to make atonement
+g 4 = for the altar
+g 5 = and cleanse
+g 6 = it#0
+g 7 8 = so they shall consecrate it // The idiom fills the altar's hand or hands using the written word and its qere.
+s 3 = The object marker has no English counterpart.
+
+@ 43:27
+HE: וִֽיכַלּ֖וּ אֶת־הַיָּמִ֑ים וְהָיָה֩ בַיּ֨וֹם הַשְּׁמִינִ֜י וָהָ֗לְאָה יַעֲשׂ֨וּ הַכֹּהֲנִ֤ים עַל־הַמִּזְבֵּ֙חַ֙ אֶת־עוֹלֽוֹתֵיכֶם֙ וְאֶת־שַׁלְמֵיכֶ֔ם וְרָצִ֣אתִי אֶתְכֶ֔ם נְאֻ֖ם אֲדֹנָ֥י יְהֹוִֽה׃
+TOK: 0:וִֽיכַלּ֖וּ 1:אֶת־ 2:הַיָּמִ֑ים 3:וְהָיָה֩ 4:בַיּ֨וֹם 5:הַשְּׁמִינִ֜י 6:וָהָ֗לְאָה 7:יַעֲשׂ֨וּ 8:הַכֹּהֲנִ֤ים 9:עַל־ 10:הַמִּזְבֵּ֙חַ֙ 11:אֶת־ 12:עוֹלֽוֹתֵיכֶם֙ 13:וְאֶת־ 14:שַׁלְמֵיכֶ֔ם 15:וְרָצִ֣אתִי 16:אֶתְכֶ֔ם 17:נְאֻ֖ם 18:אֲדֹנָ֥י 19:יְהֹוִֽה׃
+EN: At the#0 end of these days, from the#1 eighth day on#0, the#2 priests are to present your burnt offerings#0 and peace offerings#1 on#1 the#3 altar. Then I will accept you, declares the#4 Lord GOD.’”
+g 0 = At the end
+g 2 = of these days
+g 6 = on#0
+g 7 = are to present
+g 8 = the#2 priests
+g 9 = on#1
+g 10 = the#3 altar
+g 12 = your burnt offerings
+g 13 = and
+g 14 = peace offerings
+g 17 = declares
+g 18 = the#4 Lord
+g 19 = GOD
+g 4 = from + day
+g 5 = the eighth
+g 15 = Then I will accept
+g 16 = you
+s 1 11 = The object markers have no English counterpart.
+s 3 = The event frame is implicit before the date.

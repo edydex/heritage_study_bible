@@ -1,0 +1,446 @@
+# Old Testament BSB review: Ezekiel 10
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 10:1
+HE: וָאֶרְאֶ֗ה וְהִנֵּ֤ה אֶל־הָרָקִ֙יעַ֙ אֲשֶׁר֙ עַל־רֹ֣אשׁ הַכְּרֻבִ֔ים כְּאֶ֣בֶן סַפִּ֔יר כְּמַרְאֵ֖ה דְּמ֣וּת כִּסֵּ֑א נִרְאָ֖ה עֲלֵיהֶֽם׃
+TOK: 0:וָאֶרְאֶ֗ה 1:וְהִנֵּ֤ה 2:אֶל־ 3:הָרָקִ֙יעַ֙ 4:אֲשֶׁר֙ 5:עַל־ 6:רֹ֣אשׁ 7:הַכְּרֻבִ֔ים 8:כְּאֶ֣בֶן 9:סַפִּ֔יר 10:כְּמַרְאֵ֖ה 11:דְּמ֣וּת 12:כִּסֵּ֑א 13:נִרְאָ֖ה 14:עֲלֵיהֶֽם׃
+EN: And I looked and saw above#0 the#0 expanse, above#1 the#1 heads of#0 the#2 cherubim, the#3 likeness of#1 a throne of#2 sapphire.
+g 0 = And I looked
+g 1 = and saw
+g 2 = above#0
+g 3 = the#0 expanse
+g 5 = above#1
+g 6 = the#1 heads
+g 7 = of#0 the cherubim
+g 11 = the#3 likeness
+g 8 = of#2
+g 9 = sapphire
+g 12 = of#1 a throne
+s 4 = relative implicit in the repeated position phrase
+s 10 = comparative appearance implicit in likeness
+s 13 = seeing passive recast as first-person perception
+s 14 = upper location implicit after above
+
+@ 10:2
+HE: וַיֹּ֜אמֶר אֶל־הָאִ֣ישׁ׀ לְבֻ֣שׁ הַבַּדִּ֗ים וַיֹּ֡אמֶר בֹּא֩ אֶל־בֵּינ֨וֹת לַגַּלְגַּ֜ל אֶל־תַּ֣חַת לַכְּר֗וּב וּמַלֵּ֨א חָפְנֶ֤יךָ גַֽחֲלֵי־אֵשׁ֙ מִבֵּינ֣וֹת לַכְּרֻבִ֔ים וּזְרֹ֖ק עַל־הָעִ֑יר וַיָּבֹ֖א לְעֵינָֽי׃
+TOK: 0:וַיֹּ֜אמֶר 1:אֶל־ 2:הָאִ֣ישׁ׀ 3:לְבֻ֣שׁ 4:הַבַּדִּ֗ים 5:וַיֹּ֡אמֶר 6:בֹּא֩ 7:אֶל־ 8:בֵּינ֨וֹת 9:לַגַּלְגַּ֜ל 10:אֶל־ 11:תַּ֣חַת 12:לַכְּר֗וּב 13:וּמַלֵּ֨א 14:חָפְנֶ֤יךָ 15:גַֽחֲלֵי־ 16:אֵשׁ֙ 17:מִבֵּינ֣וֹת 18:לַכְּרֻבִ֔ים 19:וּזְרֹ֖ק 20:עַל־ 21:הָעִ֑יר 22:וַיָּבֹ֖א 23:לְעֵינָֽי׃
+EN: And#0 the#0 LORD said to the#1 man clothed in#0 linen, “Go inside the#2 wheelwork beneath the#3 cherubim#0. Fill your hands with burning coals from among the#4 cherubim#1 and scatter them over the#5 city.” And#1 as I watched, he went in#1.
+g 0 = And#0 + said
+g 1 = to
+g 2 = the#1 man
+g 3 = clothed
+g 4 = in#0 linen
+g 6 = Go
+g 9 = the#2 wheelwork
+g 12 = the#3 cherubim
+g 13 = Fill
+g 14 = your hands
+g 17 = from among
+g 18 = the#4 cherubim
+g 20 = over
+g 21 = the#5 city
+g 7 8 = inside
+g 10 11 = beneath
+g 15 = with + coals
+g 16 = burning
+g 19 = and scatter
+g 22 = And#1 + he went in
+g 23 = as I watched
+s 5 = second speech introduction implicit in the first
+t the#0 LORD = English gives the implied speaker
+t them = supplied object of scattering
+
+@ 10:3
+HE: וְהַכְּרֻבִ֗ים עֹֽמְדִ֛ים מִימִ֥ין לַבַּ֖יִת בְּבֹא֣וֹ הָאִ֑ישׁ וְהֶעָנָ֣ן מָלֵ֔א אֶת־הֶחָצֵ֖ר הַפְּנִימִֽית׃
+TOK: 0:וְהַכְּרֻבִ֗ים 1:עֹֽמְדִ֛ים 2:מִימִ֥ין 3:לַבַּ֖יִת 4:בְּבֹא֣וֹ 5:הָאִ֑ישׁ 6:וְהֶעָנָ֣ן 7:מָלֵ֔א 8:אֶת־ 9:הֶחָצֵ֖ר 10:הַפְּנִימִֽית׃
+EN: Now when the#0 man went in, the#1 cherubim were standing on the#2 south side of the#3 temple, and a cloud filled the#4 inner court.
+g 0 = the#1 cherubim
+g 1 = were standing
+g 2 = on the south side
+g 3 = of the temple
+g 6 = and a cloud
+g 7 = filled
+g 9 = court
+g 10 = the#4 inner
+g 4 = when + went in
+g 5 = the#0 man
+s 8 = unrendered direct-object marker
+t Now = supplied temporal lead-in
+
+@ 10:4
+HE: וַיָּ֤רָם כְּבוֹד־יְהוָה֙ מֵעַ֣ל הַכְּר֔וּב עַ֖ל מִפְתַּ֣ן הַבָּ֑יִת וַיִמָּלֵ֤א הַבַּ֙יִת֙ אֶת־הֶ֣עָנָ֔ן וְהֶֽחָצֵר֙ מָֽלְאָ֔ה אֶת־נֹ֖גַהּ כְּב֥וֹד יְהוָֽה׃
+TOK: 0:וַיָּ֤רָם 1:כְּבוֹד־ 2:יְהוָה֙ 3:מֵעַ֣ל 4:הַכְּר֔וּב 5:עַ֖ל 6:מִפְתַּ֣ן 7:הַבָּ֑יִת 8:וַיִמָּלֵ֤א 9:הַבַּ֙יִת֙ 10:אֶת־ 11:הֶ֣עָנָ֔ן 12:וְהֶֽחָצֵר֙ 13:מָֽלְאָ֔ה 14:אֶת־ 15:נֹ֖גַהּ 16:כְּב֥וֹד 17:יְהוָֽה׃
+EN: Then the#0 glory#0 of#0 the#1 LORD#0 rose from above the#2 cherubim and#0 stood over the#3 threshold of#1 the#4 temple#0. The temple#1 was#0 filled#0 with#0 the#5 cloud, and#1 the#6 court was#1 filled#1 with#1 the#7 brightness of#2 the#8 glory#1 of#3 the#9 LORD#1.
+g 0 = Then + rose
+g 1 = the#0 glory
+g 2 = of#0 the LORD
+g 3 = from above
+g 4 = the#2 cherubim
+g 5 = over
+g 6 = the#3 threshold
+g 7 = of#1 the temple
+g 8 = was#0 filled
+g 9 = The temple
+g 11 = with#0 the cloud
+g 12 = and#1 the court
+g 13 = was#1 filled
+g 15 = with#1 the brightness
+g 16 = of#2 the glory
+g 17 = of#3 the LORD
+s 10 14 = markers unrendered after the two passive predicates
+t and#0 stood = supplied additional action of taking position
+
+@ 10:5
+HE: וְקוֹל֙ כַּנְפֵ֣י הַכְּרוּבִ֔ים נִשְׁמַ֕ע עַד־הֶחָצֵ֖ר הַחִיצֹנָ֑ה כְּק֥וֹל אֵל־שַׁדַּ֖י בְּדַבְּרֽוֹ׃
+TOK: 0:וְקוֹל֙ 1:כַּנְפֵ֣י 2:הַכְּרוּבִ֔ים 3:נִשְׁמַ֕ע 4:עַד־ 5:הֶחָצֵ֖ר 6:הַחִיצֹנָ֑ה 7:כְּק֥וֹל 8:אֵל־ 9:שַׁדַּ֖י 10:בְּדַבְּרֽוֹ׃
+EN: The sound of#0 the#0 wings of#1 the#1 cherubim could be heard as#0 far as#1 the#2 outer court, like the#3 voice of#2 God Almighty when He speaks.
+g 0 = The sound
+g 1 = of#0 the wings
+g 2 = of#1 the cherubim
+g 3 = could be heard
+g 5 = court
+g 7 = like the voice
+g 8 = of#2 God
+g 9 = Almighty
+g 10 = when He speaks
+g 4 = as#0 far as
+g 6 = the#2 outer
+
+@ 10:6
+HE: וַיְהִ֗י בְּצַוֺּתוֹ֙ אֶת־הָאִ֤ישׁ לְבֻֽשׁ־הַבַּדִּים֙ לֵאמֹ֔ר קַ֥ח אֵשׁ֙ מִבֵּינ֣וֹת לַגַּלְגַּ֔ל מִבֵּינ֖וֹת לַכְּרוּבִ֑ים וַיָּבֹא֙ וַֽיַּעֲמֹ֔ד אֵ֖צֶל הָאוֹפָֽן׃
+TOK: 0:וַיְהִ֗י 1:בְּצַוֺּתוֹ֙ 2:אֶת־ 3:הָאִ֤ישׁ 4:לְבֻֽשׁ־ 5:הַבַּדִּים֙ 6:לֵאמֹ֔ר 7:קַ֥ח 8:אֵשׁ֙ 9:מִבֵּינ֣וֹת 10:לַגַּלְגַּ֔ל 11:מִבֵּינ֖וֹת 12:לַכְּרוּבִ֑ים 13:וַיָּבֹא֙ 14:וַֽיַּעֲמֹ֔ד 15:אֵ֖צֶל 16:הָאוֹפָֽן׃
+EN: When the#0 LORD commanded the#1 man#0 clothed in#0 linen, saying, “Take fire from#0 within the#2 wheelwork, from#1 among the#3 cherubim,” the#4 man#1 went in#1 and stood beside a wheel.
+g 3 = the#1 man
+g 4 = clothed
+g 5 = in#0 linen
+g 6 = saying
+g 7 = Take
+g 8 = fire
+g 9 = from#0 within
+g 10 = the#2 wheelwork
+g 11 = from#1 among
+g 12 = the#3 cherubim
+g 14 = and stood
+g 15 = beside
+g 16 = a wheel
+g 1 = When + commanded
+g 13 = went in
+s 0 = Hebrew narrative introduction implicit at the time clause
+s 2 = unrendered direct-object marker
+t the#0 LORD = named subject supplied in the command
+t the#4 man = named subject supplied in the movement
+
+@ 10:7
+HE: וַיִּשְׁלַח֩ הַכְּר֨וּב אֶת־יָד֜וֹ מִבֵּינ֣וֹת לַכְּרוּבִ֗ים אֶל־הָאֵשׁ֙ אֲשֶׁר֙ בֵּינ֣וֹת הַכְּרֻבִ֔ים וַיִּשָּׂא֙ וַיִּתֵּ֔ן אֶל־חָפְנֵ֖י לְבֻ֣שׁ הַבַּדִּ֑ים וַיִּקַּ֖ח וַיֵּצֵֽא׃
+TOK: 0:וַיִּשְׁלַח֩ 1:הַכְּר֨וּב 2:אֶת־ 3:יָד֜וֹ 4:מִבֵּינ֣וֹת 5:לַכְּרוּבִ֗ים 6:אֶל־ 7:הָאֵשׁ֙ 8:אֲשֶׁר֙ 9:בֵּינ֣וֹת 10:הַכְּרֻבִ֔ים 11:וַיִּשָּׂא֙ 12:וַיִּתֵּ֔ן 13:אֶל־ 14:חָפְנֵ֖י 15:לְבֻ֣שׁ 16:הַבַּדִּ֑ים 17:וַיִּקַּ֖ח 18:וַיֵּצֵֽא׃
+EN: Then one of#0 the#0 cherubim reached out#0 his hand and#0 took some of#1 the#1 fire that was among them. And he put it#0 into the#2 hands of#2 the#3 man clothed in linen, who received it#1 and#1 went out#1.
+g 0 = Then + reached out
+g 1 = one of the cherubim
+g 3 = his hand
+g 7 = the#1 fire
+g 8 = that
+g 10 = them
+g 12 = And he put it
+g 13 = into
+g 14 = the#2 hands
+g 16 = in linen
+g 18 = and#1 went out
+g 9 = among
+g 11 = and#0 took
+g 15 = clothed
+g 17 = received
+s 2 = unrendered direct-object marker
+s 4 5 = first location of the cherub implicit in one of the cherubim
+s 6 = direction toward the fire folded into taking fire
+t was = supplied copula
+t some of = supplied quantity
+t of#2 the man = supplied identification of the linen-clad recipient
+t who = supplied relative in the recast recipient clause
+t it#1 = supplied object of receiving
+
+@ 10:8
+HE: וַיֵּרָ֖א לַכְּרֻבִ֑ים תַּבְנִית֙ יַד־אָדָ֔ם תַּ֖חַת כַּנְפֵיהֶֽם׃
+TOK: 0:וַיֵּרָ֖א 1:לַכְּרֻבִ֑ים 2:תַּבְנִית֙ 3:יַד־ 4:אָדָ֔ם 5:תַּ֖חַת 6:כַּנְפֵיהֶֽם׃
+EN: (The cherubim appeared to have the form of human hands under their wings.)
+g 0 = appeared
+g 3 = hands
+g 4 = of human
+g 5 = under
+g 6 = their wings
+g 1 = The cherubim + to have
+g 2 = the form
+
+@ 10:9
+HE: וָאֶרְאֶ֗ה וְהִנֵּ֨ה אַרְבָּעָ֣ה אוֹפַנִּים֮ אֵ֣צֶל הַכְּרוּבִים֒ אוֹפַ֣ן אֶחָ֗ד אֵ֚צֶל הַכְּר֣וּב אֶחָ֔ד וְאוֹפַ֣ן אֶחָ֔ד אֵ֖צֶל הַכְּר֣וּב אֶחָ֑ד וּמַרְאֵה֙ הָא֣וֹפַנִּ֔ים כְּעֵ֖ין אֶ֥בֶן תַּרְשִֽׁישׁ׃
+TOK: 0:וָאֶרְאֶ֗ה 1:וְהִנֵּ֨ה 2:אַרְבָּעָ֣ה 3:אוֹפַנִּים֮ 4:אֵ֣צֶל 5:הַכְּרוּבִים֒ 6:אוֹפַ֣ן 7:אֶחָ֗ד 8:אֵ֚צֶל 9:הַכְּר֣וּב 10:אֶחָ֔ד 11:וְאוֹפַ֣ן 12:אֶחָ֔ד 13:אֵ֖צֶל 14:הַכְּר֣וּב 15:אֶחָ֑ד 16:וּמַרְאֵה֙ 17:הָא֣וֹפַנִּ֔ים 18:כְּעֵ֖ין 19:אֶ֥בֶן 20:תַּרְשִֽׁישׁ׃
+EN: Then I looked and saw four wheels#0 beside#0 the#0 cherubim, one wheel beside#1 each cherub. And the#1 wheels#1 gleamed like a beryl stone.
+g 0 = Then I looked
+g 1 = and saw
+g 2 = four
+g 3 = wheels#0
+g 4 = beside#0
+g 5 = the#0 cherubim
+g 6 = wheel
+g 7 = one
+g 8 = beside#1
+g 9 = cherub
+g 10 = each
+g 17 = the#1 wheels
+g 19 = stone
+g 16 = And + gleamed
+g 18 = like
+g 20 = a beryl
+s 11 12 13 14 15 = repeated one-wheel-per-cherub phrase printed once in the BSB
+
+@ 10:10
+HE: וּמַ֨רְאֵיהֶ֔ם דְּמ֥וּת אֶחָ֖ד לְאַרְבַּעְתָּ֑ם כַּאֲשֶׁ֛ר יִהְיֶ֥ה הָאוֹפַ֖ן בְּת֥וֹךְ הָאוֹפָֽן׃
+TOK: 0:וּמַ֨רְאֵיהֶ֔ם 1:דְּמ֥וּת 2:אֶחָ֖ד 3:לְאַרְבַּעְתָּ֑ם 4:כַּאֲשֶׁ֛ר 5:יִהְיֶ֥ה 6:הָאוֹפַ֖ן 7:בְּת֥וֹךְ 8:הָאוֹפָֽן׃
+EN: As for their appearance, all four had the same form, like a#0 wheel#0 within a#1 wheel#1.
+g 0 = As for their appearance
+g 1 = form
+g 6 = a#0 wheel
+g 7 = within
+g 8 = a#1 wheel
+g 2 = the same
+g 3 = all four had
+g 4 5 = like
+
+@ 10:11
+HE: בְּלֶכְתָּ֗ם אֶל־אַרְבַּ֤עַת רִבְעֵיהֶם֙ יֵלֵ֔כוּ לֹ֥א יִסַּ֖בּוּ בְּלֶכְתָּ֑ם כִּ֣י הַמָּק֞וֹם אֲשֶׁר־יִפְנֶ֤ה הָרֹאשׁ֙ אַחֲרָ֣יו יֵלֵ֔כוּ לֹ֥א יִסַּ֖בּוּ בְּלֶכְתָּֽם׃
+TOK: 0:בְּלֶכְתָּ֗ם 1:אֶל־ 2:אַרְבַּ֤עַת 3:רִבְעֵיהֶם֙ 4:יֵלֵ֔כוּ 5:לֹ֥א 6:יִסַּ֖בּוּ 7:בְּלֶכְתָּ֑ם 8:כִּ֣י 9:הַמָּק֞וֹם 10:אֲשֶׁר־ 11:יִפְנֶ֤ה 12:הָרֹאשׁ֙ 13:אַחֲרָ֣יו 14:יֵלֵ֔כוּ 15:לֹ֥א 16:יִסַּ֖בּוּ 17:בְּלֶכְתָּֽם׃
+EN: When they#0 moved#0, they#1 would#0 go#0 in#0 any of the#0 four directions, without#0 turning#0 as#0 they#2 moved#1. For wherever the#1 head faced, the#2 cherubim would#1 go#1 in#1 that direction, without#1 turning#1 as#1 they#3 moved#2.
+g 0 = When they moved
+g 1 = in#0
+g 2 = any of the four
+g 3 = directions
+g 4 = they#1 would go
+g 5 = without#0
+g 6 = turning#0
+g 7 = as#0 they moved
+g 8 = For
+g 11 = faced
+g 12 = the#1 head
+g 13 = in#1 that direction
+g 14 = would#1 go
+g 15 = without#1
+g 16 = turning#1
+g 17 = as#1 they moved
+g 9 10 = wherever
+t the#2 cherubim = English identifies the implied movers
+
+@ 10:12
+HE: וְכָל־בְּשָׂרָם֙ וְגַבֵּהֶ֔ם וִֽידֵיהֶ֖ם וְכַנְפֵיהֶ֑ם וְהָאֽוֹפַנִּ֗ים מְלֵאִ֤ים עֵינַ֙יִם֙ סָבִ֔יב לְאַרְבַּעְתָּ֖ם אוֹפַנֵּיהֶֽם׃
+TOK: 0:וְכָל־ 1:בְּשָׂרָם֙ 2:וְגַבֵּהֶ֔ם 3:וִֽידֵיהֶ֖ם 4:וְכַנְפֵיהֶ֑ם 5:וְהָאֽוֹפַנִּ֗ים 6:מְלֵאִ֤ים 7:עֵינַ֙יִם֙ 8:סָבִ֔יב 9:לְאַרְבַּעְתָּ֖ם 10:אוֹפַנֵּיהֶֽם׃
+EN: Their entire bodies, including their#0 backs, hands, and wings, were#0 full of eyes all around, as were#1 their#1 four wheels.
+g 0 = entire
+g 1 = Their + bodies
+g 3 = hands
+g 4 = and wings
+g 6 = full of
+g 7 = eyes
+g 8 = all around
+g 2 = their#0 backs
+g 5 = as + wheels
+g 9 = four
+g 10 = their#1
+t including = English introduces the specified body parts
+t were#0 = supplied copula
+t were#1 = supplied copula
+
+@ 10:13
+HE: לָא֖וֹפַנִּ֑ים לָהֶ֛ם קוֹרָ֥א הַגַּלְגַּ֖ל בְּאָזְנָֽי׃
+TOK: 0:לָא֖וֹפַנִּ֑ים 1:לָהֶ֛ם 2:קוֹרָ֥א 3:הַגַּלְגַּ֖ל 4:בְּאָזְנָֽי׃
+EN: I heard the#0 wheels#0 being called “the#1 whirling wheels#1.”
+g 0 = the#0 wheels
+g 2 = being called
+g 3 = the#1 whirling wheels
+g 4 = I heard
+s 1 = resumptive pronoun for the wheels implicit in the passive
+
+@ 10:14
+HE: וְאַרְבָּעָ֥ה פָנִ֖ים לְאֶחָ֑ד פְּנֵ֨י הָאֶחָ֜ד פְּנֵ֣י הַכְּר֗וּב וּפְנֵ֤י הַשֵּׁנִי֙ פְּנֵ֣י אָדָ֔ם וְהַשְּׁלִישִׁי֙ פְּנֵ֣י אַרְיֵ֔ה וְהָרְבִיעִ֖י פְּנֵי־נָֽשֶׁר׃
+TOK: 0:וְאַרְבָּעָ֥ה 1:פָנִ֖ים 2:לְאֶחָ֑ד 3:פְּנֵ֨י 4:הָאֶחָ֜ד 5:פְּנֵ֣י 6:הַכְּר֗וּב 7:וּפְנֵ֤י 8:הַשֵּׁנִי֙ 9:פְּנֵ֣י 10:אָדָ֔ם 11:וְהַשְּׁלִישִׁי֙ 12:פְּנֵ֣י 13:אַרְיֵ֔ה 14:וְהָרְבִיעִ֖י 15:פְּנֵי־ 16:נָֽשֶׁר׃
+EN: Each of#0 the#0 cherubim had four faces: the#1 first face was that#0 of#1 a#0 cherub, the#2 second that#1 of#2 a#1 man, the#3 third that#2 of#3 a#2 lion, and the#4 fourth that#3 of#4 an eagle.
+g 1 = faces
+g 3 = face
+g 4 = the#1 first
+g 5 = that#0
+g 6 = of#1 a cherub
+g 10 = of#2 a man
+g 11 = the#3 third
+g 13 = of#3 a lion
+g 14 = and the fourth
+g 16 = of#4 an eagle
+g 0 = four
+g 2 = Each + had
+g 8 = the#2 second
+s 7 = repeated face noun implied after the ordinal
+g 9 = that#1
+g 12 = that#2
+g 15 = that#3
+t of#0 the cherubim = English identifies the referent of Each
+t was = supplied copula
+
+@ 10:15
+HE: וַיֵּרֹ֖מּוּ הַכְּרוּבִ֑ים הִ֣יא הַחַיָּ֔ה אֲשֶׁ֥ר רָאִ֖יתִי בִּֽנְהַר־כְּבָֽר׃
+TOK: 0:וַיֵּרֹ֖מּוּ 1:הַכְּרוּבִ֑ים 2:הִ֣יא 3:הַחַיָּ֔ה 4:אֲשֶׁ֥ר 5:רָאִ֖יתִי 6:בִּֽנְהַר־ 7:כְּבָֽר׃
+EN: Then the#0 cherubim rose upward. These were the#1 living creatures I had seen by the#2 River Kebar.
+g 0 = Then + rose upward
+g 1 = the#0 cherubim
+g 2 = These
+g 5 = I had seen
+g 6 = by the River
+g 7 = Kebar
+g 3 = the#1 living creatures
+s 4 = implicit relative after creatures
+t were = supplied copula
+
+@ 10:16
+HE: וּבְלֶ֙כֶת֙ הַכְּרוּבִ֔ים יֵלְכ֥וּ הָאוֹפַנִּ֖ים אֶצְלָ֑ם וּבִשְׂאֵ֨ת הַכְּרוּבִ֜ים אֶת־כַּנְפֵיהֶ֗ם לָרוּם֙ מֵעַ֣ל הָאָ֔רֶץ לֹא־יִסַּ֧בּוּ הָאוֹפַנִּ֛ים גַּם־הֵ֖ם מֵאֶצְלָֽם׃
+TOK: 0:וּבְלֶ֙כֶת֙ 1:הַכְּרוּבִ֔ים 2:יֵלְכ֥וּ 3:הָאוֹפַנִּ֖ים 4:אֶצְלָ֑ם 5:וּבִשְׂאֵ֨ת 6:הַכְּרוּבִ֜ים 7:אֶת־ 8:כַּנְפֵיהֶ֗ם 9:לָרוּם֙ 10:מֵעַ֣ל 11:הָאָ֔רֶץ 12:לֹא־ 13:יִסַּ֧בּוּ 14:הָאוֹפַנִּ֛ים 15:גַּם־ 16:הֵ֖ם 17:מֵאֶצְלָֽם׃
+EN: When the#0 cherubim moved#0, the#1 wheels#0 moved#1 beside them, and even when they spread their#0 wings to rise from#0 the#2 ground, the#3 wheels#1 did not veer away from#1 their#1 side.
+g 0 = When + moved#0
+g 1 = the#0 cherubim
+g 2 = moved#1
+g 3 = the#1 wheels
+g 4 = beside them
+g 8 = their#0 wings
+g 9 = to rise
+g 10 = from#0
+g 11 = the#2 ground
+g 14 = the#3 wheels
+g 17 = from#1 their side
+g 5 = and + when + spread
+g 6 = they
+g 12 = not
+g 13 = did + veer away
+g 15 = even
+s 7 = unrendered direct-object marker
+s 16 = emphatic pronoun implicit in the subject
+
+@ 10:17
+HE: בְּעָמְדָ֣ם יַעֲמֹ֔דוּ וּבְרוֹמָ֖ם יֵר֣וֹמּוּ אוֹתָ֑ם כִּ֛י ר֥וּחַ הַחַיָּ֖ה בָּהֶֽם׃
+TOK: 0:בְּעָמְדָ֣ם 1:יַעֲמֹ֔דוּ 2:וּבְרוֹמָ֖ם 3:יֵר֣וֹמּוּ 4:אוֹתָ֑ם 5:כִּ֛י 6:ר֥וּחַ 7:הַחַיָּ֖ה 8:בָּהֶֽם׃
+EN: When the#0 cherubim stood#0 still#0, the#1 wheels#0 also stood#1 still#1, and when they ascended#0, the#2 wheels#1 ascended#1 with them, for the#3 spirit of the#4 living creatures was in the#5 wheels#2.
+g 2 = and when they ascended
+g 4 = with them
+g 5 = for
+g 6 = the#3 spirit
+g 7 = of the living creatures
+g 0 = When + stood#0 still
+g 1 = stood#1 still
+g 3 = ascended#1
+g 8 = in the wheels
+t the#0 cherubim = English identifies the implied subject
+t the#1 wheels = English names the responding wheels
+t also = supplied simultaneity marker
+t the#2 wheels = English names the subject of ascent
+t was = supplied copula
+
+@ 10:18
+HE: וַיֵּצֵא֙ כְּב֣וֹד יְהוָ֔ה מֵעַ֖ל מִפְתַּ֣ן הַבָּ֑יִת וַֽיַּעֲמֹ֖ד עַל־הַכְּרוּבִֽים׃
+TOK: 0:וַיֵּצֵא֙ 1:כְּב֣וֹד 2:יְהוָ֔ה 3:מֵעַ֖ל 4:מִפְתַּ֣ן 5:הַבָּ֑יִת 6:וַֽיַּעֲמֹ֖ד 7:עַל־ 8:הַכְּרוּבִֽים׃
+EN: Then the#0 glory of#0 the#1 LORD moved away from the#2 threshold of#1 the#3 temple and stood above the#4 cherubim.
+g 0 = Then + moved away
+g 1 = the#0 glory
+g 2 = of#0 the LORD
+g 3 = from
+g 4 = the#2 threshold
+g 5 = of#1 the temple
+g 6 = and stood
+g 7 = above
+g 8 = the#4 cherubim
+
+@ 10:19
+HE: וַיִּשְׂא֣וּ הַכְּרוּבִ֣ים אֶת־כַּ֠נְפֵיהֶם וַיֵּר֨וֹמּוּ מִן־הָאָ֤רֶץ לְעֵינַי֙ בְּצֵאתָ֔ם וְהָאֽוֹפַנִּ֖ים לְעֻמָּתָ֑ם וַֽיַּעֲמֹ֗ד פֶּ֣תַח שַׁ֤עַר בֵּית־יְהוָה֙ הַקַּדְמוֹנִ֔י וּכְב֧וֹד אֱלֹהֵֽי־יִשְׂרָאֵ֛ל עֲלֵיהֶ֖ם מִלְמָֽעְלָה׃
+TOK: 0:וַיִּשְׂא֣וּ 1:הַכְּרוּבִ֣ים 2:אֶת־ 3:כַּ֠נְפֵיהֶם 4:וַיֵּר֨וֹמּוּ 5:מִן־ 6:הָאָ֤רֶץ 7:לְעֵינַי֙ 8:בְּצֵאתָ֔ם 9:וְהָאֽוֹפַנִּ֖ים 10:לְעֻמָּתָ֑ם 11:וַֽיַּעֲמֹ֗ד 12:פֶּ֣תַח 13:שַׁ֤עַר 14:בֵּית־ 15:יְהוָה֙ 16:הַקַּדְמוֹנִ֔י 17:וּכְב֧וֹד 18:אֱלֹהֵֽי־ 19:יִשְׂרָאֵ֛ל 20:עֲלֵיהֶ֖ם 21:מִלְמָֽעְלָה׃
+EN: As I watched, the#0 cherubim lifted their wings and rose up from the#1 ground, with#0 the#2 wheels beside them#0 as they#0 went. And they#1 stopped at the#3 entrance of#0 the#4 east gate of#1 the#5 house of#2 the#6 LORD, with#1 the#7 glory of#3 the#8 God of#4 Israel above them#1.
+g 0 = lifted
+g 1 = the#0 cherubim
+g 3 = their wings
+g 4 = and rose up
+g 5 = from
+g 6 = the#1 ground
+g 7 = As I watched
+g 8 = as they went
+g 9 = with#0 the wheels
+g 10 = beside them
+g 11 = And they stopped
+g 12 = at the entrance
+g 14 = of#1 the house
+g 15 = of#2 the LORD
+g 17 = with#1 the glory
+g 18 = of#3 the God
+g 19 = of#4 Israel
+g 13 = of#0 the + gate
+g 16 = east
+g 20 = them#1
+g 21 = above
+s 2 = unrendered direct-object marker
+
+@ 10:20
+HE: הִ֣יא הַחַיָּ֗ה אֲשֶׁ֥ר רָאִ֛יתִי תַּ֥חַת אֱלֹהֵֽי־יִשְׂרָאֵ֖ל בִּֽנְהַר־כְּבָ֑ר וָאֵדַ֕ע כִּ֥י כְרוּבִ֖ים הֵֽמָּה׃
+TOK: 0:הִ֣יא 1:הַחַיָּ֗ה 2:אֲשֶׁ֥ר 3:רָאִ֛יתִי 4:תַּ֥חַת 5:אֱלֹהֵֽי־ 6:יִשְׂרָאֵ֖ל 7:בִּֽנְהַר־ 8:כְּבָ֑ר 9:וָאֵדַ֕ע 10:כִּ֥י 11:כְרוּבִ֖ים 12:הֵֽמָּה׃
+EN: These were#0 the#0 living creatures I#0 had seen beneath the#1 God of Israel by the#2 River Kebar, and I#1 knew that they were#1 cherubim.
+g 0 = These
+g 3 = I#0 had seen
+g 4 = beneath
+g 5 = the#1 God
+g 6 = of Israel
+g 7 = by the River
+g 8 = Kebar
+g 9 = and I knew
+g 10 = that
+g 11 = cherubim
+g 12 = they
+g 1 = the#0 living creatures
+s 2 = relative implicit after creatures
+t were#0 = supplied copula in the first identification
+t were#1 = supplied copula in the second identification
+
+@ 10:21
+HE: אַרְבָּעָ֨ה אַרְבָּעָ֤ה פָנִים֙ לְאֶחָ֔ד וְאַרְבַּ֥ע כְּנָפַ֖יִם לְאֶחָ֑ד וּדְמוּת֙ יְדֵ֣י אָדָ֔ם תַּ֖חַת כַּנְפֵיהֶֽם׃
+TOK: 0:אַרְבָּעָ֨ה 1:אַרְבָּעָ֤ה 2:פָנִים֙ 3:לְאֶחָ֔ד 4:וְאַרְבַּ֥ע 5:כְּנָפַ֖יִם 6:לְאֶחָ֑ד 7:וּדְמוּת֙ 8:יְדֵ֣י 9:אָדָ֔ם 10:תַּ֖חַת 11:כַּנְפֵיהֶֽם׃
+EN: Each had four#0 faces and four#1 wings#0, with what looked like human hands under their wings#1.
+g 2 = faces
+g 5 = wings#0
+g 7 = with what looked like
+g 8 = hands
+g 9 = human
+g 10 = under
+g 11 = their wings
+g 0 1 = four#0
+g 3 = Each + had
+g 4 = and four
+s 6 = repeated distributive implicit in the coordinated pair
+
+@ 10:22
+HE: וּדְמ֣וּת פְּנֵיהֶ֔ם הֵ֣מָּה הַפָּנִ֗ים אֲשֶׁ֤ר רָאִ֙יתִי֙ עַל־נְהַר־כְּבָ֔ר מַרְאֵיהֶ֖ם וְאוֹתָ֑ם אִ֛ישׁ אֶל־עֵ֥בֶר פָּנָ֖יו יֵלֵֽכוּ׃
+TOK: 0:וּדְמ֣וּת 1:פְּנֵיהֶ֔ם 2:הֵ֣מָּה 3:הַפָּנִ֗ים 4:אֲשֶׁ֤ר 5:רָאִ֙יתִי֙ 6:עַל־ 7:נְהַר־ 8:כְּבָ֔ר 9:מַרְאֵיהֶ֖ם 10:וְאוֹתָ֑ם 11:אִ֛ישׁ 12:אֶל־ 13:עֵ֥בֶר 14:פָּנָ֖יו 15:יֵלֵֽכוּ׃
+EN: Their faces#0 looked like the#0 faces#1 I had seen by the#1 River Kebar. Each creature went straight ahead.
+g 0 = looked like
+g 1 = Their faces
+g 3 = the#0 faces
+g 5 = I had seen
+g 6 = by
+g 7 = the#1 River
+g 8 = Kebar
+g 11 = Each
+g 15 = went
+g 12 13 14 = straight ahead
+s 2 = Hebrew pronoun linking the likeness to the earlier faces is implicit in BSB
+s 9 10 = repeated appearance and pronominal reference implicit in the comparison
+s 4 = relative implicit after faces
+t creature = supplied distributive referent

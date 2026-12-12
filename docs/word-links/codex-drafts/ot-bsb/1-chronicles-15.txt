@@ -1,0 +1,516 @@
+# Old Testament BSB review: 1 Chronicles 15
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 15:1
+HE: וַיַּֽעַשׂ־ל֥וֹ בָתִּ֖ים בְּעִ֣יר דָּוִ֑יד וַיָּ֤כֶן מָקוֹם֙ לַֽאֲר֣וֹן הָֽאֱלֹהִ֔ים וַיֶּט־ל֖וֹ אֹֽהֶל׃
+TOK: 0:וַיַּֽעַשׂ־ 1:ל֥וֹ 2:בָתִּ֖ים 3:בְּעִ֣יר 4:דָּוִ֑יד 5:וַיָּ֤כֶן 6:מָקוֹם֙ 7:לַֽאֲר֣וֹן 8:הָֽאֱלֹהִ֔ים 9:וַיֶּט־ 10:ל֖וֹ 11:אֹֽהֶל׃
+EN: David#0 constructed buildings for#0 himself in the#0 City of#0 David#1, and#0 he prepared a#0 place for#1 the#1 ark of#1 God and#1 pitched a#1 tent for#2 it.
+g 1 = for#0 himself
+g 2 = buildings
+g 3 = in the City
+g 4 = of#0 David
+g 5 = and#0 he prepared
+g 6 = a#0 place
+g 7 = for#1 the ark
+g 8 = of#1 God
+g 9 = and#1 pitched
+g 10 = for#2 it
+g 11 = a#1 tent
+g 0 = constructed
+t David#0 = The opening verb gives a third-person subject; BSB supplies David's name.
+
+@ 15:2
+HE: אָ֚ז אָמַ֣ר דָּוִ֔יד לֹ֤א לָשֵׂאת֙ אֶת־אֲר֣וֹן הָֽאֱלֹהִ֔ים כִּ֖י אִם־הַלְוִיִּ֑ם כִּי־בָ֣ם׀ בָּחַ֣ר יְהוָ֗ה לָשֵׂ֞את אֶת־אֲר֧וֹן יְהוָ֛ה וּֽלְשָׁרְת֖וֹ עַד־עוֹלָֽם׃
+TOK: 0:אָ֚ז 1:אָמַ֣ר 2:דָּוִ֔יד 3:לֹ֤א 4:לָשֵׂאת֙ 5:אֶת־ 6:אֲר֣וֹן 7:הָֽאֱלֹהִ֔ים 8:כִּ֖י 9:אִם־ 10:הַלְוִיִּ֑ם 11:כִּי־ 12:בָ֣ם׀ 13:בָּחַ֣ר 14:יְהוָ֗ה 15:לָשֵׂ֞את 16:אֶת־ 17:אֲר֧וֹן 18:יְהוָ֛ה 19:וּֽלְשָׁרְת֖וֹ 20:עַד־ 21:עוֹלָֽם׃
+EN: Then David said, “No one but the#0 Levites may carry#0 the#1 ark#0 of#0 God, because the#2 LORD#0 has chosen them to#0 carry#1 the#3 ark#1 of#1 the#4 LORD#1 and to#1 minister before Him forever.”
+g 0 = Then
+g 1 = said
+g 2 = David
+g 4 = may carry
+g 6 = the#1 ark
+g 7 = of#0 God
+g 10 = the#0 Levites
+g 11 = because
+g 14 = the#2 LORD
+g 15 = to#0 carry
+g 17 = the#3 ark
+g 18 = of#1 the LORD
+g 3 = No one
+g 8 9 = but // The two-word exception construction marks the restriction to the Levites.
+g 12 = them // The prepositional suffix becomes the object of choosing in English.
+g 13 = has chosen
+g 19 = and to minister before Him // The verb carries the pronominal recipient of the ministry.
+g 20 21 = forever
+s 5 = Direct-object marker before the ark of God.
+s 16 = Direct-object marker before the ark of the LORD.
+
+@ 15:3
+HE: וַיַּקְהֵ֥ל דָּוִ֛יד אֶת־כָּל־יִשְׂרָאֵ֖ל אֶל־יְרֽוּשָׁלִָ֑ם לְהַעֲלוֹת֙ אֶת־אֲר֣וֹן יְהוָ֔ה אֶל־מְקוֹמ֖וֹ אֲשֶׁר־הֵכִ֥ין לֽוֹ׃
+TOK: 0:וַיַּקְהֵ֥ל 1:דָּוִ֛יד 2:אֶת־ 3:כָּל־ 4:יִשְׂרָאֵ֖ל 5:אֶל־ 6:יְרֽוּשָׁלִָ֑ם 7:לְהַעֲלוֹת֙ 8:אֶת־ 9:אֲר֣וֹן 10:יְהוָ֔ה 11:אֶל־ 12:מְקוֹמ֖וֹ 13:אֲשֶׁר־ 14:הֵכִ֥ין 15:לֽוֹ׃
+EN: And David assembled all Israel in Jerusalem to#0 bring up the#0 ark of the#1 LORD to#1 the#2 place he had prepared for it.
+g 0 = And + assembled
+g 1 = David
+g 3 = all
+g 4 = Israel
+g 5 = in
+g 6 = Jerusalem
+g 7 = to#0 bring up
+g 9 = the#0 ark
+g 10 = of the LORD
+g 11 = to#1
+g 12 = the#2 place
+g 14 = he had prepared
+g 15 = for it
+s 2 = Direct-object marker for Israel.
+s 8 = Direct-object marker for the ark.
+s 13 = The English uses a zero relative in “the place he had prepared.”
+
+@ 15:4
+HE: וַיֶּאֱסֹ֥ף דָּוִ֛יד אֶת־בְּנֵ֥י אַֽהֲרֹ֖ן וְאֶת־הַלְוִיִּֽם׃
+TOK: 0:וַיֶּאֱסֹ֥ף 1:דָּוִ֛יד 2:אֶת־ 3:בְּנֵ֥י 4:אַֽהֲרֹ֖ן 5:וְאֶת־ 6:הַלְוִיִּֽם׃
+EN: Then he gathered together the#0 descendants of Aaron and the#1 Levites:
+g 0 = Then + gathered together
+g 1 = he
+g 3 = the#0 descendants
+g 4 = of Aaron
+g 5 = and
+g 6 = the#1 Levites
+s 2 = Direct-object marker before the descendants of Aaron.
+
+@ 15:5
+HE: לִבְנֵ֖י קְהָ֑ת אוּרִיאֵ֣ל הַשָּׂ֔ר וְאֶחָ֖יו מֵאָ֥ה וְעֶשְׂרִֽים׃
+TOK: 0:לִבְנֵ֖י 1:קְהָ֑ת 2:אוּרִיאֵ֣ל 3:הַשָּׂ֔ר 4:וְאֶחָ֖יו 5:מֵאָ֥ה 6:וְעֶשְׂרִֽים׃
+EN: From the#0 Kohathites, Uriel the#1 chief and 120 of his relatives;
+g 2 = Uriel
+g 3 = the#1 chief
+g 4 = and + of his relatives
+g 0 1 = From the Kohathites
+g 5 6 = 120
+
+@ 15:6
+HE: לִבְנֵ֖י מְרָרִ֑י עֲשָׂיָ֣ה הַשָּׂ֔ר וְאֶחָ֖יו מָאתַ֥יִם וְעֶשְׂרִֽים׃
+TOK: 0:לִבְנֵ֖י 1:מְרָרִ֑י 2:עֲשָׂיָ֣ה 3:הַשָּׂ֔ר 4:וְאֶחָ֖יו 5:מָאתַ֥יִם 6:וְעֶשְׂרִֽים׃
+EN: from the#0 Merarites, Asaiah the#1 chief and 220 of his relatives;
+g 2 = Asaiah
+g 3 = the#1 chief
+g 4 = and + of his relatives
+g 0 1 = from the Merarites
+g 5 6 = 220
+
+@ 15:7
+HE: לִבְנֵ֖י גֵּרְשׁ֑וֹם יוֹאֵ֣ל הַשָּׂ֔ר וְאֶחָ֖יו מֵאָ֥ה וּשְׁלֹשִֽׁים׃
+TOK: 0:לִבְנֵ֖י 1:גֵּרְשׁ֑וֹם 2:יוֹאֵ֣ל 3:הַשָּׂ֔ר 4:וְאֶחָ֖יו 5:מֵאָ֥ה 6:וּשְׁלֹשִֽׁים׃
+EN: from the#0 Gershomites, Joel the#1 chief and 130 of his relatives;
+g 2 = Joel
+g 3 = the#1 chief
+g 4 = and + of his relatives
+g 0 1 = from the Gershomites
+g 5 6 = 130
+
+@ 15:8
+HE: לִבְנֵ֖י אֱלִֽיצָפָ֑ן שְׁמַֽעְיָ֥ה הַשָּׂ֖ר וְאֶחָ֥יו מָאתָֽיִם׃
+TOK: 0:לִבְנֵ֖י 1:אֱלִֽיצָפָ֑ן 2:שְׁמַֽעְיָ֥ה 3:הַשָּׂ֖ר 4:וְאֶחָ֥יו 5:מָאתָֽיִם׃
+EN: from the#0 Elizaphanites, Shemaiah the#1 chief and 200 of his relatives;
+g 2 = Shemaiah
+g 3 = the#1 chief
+g 4 = and + of his relatives
+g 5 = 200
+g 0 1 = from the Elizaphanites
+
+@ 15:9
+HE: לִבְנֵ֖י חֶבְר֑וֹן אֱלִיאֵ֥ל הַשָּׂ֖ר וְאֶחָ֥יו שְׁמוֹנִֽים׃
+TOK: 0:לִבְנֵ֖י 1:חֶבְר֑וֹן 2:אֱלִיאֵ֥ל 3:הַשָּׂ֖ר 4:וְאֶחָ֥יו 5:שְׁמוֹנִֽים׃
+EN: from the#0 Hebronites, Eliel the#1 chief and 80 of his relatives;
+g 2 = Eliel
+g 3 = the#1 chief
+g 4 = and + of his relatives
+g 5 = 80
+g 0 1 = from the Hebronites
+
+@ 15:10
+HE: לִבְנֵ֖י עֻזִּיאֵ֑ל עַמִּינָדָ֣ב הַשָּׂ֔ר וְאֶחָ֕יו מֵאָ֖ה וּשְׁנֵ֥ים עָשָֽׂר׃
+TOK: 0:לִבְנֵ֖י 1:עֻזִּיאֵ֑ל 2:עַמִּינָדָ֣ב 3:הַשָּׂ֔ר 4:וְאֶחָ֕יו 5:מֵאָ֖ה 6:וּשְׁנֵ֥ים 7:עָשָֽׂר׃
+EN: and#0 from the#0 Uzzielites, Amminadab the#1 chief and#1 112 of his relatives.
+g 2 = Amminadab
+g 3 = the#1 chief
+g 4 = and#1 + of his relatives
+g 0 1 = from the Uzzielites
+g 5 6 7 = 112
+t and#0 = BSB adds the conjunction that closes the list of clans.
+
+@ 15:11
+HE: וַיִּקְרָ֣א דָוִ֔יד לְצָד֥וֹק וּלְאֶבְיָתָ֖ר הַכֹּֽהֲנִ֑ים וְלַלְוִיִּ֗ם לְאֽוּרִיאֵ֤ל עֲשָׂיָה֙ וְיוֹאֵ֣ל שְׁמַֽעְיָ֔ה וֶאֱלִיאֵ֖ל וְעַמִּינָדָֽב׃
+TOK: 0:וַיִּקְרָ֣א 1:דָוִ֔יד 2:לְצָד֥וֹק 3:וּלְאֶבְיָתָ֖ר 4:הַכֹּֽהֲנִ֑ים 5:וְלַלְוִיִּ֗ם 6:לְאֽוּרִיאֵ֤ל 7:עֲשָׂיָה֙ 8:וְיוֹאֵ֣ל 9:שְׁמַֽעְיָ֔ה 10:וֶאֱלִיאֵ֖ל 11:וְעַמִּינָדָֽב׃
+EN: David summoned the#0 priests Zadok and#0 Abiathar and#1 the#1 Levites Uriel, Asaiah, Joel, Shemaiah, Eliel, and#2 Amminadab.
+g 0 = summoned
+g 1 = David
+g 2 = Zadok
+g 3 = and#0 Abiathar
+g 4 = the#0 priests
+g 5 = and#1 the Levites
+g 6 = Uriel
+g 7 = Asaiah
+g 8 = Joel
+g 9 = Shemaiah
+g 10 = Eliel
+g 11 = and#2 Amminadab
+
+@ 15:12
+HE: וַיֹּ֣אמֶר לָהֶ֔ם אַתֶּ֛ם רָאשֵׁ֥י הָאָב֖וֹת לַלְוִיִּ֑ם הִֽתְקַדְּשׁוּ֙ אַתֶּ֣ם וַאֲחֵיכֶ֔ם וְהַֽעֲלִיתֶ֗ם אֵ֣ת אֲר֤וֹן יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל אֶל־הֲכִינ֖וֹתִי לֽוֹ׃
+TOK: 0:וַיֹּ֣אמֶר 1:לָהֶ֔ם 2:אַתֶּ֛ם 3:רָאשֵׁ֥י 4:הָאָב֖וֹת 5:לַלְוִיִּ֑ם 6:הִֽתְקַדְּשׁוּ֙ 7:אַתֶּ֣ם 8:וַאֲחֵיכֶ֔ם 9:וְהַֽעֲלִיתֶ֗ם 10:אֵ֣ת 11:אֲר֤וֹן 12:יְהוָה֙ 13:אֱלֹהֵ֣י 14:יִשְׂרָאֵ֔ל 15:אֶל־ 16:הֲכִינ֖וֹתִי 17:לֽוֹ׃
+EN: And he said to#0 them, “You#0 are the#0 heads of#0 the#1 Levitical families. You#1 and your relatives must consecrate yourselves so that you may bring the#2 ark of#1 the#3 LORD, the#4 God of#2 Israel, to#1 the#5 place I have prepared for it.
+g 0 = And he said
+g 1 = to#0 them
+g 2 = You#0
+g 3 = the#0 heads
+g 6 = must consecrate yourselves
+g 7 = You#1
+g 8 = and your relatives
+g 9 = so that you may bring
+g 11 = the#2 ark
+g 12 = of#1 the LORD
+g 13 = the#4 God
+g 14 = of#2 Israel
+g 16 = I have prepared
+g 17 = for it
+g 4 5 = of#0 the Levitical families // The Hebrew expresses the families by a construct and the following designation of their tribe.
+g 15 = to#1
+s 10 = Direct-object marker before the ark.
+t are = Supplied copula in the title of the people addressed.
+t the#5 place = The prior verses name the place; here Hebrew has only the preposition before “I have prepared.”
+
+@ 15:13
+HE: כִּ֛י לְמַ בָּרִ֥אשׁוֹנָ֖ה לֹ֣א אַתֶּ֑ם פָּרַ֨ץ יְהוָ֤ה אֱלֹהֵ֨ינוּ֙ בָּ֔נוּ כִּי־לֹ֥א דְרַשְׁנֻ֖הוּ כַּמִּשְׁפָּֽט׃
+TOK: 0:כִּ֛י 1:לְמַ 2:בָּרִ֥אשׁוֹנָ֖ה 3:לֹ֣א 4:אַתֶּ֑ם 5:פָּרַ֨ץ 6:יְהוָ֤ה 7:אֱלֹהֵ֨ינוּ֙ 8:בָּ֔נוּ 9:כִּי־ 10:לֹ֥א 11:דְרַשְׁנֻ֖הוּ 12:כַּמִּשְׁפָּֽט׃
+EN: It was because you Levites were not#0 with us#0 the#0 first time that the#1 LORD our God burst forth in anger against us#1. For we did not#1 consult Him about the#2 proper order.”
+g 4 = you Levites
+g 5 = burst forth in anger
+g 7 = our God
+g 8 = against us
+g 9 = For
+g 12 = about the proper order
+g 0 = because + that // The introductory causal expression is expanded into an English cleft.
+g 2 = the#0 first time
+g 3 = not#0
+g 6 = the#1 LORD
+g 10 = not#1
+g 11 = we did + consult Him
+s 1 = The source's interrogative particle has no distinct rendering in BSB's causal sentence.
+t It was = BSB supplies a subject and copula to introduce the causal sentence.
+t were = The first subordinate clause has an explicit pronoun and negative, without a Hebrew verb.
+t with us = BSB supplies the circumstances of the Levites' absence.
+
+@ 15:14
+HE: וַיִּֽתְקַדְּשׁ֔וּ הַכֹּהֲנִ֖ים וְהַלְוִיִּ֑ם לְהַעֲל֕וֹת אֶת־אֲר֥וֹן יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּֽתְקַדְּשׁ֔וּ 1:הַכֹּהֲנִ֖ים 2:וְהַלְוִיִּ֑ם 3:לְהַעֲל֕וֹת 4:אֶת־ 5:אֲר֥וֹן 6:יְהוָ֖ה 7:אֱלֹהֵ֥י 8:יִשְׂרָאֵֽל׃
+EN: So the#0 priests and Levites consecrated themselves to bring up the#1 ark of#0 the#2 LORD, the#3 God of#1 Israel.
+g 2 = and Levites
+g 3 = to bring up
+g 5 = the#1 ark
+g 6 = of#0 the LORD
+g 7 = the#3 God
+g 8 = of#1 Israel
+g 0 = So + consecrated themselves
+g 1 = the#0 priests
+s 4 = Direct-object marker before the ark.
+
+@ 15:15
+HE: וַיִּשְׂא֣וּ בְנֵֽי־הַלְוִיִּ֗ם אֵ֚ת אֲר֣וֹן הָֽאֱלֹהִ֔ים כַּאֲשֶׁ֛ר צִוָּ֥ה מֹשֶׁ֖ה כִּדְבַ֣ר יְהוָ֑ה בִּכְתֵפָ֥ם בַּמֹּט֖וֹת עֲלֵיהֶֽם׃
+TOK: 0:וַיִּשְׂא֣וּ 1:בְנֵֽי־ 2:הַלְוִיִּ֗ם 3:אֵ֚ת 4:אֲר֣וֹן 5:הָֽאֱלֹהִ֔ים 6:כַּאֲשֶׁ֛ר 7:צִוָּ֥ה 8:מֹשֶׁ֖ה 9:כִּדְבַ֣ר 10:יְהוָ֑ה 11:בִּכְתֵפָ֥ם 12:בַּמֹּט֖וֹת 13:עֲלֵיהֶֽם׃
+EN: And the#0 Levites carried the#1 ark of#0 God on their shoulders with#0 the#2 poles, as Moses had commanded in accordance with#1 the#3 word of#1 the#4 LORD.
+g 0 = And + carried
+g 4 = the#1 ark
+g 5 = of#0 God
+g 6 = as
+g 7 = had commanded
+g 8 = Moses
+g 9 = in accordance with the word
+g 10 = of#1 the LORD
+g 11 = on their shoulders
+g 12 = with#0 the poles
+g 1 2 = the#0 Levites
+s 3 = Direct-object marker for the ark.
+s 13 = Hebrew adds “upon them” after the poles phrase. The location is already expressed with the shoulder phrase in English.
+
+@ 15:16
+HE: וַיֹּ֣אמֶר דָּוִיד֮ לְשָׂרֵ֣י הַלְוִיִּם֒ לְהַֽעֲמִ֗יד אֶת־אֲחֵיהֶם֙ הַמְשֹׁ֣רְרִ֔ים בִּכְלֵי־שִׁ֛יר נְבָלִ֥ים וְכִנֹּר֖וֹת וּמְצִלְתָּ֑יִם מַשְׁמִיעִ֥ים לְהָרִֽים־בְּק֖וֹל לְשִׂמְחָֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:דָּוִיד֮ 2:לְשָׂרֵ֣י 3:הַלְוִיִּם֒ 4:לְהַֽעֲמִ֗יד 5:אֶת־ 6:אֲחֵיהֶם֙ 7:הַמְשֹׁ֣רְרִ֔ים 8:בִּכְלֵי־ 9:שִׁ֛יר 10:נְבָלִ֥ים 11:וְכִנֹּר֖וֹת 12:וּמְצִלְתָּ֑יִם 13:מַשְׁמִיעִ֥ים 14:לְהָרִֽים־ 15:בְּק֖וֹל 16:לְשִׂמְחָֽה׃
+EN: David also told the#0 leaders of the#1 Levites to#0 appoint their#0 relatives as singers to#1 lift up their#1 voices with joy, accompanied by musical instruments—harps, lyres, and cymbals.
+g 2 = the#0 leaders
+g 3 = of the Levites
+g 4 = to#0 appoint
+g 6 = their#0 relatives
+g 7 = as singers
+g 10 = harps
+g 11 = lyres
+g 12 = and cymbals
+g 16 = with joy
+g 0 = also told
+g 1 = David
+g 8 = accompanied by + instruments
+g 9 = musical
+g 13 14 = to#1 lift up // The Hebrew sounding and lifting verbs describe the one vocal expression.
+g 15 = voices
+s 5 = Direct-object marker for the relatives appointed.
+t their#1 = The Hebrew voice noun carries no possessive suffix.
+
+@ 15:17
+HE: וַיַּעֲמִ֣ידוּ הַלְוִיִּ֗ם אֵ֚ת הֵימָ֣ן בֶּן־יוֹאֵ֔ל וּמִ֨ן־אֶחָ֔יו אָסָ֖ף בֶּן־בֶּֽרֶכְיָ֑הוּ וּמִן־בְּנֵ֤י מְרָרִי֙ אֲחֵיהֶ֔ם אֵיתָ֖ן בֶּן־קֽוּשָׁיָֽהוּ׃
+TOK: 0:וַיַּעֲמִ֣ידוּ 1:הַלְוִיִּ֗ם 2:אֵ֚ת 3:הֵימָ֣ן 4:בֶּן־ 5:יוֹאֵ֔ל 6:וּמִ֨ן־ 7:אֶחָ֔יו 8:אָסָ֖ף 9:בֶּן־ 10:בֶּֽרֶכְיָ֑הוּ 11:וּמִן־ 12:בְּנֵ֤י 13:מְרָרִי֙ 14:אֲחֵיהֶ֔ם 15:אֵיתָ֖ן 16:בֶּן־ 17:קֽוּשָׁיָֽהוּ׃
+EN: So the#0 Levites appointed Heman son#0 of#0 Joel; from#0 his brothers#0, Asaph son#1 of#1 Berechiah; from#1 their brothers#1 the#1 Merarites, Ethan son#2 of#2 Kushaiah;
+g 0 = So + appointed
+g 1 = the#0 Levites
+g 3 = Heman
+g 4 = son#0
+g 5 = of#0 Joel
+g 6 = from#0
+g 7 = his brothers
+g 8 = Asaph
+g 9 = son#1
+g 10 = of#1 Berechiah
+g 11 = from#1
+g 14 = their brothers
+g 15 = Ethan
+g 16 = son#2
+g 17 = of#2 Kushaiah
+g 12 13 = the#1 Merarites
+s 2 = Direct-object marker before Heman.
+
+@ 15:18
+HE: וְעִמָּהֶ֖ם אֲחֵיהֶ֣ם הַמִּשְׁנִ֑ים זְכַרְיָ֡הוּ בֵּ֡ן וְיַֽעֲזִיאֵ֡ל וּשְׁמִֽירָמ֡וֹת וִיחִיאֵ֣ל׀ וְעֻנִּ֡י אֱלִיאָ֡ב וּבְנָיָ֡הוּ וּמַֽעֲשֵׂיָ֡הוּ וּמַתִּתְיָהוּ֩ וֶאֱלִ֨יפְלֵ֜הוּ וּמִקְנֵיָ֨הוּ וְעֹבֵ֥ד אֱדֹ֛ם וִֽיעִיאֵ֖ל הַשֹּׁעֲרִֽים׃
+TOK: 0:וְעִמָּהֶ֖ם 1:אֲחֵיהֶ֣ם 2:הַמִּשְׁנִ֑ים 3:זְכַרְיָ֡הוּ 4:בֵּ֡ן 5:וְיַֽעֲזִיאֵ֡ל 6:וּשְׁמִֽירָמ֡וֹת 7:וִיחִיאֵ֣ל׀ 8:וְעֻנִּ֡י 9:אֱלִיאָ֡ב 10:וּבְנָיָ֡הוּ 11:וּמַֽעֲשֵׂיָ֡הוּ 12:וּמַתִּתְיָהוּ֩ 13:וֶאֱלִ֨יפְלֵ֜הוּ 14:וּמִקְנֵיָ֨הוּ 15:וְעֹבֵ֥ד 16:אֱדֹ֛ם 17:וִֽיעִיאֵ֖ל 18:הַשֹּׁעֲרִֽים׃
+EN: and#0 with them their brothers next in rank: Zechariah, Jaaziel, Shemiramoth, Jehiel, Unni, Eliab, Benaiah, Maaseiah, Mattithiah, Eliphelehu, Mikneiah, and#1 the gatekeepers Obed-edom and#2 Jeiel.
+g 0 = and#0 with them
+g 1 = their brothers
+g 2 = next in rank
+g 3 = Zechariah
+g 5 = Jaaziel
+g 6 = Shemiramoth
+g 7 = Jehiel
+g 8 = Unni
+g 9 = Eliab
+g 10 = Benaiah
+g 11 = Maaseiah
+g 12 = Mattithiah
+g 13 = Eliphelehu
+g 14 = Mikneiah
+g 17 = and#2 Jeiel
+g 15 16 = and#1 + Obed-edom
+g 18 = the gatekeepers
+s 4 = Variant 1chr-15-18a: BSB follows the named Hebrew and Greek witnesses that lack the written Ben.
+
+@ 15:19
+HE: וְהַמְשֹׁ֣רְרִ֔ים הֵימָ֥ן אָסָ֖ף וְאֵיתָ֑ן בִּמְצִלְתַּ֥יִם נְחֹ֖שֶׁת לְהַשְׁמִֽיעַ׃
+TOK: 0:וְהַמְשֹׁ֣רְרִ֔ים 1:הֵימָ֥ן 2:אָסָ֖ף 3:וְאֵיתָ֑ן 4:בִּמְצִלְתַּ֥יִם 5:נְחֹ֖שֶׁת 6:לְהַשְׁמִֽיעַ׃
+EN: The musicians Heman, Asaph, and Ethan were to sound the bronze cymbals.
+g 0 = The musicians
+g 1 = Heman
+g 2 = Asaph
+g 3 = and Ethan
+g 6 = were to sound
+g 4 = the + cymbals
+g 5 = bronze
+
+@ 15:20
+HE: וּזְכַרְיָ֨ה וַעֲזִיאֵ֜ל וּשְׁמִֽירָמ֤וֹת וִֽיחִיאֵל֙ וְעֻנִּ֣י וֶֽאֱלִיאָ֔ב וּמַעֲשֵׂיָ֖הוּ וּבְנָיָ֑הוּ בִּנְבָלִ֖ים עַל־עֲלָמֽוֹת׃
+TOK: 0:וּזְכַרְיָ֨ה 1:וַעֲזִיאֵ֜ל 2:וּשְׁמִֽירָמ֤וֹת 3:וִֽיחִיאֵל֙ 4:וְעֻנִּ֣י 5:וֶֽאֱלִיאָ֔ב 6:וּמַעֲשֵׂיָ֖הוּ 7:וּבְנָיָ֑הוּ 8:בִּנְבָלִ֖ים 9:עַל־ 10:עֲלָמֽוֹת׃
+EN: Zechariah, Aziel, Shemiramoth, Jehiel, Unni, Eliab, Maaseiah, and Benaiah were to#0 play the harps according to#1 Alamoth.
+g 0 = Zechariah
+g 1 = Aziel
+g 2 = Shemiramoth
+g 3 = Jehiel
+g 4 = Unni
+g 5 = Eliab
+g 6 = Maaseiah
+g 7 = and Benaiah
+g 9 = according to
+g 10 = Alamoth
+g 8 = the harps
+t were to play = The Hebrew gives the assignment through a prepositional phrase naming the instruments, with no verb of playing.
+
+@ 15:21
+HE: וּמַתִּתְיָ֣הוּ וֶאֱלִֽיפְלֵ֗הוּ וּמִקְנֵיָ֙הוּ֙ וְעֹבֵ֣ד אֱדֹ֔ם וִֽיעִיאֵ֖ל וַעֲזַזְיָ֑הוּ בְּכִנֹּר֥וֹת עַל־הַשְּׁמִינִ֖ית לְנַצֵּֽחַ׃
+TOK: 0:וּמַתִּתְיָ֣הוּ 1:וֶאֱלִֽיפְלֵ֗הוּ 2:וּמִקְנֵיָ֙הוּ֙ 3:וְעֹבֵ֣ד 4:אֱדֹ֔ם 5:וִֽיעִיאֵ֖ל 6:וַעֲזַזְיָ֑הוּ 7:בְּכִנֹּר֥וֹת 8:עַל־ 9:הַשְּׁמִינִ֖ית 10:לְנַצֵּֽחַ׃
+EN: And Mattithiah, Eliphelehu, Mikneiah, Obed-edom, Jeiel, and Azaziah were to#0 lead the music with lyres according to#1 Sheminith.
+g 0 = And Mattithiah
+g 1 = Eliphelehu
+g 2 = Mikneiah
+g 3 4 = Obed-edom
+g 5 = Jeiel
+g 6 = and Azaziah
+g 7 = with lyres
+g 8 = according to
+g 9 = Sheminith
+g 10 = were to lead the music
+
+@ 15:22
+HE: וּכְנַנְיָ֥הוּ שַֽׂר־הַלְוִיִּ֖ם בְּמַשָּׂ֑א יָסֹר֙ בַּמַּשָּׂ֔א כִּ֥י מֵבִ֖ין הֽוּא׃
+TOK: 0:וּכְנַנְיָ֥הוּ 1:שַֽׂר־ 2:הַלְוִיִּ֖ם 3:בְּמַשָּׂ֑א 4:יָסֹר֙ 5:בַּמַּשָּׂ֔א 6:כִּ֥י 7:מֵבִ֖ין 8:הֽוּא׃
+EN: Chenaniah the#0 head Levite was#0 the#1 director of the#2 music because he was#1 highly skilled.
+g 0 = Chenaniah
+g 1 = the#0 head
+g 2 = Levite
+g 4 = was#0 the director
+g 6 = because
+g 7 = highly skilled
+g 8 = he
+g 3 = of the music // The Hebrew repeats the domain of the oversight, which BSB expresses once.
+s 5 = The second use of the same term for the music is absorbed into the single English expression.
+t was#1 = Supplied copula before “highly skilled.”
+
+@ 15:23
+HE: וּבֶֽרֶכְיָה֙ וְאֶלְקָנָ֔ה שֹׁעֲרִ֖ים לָאָרֽוֹן׃
+TOK: 0:וּבֶֽרֶכְיָה֙ 1:וְאֶלְקָנָ֔ה 2:שֹׁעֲרִ֖ים 3:לָאָרֽוֹן׃
+EN: Berechiah and Elkanah were to be guardians of the ark.
+g 0 = Berechiah
+g 1 = and Elkanah
+g 3 = of the ark
+g 2 = guardians
+t were to be = English adds a statement of assignment before the Hebrew title.
+
+@ 15:24
+HE: וּשְׁבַנְיָ֡הוּ וְיֽוֹשָׁפָ֡ט וּנְתַנְאֵ֡ל וַעֲמָשַׂ֡י וּ֠זְכַרְיָהוּ וּבְנָיָ֤הוּ וֶֽאֱלִיעֶ֙זֶר֙ הַכֹּ֣הֲנִ֔ים מחצצרים בַּחֲצֹ֣צְר֔וֹת לִפְנֵ֖י אֲר֣וֹן הָֽאֱלֹהִ֑ים וְעֹבֵ֤ד אֱדֹם֙ וִֽיחִיָּ֔ה שֹׁעֲרִ֖ים לָאָרֽוֹן׃
+TOK: 0:וּשְׁבַנְיָ֡הוּ 1:וְיֽוֹשָׁפָ֡ט 2:וּנְתַנְאֵ֡ל 3:וַעֲמָשַׂ֡י 4:וּ֠זְכַרְיָהוּ 5:וּבְנָיָ֤הוּ 6:וֶֽאֱלִיעֶ֙זֶר֙ 7:הַכֹּ֣הֲנִ֔ים 8:מחצצרים 9:בַּחֲצֹ֣צְר֔וֹת 10:לִפְנֵ֖י 11:אֲר֣וֹן 12:הָֽאֱלֹהִ֑ים 13:וְעֹבֵ֤ד 14:אֱדֹם֙ 15:וִֽיחִיָּ֔ה 16:שֹׁעֲרִ֖ים 17:לָאָרֽוֹן׃
+EN: Shebaniah, Joshaphat, Nethanel, Amasai, Zechariah, Benaiah, and#0 Eliezer—the#0 priests—were#0 to#0 blow the#1 trumpets before the#2 ark#0 of#0 God. Obed-edom and#1 Jehiah were#1 also to#1 be guardians of#1 the#3 ark#1.
+g 0 = Shebaniah
+g 1 = Joshaphat
+g 2 = Nethanel
+g 3 = Amasai
+g 4 = Zechariah
+g 5 = Benaiah
+g 6 = and#0 Eliezer
+g 7 = the#0 priests
+g 9 = the#1 trumpets
+g 10 = before
+g 11 = the#2 ark
+g 12 = of#0 God
+g 15 = and#1 Jehiah
+g 17 = of#1 the ark
+g 8 = were#0 to blow // The written and read spellings express the same trumpet action.
+g 13 14 = Obed-edom + also // BSB places the force of the introductory conjunction in the predicate.
+g 16 = guardians
+t were#1 = Supplied copula in the second assignment.
+t to#1 be = English expands the second pair’s title into an assignment.
+
+@ 15:25
+HE: וַיְהִ֥י דָוִ֛יד וְזִקְנֵ֥י יִשְׂרָאֵ֖ל וְשָׂרֵ֣י הָאֲלָפִ֑ים הַהֹֽלְכִ֗ים לְֽהַעֲל֞וֹת אֶת־אֲר֧וֹן בְּרִית־יְהוָ֛ה מִן־בֵּ֥ית עֹבֵֽד־אֱדֹ֖ם בְּשִׂמְחָֽה׃
+TOK: 0:וַיְהִ֥י 1:דָוִ֛יד 2:וְזִקְנֵ֥י 3:יִשְׂרָאֵ֖ל 4:וְשָׂרֵ֣י 5:הָאֲלָפִ֑ים 6:הַהֹֽלְכִ֗ים 7:לְֽהַעֲל֞וֹת 8:אֶת־ 9:אֲר֧וֹן 10:בְּרִית־ 11:יְהוָ֛ה 12:מִן־ 13:בֵּ֥ית 14:עֹבֵֽד־ 15:אֱדֹ֖ם 16:בְּשִׂמְחָֽה׃
+EN: So David, the#0 elders of#0 Israel, and the#1 commanders of#1 thousands went with rejoicing to bring the#2 ark of#2 the#3 covenant of#3 the#4 LORD from the#5 house of#4 Obed-edom.
+g 0 = So
+g 1 = David
+g 2 = the#0 elders
+g 3 = of#0 Israel
+g 4 = and the commanders
+g 5 = of#1 thousands
+g 6 = went
+g 7 = to bring
+g 9 = the#2 ark
+g 10 = of#2 the covenant
+g 11 = of#3 the LORD
+g 12 = from
+g 13 = the#5 house
+g 14 15 = of#4 Obed-edom
+g 16 = with rejoicing
+s 8 = Direct-object marker for the ark.
+
+@ 15:26
+HE: וַֽיְהִי֙ בֶּעְזֹ֣ר הָֽאֱלֹהִ֔ים אֶ֨ת־הַלְוִיִּ֔ם נֹשְׂאֵ֖י אֲר֣וֹן בְּרִית־יְהוָ֑ה וַיִּזְבְּח֥וּ שִׁבְעָֽה־פָרִ֖ים וְשִׁבְעָ֥ה אֵילִֽים׃
+TOK: 0:וַֽיְהִי֙ 1:בֶּעְזֹ֣ר 2:הָֽאֱלֹהִ֔ים 3:אֶ֨ת־ 4:הַלְוִיִּ֔ם 5:נֹשְׂאֵ֖י 6:אֲר֣וֹן 7:בְּרִית־ 8:יְהוָ֑ה 9:וַיִּזְבְּח֥וּ 10:שִׁבְעָֽה־ 11:פָרִ֖ים 12:וְשִׁבְעָ֥ה 13:אֵילִֽים׃
+EN: And because God helped the#0 Levites who were carrying the#1 ark of#0 the#2 covenant of#1 the#3 LORD, they sacrificed seven#0 bulls and seven#1 rams.
+g 4 = the#0 Levites
+g 5 = who were carrying
+g 6 = the#1 ark
+g 7 = of#0 the covenant
+g 8 = of#1 the LORD
+g 9 = they sacrificed
+g 10 = seven#0
+g 11 = bulls
+g 12 = and seven
+g 13 = rams
+g 0 = And
+g 1 = because + helped
+g 2 = God
+s 3 = Direct-object marker before the Levites.
+
+@ 15:27
+HE: וְדָוִ֞יד מְכֻרְבָּ֣ל׀ בִּמְעִ֣יל בּ֗וּץ וְכָל־הַלְוִיִּם֙ הַנֹּשְׂאִ֣ים אֶת־הָאָר֔וֹן וְהַמְשֹׁ֣רְרִ֔ים וּכְנַנְיָ֛ה הַשַּׂ֥ר הַמַּשָּׂ֖א הַמְשֹֽׁרְרִ֑ים וְעַל־דָּוִ֖יד אֵפ֥וֹד בָּֽד׃
+TOK: 0:וְדָוִ֞יד 1:מְכֻרְבָּ֣ל׀ 2:בִּמְעִ֣יל 3:בּ֗וּץ 4:וְכָל־ 5:הַלְוִיִּם֙ 6:הַנֹּשְׂאִ֣ים 7:אֶת־ 8:הָאָר֔וֹן 9:וְהַמְשֹׁ֣רְרִ֔ים 10:וּכְנַנְיָ֛ה 11:הַשַּׂ֥ר 12:הַמַּשָּׂ֖א 13:הַמְשֹֽׁרְרִ֑ים 14:וְעַל־ 15:דָּוִ֖יד 16:אֵפ֥וֹד 17:בָּֽד׃
+EN: Now David#0 was dressed in a#0 robe of#0 fine linen#0, as#0 were#0 all the#0 Levites who were#1 carrying the#1 ark, as#1 well as#2 the#2 singers#0 and Chenaniah, the#3 director of#1 music for the#4 singers#1. David#1 also wore a#1 linen#1 ephod.
+g 0 = Now David
+g 2 = in a robe
+g 3 = of#0 fine linen
+g 4 = as#0 + all
+g 5 = the#0 Levites
+g 6 = who were carrying
+g 8 = the#1 ark
+g 9 = as#1 well as the singers
+g 10 = and Chenaniah
+g 11 = the#3 director
+g 12 = of#1 music
+g 13 = for the singers
+g 15 = David#1
+g 1 = was dressed + were#0 // BSB repeats the first garment predicate in the comparative clause.
+g 14 = also wore // The Hebrew “and upon David” becomes a statement about what he wore.
+g 16 = a#1 + ephod
+g 17 = linen#1
+s 7 = Direct-object marker for the ark.
+
+@ 15:28
+HE: וְכָל־יִשְׂרָאֵ֗ל מַעֲלִים֙ אֶת־אֲר֣וֹן בְּרִית־יְהוָ֔ה בִּתְרוּעָה֙ וּבְק֣וֹל שׁוֹפָ֔ר וּבַחֲצֹצְר֖וֹת וּבִמְצִלְתָּ֑יִם מַשְׁמִעִ֕ים בִּנְבָלִ֖ים וְכִנֹּרֽוֹת׃
+TOK: 0:וְכָל־ 1:יִשְׂרָאֵ֗ל 2:מַעֲלִים֙ 3:אֶת־ 4:אֲר֣וֹן 5:בְּרִית־ 6:יְהוָ֔ה 7:בִּתְרוּעָה֙ 8:וּבְק֣וֹל 9:שׁוֹפָ֔ר 10:וּבַחֲצֹצְר֖וֹת 11:וּבִמְצִלְתָּ֑יִם 12:מַשְׁמִעִ֕ים 13:בִּנְבָלִ֖ים 14:וְכִנֹּרֽוֹת׃
+EN: So all Israel brought up the#0 ark of#0 the#1 covenant of#1 the#2 LORD with#0 shouting, with#1 the#3 sounding of#2 rams’ horns and#0 trumpets, and#1 with#2 cymbals and#2 the#4 music of#3 harps and#3 lyres.
+g 0 = So all
+g 1 = Israel
+g 2 = brought up
+g 4 = the#0 ark
+g 5 = of#0 the covenant
+g 6 = of#1 the LORD
+g 7 = with#0 shouting
+g 8 = with#1 the sounding
+g 9 = of#2 rams’ horns
+g 10 = and#0 trumpets
+g 11 = and#1 with cymbals
+g 12 = and#2 the music
+g 13 = of#3 harps
+g 14 = and#3 lyres
+s 3 = Direct-object marker for the ark.
+
+@ 15:29
+HE: וַיְהִ֗י אֲרוֹן֙ בְּרִ֣ית יְהוָ֔ה בָּ֖א עַד־עִ֣יר דָּוִ֑יד וּמִיכַ֨ל בַּת־שָׁא֜וּל נִשְׁקְפָ֣ה׀ בְּעַ֣ד הַחַלּ֗וֹן וַתֵּ֨רֶא אֶת־הַמֶּ֤לֶךְ דָּוִיד֙ מְרַקֵּ֣ד וּמְשַׂחֵ֔ק וַתִּ֥בֶז ל֖וֹ בְּלִבָּֽהּ׃
+TOK: 0:וַיְהִ֗י 1:אֲרוֹן֙ 2:בְּרִ֣ית 3:יְהוָ֔ה 4:בָּ֖א 5:עַד־ 6:עִ֣יר 7:דָּוִ֑יד 8:וּמִיכַ֨ל 9:בַּת־ 10:שָׁא֜וּל 11:נִשְׁקְפָ֣ה׀ 12:בְּעַ֣ד 13:הַחַלּ֗וֹן 14:וַתֵּ֨רֶא 15:אֶת־ 16:הַמֶּ֤לֶךְ 17:דָּוִיד֙ 18:מְרַקֵּ֣ד 19:וּמְשַׂחֵ֔ק 20:וַתִּ֥בֶז 21:ל֖וֹ 22:בְּלִבָּֽהּ׃
+EN: As the#0 ark of#0 the#1 covenant of#1 the#2 LORD was entering the#3 City of#2 David#0, Saul’s daughter Michal looked down from a window and#0 saw King David#1 dancing and#1 celebrating, and#2 she despised him in her heart.
+g 2 = of#0 the covenant
+g 3 = of#1 the LORD
+g 6 = the#3 City
+g 7 = of#2 David
+g 8 = Michal
+g 9 = daughter
+g 10 = Saul’s
+g 11 = looked down
+g 12 = from
+g 13 = a window
+g 14 = and#0 saw
+g 16 = King
+g 17 = David#1
+g 18 = dancing
+g 19 = and#1 celebrating
+g 20 = and#2 she despised
+g 21 = him
+g 22 = in her heart
+g 0 = As
+g 1 = the#0 ark
+g 4 = was entering
+s 5 = The Hebrew endpoint preposition is implicit in English “entering” with its direct object.
+s 15 = Direct-object marker before King David.

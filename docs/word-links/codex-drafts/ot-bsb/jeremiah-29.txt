@@ -1,0 +1,730 @@
+# Old Testament BSB review: Jeremiah 29
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 29:1
+HE: וְאֵ֙לֶּה֙ דִּבְרֵ֣י הַסֵּ֔פֶר אֲשֶׁ֥ר שָׁלַ֛ח יִרְמְיָ֥ה הַנָּבִ֖יא מִירוּשָׁלִָ֑ם אֶל־יֶ֜תֶר זִקְנֵ֣י הַגּוֹלָ֗ה וְאֶל־הַכֹּהֲנִ֤ים וְאֶל־הַנְּבִיאִים֙ וְאֶל־כָּל־הָעָ֔ם אֲשֶׁ֨ר הֶגְלָ֧ה נְבֽוּכַדְנֶאצַּ֛ר מִירוּשָׁלִַ֖ם בָּבֶֽלָה׃
+TOK: 0:וְאֵ֙לֶּה֙ 1:דִּבְרֵ֣י 2:הַסֵּ֔פֶר 3:אֲשֶׁ֥ר 4:שָׁלַ֛ח 5:יִרְמְיָ֥ה 6:הַנָּבִ֖יא 7:מִירוּשָׁלִָ֑ם 8:אֶל־ 9:יֶ֜תֶר 10:זִקְנֵ֣י 11:הַגּוֹלָ֗ה 12:וְאֶל־ 13:הַכֹּהֲנִ֤ים 14:וְאֶל־ 15:הַנְּבִיאִים֙ 16:וְאֶל־ 17:כָּל־ 18:הָעָ֔ם 19:אֲשֶׁ֨ר 20:הֶגְלָ֧ה 21:נְבֽוּכַדְנֶאצַּ֛ר 22:מִירוּשָׁלִַ֖ם 23:בָּבֶֽלָה׃
+EN: This is the#0 text of the#1 letter that Jeremiah the#2 prophet sent from#0 Jerusalem#0 to#0 the#3 surviving elders among the#4 exiles and#0 to#1 the#5 priests, the#6 prophets, and#1 all the#7 others Nebuchadnezzar had carried into exile from#1 Jerusalem#1 to#2 Babylon.
+g 0 = This
+g 1 = the#0 text
+g 2 = of the letter
+g 3 = that
+g 4 = sent
+g 5 = Jeremiah
+g 6 = the#2 prophet
+g 7 = from#0 Jerusalem
+g 8 = to#0
+g 9 = the#3 surviving
+g 10 = elders
+g 11 = among the exiles
+g 12 = and#0 to
+g 13 = the#5 priests
+g 15 = the#6 prophets
+g 16 = and#1
+g 17 = all
+g 18 = the#7 others
+g 20 = had carried into exile
+g 21 = Nebuchadnezzar
+g 22 = from#1 Jerusalem
+g 23 = to#2 Babylon
+s 14 = The repeated Hebrew direction marker before the prophets is shared with the preceding priests in English.
+s 19 = BSB uses a contact relative after “all the others” and leaves its relative marker implicit.
+t is = English supplies the verb in the nominal introduction to the letter.
+
+@ 29:2
+HE: אַחֲרֵ֣י צֵ֣את יְכָנְיָֽה־הַ֠מֶּלֶךְ וְהַגְּבִירָ֨ה וְהַסָּרִיסִ֜ים שָׂרֵ֨י יְהוּדָ֧ה וִירוּשָׁלִַ֛ם וְהֶחָרָ֥שׁ וְהַמַּסְגֵּ֖ר מִירוּשָׁלִָֽם׃
+TOK: 0:אַחֲרֵ֣י 1:צֵ֣את 2:יְכָנְיָֽה־ 3:הַ֠מֶּלֶךְ 4:וְהַגְּבִירָ֨ה 5:וְהַסָּרִיסִ֜ים 6:שָׂרֵ֨י 7:יְהוּדָ֧ה 8:וִירוּשָׁלִַ֛ם 9:וְהֶחָרָ֥שׁ 10:וְהַמַּסְגֵּ֖ר 11:מִירוּשָׁלִָֽם׃
+EN: (This was after King Jeconiah, the#0 queen mother, the#1 court officials#0, the#2 officials#1 of Judah and#0 Jerusalem#0, the#3 craftsmen, and#1 the#4 metalsmiths had been exiled from Jerusalem#1.)
+g 1 = had been exiled
+g 2 = Jeconiah
+g 3 = King
+g 4 = the#0 queen mother
+g 5 = the#1 court officials
+g 6 = the#2 officials
+g 7 = of Judah
+g 8 = and#0 Jerusalem
+g 9 = the#3 craftsmen
+g 10 = and#1 the metalsmiths
+g 11 = from Jerusalem
+g 0 = after
+t This was = English adds an independent clause for the parenthetical introduction. Hebrew starts with the preposition after.
+
+@ 29:3
+HE: בְּיַד֙ אֶלְעָשָׂ֣ה בֶן־שָׁפָ֔ן וּגְמַרְיָ֖ה בֶּן־חִלְקִיָּ֑ה אֲשֶׁ֨ר שָׁלַ֜ח צִדְקִיָּ֣ה מֶֽלֶךְ־יְהוּדָ֗ה אֶל־נְבוּכַדְנֶאצַּ֛ר מֶ֥לֶךְ בָּבֶ֖ל בָּבֶ֥לָה לֵאמֹֽר׃
+TOK: 0:בְּיַד֙ 1:אֶלְעָשָׂ֣ה 2:בֶן־ 3:שָׁפָ֔ן 4:וּגְמַרְיָ֖ה 5:בֶּן־ 6:חִלְקִיָּ֑ה 7:אֲשֶׁ֨ר 8:שָׁלַ֜ח 9:צִדְקִיָּ֣ה 10:מֶֽלֶךְ־ 11:יְהוּדָ֗ה 12:אֶל־ 13:נְבוּכַדְנֶאצַּ֛ר 14:מֶ֥לֶךְ 15:בָּבֶ֖ל 16:בָּבֶ֥לָה 17:לֵאמֹֽר׃
+EN: The letter was entrusted to#0 Elasah son#0 of#0 Shaphan and Gemariah son#1 of#1 Hilkiah, whom Zedekiah king of#2 Judah sent to#1 King Nebuchadnezzar in Babylon. It stated:
+g 1 = Elasah
+g 2 = son#0
+g 3 = of#0 Shaphan
+g 4 = and Gemariah
+g 5 = son#1
+g 6 = of#1 Hilkiah
+g 7 = whom
+g 8 = sent
+g 9 = Zedekiah
+g 10 = king
+g 11 = of#2 Judah
+g 12 = to#1
+g 13 = Nebuchadnezzar
+g 14 = King
+g 17 = It stated
+g 0 = entrusted to
+t The letter = English repeats the subject from the previous verse. Hebrew continues with a phrase describing whose hand it was sent by.
+t was = English supplies the passive auxiliary in the expanded clause about the letter.
+s 15 = BSB omits the affiliation “of Babylon” in Nebuchadnezzar's title and separately names the destination.
+g 16 = in Babylon
+
+@ 29:4
+HE: כֹּ֥ה אָמַ֛ר יְהוָ֥ה צְבָא֖וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֑ל לְכָל־הַ֨גּוֹלָ֔ה אֲשֶׁר־הִגְלֵ֥יתִי מִירוּשָׁלִַ֖ם בָּבֶֽלָה׃
+TOK: 0:כֹּ֥ה 1:אָמַ֛ר 2:יְהוָ֥ה 3:צְבָא֖וֹת 4:אֱלֹהֵ֣י 5:יִשְׂרָאֵ֑ל 6:לְכָל־ 7:הַ֨גּוֹלָ֔ה 8:אֲשֶׁר־ 9:הִגְלֵ֥יתִי 10:מִירוּשָׁלִַ֖ם 11:בָּבֶֽלָה׃
+EN: This is what the#0 LORD of#0 Hosts, the#1 God of#1 Israel, says to#0 all the#2 exiles who were carried away from Jerusalem to#1 Babylon:
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = of#0 Hosts
+g 4 = the#1 God
+g 5 = of#1 Israel
+g 6 = to#0 all
+g 7 = the#2 exiles
+g 10 = from Jerusalem
+g 8 = who
+g 9 = were carried away + to#1
+g 11 = Babylon
+
+@ 29:5
+HE: בְּנ֥וּ בָתִּ֖ים וְשֵׁ֑בוּ וְנִטְע֣וּ גַנּ֔וֹת וְאִכְל֖וּ אֶת־פִּרְיָֽן׃
+TOK: 0:בְּנ֥וּ 1:בָתִּ֖ים 2:וְשֵׁ֑בוּ 3:וְנִטְע֣וּ 4:גַנּ֔וֹת 5:וְאִכְל֖וּ 6:אֶת־ 7:פִּרְיָֽן׃
+EN: “Build houses and#0 settle down. Plant gardens and#1 eat their produce.
+g 0 = Build
+g 1 = houses
+g 2 = and#0 settle down
+g 3 = Plant
+g 4 = gardens
+g 5 = and#1 eat
+g 7 = their produce
+s 6 = Hebrew marks the fruit as the direct object. BSB places it after eat.
+
+@ 29:6
+HE: קְח֣וּ נָשִׁ֗ים וְהוֹלִידוּ֮ בָּנִ֣ים וּבָנוֹת֒ וּקְח֨וּ לִבְנֵיכֶ֜ם נָשִׁ֗ים וְאֶת־בְּנֽוֹתֵיכֶם֙ תְּנ֣וּ לַֽאֲנָשִׁ֔ים וְתֵלַ֖דְנָה בָּנִ֣ים וּבָנ֑וֹת וּרְבוּ־שָׁ֖ם וְאַל־תִּמְעָֽטוּ׃
+TOK: 0:קְח֣וּ 1:נָשִׁ֗ים 2:וְהוֹלִידוּ֮ 3:בָּנִ֣ים 4:וּבָנוֹת֒ 5:וּקְח֨וּ 6:לִבְנֵיכֶ֜ם 7:נָשִׁ֗ים 8:וְאֶת־ 9:בְּנֽוֹתֵיכֶם֙ 10:תְּנ֣וּ 11:לַֽאֲנָשִׁ֔ים 12:וְתֵלַ֖דְנָה 13:בָּנִ֣ים 14:וּבָנ֑וֹת 15:וּרְבוּ־ 16:שָׁ֖ם 17:וְאַל־ 18:תִּמְעָֽטוּ׃
+EN: Take#0 wives#0 and#0 have#0 sons#0 and#1 daughters#0. Take#1 wives#1 for your#0 sons#1 and#2 give your#1 daughters#1 in marriage, so that they too may have#1 sons#2 and#3 daughters#2. Multiply there; do not decrease.
+g 0 = Take#0
+g 1 = wives#0
+g 2 = and#0 have
+g 3 = sons#0
+g 4 = and#1 daughters
+g 5 = Take#1
+g 6 = for your sons
+g 7 = wives#1
+g 9 = your#1 daughters
+g 11 = in marriage
+g 13 = sons#2
+g 14 = and#3 daughters
+g 15 = Multiply
+g 16 = there
+g 17 = do not
+g 18 = decrease
+g 8 = and#2
+g 10 = give
+g 12 = so that they + may have
+t too = English emphasizes that the children's families also continue. Hebrew has no independent additive adverb here.
+
+@ 29:7
+HE: וְדִרְשׁ֞וּ אֶת־שְׁל֣וֹם הָעִ֗יר אֲשֶׁ֨ר הִגְלֵ֤יתִי אֶתְכֶם֙ שָׁ֔מָּה וְהִתְפַּֽלְל֥וּ בַעֲדָ֖הּ אֶל־יְהוָ֑ה כִּ֣י בִשְׁלוֹמָ֔הּ יִהְיֶ֥ה לָכֶ֖ם שָׁלֽוֹם׃
+TOK: 0:וְדִרְשׁ֞וּ 1:אֶת־ 2:שְׁל֣וֹם 3:הָעִ֗יר 4:אֲשֶׁ֨ר 5:הִגְלֵ֤יתִי 6:אֶתְכֶם֙ 7:שָׁ֔מָּה 8:וְהִתְפַּֽלְל֥וּ 9:בַעֲדָ֖הּ 10:אֶל־ 11:יְהוָ֑ה 12:כִּ֣י 13:בִשְׁלוֹמָ֔הּ 14:יִהְיֶ֥ה 15:לָכֶ֖ם 16:שָׁלֽוֹם׃
+EN: Seek the#0 prosperity of the#1 city to#0 which I have sent you#0 as exiles. Pray to#1 the#2 LORD on its behalf, for if it prospers, you#1 too will prosper.”
+g 0 = Seek
+g 2 = the#0 prosperity
+g 3 = of the city
+g 8 = Pray
+g 9 = on its behalf
+g 10 = to#1
+g 11 = the#2 LORD
+g 12 = for
+g 13 = if it prospers
+s 1 = Hebrew marks the city's prosperity as a direct object. BSB places the noun phrase after seek.
+g 4 = which
+g 5 = I have sent + as exiles
+g 6 = you#0
+g 7 = to#0
+g 14 = will
+g 15 = you#1 too
+g 16 = prosper
+
+@ 29:8
+HE: כִּי֩ כֹ֨ה אָמַ֜ר יְהוָ֤ה צְבָאוֹת֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל אַל־יַשִּׁ֧יאוּ לָכֶ֛ם נְבִֽיאֵיכֶ֛ם אֲשֶׁר־בְּקִרְבְּכֶ֖ם וְקֹֽסְמֵיכֶ֑ם וְאַֽל־תִּשְׁמְעוּ֙ אֶל־חֲלֹמֹ֣תֵיכֶ֔ם אֲשֶׁ֥ר אַתֶּ֖ם מַחְלְמִֽים׃
+TOK: 0:כִּי֩ 1:כֹ֨ה 2:אָמַ֜ר 3:יְהוָ֤ה 4:צְבָאוֹת֙ 5:אֱלֹהֵ֣י 6:יִשְׂרָאֵ֔ל 7:אַל־ 8:יַשִּׁ֧יאוּ 9:לָכֶ֛ם 10:נְבִֽיאֵיכֶ֛ם 11:אֲשֶׁר־ 12:בְּקִרְבְּכֶ֖ם 13:וְקֹֽסְמֵיכֶ֑ם 14:וְאַֽל־ 15:תִּשְׁמְעוּ֙ 16:אֶל־ 17:חֲלֹמֹ֣תֵיכֶ֔ם 18:אֲשֶׁ֥ר 19:אַתֶּ֖ם 20:מַחְלְמִֽים׃
+EN: For this is what the#0 LORD of#0 Hosts, the#1 God of#1 Israel, says: “Do not#0 be deceived by the#2 prophets and#0 diviners among you#0, and#1 do not#1 listen to the#3 dreams you#1 elicit from them.
+g 0 = For
+g 1 = this is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = of#0 Hosts
+g 5 = the#1 God
+g 6 = of#1 Israel
+g 7 = Do not
+g 8 = be deceived
+g 10 = by the prophets
+g 12 = among you
+g 13 = and#0 diviners
+g 14 = and#1 do not
+g 15 = listen
+g 16 = to
+g 17 = the#3 dreams
+s 9 = Hebrew marks the addressees after cause to be deceived. English uses them as the implied subject of its passive command.
+s 11 = The placement of “among you” directly after the two nouns makes the separate relative implicit.
+s 18 = BSB uses a contact relative in “dreams you elicit.”
+g 19 = you#1
+g 20 = elicit
+t from them = BSB names the implicit participants when it expresses the causative dreaming verb as eliciting dreams.
+
+@ 29:9
+HE: כִּ֣י בְשֶׁ֔קֶר הֵ֛ם נִבְּאִ֥ים לָכֶ֖ם בִּשְׁמִ֑י לֹ֥א שְׁלַחְתִּ֖ים נְאֻם־יְהוָֽה׃
+TOK: 0:כִּ֣י 1:בְשֶׁ֔קֶר 2:הֵ֛ם 3:נִבְּאִ֥ים 4:לָכֶ֖ם 5:בִּשְׁמִ֑י 6:לֹ֥א 7:שְׁלַחְתִּ֖ים 8:נְאֻם־ 9:יְהוָֽה׃
+EN: For they are falsely prophesying to you in My name; I have not sent them, declares the LORD.”
+g 0 = For
+g 2 = they
+g 4 = to you
+g 5 = in My name
+g 8 = declares
+g 9 = the LORD
+g 1 = falsely
+g 3 = are + prophesying
+g 6 = not
+g 7 = I have + sent them
+
+@ 29:10
+HE: כִּֽי־כֹה֙ אָמַ֣ר יְהוָ֔ה כִּ֠י לְפִ֞י מְלֹ֧את לְבָבֶ֛ל שִׁבְעִ֥ים שָׁנָ֖ה אֶפְקֹ֣ד אֶתְכֶ֑ם וַהֲקִמֹתִ֤י עֲלֵיכֶם֙ אֶת־דְּבָרִ֣י הַטּ֔וֹב לְהָשִׁ֣יב אֶתְכֶ֔ם אֶל־הַמָּק֖וֹם הַזֶּֽה׃
+TOK: 0:כִּֽי־ 1:כֹה֙ 2:אָמַ֣ר 3:יְהוָ֔ה 4:כִּ֠י 5:לְפִ֞י 6:מְלֹ֧את 7:לְבָבֶ֛ל 8:שִׁבְעִ֥ים 9:שָׁנָ֖ה 10:אֶפְקֹ֣ד 11:אֶתְכֶ֑ם 12:וַהֲקִמֹתִ֤י 13:עֲלֵיכֶם֙ 14:אֶת־ 15:דְּבָרִ֣י 16:הַטּ֔וֹב 17:לְהָשִׁ֣יב 18:אֶתְכֶ֔ם 19:אֶל־ 20:הַמָּק֖וֹם 21:הַזֶּֽה׃
+EN: For this#0 is what the LORD says: “When Babylon’s seventy years are complete, I will attend to#0 you#0 and confirm My promise to#1 restore you#1 to#2 this#1 place.
+g 0 = For
+g 1 = this#0 is what
+g 2 = says
+g 3 = the LORD
+g 4 = When
+g 6 = are complete
+g 7 = Babylon’s
+g 8 = seventy
+g 9 = years
+g 10 = I will attend to
+g 11 = you#0
+g 12 = and confirm
+g 17 = to#1 restore
+g 18 = you#1
+g 19 = to#2
+g 20 = place
+g 21 = this#1
+s 5 = The temporal formula “according to the fullness of” is explicit in Hebrew and simplified to “when … are complete.”
+s 13 = Hebrew specifies the addressees at both parts of the promise. BSB refers to them in attend to and restore.
+s 14 = Hebrew marks the promise as a definite object. BSB puts the phrase directly after confirm.
+g 15 16 = My promise
+
+@ 29:11
+HE: כִּי֩ אָנֹכִ֨י יָדַ֜עְתִּי אֶת־הַמַּחֲשָׁבֹ֗ת אֲשֶׁ֧ר אָנֹכִ֛י חֹשֵׁ֥ב עֲלֵיכֶ֖ם נְאֻם־יְהוָ֑ה מַחְשְׁב֤וֹת שָׁלוֹם֙ וְלֹ֣א לְרָעָ֔ה לָתֵ֥ת לָכֶ֖ם אַחֲרִ֥ית וְתִקְוָֽה׃
+TOK: 0:כִּי֩ 1:אָנֹכִ֨י 2:יָדַ֜עְתִּי 3:אֶת־ 4:הַמַּחֲשָׁבֹ֗ת 5:אֲשֶׁ֧ר 6:אָנֹכִ֛י 7:חֹשֵׁ֥ב 8:עֲלֵיכֶ֖ם 9:נְאֻם־ 10:יְהוָ֑ה 11:מַחְשְׁב֤וֹת 12:שָׁלוֹם֙ 13:וְלֹ֣א 14:לְרָעָ֔ה 15:לָתֵ֥ת 16:לָכֶ֖ם 17:אַחֲרִ֥ית 18:וְתִקְוָֽה׃
+EN: For I#0 know the#0 plans#0 I#1 have for you#0, declares the#1 LORD, plans#1 to#0 prosper you#1 and#0 not to#1 harm you#2, to#2 give you#3 a#0 future and#1 a#1 hope.
+g 0 = For
+g 1 = I#0
+g 2 = know
+g 4 = the#0 plans
+g 6 = I#1
+g 7 = have
+g 8 = for you
+g 9 = declares
+g 10 = the#1 LORD
+g 11 = plans#1
+g 13 = and#0 not
+g 15 = to#2 give
+g 16 = you#3
+g 17 = a#0 future
+g 18 = and#1 a hope
+s 3 = Hebrew marks the plans as the object of know. BSB uses object placement after the verb.
+s 5 = English uses a contact relative in “the plans I have.”
+g 12 = prosper
+t to#0 = BSB recasts the quality of the plans as a purpose infinitive.
+t you#1 = BSB says who will be prospered, explicit in translation and understood from the preceding phrase in the source.
+g 14 = to#1 harm
+t you#2 = BSB repeats the recipients as the implied object of harm.
+
+@ 29:12
+HE: וּקְרָאתֶ֤ם אֹתִי֙ וַֽהֲלַכְתֶּ֔ם וְהִתְפַּלַּלְתֶּ֖ם אֵלָ֑י וְשָׁמַעְתִּ֖י אֲלֵיכֶֽם׃
+TOK: 0:וּקְרָאתֶ֤ם 1:אֹתִי֙ 2:וַֽהֲלַכְתֶּ֔ם 3:וְהִתְפַּלַּלְתֶּ֖ם 4:אֵלָ֑י 5:וְשָׁמַעְתִּ֖י 6:אֲלֵיכֶֽם׃
+EN: Then you#0 will#0 call upon Me#0 and#0 come and#1 pray to#0 Me#1, and#2 I will#1 listen to#1 you#1.
+g 0 = Then you will call
+g 1 = upon Me
+g 2 = and#0 come
+g 3 = and#1 pray
+g 4 = to#0 Me
+g 5 = and#2 I will listen
+g 6 = to#1 you
+
+@ 29:13
+HE: וּבִקַּשְׁתֶּ֥ם אֹתִ֖י וּמְצָאתֶ֑ם כִּ֥י תִדְרְשֻׁ֖נִי בְּכָל־לְבַבְכֶֽם׃
+TOK: 0:וּבִקַּשְׁתֶּ֥ם 1:אֹתִ֖י 2:וּמְצָאתֶ֑ם 3:כִּ֥י 4:תִדְרְשֻׁ֖נִי 5:בְּכָל־ 6:לְבַבְכֶֽם׃
+EN: You will seek Me#0 and find Me#1 when you search for Me#2 with all your heart.
+g 0 = You will seek
+g 1 = Me#0
+g 2 = and find Me
+g 3 = when
+g 4 = you search for Me
+g 5 = with all
+g 6 = your heart
+
+@ 29:14
+HE: וְנִמְצֵ֣אתִי לָכֶם֮ נְאֻם־יְהוָה֒ וְשַׁבְתִּ֣י אֶת־שביתכם וְקִבַּצְתִּ֣י אֶ֠תְכֶם מִֽכָּל־הַגּוֹיִ֞ם וּמִכָּל־הַמְּקוֹמ֗וֹת אֲשֶׁ֨ר הִדַּ֧חְתִּי אֶתְכֶ֛ם שָׁ֖ם נְאֻם־יְהוָ֑ה וַהֲשִׁבֹתִ֣י אֶתְכֶ֔ם אֶל־הַ֨מָּק֔וֹם אֲשֶׁר־הִגְלֵ֥יתִי אֶתְכֶ֖ם מִשָּֽׁם׃
+TOK: 0:וְנִמְצֵ֣אתִי 1:לָכֶם֮ 2:נְאֻם־ 3:יְהוָה֒ 4:וְשַׁבְתִּ֣י 5:אֶת־ 6:שביתכם 7:וְקִבַּצְתִּ֣י 8:אֶ֠תְכֶם 9:מִֽכָּל־ 10:הַגּוֹיִ֞ם 11:וּמִכָּל־ 12:הַמְּקוֹמ֗וֹת 13:אֲשֶׁ֨ר 14:הִדַּ֧חְתִּי 15:אֶתְכֶ֛ם 16:שָׁ֖ם 17:נְאֻם־ 18:יְהוָ֑ה 19:וַהֲשִׁבֹתִ֣י 20:אֶתְכֶ֔ם 21:אֶל־ 22:הַ֨מָּק֔וֹם 23:אֲשֶׁר־ 24:הִגְלֵ֥יתִי 25:אֶתְכֶ֖ם 26:מִשָּֽׁם׃
+EN: I#0 will#0 be found by you#0, declares#0 the#0 LORD#0, and#0 I#1 will#1 restore#0 you#1 from#0 captivity and#1 gather you#2 from#1 all the#1 nations and#2 places to#0 which#0 I#2 have banished you#3, declares#1 the#2 LORD#1. I#3 will#2 restore#1 you#4 to#1 the#3 place from#2 which#1 I#4 sent you#5 into exile.”
+g 0 = I#0 will be found
+g 1 = by you
+g 2 = declares#0
+g 3 = the#0 LORD
+g 4 = and#0 I will restore you
+g 6 = from#0 captivity
+g 7 = and#1 gather
+g 8 = you#2
+g 9 = from#1 all
+g 10 = the#1 nations
+g 11 = and#2
+g 12 = places
+g 17 = declares#1
+g 18 = the#2 LORD
+g 19 = I#3 will restore
+g 22 = the#3 place
+g 25 = you#5
+s 5 = Hebrew marks captivity as the object of restore. English makes it the condition from which the recipients are restored.
+g 13 = which#0
+g 14 = I#2 have banished
+g 15 = you#3
+g 16 = to#0
+g 20 = you#4
+g 21 = to#1
+g 23 = which#1
+g 24 = I#4 sent + into exile
+g 26 = from#2
+
+@ 29:15
+HE: כִּ֖י אֲמַרְתֶּ֑ם הֵקִ֨ים לָ֧נוּ יְהוָ֛ה נְבִאִ֖ים בָּבֶֽלָה׃
+TOK: 0:כִּ֖י 1:אֲמַרְתֶּ֑ם 2:הֵקִ֨ים 3:לָ֧נוּ 4:יְהוָ֛ה 5:נְבִאִ֖ים 6:בָּבֶֽלָה׃
+EN: Because you may say, “The LORD has raised up for us prophets in Babylon,”
+g 0 = Because
+g 1 = you may say
+g 2 = has raised up
+g 3 = for us
+g 4 = The LORD
+g 5 = prophets
+g 6 = in Babylon
+
+@ 29:16
+HE: כִּי־כֹ֣ה׀ אָמַ֣ר יְהוָ֗ה אֶל־הַמֶּ֙לֶךְ֙ הַיּוֹשֵׁב֙ אֶל־כִּסֵּ֣א דָוִ֔ד וְאֶל־כָּל־הָעָ֔ם הַיּוֹשֵׁ֖ב בָּעִ֣יר הַזֹּ֑את אֲחֵיכֶ֕ם אֲשֶׁ֛ר לֹֽא־יָצְא֥וּ אִתְּכֶ֖ם בַּגּוֹלָֽה׃
+TOK: 0:כִּי־ 1:כֹ֣ה׀ 2:אָמַ֣ר 3:יְהוָ֗ה 4:אֶל־ 5:הַמֶּ֙לֶךְ֙ 6:הַיּוֹשֵׁב֙ 7:אֶל־ 8:כִּסֵּ֣א 9:דָוִ֔ד 10:וְאֶל־ 11:כָּל־ 12:הָעָ֔ם 13:הַיּוֹשֵׁ֖ב 14:בָּעִ֣יר 15:הַזֹּ֑את 16:אֲחֵיכֶ֕ם 17:אֲשֶׁ֛ר 18:לֹֽא־ 19:יָצְא֥וּ 20:אִתְּכֶ֖ם 21:בַּגּוֹלָֽה׃
+EN: this#0 is what the#0 LORD says about the#1 king who#0 sits on David’s throne and all the#2 people who#1 remain in this#1 city, your brothers who#2 did not go with you into exile—
+g 1 = this#0 is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = about
+g 5 = the#1 king
+g 6 = who#0 sits
+g 7 = on
+g 8 = throne
+g 9 = David’s
+g 10 = and
+g 11 = all
+g 12 = the#2 people
+g 13 = who#1 remain
+g 14 = in + city
+g 15 = this#1
+g 16 = your brothers
+g 17 = who#2
+g 20 = with you
+g 21 = into exile
+s 0 = The introductory Hebrew explanation continues the previous verse. BSB carries on with its speech formula.
+g 18 = not
+g 19 = did + go
+
+@ 29:17
+HE: כֹּ֤ה אָמַר֙ יְהוָ֣ה צְבָא֔וֹת הִנְנִי֙ מְשַׁלֵּ֣חַ בָּ֔ם אֶת־הַחֶ֖רֶב אֶת־הָרָעָ֣ב וְאֶת־הַדָּ֑בֶר וְנָתַתִּ֣י אוֹתָ֗ם כַּתְּאֵנִים֙ הַשֹּׁ֣עָרִ֔ים אֲשֶׁ֥ר לֹא־תֵאָכַ֖לְנָה מֵרֹֽעַ׃
+TOK: 0:כֹּ֤ה 1:אָמַר֙ 2:יְהוָ֣ה 3:צְבָא֔וֹת 4:הִנְנִי֙ 5:מְשַׁלֵּ֣חַ 6:בָּ֔ם 7:אֶת־ 8:הַחֶ֖רֶב 9:אֶת־ 10:הָרָעָ֣ב 11:וְאֶת־ 12:הַדָּ֑בֶר 13:וְנָתַתִּ֣י 14:אוֹתָ֗ם 15:כַּתְּאֵנִים֙ 16:הַשֹּׁ֣עָרִ֔ים 17:אֲשֶׁ֥ר 18:לֹא־ 19:תֵאָכַ֖לְנָה 20:מֵרֹֽעַ׃
+EN: this is what the LORD of Hosts says:  “I#0 will#0 send against them#0 sword and#0 famine and#1 plague, and#2 I#1 will#1 make them#1 like rotten figs, so bad they cannot be eaten.
+g 0 = this is what
+g 1 = says
+g 2 = the LORD
+g 3 = of Hosts
+g 6 = against them
+g 8 = sword
+g 11 = and#1
+g 12 = plague
+g 13 = and#2 I will make
+g 14 = them#1
+g 15 = like + figs
+g 16 = rotten
+g 20 = so bad
+g 4 = I#0
+g 5 = will#0 send
+s 7 = Hebrew marks sword as a direct object. BSB introduces the list after the affected group.
+s 9 = Hebrew begins famine with its own object marker. English coordinates the list.
+t and#0 = BSB supplies the first list conjunction. The Hebrew places a bare object marker before famine.
+g 10 = famine
+s 17 = BSB follows the description of the rotten figs with a result clause and leaves the separate relative marker implicit.
+g 18 = cannot
+g 19 = they + be eaten
+
+@ 29:18
+HE: וְרָֽדַפְתִּי֙ אַֽחֲרֵיהֶ֔ם בַּחֶ֖רֶב בָּרָעָ֣ב וּבַדָּ֑בֶר וּנְתַתִּ֨ים לזועה לְכֹ֣ל׀ מַמְלְכ֣וֹת הָאָ֗רֶץ לְאָלָ֤ה וּלְשַׁמָּה֙ וְלִשְׁרֵקָ֣ה וּלְחֶרְפָּ֔ה בְּכָל־הַגּוֹיִ֖ם אֲשֶׁר־הִדַּחְתִּ֥ים שָֽׁם׃
+TOK: 0:וְרָֽדַפְתִּי֙ 1:אַֽחֲרֵיהֶ֔ם 2:בַּחֶ֖רֶב 3:בָּרָעָ֣ב 4:וּבַדָּ֑בֶר 5:וּנְתַתִּ֨ים 6:לזועה 7:לְכֹ֣ל׀ 8:מַמְלְכ֣וֹת 9:הָאָ֗רֶץ 10:לְאָלָ֤ה 11:וּלְשַׁמָּה֙ 12:וְלִשְׁרֵקָ֣ה 13:וּלְחֶרְפָּ֔ה 14:בְּכָל־ 15:הַגּוֹיִ֖ם 16:אֲשֶׁר־ 17:הִדַּחְתִּ֥ים 18:שָֽׁם׃
+EN: I#0 will#0 pursue them#0 with sword and#0 famine and#1 plague. I#1 will#1 make them#1 a#0 horror to#0 all#0 the#0 kingdoms of#0 the#1 earth—a#1 curse, a#2 desolation, and#2 an object of#1 scorn and#3 reproach among all#1 the#2 nations to#1 which I#2 banish them#2.
+g 0 = I#0 will pursue
+g 1 = them#0
+g 2 = with sword
+g 4 = and#1 plague
+g 5 = I#1 will make them
+g 6 = a#0 horror
+g 7 = to#0 all
+g 8 = the#0 kingdoms
+g 9 = of#0 the earth
+g 10 = a#1 curse
+g 11 = a#2 desolation
+g 12 = and#2 an object of scorn
+g 13 = and#3 reproach
+g 14 = among all
+g 15 = the#2 nations
+g 17 = I#2 banish them
+t and#0 = English supplies the first serial conjunction. Hebrew has a new prepositional phrase before famine.
+g 3 = famine
+g 16 = which
+g 18 = to#1
+
+@ 29:19
+HE: תַּ֛חַת אֲשֶֽׁר־לֹא־שָׁמְע֥וּ אֶל־דְּבָרַ֖י נְאֻם־יְהוָ֑ה אֲשֶׁר֩ שָׁלַ֨חְתִּי אֲלֵיהֶ֜ם אֶת־עֲבָדַ֤י הַנְּבִאִים֙ הַשְׁכֵּ֣ם וְשָׁלֹ֔חַ וְלֹ֥א שְׁמַעְתֶּ֖ם נְאֻם־יְהוָֽה׃
+TOK: 0:תַּ֛חַת 1:אֲשֶֽׁר־ 2:לֹא־ 3:שָׁמְע֥וּ 4:אֶל־ 5:דְּבָרַ֖י 6:נְאֻם־ 7:יְהוָ֑ה 8:אֲשֶׁר֩ 9:שָׁלַ֨חְתִּי 10:אֲלֵיהֶ֜ם 11:אֶת־ 12:עֲבָדַ֤י 13:הַנְּבִאִים֙ 14:הַשְׁכֵּ֣ם 15:וְשָׁלֹ֔חַ 16:וְלֹ֥א 17:שְׁמַעְתֶּ֖ם 18:נְאֻם־ 19:יְהוָֽה׃
+EN: I#0 will do this because they have#0 not listened#0 to#0 My#0 words, declares#0 the#0 LORD#0, which I#1 sent to#1 them again#0 and again#1 through My#1 servants the#1 prophets. And neither have#1 you exiles listened#1, declares#1 the#2 LORD#1.”
+g 4 = to#0
+g 5 = My#0 words
+g 6 = declares#0
+g 7 = the#0 LORD
+g 8 = which
+g 9 = I#1 sent
+g 12 = through My servants
+g 13 = the#1 prophets
+g 18 = declares#1
+g 19 = the#2 LORD
+g 0 1 = because
+t I#0 will do this = BSB resumes the previous threat with an explicit statement. Hebrew begins directly with the reason.
+g 2 = not
+g 3 = they have + listened#0
+g 10 = to#1 them
+s 11 = Hebrew marks the prophetic servants as the people sent. BSB states they were the means by which the words were sent.
+g 14 15 = again#0 and again
+g 16 = And neither
+g 17 = have#1 you + listened#1
+t exiles = BSB names the hearers of the second person plural verb. There is no noun for them in this clause.
+
+@ 29:20
+HE: וְאַתֶּ֖ם שִׁמְע֣וּ דְבַר־יְהוָ֑ה כָּל־הַ֨גּוֹלָ֔ה אֲשֶׁר־שִׁלַּ֥חְתִּי מִירוּשָׁלִַ֖ם בָּבֶֽלָה׃
+TOK: 0:וְאַתֶּ֖ם 1:שִׁמְע֣וּ 2:דְבַר־ 3:יְהוָ֑ה 4:כָּל־ 5:הַ֨גּוֹלָ֔ה 6:אֲשֶׁר־ 7:שִׁלַּ֥חְתִּי 8:מִירוּשָׁלִַ֖ם 9:בָּבֶֽלָה׃
+EN: So hear the#0 word of the#1 LORD, all you exiles I have sent away from Jerusalem to Babylon.
+g 2 = the#0 word
+g 3 = of the LORD
+g 4 = all
+g 7 = I have sent away
+g 8 = from Jerusalem
+g 9 = to Babylon
+g 0 = So + you
+g 1 = hear
+g 5 = exiles
+s 6 = BSB uses the contact relative “exiles I have sent away.”
+
+@ 29:21
+HE: כֹּֽה־אָמַר֩ יְהוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל אֶל־אַחְאָ֤ב בֶּן־קֽוֹלָיָה֙ וְאֶל־צִדְקִיָּ֣הוּ בֶן־מַֽעֲשֵׂיָ֔ה הַֽנִבְּאִ֥ים לָכֶ֛ם בִּשְׁמִ֖י שָׁ֑קֶר הִנְנִ֣י׀ נֹתֵ֣ן אֹתָ֗ם בְּיַד֙ נְבֽוּכַדְרֶאצַּ֣ר מֶֽלֶךְ־בָּבֶ֔ל וְהִכָּ֖ם לְעֵינֵיכֶֽם׃
+TOK: 0:כֹּֽה־ 1:אָמַר֩ 2:יְהוָ֨ה 3:צְבָא֜וֹת 4:אֱלֹהֵ֣י 5:יִשְׂרָאֵ֗ל 6:אֶל־ 7:אַחְאָ֤ב 8:בֶּן־ 9:קֽוֹלָיָה֙ 10:וְאֶל־ 11:צִדְקִיָּ֣הוּ 12:בֶן־ 13:מַֽעֲשֵׂיָ֔ה 14:הַֽנִבְּאִ֥ים 15:לָכֶ֛ם 16:בִּשְׁמִ֖י 17:שָׁ֑קֶר 18:הִנְנִ֣י׀ 19:נֹתֵ֣ן 20:אֹתָ֗ם 21:בְּיַד֙ 22:נְבֽוּכַדְרֶאצַּ֣ר 23:מֶֽלֶךְ־ 24:בָּבֶ֔ל 25:וְהִכָּ֖ם 26:לְעֵינֵיכֶֽם׃
+EN: This is what the#0 LORD of#0 Hosts, the#1 God of#1 Israel, says about Ahab son#0 of#2 Kolaiah and#0 Zedekiah son#1 of#3 Maaseiah, who are prophesying to#0 you lies in My name: “I will#0 deliver them#0 to#1 Nebuchadnezzar king of#4 Babylon, and#1 he will#1 kill them#1 before your very eyes.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = of#0 Hosts
+g 4 = the#1 God
+g 5 = of#1 Israel
+g 6 = about
+g 7 = Ahab
+g 8 = son#0
+g 9 = of#2 Kolaiah
+g 10 = and#0
+g 11 = Zedekiah
+g 12 = son#1
+g 13 = of#3 Maaseiah
+g 14 = who are prophesying
+g 15 = to#0 you
+g 16 = in My name
+g 17 = lies
+g 20 = them#0
+g 21 = to#1
+g 22 = Nebuchadnezzar
+g 23 = king
+g 24 = of#4 Babylon
+g 25 = and#1 he will kill them
+g 26 = before your very eyes
+g 18 = I
+g 19 = will#0 deliver
+
+@ 29:22
+HE: וְלֻקַּ֤ח מֵהֶם֙ קְלָלָ֔ה לְכֹל֙ גָּל֣וּת יְהוּדָ֔ה אֲשֶׁ֥ר בְּבָבֶ֖ל לֵאמֹ֑ר יְשִֽׂמְךָ֤ יְהוָה֙ כְּצִדְקִיָּ֣הוּ וּכְאֶחָ֔ב אֲשֶׁר־קָלָ֥ם מֶֽלֶךְ־בָּבֶ֖ל בָּאֵֽשׁ׃
+TOK: 0:וְלֻקַּ֤ח 1:מֵהֶם֙ 2:קְלָלָ֔ה 3:לְכֹל֙ 4:גָּל֣וּת 5:יְהוּדָ֔ה 6:אֲשֶׁ֥ר 7:בְּבָבֶ֖ל 8:לֵאמֹ֑ר 9:יְשִֽׂמְךָ֤ 10:יְהוָה֙ 11:כְּצִדְקִיָּ֣הוּ 12:וּכְאֶחָ֔ב 13:אֲשֶׁר־ 14:קָלָ֥ם 15:מֶֽלֶךְ־ 16:בָּבֶ֖ל 17:בָּאֵֽשׁ׃
+EN: Because of#0 them, all the#0 exiles of#1 Judah who are in#0 Babylon#0 will use this curse: ‘May the#1 LORD make you like Zedekiah and Ahab, whom the#2 king of#2 Babylon#1 roasted in#1 the#3 fire!’
+g 3 = all
+g 4 = the#0 exiles
+g 5 = of#1 Judah
+g 6 = who
+g 7 = in#0 Babylon
+g 10 = the#1 LORD
+g 12 = and Ahab
+g 13 = whom
+g 14 = roasted
+g 15 = the#2 king
+g 16 = of#2 Babylon
+g 17 = in#1 the fire
+g 0 = will use
+g 1 = Because of them
+g 2 = this curse
+t are = English supplies a copula before the phrase locating the exiles in Babylon.
+s 8 = BSB's colon announces the curse in place of the explicit saying formula.
+g 9 = May + make you
+g 11 = like Zedekiah
+
+@ 29:23
+HE: יַ֡עַן אֲשֶׁר֩ עָשׂ֨וּ נְבָלָ֜ה בְּיִשְׂרָאֵ֗ל וַיְנַֽאֲפוּ֙ אֶת־נְשֵׁ֣י רֵֽעֵיהֶ֔ם וַיְדַבְּר֨וּ דָבָ֤ר בִּשְׁמִי֙ שֶׁ֔קֶר אֲשֶׁ֖ר ל֣וֹא צִוִּיתִ֑ם וְאָנֹכִ֛י הו ידע וָעֵ֖ד נְאֻם־יְהוָֽה׃
+TOK: 0:יַ֡עַן 1:אֲשֶׁר֩ 2:עָשׂ֨וּ 3:נְבָלָ֜ה 4:בְּיִשְׂרָאֵ֗ל 5:וַיְנַֽאֲפוּ֙ 6:אֶת־ 7:נְשֵׁ֣י 8:רֵֽעֵיהֶ֔ם 9:וַיְדַבְּר֨וּ 10:דָבָ֤ר 11:בִּשְׁמִי֙ 12:שֶׁ֔קֶר 13:אֲשֶׁ֖ר 14:ל֣וֹא 15:צִוִּיתִ֑ם 16:וְאָנֹכִ֛י 17:הו 18:ידע 19:וָעֵ֖ד 20:נְאֻם־ 21:יְהוָֽה׃
+EN: For they have committed an outrage in#0 Israel by committing adultery with the#0 wives of their neighbors and#0 speaking lies in#1 My name, which I#0 did not command them to do. I#1 am#0 He who knows, and#1 I#2 am#1 a witness, declares the#1 LORD.”
+g 2 = they have committed
+g 3 = an outrage
+g 4 = in#0 Israel
+g 6 = with
+g 7 = the#0 wives
+g 8 = of their neighbors
+g 9 = and#0 speaking
+g 11 = in#1 My name
+g 12 = lies
+g 13 = which
+g 16 = I#1
+g 20 = declares
+g 21 = the#1 LORD
+g 0 1 = For
+g 5 = committing adultery
+t by = BSB marks the following action as the means of the outrage. The Hebrew continues with a coordinated verb.
+s 10 = The general Hebrew object “word” is implicit in BSB's verb and its more specific object lies.
+g 14 = not
+g 15 = I#0 did + command them
+t to do = This is an English completion of command. The Hebrew gives the people commanded without a second infinitive.
+t am#0 = BSB supplies the copula before the Hebrew identification of the speaker as the one who knows.
+g 17 18 = He who knows
+g 19 = and#1 + a witness
+t I#2 am = English repeats the subject and supplies a copula for the witness predicate.
+
+@ 29:24
+HE: וְאֶל־שְׁמַעְיָ֥הוּ הַנֶּחֱלָמִ֖י תֹּאמַ֥ר לֵאמֹֽר׃
+TOK: 0:וְאֶל־ 1:שְׁמַעְיָ֥הוּ 2:הַנֶּחֱלָמִ֖י 3:תֹּאמַ֥ר 4:לֵאמֹֽר׃
+EN: You are to tell Shemaiah the Nehelamite that
+g 1 = Shemaiah
+g 2 = the Nehelamite
+g 3 = You are to tell
+g 4 = that
+s 0 = English tell takes a direct addressee. Hebrew introduces Shemaiah with a directional phrase.
+
+@ 29:25
+HE: כֹּֽה־אָמַ֞ר יְהוָ֧ה צְבָא֛וֹת אֱלֹהֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר יַ֡עַן אֲשֶׁ֣ר אַתָּה֩ שָׁלַ֨חְתָּ בְשִׁמְכָ֜ה סְפָרִ֗ים אֶל־כָּל־הָעָם֙ אֲשֶׁ֣ר בִּירוּשָׁלִַ֔ם וְאֶל־צְפַנְיָ֤ה בֶן־מַֽעֲשֵׂיָה֙ הַכֹּהֵ֔ן וְאֶ֥ל כָּל־הַכֹּהֲנִ֖ים לֵאמֹֽר׃
+TOK: 0:כֹּֽה־ 1:אָמַ֞ר 2:יְהוָ֧ה 3:צְבָא֛וֹת 4:אֱלֹהֵ֥י 5:יִשְׂרָאֵ֖ל 6:לֵאמֹ֑ר 7:יַ֡עַן 8:אֲשֶׁ֣ר 9:אַתָּה֩ 10:שָׁלַ֨חְתָּ 11:בְשִׁמְכָ֜ה 12:סְפָרִ֗ים 13:אֶל־ 14:כָּל־ 15:הָעָם֙ 16:אֲשֶׁ֣ר 17:בִּירוּשָׁלִַ֔ם 18:וְאֶל־ 19:צְפַנְיָ֤ה 20:בֶן־ 21:מַֽעֲשֵׂיָה֙ 22:הַכֹּהֵ֔ן 23:וְאֶ֥ל 24:כָּל־ 25:הַכֹּהֲנִ֖ים 26:לֵאמֹֽר׃
+EN: this is what the#0 LORD of#0 Hosts, the#1 God of#1 Israel, says: “In your own name you have sent out letters to#0 all#0 the#2 people of#2 Jerusalem, to#1 the#3 priest Zephaniah#0 son of#3 Maaseiah, and to#2 all#1 the#4 priests. You said to#3 Zephaniah#1:
+g 0 = this is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = of#0 Hosts
+g 4 = the#1 God
+g 5 = of#1 Israel
+g 9 = you
+g 10 = have sent out
+g 11 = In your own name
+g 12 = letters
+g 13 = to#0
+g 14 = all#0
+g 15 = the#2 people
+g 17 = of#2 Jerusalem
+g 18 = to#1
+g 19 = Zephaniah#0
+g 20 = son
+g 21 = of#3 Maaseiah
+g 22 = the#3 priest
+g 23 = and to
+g 24 = all#1
+g 25 = the#4 priests
+g 26 = You said
+s 6 = BSB uses the punctuation after says to introduce the message.
+s 7 = BSB begins with a separate statement about the letters rather than expressing the causal construction directly.
+s 8 = This word completes the source conjunction introducing the reason. English leaves it implicit in the separate statement about the letters.
+s 16 = English recasts the population “who are in Jerusalem” as “people of Jerusalem.”
+t to#3 Zephaniah = The BSB footnote identifies the addressee as supplied. His earlier explicit name has its own source anchor.
+
+@ 29:26
+HE: יְהוָ֞ה נְתָנְךָ֣ כֹהֵ֗ן תַּ֚חַת יְהוֹיָדָ֣ע הַכֹּהֵ֔ן לִֽהְי֤וֹת פְּקִדִים֙ בֵּ֣ית יְהוָ֔ה לְכָל־אִ֥ישׁ מְשֻׁגָּ֖ע וּמִתְנַבֵּ֑א וְנָתַתָּ֥ה אֹת֛וֹ אֶל־הַמַּהְפֶּ֖כֶת וְאֶל־הַצִּינֹֽק׃
+TOK: 0:יְהוָ֞ה 1:נְתָנְךָ֣ 2:כֹהֵ֗ן 3:תַּ֚חַת 4:יְהוֹיָדָ֣ע 5:הַכֹּהֵ֔ן 6:לִֽהְי֤וֹת 7:פְּקִדִים֙ 8:בֵּ֣ית 9:יְהוָ֔ה 10:לְכָל־ 11:אִ֥ישׁ 12:מְשֻׁגָּ֖ע 13:וּמִתְנַבֵּ֑א 14:וְנָתַתָּ֥ה 15:אֹת֛וֹ 16:אֶל־ 17:הַמַּהְפֶּ֖כֶת 18:וְאֶל־ 19:הַצִּינֹֽק׃
+EN: ‘The LORD#0 has appointed you#0 priest in#0 place of#0 Jehoiada, to be the#0 chief officer in#1 the#1 house of#1 the#2 LORD#1, responsible for any madman who acts like a prophet—you#1 must put him in#2 stocks and neck irons.
+g 0 = The LORD
+g 3 = in#0 place of
+g 4 = Jehoiada
+g 6 = to be
+g 8 = in#1 the house
+g 9 = of#1 the LORD
+g 13 = who acts like a prophet
+g 14 = you#1 must put
+g 15 = him
+g 16 = in#2
+g 17 = stocks
+g 18 = and
+g 19 = neck irons
+g 1 = has appointed you
+g 2 = priest
+s 5 = BSB leaves Jehoiada's title implicit after naming the office in the same clause.
+g 7 = the#0 + officer
+t chief = English specifies rank. Neither the written plural noun nor Swete's singular overseer has a separate ranking term.
+g 10 = for any
+t responsible = BSB states the relationship of the officer to the people he oversees.
+s 11 = The Hebrew noun “man” is carried within the English compound madman.
+g 12 = madman
+
+@ 29:27
+HE: וְעַתָּ֗ה לָ֚מָּה לֹ֣א גָעַ֔רְתָּ בְּיִרְמְיָ֖הוּ הָֽעֲנְּתֹתִ֑י הַמִּתְנַבֵּ֖א לָכֶֽם׃
+TOK: 0:וְעַתָּ֗ה 1:לָ֚מָּה 2:לֹ֣א 3:גָעַ֔רְתָּ 4:בְּיִרְמְיָ֖הוּ 5:הָֽעֲנְּתֹתִ֑י 6:הַמִּתְנַבֵּ֖א 7:לָכֶֽם׃
+EN: So now, why have you#0 not rebuked Jeremiah of Anathoth, who poses as a prophet among you#1?
+g 0 = So now
+g 1 = why
+g 4 = Jeremiah
+g 5 = of Anathoth
+g 6 = who poses as a prophet
+g 7 = among you
+g 2 = not
+g 3 = have you + rebuked
+
+@ 29:28
+HE: כִּ֣י עַל־כֵּ֞ן שָׁלַ֥ח אֵלֵ֛ינוּ בָּבֶ֥ל לֵאמֹ֖ר אֲרֻכָּ֣ה הִ֑יא בְּנ֤וּ בָתִּים֙ וְשֵׁ֔בוּ וְנִטְע֣וּ גַנּ֔וֹת וְאִכְל֖וּ אֶת־פְּרִיהֶֽן׃
+TOK: 0:כִּ֣י 1:עַל־ 2:כֵּ֞ן 3:שָׁלַ֥ח 4:אֵלֵ֛ינוּ 5:בָּבֶ֥ל 6:לֵאמֹ֖ר 7:אֲרֻכָּ֣ה 8:הִ֑יא 9:בְּנ֤וּ 10:בָתִּים֙ 11:וְשֵׁ֔בוּ 12:וְנִטְע֣וּ 13:גַנּ֔וֹת 14:וְאִכְל֖וּ 15:אֶת־ 16:פְּרִיהֶֽן׃
+EN: For he has sent to us in Babylon, claiming: Since the exile will be lengthy, build houses and#0 settle down; plant gardens and#1 eat their produce.’”
+g 0 = For
+g 3 = he has sent
+g 4 = to us
+g 5 = Babylon
+g 6 = claiming
+g 9 = build
+g 10 = houses
+g 11 = and#0 settle down
+g 12 = plant
+g 13 = gardens
+g 14 = and#1 eat
+g 16 = their produce
+s 1 = The English for takes the combined explanatory construction. The first preposition in “on this account” is implicit.
+s 2 = The Hebrew pronoun completes “on this account.” English uses only the single conjunction for.
+t in = English supplies a location marker before bare Babylon.
+t Since = BSB gives the prediction a causal relation to the commands that follow, using an explicit conjunction.
+t the exile = BSB identifies the pronoun's referent as the exile. The Hebrew gives only the feminine pronoun.
+g 7 = will be lengthy
+s 8 = BSB identifies what is lengthy with an explicit noun phrase in place of the source pronoun.
+s 15 = Hebrew marks the fruit as a direct object. BSB places it after eat.
+
+@ 29:29
+HE: וַיִּקְרָ֛א צְפַנְיָ֥ה הַכֹּהֵ֖ן אֶת־הַסֵּ֣פֶר הַזֶּ֑ה בְּאָזְנֵ֖י יִרְמְיָ֥הוּ הַנָּבִֽיא׃
+TOK: 0:וַיִּקְרָ֛א 1:צְפַנְיָ֥ה 2:הַכֹּהֵ֖ן 3:אֶת־ 4:הַסֵּ֣פֶר 5:הַזֶּ֑ה 6:בְּאָזְנֵ֖י 7:יִרְמְיָ֥הוּ 8:הַנָּבִֽיא׃
+EN: (Zephaniah the#0 priest, however, had read this letter to Jeremiah the#1 prophet.)
+g 0 = however, had read
+g 1 = Zephaniah
+g 2 = the#0 priest
+g 4 = letter
+g 5 = this
+g 6 = to
+g 7 = Jeremiah
+g 8 = the#1 prophet
+s 3 = Hebrew marks the letter as the object of read. BSB puts the noun phrase after the verb.
+
+@ 29:30
+HE: וַֽיְהִי֙ דְּבַר־יְהוָ֔ה אֶֽל־יִרְמְיָ֖הוּ לֵאמֹֽר׃
+TOK: 0:וַֽיְהִי֙ 1:דְּבַר־ 2:יְהוָ֔ה 3:אֶֽל־ 4:יִרְמְיָ֖הוּ 5:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to Jeremiah:
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to
+g 4 = Jeremiah
+s 5 = BSB introduces the speech with punctuation after the reference to Jeremiah.
+
+@ 29:31
+HE: שְׁלַ֤ח עַל־כָּל־הַגּוֹלָה֙ לֵאמֹ֔ר כֹּ֚ה אָמַ֣ר יְהוָ֔ה אֶל־שְׁמַעְיָ֖ה הַנֶּחֱלָמִ֑י יַ֡עַן אֲשֶׁר֩ נִבָּ֨א לָכֶ֜ם שְׁמַעְיָ֗ה וַֽאֲנִי֙ לֹ֣א שְׁלַחְתִּ֔יו וַיַּבְטַ֥ח אֶתְכֶ֖ם עַל־שָֽׁקֶר׃
+TOK: 0:שְׁלַ֤ח 1:עַל־ 2:כָּל־ 3:הַגּוֹלָה֙ 4:לֵאמֹ֔ר 5:כֹּ֚ה 6:אָמַ֣ר 7:יְהוָ֔ה 8:אֶל־ 9:שְׁמַעְיָ֖ה 10:הַנֶּחֱלָמִ֑י 11:יַ֡עַן 12:אֲשֶׁר֩ 13:נִבָּ֨א 14:לָכֶ֜ם 15:שְׁמַעְיָ֗ה 16:וַֽאֲנִי֙ 17:לֹ֣א 18:שְׁלַחְתִּ֔יו 19:וַיַּבְטַ֥ח 20:אֶתְכֶ֖ם 21:עַל־ 22:שָֽׁקֶר׃
+EN: “Send a#0 message telling all the#0 exiles what the#1 LORD says concerning Shemaiah#0 the#2 Nehelamite. Because Shemaiah#1 has#0 prophesied to you#0—though I did not send him—and has#1 made you#1 trust in a#1 lie,
+g 0 = Send
+g 2 = all
+g 3 = the#0 exiles
+g 4 = telling
+g 5 = what
+g 6 = says
+g 7 = the#1 LORD
+g 8 = concerning
+g 9 = Shemaiah#0
+g 10 = the#2 Nehelamite
+g 11 = Because
+g 13 = has#0 prophesied
+g 14 = to you
+g 15 = Shemaiah#1
+g 16 = though I
+g 21 = in
+g 22 = a#1 lie
+s 1 = The BSB compresses the direction of the sending within its message and telling construction.
+t a#0 message = BSB supplies an explicit object for send.
+s 12 = BSB uses because for the phrase pair introducing the reason. The separate relative element is implicit.
+g 17 = not
+g 18 = did + send him
+g 19 = and has made + trust
+g 20 = you#1
+
+@ 29:32
+HE: לָכֵ֞ן כֹּֽה־אָמַ֣ר יְהוָ֗ה הִנְנִ֨י פֹקֵ֜ד עַל־שְׁמַעְיָ֣ה הַנֶּחֱלָמִי֮ וְעַל־זַרְעוֹ֒ לֹא־יִהְיֶ֨ה ל֜וֹ אִ֣ישׁ׀ יוֹשֵׁ֣ב׀ בְּתוֹךְ־הָעָ֣ם הַזֶּ֗ה וְלֹֽא־יִרְאֶ֥ה בַטּ֛וֹב אֲשֶׁר־אֲנִ֥י עֹשֶֽׂה־לְעַמִּ֖י נְאֻם־יְהוָ֑ה כִּֽי־סָרָ֥ה דִבֶּ֖ר עַל־יְהוָֽה׃
+TOK: 0:לָכֵ֞ן 1:כֹּֽה־ 2:אָמַ֣ר 3:יְהוָ֗ה 4:הִנְנִ֨י 5:פֹקֵ֜ד 6:עַל־ 7:שְׁמַעְיָ֣ה 8:הַנֶּחֱלָמִי֮ 9:וְעַל־ 10:זַרְעוֹ֒ 11:לֹא־ 12:יִהְיֶ֨ה 13:ל֜וֹ 14:אִ֣ישׁ׀ 15:יוֹשֵׁ֣ב׀ 16:בְּתוֹךְ־ 17:הָעָ֣ם 18:הַזֶּ֗ה 19:וְלֹֽא־ 20:יִרְאֶ֥ה 21:בַטּ֛וֹב 22:אֲשֶׁר־ 23:אֲנִ֥י 24:עֹשֶֽׂה־ 25:לְעַמִּ֖י 26:נְאֻם־ 27:יְהוָ֑ה 28:כִּֽי־ 29:סָרָ֥ה 30:דִבֶּ֖ר 31:עַל־ 32:יְהוָֽה׃
+EN: this#0 is what the#0 LORD#0 says: ‘I#0 will#0 surely punish Shemaiah the#1 Nehelamite and his descendants. He will#1 have no one left among this#1 people#0, nor will#2 he#0 see the#2 good that I#1 will#3 bring to My people#1, declares the#3 LORD#1, for he#1 has preached rebellion against the#4 LORD#2.’”
+g 1 = this#0 is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 5 = I#0 will surely punish
+g 7 = Shemaiah
+g 8 = the#1 Nehelamite
+g 9 = and
+g 10 = his descendants
+g 11 = no
+g 14 = one
+g 15 = left
+g 16 = among
+g 17 = people#0
+g 18 = this#1
+g 19 = nor
+g 20 = will#2 he see
+g 21 = the#2 good
+g 22 = that
+g 23 = I#1
+g 24 = will#3 bring
+g 25 = to My people
+g 26 = declares
+g 27 = the#3 LORD
+g 28 = for
+g 29 = rebellion
+g 30 = he#1 has preached
+g 31 = against
+g 32 = the#4 LORD
+s 0 = The Hebrew conclusion marker continues because in the preceding verse. BSB resumes its speech formula without a separate therefore.
+s 6 = Hebrew uses a directional preposition after punish. The English takes Shemaiah as its direct object.
+g 12 = will#1 have
+g 13 = He

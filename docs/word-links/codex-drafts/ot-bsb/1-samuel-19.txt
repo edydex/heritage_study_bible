@@ -1,0 +1,538 @@
+# Old Testament BSB review: 1 Samuel 19
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 19:1
+HE: וַיְדַבֵּ֣ר שָׁא֗וּל אֶל־יוֹנָתָ֤ן בְּנוֹ֙ וְאֶל־כָּל־עֲבָדָ֔יו לְהָמִ֖ית אֶת־דָּוִ֑ד וִיהֽוֹנָתָן֙ בֶּן־שָׁא֔וּל חָפֵ֥ץ בְּדָוִ֖ד מְאֹֽד׃
+TOK: 0:וַיְדַבֵּ֣ר 1:שָׁא֗וּל 2:אֶל־ 3:יוֹנָתָ֤ן 4:בְּנוֹ֙ 5:וְאֶל־ 6:כָּל־ 7:עֲבָדָ֔יו 8:לְהָמִ֖ית 9:אֶת־ 10:דָּוִ֑ד 11:וִיהֽוֹנָתָן֙ 12:בֶּן־ 13:שָׁא֔וּל 14:חָפֵ֥ץ 15:בְּדָוִ֖ד 16:מְאֹֽד׃
+EN: Then Saul ordered his#0 son Jonathan#0 and all his#1 servants to kill David#0.  But Jonathan#1 delighted greatly in David#1,
+g 1 = Saul
+g 3 = Jonathan#0
+g 4 = his#0 son
+g 5 = and
+g 6 = all
+g 7 = his#1 servants
+g 8 = to kill
+g 10 = David#0
+g 11 = But Jonathan
+g 14 = delighted
+g 15 = in David
+g 16 = greatly
+g 0 2 = Then + ordered
+s 9 = Direct-object marker.
+s 12 13 = BSB leaves Saul's identity in this apposition implicit.
+
+@ 19:2
+HE: וַיַּגֵּ֤ד יְהוֹנָתָן֙ לְדָוִ֣ד לֵאמֹ֔ר מְבַקֵּ֛שׁ שָׁא֥וּל אָבִ֖י לַהֲמִיתֶ֑ךָ וְעַתָּה֙ הִשָּֽׁמֶר־נָ֣א בַבֹּ֔קֶר וְיָשַׁבְתָּ֥ בַסֵּ֖תֶר וְנַחְבֵּֽאתָ׃
+TOK: 0:וַיַּגֵּ֤ד 1:יְהוֹנָתָן֙ 2:לְדָוִ֣ד 3:לֵאמֹ֔ר 4:מְבַקֵּ֛שׁ 5:שָׁא֥וּל 6:אָבִ֖י 7:לַהֲמִיתֶ֑ךָ 8:וְעַתָּה֙ 9:הִשָּֽׁמֶר־ 10:נָ֣א 11:בַבֹּ֔קֶר 12:וְיָשַׁבְתָּ֥ 13:בַסֵּ֖תֶר 14:וְנַחְבֵּֽאתָ׃
+EN: so he warned David, saying, “My father Saul intends to kill you. Be on your guard in the morning; find a secret place and hide there.
+g 0 = so + warned
+g 1 = he
+g 2 = David
+g 3 = saying
+g 4 = intends
+g 5 = Saul
+g 6 = My father
+g 7 = to kill you
+g 9 = Be on your guard
+g 11 = in the morning
+g 12 = find
+g 13 = a secret place
+g 14 = and hide
+s 8 = The opening time connective is implicit in the shift to the command.
+s 10 = The entreaty particle is implicit in the command.
+t there = BSB restates the location just named.
+
+@ 19:3
+HE: וַאֲנִ֨י אֵצֵ֜א וְעָמַדְתִּ֣י לְיַד־אָבִ֗י בַּשָּׂדֶה֙ אֲשֶׁ֣ר אַתָּ֣ה שָׁ֔ם וַאֲנִ֕י אֲדַבֵּ֥ר בְּךָ֖ אֶל־אָבִ֑י וְרָאִ֥יתִי מָ֖ה וְהִגַּ֥דְתִּי לָֽךְ׃
+TOK: 0:וַאֲנִ֨י 1:אֵצֵ֜א 2:וְעָמַדְתִּ֣י 3:לְיַד־ 4:אָבִ֗י 5:בַּשָּׂדֶה֙ 6:אֲשֶׁ֣ר 7:אַתָּ֣ה 8:שָׁ֔ם 9:וַאֲנִ֕י 10:אֲדַבֵּ֥ר 11:בְּךָ֖ 12:אֶל־ 13:אָבִ֑י 14:וְרָאִ֥יתִי 15:מָ֖ה 16:וְהִגַּ֥דְתִּי 17:לָֽךְ׃
+EN: I#0 will#0 go out#0 and stand beside my father in the field where you#0 are, so I#1 can ask about you#1. And if I#2 find out#1 anything, I#3 will#1 tell you#2.”
+g 2 = and stand
+g 3 = beside
+g 4 = my father
+g 5 = in the field
+g 6 = where
+g 7 = you#0
+g 9 = so I
+g 10 = can ask
+g 11 = about you
+g 15 = anything
+g 16 = I#3 will tell
+g 17 = you#2
+g 0 = I#0
+g 1 = will#0 go out
+g 14 = And + I#2 find out
+s 8 = The separate there is implicit in the locative relative clause.
+s 12 13 = BSB leaves the repeated reference to my father implicit.
+t are = BSB supplies the copula.
+t if = BSB recasts the second statement as a condition.
+
+@ 19:4
+HE: וַיְדַבֵּ֨ר יְהוֹנָתָ֤ן בְּדָוִד֙ ט֔וֹב אֶל־שָׁא֖וּל אָבִ֑יו וַיֹּ֣אמֶר אֵ֠לָיו אַל־יֶחֱטָ֨א הַמֶּ֜לֶךְ בְּעַבְדּ֣וֹ בְדָוִ֗ד כִּ֣י ל֤וֹא חָטָא֙ לָ֔ךְ וְכִ֥י מַעֲשָׂ֖יו טוֹב־לְךָ֥ מְאֹֽד׃
+TOK: 0:וַיְדַבֵּ֨ר 1:יְהוֹנָתָ֤ן 2:בְּדָוִד֙ 3:ט֔וֹב 4:אֶל־ 5:שָׁא֖וּל 6:אָבִ֑יו 7:וַיֹּ֣אמֶר 8:אֵ֠לָיו 9:אַל־ 10:יֶחֱטָ֨א 11:הַמֶּ֜לֶךְ 12:בְּעַבְדּ֣וֹ 13:בְדָוִ֗ד 14:כִּ֣י 15:ל֤וֹא 16:חָטָא֙ 17:לָ֔ךְ 18:וְכִ֥י 19:מַעֲשָׂ֖יו 20:טוֹב־ 21:לְךָ֥ 22:מְאֹֽד׃
+EN: Then Jonathan spoke well of David#0 to#0 his#0 father Saul and said to#1 him, “The king should not#0 sin against#0 his#1 servant David#1; he has not#1 sinned against#1 you#0. In fact, his#2 actions have been highly beneficial to#2 you#1.
+g 0 = Then + spoke
+g 1 = Jonathan
+g 2 = of David
+g 3 = well
+g 4 = to#0
+g 5 = Saul
+g 6 = his#0 father
+g 7 = and said
+g 8 = to#1 him
+g 9 = should not
+g 10 = sin
+g 11 = The king
+g 12 = against#0 his servant
+g 13 = David#1
+g 17 = against#1 you
+g 19 = his#2 actions
+g 20 = beneficial
+g 21 = to#2 you
+g 22 = highly
+g 14 = In fact
+g 15 = not#1
+g 16 = he has + sinned
+s 18 = BSB leaves the second explanatory conjunction implicit.
+t have been = BSB supplies the copula of the adjective clause.
+
+@ 19:5
+HE: וַיָּשֶׂם֩ אֶת־נַפְשׁ֨וֹ בְכַפּ֜וֹ וַיַּ֣ךְ אֶת־הַפְּלִשְׁתִּ֗י וַיַּ֨עַשׂ יְהוָ֜ה תְּשׁוּעָ֤ה גְדוֹלָה֙ לְכָל־יִשְׂרָאֵ֔ל רָאִ֖יתָ וַתִּשְׂמָ֑ח וְלָ֤מָּה תֶֽחֱטָא֙ בְּדָ֣ם נָקִ֔י לְהָמִ֥ית אֶת־דָּוִ֖ד חִנָּֽם׃
+TOK: 0:וַיָּשֶׂם֩ 1:אֶת־ 2:נַפְשׁ֨וֹ 3:בְכַפּ֜וֹ 4:וַיַּ֣ךְ 5:אֶת־ 6:הַפְּלִשְׁתִּ֗י 7:וַיַּ֨עַשׂ 8:יְהוָ֜ה 9:תְּשׁוּעָ֤ה 10:גְדוֹלָה֙ 11:לְכָל־ 12:יִשְׂרָאֵ֔ל 13:רָאִ֖יתָ 14:וַתִּשְׂמָ֑ח 15:וְלָ֤מָּה 16:תֶֽחֱטָא֙ 17:בְּדָ֣ם 18:נָקִ֔י 19:לְהָמִ֥ית 20:אֶת־ 21:דָּוִ֖ד 22:חִנָּֽם׃
+EN: He took his#0 life in his#1 hands when he struck down the#0 Philistine, and#0 the#1 LORD worked a great salvation for#0 all Israel. You saw it and#1 rejoiced, so why would you sin against innocent blood by killing David for#1 no reason?”
+g 0 = He took
+g 2 = his#0 life
+g 3 = in his hands
+g 4 = when he struck down
+g 6 = the#0 Philistine
+g 7 = and#0 + worked
+g 8 = the#1 LORD
+g 9 = salvation
+g 10 = a great
+g 11 = for#0 all
+g 12 = Israel
+g 13 = You saw
+g 15 = so why
+g 16 = would you sin
+g 19 = by killing
+g 21 = David
+g 22 = for#1 no reason
+g 14 = and#1 rejoiced
+g 17 = against + blood
+g 18 = innocent
+s 1 5 20 = Direct-object markers.
+t it = BSB supplies the object of saw.
+
+@ 19:6
+HE: וַיִּשְׁמַ֥ע שָׁא֖וּל בְּק֣וֹל יְהוֹנָתָ֑ן וַיִּשָּׁבַ֣ע שָׁא֔וּל חַי־יְהוָ֖ה אִם־יוּמָֽת׃
+TOK: 0:וַיִּשְׁמַ֥ע 1:שָׁא֖וּל 2:בְּק֣וֹל 3:יְהוֹנָתָ֑ן 4:וַיִּשָּׁבַ֣ע 5:שָׁא֔וּל 6:חַי־ 7:יְהוָ֖ה 8:אִם־ 9:יוּמָֽת׃
+EN: Saul listened to#0 the#0 voice of Jonathan and swore an oath: “As surely as the#1 LORD lives, David will not be put to#1 death.”
+g 0 = listened
+g 1 = Saul
+g 2 = to#0 the voice
+g 3 = of Jonathan
+g 4 = and swore an oath
+g 6 = As surely as + lives
+g 7 = the#1 LORD
+g 8 = not
+g 9 = will + be put to death
+s 5 = BSB leaves the repeated Saul implicit.
+t David = BSB names the subject of the oath from context.
+
+@ 19:7
+HE: וַיִּקְרָ֤א יְהוֹנָתָן֙ לְדָוִ֔ד וַיַּגֶּד־לוֹ֙ יְה֣וֹנָתָ֔ן אֵ֥ת כָּל־הַדְּבָרִ֖ים הָאֵ֑לֶּה וַיָּבֵ֨א יְהוֹנָתָ֤ן אֶת־דָּוִד֙ אֶל־שָׁא֔וּל וַיְהִ֥י לְפָנָ֖יו כְּאֶתְמ֥וֹל שִׁלְשֽׁוֹם׃
+TOK: 0:וַיִּקְרָ֤א 1:יְהוֹנָתָן֙ 2:לְדָוִ֔ד 3:וַיַּגֶּד־ 4:לוֹ֙ 5:יְה֣וֹנָתָ֔ן 6:אֵ֥ת 7:כָּל־ 8:הַדְּבָרִ֖ים 9:הָאֵ֑לֶּה 10:וַיָּבֵ֨א 11:יְהוֹנָתָ֤ן 12:אֶת־ 13:דָּוִד֙ 14:אֶל־ 15:שָׁא֔וּל 16:וַיְהִ֥י 17:לְפָנָ֖יו 18:כְּאֶתְמ֥וֹל 19:שִׁלְשֽׁוֹם׃
+EN: So Jonathan#0 summoned David#0 and told him#0 all these things. Then Jonathan#1 brought David#1 to#0 Saul to#1 serve him#1 as he had before.
+g 0 = So + summoned
+g 1 = Jonathan#0
+g 2 = David#0
+g 3 = and told
+g 4 = him#0
+g 7 = all
+g 8 = things
+g 9 = these
+g 13 = David#1
+g 14 = to#0
+g 10 = Then + brought
+g 11 = Jonathan#1
+g 15 = Saul
+g 16 17 = to#1 serve him // BSB renders being before someone as personal service.
+g 18 19 = as he had before
+s 5 = BSB leaves the second occurrence of Jonathan implicit after summoned.
+s 6 12 = Direct-object markers.
+
+@ 19:8
+HE: וַתּ֥וֹסֶף הַמִּלְחָמָ֖ה לִֽהְי֑וֹת וַיֵּצֵ֨א דָוִ֜ד וַיִּלָּ֣חֶם בַּפְּלִשְׁתִּ֗ים וַיַּ֤ךְ בָּהֶם֙ מַכָּ֣ה גְדוֹלָ֔ה וַיָּנֻ֖סוּ מִפָּנָֽיו׃
+TOK: 0:וַתּ֥וֹסֶף 1:הַמִּלְחָמָ֖ה 2:לִֽהְי֑וֹת 3:וַיֵּצֵ֨א 4:דָוִ֜ד 5:וַיִּלָּ֣חֶם 6:בַּפְּלִשְׁתִּ֗ים 7:וַיַּ֤ךְ 8:בָּהֶם֙ 9:מַכָּ֣ה 10:גְדוֹלָ֔ה 11:וַיָּנֻ֖סוּ 12:מִפָּנָֽיו׃
+EN: When war broke out#0 again, David went out#1 and#0 fought the Philistines and#1 struck them with such a mighty blow that they fled before him.
+g 0 = When + again
+g 1 = war
+g 2 = broke out
+g 3 = went out
+g 4 = David
+g 5 = and#0 fought
+g 6 = the Philistines
+g 7 = and#1 struck
+g 8 = them
+g 12 = before him
+g 9 = with + a + blow
+g 10 = mighty
+g 11 = they fled
+t such = BSB supplies a degree term setting up the result.
+t that = BSB supplies the result connector.
+
+@ 19:9
+HE: וַתְּהִי֩ ר֨וּחַ יְהוָ֤ה׀ רָעָה֙ אֶל־שָׁא֔וּל וְהוּא֙ בְּבֵית֣וֹ יוֹשֵׁ֔ב וַחֲנִית֖וֹ בְּיָד֑וֹ וְדָוִ֖ד מְנַגֵּ֥ן בְּיָֽד׃
+TOK: 0:וַתְּהִי֩ 1:ר֨וּחַ 2:יְהוָ֤ה׀ 3:רָעָה֙ 4:אֶל־ 5:שָׁא֔וּל 6:וְהוּא֙ 7:בְּבֵית֣וֹ 8:יוֹשֵׁ֔ב 9:וַחֲנִית֖וֹ 10:בְּיָד֑וֹ 11:וְדָוִ֖ד 12:מְנַגֵּ֥ן 13:בְּיָֽד׃
+EN: But as Saul was#0 sitting in#0 his#0 house with his#1 spear in#1 his#2 hand, a spirit of distress from the#0 LORD came upon him. While David was#1 playing the#1 harp,
+g 0 = came
+g 1 = a spirit
+g 2 = from the LORD
+g 3 = of distress
+g 4 = upon
+g 5 = him
+g 6 = But as Saul
+g 7 = in#0 his house
+g 8 = was#0 sitting
+g 9 = with his spear
+g 10 = in#1 his hand
+g 11 = While David
+g 12 = was#1 playing
+s 13 = BSB leaves the hand phrase implicit after playing.
+t the#1 harp = BSB makes the instrument explicit from context.
+
+@ 19:10
+HE: וַיְבַקֵּ֨שׁ שָׁא֜וּל לְהַכּ֤וֹת בַּֽחֲנִית֙ בְּדָוִ֣ד וּבַקִּ֔יר וַיִּפְטַר֙ מִפְּנֵ֣י שָׁא֔וּל וַיַּ֥ךְ אֶֽת־הַחֲנִ֖ית בַּקִּ֑יר וְדָוִ֛ד נָ֥ס וַיִּמָּלֵ֖ט בַּלַּ֥יְלָה הֽוּא׃
+TOK: 0:וַיְבַקֵּ֨שׁ 1:שָׁא֜וּל 2:לְהַכּ֤וֹת 3:בַּֽחֲנִית֙ 4:בְּדָוִ֣ד 5:וּבַקִּ֔יר 6:וַיִּפְטַר֙ 7:מִפְּנֵ֣י 8:שָׁא֔וּל 9:וַיַּ֥ךְ 10:אֶֽת־ 11:הַחֲנִ֖ית 12:בַּקִּ֑יר 13:וְדָוִ֛ד 14:נָ֥ס 15:וַיִּמָּלֵ֖ט 16:בַּלַּ֥יְלָה 17:הֽוּא׃
+EN: Saul tried to#0 pin him#0 to#1 the#0 wall#0 with his spear#0. But the#1 spear#1 struck the#2 wall#1 and#0 David eluded him#1, ran away, and#1 escaped that night.
+g 0 = tried
+g 1 = Saul
+g 2 = to#0 pin
+g 3 = with his spear
+g 4 = him#0
+g 5 = to#1 the wall
+g 12 = the#2 wall
+g 15 = and#1 escaped
+g 16 = night
+g 17 = that
+g 6 = eluded
+g 7 8 = him#1 // BSB recasts from Saul as the object of eluded.
+g 9 = But + struck
+g 11 = the#1 spear
+g 13 = and#0 David
+g 14 = ran away
+s 10 = Direct-object marker.
+
+@ 19:11
+HE: וַיִּשְׁלַח֩ שָׁא֨וּל מַלְאָכִ֜ים אֶל־בֵּ֤ית דָּוִד֙ לְשָׁמְר֔וֹ וְלַהֲמִית֖וֹ בַּבֹּ֑קֶר וַתַּגֵּ֣ד לְדָוִ֗ד מִיכַ֤ל אִשְׁתּוֹ֙ לֵאמֹ֔ר אִם־אֵ֨ינְךָ֜ מְמַלֵּ֤ט אֶֽת־נַפְשְׁךָ֙ הַלַּ֔יְלָה מָחָ֖ר אַתָּ֥ה מוּמָֽת׃
+TOK: 0:וַיִּשְׁלַח֩ 1:שָׁא֨וּל 2:מַלְאָכִ֜ים 3:אֶל־ 4:בֵּ֤ית 5:דָּוִד֙ 6:לְשָׁמְר֔וֹ 7:וְלַהֲמִית֖וֹ 8:בַּבֹּ֑קֶר 9:וַתַּגֵּ֣ד 10:לְדָוִ֗ד 11:מִיכַ֤ל 12:אִשְׁתּוֹ֙ 13:לֵאמֹ֔ר 14:אִם־ 15:אֵ֨ינְךָ֜ 16:מְמַלֵּ֤ט 17:אֶֽת־ 18:נַפְשְׁךָ֙ 19:הַלַּ֔יְלָה 20:מָחָ֖ר 21:אַתָּ֥ה 22:מוּמָֽת׃
+EN: Then Saul sent messengers to#0 David’s#0 house to#1 watch him#0 and kill him#1 in the morning. But David’s#1 wife Michal warned him#2, “If you#0 do not run for your life tonight, tomorrow you#1 will be dead!”
+g 0 = Then + sent
+g 1 = Saul
+g 2 = messengers
+g 3 = to#0
+g 4 = house
+g 5 = David’s#0
+g 6 = to#1 watch him
+g 7 = and kill him
+g 8 = in the morning
+g 9 = But + warned
+g 10 = him#2
+g 11 = Michal
+g 14 = If
+g 18 = for your life
+g 19 = tonight
+g 20 = tomorrow
+g 21 = you#1
+g 22 = will be dead
+g 12 = wife
+g 15 = you#0 + not
+g 16 = do + run
+s 13 = BSB puts the statement directly after warned.
+s 17 = Direct-object marker.
+t David’s#1 = BSB names the possessive suffix on wife.
+
+@ 19:12
+HE: וַתֹּ֧רֶד מִיכַ֛ל אֶת־דָּוִ֖ד בְּעַ֣ד הַחַלּ֑וֹן וַיֵּ֥לֶךְ וַיִּבְרַ֖ח וַיִּמָּלֵֽט׃
+TOK: 0:וַתֹּ֧רֶד 1:מִיכַ֛ל 2:אֶת־ 3:דָּוִ֖ד 4:בְּעַ֣ד 5:הַחַלּ֑וֹן 6:וַיֵּ֥לֶךְ 7:וַיִּבְרַ֖ח 8:וַיִּמָּלֵֽט׃
+EN: So Michal lowered David from the window, and#0 he ran away and#1 escaped.
+g 0 = So + lowered
+g 1 = Michal
+g 3 = David
+g 4 = from
+g 5 = the window
+g 8 = and#1 escaped
+g 6 = and#0
+g 7 = he ran away
+s 2 = Direct-object marker.
+
+@ 19:13
+HE: וַתִּקַּ֨ח מִיכַ֜ל אֶת־הַתְּרָפִ֗ים וַתָּ֙שֶׂם֙ אֶל־הַמִּטָּ֔ה וְאֵת֙ כְּבִ֣יר הָֽעִזִּ֔ים שָׂ֖מָה מְרַֽאֲשֹׁתָ֑יו וַתְּכַ֖ס בַּבָּֽגֶד׃
+TOK: 0:וַתִּקַּ֨ח 1:מִיכַ֜ל 2:אֶת־ 3:הַתְּרָפִ֗ים 4:וַתָּ֙שֶׂם֙ 5:אֶל־ 6:הַמִּטָּ֔ה 7:וְאֵת֙ 8:כְּבִ֣יר 9:הָֽעִזִּ֔ים 10:שָׂ֖מָה 11:מְרַֽאֲשֹׁתָ֑יו 12:וַתְּכַ֖ס 13:בַּבָּֽגֶד׃
+EN: Then Michal took a#0 household idol and#0 laid it#0 in the bed, placed some goat hair on its head, and#1 covered it#1 with a#1 garment.
+g 0 = Then + took
+g 1 = Michal
+g 3 = a#0 household idol
+g 4 = and#0 laid
+g 5 = in
+g 6 = the bed
+g 10 = placed
+g 11 = on its head
+g 8 = some + hair
+g 9 = goat
+g 12 = and#1 covered
+g 13 = with a garment
+s 2 7 = Direct-object markers.
+t it#0 = BSB supplies the first object from the preceding idol.
+t it#1 = BSB supplies the object of covered.
+
+@ 19:14
+HE: וַיִּשְׁלַ֥ח שָׁא֛וּל מַלְאָכִ֖ים לָקַ֣חַת אֶת־דָּוִ֑ד וַתֹּ֖אמֶר חֹלֶ֥ה הֽוּא׃
+TOK: 0:וַיִּשְׁלַ֥ח 1:שָׁא֛וּל 2:מַלְאָכִ֖ים 3:לָקַ֣חַת 4:אֶת־ 5:דָּוִ֑ד 6:וַתֹּ֖אמֶר 7:חֹלֶ֥ה 8:הֽוּא׃
+EN: When Saul sent the messengers to seize David, Michal said, “He is ill.”
+g 0 = When + sent
+g 1 = Saul
+g 2 = the messengers
+g 3 = to seize
+g 5 = David
+g 7 = ill
+g 8 = He
+g 6 = said
+s 4 = Direct-object marker.
+t is = BSB supplies the copula.
+t Michal = BSB names the speaker from context.
+
+@ 19:15
+HE: וַיִּשְׁלַ֤ח שָׁאוּל֙ אֶת־הַמַּלְאָכִ֔ים לִרְא֥וֹת אֶת־דָּוִ֖ד לֵאמֹ֑ר הַעֲל֨וּ אֹת֧וֹ בַמִּטָּ֛ה אֵלַ֖י לַהֲמִתֽוֹ׃
+TOK: 0:וַיִּשְׁלַ֤ח 1:שָׁאוּל֙ 2:אֶת־ 3:הַמַּלְאָכִ֔ים 4:לִרְא֥וֹת 5:אֶת־ 6:דָּוִ֖ד 7:לֵאמֹ֑ר 8:הַעֲל֨וּ 9:אֹת֧וֹ 10:בַמִּטָּ֛ה 11:אֵלַ֖י 12:לַהֲמִתֽוֹ׃
+EN: But Saul sent the messengers back to#0 see David and told them, “Bring him#0 up to#1 me in his bed so I can kill him#1.”
+g 0 = But + sent
+g 1 = Saul
+g 4 = to#0 see
+g 6 = David
+g 9 = him#0
+g 12 = so I can kill him
+g 3 = the messengers
+g 7 = and told
+g 8 = Bring + up
+g 10 = in + bed
+g 11 = to#1 me
+s 2 5 = Direct-object markers.
+t back = BSB states the repeated trip explicitly.
+t them = BSB supplies the addressee of told.
+t his = BSB supplies the possessor of bed.
+
+@ 19:16
+HE: וַיָּבֹ֙אוּ֙ הַמַּלְאָכִ֔ים וְהִנֵּ֥ה הַתְּרָפִ֖ים אֶל־הַמִּטָּ֑ה וּכְבִ֥יר הָעִזִּ֖ים מְרַאֲשֹׁתָֽיו׃
+TOK: 0:וַיָּבֹ֙אוּ֙ 1:הַמַּלְאָכִ֔ים 2:וְהִנֵּ֥ה 3:הַתְּרָפִ֖ים 4:אֶל־ 5:הַמִּטָּ֑ה 6:וּכְבִ֥יר 7:הָעִזִּ֖ים 8:מְרַאֲשֹׁתָֽיו׃
+EN: And when the#0 messengers entered, there was the#1 idol in the#2 bed with the#3 quilt of goats’ hair on its head.
+g 2 = there was
+g 3 = the#1 idol
+g 4 = in
+g 5 = the#2 bed
+g 8 = on its head
+g 0 = And when + entered
+g 1 = the#0 messengers
+g 6 = with the quilt
+g 7 = of goats’ hair
+
+@ 19:17
+HE: וַיֹּ֨אמֶר שָׁא֜וּל אֶל־מִיכַ֗ל לָ֤מָּה כָּ֙כָה֙ רִמִּיתִ֔נִי וַתְּשַׁלְּחִ֥י אֶת־אֹיְבִ֖י וַיִּמָּלֵ֑ט וַתֹּ֤אמֶר מִיכַל֙ אֶל־שָׁא֔וּל הוּא־אָמַ֥ר אֵלַ֛י שַׁלְּחִ֖נִי לָמָ֥ה אֲמִיתֵֽךְ׃
+TOK: 0:וַיֹּ֨אמֶר 1:שָׁא֜וּל 2:אֶל־ 3:מִיכַ֗ל 4:לָ֤מָּה 5:כָּ֙כָה֙ 6:רִמִּיתִ֔נִי 7:וַתְּשַׁלְּחִ֥י 8:אֶת־ 9:אֹיְבִ֖י 10:וַיִּמָּלֵ֑ט 11:וַתֹּ֤אמֶר 12:מִיכַל֙ 13:אֶל־ 14:שָׁא֔וּל 15:הוּא־ 16:אָמַ֥ר 17:אֵלַ֛י 18:שַׁלְּחִ֖נִי 19:לָמָ֥ה 20:אֲמִיתֵֽךְ׃
+EN: And Saul said#0 to#0 Michal#0, “Why did you#0 deceive me#0 like this? You sent my enemy away#0 and he has escaped!”  Michal#1 replied, “He said#1 to#1 me#1, ‘Help me#2 get away#1, or I will kill you#1!’”
+g 0 = And + said#0
+g 1 = Saul
+g 4 = Why
+g 5 = like this
+g 6 = did you deceive me
+g 10 = and he has escaped
+g 11 = replied
+g 12 = Michal#1
+g 15 = He
+g 16 = said#1
+g 17 = to#1 me
+g 18 = Help me get away
+g 19 = or
+g 20 = I will kill you
+g 2 = to#0
+g 3 = Michal#0
+g 7 = You sent + away#0
+g 9 = my enemy
+s 8 = Direct-object marker.
+s 13 14 = The recipient of the reply is implicit in the dialogue.
+
+@ 19:18
+HE: וְדָוִ֨ד בָּרַ֜ח וַיִּמָּלֵ֗ט וַיָּבֹ֤א אֶל־שְׁמוּאֵל֙ הָרָמָ֔תָה וַיַּ֨גֶּד־ל֔וֹ אֵ֛ת כָּל־אֲשֶׁ֥ר עָֽשָׂה־ל֖וֹ שָׁא֑וּל וַיֵּ֤לֶךְ הוּא֙ וּשְׁמוּאֵ֔ל וַיֵּשְׁב֖וּ בנוית׃
+TOK: 0:וְדָוִ֨ד 1:בָּרַ֜ח 2:וַיִּמָּלֵ֗ט 3:וַיָּבֹ֤א 4:אֶל־ 5:שְׁמוּאֵל֙ 6:הָרָמָ֔תָה 7:וַיַּ֨גֶּד־ 8:ל֔וֹ 9:אֵ֛ת 10:כָּל־ 11:אֲשֶׁ֥ר 12:עָֽשָׂה־ 13:ל֖וֹ 14:שָׁא֑וּל 15:וַיֵּ֤לֶךְ 16:הוּא֙ 17:וּשְׁמוּאֵ֔ל 18:וַיֵּשְׁב֖וּ 19:בנוית׃
+EN: So David ran away and#0 escaped. And he#0 went#0 to#0 Samuel#0 at Ramah and#1 told him#0 all that Saul had done to#1 him#1. Then he#1 and#2 Samuel#1 went#1 to#2 Naioth and#3 stayed there.
+g 0 = So David
+g 1 = ran away
+g 2 = and#0 escaped
+g 3 = And he went
+g 4 = to#0
+g 5 = Samuel#0
+g 6 = at Ramah
+g 7 = and#1 told
+g 8 = him#0
+g 10 = all
+g 11 = that
+g 12 = had done
+g 13 = to#1 him
+g 14 = Saul
+g 17 = and#2 Samuel
+g 15 = Then + went#1
+g 16 = he#1
+g 18 = and#3 stayed
+g 19 = to#2 Naioth + there // BSB names the place earlier and then refers back to it.
+s 9 = Direct-object marker.
+
+@ 19:19
+HE: וַיֻּגַּ֥ד לְשָׁא֖וּל לֵאמֹ֑ר הִנֵּ֣ה דָוִ֔ד בנוית בָּרָמָֽה׃
+TOK: 0:וַיֻּגַּ֥ד 1:לְשָׁא֖וּל 2:לֵאמֹ֑ר 3:הִנֵּ֣ה 4:דָוִ֔ד 5:בנוית 6:בָּרָמָֽה׃
+EN: When Saul was#0 told that David was#1 at Naioth in Ramah,
+g 5 = at Naioth
+g 6 = in Ramah
+g 0 = When + was#0 told
+g 1 = Saul
+g 4 = David
+s 2 = The second speech verb is implicit after told.
+s 3 = BSB leaves the attention particle implicit.
+t that = BSB supplies a complement conjunction for the reported speech.
+t was#1 = BSB supplies the locative copula.
+
+@ 19:20
+HE: וַיִּשְׁלַ֨ח שָׁא֣וּל מַלְאָכִים֮ לָקַ֣חַת אֶת־דָּוִד֒ וַיַּ֗רְא אֶֽת־לַהֲקַ֤ת הַנְּבִיאִים֙ נִבְּאִ֔ים וּשְׁמוּאֵ֕ל עֹמֵ֥ד נִצָּ֖ב עֲלֵיהֶ֑ם וַתְּהִ֞י עַֽל־מַלְאֲכֵ֤י שָׁאוּל֙ ר֣וּחַ אֱלֹהִ֔ים וַיִּֽתְנַבְּא֖וּ גַּם־הֵֽמָּה׃
+TOK: 0:וַיִּשְׁלַ֨ח 1:שָׁא֣וּל 2:מַלְאָכִים֮ 3:לָקַ֣חַת 4:אֶת־ 5:דָּוִד֒ 6:וַיַּ֗רְא 7:אֶֽת־ 8:לַהֲקַ֤ת 9:הַנְּבִיאִים֙ 10:נִבְּאִ֔ים 11:וּשְׁמוּאֵ֕ל 12:עֹמֵ֥ד 13:נִצָּ֖ב 14:עֲלֵיהֶ֑ם 15:וַתְּהִ֞י 16:עַֽל־ 17:מַלְאֲכֵ֤י 18:שָׁאוּל֙ 19:ר֣וּחַ 20:אֱלֹהִ֔ים 21:וַיִּֽתְנַבְּא֖וּ 22:גַּם־ 23:הֵֽמָּה׃
+EN: he sent messengers#0 to#0 capture him. But when they saw the#0 group of#0 prophets prophesying, with Samuel leading them#0, the#1 Spirit of#1 God came upon them#1, and Saul’s messengers#1 also began to#1 prophesy.
+g 0 = sent
+g 1 = he
+g 2 = messengers#0
+g 5 = him
+g 6 = But when they saw
+g 8 = the#0 group
+g 9 = of#0 prophets
+g 10 = prophesying
+g 11 = with Samuel
+g 15 = came
+g 16 = upon
+g 19 = the#1 Spirit
+g 20 = of#1 God
+g 22 = also
+g 3 = to#0 capture
+g 12 13 = leading
+g 14 = them#0
+g 17 18 = them#1
+g 23 = Saul’s messengers // BSB names the referent of the independent pronoun.
+g 21 = and + began to prophesy
+s 4 7 = Direct-object markers.
+
+@ 19:21
+HE: וַיַּגִּ֣דוּ לְשָׁא֗וּל וַיִּשְׁלַח֙ מַלְאָכִ֣ים אֲחֵרִ֔ים וַיִּֽתְנַבְּא֖וּ גַּם־הֵ֑מָּה וַיֹּ֣סֶף שָׁא֗וּל וַיִּשְׁלַח֙ מַלְאָכִ֣ים שְׁלִשִׁ֔ים וַיִּֽתְנַבְּא֖וּ גַּם־הֵֽמָּה׃
+TOK: 0:וַיַּגִּ֣דוּ 1:לְשָׁא֗וּל 2:וַיִּשְׁלַח֙ 3:מַלְאָכִ֣ים 4:אֲחֵרִ֔ים 5:וַיִּֽתְנַבְּא֖וּ 6:גַּם־ 7:הֵ֑מָּה 8:וַיֹּ֣סֶף 9:שָׁא֗וּל 10:וַיִּשְׁלַח֙ 11:מַלְאָכִ֣ים 12:שְׁלִשִׁ֔ים 13:וַיִּֽתְנַבְּא֖וּ 14:גַּם־ 15:הֵֽמָּה׃
+EN: When this was reported to#0 Saul#0, he sent#0 more messengers#0, but they#0 began#0 to#1 prophesy#0 as well.  So Saul#1 tried again and#0 sent#1 messengers#1 a third time, and#1 even they#1 began#1 to#2 prophesy#1.
+g 1 = to#0 Saul
+g 2 = he sent
+g 3 = messengers#0
+g 4 = more
+g 6 = as well
+g 8 = So + tried again
+g 9 = Saul#1
+g 10 = and#0 sent
+g 11 = messengers#1
+g 12 = a third
+g 15 = they#1
+g 0 = When + was reported
+g 5 = but + began#0 to prophesy
+g 7 = they#0
+g 13 = and#1 + began#1 to prophesy
+g 14 = even
+t this = BSB supplies the subject of the recast passive.
+t time = BSB supplies the unit for third.
+
+@ 19:22
+HE: וַיֵּ֨לֶךְ גַּם־ה֜וּא הָרָמָ֗תָה וַיָּבֹא֙ עַד־בּ֤וֹר הַגָּדוֹל֙ אֲשֶׁ֣ר בַּשֶּׂ֔כוּ וַיִּשְׁאַ֣ל וַיֹּ֔אמֶר אֵיפֹ֥ה שְׁמוּאֵ֖ל וְדָוִ֑ד וַיֹּ֕אמֶר הִנֵּ֖ה בנוית בָּרָמָֽה׃
+TOK: 0:וַיֵּ֨לֶךְ 1:גַּם־ 2:ה֜וּא 3:הָרָמָ֗תָה 4:וַיָּבֹא֙ 5:עַד־ 6:בּ֤וֹר 7:הַגָּדוֹל֙ 8:אֲשֶׁ֣ר 9:בַּשֶּׂ֔כוּ 10:וַיִּשְׁאַ֣ל 11:וַיֹּ֔אמֶר 12:אֵיפֹ֥ה 13:שְׁמוּאֵ֖ל 14:וְדָוִ֑ד 15:וַיֹּ֕אמֶר 16:הִנֵּ֖ה 17:בנוית 18:בָּרָמָֽה׃
+EN: Finally, Saul himself left for Ramah#0 and#0 came to the large cistern at Secu, where he#0 asked, “Where are Samuel and#1 David?”  “At Naioth in Ramah#1,” he#1 was told.
+g 3 = Ramah#0
+g 4 = and#0 came
+g 5 = to
+g 6 = cistern
+g 7 = the large
+g 9 = at Secu
+g 12 = Where
+g 13 = Samuel
+g 14 = and#1 David
+g 15 = he#1 was told
+g 17 = At Naioth
+g 18 = in Ramah
+g 0 = Finally + left for
+g 2 = Saul himself // BSB names the referent of the independent pronoun.
+g 10 = he#0 asked
+s 1 = BSB makes the cumulative relation explicit with Finally.
+s 8 = The first relative is implicit before the location phrase.
+s 11 = BSB introduces the quotation directly after asked.
+s 16 = The attention particle is implicit in the brief reply.
+t where = BSB supplies a relative connector.
+t are = BSB supplies the locative copula.
+
+@ 19:23
+HE: וַיֵּ֣לֶךְ שָׁ֔ם אֶל־נָוֹ֖ית בָּרָמָ֑ה וַתְּהִי֩ עָלָ֨יו גַּם־ה֜וּא ר֣וּחַ אֱלֹהִ֗ים וַיֵּ֤לֶךְ הָלוֹךְ֙ וַיִּתְנַבֵּ֔א עַד־בֹּא֖וֹ בנוית בָּרָמָֽה׃
+TOK: 0:וַיֵּ֣לֶךְ 1:שָׁ֔ם 2:אֶל־ 3:נָוֹ֖ית 4:בָּרָמָ֑ה 5:וַתְּהִי֩ 6:עָלָ֨יו 7:גַּם־ 8:ה֜וּא 9:ר֣וּחַ 10:אֱלֹהִ֗ים 11:וַיֵּ֤לֶךְ 12:הָלוֹךְ֙ 13:וַיִּתְנַבֵּ֔א 14:עַד־ 15:בֹּא֖וֹ 16:בנוית 17:בָּרָמָֽה׃
+EN: So Saul#0 went to#0 Naioth#0 in#0 Ramah#0. But the Spirit of God came#0 upon even Saul#1, and he#0 walked along prophesying until he#1 came#1 to#1 Naioth#1 in#1 Ramah#1.
+g 2 = to#0
+g 3 = Naioth#0
+g 4 = in#0 Ramah
+g 6 = upon
+g 7 = even
+g 10 = of God
+g 11 12 = and he walked along
+g 13 = prophesying
+g 14 = until
+g 17 = in#1 Ramah
+g 0 = So + went
+g 5 = But + came#0
+g 8 = Saul#1 // BSB names the referent of the independent pronoun.
+g 9 = the Spirit
+g 15 = he#1 came
+g 16 = to#1 Naioth
+s 1 = The location adverb is implicit before the place name.
+t Saul#0 = BSB names the subject of went from context.
+
+@ 19:24
+HE: וַיִּפְשַׁ֨ט גַּם־ה֜וּא בְּגָדָ֗יו וַיִּתְנַבֵּ֤א גַם־הוּא֙ לִפְנֵ֣י שְׁמוּאֵ֔ל וַיִּפֹּ֣ל עָרֹ֔ם כָּל־הַיּ֥וֹם הַה֖וּא וְכָל־הַלָּ֑יְלָה עַל־כֵּן֙ יֹֽאמְר֔וּ הֲגַ֥ם שָׁא֖וּל בַּנְּבִיאִֽם׃
+TOK: 0:וַיִּפְשַׁ֨ט 1:גַּם־ 2:ה֜וּא 3:בְּגָדָ֗יו 4:וַיִּתְנַבֵּ֤א 5:גַם־ 6:הוּא֙ 7:לִפְנֵ֣י 8:שְׁמוּאֵ֔ל 9:וַיִּפֹּ֣ל 10:עָרֹ֔ם 11:כָּל־ 12:הַיּ֥וֹם 13:הַה֖וּא 14:וְכָל־ 15:הַלָּ֑יְלָה 16:עַל־ 17:כֵּן֙ 18:יֹֽאמְר֔וּ 19:הֲגַ֥ם 20:שָׁא֖וּל 21:בַּנְּבִיאִֽם׃
+EN: Then Saul#0 stripped off his robes and#0 also#0 prophesied before Samuel. And he collapsed and#1 lay naked all that day and#2 night. That is#0 why it is#1 said, “Is Saul#1 also#1 among the prophets?”
+g 3 = his robes
+g 7 = before
+g 8 = Samuel
+g 11 = all
+g 12 = day
+g 13 = that
+g 15 = night
+g 18 = it is said
+g 19 = also#1
+g 20 = Saul#1
+g 21 = among the prophets
+g 0 = Then + stripped off
+g 2 = Saul#0 // BSB names the referent of the independent pronoun.
+g 4 = and#0 + prophesied
+g 5 = also#0
+g 9 = And he collapsed + lay
+g 10 = naked
+g 14 = and#2
+g 16 17 = That is why
+s 1 = The first also is implicit because BSB uses also once with prophesied.
+s 6 = BSB continues the subject from the previous clause.
+t and#1 = BSB supplies the connective in the result description.
+t Is = BSB supplies the copula in the question.

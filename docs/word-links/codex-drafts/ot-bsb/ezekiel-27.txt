@@ -1,0 +1,624 @@
+# Old Testament BSB review: Ezekiel 27
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 27:1
+HE: וַיְהִ֥י דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֥י 1:דְבַר־ 2:יְהוָ֖ה 3:אֵלַ֥י 4:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to me, saying,
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to me
+g 4 = saying
+
+@ 27:2
+HE: וְאַתָּ֣ה בֶן־אָדָ֔ם שָׂ֥א עַל־צֹ֖ר קִינָֽה׃
+TOK: 0:וְאַתָּ֣ה 1:בֶן־ 2:אָדָ֔ם 3:שָׂ֥א 4:עַל־ 5:צֹ֖ר 6:קִינָֽה׃
+EN: “Now you, son of man, take up a lament for Tyre.
+g 0 = Now you
+g 1 = son
+g 2 = of man
+g 3 = take up
+g 4 = for
+g 5 = Tyre
+g 6 = a lament
+
+@ 27:3
+HE: וְאָמַרְתָּ֣ לְצ֗וֹר הישבתי עַל־מְבוֹאֹ֣ת יָ֔ם רֹכֶ֙לֶת֙ הָֽעַמִּ֔ים אֶל־אִיִּ֖ים רַבִּ֑ים כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה צ֕וֹר אַ֣תְּ אָמַ֔רְתְּ אֲנִ֖י כְּלִ֥ילַת יֹֽפִי׃
+TOK: 0:וְאָמַרְתָּ֣ 1:לְצ֗וֹר 2:הישבתי 3:עַל־ 4:מְבוֹאֹ֣ת 5:יָ֔ם 6:רֹכֶ֙לֶת֙ 7:הָֽעַמִּ֔ים 8:אֶל־ 9:אִיִּ֖ים 10:רַבִּ֑ים 11:כֹּ֤ה 12:אָמַר֙ 13:אֲדֹנָ֣י 14:יְהוִ֔ה 15:צ֕וֹר 16:אַ֣תְּ 17:אָמַ֔רְתְּ 18:אֲנִ֖י 19:כְּלִ֥ילַת 20:יֹֽפִי׃
+EN: Tell Tyre#0, who dwells at the#0 gateway to the#1 sea, merchant of the#2 peoples on many coasts, that this is what the#3 Lord GOD says:  You have said, O Tyre#1, ‘I am perfect in beauty.’
+g 0 = Tell
+g 1 = Tyre#0
+g 2 = who dwells
+g 3 = at
+g 4 = the#0 gateway
+g 5 = to the sea
+g 6 = merchant
+g 7 = of the peoples
+g 8 = on
+g 9 = coasts
+g 10 = many
+g 12 = says
+g 13 = the#3 Lord
+g 14 = GOD
+g 15 = O Tyre
+g 16 = You
+g 17 = have said
+g 18 = I
+g 19 = perfect
+g 20 = in beauty
+g 11 = this is what
+t that = BSB uses a complement marker after Tell Tyre. Hebrew introduces the message with the speech formula.
+t am = BSB supplies the copula before the expressed Hebrew adjective.
+
+@ 27:4
+HE: בְּלֵ֥ב יַמִּ֖ים גְּבוּלָ֑יִךְ בֹּנַ֕יִךְ כָּלְל֖וּ יָפְיֵֽךְ׃
+TOK: 0:בְּלֵ֥ב 1:יַמִּ֖ים 2:גְּבוּלָ֑יִךְ 3:בֹּנַ֕יִךְ 4:כָּלְל֖וּ 5:יָפְיֵֽךְ׃
+EN: Your borders are in the#0 heart of the#1 seas; your#0 builders perfected your#1 beauty.
+g 0 = in the heart
+g 1 = of the seas
+g 2 = Your borders
+g 3 = your#0 builders
+g 4 = perfected
+g 5 = your#1 beauty
+t are = BSB supplies the copula for the written description of the borders.
+
+@ 27:5
+HE: בְּרוֹשִׁ֤ים מִשְּׂנִיר֙ בָּ֣נוּ לָ֔ךְ אֵ֖ת כָּל־לֻֽחֹתָ֑יִם אֶ֤רֶז מִלְּבָנוֹן֙ לָקָ֔חוּ לַעֲשׂ֥וֹת תֹּ֖רֶן עָלָֽיִךְ׃
+TOK: 0:בְּרוֹשִׁ֤ים 1:מִשְּׂנִיר֙ 2:בָּ֣נוּ 3:לָ֔ךְ 4:אֵ֖ת 5:כָּל־ 6:לֻֽחֹתָ֑יִם 7:אֶ֤רֶז 8:מִלְּבָנוֹן֙ 9:לָקָ֔חוּ 10:לַעֲשׂ֥וֹת 11:תֹּ֖רֶן 12:עָלָֽיִךְ׃
+EN: They#0 constructed all your planking with cypress from#0 Senir. They#1 took a#0 cedar from#1 Lebanon to make a#1 mast for you.
+g 0 = with cypress
+g 1 = from#0 Senir
+g 2 = They#0 constructed
+g 5 = all
+g 7 = a#0 cedar
+g 8 = from#1 Lebanon
+g 9 = They#1 took
+g 10 = to make
+g 11 = a#1 mast
+g 12 = for you
+g 3 = your
+s 4 = Hebrew marks the planking as a definite direct object. BSB places it after the totalizing word.
+g 6 = planking
+
+@ 27:6
+HE: אַלּוֹנִים֙ מִבָּשָׁ֔ן עָשׂ֖וּ מִשּׁוֹטָ֑יִךְ קַרְשֵׁ֤ךְ עָֽשׂוּ־שֵׁן֙ בַּת־אֲשֻׁרִ֔ים מֵאִיֵּ֖י כתים׃
+TOK: 0:אַלּוֹנִים֙ 1:מִבָּשָׁ֔ן 2:עָשׂ֖וּ 3:מִשּׁוֹטָ֑יִךְ 4:קַרְשֵׁ֤ךְ 5:עָֽשׂוּ־ 6:שֵׁן֙ 7:בַּת־ 8:אֲשֻׁרִ֔ים 9:מֵאִיֵּ֖י 10:כתים׃
+EN: Of oaks from#0 Bashan they#0 made#0 your#0 oars; of#0 wood from#1 the coasts of#1 Cyprus they#1 made#1 your#1 deck, inlaid with ivory.
+g 0 = oaks
+g 1 = from#0 Bashan
+g 2 = they#0 made
+g 3 = your#0 oars
+g 4 = your#1 deck
+g 5 = they#1 made
+g 10 = of#1 Cyprus
+t Of = BSB supplies an English preposition for the oak material. The Hebrew opens with the material noun.
+g 6 = inlaid with ivory
+s 7 = The first half of the difficult bat-Ashurim expression names a daughter or member. BSB adopts an interpretation of the combined expression as a wood term.
+s 8 = The second half of that expression names Ashurim. BSB gives a generic material. Swete likewise has a different expression.
+t of#0 wood = The BSB interprets the difficult bat-Ashurim phrase as the material of the deck. The installed words do not give an independently secure wood term.
+g 9 = from#1 the coasts
+
+@ 27:7
+HE: שֵׁשׁ־בְּרִקְמָ֤ה מִמִּצְרַ֙יִם֙ הָיָ֣ה מִפְרָשֵׂ֔ךְ לִהְי֥וֹת לָ֖ךְ לְנֵ֑ס תְּכֵ֧לֶת וְאַרְגָּמָ֛ן מֵאִיֵּ֥י אֱלִישָׁ֖ה הָיָ֥ה מְכַסֵּֽךְ׃
+TOK: 0:שֵׁשׁ־ 1:בְּרִקְמָ֤ה 2:מִמִּצְרַ֙יִם֙ 3:הָיָ֣ה 4:מִפְרָשֵׂ֔ךְ 5:לִהְי֥וֹת 6:לָ֖ךְ 7:לְנֵ֑ס 8:תְּכֵ֧לֶת 9:וְאַרְגָּמָ֛ן 10:מֵאִיֵּ֥י 11:אֱלִישָׁ֖ה 12:הָיָ֥ה 13:מְכַסֵּֽךְ׃
+EN: Of#0 embroidered fine linen from#0 Egypt they#0 made#0 your#0 sail, which served as your#1 banner. Of#1 blue and purple from#1 the coasts of Elishah they#1 made#1 your#2 awning.
+g 2 = from#0 Egypt
+g 3 = they#0 made
+g 4 = your#0 sail
+g 8 = Of#1 blue
+g 9 = and purple
+g 10 = from#1 the coasts
+g 11 = of Elishah
+g 12 = they#1 made
+g 13 = your#2 awning
+g 0 = Of#0 + fine linen
+g 1 = embroidered
+g 5 = which served
+g 6 = your#1
+g 7 = as + banner
+
+@ 27:8
+HE: יֹשְׁבֵ֤י צִידוֹן֙ וְאַרְוַ֔ד הָי֥וּ שָׁטִ֖ים לָ֑ךְ חֲכָמַ֤יִךְ צוֹר֙ הָ֣יוּ בָ֔ךְ הֵ֖מָּה חֹבְלָֽיִךְ׃
+TOK: 0:יֹשְׁבֵ֤י 1:צִידוֹן֙ 2:וְאַרְוַ֔ד 3:הָי֥וּ 4:שָׁטִ֖ים 5:לָ֑ךְ 6:חֲכָמַ֤יִךְ 7:צוֹר֙ 8:הָ֣יוּ 9:בָ֔ךְ 10:הֵ֖מָּה 11:חֹבְלָֽיִךְ׃
+EN: The men#0 of#0 Sidon and Arvad were#0 your#0 oarsmen. Your men#1 of#1 skill, O Tyre, were#1 there as your#1 captains.
+g 0 = The men
+g 1 = of#0 Sidon
+g 2 = and Arvad
+g 3 = were#0
+g 6 = Your men of skill
+g 7 = O Tyre
+g 8 = were#1
+g 11 = as your captains
+g 4 = oarsmen
+g 5 = your#0
+g 9 = there
+s 10 = BSB has already identified the occupants as Tyre's skilled men. Hebrew restates them as “these” before describing their role.
+
+@ 27:9
+HE: זִקְנֵ֨י גְבַ֤ל וַחֲכָמֶ֙יהָ֙ הָ֣יוּ בָ֔ךְ מַחֲזִיקֵ֖י בִּדְקֵ֑ךְ כָּל־אֳנִיּ֨וֹת הַיָּ֤ם וּמַלָּֽחֵיהֶם֙ הָ֣יוּ בָ֔ךְ לַעֲרֹ֖ב מַעֲרָבֵֽךְ׃
+TOK: 0:זִקְנֵ֨י 1:גְבַ֤ל 2:וַחֲכָמֶ֙יהָ֙ 3:הָ֣יוּ 4:בָ֔ךְ 5:מַחֲזִיקֵ֖י 6:בִּדְקֵ֑ךְ 7:כָּל־ 8:אֳנִיּ֨וֹת 9:הַיָּ֤ם 10:וּמַלָּֽחֵיהֶם֙ 11:הָ֣יוּ 12:בָ֔ךְ 13:לַעֲרֹ֖ב 14:מַעֲרָבֵֽךְ׃
+EN: The elders of#0 Gebal were aboard as shipwrights, repairing your#0 leaks. All the#0 ships of#1 the#1 sea and their sailors came alongside to barter for your#1 merchandise.
+g 0 = The elders
+g 1 = of#0 Gebal
+g 2 = as shipwrights
+g 5 = repairing
+g 7 = All
+g 8 = the#0 ships
+g 9 = of#1 the sea
+g 10 = and their sailors
+g 11 = came
+g 12 = alongside
+g 13 = to barter for
+g 14 = your#1 merchandise
+g 3 = were
+g 4 = aboard
+g 6 = your#0 leaks
+
+@ 27:10
+HE: פָּרַ֨ס וְל֤וּד וּפוּט֙ הָי֣וּ בְחֵילֵ֔ךְ אַנְשֵׁ֖י מִלְחַמְתֵּ֑ךְ מָגֵ֤ן וְכוֹבַע֙ תִּלּוּ־בָ֔ךְ הֵ֖מָּה נָתְנ֥וּ הֲדָרֵֽךְ׃
+TOK: 0:פָּרַ֨ס 1:וְל֤וּד 2:וּפוּט֙ 3:הָי֣וּ 4:בְחֵילֵ֔ךְ 5:אַנְשֵׁ֖י 6:מִלְחַמְתֵּ֑ךְ 7:מָגֵ֤ן 8:וְכוֹבַע֙ 9:תִּלּוּ־ 10:בָ֔ךְ 11:הֵ֖מָּה 12:נָתְנ֥וּ 13:הֲדָרֵֽךְ׃
+EN: Men of Persia, Lydia, and#0 Put served as warriors in your#0 army. They hung their shields and#1 helmets on your#1 walls; they gave you splendor.
+g 0 = of Persia
+g 1 = Lydia
+g 2 = and#0 Put
+g 3 = served
+g 4 = in your army
+g 5 = Men
+g 6 = as warriors
+g 8 = and#1 helmets
+g 9 = They hung
+g 11 = they
+g 12 = gave
+g 13 = you splendor
+g 7 = shields
+t their#0 = BSB makes the soldiers the owners of the shields, whose Hebrew noun has no possessive suffix.
+g 10 = on your
+t walls = Hebrew says the weapons were hung on you. BSB specifies the city's walls.
+
+@ 27:11
+HE: בְּנֵ֧י אַרְוַ֣ד וְחֵילֵ֗ךְ עַל־חוֹמוֹתַ֙יִךְ֙ סָבִ֔יב וְגַ֨מָּדִ֔ים בְּמִגְדְּלוֹתַ֖יִךְ הָי֑וּ שִׁלְטֵיהֶ֞ם תִּלּ֤וּ עַל־חוֹמוֹתַ֙יִךְ֙ סָבִ֔יב הֵ֖מָּה כָּלְל֥וּ יָפְיֵֽךְ׃
+TOK: 0:בְּנֵ֧י 1:אַרְוַ֣ד 2:וְחֵילֵ֗ךְ 3:עַל־ 4:חוֹמוֹתַ֙יִךְ֙ 5:סָבִ֔יב 6:וְגַ֨מָּדִ֔ים 7:בְּמִגְדְּלוֹתַ֖יִךְ 8:הָי֑וּ 9:שִׁלְטֵיהֶ֞ם 10:תִּלּ֤וּ 11:עַל־ 12:חוֹמוֹתַ֙יִךְ֙ 13:סָבִ֔יב 14:הֵ֖מָּה 15:כָּלְל֥וּ 16:יָפְיֵֽךְ׃
+EN: Men of#0 Arvad and#0 Helech manned your#0 walls#0 all around#0, and#1 the men of#1 Gammad were in your#1 towers. They hung their shields around#1 your#2 walls#1; they perfected your#3 beauty.
+g 0 = Men
+g 1 = of#0 Arvad
+g 2 = and#0 Helech
+g 3 = manned
+g 4 = your#0 walls
+g 5 = all around
+g 7 = in your towers
+g 8 = were
+g 9 = their shields
+g 10 = They hung
+g 14 = they
+g 15 = perfected
+g 16 = your#3 beauty
+g 6 = and#1 the men of Gammad
+s 11 = BSB renders the relation to the walls with “around,” linked to the Hebrew word meaning around.
+g 12 = your#2 walls
+g 13 = around#1
+
+@ 27:12
+HE: תַּרְשִׁ֥ישׁ סֹחַרְתֵּ֖ךְ מֵרֹ֣ב כָּל־ה֑וֹן בְּכֶ֤סֶף בַּרְזֶל֙ בְּדִ֣יל וְעוֹפֶ֔רֶת נָתְנ֖וּ עִזְבוֹנָֽיִךְ׃
+TOK: 0:תַּרְשִׁ֥ישׁ 1:סֹחַרְתֵּ֖ךְ 2:מֵרֹ֣ב 3:כָּל־ 4:ה֑וֹן 5:בְּכֶ֤סֶף 6:בַּרְזֶל֙ 7:בְּדִ֣יל 8:וְעוֹפֶ֔רֶת 9:נָתְנ֖וּ 10:עִזְבוֹנָֽיִךְ׃
+EN: Tarshish was your#0 merchant because of#0 your#1 great wealth of#1 goods; they exchanged silver, iron, tin, and lead for your#2 wares.
+g 0 = Tarshish
+g 1 = your#0 merchant
+g 5 = silver
+g 6 = iron
+g 7 = tin
+g 8 = and lead
+g 9 = they exchanged
+g 10 = for your wares
+g 2 = because of + great
+t your#1 = BSB specifies Tarshish's reason as Tyre's wealth. The Hebrew lacks a possessive ending here.
+s 3 = BSB does not keep a separate totalizing word when it refers to the abundance of goods.
+g 4 = wealth of goods
+t was = BSB supplies a copula to describe Tarshish's trade relationship with Tyre.
+
+@ 27:13
+HE: יָוָ֤ן תֻּבַל֙ וָמֶ֔שֶׁךְ הֵ֖מָּה רֹֽכְלָ֑יִךְ בְּנֶ֤פֶשׁ אָדָם֙ וּכְלֵ֣י נְחֹ֔שֶׁת נָתְנ֖וּ מַעֲרָבֵֽךְ׃
+TOK: 0:יָוָ֤ן 1:תֻּבַל֙ 2:וָמֶ֔שֶׁךְ 3:הֵ֖מָּה 4:רֹֽכְלָ֑יִךְ 5:בְּנֶ֤פֶשׁ 6:אָדָם֙ 7:וּכְלֵ֣י 8:נְחֹ֔שֶׁת 9:נָתְנ֖וּ 10:מַעֲרָבֵֽךְ׃
+EN: Javan, Tubal, and#0 Meshech were your#0 merchants. They exchanged slaves and#1 bronze utensils for your#1 merchandise.
+g 0 = Javan
+g 1 = Tubal
+g 2 = and#0 Meshech
+g 7 = and#1 + utensils
+g 8 = bronze
+g 9 = They exchanged
+g 10 = for your merchandise
+s 3 = The Hebrew resumptive pronoun repeats the subjects of the merchant phrase. English leaves the relationship predicative.
+t were = BSB supplies a copula between the merchants and their place names.
+g 4 = your#0 merchants
+g 5 6 = slaves
+
+@ 27:14
+HE: מִבֵּ֖ית תּוֹגַרְמָ֑ה סוּסִ֤ים וּפָֽרָשִׁים֙ וּפְרָדִ֔ים נָתְנ֖וּ עִזְבוֹנָֽיִךְ׃
+TOK: 0:מִבֵּ֖ית 1:תּוֹגַרְמָ֑ה 2:סוּסִ֤ים 3:וּפָֽרָשִׁים֙ 4:וּפְרָדִ֔ים 5:נָתְנ֖וּ 6:עִזְבוֹנָֽיִךְ׃
+EN: The men of Beth-togarmah exchanged horses#0, war horses#1, and mules for your wares.
+g 2 = horses#0
+g 3 = war horses
+g 4 = and mules
+g 5 = exchanged
+g 6 = for your wares
+g 0 1 = of Beth-togarmah
+t The men = BSB names the people coming from the house of Togarmah. The Hebrew opens with the preposition from.
+
+@ 27:15
+HE: בְּנֵ֤י דְדָן֙ רֹֽכְלַ֔יִךְ אִיִּ֥ים רַבִּ֖ים סְחֹרַ֣ת יָדֵ֑ךְ קַרְנ֥וֹת שֵׁן֙ והובנים הֵשִׁ֖יבוּ אֶשְׁכָּרֵֽךְ׃
+TOK: 0:בְּנֵ֤י 1:דְדָן֙ 2:רֹֽכְלַ֔יִךְ 3:אִיִּ֥ים 4:רַבִּ֖ים 5:סְחֹרַ֣ת 6:יָדֵ֑ךְ 7:קַרְנ֥וֹת 8:שֵׁן֙ 9:והובנים 10:הֵשִׁ֖יבוּ 11:אֶשְׁכָּרֵֽךְ׃
+EN: The men of Dedan were#0 your#0 clients; many coastlands were#1 your#1 market; they paid you with ivory tusks and ebony.
+g 0 = The men
+g 1 = of Dedan
+g 2 = your#0 clients
+g 3 = coastlands
+g 4 = many
+g 7 = tusks
+g 8 = ivory
+g 9 = and ebony
+t were#0 = BSB supplies a copula in the first statement of a trade relationship.
+g 5 = market
+g 6 = your#1
+t were#1 = BSB supplies the copula in the second statement about the coastlands.
+g 10 = they paid
+g 11 = you
+t with = BSB supplies a governing preposition for the tusks and ebony in the payment clause.
+
+@ 27:16
+HE: אֲרָ֥ם סֹחַרְתֵּ֖ךְ מֵרֹ֣ב מַעֲשָׂ֑יִךְ בְּ֠נֹפֶךְ אַרְגָּמָ֨ן וְרִקְמָ֤ה וּבוּץ֙ וְרָאמֹ֣ת וְכַדְכֹּ֔ד נָתְנ֖וּ בְּעִזְבוֹנָֽיִךְ׃
+TOK: 0:אֲרָ֥ם 1:סֹחַרְתֵּ֖ךְ 2:מֵרֹ֣ב 3:מַעֲשָׂ֑יִךְ 4:בְּ֠נֹפֶךְ 5:אַרְגָּמָ֨ן 6:וְרִקְמָ֤ה 7:וּבוּץ֙ 8:וְרָאמֹ֣ת 9:וְכַדְכֹּ֔ד 10:נָתְנ֖וּ 11:בְּעִזְבוֹנָֽיִךְ׃
+EN: Aram was your#0 customer because of your#1 many products; they exchanged turquoise, purple, embroidered work, fine linen, coral, and rubies for your#2 wares.
+g 0 = Aram
+g 4 = turquoise
+g 5 = purple
+g 6 = embroidered work
+g 7 = fine linen
+g 8 = coral
+g 9 = and rubies
+g 10 = they exchanged
+g 11 = for your wares
+t was = BSB supplies a copula for the description of Aram's relationship with Tyre.
+g 1 = your#0 customer
+g 2 = because of + many
+g 3 = your#1 + products
+
+@ 27:17
+HE: יְהוּדָה֙ וְאֶ֣רֶץ יִשְׂרָאֵ֔ל הֵ֖מָּה רֹכְלָ֑יִךְ בְּחִטֵּ֣י מִ֠נִּית וּפַנַּ֨ג וּדְבַ֤שׁ וָשֶׁ֙מֶן֙ וָצֹ֔רִי נָתְנ֖וּ מַעֲרָבֵֽךְ׃
+TOK: 0:יְהוּדָה֙ 1:וְאֶ֣רֶץ 2:יִשְׂרָאֵ֔ל 3:הֵ֖מָּה 4:רֹכְלָ֑יִךְ 5:בְּחִטֵּ֣י 6:מִ֠נִּית 7:וּפַנַּ֨ג 8:וּדְבַ֤שׁ 9:וָשֶׁ֙מֶן֙ 10:וָצֹ֔רִי 11:נָתְנ֖וּ 12:מַעֲרָבֵֽךְ׃
+EN: Judah and#0 the land of Israel traded with you; they exchanged wheat from Minnith, cakes and#1 honey, oil and#2 balm for your merchandise.
+g 0 = Judah
+g 1 = and#0 the land
+g 2 = of Israel
+g 4 = traded with you
+g 5 = wheat
+g 6 = from Minnith
+g 7 = cakes
+g 8 = and#1 honey
+g 9 = oil
+g 10 = and#2 balm
+g 11 = they exchanged
+g 12 = for your merchandise
+s 3 = Hebrew repeats the names as an independent pronoun. English makes Judah and Israel directly the subject of traded.
+
+@ 27:18
+HE: דַּמֶּ֧שֶׂק סֹחַרְתֵּ֛ךְ בְּרֹ֥ב מַעֲשַׂ֖יִךְ מֵרֹ֣ב כָּל־ה֑וֹן בְּיֵ֥ין חֶלְבּ֖וֹן וְצֶ֥מֶר צָֽחַר׃
+TOK: 0:דַּמֶּ֧שֶׂק 1:סֹחַרְתֵּ֛ךְ 2:בְּרֹ֥ב 3:מַעֲשַׂ֖יִךְ 4:מֵרֹ֣ב 5:כָּל־ 6:ה֑וֹן 7:בְּיֵ֥ין 8:חֶלְבּ֖וֹן 9:וְצֶ֥מֶר 10:צָֽחַר׃
+EN: Because of#0 your#0 many products and your#1 great wealth of#1 goods, Damascus traded with you wine from#0 Helbon, wool from#1 Zahar,
+g 0 = Damascus
+g 1 = traded with you
+g 7 = wine
+g 8 = from#0 Helbon
+g 9 = wool
+g 10 = from#1 Zahar
+g 2 = Because of + many
+g 3 = your#0 + products
+g 4 = great
+s 5 = BSB identifies the goods as abundant without keeping the separate totalizing word.
+g 6 = wealth of goods
+t and = BSB coordinates the two reasons for trade with an explicit conjunction.
+t your#1 = English applies Tyre as possessor to the wealth. The written wealth noun is unsuffixed.
+
+@ 27:19
+HE: וְדָ֤ן וְיָוָן֙ מְאוּזָּ֔ל בְּעִזְבוֹנַ֖יִךְ נָתָ֑נּוּ בַּרְזֶ֤ל עָשׁוֹת֙ קִדָּ֣ה וְקָנֶ֔ה בְּמַעֲרָבֵ֖ךְ הָיָֽה׃
+TOK: 0:וְדָ֤ן 1:וְיָוָן֙ 2:מְאוּזָּ֔ל 3:בְּעִזְבוֹנַ֖יִךְ 4:נָתָ֑נּוּ 5:בַּרְזֶ֤ל 6:עָשׁוֹת֙ 7:קִדָּ֣ה 8:וְקָנֶ֔ה 9:בְּמַעֲרָבֵ֖ךְ 10:הָיָֽה׃
+EN: and#0 casks of wine from Izal for#0 your#0 wares. Wrought iron, cassia, and#1 sweet cane were exchanged for#1 your#1 merchandise.
+g 2 = from Izal
+g 3 = for#0 your wares
+g 5 = iron
+g 6 = Wrought
+g 7 = cassia
+g 8 = and#1 sweet cane
+g 9 = for#1 your merchandise
+s 0 = The installed text names Vedan or Dan. BSB prints casks as part of a probable alternate reading.
+s 1 = The installed text names Javan. BSB prints wine, which is found in the main text of Swete at the 18–19 transition.
+t and#0 casks of wine = BSB adopts a probable alternate construal of the two written names. Swete supports wine but does not explicitly name casks.
+s 4 = The Hebrew first exchange verb belongs to the wares supplied by the two names. English continues the Damascus transaction from the preceding verse.
+g 10 = were exchanged
+
+@ 27:20
+HE: דְּדָן֙ רֹֽכַלְתֵּ֔ךְ בְבִגְדֵי־חֹ֖פֶשׁ לְרִכְבָּֽה׃
+TOK: 0:דְּדָן֙ 1:רֹֽכַלְתֵּ֔ךְ 2:בְבִגְדֵי־ 3:חֹ֖פֶשׁ 4:לְרִכְבָּֽה׃
+EN: Dedan was your merchant in saddlecloths for riding.
+g 0 = Dedan
+g 4 = for riding
+t was = BSB supplies a copula for the Dedan merchant relationship.
+g 1 = your merchant
+g 2 3 = in saddlecloths
+
+@ 27:21
+HE: עֲרַב֙ וְכָל־נְשִׂיאֵ֣י קֵדָ֔ר הֵ֖מָּה סֹחֲרֵ֣י יָדֵ֑ךְ בְּכָרִ֤ים וְאֵילִים֙ וְעַתּוּדִ֔ים בָּ֖ם סֹחֲרָֽיִךְ׃
+TOK: 0:עֲרַב֙ 1:וְכָל־ 2:נְשִׂיאֵ֣י 3:קֵדָ֔ר 4:הֵ֖מָּה 5:סֹחֲרֵ֣י 6:יָדֵ֑ךְ 7:בְּכָרִ֤ים 8:וְאֵילִים֙ 9:וְעַתּוּדִ֔ים 10:בָּ֖ם 11:סֹחֲרָֽיִךְ׃
+EN: Arabia and#0 all the princes of Kedar were your customers, trading in lambs, rams, and#1 goats.
+g 0 = Arabia
+g 1 = and#0 all
+g 2 = the princes
+g 3 = of Kedar
+g 7 = in lambs
+g 8 = rams
+g 9 = and#1 goats
+g 11 = trading
+s 4 = Hebrew additionally repeats the places as an independent pronoun. English makes them the direct subject of the first statement.
+t were = BSB supplies a copula to identify the customers.
+g 5 = customers
+g 6 = your
+s 10 = Hebrew repeats the reference to the livestock in a prepositional pronoun. The English names the animals as the goods traded.
+
+@ 27:22
+HE: רֹכְלֵ֤י שְׁבָא֙ וְרַעְמָ֔ה הֵ֖מָּה רֹכְלָ֑יִךְ בְּרֹ֨אשׁ כָּל־בֹּ֜שֶׂם וּבְכָל־אֶ֤בֶן יְקָרָה֙ וְזָהָ֔ב נָתְנ֖וּ עִזְבוֹנָֽיִךְ׃
+TOK: 0:רֹכְלֵ֤י 1:שְׁבָא֙ 2:וְרַעְמָ֔ה 3:הֵ֖מָּה 4:רֹכְלָ֑יִךְ 5:בְּרֹ֨אשׁ 6:כָּל־ 7:בֹּ֜שֶׂם 8:וּבְכָל־ 9:אֶ֤בֶן 10:יְקָרָה֙ 11:וְזָהָ֔ב 12:נָתְנ֖וּ 13:עִזְבוֹנָֽיִךְ׃
+EN: The merchants of#0 Sheba and#0 Raamah traded with you; for your wares they exchanged gold, the finest of#1 all spices, and#1 precious stones.
+g 0 = The merchants
+g 1 = of#0 Sheba
+g 2 = and#0 Raamah
+g 4 = traded with you
+g 5 = the finest
+g 6 = of#1 all
+g 7 = spices
+g 8 = and#1
+g 9 = stones
+g 10 = precious
+g 11 = gold
+g 12 = they exchanged
+g 13 = for your wares
+s 3 = The Hebrew independent pronoun restates the previously named traders. BSB makes the names directly the subject of the statement.
+
+@ 27:23
+HE: חָרָ֤ן וְכַנֵּה֙ וָעֶ֔דֶן רֹכְלֵ֖י שְׁבָ֑א אַשּׁ֖וּר כִּלְמַ֥ד רֹכַלְתֵּֽךְ׃
+TOK: 0:חָרָ֤ן 1:וְכַנֵּה֙ 2:וָעֶ֔דֶן 3:רֹכְלֵ֖י 4:שְׁבָ֑א 5:אַשּׁ֖וּר 6:כִּלְמַ֥ד 7:רֹכַלְתֵּֽךְ׃
+EN: Haran, Canneh, and#0 Eden traded with you, and#1 so did the merchants of Sheba, Asshur, and#2 Chilmad.
+g 0 = Haran
+g 1 = Canneh
+g 2 = and#0 Eden
+g 4 = of Sheba
+g 5 = Asshur
+g 3 = the merchants
+t and#1 = BSB coordinates the statements with an explicit conjunction before the second group. Hebrew places both groups in a single list.
+g 6 = Chilmad
+t and#2 = BSB adds a final list conjunction. Hebrew gives the last two names without one.
+g 7 = traded with you + so did
+
+@ 27:24
+HE: הֵ֤מָּה רֹכְלַ֙יִךְ֙ בְּמַכְלֻלִ֔ים בִּגְלוֹמֵי֙ תְּכֵ֣לֶת וְרִקְמָ֔ה וּבְגִנְזֵ֖י בְּרֹמִ֑ים בַּחֲבָלִ֧ים חֲבֻשִׁ֛ים וַאֲרֻזִ֖ים בְּמַרְכֻלְתֵּֽךְ׃
+TOK: 0:הֵ֤מָּה 1:רֹכְלַ֙יִךְ֙ 2:בְּמַכְלֻלִ֔ים 3:בִּגְלוֹמֵי֙ 4:תְּכֵ֣לֶת 5:וְרִקְמָ֔ה 6:וּבְגִנְזֵ֖י 7:בְּרֹמִ֑ים 8:בַּחֲבָלִ֧ים 9:חֲבֻשִׁ֛ים 10:וַאֲרֻזִ֖ים 11:בְּמַרְכֻלְתֵּֽךְ׃
+EN: In your marketplace they traded with#0 you fine garments of blue, embroidered work, and#0 multicolored rugs with#1 cords tightly twisted and#1 knotted.
+g 0 = they
+g 3 = garments
+g 4 = of blue
+g 5 = embroidered work
+g 6 = and#0 + rugs
+g 7 = multicolored
+g 8 = with#1 cords
+g 9 = tightly twisted
+g 10 = and#1 knotted
+g 11 = In your marketplace
+g 1 = traded with you
+g 2 = fine
+
+@ 27:25
+HE: אֳנִיּ֣וֹת תַּרְשִׁ֔ישׁ שָׁרוֹתַ֖יִךְ מַעֲרָבֵ֑ךְ וַתִּמָּלְאִ֧י וַֽתִּכְבְּדִ֛י מְאֹ֖ד בְּלֵ֥ב־יַמִּֽים׃
+TOK: 0:אֳנִיּ֣וֹת 1:תַּרְשִׁ֔ישׁ 2:שָׁרוֹתַ֖יִךְ 3:מַעֲרָבֵ֑ךְ 4:וַתִּמָּלְאִ֧י 5:וַֽתִּכְבְּדִ֛י 6:מְאֹ֖ד 7:בְּלֵ֥ב־ 8:יַמִּֽים׃
+EN: The ships of#0 Tarshish carried your merchandise. And you were filled with heavy cargo in the#0 heart of#1 the#1 sea.
+g 0 = The ships
+g 1 = of#0 Tarshish
+g 2 = carried
+g 3 = your merchandise
+g 4 = And you were filled
+g 7 = in the heart
+g 8 = of#1 the sea
+g 5 = heavy
+s 6 = The Hebrew increases the degree with a separate intensifier. BSB gives the filled ship heavy cargo without a distinct intensifier.
+t with = BSB adds a preposition to specify the load following the verb filled.
+t cargo = BSB names what fills the ship. Hebrew gives the two verbs for being filled and being very heavy.
+
+@ 27:26
+HE: בְּמַ֤יִם רַבִּים֙ הֱבִיא֔וּךְ הַשָּׁטִ֖ים אֹתָ֑ךְ ר֚וּחַ הַקָּדִ֔ים שְׁבָרֵ֖ךְ בְּלֵ֥ב יַמִּֽים׃
+TOK: 0:בְּמַ֤יִם 1:רַבִּים֙ 2:הֱבִיא֔וּךְ 3:הַשָּׁטִ֖ים 4:אֹתָ֑ךְ 5:ר֚וּחַ 6:הַקָּדִ֔ים 7:שְׁבָרֵ֖ךְ 8:בְּלֵ֥ב 9:יַמִּֽים׃
+EN: Your oarsmen have brought you#0 onto the#0 high seas, but the#1 east wind will shatter you#1 in the#2 heart of the#3 sea.
+g 2 = have brought you
+g 3 = Your oarsmen
+g 5 = wind
+g 7 = will shatter you
+g 8 = in the heart
+g 9 = of the sea
+g 0 = onto the + seas
+g 1 = high
+s 4 = Hebrew states a second pronoun after the oarsmen in its construction. BSB expresses the object once after brought.
+g 6 = the#1 east
+t but = BSB makes the contrast with the voyage explicit. The Hebrew begins the next sentence with the wind noun.
+
+@ 27:27
+HE: הוֹנֵךְ֙ וְעִזְבוֹנַ֔יִךְ מַעֲרָבֵ֕ךְ מַלָּחַ֖יִךְ וְחֹבְלָ֑יִךְ מַחֲזִיקֵ֣י בִדְקֵ֣ך וְֽעֹרְבֵ֣י מַ֠עֲרָבֵךְ וְכָל־אַנְשֵׁ֨י מִלְחַמְתֵּ֜ךְ אֲשֶׁר־בָּ֗ךְ וּבְכָל־קְהָלֵךְ֙ אֲשֶׁ֣ר בְּתוֹכֵ֔ךְ יִפְּלוּ֙ בְּלֵ֣ב יַמִּ֔ים בְּי֖וֹם מַפַּלְתֵּֽךְ׃
+TOK: 0:הוֹנֵךְ֙ 1:וְעִזְבוֹנַ֔יִךְ 2:מַעֲרָבֵ֕ךְ 3:מַלָּחַ֖יִךְ 4:וְחֹבְלָ֑יִךְ 5:מַחֲזִיקֵ֣י 6:בִדְקֵ֣ך 7:וְֽעֹרְבֵ֣י 8:מַ֠עֲרָבֵךְ 9:וְכָל־ 10:אַנְשֵׁ֨י 11:מִלְחַמְתֵּ֜ךְ 12:אֲשֶׁר־ 13:בָּ֗ךְ 14:וּבְכָל־ 15:קְהָלֵךְ֙ 16:אֲשֶׁ֣ר 17:בְּתוֹכֵ֔ךְ 18:יִפְּלוּ֙ 19:בְּלֵ֣ב 20:יַמִּ֔ים 21:בְּי֖וֹם 22:מַפַּלְתֵּֽךְ׃
+EN: Your wealth, wares, and#0 merchandise, your#0 sailors, captains, and#1 shipwrights, your#1 merchants and#2 all#0 the#0 warriors within you, with all#1 the#1 other people on#0 board, will sink into the#2 heart of#0 the#3 sea on#1 the#4 day of#1 your#2 downfall.
+g 0 = Your wealth
+g 3 = your#0 sailors
+g 9 = and#2 all
+g 13 = within you
+g 14 = with all
+g 18 = will sink
+g 19 = into the heart
+g 20 = of#0 the sea
+g 21 = on#1 the day
+g 22 = of#1 your downfall
+g 1 = wares + and#0
+g 2 = merchandise
+g 4 = captains + and#1
+g 5 = shipwrights
+s 6 = The breaches being repaired are implicit in BSB's term shipwrights.
+g 7 8 = your#1 merchants
+g 10 11 = the#0 warriors
+s 12 = BSB describes where the warriors are with a direct modifier, leaving the separate relative word implicit.
+g 15 = the#1 + people
+t other = BSB distinguishes the remaining people from those named by trade. The Hebrew gives all the assembly.
+s 16 = BSB describes where the people are with a direct modifier, leaving the separate relative word implicit.
+g 17 = on#0 board
+
+@ 27:28
+HE: לְק֖וֹל זַעֲקַ֣ת חֹבְלָ֑יִךְ יִרְעֲשׁ֖וּ מִגְרֹשֽׁוֹת׃
+TOK: 0:לְק֖וֹל 1:זַעֲקַ֣ת 2:חֹבְלָ֑יִךְ 3:יִרְעֲשׁ֖וּ 4:מִגְרֹשֽׁוֹת׃
+EN: The countryside will shake when your sailors cry out.
+g 3 = will shake
+g 4 = The countryside
+g 0 = when
+g 1 = cry out
+g 2 = your sailors
+
+@ 27:29
+HE: וְֽיָרְד֞וּ מֵאָנִיּֽוֹתֵיהֶ֗ם כֹּ֚ל תֹּפְשֵׂ֣י מָשׁ֔וֹט מַלָּחִ֕ים כֹּ֖ל חֹבְלֵ֣י הַיָּ֑ם אֶל־הָאָ֖רֶץ יַעֲמֹֽדוּ׃
+TOK: 0:וְֽיָרְד֞וּ 1:מֵאָנִיּֽוֹתֵיהֶ֗ם 2:כֹּ֚ל 3:תֹּפְשֵׂ֣י 4:מָשׁ֔וֹט 5:מַלָּחִ֕ים 6:כֹּ֖ל 7:חֹבְלֵ֣י 8:הַיָּ֑ם 9:אֶל־ 10:הָאָ֖רֶץ 11:יַעֲמֹֽדוּ׃
+EN: All who handle the#0 oars will#0 abandon their ships. The sailors and all the#1 captains of the#2 sea will#1 stand on the#3 shore.
+g 0 = will#0 abandon
+g 1 = their ships
+g 2 = All
+g 3 = who handle
+g 4 = the#0 oars
+g 5 = The sailors
+g 6 = and all
+g 7 = the#1 captains
+g 8 = of the sea
+g 9 = on
+g 10 = the#3 shore
+g 11 = will#1 stand
+
+@ 27:30
+HE: וְהִשְׁמִ֤יעוּ עָלַ֙יִךְ֙ בְּקוֹלָ֔ם וְיִזְעֲק֖וּ מָרָ֑ה וְיַעֲל֤וּ עָֽפָר֙ עַל־רָ֣אשֵׁיהֶ֔ם בָּאֵ֖פֶר יִתְפַּלָּֽשׁוּ׃
+TOK: 0:וְהִשְׁמִ֤יעוּ 1:עָלַ֙יִךְ֙ 2:בְּקוֹלָ֔ם 3:וְיִזְעֲק֖וּ 4:מָרָ֑ה 5:וְיַעֲל֤וּ 6:עָֽפָר֙ 7:עַל־ 8:רָ֣אשֵׁיהֶ֔ם 9:בָּאֵ֖פֶר 10:יִתְפַּלָּֽשׁוּ׃
+EN: They#0 will#0 raise their#0 voices for you and#0 cry out bitterly. They#1 will#1 throw dust on their#1 heads and#1 roll in ashes.
+g 0 = They#0 will raise
+g 1 = for you
+g 2 = their#0 voices
+g 3 = and#0 cry out
+g 4 = bitterly
+g 5 = They#1 will throw
+g 6 = dust
+g 7 = on
+g 8 = their#1 heads
+g 9 = in ashes
+g 10 = and#1 roll
+
+@ 27:31
+HE: וְהִקְרִ֤יחוּ אֵלַ֙יִךְ֙ קָרְחָ֔ה וְחָגְר֖וּ שַׂקִּ֑ים וּבָכ֥וּ אֵלַ֛יִךְ בְּמַר־נֶ֖פֶשׁ מִסְפֵּ֥ד מָֽר׃
+TOK: 0:וְהִקְרִ֤יחוּ 1:אֵלַ֙יִךְ֙ 2:קָרְחָ֔ה 3:וְחָגְר֖וּ 4:שַׂקִּ֑ים 5:וּבָכ֥וּ 6:אֵלַ֛יִךְ 7:בְּמַר־ 8:נֶ֖פֶשׁ 9:מִסְפֵּ֥ד 10:מָֽר׃
+EN: They#0 will#0 shave their heads for you#0 and#0 wrap themselves in sackcloth. They#1 will#1 weep over you#1 with anguish of soul and#1 bitter mourning.
+g 1 = for you
+g 3 = and#0 wrap themselves in
+g 4 = sackcloth
+g 5 = They#1 will weep
+g 6 = over you
+g 7 = with anguish
+g 8 = of soul
+g 9 = mourning
+g 0 2 = They#0 will shave their heads
+g 10 = bitter
+t and#1 = BSB coordinates anguish and mourning. Hebrew begins the second description directly with the noun mourning.
+
+@ 27:32
+HE: וְנָשְׂא֨וּ אֵלַ֤יִךְ בְּנִיהֶם֙ קִינָ֔ה וְקוֹנְנ֖וּ עָלָ֑יִךְ מִ֣י כְצ֔וֹר כְּדֻמָ֖ה בְּת֥וֹךְ הַיָּֽם׃
+TOK: 0:וְנָשְׂא֨וּ 1:אֵלַ֤יִךְ 2:בְּנִיהֶם֙ 3:קִינָ֔ה 4:וְקוֹנְנ֖וּ 5:עָלָ֑יִךְ 6:מִ֣י 7:כְצ֔וֹר 8:כְּדֻמָ֖ה 9:בְּת֥וֹךְ 10:הַיָּֽם׃
+EN: As they#0 wail and mourn over you#0, they#1 will take up a lament for you#1:   ‘Who was ever like Tyre, silenced in the#0 middle of the#1 sea?
+g 0 = they#1 will take up
+g 1 = for you
+g 2 = As they wail
+g 3 = a lament
+g 4 = and mourn
+g 5 = over you
+g 6 = Who
+g 8 = silenced
+g 9 = in the middle
+g 10 = of the sea
+g 7 = like Tyre
+t was = BSB supplies a copula with the comparative question.
+t ever = BSB emphasizes the scope of the question with an extra adverb.
+
+@ 27:33
+HE: בְּצֵ֤את עִזְבוֹנַ֙יִךְ֙ מִיַּמִּ֔ים הִשְׂבַּ֖עַתְּ עַמִּ֣ים רַבִּ֑ים בְּרֹ֤ב הוֹנַ֙יִךְ֙ וּמַ֣עֲרָבַ֔יִךְ הֶעֱשַׁ֖רְתְּ מַלְכֵי־אָֽרֶץ׃
+TOK: 0:בְּצֵ֤את 1:עִזְבוֹנַ֙יִךְ֙ 2:מִיַּמִּ֔ים 3:הִשְׂבַּ֖עַתְּ 4:עַמִּ֣ים 5:רַבִּ֑ים 6:בְּרֹ֤ב 7:הוֹנַ֙יִךְ֙ 8:וּמַ֣עֲרָבַ֔יִךְ 9:הֶעֱשַׁ֖רְתְּ 10:מַלְכֵי־ 11:אָֽרֶץ׃
+EN: When your#0 wares went out to sea, you satisfied many nations. You enriched the#0 kings of the#1 earth with your#1 abundant wealth and merchandise.
+g 2 = to sea
+g 3 = you satisfied
+g 4 = nations
+g 5 = many
+g 6 = with + abundant
+g 7 = your#1 + wealth
+g 8 = and merchandise
+g 9 = You enriched
+g 10 = the#0 kings
+g 11 = of the earth
+g 0 = When + went out
+g 1 = your#0 wares
+
+@ 27:34
+HE: עֵ֛ת נִשְׁבֶּ֥רֶת מִיַּמִּ֖ים בְּמַֽעֲמַקֵּי־מָ֑יִם מַעֲרָבֵ֥ךְ וְכָל־קְהָלֵ֖ךְ בְּתוֹכֵ֥ךְ נָפָֽלוּ׃
+TOK: 0:עֵ֛ת 1:נִשְׁבֶּ֥רֶת 2:מִיַּמִּ֖ים 3:בְּמַֽעֲמַקֵּי־ 4:מָ֑יִם 5:מַעֲרָבֵ֥ךְ 6:וְכָל־ 7:קְהָלֵ֖ךְ 8:בְּתוֹכֵ֥ךְ 9:נָפָֽלוּ׃
+EN: Now you#0 are shattered by the#0 seas in the#1 depths of the#2 waters; your merchandise and the#3 people among you#1 have gone down with you#2.
+g 0 = Now
+g 1 = you#0 are shattered
+g 2 = by the seas
+g 3 = in the depths
+g 4 = of the waters
+g 5 = your merchandise
+g 6 = and
+g 7 = the#3 people
+g 8 = among you
+g 9 = have gone down
+t with you = BSB adds the reference to Tyre falling along with her merchants. Hebrew states that the preceding items fell.
+
+@ 27:35
+HE: כֹּ֚ל יֹשְׁבֵ֣י הָאִיִּ֔ים שָׁמְמ֖וּ עָלָ֑יִךְ וּמַלְכֵיהֶם֙ שָׂ֣עֲרוּ שַׂ֔עַר רָעֲמ֖וּ פָּנִֽים׃
+TOK: 0:כֹּ֚ל 1:יֹשְׁבֵ֣י 2:הָאִיִּ֔ים 3:שָׁמְמ֖וּ 4:עָלָ֑יִךְ 5:וּמַלְכֵיהֶם֙ 6:שָׂ֣עֲרוּ 7:שַׂ֔עַר 8:רָעֲמ֖וּ 9:פָּנִֽים׃
+EN: All the#0 people of the#1 coastlands are#0 appalled over you. Their kings shudder with fear; their faces are#1 contorted.
+g 0 = All
+g 1 = the#0 people
+g 2 = of the coastlands
+g 3 = are#0 appalled
+g 4 = over you
+g 5 = Their kings
+g 8 = are#1 contorted
+g 9 = their faces
+g 6 7 = shudder with fear
+
+@ 27:36
+HE: סֹֽחֲרִים֙ בָּֽעַמִּ֔ים שָׁרְק֖וּ עָלָ֑יִךְ בַּלָּה֣וֹת הָיִ֔ית וְאֵינֵ֖ךְ עַד־עוֹלָֽם׃
+TOK: 0:סֹֽחֲרִים֙ 1:בָּֽעַמִּ֔ים 2:שָׁרְק֖וּ 3:עָלָ֑יִךְ 4:בַּלָּה֣וֹת 5:הָיִ֔ית 6:וְאֵינֵ֖ךְ 7:עַד־ 8:עוֹלָֽם׃
+EN: Those who trade among the nations hiss at you#0; you#1 have come to a horrible end and will be no more.’”
+g 0 = Those who trade
+g 1 = among the nations
+g 2 = hiss
+g 3 = at you
+g 4 = to a horrible end
+g 5 = you#1 have come
+g 6 = and will be no more
+s 7 = BSB leaves the preposition introducing the duration implicit in the phrase no more.
+s 8 = BSB's no more expresses permanence without a separate eternity noun.

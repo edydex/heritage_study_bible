@@ -1,0 +1,396 @@
+# Old Testament BSB review: Job 6
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 6:1
+HE: וַיַּ֥עַן אִיּ֗וֹב וַיֹּאמַֽר׃
+TOK: 0:וַיַּ֥עַן 1:אִיּ֗וֹב 2:וַיֹּאמַֽר׃
+EN: Then Job replied:
+g 1 = Job
+g 0 2 = Then + replied
+
+@ 6:2
+HE: ל֗וּ שָׁק֣וֹל יִשָּׁקֵ֣ל כַּעְשִׂ֑י והיתי בְּֽמֹאזְנַ֥יִם יִשְׂאוּ־יָֽחַד׃
+TOK: 0:ל֗וּ 1:שָׁק֣וֹל 2:יִשָּׁקֵ֣ל 3:כַּעְשִׂ֑י 4:והיתי 5:בְּֽמֹאזְנַ֥יִם 6:יִשְׂאוּ־ 7:יָֽחַד׃
+EN: “If only my#0 grief could be weighed and placed with my#1 calamity on the scales.
+g 0 = If only
+g 1 2 = could be weighed
+g 3 = my#0 grief
+g 4 = my#1 calamity
+g 5 = on the scales
+g 6 = and placed
+g 7 = with
+
+@ 6:3
+HE: כִּֽי־עַתָּ֗ה מֵח֣וֹל יַמִּ֣ים יִכְבָּ֑ד עַל־כֵּ֝֗ן דְּבָרַ֥י לָֽעוּ׃
+TOK: 0:כִּֽי־ 1:עַתָּ֗ה 2:מֵח֣וֹל 3:יַמִּ֣ים 4:יִכְבָּ֑ד 5:עַל־ 6:כֵּ֝֗ן 7:דְּבָרַ֥י 8:לָֽעוּ׃
+EN: For then it would outweigh the#0 sand of the#1 seas— no wonder my words have been rash.
+g 0 = For
+g 1 = then
+g 2 = the#0 sand
+g 3 = of the seas
+g 4 = it would outweigh
+g 7 = my words
+g 8 = have been rash
+g 5 6 = no wonder
+
+@ 6:4
+HE: כִּ֤י חִצֵּ֪י שַׁדַּ֡י עִמָּדִ֗י אֲשֶׁ֣ר חֲ֭מָתָם שֹׁתָ֣ה רוּחִ֑י בִּעוּתֵ֖י אֱל֣וֹהַּ יַֽעַרְכֽוּנִי׃
+TOK: 0:כִּ֤י 1:חִצֵּ֪י 2:שַׁדַּ֡י 3:עִמָּדִ֗י 4:אֲשֶׁ֣ר 5:חֲ֭מָתָם 6:שֹׁתָ֣ה 7:רוּחִ֑י 8:בִּעוּתֵ֖י 9:אֱל֣וֹהַּ 10:יַֽעַרְכֽוּנִי׃
+EN: For the#0 arrows of#0 the#1 Almighty have pierced me#0; my spirit drinks in their poison; the#2 terrors of#1 God are arrayed against me#1.
+g 0 = For
+g 1 = the#0 arrows
+g 2 = of#0 the Almighty
+g 3 = have pierced me
+g 5 = their poison
+g 6 = drinks in
+g 7 = my spirit
+g 8 = the#2 terrors
+g 9 = of#1 God
+g 10 = are arrayed against me
+s 4 = relative connection rendered by a separate English clause
+
+@ 6:5
+HE: הֲיִֽנְהַק־פֶּ֥רֶא עֲלֵי־דֶ֑שֶׁא אִ֥ם יִגְעֶה־שּׁ֝֗וֹר עַל־בְּלִילֽוֹ׃
+TOK: 0:הֲיִֽנְהַק־ 1:פֶּ֥רֶא 2:עֲלֵי־ 3:דֶ֑שֶׁא 4:אִ֥ם 5:יִגְעֶה־ 6:שּׁ֝֗וֹר 7:עַל־ 8:בְּלִילֽוֹ׃
+EN: Does a wild donkey bray over#0 fresh grass, or an ox low over#1 its fodder?
+g 2 = over#0
+g 3 = fresh grass
+g 4 = or
+g 5 = low
+g 6 = an ox
+g 7 = over#1
+g 8 = its fodder
+g 0 = Does + bray
+g 1 = a wild donkey
+
+@ 6:6
+HE: הֲיֵאָכֵ֣ל תָּ֭פֵל מִבְּלִי־מֶ֑לַח אִם־יֶשׁ־טַ֝֗עַם בְּרִ֣יר חַלָּמֽוּת׃
+TOK: 0:הֲיֵאָכֵ֣ל 1:תָּ֭פֵל 2:מִבְּלִי־ 3:מֶ֑לַח 4:אִם־ 5:יֶשׁ־ 6:טַ֝֗עַם 7:בְּרִ֣יר 8:חַלָּמֽוּת׃
+EN: Is tasteless food eaten without salt, or is there flavor in the white of an egg?
+g 2 = without
+g 3 = salt
+g 4 = or
+g 5 = is there
+g 6 = flavor
+g 7 = in the white
+g 8 = of an egg
+g 0 = Is + eaten
+g 1 = tasteless food
+
+@ 6:7
+HE: מֵאֲנָ֣ה לִנְגּ֣וֹעַ נַפְשִׁ֑י הֵ֝֗מָּה כִּדְוֵ֥י לַחְמִֽי׃
+TOK: 0:מֵאֲנָ֣ה 1:לִנְגּ֣וֹעַ 2:נַפְשִׁ֑י 3:הֵ֝֗מָּה 4:כִּדְוֵ֥י 5:לַחְמִֽי׃
+EN: My soul refuses to#0 touch them; they are loathsome food to#1 me.
+g 0 = refuses
+g 2 = My soul
+g 3 = they
+g 4 = loathsome
+g 5 = food to me
+g 1 = to#0 touch
+t them = English object understood from the food
+t are = supplied copula
+
+@ 6:8
+HE: מִֽי־יִ֭תֵּן תָּב֣וֹא שֶֽׁאֱלָתִ֑י וְ֝תִקְוָתִ֗י יִתֵּ֥ן אֱלֽוֹהַּ׃
+TOK: 0:מִֽי־ 1:יִ֭תֵּן 2:תָּב֣וֹא 3:שֶֽׁאֱלָתִ֑י 4:וְ֝תִקְוָתִ֗י 5:יִתֵּ֥ן 6:אֱלֽוֹהַּ׃
+EN: If only my#0 request were granted and God would fulfill my#1 hope:
+g 2 = were granted
+g 3 = my#0 request
+g 4 = and + my#1 hope
+g 5 = would fulfill
+g 6 = God
+g 0 1 = If only
+
+@ 6:9
+HE: וְיֹאֵ֣ל אֱ֭לוֹהַּ וִֽידַכְּאֵ֑נִי יַתֵּ֥ר יָ֝ד֗וֹ וִֽיבַצְּעֵֽנִי׃
+TOK: 0:וְיֹאֵ֣ל 1:אֱ֭לוֹהַּ 2:וִֽידַכְּאֵ֑נִי 3:יַתֵּ֥ר 4:יָ֝ד֗וֹ 5:וִֽיבַצְּעֵֽנִי׃
+EN: that God would be willing to#0 crush me#0, to#1 unleash His hand and cut me#1 off!
+g 2 = to#0 crush me
+g 3 = to#1 unleash
+g 4 = His hand
+g 5 = and cut me off
+g 0 = that + would be willing
+g 1 = God
+
+@ 6:10
+HE: וּֽתְהִי ע֨וֹד׀ נֶ֘חָ֤מָתִ֗י וַאֲסַלְּדָ֣ה בְ֭חִילָה לֹ֣א יַחְמ֑וֹל כִּי־לֹ֥א כִ֝חַ֗דְתִּי אִמְרֵ֥י קָדֽוֹשׁ׃
+TOK: 0:וּֽתְהִי 1:ע֨וֹד׀ 2:נֶ֘חָ֤מָתִ֗י 3:וַאֲסַלְּדָ֣ה 4:בְ֭חִילָה 5:לֹ֣א 6:יַחְמ֑וֹל 7:כִּי־ 8:לֹ֥א 9:כִ֝חַ֗דְתִּי 10:אִמְרֵ֥י 11:קָדֽוֹשׁ׃
+EN: It still brings me comfort, and joy through unrelenting pain, that I have not denied the#0 words of the#1 Holy One.
+g 3 = and joy
+g 4 = through + pain
+g 7 = that
+g 10 = the#0 words
+g 11 = of the Holy One
+g 0 = It + brings
+g 1 = still
+g 2 = me comfort
+g 5 6 = unrelenting
+g 8 = not
+g 9 = I have + denied
+
+@ 6:11
+HE: מַה־כֹּחִ֥י כִֽי־אֲיַחֵ֑ל וּמַה־קִּ֝צִּ֗י כִּֽי־אַאֲרִ֥יךְ נַפְשִֽׁי׃
+TOK: 0:מַה־ 1:כֹּחִ֥י 2:כִֽי־ 3:אֲיַחֵ֑ל 4:וּמַה־ 5:קִּ֝צִּ֗י 6:כִּֽי־ 7:אַאֲרִ֥יךְ 8:נַפְשִֽׁי׃
+EN: What#0 strength do I#0 have, that#0 I#1 should#0 still hope? What#1 is my future, that#1 I#2 should#1 be patient?
+g 0 = What#0
+g 1 = strength do I have
+g 2 = that#0
+g 3 = I#1 should still hope
+g 4 = What#1
+g 5 = my future
+g 6 = that#1
+g 7 8 = I#2 should be patient
+t is = supplied copula
+
+@ 6:12
+HE: אִם־כֹּ֣חַ אֲבָנִ֣ים כֹּחִ֑י אִֽם־בְּשָׂרִ֥י נָחֽוּשׁ׃
+TOK: 0:אִם־ 1:כֹּ֣חַ 2:אֲבָנִ֣ים 3:כֹּחִ֑י 4:אִֽם־ 5:בְּשָׂרִ֥י 6:נָחֽוּשׁ׃
+EN: Is my#0 strength like that of#0 stone, or my#1 flesh made of#1 bronze?
+g 2 = of#0 stone
+g 5 = my#1 flesh
+g 0 = Is
+g 1 = that
+g 3 = my#0 strength
+g 4 = or
+g 6 = bronze
+t like = comparative relation made explicit in English
+t made of = material relationship made explicit in English
+
+@ 6:13
+HE: הַאִ֬ם אֵ֣ין עֶזְרָתִ֣י בִ֑י וְ֝תֻשִׁיָּ֗ה נִדְּחָ֥ה מִמֶּֽנִּי׃
+TOK: 0:הַאִ֬ם 1:אֵ֣ין 2:עֶזְרָתִ֣י 3:בִ֑י 4:וְ֝תֻשִׁיָּ֗ה 5:נִדְּחָ֥ה 6:מִמֶּֽנִּי׃
+EN: Is there any help within me#0 now that success is driven from me#1?
+g 2 = help
+g 3 = within me
+g 5 = is driven
+g 6 = from me
+g 0 = Is
+g 1 = there any
+g 4 = now that + success
+
+@ 6:14
+HE: לַמָּ֣ס מֵרֵעֵ֣הוּ חָ֑סֶד וְיִרְאַ֖ת שַׁדַּ֣י יַעֲזֽוֹב׃
+TOK: 0:לַמָּ֣ס 1:מֵרֵעֵ֣הוּ 2:חָ֑סֶד 3:וְיִרְאַ֖ת 4:שַׁדַּ֣י 5:יַעֲזֽוֹב׃
+EN: A despairing man should have the#0 kindness of#0 his friend, even if he forsakes the#1 fear of#1 the#2 Almighty.
+g 0 = A despairing man
+g 1 = of#0 his friend
+g 2 = the#0 kindness
+g 4 = of#1 the Almighty
+g 3 = even if + the#1 fear
+g 5 = he forsakes
+t should have = English obligation supplied to the nominal clause
+
+@ 6:15
+HE: אַ֭חַי בָּגְד֣וּ כְמוֹ־נָ֑חַל כַּאֲפִ֖יק נְחָלִ֣ים יַעֲבֹֽרוּ׃
+TOK: 0:אַ֭חַי 1:בָּגְד֣וּ 2:כְמוֹ־ 3:נָ֑חַל 4:כַּאֲפִ֖יק 5:נְחָלִ֣ים 6:יַעֲבֹֽרוּ׃
+EN: But my brothers are as#0 faithless as#1 wadis, as#2 seasonal streams that overflow,
+g 1 = are as faithless
+g 2 = as#1
+g 3 = wadis
+g 6 = that overflow
+g 0 = my brothers
+g 4 5 = as#2 seasonal streams
+t But = contrast with the previous verse
+
+@ 6:16
+HE: הַקֹּדְרִ֥ים מִנִּי־קָ֑רַח עָ֝לֵ֗ימוֹ יִתְעַלֶּם־שָֽׁלֶג׃
+TOK: 0:הַקֹּדְרִ֥ים 1:מִנִּי־ 2:קָ֑רַח 3:עָ֝לֵ֗ימוֹ 4:יִתְעַלֶּם־ 5:שָֽׁלֶג׃
+EN: darkened because of#0 the#0 ice and the#1 inflow of#1 melting snow,
+g 0 = darkened
+g 5 = snow
+g 1 = because of
+g 2 = the#0 ice
+g 3 4 = the#1 inflow of melting
+t and = English coordination
+
+@ 6:17
+HE: בְּ֭עֵת יְזֹרְב֣וּ נִצְמָ֑תוּ בְּ֝חֻמּ֗וֹ נִדְעֲכ֥וּ מִמְּקוֹמָֽם׃
+TOK: 0:בְּ֭עֵת 1:יְזֹרְב֣וּ 2:נִצְמָ֑תוּ 3:בְּ֝חֻמּ֗וֹ 4:נִדְעֲכ֥וּ 5:מִמְּקוֹמָֽם׃
+EN: but ceasing in#0 the#0 dry season and vanishing from their channels in#1 the#1 heat.
+g 3 = in#1 the heat
+g 4 = vanishing
+g 5 = from their channels
+g 0 = in#0 the
+g 1 = dry season
+g 2 = ceasing
+t but = English transition
+t and = English coordination
+
+@ 6:18
+HE: יִ֭לָּ֣פְתוּ אָרְח֣וֹת דַּרְכָּ֑ם יַעֲל֖וּ בַתֹּ֣הוּ וְיֹאבֵֽדוּ׃
+TOK: 0:יִ֭לָּ֣פְתוּ 1:אָרְח֣וֹת 2:דַּרְכָּ֑ם 3:יַעֲל֖וּ 4:בַתֹּ֣הוּ 5:וְיֹאבֵֽדוּ׃
+EN: Caravans turn aside from their routes; they go into the wasteland and perish.
+g 0 = turn aside
+g 1 = Caravans
+g 2 = from their routes
+g 3 = they go
+g 4 = into the wasteland
+g 5 = and perish
+
+@ 6:19
+HE: הִ֭בִּיטוּ אָרְח֣וֹת תֵּמָ֑א הֲלִיכֹ֥ת שְׁ֝בָ֗א קִוּוּ־לָֽמוֹ׃
+TOK: 0:הִ֭בִּיטוּ 1:אָרְח֣וֹת 2:תֵּמָ֑א 3:הֲלִיכֹ֥ת 4:שְׁ֝בָ֗א 5:קִוּוּ־ 6:לָֽמוֹ׃
+EN: The caravans of#0 Tema look for water; the travelers of#1 Sheba hope to find it.
+g 1 = The caravans
+g 2 = of#0 Tema
+g 3 = the travelers
+g 4 = of#1 Sheba
+g 0 = look for
+g 5 = hope
+g 6 = it
+t water = English explicates the object sought
+t to find = English explicates the hope
+
+@ 6:20
+HE: בֹּ֥שׁוּ כִּֽי־בָטָ֑ח בָּ֥אוּ עָ֝דֶ֗יהָ וַיֶּחְפָּֽרוּ׃
+TOK: 0:בֹּ֥שׁוּ 1:כִּֽי־ 2:בָטָ֑ח 3:בָּ֥אוּ 4:עָ֝דֶ֗יהָ 5:וַיֶּחְפָּֽרוּ׃
+EN: They are confounded because they had hoped; their arrival brings disappointment.
+g 0 = They are confounded
+g 1 = because
+g 2 = they had hoped
+g 3 = their arrival
+g 5 = brings disappointment
+s 4 = destination there is implicit in the English noun arrival
+
+@ 6:21
+HE: כִּֽי־עַ֭תָּה הֱיִ֣יתֶם לא תִּֽרְא֥וּ חֲ֝תַ֗ת וַתִּירָֽאוּ׃
+TOK: 0:כִּֽי־ 1:עַ֭תָּה 2:הֱיִ֣יתֶם 3:לא 4:תִּֽרְא֥וּ 5:חֲ֝תַ֗ת 6:וַתִּירָֽאוּ׃
+EN: For now you#0 are#0 of no help; you#1 see terror, and you#2 are#1 afraid.
+g 0 = For
+g 1 = now
+g 2 = you#0 are
+g 4 = you#1 see
+g 5 = terror
+g 6 = and you are afraid
+g 3 = no
+t of = supplied English construction
+t help = explicates the qere negative predicate
+
+@ 6:22
+HE: הֲֽכִי־אָ֭מַרְתִּי הָ֣בוּ לִ֑י וּ֝מִכֹּחֲכֶ֗ם שִׁחֲד֥וּ בַעֲדִֽי׃
+TOK: 0:הֲֽכִי־ 1:אָ֭מַרְתִּי 2:הָ֣בוּ 3:לִ֑י 4:וּ֝מִכֹּחֲכֶ֗ם 5:שִׁחֲד֥וּ 6:בַעֲדִֽי׃
+EN: Have I ever said, ‘Give me#0 something; offer me#1 a bribe from your wealth;
+g 4 = from your wealth
+g 0 = ever
+g 1 = Have I + said
+g 2 = Give
+g 3 = me#0
+g 5 = offer + a bribe
+g 6 = me#1
+t something = implied object of Give
+
+@ 6:23
+HE: וּמַלְּט֥וּנִי מִיַּד־צָ֑ר וּמִיַּ֖ד עָרִיצִ֣ים תִּפְדּֽוּנִי׃
+TOK: 0:וּמַלְּט֥וּנִי 1:מִיַּד־ 2:צָ֑ר 3:וּמִיַּ֖ד 4:עָרִיצִ֣ים 5:תִּפְדּֽוּנִי׃
+EN: deliver me#0 from#0 the#0 hand of#0 the#1 enemy; redeem me#1 from#1 the#2 grasp of#1 the#3 ruthless’?
+g 0 = deliver me
+g 1 = from#0 the hand
+g 2 = of#0 the enemy
+g 3 = from#1 the grasp
+g 4 = of#1 the ruthless
+g 5 = redeem me
+
+@ 6:24
+HE: ה֭וֹרוּנִי וַאֲנִ֣י אַחֲרִ֑ישׁ וּמַה־שָּׁ֝גִ֗יתִי הָבִ֥ינוּ לִֽי׃
+TOK: 0:ה֭וֹרוּנִי 1:וַאֲנִ֣י 2:אַחֲרִ֑ישׁ 3:וּמַה־ 4:שָּׁ֝גִ֗יתִי 5:הָבִ֥ינוּ 6:לִֽי׃
+EN: Teach me#0, and I#0 will be silent. Help me#1 understand how I#1 have erred.
+g 0 = Teach me
+g 1 = and I
+g 2 = will be silent
+g 3 = how
+g 4 = I#1 have erred
+g 5 = Help + understand
+g 6 = me#1
+
+@ 6:25
+HE: מַה־נִּמְרְצ֥וּ אִמְרֵי־יֹ֑שֶׁר וּמַה־יּוֹכִ֖יחַ הוֹכֵ֣חַ מִכֶּֽם׃
+TOK: 0:מַה־ 1:נִּמְרְצ֥וּ 2:אִמְרֵי־ 3:יֹ֑שֶׁר 4:וּמַה־ 5:יּוֹכִ֖יחַ 6:הוֹכֵ֣חַ 7:מִכֶּֽם׃
+EN: How painful are honest words! But what does your argument prove?
+g 0 = How
+g 1 = painful
+g 2 = words
+g 3 = honest
+g 4 = But what
+g 5 = does + prove
+g 6 = argument
+g 7 = your
+t are = supplied copula
+
+@ 6:26
+HE: הַלְהוֹכַ֣ח מִלִּ֣ים תַּחְשֹׁ֑בוּ וּ֝לְר֗וּחַ אִמְרֵ֥י נֹאָֽשׁ׃
+TOK: 0:הַלְהוֹכַ֣ח 1:מִלִּ֣ים 2:תַּחְשֹׁ֑בוּ 3:וּ֝לְר֗וּחַ 4:אִמְרֵ֥י 5:נֹאָֽשׁ׃
+EN: Do you intend to correct my#0 words, and treat as wind my#1 cry of despair?
+g 0 = to correct
+g 2 = Do you intend
+g 5 = of despair
+g 1 = words
+g 3 = and + as wind
+g 4 = cry
+t my#0 = BSB identifies the speaker of these words
+t my#1 = BSB identifies the speaker of this cry
+t treat = English predicate of the ellipsis
+
+@ 6:27
+HE: אַף־עַל־יָת֥וֹם תַּפִּ֑ילוּ וְ֝תִכְר֗וּ עַל־רֵֽיעֲכֶ֥ם׃
+TOK: 0:אַף־ 1:עַל־ 2:יָת֥וֹם 3:תַּפִּ֑ילוּ 4:וְ֝תִכְר֗וּ 5:עַל־ 6:רֵֽיעֲכֶ֥ם׃
+EN: You would even cast lots for an orphan and barter away your friend.
+g 6 = your friend
+g 0 = even
+g 1 = for
+g 2 = an orphan
+g 3 = You would + cast lots
+g 4 = and barter away
+s 5 = target of the bargaining rendered by the English direct-object construction
+
+@ 6:28
+HE: וְ֭עַתָּה הוֹאִ֣ילוּ פְנוּ־בִ֑י וְעַל־פְּ֝נֵיכֶ֗ם אִם־אֲכַזֵּֽב׃
+TOK: 0:וְ֭עַתָּה 1:הוֹאִ֣ילוּ 2:פְנוּ־ 3:בִ֑י 4:וְעַל־ 5:פְּ֝נֵיכֶ֗ם 6:אִם־ 7:אֲכַזֵּֽב׃
+EN: But now, please look at me. Would I lie to your face?
+g 0 = But now
+g 1 = please
+g 2 = look
+g 3 = at me
+g 4 = to
+g 5 = your face
+g 6 = Would
+g 7 = I lie
+
+@ 6:29
+HE: שֻֽׁבוּ־נָ֭א אַל־תְּהִ֣י עַוְלָ֑ה ושבי ע֝וֹד צִדְקִי־בָֽהּ׃
+TOK: 0:שֻֽׁבוּ־ 1:נָ֭א 2:אַל־ 3:תְּהִ֣י 4:עַוְלָ֑ה 5:ושבי 6:ע֝וֹד 7:צִדְקִי־ 8:בָֽהּ׃
+EN: Reconsider#0; do not be unjust. Reconsider#1, for my righteousness is at stake.
+g 0 = Reconsider#0
+g 4 = unjust
+g 8 = is at stake
+g 2 = not
+g 3 = do + be
+g 5 = Reconsider#1
+g 7 = my righteousness
+s 1 = polite particle implicit in English command
+s 6 = repetition expressed by the second command
+t for = contextual reason explicit in BSB
+
+@ 6:30
+HE: הֲיֵשׁ־בִּלְשׁוֹנִ֥י עַוְלָ֑ה אִם־חִ֝כִּ֗י לֹא־יָבִ֥ין הַוּֽוֹת׃
+TOK: 0:הֲיֵשׁ־ 1:בִּלְשׁוֹנִ֥י 2:עַוְלָ֑ה 3:אִם־ 4:חִ֝כִּ֗י 5:לֹא־ 6:יָבִ֥ין 7:הַוּֽוֹת׃
+EN: Is there iniquity on my#0 tongue? Can my#1 mouth not discern malice?
+g 0 = Is there
+g 1 = on my tongue
+g 2 = iniquity
+g 3 = Can
+g 4 = my#1 mouth
+g 5 = not
+g 6 = discern
+g 7 = malice

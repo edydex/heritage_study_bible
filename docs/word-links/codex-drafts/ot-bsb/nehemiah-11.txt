@@ -1,0 +1,545 @@
+# Old Testament BSB review: Nehemiah 11
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 11:1
+HE: וַיֵּשְׁב֥וּ שָׂרֵֽי־הָעָ֖ם בִּירוּשָׁלִָ֑ם וּשְׁאָ֣ר הָ֠עָם הִפִּ֨ילוּ גוֹרָל֜וֹת לְהָבִ֣יא׀ אֶחָ֣ד מִן־הָעֲשָׂרָ֗ה לָשֶׁ֙בֶת֙ בִּֽירוּשָׁלִַ֙ם֙ עִ֣יר הַקֹּ֔דֶשׁ וְתֵ֥שַׁע הַיָּד֖וֹת בֶּעָרִֽים׃
+TOK: 0:וַיֵּשְׁב֥וּ 1:שָׂרֵֽי־ 2:הָעָ֖ם 3:בִּירוּשָׁלִָ֑ם 4:וּשְׁאָ֣ר 5:הָ֠עָם 6:הִפִּ֨ילוּ 7:גוֹרָל֜וֹת 8:לְהָבִ֣יא׀ 9:אֶחָ֣ד 10:מִן־ 11:הָעֲשָׂרָ֗ה 12:לָשֶׁ֙בֶת֙ 13:בִּֽירוּשָׁלִַ֙ם֙ 14:עִ֣יר 15:הַקֹּ֔דֶשׁ 16:וְתֵ֥שַׁע 17:הַיָּד֖וֹת 18:בֶּעָרִֽים׃
+EN: Now the#0 leaders of#0 the#1 people#0 settled in#0 Jerusalem#0, and the#2 rest of#1 the#3 people#1 cast lots to#0 bring one out of#2 ten to#1 live in#1 the#4 holy city of#3 Jerusalem#1, while the#5 remaining nine were to#2 dwell in#2 their own towns.
+g 0 = Now + settled
+g 1 = the#0 leaders
+g 2 = of#0 the people
+g 3 = in#0 Jerusalem
+g 4 = and the rest
+g 5 = of#1 the people
+g 6 = cast
+g 7 = lots
+g 8 = to#0 bring
+g 9 = one
+g 12 = to#1 live
+g 14 = city
+g 18 = in#2 + towns
+g 10 = out of
+g 11 = ten
+g 13 = in#1 + of#3 Jerusalem
+g 15 = the#4 holy
+g 16 = while + nine
+g 17 = the#5 remaining
+t were to dwell = English supplies the verb of residence in the second clause.
+t their own = English specifies the residence of the people in the other towns.
+
+@ 11:2
+HE: וַֽיְבָרֲכ֖וּ הָעָ֑ם לְכֹל֙ הָֽאֲנָשִׁ֔ים הַמִּֽתְנַדְּבִ֔ים לָשֶׁ֖בֶת בִּירוּשָׁלִָֽם׃
+TOK: 0:וַֽיְבָרֲכ֖וּ 1:הָעָ֑ם 2:לְכֹל֙ 3:הָֽאֲנָשִׁ֔ים 4:הַמִּֽתְנַדְּבִ֔ים 5:לָשֶׁ֖בֶת 6:בִּירוּשָׁלִָֽם׃
+EN: And the#0 people blessed all the#1 men who volunteered to live in Jerusalem.
+g 0 = And + blessed
+g 1 = the#0 people
+g 2 = all
+g 3 = the#1 men
+g 4 = who volunteered
+g 5 = to live
+g 6 = in Jerusalem
+
+@ 11:3
+HE: וְאֵ֙לֶּה֙ רָאשֵׁ֣י הַמְּדִינָ֔ה אֲשֶׁ֥ר יָשְׁב֖וּ בִּירוּשָׁלִָ֑ם וּבְעָרֵ֣י יְהוּדָ֗ה יָֽשְׁב֞וּ אִ֤ישׁ בַּאֲחֻזָּתוֹ֙ בְּעָ֣רֵיהֶ֔ם יִשְׂרָאֵ֤ל הַכֹּהֲנִים֙ וְהַלְוִיִּ֣ם וְהַנְּתִינִ֔ים וּבְנֵ֖י עַבְדֵ֥י שְׁלֹמֹֽה׃
+TOK: 0:וְאֵ֙לֶּה֙ 1:רָאשֵׁ֣י 2:הַמְּדִינָ֔ה 3:אֲשֶׁ֥ר 4:יָשְׁב֖וּ 5:בִּירוּשָׁלִָ֑ם 6:וּבְעָרֵ֣י 7:יְהוּדָ֗ה 8:יָֽשְׁב֞וּ 9:אִ֤ישׁ 10:בַּאֲחֻזָּתוֹ֙ 11:בְּעָ֣רֵיהֶ֔ם 12:יִשְׂרָאֵ֤ל 13:הַכֹּהֲנִים֙ 14:וְהַלְוִיִּ֣ם 15:וְהַנְּתִינִ֔ים 16:וּבְנֵ֖י 17:עַבְדֵ֥י 18:שְׁלֹמֹֽה׃
+EN: These are the#0 heads of#0 the#1 provinces who settled in#0 Jerusalem. (In the#2 villages of#1 Judah, however, each lived on his own property in#1 their towns—the#3 Israelites, priests, Levites, temple servants#0, and descendants of#2 Solomon’s servants#1—
+g 0 = These
+g 1 = the#0 heads
+g 2 = of#0 the provinces
+g 3 = who
+g 4 = settled
+g 5 = in#0 Jerusalem
+g 6 = In the villages + however
+g 7 = of#1 Judah
+g 8 = lived
+g 9 = each
+g 10 = on his own property
+g 11 = in#1 their towns
+g 12 = the#3 Israelites
+g 13 = priests
+g 14 = Levites
+g 15 = temple servants
+g 16 = and descendants
+g 17 = of#2 + servants#1
+g 18 = Solomon’s
+t are = English supplies the copula before the leadership list.
+
+@ 11:4
+HE: וּבִֽירוּשָׁלִַ֙ם֙ יָֽשְׁב֔וּ מִבְּנֵ֥י יְהוּדָ֖ה וּמִבְּנֵ֣י בִנְיָמִ֑ן מִבְּנֵ֣י יְ֠הוּדָה עֲתָיָ֨ה בֶן־עֻזִּיָּ֜ה בֶּן־זְכַרְיָ֧ה בֶן־אֲמַרְיָ֛ה בֶּן־שְׁפַטְיָ֥ה בֶן־מַהֲלַלְאֵ֖ל מִבְּנֵי־פָֽרֶץ׃
+TOK: 0:וּבִֽירוּשָׁלִַ֙ם֙ 1:יָֽשְׁב֔וּ 2:מִבְּנֵ֥י 3:יְהוּדָ֖ה 4:וּמִבְּנֵ֣י 5:בִנְיָמִ֑ן 6:מִבְּנֵ֣י 7:יְ֠הוּדָה 8:עֲתָיָ֨ה 9:בֶן־ 10:עֻזִּיָּ֜ה 11:בֶּן־ 12:זְכַרְיָ֧ה 13:בֶן־ 14:אֲמַרְיָ֛ה 15:בֶּן־ 16:שְׁפַטְיָ֥ה 17:בֶן־ 18:מַהֲלַלְאֵ֖ל 19:מִבְּנֵי־ 20:פָֽרֶץ׃
+EN: while some of#0 the#0 descendants#0 of#1 Judah#0 and Benjamin settled in Jerusalem.)  From the#1 descendants#1 of#2 Judah#1:  Athaiah son#0 of#3 Uzziah, the#2 son#1 of#4 Zechariah, the#3 son#2 of#5 Amariah, the#4 son#3 of#6 Shephatiah, the#5 son#4 of#7 Mahalalel, a descendant of#8 Perez;
+g 1 = settled
+g 3 = of#1 Judah
+g 7 = of#2 Judah
+g 8 = Athaiah
+g 9 = son#0
+g 10 = of#3 Uzziah
+g 11 = the#2 son
+g 12 = of#4 Zechariah
+g 13 = the#3 son
+g 14 = of#5 Amariah
+g 15 = the#4 son
+g 16 = of#6 Shephatiah
+g 17 = the#5 son
+g 18 = of#7 Mahalalel
+g 19 = a descendant
+g 20 = of#8 Perez
+g 0 = while + in Jerusalem
+g 2 = some of the descendants
+g 4 = and
+g 5 = Benjamin
+g 6 = From the descendants
+
+@ 11:5
+HE: וּמַעֲשֵׂיָ֣ה בֶן־בָּר֣וּךְ בֶּן־כָּל־חֹ֠זֶה בֶּן־חֲזָיָ֨ה בֶן־עֲדָיָ֧ה בֶן־יוֹיָרִ֛יב בֶּן־זְכַרְיָ֖ה בֶּן־הַשִּׁלֹנִֽי׃
+TOK: 0:וּמַעֲשֵׂיָ֣ה 1:בֶן־ 2:בָּר֣וּךְ 3:בֶּן־ 4:כָּל־ 5:חֹ֠זֶה 6:בֶּן־ 7:חֲזָיָ֨ה 8:בֶן־ 9:עֲדָיָ֧ה 10:בֶן־ 11:יוֹיָרִ֛יב 12:בֶּן־ 13:זְכַרְיָ֖ה 14:בֶּן־ 15:הַשִּׁלֹנִֽי׃
+EN: and Maaseiah son#0 of#0 Baruch, the#0 son#1 of#1 Col-hozeh, the#1 son#2 of#2 Hazaiah, the#2 son#3 of#3 Adaiah, the#3 son#4 of#4 Joiarib, the#4 son#5 of#5 Zechariah, a descendant of#6 Shelah.
+g 0 = and Maaseiah
+g 1 = son#0
+g 2 = of#0 Baruch
+g 3 = the#0 son
+g 4 5 = of#1 Col-hozeh
+g 6 = the#1 son
+g 7 = of#2 Hazaiah
+g 8 = the#2 son
+g 9 = of#3 Adaiah
+g 10 = the#3 son
+g 11 = of#4 Joiarib
+g 12 = the#4 son
+g 13 = of#5 Zechariah
+g 14 = a descendant
+g 15 = of#6 Shelah
+
+@ 11:6
+HE: כָּל־בְּנֵי־פֶ֕רֶץ הַיֹּשְׁבִ֖ים בִּירוּשָׁלִָ֑ם אַרְבַּ֥ע מֵא֛וֹת שִׁשִּׁ֥ים וּשְׁמֹנָ֖ה אַנְשֵׁי־חָֽיִל׃
+TOK: 0:כָּל־ 1:בְּנֵי־ 2:פֶ֕רֶץ 3:הַיֹּשְׁבִ֖ים 4:בִּירוּשָׁלִָ֑ם 5:אַרְבַּ֥ע 6:מֵא֛וֹת 7:שִׁשִּׁ֥ים 8:וּשְׁמֹנָ֖ה 9:אַנְשֵׁי־ 10:חָֽיִל׃
+EN: The descendants of#0 Perez who settled in Jerusalem totaled 468 men of#1 valor.
+g 0 = totaled
+g 1 = The descendants
+g 2 = of#0 Perez
+g 3 = who settled
+g 4 = in Jerusalem
+g 9 = men
+g 10 = of#1 valor
+g 5 6 7 8 = 468
+
+@ 11:7
+HE: וְאֵ֖לֶּה בְּנֵ֣י בִנְיָמִ֑ן סַלֻּ֡א בֶּן־מְשֻׁלָּ֡ם בֶּן־יוֹעֵ֡ד בֶּן־פְּדָיָה֩ בֶן־ק֨וֹלָיָ֧ה בֶן־מַעֲשֵׂיָ֛ה בֶּן־אִֽיתִיאֵ֖ל בֶּן־יְשַֽׁעְיָֽה׃
+TOK: 0:וְאֵ֖לֶּה 1:בְּנֵ֣י 2:בִנְיָמִ֑ן 3:סַלֻּ֡א 4:בֶּן־ 5:מְשֻׁלָּ֡ם 6:בֶּן־ 7:יוֹעֵ֡ד 8:בֶּן־ 9:פְּדָיָה֩ 10:בֶן־ 11:ק֨וֹלָיָ֧ה 12:בֶן־ 13:מַעֲשֵׂיָ֛ה 14:בֶּן־ 15:אִֽיתִיאֵ֖ל 16:בֶּן־ 17:יְשַֽׁעְיָֽה׃
+EN: From the#0 descendants of#0 Benjamin:  Sallu son#0 of#1 Meshullam, the#1 son#1 of#2 Joed, the#2 son#2 of#3 Pedaiah, the#3 son#3 of#4 Kolaiah, the#4 son#4 of#5 Maaseiah, the#5 son#5 of#6 Ithiel, the#6 son#6 of#7 Jeshaiah;
+g 0 = From
+g 1 = the#0 descendants
+g 2 = of#0 Benjamin
+g 3 = Sallu
+g 4 = son#0
+g 5 = of#1 Meshullam
+g 6 = the#1 son
+g 7 = of#2 Joed
+g 8 = the#2 son
+g 9 = of#3 Pedaiah
+g 10 = the#3 son
+g 11 = of#4 Kolaiah
+g 12 = the#4 son
+g 13 = of#5 Maaseiah
+g 14 = the#5 son
+g 15 = of#6 Ithiel
+g 16 = the#6 son
+g 17 = of#7 Jeshaiah
+
+@ 11:8
+HE: וְאַחֲרָ֖יו גַּבַּ֣י סַלָּ֑י תְּשַׁ֥ע מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃
+TOK: 0:וְאַחֲרָ֖יו 1:גַּבַּ֣י 2:סַלָּ֑י 3:תְּשַׁ֥ע 4:מֵא֖וֹת 5:עֶשְׂרִ֥ים 6:וּשְׁמֹנָֽה׃
+EN: and#0 his followers Gabbai and#1 Sallai—928 men.
+g 0 = and#0 his followers
+g 1 = Gabbai
+g 2 = and#1 Sallai
+g 3 4 5 6 = 928
+t men = English supplies the unit counted in the list.
+
+@ 11:9
+HE: וְיוֹאֵ֥ל בֶּן־זִכְרִ֖י פָּקִ֣יד עֲלֵיהֶ֑ם וִיהוּדָ֧ה בֶן־הַסְּנוּאָ֛ה עַל־הָעִ֖יר מִשְׁנֶֽה׃
+TOK: 0:וְיוֹאֵ֥ל 1:בֶּן־ 2:זִכְרִ֖י 3:פָּקִ֣יד 4:עֲלֵיהֶ֑ם 5:וִיהוּדָ֧ה 6:בֶן־ 7:הַסְּנוּאָ֛ה 8:עַל־ 9:הָעִ֖יר 10:מִשְׁנֶֽה׃
+EN: Joel son#0 of#0 Zichri was#0 the#0 officer over#0 them, and Judah son#1 of#1 Hassenuah was#1 over#1 the#1 Second District of#2 the#2 city.
+g 0 = Joel
+g 1 = son#0
+g 2 = of#0 Zichri
+g 3 = the#0 officer
+g 4 = over#0 them
+g 5 = and Judah
+g 6 = son#1
+g 7 = of#1 Hassenuah
+g 8 = over#1
+g 9 = of#2 the city
+g 10 = the#1 Second District
+t was#0 = English supplies the copula before Joel’s role.
+t was#1 = English supplies the copula before Judah’s role.
+
+@ 11:10
+HE: מִן־הַֽכֹּהֲנִ֑ים יְדַֽעְיָ֥ה בֶן־יוֹיָרִ֖יב יָכִֽין׃
+TOK: 0:מִן־ 1:הַֽכֹּהֲנִ֑ים 2:יְדַֽעְיָ֥ה 3:בֶן־ 4:יוֹיָרִ֖יב 5:יָכִֽין׃
+EN: From the priests:
+g 0 = From
+g 1 = the priests
+s 2 3 4 5 = BSB places Jedaiah, his family relation and Jachin in the next verse.
+
+@ 11:11
+HE: שְׂרָיָ֨ה בֶן־חִלְקִיָּ֜ה בֶּן־מְשֻׁלָּ֣ם בֶּן־צָד֗וֹק בֶּן־מְרָיוֹת֙ בֶּן־אֲחִיט֔וּב נְגִ֖ד בֵּ֥ית הָאֱלֹהִֽים׃
+TOK: 0:שְׂרָיָ֨ה 1:בֶן־ 2:חִלְקִיָּ֜ה 3:בֶּן־ 4:מְשֻׁלָּ֣ם 5:בֶּן־ 6:צָד֗וֹק 7:בֶּן־ 8:מְרָיוֹת֙ 9:בֶּן־ 10:אֲחִיט֔וּב 11:נְגִ֖ד 12:בֵּ֥ית 13:הָאֱלֹהִֽים׃
+EN: Jedaiah son#0 of#0 Joiarib; Jachin; Seraiah son#1 of#1 Hilkiah, the#0 son#2 of#2 Meshullam, the#1 son#3 of#3 Zadok, the#2 son#4 of#4 Meraioth, the#3 son#5 of#5 Ahitub, the#4 chief official of#6 the#5 house of#7 God;
+g 0 = Seraiah
+g 1 = son#1
+g 2 = of#1 Hilkiah
+g 3 = the#0 son
+g 4 = of#2 Meshullam
+g 5 = the#1 son
+g 6 = of#3 Zadok
+g 7 = the#2 son
+g 8 = of#4 Meraioth
+g 9 = the#3 son
+g 10 = of#5 Ahitub
+g 11 = the#4 chief official
+g 12 = of#6 the house
+g 13 = of#7 God
+t Jedaiah son of Joiarib; Jachin = BSB renders the names and relation from the final clause of the previous Hebrew verse.
+
+@ 11:12
+HE: וַאֲחֵיהֶ֗ם עֹשֵׂ֤י הַמְּלָאכָה֙ לַבַּ֔יִת שְׁמֹנֶ֥ה מֵא֖וֹת עֶשְׂרִ֣ים וּשְׁנָ֑יִם וַ֠עֲדָיָה בֶּן־יְרֹחָ֤ם בֶּן־פְּלַלְיָה֙ בֶּן־אַמְצִ֣י בֶן־זְכַרְיָ֔ה בֶּן־פַּשְׁח֖וּר בֶּן־מַלְכִּיָּֽה׃
+TOK: 0:וַאֲחֵיהֶ֗ם 1:עֹשֵׂ֤י 2:הַמְּלָאכָה֙ 3:לַבַּ֔יִת 4:שְׁמֹנֶ֥ה 5:מֵא֖וֹת 6:עֶשְׂרִ֣ים 7:וּשְׁנָ֑יִם 8:וַ֠עֲדָיָה 9:בֶּן־ 10:יְרֹחָ֤ם 11:בֶּן־ 12:פְּלַלְיָה֙ 13:בֶּן־ 14:אַמְצִ֣י 15:בֶן־ 16:זְכַרְיָ֔ה 17:בֶּן־ 18:פַּשְׁח֖וּר 19:בֶּן־ 20:מַלְכִּיָּֽה׃
+EN: and their associates who did the#0 work at the#1 temple—822 men;
+g 0 = and their associates
+g 1 = who did
+g 2 = the#0 work
+g 3 = at the temple
+g 4 5 6 7 = 822
+s 8 9 10 11 12 13 14 15 16 17 18 19 20 = BSB places Adaiah and his entire lineage in the next verse.
+t men = English supplies the unit counted in the list.
+
+@ 11:13
+HE: וְאֶחָיו֙ רָאשִׁ֣ים לְאָב֔וֹת מָאתַ֖יִם אַרְבָּעִ֣ים וּשְׁנָ֑יִם וַעֲמַשְׁסַ֧י בֶּן־עֲזַרְאֵ֛ל בֶּן־אַחְזַ֥י בֶּן־מְשִׁלֵּמ֖וֹת בֶּן־אִמֵּֽר׃
+TOK: 0:וְאֶחָיו֙ 1:רָאשִׁ֣ים 2:לְאָב֔וֹת 3:מָאתַ֖יִם 4:אַרְבָּעִ֣ים 5:וּשְׁנָ֑יִם 6:וַעֲמַשְׁסַ֧י 7:בֶּן־ 8:עֲזַרְאֵ֛ל 9:בֶּן־ 10:אַחְזַ֥י 11:בֶּן־ 12:מְשִׁלֵּמ֖וֹת 13:בֶּן־ 14:אִמֵּֽר׃
+EN: Adaiah son#0 of#0 Jeroham, the#0 son#1 of#1 Pelaliah, the#1 son#2 of#2 Amzi, the#2 son#3 of#3 Zechariah, the#3 son#4 of#4 Pashhur, the#4 son#5 of#5 Malchijah; and his associates, the#5 leaders of#6 families—242 men;
+g 0 = and his associates
+g 1 = the#5 leaders
+g 2 = of#6 families
+g 3 4 5 = 242
+s 6 7 8 9 10 11 12 13 14 = BSB places Amashai and his entire lineage in the next verse.
+t Adaiah son of Jeroham, the son of Pelaliah, the son of Amzi, the son of Zechariah, the son of Pashhur, the son of Malchijah = BSB renders the names and relations from the second part of the previous Hebrew verse.
+t men = English supplies the unit counted in the list.
+
+@ 11:14
+HE: וַאֲחֵיהֶם֙ גִּבּ֣וֹרֵי חַ֔יִל מֵאָ֖ה עֶשְׂרִ֣ים וּשְׁמֹנָ֑ה וּפָקִ֣יד עֲלֵיהֶ֔ם זַבְדִּיאֵ֖ל בֶּן־הַגְּדוֹלִֽים׃
+TOK: 0:וַאֲחֵיהֶם֙ 1:גִּבּ֣וֹרֵי 2:חַ֔יִל 3:מֵאָ֖ה 4:עֶשְׂרִ֣ים 5:וּשְׁמֹנָ֑ה 6:וּפָקִ֣יד 7:עֲלֵיהֶ֔ם 8:זַבְדִּיאֵ֖ל 9:בֶּן־ 10:הַגְּדוֹלִֽים׃
+EN: Amashai son#0 of#0 Azarel, the#0 son#1 of#1 Ahzai, the#1 son#2 of#2 Meshillemoth, the#2 son#3 of#3 Immer; and his associates—128 mighty men of#4 valor. Zabdiel son#4 of#5 Haggedolim was their overseer.
+g 1 = mighty men
+g 2 = of#4 valor
+g 8 = Zabdiel
+g 9 = son#4 of
+g 10 = Haggedolim
+g 3 4 5 = 128
+g 6 = overseer
+g 7 = their
+s 0 = The installed reading has the plural possessor; the printed phrase follows most Septuagint manuscripts according to BSB.
+t and his associates = The singular possessor follows most Septuagint manuscripts according to BSB’s footnote.
+t Amashai son of Azarel, the son of Ahzai, the son of Meshillemoth, the son of Immer = BSB renders the names and relations from the second part of the previous Hebrew verse.
+t was = English supplies the copula before the assignment.
+
+@ 11:15
+HE: וּמִֽן־הַלְוִיִּ֑ם שְׁמַעְיָ֧ה בֶן־חַשּׁ֛וּב בֶּן־עַזְרִיקָ֥ם בֶּן־חֲשַׁבְיָ֖ה בֶּן־בּוּנִּֽי׃
+TOK: 0:וּמִֽן־ 1:הַלְוִיִּ֑ם 2:שְׁמַעְיָ֧ה 3:בֶן־ 4:חַשּׁ֛וּב 5:בֶּן־ 6:עַזְרִיקָ֥ם 7:בֶּן־ 8:חֲשַׁבְיָ֖ה 9:בֶּן־ 10:בּוּנִּֽי׃
+EN: From the#0 Levites:  Shemaiah son#0 of#0 Hasshub, the#1 son#1 of#1 Azrikam, the#2 son#2 of#2 Hashabiah, the#3 son#3 of#3 Bunni;
+g 0 = From
+g 1 = the#0 Levites
+g 2 = Shemaiah
+g 3 = son#0
+g 4 = of#0 Hasshub
+g 5 = the#1 son
+g 6 = of#1 Azrikam
+g 7 = the#2 son
+g 8 = of#2 Hashabiah
+g 9 = the#3 son
+g 10 = of#3 Bunni
+
+@ 11:16
+HE: וְשַׁבְּתַ֨י וְיוֹזָבָ֜ד עַל־הַמְּלָאכָ֤ה הַחִֽיצֹנָה֙ לְבֵ֣ית הָאֱלֹהִ֔ים מֵרָאשֵׁ֖י הַלְוִיִּֽם׃
+TOK: 0:וְשַׁבְּתַ֨י 1:וְיוֹזָבָ֜ד 2:עַל־ 3:הַמְּלָאכָ֤ה 4:הַחִֽיצֹנָה֙ 5:לְבֵ֣ית 6:הָאֱלֹהִ֔ים 7:מֵרָאשֵׁ֖י 8:הַלְוִיִּֽם׃
+EN: Shabbethai and Jozabad, two leaders of#0 the#0 Levites, who supervised the#1 work outside the#2 house of#1 God;
+g 0 = Shabbethai
+g 1 = and Jozabad
+g 2 = who supervised
+g 3 = the#1 work
+g 4 = outside
+g 5 = the#2 house
+g 6 = of#1 God
+g 8 = of#0 the Levites
+g 7 = leaders
+t two = English supplies the number of leaders already named.
+
+@ 11:17
+HE: וּמַתַּנְיָ֣ה בֶן־מִ֠יכָה בֶּן־זַבְדִּ֨י בֶן־אָסָ֜ף רֹ֗אשׁ הַתְּחִלָּה֙ יְהוֹדֶ֣ה לַתְּפִלָּ֔ה וּבַקְבֻּקְיָ֖ה מִשְׁנֶ֣ה מֵאֶחָ֑יו וְעַבְדָּא֙ בֶּן־שַׁמּ֔וּעַ בֶּן־גָּלָ֖ל בֶּן־ידיתון׃
+TOK: 0:וּמַתַּנְיָ֣ה 1:בֶן־ 2:מִ֠יכָה 3:בֶּן־ 4:זַבְדִּ֨י 5:בֶן־ 6:אָסָ֜ף 7:רֹ֗אשׁ 8:הַתְּחִלָּה֙ 9:יְהוֹדֶ֣ה 10:לַתְּפִלָּ֔ה 11:וּבַקְבֻּקְיָ֖ה 12:מִשְׁנֶ֣ה 13:מֵאֶחָ֑יו 14:וְעַבְדָּא֙ 15:בֶּן־ 16:שַׁמּ֔וּעַ 17:בֶּן־ 18:גָּלָ֖ל 19:בֶּן־ 20:ידיתון׃
+EN: Mattaniah son#0 of#0 Mica, the#0 son#1 of#1 Zabdi, the#1 son#2 of#2 Asaph, who led in thanksgiving and#0 prayer; Bakbukiah, second among his associates; and#1 Abda son#3 of#3 Shammua, the#2 son#4 of#4 Galal, the#3 son#5 of#5 Jeduthun.
+g 0 = Mattaniah
+g 1 = son#0
+g 2 = of#0 Mica
+g 3 = the#0 son
+g 4 = of#1 Zabdi
+g 5 = the#1 son
+g 6 = of#2 Asaph
+g 9 = in thanksgiving
+g 10 = and#0 prayer
+g 11 = Bakbukiah
+g 12 = second
+g 13 = among his associates
+g 14 = and#1 Abda
+g 15 = son#3
+g 16 = of#3 Shammua
+g 17 = the#2 son
+g 18 = of#4 Galal
+g 19 = the#3 son
+g 20 = of#5 Jeduthun
+g 7 8 = who led
+
+@ 11:18
+HE: כָּל־הַלְוִיִּם֙ בְּעִ֣יר הַקֹּ֔דֶשׁ מָאתַ֖יִם שְׁמֹנִ֥ים וְאַרְבָּעָֽה׃
+TOK: 0:כָּל־ 1:הַלְוִיִּם֙ 2:בְּעִ֣יר 3:הַקֹּ֔דֶשׁ 4:מָאתַ֖יִם 5:שְׁמֹנִ֥ים 6:וְאַרְבָּעָֽה׃
+EN: The Levites in the holy city totaled 284.
+g 0 = totaled
+g 1 = The Levites
+g 2 = in + city
+g 3 = the holy
+g 4 5 6 = 284
+
+@ 11:19
+HE: וְהַשּֽׁוֹעֲרִים֙ עַקּ֣וּב טַלְמ֔וֹן וַאֲחֵיהֶ֖ם הַשֹּׁמְרִ֣ים בַּשְּׁעָרִ֑ים מֵאָ֖ה שִׁבְעִ֥ים וּשְׁנָֽיִם׃
+TOK: 0:וְהַשּֽׁוֹעֲרִים֙ 1:עַקּ֣וּב 2:טַלְמ֔וֹן 3:וַאֲחֵיהֶ֖ם 4:הַשֹּׁמְרִ֣ים 5:בַּשְּׁעָרִ֑ים 6:מֵאָ֖ה 7:שִׁבְעִ֥ים 8:וּשְׁנָֽיִם׃
+EN: And the#0 gatekeepers:  Akkub, Talmon, and their associates, who kept watch at the#1 gates—172 men.
+g 0 = And the gatekeepers
+g 1 = Akkub
+g 2 = Talmon
+g 3 = and their associates
+g 4 = who kept watch
+g 5 = at the gates
+g 6 7 8 = 172
+t men = English supplies the unit counted in the list.
+
+@ 11:20
+HE: וּשְׁאָ֨ר יִשְׂרָאֵ֜ל הַכֹּהֲנִ֤ים הַלְוִיִּם֙ בְּכָל־עָרֵ֣י יְהוּדָ֔ה אִ֖ישׁ בְּנַחֲלָתֽוֹ׃
+TOK: 0:וּשְׁאָ֨ר 1:יִשְׂרָאֵ֜ל 2:הַכֹּהֲנִ֤ים 3:הַלְוִיִּם֙ 4:בְּכָל־ 5:עָרֵ֣י 6:יְהוּדָ֔ה 7:אִ֖ישׁ 8:בְּנַחֲלָתֽוֹ׃
+EN: The rest of#0 the#0 Israelites, with the#1 priests and Levites, were in all the#2 villages of#1 Judah, each on his own inheritance.
+g 0 = The rest
+g 1 = of#0 the Israelites
+g 2 = with the priests
+g 4 = in all
+g 5 = the#2 villages
+g 6 = of#1 Judah
+g 7 = each
+g 8 = on his own inheritance
+g 3 = Levites
+t and = English supplies the connector between the two offices.
+t were = English supplies the copula before the location.
+
+@ 11:21
+HE: וְהַנְּתִינִ֖ים יֹשְׁבִ֣ים בָּעֹ֑פֶל וְצִיחָ֥א וְגִשְׁפָּ֖א עַל־הַנְּתִינִֽים׃
+TOK: 0:וְהַנְּתִינִ֖ים 1:יֹשְׁבִ֣ים 2:בָּעֹ֑פֶל 3:וְצִיחָ֥א 4:וְגִשְׁפָּ֖א 5:עַל־ 6:הַנְּתִינִֽים׃
+EN: The temple servants lived on the hill of Ophel, with Ziha and Gishpa over them.
+g 0 = The temple servants
+g 1 = lived
+g 2 = on + Ophel
+g 3 = with Ziha
+g 4 = and Gishpa
+g 5 = over
+g 6 = them
+t the hill of = English supplies the kind of location named Ophel.
+
+@ 11:22
+HE: וּפְקִ֤יד הַלְוִיִּם֙ בִּיר֣וּשָׁלִַ֔ם עֻזִּ֤י בֶן־בָּנִי֙ בֶּן־חֲשַׁבְיָ֔ה בֶּן־מַתַּנְיָ֖ה בֶּן־מִיכָ֑א מִבְּנֵ֤י אָסָף֙ הַמְשֹׁ֣רְרִ֔ים לְנֶ֖גֶד מְלֶ֥אכֶת בֵּית־הָאֱלֹהִֽים׃
+TOK: 0:וּפְקִ֤יד 1:הַלְוִיִּם֙ 2:בִּיר֣וּשָׁלִַ֔ם 3:עֻזִּ֤י 4:בֶן־ 5:בָּנִי֙ 6:בֶּן־ 7:חֲשַׁבְיָ֔ה 8:בֶּן־ 9:מַתַּנְיָ֖ה 10:בֶּן־ 11:מִיכָ֑א 12:מִבְּנֵ֤י 13:אָסָף֙ 14:הַמְשֹׁ֣רְרִ֔ים 15:לְנֶ֖גֶד 16:מְלֶ֥אכֶת 17:בֵּית־ 18:הָאֱלֹהִֽים׃
+EN: Now the#0 overseer of#0 the#1 Levites in#0 Jerusalem was#0 Uzzi son#0 of#1 Bani, the#2 son#1 of#2 Hashabiah, the#3 son#2 of#3 Mattaniah, the#4 son#3 of#4 Mica. He was#1 one of#5 Asaph’s descendants, who were the#5 singers in#1 charge of#6 the#6 service of#7 the#7 house of#8 God.
+g 0 = Now the overseer
+g 1 = of#0 the Levites
+g 2 = in#0 Jerusalem
+g 3 = Uzzi
+g 4 = son#0
+g 5 = of#1 Bani
+g 6 = the#2 son
+g 7 = of#2 Hashabiah
+g 8 = the#3 son
+g 9 = of#3 Mattaniah
+g 10 = the#4 son
+g 11 = of#4 Mica
+g 12 = descendants
+g 13 = one of Asaph’s
+g 14 = who were the singers
+g 15 = in#1 charge
+g 16 = of#6 the service
+g 17 = of#7 the house
+g 18 = of#8 God
+t was#0 = English supplies the copula identifying the officer.
+t He was = English supplies the subject and copula in the statement of the officer’s lineage.
+
+@ 11:23
+HE: כִּֽי־מִצְוַ֥ת הַמֶּ֖לֶךְ עֲלֵיהֶ֑ם וַאֲמָנָ֥ה עַל־הַמְשֹׁרְרִ֖ים דְּבַר־י֥וֹם בְּיוֹמֽוֹ׃
+TOK: 0:כִּֽי־ 1:מִצְוַ֥ת 2:הַמֶּ֖לֶךְ 3:עֲלֵיהֶ֑ם 4:וַאֲמָנָ֥ה 5:עַל־ 6:הַמְשֹׁרְרִ֖ים 7:דְּבַר־ 8:י֥וֹם 9:בְּיוֹמֽוֹ׃
+EN: For there was a command from the#0 king concerning the#1 singers, an ordinance regulating their daily activities.
+g 0 = For
+g 1 = a command
+g 2 = from the king
+g 4 = an ordinance
+g 5 = regulating
+g 7 = activities
+g 8 9 = daily
+g 3 = concerning + their
+g 6 = the#1 singers
+t there was = English supplies the existential subject and copula.
+
+@ 11:24
+HE: וּפְתַֽחְיָ֨ה בֶּן־מְשֵֽׁיזַבְאֵ֜ל מִבְּנֵי־זֶ֤רַח בֶּן־יְהוּדָה֙ לְיַ֣ד הַמֶּ֔לֶךְ לְכָל־דָּבָ֖ר לָעָֽם׃
+TOK: 0:וּפְתַֽחְיָ֨ה 1:בֶּן־ 2:מְשֵֽׁיזַבְאֵ֜ל 3:מִבְּנֵי־ 4:זֶ֤רַח 5:בֶּן־ 6:יְהוּדָה֙ 7:לְיַ֣ד 8:הַמֶּ֔לֶךְ 9:לְכָל־ 10:דָּבָ֖ר 11:לָעָֽם׃
+EN: Pethahiah son#0 of#0 Meshezabel, a descendant of#1 Zerah son#1 of#2 Judah, was the#0 king’s agent in every matter concerning the#1 people.
+g 0 = Pethahiah
+g 1 = son#0
+g 2 = of#0 Meshezabel
+g 3 = a descendant
+g 4 = of#1 Zerah
+g 5 = son#1
+g 6 = of#2 Judah
+g 7 = agent
+g 8 = the#0 king’s
+g 9 = in every
+g 10 = matter
+g 11 = concerning the people
+t was = English supplies the copula before the title.
+
+@ 11:25
+HE: וְאֶל־הַחֲצֵרִ֖ים בִּשְׂדֹתָ֑ם מִבְּנֵ֣י יְהוּדָ֗ה יָֽשְׁב֞וּ בְּקִרְיַ֤ת הָֽאַרְבַּע֙ וּבְנֹתֶ֔יהָ וּבְדִיבֹן֙ וּבְנֹתֶ֔יהָ וּבִֽיקַּבְצְאֵ֖ל וַחֲצֵרֶֽיהָ׃
+TOK: 0:וְאֶל־ 1:הַחֲצֵרִ֖ים 2:בִּשְׂדֹתָ֑ם 3:מִבְּנֵ֣י 4:יְהוּדָ֗ה 5:יָֽשְׁב֞וּ 6:בְּקִרְיַ֤ת 7:הָֽאַרְבַּע֙ 8:וּבְנֹתֶ֔יהָ 9:וּבְדִיבֹן֙ 10:וּבְנֹתֶ֔יהָ 11:וּבִֽיקַּבְצְאֵ֖ל 12:וַחֲצֵרֶֽיהָ׃
+EN: As for the#0 villages#0 with their#0 fields, some of#0 the#1 people of#1 Judah lived in Kiriath-arba, Dibon, Jekabzeel, and their#1 villages#1;
+g 0 = As for
+g 1 = the#0 villages
+g 2 = with their fields
+g 3 = some of the people
+g 4 = of#1 Judah
+g 5 = lived
+g 6 7 = in Kiriath-arba
+g 9 = Dibon
+g 11 = Jekabzeel
+g 12 = and their villages
+s 8 10 = English names the settlements collectively after the three places instead of repeating them after each.
+
+@ 11:26
+HE: וּבְיֵשׁ֥וּעַ וּבְמוֹלָדָ֖ה וּבְבֵ֥ית פָּֽלֶט׃
+TOK: 0:וּבְיֵשׁ֥וּעַ 1:וּבְמוֹלָדָ֖ה 2:וּבְבֵ֥ית 3:פָּֽלֶט׃
+EN: in Jeshua, Moladah, and Beth-pelet;
+g 0 = in Jeshua
+g 1 = Moladah
+g 2 3 = and Beth-pelet
+
+@ 11:27
+HE: וּבַחֲצַ֥ר שׁוּעָ֛ל וּבִבְאֵ֥ר שֶׁ֖בַע וּבְנֹתֶֽיהָ׃
+TOK: 0:וּבַחֲצַ֥ר 1:שׁוּעָ֛ל 2:וּבִבְאֵ֥ר 3:שֶׁ֖בַע 4:וּבְנֹתֶֽיהָ׃
+EN: in#0 Hazar-shual; in#1 Beersheba and its villages;
+g 0 1 = in#0 Hazar-shual
+g 2 3 = in#1 Beersheba
+g 4 = and its villages
+
+@ 11:28
+HE: וּבְצִֽקְלַ֥ג וּבִמְכֹנָ֖ה וּבִבְנֹתֶֽיהָ׃
+TOK: 0:וּבְצִֽקְלַ֥ג 1:וּבִמְכֹנָ֖ה 2:וּבִבְנֹתֶֽיהָ׃
+EN: in#0 Ziklag; in#1 Meconah and its villages;
+g 0 = in#0 Ziklag
+g 1 = in#1 Meconah
+g 2 = and its villages
+
+@ 11:29
+HE: וּבְעֵ֥ין רִמּ֛וֹן וּבְצָרְעָ֖ה וּבְיַרְמֽוּת׃
+TOK: 0:וּבְעֵ֥ין 1:רִמּ֛וֹן 2:וּבְצָרְעָ֖ה 3:וּבְיַרְמֽוּת׃
+EN: in En-rimmon, Zorah, Jarmuth,
+g 0 1 = in En-rimmon
+g 2 = Zorah
+g 3 = Jarmuth
+
+@ 11:30
+HE: זָנֹ֤חַ עֲדֻלָּם֙ וְחַצְרֵיהֶ֔ם לָכִישׁ֙ וּשְׂדֹתֶ֔יהָ עֲזֵקָ֖ה וּבְנֹתֶ֑יהָ וַיַּחֲנ֥וּ מִבְּאֵֽר־שֶׁ֖בַע עַד־גֵּֽיא־הִנֹּֽם׃
+TOK: 0:זָנֹ֤חַ 1:עֲדֻלָּם֙ 2:וְחַצְרֵיהֶ֔ם 3:לָכִישׁ֙ 4:וּשְׂדֹתֶ֔יהָ 5:עֲזֵקָ֖ה 6:וּבְנֹתֶ֑יהָ 7:וַיַּחֲנ֥וּ 8:מִבְּאֵֽר־ 9:שֶׁ֖בַע 10:עַד־ 11:גֵּֽיא־ 12:הִנֹּֽם׃
+EN: Zanoah, Adullam, and#0 their villages#0; in#0 Lachish and#1 its#0 fields; and#2 in#1 Azekah and#3 its#1 villages#1. So they settled from Beersheba all the#0 way to the#1 Valley of Hinnom.
+g 0 = Zanoah
+g 1 = Adullam
+g 2 = and#0 their villages
+g 3 = in#0 Lachish
+g 4 = and#1 its fields
+g 5 = and#2 in Azekah
+g 6 = and#3 its villages
+g 7 = So they settled
+g 8 9 = from Beersheba
+g 10 = all the way to
+g 11 = the#1 Valley
+g 12 = of Hinnom
+
+@ 11:31
+HE: וּבְנֵ֥י בִנְיָמִ֖ן מִגָּ֑בַע מִכְמָ֣שׂ וְעַיָּ֔ה וּבֵֽית־אֵ֖ל וּבְנֹתֶֽיהָ׃
+TOK: 0:וּבְנֵ֥י 1:בִנְיָמִ֖ן 2:מִגָּ֑בַע 3:מִכְמָ֣שׂ 4:וְעַיָּ֔ה 5:וּבֵֽית־ 6:אֵ֖ל 7:וּבְנֹתֶֽיהָ׃
+EN: The descendants of Benjamin from Geba lived in Michmash, Aija, and Bethel with its villages;
+g 0 = The descendants
+g 1 = of Benjamin
+g 2 = from Geba
+g 3 = in Michmash
+g 4 = Aija
+g 5 6 = and Bethel
+g 7 = with its villages
+t lived = English supplies the verb of residence for the locations.
+
+@ 11:32
+HE: עֲנָת֥וֹת נֹ֖ב עֲנָֽנְיָֽה׃
+TOK: 0:עֲנָת֥וֹת 1:נֹ֖ב 2:עֲנָֽנְיָֽה׃
+EN: in Anathoth, Nob, Ananiah,
+g 0 = in Anathoth
+g 1 = Nob
+g 2 = Ananiah
+
+@ 11:33
+HE: חָצ֥וֹר׀ רָמָ֖ה גִּתָּֽיִם׃
+TOK: 0:חָצ֥וֹר׀ 1:רָמָ֖ה 2:גִּתָּֽיִם׃
+EN: Hazor, Ramah, Gittaim,
+g 0 = Hazor
+g 1 = Ramah
+g 2 = Gittaim
+
+@ 11:34
+HE: חָדִ֥יד צְבֹעִ֖ים נְבַלָּֽט׃
+TOK: 0:חָדִ֥יד 1:צְבֹעִ֖ים 2:נְבַלָּֽט׃
+EN: Hadid, Zeboim, Neballat,
+g 0 = Hadid
+g 1 = Zeboim
+g 2 = Neballat
+
+@ 11:35
+HE: לֹ֥ד וְאוֹנ֖וֹ גֵּ֥י הַחֲרָשִֽׁים׃
+TOK: 0:לֹ֥ד 1:וְאוֹנ֖וֹ 2:גֵּ֥י 3:הַחֲרָשִֽׁים׃
+EN: Lod, and#0 Ono; and#1 in the#0 Valley of the#1 Craftsmen.
+g 0 = Lod
+g 1 = and#0 Ono
+g 2 3 = in the Valley of the Craftsmen
+t and#1 = English supplies a connector before the final location.
+
+@ 11:36
+HE: וּמִן־הַלְוִיִּ֔ם מַחְלְק֥וֹת יְהוּדָ֖ה לְבִנְיָמִֽין׃
+TOK: 0:וּמִן־ 1:הַלְוִיִּ֔ם 2:מַחְלְק֥וֹת 3:יְהוּדָ֖ה 4:לְבִנְיָמִֽין׃
+EN: And some divisions of#0 the Levites of#1 Judah settled in Benjamin.
+g 0 = And some
+g 1 = of#0 the Levites
+g 2 = divisions
+g 3 = of#1 Judah
+g 4 = in Benjamin
+t settled = English supplies the verb of relocation.

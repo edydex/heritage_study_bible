@@ -1,0 +1,501 @@
+# Old Testament BSB review: Isaiah 65
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 65:1
+HE: נִדְרַ֙שְׁתִּי֙ לְל֣וֹא שָׁאָ֔לוּ נִמְצֵ֖אתִי לְלֹ֣א בִקְשֻׁ֑נִי אָמַ֙רְתִּי֙ הִנֵּ֣נִי הִנֵּ֔נִי אֶל־גּ֖וֹי לֹֽא־קֹרָ֥א בִשְׁמִֽי׃
+TOK: 0:נִדְרַ֙שְׁתִּי֙ 1:לְל֣וֹא 2:שָׁאָ֔לוּ 3:נִמְצֵ֖אתִי 4:לְלֹ֣א 5:בִקְשֻׁ֑נִי 6:אָמַ֙רְתִּי֙ 7:הִנֵּ֣נִי 8:הִנֵּ֔נִי 9:אֶל־ 10:גּ֖וֹי 11:לֹֽא־ 12:קֹרָ֥א 13:בִשְׁמִֽי׃
+EN: “I#0 revealed Myself to those#0 who#0 did#0 not#0 ask for Me#0; I#1 was found by those#1 who#1 did#1 not#1 seek Me#1. To a nation that did#2 not#2 call My name, I#2 said, ‘Here#0 I#3 am#0! Here#1 I#4 am#1!’
+g 0 = I#0 revealed Myself
+g 1 = to those who did not
+g 2 = ask for Me
+g 3 = I#1 was found
+g 4 = by those who did not
+g 5 = seek Me
+g 6 = I#2 said
+g 7 = Here#0 I am
+g 8 = Here#1 I am
+g 9 = To
+g 10 = a nation
+g 11 = that did not
+g 12 = call
+g 13 = My name
+
+@ 65:2
+HE: פֵּרַ֧שְׂתִּי יָדַ֛י כָּל־הַיּ֖וֹם אֶל־עַ֣ם סוֹרֵ֑ר הַהֹלְכִים֙ הַדֶּ֣רֶךְ לֹא־ט֔וֹב אַחַ֖ר מַחְשְׁבֹתֵיהֶֽם׃
+TOK: 0:פֵּרַ֧שְׂתִּי 1:יָדַ֛י 2:כָּל־ 3:הַיּ֖וֹם 4:אֶל־ 5:עַ֣ם 6:סוֹרֵ֑ר 7:הַהֹלְכִים֙ 8:הַדֶּ֣רֶךְ 9:לֹא־ 10:ט֔וֹב 11:אַחַ֖ר 12:מַחְשְׁבֹתֵיהֶֽם׃
+EN: All day long I have held out My hands to an obstinate people who#0 walk in the wrong path, who#1 follow their own imaginations,
+g 0 = I have held out
+g 1 = My hands
+g 4 = to
+g 5 = people
+g 6 = an obstinate
+g 7 = who#0 walk
+g 11 = who#1 follow
+g 12 = their own imaginations
+g 2 3 = All day long
+g 8 = in the + path
+g 9 10 = wrong
+
+@ 65:3
+HE: הָעָ֗ם הַמַּכְעִיסִ֥ים אוֹתִ֛י עַל־פָּנַ֖י תָּמִ֑יד זֹֽבְחִים֙ בַּגַּנּ֔וֹת וּֽמְקַטְּרִ֖ים עַל־הַלְּבֵנִֽים׃
+TOK: 0:הָעָ֗ם 1:הַמַּכְעִיסִ֥ים 2:אוֹתִ֛י 3:עַל־ 4:פָּנַ֖י 5:תָּמִ֑יד 6:זֹֽבְחִים֙ 7:בַּגַּנּ֔וֹת 8:וּֽמְקַטְּרִ֖ים 9:עַל־ 10:הַלְּבֵנִֽים׃
+EN: to#0 a people who continually provoke Me to#1 My face, sacrificing in the gardens and burning incense on altars of brick,
+g 0 = to#0 a people
+g 3 = to#1
+g 4 = My face
+g 6 = sacrificing
+g 7 = in the gardens
+g 8 = and burning incense
+g 9 = on
+g 1 = who + provoke
+g 2 = Me
+g 5 = continually
+g 10 = of brick
+t altars = BSB makes the function of the bricks explicit
+
+@ 65:4
+HE: הַיֹּֽשְׁבִים֙ בַּקְּבָרִ֔ים וּבַנְּצוּרִ֖ים יָלִ֑ינוּ הָאֹֽכְלִים֙ בְּשַׂ֣ר הַחֲזִ֔יר ופרק פִּגֻּלִ֖ים כְּלֵיהֶֽם׃
+TOK: 0:הַיֹּֽשְׁבִים֙ 1:בַּקְּבָרִ֔ים 2:וּבַנְּצוּרִ֖ים 3:יָלִ֑ינוּ 4:הָאֹֽכְלִים֙ 5:בְּשַׂ֣ר 6:הַחֲזִ֔יר 7:ופרק 8:פִּגֻּלִ֖ים 9:כְּלֵיהֶֽם׃
+EN: sitting among the#0 graves, spending nights in secret places, eating the#1 meat of pigs and polluted broth from their bowls.
+g 0 = sitting
+g 1 = among the graves
+g 2 = in secret places
+g 3 = spending nights
+g 4 = eating
+g 5 = the#1 meat
+g 6 = of pigs
+g 9 = from their bowls
+g 7 = and + broth
+g 8 = polluted
+
+@ 65:5
+HE: הָאֹֽמְרִים֙ קְרַ֣ב אֵלֶ֔יךָ אַל־תִּגַּשׁ־בִּ֖י כִּ֣י קְדַשְׁתִּ֑יךָ אֵ֚לֶּה עָשָׁ֣ן בְּאַפִּ֔י אֵ֥שׁ יֹקֶ֖דֶת כָּל־הַיּֽוֹם׃
+TOK: 0:הָאֹֽמְרִים֙ 1:קְרַ֣ב 2:אֵלֶ֔יךָ 3:אַל־ 4:תִּגַּשׁ־ 5:בִּ֖י 6:כִּ֣י 7:קְדַשְׁתִּ֑יךָ 8:אֵ֚לֶּה 9:עָשָׁ֣ן 10:בְּאַפִּ֔י 11:אֵ֥שׁ 12:יֹקֶ֖דֶת 13:כָּל־ 14:הַיּֽוֹם׃
+EN: They say, ‘Keep to yourself; do not come near me, for I am holier than you!’ Such people are smoke in My nostrils, a fire that burns all day long.
+g 0 = They say
+g 1 = Keep
+g 2 = to yourself
+g 3 = do not
+g 4 = come near
+g 5 = me
+g 6 = for
+g 7 = I am holier than you
+g 8 = Such people
+g 9 = smoke
+g 10 = in My nostrils
+g 11 = a fire
+g 12 = that burns
+g 13 14 = all day long
+t are = supplied copula before smoke
+
+@ 65:6
+HE: הִנֵּ֥ה כְתוּבָ֖ה לְפָנָ֑י לֹ֤א אֶחֱשֶׂה֙ כִּ֣י אִם־שִׁלַּ֔מְתִּי וְשִׁלַּמְתִּ֖י עַל־חֵיקָֽם׃
+TOK: 0:הִנֵּ֥ה 1:כְתוּבָ֖ה 2:לְפָנָ֑י 3:לֹ֤א 4:אֶחֱשֶׂה֙ 5:כִּ֣י 6:אִם־ 7:שִׁלַּ֔מְתִּי 8:וְשִׁלַּמְתִּ֖י 9:עַל־ 10:חֵיקָֽם׃
+EN: Behold, it#0 is written before Me: I#0 will#0 not keep silent, but I#1 will#1 repay; I#2 will#2 pay it#1 back into their laps,
+g 0 = Behold
+g 1 = it#0 is written
+g 2 = before Me
+g 3 = I#0 will not
+g 4 = keep silent
+g 7 = I#1 will repay
+g 8 = I#2 will pay it back
+g 9 = into
+g 10 = their laps
+g 5 6 = but
+
+@ 65:7
+HE: עֲ֠וֺנֹתֵיכֶם וַעֲוֺנֹ֨ת אֲבוֹתֵיכֶ֤ם יַחְדָּו֙ אָמַ֣ר יְהוָ֔ה אֲשֶׁ֤ר קִטְּרוּ֙ עַל־הֶ֣הָרִ֔ים וְעַל־הַגְּבָע֖וֹת חֵרְפ֑וּנִי וּמַדֹּתִ֧י פְעֻלָּתָ֛ם רִֽאשֹׁנָ֖ה על־חֵיקָֽם׃
+TOK: 0:עֲ֠וֺנֹתֵיכֶם 1:וַעֲוֺנֹ֨ת 2:אֲבוֹתֵיכֶ֤ם 3:יַחְדָּו֙ 4:אָמַ֣ר 5:יְהוָ֔ה 6:אֲשֶׁ֤ר 7:קִטְּרוּ֙ 8:עַל־ 9:הֶ֣הָרִ֔ים 10:וְעַל־ 11:הַגְּבָע֖וֹת 12:חֵרְפ֑וּנִי 13:וּמַדֹּתִ֧י 14:פְעֻלָּתָ֛ם 15:רִֽאשֹׁנָ֖ה 16:על־ 17:חֵיקָֽם׃
+EN: both for#0 your#0 iniquities and#0 for#1 those of your#1 fathers,” says the#0 LORD. “Because they burned incense on#0 the#1 mountains and#1 scorned Me on#1 the#2 hills, I will measure into their#0 laps full payment for#2 their#1 former deeds.”
+g 0 = for#0 your iniquities
+g 1 = and#0 for those
+g 2 = of your fathers
+g 3 = both
+g 4 = says
+g 5 = the#0 LORD
+g 6 = Because
+g 7 = they burned incense
+g 8 = on#0
+g 9 = the#1 mountains
+g 10 = on#1
+g 11 = the#2 hills
+g 13 = I will measure
+g 12 = and#1 scorned Me
+g 14 = their#1 + deeds
+g 15 = former
+g 16 = into
+g 17 = their#0 laps
+t full payment for = English makes the repaying action explicit
+
+@ 65:8
+HE: כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה כַּאֲשֶׁ֨ר יִמָּצֵ֤א הַתִּירוֹשׁ֙ בָּֽאֶשְׁכּ֔וֹל וְאָמַר֙ אַל־תַּשְׁחִיתֵ֔הוּ כִּ֥י בְרָכָ֖ה בּ֑וֹ כֵּ֤ן אֶֽעֱשֶׂה֙ לְמַ֣עַן עֲבָדַ֔י לְבִלְתִּ֖י הַֽשְׁחִ֥ית הַכֹּֽל׃
+TOK: 0:כֹּ֣ה׀ 1:אָמַ֣ר 2:יְהוָ֗ה 3:כַּאֲשֶׁ֨ר 4:יִמָּצֵ֤א 5:הַתִּירוֹשׁ֙ 6:בָּֽאֶשְׁכּ֔וֹל 7:וְאָמַר֙ 8:אַל־ 9:תַּשְׁחִיתֵ֔הוּ 10:כִּ֥י 11:בְרָכָ֖ה 12:בּ֑וֹ 13:כֵּ֤ן 14:אֶֽעֱשֶׂה֙ 15:לְמַ֣עַן 16:עֲבָדַ֔י 17:לְבִלְתִּ֖י 18:הַֽשְׁחִ֥ית 19:הַכֹּֽל׃
+EN: This is#0 what the#0 LORD says:  “As the#1 new wine is#1 found in a#0 cluster of#0 grapes, and men say, ‘Do not#0 destroy#0 it#0, for it#1 contains a#1 blessing,’ so I#0 will#0 act on behalf of#1 My servants; I#1 will#1 not#1 destroy#1 them all.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = As
+g 4 = is#1 found
+g 5 = the#1 new wine
+g 6 = in a cluster of grapes
+g 8 = Do not
+g 9 = destroy#0 it
+g 10 = for
+g 11 = a#1 blessing
+g 12 = it#1 contains
+g 13 = so
+g 14 = I#0 will act
+g 15 = on behalf
+g 16 = of#1 My servants
+g 17 = I#1 will not
+g 18 = destroy#1 them
+g 19 = all
+g 7 = and + say
+t men = generic speaking subject supplied in English
+
+@ 65:9
+HE: וְהוֹצֵאתִ֤י מִֽיַּעֲקֹב֙ זֶ֔רַע וּמִיהוּדָ֖ה יוֹרֵ֣שׁ הָרָ֑י וִירֵשׁ֣וּהָ בְחִירַ֔י וַעֲבָדַ֖י יִשְׁכְּנוּ־שָֽׁמָּה׃
+TOK: 0:וְהוֹצֵאתִ֤י 1:מִֽיַּעֲקֹב֙ 2:זֶ֔רַע 3:וּמִיהוּדָ֖ה 4:יוֹרֵ֣שׁ 5:הָרָ֑י 6:וִירֵשׁ֣וּהָ 7:בְחִירַ֔י 8:וַעֲבָדַ֖י 9:יִשְׁכְּנוּ־ 10:שָֽׁמָּה׃
+EN: And I will#0 bring forth descendants from#0 Jacob, and#0 heirs from#1 Judah; My#0 elect will#1 possess My#1 mountains, and#1 My#2 servants will#2 dwell there.
+g 0 = And I will bring forth
+g 1 = from#0 Jacob
+g 2 = descendants
+g 5 = My#1 mountains
+g 6 = will#1 possess
+g 7 = My#0 elect
+g 8 = and#1 My servants
+g 9 = will#2 dwell
+g 10 = there
+g 3 = and#0 + from#1 Judah
+g 4 = heirs
+
+@ 65:10
+HE: וְהָיָ֤ה הַשָּׁרוֹן֙ לִנְוֵה־צֹ֔אן וְעֵ֥מֶק עָכ֖וֹר לְרֵ֣בֶץ בָּקָ֑ר לְעַמִּ֖י אֲשֶׁ֥ר דְּרָשֽׁוּנִי׃
+TOK: 0:וְהָיָ֤ה 1:הַשָּׁרוֹן֙ 2:לִנְוֵה־ 3:צֹ֔אן 4:וְעֵ֥מֶק 5:עָכ֖וֹר 6:לְרֵ֣בֶץ 7:בָּקָ֑ר 8:לְעַמִּ֖י 9:אֲשֶׁ֥ר 10:דְּרָשֽׁוּנִי׃
+EN: Sharon will become a#0 pasture for#0 flocks, and the Valley of Achor a#1 resting place for#1 herds, for#2 My people who seek Me.
+g 0 = will become
+g 1 = Sharon
+g 2 = a#0 pasture
+g 3 = for#0 flocks
+g 4 = and the Valley
+g 5 = of Achor
+g 6 = a#1 resting place
+g 7 = for#1 herds
+g 8 = for#2 My people
+g 9 = who
+g 10 = seek Me
+
+@ 65:11
+HE: וְאַתֶּם֙ עֹזְבֵ֣י יְהוָ֔ה הַשְּׁכֵחִ֖ים אֶת־הַ֣ר קָדְשִׁ֑י הַֽעֹרְכִ֤ים לַגַּד֙ שֻׁלְחָ֔ן וְהַֽמְמַלְאִ֖ים לַמְנִ֥י מִמְסָֽךְ׃
+TOK: 0:וְאַתֶּם֙ 1:עֹזְבֵ֣י 2:יְהוָ֔ה 3:הַשְּׁכֵחִ֖ים 4:אֶת־ 5:הַ֣ר 6:קָדְשִׁ֑י 7:הַֽעֹרְכִ֤ים 8:לַגַּד֙ 9:שֻׁלְחָ֔ן 10:וְהַֽמְמַלְאִ֖ים 11:לַמְנִ֥י 12:מִמְסָֽךְ׃
+EN: But you who#0 forsake the LORD, who#1 forget My holy mountain, who#2 set a table for#0 Fortune and fill bowls of mixed wine for#1 Destiny,
+g 0 = But you
+g 1 = who#0 forsake
+g 2 = the LORD
+g 3 = who#1 forget
+g 5 = mountain
+g 6 = My holy
+g 7 = who#2 set
+g 8 = for#0 Fortune
+g 9 = a table
+g 10 = and fill
+g 11 = for#1 Destiny
+g 12 = bowls of mixed wine
+s 4 = object marker without separate English wording
+
+@ 65:12
+HE: וּמָנִ֨יתִי אֶתְכֶ֜ם לַחֶ֗רֶב וְכֻלְּכֶם֙ לַטֶּ֣בַח תִּכְרָ֔עוּ יַ֤עַן קָרָ֙אתִי֙ וְלֹ֣א עֲנִיתֶ֔ם דִּבַּ֖רְתִּי וְלֹ֣א שְׁמַעְתֶּ֑ם וַתַּעֲשׂ֤וּ הָרַע֙ בְּעֵינַ֔י וּבַאֲשֶׁ֥ר לֹֽא־חָפַ֖צְתִּי בְּחַרְתֶּֽם׃
+TOK: 0:וּמָנִ֨יתִי 1:אֶתְכֶ֜ם 2:לַחֶ֗רֶב 3:וְכֻלְּכֶם֙ 4:לַטֶּ֣בַח 5:תִּכְרָ֔עוּ 6:יַ֤עַן 7:קָרָ֙אתִי֙ 8:וְלֹ֣א 9:עֲנִיתֶ֔ם 10:דִּבַּ֖רְתִּי 11:וְלֹ֣א 12:שְׁמַעְתֶּ֑ם 13:וַתַּעֲשׂ֤וּ 14:הָרַע֙ 15:בְּעֵינַ֔י 16:וּבַאֲשֶׁ֥ר 17:לֹֽא־ 18:חָפַ֖צְתִּי 19:בְּחַרְתֶּֽם׃
+EN: I#0 will#0 destine you#0 for the sword, and#0 you#1 will#1 all kneel down to be slaughtered, because I#1 called and#1 you#2 did#0 not#0 answer, I#2 spoke and#2 you#3 did#1 not#1 listen; you#4 did#2 evil in#0 My sight and#3 chose that in#1 which I#3 did#3 not#2 delight.”
+g 0 = I#0 will destine
+g 1 = you#0
+g 2 = for the sword
+g 4 = to be slaughtered
+g 6 = because
+g 7 = I#1 called
+g 8 = and#1 you did not
+g 9 = answer
+g 10 = I#2 spoke
+g 11 = and#2 you did not
+g 12 = listen
+g 13 = you#4 did
+g 14 = evil
+g 15 = in#0 My sight
+g 17 = I#3 did not
+g 18 = delight
+g 3 = and#0 + all
+g 5 = you#1 will + kneel down
+g 16 = and#3 + that in which
+g 19 = chose
+
+@ 65:13
+HE: לָכֵ֞ן כֹּה־אָמַ֣ר׀ אֲדֹנָ֣י יְהוִ֗ה הִנֵּ֨ה עֲבָדַ֤י׀ יֹאכֵ֙לוּ֙ וְאַתֶּ֣ם תִּרְעָ֔בוּ הִנֵּ֧ה עֲבָדַ֛י יִשְׁתּ֖וּ וְאַתֶּ֣ם תִּצְמָ֑אוּ הִנֵּ֧ה עֲבָדַ֛י יִשְׂמָ֖חוּ וְאַתֶּ֥ם תֵּבֹֽשׁוּ׃
+TOK: 0:לָכֵ֞ן 1:כֹּה־ 2:אָמַ֣ר׀ 3:אֲדֹנָ֣י 4:יְהוִ֗ה 5:הִנֵּ֨ה 6:עֲבָדַ֤י׀ 7:יֹאכֵ֙לוּ֙ 8:וְאַתֶּ֣ם 9:תִּרְעָ֔בוּ 10:הִנֵּ֧ה 11:עֲבָדַ֛י 12:יִשְׁתּ֖וּ 13:וְאַתֶּ֣ם 14:תִּצְמָ֑אוּ 15:הִנֵּ֧ה 16:עֲבָדַ֛י 17:יִשְׂמָ֖חוּ 18:וְאַתֶּ֥ם 19:תֵּבֹֽשׁוּ׃
+EN: Therefore this is what the Lord GOD says:  “My#0 servants#0 will#0 eat, but#0 you#0 will#1 go#0 hungry; My#1 servants#1 will#2 drink, but#1 you#1 will#3 go#1 thirsty; My#2 servants#2 will#4 rejoice, but#2 you#2 will#5 be put to shame.
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the Lord
+g 4 = GOD
+g 6 = My#0 servants
+g 7 = will#0 eat
+g 8 = but#0 you
+g 9 = will#1 go hungry
+g 11 = My#1 servants
+g 12 = will#2 drink
+g 13 = but#1 you
+g 14 = will#3 go thirsty
+g 16 = My#2 servants
+g 17 = will#4 rejoice
+g 18 = but#2 you
+g 19 = will#5 be put to shame
+s 5 = first attention particle implicit in the comparison
+s 10 = repeated attention particle implicit in the comparison
+s 15 = repeated attention particle implicit in the comparison
+
+@ 65:14
+HE: הִנֵּ֧ה עֲבָדַ֛י יָרֹ֖נּוּ מִטּ֣וּב לֵ֑ב וְאַתֶּ֤ם תִּצְעֲקוּ֙ מִכְּאֵ֣ב לֵ֔ב וּמִשֵּׁ֥בֶר ר֖וּחַ תְּיֵלִֽילוּ׃
+TOK: 0:הִנֵּ֧ה 1:עֲבָדַ֛י 2:יָרֹ֖נּוּ 3:מִטּ֣וּב 4:לֵ֑ב 5:וְאַתֶּ֤ם 6:תִּצְעֲקוּ֙ 7:מִכְּאֵ֣ב 8:לֵ֔ב 9:וּמִשֵּׁ֥בֶר 10:ר֖וּחַ 11:תְּיֵלִֽילוּ׃
+EN: My servants will#0 shout for joy with#0 a#0 glad heart#0, but you will#1 cry out with#1 a#1 heavy heart#1 and wail with#2 a#2 broken spirit.
+g 1 = My servants
+g 2 = will#0 shout for joy
+g 3 = with#0 a glad
+g 4 = heart#0
+g 5 = but you
+g 6 = will#1 cry out
+g 7 = with#1 a heavy
+g 8 = heart#1
+g 10 = spirit
+g 9 = and + with#2 a broken
+g 11 = wail
+s 0 = attention particle implicit before the first prediction
+
+@ 65:15
+HE: וְהִנַּחְתֶּ֨ם שִׁמְכֶ֤ם לִשְׁבוּעָה֙ לִבְחִירַ֔י וֶהֱמִיתְ֖ךָ אֲדֹנָ֣י יְהוִ֑ה וְלַעֲבָדָ֥יו יִקְרָ֖א שֵׁ֥ם אַחֵֽר׃
+TOK: 0:וְהִנַּחְתֶּ֨ם 1:שִׁמְכֶ֤ם 2:לִשְׁבוּעָה֙ 3:לִבְחִירַ֔י 4:וֶהֱמִיתְ֖ךָ 5:אֲדֹנָ֣י 6:יְהוִ֑ה 7:וְלַעֲבָדָ֥יו 8:יִקְרָ֖א 9:שֵׁ֥ם 10:אַחֵֽר׃
+EN: You will#0 leave behind your name#0 as a curse for My chosen ones, and the Lord GOD will#1 slay you; but to His servants He will#2 give another name#1.
+g 0 = You will leave behind
+g 1 = your name
+g 2 = as a curse
+g 3 = for My chosen ones
+g 4 = and + will#1 slay you
+g 5 = the Lord
+g 6 = GOD
+g 7 = but to His servants
+g 8 = He will give
+g 9 = name#1
+g 10 = another
+
+@ 65:16
+HE: אֲשֶׁ֨ר הַמִּתְבָּרֵ֜ךְ בָּאָ֗רֶץ יִתְבָּרֵךְ֙ בֵּאלֹהֵ֣י אָמֵ֔ן וְהַנִּשְׁבָּ֣ע בָּאָ֔רֶץ יִשָּׁבַ֖ע בֵּאלֹהֵ֣י אָמֵ֑ן כִּ֣י נִשְׁכְּח֗וּ הַצָּרוֹת֙ הָרִ֣אשֹׁנ֔וֹת וְכִ֥י נִסְתְּר֖וּ מֵעֵינָֽי׃
+TOK: 0:אֲשֶׁ֨ר 1:הַמִּתְבָּרֵ֜ךְ 2:בָּאָ֗רֶץ 3:יִתְבָּרֵךְ֙ 4:בֵּאלֹהֵ֣י 5:אָמֵ֔ן 6:וְהַנִּשְׁבָּ֣ע 7:בָּאָ֔רֶץ 8:יִשָּׁבַ֖ע 9:בֵּאלֹהֵ֣י 10:אָמֵ֑ן 11:כִּ֣י 12:נִשְׁכְּח֗וּ 13:הַצָּרוֹת֙ 14:הָרִ֣אשֹׁנ֔וֹת 15:וְכִ֥י 16:נִסְתְּר֖וּ 17:מֵעֵינָֽי׃
+EN: Whoever invokes a blessing in#0 the#0 land#0 will#0 do so by#0 the#1 God#0 of#0 truth#0, and#0 whoever takes an oath in#1 the#2 land#1 will#1 swear by#1 the#3 God#1 of#1 truth#1. For the#4 former troubles will#2 be forgotten and#1 hidden from My sight.
+g 0 = Whoever
+g 1 = invokes a blessing
+g 2 = in#0 the land
+g 4 = by#0 the God
+g 5 = of#0 truth
+g 6 = and#0 whoever takes an oath
+g 7 = in#1 the land
+g 8 = will#1 swear
+g 9 = by#1 the God
+g 10 = of#1 truth
+g 11 = For
+g 12 = will#2 be forgotten
+g 13 = troubles
+g 14 = the#4 former
+g 17 = from My sight
+g 3 = will#0 do so
+g 15 = and#1
+g 16 = hidden
+
+@ 65:17
+HE: כִּֽי־הִנְנִ֥י בוֹרֵ֛א שָׁמַ֥יִם חֲדָשִׁ֖ים וָאָ֣רֶץ חֲדָשָׁ֑ה וְלֹ֤א תִזָּכַ֙רְנָה֙ הָרִ֣אשֹׁנ֔וֹת וְלֹ֥א תַעֲלֶ֖ינָה עַל־לֵֽב׃
+TOK: 0:כִּֽי־ 1:הִנְנִ֥י 2:בוֹרֵ֛א 3:שָׁמַ֥יִם 4:חֲדָשִׁ֖ים 5:וָאָ֣רֶץ 6:חֲדָשָׁ֑ה 7:וְלֹ֤א 8:תִזָּכַ֙רְנָה֙ 9:הָרִ֣אשֹׁנ֔וֹת 10:וְלֹ֥א 11:תַעֲלֶ֖ינָה 12:עַל־ 13:לֵֽב׃
+EN: For behold, I will#0 create new#0 heavens and a new#1 earth. The former things will#1 not be remembered, nor will#2 they come to mind.
+g 0 = For
+g 1 = behold
+g 2 = I will create
+g 3 = heavens
+g 4 = new#0
+g 5 = and + earth
+g 6 = a new
+g 7 = will#1 not
+g 8 = be remembered
+g 9 = The former things
+g 10 = nor
+g 11 = will#2 they come
+g 12 = to
+g 13 = mind
+
+@ 65:18
+HE: כִּֽי־אִם־שִׂ֤ישׂוּ וְגִ֙ילוּ֙ עֲדֵי־עַ֔ד אֲשֶׁ֖ר אֲנִ֣י בוֹרֵ֑א כִּי֩ הִנְנִ֨י בוֹרֵ֧א אֶת־יְרוּשָׁלִַ֛ם גִּילָ֖ה וְעַמָּ֥הּ מָשֽׂוֹשׂ׃
+TOK: 0:כִּֽי־ 1:אִם־ 2:שִׂ֤ישׂוּ 3:וְגִ֙ילוּ֙ 4:עֲדֵי־ 5:עַ֔ד 6:אֲשֶׁ֖ר 7:אֲנִ֣י 8:בוֹרֵ֑א 9:כִּי֩ 10:הִנְנִ֨י 11:בוֹרֵ֧א 12:אֶת־ 13:יְרוּשָׁלִַ֛ם 14:גִּילָ֖ה 15:וְעַמָּ֥הּ 16:מָשֽׂוֹשׂ׃
+EN: But be#0 glad and#0 rejoice forever in what I#0 create#0; for I#1 will create#1 Jerusalem to#0 be#1 a#0 joy and#1 its people to#1 be#2 a#1 delight.
+g 3 = and#0 rejoice
+g 6 = in what
+g 7 = I#0
+g 8 = create#0
+g 9 = for
+g 11 = I#1 will create
+g 13 = Jerusalem
+g 14 = to#0 be a joy
+g 15 = and#1 its people
+g 16 = to#1 be a delight
+g 0 1 = But
+g 2 = be#0 glad
+g 4 5 = forever
+s 10 = attention particle implicit in the renewed cause
+s 12 = object marker without separate English wording
+
+@ 65:19
+HE: וְגַלְתִּ֥י בִירוּשָׁלִַ֖ם וְשַׂשְׂתִּ֣י בְעַמִּ֑י וְלֹֽא־יִשָּׁמַ֥ע בָּהּ֙ ע֔וֹד ק֥וֹל בְּכִ֖י וְק֥וֹל זְעָקָֽה׃
+TOK: 0:וְגַלְתִּ֥י 1:בִירוּשָׁלִַ֖ם 2:וְשַׂשְׂתִּ֣י 3:בְעַמִּ֑י 4:וְלֹֽא־ 5:יִשָּׁמַ֥ע 6:בָּהּ֙ 7:ע֔וֹד 8:ק֥וֹל 9:בְּכִ֖י 10:וְק֥וֹל 11:זְעָקָֽה׃
+EN: I will#0 rejoice in#0 Jerusalem and#0 take delight in#1 My people. The sounds of weeping and#1 crying will#1 no longer be heard in#2 her.
+g 0 = I will rejoice
+g 1 = in#0 Jerusalem
+g 2 = and#0 take delight
+g 3 = in#1 My people
+g 4 = will#1 no
+g 5 = be heard
+g 6 = in#2 her
+g 7 = longer
+g 8 = The sounds
+g 9 = of weeping
+g 10 = and#1
+g 11 = crying
+
+@ 65:20
+HE: לֹא־יִֽהְיֶ֨ה מִשָּׁ֜ם ע֗וֹד ע֤וּל יָמִים֙ וְזָקֵ֔ן אֲשֶׁ֥ר לֹֽא־יְמַלֵּ֖א אֶת־יָמָ֑יו כִּ֣י הַנַּ֗עַר בֶּן־מֵאָ֤ה שָׁנָה֙ יָמ֔וּת וְהַ֣חוֹטֶ֔א בֶּן־מֵאָ֥ה שָׁנָ֖ה יְקֻלָּֽל׃
+TOK: 0:לֹא־ 1:יִֽהְיֶ֨ה 2:מִשָּׁ֜ם 3:ע֗וֹד 4:ע֤וּל 5:יָמִים֙ 6:וְזָקֵ֔ן 7:אֲשֶׁ֥ר 8:לֹֽא־ 9:יְמַלֵּ֖א 10:אֶת־ 11:יָמָ֑יו 12:כִּ֣י 13:הַנַּ֗עַר 14:בֶּן־ 15:מֵאָ֤ה 16:שָׁנָה֙ 17:יָמ֔וּת 18:וְהַ֣חוֹטֶ֔א 19:בֶּן־ 20:מֵאָ֥ה 21:שָׁנָ֖ה 22:יְקֻלָּֽל׃
+EN: No longer will#0 a#0 nursing infant live#0 but a#1 few days, or an old man fail to#0 live#1 out his years#0. For the youth will#1 die at a#2 hundred#0 years#1, and he who fails to#1 reach a#3 hundred#1 will#2 be considered accursed.
+g 0 = No
+g 3 = longer
+g 5 = but a few days
+g 6 = or an old man
+g 8 = fail
+g 9 = to#0 live out
+g 11 = his years
+g 12 = For
+g 13 = the youth
+g 17 = will#1 die
+g 22 = will#2 be considered accursed
+g 1 = will#0 + live#0
+g 4 = a#0 nursing infant
+s 7 = Hebrew relative is conveyed by the BSB syntax
+g 14 15 16 = at a hundred years
+g 18 = and he who fails to reach
+g 19 20 21 = a#3 hundred
+s 2 = source location remains implicit in this description
+s 10 = object marker without separate English wording
+
+@ 65:21
+HE: וּבָנ֥וּ בָתִּ֖ים וְיָשָׁ֑בוּ וְנָטְע֣וּ כְרָמִ֔ים וְאָכְל֖וּ פִּרְיָֽם׃
+TOK: 0:וּבָנ֥וּ 1:בָתִּ֖ים 2:וְיָשָׁ֑בוּ 3:וְנָטְע֣וּ 4:כְרָמִ֔ים 5:וְאָכְל֖וּ 6:פִּרְיָֽם׃
+EN: They will#0 build houses and#0 dwell in them; they will#1 plant vineyards and#1 eat their fruit.
+g 0 = They will build
+g 1 = houses
+g 2 = and#0 dwell in them
+g 3 = they will plant
+g 4 = vineyards
+g 5 = and#1 eat
+g 6 = their fruit
+
+@ 65:22
+HE: לֹ֤א יִבְנוּ֙ וְאַחֵ֣ר יֵשֵׁ֔ב לֹ֥א יִטְּע֖וּ וְאַחֵ֣ר יֹאכֵ֑ל כִּֽי־כִימֵ֤י הָעֵץ֙ יְמֵ֣י עַמִּ֔י וּמַעֲשֵׂ֥ה יְדֵיהֶ֖ם יְבַלּ֥וּ בְחִירָֽי׃
+TOK: 0:לֹ֤א 1:יִבְנוּ֙ 2:וְאַחֵ֣ר 3:יֵשֵׁ֔ב 4:לֹ֥א 5:יִטְּע֖וּ 6:וְאַחֵ֣ר 7:יֹאכֵ֑ל 8:כִּֽי־ 9:כִימֵ֤י 10:הָעֵץ֙ 11:יְמֵ֣י 12:עַמִּ֔י 13:וּמַעֲשֵׂ֥ה 14:יְדֵיהֶ֖ם 15:יְבַלּ֥וּ 16:בְחִירָֽי׃
+EN: No longer will#0 they build houses for#0 others#0 to#0 inhabit, nor plant for#1 others#1 to#1 eat. For as is the#0 lifetime of#0 a tree, so will#1 be the#1 days of#1 My#0 people, and My#1 chosen ones will#2 fully enjoy the#2 work of#2 their hands.
+g 0 = No longer
+g 2 = for#0 others
+g 3 = to#0 inhabit
+g 4 = nor
+g 5 = plant
+g 6 = for#1 others
+g 7 = to#1 eat
+g 8 = For
+g 10 = of#0 a tree
+g 12 = of#1 My people
+g 13 = and + the#2 work
+g 14 = of#2 their hands
+g 15 = will#2 fully enjoy
+g 16 = My#1 chosen ones
+g 1 = will#0 they build
+g 9 = as + the#0 lifetime
+g 11 = the#1 days
+t houses = English supplies the object from the preceding verse
+t is = supplied copula in the first comparison
+t so will be = supplied counterpart for the second comparative clause
+
+@ 65:23
+HE: לֹ֤א יִֽיגְעוּ֙ לָרִ֔יק וְלֹ֥א יֵלְד֖וּ לַבֶּהָלָ֑ה כִּ֣י זֶ֜רַע בְּרוּכֵ֤י יְהוָה֙ הֵ֔מָּה וְצֶאֱצָאֵיהֶ֖ם אִתָּֽם׃
+TOK: 0:לֹ֤א 1:יִֽיגְעוּ֙ 2:לָרִ֔יק 3:וְלֹ֥א 4:יֵלְד֖וּ 5:לַבֶּהָלָ֑ה 6:כִּ֣י 7:זֶ֜רַע 8:בְּרוּכֵ֤י 9:יְהוָה֙ 10:הֵ֔מָּה 11:וְצֶאֱצָאֵיהֶ֖ם 12:אִתָּֽם׃
+EN: They will#0 not labor in vain or bear children doomed to disaster; for they#0 will#1 be a people blessed by the LORD— they#1 and their descendants with them.
+g 0 = They will not
+g 1 = labor
+g 2 = in vain
+g 3 = or
+g 4 = bear children
+g 5 = doomed to disaster
+g 6 = for
+g 8 = blessed
+g 9 = by the LORD
+g 10 = they#0
+g 12 = with them
+g 7 = a people
+g 11 = and their descendants
+t will#1 be = supplied copula in the people clause
+t they#1 = BSB repeats the subject before mentioning their descendants
+
+@ 65:24
+HE: וְהָיָ֥ה טֶֽרֶם־יִקְרָ֖אוּ וַאֲנִ֣י אֶעֱנֶ֑ה ע֛וֹד הֵ֥ם מְדַבְּרִ֖ים וַאֲנִ֥י אֶשְׁמָֽע׃
+TOK: 0:וְהָיָ֥ה 1:טֶֽרֶם־ 2:יִקְרָ֖אוּ 3:וַאֲנִ֣י 4:אֶעֱנֶ֑ה 5:ע֛וֹד 6:הֵ֥ם 7:מְדַבְּרִ֖ים 8:וַאֲנִ֥י 9:אֶשְׁמָֽע׃
+EN: Even before they#0 call, I#0 will#0 answer, and while they#1 are still speaking, I#1 will#1 hear.
+g 1 = Even before
+g 2 = they#0 call
+g 3 = I#0
+g 4 = will#0 answer
+g 8 = I#1
+g 9 = will#1 hear
+g 5 = while + still
+g 6 = they#1
+g 7 = are + speaking
+s 0 = introductory phrase of occurrence implicit in the sentence
+t and = English coordinates the parallel promise clauses
+
+@ 65:25
+HE: זְאֵ֨ב וְטָלֶ֜ה יִרְע֣וּ כְאֶחָ֗ד וְאַרְיֵה֙ כַּבָּקָ֣ר יֹֽאכַל־תֶּ֔בֶן וְנָחָ֖שׁ עָפָ֣ר לַחְמ֑וֹ לֹֽא־יָרֵ֧עוּ וְלֹֽא־יַשְׁחִ֛יתוּ בְּכָל־הַ֥ר קָדְשִׁ֖י אָמַ֥ר יְהוָֽה׃
+TOK: 0:זְאֵ֨ב 1:וְטָלֶ֜ה 2:יִרְע֣וּ 3:כְאֶחָ֗ד 4:וְאַרְיֵה֙ 5:כַּבָּקָ֣ר 6:יֹֽאכַל־ 7:תֶּ֔בֶן 8:וְנָחָ֖שׁ 9:עָפָ֣ר 10:לַחְמ֑וֹ 11:לֹֽא־ 12:יָרֵ֧עוּ 13:וְלֹֽא־ 14:יַשְׁחִ֛יתוּ 15:בְּכָל־ 16:הַ֥ר 17:קָדְשִׁ֖י 18:אָמַ֥ר 19:יְהוָֽה׃
+EN: The wolf and#0 the#0 lamb will#0 feed together, and#1 the#1 lion will#1 eat straw like the#2 ox, but the#3 food of the#4 serpent will#2 be dust. They will#3 neither harm nor destroy on all My holy mountain,” says the#5 LORD.
+g 0 = The wolf
+g 1 = and#0 the lamb
+g 4 = and#1 the lion
+g 5 = like the ox
+g 6 = will#1 eat
+g 7 = straw
+g 8 = but + of the serpent
+g 10 = the#3 food
+g 11 = They will neither
+g 12 = harm
+g 13 = nor
+g 14 = destroy
+g 16 = mountain
+g 18 = says
+g 19 = the#5 LORD
+g 2 = will#0 feed
+g 3 = together
+g 9 = dust
+g 15 = on all
+g 17 = My holy
+t will#2 be = supplied copula in the clause about the serpent

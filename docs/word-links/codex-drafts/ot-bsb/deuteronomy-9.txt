@@ -1,0 +1,672 @@
+# Old Testament BSB review: Deuteronomy 9
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 9:1
+HE: שְׁמַ֣ע יִשְׂרָאֵ֗ל אַתָּ֨ה עֹבֵ֤ר הַיּוֹם֙ אֶת־הַיַּרְדֵּ֔ן לָבֹא֙ לָרֶ֣שֶׁת גּוֹיִ֔ם גְּדֹלִ֥ים וַעֲצֻמִ֖ים מִמֶּ֑ךָּ עָרִ֛ים גְּדֹלֹ֥ת וּבְצֻרֹ֖ת בַּשָּׁמָֽיִם׃
+TOK: 0:שְׁמַ֣ע 1:יִשְׂרָאֵ֗ל 2:אַתָּ֨ה 3:עֹבֵ֤ר 4:הַיּוֹם֙ 5:אֶת־ 6:הַיַּרְדֵּ֔ן 7:לָבֹא֙ 8:לָרֶ֣שֶׁת 9:גּוֹיִ֔ם 10:גְּדֹלִ֥ים 11:וַעֲצֻמִ֖ים 12:מִמֶּ֑ךָּ 13:עָרִ֛ים 14:גְּדֹלֹ֥ת 15:וּבְצֻרֹ֖ת 16:בַּשָּׁמָֽיִם׃
+EN: Hear, O Israel: Today you#0 are about to#0 cross the#0 Jordan to#1 go in and#0 dispossess nations greater and#1 stronger than you#1, with large cities fortified to#2 the#1 heavens.
+g 0 = Hear
+g 1 = O Israel
+g 2 = you#0
+g 3 = are about to cross
+g 4 = Today
+s 5 = Direct-object marker has no English word.
+g 6 = the#0 Jordan
+g 7 = to#1 go in
+g 8 = dispossess
+g 9 = nations
+g 10 = greater
+g 11 = and#1 stronger
+g 12 = than you
+g 13 = with + cities
+g 14 = large
+g 15 = fortified
+g 16 = to#2 the heavens
+t and#0 = English coordinates the two purpose infinitives.
+
+@ 9:2
+HE: עַֽם־גָּד֥וֹל וָרָ֖ם בְּנֵ֣י עֲנָקִ֑ים אֲשֶׁ֨ר אַתָּ֤ה יָדַ֙עְתָּ֙ וְאַתָּ֣ה שָׁמַ֔עְתָּ מִ֣י יִתְיַצֵּ֔ב לִפְנֵ֖י בְּנֵ֥י עֲנָֽק׃
+TOK: 0:עַֽם־ 1:גָּד֥וֹל 2:וָרָ֖ם 3:בְּנֵ֣י 4:עֲנָקִ֑ים 5:אֲשֶׁ֨ר 6:אַתָּ֤ה 7:יָדַ֙עְתָּ֙ 8:וְאַתָּ֣ה 9:שָׁמַ֔עְתָּ 10:מִ֣י 11:יִתְיַצֵּ֔ב 12:לִפְנֵ֖י 13:בְּנֵ֥י 14:עֲנָֽק׃
+EN: The people are strong and#0 tall, the#0 descendants of#0 the#1 Anakim. You know about them, and#1 you have heard it said, “Who can stand up to the#2 sons of#1 Anak?”
+g 0 = The people
+g 1 = strong
+g 2 = and#0 tall
+g 3 = the#0 descendants
+g 4 = of#0 the Anakim
+g 5 = about them
+g 6 = You
+g 7 = know
+g 8 = and#1 you
+g 9 = have heard
+g 10 = Who
+g 11 = can stand up
+g 12 = to
+g 13 = the#2 sons
+g 14 = of#1 Anak
+t are = Copula supplied before the adjectives.
+t it said = English makes the quotation introduction explicit.
+
+@ 9:3
+HE: וְיָדַעְתָּ֣ הַיּ֗וֹם כִּי֩ יְהוָ֨ה אֱלֹהֶ֜יךָ הֽוּא־הָעֹבֵ֤ר לְפָנֶ֙יךָ֙ אֵ֣שׁ אֹֽכְלָ֔ה ה֧וּא יַשְׁמִידֵ֛ם וְה֥וּא יַכְנִיעֵ֖ם לְפָנֶ֑יךָ וְהֽוֹרַשְׁתָּ֤ם וְהַֽאַבַדְתָּם֙ מַהֵ֔ר כַּאֲשֶׁ֛ר דִּבֶּ֥ר יְהוָ֖ה לָֽךְ׃
+TOK: 0:וְיָדַעְתָּ֣ 1:הַיּ֗וֹם 2:כִּי֩ 3:יְהוָ֨ה 4:אֱלֹהֶ֜יךָ 5:הֽוּא־ 6:הָעֹבֵ֤ר 7:לְפָנֶ֙יךָ֙ 8:אֵ֣שׁ 9:אֹֽכְלָ֔ה 10:ה֧וּא 11:יַשְׁמִידֵ֛ם 12:וְה֥וּא 13:יַכְנִיעֵ֖ם 14:לְפָנֶ֑יךָ 15:וְהֽוֹרַשְׁתָּ֤ם 16:וְהַֽאַבַדְתָּם֙ 17:מַהֵ֔ר 18:כַּאֲשֶׁ֛ר 19:דִּבֶּ֥ר 20:יְהוָ֖ה 21:לָֽךְ׃
+EN: But understand that today the#0 LORD#0 your God goes across ahead of you#0 as#0 a consuming fire; He will#0 destroy them#0 and#0 subdue them#1 before you#1. And you#2 will#1 drive them#2 out and#1 annihilate them#3 swiftly, as#1 the#1 LORD#1 has promised you#3.
+g 0 = But understand
+g 1 = today
+g 2 = that
+g 3 = the#0 LORD
+g 4 = your God
+s 5 = The first emphatic pronoun is implicit with the stated subject.
+g 6 = goes across
+g 7 = ahead of you
+g 8 = as#0 a + fire
+g 9 = consuming
+g 10 = He
+g 11 = will#0 destroy them
+g 12 = and#0
+g 13 = subdue them
+g 14 = before you
+g 15 = And you will drive them out
+g 16 = and#1 annihilate them
+g 17 = swiftly
+g 18 = as#1
+g 19 = has promised
+g 20 = the#1 LORD
+g 21 = you#3
+
+@ 9:4
+HE: אַל־תֹּאמַ֣ר בִּלְבָבְךָ֗ בַּהֲדֹ֣ף יְהוָה֩ אֱלֹהֶ֨יךָ אֹתָ֥ם׀ מִלְּפָנֶיךָ֮ לֵאמֹר֒ בְּצִדְקָתִי֙ הֱבִיאַ֣נִי יְהוָ֔ה לָרֶ֖שֶׁת אֶת־הָאָ֣רֶץ הַזֹּ֑את וּבְרִשְׁעַת֙ הַגּוֹיִ֣ם הָאֵ֔לֶּה יְהוָ֖ה מוֹרִישָׁ֥ם מִפָּנֶֽיךָ׃
+TOK: 0:אַל־ 1:תֹּאמַ֣ר 2:בִּלְבָבְךָ֗ 3:בַּהֲדֹ֣ף 4:יְהוָה֩ 5:אֱלֹהֶ֨יךָ 6:אֹתָ֥ם׀ 7:מִלְּפָנֶיךָ֮ 8:לֵאמֹר֒ 9:בְּצִדְקָתִי֙ 10:הֱבִיאַ֣נִי 11:יְהוָ֔ה 12:לָרֶ֖שֶׁת 13:אֶת־ 14:הָאָ֣רֶץ 15:הַזֹּ֑את 16:וּבְרִשְׁעַת֙ 17:הַגּוֹיִ֣ם 18:הָאֵ֔לֶּה 19:יְהוָ֖ה 20:מוֹרִישָׁ֥ם 21:מִפָּנֶֽיךָ׃
+EN: When the#0 LORD#0 your#0 God has#0 driven them out#0 before#0 you#0, do not say in#0 your#1 heart, “Because of#0 my righteousness the#1 LORD#1 has#1 brought me in#1 to possess this land.” Rather, the#2 LORD#2 is driving out#1 these nations before#1 you#1 because of#1 their wickedness.
+g 0 = do not
+g 1 = say
+g 2 = in#0 your heart
+g 3 = When + has#0 driven + out#0
+g 4 = the#0 LORD
+g 5 = your#0 God
+g 6 = them
+g 7 = before#0 you
+s 8 = Quotation formula is implicit after “say.”
+g 9 = Because of my righteousness
+g 10 = has#1 brought me in
+g 11 = the#1 LORD
+g 12 = to possess
+s 13 = Direct-object marker has no English word.
+g 14 = land
+g 15 = this
+g 16 = Rather + because of their wickedness
+g 17 = nations
+g 18 = these
+g 19 = the#2 LORD
+g 20 = is driving out
+g 21 = before#1 you
+
+@ 9:5
+HE: לֹ֣א בְצִדְקָתְךָ֗ וּבְיֹ֙שֶׁר֙ לְבָ֣בְךָ֔ אַתָּ֥ה בָ֖א לָרֶ֣שֶׁת אֶת־אַרְצָ֑ם כִּ֞י בְּרִשְׁעַ֣ת׀ הַגּוֹיִ֣ם הָאֵ֗לֶּה יְהוָ֤ה אֱלֹהֶ֙יךָ֙ מוֹרִישָׁ֣ם מִפָּנֶ֔יךָ וּלְמַ֜עַן הָקִ֣ים אֶת־הַדָּבָ֗ר אֲשֶׁ֨ר נִשְׁבַּ֤ע יְהוָה֙ לַאֲבֹתֶ֔יךָ לְאַבְרָהָ֥ם לְיִצְחָ֖ק וּֽלְיַעֲקֹֽב׃
+TOK: 0:לֹ֣א 1:בְצִדְקָתְךָ֗ 2:וּבְיֹ֙שֶׁר֙ 3:לְבָ֣בְךָ֔ 4:אַתָּ֥ה 5:בָ֖א 6:לָרֶ֣שֶׁת 7:אֶת־ 8:אַרְצָ֑ם 9:כִּ֞י 10:בְּרִשְׁעַ֣ת׀ 11:הַגּוֹיִ֣ם 12:הָאֵ֗לֶּה 13:יְהוָ֤ה 14:אֱלֹהֶ֙יךָ֙ 15:מוֹרִישָׁ֣ם 16:מִפָּנֶ֔יךָ 17:וּלְמַ֜עַן 18:הָקִ֣ים 19:אֶת־ 20:הַדָּבָ֗ר 21:אֲשֶׁ֨ר 22:נִשְׁבַּ֤ע 23:יְהוָה֙ 24:לַאֲבֹתֶ֔יךָ 25:לְאַבְרָהָ֥ם 26:לְיִצְחָ֖ק 27:וּֽלְיַעֲקֹֽב׃
+EN: It is#0 not because#0 of#0 your#0 righteousness or uprightness of#1 heart that#0 you#0 are going in to#0 possess their#0 land, but it is#1 because#1 of#2 their#1 wickedness that#1 the#0 LORD your#1 God is#2 driving out these nations before you#1, to#1 keep the#1 promise He swore to#2 your#2 fathers, to#3 Abraham, Isaac, and Jacob.
+g 0 = not
+g 1 = because#0 of your righteousness
+g 2 = or uprightness
+g 3 = of#1 heart
+g 4 = you#0
+g 5 = are going in
+g 6 = to#0 possess
+s 7 = Direct-object marker has no English word.
+g 8 = their#0 land
+g 9 = but
+g 10 = because#1 of their wickedness
+g 11 = nations
+g 12 = these
+g 13 = the#0 LORD
+g 14 = your#1 God
+g 15 = is#2 driving out
+g 16 = before you
+g 17 = to#1
+g 18 = keep
+s 19 = Direct-object marker has no English word.
+g 20 = the#1 promise
+s 21 = Relative is implicit after “the promise.”
+g 22 = swore
+g 23 = He
+g 24 = to#2 your fathers
+g 25 = to#3 Abraham
+g 26 = Isaac
+g 27 = and Jacob
+t It is = English supplies a cleft clause for the first reason.
+t that#0 = English complements the supplied first cleft.
+t it is = English supplies a cleft clause for the second reason.
+t that#1 = English complements the supplied second cleft.
+
+@ 9:6
+HE: וְיָדַעְתָּ֗ כִּ֠י לֹ֤א בְצִדְקָֽתְךָ֙ יְהוָ֣ה אֱ֠לֹהֶיךָ נֹתֵ֨ן לְךָ֜ אֶת־הָאָ֧רֶץ הַטּוֹבָ֛ה הַזֹּ֖את לְרִשְׁתָּ֑הּ כִּ֥י עַם־קְשֵׁה־עֹ֖רֶף אָֽתָּה׃
+TOK: 0:וְיָדַעְתָּ֗ 1:כִּ֠י 2:לֹ֤א 3:בְצִדְקָֽתְךָ֙ 4:יְהוָ֣ה 5:אֱ֠לֹהֶיךָ 6:נֹתֵ֨ן 7:לְךָ֜ 8:אֶת־ 9:הָאָ֧רֶץ 10:הַטּוֹבָ֛ה 11:הַזֹּ֖את 12:לְרִשְׁתָּ֑הּ 13:כִּ֥י 14:עַם־ 15:קְשֵׁה־ 16:עֹ֖רֶף 17:אָֽתָּה׃
+EN: Understand, then, that#0 it is#0 not because of your#0 righteousness that#1 the LORD your#1 God is#1 giving you#0 this good land to possess, for you#1 are a stiff-necked people.
+g 0 = Understand, then
+g 1 = that#0
+g 2 = not
+g 3 = because of your righteousness
+g 4 = the LORD
+g 5 = your#1 God
+g 6 = is#1 giving
+g 7 = you#0
+s 8 = Direct-object marker has no English word.
+g 9 = land
+g 10 = good
+g 11 = this
+g 12 = to possess
+g 13 = for
+g 14 = a + people
+g 15 16 = stiff-necked
+g 17 = you#1
+t are = Copula supplied before the nominal predicate.
+t it is = English supplies a cleft before the reason.
+t that#1 = English complements the supplied cleft.
+
+@ 9:7
+HE: זְכֹר֙ אַל־תִּשְׁכַּ֔ח אֵ֧ת אֲשֶׁר־הִקְצַ֛פְתָּ אֶת־יְהוָ֥ה אֱלֹהֶ֖יךָ בַּמִּדְבָּ֑ר לְמִן־הַיּ֞וֹם אֲשֶׁר־יָצָ֣אתָ׀ מֵאֶ֣רֶץ מִצְרַ֗יִם עַד־בֹּֽאֲכֶם֙ עַד־הַמָּק֣וֹם הַזֶּ֔ה מַמְרִ֥ים הֱיִיתֶ֖ם עִם־יְהוָֽה׃
+TOK: 0:זְכֹר֙ 1:אַל־ 2:תִּשְׁכַּ֔ח 3:אֵ֧ת 4:אֲשֶׁר־ 5:הִקְצַ֛פְתָּ 6:אֶת־ 7:יְהוָ֥ה 8:אֱלֹהֶ֖יךָ 9:בַּמִּדְבָּ֑ר 10:לְמִן־ 11:הַיּ֞וֹם 12:אֲשֶׁר־ 13:יָצָ֣אתָ׀ 14:מֵאֶ֣רֶץ 15:מִצְרַ֗יִם 16:עַד־ 17:בֹּֽאֲכֶם֙ 18:עַד־ 19:הַמָּק֣וֹם 20:הַזֶּ֔ה 21:מַמְרִ֥ים 22:הֱיִיתֶ֖ם 23:עִם־ 24:יְהוָֽה׃
+EN: Remember this#0, and never forget how you#0 provoked the#0 LORD#0 your God in the#1 wilderness. From the#2 day you#1 left the#3 land of Egypt until you#2 reached this#1 place, you#3 have been rebelling against the#4 LORD#1.
+g 0 = Remember
+g 1 = never
+g 2 = forget
+s 3 6 = Direct-object markers have no English word.
+g 4 = how
+g 5 = you#0 provoked
+g 7 = the#0 LORD
+g 8 = your God
+g 9 = in the wilderness
+g 10 = From
+g 11 = the#2 day
+s 12 = Relative is implicit after “day.”
+g 13 = you#1 left
+g 14 = the#3 land
+g 15 = of Egypt
+g 16 = until
+g 17 = you#2 reached
+s 18 = Direction is implicit in the transitive “reached.”
+g 19 = place
+g 20 = this#1
+g 21 = rebelling
+g 22 = you#3 have been
+g 23 = against
+g 24 = the#4 LORD
+t this#0 = English supplies a demonstrative object for “remember.”
+t and = English supplies a coordinator between adjacent commands.
+
+@ 9:8
+HE: וּבְחֹרֵ֥ב הִקְצַפְתֶּ֖ם אֶת־יְהוָ֑ה וַיִּתְאַנַּ֧ף יְהוָ֛ה בָּכֶ֖ם לְהַשְׁמִ֥יד אֶתְכֶֽם׃
+TOK: 0:וּבְחֹרֵ֥ב 1:הִקְצַפְתֶּ֖ם 2:אֶת־ 3:יְהוָ֑ה 4:וַיִּתְאַנַּ֧ף 5:יְהוָ֛ה 6:בָּכֶ֖ם 7:לְהַשְׁמִ֥יד 8:אֶתְכֶֽם׃
+EN: At Horeb you#0 provoked the LORD, and He was angry enough to destroy you#1.
+g 0 = At Horeb
+g 1 = you#0 provoked
+s 2 = Direct-object marker has no English word.
+g 3 = the LORD
+g 4 = and + was angry
+g 5 = He
+s 6 = “Against you” is implicit in the address after the statement of provocation.
+g 7 = to destroy
+g 8 = you#1
+t enough = English makes the extent of the anger explicit.
+
+@ 9:9
+HE: בַּעֲלֹתִ֣י הָהָ֗רָה לָקַ֜חַת לוּחֹ֤ת הָֽאֲבָנִים֙ לוּחֹ֣ת הַבְּרִ֔ית אֲשֶׁר־כָּרַ֥ת יְהוָ֖ה עִמָּכֶ֑ם וָאֵשֵׁ֣ב בָּהָ֗ר אַרְבָּעִ֥ים יוֹם֙ וְאַרְבָּעִ֣ים לַ֔יְלָה לֶ֚חֶם לֹ֣א אָכַ֔לְתִּי וּמַ֖יִם לֹ֥א שָׁתִֽיתִי׃
+TOK: 0:בַּעֲלֹתִ֣י 1:הָהָ֗רָה 2:לָקַ֜חַת 3:לוּחֹ֤ת 4:הָֽאֲבָנִים֙ 5:לוּחֹ֣ת 6:הַבְּרִ֔ית 7:אֲשֶׁר־ 8:כָּרַ֥ת 9:יְהוָ֖ה 10:עִמָּכֶ֑ם 11:וָאֵשֵׁ֣ב 12:בָּהָ֗ר 13:אַרְבָּעִ֥ים 14:יוֹם֙ 15:וְאַרְבָּעִ֣ים 16:לַ֔יְלָה 17:לֶ֚חֶם 18:לֹ֣א 19:אָכַ֔לְתִּי 20:וּמַ֖יִם 21:לֹ֥א 22:שָׁתִֽיתִי׃
+EN: When I#0 went up on#0 the#0 mountain#0 to receive the#1 tablets#0 of#0 stone, the#2 tablets#1 of#1 the#3 covenant that the#4 LORD made with you, I#1 stayed on#1 the#5 mountain#1 forty#0 days and#0 forty#1 nights. I#2 ate no#0 bread and#1 drank no#1 water.
+g 0 = When I went up
+g 1 = on#0 the mountain
+g 2 = to receive
+g 3 = the#1 tablets
+g 4 = of#0 stone
+g 5 = the#2 tablets
+g 6 = of#1 the covenant
+g 7 = that
+g 8 = made
+g 9 = the#4 LORD
+g 10 = with you
+g 11 = I#1 stayed
+g 12 = on#1 the mountain
+g 13 = forty#0
+g 14 = days
+g 15 = and#0 forty
+g 16 = nights
+g 17 = bread
+g 18 = no#0
+g 19 = I#2 ate
+g 20 = and#1 + water
+g 21 = no#1
+g 22 = drank
+
+@ 9:10
+HE: וַיִּתֵּ֨ן יְהוָ֜ה אֵלַ֗י אֶת־שְׁנֵי֙ לוּחֹ֣ת הָֽאֲבָנִ֔ים כְּתֻבִ֖ים בְּאֶצְבַּ֣ע אֱלֹהִ֑ים וַעֲלֵיהֶ֗ם כְּֽכָל־הַדְּבָרִ֡ים אֲשֶׁ֣ר דִּבֶּר֩ יְהוָ֨ה עִמָּכֶ֥ם בָּהָ֛ר מִתּ֥וֹךְ הָאֵ֖שׁ בְּי֥וֹם הַקָּהָֽל׃
+TOK: 0:וַיִּתֵּ֨ן 1:יְהוָ֜ה 2:אֵלַ֗י 3:אֶת־ 4:שְׁנֵי֙ 5:לוּחֹ֣ת 6:הָֽאֲבָנִ֔ים 7:כְּתֻבִ֖ים 8:בְּאֶצְבַּ֣ע 9:אֱלֹהִ֑ים 10:וַעֲלֵיהֶ֗ם 11:כְּֽכָל־ 12:הַדְּבָרִ֡ים 13:אֲשֶׁ֣ר 14:דִּבֶּר֩ 15:יְהוָ֨ה 16:עִמָּכֶ֥ם 17:בָּהָ֛ר 18:מִתּ֥וֹךְ 19:הָאֵ֖שׁ 20:בְּי֥וֹם 21:הַקָּהָֽל׃
+EN: Then the#0 LORD#0 gave me the#1 two stone tablets, inscribed by the#2 finger of#0 God with the#3 exact words that the#4 LORD#1 spoke to you out of#1 the#5 fire on#0 the#6 mountain on#1 the#7 day of#2 the#8 assembly.
+g 0 = Then + gave
+g 1 = the#0 LORD
+g 2 = me
+s 3 = Direct-object marker has no English word.
+g 4 = the#1 two
+g 5 = tablets
+g 6 = stone
+g 7 = inscribed
+g 8 = by the finger
+g 9 = of#0 God
+g 10 = with
+g 11 = the#3 exact
+g 12 = words
+g 13 = that
+g 14 = spoke
+g 15 = the#4 LORD
+g 16 = to you
+g 17 = on#0 the mountain
+g 18 = out of
+g 19 = the#5 fire
+g 20 = on#1 the day
+g 21 = of#2 the assembly
+
+@ 9:11
+HE: וַיְהִ֗י מִקֵּץ֙ אַרְבָּעִ֣ים י֔וֹם וְאַרְבָּעִ֖ים לָ֑יְלָה נָתַ֨ן יְהוָ֜ה אֵלַ֗י אֶת־שְׁנֵ֛י לֻחֹ֥ת הָאֲבָנִ֖ים לֻח֥וֹת הַבְּרִֽית׃
+TOK: 0:וַיְהִ֗י 1:מִקֵּץ֙ 2:אַרְבָּעִ֣ים 3:י֔וֹם 4:וְאַרְבָּעִ֖ים 5:לָ֑יְלָה 6:נָתַ֨ן 7:יְהוָ֜ה 8:אֵלַ֗י 9:אֶת־ 10:שְׁנֵ֛י 11:לֻחֹ֥ת 12:הָאֲבָנִ֖ים 13:לֻח֥וֹת 14:הַבְּרִֽית׃
+EN: And at the#0 end of#0 forty#0 days and forty#1 nights, the#1 LORD gave me the#2 two stone tablets#0, the#3 tablets#1 of#1 the#4 covenant.
+g 0 = And
+g 1 = at the end
+g 2 = of#0 forty
+g 3 = days
+g 4 = and forty
+g 5 = nights
+g 6 = gave
+g 7 = the#1 LORD
+g 8 = me
+s 9 = Direct-object marker has no English word.
+g 10 = the#2 two
+g 11 = tablets#0
+g 12 = stone
+g 13 = the#3 tablets
+g 14 = of#1 the covenant
+
+@ 9:12
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֵלַ֗י ק֣וּם רֵ֤ד מַהֵר֙ מִזֶּ֔ה כִּ֚י שִׁחֵ֣ת עַמְּךָ֔ אֲשֶׁ֥ר הוֹצֵ֖אתָ מִמִּצְרָ֑יִם סָ֣רוּ מַהֵ֗ר מִן־הַדֶּ֙רֶךְ֙ אֲשֶׁ֣ר צִוִּיתִ֔ם עָשׂ֥וּ לָהֶ֖ם מַסֵּכָֽה׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֵלַ֗י 3:ק֣וּם 4:רֵ֤ד 5:מַהֵר֙ 6:מִזֶּ֔ה 7:כִּ֚י 8:שִׁחֵ֣ת 9:עַמְּךָ֔ 10:אֲשֶׁ֥ר 11:הוֹצֵ֖אתָ 12:מִמִּצְרָ֑יִם 13:סָ֣רוּ 14:מַהֵ֗ר 15:מִן־ 16:הַדֶּ֙רֶךְ֙ 17:אֲשֶׁ֣ר 18:צִוִּיתִ֔ם 19:עָשׂ֥וּ 20:לָהֶ֖ם 21:מַסֵּכָֽה׃
+EN: And the#0 LORD said to me, “Get up and go down from#0 here at once, for#0 your people, whom you brought out of Egypt, have#0 corrupted themselves#0. How quickly they have#1 turned aside from#1 the#1 way that I commanded them! They have#2 made for#1 themselves#1 a molten image.”
+g 0 = And + said
+g 1 = the#0 LORD
+g 2 = to me
+g 3 = Get up
+g 4 = go down
+g 5 = at once
+g 6 = from#0 here
+g 7 = for#0
+g 8 = have#0 corrupted
+g 9 = your people
+g 10 = whom
+g 11 = you brought + out
+g 12 = of Egypt
+g 13 = they have turned aside
+g 14 = How quickly
+g 15 = from#1
+g 16 = the#1 way
+g 17 = that
+g 18 = I commanded them
+g 19 = They have made
+g 20 = for#1 themselves
+g 21 = a molten image
+t themselves#0 = English supplies a reflexive object for the corruption verb.
+t and = English coordinates the asyndetic imperatives.
+
+@ 9:13
+HE: וַיֹּ֥אמֶר יְהוָ֖ה אֵלַ֣י לֵאמֹ֑ר רָאִ֙יתִי֙ אֶת־הָעָ֣ם הַזֶּ֔ה וְהִנֵּ֥ה עַם־קְשֵׁה־עֹ֖רֶף הֽוּא׃
+TOK: 0:וַיֹּ֥אמֶר 1:יְהוָ֖ה 2:אֵלַ֣י 3:לֵאמֹ֑ר 4:רָאִ֙יתִי֙ 5:אֶת־ 6:הָעָ֣ם 7:הַזֶּ֔ה 8:וְהִנֵּ֥ה 9:עַם־ 10:קְשֵׁה־ 11:עֹ֖רֶף 12:הֽוּא׃
+EN: The LORD also said to me, “I have seen this people#0, and they are indeed a stiff-necked people#1.
+g 0 = also said
+g 1 = The LORD
+g 2 = to me
+s 3 = Quotation formula is implicit after “said.”
+g 4 = I have seen
+s 5 = Direct-object marker has no English word.
+g 6 = people#0
+g 7 = this
+g 8 = and + indeed
+g 9 = people#1
+g 10 11 = a stiff-necked
+g 12 = they
+t are = Copula supplied before the nominal predicate.
+
+@ 9:14
+HE: הֶ֤רֶף מִמֶּ֙נִּי֙ וְאַשְׁמִידֵ֔ם וְאֶמְחֶ֣ה אֶת־שְׁמָ֔ם מִתַּ֖חַת הַשָּׁמָ֑יִם וְאֶֽעֱשֶׂה֙ אֽוֹתְךָ֔ לְגוֹי־עָצ֥וּם וָרָ֖ב מִמֶּֽנּוּ׃
+TOK: 0:הֶ֤רֶף 1:מִמֶּ֙נִּי֙ 2:וְאַשְׁמִידֵ֔ם 3:וְאֶמְחֶ֣ה 4:אֶת־ 5:שְׁמָ֔ם 6:מִתַּ֖חַת 7:הַשָּׁמָ֑יִם 8:וְאֶֽעֱשֶׂה֙ 9:אֽוֹתְךָ֔ 10:לְגוֹי־ 11:עָצ֥וּם 12:וָרָ֖ב 13:מִמֶּֽנּוּ׃
+EN: Leave Me alone, so that I#0 may destroy them and#0 blot out their name from under heaven. Then I#1 will make you into a nation mightier and#1 greater than they are.”
+g 0 = Leave + alone
+g 1 = Me
+g 2 = so that I may destroy them
+g 3 = and#0 blot out
+s 4 = Direct-object marker has no English word.
+g 5 = their name
+g 6 = from under
+g 7 = heaven
+g 8 = Then I will make
+g 9 = you
+g 10 = into a nation
+g 11 = mightier
+g 12 = and#1 greater
+g 13 = than they
+t are = Copula supplied in the comparison.
+
+@ 9:15
+HE: וָאֵ֗פֶן וָֽאֵרֵד֙ מִן־הָהָ֔ר וְהָהָ֖ר בֹּעֵ֣ר בָּאֵ֑שׁ וּשְׁנֵי֙ לֻחֹ֣ת הַבְּרִ֔ית עַ֖ל שְׁתֵּ֥י יָדָֽי׃
+TOK: 0:וָאֵ֗פֶן 1:וָֽאֵרֵד֙ 2:מִן־ 3:הָהָ֔ר 4:וְהָהָ֖ר 5:בֹּעֵ֣ר 6:בָּאֵ֑שׁ 7:וּשְׁנֵי֙ 8:לֻחֹ֣ת 9:הַבְּרִ֔ית 10:עַ֖ל 11:שְׁתֵּ֥י 12:יָדָֽי׃
+EN: So I went back down the#0 mountain while it was blazing with#0 fire, with#1 the#1 two tablets of the#2 covenant in my hands.
+g 0 = So I + back
+g 1 = went + down
+s 2 = The source “from” is absorbed in “down the mountain.”
+g 3 = the#0 mountain
+g 4 = while it
+g 5 = was blazing
+g 6 = with#0 fire
+g 7 = with#1 the two
+g 8 = tablets
+g 9 = of the covenant
+g 10 = in
+s 11 = BSB implies the two hands with the plural.
+g 12 = my hands
+
+@ 9:16
+HE: וָאֵ֗רֶא וְהִנֵּ֤ה חֲטָאתֶם֙ לַיהוָ֣ה אֱלֹֽהֵיכֶ֔ם עֲשִׂיתֶ֣ם לָכֶ֔ם עֵ֖גֶל מַסֵּכָ֑ה סַרְתֶּ֣ם מַהֵ֔ר מִן־הַדֶּ֕רֶךְ אֲשֶׁר־צִוָּ֥ה יְהוָ֖ה אֶתְכֶֽם׃
+TOK: 0:וָאֵ֗רֶא 1:וְהִנֵּ֤ה 2:חֲטָאתֶם֙ 3:לַיהוָ֣ה 4:אֱלֹֽהֵיכֶ֔ם 5:עֲשִׂיתֶ֣ם 6:לָכֶ֔ם 7:עֵ֖גֶל 8:מַסֵּכָ֑ה 9:סַרְתֶּ֣ם 10:מַהֵ֔ר 11:מִן־ 12:הַדֶּ֕רֶךְ 13:אֲשֶׁר־ 14:צִוָּ֥ה 15:יְהוָ֖ה 16:אֶתְכֶֽם׃
+EN: And I saw how you#0 had#0 sinned against the#0 LORD#0 your God; you#1 had#1 made for yourselves a molten calf. You had#2 turned aside quickly from the#1 way that the#2 LORD#1 had#3 commanded you#2.
+g 0 = And I saw
+g 1 = how
+g 2 = you#0 had sinned
+g 3 = against the LORD
+g 4 = your God
+g 5 = you#1 had made
+g 6 = for yourselves
+g 7 = calf
+g 8 = a molten
+g 9 = You had turned aside
+g 10 = quickly
+g 11 = from
+g 12 = the#1 way
+g 13 = that
+g 14 = had#3 commanded
+g 15 = the#2 LORD
+g 16 = you#2
+
+@ 9:17
+HE: וָאֶתְפֹּשׂ֙ בִּשְׁנֵ֣י הַלֻּחֹ֔ת וָֽאַשְׁלִכֵ֔ם מֵעַ֖ל שְׁתֵּ֣י יָדָ֑י וָאֲשַׁבְּרֵ֖ם לְעֵינֵיכֶֽם׃
+TOK: 0:וָאֶתְפֹּשׂ֙ 1:בִּשְׁנֵ֣י 2:הַלֻּחֹ֔ת 3:וָֽאַשְׁלִכֵ֔ם 4:מֵעַ֖ל 5:שְׁתֵּ֣י 6:יָדָ֑י 7:וָאֲשַׁבְּרֵ֖ם 8:לְעֵינֵיכֶֽם׃
+EN: So I took the two tablets and threw them#0 out of my hands, shattering them#1 before your eyes.
+g 0 = So I took
+g 1 = the two
+g 2 = tablets
+g 3 = and threw them
+g 4 = out of
+s 5 = BSB implies the two hands with the plural.
+g 6 = my hands
+g 7 = shattering them
+g 8 = before your eyes
+
+@ 9:18
+HE: וָֽאֶתְנַפַּל֩ לִפְנֵ֨י יְהוָ֜ה כָּרִאשֹׁנָ֗ה אַרְבָּעִ֥ים יוֹם֙ וְאַרְבָּעִ֣ים לַ֔יְלָה לֶ֚חֶם לֹ֣א אָכַ֔לְתִּי וּמַ֖יִם לֹ֣א שָׁתִ֑יתִי עַ֤ל כָּל־חַטַּאתְכֶם֙ אֲשֶׁ֣ר חֲטָאתֶ֔ם לַעֲשׂ֥וֹת הָרַ֛ע בְּעֵינֵ֥י יְהוָ֖ה לְהַכְעִיסֽוֹ׃
+TOK: 0:וָֽאֶתְנַפַּל֩ 1:לִפְנֵ֨י 2:יְהוָ֜ה 3:כָּרִאשֹׁנָ֗ה 4:אַרְבָּעִ֥ים 5:יוֹם֙ 6:וְאַרְבָּעִ֣ים 7:לַ֔יְלָה 8:לֶ֚חֶם 9:לֹ֣א 10:אָכַ֔לְתִּי 11:וּמַ֖יִם 12:לֹ֣א 13:שָׁתִ֑יתִי 14:עַ֤ל 15:כָּל־ 16:חַטַּאתְכֶם֙ 17:אֲשֶׁ֣ר 18:חֲטָאתֶ֔ם 19:לַעֲשׂ֥וֹת 20:הָרַ֛ע 21:בְּעֵינֵ֥י 22:יְהוָ֖ה 23:לְהַכְעִיסֽוֹ׃
+EN: Then I#0 fell down before the#0 LORD#0 for forty#0 days and#0 forty#1 nights, as I#1 had#0 done the#1 first time. I#2 did not eat bread or drink water because of#0 all the#2 sin you had#1 committed in#0 doing what was evil in#1 the#3 sight of#1 the#4 LORD#1 and#1 provoking Him to anger.
+g 0 = Then I fell down
+g 1 = before
+g 2 = the#0 LORD
+g 3 = as + the#1 first time
+g 4 = forty#0
+g 5 = for + days
+g 6 = and#0 forty
+g 7 = nights
+g 8 = bread
+g 9 = not
+g 10 = I#2 did + eat
+g 11 = water
+g 12 = or
+g 13 = drink
+g 14 = because of
+g 15 = all
+g 16 = the#2 sin
+s 17 = Relative is implicit in “the sin you had committed.”
+g 18 = you had committed
+g 19 = in#0 doing
+g 20 = what + evil
+g 21 = in#1 the sight
+g 22 = of#1 the LORD
+g 23 = provoking Him to anger
+t I#1 had done = English supplies the action referred to by “as … the first time.”
+t was = Copula supplied in the substantival expression.
+t and#1 = English coordinates the second deed with “doing.”
+
+@ 9:19
+HE: כִּ֣י יָגֹ֗רְתִּי מִפְּנֵ֤י הָאַף֙ וְהַ֣חֵמָ֔ה אֲשֶׁ֨ר קָצַ֧ף יְהוָ֛ה עֲלֵיכֶ֖ם לְהַשְׁמִ֣יד אֶתְכֶ֑ם וַיִּשְׁמַ֤ע יְהוָה֙ אֵלַ֔י גַּ֖ם בַּפַּ֥עַם הַהִֽוא׃
+TOK: 0:כִּ֣י 1:יָגֹ֗רְתִּי 2:מִפְּנֵ֤י 3:הָאַף֙ 4:וְהַ֣חֵמָ֔ה 5:אֲשֶׁ֨ר 6:קָצַ֧ף 7:יְהוָ֛ה 8:עֲלֵיכֶ֖ם 9:לְהַשְׁמִ֣יד 10:אֶתְכֶ֑ם 11:וַיִּשְׁמַ֤ע 12:יְהוָה֙ 13:אֵלַ֔י 14:גַּ֖ם 15:בַּפַּ֥עַם 16:הַהִֽוא׃
+EN: For I was afraid of the#0 anger and wrath that the#1 LORD#0 had directed against you#0, enough to#0 destroy you#1. But the#2 LORD#1 listened to#1 me this time as well.
+g 0 = For
+g 1 = I was afraid
+g 2 = of
+g 3 = the#0 anger
+g 4 = and wrath
+g 5 = that
+g 6 = had directed
+g 7 = the#1 LORD
+g 8 = against you
+g 9 = to#0 destroy
+g 10 = you#1
+g 11 = But + listened
+g 12 = the#2 LORD
+g 13 = to#1 me
+g 14 = as well
+g 15 = time
+g 16 = this
+t enough = English expresses the degree of the anger.
+
+@ 9:20
+HE: וּֽבְאַהֲרֹ֗ן הִתְאַנַּ֧ף יְהוָ֛ה מְאֹ֖ד לְהַשְׁמִיד֑וֹ וָֽאֶתְפַּלֵּ֛ל גַּם־בְּעַ֥ד אַהֲרֹ֖ן בָּעֵ֥ת הַהִֽוא
+TOK: 0:וּֽבְאַהֲרֹ֗ן 1:הִתְאַנַּ֧ף 2:יְהוָ֛ה 3:מְאֹ֖ד 4:לְהַשְׁמִיד֑וֹ 5:וָֽאֶתְפַּלֵּ֛ל 6:גַּם־ 7:בְּעַ֥ד 8:אַהֲרֹ֖ן 9:בָּעֵ֥ת 10:הַהִֽוא
+EN: The LORD was angry enough with Aaron#0 to destroy him, but at that time I also prayed for Aaron#1.
+g 0 = with Aaron
+g 1 = was angry
+g 2 = The LORD
+g 3 = enough
+g 4 = to destroy him
+g 5 = but + I + prayed
+g 6 = also
+g 7 = for
+g 8 = Aaron#1
+g 9 = at + time
+g 10 = that
+
+@ 9:21
+HE: וְֽאֶת־חַטַּאתְכֶ֞ם אֲשֶׁר־עֲשִׂיתֶ֣ם אֶת־הָעֵ֗גֶל לָקַחְתִּי֮ וָאֶשְׂרֹ֣ף אֹת֣וֹ׀ בָּאֵשׁ֒ וָאֶכֹּ֨ת אֹת֤וֹ טָחוֹן֙ הֵיטֵ֔ב עַ֥ד אֲשֶׁר־דַּ֖ק לְעָפָ֑ר וָֽאַשְׁלִךְ֙ אֶת־עֲפָר֔וֹ אֶל־הַנַּ֖חַל הַיֹּרֵ֥ד מִן־הָהָֽר׃
+TOK: 0:וְֽאֶת־ 1:חַטַּאתְכֶ֞ם 2:אֲשֶׁר־ 3:עֲשִׂיתֶ֣ם 4:אֶת־ 5:הָעֵ֗גֶל 6:לָקַחְתִּי֮ 7:וָאֶשְׂרֹ֣ף 8:אֹת֣וֹ׀ 9:בָּאֵשׁ֒ 10:וָאֶכֹּ֨ת 11:אֹת֤וֹ 12:טָחוֹן֙ 13:הֵיטֵ֔ב 14:עַ֥ד 15:אֲשֶׁר־ 16:דַּ֖ק 17:לְעָפָ֑ר 18:וָֽאַשְׁלִךְ֙ 19:אֶת־ 20:עֲפָר֔וֹ 21:אֶל־ 22:הַנַּ֖חַל 23:הַיֹּרֵ֥ד 24:מִן־ 25:הָהָֽר׃
+EN: And I#0 took that#0 sinful thing, the#0 calf you had made, and#0 burned it#0 in the#1 fire. Then I#1 crushed it#1 and#1 ground it#2 to powder as#0 fine as#1 dust, and#2 I#2 cast it#3 into the#2 stream that#1 came down from the#3 mountain.
+g 0 = And
+g 1 = that#0 sinful thing
+s 2 = Relative is implicit after “the calf.”
+g 3 = you had made
+s 4 19 = Direct-object markers have no English word.
+g 5 = the#0 calf
+g 6 = I#0 took
+g 7 = and#0 burned
+g 8 = it#0
+g 9 = in the fire
+g 10 = Then I + crushed
+g 11 = it#1 + it#2
+g 12 = ground
+s 13 = Thoroughness is implicit in grinding the calf fine.
+g 14 15 = to
+g 16 = powder + as#0 fine
+g 17 = as#1 dust
+g 18 = and#2 I cast
+g 20 = it#3
+g 21 = into
+g 22 = the#2 stream
+g 23 = that#1 came down
+g 24 = from
+g 25 = the#3 mountain
+t and#1 = English coordinates crushing and grinding.
+
+@ 9:22
+HE: וּבְתַבְעֵרָה֙ וּבְמַסָּ֔ה וּבְקִבְרֹ֖ת הַֽתַּאֲוָ֑ה מַקְצִפִ֥ים הֱיִיתֶ֖ם אֶת־יְהוָֽה׃
+TOK: 0:וּבְתַבְעֵרָה֙ 1:וּבְמַסָּ֔ה 2:וּבְקִבְרֹ֖ת 3:הַֽתַּאֲוָ֑ה 4:מַקְצִפִ֥ים 5:הֱיִיתֶ֖ם 6:אֶת־ 7:יְהוָֽה׃
+EN: You continued to provoke the LORD at#0 Taberah, at#1 Massah, and at#2 Kibroth-hattaavah.
+g 0 = at#0 Taberah
+g 1 = at#1 Massah
+g 2 3 = and at Kibroth-hattaavah
+g 4 = provoke
+g 5 = You continued to
+s 6 = Direct-object marker has no English word.
+g 7 = the LORD
+
+@ 9:23
+HE: וּבִשְׁלֹ֨חַ יְהוָ֜ה אֶתְכֶ֗ם מִקָּדֵ֤שׁ בַּרְנֵ֙עַ֙ לֵאמֹ֔ר עֲלוּ֙ וּרְשׁ֣וּ אֶת־הָאָ֔רֶץ אֲשֶׁ֥ר נָתַ֖תִּי לָכֶ֑ם וַתַּמְר֗וּ אֶת־פִּ֤י יְהוָה֙ אֱלֹ֣הֵיכֶ֔ם וְלֹ֤א הֶֽאֱמַנְתֶּם֙ ל֔וֹ וְלֹ֥א שְׁמַעְתֶּ֖ם בְּקֹלֽוֹ׃
+TOK: 0:וּבִשְׁלֹ֨חַ 1:יְהוָ֜ה 2:אֶתְכֶ֗ם 3:מִקָּדֵ֤שׁ 4:בַּרְנֵ֙עַ֙ 5:לֵאמֹ֔ר 6:עֲלוּ֙ 7:וּרְשׁ֣וּ 8:אֶת־ 9:הָאָ֔רֶץ 10:אֲשֶׁ֥ר 11:נָתַ֖תִּי 12:לָכֶ֑ם 13:וַתַּמְר֗וּ 14:אֶת־ 15:פִּ֤י 16:יְהוָה֙ 17:אֱלֹ֣הֵיכֶ֔ם 18:וְלֹ֤א 19:הֶֽאֱמַנְתֶּם֙ 20:ל֔וֹ 21:וְלֹ֥א 22:שְׁמַעְתֶּ֖ם 23:בְּקֹלֽוֹ׃
+EN: And when the#0 LORD#0 sent you#0 out from Kadesh-barnea, He said, “Go up and possess the#1 land that I have given you#1.”  But you#2 rebelled against the#2 command of the#3 LORD#1 your God. You neither believed Him#0 nor obeyed Him#1.
+g 0 = And when + sent + out
+g 1 = the#0 LORD
+g 2 = you#0
+g 3 4 = from Kadesh-barnea
+g 5 = He said
+g 6 = Go up
+g 7 = and possess
+s 8 14 = Direct-object markers have no English word.
+g 9 = the#1 land
+g 10 = that
+g 11 = I have given
+g 12 = you#1
+g 13 = But you rebelled against
+g 15 = the#2 command
+g 16 = of the LORD
+g 17 = your God
+g 18 = neither
+g 19 = You + believed
+g 20 = Him#0
+g 21 = nor
+g 22 = obeyed
+g 23 = Him#1
+
+@ 9:24
+HE: מַמְרִ֥ים הֱיִיתֶ֖ם עִם־יְהוָ֑ה מִיּ֖וֹם דַּעְתִּ֥י אֶתְכֶֽם׃
+TOK: 0:מַמְרִ֥ים 1:הֱיִיתֶ֖ם 2:עִם־ 3:יְהוָ֑ה 4:מִיּ֖וֹם 5:דַּעְתִּ֥י 6:אֶתְכֶֽם׃
+EN: You have been rebelling against the#0 LORD since the#1 day I came to know you.
+g 0 = rebelling
+g 1 = You have been
+g 2 = against
+g 3 = the#0 LORD
+g 4 = since the day
+g 5 = I came to know
+g 6 = you
+
+@ 9:25
+HE: וָֽאֶתְנַפַּ֞ל לִפְנֵ֣י יְהוָ֗ה אֵ֣ת אַרְבָּעִ֥ים הַיּ֛וֹם וְאֶת־אַרְבָּעִ֥ים הַלַּ֖יְלָה אֲשֶׁ֣ר הִתְנַפָּ֑לְתִּי כִּֽי־אָמַ֥ר יְהוָ֖ה לְהַשְׁמִ֥יד אֶתְכֶֽם׃
+TOK: 0:וָֽאֶתְנַפַּ֞ל 1:לִפְנֵ֣י 2:יְהוָ֗ה 3:אֵ֣ת 4:אַרְבָּעִ֥ים 5:הַיּ֛וֹם 6:וְאֶת־ 7:אַרְבָּעִ֥ים 8:הַלַּ֖יְלָה 9:אֲשֶׁ֣ר 10:הִתְנַפָּ֑לְתִּי 11:כִּֽי־ 12:אָמַ֥ר 13:יְהוָ֖ה 14:לְהַשְׁמִ֥יד 15:אֶתְכֶֽם׃
+EN: So I fell down before the#0 LORD#0 for forty#0 days and forty#1 nights, because the#1 LORD#1 had said He would destroy you.
+g 0 = So I fell down
+g 1 = before
+g 2 = the#0 LORD
+s 3 = Duration marker has no English word.
+g 4 = forty#0
+g 5 = for + days
+g 6 = and
+g 7 = forty#1
+g 8 = nights
+s 9 10 = The relative and repeated falling down are implicit in the first description.
+g 11 = because
+g 12 = had said
+g 13 = the#1 LORD
+g 14 = He would destroy
+g 15 = you
+
+@ 9:26
+HE: וָאֶתְפַּלֵּ֣ל אֶל־יְהוָה֮ וָאֹמַר֒ אֲדֹנָ֣י יְהוִ֗ה אַל־תַּשְׁחֵ֤ת עַמְּךָ֙ וְנַחֲלָ֣תְךָ֔ אֲשֶׁ֥ר פָּדִ֖יתָ בְּגָדְלֶ֑ךָ אֲשֶׁר־הוֹצֵ֥אתָ מִמִּצְרַ֖יִם בְּיָ֥ד חֲזָקָֽה׃
+TOK: 0:וָאֶתְפַּלֵּ֣ל 1:אֶל־ 2:יְהוָה֮ 3:וָאֹמַר֒ 4:אֲדֹנָ֣י 5:יְהוִ֗ה 6:אַל־ 7:תַּשְׁחֵ֤ת 8:עַמְּךָ֙ 9:וְנַחֲלָ֣תְךָ֔ 10:אֲשֶׁ֥ר 11:פָּדִ֖יתָ 12:בְּגָדְלֶ֑ךָ 13:אֲשֶׁר־ 14:הוֹצֵ֥אתָ 15:מִמִּצְרַ֖יִם 16:בְּיָ֥ד 17:חֲזָקָֽה׃
+EN: And I prayed to the LORD and#0 said, “O Lord GOD, do not destroy Your#0 people, Your#1 inheritance, whom You redeemed through Your#2 greatness and#1 brought out of Egypt with a mighty hand.
+g 0 = And I prayed
+g 1 = to
+g 2 = the LORD
+g 3 = and#0 said
+g 4 = O Lord
+g 5 = GOD
+g 6 = do not
+g 7 = destroy
+g 8 = Your#0 people
+g 9 = Your#1 inheritance
+g 10 = whom
+g 11 = You redeemed
+g 12 = through Your greatness
+s 13 = The second relative is implicit in the coordinated rescue clause.
+g 14 = brought out
+g 15 = of Egypt
+g 16 = with + hand
+g 17 = a mighty
+t and#1 = English coordinates the two relative clauses.
+
+@ 9:27
+HE: זְכֹר֙ לַעֲבָדֶ֔יךָ לְאַבְרָהָ֥ם לְיִצְחָ֖ק וּֽלְיַעֲקֹ֑ב אַל־תֵּ֗פֶן אֶל־קְשִׁי֙ הָעָ֣ם הַזֶּ֔ה וְאֶל־רִשְׁע֖וֹ וְאֶל־חַטָּאתֽוֹ׃
+TOK: 0:זְכֹר֙ 1:לַעֲבָדֶ֔יךָ 2:לְאַבְרָהָ֥ם 3:לְיִצְחָ֖ק 4:וּֽלְיַעֲקֹ֑ב 5:אַל־ 6:תֵּ֗פֶן 7:אֶל־ 8:קְשִׁי֙ 9:הָעָ֣ם 10:הַזֶּ֔ה 11:וְאֶל־ 12:רִשְׁע֖וֹ 13:וְאֶל־ 14:חַטָּאתֽוֹ׃
+EN: Remember Your servants Abraham, Isaac, and#0 Jacob. Overlook the#0 stubbornness of#0 this people and#1 the#1 wickedness of#1 their sin.
+g 0 = Remember
+g 1 = Your servants
+g 2 = Abraham
+g 3 = Isaac
+g 4 = and#0 Jacob
+g 5 6 = Overlook // English lexicalizes the negative “do not turn to.”
+s 7 = “To” is implicit in the transitive “overlook.”
+g 8 = the#0 stubbornness
+g 9 = of#0 + people
+g 10 = this
+g 11 = and#1
+g 12 = the#1 wickedness
+s 13 = The last conjunction and preposition are condensed in the linked wickedness and sin phrase.
+g 14 = of#1 their sin
+
+@ 9:28
+HE: פֶּן־יֹאמְר֗וּ הָאָרֶץ֮ אֲשֶׁ֣ר הוֹצֵאתָ֣נוּ מִשָּׁם֒ מִבְּלִי֙ יְכֹ֣לֶת יְהוָ֔ה לַהֲבִיאָ֕ם אֶל־הָאָ֖רֶץ אֲשֶׁר־דִּבֶּ֣ר לָהֶ֑ם וּמִשִּׂנְאָת֣וֹ אוֹתָ֔ם הוֹצִיאָ֖ם לַהֲמִתָ֥ם בַּמִּדְבָּֽר׃
+TOK: 0:פֶּן־ 1:יֹאמְר֗וּ 2:הָאָרֶץ֮ 3:אֲשֶׁ֣ר 4:הוֹצֵאתָ֣נוּ 5:מִשָּׁם֒ 6:מִבְּלִי֙ 7:יְכֹ֣לֶת 8:יְהוָ֔ה 9:לַהֲבִיאָ֕ם 10:אֶל־ 11:הָאָ֖רֶץ 12:אֲשֶׁר־ 13:דִּבֶּ֣ר 14:לָהֶ֑ם 15:וּמִשִּׂנְאָת֣וֹ 16:אוֹתָ֔ם 17:הוֹצִיאָ֖ם 18:לַהֲמִתָ֥ם 19:בַּמִּדְבָּֽר׃
+EN: Otherwise, those in#0 the#0 land#0 from which You brought#0 us out#0 will say, ‘Because the#1 LORD was not able to#0 bring them#0 into the#2 land#1 He#0 had promised them#1, and because He#1 hated them#2, He#2 has brought#1 them#3 out#1 to#1 kill them#4 in#1 the#3 wilderness.’
+g 0 = Otherwise
+g 1 = will say
+g 2 = those in the land
+g 3 = which
+g 4 = You brought us out
+g 5 = from
+g 6 = Because + not
+g 7 = was + able
+g 8 = the#1 LORD
+g 9 = to#0 bring them
+g 10 = into
+g 11 = the#2 land
+s 12 = Relative is implicit after “the land.”
+g 13 = He#0 had promised
+g 14 = them#1
+g 15 = and because He hated
+g 16 = them#2
+g 17 = He#2 has brought them out
+g 18 = to#1 kill them
+g 19 = in#1 the wilderness
+
+@ 9:29
+HE: וְהֵ֥ם עַמְּךָ֖ וְנַחֲלָתֶ֑ךָ אֲשֶׁ֤ר הוֹצֵ֙אתָ֙ בְּכֹחֲךָ֣ הַגָּדֹ֔ל וּבִֽזְרֹעֲךָ֖ הַנְּטוּיָֽה׃
+TOK: 0:וְהֵ֥ם 1:עַמְּךָ֖ 2:וְנַחֲלָתֶ֑ךָ 3:אֲשֶׁ֤ר 4:הוֹצֵ֙אתָ֙ 5:בְּכֹחֲךָ֣ 6:הַגָּדֹ֔ל 7:וּבִֽזְרֹעֲךָ֖ 8:הַנְּטוּיָֽה׃
+EN: But they are Your#0 people, Your#1 inheritance, whom You brought out by Your#2 great power and outstretched arm.”
+g 0 = But they
+g 1 = Your#0 people
+g 2 = Your#1 inheritance
+g 3 = whom
+g 4 = You brought out
+g 5 = by Your + power
+g 6 = great
+g 7 = and + arm
+g 8 = outstretched
+t are = Copula supplied before the nominal predicate.

@@ -1,0 +1,227 @@
+# Old Testament BSB review: Ezekiel 2
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 2:1
+HE: וַיֹּ֖אמֶר אֵלָ֑י בֶּן־אָדָם֙ עֲמֹ֣ד עַל־רַגְלֶ֔יךָ וַאֲדַבֵּ֖ר אֹתָֽךְ׃
+TOK: 0:וַיֹּ֖אמֶר 1:אֵלָ֑י 2:בֶּן־ 3:אָדָם֙ 4:עֲמֹ֣ד 5:עַל־ 6:רַגְלֶ֔יךָ 7:וַאֲדַבֵּ֖ר 8:אֹתָֽךְ׃
+EN: “Son of man,” He said to#0 me, “stand up on your feet and I will speak to#1 you.”
+g 0 = He said
+g 1 = to#0 me
+g 2 = Son
+g 3 = of man
+g 4 = stand up
+g 5 = on
+g 6 = your feet
+g 7 = and I will speak
+g 8 = to#1 you
+
+@ 2:2
+HE: וַתָּ֧בֹא בִ֣י ר֗וּחַ כַּֽאֲשֶׁר֙ דִּבֶּ֣ר אֵלַ֔י וַתַּעֲמִדֵ֖נִי עַל־רַגְלָ֑י וָאֶשְׁמַ֕ע אֵ֖ת מִדַּבֵּ֥ר אֵלָֽי׃
+TOK: 0:וַתָּ֧בֹא 1:בִ֣י 2:ר֗וּחַ 3:כַּֽאֲשֶׁר֙ 4:דִּבֶּ֣ר 5:אֵלַ֔י 6:וַתַּעֲמִדֵ֖נִי 7:עַל־ 8:רַגְלָ֑י 9:וָאֶשְׁמַ֕ע 10:אֵ֖ת 11:מִדַּבֵּ֥ר 12:אֵלָֽי׃
+EN: And as He spoke to#0 me#0, the Spirit entered me#1 and#0 set me#2 on my feet, and#1 I heard Him speaking to#1 me#3.
+g 1 = me#1
+g 2 = the Spirit
+g 4 = He spoke
+g 5 = to#0 me
+g 6 = and#0 set me
+g 7 = on
+g 8 = my feet
+g 9 = and#1 I heard
+g 12 = to#1 me
+g 0 = And + entered
+g 3 = as
+g 11 = speaking
+s 10 = unrendered direct-object marker
+t Him = English supplies the speaker as object of hearing
+
+@ 2:3
+HE: וַיֹּ֣אמֶר אֵלַ֗י בֶּן־אָדָם֙ שׁוֹלֵ֨חַ אֲנִ֤י אֽוֹתְךָ֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל אֶל־גּוֹיִ֥ם הַמּוֹרְדִ֖ים אֲשֶׁ֣ר מָרְדוּ־בִ֑י הֵ֤מָּה וַאֲבוֹתָם֙ פָּ֣שְׁעוּ בִ֔י עַד־עֶ֖צֶם הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֗י 2:בֶּן־ 3:אָדָם֙ 4:שׁוֹלֵ֨חַ 5:אֲנִ֤י 6:אֽוֹתְךָ֙ 7:אֶל־ 8:בְּנֵ֣י 9:יִשְׂרָאֵ֔ל 10:אֶל־ 11:גּוֹיִ֥ם 12:הַמּוֹרְדִ֖ים 13:אֲשֶׁ֣ר 14:מָרְדוּ־ 15:בִ֑י 16:הֵ֤מָּה 17:וַאֲבוֹתָם֙ 18:פָּ֣שְׁעוּ 19:בִ֔י 20:עַד־ 21:עֶ֖צֶם 22:הַיּ֥וֹם 23:הַזֶּֽה׃
+EN: “Son of man,” He said to#0 me, “I am sending you to#1 the Israelites, to#2 a rebellious nation that has rebelled#0 against#0 Me#0. To this very day they and their fathers have rebelled#1 against#1 Me#1.
+g 0 = He said
+g 1 = to#0 me
+g 2 = Son
+g 3 = of man
+g 4 = am sending
+g 5 = I
+g 10 = to#2
+g 13 = that
+g 14 = has rebelled
+g 15 = against#0 Me
+g 16 = they
+g 17 = and their fathers
+g 18 = have rebelled
+g 19 = against#1 Me
+g 20 = To
+g 22 = day
+g 6 = you
+g 7 = to#1
+g 8 9 = the Israelites
+g 11 = a + nation
+g 12 = rebellious
+g 21 = very
+g 23 = this
+
+@ 2:4
+HE: וְהַבָּנִ֗ים קְשֵׁ֤י פָנִים֙ וְחִזְקֵי־לֵ֔ב אֲנִ֛י שׁוֹלֵ֥חַ אוֹתְךָ֖ אֲלֵיהֶ֑ם וְאָמַרְתָּ֣ אֲלֵיהֶ֔ם כֹּ֥ה אָמַ֖ר אֲדֹנָ֥י יְהֹוִֽה׃
+TOK: 0:וְהַבָּנִ֗ים 1:קְשֵׁ֤י 2:פָנִים֙ 3:וְחִזְקֵי־ 4:לֵ֔ב 5:אֲנִ֛י 6:שׁוֹלֵ֥חַ 7:אוֹתְךָ֖ 8:אֲלֵיהֶ֑ם 9:וְאָמַרְתָּ֣ 10:אֲלֵיהֶ֔ם 11:כֹּ֥ה 12:אָמַ֖ר 13:אֲדֹנָ֥י 14:יְהֹוִֽה׃
+EN: They are#0 obstinate and#0 stubborn children. I am sending you#0 to#0 them#0, and#1 you#1 are#1 to#1 say to#2 them#1, ‘This is what the Lord GOD says.’
+g 0 = children
+g 5 = I
+g 6 = am sending
+g 9 = and#1 you are to say
+g 10 = to#2 them
+g 11 = This is what
+g 12 = says
+g 13 = the Lord
+g 14 = GOD
+g 1 2 = obstinate
+g 3 4 = and#0 stubborn
+g 7 = you#0
+g 8 = to#0 them
+t They = supplied subject in the English predicate
+t are#0 = supplied copula
+
+@ 2:5
+HE: וְהֵ֙מָּה֙ אִם־יִשְׁמְע֣וּ וְאִם־יֶחְדָּ֔לוּ כִּ֛י בֵּ֥יִת מְרִ֖י הֵ֑מָּה וְיָ֣דְע֔וּ כִּ֥י נָבִ֖יא הָיָ֥ה בְתוֹכָֽם׃
+TOK: 0:וְהֵ֙מָּה֙ 1:אִם־ 2:יִשְׁמְע֣וּ 3:וְאִם־ 4:יֶחְדָּ֔לוּ 5:כִּ֛י 6:בֵּ֥יִת 7:מְרִ֖י 8:הֵ֑מָּה 9:וְיָ֣דְע֔וּ 10:כִּ֥י 11:נָבִ֖יא 12:הָיָ֥ה 13:בְתוֹכָֽם׃
+EN: And whether they#0 listen#0 or refuse to listen#1—for they#1 are a#0 rebellious house—they#2 will know that a#1 prophet has been among them.
+g 2 = listen#0
+g 3 = or
+g 5 = for
+g 6 = house
+g 7 = a#0 rebellious
+g 8 = they#1
+g 9 = they#2 will know
+g 10 = that
+g 11 = a#1 prophet
+g 12 = has been
+g 13 = among them
+g 0 = And + they#0
+g 1 = whether
+g 4 = refuse
+t to listen = repeated verb made explicit after refusal
+t are = supplied copula
+
+@ 2:6
+HE: וְאַתָּ֣ה בֶן־אָ֠דָם אַל־תִּירָ֨א מֵהֶ֜ם וּמִדִּבְרֵיהֶ֣ם אַל־תִּירָ֗א כִּ֣י סָרָבִ֤ים וְסַלּוֹנִים֙ אוֹתָ֔ךְ וְאֶל־עַקְרַבִּ֖ים אַתָּ֣ה יוֹשֵׁ֑ב מִדִּבְרֵיהֶ֤ם אַל־תִּירָא֙ וּמִפְּנֵיהֶ֣ם אַל־תֵּחָ֔ת כִּ֛י בֵּ֥ית מְרִ֖י הֵֽמָּה׃
+TOK: 0:וְאַתָּ֣ה 1:בֶן־ 2:אָ֠דָם 3:אַל־ 4:תִּירָ֨א 5:מֵהֶ֜ם 6:וּמִדִּבְרֵיהֶ֣ם 7:אַל־ 8:תִּירָ֗א 9:כִּ֣י 10:סָרָבִ֤ים 11:וְסַלּוֹנִים֙ 12:אוֹתָ֔ךְ 13:וְאֶל־ 14:עַקְרַבִּ֖ים 15:אַתָּ֣ה 16:יוֹשֵׁ֑ב 17:מִדִּבְרֵיהֶ֤ם 18:אַל־ 19:תִּירָא֙ 20:וּמִפְּנֵיהֶ֣ם 21:אַל־ 22:תֵּחָ֔ת 23:כִּ֛י 24:בֵּ֥ית 25:מְרִ֖י 26:הֵֽמָּה׃
+EN: But you#0, son of#0 man, do not#0 be#0 afraid#0 of#1 them or#0 their#0 words#0. Do#0 not#1 be#1 afraid#1, though#0 briers and#0 thorns surround you#1, and#1 you#2 dwell among scorpions. Do#1 not#2 be#2 afraid#2 of#2 their#1 words#1 or#1 dismayed by their#2 presence, though#1 they are a rebellious house.
+g 0 = But you
+g 1 = son
+g 2 = of#0 man
+g 5 = of#1 them
+g 6 = or#0 their words
+g 9 = though#0
+g 10 = briers
+g 11 = and#0 thorns
+g 13 = among
+g 14 = scorpions
+g 17 = of#2 their words
+g 20 = by their presence
+g 23 = though#1
+g 24 = house
+g 3 = not#0
+g 4 = do + be#0 afraid
+g 7 = not#1
+g 8 = Do#0 + be#1 afraid
+g 12 = surround you
+g 15 = you#2
+g 16 = dwell
+g 18 = not#2
+g 19 = Do#1 + be#2 afraid
+g 21 = or#1
+g 22 = dismayed
+g 25 = a rebellious
+g 26 = they
+t and#1 = conjunction supplied in joining dwell to the preceding clause
+t are = supplied copula
+
+@ 2:7
+HE: וְדִבַּרְתָּ֤ אֶת־דְּבָרַי֙ אֲלֵיהֶ֔ם אִֽם־יִשְׁמְע֖וּ וְאִם־יֶחְדָּ֑לוּ כִּ֥י מְרִ֖י הֵֽמָּה׃
+TOK: 0:וְדִבַּרְתָּ֤ 1:אֶת־ 2:דְּבָרַי֙ 3:אֲלֵיהֶ֔ם 4:אִֽם־ 5:יִשְׁמְע֖וּ 6:וְאִם־ 7:יֶחְדָּ֑לוּ 8:כִּ֥י 9:מְרִ֖י 10:הֵֽמָּה׃
+EN: But speak My words to#0 them, whether they#0 listen#0 or refuse to#1 listen#1, for they#1 are rebellious.
+g 0 = But speak
+g 2 = My words
+g 3 = to#0 them
+g 4 = whether
+g 5 = they#0 listen
+g 6 = or
+g 9 = rebellious
+g 7 = refuse
+g 8 = for
+g 10 = they#1
+s 1 = unrendered direct-object marker
+t to#1 listen = English repeats the first verb after refuse
+t are = supplied copula
+
+@ 2:8
+HE: וְאַתָּ֣ה בֶן־אָדָ֗ם שְׁמַע֙ אֵ֤ת אֲשֶׁר־אֲנִי֙ מְדַבֵּ֣ר אֵלֶ֔יךָ אַל־תְּהִי־מֶ֖רִי כְּבֵ֣ית הַמֶּ֑רִי פְּצֵ֣ה פִ֔יךָ וֶאֱכֹ֕ל אֵ֥ת אֲשֶׁר־אֲנִ֖י נֹתֵ֥ן אֵלֶֽיךָ׃
+TOK: 0:וְאַתָּ֣ה 1:בֶן־ 2:אָדָ֗ם 3:שְׁמַע֙ 4:אֵ֤ת 5:אֲשֶׁר־ 6:אֲנִי֙ 7:מְדַבֵּ֣ר 8:אֵלֶ֔יךָ 9:אַל־ 10:תְּהִי־ 11:מֶ֖רִי 12:כְּבֵ֣ית 13:הַמֶּ֑רִי 14:פְּצֵ֣ה 15:פִ֔יךָ 16:וֶאֱכֹ֕ל 17:אֵ֥ת 18:אֲשֶׁר־ 19:אֲנִ֖י 20:נֹתֵ֥ן 21:אֵלֶֽיךָ׃
+EN: And you#0, son of man, listen to what#0 I#0 tell you#1. Do not be rebellious#0 like that rebellious#1 house. Open your mouth and eat what#1 I#1 give you#2.”
+g 0 = And you
+g 1 = son
+g 2 = of man
+g 6 = I#0
+g 11 = rebellious#0
+g 12 = like + house
+g 13 = that rebellious
+g 14 = Open
+g 15 = your mouth
+g 16 = and eat
+g 18 = what#1
+g 19 = I#1
+g 20 = give
+g 21 = you#2
+g 3 = listen to
+g 5 = what#0
+g 7 = tell
+g 8 = you#1
+g 9 = not
+g 10 = Do + be
+s 4 17 = unrendered direct-object markers
+
+@ 2:9
+HE: וָאֶרְאֶ֕ה וְהִנֵּה־יָ֖ד שְׁלוּחָ֣ה אֵלָ֑י וְהִנֵּה־ב֖וֹ מְגִלַּת־סֵֽפֶר׃
+TOK: 0:וָאֶרְאֶ֕ה 1:וְהִנֵּה־ 2:יָ֖ד 3:שְׁלוּחָ֣ה 4:אֵלָ֑י 5:וְהִנֵּה־ 6:ב֖וֹ 7:מְגִלַּת־ 8:סֵֽפֶר׃
+EN: Then I looked and#0 saw a#0 hand reaching out to me, and#1 in it was a#1 scroll,
+g 0 = Then I looked
+g 1 = and#0 saw
+g 2 = a#0 hand
+g 3 = reaching out
+g 4 = to me
+g 5 = and#1
+g 6 = in it
+g 7 8 = a#1 scroll
+t was = supplied copula
+
+@ 2:10
+HE: וַיִּפְרֹ֤שׂ אוֹתָהּ֙ לְפָנַ֔י וְהִ֥יא כְתוּבָ֖ה פָּנִ֣ים וְאָח֑וֹר וְכָת֣וּב אֵלֶ֔יהָ קִנִ֥ים וָהֶ֖גֶה וָהִֽי׃
+TOK: 0:וַיִּפְרֹ֤שׂ 1:אוֹתָהּ֙ 2:לְפָנַ֔י 3:וְהִ֥יא 4:כְתוּבָ֖ה 5:פָּנִ֣ים 6:וְאָח֑וֹר 7:וְכָת֣וּב 8:אֵלֶ֔יהָ 9:קִנִ֥ים 10:וָהֶ֖גֶה 11:וָהִֽי׃
+EN: which He unrolled before me. And written on the front and#0 back of#0 it were words of#1 lamentation, mourning, and#1 woe.
+g 2 = before me
+g 5 = on the front
+g 6 = and#0 back
+g 8 = of#0 it
+g 10 = mourning
+g 11 = and#1 woe
+g 0 = He unrolled
+g 1 = which
+g 4 = And written
+s 7 = repeated statement that words were written
+g 9 = lamentation
+s 3 = pronoun implicit in the written-on construction
+t were = supplied copula
+t words of = supplied collective heading for the three nouns

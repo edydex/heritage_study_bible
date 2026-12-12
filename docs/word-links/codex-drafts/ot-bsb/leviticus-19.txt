@@ -1,0 +1,660 @@
+# Old Testament BSB review: Leviticus 19
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 19:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit after said.
+
+@ 19:2
+HE: דַּבֵּ֞ר אֶל־כָּל־עֲדַ֧ת בְּנֵי־יִשְׂרָאֵ֛ל וְאָמַרְתָּ֥ אֲלֵהֶ֖ם קְדֹשִׁ֣ים תִּהְי֑וּ כִּ֣י קָד֔וֹשׁ אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:דַּבֵּ֞ר 1:אֶל־ 2:כָּל־ 3:עֲדַ֧ת 4:בְּנֵי־ 5:יִשְׂרָאֵ֛ל 6:וְאָמַרְתָּ֥ 7:אֲלֵהֶ֖ם 8:קְדֹשִׁ֣ים 9:תִּהְי֑וּ 10:כִּ֣י 11:קָד֔וֹשׁ 12:אֲנִ֖י 13:יְהוָ֥ה 14:אֱלֹהֵיכֶֽם׃
+EN: “Speak to the#0 whole congregation of Israel and tell them: Be holy#0 because I, the#1 LORD your God, am holy#1.
+g 0 = Speak
+g 1 = to
+g 2 = the#0 whole
+g 3 = congregation
+g 5 = of Israel
+g 6 = and tell
+g 7 = them
+g 8 = holy#0
+g 9 = Be
+g 10 = because
+g 11 = holy#1
+g 12 = I
+g 13 = the#1 LORD
+g 14 = your God
+s 4 = BSB renders the designation of the people simply as Israel.
+t am = Supplied copula in the LORD's declaration of holiness.
+
+@ 19:3
+HE: אִ֣ישׁ אִמּ֤וֹ וְאָבִיו֙ תִּירָ֔אוּ וְאֶת־שַׁבְּתֹתַ֖י תִּשְׁמֹ֑רוּ אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:אִ֣ישׁ 1:אִמּ֤וֹ 2:וְאָבִיו֙ 3:תִּירָ֔אוּ 4:וְאֶת־ 5:שַׁבְּתֹתַ֖י 6:תִּשְׁמֹ֑רוּ 7:אֲנִ֖י 8:יְהוָ֥ה 9:אֱלֹהֵיכֶֽם׃
+EN: Each of you#0 must#0 respect his mother and#0 father, and#1 you#1 must#1 keep My Sabbaths. I am the LORD your God.
+g 0 = Each of
+g 1 = his mother
+g 2 = and#0 father
+g 3 = you#0 must respect
+g 4 = and#1
+g 5 = My Sabbaths
+g 6 = you#1 must keep
+g 7 = I
+g 8 = the LORD
+g 9 = your God
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:4
+HE: אַל־תִּפְנוּ֙ אֶל־הָ֣אֱלִילִ֔ים וֵֽאלֹהֵי֙ מַסֵּכָ֔ה לֹ֥א תַעֲשׂ֖וּ לָכֶ֑ם אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:אַל־ 1:תִּפְנוּ֙ 2:אֶל־ 3:הָ֣אֱלִילִ֔ים 4:וֵֽאלֹהֵי֙ 5:מַסֵּכָ֔ה 6:לֹ֥א 7:תַעֲשׂ֖וּ 8:לָכֶ֑ם 9:אֲנִ֖י 10:יְהוָ֥ה 11:אֱלֹהֵיכֶֽם׃
+EN: Do not turn to idols or make for yourselves molten gods. I am the LORD your God.
+g 0 = Do not
+g 1 = turn
+g 2 = to
+g 3 = idols
+g 4 = or + gods
+g 5 = molten
+g 7 = make
+g 8 = for yourselves
+g 9 = I
+g 10 = the LORD
+g 11 = your God
+s 6 = BSB gives the initial negation scope over the second prohibition.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:5
+HE: וְכִ֧י תִזְבְּח֛וּ זֶ֥בַח שְׁלָמִ֖ים לַיהוָ֑ה לִֽרְצֹנְכֶ֖ם תִּזְבָּחֻֽהוּ׃
+TOK: 0:וְכִ֧י 1:תִזְבְּח֛וּ 2:זֶ֥בַח 3:שְׁלָמִ֖ים 4:לַיהוָ֑ה 5:לִֽרְצֹנְכֶ֖ם 6:תִּזְבָּחֻֽהוּ׃
+EN: When you#0 sacrifice a peace offering to the LORD, you#1 shall offer it for your acceptance.
+g 0 = When
+g 1 = you#0 sacrifice
+g 2 3 = a peace offering
+g 4 = to the LORD
+g 5 = for your acceptance
+g 6 = you#1 shall offer it
+
+@ 19:6
+HE: בְּי֧וֹם זִבְחֲכֶ֛ם יֵאָכֵ֖ל וּמִֽמָּחֳרָ֑ת וְהַנּוֹתָר֙ עַד־י֣וֹם הַשְּׁלִישִׁ֔י בָּאֵ֖שׁ יִשָּׂרֵֽף׃
+TOK: 0:בְּי֧וֹם 1:זִבְחֲכֶ֛ם 2:יֵאָכֵ֖ל 3:וּמִֽמָּחֳרָ֑ת 4:וְהַנּוֹתָר֙ 5:עַד־ 6:י֣וֹם 7:הַשְּׁלִישִׁ֔י 8:בָּאֵ֖שׁ 9:יִשָּׂרֵֽף׃
+EN: It shall be#0 eaten on#0 the#0 day#0 you sacrifice it, or on#1 the#1 next day#1; but what remains on#2 the#2 third day#2 must be#1 burned up.
+g 0 = on#0 the day
+g 1 = you sacrifice
+g 2 = It shall be eaten
+g 3 = or on the next day
+g 4 = but what remains
+g 5 = on#2 // BSB expresses the endpoint of remaining as the time of the third day.
+g 6 = day#2
+g 7 = the#2 third
+g 9 = must be burned up
+s 8 = English leaves the mention of fire implicit in burned up.
+t it = English supplies the offering as the object of sacrifice.
+
+@ 19:7
+HE: וְאִ֛ם הֵאָכֹ֥ל יֵאָכֵ֖ל בַּיּ֣וֹם הַשְּׁלִישִׁ֑י פִּגּ֥וּל ה֖וּא לֹ֥א יֵרָצֶֽה׃
+TOK: 0:וְאִ֛ם 1:הֵאָכֹ֥ל 2:יֵאָכֵ֖ל 3:בַּיּ֣וֹם 4:הַשְּׁלִישִׁ֑י 5:פִּגּ֥וּל 6:ה֖וּא 7:לֹ֥א 8:יֵרָצֶֽה׃
+EN: If any of it#0 is#0 eaten on the third day, it#1 is#1 tainted and will not be accepted.
+g 0 = If
+g 1 2 = is#0 eaten
+g 3 = on + day
+g 4 = the third
+g 5 = tainted
+g 6 = it#1
+g 7 = not
+g 8 = will + be accepted
+t any of it = English supplies a subject for the passive eating clause.
+t and = English coordinates the description and its consequence.
+t is#1 = Supplied copula where the independent pronoun renders it.
+
+@ 19:8
+HE: וְאֹֽכְלָיו֙ עֲוֺנ֣וֹ יִשָּׂ֔א כִּֽי־אֶת־קֹ֥דֶשׁ יְהוָ֖ה חִלֵּ֑ל וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵעַמֶּֽיהָ׃
+TOK: 0:וְאֹֽכְלָיו֙ 1:עֲוֺנ֣וֹ 2:יִשָּׂ֔א 3:כִּֽי־ 4:אֶת־ 5:קֹ֥דֶשׁ 6:יְהוָ֖ה 7:חִלֵּ֑ל 8:וְנִכְרְתָ֛ה 9:הַנֶּ֥פֶשׁ 10:הַהִ֖וא 11:מֵעַמֶּֽיהָ׃
+EN: Whoever eats it will bear his#0 iniquity, for he has profaned what is holy to the LORD. That person must be cut off from his#1 people.
+g 0 = Whoever eats it
+g 1 = his#0 iniquity
+g 2 = will bear
+g 3 = for
+g 5 = what + holy
+g 6 = to the LORD
+g 7 = he has profaned
+g 8 = must be cut off
+g 9 = person
+g 10 = That
+g 11 = from his people
+s 4 = The object marker has no English counterpart.
+t is = Supplied copula in the description of the profaned object.
+
+@ 19:9
+HE: וּֽבְקֻצְרְכֶם֙ אֶת־קְצִ֣יר אַרְצְכֶ֔ם לֹ֧א תְכַלֶּ֛ה פְּאַ֥ת שָׂדְךָ֖ לִקְצֹ֑ר וְלֶ֥קֶט קְצִֽירְךָ֖ לֹ֥א תְלַקֵּֽט׃
+TOK: 0:וּֽבְקֻצְרְכֶם֙ 1:אֶת־ 2:קְצִ֣יר 3:אַרְצְכֶ֔ם 4:לֹ֧א 5:תְכַלֶּ֛ה 6:פְּאַ֥ת 7:שָׂדְךָ֖ 8:לִקְצֹ֑ר 9:וְלֶ֥קֶט 10:קְצִֽירְךָ֖ 11:לֹ֥א 12:תְלַקֵּֽט׃
+EN: When you#0 reap#0 the#0 harvest#0 of#0 your#0 land, you#1 are not to#0 reap#1 to#1 the#1 very edges of#1 your#1 field or gather the#2 gleanings of#2 your#2 harvest#1.
+g 0 = When you reap
+g 2 = the#0 harvest
+g 3 = of#0 your land
+g 4 = not
+g 5 8 = you#1 are + to#0 reap to // BSB conveys completing the reaping by the stated extent.
+g 6 = the#1 very edges
+g 7 = of#1 your field
+g 9 = or + the#2 gleanings
+g 10 = of#2 your harvest
+g 12 = gather
+s 1 = The object marker has no English counterpart.
+s 11 = The initial English negation also governs the second prohibition.
+
+@ 19:10
+HE: וְכַרְמְךָ֙ לֹ֣א תְעוֹלֵ֔ל וּפֶ֥רֶט כַּרְמְךָ֖ לֹ֣א תְלַקֵּ֑ט לֶֽעָנִ֤י וְלַגֵּר֙ תַּעֲזֹ֣ב אֹתָ֔ם אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:וְכַרְמְךָ֙ 1:לֹ֣א 2:תְעוֹלֵ֔ל 3:וּפֶ֥רֶט 4:כַּרְמְךָ֖ 5:לֹ֣א 6:תְלַקֵּ֑ט 7:לֶֽעָנִ֤י 8:וְלַגֵּר֙ 9:תַּעֲזֹ֣ב 10:אֹתָ֔ם 11:אֲנִ֖י 12:יְהוָ֥ה 13:אֱלֹהֵיכֶֽם׃
+EN: You must not strip your#0 vineyard bare or gather its fallen grapes. Leave them for the#0 poor and the#1 foreigner. I am the#2 LORD your#1 God.
+g 0 = your#0 vineyard
+g 1 = not
+g 2 = You must + strip + bare
+g 3 = or + fallen grapes
+g 4 = its
+g 6 = gather
+g 7 = for the poor
+g 8 = and the foreigner
+g 9 = Leave
+g 10 = them
+g 11 = I
+g 12 = the#2 LORD
+g 13 = your#1 God
+s 5 = The initial English negation also governs the second prohibition.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:11
+HE: לֹ֖א תִּגְנֹ֑בוּ וְלֹא־תְכַחֲשׁ֥וּ וְלֹֽא־תְשַׁקְּר֖וּ אִ֥ישׁ בַּעֲמִיתֽוֹ׃
+TOK: 0:לֹ֖א 1:תִּגְנֹ֑בוּ 2:וְלֹא־ 3:תְכַחֲשׁ֥וּ 4:וְלֹֽא־ 5:תְשַׁקְּר֖וּ 6:אִ֥ישׁ 7:בַּעֲמִיתֽוֹ׃
+EN: You#0 must#0 not#0 steal. You#1 must#1 not#1 lie or deceive one another.
+g 0 = not#0
+g 1 = You#0 must + steal
+g 2 = not#1
+g 3 = You#1 must + lie
+g 4 = or
+g 5 = deceive
+g 6 = one
+g 7 = another
+
+@ 19:12
+HE: וְלֹֽא־תִשָּׁבְע֥וּ בִשְׁמִ֖י לַשָּׁ֑קֶר וְחִלַּלְתָּ֛ אֶת־שֵׁ֥ם אֱלֹהֶ֖יךָ אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְלֹֽא־ 1:תִשָּׁבְע֥וּ 2:בִשְׁמִ֖י 3:לַשָּׁ֑קֶר 4:וְחִלַּלְתָּ֛ 5:אֶת־ 6:שֵׁ֥ם 7:אֱלֹהֶ֖יךָ 8:אֲנִ֥י 9:יְהוָֽה׃
+EN: You must not swear falsely by My name#0 and so profane the#0 name#1 of your God. I am the#1 LORD.
+g 0 = not
+g 1 = You must + swear
+g 2 = by My name
+g 3 = falsely
+g 4 = and so profane
+g 6 = the#0 name
+g 7 = of your God
+g 8 = I
+g 9 = the#1 LORD
+s 5 = The object marker has no English counterpart.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:13
+HE: לֹֽא־תַעֲשֹׁ֥ק אֶת־רֵֽעֲךָ֖ וְלֹ֣א תִגְזֹ֑ל לֹֽא־תָלִ֞ין פְּעֻלַּ֥ת שָׂכִ֛יר אִתְּךָ֖ עַד־בֹּֽקֶר׃
+TOK: 0:לֹֽא־ 1:תַעֲשֹׁ֥ק 2:אֶת־ 3:רֵֽעֲךָ֖ 4:וְלֹ֣א 5:תִגְזֹ֑ל 6:לֹֽא־ 7:תָלִ֞ין 8:פְּעֻלַּ֥ת 9:שָׂכִ֛יר 10:אִתְּךָ֖ 11:עַד־ 12:בֹּֽקֶר׃
+EN: You#0 must#0 not#0 defraud your neighbor or rob him.  You#1 must#1 not#1 withhold until morning the wages due a hired hand.
+g 0 = not#0
+g 1 = You#0 must + defraud
+g 3 = your neighbor
+g 4 = or
+g 5 = rob
+g 6 = not#1
+g 7 = You#1 must + withhold
+g 8 = the wages
+g 9 = due a hired hand
+g 11 = until
+g 12 = morning
+s 2 = The object marker has no English counterpart.
+s 10 = H854 is implicit when BSB recasts keeping the wages with oneself as withholding.
+t him = English supplies the neighbor as the object of rob.
+
+@ 19:14
+HE: לֹא־תְקַלֵּ֣ל חֵרֵ֔שׁ וְלִפְנֵ֣י עִוֵּ֔ר לֹ֥א תִתֵּ֖ן מִכְשֹׁ֑ל וְיָרֵ֥אתָ מֵּאֱלֹהֶ֖יךָ אֲנִ֥י יְהוָֽה׃
+TOK: 0:לֹא־ 1:תְקַלֵּ֣ל 2:חֵרֵ֔שׁ 3:וְלִפְנֵ֣י 4:עִוֵּ֔ר 5:לֹ֥א 6:תִתֵּ֖ן 7:מִכְשֹׁ֑ל 8:וְיָרֵ֥אתָ 9:מֵּאֱלֹהֶ֖יךָ 10:אֲנִ֥י 11:יְהוָֽה׃
+EN: You must not curse the#0 deaf or place a stumbling block before the#1 blind, but you shall fear your God. I am the#2 LORD.
+g 0 = not
+g 1 = You must + curse
+g 2 = the#0 deaf
+g 3 = or + before
+g 4 = the#1 blind
+g 6 = place
+g 7 = a stumbling block
+g 8 = but you shall fear
+g 9 = your God
+g 10 = I
+g 11 = the#2 LORD
+s 5 = English gives the initial negation scope over the second prohibition.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:15
+HE: לֹא־תַעֲשׂ֥וּ עָ֙וֶל֙ בַּמִּשְׁפָּ֔ט לֹא־תִשָּׂ֣א פְנֵי־דָ֔ל וְלֹ֥א תֶהְדַּ֖ר פְּנֵ֣י גָד֑וֹל בְּצֶ֖דֶק תִּשְׁפֹּ֥ט עֲמִיתֶֽךָ׃
+TOK: 0:לֹא־ 1:תַעֲשׂ֥וּ 2:עָ֙וֶל֙ 3:בַּמִּשְׁפָּ֔ט 4:לֹא־ 5:תִשָּׂ֣א 6:פְנֵי־ 7:דָ֔ל 8:וְלֹ֥א 9:תֶהְדַּ֖ר 10:פְּנֵ֣י 11:גָד֑וֹל 12:בְּצֶ֖דֶק 13:תִּשְׁפֹּ֥ט 14:עֲמִיתֶֽךָ׃
+EN: You must#0 not#0 pervert justice; you#0 must#1 not#1 show partiality to#0 the#0 poor or favoritism to#1 the#1 rich; you#1 are to#2 judge your neighbor fairly.
+g 0 = not#0
+g 1 2 = You must + pervert
+g 3 = justice
+g 4 = not#1
+g 5 6 = you#0 must + show partiality // BSB renders the lifting of a face as showing partiality.
+g 7 = to#0 the poor
+g 8 = or
+g 9 10 = favoritism // BSB renders the honoring of a face as favoritism.
+g 11 = to#1 the rich
+g 12 = fairly
+g 13 = you#1 are to judge
+g 14 = your neighbor
+
+@ 19:16
+HE: לֹא־תֵלֵ֤ךְ רָכִיל֙ בְּעַמֶּ֔יךָ לֹ֥א תַעֲמֹ֖ד עַל־דַּ֣ם רֵעֶ֑ךָ אֲנִ֖י יְהוָֽה׃
+TOK: 0:לֹא־ 1:תֵלֵ֤ךְ 2:רָכִיל֙ 3:בְּעַמֶּ֔יךָ 4:לֹ֥א 5:תַעֲמֹ֖ד 6:עַל־ 7:דַּ֣ם 8:רֵעֶ֑ךָ 9:אֲנִ֖י 10:יְהוָֽה׃
+EN: You#0 must#0 not#0 go about spreading slander among your#0 people.  You#1 must#1 not#1 endanger the#0 life of your#1 neighbor. I am the#1 LORD.
+g 0 = not#0
+g 1 = You#0 must + go about
+g 2 = spreading slander
+g 3 = among your people
+g 4 = not#1
+g 5 6 = You#1 must + endanger // BSB renders standing upon the neighbor's blood as endangering his life.
+g 7 = the#0 life
+g 8 = of your neighbor
+g 9 = I
+g 10 = the#1 LORD
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:17
+HE: לֹֽא־תִשְׂנָ֥א אֶת־אָחִ֖יךָ בִּלְבָבֶ֑ךָ הוֹכֵ֤חַ תּוֹכִ֙יחַ֙ אֶת־עֲמִיתֶ֔ךָ וְלֹא־תִשָּׂ֥א עָלָ֖יו חֵֽטְא׃
+TOK: 0:לֹֽא־ 1:תִשְׂנָ֥א 2:אֶת־ 3:אָחִ֖יךָ 4:בִּלְבָבֶ֑ךָ 5:הוֹכֵ֤חַ 6:תּוֹכִ֙יחַ֙ 7:אֶת־ 8:עֲמִיתֶ֔ךָ 9:וְלֹא־ 10:תִשָּׂ֥א 11:עָלָ֖יו 12:חֵֽטְא׃
+EN: You must not#0 harbor hatred against your#0 brother in your#1 heart. Directly rebuke your#2 neighbor, so that you will not#1 incur guilt on account of him.
+g 0 = not#0
+g 1 = You must + harbor hatred against
+g 3 = your#0 brother
+g 4 = in your heart
+g 5 6 = Directly rebuke
+g 8 = your#2 neighbor
+g 9 = so that + not#1
+g 10 = you will + incur
+g 11 = on account of him
+g 12 = guilt
+s 2 7 = The object marker has no English counterpart.
+
+@ 19:18
+HE: לֹֽא־תִקֹּ֤ם וְלֹֽא־תִטֹּר֙ אֶת־בְּנֵ֣י עַמֶּ֔ךָ וְאָֽהַבְתָּ֥ לְרֵעֲךָ֖ כָּמ֑וֹךָ אֲנִ֖י יְהוָֽה׃
+TOK: 0:לֹֽא־ 1:תִקֹּ֤ם 2:וְלֹֽא־ 3:תִטֹּר֙ 4:אֶת־ 5:בְּנֵ֣י 6:עַמֶּ֔ךָ 7:וְאָֽהַבְתָּ֥ 8:לְרֵעֲךָ֖ 9:כָּמ֑וֹךָ 10:אֲנִ֖י 11:יְהוָֽה׃
+EN: Do not seek revenge or bear a grudge against any of your#0 people, but love your#1 neighbor as yourself. I am the LORD.
+g 0 = Do not
+g 1 = seek revenge
+g 2 = or
+g 3 = bear a grudge against
+g 5 = any of
+g 6 = your#0 people
+g 7 = but love
+g 8 = your#1 neighbor
+g 9 = as yourself
+g 10 = I
+g 11 = the LORD
+s 4 = The object marker has no English counterpart.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:19
+HE: אֶֽת־חֻקֹּתַי֮ תִּשְׁמֹרוּ֒ בְּהֶמְתְּךָ֙ לֹא־תַרְבִּ֣יעַ כִּלְאַ֔יִם שָׂדְךָ֖ לֹא־תִזְרַ֣ע כִּלְאָ֑יִם וּבֶ֤גֶד כִּלְאַ֙יִם֙ שַֽׁעַטְנֵ֔ז לֹ֥א יַעֲלֶ֖ה עָלֶֽיךָ׃
+TOK: 0:אֶֽת־ 1:חֻקֹּתַי֮ 2:תִּשְׁמֹרוּ֒ 3:בְּהֶמְתְּךָ֙ 4:לֹא־ 5:תַרְבִּ֣יעַ 6:כִּלְאַ֔יִם 7:שָׂדְךָ֖ 8:לֹא־ 9:תִזְרַ֣ע 10:כִּלְאָ֑יִם 11:וּבֶ֤גֶד 12:כִּלְאַ֙יִם֙ 13:שַֽׁעַטְנֵ֔ז 14:לֹ֥א 15:יַעֲלֶ֖ה 16:עָלֶֽיךָ׃
+EN: You#0 are to keep My statutes. You#1 shall#0 not#0 crossbreed two#0 different kinds#0 of#0 livestock; you#0 shall#1 not#1 sow your fields with two#1 kinds#1 of#1 seed; and you#1 shall#2 not#2 wear clothing made of#2 two#2 kinds#2 of#3 material.
+g 1 = My statutes
+g 2 = You#0 are to keep
+g 3 = of#0 livestock
+g 4 = not#0
+g 5 = You#1 shall + crossbreed
+g 6 = two#0 different kinds
+g 7 = your fields
+g 8 = not#1
+g 9 = you#0 shall + sow + with
+g 10 = two#1 kinds
+g 11 = and + clothing
+g 12 = two#2 kinds
+g 13 = made of + of#3 material // BSB expresses the mixed fabric with a material phrase.
+g 14 = not#2
+g 15 = you#1 shall + wear
+s 0 = The object marker has no English counterpart.
+s 16 = English wear implicitly expresses the position on the person.
+t of#1 seed = English supplies what is sown.
+
+@ 19:20
+HE: וְ֠אִישׁ כִּֽי־יִשְׁכַּ֨ב אֶת־אִשָּׁ֜ה שִׁכְבַת־זֶ֗רַע וְהִ֤וא שִׁפְחָה֙ נֶחֱרֶ֣פֶת לְאִ֔ישׁ וְהָפְדֵּה֙ לֹ֣א נִפְדָּ֔תָה א֥וֹ חֻפְשָׁ֖ה לֹ֣א נִתַּן־לָ֑הּ בִּקֹּ֧רֶת תִּהְיֶ֛ה לֹ֥א יוּמְת֖וּ כִּי־לֹ֥א חֻפָּֽשָׁה׃
+TOK: 0:וְ֠אִישׁ 1:כִּֽי־ 2:יִשְׁכַּ֨ב 3:אֶת־ 4:אִשָּׁ֜ה 5:שִׁכְבַת־ 6:זֶ֗רַע 7:וְהִ֤וא 8:שִׁפְחָה֙ 9:נֶחֱרֶ֣פֶת 10:לְאִ֔ישׁ 11:וְהָפְדֵּה֙ 12:לֹ֣א 13:נִפְדָּ֔תָה 14:א֥וֹ 15:חֻפְשָׁ֖ה 16:לֹ֣א 17:נִתַּן־ 18:לָ֑הּ 19:בִּקֹּ֧רֶת 20:תִּהְיֶ֛ה 21:לֹ֥א 22:יוּמְת֖וּ 23:כִּי־ 24:לֹ֥א 25:חֻפָּֽשָׁה׃
+EN: If a#0 man#0 lies carnally with a#1 slave girl promised to#0 another man#1 but who has not#0 been#0 redeemed or given her freedom, there must be#0 due punishment. But they are not#1 to#1 be#1 put to#2 death, because she had not#2 been#1 freed.
+g 0 = a#0 man
+g 1 = If
+g 2 = lies
+g 3 = with // The preposition is H854 here.
+g 4 8 = a#1 slave girl
+g 5 6 = carnally
+g 9 = promised
+g 10 = to#0 + man#1
+g 11 13 = but + has + been#0 redeemed
+g 12 = not#0
+g 14 = or
+g 15 = freedom
+g 17 = given
+g 18 = her
+g 19 = due punishment
+g 20 = there must be
+g 21 = not#1
+g 22 = they are + to#1 be put to death
+g 23 = because
+g 24 = not#2
+g 25 = she had + been#1 freed
+s 7 = BSB combines the description of the woman and slave status into one noun phrase.
+s 16 = The first English negation also governs the giving of freedom.
+t another = English distinguishes the man to whom she was promised.
+t who = English supplies the relative connector.
+t But = English marks the contrast before the penalty clause.
+
+@ 19:21
+HE: וְהֵבִ֤יא אֶת־אֲשָׁמוֹ֙ לַֽיהוָ֔ה אֶל־פֶּ֖תַח אֹ֣הֶל מוֹעֵ֑ד אֵ֖יל אָשָֽׁם׃
+TOK: 0:וְהֵבִ֤יא 1:אֶת־ 2:אֲשָׁמוֹ֙ 3:לַֽיהוָ֔ה 4:אֶל־ 5:פֶּ֖תַח 6:אֹ֣הֶל 7:מוֹעֵ֑ד 8:אֵ֖יל 9:אָשָֽׁם׃
+EN: The man, however, must bring a ram to#0 the#0 entrance to#1 the#1 Tent of Meeting as his guilt offering to#2 the#2 LORD.
+g 0 = however, must bring
+g 2 = as his guilt offering
+g 3 = to#2 the LORD
+g 4 = to#0
+g 5 = the#0 entrance
+g 6 = to#1 the Tent
+g 7 = of Meeting
+g 8 = a ram
+s 1 = The object marker has no English counterpart.
+s 9 = BSB states the guilt offering once.
+t The man = English names the subject represented by the finite verb ending.
+
+@ 19:22
+HE: וְכִפֶּר֩ עָלָ֨יו הַכֹּהֵ֜ן בְּאֵ֤יל הָֽאָשָׁם֙ לִפְנֵ֣י יְהוָ֔ה עַל־חַטָּאת֖וֹ אֲשֶׁ֣ר חָטָ֑א וְנִסְלַ֣ח ל֔וֹ מֵחַטָּאת֖וֹ אֲשֶׁ֥ר חָטָֽא׃
+TOK: 0:וְכִפֶּר֩ 1:עָלָ֨יו 2:הַכֹּהֵ֜ן 3:בְּאֵ֤יל 4:הָֽאָשָׁם֙ 5:לִפְנֵ֣י 6:יְהוָ֔ה 7:עַל־ 8:חַטָּאת֖וֹ 9:אֲשֶׁ֣ר 10:חָטָ֑א 11:וְנִסְלַ֣ח 12:ל֔וֹ 13:מֵחַטָּאת֖וֹ 14:אֲשֶׁ֥ר 15:חָטָֽא׃
+EN: The priest shall make atonement on his behalf before the#0 LORD with the#1 ram of the#2 guilt offering for the#3 sin#0 he#0 has#0 committed#0, and he#1 will be forgiven the#4 sin#1 he#2 has#1 committed#1.
+g 0 = shall make atonement
+g 1 = on his behalf
+g 2 = The priest
+g 3 = with the ram
+g 4 = of the guilt offering
+g 5 = before
+g 6 = the#0 LORD
+g 7 = for
+g 8 = the#3 sin
+g 10 = he#0 has committed
+g 11 = and + will be forgiven
+g 12 = he#1 // BSB makes the dative beneficiary the subject of the passive.
+g 13 = the#4 sin
+g 15 = he#2 has committed
+s 9 14 = The English relative clauses leave that unspoken.
+
+@ 19:23
+HE: וְכִי־תָבֹ֣אוּ אֶל־הָאָ֗רֶץ וּנְטַעְתֶּם֙ כָּל־עֵ֣ץ מַאֲכָ֔ל וַעֲרַלְתֶּ֥ם עָרְלָת֖וֹ אֶת־פִּרְי֑וֹ שָׁלֹ֣שׁ שָׁנִ֗ים יִהְיֶ֥ה לָכֶ֛ם עֲרֵלִ֖ים לֹ֥א יֵאָכֵֽל׃
+TOK: 0:וְכִי־ 1:תָבֹ֣אוּ 2:אֶל־ 3:הָאָ֗רֶץ 4:וּנְטַעְתֶּם֙ 5:כָּל־ 6:עֵ֣ץ 7:מַאֲכָ֔ל 8:וַעֲרַלְתֶּ֥ם 9:עָרְלָת֖וֹ 10:אֶת־ 11:פִּרְי֑וֹ 12:שָׁלֹ֣שׁ 13:שָׁנִ֗ים 14:יִהְיֶ֥ה 15:לָכֶ֛ם 16:עֲרֵלִ֖ים 17:לֹ֥א 18:יֵאָכֵֽל׃
+EN: When you#0 enter the#0 land and#0 plant any kind of tree for food, you#1 shall regard the#1 fruit as forbidden#0. For three years it will be#0 forbidden#1 to you#2 and#1 must not be#1 eaten.
+g 0 = When
+g 1 = you#0 enter
+g 3 = the#0 land
+g 4 = and#0 plant
+g 5 = any
+g 6 = tree
+g 7 = for food
+g 8 = you#1 shall regard
+g 9 = as forbidden
+g 11 = the#1 fruit
+g 12 = three
+g 13 = For + years
+g 14 = it will be
+g 15 = to you
+g 16 = forbidden#1
+g 17 = and#1 + not
+g 18 = must + be#1 eaten
+s 2 = English enter takes its destination as a direct object.
+s 10 = The object marker has no English counterpart.
+t kind of = English gives an explicit classificatory phrase for any tree.
+
+@ 19:24
+HE: וּבַשָּׁנָה֙ הָרְבִיעִ֔ת יִהְיֶ֖ה כָּל־פִּרְי֑וֹ קֹ֥דֶשׁ הִלּוּלִ֖ים לַיהוָֽה׃
+TOK: 0:וּבַשָּׁנָה֙ 1:הָרְבִיעִ֔ת 2:יִהְיֶ֖ה 3:כָּל־ 4:פִּרְי֑וֹ 5:קֹ֥דֶשׁ 6:הִלּוּלִ֖ים 7:לַיהוָֽה׃
+EN: In the#0 fourth year all its fruit must be consecrated as a praise offering to the#1 LORD.
+g 0 = In + year
+g 1 = the#0 fourth
+g 2 = must be
+g 3 = all
+g 4 = its fruit
+g 5 = consecrated
+g 6 = as a praise offering
+g 7 = to the LORD
+
+@ 19:25
+HE: וּבַשָּׁנָ֣ה הַחֲמִישִׁ֗ת תֹּֽאכְלוּ֙ אֶת־פִּרְי֔וֹ לְהוֹסִ֥יף לָכֶ֖ם תְּבוּאָת֑וֹ אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:וּבַשָּׁנָ֣ה 1:הַחֲמִישִׁ֗ת 2:תֹּֽאכְלוּ֙ 3:אֶת־ 4:פִּרְי֔וֹ 5:לְהוֹסִ֥יף 6:לָכֶ֖ם 7:תְּבוּאָת֑וֹ 8:אֲנִ֖י 9:יְהוָ֥ה 10:אֱלֹהֵיכֶֽם׃
+EN: But in the#0 fifth year you may eat its fruit; thus your#0 harvest will be increased. I am the#1 LORD your#1 God.
+g 0 = But in + year
+g 1 = the#0 fifth
+g 2 = you may eat
+g 4 = its fruit
+g 5 = thus + will be increased
+g 6 = your#0 // The source dative gives the beneficiary of the increase.
+g 7 = harvest
+g 8 = I
+g 9 = the#1 LORD
+g 10 = your#1 God
+s 3 = The object marker has no English counterpart.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:26
+HE: לֹ֥א תֹאכְל֖וּ עַל־הַדָּ֑ם לֹ֥א תְנַחֲשׁ֖וּ וְלֹ֥א תְעוֹנֵֽנוּ׃
+TOK: 0:לֹ֥א 1:תֹאכְל֖וּ 2:עַל־ 3:הַדָּ֑ם 4:לֹ֥א 5:תְנַחֲשׁ֖וּ 6:וְלֹ֥א 7:תְעוֹנֵֽנוּ׃
+EN: You#0 must#0 not#0 eat anything with blood still in it.  You#1 must#1 not#1 practice divination or sorcery.
+g 0 = not#0
+g 1 = You#0 must + eat
+g 2 = with
+g 3 = blood
+g 4 = not#1
+g 5 = You#1 must + practice divination
+g 6 = or
+g 7 = sorcery
+t anything = English supplies the direct object of eat.
+t still in it = English specifies how the blood is present in the food.
+
+@ 19:27
+HE: לֹ֣א תַקִּ֔פוּ פְּאַ֖ת רֹאשְׁכֶ֑ם וְלֹ֣א תַשְׁחִ֔ית אֵ֖ת פְּאַ֥ת זְקָנֶֽךָ׃
+TOK: 0:לֹ֣א 1:תַקִּ֔פוּ 2:פְּאַ֖ת 3:רֹאשְׁכֶ֑ם 4:וְלֹ֣א 5:תַשְׁחִ֔ית 6:אֵ֖ת 7:פְּאַ֥ת 8:זְקָנֶֽךָ׃
+EN: You must not cut off#0 the#0 hair at the#1 sides of#0 your#0 head or clip off#1 the#2 edges of#1 your#1 beard.
+g 0 = not
+g 1 = You must + cut off
+g 2 = at the sides
+g 3 = of#0 your head
+g 4 = or
+g 5 = clip off
+g 7 = the#2 edges
+g 8 = of#1 your beard
+s 6 = The object marker has no English counterpart.
+t the#0 hair = English supplies the object inferred from the edges of the head.
+
+@ 19:28
+HE: וְשֶׂ֣רֶט לָנֶ֗פֶשׁ לֹ֤א תִתְּנוּ֙ בִּבְשַׂרְכֶ֔ם וּכְתֹ֣בֶת קַֽעֲקַ֔ע לֹ֥א תִתְּנ֖וּ בָּכֶ֑ם אֲנִ֖י יְהוָֽה׃
+TOK: 0:וְשֶׂ֣רֶט 1:לָנֶ֗פֶשׁ 2:לֹ֤א 3:תִתְּנוּ֙ 4:בִּבְשַׂרְכֶ֔ם 5:וּכְתֹ֣בֶת 6:קַֽעֲקַ֔ע 7:לֹ֥א 8:תִתְּנ֖וּ 9:בָּכֶ֑ם 10:אֲנִ֖י 11:יְהוָֽה׃
+EN: You must not make any cuts in your bodies for the#0 dead or put tattoo marks on yourselves. I am the#1 LORD.
+g 0 = cuts
+g 1 = for the dead
+g 2 = not
+g 3 = You must + make
+g 4 = in your bodies
+g 5 = or + marks
+g 6 = tattoo
+g 8 = put
+g 9 = on yourselves
+g 10 = I
+g 11 = the#1 LORD
+s 7 = English gives the first negation scope over both prohibitions.
+t any = English makes the quantity indefinite.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:29
+HE: אַל־תְּחַלֵּ֥ל אֶֽת־בִּתְּךָ֖ לְהַזְנוֹתָ֑הּ וְלֹא־תִזְנֶ֣ה הָאָ֔רֶץ וּמָלְאָ֥ה הָאָ֖רֶץ זִמָּֽה׃
+TOK: 0:אַל־ 1:תְּחַלֵּ֥ל 2:אֶֽת־ 3:בִּתְּךָ֖ 4:לְהַזְנוֹתָ֑הּ 5:וְלֹא־ 6:תִזְנֶ֣ה 7:הָאָ֔רֶץ 8:וּמָלְאָ֥ה 9:הָאָ֖רֶץ 10:זִמָּֽה׃
+EN: You must not defile your daughter by making her a prostitute, or the land will be prostituted and filled with depravity.
+g 0 = not
+g 1 = You must + defile
+g 3 = your daughter
+g 4 = by making her a prostitute
+g 5 = or
+g 6 = will be prostituted
+g 7 = the land
+g 8 = and filled with
+g 10 = depravity
+s 2 = The object marker has no English counterpart.
+s 9 = BSB gives the land once as the subject of both predicates.
+
+@ 19:30
+HE: אֶת־שַׁבְּתֹתַ֣י תִּשְׁמֹ֔רוּ וּמִקְדָּשִׁ֖י תִּירָ֑אוּ אֲנִ֖י יְהוָֽה׃
+TOK: 0:אֶת־ 1:שַׁבְּתֹתַ֣י 2:תִּשְׁמֹ֔רוּ 3:וּמִקְדָּשִׁ֖י 4:תִּירָ֑אוּ 5:אֲנִ֖י 6:יְהוָֽה׃
+EN: You must keep My#0 Sabbaths and have reverence for My#1 sanctuary. I am the LORD.
+g 1 = My#0 Sabbaths
+g 2 = You must keep
+g 3 = and + My#1 sanctuary
+g 4 = have reverence for
+g 5 = I
+g 6 = the LORD
+s 0 = The object marker has no English counterpart.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:31
+HE: אַל־תִּפְנ֤וּ אֶל־הָאֹבֹת֙ וְאֶל־הַיִּדְּעֹנִ֔ים אַל־תְּבַקְשׁ֖וּ לְטָמְאָ֣ה בָהֶ֑ם אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:אַל־ 1:תִּפְנ֤וּ 2:אֶל־ 3:הָאֹבֹת֙ 4:וְאֶל־ 5:הַיִּדְּעֹנִ֔ים 6:אַל־ 7:תְּבַקְשׁ֖וּ 8:לְטָמְאָ֣ה 9:בָהֶ֑ם 10:אֲנִ֖י 11:יְהוָ֥ה 12:אֱלֹהֵיכֶֽם׃
+EN: You must not#0 turn to mediums or#0 spiritists; do not#1 seek them#0 out, or#1 you will be defiled by them#1. I am the LORD your God.
+g 0 = not#0
+g 1 = You must + turn
+g 2 = to
+g 3 = mediums
+g 4 = or#0
+g 5 = spiritists
+g 6 = do not
+g 7 = seek + out
+g 8 = you will be defiled
+g 9 = by them
+g 10 = I
+g 11 = the LORD
+g 12 = your God
+t them#0 = English supplies the preceding objects of seek.
+t or#1 = English introduces the consequence explicitly.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:32
+HE: מִפְּנֵ֤י שֵׂיבָה֙ תָּק֔וּם וְהָדַרְתָּ֖ פְּנֵ֣י זָקֵ֑ן וְיָרֵ֥אתָ מֵּאֱלֹהֶ֖יךָ אֲנִ֥י יְהוָֽה׃
+TOK: 0:מִפְּנֵ֤י 1:שֵׂיבָה֙ 2:תָּק֔וּם 3:וְהָדַרְתָּ֖ 4:פְּנֵ֣י 5:זָקֵ֑ן 6:וְיָרֵ֥אתָ 7:מֵּאֱלֹהֶ֖יךָ 8:אֲנִ֥י 9:יְהוָֽה׃
+EN: You are to rise in the#0 presence of the#1 elderly, honor the#2 aged, and fear your God. I am the#3 LORD.
+g 0 = in the presence
+g 1 = of the elderly
+g 2 = You are to rise
+g 3 4 = honor // BSB renders the idiom of honoring the face with one verb.
+g 5 = the#2 aged
+g 6 = and fear
+g 7 = your God
+g 8 = I
+g 9 = the#3 LORD
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:33
+HE: וְכִֽי־יָג֧וּר אִתְּךָ֛ גֵּ֖ר בְּאַרְצְכֶ֑ם לֹ֥א תוֹנ֖וּ אֹתֽוֹ׃
+TOK: 0:וְכִֽי־ 1:יָג֧וּר 2:אִתְּךָ֛ 3:גֵּ֖ר 4:בְּאַרְצְכֶ֑ם 5:לֹ֥א 6:תוֹנ֖וּ 7:אֹתֽוֹ׃
+EN: When a foreigner resides with you#0 in your land, you#1 must not oppress him.
+g 0 = When
+g 1 = resides
+g 2 = with you
+g 3 = a foreigner
+g 4 = in your land
+g 5 = not
+g 6 = you#1 must + oppress
+g 7 = him
+
+@ 19:34
+HE: כְּאֶזְרָ֣ח מִכֶּם֩ יִהְיֶ֨ה לָכֶ֜ם הַגֵּ֣ר׀ הַגָּ֣ר אִתְּכֶ֗ם וְאָהַבְתָּ֥ לוֹ֙ כָּמ֔וֹךָ כִּֽי־גֵרִ֥ים הֱיִיתֶ֖ם בְּאֶ֣רֶץ מִצְרָ֑יִם אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:כְּאֶזְרָ֣ח 1:מִכֶּם֩ 2:יִהְיֶ֨ה 3:לָכֶ֜ם 4:הַגֵּ֣ר׀ 5:הַגָּ֣ר 6:אִתְּכֶ֗ם 7:וְאָהַבְתָּ֥ 8:לוֹ֙ 9:כָּמ֔וֹךָ 10:כִּֽי־ 11:גֵרִ֥ים 12:הֱיִיתֶ֖ם 13:בְּאֶ֣רֶץ 14:מִצְרָ֑יִם 15:אֲנִ֖י 16:יְהוָ֥ה 17:אֱלֹהֵיכֶֽם׃
+EN: You must treat the#0 foreigner living among you#0 as#0 native-born and love him as#1 yourself, for you#1 were foreigners in the#1 land of Egypt. I am the#2 LORD your God.
+g 0 = as#0 native-born
+g 2 = You must treat
+g 4 = the#0 foreigner
+g 5 = living
+g 6 = among you
+g 7 = and love
+g 8 = him
+g 9 = as#1 yourself
+g 10 = for
+g 11 = foreigners
+g 12 = you#1 were
+g 13 = in the land
+g 14 = of Egypt
+g 15 = I
+g 16 = the#2 LORD
+g 17 = your God
+s 1 = BSB leaves the native's membership in the group implicit.
+s 3 = English gives the judging group as the subject of treat.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:35
+HE: לֹא־תַעֲשׂ֥וּ עָ֖וֶל בַּמִּשְׁפָּ֑ט בַּמִּדָּ֕ה בַּמִּשְׁקָ֖ל וּבַמְּשׂוּרָֽה׃
+TOK: 0:לֹא־ 1:תַעֲשׂ֥וּ 2:עָ֖וֶל 3:בַּמִּשְׁפָּ֑ט 4:בַּמִּדָּ֕ה 5:בַּמִּשְׁקָ֖ל 6:וּבַמְּשׂוּרָֽה׃
+EN: You must not use dishonest measures of length, weight, or volume.
+g 0 = not
+g 1 = You must + use
+g 2 = dishonest
+g 4 = measures of length
+g 5 = weight
+g 6 = or volume
+s 3 = BSB gives the standards of judging in terms of the following measures.
+
+@ 19:36
+HE: מֹ֧אזְנֵי צֶ֣דֶק אַבְנֵי־צֶ֗דֶק אֵ֥יפַת צֶ֛דֶק וְהִ֥ין צֶ֖דֶק יִהְיֶ֣ה לָכֶ֑ם אֲנִי֙ יְהוָ֣ה אֱלֹֽהֵיכֶ֔ם אֲשֶׁר־הוֹצֵ֥אתִי אֶתְכֶ֖ם מֵאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:מֹ֧אזְנֵי 1:צֶ֣דֶק 2:אַבְנֵי־ 3:צֶ֗דֶק 4:אֵ֥יפַת 5:צֶ֛דֶק 6:וְהִ֥ין 7:צֶ֖דֶק 8:יִהְיֶ֣ה 9:לָכֶ֑ם 10:אֲנִי֙ 11:יְהוָ֣ה 12:אֱלֹֽהֵיכֶ֔ם 13:אֲשֶׁר־ 14:הוֹצֵ֥אתִי 15:אֶתְכֶ֖ם 16:מֵאֶ֥רֶץ 17:מִצְרָֽיִם׃
+EN: You shall maintain honest#0 scales and#0 weights, an#0 honest#1 ephah, and#1 an#1 honest#2 hin. I am the#0 LORD your God, who brought you out of#0 the#1 land of#1 Egypt.
+g 0 = scales
+g 1 = honest#0
+g 2 = weights
+g 4 = ephah
+g 5 = an#0 honest
+g 6 = and#1 + hin
+g 7 = an#1 honest
+g 8 = You shall maintain
+g 10 = I
+g 11 = the#0 LORD
+g 12 = your God
+g 13 = who
+g 14 = brought
+g 15 = you
+g 16 = out of the land
+g 17 = of#1 Egypt
+s 3 = BSB gives honest once over both the scales and the weights.
+s 9 = English renders the possessive construction with maintain and its subject.
+t and#0 = English supplies coordination between the first two items.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 19:37
+HE: וּשְׁמַרְתֶּ֤ם אֶת־כָּל־חֻקֹּתַי֙ וְאֶת־כָּל־מִשְׁפָּטַ֔י וַעֲשִׂיתֶ֖ם אֹתָ֑ם אֲנִ֖י יְהוָֽה׃
+TOK: 0:וּשְׁמַרְתֶּ֤ם 1:אֶת־ 2:כָּל־ 3:חֻקֹּתַי֙ 4:וְאֶת־ 5:כָּל־ 6:מִשְׁפָּטַ֔י 7:וַעֲשִׂיתֶ֖ם 8:אֹתָ֑ם 9:אֲנִ֖י 10:יְהוָֽה׃
+EN: You must keep all#0 My#0 statutes and#0 all#1 My#1 ordinances and#1 follow them. I am the LORD.”
+g 0 = You must keep
+g 2 = all#0
+g 3 = My#0 statutes
+g 4 = and#0
+g 5 = all#1
+g 6 = My#1 ordinances
+g 7 = and#1 follow
+g 8 = them
+g 9 = I
+g 10 = the LORD
+s 1 = The object marker has no English counterpart.
+t am = Supplied copula in the LORD's self-identification.

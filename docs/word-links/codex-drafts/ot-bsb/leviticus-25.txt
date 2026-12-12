@@ -1,0 +1,1011 @@
+# Old Testament BSB review: Leviticus 25
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 25:1
+HE: וַיְדַבֵּ֤ר יְהוָה֙ אֶל־מֹשֶׁ֔ה בְּהַ֥ר סִינַ֖י לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֤ר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:בְּהַ֥ר 5:סִינַ֖י 6:לֵאמֹֽר׃
+EN: Then the LORD said to Moses on Mount Sinai,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+g 4 = on Mount
+g 5 = Sinai
+s 6 = The introductory verb of saying has no separate English after “said.”
+
+@ 25:2
+HE: דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם כִּ֤י תָבֹ֙אוּ֙ אֶל־הָאָ֔רֶץ אֲשֶׁ֥ר אֲנִ֖י נֹתֵ֣ן לָכֶ֑ם וְשָׁבְתָ֣ה הָאָ֔רֶץ שַׁבָּ֖ת לַיהוָֽה׃
+TOK: 0:דַּבֵּ֞ר 1:אֶל־ 2:בְּנֵ֤י 3:יִשְׂרָאֵל֙ 4:וְאָמַרְתָּ֣ 5:אֲלֵהֶ֔ם 6:כִּ֤י 7:תָבֹ֙אוּ֙ 8:אֶל־ 9:הָאָ֔רֶץ 10:אֲשֶׁ֥ר 11:אֲנִ֖י 12:נֹתֵ֣ן 13:לָכֶ֑ם 14:וְשָׁבְתָ֣ה 15:הָאָ֔רֶץ 16:שַׁבָּ֖ת 17:לַיהוָֽה׃
+EN: “Speak to#0 the#0 Israelites and say to#1 them: When you#0 enter the#1 land#0 that I am giving you#1, the#2 land#1 itself must observe a Sabbath to#2 the#3 LORD.
+g 0 = Speak
+g 1 = to#0
+g 6 = When
+g 7 = you#0 enter
+g 9 = the#1 land
+g 10 = that
+g 11 = I
+g 12 = am giving
+g 13 = you#1
+g 14 = must observe
+g 16 = a Sabbath
+g 17 = to#2 the LORD
+g 2 3 = the#0 Israelites
+g 4 = and say
+g 5 = to#1 them
+g 15 = the#2 land
+s 8 = “Enter” takes the place entered directly.
+t itself = BSB emphasizes the named subject.
+
+@ 25:3
+HE: שֵׁ֤שׁ שָׁנִים֙ תִּזְרַ֣ע שָׂדֶ֔ךָ וְשֵׁ֥שׁ שָׁנִ֖ים תִּזְמֹ֣ר כַּרְמֶ֑ךָ וְאָסַפְתָּ֖ אֶת־תְּבוּאָתָֽהּ׃
+TOK: 0:שֵׁ֤שׁ 1:שָׁנִים֙ 2:תִּזְרַ֣ע 3:שָׂדֶ֔ךָ 4:וְשֵׁ֥שׁ 5:שָׁנִ֖ים 6:תִּזְמֹ֣ר 7:כַּרְמֶ֑ךָ 8:וְאָסַפְתָּ֖ 9:אֶת־ 10:תְּבוּאָתָֽהּ׃
+EN: For six years you may sow your#0 field and#0 prune your#1 vineyard and#1 gather its crops.
+g 0 = For six
+g 1 = years
+g 2 = you may sow
+g 3 = your#0 field
+g 7 = your#1 vineyard
+g 8 = and#1 gather
+g 10 = its crops
+g 4 = and#0
+g 6 = prune
+s 5 = BSB shares the first “six years” with the next clause.
+s 9 = The object marker has no English counterpart.
+
+@ 25:4
+HE: וּבַשָּׁנָ֣ה הַשְּׁבִיעִ֗ת שַׁבַּ֤ת שַׁבָּתוֹן֙ יִהְיֶ֣ה לָאָ֔רֶץ שַׁבָּ֖ת לַיהוָ֑ה שָֽׂדְךָ֙ לֹ֣א תִזְרָ֔ע וְכַרְמְךָ֖ לֹ֥א תִזְמֹֽר׃
+TOK: 0:וּבַשָּׁנָ֣ה 1:הַשְּׁבִיעִ֗ת 2:שַׁבַּ֤ת 3:שַׁבָּתוֹן֙ 4:יִהְיֶ֣ה 5:לָאָ֔רֶץ 6:שַׁבָּ֖ת 7:לַיהוָ֑ה 8:שָֽׂדְךָ֙ 9:לֹ֣א 10:תִזְרָ֔ע 11:וְכַרְמְךָ֖ 12:לֹ֥א 13:תִזְמֹֽר׃
+EN: But in the#0 seventh year there shall be a#0 Sabbath#0 of complete rest for the#1 land—a#1 Sabbath#1 to#0 the#2 LORD.  You are not to#1 sow your#0 field or prune your#1 vineyard.
+g 0 = But in + year
+g 1 = the#0 seventh
+g 2 = a#0 Sabbath
+g 3 = of complete rest
+g 4 = there shall be
+g 5 = for the land
+g 6 = a#1 Sabbath
+g 7 = to#0 the LORD
+g 8 = your#0 field
+g 11 = your#1 vineyard
+g 9 = not
+g 10 = You are + to#1 sow
+g 12 = or
+g 13 = prune
+
+@ 25:5
+HE: אֵ֣ת סְפִ֤יחַ קְצִֽירְךָ֙ לֹ֣א תִקְצ֔וֹר וְאֶת־עִנְּבֵ֥י נְזִירֶ֖ךָ לֹ֣א תִבְצֹ֑ר שְׁנַ֥ת שַׁבָּת֖וֹן יִהְיֶ֥ה לָאָֽרֶץ׃
+TOK: 0:אֵ֣ת 1:סְפִ֤יחַ 2:קְצִֽירְךָ֙ 3:לֹ֣א 4:תִקְצ֔וֹר 5:וְאֶת־ 6:עִנְּבֵ֥י 7:נְזִירֶ֖ךָ 8:לֹ֣א 9:תִבְצֹ֑ר 10:שְׁנַ֥ת 11:שַׁבָּת֖וֹן 12:יִהְיֶ֥ה 13:לָאָֽרֶץ׃
+EN: You are not to reap the#0 aftergrowth of#0 your#0 harvest or gather the#1 grapes of#1 your#1 untended vines. The land must have a year of#2 complete rest.
+g 1 = the#0 aftergrowth
+g 2 = of#0 your harvest
+g 6 = the#1 grapes
+g 7 = of#1 your untended vines
+g 10 = a year
+g 11 = of#2 complete rest
+g 12 = must have
+g 13 = The land
+g 3 = not
+g 4 = You are + to reap
+g 5 = or
+g 9 = gather
+s 0 = The object marker has no English counterpart.
+s 8 = BSB carries forward the first negative into the second coordinated action.
+
+@ 25:6
+HE: וְ֠הָיְתָה שַׁבַּ֨ת הָאָ֤רֶץ לָכֶם֙ לְאָכְלָ֔ה לְךָ֖ וּלְעַבְדְּךָ֣ וְלַאֲמָתֶ֑ךָ וְלִשְׂכִֽירְךָ֙ וּלְתוֹשָׁ֣בְךָ֔ הַגָּרִ֖ים עִמָּֽךְ׃
+TOK: 0:וְ֠הָיְתָה 1:שַׁבַּ֨ת 2:הָאָ֤רֶץ 3:לָכֶם֙ 4:לְאָכְלָ֔ה 5:לְךָ֖ 6:וּלְעַבְדְּךָ֣ 7:וְלַאֲמָתֶ֑ךָ 8:וְלִשְׂכִֽירְךָ֙ 9:וּלְתוֹשָׁ֣בְךָ֔ 10:הַגָּרִ֖ים 11:עִמָּֽךְ׃
+EN: Whatever the#0 land yields during the#1 Sabbath year shall be food for#0 you#0—for#1 yourself, your manservant and maidservant, the#2 hired hand or foreigner who stays with you#1,
+g 0 = shall be
+g 1 = during the Sabbath year
+g 5 = for#1 yourself
+g 6 = your manservant
+g 7 = and maidservant
+g 8 = the#2 hired hand
+g 9 = or foreigner
+g 10 = who stays
+g 11 = with you
+g 2 = the#0 land
+g 3 = for#0 you
+g 4 = food
+t Whatever = BSB introduces what grows.
+t yields = BSB supplies a verb to describe the implicit produce.
+
+@ 25:7
+HE: וְלִ֨בְהֶמְתְּךָ֔ וְלַֽחַיָּ֖ה אֲשֶׁ֣ר בְּאַרְצֶ֑ךָ תִּהְיֶ֥ה כָל־תְּבוּאָתָ֖הּ לֶאֱכֹֽל׃
+TOK: 0:וְלִ֨בְהֶמְתְּךָ֔ 1:וְלַֽחַיָּ֖ה 2:אֲשֶׁ֣ר 3:בְּאַרְצֶ֑ךָ 4:תִּהְיֶ֥ה 5:כָל־ 6:תְּבוּאָתָ֖הּ 7:לֶאֱכֹֽל׃
+EN: and#0 for your#0 livestock and#1 the wild animals in your#1 land. All its growth may serve as food.
+g 0 = and#0 for your livestock
+g 1 = and#1 the wild animals
+g 3 = in your land
+g 4 = may serve
+g 5 = All
+g 6 = its growth
+g 7 = as food
+s 2 = BSB presents the relative phrase as a bare locative expression.
+
+@ 25:8
+HE: וְסָפַרְתָּ֣ לְךָ֗ שֶׁ֚בַע שַׁבְּתֹ֣ת שָׁנִ֔ים שֶׁ֥בַע שָׁנִ֖ים שֶׁ֣בַע פְּעָמִ֑ים וְהָי֣וּ לְךָ֗ יְמֵי֙ שֶׁ֚בַע שַׁבְּתֹ֣ת הַשָּׁנִ֔ים תֵּ֥שַׁע וְאַרְבָּעִ֖ים שָׁנָֽה׃
+TOK: 0:וְסָפַרְתָּ֣ 1:לְךָ֗ 2:שֶׁ֚בַע 3:שַׁבְּתֹ֣ת 4:שָׁנִ֔ים 5:שֶׁ֥בַע 6:שָׁנִ֖ים 7:שֶׁ֣בַע 8:פְּעָמִ֑ים 9:וְהָי֣וּ 10:לְךָ֗ 11:יְמֵי֙ 12:שֶׁ֚בַע 13:שַׁבְּתֹ֣ת 14:הַשָּׁנִ֔ים 15:תֵּ֥שַׁע 16:וְאַרְבָּעִ֖ים 17:שָׁנָֽה׃
+EN: And you shall count off seven#0 Sabbaths#0 of#0 years#0—seven#1 times seven#2 years#1—so that the seven#3 Sabbaths#1 of#1 years#2 amount to forty-nine years#3.
+g 2 = seven#0
+g 3 = Sabbaths#0
+g 4 = of#0 years
+g 6 = years#1
+g 8 = times
+g 13 = Sabbaths#1
+g 14 = of#1 years
+g 17 = years#3
+g 0 = And you shall count off
+g 5 = seven#2
+g 7 = seven#1
+g 9 = so that + amount to
+g 12 = the + seven#3
+g 15 16 = forty-nine
+s 1 10 = BSB leaves the two benefactive phrases implicit.
+s 11 = BSB gives the duration in years without separately naming the days.
+
+@ 25:9
+HE: וְהַֽעֲבַרְתָּ֞ שׁוֹפַ֤ר תְּרוּעָה֙ בַּחֹ֣דֶשׁ הַשְּׁבִעִ֔י בֶּעָשׂ֖וֹר לַחֹ֑דֶשׁ בְּיוֹם֙ הַכִּפֻּרִ֔ים תַּעֲבִ֥ירוּ שׁוֹפָ֖ר בְּכָל־אַרְצְכֶֽם׃
+TOK: 0:וְהַֽעֲבַרְתָּ֞ 1:שׁוֹפַ֤ר 2:תְּרוּעָה֙ 3:בַּחֹ֣דֶשׁ 4:הַשְּׁבִעִ֔י 5:בֶּעָשׂ֖וֹר 6:לַחֹ֑דֶשׁ 7:בְּיוֹם֙ 8:הַכִּפֻּרִ֔ים 9:תַּעֲבִ֥ירוּ 10:שׁוֹפָ֖ר 11:בְּכָל־ 12:אַרְצְכֶֽם׃
+EN: Then you are to sound#0 the#0 horn far and wide on the#1 tenth day of#0 the#2 seventh month, the#3 Day of#1 Atonement. You shall sound#1 it throughout your land.
+g 0 = Then you are to sound
+g 1 = the#0 horn
+g 7 = the#3 Day
+g 8 = of#1 Atonement
+g 9 = You shall sound
+g 10 = it
+g 11 = throughout
+g 12 = your land
+g 3 = of#0 the + month
+g 4 = seventh
+g 5 = on the tenth
+g 6 = day // The English supplies the day unit in the calendrical phrase.
+s 2 = BSB renders the horn blast with the verb and horn noun.
+t far and wide = BSB makes explicit the range implied by causing the blast to pass through.
+
+@ 25:10
+HE: וְקִדַּשְׁתֶּ֗ם אֵ֣ת שְׁנַ֤ת הַחֲמִשִּׁים֙ שָׁנָ֔ה וּקְרָאתֶ֥ם דְּר֛וֹר בָּאָ֖רֶץ לְכָל־יֹשְׁבֶ֑יהָ יוֹבֵ֥ל הִוא֙ תִּהְיֶ֣ה לָכֶ֔ם וְשַׁבְתֶּ֗ם אִ֚ישׁ אֶל־אֲחֻזָּת֔וֹ וְאִ֥ישׁ אֶל־מִשְׁפַּחְתּ֖וֹ תָּשֻֽׁבוּ׃
+TOK: 0:וְקִדַּשְׁתֶּ֗ם 1:אֵ֣ת 2:שְׁנַ֤ת 3:הַחֲמִשִּׁים֙ 4:שָׁנָ֔ה 5:וּקְרָאתֶ֥ם 6:דְּר֛וֹר 7:בָּאָ֖רֶץ 8:לְכָל־ 9:יֹשְׁבֶ֑יהָ 10:יוֹבֵ֥ל 11:הִוא֙ 12:תִּהְיֶ֣ה 13:לָכֶ֔ם 14:וְשַׁבְתֶּ֗ם 15:אִ֚ישׁ 16:אֶל־ 17:אֲחֻזָּת֔וֹ 18:וְאִ֥ישׁ 19:אֶל־ 20:מִשְׁפַּחְתּ֖וֹ 21:תָּשֻֽׁבוּ׃
+EN: So you#0 are to#0 consecrate the#0 fiftieth year and#0 proclaim liberty in the#1 land for all its inhabitants. It shall be your Jubilee, when each of you#1 is to#1 return to#2 his#0 property and#1 to#3 his#1 clan.
+g 0 = So you are to consecrate
+g 2 = year
+g 3 = the#0 fiftieth
+g 5 = and#0 proclaim
+g 6 = liberty
+g 7 = in the land
+g 8 = for all
+g 9 = its inhabitants
+g 10 = Jubilee
+g 11 = It
+g 12 = shall be
+g 13 = your
+g 16 = to#2
+g 17 = his#0 property
+g 18 = and#1
+g 19 = to#3
+g 20 = his#1 clan
+g 14 = is to return
+g 15 = each of you
+s 1 = The object marker has no English counterpart.
+s 4 = BSB gives the unit “year” once.
+s 21 = BSB applies its first “return” to both destinations.
+t when = BSB introduces the following instruction with a dependent clause.
+
+@ 25:11
+HE: יוֹבֵ֣ל הִ֗וא שְׁנַ֛ת הַחֲמִשִּׁ֥ים שָׁנָ֖ה תִּהְיֶ֣ה לָכֶ֑ם לֹ֣א תִזְרָ֔עוּ וְלֹ֤א תִקְצְרוּ֙ אֶת־סְפִיחֶ֔יהָ וְלֹ֥א תִבְצְר֖וּ אֶת־נְזִרֶֽיהָ׃
+TOK: 0:יוֹבֵ֣ל 1:הִ֗וא 2:שְׁנַ֛ת 3:הַחֲמִשִּׁ֥ים 4:שָׁנָ֖ה 5:תִּהְיֶ֣ה 6:לָכֶ֑ם 7:לֹ֣א 8:תִזְרָ֔עוּ 9:וְלֹ֤א 10:תִקְצְרוּ֙ 11:אֶת־ 12:סְפִיחֶ֔יהָ 13:וְלֹ֥א 14:תִבְצְר֖וּ 15:אֶת־ 16:נְזִרֶֽיהָ׃
+EN: The fiftieth year will be a Jubilee for you#0; you#1 are not to sow the#0 land or#0 reap its aftergrowth or#1 harvest the#1 untended vines.
+g 0 = a Jubilee
+g 2 = year
+g 3 = The fiftieth
+g 5 = will be
+g 6 = for you
+g 9 = or#0
+g 10 = reap
+g 12 = its aftergrowth
+g 16 = the#1 untended vines
+g 7 = not
+g 8 = you#1 are + to sow
+g 13 = or#1
+g 14 = harvest
+s 1 = BSB uses the following named year as subject.
+s 4 = BSB gives the unit “year” once.
+s 11 15 = The object markers have no English counterpart.
+t the#0 land = BSB supplies the object of sowing.
+
+@ 25:12
+HE: כִּ֚י יוֹבֵ֣ל הִ֔וא קֹ֖דֶשׁ תִּהְיֶ֣ה לָכֶ֑ם מִן־הַ֨שָּׂדֶ֔ה תֹּאכְל֖וּ אֶת־תְּבוּאָתָֽהּ׃
+TOK: 0:כִּ֚י 1:יוֹבֵ֣ל 2:הִ֔וא 3:קֹ֖דֶשׁ 4:תִּהְיֶ֣ה 5:לָכֶ֑ם 6:מִן־ 7:הַ֨שָּׂדֶ֔ה 8:תֹּאכְל֖וּ 9:אֶת־ 10:תְּבוּאָתָֽהּ׃
+EN: For it#0 is a Jubilee; it#1 shall be holy to you. You may eat only the#0 crops taken directly from the#1 field.
+g 0 = For
+g 1 = a Jubilee
+g 2 = it#0
+g 3 = holy
+g 4 = it#1 shall be
+g 5 = to you
+g 7 = the#1 field
+g 6 = from
+g 8 = You may eat
+g 10 = the#0 crops
+s 9 = The object marker has no English counterpart.
+t is = BSB supplies the copula in identifying the Jubilee.
+t only = BSB states the restriction explicitly.
+t taken directly = BSB supplies a participle and emphasis for the source phrase.
+
+@ 25:13
+HE: בִּשְׁנַ֥ת הַיּוֹבֵ֖ל הַזֹּ֑את תָּשֻׁ֕בוּ אִ֖ישׁ אֶל־אֲחֻזָּתֽוֹ׃
+TOK: 0:בִּשְׁנַ֥ת 1:הַיּוֹבֵ֖ל 2:הַזֹּ֑את 3:תָּשֻׁ֕בוּ 4:אִ֖ישׁ 5:אֶל־ 6:אֲחֻזָּתֽוֹ׃
+EN: In this Year of#0 Jubilee, each of#1 you shall return to his own property.
+g 1 = of#0 Jubilee
+g 5 = to
+g 6 = his own property
+g 0 = In + Year
+g 2 = this
+g 3 = shall return
+g 4 = each of you
+
+@ 25:14
+HE: וְכִֽי־תִמְכְּר֤וּ מִמְכָּר֙ לַעֲמִיתֶ֔ךָ א֥וֹ קָנֹ֖ה מִיַּ֣ד עֲמִיתֶ֑ךָ אַל־תּוֹנ֖וּ אִ֥ישׁ אֶת־אָחִֽיו׃
+TOK: 0:וְכִֽי־ 1:תִמְכְּר֤וּ 2:מִמְכָּר֙ 3:לַעֲמִיתֶ֔ךָ 4:א֥וֹ 5:קָנֹ֖ה 6:מִיַּ֣ד 7:עֲמִיתֶ֑ךָ 8:אַל־ 9:תּוֹנ֖וּ 10:אִ֥ישׁ 11:אֶת־ 12:אָחִֽיו׃
+EN: If you#0 make a#0 sale to your neighbor or a#1 purchase from him, you#1 must not take advantage of each other.
+g 0 = If
+g 3 = to your neighbor
+g 4 = or
+g 5 = a#1 purchase
+g 6 = from
+g 7 = him
+g 12 = other
+g 1 = you#0 make
+g 2 = a#0 sale
+g 8 = not
+g 9 = you#1 must + take advantage of
+g 10 = each
+s 11 = The object marker has no English counterpart.
+
+@ 25:15
+HE: בְּמִסְפַּ֤ר שָׁנִים֙ אַחַ֣ר הַיּוֹבֵ֔ל תִּקְנֶ֖ה מֵאֵ֣ת עֲמִיתֶ֑ךָ בְּמִסְפַּ֥ר שְׁנֵֽי־תְבוּאֹ֖ת יִמְכָּר־לָֽךְ׃
+TOK: 0:בְּמִסְפַּ֤ר 1:שָׁנִים֙ 2:אַחַ֣ר 3:הַיּוֹבֵ֔ל 4:תִּקְנֶ֖ה 5:מֵאֵ֣ת 6:עֲמִיתֶ֑ךָ 7:בְּמִסְפַּ֥ר 8:שְׁנֵֽי־ 9:תְבוּאֹ֖ת 10:יִמְכָּר־ 11:לָֽךְ׃
+EN: You are to#0 buy from your neighbor according#0 to#1 the#0 number#0 of#0 years#0 since the#1 last Jubilee; he is to#2 sell to#3 you according#1 to#4 the#2 number#1 of#1 harvest years#1 remaining.
+g 0 = according#0 to the number
+g 1 = of#0 years
+g 2 = since
+g 4 = You are to buy
+g 5 = from
+g 6 = your neighbor
+g 7 = according#1 to the number
+g 9 = of#1 harvest
+g 10 = he is to sell
+g 11 = to#3 you
+g 3 = the#1 + Jubilee
+g 8 = years#1
+t last = BSB specifies which Jubilee.
+t remaining = BSB specifies which harvest years count.
+
+@ 25:16
+HE: לְפִ֣י׀ רֹ֣ב הַשָּׁנִ֗ים תַּרְבֶּה֙ מִקְנָת֔וֹ וּלְפִי֙ מְעֹ֣ט הַשָּׁנִ֔ים תַּמְעִ֖יט מִקְנָת֑וֹ כִּ֚י מִסְפַּ֣ר תְּבוּאֹ֔ת ה֥וּא מֹכֵ֖ר לָֽךְ׃
+TOK: 0:לְפִ֣י׀ 1:רֹ֣ב 2:הַשָּׁנִ֗ים 3:תַּרְבֶּה֙ 4:מִקְנָת֔וֹ 5:וּלְפִי֙ 6:מְעֹ֣ט 7:הַשָּׁנִ֔ים 8:תַּמְעִ֖יט 9:מִקְנָת֑וֹ 10:כִּ֚י 11:מִסְפַּ֣ר 12:תְּבוּאֹ֔ת 13:ה֥וּא 14:מֹכֵ֖ר 15:לָֽךְ׃
+EN: You shall increase the price in#0 proportion#0 to#0 a#0 greater number#0 of#0 years#0, or decrease it in#1 proportion#1 to#1 a#1 lesser number#1 of#1 years#1; for he is selling you a#2 given number#2 of#2 harvests.
+g 2 = of#0 years
+g 3 = You shall increase
+g 4 = the price
+g 9 = it
+g 10 = for
+g 13 = he
+g 14 = is selling
+g 15 = you
+g 0 = in#0 proportion to
+g 1 = a#0 greater number
+g 5 = in#1 proportion to
+g 6 = a#1 lesser number
+g 7 = of#1 years
+g 8 = or decrease
+g 11 = a#2 given number
+g 12 = of#2 harvests
+
+@ 25:17
+HE: וְלֹ֤א תוֹנוּ֙ אִ֣ישׁ אֶת־עֲמִית֔וֹ וְיָרֵ֖אתָ מֵֽאֱלֹהֶ֑יךָ כִּ֛י אֲנִ֥י יְהֹוָ֖ה אֱלֹהֵיכֶֽם׃
+TOK: 0:וְלֹ֤א 1:תוֹנוּ֙ 2:אִ֣ישׁ 3:אֶת־ 4:עֲמִית֔וֹ 5:וְיָרֵ֖אתָ 6:מֵֽאֱלֹהֶ֑יךָ 7:כִּ֛י 8:אֲנִ֥י 9:יְהֹוָ֖ה 10:אֱלֹהֵיכֶֽם׃
+EN: Do not take advantage of each other, but fear your#0 God#0; for I am the LORD your#1 God#1.
+g 0 = Do not
+g 4 = other
+g 5 = but fear
+g 6 = your#0 God
+g 7 = for
+g 8 = I
+g 9 = the LORD
+g 10 = your#1 God
+g 1 = take advantage of
+g 2 = each
+s 3 = The object marker has no English counterpart.
+t am = BSB supplies a copula in the divine identification.
+
+@ 25:18
+HE: וַעֲשִׂיתֶם֙ אֶת־חֻקֹּתַ֔י וְאֶת־מִשְׁפָּטַ֥י תִּשְׁמְר֖וּ וַעֲשִׂיתֶ֣ם אֹתָ֑ם וִֽישַׁבְתֶּ֥ם עַל־הָאָ֖רֶץ לָבֶֽטַח׃
+TOK: 0:וַעֲשִׂיתֶם֙ 1:אֶת־ 2:חֻקֹּתַ֔י 3:וְאֶת־ 4:מִשְׁפָּטַ֥י 5:תִּשְׁמְר֖וּ 6:וַעֲשִׂיתֶ֣ם 7:אֹתָ֑ם 8:וִֽישַׁבְתֶּ֥ם 9:עַל־ 10:הָאָ֖רֶץ 11:לָבֶֽטַח׃
+EN: You are to keep My#0 statutes and carefully observe My#1 judgments, so that you may dwell securely in the land.
+g 0 = You are to keep
+g 2 = My#0 statutes
+g 3 = and
+g 4 = My#1 judgments
+g 5 = carefully
+g 6 = observe
+g 8 = so that you may dwell
+g 9 = in
+g 10 = the land
+g 11 = securely
+s 1 = The object marker has no English counterpart.
+s 7 = BSB expresses the referent as the explicit noun “judgments.”
+
+@ 25:19
+HE: וְנָתְנָ֤ה הָאָ֙רֶץ֙ פִּרְיָ֔הּ וַאֲכַלְתֶּ֖ם לָשֹׂ֑בַע וִֽישַׁבְתֶּ֥ם לָבֶ֖טַח עָלֶֽיהָ׃
+TOK: 0:וְנָתְנָ֤ה 1:הָאָ֙רֶץ֙ 2:פִּרְיָ֔הּ 3:וַאֲכַלְתֶּ֖ם 4:לָשֹׂ֑בַע 5:וִֽישַׁבְתֶּ֥ם 6:לָבֶ֖טַח 7:עָלֶֽיהָ׃
+EN: Then the#0 land#0 will yield its fruit, so that you can eat your fill and dwell in#0 safety in#1 the#1 land#1.
+g 0 = Then + will yield
+g 1 = the#0 land
+g 2 = its fruit
+g 3 = so that you can eat
+g 4 = your fill
+g 5 = and dwell
+g 6 = in#0 safety
+g 7 = in#1 the land // BSB names the referent of the prepositional suffix.
+
+@ 25:20
+HE: וְכִ֣י תֹאמְר֔וּ מַה־נֹּאכַ֖ל בַּשָּׁנָ֣ה הַשְּׁבִיעִ֑ת הֵ֚ן לֹ֣א נִזְרָ֔ע וְלֹ֥א נֶאֱסֹ֖ף אֶת־תְּבוּאָתֵֽנוּ׃
+TOK: 0:וְכִ֣י 1:תֹאמְר֔וּ 2:מַה־ 3:נֹּאכַ֖ל 4:בַּשָּׁנָ֣ה 5:הַשְּׁבִיעִ֑ת 6:הֵ֚ן 7:לֹ֣א 8:נִזְרָ֔ע 9:וְלֹ֥א 10:נֶאֱסֹ֖ף 11:אֶת־ 12:תְּבוּאָתֵֽנוּ׃
+EN: Now you may wonder, ‘What will we#0 eat in the seventh year if we#1 do not sow or gather our produce?’
+g 0 = Now
+g 1 = you may wonder
+g 2 = What
+g 3 = will we eat
+g 4 = in + year
+g 5 = the seventh
+g 6 = if
+g 12 = our produce
+g 7 = not
+g 8 = we#1 do + sow
+g 9 = or
+g 10 = gather
+s 11 = The object marker has no English counterpart.
+
+@ 25:21
+HE: וְצִוִּ֤יתִי אֶת־בִּרְכָתִי֙ לָכֶ֔ם בַּשָּׁנָ֖ה הַשִּׁשִּׁ֑ית וְעָשָׂת֙ אֶת־הַתְּבוּאָ֔ה לִשְׁלֹ֖שׁ הַשָּׁנִֽים׃
+TOK: 0:וְצִוִּ֤יתִי 1:אֶת־ 2:בִּרְכָתִי֙ 3:לָכֶ֔ם 4:בַּשָּׁנָ֖ה 5:הַשִּׁשִּׁ֑ית 6:וְעָשָׂת֙ 7:אֶת־ 8:הַתְּבוּאָ֔ה 9:לִשְׁלֹ֖שׁ 10:הַשָּׁנִֽים׃
+EN: But I will#0 send My blessing upon you in the#0 sixth year, so that the#1 land will#1 yield a crop sufficient for three years.
+g 0 = But I will send
+g 2 = My blessing
+g 3 = upon you
+g 4 = in + year
+g 5 = the#0 sixth
+g 6 = so that + will#1 yield
+g 8 = a crop
+g 10 = years
+g 9 = for three
+s 1 7 = The object markers have no English counterpart.
+t the#1 land = BSB identifies the implicit subject from the earlier context.
+t sufficient = BSB spells out what the crop supplies for the three years.
+
+@ 25:22
+HE: וּזְרַעְתֶּ֗ם אֵ֚ת הַשָּׁנָ֣ה הַשְּׁמִינִ֔ת וַאֲכַלְתֶּ֖ם מִן־הַתְּבוּאָ֣ה יָשָׁ֑ן עַ֣ד׀ הַשָּׁנָ֣ה הַתְּשִׁיעִ֗ת עַד־בּוֹא֙ תְּב֣וּאָתָ֔הּ תֹּאכְל֖וּ יָשָֽׁן׃
+TOK: 0:וּזְרַעְתֶּ֗ם 1:אֵ֚ת 2:הַשָּׁנָ֣ה 3:הַשְּׁמִינִ֔ת 4:וַאֲכַלְתֶּ֖ם 5:מִן־ 6:הַתְּבוּאָ֣ה 7:יָשָׁ֑ן 8:עַ֣ד׀ 9:הַשָּׁנָ֣ה 10:הַתְּשִׁיעִ֗ת 11:עַד־ 12:בּוֹא֙ 13:תְּב֣וּאָתָ֔הּ 14:תֹּאכְל֖וּ 15:יָשָֽׁן׃
+EN: While you#0 are sowing in#0 the#0 eighth year, you#1 will be eating from the#1 previous harvest#0, until the#2 ninth year’s harvest#1 comes in#1.
+g 0 = While you are sowing
+g 4 = you#1 will be eating
+g 5 = from
+g 6 = the#1 + harvest#0
+g 7 = previous
+g 8 = until
+g 9 = year’s
+g 10 = the#2 ninth
+g 12 = comes in
+g 13 = harvest#1
+g 2 = in#0 the + year
+g 3 = eighth
+s 1 = The object marker has no separate English in the calendrical phrase.
+s 11 = BSB shares the first “until” with the dependent clause.
+s 14 15 = BSB states the two references to eating the old produce once.
+
+@ 25:23
+HE: וְהָאָ֗רֶץ לֹ֤א תִמָּכֵר֙ לִצְמִתֻ֔ת כִּי־לִ֖י הָאָ֑רֶץ כִּֽי־גֵרִ֧ים וְתוֹשָׁבִ֛ים אַתֶּ֖ם עִמָּדִֽי׃
+TOK: 0:וְהָאָ֗רֶץ 1:לֹ֤א 2:תִמָּכֵר֙ 3:לִצְמִתֻ֔ת 4:כִּי־ 5:לִ֖י 6:הָאָ֑רֶץ 7:כִּֽי־ 8:גֵרִ֧ים 9:וְתוֹשָׁבִ֛ים 10:אַתֶּ֖ם 11:עִמָּדִֽי׃
+EN: The land must not be sold permanently, because it is Mine, and#0 you are but foreigners and#1 residents with Me.
+g 0 = The land
+g 3 = permanently
+g 4 = because
+g 5 = Mine
+g 6 = it
+g 7 = and#0
+g 9 = and#1 residents
+g 10 = you
+g 11 = with Me
+g 1 = not
+g 2 = must + be sold
+g 8 = foreigners
+t is = BSB supplies the possessive clause's copula.
+t are = BSB supplies the predicate nouns' copula.
+t but = BSB emphasizes the limited status of the foreign residents.
+
+@ 25:24
+HE: וּבְכֹ֖ל אֶ֣רֶץ אֲחֻזַּתְכֶ֑ם גְּאֻלָּ֖ה תִּתְּנ֥וּ לָאָֽרֶץ׃
+TOK: 0:וּבְכֹ֖ל 1:אֶ֣רֶץ 2:אֲחֻזַּתְכֶ֑ם 3:גְּאֻלָּ֖ה 4:תִּתְּנ֥וּ 5:לָאָֽרֶץ׃
+EN: Thus for#0 every piece of#0 property you#0 possess, you#1 must provide for#1 the#0 redemption of#1 the#1 land.
+g 0 = Thus for every
+g 1 = piece of property
+g 2 = you#0 possess
+g 3 = the#0 redemption
+g 4 = you#1 must provide for
+g 5 = of#1 the land
+
+@ 25:25
+HE: כִּֽי־יָמ֣וּךְ אָחִ֔יךָ וּמָכַ֖ר מֵאֲחֻזָּת֑וֹ וּבָ֤א גֹֽאֲלוֹ֙ הַקָּרֹ֣ב אֵלָ֔יו וְגָאַ֕ל אֵ֖ת מִמְכַּ֥ר אָחִֽיו׃
+TOK: 0:כִּֽי־ 1:יָמ֣וּךְ 2:אָחִ֔יךָ 3:וּמָכַ֖ר 4:מֵאֲחֻזָּת֑וֹ 5:וּבָ֤א 6:גֹֽאֲלוֹ֙ 7:הַקָּרֹ֣ב 8:אֵלָ֔יו 9:וְגָאַ֕ל 10:אֵ֖ת 11:מִמְכַּ֥ר 12:אָחִֽיו׃
+EN: If your brother#0 becomes impoverished and#0 sells some of#0 his#0 property, his#1 nearest of#1 kin may come and#1 redeem what his#2 brother#1 has sold.
+g 0 = If
+g 1 = becomes impoverished
+g 2 = your brother
+g 3 = and#0 sells
+g 4 = some of his property
+g 5 = may come
+g 9 = and#1 redeem
+g 6 = his#1 + of#1 kin
+g 7 = nearest
+g 11 = what + has sold
+g 12 = his#2 brother
+s 8 = BSB expresses proximity through the superlative for the relative.
+s 10 = The object marker has no English counterpart.
+
+@ 25:26
+HE: וְאִ֕ישׁ כִּ֛י לֹ֥א יִֽהְיֶה־לּ֖וֹ גֹּאֵ֑ל וְהִשִּׂ֣יגָה יָד֔וֹ וּמָצָ֖א כְּדֵ֥י גְאֻלָּתֽוֹ׃
+TOK: 0:וְאִ֕ישׁ 1:כִּ֛י 2:לֹ֥א 3:יִֽהְיֶה־ 4:לּ֖וֹ 5:גֹּאֵ֑ל 6:וְהִשִּׂ֣יגָה 7:יָד֔וֹ 8:וּמָצָ֖א 9:כְּדֵ֥י 10:גְאֻלָּתֽוֹ׃
+EN: Or if a man has no one to#0 redeem#0 it for him, but he prospers and acquires enough to#1 redeem#1 his land,
+g 2 = no one
+g 3 = has
+g 4 = for him
+g 8 = and acquires
+g 9 = enough
+g 0 = Or + a man
+g 1 = if
+g 5 = to#0 redeem
+g 6 7 = but he prospers
+g 10 = to#1 redeem his land // BSB names the referent of the suffix.
+t it = BSB supplies the implicit object of the independent participle.
+
+@ 25:27
+HE: וְחִשַּׁב֙ אֶת־שְׁנֵ֣י מִמְכָּר֔וֹ וְהֵשִׁיב֙ אֶת־הָ֣עֹדֵ֔ף לָאִ֖ישׁ אֲשֶׁ֣ר מָֽכַר־ל֑וֹ וְשָׁ֖ב לַאֲחֻזָּתֽוֹ׃
+TOK: 0:וְחִשַּׁב֙ 1:אֶת־ 2:שְׁנֵ֣י 3:מִמְכָּר֔וֹ 4:וְהֵשִׁיב֙ 5:אֶת־ 6:הָ֣עֹדֵ֔ף 7:לָאִ֖ישׁ 8:אֲשֶׁ֣ר 9:מָֽכַר־ 10:ל֑וֹ 11:וְשָׁ֖ב 12:לַאֲחֻזָּתֽוֹ׃
+EN: he#0 shall calculate the#0 years since its sale, repay the#1 balance to#0 the#2 man to#1 whom he#1 sold it, and return to#2 his property.
+g 0 = he#0 shall calculate
+g 2 = the#0 years
+g 3 = since its sale
+g 4 = repay
+g 6 = the#1 balance
+g 7 = to#0 the man
+g 8 = whom
+g 10 = to#1
+g 11 = and return
+g 12 = to#2 his property
+g 9 = he#1 sold
+s 1 5 = The object markers have no English counterpart.
+t it = BSB supplies the object of the selling verb.
+
+@ 25:28
+HE: וְאִ֨ם לֹֽא־מָֽצְאָ֜ה יָד֗וֹ דֵּי֮ הָשִׁ֣יב לוֹ֒ וְהָיָ֣ה מִמְכָּר֗וֹ בְּיַד֙ הַקֹּנֶ֣ה אֹת֔וֹ עַ֖ד שְׁנַ֣ת הַיּוֹבֵ֑ל וְיָצָא֙ בַּיֹּבֵ֔ל וְשָׁ֖ב לַאֲחֻזָּתֽוֹ׃
+TOK: 0:וְאִ֨ם 1:לֹֽא־ 2:מָֽצְאָ֜ה 3:יָד֗וֹ 4:דֵּי֮ 5:הָשִׁ֣יב 6:לוֹ֒ 7:וְהָיָ֣ה 8:מִמְכָּר֗וֹ 9:בְּיַד֙ 10:הַקֹּנֶ֣ה 11:אֹת֔וֹ 12:עַ֖ד 13:שְׁנַ֣ת 14:הַיּוֹבֵ֑ל 15:וְיָצָא֙ 16:בַּיֹּבֵ֔ל 17:וְשָׁ֖ב 18:לַאֲחֻזָּתֽוֹ׃
+EN: But if he#0 cannot obtain enough to#0 repay him, what he#1 sold will remain in possession of#0 the#0 buyer until the#1 Year of#1 Jubilee#0. In the#2 Jubilee#1, however, it is to#1 be released, so that he#2 may return to#2 his property.
+g 0 = But if
+g 4 = enough
+g 5 = to#0 repay
+g 6 = him
+g 7 = will remain
+g 8 = what he sold
+g 9 = in possession
+g 10 = of#0 the buyer
+g 12 = until
+g 13 = the#1 Year
+g 14 = of#1 Jubilee
+g 15 = however, it is to be released
+g 16 = In the Jubilee
+g 17 = so that he may return
+g 18 = to#2 his property
+g 1 2 3 = he#0 cannot obtain
+s 11 = BSB incorporates the buyer's object into the explicitly named property.
+
+@ 25:29
+HE: וְאִ֗ישׁ כִּֽי־יִמְכֹּ֤ר בֵּית־מוֹשַׁב֙ עִ֣יר חוֹמָ֔ה וְהָיְתָה֙ גְּאֻלָּת֔וֹ עַד־תֹּ֖ם שְׁנַ֣ת מִמְכָּר֑וֹ יָמִ֖ים תִּהְיֶ֥ה גְאֻלָּתֽוֹ׃
+TOK: 0:וְאִ֗ישׁ 1:כִּֽי־ 2:יִמְכֹּ֤ר 3:בֵּית־ 4:מוֹשַׁב֙ 5:עִ֣יר 6:חוֹמָ֔ה 7:וְהָיְתָה֙ 8:גְּאֻלָּת֔וֹ 9:עַד־ 10:תֹּ֖ם 11:שְׁנַ֣ת 12:מִמְכָּר֑וֹ 13:יָמִ֖ים 14:תִּהְיֶ֥ה 15:גְאֻלָּתֽוֹ׃
+EN: If a#0 man sells a#1 house in a#2 walled city, he retains his right of redemption until a#3 full year#0 after its sale; during that year#1 it may be redeemed.
+g 0 = a#0 man
+g 1 = If
+g 2 = sells
+g 3 = a#1 house
+g 7 = he retains
+g 8 = his right of redemption
+g 9 = until
+g 10 = a#3 full
+g 11 = year#0
+g 12 = after its sale
+g 13 = during that year
+g 14 = it may be
+g 15 = redeemed
+g 4 = in
+g 5 = a#2 + city
+g 6 = walled
+
+@ 25:30
+HE: וְאִ֣ם לֹֽא־יִגָּאֵ֗ל עַד־מְלֹ֣את לוֹ֮ שָׁנָ֣ה תְמִימָה֒ וְ֠קָם הַבַּ֨יִת אֲשֶׁר־בָּעִ֜יר אֲשֶׁר־לא חֹמָ֗ה לַצְּמִיתֻ֛ת לַקֹּנֶ֥ה אֹת֖וֹ לְדֹרֹתָ֑יו לֹ֥א יֵצֵ֖א בַּיֹּבֵֽל׃
+TOK: 0:וְאִ֣ם 1:לֹֽא־ 2:יִגָּאֵ֗ל 3:עַד־ 4:מְלֹ֣את 5:לוֹ֮ 6:שָׁנָ֣ה 7:תְמִימָה֒ 8:וְ֠קָם 9:הַבַּ֨יִת 10:אֲשֶׁר־ 11:בָּעִ֜יר 12:אֲשֶׁר־ 13:לא 14:חֹמָ֗ה 15:לַצְּמִיתֻ֛ת 16:לַקֹּנֶ֥ה 17:אֹת֖וֹ 18:לְדֹרֹתָ֑יו 19:לֹ֥א 20:יֵצֵ֖א 21:בַּיֹּבֵֽל׃
+EN: If it is#0 not#0 redeemed by the#0 end of a full year, then the#1 house in#0 the#2 walled city is#1 permanently transferred to#0 its buyer and his descendants. It is#2 not#1 to#1 be released in#1 the#3 Jubilee.
+g 0 = If
+g 6 = year
+g 7 = a full
+g 18 = and his descendants
+g 21 = in#1 the Jubilee
+g 1 = not#0
+g 2 = it is + redeemed
+g 3 = by
+g 4 = the#0 end of
+g 8 = then + is#1 + transferred
+g 9 = the#1 house
+g 11 = in#0 the + city
+g 13 14 = walled // The linked phrase uses qere לוֹ, written לא.
+g 15 = permanently
+g 16 = to#0 its buyer
+g 19 = not#1
+g 20 = It is + to#1 be released
+s 5 = BSB leaves the affected party implicit in the statement of the deadline.
+s 10 12 = BSB recasts the two relative clauses as a locative and an adjective.
+s 17 = BSB names the buyer instead of repeating what the buyer bought.
+
+@ 25:31
+HE: וּבָתֵּ֣י הַחֲצֵרִ֗ים אֲשֶׁ֨ר אֵין־לָהֶ֤ם חֹמָה֙ סָבִ֔יב עַל־שְׂדֵ֥ה הָאָ֖רֶץ יֵחָשֵׁ֑ב גְּאֻלָּה֙ תִּהְיֶה־לּ֔וֹ וּבַיֹּבֵ֖ל יֵצֵֽא׃
+TOK: 0:וּבָתֵּ֣י 1:הַחֲצֵרִ֗ים 2:אֲשֶׁ֨ר 3:אֵין־ 4:לָהֶ֤ם 5:חֹמָה֙ 6:סָבִ֔יב 7:עַל־ 8:שְׂדֵ֥ה 9:הָאָ֖רֶץ 10:יֵחָשֵׁ֑ב 11:גְּאֻלָּה֙ 12:תִּהְיֶה־ 13:לּ֔וֹ 14:וּבַיֹּבֵ֖ל 15:יֵצֵֽא׃
+EN: But houses in#0 villages with no walls around them are to be#0 considered as open fields. They may be#1 redeemed, and they shall be#2 released in#1 the Jubilee.
+g 0 = But houses
+g 1 = in#0 villages
+g 3 = no
+g 5 = walls
+g 6 = around them
+g 10 = are to be considered
+g 2 = with
+g 7 = as
+g 8 = open fields
+g 11 = redeemed
+g 12 = They may be
+g 14 = and + in#1 the Jubilee
+g 15 = they shall be released
+s 4 = BSB recasts possession as “with no walls.”
+s 9 = BSB condenses “fields of the land” to open fields.
+s 13 = The dative is implicit in the passive recast.
+
+@ 25:32
+HE: וְעָרֵי֙ הַלְוִיִּ֔ם בָּתֵּ֖י עָרֵ֣י אֲחֻזָּתָ֑ם גְּאֻלַּ֥ת עוֹלָ֖ם תִּהְיֶ֥ה לַלְוִיִּֽם׃
+TOK: 0:וְעָרֵי֙ 1:הַלְוִיִּ֔ם 2:בָּתֵּ֖י 3:עָרֵ֣י 4:אֲחֻזָּתָ֑ם 5:גְּאֻלַּ֥ת 6:עוֹלָ֖ם 7:תִּהְיֶ֥ה 8:לַלְוִיִּֽם׃
+EN: As for the#0 cities#0 of the#1 Levites#0, the#2 Levites#1 always have the#3 right to redeem their houses in the#4 cities#1 they possess.
+g 0 = As for the cities
+g 1 = of the Levites
+g 3 = in the cities
+g 4 = they possess
+g 5 = the#3 right to redeem
+g 6 = always
+g 7 = have
+g 8 = the#2 Levites
+g 2 = houses
+t their = BSB makes the ownership explicit from the context.
+
+@ 25:33
+HE: וַאֲשֶׁ֤ר יִגְאַל֙ מִן־הַלְוִיִּ֔ם וְיָצָ֧א מִמְכַּר־בַּ֛יִת וְעִ֥יר אֲחֻזָּת֖וֹ בַּיֹּבֵ֑ל כִּ֣י בָתֵּ֞י עָרֵ֣י הַלְוִיִּ֗ם הִ֚וא אֲחֻזָּתָ֔ם בְּת֖וֹךְ בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַאֲשֶׁ֤ר 1:יִגְאַל֙ 2:מִן־ 3:הַלְוִיִּ֔ם 4:וְיָצָ֧א 5:מִמְכַּר־ 6:בַּ֛יִת 7:וְעִ֥יר 8:אֲחֻזָּת֖וֹ 9:בַּיֹּבֵ֑ל 10:כִּ֣י 11:בָתֵּ֞י 12:עָרֵ֣י 13:הַלְוִיִּ֗ם 14:הִ֚וא 15:אֲחֻזָּתָ֔ם 16:בְּת֖וֹךְ 17:בְּנֵ֥י 18:יִשְׂרָאֵֽל׃
+EN: So whatever belongs to the#0 Levites#0 may be#0 redeemed—a#0 house sold in#0 a#1 city they possess—and must be#1 released in#1 the#1 Jubilee, because the#2 houses in#2 the#3 cities of the#4 Levites#1 are their possession among the#5 Israelites.
+g 0 = So whatever
+g 1 = may be redeemed
+g 2 = belongs to
+g 3 = the#0 Levites
+g 4 = and must be released
+g 5 = sold
+g 6 = a#0 house
+g 7 = in#0 a city
+g 8 = they possess
+g 9 = in#1 the Jubilee
+g 10 = because
+g 11 = the#2 houses
+g 12 = in#2 the cities
+g 15 = their possession
+g 16 = among
+g 13 = of the Levites
+g 17 18 = the#5 Israelites
+s 14 = BSB uses the named houses as subject and leaves the independent pronoun implicit.
+t are = BSB supplies the copula in the possession clause.
+
+@ 25:34
+HE: וּֽשְׂדֵ֛ה מִגְרַ֥שׁ עָרֵיהֶ֖ם לֹ֣א יִמָּכֵ֑ר כִּֽי־אֲחֻזַּ֥ת עוֹלָ֛ם ה֖וּא לָהֶֽם׃
+TOK: 0:וּֽשְׂדֵ֛ה 1:מִגְרַ֥שׁ 2:עָרֵיהֶ֖ם 3:לֹ֣א 4:יִמָּכֵ֑ר 5:כִּֽי־ 6:אֲחֻזַּ֥ת 7:עוֹלָ֛ם 8:ה֖וּא 9:לָהֶֽם׃
+EN: But the open pastureland around their#0 cities may not be sold, for this is their#1 permanent possession.
+g 2 = around their cities
+g 5 = for
+g 6 = possession
+g 7 = permanent
+g 8 = this
+g 0 = But the + pastureland
+g 1 = open
+g 3 = may not
+g 4 = be sold
+g 9 = their#1
+t is = BSB supplies the copula in the possession clause.
+
+@ 25:35
+HE: וְכִֽי־יָמ֣וּךְ אָחִ֔יךָ וּמָ֥טָה יָד֖וֹ עִמָּ֑ךְ וְהֶֽחֱזַ֣קְתָּ בּ֔וֹ גֵּ֧ר וְתוֹשָׁ֛ב וָחַ֖י עִמָּֽךְ׃
+TOK: 0:וְכִֽי־ 1:יָמ֣וּךְ 2:אָחִ֔יךָ 3:וּמָ֥טָה 4:יָד֖וֹ 5:עִמָּ֑ךְ 6:וְהֶֽחֱזַ֣קְתָּ 7:בּ֔וֹ 8:גֵּ֧ר 9:וְתוֹשָׁ֛ב 10:וָחַ֖י 11:עִמָּֽךְ׃
+EN: Now if your countryman becomes destitute and cannot support himself among#0 you#0, then you#1 are to#0 help him as you#2 would a foreigner or stranger, so that he can continue to#1 live among#1 you#3.
+g 0 = Now if
+g 1 = becomes destitute
+g 2 = your countryman
+g 5 = among#0 you
+g 6 = then you are to help
+g 7 = him
+g 9 = or stranger
+g 10 = so that he can continue to live
+g 11 = among#1 you
+g 3 4 = and cannot support himself
+g 8 = a foreigner
+t as you would = BSB states the comparison of treatment explicitly.
+
+@ 25:36
+HE: אַל־תִּקַּ֤ח מֵֽאִתּוֹ֙ נֶ֣שֶׁךְ וְתַרְבִּ֔ית וְיָרֵ֖אתָ מֵֽאֱלֹהֶ֑יךָ וְחֵ֥י אָחִ֖יךָ עִמָּֽךְ׃
+TOK: 0:אַל־ 1:תִּקַּ֤ח 2:מֵֽאִתּוֹ֙ 3:נֶ֣שֶׁךְ 4:וְתַרְבִּ֔ית 5:וְיָרֵ֖אתָ 6:מֵֽאֱלֹהֶ֑יךָ 7:וְחֵ֥י 8:אָחִ֖יךָ 9:עִמָּֽךְ׃
+EN: Do not take any interest or profit from him, but fear your#0 God, that your#1 countryman may live among you.
+g 0 = Do not
+g 1 = take
+g 2 = from him
+g 3 = any interest
+g 4 = or profit
+g 5 = but fear
+g 6 = your#0 God
+g 9 = among you
+g 7 = that + may live
+g 8 = your#1 countryman
+
+@ 25:37
+HE: אֶ֨ת־כַּסְפְּךָ֔ לֹֽא־תִתֵּ֥ן ל֖וֹ בְּנֶ֑שֶׁךְ וּבְמַרְבִּ֖ית לֹא־תִתֵּ֥ן אָכְלֶֽךָ׃
+TOK: 0:אֶ֨ת־ 1:כַּסְפְּךָ֔ 2:לֹֽא־ 3:תִתֵּ֥ן 4:ל֖וֹ 5:בְּנֶ֑שֶׁךְ 6:וּבְמַרְבִּ֖ית 7:לֹא־ 8:תִתֵּ֥ן 9:אָכְלֶֽךָ׃
+EN: You must not lend him#0 your#0 silver at interest or sell him#1 your#1 food for profit.
+g 1 = your#0 silver
+g 5 = at interest
+g 9 = your#1 food
+g 2 = not
+g 3 = You must + lend
+g 4 = him#0
+g 6 = or + for profit
+g 8 = sell
+s 0 = The object marker has no English counterpart.
+s 7 = BSB carries the first negative into the second coordinated verb.
+t him#1 = BSB repeats the recipient for the second giving verb.
+
+@ 25:38
+HE: אֲנִ֗י יְהוָה֙ אֱלֹ֣הֵיכֶ֔ם אֲשֶׁר־הוֹצֵ֥אתִי אֶתְכֶ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם לָתֵ֤ת לָכֶם֙ אֶת־אֶ֣רֶץ כְּנַ֔עַן לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִֽים׃
+TOK: 0:אֲנִ֗י 1:יְהוָה֙ 2:אֱלֹ֣הֵיכֶ֔ם 3:אֲשֶׁר־ 4:הוֹצֵ֥אתִי 5:אֶתְכֶ֖ם 6:מֵאֶ֣רֶץ 7:מִצְרָ֑יִם 8:לָתֵ֤ת 9:לָכֶם֙ 10:אֶת־ 11:אֶ֣רֶץ 12:כְּנַ֔עַן 13:לִהְי֥וֹת 14:לָכֶ֖ם 15:לֵאלֹהִֽים׃
+EN: I am the#0 LORD your#0 God#0, who brought you#0 out of#0 the#1 land#0 of#1 Egypt to#0 give you#1 the#2 land#1 of#2 Canaan and to#1 be your#1 God#1.
+g 0 = I
+g 1 = the#0 LORD
+g 2 = your#0 God
+g 3 = who
+g 7 = of#1 Egypt
+g 8 = to#0 give
+g 9 = you#1
+g 11 = the#2 land
+g 12 = of#2 Canaan
+g 14 = your#1
+g 15 = God#1
+g 4 = brought + out
+g 5 = you#0
+g 6 = of#0 the land
+g 13 = to#1 be
+s 10 = The object marker has no English counterpart.
+t and = BSB supplies a connective between the purposes.
+t am = BSB supplies a copula in the divine identification.
+
+@ 25:39
+HE: וְכִֽי־יָמ֥וּךְ אָחִ֛יךָ עִמָּ֖ךְ וְנִמְכַּר־לָ֑ךְ לֹא־תַעֲבֹ֥ד בּ֖וֹ עֲבֹ֥דַת עָֽבֶד׃
+TOK: 0:וְכִֽי־ 1:יָמ֥וּךְ 2:אָחִ֛יךָ 3:עִמָּ֖ךְ 4:וְנִמְכַּר־ 5:לָ֑ךְ 6:לֹא־ 7:תַעֲבֹ֥ד 8:בּ֖וֹ 9:עֲבֹ֥דַת 10:עָֽבֶד׃
+EN: If a countryman among you#0 becomes destitute and sells himself to you#1, then you#2 must not force him into slave labor.
+g 0 = If
+g 1 = becomes destitute
+g 2 = a countryman
+g 3 = among you
+g 4 = and sells himself
+g 5 = to you
+g 9 = labor
+g 10 = slave
+g 6 = not
+g 7 = then you must + force + into
+g 8 = him
+
+@ 25:40
+HE: כְּשָׂכִ֥יר כְּתוֹשָׁ֖ב יִהְיֶ֣ה עִמָּ֑ךְ עַד־שְׁנַ֥ת הַיֹּבֵ֖ל יַעֲבֹ֥ד עִמָּֽךְ׃
+TOK: 0:כְּשָׂכִ֥יר 1:כְּתוֹשָׁ֖ב 2:יִהְיֶ֣ה 3:עִמָּ֑ךְ 4:עַד־ 5:שְׁנַ֥ת 6:הַיֹּבֵ֖ל 7:יַעֲבֹ֥ד 8:עִמָּֽךְ׃
+EN: Let him stay with you#0 as a hired worker or temporary resident; he is to work for you#1 until the Year of Jubilee.
+g 0 = as a hired worker
+g 1 = or temporary resident
+g 2 = Let him stay
+g 3 = with you
+g 5 = the Year
+g 6 = of Jubilee
+g 7 = he is to work
+g 4 = until
+g 8 = for you
+
+@ 25:41
+HE: וְיָצָא֙ מֵֽעִמָּ֔ךְ ה֖וּא וּבָנָ֣יו עִמּ֑וֹ וְשָׁב֙ אֶל־מִשְׁפַּחְתּ֔וֹ וְאֶל־אֲחֻזַּ֥ת אֲבֹתָ֖יו יָשֽׁוּב׃
+TOK: 0:וְיָצָא֙ 1:מֵֽעִמָּ֔ךְ 2:ה֖וּא 3:וּבָנָ֣יו 4:עִמּ֑וֹ 5:וְשָׁב֙ 6:אֶל־ 7:מִשְׁפַּחְתּ֔וֹ 8:וְאֶל־ 9:אֲחֻזַּ֥ת 10:אֲבֹתָ֖יו 11:יָשֽׁוּב׃
+EN: Then he#0 and#0 his#0 children are to#0 be released, and#1 he#1 may return to#1 his#1 clan and#2 to#2 the property of his#2 fathers.
+g 3 = and#0 his children
+g 5 = and#1 he may return
+g 6 = to#1
+g 7 = his#1 clan
+g 8 = and#2 to
+g 9 = the property
+g 10 = of his fathers
+g 0 = Then + are to be released
+g 2 = he#0
+s 1 = BSB incorporates departure from the owner into the release verb.
+s 4 = The children's accompaniment is implicit in the coordinated subjects.
+s 11 = BSB states the verb “return” once for both destinations.
+
+@ 25:42
+HE: כִּֽי־עֲבָדַ֣י הֵ֔ם אֲשֶׁר־הוֹצֵ֥אתִי אֹתָ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם לֹ֥א יִמָּכְר֖וּ מִמְכֶּ֥רֶת עָֽבֶד׃
+TOK: 0:כִּֽי־ 1:עֲבָדַ֣י 2:הֵ֔ם 3:אֲשֶׁר־ 4:הוֹצֵ֥אתִי 5:אֹתָ֖ם 6:מֵאֶ֣רֶץ 7:מִצְרָ֑יִם 8:לֹ֥א 9:יִמָּכְר֖וּ 10:מִמְכֶּ֥רֶת 11:עָֽבֶד׃
+EN: Because the#0 Israelites are#0 My servants, whom I brought out of#0 the#1 land of#1 Egypt, they are#1 not to be sold as slaves.
+g 0 = Because
+g 1 = My servants
+g 2 = the#0 Israelites
+g 3 = whom
+g 7 = of#1 Egypt
+g 4 = I brought + out
+g 6 = of#0 the land
+g 8 = not
+g 9 = they are + to be sold
+g 10 11 = as slaves
+s 5 = BSB expresses the pronoun through “whom” at the head of the clause.
+t are#0 = BSB supplies the copula in identifying the servants.
+
+@ 25:43
+HE: לֹא־תִרְדֶּ֥ה ב֖וֹ בְּפָ֑רֶךְ וְיָרֵ֖אתָ מֵאֱלֹהֶֽיךָ׃
+TOK: 0:לֹא־ 1:תִרְדֶּ֥ה 2:ב֖וֹ 3:בְּפָ֑רֶךְ 4:וְיָרֵ֖אתָ 5:מֵאֱלֹהֶֽיךָ׃
+EN: You are not to rule over them harshly, but you shall fear your God.
+g 2 = over them
+g 3 = harshly
+g 4 = but you shall fear
+g 5 = your God
+g 0 = not
+g 1 = You are + to rule
+
+@ 25:44
+HE: וְעַבְדְּךָ֥ וַאֲמָתְךָ֖ אֲשֶׁ֣ר יִהְיוּ־לָ֑ךְ מֵאֵ֣ת הַגּוֹיִ֗ם אֲשֶׁר֙ סְבִיבֹ֣תֵיכֶ֔ם מֵהֶ֥ם תִּקְנ֖וּ עֶ֥בֶד וְאָמָֽה׃
+TOK: 0:וְעַבְדְּךָ֥ 1:וַאֲמָתְךָ֖ 2:אֲשֶׁ֣ר 3:יִהְיוּ־ 4:לָ֑ךְ 5:מֵאֵ֣ת 6:הַגּוֹיִ֗ם 7:אֲשֶׁר֙ 8:סְבִיבֹ֣תֵיכֶ֔ם 9:מֵהֶ֥ם 10:תִּקְנ֖וּ 11:עֶ֥בֶד 12:וְאָמָֽה׃
+EN: Your menservants and maidservants shall come from#0 the nations around you#0, from#1 whom you#1 may purchase them.
+g 0 = Your menservants
+g 1 = and maidservants
+g 3 = shall come
+g 5 = from#0
+g 6 = the nations
+g 8 = around you
+g 9 = from#1 whom
+g 10 = you#1 may purchase
+g 11 12 = them
+s 2 7 = BSB leaves the relative markers implicit in the English phrasing.
+s 4 = BSB renders the possession in the opening “Your.”
+
+@ 25:45
+HE: וְ֠גַם מִבְּנֵ֨י הַתּוֹשָׁבִ֜ים הַגָּרִ֤ים עִמָּכֶם֙ מֵהֶ֣ם תִּקְנ֔וּ וּמִמִּשְׁפַּחְתָּם֙ אֲשֶׁ֣ר עִמָּכֶ֔ם אֲשֶׁ֥ר הוֹלִ֖ידוּ בְּאַרְצְכֶ֑ם וְהָי֥וּ לָכֶ֖ם לַֽאֲחֻזָּֽה׃
+TOK: 0:וְ֠גַם 1:מִבְּנֵ֨י 2:הַתּוֹשָׁבִ֜ים 3:הַגָּרִ֤ים 4:עִמָּכֶם֙ 5:מֵהֶ֣ם 6:תִּקְנ֔וּ 7:וּמִמִּשְׁפַּחְתָּם֙ 8:אֲשֶׁ֣ר 9:עִמָּכֶ֔ם 10:אֲשֶׁ֥ר 11:הוֹלִ֖ידוּ 12:בְּאַרְצְכֶ֑ם 13:וְהָי֥וּ 14:לָכֶ֖ם 15:לַֽאֲחֻזָּֽה׃
+EN: You may#0 also purchase them from the foreigners residing among#0 you#0 or their clans living among#1 you#1 who are born in your#0 land. These may#1 become your#1 property.
+g 1 = from the
+g 2 = foreigners
+g 3 = residing
+g 4 = among#0 you
+g 7 = or their clans
+g 10 = who
+g 11 = are born
+g 12 = in your land
+g 13 = These may become
+g 14 = your#1
+g 15 = property
+g 0 = also
+g 6 = You may + purchase
+g 9 = among#1 you
+s 5 = BSB gives the repeated source preposition only once.
+s 8 = BSB recasts the relative construction as “living among you.”
+t them = BSB supplies the object of purchase.
+t living = BSB supplies a participle for the locative relation.
+
+@ 25:46
+HE: וְהִתְנַחֲלְתֶּ֨ם אֹתָ֜ם לִבְנֵיכֶ֤ם אַחֲרֵיכֶם֙ לָרֶ֣שֶׁת אֲחֻזָּ֔ה לְעֹלָ֖ם בָּהֶ֣ם תַּעֲבֹ֑דוּ וּבְאַ֨חֵיכֶ֤ם בְּנֵֽי־יִשְׂרָאֵל֙ אִ֣ישׁ בְּאָחִ֔יו לֹא־תִרְדֶּ֥ה ב֖וֹ בְּפָֽרֶךְ׃
+TOK: 0:וְהִתְנַחֲלְתֶּ֨ם 1:אֹתָ֜ם 2:לִבְנֵיכֶ֤ם 3:אַחֲרֵיכֶם֙ 4:לָרֶ֣שֶׁת 5:אֲחֻזָּ֔ה 6:לְעֹלָ֖ם 7:בָּהֶ֣ם 8:תַּעֲבֹ֑דוּ 9:וּבְאַ֨חֵיכֶ֤ם 10:בְּנֵֽי־ 11:יִשְׂרָאֵל֙ 12:אִ֣ישׁ 13:בְּאָחִ֔יו 14:לֹא־ 15:תִרְדֶּ֥ה 16:ב֖וֹ 17:בְּפָֽרֶךְ׃
+EN: You may#0 leave them#0 to#0 your#0 sons after you#0 to#1 inherit as#0 property; you#1 can make them#1 slaves for#0 life. But as#1 for#1 your#1 brothers, the Israelites, no man may#1 rule harshly over his brother.
+g 0 = You may leave
+g 1 = them#0
+g 2 = to#0 your sons
+g 5 = as#0 property
+g 6 = for#0 life
+g 9 = But as for your brothers
+g 12 = man
+g 13 = over his brother
+g 17 = harshly
+g 3 = after you
+g 4 = to#1 inherit
+g 7 = them#1
+g 8 = you#1 can make + slaves
+g 10 11 = the Israelites
+g 14 = no + may#1
+g 15 = rule
+s 16 = BSB gives the repeated object only once in “over his brother.”
+
+@ 25:47
+HE: וְכִ֣י תַשִּׂ֗יג יַ֣ד גֵּ֤ר וְתוֹשָׁב֙ עִמָּ֔ךְ וּמָ֥ךְ אָחִ֖יךָ עִמּ֑וֹ וְנִמְכַּ֗ר לְגֵ֤ר תּוֹשָׁב֙ עִמָּ֔ךְ א֥וֹ לְעֵ֖קֶר מִשְׁפַּ֥חַת גֵּֽר׃
+TOK: 0:וְכִ֣י 1:תַשִּׂ֗יג 2:יַ֣ד 3:גֵּ֤ר 4:וְתוֹשָׁב֙ 5:עִמָּ֔ךְ 6:וּמָ֥ךְ 7:אָחִ֖יךָ 8:עִמּ֑וֹ 9:וְנִמְכַּ֗ר 10:לְגֵ֤ר 11:תּוֹשָׁב֙ 12:עִמָּ֔ךְ 13:א֥וֹ 14:לְעֵ֖קֶר 15:מִשְׁפַּ֥חַת 16:גֵּֽר׃
+EN: If a#0 foreigner#0 residing among you prospers, but your countryman dwelling near him becomes destitute and sells himself to#0 the foreigner#1 or to#1 a#1 member of his clan,
+g 0 = If
+g 3 = a#0 foreigner
+g 4 = residing
+g 5 = among you
+g 6 = but + becomes destitute
+g 7 = your countryman
+g 9 = and sells himself
+g 10 = to#0 the foreigner
+g 13 = or
+g 1 2 = prospers
+g 8 = near him
+g 14 = to#1 a member
+g 15 = of + clan
+g 16 = his
+s 11 12 = BSB does not repeat “residing among you” at the second occurrence.
+t dwelling = BSB supplies a participle for the locative relation.
+
+@ 25:48
+HE: אַחֲרֵ֣י נִמְכַּ֔ר גְּאֻלָּ֖ה תִּהְיֶה־לּ֑וֹ אֶחָ֥ד מֵאֶחָ֖יו יִגְאָלֶֽנּוּ׃
+TOK: 0:אַחֲרֵ֣י 1:נִמְכַּ֔ר 2:גְּאֻלָּ֖ה 3:תִּהְיֶה־ 4:לּ֑וֹ 5:אֶחָ֥ד 6:מֵאֶחָ֖יו 7:יִגְאָלֶֽנּוּ׃
+EN: he#0 retains the right of#0 redemption after he#1 has sold himself. One of#1 his brothers may redeem him:
+g 0 = after
+g 1 = he#1 has sold himself
+g 2 = the right of redemption
+g 5 = One
+g 6 = of#1 his brothers
+g 7 = may redeem him
+g 3 = retains
+g 4 = he#0
+
+@ 25:49
+HE: אוֹ־דֹד֞וֹ א֤וֹ בֶן־דֹּדוֹ֙ יִגְאָלֶ֔נּוּ אֽוֹ־מִשְּׁאֵ֧ר בְּשָׂר֛וֹ מִמִּשְׁפַּחְתּ֖וֹ יִגְאָלֶ֑נּוּ אֽוֹ־הִשִּׂ֥יגָה יָד֖וֹ וְנִגְאָֽל׃
+TOK: 0:אוֹ־ 1:דֹד֞וֹ 2:א֤וֹ 3:בֶן־ 4:דֹּדוֹ֙ 5:יִגְאָלֶ֔נּוּ 6:אֽוֹ־ 7:מִשְּׁאֵ֧ר 8:בְּשָׂר֛וֹ 9:מִמִּשְׁפַּחְתּ֖וֹ 10:יִגְאָלֶ֑נּוּ 11:אֽוֹ־ 12:הִשִּׂ֥יגָה 13:יָד֖וֹ 14:וְנִגְאָֽל׃
+EN: either his#0 uncle or#0 cousin or#1 any close relative from his#1 clan may#0 redeem#0 him. Or if he#0 prospers, he#1 may#1 redeem#1 himself.
+g 0 = either
+g 1 = his#0 uncle
+g 2 = or#0
+g 6 = or#1
+g 9 = from his clan
+g 11 = Or if
+g 14 = he#1 may redeem himself
+g 3 4 = cousin
+g 7 8 = any close relative
+g 5 = may#0 redeem him
+g 12 13 = he#0 prospers
+s 10 = BSB shares the first “may redeem him” with the last listed relative.
+
+@ 25:50
+HE: וְחִשַּׁב֙ עִם־קֹנֵ֔הוּ מִשְּׁנַת֙ הִמָּ֣כְרוֹ ל֔וֹ עַ֖ד שְׁנַ֣ת הַיֹּבֵ֑ל וְהָיָ֞ה כֶּ֤סֶף מִמְכָּרוֹ֙ בְּמִסְפַּ֣ר שָׁנִ֔ים כִּימֵ֥י שָׂכִ֖יר יִהְיֶ֥ה עִמּֽוֹ׃
+TOK: 0:וְחִשַּׁב֙ 1:עִם־ 2:קֹנֵ֔הוּ 3:מִשְּׁנַת֙ 4:הִמָּ֣כְרוֹ 5:ל֔וֹ 6:עַ֖ד 7:שְׁנַ֣ת 8:הַיֹּבֵ֑ל 9:וְהָיָ֞ה 10:כֶּ֤סֶף 11:מִמְכָּרוֹ֙ 12:בְּמִסְפַּ֣ר 13:שָׁנִ֔ים 14:כִּימֵ֥י 15:שָׂכִ֖יר 16:יִהְיֶ֥ה 17:עִמּֽוֹ׃
+EN: He and his#0 purchaser will#0 then count the#0 time from the#1 year he sold himself up to the#2 Year of#0 Jubilee. The price of#1 his#1 sale will#1 be determined by the#3 number of#2 years, based on the#4 daily wages of#3 a hired hand.
+g 2 = his#0 purchaser
+g 3 = from the year
+g 6 = up to
+g 7 = the#2 Year
+g 8 = of#0 Jubilee
+g 9 = will#1 be
+g 10 = The price
+g 11 = of#1 his sale
+g 13 = of#2 years
+g 0 = He + will#0 then count
+g 1 = and
+g 4 = he sold himself
+g 12 = determined by the number
+g 14 = based on the daily
+g 15 = of#3 a hired hand
+s 5 = BSB leaves the buyer implicit in the sale clause.
+s 16 17 = BSB expresses the relation to the buyer through the comparison of daily pay.
+t the#0 time = BSB supplies the object of counting.
+t wages = BSB makes the pay basis explicit.
+
+@ 25:51
+HE: אִם־ע֥וֹד רַבּ֖וֹת בַּשָּׁנִ֑ים לְפִיהֶן֙ יָשִׁ֣יב גְּאֻלָּת֔וֹ מִכֶּ֖סֶף מִקְנָתֽוֹ׃
+TOK: 0:אִם־ 1:ע֥וֹד 2:רַבּ֖וֹת 3:בַּשָּׁנִ֑ים 4:לְפִיהֶן֙ 5:יָשִׁ֣יב 6:גְּאֻלָּת֔וֹ 7:מִכֶּ֖סֶף 8:מִקְנָתֽוֹ׃
+EN: If many years remain, he must pay for his#0 redemption in proportion to his#1 purchase price.
+g 0 = If
+g 1 = remain
+g 2 = many
+g 3 = years
+g 4 = in proportion to
+g 5 = he must pay
+g 6 = for his redemption
+g 7 = price
+g 8 = his#1 purchase
+
+@ 25:52
+HE: וְאִם־מְעַ֞ט נִשְׁאַ֧ר בַּשָּׁנִ֛ים עַד־שְׁנַ֥ת הַיֹּבֵ֖ל וְחִשַּׁב־ל֑וֹ כְּפִ֣י שָׁנָ֔יו יָשִׁ֖יב אֶת־גְּאֻלָּתֽוֹ׃
+TOK: 0:וְאִם־ 1:מְעַ֞ט 2:נִשְׁאַ֧ר 3:בַּשָּׁנִ֛ים 4:עַד־ 5:שְׁנַ֥ת 6:הַיֹּבֵ֖ל 7:וְחִשַּׁב־ 8:ל֑וֹ 9:כְּפִ֣י 10:שָׁנָ֔יו 11:יָשִׁ֖יב 12:אֶת־ 13:גְּאֻלָּתֽוֹ׃
+EN: If only a few years#0 remain until the Year of Jubilee, he is to#0 calculate and pay his#0 redemption according to#1 his#1 remaining years#1.
+g 0 = If
+g 1 = only a few
+g 2 = remain
+g 3 = years#0
+g 4 = until
+g 5 = the Year
+g 6 = of Jubilee
+g 7 = he is to calculate
+g 9 = according to
+g 10 = his#1 remaining years
+g 11 = and pay
+g 13 = his#0 redemption
+s 8 = The dative is implicit in the calculation instruction.
+s 12 = The object marker has no English counterpart.
+
+@ 25:53
+HE: כִּשְׂכִ֥יר שָׁנָ֛ה בְּשָׁנָ֖ה יִהְיֶ֣ה עִמּ֑וֹ לֹֽא־יִרְדֶּ֥נּֽוּ בְּפֶ֖רֶךְ לְעֵינֶֽיךָ׃
+TOK: 0:כִּשְׂכִ֥יר 1:שָׁנָ֛ה 2:בְּשָׁנָ֖ה 3:יִהְיֶ֣ה 4:עִמּ֑וֹ 5:לֹֽא־ 6:יִרְדֶּ֥נּֽוּ 7:בְּפֶ֖רֶךְ 8:לְעֵינֶֽיךָ׃
+EN: He shall be treated like a#0 man hired from year#0 to year#1, but a#1 foreign owner must not rule over him harshly in your sight.
+g 0 = like a man hired
+g 1 = from year
+g 2 = to year
+g 3 = He shall be treated
+g 7 = harshly
+g 8 = in your sight
+g 5 = not
+g 6 = must + rule over him
+s 4 = BSB expresses the relationship to the owner by the hired-worker comparison.
+t but = BSB introduces the following restriction with a contrast.
+t a#1 foreign owner = BSB identifies the implicit subject.
+
+@ 25:54
+HE: וְאִם־לֹ֥א יִגָּאֵ֖ל בְּאֵ֑לֶּה וְיָצָא֙ בִּשְׁנַ֣ת הַיֹּבֵ֔ל ה֖וּא וּבָנָ֥יו עִמּֽוֹ׃
+TOK: 0:וְאִם־ 1:לֹ֥א 2:יִגָּאֵ֖ל 3:בְּאֵ֑לֶּה 4:וְיָצָא֙ 5:בִּשְׁנַ֣ת 6:הַיֹּבֵ֔ל 7:ה֖וּא 8:וּבָנָ֥יו 9:עִמּֽוֹ׃
+EN: Even if he#0 is not redeemed in#0 any of#0 these ways, he#1 and his children shall be released in#1 the Year of#1 Jubilee.
+g 0 = Even if
+g 3 = in#0 any of these ways
+g 4 = shall be released
+g 5 = in#1 the Year
+g 6 = of#1 Jubilee
+g 7 = he#1
+g 8 = and his children
+g 1 = not
+g 2 = he#0 is + redeemed
+s 9 = The children's accompaniment is implicit in the coordinated subjects.
+
+@ 25:55
+HE: כִּֽי־לִ֤י בְנֵֽי־יִשְׂרָאֵל֙ עֲבָדִ֔ים עֲבָדַ֣י הֵ֔ם אֲשֶׁר־הוֹצֵ֥אתִי אוֹתָ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:כִּֽי־ 1:לִ֤י 2:בְנֵֽי־ 3:יִשְׂרָאֵל֙ 4:עֲבָדִ֔ים 5:עֲבָדַ֣י 6:הֵ֔ם 7:אֲשֶׁר־ 8:הוֹצֵ֥אתִי 9:אוֹתָ֖ם 10:מֵאֶ֣רֶץ 11:מִצְרָ֑יִם 12:אֲנִ֖י 13:יְהוָ֥ה 14:אֱלֹהֵיכֶֽם׃
+EN: For the#0 Israelites are#0 My#0 servants#0. They are#1 My#1 servants#1, whom I#0 brought out of#0 the#1 land of#1 Egypt. I#1 am the#2 LORD your God.
+g 0 = For
+g 4 = servants#0
+g 5 = My#1 servants
+g 6 = They
+g 7 = whom
+g 11 = of#1 Egypt
+g 12 = I#1
+g 13 = the#2 LORD
+g 14 = your God
+g 1 = My#0
+g 2 3 = the#0 Israelites
+g 8 = I#0 brought + out
+g 10 = of#0 the land
+s 9 = BSB expresses the pronoun through “whom” at the head of the clause.
+t are#0 = BSB supplies the first copula in identifying the servants.
+t are#1 = BSB supplies the second copula in identifying the servants.
+t am = BSB supplies a copula in the divine identification.

@@ -1,0 +1,291 @@
+# Old Testament BSB review: 1 Chronicles 13
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 13:1
+HE: וַיִּוָּעַ֣ץ דָּוִ֗יד עִם־שָׂרֵ֧י הָאֲלָפִ֛ים וְהַמֵּא֖וֹת לְכָל־נָגִֽיד׃
+TOK: 0:וַיִּוָּעַ֣ץ 1:דָּוִ֗יד 2:עִם־ 3:שָׂרֵ֧י 4:הָאֲלָפִ֛ים 5:וְהַמֵּא֖וֹת 6:לְכָל־ 7:נָגִֽיד׃
+EN: Then David conferred with all his leaders, the commanders of#0 hundreds and of#1 thousands.
+g 0 = Then + conferred
+g 1 = David
+g 2 = with
+g 3 = the commanders
+g 6 = all
+g 4 = of#1 thousands
+g 5 = of#0 hundreds + and // BSB reverses the order of the two units, while the waw remains on the Hebrew hundreds word.
+g 7 = leaders
+t his = BSB supplies a possessive on the leaders.
+
+@ 13:2
+HE: וַיֹּ֨אמֶר דָּוִ֜יד לְכֹ֣ל׀ קְהַ֣ל יִשְׂרָאֵ֗ל אִם־עֲלֵיכֶ֨ם ט֜וֹב וּמִן־יְהוָ֣ה אֱלֹהֵ֗ינוּ נִפְרְצָה֙ נִשְׁלְחָ֞ה עַל־אַחֵ֣ינוּ הַנִּשְׁאָרִ֗ים בְּכֹל֙ אַרְצ֣וֹת יִשְׂרָאֵ֔ל וְעִמָּהֶ֛ם הַכֹּהֲנִ֥ים וְהַלְוִיִּ֖ם בְּעָרֵ֣י מִגְרְשֵׁיהֶ֑ם וְיִקָּבְצ֖וּ אֵלֵֽינוּ׃
+TOK: 0:וַיֹּ֨אמֶר 1:דָּוִ֜יד 2:לְכֹ֣ל׀ 3:קְהַ֣ל 4:יִשְׂרָאֵ֗ל 5:אִם־ 6:עֲלֵיכֶ֨ם 7:ט֜וֹב 8:וּמִן־ 9:יְהוָ֣ה 10:אֱלֹהֵ֗ינוּ 11:נִפְרְצָה֙ 12:נִשְׁלְחָ֞ה 13:עַל־ 14:אַחֵ֣ינוּ 15:הַנִּשְׁאָרִ֗ים 16:בְּכֹל֙ 17:אַרְצ֣וֹת 18:יִשְׂרָאֵ֔ל 19:וְעִמָּהֶ֛ם 20:הַכֹּהֲנִ֥ים 21:וְהַלְוִיִּ֖ם 22:בְּעָרֵ֣י 23:מִגְרְשֵׁיהֶ֑ם 24:וְיִקָּבְצ֖וּ 25:אֵלֵֽינוּ׃
+EN: And he said to#0 the#0 whole assembly of#0 Israel#0, “If it seems good to#1 you, and#0 if this is of#1 the#1 LORD our#0 God, let us#0 send word far and#1 wide to#2 the#2 rest of#2 our#1 brothers in#0 all the#3 land of#3 Israel#1, and#2 also to#3 the#4 priests and#3 Levites in#1 their cities and#4 pasturelands, so that they may join us#1.
+g 0 = And + said
+g 1 = he
+g 2 = to#0 the whole
+g 3 = assembly
+g 4 = of#0 Israel
+g 6 = to#1 you
+g 7 = it seems good
+g 10 = our#0 God
+g 11 = far and wide
+g 12 = let us send word
+g 14 = of#2 our brothers
+g 15 = the#2 rest
+g 16 = in#0 all
+g 17 = the#3 land
+g 18 = of#3 Israel
+g 19 = and#2 also
+g 21 = and#3 Levites
+g 24 = so that they may join
+g 25 = us#1
+g 5 = If + if // English repeats the opening condition before the LORD clause.
+g 8 = and#0 + of#1
+g 9 = the#1 LORD
+g 13 = to#2 + to#3 // The English repeats the sending relation before the priests and Levites.
+g 20 = the#4 priests
+g 22 23 = in#1 their cities and pasturelands // The possessive and the two nouns express the Hebrew cities of their pasturelands.
+t this is = BSB supplies a subject and copula in the clause about the LORD's approval.
+
+@ 13:3
+HE: וְנָסֵ֛בָּה אֶת־אֲר֥וֹן אֱלֹהֵ֖ינוּ אֵלֵ֑ינוּ כִּי־לֹ֥א דְרַשְׁנֻ֖הוּ בִּימֵ֥י שָׁאֽוּל׃
+TOK: 0:וְנָסֵ֛בָּה 1:אֶת־ 2:אֲר֥וֹן 3:אֱלֹהֵ֖ינוּ 4:אֵלֵ֑ינוּ 5:כִּי־ 6:לֹ֥א 7:דְרַשְׁנֻ֖הוּ 8:בִּימֵ֥י 9:שָׁאֽוּל׃
+EN: Then let us bring back the#0 ark of#0 our God, for we did not inquire of#1 Him in the#1 days of#2 Saul.”
+g 0 = Then let us bring back
+g 2 = the#0 ark
+g 3 = of#0 our God
+g 5 = for
+g 8 = in the days
+g 9 = of#2 Saul
+g 6 = not
+g 7 = we did + inquire of Him
+s 1 = Direct-object marker for the ark.
+s 4 = The movement's endpoint “to us” is left implicit in “bring back.”
+
+@ 13:4
+HE: וַיֹּאמְר֥וּ כָֽל־הַקָּהָ֖ל לַעֲשׂ֣וֹת כֵּ֑ן כִּֽי־יָשַׁ֥ר הַדָּבָ֖ר בְּעֵינֵ֥י כָל־הָעָֽם׃
+TOK: 0:וַיֹּאמְר֥וּ 1:כָֽל־ 2:הַקָּהָ֖ל 3:לַעֲשׂ֣וֹת 4:כֵּ֑ן 5:כִּֽי־ 6:יָשַׁ֥ר 7:הַדָּבָ֖ר 8:בְּעֵינֵ֥י 9:כָל־ 10:הָעָֽם׃
+EN: And because this proposal seemed right to#0 all the#0 people, the#1 whole assembly agreed to#1 it.
+g 1 = the#1 whole
+g 2 = assembly
+g 5 = because
+g 7 = this proposal
+g 10 = the#0 people
+g 0 = And + agreed
+g 3 = to#1 // The source states doing what was proposed; the agreement expression takes a complement in English.
+g 4 = it
+g 6 = seemed right
+g 8 = to#0 // The Hebrew idiom gives the point of view as “in the eyes of.”
+g 9 = all
+
+@ 13:5
+HE: וַיַּקְהֵ֤ל דָּוִיד֙ אֶת־כָּל־יִשְׂרָאֵ֔ל מִן־שִׁיח֥וֹר מִצְרַ֖יִם וְעַד־לְב֣וֹא חֲמָ֑ת לְהָבִיא֙ אֶת־אֲר֣וֹן הָאֱלֹהִ֔ים מִקִּרְיַ֖ת יְעָרִֽים׃
+TOK: 0:וַיַּקְהֵ֤ל 1:דָּוִיד֙ 2:אֶת־ 3:כָּל־ 4:יִשְׂרָאֵ֔ל 5:מִן־ 6:שִׁיח֥וֹר 7:מִצְרַ֖יִם 8:וְעַד־ 9:לְב֣וֹא 10:חֲמָ֑ת 11:לְהָבִיא֙ 12:אֶת־ 13:אֲר֣וֹן 14:הָאֱלֹהִ֔ים 15:מִקִּרְיַ֖ת 16:יְעָרִֽים׃
+EN: So David assembled all Israel, from#0 the#0 River Shihor in Egypt to#0 Lebo-hamath, to#1 bring the#1 ark of God from#1 Kiriath-jearim.
+g 0 = So + assembled
+g 1 = David
+g 3 = all
+g 4 = Israel
+g 5 = from#0
+g 6 = the#0 + Shihor
+g 7 = in Egypt
+g 13 = the#1 ark
+g 14 = of God
+g 15 16 = from#1 Kiriath-jearim
+g 8 = to#0
+g 9 10 = Lebo-hamath
+g 11 = to#1 bring
+s 2 = Direct-object marker for Israel.
+s 12 = Direct-object marker for the ark.
+t River = BSB supplies the geographic descriptor before the name Shihor.
+
+@ 13:6
+HE: וַיַּ֨עַל דָּוִ֤יד וְכָל־יִשְׂרָאֵל֙ בַּעֲלָ֔תָה אֶל־קִרְיַ֥ת יְעָרִ֖ים אֲשֶׁ֣ר לִיהוּדָ֑ה לְהַעֲל֣וֹת מִשָּׁ֗ם אֵת֩ אֲר֨וֹן הָאֱלֹהִ֧ים׀ יְהוָ֛ה יוֹשֵׁ֥ב הַכְּרוּבִ֖ים אֲשֶׁר־נִקְרָ֥א שֵֽׁם׃
+TOK: 0:וַיַּ֨עַל 1:דָּוִ֤יד 2:וְכָל־ 3:יִשְׂרָאֵל֙ 4:בַּעֲלָ֔תָה 5:אֶל־ 6:קִרְיַ֥ת 7:יְעָרִ֖ים 8:אֲשֶׁ֣ר 9:לִיהוּדָ֑ה 10:לְהַעֲל֣וֹת 11:מִשָּׁ֗ם 12:אֵת֩ 13:אֲר֨וֹן 14:הָאֱלֹהִ֧ים׀ 15:יְהוָ֛ה 16:יוֹשֵׁ֥ב 17:הַכְּרוּבִ֖ים 18:אֲשֶׁר־ 19:נִקְרָ֥א 20:שֵֽׁם׃
+EN: David and all Israel went up#0 to#0 Baalah of#0 Judah (that#0 is#0, Kiriath-jearim) to#1 bring up#1 from there the#0 ark#0 of#1 God the#1 LORD, who is#1 enthroned between the#2 cherubim—the#3 ark#1 that#1 is#2 called by the#4 Name.
+g 0 = went up
+g 1 = David
+g 2 = and all
+g 3 = Israel
+g 4 = to#0 Baalah
+g 10 = to#1 bring up
+g 11 = from there
+g 14 = of#1 God
+g 15 = the#1 LORD
+g 17 = the#2 cherubim
+g 19 = is#2 called
+g 20 = by the Name
+g 6 7 = Kiriath-jearim
+g 9 = of#0 Judah
+g 13 = the#0 ark + the#3 ark // BSB restates the ark when unpacking the relative clause.
+g 16 = who is enthroned between // BSB attaches the locative preposition to the verb governing the bare noun.
+g 18 = that#1
+s 5 = The second written “to” introduces the same location under its other name; BSB uses an identifying parenthesis.
+s 8 = The Hebrew relative for Baalah's belonging to Judah is reduced to “of Judah.”
+s 12 = Direct-object marker for the ark.
+t that#0 is = The English parenthesis explicitly identifies the two place names.
+
+@ 13:7
+HE: וַיַּרְכִּ֜יבוּ אֶת־אֲר֤וֹן הָאֱלֹהִים֙ עַל־עֲגָלָ֣ה חֲדָשָׁ֔ה מִבֵּ֖ית אֲבִינָדָ֑ב וְעֻזָּ֣א וְאַחְי֔וֹ נֹהֲגִ֖ים בָּעֲגָלָֽה׃
+TOK: 0:וַיַּרְכִּ֜יבוּ 1:אֶת־ 2:אֲר֤וֹן 3:הָאֱלֹהִים֙ 4:עַל־ 5:עֲגָלָ֣ה 6:חֲדָשָׁ֔ה 7:מִבֵּ֖ית 8:אֲבִינָדָ֑ב 9:וְעֻזָּ֣א 10:וְאַחְי֔וֹ 11:נֹהֲגִ֖ים 12:בָּעֲגָלָֽה׃
+EN: So they carried the#0 ark of#0 God from the#1 house of#1 Abinadab on a new cart#0, with Uzzah and Ahio guiding the#2 cart#1.
+g 0 = So they carried
+g 2 = the#0 ark
+g 3 = of#0 God
+g 4 = on
+g 5 = cart#0
+g 6 = a new
+g 7 = from the house
+g 8 = of#1 Abinadab
+g 9 = with Uzzah
+g 10 = and Ahio
+g 11 = guiding
+g 12 = the#2 cart
+s 1 = Direct-object marker for the ark of God.
+
+@ 13:8
+HE: וְדָוִ֣יד וְכָל־יִשְׂרָאֵ֗ל מְשַׂחֲקִ֛ים לִפְנֵ֥י הָאֱלֹהִ֖ים בְּכָל־עֹ֑ז וּבְשִׁירִ֤ים וּבְכִנֹּרוֹת֙ וּבִנְבָלִ֣ים וּבְתֻפִּ֔ים וּבִמְצִלְתַּ֖יִם וּבַחֲצֹצְרֽוֹת׃
+TOK: 0:וְדָוִ֣יד 1:וְכָל־ 2:יִשְׂרָאֵ֗ל 3:מְשַׂחֲקִ֛ים 4:לִפְנֵ֥י 5:הָאֱלֹהִ֖ים 6:בְּכָל־ 7:עֹ֑ז 8:וּבְשִׁירִ֤ים 9:וּבְכִנֹּרוֹת֙ 10:וּבִנְבָלִ֣ים 11:וּבְתֻפִּ֔ים 12:וּבִמְצִלְתַּ֖יִם 13:וּבַחֲצֹצְרֽוֹת׃
+EN: David and#0 all#0 the Israelites were celebrating before God with#0 all#1 their might, with#1 songs and#1 on harps and#2 lyres, with#2 tambourines, cymbals, and#3 trumpets.
+g 0 = David
+g 1 = and#0 all
+g 2 = the Israelites
+g 3 = were celebrating
+g 4 = before
+g 5 = God
+g 6 = with#0 all
+g 8 = with#1 songs
+g 9 = and#1 on harps
+g 10 = and#2 lyres
+g 11 = with#2 tambourines
+g 12 = cymbals
+g 13 = and#3 trumpets
+g 7 = might
+t their = The noun for might has no written possessive suffix.
+
+@ 13:9
+HE: וַיָּבֹ֖אוּ עַד־גֹּ֣רֶן כִּידֹ֑ן וַיִּשְׁלַ֨ח עֻזָּ֜א אֶת־יָד֗וֹ לֶאֱחֹז֙ אֶת־הָ֣אָר֔וֹן כִּ֥י שָֽׁמְט֖וּ הַבָּקָֽר׃
+TOK: 0:וַיָּבֹ֖אוּ 1:עַד־ 2:גֹּ֣רֶן 3:כִּידֹ֑ן 4:וַיִּשְׁלַ֨ח 5:עֻזָּ֜א 6:אֶת־ 7:יָד֗וֹ 8:לֶאֱחֹז֙ 9:אֶת־ 10:הָ֣אָר֔וֹן 11:כִּ֥י 12:שָֽׁמְט֖וּ 13:הַבָּקָֽר׃
+EN: When they came to the#0 threshing floor of#0 Chidon, Uzzah reached out and took hold of#1 the#1 ark, because the#2 oxen had stumbled.
+g 0 = When they came
+g 1 = to
+g 2 = the#0 threshing floor
+g 3 = of#0 Chidon
+g 5 = Uzzah
+g 10 = the#1 ark
+g 11 = because
+g 12 = had stumbled
+g 13 = the#2 oxen
+g 4 7 = reached out // “Sent his hand” is recast as the reaching motion.
+g 8 = and took hold of
+s 6 = Direct-object marker for Uzzah's hand.
+s 9 = Direct-object marker for the ark; “of” goes with the English verb phrase.
+
+@ 13:10
+HE: וַיִּֽחַר־אַ֤ף יְהוָה֙ בְּעֻזָּ֔א וַיַּכֵּ֕הוּ עַ֛ל אֲשֶׁר־שָׁלַ֥ח יָד֖וֹ עַל־הָאָר֑וֹן וַיָּ֥מָת שָׁ֖ם לִפְנֵ֥י אֱלֹהִֽים׃
+TOK: 0:וַיִּֽחַר־ 1:אַ֤ף 2:יְהוָה֙ 3:בְּעֻזָּ֔א 4:וַיַּכֵּ֕הוּ 5:עַ֛ל 6:אֲשֶׁר־ 7:שָׁלַ֥ח 8:יָד֖וֹ 9:עַל־ 10:הָאָר֑וֹן 11:וַיָּ֥מָת 12:שָׁ֖ם 13:לִפְנֵ֥י 14:אֱלֹהִֽים׃
+EN: And the#0 anger of the#1 LORD burned against Uzzah, and He struck him down because he#0 had put his hand on the#2 ark. So he#1 died there before God.
+g 0 = And + burned
+g 1 = the#0 anger
+g 2 = of the LORD
+g 3 = against Uzzah
+g 7 = he#0 had put
+g 8 = his hand
+g 9 = on
+g 10 = the#2 ark
+g 11 = So he died
+g 12 = there
+g 13 = before
+g 14 = God
+g 4 = and He struck him down
+g 5 6 = because // “On account of which” is the causal expression.
+
+@ 13:11
+HE: וַיִּ֣חַר לְדָוִ֔יד כִּֽי־פָרַ֧ץ יְהוָ֛ה פֶּ֖רֶץ בְּעֻזָּ֑א וַיִּקְרָ֞א לַמָּק֤וֹם הַהוּא֙ פֶּ֣רֶץ עֻזָּ֔א עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיִּ֣חַר 1:לְדָוִ֔יד 2:כִּֽי־ 3:פָרַ֧ץ 4:יְהוָ֛ה 5:פֶּ֖רֶץ 6:בְּעֻזָּ֑א 7:וַיִּקְרָ֞א 8:לַמָּק֤וֹם 9:הַהוּא֙ 10:פֶּ֣רֶץ 11:עֻזָּ֔א 12:עַ֖ד 13:הַיּ֥וֹם 14:הַזֶּֽה׃
+EN: Then David became angry because the LORD had burst forth against Uzzah; so he named that place Perez-uzzah, as it is called to this day.
+g 0 = Then + became angry
+g 1 = David
+g 2 = because
+g 4 = the LORD
+g 6 = against Uzzah
+g 8 = place
+g 9 = that
+g 10 11 = Perez-uzzah
+g 13 = day
+g 14 = this
+g 3 5 = had burst forth // The cognate noun and verb both convey the outbreak.
+g 7 = so he named + as it is called // The English restates the name-giving verb in a passive construction.
+g 12 = to
+
+@ 13:12
+HE: וַיִּירָ֤א דָוִיד֙ אֶת־הָ֣אֱלֹהִ֔ים בַּיּ֥וֹם הַה֖וּא לֵאמֹ֑ר הֵ֚יךְ אָבִ֣יא אֵלַ֔י אֵ֖ת אֲר֥וֹן הָאֱלֹהִֽים׃
+TOK: 0:וַיִּירָ֤א 1:דָוִיד֙ 2:אֶת־ 3:הָ֣אֱלֹהִ֔ים 4:בַּיּ֥וֹם 5:הַה֖וּא 6:לֵאמֹ֑ר 7:הֵ֚יךְ 8:אָבִ֣יא 9:אֵלַ֔י 10:אֵ֖ת 11:אֲר֥וֹן 12:הָאֱלֹהִֽים׃
+EN: That day David feared God#0 and asked, “How can I ever bring the ark of God#1 to me?”
+g 0 = feared
+g 1 = David
+g 3 = God#0
+g 4 = day
+g 5 = That
+g 6 = and asked
+g 7 = How
+g 9 = to me
+g 11 = the ark
+g 12 = of God
+g 8 = can I + bring
+s 2 = Direct-object marker before the first reference to God.
+s 10 = Direct-object marker before the ark.
+t ever = The English adds an intensifier to the question.
+
+@ 13:13
+HE: וְלֹֽא־הֵסִ֨יר דָּוִ֧יד אֶת־הָאָר֛וֹן אֵלָ֖יו אֶל־עִ֣יר דָּוִ֑יד וַיַּטֵּ֕הוּ אֶל־בֵּ֥ית עֹבֵֽד־אֱדֹ֖ם הַגִּתִּֽי׃
+TOK: 0:וְלֹֽא־ 1:הֵסִ֨יר 2:דָּוִ֧יד 3:אֶת־ 4:הָאָר֛וֹן 5:אֵלָ֖יו 6:אֶל־ 7:עִ֣יר 8:דָּוִ֑יד 9:וַיַּטֵּ֕הוּ 10:אֶל־ 11:בֵּ֥ית 12:עֹבֵֽד־ 13:אֱדֹ֖ם 14:הַגִּתִּֽי׃
+EN: So he#0 did not move the#0 ark with him to#0 the#1 City of#0 David; instead, he#1 took it aside to#1 the#2 house of#1 Obed-edom the#3 Gittite.
+g 2 = he#0
+g 4 = the#0 ark
+g 5 = with him
+g 8 = of#0 David
+g 11 = the#2 house
+g 12 13 = of#1 Obed-edom
+g 14 = the#3 Gittite
+g 0 = So + not
+g 1 = did + move
+g 6 = to#0
+g 7 = the#1 City
+g 9 = instead, he took it aside // The object suffix supplies “it.”
+g 10 = to#1
+s 3 = Direct-object marker before the ark.
+
+@ 13:14
+HE: וַיֵּשֶׁב֩ אֲר֨וֹן הָאֱלֹהִ֜ים עִם־בֵּ֨ית עֹבֵ֥ד אֱדֹ֛ם בְּבֵית֖וֹ שְׁלֹשָׁ֣ה חֳדָשִׁ֑ים וַיְבָ֧רֶךְ יְהוָ֛ה אֶת־בֵּ֥ית עֹבֵֽד־אֱדֹ֖ם וְאֶת־כָּל־אֲשֶׁר־לֽוֹ׃
+TOK: 0:וַיֵּשֶׁב֩ 1:אֲר֨וֹן 2:הָאֱלֹהִ֜ים 3:עִם־ 4:בֵּ֨ית 5:עֹבֵ֥ד 6:אֱדֹ֛ם 7:בְּבֵית֖וֹ 8:שְׁלֹשָׁ֣ה 9:חֳדָשִׁ֑ים 10:וַיְבָ֧רֶךְ 11:יְהוָ֛ה 12:אֶת־ 13:בֵּ֥ית 14:עֹבֵֽד־ 15:אֱדֹ֖ם 16:וְאֶת־ 17:כָּל־ 18:אֲשֶׁר־ 19:לֽוֹ׃
+EN: Thus the#0 ark of#0 God remained with the#1 family of#1 Obed-edom in his#0 house for three months, and#0 the#2 LORD blessed his#1 household and#1 everything he owned.
+g 2 = of#0 God
+g 3 = with
+g 4 = the#1 family
+g 5 6 = of#1 Obed-edom
+g 7 = in his house
+g 8 = for three
+g 9 = months
+g 10 = and#0 + blessed
+g 11 = the#2 LORD
+g 13 = household
+g 14 15 = his#1
+g 16 = and#1
+g 17 = everything
+g 19 = he owned
+g 0 = Thus + remained
+g 1 = the#0 ark
+s 12 = Direct-object marker for the household.
+s 18 = English uses a zero relative before “he owned.”

@@ -1,0 +1,714 @@
+# Old Testament BSB review: Daniel 5
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 5:1
+HE: בֵּלְשַׁאצַּ֣ר מַלְכָּ֗א עֲבַד֙ לְחֶ֣ם רַ֔ב לְרַבְרְבָנ֖וֹהִי אֲלַ֑ף וְלָקֳבֵ֥ל אַלְפָּ֖א חַמְרָ֥א שָׁתֵֽה׃
+TOK: 0:בֵּלְשַׁאצַּ֣ר 1:מַלְכָּ֗א 2:עֲבַד֙ 3:לְחֶ֣ם 4:רַ֔ב 5:לְרַבְרְבָנ֖וֹהִי 6:אֲלַ֑ף 7:וְלָקֳבֵ֥ל 8:אַלְפָּ֖א 9:חַמְרָ֥א 10:שָׁתֵֽה׃
+EN: Later, King Belshazzar held a#0 great feast for a#1 thousand of his nobles, and he drank wine with them.
+g 2 = held
+g 8 = them
+g 9 = wine
+g 0 = Belshazzar
+g 1 = King
+g 3 = a#0 + feast
+g 4 = great
+g 5 = for + of his nobles
+g 6 = a#1 thousand
+g 7 = and + with
+g 10 = he drank
+t Later = The BSB footnote confirms that the Aramaic has no corresponding temporal term.
+
+@ 5:2
+HE: בֵּלְשַׁאצַּ֞ר אֲמַ֣ר׀ בִּטְעֵ֣ם חַמְרָ֗א לְהַיְתָיָה֙ לְמָאנֵי֙ דַּהֲבָ֣א וְכַסְפָּ֔א דִּ֤י הַנְפֵּק֙ נְבוּכַדְנֶצַּ֣ר אֲב֔וּהִי מִן־הֵיכְלָ֖א דִּ֣י בִירוּשְׁלֶ֑ם וְיִשְׁתּ֣וֹן בְּה֗וֹן מַלְכָּא֙ וְרַבְרְבָנ֔וֹהִי שֵׁגְלָתֵ֖הּ וּלְחֵנָתֵֽהּ׃
+TOK: 0:בֵּלְשַׁאצַּ֞ר 1:אֲמַ֣ר׀ 2:בִּטְעֵ֣ם 3:חַמְרָ֗א 4:לְהַיְתָיָה֙ 5:לְמָאנֵי֙ 6:דַּהֲבָ֣א 7:וְכַסְפָּ֔א 8:דִּ֤י 9:הַנְפֵּק֙ 10:נְבוּכַדְנֶצַּ֣ר 11:אֲב֔וּהִי 12:מִן־ 13:הֵיכְלָ֖א 14:דִּ֣י 15:בִירוּשְׁלֶ֑ם 16:וְיִשְׁתּ֣וֹן 17:בְּה֗וֹן 18:מַלְכָּא֙ 19:וְרַבְרְבָנ֔וֹהִי 20:שֵׁגְלָתֵ֖הּ 21:וּלְחֵנָתֵֽהּ׃
+EN: Under the#0 influence of the#1 wine, Belshazzar gave orders to bring in#0 the#2 gold and#0 silver vessels that#0 Nebuchadnezzar his#0 father had taken from#0 the#3 temple in#1 Jerusalem, so that#1 the#4 king could drink from#1 them, along with his#1 nobles, his#2 wives, and#1 his#3 concubines.
+g 0 = Belshazzar
+g 1 = gave orders
+g 7 = and#0 silver
+g 8 = that#0
+g 9 = had taken
+g 10 = Nebuchadnezzar
+g 11 = his#0 father
+g 12 = from#0
+g 13 = the#3 temple
+g 15 = in#1 Jerusalem
+g 16 = so that + could drink
+g 17 = from#1 them
+g 18 = the#4 king
+g 19 = along with his nobles
+g 20 = his#2 wives
+g 21 = and#1 his concubines
+g 2 = Under the influence of
+g 3 = the#1 wine
+g 4 = to bring in
+g 5 = the#2 + vessels
+g 6 = gold
+s 14 = The relative connector is implicit in English in Jerusalem.
+
+@ 5:3
+HE: בֵּאדַ֗יִן הַיְתִיו֙ מָאנֵ֣י דַהֲבָ֔א דִּ֣י הַנְפִּ֗קוּ מִן־הֵֽיכְלָ֛א דִּֽי־בֵ֥ית אֱלָהָ֖א דִּ֣י בִירֽוּשְׁלֶ֑ם וְאִשְׁתִּ֣יו בְּה֗וֹן מַלְכָּא֙ וְרַבְרְבָנ֔וֹהִי שֵׁגְלָתֵ֖הּ וּלְחֵנָתֵֽהּ׃
+TOK: 0:בֵּאדַ֗יִן 1:הַיְתִיו֙ 2:מָאנֵ֣י 3:דַהֲבָ֔א 4:דִּ֣י 5:הַנְפִּ֗קוּ 6:מִן־ 7:הֵֽיכְלָ֛א 8:דִּֽי־ 9:בֵ֥ית 10:אֱלָהָ֖א 11:דִּ֣י 12:בִירֽוּשְׁלֶ֑ם 13:וְאִשְׁתִּ֣יו 14:בְּה֗וֹן 15:מַלְכָּא֙ 16:וְרַבְרְבָנ֔וֹהִי 17:שֵׁגְלָתֵ֖הּ 18:וּלְחֵנָתֵֽהּ׃
+EN: Thus they brought in#0 the#0 gold vessels that had been taken from#0 the#1 temple, the#2 house of God in#1 Jerusalem, and#0 the#3 king drank from#1 them, along with his#0 nobles, his#1 wives, and#1 his#2 concubines.
+g 0 = Thus
+g 1 = they brought in
+g 4 = that
+g 5 = had been taken
+g 6 = from#0
+g 7 = the#1 temple
+g 9 = the#2 house
+g 10 = of God
+g 12 = in#1 Jerusalem
+g 13 = and#0 + drank
+g 14 = from#1 them
+g 15 = the#3 king
+g 16 = along with his nobles
+g 17 = his#1 wives
+g 18 = and#1 his concubines
+g 2 = the#0 + vessels
+g 3 = gold
+s 8 = The temple and the house share an appositive relationship in the English.
+s 11 = The relative connector is implicit in English in Jerusalem.
+
+@ 5:4
+HE: אִשְׁתִּ֖יו חַמְרָ֑א וְ֠שַׁבַּחוּ לֵֽאלָהֵ֞י דַּהֲבָ֧א וְכַסְפָּ֛א נְחָשָׁ֥א פַרְזְלָ֖א אָעָ֥א וְאַבְנָֽא׃
+TOK: 0:אִשְׁתִּ֖יו 1:חַמְרָ֑א 2:וְ֠שַׁבַּחוּ 3:לֵֽאלָהֵ֞י 4:דַּהֲבָ֧א 5:וְכַסְפָּ֛א 6:נְחָשָׁ֥א 7:פַרְזְלָ֖א 8:אָעָ֥א 9:וְאַבְנָֽא׃
+EN: As they#0 drank the wine, they#1 praised their gods of gold and#0 silver, bronze and#1 iron, wood and#2 stone.
+g 0 = As they drank
+g 1 = the wine
+g 2 = they#1 praised
+g 3 = gods
+g 4 = of gold
+g 5 = and#0 silver
+g 6 = bronze
+g 8 = wood
+g 9 = and#2 stone
+g 7 = iron
+t and#1 = English supplies a coordinator before iron.
+t their = Aramaic god has no overt possessor in this phrase.
+
+@ 5:5
+HE: בַּהּ־שַׁעֲתָ֗ה נפקו אֶצְבְּעָן֙ דִּ֣י יַד־אֱנָ֔שׁ וְכָֽתְבָן֙ לָקֳבֵ֣ל נֶבְרַשְׁתָּ֔א עַל־גִּירָ֕א דִּֽי־כְתַ֥ל הֵיכְלָ֖א דִּ֣י מַלְכָּ֑א וּמַלְכָּ֣א חָזֵ֔ה פַּ֥ס יְדָ֖ה דִּ֥י כָתְבָֽה׃
+TOK: 0:בַּהּ־ 1:שַׁעֲתָ֗ה 2:נפקו 3:אֶצְבְּעָן֙ 4:דִּ֣י 5:יַד־ 6:אֱנָ֔שׁ 7:וְכָֽתְבָן֙ 8:לָקֳבֵ֣ל 9:נֶבְרַשְׁתָּ֔א 10:עַל־ 11:גִּירָ֕א 12:דִּֽי־ 13:כְתַ֥ל 14:הֵיכְלָ֖א 15:דִּ֣י 16:מַלְכָּ֑א 17:וּמַלְכָּ֣א 18:חָזֵ֔ה 19:פַּ֥ס 20:יְדָ֖ה 21:דִּ֥י 22:כָתְבָֽה׃
+EN: At that#0 moment the#0 fingers of#0 a human hand#0 appeared and wrote on the#1 plaster of#1 the#2 wall, near the#3 lampstand in the#4 royal palace. As the#5 king watched the#6 hand#1 that#1 was writing,
+g 2 = appeared
+g 3 = the#0 fingers
+g 4 = of#0
+g 5 = hand#0
+g 6 = a human
+g 7 = and wrote
+g 8 = near
+g 9 = the#3 lampstand
+g 10 = on
+g 11 = the#1 plaster
+g 12 = of#1
+g 13 = the#2 wall
+g 17 = As the king
+g 18 = watched
+g 21 = that#1
+g 22 = was writing
+g 0 = At that
+g 1 = moment
+g 14 = in the + palace
+g 16 = royal
+g 19 20 = the#6 hand
+s 15 = BSB renders the royal connection as an adjective and leaves the possessive connector implicit.
+
+@ 5:6
+HE: אֱדַ֤יִן מַלְכָּא֙ זִיוֺ֣הִי שְׁנ֔וֹהִי וְרַעיֹנֹ֖הִי יְבַהֲלוּנֵּ֑הּ וְקִטְרֵ֤י חַרְצֵהּ֙ מִשְׁתָּרַ֔יִן וְאַ֨רְכֻבָּתֵ֔הּ דָּ֥א לְדָ֖א נָֽקְשָֽׁן׃
+TOK: 0:אֱדַ֤יִן 1:מַלְכָּא֙ 2:זִיוֺ֣הִי 3:שְׁנ֔וֹהִי 4:וְרַעיֹנֹ֖הִי 5:יְבַהֲלוּנֵּ֑הּ 6:וְקִטְרֵ֤י 7:חַרְצֵהּ֙ 8:מִשְׁתָּרַ֔יִן 9:וְאַ֨רְכֻבָּתֵ֔הּ 10:דָּ֥א 11:לְדָ֖א 12:נָֽקְשָֽׁן׃
+EN: his#0 face grew pale and#0 his#1 thoughts so alarmed him that his#2 hips gave way and#1 his#3 knees knocked together.
+g 2 = his#0 face
+g 3 = grew pale
+g 4 = and#0 his thoughts
+g 8 = gave way
+g 9 = and#1 his knees
+g 5 = alarmed him
+g 6 7 = his#2 hips
+g 10 11 = together
+g 12 = knocked
+s 0 = The initial transition is implicit under the when-like clause from the previous verse.
+s 1 = The king is implicit in the possessive on his face.
+t so = BSB makes the result relationship explicit.
+t that = BSB supplies the complement marker with that result.
+
+@ 5:7
+HE: קָרֵ֤א מַלְכָּא֙ בְּחַ֔יִל לְהֶֽעָלָה֙ לְאָ֣שְׁפַיָּ֔א כשדיא וְגָזְרַיָּ֑א עָנֵ֨ה מַלְכָּ֜א וְאָמַ֣ר׀ לְחַכִּימֵ֣י בָבֶ֗ל דִּ֣י כָל־אֱ֠נָשׁ דִּֽי־יִקְרֵ֞ה כְּתָבָ֣ה דְנָ֗ה וּפִשְׁרֵהּ֙ יְחַוִנַּ֔נִי אַרְגְּוָנָ֣א יִלְבַּ֗שׁ והמונכא דִֽי־דַהֲבָא֙ עַֽל־צַוְּארֵ֔הּ וְתַלְתִּ֥י בְמַלְכוּתָ֖א יִשְׁלַֽט׃
+TOK: 0:קָרֵ֤א 1:מַלְכָּא֙ 2:בְּחַ֔יִל 3:לְהֶֽעָלָה֙ 4:לְאָ֣שְׁפַיָּ֔א 5:כשדיא 6:וְגָזְרַיָּ֑א 7:עָנֵ֨ה 8:מַלְכָּ֜א 9:וְאָמַ֣ר׀ 10:לְחַכִּימֵ֣י 11:בָבֶ֗ל 12:דִּ֣י 13:כָל־ 14:אֱ֠נָשׁ 15:דִּֽי־ 16:יִקְרֵ֞ה 17:כְּתָבָ֣ה 18:דְנָ֗ה 19:וּפִשְׁרֵהּ֙ 20:יְחַוִנַּ֔נִי 21:אַרְגְּוָנָ֣א 22:יִלְבַּ֗שׁ 23:והמונכא 24:דִֽי־ 25:דַהֲבָא֙ 26:עַֽל־ 27:צַוְּארֵ֔הּ 28:וְתַלְתִּ֥י 29:בְמַלְכוּתָ֖א 30:יִשְׁלַֽט׃
+EN: The king called out for the#0 enchanters, astrologers, and#0 diviners to#0 be#0 brought in#0, and#1 he#0 said to#1 these wise men of Babylon, “Whoever reads this inscription and#2 tells me its interpretation will#0 be#1 clothed in#1 purple and#3 have a gold chain placed around his neck, and#4 he#1 will#1 be#2 made the#1 third highest ruler in#2 the#2 kingdom.”
+g 1 = The king
+g 3 = to#0 be brought in
+g 4 = the#0 enchanters
+g 5 = astrologers
+g 6 = and#0 diviners
+g 11 = of Babylon
+g 16 = reads
+g 17 = inscription
+g 18 = this
+g 27 = his neck
+g 29 = in#2 the kingdom
+g 0 = called + for
+g 2 = out
+g 7 = said
+g 8 = he#0
+g 9 = and#1
+g 10 = to#1 + wise men
+g 12 13 14 15 = Whoever
+g 19 = and#2 + its interpretation
+g 20 = tells me
+g 21 = purple
+g 22 = will#0 be clothed in
+g 23 = and#3 + a + chain
+g 25 = gold
+g 26 = around
+g 28 = and#4 + the#1 third highest
+g 30 = he#1 will be made + ruler
+s 24 = The genitive relation becomes an English gold adjective.
+t these = English supplies a demonstrative for the wise men.
+t have = English makes receiving the necklace an overt predicate.
+t placed = English supplies the action of placement before around.
+
+@ 5:8
+HE: אֱדַ֙יִן֙ עללין כֹּ֖ל חַכִּימֵ֣י מַלְכָּ֑א וְלָֽא־כָהֲלִ֤ין כְּתָבָא֙ לְמִקְרֵ֔א ופשרא לְהוֹדָעָ֥ה לְמַלְכָּֽא׃
+TOK: 0:אֱדַ֙יִן֙ 1:עללין 2:כֹּ֖ל 3:חַכִּימֵ֣י 4:מַלְכָּ֑א 5:וְלָֽא־ 6:כָהֲלִ֤ין 7:כְּתָבָא֙ 8:לְמִקְרֵ֔א 9:ופשרא 10:לְהוֹדָעָ֥ה 11:לְמַלְכָּֽא׃
+EN: So all the#0 king’s wise men came in, but they could not read the#1 inscription or interpret it for him.
+g 0 = So
+g 1 = came in
+g 2 = all
+g 3 = wise men
+g 4 = the#0 king’s
+g 7 = the#1 inscription
+g 8 = read
+g 11 = for him
+g 5 = but + not
+g 6 = they could
+g 9 = or + it
+g 10 = interpret
+
+@ 5:9
+HE: אֱ֠דַיִן מַלְכָּ֤א בֵלְשַׁאצַּר֙ שַׂגִּ֣יא מִתְבָּהַ֔ל וְזִיוֺ֖הִי שָׁנַ֣יִן עֲל֑וֹהִי וְרַבְרְבָנ֖וֹהִי מִֽשְׁתַּבְּשִֽׁין׃
+TOK: 0:אֱ֠דַיִן 1:מַלְכָּ֤א 2:בֵלְשַׁאצַּר֙ 3:שַׂגִּ֣יא 4:מִתְבָּהַ֔ל 5:וְזִיוֺ֖הִי 6:שָׁנַ֣יִן 7:עֲל֑וֹהִי 8:וְרַבְרְבָנ֖וֹהִי 9:מִֽשְׁתַּבְּשִֽׁין׃
+EN: Then King Belshazzar became even#0 more#0 terrified, his#0 face grew even#1 more#1 pale, and his#1 nobles were bewildered.
+g 0 = Then
+g 1 = King
+g 2 = Belshazzar
+g 5 = his#0 face
+g 8 = and his nobles
+g 9 = were bewildered
+g 3 = even#0 more
+g 4 = became + terrified
+g 6 = grew + pale
+s 7 = The experiencer is implicit in English his face.
+t even#1 more = English repeats the intensifier with the description of pallor.
+
+@ 5:10
+HE: מַלְכְּתָ֕א לָקֳבֵ֨ל מִלֵּ֤י מַלְכָּא֙ וְרַבְרְבָנ֔וֹהִי לְבֵ֥ית מִשְׁתְּיָ֖א עללת עֲנָ֨ת מַלְכְּתָ֜א וַאֲמֶ֗רֶת מַלְכָּא֙ לְעָלְמִ֣ין חֱיִ֔י אַֽל־יְבַהֲלוּךְ֙ רַעְיוֹנָ֔ךְ וזיויך אַל־יִשְׁתַּנּֽוֹ׃
+TOK: 0:מַלְכְּתָ֕א 1:לָקֳבֵ֨ל 2:מִלֵּ֤י 3:מַלְכָּא֙ 4:וְרַבְרְבָנ֔וֹהִי 5:לְבֵ֥ית 6:מִשְׁתְּיָ֖א 7:עללת 8:עֲנָ֨ת 9:מַלְכְּתָ֜א 10:וַאֲמֶ֗רֶת 11:מַלְכָּא֙ 12:לְעָלְמִ֣ין 13:חֱיִ֔י 14:אַֽל־ 15:יְבַהֲלוּךְ֙ 16:רַעְיוֹנָ֔ךְ 17:וזיויך 18:אַל־ 19:יִשְׁתַּנּֽוֹ׃
+EN: Hearing the#0 outcry of the#1 king#0 and his nobles, the#2 queen entered the#3 banquet hall. “O king#1, may you#0 live forever!” she said. “Do not let your#0 thoughts terrify you#1, or your#1 face grow pale.
+g 0 = the#2 queen
+g 1 = Hearing
+g 2 = the#0 outcry
+g 3 = of the king
+g 4 = and his nobles
+g 7 = entered
+g 9 = she
+g 10 = said
+g 12 = forever
+g 13 = may you live
+g 16 = your#0 thoughts
+g 19 = grow pale
+g 5 = the#3 + hall
+g 6 = banquet
+g 11 = king#1
+g 14 = Do not let
+g 15 = terrify you
+g 17 = or + your#1 face
+s 8 = The first utterance verb introduces said in English without a second explicit response.
+s 18 = English shares the first negative across the two prohibitions.
+t O = English vocative marker without a separate Aramaic form.
+
+@ 5:11
+HE: אִיתַ֨י גְּבַ֜ר בְּמַלְכוּתָ֗ךְ דִּ֠י ר֣וּחַ אֱלָהִ֣ין קַדִּישִׁין֮ בֵּהּ֒ וּבְיוֹמֵ֣י אֲב֗וּךְ נַהִיר֧וּ וְשָׂכְלְתָנ֛וּ וְחָכְמָ֥ה כְּחָכְמַת־אֱלָהִ֖ין הִשְׁתְּכַ֣חַת בֵּ֑הּ וּמַלְכָּ֤א נְבֻֽכַדְנֶצַּר֙ אֲב֔וּךְ רַ֧ב חַרְטֻמִּ֣ין אָֽשְׁפִ֗ין כַּשְׂדָּאִין֙ גָּזְרִ֔ין הֲקִימֵ֖הּ אֲב֥וּךְ מַלְכָּֽא׃
+TOK: 0:אִיתַ֨י 1:גְּבַ֜ר 2:בְּמַלְכוּתָ֗ךְ 3:דִּ֠י 4:ר֣וּחַ 5:אֱלָהִ֣ין 6:קַדִּישִׁין֮ 7:בֵּהּ֒ 8:וּבְיוֹמֵ֣י 9:אֲב֗וּךְ 10:נַהִיר֧וּ 11:וְשָׂכְלְתָנ֛וּ 12:וְחָכְמָ֥ה 13:כְּחָכְמַת־ 14:אֱלָהִ֖ין 15:הִשְׁתְּכַ֣חַת 16:בֵּ֑הּ 17:וּמַלְכָּ֤א 18:נְבֻֽכַדְנֶצַּר֙ 19:אֲב֔וּךְ 20:רַ֧ב 21:חַרְטֻמִּ֣ין 22:אָֽשְׁפִ֗ין 23:כַּשְׂדָּאִין֙ 24:גָּזְרִ֔ין 25:הֲקִימֵ֖הּ 26:אֲב֥וּךְ 27:מַלְכָּֽא׃
+EN: There is a man in#0 your#0 kingdom who has the#0 spirit of#0 the#1 holy gods#0 in#1 him#0. In the#2 days of#1 your#1 father#0 he was found to have insight, intelligence, and#0 wisdom like that of#2 the#3 gods#1.  Your#0 father#1, King Nebuchadnezzar, appointed him#1 chief of#3 the#4 magicians, enchanters, astrologers, and#1 diviners. Your#1 own father#2, the#5 king,
+g 0 = There is
+g 1 = a man
+g 2 = in#0 your kingdom
+g 3 = who
+g 7 = in#1 him
+g 8 = In the days
+g 9 = of#1 your father
+g 11 = intelligence
+g 12 = and#0 wisdom
+g 13 = like that
+g 14 = of#2 the gods
+g 17 = King
+g 18 = Nebuchadnezzar
+g 19 = Your#0 father
+g 20 = chief
+g 21 = of#3 the magicians
+g 22 = enchanters
+g 23 = astrologers
+g 24 = diviners
+g 25 = appointed him
+g 27 = the#5 king
+g 4 = the#0 spirit
+g 5 = of#0 the + gods#0
+g 6 = holy
+g 10 = insight
+g 15 = was found to have
+g 16 = he
+g 26 = Your#1 + father#2
+t has = English supplies the possession predicate in the spirit clause.
+t and#1 = English supplies the conjunction before diviners.
+t own = English emphasizes the repeated father reference.
+
+@ 5:12
+HE: כָּל־קֳבֵ֡ל דִּ֣י ר֣וּחַ׀ יַתִּירָ֡ה וּמַנְדַּ֡ע וְשָׂכְלְתָנ֡וּ מְפַשַּׁ֣ר חֶלְמִין֩ וַֽאַֽחֲוָיַ֨ת אֲחִידָ֜ן וּמְשָׁרֵ֣א קִטְרִ֗ין הִשְׁתְּכַ֤חַת בֵּהּ֙ בְּדָ֣נִיֵּ֔אל דִּֽי־מַלְכָּ֥א שָׂם־שְׁמֵ֖הּ בֵּלְטְשַׁאצַּ֑ר כְּעַ֛ן דָּנִיֵּ֥אל יִתְקְרֵ֖י וּפִשְׁרָ֥ה יְהַֽחֲוֵֽה׃
+TOK: 0:כָּל־ 1:קֳבֵ֡ל 2:דִּ֣י 3:ר֣וּחַ׀ 4:יַתִּירָ֡ה 5:וּמַנְדַּ֡ע 6:וְשָׂכְלְתָנ֡וּ 7:מְפַשַּׁ֣ר 8:חֶלְמִין֩ 9:וַֽאַֽחֲוָיַ֨ת 10:אֲחִידָ֜ן 11:וּמְשָׁרֵ֣א 12:קִטְרִ֗ין 13:הִשְׁתְּכַ֤חַת 14:בֵּהּ֙ 15:בְּדָ֣נִיֵּ֔אל 16:דִּֽי־ 17:מַלְכָּ֥א 18:שָׂם־ 19:שְׁמֵ֖הּ 20:בֵּלְטְשַׁאצַּ֑ר 21:כְּעַ֛ן 22:דָּנִיֵּ֥אל 23:יִתְקְרֵ֖י 24:וּפִשְׁרָ֥ה 25:יְהַֽחֲוֵֽה׃
+EN: did this because Daniel#0, the#0 one he#0 named Belteshazzar, was found to#0 have an extraordinary spirit, as#0 well as#1 knowledge, understanding, and#0 the#1 ability to#1 interpret dreams, explain riddles, and#1 solve difficult problems. Summon Daniel#1, therefore, and#2 he#1 will give you the#2 interpretation.”
+g 5 = as#0 well as knowledge
+g 6 = understanding
+g 8 = dreams
+g 9 = explain
+g 10 = riddles
+g 11 = and#1 solve
+g 12 = difficult problems
+g 15 = Daniel#0
+g 16 = the#0 one
+g 17 = he#0
+g 20 = Belteshazzar
+g 21 = therefore
+g 22 = Daniel#1
+g 23 = Summon
+g 0 1 2 = because
+g 3 = an + spirit
+g 4 = extraordinary
+g 7 = to#1 interpret
+g 13 = was found to have
+g 18 19 = named
+g 24 = and#2 + the#2 interpretation
+g 25 = he#1 will give
+s 14 = The possessor is implicit after English names Daniel.
+t did this = BSB makes the prior action of appointing explicit again.
+t and#0 the ability = English adds a noun introducing the list of interpretive activities.
+t you = English supplies the recipient of the promised interpretation.
+
+@ 5:13
+HE: בֵּאדַ֙יִן֙ דָּֽנִיֵּ֔אל הֻעַ֖ל קֳדָ֣ם מַלְכָּ֑א עָנֵ֨ה מַלְכָּ֜א וְאָמַ֣ר לְדָנִיֵּ֗אל אנתה־ה֤וּא דָנִיֵּאל֙ דִּֽי־מִן־בְּנֵ֤י גָלוּתָא֙ דִּ֣י יְה֔וּד דִּ֥י הַיְתִ֛י מַלְכָּ֥א אַ֖בִי מִן־יְהֽוּד׃
+TOK: 0:בֵּאדַ֙יִן֙ 1:דָּֽנִיֵּ֔אל 2:הֻעַ֖ל 3:קֳדָ֣ם 4:מַלְכָּ֑א 5:עָנֵ֨ה 6:מַלְכָּ֜א 7:וְאָמַ֣ר 8:לְדָנִיֵּ֗אל 9:אנתה־ 10:ה֤וּא 11:דָנִיֵּאל֙ 12:דִּֽי־ 13:מִן־ 14:בְּנֵ֤י 15:גָלוּתָא֙ 16:דִּ֣י 17:יְה֔וּד 18:דִּ֥י 19:הַיְתִ֛י 20:מַלְכָּ֥א 21:אַ֖בִי 22:מִן־ 23:יְהֽוּד׃
+EN: So Daniel#0 was brought#0 before the#0 king#0, who asked him, “Are you Daniel#1, one of the#1 exiles my father the#2 king#1 brought#1 from Judah?
+g 0 = So
+g 1 = Daniel#0
+g 2 = was brought
+g 3 = before
+g 4 = the#0 king
+g 6 = who
+g 8 = him
+g 9 = you
+g 11 = Daniel#1
+g 12 = one
+g 13 = of
+g 19 = brought#1
+g 20 = the#2 king
+g 21 = my father
+g 22 = from
+g 23 = Judah
+g 5 = asked
+g 10 = Are
+g 14 15 = the#1 exiles
+s 7 = BSB expresses the original two speech verbs once on the first.
+s 16 17 = The earlier of Judah is implicit after the later statement of bringing them from Judah.
+s 18 = English contact relative omits its pronoun.
+
+@ 5:14
+HE: וְשִׁמְעֵ֣ת עליך דִּ֛י ר֥וּחַ אֱלָהִ֖ין בָּ֑ךְ וְנַהִיר֧וּ וְשָׂכְלְתָנ֛וּ וְחָכְמָ֥ה יַתִּירָ֖ה הִשְׁתְּכַ֥חַת בָּֽךְ׃
+TOK: 0:וְשִׁמְעֵ֣ת 1:עליך 2:דִּ֛י 3:ר֥וּחַ 4:אֱלָהִ֖ין 5:בָּ֑ךְ 6:וְנַהִיר֧וּ 7:וְשָׂכְלְתָנ֛וּ 8:וְחָכְמָ֥ה 9:יַתִּירָ֖ה 10:הִשְׁתְּכַ֥חַת 11:בָּֽךְ׃
+EN: I have#0 heard that#0 the#0 spirit of the#1 gods is in you#0, and#0 that#1 you#1 have#1 insight, intelligence, and#1 extraordinary wisdom.
+g 0 = I have heard
+g 2 = that#0
+g 3 = the#0 spirit
+g 4 = of the gods
+g 7 = intelligence
+g 8 = and#1 + wisdom
+g 9 = extraordinary
+g 5 = in you
+g 6 = and#0 + insight
+g 10 = have#1
+g 11 = you#1
+s 1 = The person heard about is implicit from the following spirit clause.
+t is = English copula supplied in the locative clause.
+t that#1 = English repeats the complement marker before the second clause.
+
+@ 5:15
+HE: וּכְעַ֞ן הֻעַ֣לּוּ קָֽדָמַ֗י חַכִּֽימַיָּא֙ אָֽשְׁפַיָּ֔א דִּֽי־כְתָבָ֤ה דְנָה֙ יִקְר֔וֹן וּפִשְׁרֵ֖הּ לְהוֹדָעֻתַ֑נִי וְלָֽא־כָהֲלִ֥ין פְּשַֽׁר־מִלְּתָ֖א לְהַחֲוָיָֽה׃
+TOK: 0:וּכְעַ֞ן 1:הֻעַ֣לּוּ 2:קָֽדָמַ֗י 3:חַכִּֽימַיָּא֙ 4:אָֽשְׁפַיָּ֔א 5:דִּֽי־ 6:כְתָבָ֤ה 7:דְנָה֙ 8:יִקְר֔וֹן 9:וּפִשְׁרֵ֖הּ 10:לְהוֹדָעֻתַ֑נִי 11:וְלָֽא־ 12:כָהֲלִ֥ין 13:פְּשַֽׁר־ 14:מִלְּתָ֖א 15:לְהַחֲוָיָֽה׃
+EN: Now the wise men and#0 enchanters were brought before me#0 to read this inscription and#1 interpret it for me#1, but they could not give its interpretation.
+g 0 = Now
+g 1 = were brought
+g 2 = before me
+g 3 = the wise men
+g 6 = inscription
+g 7 = this
+g 13 = interpretation
+g 14 = its
+g 15 = give
+g 4 = enchanters
+g 5 = to
+g 8 = read
+g 9 = and#1 + it
+g 10 = interpret + for me
+g 11 = but + not
+g 12 = they could
+t and#0 = English supplies a coordinator before enchanters.
+
+@ 5:16
+HE: וַאֲנָה֙ שִׁמְעֵ֣ת עליך דִּֽי־תוכל פִּשְׁרִ֛ין לְמִפְשַׁ֖ר וְקִטְרִ֣ין לְמִשְׁרֵ֑א כְּעַ֡ן הֵן֩ תוכל כְּתָבָ֜א לְמִקְרֵ֗א וּפִשְׁרֵהּ֙ לְהוֹדָ֣עֻתַ֔נִי אַרְגְּוָנָ֣א תִלְבַּ֗שׁ והמונכא דִֽי־דַהֲבָא֙ עַֽל־צַוְּארָ֔ךְ וְתַלְתָּ֥א בְמַלְכוּתָ֖א תִּשְׁלַֽט׃
+TOK: 0:וַאֲנָה֙ 1:שִׁמְעֵ֣ת 2:עליך 3:דִּֽי־ 4:תוכל 5:פִּשְׁרִ֛ין 6:לְמִפְשַׁ֖ר 7:וְקִטְרִ֣ין 8:לְמִשְׁרֵ֑א 9:כְּעַ֡ן 10:הֵן֩ 11:תוכל 12:כְּתָבָ֜א 13:לְמִקְרֵ֗א 14:וּפִשְׁרֵהּ֙ 15:לְהוֹדָ֣עֻתַ֔נִי 16:אַרְגְּוָנָ֣א 17:תִלְבַּ֗שׁ 18:והמונכא 19:דִֽי־ 20:דַהֲבָא֙ 21:עַֽל־ 22:צַוְּארָ֔ךְ 23:וְתַלְתָּ֥א 24:בְמַלְכוּתָ֖א 25:תִּשְׁלַֽט׃
+EN: But I have#0 heard about you#0, that you#1 are able to give#0 interpretations and#0 solve difficult problems. Therefore, if you#2 can read this inscription and#1 give#1 me its interpretation, you#3 will#0 be#0 clothed in#0 purple and#2 have#1 a gold chain placed around your neck, and#3 you#4 will#1 be#1 made the#0 third highest ruler in#1 the#1 kingdom.”
+g 2 = about you
+g 3 = that
+g 4 = you#1 are able
+g 9 = Therefore
+g 10 = if
+g 11 = you#2 can
+g 12 = this inscription
+g 13 = read
+g 22 = your neck
+g 24 = in#1 the kingdom
+g 0 = But I
+g 1 = have#0 heard
+g 5 = interpretations
+g 6 = to give
+g 7 = and#0 + difficult problems
+g 8 = solve
+g 14 = and#1 + its interpretation
+g 15 = give#1 me
+g 16 = purple
+g 17 = you#3 will be clothed in
+g 18 = and#2 + a + chain
+g 20 = gold
+g 21 = around
+g 23 = and#3 + the#0 third highest
+g 25 = you#4 will be made + ruler
+s 19 = The genitive relation becomes an English gold adjective.
+t have#1 = English makes receiving the necklace an overt predicate.
+t placed = English supplies the action of placement before around.
+
+@ 5:17
+HE: בֵּאדַ֜יִן עָנֵ֣ה דָנִיֵּ֗אל וְאָמַר֙ קֳדָ֣ם מַלְכָּ֔א מַתְּנָתָךְ֙ לָ֣ךְ לֶֽהֶוְיָ֔ן וּנְבָ֥זְבְּיָתָ֖ךְ לְאָחֳרָ֣ן הַ֑ב בְּרַ֗ם כְּתָבָא֙ אֶקְרֵ֣א לְמַלְכָּ֔א וּפִשְׁרָ֖א אֲהוֹדְעִנֵּֽהּ׃
+TOK: 0:בֵּאדַ֜יִן 1:עָנֵ֣ה 2:דָנִיֵּ֗אל 3:וְאָמַר֙ 4:קֳדָ֣ם 5:מַלְכָּ֔א 6:מַתְּנָתָךְ֙ 7:לָ֣ךְ 8:לֶֽהֶוְיָ֔ן 9:וּנְבָ֥זְבְּיָתָ֖ךְ 10:לְאָחֳרָ֣ן 11:הַ֑ב 12:בְּרַ֗ם 13:כְּתָבָא֙ 14:אֶקְרֵ֣א 15:לְמַלְכָּ֔א 16:וּפִשְׁרָ֖א 17:אֲהוֹדְעִנֵּֽהּ׃
+EN: In response, Daniel said to#0 the#0 king#0, “You may keep your#0 gifts for#0 yourself and#0 give your#1 rewards to#1 someone else. Nevertheless, I will read the#1 inscription for#1 the#2 king#1 and#1 interpret it for#2 him.
+g 0 = In response
+g 2 = Daniel
+g 6 = your#0 gifts
+g 7 = for#0 yourself
+g 8 = You may keep
+g 10 = to#1 someone else
+g 12 = Nevertheless
+g 13 = the#1 inscription
+g 14 = I will read
+g 15 = for#1 the king
+g 1 = said
+g 4 = to#0
+g 5 = the#0 king
+g 9 = and#0 + your#1 rewards
+g 11 = give
+g 16 = and#1 + it
+g 17 = interpret + for#2 him
+s 3 = BSB expresses the second speech verb within the first.
+
+@ 5:18
+HE: אנתה מַלְכָּ֑א אֱלָהָא֙ עליא מַלְכוּתָ֤א וּרְבוּתָא֙ וִיקָרָ֣א וְהַדְרָ֔ה יְהַ֖ב לִנְבֻכַדְנֶצַּ֥ר אֲבֽוּךְ׃
+TOK: 0:אנתה 1:מַלְכָּ֑א 2:אֱלָהָא֙ 3:עליא 4:מַלְכוּתָ֤א 5:וּרְבוּתָא֙ 6:וִיקָרָ֣א 7:וְהַדְרָ֔ה 8:יְהַ֖ב 9:לִנְבֻכַדְנֶצַּ֥ר 10:אֲבֽוּךְ׃
+EN: As for you, O king, the Most High God gave your father Nebuchadnezzar sovereignty and#0 greatness, glory and#1 honor.
+g 0 = As for you
+g 2 = God
+g 3 = the Most High
+g 4 = sovereignty
+g 5 = and#0 greatness
+g 6 = glory
+g 7 = and#1 honor
+g 8 = gave
+g 9 = Nebuchadnezzar
+g 10 = your father
+g 1 = king
+t O = English vocative marker without a separate Aramaic form.
+
+@ 5:19
+HE: וּמִן־רְבוּתָא֙ דִּ֣י יְהַב־לֵ֔הּ כֹּ֣ל עַֽמְמַיָּ֗א אֻמַיָּא֙ וְלִשָּׁ֣נַיָּ֔א הֲו֛וֹ זאעין וְדָחֲלִ֖ין מִן־קֳדָמ֑וֹהִי דִּֽי־הֲוָ֨ה צָבֵ֜א הֲוָ֣א קָטֵ֗ל וְדִֽי־הֲוָ֤ה צָבֵא֙ הֲוָ֣ה מַחֵ֔א וְדִֽי־הֲוָ֤ה צָבֵא֙ הֲוָ֣ה מָרִ֔ים וְדִֽי־הֲוָ֥ה צָבֵ֖א הֲוָ֥ה מַשְׁפִּֽיל׃
+TOK: 0:וּמִן־ 1:רְבוּתָא֙ 2:דִּ֣י 3:יְהַב־ 4:לֵ֔הּ 5:כֹּ֣ל 6:עַֽמְמַיָּ֗א 7:אֻמַיָּא֙ 8:וְלִשָּׁ֣נַיָּ֔א 9:הֲו֛וֹ 10:זאעין 11:וְדָחֲלִ֖ין 12:מִן־ 13:קֳדָמ֑וֹהִי 14:דִּֽי־ 15:הֲוָ֨ה 16:צָבֵ֜א 17:הֲוָ֣א 18:קָטֵ֗ל 19:וְדִֽי־ 20:הֲוָ֤ה 21:צָבֵא֙ 22:הֲוָ֣ה 23:מַחֵ֔א 24:וְדִֽי־ 25:הֲוָ֤ה 26:צָבֵא֙ 27:הֲוָ֣ה 28:מָרִ֔ים 29:וְדִֽי־ 30:הֲוָ֥ה 31:צָבֵ֖א 32:הֲוָ֥ה 33:מַשְׁפִּֽיל׃
+EN: Because of#0 the#0 greatness that He#0 bestowed on him#0, the#1 people of#1 every nation and#0 language trembled in fear before him#1. He#1 killed whom#0 he#0 wished#0 and#1 kept alive whom#1 he#1 wished#1; he#2 exalted whom#2 he#3 wished#2 and#2 humbled whom#3 he#4 wished#3.
+g 0 = Because of
+g 1 = the#0 greatness
+g 2 = that
+g 3 = He#0 bestowed
+g 4 = on him
+g 6 = the#1 people
+g 8 = and#0 language
+g 9 10 = trembled
+g 11 = in fear
+g 14 = whom#0
+g 15 = he#0
+g 16 = wished#0
+g 17 = He#1
+g 18 = killed
+g 20 = he#1
+g 21 = wished#1
+g 24 = whom#2
+g 25 = he#3
+g 26 = wished#2
+g 30 = he#4
+g 31 = wished#3
+g 5 = every
+g 7 = of#1 + nation
+g 12 13 = before him
+g 19 = and#1 + whom#1
+g 23 = kept alive
+g 27 = he#2
+g 28 = exalted
+g 29 = and#2 + whom#3
+g 33 = humbled
+s 22 32 = English uses a finite past form alone and leaves the auxiliary implicit.
+
+@ 5:20
+HE: וּכְדִי֙ רִ֣ם לִבְבֵ֔הּ וְרוּחֵ֖הּ תִּֽקְפַ֣ת לַהֲזָדָ֑ה הָנְחַת֙ מִן־כָּרְסֵ֣א מַלְכוּתֵ֔הּ וִֽיקָרָ֖ה הֶעְדִּ֥יו מִנֵּֽהּ׃
+TOK: 0:וּכְדִי֙ 1:רִ֣ם 2:לִבְבֵ֔הּ 3:וְרוּחֵ֖הּ 4:תִּֽקְפַ֣ת 5:לַהֲזָדָ֑ה 6:הָנְחַת֙ 7:מִן־ 8:כָּרְסֵ֣א 9:מַלְכוּתֵ֔הּ 10:וִֽיקָרָ֖ה 11:הֶעְדִּ֥יו 12:מִנֵּֽהּ׃
+EN: But when his#0 heart became arrogant and#0 his#1 spirit was#0 hardened with pride, he was#1 deposed from#0 his#2 royal throne, and#1 his#3 glory was#2 taken from#1 him.
+g 0 = But when
+g 1 = became arrogant
+g 2 = his#0 heart
+g 3 = and#0 his spirit
+g 4 = was#0 hardened
+g 5 = with pride
+g 6 = he was deposed
+g 7 = from#0
+g 8 = throne
+g 9 = his#2 royal
+g 10 = and#1 his glory
+g 11 = was#2 taken
+g 12 = from#1 him
+
+@ 5:21
+HE: וּמִן־בְּנֵי֩ אֲנָשָׁ֨א טְרִ֜יד וְלִבְבֵ֣הּ׀ עִם־חֵיוְתָ֣א שוי וְעִם־עֲרָֽדַיָּא֙ מְדוֹרֵ֔הּ עִשְׂבָּ֤א כְתוֹרִין֙ יְטַ֣עֲמוּנֵּ֔הּ וּמִטַּ֥ל שְׁמַיָּ֖א גִּשְׁמֵ֣הּ יִצְטַבַּ֑ע עַ֣ד דִּֽי־יְדַ֗ע דִּֽי־שַׁלִּ֞יט אֱלָהָ֤א עליא בְּמַלְכ֣וּת אֲנָשָׁ֔א וּלְמַן־דִּ֥י יִצְבֵּ֖ה יְהָקֵ֥ים עליה׃
+TOK: 0:וּמִן־ 1:בְּנֵי֩ 2:אֲנָשָׁ֨א 3:טְרִ֜יד 4:וְלִבְבֵ֣הּ׀ 5:עִם־ 6:חֵיוְתָ֣א 7:שוי 8:וְעִם־ 9:עֲרָֽדַיָּא֙ 10:מְדוֹרֵ֔הּ 11:עִשְׂבָּ֤א 12:כְתוֹרִין֙ 13:יְטַ֣עֲמוּנֵּ֔הּ 14:וּמִטַּ֥ל 15:שְׁמַיָּ֖א 16:גִּשְׁמֵ֣הּ 17:יִצְטַבַּ֑ע 18:עַ֣ד 19:דִּֽי־ 20:יְדַ֗ע 21:דִּֽי־ 22:שַׁלִּ֞יט 23:אֱלָהָ֤א 24:עליא 25:בְּמַלְכ֣וּת 26:אֲנָשָׁ֔א 27:וּלְמַן־ 28:דִּ֥י 29:יִצְבֵּ֖ה 30:יְהָקֵ֥ים 31:עליה׃
+EN: He#0 was#0 driven away from mankind#0, and#0 his#0 mind was#1 like#0 that#0 of#0 a beast. He#1 lived with#0 the#0 wild donkeys and#1 ate grass like#1 an ox, and#2 his#1 body was#2 drenched with#1 the#1 dew of#1 heaven until he acknowledged that#1 the#2 Most High God rules over#0 the#3 kingdom of#2 mankind#1, setting over#1 it whom He#2 wishes.
+g 0 = from
+g 3 = He#0 was driven away
+g 4 = and#0 his mind
+g 6 = a beast
+g 8 = with#0
+g 9 = the#0 wild donkeys
+g 10 = He#1 lived
+g 11 = grass
+g 12 = like#1 an ox
+g 13 = and#1 ate
+g 14 = and#2 + with#1 the dew
+g 15 = of#1 heaven
+g 16 = his#1 body
+g 17 = was#2 drenched
+g 20 = he acknowledged
+g 21 = that#1
+g 22 = rules
+g 23 = God
+g 24 = the#2 Most High
+g 25 = over#0 the kingdom
+g 26 = of#2 mankind
+g 27 = whom
+g 29 = He#2 wishes
+g 30 = setting
+g 31 = over#1 it
+g 1 2 = mankind#0
+g 5 = like#0
+g 7 = was#1
+g 18 19 = until
+s 28 = English expresses the relative construction with whom alone.
+t that#0 of = English supplies a pronoun in the comparison of minds.
+
+@ 5:22
+HE: ואנתה בְּרֵהּ֙ בֵּלְשַׁאצַּ֔ר לָ֥א הַשְׁפֵּ֖לְתְּ לִבְבָ֑ךְ כָּל־קֳבֵ֕ל דִּ֥י כָל־דְּנָ֖ה יְדַֽעְתָּ׃
+TOK: 0:ואנתה 1:בְּרֵהּ֙ 2:בֵּלְשַׁאצַּ֔ר 3:לָ֥א 4:הַשְׁפֵּ֖לְתְּ 5:לִבְבָ֑ךְ 6:כָּל־ 7:קֳבֵ֕ל 8:דִּ֥י 9:כָל־ 10:דְּנָ֖ה 11:יְדַֽעְתָּ׃
+EN: But you#0 his son, O Belshazzar, have not humbled your heart, even though you#1 knew all this.
+g 0 = But you
+g 1 = his son
+g 5 = your heart
+g 10 = this
+g 11 = you#1 knew
+g 2 = Belshazzar
+g 3 = not
+g 4 = have + humbled
+g 6 7 8 = even though
+g 9 = all
+t O = English vocative marker without a separate Aramaic form.
+
+@ 5:23
+HE: וְעַ֣ל מָרֵֽא־שְׁמַיָּ֣א׀ הִתְרוֹמַ֡מְתָּ וּלְמָֽאנַיָּ֨א דִֽי־בַיְתֵ֜הּ הַיְתִ֣יו קדמיך ואנתה ורברבניך שֵֽׁגְלָתָ֣ךְ וּלְחֵנָתָךְ֮ חַמְרָא֮ שָׁתַ֣יִן בְּהוֹן֒ וְלֵֽאלָהֵ֣י כַסְפָּֽא־וְ֠דַהֲבָא נְחָשָׁ֨א פַרְזְלָ֜א אָעָ֣א וְאַבְנָ֗א דִּ֠י לָֽא־חָזַ֧יִן וְלָא־שָׁמְעִ֛ין וְלָ֥א יָדְעִ֖ין שַׁבַּ֑חְתָּ וְלֵֽאלָהָ֞א דִּֽי־נִשְׁמְתָ֥ךְ בִּידֵ֛הּ וְכָל־אֹרְחָתָ֥ךְ לֵ֖הּ לָ֥א הַדַּֽרְתָּ׃
+TOK: 0:וְעַ֣ל 1:מָרֵֽא־ 2:שְׁמַיָּ֣א׀ 3:הִתְרוֹמַ֡מְתָּ 4:וּלְמָֽאנַיָּ֨א 5:דִֽי־ 6:בַיְתֵ֜הּ 7:הַיְתִ֣יו 8:קדמיך 9:ואנתה 10:ורברבניך 11:שֵֽׁגְלָתָ֣ךְ 12:וּלְחֵנָתָךְ֮ 13:חַמְרָא֮ 14:שָׁתַ֣יִן 15:בְּהוֹן֒ 16:וְלֵֽאלָהֵ֣י 17:כַסְפָּֽא־ 18:וְ֠דַהֲבָא 19:נְחָשָׁ֨א 20:פַרְזְלָ֜א 21:אָעָ֣א 22:וְאַבְנָ֗א 23:דִּ֠י 24:לָֽא־ 25:חָזַ֧יִן 26:וְלָא־ 27:שָׁמְעִ֛ין 28:וְלָ֥א 29:יָדְעִ֖ין 30:שַׁבַּ֑חְתָּ 31:וְלֵֽאלָהָ֞א 32:דִּֽי־ 33:נִשְׁמְתָ֥ךְ 34:בִּידֵ֛הּ 35:וְכָל־ 36:אֹרְחָתָ֥ךְ 37:לֵ֖הּ 38:לָ֥א 39:הַדַּֽרְתָּ׃
+EN: Instead, you#0 have#0 exalted yourself against the#0 Lord of#0 heaven. The vessels from#0 His#0 house were brought to#0 you#1, and#0 as you#2 drank wine from#1 them with your#0 nobles, wives, and#1 concubines, you#3 praised your#1 gods of#1 silver and#2 gold, bronze and#3 iron, wood and#4 stone, which cannot see or#0 hear or#1 understand. But you#4 have#1 failed to#1 glorify the#1 God who holds in His#1 hand your#2 very breath and#5 all your#3 ways.
+g 1 = the#0 Lord
+g 2 = of#0 heaven
+g 4 = The vessels
+g 5 = from#0
+g 6 = His#0 house
+g 7 = were brought
+g 8 = to#0 you
+g 10 = with your nobles
+g 11 = wives
+g 12 = and#1 concubines
+g 13 = wine
+g 14 = drank
+g 15 = from#1 them
+g 16 = gods
+g 17 = of#1 silver
+g 18 = and#2 gold
+g 19 = bronze
+g 21 = wood
+g 22 = and#4 stone
+g 23 = which
+g 24 = cannot
+g 25 = see
+g 26 = or#0
+g 27 = hear
+g 28 = or#1
+g 29 = understand
+g 30 = you#3 praised
+g 32 = who
+g 33 = your#2 very breath
+g 34 = in His hand
+g 35 = and#5 all
+g 36 = your#3 ways
+g 37 = holds
+g 0 = Instead + against
+g 3 = you#0 have exalted yourself
+g 9 = and#0 + you#2
+g 20 = iron
+g 31 = But + the#1 God
+g 38 = failed
+g 39 = you#4 have + to#1 glorify
+t as = English supplies a temporal marker for the drinking clause.
+t and#3 = English supplies a coordinator before iron.
+t your#1 = Aramaic god has no overt possessor in this phrase.
+
+@ 5:24
+HE: בֵּאדַ֙יִן֙ מִן־קֳדָמ֔וֹהִי שְׁלִ֖יַחַ פַּסָּ֣א דִֽי־יְדָ֑א וּכְתָבָ֥א דְנָ֖ה רְשִֽׁים׃
+TOK: 0:בֵּאדַ֙יִן֙ 1:מִן־ 2:קֳדָמ֔וֹהִי 3:שְׁלִ֖יַחַ 4:פַּסָּ֣א 5:דִֽי־ 6:יְדָ֑א 7:וּכְתָבָ֥א 8:דְנָ֖ה 9:רְשִֽׁים׃
+EN: Therefore He sent the#0 hand that wrote the#1 inscription.
+g 0 = Therefore
+g 7 = inscription
+g 8 = the#1
+g 9 = that wrote
+g 2 = He
+g 3 = sent
+g 4 6 = the#0 hand
+s 1 = The direction from the divine presence is implicit in the new active construction.
+s 5 = The genitive relationship is implicit because the part of the hand becomes simply hand.
+
+@ 5:25
+HE: וּדְנָ֥ה כְתָבָ֖א דִּ֣י רְשִׁ֑ים מְנֵ֥א מְנֵ֖א תְּקֵ֥ל וּפַרְסִֽין׃
+TOK: 0:וּדְנָ֥ה 1:כְתָבָ֖א 2:דִּ֣י 3:רְשִׁ֑ים 4:מְנֵ֥א 5:מְנֵ֖א 6:תְּקֵ֥ל 7:וּפַרְסִֽין׃
+EN: Now this is the inscription that was written:  MENE#0, MENE#1, TEKEL, PARSIN.
+g 0 = Now this
+g 1 = the inscription
+g 2 = that
+g 3 = was written
+g 4 = MENE#0
+g 5 = MENE#1
+g 6 = TEKEL
+g 7 = PARSIN
+t is = English supplies the copula introducing the inscription.
+
+@ 5:26
+HE: דְּנָ֖ה פְּשַֽׁר־מִלְּתָ֑א מְנֵ֕א מְנָֽה־אֱלָהָ֥א מַלְכוּתָ֖ךְ וְהַשְׁלְמַֽהּ׃
+TOK: 0:דְּנָ֖ה 1:פְּשַֽׁר־ 2:מִלְּתָ֑א 3:מְנֵ֕א 4:מְנָֽה־ 5:אֱלָהָ֥א 6:מַלְכוּתָ֖ךְ 7:וְהַשְׁלְמַֽהּ׃
+EN: And this is the#0 interpretation of#0 the#1 message:  MENE means that God has numbered the#2 days of#1 your reign and brought it to an end.
+g 1 = the#0 interpretation
+g 2 = of#0 the message
+g 3 = MENE
+g 4 = has numbered
+g 7 = and brought it to an end
+g 0 = this
+g 5 = God
+g 6 = your reign
+t And = English supplies a connective introducing the interpretation.
+t is = English supplies a copula introducing the explanation.
+t means that = English supplies a formula connecting the inscription with its interpretation.
+t the#2 days of = English specifies the numbered units of the reign.
+
+@ 5:27
+HE: תְּקֵ֑ל תְּקִ֥ילְתָּה בְמֹֽאזַנְיָ֖א וְהִשְׁתְּכַ֥חַתְּ חַסִּֽיר׃
+TOK: 0:תְּקֵ֑ל 1:תְּקִ֥ילְתָּה 2:בְמֹֽאזַנְיָ֖א 3:וְהִשְׁתְּכַ֥חַתְּ 4:חַסִּֽיר׃
+EN: TEKEL means that you have been weighed on the scales and found deficient.
+g 0 = TEKEL
+g 2 = on the scales
+g 3 = and found
+g 4 = deficient
+g 1 = you have been weighed
+t means that = English supplies a formula connecting the inscription with its interpretation.
+
+@ 5:28
+HE: פְּרֵ֑ס פְּרִיסַת֙ מַלְכוּתָ֔ךְ וִיהִיבַ֖ת לְמָדַ֥י וּפָרָֽס׃
+TOK: 0:פְּרֵ֑ס 1:פְּרִיסַת֙ 2:מַלְכוּתָ֔ךְ 3:וִיהִיבַ֖ת 4:לְמָדַ֥י 5:וּפָרָֽס׃
+EN: PERES means that your kingdom has been divided and#0 given over to the Medes and#1 Persians.”
+g 0 = PERES
+g 1 = has been divided
+g 3 = and#0 given over
+g 4 = to the Medes
+g 5 = and#1 Persians
+g 2 = your kingdom
+t means that = English supplies a formula connecting the inscription with its interpretation.
+
+@ 5:29
+HE: בֵּאדַ֣יִן׀ אֲמַ֣ר בֵּלְשַׁאצַּ֗ר וְהַלְבִּ֤ישׁוּ לְדָֽנִיֵּאל֙ אַרְגְּוָנָ֔א והמונכא דִֽי־דַהֲבָ֖א עַֽל־צַוְּארֵ֑הּ וְהַכְרִ֣זֽוּ עֲל֔וֹהִי דִּֽי־לֶהֱוֵ֥א שַׁלִּ֛יט תַּלְתָּ֖א בְּמַלְכוּתָֽא׃
+TOK: 0:בֵּאדַ֣יִן׀ 1:אֲמַ֣ר 2:בֵּלְשַׁאצַּ֗ר 3:וְהַלְבִּ֤ישׁוּ 4:לְדָֽנִיֵּאל֙ 5:אַרְגְּוָנָ֔א 6:והמונכא 7:דִֽי־ 8:דַהֲבָ֖א 9:עַֽל־ 10:צַוְּארֵ֑הּ 11:וְהַכְרִ֣זֽוּ 12:עֲל֔וֹהִי 13:דִּֽי־ 14:לֶהֱוֵ֥א 15:שַׁלִּ֛יט 16:תַּלְתָּ֖א 17:בְּמַלְכוּתָֽא׃
+EN: Then Belshazzar gave the#0 command, and#0 they clothed Daniel in#0 purple, placed a gold chain around his neck, and#1 proclaimed him the#1 third highest ruler in#1 the#2 kingdom.
+g 0 = Then
+g 1 = gave the command
+g 2 = Belshazzar
+g 4 = Daniel
+g 9 = around
+g 10 = his neck
+g 11 = and#1 proclaimed
+g 12 = him
+g 15 = ruler
+g 16 = the#1 third highest
+g 17 = in#1 the kingdom
+g 3 = and#0 they clothed + in#0
+g 5 = purple
+g 6 = a + chain
+g 8 = gold
+s 7 = The genitive relation becomes an English gold adjective.
+s 13 14 = English recasts the reported proclamation as proclaimed him ruler.
+t placed = English supplies a predicate expressing how the chain reached his neck.
+
+@ 5:30
+HE: בֵּ֚הּ בְּלֵ֣ילְיָ֔א קְטִ֕יל בֵּלְאשַׁצַּ֖ר מַלְכָּ֥א כשדיא׃
+TOK: 0:בֵּ֚הּ 1:בְּלֵ֣ילְיָ֔א 2:קְטִ֕יל 3:בֵּלְאשַׁצַּ֖ר 4:מַלְכָּ֥א 5:כשדיא׃
+EN: That very night Belshazzar king of the Chaldeans was slain,
+g 2 = was slain
+g 3 = Belshazzar
+g 4 = king
+g 5 = of the Chaldeans
+g 0 = That very
+g 1 = night
+
+@ 5:31
+HE: וְדָרְיָ֙וֶשׁ֙ מָֽדָיאָ֔ קַבֵּ֖ל מַלְכוּתָ֑א כְּבַ֥ר שְׁנִ֖ין שִׁתִּ֥ין וְתַרְתֵּֽין׃
+TOK: 0:וְדָרְיָ֙וֶשׁ֙ 1:מָֽדָיאָ֔ 2:קַבֵּ֖ל 3:מַלְכוּתָ֑א 4:כְּבַ֥ר 5:שְׁנִ֖ין 6:שִׁתִּ֥ין 7:וְתַרְתֵּֽין׃
+EN: and Darius the#0 Mede received the#1 kingdom at the#2 age of sixty-two.
+g 0 = and Darius
+g 1 = the#0 Mede
+g 2 = received
+g 3 = the#1 kingdom
+g 4 5 = at the age of
+g 6 7 = sixty-two

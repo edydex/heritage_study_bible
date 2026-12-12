@@ -1,0 +1,484 @@
+# Old Testament BSB review: 2 Kings 11
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 11:1
+HE: וַֽעֲתַלְיָה֙ אֵ֣ם אֲחַזְיָ֔הוּ וראתה כִּ֣י מֵ֣ת בְּנָ֑הּ וַתָּ֙קָם֙ וַתְּאַבֵּ֔ד אֵ֖ת כָּל־זֶ֥רַע הַמַּמְלָכָֽה׃
+TOK: 0:וַֽעֲתַלְיָה֙ 1:אֵ֣ם 2:אֲחַזְיָ֔הוּ 3:וראתה 4:כִּ֣י 5:מֵ֣ת 6:בְּנָ֑הּ 7:וַתָּ֙קָם֙ 8:וַתְּאַבֵּ֔ד 9:אֵ֖ת 10:כָּל־ 11:זֶ֥רַע 12:הַמַּמְלָכָֽה׃
+EN: When Athaliah the#0 mother of Ahaziah saw that her son was dead, she proceeded to annihilate all the#1 royal heirs.
+g 1 = the#0 mother
+g 2 = of Ahaziah
+g 4 = that
+g 5 = was dead
+g 6 = her son
+g 7 = she proceeded
+g 8 = to annihilate
+g 10 = all
+g 11 = heirs
+g 12 = the#1 royal
+g 0 = Athaliah
+g 3 = When + saw
+s 9 = Direct-object marker.
+
+@ 11:2
+HE: וַתִּקַּ֣ח יְהוֹשֶׁ֣בַע בַּת־הַמֶּֽלֶךְ־י֠וֹרָם אֲח֨וֹת אֲחַזְיָ֜הוּ אֶת־יוֹאָ֣שׁ בֶּן־אֲחַזְיָ֗ה וַתִּגְנֹ֤ב אֹתוֹ֙ מִתּ֤וֹךְ בְּנֵֽי־הַמֶּ֙לֶךְ֙ הממותתים אֹת֥וֹ וְאֶת־מֵינִקְתּ֖וֹ בַּחֲדַ֣ר הַמִּטּ֑וֹת וַיַּסְתִּ֧רוּ אֹת֛וֹ מִפְּנֵ֥י עֲתַלְיָ֖הוּ וְלֹ֥א הוּמָֽת׃
+TOK: 0:וַתִּקַּ֣ח 1:יְהוֹשֶׁ֣בַע 2:בַּת־ 3:הַמֶּֽלֶךְ־ 4:י֠וֹרָם 5:אֲח֨וֹת 6:אֲחַזְיָ֜הוּ 7:אֶת־ 8:יוֹאָ֣שׁ 9:בֶּן־ 10:אֲחַזְיָ֗ה 11:וַתִּגְנֹ֤ב 12:אֹתוֹ֙ 13:מִתּ֤וֹךְ 14:בְּנֵֽי־ 15:הַמֶּ֙לֶךְ֙ 16:הממותתים 17:אֹת֥וֹ 18:וְאֶת־ 19:מֵינִקְתּ֖וֹ 20:בַּחֲדַ֣ר 21:הַמִּטּ֑וֹת 22:וַיַּסְתִּ֧רוּ 23:אֹת֛וֹ 24:מִפְּנֵ֥י 25:עֲתַלְיָ֖הוּ 26:וְלֹ֥א 27:הוּמָֽת׃
+EN: But Jehosheba daughter of#0 King Joram, the#0 sister of#1 Ahaziah#0, took Joash son of#2 Ahaziah#1 and#0 stole him#0 away from#0 among the#1 sons of#3 the#2 king who were being murdered. She put him#1 and#1 his nurse in a bedroom to hide him#2 from#1 Athaliah, and#2 he was not killed.
+g 2 = daughter
+g 3 = of#0 King
+g 4 = Joram
+g 5 = the#0 sister
+g 6 = of#1 Ahaziah
+g 8 = Joash
+g 9 = son
+g 10 = of#2 Ahaziah
+g 13 = from#0 among
+g 14 = the#1 sons
+g 15 = of#3 the king
+g 22 = to hide
+g 23 = him#2
+g 24 = from#1
+g 25 = Athaliah
+g 0 = But + took
+g 1 = Jehosheba
+g 11 = and#0 stole + away
+g 12 = him#0
+g 16 = were being murdered
+g 17 = him#1
+g 18 = and#1
+g 19 = his nurse
+g 20 21 = in a bedroom
+g 26 = and#2 + not
+g 27 = he was + killed
+s 7 = Direct-object marker.
+t who = BSB supplies the relative particle.
+t She put = BSB supplies the placement verb and subject.
+
+@ 11:3
+HE: וַיְהִ֤י אִתָּהּ֙ בֵּ֣ית יְהוָ֔ה מִתְחַבֵּ֖א שֵׁ֣שׁ שָׁנִ֑ים וַעֲתַלְיָ֖ה מֹלֶ֥כֶת עַל־הָאָֽרֶץ׃
+TOK: 0:וַיְהִ֤י 1:אִתָּהּ֙ 2:בֵּ֣ית 3:יְהוָ֔ה 4:מִתְחַבֵּ֖א 5:שֵׁ֣שׁ 6:שָׁנִ֑ים 7:וַעֲתַלְיָ֖ה 8:מֹלֶ֥כֶת 9:עַל־ 10:הָאָֽרֶץ׃
+EN: And Joash remained hidden with his nurse in the#0 house of the#1 LORD for six years while Athaliah ruled the#2 land.
+g 0 = And + remained
+g 2 = in the house
+g 3 = of the LORD
+g 4 = hidden
+g 7 = while Athaliah
+g 10 = the#2 land
+g 1 = with
+g 5 = six
+g 6 = for + years
+g 8 = ruled
+s 9 = The governed preposition is implicit in the direct object of ruled.
+t Joash = BSB names the subject from context.
+t his nurse = BSB identifies the referent of the prepositional suffix.
+
+@ 11:4
+HE: וּבַשָּׁנָ֣ה הַ֠שְּׁבִיעִית שָׁלַ֨ח יְהוֹיָדָ֜ע וַיִּקַּ֣ח׀ אֶת־שָׂרֵ֣י המאיות לַכָּרִי֙ וְלָ֣רָצִ֔ים וַיָּבֵ֥א אֹתָ֛ם אֵלָ֖יו בֵּ֣ית יְהוָ֑ה וַיִּכְרֹת֩ לָהֶ֨ם בְּרִ֜ית וַיַּשְׁבַּ֤ע אֹתָם֙ בְּבֵ֣ית יְהוָ֔ה וַיַּ֥רְא אֹתָ֖ם אֶת־בֶּן־הַמֶּֽלֶךְ׃
+TOK: 0:וּבַשָּׁנָ֣ה 1:הַ֠שְּׁבִיעִית 2:שָׁלַ֨ח 3:יְהוֹיָדָ֜ע 4:וַיִּקַּ֣ח׀ 5:אֶת־ 6:שָׂרֵ֣י 7:המאיות 8:לַכָּרִי֙ 9:וְלָ֣רָצִ֔ים 10:וַיָּבֵ֥א 11:אֹתָ֛ם 12:אֵלָ֖יו 13:בֵּ֣ית 14:יְהוָ֑ה 15:וַיִּכְרֹת֩ 16:לָהֶ֨ם 17:בְּרִ֜ית 18:וַיַּשְׁבַּ֤ע 19:אֹתָם֙ 20:בְּבֵ֣ית 21:יְהוָ֔ה 22:וַיַּ֥רְא 23:אֹתָ֖ם 24:אֶת־ 25:בֶּן־ 26:הַמֶּֽלֶךְ׃
+EN: Then in the#0 seventh year, Jehoiada sent for the#1 commanders of#0 hundreds, the#2 Carites, and#0 the#3 guards, and#1 had them#0 brought into the#4 house of#1 the#5 LORD. There he made a covenant with them#1 and#2 put them#2 under oath.  He showed them#3 the#6 king’s son
+g 0 = Then in + year
+g 1 = the#0 seventh
+g 2 = sent for
+g 3 = Jehoiada
+g 6 = the#1 commanders
+g 7 = of#0 hundreds
+g 8 = the#2 Carites
+g 9 = and#0 the guards
+g 13 = into the house
+g 14 = of#1 the LORD
+g 15 = he made
+g 16 = with them
+g 17 = a covenant
+g 22 = He showed
+g 23 = them#3
+g 25 = son
+g 26 = the#6 king’s
+g 10 = and#1 had + brought
+g 11 = them#0
+g 18 = and#2 put + under oath
+g 19 = them#2
+g 20 21 = There
+s 4 = BSB expresses the summons once.
+s 5 24 = Direct-object markers.
+s 12 = The summons to Jehoiada is implicit in the destination phrase.
+
+@ 11:5
+HE: וַיְצַוֵּ֣ם לֵאמֹ֔ר זֶ֥ה הַדָּבָ֖ר אֲשֶׁ֣ר תַּעֲשׂ֑וּן הַשְּׁלִשִׁ֤ית מִכֶּם֙ בָּאֵ֣י הַשַּׁבָּ֔ת וְשֹׁ֣מְרֵ֔י מִשְׁמֶ֖רֶת בֵּ֥ית הַמֶּֽלֶךְ׃
+TOK: 0:וַיְצַוֵּ֣ם 1:לֵאמֹ֔ר 2:זֶ֥ה 3:הַדָּבָ֖ר 4:אֲשֶׁ֣ר 5:תַּעֲשׂ֑וּן 6:הַשְּׁלִשִׁ֤ית 7:מִכֶּם֙ 8:בָּאֵ֣י 9:הַשַּׁבָּ֔ת 10:וְשֹׁ֣מְרֵ֔י 11:מִשְׁמֶ֖רֶת 12:בֵּ֥ית 13:הַמֶּֽלֶךְ׃
+EN: and commanded them, “This is what you#0 are to do: A third of you#1 who come on#0 duty on#1 the#0 Sabbath shall guard the#1 royal palace,
+g 0 = and commanded them
+g 2 = This
+g 5 = you#0 are to do
+g 6 = A third
+g 7 = of you
+g 9 = on#1 the Sabbath
+g 12 = palace
+g 13 = the#1 royal
+g 4 = what
+g 8 = come on duty
+g 10 11 = shall guard
+s 1 = The speech formula is implicit before the quotation.
+s 3 = The noun is implicit in the demonstrative construction.
+t is = BSB supplies the copula.
+t who = BSB supplies the relative particle.
+
+@ 11:6
+HE: וְהַשְּׁלִשִׁית֙ בְּשַׁ֣עַר ס֔וּר וְהַשְּׁלִשִׁ֥ית בַּשַּׁ֖עַר אַחַ֣ר הָרָצִ֑ים וּשְׁמַרְתֶּ֛ם אֶת־מִשְׁמֶ֥רֶת הַבַּ֖יִת מַסָּֽח׃
+TOK: 0:וְהַשְּׁלִשִׁית֙ 1:בְּשַׁ֣עַר 2:ס֔וּר 3:וְהַשְּׁלִשִׁ֥ית 4:בַּשַּׁ֖עַר 5:אַחַ֣ר 6:הָרָצִ֑ים 7:וּשְׁמַרְתֶּ֛ם 8:אֶת־ 9:מִשְׁמֶ֥רֶת 10:הַבַּ֖יִת 11:מַסָּֽח׃
+EN: a#0 third#0 shall be at#0 the#0 gate#0 of Sur, and a#1 third#1 at#1 the#1 gate#1 behind the#2 guards. You are to take turns guarding the#3 temple—
+g 0 = a#0 third
+g 1 = at#0 the gate
+g 2 = of Sur
+g 3 = and a third
+g 4 = at#1 the gate
+g 5 = behind
+g 6 = the#2 guards
+g 10 = the#3 temple
+g 7 9 = You are to + guarding
+g 11 = take turns
+s 8 = Direct-object marker.
+t shall be = BSB supplies the existential predicate in the first position assignment.
+
+@ 11:7
+HE: וּשְׁתֵּ֤י הַיָּדוֹת֙ בָּכֶ֔ם כֹּ֖ל יֹצְאֵ֣י הַשַּׁבָּ֑ת וְשָׁ֥מְר֛וּ אֶת־מִשְׁמֶ֥רֶת בֵּית־יְהוָ֖ה אֶל־הַמֶּֽלֶךְ׃
+TOK: 0:וּשְׁתֵּ֤י 1:הַיָּדוֹת֙ 2:בָּכֶ֔ם 3:כֹּ֖ל 4:יֹצְאֵ֣י 5:הַשַּׁבָּ֑ת 6:וְשָׁ֥מְר֛וּ 7:אֶת־ 8:מִשְׁמֶ֥רֶת 9:בֵּית־ 10:יְהוָ֖ה 11:אֶל־ 12:הַמֶּֽלֶךְ׃
+EN: the#0 two divisions that would go off duty on the#1 Sabbath are to guard the#2 house of the#3 LORD for the#4 king.
+g 0 = the#0 two
+g 1 = divisions
+g 4 = that would go off duty
+g 5 = on the Sabbath
+g 9 = the#2 house
+g 10 = of the LORD
+g 11 = for
+g 12 = the#4 king
+g 6 8 = are to guard
+s 2 = BSB leaves the addressees implicit in the divisions.
+s 3 = The total reference is implicit in the description of the two divisions.
+s 7 = Direct-object marker.
+
+@ 11:8
+HE: וְהִקַּפְתֶּ֨ם עַל־הַמֶּ֜לֶךְ סָבִ֗יב אִ֚ישׁ וְכֵלָ֣יו בְּיָד֔וֹ וְהַבָּ֥א אֶל־הַשְּׂדֵר֖וֹת יוּמָ֑ת וִהְי֥וּ אֶת־הַמֶּ֖לֶךְ בְּצֵאת֥וֹ וּבְבֹאֽוֹ׃
+TOK: 0:וְהִקַּפְתֶּ֨ם 1:עַל־ 2:הַמֶּ֜לֶךְ 3:סָבִ֗יב 4:אִ֚ישׁ 5:וְכֵלָ֣יו 6:בְּיָד֔וֹ 7:וְהַבָּ֥א 8:אֶל־ 9:הַשְּׂדֵר֖וֹת 10:יוּמָ֑ת 11:וִהְי֥וּ 12:אֶת־ 13:הַמֶּ֖לֶךְ 14:בְּצֵאת֥וֹ 15:וּבְבֹאֽוֹ׃
+EN: You#0 must#0 surround the#0 king#0 with weapons in hand, and anyone who approaches the#1 ranks must#1 be put to#0 death. You#1 must#2 stay close to#1 the#2 king#1 wherever he goes.”
+g 2 = the#0 king
+g 5 = with weapons
+g 6 = in hand
+g 9 = the#1 ranks
+g 10 = must#1 be put to death
+g 0 3 = You#0 must surround
+s 1 = The surrounding object's relation is implicit in the verb.
+s 4 = The distributive is implicit in the description of the guards.
+g 7 = and anyone who approaches
+s 8 = The directional marker is implicit in the verb approaches.
+g 11 = You#1 must stay
+g 12 = close to
+g 13 = the#2 king
+g 14 15 = wherever he goes
+
+@ 11:9
+HE: וַֽיַּעֲשׂ֞וּ שָׂרֵ֣י המאיות כְּכֹ֣ל אֲשֶׁר־צִוָּה֮ יְהוֹיָדָ֣ע הַכֹּהֵן֒ וַיִּקְחוּ֙ אִ֣ישׁ אֶת־אֲנָשָׁ֔יו בָּאֵ֣י הַשַּׁבָּ֔ת עִ֖ם יֹצְאֵ֣י הַשַּׁבָּ֑ת וַיָּבֹ֖אוּ אֶל־יְהוֹיָדָ֥ע הַכֹּהֵֽן׃
+TOK: 0:וַֽיַּעֲשׂ֞וּ 1:שָׂרֵ֣י 2:המאיות 3:כְּכֹ֣ל 4:אֲשֶׁר־ 5:צִוָּה֮ 6:יְהוֹיָדָ֣ע 7:הַכֹּהֵן֒ 8:וַיִּקְחוּ֙ 9:אִ֣ישׁ 10:אֶת־ 11:אֲנָשָׁ֔יו 12:בָּאֵ֣י 13:הַשַּׁבָּ֔ת 14:עִ֖ם 15:יֹצְאֵ֣י 16:הַשַּׁבָּ֑ת 17:וַיָּבֹ֖אוּ 18:אֶל־ 19:יְהוֹיָדָ֥ע 20:הַכֹּהֵֽן׃
+EN: So the#0 commanders of#0 hundreds did everything that Jehoiada#0 the#1 priest#0 had ordered. Each of#1 them took his men—those#0 coming on#0 duty#0 on#1 the#2 Sabbath and#0 those#1 going off duty#1—and#1 came to Jehoiada#1 the#3 priest#1.
+g 0 = So + did
+g 1 = the#0 commanders
+g 2 = of#0 hundreds
+g 3 = everything
+g 4 = that
+g 5 = had ordered
+g 6 = Jehoiada#0
+g 7 = the#1 priest
+g 8 = took
+g 9 = Each of them
+g 11 = his men
+g 12 = those#0 coming on duty
+g 13 = on#1 the Sabbath
+g 14 = and#0
+g 15 = those#1 going off duty
+g 17 = and#1 came
+g 18 = to
+g 19 = Jehoiada#1
+g 20 = the#3 priest
+s 10 = Direct-object marker.
+s 16 = BSB states the repeated Sabbath timing once.
+
+@ 11:10
+HE: וַיִּתֵּ֨ן הַכֹּהֵ֜ן לְשָׂרֵ֣י המאיות אֶֽת־הַחֲנִית֙ וְאֶת־הַשְּׁלָטִ֔ים אֲשֶׁ֖ר לַמֶּ֣לֶךְ דָּוִ֑ד אֲשֶׁ֖ר בְּבֵ֥ית יְהוָֽה׃
+TOK: 0:וַיִּתֵּ֨ן 1:הַכֹּהֵ֜ן 2:לְשָׂרֵ֣י 3:המאיות 4:אֶֽת־ 5:הַחֲנִית֙ 6:וְאֶת־ 7:הַשְּׁלָטִ֔ים 8:אֲשֶׁ֖ר 9:לַמֶּ֣לֶךְ 10:דָּוִ֑ד 11:אֲשֶׁ֖ר 12:בְּבֵ֥ית 13:יְהוָֽה׃
+EN: Then the#0 priest gave to the#1 commanders of#0 hundreds the#2 spears and shields of#1 King David from the#3 house of#2 the#4 LORD.
+g 0 = Then + gave
+g 1 = the#0 priest
+g 2 = to the commanders
+g 3 = of#0 hundreds
+g 5 = the#2 spears
+g 6 = and
+g 7 = shields
+g 9 = of#1 King
+g 10 = David
+g 13 = of#2 the LORD
+s 4 = Direct-object marker.
+s 8 = The relative particle is implicit in the description of David's weapons.
+s 11 = BSB recasts the second relative as a source phrase.
+g 12 = from the house
+
+@ 11:11
+HE: וַיַּעַמְד֨וּ הָרָצִ֜ים אִ֣ישׁ׀ וְכֵלָ֣יו בְּיָד֗וֹ מִכֶּ֨תֶף הַבַּ֤יִת הַיְמָנִית֙ עַד־כֶּ֤תֶף הַבַּ֙יִת֙ הַשְּׂמָאלִ֔ית לַמִּזְבֵּ֖חַ וְלַבָּ֑יִת עַל־הַמֶּ֖לֶךְ סָבִֽיב׃
+TOK: 0:וַיַּעַמְד֨וּ 1:הָרָצִ֜ים 2:אִ֣ישׁ׀ 3:וְכֵלָ֣יו 4:בְּיָד֗וֹ 5:מִכֶּ֨תֶף 6:הַבַּ֤יִת 7:הַיְמָנִית֙ 8:עַד־ 9:כֶּ֤תֶף 10:הַבַּ֙יִת֙ 11:הַשְּׂמָאלִ֔ית 12:לַמִּזְבֵּ֖חַ 13:וְלַבָּ֑יִת 14:עַל־ 15:הַמֶּ֖לֶךְ 16:סָבִֽיב׃
+EN: And the#0 guards stood with weapons in hand surrounding the#1 king by the#2 altar and the#3 temple#0, from the#4 south side#0 to the#5 north side#1 of the#6 temple#1.
+g 3 = with weapons
+g 4 = in hand
+g 8 = to
+g 9 = side#1
+g 10 = of the temple
+g 11 = the#5 north
+g 12 = by the altar
+g 13 = and the temple
+g 15 = the#1 king
+g 0 = And + stood
+g 1 = the#0 guards
+g 5 = from + side#0
+g 7 = the#4 south
+g 14 16 = surrounding
+s 2 = The distributive is implicit in the guards' description.
+s 6 = BSB states the first occurrence of the temple implicitly in the two-side expression.
+
+@ 11:12
+HE: וַיּוֹצִ֣א אֶת־בֶּן־הַמֶּ֗לֶךְ וַיִּתֵּ֤ן עָלָיו֙ אֶת־הַנֵּ֙זֶר֙ וְאֶת־הָ֣עֵד֔וּת וַיַּמְלִ֥כוּ אֹת֖וֹ וַיִּמְשָׁחֻ֑הוּ וַיַּכּוּ־כָ֔ף וַיֹּאמְר֖וּ יְחִ֥י הַמֶּֽלֶךְ׃
+TOK: 0:וַיּוֹצִ֣א 1:אֶת־ 2:בֶּן־ 3:הַמֶּ֗לֶךְ 4:וַיִּתֵּ֤ן 5:עָלָיו֙ 6:אֶת־ 7:הַנֵּ֙זֶר֙ 8:וְאֶת־ 9:הָ֣עֵד֔וּת 10:וַיַּמְלִ֥כוּ 11:אֹת֖וֹ 12:וַיִּמְשָׁחֻ֑הוּ 13:וַיַּכּוּ־ 14:כָ֔ף 15:וַיֹּאמְר֖וּ 16:יְחִ֥י 17:הַמֶּֽלֶךְ׃
+EN: Then Jehoiada brought out the#0 king’s son, put the#1 crown on him#0, presented him#1 with the#2 Testimony, and#0 proclaimed him#2 king#0. They anointed him#3, and#1 the#3 people clapped their hands and#2 declared, “Long live the#4 king#1!”
+g 0 = Then + brought out
+g 2 = son
+g 3 = the#0 king’s
+g 4 = put
+g 5 = on him
+g 7 = the#1 crown
+g 12 = They anointed him
+g 13 = and#1 + clapped
+g 14 = their hands
+g 15 = and#2 declared
+g 16 = Long live
+g 17 = the#4 king
+g 9 = the#2 Testimony
+g 10 = and#0 proclaimed + king#0
+g 11 = him#2
+s 1 6 = Direct-object markers.
+s 8 = BSB leaves the second item parallel implicit and introduces a verb.
+t presented him with = BSB supplies the verb and its construction.
+t Jehoiada = BSB names the subject of brought out from context.
+t the#3 people = BSB names the subject of clapped from context.
+
+@ 11:13
+HE: וַתִּשְׁמַ֣ע עֲתַלְיָ֔ה אֶת־ק֥וֹל הָֽרָצִ֖ין הָעָ֑ם וַתָּבֹ֥א אֶל־הָעָ֖ם בֵּ֥ית יְהוָֽה׃
+TOK: 0:וַתִּשְׁמַ֣ע 1:עֲתַלְיָ֔ה 2:אֶת־ 3:ק֥וֹל 4:הָֽרָצִ֖ין 5:הָעָ֑ם 6:וַתָּבֹ֥א 7:אֶל־ 8:הָעָ֖ם 9:בֵּ֥ית 10:יְהוָֽה׃
+EN: When Athaliah heard the#0 noise from the#1 guards and the#2 people#0, she went out to the#3 people#1 in the#4 house of the#5 LORD.
+g 0 = When + heard
+g 1 = Athaliah
+g 3 = the#0 noise
+g 4 = from the guards
+g 5 = the#2 people
+g 6 = she went out
+g 7 = to
+g 8 = the#3 people
+g 9 = in the house
+g 10 = of the LORD
+s 2 = Direct-object marker.
+t and = BSB coordinates the guards and people explicitly.
+
+@ 11:14
+HE: וַתֵּ֡רֶא וְהִנֵּ֣ה הַמֶּלֶךְ֩ עֹמֵ֨ד עַֽל־הָעַמּ֜וּד כַּמִּשְׁפָּ֗ט וְהַשָּׂרִ֤ים וְהַחֲצֹֽצְרוֹת֙ אֶל־הַמֶּ֔לֶךְ וְכָל־עַ֤ם הָאָ֙רֶץ֙ שָׂמֵ֔חַ וְתֹקֵ֖עַ בַּחֲצֹֽצְר֑וֹת וַתִּקְרַ֤ע עֲתַלְיָה֙ אֶת־בְּגָדֶ֔יהָ וַתִּקְרָ֖א קֶ֥שֶׁר קָֽשֶׁר׃
+TOK: 0:וַתֵּ֡רֶא 1:וְהִנֵּ֣ה 2:הַמֶּלֶךְ֩ 3:עֹמֵ֨ד 4:עַֽל־ 5:הָעַמּ֜וּד 6:כַּמִּשְׁפָּ֗ט 7:וְהַשָּׂרִ֤ים 8:וְהַחֲצֹֽצְרוֹת֙ 9:אֶל־ 10:הַמֶּ֔לֶךְ 11:וְכָל־ 12:עַ֤ם 13:הָאָ֙רֶץ֙ 14:שָׂמֵ֔חַ 15:וְתֹקֵ֖עַ 16:בַּחֲצֹֽצְר֑וֹת 17:וַתִּקְרַ֤ע 18:עֲתַלְיָה֙ 19:אֶת־ 20:בְּגָדֶ֔יהָ 21:וַתִּקְרָ֖א 22:קֶ֥שֶׁר 23:קָֽשֶׁר׃
+EN: And she looked out and#0 saw the#0 king#0 standing by the#1 pillar, according to the#2 custom. The officers and#1 trumpeters were#0 beside the#3 king#1, and#2 all the#4 people of the#5 land were#1 rejoicing and#3 blowing trumpets.  Then Athaliah tore her clothes and#4 screamed, “Treason#0! Treason#1!”
+g 2 = the#0 king
+g 3 = standing
+g 4 = by
+g 5 = the#1 pillar
+g 6 = according to the custom
+g 7 = The officers
+g 8 = and#1 trumpeters
+g 10 = the#3 king
+g 11 = and#2 all
+g 12 = the#4 people
+g 13 = of the land
+g 15 = and#3 blowing
+g 16 = trumpets
+g 17 = Then + tore
+g 18 = Athaliah
+g 20 = her clothes
+g 21 = and#4 screamed
+g 22 = Treason#0
+g 23 = Treason#1
+g 0 = And she looked out + saw
+g 1 = and#0
+g 9 = beside
+g 14 = were#1 rejoicing
+s 19 = Direct-object marker.
+t were#0 = BSB supplies the copula for the officers and trumpeters.
+
+@ 11:15
+HE: וַיְצַו֩ יְהוֹיָדָ֨ע הַכֹּהֵ֜ן אֶת־שָׂרֵ֥י המיאות׀ פְּקֻדֵ֣י הַחַ֗יִל וַיֹּ֤אמֶר אֲלֵיהֶם֙ הוֹצִ֤יאוּ אֹתָהּ֙ אֶל־מִבֵּ֣ית לַשְּׂדֵרֹ֔ת וְהַבָּ֥א אַחֲרֶ֖יהָ הָמֵ֣ת בֶּחָ֑רֶב כִּ֚י אָמַ֣ר הַכֹּהֵ֔ן אַל־תּוּמַ֖ת בֵּ֥ית יְהוָֽה׃
+TOK: 0:וַיְצַו֩ 1:יְהוֹיָדָ֨ע 2:הַכֹּהֵ֜ן 3:אֶת־ 4:שָׂרֵ֥י 5:המיאות׀ 6:פְּקֻדֵ֣י 7:הַחַ֗יִל 8:וַיֹּ֤אמֶר 9:אֲלֵיהֶם֙ 10:הוֹצִ֤יאוּ 11:אֹתָהּ֙ 12:אֶל־ 13:מִבֵּ֣ית 14:לַשְּׂדֵרֹ֔ת 15:וְהַבָּ֥א 16:אַחֲרֶ֖יהָ 17:הָמֵ֣ת 18:בֶּחָ֑רֶב 19:כִּ֚י 20:אָמַ֣ר 21:הַכֹּהֵ֔ן 22:אַל־ 23:תּוּמַ֖ת 24:בֵּ֥ית 25:יְהוָֽה׃
+EN: And Jehoiada the#0 priest#0 ordered the#1 commanders of#0 hundreds in#0 charge of#1 the#2 army, “Bring her#0 out between the#3 ranks, and put#0 to#0 the#4 sword anyone who follows her#1.” For the#5 priest#1 had said, “She must not be put#1 to#1 death in#1 the#6 house of#2 the#7 LORD.”
+g 0 = And + ordered
+g 1 = Jehoiada
+g 2 = the#0 priest
+g 4 = the#1 commanders
+g 5 = of#0 hundreds
+g 6 = in#0 charge of
+g 7 = the#2 army
+g 15 = anyone who follows
+g 16 = her#1
+g 18 = the#4 sword
+g 19 = For
+g 20 = had said
+g 21 = the#5 priest
+g 25 = of#2 the LORD
+g 10 = Bring + out
+g 11 = her#0
+g 14 = between the ranks
+g 17 = put#0 to
+g 22 = must not
+g 23 = She + be put to death
+g 24 = in#1 the house
+s 3 = Direct-object marker.
+s 8 9 = The quotation is already introduced by ordered.
+s 12 13 = The inside-to-outside expression is conveyed by out and the destination phrase.
+t and = BSB coordinates the two commands.
+
+@ 11:16
+HE: וַיָּשִׂ֤מוּ לָהּ֙ יָדַ֔יִם וַתָּב֛וֹא דֶּֽרֶךְ־מְב֥וֹא הַסּוּסִ֖ים בֵּ֣ית הַמֶּ֑לֶךְ וַתּוּמַ֖ת שָֽׁם׃
+TOK: 0:וַיָּשִׂ֤מוּ 1:לָהּ֙ 2:יָדַ֔יִם 3:וַתָּב֛וֹא 4:דֶּֽרֶךְ־ 5:מְב֥וֹא 6:הַסּוּסִ֖ים 7:בֵּ֣ית 8:הַמֶּ֑לֶךְ 9:וַתּוּמַ֖ת 10:שָֽׁם׃
+EN: So they seized Athaliah as she#0 reached the#0 horses’ entrance to#0 the#1 palace grounds, and there she#1 was put to#1 death.
+g 3 = as she reached
+g 6 = the#0 horses
+g 0 2 = So they seized
+s 1 = BSB makes the feminine referent of the prepositional suffix explicit.
+g 4 5 = entrance
+g 7 8 = to#0 the palace grounds
+g 9 = and + she#1 was put to death
+g 10 = there
+t Athaliah = BSB names the referent of the prepositional suffix.
+
+@ 11:17
+HE: וַיִּכְרֹ֨ת יְהוֹיָדָ֜ע אֶֽת־הַבְּרִ֗ית בֵּ֤ין יְהוָה֙ וּבֵ֤ין הַמֶּ֙לֶךְ֙ וּבֵ֣ין הָעָ֔ם לִהְי֥וֹת לְעָ֖ם לַֽיהוָ֑ה וּבֵ֥ין הַמֶּ֖לֶךְ וּבֵ֥ין הָעָֽם׃
+TOK: 0:וַיִּכְרֹ֨ת 1:יְהוֹיָדָ֜ע 2:אֶֽת־ 3:הַבְּרִ֗ית 4:בֵּ֤ין 5:יְהוָה֙ 6:וּבֵ֤ין 7:הַמֶּ֙לֶךְ֙ 8:וּבֵ֣ין 9:הָעָ֔ם 10:לִהְי֥וֹת 11:לְעָ֖ם 12:לַֽיהוָ֑ה 13:וּבֵ֥ין 14:הַמֶּ֖לֶךְ 15:וּבֵ֥ין 16:הָעָֽם׃
+EN: Then Jehoiada made#0 a#0 covenant#0 between#0 the#0 LORD and#0 the#1 king#0 and#1 the#2 people#0 that they would be the#3 LORD’s people#1. He also made#1 a#1 covenant#1 between#1 the#4 king#1 and#2 the#5 people#2.
+g 1 = Jehoiada
+g 4 = between#0
+g 5 = the#0 LORD
+g 6 = and#0
+g 7 = the#1 king
+g 8 = and#1
+g 9 = the#2 people
+g 10 = that they would be
+g 11 = people#1
+g 12 = the#3 LORD’s
+g 14 = the#4 king
+g 15 = and#2
+g 16 = the#5 people
+g 0 = Then + made#0 + made#1
+g 3 = a#0 covenant + a#1 covenant
+g 13 = also + between#1
+s 2 = Direct-object marker.
+t He = BSB supplies the subject in the restatement.
+
+@ 11:18
+HE: וַיָּבֹ֣אוּ כָל־עַם֩ הָאָ֨רֶץ בֵּית־הַבַּ֜עַל וַֽיִּתְּצֻ֗הוּ אֶת־מזבחתו וְאֶת־צְלָמָיו֙ שִׁבְּר֣וּ הֵיטֵ֔ב וְאֵ֗ת מַתָּן֙ כֹּהֵ֣ן הַבַּ֔עַל הָרְג֖וּ לִפְנֵ֣י הַֽמִּזְבְּח֑וֹת וַיָּ֧שֶׂם הַכֹּהֵ֛ן פְּקֻדּ֖וֹת עַל־בֵּ֥ית יְהוָֽה׃
+TOK: 0:וַיָּבֹ֣אוּ 1:כָל־ 2:עַם֩ 3:הָאָ֨רֶץ 4:בֵּית־ 5:הַבַּ֜עַל 6:וַֽיִּתְּצֻ֗הוּ 7:אֶת־ 8:מזבחתו 9:וְאֶת־ 10:צְלָמָיו֙ 11:שִׁבְּר֣וּ 12:הֵיטֵ֔ב 13:וְאֵ֗ת 14:מַתָּן֙ 15:כֹּהֵ֣ן 16:הַבַּ֔עַל 17:הָרְג֖וּ 18:לִפְנֵ֣י 19:הַֽמִּזְבְּח֑וֹת 20:וַיָּ֧שֶׂם 21:הַכֹּהֵ֛ן 22:פְּקֻדּ֖וֹת 23:עַל־ 24:בֵּ֥ית 25:יְהוָֽה׃
+EN: So all the#0 people of#0 the#1 land went to#0 the#2 temple of#1 Baal#0 and#0 tore it down. They smashed the#3 altars#0 and#1 idols to#1 pieces, and#2 they killed Mattan the#4 priest#0 of#2 Baal#1 in front of#3 the#5 altars#1.  And Jehoiada the#6 priest#1 posted guards for the#7 house of#4 the#8 LORD.
+g 0 = So + went
+g 1 = all
+g 2 = the#0 people
+g 3 = of#0 the land
+g 4 = to#0 the temple
+g 5 = of#1 Baal
+g 6 = and#0 tore it down
+g 9 = and#1
+g 10 = idols
+g 14 = Mattan
+g 15 = the#4 priest
+g 16 = of#2 Baal
+g 18 = in front of
+g 19 = the#5 altars
+g 20 = And + posted
+g 22 = guards
+g 23 = for
+g 24 = the#7 house
+g 25 = of#4 the LORD
+g 8 = the#3 altars
+g 11 = They smashed
+g 12 = to#1 pieces
+g 13 = and#2
+g 17 = they killed
+g 21 = the#6 priest
+s 7 = Direct-object marker.
+t Jehoiada = BSB names the priest from context.
+
+@ 11:19
+HE: וַיִּקַּ֣ח אֶת־שָׂרֵ֣י הַ֠מֵּאוֹת וְאֶת־הַכָּרִ֨י וְאֶת־הָרָצִ֜ים וְאֵ֣ת׀ כָּל־עַ֣ם הָאָ֗רֶץ וַיֹּרִ֤ידוּ אֶת־הַמֶּ֙לֶךְ֙ מִבֵּ֣ית יְהוָ֔ה וַיָּב֛וֹאוּ דֶּֽרֶך־שַׁ֥עַר הָרָצִ֖ים בֵּ֣ית הַמֶּ֑לֶךְ וַיֵּ֖שֶׁב עַל־כִּסֵּ֥א הַמְּלָכִֽים׃
+TOK: 0:וַיִּקַּ֣ח 1:אֶת־ 2:שָׂרֵ֣י 3:הַ֠מֵּאוֹת 4:וְאֶת־ 5:הַכָּרִ֨י 6:וְאֶת־ 7:הָרָצִ֜ים 8:וְאֵ֣ת׀ 9:כָּל־ 10:עַ֣ם 11:הָאָ֗רֶץ 12:וַיֹּרִ֤ידוּ 13:אֶת־ 14:הַמֶּ֙לֶךְ֙ 15:מִבֵּ֣ית 16:יְהוָ֔ה 17:וַיָּב֛וֹאוּ 18:דֶּֽרֶך־ 19:שַׁ֥עַר 20:הָרָצִ֖ים 21:בֵּ֣ית 22:הַמֶּ֑לֶךְ 23:וַיֵּ֖שֶׁב 24:עַל־ 25:כִּסֵּ֥א 26:הַמְּלָכִֽים׃
+EN: He took#0 with him the#0 commanders of#0 hundreds, the#1 Carites, the#2 guards, and#0 all the#3 people of#1 the#4 land, and#1 they brought the#5 king down from the#6 house of#2 the#7 LORD and#2 entered the#8 royal#0 palace by way of#3 the#9 Gate of#4 the#10 Guards.  Then Joash took#1 his seat on the#11 royal#1 throne,
+g 2 = the#0 commanders
+g 3 = of#0 hundreds
+g 5 = the#1 Carites
+g 7 = the#2 guards
+g 8 = and#0
+g 9 = all
+g 10 = the#3 people
+g 11 = of#1 the land
+g 15 = from the house
+g 16 = of#2 the LORD
+g 17 = and#2 entered
+g 18 = by way
+g 19 = of#3 the Gate
+g 20 = of#4 the Guards
+g 21 = palace
+g 22 = the#8 royal
+g 23 = Then + took#1 his seat
+g 24 = on
+g 25 = throne
+g 26 = the#11 royal
+g 0 = He took
+g 12 = and#1 they brought + down
+g 14 = the#5 king
+s 1 4 6 13 = Direct-object markers.
+t with him = BSB supplies the accompaniment expression.
+t Joash = BSB names the subject of the seating from context.
+
+@ 11:20
+HE: וַיִּשְׂמַ֥ח כָּל־עַם־הָאָ֖רֶץ וְהָעִ֣יר שָׁקָ֑טָה וְאֶת־עֲתַלְיָ֛הוּ הֵמִ֥יתוּ בַחֶ֖רֶב בֵּ֥ית מלך׃
+TOK: 0:וַיִּשְׂמַ֥ח 1:כָּל־ 2:עַם־ 3:הָאָ֖רֶץ 4:וְהָעִ֣יר 5:שָׁקָ֑טָה 6:וְאֶת־ 7:עֲתַלְיָ֛הוּ 8:הֵמִ֥יתוּ 9:בַחֶ֖רֶב 10:בֵּ֥ית 11:מלך׃
+EN: and all the#0 people of the#1 land rejoiced. And the#2 city was quiet, because Athaliah had been put to the#3 sword at the#4 royal palace.
+g 0 = and + rejoiced
+g 1 = all
+g 2 = the#0 people
+g 3 = of the land
+g 4 = And the city
+g 5 = was quiet
+g 8 = had been put to
+g 9 = the#3 sword
+g 7 = Athaliah
+g 10 = at + palace
+g 11 = the#4 royal
+s 6 = The conjunctive object marker is conveyed by the causal recast.
+t because = BSB supplies the causal connective.
+
+@ 11:21
+HE: בֶּן־שֶׁ֥בַע שָׁנִ֖ים יְהוֹאָ֥שׁ בְּמָלְכֽוֹ׃
+TOK: 0:בֶּן־ 1:שֶׁ֥בַע 2:שָׁנִ֖ים 3:יְהוֹאָ֥שׁ 4:בְּמָלְכֽוֹ׃
+EN: Joash was seven years old when he became king.
+g 3 = Joash
+g 4 = when he became king
+g 0 = old
+g 1 = seven
+g 2 = years
+t was = BSB supplies the age copula.

@@ -1,0 +1,551 @@
+# Old Testament BSB review: Daniel 8
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 8:1
+HE: בִּשְׁנַ֣ת שָׁל֔וֹשׁ לְמַלְכ֖וּת בֵּלְאשַׁצַּ֣ר הַמֶּ֑לֶךְ חָז֞וֹן נִרְאָ֤ה אֵלַי֙ אֲנִ֣י דָנִיֵּ֔אל אַחֲרֵ֛י הַנִּרְאָ֥ה אֵלַ֖י בַּתְּחִלָּֽה׃
+TOK: 0:בִּשְׁנַ֣ת 1:שָׁל֔וֹשׁ 2:לְמַלְכ֖וּת 3:בֵּלְאשַׁצַּ֣ר 4:הַמֶּ֑לֶךְ 5:חָז֞וֹן 6:נִרְאָ֤ה 7:אֵלַי֙ 8:אֲנִ֣י 9:דָנִיֵּ֔אל 10:אַחֲרֵ֛י 11:הַנִּרְאָ֥ה 12:אֵלַ֖י 13:בַּתְּחִלָּֽה׃
+EN: In the#0 third year of#0 the#1 reign of#1 King Belshazzar, a vision appeared#0 to#0 me#0, Daniel, subsequent to#1 the#2 one that had appeared#1 to#2 me#1 earlier.
+g 0 = In + year
+g 1 = the#0 third
+g 2 = of#0 the reign
+g 3 = Belshazzar
+g 4 = of#1 King
+g 5 = a vision
+g 6 = appeared#0
+g 7 = to#0 me
+g 9 = Daniel
+g 12 = to#2 me
+g 13 = earlier
+s 8 = Hebrew restates the recipient with an independent first-person pronoun before Daniel. BSB has already stated me and gives the name in apposition.
+g 10 = subsequent to
+g 11 = the one that had appeared
+
+@ 8:2
+HE: וָֽאֶרְאֶה֮ בֶּחָזוֹן֒ וַיְהִי֙ בִּרְאֹתִ֔י וַאֲנִי֙ בְּשׁוּשַׁ֣ן הַבִּירָ֔ה אֲשֶׁ֖ר בְּעֵילָ֣ם הַמְּדִינָ֑ה וָאֶרְאֶה֙ בֶּֽחָז֔וֹן וַאֲנִ֥י הָיִ֖יתִי עַל־אוּבַ֥ל אוּלָֽי׃
+TOK: 0:וָֽאֶרְאֶה֮ 1:בֶּחָזוֹן֒ 2:וַיְהִי֙ 3:בִּרְאֹתִ֔י 4:וַאֲנִי֙ 5:בְּשׁוּשַׁ֣ן 6:הַבִּירָ֔ה 7:אֲשֶׁ֖ר 8:בְּעֵילָ֣ם 9:הַמְּדִינָ֑ה 10:וָאֶרְאֶה֙ 11:בֶּֽחָז֔וֹן 12:וַאֲנִ֥י 13:הָיִ֖יתִי 14:עַל־ 15:אוּבַ֥ל 16:אוּלָֽי׃
+EN: And in#0 the#0 vision#0 I#0 saw#0 myself in#1 the#1 citadel of#0 Susa, in#2 the#2 province of#1 Elam. I#1 saw#1 in#3 the#3 vision#1 that I#2 was beside the#4 Ulai Canal.
+g 0 = And + I#0 saw
+g 1 = in#0 the vision
+g 4 = myself
+g 5 = of#0 Susa
+g 6 = in#1 the citadel
+g 8 = of#1 Elam
+g 9 = in#2 the province
+g 10 = I#1 saw
+g 11 = in#3 the vision
+g 13 = was
+g 14 = beside
+g 15 = Canal
+g 16 = the#4 Ulai
+s 2 = The Hebrew frames the first perception with a discourse verb. BSB begins directly by reporting the vision.
+s 3 = The Hebrew repeats seeing in the introductory clause. BSB gives the first seeing phrase only once.
+s 7 = BSB expands the geographical description of Susa with a direct locative expression instead of a separate relative.
+g 12 = I#2
+t that = BSB supplies a complement marker for the second act of seeing in the vision.
+
+@ 8:3
+HE: וָאֶשָּׂ֤א עֵינַי֙ וָאֶרְאֶ֔ה וְהִנֵּ֣ה׀ אַ֣יִל אֶחָ֗ד עֹמֵ֛ד לִפְנֵ֥י הָאֻבָ֖ל וְל֣וֹ קְרָנָ֑יִם וְהַקְּרָנַ֣יִם גְּבֹה֗וֹת וְהָאַחַת֙ גְּבֹהָ֣ה מִן־הַשֵּׁנִ֔ית וְהַ֨גְּבֹהָ֔ה עֹלָ֖ה בָּאַחֲרֹנָֽה׃
+TOK: 0:וָאֶשָּׂ֤א 1:עֵינַי֙ 2:וָאֶרְאֶ֔ה 3:וְהִנֵּ֣ה׀ 4:אַ֣יִל 5:אֶחָ֗ד 6:עֹמֵ֛ד 7:לִפְנֵ֥י 8:הָאֻבָ֖ל 9:וְל֣וֹ 10:קְרָנָ֑יִם 11:וְהַקְּרָנַ֣יִם 12:גְּבֹה֗וֹת 13:וְהָאַחַת֙ 14:גְּבֹהָ֣ה 15:מִן־ 16:הַשֵּׁנִ֔ית 17:וְהַ֨גְּבֹהָ֔ה 18:עֹלָ֖ה 19:בָּאַחֲרֹנָֽה׃
+EN: Then I lifted up#0 my eyes and#0 saw a ram with two horns#0 standing beside the#0 canal. The horns#1 were long, but one#0 was longer#0 than the#1 other, and#1 the#2 longer#1 one#1 grew up#1 later.
+g 0 = Then I lifted up
+g 1 = my eyes
+g 2 = and#0 saw
+g 6 = standing
+g 7 = beside
+g 8 = the#0 canal
+g 9 = with
+g 10 = two horns
+g 11 = The horns
+g 12 = long
+g 13 = but one
+g 14 = longer#0
+g 15 = than
+g 16 = the#1 other
+g 19 = later
+s 3 = Hebrew draws attention to the ram with an interjection. BSB proceeds directly to what Daniel saw.
+g 4 = ram
+g 5 = a
+t were = BSB supplies the copula in the description of both horns.
+t was = BSB supplies the copula in the comparison of their length.
+g 17 = and#1 the longer one
+g 18 = grew up
+
+@ 8:4
+HE: רָאִ֣יתִי אֶת־הָאַ֡יִל מְנַגֵּחַ֩ יָ֨מָּה וְצָפ֜וֹנָה וָנֶ֗גְבָּה וְכָל־חַיּוֹת֙ לֹֽא־יַֽעַמְד֣וּ לְפָנָ֔יו וְאֵ֥ין מַצִּ֖יל מִיָּד֑וֹ וְעָשָׂ֥ה כִרְצֹנ֖וֹ וְהִגְדִּֽיל׃
+TOK: 0:רָאִ֣יתִי 1:אֶת־ 2:הָאַ֡יִל 3:מְנַגֵּחַ֩ 4:יָ֨מָּה 5:וְצָפ֜וֹנָה 6:וָנֶ֗גְבָּה 7:וְכָל־ 8:חַיּוֹת֙ 9:לֹֽא־ 10:יַֽעַמְד֣וּ 11:לְפָנָ֔יו 12:וְאֵ֥ין 13:מַצִּ֖יל 14:מִיָּד֑וֹ 15:וְעָשָׂ֥ה 16:כִרְצֹנ֖וֹ 17:וְהִגְדִּֽיל׃
+EN: I saw the#0 ram charging toward the#1 west and#0 the#2 north and#1 the#3 south. No animal could stand against him, and#2 there was no deliverance from his power. He did as he pleased and#3 became great.
+g 0 = I saw
+g 2 = the#0 ram
+g 3 = charging
+g 4 = toward the west
+g 5 = and#0 the north
+g 6 = and#1 the south
+g 8 = animal
+g 10 = could stand
+g 11 = against him
+g 12 = and#2 there was no
+g 13 = deliverance
+g 14 = from his power
+g 15 = He did
+g 16 = as he pleased
+g 17 = and#3 became great
+s 1 = Hebrew marks the ram as a definite direct object. BSB places the noun after saw.
+s 7 = The Hebrew gives all the animals under the scope of the negative. The BSB states this as “No animal.”
+g 9 = No
+
+@ 8:5
+HE: וַאֲנִ֣י׀ הָיִ֣יתִי מֵבִ֗ין וְהִנֵּ֤ה צְפִיר־הָֽעִזִּים֙ בָּ֤א מִן־הַֽמַּעֲרָב֙ עַל־פְּנֵ֣י כָל־הָאָ֔רֶץ וְאֵ֥ין נוֹגֵ֖עַ בָּאָ֑רֶץ וְהַ֨צָּפִ֔יר קֶ֥רֶן חָז֖וּת בֵּ֥ין עֵינָֽיו׃
+TOK: 0:וַאֲנִ֣י׀ 1:הָיִ֣יתִי 2:מֵבִ֗ין 3:וְהִנֵּ֤ה 4:צְפִיר־ 5:הָֽעִזִּים֙ 6:בָּ֤א 7:מִן־ 8:הַֽמַּעֲרָב֙ 9:עַל־ 10:פְּנֵ֣י 11:כָל־ 12:הָאָ֔רֶץ 13:וְאֵ֥ין 14:נוֹגֵ֖עַ 15:בָּאָ֑רֶץ 16:וְהַ֨צָּפִ֔יר 17:קֶ֥רֶן 18:חָז֖וּת 19:בֵּ֥ין 20:עֵינָֽיו׃
+EN: As I was contemplating all this, suddenly a#0 goat with a#1 prominent horn between his eyes came out of#0 the#0 west, crossing the#1 surface of#1 the#2 entire earth without touching the#3 ground.
+g 0 = As I
+g 1 = was
+g 3 = suddenly
+g 6 = came
+g 7 = out of
+g 8 = the#0 west
+g 9 = crossing
+g 10 = the#1 surface
+g 13 = without
+g 14 = touching
+g 15 = the#3 ground
+g 19 = between
+g 20 = his eyes
+g 2 = contemplating
+t all this = BSB identifies the matters Daniel considered. Hebrew uses the considering verb by itself.
+g 4 5 = a#0 goat
+g 11 = entire
+g 12 = of#1 the + earth
+s 16 = BSB makes the horn clause a description of the first stated goat. Hebrew repeats the animal as the subject.
+g 17 = with a + horn
+g 18 = prominent
+
+@ 8:6
+HE: וַיָּבֹ֗א עַד־הָאַ֙יִל֙ בַּ֣עַל הַקְּרָנַ֔יִם אֲשֶׁ֣ר רָאִ֔יתִי עֹמֵ֖ד לִפְנֵ֣י הָאֻבָ֑ל וַיָּ֥רָץ אֵלָ֖יו בַּחֲמַ֥ת כֹּחֽוֹ׃
+TOK: 0:וַיָּבֹ֗א 1:עַד־ 2:הָאַ֙יִל֙ 3:בַּ֣עַל 4:הַקְּרָנַ֔יִם 5:אֲשֶׁ֣ר 6:רָאִ֔יתִי 7:עֹמֵ֖ד 8:לִפְנֵ֣י 9:הָאֻבָ֑ל 10:וַיָּ֥רָץ 11:אֵלָ֖יו 12:בַּחֲמַ֥ת 13:כֹּחֽוֹ׃
+EN: He came toward the#0 two-horned ram I had seen standing beside the#1 canal and rushed at him with furious power.
+g 0 = He came
+g 1 = toward
+g 2 = ram
+g 6 = I had seen
+g 7 = standing
+g 8 = beside
+g 9 = the#1 canal
+g 10 = and rushed
+g 11 = at him
+g 12 = with furious
+g 13 = power
+g 3 4 = the#0 two-horned
+s 5 = BSB uses a contact relative after ram, without that.
+
+@ 8:7
+HE: וּרְאִיתִ֞יו מַגִּ֣יעַ׀ אֵ֣צֶל הָאַ֗יְל וַיִּתְמַרְמַ֤ר אֵלָיו֙ וַיַּ֣ךְ אֶת־הָאַ֗יִל וַיְשַׁבֵּר֙ אֶת־שְׁתֵּ֣י קְרָנָ֔יו וְלֹא־הָ֥יָה כֹ֛חַ בָּאַ֖יִל לַעֲמֹ֣ד לְפָנָ֑יו וַיַּשְׁלִיכֵ֤הוּ אַ֙רְצָה֙ וַֽיִּרְמְסֵ֔הוּ וְלֹא־הָיָ֥ה מַצִּ֛יל לָאַ֖יִל מִיָּדֽוֹ׃
+TOK: 0:וּרְאִיתִ֞יו 1:מַגִּ֣יעַ׀ 2:אֵ֣צֶל 3:הָאַ֗יְל 4:וַיִּתְמַרְמַ֤ר 5:אֵלָיו֙ 6:וַיַּ֣ךְ 7:אֶת־ 8:הָאַ֗יִל 9:וַיְשַׁבֵּר֙ 10:אֶת־ 11:שְׁתֵּ֣י 12:קְרָנָ֔יו 13:וְלֹא־ 14:הָ֥יָה 15:כֹ֛חַ 16:בָּאַ֖יִל 17:לַעֲמֹ֣ד 18:לְפָנָ֑יו 19:וַיַּשְׁלִיכֵ֤הוּ 20:אַ֙רְצָה֙ 21:וַֽיִּרְמְסֵ֔הוּ 22:וְלֹא־ 23:הָיָ֥ה 24:מַצִּ֛יל 25:לָאַ֖יִל 26:מִיָּדֽוֹ׃
+EN: I saw him#0 approach the#0 ram#0 in a rage against#0 him#1, and#0 he struck the#1 ram#1 and#1 shattered his#0 two horns. The ram#2 was powerless to#0 stand against#1 him#2, and#2 the#2 goat threw him#3 to#1 the#3 ground and#3 trampled him#4, and#4 no one could deliver the#4 ram#3 from his#1 power.
+g 0 = I saw him
+g 1 = approach
+g 3 = the#0 ram
+g 4 = in a rage
+g 5 = against#0 him
+g 6 = and#0 he struck
+g 8 = the#1 ram
+g 9 = and#1 shattered
+g 11 = two
+g 12 = his#0 + horns
+g 14 = was
+g 16 = The ram
+g 17 = to#0 stand
+g 18 = against#1 him
+g 20 = to#1 the ground
+g 21 = and#3 trampled him
+g 25 = the#4 ram
+g 26 = from his power
+s 2 = Hebrew marks the direction of reaching the ram. English approach takes the ram as a direct object.
+s 7 = Hebrew marks the ram as the definite object of striking.
+s 10 = Hebrew marks the two horns as the definite object of shattering.
+g 13 15 = powerless
+g 19 = and#2 + threw him
+t the#2 goat = BSB names the subject of throwing. The Hebrew subject is implicit in the verb.
+g 22 = and#4 no
+s 23 = The negative existential construction is compressed into no one. Its written being verb is implicit.
+g 24 = one could deliver
+
+@ 8:8
+HE: וּצְפִ֥יר הָעִזִּ֖ים הִגְדִּ֣יל עַד־מְאֹ֑ד וּכְעָצְמ֗וֹ נִשְׁבְּרָה֙ הַקֶּ֣רֶן הַגְּדוֹלָ֔ה וַֽתַּעֲלֶ֜נָה חָז֤וּת אַרְבַּע֙ תַּחְתֶּ֔יהָ לְאַרְבַּ֖ע רוּח֥וֹת הַשָּׁמָֽיִם׃
+TOK: 0:וּצְפִ֥יר 1:הָעִזִּ֖ים 2:הִגְדִּ֣יל 3:עַד־ 4:מְאֹ֑ד 5:וּכְעָצְמ֗וֹ 6:נִשְׁבְּרָה֙ 7:הַקֶּ֣רֶן 8:הַגְּדוֹלָ֔ה 9:וַֽתַּעֲלֶ֜נָה 10:חָז֤וּת 11:אַרְבַּע֙ 12:תַּחְתֶּ֔יהָ 13:לְאַרְבַּ֖ע 14:רוּח֥וֹת 15:הַשָּׁמָֽיִם׃
+EN: Thus the#0 goat became very great, but at the#1 height of#0 his#0 power, his#1 large horn was broken off, and four#0 prominent horns came up in its place, pointing toward the#2 four#1 winds of#1 heaven.
+g 4 = very
+g 5 = but at the height of his power
+g 6 = was broken off
+g 7 = horn
+g 8 = his#1 large
+g 10 = prominent
+g 11 = four#0
+g 12 = in its place
+g 14 = winds
+g 15 = of#1 heaven
+g 0 1 = Thus the goat
+g 2 = became + great
+s 3 = The Hebrew extent preposition qualifies the following adverb. BSB makes it very great.
+g 9 = and + came up
+t horns = BSB names what came up. Hebrew identifies them through the feminine number and the already mentioned horn.
+g 13 = toward the four
+t pointing = BSB specifies the direction as that of the horns' pointing. Hebrew gives only the directed phrase.
+
+@ 8:9
+HE: וּמִן־הָאַחַ֣ת מֵהֶ֔ם יָצָ֥א קֶֽרֶן־אַחַ֖ת מִצְּעִירָ֑ה וַתִּגְדַּל־יֶ֛תֶר אֶל־הַנֶּ֥גֶב וְאֶל־הַמִּזְרָ֖ח וְאֶל־הַצֶּֽבִי׃
+TOK: 0:וּמִן־ 1:הָאַחַ֣ת 2:מֵהֶ֔ם 3:יָצָ֥א 4:קֶֽרֶן־ 5:אַחַ֖ת 6:מִצְּעִירָ֑ה 7:וַתִּגְדַּל־ 8:יֶ֛תֶר 9:אֶל־ 10:הַנֶּ֥גֶב 11:וְאֶל־ 12:הַמִּזְרָ֖ח 13:וְאֶל־ 14:הַצֶּֽבִי׃
+EN: From one of these horns a little horn emerged and#0 grew extensively toward#0 the#0 south and#1 the#1 east and#2 toward#1 the#2 Beautiful Land.
+g 0 = From
+g 1 = one
+g 3 = emerged
+g 4 = horn
+g 5 = a
+g 6 = little
+g 7 = and#0 grew
+g 8 = extensively
+g 9 = toward#0
+g 10 = the#0 south
+g 2 = of these
+t horns = BSB names the group referred to by the written plural pronoun.
+g 11 = and#1
+g 12 = the#1 east
+g 13 = and#2 toward
+g 14 = the#2 Beautiful
+t Land = BSB identifies the object of the geographical expression. Hebrew has beauty or splendor without the destination noun.
+
+@ 8:10
+HE: וַתִּגְדַּ֖ל עַד־צְבָ֣א הַשָּׁמָ֑יִם וַתַּפֵּ֥ל אַ֛רְצָה מִן־הַצָּבָ֥א וּמִן־הַכּוֹכָבִ֖ים וַֽתִּרְמְסֵֽם׃
+TOK: 0:וַתִּגְדַּ֖ל 1:עַד־ 2:צְבָ֣א 3:הַשָּׁמָ֑יִם 4:וַתַּפֵּ֥ל 5:אַ֛רְצָה 6:מִן־ 7:הַצָּבָ֥א 8:וּמִן־ 9:הַכּוֹכָבִ֖ים 10:וַֽתִּרְמְסֵֽם׃
+EN: It grew as#0 high as#1 the#0 host#0 of#0 heaven, and#0 it cast down some#0 of#1 the#1 host#1 and#1 some#1 of#2 the#2 stars to the#3 earth, and#2 trampled them.
+g 2 = the#0 host
+g 3 = of#0 heaven
+g 4 = and#0 it cast down
+g 5 = to the earth
+g 6 = some#0 of
+g 7 = the#1 host
+g 10 = and#2 trampled them
+g 0 = It grew
+g 1 = as high as
+g 8 = and#1 some of
+g 9 = the#2 stars
+
+@ 8:11
+HE: וְעַ֥ד שַֽׂר־הַצָּבָ֖א הִגְדִּ֑יל וּמִמֶּ֙נּוּ֙ הרים הַתָּמִ֔יד וְהֻשְׁלַ֖ךְ מְכ֥וֹן מִקְדָּשֽׁוֹ׃
+TOK: 0:וְעַ֥ד 1:שַֽׂר־ 2:הַצָּבָ֖א 3:הִגְדִּ֑יל 4:וּמִמֶּ֙נּוּ֙ 5:הרים 6:הַתָּמִ֔יד 7:וְהֻשְׁלַ֖ךְ 8:מְכ֥וֹן 9:מִקְדָּשֽׁוֹ׃
+EN: It magnified itself, even to the#0 Prince of#0 the#1 host; it removed His#0 daily sacrifice and overthrew the#2 place of#1 His#1 sanctuary.
+g 0 = even to
+g 1 = the#0 Prince
+g 2 = of#0 the host
+g 3 = It magnified itself
+g 5 = it removed
+g 7 = and overthrew
+g 8 = the#2 place
+g 9 = of#1 His sanctuary
+g 4 = His#0
+g 6 = daily sacrifice
+
+@ 8:12
+HE: וְצָבָ֛א תִּנָּתֵ֥ן עַל־הַתָּמִ֖יד בְּפָ֑שַׁע וְתַשְׁלֵ֤ךְ אֱמֶת֙ אַ֔רְצָה וְעָשְׂתָ֖ה וְהִצְלִֽיחָה׃
+TOK: 0:וְצָבָ֛א 1:תִּנָּתֵ֥ן 2:עַל־ 3:הַתָּמִ֖יד 4:בְּפָ֑שַׁע 5:וְתַשְׁלֵ֤ךְ 6:אֱמֶת֙ 7:אַ֔רְצָה 8:וְעָשְׂתָ֖ה 9:וְהִצְלִֽיחָה׃
+EN: And in#0 the#0 rebellion, the#1 host and#0 the#2 daily sacrifice were given over to#0 the#3 horn, and#1 it#0 flung truth to#1 the#4 ground and#2 prospered in#1 whatever it#1 did.
+g 1 = were given over
+g 3 = the#2 daily sacrifice
+g 5 = and#1 it flung
+g 6 = truth
+g 7 = to#1 the ground
+g 9 = and#2 prospered
+g 0 = And + the#1 host
+g 2 = and#0
+g 4 = in#0 the rebellion
+g 8 = it#1 did
+t in#1 whatever = English makes the action a dependent phrase modifying prospered. Hebrew gives its own coordinated verb.
+t to#0 the horn = BSB identifies the indirect recipient implied in the giving over. The source does not name the horn here.
+
+@ 8:13
+HE: וָאֶשְׁמְעָ֥ה אֶֽחָד־קָד֖וֹשׁ מְדַבֵּ֑ר וַיֹּאמֶר֩ אֶחָ֨ד קָד֜וֹשׁ לַפַּֽלְמוֹנִ֣י הַֽמְדַבֵּ֗ר עַד־מָתַ֞י הֶחָז֤וֹן הַתָּמִיד֙ וְהַפֶּ֣שַׁע שֹׁמֵ֔ם תֵּ֛ת וְקֹ֥דֶשׁ וְצָבָ֖א מִרְמָֽס׃
+TOK: 0:וָאֶשְׁמְעָ֥ה 1:אֶֽחָד־ 2:קָד֖וֹשׁ 3:מְדַבֵּ֑ר 4:וַיֹּאמֶר֩ 5:אֶחָ֨ד 6:קָד֜וֹשׁ 7:לַפַּֽלְמוֹנִ֣י 8:הַֽמְדַבֵּ֗ר 9:עַד־ 10:מָתַ֞י 11:הֶחָז֤וֹן 12:הַתָּמִיד֙ 13:וְהַפֶּ֣שַׁע 14:שֹׁמֵ֔ם 15:תֵּ֛ת 16:וְקֹ֥דֶשׁ 17:וְצָבָ֖א 18:מִרְמָֽס׃
+EN: Then I heard a holy#0 one#0 speaking, and#0 another holy#1 one#1 said to#0 him, “How long until the#0 fulfillment of#0 the#1 vision of#1 the#2 daily sacrifice, the#3 rebellion that causes desolation, and#1 the#4 surrender of#2 the#5 sanctuary and#2 of#3 the#6 host to#1 be trampled?”
+g 0 = Then I heard
+g 1 = a
+g 2 = holy#0 one
+g 3 = speaking
+g 6 = holy#1
+g 11 = the#1 vision
+g 12 = of#1 the daily sacrifice
+g 14 = that causes desolation
+g 17 = and#2 of the host
+g 18 = to#1 be trampled
+g 4 = and#0 + said
+g 5 = another + one#1
+g 7 = to#0 him
+s 8 = Hebrew identifies the first speaking figure again. BSB has already named the speaker in the first clause and gives only him here.
+g 9 = until
+g 10 = How long
+t the#0 fulfillment of = BSB expands the time question with a noun stating the completion of the vision.
+g 13 = the#3 rebellion
+g 16 = and#1 + of#2 the sanctuary
+g 15 = the#4 surrender
+
+@ 8:14
+HE: וַיֹּ֣אמֶר אֵלַ֔י עַ֚ד עֶ֣רֶב בֹּ֔קֶר אַלְפַּ֖יִם וּשְׁלֹ֣שׁ מֵא֑וֹת וְנִצְדַּ֖ק קֹֽדֶשׁ׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֔י 2:עַ֚ד 3:עֶ֣רֶב 4:בֹּ֔קֶר 5:אַלְפַּ֖יִם 6:וּשְׁלֹ֣שׁ 7:מֵא֑וֹת 8:וְנִצְדַּ֖ק 9:קֹֽדֶשׁ׃
+EN: He said to me, “It will#0 take 2,300 evenings and mornings; then the sanctuary will#1 be properly restored.”
+g 0 = He said
+g 1 = to me
+g 2 = It will take
+g 3 = evenings
+g 8 = then + will#1 be properly restored
+g 9 = the sanctuary
+g 4 = mornings
+t and = BSB explicitly coordinates the two parts of the time expression. Hebrew juxtaposes them.
+g 5 6 7 = 2,300
+
+@ 8:15
+HE: וַיְהִ֗י בִּרְאֹתִ֛י אֲנִ֥י דָנִיֵּ֖אל אֶת־הֶחָז֑וֹן וָאֲבַקְשָׁ֣ה בִינָ֔ה וְהִנֵּ֛ה עֹמֵ֥ד לְנֶגְדִּ֖י כְּמַרְאֵה־גָֽבֶר׃
+TOK: 0:וַיְהִ֗י 1:בִּרְאֹתִ֛י 2:אֲנִ֥י 3:דָנִיֵּ֖אל 4:אֶת־ 5:הֶחָז֑וֹן 6:וָאֲבַקְשָׁ֣ה 7:בִינָ֔ה 8:וְהִנֵּ֛ה 9:עֹמֵ֥ד 10:לְנֶגְדִּ֖י 11:כְּמַרְאֵה־ 12:גָֽבֶר׃
+EN: While I, Daniel, was watching the#0 vision and trying to understand it, there stood before me one having the#1 appearance of a man.
+g 2 = I
+g 3 = Daniel
+g 5 = the#0 vision
+g 6 = and trying to
+g 8 = there
+g 9 = stood
+g 10 = before me
+g 12 = of a man
+s 0 = Hebrew introduces the event with a discourse verb. BSB begins with the time relation of the watching.
+g 1 = While + was watching
+s 4 = Hebrew marks the vision as a definite direct object. BSB positions it after watching.
+g 7 = understand
+t it = The source has the noun for understanding without a separate object. BSB refers back to the vision.
+g 11 = having the appearance
+t one = BSB supplies a head for the description of who stood. Hebrew gives a standing figure with the appearance of a man.
+
+@ 8:16
+HE: וָאֶשְׁמַ֥ע קוֹל־אָדָ֖ם בֵּ֣ין אוּלָ֑י וַיִּקְרָא֙ וַיֹּאמַ֔ר גַּבְרִיאֵ֕ל הָבֵ֥ן לְהַלָּ֖ז אֶת־הַמַּרְאֶֽה׃
+TOK: 0:וָאֶשְׁמַ֥ע 1:קוֹל־ 2:אָדָ֖ם 3:בֵּ֣ין 4:אוּלָ֑י 5:וַיִּקְרָא֙ 6:וַיֹּאמַ֔ר 7:גַּבְרִיאֵ֕ל 8:הָבֵ֥ן 9:לְהַלָּ֖ז 10:אֶת־ 11:הַמַּרְאֶֽה׃
+EN: And I heard the#0 voice of#0 a man#0 calling from between the#1 banks of#1 the#2 Ulai: “Gabriel, explain the#3 vision to this man#1.”
+g 0 = And I heard
+g 1 = the#0 voice
+g 2 = of#0 a man
+g 3 = from between
+g 4 = the#2 Ulai
+g 5 = calling
+g 7 = Gabriel
+g 8 = explain
+g 11 = the#3 vision
+s 6 = English lets the calling and the colon introduce the speech. Hebrew additionally states the verb said.
+g 9 = to this
+t man#1 = BSB makes the referent of the demonstrative explicit. Hebrew has a masculine demonstrative but no separate man noun here.
+s 10 = Hebrew marks the vision as the definite object of making someone understand. BSB positions it after explain.
+t the#1 banks of = BSB specifies the boundaries referred to by between. Hebrew names the Ulai directly after the preposition.
+
+@ 8:17
+HE: וַיָּבֹא֙ אֵ֣צֶל עָמְדִ֔י וּבְבֹא֣וֹ נִבְעַ֔תִּי וָאֶפְּלָ֖ה עַל־פָּנָ֑י וַיֹּ֤אמֶר אֵלַי֙ הָבֵ֣ן בֶּן־אָדָ֔ם כִּ֖י לְעֶת־קֵ֥ץ הֶחָזֽוֹן׃
+TOK: 0:וַיָּבֹא֙ 1:אֵ֣צֶל 2:עָמְדִ֔י 3:וּבְבֹא֣וֹ 4:נִבְעַ֔תִּי 5:וָאֶפְּלָ֖ה 6:עַל־ 7:פָּנָ֑י 8:וַיֹּ֤אמֶר 9:אֵלַי֙ 10:הָבֵ֣ן 11:בֶּן־ 12:אָדָ֔ם 13:כִּ֖י 14:לְעֶת־ 15:קֵ֥ץ 16:הֶחָזֽוֹן׃
+EN: As he#0 came near to#0 where I#0 stood, I#1 was terrified and fell facedown.  “Son of#0 man,” he#1 said to#1 me, “understand that the#0 vision concerns the#1 time of#1 the#2 end.”
+g 0 = As he came
+g 1 = near
+g 2 = to#0 where I stood
+g 4 = I#1 was terrified
+g 5 = and fell
+g 8 = he#1 said
+g 9 = to#1 me
+g 10 = understand
+g 11 = Son
+g 12 = of#0 man
+g 13 = that
+g 14 = concerns the time
+g 15 = of#1 the end
+g 16 = the#0 vision
+s 3 = Hebrew repeats the coming at the start of the reaction. BSB mentions the approach once in the preceding time phrase.
+g 6 7 = facedown
+
+@ 8:18
+HE: וּבְדַבְּר֣וֹ עִמִּ֔י נִרְדַּ֥מְתִּי עַל־פָּנַ֖י אָ֑רְצָה וַיִּ֨גַּע־בִּ֔י וַיַּֽעֲמִידֵ֖נִי עַל־עָמְדִֽי׃
+TOK: 0:וּבְדַבְּר֣וֹ 1:עִמִּ֔י 2:נִרְדַּ֥מְתִּי 3:עַל־ 4:פָּנַ֖י 5:אָ֑רְצָה 6:וַיִּ֨גַּע־ 7:בִּ֔י 8:וַיַּֽעֲמִידֵ֖נִי 9:עַל־ 10:עָמְדִֽי׃
+EN: While he#0 was speaking with#0 me#0, I fell into a deep sleep, with#1 my#0 face to#0 the ground.  Then he#1 touched me#1, helped me#2 to#1 my#1 feet,
+g 0 = While he was speaking
+g 1 = with#0 me
+g 2 = I fell into a deep sleep
+g 3 = with#1
+g 4 = my#0 face
+g 5 = to#0 the ground
+g 6 = Then he touched
+g 7 = me#1
+g 8 = helped me
+g 9 = to#1
+g 10 = my#1 feet
+
+@ 8:19
+HE: וַיֹּ֙אמֶר֙ הִנְנִ֣י מוֹדִֽיעֲךָ֔ אֵ֥ת אֲשֶׁר־יִהְיֶ֖ה בְּאַחֲרִ֣ית הַזָּ֑עַם כִּ֖י לְמוֹעֵ֥ד קֵֽץ׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:הִנְנִ֣י 2:מוֹדִֽיעֲךָ֔ 3:אֵ֥ת 4:אֲשֶׁר־ 5:יִהְיֶ֖ה 6:בְּאַחֲרִ֣ית 7:הַזָּ֑עַם 8:כִּ֖י 9:לְמוֹעֵ֥ד 10:קֵֽץ׃
+EN: and said, “Behold, I will#0 make known to you what will#1 happen in the#0 latter time#0 of#0 wrath, because it concerns the#1 appointed time#1 of#1 the#2 end.
+g 0 = and said
+g 1 = Behold
+g 2 = I will make known to you
+g 4 = what
+g 5 = will#1 happen
+g 6 = in the latter time
+g 7 = of#0 wrath
+g 8 = because
+g 9 = it concerns the appointed time
+g 10 = of#1 the end
+s 3 = Hebrew introduces what will happen with a definite direct-object marker. English places the dependent clause after make known.
+
+@ 8:20
+HE: הָאַ֥יִל אֲשֶׁר־רָאִ֖יתָ בַּ֣עַל הַקְּרָנָ֑יִם מַלְכֵ֖י מָדַ֥י וּפָרָֽס׃
+TOK: 0:הָאַ֥יִל 1:אֲשֶׁר־ 2:רָאִ֖יתָ 3:בַּ֣עַל 4:הַקְּרָנָ֑יִם 5:מַלְכֵ֖י 6:מָדַ֥י 7:וּפָרָֽס׃
+EN: The two-horned ram that you saw represents the kings of Media and Persia.
+g 0 = ram
+g 1 = that
+g 2 = you saw
+g 6 = of Media
+g 7 = and Persia
+g 3 4 = The two-horned
+g 5 = the kings
+t represents = BSB supplies an identifying predicate between the ram and the kings. Hebrew places the two nouns directly beside each other.
+
+@ 8:21
+HE: וְהַצָּפִ֥יר הַשָּׂעִ֖יר מֶ֣לֶךְ יָוָ֑ן וְהַקֶּ֤רֶן הַגְּדוֹלָה֙ אֲשֶׁ֣ר בֵּין־עֵינָ֔יו ה֖וּא הַמֶּ֥לֶךְ הָרִאשֽׁוֹן׃
+TOK: 0:וְהַצָּפִ֥יר 1:הַשָּׂעִ֖יר 2:מֶ֣לֶךְ 3:יָוָ֑ן 4:וְהַקֶּ֤רֶן 5:הַגְּדוֹלָה֙ 6:אֲשֶׁ֣ר 7:בֵּין־ 8:עֵינָ֔יו 9:ה֖וּא 10:הַמֶּ֥לֶךְ 11:הָרִאשֽׁוֹן׃
+EN: The shaggy goat represents the#0 king#0 of Greece, and the#1 large horn between his eyes is the#2 first king#1.
+g 0 = goat
+g 1 = The shaggy
+g 3 = of Greece
+g 4 = and + horn
+g 5 = the#1 large
+g 7 = between
+g 8 = his eyes
+g 10 = king#1
+g 11 = the#2 first
+g 2 = the#0 king
+t represents = English supplies a verb for the identification of the shaggy goat with the king.
+s 6 = BSB attaches the location of the horn directly rather than introducing it with a separate relative.
+s 9 = Hebrew has a resumptive pronoun before the identification with the king. English uses the horn as the subject only once.
+t is = English supplies a copula before the first king.
+
+@ 8:22
+HE: וְהַ֨נִּשְׁבֶּ֔רֶת וַתַּֽעֲמֹ֥דְנָה אַרְבַּ֖ע תַּחְתֶּ֑יהָ אַרְבַּ֧ע מַלְכֻי֛וֹת מִגּ֥וֹי יַעֲמֹ֖דְנָה וְלֹ֥א בְכֹחֽוֹ׃
+TOK: 0:וְהַ֨נִּשְׁבֶּ֔רֶת 1:וַתַּֽעֲמֹ֥דְנָה 2:אַרְבַּ֖ע 3:תַּחְתֶּ֑יהָ 4:אַרְבַּ֧ע 5:מַלְכֻי֛וֹת 6:מִגּ֥וֹי 7:יַעֲמֹ֖דְנָה 8:וְלֹ֥א 9:בְכֹחֽוֹ׃
+EN: The four#0 horns that#0 replaced the#0 broken one represent four#1 kingdoms that#1 will#0 rise from that#2 nation, but will#1 not have the#1 same power.
+g 0 = the#0 broken
+g 2 = The four
+g 5 = kingdoms
+g 6 = from that nation
+t one = BSB gives a noun substitute to head the broken-horn phrase. The Hebrew has a substantivized participle.
+g 1 3 = that#0 replaced
+t horns = BSB clarifies the first set of four as horns. The Hebrew gives the number without its noun.
+g 4 = four#1
+t represent = BSB gives the identification of horns and kingdoms an explicit verb.
+g 7 = that#1 will rise
+g 8 = but + not
+g 9 = will#1 + have the same power
+
+@ 8:23
+HE: וּֽבְאַחֲרִית֙ מַלְכוּתָ֔ם כְּהָתֵ֖ם הַפֹּשְׁעִ֑ים יַעֲמֹ֛ד מֶ֥לֶךְ עַז־פָּנִ֖ים וּמֵבִ֥ין חִידֽוֹת׃
+TOK: 0:וּֽבְאַחֲרִית֙ 1:מַלְכוּתָ֔ם 2:כְּהָתֵ֖ם 3:הַפֹּשְׁעִ֑ים 4:יַעֲמֹ֛ד 5:מֶ֥לֶךְ 6:עַז־ 7:פָּנִ֖ים 8:וּמֵבִ֥ין 9:חִידֽוֹת׃
+EN: In the#0 latter part of their reign, when the#1 rebellion has reached its full measure, an insolent king, skilled in intrigue, will come to the#2 throne.
+g 0 = In the latter part
+g 1 = of their reign
+g 5 = king
+g 8 = skilled
+g 9 = in intrigue
+g 2 = when + has reached its full measure
+s 3 = The installed Hebrew refers to the rebels. BSB follows the Greek construal with the abstract rebellion.
+t the#1 rebellion = BSB uses an abstract noun for the acts, corresponding to the sins in both Greek texts. The Hebrew participle names the rebels.
+g 4 = will come
+t to the throne = BSB specifies the kind of arising as taking the throne. Hebrew gives the king's standing or arising without a throne noun.
+g 6 7 = an insolent
+
+@ 8:24
+HE: וְעָצַ֤ם כֹּחוֹ֙ וְלֹ֣א בְכֹח֔וֹ וְנִפְלָא֥וֹת יַשְׁחִ֖ית וְהִצְלִ֣יחַ וְעָשָׂ֑ה וְהִשְׁחִ֥ית עֲצוּמִ֖ים וְעַם־קְדֹשִֽׁים׃
+TOK: 0:וְעָצַ֤ם 1:כֹּחוֹ֙ 2:וְלֹ֣א 3:בְכֹח֔וֹ 4:וְנִפְלָא֥וֹת 5:יַשְׁחִ֖ית 6:וְהִצְלִ֣יחַ 7:וְעָשָׂ֑ה 8:וְהִשְׁחִ֥ית 9:עֲצוּמִ֖ים 10:וְעַם־ 11:קְדֹשִֽׁים׃
+EN: His power will#0 be#0 great, but it will#1 not be#1 his own. He#0 will#2 cause terrible destruction and succeed in whatever he does. He#1 will#3 destroy the#0 mighty men along with the#1 holy people.
+g 0 = will#0 be great
+g 1 = His power
+g 6 = and succeed
+g 7 = in whatever he does
+g 8 = He#1 will destroy
+g 9 = the#0 mighty men
+g 2 = but + not
+g 3 = be#1 his own
+t it will = BSB supplies a subject and future auxiliary for the clause specifying the lack of the ruler's own power.
+g 4 = terrible
+g 5 = He#0 will cause + destruction
+g 10 = along with the + people
+g 11 = holy
+
+@ 8:25
+HE: וְעַל־שִׂכְל֗וֹ וְהִצְלִ֤יחַ מִרְמָה֙ בְּיָד֔וֹ וּבִלְבָב֣וֹ יַגְדִּ֔יל וּבְשַׁלְוָ֖ה יַשְׁחִ֣ית רַבִּ֑ים וְעַ֤ל שַׂר־שָׂרִים֙ יַעֲמֹ֔ד וּבְאֶ֥פֶס יָ֖ד יִשָּׁבֵֽר׃
+TOK: 0:וְעַל־ 1:שִׂכְל֗וֹ 2:וְהִצְלִ֤יחַ 3:מִרְמָה֙ 4:בְּיָד֔וֹ 5:וּבִלְבָב֣וֹ 6:יַגְדִּ֔יל 7:וּבְשַׁלְוָ֖ה 8:יַשְׁחִ֣ית 9:רַבִּ֑ים 10:וְעַ֤ל 11:שַׂר־ 12:שָׂרִים֙ 13:יַעֲמֹ֔ד 14:וּבְאֶ֥פֶס 15:יָ֖ד 16:יִשָּׁבֵֽר׃
+EN: Through his#0 craft and#0 by#0 his#1 hand, he#0 will#0 cause deceit to prosper, and#1 in his#2 own mind he#1 will#1 make himself great. In a time of#0 peace he#2 will#2 destroy many, and#2 he#3 will#3 even stand against the Prince of#1 princes. Yet he#4 will#4 be broken off, but not by#1 human hands.
+g 0 = Through
+g 1 = his#0 craft
+g 5 = and#1 in his own mind
+g 6 = he#1 will make himself great
+g 7 = In a time of peace
+g 8 = he#2 will destroy
+g 9 = many
+g 11 = the Prince
+g 12 = of#1 princes
+g 14 = but not
+g 15 = by#1 + hands
+g 2 = and#0 + he#0 will cause + to prosper
+g 3 = deceit
+g 4 = by#0 his hand
+g 10 = and#2 + against
+g 13 = he#3 will even stand
+g 16 = he#4 will be broken off
+t Yet = BSB explicitly contrasts the ruler's attack and downfall. Hebrew gives its contrasting connective with the following lack of a human hand.
+t human = BSB identifies the hand as a human agent, understood from the description.
+
+@ 8:26
+HE: וּמַרְאֵ֨ה הָעֶ֧רֶב וְהַבֹּ֛קֶר אֲשֶׁ֥ר נֶאֱמַ֖ר אֱמֶ֣ת ה֑וּא וְאַתָּה֙ סְתֹ֣ם הֶֽחָז֔וֹן כִּ֖י לְיָמִ֥ים רַבִּֽים׃
+TOK: 0:וּמַרְאֵ֨ה 1:הָעֶ֧רֶב 2:וְהַבֹּ֛קֶר 3:אֲשֶׁ֥ר 4:נֶאֱמַ֖ר 5:אֱמֶ֣ת 6:ה֑וּא 7:וְאַתָּה֙ 8:סְתֹ֣ם 9:הֶֽחָז֔וֹן 10:כִּ֖י 11:לְיָמִ֥ים 12:רַבִּֽים׃
+EN: The vision#0 of the#0 evenings and the#1 mornings that has been spoken is true. Now you must seal up the#2 vision#1, for it concerns the#3 distant future.”
+g 0 = The vision
+g 1 = of the evenings
+g 2 = and the mornings
+g 3 = that
+g 4 = has been spoken
+g 5 = true
+g 7 = Now you
+g 8 = must seal up
+g 9 = the#2 vision
+g 10 = for
+s 6 = English uses the identified vision as a continuing subject and leaves the resumptive pronoun implicit.
+t is = BSB supplies a copula for the affirmation of the vision's truth.
+g 11 = it concerns the + future
+g 12 = distant
+
+@ 8:27
+HE: וַאֲנִ֣י דָנִיֵּ֗אל נִהְיֵ֤יתִי וְנֶֽחֱלֵ֙יתִי֙ יָמִ֔ים וָאָק֕וּם וָאֶֽעֱשֶׂ֖ה אֶת־מְלֶ֣אכֶת הַמֶּ֑לֶךְ וָאֶשְׁתּוֹמֵ֥ם עַל־הַמַּרְאֶ֖ה וְאֵ֥ין מֵבִֽין׃
+TOK: 0:וַאֲנִ֣י 1:דָנִיֵּ֗אל 2:נִהְיֵ֤יתִי 3:וְנֶֽחֱלֵ֙יתִי֙ 4:יָמִ֔ים 5:וָאָק֕וּם 6:וָאֶֽעֱשֶׂ֖ה 7:אֶת־ 8:מְלֶ֣אכֶת 9:הַמֶּ֑לֶךְ 10:וָאֶשְׁתּוֹמֵ֥ם 11:עַל־ 12:הַמַּרְאֶ֖ה 13:וְאֵ֥ין 14:מֵבִֽין׃
+EN: I#0, Daniel, was#0 exhausted and#0 lay ill for days. Then I#1 got up and#1 went about the#0 king’s business. I#2 was#1 confounded by the#1 vision; it was#2 beyond understanding.
+g 0 = I#0
+g 1 = Daniel
+g 2 = was#0 exhausted
+g 3 = and#0 lay ill
+g 4 = for days
+g 5 = Then I got up
+g 6 = and#1 went about
+g 8 = business
+g 9 = the#0 king’s
+g 10 = I#2 was confounded
+g 11 = by
+g 12 = the#1 vision
+g 13 = it was beyond
+g 14 = understanding
+s 7 = Hebrew marks the king's business as the definite direct object. English presents the noun after went about.

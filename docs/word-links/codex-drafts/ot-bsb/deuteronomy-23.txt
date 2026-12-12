@@ -1,0 +1,451 @@
+# Old Testament BSB review: Deuteronomy 23
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 23:1
+HE: לֹֽא־יָבֹ֧א פְצֽוּעַ־דַּכָּ֛א וּכְר֥וּת שָׁפְכָ֖ה בִּקְהַ֥ל יְהוָֽה׃
+TOK: 0:לֹֽא־ 1:יָבֹ֧א 2:פְצֽוּעַ־ 3:דַּכָּ֛א 4:וּכְר֥וּת 5:שָׁפְכָ֖ה 6:בִּקְהַ֥ל 7:יְהוָֽה׃
+EN: No man with crushed or severed genitals may enter the#0 assembly of the#1 LORD.
+g 0 = No
+g 1 = may enter
+g 2 3 = man with crushed
+g 4 = or severed
+g 5 = genitals
+g 6 = the#0 assembly
+g 7 = of the LORD
+
+@ 23:2
+HE: לֹא־יָבֹ֥א מַמְזֵ֖ר בִּקְהַ֣ל יְהוָ֑ה גַּ֚ם דּ֣וֹר עֲשִׂירִ֔י לֹא־יָ֥בֹא ל֖וֹ בִּקְהַ֥ל יְהוָֽה׃
+TOK: 0:לֹא־ 1:יָבֹ֥א 2:מַמְזֵ֖ר 3:בִּקְהַ֣ל 4:יְהוָ֑ה 5:גַּ֚ם 6:דּ֣וֹר 7:עֲשִׂירִ֔י 8:לֹא־ 9:יָ֥בֹא 10:ל֖וֹ 11:בִּקְהַ֥ל 12:יְהוָֽה׃
+EN: No one of#0 illegitimate birth may#0 enter the#0 assembly of#1 the#1 LORD, nor may#1 any of#2 his descendants, even to the#2 tenth generation.
+g 0 = No
+g 1 = may#0 enter
+g 2 = one of illegitimate birth
+g 3 = the#0 assembly
+g 4 = of#1 the LORD
+g 5 = even
+g 6 = generation
+g 7 = to the tenth
+g 8 = nor
+g 9 = may#1
+g 10 = any of his descendants // The noun phrase specifies the descendants referred to by the prepositional pronoun.
+s 11 12 = The repeated reference to the LORD's assembly is expressed once.
+
+@ 23:3
+HE: לֹֽא־יָבֹ֧א עַמּוֹנִ֛י וּמוֹאָבִ֖י בִּקְהַ֣ל יְהוָ֑ה גַּ֚ם דּ֣וֹר עֲשִׂירִ֔י לֹא־יָבֹ֥א לָהֶ֛ם בִּקְהַ֥ל יְהוָ֖ה עַד־עוֹלָֽם׃
+TOK: 0:לֹֽא־ 1:יָבֹ֧א 2:עַמּוֹנִ֛י 3:וּמוֹאָבִ֖י 4:בִּקְהַ֣ל 5:יְהוָ֑ה 6:גַּ֚ם 7:דּ֣וֹר 8:עֲשִׂירִ֔י 9:לֹא־ 10:יָבֹ֥א 11:לָהֶ֛ם 12:בִּקְהַ֥ל 13:יְהוָ֖ה 14:עַד־ 15:עוֹלָֽם׃
+EN: No Ammonite or#0 Moabite or#1 any of#0 their descendants may enter the#0 assembly of#1 the#1 LORD, even to the#2 tenth generation.
+g 0 = No
+g 1 = may enter
+g 2 = Ammonite
+g 3 = or#0 Moabite
+g 4 = the#0 assembly
+g 5 = of#1 the LORD
+g 6 = even
+g 7 = generation
+g 8 = to the tenth
+g 9 = or#1
+g 11 = any of their descendants // The noun phrase specifies the descendants referred to by the prepositional pronoun.
+s 10 12 13 = The repeated entry into the LORD's assembly is expressed once.
+s 14 15 = The final phrase “forever” has no separately printed counterpart.
+
+@ 23:4
+HE: עַל־דְּבַ֞ר אֲשֶׁ֨ר לֹא־קִדְּמ֤וּ אֶתְכֶם֙ בַּלֶּ֣חֶם וּבַמַּ֔יִם בַּדֶּ֖רֶךְ בְּצֵאתְכֶ֣ם מִמִּצְרָ֑יִם וַאֲשֶׁר֩ שָׂכַ֨ר עָלֶ֜יךָ אֶת־בִּלְעָ֣ם בֶּן־בְּע֗וֹר מִפְּת֛וֹר אֲרַ֥ם נַהֲרַ֖יִם לְקַֽלְלֶֽךָּ׃
+TOK: 0:עַל־ 1:דְּבַ֞ר 2:אֲשֶׁ֨ר 3:לֹא־ 4:קִדְּמ֤וּ 5:אֶתְכֶם֙ 6:בַּלֶּ֣חֶם 7:וּבַמַּ֔יִם 8:בַּדֶּ֖רֶךְ 9:בְּצֵאתְכֶ֣ם 10:מִמִּצְרָ֑יִם 11:וַאֲשֶׁר֩ 12:שָׂכַ֨ר 13:עָלֶ֜יךָ 14:אֶת־ 15:בִּלְעָ֣ם 16:בֶּן־ 17:בְּע֗וֹר 18:מִפְּת֛וֹר 19:אֲרַ֥ם 20:נַהֲרַ֖יִם 21:לְקַֽלְלֶֽךָּ׃
+EN: For they#0 did not meet you#0 with food and#0 water on your way out of#0 Egypt, and#1 they#1 hired Balaam son of#1 Beor from Pethor in Aram-naharaim to curse you#1.
+g 0 1 2 = For
+g 3 = not
+g 4 = they#0 did + meet
+g 5 = you#0
+g 6 = with food
+g 7 = and#0 water
+g 8 = on + way
+g 9 = your + out
+g 10 = of#0 Egypt
+g 11 = and#1
+g 12 = they#1 hired
+g 15 = Balaam
+g 16 = son
+g 17 = of#1 Beor
+g 18 = from Pethor
+g 19 20 = in Aram-naharaim
+g 21 = to curse you
+s 13 = The affected person is expressed later in “to curse you”.
+s 14 = The object marker has no English counterpart.
+
+@ 23:5
+HE: וְלֹֽא־אָבָ֞ה יְהוָ֤ה אֱלֹהֶ֙יךָ֙ לִשְׁמֹ֣עַ אֶל־בִּלְעָ֔ם וַיַּהֲפֹךְ֩ יְהוָ֨ה אֱלֹהֶ֧יךָ לְּךָ֛ אֶת־הַקְּלָלָ֖ה לִבְרָכָ֑ה כִּ֥י אֲהֵֽבְךָ֖ יְהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:וְלֹֽא־ 1:אָבָ֞ה 2:יְהוָ֤ה 3:אֱלֹהֶ֙יךָ֙ 4:לִשְׁמֹ֣עַ 5:אֶל־ 6:בִּלְעָ֔ם 7:וַיַּהֲפֹךְ֩ 8:יְהוָ֨ה 9:אֱלֹהֶ֧יךָ 10:לְּךָ֛ 11:אֶת־ 12:הַקְּלָלָ֖ה 13:לִבְרָכָ֑ה 14:כִּ֥י 15:אֲהֵֽבְךָ֖ 16:יְהוָ֥ה 17:אֱלֹהֶֽיךָ׃
+EN: Yet the#0 LORD#0 your#0 God#0 would not listen to Balaam, and the#1 LORD#1 your#1 God#1 turned the#2 curse into a blessing for you#0, because the#3 LORD#2 your#2 God#2 loves you#1.
+g 0 = Yet + not
+g 1 = would
+g 2 = the#0 LORD
+g 3 = your#0 God
+g 4 = listen
+g 5 = to
+g 6 = Balaam
+g 7 = and + turned
+g 8 = the#1 LORD
+g 9 = your#1 God
+g 10 = for you
+g 12 = the#2 curse
+g 13 = into a blessing
+g 14 = because
+g 15 = loves you
+g 16 = the#3 LORD
+g 17 = your#2 God
+s 11 = The object marker has no English counterpart.
+
+@ 23:6
+HE: לֹא־תִדְרֹ֥שׁ שְׁלֹמָ֖ם וְטֹבָתָ֑ם כָּל־יָמֶ֖יךָ לְעוֹלָֽם׃
+TOK: 0:לֹא־ 1:תִדְרֹ֥שׁ 2:שְׁלֹמָ֖ם 3:וְטֹבָתָ֑ם 4:כָּל־ 5:יָמֶ֖יךָ 6:לְעוֹלָֽם׃
+EN: You are not to seek peace or prosperity from them as#0 long as#1 you live.
+g 0 = not
+g 1 = You are + to seek
+g 2 = peace + from them // The English prepositional phrase represents the possessors of peace and prosperity in the Hebrew.
+g 3 = or prosperity
+g 4 5 = as#0 long as you live
+s 6 = The enduring duration is expressed in the description of a lifetime.
+
+@ 23:7
+HE: לֹֽא־תְתַעֵ֣ב אֲדֹמִ֔י כִּ֥י אָחִ֖יךָ ה֑וּא לֹא־תְתַעֵ֣ב מִצְרִ֔י כִּי־גֵ֖ר הָיִ֥יתָ בְאַרְצֽוֹ׃
+TOK: 0:לֹֽא־ 1:תְתַעֵ֣ב 2:אֲדֹמִ֔י 3:כִּ֥י 4:אָחִ֖יךָ 5:ה֑וּא 6:לֹא־ 7:תְתַעֵ֣ב 8:מִצְרִ֔י 9:כִּי־ 10:גֵ֖ר 11:הָיִ֥יתָ 12:בְאַרְצֽוֹ׃
+EN: Do#0 not#0 despise#0 an#0 Edomite, for he is your brother. Do#1 not#1 despise#1 an#1 Egyptian, because you lived as a foreigner in his land.
+g 0 = Do#0 not
+g 1 = despise#0
+g 2 = an#0 Edomite
+g 3 = for
+g 4 = your brother
+g 5 = he
+g 6 = Do#1 not
+g 7 = despise#1
+g 8 = an#1 Egyptian
+g 9 = because
+g 10 = as a foreigner
+g 11 = you lived
+g 12 = in his land
+t is = Supplied copula after the stated pronoun.
+
+@ 23:8
+HE: בָּנִ֛ים אֲשֶׁר־יִוָּלְד֥וּ לָהֶ֖ם דּ֣וֹר שְׁלִישִׁ֑י יָבֹ֥א לָהֶ֖ם בִּקְהַ֥ל יְהוָֽה׃
+TOK: 0:בָּנִ֛ים 1:אֲשֶׁר־ 2:יִוָּלְד֥וּ 3:לָהֶ֖ם 4:דּ֣וֹר 5:שְׁלִישִׁ֑י 6:יָבֹ֥א 7:לָהֶ֖ם 8:בִּקְהַ֥ל 9:יְהוָֽה׃
+EN: The third generation of#0 children born to them may enter the#0 assembly of#1 the#1 LORD.
+g 0 = of#0 children
+g 2 = born
+g 3 = to them
+g 4 = generation
+g 5 = The third
+g 6 = may enter
+g 8 = the#0 assembly
+g 9 = of#1 the LORD
+s 1 = The relative is implicit in “children born”.
+s 7 = The reference to the parents is already expressed with the first identical prepositional form.
+
+@ 23:9
+HE: כִּֽי־תֵצֵ֥א מַחֲנֶ֖ה עַל־אֹיְבֶ֑יךָ וְנִ֨שְׁמַרְתָּ֔ מִכֹּ֖ל דָּבָ֥ר רָֽע׃
+TOK: 0:כִּֽי־ 1:תֵצֵ֥א 2:מַחֲנֶ֖ה 3:עַל־ 4:אֹיְבֶ֑יךָ 5:וְנִ֨שְׁמַרְתָּ֔ 6:מִכֹּ֖ל 7:דָּבָ֥ר 8:רָֽע׃
+EN: When you#0 are encamped against your enemies, then you#1 shall keep yourself from every wicked thing.
+g 0 = When
+g 1 2 = you#0 are encamped
+g 3 = against
+g 4 = your enemies
+g 5 = then you shall keep yourself
+g 6 = from every
+g 7 = thing
+g 8 = wicked
+
+@ 23:10
+HE: כִּֽי־יִהְיֶ֤ה בְךָ֙ אִ֔ישׁ אֲשֶׁ֛ר לֹא־יִהְיֶ֥ה טָה֖וֹר מִקְּרֵה־לָ֑יְלָה וְיָצָא֙ אֶל־מִח֣וּץ לַֽמַּחֲנֶ֔ה לֹ֥א יָבֹ֖א אֶל־תּ֥וֹךְ הַֽמַּחֲנֶֽה׃
+TOK: 0:כִּֽי־ 1:יִהְיֶ֤ה 2:בְךָ֙ 3:אִ֔ישׁ 4:אֲשֶׁ֛ר 5:לֹא־ 6:יִהְיֶ֥ה 7:טָה֖וֹר 8:מִקְּרֵה־ 9:לָ֑יְלָה 10:וְיָצָא֙ 11:אֶל־ 12:מִח֣וּץ 13:לַֽמַּחֲנֶ֔ה 14:לֹ֥א 15:יָבֹ֖א 16:אֶל־ 17:תּ֥וֹךְ 18:הַֽמַּחֲנֶֽה׃
+EN: If any man among you becomes unclean because of a nocturnal emission, he must leave the camp and stay outside.
+g 0 = If
+g 2 = among you
+g 3 = any man
+g 5 7 = unclean
+g 6 = becomes
+g 8 = because of a + emission
+g 9 = nocturnal
+g 10 = he must leave
+g 12 = outside
+g 13 = the camp
+g 14 15 = stay
+s 1 = The introductory existence formula is implicit in the condition.
+s 4 = The relative is implicit in the English condition.
+s 11 = The directional preposition is implicit in the statement about leaving.
+s 16 17 18 = Entry into the camp is implicit in the instruction to stay outside.
+t and = Supplied conjunction before the restatement of the movement restriction.
+
+@ 23:11
+HE: וְהָיָ֥ה לִפְנֽוֹת־עֶ֖רֶב יִרְחַ֣ץ בַּמָּ֑יִם וּכְבֹ֣א הַשֶּׁ֔מֶשׁ יָבֹ֖א אֶל־תּ֥וֹךְ הַֽמַּחֲנֶה׃
+TOK: 0:וְהָיָ֥ה 1:לִפְנֽוֹת־ 2:עֶ֖רֶב 3:יִרְחַ֣ץ 4:בַּמָּ֑יִם 5:וּכְבֹ֣א 6:הַשֶּׁ֔מֶשׁ 7:יָבֹ֖א 8:אֶל־ 9:תּ֥וֹךְ 10:הַֽמַּחֲנֶה׃
+EN: When evening approaches, he#0 must wash with water, and when the#0 sun sets he#1 may return to the#1 camp.
+g 1 = When + approaches
+g 2 = evening
+g 3 = he#0 must wash
+g 4 = with water
+g 5 = and when + sets
+g 6 = the#0 sun
+g 7 = he#1 may return
+g 8 9 = to
+g 10 = the#1 camp
+s 0 = The introductory event formula is implicit in the temporal clause.
+
+@ 23:12
+HE: וְיָד֙ תִּהְיֶ֣ה לְךָ֔ מִח֖וּץ לַֽמַּחֲנֶ֑ה וְיָצָ֥אתָ שָׁ֖מָּה חֽוּץ׃
+TOK: 0:וְיָד֙ 1:תִּהְיֶ֣ה 2:לְךָ֔ 3:מִח֖וּץ 4:לַֽמַּחֲנֶ֑ה 5:וְיָצָ֥אתָ 6:שָׁ֖מָּה 7:חֽוּץ׃
+EN: You must have a place outside the camp to go and relieve yourself.
+g 0 = a place
+g 1 2 = You must have
+g 3 = outside
+g 4 = the camp
+g 5 = to go
+s 6 7 = Going there outside refers to the place already specified.
+t and relieve yourself = Supplied explanation of why the place outside the camp is needed.
+
+@ 23:13
+HE: וְיָתֵ֛ד תִּהְיֶ֥ה לְךָ֖ עַל־אֲזֵנֶ֑ךָ וְהָיָה֙ בְּשִׁבְתְּךָ֣ ח֔וּץ וְחָפַרְתָּ֣ה בָ֔הּ וְשַׁבְתָּ֖ וְכִסִּ֥יתָ אֶת־צֵאָתֶֽךָ׃
+TOK: 0:וְיָתֵ֛ד 1:תִּהְיֶ֥ה 2:לְךָ֖ 3:עַל־ 4:אֲזֵנֶ֑ךָ 5:וְהָיָה֙ 6:בְּשִׁבְתְּךָ֣ 7:ח֔וּץ 8:וְחָפַרְתָּ֣ה 9:בָ֔הּ 10:וְשַׁבְתָּ֖ 11:וְכִסִּ֥יתָ 12:אֶת־ 13:צֵאָתֶֽךָ׃
+EN: And you#0 must have a#0 digging tool in your#0 equipment so that when you#1 relieve yourself you#2 can dig a#1 hole and cover up your#1 excrement.
+g 0 = And + a#0 digging tool
+g 1 2 = you#0 must have
+g 3 = in
+g 4 = your#0 equipment
+g 5 = so that
+g 6 = when you relieve yourself
+g 8 = you#2 can dig
+g 11 = and cover up
+g 13 = your#1 excrement
+s 7 = The relief location is understood from the preceding verse.
+s 9 = The digging tool is understood from the opening requirement.
+s 10 = The turn back is implicit before covering the excrement.
+s 12 = The object marker has no English counterpart.
+t a#1 hole = Supplied object of the digging.
+
+@ 23:14
+HE: כִּי֩ יְהוָ֨ה אֱלֹהֶ֜יךָ מִתְהַלֵּ֣ךְ׀ בְּקֶ֣רֶב מַחֲנֶ֗ךָ לְהַצִּֽילְךָ֙ וְלָתֵ֤ת אֹיְבֶ֙יךָ֙ לְפָנֶ֔יךָ וְהָיָ֥ה מַחֲנֶ֖יךָ קָד֑וֹשׁ וְלֹֽא־יִרְאֶ֤ה בְךָ֙ עֶרְוַ֣ת דָּבָ֔ר וְשָׁ֖ב מֵאַחֲרֶֽיךָ׃
+TOK: 0:כִּי֩ 1:יְהוָ֨ה 2:אֱלֹהֶ֜יךָ 3:מִתְהַלֵּ֣ךְ׀ 4:בְּקֶ֣רֶב 5:מַחֲנֶ֗ךָ 6:לְהַצִּֽילְךָ֙ 7:וְלָתֵ֤ת 8:אֹיְבֶ֙יךָ֙ 9:לְפָנֶ֔יךָ 10:וְהָיָ֥ה 11:מַחֲנֶ֖יךָ 12:קָד֑וֹשׁ 13:וְלֹֽא־ 14:יִרְאֶ֤ה 15:בְךָ֙ 16:עֶרְוַ֣ת 17:דָּבָ֔ר 18:וְשָׁ֖ב 19:מֵאַחֲרֶֽיךָ׃
+EN: For the LORD your#0 God walks throughout your#1 camp#0 to#0 protect you#0 and#0 deliver your#2 enemies to#1 you#1. Your camp#1 must be holy, lest He see anything unclean among you#2 and#1 turn away from you#3.
+g 0 = For
+g 1 = the LORD
+g 2 = your#0 God
+g 3 = walks
+g 4 = throughout
+g 5 = your#1 camp
+g 6 = to#0 protect you
+g 7 = and#0 deliver
+g 8 = your#2 enemies
+g 9 = to#1 you
+g 10 = must be
+g 11 = Your camp
+g 12 = holy
+g 13 = lest
+g 14 = He see
+g 15 = among you
+g 16 = unclean
+g 17 = anything
+g 18 = and#1 turn away
+g 19 = from you
+
+@ 23:15
+HE: לֹא־תַסְגִּ֥יר עֶ֖בֶד אֶל־אֲדֹנָ֑יו אֲשֶׁר־יִנָּצֵ֥ל אֵלֶ֖יךָ מֵעִ֥ם אֲדֹנָֽיו׃
+TOK: 0:לֹא־ 1:תַסְגִּ֥יר 2:עֶ֖בֶד 3:אֶל־ 4:אֲדֹנָ֑יו 5:אֲשֶׁר־ 6:יִנָּצֵ֥ל 7:אֵלֶ֖יךָ 8:מֵעִ֥ם 9:אֲדֹנָֽיו׃
+EN: Do not return a slave to his master if he has taken refuge with you.
+g 0 = Do not
+g 1 = return
+g 2 = a slave
+g 3 = to
+g 4 = his master
+g 5 = if
+g 6 = he has taken refuge
+g 7 = with you
+s 8 9 = The departure from his master is implicit in the refuge described.
+
+@ 23:16
+HE: עִמְּךָ֞ יֵשֵׁ֣ב בְּקִרְבְּךָ֗ בַּמָּק֧וֹם אֲשֶׁר־יִבְחַ֛ר בְּאַחַ֥ד שְׁעָרֶ֖יךָ בַּטּ֣וֹב ל֑וֹ לֹ֖א תּוֹנֶֽנּוּ׃
+TOK: 0:עִמְּךָ֞ 1:יֵשֵׁ֣ב 2:בְּקִרְבְּךָ֗ 3:בַּמָּק֧וֹם 4:אֲשֶׁר־ 5:יִבְחַ֛ר 6:בְּאַחַ֥ד 7:שְׁעָרֶ֖יךָ 8:בַּטּ֣וֹב 9:ל֑וֹ 10:לֹ֖א 11:תּוֹנֶֽנּוּ׃
+EN: Let him#0 live among you wherever he chooses, in the town of his pleasing. Do not oppress him#1.
+g 1 = Let him live
+g 2 = among you
+g 3 4 = wherever
+g 5 = he chooses
+g 6 = in
+g 7 = the town
+g 8 9 = of his pleasing
+g 10 = Do not
+g 11 = oppress him
+s 0 = The repeated reference to living with the addressee is expressed once as “among you”.
+
+@ 23:17
+HE: לֹא־תִהְיֶ֥ה קְדֵשָׁ֖ה מִבְּנ֣וֹת יִשְׂרָאֵ֑ל וְלֹֽא־יִהְיֶ֥ה קָדֵ֖שׁ מִבְּנֵ֥י יִשְׂרָאֵל׃
+TOK: 0:לֹא־ 1:תִהְיֶ֥ה 2:קְדֵשָׁ֖ה 3:מִבְּנ֣וֹת 4:יִשְׂרָאֵ֑ל 5:וְלֹֽא־ 6:יִהְיֶ֥ה 7:קָדֵ֖שׁ 8:מִבְּנֵ֥י 9:יִשְׂרָאֵל׃
+EN: No daughter or son of Israel is to be a shrine prostitute.
+g 0 = No
+g 1 = is to be
+g 2 7 = a shrine prostitute
+g 3 = daughter
+g 4 = of Israel
+g 5 = or
+g 8 = son
+s 6 = The repeated being verb is expressed once.
+s 9 = The repeated reference to Israel is expressed once.
+
+@ 23:18
+HE: לֹא־תָבִיא֩ אֶתְנַ֨ן זוֹנָ֜ה וּמְחִ֣יר כֶּ֗לֶב בֵּ֛ית יְהוָ֥ה אֱלֹהֶ֖יךָ לְכָל־נֶ֑דֶר כִּ֧י תוֹעֲבַ֛ת יְהוָ֥ה אֱלֹהֶ֖יךָ גַּם־שְׁנֵיהֶֽם׃
+TOK: 0:לֹא־ 1:תָבִיא֩ 2:אֶתְנַ֨ן 3:זוֹנָ֜ה 4:וּמְחִ֣יר 5:כֶּ֗לֶב 6:בֵּ֛ית 7:יְהוָ֥ה 8:אֱלֹהֶ֖יךָ 9:לְכָל־ 10:נֶ֑דֶר 11:כִּ֧י 12:תוֹעֲבַ֛ת 13:יְהוָ֥ה 14:אֱלֹהֶ֖יךָ 15:גַּם־ 16:שְׁנֵיהֶֽם׃
+EN: You must not bring the#0 wages of#0 a prostitute, whether female or male, into the#1 house of#1 the#2 LORD#0 your#0 God#0 to#0 fulfill any vow, because both are detestable to#1 the#3 LORD#1 your#1 God#1.
+g 0 = not
+g 1 = You must + bring + into
+g 2 = the#0 wages
+g 3 = of#0 a prostitute + female
+g 4 = or
+g 5 = male // BSB's contextual wording for the Hebrew “dog”, as its footnote explains.
+g 6 = the#1 house
+g 7 = of#1 the LORD
+g 8 = your#0 God
+g 9 = to#0 + any
+g 10 = vow
+g 11 = because
+g 12 = detestable
+g 13 = to#1 the LORD
+g 14 = your#1 God
+g 16 = both
+s 15 = The emphasis is implicit in “both”.
+t whether = Supplied introduction to the two cases.
+t fulfill = Supplied action characterizing payment in connection with a vow.
+t are = Supplied copula before “detestable”.
+
+@ 23:19
+HE: לֹא־תַשִּׁ֣יךְ לְאָחִ֔יךָ נֶ֥שֶׁךְ כֶּ֖סֶף נֶ֣שֶׁךְ אֹ֑כֶל נֶ֕שֶׁךְ כָּל־דָּבָ֖ר אֲשֶׁ֥ר יִשָּֽׁךְ׃
+TOK: 0:לֹא־ 1:תַשִּׁ֣יךְ 2:לְאָחִ֔יךָ 3:נֶ֥שֶׁךְ 4:כֶּ֖סֶף 5:נֶ֣שֶׁךְ 6:אֹ֑כֶל 7:נֶ֕שֶׁךְ 8:כָּל־ 9:דָּבָ֖ר 10:אֲשֶׁ֥ר 11:יִשָּֽׁךְ׃
+EN: Do not charge your brother interest on money, food, or any other type of loan.
+g 0 = Do not
+g 1 = charge
+g 2 = your brother
+g 3 = interest
+g 4 = on money
+g 6 = food
+g 8 = any
+g 9 10 11 = other type of loan
+s 5 7 = The repeated word for interest is expressed once.
+t or = Supplied coordinator closing the list.
+
+@ 23:20
+HE: לַנָּכְרִ֣י תַשִּׁ֔יךְ וּלְאָחִ֖יךָ לֹ֣א תַשִּׁ֑יךְ לְמַ֨עַן יְבָרֶכְךָ֜ יְהוָ֣ה אֱלֹהֶ֗יךָ בְּכֹל֙ מִשְׁלַ֣ח יָדֶ֔ךָ עַל־הָאָ֕רֶץ אֲשֶׁר־אַתָּ֥ה בָא־שָׁ֖מָּה לְרִשְׁתָּֽהּ׃
+TOK: 0:לַנָּכְרִ֣י 1:תַשִּׁ֔יךְ 2:וּלְאָחִ֖יךָ 3:לֹ֣א 4:תַשִּׁ֑יךְ 5:לְמַ֨עַן 6:יְבָרֶכְךָ֜ 7:יְהוָ֣ה 8:אֱלֹהֶ֗יךָ 9:בְּכֹל֙ 10:מִשְׁלַ֣ח 11:יָדֶ֔ךָ 12:עַל־ 13:הָאָ֕רֶץ 14:אֲשֶׁר־ 15:אַתָּ֥ה 16:בָא־ 17:שָׁ֖מָּה 18:לְרִשְׁתָּֽהּ׃
+EN: You may#0 charge a foreigner interest, but not your#0 brother, so that#0 the#0 LORD your#1 God may#1 bless you#0 in#0 everything to#0 which you#1 put your#2 hand in#1 the#1 land that#1 you#2 are entering to#1 possess.
+g 0 = a foreigner
+g 1 = You may charge + interest
+g 2 = but + your#0 brother
+g 3 = not
+g 5 = so that
+g 6 = may#1 bless you
+g 7 = the#0 LORD
+g 8 = your#1 God
+g 9 = in#0 everything
+g 10 = to#0 which you put
+g 11 = your#2 hand
+g 12 = in#1
+g 13 = the#1 land
+g 14 = that#1
+g 15 = you#2
+g 16 = are entering
+g 18 = to#1 possess
+s 4 = The repeated verb for charging interest is expressed once.
+s 17 = The direction is implicit in “the land that you are entering”.
+
+@ 23:21
+HE: כִּֽי־תִדֹּ֥ר נֶ֙דֶר֙ לַיהוָ֣ה אֱלֹהֶ֔יךָ לֹ֥א תְאַחֵ֖ר לְשַׁלְּמ֑וֹ כִּֽי־דָרֹ֨שׁ יִדְרְשֶׁ֜נּוּ יְהוָ֤ה אֱלֹהֶ֙יךָ֙ מֵֽעִמָּ֔ךְ וְהָיָ֥ה בְךָ֖ חֵֽטְא׃
+TOK: 0:כִּֽי־ 1:תִדֹּ֥ר 2:נֶ֙דֶר֙ 3:לַיהוָ֣ה 4:אֱלֹהֶ֔יךָ 5:לֹ֥א 6:תְאַחֵ֖ר 7:לְשַׁלְּמ֑וֹ 8:כִּֽי־ 9:דָרֹ֨שׁ 10:יִדְרְשֶׁ֜נּוּ 11:יְהוָ֤ה 12:אֱלֹהֶ֙יךָ֙ 13:מֵֽעִמָּ֔ךְ 14:וְהָיָ֥ה 15:בְךָ֖ 16:חֵֽטְא׃
+EN: If you#0 make a vow to#0 the LORD your God, do not be#0 slow to#1 keep it#0, because He will#0 surely require it#1 of#0 you#1, and you#2 will#1 be#1 guilty of#1 sin.
+g 0 = If
+g 1 = you#0 make
+g 2 = a vow
+g 3 = to#0 the LORD
+g 4 = your God
+g 5 = do not
+g 6 = be#0 slow
+g 7 = to#1 keep it
+g 8 = because
+g 9 10 = will#0 surely require it
+g 11 = He
+g 13 = of#0 you
+g 14 = and + will#1 be
+g 15 = you#2
+g 16 = guilty of sin
+s 12 = The repeated reference to God is expressed pronominally.
+
+@ 23:22
+HE: וְכִ֥י תֶחְדַּ֖ל לִנְדֹּ֑ר לֹֽא־יִהְיֶ֥ה בְךָ֖ חֵֽטְא׃
+TOK: 0:וְכִ֥י 1:תֶחְדַּ֖ל 2:לִנְדֹּ֑ר 3:לֹֽא־ 4:יִהְיֶ֥ה 5:בְךָ֖ 6:חֵֽטְא׃
+EN: But if you#0 refrain from making a vow, you#1 will not be guilty of sin.
+g 0 = But if
+g 1 = you#0 refrain
+g 2 = from making a vow
+g 3 = not
+g 4 = will + be
+g 5 = you#1
+g 6 = guilty of sin
+
+@ 23:23
+HE: מוֹצָ֥א שְׂפָתֶ֖יךָ תִּשְׁמֹ֣ר וְעָשִׂ֑יתָ כַּאֲשֶׁ֨ר נָדַ֜רְתָּ לַיהוָ֤ה אֱלֹהֶ֙יךָ֙ נְדָבָ֔ה אֲשֶׁ֥ר דִּבַּ֖רְתָּ בְּפִֽיךָ׃
+TOK: 0:מוֹצָ֥א 1:שְׂפָתֶ֖יךָ 2:תִּשְׁמֹ֣ר 3:וְעָשִׂ֑יתָ 4:כַּאֲשֶׁ֨ר 5:נָדַ֜רְתָּ 6:לַיהוָ֤ה 7:אֱלֹהֶ֙יךָ֙ 8:נְדָבָ֔ה 9:אֲשֶׁ֥ר 10:דִּבַּ֖רְתָּ 11:בְּפִֽיךָ׃
+EN: Be careful to#0 follow through on what comes from your#0 lips, because you have freely vowed to#1 the LORD your#1 God with your#2 own mouth.
+g 0 = what comes
+g 1 = from your lips
+g 2 = Be careful
+g 3 = to#0 follow through on
+g 4 = because
+g 5 = you have + vowed
+g 6 = to#1 the LORD
+g 7 = your#1 God
+g 8 = freely
+g 11 = with your own mouth
+s 9 = The repeated relative is implicit once its content is expressed in the clause about vowing.
+s 10 = The speaking is implicit in making the vow with one's mouth.
+
+@ 23:24
+HE: כִּ֤י תָבֹא֙ בְּכֶ֣רֶם רֵעֶ֔ךָ וְאָכַלְתָּ֧ עֲנָבִ֛ים כְּנַפְשְׁךָ֖ שָׂבְעֶ֑ךָ וְאֶֽל־כֶּלְיְךָ֖ לֹ֥א תִתֵּֽן׃
+TOK: 0:כִּ֤י 1:תָבֹא֙ 2:בְּכֶ֣רֶם 3:רֵעֶ֔ךָ 4:וְאָכַלְתָּ֧ 5:עֲנָבִ֛ים 6:כְּנַפְשְׁךָ֖ 7:שָׂבְעֶ֑ךָ 8:וְאֶֽל־ 9:כֶּלְיְךָ֖ 10:לֹ֥א 11:תִתֵּֽן׃
+EN: When you#0 enter your#0 neighbor’s vineyard, you#1 may eat your#1 fill of grapes, but you#2 must not put any in your#2 basket.
+g 0 = When
+g 1 = you#0 enter
+g 2 = vineyard
+g 3 = your#0 neighbor’s
+g 4 = you#1 may eat
+g 5 = grapes
+g 6 = your#1
+g 7 = fill of
+g 8 = but + in
+g 9 = your#2 basket
+g 10 = not
+g 11 = you#2 must + put
+t any = Supplied object of putting grapes in the basket.
+
+@ 23:25
+HE: כִּ֤י תָבֹא֙ בְּקָמַ֣ת רֵעֶ֔ךָ וְקָטַפְתָּ֥ מְלִילֹ֖ת בְּיָדֶ֑ךָ וְחֶרְמֵשׁ֙ לֹ֣א תָנִ֔יף עַ֖ל קָמַ֥ת רֵעֶֽךָ׃
+TOK: 0:כִּ֤י 1:תָבֹא֙ 2:בְּקָמַ֣ת 3:רֵעֶ֔ךָ 4:וְקָטַפְתָּ֥ 5:מְלִילֹ֖ת 6:בְּיָדֶ֑ךָ 7:וְחֶרְמֵשׁ֙ 8:לֹ֣א 9:תָנִ֔יף 10:עַ֖ל 11:קָמַ֥ת 12:רֵעֶֽךָ׃
+EN: When you#0 enter your#0 neighbor’s#0 grainfield, you#1 may pluck the heads of grain#0 with your#1 hand, but you#2 must not put a sickle to your#2 neighbor’s#1 grain#1.
+g 0 = When
+g 1 = you#0 enter
+g 2 = grainfield
+g 3 = your#0 neighbor’s
+g 4 = you#1 may pluck
+g 5 = the heads of grain
+g 6 = with your hand
+g 7 = but + a sickle
+g 8 = not
+g 9 = you#2 must + put
+g 10 = to
+g 11 = grain#1
+g 12 = your#2 neighbor’s

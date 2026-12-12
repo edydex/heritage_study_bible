@@ -1,0 +1,427 @@
+# Old Testament BSB review: Ezra 5
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 5:1
+HE: וְהִתְנַבִּ֞י חַגַּ֣י נביאה וּזְכַרְיָ֤ה בַר־עִדּוֹא֙ נביאיא עַל־יְה֣וּדָיֵ֔א דִּ֥י בִיה֖וּד וּבִירוּשְׁלֶ֑ם בְּשֻׁ֛ם אֱלָ֥הּ יִשְׂרָאֵ֖ל עֲלֵיהֽוֹן׃
+TOK: 0:וְהִתְנַבִּ֞י 1:חַגַּ֣י 2:נביאה 3:וּזְכַרְיָ֤ה 4:בַר־ 5:עִדּוֹא֙ 6:נביאיא 7:עַל־ 8:יְה֣וּדָיֵ֔א 9:דִּ֥י 10:בִיה֖וּד 11:וּבִירוּשְׁלֶ֑ם 12:בְּשֻׁ֛ם 13:אֱלָ֥הּ 14:יִשְׂרָאֵ֖ל 15:עֲלֵיהֽוֹן׃
+EN: Later, the#0 prophets Haggai and#0 Zechariah son of#0 Iddo prophesied to the#1 Jews in#0 Judah and#1 Jerusalem in#1 the#2 name of#1 the#3 God of#2 Israel, who was over them.
+g 1 = Haggai
+g 3 = and#0 Zechariah
+g 4 = son
+g 5 = of#0 Iddo
+g 7 = to
+g 8 = the#1 Jews
+g 10 = in#0 Judah
+g 11 = and#1 Jerusalem
+g 12 = in#1 the name
+g 13 = of#1 the God
+g 14 = of#2 Israel
+g 0 = Later + prophesied
+g 6 = the#0 prophets // Written נביאיא; read נְבִיַּיָּא.
+g 15 = over them
+s 2 = The BSB gives the plural title for both prophets; written נביאה has qere נְבִיָּא.
+s 9 = The BSB states the Jews' location without a relative particle.
+t who was = English adds a relative clause and finite copula for the description of God.
+
+@ 5:2
+HE: בֵּאדַ֡יִן קָ֠מוּ זְרֻבָּבֶ֤ל בַּר־שְׁאַלְתִּיאֵל֙ וְיֵשׁ֣וּעַ בַּר־יֽוֹצָדָ֔ק וְשָׁרִ֣יו לְמִבְנֵ֔א בֵּ֥ית אֱלָהָ֖א דִּ֣י בִירֽוּשְׁלֶ֑ם וְעִמְּה֛וֹן נביאיא דִֽי־אֱלָהָ֖א מְסָעֲדִ֥ין לְהֽוֹן׃
+TOK: 0:בֵּאדַ֡יִן 1:קָ֠מוּ 2:זְרֻבָּבֶ֤ל 3:בַּר־ 4:שְׁאַלְתִּיאֵל֙ 5:וְיֵשׁ֣וּעַ 6:בַּר־ 7:יֽוֹצָדָ֔ק 8:וְשָׁרִ֣יו 9:לְמִבְנֵ֔א 10:בֵּ֥ית 11:אֱלָהָ֖א 12:דִּ֣י 13:בִירֽוּשְׁלֶ֑ם 14:וְעִמְּה֛וֹן 15:נביאיא 16:דִֽי־ 17:אֱלָהָ֖א 18:מְסָעֲדִ֥ין 19:לְהֽוֹן׃
+EN: Then Zerubbabel son#0 of#0 Shealtiel and#0 Jeshua son#1 of#1 Jozadak rose up and#1 began to rebuild the#0 house of#2 God#0 in Jerusalem. And the#1 prophets of#3 God#1 were with them#0, helping them#1.
+g 0 = Then
+g 1 = rose up
+g 2 = Zerubbabel
+g 3 = son#0
+g 4 = of#0 Shealtiel
+g 5 = and#0 Jeshua
+g 6 = son#1
+g 7 = of#1 Jozadak
+g 8 = and#1 began
+g 9 = to rebuild
+g 10 = the#0 house
+g 11 = of#2 God
+g 13 = in Jerusalem
+g 18 = helping
+g 19 = them#1
+g 14 = And + with them
+g 15 = the#1 prophets // Written נביאיא; read נְבִיַּיָּא.
+g 16 = of#3
+g 17 = God#1
+s 12 = English gives the house's location without a relative particle.
+t were = English supplies a finite copula in the statement of the prophets' presence.
+
+@ 5:3
+HE: בֵּהּ־זִמְנָא֩ אֲתָ֨א עֲלֵיה֜וֹן תַּ֠תְּנַי פַּחַ֧ת עֲבַֽר־נַהֲרָ֛ה וּשְׁתַ֥ר בּוֹזְנַ֖י וּכְנָוָתְה֑וֹן וְכֵן֙ אָמְרִ֣ין לְהֹ֔ם מַן־שָׂ֨ם לְכֹ֜ם טְעֵ֗ם בַּיְתָ֤א דְנָה֙ לִבְּנֵ֔א וְאֻשַּׁרְנָ֥א דְנָ֖ה לְשַׁכְלָלָֽה׃
+TOK: 0:בֵּהּ־ 1:זִמְנָא֩ 2:אֲתָ֨א 3:עֲלֵיה֜וֹן 4:תַּ֠תְּנַי 5:פַּחַ֧ת 6:עֲבַֽר־ 7:נַהֲרָ֛ה 8:וּשְׁתַ֥ר 9:בּוֹזְנַ֖י 10:וּכְנָוָתְה֑וֹן 11:וְכֵן֙ 12:אָמְרִ֣ין 13:לְהֹ֔ם 14:מַן־ 15:שָׂ֨ם 16:לְכֹ֜ם 17:טְעֵ֗ם 18:בַּיְתָ֤א 19:דְנָה֙ 20:לִבְּנֵ֔א 21:וְאֻשַּׁרְנָ֥א 22:דְנָ֖ה 23:לְשַׁכְלָלָֽה׃
+EN: At that time Tattenai the#0 governor of#0 the#1 region west of#1 the#2 Euphrates, Shethar-bozenai, and#0 their associates went to#0 the#3 Jews and#1 asked, “Who authorized you to#1 rebuild this#0 temple and#2 restore this#1 structure?”
+g 2 = went
+g 4 = Tattenai
+g 5 = the#0 governor
+g 6 = west
+g 7 = of#1 the Euphrates
+g 8 9 = Shethar-bozenai
+g 10 = and#0 their associates
+g 12 = and#1 asked
+g 14 = Who
+g 18 = temple
+g 19 = this#0
+g 20 = to#1 rebuild
+g 22 = this#1
+g 0 1 = At that time
+g 3 = to#0
+g 15 17 = authorized // He set a decree.
+g 16 = you
+g 21 = and#2 + structure
+g 23 = restore
+s 11 = The manner of speaking is expressed by introducing the quoted question.
+s 13 = The BSB leaves the addressees of asked implicit.
+t the#3 Jews = English specifies the people named only by the pronominal suffix.
+t of#0 the region = The BSB makes the scope of the governor’s mandate explicit.
+
+@ 5:4
+HE: אֱדַ֥יִן כְּנֵ֖מָא אֲמַ֣רְנָא לְּהֹ֑ם מַן־אִנּוּן֙ שְׁמָהָ֣ת גֻּבְרַיָּ֔א דִּֽי־דְנָ֥ה בִנְיָנָ֖א בָּנַֽיִן׃
+TOK: 0:אֱדַ֥יִן 1:כְּנֵ֖מָא 2:אֲמַ֣רְנָא 3:לְּהֹ֑ם 4:מַן־ 5:אִנּוּן֙ 6:שְׁמָהָ֣ת 7:גֻּבְרַיָּ֔א 8:דִּֽי־ 9:דְנָ֥ה 10:בִנְיָנָ֖א 11:בָּנַֽיִן׃
+EN: They also asked, “What are#0 the#0 names of the#1 men who are#1 constructing this building?”
+g 4 = What
+g 5 = are#0
+g 6 = the#0 names
+g 7 = of the men
+g 8 = who
+g 9 = this
+g 10 = building
+g 11 = are#1 constructing
+g 0 = also
+s 1 = English omits the separate indication of how they spoke.
+s 2 = Registered ezra-5-4, where the BSB follows a third-person verb instead of the installed first-person form.
+s 3 = The BSB omits the recipient of the question as understood from context.
+t They = Registered ezra-5-4, where the BSB follows the Septuagint and Syriac for the third-person subject.
+t asked = Registered ezra-5-4, where the BSB follows the differing speech verb.
+
+@ 5:5
+HE: וְעֵ֣ין אֱלָהֲהֹ֗ם הֲוָת֙ עַל־שָׂבֵ֣י יְהוּדָיֵ֔א וְלָא־בַטִּ֣לוּ הִמּ֔וֹ עַד־טַעְמָ֖א לְדָרְיָ֣וֶשׁ יְהָ֑ךְ וֶאֱדַ֛יִן יְתִיב֥וּן נִשְׁתְּוָנָ֖א עַל־דְּנָֽה׃
+TOK: 0:וְעֵ֣ין 1:אֱלָהֲהֹ֗ם 2:הֲוָת֙ 3:עַל־ 4:שָׂבֵ֣י 5:יְהוּדָיֵ֔א 6:וְלָא־ 7:בַטִּ֣לוּ 8:הִמּ֔וֹ 9:עַד־ 10:טַעְמָ֖א 11:לְדָרְיָ֣וֶשׁ 12:יְהָ֑ךְ 13:וֶאֱדַ֛יִן 14:יְתִיב֥וּן 15:נִשְׁתְּוָנָ֖א 16:עַל־ 17:דְּנָֽה׃
+EN: But the#0 eye of#0 their God was#0 on the#1 elders of#1 the#2 Jews, so that they were#0 not stopped until a report was#1 sent to Darius and written instructions about this matter were#1 returned.
+g 0 = But the eye
+g 1 = of#0 their God
+g 2 = was#0
+g 3 = on
+g 4 = the#1 elders
+g 5 = of#1 the Jews
+g 9 = until
+g 10 = a report
+g 11 = to Darius
+g 12 = was#1 sent
+g 13 = and
+g 14 = were#1 returned
+g 15 = written instructions
+g 16 = about
+g 17 = this matter
+g 6 7 = so that + were not stopped
+g 8 = they // The BSB makes the object of stopping the subject of its passive.
+
+@ 5:6
+HE: פַּרְשֶׁ֣גֶן אִ֠גַּרְתָּא דִּֽי־שְׁלַ֞ח תַּתְּנַ֣י׀ פַּחַ֣ת עֲבַֽר־נַהֲרָ֗ה וּשְׁתַ֤ר בּוֹזְנַי֙ וּכְנָ֣וָתֵ֔הּ אֲפַ֨רְסְכָיֵ֔א דִּ֖י בַּעֲבַ֣ר נַהֲרָ֑ה עַל־דָּרְיָ֖וֶשׁ מַלְכָּֽא׃
+TOK: 0:פַּרְשֶׁ֣גֶן 1:אִ֠גַּרְתָּא 2:דִּֽי־ 3:שְׁלַ֞ח 4:תַּתְּנַ֣י׀ 5:פַּחַ֣ת 6:עֲבַֽר־ 7:נַהֲרָ֗ה 8:וּשְׁתַ֤ר 9:בּוֹזְנַי֙ 10:וּכְנָ֣וָתֵ֔הּ 11:אֲפַ֨רְסְכָיֵ֔א 12:דִּ֖י 13:בַּעֲבַ֣ר 14:נַהֲרָ֑ה 15:עַל־ 16:דָּרְיָ֖וֶשׁ 17:מַלְכָּֽא׃
+EN: This is the#0 text of#0 the#1 letter that Tattenai the#2 governor of#1 the#3 region#0 west of#2 the#4 Euphrates, Shethar-bozenai, and their associates, the#5 officials in the#6 region#1, sent to King Darius.
+g 1 = of#0 the letter
+g 2 = that
+g 3 = sent
+g 4 = Tattenai
+g 5 = the#2 governor
+g 7 = of#2 the Euphrates
+g 8 9 = Shethar-bozenai
+g 10 = and their associates
+g 11 = the#5 officials
+g 15 = to
+g 16 = Darius
+g 17 = King
+g 0 = the#0 text
+g 6 = west
+g 13 14 = in the region // The BSB abbreviates the repeated designation beyond the River.
+s 12 = English identifies the officials' location without a separate relative particle.
+t This is = English introduces the letter with a demonstrative and copula.
+t of#1 the region = English makes the scope of the governor's mandate explicit.
+
+@ 5:7
+HE: פִּתְגָמָ֖א שְׁלַ֣חוּ עֲל֑וֹהִי וְכִדְנָה֙ כְּתִ֣יב בְּגַוֵּ֔הּ לְדָרְיָ֥וֶשׁ מַלְכָּ֖א שְׁלָמָ֥א כֹֽלָּא׃
+TOK: 0:פִּתְגָמָ֖א 1:שְׁלַ֣חוּ 2:עֲל֑וֹהִי 3:וְכִדְנָה֙ 4:כְּתִ֣יב 5:בְּגַוֵּ֔הּ 6:לְדָרְיָ֥וֶשׁ 7:מַלְכָּ֖א 8:שְׁלָמָ֥א 9:כֹֽלָּא׃
+EN: The report they sent him read as follows:  To King Darius:  All peace.
+g 0 = The report
+g 1 = they sent
+g 2 = him
+g 6 = To + Darius
+g 7 = King
+g 8 = peace
+g 9 = All
+g 3 = as follows
+g 4 = read
+s 5 = English introduces the contents without saying in it.
+
+@ 5:8
+HE: יְדִ֣יעַ׀ לֶהֱוֵ֣א לְמַלְכָּ֗א דִּֽי־אֲזַ֜לְנָא לִיה֤וּד מְדִֽינְתָּא֙ לְבֵית֙ אֱלָהָ֣א רַבָּ֔א וְה֤וּא מִתְבְּנֵא֙ אֶ֣בֶן גְּלָ֔ל וְאָ֖ע מִתְּשָׂ֣ם בְּכֻתְלַיָּ֑א וַעֲבִ֥ידְתָּא דָ֛ךְ אָסְפַּ֥רְנָא מִתְעַבְדָ֖א וּמַצְלַ֥ח בְּיֶדְהֹֽם׃
+TOK: 0:יְדִ֣יעַ׀ 1:לֶהֱוֵ֣א 2:לְמַלְכָּ֗א 3:דִּֽי־ 4:אֲזַ֜לְנָא 5:לִיה֤וּד 6:מְדִֽינְתָּא֙ 7:לְבֵית֙ 8:אֱלָהָ֣א 9:רַבָּ֔א 10:וְה֤וּא 11:מִתְבְּנֵא֙ 12:אֶ֣בֶן 13:גְּלָ֔ל 14:וְאָ֖ע 15:מִתְּשָׂ֣ם 16:בְּכֻתְלַיָּ֑א 17:וַעֲבִ֥ידְתָּא 18:דָ֛ךְ 19:אָסְפַּ֥רְנָא 20:מִתְעַבְדָ֖א 21:וּמַצְלַ֥ח 22:בְּיֶדְהֹֽם׃
+EN: Let it#0 be known to#0 the#0 king that we went into the#1 province of#0 Judah, to#1 the#2 house of#1 the#3 great God. The people are rebuilding it#1 with large stones, and#0 placing timbers in#0 the#4 walls. This work is#0 being carried out diligently and#1 is#1 prospering in#1 their hands.
+g 0 = known
+g 1 = Let it be
+g 2 = to#0 the king
+g 3 = that
+g 4 = we went
+g 7 = to#1 the house
+g 16 = in#0 the walls
+g 17 = work
+g 18 = This
+g 19 = diligently
+g 20 = is#0 being carried out
+g 21 = and#1 is prospering
+g 22 = in#1 their hands
+g 5 = into + of#0 Judah
+g 6 = the#1 province
+g 8 = of#1 + God
+g 9 = the#3 great
+g 10 = it#1
+g 11 = are rebuilding
+g 12 13 = with large stones
+g 14 = and#0 + timbers
+g 15 = placing
+t The people = English gives an explicit agent for the passive rebuilding clause.
+
+@ 5:9
+HE: אֱדַ֗יִן שְׁאֵ֙לְנָא֙ לְשָׂבַיָּ֣א אִלֵּ֔ךְ כְּנֵ֖מָא אֲמַ֣רְנָא לְּהֹ֑ם מַן־שָׂ֨ם לְכֹ֜ם טְעֵ֗ם בַּיְתָ֤א דְנָה֙ לְמִבְנְיָ֔ה וְאֻשַּׁרְנָ֥א דְנָ֖ה לְשַׁכְלָלָֽה׃
+TOK: 0:אֱדַ֗יִן 1:שְׁאֵ֙לְנָא֙ 2:לְשָׂבַיָּ֣א 3:אִלֵּ֔ךְ 4:כְּנֵ֖מָא 5:אֲמַ֣רְנָא 6:לְּהֹ֑ם 7:מַן־ 8:שָׂ֨ם 9:לְכֹ֜ם 10:טְעֵ֗ם 11:בַּיְתָ֤א 12:דְנָה֙ 13:לְמִבְנְיָ֔ה 14:וְאֻשַּׁרְנָ֥א 15:דְנָ֖ה 16:לְשַׁכְלָלָֽה׃
+EN: So we questioned the elders and#0 asked, “Who authorized you to rebuild this#0 temple and#1 restore this#1 structure?”
+g 0 = So
+g 1 = we questioned
+g 7 = Who
+g 9 = you
+g 11 = temple
+g 12 = this#0
+g 13 = to rebuild
+g 15 = this#1
+g 2 = the elders
+g 8 10 = authorized
+g 14 = and#1 + structure
+g 16 = restore
+s 3 = The BSB identifies the elders without a separate demonstrative.
+s 4 = English omits the separate statement of the manner of speech.
+s 6 = The previous clause already names the questioned people.
+t and#0 = English coordinates questioning the elders with the statement of what they asked.
+g 5 = asked
+
+@ 5:10
+HE: וְאַ֧ף שְׁמָהָתְהֹ֛ם שְׁאֵ֥לְנָא לְּהֹ֖ם לְהוֹדָעוּתָ֑ךְ דִּ֛י נִכְתֻּ֥ב שֻׁם־גֻּבְרַיָּ֖א דִּ֥י בְרָאשֵׁיהֹֽם׃
+TOK: 0:וְאַ֧ף 1:שְׁמָהָתְהֹ֛ם 2:שְׁאֵ֥לְנָא 3:לְּהֹ֖ם 4:לְהוֹדָעוּתָ֑ךְ 5:דִּ֛י 6:נִכְתֻּ֥ב 7:שֻׁם־ 8:גֻּבְרַיָּ֖א 9:דִּ֥י 10:בְרָאשֵׁיהֹֽם׃
+EN: We also asked for#0 their#0 names#0, so that we could write down the names#1 of their#1 leaders for#1 your information.
+g 4 = for#1 your information
+g 5 = so that
+g 6 = we could write down
+g 7 = the names
+g 0 = also
+g 1 = their#0 names
+g 2 = We + asked for
+g 8 9 10 = of their leaders
+s 3 = The addressees are implicit where the BSB states that they requested the names themselves.
+
+@ 5:11
+HE: וּכְנֵ֥מָא פִתְגָמָ֖א הֲתִיב֣וּנָא לְמֵמַ֑ר אֲנַ֣חְנָא הִמּ֡וֹ עַבְדוֹהִי֩ דִֽי־אֱלָ֨הּ שְׁמַיָּ֜א וְאַרְעָ֗א וּבָנַ֤יִן בַּיְתָא֙ דִּֽי־הֲוָ֨א בְנֵ֜ה מִקַּדְמַ֤ת דְּנָה֙ שְׁנִ֣ין שַׂגִּיאָ֔ן וּמֶ֤לֶךְ לְיִשְׂרָאֵל֙ רַ֔ב בְּנָ֖הִי וְשַׁכְלְלֵֽהּ׃
+TOK: 0:וּכְנֵ֥מָא 1:פִתְגָמָ֖א 2:הֲתִיב֣וּנָא 3:לְמֵמַ֑ר 4:אֲנַ֣חְנָא 5:הִמּ֡וֹ 6:עַבְדוֹהִי֩ 7:דִֽי־ 8:אֱלָ֨הּ 9:שְׁמַיָּ֜א 10:וְאַרְעָ֗א 11:וּבָנַ֤יִן 12:בַּיְתָא֙ 13:דִּֽי־ 14:הֲוָ֨א 15:בְנֵ֜ה 16:מִקַּדְמַ֤ת 17:דְּנָה֙ 18:שְׁנִ֣ין 19:שַׂגִּיאָ֔ן 20:וּמֶ֤לֶךְ 21:לְיִשְׂרָאֵל֙ 22:רַ֔ב 23:בְּנָ֖הִי 24:וְשַׁכְלְלֵֽהּ׃
+EN: And this is the#0 answer they returned:  “We are#0 servants of#0 the#1 God of#1 heaven and#0 earth, and#1 we are#1 rebuilding the#2 temple that was built#0 many years ago, which a great king of#2 Israel built#1 and#2 completed.
+g 0 = And this
+g 2 = they returned
+g 4 = We
+g 5 = are#0
+g 6 = servants
+g 9 = of#1 heaven
+g 10 = and#0 earth
+g 11 = and#1 we are rebuilding
+g 12 = the#2 temple
+g 13 = that
+g 14 = was
+g 15 = built#0
+g 18 = years
+g 19 = many
+g 21 = of#2 Israel
+g 24 = and#2 completed
+g 1 = the#0 answer
+g 7 = of#0
+g 8 = the#1 God
+g 16 17 = ago
+g 20 = a + king
+g 22 = great
+g 23 = which + built#1
+s 3 = The introduction to the quotation does not repeat the speech verb.
+t is = English supplies a finite copula for the identification of the response.
+
+@ 5:12
+HE: לָהֵ֗ן מִן־דִּ֨י הַרְגִּ֤זוּ אֲבָהֳתַ֙נָא֙ לֶאֱלָ֣הּ שְׁמַיָּ֔א יְהַ֣ב הִמּ֔וֹ בְּיַ֛ד נְבוּכַדְנֶצַּ֥ר מֶֽלֶךְ־בָּבֶ֖ל כסדיא וּבַיְתָ֤ה דְנָה֙ סַתְרֵ֔הּ וְעַמָּ֖ה הַגְלִ֥י לְבָבֶֽל׃
+TOK: 0:לָהֵ֗ן 1:מִן־ 2:דִּ֨י 3:הַרְגִּ֤זוּ 4:אֲבָהֳתַ֙נָא֙ 5:לֶאֱלָ֣הּ 6:שְׁמַיָּ֔א 7:יְהַ֣ב 8:הִמּ֔וֹ 9:בְּיַ֛ד 10:נְבוּכַדְנֶצַּ֥ר 11:מֶֽלֶךְ־ 12:בָּבֶ֖ל 13:כסדיא 14:וּבַיְתָ֤ה 15:דְנָה֙ 16:סַתְרֵ֔הּ 17:וְעַמָּ֖ה 18:הַגְלִ֥י 19:לְבָבֶֽל׃
+EN: But since our fathers angered the#0 God of#0 heaven, He delivered them into the#1 hand of#1 Nebuchadnezzar king of#2 Babylon#0, the#2 Chaldean who destroyed this temple and carried away the#3 people to Babylon#1.
+g 0 = But
+g 3 = angered
+g 4 = our fathers
+g 5 = the#0 God
+g 6 = of#0 heaven
+g 7 = He delivered
+g 8 = them
+g 9 = into the hand
+g 10 = of#1 Nebuchadnezzar
+g 11 = king
+g 12 = of#2 Babylon
+g 14 = temple
+g 15 = this
+g 16 = who destroyed
+g 19 = to Babylon
+g 1 2 = since
+g 13 = the#2 Chaldean // Written כסדיא; read כַּסְדָּאָה.
+g 17 = and + the#3 people
+g 18 = carried away
+
+@ 5:13
+HE: בְּרַם֙ בִּשְׁנַ֣ת חֲדָ֔ה לְכ֥וֹרֶשׁ מַלְכָּ֖א דִּ֣י בָבֶ֑ל כּ֤וֹרֶשׁ מַלְכָּא֙ שָׂ֣ם טְעֵ֔ם בֵּית־אֱלָהָ֥א דְנָ֖ה לִבְּנֵֽא׃
+TOK: 0:בְּרַם֙ 1:בִּשְׁנַ֣ת 2:חֲדָ֔ה 3:לְכ֥וֹרֶשׁ 4:מַלְכָּ֖א 5:דִּ֣י 6:בָבֶ֑ל 7:כּ֤וֹרֶשׁ 8:מַלְכָּא֙ 9:שָׂ֣ם 10:טְעֵ֔ם 11:בֵּית־ 12:אֱלָהָ֥א 13:דְנָ֖ה 14:לִבְּנֵֽא׃
+EN: In his first year, however, Cyrus king of#0 Babylon issued a decree to rebuild this house of#1 God.
+g 0 = however
+g 4 = king
+g 5 = of#0
+g 6 = Babylon
+g 9 = issued
+g 10 = a decree
+g 11 = house
+g 12 = of#1 God
+g 13 = this
+g 14 = to rebuild
+g 1 = In + year
+g 2 = first
+g 3 = his
+g 7 = Cyrus
+s 8 = The BSB states the royal title once for the two references to Cyrus.
+
+@ 5:14
+HE: וְ֠אַף מָאנַיָּ֣א דִֽי־בֵית־אֱלָהָא֮ דִּ֣י דַהֲבָ֣ה וְכַסְפָּא֒ דִּ֣י נְבוּכַדְנֶצַּ֗ר הַנְפֵּק֙ מִן־הֵֽיכְלָא֙ דִּ֣י בִֽירוּשְׁלֶ֔ם וְהֵיבֵ֣ל הִמּ֔וֹ לְהֵיכְלָ֖א דִּ֣י בָבֶ֑ל הַנְפֵּ֨ק הִמּ֜וֹ כּ֣וֹרֶשׁ מַלְכָּ֗א מִן־הֵֽיכְלָא֙ דִּ֣י בָבֶ֔ל וִיהִ֙יבוּ֙ לְשֵׁשְׁבַּצַּ֣ר שְׁמֵ֔הּ דִּ֥י פֶחָ֖ה שָׂמֵֽהּ׃
+TOK: 0:וְ֠אַף 1:מָאנַיָּ֣א 2:דִֽי־ 3:בֵית־ 4:אֱלָהָא֮ 5:דִּ֣י 6:דַהֲבָ֣ה 7:וְכַסְפָּא֒ 8:דִּ֣י 9:נְבוּכַדְנֶצַּ֗ר 10:הַנְפֵּק֙ 11:מִן־ 12:הֵֽיכְלָא֙ 13:דִּ֣י 14:בִֽירוּשְׁלֶ֔ם 15:וְהֵיבֵ֣ל 16:הִמּ֔וֹ 17:לְהֵיכְלָ֖א 18:דִּ֣י 19:בָבֶ֑ל 20:הַנְפֵּ֨ק 21:הִמּ֜וֹ 22:כּ֣וֹרֶשׁ 23:מַלְכָּ֗א 24:מִן־ 25:הֵֽיכְלָא֙ 26:דִּ֣י 27:בָבֶ֔ל 28:וִיהִ֙יבוּ֙ 29:לְשֵׁשְׁבַּצַּ֣ר 30:שְׁמֵ֔הּ 31:דִּ֥י 32:פֶחָ֖ה 33:שָׂמֵֽהּ׃
+EN: He also removed from#0 the#0 temple#0 of#0 Babylon the#1 gold and#0 silver articles#0 belonging to#0 the#2 house of#1 God, which Nebuchadnezzar had taken and#1 carried there from#1 the#3 temple#1 in Jerusalem. King Cyrus gave these articles#1 to#1 a man named Sheshbazzar, whom he appointed governor
+g 1 = articles#0
+g 2 = belonging to
+g 3 = the#2 house
+g 4 = of#1 God
+g 6 = the#1 gold
+g 7 = and#0 silver
+g 9 = Nebuchadnezzar
+g 10 = had taken
+g 11 = from#1
+g 12 = the#3 temple
+g 14 = in Jerusalem
+g 15 = and#1 carried
+g 20 = removed
+g 22 = Cyrus
+g 23 = King
+g 24 = from#0
+g 25 = the#0 temple
+g 26 = of#0
+g 27 = Babylon
+g 28 = gave
+g 29 = to#1 + Sheshbazzar
+g 32 = governor
+g 0 = also
+g 8 = which
+g 17 18 19 = there // The BSB refers to the temple in Babylon by a locative adverb at this occurrence.
+g 30 = named
+g 31 = whom
+g 33 = he appointed
+s 5 = English uses the two metals as adjectives without a separate relative particle.
+s 13 = English gives the location of the temple without a relative particle.
+s 16 21 = The articles are expressed as a shared object in the BSB.
+t He = English gives the subject of the removal from the preceding account.
+t these articles = English states the understood object when Cyrus gives them to Sheshbazzar.
+t a man = The BSB explicitly introduces Sheshbazzar as the recipient before giving his name.
+
+@ 5:15
+HE: וַאֲמַר־לֵ֓הּ׀ אלה מָֽאנַיָּ֔א שֵׂ֚א אֵֽזֶל־אֲחֵ֣ת הִמּ֔וֹ בְּהֵיכְלָ֖א דִּ֣י בִירוּשְׁלֶ֑ם וּבֵ֥ית אֱלָהָ֖א יִתְבְּנֵ֥א עַל־אַתְרֵֽהּ׃
+TOK: 0:וַאֲמַר־ 1:לֵ֓הּ׀ 2:אלה 3:מָֽאנַיָּ֔א 4:שֵׂ֚א 5:אֵֽזֶל־ 6:אֲחֵ֣ת 7:הִמּ֔וֹ 8:בְּהֵיכְלָ֖א 9:דִּ֣י 10:בִירוּשְׁלֶ֑ם 11:וּבֵ֥ית 12:אֱלָהָ֖א 13:יִתְבְּנֵ֥א 14:עַל־ 15:אַתְרֵֽהּ׃
+EN: and#0 instructed, ‘Take these articles, put them in#0 the#0 temple in#1 Jerusalem, and#1 let the#1 house of God be rebuilt on its original site.’
+g 0 = and#0 instructed
+g 3 = articles
+g 4 = Take
+g 6 = put
+g 7 = them
+g 8 = in#0 the temple
+g 10 = in#1 Jerusalem
+g 12 = of God
+g 14 = on
+g 15 = its original site
+g 2 = these // Written אלה; read אֵל.
+g 11 = and#1 + the#1 house
+g 13 = let + be rebuilt
+s 1 = The addressee is implicit from the appointment in the previous verse.
+s 5 = The BSB expresses the action as a direction to put the articles in the temple without a separate go.
+s 9 = English gives the temple's location without a relative particle.
+
+@ 5:16
+HE: אֱדַ֙יִן֙ שֵׁשְׁבַּצַּ֣ר דֵּ֔ךְ אֲתָ֗א יְהַ֧ב אֻשַּׁיָּ֛א דִּי־בֵ֥ית אֱלָהָ֖א דִּ֣י בִירוּשְׁלֶ֑ם וּמִן־אֱדַ֧יִן וְעַד־כְּעַ֛ן מִתְבְּנֵ֖א וְלָ֥א שְׁלִֽם׃
+TOK: 0:אֱדַ֙יִן֙ 1:שֵׁשְׁבַּצַּ֣ר 2:דֵּ֔ךְ 3:אֲתָ֗א 4:יְהַ֧ב 5:אֻשַּׁיָּ֛א 6:דִּי־ 7:בֵ֥ית 8:אֱלָהָ֖א 9:דִּ֣י 10:בִירוּשְׁלֶ֑ם 11:וּמִן־ 12:אֱדַ֧יִן 13:וְעַד־ 14:כְּעַ֛ן 15:מִתְבְּנֵ֖א 16:וְלָ֥א 17:שְׁלִֽם׃
+EN: So this Sheshbazzar came and#0 laid the#0 foundation of#0 the#1 house of#1 God in Jerusalem, and#1 from that time until now it#0 has#0 been#0 under construction, but it#1 has#1 not yet been#1 completed.”
+g 0 = So
+g 1 = Sheshbazzar
+g 2 = this
+g 3 = came
+g 5 = the#0 foundation
+g 6 = of#0
+g 7 = the#1 house
+g 8 = of#1 God
+g 10 = in Jerusalem
+g 11 = and#1 from
+g 12 = that time
+g 13 = until
+g 14 = now
+g 15 = it#0 has been under construction
+g 4 = laid
+g 16 17 = but it has not + been#1 completed
+s 9 = English gives the temple's location without a relative particle.
+t and#0 = English coordinates arrival with laying the foundation.
+t yet = English specifies continuing incompletion through the present.
+
+@ 5:17
+HE: וּכְעַ֞ן הֵ֧ן עַל־מַלְכָּ֣א טָ֗ב יִ֠תְבַּקַּר בְּבֵ֨ית גִּנְזַיָּ֜א דִּי־מַלְכָּ֣א תַמָּה֮ דִּ֣י בְּבָבֶל֒ הֵ֣ן אִיתַ֗י דִּֽי־מִן־כּ֤וֹרֶשׁ מַלְכָּא֙ שִׂ֣ים טְעֵ֔ם לְמִבְנֵ֛א בֵּית־אֱלָהָ֥א דֵ֖ךְ בִּירוּשְׁלֶ֑ם וּרְע֥וּת מַלְכָּ֛א עַל־דְּנָ֖ה יִשְׁלַ֥ח עֲלֶֽינָא׃
+TOK: 0:וּכְעַ֞ן 1:הֵ֧ן 2:עַל־ 3:מַלְכָּ֣א 4:טָ֗ב 5:יִ֠תְבַּקַּר 6:בְּבֵ֨ית 7:גִּנְזַיָּ֜א 8:דִּי־ 9:מַלְכָּ֣א 10:תַמָּה֮ 11:דִּ֣י 12:בְּבָבֶל֒ 13:הֵ֣ן 14:אִיתַ֗י 15:דִּֽי־ 16:מִן־ 17:כּ֤וֹרֶשׁ 18:מַלְכָּא֙ 19:שִׂ֣ים 20:טְעֵ֔ם 21:לְמִבְנֵ֛א 22:בֵּית־ 23:אֱלָהָ֥א 24:דֵ֖ךְ 25:בִּירוּשְׁלֶ֑ם 26:וּרְע֥וּת 27:מַלְכָּ֛א 28:עַל־ 29:דְּנָ֖ה 30:יִשְׁלַ֥ח 31:עֲלֶֽינָא׃
+EN: Now, therefore, if#0 it pleases the#0 king#0, let#0 a#0 search be made of#0 the#1 royal archives in#0 Babylon to#0 see if#1 King Cyrus did indeed issue a#1 decree to#1 rebuild the#2 house of#1 God in#1 Jerusalem. Then let#1 the#3 king#1 send us his decision in#2 this matter.
+g 0 = Now, therefore
+g 1 = if#0
+g 3 = the#0 king
+g 4 = it pleases
+g 5 = let#0 a search be made
+g 12 = in#0 Babylon
+g 17 = Cyrus
+g 18 = King
+g 20 = a#1 decree
+g 21 = to#1 rebuild
+g 23 = of#1 God
+g 25 = in#1 Jerusalem
+g 26 = Then + his decision
+g 28 = in#2
+g 29 = this matter
+g 31 = us
+g 6 7 = of#0 + archives
+g 9 = the#1 royal
+g 13 = if#1
+g 14 15 = did indeed
+g 19 = issue
+g 22 = the#2 house
+g 27 = the#3 king
+g 30 = let#1 + send
+s 2 = The Aramaic phrase for good to the king is expressed with a direct object after please.
+s 8 = The BSB expresses the genitive relation through royal.
+s 10 = English names Babylon without repeating there.
+s 11 = English gives the archives' location without a separate relative particle.
+s 16 = English makes Cyrus the subject of issuing the decree.
+s 24 = English identifies the house without a separate demonstrative.
+t to#0 see = English introduces the purpose of the search explicitly.

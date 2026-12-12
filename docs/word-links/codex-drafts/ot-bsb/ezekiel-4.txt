@@ -1,0 +1,356 @@
+# Old Testament BSB review: Ezekiel 4
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 4:1
+HE: וְאַתָּ֤ה בֶן־אָדָם֙ קַח־לְךָ֣ לְבֵנָ֔ה וְנָתַתָּ֥ה אוֹתָ֖הּ לְפָנֶ֑יךָ וְחַקּוֹתָ֥ עָלֶ֛יהָ עִ֖יר אֶת־יְרוּשָׁלִָֽם׃
+TOK: 0:וְאַתָּ֤ה 1:בֶן־ 2:אָדָם֙ 3:קַח־ 4:לְךָ֣ 5:לְבֵנָ֔ה 6:וְנָתַתָּ֥ה 7:אוֹתָ֖הּ 8:לְפָנֶ֑יךָ 9:וְחַקּוֹתָ֥ 10:עָלֶ֛יהָ 11:עִ֖יר 12:אֶת־ 13:יְרוּשָׁלִָֽם׃
+EN: “Now you#0, son of#0 man, take a brick, place it#0 before you#1, and draw on it#1 the city of#1 Jerusalem.
+g 0 = Now you
+g 1 = son
+g 2 = of#0 man
+g 3 = take
+g 5 = a brick
+g 6 = place
+g 7 = it#0
+g 8 = before you
+g 9 = and draw
+g 10 = on it
+g 11 = the city
+g 13 = of#1 Jerusalem
+s 4 = beneficiary implicit in the command to take
+s 12 = unrendered direct-object marker
+
+@ 4:2
+HE: וְנָתַתָּ֨ה עָלֶ֜יהָ מָצ֗וֹר וּבָנִ֤יתָ עָלֶ֙יהָ֙ דָּיֵ֔ק וְשָׁפַכְתָּ֥ עָלֶ֖יהָ סֹֽלְלָ֑ה וְנָתַתָּ֨ה עָלֶ֧יהָ מַחֲנ֛וֹת וְשִׂים־עָלֶ֥יהָ כָּרִ֖ים סָבִֽיב׃
+TOK: 0:וְנָתַתָּ֨ה 1:עָלֶ֜יהָ 2:מָצ֗וֹר 3:וּבָנִ֤יתָ 4:עָלֶ֙יהָ֙ 5:דָּיֵ֔ק 6:וְשָׁפַכְתָּ֥ 7:עָלֶ֖יהָ 8:סֹֽלְלָ֑ה 9:וְנָתַתָּ֨ה 10:עָלֶ֧יהָ 11:מַחֲנ֛וֹת 12:וְשִׂים־ 13:עָלֶ֥יהָ 14:כָּרִ֖ים 15:סָבִֽיב׃
+EN: Then lay siege#0 against#0 it#0: Construct a#0 siege#1 wall, build a#1 ramp to it#1, set up camps against#1 it#2, and place battering rams around it#3 on all sides.
+g 0 = Then lay
+g 1 = against#0 it
+g 2 = siege#0
+g 3 = Construct
+g 5 = a#0 siege wall
+g 6 = build
+g 7 = to it
+g 8 = a#1 ramp
+g 9 = set up
+g 10 = against#1 it
+g 11 = camps
+g 12 = and place
+g 14 = battering rams
+g 13 = it#3
+g 15 = around + on all sides
+s 4 = second location implicit in the siege wall construction
+
+@ 4:3
+HE: וְאַתָּ֤ה קַח־לְךָ֙ מַחֲבַ֣ת בַּרְזֶ֔ל וְנָתַתָּ֤ה אוֹתָהּ֙ קִ֣יר בַּרְזֶ֔ל בֵּינְךָ֖ וּבֵ֣ין הָעִ֑יר וַהֲכִינֹתָה֩ אֶת־פָּנֶ֨יךָ אֵלֶ֜יהָ וְהָיְתָ֤ה בַמָּצוֹר֙ וְצַרְתָּ֣ עָלֶ֔יהָ א֥וֹת הִ֖יא לְבֵ֥ית יִשְׂרָאֵֽל׃
+TOK: 0:וְאַתָּ֤ה 1:קַח־ 2:לְךָ֙ 3:מַחֲבַ֣ת 4:בַּרְזֶ֔ל 5:וְנָתַתָּ֤ה 6:אוֹתָהּ֙ 7:קִ֣יר 8:בַּרְזֶ֔ל 9:בֵּינְךָ֖ 10:וּבֵ֣ין 11:הָעִ֑יר 12:וַהֲכִינֹתָה֩ 13:אֶת־ 14:פָּנֶ֨יךָ 15:אֵלֶ֜יהָ 16:וְהָיְתָ֤ה 17:בַמָּצוֹר֙ 18:וְצַרְתָּ֣ 19:עָלֶ֔יהָ 20:א֥וֹת 21:הִ֖יא 22:לְבֵ֥ית 23:יִשְׂרָאֵֽל׃
+EN: Then take an#0 iron#0 plate and#0 set it#0 up as an#1 iron#1 wall between yourself and#1 the#0 city. Turn your face toward it#1 so that it#2 is under siege, and#2 besiege it#3. This will be a sign to the#1 house of Israel.
+g 0 = Then
+g 1 = take
+g 3 = plate
+g 4 = an#0 iron
+g 12 = Turn
+g 14 = your face
+g 15 = toward it
+g 17 = under siege
+g 21 = This
+g 22 = to the house
+g 23 = of Israel
+g 5 = and#0 set + up
+g 6 = it#0
+g 7 = as + wall
+g 8 = an#1 iron
+g 9 = between yourself
+g 10 = and#1
+g 11 = the#0 city
+g 16 = it#2 is
+g 18 = and#2 besiege
+g 19 = it#3
+g 20 = a sign
+s 2 = beneficiary implicit in the command to take
+s 13 = unrendered direct-object marker
+t so that = supplied result clause introduction
+t will be = supplied sign-clause copula
+
+@ 4:4
+HE: וְאַתָּ֤ה שְׁכַב֙ עַל־צִדְּךָ֣ הַשְּׂמָאלִ֔י וְשַׂמְתָּ֛ אֶת־עֲוֺ֥ן בֵּֽית־יִשְׂרָאֵ֖ל עָלָ֑יו מִסְפַּ֤ר הַיָּמִים֙ אֲשֶׁ֣ר תִּשְׁכַּ֣ב עָלָ֔יו תִּשָּׂ֖א אֶת־עֲוֺנָֽם׃
+TOK: 0:וְאַתָּ֤ה 1:שְׁכַב֙ 2:עַל־ 3:צִדְּךָ֣ 4:הַשְּׂמָאלִ֔י 5:וְשַׂמְתָּ֛ 6:אֶת־ 7:עֲוֺ֥ן 8:בֵּֽית־ 9:יִשְׂרָאֵ֖ל 10:עָלָ֑יו 11:מִסְפַּ֤ר 12:הַיָּמִים֙ 13:אֲשֶׁ֣ר 14:תִּשְׁכַּ֣ב 15:עָלָ֔יו 16:תִּשָּׂ֖א 17:אֶת־ 18:עֲוֺנָֽם׃
+EN: Then lie#0 down on#0 your#0 left side#0 and place the#0 iniquity#0 of#0 the#1 house of#1 Israel upon yourself. You are to bear their iniquity#1 for the#2 number of#2 days you lie#1 on#1 your#1 side#1.
+g 0 = Then
+g 1 = lie#0 down
+g 2 = on#0
+g 3 = your#0 + side#0
+g 4 = left
+g 5 = and place
+g 7 = the#0 iniquity
+g 8 = of#0 the house
+g 9 = of#1 Israel
+g 10 = upon yourself
+g 11 = for the number
+g 12 = of#2 days
+g 16 = You are to bear
+g 18 = their iniquity
+g 14 = you lie
+g 15 = on#1 your side
+s 6 17 = unrendered direct-object markers
+s 13 = relative implicit after days
+
+@ 4:5
+HE: וַאֲנִ֗י נָתַ֤תִּֽי לְךָ֙ אֶת־שְׁנֵ֣י עֲוֺנָ֔ם לְמִסְפַּ֣ר יָמִ֔ים שְׁלֹשׁ־מֵא֥וֹת וְתִשְׁעִ֖ים י֑וֹם וְנָשָׂ֖אתָ עֲוֺ֥ן בֵּֽית־יִשְׂרָאֵֽל׃
+TOK: 0:וַאֲנִ֗י 1:נָתַ֤תִּֽי 2:לְךָ֙ 3:אֶת־ 4:שְׁנֵ֣י 5:עֲוֺנָ֔ם 6:לְמִסְפַּ֣ר 7:יָמִ֔ים 8:שְׁלֹשׁ־ 9:מֵא֥וֹת 10:וְתִשְׁעִ֖ים 11:י֑וֹם 12:וְנָשָׂ֖אתָ 13:עֲוֺ֥ן 14:בֵּֽית־ 15:יִשְׂרָאֵֽל׃
+EN: For I have assigned to#0 you#0 390 days, according to#1 the#0 number of#0 years of#1 their iniquity#0. So you#1 shall bear the#1 iniquity#1 of#2 the#2 house of#3 Israel.
+g 0 = For I
+g 1 = have assigned
+g 2 = to#0 you
+g 4 = of#0 years
+g 5 = of#1 their iniquity
+g 6 = according to the number
+g 11 = days
+g 12 = So you shall bear
+g 13 = the#1 iniquity
+g 14 = of#2 the house
+g 15 = of#3 Israel
+g 8 9 10 = 390
+s 3 = unrendered direct-object marker
+s 7 = days expression incorporated in the resumed day count
+
+@ 4:6
+HE: וְכִלִּיתָ֣ אֶת־אֵ֗לֶּה וְשָׁ֨כַבְתָּ֜ עַל־צִדְּךָ֤ הימיני שֵׁנִ֔ית וְנָשָׂ֖אתָ אֶת־עֲוֺ֣ן בֵּית־יְהוּדָ֑ה אַרְבָּעִ֣ים י֔וֹם י֧וֹם לַשָּׁנָ֛ה י֥וֹם לַשָּׁנָ֖ה נְתַתִּ֥יו לָֽךְ׃
+TOK: 0:וְכִלִּיתָ֣ 1:אֶת־ 2:אֵ֗לֶּה 3:וְשָׁ֨כַבְתָּ֜ 4:עַל־ 5:צִדְּךָ֤ 6:הימיני 7:שֵׁנִ֔ית 8:וְנָשָׂ֖אתָ 9:אֶת־ 10:עֲוֺ֣ן 11:בֵּית־ 12:יְהוּדָ֑ה 13:אַרְבָּעִ֣ים 14:י֔וֹם 15:י֧וֹם 16:לַשָּׁנָ֛ה 17:י֥וֹם 18:לַשָּׁנָ֖ה 19:נְתַתִּ֥יו 20:לָֽךְ׃
+EN: When you#0 have#0 completed these days#0, lie down again, but on your right side, and bear the#0 iniquity of#0 the#1 house of#1 Judah. I have#1 assigned to you#1 40 days#1, a day for each year.
+g 0 = When you have completed
+g 3 = lie down
+g 7 = again
+g 8 = and bear
+g 10 = the#0 iniquity
+g 11 = of#0 the house
+g 12 = of#1 Judah
+g 13 = 40
+g 14 = days#1
+g 19 = I have assigned
+g 20 = to you
+g 2 = these
+g 4 = on
+g 5 = your + side
+g 6 = right
+g 15 16 = a day for each year
+s 17 18 = repeated day-to-year ratio stated once in English
+s 1 9 = unrendered direct-object markers
+t days#0 = implied unit of these
+t but = BSB signals the shift from left to right
+
+@ 4:7
+HE: וְאֶל־מְצ֤וֹר יְרוּשָׁלִַ֙ם֙ תָּכִ֣ין פָּנֶ֔יךָ וּֽזְרֹעֲךָ֖ חֲשׂוּפָ֑ה וְנִבֵּאתָ֖ עָלֶֽיהָ׃
+TOK: 0:וְאֶל־ 1:מְצ֤וֹר 2:יְרוּשָׁלִַ֙ם֙ 3:תָּכִ֣ין 4:פָּנֶ֔יךָ 5:וּֽזְרֹעֲךָ֖ 6:חֲשׂוּפָ֑ה 7:וְנִבֵּאתָ֖ 8:עָלֶֽיהָ׃
+EN: You must turn your#0 face toward the siege of Jerusalem with your#1 arm bared, and prophesy against it.
+g 0 = toward
+g 1 = the siege
+g 2 = of Jerusalem
+g 3 = You must turn
+g 4 = your#0 face
+g 5 = with your arm
+g 6 = bared
+g 7 = and prophesy
+g 8 = against it
+
+@ 4:8
+HE: וְהִנֵּ֛ה נָתַ֥תִּי עָלֶ֖יךָ עֲבוֹתִ֑ים וְלֹֽא־תֵהָפֵ֤ךְ מִֽצִּדְּךָ֙ אֶל־צִדֶּ֔ךָ עַד־כַּלּוֹתְךָ֖ יְמֵ֥י מְצוּרֶֽךָ׃
+TOK: 0:וְהִנֵּ֛ה 1:נָתַ֥תִּי 2:עָלֶ֖יךָ 3:עֲבוֹתִ֑ים 4:וְלֹֽא־ 5:תֵהָפֵ֤ךְ 6:מִֽצִּדְּךָ֙ 7:אֶל־ 8:צִדֶּ֔ךָ 9:עַד־ 10:כַּלּוֹתְךָ֖ 11:יְמֵ֥י 12:מְצוּרֶֽךָ׃
+EN: Now behold, I will tie you#0 up with ropes so you#1 cannot turn from side#0 to side#1 until you#2 have finished the days of your siege.
+g 0 = Now behold
+g 3 = with ropes
+g 6 = from side
+g 7 = to
+g 8 = side#1
+g 9 = until
+g 10 = you#2 have finished
+g 11 = the days
+g 12 = of your siege
+g 1 = I will tie + up
+g 2 = you#0
+g 4 = cannot
+g 5 = you#1 + turn
+t so = supplied result connective
+
+@ 4:9
+HE: וְאַתָּ֣ה קַח־לְךָ֡ חִטִּ֡ין וּ֠שְׂעֹרִים וּפ֨וֹל וַעֲדָשִׁ֜ים וְדֹ֣חַן וְכֻסְּמִ֗ים וְנָתַתָּ֤ה אוֹתָם֙ בִּכְלִ֣י אֶחָ֔ד וְעָשִׂ֧יתָ אוֹתָ֛ם לְךָ֖ לְלָ֑חֶם מִסְפַּ֨ר הַיָּמִ֜ים אֲשֶׁר־אַתָּ֣ה׀ שׁוֹכֵ֣ב עַֽל־צִדְּךָ֗ שְׁלֹשׁ־מֵא֧וֹת וְתִשְׁעִ֛ים י֖וֹם תֹּאכֲלֶֽנּוּ׃
+TOK: 0:וְאַתָּ֣ה 1:קַח־ 2:לְךָ֡ 3:חִטִּ֡ין 4:וּ֠שְׂעֹרִים 5:וּפ֨וֹל 6:וַעֲדָשִׁ֜ים 7:וְדֹ֣חַן 8:וְכֻסְּמִ֗ים 9:וְנָתַתָּ֤ה 10:אוֹתָם֙ 11:בִּכְלִ֣י 12:אֶחָ֔ד 13:וְעָשִׂ֧יתָ 14:אוֹתָ֛ם 15:לְךָ֖ 16:לְלָ֑חֶם 17:מִסְפַּ֨ר 18:הַיָּמִ֜ים 19:אֲשֶׁר־ 20:אַתָּ֣ה׀ 21:שׁוֹכֵ֣ב 22:עַֽל־ 23:צִדְּךָ֗ 24:שְׁלֹשׁ־ 25:מֵא֧וֹת 26:וְתִשְׁעִ֛ים 27:י֖וֹם 28:תֹּאכֲלֶֽנּוּ׃
+EN: But take wheat, barley, beans, lentils, millet, and#0 spelt; put them#0 in a single container and#1 make them#1 into bread for yourself. This is what you#0 are to eat during the 390 days you#1 lie on your side.
+g 0 1 = But take
+g 3 = wheat
+g 4 = barley
+g 5 = beans
+g 6 = lentils
+g 7 = millet
+g 8 = and#0 spelt
+g 9 = put
+g 10 = them#0
+g 11 = in + container
+g 12 = a single
+g 13 = and#1 make
+g 14 = them#1
+g 15 = for yourself
+g 16 = into bread
+g 22 = on
+g 23 = your side
+g 27 = days
+g 28 = you#0 are to eat
+g 17 18 = during the
+g 20 = you#1
+g 21 = lie
+g 24 25 26 = 390
+s 2 = initial beneficiary implicit and expressed at the bread-making clause
+s 19 = relative implicit after days
+t This is what = English promotes the food to a new sentence
+
+@ 4:10
+HE: וּמַאֲכָֽלְךָ֙ אֲשֶׁ֣ר תֹּאכֲלֶ֔נּוּ בְּמִשְׁק֕וֹל עֶשְׂרִ֥ים שֶׁ֖קֶל לַיּ֑וֹם מֵעֵ֥ת עַד־עֵ֖ת תֹּאכֲלֶֽנּוּ׃
+TOK: 0:וּמַאֲכָֽלְךָ֙ 1:אֲשֶׁ֣ר 2:תֹּאכֲלֶ֔נּוּ 3:בְּמִשְׁק֕וֹל 4:עֶשְׂרִ֥ים 5:שֶׁ֖קֶל 6:לַיּ֑וֹם 7:מֵעֵ֥ת 8:עַד־ 9:עֵ֖ת 10:תֹּאכֲלֶֽנּוּ׃
+EN: You are#0 to#0 weigh out twenty shekels of food to#1 eat#0 each day, and you are#1 to#2 eat#1 it at set times.
+g 0 = of food
+g 2 = to#1 eat
+g 4 = twenty
+g 5 = shekels
+g 6 = each day
+g 3 = weigh out
+g 7 8 9 = at set times
+g 10 = and you are to eat it
+s 1 = implicit relative after food
+t You are to = BSB recasts the opening measure phrase as an instruction
+
+@ 4:11
+HE: וּמַ֛יִם בִּמְשׂוּרָ֥ה תִשְׁתֶּ֖ה שִׁשִּׁ֣ית הַהִ֑ין מֵעֵ֥ת עַד־עֵ֖ת תִּשְׁתֶּֽה׃
+TOK: 0:וּמַ֛יִם 1:בִּמְשׂוּרָ֥ה 2:תִשְׁתֶּ֖ה 3:שִׁשִּׁ֣ית 4:הַהִ֑ין 5:מֵעֵ֥ת 6:עַד־ 7:עֵ֖ת 8:תִּשְׁתֶּֽה׃
+EN: You are#0 also to#0 measure out a#0 sixth of#0 a#1 hin of#1 water to#1 drink#0, and you are#1 to#2 drink#1 it at set times.
+g 2 = to#1 drink
+g 3 = a#0 sixth
+g 4 = of#0 a hin
+g 0 = of#1 water
+g 1 = measure out
+g 5 6 7 = at set times
+g 8 = and you are to drink it
+t You are also to = BSB recasts the parallel measure phrase as an instruction
+
+@ 4:12
+HE: וְעֻגַ֥ת שְׂעֹרִ֖ים תֹּֽאכֲלֶ֑נָּה וְהִ֗יא בְּגֶֽלְלֵי֙ צֵאַ֣ת הָֽאָדָ֔ם תְּעֻגֶ֖נָה לְעֵינֵיהֶֽם׃
+TOK: 0:וְעֻגַ֥ת 1:שְׂעֹרִ֖ים 2:תֹּֽאכֲלֶ֑נָּה 3:וְהִ֗יא 4:בְּגֶֽלְלֵי֙ 5:צֵאַ֣ת 6:הָֽאָדָ֔ם 7:תְּעֻגֶ֖נָה 8:לְעֵינֵיהֶֽם׃
+EN: And you#0 shall eat the#0 food as you#1 would a barley cake, after you#2 bake it over dried human excrement in the#1 sight of the#2 people.”
+g 2 = And you shall eat
+g 8 = in the sight of the people
+g 0 = as + a#0 + cake
+g 1 = barley
+g 3 = the#0 food
+g 4 5 = over + excrement
+g 6 = human
+g 7 = after you bake it
+t you#1 would = English repeats the eater and implied action
+t dried = BSB specifies the condition of the fuel
+
+@ 4:13
+HE: וַיֹּ֣אמֶר יְהוָ֔ה כָּ֣כָה יֹאכְל֧וּ בְנֵֽי־יִשְׂרָאֵ֛ל אֶת־לַחְמָ֖ם טָמֵ֑א בַּגּוֹיִ֕ם אֲשֶׁ֥ר אַדִּיחֵ֖ם שָֽׁם׃
+TOK: 0:וַיֹּ֣אמֶר 1:יְהוָ֔ה 2:כָּ֣כָה 3:יֹאכְל֧וּ 4:בְנֵֽי־ 5:יִשְׂרָאֵ֛ל 6:אֶת־ 7:לַחְמָ֖ם 8:טָמֵ֑א 9:בַּגּוֹיִ֕ם 10:אֲשֶׁ֥ר 11:אַדִּיחֵ֖ם 12:שָֽׁם׃
+EN: Then the#0 LORD said, “This is how the#1 Israelites will#0 eat their defiled bread among the#2 nations to which I will#1 banish them.”
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = This is how
+g 3 = will#0 eat
+g 7 = their + bread
+g 8 = defiled
+g 9 = among the nations
+g 11 = I will banish them
+g 4 5 = the#1 Israelites
+g 10 = to which
+s 12 = resumptive location implicit after which
+s 6 = unrendered direct-object marker
+
+@ 4:14
+HE: וָאֹמַ֗ר אֲהָהּ֙ אֲדֹנָ֣י יְהוִ֔ה הִנֵּ֥ה נַפְשִׁ֖י לֹ֣א מְטֻמָּאָ֑ה וּנְבֵלָ֨ה וּטְרֵפָ֤ה לֹֽא־אָכַ֙לְתִּי֙ מִנְּעוּרַ֣י וְעַד־עַ֔תָּה וְלֹא־בָ֥א בְּפִ֖י בְּשַׂ֥ר פִּגּֽוּל׃
+TOK: 0:וָאֹמַ֗ר 1:אֲהָהּ֙ 2:אֲדֹנָ֣י 3:יְהוִ֔ה 4:הִנֵּ֥ה 5:נַפְשִׁ֖י 6:לֹ֣א 7:מְטֻמָּאָ֑ה 8:וּנְבֵלָ֨ה 9:וּטְרֵפָ֤ה 10:לֹֽא־ 11:אָכַ֙לְתִּי֙ 12:מִנְּעוּרַ֣י 13:וְעַד־ 14:עַ֔תָּה 15:וְלֹא־ 16:בָ֥א 17:בְּפִ֖י 18:בְּשַׂ֥ר 19:פִּגּֽוּל׃
+EN: “Ah, Lord GOD,” I#0 said, “I#1 have#0 never defiled myself. From my#0 youth until now I#2 have#1 not eaten anything found dead or mauled by wild beasts. No unclean meat has ever entered my#1 mouth.”
+g 0 = I#0 said
+g 1 = Ah
+g 2 = Lord
+g 3 = GOD
+g 5 = I#1
+g 8 = anything found dead
+g 9 = or mauled by wild beasts
+g 12 = From my youth
+g 13 = until
+g 14 = now
+g 15 = No
+g 16 = has ever entered
+g 17 = my#1 mouth
+g 18 = meat
+g 19 = unclean
+g 6 = never
+g 7 = have#0 + defiled myself
+g 10 = not
+g 11 = I#2 have + eaten
+s 4 = attention particle implicit in the reply
+
+@ 4:15
+HE: וַיֹּ֣אמֶר אֵלַ֔י רְאֵ֗ה נָתַ֤תִּֽי לְךָ֙ אֶת־צפועי הַבָּקָ֔ר תַּ֖חַת גֶּלְלֵ֣י הָֽאָדָ֑ם וְעָשִׂ֥יתָ אֶֽת־לַחְמְךָ֖ עֲלֵיהֶֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֔י 2:רְאֵ֗ה 3:נָתַ֤תִּֽי 4:לְךָ֙ 5:אֶת־ 6:צפועי 7:הַבָּקָ֔ר 8:תַּ֖חַת 9:גֶּלְלֵ֣י 10:הָֽאָדָ֑ם 11:וְעָשִׂ֥יתָ 12:אֶֽת־ 13:לַחְמְךָ֖ 14:עֲלֵיהֶֽם׃
+EN: “Look,” He replied, “I will let you#0 use cow dung instead of human excrement, and you#1 may bake your bread over that.”
+g 0 = He replied
+g 2 = Look
+g 4 = you#0
+g 6 = dung
+g 8 = instead of
+g 9 = excrement
+g 10 = human
+g 11 = and you may bake
+g 13 = your bread
+g 14 = over that
+g 3 = I will let + use
+g 7 = cow
+s 1 = recipient implicit in replied
+s 5 12 = unrendered direct-object markers
+
+@ 4:16
+HE: וַיֹּ֣אמֶר אֵלַ֗י בֶּן־אָדָם֙ הִנְנִ֨י שֹׁבֵ֤ר מַטֵּה־לֶ֙חֶם֙ בִּיר֣וּשָׁלִַ֔ם וְאָכְלוּ־לֶ֥חֶם בְּמִשְׁקָ֖ל וּבִדְאָגָ֑ה וּמַ֕יִם בִּמְשׂוּרָ֥ה וּבְשִׁמָּמ֖וֹן יִשְׁתּֽוּ׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֗י 2:בֶּן־ 3:אָדָם֙ 4:הִנְנִ֨י 5:שֹׁבֵ֤ר 6:מַטֵּה־ 7:לֶ֙חֶם֙ 8:בִּיר֣וּשָׁלִַ֔ם 9:וְאָכְלוּ־ 10:לֶ֥חֶם 11:בְּמִשְׁקָ֖ל 12:וּבִדְאָגָ֑ה 13:וּמַ֕יִם 14:בִּמְשׂוּרָ֥ה 15:וּבְשִׁמָּמ֖וֹן 16:יִשְׁתּֽוּ׃
+EN: Then He told me, “Son of#0 man, I am going to cut off the supply of#1 food in#0 Jerusalem. They will#0 anxiously eat bread rationed by#0 weight, and in#1 despair they will#1 drink water by#1 measure.
+g 0 = Then He told
+g 1 = me
+g 2 = Son
+g 3 = of#0 man
+g 6 = the supply
+g 7 = of#1 food
+g 8 = in#0 Jerusalem
+g 10 = bread
+g 11 = rationed by weight
+g 13 = water
+g 14 = by#1 measure
+g 15 = and in despair
+g 16 = they will drink
+g 4 = I am going to
+g 5 = cut off
+g 9 = They will + eat
+g 12 = anxiously
+
+@ 4:17
+HE: לְמַ֥עַן יַחְסְר֖וּ לֶ֣חֶם וָמָ֑יִם וְנָשַׁ֙מּוּ֙ אִ֣ישׁ וְאָחִ֔יו וְנָמַ֖קּוּ בַּעֲוֺנָֽם׃
+TOK: 0:לְמַ֥עַן 1:יַחְסְר֖וּ 2:לֶ֣חֶם 3:וָמָ֑יִם 4:וְנָשַׁ֙מּוּ֙ 5:אִ֣ישׁ 6:וְאָחִ֔יו 7:וְנָמַ֖קּוּ 8:בַּעֲוֺנָֽם׃
+EN: So they#0 will#0 lack food and water; they#1 will#1 be appalled at the sight of one another wasting away in their iniquity.
+g 0 = So
+g 1 = they#0 will lack
+g 2 = food
+g 3 = and water
+g 4 = they#1 will be appalled
+g 7 = wasting away
+g 8 = in their iniquity
+g 5 6 = one another
+t at the sight of = supplied expression of the effect of seeing each other

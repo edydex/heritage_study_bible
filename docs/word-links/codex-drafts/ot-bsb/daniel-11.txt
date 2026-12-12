@@ -1,0 +1,865 @@
+# Old Testament BSB review: Daniel 11
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 11:1
+HE: וַאֲנִי֙ בִּשְׁנַ֣ת אַחַ֔ת לְדָרְיָ֖וֶשׁ הַמָּדִ֑י עָמְדִ֛י לְמַחֲזִ֥יק וּלְמָע֖וֹז לֽוֹ׃
+TOK: 0:וַאֲנִי֙ 1:בִּשְׁנַ֣ת 2:אַחַ֔ת 3:לְדָרְיָ֖וֶשׁ 4:הַמָּדִ֑י 5:עָמְדִ֛י 6:לְמַחֲזִ֥יק 7:וּלְמָע֖וֹז 8:לֽוֹ׃
+EN: “And I, in the#0 first year of Darius the#1 Mede, stood up to strengthen and protect him.
+g 0 = And I
+g 1 = in + year
+g 2 = the#0 first
+g 3 = of Darius
+g 4 = the#1 Mede
+g 5 = stood up
+g 6 = to strengthen
+g 7 = and protect
+g 8 = him
+
+@ 11:2
+HE: וְעַתָּ֕ה אֱמֶ֖ת אַגִּ֣יד לָ֑ךְ הִנֵּה־עוֹד֩ שְׁלֹשָׁ֨ה מְלָכִ֜ים עֹמְדִ֣ים לְפָרַ֗ס וְהָֽרְבִיעִי֙ יַעֲשִׁ֤יר עֹֽשֶׁר־גָּדוֹל֙ מִכֹּ֔ל וּכְחֶזְקָת֣וֹ בְעָשְׁר֔וֹ יָעִ֣יר הַכֹּ֔ל אֵ֖ת מַלְכ֥וּת יָוָֽן׃
+TOK: 0:וְעַתָּ֕ה 1:אֱמֶ֖ת 2:אַגִּ֣יד 3:לָ֑ךְ 4:הִנֵּה־ 5:עוֹד֩ 6:שְׁלֹשָׁ֨ה 7:מְלָכִ֜ים 8:עֹמְדִ֣ים 9:לְפָרַ֗ס 10:וְהָֽרְבִיעִי֙ 11:יַעֲשִׁ֤יר 12:עֹֽשֶׁר־ 13:גָּדוֹל֙ 14:מִכֹּ֔ל 15:וּכְחֶזְקָת֣וֹ 16:בְעָשְׁר֔וֹ 17:יָעִ֣יר 18:הַכֹּ֔ל 19:אֵ֖ת 20:מַלְכ֥וּת 21:יָוָֽן׃
+EN: Now then#0, I will#0 tell you the#0 truth: Three more kings will#1 arise in Persia, and then#1 a fourth, who will#2 be far richer than all the#1 others. By the#2 power of#0 his wealth, he will#3 stir up everyone against the#3 kingdom of#1 Greece.
+g 0 = Now then
+g 1 = the#0 truth
+g 2 = I will tell
+g 3 = you
+g 5 = more
+g 6 = Three
+g 7 = kings
+g 8 = will#1 arise
+g 9 = in Persia
+g 10 = and then a fourth
+g 13 = far
+g 15 = By the power
+g 16 = of#0 his wealth
+g 18 = everyone
+g 20 = the#3 kingdom
+g 21 = of#1 Greece
+g 11 12 = will#2 be + richer // The enrichment and riches construction is one predicate.
+g 14 = than all
+g 17 = he will stir up + against
+s 4 = The announcement particle is implicit before the prediction.
+s 19 = The object marker has no English counterpart.
+t who = English subordinates the comparison to the fourth king.
+t the#1 others = English names the implied comparison group.
+
+@ 11:3
+HE: וְעָמַ֖ד מֶ֣לֶךְ גִּבּ֑וֹר וּמָשַׁל֙ מִמְשָׁ֣ל רַ֔ב וְעָשָׂ֖ה כִּרְצוֹנֽוֹ׃
+TOK: 0:וְעָמַ֖ד 1:מֶ֣לֶךְ 2:גִּבּ֑וֹר 3:וּמָשַׁל֙ 4:מִמְשָׁ֣ל 5:רַ֔ב 6:וְעָשָׂ֖ה 7:כִּרְצוֹנֽוֹ׃
+EN: Then a mighty king will#0 arise, who will#1 rule with great authority and do as he pleases.
+g 0 = Then + will#0 arise
+g 1 = king
+g 2 = a mighty
+g 6 = and do
+g 7 = as he pleases
+g 3 = will#1 rule
+g 4 = with + authority
+g 5 = great
+t who = English supplies the subject of the subordinate clause.
+
+@ 11:4
+HE: וּכְעָמְדוֹ֙ תִּשָּׁבֵ֣ר מַלְכוּת֔וֹ וְתֵחָ֕ץ לְאַרְבַּ֖ע רוּח֣וֹת הַשָּׁמָ֑יִם וְלֹ֣א לְאַחֲרִית֗וֹ וְלֹ֤א כְמָשְׁלוֹ֙ אֲשֶׁ֣ר מָשָׁ֔ל כִּ֤י תִנָּתֵשׁ֙ מַלְכוּת֔וֹ וְלַאֲחֵרִ֖ים מִלְּבַד־אֵֽלֶּה׃
+TOK: 0:וּכְעָמְדוֹ֙ 1:תִּשָּׁבֵ֣ר 2:מַלְכוּת֔וֹ 3:וְתֵחָ֕ץ 4:לְאַרְבַּ֖ע 5:רוּח֣וֹת 6:הַשָּׁמָ֑יִם 7:וְלֹ֣א 8:לְאַחֲרִית֗וֹ 9:וְלֹ֤א 10:כְמָשְׁלוֹ֙ 11:אֲשֶׁ֣ר 12:מָשָׁ֔ל 13:כִּ֤י 14:תִנָּתֵשׁ֙ 15:מַלְכוּת֔וֹ 16:וְלַאֲחֵרִ֖ים 17:מִלְּבַד־ 18:אֵֽלֶּה׃
+EN: But as#0 soon as#1 he#0 is established, his#0 kingdom#0 will#0 be#0 broken up and#0 parceled out toward the#0 four winds of heaven. It will#1 not go to#0 his#1 descendants, nor will#2 it have the#1 authority with which he#1 ruled, because his#2 kingdom#1 will#3 be#1 uprooted and#1 given to#1 others.
+g 0 = But as soon as he is established
+g 1 = will#0 be broken up
+g 2 = his#0 kingdom
+g 3 = and#0 parceled
+g 4 = out toward the four
+g 5 = winds
+g 6 = of heaven
+g 8 = to#0 his descendants
+g 11 = with which
+g 12 = he#1 ruled
+g 13 = because
+g 14 = will#3 be uprooted
+g 15 = his#2 kingdom
+g 16 = and#1 + to#1 others
+g 7 = not
+g 9 = nor
+g 10 = the#1 authority
+s 17 18 = The exclusion phrase is implicit in giving the kingdom to others.
+t It will = English supplies the first result's subject and future auxiliary.
+t go = English supplies the transfer verb.
+t will#2 it have = English supplies the second result's subject and predicate.
+t given = English supplies the recipient clause's passive predicate.
+
+@ 11:5
+HE: וְיֶחֱזַ֥ק מֶֽלֶךְ־הַנֶּ֖גֶב וּמִן־שָׂרָ֑יו וְיֶחֱזַ֤ק עָלָיו֙ וּמָשָׁ֔ל מִמְשָׁ֥ל רַ֖ב מֶמְשַׁלְתּֽוֹ׃
+TOK: 0:וְיֶחֱזַ֥ק 1:מֶֽלֶךְ־ 2:הַנֶּ֖גֶב 3:וּמִן־ 4:שָׂרָ֑יו 5:וְיֶחֱזַ֤ק 6:עָלָיו֙ 7:וּמָשָׁ֔ל 8:מִמְשָׁ֥ל 9:רַ֖ב 10:מֶמְשַׁלְתּֽוֹ׃
+EN: The king of#0 the South will#0 grow#0 strong, but one of#1 his#0 commanders will#1 grow#1 even stronger and will#2 rule his#1 own kingdom with great authority.
+g 0 = will#0 grow strong
+g 1 = The king
+g 2 = of#0 the South
+g 4 = his#0 commanders
+g 7 = and will rule
+g 3 = but + of#1
+g 5 = will#1 grow + stronger
+g 6 = even // English conveys the comparative relationship idiomatically.
+g 8 = with + authority
+g 9 = great
+g 10 = his#1 own kingdom
+t one = English supplies the member of the partitive group.
+
+@ 11:6
+HE: וּלְקֵ֤ץ שָׁנִים֙ יִתְחַבָּ֔רוּ וּבַ֣ת מֶֽלֶךְ־הַנֶּ֗גֶב תָּבוֹא֙ אֶל־מֶ֣לֶךְ הַצָּפ֔וֹן לַעֲשׂ֖וֹת מֵישָׁרִ֑ים וְלֹֽא־תַעְצֹ֞ר כּ֣וֹחַ הַזְּר֗וֹעַ וְלֹ֤א יַעֲמֹד֙ וּזְרֹע֔וֹ וְתִנָּתֵ֨ן הִ֤יא וּמְבִיאֶ֙יהָ֙ וְהַיֹּ֣לְדָ֔הּ וּמַחֲזִקָ֖הּ בָּעִתִּֽים׃
+TOK: 0:וּלְקֵ֤ץ 1:שָׁנִים֙ 2:יִתְחַבָּ֔רוּ 3:וּבַ֣ת 4:מֶֽלֶךְ־ 5:הַנֶּ֗גֶב 6:תָּבוֹא֙ 7:אֶל־ 8:מֶ֣לֶךְ 9:הַצָּפ֔וֹן 10:לַעֲשׂ֖וֹת 11:מֵישָׁרִ֑ים 12:וְלֹֽא־ 13:תַעְצֹ֞ר 14:כּ֣וֹחַ 15:הַזְּר֗וֹעַ 16:וְלֹ֤א 17:יַעֲמֹד֙ 18:וּזְרֹע֔וֹ 19:וְתִנָּתֵ֨ן 20:הִ֤יא 21:וּמְבִיאֶ֙יהָ֙ 22:וְהַיֹּ֣לְדָ֔הּ 23:וּמַחֲזִקָ֖הּ 24:בָּעִתִּֽים׃
+EN: After some years they will#0 form an alliance, and#0 the#0 daughter#0 of#0 the#1 king#0 of#1 the#2 South will#1 go to#0 the#3 king#1 of#2 the#4 North to#1 seal the#5 agreement. But his#0 daughter#1 will#2 not retain her#0 position of#3 power, nor will#3 his#1 strength endure. At that time she will#4 be given up, along with her#1 royal escort and#1 her#2 father and#2 the#6 one who supported her#3.
+g 0 = After
+g 1 = some years
+g 2 = they will form an alliance
+g 4 = of#0 the king
+g 5 = of#1 the South
+g 6 = will#1 go
+g 7 = to#0
+g 8 = the#3 king
+g 9 = of#2 the North
+g 10 = to#1 seal
+g 11 = the#5 agreement
+g 18 = his#1 strength
+g 19 = will#4 be given up
+g 20 = she
+g 21 = along with her royal escort
+g 22 = and#1 her father
+g 23 = and#2 the one who supported her
+g 24 = At that time
+g 3 = and#0 the daughter + daughter#1 // English restates the daughter as the subject of retaining power.
+g 12 = But + not
+g 13 = will#2 + retain
+g 14 15 = her#0 position of power // The MT power-of-the-arm construction is one phrase.
+g 16 = nor
+g 17 = will#3 + endure
+t his#0 = English adds the possessive when restating the daughter.
+
+@ 11:7
+HE: וְעָמַ֛ד מִנֵּ֥צֶר שָׁרָשֶׁ֖יהָ כַּנּ֑וֹ וְיָבֹ֣א אֶל־הַחַ֗יִל וְיָבֹא֙ בְּמָעוֹז֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְעָשָׂ֥ה בָהֶ֖ם וְהֶחֱזִֽיק׃
+TOK: 0:וְעָמַ֛ד 1:מִנֵּ֥צֶר 2:שָׁרָשֶׁ֖יהָ 3:כַּנּ֑וֹ 4:וְיָבֹ֣א 5:אֶל־ 6:הַחַ֗יִל 7:וְיָבֹא֙ 8:בְּמָעוֹז֙ 9:מֶ֣לֶךְ 10:הַצָּפ֔וֹן 11:וְעָשָׂ֥ה 12:בָהֶ֖ם 13:וְהֶחֱזִֽיק׃
+EN: But one from her family line will rise up in his#0 place, come against the#0 army of#0 the#1 king of#1 the#2 North, and#0 enter his#1 fortress, fighting and#1 prevailing.
+g 0 = But + will rise up
+g 3 = in his place
+g 4 = come
+g 5 = against
+g 6 = the#0 army
+g 7 = and#0 enter
+g 8 = his#1 fortress
+g 9 = of#0 the king
+g 10 = of#1 the North
+g 11 = fighting
+g 13 = and#1 prevailing
+g 1 2 = one from her family line // English renders the branch-from-roots construction.
+s 12 = English leaves the object of the fighting implicit.
+
+@ 11:8
+HE: וְגַ֣ם אֱֽלֹהֵיהֶ֡ם עִם־נְסִֽכֵיהֶם֩ עִם־כְּלֵ֨י חֶמְדָּתָ֜ם כֶּ֧סֶף וְזָהָ֛ב בַּשְּׁבִ֖י יָבִ֣א מִצְרָ֑יִם וְהוּא֙ שָׁנִ֣ים יַעֲמֹ֔ד מִמֶּ֖לֶךְ הַצָּפֽוֹן׃
+TOK: 0:וְגַ֣ם 1:אֱֽלֹהֵיהֶ֡ם 2:עִם־ 3:נְסִֽכֵיהֶם֩ 4:עִם־ 5:כְּלֵ֨י 6:חֶמְדָּתָ֜ם 7:כֶּ֧סֶף 8:וְזָהָ֛ב 9:בַּשְּׁבִ֖י 10:יָבִ֣א 11:מִצְרָ֑יִם 12:וְהוּא֙ 13:שָׁנִ֣ים 14:יַעֲמֹ֔ד 15:מִמֶּ֖לֶךְ 16:הַצָּפֽוֹן׃
+EN: He will#0 take even their#0 gods captive to Egypt, with their#1 metal images and#0 their#2 precious vessels of#0 silver and#1 gold. For some years he will#1 stay away from the#0 king of#1 the#1 North,
+g 0 = even
+g 1 = their#0 gods
+g 2 = with
+g 3 = their#1 metal images
+g 5 = vessels
+g 7 = of#0 silver
+g 8 = and#1 gold
+g 9 = captive
+g 10 = He will take
+g 11 = to Egypt
+g 12 = he
+g 13 = For some years
+g 14 = will#1 stay away
+g 15 = from the king
+g 16 = of#1 the North
+g 4 = and#0
+g 6 = their#2 precious
+
+@ 11:9
+HE: וּבָ֗א בְּמַלְכוּת֙ מֶ֣לֶךְ הַנֶּ֔גֶב וְשָׁ֖ב אֶל־אַדְמָתֽוֹ׃
+TOK: 0:וּבָ֗א 1:בְּמַלְכוּת֙ 2:מֶ֣לֶךְ 3:הַנֶּ֔גֶב 4:וְשָׁ֖ב 5:אֶל־ 6:אַדְמָתֽוֹ׃
+EN: who will invade the#0 realm of#0 the#1 king of#1 the#2 South and then return to his own land.
+g 1 = the#0 realm
+g 2 = of#0 the king
+g 3 = of#1 the South
+g 4 = and then return
+g 5 = to
+g 6 = his own land
+g 0 = will invade
+t who = English makes this verse relative to the figure in the preceding verse.
+
+@ 11:10
+HE: ובנו יִתְגָּר֗וּ וְאָסְפוּ֙ הֲמוֹן֙ חֲיָלִ֣ים רַבִּ֔ים וּבָ֥א ב֖וֹא וְשָׁטַ֣ף וְעָבָ֑ר וְיָשֹׁ֥ב ויתגרו עַד־מעזה׃
+TOK: 0:ובנו 1:יִתְגָּר֗וּ 2:וְאָסְפוּ֙ 3:הֲמוֹן֙ 4:חֲיָלִ֣ים 5:רַבִּ֔ים 6:וּבָ֥א 7:ב֖וֹא 8:וְשָׁטַ֣ף 9:וְעָבָ֑ר 10:וְיָשֹׁ֥ב 11:ויתגרו 12:עַד־ 13:מעזה׃
+EN: But his#0 sons will#0 stir up strife and#0 assemble a#0 great army, which will#1 advance forcefully, sweeping through like a#1 flood, and#1 will#2 again carry the battle as#0 far as#1 his#1 fortress.
+g 0 = But his sons
+g 1 = will#0 stir up strife
+g 2 = and#0 assemble
+g 5 = a#0 great
+g 8 = like a flood
+g 9 = sweeping through
+g 10 = and#1 will again
+g 11 = carry the battle
+g 3 4 = army
+g 6 7 = will#1 advance forcefully
+g 12 = as#0 far as
+g 13 = his#1 fortress
+t which = English supplies the subject of the advance.
+
+@ 11:11
+HE: וְיִתְמַרְמַר֙ מֶ֣לֶךְ הַנֶּ֔גֶב וְיָצָ֕א וְנִלְחַ֥ם עִמּ֖וֹ עִם־מֶ֣לֶךְ הַצָּפ֑וֹן וְהֶעֱמִיד֙ הָמ֣וֹן רָ֔ב וְנִתַּ֥ן הֶהָמ֖וֹן בְּיָדֽוֹ׃
+TOK: 0:וְיִתְמַרְמַר֙ 1:מֶ֣לֶךְ 2:הַנֶּ֔גֶב 3:וְיָצָ֕א 4:וְנִלְחַ֥ם 5:עִמּ֖וֹ 6:עִם־ 7:מֶ֣לֶךְ 8:הַצָּפ֑וֹן 9:וְהֶעֱמִיד֙ 10:הָמ֣וֹן 11:רָ֔ב 12:וְנִתַּ֥ן 13:הֶהָמ֖וֹן 14:בְּיָדֽוֹ׃
+EN: In a#0 rage, the#0 king#0 of#0 the#1 South will#0 march out to fight the#2 king#1 of#1 the#3 North, who will#1 raise a#1 large army, but it will#2 be delivered into the#4 hand of#2 his enemy.
+g 0 = In a rage
+g 1 = the#0 king
+g 2 = of#0 the South
+g 3 = will#0 march out
+g 4 = to fight
+g 7 = the#2 king
+g 8 = of#1 the North
+g 10 = army
+g 11 = a#1 large
+g 12 = but + will#2 be delivered
+g 13 = it
+g 14 = into the hand of his enemy
+g 9 = will#1 raise
+s 5 = The first opponent pronoun is implicit before the named king.
+s 6 = English fight takes its opponent as a direct object.
+t who = English introduces the second king's action as a relative clause.
+
+@ 11:12
+HE: וְנִשָּׂ֥א הֶהָמ֖וֹן ירום לְבָב֑וֹ וְהִפִּ֛יל רִבֹּא֖וֹת וְלֹ֥א יָעֽוֹז׃
+TOK: 0:וְנִשָּׂ֥א 1:הֶהָמ֖וֹן 2:ירום 3:לְבָב֑וֹ 4:וְהִפִּ֛יל 5:רִבֹּא֖וֹת 6:וְלֹ֥א 7:יָעֽוֹז׃
+EN: When the#0 army is carried off, the#1 king of#0 the#2 South will#0 be proud in heart and will#1 cast down tens of#1 thousands, but he will#2 not triumph.
+g 0 = When + is carried off
+g 1 = the#0 army
+g 2 = will#0 be proud
+g 3 = in heart
+g 4 = and will cast down
+g 5 = tens of thousands
+g 6 = but + not
+g 7 = he will + triumph
+t the#1 king of the South = English identifies the subject of the exaltation from context.
+
+@ 11:13
+HE: וְשָׁב֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְהֶעֱמִ֣יד הָמ֔וֹן רַ֖ב מִן־הָרִאשׁ֑וֹן וּלְקֵ֨ץ הָֽעִתִּ֤ים שָׁנִים֙ יָ֣בוֹא ב֔וֹא בְּחַ֥יִל גָּד֖וֹל וּבִרְכ֥וּשׁ רָֽב׃
+TOK: 0:וְשָׁב֙ 1:מֶ֣לֶךְ 2:הַצָּפ֔וֹן 3:וְהֶעֱמִ֣יד 4:הָמ֔וֹן 5:רַ֖ב 6:מִן־ 7:הָרִאשׁ֑וֹן 8:וּלְקֵ֨ץ 9:הָֽעִתִּ֤ים 10:שָׁנִים֙ 11:יָ֣בוֹא 12:ב֔וֹא 13:בְּחַ֥יִל 14:גָּד֖וֹל 15:וּבִרְכ֥וּשׁ 16:רָֽב׃
+EN: For the#0 king of the#1 North will#0 raise another army#0, larger than the#2 first, and#0 after some years he will#1 advance with a great army#1 and#1 many supplies.
+g 0 = another
+g 2 = of the North
+g 3 = will#0 raise
+g 4 = army#0
+g 5 = larger
+g 6 = than
+g 7 = the#2 first
+g 8 = and#0 after
+g 10 = some years
+g 11 12 = he will advance
+g 13 = with + army#1
+g 14 = a great
+g 15 = and#1 + supplies
+g 16 = many
+g 1 = the#0 king
+s 9 = The times noun is implicit under the displayed years.
+t For = English supplies the explanatory connector.
+
+@ 11:14
+HE: וּבָעִתִּ֣ים הָהֵ֔ם רַבִּ֥ים יַֽעַמְד֖וּ עַל־מֶ֣לֶךְ הַנֶּ֑גֶב וּבְנֵ֣י׀ פָּרִיצֵ֣י עַמְּךָ֗ יִֽנַּשְּׂא֛וּ לְהַעֲמִ֥יד חָז֖וֹן וְנִכְשָֽׁלוּ׃
+TOK: 0:וּבָעִתִּ֣ים 1:הָהֵ֔ם 2:רַבִּ֥ים 3:יַֽעַמְד֖וּ 4:עַל־ 5:מֶ֣לֶךְ 6:הַנֶּ֑גֶב 7:וּבְנֵ֣י׀ 8:פָּרִיצֵ֣י 9:עַמְּךָ֗ 10:יִֽנַּשְּׂא֛וּ 11:לְהַעֲמִ֥יד 12:חָז֖וֹן 13:וְנִכְשָֽׁלוּ׃
+EN: In those times many will#0 rise up against the#0 king of#0 the#1 South. Violent ones among your own people will#1 exalt themselves in fulfillment of#1 the#2 vision, but they will#2 fail.
+g 0 = In + times
+g 1 = those
+g 2 = many
+g 3 = will#0 rise up
+g 4 = against
+g 5 = the#0 king
+g 6 = of#0 the South
+g 7 = ones
+g 8 = Violent
+g 9 = among your own people
+g 10 = will#1 exalt themselves
+g 11 = in fulfillment
+g 12 = of#1 the vision
+g 13 = but they will fail
+
+@ 11:15
+HE: וְיָבֹא֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְיִשְׁפֹּךְ֙ סֽוֹלֲלָ֔ה וְלָכַ֖ד עִ֣יר מִבְצָר֑וֹת וּזְרֹע֤וֹת הַנֶּ֙גֶב֙ לֹ֣א יַעֲמֹ֔דוּ וְעַם֙ מִבְחָרָ֔יו וְאֵ֥ין כֹּ֖חַ לַעֲמֹֽד׃
+TOK: 0:וְיָבֹא֙ 1:מֶ֣לֶךְ 2:הַצָּפ֔וֹן 3:וְיִשְׁפֹּךְ֙ 4:סֽוֹלֲלָ֔ה 5:וְלָכַ֖ד 6:עִ֣יר 7:מִבְצָר֑וֹת 8:וּזְרֹע֤וֹת 9:הַנֶּ֙גֶב֙ 10:לֹ֣א 11:יַעֲמֹ֔דוּ 12:וְעַם֙ 13:מִבְחָרָ֔יו 14:וְאֵ֥ין 15:כֹּ֖חַ 16:לַעֲמֹֽד׃
+EN: Then the#0 king of#0 the#1 North will#0 come, build up a#0 siege ramp, and capture a#1 fortified city. The forces of#1 the#2 South will#1 not#0 stand; even their best troops will#2 not#1 be able to resist.
+g 0 = Then + will#0 come
+g 1 = the#0 king
+g 2 = of#0 the North
+g 3 = build up
+g 4 = a#0 siege ramp
+g 5 = and capture
+g 6 = city
+g 7 = a#1 fortified
+g 8 = The forces
+g 9 = of#1 the South
+g 12 = troops
+g 13 = even their best
+g 16 = to resist
+g 10 = not#0
+g 11 = will#1 + stand
+g 14 = not#1
+g 15 = will#2 + be able
+
+@ 11:16
+HE: וְיַ֨עַשׂ הַבָּ֤א אֵלָיו֙ כִּרְצוֹנ֔וֹ וְאֵ֥ין עוֹמֵ֖ד לְפָנָ֑יו וְיַעֲמֹ֥ד בְּאֶֽרֶץ־הַצְּבִ֖י וְכָלָ֥ה בְיָדֽוֹ׃
+TOK: 0:וְיַ֨עַשׂ 1:הַבָּ֤א 2:אֵלָיו֙ 3:כִּרְצוֹנ֔וֹ 4:וְאֵ֥ין 5:עוֹמֵ֖ד 6:לְפָנָ֑יו 7:וְיַעֲמֹ֥ד 8:בְּאֶֽרֶץ־ 9:הַצְּבִ֖י 10:וְכָלָ֥ה 11:בְיָדֽוֹ׃
+EN: The invader will#0 do as he pleases, and no one will#1 stand against him. He will#2 establish himself in#0 the Beautiful Land, with destruction in#1 his hand.
+g 0 = will#0 do
+g 3 = as he pleases
+g 4 = and no one
+g 5 = will#1 stand
+g 6 = against him
+g 7 = He will establish himself
+g 8 = in#0 + Land
+g 9 = the Beautiful
+g 10 = with destruction
+g 11 = in#1 his hand
+g 1 2 = The invader // English renders the one coming toward the other king.
+
+@ 11:17
+HE: וְיָשֵׂ֣ם׀ פָּ֠נָיו לָב֞וֹא בְּתֹ֧קֶף כָּל־מַלְכוּת֛וֹ וִישָׁרִ֥ים עִמּ֖וֹ וְעָשָׂ֑ה וּבַ֤ת הַנָּשִׁים֙ יִתֶּן־ל֣וֹ לְהַשְׁחִיתָ֔הּ וְלֹ֥א תַעֲמֹ֖ד וְלֹא־ל֥וֹ תִהְיֶֽה׃
+TOK: 0:וְיָשֵׂ֣ם׀ 1:פָּ֠נָיו 2:לָב֞וֹא 3:בְּתֹ֧קֶף 4:כָּל־ 5:מַלְכוּת֛וֹ 6:וִישָׁרִ֥ים 7:עִמּ֖וֹ 8:וְעָשָׂ֑ה 9:וּבַ֤ת 10:הַנָּשִׁים֙ 11:יִתֶּן־ 12:ל֣וֹ 13:לְהַשְׁחִיתָ֔הּ 14:וְלֹ֥א 15:תַעֲמֹ֖ד 16:וְלֹא־ 17:ל֥וֹ 18:תִהְיֶֽה׃
+EN: He#0 will#0 resolve to#0 come with#0 the#0 strength of#0 his#0 whole kingdom#0, and will#1 reach an agreement with#1 the#1 king of#1 the#2 South. He#1 will#2 give him#0 a daughter in#0 marriage in#1 order to#1 overthrow the#3 kingdom#1, but his#1 plan will#3 not succeed or help him#1.
+g 2 = to#0 come
+g 3 = with#0 the strength
+g 4 = of#0 + whole
+g 5 = his#0 + kingdom#0
+g 7 = with#1 the king of the South
+g 10 = in#0 marriage
+g 17 = him#1
+g 0 1 = He#0 will resolve
+g 6 = and + an agreement
+g 8 = will#1 reach
+g 9 = a daughter
+g 11 = He#1 will give
+g 12 = him#0
+g 13 = in order to overthrow the kingdom // English names the kingdom as the referent of the feminine suffix.
+g 14 = but + not
+g 15 = will#3 + succeed
+g 16 = or
+g 18 = help // English expresses being for him through the aiding verb.
+t his#1 plan = English specifies the subject of the stand or succeed predicate.
+
+@ 11:18
+HE: וישב׀ פָּנָ֛יו לְאִיִּ֖ים וְלָכַ֣ד רַבִּ֑ים וְהִשְׁבִּ֨ית קָצִ֤ין חֶרְפָּתוֹ֙ ל֔וֹ בִּלְתִּ֥י חֶרְפָּת֖וֹ יָשִׁ֥יב לֽוֹ׃
+TOK: 0:וישב׀ 1:פָּנָ֛יו 2:לְאִיִּ֖ים 3:וְלָכַ֣ד 4:רַבִּ֑ים 5:וְהִשְׁבִּ֨ית 6:קָצִ֤ין 7:חֶרְפָּתוֹ֙ 8:ל֔וֹ 9:בִּלְתִּ֥י 10:חֶרְפָּת֖וֹ 11:יָשִׁ֥יב 12:לֽוֹ׃
+EN: Then he will#0 turn#0 his#0 face to#0 the coastlands and#0 capture many of them. But a commander will#1 put an end to#1 his#1 reproach and#1 will#2 turn#1 it back upon him.
+g 0 = Then he will turn
+g 1 = his#0 face
+g 2 = to#0 the coastlands
+g 3 = and#0 capture
+g 4 = many of them
+g 5 = But + will#1 put an end
+g 6 = a commander
+g 7 = to#1 his reproach
+g 12 = upon him
+g 10 = it // English pronominalizes the repeated reproach noun.
+g 11 = will#2 turn + back
+s 8 = The first beneficiary is implicit in ending the humiliation.
+s 9 = The restrictive word is implicit in the rephrased second action.
+t and#1 = English coordinates the two effects of the commander's intervention.
+
+@ 11:19
+HE: וְיָשֵׁ֣ב פָּנָ֔יו לְמָעוּזֵּ֖י אַרְצ֑וֹ וְנִכְשַׁ֥ל וְנָפַ֖ל וְלֹ֥א יִמָּצֵֽא׃
+TOK: 0:וְיָשֵׁ֣ב 1:פָּנָ֔יו 2:לְמָעוּזֵּ֖י 3:אַרְצ֑וֹ 4:וְנִכְשַׁ֥ל 5:וְנָפַ֖ל 6:וְלֹ֥א 7:יִמָּצֵֽא׃
+EN: After this, he#0 will#0 turn back toward the fortresses of his own land, but he#1 will#1 stumble and#0 fall and#1 be no more.
+g 2 = toward the fortresses
+g 3 = of his own land
+g 4 = but he will stumble
+g 5 = and#0 fall
+g 0 1 = he#0 will turn back
+g 6 7 = and#1 be no more
+t After this = English supplies the temporal transition.
+
+@ 11:20
+HE: וְעָמַ֧ד עַל־כַּנּ֛וֹ מַעֲבִ֥יר נוֹגֵ֖שׂ הֶ֣דֶר מַלְכ֑וּת וּבְיָמִ֤ים אֲחָדִים֙ יִשָּׁבֵ֔ר וְלֹ֥א בְאַפַּ֖יִם וְלֹ֥א בְמִלְחָמָֽה׃
+TOK: 0:וְעָמַ֧ד 1:עַל־ 2:כַּנּ֛וֹ 3:מַעֲבִ֥יר 4:נוֹגֵ֖שׂ 5:הֶ֣דֶר 6:מַלְכ֑וּת 7:וּבְיָמִ֤ים 8:אֲחָדִים֙ 9:יִשָּׁבֵ֔ר 10:וְלֹ֥א 11:בְאַפַּ֖יִם 12:וְלֹ֥א 13:בְמִלְחָמָֽה׃
+EN: In his place one will#0 arise who will#1 send out a#0 tax collector for the#0 glory of the#1 kingdom; but within a#1 few days he will#2 be destroyed, though not in#0 anger or in#1 battle.
+g 0 = one will arise
+g 1 = In
+g 2 = his place
+g 3 = who will send out
+g 4 = a#0 tax collector
+g 5 = for the glory
+g 6 = of the kingdom
+g 7 = but within + days
+g 8 = a#1 few
+g 9 = he will be destroyed
+g 10 = though not
+g 11 = in#0 anger
+g 12 = or
+g 13 = in#1 battle
+
+@ 11:21
+HE: וְעָמַ֤ד עַל־כַּנּוֹ֙ נִבְזֶ֔ה וְלֹא־נָתְנ֥וּ עָלָ֖יו ה֣וֹד מַלְכ֑וּת וּבָ֣א בְשַׁלְוָ֔ה וְהֶחֱזִ֥יק מַלְכ֖וּת בַּחֲלַקְלַקּֽוֹת׃
+TOK: 0:וְעָמַ֤ד 1:עַל־ 2:כַּנּוֹ֙ 3:נִבְזֶ֔ה 4:וְלֹא־ 5:נָתְנ֥וּ 6:עָלָ֖יו 7:ה֣וֹד 8:מַלְכ֑וּת 9:וּבָ֣א 10:בְשַׁלְוָ֔ה 11:וְהֶחֱזִ֥יק 12:מַלְכ֖וּת 13:בַּחֲלַקְלַקּֽוֹת׃
+EN: In his place a#0 despicable person will#0 arise; royal honors will#1 not be given to him, but he will#2 come in a#1 time of peace and seize the kingdom by intrigue.
+g 0 = will#0 arise
+g 1 = In
+g 2 = his place
+g 3 = a#0 despicable person
+g 6 = to him
+g 7 = honors
+g 8 = royal
+g 9 = but he will come
+g 10 = in a time of peace
+g 11 = and seize
+g 12 = the kingdom
+g 13 = by intrigue
+g 4 = not
+g 5 = will#1 + be given
+
+@ 11:22
+HE: וּזְרֹע֥וֹת הַשֶּׁ֛טֶף יִשָּׁטְפ֥וּ מִלְּפָנָ֖יו וְיִשָּׁבֵ֑רוּ וְגַ֖ם נְגִ֥יד בְּרִֽית׃
+TOK: 0:וּזְרֹע֥וֹת 1:הַשֶּׁ֛טֶף 2:יִשָּׁטְפ֥וּ 3:מִלְּפָנָ֖יו 4:וְיִשָּׁבֵ֑רוּ 5:וְגַ֖ם 6:נְגִ֥יד 7:בְּרִֽית׃
+EN: Then a#0 flood of#0 forces will be swept away before him and destroyed, along with a#1 prince of#1 the covenant.
+g 0 = Then + of#0 forces
+g 1 = a#0 flood
+g 2 = will be swept away
+g 3 = before him
+g 4 = and destroyed
+g 5 = along with
+g 6 = a#1 prince
+g 7 = of#1 the covenant
+
+@ 11:23
+HE: וּמִן־הִֽתְחַבְּר֥וּת אֵלָ֖יו יַעֲשֶׂ֣ה מִרְמָ֑ה וְעָלָ֥ה וְעָצַ֖ם בִּמְעַט־גּֽוֹי׃
+TOK: 0:וּמִן־ 1:הִֽתְחַבְּר֥וּת 2:אֵלָ֖יו 3:יַעֲשֶׂ֣ה 4:מִרְמָ֑ה 5:וְעָלָ֥ה 6:וְעָצַ֖ם 7:בִּמְעַט־ 8:גּֽוֹי׃
+EN: After an alliance is made with#0 him, he#0 will#0 act deceitfully; for he#1 will#1 rise to power with#1 only a few people.
+g 0 = After
+g 1 = an alliance is made
+g 2 = with#0 him
+g 3 = he#0 will act
+g 4 = deceitfully
+g 5 = for he will rise
+g 6 = to power
+g 7 = with#1 only a few
+g 8 = people
+
+@ 11:24
+HE: בְּשַׁלְוָ֞ה וּבְמִשְׁמַנֵּ֣י מְדִינָה֮ יָבוֹא֒ וְעָשָׂ֗ה אֲשֶׁ֨ר לֹא־עָשׂ֤וּ אֲבֹתָיו֙ וַאֲב֣וֹת אֲבֹתָ֔יו בִּזָּ֧ה וְשָׁלָ֛ל וּרְכ֖וּשׁ לָהֶ֣ם יִבְז֑וֹר וְעַ֧ל מִבְצָרִ֛ים יְחַשֵּׁ֥ב מַחְשְׁבֹתָ֖יו וְעַד־עֵֽת׃
+TOK: 0:בְּשַׁלְוָ֞ה 1:וּבְמִשְׁמַנֵּ֣י 2:מְדִינָה֮ 3:יָבוֹא֒ 4:וְעָשָׂ֗ה 5:אֲשֶׁ֨ר 6:לֹא־ 7:עָשׂ֤וּ 8:אֲבֹתָיו֙ 9:וַאֲב֣וֹת 10:אֲבֹתָ֔יו 11:בִּזָּ֧ה 12:וְשָׁלָ֛ל 13:וּרְכ֖וּשׁ 14:לָהֶ֣ם 15:יִבְז֑וֹר 16:וְעַ֧ל 17:מִבְצָרִ֛ים 18:יְחַשֵּׁ֥ב 19:מַחְשְׁבֹתָ֖יו 20:וְעַד־ 21:עֵֽת׃
+EN: In a#0 time#0 of peace, he#0 will#0 invade the#0 richest provinces and#0 do what his#0 fathers and#1 forefathers never did. He will#1 lavish plunder, loot, and#2 wealth on his#1 followers, and#3 he#1 will#2 plot against the#1 strongholds—but only for a#1 time#1.
+g 0 = In a time of peace
+g 1 = the#0 richest
+g 2 = provinces
+g 3 = he#0 will invade
+g 4 = and#0 do
+g 5 = what
+g 6 = never
+g 7 = did
+g 8 = his#0 fathers
+g 9 10 = and#1 forefathers
+g 11 = plunder
+g 12 = loot
+g 13 = and#2 wealth
+g 15 = He will lavish
+g 17 = the#1 strongholds
+g 20 = but only for
+g 21 = a#1 time
+g 14 = on his followers // English names the referent of the dative pronoun.
+g 18 = he#1 will plot
+g 16 = and#3 + against
+s 19 = The repeated planning noun is implicit after the planning verb.
+
+@ 11:25
+HE: וְיָעֵר֩ כֹּח֨וֹ וּלְבָב֜וֹ עַל־מֶ֣לֶךְ הַנֶּגֶב֮ בְּחַ֣יִל גָּדוֹל֒ וּמֶ֣לֶךְ הַנֶּ֗גֶב יִתְגָּרֶה֙ לַמִּלְחָמָ֔ה בְּחַֽיִל־גָּד֥וֹל וְעָצ֖וּם עַד־מְאֹ֑ד וְלֹ֣א יַעֲמֹ֔ד כִּֽי־יַחְשְׁב֥וּ עָלָ֖יו מַחֲשָׁבֽוֹת׃
+TOK: 0:וְיָעֵר֩ 1:כֹּח֨וֹ 2:וּלְבָב֜וֹ 3:עַל־ 4:מֶ֣לֶךְ 5:הַנֶּגֶב֮ 6:בְּחַ֣יִל 7:גָּדוֹל֒ 8:וּמֶ֣לֶךְ 9:הַנֶּ֗גֶב 10:יִתְגָּרֶה֙ 11:לַמִּלְחָמָ֔ה 12:בְּחַֽיִל־ 13:גָּד֥וֹל 14:וְעָצ֖וּם 15:עַד־ 16:מְאֹ֑ד 17:וְלֹ֣א 18:יַעֲמֹ֔ד 19:כִּֽי־ 20:יַחְשְׁב֥וּ 21:עָלָ֖יו 22:מַחֲשָׁבֽוֹת׃
+EN: And with a#0 large#0 army#0 he will#0 stir up his#0 power and#0 his#1 courage against#0 the#0 king of the#1 South, who will#1 mobilize a#1 very large#1 and#1 powerful army#1 but will#2 not withstand the#2 plots devised against#1 him.
+g 1 = his#0 power
+g 2 = and#0 his courage
+g 3 = against#0
+g 4 = the#0 king
+g 5 = of the South
+g 6 = with + army#0
+g 10 = will#1 mobilize
+g 13 = large#1
+g 14 = and#1 powerful
+g 17 = but will not
+g 18 = withstand
+g 20 = devised
+g 21 = against#1 him
+g 22 = the#2 plots
+g 0 = And + he will stir up
+g 7 = a#0 large
+g 8 9 = who // English pronominalizes the second king of the South.
+g 12 = a#1 + army#1
+g 15 16 = very
+s 11 = English leaves warfare implicit in the mobilization.
+s 19 = English makes the plots an object of withstand and leaves the causal connector implicit.
+
+@ 11:26
+HE: וְאֹכְלֵ֧י פַת־בָּג֛וֹ יִשְׁבְּר֖וּהוּ וְחֵיל֣וֹ יִשְׁט֑וֹף וְנָפְל֖וּ חֲלָלִ֥ים רַבִּֽים׃
+TOK: 0:וְאֹכְלֵ֧י 1:פַת־ 2:בָּג֛וֹ 3:יִשְׁבְּר֖וּהוּ 4:וְחֵיל֣וֹ 5:יִשְׁט֑וֹף 6:וְנָפְל֖וּ 7:חֲלָלִ֥ים 8:רַבִּֽים׃
+EN: Those who eat from his#0 provisions will#0 seek to destroy him; his#1 army will#1 be swept away, and many will#2 fall slain.
+g 0 = Those who eat
+g 1 2 = from his provisions
+g 3 = will#0 seek to destroy him
+g 4 = his#1 army
+g 5 = will#1 be swept away
+g 6 = and + will#2 fall
+g 7 = slain
+g 8 = many
+
+@ 11:27
+HE: וּשְׁנֵיהֶ֤ם הַמְּלָכִים֙ לְבָבָ֣ם לְמֵרָ֔ע וְעַל־שֻׁלְחָ֥ן אֶחָ֖ד כָּזָ֣ב יְדַבֵּ֑רוּ וְלֹ֣א תִצְלָ֔ח כִּי־ע֥וֹד קֵ֖ץ לַמּוֹעֵֽד׃
+TOK: 0:וּשְׁנֵיהֶ֤ם 1:הַמְּלָכִים֙ 2:לְבָבָ֣ם 3:לְמֵרָ֔ע 4:וְעַל־ 5:שֻׁלְחָ֥ן 6:אֶחָ֖ד 7:כָּזָ֣ב 8:יְדַבֵּ֑רוּ 9:וְלֹ֣א 10:תִצְלָ֔ח 11:כִּי־ 12:ע֥וֹד 13:קֵ֖ץ 14:לַמּוֹעֵֽד׃
+EN: And the#0 two kings, with their hearts bent on evil, will#0 speak lies at#0 the#1 same table, but to no avail, for still the#2 end will#1 come at#1 the#3 appointed time.
+g 0 = And the two
+g 1 = kings
+g 2 = with their hearts
+g 3 = bent on evil
+g 4 = at#0
+g 5 = table
+g 6 = the#1 same
+g 7 = lies
+g 8 = will#0 speak
+g 9 = but to no
+g 10 = avail
+g 11 = for
+g 12 = still
+g 13 = the#2 end
+g 14 = at#1 the appointed time
+t will#1 come = English supplies the future arrival predicate.
+
+@ 11:28
+HE: וְיָשֹׁ֤ב אַרְצוֹ֙ בִּרְכ֣וּשׁ גָּד֔וֹל וּלְבָב֖וֹ עַל־בְּרִ֣ית קֹ֑דֶשׁ וְעָשָׂ֖ה וְשָׁ֥ב לְאַרְצֽוֹ׃
+TOK: 0:וְיָשֹׁ֤ב 1:אַרְצוֹ֙ 2:בִּרְכ֣וּשׁ 3:גָּד֔וֹל 4:וּלְבָב֖וֹ 5:עַל־ 6:בְּרִ֣ית 7:קֹ֑דֶשׁ 8:וְעָשָׂ֖ה 9:וְשָׁ֥ב 10:לְאַרְצֽוֹ׃
+EN: The king of the#0 North will#0 return#0 to#0 his#0 land#0 with great wealth, but his#1 heart will#1 be set against the#1 holy covenant; so he will#2 do damage and return#1 to#1 his#2 own land#1.
+g 1 = to#0 his land
+g 2 = with + wealth
+g 3 = great
+g 4 = but his heart
+g 6 = covenant
+g 7 = the#1 holy
+g 8 = so he will do
+g 9 = and return
+g 10 = to#1 his own land
+g 0 = will#0 return
+g 5 = against
+t The king of the North = English specifies the resumed subject from context.
+t will#1 be set = English supplies the posture predicate.
+t damage = English supplies the object of doing.
+
+@ 11:29
+HE: לַמּוֹעֵ֥ד יָשׁ֖וּב וּבָ֣א בַנֶּ֑גֶב וְלֹֽא־תִהְיֶ֥ה כָרִאשֹׁנָ֖ה וְכָאַחֲרֹנָֽה׃
+TOK: 0:לַמּוֹעֵ֥ד 1:יָשׁ֖וּב 2:וּבָ֣א 3:בַנֶּ֑גֶב 4:וְלֹֽא־ 5:תִהְיֶ֥ה 6:כָרִאשֹׁנָ֖ה 7:וְכָאַחֲרֹנָֽה׃
+EN: At the#0 appointed time#0 he will#0 invade the#1 South again, but this time#1 will#1 not be like the#2 first.
+g 0 = At the appointed time
+g 1 = again
+g 2 = he will invade
+g 3 = the#1 South
+g 6 = like the first
+g 4 = but + not
+g 5 = will#1 + be
+g 7 = this time // English makes the latter expedition the subject of the comparison.
+
+@ 11:30
+HE: וּבָ֨אוּ ב֜וֹ צִיִּ֤ים כִּתִּים֙ וְנִכְאָ֔ה וְשָׁ֛ב וְזָעַ֥ם עַל־בְּרִֽית־ק֖וֹדֶשׁ וְעָשָׂ֑ה וְשָׁ֣ב וְיָבֵ֔ן עַל־עֹזְבֵ֖י בְּרִ֥ית קֹֽדֶשׁ׃
+TOK: 0:וּבָ֨אוּ 1:ב֜וֹ 2:צִיִּ֤ים 3:כִּתִּים֙ 4:וְנִכְאָ֔ה 5:וְשָׁ֛ב 6:וְזָעַ֥ם 7:עַל־ 8:בְּרִֽית־ 9:ק֖וֹדֶשׁ 10:וְעָשָׂ֑ה 11:וְשָׁ֣ב 12:וְיָבֵ֔ן 13:עַל־ 14:עֹזְבֵ֖י 15:בְּרִ֥ית 16:קֹֽדֶשׁ׃
+EN: Ships of Kittim will#0 come against#0 him, and#0 he#0 will#1 lose heart. Then he#1 will#2 turn back and#1 rage against#1 the#0 holy#0 covenant#0 and#2 do damage. So he#2 will#3 return and#3 show favor to those who forsake the#1 holy#1 covenant#1.
+g 0 = will#0 come
+g 1 = against#0 him
+g 2 = Ships
+g 3 = of Kittim
+g 4 = and#0 he will lose heart
+g 5 = Then he will turn back
+g 6 = and#1 rage
+g 7 = against#1
+g 8 = covenant#0
+g 9 = the#0 holy
+g 10 = and#2 do
+g 11 = So he will return
+g 12 = and#3 show favor
+g 13 = to
+g 14 = those who forsake
+g 15 = covenant#1
+g 16 = the#1 holy
+t damage = English supplies the object of doing.
+
+@ 11:31
+HE: וּזְרֹעִ֖ים מִמֶּ֣נּוּ יַעֲמֹ֑דוּ וְחִלְּל֞וּ הַמִּקְדָּ֤שׁ הַמָּעוֹז֙ וְהֵסִ֣ירוּ הַתָּמִ֔יד וְנָתְנ֖וּ הַשִּׁקּ֥וּץ מְשׁוֹמֵֽם׃
+TOK: 0:וּזְרֹעִ֖ים 1:מִמֶּ֣נּוּ 2:יַעֲמֹ֑דוּ 3:וְחִלְּל֞וּ 4:הַמִּקְדָּ֤שׁ 5:הַמָּעוֹז֙ 6:וְהֵסִ֣ירוּ 7:הַתָּמִ֔יד 8:וְנָתְנ֖וּ 9:הַשִּׁקּ֥וּץ 10:מְשׁוֹמֵֽם׃
+EN: His forces will#0 rise up#0 and#0 desecrate the#0 temple fortress. They will#1 abolish the#1 daily sacrifice and#1 set up#1 the#2 abomination of desolation.
+g 0 = forces
+g 1 = His
+g 2 = will#0 rise up
+g 3 = and#0 desecrate
+g 4 = the#0 temple
+g 5 = fortress
+g 6 = They will abolish
+g 7 = the#1 daily sacrifice
+g 8 = and#1 set up
+g 9 = the#2 abomination
+g 10 = of desolation
+
+@ 11:32
+HE: וּמַרְשִׁיעֵ֣י בְרִ֔ית יַחֲנִ֖יף בַּחֲלַקּ֑וֹת וְעַ֛ם יֹדְעֵ֥י אֱלֹהָ֖יו יַחֲזִ֥קוּ וְעָשֽׂוּ׃
+TOK: 0:וּמַרְשִׁיעֵ֣י 1:בְרִ֔ית 2:יַחֲנִ֖יף 3:בַּחֲלַקּ֑וֹת 4:וְעַ֛ם 5:יֹדְעֵ֥י 6:אֱלֹהָ֖יו 7:יַחֲזִ֥קוּ 8:וְעָשֽׂוּ׃
+EN: With flattery he will#0 corrupt those who#0 violate the#0 covenant, but the#1 people who#1 know their God will#1 firmly resist him.
+g 0 = those who violate
+g 1 = the#0 covenant
+g 2 = he will corrupt
+g 3 = With flattery
+g 4 = but the people
+g 5 = who#1 know
+g 6 = their God
+g 7 = firmly
+g 8 = will#1 + resist
+t him = English supplies the object of the resistance.
+
+@ 11:33
+HE: וּמַשְׂכִּ֣ילֵי עָ֔ם יָבִ֖ינוּ לָֽרַבִּ֑ים וְנִכְשְׁל֞וּ בְּחֶ֧רֶב וּבְלֶהָבָ֛ה בִּשְׁבִ֥י וּבְבִזָּ֖ה יָמִֽים׃
+TOK: 0:וּמַשְׂכִּ֣ילֵי 1:עָ֔ם 2:יָבִ֖ינוּ 3:לָֽרַבִּ֑ים 4:וְנִכְשְׁל֞וּ 5:בְּחֶ֧רֶב 6:וּבְלֶהָבָ֛ה 7:בִּשְׁבִ֥י 8:וּבְבִזָּ֖ה 9:יָמִֽים׃
+EN: Those with insight will#0 instruct many, though for a time they will#1 fall by sword or#0 flame, or#1 be captured or#2 plundered.
+g 0 = Those with insight
+g 2 = will#0 instruct
+g 3 = many
+g 5 = by sword
+g 6 = or#0 flame
+g 8 = or#2 plundered
+g 4 = though + they will fall
+g 7 = be captured
+g 9 = for a time
+s 1 = The people noun is implicit in the description of those with insight.
+t or#1 = English coordinates the captivity phrase with the other hardships.
+
+@ 11:34
+HE: וּבְהִכָּ֣שְׁלָ֔ם יֵעָזְר֖וּ עֵ֣זֶר מְעָ֑ט וְנִלְו֧וּ עֲלֵיהֶ֛ם רַבִּ֖ים בַּחֲלַקְלַקּֽוֹת׃
+TOK: 0:וּבְהִכָּ֣שְׁלָ֔ם 1:יֵעָזְר֖וּ 2:עֵ֣זֶר 3:מְעָ֑ט 4:וְנִלְו֧וּ 5:עֲלֵיהֶ֛ם 6:רַבִּ֖ים 7:בַּחֲלַקְלַקּֽוֹת׃
+EN: Now when they#0 fall, they#1 will#0 be granted a little help, but many will#1 join them insincerely.
+g 0 = Now when they fall
+g 1 = they#1 will be granted
+g 2 = help
+g 3 = a little
+g 4 = but + will#1 join
+g 5 = them
+g 6 = many
+g 7 = insincerely
+
+@ 11:35
+HE: וּמִן־הַמַּשְׂכִּילִ֣ים יִכָּֽשְׁל֗וּ לִצְר֥וֹף בָּהֶ֛ם וּלְבָרֵ֥ר וְלַלְבֵּ֖ן עַד־עֵ֣ת קֵ֑ץ כִּי־ע֖וֹד לַמּוֹעֵֽד׃
+TOK: 0:וּמִן־ 1:הַמַּשְׂכִּילִ֣ים 2:יִכָּֽשְׁל֗וּ 3:לִצְר֥וֹף 4:בָּהֶ֛ם 5:וּלְבָרֵ֥ר 6:וְלַלְבֵּ֖ן 7:עַד־ 8:עֵ֣ת 9:קֵ֑ץ 10:כִּי־ 11:ע֖וֹד 12:לַמּוֹעֵֽד׃
+EN: Some of#0 the#0 wise will#0 fall, so that they may be refined, purified, and made spotless until the#1 time#0 of#1 the#2 end, for it will#1 still come at the#3 appointed time#1.
+g 0 = Some of
+g 1 = the#0 wise
+g 2 = will#0 fall
+g 3 = so that they may be refined
+g 5 = purified
+g 6 = and made spotless
+g 7 = until
+g 8 = the#1 time
+g 9 = of#1 the end
+g 10 = for
+g 11 = still
+g 12 = at the appointed time
+s 4 = English leaves the relation among them implicit in the passive refining.
+t it will = English supplies the concluding subject and future auxiliary.
+t come = English supplies the arrival verb.
+
+@ 11:36
+HE: וְעָשָׂ֨ה כִרְצוֹנ֜וֹ הַמֶּ֗לֶךְ וְיִתְרוֹמֵ֤ם וְיִתְגַּדֵּל֙ עַל־כָּל־אֵ֔ל וְעַל֙ אֵ֣ל אֵלִ֔ים יְדַבֵּ֖ר נִפְלָא֑וֹת וְהִצְלִ֙יחַ֙ עַד־כָּ֣לָה זַ֔עַם כִּ֥י נֶחֱרָצָ֖ה נֶעֱשָֽׂתָה׃
+TOK: 0:וְעָשָׂ֨ה 1:כִרְצוֹנ֜וֹ 2:הַמֶּ֗לֶךְ 3:וְיִתְרוֹמֵ֤ם 4:וְיִתְגַּדֵּל֙ 5:עַל־ 6:כָּל־ 7:אֵ֔ל 8:וְעַל֙ 9:אֵ֣ל 10:אֵלִ֔ים 11:יְדַבֵּ֖ר 12:נִפְלָא֑וֹת 13:וְהִצְלִ֙יחַ֙ 14:עַד־ 15:כָּ֣לָה 16:זַ֔עַם 17:כִּ֥י 18:נֶחֱרָצָ֖ה 19:נֶעֱשָֽׂתָה׃
+EN: Then the#0 king will#0 do as he#0 pleases and#0 will#1 exalt and#1 magnify himself above every god, and#2 he#1 will#2 speak monstrous things against the#1 God of#0 gods. He will#3 be#0 successful until the#2 time of#1 wrath is completed, for what has been decreed must be#1 accomplished.
+g 0 = Then + will#0 do
+g 1 = as he pleases
+g 2 = the#0 king
+g 3 = and#0 will exalt
+g 4 = and#1 magnify himself
+g 5 = above
+g 6 = every
+g 7 = god
+g 9 = the#1 God
+g 10 = of#0 gods
+g 12 = monstrous things
+g 13 = He will be successful
+g 14 = until
+g 15 = is completed
+g 17 = for
+g 18 = what has been decreed
+g 19 = must be accomplished
+g 8 = and#2 + against
+g 11 = he#1 will speak
+g 16 = wrath
+t the#2 time of = English supplies the temporal noun phrase.
+
+@ 11:37
+HE: וְעַל־אֱלֹהֵ֤י אֲבֹתָיו֙ לֹ֣א יָבִ֔ין וְעַל־חֶמְדַּ֥ת נָשִׁ֛ים וְעַֽל־כָּל־אֱל֖וֹהַּ לֹ֣א יָבִ֑ין כִּ֥י עַל־כֹּ֖ל יִתְגַּדָּֽל׃
+TOK: 0:וְעַל־ 1:אֱלֹהֵ֤י 2:אֲבֹתָיו֙ 3:לֹ֣א 4:יָבִ֔ין 5:וְעַל־ 6:חֶמְדַּ֥ת 7:נָשִׁ֛ים 8:וְעַֽל־ 9:כָּל־ 10:אֱל֖וֹהַּ 11:לֹ֣א 12:יָבִ֑ין 13:כִּ֥י 14:עַל־ 15:כֹּ֖ל 16:יִתְגַּדָּֽל׃
+EN: He will#0 show no regard for#0 the#0 gods of his fathers, nor#0 for#1 the#1 one desired by women, nor#1 for#2 any other god, because he will#1 magnify himself above them all.
+g 0 = for#0
+g 1 = the#0 gods
+g 2 = of his fathers
+g 3 4 = He will show no regard
+g 7 = by women
+g 13 = because
+g 14 = above
+g 15 = all
+g 16 = he will magnify himself
+g 5 = nor#0 + for#1
+g 6 = the#1 one desired
+g 8 = nor#1 + for#2
+g 9 = any
+g 10 = god
+s 11 12 = The second regard predicate is implicit after its first expression.
+t other = English makes the contrastive scope explicit.
+t them = English supplies the resumed antecedent of all.
+
+@ 11:38
+HE: וְלֶאֱלֹ֙הַּ֙ מָֽעֻזִּ֔ים עַל־כַּנּ֖וֹ יְכַבֵּ֑ד וְלֶאֱל֜וֹהַּ אֲשֶׁ֧ר לֹא־יְדָעֻ֣הוּ אֲבֹתָ֗יו יְכַבֵּ֛ד בְּזָהָ֥ב וּבְכֶ֛סֶף וּבְאֶ֥בֶן יְקָרָ֖ה וּבַחֲמֻדֽוֹת׃
+TOK: 0:וְלֶאֱלֹ֙הַּ֙ 1:מָֽעֻזִּ֔ים 2:עַל־ 3:כַּנּ֖וֹ 4:יְכַבֵּ֑ד 5:וְלֶאֱל֜וֹהַּ 6:אֲשֶׁ֧ר 7:לֹא־ 8:יְדָעֻ֣הוּ 9:אֲבֹתָ֗יו 10:יְכַבֵּ֛ד 11:בְּזָהָ֥ב 12:וּבְכֶ֛סֶף 13:וּבְאֶ֥בֶן 14:יְקָרָ֖ה 15:וּבַחֲמֻדֽוֹת׃
+EN: And in their place, he will honor a#0 god#0 of fortresses—a#1 god#1 his fathers did not know—with gold, silver, precious stones, and riches.
+g 1 = of fortresses
+g 3 = their place
+g 4 = he will honor
+g 5 = a#1 god
+g 7 = did not
+g 8 = know
+g 9 = his fathers
+g 11 = with gold
+g 12 = silver
+g 13 = stones
+g 14 = precious
+g 15 = and riches
+g 0 = And + a#0 god
+g 2 = in
+s 6 = English leaves the relative pronoun implicit after the second god.
+s 10 = The second honor predicate is implicit after the first.
+
+@ 11:39
+HE: וְעָשָׂ֞ה לְמִבְצְרֵ֤י מָֽעֻזִּים֙ עִם־אֱל֣וֹהַּ נֵכָ֔ר אֲשֶׁ֥ר הכיר יַרְבֶּ֣ה כָב֑וֹד וְהִמְשִׁילָם֙ בָּֽרַבִּ֔ים וַאֲדָמָ֖ה יְחַלֵּ֥ק בִּמְחִֽיר׃
+TOK: 0:וְעָשָׂ֞ה 1:לְמִבְצְרֵ֤י 2:מָֽעֻזִּים֙ 3:עִם־ 4:אֱל֣וֹהַּ 5:נֵכָ֔ר 6:אֲשֶׁ֥ר 7:הכיר 8:יַרְבֶּ֣ה 9:כָב֑וֹד 10:וְהִמְשִׁילָם֙ 11:בָּֽרַבִּ֔ים 12:וַאֲדָמָ֖ה 13:יְחַלֵּ֥ק 14:בִּמְחִֽיר׃
+EN: He will#0 attack the#0 strongest fortresses with the#1 help of a#0 foreign god and#0 will#1 greatly honor those who acknowledge him, making them rulers over many and#1 distributing the#2 land for a#1 price.
+g 0 = He will attack
+g 3 = with
+g 4 = god
+g 6 = those who
+g 7 = acknowledge him
+g 9 = honor
+g 10 = making them rulers
+g 11 = over many
+g 14 = for a price
+g 1 2 = the#0 strongest fortresses
+g 5 = a#0 foreign
+g 8 = will#1 greatly
+g 12 = and#1 + the#2 land
+g 13 = distributing
+t the#1 help of = English supplies the form of assistance.
+t and#0 = English coordinates the attack and honor clauses.
+
+@ 11:40
+HE: וּבְעֵ֣ת קֵ֗ץ יִתְנַגַּ֤ח עִמּוֹ֙ מֶ֣לֶךְ הַנֶּ֔גֶב וְיִשְׂתָּעֵ֨ר עָלָ֜יו מֶ֣לֶךְ הַצָּפ֗וֹן בְּרֶ֙כֶב֙ וּבְפָ֣רָשִׁ֔ים וּבָאֳנִיּ֖וֹת רַבּ֑וֹת וּבָ֥א בַאֲרָצ֖וֹת וְשָׁטַ֥ף וְעָבָֽר׃
+TOK: 0:וּבְעֵ֣ת 1:קֵ֗ץ 2:יִתְנַגַּ֤ח 3:עִמּוֹ֙ 4:מֶ֣לֶךְ 5:הַנֶּ֔גֶב 6:וְיִשְׂתָּעֵ֨ר 7:עָלָ֜יו 8:מֶ֣לֶךְ 9:הַצָּפ֗וֹן 10:בְּרֶ֙כֶב֙ 11:וּבְפָ֣רָשִׁ֔ים 12:וּבָאֳנִיּ֖וֹת 13:רַבּ֑וֹת 14:וּבָ֥א 15:בַאֲרָצ֖וֹת 16:וְשָׁטַ֥ף 17:וְעָבָֽר׃
+EN: At the#0 time of#0 the#1 end, the#2 king#0 of#1 the#3 South will#0 engage him#0 in battle, but the#4 king#1 of#2 the#5 North will#1 storm out against him#1 with chariots, horsemen, and#0 many#0 ships, invading many#1 countries and#1 sweeping through them like a flood.
+g 0 = At the time
+g 1 = of#0 the end
+g 4 = the#2 king
+g 5 = of#1 the South
+g 6 = but + will#1 storm out
+g 7 = against him
+g 8 = the#4 king
+g 9 = of#2 the North
+g 10 = with chariots
+g 11 = horsemen
+g 12 = and#0 + ships
+g 13 = many#0
+g 14 = invading
+g 15 = countries
+g 16 = like a flood
+g 2 = will#0 engage + in battle
+g 3 = him#0
+g 17 = and#1 sweeping through
+t them = English supplies the object of the sweeping motion.
+t many#1 = English supplies the qualifier of the invaded countries.
+
+@ 11:41
+HE: וּבָא֙ בְּאֶ֣רֶץ הַצְּבִ֔י וְרַבּ֖וֹת יִכָּשֵׁ֑לוּ וְאֵ֙לֶּה֙ יִמָּלְט֣וּ מִיָּד֔וֹ אֱד֣וֹם וּמוֹאָ֔ב וְרֵאשִׁ֖ית בְּנֵ֥י עַמּֽוֹן׃
+TOK: 0:וּבָא֙ 1:בְּאֶ֣רֶץ 2:הַצְּבִ֔י 3:וְרַבּ֖וֹת 4:יִכָּשֵׁ֑לוּ 5:וְאֵ֙לֶּה֙ 6:יִמָּלְט֣וּ 7:מִיָּד֔וֹ 8:אֱד֣וֹם 9:וּמוֹאָ֔ב 10:וְרֵאשִׁ֖ית 11:בְּנֵ֥י 12:עַמּֽוֹן׃
+EN: He will#0 also invade the#0 Beautiful Land, and#0 many countries will#1 fall. But these will#2 be delivered from his hand: Edom, Moab, and#1 the#1 leaders of the#2 Ammonites.
+g 0 = He will also invade
+g 1 = Land
+g 2 = the#0 Beautiful
+g 3 = and#0 many
+g 4 = will#1 fall
+g 5 = But these
+g 6 = will#2 be delivered
+g 7 = from his hand
+g 8 = Edom
+g 9 = Moab
+g 10 = and#1 the leaders
+g 11 12 = of the Ammonites
+t countries = English supplies the subject identified by many.
+
+@ 11:42
+HE: וְיִשְׁלַ֥ח יָד֖וֹ בַּאֲרָצ֑וֹת וְאֶ֣רֶץ מִצְרַ֔יִם לֹ֥א תִהְיֶ֖ה לִפְלֵיטָֽה׃
+TOK: 0:וְיִשְׁלַ֥ח 1:יָד֖וֹ 2:בַּאֲרָצ֑וֹת 3:וְאֶ֣רֶץ 4:מִצְרַ֔יִם 5:לֹ֥א 6:תִהְיֶ֖ה 7:לִפְלֵיטָֽה׃
+EN: He will#0 extend his power over many countries, and not even the land of Egypt will#1 escape.
+g 0 = He will extend
+g 1 = his power
+g 2 = over + countries
+g 4 = of Egypt
+g 3 = and + the land
+g 5 = not
+g 6 7 = will#1 escape
+t even = English emphasizes the named country within the scope of the negative.
+t many = English supplies the extent of the countries.
+
+@ 11:43
+HE: וּמָשַׁ֗ל בְּמִכְמַנֵּי֙ הַזָּהָ֣ב וְהַכֶּ֔סֶף וּבְכֹ֖ל חֲמֻד֣וֹת מִצְרָ֑יִם וְלֻבִ֥ים וְכֻשִׁ֖ים בְּמִצְעָדָֽיו׃
+TOK: 0:וּמָשַׁ֗ל 1:בְּמִכְמַנֵּי֙ 2:הַזָּהָ֣ב 3:וְהַכֶּ֔סֶף 4:וּבְכֹ֖ל 5:חֲמֻד֣וֹת 6:מִצְרָ֑יִם 7:וְלֻבִ֥ים 8:וְכֻשִׁ֖ים 9:בְּמִצְעָדָֽיו׃
+EN: He will#0 gain control of#0 the#0 treasures of#1 gold and#0 silver and#1 over all the#1 riches of#2 Egypt, and#2 the#2 Libyans and#3 Cushites will#1 also submit to him.
+g 0 = He will gain control
+g 1 = of#0 the treasures
+g 2 = of#1 gold
+g 3 = and#0 silver
+g 4 = and#1 over all
+g 5 = the#1 riches
+g 6 = of#2 Egypt
+g 7 = and#2 the Libyans
+g 8 = and#3 Cushites
+g 9 = will#1 also submit to him
+
+@ 11:44
+HE: וּשְׁמֻע֣וֹת יְבַהֲלֻ֔הוּ מִמִּזְרָ֖ח וּמִצָּפ֑וֹן וְיָצָא֙ בְּחֵמָ֣א גְדֹלָ֔ה לְהַשְׁמִ֥יד וּֽלְהַחֲרִ֖ים רַבִּֽים׃
+TOK: 0:וּשְׁמֻע֣וֹת 1:יְבַהֲלֻ֔הוּ 2:מִמִּזְרָ֖ח 3:וּמִצָּפ֑וֹן 4:וְיָצָא֙ 5:בְּחֵמָ֣א 6:גְדֹלָ֔ה 7:לְהַשְׁמִ֥יד 8:וּֽלְהַחֲרִ֖ים 9:רַבִּֽים׃
+EN: But news from the#0 east and#0 the#1 north will#0 alarm him, and#1 he will#1 go out with great fury to#0 destroy many and#2 devote them to#1 destruction.
+g 0 = But news
+g 1 = will#0 alarm him
+g 2 = from the east
+g 3 = and#0 the north
+g 4 = and#1 he will go out
+g 5 = with + fury
+g 6 = great
+g 7 = to#0 destroy
+g 8 = and#2 devote + to#1 destruction
+g 9 = many + them // English gives the two actions the same object.
+
+@ 11:45
+HE: וְיִטַּע֙ אָהֳלֶ֣י אַפַּדְנ֔וֹ בֵּ֥ין יַמִּ֖ים לְהַר־צְבִי־קֹ֑דֶשׁ וּבָא֙ עַד־קִצּ֔וֹ וְאֵ֥ין עוֹזֵ֖ר לֽוֹ׃
+TOK: 0:וְיִטַּע֙ 1:אָהֳלֶ֣י 2:אַפַּדְנ֔וֹ 3:בֵּ֥ין 4:יַמִּ֖ים 5:לְהַר־ 6:צְבִי־ 7:קֹ֑דֶשׁ 8:וּבָא֙ 9:עַד־ 10:קִצּ֔וֹ 11:וְאֵ֥ין 12:עוֹזֵ֖ר 13:לֽוֹ׃
+EN: He will#0 pitch his#0 royal tents between the#0 sea and the#1 beautiful holy mountain, but he will#1 meet his#1 end with no one to help him.
+g 0 = He will pitch
+g 1 = tents
+g 2 = his#0 royal
+g 3 = between
+g 4 = the#0 sea
+g 7 = holy
+g 10 = his#1 end
+g 11 = with no one
+g 12 = to help
+g 13 = him
+g 5 = and + mountain
+g 6 = the#1 beautiful
+g 8 9 = but he will meet // Reaching the end is expressed by the complete arrival construction.

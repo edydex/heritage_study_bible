@@ -1,0 +1,694 @@
+# Old Testament BSB review: Deuteronomy 12
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 12:1
+HE: אֵ֠לֶּה הַֽחֻקִּ֣ים וְהַמִּשְׁפָּטִים֮ אֲשֶׁ֣ר תִּשְׁמְר֣וּן לַעֲשׂוֹת֒ בָּאָ֕רֶץ אֲשֶׁר֩ נָתַ֨ן יְהוָ֜ה אֱלֹהֵ֧י אֲבֹתֶ֛יךָ לְךָ֖ לְרִשְׁתָּ֑הּ כָּל־הַיָּמִ֔ים אֲשֶׁר־אַתֶּ֥ם חַיִּ֖ים עַל־הָאֲדָמָֽה׃
+TOK: 0:אֵ֠לֶּה 1:הַֽחֻקִּ֣ים 2:וְהַמִּשְׁפָּטִים֮ 3:אֲשֶׁ֣ר 4:תִּשְׁמְר֣וּן 5:לַעֲשׂוֹת֒ 6:בָּאָ֕רֶץ 7:אֲשֶׁר֩ 8:נָתַ֨ן 9:יְהוָ֜ה 10:אֱלֹהֵ֧י 11:אֲבֹתֶ֛יךָ 12:לְךָ֖ 13:לְרִשְׁתָּ֑הּ 14:כָּל־ 15:הַיָּמִ֔ים 16:אֲשֶׁר־ 17:אַתֶּ֥ם 18:חַיִּ֖ים 19:עַל־ 20:הָאֲדָמָֽה׃
+EN: These are the#0 statutes and ordinances you#0 must be careful to#0 follow all the#1 days you#1 live in the#2 land that the#3 LORD, the#4 God of your fathers, has given you#2 to#1 possess.
+g 0 = These
+g 1 = the#0 statutes
+g 2 = and ordinances
+g 4 = you#0 must be careful
+g 5 = to#0 follow
+g 6 = in the land
+g 7 = that
+g 8 = has given
+g 9 = the#3 LORD
+g 10 = the#4 God
+g 11 = of your fathers
+g 12 = you#2
+g 13 = to#1 possess
+g 14 = all
+g 15 = the#1 days
+g 17 = you#1
+g 18 = live
+s 3 16 = English leaves the relative markers before the obligations and the lifespan unspoken.
+s 19 20 = The later wording on the ground shares the one printed reference to the land, linked at token 6.
+t are = English supplies a copula after the demonstrative.
+
+@ 12:2
+HE: אַבֵּ֣ד תְּ֠אַבְּדוּן אֶֽת־כָּל־הַמְּקֹמ֞וֹת אֲשֶׁ֧ר עָֽבְדוּ־שָׁ֣ם הַגּוֹיִ֗ם אֲשֶׁ֥ר אַתֶּ֛ם יֹרְשִׁ֥ים אֹתָ֖ם אֶת־אֱלֹהֵיהֶ֑ם עַל־הֶהָרִ֤ים הָֽרָמִים֙ וְעַל־הַגְּבָע֔וֹת וְתַ֖חַת כָּל־עֵ֥ץ רַעֲנָן׃
+TOK: 0:אַבֵּ֣ד 1:תְּ֠אַבְּדוּן 2:אֶֽת־ 3:כָּל־ 4:הַמְּקֹמ֞וֹת 5:אֲשֶׁ֧ר 6:עָֽבְדוּ־ 7:שָׁ֣ם 8:הַגּוֹיִ֗ם 9:אֲשֶׁ֥ר 10:אַתֶּ֛ם 11:יֹרְשִׁ֥ים 12:אֹתָ֖ם 13:אֶת־ 14:אֱלֹהֵיהֶ֑ם 15:עַל־ 16:הֶהָרִ֤ים 17:הָֽרָמִים֙ 18:וְעַל־ 19:הַגְּבָע֔וֹת 20:וְתַ֖חַת 21:כָּל־ 22:עֵ֥ץ 23:רַעֲנָן׃
+EN: Destroy completely all the#0 places where the#1 nations you are dispossessing have served their gods—atop the#2 high mountains, on the#3 hills, and under every green tree.
+g 0 1 = Destroy completely
+g 3 = all
+g 4 = the#0 places
+g 5 7 = where
+g 6 = have served
+g 8 = the#1 nations
+g 10 = you
+g 11 = are dispossessing
+g 14 = their gods
+g 15 = atop
+g 16 = mountains
+g 17 = the#2 high
+g 18 = on
+g 19 = the#3 hills
+g 20 = and under
+g 21 = every
+g 22 = tree
+g 23 = green
+s 2 13 = Direct object markers without separate wording.
+s 9 12 = English leaves the relative marker and its resumptive object unspoken.
+
+@ 12:3
+HE: וְנִתַּצְתֶּ֣ם אֶת־מִזְבּחֹתָ֗ם וְשִׁבַּרְתֶּם֙ אֶת־מַצֵּ֣בֹתָ֔ם וַאֲשֵֽׁרֵיהֶם֙ תִּשְׂרְפ֣וּן בָּאֵ֔שׁ וּפְסִילֵ֥י אֱלֹֽהֵיהֶ֖ם תְּגַדֵּע֑וּן וְאִבַּדְתֶּ֣ם אֶת־שְׁמָ֔ם מִן־הַמָּק֖וֹם הַהֽוּא׃
+TOK: 0:וְנִתַּצְתֶּ֣ם 1:אֶת־ 2:מִזְבּחֹתָ֗ם 3:וְשִׁבַּרְתֶּם֙ 4:אֶת־ 5:מַצֵּ֣בֹתָ֔ם 6:וַאֲשֵֽׁרֵיהֶם֙ 7:תִּשְׂרְפ֣וּן 8:בָּאֵ֔שׁ 9:וּפְסִילֵ֥י 10:אֱלֹֽהֵיהֶ֖ם 11:תְּגַדֵּע֑וּן 12:וְאִבַּדְתֶּ֣ם 13:אֶת־ 14:שְׁמָ֔ם 15:מִן־ 16:הַמָּק֖וֹם 17:הַהֽוּא׃
+EN: Tear down#0 their#0 altars, smash their#1 sacred pillars, burn up their#2 Asherah poles, cut down#1 the idols of their#3 gods, and wipe out their#4 names from every place.
+g 0 = Tear down
+g 2 = their#0 altars
+g 3 = smash
+g 5 = their#1 sacred pillars
+g 6 = their#2 Asherah poles
+g 7 = burn up
+g 9 = the idols
+g 10 = of their gods
+g 11 = cut down
+g 12 = and wipe out
+g 14 = their#4 names
+g 15 = from
+g 16 = place
+s 1 4 13 = The object marker has no English counterpart.
+s 8 = The fire repeats the method already conveyed by burn up.
+s 17 = English replaces the demonstrative with a distributive qualifier.
+t every = English generalizes the Hebrew phrase that place.
+
+@ 12:4
+HE: לֹֽא־תַעֲשׂ֣וּן כֵּ֔ן לַיהוָ֖ה אֱלֹהֵיכֶֽם׃
+TOK: 0:לֹֽא־ 1:תַעֲשׂ֣וּן 2:כֵּ֔ן 3:לַיהוָ֖ה 4:אֱלֹהֵיכֶֽם׃
+EN: You shall not worship the LORD your God in this way.
+g 0 = not
+g 1 = You shall + worship
+g 2 = in this way
+g 3 = the LORD
+g 4 = your God
+
+@ 12:5
+HE: כִּ֠י אִֽם־אֶל־הַמָּק֞וֹם אֲשֶׁר־יִבְחַ֨ר יְהוָ֤ה אֱלֹֽהֵיכֶם֙ מִכָּל־שִׁבְטֵיכֶ֔ם לָשׂ֥וּם אֶת־שְׁמ֖וֹ שָׁ֑ם לְשִׁכְנ֥וֹ תִדְרְשׁ֖וּ וּבָ֥אתָ שָֽׁמָּה׃
+TOK: 0:כִּ֠י 1:אִֽם־ 2:אֶל־ 3:הַמָּק֞וֹם 4:אֲשֶׁר־ 5:יִבְחַ֨ר 6:יְהוָ֤ה 7:אֱלֹֽהֵיכֶם֙ 8:מִכָּל־ 9:שִׁבְטֵיכֶ֔ם 10:לָשׂ֥וּם 11:אֶת־ 12:שְׁמ֖וֹ 13:שָׁ֑ם 14:לְשִׁכְנ֥וֹ 15:תִדְרְשׁ֖וּ 16:וּבָ֥אתָ 17:שָֽׁמָּה׃
+EN: Instead, you#0 must#0 seek the#0 place the#1 LORD your#0 God will choose from among all your#1 tribes to establish as a dwelling for His Name, and there you#1 must#1 go.
+g 0 1 = Instead
+g 3 = the#0 place
+g 5 = will choose
+g 6 = the#1 LORD
+g 7 = your#0 God
+g 8 = from among all
+g 9 = your#1 tribes
+g 10 = to establish
+g 12 = for His Name
+g 14 = as a dwelling
+g 15 = you#0 must seek
+g 16 = and + you#1 must go
+g 17 = there
+s 2 = The direction preposition has no separate wording with seek.
+s 4 13 = The relative marker and first there are implicit in the chosen-place clause.
+s 11 = Direct object marker without separate wording.
+
+@ 12:6
+HE: וַהֲבֵאתֶ֣ם שָׁ֗מָּה עֹלֹֽתֵיכֶם֙ וְזִבְחֵיכֶ֔ם וְאֵת֙ מַעְשְׂרֹ֣תֵיכֶ֔ם וְאֵ֖ת תְּרוּמַ֣ת יֶדְכֶ֑ם וְנִדְרֵיכֶם֙ וְנִדְבֹ֣תֵיכֶ֔ם וּבְכֹרֹ֥ת בְּקַרְכֶ֖ם וְצֹאנְכֶֽם׃
+TOK: 0:וַהֲבֵאתֶ֣ם 1:שָׁ֗מָּה 2:עֹלֹֽתֵיכֶם֙ 3:וְזִבְחֵיכֶ֔ם 4:וְאֵת֙ 5:מַעְשְׂרֹ֣תֵיכֶ֔ם 6:וְאֵ֖ת 7:תְּרוּמַ֣ת 8:יֶדְכֶ֑ם 9:וְנִדְרֵיכֶם֙ 10:וְנִדְבֹ֣תֵיכֶ֔ם 11:וּבְכֹרֹ֥ת 12:בְּקַרְכֶ֖ם 13:וְצֹאנְכֶֽם׃
+EN: To that place you are to bring your#0 burnt offerings#0 and#0 sacrifices, your#1 tithes and#1 heave offerings#1, your#2 vow offerings#2 and#2 freewill offerings#3, as#0 well as#1 the firstborn of your#3 herds and#3 flocks.
+g 0 = you are to bring
+g 1 = To that place
+g 2 = your#0 burnt offerings
+g 3 = and#0 sacrifices
+g 5 = your#1 tithes
+g 6 = and#1
+g 7 = heave offerings
+g 9 = your#2 vow offerings
+g 10 = and#2 freewill offerings
+g 11 = as#0 well as the firstborn
+g 12 = of your herds
+g 13 = and#3 flocks
+s 4 = A waw and object marker in a list joined in English by punctuation.
+s 8 = English uses the offering name without stating of your hand.
+
+@ 12:7
+HE: וַאֲכַלְתֶּם־שָׁ֗ם לִפְנֵי֙ יְהוָ֣ה אֱלֹֽהֵיכֶ֔ם וּשְׂמַחְתֶּ֗ם בְּכֹל֙ מִשְׁלַ֣ח יֶדְכֶ֔ם אַתֶּ֖ם וּבָתֵּיכֶ֑ם אֲשֶׁ֥ר בֵּֽרַכְךָ֖ יְהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:וַאֲכַלְתֶּם־ 1:שָׁ֗ם 2:לִפְנֵי֙ 3:יְהוָ֣ה 4:אֱלֹֽהֵיכֶ֔ם 5:וּשְׂמַחְתֶּ֗ם 6:בְּכֹל֙ 7:מִשְׁלַ֣ח 8:יֶדְכֶ֔ם 9:אַתֶּ֖ם 10:וּבָתֵּיכֶ֑ם 11:אֲשֶׁ֥ר 12:בֵּֽרַכְךָ֖ 13:יְהוָ֥ה 14:אֱלֹהֶֽיךָ׃
+EN: There, in#0 the#0 presence of the#1 LORD#0 your#0 God#0, you#0 and#0 your#1 households shall eat and#1 rejoice in#1 all you#1 do, because the#2 LORD#1 your#2 God#1 has blessed you#2.
+g 0 = shall eat
+g 1 = There
+g 2 = in#0 the presence
+g 3 = of the LORD
+g 4 = your#0 God
+g 5 = and#1 rejoice
+g 6 = in#1 all
+g 7 8 = you#1 do
+g 9 = you#0
+g 10 = and#0 your households
+g 11 = because
+g 12 = has blessed you
+g 13 = the#2 LORD
+g 14 = your#2 God
+
+@ 12:8
+HE: לֹ֣א תַעֲשׂ֔וּן כְּ֠כֹל אֲשֶׁ֨ר אֲנַ֧חְנוּ עֹשִׂ֛ים פֹּ֖ה הַיּ֑וֹם אִ֖ישׁ כָּל־הַיָּשָׁ֥ר בְּעֵינָֽיו׃
+TOK: 0:לֹ֣א 1:תַעֲשׂ֔וּן 2:כְּ֠כֹל 3:אֲשֶׁ֨ר 4:אֲנַ֧חְנוּ 5:עֹשִׂ֛ים 6:פֹּ֖ה 7:הַיּ֑וֹם 8:אִ֖ישׁ 9:כָּל־ 10:הַיָּשָׁ֥ר 11:בְּעֵינָֽיו׃
+EN: You are#0 not to do as we are#1 doing here today, where everyone does what seems right in his own eyes.
+g 0 = not
+g 1 = You are + to do
+g 2 = as
+g 4 = we
+g 5 = are#1 doing
+g 6 = here
+g 7 = today
+g 8 = everyone
+g 9 = what
+g 10 = seems right
+g 11 = in his own eyes
+s 3 = English uses as without a second relative word.
+t where = English supplies the link introducing the description of current practice.
+t does = The Hebrew second clause has no separate action verb.
+
+@ 12:9
+HE: כִּ֥י לֹא־בָאתֶ֖ם עַד־עָ֑תָּה אֶל־הַמְּנוּחָה֙ וְאֶל־הַֽנַּחֲלָ֔ה אֲשֶׁר־יְהוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֥ן לָֽךְ׃
+TOK: 0:כִּ֥י 1:לֹא־ 2:בָאתֶ֖ם 3:עַד־ 4:עָ֑תָּה 5:אֶל־ 6:הַמְּנוּחָה֙ 7:וְאֶל־ 8:הַֽנַּחֲלָ֔ה 9:אֲשֶׁר־ 10:יְהוָ֥ה 11:אֱלֹהֶ֖יךָ 12:נֹתֵ֥ן 13:לָֽךְ׃
+EN: For you#0 have not yet come to the#0 resting place and the#1 inheritance that the#2 LORD your God is giving you#1.
+g 0 = For
+g 1 = not
+g 2 = you#0 have + come
+g 3 4 = yet
+g 5 = to
+g 6 = the#0 resting place
+g 7 = and
+g 8 = the#1 inheritance
+g 9 = that
+g 10 = the#2 LORD
+g 11 = your God
+g 12 = is giving
+g 13 = you#1
+
+@ 12:10
+HE: וַעֲבַרְתֶּם֮ אֶת־הַיַּרְדֵּן֒ וִֽישַׁבְתֶּ֣ם בָּאָ֔רֶץ אֲשֶׁר־יְהוָ֥ה אֱלֹהֵיכֶ֖ם מַנְחִ֣יל אֶתְכֶ֑ם וְהֵנִ֨יחַ לָכֶ֧ם מִכָּל־אֹיְבֵיכֶ֛ם מִסָּבִ֖יב וִֽישַׁבְתֶּם־בֶּֽטַח׃
+TOK: 0:וַעֲבַרְתֶּם֮ 1:אֶת־ 2:הַיַּרְדֵּן֒ 3:וִֽישַׁבְתֶּ֣ם 4:בָּאָ֔רֶץ 5:אֲשֶׁר־ 6:יְהוָ֥ה 7:אֱלֹהֵיכֶ֖ם 8:מַנְחִ֣יל 9:אֶתְכֶ֑ם 10:וְהֵנִ֨יחַ 11:לָכֶ֧ם 12:מִכָּל־ 13:אֹיְבֵיכֶ֛ם 14:מִסָּבִ֖יב 15:וִֽישַׁבְתֶּם־ 16:בֶּֽטַח׃
+EN: When you#0 cross the#0 Jordan and#0 live in the#1 land that the#2 LORD your God is giving you#1 as an inheritance, and#1 He gives you#2 rest from all the#3 enemies around you#3 and#2 you#4 dwell securely,
+g 0 = When you cross
+g 2 = the#0 Jordan
+g 3 = and#0 live
+g 4 = in the land
+g 5 = that
+g 6 = the#2 LORD
+g 7 = your God
+g 8 = is giving + as an inheritance
+g 9 = you#1
+g 10 = and#1 He gives + rest
+g 11 = you#2
+g 12 = from all
+g 13 = the#3 enemies
+g 14 = around you
+g 15 = and#2 you dwell
+g 16 = securely
+s 1 = Direct object marker without separate wording.
+
+@ 12:11
+HE: וְהָיָ֣ה הַמָּק֗וֹם אֲשֶׁר־יִבְחַר֩ יְהוָ֨ה אֱלֹהֵיכֶ֥ם בּוֹ֙ לְשַׁכֵּ֤ן שְׁמוֹ֙ שָׁ֔ם שָׁ֣מָּה תָבִ֔יאוּ אֵ֛ת כָּל־אֲשֶׁ֥ר אָנֹכִ֖י מְצַוֶּ֣ה אֶתְכֶ֑ם עוֹלֹתֵיכֶ֣ם וְזִבְחֵיכֶ֗ם מַעְשְׂרֹֽתֵיכֶם֙ וּתְרֻמַ֣ת יֶדְכֶ֔ם וְכֹל֙ מִבְחַ֣ר נִדְרֵיכֶ֔ם אֲשֶׁ֥ר תִּדְּר֖וּ לַֽיהוָֽה׃
+TOK: 0:וְהָיָ֣ה 1:הַמָּק֗וֹם 2:אֲשֶׁר־ 3:יִבְחַר֩ 4:יְהוָ֨ה 5:אֱלֹהֵיכֶ֥ם 6:בּוֹ֙ 7:לְשַׁכֵּ֤ן 8:שְׁמוֹ֙ 9:שָׁ֔ם 10:שָׁ֣מָּה 11:תָבִ֔יאוּ 12:אֵ֛ת 13:כָּל־ 14:אֲשֶׁ֥ר 15:אָנֹכִ֖י 16:מְצַוֶּ֣ה 17:אֶתְכֶ֑ם 18:עוֹלֹתֵיכֶ֣ם 19:וְזִבְחֵיכֶ֗ם 20:מַעְשְׂרֹֽתֵיכֶם֙ 21:וּתְרֻמַ֣ת 22:יֶדְכֶ֔ם 23:וְכֹל֙ 24:מִבְחַ֣ר 25:נִדְרֵיכֶ֔ם 26:אֲשֶׁ֥ר 27:תִּדְּר֖וּ 28:לַֽיהוָֽה׃
+EN: then the#0 LORD#0 your#0 God will choose a dwelling for His Name. And there you#0 are to#0 bring everything I command you#1: your#1 burnt offerings#0 and#0 sacrifices, your#2 tithes and#1 special gifts, and#2 all the#1 choice offerings#1 you#2 vow to#1 the#2 LORD#1.
+g 0 = then
+g 1 7 = a dwelling
+g 3 = will choose
+g 4 = the#0 LORD
+g 5 = your#0 God
+g 8 = for His Name
+g 10 = there
+g 11 = you#0 are to bring
+g 13 = everything
+g 15 = I
+g 16 = command
+g 17 = you#1
+g 18 = your#1 burnt offerings
+g 19 = and#0 sacrifices
+g 20 = your#2 tithes
+g 21 = and#1 special gifts
+g 23 = and#2 all
+g 24 = the#1 choice
+g 25 = offerings#1
+g 27 = you#2 vow
+g 28 = to#1 the LORD
+s 2 6 9 = The chosen-place clause leaves its relative marker and resumptive locatives unspoken.
+s 12 = Direct object marker without separate wording.
+s 14 26 = English leaves these two relative markers unspoken.
+s 22 = English names the special gifts without their hand qualifier.
+t And = English supplies a sentence-opening conjunction after restructuring the clause.
+
+@ 12:12
+HE: וּשְׂמַחְתֶּ֗ם לִפְנֵי֮ יְהוָ֣ה אֱלֹֽהֵיכֶם֒ אַתֶּ֗ם וּבְנֵיכֶם֙ וּבְנֹ֣תֵיכֶ֔ם וְעַבְדֵיכֶ֖ם וְאַמְהֹתֵיכֶ֑ם וְהַלֵּוִי֙ אֲשֶׁ֣ר בְּשַֽׁעֲרֵיכֶ֔ם כִּ֣י אֵ֥ין ל֛וֹ חֵ֥לֶק וְנַחֲלָ֖ה אִתְּכֶֽם׃
+TOK: 0:וּשְׂמַחְתֶּ֗ם 1:לִפְנֵי֮ 2:יְהוָ֣ה 3:אֱלֹֽהֵיכֶם֒ 4:אַתֶּ֗ם 5:וּבְנֵיכֶם֙ 6:וּבְנֹ֣תֵיכֶ֔ם 7:וְעַבְדֵיכֶ֖ם 8:וְאַמְהֹתֵיכֶ֑ם 9:וְהַלֵּוִי֙ 10:אֲשֶׁ֣ר 11:בְּשַֽׁעֲרֵיכֶ֔ם 12:כִּ֣י 13:אֵ֥ין 14:ל֛וֹ 15:חֵ֥לֶק 16:וְנַחֲלָ֖ה 17:אִתְּכֶֽם׃
+EN: And you#0 shall rejoice before the#0 LORD your#0 God—you#1, your#1 sons and#0 daughters, your#2 menservants and#1 maidservants, and#2 the#1 Levite within your#3 gates, since he has no portion or inheritance among you#2.
+g 0 = And you shall rejoice
+g 1 = before
+g 2 = the#0 LORD
+g 3 = your#0 God
+g 4 = you#1
+g 5 = your#1 sons
+g 6 = and#0 daughters
+g 7 = your#2 menservants
+g 8 = and#1 maidservants
+g 9 = and#2 the Levite
+g 11 = within your gates
+g 12 = since
+g 13 = no
+g 14 = he has
+g 15 = portion
+g 16 = or inheritance
+g 17 = among you
+s 10 = English puts the location after the noun without a relative marker.
+
+@ 12:13
+HE: הִשָּׁ֣מֶר לְךָ֔ פֶּֽן־תַּעֲלֶ֖ה עֹלֹתֶ֑יךָ בְּכָל־מָק֖וֹם אֲשֶׁ֥ר תִּרְאֶֽה׃
+TOK: 0:הִשָּׁ֣מֶר 1:לְךָ֔ 2:פֶּֽן־ 3:תַּעֲלֶ֖ה 4:עֹלֹתֶ֑יךָ 5:בְּכָל־ 6:מָק֖וֹם 7:אֲשֶׁ֥ר 8:תִּרְאֶֽה׃
+EN: Be careful not to offer your burnt offerings in just any place you see;
+g 0 = Be careful
+g 2 = not
+g 3 = to offer
+g 4 = your burnt offerings
+g 5 = in just any
+g 6 = place
+g 8 = you see
+s 1 = The reflexive beneficiary after be careful is left implicit.
+s 7 = English leaves the relative marker after place unspoken.
+
+@ 12:14
+HE: כִּ֣י אִם־בַּמָּק֞וֹם אֲשֶׁר־יִבְחַ֤ר יְהוָה֙ בְּאַחַ֣ד שְׁבָטֶ֔יךָ שָׁ֖ם תַּעֲלֶ֣ה עֹלֹתֶ֑יךָ וְשָׁ֣ם תַּעֲשֶׂ֔ה כֹּ֛ל אֲשֶׁ֥ר אָנֹכִ֖י מְצַוֶּֽךָּ׃
+TOK: 0:כִּ֣י 1:אִם־ 2:בַּמָּק֞וֹם 3:אֲשֶׁר־ 4:יִבְחַ֤ר 5:יְהוָה֙ 6:בְּאַחַ֣ד 7:שְׁבָטֶ֔יךָ 8:שָׁ֖ם 9:תַּעֲלֶ֣ה 10:עֹלֹתֶ֑יךָ 11:וְשָׁ֣ם 12:תַּעֲשֶׂ֔ה 13:כֹּ֛ל 14:אֲשֶׁ֥ר 15:אָנֹכִ֖י 16:מְצַוֶּֽךָּ׃
+EN: you#0 must offer them only in#0 the#0 place the#1 LORD will choose in#1 one of your tribal territories, and there you#1 shall do all that I command you#2.
+g 0 1 = only
+g 2 = in#0 the place
+g 4 = will choose
+g 5 = the#1 LORD
+g 6 = in#1 one
+g 7 = of your tribal territories
+g 9 = you#0 must offer
+g 10 = them
+g 11 = and there
+g 12 = you#1 shall do
+g 13 = all
+g 14 = that
+g 15 = I
+g 16 = command you
+s 3 8 = English uses in the chosen place without a separate relative marker or resumptive there.
+
+@ 12:15
+HE: רַק֩ בְּכָל־אַוַּ֨ת נַפְשְׁךָ֜ תִּזְבַּ֣ח׀ וְאָכַלְתָּ֣ בָשָׂ֗ר כְּבִרְכַּ֨ת יְהוָ֧ה אֱלֹהֶ֛יךָ אֲשֶׁ֥ר נָֽתַן־לְךָ֖ בְּכָל־שְׁעָרֶ֑יךָ הַטָּמֵ֤א וְהַטָּהוֹר֙ יֹאכְלֶ֔נּוּ כַּצְּבִ֖י וְכָאַיָּֽל׃
+TOK: 0:רַק֩ 1:בְּכָל־ 2:אַוַּ֨ת 3:נַפְשְׁךָ֜ 4:תִּזְבַּ֣ח׀ 5:וְאָכַלְתָּ֣ 6:בָשָׂ֗ר 7:כְּבִרְכַּ֨ת 8:יְהוָ֧ה 9:אֱלֹהֶ֛יךָ 10:אֲשֶׁ֥ר 11:נָֽתַן־ 12:לְךָ֖ 13:בְּכָל־ 14:שְׁעָרֶ֑יךָ 15:הַטָּמֵ֤א 16:וְהַטָּהוֹר֙ 17:יֹאכְלֶ֔נּוּ 18:כַּצְּבִ֖י 19:וְכָאַיָּֽל׃
+EN: But whenever you#0 want, you#1 may#0 slaughter and#0 eat#0 meat within any of your#0 gates, according to the#0 blessing the#1 LORD your#1 God has given you#2. Both the#2 ceremonially clean and#1 unclean may#1 eat#1 it as they would a gazelle or deer,
+g 0 = But
+g 1 = whenever
+g 2 = want
+g 3 = you#0
+g 4 = you#1 may slaughter
+g 5 = and#0 eat
+g 6 = meat
+g 7 = according to the blessing
+g 8 = the#1 LORD
+g 9 = your#1 God
+g 11 = has given
+g 12 = you#2
+g 13 = within any
+g 14 = of your gates
+g 15 = unclean
+g 16 = the#2 ceremonially clean + and#1
+g 17 = may#1 eat it
+g 18 = as + a gazelle
+g 19 = or deer
+s 10 = English leaves the relative marker after blessing unspoken.
+t Both = English supplies a distributive qualifier with the coordinated nouns.
+t they would = English supplies a subject and auxiliary when unpacking the comparison.
+
+@ 12:16
+HE: רַ֥ק הַדָּ֖ם לֹ֣א תֹאכֵ֑לוּ עַל־הָאָ֥רֶץ תִּשְׁפְּכֶ֖נּוּ כַּמָּֽיִם׃
+TOK: 0:רַ֥ק 1:הַדָּ֖ם 2:לֹ֣א 3:תֹאכֵ֑לוּ 4:עַל־ 5:הָאָ֥רֶץ 6:תִּשְׁפְּכֶ֖נּוּ 7:כַּמָּֽיִם׃
+EN: but you must not eat the#0 blood; pour it on the#1 ground like water.
+g 0 = but
+g 1 = the#0 blood
+g 2 = not
+g 3 = you must + eat
+g 4 = on
+g 5 = the#1 ground
+g 6 = pour it
+g 7 = like water
+
+@ 12:17
+HE: לֹֽא־תוּכַ֞ל לֶאֱכֹ֣ל בִּשְׁעָרֶ֗יךָ מַעְשַׂ֤ר דְּגָֽנְךָ֙ וְתִֽירֹשְׁךָ֣ וְיִצְהָרֶ֔ךָ וּבְכֹרֹ֥ת בְּקָרְךָ֖ וְצֹאנֶ֑ךָ וְכָל־נְדָרֶ֙יךָ֙ אֲשֶׁ֣ר תִּדֹּ֔ר וְנִדְבֹתֶ֖יךָ וּתְרוּמַ֥ת יָדֶֽךָ׃
+TOK: 0:לֹֽא־ 1:תוּכַ֞ל 2:לֶאֱכֹ֣ל 3:בִּשְׁעָרֶ֗יךָ 4:מַעְשַׂ֤ר 5:דְּגָֽנְךָ֙ 6:וְתִֽירֹשְׁךָ֣ 7:וְיִצְהָרֶ֔ךָ 8:וּבְכֹרֹ֥ת 9:בְּקָרְךָ֖ 10:וְצֹאנֶ֑ךָ 11:וְכָל־ 12:נְדָרֶ֙יךָ֙ 13:אֲשֶׁ֣ר 14:תִּדֹּ֔ר 15:וְנִדְבֹתֶ֖יךָ 16:וּתְרוּמַ֥ת 17:יָדֶֽךָ׃
+EN: Within your#0 gates you#0 must not eat the#0 tithe of#0 your#1 grain or#0 new wine or#1 oil, the#1 firstborn of#1 your#2 herds or#2 flocks, any of#2 the#2 offerings#0 that you#1 have vowed to give, or#3 your#3 freewill offerings#1 or#4 special gifts.
+g 0 = not
+g 1 = you#0 must
+g 2 = eat
+g 3 = Within your gates
+g 4 = the#0 tithe
+g 5 = of#0 your grain
+g 6 = or#0 new wine
+g 7 = or#1 oil
+g 8 = the#1 firstborn
+g 9 = of#1 your herds
+g 10 = or#2 flocks
+g 11 = any of
+g 12 = the#2 offerings
+g 13 = that
+g 14 = you#1 have vowed to give
+g 15 = or#3 your freewill offerings
+g 16 = or#4 special gifts
+s 17 = English names the special gifts without their hand qualifier.
+
+@ 12:18
+HE: כִּ֡י אִם־לִפְנֵי֩ יְהוָ֨ה אֱלֹהֶ֜יךָ תֹּאכְלֶ֗נּוּ בַּמָּקוֹם֙ אֲשֶׁ֨ר יִבְחַ֜ר יְהוָ֣ה אֱלֹהֶיךָ֮ בּוֹ֒ אַתָּ֨ה וּבִנְךָ֤ וּבִתֶּ֙ךָ֙ וְעַבְדְּךָ֣ וַאֲמָתֶ֔ךָ וְהַלֵּוִ֖י אֲשֶׁ֣ר בִּשְׁעָרֶ֑יךָ וְשָׂמַחְתָּ֗ לִפְנֵי֙ יְהוָ֣ה אֱלֹהֶ֔יךָ בְּכֹ֖ל מִשְׁלַ֥ח יָדֶֽךָ׃
+TOK: 0:כִּ֡י 1:אִם־ 2:לִפְנֵי֩ 3:יְהוָ֨ה 4:אֱלֹהֶ֜יךָ 5:תֹּאכְלֶ֗נּוּ 6:בַּמָּקוֹם֙ 7:אֲשֶׁ֨ר 8:יִבְחַ֜ר 9:יְהוָ֣ה 10:אֱלֹהֶיךָ֮ 11:בּוֹ֒ 12:אַתָּ֨ה 13:וּבִנְךָ֤ 14:וּבִתֶּ֙ךָ֙ 15:וְעַבְדְּךָ֣ 16:וַאֲמָתֶ֔ךָ 17:וְהַלֵּוִ֖י 18:אֲשֶׁ֣ר 19:בִּשְׁעָרֶ֑יךָ 20:וְשָׂמַחְתָּ֗ 21:לִפְנֵי֙ 22:יְהוָ֣ה 23:אֱלֹהֶ֔יךָ 24:בְּכֹ֖ל 25:מִשְׁלַ֥ח 26:יָדֶֽךָ׃
+EN: Instead, you#0 must eat them in#0 the#0 presence of the#1 LORD#0 your#0 God#0 at the#2 place the#3 LORD#1 your#1 God#1 will choose—you#1, your#2 sons and#0 daughters, your#3 menservants and#1 maidservants, and#2 the#4 Levite within your#4 gates. Rejoice before the#5 LORD#2 your#5 God#2 in#1 all you#2 do,
+g 0 1 = Instead
+g 2 = in#0 the presence
+g 3 = of the LORD
+g 4 = your#0 God
+g 5 = you#0 must eat them
+g 6 = at the place
+g 8 = will choose
+g 9 = the#3 LORD
+g 10 = your#1 God
+g 12 = you#1
+g 13 = your#2 sons
+g 14 = and#0 daughters
+g 15 = your#3 menservants
+g 16 = and#1 maidservants
+g 17 = and#2 the Levite
+g 19 = within your gates
+g 20 = Rejoice
+g 21 = before
+g 22 = the#5 LORD
+g 23 = your#5 God
+g 24 = in#1 all
+g 25 26 = you#2 do
+s 7 18 = English leaves the relative markers in the chosen-place and Levite phrases unspoken.
+s 11 = English does not print a resumptive locative in the chosen-place clause.
+
+@ 12:19
+HE: הִשָּׁ֣מֶר לְךָ֔ פֶּֽן־תַּעֲזֹ֖ב אֶת־הַלֵּוִ֑י כָּל־יָמֶ֖יךָ עַל־אַדְמָתֶֽךָ׃
+TOK: 0:הִשָּׁ֣מֶר 1:לְךָ֔ 2:פֶּֽן־ 3:תַּעֲזֹ֖ב 4:אֶת־ 5:הַלֵּוִ֑י 6:כָּל־ 7:יָמֶ֖יךָ 8:עַל־ 9:אַדְמָתֶֽךָ׃
+EN: and be careful not to neglect the Levites as#0 long as#1 you live in your land.
+g 0 = be careful
+g 2 = not
+g 3 = to neglect
+g 5 = the Levites
+g 6 7 = as#0 long as you live
+g 8 = in
+g 9 = your land
+s 1 = The reflexive beneficiary after be careful is left implicit.
+s 4 = The object marker has no English counterpart.
+t and = English adds a conjunction for the continuing instruction.
+
+@ 12:20
+HE: כִּֽי־יַרְחִיב֩ יְהוָ֨ה אֱלֹהֶ֥יךָ אֶֽת־גְּבֽוּלְךָ֮ כַּאֲשֶׁ֣ר דִּבֶּר־לָךְ֒ וְאָמַרְתָּ֙ אֹכְלָ֣ה בָשָׂ֔ר כִּֽי־תְאַוֶּ֥ה נַפְשְׁךָ֖ לֶאֱכֹ֣ל בָּשָׂ֑ר בְּכָל־אַוַּ֥ת נַפְשְׁךָ֖ תֹּאכַ֥ל בָּשָֽׂר׃
+TOK: 0:כִּֽי־ 1:יַרְחִיב֩ 2:יְהוָ֨ה 3:אֱלֹהֶ֥יךָ 4:אֶֽת־ 5:גְּבֽוּלְךָ֮ 6:כַּאֲשֶׁ֣ר 7:דִּבֶּר־ 8:לָךְ֒ 9:וְאָמַרְתָּ֙ 10:אֹכְלָ֣ה 11:בָשָׂ֔ר 12:כִּֽי־ 13:תְאַוֶּ֥ה 14:נַפְשְׁךָ֖ 15:לֶאֱכֹ֣ל 16:בָּשָׂ֑ר 17:בְּכָל־ 18:אַוַּ֥ת 19:נַפְשְׁךָ֖ 20:תֹּאכַ֥ל 21:בָּשָֽׂר׃
+EN: When the LORD your#0 God expands your#1 territory as He has promised, and#0 you#0 crave meat#0 and#1 say, “I want#0 to eat#0 meat#1,” you#1 may eat#1 it whenever you#2 want#1.
+g 0 = When
+g 1 = expands
+g 2 = the LORD
+g 3 = your#0 God
+g 5 = your#1 territory
+g 6 = as
+g 7 = He has promised
+g 9 = and#1 say
+g 10 = I want to eat
+g 11 = meat#1
+g 12 = and#0
+g 13 = crave
+g 14 = you#0
+g 16 = meat#0
+g 17 = whenever
+g 18 = want#1
+g 19 = you#2
+g 20 = you#1 may eat
+g 21 = it
+s 4 = Direct object marker without separate wording.
+s 8 = The person who received the promise is implicit.
+s 15 = The earlier wording crave meat carries the sense without the separate infinitive to eat.
+
+@ 12:21
+HE: כִּֽי־יִרְחַ֨ק מִמְּךָ֜ הַמָּק֗וֹם אֲשֶׁ֨ר יִבְחַ֜ר יְהוָ֣ה אֱלֹהֶיךָ֮ לָשׂ֣וּם שְׁמ֣וֹ שָׁם֒ וְזָבַחְתָּ֞ מִבְּקָרְךָ֣ וּמִצֹּֽאנְךָ֗ אֲשֶׁ֨ר נָתַ֤ן יְהוָה֙ לְךָ֔ כַּאֲשֶׁ֖ר צִוִּיתִ֑ךָ וְאָֽכַלְתָּ֙ בִּשְׁעָרֶ֔יךָ בְּכֹ֖ל אַוַּ֥ת נַפְשֶֽׁךָ׃
+TOK: 0:כִּֽי־ 1:יִרְחַ֨ק 2:מִמְּךָ֜ 3:הַמָּק֗וֹם 4:אֲשֶׁ֨ר 5:יִבְחַ֜ר 6:יְהוָ֣ה 7:אֱלֹהֶיךָ֮ 8:לָשׂ֣וּם 9:שְׁמ֣וֹ 10:שָׁם֒ 11:וְזָבַחְתָּ֞ 12:מִבְּקָרְךָ֣ 13:וּמִצֹּֽאנְךָ֗ 14:אֲשֶׁ֨ר 15:נָתַ֤ן 16:יְהוָה֙ 17:לְךָ֔ 18:כַּאֲשֶׁ֖ר 19:צִוִּיתִ֑ךָ 20:וְאָֽכַלְתָּ֙ 21:בִּשְׁעָרֶ֔יךָ 22:בְּכֹ֖ל 23:אַוַּ֥ת 24:נַפְשֶֽׁךָ׃
+EN: If the#0 place where the#1 LORD your#0 God chooses to put His Name is too far from you#0, then you#1 may#0 slaughter any of the#2 herd or flock He has given you#2, as I have commanded you#3, and you#4 may#1 eat it within your#1 gates whenever you#5 want.
+g 0 = If
+g 1 = is too far
+g 2 = from you
+g 3 = the#0 place
+g 4 = where
+g 5 = chooses
+g 6 = the#1 LORD
+g 7 = your#0 God
+g 8 = to put
+g 9 = His Name
+g 11 = then you may slaughter
+g 12 = any of the herd
+g 13 = or flock
+g 15 = has given
+g 16 = He
+g 17 = you#2
+g 18 = as
+g 19 = I have commanded you
+g 20 = and you may eat
+g 21 = within your gates
+g 22 = whenever
+g 23 = want
+g 24 = you#5
+s 10 = The resumptive there is implicit after where the LORD chooses to put His Name.
+s 14 = English leaves the relative marker before He has given unspoken.
+t it = English supplies the object of eat.
+
+@ 12:22
+HE: אַ֗ךְ כַּאֲשֶׁ֨ר יֵאָכֵ֤ל אֶֽת־הַצְּבִי֙ וְאֶת־הָ֣אַיָּ֔ל כֵּ֖ן תֹּאכְלֶ֑נּוּ הַטָּמֵא֙ וְהַטָּה֔וֹר יַחְדָּ֖ו יֹאכְלֶֽנּוּ׃
+TOK: 0:אַ֗ךְ 1:כַּאֲשֶׁ֨ר 2:יֵאָכֵ֤ל 3:אֶֽת־ 4:הַצְּבִי֙ 5:וְאֶת־ 6:הָ֣אַיָּ֔ל 7:כֵּ֖ן 8:תֹּאכְלֶ֑נּוּ 9:הַטָּמֵא֙ 10:וְהַטָּה֔וֹר 11:יַחְדָּ֖ו 12:יֹאכְלֶֽנּוּ׃
+EN: Indeed, you#0 may#0 eat#0 it#0 as you#1 would eat#1 a gazelle or deer; both the#0 ceremonially unclean and the#1 clean may#1 eat#2 it#1.
+g 0 = Indeed
+g 1 = as
+g 2 = you#1 would eat
+g 4 = a gazelle
+g 5 = or
+g 6 = deer
+g 8 = you#0 may eat it
+g 9 = the#0 ceremonially unclean
+g 10 = and the clean
+g 11 = both
+g 12 = may#1 eat it
+s 3 = Direct object marker without separate wording.
+s 7 = The first half of the Hebrew comparison prints without a separate thus.
+
+@ 12:23
+HE: רַ֣ק חֲזַ֗ק לְבִלְתִּי֙ אֲכֹ֣ל הַדָּ֔ם כִּ֥י הַדָּ֖ם ה֣וּא הַנָּ֑פֶשׁ וְלֹא־תֹאכַ֥ל הַנֶּ֖פֶשׁ עִם־הַבָּשָֽׂר׃
+TOK: 0:רַ֣ק 1:חֲזַ֗ק 2:לְבִלְתִּי֙ 3:אֲכֹ֣ל 4:הַדָּ֔ם 5:כִּ֥י 6:הַדָּ֖ם 7:ה֣וּא 8:הַנָּ֑פֶשׁ 9:וְלֹא־ 10:תֹאכַ֥ל 11:הַנֶּ֖פֶשׁ 12:עִם־ 13:הַבָּשָֽׂר׃
+EN: Only be sure not#0 to eat#0 the#0 blood#0, because the#1 blood#1 is the#2 life#0, and you must not#1 eat#1 the#3 life#1 with the#4 meat.
+g 0 = Only
+g 1 = be sure
+g 2 = not#0
+g 3 = to eat
+g 4 = the#0 blood
+g 5 = because
+g 6 = the#1 blood
+g 7 = is
+g 8 = the#2 life
+g 9 = and + not#1
+g 10 = you must + eat#1
+g 11 = the#3 life
+g 12 = with
+g 13 = the#4 meat
+
+@ 12:24
+HE: לֹ֖א תֹּאכְלֶ֑נּוּ עַל־הָאָ֥רֶץ תִּשְׁפְּכֶ֖נּוּ כַּמָּֽיִם׃
+TOK: 0:לֹ֖א 1:תֹּאכְלֶ֑נּוּ 2:עַל־ 3:הָאָ֥רֶץ 4:תִּשְׁפְּכֶ֖נּוּ 5:כַּמָּֽיִם׃
+EN: You must not eat the#0 blood; pour it on the#1 ground like water.
+g 0 = not
+g 1 = You must + eat the blood
+g 2 = on
+g 3 = the#1 ground
+g 4 = pour it
+g 5 = like water
+
+@ 12:25
+HE: לֹ֖א תֹּאכְלֶ֑נּוּ לְמַ֨עַן יִיטַ֤ב לְךָ֙ וּלְבָנֶ֣יךָ אַחֲרֶ֔יךָ כִּֽי־תַעֲשֶׂ֥ה הַיָּשָׁ֖ר בְּעֵינֵ֥י יְהוָֽה׃
+TOK: 0:לֹ֖א 1:תֹּאכְלֶ֑נּוּ 2:לְמַ֨עַן 3:יִיטַ֤ב 4:לְךָ֙ 5:וּלְבָנֶ֣יךָ 6:אַחֲרֶ֔יךָ 7:כִּֽי־ 8:תַעֲשֶׂ֥ה 9:הַיָּשָׁ֖ר 10:בְּעֵינֵ֥י 11:יְהוָֽה׃
+EN: Do not eat it#0, so that it#1 may go well with you#0 and your children after you#1, because you#2 will be doing what is right in the#0 eyes of the#1 LORD.
+g 0 = Do not
+g 1 = eat it
+g 2 = so that
+g 3 = it#1 may go well
+g 4 = with you
+g 5 = and your children
+g 6 = after you
+g 7 = because
+g 8 = you#2 will be doing
+g 9 = what + right
+g 10 = in the eyes
+g 11 = of the LORD
+t is = English supplies the copula in what is right.
+
+@ 12:26
+HE: רַ֧ק קָֽדָשֶׁ֛יךָ אֲשֶׁר־יִהְי֥וּ לְךָ֖ וּנְדָרֶ֑יךָ תִּשָּׂ֣א וּבָ֔אתָ אֶל־הַמָּק֖וֹם אֲשֶׁר־יִבְחַ֥ר יְהוָֽה׃
+TOK: 0:רַ֧ק 1:קָֽדָשֶׁ֛יךָ 2:אֲשֶׁר־ 3:יִהְי֥וּ 4:לְךָ֖ 5:וּנְדָרֶ֑יךָ 6:תִּשָּׂ֣א 7:וּבָ֔אתָ 8:אֶל־ 9:הַמָּק֖וֹם 10:אֲשֶׁר־ 11:יִבְחַ֥ר 12:יְהוָֽה׃
+EN: But you are to#0 take your#0 holy things and#0 your#1 vow offerings and#1 go to#1 the#0 place the#1 LORD will choose.
+g 0 = But
+g 1 = your#0 holy things
+g 5 = and#0 your vow offerings
+g 6 = you are to take
+g 7 = and#1 go
+g 8 = to#1
+g 9 = the#0 place
+g 11 = will choose
+g 12 = the#1 LORD
+s 2 3 4 = Your holy things expresses the possession without a separate relative clause.
+s 10 = English leaves the relative marker after place unspoken.
+
+@ 12:27
+HE: וְעָשִׂ֤יתָ עֹלֹתֶ֙יךָ֙ הַבָּשָׂ֣ר וְהַדָּ֔ם עַל־מִזְבַּ֖ח יְהוָ֣ה אֱלֹהֶ֑יךָ וְדַם־זְבָחֶ֗יךָ יִשָּׁפֵךְ֙ עַל־מִזְבַּח֙ יְהוָ֣ה אֱלֹהֶ֔יךָ וְהַבָּשָׂ֖ר תֹּאכֵֽל׃
+TOK: 0:וְעָשִׂ֤יתָ 1:עֹלֹתֶ֙יךָ֙ 2:הַבָּשָׂ֣ר 3:וְהַדָּ֔ם 4:עַל־ 5:מִזְבַּ֖ח 6:יְהוָ֣ה 7:אֱלֹהֶ֑יךָ 8:וְדַם־ 9:זְבָחֶ֗יךָ 10:יִשָּׁפֵךְ֙ 11:עַל־ 12:מִזְבַּח֙ 13:יְהוָ֣ה 14:אֱלֹהֶ֔יךָ 15:וְהַבָּשָׂ֖ר 16:תֹּאכֵֽל׃
+EN: Present the#0 meat#0 and blood#0 of#0 your#0 burnt offerings on the#1 altar#0 of#1 the#2 LORD#0 your#1 God#0. The blood#1 of#2 your#2 other sacrifices must be poured out beside the#3 altar#1 of#3 the#4 LORD#1 your#3 God#1, but you may eat the#5 meat#1.
+g 0 = Present
+g 1 = of#0 your burnt offerings
+g 2 = the#0 meat
+g 3 = and blood
+g 4 = on
+g 5 = the#1 altar
+g 6 = of#1 the LORD
+g 7 = your#1 God
+g 8 = The blood
+g 9 = of#2 your + sacrifices
+g 10 = must be poured out
+g 11 = beside
+g 12 = the#3 altar
+g 13 = of#3 the LORD
+g 14 = your#3 God
+g 15 = but + the#5 meat
+g 16 = you may eat
+t other = English supplies a qualifier contrasting these with the preceding burnt offerings.
+
+@ 12:28
+HE: שְׁמֹ֣ר וְשָׁמַעְתָּ֗ אֵ֚ת כָּל־הַדְּבָרִ֣ים הָאֵ֔לֶּה אֲשֶׁ֥ר אָנֹכִ֖י מְצַוֶּ֑ךָּ לְמַעַן֩ יִיטַ֨ב לְךָ֜ וּלְבָנֶ֤יךָ אַחֲרֶ֙יךָ֙ עַד־עוֹלָ֔ם כִּ֤י תַעֲשֶׂה֙ הַטּ֣וֹב וְהַיָּשָׁ֔ר בְּעֵינֵ֖י יְהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:שְׁמֹ֣ר 1:וְשָׁמַעְתָּ֗ 2:אֵ֚ת 3:כָּל־ 4:הַדְּבָרִ֣ים 5:הָאֵ֔לֶּה 6:אֲשֶׁ֥ר 7:אָנֹכִ֖י 8:מְצַוֶּ֑ךָּ 9:לְמַעַן֩ 10:יִיטַ֨ב 11:לְךָ֜ 12:וּלְבָנֶ֤יךָ 13:אַחֲרֶ֙יךָ֙ 14:עַד־ 15:עוֹלָ֔ם 16:כִּ֤י 17:תַעֲשֶׂה֙ 18:הַטּ֣וֹב 19:וְהַיָּשָׁ֔ר 20:בְּעֵינֵ֖י 21:יְהוָ֥ה 22:אֱלֹהֶֽיךָ׃
+EN: Be careful to obey all these things I command you#0, so that it may always go well with you#1 and#0 your#0 children after you#2, because you#3 will be doing what is good and#1 right in the#0 eyes of the#1 LORD your#1 God.
+g 0 = Be careful
+g 1 = to obey
+g 3 = all
+g 4 = things
+g 5 = these
+g 7 = I
+g 8 = command you
+g 9 = so that
+g 10 = it may + go well
+g 11 = with you
+g 12 = and#0 your children
+g 13 = after you
+g 14 15 = always
+g 16 = because
+g 17 = you#3 will be doing
+g 18 = what + good
+g 19 = and#1 right
+g 20 = in the eyes
+g 21 = of the LORD
+g 22 = your#1 God
+s 2 = Direct object marker without separate wording.
+s 6 = English leaves the relative marker after things unspoken.
+t is = English supplies the copula in what is good and right.
+
+@ 12:29
+HE: כִּֽי־יַכְרִית֩ יְהוָ֨ה אֱלֹהֶ֜יךָ אֶת־הַגּוֹיִ֗ם אֲשֶׁ֨ר אַתָּ֥ה בָא־שָׁ֛מָּה לָרֶ֥שֶׁת אוֹתָ֖ם מִפָּנֶ֑יךָ וְיָרַשְׁתָּ֣ אֹתָ֔ם וְיָשַׁבְתָּ֖ בְּאַרְצָֽם׃
+TOK: 0:כִּֽי־ 1:יַכְרִית֩ 2:יְהוָ֨ה 3:אֱלֹהֶ֜יךָ 4:אֶת־ 5:הַגּוֹיִ֗ם 6:אֲשֶׁ֨ר 7:אַתָּ֥ה 8:בָא־ 9:שָׁ֛מָּה 10:לָרֶ֥שֶׁת 11:אוֹתָ֖ם 12:מִפָּנֶ֑יךָ 13:וְיָרַשְׁתָּ֣ 14:אֹתָ֔ם 15:וְיָשַׁבְתָּ֖ 16:בְּאַרְצָֽם׃
+EN: When the#0 LORD your God cuts off before you#0 the#1 nations you#1 are entering to dispossess, and#0 you#2 drive them out and#1 live in their land,
+g 0 = When
+g 1 = cuts off
+g 2 = the#0 LORD
+g 3 = your God
+g 5 = the#1 nations
+g 7 = you#1
+g 8 = are entering
+g 10 = to dispossess
+g 12 = before you
+g 13 = and#0 you drive + out
+g 14 = them
+g 15 = and#1 live
+g 16 = in their land
+s 4 = Direct object marker without separate wording.
+s 6 11 = English leaves the relative marker and resumptive object in the first dispossession clause unspoken.
+s 9 = The direction is implicit in are entering.
+
+@ 12:30
+HE: הִשָּׁ֣מֶר לְךָ֗ פֶּן־תִּנָּקֵשׁ֙ אַחֲרֵיהֶ֔ם אַחֲרֵ֖י הִשָּׁמְדָ֣ם מִפָּנֶ֑יךָ וּפֶן־תִּדְרֹ֨שׁ לֵֽאלֹהֵיהֶ֜ם לֵאמֹ֗ר אֵיכָ֨ה יַעַבְד֜וּ הַגּוֹיִ֤ם הָאֵ֙לֶּה֙ אֶת־אֱלֹ֣הֵיהֶ֔ם וְאֶעֱשֶׂה־כֵּ֖ן גַּם־אָֽנִי׃
+TOK: 0:הִשָּׁ֣מֶר 1:לְךָ֗ 2:פֶּן־ 3:תִּנָּקֵשׁ֙ 4:אַחֲרֵיהֶ֔ם 5:אַחֲרֵ֖י 6:הִשָּׁמְדָ֣ם 7:מִפָּנֶ֑יךָ 8:וּפֶן־ 9:תִּדְרֹ֨שׁ 10:לֵֽאלֹהֵיהֶ֜ם 11:לֵאמֹ֗ר 12:אֵיכָ֨ה 13:יַעַבְד֜וּ 14:הַגּוֹיִ֤ם 15:הָאֵ֙לֶּה֙ 16:אֶת־ 17:אֱלֹ֣הֵיהֶ֔ם 18:וְאֶעֱשֶׂה־ 19:כֵּ֖ן 20:גַּם־ 21:אָֽנִי׃
+EN: be#0 careful not#0 to be#1 ensnared by their#0 ways after they have been destroyed before you. Do not#1 inquire about their#1 gods#0, asking, “How do#0 these nations serve their#2 gods#1? I will do#1 likewise.”
+g 0 = be#0 careful
+g 2 = not#0
+g 3 = to be ensnared
+g 4 = by their ways
+g 5 = after
+g 6 = they have been destroyed
+g 7 = before you
+g 8 = Do not
+g 9 = inquire
+g 10 = about their gods
+g 11 = asking
+g 12 = How
+g 13 = do#0 + serve
+g 14 = nations
+g 15 = these
+g 17 = their#2 gods
+g 18 = will + do#1
+g 19 20 = likewise
+g 21 = I
+s 1 = The reflexive beneficiary of be careful is left implicit.
+s 16 = The object marker has no English counterpart.
+
+@ 12:31
+HE: לֹא־תַעֲשֶׂ֣ה כֵ֔ן לַיהוָ֖ה אֱלֹהֶ֑יךָ כִּי֩ כָּל־תּוֹעֲבַ֨ת יְהוָ֜ה אֲשֶׁ֣ר שָׂנֵ֗א עָשׂוּ֙ לֵאלֹ֣הֵיהֶ֔ם כִּ֣י גַ֤ם אֶת־בְּנֵיהֶם֙ וְאֶת־בְּנֹ֣תֵיהֶ֔ם יִשְׂרְפ֥וּ בָאֵ֖שׁ לֵֽאלֹהֵיהֶֽם׃
+TOK: 0:לֹא־ 1:תַעֲשֶׂ֣ה 2:כֵ֔ן 3:לַיהוָ֖ה 4:אֱלֹהֶ֑יךָ 5:כִּי֩ 6:כָּל־ 7:תּוֹעֲבַ֨ת 8:יְהוָ֜ה 9:אֲשֶׁ֣ר 10:שָׂנֵ֗א 11:עָשׂוּ֙ 12:לֵאלֹ֣הֵיהֶ֔ם 13:כִּ֣י 14:גַ֤ם 15:אֶת־ 16:בְּנֵיהֶם֙ 17:וְאֶת־ 18:בְּנֹ֣תֵיהֶ֔ם 19:יִשְׂרְפ֥וּ 20:בָאֵ֖שׁ 21:לֵֽאלֹהֵיהֶֽם׃
+EN: You must not worship the#0 LORD#0 your God in#0 this way, because they practice for their#0 gods#0 every abomination which the#1 LORD#1 hates. They even burn their#1 sons and daughters in#1 the#2 fire as sacrifices to their#2 gods#1.
+g 0 = not
+g 1 = You must + worship
+g 2 = in#0 this way
+g 3 = the#0 LORD
+g 4 = your God
+g 5 = because
+g 6 = every
+g 7 = abomination
+g 8 = the#1 LORD
+g 9 = which
+g 10 = hates
+g 11 = they practice
+g 12 = for their gods
+g 14 = even
+g 16 = their#1 sons
+g 17 = and
+g 18 = daughters
+g 19 = They + burn
+g 20 = in#1 the fire
+g 21 = to their gods
+s 13 = English begins a new sentence with no second causal conjunction.
+s 15 = The object marker has no English counterpart.
+t as sacrifices = English spells out the purpose of the burning without a separate Hebrew sacrifice word.
+
+@ 12:32
+HE: אֵ֣ת כָּל־הַדָּבָ֗ר אֲשֶׁ֤ר אָנֹכִי֙ מְצַוֶּ֣ה אֶתְכֶ֔ם אֹת֥וֹ תִשְׁמְר֖וּ לַעֲשׂ֑וֹת לֹא־תֹסֵ֣ף עָלָ֔יו וְלֹ֥א תִגְרַ֖ע מִמֶּֽנּוּ׃
+TOK: 0:אֵ֣ת 1:כָּל־ 2:הַדָּבָ֗ר 3:אֲשֶׁ֤ר 4:אָנֹכִי֙ 5:מְצַוֶּ֣ה 6:אֶתְכֶ֔ם 7:אֹת֥וֹ 8:תִשְׁמְר֖וּ 9:לַעֲשׂ֑וֹת 10:לֹא־ 11:תֹסֵ֣ף 12:עָלָ֔יו 13:וְלֹ֥א 14:תִגְרַ֖ע 15:מִמֶּֽנּוּ׃
+EN: See that you#0 do#0 everything I command you#1; do#1 not add to it#0 or subtract from it#1.
+g 1 2 = everything
+g 4 = I
+g 5 = command
+g 6 = you#1
+g 8 = See that
+g 9 = you#0 do
+g 10 = do#1 not
+g 11 = add
+g 12 = to it
+g 13 = or
+g 14 = subtract
+g 15 = from it
+s 0 = Direct object marker without separate wording.
+s 3 7 = English leaves the relative marker and its resumptive object unspoken after everything.
