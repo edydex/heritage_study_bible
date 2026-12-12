@@ -1,0 +1,7 @@
+### Jeremiah 23 independent semantic pass
+
+Compared all 40 installed verse pairs. The exact Ukrainian 23:7 ends with а казати муть. The adversative а maps to the first two Hebrew words of 23:8, with the remaining source 23:8 words accounted for at their primary row. Both Ukrainian renderings of saying come from the single Hebrew saying verb at 23:7. Verified the passage boundaries independently in the installed text and pinned Swete 23:7–8. In 23:2 restored the separate Hebrew object them to the target behind them. In 23:17 grouped the contiguous emphatic speaking construction, while the separate speech introduction and the people who despise me are native against Swete's word-rejection phrasing. In 23:29 compared the exact installed typo in the second simile and kept its offsets.
+
+In 23:8 Ukrainian був вигнав leaves its person implicit, so retained the uncertain gap against native first person and Swete ἐξῶσεν. At 23:10 Native curse is printed in Ukrainian against Swete τούτων. At 23:33 the target reply identifies the people as the burden, matching Swete Ὑμεῖς ἐστε τὸ λῆμμα. At 23:39 the first Ukrainian abandoning action differs from Hebrew forgetting and Swete λαμβάνω. Both sides of the registered distinction remain gapped. The second verb and final cast-off clause keep their appropriate relationship.
+
+All 40 verses passed compilation and installed-source checks. [Pinned Swete Jeremiah](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg049/tlg0527.tlg049.1st1K-grc1.xml).
