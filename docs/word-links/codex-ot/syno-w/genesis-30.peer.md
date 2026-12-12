@@ -1,0 +1,9 @@
+# Genesis 30 independent semantic review
+
+I independently read all 43 installed Russian and Hebrew verse pairs before comparing the draft anchors and gaps. The chapter compiler and source ownership checks passed.
+
+- 30:2 and 30:8 now group the Hebrew idioms at the level rendered by the Russian question and emphatic phrase. In 30:30 the connective survives as же and the temporal adverb remains implicit. In 30:33 the verb and preposition jointly supply the phrase about the inspection of Jacob’s wages. In 30:38 the two names for the watering vessel jointly anchor to a single Russian vessel phrase.
+- 30:11 anchors the name Gad to its own written form and retains paired gaps for the different preceding exclamations. The written בגד and read בָּא גָד both refer to fortune. The Russian прибавилось describes an increase. The name explanation at 30:18 remains a Russian gap against this Hebrew. Swete has that explanation and the time adverb at 30:16. [Swete Genesis 30:16–18](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg001/tlg0527.tlg001.1st1K-grc1.xml#L4136-L4148)
+- At 30:27 Hebrew specifies divination and Russian speaks more generally of noticing. At 30:32 the additional assertion of ownership remains a Russian gap. At 30:38–39 the Russian repeats the position before the rods. The Hebrew position is linked once in the following verse. At 30:43 the added category of large livestock has a parallel in Swete and remains a Russian gap against the installed Hebrew. [Swete Genesis 30:27 and 30:43](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg001/tlg0527.tlg001.1st1K-grc1.xml#L4194-L4287)
+
+Reviewed resource SHA-256 `6ac3d9ce5bd12c9854df7eee0c42fa2416dde4e3dcd237277f4883d98b85b17e`.

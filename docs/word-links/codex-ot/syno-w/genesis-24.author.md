@@ -1,0 +1,3 @@
+# Genesis 24 first semantic pass
+
+Read and aligned all 67 installed Russian and Hebrew verse pairs. At 24:33 the passive Russian offering anchors the written ויישם with its installed qere וַיּוּשַׂ֤ם. The Russian 24:36 says Sarah grew old and is consistent with the Hebrew feminine possessor at gen-24-36. Marked the extra prayer phrases at 24:43–44 against their exact Russian locations and kept the original physical Hebrew anchors for their earlier formulations at 24:13–14. At 24:47 the Russian leaves the explicit location on Rebekah's nose unexpressed. The chapter compiled with complete accounting.

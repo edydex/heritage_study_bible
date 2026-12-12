@@ -1,0 +1,3 @@
+# Genesis 1 first semantic pass
+
+Read 31 installed Hebrew and SYNO-W rows in canonical order. Considered each Russian word against its physical Hebrew row, including inverted word order, suffixed pronouns, the object marker with and without a conjunction, and the recurring evening and morning formula. Used exact target gaps for the second occurrence of the confirmation at 1:6–7, the evaluation at 1:8, the fulfillment at 1:9, the extra illumination purpose at 1:14, and the longer lists at 1:26 and 1:28. Both the Russian and Hebrew print the confirmation in 1:7, so that row carries the Hebrew link.

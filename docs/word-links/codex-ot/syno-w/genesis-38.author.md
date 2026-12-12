@@ -1,0 +1,9 @@
+# Genesis 38 first semantic pass
+
+Reviewed all 30 installed Hebrew and Russian verse rows, with matching boundaries throughout. Compared the [Swete Greek text and apparatus](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg001/tlg0527.tlg001.1st1K-grc1.xml#L6207-L6417) at readings where the Russian differs from the installed Hebrew.
+
+- 38:3–5. Russian preserves the Hebrew naming subjects, masculine in verse 3 and feminine in verses 4–5. In verse 5 the masculine location verb agrees with the Russian Иуда был against Swete's feminine subject. Recorded `gen-38-5` as `source-text`, with the explicitly named Judah and the added ordinal third separately accounted for.
+- 38:9. Russian adds the implied object семя to the spilling clause. Linked both separate Hebrew occurrences of the noun in the surrounding clauses to their own Russian counterparts.
+- 38:11 and 17. Swete's D apparatus attests the Russian background clause about the death of the two sons. Its D and E apparatus attests the explicit possessive for the flock, and its main text adds the direct recipient of the sending. Documented these as exact target gaps.
+- 38:14–16 and 21–22. Linked both Russian Enaim readings to the matching Hebrew place-name. The additional recognition clause at 38:15 agrees with Swete. The distinct recognition clause in verse 16 links to its own Hebrew phrase. Russian uses блудница for both זֹנָה and קְדֵשָׁה in their respective locations.
+- 38:25, 28 and 30. Russian names the objects in 38:25 with the added noun вещи and uses the singular demonstrative эта in the recognition question, where the Hebrew demonstrative is plural. The Russian красная нить corresponds to שָׁנִי in both birth rows. Swete supports the explicit identification of one twin in verse 28.

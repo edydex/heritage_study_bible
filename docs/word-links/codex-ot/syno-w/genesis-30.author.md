@@ -1,0 +1,3 @@
+# Genesis 30 first semantic pass
+
+Read all 43 installed Russian and Hebrew verse pairs in their installed display rows. At 30:11 the written בגד and two-word qere בָּ֣א גָ֑ד express fortune, while the Russian прибавилось expresses increase. The source and target receive separate anchored gap reasons. At 30:27 the Hebrew specifies divination and Russian states an observation without that method. Both identities and colors remain distinct across the livestock lists. At 30:38 the Russian states the position in front of the rods early and repeats it at 30:39, where it aligns with the sole corresponding Hebrew phrase. The extra Jacob, childbirth and naming details elsewhere in the chapter have their own target reasons.
