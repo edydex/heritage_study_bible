@@ -1,0 +1,3 @@
+# Independent peer review · Mark 5
+
+Checked all 43 verse pairs and the official local compiler. Scrivener supports Gadarenes in 5:1, the named demons in 5:12, and the explicitly named subject Jesus in 5:13 and 5:19. At 5:14 Scrivener names pigs instead of Nestle's pronoun and uses departure instead of arrival. These are documented as substitutions. At 5:25 the suffering verb is a Spanish clarification of the woman's condition and is distinct from the actual suffering verb in the following verse. The BES transliteration of the shared Aramaic command in 5:41 has a final vowel matching the Scrivener form. The BES leaves out the second immediately in 5:42.

@@ -1,0 +1,3 @@
+# Mark 5 · BES author review
+
+Reviewed 43 displayed verse pairs. In 5:1 BES follows Scrivener's Gadarenes instead of the Gerasenes. Scrivener explicitly names all the demons in 5:12 and Jesus in 5:13 and 5:19, while the other occurrences where BES names an implicit actor are marked as Spanish wording. The wound, healing and resurrection passages preserve every corresponding local predicate. At 5:41 BES uses the longer Aramaic form found in Scrivener, with the shared Aramaic command anchored to the actual source word. The second immediacy adverb in 5:42 is present in N1904 and absent from BES and Scrivener. All rows passed validation.

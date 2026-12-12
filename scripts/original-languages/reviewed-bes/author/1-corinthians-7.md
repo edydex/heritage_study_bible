@@ -1,0 +1,3 @@
+# 1 Corinthians 7 · BES author review
+
+Reviewed all 40 displayed verse pairs. BES prints the Scrivener explicit recipient in 7:1, husband rather than brother and “nos” rather than “you” in 7:14–15, and the repeated possessive at 7:39. It does not print the additional fasting phrase in 7:5. In 7:17 the Lord and God align in N1904's order against Scrivener's opposite order. At 7:34 BES follows the Scrivener regrouping of the opening line with wife and virgin. The common word expressing division and the actual noun for virgin remain linked, and the altered relationship is documented separately. The later references to a fiancée and to marrying keep their actual Greek anchors while marking Spanish additions. All rows passed validation.

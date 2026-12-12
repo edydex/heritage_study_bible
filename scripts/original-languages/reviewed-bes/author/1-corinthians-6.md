@@ -1,0 +1,3 @@
+# 1 Corinthians 6 · BES author review
+
+Reviewed all 20 displayed verse pairs. In 6:9 BES gives one final descriptive phrase without a separately identifiable counterpart for the preceding Greek category. The link keeps the directly identifiable final word and records the missing distinct counterpart. The omitted Christ title in 6:11 agrees with Scrivener. The longer conclusion of 6:20, including the spirit and the following relative clause, is present in Scrivener but has no N1904 counterpart. The two mutually corresponding body and spirit clauses in 6:16–17 preserve their distinct Greek words. Every row passed validation.
