@@ -1,0 +1,1 @@
+Compared each verse and checked the four Scrivener expansions. Kept the first and second titles at 13:25 distinct and checked the opposite positions of the future adverbial in v9. Corrected several genitives, persons and the conjunction in v22. The temporal phrase in v35 divides between hasta que and en que, with el tiempo supplied.

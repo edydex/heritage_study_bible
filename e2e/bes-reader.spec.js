@@ -86,19 +86,18 @@ test('a Greek greeting in verse 15 matches the end of BES verse 14', async ({ pa
   await expect(verse(page, 'ORIGINAL', 14).locator('.bible-word-link-active')).toHaveCount(0)
 })
 
-test('unreviewed chapters remain readable with independent Spanish lookup', async ({ page }) => {
-  const attempted = []
-  page.on('request', request => {
-    if (request.url().includes('bes-word-links')) attempted.push(request.url())
-  })
+test('Acts 8:37 has Spanish study only, and the next verse pairs just the first Felipe', async ({ page }) => {
   await page.goto('/#/acts/8/37?t=BES,ORIGINAL')
-  await expect(page.locator('[data-word-links-unavailable]')).toContainText('both reviews')
-  await expect(page.getByRole('checkbox', { name: 'Word links' })).toHaveCount(0)
-  const word = verse(page, 'BES', 37).locator('[data-word-link]').first()
-  await expect(word).toHaveAttribute('data-word-paired', 'false')
-  await word.press('Shift+Enter')
+  const absent = verse(page, 'BES', 37)
+  await expect(absent.locator('[data-textual-addition]')).toHaveCount(2)
+  await expect(absent.locator('[data-word-paired="true"]')).toHaveCount(0)
+  const names = verse(page, 'BES', 38).locator('[data-word-link]').filter({ hasText: /^Felipe$/ })
+  await expect(names).toHaveCount(2)
+  await expect(names.last()).toHaveAttribute('data-word-paired', 'false')
+  await names.first().click()
+  await expect(verse(page, 'ORIGINAL', 38).locator('.bible-word-link-active')).toHaveText(/Φ[ίί]λιππος/)
+  await absent.locator('[data-word-link]').first().press('Shift+Enter')
   await expect(page.getByRole('dialog', { name: /Word study/ })).toContainText('Matching Spanish word forms')
-  expect(attempted).toEqual([])
 })
 
 test('Spanish headings and source gaps stay distinct from the Scripture text', async ({ page }) => {
@@ -425,4 +424,26 @@ test('Acts 7:46 keeps the second Dios separate from God in the grace clause', as
   await names.first().click()
   await expect(verse(page, 'ORIGINAL', 46).locator('.bible-word-link-active')).toHaveText(/Θεοῦ/)
   await expect(names.last()).toHaveAttribute('aria-pressed', 'false')
+})
+
+test('Luke 17 pairs aquí and allá by location even when Greek reverses their order', async ({ page }) => {
+  await page.goto('/#/luke/17/23?t=BES,ORIGINAL')
+  const es = verse(page, 'BES', 23)
+  const gr = verse(page, 'ORIGINAL', 23)
+  for (const [word, source] of [['aquí', /ὧδε/], ['allá', /ἐκεῖ/]]) {
+    await es.locator('[data-word-paired="true"]').filter({ hasText: word }).click()
+    await expect(gr.locator('.bible-word-link-active')).toHaveText(source)
+  }
+  const markers = verse(page, 'BES', 21).locator('[data-word-link]').filter({ hasText: /^Miren$/ })
+  await expect(markers).toHaveCount(2)
+  await expect(markers.first()).toHaveAttribute('data-word-paired', 'true')
+  await expect(markers.last()).toHaveAttribute('data-word-paired', 'false')
+})
+
+test('Acts 9:29 links the Lord to 9:28 without giving Jesús the same anchor', async ({ page }) => {
+  await page.goto('/#/acts/9/29?t=BES,ORIGINAL')
+  const es = verse(page, 'BES', 29)
+  await expect(es.locator('[data-word-link]').filter({ hasText: 'Jesús' })).toHaveAttribute('data-word-paired', 'false')
+  await es.locator('[data-word-paired="true"]').filter({ hasText: 'Señor' }).click()
+  await expect(verse(page, 'ORIGINAL', 28).locator('.bible-word-link-active')).toHaveText(/Κυρ[ίί]ου/)
 })

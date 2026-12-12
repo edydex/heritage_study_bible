@@ -1,0 +1,3 @@
+# Acts 12 · BES independent second pass
+
+I checked all 25 rows using the physical N1904 tokens and BES wording, then verified potential variants against Scrivener. I included the emphatic arrest verb phrase at 12:3 and restored the semantic link for the euphemistic taking away at 12:19, which BES makes explicit as execution. The name at 12:13 replaces the Greek pronoun. The occurrence of Herod in 12:20 and God in place of Lord in 12:24 follow actual Scrivener readings. In 12:9 the normal Spanish object clitic is available under either text. The becoming participle in 12:23 is carried by the description of Herod's bodily condition. No verse transfers.

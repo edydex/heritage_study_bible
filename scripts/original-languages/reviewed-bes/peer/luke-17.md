@@ -1,0 +1,1 @@
+Read the 37 pairs, including the wholly source-absent v36. Kept the two announcements of v23 aligned by location and the repeated object in v33 separate. Rechecked the possessive dative in v2 and the different subject and object roles at v12. Corrected the adverbial comparison at v28 and separated the unexpressed second reference to heaven from the other endpoint at v24.

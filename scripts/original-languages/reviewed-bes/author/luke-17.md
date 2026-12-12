@@ -1,0 +1,3 @@
+# BES Luke 17 first author
+
+Read all 37 Spanish rows, their N1904 words and the installed Scrivener parallels. The victim phrase in 17:3, the distinct command recipient in 17:9, the repeated attention marker in 17:21 and the alternative conjunction in 17:23 occur in Scrivener. At 17:23 Spanish gives the here exclamation before the there exclamation, so the corresponding Greek phrases follow their actual referents despite the reverse N1904 order. At 17:33 saving and preserving refer to the same act of keeping life. The second object of losing is a separate printed Scrivener pronoun. The saying about two in the field at 17:36 is wholly absent from installed N1904 and is kept unanchored.

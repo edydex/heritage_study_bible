@@ -1,0 +1,3 @@
+# Acts 9 · BES independent second pass
+
+I reviewed all 43 rows against physical N1904 and BES and independently compared potential textual differences with installed Scrivener. The bold preaching clause in Greek 9:28 is printed at BES 9:29, where only the actual added name Jesús is treated as the variant within the title. Scrivener confirms the Lord's introduced response in 9:5, the vision in 9:12 and Saul's explicit name in 9:19 and 9:26. The Spanish direct-object pronoun in 9:37 is natural for the same referent under either Greek reading, so I treated it as supplied grammar. I also restored the individually shared Greek tokens for the coordination in 9:11, travel through in 9:32 and lying in bed in 9:33. No movement across chapters.

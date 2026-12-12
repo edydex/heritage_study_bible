@@ -1,0 +1,3 @@
+# BES Luke 15 first author
+
+Read all 32 verse pairs and installed Scrivener. At 15:4 and 15:7 the ninety-nine are expressed as separate components in N1904, so each number component receives its exact anchor. At 15:17 here is explicit in N1904 and BES, and absent in Scrivener. At 15:21 neither installed Greek witness prints the request to be treated like a hired worker from 15:19. At 15:22 Scrivener and BES lack the N1904 instruction to act quickly. At 15:32 BES expresses renewed life with the genuine N1904 living verb still anchored, while Scrivener uses the same revived compound as 15:24. There are no verse transfers.
