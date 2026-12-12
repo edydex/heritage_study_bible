@@ -1,0 +1,3 @@
+# Independent review of 2 Corinthians 12
+
+Read the Spanish and Nestle words in all 21 verses. Confirmed the content clause starts a verse earlier in BES (12:3), with only its conjunction taken from 12:4. The two accounts of the ascent retain their own predicates. In 12:6 the negative purpose phrase with the indefinite accounts for the whole Spanish purpose construction. Verified both 12:9 possessives after the first grace clause, 12:11 boasting and the 12:14 recipient against Scrivener. Kept the extra attribution at 12:16 and the repeated fear in 12:20–21 unlinked. Checked the distinct relative clauses, the beneficiary of each expenditure and the final list against their actual occurrences.

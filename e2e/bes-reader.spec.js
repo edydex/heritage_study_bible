@@ -185,3 +185,18 @@ test('Romans 16:24 remains readable and has no borrowed Greek links', async ({ p
   await expect(extra.locator('[data-word-paired="true"]')).toHaveCount(0)
   await expect(verse(page, 'BES', 25).locator('[data-word-paired="true"]').first()).toBeVisible()
 })
+
+test('BES keeps the three deliverance predicates in 2 Corinthians 1:10 distinct', async ({ page }) => {
+  await page.goto('/#/2-corinthians/1/10?t=BES,ORIGINAL')
+  const es = verse(page, 'BES', 10)
+  const gr = verse(page, 'ORIGINAL', 10)
+  const future = gr.locator('[data-word-paired="true"]').filter({ hasText: /ῥ[ύύ]σεται/ })
+  await expect(future).toHaveCount(2)
+  await es.locator('[data-word-paired="true"]').filter({ hasText: /^libró$/ }).click()
+  await expect(gr.locator('.bible-word-link-active')).toHaveText(/ἐρρ[ύύ]σατο/)
+  await future.last().click()
+  await expect(es.locator('.bible-word-link-active')).toHaveText(['seguirá', 'librando'])
+  await es.locator('[data-word-paired="true"]').filter({ hasText: /^librará$/ }).click()
+  await expect(future.first()).toHaveAttribute('aria-pressed', 'true')
+  await expect(gr.locator('.bible-word-link-active')).toHaveCount(1)
+})

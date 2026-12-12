@@ -1,0 +1,3 @@
+# First author · 1 Corinthians 16
+
+Compared all 24 BES verses to Nestle 1904. The physical Greek 16:15 entreaty and addressed pronoun are rendered at the opening of BES 16:16, marked both in the donor and recipient. The matched portion of 16:19 keeps the name anchor for the same person although the BES uses the longer Priscila form also printed in the TR. At 16:22 the full added name Jesucristo has no Nestle source span and is attested in Scrivener. At 16:23 only Jesús is shared within the fused name, and the same Spanish word links to that source. The final Amen in 16:24 is an explicit TR addition. The physical Aramaic words of the Greek edition at 16:22 are grouped for BES Maranata.

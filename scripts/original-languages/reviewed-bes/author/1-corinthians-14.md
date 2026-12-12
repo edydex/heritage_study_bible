@@ -1,0 +1,3 @@
+# First author · 1 Corinthians 14
+
+Compared all 40 BES verses to the physical Nestle 1904 text. At 14:5 the Spanish causal connector has a TR counterpart where Nestle prints a connective. At 14:25 the Spanish opening result marker matches the TR placement before the secrets are revealed, while Nestle's marker introduces the falling clause. At 14:38 the BES follows the active imperative attested in the TR rather than the Nestle passive. At 14:7 Spanish uses one general playing phrase for the two named instruments. The interpretation and growth vocabulary keeps distinct contexts and repeated words separate throughout.
