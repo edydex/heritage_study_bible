@@ -1,0 +1,3 @@
+# Colossians 4 BES first review
+
+All 18 displayed verses match the installed N1904 references. In 4:12 BES omits “Jesús” after Cristo, in 4:13 “celo” follows Scrivener’s zeal in place of N1904’s toil, and in 4:18 the closing “Amén” follows Scrivener. At 4:8 BES has the N1904 sense “sepan cómo estamos.” The possessive “su” at 4:15 has no grammatical gender and can render the N1904 possessive regardless of Scrivener’s alternate gender. The repeated Spanish prayer verb in 4:4, sending clause in 4:9, and greeting in 4:11 already have their actual Greek correspondences in the preceding verses and receive no duplicate anchors.

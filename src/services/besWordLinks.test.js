@@ -1,0 +1,52 @@
+import { readFileSync } from 'node:fs'
+import { expect, it } from 'vitest'
+import { chapterWordAnchors, occurrenceWordAnchors } from './parallelWordAnchors'
+import { hasSpanishWordLinks } from '../data/originalLanguages'
+import { textualAdditionRanges } from '../data/textualAdditions'
+import greek from '../../public/data/original-languages/greek-nt-n1904.json'
+import index from '../../public/data/original-languages/bes-word-links/index.json'
+
+const read = path => JSON.parse(readFileSync('public/data/' + path, 'utf8'))
+const data = file => read('original-languages/bes-word-links/' + file)
+
+it('validates every released Spanish chapter against the installed Greek and Spanish words', () => {
+  let total = 0
+  for (const original of greek.books) {
+    const meta = index.books[original.name]
+    const links = meta && data(meta.file)
+    const target = meta && read('translations/BES/' + meta.file)
+    for (const chapter of original.chapters) {
+      const c = chapter.number
+      const approved = meta?.chapters.includes(c) ?? false
+      expect(hasSpanishWordLinks(original.name, c)).toBe(approved)
+      if (!approved) {
+        expect(Object.keys(links?.verses ?? {}).some(ref => ref.startsWith(c + ':'))).toBe(false)
+        continue
+      }
+      const anchors = chapterWordAnchors({ primaryData: links, secondaryData: null, primaryBook: target,
+        secondaryBook: original, sourceBook: original, chapter: c })
+      expect(anchors.invalidReferences).toEqual([])
+      for (const { number, text } of target.chapters.find(ch => ch.number === c).verses) {
+        const ref = c + ':' + number
+        const entry = links.verses[ref]
+        expect(entry.targetText).toBe(text)
+        expect(entry.review.completeAccounting).toBe(true)
+        for (const [start, end] of textualAdditionRanges('BES', original.name, c, number, text)) {
+          expect(anchors.primary.get(ref)?.some(a => a.startOffset < end && a.endOffset > start) ?? false).toBe(false)
+        }
+        total++
+      }
+    }
+  }
+  expect(total).toBe(index.reviewedVerseCount)
+})
+
+it('finds the BES greeting at 3 John 1:14 from the N1904 occurrence in verse 15', () => {
+  const book = greek.books.find(b => b.name === '3 John')
+  const text = book.chapters[0].verses.find(v => v.number === 15).text
+  const occurrence = occurrenceWordAnchors({
+    book: book.name, chapter: 1, verse: 15, text, ranges: [[0, 'Εἰρήνη'.length]], count: 1,
+  }, data('3-john.json'), read('translations/BES/3-john.json'), book)
+  expect(occurrence.contexts).toMatchObject([{ chapter: 1, verse: 14, phrases: ['La paz'] }])
+  expect(occurrence.missingCount).toBe(0)
+})

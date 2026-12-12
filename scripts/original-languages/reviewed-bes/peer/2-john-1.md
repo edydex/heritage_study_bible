@@ -1,0 +1,3 @@
+# 2 John 1 BES independent review
+
+Rechecked the thirteen verses, every linked occurrence and the remaining words against the installed Nestle 1904. The pronouns in 3, the two verbal persons in 8, and the second mention of Christ in 9 are real differences. The relative object in 8 does have a Spanish counterpart, “el fruto.” Its following “de” belongs with “nuestro trabajo,” which renders the Greek working. In 9 the BES's departure resembles Scrivener's transgressing while Nestle prints going ahead, so this wording remains unlinked. In 6 the BES names love as the referent of the feminine pronoun. The anchor remains on the pronoun; the Greek does not repeat the noun.

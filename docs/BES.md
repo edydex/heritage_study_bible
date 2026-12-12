@@ -18,6 +18,24 @@ The importer rebuilds the [verse-per-line export](https://ebible.org/Scriptures/
 
 The publisher does not identify a specific Greek edition in the supplied metadata. For example, BES includes Acts 8:37 and the longer reading in Colossians 1:14, but lacks the longer heavenly witnesses reading in 1 John 5:7–8. Do not infer a single Greek edition from those examples.
 
-The upstream word tags need independent review. In Genesis 1:2 the same Hebrew identifier H5921 is attached to many unrelated Spanish words. The importer strips the tags. Spanish word-form lookup preserves stress and ñ. Greek and Hebrew occurrences can show BES verse context. No automatic phrase links, textual-difference annotations or translation-specific Greek edition are claimed.
+The upstream word tags need independent review. In Genesis 1:2 the same Hebrew identifier H5921 is attached to many unrelated Spanish words. The importer strips the tags. Spanish word-form lookup preserves stress and ñ. Greek and Hebrew occurrences can show BES verse context.
 
-Run `node --test tests/bes.test.mjs`, `npm test` and `npx playwright test e2e/bes-reader.spec.js` to check the import and reading paths.
+### Reviewed New Testament links
+
+Select BES beside Original languages (Nestle 1904) or a supported NT translation. Tap a paired word to see both sides, or hold it for its Greek lemma. A Spanish word without a match opens Spanish word-form lookup. For example, Colossians 1:13 (`/#/colossians/1/13?t=BES,ORIGINAL`) pairs **libró** with **ἐρύσατο**. The blood phrase in the next verse has no corresponding words in this Greek edition. In 3 John the last eleven Greek words are numbered 1:15 and the Spanish greeting is part of 1:14. Their links retain those two different references. The existing Romans and Colossians grammar pilot uses the actual linked Greek occurrence.
+
+Only chapters that pass both word-by-word checks appear in [the chapter list](../src/data/besReviewedChapters.json). Other chapters remain readable with no suggested matches. The [index](../public/data/original-languages/bes-word-links/index.json) counts **Spanish** verses separately from review rows, which also include Greek-only verse numbers. The review is by two coding assistants. It has not had a Spanish-speaking human editorial review.
+
+The pinned USFM repeats thirteen words in 1 Thessalonians 1:8, from the second occurrence of “ustedes en Dios” through “no tenemos”. Preserve the publisher’s wording. The duplicate must not receive a second set of anchors.
+
+### Rebuilding the links
+
+Run `python3 scripts/original-languages/build-bes-links.py` from the repository, or add `--check` to verify the outputs without rewriting them. The build checks both complete chapter decisions against the pinned Spanish text, individual book files, Greek text, concordance and metadata corrections. The shared compiler checks phrase boundaries, moved words and ownership. The reader receives the peer-corrected decisions only.
+
+The [registry](../scripts/original-languages/bes-review-status.json) identifies separate authors and peers. It pins SHA-256 digests for each role’s decisions and notes in `scripts/original-languages/reviewed-bes/{author,peer}/`. An accepted chapter requires both passes. Review changes in both languages before updating any digest. The explicit additions list permits double brackets only over verified unlinked wording, never over a grammatical expansion or a substitution merely because the wording differs.
+
+Each decision line starts with a verse number and has one selector for each Spanish word, in order. A selector is a zero-based index into the whitespace-separated Greek words. Identical selectors form one group even when the words are apart. `=` repeats the preceding selector. Combine Greek words with `+` and optionally specify the study head with `/N`. For example, `3+4/4` links words 3 and 4 and opens word 4 in Word Study. An unlinked Spanish word takes `-`. Explain every unused source or target position after `|`, using the gap codes in [bes_reviews.py](../scripts/original-languages/bes_reviews.py) or a specific reason. For example, `s3=article; t4-8=variant: The blood phrase is absent in this Greek verse.`
+
+To move a word across a boundary, prefix its selector with the actual Greek reference, e.g. `1:15@0`, and record its exact destination on the donor line, e.g. `s0-10=moved:1:14 The greeting ends Spanish verse 14.` Include a row for every Greek-only and Spanish-only number.
+
+Run `python3 -m unittest discover -s scripts/original-languages -p 'test_bes_links.py'`, `npm test` and `npx playwright test e2e/bes-reader.spec.js` to check the import, review gates and reading paths.

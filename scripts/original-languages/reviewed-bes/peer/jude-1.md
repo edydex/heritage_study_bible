@@ -1,0 +1,3 @@
+# Jude 1 BES independent review
+
+Read all 25 BES verses with their installed Greek, including every link and gap. Verse 5 has a demonstrative in BES and Scrivener against “all things” in Nestle, so both terms now have explicit gaps. In 13 “más profunda oscuridad” construes two Greek darkness nouns as one Spanish phrase. Their joint group preserves both, with the descriptive words on the first and “oscuridad” on the second for study. Verse 23 retains the gap for the explicitly named second group, since the installed Nestle row opens directly with “save.” BES still has all three exhortations. Scrivener instead has two, so the extra BES phrase alone does not make this the Scrivener reading.

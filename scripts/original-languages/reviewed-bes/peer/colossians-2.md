@@ -1,0 +1,3 @@
+# Colossians 2 · independent BES review
+
+Re-read all 23 installed verse pairs and checked each authored link and gap. Confirmed `de los pecados` in 2:11 and the negation `no` in 2:18 as clear additions against the installed Greek. Linked the actual `ἐν` to `en persona` in 2:1 and separated several distinct case markers from their nouns. The 2:15 Spanish resolves the Greek pronoun as `la cruz`, a referent supplied explicitly by this translation. At 2:23 `deseos` is a contextual rendering of the Greek term for gratification or fullness, and `malos` is an explicit addition to that wording. The peer syntax check passed for all 23 verses.

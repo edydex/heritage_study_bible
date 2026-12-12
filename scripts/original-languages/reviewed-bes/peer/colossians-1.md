@@ -1,0 +1,3 @@
+# Colossians 1 · independent BES review
+
+Re-read all 29 Greek and Spanish verse pairs and checked each authored group and gap. Confirmed the wording differences in the greeting at 1:2, `nos` at 1:12, the blood phrase at 1:14 and `Jesús` at 1:28. Split the Spanish genitive markers from their lexical nouns where Greek has a distinct article and marked the reintroduced noun in 1:5 as a repeat, leaving its relative anchor on `De esta`. At 1:19 clarified that the Father is named only by the Spanish sentence, and at 1:22 retained the Spanish repeated object as explicit while anchoring `presentarlos` to its own Greek verb and pronoun. The peer syntax check passed for all 29 verses.

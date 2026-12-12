@@ -1,3 +1,4 @@
+import spanishChapters from './besReviewedChapters.json'
 import { splitParagraphText } from '../utils/verseLayout'
 
 export const HEBREW_SOURCE_EDITION = 'UXLC 2.6'
@@ -33,9 +34,16 @@ export function storeGreekSource(id) {
 }
 
 const translationLinks = new Map()
-export const greekWordLinkTranslations = ['BSB', 'LSV', 'KJV', 'SYNO-W', 'UKRK']
+
+export function hasSpanishWordLinks(book, chapter) {
+  return spanishChapters[book]?.includes(chapter) ?? false
+}
+
+export const greekWordLinkTranslations = ['BSB', 'LSV', 'KJV', 'SYNO-W', 'UKRK', 'BES']
 export function loadGreekWordLinks(book, targetId = 'BSB') {
   if (!greekWordLinkTranslations.includes(targetId)) return Promise.reject(new Error('Word mappings are not installed for this translation.'))
+  // Word Study can request any NT book. Unreviewed books have context only.
+  if (targetId === 'BES' && !spanishChapters[book]) return Promise.resolve(null)
   const key = `${targetId}:${book}`
   if (!translationLinks.has(key)) {
     const filename = encodeURIComponent(book.toLowerCase().replaceAll(' ', '-'))
@@ -44,6 +52,10 @@ export function loadGreekWordLinks(book, targetId = 'BSB') {
       .then(data => {
         if (data.schemaVersion !== 1 || data.sourceId !== 'N1904' || data.targetId !== targetId || data.book !== book
           || data.provenance?.greekSha256 !== '3beee6abb6302f691110fe0fc949fc195593b999cf2d0e463c9b573c1bb67150') throw new Error('Word mapping source does not match.')
+        if (targetId === 'BES' && Object.entries(data.verses).some(([ref, verse]) =>
+          !hasSpanishWordLinks(book, Number(ref.split(':')[0])) || !verse.review?.completeAccounting)) {
+          throw new Error('Spanish word links do not match the reviewed chapters.')
+        }
         return data
       }).catch(error => { translationLinks.delete(key); throw error })
     translationLinks.set(key, request)
