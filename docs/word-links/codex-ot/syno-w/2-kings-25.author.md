@@ -1,0 +1,7 @@
+# 2 Kings 25 first semantic pass
+
+Read all 30 installed Hebrew and Russian verses. Canonical and native Russian text, both Russian maps, and physical Hebrew references coincide. Russian opens 25:3 with the date given at the end of 25:2 in Swete. At 25:4 Russian supplies the soldiers’ escape verb, which Swete makes explicit, and identifies the king as the final singular subject. Swete places that final movement clause at the opening of 25:5. Russian and Hebrew keep it in 25:4. At 25:10 Russian preserves the clause about the city walls in both its own and the Hebrew numbering. The Swete transcription has a layout break here, with the edition apparatus attesting the wall clause in Alexandrinus.
+
+At 25:17 the written and read forms of the cubit unit share their physical anchor, with Russian and Greek giving a capital of three cubits. At 25:24 Russian construes the opening as advice about serving the Chaldeans; the pointed Hebrew refers to the Chaldeans’ servants. Russian renders the raising of the head as release in 25:27. Swete explicitly includes both raising the head and taking him out. The Hebrew and Russian agree on the thirty-seventh year, the twelfth month, and the twenty-seventh day. The meal and ongoing royal allowance retain separate links at 25:29–30. [Swete, 2 Kings 25](https://www.unrolledscrolls.com/read/swete-lxx/2-kings/25)
+
+All 30 verses passed complete token accounting and source ownership checks. Independent review is pending.
