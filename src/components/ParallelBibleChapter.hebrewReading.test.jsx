@@ -30,14 +30,19 @@ describe('the chapter-wide Hebrew reading switch', () => {
   it('switches every variant place at once, remembers the choice and yields to a place’s own choice', async () => {
     const { container } = renderChapter(4)
     const group = await screen.findByRole('radiogroup', { name: 'Hebrew text to show in this chapter' }, LOAD)
-    expect(group).toHaveTextContent('Show:Masoretic text·Text most translations follow')
+    expect(group).toHaveTextContent('Hebrew text:Masoretic text·Readings most translations follow')
+    // The panel names the verses the switch changes, in either position.
+    const summary = () => container.querySelector('[data-hebrew-reading-summary]')
+    expect(summary()).toHaveTextContent('In 2 verses of this chapter the Hebrew column shows, in blue, the reading most translations follow from another ancient text: verses 8 and 15.')
+    expect(within(summary()).getByRole('button', { name: 'Go to verse 15' })).toBeTruthy()
     const masoretic = within(group).getByRole('radio', { name: 'Masoretic text' })
-    const most = within(group).getByRole('radio', { name: 'Text most translations follow' })
+    const most = within(group).getByRole('radio', { name: 'Readings most translations follow' })
     expect(most).toBeChecked()
     await waitFor(() => expect(preferred(container).length).toBeGreaterThan(0))
     expect(container.querySelector('[data-hebrew-preferred="gen-4-15"]')).toBeTruthy()
 
     fireEvent.click(masoretic)
+    expect(summary()).toHaveTextContent('Every verse follows the Leningrad Codex. In 2 verses of this chapter most translations follow another ancient text instead: verses 8 and 15.')
     expect(masoretic).toBeChecked()
     expect(localStorage.getItem(HEBREW_READING_STORAGE_KEY)).toBe('masoretic')
     expect(container.querySelector('[data-hebrew-preferred]')).toBeNull()
@@ -47,7 +52,7 @@ describe('the chapter-wide Hebrew reading switch', () => {
     const dialog = screen.getByRole('dialog', { name: 'Hebrew readings · Genesis 4:8' })
     expect(within(dialog).getByRole('button', { name: 'Masoretic text' })).toHaveAttribute('aria-pressed', 'true')
     expect(dialog.querySelector('[data-beside-bsb-line]')).toBeNull()
-    fireEvent.click(within(dialog).getByRole('button', { name: 'Preferred reading' }))
+    fireEvent.click(within(dialog).getByRole('button', { name: 'Reading most translations follow' }))
     fireEvent.click(within(dialog).getByRole('button', { name: 'Close' }))
     expect(preferred(container).length).toBeGreaterThan(0)
     expect(container.querySelector('[data-hebrew-preferred="gen-4-15"]')).toBeNull()
@@ -56,6 +61,27 @@ describe('the chapter-wide Hebrew reading switch', () => {
     fireEvent.click(most)
     fireEvent.click(masoretic)
     expect(container.querySelector('[data-hebrew-preferred]')).toBeNull()
+  })
+
+  it('gives each preferred place its own switch under the verse, naming the reading the BSB follows', async () => {
+    const { container } = renderChapter(4)
+    await screen.findByRole('radiogroup', { name: 'Hebrew text to show in this chapter' }, LOAD)
+    const place = screen.getAllByRole('group', { name: 'Hebrew text shown at Genesis 4:8' })[0]
+    const masoretic = within(place).getByRole('button', { name: 'Masoretic' })
+    const other = within(place).getByRole('button', { name: 'Samaritan Pentateuch' })
+    expect(other).toHaveAttribute('aria-pressed', 'true')
+    expect(place).toHaveTextContent('BSB follows the Samaritan Pentateuch reading.')
+    await waitFor(() => expect(preferred(container).length).toBeGreaterThan(0))
+
+    fireEvent.click(masoretic)
+    expect(masoretic).toHaveAttribute('aria-pressed', 'true')
+    expect(preferred(container)).toHaveLength(0)
+    // Only this place changes; the chapter choice and verse 15 stay.
+    expect(container.querySelector('[data-hebrew-preferred="gen-4-15"]')).toBeTruthy()
+    expect(localStorage.getItem(HEBREW_READING_STORAGE_KEY)).toBeNull()
+
+    fireEvent.click(within(place).getByRole('button', { name: 'Compare' }))
+    expect(screen.getByRole('dialog', { name: 'Hebrew readings · Genesis 4:8' })).toBeTruthy()
   })
 
   it('starts from the remembered reading and is absent where no place prefers a variant', async () => {
