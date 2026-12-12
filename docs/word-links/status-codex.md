@@ -140,6 +140,8 @@
 
 ## Ready to merge
 
+- UKRK OT, Ezekiel complete through both review passes. 1,273 installed verses in 48 chapters. The peer retained 16,952 groups and replaced 59 with 36. Checked 124 registered readings and followed 20. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
+
 - UKRK OT, Numbers complete through both review passes. 1,283 installed verses in 36 chapters. The peer retained 14,772 groups and replaced 62 with 38. Checked 49 registered readings and followed 8. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
 
 - UKRK OT, Exodus complete through both review passes. 1,213 installed verses in 40 chapters. The peer retained 14,661 groups and replaced 252 with 264. Checked 27 registered readings and followed 8. Source rows absent for 0 Ukrainian verses. Chapter notes document textual differences and remaining uncertainties. Data compiled against the installed texts and rebuilt deterministically.
