@@ -1,0 +1,7 @@
+# Hosea 13 author review
+
+Author Codex genesis_review_35_39.
+
+Compared all 16 canonical Russian rows, their native coordinates, and their actual physical Hebrew sources. Canonical 13:8 and 13:9 independently store identical text from native 13:8. Canonical 13:8 owns the Hebrew sense links. The duplicate 13:9 explicitly defers all twelve Hebrew tokens there and documents all 24 repeated target tokens. Canonical 13:10–15 correspond to native and source Hosea 13:9–14. Canonical 13:16 combines native 13:15 and 14:1 and draws from physical Hos.13.15 and Hos.14.1.
+
+At 13:4 Russian preserves the Hebrew exodus designation without the Greek and Qumran addition. At 13:5 it preserves knowing against the Greek shepherding verb. The Russian destruction and help line is canonical 13:10, which keeps the Hebrew divine helper wording in a plausible reading of its syntax. Canonical 13:11 and 13:15 follow Greek at all three registered instances of «где». The nouns in the two addresses at 13:15 retain links to their respective Hebrew expressions, with Russian using sting in the first and victory in the second. At 13:16 Russian preserves Hebrew flourishing among brothers. A distinct drying verb for the spring matches both Greek and Qumran, and the resource records the Greek agreement. The Russian prediction that Samaria will be desolate also matches the Greek sense, while the Hebrew verb concerns guilt or liability. [Rahlfs–Hanhart 13](https://www.die-bibel.de/en/bible/LXX/HOS.13) · [Rahlfs–Hanhart 14](https://www.die-bibel.de/en/bible/LXX/HOS.14)

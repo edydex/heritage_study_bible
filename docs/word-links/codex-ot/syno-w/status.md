@@ -30,9 +30,20 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | Jeremiah | 1,364 | 1,364 | 1,364 | 20,482 | 1,013 | 1,141 |
 | Lamentations | 154 | 154 | 154 | 1,472 | 45 | 153 |
 | Ezekiel | 1,273 | 1,273 | 1,273 | 17,642 | 780 | 1,400 |
+| Daniel | 357 | 357 | 357 | 5,448 | 214 | 543 |
+| Hosea | 197 | 197 | 197 | 2,272 | 82 | 196 |
+| Joel | 73 | 73 | 73 | 915 | 22 | 41 |
+| Amos | 146 | 146 | 146 | 1,935 | 58 | 131 |
+| Obadiah | 21 | 21 | 21 | 275 | 14 | 38 |
+| Jonah | 48 | 48 | 48 | 638 | 30 | 56 |
+| Micah | 105 | 105 | 105 | 1,342 | 40 | 128 |
+| Nahum | 47 | 47 | 47 | 535 | 10 | 47 |
+| Habakkuk | 56 | 56 | 56 | 623 | 34 | 78 |
+| Zephaniah | 53 | 53 | 53 | 721 | 36 | 53 |
+| Haggai | 38 | 38 | 38 | 568 | 30 | 33 |
 | Installed OT total | 23,145 | | | | | |
 
-26 Old Testament books have registered drafts and independent review receipts for every chapter. They cover 21,738 installed body verses and 63 detached native Psalm titles. Drafting and review continue for the remaining books.
+37 Old Testament books have registered drafts and independent review receipts for every chapter. They cover 22,879 installed body verses and 63 detached native Psalm titles. Drafting and review continue for the remaining books.
 
 Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
 
@@ -99,6 +110,28 @@ Two Jeremiah builds produced identical files and preserved the preceding 23 book
 Two Lamentations builds produced identical files and preserved the preceding 24 books. SHA-256 `1740c00e6b8b005f66fb2996b8cb862804ac2f9a94b3cda8b8e2b83bf4806266` identifies the Lamentations resource. A separate offset check covered 154 verses, 1542 Hebrew offsets, 2363 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the Greek preface and the exact disputed readings. The [Lamentations witness notes](lamentations-variants.md) give the exact references.
 
 Two Ezekiel builds produced identical files and preserved the preceding 25 books. SHA-256 `fac9cd5a990df45a0c46f811fffda4807ebde64e5ef50d5bcd029564e28c6e49` identifies the Ezekiel resource. A separate offset check covered 1273 verses, 18730 Hebrew offsets, 28389 Russian tokens and 52 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the changed physical boundary and three reciprocal transfers. The [Ezekiel witness notes](ezekiel-variants.md) give the exact references.
+
+Two Daniel builds produced identical files and preserved the preceding 26 books. SHA-256 `32da2d6a3513c78f74a9a7d45dedabaf7fcce3adfd8486ceeb61a1799816f3e0` identifies the Daniel resource. A separate offset check covered 357 verses, 5919 Hebrew offsets, 8556 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the Hebrew and Aramaic boundary, the three joined rows and the three repeated Russian rows. The [Daniel witness notes](daniel-variants.md) give the exact references.
+
+Two Hosea builds produced identical files and preserved the preceding 27 books. SHA-256 `a4a9a67c686f662f782c1effa257d8383d91f0ee17a552aa0d4f12924cdd744c` identifies the Hosea resource. A separate offset check covered 197 verses, 2381 Hebrew offsets, 3764 Russian tokens and 37 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the repeated Russian text, the chapter boundary shift and the reciprocal moves. The [Hosea witness notes](hosea-variants.md) give the exact references.
+
+Two Joel builds produced identical files and preserved the preceding 28 books. SHA-256 `2723f8f92ee75cd0e20714da12590f2a9fbd64d0e88d46a62c41407945ea2750` identifies the Joel resource. A separate offset check covered 73 verses, 957 Hebrew offsets, 1392 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the physical Hebrew chapter boundaries and the Greek-supported expansions. The [Joel witness notes](joel-variants.md) give the exact references.
+
+Two Amos builds produced identical files and preserved the preceding 29 books. SHA-256 `38c887483b9f5e6138eeaf66bdb967a6f7ab3c168c502b3f098fa9dc4551579e` identifies the Amos resource. A separate offset check covered 146 verses, 2042 Hebrew offsets, 2971 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the distinct positions of Damascus and the individual readings at 5:26. The [Amos witness notes](amos-variants.md) give the exact references.
+
+Two Obadiah builds produced identical files and preserved the preceding 30 books. SHA-256 `e8258a31f6b0e2f1a0ba43b8379d908e78aa815d2c49feb7dae8a870c95dc422` identifies the Obadiah resource. A separate offset check covered 21 verses, 291 Hebrew offsets, 467 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the registered decisions and exact accounting at the disputed phrases. The [Obadiah witness notes](obadiah-variants.md) give the exact references.
+
+Two Jonah builds produced identical files and preserved the preceding 31 books. SHA-256 `6ad153584b44d8c990ef574e07b4e7e7057bf6a1aaa6120518414b25afb912e8` identifies the Jonah resource. A separate offset check covered 48 verses, 688 Hebrew offsets, 998 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the repeated canonical row and the physical and native numbering shifts. The [Jonah witness notes](jonah-variants.md) give the exact references.
+
+Two Micah builds produced identical files and preserved the preceding 32 books. SHA-256 `5e324ee33131c5be3115fc1e7e2bae242db72830cbf19ca347b24f5f903df5a5` identifies the Micah resource. A separate offset check covered 105 verses, 1396 Hebrew offsets, 2179 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the changed physical chapter boundary and the registered witness decisions. The [Micah witness notes](micah-variants.md) give the exact references.
+
+Two Nahum builds produced identical files and preserved the preceding 33 books. SHA-256 `815459d1c1f675df8ea179f3139d17470bb496538d1e007ebcda8ee6d7d7adff` identifies the Nahum resource. A separate offset check covered 47 verses, 558 Hebrew offsets, 866 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the registered witness decisions. The [Nahum witness notes](nahum-variants.md) give the exact references.
+
+Two Habakkuk builds produced identical files and preserved the preceding 34 books. SHA-256 `2e7e6d7b9f8517c3aa2c7c64f2c127750ca8f5b3e296063490f95db136df7d07` identifies the Habakkuk resource. A separate offset check covered 56 verses, 671 Hebrew offsets, 1055 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the individual decisions where the Russian and the cited witnesses differ. The [Habakkuk witness notes](habakkuk-variants.md) give the exact references.
+
+Two Zephaniah builds produced identical files and preserved the preceding 35 books. SHA-256 `f972796fe63e923a2b216828f4bd3dcc722daf652674b04b1fe6c90648860669` identifies the Zephaniah resource. A separate offset check covered 53 verses, 767 Hebrew offsets, 1087 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the exact anchor and gap choices at the disputed readings. The [Zephaniah witness notes](zephaniah-variants.md) give the exact references.
+
+Two Haggai builds produced identical files and preserved the preceding 36 books. SHA-256 `56b6f3b3ace561f6fd8f20a435456ea6f07091901bb04ca772f44c38cf7ba28c` identifies the Haggai resource. A separate offset check covered 38 verses, 600 Hebrew offsets, 792 Russian tokens and 0 movement records. Both Russian reference maps and physical source ownership were verified. The notes document the Mur88 witness and the registered Hebrew and Greek differences. The [Haggai witness notes](haggai-variants.md) give the exact references.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 
