@@ -1,0 +1,513 @@
+# Old Testament BSB review: Exodus 19
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 19:1
+HE: בַּחֹ֙דֶשׁ֙ הַשְּׁלִישִׁ֔י לְצֵ֥את בְּנֵי־יִשְׂרָאֵ֖ל מֵאֶ֣רֶץ מִצְרָ֑יִם בַּיּ֣וֹם הַזֶּ֔ה בָּ֖אוּ מִדְבַּ֥ר סִינָֽי׃
+TOK: 0:בַּחֹ֙דֶשׁ֙ 1:הַשְּׁלִישִׁ֔י 2:לְצֵ֥את 3:בְּנֵי־ 4:יִשְׂרָאֵ֖ל 5:מֵאֶ֣רֶץ 6:מִצְרָ֑יִם 7:בַּיּ֣וֹם 8:הַזֶּ֔ה 9:בָּ֖אוּ 10:מִדְבַּ֥ר 11:סִינָֽי׃
+EN: In the#0 third month#0, on the#1 same day of#0 the#2 month#1 that the#3 Israelites had left the#4 land of#1 Egypt, they came to the#5 Wilderness of#2 Sinai.
+g 0 = In + month#0
+g 1 = the#0 third
+g 2 = that + had left
+g 3 4 = the#3 Israelites
+g 5 = the#4 land
+g 6 = of#1 Egypt
+g 7 = on + day
+g 8 = the#1 same
+g 9 = they came to
+g 10 = the#5 Wilderness
+g 11 = of#2 Sinai
+t of#0 the month = BSB expands “on this day” to “on the same day of the month.”
+
+@ 19:2
+HE: וַיִּסְע֣וּ מֵרְפִידִ֗ים וַיָּבֹ֙אוּ֙ מִדְבַּ֣ר סִינַ֔י וַֽיַּחֲנ֖וּ בַּמִּדְבָּ֑ר וַיִּֽחַן־שָׁ֥ם יִשְׂרָאֵ֖ל נֶ֥גֶד הָהָֽר׃
+TOK: 0:וַיִּסְע֣וּ 1:מֵרְפִידִ֗ים 2:וַיָּבֹ֙אוּ֙ 3:מִדְבַּ֣ר 4:סִינַ֔י 5:וַֽיַּחֲנ֖וּ 6:בַּמִּדְבָּ֑ר 7:וַיִּֽחַן־ 8:שָׁ֥ם 9:יִשְׂרָאֵ֖ל 10:נֶ֥גֶד 11:הָהָֽר׃
+EN: After they#0 had set out from Rephidim, they#1 entered the#0 Wilderness of#0 Sinai, and Israel camped there in front of#1 the#1 mountain.
+g 0 = After they had set out
+g 1 = from Rephidim
+g 2 = they#1 entered
+g 3 = the#0 Wilderness
+g 4 = of#0 Sinai
+s 5 6 = The first “camped in the wilderness” is implicit in the following English account of where Israel camped.
+g 7 = and + camped
+g 8 = there
+g 9 = Israel
+g 10 = in front of
+g 11 = the#1 mountain
+
+@ 19:3
+HE: וּמֹשֶׁ֥ה עָלָ֖ה אֶל־הָאֱלֹהִ֑ים וַיִּקְרָ֨א אֵלָ֤יו יְהוָה֙ מִן־הָהָ֣ר לֵאמֹ֔ר כֹּ֤ה תֹאמַר֙ לְבֵ֣ית יַעֲקֹ֔ב וְתַגֵּ֖יד לִבְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וּמֹשֶׁ֥ה 1:עָלָ֖ה 2:אֶל־ 3:הָאֱלֹהִ֑ים 4:וַיִּקְרָ֨א 5:אֵלָ֤יו 6:יְהוָה֙ 7:מִן־ 8:הָהָ֣ר 9:לֵאמֹ֔ר 10:כֹּ֤ה 11:תֹאמַר֙ 12:לְבֵ֣ית 13:יַעֲקֹ֔ב 14:וְתַגֵּ֖יד 15:לִבְנֵ֥י 16:יִשְׂרָאֵֽל׃
+EN: Then Moses went up to#0 God, and#0 the#0 LORD called to#1 him from the#1 mountain, “This is what you are to#2 tell the#2 house of#0 Jacob and#1 explain to#3 the#3 sons of#1 Israel:
+g 0 = Then Moses
+g 1 = went up
+g 2 = to#0
+g 3 = God
+g 4 = and#0 + called
+g 5 = to#1 him
+g 6 = the#0 LORD
+g 7 = from
+g 8 = the#1 mountain
+s 9 = Hebrew “saying” is implicit in the introduction to the LORD’s speech.
+g 10 = This is what
+g 11 = you are to tell
+g 12 = the#2 house
+g 13 = of#0 Jacob
+g 14 = and#1 explain
+g 15 = to#3 the sons
+g 16 = of#1 Israel
+
+@ 19:4
+HE: אַתֶּ֣ם רְאִיתֶ֔ם אֲשֶׁ֥ר עָשִׂ֖יתִי לְמִצְרָ֑יִם וָאֶשָּׂ֤א אֶתְכֶם֙ עַל־כַּנְפֵ֣י נְשָׁרִ֔ים וָאָבִ֥א אֶתְכֶ֖ם אֵלָֽי׃
+TOK: 0:אַתֶּ֣ם 1:רְאִיתֶ֔ם 2:אֲשֶׁ֥ר 3:עָשִׂ֖יתִי 4:לְמִצְרָ֑יִם 5:וָאֶשָּׂ֤א 6:אֶתְכֶם֙ 7:עַל־ 8:כַּנְפֵ֣י 9:נְשָׁרִ֔ים 10:וָאָבִ֥א 11:אֶתְכֶ֖ם 12:אֵלָֽי׃
+EN: ‘You have seen for yourselves what I#0 did to#0 Egypt, and#0 how I#1 carried you#0 on eagles’ wings and#1 brought you#1 to#1 Myself.
+g 0 = You + for yourselves // The independent Hebrew pronoun emphasizes the already inflected subject.
+g 1 = have seen
+g 2 = what
+g 3 = I#0 did
+g 4 = to#0 Egypt
+g 5 = and#0 + I#1 carried
+g 6 = you#0
+g 7 = on
+g 8 = wings
+g 9 = eagles
+g 10 = and#1 brought
+g 11 = you#1
+g 12 = to#1 Myself
+t how = BSB supplies a complementizer for the act of carrying.
+
+@ 19:5
+HE: וְעַתָּ֗ה אִם־שָׁמ֤וֹעַ תִּשְׁמְעוּ֙ בְּקֹלִ֔י וּשְׁמַרְתֶּ֖ם אֶת־בְּרִיתִ֑י וִהְיִ֨יתֶם לִ֤י סְגֻלָּה֙ מִכָּל־הָ֣עַמִּ֔ים כִּי־לִ֖י כָּל־הָאָֽרֶץ׃
+TOK: 0:וְעַתָּ֗ה 1:אִם־ 2:שָׁמ֤וֹעַ 3:תִּשְׁמְעוּ֙ 4:בְּקֹלִ֔י 5:וּשְׁמַרְתֶּ֖ם 6:אֶת־ 7:בְּרִיתִ֑י 8:וִהְיִ֨יתֶם 9:לִ֤י 10:סְגֻלָּה֙ 11:מִכָּל־ 12:הָ֣עַמִּ֔ים 13:כִּי־ 14:לִ֖י 15:כָּל־ 16:הָאָֽרֶץ׃
+EN: Now if you#0 will#0 indeed obey My#0 voice and keep My#1 covenant, you#1 will#1 be My#2 treasured possession out of all the#0 nations—for the#1 whole earth is Mine.
+g 0 = Now
+g 1 = if
+g 2 3 = you#0 will indeed obey
+g 4 = My#0 voice
+g 5 = and keep
+s 6 = Untranslated direct-object marker.
+g 7 = My#1 covenant
+g 8 = you#1 will be
+g 9 = My#2
+g 10 = treasured possession
+g 11 = out of all
+g 12 = the#0 nations
+g 13 = for
+g 14 = Mine
+g 15 = the#1 whole
+g 16 = earth
+t is = Supplied copula between the possession phrase and the subject.
+
+@ 19:6
+HE: וְאַתֶּ֧ם תִּהְיוּ־לִ֛י מַמְלֶ֥כֶת כֹּהֲנִ֖ים וְג֣וֹי קָד֑וֹשׁ אֵ֚לֶּה הַדְּבָרִ֔ים אֲשֶׁ֥ר תְּדַבֵּ֖ר אֶל־בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְאַתֶּ֧ם 1:תִּהְיוּ־ 2:לִ֛י 3:מַמְלֶ֥כֶת 4:כֹּהֲנִ֖ים 5:וְג֣וֹי 6:קָד֑וֹשׁ 7:אֵ֚לֶּה 8:הַדְּבָרִ֔ים 9:אֲשֶׁ֥ר 10:תְּדַבֵּ֖ר 11:אֶל־ 12:בְּנֵ֥י 13:יִשְׂרָאֵֽל׃
+EN: And unto Me you#0 shall be a#0 kingdom of priests and a#1 holy nation.’ These are#0 the#0 words that you#1 are#1 to#0 speak to#1 the#1 Israelites.”
+g 0 = And + you#0
+g 1 = shall be
+g 2 = unto Me
+g 3 = a#0 kingdom
+g 4 = of priests
+g 5 = and + nation
+g 6 = a#1 holy
+g 7 = These
+g 8 = the#0 words
+g 9 = that
+g 10 = you#1 are to speak
+g 11 = to#1
+g 12 13 = the#1 Israelites
+t are#0 = Supplied copula in the demonstrative clause.
+
+@ 19:7
+HE: וַיָּבֹ֣א מֹשֶׁ֔ה וַיִּקְרָ֖א לְזִקְנֵ֣י הָעָ֑ם וַיָּ֣שֶׂם לִפְנֵיהֶ֗ם אֵ֚ת כָּל־הַדְּבָרִ֣ים הָאֵ֔לֶּה אֲשֶׁ֥ר צִוָּ֖הוּ יְהוָֽה׃
+TOK: 0:וַיָּבֹ֣א 1:מֹשֶׁ֔ה 2:וַיִּקְרָ֖א 3:לְזִקְנֵ֣י 4:הָעָ֑ם 5:וַיָּ֣שֶׂם 6:לִפְנֵיהֶ֗ם 7:אֵ֚ת 8:כָּל־ 9:הַדְּבָרִ֣ים 10:הָאֵ֔לֶּה 11:אֲשֶׁ֥ר 12:צִוָּ֖הוּ 13:יְהוָֽה׃
+EN: So Moses went back and#0 summoned the#0 elders of the#1 people and#1 set before them all these words that the#2 LORD had commanded him.
+g 0 = So + went back
+g 1 = Moses
+g 2 = and#0 summoned
+g 3 = the#0 elders
+g 4 = of the people
+g 5 = and#1 set
+g 6 = before them
+s 7 = Untranslated direct-object marker.
+g 8 = all
+g 9 = words
+g 10 = these
+g 11 = that
+g 12 = had commanded him
+g 13 = the#2 LORD
+
+@ 19:8
+HE: וַיַּעֲנ֨וּ כָל־הָעָ֤ם יַחְדָּו֙ וַיֹּ֣אמְר֔וּ כֹּ֛ל אֲשֶׁר־דִּבֶּ֥ר יְהוָ֖ה נַעֲשֶׂ֑ה וַיָּ֧שֶׁב מֹשֶׁ֛ה אֶת־דִּבְרֵ֥י הָעָ֖ם אֶל־יְהוָֽה׃
+TOK: 0:וַיַּעֲנ֨וּ 1:כָל־ 2:הָעָ֤ם 3:יַחְדָּו֙ 4:וַיֹּ֣אמְר֔וּ 5:כֹּ֛ל 6:אֲשֶׁר־ 7:דִּבֶּ֥ר 8:יְהוָ֖ה 9:נַעֲשֶׂ֑ה 10:וַיָּ֧שֶׁב 11:מֹשֶׁ֛ה 12:אֶת־ 13:דִּבְרֵ֥י 14:הָעָ֖ם 15:אֶל־ 16:יְהוָֽה׃
+EN: And all the#0 people answered together, “We will do everything that the#1 LORD#0 has spoken.”  So Moses brought their words back to the#2 LORD#1.
+g 0 = And + answered
+g 1 = all
+g 2 = the#0 people
+g 3 = together
+s 4 = Hebrew “and they said” is implicit after “answered.”
+g 5 = everything
+g 6 = that
+g 7 = has spoken
+g 8 = the#1 LORD
+g 9 = We will do
+g 10 = So + brought + back
+g 11 = Moses
+s 12 = Untranslated direct-object marker.
+g 13 = words
+g 14 = their
+g 15 = to
+g 16 = the#2 LORD
+
+@ 19:9
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה הִנֵּ֨ה אָנֹכִ֜י בָּ֣א אֵלֶיךָ֮ בְּעַ֣ב הֶֽעָנָן֒ בַּעֲב֞וּר יִשְׁמַ֤ע הָעָם֙ בְּדַבְּרִ֣י עִמָּ֔ךְ וְגַם־בְּךָ֖ יַאֲמִ֣ינוּ לְעוֹלָ֑ם וַיַּגֵּ֥ד מֹשֶׁ֛ה אֶת־דִּבְרֵ֥י הָעָ֖ם אֶל־יְהוָֽה׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:הִנֵּ֨ה 5:אָנֹכִ֜י 6:בָּ֣א 7:אֵלֶיךָ֮ 8:בְּעַ֣ב 9:הֶֽעָנָן֒ 10:בַּעֲב֞וּר 11:יִשְׁמַ֤ע 12:הָעָם֙ 13:בְּדַבְּרִ֣י 14:עִמָּ֔ךְ 15:וְגַם־ 16:בְּךָ֖ 17:יַאֲמִ֣ינוּ 18:לְעוֹלָ֑ם 19:וַיַּגֵּ֥ד 20:מֹשֶׁ֛ה 21:אֶת־ 22:דִּבְרֵ֥י 23:הָעָ֖ם 24:אֶל־ 25:יְהוָֽה׃
+EN: The LORD#0 said#0 to#0 Moses#0, “Behold, I#0 will#0 come to#1 you#0 in#0 a dense cloud, so that the#0 people#0 will#1 hear when I#1 speak with you#1, and they will#2 always put their trust in#1 you#2.”  And Moses#1 relayed to#2 the#1 LORD#1 what the#2 people#1 had said#1.
+g 0 = said#0
+g 1 = The LORD
+g 2 = to#0
+g 3 = Moses#0
+g 4 = Behold
+g 5 = I#0
+g 6 = will#0 come
+g 7 = to#1 you
+g 8 = in a dense
+g 9 = cloud
+g 10 = so that
+g 11 = will#1 hear
+g 12 = the#0 people
+g 13 = when I speak
+g 14 = with you
+g 15 = and
+g 16 = in#1 you
+g 17 = they will + put + trust
+g 18 = always
+g 19 = And + relayed
+g 20 = Moses#1
+s 21 = Untranslated direct-object marker.
+g 22 = what + had said // The Hebrew noun “words” becomes a reporting clause in BSB.
+g 23 = the#2 people
+g 24 = to#2
+g 25 = the#1 LORD
+t their = BSB supplies a possessive in “put their trust.”
+
+@ 19:10
+HE: וַיֹּ֨אמֶר יְהוָ֤ה אֶל־מֹשֶׁה֙ לֵ֣ךְ אֶל־הָעָ֔ם וְקִדַּשְׁתָּ֥ם הַיּ֖וֹם וּמָחָ֑ר וְכִבְּס֖וּ שִׂמְלֹתָֽם׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֤ה 2:אֶל־ 3:מֹשֶׁה֙ 4:לֵ֣ךְ 5:אֶל־ 6:הָעָ֔ם 7:וְקִדַּשְׁתָּ֥ם 8:הַיּ֖וֹם 9:וּמָחָ֑ר 10:וְכִבְּס֖וּ 11:שִׂמְלֹתָֽם׃
+EN: Then the#0 LORD said to#0 Moses, “Go to#1 the#1 people and#0 consecrate them today and#1 tomorrow. They must wash their clothes
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = Go
+g 5 = to#1
+g 6 = the#1 people
+g 7 = and#0 consecrate them
+g 8 = today
+g 9 = and#1 tomorrow
+g 10 = They must wash
+g 11 = their clothes
+
+@ 19:11
+HE: וְהָי֥וּ נְכֹנִ֖ים לַיּ֣וֹם הַשְּׁלִישִׁ֑י כִּ֣י׀ בַּיּ֣וֹם הַשְּׁלִישִׁ֗י יֵרֵ֧ד יְהוָ֛ה לְעֵינֵ֥י כָל־הָעָ֖ם עַל־הַ֥ר סִינָֽי׃
+TOK: 0:וְהָי֥וּ 1:נְכֹנִ֖ים 2:לַיּ֣וֹם 3:הַשְּׁלִישִׁ֑י 4:כִּ֣י׀ 5:בַּיּ֣וֹם 6:הַשְּׁלִישִׁ֗י 7:יֵרֵ֧ד 8:יְהוָ֛ה 9:לְעֵינֵ֥י 10:כָל־ 11:הָעָ֖ם 12:עַל־ 13:הַ֥ר 14:סִינָֽי׃
+EN: and be prepared by the#0 third#0 day#0, for on#0 the#1 third#1 day#1 the#2 LORD will come down on#1 Mount Sinai in the#3 sight of all the#4 people.
+g 0 = and be
+g 1 = prepared
+g 2 = by + day#0
+g 3 = the#0 third
+g 4 = for
+g 5 = on#0 + day#1
+g 6 = the#1 third
+g 7 = will come down
+g 8 = the#2 LORD
+g 9 = in the sight
+g 10 = of all
+g 11 = the#4 people
+g 12 = on#1
+g 13 = Mount
+g 14 = Sinai
+
+@ 19:12
+HE: וְהִגְבַּלְתָּ֤ אֶת־הָעָם֙ סָבִ֣יב לֵאמֹ֔ר הִשָּׁמְר֥וּ לָכֶ֛ם עֲל֥וֹת בָּהָ֖ר וּנְגֹ֣עַ בְּקָצֵ֑הוּ כָּל־הַנֹּגֵ֥עַ בָּהָ֖ר מ֥וֹת יוּמָֽת׃
+TOK: 0:וְהִגְבַּלְתָּ֤ 1:אֶת־ 2:הָעָם֙ 3:סָבִ֣יב 4:לֵאמֹ֔ר 5:הִשָּׁמְר֥וּ 6:לָכֶ֛ם 7:עֲל֥וֹת 8:בָּהָ֖ר 9:וּנְגֹ֣עַ 10:בְּקָצֵ֑הוּ 11:כָּל־ 12:הַנֹּגֵ֥עַ 13:בָּהָ֖ר 14:מ֥וֹת 15:יוּמָֽת׃
+EN: And you are to#0 set up#0 a boundary for the#0 people around the#1 mountain#0 and tell them, ‘Be careful not to#1 go up#1 on the#2 mountain#1 or touch its base. Whoever touches the#3 mountain#2 shall surely be put to#2 death.
+g 0 = And you are to set up a boundary
+s 1 = Untranslated direct-object marker.
+g 2 = for the people
+g 3 = around
+g 4 = tell
+g 5 = Be careful not
+s 6 = The Hebrew reflexive expression “for yourselves” is implicit in the warning.
+g 7 = to#1 go up
+g 8 = on the mountain
+g 9 = or touch
+g 10 = its base
+g 11 = Whoever
+g 12 = touches
+g 13 = the#3 mountain
+g 14 15 = shall surely be put to death
+t the#1 mountain = BSB supplies the object after “around.”
+t and = BSB supplies the conjunction before the Hebrew speech infinitive.
+t them = BSB supplies the recipient for “tell.”
+
+@ 19:13
+HE: לֹא־תִגַּ֨ע בּ֜וֹ יָ֗ד כִּֽי־סָק֤וֹל יִסָּקֵל֙ אוֹ־יָרֹ֣ה יִיָּרֶ֔ה אִם־בְּהֵמָ֥ה אִם־אִ֖ישׁ לֹ֣א יִחְיֶ֑ה בִּמְשֹׁךְ֙ הַיֹּבֵ֔ל הֵ֖מָּה יַעֲל֥וּ בָהָֽר׃
+TOK: 0:לֹא־ 1:תִגַּ֨ע 2:בּ֜וֹ 3:יָ֗ד 4:כִּֽי־ 5:סָק֤וֹל 6:יִסָּקֵל֙ 7:אוֹ־ 8:יָרֹ֣ה 9:יִיָּרֶ֔ה 10:אִם־ 11:בְּהֵמָ֥ה 12:אִם־ 13:אִ֖ישׁ 14:לֹ֣א 15:יִחְיֶ֑ה 16:בִּמְשֹׁךְ֙ 17:הַיֹּבֵ֔ל 18:הֵ֖מָּה 19:יַעֲל֥וּ 20:בָהָֽר׃
+EN: No hand shall#0 touch him, but he#0 shall#1 surely be stoned or#0 shot with arrows—whether man or#1 beast, he#1 must not live.’  Only when the#0 ram’s horn sounds a long blast may they approach the#1 mountain.”
+g 0 = No
+g 1 = shall#0 touch
+g 2 = him
+g 3 = hand
+g 4 = but
+g 5 6 = he#0 shall surely be stoned
+g 7 = or#0
+g 8 9 = shot with arrows // The Hebrew uses the emphatic construction of the verb for shooting.
+g 10 = whether
+g 11 = beast
+g 12 = or#1
+g 13 = man
+g 14 = not
+g 15 = he#1 must + live
+g 16 = when + sounds a long blast
+g 17 = the#0 ram’s horn
+g 18 = they
+g 19 = may + approach
+g 20 = the#1 mountain
+t Only = BSB makes the restriction implicit in the time clause explicit.
+
+@ 19:14
+HE: וַיֵּ֧רֶד מֹשֶׁ֛ה מִן־הָהָ֖ר אֶל־הָעָ֑ם וַיְקַדֵּשׁ֙ אֶת־הָעָ֔ם וַֽיְכַבְּס֖וּ שִׂמְלֹתָֽם׃
+TOK: 0:וַיֵּ֧רֶד 1:מֹשֶׁ֛ה 2:מִן־ 3:הָהָ֖ר 4:אֶל־ 5:הָעָ֑ם 6:וַיְקַדֵּשׁ֙ 7:אֶת־ 8:הָעָ֔ם 9:וַֽיְכַבְּס֖וּ 10:שִׂמְלֹתָֽם׃
+EN: When Moses came down from the#0 mountain to the#1 people, he consecrated them, and they washed their clothes.
+g 0 = When + came down
+g 1 = Moses
+g 2 = from
+g 3 = the#0 mountain
+g 4 = to
+g 5 = the#1 people
+g 6 = he consecrated
+s 7 = Untranslated direct-object marker.
+g 8 = them // BSB refers to the second occurrence of “the people” with an English pronoun.
+g 9 = and they washed
+g 10 = their clothes
+
+@ 19:15
+HE: וַיֹּ֙אמֶר֙ אֶל־הָעָ֔ם הֱי֥וּ נְכֹנִ֖ים לִשְׁלֹ֣שֶׁת יָמִ֑ים אַֽל־תִּגְּשׁ֖וּ אֶל־אִשָּֽׁה׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:אֶל־ 2:הָעָ֔ם 3:הֱי֥וּ 4:נְכֹנִ֖ים 5:לִשְׁלֹ֣שֶׁת 6:יָמִ֑ים 7:אַֽל־ 8:תִּגְּשׁ֖וּ 9:אֶל־ 10:אִשָּֽׁה׃
+EN: “Be prepared for the#0 third day,” he said to#0 the#1 people. “Do not draw near to#1 a woman.”
+g 0 = he said
+g 1 = to#0
+g 2 = the#1 people
+g 3 = Be
+g 4 = prepared
+g 5 = for the third
+g 6 = day
+g 7 = Do not
+g 8 = draw near
+g 9 = to#1
+g 10 = a woman
+
+@ 19:16
+HE: וַיְהִי֩ בַיּ֨וֹם הַשְּׁלִישִׁ֜י בִּֽהְיֹ֣ת הַבֹּ֗קֶר וַיְהִי֩ קֹלֹ֨ת וּבְרָקִ֜ים וְעָנָ֤ן כָּבֵד֙ עַל־הָהָ֔ר וְקֹ֥ל שֹׁפָ֖ר חָזָ֣ק מְאֹ֑ד וַיֶּחֱרַ֥ד כָּל־הָעָ֖ם אֲשֶׁ֥ר בַּֽמַּחֲנֶֽה׃
+TOK: 0:וַיְהִי֩ 1:בַיּ֨וֹם 2:הַשְּׁלִישִׁ֜י 3:בִּֽהְיֹ֣ת 4:הַבֹּ֗קֶר 5:וַיְהִי֩ 6:קֹלֹ֨ת 7:וּבְרָקִ֜ים 8:וְעָנָ֤ן 9:כָּבֵד֙ 10:עַל־ 11:הָהָ֔ר 12:וְקֹ֥ל 13:שֹׁפָ֖ר 14:חָזָ֣ק 15:מְאֹ֑ד 16:וַיֶּחֱרַ֥ד 17:כָּל־ 18:הָעָ֖ם 19:אֲשֶׁ֥ר 20:בַּֽמַּחֲנֶֽה׃
+EN: On the#0 third day, when morning came, there was#0 thunder and#0 lightning. A thick cloud was#1 upon the#1 mountain, and#1 a very loud blast of the#2 ram’s horn went out, so that all the#3 people in the#4 camp trembled.
+s 0 = The Hebrew's first “and it happened” is implicit in the time transition.
+g 1 = On + day
+g 2 = the#0 third
+g 3 = when + came
+g 4 = morning
+g 5 = there was + was#1 // The Hebrew existential verb sets up the coordinated thunder, lightning and cloud.
+g 6 = thunder
+g 7 = and#0 lightning
+g 8 = cloud
+g 9 = A thick
+g 10 = upon
+g 11 = the#1 mountain
+g 12 = and#1 + blast
+g 13 = of the ram’s horn
+g 14 = a + loud
+g 15 = very
+g 16 = so that + trembled
+g 17 = all
+g 18 = the#3 people
+s 19 = The Hebrew relative pronoun is implicit in “people in the camp.”
+g 20 = in the camp
+t went out = BSB supplies a verb for the sound of the ram’s horn.
+
+@ 19:17
+HE: וַיּוֹצֵ֨א מֹשֶׁ֧ה אֶת־הָעָ֛ם לִקְרַ֥את הָֽאֱלֹהִ֖ים מִן־הַֽמַּחֲנֶ֑ה וַיִּֽתְיַצְּב֖וּ בְּתַחְתִּ֥ית הָהָֽר׃
+TOK: 0:וַיּוֹצֵ֨א 1:מֹשֶׁ֧ה 2:אֶת־ 3:הָעָ֛ם 4:לִקְרַ֥את 5:הָֽאֱלֹהִ֖ים 6:מִן־ 7:הַֽמַּחֲנֶ֑ה 8:וַיִּֽתְיַצְּב֖וּ 9:בְּתַחְתִּ֥ית 10:הָהָֽר׃
+EN: Then Moses brought the#0 people out of#0 the#1 camp to meet with God, and they stood at the#2 foot of#1 the#3 mountain.
+g 0 = Then + brought + out
+g 1 = Moses
+s 2 = Untranslated direct-object marker.
+g 3 = the#0 people
+g 4 = to meet with
+g 5 = God
+g 6 = of#0
+g 7 = the#1 camp
+g 8 = and they stood
+g 9 = at the foot
+g 10 = of#1 the mountain
+
+@ 19:18
+HE: וְהַ֤ר סִינַי֙ עָשַׁ֣ן כֻּלּ֔וֹ מִ֠פְּנֵי אֲשֶׁ֨ר יָרַ֥ד עָלָ֛יו יְהוָ֖ה בָּאֵ֑שׁ וַיַּ֤עַל עֲשָׁנוֹ֙ כְּעֶ֣שֶׁן הַכִּבְשָׁ֔ן וַיֶּחֱרַ֥ד כָּל־הָהָ֖ר מְאֹֽד׃
+TOK: 0:וְהַ֤ר 1:סִינַי֙ 2:עָשַׁ֣ן 3:כֻּלּ֔וֹ 4:מִ֠פְּנֵי 5:אֲשֶׁ֨ר 6:יָרַ֥ד 7:עָלָ֛יו 8:יְהוָ֖ה 9:בָּאֵ֑שׁ 10:וַיַּ֤עַל 11:עֲשָׁנוֹ֙ 12:כְּעֶ֣שֶׁן 13:הַכִּבְשָׁ֔ן 14:וַיֶּחֱרַ֥ד 15:כָּל־ 16:הָהָ֖ר 17:מְאֹֽד׃
+EN: Mount Sinai was completely enveloped in#0 smoke#0, because the#0 LORD had descended on it in#1 fire. And the#1 smoke#1 rose like the#2 smoke#2 of a furnace, and the#3 whole mountain quaked violently.
+g 0 = Mount
+g 1 = Sinai
+g 2 = was + enveloped in smoke
+g 3 = completely
+g 4 5 = because
+g 6 = had descended
+g 7 = on it
+g 8 = the#0 LORD
+g 9 = in#1 fire
+g 10 = And + rose
+g 11 = the#1 smoke
+g 12 = like the smoke
+g 13 = of a furnace
+g 14 = and + quaked
+g 15 = the#3 whole
+g 16 = mountain
+g 17 = violently
+
+@ 19:19
+HE: וַיְהִי֙ ק֣וֹל הַשּׁוֹפָ֔ר הוֹלֵ֖ךְ וְחָזֵ֣ק מְאֹ֑ד מֹשֶׁ֣ה יְדַבֵּ֔ר וְהָאֱלֹהִ֖ים יַעֲנֶ֥נּוּ בְקֽוֹל׃
+TOK: 0:וַיְהִי֙ 1:ק֣וֹל 2:הַשּׁוֹפָ֔ר 3:הוֹלֵ֖ךְ 4:וְחָזֵ֣ק 5:מְאֹ֑ד 6:מֹשֶׁ֣ה 7:יְדַבֵּ֔ר 8:וְהָאֱלֹהִ֖ים 9:יַעֲנֶ֥נּוּ 10:בְקֽוֹל׃
+EN: And as the#0 sound of the#1 ram’s horn grew louder#0 and#0 louder#1, Moses spoke and#1 God answered him in the#2 thunder.
+g 0 = And as
+g 1 = the#0 sound
+g 2 = of the ram’s horn
+g 3 4 5 = grew louder and louder // Hebrew “going and very strong” expresses the intensifying sound.
+g 6 = Moses
+g 7 = spoke
+g 8 = and#1 God
+g 9 = answered him
+g 10 = in the thunder
+
+@ 19:20
+HE: וַיֵּ֧רֶד יְהוָ֛ה עַל־הַ֥ר סִינַ֖י אֶל־רֹ֣אשׁ הָהָ֑ר וַיִּקְרָ֨א יְהוָ֧ה לְמֹשֶׁ֛ה אֶל־רֹ֥אשׁ הָהָ֖ר וַיַּ֥עַל מֹשֶֽׁה׃
+TOK: 0:וַיֵּ֧רֶד 1:יְהוָ֛ה 2:עַל־ 3:הַ֥ר 4:סִינַ֖י 5:אֶל־ 6:רֹ֣אשׁ 7:הָהָ֑ר 8:וַיִּקְרָ֨א 9:יְהוָ֧ה 10:לְמֹשֶׁ֛ה 11:אֶל־ 12:רֹ֥אשׁ 13:הָהָ֖ר 14:וַיַּ֥עַל 15:מֹשֶֽׁה׃
+EN: The LORD descended to#0 the#0 top of Mount Sinai and called Moses#0 to#1 the#1 summit. So Moses#1 went up,
+g 0 = descended
+g 1 = The LORD
+s 2 = The first Hebrew preposition is implicit in the more specific English destination “to the top.”
+g 3 = Mount
+g 4 = Sinai
+g 5 = to#0
+g 6 = the#0 top
+g 7 = of
+g 8 = and called
+s 9 = BSB states the shared subject “the LORD” once before the two verbs.
+g 10 = Moses#0
+g 11 = to#1
+g 12 13 = the#1 summit
+g 14 = So + went up
+g 15 = Moses#1
+
+@ 19:21
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה רֵ֖ד הָעֵ֣ד בָּעָ֑ם פֶּן־יֶהֶרְס֤וּ אֶל־יְהוָה֙ לִרְא֔וֹת וְנָפַ֥ל מִמֶּ֖נּוּ רָֽב׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:רֵ֖ד 5:הָעֵ֣ד 6:בָּעָ֑ם 7:פֶּן־ 8:יֶהֶרְס֤וּ 9:אֶל־ 10:יְהוָה֙ 11:לִרְא֔וֹת 12:וְנָפַ֥ל 13:מִמֶּ֖נּוּ 14:רָֽב׃
+EN: and#0 the#0 LORD#0 said to#0 him, “Go down and#1 warn the#1 people not to#1 break through to#2 see the#2 LORD#1, lest many of them perish.
+g 0 = and#0 + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = him // BSB uses a pronoun for the printed name of Moses.
+g 4 = Go down
+g 5 = warn
+g 6 = the#1 people
+g 7 = not
+g 8 = to#1 break through
+s 9 = The Hebrew direction “to the LORD” is implicit in the BSB’s “to see the LORD.”
+g 10 = the#2 LORD
+g 11 = to#2 see
+g 12 = lest + perish // The English expresses the following Hebrew consequence as an avertive condition.
+g 13 = of them
+g 14 = many
+t and#1 = BSB coordinates the adjacent imperatives “go down” and “warn.”
+
+@ 19:22
+HE: וְגַ֧ם הַכֹּהֲנִ֛ים הַנִּגָּשִׁ֥ים אֶל־יְהוָ֖ה יִתְקַדָּ֑שׁוּ פֶּן־יִפְרֹ֥ץ בָּהֶ֖ם יְהוָֽה׃
+TOK: 0:וְגַ֧ם 1:הַכֹּהֲנִ֛ים 2:הַנִּגָּשִׁ֥ים 3:אֶל־ 4:יְהוָ֖ה 5:יִתְקַדָּ֑שׁוּ 6:פֶּן־ 7:יִפְרֹ֥ץ 8:בָּהֶ֖ם 9:יְהוָֽה׃
+EN: Even the#0 priests who approach the#1 LORD#0 must consecrate themselves, or the#2 LORD#1 will break out against them.”
+g 0 = Even
+g 1 = the#0 priests
+g 2 = who approach
+s 3 = The direction preposition is implicit in the English transitive “approach.”
+g 4 = the#1 LORD
+g 5 = must consecrate themselves
+g 6 = or
+g 7 = will break out
+g 8 = against them
+g 9 = the#2 LORD
+
+@ 19:23
+HE: וַיֹּ֤אמֶר מֹשֶׁה֙ אֶל־יְהוָ֔ה לֹא־יוּכַ֣ל הָעָ֔ם לַעֲלֹ֖ת אֶל־הַ֣ר סִינָ֑י כִּֽי־אַתָּ֞ה הַעֵדֹ֤תָה בָּ֙נוּ֙ לֵאמֹ֔ר הַגְבֵּ֥ל אֶת־הָהָ֖ר וְקִדַּשְׁתּֽוֹ׃
+TOK: 0:וַיֹּ֤אמֶר 1:מֹשֶׁה֙ 2:אֶל־ 3:יְהוָ֔ה 4:לֹא־ 5:יוּכַ֣ל 6:הָעָ֔ם 7:לַעֲלֹ֖ת 8:אֶל־ 9:הַ֣ר 10:סִינָ֑י 11:כִּֽי־ 12:אַתָּ֞ה 13:הַעֵדֹ֤תָה 14:בָּ֙נוּ֙ 15:לֵאמֹ֔ר 16:הַגְבֵּ֥ל 17:אֶת־ 18:הָהָ֖ר 19:וְקִדַּשְׁתּֽוֹ׃
+EN: But Moses said to the#0 LORD, “The people cannot come up Mount Sinai, for You solemnly warned us, ‘Put a boundary around the#1 mountain and set it apart as holy.’”
+g 0 = But + said
+g 1 = Moses
+g 2 = to
+g 3 = the#0 LORD
+g 4 5 = cannot
+g 6 = The people
+g 7 = come up
+s 8 = The Hebrew direction preposition is implicit in “come up Mount Sinai.”
+g 9 = Mount
+g 10 = Sinai
+g 11 = for
+g 12 = You
+g 13 = solemnly warned
+g 14 = us
+s 15 = The speech formula “saying” is implicit in the BSB’s quotation.
+g 16 = Put a boundary around
+s 17 = Untranslated direct-object marker.
+g 18 = the#1 mountain
+g 19 = and set it apart as holy
+
+@ 19:24
+HE: וַיֹּ֨אמֶר אֵלָ֤יו יְהוָה֙ לֶךְ־רֵ֔ד וְעָלִ֥יתָ אַתָּ֖ה וְאַהֲרֹ֣ן עִמָּ֑ךְ וְהַכֹּהֲנִ֣ים וְהָעָ֗ם אַל־יֶֽהֶרְס֛וּ לַעֲלֹ֥ת אֶל־יְהוָ֖ה פֶּן־יִפְרָץ־בָּֽם׃
+TOK: 0:וַיֹּ֨אמֶר 1:אֵלָ֤יו 2:יְהוָה֙ 3:לֶךְ־ 4:רֵ֔ד 5:וְעָלִ֥יתָ 6:אַתָּ֖ה 7:וְאַהֲרֹ֣ן 8:עִמָּ֑ךְ 9:וְהַכֹּהֲנִ֣ים 10:וְהָעָ֗ם 11:אַל־ 12:יֶֽהֶרְס֛וּ 13:לַעֲלֹ֥ת 14:אֶל־ 15:יְהוָ֖ה 16:פֶּן־ 17:יִפְרָץ־ 18:בָּֽם׃
+EN: And the#0 LORD#0 replied, “Go down and#0 bring Aaron with you. But the#1 priests and#1 the#2 people must not break#0 through to#0 come up to#1 the#3 LORD#1, or He will break#1 out against them.”
+g 0 = And + replied
+s 1 = “To him” is implicit after “replied.”
+g 2 = the#0 LORD
+g 3 = Go
+g 4 = down
+g 5 = and#0 bring
+s 6 = The explicit subject of “go up” is implicit in the English command “bring.”
+g 7 = Aaron
+g 8 = with you
+g 9 = But the priests
+g 10 = and#1 the people
+g 11 = must not
+g 12 = break#0 through
+g 13 = to#0 come up
+g 14 = to#1
+g 15 = the#3 LORD
+g 16 = or
+g 17 = He will break out
+g 18 = against them
+
+@ 19:25
+HE: וַיֵּ֥רֶד מֹשֶׁ֖ה אֶל־הָעָ֑ם וַיֹּ֖אמֶר אֲלֵהֶֽם׃
+TOK: 0:וַיֵּ֥רֶד 1:מֹשֶׁ֖ה 2:אֶל־ 3:הָעָ֑ם 4:וַיֹּ֖אמֶר 5:אֲלֵהֶֽם׃
+EN: So Moses went down to#0 the people and spoke to#1 them.
+g 0 = So + went down
+g 1 = Moses
+g 2 = to#0
+g 3 = the people
+g 4 = and spoke
+g 5 = to#1 them

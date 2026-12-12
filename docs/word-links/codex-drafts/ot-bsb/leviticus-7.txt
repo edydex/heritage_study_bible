@@ -1,0 +1,672 @@
+# Old Testament BSB review: Leviticus 7
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 7:1
+HE: וְזֹ֥את תּוֹרַ֖ת הָאָשָׁ֑ם קֹ֥דֶשׁ קָֽדָשִׁ֖ים הֽוּא׃
+TOK: 0:וְזֹ֥את 1:תּוֹרַ֖ת 2:הָאָשָׁ֑ם 3:קֹ֥דֶשׁ 4:קָֽדָשִׁ֖ים 5:הֽוּא׃
+EN: “Now this is#0 the#0 law of the#1 guilt offering, which is#1 most holy:
+g 0 = Now this
+g 1 = the#0 law
+g 2 = of the guilt offering
+g 3 4 = most holy
+g 5 = which
+t is#0 = Supplied copula introducing the law.
+t is#1 = Supplied copula in the classification of the offering.
+
+@ 7:2
+HE: בִּמְק֗וֹם אֲשֶׁ֤ר יִשְׁחֲטוּ֙ אֶת־הָ֣עֹלָ֔ה יִשְׁחֲט֖וּ אֶת־הָאָשָׁ֑ם וְאֶת־דָּמ֛וֹ יִזְרֹ֥ק עַל־הַמִּזְבֵּ֖חַ סָבִֽיב׃
+TOK: 0:בִּמְק֗וֹם 1:אֲשֶׁ֤ר 2:יִשְׁחֲטוּ֙ 3:אֶת־ 4:הָ֣עֹלָ֔ה 5:יִשְׁחֲט֖וּ 6:אֶת־ 7:הָאָשָׁ֑ם 8:וְאֶת־ 9:דָּמ֛וֹ 10:יִזְרֹ֥ק 11:עַל־ 12:הַמִּזְבֵּ֖חַ 13:סָבִֽיב׃
+EN: The guilt offering#0 must be slaughtered#0 in the#0 place where the#1 burnt offering#1 is slaughtered#1, and the#2 priest shall sprinkle its blood on all sides of the#3 altar.
+g 0 = in the place
+g 1 = where
+g 2 = is slaughtered
+g 4 = the#1 burnt offering
+g 5 = must be slaughtered
+g 7 = The guilt offering
+g 8 = and
+g 9 = its blood
+g 10 = shall sprinkle
+g 11 = on
+g 12 = the#3 altar
+g 13 = all sides of
+s 3 6 = The object markers have no English counterpart.
+t the#2 priest = Supplied subject of “shall sprinkle”.
+
+@ 7:3
+HE: וְאֵ֥ת כָּל־חֶלְבּ֖וֹ יַקְרִ֣יב מִמֶּ֑נּוּ אֵ֚ת הָֽאַלְיָ֔ה וְאֶת־הַחֵ֖לֶב הַֽמְכַסֶּ֥ה אֶת־הַקֶּֽרֶב׃
+TOK: 0:וְאֵ֥ת 1:כָּל־ 2:חֶלְבּ֖וֹ 3:יַקְרִ֣יב 4:מִמֶּ֑נּוּ 5:אֵ֚ת 6:הָֽאַלְיָ֔ה 7:וְאֶת־ 8:הַחֵ֖לֶב 9:הַֽמְכַסֶּ֥ה 10:אֶת־ 11:הַקֶּֽרֶב׃
+EN: And all the#0 fat#0 from it shall be offered: the#1 fat#1 tail, the#2 fat#2 that covers the#3 entrails,
+g 0 = And
+g 1 = all
+g 2 = the#0 fat
+g 3 = shall be offered
+g 4 = from it
+g 6 = the#1 fat tail
+g 8 = the#2 fat
+g 9 = that covers
+g 11 = the#3 entrails
+s 5 7 10 = The object markers have no independent English counterpart.
+
+@ 7:4
+HE: וְאֵת֙ שְׁתֵּ֣י הַכְּלָיֹ֔ת וְאֶת־הַחֵ֙לֶב֙ אֲשֶׁ֣ר עֲלֵיהֶ֔ן אֲשֶׁ֖ר עַל־הַכְּסָלִ֑ים וְאֶת־הַיֹּתֶ֙רֶת֙ עַל־הַכָּבֵ֔ד עַל־הַכְּלָיֹ֖ת יְסִירֶֽנָּה׃
+TOK: 0:וְאֵת֙ 1:שְׁתֵּ֣י 2:הַכְּלָיֹ֔ת 3:וְאֶת־ 4:הַחֵ֙לֶב֙ 5:אֲשֶׁ֣ר 6:עֲלֵיהֶ֔ן 7:אֲשֶׁ֖ר 8:עַל־ 9:הַכְּסָלִ֑ים 10:וְאֶת־ 11:הַיֹּתֶ֙רֶת֙ 12:עַל־ 13:הַכָּבֵ֔ד 14:עַל־ 15:הַכְּלָיֹ֖ת 16:יְסִירֶֽנָּה׃
+EN: both kidneys#0 with#0 the#0 fat on them near the#1 loins, and the#2 lobe of the#3 liver, which is to be removed with#1 the#4 kidneys#1.
+g 1 = both
+g 2 = kidneys#0
+g 3 = with#0
+g 4 = the#0 fat
+g 6 = on them
+g 8 = near
+g 9 = the#1 loins
+g 10 = and
+g 11 = the#2 lobe
+g 12 = of
+g 13 = the#3 liver
+g 14 = with#1
+g 15 = the#4 kidneys
+g 16 = which is to be removed
+s 0 = The initial conjunction and object marker are implicit in the continuing list.
+s 5 7 = The relatives are implicit in the consecutive descriptions of the fat.
+
+@ 7:5
+HE: וְהִקְטִ֨יר אֹתָ֤ם הַכֹּהֵן֙ הַמִּזְבֵּ֔חָה אִשֶּׁ֖ה לַיהוָ֑ה אָשָׁ֖ם הֽוּא׃
+TOK: 0:וְהִקְטִ֨יר 1:אֹתָ֤ם 2:הַכֹּהֵן֙ 3:הַמִּזְבֵּ֔חָה 4:אִשֶּׁ֖ה 5:לַיהוָ֑ה 6:אָשָׁ֖ם 7:הֽוּא׃
+EN: The priest shall burn them on the#0 altar as an offering#0 made by fire to the#1 LORD; it is a guilt offering#1.
+g 0 = shall burn
+g 1 = them
+g 2 = The priest
+g 3 = on the altar
+g 4 = as an offering made by fire
+g 5 = to the LORD
+g 6 = a guilt offering
+g 7 = it
+t is = Supplied copula identifying the kind of offering.
+
+@ 7:6
+HE: כָּל־זָכָ֥ר בַּכֹּהֲנִ֖ים יֹאכְלֶ֑נּוּ בְּמָק֤וֹם קָדוֹשׁ֙ יֵאָכֵ֔ל קֹ֥דֶשׁ קָֽדָשִׁ֖ים הֽוּא׃
+TOK: 0:כָּל־ 1:זָכָ֥ר 2:בַּכֹּהֲנִ֖ים 3:יֹאכְלֶ֑נּוּ 4:בְּמָק֤וֹם 5:קָדוֹשׁ֙ 6:יֵאָכֵ֔ל 7:קֹ֥דֶשׁ 8:קָֽדָשִׁ֖ים 9:הֽוּא׃
+EN: Every male among the priests may eat of it#0. It must be eaten in a holy#0 place; it#1 is most holy#1.
+g 0 = Every
+g 1 = male
+g 2 = among the priests
+g 3 = may eat of it
+g 4 = in + place
+g 5 = a holy
+g 6 = It must be eaten
+g 7 8 = most holy
+g 9 = it#1
+t is = Supplied copula in the classification of the offering.
+
+@ 7:7
+HE: כַּֽחַטָּאת֙ כָּֽאָשָׁ֔ם תּוֹרָ֥ה אַחַ֖ת לָהֶ֑ם הַכֹּהֵ֛ן אֲשֶׁ֥ר יְכַפֶּר־בּ֖וֹ ל֥וֹ יִהְיֶֽה׃
+TOK: 0:כַּֽחַטָּאת֙ 1:כָּֽאָשָׁ֔ם 2:תּוֹרָ֥ה 3:אַחַ֖ת 4:לָהֶ֑ם 5:הַכֹּהֵ֛ן 6:אֲשֶׁ֥ר 7:יְכַפֶּר־ 8:בּ֖וֹ 9:ל֥וֹ 10:יִהְיֶֽה׃
+EN: The guilt offering#0 is like the#0 sin offering#1; the#1 same law applies to#0 both. It belongs to#1 the#2 priest who makes atonement with it.
+g 0 = like the sin offering
+g 1 = The guilt offering
+g 2 = law
+g 3 = the#1 same
+g 4 = to#0 both
+g 5 = the#2 priest
+g 6 = who
+g 7 = makes atonement
+g 8 = with it
+g 9 = to#1
+g 10 = It belongs
+t applies = Supplied verb expressing the relation between the law and the offerings.
+t is = Supplied copula connecting the comparison.
+
+@ 7:8
+HE: וְהַ֨כֹּהֵ֔ן הַמַּקְרִ֖יב אֶת־עֹ֣לַת אִ֑ישׁ ע֤וֹר הָֽעֹלָה֙ אֲשֶׁ֣ר הִקְרִ֔יב לַכֹּהֵ֖ן ל֥וֹ יִהְיֶֽה׃
+TOK: 0:וְהַ֨כֹּהֵ֔ן 1:הַמַּקְרִ֖יב 2:אֶת־ 3:עֹ֣לַת 4:אִ֑ישׁ 5:ע֤וֹר 6:הָֽעֹלָה֙ 7:אֲשֶׁ֣ר 8:הִקְרִ֔יב 9:לַכֹּהֵ֖ן 10:ל֥וֹ 11:יִהְיֶֽה׃
+EN: As for#0 the#0 priest who presents a burnt offering#0 for#1 anyone, the#1 hide of that offering#1 belongs to him.
+g 0 = As for the priest
+g 1 = who presents
+g 3 = a burnt offering
+g 4 = for#1 anyone
+g 5 = the#1 hide
+g 6 = of + offering#1
+g 10 = to him
+g 11 = belongs
+s 2 = The object marker has no English counterpart.
+s 7 8 = The repeated description of the offering already presented is expressed once in the English.
+s 9 = The second explicit name “the priest” is expressed as the pronominal reference in the ownership phrase.
+t that = Supplied demonstrative identifying the same offering.
+
+@ 7:9
+HE: וְכָל־מִנְחָ֗ה אֲשֶׁ֤ר תֵּֽאָפֶה֙ בַּתַּנּ֔וּר וְכָל־נַעֲשָׂ֥ה בַמַּרְחֶ֖שֶׁת וְעַֽל־מַחֲבַ֑ת לַכֹּהֵ֛ן הַמַּקְרִ֥יב אֹתָ֖הּ ל֥וֹ תִֽהְיֶֽה׃
+TOK: 0:וְכָל־ 1:מִנְחָ֗ה 2:אֲשֶׁ֤ר 3:תֵּֽאָפֶה֙ 4:בַּתַּנּ֔וּר 5:וְכָל־ 6:נַעֲשָׂ֥ה 7:בַמַּרְחֶ֖שֶׁת 8:וְעַֽל־ 9:מַחֲבַ֑ת 10:לַכֹּהֵ֛ן 11:הַמַּקְרִ֥יב 12:אֹתָ֖הּ 13:ל֥וֹ 14:תִֽהְיֶֽה׃
+EN: Likewise, every grain offering that is baked in#0 an oven or#0 cooked in#1 a#0 pan or#1 on a#1 griddle belongs to the priest who presents it,
+g 0 = Likewise, every
+g 1 = grain offering
+g 2 = that
+g 3 = is baked
+g 4 = in#0 an oven
+g 5 = or#0
+g 6 = cooked
+g 7 = in#1 a pan
+g 8 = or#1 on
+g 9 = a#1 griddle
+g 10 = to + the priest
+g 11 = who presents
+g 12 = it
+g 14 = belongs
+s 13 = The repeated dative referring to the priest is expressed once.
+
+@ 7:10
+HE: וְכָל־מִנְחָ֥ה בְלוּלָֽה־בַשֶּׁ֖מֶן וַחֲרֵבָ֑ה לְכָל־בְּנֵ֧י אַהֲרֹ֛ן תִּהְיֶ֖ה אִ֥ישׁ כְּאָחִֽיו׃
+TOK: 0:וְכָל־ 1:מִנְחָ֥ה 2:בְלוּלָֽה־ 3:בַשֶּׁ֖מֶן 4:וַחֲרֵבָ֑ה 5:לְכָל־ 6:בְּנֵ֧י 7:אַהֲרֹ֛ן 8:תִּהְיֶ֖ה 9:אִ֥ישׁ 10:כְּאָחִֽיו׃
+EN: and every grain offering, whether dry or mixed with oil, belongs equally to all the sons of Aaron.
+g 0 = and every
+g 1 = grain offering
+g 2 = mixed
+g 3 = with oil
+g 4 = dry + or
+g 5 = to + all
+g 6 = the sons
+g 7 = of Aaron
+g 8 = belongs
+g 9 10 = equally
+t whether = Supplied connector introducing the alternatives.
+
+@ 7:11
+HE: וְזֹ֥את תּוֹרַ֖ת זֶ֣בַח הַשְּׁלָמִ֑ים אֲשֶׁ֥ר יַקְרִ֖יב לַיהוָֽה׃
+TOK: 0:וְזֹ֥את 1:תּוֹרַ֖ת 2:זֶ֣בַח 3:הַשְּׁלָמִ֑ים 4:אֲשֶׁ֥ר 5:יַקְרִ֖יב 6:לַיהוָֽה׃
+EN: Now this is the#0 law of the#1 peace offering that one may present to the#2 LORD:
+g 0 = Now this
+g 1 = the#0 law
+g 2 3 = of the peace offering
+g 4 = that
+g 5 = one may present
+g 6 = to the LORD
+t is = Supplied copula introducing the law.
+
+@ 7:12
+HE: אִ֣ם עַל־תּוֹדָה֮ יַקְרִיבֶנּוּ֒ וְהִקְרִ֣יב׀ עַל־זֶ֣בַח הַתּוֹדָ֗ה חַלּ֤וֹת מַצּוֹת֙ בְּלוּלֹ֣ת בַּשֶּׁ֔מֶן וּרְקִיקֵ֥י מַצּ֖וֹת מְשֻׁחִ֣ים בַּשָּׁ֑מֶן וְסֹ֣לֶת מֻרְבֶּ֔כֶת חַלֹּ֖ת בְּלוּלֹ֥ת בַשָּֽׁמֶן׃
+TOK: 0:אִ֣ם 1:עַל־ 2:תּוֹדָה֮ 3:יַקְרִיבֶנּוּ֒ 4:וְהִקְרִ֣יב׀ 5:עַל־ 6:זֶ֣בַח 7:הַתּוֹדָ֗ה 8:חַלּ֤וֹת 9:מַצּוֹת֙ 10:בְּלוּלֹ֣ת 11:בַּשֶּׁ֔מֶן 12:וּרְקִיקֵ֥י 13:מַצּ֖וֹת 14:מְשֻׁחִ֣ים 15:בַּשָּׁ֑מֶן 16:וְסֹ֣לֶת 17:מֻרְבֶּ֔כֶת 18:חַלֹּ֖ת 19:בְּלוּלֹ֥ת 20:בַשָּֽׁמֶן׃
+EN: If he#0 offers it in thanksgiving#0, then along with#0 the sacrifice of#0 thanksgiving#1 he#1 shall offer unleavened#0 cakes#0 mixed#0 with#1 olive oil#0, unleavened#1 wafers coated with#2 oil#1, and well-kneaded cakes#1 of#1 fine flour mixed#1 with#3 oil#2.
+g 0 = If
+g 1 = in
+g 2 = thanksgiving#0
+g 3 = he#0 offers it
+g 4 = then + he#1 shall offer
+g 5 = along with
+g 6 = the sacrifice
+g 7 = of#0 thanksgiving
+g 8 = cakes#0
+g 9 = unleavened#0
+g 10 = mixed#0
+g 11 = with#1 olive oil
+g 12 = wafers
+g 13 = unleavened#1
+g 14 = coated
+g 15 = with#2 oil
+g 16 = and + of#1 fine flour
+g 17 = well-kneaded
+g 18 = cakes#1
+g 19 = mixed#1
+g 20 = with#3 oil
+
+@ 7:13
+HE: עַל־חַלֹּת֙ לֶ֣חֶם חָמֵ֔ץ יַקְרִ֖יב קָרְבָּנ֑וֹ עַל־זֶ֖בַח תּוֹדַ֥ת שְׁלָמָֽיו׃
+TOK: 0:עַל־ 1:חַלֹּת֙ 2:לֶ֣חֶם 3:חָמֵ֔ץ 4:יַקְרִ֖יב 5:קָרְבָּנ֑וֹ 6:עַל־ 7:זֶ֖בַח 8:תּוֹדַ֥ת 9:שְׁלָמָֽיו׃
+EN: Along with#0 his peace offering#0 of#0 thanksgiving he is to present an offering#1 with#1 cakes of#1 leavened bread.
+g 0 = with#1
+g 1 = cakes
+g 2 = of#1 + bread
+g 3 = leavened
+g 4 = he is to present
+g 5 = an offering
+g 6 = Along with
+g 7 9 = his peace offering
+g 8 = of#0 thanksgiving
+
+@ 7:14
+HE: וְהִקְרִ֨יב מִמֶּ֤נּוּ אֶחָד֙ מִכָּל־קָרְבָּ֔ן תְּרוּמָ֖ה לַיהוָ֑ה לַכֹּהֵ֗ן הַזֹּרֵ֛ק אֶת־דַּ֥ם הַשְּׁלָמִ֖ים ל֥וֹ יִהְיֶֽה׃
+TOK: 0:וְהִקְרִ֨יב 1:מִמֶּ֤נּוּ 2:אֶחָד֙ 3:מִכָּל־ 4:קָרְבָּ֔ן 5:תְּרוּמָ֖ה 6:לַיהוָ֑ה 7:לַכֹּהֵ֗ן 8:הַזֹּרֵ֛ק 9:אֶת־ 10:דַּ֥ם 11:הַשְּׁלָמִ֖ים 12:ל֥וֹ 13:יִהְיֶֽה׃
+EN: From the#0 cakes he must present one portion of#0 each offering#0 as a contribution to#0 the#1 LORD. It belongs to#1 the#2 priest who sprinkles the#3 blood of#1 the#4 peace offering#1.
+g 0 = he must present
+g 1 = From the cakes
+g 2 = one
+g 3 = of#0 each
+g 4 = offering#0
+g 5 = as a contribution
+g 6 = to#0 the LORD
+g 7 = the#2 priest
+g 8 = who sprinkles
+g 10 = the#3 blood
+g 11 = of#1 the peace offering
+g 12 = to#1
+g 13 = It belongs
+s 9 = The object marker has no English counterpart.
+t portion = Supplied unit after “one”.
+
+@ 7:15
+HE: וּבְשַׂ֗ר זֶ֚בַח תּוֹדַ֣ת שְׁלָמָ֔יו בְּי֥וֹם קָרְבָּנ֖וֹ יֵאָכֵ֑ל לֹֽא־יַנִּ֥יחַ מִמֶּ֖נּוּ עַד־בֹּֽקֶר׃
+TOK: 0:וּבְשַׂ֗ר 1:זֶ֚בַח 2:תּוֹדַ֣ת 3:שְׁלָמָ֔יו 4:בְּי֥וֹם 5:קָרְבָּנ֖וֹ 6:יֵאָכֵ֑ל 7:לֹֽא־ 8:יַנִּ֥יחַ 9:מִמֶּ֖נּוּ 10:עַד־ 11:בֹּֽקֶר׃
+EN: The meat of#0 the#0 sacrifice of#1 his peace offering of#2 thanksgiving must be#0 eaten on the#1 day he offers it#0; none of#3 it#1 may be#1 left until morning.
+g 0 = The meat
+g 1 = of#0 the sacrifice
+g 2 = of#2 thanksgiving
+g 3 = of#1 his peace offering
+g 4 = on the day
+g 5 = he offers it
+g 6 = must be eaten
+g 7 = none
+g 8 = may be left
+g 9 = of#3 it
+g 10 = until
+g 11 = morning
+
+@ 7:16
+HE: וְאִם־נֶ֣דֶר׀ א֣וֹ נְדָבָ֗ה זֶ֚בַח קָרְבָּנ֔וֹ בְּי֛וֹם הַקְרִיב֥וֹ אֶת־זִבְח֖וֹ יֵאָכֵ֑ל וּמִֽמָּחֳרָ֔ת וְהַנּוֹתָ֥ר מִמֶּ֖נּוּ יֵאָכֵֽל׃
+TOK: 0:וְאִם־ 1:נֶ֣דֶר׀ 2:א֣וֹ 3:נְדָבָ֗ה 4:זֶ֚בַח 5:קָרְבָּנ֔וֹ 6:בְּי֛וֹם 7:הַקְרִיב֥וֹ 8:אֶת־ 9:זִבְח֖וֹ 10:יֵאָכֵ֑ל 11:וּמִֽמָּחֳרָ֔ת 12:וְהַנּוֹתָ֥ר 13:מִמֶּ֖נּוּ 14:יֵאָכֵֽל׃
+EN: If, however, the#0 sacrifice#0 he#0 offers is a#0 vow or a#1 freewill offering, it shall be#0 eaten#0 on#0 the#1 day#0 he#1 presents his sacrifice#1, but the#2 remainder may be#1 eaten#1 on#1 the#3 next day#1.
+g 0 = If, however
+g 1 = a#0 vow
+g 2 = or
+g 3 = a#1 freewill offering
+g 4 = the#0 sacrifice
+g 5 = he#0 offers
+g 6 = on#0 the day
+g 7 = he#1 presents
+g 9 = his sacrifice
+g 10 = it shall be eaten
+g 11 = on#1 the next day
+g 12 = but the remainder
+g 14 = may be eaten
+s 8 = The object marker has no English counterpart.
+s 13 = “Of it” is implicit in “the remainder”.
+t is = Supplied copula in the condition about the vow or freewill offering.
+
+@ 7:17
+HE: וְהַנּוֹתָ֖ר מִבְּשַׂ֣ר הַזָּ֑בַח בַּיּוֹם֙ הַשְּׁלִישִׁ֔י בָּאֵ֖שׁ יִשָּׂרֵֽף׃
+TOK: 0:וְהַנּוֹתָ֖ר 1:מִבְּשַׂ֣ר 2:הַזָּ֑בַח 3:בַּיּוֹם֙ 4:הַשְּׁלִישִׁ֔י 5:בָּאֵ֖שׁ 6:יִשָּׂרֵֽף׃
+EN: But any meat of the#0 sacrifice remaining until the#1 third day must be burned up.
+g 0 = But + remaining
+g 1 = any meat
+g 2 = of the sacrifice
+g 3 = until + day
+g 4 = the#1 third
+g 5 6 = must be burned up
+
+@ 7:18
+HE: וְאִ֣ם הֵאָכֹ֣ל יֵ֠אָכֵל מִבְּשַׂר־זֶ֨בַח שְׁלָמָ֜יו בַּיּ֣וֹם הַשְּׁלִישִׁי֮ לֹ֣א יֵרָצֶה֒ הַמַּקְרִ֣יב אֹת֗וֹ לֹ֧א יֵחָשֵׁ֛ב ל֖וֹ פִּגּ֣וּל יִהְיֶ֑ה וְהַנֶּ֛פֶשׁ הָאֹכֶ֥לֶת מִמֶּ֖נּוּ עֲוֺנָ֥הּ תִּשָּֽׂא׃
+TOK: 0:וְאִ֣ם 1:הֵאָכֹ֣ל 2:יֵ֠אָכֵל 3:מִבְּשַׂר־ 4:זֶ֨בַח 5:שְׁלָמָ֜יו 6:בַּיּ֣וֹם 7:הַשְּׁלִישִׁי֮ 8:לֹ֣א 9:יֵרָצֶה֒ 10:הַמַּקְרִ֣יב 11:אֹת֗וֹ 12:לֹ֧א 13:יֵחָשֵׁ֛ב 14:ל֖וֹ 15:פִּגּ֣וּל 16:יִהְיֶ֑ה 17:וְהַנֶּ֛פֶשׁ 18:הָאֹכֶ֥לֶת 19:מִמֶּ֖נּוּ 20:עֲוֺנָ֥הּ 21:תִּשָּֽׂא׃
+EN: If any of#0 the#0 meat from his#0 peace offering is eaten on the#1 third day, it#0 will#0 not#0 be#0 accepted. It will#1 not#1 be#1 credited to the#2 one#0 who#0 presented it#1; it#2 shall#0 be#2 an abomination, and the#3 one#1 who#1 eats of#1 it#3 shall#1 bear his#1 iniquity.
+g 0 = If
+g 2 = is eaten
+g 3 = any of the meat
+g 4 5 = from his peace offering
+g 6 = on + day
+g 7 = the#1 third
+g 8 = not#0
+g 9 = it will + be accepted
+g 10 = the#2 one who presented
+g 11 = it#1
+g 12 = not#1
+g 13 = It will + be credited
+g 14 = to
+g 15 = an abomination
+g 16 = it#2 shall be
+g 17 = and the one
+g 18 = who#1 eats
+g 19 = of#1 it
+g 20 = his#1 iniquity
+g 21 = shall#1 bear
+s 1 = The Hebrew verbal reinforcement is implicit in the condition built around “is eaten”.
+
+@ 7:19
+HE: וְהַבָּשָׂ֞ר אֲשֶׁר־יִגַּ֤ע בְּכָל־טָמֵא֙ לֹ֣א יֵֽאָכֵ֔ל בָּאֵ֖שׁ יִשָּׂרֵ֑ף וְהַ֨בָּשָׂ֔ר כָּל־טָה֖וֹר יֹאכַ֥ל בָּשָֽׂר׃
+TOK: 0:וְהַבָּשָׂ֞ר 1:אֲשֶׁר־ 2:יִגַּ֤ע 3:בְּכָל־ 4:טָמֵא֙ 5:לֹ֣א 6:יֵֽאָכֵ֔ל 7:בָּאֵ֖שׁ 8:יִשָּׂרֵ֑ף 9:וְהַ֨בָּשָׂ֔ר 10:כָּל־ 11:טָה֖וֹר 12:יֹאכַ֥ל 13:בָּשָֽׂר׃
+EN: Meat that touches anything unclean must not be#0 eaten; it#0 is#0 to be#1 burned up. As for any other meat, anyone who is#1 ceremonially clean may eat it#1.
+g 0 = Meat
+g 1 = that
+g 2 = touches
+g 3 = anything
+g 4 = unclean
+g 5 = not
+g 6 = must + be#0 eaten
+g 7 8 = it#0 is to be burned up
+g 9 = As for + meat
+g 10 = anyone
+g 11 = ceremonially clean
+g 12 = may eat
+g 13 = it#1
+t any other = Supplied description distinguishing the unaffected meat.
+t who is = Supplied relative and copula describing the person as clean.
+
+@ 7:20
+HE: וְהַנֶּ֜פֶשׁ אֲשֶׁר־תֹּאכַ֣ל בָּשָׂ֗ר מִזֶּ֤בַח הַשְּׁלָמִים֙ אֲשֶׁ֣ר לַיהוָ֔ה וְטֻמְאָת֖וֹ עָלָ֑יו וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵעַמֶּֽיהָ׃
+TOK: 0:וְהַנֶּ֜פֶשׁ 1:אֲשֶׁר־ 2:תֹּאכַ֣ל 3:בָּשָׂ֗ר 4:מִזֶּ֤בַח 5:הַשְּׁלָמִים֙ 6:אֲשֶׁ֣ר 7:לַיהוָ֔ה 8:וְטֻמְאָת֖וֹ 9:עָלָ֑יו 10:וְנִכְרְתָ֛ה 11:הַנֶּ֥פֶשׁ 12:הַהִ֖וא 13:מֵעַמֶּֽיהָ׃
+EN: But if anyone who is unclean eats meat from#0 the#0 peace offering that#0 belongs to the#1 LORD, that#1 person must be cut off from#1 his people.
+g 0 = But if anyone
+g 1 = who
+g 2 = eats
+g 3 = meat
+g 4 5 = from#0 the peace offering
+g 6 = that#0
+g 7 = belongs to the LORD
+g 8 9 = is unclean
+g 10 = must be cut off
+g 11 = person
+g 12 = that#1
+g 13 = from#1 his people
+
+@ 7:21
+HE: וְנֶ֜פֶשׁ כִּֽי־תִגַּ֣ע בְּכָל־טָמֵ֗א בְּטֻמְאַ֤ת אָדָם֙ א֣וֹ׀ בִּבְהֵמָ֣ה טְמֵאָ֗ה א֚וֹ בְּכָל־שֶׁ֣קֶץ טָמֵ֔א וְאָכַ֛ל מִבְּשַׂר־זֶ֥בַח הַשְּׁלָמִ֖ים אֲשֶׁ֣ר לַיהוָ֑ה וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵעַמֶּֽיהָ׃
+TOK: 0:וְנֶ֜פֶשׁ 1:כִּֽי־ 2:תִגַּ֣ע 3:בְּכָל־ 4:טָמֵ֗א 5:בְּטֻמְאַ֤ת 6:אָדָם֙ 7:א֣וֹ׀ 8:בִּבְהֵמָ֣ה 9:טְמֵאָ֗ה 10:א֚וֹ 11:בְּכָל־ 12:שֶׁ֣קֶץ 13:טָמֵ֔א 14:וְאָכַ֛ל 15:מִבְּשַׂר־ 16:זֶ֥בַח 17:הַשְּׁלָמִ֖ים 18:אֲשֶׁ֣ר 19:לַיהוָ֑ה 20:וְנִכְרְתָ֛ה 21:הַנֶּ֥פֶשׁ 22:הַהִ֖וא 23:מֵעַמֶּֽיהָ׃
+EN: If one touches anything unclean#0, whether human uncleanness, an unclean#1 animal, or any#0 unclean#2, detestable thing, and then eats any#1 of#0 the#0 meat of#1 the#1 peace offering that#0 belongs to the#2 LORD, that#1 person must be cut off from his people.”
+g 0 = one
+g 1 = If
+g 2 = touches
+g 3 = anything
+g 4 = unclean#0
+g 5 = uncleanness
+g 6 = human
+g 7 = whether
+g 8 = animal
+g 9 = an unclean
+g 10 = or
+g 11 = any#0
+g 12 = detestable thing
+g 13 = unclean#2
+g 14 = and then eats
+g 15 = any#1 of the meat
+g 16 17 = of#1 the peace offering
+g 18 = that#0
+g 19 = belongs to the LORD
+g 20 = must be cut off
+g 21 = person
+g 22 = that#1
+g 23 = from his people
+
+@ 7:22
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the beginning of the quotation.
+
+@ 7:23
+HE: דַּבֵּ֛ר אֶל־בְּנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר כָּל־חֵ֜לֶב שׁ֥וֹר וְכֶ֛שֶׂב וָעֵ֖ז לֹ֥א תֹאכֵֽלוּ׃
+TOK: 0:דַּבֵּ֛ר 1:אֶל־ 2:בְּנֵ֥י 3:יִשְׂרָאֵ֖ל 4:לֵאמֹ֑ר 5:כָּל־ 6:חֵ֜לֶב 7:שׁ֥וֹר 8:וְכֶ֛שֶׂב 9:וָעֵ֖ז 10:לֹ֥א 11:תֹאכֵֽלוּ׃
+EN: “Speak to#0 the#0 Israelites and say, ‘You are not to#1 eat any of#0 the#1 fat of#1 an ox, a#0 sheep, or a#1 goat.
+g 0 = Speak
+g 1 = to#0
+g 2 3 = the#0 Israelites
+g 4 = say
+g 5 = any
+g 6 = of#0 the fat
+g 7 = of#1 an ox
+g 8 = a#0 sheep
+g 9 = or a goat
+g 10 = not
+g 11 = You are + to#1 eat
+t and = Supplied connective before the speech formula.
+
+@ 7:24
+HE: וְחֵ֤לֶב נְבֵלָה֙ וְחֵ֣לֶב טְרֵפָ֔ה יֵעָשֶׂ֖ה לְכָל־מְלָאכָ֑ה וְאָכֹ֖ל לֹ֥א תֹאכְלֻֽהוּ׃
+TOK: 0:וְחֵ֤לֶב 1:נְבֵלָה֙ 2:וְחֵ֣לֶב 3:טְרֵפָ֔ה 4:יֵעָשֶׂ֖ה 5:לְכָל־ 6:מְלָאכָ֑ה 7:וְאָכֹ֖ל 8:לֹ֥א 9:תֹאכְלֻֽהוּ׃
+EN: The fat of an animal found dead or mauled by wild beasts may be used for any other purpose, but you must not eat it.
+g 0 = The fat
+g 1 = of an animal found dead
+g 2 = or
+g 3 = mauled by wild beasts
+g 4 = may be used
+g 5 = for any
+g 6 = purpose
+g 7 = but
+g 8 = not
+g 9 = you must + eat it
+t other = Supplied adjective distinguishing the permitted use from eating.
+
+@ 7:25
+HE: כִּ֚י כָּל־אֹכֵ֣ל חֵ֔לֶב מִן־הַ֙בְּהֵמָ֔ה אֲשֶׁ֨ר יַקְרִ֥יב מִמֶּ֛נָּה אִשֶּׁ֖ה לַיהוָ֑ה וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הָאֹכֶ֖לֶת מֵֽעַמֶּֽיהָ׃
+TOK: 0:כִּ֚י 1:כָּל־ 2:אֹכֵ֣ל 3:חֵ֔לֶב 4:מִן־ 5:הַ֙בְּהֵמָ֔ה 6:אֲשֶׁ֨ר 7:יַקְרִ֥יב 8:מִמֶּ֛נָּה 9:אִשֶּׁ֖ה 10:לַיהוָ֑ה 11:וְנִכְרְתָ֛ה 12:הַנֶּ֥פֶשׁ 13:הָאֹכֶ֖לֶת 14:מֵֽעַמֶּֽיהָ׃
+EN: If anyone eats#0 the#0 fat of an#0 animal from#0 which an#1 offering made by fire may be#0 presented to the#1 LORD, the#2 one who eats#1 it must be#1 cut off from#1 his people.
+g 0 = If
+g 1 = anyone
+g 2 = eats#0
+g 3 = the#0 fat
+g 4 = of
+g 5 = an#0 animal
+g 6 = which
+g 7 = may be presented
+g 8 = from#0
+g 9 = an#1 offering made by fire
+g 10 = to the LORD
+g 11 = must be cut off
+g 12 = the#2 one
+g 13 = who eats it
+g 14 = from#1 his people
+
+@ 7:26
+HE: וְכָל־דָּם֙ לֹ֣א תֹאכְל֔וּ בְּכֹ֖ל מוֹשְׁבֹתֵיכֶ֑ם לָע֖וֹף וְלַבְּהֵמָֽה׃
+TOK: 0:וְכָל־ 1:דָּם֙ 2:לֹ֣א 3:תֹאכְל֔וּ 4:בְּכֹ֖ל 5:מוֹשְׁבֹתֵיכֶ֑ם 6:לָע֖וֹף 7:וְלַבְּהֵמָֽה׃
+EN: You must not eat the blood of#0 any#0 bird or animal in any#1 of#1 your dwellings.
+g 0 = any#0
+g 1 = the blood
+g 2 = not
+g 3 = You must + eat
+g 4 = in any
+g 5 = of#1 your dwellings
+g 6 = of#0 + bird
+g 7 = or animal
+
+@ 7:27
+HE: כָּל־נֶ֖פֶשׁ אֲשֶׁר־תֹּאכַ֣ל כָּל־דָּ֑ם וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מֵֽעַמֶּֽיהָ׃
+TOK: 0:כָּל־ 1:נֶ֖פֶשׁ 2:אֲשֶׁר־ 3:תֹּאכַ֣ל 4:כָּל־ 5:דָּ֑ם 6:וְנִכְרְתָ֛ה 7:הַנֶּ֥פֶשׁ 8:הַהִ֖וא 9:מֵֽעַמֶּֽיהָ׃
+EN: If anyone eats blood, that person must be cut off from his people.’”
+g 0 1 = anyone
+g 2 = If
+g 3 = eats
+g 5 = blood
+g 6 = must be cut off
+g 7 = person
+g 8 = that
+g 9 = from his people
+s 4 = The distributive “any” is implicit in “eats blood”.
+
+@ 7:28
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the beginning of the quotation.
+
+@ 7:29
+HE: דַּבֵּ֛ר אֶל־בְּנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר הַמַּקְרִ֞יב אֶת־זֶ֤בַח שְׁלָמָיו֙ לַיהוָ֔ה יָבִ֧יא אֶת־קָרְבָּנ֛וֹ לַיהוָ֖ה מִזֶּ֥בַח שְׁלָמָֽיו׃
+TOK: 0:דַּבֵּ֛ר 1:אֶל־ 2:בְּנֵ֥י 3:יִשְׂרָאֵ֖ל 4:לֵאמֹ֑ר 5:הַמַּקְרִ֞יב 6:אֶת־ 7:זֶ֤בַח 8:שְׁלָמָיו֙ 9:לַיהוָ֔ה 10:יָבִ֧יא 11:אֶת־ 12:קָרְבָּנ֛וֹ 13:לַיהוָ֖ה 14:מִזֶּ֥בַח 15:שְׁלָמָֽיו׃
+EN: “Speak to#0 the#0 Israelites and say, ‘Anyone who presents a peace offering to#1 the#1 LORD#0 must bring it as his sacrifice to#2 the#2 LORD#1.
+g 0 = Speak
+g 1 = to#0
+g 2 3 = the#0 Israelites
+g 4 = say
+g 5 = Anyone who presents
+g 7 8 = a peace offering
+g 9 = to#1 the LORD
+g 10 = must bring
+g 12 = it as his sacrifice
+g 13 = to#2 the LORD
+s 6 11 = The object markers have no English counterpart.
+s 14 15 = The repeated description of the peace offering is implicit in referring to it as “his sacrifice”.
+t and = Supplied connective before the speech formula.
+
+@ 7:30
+HE: יָדָ֣יו תְּבִיאֶ֔ינָה אֵ֖ת אִשֵּׁ֣י יְהוָ֑ה אֶת־הַחֵ֤לֶב עַל־הֶֽחָזֶה֙ יְבִיאֶ֔נּוּ אֵ֣ת הֶחָזֶ֗ה לְהָנִ֥יף אֹת֛וֹ תְּנוּפָ֖ה לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:יָדָ֣יו 1:תְּבִיאֶ֔ינָה 2:אֵ֖ת 3:אִשֵּׁ֣י 4:יְהוָ֑ה 5:אֶת־ 6:הַחֵ֤לֶב 7:עַל־ 8:הֶֽחָזֶה֙ 9:יְבִיאֶ֔נּוּ 10:אֵ֣ת 11:הֶחָזֶ֗ה 12:לְהָנִ֥יף 13:אֹת֛וֹ 14:תְּנוּפָ֖ה 15:לִפְנֵ֥י 16:יְהוָֽה׃
+EN: With his own hands he#0 is to#0 bring#0 the#0 offerings made by fire to#1 the#1 LORD#0; he#1 shall bring#1 the#2 fat, together with the#3 breast#0, and wave#0 the#4 breast#1 as a wave#1 offering before the#5 LORD#1.
+g 0 = With his own hands
+g 1 = he#0 is to bring
+g 3 = the#0 offerings made by fire
+g 4 = to#1 the LORD
+g 6 = the#2 fat
+g 7 = together with
+g 8 = the#3 breast
+g 9 = he#1 shall bring
+g 11 = the#4 breast
+g 12 = and wave
+g 14 = as a wave offering
+g 15 = before
+g 16 = the#5 LORD
+s 2 5 10 = The object markers have no English counterpart.
+s 13 = The repeated object pronoun is implicit in “wave the breast”.
+
+@ 7:31
+HE: וְהִקְטִ֧יר הַכֹּהֵ֛ן אֶת־הַחֵ֖לֶב הַמִּזְבֵּ֑חָה וְהָיָה֙ הֶֽחָזֶ֔ה לְאַהֲרֹ֖ן וּלְבָנָֽיו׃
+TOK: 0:וְהִקְטִ֧יר 1:הַכֹּהֵ֛ן 2:אֶת־ 3:הַחֵ֖לֶב 4:הַמִּזְבֵּ֑חָה 5:וְהָיָה֙ 6:הֶֽחָזֶ֔ה 7:לְאַהֲרֹ֖ן 8:וּלְבָנָֽיו׃
+EN: The priest is to#0 burn the#0 fat on the#1 altar, but the#2 breast belongs to#1 Aaron and his sons.
+g 0 = is to burn
+g 1 = The priest
+g 3 = the#0 fat
+g 4 = on the altar
+g 5 = but + belongs
+g 6 = the#2 breast
+g 7 = to#1 Aaron
+g 8 = and his sons
+s 2 = The object marker has no English counterpart.
+
+@ 7:32
+HE: וְאֵת֙ שׁ֣וֹק הַיָּמִ֔ין תִּתְּנ֥וּ תְרוּמָ֖ה לַכֹּהֵ֑ן מִזִּבְחֵ֖י שַׁלְמֵיכֶֽם׃
+TOK: 0:וְאֵת֙ 1:שׁ֣וֹק 2:הַיָּמִ֔ין 3:תִּתְּנ֥וּ 4:תְרוּמָ֖ה 5:לַכֹּהֵ֑ן 6:מִזִּבְחֵ֖י 7:שַׁלְמֵיכֶֽם׃
+EN: And you are to#0 give the#0 right thigh to#1 the#1 priest as a contribution from your peace offering.
+g 0 = And
+g 1 = thigh
+g 2 = the#0 right
+g 3 = you are to give
+g 4 = as a contribution
+g 5 = to#1 the priest
+g 6 7 = from your peace offering
+
+@ 7:33
+HE: הַמַּקְרִ֞יב אֶת־דַּ֧ם הַשְּׁלָמִ֛ים וְאֶת־הַחֵ֖לֶב מִבְּנֵ֣י אַהֲרֹ֑ן ל֧וֹ תִהְיֶ֛ה שׁ֥וֹק הַיָּמִ֖ין לְמָנָֽה׃
+TOK: 0:הַמַּקְרִ֞יב 1:אֶת־ 2:דַּ֧ם 3:הַשְּׁלָמִ֛ים 4:וְאֶת־ 5:הַחֵ֖לֶב 6:מִבְּנֵ֣י 7:אַהֲרֹ֑ן 8:ל֧וֹ 9:תִהְיֶ֛ה 10:שׁ֥וֹק 11:הַיָּמִ֖ין 12:לְמָנָֽה׃
+EN: The son of#0 Aaron who presents the#0 blood and fat of#1 the#1 peace offering shall have the#2 right thigh as a portion.
+g 0 = who presents
+g 2 = the#0 blood
+g 3 = of#1 the peace offering
+g 4 = and
+g 5 = fat
+g 6 = The son
+g 7 = of#0 Aaron
+g 9 = shall have
+g 10 = thigh
+g 11 = the#2 right
+g 12 = as a portion
+s 1 = The object marker has no English counterpart.
+s 8 = The beneficiary of the Hebrew possessive is expressed as the subject of “shall have”.
+
+@ 7:34
+HE: כִּי֩ אֶת־חֲזֵ֨ה הַתְּנוּפָ֜ה וְאֵ֣ת׀ שׁ֣וֹק הַתְּרוּמָ֗ה לָקַ֙חְתִּי֙ מֵאֵ֣ת בְּנֵֽי־יִשְׂרָאֵ֔ל מִזִּבְחֵ֖י שַׁלְמֵיהֶ֑ם וָאֶתֵּ֣ן אֹ֠תָם לְאַהֲרֹ֨ן הַכֹּהֵ֤ן וּלְבָנָיו֙ לְחָק־עוֹלָ֔ם מֵאֵ֖ת בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:כִּי֩ 1:אֶת־ 2:חֲזֵ֨ה 3:הַתְּנוּפָ֜ה 4:וְאֵ֣ת׀ 5:שׁ֣וֹק 6:הַתְּרוּמָ֗ה 7:לָקַ֙חְתִּי֙ 8:מֵאֵ֣ת 9:בְּנֵֽי־ 10:יִשְׂרָאֵ֔ל 11:מִזִּבְחֵ֖י 12:שַׁלְמֵיהֶ֑ם 13:וָאֶתֵּ֣ן 14:אֹ֠תָם 15:לְאַהֲרֹ֨ן 16:הַכֹּהֵ֤ן 17:וּלְבָנָיו֙ 18:לְחָק־ 19:עוֹלָ֔ם 20:מֵאֵ֖ת 21:בְּנֵ֥י 22:יִשְׂרָאֵֽל׃
+EN: I#0 have#0 taken from#0 the#0 sons#0 of#0 Israel#0 the#1 breast of#1 the#2 wave offering and#0 the#3 thigh of#2 the#4 contribution of#3 their peace offerings, and#1 I#1 have#1 given them to Aaron the#5 priest and#2 his sons#1 as a permanent portion from#1 the#6 sons#2 of#4 Israel#1.’”
+g 2 = the#1 breast
+g 3 = of#1 the wave offering
+g 4 = and#0
+g 5 = the#3 thigh
+g 6 = of#2 the contribution
+g 7 = I#0 have taken
+g 8 = from#0
+g 9 = the#0 sons
+g 10 = of#0 Israel
+g 11 12 = of#3 their peace offerings
+g 13 = and#1 I have given
+g 14 = them
+g 15 = to Aaron
+g 16 = the#5 priest
+g 17 = and#2 his sons
+g 18 = as a + portion
+g 19 = permanent
+g 20 = from#1
+g 21 = the#6 sons
+g 22 = of#4 Israel
+s 0 = The Hebrew explanatory conjunction is unexpressed.
+s 1 = The object marker has no English counterpart.
+
+@ 7:35
+HE: זֹ֣את מִשְׁחַ֤ת אַהֲרֹן֙ וּמִשְׁחַ֣ת בָּנָ֔יו מֵאִשֵּׁ֖י יְהוָ֑ה בְּיוֹם֙ הִקְרִ֣יב אֹתָ֔ם לְכַהֵ֖ן לַיהוָֽה׃
+TOK: 0:זֹ֣את 1:מִשְׁחַ֤ת 2:אַהֲרֹן֙ 3:וּמִשְׁחַ֣ת 4:בָּנָ֔יו 5:מֵאִשֵּׁ֖י 6:יְהוָ֑ה 7:בְּיוֹם֙ 8:הִקְרִ֣יב 9:אֹתָ֔ם 10:לְכַהֵ֖ן 11:לַיהוָֽה׃
+EN: This is the#0 portion of the#1 offerings made by fire to#0 the#2 LORD#0 for Aaron and his sons since the#3 day they were presented to#1 serve the#4 LORD#1 as priests.
+g 0 = This
+g 1 = the#0 portion
+g 2 = for Aaron
+g 3 = and
+g 4 = his sons
+g 5 = of the offerings made by fire
+g 6 = to#0 the LORD
+g 7 = since the day
+g 8 = were presented
+g 9 = they
+g 10 = to#1 serve + as priests
+g 11 = the#4 LORD
+t is = Supplied copula introducing the portion.
+
+@ 7:36
+HE: אֲשֶׁר֩ צִוָּ֨ה יְהוָ֜ה לָתֵ֣ת לָהֶ֗ם בְּיוֹם֙ מָשְׁח֣וֹ אֹתָ֔ם מֵאֵ֖ת בְּנֵ֣י יִשְׂרָאֵ֑ל חֻקַּ֥ת עוֹלָ֖ם לְדֹרֹתָֽם׃
+TOK: 0:אֲשֶׁר֩ 1:צִוָּ֨ה 2:יְהוָ֜ה 3:לָתֵ֣ת 4:לָהֶ֗ם 5:בְּיוֹם֙ 6:מָשְׁח֣וֹ 7:אֹתָ֔ם 8:מֵאֵ֖ת 9:בְּנֵ֣י 10:יִשְׂרָאֵ֑ל 11:חֻקַּ֥ת 12:עוֹלָ֖ם 13:לְדֹרֹתָֽם׃
+EN: On the#0 day they were anointed, the#1 LORD commanded that this be given them by the#2 sons of Israel. It is a permanent portion for the#3 generations to come.
+g 0 = this
+g 1 = commanded that
+g 2 = the#1 LORD
+g 3 = be given
+g 4 = them
+g 5 = On the day
+g 6 = were anointed
+g 7 = they
+g 8 = by
+g 9 = the#2 sons
+g 10 = of Israel
+g 11 = portion
+g 12 = a permanent
+g 13 = for the generations to come
+t It is = Supplied subject and copula introducing the permanent portion.
+
+@ 7:37
+HE: זֹ֣את הַתּוֹרָ֗ה לָֽעֹלָה֙ לַמִּנְחָ֔ה וְלַֽחַטָּ֖את וְלָאָשָׁ֑ם וְלַ֨מִּלּוּאִ֔ים וּלְזֶ֖בַח הַשְּׁלָמִֽים׃
+TOK: 0:זֹ֣את 1:הַתּוֹרָ֗ה 2:לָֽעֹלָה֙ 3:לַמִּנְחָ֔ה 4:וְלַֽחַטָּ֖את 5:וְלָאָשָׁ֑ם 6:וְלַ֨מִּלּוּאִ֔ים 7:וּלְזֶ֖בַח 8:הַשְּׁלָמִֽים׃
+EN: This is the#0 law of the#1 burnt offering#0, the#2 grain offering#1, the#3 sin offering#2, the#4 guilt offering#3, the#5 ordination offering#4, and the#6 peace offering#5,
+g 0 = This
+g 1 = the#0 law
+g 2 = of the burnt offering
+g 3 = the#2 grain offering
+g 4 = the#3 sin offering
+g 5 = the#4 guilt offering
+g 6 = the#5 ordination offering
+g 7 8 = and the peace offering
+t is = Supplied copula introducing the law.
+
+@ 7:38
+HE: אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֶת־מֹשֶׁ֖ה בְּהַ֣ר סִינָ֑י בְּי֨וֹם צַוֺּת֜וֹ אֶת־בְּנֵ֣י יִשְׂרָאֵ֗ל לְהַקְרִ֧יב אֶת־קָרְבְּנֵיהֶ֛ם לַיהוָ֖ה בְּמִדְבַּ֥ר סִינָֽי׃
+TOK: 0:אֲשֶׁ֨ר 1:צִוָּ֧ה 2:יְהוָ֛ה 3:אֶת־ 4:מֹשֶׁ֖ה 5:בְּהַ֣ר 6:סִינָ֑י 7:בְּי֨וֹם 8:צַוֺּת֜וֹ 9:אֶת־ 10:בְּנֵ֣י 11:יִשְׂרָאֵ֗ל 12:לְהַקְרִ֧יב 13:אֶת־ 14:קָרְבְּנֵיהֶ֛ם 15:לַיהוָ֖ה 16:בְּמִדְבַּ֥ר 17:סִינָֽי׃
+EN: which the#0 LORD#0 gave Moses on#0 Mount Sinai#0 on#1 the#1 day He commanded the#2 Israelites to#0 present their offerings to#1 the#3 LORD#1 in the#4 Wilderness of Sinai#1.
+g 0 = which
+g 1 = gave
+g 2 = the#0 LORD
+g 4 = Moses
+g 5 6 = on#0 Mount Sinai
+g 7 = on#1 the day
+g 8 = He commanded
+g 10 11 = the#2 Israelites
+g 12 = to#0 present
+g 14 = their offerings
+g 15 = to#1 the LORD
+g 16 17 = in the Wilderness of Sinai
+s 3 9 13 = The object markers have no English counterpart.

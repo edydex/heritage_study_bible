@@ -1,0 +1,553 @@
+# Old Testament BSB review: Exodus 22
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 22:1
+HE: כִּ֤י יִגְנֹֽב־אִישׁ֙ שׁ֣וֹר אוֹ־שֶׂ֔ה וּטְבָח֖וֹ א֣וֹ מְכָר֑וֹ חֲמִשָּׁ֣ה בָקָ֗ר יְשַׁלֵּם֙ תַּ֣חַת הַשּׁ֔וֹר וְאַרְבַּע־צֹ֖אן תַּ֥חַת הַשֶּֽׂה׃
+TOK: 0:כִּ֤י 1:יִגְנֹֽב־ 2:אִישׁ֙ 3:שׁ֣וֹר 4:אוֹ־ 5:שֶׂ֔ה 6:וּטְבָח֖וֹ 7:א֣וֹ 8:מְכָר֑וֹ 9:חֲמִשָּׁ֣ה 10:בָקָ֗ר 11:יְשַׁלֵּם֙ 12:תַּ֣חַת 13:הַשּׁ֔וֹר 14:וְאַרְבַּע־ 15:צֹ֖אן 16:תַּ֥חַת 17:הַשֶּֽׂה׃
+EN: “If a#0 man steals an#0 ox#0 or#0 a#1 sheep#0 and#0 slaughters or#1 sells it, he must repay five oxen for#0 an#1 ox#1 and#1 four sheep#1 for#1 a#2 sheep#2.
+g 0 = If
+g 1 = steals
+g 2 = a#0 man
+g 3 = an#0 ox
+g 4 = or#0
+g 5 = a#1 sheep
+g 6 = and#0 slaughters
+g 7 = or#1
+g 8 = sells it
+g 9 = five
+g 10 = oxen
+g 11 = he must repay
+g 12 = for#0
+g 13 = an#1 ox
+g 14 = and#1 four
+g 15 = sheep#1
+g 16 = for#1
+g 17 = a#2 sheep
+
+@ 22:2
+HE: אִם־בַּמַּחְתֶּ֛רֶת יִמָּצֵ֥א הַגַּנָּ֖ב וְהֻכָּ֣ה וָמֵ֑ת אֵ֥ין ל֖וֹ דָּמִֽים׃
+TOK: 0:אִם־ 1:בַּמַּחְתֶּ֛רֶת 2:יִמָּצֵ֥א 3:הַגַּנָּ֖ב 4:וְהֻכָּ֣ה 5:וָמֵ֑ת 6:אֵ֥ין 7:ל֖וֹ 8:דָּמִֽים׃
+EN: If a thief is#0 caught breaking in and is#1 beaten to death, no one shall be guilty of bloodshed.
+g 0 = If
+g 1 = breaking in
+g 2 = is#0 caught
+g 3 = a thief
+g 4 = and is beaten
+g 5 = to death
+g 6 = no one
+g 7 8 = shall be guilty of bloodshed
+
+@ 22:3
+HE: אִם־זָרְחָ֥ה הַשֶּׁ֛מֶשׁ עָלָ֖יו דָּמִ֣ים ל֑וֹ שַׁלֵּ֣ם יְשַׁלֵּ֔ם אִם־אֵ֣ין ל֔וֹ וְנִמְכַּ֖ר בִּגְנֵבָתֽוֹ׃
+TOK: 0:אִם־ 1:זָרְחָ֥ה 2:הַשֶּׁ֛מֶשׁ 3:עָלָ֖יו 4:דָּמִ֣ים 5:ל֑וֹ 6:שַׁלֵּ֣ם 7:יְשַׁלֵּ֔ם 8:אִם־ 9:אֵ֣ין 10:ל֔וֹ 11:וְנִמְכַּ֖ר 12:בִּגְנֵבָתֽוֹ׃
+EN: But if#0 it happens after sunrise, there is guilt for#0 his#0 bloodshed.  A thief must make full restitution; if#1 he#0 has nothing, he#1 himself shall be sold for#1 his#1 theft.
+g 0 = if#0
+g 1 2 = after sunrise
+g 4 5 = there is guilt for his bloodshed // The clause as a whole assigns bloodguilt to a person and BSB frames it as guilt for the victim's bloodshed.
+g 6 7 = must make full restitution
+g 8 = if#1
+g 9 = nothing
+g 10 = he#0 has
+g 11 = he#1 + shall be sold
+g 12 = for#1 his theft
+s 3 = The source has the sun rise upon him without a separate English phrase.
+t But = English contrasts this case with the prior verse.
+t it happens = English supplies a separate introductory predicate.
+t A thief = English names the person represented by the finite verb's third-person ending.
+t himself = English adds emphasis to the subject.
+
+@ 22:4
+HE: אִֽם־הִמָּצֵא֩ תִמָּצֵ֨א בְיָד֜וֹ הַגְּנֵבָ֗ה מִשּׁ֧וֹר עַד־חֲמ֛וֹר עַד־שֶׂ֖ה חַיִּ֑ים שְׁנַ֖יִם יְשַׁלֵּֽם׃
+TOK: 0:אִֽם־ 1:הִמָּצֵא֩ 2:תִמָּצֵ֨א 3:בְיָד֜וֹ 4:הַגְּנֵבָ֗ה 5:מִשּׁ֧וֹר 6:עַד־ 7:חֲמ֛וֹר 8:עַד־ 9:שֶׂ֖ה 10:חַיִּ֑ים 11:שְׁנַ֖יִם 12:יְשַׁלֵּֽם׃
+EN: If what was stolen is actually found alive in his possession—whether ox or#0 donkey or#1 sheep—he must pay back double.
+g 0 = If
+g 1 2 = is actually found
+g 3 = in his possession
+g 4 = what was stolen
+g 5 = whether ox
+g 6 = or#0
+g 7 = donkey
+g 8 = or#1
+g 9 = sheep
+g 10 = alive
+g 11 = double
+g 12 = he must pay back
+
+@ 22:5
+HE: כִּ֤י יַבְעֶר־אִישׁ֙ שָׂדֶ֣ה אוֹ־כֶ֔רֶם וְשִׁלַּח֙ אֶת־בעירה וּבִעֵ֖ר בִּשְׂדֵ֣ה אַחֵ֑ר מֵיטַ֥ב שָׂדֵ֛הוּ וּמֵיטַ֥ב כַּרְמ֖וֹ יְשַׁלֵּֽם
+TOK: 0:כִּ֤י 1:יַבְעֶר־ 2:אִישׁ֙ 3:שָׂדֶ֣ה 4:אוֹ־ 5:כֶ֔רֶם 6:וְשִׁלַּח֙ 7:אֶת־ 8:בעירה 9:וּבִעֵ֖ר 10:בִּשְׂדֵ֣ה 11:אַחֵ֑ר 12:מֵיטַ֥ב 13:שָׂדֵ֛הוּ 14:וּמֵיטַ֥ב 15:כַּרְמ֖וֹ 16:יְשַׁלֵּֽם
+EN: If a#0 man grazes his#0 livestock in#0 a#1 field#0 or#0 vineyard#0 and allows them to stray so that they graze in#1 someone else’s field#1, he must make restitution from the best of his#1 own field#2 or#1 vineyard#1.
+g 0 = If
+g 1 = grazes + in#0
+g 2 = a#0 man
+g 3 = a#1 field
+g 4 = or#0
+g 5 = vineyard#0
+g 6 = and allows + to stray
+g 8 = his#0 livestock + them // BSB reads qere בְּעִירוֹ, his livestock, for ketiv בעירה and repeats the referent as them.
+g 9 = so that they graze
+g 10 = in#1 + field#1
+g 11 = someone else’s
+g 12 = from the best
+g 13 = of his own field
+g 14 = or#1 // The second best is shared under the first and BSB coordinates the alternatives with or.
+g 15 = vineyard#1
+g 16 = he must make restitution
+s 7 = The object marker has no English counterpart.
+
+@ 22:6
+HE: כִּֽי־תֵצֵ֨א אֵ֜שׁ וּמָצְאָ֤ה קֹצִים֙ וְנֶאֱכַ֣ל גָּדִ֔ישׁ א֥וֹ הַקָּמָ֖ה א֣וֹ הַשָּׂדֶ֑ה שַׁלֵּ֣ם יְשַׁלֵּ֔ם הַמַּבְעִ֖ר אֶת־הַבְּעֵרָֽה׃
+TOK: 0:כִּֽי־ 1:תֵצֵ֨א 2:אֵ֜שׁ 3:וּמָצְאָ֤ה 4:קֹצִים֙ 5:וְנֶאֱכַ֣ל 6:גָּדִ֔ישׁ 7:א֥וֹ 8:הַקָּמָ֖ה 9:א֣וֹ 10:הַשָּׂדֶ֑ה 11:שַׁלֵּ֣ם 12:יְשַׁלֵּ֔ם 13:הַמַּבְעִ֖ר 14:אֶת־ 15:הַבְּעֵרָֽה׃
+EN: If a fire#0 breaks out and spreads to thornbushes so that it consumes stacked or#0 standing grain, or#1 the#0 whole field, the#1 one who started the#2 fire#1 must make full restitution.
+g 0 = If
+g 1 = breaks out
+g 2 = a fire
+g 3 = and spreads to
+g 4 = thornbushes
+g 5 = so that it consumes
+g 6 = stacked
+g 7 = or#0
+g 8 = standing grain
+g 9 = or#1
+g 10 = the#0 + field
+g 11 12 = must make full restitution
+g 13 = the#1 one who started
+g 15 = the#2 fire
+s 14 = The object marker has no English counterpart.
+t whole = English specifies the extent of the field.
+
+@ 22:7
+HE: כִּֽי־יִתֵּן֩ אִ֨ישׁ אֶל־רֵעֵ֜הוּ כֶּ֤סֶף אֽוֹ־כֵלִים֙ לִשְׁמֹ֔ר וְגֻנַּ֖ב מִבֵּ֣ית הָאִ֑ישׁ אִם־יִמָּצֵ֥א הַגַּנָּ֖ב יְשַׁלֵּ֥ם שְׁנָֽיִם׃
+TOK: 0:כִּֽי־ 1:יִתֵּן֩ 2:אִ֨ישׁ 3:אֶל־ 4:רֵעֵ֜הוּ 5:כֶּ֤סֶף 6:אֽוֹ־ 7:כֵלִים֙ 8:לִשְׁמֹ֔ר 9:וְגֻנַּ֖ב 10:מִבֵּ֣ית 11:הָאִ֑ישׁ 12:אִם־ 13:יִמָּצֵ֥א 14:הַגַּנָּ֖ב 15:יְשַׁלֵּ֥ם 16:שְׁנָֽיִם׃
+EN: If a man gives his neighbor money or goods for safekeeping and they are stolen from the#0 neighbor’s house, the#1 thief, if caught, must pay back double.
+g 0 = If
+g 1 = gives
+g 2 = a man
+g 4 = his neighbor
+g 5 = money
+g 6 = or
+g 7 = goods
+g 8 = for safekeeping
+g 9 = and they are stolen
+g 10 = from + house
+g 11 = the#0 neighbor’s
+g 12 = if
+g 13 = caught
+g 14 = the#1 thief
+g 15 = must pay back
+g 16 = double
+s 3 = The recipient preposition is unspoken in English because gives takes a double object.
+
+@ 22:8
+HE: אִם־לֹ֤א יִמָּצֵא֙ הַגַּנָּ֔ב וְנִקְרַ֥ב בַּֽעַל־הַבַּ֖יִת אֶל־הָֽאֱלֹהִ֑ים אִם־לֹ֥א שָׁלַ֛ח יָד֖וֹ בִּמְלֶ֥אכֶת רֵעֵֽהוּ׃
+TOK: 0:אִם־ 1:לֹ֤א 2:יִמָּצֵא֙ 3:הַגַּנָּ֔ב 4:וְנִקְרַ֥ב 5:בַּֽעַל־ 6:הַבַּ֖יִת 7:אֶל־ 8:הָֽאֱלֹהִ֑ים 9:אִם־ 10:לֹ֥א 11:שָׁלַ֛ח 12:יָד֖וֹ 13:בִּמְלֶ֥אכֶת 14:רֵעֵֽהוּ׃
+EN: If the#0 thief is not found, the#1 owner of the#2 house must appear before the#3 judges to determine whether he has taken his neighbor’s property.
+g 0 = If
+g 1 = not
+g 2 = is + found
+g 3 = the#0 thief
+g 4 = must appear
+g 5 = the#1 owner
+g 6 = of the house
+g 7 = before
+g 8 = the#3 judges
+g 9 = whether
+g 11 12 = he has taken // BSB translates the idiom of extending one's hand to the property.
+g 13 = property
+g 14 = his neighbor’s
+s 10 = The Hebrew question contains a negative that BSB leaves implicit in whether.
+t to determine = English supplies the purpose of appearing before the judges.
+
+@ 22:9
+HE: עַֽל־כָּל־דְּבַר־פֶּ֡שַׁע עַל־שׁ֡וֹר עַל־חֲ֠מוֹר עַל־שֶׂ֨ה עַל־שַׂלְמָ֜ה עַל־כָּל־אֲבֵדָ֗ה אֲשֶׁ֤ר יֹאמַר֙ כִּי־ה֣וּא זֶ֔ה עַ֚ד הָֽאֱלֹהִ֔ים יָבֹ֖א דְּבַר־שְׁנֵיהֶ֑ם אֲשֶׁ֤ר יַרְשִׁיעֻן֙ אֱלֹהִ֔ים יְשַׁלֵּ֥ם שְׁנַ֖יִם לְרֵעֵֽהוּ׃
+TOK: 0:עַֽל־ 1:כָּל־ 2:דְּבַר־ 3:פֶּ֡שַׁע 4:עַל־ 5:שׁ֡וֹר 6:עַל־ 7:חֲ֠מוֹר 8:עַל־ 9:שֶׂ֨ה 10:עַל־ 11:שַׂלְמָ֜ה 12:עַל־ 13:כָּל־ 14:אֲבֵדָ֗ה 15:אֲשֶׁ֤ר 16:יֹאמַר֙ 17:כִּי־ 18:ה֣וּא 19:זֶ֔ה 20:עַ֚ד 21:הָֽאֱלֹהִ֔ים 22:יָבֹ֖א 23:דְּבַר־ 24:שְׁנֵיהֶ֑ם 25:אֲשֶׁ֤ר 26:יַרְשִׁיעֻן֙ 27:אֱלֹהִ֔ים 28:יְשַׁלֵּ֥ם 29:שְׁנַ֖יִם 30:לְרֵעֵֽהוּ׃
+EN: In all cases#0 of#0 illegal possession of#1 an ox, a#0 donkey, a#1 sheep, a#2 garment, or any lost item that someone claims, ‘This is mine,’ both parties shall bring their cases#1 before the#0 judges#0. The one whom the#1 judges#1 find guilty must pay back double to his neighbor.
+g 0 = In
+g 1 = all
+g 2 = cases#0
+g 3 = of#0 illegal possession
+g 4 = of#1
+g 5 = an ox
+g 7 = a#0 donkey
+g 9 = a#1 sheep
+g 11 = a#2 garment
+g 13 = any
+g 14 = lost item
+g 15 = that
+g 16 = someone claims
+g 18 = is // The independent pronoun supplies the copular function of the quoted demonstrative clause.
+g 19 = This
+g 20 = before
+g 21 = the#0 judges
+g 22 = shall bring
+g 23 = their cases
+g 24 = both parties
+g 25 = The one whom
+g 26 = find guilty
+g 27 = the#1 judges
+g 28 = must pay back
+g 29 = double
+g 30 = to his neighbor
+s 6 8 10 12 = The Hebrew repeats the list preposition and English says of only on the first item.
+s 17 = The Hebrew speech complementizer is unspoken in the direct quotation.
+t or = English coordinates the final item without an equivalent conjunction in the Hebrew list.
+t mine = English adds the claimant's ownership in the quoted clause.
+
+@ 22:10
+HE: כִּֽי־יִתֵּן֩ אִ֨ישׁ אֶל־רֵעֵ֜הוּ חֲמ֨וֹר אוֹ־שׁ֥וֹר אוֹ־שֶׂ֛ה וְכָל־בְּהֵמָ֖ה לִשְׁמֹ֑ר וּמֵ֛ת אוֹ־נִשְׁבַּ֥ר אוֹ־נִשְׁבָּ֖ה אֵ֥ין רֹאֶֽה׃
+TOK: 0:כִּֽי־ 1:יִתֵּן֩ 2:אִ֨ישׁ 3:אֶל־ 4:רֵעֵ֜הוּ 5:חֲמ֨וֹר 6:אוֹ־ 7:שׁ֥וֹר 8:אוֹ־ 9:שֶׂ֛ה 10:וְכָל־ 11:בְּהֵמָ֖ה 12:לִשְׁמֹ֑ר 13:וּמֵ֛ת 14:אוֹ־ 15:נִשְׁבַּ֥ר 16:אוֹ־ 17:נִשְׁבָּ֖ה 18:אֵ֥ין 19:רֹאֶֽה׃
+EN: If a#0 man gives a#1 donkey, an ox, a#2 sheep, or#0 any other animal to be cared for by his neighbor, but it dies or#1 is#0 injured or#2 stolen while no one is#1 watching,
+g 0 = If
+g 1 = gives
+g 2 = a#0 man
+g 3 = by // BSB expresses the recipient of the gift as agent of caring in its passive clause.
+g 4 = his neighbor
+g 5 = a#1 donkey
+g 7 = an ox
+g 9 = a#2 sheep
+g 10 = or#0 any
+g 11 = other animal
+g 12 = to be cared for
+g 13 = but it dies
+g 14 = or#1
+g 15 = is#0 injured
+g 16 = or#2
+g 17 = stolen
+g 18 = no
+g 19 = one is watching
+s 6 8 = BSB lists the first three animal types with commas instead of repeating or.
+t while = English introduces the circumstance with an explicit temporal conjunction.
+
+@ 22:11
+HE: שְׁבֻעַ֣ת יְהוָ֗ה תִּהְיֶה֙ בֵּ֣ין שְׁנֵיהֶ֔ם אִם־לֹ֥א שָׁלַ֛ח יָד֖וֹ בִּמְלֶ֣אכֶת רֵעֵ֑הוּ וְלָקַ֥ח בְּעָלָ֖יו וְלֹ֥א יְשַׁלֵּֽם׃
+TOK: 0:שְׁבֻעַ֣ת 1:יְהוָ֗ה 2:תִּהְיֶה֙ 3:בֵּ֣ין 4:שְׁנֵיהֶ֔ם 5:אִם־ 6:לֹ֥א 7:שָׁלַ֛ח 8:יָד֖וֹ 9:בִּמְלֶ֣אכֶת 10:רֵעֵ֑הוּ 11:וְלָקַ֥ח 12:בְּעָלָ֖יו 13:וְלֹ֥א 14:יְשַׁלֵּֽם׃
+EN: an oath#0 before the#0 LORD shall be made between the#1 parties to determine whether or not the#2 man has taken his neighbor’s property. The owner must accept the#3 oath#1 and require no restitution.
+g 0 = an oath + the#3 oath // English names the oath again after the verb accept.
+g 1 = before the LORD
+g 2 = shall be made
+g 3 = between
+g 4 = the#1 parties
+g 5 = whether
+g 6 = or not
+g 7 8 = has taken // BSB translates the idiom of extending one's hand to the property.
+g 9 = property
+g 10 = his neighbor’s
+g 11 = must accept
+g 12 = The owner
+g 13 = and + no
+g 14 = require + restitution
+t the#2 man = English identifies the subject carried by the finite verb ending.
+t to determine = English supplies a purpose construction before the indirect question.
+
+@ 22:12
+HE: וְאִם־גָּנֹ֥ב יִגָּנֵ֖ב מֵעִמּ֑וֹ יְשַׁלֵּ֖ם לִבְעָלָֽיו׃
+TOK: 0:וְאִם־ 1:גָּנֹ֥ב 2:יִגָּנֵ֖ב 3:מֵעִמּ֑וֹ 4:יְשַׁלֵּ֖ם 5:לִבְעָלָֽיו׃
+EN: But if the#0 animal was actually stolen from the#1 neighbor, he must make restitution to the#2 owner.
+g 0 = But if
+g 1 2 = was actually stolen
+g 3 = from the neighbor // English names the neighbor represented by the masculine pronominal suffix.
+g 4 = he must make restitution
+g 5 = to the owner
+t the#0 animal = English names the subject carried by the passive verb.
+
+@ 22:13
+HE: אִם־טָרֹ֥ף יִטָּרֵ֖ף יְבִאֵ֣הוּ עֵ֑ד הַטְּרֵפָ֖ה לֹ֥א יְשַׁלֵּֽם׃
+TOK: 0:אִם־ 1:טָרֹ֥ף 2:יִטָּרֵ֖ף 3:יְבִאֵ֣הוּ 4:עֵ֑ד 5:הַטְּרֵפָ֖ה 6:לֹ֥א 7:יְשַׁלֵּֽם׃
+EN: If the#0 animal was torn#0 to pieces, he#0 shall bring it as evidence; he#1 need not make restitution for the#1 torn#1 carcass.
+g 0 = If
+g 1 2 = was torn to pieces
+g 3 = he#0 shall bring it
+g 4 = as evidence
+g 5 = for the torn carcass
+g 6 = not
+g 7 = he#1 need + make restitution
+t the#0 animal = English names the subject carried by the passive verb.
+
+@ 22:14
+HE: וְכִֽי־יִשְׁאַ֥ל אִ֛ישׁ מֵעִ֥ם רֵעֵ֖הוּ וְנִשְׁבַּ֣ר אוֹ־מֵ֑ת בְּעָלָ֥יו אֵין־עִמּ֖וֹ שַׁלֵּ֥ם יְשַׁלֵּֽם׃
+TOK: 0:וְכִֽי־ 1:יִשְׁאַ֥ל 2:אִ֛ישׁ 3:מֵעִ֥ם 4:רֵעֵ֖הוּ 5:וְנִשְׁבַּ֣ר 6:אוֹ־ 7:מֵ֑ת 8:בְּעָלָ֥יו 9:אֵין־ 10:עִמּ֖וֹ 11:שַׁלֵּ֥ם 12:יְשַׁלֵּֽם׃
+EN: If a man borrows an animal from his neighbor and it is#0 injured or dies while its owner is#1 not present, he must make full restitution.
+g 0 = If
+g 1 = borrows
+g 2 = a man
+g 3 = from
+g 4 = his neighbor
+g 5 = and it is injured
+g 6 = or
+g 7 = dies
+g 8 = its owner
+g 9 = is#1 not
+g 10 = present
+g 11 12 = he must make full restitution
+t an animal = English supplies what the man borrows.
+t while = English makes the temporal relationship of the owner's absence explicit.
+
+@ 22:15
+HE: אִם־בְּעָלָ֥יו עִמּ֖וֹ לֹ֣א יְשַׁלֵּ֑ם אִם־שָׂכִ֣יר ה֔וּא בָּ֖א בִּשְׂכָרֽוֹ׃
+TOK: 0:אִם־ 1:בְּעָלָ֥יו 2:עִמּ֖וֹ 3:לֹ֣א 4:יְשַׁלֵּ֑ם 5:אִם־ 6:שָׂכִ֣יר 7:ה֔וּא 8:בָּ֖א 9:בִּשְׂכָרֽוֹ׃
+EN: If#0 the#0 owner was#0 present, no restitution is required. If#1 the#1 animal was#1 rented, the#2 fee covers the#3 loss.
+g 0 = If#0
+g 1 = the#0 owner
+g 2 = present
+g 3 = no
+g 4 = restitution is required
+g 5 = If#1
+g 6 = rented
+g 7 = the#1 animal // English names the subject of the hire clause where Hebrew uses a pronoun.
+g 8 = covers // BSB recasts the idiom that the expense comes into its hire price.
+g 9 = the#2 fee
+t was#0 = Supplied copula for the owner's presence.
+t was#1 = Supplied copula with the rental predicate.
+t the#3 loss = English names what the fee covers without an explicit noun in Hebrew.
+
+@ 22:16
+HE: וְכִֽי־יְפַתֶּ֣ה אִ֗ישׁ בְּתוּלָ֛ה אֲשֶׁ֥ר לֹא־אֹרָ֖שָׂה וְשָׁכַ֣ב עִמָּ֑הּ מָהֹ֛ר יִמְהָרֶ֥נָּה לּ֖וֹ לְאִשָּֽׁה׃
+TOK: 0:וְכִֽי־ 1:יְפַתֶּ֣ה 2:אִ֗ישׁ 3:בְּתוּלָ֛ה 4:אֲשֶׁ֥ר 5:לֹא־ 6:אֹרָ֖שָׂה 7:וְשָׁכַ֣ב 8:עִמָּ֑הּ 9:מָהֹ֛ר 10:יִמְהָרֶ֥נָּה 11:לּ֖וֹ 12:לְאִשָּֽׁה׃
+EN: If a#0 man seduces a#1 virgin who is not pledged in marriage and sleeps with her#0, he must pay the full dowry for her#1 to be his wife.
+g 0 = If
+g 1 = seduces
+g 2 = a#0 man
+g 3 = a#1 virgin
+g 4 = who
+g 5 = not
+g 6 = is + pledged in marriage
+g 7 = and sleeps
+g 8 = with her
+g 9 10 = he must pay the full dowry + for her
+g 11 = his
+g 12 = to be + wife
+
+@ 22:17
+HE: אִם־מָאֵ֧ן יְמָאֵ֛ן אָבִ֖יהָ לְתִתָּ֣הּ ל֑וֹ כֶּ֣סֶף יִשְׁקֹ֔ל כְּמֹ֖הַר הַבְּתוּלֹֽת׃
+TOK: 0:אִם־ 1:מָאֵ֧ן 2:יְמָאֵ֛ן 3:אָבִ֖יהָ 4:לְתִתָּ֣הּ 5:ל֑וֹ 6:כֶּ֣סֶף 7:יִשְׁקֹ֔ל 8:כְּמֹ֖הַר 9:הַבְּתוּלֹֽת׃
+EN: If her#0 father absolutely refuses to#0 give her#1 to#1 him, the#0 man still must pay an amount comparable to#2 the#1 bridal price of a virgin.
+g 0 = If
+g 1 2 = absolutely refuses
+g 3 = her#0 father
+g 4 = to#0 give her
+g 5 = to#1 him
+g 6 = an amount
+g 7 = must pay
+g 8 = comparable to the bridal price
+g 9 = of a virgin
+t the#0 man = English names the person represented by the finite verb's third-person ending.
+t still = English makes the continuing obligation explicit after the refusal.
+
+@ 22:18
+HE: מְכַשֵּׁפָ֖ה לֹ֥א תְחַיֶּֽה׃
+TOK: 0:מְכַשֵּׁפָ֖ה 1:לֹ֥א 2:תְחַיֶּֽה׃
+EN: You must not allow a sorceress to live.
+g 0 = a sorceress
+g 1 = not
+g 2 = You must + allow + to live
+
+@ 22:19
+HE: כָּל־שֹׁכֵ֥ב עִם־בְּהֵמָ֖ה מ֥וֹת יוּמָֽת׃
+TOK: 0:כָּל־ 1:שֹׁכֵ֥ב 2:עִם־ 3:בְּהֵמָ֖ה 4:מ֥וֹת 5:יוּמָֽת׃
+EN: Whoever lies with an animal must surely be put to death.
+g 0 = Whoever
+g 1 = lies
+g 2 = with
+g 3 = an animal
+g 4 5 = must surely be put to death
+
+@ 22:20
+HE: זֹבֵ֥חַ לָאֱלֹהִ֖ים יָֽחֳרָ֑ם בִּלְתִּ֥י לַיהוָ֖ה לְבַדּֽוֹ׃
+TOK: 0:זֹבֵ֥חַ 1:לָאֱלֹהִ֖ים 2:יָֽחֳרָ֑ם 3:בִּלְתִּ֥י 4:לַיהוָ֖ה 5:לְבַדּֽוֹ׃
+EN: If anyone sacrifices to any god other than the LORD alone, he must be set apart for destruction.
+g 0 = anyone sacrifices
+g 1 = to any god
+g 2 = he must be set apart for destruction
+g 3 = other than
+g 4 = the LORD
+g 5 = alone
+t If = English turns the introductory participle into a conditional clause.
+
+@ 22:21
+HE: וְגֵ֥ר לֹא־תוֹנֶ֖ה וְלֹ֣א תִלְחָצֶ֑נּוּ כִּֽי־גֵרִ֥ים הֱיִיתֶ֖ם בְּאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וְגֵ֥ר 1:לֹא־ 2:תוֹנֶ֖ה 3:וְלֹ֣א 4:תִלְחָצֶ֑נּוּ 5:כִּֽי־ 6:גֵרִ֥ים 7:הֱיִיתֶ֖ם 8:בְּאֶ֥רֶץ 9:מִצְרָֽיִם׃
+EN: You must not exploit or oppress a foreign resident, for you yourselves were foreigners in the land of Egypt.
+g 0 = a foreign resident
+g 1 = not
+g 2 = You must + exploit
+g 3 = or
+g 4 = oppress
+g 5 = for
+g 6 = foreigners
+g 7 = you + were
+g 8 = in the land
+g 9 = of Egypt
+t yourselves = English adds emphasis to the subject expressed by the verbal ending.
+
+@ 22:22
+HE: כָּל־אַלְמָנָ֥ה וְיָת֖וֹם לֹ֥א תְעַנּֽוּן׃
+TOK: 0:כָּל־ 1:אַלְמָנָ֥ה 2:וְיָת֖וֹם 3:לֹ֥א 4:תְעַנּֽוּן׃
+EN: You must not mistreat any widow or orphan.
+g 0 = any
+g 1 = widow
+g 2 = or orphan
+g 3 = not
+g 4 = You must + mistreat
+
+@ 22:23
+HE: אִם־עַנֵּ֥ה תְעַנֶּ֖ה אֹת֑וֹ כִּ֣י אִם־צָעֹ֤ק יִצְעַק֙ אֵלַ֔י שָׁמֹ֥עַ אֶשְׁמַ֖ע צַעֲקָתֽוֹ׃
+TOK: 0:אִם־ 1:עַנֵּ֥ה 2:תְעַנֶּ֖ה 3:אֹת֑וֹ 4:כִּ֣י 5:אִם־ 6:צָעֹ֤ק 7:יִצְעַק֙ 8:אֵלַ֔י 9:שָׁמֹ֥עַ 10:אֶשְׁמַ֖ע 11:צַעֲקָתֽוֹ׃
+EN: If you do mistreat them, and they cry#0 out to Me in distress, I will surely hear their cry#1.
+g 0 = If
+g 1 2 = you do mistreat
+g 3 = them
+g 6 7 = they cry out + in distress // BSB renders the infinitive absolute and finite verb as an emphatic cry.
+g 8 = to Me
+g 9 10 = I will surely hear
+g 11 = their cry
+s 4 5 = BSB recasts the second condition as a coordinated clause without repeating if.
+t and = English joins the recast condition with an explicit coordinating conjunction.
+
+@ 22:24
+HE: וְחָרָ֣ה אַפִּ֔י וְהָרַגְתִּ֥י אֶתְכֶ֖ם בֶּחָ֑רֶב וְהָי֤וּ נְשֵׁיכֶם֙ אַלְמָנ֔וֹת וּבְנֵיכֶ֖ם יְתֹמִֽים׃
+TOK: 0:וְחָרָ֣ה 1:אַפִּ֔י 2:וְהָרַגְתִּ֥י 3:אֶתְכֶ֖ם 4:בֶּחָ֑רֶב 5:וְהָי֤וּ 6:נְשֵׁיכֶם֙ 7:אַלְמָנ֔וֹת 8:וּבְנֵיכֶ֖ם 9:יְתֹמִֽים׃
+EN: My anger will#0 be#0 kindled, and#0 I will#1 kill you with the sword; then your#0 wives will#2 become widows and#1 your#1 children will#3 be#1 fatherless.
+g 0 = will#0 be kindled
+g 1 = My anger
+g 2 = and#0 I will kill
+g 3 = you
+g 4 = with the sword
+g 5 = then + will#2 become + will#3 be // The same Hebrew verb governs wives and children and BSB repeats it.
+g 6 = your#0 wives
+g 7 = widows
+g 8 = and#1 your children
+g 9 = fatherless
+
+@ 22:25
+HE: אִם־כֶּ֣סֶף׀ תַּלְוֶ֣ה אֶת־עַמִּ֗י אֶת־הֶֽעָנִי֙ עִמָּ֔ךְ לֹא־תִהְיֶ֥ה ל֖וֹ כְּנֹשֶׁ֑ה לֹֽא־תְשִׂימ֥וּן עָלָ֖יו נֶֽשֶׁךְ׃
+TOK: 0:אִם־ 1:כֶּ֣סֶף׀ 2:תַּלְוֶ֣ה 3:אֶת־ 4:עַמִּ֗י 5:אֶת־ 6:הֶֽעָנִי֙ 7:עִמָּ֔ךְ 8:לֹא־ 9:תִהְיֶ֥ה 10:ל֖וֹ 11:כְּנֹשֶׁ֑ה 12:לֹֽא־ 13:תְשִׂימ֥וּן 14:עָלָ֖יו 15:נֶֽשֶׁךְ׃
+EN: If you#0 lend money to#0 one of My people among you#1 who is poor, you#2 must not#0 act as a creditor to#1 him#0; you#3 are not#1 to#2 charge him#1 interest.
+g 0 = If
+g 1 = money
+g 2 = you#0 lend + to#0
+g 4 = My people
+g 6 = poor
+g 7 = among you
+g 8 = not#0
+g 9 = you#2 must + act
+g 10 = to#1 him
+g 11 = as a creditor
+g 12 = not#1
+g 13 = you#3 are + to#2 charge
+g 14 = him#1
+g 15 = interest
+s 3 5 = The object marker has no English counterpart.
+t one of = English makes an individual borrower explicit within the group.
+t who is = English supplies a relative clause around the adjective.
+
+@ 22:26
+HE: אִם־חָבֹ֥ל תַּחְבֹּ֖ל שַׂלְמַ֣ת רֵעֶ֑ךָ עַד־בֹּ֥א הַשֶּׁ֖מֶשׁ תְּשִׁיבֶ֥נּוּ לֽוֹ׃
+TOK: 0:אִם־ 1:חָבֹ֥ל 2:תַּחְבֹּ֖ל 3:שַׂלְמַ֣ת 4:רֵעֶ֑ךָ 5:עַד־ 6:בֹּ֥א 7:הַשֶּׁ֖מֶשׁ 8:תְּשִׁיבֶ֥נּוּ 9:לֽוֹ׃
+EN: If you take your neighbor’s cloak as collateral, return it to him by sunset,
+g 0 = If
+g 1 2 = you take + as collateral
+g 3 = cloak
+g 4 = your neighbor’s
+g 5 = by
+g 6 7 = sunset
+g 8 = return it
+g 9 = to him
+
+@ 22:27
+HE: כִּ֣י הִ֤וא כסותה לְבַדָּ֔הּ הִ֥וא שִׂמְלָת֖וֹ לְעֹר֑וֹ בַּמֶּ֣ה יִשְׁכָּ֔ב וְהָיָה֙ כִּֽי־יִצְעַ֣ק אֵלַ֔י וְשָׁמַעְתִּ֖י כִּֽי־חַנּ֥וּן אָֽנִי׃
+TOK: 0:כִּ֣י 1:הִ֤וא 2:כסותה 3:לְבַדָּ֔הּ 4:הִ֥וא 5:שִׂמְלָת֖וֹ 6:לְעֹר֑וֹ 7:בַּמֶּ֣ה 8:יִשְׁכָּ֔ב 9:וְהָיָה֙ 10:כִּֽי־ 11:יִצְעַ֣ק 12:אֵלַ֔י 13:וְשָׁמַעְתִּ֖י 14:כִּֽי־ 15:חַנּ֥וּן 16:אָֽנִי׃
+EN: because his#0 cloak is the only covering he#0 has for#0 his#1 body. What else will#0 he#1 sleep in? And if he#2 cries out to Me, I#0 will#1 hear, for#1 I#1 am compassionate.
+g 0 = because
+g 1 = is // BSB uses the first independent pronoun as the copula of the combined clause.
+g 2 = covering + he#0 has // BSB reads qere כְסוּתוֹ, his covering, for ketiv כסותה and expresses possession as he has.
+g 3 = the only
+g 5 = his#0 cloak
+g 6 = for#0 his body
+g 7 = What + in
+g 8 = will#0 he sleep
+g 9 = And // BSB retains the formula's conjunction and leaves it will come to pass implicit.
+g 10 = if
+g 11 = he#2 cries out
+g 12 = to Me
+g 13 = I#0 will hear
+g 14 = for#1
+g 15 = compassionate
+g 16 = I#1
+s 4 = English drops the repeated independent pronoun as it combines the clauses.
+t else = English emphasizes the absence of another covering in the question.
+t am = Supplied copula in the second nominal clause.
+
+@ 22:28
+HE: אֱלֹהִ֖ים לֹ֣א תְקַלֵּ֑ל וְנָשִׂ֥יא בְעַמְּךָ֖ לֹ֥א תָאֹֽר׃
+TOK: 0:אֱלֹהִ֖ים 1:לֹ֣א 2:תְקַלֵּ֑ל 3:וְנָשִׂ֥יא 4:בְעַמְּךָ֖ 5:לֹ֥א 6:תָאֹֽר׃
+EN: You must not blaspheme God or curse the ruler of your people.
+g 0 = God
+g 1 = not
+g 2 = You must + blaspheme
+g 3 = or + the ruler
+g 4 = of your people
+g 6 = curse
+s 5 = English gives a single negation scope over both prohibitions.
+
+@ 22:29
+HE: מְלֵאָתְךָ֥ וְדִמְעֲךָ֖ לֹ֣א תְאַחֵ֑ר בְּכ֥וֹר בָּנֶ֖יךָ תִּתֶּן־לִּֽי׃
+TOK: 0:מְלֵאָתְךָ֥ 1:וְדִמְעֲךָ֖ 2:לֹ֣א 3:תְאַחֵ֑ר 4:בְּכ֥וֹר 5:בָּנֶ֖יךָ 6:תִּתֶּן־ 7:לִּֽי׃
+EN: You#0 must not hold back offerings from your#0 granaries or vats. You#1 are to give Me the firstborn of your#1 sons.
+g 0 = offerings from your granaries
+g 1 = or vats
+g 2 = not
+g 3 = You#0 must + hold back
+g 4 = the firstborn
+g 5 = of your sons
+g 6 = You#1 are to give
+g 7 = Me
+
+@ 22:30
+HE: כֵּֽן־תַּעֲשֶׂ֥ה לְשֹׁרְךָ֖ לְצֹאנֶ֑ךָ שִׁבְעַ֤ת יָמִים֙ יִהְיֶ֣ה עִם־אִמּ֔וֹ בַּיּ֥וֹם הַשְּׁמִינִ֖י תִּתְּנוֹ־לִֽי׃
+TOK: 0:כֵּֽן־ 1:תַּעֲשֶׂ֥ה 2:לְשֹׁרְךָ֖ 3:לְצֹאנֶ֑ךָ 4:שִׁבְעַ֤ת 5:יָמִים֙ 6:יִהְיֶ֣ה 7:עִם־ 8:אִמּ֔וֹ 9:בַּיּ֥וֹם 10:הַשְּׁמִינִ֖י 11:תִּתְּנוֹ־ 12:לִֽי׃
+EN: You shall do likewise with#0 your#0 cattle and your#1 sheep. Let them#0 stay with#1 their mothers for seven days, but on the eighth day you are to#0 give them#1 to#1 Me.
+g 0 = likewise
+g 1 = You shall do
+g 2 = with#0 your cattle
+g 3 = your#1 sheep // The repeated source preposition is implicit in English under with.
+g 4 = seven
+g 5 = for + days
+g 6 = Let them stay
+g 7 = with#1
+g 8 = their mothers
+g 9 = on + day
+g 10 = the eighth
+g 11 = you are to give them
+g 12 = to#1 Me
+t and = English coordinates the livestock without a conjunction in the Hebrew list.
+t but = English explicitly contrasts the transfer day with the earlier period.
+
+@ 22:31
+HE: וְאַנְשֵׁי־קֹ֖דֶשׁ תִּהְי֣וּן לִ֑י וּבָשָׂ֨ר בַּשָּׂדֶ֤ה טְרֵפָה֙ לֹ֣א תֹאכֵ֔לוּ לַכֶּ֖לֶב תַּשְׁלִכ֥וּן אֹתֽוֹ׃
+TOK: 0:וְאַנְשֵׁי־ 1:קֹ֖דֶשׁ 2:תִּהְי֣וּן 3:לִ֑י 4:וּבָשָׂ֨ר 5:בַּשָּׂדֶ֤ה 6:טְרֵפָה֙ 7:לֹ֣א 8:תֹאכֵ֔לוּ 9:לַכֶּ֖לֶב 10:תַּשְׁלִכ֥וּן 11:אֹתֽוֹ׃
+EN: You#0 are#0 to#0 be My holy people. You#1 must not eat the#0 meat of a mauled animal found in the#1 field; you are#1 to#1 throw it to#2 the#2 dogs.
+g 0 = people
+g 1 = holy
+g 2 = You#0 are to be
+g 3 = My
+g 4 = the#0 meat
+g 5 = in the field
+g 6 = of a mauled animal
+g 7 = not
+g 8 = You#1 must + eat
+g 9 = to#2 the dogs
+g 10 = you are to throw
+g 11 = it
+t found = English supplies a participle to place the carcass in the field.

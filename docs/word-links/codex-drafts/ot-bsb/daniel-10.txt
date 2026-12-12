@@ -1,0 +1,456 @@
+# Old Testament BSB review: Daniel 10
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 10:1
+HE: בִּשְׁנַ֣ת שָׁל֗וֹשׁ לְכ֙וֹרֶשׁ֙ מֶ֣לֶךְ פָּרַ֔ס דָּבָר֙ נִגְלָ֣ה לְדָֽנִיֵּ֔אל אֲשֶׁר־נִקְרָ֥א שְׁמ֖וֹ בֵּלְטְשַׁאצַּ֑ר וֶאֱמֶ֤ת הַדָּבָר֙ וְצָבָ֣א גָד֔וֹל וּבִין֙ אֶת־הַדָּבָ֔ר וּבִ֥ינָה ל֖וֹ בַּמַּרְאֶֽה׃
+TOK: 0:בִּשְׁנַ֣ת 1:שָׁל֗וֹשׁ 2:לְכ֙וֹרֶשׁ֙ 3:מֶ֣לֶךְ 4:פָּרַ֔ס 5:דָּבָר֙ 6:נִגְלָ֣ה 7:לְדָֽנִיֵּ֔אל 8:אֲשֶׁר־ 9:נִקְרָ֥א 10:שְׁמ֖וֹ 11:בֵּלְטְשַׁאצַּ֑ר 12:וֶאֱמֶ֤ת 13:הַדָּבָר֙ 14:וְצָבָ֣א 15:גָד֔וֹל 16:וּבִין֙ 17:אֶת־ 18:הַדָּבָ֔ר 19:וּבִ֥ינָה 20:ל֖וֹ 21:בַּמַּרְאֶֽה׃
+EN: In the#0 third year of#0 Cyrus king of#1 Persia, a#0 message#0 was#0 revealed to#0 Daniel, who was#1 called Belteshazzar. The message#1 was#2 true, and it concerned a#1 great conflict. And the#1 understanding of#2 the#2 message#2 was#3 given to#1 him in a#2 vision.
+g 0 = In + year
+g 1 = the#0 third
+g 2 = of#0 Cyrus
+g 3 = king
+g 4 = of#1 Persia
+g 5 = a#0 message
+g 6 = was#0 revealed
+g 7 = to#0 Daniel
+g 8 = who
+g 9 = was#1 called
+g 11 = Belteshazzar
+g 12 = true
+g 13 = The message
+g 14 = and + conflict
+g 18 = of#2 the message
+g 21 = in a vision
+g 15 = a#1 great
+g 16 = And the understanding
+g 20 = to#1 him
+s 10 = English subsumes the name noun under “called.”
+s 17 = The object marker has no English counterpart.
+s 19 = The second statement of understanding is implicit after its first occurrence.
+t it concerned = English supplies the predicate connecting the message and conflict.
+t was#2 = English supplies the truth statement's nominal copula.
+t was#3 given = English supplies the passive acquisition predicate.
+
+@ 10:2
+HE: בַּיָּמִ֖ים הָהֵ֑ם אֲנִ֤י דָֽנִיֵּאל֙ הָיִ֣יתִי מִתְאַבֵּ֔ל שְׁלֹשָׁ֥ה שָׁבֻעִ֖ים יָמִֽים׃
+TOK: 0:בַּיָּמִ֖ים 1:הָהֵ֑ם 2:אֲנִ֤י 3:דָֽנִיֵּאל֙ 4:הָיִ֣יתִי 5:מִתְאַבֵּ֔ל 6:שְׁלֹשָׁ֥ה 7:שָׁבֻעִ֖ים 8:יָמִֽים׃
+EN: In those days I, Daniel, was mourning for three full weeks.
+g 0 = In + days
+g 1 = those
+g 2 = I
+g 3 = Daniel
+g 4 = was
+g 5 = mourning
+g 6 = for three
+g 7 = weeks
+g 8 = full
+
+@ 10:3
+HE: לֶ֣חֶם חֲמֻד֞וֹת לֹ֣א אָכַ֗לְתִּי וּבָשָׂ֥ר וָיַ֛יִן לֹא־בָ֥א אֶל־פִּ֖י וְס֣וֹךְ לֹא־סָ֑כְתִּי עַד־מְלֹ֕את שְׁלֹ֥שֶׁת שָׁבֻעִ֖ים יָמִֽים׃
+TOK: 0:לֶ֣חֶם 1:חֲמֻד֞וֹת 2:לֹ֣א 3:אָכַ֗לְתִּי 4:וּבָשָׂ֥ר 5:וָיַ֛יִן 6:לֹא־ 7:בָ֥א 8:אֶל־ 9:פִּ֖י 10:וְס֣וֹךְ 11:לֹא־ 12:סָ֑כְתִּי 13:עַד־ 14:מְלֹ֕את 15:שְׁלֹ֥שֶׁת 16:שָׁבֻעִ֖ים 17:יָמִֽים׃
+EN: I#0 ate no#0 rich food, no#1 meat or wine entered my mouth, and I#1 did not anoint myself with oil until the three weeks were completed.
+g 0 = food
+g 1 = rich
+g 2 = no#0
+g 3 = I#0 ate
+g 4 = meat
+g 5 = or wine
+g 6 = no#1
+g 7 = entered
+g 9 = my mouth
+g 13 = until
+g 14 = were completed
+g 15 = the three
+g 16 = weeks
+g 10 12 = and I did + anoint myself with oil
+g 11 = not
+s 8 = English entered takes its destination as a direct object.
+s 17 = The days noun is implicit in the weeks expression.
+
+@ 10:4
+HE: וּבְי֛וֹם עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה לַחֹ֣דֶשׁ הָרִאשׁ֑וֹן וַאֲנִ֗י הָיִ֛יתִי עַ֣ל יַ֧ד הַנָּהָ֛ר הַגָּד֖וֹל ה֥וּא חִדָּֽקֶל׃
+TOK: 0:וּבְי֛וֹם 1:עֶשְׂרִ֥ים 2:וְאַרְבָּעָ֖ה 3:לַחֹ֣דֶשׁ 4:הָרִאשׁ֑וֹן 5:וַאֲנִ֗י 6:הָיִ֛יתִי 7:עַ֣ל 8:יַ֧ד 9:הַנָּהָ֛ר 10:הַגָּד֖וֹל 11:ה֥וּא 12:חִדָּֽקֶל׃
+EN: On the#0 twenty-fourth day of#0 the#1 first month, as I was standing on the#2 bank of#1 the#3 great river, the#4 Tigris,
+g 0 = On + day
+g 5 = as I
+g 6 = was
+g 8 = the#2 bank
+g 9 = river
+g 10 = of#1 the great
+g 12 = the#4 Tigris
+g 1 2 = the#0 twenty-fourth
+g 3 = of#0 + month
+g 4 = the#1 first
+g 7 = on
+s 11 = English gives the river name as an apposition and leaves the resumed pronoun implicit.
+t standing = English supplies the posture verb.
+
+@ 10:5
+HE: וָאֶשָּׂ֤א אֶת־עֵינַי֙ וָאֵ֔רֶא וְהִנֵּ֥ה אִישׁ־אֶחָ֖ד לָב֣וּשׁ בַּדִּ֑ים וּמָתְנָ֥יו חֲגֻרִ֖ים בְּכֶ֥תֶם אוּפָֽז׃
+TOK: 0:וָאֶשָּׂ֤א 1:אֶת־ 2:עֵינַי֙ 3:וָאֵ֔רֶא 4:וְהִנֵּ֥ה 5:אִישׁ־ 6:אֶחָ֖ד 7:לָב֣וּשׁ 8:בַּדִּ֑ים 9:וּמָתְנָ֥יו 10:חֲגֻרִ֖ים 11:בְּכֶ֥תֶם 12:אוּפָֽז׃
+EN: I lifted up my eyes, and behold, there was a#0 certain man dressed in linen, with a#1 belt of fine gold from Uphaz around his waist.
+g 0 = I lifted up
+g 2 = my eyes
+g 7 = dressed
+g 8 = in linen
+g 9 = around his waist
+g 10 = with a belt
+g 11 = of fine gold
+g 12 = from Uphaz
+g 4 = and behold + there
+g 5 = a#0 + man
+g 6 = certain
+s 1 = The object marker has no English counterpart.
+s 3 = The seeing is implicit in the following behold.
+t was = English supplies the existential copula.
+
+@ 10:6
+HE: וּגְוִיָּת֣וֹ כְתַרְשִׁ֗ישׁ וּפָנָ֞יו כְּמַרְאֵ֤ה בָרָק֙ וְעֵינָיו֙ כְּלַפִּ֣ידֵי אֵ֔שׁ וּזְרֹֽעֹתָיו֙ וּמַרְגְּלֹתָ֔יו כְּעֵ֖ין נְחֹ֣שֶׁת קָלָ֑ל וְק֥וֹל דְּבָרָ֖יו כְּק֥וֹל הָמֽוֹן׃
+TOK: 0:וּגְוִיָּת֣וֹ 1:כְתַרְשִׁ֗ישׁ 2:וּפָנָ֞יו 3:כְּמַרְאֵ֤ה 4:בָרָק֙ 5:וְעֵינָיו֙ 6:כְּלַפִּ֣ידֵי 7:אֵ֔שׁ 8:וּזְרֹֽעֹתָיו֙ 9:וּמַרְגְּלֹתָ֔יו 10:כְּעֵ֖ין 11:נְחֹ֣שֶׁת 12:קָלָ֑ל 13:וְק֥וֹל 14:דְּבָרָ֖יו 15:כְּק֥וֹל 16:הָמֽוֹן׃
+EN: His body was like#0 beryl, his#0 face like#1 the#0 brilliance of#0 lightning, his#1 eyes like#2 flaming torches, his#2 arms and#0 legs like#3 the#1 gleam of#1 polished bronze, and#1 his#3 voice like#4 the#2 sound of#2 a multitude.
+g 0 = His body
+g 1 = like#0 beryl
+g 2 = his#0 face
+g 3 = like#1 the brilliance
+g 4 = of#0 lightning
+g 5 = his#1 eyes
+g 6 = like#2 + torches
+g 7 = flaming
+g 8 = his#2 arms
+g 9 = and#0 legs
+g 10 = like#3 the gleam
+g 11 = bronze
+g 12 = of#1 polished
+g 15 = like#4 the sound
+g 16 = of#2 a multitude
+g 13 = and#1 + voice
+g 14 = his#3
+t was = English supplies the first comparison copula.
+
+@ 10:7
+HE: וְרָאִיתִי֩ אֲנִ֨י דָנִיֵּ֤אל לְבַדִּי֙ אֶת־הַמַּרְאָ֔ה וְהָאֲנָשִׁים֙ אֲשֶׁ֣ר הָי֣וּ עִמִּ֔י לֹ֥א רָא֖וּ אֶת־הַמַּרְאָ֑ה אֲבָ֗ל חֲרָדָ֤ה גְדֹלָה֙ נָפְלָ֣ה עֲלֵיהֶ֔ם וַֽיִּבְרְח֖וּ בְּהֵחָבֵֽא׃
+TOK: 0:וְרָאִיתִי֩ 1:אֲנִ֨י 2:דָנִיֵּ֤אל 3:לְבַדִּי֙ 4:אֶת־ 5:הַמַּרְאָ֔ה 6:וְהָאֲנָשִׁים֙ 7:אֲשֶׁ֣ר 8:הָי֣וּ 9:עִמִּ֔י 10:לֹ֥א 11:רָא֖וּ 12:אֶת־ 13:הַמַּרְאָ֑ה 14:אֲבָ֗ל 15:חֲרָדָ֤ה 16:גְדֹלָה֙ 17:נָפְלָ֣ה 18:עֲלֵיהֶ֔ם 19:וַֽיִּבְרְח֖וּ 20:בְּהֵחָבֵֽא׃
+EN: Only I, Daniel, saw the#0 vision; the#1 men with me did not see it, but a great terror fell upon them, and#0 they ran and#1 hid themselves.
+g 0 = saw
+g 1 = I
+g 2 = Daniel
+g 3 = Only
+g 5 = the#0 vision
+g 6 = the#1 men
+g 9 = with me
+g 14 = but
+g 15 = terror
+g 16 = a great
+g 17 = fell
+g 18 = upon them
+g 19 = and#0 they ran
+g 10 = not
+g 11 = did + see
+g 13 = it // English pronominalizes the second vision noun.
+g 20 = hid themselves
+s 4 12 = The object markers have no English counterpart.
+s 7 8 = English leaves the relative and copula implicit before with me.
+t and#1 = English joins the fleeing and hiding actions.
+
+@ 10:8
+HE: וַאֲנִי֙ נִשְׁאַ֣רְתִּי לְבַדִּ֔י וָֽאֶרְאֶ֗ה אֶת־הַמַּרְאָ֤ה הַגְּדֹלָה֙ הַזֹּ֔את וְלֹ֥א נִשְׁאַר־בִּ֖י כֹּ֑ח וְהוֹדִ֗י נֶהְפַּ֤ךְ עָלַי֙ לְמַשְׁחִ֔ית וְלֹ֥א עָצַ֖רְתִּי כֹּֽחַ׃
+TOK: 0:וַאֲנִי֙ 1:נִשְׁאַ֣רְתִּי 2:לְבַדִּ֔י 3:וָֽאֶרְאֶ֗ה 4:אֶת־ 5:הַמַּרְאָ֤ה 6:הַגְּדֹלָה֙ 7:הַזֹּ֔את 8:וְלֹ֥א 9:נִשְׁאַר־ 10:בִּ֖י 11:כֹּ֑ח 12:וְהוֹדִ֗י 13:נֶהְפַּ֤ךְ 14:עָלַי֙ 15:לְמַשְׁחִ֔ית 16:וְלֹ֥א 17:עָצַ֖רְתִּי 18:כֹּֽחַ׃
+EN: So I#0 was#0 left alone, gazing at this great vision. No strength remained in me; my face grew deathly pale, and I#1 was#1 powerless.
+g 0 = So I
+g 3 = gazing at
+g 5 = vision
+g 6 = great
+g 7 = this
+g 8 = No
+g 9 = remained
+g 10 = in me
+g 11 = strength
+g 12 = my face
+g 13 = grew
+g 15 = deathly pale
+g 1 = was#0 left
+g 2 = alone
+g 16 17 18 = and I was powerless
+s 4 = The object marker has no English counterpart.
+s 14 = The relation to the afflicted speaker is implicit in the facial description.
+
+@ 10:9
+HE: וָאֶשְׁמַ֖ע אֶת־ק֣וֹל דְּבָרָ֑יו וּכְשָׁמְעִי֙ אֶת־ק֣וֹל דְּבָרָ֔יו וַאֲנִ֗י הָיִ֛יתִי נִרְדָּ֥ם עַל־פָּנַ֖י וּפָנַ֥י אָֽרְצָה׃
+TOK: 0:וָאֶשְׁמַ֖ע 1:אֶת־ 2:ק֣וֹל 3:דְּבָרָ֑יו 4:וּכְשָׁמְעִי֙ 5:אֶת־ 6:ק֣וֹל 7:דְּבָרָ֔יו 8:וַאֲנִ֗י 9:הָיִ֛יתִי 10:נִרְדָּ֥ם 11:עַל־ 12:פָּנַ֖י 13:וּפָנַ֥י 14:אָֽרְצָה׃
+EN: I#0 heard the#0 sound of his words, and as I#1 listened, I#2 fell into a deep sleep, with my face to the#1 ground.
+g 0 = I#0 heard
+g 2 = the#0 sound
+g 3 = of his words
+g 4 = and as I listened
+g 8 = I#2
+g 14 = to the ground
+g 9 10 = fell into a deep sleep
+g 11 12 = with my face
+s 1 5 = The object markers have no English counterpart.
+s 6 7 = The second sound-of-words phrase is implicit after the first.
+s 13 = The second mention of the face is implicit after the first.
+
+@ 10:10
+HE: וְהִנֵּה־יָ֖ד נָ֣גְעָה בִּ֑י וַתְּנִיעֵ֥נִי עַל־בִּרְכַּ֖י וְכַפּ֥וֹת יָדָֽי׃
+TOK: 0:וְהִנֵּה־ 1:יָ֖ד 2:נָ֣גְעָה 3:בִּ֑י 4:וַתְּנִיעֵ֥נִי 5:עַל־ 6:בִּרְכַּ֖י 7:וְכַפּ֥וֹת 8:יָדָֽי׃
+EN: Suddenly, a hand touched me#0 and#0 set me#1 trembling on my hands and#1 knees.
+g 0 = Suddenly
+g 1 = a hand
+g 2 = touched
+g 3 = me#0
+g 4 = and#0 set me trembling
+g 5 = on
+g 6 = knees
+g 7 8 = my hands + and#1 // English reverses the hands and knees. Palms of hands is rendered as hands.
+
+@ 10:11
+HE: וַיֹּ֣אמֶר אֵלַ֡י דָּנִיֵּ֣אל אִישׁ־חֲ֠מֻדוֹת הָבֵ֨ן בַּדְּבָרִ֜ים אֲשֶׁר֩ אָנֹכִ֨י דֹבֵ֤ר אֵלֶ֙יךָ֙ וַעֲמֹ֣ד עַל־עָמְדֶ֔ךָ כִּ֥י עַתָּ֖ה שֻׁלַּ֣חְתִּי אֵלֶ֑יךָ וּבְדַבְּר֥וֹ עִמִּ֛י אֶת־הַדָּבָ֥ר הַזֶּ֖ה עָמַ֥דְתִּי מַרְעִֽיד׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַ֡י 2:דָּנִיֵּ֣אל 3:אִישׁ־ 4:חֲ֠מֻדוֹת 5:הָבֵ֨ן 6:בַּדְּבָרִ֜ים 7:אֲשֶׁר֩ 8:אָנֹכִ֨י 9:דֹבֵ֤ר 10:אֵלֶ֙יךָ֙ 11:וַעֲמֹ֣ד 12:עַל־ 13:עָמְדֶ֔ךָ 14:כִּ֥י 15:עַתָּ֖ה 16:שֻׁלַּ֣חְתִּי 17:אֵלֶ֑יךָ 18:וּבְדַבְּר֥וֹ 19:עִמִּ֛י 20:אֶת־ 21:הַדָּבָ֥ר 22:הַזֶּ֖ה 23:עָמַ֥דְתִּי 24:מַרְעִֽיד׃
+EN: He said#0 to#0 me#0, “Daniel, you#0 are a man who is highly precious. Consider carefully the words that I#0 am about to#1 say to#2 you#1. Stand up#0, for I#1 have now been sent to#3 you#2.”  And when he had said#1 this to#4 me#1, I#2 stood up#1 trembling.
+g 0 = He said
+g 1 = to#0 me
+g 2 = Daniel
+g 4 = who is highly precious
+g 5 = Consider carefully
+g 6 = the words
+g 7 = that
+g 10 = to#2 you
+g 11 = Stand up
+g 14 = for
+g 17 = to#3 you
+g 18 = And when he had said
+g 19 = to#4 me
+g 23 = I#2 stood up
+g 24 = trembling
+g 3 = a man
+g 8 = I#0
+g 9 = am about to say
+g 15 = now
+g 16 = I#1 have + been sent
+g 21 22 = this
+s 12 13 = The posture complement is implicit under “stand up.”
+s 20 = The object marker has no English counterpart.
+t you#0 are = English supplies the addressed subject and copula.
+
+@ 10:12
+HE: וַיֹּ֣אמֶר אֵלַי֮ אַל־תִּירָ֣א דָנִיֵּאל֒ כִּ֣י׀ מִן־הַיּ֣וֹם הָרִאשׁ֗וֹן אֲשֶׁ֨ר נָתַ֧תָּ אֶֽת־לִבְּךָ֛ לְהָבִ֧ין וּלְהִתְעַנּ֛וֹת לִפְנֵ֥י אֱלֹהֶ֖יךָ נִשְׁמְע֣וּ דְבָרֶ֑יךָ וַאֲנִי־בָ֖אתִי בִּדְבָרֶֽיךָ׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֵלַי֮ 2:אַל־ 3:תִּירָ֣א 4:דָנִיֵּאל֒ 5:כִּ֣י׀ 6:מִן־ 7:הַיּ֣וֹם 8:הָרִאשׁ֗וֹן 9:אֲשֶׁ֨ר 10:נָתַ֧תָּ 11:אֶֽת־ 12:לִבְּךָ֛ 13:לְהָבִ֧ין 14:וּלְהִתְעַנּ֛וֹת 15:לִפְנֵ֥י 16:אֱלֹהֶ֖יךָ 17:נִשְׁמְע֣וּ 18:דְבָרֶ֑יךָ 19:וַאֲנִי־ 20:בָ֖אתִי 21:בִּדְבָרֶֽיךָ׃
+EN: “Do not be afraid, Daniel,” he said, “for from the first day that you purposed to#0 understand and#0 to#1 humble yourself before your#0 God, your#1 words were heard, and#1 I have come in response to#2 them.
+g 0 = he said
+g 2 = Do not
+g 3 = be afraid
+g 4 = Daniel
+g 5 = for
+g 6 = from
+g 7 = day
+g 8 = the first
+g 9 = that
+g 13 = to#0 understand
+g 16 = your#0 God
+g 17 = were heard
+g 18 = your#1 words
+g 19 = and#1 I
+g 20 = have come
+g 21 = in response to them
+g 10 12 = you purposed // Putting the heart expresses intention.
+g 14 = and#0 to humble yourself
+g 15 = before
+s 1 = English leaves the recipient implicit in the following direct address.
+s 11 = The object marker has no English counterpart.
+
+@ 10:13
+HE: וְשַׂ֣ר׀ מַלְכ֣וּת פָּרַ֗ס עֹמֵ֤ד לְנֶגְדִּי֙ עֶשְׂרִ֣ים וְאֶחָ֣ד י֔וֹם וְהִנֵּ֣ה מִֽיכָאֵ֗ל אַחַ֛ד הַשָּׂרִ֥ים הָרִאשֹׁנִ֖ים בָּ֣א לְעָזְרֵ֑נִי וַאֲנִי֙ נוֹתַ֣רְתִּי שָׁ֔ם אֵ֖צֶל מַלְכֵ֥י פָרָֽס׃
+TOK: 0:וְשַׂ֣ר׀ 1:מַלְכ֣וּת 2:פָּרַ֗ס 3:עֹמֵ֤ד 4:לְנֶגְדִּי֙ 5:עֶשְׂרִ֣ים 6:וְאֶחָ֣ד 7:י֔וֹם 8:וְהִנֵּ֣ה 9:מִֽיכָאֵ֗ל 10:אַחַ֛ד 11:הַשָּׂרִ֥ים 12:הָרִאשֹׁנִ֖ים 13:בָּ֣א 14:לְעָזְרֵ֑נִי 15:וַאֲנִי֙ 16:נוֹתַ֣רְתִּי 17:שָׁ֔ם 18:אֵ֖צֶל 19:מַלְכֵ֥י 20:פָרָֽס׃
+EN: However, the#0 prince of#0 the#1 kingdom of#1 Persia#0 opposed me#0 for#0 twenty-one#0 days. Then Michael, one#1 of#2 the#2 chief princes, came to help me#1, for#1 I had been left there with the#3 kings of#3 Persia#1.
+g 0 = However, the prince
+g 1 = of#0 the kingdom
+g 2 = of#1 Persia
+g 3 = opposed
+g 4 = me#0
+g 7 = days
+g 10 = one#1
+g 13 = came
+g 14 = to help me
+g 15 = for#1 I
+g 16 = had been left
+g 17 = there
+g 18 = with
+g 19 = the#3 kings
+g 20 = of#3 Persia
+g 5 6 = for#0 twenty-one
+g 8 = Then
+g 9 = Michael
+g 11 = of#2 + princes
+g 12 = the#2 chief
+
+@ 10:14
+HE: וּבָ֙אתִי֙ לַהֲבִ֣ינְךָ֔ אֵ֛ת אֲשֶׁר־יִקְרָ֥ה לְעַמְּךָ֖ בְּאַחֲרִ֣ית הַיָּמִ֑ים כִּי־ע֥וֹד חָז֖וֹן לַיָּמִֽים׃
+TOK: 0:וּבָ֙אתִי֙ 1:לַהֲבִ֣ינְךָ֔ 2:אֵ֛ת 3:אֲשֶׁר־ 4:יִקְרָ֥ה 5:לְעַמְּךָ֖ 6:בְּאַחֲרִ֣ית 7:הַיָּמִ֑ים 8:כִּי־ 9:ע֥וֹד 10:חָז֖וֹן 11:לַיָּמִֽים׃
+EN: Now I have come to#0 explain to#1 you what will happen to#2 your people in the#0 latter days#0, for the#1 vision concerns those days#1.”
+g 0 = Now I have come
+g 1 = to#0 explain to you
+g 3 = what
+g 4 = will happen
+g 5 = to#2 your people
+g 6 = in the latter
+g 7 = days#0
+g 8 = for
+g 10 = the#1 vision
+g 11 = concerns those days
+s 2 = The object marker has no English counterpart.
+s 9 = English leaves the persistence or future force implicit in the time phrase.
+
+@ 10:15
+HE: וּבְדַבְּר֣וֹ עִמִּ֔י כַּדְּבָרִ֖ים הָאֵ֑לֶּה נָתַ֧תִּי פָנַ֛י אַ֖רְצָה וְנֶאֱלָֽמְתִּי׃
+TOK: 0:וּבְדַבְּר֣וֹ 1:עִמִּ֔י 2:כַּדְּבָרִ֖ים 3:הָאֵ֑לֶּה 4:נָתַ֧תִּי 5:פָנַ֛י 6:אַ֖רְצָה 7:וְנֶאֱלָֽמְתִּי׃
+EN: While he was speaking these words to me, I set my face toward the ground and became speechless.
+g 0 = While he was speaking
+g 1 = to me
+g 2 = words
+g 3 = these
+g 4 = I set
+g 5 = my face
+g 6 = toward the ground
+g 7 = and became speechless
+
+@ 10:16
+HE: וְהִנֵּ֗ה כִּדְמוּת֙ בְּנֵ֣י אָדָ֔ם נֹגֵ֖עַ עַל־שְׂפָתָ֑י וָאֶפְתַּח־פִּ֗י וָאֲדַבְּרָה֙ וָאֹֽמְרָה֙ אֶל־הָעֹמֵ֣ד לְנֶגְדִּ֔י אֲדֹנִ֗י בַּמַּרְאָה֙ נֶהֶפְכ֤וּ צִירַי֙ עָלַ֔י וְלֹ֥א עָצַ֖רְתִּי כֹּֽחַ׃
+TOK: 0:וְהִנֵּ֗ה 1:כִּדְמוּת֙ 2:בְּנֵ֣י 3:אָדָ֔ם 4:נֹגֵ֖עַ 5:עַל־ 6:שְׂפָתָ֑י 7:וָאֶפְתַּח־ 8:פִּ֗י 9:וָאֲדַבְּרָה֙ 10:וָאֹֽמְרָה֙ 11:אֶל־ 12:הָעֹמֵ֣ד 13:לְנֶגְדִּ֔י 14:אֲדֹנִ֗י 15:בַּמַּרְאָה֙ 16:נֶהֶפְכ֤וּ 17:צִירַי֙ 18:עָלַ֔י 19:וְלֹ֥א 20:עָצַ֖רְתִּי 21:כֹּֽחַ׃
+EN: And suddenly one#0 with#0 the#0 likeness of#0 a man touched my#0 lips, and#0 I#0 opened my#1 mouth and#1 said to the#1 one#1 standing before me, “My lord, because of#1 the#2 vision, I#1 am overcome with#1 anguish, and#2 I#2 have no strength.
+g 0 = And suddenly
+g 1 = with#0 the likeness
+g 2 3 = of#0 a man
+g 4 = touched
+g 6 = my#0 lips
+g 7 = and#0 I opened
+g 8 = my#1 mouth
+g 10 = and#1 said
+g 11 = to
+g 12 = the#1 one standing
+g 13 = before me
+g 14 = My lord
+g 15 = because of the vision
+g 17 = with#1 anguish
+g 21 = strength
+g 16 18 = I#1 am overcome
+g 19 = and#2 + no
+g 20 = I#2 have
+s 5 = English touched takes the lips as a direct object.
+s 9 = The speaking verb is implicit before the direct quotation formula.
+t one#0 = English supplies the subject described by the likeness.
+
+@ 10:17
+HE: וְהֵ֣יךְ יוּכַ֗ל עֶ֤בֶד אֲדֹנִי֙ זֶ֔ה לְדַבֵּ֖ר עִם־אֲדֹ֣נִי זֶ֑ה וַאֲנִ֤י מֵעַ֙תָּה֙ לֹֽא־יַעֲמָד־בִּ֣י כֹ֔חַ וּנְשָׁמָ֖ה לֹ֥א נִשְׁאֲרָה־בִֽי׃
+TOK: 0:וְהֵ֣יךְ 1:יוּכַ֗ל 2:עֶ֤בֶד 3:אֲדֹנִי֙ 4:זֶ֔ה 5:לְדַבֵּ֖ר 6:עִם־ 7:אֲדֹ֣נִי 8:זֶ֑ה 9:וַאֲנִ֤י 10:מֵעַ֙תָּה֙ 11:לֹֽא־ 12:יַעֲמָד־ 13:בִּ֣י 14:כֹ֔חַ 15:וּנְשָׁמָ֖ה 16:לֹ֥א 17:נִשְׁאֲרָה־ 18:בִֽי׃
+EN: How can I#0, your servant, speak with you, my lord? Now I#1 have no strength, nor is any breath left in me.”
+g 0 = How
+g 2 = servant
+g 3 = your
+g 5 = speak
+g 6 = with
+g 7 = my lord
+g 8 = you
+g 9 = I#1
+g 10 = Now
+g 11 = no
+g 12 = have
+g 14 = strength
+g 16 = nor
+g 18 = in me
+g 1 = can
+g 4 = I#0 // English recasts the speaker's demonstrative self-reference as first person.
+g 15 = any breath
+g 17 = is + left
+s 13 = The first in-me phrase is implicit after “I have.”
+
+@ 10:18
+HE: וַיֹּ֧סֶף וַיִּגַּע־בִּ֛י כְּמַרְאֵ֥ה אָדָ֖ם וַֽיְחַזְּקֵֽנִי׃
+TOK: 0:וַיֹּ֧סֶף 1:וַיִּגַּע־ 2:בִּ֛י 3:כְּמַרְאֵ֥ה 4:אָדָ֖ם 5:וַֽיְחַזְּקֵֽנִי׃
+EN: Again the#0 one with the#1 likeness of a man touched me#0 and strengthened me#1.
+g 0 = Again
+g 1 = touched
+g 2 = me#0
+g 3 = with the likeness
+g 4 = of a man
+g 5 = and strengthened me
+t the#0 one = English supplies the subject described by the likeness.
+
+@ 10:19
+HE: וַיֹּ֜אמֶר אַל־תִּירָ֧א אִישׁ־חֲמֻד֛וֹת שָׁל֥וֹם לָ֖ךְ חֲזַ֣ק וַחֲזָ֑ק וּֽבְדַבְּר֤וֹ עִמִּי֙ הִתְחַזַּ֔קְתִּי וָאֹֽמְרָ֛הּ יְדַבֵּ֥ר אֲדֹנִ֖י כִּ֥י חִזַּקְתָּֽנִי׃
+TOK: 0:וַיֹּ֜אמֶר 1:אַל־ 2:תִּירָ֧א 3:אִישׁ־ 4:חֲמֻד֛וֹת 5:שָׁל֥וֹם 6:לָ֖ךְ 7:חֲזַ֣ק 8:וַחֲזָ֑ק 9:וּֽבְדַבְּר֤וֹ 10:עִמִּי֙ 11:הִתְחַזַּ֔קְתִּי 12:וָאֹֽמְרָ֛הּ 13:יְדַבֵּ֥ר 14:אֲדֹנִ֖י 15:כִּ֥י 16:חִזַּקְתָּֽנִי׃
+EN: “Do not be#0 afraid, you#0 who are highly precious,” he#0 said#0. “Peace be#1 with#0 you#1! Be strong#0 now; be#2 very strong#1!”  As he#1 spoke with#1 me#0, I was strengthened#0 and said#1, “Speak, my lord, for you#2 have strengthened#1 me#1.”
+g 0 = he#0 said
+g 1 = Do not
+g 2 = be#0 afraid
+g 5 = Peace
+g 6 = with#0 you
+g 8 = be#2 very strong
+g 9 = As he spoke
+g 10 = with#1 me
+g 11 = I was strengthened
+g 12 = and said
+g 13 = Speak
+g 14 = my lord
+g 15 = for
+g 16 = you#2 have strengthened me
+g 3 = you#0 // English renders the vocative man as the person addressed.
+g 4 = who are highly precious
+g 7 = Be strong
+t now = English supplies the adverb of immediate encouragement.
+t be#1 = English supplies the copula in the peace wish.
+
+@ 10:20
+HE: וַיֹּ֗אמֶר הֲיָדַ֙עְתָּ֙ לָמָּה־בָּ֣אתִי אֵלֶ֔יךָ וְעַתָּ֣ה אָשׁ֔וּב לְהִלָּחֵ֖ם עִם־שַׂ֣ר פָּרָ֑ס וַאֲנִ֣י יוֹצֵ֔א וְהִנֵּ֥ה שַׂר־יָוָ֖ן בָּֽא׃
+TOK: 0:וַיֹּ֗אמֶר 1:הֲיָדַ֙עְתָּ֙ 2:לָמָּה־ 3:בָּ֣אתִי 4:אֵלֶ֔יךָ 5:וְעַתָּ֣ה 6:אָשׁ֔וּב 7:לְהִלָּחֵ֖ם 8:עִם־ 9:שַׂ֣ר 10:פָּרָ֑ס 11:וַאֲנִ֣י 12:יוֹצֵ֔א 13:וְהִנֵּ֥ה 14:שַׂר־ 15:יָוָ֖ן 16:בָּֽא׃
+EN: “Do you#0 know why I#0 have#0 come#0 to#0 you#1?” he said. “I#1 must return at once to#1 fight against the#0 prince#0 of#0 Persia, and when I#2 have#1 gone forth, behold, the#1 prince#1 of#1 Greece will come#1.
+g 0 = he said
+g 1 = Do you know
+g 2 = why
+g 3 = I#0 have come
+g 4 = to#0 you
+g 5 = at once
+g 6 = I#1 must return
+g 7 = to#1 fight
+g 8 = against
+g 9 = the#0 prince
+g 10 = of#0 Persia
+g 13 = behold
+g 14 = the#1 prince
+g 15 = of#1 Greece
+g 16 = will come
+g 11 = and + I#2
+g 12 = when + have#1 gone forth
+
+@ 10:21
+HE: אֲבָל֙ אַגִּ֣יד לְךָ֔ אֶת־הָרָשׁ֥וּם בִּכְתָ֖ב אֱמֶ֑ת וְאֵ֨ין אֶחָ֜ד מִתְחַזֵּ֤ק עִמִּי֙ עַל־אֵ֔לֶּה כִּ֥י אִם־מִיכָאֵ֖ל שַׂרְכֶֽם׃
+TOK: 0:אֲבָל֙ 1:אַגִּ֣יד 2:לְךָ֔ 3:אֶת־ 4:הָרָשׁ֥וּם 5:בִּכְתָ֖ב 6:אֱמֶ֑ת 7:וְאֵ֨ין 8:אֶחָ֜ד 9:מִתְחַזֵּ֤ק 10:עִמִּי֙ 11:עַל־ 12:אֵ֔לֶּה 13:כִּ֥י 14:אִם־ 15:מִיכָאֵ֖ל 16:שַׂרְכֶֽם׃
+EN: But first I will tell you what is inscribed in the#0 Book of Truth. Yet no one has the#1 courage to support me against these, except Michael your prince.
+g 1 = I will tell
+g 2 = you
+g 4 = what is inscribed
+g 5 = in the Book
+g 6 = of Truth
+g 7 = Yet no
+g 8 = one
+g 9 = has the courage
+g 10 = to support me
+g 11 = against
+g 12 = these
+g 15 = Michael
+g 16 = your prince
+g 0 = But
+g 13 14 = except
+s 3 = The object marker has no English counterpart.
+t first = English supplies a sequencing adverb.

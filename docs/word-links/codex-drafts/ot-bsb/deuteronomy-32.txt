@@ -1,0 +1,925 @@
+# Old Testament BSB review: Deuteronomy 32
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 32:1
+HE: הַאֲזִ֥ינוּ הַשָּׁמַ֖יִם וַאֲדַבֵּ֑רָה וְתִשְׁמַ֥ע הָאָ֖רֶץ אִמְרֵי־פִֽי׃
+TOK: 0:הַאֲזִ֥ינוּ 1:הַשָּׁמַ֖יִם 2:וַאֲדַבֵּ֑רָה 3:וְתִשְׁמַ֥ע 4:הָאָ֖רֶץ 5:אִמְרֵי־ 6:פִֽי׃
+EN: Give ear, O#0 heavens, and I will speak; hear, O#1 earth, the words of my mouth.
+g 0 = Give ear
+g 1 = O#0 heavens
+g 2 = and I will speak
+g 3 = hear
+g 4 = O#1 earth
+g 5 = the words
+g 6 = of my mouth
+
+@ 32:2
+HE: יַעֲרֹ֤ף כַּמָּטָר֙ לִקְחִ֔י תִּזַּ֥ל כַּטַּ֖ל אִמְרָתִ֑י כִּשְׂעִירִ֣ם עֲלֵי־דֶ֔שֶׁא וְכִרְבִיבִ֖ים עֲלֵי־עֵֽשֶׂב׃
+TOK: 0:יַעֲרֹ֤ף 1:כַּמָּטָר֙ 2:לִקְחִ֔י 3:תִּזַּ֥ל 4:כַּטַּ֖ל 5:אִמְרָתִ֑י 6:כִּשְׂעִירִ֣ם 7:עֲלֵי־ 8:דֶ֔שֶׁא 9:וְכִרְבִיבִ֖ים 10:עֲלֵי־ 11:עֵֽשֶׂב׃
+EN: Let my#0 teaching fall like#0 rain#0 and my#1 speech settle like#1 dew, like#2 gentle rain#1 on#0 new grass, like#3 showers on#1 tender plants.
+g 1 = like#0 rain
+g 3 = settle
+g 4 = like#1 dew
+g 6 = like#2 gentle rain
+g 7 = on#0
+g 8 = new grass
+g 10 = on#1
+g 11 = tender plants
+g 0 = Let + fall
+g 2 = my#0 teaching
+g 5 = my#1 speech
+g 9 = like#3 showers
+t and = BSB supplies an English coordinator between the first pair of similes.
+
+@ 32:3
+HE: כִּ֛י שֵׁ֥ם יְהוָ֖ה אֶקְרָ֑א הָב֥וּ גֹ֖דֶל לֵאלֹהֵֽינוּ׃
+TOK: 0:כִּ֛י 1:שֵׁ֥ם 2:יְהוָ֖ה 3:אֶקְרָ֑א 4:הָב֥וּ 5:גֹ֖דֶל 6:לֵאלֹהֵֽינוּ׃
+EN: For I will proclaim the#0 name of the#1 LORD. Ascribe greatness to our God!
+g 0 = For
+g 1 = the#0 name
+g 2 = of the LORD
+g 3 = I will proclaim
+g 4 = Ascribe
+g 5 = greatness
+g 6 = to our God
+
+@ 32:4
+HE: הַצּוּר֙ תָּמִ֣ים פָּעֳל֔וֹ כִּ֥י כָל־דְּרָכָ֖יו מִשְׁפָּ֑ט אֵ֤ל אֱמוּנָה֙ וְאֵ֣ין עָ֔וֶל צַדִּ֥יק וְיָשָׁ֖ר הֽוּא׃
+TOK: 0:הַצּוּר֙ 1:תָּמִ֣ים 2:פָּעֳל֔וֹ 3:כִּ֥י 4:כָל־ 5:דְּרָכָ֖יו 6:מִשְׁפָּ֑ט 7:אֵ֤ל 8:אֱמוּנָה֙ 9:וְאֵ֣ין 10:עָ֔וֶל 11:צַדִּ֥יק 12:וְיָשָׁ֖ר 13:הֽוּא׃
+EN: He#0 is#0 the Rock, His#0 work is#1 perfect; all His#1 ways are just. A God of faithfulness without injustice, righteous and upright is#2 He#1.
+g 0 = the Rock
+g 1 = perfect
+g 2 = His#0 work
+g 4 = all
+g 5 = His#1 ways
+g 6 = just
+g 7 = A God
+g 8 = of faithfulness
+g 9 = without
+g 10 = injustice
+g 11 = righteous
+g 12 = and upright
+g 13 = He#1
+s 3 = BSB presents the explanation without a causal conjunction.
+t He#0 is = BSB supplies the subject and copula introducing the title.
+t is#1 = BSB supplies the copula before the first adjective.
+t are = BSB supplies a copula in the clause about His ways.
+t is#2 = BSB supplies the copula after rendering the independent pronoun.
+
+@ 32:5
+HE: שִׁחֵ֥ת ל֛וֹ לֹ֖א בָּנָ֣יו מוּמָ֑ם דּ֥וֹר עִקֵּ֖שׁ וּפְתַלְתֹּֽל׃
+TOK: 0:שִׁחֵ֥ת 1:ל֛וֹ 2:לֹ֖א 3:בָּנָ֣יו 4:מוּמָ֑ם 5:דּ֥וֹר 6:עִקֵּ֖שׁ 7:וּפְתַלְתֹּֽל׃
+EN: His#0 people have acted corruptly toward Him; the spot on them is not that of#0 His#1 children, but of#1 a perverse and crooked generation.
+g 0 = have acted corruptly
+g 1 = toward Him
+g 2 = not
+g 7 = and crooked
+g 3 = of#0 His children
+g 4 = the spot on them
+g 5 = of#1 a + generation
+g 6 = perverse
+t His#0 people = BSB supplies and names the subject of the first verb.
+t is = BSB supplies a nominal copula.
+t that = BSB supplies a substitute for the repeated “spot.”
+t but = BSB supplies the contrastive connective.
+
+@ 32:6
+HE: הֲ־לַיְהוָה֙ תִּגְמְלוּ־זֹ֔את עַ֥ם נָבָ֖ל וְלֹ֣א חָכָ֑ם הֲלוֹא־הוּא֙ אָבִ֣יךָ קָּנֶ֔ךָ ה֥וּא עָֽשְׂךָ֖ וַֽיְכֹנְנֶֽךָ׃
+TOK: 0:הֲ־ 1:לַיְהוָה֙ 2:תִּגְמְלוּ־ 3:זֹ֔את 4:עַ֥ם 5:נָבָ֖ל 6:וְלֹ֣א 7:חָכָ֑ם 8:הֲלוֹא־ 9:הוּא֙ 10:אָבִ֣יךָ 11:קָּנֶ֔ךָ 12:ה֥וּא 13:עָֽשְׂךָ֖ 14:וַֽיְכֹנְנֶֽךָ׃
+EN: Is#0 this how you#0 repay the LORD, O foolish and#0 senseless people? Is#1 He#0 not#0 your Father and#1 Creator? Has He#1 not#1 made you#1 and#2 established you#2?
+g 1 = the LORD
+g 2 = how you repay
+g 9 = He#0
+g 10 = your Father
+g 14 = and#2 established you
+g 4 = O + people
+g 5 = foolish
+g 6 = and#0
+g 7 = senseless
+g 3 = this
+g 11 = Creator
+g 12 = He#1
+s 0 = BSB expresses the yes/no particle in the introductory question construction.
+t Is#0 = BSB supplies the copula in the introductory question.
+t Is#1 = BSB supplies the copula with its question and stated subject.
+t and#1 = BSB supplies the coordinator before the second title.
+g 13 = made you + Has
+g 8 = not#0 + not#1
+
+@ 32:7
+HE: זְכֹר֙ יְמ֣וֹת עוֹלָ֔ם בִּ֖ינוּ שְׁנ֣וֹת דּוֹר־וָד֑וֹר שְׁאַ֤ל אָבִ֙יךָ֙ וְיַגֵּ֔דְךָ זְקֵנֶ֖יךָ וְיֹ֥אמְרוּ לָֽךְ׃
+TOK: 0:זְכֹר֙ 1:יְמ֣וֹת 2:עוֹלָ֔ם 3:בִּ֖ינוּ 4:שְׁנ֣וֹת 5:דּוֹר־ 6:וָד֑וֹר 7:שְׁאַ֤ל 8:אָבִ֙יךָ֙ 9:וְיַגֵּ֔דְךָ 10:זְקֵנֶ֖יךָ 11:וְיֹ֥אמְרוּ 12:לָֽךְ׃
+EN: Remember the#0 days of old; consider the#1 years long past. Ask your#0 father, and#0 he will#0 tell you#0, your#1 elders, and#1 they will#1 inform you#1.
+g 0 = Remember
+g 1 = the#0 days
+g 2 = of old
+g 3 = consider
+g 4 = the#1 years
+g 7 = Ask
+g 8 = your#0 father
+g 9 = and#0 he will tell you
+g 10 = your#1 elders
+g 11 = and#1 they will inform
+g 12 = you#1
+g 5 6 = long past
+
+@ 32:8
+HE: בְּהַנְחֵ֤ל עֶלְיוֹן֙ גּוֹיִ֔ם בְּהַפְרִיד֖וֹ בְּנֵ֣י אָדָ֑ם יַצֵּב֙ גְּבֻלֹ֣ת עַמִּ֔ים לְמִסְפַּ֖ר בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:בְּהַנְחֵ֤ל 1:עֶלְיוֹן֙ 2:גּוֹיִ֔ם 3:בְּהַפְרִיד֖וֹ 4:בְּנֵ֣י 5:אָדָ֑ם 6:יַצֵּב֙ 7:גְּבֻלֹ֣ת 8:עַמִּ֔ים 9:לְמִסְפַּ֖ר 10:בְּנֵ֥י 11:יִשְׂרָאֵֽל׃
+EN: When the#0 Most High gave the#1 nations their inheritance, when He#0 divided the#2 sons#0 of#0 man, He#1 set the#3 boundaries of#1 the#4 peoples according to the#5 number of#2 the#6 sons#1 of#3 God.
+g 3 = when He divided
+g 4 = the#2 sons
+g 5 = of#0 man
+g 6 = He#1 set
+g 7 = the#3 boundaries
+g 8 = of#1 the peoples
+g 9 = according to the number
+g 0 = When + gave + their inheritance
+g 1 = the#0 Most High
+g 2 = the#1 nations
+s 10 11 = Variant place deut-32-8: the installed text has the sons of Israel.
+t of#2 the sons of God = Variant place deut-32-8: BSB follows the sons of God reading of 4QDeutʲ.
+
+@ 32:9
+HE: כִּ֛י חֵ֥לֶק יְהֹוָ֖ה עַמּ֑וֹ יַעֲקֹ֖ב חֶ֥בֶל נַחֲלָתֽוֹ׃
+TOK: 0:כִּ֛י 1:חֵ֥לֶק 2:יְהֹוָ֖ה 3:עַמּ֑וֹ 4:יַעֲקֹ֖ב 5:חֶ֥בֶל 6:נַחֲלָתֽוֹ׃
+EN: But the LORD’s portion is His#0 people, Jacob His#1 allotted inheritance.
+g 0 = But
+g 1 = portion
+g 2 = the LORD’s
+g 3 = His#0 people
+g 4 = Jacob
+g 5 = allotted
+g 6 = His#1 + inheritance
+t is = BSB supplies a copula in the first nominal clause.
+
+@ 32:10
+HE: יִמְצָאֵ֙הוּ֙ בְּאֶ֣רֶץ מִדְבָּ֔ר וּבְתֹ֖הוּ יְלֵ֣ל יְשִׁמֹ֑ן יְסֹֽבְבֶ֙נְהוּ֙ יְב֣וֹנְנֵ֔הוּ יִצְּרֶ֖נְהוּ כְּאִישׁ֥וֹן עֵינֽוֹ׃
+TOK: 0:יִמְצָאֵ֙הוּ֙ 1:בְּאֶ֣רֶץ 2:מִדְבָּ֔ר 3:וּבְתֹ֖הוּ 4:יְלֵ֣ל 5:יְשִׁמֹ֑ן 6:יְסֹֽבְבֶ֙נְהוּ֙ 7:יְב֣וֹנְנֵ֔הוּ 8:יִצְּרֶ֖נְהוּ 9:כְּאִישׁ֥וֹן 10:עֵינֽוֹ׃
+EN: He#0 found him#0 in#0 a#0 desert land, in#1 a#1 barren, howling wilderness; He#1 surrounded him#1, He#2 instructed him#2, He#3 guarded him#3 as the apple of His eye.
+g 0 = He#0 found him
+g 3 = in#1 a barren
+g 4 = howling
+g 5 = wilderness
+g 6 = He#1 surrounded him
+g 7 = He#2 instructed him
+g 8 = He#3 guarded him
+g 9 = as the apple
+g 10 = of His eye
+g 1 = in#0 a + land
+g 2 = desert
+
+@ 32:11
+HE: כְּנֶ֙שֶׁר֙ יָעִ֣יר קִנּ֔וֹ עַל־גּוֹזָלָ֖יו יְרַחֵ֑ף יִפְרֹ֤שׂ כְּנָפָיו֙ יִקָּחֵ֔הוּ יִשָּׂאֵ֖הוּ עַל־אֶבְרָתֽוֹ׃
+TOK: 0:כְּנֶ֙שֶׁר֙ 1:יָעִ֣יר 2:קִנּ֔וֹ 3:עַל־ 4:גּוֹזָלָ֖יו 5:יְרַחֵ֑ף 6:יִפְרֹ֤שׂ 7:כְּנָפָיו֙ 8:יִקָּחֵ֔הוּ 9:יִשָּׂאֵ֖הוּ 10:עַל־ 11:אֶבְרָתֽוֹ׃
+EN: As an eagle stirs up its#0 nest and#0 hovers over its#1 young, He spread His#0 wings to catch them#0 and#1 carried them#1 on His#1 pinions.
+g 0 = As an eagle
+g 1 = stirs up
+g 2 = its#0 nest
+g 3 = over
+g 4 = its#1 young
+g 6 = He spread
+g 7 = His#0 wings
+g 8 = to catch them
+g 9 = carried them
+g 10 = on
+g 11 = His#1 pinions
+g 5 = hovers
+t and#0 = BSB supplies the first coordinator in the comparison.
+t and#1 = BSB supplies the coordinator in the final clause.
+
+@ 32:12
+HE: יְהוָ֖ה בָּדָ֣ד יַנְחֶ֑נּוּ וְאֵ֥ין עִמּ֖וֹ אֵ֥ל נֵכָֽר׃
+TOK: 0:יְהוָ֖ה 1:בָּדָ֣ד 2:יַנְחֶ֑נּוּ 3:וְאֵ֥ין 4:עִמּ֖וֹ 5:אֵ֥ל 6:נֵכָֽר׃
+EN: The LORD alone led him#0, and no foreign god was with him#1.
+g 0 = The LORD
+g 1 = alone
+g 2 = led him
+g 4 = with him
+g 5 = god
+g 6 = foreign
+g 3 = and no + was
+
+@ 32:13
+HE: יַרְכִּבֵ֙הוּ֙ עַל־במותי אָ֔רֶץ וַיֹּאכַ֖ל תְּנוּבֹ֣ת שָׂדָ֑י וַיֵּנִקֵ֤הֽוּ דְבַשׁ֙ מִסֶּ֔לַע וְשֶׁ֖מֶן מֵחַלְמִ֥ישׁ צֽוּר׃
+TOK: 0:יַרְכִּבֵ֙הוּ֙ 1:עַל־ 2:במותי 3:אָ֔רֶץ 4:וַיֹּאכַ֖ל 5:תְּנוּבֹ֣ת 6:שָׂדָ֑י 7:וַיֵּנִקֵ֤הֽוּ 8:דְבַשׁ֙ 9:מִסֶּ֔לַע 10:וְשֶׁ֖מֶן 11:מֵחַלְמִ֥ישׁ 12:צֽוּר׃
+EN: He#0 made him#0 ride on the#0 heights of#0 the#1 land and#0 fed him#1 the#2 produce of#1 the#3 field. He#1 nourished him#2 with honey from#0 the#4 rock and#1 oil from#1 the#5 flinty crag,
+g 0 = He#0 made him ride
+g 1 = on
+g 3 = of#0 the land
+g 5 = the#2 produce
+g 6 = of#1 the field
+g 7 = He#1 nourished him
+g 8 = with honey
+g 9 = from#0 the rock
+g 10 = and#1 oil
+g 2 = the#0 heights // Written במותי; the qere is בָּ֣מֳתֵי.
+g 11 = from#1 + flinty
+g 12 = the#5 + crag
+s 4 = The installed verb has Israel as the eater; BSB agrees in agency with the Samaritan causative.
+t and#0 fed him = BSB prints the causative sense and singular object of the recorded Samaritan reading.
+
+@ 32:14
+HE: חֶמְאַ֨ת בָּקָ֜ר וַחֲלֵ֣ב צֹ֗אן עִם־חֵ֨לֶב כָּרִ֜ים וְאֵילִ֤ים בְּנֵֽי־בָשָׁן֙ וְעַתּוּדִ֔ים עִם־חֵ֖לֶב כִּלְי֣וֹת חִטָּ֑ה וְדַם־עֵנָ֖ב תִּשְׁתֶּה־חָֽמֶר׃
+TOK: 0:חֶמְאַ֨ת 1:בָּקָ֜ר 2:וַחֲלֵ֣ב 3:צֹ֗אן 4:עִם־ 5:חֵ֨לֶב 6:כָּרִ֜ים 7:וְאֵילִ֤ים 8:בְּנֵֽי־ 9:בָשָׁן֙ 10:וְעַתּוּדִ֔ים 11:עִם־ 12:חֵ֖לֶב 13:כִּלְי֣וֹת 14:חִטָּ֑ה 15:וְדַם־ 16:עֵנָ֖ב 17:תִּשְׁתֶּה־ 18:חָֽמֶר׃
+EN: with#0 curds from#0 the#0 herd and#0 milk from#1 the#1 flock, with#1 the#2 fat of#0 lambs, with#2 rams from#2 Bashan, and#1 goats, with#3 the#3 choicest grains of#1 wheat. From the#4 juice of#2 the#5 finest grapes you drank the#6 wine.
+g 0 = with#0 curds
+g 1 = from#0 the herd
+g 2 = and#0 milk
+g 3 = from#1 the flock
+g 4 = with#1
+g 5 = the#2 fat
+g 6 = of#0 lambs
+g 10 = and#1 goats
+g 11 = with#3
+g 12 = the#3 choicest
+g 13 = grains
+g 14 = of#1 wheat
+g 17 = you drank
+g 18 = the#6 wine
+g 7 = with#2 rams
+g 8 = from#2
+g 9 = Bashan
+g 15 = From the juice
+g 16 = of#2 the finest grapes
+
+@ 32:15
+HE: וַיִּשְׁמַ֤ן יְשֻׁרוּן֙ וַיִּבְעָ֔ט שָׁמַ֖נְתָּ עָבִ֣יתָ כָּשִׂ֑יתָ וַיִּטֹּשׁ֙ אֱל֣וֹהַ עָשָׂ֔הוּ וַיְנַבֵּ֖ל צ֥וּר יְשֻׁעָתֽוֹ׃
+TOK: 0:וַיִּשְׁמַ֤ן 1:יְשֻׁרוּן֙ 2:וַיִּבְעָ֔ט 3:שָׁמַ֖נְתָּ 4:עָבִ֣יתָ 5:כָּשִׂ֑יתָ 6:וַיִּטֹּשׁ֙ 7:אֱל֣וֹהַ 8:עָשָׂ֔הוּ 9:וַיְנַבֵּ֖ל 10:צ֥וּר 11:יְשֻׁעָתֽוֹ׃
+EN: But Jeshurun grew fat#0 and#0 kicked— becoming fat#1, bloated, and#1 gorged. He abandoned the#0 God who made him and#2 scorned the#1 Rock of his salvation.
+g 0 = But + grew fat
+g 1 = Jeshurun
+g 2 = and#0 kicked
+g 3 = becoming fat
+g 4 = bloated
+g 6 = He abandoned
+g 7 = the#0 God
+g 8 = who made him
+g 9 = and#2 scorned
+g 10 = the#1 Rock
+g 11 = of his salvation
+g 5 = gorged
+t and#1 = BSB supplies the coordinator in the three-part description.
+
+@ 32:16
+HE: יַקְנִאֻ֖הוּ בְּזָרִ֑ים בְּתוֹעֵבֹ֖ת יַכְעִיסֻֽהוּ׃
+TOK: 0:יַקְנִאֻ֖הוּ 1:בְּזָרִ֑ים 2:בְּתוֹעֵבֹ֖ת 3:יַכְעִיסֻֽהוּ׃
+EN: They provoked His jealousy with#0 foreign gods; they enraged Him with#1 abominations.
+g 0 = They provoked His jealousy
+g 1 = with#0 foreign gods
+g 2 = with#1 abominations
+g 3 = they enraged Him
+
+@ 32:17
+HE: יִזְבְּח֗וּ לַשֵּׁדִים֙ לֹ֣א אֱלֹ֔הַ אֱלֹהִ֖ים לֹ֣א יְדָע֑וּם חֲדָשִׁים֙ מִקָּרֹ֣ב בָּ֔אוּ לֹ֥א שְׂעָר֖וּם אֲבֹתֵיכֶֽם׃
+TOK: 0:יִזְבְּח֗וּ 1:לַשֵּׁדִים֙ 2:לֹ֣א 3:אֱלֹ֔הַ 4:אֱלֹהִ֖ים 5:לֹ֣א 6:יְדָע֑וּם 7:חֲדָשִׁים֙ 8:מִקָּרֹ֣ב 9:בָּ֔אוּ 10:לֹ֥א 11:שְׂעָר֖וּם 12:אֲבֹתֵיכֶֽם׃
+EN: They sacrificed to#0 demons, not#0 to#1 God, to#2 gods#0 they had not#1 known, to#3 newly arrived gods#1, which your fathers did not#2 fear.
+g 0 = They sacrificed
+g 1 = to#0 demons
+g 2 = not#0
+g 3 = to#1 God
+g 4 = to#2 gods + to#3 + gods#1
+g 5 = not#1
+g 6 = they had + known
+g 7 = newly
+g 9 = arrived
+g 10 = not#2
+g 11 = did + fear
+g 12 = your fathers
+s 8 = BSB reports the recency once within “newly arrived.”
+t which = BSB supplies the relative marker introducing the last clause.
+
+@ 32:18
+HE: צ֥וּר יְלָדְךָ֖ תֶּ֑שִׁי וַתִּשְׁכַּ֖ח אֵ֥ל מְחֹלְלֶֽךָ׃
+TOK: 0:צ֥וּר 1:יְלָדְךָ֖ 2:תֶּ֑שִׁי 3:וַתִּשְׁכַּ֖ח 4:אֵ֥ל 5:מְחֹלְלֶֽךָ׃
+EN: You ignored the#0 Rock who#0 brought you#0 forth; you#1 forgot the#1 God who#1 gave you#2 birth.
+g 0 = the#0 Rock
+g 1 = who#0 brought you forth
+g 2 = You ignored
+g 3 = you#1 forgot
+g 4 = the#1 God
+g 5 = who#1 gave you birth
+
+@ 32:19
+HE: וַיַּ֥רְא יְהוָ֖ה וַיִּנְאָ֑ץ מִכַּ֥עַס בָּנָ֖יו וּבְנֹתָֽיו׃
+TOK: 0:וַיַּ֥רְא 1:יְהוָ֖ה 2:וַיִּנְאָ֑ץ 3:מִכַּ֥עַס 4:בָּנָ֖יו 5:וּבְנֹתָֽיו׃
+EN: When the LORD saw this, He rejected them, provoked to anger by His sons and daughters.
+g 1 = the LORD
+g 2 = He rejected
+g 3 = provoked to anger
+g 4 = by His sons
+g 5 = and daughters
+g 0 = When + saw
+t this = BSB supplies the object of seeing.
+t them = BSB supplies the object of rejection.
+
+@ 32:20
+HE: וַיֹּ֗אמֶר אַסְתִּ֤ירָה פָנַי֙ מֵהֶ֔ם אֶרְאֶ֖ה מָ֣ה אַחֲרִיתָ֑ם כִּ֣י ד֤וֹר תַּהְפֻּכֹת֙ הֵ֔מָּה בָּנִ֖ים לֹא־אֵמֻ֥ן בָּֽם׃
+TOK: 0:וַיֹּ֗אמֶר 1:אַסְתִּ֤ירָה 2:פָנַי֙ 3:מֵהֶ֔ם 4:אֶרְאֶ֖ה 5:מָ֣ה 6:אַחֲרִיתָ֑ם 7:כִּ֣י 8:ד֤וֹר 9:תַּהְפֻּכֹת֙ 10:הֵ֔מָּה 11:בָּנִ֖ים 12:לֹא־ 13:אֵמֻ֥ן 14:בָּֽם׃
+EN: He said: “I#0 will#0 hide My face from them; I#1 will#1 see what will#2 be their end. For they are a perverse generation— children of unfaithfulness.
+g 0 = He said
+g 1 = I#0 will hide
+g 4 = I#1 will see
+g 5 = what
+g 6 = their end
+g 7 = For
+g 11 = children
+g 12 13 = of unfaithfulness
+g 2 = My face
+g 3 = from them
+g 8 = a + generation
+g 9 = perverse
+g 10 = they
+s 14 = BSB expresses the lack of fidelity as a description of the children.
+t will#2 be = BSB supplies a future copula for the question's nominal clause.
+t are = BSB supplies a copula after the explicit pronoun.
+
+@ 32:21
+HE: הֵ֚ם קִנְא֣וּנִי בְלֹא־אֵ֔ל כִּעֲס֖וּנִי בְּהַבְלֵיהֶ֑ם וַאֲנִי֙ אַקְנִיאֵ֣ם בְּלֹא־עָ֔ם בְּג֥וֹי נָבָ֖ל אַכְעִיסֵֽם׃
+TOK: 0:הֵ֚ם 1:קִנְא֣וּנִי 2:בְלֹא־ 3:אֵ֔ל 4:כִּעֲס֖וּנִי 5:בְּהַבְלֵיהֶ֑ם 6:וַאֲנִי֙ 7:אַקְנִיאֵ֣ם 8:בְּלֹא־ 9:עָ֔ם 10:בְּג֥וֹי 11:נָבָ֖ל 12:אַכְעִיסֵֽם׃
+EN: They have#0 provoked My jealousy by#0 that which is not#0 God; they have#1 enraged Me with their worthless idols. So I#0 will#0 make#0 them#0 jealous by#1 those who are not#1 a#0 people; I#1 will#1 make#1 them#1 angry by#2 a#1 nation without understanding.
+g 0 = They
+g 1 = have#0 provoked My jealousy
+g 3 = God
+g 4 = they have enraged Me
+g 5 = with their worthless idols
+g 6 = So I
+g 7 = will#0 make them jealous
+g 9 = a#0 people
+g 10 = by#2 a nation
+g 11 = without understanding
+g 12 = I#1 will make them angry
+g 2 = by#0 + not#0
+g 8 = by#1 + not#1
+t that which is = BSB supplies the generic referent and copula.
+t those who are = BSB supplies the generic referent and copula in the parallel clause.
+
+@ 32:22
+HE: כִּי־אֵשׁ֙ קָדְחָ֣ה בְאַפִּ֔י וַתִּיקַ֖ד עַד־שְׁא֣וֹל תַּחְתִּ֑ית וַתֹּ֤אכַל אֶ֙רֶץ֙ וִֽיבֻלָ֔הּ וַתְּלַהֵ֖ט מוֹסְדֵ֥י הָרִֽים׃
+TOK: 0:כִּי־ 1:אֵשׁ֙ 2:קָדְחָ֣ה 3:בְאַפִּ֔י 4:וַתִּיקַ֖ד 5:עַד־ 6:שְׁא֣וֹל 7:תַּחְתִּ֑ית 8:וַתֹּ֤אכַל 9:אֶ֙רֶץ֙ 10:וִֽיבֻלָ֔הּ 11:וַתְּלַהֵ֖ט 12:מוֹסְדֵ֥י 13:הָרִֽים׃
+EN: For a fire has been kindled by My anger, and#0 it#0 burns to the#0 depths of#0 Sheol; it#1 consumes the#1 earth and#1 its produce, and#2 scorches the#2 foundations of#1 the#3 mountains.
+g 0 = For
+g 1 = a fire
+g 2 = has been kindled
+g 3 = by My anger
+g 4 = and#0 it burns
+g 5 = to
+g 6 = of#0 Sheol
+g 7 = the#0 depths
+g 8 = it#1 consumes
+g 9 = the#1 earth
+g 10 = and#1 its produce
+g 11 = and#2 scorches
+g 12 = the#2 foundations
+g 13 = of#1 the mountains
+
+@ 32:23
+HE: אַסְפֶּ֥ה עָלֵ֖ימוֹ רָע֑וֹת חִצַּ֖י אֲכַלֶּה־בָּֽם׃
+TOK: 0:אַסְפֶּ֥ה 1:עָלֵ֖ימוֹ 2:רָע֑וֹת 3:חִצַּ֖י 4:אֲכַלֶּה־ 5:בָּֽם׃
+EN: I#0 will#0 heap disasters upon them#0; I#1 will#1 spend My arrows against them#1.
+g 0 = I#0 will heap
+g 1 = upon them
+g 2 = disasters
+g 3 = My arrows
+g 4 = I#1 will spend
+g 5 = against them
+
+@ 32:24
+HE: מְזֵ֥י רָעָ֛ב וּלְחֻ֥מֵי רֶ֖שֶׁף וְקֶ֣טֶב מְרִירִ֑י וְשֶׁן־בְּהֵמוֹת֙ אֲשַׁלַּח־בָּ֔ם עִם־חֲמַ֖ת זֹחֲלֵ֥י עָפָֽר׃
+TOK: 0:מְזֵ֥י 1:רָעָ֛ב 2:וּלְחֻ֥מֵי 3:רֶ֖שֶׁף 4:וְקֶ֣טֶב 5:מְרִירִ֑י 6:וְשֶׁן־ 7:בְּהֵמוֹת֙ 8:אֲשַׁלַּח־ 9:בָּ֔ם 10:עִם־ 11:חֲמַ֖ת 12:זֹחֲלֵ֥י 13:עָפָֽר׃
+EN: They will#0 be wasted from hunger and#0 ravaged by pestilence and#1 bitter plague; I will#1 send the#0 fangs of#0 wild beasts against them, with the#1 venom of#1 vipers that slither in the#2 dust.
+g 0 = They will be wasted
+g 1 = from hunger
+g 2 = and#0 ravaged
+g 3 = by pestilence
+g 4 = and#1 + plague
+g 5 = bitter
+g 6 = the#0 fangs
+g 7 = of#0 wild beasts
+g 8 = I will send
+g 9 = against them
+g 10 = with
+g 11 = the#1 venom
+g 12 = of#1 vipers that slither in
+g 13 = the#2 dust
+
+@ 32:25
+HE: מִחוּץ֙ תְּשַׁכֶּל־חֶ֔רֶב וּמֵחֲדָרִ֖ים אֵימָ֑ה גַּם־בָּחוּר֙ גַּם־בְּתוּלָ֔ה יוֹנֵ֖ק עִם־אִ֥ישׁ שֵׂיבָֽה׃
+TOK: 0:מִחוּץ֙ 1:תְּשַׁכֶּל־ 2:חֶ֔רֶב 3:וּמֵחֲדָרִ֖ים 4:אֵימָ֑ה 5:גַּם־ 6:בָּחוּר֙ 7:גַּם־ 8:בְּתוּלָ֔ה 9:יוֹנֵ֖ק 10:עִם־ 11:אִ֥ישׁ 12:שֵׂיבָֽה׃
+EN: Outside, the#0 sword will#0 take their children, and#0 inside, terror will#1 strike the#1 young#0 man#0 and#1 the#2 young#1 woman, the#3 infant and#2 the#4 gray-haired man#1.
+g 0 = Outside
+g 1 = will#0 take their children
+g 2 = the#0 sword
+g 3 = and#0 inside
+g 6 = the#1 young man
+g 8 = the#2 young woman
+g 9 = the#3 infant
+g 10 = and#2
+g 11 = man#1
+g 12 = the#4 gray-haired
+g 4 = terror
+g 7 = and#1
+s 5 = The first additive marker is implicit in the recast list.
+t will#1 strike = BSB supplies a predicate for the second source noun.
+
+@ 32:26
+HE: אָמַ֖רְתִּי אַפְאֵיהֶ֑ם אַשְׁבִּ֥יתָה מֵאֱנ֖וֹשׁ זִכְרָֽם׃
+TOK: 0:אָמַ֖רְתִּי 1:אַפְאֵיהֶ֑ם 2:אַשְׁבִּ֥יתָה 3:מֵאֱנ֖וֹשׁ 4:זִכְרָֽם׃
+EN: I#0 would#0 have said that I#1 would#1 cut them to pieces and blot out their memory from mankind,
+g 1 = I#1 would cut them to pieces
+g 3 = from mankind
+g 4 = their memory
+g 0 = I#0 would have said
+g 2 = blot out
+t that = BSB supplies the complement marker.
+t and = BSB supplies the coordinator before the second verb.
+
+@ 32:27
+HE: לוּלֵ֗י כַּ֤עַס אוֹיֵב֙ אָג֔וּר פֶּֽן־יְנַכְּר֖וּ צָרֵ֑ימוֹ פֶּן־יֹֽאמְרוּ֙ יָדֵ֣ינוּ רָ֔מָה וְלֹ֥א יְהוָ֖ה פָּעַ֥ל כָּל־זֹֽאת׃
+TOK: 0:לוּלֵ֗י 1:כַּ֤עַס 2:אוֹיֵב֙ 3:אָג֔וּר 4:פֶּֽן־ 5:יְנַכְּר֖וּ 6:צָרֵ֑ימוֹ 7:פֶּן־ 8:יֹֽאמְרוּ֙ 9:יָדֵ֣ינוּ 10:רָ֔מָה 11:וְלֹ֥א 12:יְהוָ֖ה 13:פָּעַ֥ל 14:כָּל־ 15:זֹֽאת׃
+EN: if I had not#0 dreaded the#0 taunt of the#1 enemy, lest their adversaries misunderstand and say: ‘Our own hand has prevailed; it was not#1 the#2 LORD who did all this.’”
+g 1 = the#0 taunt
+g 2 = of the enemy
+g 5 = misunderstand
+g 6 = their adversaries
+g 9 = Our own hand
+g 10 = has prevailed
+g 12 = the#2 LORD
+g 13 = who did
+g 14 = all
+g 15 = this
+g 0 = if + not#0
+g 3 = I had + dreaded
+g 4 = lest
+g 7 = and
+g 8 = say
+g 11 = not#1
+t it was = BSB supplies the subject and copula in the last clause.
+
+@ 32:28
+HE: כִּי־ג֛וֹי אֹבַ֥ד עֵצ֖וֹת הֵ֑מָּה וְאֵ֥ין בָּהֶ֖ם תְּבוּנָֽה׃
+TOK: 0:כִּי־ 1:ג֛וֹי 2:אֹבַ֥ד 3:עֵצ֖וֹת 4:הֵ֑מָּה 5:וְאֵ֥ין 6:בָּהֶ֖ם 7:תְּבוּנָֽה׃
+EN: Israel is a nation devoid of counsel, with no understanding among them.
+g 2 = devoid
+g 3 = of counsel
+g 5 = with no
+g 6 = among them
+g 7 = understanding
+g 1 = a nation
+g 4 = Israel // BSB names the referent of the independent pronoun.
+s 0 = BSB begins without an explicit explanatory conjunction.
+t is = BSB supplies the copula after rendering the subject.
+
+@ 32:29
+HE: ל֥וּ חָכְמ֖וּ יַשְׂכִּ֣ילוּ זֹ֑את יָבִ֖ינוּ לְאַחֲרִיתָֽם׃
+TOK: 0:ל֥וּ 1:חָכְמ֖וּ 2:יַשְׂכִּ֣ילוּ 3:זֹ֑את 4:יָבִ֖ינוּ 5:לְאַחֲרִיתָֽם׃
+EN: If only they#0 were wise, they#1 would#0 understand it; they#2 would#1 comprehend their fate.
+g 0 = If only
+g 1 = they#0 were wise
+g 2 = they#1 would understand
+g 3 = it
+g 4 = they#2 would comprehend
+g 5 = their fate
+
+@ 32:30
+HE: אֵיכָ֞ה יִרְדֹּ֤ף אֶחָד֙ אֶ֔לֶף וּשְׁנַ֖יִם יָנִ֣יסוּ רְבָבָ֑ה אִם־לֹא֙ כִּי־צוּרָ֣ם מְכָרָ֔ם וַֽיהוָ֖ה הִסְגִּירָֽם׃
+TOK: 0:אֵיכָ֞ה 1:יִרְדֹּ֤ף 2:אֶחָד֙ 3:אֶ֔לֶף 4:וּשְׁנַ֖יִם 5:יָנִ֣יסוּ 6:רְבָבָ֑ה 7:אִם־ 8:לֹא֙ 9:כִּי־ 10:צוּרָ֣ם 11:מְכָרָ֔ם 12:וַֽיהוָ֖ה 13:הִסְגִּירָֽם׃
+EN: How could one man pursue a thousand#0, or two put ten thousand#1 to flight, unless#0 their Rock had#0 sold them#0, unless#1 the LORD had#1 given them#1 up?
+g 0 = How
+g 3 = a thousand
+g 4 = or two
+g 10 = their Rock
+g 11 = had#0 sold them
+g 13 = had#1 given them up
+g 1 = could + pursue
+g 2 = one
+g 5 = put + to flight
+g 6 = ten thousand
+g 7 8 9 = unless#0 + unless#1
+g 12 = the LORD
+t man = BSB supplies the noun counted by “one.”
+
+@ 32:31
+HE: כִּ֛י לֹ֥א כְצוּרֵ֖נוּ צוּרָ֑ם וְאֹיְבֵ֖ינוּ פְּלִילִֽים׃
+TOK: 0:כִּ֛י 1:לֹ֥א 2:כְצוּרֵ֖נוּ 3:צוּרָ֑ם 4:וְאֹיְבֵ֖ינוּ 5:פְּלִילִֽים׃
+EN: For their rock is not like our#0 Rock, even our#1 enemies concede.
+g 0 = For
+g 4 = even our enemies
+g 5 = concede
+g 1 = not
+g 2 = like our Rock
+g 3 = their rock
+t is = BSB supplies a nominal copula.
+
+@ 32:32
+HE: כִּֽי־מִגֶּ֤פֶן סְדֹם֙ גַּפְנָ֔ם וּמִשַּׁדְמֹ֖ת עֲמֹרָ֑ה עֲנָבֵ֙מוֹ֙ עִנְּבֵי־ר֔וֹשׁ אַשְׁכְּלֹ֥ת מְרֹרֹ֖ת לָֽמוֹ׃
+TOK: 0:כִּֽי־ 1:מִגֶּ֤פֶן 2:סְדֹם֙ 3:גַּפְנָ֔ם 4:וּמִשַּׁדְמֹ֖ת 5:עֲמֹרָ֑ה 6:עֲנָבֵ֙מוֹ֙ 7:עִנְּבֵי־ 8:ר֔וֹשׁ 9:אַשְׁכְּלֹ֥ת 10:מְרֹרֹ֖ת 11:לָֽמוֹ׃
+EN: But their#0 vine#0 is from#0 the#0 vine#1 of#0 Sodom and from#1 the#1 fields of#1 Gomorrah. Their grapes are#0 poisonous; their#1 clusters are#1 bitter.
+g 0 = But
+g 1 = from#0 the vine
+g 2 = of#0 Sodom
+g 3 = their#0 vine
+g 4 = and from the fields
+g 5 = of#1 Gomorrah
+g 8 = poisonous
+g 9 = clusters
+g 10 = bitter
+g 11 = their#1
+g 6 = Their grapes
+s 7 = BSB states the repeated “grapes” only once.
+t is = BSB supplies the first copula.
+t are#0 = BSB supplies a copula in the grapes clause.
+t are#1 = BSB supplies a copula in the clusters clause.
+
+@ 32:33
+HE: חֲמַ֥ת תַּנִּינִ֖ם יֵינָ֑ם וְרֹ֥אשׁ פְּתָנִ֖ים אַכְזָֽר׃
+TOK: 0:חֲמַ֥ת 1:תַּנִּינִ֖ם 2:יֵינָ֑ם 3:וְרֹ֥אשׁ 4:פְּתָנִ֖ים 5:אַכְזָֽר׃
+EN: Their wine is the#0 venom of#0 serpents, the#1 deadly poison of#1 cobras.
+g 0 = the#0 venom
+g 1 = of#0 serpents
+g 2 = Their wine
+g 4 = of#1 cobras
+g 3 = the#1 + poison
+g 5 = deadly
+t is = BSB supplies a nominal copula.
+
+@ 32:34
+HE: הֲלֹא־ה֖וּא כָּמֻ֣ס עִמָּדִ֑י חָתֻ֖ם בְּאוֹצְרֹתָֽי׃
+TOK: 0:הֲלֹא־ 1:ה֖וּא 2:כָּמֻ֣ס 3:עִמָּדִ֑י 4:חָתֻ֖ם 5:בְּאוֹצְרֹתָֽי׃
+EN: “Have I not stored up#0 these things, sealed up#1 within My vaults?
+g 1 = these things
+g 2 = stored up
+g 4 = sealed up
+g 0 = Have + not
+g 3 = I
+g 5 = within My vaults
+
+@ 32:35
+HE: לִ֤י נָקָם֙ וְשִׁלֵּ֔ם לְעֵ֖ת תָּמ֣וּט רַגְלָ֑ם כִּ֤י קָרוֹב֙ י֣וֹם אֵידָ֔ם וְחָ֖שׁ עֲתִדֹ֥ת לָֽמוֹ׃
+TOK: 0:לִ֤י 1:נָקָם֙ 2:וְשִׁלֵּ֔ם 3:לְעֵ֖ת 4:תָּמ֣וּט 5:רַגְלָ֑ם 6:כִּ֤י 7:קָרוֹב֙ 8:י֣וֹם 9:אֵידָ֔ם 10:וְחָ֖שׁ 11:עֲתִדֹ֥ת 12:לָֽמוֹ׃
+EN: Vengeance is#0 Mine; I will#0 repay. In due time their#0 foot will#1 slip; for their#1 day of disaster is#1 near, and their#2 doom is#2 coming quickly.”
+g 1 = Vengeance
+g 3 = In due time
+g 4 = will#1 slip
+g 5 = their#0 foot
+g 6 = for
+g 8 = their#1 day
+g 9 = of disaster
+g 0 = Mine
+g 7 = near
+g 10 = and + is#2 coming quickly
+g 11 = doom
+g 12 = their#2
+s 2 = Variant place deut-32-35b: Masoretic wording gives recompense after “Mine.”
+t I will repay = Variant place deut-32-35b: BSB follows the Greek first-person verbal reading.
+t is#0 = BSB supplies the copula before the first possessive.
+t is#1 = BSB supplies the copula in the clause about the day.
+
+@ 32:36
+HE: כִּֽי־יָדִ֤ין יְהוָה֙ עַמּ֔וֹ וְעַל־עֲבָדָ֖יו יִתְנֶחָ֑ם כִּ֤י יִרְאֶה֙ כִּי־אָ֣זְלַת יָ֔ד וְאֶ֖פֶס עָצ֥וּר וְעָזֽוּב׃
+TOK: 0:כִּֽי־ 1:יָדִ֤ין 2:יְהוָה֙ 3:עַמּ֔וֹ 4:וְעַל־ 5:עֲבָדָ֖יו 6:יִתְנֶחָ֑ם 7:כִּ֤י 8:יִרְאֶה֙ 9:כִּי־ 10:אָ֣זְלַת 11:יָ֔ד 12:וְאֶ֖פֶס 13:עָצ֥וּר 14:וְעָזֽוּב׃
+EN: For the LORD will vindicate His#0 people and#0 have compassion on His#1 servants when He sees that their strength is gone and#1 no one remains, slave or free.
+g 0 = For
+g 1 = will vindicate
+g 2 = the LORD
+g 3 = His#0 people
+g 5 = His#1 servants
+g 7 = when
+g 8 = He sees
+g 9 = that
+g 10 = is gone
+g 12 = and#1 no one
+g 13 = slave
+g 14 = or free
+g 4 = and#0 + on
+g 6 = have compassion
+g 11 = strength
+t their = BSB supplies the possessive for “strength.”
+t remains = BSB supplies the verb after the negative quantity.
+
+@ 32:37
+HE: וְאָמַ֖ר אֵ֣י אֱלֹהֵ֑ימוֹ צ֖וּר חָסָ֥יוּ בֽוֹ׃
+TOK: 0:וְאָמַ֖ר 1:אֵ֣י 2:אֱלֹהֵ֑ימוֹ 3:צ֖וּר 4:חָסָ֥יוּ 5:בֽוֹ׃
+EN: He will say: “Where are their gods, the rock in which they took refuge,
+g 0 = He will say
+g 1 = Where
+g 2 = their gods
+g 3 = the rock
+g 4 = they took refuge
+g 5 = in which
+t are = BSB supplies a copula after the interrogative.
+
+@ 32:38
+HE: אֲשֶׁ֨ר חֵ֤לֶב זְבָחֵ֙ימוֹ֙ יֹאכֵ֔לוּ יִשְׁתּ֖וּ יֵ֣ין נְסִיכָ֑ם יָק֙וּמוּ֙ וְיַעְזְרֻכֶ֔ם יְהִ֥י עֲלֵיכֶ֖ם סִתְרָֽה׃
+TOK: 0:אֲשֶׁ֨ר 1:חֵ֤לֶב 2:זְבָחֵ֙ימוֹ֙ 3:יֹאכֵ֔לוּ 4:יִשְׁתּ֖וּ 5:יֵ֣ין 6:נְסִיכָ֑ם 7:יָק֙וּמוּ֙ 8:וְיַעְזְרֻכֶ֔ם 9:יְהִ֥י 10:עֲלֵיכֶ֖ם 11:סִתְרָֽה׃
+EN: which ate the#0 fat of#0 their#0 sacrifices and#0 drank the#1 wine of#1 their#1 drink offerings? Let them#0 rise up and#1 help you#0; let them#1 give you#1 shelter!
+g 0 = which
+g 1 = the#0 fat
+g 2 = of#0 their sacrifices
+g 3 = ate
+g 5 = the#1 wine
+g 6 = of#1 their drink offerings
+g 7 = Let them rise up
+g 8 = and#1 help you
+g 11 = shelter
+g 4 = drank
+g 9 = let them give
+g 10 = you#1
+t and#0 = BSB supplies the coordinator between the first two clauses.
+
+@ 32:39
+HE: רְא֣וּ׀ עַתָּ֗ה כִּ֣י אֲנִ֤י אֲנִי֙ ה֔וּא וְאֵ֥ין אֱלֹהִ֖ים עִמָּדִ֑י אֲנִ֧י אָמִ֣ית וַאֲחַיֶּ֗ה מָחַ֙צְתִּי֙ וַאֲנִ֣י אֶרְפָּ֔א וְאֵ֥ין מִיָּדִ֖י מַצִּֽיל׃
+TOK: 0:רְא֣וּ׀ 1:עַתָּ֗ה 2:כִּ֣י 3:אֲנִ֤י 4:אֲנִי֙ 5:ה֔וּא 6:וְאֵ֥ין 7:אֱלֹהִ֖ים 8:עִמָּדִ֑י 9:אֲנִ֧י 10:אָמִ֣ית 11:וַאֲחַיֶּ֗ה 12:מָחַ֙צְתִּי֙ 13:וַאֲנִ֣י 14:אֶרְפָּ֔א 15:וְאֵ֥ין 16:מִיָּדִ֖י 17:מַצִּֽיל׃
+EN: See now that I#0 am He; there#0 is#0 no#0 God besides Me. I#1 bring death and#0 I#2 give life; I#3 wound and#1 I#4 heal, and#2 there#1 is#1 no#1 one who can deliver from My hand.
+g 0 = See
+g 1 = now
+g 2 = that
+g 3 = I#0
+g 5 = He
+g 6 = there#0 is no
+g 7 = God
+g 8 = besides Me
+g 11 = and#0 I give life
+g 12 = I#3 wound
+g 16 = from My hand
+g 17 = who can deliver
+g 9 = I#1
+g 10 = bring death
+g 13 = and#1 + I#4
+g 14 = heal
+g 15 = and#2 + there#1 is no + one
+s 4 = BSB states the doubled first-person pronoun once in the opening declaration.
+t am = BSB supplies a copula between the explicit pronouns.
+
+@ 32:40
+HE: כִּֽי־אֶשָּׂ֥א אֶל־שָׁמַ֖יִם יָדִ֑י וְאָמַ֕רְתִּי חַ֥י אָנֹכִ֖י לְעֹלָֽם׃
+TOK: 0:כִּֽי־ 1:אֶשָּׂ֥א 2:אֶל־ 3:שָׁמַ֖יִם 4:יָדִ֑י 5:וְאָמַ֕רְתִּי 6:חַ֥י 7:אָנֹכִ֖י 8:לְעֹלָֽם׃
+EN: For I#0 lift up My hand to heaven and declare: As surely as I#1 live forever,
+g 0 = For
+g 1 = I#0 lift up
+g 2 = to
+g 3 = heaven
+g 4 = My hand
+g 5 = and declare
+g 8 = forever
+g 6 = As surely as + live
+g 7 = I#1
+
+@ 32:41
+HE: אִם־שַׁנּוֹתִי֙ בְּרַ֣ק חַרְבִּ֔י וְתֹאחֵ֥ז בְּמִשְׁפָּ֖ט יָדִ֑י אָשִׁ֤יב נָקָם֙ לְצָרָ֔י וְלִמְשַׂנְאַ֖י אֲשַׁלֵּֽם׃
+TOK: 0:אִם־ 1:שַׁנּוֹתִי֙ 2:בְּרַ֣ק 3:חַרְבִּ֔י 4:וְתֹאחֵ֥ז 5:בְּמִשְׁפָּ֖ט 6:יָדִ֑י 7:אָשִׁ֤יב 8:נָקָם֙ 9:לְצָרָ֔י 10:וְלִמְשַׂנְאַ֖י 11:אֲשַׁלֵּֽם׃
+EN: when I#0 sharpen My#0 flashing sword, and#0 My#1 hand grasps it in judgment, I#1 will take vengeance on My#2 adversaries and#1 repay those who hate Me.
+g 0 = when
+g 1 = I#0 sharpen
+g 2 = flashing
+g 3 = My#0 + sword
+g 5 = in judgment
+g 6 = My#1 hand
+g 7 = I#1 will take
+g 8 = vengeance
+g 9 = on My adversaries
+g 4 = and#0 + grasps
+g 10 = and#1 + those who hate Me
+g 11 = repay
+t it = BSB supplies the object of grasping.
+
+@ 32:42
+HE: אַשְׁכִּ֤יר חִצַּי֙ מִדָּ֔ם וְחַרְבִּ֖י תֹּאכַ֣ל בָּשָׂ֑ר מִדַּ֤ם חָלָל֙ וְשִׁבְיָ֔ה מֵרֹ֖אשׁ פַּרְע֥וֹת אוֹיֵֽב׃
+TOK: 0:אַשְׁכִּ֤יר 1:חִצַּי֙ 2:מִדָּ֔ם 3:וְחַרְבִּ֖י 4:תֹּאכַ֣ל 5:בָּשָׂ֑ר 6:מִדַּ֤ם 7:חָלָל֙ 8:וְשִׁבְיָ֔ה 9:מֵרֹ֖אשׁ 10:פַּרְע֥וֹת 11:אוֹיֵֽב׃
+EN: I will make My#0 arrows drunk with blood#0, while My#1 sword devours flesh— the#0 blood#1 of#0 the#1 slain and captives, the#2 heads of#1 the#3 enemy leaders.”
+g 2 = with blood
+g 3 = while My sword
+g 4 = devours
+g 5 = flesh
+g 6 = the#0 blood
+g 7 = of#0 the slain
+g 8 = and captives
+g 9 = the#2 heads
+g 10 = leaders
+g 11 = of#1 the enemy
+g 0 = I will make + drunk
+g 1 = My#0 arrows
+
+@ 32:43
+HE: הַרְנִ֤ינוּ גוֹיִם֙ עַמּ֔וֹ כִּ֥י דַם־עֲבָדָ֖יו יִקּ֑וֹם וְנָקָם֙ יָשִׁ֣יב לְצָרָ֔יו וְכִפֶּ֥ר אַדְמָת֖וֹ עַמּֽוֹ׃
+TOK: 0:הַרְנִ֤ינוּ 1:גוֹיִם֙ 2:עַמּ֔וֹ 3:כִּ֥י 4:דַם־ 5:עֲבָדָ֖יו 6:יִקּ֑וֹם 7:וְנָקָם֙ 8:יָשִׁ֣יב 9:לְצָרָ֔יו 10:וְכִפֶּ֥ר 11:אַדְמָת֖וֹ 12:עַמּֽוֹ׃
+EN: Rejoice#0, O#0 heavens, with#0 Him#0, and#0 let all God’s angels worship Him#1. Rejoice#1, O#1 nations, with#1 His#0 people#0; for He#0 will#0 avenge the blood of His#1 children. He#1 will#1 take vengeance on His#2 adversaries and#1 repay those who hate Him#2; He#2 will#2 cleanse His#3 land and#2 His#4 people#1.
+g 3 = for
+g 4 = the blood
+g 6 = He#0 will avenge
+g 7 = vengeance
+g 8 = He#1 will take
+g 10 = He#2 will cleanse
+g 11 = His#3 land
+g 12 = and#2 His people
+s 0 1 2 = Variant place deut-32-43a: the registered opening span differs from the BSB's extended opening.
+s 5 = Variant place deut-32-43b: the installed text has “his servants.”
+s 9 = Variant place deut-32-43c: the registered anchor at the unchanged adversaries phrase accompanies the addition.
+t Rejoice#0, O heavens, with Him, and let all God’s angels worship Him. Rejoice, O nations, with His people = Variant place deut-32-43a: BSB uses the opening lines attested across the Dead Sea Scrolls and the Septuagint.
+t of His children = Variant place deut-32-43b: BSB prints “children” with the Dead Sea Scrolls and the Septuagint.
+t on His adversaries and repay those who hate Him = Variant place deut-32-43c: the current review format keeps the unchanged anchor with the added line, attested in the Dead Sea Scrolls and the Septuagint.
+
+@ 32:44
+HE: וַיָּבֹ֣א מֹשֶׁ֗ה וַיְדַבֵּ֛ר אֶת־כָּל־דִּבְרֵ֥י הַשִּׁירָֽה־הַזֹּ֖את בְּאָזְנֵ֣י הָעָ֑ם ה֖וּא וְהוֹשֵׁ֥עַ בִּן־נֽוּן׃
+TOK: 0:וַיָּבֹ֣א 1:מֹשֶׁ֗ה 2:וַיְדַבֵּ֛ר 3:אֶת־ 4:כָּל־ 5:דִּבְרֵ֥י 6:הַשִּׁירָֽה־ 7:הַזֹּ֖את 8:בְּאָזְנֵ֣י 9:הָעָ֑ם 10:ה֖וּא 11:וְהוֹשֵׁ֥עַ 12:בִּן־ 13:נֽוּן׃
+EN: Then Moses came with Joshua son of#0 Nun and recited all the#0 words of#1 this song in the#1 hearing of#2 the#2 people.
+g 0 = Then + came
+g 1 = Moses
+g 2 = and recited
+g 4 = all
+g 5 = the#0 words
+g 8 = in the hearing
+g 9 = of#2 the people
+g 12 = son
+g 13 = of#0 Nun
+g 6 = of#1 + song
+g 7 = this
+s 3 = The object marker has no English counterpart.
+s 10 = BSB leaves Moses' resumptive pronoun implicit in the recast clause.
+s 11 = Variant place deut-32-44: the installed name is Hoshea.
+t with Joshua = Variant place deut-32-44: BSB uses the name Joshua as in the Samaritan and Greek forms.
+
+@ 32:45
+HE: וַיְכַ֣ל מֹשֶׁ֗ה לְדַבֵּ֛ר אֶת־כָּל־הַדְּבָרִ֥ים הָאֵ֖לֶּה אֶל־כָּל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיְכַ֣ל 1:מֹשֶׁ֗ה 2:לְדַבֵּ֛ר 3:אֶת־ 4:כָּל־ 5:הַדְּבָרִ֥ים 6:הָאֵ֖לֶּה 7:אֶל־ 8:כָּל־ 9:יִשְׂרָאֵֽל׃
+EN: When Moses had finished reciting all#0 these words to all#1 Israel,
+g 0 = When + had finished
+g 1 = Moses
+g 2 = reciting
+g 4 = all#0
+g 5 = words
+g 6 = these
+g 7 = to
+g 8 = all#1
+g 9 = Israel
+s 3 = The object marker has no English counterpart.
+
+@ 32:46
+HE: וַיֹּ֤אמֶר אֲלֵהֶם֙ שִׂ֣ימוּ לְבַבְכֶ֔ם לְכָל־הַדְּבָרִ֔ים אֲשֶׁ֧ר אָנֹכִ֛י מֵעִ֥יד בָּכֶ֖ם הַיּ֑וֹם אֲשֶׁ֤ר תְּצַוֻּם֙ אֶת־בְּנֵיכֶ֔ם לִשְׁמֹ֣ר לַעֲשׂ֔וֹת אֶת־כָּל־דִּבְרֵ֖י הַתּוֹרָ֥ה הַזֹּֽאת׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֲלֵהֶם֙ 2:שִׂ֣ימוּ 3:לְבַבְכֶ֔ם 4:לְכָל־ 5:הַדְּבָרִ֔ים 6:אֲשֶׁ֧ר 7:אָנֹכִ֛י 8:מֵעִ֥יד 9:בָּכֶ֖ם 10:הַיּ֑וֹם 11:אֲשֶׁ֤ר 12:תְּצַוֻּם֙ 13:אֶת־ 14:בְּנֵיכֶ֔ם 15:לִשְׁמֹ֣ר 16:לַעֲשׂ֔וֹת 17:אֶת־ 18:כָּל־ 19:דִּבְרֵ֖י 20:הַתּוֹרָ֥ה 21:הַזֹּֽאת׃
+EN: he said to#0 them, “Take to#1 heart all#0 these words#0 I testify among you#0 today, so that you#1 may command your children to#2 carefully follow all#1 the words#1 of this law.
+g 0 = he said
+g 1 = to#0 them
+g 3 = heart
+g 7 = I
+g 11 = so that
+g 12 = you#1 may command
+g 14 = your children
+g 18 = all#1
+g 19 = the words
+g 2 = Take + to#1
+g 4 = all#0
+g 5 = words#0
+g 8 = testify
+g 9 = among you
+g 10 = today
+g 15 = carefully
+g 16 = to#2 + follow
+g 20 = of + law
+g 21 = this
+s 6 = BSB leaves the relative marker implicit after “words.”
+s 13 17 = The object markers have no English counterparts.
+t these = BSB supplies the first demonstrative.
+
+@ 32:47
+HE: כִּ֠י לֹֽא־דָבָ֨ר רֵ֥ק הוּא֙ מִכֶּ֔ם כִּי־ה֖וּא חַיֵּיכֶ֑ם וּבַדָּבָ֣ר הַזֶּ֗ה תַּאֲרִ֤יכוּ יָמִים֙ עַל־הָ֣אֲדָמָ֔ה אֲשֶׁ֨ר אַתֶּ֜ם עֹבְרִ֧ים אֶת־הַיַּרְדֵּ֛ן שָׁ֖מָּה לְרִשְׁתָּֽהּ׃
+TOK: 0:כִּ֠י 1:לֹֽא־ 2:דָבָ֨ר 3:רֵ֥ק 4:הוּא֙ 5:מִכֶּ֔ם 6:כִּי־ 7:ה֖וּא 8:חַיֵּיכֶ֑ם 9:וּבַדָּבָ֣ר 10:הַזֶּ֗ה 11:תַּאֲרִ֤יכוּ 12:יָמִים֙ 13:עַל־ 14:הָ֣אֲדָמָ֔ה 15:אֲשֶׁ֨ר 16:אַתֶּ֜ם 17:עֹבְרִ֧ים 18:אֶת־ 19:הַיַּרְדֵּ֛ן 20:שָׁ֖מָּה 21:לְרִשְׁתָּֽהּ׃
+EN: For they#0 are#0 not idle words to#0 you#0, because they#1 are#1 your life, and by them you#1 will live long in the#0 land that you#2 are#2 crossing the#1 Jordan to#1 possess.”
+g 0 = For
+g 2 = words
+g 3 = idle
+g 4 = they#0
+g 5 = to#0 you
+g 6 = because
+g 7 = they#1
+g 8 = your life
+g 13 = in
+g 14 = the#0 land
+g 15 = that
+g 16 = you#2
+g 17 = are#2 crossing
+g 19 = the#1 Jordan
+g 21 = to#1 possess
+g 1 = not
+g 9 = and + by them
+g 11 = you#1 will + long
+g 12 = live
+s 10 = BSB uses a single pronoun in place of the demonstrative noun phrase.
+s 18 = The object marker has no English counterpart.
+s 20 = BSB expresses the destination once in the relative clause.
+t are#0 = BSB supplies the first copula after the independent pronoun.
+t are#1 = BSB supplies the second copula after the independent pronoun.
+
+@ 32:48
+HE: וַיְדַבֵּ֤ר יְהוָה֙ אֶל־מֹשֶׁ֔ה בְּעֶ֛צֶם הַיּ֥וֹם הַזֶּ֖ה לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֤ר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:בְּעֶ֛צֶם 5:הַיּ֥וֹם 6:הַזֶּ֖ה 7:לֵאמֹֽר׃
+EN: On that same day the LORD said to Moses,
+g 0 = said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+g 5 = day
+g 4 = On + same
+g 6 = that
+s 7 = BSB introduces the speech without a separate speech formula.
+
+@ 32:49
+HE: עֲלֵ֡ה אֶל־הַר֩ הָעֲבָרִ֨ים הַזֶּ֜ה הַר־נְב֗וֹ אֲשֶׁר֙ בְּאֶ֣רֶץ מוֹאָ֔ב אֲשֶׁ֖ר עַל־פְּנֵ֣י יְרֵח֑וֹ וּרְאֵה֙ אֶת־אֶ֣רֶץ כְּנַ֔עַן אֲשֶׁ֨ר אֲנִ֥י נֹתֵ֛ן לִבְנֵ֥י יִשְׂרָאֵ֖ל לַאֲחֻזָּֽה׃
+TOK: 0:עֲלֵ֡ה 1:אֶל־ 2:הַר֩ 3:הָעֲבָרִ֨ים 4:הַזֶּ֜ה 5:הַר־ 6:נְב֗וֹ 7:אֲשֶׁר֙ 8:בְּאֶ֣רֶץ 9:מוֹאָ֔ב 10:אֲשֶׁ֖ר 11:עַל־ 12:פְּנֵ֣י 13:יְרֵח֑וֹ 14:וּרְאֵה֙ 15:אֶת־ 16:אֶ֣רֶץ 17:כְּנַ֔עַן 18:אֲשֶׁ֨ר 19:אֲנִ֥י 20:נֹתֵ֛ן 21:לִבְנֵ֥י 22:יִשְׂרָאֵ֖ל 23:לַאֲחֻזָּֽה׃
+EN: “Go up into the#0 Abarim Range to#0 Mount Nebo, in the#1 land#0 of#0 Moab across from Jericho, and view the#2 land#1 of#1 Canaan, which I am giving to#1 the#3 Israelites as their own possession.
+g 1 = into
+g 2 = Range
+g 3 = the#0 Abarim
+g 6 = Nebo
+g 9 = of#0 Moab
+g 13 = Jericho
+g 14 = and view
+g 16 = the#2 land
+g 17 = of#1 Canaan
+g 18 = which
+g 19 = I
+g 20 = am giving
+g 0 = Go up + to#0
+g 5 = Mount
+g 8 = in the land
+g 11 12 = across from
+g 21 22 = to#1 the Israelites
+g 23 = as + possession
+s 4 = BSB gives the name without the demonstrative.
+s 7 10 = BSB uses location phrases in place of separate relatives.
+s 15 = The object marker has no English counterpart.
+t their own = BSB supplies the possessive before “possession.”
+
+@ 32:50
+HE: וּמֻ֗ת בָּהָר֙ אֲשֶׁ֤ר אַתָּה֙ עֹלֶ֣ה שָׁ֔מָּה וְהֵאָסֵ֖ף אֶל־עַמֶּ֑יךָ כַּֽאֲשֶׁר־מֵ֞ת אַהֲרֹ֤ן אָחִ֙יךָ֙ בְּהֹ֣ר הָהָ֔ר וַיֵּאָ֖סֶף אֶל־עַמָּֽיו׃
+TOK: 0:וּמֻ֗ת 1:בָּהָר֙ 2:אֲשֶׁ֤ר 3:אַתָּה֙ 4:עֹלֶ֣ה 5:שָׁ֔מָּה 6:וְהֵאָסֵ֖ף 7:אֶל־ 8:עַמֶּ֑יךָ 9:כַּֽאֲשֶׁר־ 10:מֵ֞ת 11:אַהֲרֹ֤ן 12:אָחִ֙יךָ֙ 13:בְּהֹ֣ר 14:הָהָ֔ר 15:וַיֵּאָ֖סֶף 16:אֶל־ 17:עַמָּֽיו׃
+EN: And there on#0 the mountain that you#0 climb, you#1 will die and#0 be gathered#0 to#0 your#0 people#0, just as your#1 brother Aaron died on#1 Mount Hor and#1 was gathered#1 to#1 his people#1.
+g 1 = on#0 the mountain
+g 2 = that
+g 3 = you#0
+g 4 = climb
+g 6 = and#0 be gathered
+g 7 = to#0
+g 8 = your#0 people
+g 9 = just as
+g 10 = died
+g 11 = Aaron
+g 12 = your#1 brother
+g 13 = on#1 + Hor
+g 14 = Mount
+g 15 = and#1 was gathered
+g 16 = to#1
+g 17 = his people
+g 0 = And + you#1 will die
+g 5 = there
+
+@ 32:51
+HE: עַל֩ אֲשֶׁ֨ר מְעַלְתֶּ֜ם בִּ֗י בְּתוֹךְ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל בְּמֵֽי־מְרִיבַ֥ת קָדֵ֖שׁ מִדְבַּר־צִ֑ן עַ֣ל אֲשֶׁ֤ר לֹֽא־קִדַּשְׁתֶּם֙ אוֹתִ֔י בְּת֖וֹךְ בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:עַל֩ 1:אֲשֶׁ֨ר 2:מְעַלְתֶּ֜ם 3:בִּ֗י 4:בְּתוֹךְ֙ 5:בְּנֵ֣י 6:יִשְׂרָאֵ֔ל 7:בְּמֵֽי־ 8:מְרִיבַ֥ת 9:קָדֵ֖שׁ 10:מִדְבַּר־ 11:צִ֑ן 12:עַ֣ל 13:אֲשֶׁ֤ר 14:לֹֽא־ 15:קִדַּשְׁתֶּם֙ 16:אוֹתִ֔י 17:בְּת֖וֹךְ 18:בְּנֵ֥י 19:יִשְׂרָאֵֽל׃
+EN: For at the#0 waters of#0 Meribah-kadesh in#0 the#1 Wilderness of#1 Zin, both of#2 you broke faith with Me#0 among the#2 Israelites by failing to treat Me#1 as holy in#1 their presence.
+g 3 = with Me
+g 4 = among
+g 7 = at the waters
+g 10 = in#0 the Wilderness
+g 11 = of#1 Zin
+g 14 = failing
+g 17 = in#1 + presence
+g 0 1 = For
+g 2 = you broke faith
+g 5 6 = the#2 Israelites
+g 8 9 = of#0 Meribah-kadesh
+g 12 13 = by
+g 15 = to treat + as holy
+g 16 = Me#1
+g 18 19 = their
+t both of = BSB specifies the number of people addressed.
+
+@ 32:52
+HE: כִּ֥י מִנֶּ֖גֶד תִּרְאֶ֣ה אֶת־הָאָ֑רֶץ וְשָׁ֙מָּה֙ לֹ֣א תָב֔וֹא אֶל־הָאָ֕רֶץ אֲשֶׁר־אֲנִ֥י נֹתֵ֖ן לִבְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:כִּ֥י 1:מִנֶּ֖גֶד 2:תִּרְאֶ֣ה 3:אֶת־ 4:הָאָ֑רֶץ 5:וְשָׁ֙מָּה֙ 6:לֹ֣א 7:תָב֔וֹא 8:אֶל־ 9:הָאָ֕רֶץ 10:אֲשֶׁר־ 11:אֲנִ֥י 12:נֹתֵ֖ן 13:לִבְנֵ֥י 14:יִשְׂרָאֵֽל׃
+EN: Although you#0 shall#0 see from a distance the#0 land that I am giving the#1 Israelites, you#1 shall#1 not enter it.”
+g 0 = Although
+g 1 = from a distance
+g 2 = you#0 shall see
+g 4 = the#0 land
+g 10 = that
+g 11 = I
+g 12 = am giving
+g 6 = not
+g 7 = you#1 shall + enter
+g 9 = it
+g 13 14 = the#1 Israelites
+s 3 = The object marker has no English counterpart.
+s 5 8 = BSB uses “enter” with a direct object without restating the direction.

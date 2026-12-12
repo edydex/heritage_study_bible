@@ -1,0 +1,885 @@
+# Old Testament BSB review: 2 Kings 17
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 17:1
+HE: בִּשְׁנַת֙ שְׁתֵּ֣ים עֶשְׂרֵ֔ה לְאָחָ֖ז מֶ֣לֶךְ יְהוּדָ֑ה מָ֠לַךְ הוֹשֵׁ֨עַ בֶּן־אֵלָ֧ה בְשֹׁמְר֛וֹן עַל־יִשְׂרָאֵ֖ל תֵּ֥שַׁע שָׁנִֽים׃
+TOK: 0:בִּשְׁנַת֙ 1:שְׁתֵּ֣ים 2:עֶשְׂרֵ֔ה 3:לְאָחָ֖ז 4:מֶ֣לֶךְ 5:יְהוּדָ֑ה 6:מָ֠לַךְ 7:הוֹשֵׁ֨עַ 8:בֶּן־ 9:אֵלָ֧ה 10:בְשֹׁמְר֛וֹן 11:עַל־ 12:יִשְׂרָאֵ֖ל 13:תֵּ֥שַׁע 14:שָׁנִֽים׃
+EN: In the#0 twelfth year of#0 the#1 reign of#1 Ahaz over Judah, Hoshea son of#2 Elah became king of#3 Israel, and he reigned in Samaria nine years.
+g 0 = In + year
+g 3 = of#1 Ahaz
+g 4 = of#0 the reign
+g 5 = over Judah
+g 6 = became king
+g 7 = Hoshea
+g 8 = son
+g 9 = of#2 Elah
+g 10 = in Samaria
+g 11 = of#3
+g 12 = Israel
+g 13 = nine
+g 14 = years
+g 1 2 = the#0 twelfth
+t and he reigned = BSB repeats the reign verb in a new clause for the city and duration.
+
+@ 17:2
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה רַ֗ק לֹ֚א כְּמַלְכֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁ֥ר הָי֖וּ לְפָנָֽיו׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:רַ֗ק 5:לֹ֚א 6:כְּמַלְכֵ֣י 7:יִשְׂרָאֵ֔ל 8:אֲשֶׁ֥ר 9:הָי֖וּ 10:לְפָנָֽיו׃
+EN: And he did evil in the#0 sight of#0 the#1 LORD, but not like the#2 kings of#1 Israel who preceded him.
+g 0 = And he did
+g 1 = evil
+g 2 = in the sight
+g 3 = of#0 the LORD
+g 4 = but
+g 5 = not
+g 6 = like the kings
+g 7 = of#1 Israel
+g 8 = who
+g 9 10 = preceded him // "Were before him" forms one English predicate.
+
+@ 17:3
+HE: עָלָ֣יו עָלָ֔ה שַׁלְמַנְאֶ֖סֶר מֶ֣לֶךְ אַשּׁ֑וּר וַֽיְהִי־ל֤וֹ הוֹשֵׁ֙עַ֙ עֶ֔בֶד וַיָּ֥שֶׁב ל֖וֹ מִנְחָֽה׃
+TOK: 0:עָלָ֣יו 1:עָלָ֔ה 2:שַׁלְמַנְאֶ֖סֶר 3:מֶ֣לֶךְ 4:אַשּׁ֑וּר 5:וַֽיְהִי־ 6:ל֤וֹ 7:הוֹשֵׁ֙עַ֙ 8:עֶ֔בֶד 9:וַיָּ֥שֶׁב 10:ל֖וֹ 11:מִנְחָֽה׃
+EN: Shalmaneser king of Assyria attacked him#0, and#0 Hoshea became his vassal and#1 paid him#1 tribute.
+g 2 = Shalmaneser
+g 3 = king
+g 4 = of Assyria
+g 5 = and#0 + became
+g 6 = his
+g 7 = Hoshea
+g 8 = vassal
+g 9 = and#1 paid
+g 10 = him#1
+g 11 = tribute
+g 0 = him#0 // The preposition suffix identifies the target of the attack.
+g 1 = attacked // BSB renders the motion as an attack against the following object.
+
+@ 17:4
+HE: וַיִּמְצָא֩ מֶֽלֶךְ־אַשּׁ֨וּר בְּהוֹשֵׁ֜עַ קֶ֗שֶׁר אֲשֶׁ֨ר שָׁלַ֤ח מַלְאָכִים֙ אֶל־ס֣וֹא מֶֽלֶךְ־מִצְרַ֔יִם וְלֹא־הֶעֱלָ֥ה מִנְחָ֛ה לְמֶ֥לֶךְ אַשּׁ֖וּר כְּשָׁנָ֣ה בְשָׁנָ֑ה וַֽיַּעְצְרֵ֙הוּ֙ מֶ֣לֶךְ אַשּׁ֔וּר וַיַּאַסְרֵ֖הוּ בֵּ֥ית כֶּֽלֶא׃
+TOK: 0:וַיִּמְצָא֩ 1:מֶֽלֶךְ־ 2:אַשּׁ֨וּר 3:בְּהוֹשֵׁ֜עַ 4:קֶ֗שֶׁר 5:אֲשֶׁ֨ר 6:שָׁלַ֤ח 7:מַלְאָכִים֙ 8:אֶל־ 9:ס֣וֹא 10:מֶֽלֶךְ־ 11:מִצְרַ֔יִם 12:וְלֹא־ 13:הֶעֱלָ֥ה 14:מִנְחָ֛ה 15:לְמֶ֥לֶךְ 16:אַשּׁ֖וּר 17:כְּשָׁנָ֣ה 18:בְשָׁנָ֑ה 19:וַֽיַּעְצְרֵ֙הוּ֙ 20:מֶ֣לֶךְ 21:אַשּׁ֔וּר 22:וַיַּאַסְרֵ֖הוּ 23:בֵּ֥ית 24:כֶּֽלֶא׃
+EN: But the#0 king#0 of#0 Assyria#0 discovered that#0 Hoshea#0 had#0 conspired to#0 send envoys to#1 King So of#1 Egypt, and#0 that#1 he had#1 not paid tribute to#2 the#1 king#1 of#2 Assyria#1 as in#0 previous years. Therefore the#2 king#2 of#3 Assyria#2 arrested Hoshea#1 and#1 put him in#1 prison.
+g 0 = But + discovered
+g 1 = the#0 king
+g 2 = of#0 Assyria
+g 4 = had#0 conspired
+g 6 = to#0 send
+g 7 = envoys
+g 8 = to#1
+g 9 = So
+g 10 = King
+g 11 = of#1 Egypt
+g 14 = tribute
+g 15 = to#2 the king
+g 16 = of#2 Assyria
+g 17 18 = as in previous years
+g 21 = of#3 Assyria
+g 3 = Hoshea#0
+g 12 = and#0 + not
+g 13 = he had + paid
+g 19 = Therefore + arrested
+g 20 = the#2 king
+g 22 = and#1 put him in
+g 23 24 = prison // "House of confinement" is one English noun.
+s 5 = The relative relation between conspiracy and sending is recast with an infinitive in BSB.
+t that#0 = BSB recasts "discovered a conspiracy in Hoshea" as a subordinate clause.
+t that#1 = BSB repeats its complement marker in the second clause.
+t Hoshea#1 = BSB names the referent of the arrest verb's suffix.
+
+@ 17:5
+HE: וַיַּ֥עַל מֶֽלֶךְ־אַשּׁ֖וּר בְּכָל־הָאָ֑רֶץ וַיַּ֙עַל֙ שֹׁמְר֔וֹן וַיָּ֥צַר עָלֶ֖יהָ שָׁלֹ֥שׁ שָׁנִֽים׃
+TOK: 0:וַיַּ֥עַל 1:מֶֽלֶךְ־ 2:אַשּׁ֖וּר 3:בְּכָל־ 4:הָאָ֑רֶץ 5:וַיַּ֙עַל֙ 6:שֹׁמְר֔וֹן 7:וַיָּ֥צַר 8:עָלֶ֖יהָ 9:שָׁלֹ֥שׁ 10:שָׁנִֽים׃
+EN: Then the#0 king of Assyria invaded the#1 whole land, marched up to Samaria, and besieged it for three years.
+g 0 = Then + invaded
+g 1 = the#0 king
+g 2 = of Assyria
+g 3 = the#1 whole
+g 4 = land
+g 7 = and besieged
+g 8 = it
+g 5 = marched up to
+g 6 = Samaria
+g 9 = three
+g 10 = for + years
+
+@ 17:6
+HE: בִּשְׁנַ֨ת הַתְּשִׁיעִ֜ית לְהוֹשֵׁ֗עַ לָכַ֤ד מֶֽלֶךְ־אַשּׁוּר֙ אֶת־שֹׁ֣מְר֔וֹן וַיֶּ֥גֶל אֶת־יִשְׂרָאֵ֖ל אַשּׁ֑וּרָה וַיֹּ֨שֶׁב אֹתָ֜ם בַּחְלַ֧ח וּבְחָב֛וֹר נְהַ֥ר גּוֹזָ֖ן וְעָרֵ֥י מָדָֽי׃
+TOK: 0:בִּשְׁנַ֨ת 1:הַתְּשִׁיעִ֜ית 2:לְהוֹשֵׁ֗עַ 3:לָכַ֤ד 4:מֶֽלֶךְ־ 5:אַשּׁוּר֙ 6:אֶת־ 7:שֹׁ֣מְר֔וֹן 8:וַיֶּ֥גֶל 9:אֶת־ 10:יִשְׂרָאֵ֖ל 11:אַשּׁ֑וּרָה 12:וַיֹּ֨שֶׁב 13:אֹתָ֜ם 14:בַּחְלַ֧ח 15:וּבְחָב֛וֹר 16:נְהַ֥ר 17:גּוֹזָ֖ן 18:וְעָרֵ֥י 19:מָדָֽי׃
+EN: In the#0 ninth year of#0 Hoshea, the#1 king of#1 Assyria#0 captured Samaria and#0 carried away the#2 Israelites to Assyria#1, where he settled them in#0 Halah, in#1 Gozan by the#3 Habor River, and#1 in#2 the#4 cities of#2 the#5 Medes.
+g 0 = In + year
+g 1 = the#0 ninth
+g 2 = of#0 Hoshea
+g 3 = captured
+g 4 = the#1 king
+g 5 = of#1 Assyria
+g 7 = Samaria
+g 8 = and#0 carried away
+g 10 = the#2 Israelites
+g 11 = to Assyria
+g 12 = where he settled
+g 13 = them
+g 14 = in#0 Halah
+g 15 = by the Habor
+g 16 = River
+g 17 = in#1 Gozan
+g 18 = and#1 in the cities
+g 19 = of#2 the Medes
+s 6 9 = Direct-object markers with no English wording.
+
+@ 17:7
+HE: וַיְהִ֗י כִּֽי־חָטְא֤וּ בְנֵֽי־יִשְׂרָאֵל֙ לַיהוָ֣ה אֱלֹהֵיהֶ֔ם הַמַּעֲלֶ֤ה אֹתָם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם מִתַּ֕חַת יַ֖ד פַּרְעֹ֣ה מֶֽלֶךְ־מִצְרָ֑יִם וַיִּֽירְא֖וּ אֱלֹהִ֥ים אֲחֵרִֽים׃
+TOK: 0:וַיְהִ֗י 1:כִּֽי־ 2:חָטְא֤וּ 3:בְנֵֽי־ 4:יִשְׂרָאֵל֙ 5:לַיהוָ֣ה 6:אֱלֹהֵיהֶ֔ם 7:הַמַּעֲלֶ֤ה 8:אֹתָם֙ 9:מֵאֶ֣רֶץ 10:מִצְרַ֔יִם 11:מִתַּ֕חַת 12:יַ֖ד 13:פַּרְעֹ֣ה 14:מֶֽלֶךְ־ 15:מִצְרָ֑יִם 16:וַיִּֽירְא֖וּ 17:אֱלֹהִ֥ים 18:אֲחֵרִֽים׃
+EN: All this happened because the#0 people of#0 Israel had#0 sinned against the#1 LORD their God, who had#1 brought them out of#1 the#2 land of#2 Egypt#0 from under the#3 hand of#3 Pharaoh king of#4 Egypt#1. They had#2 worshiped other gods
+g 0 = All this happened
+g 1 = because
+g 2 = had#0 sinned
+g 3 = the#0 people
+g 4 = of#0 Israel
+g 5 = against the LORD
+g 6 = their God
+g 7 = who had brought
+g 8 = them
+g 9 = out of the land
+g 10 = of#2 Egypt
+g 11 = from under
+g 12 = the#3 hand
+g 13 = of#3 Pharaoh
+g 14 = king
+g 15 = of#4 Egypt
+g 16 = They had worshiped
+g 17 = gods
+g 18 = other
+
+@ 17:8
+HE: וַיֵּֽלְכוּ֙ בְּחֻקּ֣וֹת הַגּוֹיִ֔ם אֲשֶׁר֙ הוֹרִ֣ישׁ יְהוָ֔ה מִפְּנֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל וּמַלְכֵ֥י יִשְׂרָאֵ֖ל אֲשֶׁ֥ר עָשֽׂוּ׃
+TOK: 0:וַיֵּֽלְכוּ֙ 1:בְּחֻקּ֣וֹת 2:הַגּוֹיִ֔ם 3:אֲשֶׁר֙ 4:הוֹרִ֣ישׁ 5:יְהוָ֔ה 6:מִפְּנֵ֖י 7:בְּנֵ֣י 8:יִשְׂרָאֵ֑ל 9:וּמַלְכֵ֥י 10:יִשְׂרָאֵ֖ל 11:אֲשֶׁ֥ר 12:עָשֽׂוּ׃
+EN: and walked in#0 the#0 customs of#0 the#1 nations that the#2 LORD had driven out before the#3 Israelites, as#0 well as#1 in#1 the#4 practices introduced by the#5 kings of#1 Israel.
+g 0 = and walked
+g 2 = of#0 the nations
+g 3 = that
+g 4 = had driven out
+g 5 = the#2 LORD
+g 6 = before
+g 10 = of#1 Israel
+g 12 = introduced
+g 1 = in#0 the customs
+g 7 8 = the#3 Israelites // "Sons of Israel" is one gentilic.
+g 9 = as#0 well as + by the kings // The conjunction opens the second practice phrase. The kings are agents in the BSB's passive relative.
+g 11 = in#1 the practices // The relative "which they introduced" is expanded into "in the practices introduced".
+
+@ 17:9
+HE: וַיְחַפְּא֣וּ בְנֵֽי־יִשְׂרָאֵ֗ל דְּבָרִים֙ אֲשֶׁ֣ר לֹא־כֵ֔ן עַל־יְהוָ֖ה אֱלֹהֵיהֶ֑ם וַיִּבְנ֨וּ לָהֶ֤ם בָּמוֹת֙ בְּכָל־עָ֣רֵיהֶ֔ם מִמִּגְדַּ֥ל נוֹצְרִ֖ים עַד־עִ֥יר מִבְצָֽר׃
+TOK: 0:וַיְחַפְּא֣וּ 1:בְנֵֽי־ 2:יִשְׂרָאֵ֗ל 3:דְּבָרִים֙ 4:אֲשֶׁ֣ר 5:לֹא־ 6:כֵ֔ן 7:עַל־ 8:יְהוָ֖ה 9:אֱלֹהֵיהֶ֑ם 10:וַיִּבְנ֨וּ 11:לָהֶ֤ם 12:בָּמוֹת֙ 13:בְּכָל־ 14:עָ֣רֵיהֶ֔ם 15:מִמִּגְדַּ֥ל 16:נוֹצְרִ֖ים 17:עַד־ 18:עִ֥יר 19:מִבְצָֽר׃
+EN: The Israelites secretly did things against the LORD their#0 God that were not right. From watchtower to fortified city, they built high places in all their#1 cities.
+g 0 = secretly did
+g 4 = that
+g 5 = not
+g 6 = right
+g 8 = the LORD
+g 9 = their#0 God
+g 10 = they built
+g 12 = high places
+g 13 = in all
+g 14 = their#1 cities
+g 17 = to
+g 18 = city
+g 19 = fortified
+g 1 2 = The Israelites // "Sons of Israel" is one gentilic.
+g 3 = things
+g 7 = against
+g 15 16 = From watchtower // The construct "tower of watchers" is one English word.
+s 11 = The beneficiary "for themselves" has no separate English.
+t were = Supplied copula with "not right".
+
+@ 17:10
+HE: וַיַּצִּ֧בוּ לָהֶ֛ם מַצֵּב֖וֹת וַאֲשֵׁרִ֑ים עַ֚ל כָּל־גִּבְעָ֣ה גְבֹהָ֔ה וְתַ֖חַת כָּל־עֵ֥ץ רַעֲנָֽן׃
+TOK: 0:וַיַּצִּ֧בוּ 1:לָהֶ֛ם 2:מַצֵּב֖וֹת 3:וַאֲשֵׁרִ֑ים 4:עַ֚ל 5:כָּל־ 6:גִּבְעָ֣ה 7:גְבֹהָ֔ה 8:וְתַ֖חַת 9:כָּל־ 10:עֵ֥ץ 11:רַעֲנָֽן׃
+EN: They set up for themselves sacred pillars and#0 Asherah poles on every#0 high hill and#1 under every#1 green tree.
+g 0 = They set up
+g 1 = for themselves
+g 3 = and#0 Asherah poles
+g 4 = on
+g 5 = every#0
+g 6 = hill
+g 7 = high
+g 8 = and#1 under
+g 9 = every#1
+g 10 = tree
+g 11 = green
+g 2 = sacred pillars // The standing-pillar noun denotes the cultic object.
+
+@ 17:11
+HE: וַיְקַטְּרוּ־שָׁם֙ בְּכָל־בָּמ֔וֹת כַּגּוֹיִ֕ם אֲשֶׁר־הֶגְלָ֥ה יְהוָ֖ה מִפְּנֵיהֶ֑ם וַֽיַּעֲשׂוּ֙ דְּבָרִ֣ים רָעִ֔ים לְהַכְעִ֖יס אֶת־יְהוָֽה׃
+TOK: 0:וַיְקַטְּרוּ־ 1:שָׁם֙ 2:בְּכָל־ 3:בָּמ֔וֹת 4:כַּגּוֹיִ֕ם 5:אֲשֶׁר־ 6:הֶגְלָ֥ה 7:יְהוָ֖ה 8:מִפְּנֵיהֶ֑ם 9:וַֽיַּעֲשׂוּ֙ 10:דְּבָרִ֣ים 11:רָעִ֔ים 12:לְהַכְעִ֖יס 13:אֶת־ 14:יְהוָֽה׃
+EN: They#0 burned incense on all the#0 high places like the#1 nations that the#2 LORD#0 had driven out before them. They#1 did wicked things, provoking the#3 LORD#1 to anger.
+g 0 = They#0 burned incense
+g 2 = on all
+g 3 = the#0 high places
+g 4 = like the nations
+g 5 = that
+g 6 = had driven out
+g 7 = the#2 LORD
+g 8 = before them
+g 9 = They#1 did
+g 10 = things
+g 11 = wicked
+g 12 = provoking + to anger
+g 14 = the#3 LORD
+s 1 = "There" is implicit in the following "on all the high places".
+s 13 = Direct-object marker with no English word.
+
+@ 17:12
+HE: וַיַּֽעַבְד֖וּ הַגִּלֻּלִ֑ים אֲשֶׁ֨ר אָמַ֤ר יְהוָה֙ לָהֶ֔ם לֹ֥א תַעֲשׂ֖וּ אֶת־הַדָּבָ֥ר הַזֶּֽה׃
+TOK: 0:וַיַּֽעַבְד֖וּ 1:הַגִּלֻּלִ֑ים 2:אֲשֶׁ֨ר 3:אָמַ֤ר 4:יְהוָה֙ 5:לָהֶ֔ם 6:לֹ֥א 7:תַעֲשׂ֖וּ 8:אֶת־ 9:הַדָּבָ֥ר 10:הַזֶּֽה׃
+EN: They served idols, although the LORD had told them, “You shall not do this thing.”
+g 0 = They served
+g 1 = idols
+g 3 = had told
+g 5 = them
+g 9 = thing
+g 10 = this
+g 2 = although // The source relative about the prohibition is recast as a concession.
+g 4 = the LORD
+g 6 = shall not
+g 7 = You + do
+s 8 = Direct-object marker with no English word.
+
+@ 17:13
+HE: וַיָּ֣עַד יְהוָ֡ה בְּיִשְׂרָאֵ֣ל וּבִיהוּדָ֡ה בְּיַד֩ כָּל־נביאו כָל־חֹזֶ֜ה לֵאמֹ֗ר שֻׁ֜֠בוּ מִדַּרְכֵיכֶ֤ם הָֽרָעִים֙ וְשִׁמְרוּ֙ מִצְוֺתַ֣י חֻקּוֹתַ֔י כְּכָ֨ל־הַתּוֹרָ֔ה אֲשֶׁ֥ר צִוִּ֖יתִי אֶת־אֲבֹֽתֵיכֶ֑ם וַֽאֲשֶׁר֙ שָׁלַ֣חְתִּי אֲלֵיכֶ֔ם בְּיַ֖ד עֲבָדַ֥י הַנְּבִיאִֽים׃
+TOK: 0:וַיָּ֣עַד 1:יְהוָ֡ה 2:בְּיִשְׂרָאֵ֣ל 3:וּבִיהוּדָ֡ה 4:בְּיַד֩ 5:כָּל־ 6:נביאו 7:כָל־ 8:חֹזֶ֜ה 9:לֵאמֹ֗ר 10:שֻׁ֜֠בוּ 11:מִדַּרְכֵיכֶ֤ם 12:הָֽרָעִים֙ 13:וְשִׁמְרוּ֙ 14:מִצְוֺתַ֣י 15:חֻקּוֹתַ֔י 16:כְּכָ֨ל־ 17:הַתּוֹרָ֔ה 18:אֲשֶׁ֥ר 19:צִוִּ֖יתִי 20:אֶת־ 21:אֲבֹֽתֵיכֶ֑ם 22:וַֽאֲשֶׁר֙ 23:שָׁלַ֣חְתִּי 24:אֲלֵיכֶ֔ם 25:בְּיַ֖ד 26:עֲבָדַ֥י 27:הַנְּבִיאִֽים׃
+EN: Yet through#0 all His prophets#0 and#0 seers, the#0 LORD warned Israel and#1 Judah, saying, “Turn from your#0 wicked ways and#2 keep My#0 commandments and#3 statutes, according to#0 the#1 entire Law that I commanded your#1 fathers and#4 delivered to#1 you through#1 My#1 servants the#2 prophets#1.”
+g 1 = the#0 LORD
+g 2 = Israel
+g 3 = and#1 Judah
+g 5 = all
+g 8 = seers
+g 9 = saying
+g 10 = Turn
+g 11 = from your + ways
+g 12 = wicked
+g 13 = and#2 keep
+g 14 = My#0 commandments
+g 16 = according to the entire
+g 17 = Law
+g 18 = that
+g 19 = I commanded
+g 21 = your#1 fathers
+g 24 = to#1 you
+g 25 = through#1
+g 26 = My#1 servants
+g 27 = the#2 prophets
+g 0 = Yet + warned
+g 4 = through#0
+g 6 = His prophets // The plural follows qere נְבִיאֵי and the possessive agrees with the written suffix of נביאו.
+g 15 = statutes
+g 22 = and#4 // The connective is carried by the source relative, which English leaves otherwise implicit.
+g 23 = delivered
+s 7 = The source repeats "every" with the seers. The first "all" carries the shared scope.
+s 20 = Direct-object marker with no English word.
+t and#0 = BSB supplies coordination between prophets and seers.
+t and#3 = BSB supplies coordination between commandments and statutes.
+
+@ 17:14
+HE: וְלֹ֖א שָׁמֵ֑עוּ וַיַּקְשׁ֤וּ אֶת־עָרְפָּם֙ כְּעֹ֣רֶף אֲבוֹתָ֔ם אֲשֶׁר֙ לֹ֣א הֶאֱמִ֔ינוּ בַּֽיהוָ֖ה אֱלֹהֵיהֶֽם׃
+TOK: 0:וְלֹ֖א 1:שָׁמֵ֑עוּ 2:וַיַּקְשׁ֤וּ 3:אֶת־ 4:עָרְפָּם֙ 5:כְּעֹ֣רֶף 6:אֲבוֹתָ֔ם 7:אֲשֶׁר֙ 8:לֹ֣א 9:הֶאֱמִ֔ינוּ 10:בַּֽיהוָ֖ה 11:אֱלֹהֵיהֶֽם׃
+EN: But they#0 would not#0 listen, and they#1 stiffened their#0 necks like their#1 fathers, who did not#1 believe the LORD their#2 God.
+g 2 = and they stiffened
+g 7 = who
+g 10 = the LORD
+g 11 = their#2 God
+g 0 = But + not#0
+g 1 = they#0 would + listen
+g 4 = their#0 necks
+g 5 = like // "Like the neck of" is shortened to the comparison marker before "their fathers".
+g 6 = their#1 fathers
+g 8 = not#1
+g 9 = did + believe
+s 3 = Direct-object marker with no English word.
+
+@ 17:15
+HE: וַיִּמְאֲס֣וּ אֶת־חֻקָּ֗יו וְאֶת־בְּרִיתוֹ֙ אֲשֶׁ֣ר כָּרַ֣ת אֶת־אֲבוֹתָ֔ם וְאֵת֙ עֵֽדְוֺתָ֔יו אֲשֶׁ֥ר הֵעִ֖יד בָּ֑ם וַיֵּ֨לְכוּ אַחֲרֵ֤י הַהֶ֙בֶל֙ וַיֶּהְבָּ֔לוּ וְאַחֲרֵ֤י הַגּוֹיִם֙ אֲשֶׁ֣ר סְבִֽיבֹתָ֔ם אֲשֶׁ֨ר צִוָּ֤ה יְהוָה֙ אֹתָ֔ם לְבִלְתִּ֖י עֲשׂ֥וֹת כָּהֶֽם׃
+TOK: 0:וַיִּמְאֲס֣וּ 1:אֶת־ 2:חֻקָּ֗יו 3:וְאֶת־ 4:בְּרִיתוֹ֙ 5:אֲשֶׁ֣ר 6:כָּרַ֣ת 7:אֶת־ 8:אֲבוֹתָ֔ם 9:וְאֵת֙ 10:עֵֽדְוֺתָ֔יו 11:אֲשֶׁ֥ר 12:הֵעִ֖יד 13:בָּ֑ם 14:וַיֵּ֨לְכוּ 15:אַחֲרֵ֤י 16:הַהֶ֙בֶל֙ 17:וַיֶּהְבָּ֔לוּ 18:וְאַחֲרֵ֤י 19:הַגּוֹיִם֙ 20:אֲשֶׁ֣ר 21:סְבִֽיבֹתָ֔ם 22:אֲשֶׁ֨ר 23:צִוָּ֤ה 24:יְהוָה֙ 25:אֹתָ֔ם 26:לְבִלְתִּ֖י 27:עֲשׂ֥וֹת 28:כָּהֶֽם׃
+EN: They#0 rejected His statutes and#0 the#0 covenant He#0 had#0 made with their fathers, as#0 well as#1 the#1 decrees He#1 had#1 given them#0. They#1 pursued worthless#0 idols and#1 themselves became worthless#1, going after the#2 surrounding nations that the#3 LORD had#2 commanded them#1 not to imitate.
+g 0 = They#0 rejected
+g 2 = His statutes
+g 3 = and#0
+g 4 = the#0 covenant
+g 6 = He#0 had made
+g 7 = with
+g 8 = their fathers
+g 12 = He#1 had given
+g 13 = them#0
+g 16 = worthless#0 idols
+g 18 = going after
+g 24 = the#3 LORD
+g 26 = not
+g 9 = as#0 well as
+g 10 = the#1 decrees
+g 14 15 = They#1 pursued // Hebrew "walked after" is one English verb.
+g 17 = and#1 + became worthless
+g 19 = the#2 + nations
+g 21 = surrounding
+g 22 = that
+g 23 = had#2 commanded
+g 25 = them#1 // The explicit suffixed object marker supplies the object.
+g 27 28 = to imitate // "To do like them" is one English action.
+s 1 = Direct-object marker with no English word.
+s 5 11 = BSB uses zero relatives before both "He had" phrases.
+s 20 = The first relative, "which were around them", becomes the adjective "surrounding".
+t themselves = BSB adds contrastive emphasis to "became worthless".
+
+@ 17:16
+HE: וַיַּעַזְב֗וּ אֶת־כָּל־מִצְוֺת֙ יְהוָ֣ה אֱלֹהֵיהֶ֔ם וַיַּעֲשׂ֥וּ לָהֶ֛ם מַסֵּכָ֖ה שנים עֲגָלִ֑ים וַיַּעֲשׂ֣וּ אֲשֵׁירָ֗ה וַיִּֽשְׁתַּחֲווּ֙ לְכָל־צְבָ֣א הַשָּׁמַ֔יִם וַיַּעַבְד֖וּ אֶת־הַבָּֽעַל׃
+TOK: 0:וַיַּעַזְב֗וּ 1:אֶת־ 2:כָּל־ 3:מִצְוֺת֙ 4:יְהוָ֣ה 5:אֱלֹהֵיהֶ֔ם 6:וַיַּעֲשׂ֥וּ 7:לָהֶ֛ם 8:מַסֵּכָ֖ה 9:שנים 10:עֲגָלִ֑ים 11:וַיַּעֲשׂ֣וּ 12:אֲשֵׁירָ֗ה 13:וַיִּֽשְׁתַּחֲווּ֙ 14:לְכָל־ 15:צְבָ֣א 16:הַשָּׁמַ֔יִם 17:וַיַּעַבְד֖וּ 18:אֶת־ 19:הַבָּֽעַל׃
+EN: They#0 abandoned all#0 the#0 commandments of#0 the#1 LORD their God and#0 made for themselves two cast idols of#1 calves and#1 an Asherah pole. They#1 bowed down to all#1 the#2 host of#2 heaven and#2 served Baal.
+g 0 = They#0 abandoned
+g 2 = all#0
+g 3 = the#0 commandments
+g 4 = of#0 the LORD
+g 5 = their God
+g 6 = and#0 made
+g 7 = for themselves
+g 8 = cast idols
+g 10 = of#1 calves
+g 11 = and#1
+g 12 = an Asherah pole
+g 15 = the#2 host
+g 16 = of#2 heaven
+g 17 = and#2 served
+g 19 = Baal
+g 9 = two // The written and read forms of the numeral differ in grammatical state, with the same BSB count.
+g 13 = They#1 bowed down
+g 14 = to + all#1
+s 1 18 = Direct-object markers without English words.
+
+@ 17:17
+HE: וַֽ֠יַּעֲבִירוּ אֶת־בְּנֵיהֶ֤ם וְאֶת־בְּנֽוֹתֵיהֶם֙ בָּאֵ֔שׁ וַיִּקְסְמ֥וּ קְסָמִ֖ים וַיְנַחֵ֑שׁוּ וַיִּֽתְמַכְּר֗וּ לַעֲשׂ֥וֹת הָרַ֛ע בְּעֵינֵ֥י יְהוָ֖ה לְהַכְעִיסֽוֹ׃
+TOK: 0:וַֽ֠יַּעֲבִירוּ 1:אֶת־ 2:בְּנֵיהֶ֤ם 3:וְאֶת־ 4:בְּנֽוֹתֵיהֶם֙ 5:בָּאֵ֔שׁ 6:וַיִּקְסְמ֥וּ 7:קְסָמִ֖ים 8:וַיְנַחֵ֑שׁוּ 9:וַיִּֽתְמַכְּר֗וּ 10:לַעֲשׂ֥וֹת 11:הָרַ֛ע 12:בְּעֵינֵ֥י 13:יְהוָ֖ה 14:לְהַכְעִיסֽוֹ׃
+EN: They#0 sacrificed their sons and#0 daughters in#0 the#0 fire and#1 practiced divination and#2 soothsaying. They#1 devoted themselves to#0 doing evil in#1 the#1 sight of the#2 LORD, provoking Him to#1 anger.
+g 0 = They#0 sacrificed
+g 2 = their sons
+g 3 = and#0
+g 4 = daughters
+g 5 = in#0 the fire
+g 6 = and#1 practiced
+g 7 = divination
+g 8 = and#2 soothsaying
+g 9 = They#1 devoted themselves
+g 10 = to#0 doing
+g 11 = evil
+g 12 = in#1 the sight
+g 13 = of the LORD
+g 14 = provoking Him to anger
+s 1 = Direct-object marker with no English word.
+
+@ 17:18
+HE: וַיִּתְאַנַּ֨ף יְהוָ֤ה מְאֹד֙ בְּיִשְׂרָאֵ֔ל וַיְסִרֵ֖ם מֵעַ֣ל פָּנָ֑יו לֹ֣א נִשְׁאַ֔ר רַ֛ק שֵׁ֥בֶט יְהוּדָ֖ה לְבַדּֽוֹ׃
+TOK: 0:וַיִּתְאַנַּ֨ף 1:יְהוָ֤ה 2:מְאֹד֙ 3:בְּיִשְׂרָאֵ֔ל 4:וַיְסִרֵ֖ם 5:מֵעַ֣ל 6:פָּנָ֑יו 7:לֹ֣א 8:נִשְׁאַ֔ר 9:רַ֛ק 10:שֵׁ֥בֶט 11:יְהוּדָ֖ה 12:לְבַדּֽוֹ׃
+EN: So the#0 LORD was very angry with Israel, and He removed them from His presence. Only the#1 tribe of Judah remained,
+g 1 = the#0 LORD
+g 3 = with Israel
+g 4 = and He removed them
+g 5 = from
+g 6 = His presence
+g 8 = remained
+g 9 = Only
+g 10 = the#1 tribe
+g 11 = of Judah
+g 0 = So + was + angry
+g 2 = very
+s 7 12 = The negation and emphatic "alone" are conveyed by the single BSB "Only".
+
+@ 17:19
+HE: גַּם־יְהוּדָ֕ה לֹ֣א שָׁמַ֔ר אֶת־מִצְוֺ֖ת יְהוָ֣ה אֱלֹהֵיהֶ֑ם וַיֵּ֣לְכ֔וּ בְּחֻקּ֥וֹת יִשְׂרָאֵ֖ל אֲשֶׁ֥ר עָשֽׂוּ׃
+TOK: 0:גַּם־ 1:יְהוּדָ֕ה 2:לֹ֣א 3:שָׁמַ֔ר 4:אֶת־ 5:מִצְוֺ֖ת 6:יְהוָ֣ה 7:אֱלֹהֵיהֶ֑ם 8:וַיֵּ֣לְכ֔וּ 9:בְּחֻקּ֥וֹת 10:יִשְׂרָאֵ֖ל 11:אֲשֶׁ֥ר 12:עָשֽׂוּ׃
+EN: and even Judah did not keep the#0 commandments of the#1 LORD their God, but lived according to the#2 customs Israel had introduced.
+g 0 = and even
+g 1 = Judah
+g 5 = the#0 commandments
+g 6 = of the LORD
+g 7 = their God
+g 8 = but lived
+g 9 = according to the customs
+g 10 = Israel
+g 12 = had introduced
+g 2 = not
+g 3 = did + keep
+s 4 = Direct-object marker with no English word.
+s 11 = BSB uses a zero relative before "Israel had introduced".
+
+@ 17:20
+HE: וַיִּמְאַ֨ס יְהוָ֜ה בְּכָל־זֶ֤רַע יִשְׂרָאֵל֙ וַיְעַנֵּ֔ם וַֽיִּתְּנֵ֖ם בְּיַד־שֹׁסִ֑ים עַ֛ד אֲשֶׁ֥ר הִשְׁלִיכָ֖ם מִפָּנָֽיו׃
+TOK: 0:וַיִּמְאַ֨ס 1:יְהוָ֜ה 2:בְּכָל־ 3:זֶ֤רַע 4:יִשְׂרָאֵל֙ 5:וַיְעַנֵּ֔ם 6:וַֽיִּתְּנֵ֖ם 7:בְּיַד־ 8:שֹׁסִ֑ים 9:עַ֛ד 10:אֲשֶׁ֥ר 11:הִשְׁלִיכָ֖ם 12:מִפָּנָֽיו׃
+EN: So the#0 LORD rejected all the#1 descendants of#0 Israel. He#0 afflicted them#0 and delivered them#1 into the#2 hands of#1 plunderers, until He#1 had banished them#2 from His presence.
+g 0 = So + rejected
+g 1 = the#0 LORD
+g 2 = all
+g 3 = the#1 descendants
+g 4 = of#0 Israel
+g 5 = He#0 afflicted them
+g 6 = and delivered them
+g 7 = into the hands
+g 8 = of#1 plunderers
+g 11 = He#1 had banished them
+g 12 = from His presence
+g 9 10 = until // The two Hebrew words make a single temporal conjunction.
+
+@ 17:21
+HE: כִּֽי־קָרַ֣ע יִשְׂרָאֵ֗ל מֵעַל֙ בֵּ֣ית דָּוִ֔ד וַיַּמְלִ֖יכוּ אֶת־יָרָבְעָ֣ם בֶּן־נְבָ֑ט וידא יָרָבְעָ֤ם אֶת־יִשְׂרָאֵל֙ מֵאַחֲרֵ֣י יְהוָ֔ה וְהֶחֱטֵיאָ֖ם חֲטָאָ֥ה גְדוֹלָֽה׃
+TOK: 0:כִּֽי־ 1:קָרַ֣ע 2:יִשְׂרָאֵ֗ל 3:מֵעַל֙ 4:בֵּ֣ית 5:דָּוִ֔ד 6:וַיַּמְלִ֖יכוּ 7:אֶת־ 8:יָרָבְעָ֣ם 9:בֶּן־ 10:נְבָ֑ט 11:וידא 12:יָרָבְעָ֤ם 13:אֶת־ 14:יִשְׂרָאֵל֙ 15:מֵאַחֲרֵ֣י 16:יְהוָ֔ה 17:וְהֶחֱטֵיאָ֖ם 18:חֲטָאָ֥ה 19:גְדוֹלָֽה׃
+EN: When the#0 LORD#0 had torn Israel#0 away#0 from#0 the#1 house of#0 David, they made Jeroboam#0 son of#1 Nebat king, and#0 Jeroboam#1 led Israel#1 away#1 from#1 following the#2 LORD#1 and#1 caused them to commit a great sin.
+g 0 = When
+g 1 = had torn
+g 2 = Israel#0
+g 3 = away#0 from
+g 4 = the#1 house
+g 5 = of#0 David
+g 9 = son
+g 10 = of#1 Nebat
+g 12 = Jeroboam#1
+g 15 = away#1 from following
+g 16 = the#2 LORD
+g 17 = and#1 caused them to commit
+g 18 = sin
+g 19 = a great
+g 6 = they made + king
+g 8 = Jeroboam#0
+g 11 = and#0 + led // The BSB uses the sense "led away", explicit in qere וַיַּדַּח beside written וידא.
+g 14 = Israel#1
+s 7 13 = Direct-object markers without English words.
+t the#0 LORD = BSB supplies the subject of the tearing verb from context.
+
+@ 17:22
+HE: וַיֵּֽלְכוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל בְּכָל־חַטֹּ֥אות יָרָבְעָ֖ם אֲשֶׁ֣ר עָשָׂ֑ה לֹא־סָ֖רוּ מִמֶּֽנָּה׃
+TOK: 0:וַיֵּֽלְכוּ֙ 1:בְּנֵ֣י 2:יִשְׂרָאֵ֔ל 3:בְּכָל־ 4:חַטֹּ֥אות 5:יָרָבְעָ֖ם 6:אֲשֶׁ֣ר 7:עָשָׂ֑ה 8:לֹא־ 9:סָ֖רוּ 10:מִמֶּֽנָּה׃
+EN: The Israelites persisted in all the sins that Jeroboam had committed and did not turn away from them.
+g 0 = persisted
+g 3 = in all
+g 4 = the sins
+g 5 = Jeroboam
+g 6 = that
+g 7 = had committed
+g 10 = from them
+g 1 2 = The Israelites
+g 8 = not
+g 9 = did + turn away
+t and = BSB supplies coordination before the negative statement.
+
+@ 17:23
+HE: עַ֠ד אֲשֶׁר־הֵסִ֨יר יְהוָ֤ה אֶת־יִשְׂרָאֵל֙ מֵעַ֣ל פָּנָ֔יו כַּאֲשֶׁ֣ר דִּבֶּ֔ר בְּיַ֖ד כָּל־עֲבָדָ֣יו הַנְּבִיאִ֑ים וַיִּ֨גֶל יִשְׂרָאֵ֜ל מֵעַ֤ל אַדְמָתוֹ֙ אַשּׁ֔וּרָה עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:עַ֠ד 1:אֲשֶׁר־ 2:הֵסִ֨יר 3:יְהוָ֤ה 4:אֶת־ 5:יִשְׂרָאֵל֙ 6:מֵעַ֣ל 7:פָּנָ֔יו 8:כַּאֲשֶׁ֣ר 9:דִּבֶּ֔ר 10:בְּיַ֖ד 11:כָּל־ 12:עֲבָדָ֣יו 13:הַנְּבִיאִ֑ים 14:וַיִּ֨גֶל 15:יִשְׂרָאֵ֜ל 16:מֵעַ֤ל 17:אַדְמָתוֹ֙ 18:אַשּׁ֔וּרָה 19:עַ֖ד 20:הַיּ֥וֹם 21:הַזֶּֽה׃
+EN: Finally, the#0 LORD removed Israel#0 from#0 His#0 presence, as He had declared through all His#1 servants the#1 prophets. So Israel#1 was exiled from#1 their homeland into Assyria, where they are to this day.
+g 2 = removed
+g 3 = the#0 LORD
+g 5 = Israel#0
+g 6 = from#0
+g 7 = His#0 presence
+g 8 = as
+g 9 = He had declared
+g 10 = through
+g 11 = all
+g 12 = His#1 servants
+g 13 = the#1 prophets
+g 14 = So + was exiled
+g 15 = Israel#1
+g 16 = from#1
+g 17 = their homeland
+g 18 = into Assyria
+g 20 = day
+g 21 = this
+g 0 1 = Finally // BSB makes the "until" clause a separate sentence.
+g 19 = to
+s 4 = Direct-object marker with no English word.
+t where they are = BSB supplies the locative clause before the duration.
+
+@ 17:24
+HE: וַיָּבֵ֣א מֶֽלֶךְ־אַשּׁ֡וּר מִבָּבֶ֡ל וּ֠מִכּוּ֠תָה וּמֵעַוָּ֤א וּמֵֽחֲמָת֙ וּסְפַרְוַ֔יִם וַיֹּ֙שֶׁב֙ בְּעָרֵ֣י שֹֽׁמְר֔וֹן תַּ֖חַת בְּנֵ֣י יִשְׂרָאֵ֑ל וַיִּֽרְשׁוּ֙ אֶת־שֹׁ֣מְר֔וֹן וַיֵּֽשְׁב֖וּ בְּעָרֶֽיהָ׃
+TOK: 0:וַיָּבֵ֣א 1:מֶֽלֶךְ־ 2:אַשּׁ֡וּר 3:מִבָּבֶ֡ל 4:וּ֠מִכּוּ֠תָה 5:וּמֵעַוָּ֤א 6:וּמֵֽחֲמָת֙ 7:וּסְפַרְוַ֔יִם 8:וַיֹּ֙שֶׁב֙ 9:בְּעָרֵ֣י 10:שֹֽׁמְר֔וֹן 11:תַּ֖חַת 12:בְּנֵ֣י 13:יִשְׂרָאֵ֑ל 14:וַיִּֽרְשׁוּ֙ 15:אֶת־ 16:שֹׁ֣מְר֔וֹן 17:וַיֵּֽשְׁב֖וּ 18:בְּעָרֶֽיהָ׃
+EN: Then the#0 king of#0 Assyria brought people from Babylon, Cuthah, Avva, Hamath, and#0 Sepharvaim and#1 settled them in#0 the#1 towns#0 of#1 Samaria#0 to replace the#2 Israelites. They took possession of#2 Samaria#1 and#2 lived in#1 its towns#1.
+g 0 = Then + brought
+g 1 = the#0 king
+g 2 = of#0 Assyria
+g 4 = Cuthah
+g 5 = Avva
+g 6 = Hamath
+g 7 = and#0 Sepharvaim
+g 8 = and#1 settled them
+g 9 = in#0 the towns
+g 10 = of#1 Samaria
+g 11 = to replace
+g 14 = They took possession of
+g 16 = Samaria#1
+g 17 = and#2 lived
+g 18 = in#1 its towns
+g 3 = from Babylon
+g 12 13 = the#2 Israelites
+s 15 = Direct-object marker with no English word.
+t people = BSB supplies the object of "brought" before the series of origins.
+
+@ 17:25
+HE: וַיְהִ֗י בִּתְחִלַּת֙ שִׁבְתָּ֣ם שָׁ֔ם לֹ֥א יָרְא֖וּ אֶת־יְהוָ֑ה וַיְשַׁלַּ֨ח יְהוָ֤ה בָּהֶם֙ אֶת־הָ֣אֲרָי֔וֹת וַיִּֽהְי֥וּ הֹרְגִ֖ים בָּהֶֽם׃
+TOK: 0:וַיְהִ֗י 1:בִּתְחִלַּת֙ 2:שִׁבְתָּ֣ם 3:שָׁ֔ם 4:לֹ֥א 5:יָרְא֖וּ 6:אֶת־ 7:יְהוָ֑ה 8:וַיְשַׁלַּ֨ח 9:יְהוָ֤ה 10:בָּהֶם֙ 11:אֶת־ 12:הָ֣אֲרָי֔וֹת 13:וַיִּֽהְי֥וּ 14:הֹרְגִ֖ים 15:בָּהֶֽם׃
+EN: Now when the#0 settlers first lived there, they did not worship the#1 LORD, so He sent lions among them#0, which killed some of them#1.
+g 0 = Now
+g 1 = when + first
+g 3 = there
+g 7 = the#1 LORD
+g 8 = so + sent
+g 9 = He
+g 10 = among them
+g 12 = lions
+g 13 = which
+g 14 = killed
+g 2 = the#0 settlers + lived // The BSB makes the infinitive's subject suffix explicit with a common noun.
+g 4 = not
+g 5 = they did + worship
+g 15 = some of them // The preposition marks the affected part of the group.
+s 6 11 = Direct-object markers without English words.
+
+@ 17:26
+HE: וַיֹּאמְר֗וּ לְמֶ֣לֶךְ אַשּׁוּר֮ לֵאמֹר֒ הַגּוֹיִ֗ם אֲשֶׁ֤ר הִגְלִ֙יתָ֙ וַתּ֙וֹשֶׁב֙ בְּעָרֵ֣י שֹׁמְר֔וֹן לֹ֣א יָֽדְע֔וּ אֶת־מִשְׁפַּ֖ט אֱלֹהֵ֣י הָאָ֑רֶץ וַיְשַׁלַּח־בָּ֣ם אֶת־הָאֲרָי֗וֹת וְהִנָּם֙ מְמִיתִ֣ים אוֹתָ֔ם כַּאֲשֶׁר֙ אֵינָ֣ם יֹדְעִ֔ים אֶת־מִשְׁפַּ֖ט אֱלֹהֵ֥י הָאָֽרֶץ׃
+TOK: 0:וַיֹּאמְר֗וּ 1:לְמֶ֣לֶךְ 2:אַשּׁוּר֮ 3:לֵאמֹר֒ 4:הַגּוֹיִ֗ם 5:אֲשֶׁ֤ר 6:הִגְלִ֙יתָ֙ 7:וַתּ֙וֹשֶׁב֙ 8:בְּעָרֵ֣י 9:שֹׁמְר֔וֹן 10:לֹ֣א 11:יָֽדְע֔וּ 12:אֶת־ 13:מִשְׁפַּ֖ט 14:אֱלֹהֵ֣י 15:הָאָ֑רֶץ 16:וַיְשַׁלַּח־ 17:בָּ֣ם 18:אֶת־ 19:הָאֲרָי֗וֹת 20:וְהִנָּם֙ 21:מְמִיתִ֣ים 22:אוֹתָ֔ם 23:כַּאֲשֶׁר֙ 24:אֵינָ֣ם 25:יֹדְעִ֔ים 26:אֶת־ 27:מִשְׁפַּ֖ט 28:אֱלֹהֵ֥י 29:הָאָֽרֶץ׃
+EN: So they spoke to the#0 king of#0 Assyria, saying, “The peoples that you have removed and placed in the#1 cities of#1 Samaria do not know the#2 requirements of#2 the#3 God of#3 the#4 land. Because of#4 this, He has sent lions among them#0, which are indeed killing them#1 off.”
+g 0 = So they spoke
+g 1 = to the king
+g 2 = of#0 Assyria
+g 3 = saying
+g 4 = The peoples
+g 5 = that
+g 6 = you have removed
+g 7 = and placed
+g 8 = in the cities
+g 9 = of#1 Samaria
+g 13 = the#2 requirements
+g 14 = of#2 the God
+g 15 = of#3 the land
+g 16 = He has sent
+g 17 = among them
+g 19 = lions
+g 20 = which are indeed
+g 23 = Because of this
+g 10 = not
+g 11 = do + know
+g 21 = killing + off
+g 22 = them#1
+s 12 18 26 = Direct-object markers without English words.
+s 24 25 27 28 29 = The repeated causal explanation about not knowing the requirements is recast as "Because of this".
+
+@ 17:27
+HE: וַיְצַ֨ו מֶֽלֶךְ־אַשּׁ֜וּר לֵאמֹ֗ר הֹלִ֤יכוּ שָׁ֙מָּה֙ אֶחָ֤ד מֵהַכֹּֽהֲנִים֙ אֲשֶׁ֣ר הִגְלִיתֶ֣ם מִשָּׁ֔ם וְיֵלְכ֖וּ וְיֵ֣שְׁבוּ שָׁ֑ם וְיֹרֵ֕ם אֶת־מִשְׁפַּ֖ט אֱלֹהֵ֥י הָאָֽרֶץ׃
+TOK: 0:וַיְצַ֨ו 1:מֶֽלֶךְ־ 2:אַשּׁ֜וּר 3:לֵאמֹ֗ר 4:הֹלִ֤יכוּ 5:שָׁ֙מָּה֙ 6:אֶחָ֤ד 7:מֵהַכֹּֽהֲנִים֙ 8:אֲשֶׁ֣ר 9:הִגְלִיתֶ֣ם 10:מִשָּׁ֔ם 11:וְיֵלְכ֖וּ 12:וְיֵ֣שְׁבוּ 13:שָׁ֑ם 14:וְיֹרֵ֕ם 15:אֶת־ 16:מִשְׁפַּ֖ט 17:אֱלֹהֵ֥י 18:הָאָֽרֶץ׃
+EN: Then the#0 king of#0 Assyria commanded: “Send back#0 one of#1 the#1 priests you carried off from Samaria, and#0 have him go back#1 to live there and#1 teach the#2 requirements of#2 the#3 God of#3 the#4 land.”
+g 0 = Then + commanded
+g 1 = the#0 king
+g 2 = of#0 Assyria
+g 6 = one
+g 7 = of#1 the priests
+g 9 = you carried off
+g 11 = and#0 have him go back
+g 12 = to live
+g 13 = there
+g 14 = and#1 teach
+g 16 = the#2 requirements
+g 17 = of#2 the God
+g 18 = of#3 the land
+g 4 = Send
+g 5 = back#0 // The target location "there" is expressed as the return direction.
+g 10 = from // The source says "from there"; BSB names the location.
+s 3 = The introductory "saying" is expressed by the colon.
+s 8 = BSB uses a zero relative before "you carried off".
+s 15 = Direct-object marker with no English word.
+t Samaria = BSB supplies the proper name corresponding to the locative "there".
+
+@ 17:28
+HE: וַיָּבֹ֞א אֶחָ֣ד מֵהַכֹּהֲנִ֗ים אֲשֶׁ֤ר הִגְלוּ֙ מִשֹּׁ֣מְר֔וֹן וַיֵּ֖שֶׁב בְּבֵֽית־אֵ֑ל וַֽיְהִי֙ מוֹרֶ֣ה אֹתָ֔ם אֵ֖יךְ יִֽירְא֥וּ אֶת־יְהוָֽה׃
+TOK: 0:וַיָּבֹ֞א 1:אֶחָ֣ד 2:מֵהַכֹּהֲנִ֗ים 3:אֲשֶׁ֤ר 4:הִגְלוּ֙ 5:מִשֹּׁ֣מְר֔וֹן 6:וַיֵּ֖שֶׁב 7:בְּבֵֽית־ 8:אֵ֑ל 9:וַֽיְהִי֙ 10:מוֹרֶ֣ה 11:אֹתָ֔ם 12:אֵ֖יךְ 13:יִֽירְא֥וּ 14:אֶת־ 15:יְהוָֽה׃
+EN: Thus one of the#0 priests they#0 had carried away came and#0 lived in Bethel, and#1 he began to teach them how they#1 should worship the#1 LORD.
+g 2 = of the priests
+g 4 = they#0 had carried away
+g 6 = and#0 lived
+g 7 8 = in Bethel
+g 11 = them
+g 12 = how
+g 13 = they#1 should worship
+g 15 = the#1 LORD
+g 0 = Thus + came
+g 1 = one
+g 9 = and#1 he began // The Hebrew verb of being introduces the new activity.
+g 10 = to teach
+s 3 = BSB uses a zero relative after "priests".
+s 5 = The explicit origin "from Samaria" is already known and unexpressed in BSB.
+s 14 = Direct-object marker with no English word.
+
+@ 17:29
+HE: וַיִּהְי֣וּ עֹשִׂ֔ים גּ֥וֹי גּ֖וֹי אֱלֹהָ֑יו וַיַּנִּ֣יחוּ׀ בְּבֵ֣ית הַבָּמ֗וֹת אֲשֶׁ֤ר עָשׂוּ֙ הַשֹּׁ֣מְרֹנִ֔ים גּ֥וֹי גּוֹי֙ בְּעָ֣רֵיהֶ֔ם אֲשֶׁ֛ר הֵ֥ם יֹשְׁבִ֖ים שָֽׁם׃
+TOK: 0:וַיִּהְי֣וּ 1:עֹשִׂ֔ים 2:גּ֥וֹי 3:גּ֖וֹי 4:אֱלֹהָ֑יו 5:וַיַּנִּ֣יחוּ׀ 6:בְּבֵ֣ית 7:הַבָּמ֗וֹת 8:אֲשֶׁ֤ר 9:עָשׂוּ֙ 10:הַשֹּׁ֣מְרֹנִ֔ים 11:גּ֥וֹי 12:גּוֹי֙ 13:בְּעָ֣רֵיהֶ֔ם 14:אֲשֶׁ֛ר 15:הֵ֥ם 16:יֹשְׁבִ֖ים 17:שָֽׁם׃
+EN: Nevertheless, the#0 people#0 of#0 each nation continued to make their own gods in#0 the#1 cities where they#0 had#0 settled, and they#1 set them up in#1 the#2 shrines that the#3 people#1 of#1 Samaria had#1 made on the#4 high places.
+g 2 3 = the#0 people of each nation
+g 4 = their own gods
+g 6 = in#1 the shrines
+g 7 = on the high places
+g 8 = that
+g 9 = had#1 made
+g 13 = in#0 the cities
+g 14 = where
+g 15 = they#0
+g 16 = had#0 settled
+g 0 = Nevertheless + continued
+g 1 = to make
+g 5 = and they set + up
+g 10 = the#3 people of Samaria
+s 11 12 = The second distributive "nation by nation" is implied by the first in BSB.
+s 17 = The repeated "there" is implicit after "where".
+t them = The BSB supplies the gods as the placement verb's object.
+
+@ 17:30
+HE: וְאַנְשֵׁ֣י בָבֶ֗ל עָשׂוּ֙ אֶת־סֻכּ֣וֹת בְּנ֔וֹת וְאַנְשֵׁי־כ֔וּת עָשׂ֖וּ אֶת־נֵֽרְגַ֑ל וְאַנְשֵׁ֥י חֲמָ֖ת עָשׂ֥וּ אֶת־אֲשִׁימָֽא׃
+TOK: 0:וְאַנְשֵׁ֣י 1:בָבֶ֗ל 2:עָשׂוּ֙ 3:אֶת־ 4:סֻכּ֣וֹת 5:בְּנ֔וֹת 6:וְאַנְשֵׁי־ 7:כ֔וּת 8:עָשׂ֖וּ 9:אֶת־ 10:נֵֽרְגַ֑ל 11:וְאַנְשֵׁ֥י 12:חֲמָ֖ת 13:עָשׂ֥וּ 14:אֶת־ 15:אֲשִׁימָֽא׃
+EN: The men#0 of#0 Babylon made#0 Succoth-benoth, the#0 men#1 of#1 Cuth made#1 Nergal, the#1 men#2 of#2 Hamath made#2 Ashima,
+g 0 = The men
+g 1 = of#0 Babylon
+g 2 = made#0
+g 4 5 = Succoth-benoth
+g 6 = the#0 men
+g 7 = of#1 Cuth
+g 8 = made#1
+g 10 = Nergal
+g 11 = the#1 men
+g 12 = of#2 Hamath
+g 13 = made#2
+g 15 = Ashima
+s 3 9 14 = Direct-object markers without English words.
+
+@ 17:31
+HE: וְהָעַוִּ֛ים עָשׂ֥וּ נִבְחַ֖ז וְאֶת־תַּרְתָּ֑ק וְהַסְפַרְוִ֗ים שֹׂרְפִ֤ים אֶת־בְּנֵיהֶם֙ בָּאֵ֔שׁ לְאַדְרַמֶּ֥לֶךְ וַֽעֲנַמֶּ֖לֶךְ אלה ספרים׃
+TOK: 0:וְהָעַוִּ֛ים 1:עָשׂ֥וּ 2:נִבְחַ֖ז 3:וְאֶת־ 4:תַּרְתָּ֑ק 5:וְהַסְפַרְוִ֗ים 6:שֹׂרְפִ֤ים 7:אֶת־ 8:בְּנֵיהֶם֙ 9:בָּאֵ֔שׁ 10:לְאַדְרַמֶּ֥לֶךְ 11:וַֽעֲנַמֶּ֖לֶךְ 12:אלה 13:ספרים׃
+EN: the#0 Avvites made Nibhaz and#0 Tartak, and#1 the#1 Sepharvites burned their children in the#2 fire to Adrammelech and#2 Anammelech the#3 gods of Sepharvaim.
+g 0 = the#0 Avvites
+g 1 = made
+g 2 = Nibhaz
+g 3 = and#0
+g 4 = Tartak
+g 5 = and#1 the Sepharvites
+g 6 = burned
+g 8 = their children
+g 9 = in the fire
+g 10 = to Adrammelech
+g 11 = and#2 Anammelech
+g 12 = the#3 gods // The BSB plural follows qere אֱלֹהֵי rather than the singular written form אלה.
+g 13 = of Sepharvaim // The BSB reflects the name as read, סְפַרְוָיִם, beside the shorter written spelling ספרים.
+s 7 = Direct-object marker with no English word.
+
+@ 17:32
+HE: וַיִּהְי֥וּ יְרֵאִ֖ים אֶת־יְהוָ֑ה וַיַּעֲשׂ֨וּ לָהֶ֤ם מִקְצוֹתָם֙ כֹּהֲנֵ֣י בָמ֔וֹת וַיִּהְי֛וּ עֹשִׂ֥ים לָהֶ֖ם בְּבֵ֥ית הַבָּמֽוֹת׃
+TOK: 0:וַיִּהְי֥וּ 1:יְרֵאִ֖ים 2:אֶת־ 3:יְהוָ֑ה 4:וַיַּעֲשׂ֨וּ 5:לָהֶ֤ם 6:מִקְצוֹתָם֙ 7:כֹּהֲנֵ֣י 8:בָמ֔וֹת 9:וַיִּהְי֛וּ 10:עֹשִׂ֥ים 11:לָהֶ֖ם 12:בְּבֵ֥ית 13:הַבָּמֽוֹת׃
+EN: So the#0 new residents worshiped the#1 LORD, but they also appointed for themselves priests of#0 all sorts to serve in the#2 shrines of#1 the#3 high places.
+g 0 = So
+g 1 = worshiped
+g 3 = the#1 LORD
+g 4 = but they also appointed
+g 5 = for themselves
+g 6 = of#0 all sorts
+g 7 = priests
+g 10 = to serve
+g 12 = in the shrines
+g 13 = of#1 the high places
+s 2 = Direct-object marker with no English word.
+s 8 = The first mention of "high places" qualifies the priests. BSB attaches the phrase to their shrines instead.
+s 9 = The verbal frame is implicit in the English purpose "to serve".
+s 11 = The dative "for them" has no separate English phrase.
+t the#0 new residents = BSB supplies a noun phrase for the worshiping subject.
+
+@ 17:33
+HE: אֶת־יְהוָ֖ה הָי֣וּ יְרֵאִ֑ים וְאֶת־אֱלֹֽהֵיהֶם֙ הָי֣וּ עֹֽבְדִ֔ים כְּמִשְׁפַּט֙ הַגּוֹיִ֔ם אֲשֶׁר־הִגְל֥וּ אֹתָ֖ם מִשָּֽׁם׃
+TOK: 0:אֶת־ 1:יְהוָ֖ה 2:הָי֣וּ 3:יְרֵאִ֑ים 4:וְאֶת־ 5:אֱלֹֽהֵיהֶם֙ 6:הָי֣וּ 7:עֹֽבְדִ֔ים 8:כְּמִשְׁפַּט֙ 9:הַגּוֹיִ֔ם 10:אֲשֶׁר־ 11:הִגְל֥וּ 12:אֹתָ֖ם 13:מִשָּֽׁם׃
+EN: They worshiped the#0 LORD, but they#0 also served their own gods according to the#1 customs of the#2 nations from which they#1 had been carried away.
+g 1 = the#0 LORD
+g 3 = They worshiped
+g 5 = their own gods
+g 8 = according to the customs
+g 9 = of the nations
+g 4 = but + also // The connective is on the object marker before "their own gods".
+g 7 = they#0 + served
+g 10 = which
+g 11 = had been carried away
+g 12 = they#1 // The suffixed object marker supplies the subject of BSB's passive.
+g 13 = from // "From there" becomes the fronted preposition in "from which".
+s 0 = Direct-object marker with no English word.
+s 2 6 = The Hebrew auxiliary of ongoing practice has no separate English with either simple past verb.
+
+@ 17:34
+HE: עַ֣ד הַיּ֤וֹם הַזֶּה֙ הֵ֣ם עֹשִׂ֔ים כַּמִּשְׁפָּטִ֖ים הָרִֽאשֹׁנִ֑ים אֵינָ֤ם יְרֵאִים֙ אֶת־יְהוָ֔ה וְאֵינָ֣ם עֹשִׂ֗ים כְּחֻקֹּתָם֙ וּכְמִשְׁפָּטָ֔ם וְכַתּוֹרָ֣ה וְכַמִּצְוָ֗ה אֲשֶׁ֨ר צִוָּ֤ה יְהוָה֙ אֶת־בְּנֵ֣י יַעֲקֹ֔ב אֲשֶׁר־שָׂ֥ם שְׁמ֖וֹ יִשְׂרָאֵֽל׃
+TOK: 0:עַ֣ד 1:הַיּ֤וֹם 2:הַזֶּה֙ 3:הֵ֣ם 4:עֹשִׂ֔ים 5:כַּמִּשְׁפָּטִ֖ים 6:הָרִֽאשֹׁנִ֑ים 7:אֵינָ֤ם 8:יְרֵאִים֙ 9:אֶת־ 10:יְהוָ֔ה 11:וְאֵינָ֣ם 12:עֹשִׂ֗ים 13:כְּחֻקֹּתָם֙ 14:וּכְמִשְׁפָּטָ֔ם 15:וְכַתּוֹרָ֣ה 16:וְכַמִּצְוָ֗ה 17:אֲשֶׁ֨ר 18:צִוָּ֤ה 19:יְהוָה֙ 20:אֶת־ 21:בְּנֵ֣י 22:יַעֲקֹ֔ב 23:אֲשֶׁר־ 24:שָׂ֥ם 25:שְׁמ֖וֹ 26:יִשְׂרָאֵֽל׃
+EN: To this day they are still practicing their former customs. None of#0 them worship the#0 LORD#0 or observe the#1 statutes, ordinances, laws, and commandments that the#2 LORD#1 gave the#3 descendants of#1 Jacob, whom He named Israel.
+g 0 = To
+g 1 = day
+g 2 = this
+g 3 = they
+g 4 = are still practicing
+g 5 = customs
+g 10 = the#0 LORD
+g 13 = the#1 statutes
+g 14 = ordinances
+g 15 = laws
+g 16 = and commandments
+g 17 = that
+g 18 = gave
+g 19 = the#2 LORD
+g 21 = the#3 descendants
+g 22 = of#1 Jacob
+g 26 = Israel
+g 6 = former
+g 7 = None of them // The negative with a plural suffix supplies the negated subject.
+g 8 = worship
+g 11 = or // The second negative is coordinated under the first "None".
+g 12 = observe
+g 23 = whom
+g 24 25 = He named // "Set his name" is one English verb.
+s 9 20 = Direct-object markers without English words.
+t their = The first customs phrase has a definite article without a possessive suffix.
+
+@ 17:35
+HE: וַיִּכְרֹ֨ת יְהוָ֤ה אִתָּם֙ בְּרִ֔ית וַיְצַוֵּ֣ם לֵאמֹ֔ר לֹ֥א תִֽירְא֖וּ אֱלֹהִ֣ים אֲחֵרִ֑ים וְלֹא־תִשְׁתַּחֲו֣וּ לָהֶ֔ם וְלֹ֣א תַעַבְד֔וּם וְלֹ֥א תִזְבְּח֖וּ לָהֶֽם׃
+TOK: 0:וַיִּכְרֹ֨ת 1:יְהוָ֤ה 2:אִתָּם֙ 3:בְּרִ֔ית 4:וַיְצַוֵּ֣ם 5:לֵאמֹ֔ר 6:לֹ֥א 7:תִֽירְא֖וּ 8:אֱלֹהִ֣ים 9:אֲחֵרִ֑ים 10:וְלֹא־ 11:תִשְׁתַּחֲו֣וּ 12:לָהֶ֔ם 13:וְלֹ֣א 14:תַעַבְד֔וּם 15:וְלֹ֥א 16:תִזְבְּח֖וּ 17:לָהֶֽם׃
+EN: For the#0 LORD had made a covenant with the#1 Israelites and commanded them#0, “Do not#0 worship other gods or#0 bow down to#0 them#1; do not#1 serve them#2 or#1 sacrifice to#1 them#3.
+g 2 = with the Israelites
+g 3 = a covenant
+g 4 = and commanded them
+g 6 = Do not
+g 7 = worship
+g 8 = gods
+g 9 = other
+g 10 = or#0
+g 11 = bow down
+g 12 = to#0 them
+g 13 = do not
+g 14 = serve them
+g 15 = or#1
+g 16 = sacrifice
+g 17 = to#1 them
+g 0 = For + had made
+g 1 = the#0 LORD
+s 5 = The redundant speech verb is expressed by the quotation punctuation.
+
+@ 17:36
+HE: כִּ֣י אִֽם־אֶת־יְהוָ֗ה אֲשֶׁר֩ הֶעֱלָ֨ה אֶתְכֶ֜ם מֵאֶ֧רֶץ מִצְרַ֛יִם בְּכֹ֧חַ גָּד֛וֹל וּבִזְר֥וֹעַ נְטוּיָ֖ה אֹת֣וֹ תִירָ֑אוּ וְל֥וֹ תִֽשְׁתַּחֲו֖וּ וְל֥וֹ תִזְבָּֽחוּ׃
+TOK: 0:כִּ֣י 1:אִֽם־ 2:אֶת־ 3:יְהוָ֗ה 4:אֲשֶׁר֩ 5:הֶעֱלָ֨ה 6:אֶתְכֶ֜ם 7:מֵאֶ֧רֶץ 8:מִצְרַ֛יִם 9:בְּכֹ֧חַ 10:גָּד֛וֹל 11:וּבִזְר֥וֹעַ 12:נְטוּיָ֖ה 13:אֹת֣וֹ 14:תִירָ֑אוּ 15:וְל֥וֹ 16:תִֽשְׁתַּחֲו֖וּ 17:וְל֥וֹ 18:תִזְבָּֽחוּ׃
+EN: Instead, worship the#0 LORD, who brought you out of#0 the#1 land of#1 Egypt with great power and#0 an outstretched arm. You are to#0 bow down to#1 Him#0 and#1 offer sacrifices to#2 Him#1.
+g 3 = the#0 LORD
+g 4 = who
+g 5 = brought
+g 6 = you
+g 7 = out of the land
+g 8 = of#1 Egypt
+g 9 = with + power
+g 10 = great
+g 14 = worship
+g 16 = You are to bow down
+g 0 1 = Instead // The two particles introduce a single contrast.
+g 11 = and#0 + an + arm
+g 12 = outstretched
+g 15 = to#1 Him
+g 17 = and#1 + to#2 Him
+g 18 = offer sacrifices
+s 2 = Direct-object marker with no English word.
+s 13 = The resumptive object "him" is implicit after the first explicit name.
+
+@ 17:37
+HE: וְאֶת־הַחֻקִּ֨ים וְאֶת־הַמִּשְׁפָּטִ֜ים וְהַתּוֹרָ֤ה וְהַמִּצְוָה֙ אֲשֶׁ֣ר כָּתַ֣ב לָכֶ֔ם תִּשְׁמְר֥וּן לַעֲשׂ֖וֹת כָּל־הַיָּמִ֑ים וְלֹ֥א תִֽירְא֖וּ אֱלֹהִ֥ים אֲחֵרִֽים׃
+TOK: 0:וְאֶת־ 1:הַחֻקִּ֨ים 2:וְאֶת־ 3:הַמִּשְׁפָּטִ֜ים 4:וְהַתּוֹרָ֤ה 5:וְהַמִּצְוָה֙ 6:אֲשֶׁ֣ר 7:כָּתַ֣ב 8:לָכֶ֔ם 9:תִּשְׁמְר֥וּן 10:לַעֲשׂ֖וֹת 11:כָּל־ 12:הַיָּמִ֑ים 13:וְלֹ֥א 14:תִֽירְא֖וּ 15:אֱלֹהִ֥ים 16:אֲחֵרִֽים׃
+EN: And you#0 must always be careful to observe the statutes, ordinances, laws, and commandments He wrote for you#1. Do not worship other gods.
+g 0 = And
+g 1 = the statutes
+g 3 = ordinances
+g 4 = laws
+g 5 = and commandments
+g 7 = He wrote
+g 8 = for you
+g 10 = to observe
+g 13 = Do not
+g 14 = worship
+g 15 = gods
+g 16 = other
+g 9 = you#0 must + be careful
+g 11 12 = always // "All the days" gives the single English adverb.
+s 2 = The second marked object starts a comma-separated item, without a separate connector.
+s 6 = BSB uses a zero relative before "He wrote".
+
+@ 17:38
+HE: וְהַבְּרִ֛ית אֲשֶׁר־כָּרַ֥תִּי אִתְּכֶ֖ם לֹ֣א תִשְׁכָּ֑חוּ וְלֹ֥א תִֽירְא֖וּ אֱלֹהִ֥ים אֲחֵרִֽים׃
+TOK: 0:וְהַבְּרִ֛ית 1:אֲשֶׁר־ 2:כָּרַ֥תִּי 3:אִתְּכֶ֖ם 4:לֹ֣א 5:תִשְׁכָּ֑חוּ 6:וְלֹ֥א 7:תִֽירְא֖וּ 8:אֱלֹהִ֥ים 9:אֲחֵרִֽים׃
+EN: Do#0 not#0 forget the covenant I have made with you. Do#1 not#1 worship other gods,
+g 0 = the covenant
+g 2 = I have made
+g 3 = with you
+g 4 = Do#0 not
+g 5 = forget
+g 6 = Do#1 not
+g 7 = worship
+g 8 = gods
+g 9 = other
+s 1 = BSB uses a zero relative before "I have made".
+
+@ 17:39
+HE: כִּ֛י אִֽם־אֶת־יְהוָ֥ה אֱלֹהֵיכֶ֖ם תִּירָ֑אוּ וְהוּא֙ יַצִּ֣יל אֶתְכֶ֔ם מִיַּ֖ד כָּל־אֹיְבֵיכֶֽם׃
+TOK: 0:כִּ֛י 1:אִֽם־ 2:אֶת־ 3:יְהוָ֥ה 4:אֱלֹהֵיכֶ֖ם 5:תִּירָ֑אוּ 6:וְהוּא֙ 7:יַצִּ֣יל 8:אֶתְכֶ֔ם 9:מִיַּ֖ד 10:כָּל־ 11:אֹיְבֵיכֶֽם׃
+EN: but worship the#0 LORD your#0 God, and He will deliver you from the#1 hands of all your#1 enemies.”
+g 3 = the#0 LORD
+g 4 = your#0 God
+g 5 = worship
+g 6 = and He
+g 7 = will deliver
+g 8 = you
+g 9 = from the hands
+g 10 = of all
+g 11 = your#1 enemies
+g 0 1 = but // The two particles express a single contrast after the prohibition.
+s 2 = Direct-object marker with no English word.
+
+@ 17:40
+HE: וְלֹ֖א שָׁמֵ֑עוּ כִּ֛י אִֽם־כְּמִשְׁפָּטָ֥ם הָֽרִאשׁ֖וֹן הֵ֥ם עֹשִֽׂים׃
+TOK: 0:וְלֹ֖א 1:שָׁמֵ֑עוּ 2:כִּ֛י 3:אִֽם־ 4:כְּמִשְׁפָּטָ֥ם 5:הָֽרִאשׁ֖וֹן 6:הֵ֥ם 7:עֹשִֽׂים׃
+EN: But they#0 would not listen, and they#1 persisted in their former customs.
+g 5 = former
+g 0 = But + not
+g 1 = they#0 would + listen
+g 2 3 = and // BSB coordinates the statement that contrasts with not listening.
+g 4 = in their + customs
+g 6 = they#1
+g 7 = persisted
+
+@ 17:41
+HE: וַיִּהְי֣וּ׀ הַגּוֹיִ֣ם הָאֵ֗לֶּה יְרֵאִים֙ אֶת־יְהוָ֔ה וְאֶת־פְּסִֽילֵיהֶ֖ם הָי֣וּ עֹֽבְדִ֑ים גַּם־בְּנֵיהֶ֣ם׀ וּבְנֵ֣י בְנֵיהֶ֗ם כַּאֲשֶׁ֨ר עָשׂ֤וּ אֲבֹתָם֙ הֵ֣ם עֹשִׂ֔ים עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיִּהְי֣וּ׀ 1:הַגּוֹיִ֣ם 2:הָאֵ֗לֶּה 3:יְרֵאִים֙ 4:אֶת־ 5:יְהוָ֔ה 6:וְאֶת־ 7:פְּסִֽילֵיהֶ֖ם 8:הָי֣וּ 9:עֹֽבְדִ֑ים 10:גַּם־ 11:בְּנֵיהֶ֣ם׀ 12:וּבְנֵ֣י 13:בְנֵיהֶ֗ם 14:כַּאֲשֶׁ֨ר 15:עָשׂ֤וּ 16:אֲבֹתָם֙ 17:הֵ֣ם 18:עֹשִׂ֔ים 19:עַ֖ד 20:הַיּ֥וֹם 21:הַזֶּֽה׃
+EN: So these nations worshiped the LORD but also served their#0 idols, and#0 to#0 this day their#1 children and#1 grandchildren continue to#1 do as their#2 fathers did.
+g 0 = So
+g 1 = nations
+g 2 = these
+g 3 = worshiped
+g 5 = the LORD
+g 7 = their#0 idols
+g 11 = their#1 children
+g 12 13 = and#1 grandchildren
+g 14 = as
+g 16 = their#2 fathers
+g 19 = to#0
+g 20 = day
+g 21 = this
+g 6 = but + also // The marked object opens the contrasting second practice.
+g 9 = served
+g 10 = and#0 // The additive particle introduces mention of the later generations.
+g 15 = did
+g 18 = continue to do // The latter participle marks the practice that continues.
+s 4 = Direct-object marker with no English word.
+s 8 = The auxiliary of continuing service is implicit in the simple past.
+s 17 = The Hebrew pronoun resumes the children and grandchildren after the comparison; BSB states those subjects once.

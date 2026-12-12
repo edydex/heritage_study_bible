@@ -1,0 +1,570 @@
+# Old Testament BSB review: Isaiah 5
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 5:1
+HE: אָשִׁ֤ירָה נָּא֙ לִֽידִידִ֔י שִׁירַ֥ת דּוֹדִ֖י לְכַרְמ֑וֹ כֶּ֛רֶם הָיָ֥ה לִֽידִידִ֖י בְּקֶ֥רֶן בֶּן־שָֽׁמֶן׃
+TOK: 0:אָשִׁ֤ירָה 1:נָּא֙ 2:לִֽידִידִ֔י 3:שִׁירַ֥ת 4:דּוֹדִ֖י 5:לְכַרְמ֑וֹ 6:כֶּ֛רֶם 7:הָיָ֥ה 8:לִֽידִידִ֖י 9:בְּקֶ֥רֶן 10:בֶּן־ 11:שָֽׁמֶן׃
+EN: I will sing for my beloved#0 a#0 song of his vineyard#0:   My beloved#1 had a#1 vineyard#1 on a#2 very fertile hill.
+g 0 = I will sing
+g 2 = for my beloved
+g 3 = a#0 song
+g 6 = a#1 vineyard
+g 7 = had
+g 8 = My beloved
+g 4 = his
+g 5 = of + vineyard#0
+g 9 = on + hill
+g 10 11 = a#2 very fertile
+s 1 = polite or emphatic particle implicit in the opening resolve
+
+@ 5:2
+HE: וַֽיְעַזְּקֵ֣הוּ וַֽיְסַקְּלֵ֗הוּ וַיִּטָּעֵ֙הוּ֙ שֹׂרֵ֔ק וַיִּ֤בֶן מִגְדָּל֙ בְּתוֹכ֔וֹ וְגַם־יֶ֖קֶב חָצֵ֣ב בּ֑וֹ וַיְקַ֛ו לַעֲשׂ֥וֹת עֲנָבִ֖ים וַיַּ֥עַשׂ בְּאֻשִֽׁים׃
+TOK: 0:וַֽיְעַזְּקֵ֣הוּ 1:וַֽיְסַקְּלֵ֗הוּ 2:וַיִּטָּעֵ֙הוּ֙ 3:שֹׂרֵ֔ק 4:וַיִּ֤בֶן 5:מִגְדָּל֙ 6:בְּתוֹכ֔וֹ 7:וְגַם־ 8:יֶ֖קֶב 9:חָצֵ֣ב 10:בּ֑וֹ 11:וַיְקַ֛ו 12:לַעֲשׂ֥וֹת 13:עֲנָבִ֖ים 14:וַיַּ֥עַשׂ 15:בְּאֻשִֽׁים׃
+EN: He#0 dug#0 it#0 up and#0 cleared the#0 stones and#1 planted the#1 finest vines. He#1 built a#0 watchtower in the#2 middle and#2 dug#1 out a#1 winepress as well.   He#2 waited for the#3 vineyard to yield good grapes, but the#4 fruit it#1 produced was sour!
+g 0 = He#0 dug it up
+g 1 = and#0 cleared the stones
+g 2 = and#1 planted
+g 3 = the#1 finest vines
+g 4 = He#1 built
+g 5 = a#0 watchtower
+g 6 = in the middle
+g 9 = dug#1 out
+g 11 = He#2 waited for
+g 12 = to yield
+g 15 = sour
+g 7 = and#2 + as well
+g 8 = a#1 winepress
+g 13 = grapes
+g 14 = but + it#1 produced
+s 10 = the location of the winepress is carried over from the preceding phrase
+t the#3 vineyard = BSB names the implied subject of the yielding verb
+t good = contrast with wild grapes supplied in English
+t the#4 fruit = English restates the implied product
+t was = supplied copula
+
+@ 5:3
+HE: וְעַתָּ֛ה יוֹשֵׁ֥ב יְרוּשָׁלִַ֖ם וְאִ֣ישׁ יְהוּדָ֑ה שִׁפְטוּ־נָ֕א בֵּינִ֖י וּבֵ֥ין כַּרְמִֽי׃
+TOK: 0:וְעַתָּ֛ה 1:יוֹשֵׁ֥ב 2:יְרוּשָׁלִַ֖ם 3:וְאִ֣ישׁ 4:יְהוּדָ֑ה 5:שִׁפְטוּ־ 6:נָ֕א 7:בֵּינִ֖י 8:וּבֵ֥ין 9:כַּרְמִֽי׃
+EN: “And now, O dwellers of#0 Jerusalem and#0 men of#1 Judah, I exhort you to judge between Me and#1 My vineyard.
+g 0 = And now
+g 2 = of#0 Jerusalem
+g 3 = and#0 men
+g 4 = of#1 Judah
+g 1 = dwellers
+g 5 = you to judge
+g 6 = I exhort
+g 7 = between Me
+g 8 = and#1
+g 9 = My vineyard
+t O = English vocative marker
+
+@ 5:4
+HE: מַה־לַּעֲשׂ֥וֹת עוֹד֙ לְכַרְמִ֔י וְלֹ֥א עָשִׂ֖יתִי בּ֑וֹ מַדּ֧וּעַ קִוֵּ֛יתִי לַעֲשׂ֥וֹת עֲנָבִ֖ים וַיַּ֥עַשׂ בְּאֻשִֽׁים׃
+TOK: 0:מַה־ 1:לַּעֲשׂ֥וֹת 2:עוֹד֙ 3:לְכַרְמִ֔י 4:וְלֹ֥א 5:עָשִׂ֖יתִי 6:בּ֑וֹ 7:מַדּ֧וּעַ 8:קִוֵּ֛יתִי 9:לַעֲשׂ֥וֹת 10:עֲנָבִ֖ים 11:וַיַּ֥עַשׂ 12:בְּאֻשִֽׁים׃
+EN: What more could I#0 have done for#0 My vineyard than I#1 already did#0 for#1 it#0? Why, when I#2 expected sweet grapes, did#1 it#1 bring forth sour fruit?
+g 0 = What
+g 2 = more
+g 3 = for#0 My vineyard
+g 6 = for#1 it
+g 7 = Why
+g 11 = did#1 it bring forth
+g 12 = sour fruit
+g 1 = could I have done
+g 4 = than
+g 5 = I#1 + did#0
+g 8 = I#2 expected
+g 10 = grapes
+s 9 = the yielding is implied in the expectation of grapes
+t when = English connects the expectation and the outcome
+t already = supplied English time word
+t sweet = English makes the contrast with sour grapes explicit
+
+@ 5:5
+HE: וְעַתָּה֙ אוֹדִֽיעָה־נָּ֣א אֶתְכֶ֔ם אֵ֛ת אֲשֶׁר־אֲנִ֥י עֹשֶׂ֖ה לְכַרְמִ֑י הָסֵ֤ר מְשׂוּכָּתוֹ֙ וְהָיָ֣ה לְבָעֵ֔ר פָּרֹ֥ץ גְּדֵר֖וֹ וְהָיָ֥ה לְמִרְמָֽס׃
+TOK: 0:וְעַתָּה֙ 1:אוֹדִֽיעָה־ 2:נָּ֣א 3:אֶתְכֶ֔ם 4:אֵ֛ת 5:אֲשֶׁר־ 6:אֲנִ֥י 7:עֹשֶׂ֖ה 8:לְכַרְמִ֑י 9:הָסֵ֤ר 10:מְשׂוּכָּתוֹ֙ 11:וְהָיָ֣ה 12:לְבָעֵ֔ר 13:פָּרֹ֥ץ 14:גְּדֵר֖וֹ 15:וְהָיָ֥ה 16:לְמִרְמָֽס׃
+EN: Now I#0 will#0 tell you what I#1 am about to#0 do to#1 My vineyard:   I#2 will#1 take away its#0 hedge, and#0 it#0 will#2 be#0 consumed; I#3 will#3 tear down its#1 wall, and#1 it#1 will#4 be#1 trampled.
+g 0 = Now
+g 5 = what
+g 6 = I#1
+g 7 = am about to do
+g 8 = to#1 My vineyard
+g 9 = I#2 will take away
+g 10 = its#0 hedge
+g 11 = and#0 it will be
+g 12 = consumed
+g 13 = I#3 will tear down
+g 14 = its#1 wall
+g 15 = and#1 it will be
+g 16 = trampled
+g 1 = I#0 will tell
+g 3 = you
+s 2 = discourse particle implicit in English
+s 4 = unrendered direct-object marker
+
+@ 5:6
+HE: וַאֲשִׁיתֵ֣הוּ בָתָ֗ה לֹ֤א יִזָּמֵר֙ וְלֹ֣א יֵעָדֵ֔ר וְעָלָ֥ה שָׁמִ֖יר וָשָׁ֑יִת וְעַ֤ל הֶעָבִים֙ אֲצַוֶּ֔ה מֵהַמְטִ֥יר עָלָ֖יו מָטָֽר׃
+TOK: 0:וַאֲשִׁיתֵ֣הוּ 1:בָתָ֗ה 2:לֹ֤א 3:יִזָּמֵר֙ 4:וְלֹ֣א 5:יֵעָדֵ֔ר 6:וְעָלָ֥ה 7:שָׁמִ֖יר 8:וָשָׁ֑יִת 9:וְעַ֤ל 10:הֶעָבִים֙ 11:אֲצַוֶּ֔ה 12:מֵהַמְטִ֥יר 13:עָלָ֖יו 14:מָטָֽר׃
+EN: I#0 will#0 make it#0 a wasteland, neither pruned nor cultivated, and#0 thorns and#1 briers will#1 grow up. I#1 will#2 command the clouds that rain shall not fall on it#1.”
+g 2 = neither
+g 3 = pruned
+g 4 = nor
+g 5 = cultivated
+g 10 = the clouds
+g 11 = I#1 will command
+g 12 = shall not fall
+g 13 = on it
+g 0 = I#0 will make it
+g 1 = a wasteland
+g 6 = and#0 + will#1 grow up
+g 7 = briers
+g 8 = thorns + and#1
+g 14 = rain
+s 9 = preposition implicit in the direct object of command
+t that = BSB clause connector
+
+@ 5:7
+HE: כִּ֣י כֶ֜רֶם יְהוָ֤ה צְבָאוֹת֙ בֵּ֣ית יִשְׂרָאֵ֔ל וְאִ֣ישׁ יְהוּדָ֔ה נְטַ֖ע שַׁעֲשׁוּעָ֑יו וַיְקַ֤ו לְמִשְׁפָּט֙ וְהִנֵּ֣ה מִשְׂפָּ֔ח לִצְדָקָ֖ה וְהִנֵּ֥ה צְעָקָֽה׃
+TOK: 0:כִּ֣י 1:כֶ֜רֶם 2:יְהוָ֤ה 3:צְבָאוֹת֙ 4:בֵּ֣ית 5:יִשְׂרָאֵ֔ל 6:וְאִ֣ישׁ 7:יְהוּדָ֔ה 8:נְטַ֖ע 9:שַׁעֲשׁוּעָ֑יו 10:וַיְקַ֤ו 11:לְמִשְׁפָּט֙ 12:וְהִנֵּ֣ה 13:מִשְׂפָּ֔ח 14:לִצְדָקָ֖ה 15:וְהִנֵּ֥ה 16:צְעָקָֽה׃
+EN: For the#0 vineyard of#0 the#1 LORD of#1 Hosts is the#2 house of#2 Israel, and the#3 men of#3 Judah are the#4 plant of#4 His delight. He looked for#0 justice, but#0 saw bloodshed; for#1 righteousness, but#1 heard a cry of#5 distress.
+g 0 = For
+g 1 = the#0 vineyard
+g 2 = of#0 the LORD
+g 3 = of#1 Hosts
+g 4 = the#2 house
+g 5 = of#2 Israel
+g 6 = and the men
+g 7 = of#3 Judah
+g 8 = the#4 plant
+g 9 = of#4 His delight
+g 10 = He looked
+g 11 = for#0 justice
+g 13 = bloodshed
+g 14 = for#1 righteousness
+g 16 = a cry of distress
+g 12 = but#0
+g 15 = but#1
+t saw = BSB supplies a verb in place of the Hebrew attention marker
+t heard = BSB supplies a verb in place of the Hebrew attention marker
+t is = supplied copula
+t are = supplied copula
+
+@ 5:8
+HE: ה֗וֹי מַגִּיעֵ֥י בַ֙יִת֙ בְּבַ֔יִת שָׂדֶ֥ה בְשָׂדֶ֖ה יַקְרִ֑יבוּ עַ֚ד אֶ֣פֶס מָק֔וֹם וְהֽוּשַׁבְתֶּ֥ם לְבַדְּכֶ֖ם בְּקֶ֥רֶב הָאָֽרֶץ׃
+TOK: 0:ה֗וֹי 1:מַגִּיעֵ֥י 2:בַ֙יִת֙ 3:בְּבַ֔יִת 4:שָׂדֶ֥ה 5:בְשָׂדֶ֖ה 6:יַקְרִ֑יבוּ 7:עַ֚ד 8:אֶ֣פֶס 9:מָק֔וֹם 10:וְהֽוּשַׁבְתֶּ֥ם 11:לְבַדְּכֶ֖ם 12:בְּקֶ֥רֶב 13:הָאָֽרֶץ׃
+EN: Woe to#0 you#0 who add house#0 to#1 house#1 and#0 join field#0 to#2 field#1 until no place is left and#1 you#1 live alone in the land.
+g 0 = Woe
+g 1 = to#0 you who add
+g 2 = house#0
+g 3 = to#1 house
+g 4 = field#0
+g 5 = to#2 field
+g 6 = and#0 join
+g 7 = until
+g 8 = no
+g 9 = place
+g 10 = and#1 you live
+g 11 = alone
+g 12 = in
+g 13 = the land
+t is left = English predicate supplied after the Hebrew negative existential
+
+@ 5:9
+HE: בְּאָזְנָ֖י יְהוָ֣ה צְבָא֑וֹת אִם־לֹ֞א בָּתִּ֤ים רַבִּים֙ לְשַׁמָּ֣ה יִֽהְי֔וּ גְּדֹלִ֥ים וְטוֹבִ֖ים מֵאֵ֥ין יוֹשֵֽׁב׃
+TOK: 0:בְּאָזְנָ֖י 1:יְהוָ֣ה 2:צְבָא֑וֹת 3:אִם־ 4:לֹ֞א 5:בָּתִּ֤ים 6:רַבִּים֙ 7:לְשַׁמָּ֣ה 8:יִֽהְי֔וּ 9:גְּדֹלִ֥ים 10:וְטוֹבִ֖ים 11:מֵאֵ֥ין 12:יוֹשֵֽׁב׃
+EN: I heard the LORD of Hosts declare:   “Surely many houses will become desolate, great mansions left unoccupied.
+g 0 = I heard
+g 1 = the LORD
+g 5 = houses
+g 6 = many
+g 7 = desolate
+g 8 = will become
+g 11 12 = left unoccupied
+g 2 = of Hosts
+g 3 4 = Surely
+g 9 10 = great mansions
+t declare = BSB supplies a speech verb for what was in the prophet’s ears
+
+@ 5:10
+HE: כִּ֗י עֲשֶׂ֙רֶת֙ צִמְדֵּי־כֶ֔רֶם יַעֲשׂ֖וּ בַּ֣ת אֶחָ֑ת וְזֶ֥רַע חֹ֖מֶר יַעֲשֶׂ֥ה אֵיפָֽה׃
+TOK: 0:כִּ֗י 1:עֲשֶׂ֙רֶת֙ 2:צִמְדֵּי־ 3:כֶ֔רֶם 4:יַעֲשׂ֖וּ 5:בַּ֣ת 6:אֶחָ֑ת 7:וְזֶ֥רַע 8:חֹ֖מֶר 9:יַעֲשֶׂ֥ה 10:אֵיפָֽה׃
+EN: For ten acres of#0 vineyard will yield but a#0 bath of#1 wine, and a#1 homer of#2 seed only an ephah of#3 grain.”
+g 0 = For
+g 3 = of#0 vineyard
+g 4 = will yield
+g 7 = and + of#2 seed
+g 8 = a#1 homer
+g 10 = an ephah
+g 1 2 = ten acres
+g 5 6 = a#0 bath
+s 9 = repeated yield implicit in the second English clause
+t but = BSB emphasizes the small yield
+t only = BSB emphasizes the small yield
+t of#1 wine = BSB identifies the substance of the measure
+t of#3 grain = BSB identifies the product of the measure
+
+@ 5:11
+HE: ה֛וֹי מַשְׁכִּימֵ֥י בַבֹּ֖קֶר שֵׁכָ֣ר יִרְדֹּ֑פוּ מְאַחֲרֵ֣י בַנֶּ֔שֶׁף יַ֖יִן יַדְלִיקֵֽם׃
+TOK: 0:ה֛וֹי 1:מַשְׁכִּימֵ֥י 2:בַבֹּ֖קֶר 3:שֵׁכָ֣ר 4:יִרְדֹּ֑פוּ 5:מְאַחֲרֵ֣י 6:בַנֶּ֔שֶׁף 7:יַ֖יִן 8:יַדְלִיקֵֽם׃
+EN: Woe to#0 those who#0 rise early in#0 the#0 morning in#1 pursuit of strong drink, who#1 linger into the#1 evening, to#1 be inflamed by wine.
+g 0 = Woe
+g 1 = to#0 those who rise early
+g 2 = in#0 the morning
+g 3 = strong drink
+g 4 = in#1 pursuit of
+g 5 = who#1 linger
+g 6 = into the evening
+g 7 = by wine
+g 8 = to#1 be inflamed
+
+@ 5:12
+HE: וְהָיָ֨ה כִנּ֜וֹר וָנֶ֗בֶל תֹּ֧ף וְחָלִ֛יל וָיַ֖יִן מִשְׁתֵּיהֶ֑ם וְאֵ֨ת פֹּ֤עַל יְהוָה֙ לֹ֣א יַבִּ֔יטוּ וּמַעֲשֵׂ֥ה יָדָ֖יו לֹ֥א רָאֽוּ׃
+TOK: 0:וְהָיָ֨ה 1:כִנּ֜וֹר 2:וָנֶ֗בֶל 3:תֹּ֧ף 4:וְחָלִ֛יל 5:וָיַ֖יִן 6:מִשְׁתֵּיהֶ֑ם 7:וְאֵ֨ת 8:פֹּ֤עַל 9:יְהוָה֙ 10:לֹ֣א 11:יַבִּ֔יטוּ 12:וּמַעֲשֵׂ֥ה 13:יָדָ֖יו 14:לֹ֥א 15:רָאֽוּ׃
+EN: At their feasts are the#0 lyre and#0 harp, tambourines and#1 flutes and#2 wine. They disregard the#1 actions of#0 the#2 LORD and#3 fail to see the#3 work of#1 His hands.
+g 1 = the#0 lyre
+g 3 = tambourines
+g 4 = and#1 flutes
+g 5 = and#2 wine
+g 6 = At their feasts
+g 8 = the#1 actions
+g 9 = of#0 the LORD
+g 12 = the#3 work
+g 13 = of#1 His hands
+g 0 = are
+g 2 = and#0 harp
+g 7 = and#3
+g 10 11 = They disregard
+g 14 15 = fail to see
+
+@ 5:13
+HE: לָכֵ֛ן גָּלָ֥ה עַמִּ֖י מִבְּלִי־דָ֑עַת וּכְבוֹדוֹ֙ מְתֵ֣י רָעָ֔ב וַהֲמוֹנ֖וֹ צִחֵ֥ה צָמָֽא׃
+TOK: 0:לָכֵ֛ן 1:גָּלָ֥ה 2:עַמִּ֖י 3:מִבְּלִי־ 4:דָ֑עַת 5:וּכְבוֹדוֹ֙ 6:מְתֵ֣י 7:רָעָ֔ב 8:וַהֲמוֹנ֖וֹ 9:צִחֵ֥ה 10:צָמָֽא׃
+EN: Therefore My people will go into exile for their#0 lack of understanding; their#1 dignitaries are#0 starving and their#2 masses are#1 parched with thirst.
+g 0 = Therefore
+g 1 = will go into exile
+g 2 = My people
+g 4 = of understanding
+g 5 = their#1 dignitaries
+g 8 = and their masses
+g 9 = parched
+g 10 = with thirst
+g 3 = for + lack
+g 6 7 = starving
+t their#0 = supplied possessive
+t are#0 = supplied copula
+t are#1 = supplied copula
+
+@ 5:14
+HE: לָכֵ֗ן הִרְחִ֤יבָה שְּׁאוֹל֙ נַפְשָׁ֔הּ וּפָעֲרָ֥ה פִ֖יהָ לִבְלִי־חֹ֑ק וְיָרַ֨ד הֲדָרָ֧הּ וַהֲמוֹנָ֛הּ וּשְׁאוֹנָ֖הּ וְעָלֵ֥ז בָּֽהּ׃
+TOK: 0:לָכֵ֗ן 1:הִרְחִ֤יבָה 2:שְּׁאוֹל֙ 3:נַפְשָׁ֔הּ 4:וּפָעֲרָ֥ה 5:פִ֖יהָ 6:לִבְלִי־ 7:חֹ֑ק 8:וְיָרַ֨ד 9:הֲדָרָ֧הּ 10:וַהֲמוֹנָ֛הּ 11:וּשְׁאוֹנָ֖הּ 12:וְעָלֵ֥ז 13:בָּֽהּ׃
+EN: Therefore Sheol enlarges its#0 throat and#0 opens wide its#1 enormous jaws, and#1 down go Zion’s nobles and#2 masses, her revelers and#3 carousers!
+g 0 = Therefore
+g 1 = enlarges
+g 2 = Sheol
+g 3 = its#0 throat
+g 8 = and#1 down go
+g 10 = and#2 masses
+g 11 = her revelers
+g 12 = and#3 carousers
+g 4 = and#0 opens wide
+g 5 = its#1 + jaws
+g 6 7 = enormous
+g 9 = nobles
+s 13 = location in the city implicit in the English list
+t Zion’s = BSB supplies the name of the city carried by the suffix
+
+@ 5:15
+HE: וַיִּשַּׁ֥ח אָדָ֖ם וַיִּשְׁפַּל־אִ֑ישׁ וְעֵינֵ֥י גְבֹהִ֖ים תִּשְׁפַּֽלְנָה׃
+TOK: 0:וַיִּשַּׁ֥ח 1:אָדָ֖ם 2:וַיִּשְׁפַּל־ 3:אִ֑ישׁ 4:וְעֵינֵ֥י 5:גְבֹהִ֖ים 6:תִּשְׁפַּֽלְנָה׃
+EN: So mankind will#0 be brought low, and each man humbled; the arrogant will#1 lower their eyes.
+g 0 = So + will#0 be brought low
+g 1 = mankind
+g 2 = and + humbled
+g 3 = each man
+g 4 = their eyes
+g 5 = the arrogant
+g 6 = will#1 lower
+
+@ 5:16
+HE: וַיִּגְבַּ֛ה יְהוָ֥ה צְבָא֖וֹת בַּמִּשְׁפָּ֑ט וְהָאֵל֙ הַקָּד֔וֹשׁ נִקְדָּ֖שׁ בִּצְדָקָֽה׃
+TOK: 0:וַיִּגְבַּ֛ה 1:יְהוָ֥ה 2:צְבָא֖וֹת 3:בַּמִּשְׁפָּ֑ט 4:וְהָאֵל֙ 5:הַקָּד֔וֹשׁ 6:נִקְדָּ֖שׁ 7:בִּצְדָקָֽה׃
+EN: But the#0 LORD of Hosts will#0 be exalted by His justice, and the#1 holy#0 God will#1 show Himself holy#1 in righteousness.
+g 0 = But + will#0 be exalted
+g 1 = the#0 LORD
+g 2 = of Hosts
+g 4 = and + God
+g 5 = the#1 holy
+g 6 = will#1 show Himself holy
+g 7 = in righteousness
+g 3 = by + justice
+t His = supplied possessive
+
+@ 5:17
+HE: וְרָע֥וּ כְבָשִׂ֖ים כְּדָבְרָ֑ם וְחָרְב֥וֹת מֵחִ֖ים גָּרִ֥ים יֹאכֵֽלוּ׃
+TOK: 0:וְרָע֥וּ 1:כְבָשִׂ֖ים 2:כְּדָבְרָ֑ם 3:וְחָרְב֥וֹת 4:מֵחִ֖ים 5:גָּרִ֥ים 6:יֹאכֵֽלוּ׃
+EN: Lambs will#0 graze as in#0 their own pastures, and strangers will#1 feed in#1 the#0 ruins of the#1 wealthy.
+g 0 = will#0 graze
+g 1 = Lambs
+g 2 = as in their own pastures
+g 4 = of the wealthy
+g 6 = will#1 feed
+g 3 = and + in#1 the ruins
+g 5 = strangers
+
+@ 5:18
+HE: ה֛וֹי מֹשְׁכֵ֥י הֶֽעָוֺ֖ן בְּחַבְלֵ֣י הַשָּׁ֑וְא וְכַעֲב֥וֹת הָעֲגָלָ֖ה חַטָּאָֽה׃
+TOK: 0:ה֛וֹי 1:מֹשְׁכֵ֥י 2:הֶֽעָוֺ֖ן 3:בְּחַבְלֵ֣י 4:הַשָּׁ֑וְא 5:וְכַעֲב֥וֹת 6:הָעֲגָלָ֖ה 7:חַטָּאָֽה׃
+EN: Woe to those who draw iniquity with#0 cords of deceit and pull sin along with#1 cart ropes,
+g 0 = Woe
+g 2 = iniquity
+g 3 = with#0 cords
+g 4 = of deceit
+g 1 = to those who draw + pull + along
+g 5 = and + with#1 + ropes
+g 6 = cart
+g 7 = sin
+
+@ 5:19
+HE: הָאֹמְרִ֗ים יְמַהֵ֧ר׀ יָחִ֛ישָׁה מַעֲשֵׂ֖הוּ לְמַ֣עַן נִרְאֶ֑ה וְתִקְרַ֣ב וְתָב֗וֹאָה עֲצַ֛ת קְד֥וֹשׁ יִשְׂרָאֵ֖ל וְנֵדָֽעָה׃
+TOK: 0:הָאֹמְרִ֗ים 1:יְמַהֵ֧ר׀ 2:יָחִ֛ישָׁה 3:מַעֲשֵׂ֖הוּ 4:לְמַ֣עַן 5:נִרְאֶ֑ה 6:וְתִקְרַ֣ב 7:וְתָב֗וֹאָה 8:עֲצַ֛ת 9:קְד֥וֹשׁ 10:יִשְׂרָאֵ֖ל 11:וְנֵדָֽעָה׃
+EN: to those who say, “Let#0 Him hurry and hasten His work so#0 that#0 we#0 may#0 see it#0! Let#1 the#0 plan of#0 the#1 Holy One of#1 Israel come so#1 that#1 we#1 may#1 know it#1!”
+g 0 = to those who say
+g 1 = Let#0 Him hurry
+g 4 = so#0 that
+g 5 = we#0 may see it
+g 8 = the#0 plan
+g 2 = and hasten
+g 3 = His work
+g 6 7 = Let#1 + come
+g 9 = of#0 the Holy One
+g 10 = of#1 Israel
+g 11 = so#1 that we may know
+t it#1 = English supplies the object of knowing
+
+@ 5:20
+HE: ה֣וֹי הָאֹמְרִ֥ים לָרַ֛ע ט֖וֹב וְלַטּ֣וֹב רָ֑ע שָׂמִ֨ים חֹ֤שֶׁךְ לְאוֹר֙ וְא֣וֹר לְחֹ֔שֶׁךְ שָׂמִ֥ים מַ֛ר לְמָת֖וֹק וּמָת֥וֹק לְמָֽר׃
+TOK: 0:ה֣וֹי 1:הָאֹמְרִ֥ים 2:לָרַ֛ע 3:ט֖וֹב 4:וְלַטּ֣וֹב 5:רָ֑ע 6:שָׂמִ֨ים 7:חֹ֤שֶׁךְ 8:לְאוֹר֙ 9:וְא֣וֹר 10:לְחֹ֔שֶׁךְ 11:שָׂמִ֥ים 12:מַ֛ר 13:לְמָת֖וֹק 14:וּמָת֥וֹק 15:לְמָֽר׃
+EN: Woe to#0 those who#0 call evil#0 good#0 and#0 good#1 evil#1, who#1 turn darkness#0 to#1 light#0 and#1 light#1 to#2 darkness#1, who#2 replace bitter#0 with#0 sweet#0 and#2 sweet#1 with#1 bitter#1.
+g 0 = Woe
+g 1 = to#0 those who call
+g 2 = evil#0
+g 3 = good#0
+g 4 = and#0 good
+g 5 = evil#1
+g 6 = who#1 turn
+g 7 = darkness#0
+g 8 = to#1 light
+g 9 = and#1 light
+g 10 = to#2 darkness
+g 11 = who#2 replace
+g 12 = bitter#0
+g 13 = with#0 sweet
+g 14 = and#2 sweet
+g 15 = with#1 bitter
+
+@ 5:21
+HE: ה֖וֹי חֲכָמִ֣ים בְּעֵֽינֵיהֶ֑ם וְנֶ֥גֶד פְּנֵיהֶ֖ם נְבֹנִֽים׃
+TOK: 0:ה֖וֹי 1:חֲכָמִ֣ים 2:בְּעֵֽינֵיהֶ֑ם 3:וְנֶ֥גֶד 4:פְּנֵיהֶ֖ם 5:נְבֹנִֽים׃
+EN: Woe to those who are wise in#0 their#0 own#0 eyes and clever in#1 their#1 own#1 sight.
+g 0 = Woe
+g 1 = to those who + wise
+g 2 = in#0 their + eyes
+g 3 = and + in#1
+g 4 = their#1 + sight
+g 5 = clever
+t are = supplied copula
+t own#0 = supplied emphasis
+t own#1 = supplied emphasis
+
+@ 5:22
+HE: ה֕וֹי גִּבּוֹרִ֖ים לִשְׁתּ֣וֹת יָ֑יִן וְאַנְשֵׁי־חַ֖יִל לִמְסֹ֥ךְ שֵׁכָֽר׃
+TOK: 0:ה֕וֹי 1:גִּבּוֹרִ֖ים 2:לִשְׁתּ֣וֹת 3:יָ֑יִן 4:וְאַנְשֵׁי־ 5:חַ֖יִל 6:לִמְסֹ֥ךְ 7:שֵׁכָֽר׃
+EN: Woe to those who are heroes in#0 drinking wine and champions in#1 mixing strong drink,
+g 0 = Woe
+g 1 = to those who are heroes
+g 2 = in#0 drinking
+g 3 = wine
+g 6 = in#1 mixing
+g 7 = strong drink
+g 4 5 = and champions
+
+@ 5:23
+HE: מַצְדִּיקֵ֥י רָשָׁ֖ע עֵ֣קֶב שֹׁ֑חַד וְצִדְקַ֥ת צַדִּיקִ֖ים יָסִ֥ירוּ מִמֶּֽנּוּ׃
+TOK: 0:מַצְדִּיקֵ֥י 1:רָשָׁ֖ע 2:עֵ֣קֶב 3:שֹׁ֑חַד 4:וְצִדְקַ֥ת 5:צַדִּיקִ֖ים 6:יָסִ֥ירוּ 7:מִמֶּֽנּוּ׃
+EN: who acquit the#0 guilty for a bribe and deprive the#1 innocent of justice.
+g 0 = who acquit
+g 1 = the#0 guilty
+g 2 = for
+g 3 = a bribe
+g 5 = the#1 innocent
+g 4 = and + justice
+g 6 = deprive
+g 7 = of
+
+@ 5:24
+HE: לָכֵן֩ כֶּאֱכֹ֨ל קַ֜שׁ לְשׁ֣וֹן אֵ֗שׁ וַחֲשַׁ֤שׁ לֶֽהָבָה֙ יִרְפֶּ֔ה שָׁרְשָׁם֙ כַּמָּ֣ק יִֽהְיֶ֔ה וּפִרְחָ֖ם כָּאָבָ֣ק יַעֲלֶ֑ה כִּ֣י מָאֲס֗וּ אֵ֚ת תּוֹרַת֙ יְהוָ֣ה צְבָא֔וֹת וְאֵ֛ת אִמְרַ֥ת קְדֽוֹשׁ־יִשְׂרָאֵ֖ל נִאֵֽצוּ׃
+TOK: 0:לָכֵן֩ 1:כֶּאֱכֹ֨ל 2:קַ֜שׁ 3:לְשׁ֣וֹן 4:אֵ֗שׁ 5:וַחֲשַׁ֤שׁ 6:לֶֽהָבָה֙ 7:יִרְפֶּ֔ה 8:שָׁרְשָׁם֙ 9:כַּמָּ֣ק 10:יִֽהְיֶ֔ה 11:וּפִרְחָ֖ם 12:כָּאָבָ֣ק 13:יַעֲלֶ֑ה 14:כִּ֣י 15:מָאֲס֗וּ 16:אֵ֚ת 17:תּוֹרַת֙ 18:יְהוָ֣ה 19:צְבָא֔וֹת 20:וְאֵ֛ת 21:אִמְרַ֥ת 22:קְדֽוֹשׁ־ 23:יִשְׂרָאֵ֖ל 24:נִאֵֽצוּ׃
+EN: Therefore, as#0 a tongue of#0 fire consumes the#0 straw, and#0 as#1 dry grass shrivels in the#1 flame, so their#0 roots will#0 decay and#1 their#1 blossoms will#1 blow away like dust; for they have rejected the#2 instruction of#1 the#3 LORD of#2 Hosts and#2 despised the#4 word of#3 the#5 Holy One of#4 Israel.
+g 0 = Therefore
+g 2 = the#0 straw
+g 4 = of#0 fire
+g 6 = in the flame
+g 7 = shrivels
+g 11 = and#1 their blossoms
+g 12 = like dust
+g 13 = will#1 blow away
+g 14 = for
+g 15 = they have rejected
+g 17 = the#2 instruction
+g 18 = of#1 the LORD
+g 19 = of#2 Hosts
+g 21 = the#4 word
+g 1 = as#0 + consumes
+g 3 = a tongue
+g 5 = and#0 + dry grass
+g 8 = their#0 roots
+g 9 10 = will#0 decay
+g 20 = and#2
+g 22 = of#3 the Holy One
+g 23 = of#4 Israel
+g 24 = despised
+s 16 = unrendered direct-object marker
+t as#1 = English repetition of the comparison
+t so = BSB introduces the main clause of the comparison
+
+@ 5:25
+HE: עַל־כֵּ֡ן חָרָה֩ אַף־יְהוָ֨ה בְּעַמּ֜וֹ וַיֵּ֣ט יָד֧וֹ עָלָ֣יו וַיַּכֵּ֗הוּ וַֽיִּרְגְּזוּ֙ הֶֽהָרִ֔ים וַתְּהִ֧י נִבְלָתָ֛ם כַּסּוּחָ֖ה בְּקֶ֣רֶב חוּצ֑וֹת בְּכָל־זֹאת֙ לֹא־שָׁ֣ב אַפּ֔וֹ וְע֖וֹד יָד֥וֹ נְטוּיָֽה׃
+TOK: 0:עַל־ 1:כֵּ֡ן 2:חָרָה֩ 3:אַף־ 4:יְהוָ֨ה 5:בְּעַמּ֜וֹ 6:וַיֵּ֣ט 7:יָד֧וֹ 8:עָלָ֣יו 9:וַיַּכֵּ֗הוּ 10:וַֽיִּרְגְּזוּ֙ 11:הֶֽהָרִ֔ים 12:וַתְּהִ֧י 13:נִבְלָתָ֛ם 14:כַּסּוּחָ֖ה 15:בְּקֶ֣רֶב 16:חוּצ֑וֹת 17:בְּכָל־ 18:זֹאת֙ 19:לֹא־ 20:שָׁ֣ב 21:אַפּ֔וֹ 22:וְע֖וֹד 23:יָד֥וֹ 24:נְטוּיָֽה׃
+EN: Therefore the#0 anger#0 of the#1 LORD burns against#0 His#0 people; His#1 hand#0 is#0 raised against#1 them#0 to strike them#1 down. The mountains quake, and the#2 corpses lay like refuse in the#3 streets.   Despite all this, His#2 anger#1 is#1 not turned away; His#3 hand#1 is#2 still upraised.
+g 2 = burns
+g 3 = the#0 anger
+g 4 = of the LORD
+g 5 = against#0 His people
+g 6 = is#0 raised
+g 7 = His#1 hand
+g 8 = against#1 them
+g 9 = to strike them down
+g 10 = quake
+g 11 = The mountains
+g 13 = the#2 corpses
+g 14 = like refuse
+g 15 = in
+g 16 = the#3 streets
+g 17 = Despite all
+g 18 = this
+g 21 = His#2 anger
+g 23 = His#3 hand
+g 0 1 = Therefore
+g 12 = and + lay
+g 19 = not
+g 20 = is#1 + turned away
+g 22 = still
+g 24 = is#2 + upraised
+
+@ 5:26
+HE: וְנָֽשָׂא־נֵ֤ס לַגּוֹיִם֙ מֵרָח֔וֹק וְשָׁ֥רַק ל֖וֹ מִקְצֵ֣ה הָאָ֑רֶץ וְהִנֵּ֥ה מְהֵרָ֖ה קַ֥ל יָבֽוֹא׃
+TOK: 0:וְנָֽשָׂא־ 1:נֵ֤ס 2:לַגּוֹיִם֙ 3:מֵרָח֔וֹק 4:וְשָׁ֥רַק 5:ל֖וֹ 6:מִקְצֵ֣ה 7:הָאָ֑רֶץ 8:וְהִנֵּ֥ה 9:מְהֵרָ֖ה 10:קַ֥ל 11:יָבֽוֹא׃
+EN: He lifts a banner for#0 the#0 distant nations and#0 whistles for#1 those at the#1 ends of the#2 earth. Behold—how speedily and#1 swiftly they come!
+g 0 = He lifts
+g 1 = a banner
+g 4 = and#0 whistles
+g 5 = for#1 those
+g 6 = at the ends
+g 7 = of the earth
+g 8 = Behold
+g 11 = they come
+g 2 = for#0 the + nations
+g 3 = distant
+g 9 = speedily
+g 10 = swiftly
+t how = English exclamation
+t and#1 = English coordination of the two adverbs
+
+@ 5:27
+HE: אֵין־עָיֵ֤ף וְאֵין־כּוֹשֵׁל֙ בּ֔וֹ לֹ֥א יָנ֖וּם וְלֹ֣א יִישָׁ֑ן וְלֹ֤א נִפְתַּח֙ אֵז֣וֹר חֲלָצָ֔יו וְלֹ֥א נִתַּ֖ק שְׂר֥וֹךְ נְעָלָֽיו׃
+TOK: 0:אֵין־ 1:עָיֵ֤ף 2:וְאֵין־ 3:כּוֹשֵׁל֙ 4:בּ֔וֹ 5:לֹ֥א 6:יָנ֖וּם 7:וְלֹ֣א 8:יִישָׁ֑ן 9:וְלֹ֤א 10:נִפְתַּח֙ 11:אֵז֣וֹר 12:חֲלָצָ֔יו 13:וְלֹ֥א 14:נִתַּ֖ק 15:שְׂר֥וֹךְ 16:נְעָלָֽיו׃
+EN: None of them grows weary or#0 stumbles; no#0 one slumbers or#1 sleeps. No belt is#0 loose and no#1 sandal strap is#1 broken.
+g 0 = None
+g 1 = grows weary
+g 2 = or#0
+g 3 = stumbles
+g 4 = of them
+g 7 = or#1
+g 8 = sleeps
+g 9 = No
+g 10 = is#0 loose
+g 11 = belt
+g 13 = and no
+g 14 = is#1 broken
+g 15 = strap
+g 16 = sandal
+g 5 = no#0 one
+g 6 = slumbers
+s 12 = location of the belt on the loins implicit in English
+
+@ 5:28
+HE: אֲשֶׁ֤ר חִצָּיו֙ שְׁנוּנִ֔ים וְכָל־קַשְּׁתֹתָ֖יו דְּרֻכ֑וֹת פַּרְס֤וֹת סוּסָיו֙ כַּצַּ֣ר נֶחְשָׁ֔בוּ וְגַלְגִּלָּ֖יו כַּסּוּפָֽה׃
+TOK: 0:אֲשֶׁ֤ר 1:חִצָּיו֙ 2:שְׁנוּנִ֔ים 3:וְכָל־ 4:קַשְּׁתֹתָ֖יו 5:דְּרֻכ֑וֹת 6:פַּרְס֤וֹת 7:סוּסָיו֙ 8:כַּצַּ֣ר 9:נֶחְשָׁ֔בוּ 10:וְגַלְגִּלָּ֖יו 11:כַּסּוּפָֽה׃
+EN: Their arrows are#0 sharpened, and all their#0 bows are#1 strung. The hooves of their#1 horses are#2 like#0 flint; their#2 chariot wheels are#3 like#1 a whirlwind.
+g 1 = Their arrows
+g 2 = are#0 sharpened
+g 3 = and all
+g 4 = their#0 bows
+g 5 = are#1 strung
+g 6 = The hooves
+g 7 = of their horses
+g 8 = like#0 flint
+g 11 = like#1 a whirlwind
+g 9 = are#2
+g 10 = their#2 + wheels
+s 0 = relative construction rendered by BSB as separate opening clause
+t chariot = English names what the wheels belong to
+t are#3 = supplied copula
+
+@ 5:29
+HE: שְׁאָגָ֥ה ל֖וֹ כַּלָּבִ֑יא ושאג כַּכְּפִירִ֤ים וְיִנְהֹם֙ וְיֹאחֵ֣ז טֶ֔רֶף וְיַפְלִ֖יט וְאֵ֥ין מַצִּֽיל׃
+TOK: 0:שְׁאָגָ֥ה 1:ל֖וֹ 2:כַּלָּבִ֑יא 3:ושאג 4:כַּכְּפִירִ֤ים 5:וְיִנְהֹם֙ 6:וְיֹאחֵ֣ז 7:טֶ֔רֶף 8:וְיַפְלִ֖יט 9:וְאֵ֥ין 10:מַצִּֽיל׃
+EN: Their roaring is like#0 that of a lion; they#0 roar like#1 young lions. They growl and seize their prey; they#1 carry it away from deliverance.
+g 3 = they#0 roar
+g 4 = like#1 young lions
+g 5 = They growl
+g 6 = and seize
+g 8 = they#1 carry it away
+g 0 = roaring
+g 1 = Their
+g 2 = like#0 that of a lion
+g 7 = prey
+g 9 10 = from deliverance
+t is = supplied copula
+t their = supplied possessive
+
+@ 5:30
+HE: וְיִנְהֹ֥ם עָלָ֛יו בַּיּ֥וֹם הַה֖וּא כְּנַהֲמַת־יָ֑ם וְנִבַּ֤ט לָאָ֙רֶץ֙ וְהִנֵּה־חֹ֔שֶׁךְ צַ֣ר וָא֔וֹר חָשַׁ֖ךְ בַּעֲרִיפֶֽיהָ׃
+TOK: 0:וְיִנְהֹ֥ם 1:עָלָ֛יו 2:בַּיּ֥וֹם 3:הַה֖וּא 4:כְּנַהֲמַת־ 5:יָ֑ם 6:וְנִבַּ֤ט 7:לָאָ֙רֶץ֙ 8:וְהִנֵּה־ 9:חֹ֔שֶׁךְ 10:צַ֣ר 11:וָא֔וֹר 12:חָשַׁ֖ךְ 13:בַּעֲרִיפֶֽיהָ׃
+EN: In that day they will#0 roar over#0 it, like the#0 roaring of the#1 sea. If one looks over#1 the#2 land, he will#1 see darkness and distress; even the#3 light will#2 be obscured by clouds.
+g 0 = they will roar
+g 1 = over#0 it
+g 2 = In + day
+g 3 = that
+g 4 = like the roaring
+g 5 = of the sea
+g 6 = If one looks
+g 7 = over#1 the land
+g 9 = darkness
+g 12 = will#2 be obscured
+g 13 = by clouds
+g 8 = he will see
+g 10 = distress
+g 11 = even the light
+t and = English coordination of the two dangers

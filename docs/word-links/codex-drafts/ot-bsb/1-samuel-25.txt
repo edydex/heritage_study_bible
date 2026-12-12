@@ -1,0 +1,991 @@
+# Old Testament BSB review: 1 Samuel 25
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 25:1
+HE: וַיָּ֣מָת שְׁמוּאֵ֔ל וַיִּקָּבְצ֤וּ כָל־יִשְׂרָאֵל֙ וַיִּסְפְּדוּ־ל֔וֹ וַיִּקְבְּרֻ֥הוּ בְּבֵית֖וֹ בָּרָמָ֑ה וַיָּ֣קָם דָּוִ֔ד וַיֵּ֖רֶד אֶל־מִדְבַּ֥ר פָּארָֽן׃
+TOK: 0:וַיָּ֣מָת 1:שְׁמוּאֵ֔ל 2:וַיִּקָּבְצ֤וּ 3:כָל־ 4:יִשְׂרָאֵל֙ 5:וַיִּסְפְּדוּ־ 6:ל֔וֹ 7:וַיִּקְבְּרֻ֥הוּ 8:בְּבֵית֖וֹ 9:בָּרָמָ֑ה 10:וַיָּ֣קָם 11:דָּוִ֔ד 12:וַיֵּ֖רֶד 13:אֶל־ 14:מִדְבַּ֥ר 15:פָּארָֽן׃
+EN: When Samuel died, all Israel gathered to#0 mourn for him#0; and#0 they buried him#1 at his home in Ramah.  Then David set out and#1 went down to#1 the Wilderness of Paran.
+g 0 = When + died
+g 1 = Samuel
+g 2 = gathered
+g 3 = all
+g 4 = Israel
+g 5 = to#0 mourn
+g 6 = for him
+g 7 = and#0 they buried him
+g 8 = at his home
+g 9 = in Ramah
+g 10 = Then + set out
+g 11 = David
+g 12 = and#1 went down
+g 13 = to#1
+g 14 = the Wilderness
+g 15 = of Paran
+
+@ 25:2
+HE: וְאִ֨ישׁ בְּמָע֜וֹן וּמַעֲשֵׂ֣הוּ בַכַּרְמֶ֗ל וְהָאִישׁ֙ גָּד֣וֹל מְאֹ֔ד וְל֛וֹ צֹ֥אן שְׁלֹֽשֶׁת־אֲלָפִ֖ים וְאֶ֣לֶף עִזִּ֑ים וַיְהִ֛י בִּגְזֹ֥ז אֶת־צֹאנ֖וֹ בַּכַּרְמֶֽל׃
+TOK: 0:וְאִ֨ישׁ 1:בְּמָע֜וֹן 2:וּמַעֲשֵׂ֣הוּ 3:בַכַּרְמֶ֗ל 4:וְהָאִישׁ֙ 5:גָּד֣וֹל 6:מְאֹ֔ד 7:וְל֛וֹ 8:צֹ֥אן 9:שְׁלֹֽשֶׁת־ 10:אֲלָפִ֖ים 11:וְאֶ֣לֶף 12:עִזִּ֑ים 13:וַיְהִ֛י 14:בִּגְזֹ֥ז 15:אֶת־ 16:צֹאנ֖וֹ 17:בַּכַּרְמֶֽל׃
+EN: Now there was#0 a#0 man#0 in#0 Maon whose business was#1 in#1 Carmel#0. He was#2 a#1 very wealthy man#1 with a#2 thousand#0 goats and three thousand#1 sheep, which he was#3 shearing in#2 Carmel#1.
+g 0 = Now + a#0 man
+g 1 = in#0 Maon
+g 2 = whose business
+g 3 = in#1 Carmel
+g 4 = man#1
+g 5 = wealthy
+g 8 = sheep
+g 12 = goats
+g 17 = in#2 Carmel
+g 6 = very
+g 7 = with
+g 9 10 = three thousand
+g 11 = a thousand + and
+g 13 = he was
+g 14 = shearing
+s 15 = The direct-object marker has no separate English wording.
+s 16 = BSB recasts the sheep as the antecedent of which.
+t which = BSB supplies the relative word introducing the shearing clause.
+t there was = BSB supplies the existential verb introducing the man.
+t was#1 = BSB supplies the copula locating his business.
+t He was a = BSB supplies the pronoun and copula for the description of the man.
+
+@ 25:3
+HE: וְשֵׁ֤ם הָאִישׁ֙ נָבָ֔ל וְשֵׁ֥ם אִשְׁתּ֖וֹ אֲבִגָ֑יִל וְהָאִשָּׁ֤ה טֽוֹבַת־שֶׂ֙כֶל֙ וִ֣יפַת תֹּ֔אַר וְהָאִ֥ישׁ קָשֶׁ֛ה וְרַ֥ע מַעֲלָלִ֖ים וְה֥וּא כלבו׃
+TOK: 0:וְשֵׁ֤ם 1:הָאִישׁ֙ 2:נָבָ֔ל 3:וְשֵׁ֥ם 4:אִשְׁתּ֖וֹ 5:אֲבִגָ֑יִל 6:וְהָאִשָּׁ֤ה 7:טֽוֹבַת־ 8:שֶׂ֙כֶל֙ 9:וִ֣יפַת 10:תֹּ֔אַר 11:וְהָאִ֥ישׁ 12:קָשֶׁ֛ה 13:וְרַ֥ע 14:מַעֲלָלִ֖ים 15:וְה֥וּא 16:כלבו׃
+EN: His name#0 was#0 Nabal, and#0 his#0 wife’s name#1 was#1 Abigail. She was#2 an intelligent and#1 beautiful woman, but her husband, a Calebite, was#3 harsh and#2 evil in his#1 dealings.
+g 0 = name#0
+g 1 = His
+g 2 = Nabal
+g 3 = and#0 + name#1
+g 4 = his#0 wife’s
+g 5 = Abigail
+g 12 = harsh
+g 13 = and#2 evil
+g 6 = She + an + woman
+g 7 8 = intelligent
+g 9 10 = and#1 beautiful
+g 11 = but + husband
+g 14 = in + dealings
+g 16 = a Calebite // Written כלבו, read כָלִבִּי; BSB prints the read gentilic.
+s 15 = BSB uses an appositive rather than a separate subject for Calebite.
+t her = BSB supplies the possessive on husband.
+t his#1 = BSB supplies the possessive of dealings.
+t was#0 = BSB supplies the copula for Nabal's name.
+t was#1 = BSB supplies the copula for Abigail's name.
+t was#2 = BSB supplies the copula before the description of Abigail.
+t was#3 = BSB supplies the copula before harsh.
+
+@ 25:4
+HE: וַיִּשְׁמַ֥ע דָּוִ֖ד בַּמִּדְבָּ֑ר כִּֽי־גֹזֵ֥ז נָבָ֖ל אֶת־צֹאנֽוֹ׃
+TOK: 0:וַיִּשְׁמַ֥ע 1:דָּוִ֖ד 2:בַּמִּדְבָּ֑ר 3:כִּֽי־ 4:גֹזֵ֥ז 5:נָבָ֖ל 6:אֶת־ 7:צֹאנֽוֹ׃
+EN: While David was#0 in the wilderness, he heard that Nabal was#1 shearing sheep.
+g 0 = he heard
+g 3 = that
+g 4 = was#1 shearing
+g 5 = Nabal
+g 7 = sheep
+g 1 = David
+g 2 = in the wilderness
+s 6 = The direct-object marker has no separate English wording.
+t While = BSB supplies a temporal subordination for the place clause.
+t was#0 = BSB supplies the copula locating David.
+
+@ 25:5
+HE: וַיִּשְׁלַ֥ח דָּוִ֖ד עֲשָׂרָ֣ה נְעָרִ֑ים וַיֹּ֨אמֶר דָּוִ֜ד לַנְּעָרִ֗ים עֲל֤וּ כַרְמֶ֙לָה֙ וּבָאתֶ֣ם אֶל־נָבָ֔ל וּשְׁאֶלְתֶּם־ל֥וֹ בִשְׁמִ֖י לְשָׁלֽוֹם׃
+TOK: 0:וַיִּשְׁלַ֥ח 1:דָּוִ֖ד 2:עֲשָׂרָ֣ה 3:נְעָרִ֑ים 4:וַיֹּ֨אמֶר 5:דָּוִ֜ד 6:לַנְּעָרִ֗ים 7:עֲל֤וּ 8:כַרְמֶ֙לָה֙ 9:וּבָאתֶ֣ם 10:אֶל־ 11:נָבָ֔ל 12:וּשְׁאֶלְתֶּם־ 13:ל֥וֹ 14:בִשְׁמִ֖י 15:לְשָׁלֽוֹם׃
+EN: So David sent ten young men and instructed them, “Go up to Nabal at Carmel. Greet him in my name
+g 0 = So + sent
+g 1 = David
+g 2 = ten
+g 3 = young men
+g 7 = Go up
+g 8 = at Carmel
+g 10 = to
+g 11 = Nabal
+g 14 = in my name
+g 4 = and instructed
+g 6 = them // BSB uses a pronoun for the young men.
+g 12 15 = Greet
+g 13 = him
+s 5 = BSB states the speaker's name once.
+s 9 = BSB expresses the two motion verbs with the command Go up.
+
+@ 25:6
+HE: וַאֲמַרְתֶּ֥ם כֹּ֖ה לֶחָ֑י וְאַתָּ֤ה שָׁלוֹם֙ וּבֵיתְךָ֣ שָׁל֔וֹם וְכֹ֥ל אֲשֶׁר־לְךָ֖ שָׁלֽוֹם׃
+TOK: 0:וַאֲמַרְתֶּ֥ם 1:כֹּ֖ה 2:לֶחָ֑י 3:וְאַתָּ֤ה 4:שָׁלוֹם֙ 5:וּבֵיתְךָ֣ 6:שָׁל֔וֹם 7:וְכֹ֥ל 8:אֲשֶׁר־ 9:לְךָ֖ 10:שָׁלֽוֹם׃
+EN: and#0 say to#0 him, ‘Long life to#1 you#0, and#1 peace to#2 you#1 and#2 your house and#3 to#3 all that belongs to#4 you#2.
+g 2 = Long life to you
+g 3 = and#1 + to#2 you
+g 4 = peace
+g 7 = and#3 to all
+g 8 = that
+g 9 = belongs to you
+g 0 = and#0 say
+g 5 = and#2 your house
+s 1 = BSB introduces the wording without the manner thus.
+s 6 10 = BSB states peace once for the recipients and their household and belongings.
+t to#0 him = BSB supplies the recipient of say from the greeting context.
+
+@ 25:7
+HE: וְעַתָּ֣ה שָׁמַ֔עְתִּי כִּ֥י גֹזְזִ֖ים לָ֑ךְ עַתָּ֗ה הָרֹעִ֤ים אֲשֶׁר־לְךָ֙ הָי֣וּ עִמָּ֔נוּ לֹ֣א הֶכְלַמְנ֗וּם וְלֹֽא־נִפְקַ֤ד לָהֶם֙ מְא֔וּמָה כָּל־יְמֵ֖י הֱיוֹתָ֥ם בַּכַּרְמֶֽל׃
+TOK: 0:וְעַתָּ֣ה 1:שָׁמַ֔עְתִּי 2:כִּ֥י 3:גֹזְזִ֖ים 4:לָ֑ךְ 5:עַתָּ֗ה 6:הָרֹעִ֤ים 7:אֲשֶׁר־ 8:לְךָ֙ 9:הָי֣וּ 10:עִמָּ֔נוּ 11:לֹ֣א 12:הֶכְלַמְנ֗וּם 13:וְלֹֽא־ 14:נִפְקַ֤ד 15:לָהֶם֙ 16:מְא֔וּמָה 17:כָּל־ 18:יְמֵ֖י 19:הֱיוֹתָ֥ם 20:בַּכַּרְמֶֽל׃
+EN: Now I hear that it is time#0 for shearing. When your shepherds were#0 with us, we did not harass them, and nothing of theirs was missing the whole time#1 they were#1 in Carmel.
+g 0 = Now
+g 1 = I hear
+g 2 = that
+g 9 = were#0
+g 10 = with us
+g 14 = was missing
+g 15 = of theirs
+g 17 = the whole
+g 18 = time#1
+g 19 = they were
+g 20 = in Carmel
+g 3 = shearing
+g 5 = When
+g 6 = shepherds
+g 8 = your
+g 11 = not
+g 12 = we did + harass them
+g 13 16 = and nothing
+s 4 = BSB leaves the shearing beneficiary implicit in the time clause.
+s 7 = BSB expresses the possessive relation without the relative word.
+t it is time for = BSB supplies a time frame for the shearing.
+
+@ 25:8
+HE: שְׁאַ֨ל אֶת־נְעָרֶ֜יךָ וְיַגִּ֣ידוּ לָ֗ךְ וְיִמְצְא֨וּ הַנְּעָרִ֥ים חֵן֙ בְּעֵינֶ֔יךָ כִּֽי־עַל־י֥וֹם ט֖וֹב בָּ֑נוּ תְּנָה־נָּ֗א אֵת֩ אֲשֶׁ֨ר תִּמְצָ֤א יָֽדְךָ֙ לַעֲבָדֶ֔יךָ וּלְבִנְךָ֖ לְדָוִֽד׃
+TOK: 0:שְׁאַ֨ל 1:אֶת־ 2:נְעָרֶ֜יךָ 3:וְיַגִּ֣ידוּ 4:לָ֗ךְ 5:וְיִמְצְא֨וּ 6:הַנְּעָרִ֥ים 7:חֵן֙ 8:בְּעֵינֶ֔יךָ 9:כִּֽי־ 10:עַל־ 11:י֥וֹם 12:ט֖וֹב 13:בָּ֑נוּ 14:תְּנָה־ 15:נָּ֗א 16:אֵת֩ 17:אֲשֶׁ֨ר 18:תִּמְצָ֤א 19:יָֽדְךָ֙ 20:לַעֲבָדֶ֔יךָ 21:וּלְבִנְךָ֖ 22:לְדָוִֽד׃
+EN: Ask your#0 young#0 men#0, and#0 they will tell you#0. So let my young#1 men#1 find favor with you#1, for we have come on the day of a feast. Please give whatever you#2 can afford to#0 your#1 servants and#1 to#1 your#2 son David.’”
+g 0 = Ask
+g 2 = your#0 young men
+g 3 = and#0 they will tell
+g 4 = you#0
+g 9 = for
+g 10 = on
+g 11 = the day
+g 12 = of a feast
+g 13 = we have come
+g 14 = give
+g 15 = Please
+g 17 = whatever
+g 20 = to#0 your servants
+g 21 = and#1 to your son
+g 22 = David
+g 5 = So let + find
+g 6 = young#1 men
+g 7 = favor
+g 8 = with you
+g 18 19 = you#2 can afford // BSB expresses the idiom of what your hand finds.
+s 1 16 = The direct-object markers have no separate English wording.
+t my = BSB supplies the possessor of the young men.
+
+@ 25:9
+HE: וַיָּבֹ֙אוּ֙ נַעֲרֵ֣י דָוִ֔ד וַיְדַבְּר֧וּ אֶל־נָבָ֛ל כְּכָל־הַדְּבָרִ֥ים הָאֵ֖לֶּה בְּשֵׁ֣ם דָּוִ֑ד וַיָּנֽוּחוּ׃
+TOK: 0:וַיָּבֹ֙אוּ֙ 1:נַעֲרֵ֣י 2:דָוִ֔ד 3:וַיְדַבְּר֧וּ 4:אֶל־ 5:נָבָ֛ל 6:כְּכָל־ 7:הַדְּבָרִ֥ים 8:הָאֵ֖לֶּה 9:בְּשֵׁ֣ם 10:דָּוִ֑ד 11:וַיָּנֽוּחוּ׃
+EN: When David’s young men arrived, they#0 relayed all these words to Nabal on behalf of David. Then they#1 waited.
+g 0 = When + arrived
+g 1 = young men
+g 2 = David’s
+g 3 = they#0 relayed
+g 4 = to
+g 5 = Nabal
+g 6 = all
+g 7 = words
+g 8 = these
+g 11 = Then they waited
+g 9 = on behalf
+g 10 = of David
+
+@ 25:10
+HE: וַיַּ֨עַן נָבָ֜ל אֶת־עַבְדֵ֤י דָוִד֙ וַיֹּ֔אמֶר מִ֥י דָוִ֖ד וּמִ֣י בֶן־יִשָׁ֑י הַיּוֹם֙ רַבּ֣וּ עֲבָדִ֔ים הַמִּתְפָּ֣רְצִ֔ים אִ֖ישׁ מִפְּנֵ֥י אֲדֹנָֽיו׃
+TOK: 0:וַיַּ֨עַן 1:נָבָ֜ל 2:אֶת־ 3:עַבְדֵ֤י 4:דָוִד֙ 5:וַיֹּ֔אמֶר 6:מִ֥י 7:דָוִ֖ד 8:וּמִ֣י 9:בֶן־ 10:יִשָׁ֑י 11:הַיּוֹם֙ 12:רַבּ֣וּ 13:עֲבָדִ֔ים 14:הַמִּתְפָּ֣רְצִ֔ים 15:אִ֖ישׁ 16:מִפְּנֵ֥י 17:אֲדֹנָֽיו׃
+EN: But Nabal asked them, “Who#0 is#0 David? Who#1 is#1 this son of Jesse? Many servants these days are breaking away from their masters.
+g 6 = Who#0
+g 7 = David
+g 8 = Who#1
+g 11 = these days
+g 12 = Many
+g 13 = servants
+g 14 = are breaking away
+g 16 = from
+g 17 = their masters
+g 0 = But + asked
+g 1 = Nabal
+g 3 4 = them
+g 9 = son
+g 10 = of Jesse
+s 2 = The direct-object marker has no separate English wording.
+s 5 = BSB states the two speech verbs once as asked.
+s 15 = BSB leaves the distributive each implicit in the plural description of servants.
+t this = BSB supplies the demonstrative in the question.
+t is#0 = BSB supplies the copula before David.
+t is#1 = BSB supplies the copula before son.
+
+@ 25:11
+HE: וְלָקַחְתִּ֤י אֶת־לַחְמִי֙ וְאֶת־מֵימַ֔י וְאֵת֙ טִבְחָתִ֔י אֲשֶׁ֥ר טָבַ֖חְתִּי לְגֹֽזְזָ֑י וְנָֽתַתִּי֙ לַֽאֲנָשִׁ֔ים אֲשֶׁר֙ לֹ֣א יָדַ֔עְתִּי אֵ֥י מִזֶּ֖ה הֵֽמָּה׃
+TOK: 0:וְלָקַחְתִּ֤י 1:אֶת־ 2:לַחְמִי֙ 3:וְאֶת־ 4:מֵימַ֔י 5:וְאֵת֙ 6:טִבְחָתִ֔י 7:אֲשֶׁ֥ר 8:טָבַ֖חְתִּי 9:לְגֹֽזְזָ֑י 10:וְנָֽתַתִּי֙ 11:לַֽאֲנָשִׁ֔ים 12:אֲשֶׁר֙ 13:לֹ֣א 14:יָדַ֔עְתִּי 15:אֵ֥י 16:מִזֶּ֖ה 17:הֵֽמָּה׃
+EN: Why should I#0 take my#0 bread and#0 water and#1 the meat I#1 have slaughtered for my#1 shearers, and#2 give them to these men whose origin I#2 do not know?”
+g 0 = Why should I take
+g 2 = my#0 bread
+g 3 = and#0
+g 4 = water
+g 5 = and#1
+g 6 = the meat
+g 8 = I#1 have slaughtered
+g 9 = for my shearers
+g 10 = and#2 give
+g 11 = to + men
+g 12 = whose
+g 13 = not
+g 14 = I#2 do + know
+g 15 16 = origin
+s 1 = The direct-object marker has no separate English wording.
+s 7 = BSB introduces the first relative clause without a separate relative.
+s 17 = BSB leaves the subject of the embedded question implicit in origin.
+t them = BSB supplies the items from the earlier list as the object of give.
+t these = BSB supplies the demonstrative before men.
+
+@ 25:12
+HE: וַיַּהַפְכ֥וּ נַעֲרֵֽי־דָוִ֖ד לְדַרְכָּ֑ם וַיָּשֻׁ֙בוּ֙ וַיָּבֹ֔אוּ וַיַּגִּ֣דוּ ל֔וֹ כְּכֹ֖ל הַדְּבָרִ֥ים הָאֵֽלֶּה׃
+TOK: 0:וַיַּהַפְכ֥וּ 1:נַעֲרֵֽי־ 2:דָוִ֖ד 3:לְדַרְכָּ֑ם 4:וַיָּשֻׁ֙בוּ֙ 5:וַיָּבֹ֔אוּ 6:וַיַּגִּ֣דוּ 7:ל֔וֹ 8:כְּכֹ֖ל 9:הַדְּבָרִ֥ים 10:הָאֵֽלֶּה׃
+EN: So David’s men turned around and#0 went back, and#1 they relayed to him all these words.
+g 0 = So + turned around
+g 1 = men
+g 2 = David’s
+g 4 = and#0 went back
+g 6 = and#1 they relayed
+g 7 = to him
+g 8 = all
+g 9 = words
+g 10 = these
+s 3 = BSB leaves the direction to their way implicit in turned around.
+s 5 = Arrival is implicit in the expression went back.
+
+@ 25:13
+HE: וַיֹּאמֶר֩ דָּוִ֨ד לַאֲנָשָׁ֜יו חִגְר֣וּ׀ אִ֣ישׁ אֶת־חַרְבּ֗וֹ וַֽיַּחְגְּרוּ֙ אִ֣ישׁ אֶת־חַרְבּ֔וֹ וַיַּחְגֹּ֥ר גַּם־דָּוִ֖ד אֶת־חַרְבּ֑וֹ וַֽיַּעֲל֣וּ׀ אַחֲרֵ֣י דָוִ֗ד כְּאַרְבַּ֤ע מֵאוֹת֙ אִ֔ישׁ וּמָאתַ֖יִם יָשְׁב֥וּ עַל־הַכֵּלִֽים׃
+TOK: 0:וַיֹּאמֶר֩ 1:דָּוִ֨ד 2:לַאֲנָשָׁ֜יו 3:חִגְר֣וּ׀ 4:אִ֣ישׁ 5:אֶת־ 6:חַרְבּ֗וֹ 7:וַֽיַּחְגְּרוּ֙ 8:אִ֣ישׁ 9:אֶת־ 10:חַרְבּ֔וֹ 11:וַיַּחְגֹּ֥ר 12:גַּם־ 13:דָּוִ֖ד 14:אֶת־ 15:חַרְבּ֑וֹ 16:וַֽיַּעֲל֣וּ׀ 17:אַחֲרֵ֣י 18:דָוִ֗ד 19:כְּאַרְבַּ֤ע 20:מֵאוֹת֙ 21:אִ֔ישׁ 22:וּמָאתַ֖יִם 23:יָשְׁב֥וּ 24:עַל־ 25:הַכֵּלִֽים׃
+EN: And David#0 said to his#0 men#0, “Strap on#0 your swords#0!” So David#1 and#0 all his#1 men#1 put on#1 their swords#1, and#1 about four hundred#0 men#2 followed David#2, while two hundred#1 stayed with the supplies.
+g 0 = And + said
+g 1 = David#0
+g 2 = to his men
+g 3 = Strap on
+g 6 = your swords
+g 10 = their swords
+g 12 = and#0
+g 16 = and#1 + followed
+g 18 = David#2
+g 21 = men#2
+g 22 = while two hundred
+g 23 = stayed
+g 24 = with
+g 25 = the supplies
+g 7 = So + put on
+g 8 = all + men#1
+g 13 = David#1
+g 19 20 = about four hundred
+s 4 = BSB expresses the distributive command with a plural object.
+s 5 9 14 = The direct-object markers have no separate English wording.
+s 11 = BSB states the repeated action once for David and the men.
+s 15 = BSB states the swords once for the two groups.
+s 17 = The relation behind is part of the English verb followed.
+t his#1 = BSB supplies the possessor of the men in the repeated description.
+
+@ 25:14
+HE: וְלַאֲבִיגַ֙יִל֙ אֵ֣שֶׁת נָבָ֔ל הִגִּ֧יד נַֽעַר־אֶחָ֛ד מֵהַנְּעָרִ֖ים לֵאמֹ֑ר הִנֵּ֣ה שָׁלַח֩ דָּוִ֨ד מַלְאָכִ֧ים׀ מֵֽהַמִּדְבָּ֛ר לְבָרֵ֥ךְ אֶת־אֲדֹנֵ֖ינוּ וַיָּ֥עַט בָּהֶֽם׃
+TOK: 0:וְלַאֲבִיגַ֙יִל֙ 1:אֵ֣שֶׁת 2:נָבָ֔ל 3:הִגִּ֧יד 4:נַֽעַר־ 5:אֶחָ֛ד 6:מֵהַנְּעָרִ֖ים 7:לֵאמֹ֑ר 8:הִנֵּ֣ה 9:שָׁלַח֩ 10:דָּוִ֨ד 11:מַלְאָכִ֧ים׀ 12:מֵֽהַמִּדְבָּ֛ר 13:לְבָרֵ֥ךְ 14:אֶת־ 15:אֲדֹנֵ֖ינוּ 16:וַיָּ֥עַט 17:בָּהֶֽם׃
+EN: Meanwhile, one of Nabal’s#0 young men informed Nabal’s#1 wife Abigail, “Look, David sent messengers from the wilderness to greet our master, but he scolded them.
+g 1 = wife
+g 2 = Nabal’s#1
+g 3 = informed
+g 8 = Look
+g 9 = sent
+g 10 = David
+g 11 = messengers
+g 12 = from the wilderness
+g 13 = to greet
+g 15 = our master
+g 0 = Meanwhile + Abigail
+g 5 = one
+g 6 = of#0 + young men
+g 16 = but he scolded
+g 17 = them
+s 4 = BSB uses young men once for the individual and the group.
+s 7 = BSB introduces the quotation after informed.
+s 14 = The direct-object marker has no separate English wording.
+t Nabal’s#0 = BSB supplies the possessor of the group of young men.
+
+@ 25:15
+HE: וְהָ֣אֲנָשִׁ֔ים טֹבִ֥ים לָ֖נוּ מְאֹ֑ד וְלֹ֤א הָכְלַ֙מְנוּ֙ וְלֹֽא־פָקַ֣דְנוּ מְא֔וּמָה כָּל־יְמֵי֙ הִתְהַלַּ֣כְנוּ אִתָּ֔ם בִּֽהְיוֹתֵ֖נוּ בַּשָּׂדֶֽה׃
+TOK: 0:וְהָ֣אֲנָשִׁ֔ים 1:טֹבִ֥ים 2:לָ֖נוּ 3:מְאֹ֑ד 4:וְלֹ֤א 5:הָכְלַ֙מְנוּ֙ 6:וְלֹֽא־ 7:פָקַ֣דְנוּ 8:מְא֔וּמָה 9:כָּל־ 10:יְמֵי֙ 11:הִתְהַלַּ֣כְנוּ 12:אִתָּ֔ם 13:בִּֽהְיוֹתֵ֖נוּ 14:בַּשָּׂדֶֽה׃
+EN: Yet these men were#0 very good to us. When we#0 were#1 in the#0 field, we#1 were#2 not harassed, and nothing of ours went missing the#1 whole time we#2 lived among them.
+g 0 = Yet these men
+g 1 = good
+g 2 = to us
+g 7 = of ours went missing
+g 9 = the#1 whole
+g 10 = time
+g 11 = we#2 lived
+g 12 = among them
+g 13 = When we were
+g 14 = in the field
+g 3 = very
+g 4 = not
+g 5 = we#1 were + harassed
+g 6 8 = and nothing
+t were#0 = BSB supplies the copula of the clause describing the men.
+
+@ 25:16
+HE: חוֹמָה֙ הָי֣וּ עָלֵ֔ינוּ גַּם־לַ֖יְלָה גַּם־יוֹמָ֑ם כָּל־יְמֵ֛י הֱיוֹתֵ֥נוּ עִמָּ֖ם רֹעִ֥ים הַצֹּֽאן׃
+TOK: 0:חוֹמָה֙ 1:הָי֣וּ 2:עָלֵ֔ינוּ 3:גַּם־ 4:לַ֖יְלָה 5:גַּם־ 6:יוֹמָ֑ם 7:כָּל־ 8:יְמֵ֛י 9:הֱיוֹתֵ֥נוּ 10:עִמָּ֖ם 11:רֹעִ֥ים 12:הַצֹּֽאן׃
+EN: They were#0 a wall around us, both day and night, the whole time we were#1 herding our sheep near them.
+g 0 = a wall
+g 1 = They were
+g 2 = around us
+g 4 = night
+g 6 = day
+g 7 = the whole
+g 8 = time
+g 9 = we were
+g 10 = near them
+g 11 = herding
+g 3 = and
+g 5 = both
+g 12 = sheep
+t our = BSB supplies the possessive before the sheep.
+
+@ 25:17
+HE: וְעַתָּ֗ה דְּעִ֤י וּרְאִי֙ מַֽה־תַּעֲשִׂ֔י כִּֽי־כָלְתָ֧ה הָרָעָ֛ה אֶל־אֲדֹנֵ֖ינוּ וְעַ֣ל כָּל־בֵּית֑וֹ וְהוּא֙ בֶּן־בְּלִיַּ֔עַל מִדַּבֵּ֖ר אֵלָֽיו׃
+TOK: 0:וְעַתָּ֗ה 1:דְּעִ֤י 2:וּרְאִי֙ 3:מַֽה־ 4:תַּעֲשִׂ֔י 5:כִּֽי־ 6:כָלְתָ֧ה 7:הָרָעָ֛ה 8:אֶל־ 9:אֲדֹנֵ֖ינוּ 10:וְעַ֣ל 11:כָּל־ 12:בֵּית֑וֹ 13:וְהוּא֙ 14:בֶּן־ 15:בְּלִיַּ֔עַל 16:מִדַּבֵּ֖ר 17:אֵלָֽיו׃
+EN: Now consider carefully what you must do, because disaster looms over our master and all his household. For he is such a scoundrel that nobody can speak to him!”
+g 0 = Now
+g 3 = what
+g 4 = you must do
+g 5 = because
+g 6 = looms
+g 7 = disaster
+g 8 = over
+g 9 = our master
+g 10 = and
+g 11 = all
+g 12 = his household
+g 14 15 = a scoundrel
+g 17 = to him
+g 1 2 = consider carefully
+g 13 = For he
+g 16 = speak
+t is = BSB supplies the copula before scoundrel.
+t such = BSB supplies a degree marker for the consequence clause.
+t that nobody can = BSB supplies a clause about the inability to speak.
+
+@ 25:18
+HE: וַתְּמַהֵ֣ר אבוגיל וַתִּקַּח֩ מָאתַ֨יִם לֶ֜חֶם וּשְׁנַ֣יִם נִבְלֵי־יַ֗יִן וְחָמֵ֨שׁ צֹ֤אן עשוות וְחָמֵ֤שׁ סְאִים֙ קָלִ֔י וּמֵאָ֥ה צִמֻּקִ֖ים וּמָאתַ֣יִם דְּבֵלִ֑ים וַתָּ֖שֶׂם עַל־הַחֲמֹרִֽים׃
+TOK: 0:וַתְּמַהֵ֣ר 1:אבוגיל 2:וַתִּקַּח֩ 3:מָאתַ֨יִם 4:לֶ֜חֶם 5:וּשְׁנַ֣יִם 6:נִבְלֵי־ 7:יַ֗יִן 8:וְחָמֵ֨שׁ 9:צֹ֤אן 10:עשוות 11:וְחָמֵ֤שׁ 12:סְאִים֙ 13:קָלִ֔י 14:וּמֵאָ֥ה 15:צִמֻּקִ֖ים 16:וּמָאתַ֣יִם 17:דְּבֵלִ֑ים 18:וַתָּ֖שֶׂם 19:עַל־ 20:הַחֲמֹרִֽים׃
+EN: Then Abigail hurried and#0 took two#0 hundred#0 loaves of#0 bread, two#1 skins of#1 wine, five#0 butchered sheep, five#1 seahs of#2 roasted grain, a hundred#1 clusters of#3 raisins, and#1 two#2 hundred#2 cakes of#4 figs. She loaded them on donkeys
+g 0 = Then + hurried
+g 2 = and#0 took
+g 3 = two#0 hundred
+g 4 = of#0 bread
+g 5 = two#1
+g 6 = skins
+g 7 = of#1 wine
+g 8 = five#0
+g 9 = sheep
+g 11 = five#1
+g 12 = seahs
+g 13 = of#2 roasted grain
+g 14 = a hundred
+g 15 = clusters of raisins
+g 16 = and#1 two hundred
+g 17 = cakes of figs
+g 19 = on
+g 20 = donkeys
+g 1 = Abigail // Written אבוגיל, read אֲבִיגַיִל, rendered the same in English.
+g 10 = butchered // Written עשוות, read עֲשׂוּיֹת; BSB conveys the prepared sheep as butchered.
+g 18 = She loaded
+t them = BSB supplies the food from the preceding list as the object of loaded.
+t loaves = BSB supplies a counting unit for bread.
+
+@ 25:19
+HE: וַתֹּ֤אמֶר לִנְעָרֶ֙יהָ֙ עִבְר֣וּ לְפָנַ֔י הִנְנִ֖י אַחֲרֵיכֶ֣ם בָּאָ֑ה וּלְאִישָׁ֥הּ נָבָ֖ל לֹ֥א הִגִּֽידָה׃
+TOK: 0:וַתֹּ֤אמֶר 1:לִנְעָרֶ֙יהָ֙ 2:עִבְר֣וּ 3:לְפָנַ֔י 4:הִנְנִ֖י 5:אַחֲרֵיכֶ֣ם 6:בָּאָ֑ה 7:וּלְאִישָׁ֥הּ 8:נָבָ֖ל 9:לֹ֥א 10:הִגִּֽידָה׃
+EN: and said to her#0 young men, “Go ahead of me. I will be right behind you.” But she did not tell her#1 husband Nabal.
+g 0 = and said
+g 1 = to her young men
+g 2 = Go
+g 3 = ahead of me
+g 8 = Nabal
+g 4 = I
+g 5 = behind you
+g 6 = will be
+g 7 = But + her#1 husband
+g 9 = not
+g 10 = she did + tell
+t right = BSB supplies an adverb of proximity.
+
+@ 25:20
+HE: וְהָיָ֞ה הִ֣יא׀ רֹכֶ֣בֶת עַֽל־הַחֲמ֗וֹר וְיֹרֶ֙דֶת֙ בְּסֵ֣תֶר הָהָ֔ר וְהִנֵּ֤ה דָוִד֙ וַאֲנָשָׁ֔יו יֹרְדִ֖ים לִקְרָאתָ֑הּ וַתִּפְגֹּ֖שׁ אֹתָֽם׃
+TOK: 0:וְהָיָ֞ה 1:הִ֣יא׀ 2:רֹכֶ֣בֶת 3:עַֽל־ 4:הַחֲמ֗וֹר 5:וְיֹרֶ֙דֶת֙ 6:בְּסֵ֣תֶר 7:הָהָ֔ר 8:וְהִנֵּ֤ה 9:דָוִד֙ 10:וַאֲנָשָׁ֔יו 11:יֹרְדִ֖ים 12:לִקְרָאתָ֑הּ 13:וַתִּפְגֹּ֖שׁ 14:אֹתָֽם׃
+EN: As Abigail came riding her#0 donkey into a mountain ravine, she#0 saw David and#0 his men coming down toward her#1, and#1 she#1 met them.
+g 6 = into + ravine
+g 7 = a mountain
+g 8 = she#0 saw
+g 9 = David
+g 10 = and#0 his men
+g 11 = coming down
+g 12 = toward her
+g 13 = and#1 she met
+g 14 = them
+g 0 = As
+g 1 = Abigail // BSB names the person denoted by the independent pronoun.
+g 2 = riding
+g 4 = donkey
+g 5 = came
+s 3 = BSB uses a direct object with riding rather than a preposition.
+t her#0 = BSB supplies the donkey's possessor from the context.
+
+@ 25:21
+HE: וְדָוִ֣ד אָמַ֗ר אַךְ֩ לַשֶּׁ֨קֶר שָׁמַ֜רְתִּי אֶֽת־כָּל־אֲשֶׁ֤ר לָזֶה֙ בַּמִּדְבָּ֔ר וְלֹא־נִפְקַ֥ד מִכָּל־אֲשֶׁר־ל֖וֹ מְא֑וּמָה וַיָּֽשֶׁב־לִ֥י רָעָ֖ה תַּ֥חַת טוֹבָֽה׃
+TOK: 0:וְדָוִ֣ד 1:אָמַ֗ר 2:אַךְ֩ 3:לַשֶּׁ֨קֶר 4:שָׁמַ֜רְתִּי 5:אֶֽת־ 6:כָּל־ 7:אֲשֶׁ֤ר 8:לָזֶה֙ 9:בַּמִּדְבָּ֔ר 10:וְלֹא־ 11:נִפְקַ֥ד 12:מִכָּל־ 13:אֲשֶׁר־ 14:ל֖וֹ 15:מְא֑וּמָה 16:וַיָּֽשֶׁב־ 17:לִ֥י 18:רָעָ֖ה 19:תַּ֥חַת 20:טוֹבָֽה׃
+EN: Now David had just finished saying, “In vain I have protected all that#0 belonged to#0 this man in the wilderness. Nothing that#1 belongs to#1 him has#0 gone missing, yet he has#1 paid me back evil for good.
+g 0 = Now David
+g 3 = In vain
+g 4 = I have protected
+g 6 = all
+g 7 = that#0
+g 8 = belonged to this man
+g 9 = in the wilderness
+g 11 = has#0 gone missing
+g 13 = that#1
+g 14 = belongs to him
+g 18 = evil
+g 19 = for
+g 20 = good
+g 1 = had + saying
+g 2 = just
+g 10 15 = Nothing
+g 16 = yet he has paid + back
+g 17 = me
+s 5 = The direct-object marker has no separate English wording.
+s 12 = BSB omits the comprehensive partitive qualifier in the wording of what belongs to him.
+t finished = BSB supplies a completion verb before saying.
+
+@ 25:22
+HE: כֹּה־יַעֲשֶׂ֧ה אֱלֹהִ֛ים לְאֹיְבֵ֥י דָוִ֖ד וְכֹ֣ה יֹסִ֑יף אִם־אַשְׁאִ֧יר מִכָּל־אֲשֶׁר־ל֛וֹ עַד־הַבֹּ֖קֶר מַשְׁתִּ֥ין בְּקִֽיר׃
+TOK: 0:כֹּה־ 1:יַעֲשֶׂ֧ה 2:אֱלֹהִ֛ים 3:לְאֹיְבֵ֥י 4:דָוִ֖ד 5:וְכֹ֣ה 6:יֹסִ֑יף 7:אִם־ 8:אַשְׁאִ֧יר 9:מִכָּל־ 10:אֲשֶׁר־ 11:ל֛וֹ 12:עַד־ 13:הַבֹּ֖קֶר 14:מַשְׁתִּ֥ין 15:בְּקִֽיר׃
+EN: May God punish David, and ever so severely, if I let one of Nabal’s men survive until morning.”
+g 5 = and ever so
+g 6 = severely
+g 12 = until
+g 13 = morning
+g 1 = May + punish
+g 2 = God
+g 7 = if
+g 8 = I let + survive
+g 9 = one of
+g 14 15 = men // BSB renders the euphemism for males as men.
+s 0 = BSB leaves the first thus implicit in the oath formula.
+s 3 4 = BSB follows a Greek reading at 1sam-25-22 without the Hebrew enemies of David wording.
+s 10 11 = BSB gives the possessor by name rather than writing the relative and pronominal expression.
+t David = BSB prints the reading supported by some Septuagint manuscripts at 1sam-25-22.
+t Nabal’s = BSB supplies the name represented by the pronominal possessor.
+
+@ 25:23
+HE: וַתֵּ֤רֶא אֲבִיגַ֙יִל֙ אֶת־דָּוִ֔ד וַתְּמַהֵ֕ר וַתֵּ֖רֶד מֵעַ֣ל הַחֲמ֑וֹר וַתִּפֹּ֞ל לְאַפֵּ֤י דָוִד֙ עַל־פָּנֶ֔יהָ וַתִּשְׁתַּ֖חוּ אָֽרֶץ׃
+TOK: 0:וַתֵּ֤רֶא 1:אֲבִיגַ֙יִל֙ 2:אֶת־ 3:דָּוִ֔ד 4:וַתְּמַהֵ֕ר 5:וַתֵּ֖רֶד 6:מֵעַ֣ל 7:הַחֲמ֑וֹר 8:וַתִּפֹּ֞ל 9:לְאַפֵּ֤י 10:דָוִד֙ 11:עַל־ 12:פָּנֶ֔יהָ 13:וַתִּשְׁתַּ֖חוּ 14:אָֽרֶץ׃
+EN: When Abigail saw David, she quickly got off the donkey, fell facedown, and bowed before him.
+g 0 = When + saw
+g 1 = Abigail
+g 3 = David
+g 4 = she quickly
+g 8 = fell
+g 9 = before
+g 10 = him
+g 13 = and bowed
+g 5 = got
+g 6 = off
+g 7 = the donkey
+g 11 12 = facedown
+s 2 = The direct-object marker has no separate English wording.
+s 14 = BSB leaves the ground implicit in bowed.
+
+@ 25:24
+HE: וַתִּפֹּל֙ עַל־רַגְלָ֔יו וַתֹּ֕אמֶר בִּי־אֲנִ֥י אֲדֹנִ֖י הֶֽעָוֺ֑ן וּֽתְדַבֶּר־נָ֤א אֲמָֽתְךָ֙ בְּאָזְנֶ֔יךָ וּשְׁמַ֕ע אֵ֖ת דִּבְרֵ֥י אֲמָתֶֽךָ׃
+TOK: 0:וַתִּפֹּל֙ 1:עַל־ 2:רַגְלָ֔יו 3:וַתֹּ֕אמֶר 4:בִּי־ 5:אֲנִ֥י 6:אֲדֹנִ֖י 7:הֶֽעָוֺ֑ן 8:וּֽתְדַבֶּר־ 9:נָ֤א 10:אֲמָֽתְךָ֙ 11:בְּאָזְנֶ֔יךָ 12:וּשְׁמַ֕ע 13:אֵ֖ת 14:דִּבְרֵ֥י 15:אֲמָתֶֽךָ׃
+EN: She fell at his feet and said, “My lord, may the#0 blame be on me alone, but please let your#0 servant#0 speak to you; hear the#1 words of your#1 servant#1.
+g 0 = She fell
+g 1 = at
+g 2 = his feet
+g 3 = and said
+g 6 = My lord
+g 11 = to you
+g 12 = hear
+g 14 = the#1 words
+g 15 = of your servant
+g 4 5 = on me alone
+g 7 = the#0 blame
+g 8 = but + let + speak
+g 9 = please
+g 10 = your#0 servant
+s 13 = The direct-object marker has no separate English wording.
+t may = BSB supplies the wish marker of the verbless blame clause.
+t be = BSB supplies the copula of the blame clause.
+
+@ 25:25
+HE: אַל־נָ֣א יָשִׂ֣ים אֲדֹנִ֣י׀ אֶת־לִבּ֡וֹ אֶל־אִישׁ֩ הַבְּלִיַּ֨עַל הַזֶּ֜ה עַל־נָבָ֗ל כִּ֤י כִשְׁמוֹ֙ כֶּן־ה֔וּא נָבָ֣ל שְׁמ֔וֹ וּנְבָלָ֖ה עִמּ֑וֹ וַֽאֲנִי֙ אֲמָ֣תְךָ֔ לֹ֥א רָאִ֛יתִי אֶת־נַעֲרֵ֥י אֲדֹנִ֖י אֲשֶׁ֥ר שָׁלָֽחְתָּ׃
+TOK: 0:אַל־ 1:נָ֣א 2:יָשִׂ֣ים 3:אֲדֹנִ֣י׀ 4:אֶת־ 5:לִבּ֡וֹ 6:אֶל־ 7:אִישׁ֩ 8:הַבְּלִיַּ֨עַל 9:הַזֶּ֜ה 10:עַל־ 11:נָבָ֗ל 12:כִּ֤י 13:כִשְׁמוֹ֙ 14:כֶּן־ 15:ה֔וּא 16:נָבָ֣ל 17:שְׁמ֔וֹ 18:וּנְבָלָ֖ה 19:עִמּ֑וֹ 20:וַֽאֲנִי֙ 21:אֲמָ֣תְךָ֔ 22:לֹ֥א 23:רָאִ֛יתִי 24:אֶת־ 25:נַעֲרֵ֥י 26:אֲדֹנִ֖י 27:אֲשֶׁ֥ר 28:שָׁלָֽחְתָּ׃
+EN: My lord should pay no attention to#0 this scoundrel Nabal, for he lives up to#1 his name#0: His name#1 means Fool, and folly accompanies him. I, your servant, did not see my lord’s young men whom you sent.
+g 3 = My lord
+g 6 = to#0
+g 9 = this
+g 11 = Nabal
+g 12 = for
+g 15 = he
+g 16 = means Fool
+g 17 = His name
+g 18 = and folly
+g 19 = accompanies him
+g 20 = I
+g 21 = your servant
+g 25 = young men
+g 26 = my lord’s
+g 27 = whom
+g 28 = you sent
+g 0 = should + no
+g 2 5 = pay + attention // BSB renders the idiom of setting one's heart.
+g 7 8 = scoundrel
+g 13 14 = lives up to his name
+g 22 = not
+g 23 = did + see
+s 1 = BSB leaves the entreaty particle implicit.
+s 4 24 = The direct-object markers have no separate English wording.
+s 10 = BSB apposes Nabal to scoundrel without the second preposition.
+
+@ 25:26
+HE: וְעַתָּ֣ה אֲדֹנִ֗י חַי־יְהוָ֤ה וְחֵֽי־נַפְשְׁךָ֙ אֲשֶׁ֨ר מְנָעֲךָ֤ יְהוָה֙ מִבּ֣וֹא בְדָמִ֔ים וְהוֹשֵׁ֥עַ יָדְךָ֖ לָ֑ךְ וְעַתָּ֗ה יִֽהְי֤וּ כְנָבָל֙ אֹיְבֶ֔יךָ וְהַֽמְבַקְשִׁ֥ים אֶל־אֲדֹנִ֖י רָעָֽה׃
+TOK: 0:וְעַתָּ֣ה 1:אֲדֹנִ֗י 2:חַי־ 3:יְהוָ֤ה 4:וְחֵֽי־ 5:נַפְשְׁךָ֙ 6:אֲשֶׁ֨ר 7:מְנָעֲךָ֤ 8:יְהוָה֙ 9:מִבּ֣וֹא 10:בְדָמִ֔ים 11:וְהוֹשֵׁ֥עַ 12:יָדְךָ֖ 13:לָ֑ךְ 14:וְעַתָּ֗ה 15:יִֽהְי֤וּ 16:כְנָבָל֙ 17:אֹיְבֶ֔יךָ 18:וְהַֽמְבַקְשִׁ֥ים 19:אֶל־ 20:אֲדֹנִ֖י 21:רָעָֽה׃
+EN: Now, my#0 lord#0, as#0 surely as#1 the#0 LORD#0 lives and#0 you#0 yourself#0 live, the#1 LORD#1 has held you#1 back from coming to bloodshed and#1 avenging yourself#1 with your#0 own hand. May your#1 enemies and#2 those who seek harm for my#1 lord#1 be like Nabal.
+g 0 = Now
+g 1 = my#0 lord
+g 7 = has held you back
+g 10 = bloodshed
+g 13 = yourself#1
+g 16 = like Nabal
+g 18 = and#2 those who seek
+g 19 = for
+g 20 = my#1 lord
+g 21 = harm
+g 2 = as surely as + lives
+g 3 = the#0 LORD
+g 4 = and#0 + live
+g 5 = you#0 yourself
+g 8 = the#1 LORD
+g 9 = from coming to
+g 11 = and#1 avenging
+g 12 = with your + hand
+g 15 = May + be
+g 17 = your#1 enemies
+s 6 = BSB leaves the relative conjunction implicit before the declaration.
+s 14 = BSB begins the wish without repeating Now.
+t own = BSB adds emphasis to the possessive of hand.
+
+@ 25:27
+HE: וְעַתָּה֙ הַבְּרָכָ֣ה הַזֹּ֔את אֲשֶׁר־הֵבִ֥יא שִׁפְחָתְךָ֖ לַֽאדֹנִ֑י וְנִתְּנָה֙ לַנְּעָרִ֔ים הַמִּֽתְהַלְּכִ֖ים בְּרַגְלֵ֥י אֲדֹנִֽי׃
+TOK: 0:וְעַתָּה֙ 1:הַבְּרָכָ֣ה 2:הַזֹּ֔את 3:אֲשֶׁר־ 4:הֵבִ֥יא 5:שִׁפְחָתְךָ֖ 6:לַֽאדֹנִ֑י 7:וְנִתְּנָה֙ 8:לַנְּעָרִ֔ים 9:הַמִּֽתְהַלְּכִ֖ים 10:בְּרַגְלֵ֥י 11:אֲדֹנִֽי׃
+EN: Now let this gift your servant has brought to#0 my lord be given to#1 the young men who follow you.
+g 0 = Now
+g 1 = gift
+g 4 = has brought
+g 5 = your servant
+g 6 = to#0 my lord
+g 8 = to#1 the young men
+g 11 = you
+g 2 = this
+g 7 = let + be given
+g 9 10 = who follow // BSB renders those going at the feet of the lord as those following.
+s 3 = BSB leaves the relative word implicit in the gift clause.
+
+@ 25:28
+HE: שָׂ֥א נָ֖א לְפֶ֣שַׁע אֲמָתֶ֑ךָ כִּ֣י עָשֹֽׂה־יַעֲשֶׂה֩ יְהוָ֨ה לַֽאדֹנִ֜י בַּ֣יִת נֶאֱמָ֗ן כִּי־מִלְחֲמ֤וֹת יְהוָה֙ אֲדֹנִ֣י נִלְחָ֔ם וְרָעָ֛ה לֹא־תִמָּצֵ֥א בְךָ֖ מִיָּמֶֽיךָ׃
+TOK: 0:שָׂ֥א 1:נָ֖א 2:לְפֶ֣שַׁע 3:אֲמָתֶ֑ךָ 4:כִּ֣י 5:עָשֹֽׂה־ 6:יַעֲשֶׂה֩ 7:יְהוָ֨ה 8:לַֽאדֹנִ֜י 9:בַּ֣יִת 10:נֶאֱמָ֗ן 11:כִּי־ 12:מִלְחֲמ֤וֹת 13:יְהוָה֙ 14:אֲדֹנִ֣י 15:נִלְחָ֔ם 16:וְרָעָ֛ה 17:לֹא־ 18:תִמָּצֵ֥א 19:בְךָ֖ 20:מִיָּמֶֽיךָ׃
+EN: Please forgive your servant’s offense, for#0 the#0 LORD will surely make a lasting dynasty for#1 my lord, because he fights the#1 LORD’s battles. May no evil be found in you#0 as#0 long as#1 you#1 live.
+g 0 = forgive
+g 1 = Please
+g 2 = offense
+g 3 = your servant’s
+g 4 = for#0
+g 5 6 = will surely make
+g 7 = the#0 LORD
+g 8 = for#1 my lord
+g 9 = dynasty
+g 10 = a lasting
+g 11 = because
+g 12 = battles
+g 13 = the#1 LORD’s
+g 14 = he
+g 15 = fights
+g 18 = be found
+g 19 = in you
+g 20 = as#0 long as you live
+g 16 = evil
+g 17 = May no
+
+@ 25:29
+HE: וַיָּ֤קָם אָדָם֙ לִרְדָפְךָ֔ וּלְבַקֵּ֖שׁ אֶת־נַפְשֶׁ֑ךָ וְֽהָיְתָה֩ נֶ֨פֶשׁ אֲדֹנִ֜י צְרוּרָ֣ה׀ בִּצְר֣וֹר הַחַיִּ֗ים אֵ֚ת יְהוָ֣ה אֱלֹהֶ֔יךָ וְאֵ֨ת נֶ֤פֶשׁ אֹיְבֶ֙יךָ֙ יְקַלְּעֶ֔נָּה בְּת֖וֹךְ כַּ֥ף הַקָּֽלַע׃
+TOK: 0:וַיָּ֤קָם 1:אָדָם֙ 2:לִרְדָפְךָ֔ 3:וּלְבַקֵּ֖שׁ 4:אֶת־ 5:נַפְשֶׁ֑ךָ 6:וְֽהָיְתָה֩ 7:נֶ֨פֶשׁ 8:אֲדֹנִ֜י 9:צְרוּרָ֣ה׀ 10:בִּצְר֣וֹר 11:הַחַיִּ֗ים 12:אֵ֚ת 13:יְהוָ֣ה 14:אֱלֹהֶ֔יךָ 15:וְאֵ֨ת 16:נֶ֤פֶשׁ 17:אֹיְבֶ֙יךָ֙ 18:יְקַלְּעֶ֔נָּה 19:בְּת֖וֹךְ 20:כַּ֥ף 21:הַקָּֽלַע׃
+EN: And should someone pursue you and seek your#0 life#0, then the#0 life#1 of#0 my lord will be bound securely by the#1 LORD your#1 God in the#2 bundle of#1 the#3 living. But He shall fling away the#4 lives of#2 your#2 enemies like stones from a sling.
+g 2 = pursue you
+g 3 = and seek
+g 5 = your#0 life
+g 6 = then + will be
+g 7 = the#0 life
+g 8 = of#0 my lord
+g 9 = bound securely
+g 10 = in the bundle
+g 11 = of#1 the living
+g 12 = by
+g 13 = the#1 LORD
+g 14 = your#1 God
+g 15 = But
+g 16 = the#4 lives
+g 17 = of#2 your enemies
+g 18 = He shall fling away
+g 0 = And should
+g 1 = someone
+g 19 20 = from // BSB recasts the sling's pouch as the point of release.
+g 21 = a sling
+s 4 = The direct-object marker has no separate English wording.
+t like stones = BSB supplies the comparison for those flung away.
+
+@ 25:30
+HE: וְהָיָ֗ה כִּֽי־יַעֲשֶׂ֤ה יְהוָה֙ לַֽאדֹנִ֔י כְּכֹ֛ל אֲשֶׁר־דִּבֶּ֥ר אֶת־הַטּוֹבָ֖ה עָלֶ֑יךָ וְצִוְּךָ֥ לְנָגִ֖יד עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וְהָיָ֗ה 1:כִּֽי־ 2:יַעֲשֶׂ֤ה 3:יְהוָה֙ 4:לַֽאדֹנִ֔י 5:כְּכֹ֛ל 6:אֲשֶׁר־ 7:דִּבֶּ֥ר 8:אֶת־ 9:הַטּוֹבָ֖ה 10:עָלֶ֑יךָ 11:וְצִוְּךָ֥ 12:לְנָגִ֖יד 13:עַל־ 14:יִשְׂרָאֵֽל׃
+EN: When the#0 LORD has#0 done for my lord all the#1 good He#0 promised, and when He#1 has#1 appointed you ruler over Israel,
+g 2 = has#0 done
+g 3 = the#0 LORD
+g 4 = for my lord
+g 5 = all
+g 7 = He#0 promised
+g 9 = the#1 good
+g 11 = and + He#1 has appointed you
+g 12 = ruler
+g 14 = Israel
+g 1 = When + when
+g 13 = over
+s 0 = BSB starts with the time conjunction without a separate event formula.
+s 6 = BSB leaves the relative word implicit in the clause about the promise.
+s 8 = The direct-object marker has no separate English wording.
+s 10 = BSB leaves the promise's recipient implicit.
+
+@ 25:31
+HE: וְלֹ֣א תִהְיֶ֣ה זֹ֣את׀ לְךָ֡ לְפוּקָה֩ וּלְמִכְשׁ֨וֹל לֵ֜ב לַאדֹנִ֗י וְלִשְׁפָּךְ־דָּם֙ חִנָּ֔ם וּלְהוֹשִׁ֥יעַ אֲדֹנִ֖י ל֑וֹ וְהֵיטִ֤ב יְהוָה֙ לַֽאדֹנִ֔י וְזָכַרְתָּ֖ אֶת־אֲמָתֶֽךָ׃
+TOK: 0:וְלֹ֣א 1:תִהְיֶ֣ה 2:זֹ֣את׀ 3:לְךָ֡ 4:לְפוּקָה֩ 5:וּלְמִכְשׁ֨וֹל 6:לֵ֜ב 7:לַאדֹנִ֗י 8:וְלִשְׁפָּךְ־ 9:דָּם֙ 10:חִנָּ֔ם 11:וּלְהוֹשִׁ֥יעַ 12:אֲדֹנִ֖י 13:ל֑וֹ 14:וְהֵיטִ֤ב 15:יְהוָה֙ 16:לַֽאדֹנִ֔י 17:וְזָכַרְתָּ֖ 18:אֶת־ 19:אֲמָתֶֽךָ׃
+EN: then my#0 lord#0 will have no remorse or guilt of conscience over needless bloodshed and revenge. And when the LORD has dealt well with my#1 lord#1, may you remember your maidservant.”
+g 1 = will have
+g 4 = remorse
+g 5 = or guilt
+g 6 = of conscience
+g 11 = and revenge
+g 16 = with my lord
+g 17 = may you remember
+g 0 = then + no
+g 7 = my#0 lord
+g 8 9 = over + bloodshed
+g 10 = needless
+g 14 = And when + has dealt well
+g 15 = the LORD
+g 19 = your maidservant
+s 2 = BSB recasts the demonstrative expression as a statement about the lord's conscience.
+s 3 = BSB leaves the first beneficiary implicit before naming the lord.
+s 12 = BSB leaves the repeated lord implicit in revenge.
+s 13 = The reflexive beneficiary is implicit in revenge.
+s 18 = The direct-object marker has no separate English wording.
+
+@ 25:32
+HE: וַיֹּ֥אמֶר דָּוִ֖ד לַאֲבִיגַ֑ל בָּר֤וּךְ יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁ֧ר שְׁלָחֵ֛ךְ הַיּ֥וֹם הַזֶּ֖ה לִקְרָאתִֽי׃
+TOK: 0:וַיֹּ֥אמֶר 1:דָּוִ֖ד 2:לַאֲבִיגַ֑ל 3:בָּר֤וּךְ 4:יְהוָה֙ 5:אֱלֹהֵ֣י 6:יִשְׂרָאֵ֔ל 7:אֲשֶׁ֧ר 8:שְׁלָחֵ֛ךְ 9:הַיּ֥וֹם 10:הַזֶּ֖ה 11:לִקְרָאתִֽי׃
+EN: Then David said to#0 Abigail, “Blessed be the#0 LORD, the#1 God of Israel, who sent you to#1 meet me this day!
+g 0 = Then + said
+g 1 = David
+g 2 = to#0 Abigail
+g 4 = the#0 LORD
+g 5 = the#1 God
+g 6 = of Israel
+g 7 = who
+g 8 = sent you
+g 9 = day
+g 10 = this
+g 11 = to#1 meet me
+g 3 = Blessed be
+
+@ 25:33
+HE: וּבָר֥וּךְ טַעְמֵ֖ךְ וּבְרוּכָ֣ה אָ֑תְּ אֲשֶׁ֨ר כְּלִתִ֜נִי הַיּ֤וֹם הַזֶּה֙ מִבּ֣וֹא בְדָמִ֔ים וְהֹשֵׁ֥עַ יָדִ֖י לִֽי׃
+TOK: 0:וּבָר֥וּךְ 1:טַעְמֵ֖ךְ 2:וּבְרוּכָ֣ה 3:אָ֑תְּ 4:אֲשֶׁ֨ר 5:כְּלִתִ֜נִי 6:הַיּ֤וֹם 7:הַזֶּה֙ 8:מִבּ֣וֹא 9:בְדָמִ֔ים 10:וְהֹשֵׁ֥עַ 11:יָדִ֖י 12:לִֽי׃
+EN: Blessed is your discernment, and#0 blessed are you#0, because today you#1 kept me from#0 bloodshed and#1 from#1 avenging myself by my own hand.
+g 1 = your discernment
+g 3 = you#0
+g 4 = because
+g 5 = you#1 kept me
+g 6 = today
+g 0 = Blessed is
+g 2 = and#0 blessed are
+g 8 = from#0 + from#1
+g 9 = bloodshed
+g 10 = and#1 + avenging
+g 11 = by my + hand
+g 12 = myself
+s 7 = BSB gives the day as today without repeating the demonstrative.
+t own = BSB emphasizes the possessive of hand.
+
+@ 25:34
+HE: וְאוּלָ֗ם חַי־יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁ֣ר מְנָעַ֔נִי מֵהָרַ֖ע אֹתָ֑ךְ כִּ֣י׀ לוּלֵ֣י מִהַ֗רְתְּ ותבאתי לִקְרָאתִ֔י כִּ֣י אִם־נוֹתַ֧ר לְנָבָ֛ל עַד־א֥וֹר הַבֹּ֖קֶר מַשְׁתִּ֥ין בְּקִֽיר׃
+TOK: 0:וְאוּלָ֗ם 1:חַי־ 2:יְהוָה֙ 3:אֱלֹהֵ֣י 4:יִשְׂרָאֵ֔ל 5:אֲשֶׁ֣ר 6:מְנָעַ֔נִי 7:מֵהָרַ֖ע 8:אֹתָ֑ךְ 9:כִּ֣י׀ 10:לוּלֵ֣י 11:מִהַ֗רְתְּ 12:ותבאתי 13:לִקְרָאתִ֔י 14:כִּ֣י 15:אִם־ 16:נוֹתַ֧ר 17:לְנָבָ֛ל 18:עַד־ 19:א֥וֹר 20:הַבֹּ֖קֶר 21:מַשְׁתִּ֥ין 22:בְּקִֽיר׃
+EN: Otherwise, as#0 surely#0 as#1 the#0 LORD, the#1 God of Israel, lives, who has restrained me#0 from harming you#0, if you#1 had not come quickly to#0 meet me#1, then surely#1 no male belonging to#1 Nabal would have been left alive by morning light.”
+g 0 = Otherwise
+g 3 = the#1 God
+g 4 = of Israel
+g 5 = who
+g 6 = has restrained me
+g 7 = from harming
+g 8 = you#0
+g 11 = quickly
+g 13 = to#0 meet me
+g 14 = then surely
+g 15 = no
+g 16 = would have been left alive
+g 17 = belonging to Nabal
+g 18 = by
+g 19 = light
+g 20 = morning
+g 1 = as surely as + lives
+g 2 = the#0 LORD
+g 10 = if + not
+g 12 = you#1 had + come // Written ותבאתי, read וַתָּבֹאת, whose second-person feminine form matches you.
+g 21 22 = male // BSB abbreviates the euphemism shared with 25:22.
+s 9 = BSB starts the condition without a separate particle.
+
+@ 25:35
+HE: וַיִּקַּ֤ח דָּוִד֙ מִיָּדָ֔הּ אֵ֥ת אֲשֶׁר־הֵבִ֖יאָה ל֑וֹ וְלָ֣הּ אָמַ֗ר עֲלִ֤י לְשָׁלוֹם֙ לְבֵיתֵ֔ךְ רְאִי֙ שָׁמַ֣עְתִּי בְקוֹלֵ֔ךְ וָאֶשָּׂ֖א פָּנָֽיִךְ׃
+TOK: 0:וַיִּקַּ֤ח 1:דָּוִד֙ 2:מִיָּדָ֔הּ 3:אֵ֥ת 4:אֲשֶׁר־ 5:הֵבִ֖יאָה 6:ל֑וֹ 7:וְלָ֣הּ 8:אָמַ֗ר 9:עֲלִ֤י 10:לְשָׁלוֹם֙ 11:לְבֵיתֵ֔ךְ 12:רְאִי֙ 13:שָׁמַ֣עְתִּי 14:בְקוֹלֵ֔ךְ 15:וָאֶשָּׂ֖א 16:פָּנָֽיִךְ׃
+EN: Then David accepted from her#0 hand what she had brought him, and#0 he said to her#1, “Go home in peace. See, I have heeded your#0 voice and#1 granted your#1 request.”
+g 0 = Then + accepted
+g 1 = David
+g 2 = from her hand
+g 4 = what
+g 5 = she had brought
+g 6 = him
+g 9 = Go
+g 10 = in peace
+g 11 = home
+g 12 = See
+g 13 = I have heeded
+g 14 = your#0 voice
+g 7 = and#0 + to her
+g 8 = he said
+g 15 16 = and#1 granted your request // BSB gives the conventional sense of lifting someone's face.
+s 3 = The direct-object marker has no separate English wording.
+
+@ 25:36
+HE: וַתָּבֹ֣א אֲבִיגַ֣יִל׀ אֶל־נָבָ֡ל וְהִנֵּה־לוֹ֩ מִשְׁתֶּ֨ה בְּבֵית֜וֹ כְּמִשְׁתֵּ֣ה הַמֶּ֗לֶךְ וְלֵ֤ב נָבָל֙ ט֣וֹב עָלָ֔יו וְה֥וּא שִׁכֹּ֖ר עַד־מְאֹ֑ד וְלֹֽא־הִגִּ֣ידָה לּ֗וֹ דָּבָ֥ר קָטֹ֛ן וְגָד֖וֹל עַד־א֥וֹר הַבֹּֽקֶר׃
+TOK: 0:וַתָּבֹ֣א 1:אֲבִיגַ֣יִל׀ 2:אֶל־ 3:נָבָ֡ל 4:וְהִנֵּה־ 5:לוֹ֩ 6:מִשְׁתֶּ֨ה 7:בְּבֵית֜וֹ 8:כְּמִשְׁתֵּ֣ה 9:הַמֶּ֗לֶךְ 10:וְלֵ֤ב 11:נָבָל֙ 12:ט֣וֹב 13:עָלָ֔יו 14:וְה֥וּא 15:שִׁכֹּ֖ר 16:עַד־ 17:מְאֹ֑ד 18:וְלֹֽא־ 19:הִגִּ֣ידָה 20:לּ֗וֹ 21:דָּבָ֥ר 22:קָטֹ֛ן 23:וְגָד֖וֹל 24:עַד־ 25:א֥וֹר 26:הַבֹּֽקֶר׃
+EN: When Abigail returned to Nabal, there he was in#0 the house, holding a#0 feast fit for a#1 king, in#1 high spirits and very drunk. So she told him nothing until morning light.
+g 0 = When + returned
+g 1 = Abigail
+g 2 = to
+g 3 = Nabal
+g 4 = there
+g 6 = holding a feast
+g 7 = in#0 the house
+g 10 = spirits
+g 12 = in#1 high
+g 20 = him
+g 24 = until
+g 25 = light
+g 26 = morning
+g 5 = he
+g 8 = fit for
+g 9 = a#1 king
+g 14 = and
+g 15 = drunk
+g 16 17 = very
+g 18 21 22 23 = So + nothing // BSB compresses not a thing small or great into nothing.
+g 19 = she told
+s 11 = BSB leaves the second occurrence of Nabal implicit in the description of his spirits.
+s 13 = The relation to the person is implicit in the predicative phrase about his spirits.
+t was = BSB supplies the copula locating Nabal in the house.
+
+@ 25:37
+HE: וַיְהִ֣י בַבֹּ֗קֶר בְּצֵ֤את הַיַּ֙יִן֙ מִנָּבָ֔ל וַתַּגֶּד־ל֣וֹ אִשְׁתּ֔וֹ אֶת־הַדְּבָרִ֖ים הָאֵ֑לֶּה וַיָּ֤מָת לִבּוֹ֙ בְּקִרְבּ֔וֹ וְה֖וּא הָיָ֥ה לְאָֽבֶן׃
+TOK: 0:וַיְהִ֣י 1:בַבֹּ֗קֶר 2:בְּצֵ֤את 3:הַיַּ֙יִן֙ 4:מִנָּבָ֔ל 5:וַתַּגֶּד־ 6:ל֣וֹ 7:אִשְׁתּ֔וֹ 8:אֶת־ 9:הַדְּבָרִ֖ים 10:הָאֵ֑לֶּה 11:וַיָּ֤מָת 12:לִבּוֹ֙ 13:בְּקִרְבּ֔וֹ 14:וְה֖וּא 15:הָיָ֥ה 16:לְאָֽבֶן׃
+EN: In the morning when Nabal was sober, his#0 wife told him#0 about these events, and#0 his#1 heart failed within him#1 and#1 he became like a stone.
+g 1 = In the morning
+g 6 = him#0
+g 7 = his#0 wife
+g 9 = events
+g 11 = and#0 + failed
+g 12 = his#1 heart
+g 13 = within him
+g 14 = and#1 he
+g 15 = became
+g 2 3 = when + was sober // BSB expresses the wine going out as Nabal being sober.
+g 4 = Nabal
+g 5 = told + about
+g 10 = these
+g 16 = like a stone
+s 0 = BSB starts with the temporal phrase without a separate event formula.
+s 8 = The direct-object marker has no separate English wording.
+
+@ 25:38
+HE: וַיְהִ֖י כַּעֲשֶׂ֣רֶת הַיָּמִ֑ים וַיִּגֹּ֧ף יְהוָ֛ה אֶת־נָבָ֖ל וַיָּמֹֽת׃
+TOK: 0:וַיְהִ֖י 1:כַּעֲשֶׂ֣רֶת 2:הַיָּמִ֑ים 3:וַיִּגֹּ֧ף 4:יְהוָ֛ה 5:אֶת־ 6:נָבָ֖ל 7:וַיָּמֹֽת׃
+EN: About ten days later, the LORD struck Nabal dead.
+g 1 = About ten
+g 3 = struck
+g 4 = the LORD
+g 6 = Nabal
+g 7 = dead
+g 0 = later
+g 2 = days
+s 5 = The direct-object marker has no separate English wording.
+
+@ 25:39
+HE: וַיִּשְׁמַ֣ע דָּוִד֮ כִּ֣י מֵ֣ת נָבָל֒ וַיֹּ֡אמֶר בָּר֣וּךְ יְהוָ֡ה אֲשֶׁ֣ר רָב֩ אֶת־רִ֨יב חֶרְפָּתִ֜י מִיַּ֣ד נָבָ֗ל וְאֶת־עַבְדּוֹ֙ חָשַׂ֣ךְ מֵֽרָעָ֔ה וְאֵת֙ רָעַ֣ת נָבָ֔ל הֵשִׁ֥יב יְהוָ֖ה בְּרֹאשׁ֑וֹ וַיִּשְׁלַ֤ח דָּוִד֙ וַיְדַבֵּ֣ר בַּאֲבִיגַ֔יִל לְקַחְתָּ֥הּ ל֖וֹ לְאִשָּֽׁה׃
+TOK: 0:וַיִּשְׁמַ֣ע 1:דָּוִד֮ 2:כִּ֣י 3:מֵ֣ת 4:נָבָל֒ 5:וַיֹּ֡אמֶר 6:בָּר֣וּךְ 7:יְהוָ֡ה 8:אֲשֶׁ֣ר 9:רָב֩ 10:אֶת־ 11:רִ֨יב 12:חֶרְפָּתִ֜י 13:מִיַּ֣ד 14:נָבָ֗ל 15:וְאֶת־ 16:עַבְדּוֹ֙ 17:חָשַׂ֣ךְ 18:מֵֽרָעָ֔ה 19:וְאֵת֙ 20:רָעַ֣ת 21:נָבָ֔ל 22:הֵשִׁ֥יב 23:יְהוָ֖ה 24:בְּרֹאשׁ֑וֹ 25:וַיִּשְׁלַ֤ח 26:דָּוִד֙ 27:וַיְדַבֵּ֣ר 28:בַּאֲבִיגַ֔יִל 29:לְקַחְתָּ֥הּ 30:ל֖וֹ 31:לְאִשָּֽׁה׃
+EN: On hearing that Nabal#0 was dead, David#0 said, “Blessed be the#0 LORD#0, who has#0 upheld my cause against the#1 reproach of#0 Nabal#1 and has#1 restrained His servant from evil. For the#2 LORD#1 has#2 brought the#3 wickedness of#1 Nabal#2 down upon his own head.”  Then David#1 sent word to Abigail, asking for her in marriage.
+g 0 = On hearing
+g 1 = David#0
+g 2 = that
+g 3 = was dead
+g 4 = Nabal#0
+g 5 = said
+g 7 = the#0 LORD
+g 8 = who
+g 9 = has#0 upheld
+g 11 = my cause
+g 12 = the#1 reproach
+g 13 = against
+g 14 = of#0 Nabal
+g 15 = and
+g 16 = His servant
+g 17 = has#1 restrained
+g 18 = from evil
+g 19 = For
+g 20 = the#3 wickedness
+g 21 = of#1 Nabal
+g 23 = the#2 LORD
+g 25 = Then + sent
+g 26 = David#1
+g 27 = word
+g 28 = to Abigail
+g 6 = Blessed be
+g 22 = has#2 brought + down
+g 24 = upon his + head
+g 29 = asking for her
+g 31 = in marriage
+s 10 = The direct-object marker has no separate English wording.
+s 30 = BSB leaves the intended beneficiary implicit in asking for her in marriage.
+t own = BSB emphasizes the possessive of head.
+
+@ 25:40
+HE: וַיָּבֹ֜אוּ עַבְדֵ֥י דָוִ֛ד אֶל־אֲבִיגַ֖יִל הַכַּרְמֶ֑לָה וַיְדַבְּר֤וּ אֵלֶ֙יהָ֙ לֵאמֹ֔ר דָּוִד֙ שְׁלָחָ֣נוּ אֵלַ֔יִךְ לְקַחְתֵּ֥ךְ ל֖וֹ לְאִשָּֽׁה׃
+TOK: 0:וַיָּבֹ֜אוּ 1:עַבְדֵ֥י 2:דָוִ֛ד 3:אֶל־ 4:אֲבִיגַ֖יִל 5:הַכַּרְמֶ֑לָה 6:וַיְדַבְּר֤וּ 7:אֵלֶ֙יהָ֙ 8:לֵאמֹ֔ר 9:דָּוִד֙ 10:שְׁלָחָ֣נוּ 11:אֵלַ֔יִךְ 12:לְקַחְתֵּ֥ךְ 13:ל֖וֹ 14:לְאִשָּֽׁה׃
+EN: When his#0 servants came to#0 Abigail at Carmel, they said, “David has sent us to#1 take you as his#1 wife.”
+g 0 = When + came
+g 1 = servants
+g 2 = his#0
+g 3 = to#0
+g 4 = Abigail
+g 5 = at Carmel
+g 6 = they said
+g 9 = David
+g 10 = has sent us
+g 12 = to#1 take you
+g 13 = his#1
+g 14 = as + wife
+s 7 = BSB leaves the addressee of they said implicit before the quotation.
+s 8 = BSB states the speech verbs once in they said.
+s 11 = BSB leaves the direction of sending implicit, before the request to take Abigail.
+
+@ 25:41
+HE: וַתָּ֕קָם וַתִּשְׁתַּ֥חוּ אַפַּ֖יִם אָ֑רְצָה וַתֹּ֗אמֶר הִנֵּ֤ה אֲמָֽתְךָ֙ לְשִׁפְחָ֔ה לִרְחֹ֕ץ רַגְלֵ֖י עַבְדֵ֥י אֲדֹנִֽי׃
+TOK: 0:וַתָּ֕קָם 1:וַתִּשְׁתַּ֥חוּ 2:אַפַּ֖יִם 3:אָ֑רְצָה 4:וַתֹּ֗אמֶר 5:הִנֵּ֤ה 6:אֲמָֽתְךָ֙ 7:לְשִׁפְחָ֔ה 8:לִרְחֹ֕ץ 9:רַגְלֵ֖י 10:עַבְדֵ֥י 11:אֲדֹנִֽי׃
+EN: She arose, then bowed facedown and#0 said, “Here is your maidservant, ready to#0 serve and#1 to#1 wash the feet of my lord’s servants.”
+g 0 = She arose
+g 4 = and#0 said
+g 9 = the feet
+g 1 = then bowed
+g 2 3 = facedown
+g 5 = Here
+g 6 = your maidservant
+g 7 = to#0 serve
+g 8 = to#1 wash
+g 10 = of + servants
+g 11 = my lord’s
+t is = BSB supplies the existential verb before maidservant.
+t ready = BSB supplies the willingness predicate.
+t and#1 = BSB supplies the coordination before wash.
+
+@ 25:42
+HE: וַתְּמַהֵ֞ר וַתָּ֣קָם אֲבִיגַ֗יִל וַתִּרְכַּב֙ עַֽל־הַחֲמ֔וֹר וְחָמֵשׁ֙ נַעֲרֹתֶ֔יהָ הַהֹלְכ֖וֹת לְרַגְלָ֑הּ וַתֵּ֗לֶךְ אַֽחֲרֵי֙ מַלְאֲכֵ֣י דָוִ֔ד וַתְּהִי־ל֖וֹ לְאִשָּֽׁה׃
+TOK: 0:וַתְּמַהֵ֞ר 1:וַתָּ֣קָם 2:אֲבִיגַ֗יִל 3:וַתִּרְכַּב֙ 4:עַֽל־ 5:הַחֲמ֔וֹר 6:וְחָמֵשׁ֙ 7:נַעֲרֹתֶ֔יהָ 8:הַהֹלְכ֖וֹת 9:לְרַגְלָ֑הּ 10:וַתֵּ֗לֶךְ 11:אַֽחֲרֵי֙ 12:מַלְאֲכֵ֣י 13:דָוִ֔ד 14:וַתְּהִי־ 15:ל֖וֹ 16:לְאִשָּֽׁה׃
+EN: So Abigail hurried and#0 got on a donkey, and#1 attended by five of her maidens, she followed David’s messengers and#2 became his wife.
+g 5 = a donkey
+g 7 = of her maidens
+g 10 = she followed
+g 12 = messengers
+g 13 = David’s
+g 14 = and#2 became
+g 15 = his
+g 16 = wife
+g 0 = So + hurried
+g 2 = Abigail
+g 3 = and#0 got
+g 4 = on
+g 6 = and#1 + by five
+g 8 9 = attended // BSB recasts walking at Abigail's feet as accompaniment.
+s 1 = BSB expresses the arising implicitly between hurried and got on.
+s 11 = BSB expresses the following relation through the verb followed.
+
+@ 25:43
+HE: וְאֶת־אֲחִינֹ֛עַם לָקַ֥ח דָּוִ֖ד מִֽיִּזְרְעֶ֑אל וַתִּהְיֶ֛יןָ גַּֽם־שְׁתֵּיהֶ֥ן ל֖וֹ לְנָשִֽׁים׃
+TOK: 0:וְאֶת־ 1:אֲחִינֹ֛עַם 2:לָקַ֥ח 3:דָּוִ֖ד 4:מִֽיִּזְרְעֶ֑אל 5:וַתִּהְיֶ֛יןָ 6:גַּֽם־ 7:שְׁתֵּיהֶ֥ן 8:ל֖וֹ 9:לְנָשִֽׁים׃
+EN: David had also married Ahinoam of Jezreel. So she and Abigail were both his wives.
+g 1 = Ahinoam
+g 3 = David
+g 4 = of Jezreel
+g 8 = his
+g 9 = wives
+g 0 = also
+g 2 = had + married
+g 5 = So + were
+g 7 = she + both
+s 6 = BSB leaves the additive particle implicit in both.
+t and Abigail = BSB supplies the named second participant from the preceding narrative.
+
+@ 25:44
+HE: וְשָׁא֗וּל נָתַ֛ן אֶת־מִיכַ֥ל בִּתּ֖וֹ אֵ֣שֶׁת דָּוִ֑ד לְפַלְטִ֥י בֶן־לַ֖יִשׁ אֲשֶׁ֥ר מִגַּלִּֽים׃
+TOK: 0:וְשָׁא֗וּל 1:נָתַ֛ן 2:אֶת־ 3:מִיכַ֥ל 4:בִּתּ֖וֹ 5:אֵ֣שֶׁת 6:דָּוִ֑ד 7:לְפַלְטִ֥י 8:בֶן־ 9:לַ֖יִשׁ 10:אֲשֶׁ֥ר 11:מִגַּלִּֽים׃
+EN: But Saul had given his daughter Michal, David’s wife, to Palti son of Laish, who was from Gallim.
+g 0 = But Saul
+g 1 = had given
+g 3 = Michal
+g 4 = his daughter
+g 5 = wife
+g 6 = David’s
+g 7 = to Palti
+g 8 = son
+g 9 = of Laish
+g 10 = who
+g 11 = from Gallim
+s 2 = The direct-object marker has no separate English wording.
+t was = BSB supplies the copula of the final relative clause.

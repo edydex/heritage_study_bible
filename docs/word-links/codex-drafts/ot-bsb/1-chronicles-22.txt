@@ -1,0 +1,410 @@
+# Old Testament BSB review: 1 Chronicles 22
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 22:1
+HE: וַיֹּ֣אמֶר דָּוִ֔יד זֶ֣ה ה֔וּא בֵּ֖ית יְהוָ֣ה הָאֱלֹהִ֑ים וְזֶה־מִּזְבֵּ֥חַ לְעֹלָ֖ה לְיִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּ֣אמֶר 1:דָּוִ֔יד 2:זֶ֣ה 3:ה֔וּא 4:בֵּ֖ית 5:יְהוָ֣ה 6:הָאֱלֹהִ֑ים 7:וְזֶה־ 8:מִּזְבֵּ֥חַ 9:לְעֹלָ֖ה 10:לְיִשְׂרָאֵֽל׃
+EN: Then David said, “Here shall be the#0 house of#0 the#1 LORD God, as#0 well as#1 the#2 altar of#1 burnt offering for Israel.”
+g 0 = Then + said
+g 1 = David
+g 2 = Here
+g 3 = shall be
+g 4 = the#0 house
+g 5 = of#0 the LORD
+g 6 = God
+g 7 = as#0 well as
+g 8 = the#2 altar
+g 9 = of#1 burnt offering
+g 10 = for Israel
+
+@ 22:2
+HE: וַיֹּ֣אמֶר דָּוִ֔יד לִכְנוֹס֙ אֶת־הַגֵּרִ֔ים אֲשֶׁ֖ר בְּאֶ֣רֶץ יִשְׂרָאֵ֑ל וַיַּעֲמֵ֣ד חֹֽצְבִ֗ים לַחְצוֹב֙ אַבְנֵ֣י גָזִ֔ית לִבְנ֖וֹת בֵּ֥ית הָאֱלֹהִֽים׃
+TOK: 0:וַיֹּ֣אמֶר 1:דָּוִ֔יד 2:לִכְנוֹס֙ 3:אֶת־ 4:הַגֵּרִ֔ים 5:אֲשֶׁ֖ר 6:בְּאֶ֣רֶץ 7:יִשְׂרָאֵ֑ל 8:וַיַּעֲמֵ֣ד 9:חֹֽצְבִ֗ים 10:לַחְצוֹב֙ 11:אַבְנֵ֣י 12:גָזִ֔ית 13:לִבְנ֖וֹת 14:בֵּ֥ית 15:הָאֱלֹהִֽים׃
+EN: So David gave orders to#0 gather the#0 foreigners in the#1 land of#0 Israel, from whom he appointed stonecutters to#1 prepare finished stones for building the#2 house of#1 God.
+g 0 = So + gave orders
+g 1 = David
+g 2 = to#0 gather
+g 4 = the#0 foreigners
+g 6 = in the land
+g 7 = of#0 Israel
+g 9 = stonecutters
+g 10 = to#1 prepare
+g 11 = stones
+g 12 = finished
+g 13 = for building
+g 14 = the#2 house
+g 15 = of#1 God
+g 8 = he appointed
+s 3 = Direct-object marker without separate English wording.
+s 5 = English expresses the foreigners' location directly without a relative particle.
+t from whom = English explicitly identifies the group from which the workers were selected.
+
+@ 22:3
+HE: וּבַרְזֶ֣ל׀ לָ֠רֹב לַֽמִּסְמְרִ֞ים לְדַלְת֧וֹת הַשְּׁעָרִ֛ים וְלַֽמְחַבְּר֖וֹת הֵכִ֣ין דָּוִ֑יד וּנְחֹ֥שֶׁת לָרֹ֖ב אֵ֥ין מִשְׁקָֽל׃
+TOK: 0:וּבַרְזֶ֣ל׀ 1:לָ֠רֹב 2:לַֽמִּסְמְרִ֞ים 3:לְדַלְת֧וֹת 4:הַשְּׁעָרִ֛ים 5:וְלַֽמְחַבְּר֖וֹת 6:הֵכִ֣ין 7:דָּוִ֑יד 8:וּנְחֹ֥שֶׁת 9:לָרֹ֖ב 10:אֵ֥ין 11:מִשְׁקָֽל׃
+EN: David provided a large quantity of#0 iron to make the#0 nails for#0 the#1 doors of#1 the#2 gateways and for#1 the#3 fittings, together with more bronze than could be weighed
+g 0 = iron
+g 1 = a large quantity of
+g 2 = to make the nails
+g 3 = for#0 the doors
+g 4 = of#1 the gateways
+g 5 = and for the fittings
+g 6 = provided
+g 7 = David
+g 8 = together with + bronze
+g 9 = more
+g 10 11 = than could be weighed // The absence of a weight is expressed as an inability to weigh the amount.
+
+@ 22:4
+HE: וַעֲצֵ֥י אֲרָזִ֖ים לְאֵ֣ין מִסְפָּ֑ר כִּֽי־הֵ֠בִיאוּ הַצִּֽידֹנִ֨ים וְהַצֹּרִ֜ים עֲצֵ֧י אֲרָזִ֛ים לָרֹ֖ב לְדָוִֽיד׃
+TOK: 0:וַעֲצֵ֥י 1:אֲרָזִ֖ים 2:לְאֵ֣ין 3:מִסְפָּ֑ר 4:כִּֽי־ 5:הֵ֠בִיאוּ 6:הַצִּֽידֹנִ֨ים 7:וְהַצֹּרִ֜ים 8:עֲצֵ֧י 9:אֲרָזִ֛ים 10:לָרֹ֖ב 11:לְדָוִֽיד׃
+EN: and#0 more cedar#0 logs#0 than could be counted; for the Sidonians and#1 Tyrians had brought a large quantity of cedar#1 logs#1 to David.
+g 0 = and#0 + logs#0
+g 1 = cedar#0
+g 4 = for
+g 5 = had brought
+g 6 = the Sidonians
+g 7 = and#1 Tyrians
+g 8 = logs#1
+g 9 = cedar#1
+g 10 = a large quantity of
+g 11 = to David
+g 2 3 = more + than could be counted // Rendered literally as without number.
+
+@ 22:5
+HE: וַיֹּ֣אמֶר דָּוִ֗יד שְׁלֹמֹ֣ה בְנִי֮ נַ֣עַר וָרָךְ֒ וְהַבַּ֜יִת לִבְנ֣וֹת לַיהוָ֗ה לְהַגְדִּ֨יל׀ לְמַ֜עְלָה לְשֵׁ֤ם וּלְתִפְאֶ֙רֶת֙ לְכָל־הָ֣אֲרָצ֔וֹת אָכִ֥ינָה נָּ֖א ל֑וֹ וַיָּ֧כֶן דָּוִ֛יד לָרֹ֖ב לִפְנֵ֥י מוֹתֽוֹ׃
+TOK: 0:וַיֹּ֣אמֶר 1:דָּוִ֗יד 2:שְׁלֹמֹ֣ה 3:בְנִי֮ 4:נַ֣עַר 5:וָרָךְ֒ 6:וְהַבַּ֜יִת 7:לִבְנ֣וֹת 8:לַיהוָ֗ה 9:לְהַגְדִּ֨יל׀ 10:לְמַ֜עְלָה 11:לְשֵׁ֤ם 12:וּלְתִפְאֶ֙רֶת֙ 13:לְכָל־ 14:הָ֣אֲרָצ֔וֹת 15:אָכִ֥ינָה 16:נָּ֖א 17:ל֑וֹ 18:וַיָּ֧כֶן 19:דָּוִ֛יד 20:לָרֹ֖ב 21:לִפְנֵ֥י 22:מוֹתֽוֹ׃
+EN: And David#0 said, “My son Solomon is young and#0 inexperienced, and#1 the#0 house to be#0 built for#0 the#1 LORD must#0 be#1 exceedingly magnificent—famous and#2 glorious throughout all lands. Therefore I must#1 make preparations#0 for#1 it.” So David#1 made lavish preparations#1 before his death.
+g 0 = And + said
+g 1 = David#0
+g 2 = Solomon
+g 3 = My son
+g 4 = young
+g 5 = and#0 inexperienced
+g 6 = and#1 the house
+g 7 = to be built
+g 8 = for#0 the LORD
+g 11 = famous
+g 12 = and#2 glorious
+g 13 = throughout all
+g 14 = lands
+g 15 = I must make preparations
+g 17 = for#1 it
+g 19 = David#1
+g 21 = before
+g 22 = his death
+g 9 = must#0 be + magnificent
+g 10 = exceedingly
+g 18 = So + made + preparations#1
+g 20 = lavish
+s 16 = The volitive particle is expressed by the force of I must in the BSB.
+t is = English supplies a copula for the description of Solomon.
+t Therefore = English makes the relation to the preceding circumstances explicit.
+
+@ 22:6
+HE: וַיִּקְרָ֖א לִשְׁלֹמֹ֣ה בְנ֑וֹ וַיְצַוֵּ֙הוּ֙ לִבְנ֣וֹת בַּ֔יִת לַיהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּקְרָ֖א 1:לִשְׁלֹמֹ֣ה 2:בְנ֑וֹ 3:וַיְצַוֵּ֙הוּ֙ 4:לִבְנ֣וֹת 5:בַּ֔יִת 6:לַיהוָ֖ה 7:אֱלֹהֵ֥י 8:יִשְׂרָאֵֽל׃
+EN: Then David called for#0 his son Solomon and instructed him to build a house for#1 the#0 LORD, the#1 God of Israel.
+g 2 = his son
+g 3 = and instructed him
+g 4 = to build
+g 5 = a house
+g 6 = for#1 the LORD
+g 7 = the#1 God
+g 8 = of Israel
+g 0 = Then + called
+g 1 = for#0 + Solomon
+t David = The BSB names the subject carried over from the previous verse.
+
+@ 22:7
+HE: וַיֹּ֥אמֶר דָּוִ֖יד לִשְׁלֹמֹ֑ה בנו אֲנִי֙ הָיָ֣ה עִם־לְבָבִ֔י לִבְנ֣וֹת בַּ֔יִת לְשֵׁ֖ם יְהוָ֥ה אֱלֹהָֽי׃
+TOK: 0:וַיֹּ֥אמֶר 1:דָּוִ֖יד 2:לִשְׁלֹמֹ֑ה 3:בנו 4:אֲנִי֙ 5:הָיָ֣ה 6:עִם־ 7:לְבָבִ֔י 8:לִבְנ֣וֹת 9:בַּ֔יִת 10:לְשֵׁ֖ם 11:יְהוָ֥ה 12:אֱלֹהָֽי׃
+EN: “My son,” said David to#0 Solomon, “it was in my#0 heart to#1 build a house for the#0 Name of the#1 LORD my#1 God,
+g 0 = said
+g 1 = David
+g 2 = to#0 Solomon
+g 5 = it was
+g 6 = in
+g 7 = my#0 heart
+g 8 = to#1 build
+g 9 = a house
+g 10 = for the Name
+g 11 = of the LORD
+g 12 = my#1 God
+g 3 = My son // Written בנו, his son; the BSB follows the qere בני, my son.
+s 4 = The emphatic first-person pronoun has no independent rendering in the English it was in my heart construction.
+
+@ 22:8
+HE: וַיְהִ֨י עָלַ֤י דְּבַר־יְהוָה֙ לֵאמֹ֔ר דָּ֤ם לָרֹב֙ שָׁפַ֔כְתָּ וּמִלְחָמ֥וֹת גְּדֹל֖וֹת עָשִׂ֑יתָ לֹֽא־תִבְנֶ֥ה בַ֙יִת֙ לִשְׁמִ֔י כִּ֚י דָּמִ֣ים רַבִּ֔ים שָׁפַ֥כְתָּ אַ֖רְצָה לְפָנָֽי׃
+TOK: 0:וַיְהִ֨י 1:עָלַ֤י 2:דְּבַר־ 3:יְהוָה֙ 4:לֵאמֹ֔ר 5:דָּ֤ם 6:לָרֹב֙ 7:שָׁפַ֔כְתָּ 8:וּמִלְחָמ֥וֹת 9:גְּדֹל֖וֹת 10:עָשִׂ֑יתָ 11:לֹֽא־ 12:תִבְנֶ֥ה 13:בַ֙יִת֙ 14:לִשְׁמִ֔י 15:כִּ֚י 16:דָּמִ֣ים 17:רַבִּ֔ים 18:שָׁפַ֥כְתָּ 19:אַ֖רְצָה 20:לְפָנָֽי׃
+EN: but this word of the#0 LORD came to#0 me: ‘You#0 have#0 shed#0 much#0 blood#0 and waged great wars. You#1 are not to#1 build a house for My Name because you have#1 shed#1 so much#1 blood#1 on the#1 ground before Me.
+g 0 = but + came
+g 1 = to#0 me
+g 2 = this word
+g 3 = of the LORD
+g 5 = blood#0
+g 6 = much#0
+g 7 = You#0 have shed
+g 9 = great
+g 13 = a house
+g 14 = for My Name
+g 15 = because
+g 16 = blood#1
+g 17 = so much
+g 18 = you have shed
+g 19 = on the ground
+g 20 = before Me
+g 8 = and + wars
+g 10 = waged
+g 11 12 = You#1 are not to build
+s 4 = Speech marker rendered by direct quotation.
+
+@ 22:9
+HE: הִנֵּה־בֵ֞ן נוֹלָ֣ד לָ֗ךְ ה֤וּא יִהְיֶה֙ אִ֣ישׁ מְנוּחָ֔ה וַהֲנִח֥וֹתִי ל֛וֹ מִכָּל־אוֹיְבָ֖יו מִסָּבִ֑יב כִּ֤י שְׁלֹמֹה֙ יִהְיֶ֣ה שְׁמ֔וֹ וְשָׁל֥וֹם וָשֶׁ֛קֶט אֶתֵּ֥ן עַל־יִשְׂרָאֵ֖ל בְּיָמָֽיו׃
+TOK: 0:הִנֵּה־ 1:בֵ֞ן 2:נוֹלָ֣ד 3:לָ֗ךְ 4:ה֤וּא 5:יִהְיֶה֙ 6:אִ֣ישׁ 7:מְנוּחָ֔ה 8:וַהֲנִח֥וֹתִי 9:ל֛וֹ 10:מִכָּל־ 11:אוֹיְבָ֖יו 12:מִסָּבִ֑יב 13:כִּ֤י 14:שְׁלֹמֹה֙ 15:יִהְיֶ֣ה 16:שְׁמ֔וֹ 17:וְשָׁל֥וֹם 18:וָשֶׁ֛קֶט 19:אֶתֵּ֥ן 20:עַל־ 21:יִשְׂרָאֵ֖ל 22:בְּיָמָֽיו׃
+EN: But a#0 son will#0 be#0 born to#0 you who will#1 be#1 a#1 man of rest#0. I#0 will#2 give him rest#1 from all his#0 enemies on every side; for his#1 name will#3 be#2 Solomon, and#0 I#1 will#4 grant to#1 Israel peace and#1 quiet during his#2 reign.
+g 0 = But
+g 1 = a#0 son
+g 2 = will#0 be born
+g 3 = to#0 you
+g 4 = who
+g 5 = will#1 be
+g 6 = a#1 man
+g 7 = of rest
+g 10 = from all
+g 11 = his#0 enemies
+g 12 = on every side
+g 13 = for
+g 14 = Solomon
+g 15 = will#3 be
+g 16 = his#1 name
+g 17 = peace
+g 18 = and#1 quiet
+g 19 = and#0 I will grant
+g 20 = to#1
+g 21 = Israel
+g 22 = during his reign
+g 8 = I#0 will give + rest#1
+g 9 = him
+
+@ 22:10
+HE: הֽוּא־יִבְנֶ֥ה בַ֙יִת֙ לִשְׁמִ֔י וְהוּא֙ יִהְיֶה־לִּ֣י לְבֵ֔ן וַאֲנִי־ל֖וֹ לְאָ֑ב וַהֲכִ֨ינוֹתִ֜י כִּסֵּ֧א מַלְכוּת֛וֹ עַל־יִשְׂרָאֵ֖ל עַד־עוֹלָֽם׃
+TOK: 0:הֽוּא־ 1:יִבְנֶ֥ה 2:בַ֙יִת֙ 3:לִשְׁמִ֔י 4:וְהוּא֙ 5:יִהְיֶה־ 6:לִּ֣י 7:לְבֵ֔ן 8:וַאֲנִי־ 9:ל֖וֹ 10:לְאָ֑ב 11:וַהֲכִ֨ינוֹתִ֜י 12:כִּסֵּ֧א 13:מַלְכוּת֛וֹ 14:עַל־ 15:יִשְׂרָאֵ֖ל 16:עַד־ 17:עוֹלָֽם׃
+EN: He#0 is the#0 one who will#0 build a house for My#0 Name. He#1 will#1 be#0 My#1 son, and I#0 will#2 be#1 his#0 Father. And I#1 will#3 establish the#1 throne of his#1 kingdom over Israel forever.’
+g 2 = a house
+g 3 = for My Name
+g 4 = He#1
+g 6 = My#1
+g 7 = son
+g 9 = his#0
+g 10 = Father
+g 11 = And I will establish
+g 12 = the#1 throne
+g 13 = of his kingdom
+g 14 = over
+g 15 = Israel
+g 0 = He#0 is the one
+g 1 = who will build
+g 5 = will#1 be + will#2 be // Chronicles expresses the first copula and implies the second in the parallel predicate.
+g 8 = and + I#0
+g 16 17 = forever
+
+@ 22:11
+HE: עַתָּ֣ה בְנִ֔י יְהִ֥י יְהוָ֖ה עִמָּ֑ךְ וְהִצְלַחְתָּ֗ וּבָנִ֙יתָ֙ בֵּ֚ית יְהוָ֣ה אֱלֹהֶ֔יךָ כַּאֲשֶׁ֖ר דִּבֶּ֥ר עָלֶֽיךָ׃
+TOK: 0:עַתָּ֣ה 1:בְנִ֔י 2:יְהִ֥י 3:יְהוָ֖ה 4:עִמָּ֑ךְ 5:וְהִצְלַחְתָּ֗ 6:וּבָנִ֙יתָ֙ 7:בֵּ֚ית 8:יְהוָ֣ה 9:אֱלֹהֶ֔יךָ 10:כַּאֲשֶׁ֖ר 11:דִּבֶּ֥ר 12:עָלֶֽיךָ׃
+EN: Now, my son, may#0 the#0 LORD#0 be with you#0, and may#1 you#1 succeed in building the#1 house of the#2 LORD#1 your God, as He said you#2 would.
+g 0 = Now
+g 1 = my son
+g 2 = may#0 + be
+g 3 = the#0 LORD
+g 4 = with you
+g 5 = and may you succeed
+g 6 = in building
+g 7 = the#1 house
+g 8 = of the LORD
+g 9 = your God
+g 10 = as
+g 11 = He said + would
+g 12 = you#2
+
+@ 22:12
+HE: אַ֣ךְ יִֽתֶּן־לְּךָ֤ יְהוָה֙ שֵׂ֣כֶל וּבִינָ֔ה וִֽיצַוְּךָ֖ עַל־יִשְׂרָאֵ֑ל וְלִשְׁמ֕וֹר אֶת־תּוֹרַ֖ת יְהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:אַ֣ךְ 1:יִֽתֶּן־ 2:לְּךָ֤ 3:יְהוָה֙ 4:שֵׂ֣כֶל 5:וּבִינָ֔ה 6:וִֽיצַוְּךָ֖ 7:עַל־ 8:יִשְׂרָאֵ֑ל 9:וְלִשְׁמ֕וֹר 10:אֶת־ 11:תּוֹרַ֖ת 12:יְהוָ֥ה 13:אֱלֹהֶֽיךָ׃
+EN: Above all, may#0 the#0 LORD#0 give you#0 insight and understanding when He puts you#1 in command over Israel, so that you#2 may#1 keep the#1 Law of the#2 LORD#1 your God.
+g 0 = Above all
+g 2 = you#0
+g 4 = insight
+g 5 = and understanding
+g 6 = when He puts you in command
+g 7 = over
+g 8 = Israel
+g 9 = so that you may keep
+g 11 = the#1 Law
+g 12 = of the LORD
+g 13 = your God
+g 1 = may#0 + give
+g 3 = the#0 LORD
+s 10 = Direct-object marker without separate English wording.
+
+@ 22:13
+HE: אָ֣ז תַּצְלִ֔יחַ אִם־תִּשְׁמ֗וֹר לַעֲשׂוֹת֙ אֶת־הַֽחֻקִּ֣ים וְאֶת־הַמִּשְׁפָּטִ֔ים אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֶת־מֹשֶׁ֖ה עַל־יִשְׂרָאֵ֑ל חֲזַ֣ק וֶאֱמָ֔ץ אַל־תִּירָ֖א וְאַל־תֵּחָֽת׃
+TOK: 0:אָ֣ז 1:תַּצְלִ֔יחַ 2:אִם־ 3:תִּשְׁמ֗וֹר 4:לַעֲשׂוֹת֙ 5:אֶת־ 6:הַֽחֻקִּ֣ים 7:וְאֶת־ 8:הַמִּשְׁפָּטִ֔ים 9:אֲשֶׁ֨ר 10:צִוָּ֧ה 11:יְהוָ֛ה 12:אֶת־ 13:מֹשֶׁ֖ה 14:עַל־ 15:יִשְׂרָאֵ֑ל 16:חֲזַ֣ק 17:וֶאֱמָ֔ץ 18:אַל־ 19:תִּירָ֖א 20:וְאַל־ 21:תֵּחָֽת׃
+EN: Then you#0 will succeed, if you#1 carefully follow the#0 statutes and#0 ordinances that the#1 LORD commanded Moses for Israel. Be strong and#1 courageous. Do not be afraid or discouraged.
+g 0 = Then
+g 1 = you#0 will succeed
+g 2 = if
+g 3 = you#1 carefully
+g 4 = follow
+g 6 = the#0 statutes
+g 7 = and#0
+g 8 = ordinances
+g 9 = that
+g 10 = commanded
+g 11 = the#1 LORD
+g 13 = Moses
+g 14 = for
+g 15 = Israel
+g 16 = Be strong
+g 17 = and#1 courageous
+g 18 = Do not
+g 19 = be afraid
+g 20 = or
+g 21 = discouraged
+s 5 12 = Direct-object markers without separate English wording.
+
+@ 22:14
+HE: וְהִנֵּ֨ה בְעָנְיִ֜י הֲכִינ֣וֹתִי לְבֵית־יְהוָ֗ה זָהָ֞ב כִּכָּרִ֤ים מֵֽאָה־אֶ֙לֶף֙ וְכֶ֗סֶף אֶ֤לֶף אֲלָפִים֙ כִּכָּרִ֔ים וְלַנְּחֹ֤שֶׁת וְלַבַּרְזֶל֙ אֵ֣ין מִשְׁקָ֔ל כִּ֥י לָרֹ֖ב הָיָ֑ה וְעֵצִ֤ים וַאֲבָנִים֙ הֲכִינ֔וֹתִי וַעֲלֵיהֶ֖ם תּוֹסִֽיף׃
+TOK: 0:וְהִנֵּ֨ה 1:בְעָנְיִ֜י 2:הֲכִינ֣וֹתִי 3:לְבֵית־ 4:יְהוָ֗ה 5:זָהָ֞ב 6:כִּכָּרִ֤ים 7:מֵֽאָה־ 8:אֶ֙לֶף֙ 9:וְכֶ֗סֶף 10:אֶ֤לֶף 11:אֲלָפִים֙ 12:כִּכָּרִ֔ים 13:וְלַנְּחֹ֤שֶׁת 14:וְלַבַּרְזֶל֙ 15:אֵ֣ין 16:מִשְׁקָ֔ל 17:כִּ֥י 18:לָרֹ֖ב 19:הָיָ֑ה 20:וְעֵצִ֤ים 21:וַאֲבָנִים֙ 22:הֲכִינ֔וֹתִי 23:וַעֲלֵיהֶ֖ם 24:תּוֹסִֽיף׃
+EN: Now behold, I#0 have#0 taken great#0 pains to#0 provide for the#0 house of#0 the#1 LORD—100,000#0 talents#0 of#1 gold, 1,000#1,000#2 talents#1 of#2 silver, and#0 bronze and#1 iron too great#1 to#1 be weighed. I#1 have#1 also provided timber and#2 stone, and#3 you may add to#2 them.
+g 0 = Now behold
+g 3 = for the house
+g 4 = of#0 the LORD
+g 5 = of#1 gold
+g 6 = talents#0
+g 7 8 = 100,000
+g 9 = of#2 silver
+g 10 11 = 1,000,000
+g 12 = talents#1
+g 13 = and#0 bronze
+g 14 = and#1 iron
+g 20 = timber
+g 21 = and#2 stone
+g 22 = I#1 have also provided
+g 23 = to#2 them
+g 24 = and#3 you may add
+g 1 2 = I#0 have taken great pains to provide // The reference to affliction qualifies David's preparation.
+g 15 16 17 18 19 = too great to be weighed // So abundant that there was no weighing it.
+
+@ 22:15
+HE: וְעִמְּךָ֤ לָרֹב֙ עֹשֵׂ֣י מְלָאכָ֔ה חֹצְבִ֕ים וְחָרָשֵׁ֥י אֶ֖בֶן וָעֵ֑ץ וְכָל־חָכָ֖ם בְּכָל־מְלָאכָֽה׃
+TOK: 0:וְעִמְּךָ֤ 1:לָרֹב֙ 2:עֹשֵׂ֣י 3:מְלָאכָ֔ה 4:חֹצְבִ֕ים 5:וְחָרָשֵׁ֥י 6:אֶ֖בֶן 7:וָעֵ֑ץ 8:וְכָל־ 9:חָכָ֖ם 10:בְּכָל־ 11:מְלָאכָֽה׃
+EN: You also have many workers: stonecutters, masons, carpenters, and men skilled in every kind of work—
+g 0 = You also have
+g 1 = many
+g 4 = stonecutters
+g 7 = carpenters
+g 11 = of work
+g 2 3 = workers
+g 5 6 = masons
+g 8 = and + men
+g 9 = skilled
+g 10 = in every kind
+
+@ 22:16
+HE: לַזָּהָ֥ב לַכֶּ֛סֶף וְלַנְּחֹ֥שֶׁת וְלַבַּרְזֶ֖ל אֵ֣ין מִסְפָּ֑ר ק֣וּם וַעֲשֵׂ֔ה וִיהִ֥י יְהוָ֖ה עִמָּֽךְ׃
+TOK: 0:לַזָּהָ֥ב 1:לַכֶּ֛סֶף 2:וְלַנְּחֹ֥שֶׁת 3:וְלַבַּרְזֶ֖ל 4:אֵ֣ין 5:מִסְפָּ֑ר 6:ק֣וּם 7:וַעֲשֵׂ֔ה 8:וִיהִ֥י 9:יְהוָ֖ה 10:עִמָּֽךְ׃
+EN: in gold and#0 silver, bronze and#1 iron—craftsmen beyond number. Now begin the#0 work, and#2 may the#1 LORD be with you.”
+g 0 = in gold
+g 2 = bronze
+g 3 = and#1 iron
+g 4 = beyond
+g 5 = number
+g 7 = the#0 work
+g 10 = with you
+g 1 = silver
+g 6 = begin
+g 8 = and#2 may + be
+g 9 = the#1 LORD
+t and#0 = English coordinates the first two metals independently.
+t craftsmen = English resumes the preceding description of workers.
+t Now = English adds a discourse marker at the new command.
+
+@ 22:17
+HE: וַיְצַ֤ו דָּוִיד֙ לְכָל־שָׂרֵ֣י יִשְׂרָאֵ֔ל לַעְזֹ֖ר לִשְׁלֹמֹ֥ה בְנֽוֹ׃
+TOK: 0:וַיְצַ֤ו 1:דָּוִיד֙ 2:לְכָל־ 3:שָׂרֵ֣י 4:יִשְׂרָאֵ֔ל 5:לַעְזֹ֖ר 6:לִשְׁלֹמֹ֥ה 7:בְנֽוֹ׃
+EN: Then David ordered all the leaders of Israel to help his son Solomon:
+g 0 = Then + ordered
+g 1 = David
+g 2 = all
+g 3 = the leaders
+g 4 = of Israel
+g 5 = to help
+g 6 = Solomon
+g 7 = his son
+
+@ 22:18
+HE: הֲלֹ֨א יְהוָ֤ה אֱלֹֽהֵיכֶם֙ עִמָּכֶ֔ם וְהֵנִ֥יחַ לָכֶ֖ם מִסָּבִ֑יב כִּ֣י׀ נָתַ֣ן בְּיָדִ֗י אֵ֚ת יֹשְׁבֵ֣י הָאָ֔רֶץ וְנִכְבְּשָׁ֥ה הָאָ֛רֶץ לִפְנֵ֥י יְהוָ֖ה וְלִפְנֵ֥י עַמּֽוֹ׃
+TOK: 0:הֲלֹ֨א 1:יְהוָ֤ה 2:אֱלֹֽהֵיכֶם֙ 3:עִמָּכֶ֔ם 4:וְהֵנִ֥יחַ 5:לָכֶ֖ם 6:מִסָּבִ֑יב 7:כִּ֣י׀ 8:נָתַ֣ן 9:בְּיָדִ֗י 10:אֵ֚ת 11:יֹשְׁבֵ֣י 12:הָאָ֔רֶץ 13:וְנִכְבְּשָׁ֥ה 14:הָאָ֛רֶץ 15:לִפְנֵ֥י 16:יְהוָ֖ה 17:וְלִפְנֵ֥י 18:עַמּֽוֹ׃
+EN: “Is not#0 the#0 LORD#0 your God with you#0, and#0 has#0 He#0 not#1 granted you#1 rest on every side? For He#1 has#1 given the#1 inhabitants of the#2 land#0 into my hand, and#1 the#3 land#1 has#2 been subdued before the#4 LORD#1 and#2 His people.
+g 0 = not#0
+g 1 = the#0 LORD
+g 2 = your God
+g 3 = with you
+g 6 = on every side
+g 7 = For
+g 8 = He#1 has given
+g 9 = into my hand
+g 11 = the#1 inhabitants
+g 12 = of the land
+g 13 = and#1 + has#2 been subdued
+g 14 = the#3 land
+g 15 = before
+g 16 = the#4 LORD
+g 17 = and#2
+g 18 = His people
+g 4 = and#0 has He + granted + rest
+g 5 = you#1
+s 10 = Direct-object marker without separate English wording.
+t Is = English supplies a finite copula in the opening question.
+t not#1 = English repeats the question's negation in its second coordinated clause.
+
+@ 22:19
+HE: עַתָּ֗ה תְּנ֤וּ לְבַבְכֶם֙ וְנַפְשְׁכֶ֔ם לִדְר֖וֹשׁ לַיהוָ֣ה אֱלֹהֵיכֶ֑ם וְק֗וּמוּ וּבְנוּ֙ אֶת־מִקְדַּשׁ֙ יְהוָ֣ה הָֽאֱלֹהִ֔ים לְהָבִ֞יא אֶת־אֲר֣וֹן בְּרִית־יְהוָ֗ה וּכְלֵי֙ קֹ֣דֶשׁ הָֽאֱלֹהִ֔ים לַבַּ֖יִת הַנִּבְנֶ֥ה לְשֵׁם־יְהוָֽה׃
+TOK: 0:עַתָּ֗ה 1:תְּנ֤וּ 2:לְבַבְכֶם֙ 3:וְנַפְשְׁכֶ֔ם 4:לִדְר֖וֹשׁ 5:לַיהוָ֣ה 6:אֱלֹהֵיכֶ֑ם 7:וְק֗וּמוּ 8:וּבְנוּ֙ 9:אֶת־ 10:מִקְדַּשׁ֙ 11:יְהוָ֣ה 12:הָֽאֱלֹהִ֔ים 13:לְהָבִ֞יא 14:אֶת־ 15:אֲר֣וֹן 16:בְּרִית־ 17:יְהוָ֗ה 18:וּכְלֵי֙ 19:קֹ֣דֶשׁ 20:הָֽאֱלֹהִ֔ים 21:לַבַּ֖יִת 22:הַנִּבְנֶ֥ה 23:לְשֵׁם־ 24:יְהוָֽה׃
+EN: Now set your#0 heart and#0 soul to seek the#0 LORD#0 your#1 God#0. Get started building the#1 sanctuary of#0 the#2 LORD#1 God#1, so that#0 you may bring the#3 ark of#1 the#4 covenant of#2 the#5 LORD#2 and#1 the#6 holy articles of#3 God#2 into the#7 temple that#1 will be built for the#8 Name of#4 the#9 LORD#3.”
+g 0 = Now
+g 1 = set
+g 2 = your#0 heart
+g 3 = and#0 soul
+g 4 = to seek
+g 5 = the#0 LORD
+g 6 = your#1 God
+g 8 = building
+g 10 = the#1 sanctuary
+g 11 = of#0 the LORD
+g 12 = God#1
+g 13 = so that you may bring
+g 15 = the#3 ark
+g 16 = of#1 the covenant
+g 17 = of#2 the LORD
+g 18 = and#1 + articles
+g 19 = the#6 holy
+g 20 = of#3 God
+g 21 = into the temple
+g 22 = that#1 will be built
+g 23 = for the Name
+g 24 = of#4 the LORD
+g 7 = Get started
+s 9 14 = Direct-object markers without separate English wording.

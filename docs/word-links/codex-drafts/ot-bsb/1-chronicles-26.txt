@@ -1,0 +1,566 @@
+# Old Testament BSB review: 1 Chronicles 26
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 26:1
+HE: לְמַחְלְק֖וֹת לְשֹׁעֲרִ֑ים לַקָּרְחִ֕ים מְשֶֽׁלֶמְיָ֥הוּ בֶן־קֹרֵ֖א מִן־בְּנֵ֥י אָסָֽף׃
+TOK: 0:לְמַחְלְק֖וֹת 1:לְשֹׁעֲרִ֑ים 2:לַקָּרְחִ֕ים 3:מְשֶֽׁלֶמְיָ֥הוּ 4:בֶן־ 5:קֹרֵ֖א 6:מִן־ 7:בְּנֵ֥י 8:אָסָֽף׃
+EN: These were the#0 divisions of#0 the#1 gatekeepers:  From the#2 Korahites: Meshelemiah son of#1 Kore, one of#2 the#3 sons of#3 Asaph.
+g 1 = of#0 the gatekeepers
+g 2 = From the Korahites
+g 3 = Meshelemiah
+g 4 = son
+g 5 = of#1 Kore
+g 7 = the#3 sons
+g 8 = of#3 Asaph
+g 0 = the#0 divisions
+g 6 = of#2
+t These were = BSB supplies the introductory subject and copula
+t one = BSB supplies the numeric subject for the partitive
+
+@ 26:2
+HE: וְלִמְשֶֽׁלֶמְיָ֖הוּ בָּנִ֑ים זְכַרְיָ֤הוּ הַבְּכוֹר֙ יְדִֽיעֲאֵ֣ל הַשֵּׁנִ֔י זְבַדְיָ֙הוּ֙ הַשְּׁלִישִׁ֔י יַתְנִיאֵ֖ל הָרְבִיעִֽי׃
+TOK: 0:וְלִמְשֶֽׁלֶמְיָ֖הוּ 1:בָּנִ֑ים 2:זְכַרְיָ֤הוּ 3:הַבְּכוֹר֙ 4:יְדִֽיעֲאֵ֣ל 5:הַשֵּׁנִ֔י 6:זְבַדְיָ֙הוּ֙ 7:הַשְּׁלִישִׁ֔י 8:יַתְנִיאֵ֖ל 9:הָרְבִיעִֽי׃
+EN: Meshelemiah had sons: Zechariah the#0 firstborn, Jediael the#1 second, Zebadiah the#2 third, Jathniel the#3 fourth,
+g 2 = Zechariah
+g 3 = the#0 firstborn
+g 4 = Jediael
+g 5 = the#1 second
+g 6 = Zebadiah
+g 7 = the#2 third
+g 8 = Jathniel
+g 9 = the#3 fourth
+g 0 = Meshelemiah had
+g 1 = sons
+
+@ 26:3
+HE: עֵילָ֤ם הַחֲמִישִׁי֙ יְהוֹחָנָ֣ן הַשִּׁשִּׁ֔י אֶלְיְהוֹעֵינַ֖י הַשְּׁבִיעִֽי׃
+TOK: 0:עֵילָ֤ם 1:הַחֲמִישִׁי֙ 2:יְהוֹחָנָ֣ן 3:הַשִּׁשִּׁ֔י 4:אֶלְיְהוֹעֵינַ֖י 5:הַשְּׁבִיעִֽי׃
+EN: Elam the#0 fifth, Jehohanan the#1 sixth, and Eliehoenai the#2 seventh.
+g 0 = Elam
+g 1 = the#0 fifth
+g 2 = Jehohanan
+g 3 = the#1 sixth
+g 5 = the#2 seventh
+g 4 = Eliehoenai
+t and = English closes the list with a conjunction
+
+@ 26:4
+HE: וּלְעֹבֵ֥ד אֱדֹ֖ם בָּנִ֑ים שְׁמַֽעְיָ֤ה הַבְּכוֹר֙ יְהוֹזָבָ֣ד הַשֵּׁנִ֔י יוֹאָ֤ח הַשְּׁלִשִׁי֙ וְשָׂכָ֣ר הָרְבִיעִ֔י וּנְתַנְאֵ֖ל הַחֲמִישִֽׁי׃
+TOK: 0:וּלְעֹבֵ֥ד 1:אֱדֹ֖ם 2:בָּנִ֑ים 3:שְׁמַֽעְיָ֤ה 4:הַבְּכוֹר֙ 5:יְהוֹזָבָ֣ד 6:הַשֵּׁנִ֔י 7:יוֹאָ֤ח 8:הַשְּׁלִשִׁי֙ 9:וְשָׂכָ֣ר 10:הָרְבִיעִ֔י 11:וּנְתַנְאֵ֖ל 12:הַחֲמִישִֽׁי׃
+EN: And Obed-edom also had sons: Shemaiah the#0 firstborn, Jehozabad the#1 second, Joah the#2 third, Sachar the#3 fourth, Nethanel the#4 fifth,
+g 3 = Shemaiah
+g 4 = the#0 firstborn
+g 5 = Jehozabad
+g 6 = the#1 second
+g 7 = Joah
+g 8 = the#2 third
+g 9 = Sachar
+g 10 = the#3 fourth
+g 11 = Nethanel
+g 12 = the#4 fifth
+g 0 1 = And Obed-edom + had
+g 2 = sons
+t also = BSB emphasizes the second clan of gatekeepers
+
+@ 26:5
+HE: עַמִּיאֵ֤ל הַשִּׁשִּׁי֙ יִשָׂשכָ֣ר הַשְּׁבִיעִ֔י פְּעֻלְּתַ֖י הַשְּׁמִינִ֑י כִּ֥י בֵרֲכ֖וֹ אֱלֹהִֽים׃
+TOK: 0:עַמִּיאֵ֤ל 1:הַשִּׁשִּׁי֙ 2:יִשָׂשכָ֣ר 3:הַשְּׁבִיעִ֔י 4:פְּעֻלְּתַ֖י 5:הַשְּׁמִינִ֑י 6:כִּ֥י 7:בֵרֲכ֖וֹ 8:אֱלֹהִֽים׃
+EN: Ammiel the#0 sixth, Issachar the#1 seventh, and Peullethai the#2 eighth. For God had blessed Obed-edom.
+g 0 = Ammiel
+g 1 = the#0 sixth
+g 2 = Issachar
+g 3 = the#1 seventh
+g 5 = the#2 eighth
+g 6 = For
+g 7 = had blessed
+g 8 = God
+g 4 = Peullethai
+t and = English closes the list with a conjunction
+t Obed-edom = BSB names the referent of the object suffix
+
+@ 26:6
+HE: וְלִֽשְׁמַֽעְיָ֤ה בְנוֹ֙ נוֹלַ֣ד בָּנִ֔ים הַמִּמְשָׁלִ֖ים לְבֵ֣ית אֲבִיהֶ֑ם כִּֽי־גִבּ֥וֹרֵי חַ֖יִל הֵֽמָּה׃
+TOK: 0:וְלִֽשְׁמַֽעְיָ֤ה 1:בְנוֹ֙ 2:נוֹלַ֣ד 3:בָּנִ֔ים 4:הַמִּמְשָׁלִ֖ים 5:לְבֵ֣ית 6:אֲבִיהֶ֑ם 7:כִּֽי־ 8:גִבּ֥וֹרֵי 9:חַ֖יִל 10:הֵֽמָּה׃
+EN: Also to his son Shemaiah were#0 born sons who ruled over their families because they were#1 strong, capable men.
+g 2 = were#0 born
+g 3 = sons
+g 4 = who ruled
+g 7 = because
+g 10 = they
+g 0 = Also to + Shemaiah
+g 1 = his son
+g 5 6 = over their families
+g 8 9 = strong, capable men
+t were#1 = supplied copula before the description of the men
+
+@ 26:7
+HE: בְּנֵ֣י שְׁמַֽעְיָ֗ה עָ֠תְנִי וּרְפָאֵ֨ל וְעוֹבֵ֧ד אֶלְזָבָ֛ד אֶחָ֖יו בְּנֵי־חָ֑יִל אֱלִיה֖וּ וּסְמַכְיָֽהוּ׃
+TOK: 0:בְּנֵ֣י 1:שְׁמַֽעְיָ֗ה 2:עָ֠תְנִי 3:וּרְפָאֵ֨ל 4:וְעוֹבֵ֧ד 5:אֶלְזָבָ֛ד 6:אֶחָ֖יו 7:בְּנֵי־ 8:חָ֑יִל 9:אֱלִיה֖וּ 10:וּסְמַכְיָֽהוּ׃
+EN: Shemaiah’s sons were#0 Othni, Rephael, Obed, and#0 Elzabad; his brothers were#1 Elihu and#1 Semachiah, also capable men.
+g 0 = sons
+g 1 = Shemaiah’s
+g 2 = Othni
+g 3 = Rephael
+g 4 = Obed
+g 6 = his brothers
+g 7 = men
+g 9 = Elihu
+g 10 = and#1 Semachiah
+g 5 = Elzabad
+g 8 = capable
+t and#0 = BSB supplies the last conjunction in the first list
+t also = BSB emphasizes the shared description
+t were#0 = supplied copula before the sons
+t were#1 = supplied copula before the brothers
+
+@ 26:8
+HE: כָּל־אֵ֜לֶּה מִבְּנֵ֣י׀ עֹבֵ֣ד אֱדֹ֗ם הֵ֤מָּה וּבְנֵיהֶם֙ וַאֲחֵיהֶ֔ם אִֽישׁ־חַ֥יִל בַּכֹּ֖חַ לַעֲבֹדָ֑ה שִׁשִּׁ֥ים וּשְׁנַ֖יִם לְעֹבֵ֥ד אֱדֹֽם׃
+TOK: 0:כָּל־ 1:אֵ֜לֶּה 2:מִבְּנֵ֣י׀ 3:עֹבֵ֣ד 4:אֱדֹ֗ם 5:הֵ֤מָּה 6:וּבְנֵיהֶם֙ 7:וַאֲחֵיהֶ֔ם 8:אִֽישׁ־ 9:חַ֥יִל 10:בַּכֹּ֖חַ 11:לַעֲבֹדָ֑ה 12:שִׁשִּׁ֥ים 13:וּשְׁנַ֖יִם 14:לְעֹבֵ֥ד 15:אֱדֹֽם׃
+EN: All these were#0 descendants of Obed#0-edom#0; they and#0 their sons and#1 brothers were#1 capable men with strength to do the work—62 in all from Obed#1-edom#1.
+g 0 = All
+g 1 = these
+g 2 = descendants
+g 3 4 = of Obed-edom
+g 5 = they
+g 6 = and#0 their sons
+g 7 = and#1 brothers
+g 8 = men
+g 9 = capable
+g 10 = with strength
+g 11 = to do the work
+g 12 13 = 62
+g 14 15 = from Obed-edom
+t in all = BSB makes the scope of the count explicit
+t were#0 = supplied copula before the descent statement
+t were#1 = supplied copula before the capability statement
+
+@ 26:9
+HE: וְלִמְשֶֽׁלֶמְיָ֗הוּ בָּנִ֧ים וְאַחִ֛ים בְּנֵי־חָ֖יִל שְׁמוֹנָ֥ה עָשָֽׂר׃
+TOK: 0:וְלִמְשֶֽׁלֶמְיָ֗הוּ 1:בָּנִ֧ים 2:וְאַחִ֛ים 3:בְּנֵי־ 4:חָ֖יִל 5:שְׁמוֹנָ֥ה 6:עָשָֽׂר׃
+EN: Meshelemiah also had sons and brothers who were capable men—18 in all.
+g 2 = and brothers
+g 3 = men
+g 5 6 = 18
+g 0 = Meshelemiah + had
+g 1 = sons
+g 4 = capable
+t also = BSB connects this clan to the preceding group
+t who were = BSB recasts the nominal description as a relative clause
+t in all = BSB makes the scope of the count explicit
+
+@ 26:10
+HE: וּלְחֹסָ֥ה מִן־בְּנֵי־מְרָרִ֖י בָּנִ֑ים שִׁמְרִ֤י הָרֹאשׁ֙ כִּ֣י לֹא־הָיָ֣ה בְכ֔וֹר וַיְשִׂימֵ֥הוּ אָבִ֖יהוּ לְרֹֽאשׁ׃
+TOK: 0:וּלְחֹסָ֥ה 1:מִן־ 2:בְּנֵי־ 3:מְרָרִ֖י 4:בָּנִ֑ים 5:שִׁמְרִ֤י 6:הָרֹאשׁ֙ 7:כִּ֣י 8:לֹא־ 9:הָיָ֣ה 10:בְכ֔וֹר 11:וַיְשִׂימֵ֥הוּ 12:אָבִ֖יהוּ 13:לְרֹֽאשׁ׃
+EN: Hosah the#0 Merarite also had#0 sons: Shimri the#1 first#0 (although he was not the#2 firstborn, his father had#1 appointed him as the#3 first#1),
+g 5 = Shimri
+g 6 = the#1 first
+g 7 = although
+g 8 = not
+g 9 = he was
+g 10 = the#2 firstborn
+g 11 = had#1 appointed him
+g 12 = his father
+g 13 = as the first
+g 0 = Hosah + had#0
+g 1 2 3 = the#0 Merarite
+g 4 = sons
+t also = BSB connects this clan to the preceding families
+
+@ 26:11
+HE: חִלְקִיָּ֤הוּ הַשֵּׁנִי֙ טְבַלְיָ֣הוּ הַשְּׁלִשִׁ֔י זְכַרְיָ֖הוּ הָרְבִעִ֑י כָּל־בָּנִ֧ים וְאַחִ֛ים לְחֹסָ֖ה שְׁלֹשָׁ֥ה עָשָֽׂר׃
+TOK: 0:חִלְקִיָּ֤הוּ 1:הַשֵּׁנִי֙ 2:טְבַלְיָ֣הוּ 3:הַשְּׁלִשִׁ֔י 4:זְכַרְיָ֖הוּ 5:הָרְבִעִ֑י 6:כָּל־ 7:בָּנִ֧ים 8:וְאַחִ֛ים 9:לְחֹסָ֖ה 10:שְׁלֹשָׁ֥ה 11:עָשָֽׂר׃
+EN: Hilkiah the#0 second, Tebaliah the#1 third, and#0 Zechariah the#2 fourth. The sons and#1 brothers of Hosah numbered 13 in all.
+g 0 = Hilkiah
+g 1 = the#0 second
+g 2 = Tebaliah
+g 3 = the#1 third
+g 5 = the#2 fourth
+g 6 = in all
+g 7 = The sons
+g 8 = and#1 brothers
+g 9 = of Hosah
+g 10 11 = 13
+g 4 = Zechariah
+t and#0 = BSB closes the name list
+t numbered = BSB adds a counting verb to the nominal clause
+
+@ 26:12
+HE: לְ֠אֵלֶּה מַחְלְק֨וֹת הַשֹּֽׁעֲרִ֜ים לְרָאשֵׁ֧י הַגְּבָרִ֛ים מִשְׁמָר֖וֹת לְעֻמַּ֣ת אֲחֵיהֶ֑ם לְשָׁרֵ֖ת בְּבֵ֥ית יְהוָֽה׃
+TOK: 0:לְ֠אֵלֶּה 1:מַחְלְק֨וֹת 2:הַשֹּֽׁעֲרִ֜ים 3:לְרָאשֵׁ֧י 4:הַגְּבָרִ֛ים 5:מִשְׁמָר֖וֹת 6:לְעֻמַּ֣ת 7:אֲחֵיהֶ֑ם 8:לְשָׁרֵ֖ת 9:בְּבֵ֥ית 10:יְהוָֽה׃
+EN: These divisions of#0 the#0 gatekeepers, through their#0 chief men, had duties for ministering in the#1 house of#1 the#2 LORD, just as their#1 brothers did.
+g 0 = These
+g 1 = divisions
+g 2 = of#0 the gatekeepers
+g 3 = through their chief
+g 4 = men
+g 5 = had duties
+g 6 = just as
+g 8 = for ministering
+g 9 = in the house
+g 10 = of#1 the LORD
+g 7 = their#1 brothers
+t did = BSB supplies a substitute verb for the implied comparison
+
+@ 26:13
+HE: וַיַּפִּ֨ילוּ גוֹרָל֜וֹת כַּקָּטֹ֧ן כַּגָּד֛וֹל לְבֵ֥ית אֲבוֹתָ֖ם לְשַׁ֥עַר וָשָֽׁעַר׃
+TOK: 0:וַיַּפִּ֨ילוּ 1:גוֹרָל֜וֹת 2:כַּקָּטֹ֧ן 3:כַּגָּד֛וֹל 4:לְבֵ֥ית 5:אֲבוֹתָ֖ם 6:לְשַׁ֥עַר 7:וָשָֽׁעַר׃
+EN: They cast lots for each gate, according to their families, young and old alike.
+g 0 = They cast
+g 1 = lots
+g 2 = young
+g 6 7 = for each gate
+g 3 = old alike
+g 4 5 = according to their families
+t and = BSB coordinates the two contrasting age groups
+
+@ 26:14
+HE: וַיִּפֹּ֧ל הַגּוֹרָ֛ל מִזְרָ֖חָה לְשֶֽׁלֶמְיָ֑הוּ וּזְכַרְיָ֨הוּ בְנ֜וֹ יוֹעֵ֣ץ׀ בְּשֶׂ֗כֶל הִפִּ֙ילוּ֙ גּֽוֹרָל֔וֹת וַיֵּצֵ֥א גוֹרָל֖וֹ צָפֽוֹנָה׃
+TOK: 0:וַיִּפֹּ֧ל 1:הַגּוֹרָ֛ל 2:מִזְרָ֖חָה 3:לְשֶֽׁלֶמְיָ֑הוּ 4:וּזְכַרְיָ֨הוּ 5:בְנ֜וֹ 6:יוֹעֵ֣ץ׀ 7:בְּשֶׂ֗כֶל 8:הִפִּ֙ילוּ֙ 9:גּֽוֹרָל֔וֹת 10:וַיֵּצֵ֥א 11:גוֹרָל֖וֹ 12:צָפֽוֹנָה׃
+EN: The lot#0 for#0 the#0 East Gate#0 fell#0 to#0 Shelemiah.   Then lots were cast for#1 his son Zechariah, a wise counselor, and the#1 lot#1 for#2 the#2 North Gate#1 fell#1 to#1 him.
+g 0 = fell#0
+g 1 = The lot
+g 2 = for#0 the East Gate
+g 3 = to#0 Shelemiah
+g 4 = Then + Zechariah
+g 5 = for#1 his son
+g 6 = counselor
+g 7 = a wise
+g 8 = were cast
+g 9 = lots
+g 10 = and + fell#1 to him
+g 11 = the#1 lot
+g 12 = for#2 the North Gate
+
+@ 26:15
+HE: לְעֹבֵ֥ד אֱדֹ֖ם נֶ֑גְבָּה וּלְבָנָ֖יו בֵּ֥ית הָאֲסֻפִּֽים׃
+TOK: 0:לְעֹבֵ֥ד 1:אֱדֹ֖ם 2:נֶ֑גְבָּה 3:וּלְבָנָ֖יו 4:בֵּ֥ית 5:הָאֲסֻפִּֽים׃
+EN: The lot#0 for#0 the#0 South Gate fell to#0 Obed-edom, and the#1 lot#1 for#1 the#2 storehouses to#1 his sons.
+g 3 = and + to#1 his sons
+g 0 1 = to#0 Obed-edom
+g 2 = for#0 the South Gate
+g 4 5 = for#1 the storehouses
+t The lot = BSB supplies the subject from the context
+t fell = BSB supplies the verb from the context
+t the#1 lot = BSB supplies the subject for the second allocation
+
+@ 26:16
+HE: לְשֻׁפִּ֤ים וּלְחֹסָה֙ לַֽמַּעֲרָ֔ב עִ֚ם שַׁ֣עַר שַׁלֶּ֔כֶת בַּֽמְסִלָּ֖ה הָעוֹלָ֑ה מִשְׁמָ֖ר לְעֻמַּ֥ת מִשְׁמָֽר׃
+TOK: 0:לְשֻׁפִּ֤ים 1:וּלְחֹסָה֙ 2:לַֽמַּעֲרָ֔ב 3:עִ֚ם 4:שַׁ֣עַר 5:שַׁלֶּ֔כֶת 6:בַּֽמְסִלָּ֖ה 7:הָעוֹלָ֑ה 8:מִשְׁמָ֖ר 9:לְעֻמַּ֥ת 10:מִשְׁמָֽר׃
+EN: The lots for the#0 West Gate#0 and#0 the#1 Shallecheth Gate#1 on the#2 ascending highway fell to Shuppim and#1 Hosah.   There were guards stationed at every watch.
+g 1 = and#1 Hosah
+g 2 = for the West Gate
+g 3 = and#0
+g 4 = Gate#1
+g 5 = the#1 Shallecheth
+g 9 = stationed
+g 10 = at every watch
+g 0 = to Shuppim
+g 6 = on the + highway
+g 7 = ascending
+g 8 = guards
+t The lots = BSB supplies the subject for the allocation
+t fell = BSB supplies the verb for the allocation
+t There were = BSB introduces the guard assignments with an existential clause
+
+@ 26:17
+HE: לַמִּזְרָח֮ הַלְוִיִּ֣ם שִׁשָּׁה֒ לַצָּפ֤וֹנָה לַיּוֹם֙ אַרְבָּעָ֔ה לַנֶּ֥גְבָּה לַיּ֖וֹם אַרְבָּעָ֑ה וְלָאֲסֻפִּ֖ים שְׁנַ֥יִם שְׁנָֽיִם׃
+TOK: 0:לַמִּזְרָח֮ 1:הַלְוִיִּ֣ם 2:שִׁשָּׁה֒ 3:לַצָּפ֤וֹנָה 4:לַיּוֹם֙ 5:אַרְבָּעָ֔ה 6:לַנֶּ֥גְבָּה 7:לַיּ֖וֹם 8:אַרְבָּעָ֑ה 9:וְלָאֲסֻפִּ֖ים 10:שְׁנַ֥יִם 11:שְׁנָֽיִם׃
+EN: Each day there were six Levites on#0 the#0 east, four#0 on#1 the#1 north, four#1 on#2 the#2 south, and two pairs at the#3 storehouse.
+g 0 = on#0 the east
+g 1 = Levites
+g 3 = on#1 the north
+g 4 = Each day
+g 5 = four#0
+g 6 = on#2 the south
+g 8 = four#1
+g 9 = and + at the storehouse
+g 10 11 = two pairs
+g 2 = six
+s 7 = the second per-day qualifier is implicit after Each day
+t there were = BSB supplies an existential clause for the six Levites
+
+@ 26:18
+HE: לַפַּרְבָּ֖ר לַֽמַּעֲרָ֑ב אַרְבָּעָה֙ לַֽמְסִלָּ֔ה שְׁנַ֖יִם לַפַּרְבָּֽר׃
+TOK: 0:לַפַּרְבָּ֖ר 1:לַֽמַּעֲרָ֑ב 2:אַרְבָּעָה֙ 3:לַֽמְסִלָּ֔ה 4:שְׁנַ֖יִם 5:לַפַּרְבָּֽר׃
+EN: As for the#0 court#0 on the#1 west, there were four at#0 the#2 highway and two at#1 the#3 court#1.
+g 0 = As for the court
+g 1 = on the west
+g 3 = at#0 the highway
+g 5 = at#1 the court
+g 2 = four
+g 4 = two
+t there were = BSB supplies an existential clause
+t and = BSB supplies the second duty conjunction
+
+@ 26:19
+HE: אֵ֗לֶּה מַחְלְקוֹת֙ הַשֹּׁ֣עֲרִ֔ים לִבְנֵ֥י הַקָּרְחִ֖י וְלִבְנֵ֥י מְרָרִֽי׃
+TOK: 0:אֵ֗לֶּה 1:מַחְלְקוֹת֙ 2:הַשֹּׁ֣עֲרִ֔ים 3:לִבְנֵ֥י 4:הַקָּרְחִ֖י 5:וְלִבְנֵ֥י 6:מְרָרִֽי׃
+EN: These were#0 the#0 divisions of#0 the#1 gatekeepers who were#1 descendants of#1 Korah and Merari.
+g 0 = These
+g 1 = the#0 divisions
+g 2 = of#0 the gatekeepers
+g 4 = of#1 Korah
+g 6 = Merari
+g 3 = descendants
+g 5 = and
+t were#0 = supplied copula before the division description
+t who were = BSB recasts the descent as a relative clause
+
+@ 26:20
+HE: וְֽהַלְוִיִּ֑ם אֲחִיָּ֗ה עַל־אֽוֹצְרוֹת֙ בֵּ֣ית הָאֱלֹהִ֔ים וּלְאֹֽצְר֖וֹת הַקֳּדָשִֽׁים׃
+TOK: 0:וְֽהַלְוִיִּ֑ם 1:אֲחִיָּ֗ה 2:עַל־ 3:אֽוֹצְרוֹת֙ 4:בֵּ֣ית 5:הָאֱלֹהִ֔ים 6:וּלְאֹֽצְר֖וֹת 7:הַקֳּדָשִֽׁים׃
+EN: Now their fellow Levites were in charge of#0 the#0 treasuries#0 of#1 the#1 house of#2 God and the#2 treasuries#1 of#3 the#3 dedicated things.
+g 2 = in charge of
+g 3 = the#0 treasuries
+g 4 = of#1 the house
+g 5 = of#2 God
+g 6 = and the treasuries
+g 7 = of#3 the dedicated things
+g 0 = Now + Levites
+s 1 = variant place 1chr-26-20: written Ahijah is replaced in BSB
+t their fellow = variant place 1chr-26-20: BSB follows the Greek reading their brothers
+t were = supplied copula before the treasurers' duty
+
+@ 26:21
+HE: בְּנֵ֣י לַ֠עְדָּן בְּנֵ֨י הַגֵּרְשֻׁנִּ֜י לְלַעְדָּ֗ן רָאשֵׁ֧י הָאָב֛וֹת לְלַעְדָּ֥ן הַגֵּרְשֻׁנִּ֖י יְחִיאֵלִֽי׃
+TOK: 0:בְּנֵ֣י 1:לַ֠עְדָּן 2:בְּנֵ֨י 3:הַגֵּרְשֻׁנִּ֜י 4:לְלַעְדָּ֗ן 5:רָאשֵׁ֧י 6:הָאָב֛וֹת 7:לְלַעְדָּ֥ן 8:הַגֵּרְשֻׁנִּ֖י 9:יְחִיאֵלִֽי׃
+EN: From the#0 descendants of#0 Ladan#0, who were#0 Gershonites through Ladan#1 and heads of#1 the#1 families of#2 Ladan#2 the#2 Gershonite, were#1 Jehieli,
+g 0 = From the descendants
+g 1 = of#0 Ladan
+g 3 = Gershonites
+g 4 = through Ladan
+g 6 = of#1 the families
+g 7 = of#2 Ladan
+g 8 = the#2 Gershonite
+g 9 = Jehieli
+s 2 = Hebrew repeats descendants in the second descent clause
+g 5 = heads
+t who were = BSB recasts the second descent phrase as a relative
+t were#1 = supplied copula before the name
+t and = BSB coordinates the lineage and family rank
+
+@ 26:22
+HE: בְּנֵ֖י יְחִֽיאֵלִ֑י זֵתָם֙ וְיוֹאֵ֣ל אָחִ֔יו עַל־אֹצְר֖וֹת בֵּ֥ית יְהוָֽה׃
+TOK: 0:בְּנֵ֖י 1:יְחִֽיאֵלִ֑י 2:זֵתָם֙ 3:וְיוֹאֵ֣ל 4:אָחִ֔יו 5:עַל־ 6:אֹצְר֖וֹת 7:בֵּ֥ית 8:יְהוָֽה׃
+EN: the#0 sons of#0 Jehieli, Zetham, and his brother Joel. They were in charge of#1 the#1 treasuries of#2 the#2 house of#3 the#3 LORD.
+g 0 = the#0 sons
+g 1 = of#0 Jehieli
+g 2 = Zetham
+g 3 = and + Joel
+g 4 = his brother
+g 6 = the#1 treasuries
+g 7 = of#2 the house
+g 8 = of#3 the LORD
+g 5 = in charge of
+t They were = BSB supplies the subject and copula for the resumed duty clause
+
+@ 26:23
+HE: לַֽעַמְרָמִי֙ לַיִּצְהָרִ֔י לַֽחֶבְרוֹנִ֖י לָֽעָזִּיאֵלִֽי׃
+TOK: 0:לַֽעַמְרָמִי֙ 1:לַיִּצְהָרִ֔י 2:לַֽחֶבְרוֹנִ֖י 3:לָֽעָזִּיאֵלִֽי׃
+EN: From the#0 Amramites, the#1 Izharites, the#2 Hebronites, and the#3 Uzzielites:
+g 0 = From the Amramites
+g 1 = the#1 Izharites
+g 2 = the#2 Hebronites
+g 3 = the#3 Uzzielites
+t and = BSB closes the clan list with a conjunction
+
+@ 26:24
+HE: וּשְׁבֻאֵל֙ בֶּן־גֵּרְשׁ֣וֹם בֶּן־מֹשֶׁ֔ה נָגִ֖יד עַל־הָאֹצָרֽוֹת׃
+TOK: 0:וּשְׁבֻאֵל֙ 1:בֶּן־ 2:גֵּרְשׁ֣וֹם 3:בֶּן־ 4:מֹשֶׁ֔ה 5:נָגִ֖יד 6:עַל־ 7:הָאֹצָרֽוֹת׃
+EN: Shebuel, a descendant of#0 Gershom son of#1 Moses, was the#0 officer in charge of#2 the#1 treasuries.
+g 0 = Shebuel
+g 1 = a descendant
+g 2 = of#0 Gershom
+g 5 = the#0 officer
+g 6 = in charge of
+g 7 = the#1 treasuries
+g 3 = son
+g 4 = of#1 Moses
+t was = supplied copula before the rank
+
+@ 26:25
+HE: וְאֶחָ֖יו לֶֽאֱלִיעֶ֑זֶר רְחַבְיָ֨הוּ בְנ֜וֹ וִֽישַׁעְיָ֤הוּ בְנוֹ֙ וְיֹרָ֣ם בְּנ֔וֹ וְזִכְרִ֥י בְנ֖וֹ ושלמות בְּנֽוֹ׃
+TOK: 0:וְאֶחָ֖יו 1:לֶֽאֱלִיעֶ֑זֶר 2:רְחַבְיָ֨הוּ 3:בְנ֜וֹ 4:וִֽישַׁעְיָ֤הוּ 5:בְנוֹ֙ 6:וְיֹרָ֣ם 7:בְּנ֔וֹ 8:וְזִכְרִ֥י 9:בְנ֖וֹ 10:ושלמות 11:בְּנֽוֹ׃
+EN: His relatives through Eliezer included Rehabiah his#0 son#0, Jeshaiah his#1 son#1, Joram his#2 son#2, Zichri his#3 son#3, and Shelomith his#4 son#4.
+g 0 = His relatives
+g 1 = through Eliezer
+g 2 = Rehabiah
+g 3 = his#0 son
+g 4 = Jeshaiah
+g 5 = his#1 son
+g 6 = Joram
+g 7 = his#2 son
+g 8 = Zichri
+g 9 = his#3 son
+g 11 = his#4 son
+g 10 = and Shelomith // written name Shelomoth, read Shelomith
+t included = BSB supplies a verb before the genealogy
+
+@ 26:26
+HE: ה֧וּא שְׁלֹמ֣וֹת וְאֶחָ֗יו עַ֣ל כָּל־אֹצְר֤וֹת הַקֳּדָשִׁים֙ אֲשֶׁ֨ר הִקְדִּ֜ישׁ דָּוִ֣יד הַמֶּ֗לֶךְ וְרָאשֵׁ֧י הָאָב֛וֹת לְשָׂרֵֽי־הָאֲלָפִ֥ים וְהַמֵּא֖וֹת וְשָׂרֵ֥י הַצָּבָֽא׃
+TOK: 0:ה֧וּא 1:שְׁלֹמ֣וֹת 2:וְאֶחָ֗יו 3:עַ֣ל 4:כָּל־ 5:אֹצְר֤וֹת 6:הַקֳּדָשִׁים֙ 7:אֲשֶׁ֨ר 8:הִקְדִּ֜ישׁ 9:דָּוִ֣יד 10:הַמֶּ֗לֶךְ 11:וְרָאשֵׁ֧י 12:הָאָב֛וֹת 13:לְשָׂרֵֽי־ 14:הָאֲלָפִ֥ים 15:וְהַמֵּא֖וֹת 16:וְשָׂרֵ֥י 17:הַצָּבָֽא׃
+EN: This Shelomith and#0 his brothers were#0 in charge of#0 all the#0 treasuries for the#1 things dedicated by#0 King David, by#1 the#2 heads of#1 families who were#1 the#3 commanders#0 of#2 thousands and#1 of#3 hundreds, and#2 by#2 the#4 army commanders#1.
+g 0 = This
+g 1 = Shelomith
+g 2 = and#0 his brothers
+g 4 = all
+g 5 = the#0 treasuries
+g 8 = dedicated
+g 9 = David
+g 11 = by#1 the heads
+g 12 = of#1 families
+g 14 = of#2 thousands
+g 15 = and#1 of hundreds
+g 3 = in charge of
+g 6 = for the things
+s 7 = relative marker implicit in the recast participle
+g 10 = by#0 King
+g 13 = the#3 commanders
+g 16 = and#2 by + commanders#1
+g 17 = the#4 army
+t were#0 = BSB supplies a copula for the duty
+t who were = BSB makes the commanders an explanatory clause
+
+@ 26:27
+HE: מִן־הַמִּלְחָמ֥וֹת וּמִן־הַשָּׁלָ֖ל הִקְדִּ֑ישׁוּ לְחַזֵּ֖ק לְבֵ֥ית יְהוָֽה׃
+TOK: 0:מִן־ 1:הַמִּלְחָמ֥וֹת 2:וּמִן־ 3:הַשָּׁלָ֖ל 4:הִקְדִּ֑ישׁוּ 5:לְחַזֵּ֖ק 6:לְבֵ֥ית 7:יְהוָֽה׃
+EN: They had dedicated some of#0 the#0 plunder from their battles to the#1 repair of#1 the#2 house of#2 the#3 LORD.
+g 3 = the#0 plunder
+g 4 = They had dedicated
+g 5 = to the repair
+g 6 = of#1 the house
+g 7 = of#2 the LORD
+g 0 = from
+g 1 = battles
+g 2 = some of
+t their = BSB supplies a possessive identifying the people involved in the battles
+
+@ 26:28
+HE: וְכֹ֨ל הַֽהִקְדִּ֜ישׁ שְׁמוּאֵ֤ל הָרֹאֶה֙ וְשָׁא֣וּל בֶּן־קִ֔ישׁ וְאַבְנֵ֣ר בֶּן־נֵ֔ר וְיוֹאָ֖ב בֶּן־צְרוּיָ֑ה כֹּ֚ל הַמַּקְדִּ֔ישׁ עַ֥ל יַד־שְׁלֹמִ֖ית וְאֶחָֽיו׃
+TOK: 0:וְכֹ֨ל 1:הַֽהִקְדִּ֜ישׁ 2:שְׁמוּאֵ֤ל 3:הָרֹאֶה֙ 4:וְשָׁא֣וּל 5:בֶּן־ 6:קִ֔ישׁ 7:וְאַבְנֵ֣ר 8:בֶּן־ 9:נֵ֔ר 10:וְיוֹאָ֖ב 11:בֶּן־ 12:צְרוּיָ֑ה 13:כֹּ֚ל 14:הַמַּקְדִּ֔ישׁ 15:עַ֥ל 16:יַד־ 17:שְׁלֹמִ֖ית 18:וְאֶחָֽיו׃
+EN: Everything that#0 had been dedicated#0 by Samuel the#0 seer, Saul son#0 of#0 Kish, Abner son#1 of#1 Ner, and#0 Joab son#2 of#2 Zeruiah, along with everything else that#1 was#0 dedicated#1, was#1 under the#1 care of#3 Shelomith and#1 his brothers.
+g 0 = Everything
+g 1 = that#0 had been dedicated
+g 2 = by Samuel
+g 3 = the#0 seer
+g 4 = Saul
+g 5 = son#0
+g 6 = of#0 Kish
+g 7 = Abner
+g 8 = son#1
+g 9 = of#1 Ner
+g 10 = and#0 Joab
+g 11 = son#2
+g 12 = of#2 Zeruiah
+g 14 = that#1 was dedicated
+g 16 = the#1 care
+g 17 = of#3 Shelomith
+g 18 = and#1 his brothers
+g 13 = everything
+g 15 = under
+t along with = BSB adds a connection to the first list
+t else = BSB distinguishes the unlisted dedicated things
+t was#1 = BSB supplies the copula before the duty
+
+@ 26:29
+HE: לַיִּצְהָרִ֞י כְּנַנְיָ֣הוּ וּבָנָ֗יו לַמְּלָאכָ֤ה הַחִֽיצוֹנָה֙ עַל־יִשְׂרָאֵ֔ל לְשֹׁטְרִ֖ים וּלְשֹׁפְטִֽים׃
+TOK: 0:לַיִּצְהָרִ֞י 1:כְּנַנְיָ֣הוּ 2:וּבָנָ֗יו 3:לַמְּלָאכָ֤ה 4:הַחִֽיצוֹנָה֙ 5:עַל־ 6:יִשְׂרָאֵ֔ל 7:לְשֹׁטְרִ֖ים 8:וּלְשֹׁפְטִֽים׃
+EN: From the#0 Izharites, Chenaniah and#0 his sons had the#1 outside duties as officers and#1 judges over Israel.
+g 0 = From the Izharites
+g 1 = Chenaniah
+g 2 = and#0 his sons
+g 3 = duties
+g 5 = over
+g 6 = Israel
+g 7 = as officers
+g 8 = and#1 judges
+g 4 = outside
+t had the = BSB supplies an ownership construction before the duties
+
+@ 26:30
+HE: לַֽחֶבְרוֹנִ֡י חֲשַׁבְיָהוּ֩ וְאֶחָ֨יו בְּנֵי־חַ֜יִל אֶ֣לֶף וּשְׁבַע־מֵא֗וֹת עַ֚ל פְּקֻדַּ֣ת יִשְׂרָאֵ֔ל מֵעֵ֥בֶר לַיַּרְדֵּ֖ן מַעְרָ֑בָה לְכֹל֙ מְלֶ֣אכֶת יְהוָ֔ה וְלַעֲבֹדַ֖ת הַמֶּֽלֶךְ׃
+TOK: 0:לַֽחֶבְרוֹנִ֡י 1:חֲשַׁבְיָהוּ֩ 2:וְאֶחָ֨יו 3:בְּנֵי־ 4:חַ֜יִל 5:אֶ֣לֶף 6:וּשְׁבַע־ 7:מֵא֗וֹת 8:עַ֚ל 9:פְּקֻדַּ֣ת 10:יִשְׂרָאֵ֔ל 11:מֵעֵ֥בֶר 12:לַיַּרְדֵּ֖ן 13:מַעְרָ֑בָה 14:לְכֹל֙ 15:מְלֶ֣אכֶת 16:יְהוָ֔ה 17:וְלַעֲבֹדַ֖ת 18:הַמֶּֽלֶךְ׃
+EN: From the#0 Hebronites, Hashabiah and#0 his relatives, 1,700 capable men, had charge of#0 the#1 affairs of#1 Israel west of#2 the#2 Jordan for#0 all the#3 work of#3 the#4 LORD and#1 for#1 the#5 service of#4 the#6 king.
+g 0 = From the Hebronites
+g 1 = Hashabiah
+g 2 = and#0 his relatives
+g 3 = men
+g 4 = capable
+g 10 = of#1 Israel
+g 13 = west
+g 14 = for#0 all
+g 15 = the#3 work
+g 16 = of#3 the LORD
+g 17 = and#1 for the service
+g 18 = of#4 the king
+g 5 6 7 = 1,700
+g 8 = had charge of
+g 9 = the#1 affairs
+g 11 = of#2
+g 12 = the#2 Jordan
+
+@ 26:31
+HE: לַֽחֶבְרוֹנִי֙ יְרִיָּ֣ה הָרֹ֔אשׁ לַֽחֶבְרוֹנִ֥י לְתֹלְדֹתָ֖יו לְאָב֑וֹת בִּשְׁנַ֨ת הָֽאַרְבָּעִ֜ים לְמַלְכ֤וּת דָּוִיד֙ נִדְרָ֔שׁוּ וַיִּמָּצֵ֥א בָהֶ֛ם גִּבּ֥וֹרֵי חַ֖יִל בְּיַעְזֵ֥יר גִּלְעָֽד׃
+TOK: 0:לַֽחֶבְרוֹנִי֙ 1:יְרִיָּ֣ה 2:הָרֹ֔אשׁ 3:לַֽחֶבְרוֹנִ֥י 4:לְתֹלְדֹתָ֖יו 5:לְאָב֑וֹת 6:בִּשְׁנַ֨ת 7:הָֽאַרְבָּעִ֜ים 8:לְמַלְכ֤וּת 9:דָּוִיד֙ 10:נִדְרָ֔שׁוּ 11:וַיִּמָּצֵ֥א 12:בָהֶ֛ם 13:גִּבּ֥וֹרֵי 14:חַ֖יִל 15:בְּיַעְזֵ֥יר 16:גִּלְעָֽד׃
+EN: As for the#0 Hebronites#0, Jerijah was the#1 chief of#0 the#2 Hebronites#1, according to the#3 genealogies of#1 his ancestors. In the#4 fortieth year of#2 David’s reign the#5 records were#0 searched, and strong, capable men were#1 found among the#6 Hebronites#2 at Jazer in Gilead.
+g 0 = As for the Hebronites
+g 1 = Jerijah
+g 2 = the#1 chief
+g 3 = of#0 the Hebronites
+g 4 = according to the genealogies
+g 5 = of#1 his ancestors
+g 6 = In + year
+g 7 = the#4 fortieth
+g 8 = reign
+g 9 = of#2 David’s
+g 10 = were#0 searched
+g 14 = capable men
+g 15 = at Jazer
+g 16 = in Gilead
+g 11 = and + were#1 found
+g 12 = among
+g 13 = strong
+t was = supplied copula before the chieftain's rank
+t the#5 records = BSB supplies the object of the search
+t the#6 Hebronites = BSB expands the pronoun to the clan name
+
+@ 26:32
+HE: וְאֶחָ֣יו בְּנֵי־חַ֗יִל אַלְפַּ֛יִם וּשְׁבַ֥ע מֵא֖וֹת רָאשֵׁ֣י הָאָב֑וֹת וַיַּפְקִידֵ֞ם דָּוִ֣יד הַמֶּ֗לֶךְ עַל־הָראוּבֵנִ֤י וְהַגָּדִי֙ וַחֲצִי֙ שֵׁ֣בֶט הַֽמְנַשִּׁ֔י לְכָל־דְּבַ֥ר הָאֱלֹהִ֖ים וּדְבַ֥ר הַמֶּֽלֶךְ׃
+TOK: 0:וְאֶחָ֣יו 1:בְּנֵי־ 2:חַ֗יִל 3:אַלְפַּ֛יִם 4:וּשְׁבַ֥ע 5:מֵא֖וֹת 6:רָאשֵׁ֣י 7:הָאָב֑וֹת 8:וַיַּפְקִידֵ֞ם 9:דָּוִ֣יד 10:הַמֶּ֗לֶךְ 11:עַל־ 12:הָראוּבֵנִ֤י 13:וְהַגָּדִי֙ 14:וַחֲצִי֙ 15:שֵׁ֣בֶט 16:הַֽמְנַשִּׁ֔י 17:לְכָל־ 18:דְּבַ֥ר 19:הָאֱלֹהִ֖ים 20:וּדְבַ֥ר 21:הַמֶּֽלֶךְ׃
+EN: Among Jerijah’s relatives there were#0 2,700 capable men who were#1 heads of#0 families. King David appointed them over the#0 Reubenites, the#1 Gadites, and#0 the#2 half-tribe of#1 Manasseh for every matter pertaining to#0 God and#1 to#1 the#3 affairs of#2 the#4 king.
+g 1 = men
+g 2 = capable
+g 7 = of#0 families
+g 8 = appointed them
+g 9 = David
+g 10 = King
+g 11 = over
+g 12 = the#0 Reubenites
+g 13 = the#1 Gadites
+g 16 = of#1 Manasseh
+g 17 = for every
+g 18 = matter
+g 21 = of#2 the king
+g 0 = relatives
+g 3 4 5 = 2,700
+g 6 = heads
+g 14 15 = and#0 the half-tribe
+g 19 = God
+g 20 = and#1 + the#3 affairs
+t Among Jerijah’s = BSB supplies a partitive frame and expands the suffix to the chief's name
+t there were = BSB supplies the clause for the total
+t who were = BSB recasts the family rank as a relative clause
+t pertaining to = BSB expands the first construct relationship
+t to#1 = BSB repeats the relationship before the king's affairs

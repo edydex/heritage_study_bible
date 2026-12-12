@@ -1,0 +1,579 @@
+# Old Testament BSB review: Leviticus 20
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 20:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit after said.
+
+@ 20:2
+HE: וְאֶל־בְּנֵ֣י יִשְׂרָאֵל֘ תֹּאמַר֒ אִ֣ישׁ אִישׁ֩ מִבְּנֵ֨י יִשְׂרָאֵ֜ל וּמִן־הַגֵּ֣ר׀ הַגָּ֣ר בְּיִשְׂרָאֵ֗ל אֲשֶׁ֨ר יִתֵּ֧ן מִזַּרְע֛וֹ לַמֹּ֖לֶךְ מ֣וֹת יוּמָ֑ת עַ֥ם הָאָ֖רֶץ יִרְגְּמֻ֥הוּ בָאָֽבֶן׃
+TOK: 0:וְאֶל־ 1:בְּנֵ֣י 2:יִשְׂרָאֵל֘ 3:תֹּאמַר֒ 4:אִ֣ישׁ 5:אִישׁ֩ 6:מִבְּנֵ֨י 7:יִשְׂרָאֵ֜ל 8:וּמִן־ 9:הַגֵּ֣ר׀ 10:הַגָּ֣ר 11:בְּיִשְׂרָאֵ֗ל 12:אֲשֶׁ֨ר 13:יִתֵּ֧ן 14:מִזַּרְע֛וֹ 15:לַמֹּ֖לֶךְ 16:מ֣וֹת 17:יוּמָ֑ת 18:עַ֥ם 19:הָאָ֖רֶץ 20:יִרְגְּמֻ֥הוּ 21:בָאָֽבֶן׃
+EN: “Tell the#0 Israelites, ‘Any Israelite or foreigner living in Israel who gives any of#0 his children to#0 Molech must be put to#1 death. The people of#1 the#1 land are to#2 stone him.
+g 1 2 = the#0 Israelites
+g 3 = Tell
+g 4 5 = Any
+g 6 7 = Israelite
+g 8 = or
+g 9 = foreigner
+g 10 = living
+g 11 = in Israel
+g 12 = who
+g 13 = gives
+g 14 = any of his children
+g 15 = to#0 Molech
+g 16 17 = must be put to death
+g 18 = The people
+g 19 = of#1 the land
+g 20 = are to stone him
+s 0 = English tell directly takes the addressed people.
+s 21 = BSB conveys the stone in the verb without stating the instrument separately.
+
+@ 20:3
+HE: וַאֲנִ֞י אֶתֵּ֤ן אֶת־פָּנַי֙ בָּאִ֣ישׁ הַה֔וּא וְהִכְרַתִּ֥י אֹת֖וֹ מִקֶּ֣רֶב עַמּ֑וֹ כִּ֤י מִזַּרְעוֹ֙ נָתַ֣ן לַמֹּ֔לֶךְ לְמַ֗עַן טַמֵּא֙ אֶת־מִקְדָּשִׁ֔י וּלְחַלֵּ֖ל אֶת־שֵׁ֥ם קָדְשִֽׁי׃
+TOK: 0:וַאֲנִ֞י 1:אֶתֵּ֤ן 2:אֶת־ 3:פָּנַי֙ 4:בָּאִ֣ישׁ 5:הַה֔וּא 6:וְהִכְרַתִּ֥י 7:אֹת֖וֹ 8:מִקֶּ֣רֶב 9:עַמּ֑וֹ 10:כִּ֤י 11:מִזַּרְעוֹ֙ 12:נָתַ֣ן 13:לַמֹּ֔לֶךְ 14:לְמַ֗עַן 15:טַמֵּא֙ 16:אֶת־ 17:מִקְדָּשִׁ֔י 18:וּלְחַלֵּ֖ל 19:אֶת־ 20:שֵׁ֥ם 21:קָדְשִֽׁי׃
+EN: And I will set My#0 face against that man and#0 cut him off from his#0 people, because by giving his#1 offspring to Molech, he has defiled My#1 sanctuary and#1 profaned My#2 holy name.
+g 0 = And I
+g 1 = will set
+g 3 = My#0 face
+g 4 = against + man
+g 5 = that
+g 6 = and#0 cut + off
+g 7 = him
+g 8 = from
+g 9 = his#0 people
+g 10 = because
+g 11 = his#1 offspring
+g 12 = by giving
+g 13 = to Molech
+g 15 = he has defiled
+g 17 = My#1 sanctuary
+g 18 = and#1 profaned
+g 20 = name
+g 21 = My#2 holy
+s 2 16 19 = The object markers have no English counterpart.
+s 14 = BSB recasts the stated purpose as a consequence of giving.
+
+@ 20:4
+HE: וְאִ֡ם הַעְלֵ֣ם יַעְלִימֽוּ֩ עַ֨ם הָאָ֜רֶץ אֶת־עֵֽינֵיהֶם֙ מִן־הָאִ֣ישׁ הַה֔וּא בְּתִתּ֥וֹ מִזַּרְע֖וֹ לַמֹּ֑לֶךְ לְבִלְתִּ֖י הָמִ֥ית אֹתֽוֹ׃
+TOK: 0:וְאִ֡ם 1:הַעְלֵ֣ם 2:יַעְלִימֽוּ֩ 3:עַ֨ם 4:הָאָ֜רֶץ 5:אֶת־ 6:עֵֽינֵיהֶם֙ 7:מִן־ 8:הָאִ֣ישׁ 9:הַה֔וּא 10:בְּתִתּ֥וֹ 11:מִזַּרְע֖וֹ 12:לַמֹּ֑לֶךְ 13:לְבִלְתִּ֖י 14:הָמִ֥ית 15:אֹתֽוֹ׃
+EN: And if the#0 people of#0 the#1 land ever hide their eyes and fail to#0 put to#1 death the#2 man who gives one of#1 his children to#2 Molech,
+g 0 = And if
+g 1 2 = ever hide
+g 3 = the#0 people
+g 4 = of#0 the land
+g 6 = their eyes
+g 8 = the#2 man
+g 9 = who
+g 10 = gives
+g 11 = one of his children
+g 12 = to#2 Molech
+g 13 = and fail
+g 14 = to#0 put to death
+s 5 = The object marker has no English counterpart.
+s 7 = The direction of hiding the eyes is implicit in the man's identification.
+s 15 = English gives the man as the object without repeating the pronoun.
+
+@ 20:5
+HE: וְשַׂמְתִּ֨י אֲנִ֧י אֶת־פָּנַ֛י בָּאִ֥ישׁ הַה֖וּא וּבְמִשְׁפַּחְתּ֑וֹ וְהִכְרַתִּ֨י אֹת֜וֹ וְאֵ֣ת׀ כָּל־הַזֹּנִ֣ים אַחֲרָ֗יו לִזְנ֛וֹת אַחֲרֵ֥י הַמֹּ֖לֶךְ מִקֶּ֥רֶב עַמָּֽם׃
+TOK: 0:וְשַׂמְתִּ֨י 1:אֲנִ֧י 2:אֶת־ 3:פָּנַ֛י 4:בָּאִ֥ישׁ 5:הַה֖וּא 6:וּבְמִשְׁפַּחְתּ֑וֹ 7:וְהִכְרַתִּ֨י 8:אֹת֜וֹ 9:וְאֵ֣ת׀ 10:כָּל־ 11:הַזֹּנִ֣ים 12:אַחֲרָ֗יו 13:לִזְנ֛וֹת 14:אַחֲרֵ֥י 15:הַמֹּ֖לֶךְ 16:מִקֶּ֥רֶב 17:עַמָּֽם׃
+EN: then I will set My face against that man and#0 his family and#1 cut off from among their people both him#0 and#2 all who follow him#1 in prostituting themselves with Molech.
+g 0 = then + will set
+g 1 = I
+g 3 = My face
+g 4 = against + man
+g 5 = that
+g 6 = and#0 his family
+g 7 = and#1 cut off
+g 8 = him#0
+g 9 = and#2
+g 10 = all
+g 11 = who + in prostituting themselves
+g 12 = follow him
+g 14 = with
+g 15 = Molech
+g 16 = from among
+g 17 = their people
+s 2 = The object marker has no English counterpart.
+s 13 = BSB gives the repeated action of prostituting themselves once.
+t both = English explicitly turns the two groups into a pair.
+
+@ 20:6
+HE: וְהַנֶּ֗פֶשׁ אֲשֶׁ֨ר תִּפְנֶ֤ה אֶל־הָֽאֹבֹת֙ וְאֶל־הַיִּדְּעֹנִ֔ים לִזְנ֖וֹת אַחֲרֵיהֶ֑ם וְנָתַתִּ֤י אֶת־פָּנַי֙ בַּנֶּ֣פֶשׁ הַהִ֔וא וְהִכְרַתִּ֥י אֹת֖וֹ מִקֶּ֥רֶב עַמּֽוֹ׃
+TOK: 0:וְהַנֶּ֗פֶשׁ 1:אֲשֶׁ֨ר 2:תִּפְנֶ֤ה 3:אֶל־ 4:הָֽאֹבֹת֙ 5:וְאֶל־ 6:הַיִּדְּעֹנִ֔ים 7:לִזְנ֖וֹת 8:אַחֲרֵיהֶ֑ם 9:וְנָתַתִּ֤י 10:אֶת־ 11:פָּנַי֙ 12:בַּנֶּ֣פֶשׁ 13:הַהִ֔וא 14:וְהִכְרַתִּ֥י 15:אֹת֖וֹ 16:מִקֶּ֥רֶב 17:עַמּֽוֹ׃
+EN: Whoever turns to#0 mediums or spiritists to#1 prostitute himself with them, I will also set My face against that person and cut him off from his people.
+g 0 1 = Whoever
+g 2 = turns
+g 3 = to#0
+g 4 = mediums
+g 5 = or
+g 6 = spiritists
+g 7 = to#1 prostitute himself
+g 8 = with them
+g 9 = I will also set
+g 11 = My face
+g 12 = against + person
+g 13 = that
+g 14 = and cut + off
+g 15 = him
+g 16 = from
+g 17 = his people
+s 10 = The object marker has no English counterpart.
+
+@ 20:7
+HE: וְהִ֨תְקַדִּשְׁתֶּ֔ם וִהְיִיתֶ֖ם קְדֹשִׁ֑ים כִּ֛י אֲנִ֥י יְהוָ֖ה אֱלֹהֵיכֶֽם׃
+TOK: 0:וְהִ֨תְקַדִּשְׁתֶּ֔ם 1:וִהְיִיתֶ֖ם 2:קְדֹשִׁ֑ים 3:כִּ֛י 4:אֲנִ֥י 5:יְהוָ֖ה 6:אֱלֹהֵיכֶֽם׃
+EN: Consecrate yourselves, therefore, and be holy, because I am the LORD your God.
+g 0 = Consecrate yourselves + therefore
+g 1 = and be
+g 2 = holy
+g 3 = because
+g 4 = I
+g 5 = the LORD
+g 6 = your God
+t am = Supplied copula in the LORD's self-identification.
+
+@ 20:8
+HE: וּשְׁמַרְתֶּם֙ אֶת־חֻקֹּתַ֔י וַעֲשִׂיתֶ֖ם אֹתָ֑ם אֲנִ֥י יְהוָ֖ה מְקַדִּשְׁכֶֽם׃
+TOK: 0:וּשְׁמַרְתֶּם֙ 1:אֶת־ 2:חֻקֹּתַ֔י 3:וַעֲשִׂיתֶ֖ם 4:אֹתָ֑ם 5:אֲנִ֥י 6:יְהוָ֖ה 7:מְקַדִּשְׁכֶֽם׃
+EN: And you#0 shall keep My statutes and practice them. I am the LORD who sanctifies you#1.
+g 0 = And you shall keep
+g 2 = My statutes
+g 3 = and practice
+g 4 = them
+g 5 = I
+g 6 = the LORD
+g 7 = who sanctifies you
+s 1 = The object marker has no English counterpart.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 20:9
+HE: כִּֽי־אִ֣ישׁ אִ֗ישׁ אֲשֶׁ֨ר יְקַלֵּ֧ל אֶת־אָבִ֛יו וְאֶת־אִמּ֖וֹ מ֣וֹת יוּמָ֑ת אָבִ֧יו וְאִמּ֛וֹ קִלֵּ֖ל דָּמָ֥יו בּֽוֹ׃
+TOK: 0:כִּֽי־ 1:אִ֣ישׁ 2:אִ֗ישׁ 3:אֲשֶׁ֨ר 4:יְקַלֵּ֧ל 5:אֶת־ 6:אָבִ֛יו 7:וְאֶת־ 8:אִמּ֖וֹ 9:מ֣וֹת 10:יוּמָ֑ת 11:אָבִ֧יו 12:וְאִמּ֛וֹ 13:קִלֵּ֖ל 14:דָּמָ֥יו 15:בּֽוֹ׃
+EN: If anyone curses his#0 father#0 or#0 mother#0, he must be#0 put to death. He has cursed his#1 father#1 or#1 mother#1; his#2 blood shall be#1 upon him.
+g 0 = If
+g 1 2 = anyone
+g 4 = curses
+g 6 = his#0 father
+g 7 = or#0
+g 8 = mother#0
+g 9 10 = he must be put to death
+g 11 = his#1 father
+g 12 = or#1 mother
+g 13 = He has cursed
+g 14 = his#2 blood
+g 15 = upon him
+s 3 = The conditional subject in English does not repeat the Hebrew relative marker.
+s 5 = The object marker has no English counterpart.
+t shall be = Supplied copula in the liability formula.
+
+@ 20:10
+HE: וְאִ֗ישׁ אֲשֶׁ֤ר יִנְאַף֙ אֶת־אֵ֣שֶׁת אִ֔ישׁ אֲשֶׁ֥ר יִנְאַ֖ף אֶת־אֵ֣שֶׁת רֵעֵ֑הוּ מֽוֹת־יוּמַ֥ת הַנֹּאֵ֖ף וְהַנֹּאָֽפֶת׃
+TOK: 0:וְאִ֗ישׁ 1:אֲשֶׁ֤ר 2:יִנְאַף֙ 3:אֶת־ 4:אֵ֣שֶׁת 5:אִ֔ישׁ 6:אֲשֶׁ֥ר 7:יִנְאַ֖ף 8:אֶת־ 9:אֵ֣שֶׁת 10:רֵעֵ֑הוּ 11:מֽוֹת־ 12:יוּמַ֥ת 13:הַנֹּאֵ֖ף 14:וְהַנֹּאָֽפֶת׃
+EN: If a man commits adultery with#0 another man’s wife#0—with#1 the#0 wife#1 of his neighbor—both the#1 adulterer and the#2 adulteress must surely be put to death.
+g 0 = a man
+g 2 = commits adultery
+g 3 = with#0
+g 4 = wife#0
+g 5 = man’s
+g 8 = with#1
+g 9 = the#0 wife
+g 10 = of his neighbor
+g 11 12 = must surely be put to death
+g 13 = the#1 adulterer
+g 14 = and the adulteress
+s 1 6 = BSB gives the conditional subject and its relation to the first adultery verb without repeating the relative markers.
+s 7 = BSB keeps the second with phrase and gives commits adultery once.
+t If = English makes the original relative construction a condition.
+t another = English explicitly distinguishes the woman's husband.
+t both = English introduces the paired offenders.
+
+@ 20:11
+HE: וְאִ֗ישׁ אֲשֶׁ֤ר יִשְׁכַּב֙ אֶת־אֵ֣שֶׁת אָבִ֔יו עֶרְוַ֥ת אָבִ֖יו גִּלָּ֑ה מֽוֹת־יוּמְת֥וּ שְׁנֵיהֶ֖ם דְּמֵיהֶ֥ם בָּֽם׃
+TOK: 0:וְאִ֗ישׁ 1:אֲשֶׁ֤ר 2:יִשְׁכַּב֙ 3:אֶת־ 4:אֵ֣שֶׁת 5:אָבִ֔יו 6:עֶרְוַ֥ת 7:אָבִ֖יו 8:גִּלָּ֑ה 9:מֽוֹת־ 10:יוּמְת֥וּ 11:שְׁנֵיהֶ֖ם 12:דְּמֵיהֶ֥ם 13:בָּֽם׃
+EN: If a man lies with his#0 father’s#0 wife, he has uncovered his#1 father’s#1 nakedness. Both must surely be put to death; their blood is upon them.
+g 0 = a man
+g 2 = lies
+g 3 = with
+g 4 = wife
+g 5 = his#0 father’s
+g 6 = nakedness
+g 7 = his#1 father’s
+g 8 = he has uncovered
+g 9 10 = must surely be put to death
+g 11 = Both
+g 12 = their blood
+g 13 = upon them
+s 1 = BSB replaces the relative marker with the conditional construction.
+t If = English makes the original relative construction a condition.
+t is = Supplied copula in the liability formula.
+
+@ 20:12
+HE: וְאִ֗ישׁ אֲשֶׁ֤ר יִשְׁכַּב֙ אֶת־כַּלָּת֔וֹ מ֥וֹת יוּמְת֖וּ שְׁנֵיהֶ֑ם תֶּ֥בֶל עָשׂ֖וּ דְּמֵיהֶ֥ם בָּֽם׃
+TOK: 0:וְאִ֗ישׁ 1:אֲשֶׁ֤ר 2:יִשְׁכַּב֙ 3:אֶת־ 4:כַּלָּת֔וֹ 5:מ֥וֹת 6:יוּמְת֖וּ 7:שְׁנֵיהֶ֑ם 8:תֶּ֥בֶל 9:עָשׂ֖וּ 10:דְּמֵיהֶ֥ם 11:בָּֽם׃
+EN: If a man lies with his daughter-in-law, both must surely be put to death. They have acted perversely; their blood is upon them.
+g 0 = a man
+g 2 = lies
+g 3 = with
+g 4 = his daughter-in-law
+g 5 6 = must surely be put to death
+g 7 = both
+g 8 = perversely
+g 9 = They have acted
+g 10 = their blood
+g 11 = upon them
+s 1 = BSB replaces the relative marker with the conditional construction.
+t If = English makes the original relative construction a condition.
+t is = Supplied copula in the liability formula.
+
+@ 20:13
+HE: וְאִ֗ישׁ אֲשֶׁ֨ר יִשְׁכַּ֤ב אֶת־זָכָר֙ מִשְׁכְּבֵ֣י אִשָּׁ֔ה תּוֹעֵבָ֥ה עָשׂ֖וּ שְׁנֵיהֶ֑ם מ֥וֹת יוּמָ֖תוּ דְּמֵיהֶ֥ם בָּֽם׃
+TOK: 0:וְאִ֗ישׁ 1:אֲשֶׁ֨ר 2:יִשְׁכַּ֤ב 3:אֶת־ 4:זָכָר֙ 5:מִשְׁכְּבֵ֣י 6:אִשָּׁ֔ה 7:תּוֹעֵבָ֥ה 8:עָשׂ֖וּ 9:שְׁנֵיהֶ֑ם 10:מ֥וֹת 11:יוּמָ֖תוּ 12:דְּמֵיהֶ֥ם 13:בָּֽם׃
+EN: If a#0 man#0 lies with#0 a#1 man#1 as with#1 a#2 woman, they have both committed an abomination. They must surely be put to death; their blood is upon them.
+g 0 = a#0 man
+g 2 = lies
+g 3 = with#0
+g 4 = a#1 man
+g 5 = as with
+g 6 = a#2 woman
+g 7 = an abomination
+g 8 = they have + committed
+g 9 = both
+g 10 11 = They must surely be put to death
+g 12 = their blood
+g 13 = upon them
+s 1 = BSB replaces the relative marker with the conditional construction.
+t If = English makes the original relative construction a condition.
+t is = Supplied copula in the liability formula.
+
+@ 20:14
+HE: וְאִ֗ישׁ אֲשֶׁ֨ר יִקַּ֧ח אֶת־אִשָּׁ֛ה וְאֶת־אִמָּ֖הּ זִמָּ֣ה הִ֑וא בָּאֵ֞שׁ יִשְׂרְפ֤וּ אֹתוֹ֙ וְאֶתְהֶ֔ן וְלֹא־תִהְיֶ֥ה זִמָּ֖ה בְּתוֹכְכֶֽם׃
+TOK: 0:וְאִ֗ישׁ 1:אֲשֶׁ֨ר 2:יִקַּ֧ח 3:אֶת־ 4:אִשָּׁ֛ה 5:וְאֶת־ 6:אִמָּ֖הּ 7:זִמָּ֣ה 8:הִ֑וא 9:בָּאֵ֞שׁ 10:יִשְׂרְפ֤וּ 11:אֹתוֹ֙ 12:וְאֶתְהֶ֔ן 13:וְלֹא־ 14:תִהְיֶ֥ה 15:זִמָּ֖ה 16:בְּתוֹכְכֶֽם׃
+EN: If a#0 man marries both a#1 woman and#0 her mother, it is depraved. Both he and#1 they must be#0 burned in the fire, so that there will be#1 no depravity among you.
+g 0 = a#0 man
+g 2 = marries
+g 4 = a#1 woman
+g 5 = and#0
+g 6 = her mother
+g 7 = depraved
+g 8 = it
+g 9 = in the fire
+g 10 = must be burned
+g 11 = he
+g 12 = and#1 they
+g 13 = so that + no
+g 14 = there will be
+g 15 = depravity
+g 16 = among you
+s 1 = BSB replaces the relative marker with the conditional construction.
+s 3 = The object marker has no English counterpart.
+t If = English makes the original relative construction a condition.
+t both = English makes the scope of the marriage explicit.
+t Both = English makes the inclusion of both parties explicit.
+t is = Supplied copula where the independent pronoun renders it.
+
+@ 20:15
+HE: וְאִ֗ישׁ אֲשֶׁ֨ר יִתֵּ֧ן שְׁכָבְתּ֛וֹ בִּבְהֵמָ֖ה מ֣וֹת יוּמָ֑ת וְאֶת־הַבְּהֵמָ֖ה תַּהֲרֹֽגוּ׃
+TOK: 0:וְאִ֗ישׁ 1:אֲשֶׁ֨ר 2:יִתֵּ֧ן 3:שְׁכָבְתּ֛וֹ 4:בִּבְהֵמָ֖ה 5:מ֣וֹת 6:יוּמָ֑ת 7:וְאֶת־ 8:הַבְּהֵמָ֖ה 9:תַּהֲרֹֽגוּ׃
+EN: If a man lies carnally with an animal#0, he must be put to#0 death. And you are also to#1 kill the animal#1.
+g 0 = a man
+g 2 = lies
+g 3 = carnally
+g 4 = with an animal
+g 5 6 = he must be put to death
+g 7 = And + also
+g 8 = the animal
+g 9 = you are + to#1 kill
+s 1 = BSB replaces the relative marker with the conditional construction.
+t If = English makes the original relative construction a condition.
+
+@ 20:16
+HE: וְאִשָּׁ֗ה אֲשֶׁ֨ר תִּקְרַ֤ב אֶל־כָּל־בְּהֵמָה֙ לְרִבְעָ֣ה אֹתָ֔הּ וְהָרַגְתָּ֥ אֶת־הָאִשָּׁ֖ה וְאֶת־הַבְּהֵמָ֑ה מ֥וֹת יוּמָ֖תוּ דְּמֵיהֶ֥ם בָּֽם׃
+TOK: 0:וְאִשָּׁ֗ה 1:אֲשֶׁ֨ר 2:תִּקְרַ֤ב 3:אֶל־ 4:כָּל־ 5:בְּהֵמָה֙ 6:לְרִבְעָ֣ה 7:אֹתָ֔הּ 8:וְהָרַגְתָּ֥ 9:אֶת־ 10:הָאִשָּׁ֖ה 11:וְאֶת־ 12:הַבְּהֵמָ֑ה 13:מ֥וֹת 14:יוּמָ֖תוּ 15:דְּמֵיהֶ֥ם 16:בָּֽם׃
+EN: If a woman#0 approaches any animal#0 to#0 mate with it, you must#0 kill both the#0 woman#1 and the#1 animal#1. They must#1 surely be put to#1 death; their blood is upon them.
+g 0 = a woman
+g 2 = approaches
+g 4 = any
+g 5 = animal#0
+g 6 = to#0 mate
+g 7 = with it
+g 8 = you must kill
+g 10 = the#0 woman
+g 11 = and
+g 12 = the#1 animal
+g 13 14 = They must surely be put to death
+g 15 = their blood
+g 16 = upon them
+s 1 = BSB replaces the relative marker with the conditional construction.
+s 3 = The destination preposition is implicit after English approaches.
+s 9 = The object marker has no English counterpart.
+t If = English makes the original relative construction a condition.
+t both = English makes the paired scope explicit.
+t is = Supplied copula in the liability formula.
+
+@ 20:17
+HE: וְאִ֣ישׁ אֲשֶׁר־יִקַּ֣ח אֶת־אֲחֹת֡וֹ בַּת־אָבִ֣יו א֣וֹ בַת־אִ֠מּוֹ וְרָאָ֨ה אֶת־עֶרְוָתָ֜הּ וְהִֽיא־תִרְאֶ֤ה אֶת־עֶרְוָתוֹ֙ חֶ֣סֶד ה֔וּא וְנִ֨כְרְת֔וּ לְעֵינֵ֖י בְּנֵ֣י עַמָּ֑ם עֶרְוַ֧ת אֲחֹת֛וֹ גִּלָּ֖ה עֲוֺנ֥וֹ יִשָּֽׂא׃
+TOK: 0:וְאִ֣ישׁ 1:אֲשֶׁר־ 2:יִקַּ֣ח 3:אֶת־ 4:אֲחֹת֡וֹ 5:בַּת־ 6:אָבִ֣יו 7:א֣וֹ 8:בַת־ 9:אִ֠מּוֹ 10:וְרָאָ֨ה 11:אֶת־ 12:עֶרְוָתָ֜הּ 13:וְהִֽיא־ 14:תִרְאֶ֤ה 15:אֶת־ 16:עֶרְוָתוֹ֙ 17:חֶ֣סֶד 18:ה֔וּא 19:וְנִ֨כְרְת֔וּ 20:לְעֵינֵ֖י 21:בְּנֵ֣י 22:עַמָּ֑ם 23:עֶרְוַ֧ת 24:אֲחֹת֛וֹ 25:גִּלָּ֖ה 26:עֲוֺנ֥וֹ 27:יִשָּֽׂא׃
+EN: If a#0 man marries his#0 sister#0, whether the#0 daughter of#0 his#1 father or of#1 his#2 mother, and they have sexual relations, it is a#1 disgrace. They must be cut off in the#1 sight of#2 their people. He has uncovered the#2 nakedness of#3 his#3 sister#1; he shall bear his#4 iniquity.
+g 0 = a#0 man
+g 2 = marries
+g 4 = his#0 sister
+g 5 = the#0 daughter
+g 6 = of#0 his father
+g 7 = or
+g 9 = of#1 his mother
+g 10 12 13 14 16 = and they have sexual relations // BSB combines the two acts of seeing the other's nakedness.
+g 17 = a#1 disgrace
+g 18 = it
+g 19 = They must be cut off
+g 20 = in the sight
+g 21 = of#2
+g 22 = their people
+g 23 = the#2 nakedness
+g 24 = of#3 his sister
+g 25 = He has uncovered
+g 26 = his#4 iniquity
+g 27 = he shall bear
+s 1 = BSB replaces the relative marker with the conditional construction.
+s 3 = The object marker has no English counterpart.
+s 8 = BSB says daughter once for both parents.
+s 11 15 = The object markers have no English counterpart.
+t If = English makes the original relative construction a condition.
+t whether = English introduces the two parents as alternatives.
+t is = Supplied copula where the independent pronoun renders it.
+
+@ 20:18
+HE: וְ֠אִישׁ אֲשֶׁר־יִשְׁכַּ֨ב אֶת־אִשָּׁ֜ה דָּוָ֗ה וְגִלָּ֤ה אֶת־עֶרְוָתָהּ֙ אֶת־מְקֹרָ֣הּ הֶֽעֱרָ֔ה וְהִ֕יא גִּלְּתָ֖ה אֶת־מְק֣וֹר דָּמֶ֑יהָ וְנִכְרְת֥וּ שְׁנֵיהֶ֖ם מִקֶּ֥רֶב עַמָּֽם׃
+TOK: 0:וְ֠אִישׁ 1:אֲשֶׁר־ 2:יִשְׁכַּ֨ב 3:אֶת־ 4:אִשָּׁ֜ה 5:דָּוָ֗ה 6:וְגִלָּ֤ה 7:אֶת־ 8:עֶרְוָתָהּ֙ 9:אֶת־ 10:מְקֹרָ֣הּ 11:הֶֽעֱרָ֔ה 12:וְהִ֕יא 13:גִּלְּתָ֖ה 14:אֶת־ 15:מְק֣וֹר 16:דָּמֶ֑יהָ 17:וְנִכְרְת֥וּ 18:שְׁנֵיהֶ֖ם 19:מִקֶּ֥רֶב 20:עַמָּֽם׃
+EN: If a#0 man lies with#0 a#1 menstruating woman and#0 has#0 sexual relations with#1 her#0, he has#1 exposed the#0 source#0 of#0 her#1 flow, and#1 she has#2 uncovered the#1 source#1 of#1 her#2 blood. Both of#2 them must be cut off from among their people.
+g 0 = a#0 man
+g 2 = lies
+g 3 = with#0
+g 4 = a#1 + woman
+g 5 = menstruating
+g 6 8 = and#0 has sexual relations with her
+g 10 = the#0 source of her flow
+g 11 = he has exposed
+g 12 = and#1 she
+g 13 = has#2 uncovered
+g 15 = the#1 source
+g 16 = of#1 her blood
+g 17 = must be cut off
+g 18 = Both of them
+g 19 = from among
+g 20 = their people
+s 1 = BSB replaces the relative marker with the conditional construction.
+s 7 9 14 = The object markers have no English counterpart.
+t If = English makes the original relative construction a condition.
+
+@ 20:19
+HE: וְעֶרְוַ֨ת אֲח֧וֹת אִמְּךָ֛ וַאֲח֥וֹת אָבִ֖יךָ לֹ֣א תְגַלֵּ֑ה כִּ֧י אֶת־שְׁאֵר֛וֹ הֶעֱרָ֖ה עֲוֺנָ֥ם יִשָּֽׂאוּ׃
+TOK: 0:וְעֶרְוַ֨ת 1:אֲח֧וֹת 2:אִמְּךָ֛ 3:וַאֲח֥וֹת 4:אָבִ֖יךָ 5:לֹ֣א 6:תְגַלֵּ֑ה 7:כִּ֧י 8:אֶת־ 9:שְׁאֵר֛וֹ 10:הֶעֱרָ֖ה 11:עֲוֺנָ֥ם 12:יִשָּֽׂאוּ׃
+EN: You must not have sexual relations with the sister of your#0 mother or your#1 father, for it is exposing one’s own kin; both shall bear their iniquity.
+g 0 6 = You must + have sexual relations with
+g 1 = the sister
+g 2 = of your mother
+g 3 = or // English gives the sister relation once for both parents.
+g 4 = your#1 father
+g 5 = not
+g 7 = for
+g 9 = one’s own kin
+g 10 = it is exposing
+g 11 = their iniquity
+g 12 = both shall bear
+s 8 = The object marker has no English counterpart.
+
+@ 20:20
+HE: וְאִ֗ישׁ אֲשֶׁ֤ר יִשְׁכַּב֙ אֶת־דֹּ֣דָת֔וֹ עֶרְוַ֥ת דֹּד֖וֹ גִּלָּ֑ה חֶטְאָ֥ם יִשָּׂ֖אוּ עֲרִירִ֥ים יָמֻֽתוּ׃
+TOK: 0:וְאִ֗ישׁ 1:אֲשֶׁ֤ר 2:יִשְׁכַּב֙ 3:אֶת־ 4:דֹּ֣דָת֔וֹ 5:עֶרְוַ֥ת 6:דֹּד֖וֹ 7:גִּלָּ֑ה 8:חֶטְאָ֥ם 9:יִשָּׂ֖אוּ 10:עֲרִירִ֥ים 11:יָמֻֽתוּ׃
+EN: If a man lies with his#0 uncle’s wife, he has uncovered the nakedness of his#1 uncle. They will bear their sin; they shall die childless.
+g 0 = a man
+g 2 = lies
+g 3 = with
+g 4 = his#0 uncle’s wife
+g 5 = the nakedness
+g 6 = of his uncle
+g 7 = he has uncovered
+g 8 = their sin
+g 9 = They will bear
+g 10 = childless
+g 11 = they shall die
+s 1 = BSB replaces the relative marker with the conditional construction.
+t If = English makes the original relative construction a condition.
+
+@ 20:21
+HE: וְאִ֗ישׁ אֲשֶׁ֥ר יִקַּ֛ח אֶת־אֵ֥שֶׁת אָחִ֖יו נִדָּ֣ה הִ֑וא עֶרְוַ֥ת אָחִ֛יו גִּלָּ֖ה עֲרִירִ֥ים יִהְיֽוּ׃
+TOK: 0:וְאִ֗ישׁ 1:אֲשֶׁ֥ר 2:יִקַּ֛ח 3:אֶת־ 4:אֵ֥שֶׁת 5:אָחִ֖יו 6:נִדָּ֣ה 7:הִ֑וא 8:עֶרְוַ֥ת 9:אָחִ֛יו 10:גִּלָּ֖ה 11:עֲרִירִ֥ים 12:יִהְיֽוּ׃
+EN: If a man marries his#0 brother’s wife, it is an act of#0 impurity. He has uncovered the nakedness of#1 his#1 brother; they shall be childless.
+g 0 = a man
+g 2 = marries
+g 4 = wife
+g 5 = his#0 brother’s
+g 6 = impurity
+g 7 = it
+g 8 = the nakedness
+g 9 = of#1 his brother
+g 10 = He has uncovered
+g 11 = childless
+g 12 = they shall be
+s 1 = BSB replaces the relative marker with the conditional construction.
+s 3 = The object marker has no English counterpart.
+t If = English makes the original relative construction a condition.
+t is an act of = English supplies a copula and names the act around the noun impurity.
+
+@ 20:22
+HE: וּשְׁמַרְתֶּ֤ם אֶת־כָּל־חֻקֹּתַי֙ וְאֶת־כָּל־מִשְׁפָּטַ֔י וַעֲשִׂיתֶ֖ם אֹתָ֑ם וְלֹא־תָקִ֤יא אֶתְכֶם֙ הָאָ֔רֶץ אֲשֶׁ֨ר אֲנִ֜י מֵבִ֥יא אֶתְכֶ֛ם שָׁ֖מָּה לָשֶׁ֥בֶת בָּֽהּ׃
+TOK: 0:וּשְׁמַרְתֶּ֤ם 1:אֶת־ 2:כָּל־ 3:חֻקֹּתַי֙ 4:וְאֶת־ 5:כָּל־ 6:מִשְׁפָּטַ֔י 7:וַעֲשִׂיתֶ֖ם 8:אֹתָ֑ם 9:וְלֹא־ 10:תָקִ֤יא 11:אֶתְכֶם֙ 12:הָאָ֔רֶץ 13:אֲשֶׁ֨ר 14:אֲנִ֜י 15:מֵבִ֥יא 16:אֶתְכֶ֛ם 17:שָׁ֖מָּה 18:לָשֶׁ֥בֶת 19:בָּֽהּ׃
+EN: You are therefore to#0 keep all My statutes and ordinances, so that the land where I am bringing you#0 to#1 live will not vomit you#1 out.
+g 0 = You are therefore to keep
+g 2 = all
+g 3 = My statutes
+g 4 = and
+g 6 = ordinances
+g 9 = so that + not
+g 10 = will + vomit + out
+g 11 = you#1
+g 12 = the land
+g 13 17 = where
+g 14 = I
+g 15 = am bringing
+g 16 = you#0
+g 18 = to#1 live
+s 1 = The object marker has no English counterpart.
+s 5 = English gives one all for the two groups of regulations.
+s 7 8 = BSB gives keep without stating the separate instruction to do them.
+s 19 = English makes the place implicit in the relative clause.
+
+@ 20:23
+HE: וְלֹ֤א תֵֽלְכוּ֙ בְּחֻקֹּ֣ת הַגּ֔וֹי אֲשֶׁר־אֲנִ֥י מְשַׁלֵּ֖חַ מִפְּנֵיכֶ֑ם כִּ֤י אֶת־כָּל־אֵ֙לֶּה֙ עָשׂ֔וּ וָאָקֻ֖ץ בָּֽם׃
+TOK: 0:וְלֹ֤א 1:תֵֽלְכוּ֙ 2:בְּחֻקֹּ֣ת 3:הַגּ֔וֹי 4:אֲשֶׁר־ 5:אֲנִ֥י 6:מְשַׁלֵּ֖חַ 7:מִפְּנֵיכֶ֑ם 8:כִּ֤י 9:אֶת־ 10:כָּל־ 11:אֵ֙לֶּה֙ 12:עָשׂ֔וּ 13:וָאָקֻ֖ץ 14:בָּֽם׃
+EN: You must not follow the#0 statutes of the#1 nations I#0 am driving out before you. Because they did all these things, I#1 abhorred them.
+g 0 = not
+g 1 = You must + follow
+g 2 = the#0 statutes
+g 3 = of the nations
+g 5 = I#0
+g 6 = am driving out
+g 7 = before you
+g 8 = Because
+g 10 = all
+g 11 = these things
+g 12 = they did
+g 13 = I#1 abhorred
+g 14 = them
+s 4 = The English relative clause leaves that unspoken.
+s 9 = The object marker has no English counterpart.
+
+@ 20:24
+HE: וָאֹמַ֣ר לָכֶ֗ם אַתֶּם֮ תִּֽירְשׁ֣וּ אֶת־אַדְמָתָם֒ וַאֲנִ֞י אֶתְּנֶ֤נָּה לָכֶם֙ לָרֶ֣שֶׁת אֹתָ֔הּ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָ֑שׁ אֲנִי֙ יְהוָ֣ה אֱלֹֽהֵיכֶ֔ם אֲשֶׁר־הִבְדַּ֥לְתִּי אֶתְכֶ֖ם מִן־הָֽעַמִּֽים׃
+TOK: 0:וָאֹמַ֣ר 1:לָכֶ֗ם 2:אַתֶּם֮ 3:תִּֽירְשׁ֣וּ 4:אֶת־ 5:אַדְמָתָם֒ 6:וַאֲנִ֞י 7:אֶתְּנֶ֤נָּה 8:לָכֶם֙ 9:לָרֶ֣שֶׁת 10:אֹתָ֔הּ 11:אֶ֛רֶץ 12:זָבַ֥ת 13:חָלָ֖ב 14:וּדְבָ֑שׁ 15:אֲנִי֙ 16:יְהוָ֣ה 17:אֱלֹֽהֵיכֶ֔ם 18:אֲשֶׁר־ 19:הִבְדַּ֥לְתִּי 20:אֶתְכֶ֖ם 21:מִן־ 22:הָֽעַמִּֽים׃
+EN: But I#0 have told you#0 that you#1 will#0 inherit their land#0, since I#1 will#1 give it to you#2 as an inheritance—a land#1 flowing with milk and honey. I#2 am the#0 LORD your God, who has set you#3 apart from the#1 peoples.
+g 0 = But I have told
+g 1 = you#0
+g 2 = you#1
+g 3 = will#0 inherit
+g 5 = their land
+g 6 = since I
+g 7 = will#1 give it
+g 8 = to you
+g 9 = as an inheritance
+g 11 = a land
+g 12 = flowing
+g 13 = with milk
+g 14 = and honey
+g 15 = I#2
+g 16 = the#0 LORD
+g 17 = your God
+g 18 = who
+g 19 = has set + apart
+g 20 = you#3
+g 21 = from
+g 22 = the#1 peoples
+s 4 = The object marker has no English counterpart.
+s 10 = BSB leaves the object implicit in as an inheritance.
+t that = English marks the reported speech complement explicitly.
+t am = Supplied copula in the LORD's self-identification.
+
+@ 20:25
+HE: וְהִבְדַּלְתֶּ֞ם בֵּֽין־הַבְּהֵמָ֤ה הַטְּהֹרָה֙ לַטְּמֵאָ֔ה וּבֵין־הָע֥וֹף הַטָּמֵ֖א לַטָּהֹ֑ר וְלֹֽא־תְשַׁקְּצ֨וּ אֶת־נַפְשֹֽׁתֵיכֶ֜ם בַּבְּהֵמָ֣ה וּבָע֗וֹף וּבְכֹל֙ אֲשֶׁ֣ר תִּרְמֹ֣שׂ הָֽאֲדָמָ֔ה אֲשֶׁר־הִבְדַּ֥לְתִּי לָכֶ֖ם לְטַמֵּֽא׃
+TOK: 0:וְהִבְדַּלְתֶּ֞ם 1:בֵּֽין־ 2:הַבְּהֵמָ֤ה 3:הַטְּהֹרָה֙ 4:לַטְּמֵאָ֔ה 5:וּבֵין־ 6:הָע֥וֹף 7:הַטָּמֵ֖א 8:לַטָּהֹ֑ר 9:וְלֹֽא־ 10:תְשַׁקְּצ֨וּ 11:אֶת־ 12:נַפְשֹֽׁתֵיכֶ֜ם 13:בַּבְּהֵמָ֣ה 14:וּבָע֗וֹף 15:וּבְכֹל֙ 16:אֲשֶׁ֣ר 17:תִּרְמֹ֣שׂ 18:הָֽאֲדָמָ֔ה 19:אֲשֶׁר־ 20:הִבְדַּ֥לְתִּי 21:לָכֶ֖ם 22:לְטַמֵּֽא׃
+EN: You are therefore to distinguish between clean and#0 unclean#0 animals and#1 birds. Do not become contaminated by#0 any animal or#0 bird, or#1 by#1 anything that crawls on the ground; I have set these apart as unclean#1 for you.
+g 0 = You are therefore to distinguish
+g 1 = between
+g 2 = animals
+g 3 = clean
+g 4 = and#0 unclean
+g 5 = and#1
+g 6 = birds
+g 9 = Do not
+g 10 = become contaminated
+g 13 = by#0 + animal
+g 14 = or#0 bird
+g 15 = or#1 by anything
+g 16 = that
+g 17 = crawls
+g 18 = on the ground
+g 19 = these // BSB supplies a demonstrative for the referent of the Hebrew relative marker.
+g 20 = I have set + apart
+g 21 = for you
+g 22 = as unclean
+s 7 8 = BSB gives clean and unclean once for the animals and the birds.
+s 11 = The object marker has no English counterpart.
+s 12 = BSB uses intransitive become contaminated for the prohibition about defiling yourselves.
+t any = English supplies a generic determiner for the first animal noun.
+
+@ 20:26
+HE: וִהְיִ֤יתֶם לִי֙ קְדֹשִׁ֔ים כִּ֥י קָד֖וֹשׁ אֲנִ֣י יְהוָ֑ה וָאַבְדִּ֥ל אֶתְכֶ֛ם מִן־הָֽעַמִּ֖ים לִהְי֥וֹת לִֽי׃
+TOK: 0:וִהְיִ֤יתֶם 1:לִי֙ 2:קְדֹשִׁ֔ים 3:כִּ֥י 4:קָד֖וֹשׁ 5:אֲנִ֣י 6:יְהוָ֑ה 7:וָאַבְדִּ֥ל 8:אֶתְכֶ֛ם 9:מִן־ 10:הָֽעַמִּ֖ים 11:לִהְי֥וֹת 12:לִֽי׃
+EN: You are to#0 be#0 holy#0 to#1 Me because I#0, the#0 LORD, am holy#1, and I#1 have set you apart from the#1 nations to#2 be#1 My own.
+g 0 = You are to be
+g 1 = to#1 Me
+g 2 = holy#0
+g 3 = because
+g 4 = holy#1
+g 5 = I#0
+g 6 = the#0 LORD
+g 7 = and I have set + apart
+g 8 = you
+g 9 = from
+g 10 = the#1 nations
+g 11 = to#2 be
+g 12 = My own
+t am = Supplied copula in the LORD's declaration of holiness.
+
+@ 20:27
+HE: וְאִ֣ישׁ אֽוֹ־אִשָּׁ֗ה כִּֽי־יִהְיֶ֨ה בָהֶ֥ם א֛וֹב א֥וֹ יִדְּעֹנִ֖י מ֣וֹת יוּמָ֑תוּ בָּאֶ֛בֶן יִרְגְּמ֥וּ אֹתָ֖ם דְּמֵיהֶ֥ם בָּֽם׃
+TOK: 0:וְאִ֣ישׁ 1:אֽוֹ־ 2:אִשָּׁ֗ה 3:כִּֽי־ 4:יִהְיֶ֨ה 5:בָהֶ֥ם 6:א֛וֹב 7:א֥וֹ 8:יִדְּעֹנִ֖י 9:מ֣וֹת 10:יוּמָ֑תוּ 11:בָּאֶ֛בֶן 12:יִרְגְּמ֥וּ 13:אֹתָ֖ם 14:דְּמֵיהֶ֥ם 15:בָּֽם׃
+EN: A man or#0 a#0 woman who is#0 a#1 medium or#1 spiritist must surely be#0 put to death. They shall be#1 stoned; their blood is#1 upon them.’”
+g 0 = A man
+g 1 = or#0
+g 2 = a#0 woman
+g 3 = who // BSB recasts the original conditional subject as a relative clause.
+g 4 = is#0
+g 6 = a#1 medium
+g 7 = or#1
+g 8 = spiritist
+g 9 10 = must surely be put to death
+g 11 12 = shall be stoned
+g 13 = They // BSB makes the Hebrew object the subject of the passive.
+g 14 = their blood
+g 15 = upon them
+s 5 = BSB makes being a medium the subject's condition without repeating in them.
+t is#1 = Supplied copula in the liability formula.

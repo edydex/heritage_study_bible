@@ -1,0 +1,817 @@
+# Old Testament BSB review: Numbers 1
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 1:1
+HE: וַיְדַבֵּ֨ר יְהוָ֧ה אֶל־מֹשֶׁ֛ה בְּמִדְבַּ֥ר סִינַ֖י בְּאֹ֣הֶל מוֹעֵ֑ד בְּאֶחָד֩ לַחֹ֨דֶשׁ הַשֵּׁנִ֜י בַּשָּׁנָ֣ה הַשֵּׁנִ֗ית לְצֵאתָ֛ם מֵאֶ֥רֶץ מִצְרַ֖יִם לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֨ר 1:יְהוָ֧ה 2:אֶל־ 3:מֹשֶׁ֛ה 4:בְּמִדְבַּ֥ר 5:סִינַ֖י 6:בְּאֹ֣הֶל 7:מוֹעֵ֑ד 8:בְּאֶחָד֩ 9:לַחֹ֨דֶשׁ 10:הַשֵּׁנִ֜י 11:בַּשָּׁנָ֣ה 12:הַשֵּׁנִ֗ית 13:לְצֵאתָ֛ם 14:מֵאֶ֥רֶץ 15:מִצְרַ֖יִם 16:לֵאמֹֽר׃
+EN: On the#0 first day of#0 the#1 second#0 month of#1 the#2 second#1 year after the#3 Israelites had come out of#2 the#4 land of#3 Egypt, the#5 LORD spoke to Moses in#0 the#6 Tent of#4 Meeting in#1 the#7 Wilderness of#5 Sinai. He said:
+g 0 = spoke
+g 1 = the#5 LORD
+g 2 = to
+g 3 = Moses
+g 4 5 = in#1 the Wilderness of Sinai
+g 6 7 = in#0 the Tent of Meeting
+g 8 = On the first
+g 9 = of#0 + month
+g 10 = the#1 second
+g 11 = of#1 + year
+g 12 = the#2 second
+g 13 = after + had come out
+g 14 = of#2 the land
+g 15 = of#3 Egypt
+g 16 = He said
+t day = Supplied unit after “first”.
+t the#3 Israelites = Supplied name for the possessive suffix of the Hebrew departure construction.
+
+@ 1:2
+HE: שְׂא֗וּ אֶת־רֹאשׁ֙ כָּל־עֲדַ֣ת בְּנֵֽי־יִשְׂרָאֵ֔ל לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמ֔וֹת כָּל־זָכָ֖ר לְגֻלְגְּלֹתָֽם׃
+TOK: 0:שְׂא֗וּ 1:אֶת־ 2:רֹאשׁ֙ 3:כָּל־ 4:עֲדַ֣ת 5:בְּנֵֽי־ 6:יִשְׂרָאֵ֔ל 7:לְמִשְׁפְּחֹתָ֖ם 8:לְבֵ֣ית 9:אֲבֹתָ֑ם 10:בְּמִסְפַּ֣ר 11:שֵׁמ֔וֹת 12:כָּל־ 13:זָכָ֖ר 14:לְגֻלְגְּלֹתָֽם׃
+EN: “Take a census of#0 the whole congregation of#1 Israel by#0 their clans and families, listing every man by#1 name, one#0 by#2 one#1.
+g 0 2 = Take a census
+g 3 = the whole
+g 4 = of#0 + congregation
+g 5 6 = of#1 Israel
+g 7 = by#0 their clans
+g 8 9 = families
+g 10 = listing + by#1
+g 11 = name
+g 12 = every
+g 13 = man
+g 14 = one#0 by one
+s 1 = The object marker has no English counterpart.
+t and = Supplied coordinator between clans and families.
+
+@ 1:3
+HE: מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כָּל־יֹצֵ֥א צָבָ֖א בְּיִשְׂרָאֵ֑ל תִּפְקְד֥וּ אֹתָ֛ם לְצִבְאֹתָ֖ם אַתָּ֥ה וְאַהֲרֹֽן׃
+TOK: 0:מִבֶּ֨ן 1:עֶשְׂרִ֤ים 2:שָׁנָה֙ 3:וָמַ֔עְלָה 4:כָּל־ 5:יֹצֵ֥א 6:צָבָ֖א 7:בְּיִשְׂרָאֵ֑ל 8:תִּפְקְד֥וּ 9:אֹתָ֛ם 10:לְצִבְאֹתָ֖ם 11:אַתָּ֥ה 12:וְאַהֲרֹֽן׃
+EN: You and Aaron are#0 to number those who#0 are#1 twenty years of age or older by their divisions—everyone who#1 can serve in Israel’s army.
+g 0 = of age
+g 1 = twenty
+g 2 = years
+g 3 = or older
+g 4 = everyone
+g 5 = who#1 can serve
+g 6 = army
+g 7 = in Israel’s
+g 8 = are#0 to number
+g 9 = those
+g 10 = by their divisions
+g 11 = You
+g 12 = and Aaron
+t who#0 are = Supplied connective and copula in the description of the age group.
+
+@ 1:4
+HE: וְאִתְּכֶ֣ם יִהְי֔וּ אִ֥ישׁ אִ֖ישׁ לַמַּטֶּ֑ה אִ֛ישׁ רֹ֥אשׁ לְבֵית־אֲבֹתָ֖יו הֽוּא׃
+TOK: 0:וְאִתְּכֶ֣ם 1:יִהְי֔וּ 2:אִ֥ישׁ 3:אִ֖ישׁ 4:לַמַּטֶּ֑ה 5:אִ֛ישׁ 6:רֹ֥אשׁ 7:לְבֵית־ 8:אֲבֹתָ֖יו 9:הֽוּא׃
+EN: And one man from each#0 tribe, the head of each#1 family, must be there with you.
+g 0 = And + with you
+g 1 = must be there
+g 2 3 = one man
+g 4 = from each tribe
+g 6 = the head
+g 7 8 = of each family
+s 5 = The second “man” is implicit in the description of the first.
+s 9 = The pronoun is implicit in the apposition “the head of each family”.
+
+@ 1:5
+HE: וְאֵ֙לֶּה֙ שְׁמ֣וֹת הָֽאֲנָשִׁ֔ים אֲשֶׁ֥ר יַֽעַמְד֖וּ אִתְּכֶ֑ם לִרְאוּבֵ֕ן אֱלִיצ֖וּר בֶּן־שְׁדֵיאֽוּר׃
+TOK: 0:וְאֵ֙לֶּה֙ 1:שְׁמ֣וֹת 2:הָֽאֲנָשִׁ֔ים 3:אֲשֶׁ֥ר 4:יַֽעַמְד֖וּ 5:אִתְּכֶ֑ם 6:לִרְאוּבֵ֕ן 7:אֱלִיצ֖וּר 8:בֶּן־ 9:שְׁדֵיאֽוּר׃
+EN: These are#0 the#0 names of#0 the#1 men who are#1 to assist you:  From the#2 tribe of#1 Reuben, Elizur son of#2 Shedeur;
+g 0 = These
+g 1 = the#0 names
+g 2 = of#0 the men
+g 3 = who
+g 4 = are#1 to assist
+g 5 = you
+g 6 = From + Reuben
+g 7 = Elizur
+g 8 = son
+g 9 = of#2 Shedeur
+t are#0 = Supplied copula introducing the names.
+t the#2 tribe of = Supplied identification of Reuben as a tribe.
+
+@ 1:6
+HE: לְשִׁמְע֕וֹן שְׁלֻמִיאֵ֖ל בֶּן־צוּרִֽישַׁדָּֽי׃
+TOK: 0:לְשִׁמְע֕וֹן 1:שְׁלֻמִיאֵ֖ל 2:בֶּן־ 3:צוּרִֽישַׁדָּֽי׃
+EN: from Simeon, Shelumiel son of Zurishaddai;
+g 0 = from Simeon
+g 1 = Shelumiel
+g 2 = son
+g 3 = of Zurishaddai
+
+@ 1:7
+HE: לִֽיהוּדָ֕ה נַחְשׁ֖וֹן בֶּן־עַמִּינָדָֽב׃
+TOK: 0:לִֽיהוּדָ֕ה 1:נַחְשׁ֖וֹן 2:בֶּן־ 3:עַמִּינָדָֽב׃
+EN: from Judah, Nahshon son of Amminadab;
+g 0 = from Judah
+g 1 = Nahshon
+g 2 = son
+g 3 = of Amminadab
+
+@ 1:8
+HE: לְיִ֨שָּׂשכָ֔ר נְתַנְאֵ֖ל בֶּן־צוּעָֽר׃
+TOK: 0:לְיִ֨שָּׂשכָ֔ר 1:נְתַנְאֵ֖ל 2:בֶּן־ 3:צוּעָֽר׃
+EN: from Issachar, Nethanel son of Zuar;
+g 0 = from Issachar
+g 1 = Nethanel
+g 2 = son
+g 3 = of Zuar
+
+@ 1:9
+HE: לִזְבוּלֻ֕ן אֱלִיאָ֖ב בֶּן־חֵלֹֽן׃
+TOK: 0:לִזְבוּלֻ֕ן 1:אֱלִיאָ֖ב 2:בֶּן־ 3:חֵלֹֽן׃
+EN: from Zebulun, Eliab son of Helon;
+g 0 = from Zebulun
+g 1 = Eliab
+g 2 = son
+g 3 = of Helon
+
+@ 1:10
+HE: לִבְנֵ֣י יוֹסֵ֔ף לְאֶפְרַ֕יִם אֱלִישָׁמָ֖ע בֶּן־עַמִּיה֑וּד לִמְנַשֶּׁ֕ה גַּמְלִיאֵ֖ל בֶּן־פְּדָהצֽוּר׃
+TOK: 0:לִבְנֵ֣י 1:יוֹסֵ֔ף 2:לְאֶפְרַ֕יִם 3:אֱלִישָׁמָ֖ע 4:בֶּן־ 5:עַמִּיה֑וּד 6:לִמְנַשֶּׁ֕ה 7:גַּמְלִיאֵ֖ל 8:בֶּן־ 9:פְּדָהצֽוּר׃
+EN: from#0 the sons of#0 Joseph:   from#1 Ephraim, Elishama son#0 of#1 Ammihud,   and from#2 Manasseh, Gamaliel son#1 of#2 Pedahzur;
+g 0 = from#0 the sons
+g 1 = of#0 Joseph
+g 2 = from#1 Ephraim
+g 3 = Elishama
+g 4 = son#0
+g 5 = of#1 Ammihud
+g 6 = from#2 Manasseh
+g 7 = Gamaliel
+g 8 = son#1
+g 9 = of#2 Pedahzur
+t and = Supplied connective before Manasseh.
+
+@ 1:11
+HE: לְבִ֨נְיָמִ֔ן אֲבִידָ֖ן בֶּן־גִּדְעֹנִֽי׃
+TOK: 0:לְבִ֨נְיָמִ֔ן 1:אֲבִידָ֖ן 2:בֶּן־ 3:גִּדְעֹנִֽי׃
+EN: from Benjamin, Abidan son of Gideoni;
+g 0 = from Benjamin
+g 1 = Abidan
+g 2 = son
+g 3 = of Gideoni
+
+@ 1:12
+HE: לְדָ֕ן אֲחִיעֶ֖זֶר בֶּן־עַמִּֽישַׁדָּֽי׃
+TOK: 0:לְדָ֕ן 1:אֲחִיעֶ֖זֶר 2:בֶּן־ 3:עַמִּֽישַׁדָּֽי׃
+EN: from Dan, Ahiezer son of Ammishaddai;
+g 0 = from Dan
+g 1 = Ahiezer
+g 2 = son
+g 3 = of Ammishaddai
+
+@ 1:13
+HE: לְאָשֵׁ֕ר פַּגְעִיאֵ֖ל בֶּן־עָכְרָֽן׃
+TOK: 0:לְאָשֵׁ֕ר 1:פַּגְעִיאֵ֖ל 2:בֶּן־ 3:עָכְרָֽן׃
+EN: from Asher, Pagiel son of Ocran;
+g 0 = from Asher
+g 1 = Pagiel
+g 2 = son
+g 3 = of Ocran
+
+@ 1:14
+HE: לְגָ֕ד אֶלְיָסָ֖ף בֶּן־דְּעוּאֵֽל׃
+TOK: 0:לְגָ֕ד 1:אֶלְיָסָ֖ף 2:בֶּן־ 3:דְּעוּאֵֽל׃
+EN: from Gad, Eliasaph son of Deuel;
+g 0 = from Gad
+g 1 = Eliasaph
+g 2 = son
+g 3 = of Deuel
+
+@ 1:15
+HE: לְנַ֨פְתָּלִ֔י אֲחִירַ֖ע בֶּן־עֵינָֽן׃
+TOK: 0:לְנַ֨פְתָּלִ֔י 1:אֲחִירַ֖ע 2:בֶּן־ 3:עֵינָֽן׃
+EN: and from Naphtali, Ahira son of Enan.”
+g 0 = from Naphtali
+g 1 = Ahira
+g 2 = son
+g 3 = of Enan
+t and = Supplied final connective.
+
+@ 1:16
+HE: אֵ֚לֶּה קריאי הָעֵדָ֔ה נְשִׂיאֵ֖י מַטּ֣וֹת אֲבוֹתָ֑ם רָאשֵׁ֛י אַלְפֵ֥י יִשְׂרָאֵ֖ל הֵֽם׃
+TOK: 0:אֵ֚לֶּה 1:קריאי 2:הָעֵדָ֔ה 3:נְשִׂיאֵ֖י 4:מַטּ֣וֹת 5:אֲבוֹתָ֑ם 6:רָאשֵׁ֛י 7:אַלְפֵ֥י 8:יִשְׂרָאֵ֖ל 9:הֵֽם׃
+EN: These men were#0 appointed from the#0 congregation; they were#1 the#1 leaders of#0 the#2 tribes of#1 their fathers, the#3 heads of#2 the#4 clans of#3 Israel.
+g 0 = These
+g 1 = were#0 appointed // The displayed ketiv קריאי is linked to BSB “appointed” in accordance with the qere קְרוּאֵי.
+g 2 = from the congregation
+g 3 = the#1 leaders
+g 4 = of#0 the tribes
+g 5 = of#1 their fathers
+g 6 = the#3 heads
+g 7 = of#2 the clans
+g 8 = of#3 Israel
+g 9 = they
+t men = Supplied noun identifying the people indicated by “These”.
+t were#1 = Supplied copula introducing their offices.
+
+@ 1:17
+HE: וַיִּקַּ֥ח מֹשֶׁ֖ה וְאַהֲרֹ֑ן אֵ֚ת הָאֲנָשִׁ֣ים הָאֵ֔לֶּה אֲשֶׁ֥ר נִקְּב֖וּ בְּשֵׁמֽוֹת׃
+TOK: 0:וַיִּקַּ֥ח 1:מֹשֶׁ֖ה 2:וְאַהֲרֹ֑ן 3:אֵ֚ת 4:הָאֲנָשִׁ֣ים 5:הָאֵ֔לֶּה 6:אֲשֶׁ֥ר 7:נִקְּב֖וּ 8:בְּשֵׁמֽוֹת׃
+EN: So Moses and Aaron took these men who had been designated by name,
+g 0 = So + took
+g 1 = Moses
+g 2 = and Aaron
+g 4 = men
+g 5 = these
+g 6 = who
+g 7 = had been designated
+g 8 = by name
+s 3 = The object marker has no English counterpart.
+
+@ 1:18
+HE: וְאֵ֨ת כָּל־הָעֵדָ֜ה הִקְהִ֗ילוּ בְּאֶחָד֙ לַחֹ֣דֶשׁ הַשֵּׁנִ֔י וַיִּתְיַֽלְד֥וּ עַל־מִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמ֗וֹת מִבֶּ֨ן עֶשְׂרִ֥ים שָׁנָ֛ה וָמַ֖עְלָה לְגֻלְגְּלֹתָֽם׃
+TOK: 0:וְאֵ֨ת 1:כָּל־ 2:הָעֵדָ֜ה 3:הִקְהִ֗ילוּ 4:בְּאֶחָד֙ 5:לַחֹ֣דֶשׁ 6:הַשֵּׁנִ֔י 7:וַיִּתְיַֽלְד֥וּ 8:עַל־ 9:מִשְׁפְּחֹתָ֖ם 10:לְבֵ֣ית 11:אֲבֹתָ֑ם 12:בְּמִסְפַּ֣ר 13:שֵׁמ֗וֹת 14:מִבֶּ֨ן 15:עֶשְׂרִ֥ים 16:שָׁנָ֛ה 17:וָמַ֖עְלָה 18:לְגֻלְגְּלֹתָֽם׃
+EN: and#0 on the#0 first day of#0 the#1 second month they assembled the#2 whole congregation and#1 recorded their ancestry by#0 clans and#2 families, counting one#0 by#1 one#1 the#3 names of#1 those twenty years of#2 age or older,
+g 0 = and#0
+g 1 = the#2 whole
+g 2 = congregation
+g 3 = they assembled
+g 4 = on the first
+g 5 = of#0 + month
+g 6 = the#1 second
+g 7 = and#1 recorded their ancestry
+g 8 = by#0
+g 9 = clans
+g 10 11 = families
+g 12 = counting
+g 13 = the#3 names
+g 14 = of#2 age
+g 15 = twenty
+g 16 = years
+g 17 = or older
+g 18 = one#0 by one
+t day = Supplied unit after “first”.
+t and#2 = Supplied coordinator between clans and families.
+t of#1 those = Supplied construction introducing the qualifying age group.
+
+@ 1:19
+HE: כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶׁ֑ה וַֽיִּפְקְדֵ֖ם בְּמִדְבַּ֥ר סִינָֽי׃
+TOK: 0:כַּאֲשֶׁ֛ר 1:צִוָּ֥ה 2:יְהוָ֖ה 3:אֶת־ 4:מֹשֶׁ֑ה 5:וַֽיִּפְקְדֵ֖ם 6:בְּמִדְבַּ֥ר 7:סִינָֽי׃
+EN: just as the#0 LORD had commanded Moses#0.  So Moses#1 numbered them in the#1 Wilderness of Sinai:
+g 0 = just as
+g 1 = had commanded
+g 2 = the#0 LORD
+g 4 = Moses#0
+g 5 = So + numbered them
+g 6 7 = in the Wilderness of Sinai
+s 3 = The object marker has no English counterpart.
+t Moses#1 = Supplied name for the implicit subject of “numbered”.
+
+@ 1:20
+HE: וַיִּהְי֤וּ בְנֵֽי־רְאוּבֵן֙ בְּכֹ֣ר יִשְׂרָאֵ֔ל תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֤ר שֵׁמוֹת֙ לְגֻלְגְּלֹתָ֔ם כָּל־זָכָ֗ר מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃
+TOK: 0:וַיִּהְי֤וּ 1:בְנֵֽי־ 2:רְאוּבֵן֙ 3:בְּכֹ֣ר 4:יִשְׂרָאֵ֔ל 5:תּוֹלְדֹתָ֥ם 6:לְמִשְׁפְּחֹתָ֖ם 7:לְבֵ֣ית 8:אֲבֹתָ֑ם 9:בְּמִסְפַּ֤ר 10:שֵׁמוֹת֙ 11:לְגֻלְגְּלֹתָ֔ם 12:כָּל־ 13:זָכָ֗ר 14:מִבֶּ֨ן 15:עֶשְׂרִ֤ים 16:שָׁנָה֙ 17:וָמַ֔עְלָה 18:כֹּ֖ל 19:יֹצֵ֥א 20:צָבָֽא׃
+EN: From the#0 sons of#0 Reuben, the#1 firstborn of#1 Israel, according to the#2 records of#2 their clans and families, counting one#0 by one#1 the#3 names of#3 every male twenty years of#4 age or older who could serve in the#4 army,
+g 1 = From the sons
+g 2 = of#0 Reuben
+g 3 = the#1 firstborn
+g 4 = of#1 Israel
+g 5 = according to the records
+g 6 = of#2 their clans
+g 7 8 = families
+g 9 = counting
+g 10 = the#3 names
+g 11 = one#0 by one
+g 12 = of#3 every
+g 13 = male
+g 14 = of#4 age
+g 15 = twenty
+g 16 = years
+g 17 = or older
+g 19 = who could serve in
+g 20 = the#4 army
+s 0 = The opening verb of occurrence is implicit in the census heading.
+s 18 = The second “all” is understood from its inclusion of every eligible male.
+t and = Supplied coordinator between clans and families.
+
+@ 1:21
+HE: פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה רְאוּבֵ֑ן שִׁשָּׁ֧ה וְאַרְבָּעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃
+TOK: 0:פְּקֻדֵיהֶ֖ם 1:לְמַטֵּ֣ה 2:רְאוּבֵ֑ן 3:שִׁשָּׁ֧ה 4:וְאַרְבָּעִ֛ים 5:אֶ֖לֶף 6:וַחֲמֵ֥שׁ 7:מֵאֽוֹת׃
+EN: those registered to the tribe of Reuben numbered 46,500.
+g 0 = those registered
+g 1 = to the tribe
+g 2 = of Reuben
+g 3 4 5 6 7 = 46,500
+t numbered = Supplied verb introducing the census total.
+
+@ 1:22
+HE: לִבְנֵ֣י שִׁמְע֔וֹן תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם פְּקֻדָ֗יו בְּמִסְפַּ֤ר שֵׁמוֹת֙ לְגֻלְגְּלֹתָ֔ם כָּל־זָכָ֗ר מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃
+TOK: 0:לִבְנֵ֣י 1:שִׁמְע֔וֹן 2:תּוֹלְדֹתָ֥ם 3:לְמִשְׁפְּחֹתָ֖ם 4:לְבֵ֣ית 5:אֲבֹתָ֑ם 6:פְּקֻדָ֗יו 7:בְּמִסְפַּ֤ר 8:שֵׁמוֹת֙ 9:לְגֻלְגְּלֹתָ֔ם 10:כָּל־ 11:זָכָ֗ר 12:מִבֶּ֨ן 13:עֶשְׂרִ֤ים 14:שָׁנָה֙ 15:וָמַ֔עְלָה 16:כֹּ֖ל 17:יֹצֵ֥א 18:צָבָֽא׃
+EN: From the#0 sons of#0 Simeon, according to the#1 records of#1 their clans and families, counting one#0 by one#1 the#2 names of#2 every male twenty years of#3 age or older who could serve in the#3 army,
+g 0 = From the sons
+g 1 = of#0 Simeon
+g 2 = according to the records
+g 3 = of#1 their clans
+g 4 5 = families
+g 7 = counting
+g 8 = the#2 names
+g 9 = one#0 by one
+g 10 = of#2 every
+g 11 = male
+g 12 = of#3 age
+g 13 = twenty
+g 14 = years
+g 15 = or older
+g 17 = who could serve in
+g 18 = the#3 army
+s 6 = The additional reference to enrollment is implicit in “counting” the names.
+s 16 = The second “all” is understood from its inclusion of every eligible male.
+t and = Supplied coordinator between clans and families.
+
+@ 1:23
+HE: פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה שִׁמְע֑וֹן תִּשְׁעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וּשְׁלֹ֥שׁ מֵאֽוֹת׃
+TOK: 0:פְּקֻדֵיהֶ֖ם 1:לְמַטֵּ֣ה 2:שִׁמְע֑וֹן 3:תִּשְׁעָ֧ה 4:וַחֲמִשִּׁ֛ים 5:אֶ֖לֶף 6:וּשְׁלֹ֥שׁ 7:מֵאֽוֹת׃
+EN: those registered to the tribe of Simeon numbered 59,300.
+g 0 = those registered
+g 1 = to the tribe
+g 2 = of Simeon
+g 3 4 5 6 7 = 59,300
+t numbered = Supplied verb introducing the census total.
+
+@ 1:24
+HE: לִבְנֵ֣י גָ֔ד תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמ֗וֹת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃
+TOK: 0:לִבְנֵ֣י 1:גָ֔ד 2:תּוֹלְדֹתָ֥ם 3:לְמִשְׁפְּחֹתָ֖ם 4:לְבֵ֣ית 5:אֲבֹתָ֑ם 6:בְּמִסְפַּ֣ר 7:שֵׁמ֗וֹת 8:מִבֶּ֨ן 9:עֶשְׂרִ֤ים 10:שָׁנָה֙ 11:וָמַ֔עְלָה 12:כֹּ֖ל 13:יֹצֵ֥א 14:צָבָֽא׃
+EN: From the#0 sons of#0 Gad, according to the#1 records of#1 their clans and families, counting the#2 names of#2 all those twenty years of#3 age or older who could serve in the#3 army,
+g 0 = From the sons
+g 1 = of#0 Gad
+g 2 = according to the records
+g 3 = of#1 their clans
+g 4 5 = families
+g 6 = counting
+g 7 = the#2 names
+g 8 = of#3 age
+g 9 = twenty
+g 10 = years
+g 11 = or older
+g 12 = of#2 all those
+g 13 = who could serve in
+g 14 = the#3 army
+t and = Supplied coordinator between clans and families.
+
+@ 1:25
+HE: פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה גָ֑ד חֲמִשָּׁ֤ה וְאַרְבָּעִים֙ אֶ֔לֶף וְשֵׁ֥שׁ מֵא֖וֹת וַחֲמִשִּֽׁים׃
+TOK: 0:פְּקֻדֵיהֶ֖ם 1:לְמַטֵּ֣ה 2:גָ֑ד 3:חֲמִשָּׁ֤ה 4:וְאַרְבָּעִים֙ 5:אֶ֔לֶף 6:וְשֵׁ֥שׁ 7:מֵא֖וֹת 8:וַחֲמִשִּֽׁים׃
+EN: those registered to the tribe of Gad numbered 45,650.
+g 0 = those registered
+g 1 = to the tribe
+g 2 = of Gad
+g 3 4 5 6 7 8 = 45,650
+t numbered = Supplied verb introducing the census total.
+
+@ 1:26
+HE: לִבְנֵ֣י יְהוּדָ֔ה תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃
+TOK: 0:לִבְנֵ֣י 1:יְהוּדָ֔ה 2:תּוֹלְדֹתָ֥ם 3:לְמִשְׁפְּחֹתָ֖ם 4:לְבֵ֣ית 5:אֲבֹתָ֑ם 6:בְּמִסְפַּ֣ר 7:שֵׁמֹ֗ת 8:מִבֶּ֨ן 9:עֶשְׂרִ֤ים 10:שָׁנָה֙ 11:וָמַ֔עְלָה 12:כֹּ֖ל 13:יֹצֵ֥א 14:צָבָֽא׃
+EN: From the#0 sons of#0 Judah, according to the#1 records of#1 their clans and families, counting the#2 names of#2 all those twenty years of#3 age or older who could serve in the#3 army,
+g 0 = From the sons
+g 1 = of#0 Judah
+g 2 = according to the records
+g 3 = of#1 their clans
+g 4 5 = families
+g 6 = counting
+g 7 = the#2 names
+g 8 = of#3 age
+g 9 = twenty
+g 10 = years
+g 11 = or older
+g 12 = of#2 all those
+g 13 = who could serve in
+g 14 = the#3 army
+t and = Supplied coordinator between clans and families.
+
+@ 1:27
+HE: פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה יְהוּדָ֑ה אַרְבָּעָ֧ה וְשִׁבְעִ֛ים אֶ֖לֶף וְשֵׁ֥שׁ מֵאֽוֹת׃
+TOK: 0:פְּקֻדֵיהֶ֖ם 1:לְמַטֵּ֣ה 2:יְהוּדָ֑ה 3:אַרְבָּעָ֧ה 4:וְשִׁבְעִ֛ים 5:אֶ֖לֶף 6:וְשֵׁ֥שׁ 7:מֵאֽוֹת׃
+EN: those registered to the tribe of Judah numbered 74,600.
+g 0 = those registered
+g 1 = to the tribe
+g 2 = of Judah
+g 3 4 5 6 7 = 74,600
+t numbered = Supplied verb introducing the census total.
+
+@ 1:28
+HE: לִבְנֵ֣י יִשָּׂשכָ֔ר תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃
+TOK: 0:לִבְנֵ֣י 1:יִשָּׂשכָ֔ר 2:תּוֹלְדֹתָ֥ם 3:לְמִשְׁפְּחֹתָ֖ם 4:לְבֵ֣ית 5:אֲבֹתָ֑ם 6:בְּמִסְפַּ֣ר 7:שֵׁמֹ֗ת 8:מִבֶּ֨ן 9:עֶשְׂרִ֤ים 10:שָׁנָה֙ 11:וָמַ֔עְלָה 12:כֹּ֖ל 13:יֹצֵ֥א 14:צָבָֽא׃
+EN: From the#0 sons of#0 Issachar, according to the#1 records of#1 their clans and families, counting the#2 names of#2 all those twenty years of#3 age or older who could serve in the#3 army,
+g 0 = From the sons
+g 1 = of#0 Issachar
+g 2 = according to the records
+g 3 = of#1 their clans
+g 4 5 = families
+g 6 = counting
+g 7 = the#2 names
+g 8 = of#3 age
+g 9 = twenty
+g 10 = years
+g 11 = or older
+g 12 = of#2 all those
+g 13 = who could serve in
+g 14 = the#3 army
+t and = Supplied coordinator between clans and families.
+
+@ 1:29
+HE: פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה יִשָּׂשכָ֑ר אַרְבָּעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃
+TOK: 0:פְּקֻדֵיהֶ֖ם 1:לְמַטֵּ֣ה 2:יִשָּׂשכָ֑ר 3:אַרְבָּעָ֧ה 4:וַחֲמִשִּׁ֛ים 5:אֶ֖לֶף 6:וְאַרְבַּ֥ע 7:מֵאֽוֹת׃
+EN: those registered to the tribe of Issachar numbered 54,400.
+g 0 = those registered
+g 1 = to the tribe
+g 2 = of Issachar
+g 3 4 5 6 7 = 54,400
+t numbered = Supplied verb introducing the census total.
+
+@ 1:30
+HE: לִבְנֵ֣י זְבוּלֻ֔ן תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃
+TOK: 0:לִבְנֵ֣י 1:זְבוּלֻ֔ן 2:תּוֹלְדֹתָ֥ם 3:לְמִשְׁפְּחֹתָ֖ם 4:לְבֵ֣ית 5:אֲבֹתָ֑ם 6:בְּמִסְפַּ֣ר 7:שֵׁמֹ֗ת 8:מִבֶּ֨ן 9:עֶשְׂרִ֤ים 10:שָׁנָה֙ 11:וָמַ֔עְלָה 12:כֹּ֖ל 13:יֹצֵ֥א 14:צָבָֽא׃
+EN: From the#0 sons of#0 Zebulun, according to the#1 records of#1 their clans and families, counting the#2 names of#2 all those twenty years of#3 age or older who could serve in the#3 army,
+g 0 = From the sons
+g 1 = of#0 Zebulun
+g 2 = according to the records
+g 3 = of#1 their clans
+g 4 5 = families
+g 6 = counting
+g 7 = the#2 names
+g 8 = of#3 age
+g 9 = twenty
+g 10 = years
+g 11 = or older
+g 12 = of#2 all those
+g 13 = who could serve in
+g 14 = the#3 army
+t and = Supplied coordinator between clans and families.
+
+@ 1:31
+HE: פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה זְבוּלֻ֑ן שִׁבְעָ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃
+TOK: 0:פְּקֻדֵיהֶ֖ם 1:לְמַטֵּ֣ה 2:זְבוּלֻ֑ן 3:שִׁבְעָ֧ה 4:וַחֲמִשִּׁ֛ים 5:אֶ֖לֶף 6:וְאַרְבַּ֥ע 7:מֵאֽוֹת׃
+EN: those registered to the tribe of Zebulun numbered 57,400.
+g 0 = those registered
+g 1 = to the tribe
+g 2 = of Zebulun
+g 3 4 5 6 7 = 57,400
+t numbered = Supplied verb introducing the census total.
+
+@ 1:32
+HE: לִבְנֵ֤י יוֹסֵף֙ לִבְנֵ֣י אֶפְרַ֔יִם תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃
+TOK: 0:לִבְנֵ֤י 1:יוֹסֵף֙ 2:לִבְנֵ֣י 3:אֶפְרַ֔יִם 4:תּוֹלְדֹתָ֥ם 5:לְמִשְׁפְּחֹתָ֖ם 6:לְבֵ֣ית 7:אֲבֹתָ֑ם 8:בְּמִסְפַּ֣ר 9:שֵׁמֹ֗ת 10:מִבֶּ֨ן 11:עֶשְׂרִ֤ים 12:שָׁנָה֙ 13:וָמַ֔עְלָה 14:כֹּ֖ל 15:יֹצֵ֥א 16:צָבָֽא׃
+EN: From the sons of Joseph:
+g 0 = From the sons
+g 1 = of Joseph
+s 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 = The BSB prints the Ephraim census heading in verse 33.
+
+@ 1:33
+HE: פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה אֶפְרָ֑יִם אַרְבָּעִ֥ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃
+TOK: 0:פְּקֻדֵיהֶ֖ם 1:לְמַטֵּ֣ה 2:אֶפְרָ֑יִם 3:אַרְבָּעִ֥ים 4:אֶ֖לֶף 5:וַחֲמֵ֥שׁ 6:מֵאֽוֹת׃
+EN: From the#0 sons of#0 Ephraim#0, according to#0 the#1 records of#1 their clans and families, counting the#2 names of#2 all those#0 twenty years of#3 age or older who could serve in the#3 army, those#1 registered to#1 the#4 tribe of#4 Ephraim#1 numbered 40,500.
+g 0 = those#1 registered
+g 1 = to#1 the tribe
+g 2 = of#4 Ephraim
+g 3 4 5 6 = 40,500
+t From the sons of Ephraim, according to the records of their clans and families, counting the names of all those twenty years of age or older who could serve in the army = The BSB prints the census heading here for the Hebrew words in verse 32.
+t numbered = Supplied verb introducing the census total.
+
+@ 1:34
+HE: לִבְנֵ֣י מְנַשֶּׁ֔ה תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמ֗וֹת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃
+TOK: 0:לִבְנֵ֣י 1:מְנַשֶּׁ֔ה 2:תּוֹלְדֹתָ֥ם 3:לְמִשְׁפְּחֹתָ֖ם 4:לְבֵ֣ית 5:אֲבֹתָ֑ם 6:בְּמִסְפַּ֣ר 7:שֵׁמ֗וֹת 8:מִבֶּ֨ן 9:עֶשְׂרִ֤ים 10:שָׁנָה֙ 11:וָמַ֔עְלָה 12:כֹּ֖ל 13:יֹצֵ֥א 14:צָבָֽא׃
+EN: And from the#0 sons of#0 Manasseh, according to the#1 records of#1 their clans and families, counting the#2 names of#2 all those twenty years of#3 age or older who could serve in the#3 army,
+g 0 = from the sons
+g 1 = of#0 Manasseh
+g 2 = according to the records
+g 3 = of#1 their clans
+g 4 5 = families
+g 6 = counting
+g 7 = the#2 names
+g 8 = of#3 age
+g 9 = twenty
+g 10 = years
+g 11 = or older
+g 12 = of#2 all those
+g 13 = who could serve in
+g 14 = the#3 army
+t And = Supplied opening connective.
+t and = Supplied coordinator between clans and families.
+
+@ 1:35
+HE: פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה מְנַשֶּׁ֑ה שְׁנַ֧יִם וּשְׁלֹשִׁ֛ים אֶ֖לֶף וּמָאתָֽיִם׃
+TOK: 0:פְּקֻדֵיהֶ֖ם 1:לְמַטֵּ֣ה 2:מְנַשֶּׁ֑ה 3:שְׁנַ֧יִם 4:וּשְׁלֹשִׁ֛ים 5:אֶ֖לֶף 6:וּמָאתָֽיִם׃
+EN: those registered to the tribe of Manasseh numbered 32,200.
+g 0 = those registered
+g 1 = to the tribe
+g 2 = of Manasseh
+g 3 4 5 6 = 32,200
+t numbered = Supplied verb introducing the census total.
+
+@ 1:36
+HE: לִבְנֵ֣י בִנְיָמִ֔ן תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃
+TOK: 0:לִבְנֵ֣י 1:בִנְיָמִ֔ן 2:תּוֹלְדֹתָ֥ם 3:לְמִשְׁפְּחֹתָ֖ם 4:לְבֵ֣ית 5:אֲבֹתָ֑ם 6:בְּמִסְפַּ֣ר 7:שֵׁמֹ֗ת 8:מִבֶּ֨ן 9:עֶשְׂרִ֤ים 10:שָׁנָה֙ 11:וָמַ֔עְלָה 12:כֹּ֖ל 13:יֹצֵ֥א 14:צָבָֽא׃
+EN: From the#0 sons of#0 Benjamin, according to the#1 records of#1 their clans and families, counting the#2 names of#2 all those twenty years of#3 age or older who could serve in the#3 army,
+g 0 = From the sons
+g 1 = of#0 Benjamin
+g 2 = according to the records
+g 3 = of#1 their clans
+g 4 5 = families
+g 6 = counting
+g 7 = the#2 names
+g 8 = of#3 age
+g 9 = twenty
+g 10 = years
+g 11 = or older
+g 12 = of#2 all those
+g 13 = who could serve in
+g 14 = the#3 army
+t and = Supplied coordinator between clans and families.
+
+@ 1:37
+HE: פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה בִנְיָמִ֑ן חֲמִשָּׁ֧ה וּשְׁלֹשִׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃
+TOK: 0:פְּקֻדֵיהֶ֖ם 1:לְמַטֵּ֣ה 2:בִנְיָמִ֑ן 3:חֲמִשָּׁ֧ה 4:וּשְׁלֹשִׁ֛ים 5:אֶ֖לֶף 6:וְאַרְבַּ֥ע 7:מֵאֽוֹת׃
+EN: those registered to the tribe of Benjamin numbered 35,400.
+g 0 = those registered
+g 1 = to the tribe
+g 2 = of Benjamin
+g 3 4 5 6 7 = 35,400
+t numbered = Supplied verb introducing the census total.
+
+@ 1:38
+HE: לִבְנֵ֣י דָ֔ן תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃
+TOK: 0:לִבְנֵ֣י 1:דָ֔ן 2:תּוֹלְדֹתָ֥ם 3:לְמִשְׁפְּחֹתָ֖ם 4:לְבֵ֣ית 5:אֲבֹתָ֑ם 6:בְּמִסְפַּ֣ר 7:שֵׁמֹ֗ת 8:מִבֶּ֨ן 9:עֶשְׂרִ֤ים 10:שָׁנָה֙ 11:וָמַ֔עְלָה 12:כֹּ֖ל 13:יֹצֵ֥א 14:צָבָֽא׃
+EN: From the#0 sons of#0 Dan, according to the#1 records of#1 their clans and families, counting the#2 names of#2 all those twenty years of#3 age or older who could serve in the#3 army,
+g 0 = From the sons
+g 1 = of#0 Dan
+g 2 = according to the records
+g 3 = of#1 their clans
+g 4 5 = families
+g 6 = counting
+g 7 = the#2 names
+g 8 = of#3 age
+g 9 = twenty
+g 10 = years
+g 11 = or older
+g 12 = of#2 all those
+g 13 = who could serve in
+g 14 = the#3 army
+t and = Supplied coordinator between clans and families.
+
+@ 1:39
+HE: פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה דָ֑ן שְׁנַ֧יִם וְשִׁשִּׁ֛ים אֶ֖לֶף וּשְׁבַ֥ע מֵאֽוֹת׃
+TOK: 0:פְּקֻדֵיהֶ֖ם 1:לְמַטֵּ֣ה 2:דָ֑ן 3:שְׁנַ֧יִם 4:וְשִׁשִּׁ֛ים 5:אֶ֖לֶף 6:וּשְׁבַ֥ע 7:מֵאֽוֹת׃
+EN: those registered to the tribe of Dan numbered 62,700.
+g 0 = those registered
+g 1 = to the tribe
+g 2 = of Dan
+g 3 4 5 6 7 = 62,700
+t numbered = Supplied verb introducing the census total.
+
+@ 1:40
+HE: לִבְנֵ֣י אָשֵׁ֔ר תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃
+TOK: 0:לִבְנֵ֣י 1:אָשֵׁ֔ר 2:תּוֹלְדֹתָ֥ם 3:לְמִשְׁפְּחֹתָ֖ם 4:לְבֵ֣ית 5:אֲבֹתָ֑ם 6:בְּמִסְפַּ֣ר 7:שֵׁמֹ֗ת 8:מִבֶּ֨ן 9:עֶשְׂרִ֤ים 10:שָׁנָה֙ 11:וָמַ֔עְלָה 12:כֹּ֖ל 13:יֹצֵ֥א 14:צָבָֽא׃
+EN: From the#0 sons of#0 Asher, according to the#1 records of#1 their clans and families, counting the#2 names of#2 all those twenty years of#3 age or older who could serve in the#3 army,
+g 0 = From the sons
+g 1 = of#0 Asher
+g 2 = according to the records
+g 3 = of#1 their clans
+g 4 5 = families
+g 6 = counting
+g 7 = the#2 names
+g 8 = of#3 age
+g 9 = twenty
+g 10 = years
+g 11 = or older
+g 12 = of#2 all those
+g 13 = who could serve in
+g 14 = the#3 army
+t and = Supplied coordinator between clans and families.
+
+@ 1:41
+HE: פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה אָשֵׁ֑ר אֶחָ֧ד וְאַרְבָּעִ֛ים אֶ֖לֶף וַחֲמֵ֥שׁ מֵאֽוֹת׃
+TOK: 0:פְּקֻדֵיהֶ֖ם 1:לְמַטֵּ֣ה 2:אָשֵׁ֑ר 3:אֶחָ֧ד 4:וְאַרְבָּעִ֛ים 5:אֶ֖לֶף 6:וַחֲמֵ֥שׁ 7:מֵאֽוֹת׃
+EN: those registered to the tribe of Asher numbered 41,500.
+g 0 = those registered
+g 1 = to the tribe
+g 2 = of Asher
+g 3 4 5 6 7 = 41,500
+t numbered = Supplied verb introducing the census total.
+
+@ 1:42
+HE: בְּנֵ֣י נַפְתָּלִ֔י תּוֹלְדֹתָ֥ם לְמִשְׁפְּחֹתָ֖ם לְבֵ֣ית אֲבֹתָ֑ם בְּמִסְפַּ֣ר שֵׁמֹ֗ת מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כֹּ֖ל יֹצֵ֥א צָבָֽא׃
+TOK: 0:בְּנֵ֣י 1:נַפְתָּלִ֔י 2:תּוֹלְדֹתָ֥ם 3:לְמִשְׁפְּחֹתָ֖ם 4:לְבֵ֣ית 5:אֲבֹתָ֑ם 6:בְּמִסְפַּ֣ר 7:שֵׁמֹ֗ת 8:מִבֶּ֨ן 9:עֶשְׂרִ֤ים 10:שָׁנָה֙ 11:וָמַ֔עְלָה 12:כֹּ֖ל 13:יֹצֵ֥א 14:צָבָֽא׃
+EN: From the#0 sons of#0 Naphtali, according to the#1 records of#1 their clans and families, counting the#2 names of#2 all those twenty years of#3 age or older who could serve in the#3 army,
+g 0 = the#0 sons
+g 1 = of#0 Naphtali
+g 2 = according to the records
+g 3 = of#1 their clans
+g 4 5 = families
+g 6 = counting
+g 7 = the#2 names
+g 8 = of#3 age
+g 9 = twenty
+g 10 = years
+g 11 = or older
+g 12 = of#2 all those
+g 13 = who could serve in
+g 14 = the#3 army
+t From = Supplied continuation of the opening census formula.
+t and = Supplied coordinator between clans and families.
+
+@ 1:43
+HE: פְּקֻדֵיהֶ֖ם לְמַטֵּ֣ה נַפְתָּלִ֑י שְׁלֹשָׁ֧ה וַחֲמִשִּׁ֛ים אֶ֖לֶף וְאַרְבַּ֥ע מֵאֽוֹת׃
+TOK: 0:פְּקֻדֵיהֶ֖ם 1:לְמַטֵּ֣ה 2:נַפְתָּלִ֑י 3:שְׁלֹשָׁ֧ה 4:וַחֲמִשִּׁ֛ים 5:אֶ֖לֶף 6:וְאַרְבַּ֥ע 7:מֵאֽוֹת׃
+EN: those registered to the tribe of Naphtali numbered 53,400.
+g 0 = those registered
+g 1 = to the tribe
+g 2 = of Naphtali
+g 3 4 5 6 7 = 53,400
+t numbered = Supplied verb introducing the census total.
+
+@ 1:44
+HE: אֵ֣לֶּה הַפְּקֻדִ֡ים אֲשֶׁר֩ פָּקַ֨ד מֹשֶׁ֤ה וְאַהֲרֹן֙ וּנְשִׂיאֵ֣י יִשְׂרָאֵ֔ל שְׁנֵ֥ים עָשָׂ֖ר אִ֑ישׁ אִישׁ־אֶחָ֥ד לְבֵית־אֲבֹתָ֖יו הָיֽוּ׃
+TOK: 0:אֵ֣לֶּה 1:הַפְּקֻדִ֡ים 2:אֲשֶׁר֩ 3:פָּקַ֨ד 4:מֹשֶׁ֤ה 5:וְאַהֲרֹן֙ 6:וּנְשִׂיאֵ֣י 7:יִשְׂרָאֵ֔ל 8:שְׁנֵ֥ים 9:עָשָׂ֖ר 10:אִ֑ישׁ 11:אִישׁ־ 12:אֶחָ֥ד 13:לְבֵית־ 14:אֲבֹתָ֖יו 15:הָיֽוּ׃
+EN: These were the#0 men numbered by Moses and Aaron, with the#1 assistance of#0 the#2 twelve leaders of#1 Israel, each one representing his family.
+g 0 = These
+g 1 = the#0 men
+g 3 = numbered
+g 4 = by Moses
+g 5 = and Aaron
+g 6 = with + the#2 + leaders
+g 7 = of#1 Israel
+g 8 9 = twelve
+g 10 11 12 = each one
+g 13 14 = representing his family
+s 2 = The relative is implicit in the phrase “men numbered by Moses”.
+s 15 = The repeated statement about each man is implicit in the family representation phrase.
+t were = Supplied copula in the opening statement identifying the men.
+t the#1 assistance of = Supplied phrase making the leaders' role explicit.
+
+@ 1:45
+HE: וַיִּֽהְי֛וּ כָּל־פְּקוּדֵ֥י בְנֵֽי־יִשְׂרָאֵ֖ל לְבֵ֣ית אֲבֹתָ֑ם מִבֶּ֨ן עֶשְׂרִ֤ים שָׁנָה֙ וָמַ֔עְלָה כָּל־יֹצֵ֥א צָבָ֖א בְּיִשְׂרָאֵֽל׃
+TOK: 0:וַיִּֽהְי֛וּ 1:כָּל־ 2:פְּקוּדֵ֥י 3:בְנֵֽי־ 4:יִשְׂרָאֵ֖ל 5:לְבֵ֣ית 6:אֲבֹתָ֑ם 7:מִבֶּ֨ן 8:עֶשְׂרִ֤ים 9:שָׁנָה֙ 10:וָמַ֔עְלָה 11:כָּל־ 12:יֹצֵ֥א 13:צָבָ֖א 14:בְּיִשְׂרָאֵֽל׃
+EN: So all the Israelites twenty years of age or older who could serve in Israel’s army were counted according to their families.
+g 0 = So + were
+g 1 = all
+g 2 = counted
+g 3 4 = the Israelites
+g 5 6 = according to their families
+g 7 = of age
+g 8 = twenty
+g 9 = years
+g 10 = or older
+g 12 = who could serve
+g 13 = army
+g 14 = in Israel’s
+s 11 = The second “all” is understood from its inclusion of every eligible man.
+
+@ 1:46
+HE: וַיִּֽהְיוּ֙ כָּל־הַפְּקֻדִ֔ים שֵׁשׁ־מֵא֥וֹת אֶ֖לֶף וּשְׁלֹ֣שֶׁת אֲלָפִ֑ים וַחֲמֵ֥שׁ מֵא֖וֹת וַחֲמִשִּֽׁים׃
+TOK: 0:וַיִּֽהְיוּ֙ 1:כָּל־ 2:הַפְּקֻדִ֔ים 3:שֵׁשׁ־ 4:מֵא֥וֹת 5:אֶ֖לֶף 6:וּשְׁלֹ֣שֶׁת 7:אֲלָפִ֑ים 8:וַחֲמֵ֥שׁ 9:מֵא֖וֹת 10:וַחֲמִשִּֽׁים׃
+EN: And all those counted totaled 603,550.
+g 0 = And + totaled
+g 1 = all
+g 2 = those counted
+g 3 4 5 6 7 8 9 10 = 603,550
+
+@ 1:47
+HE: וְהַלְוִיִּ֖ם לְמַטֵּ֣ה אֲבֹתָ֑ם לֹ֥א הָתְפָּקְד֖וּ בְּתוֹכָֽם׃
+TOK: 0:וְהַלְוִיִּ֖ם 1:לְמַטֵּ֣ה 2:אֲבֹתָ֑ם 3:לֹ֥א 4:הָתְפָּקְד֖וּ 5:בְּתוֹכָֽם׃
+EN: The Levites, however, were not numbered along with them by the tribe of their fathers.
+g 0 = The Levites, however
+g 1 = by the tribe
+g 2 = of their fathers
+g 3 = not
+g 4 = were + numbered
+g 5 = along with them
+
+@ 1:48
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: For the LORD had said to Moses:
+g 0 = For + had said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the start of the quotation.
+
+@ 1:49
+HE: אַ֣ךְ אֶת־מַטֵּ֤ה לֵוִי֙ לֹ֣א תִפְקֹ֔ד וְאֶת־רֹאשָׁ֖ם לֹ֣א תִשָּׂ֑א בְּת֖וֹךְ בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:אַ֣ךְ 1:אֶת־ 2:מַטֵּ֤ה 3:לֵוִי֙ 4:לֹ֣א 5:תִפְקֹ֔ד 6:וְאֶת־ 7:רֹאשָׁ֖ם 8:לֹ֣א 9:תִשָּׂ֑א 10:בְּת֖וֹךְ 11:בְּנֵ֥י 12:יִשְׂרָאֵֽל׃
+EN: “Do not number the#0 tribe of Levi in the#1 census with the#2 other Israelites.
+g 2 = the#0 tribe
+g 3 = of Levi
+g 4 = Do not
+g 5 = number
+g 7 = in the census
+g 10 = with
+g 11 12 = the#2 + Israelites
+s 0 = The initial limiting particle is unexpressed.
+s 1 6 = The object markers have no independent English counterpart.
+s 8 9 = The repeated negative command is implicit in the single command about the census.
+t other = Supplied distinction between Levi and the rest of Israel.
+
+@ 1:50
+HE: וְאַתָּ֡ה הַפְקֵ֣ד אֶת־הַלְוִיִּם֩ עַל־מִשְׁכַּ֨ן הָעֵדֻ֜ת וְעַ֣ל כָּל־כֵּלָיו֮ וְעַ֣ל כָּל־אֲשֶׁר־לוֹ֒ הֵ֜מָּה יִשְׂא֤וּ אֶת־הַמִּשְׁכָּן֙ וְאֶת־כָּל־כֵּלָ֔יו וְהֵ֖ם יְשָׁרְתֻ֑הוּ וְסָבִ֥יב לַמִּשְׁכָּ֖ן יַחֲנֽוּ׃
+TOK: 0:וְאַתָּ֡ה 1:הַפְקֵ֣ד 2:אֶת־ 3:הַלְוִיִּם֩ 4:עַל־ 5:מִשְׁכַּ֨ן 6:הָעֵדֻ֜ת 7:וְעַ֣ל 8:כָּל־ 9:כֵּלָיו֮ 10:וְעַ֣ל 11:כָּל־ 12:אֲשֶׁר־ 13:לוֹ֒ 14:הֵ֜מָּה 15:יִשְׂא֤וּ 16:אֶת־ 17:הַמִּשְׁכָּן֙ 18:וְאֶת־ 19:כָּל־ 20:כֵּלָ֔יו 21:וְהֵ֖ם 22:יְשָׁרְתֻ֑הוּ 23:וְסָבִ֥יב 24:לַמִּשְׁכָּ֖ן 25:יַחֲנֽוּ׃
+EN: Instead, you are to appoint the#0 Levites over the#1 tabernacle#0 of the#2 Testimony, all#0 its#0 furnishings, and#0 everything in it#0. They shall carry the#3 tabernacle#1 and#1 all#1 its#1 articles, care for it#1, and#2 camp around it#2.
+g 0 = Instead, you
+g 1 = are to appoint
+g 3 = the#0 Levites
+g 4 = over
+g 5 = the#1 tabernacle
+g 6 = of the Testimony
+g 8 = all#0
+g 9 = its#0 furnishings
+g 10 = and#0
+g 11 = everything
+g 13 = in it
+g 14 = They
+g 15 = shall carry
+g 17 = the#3 tabernacle
+g 18 = and#1
+g 19 = all#1
+g 20 = its#1 articles
+g 22 = care for it
+g 23 = and#2 + around
+g 24 = it#2
+g 25 = camp
+s 2 16 = The object markers have no English counterpart.
+s 7 = Repeated direction “over” and its connective are implicit in the list.
+s 12 = The relative is implicit in “everything in it”.
+s 21 = The repeated subject “they” is implicit in the continuing list of duties.
+
+@ 1:51
+HE: וּבִנְסֹ֣עַ הַמִּשְׁכָּ֗ן יוֹרִ֤ידוּ אֹתוֹ֙ הַלְוִיִּ֔ם וּבַחֲנֹת֙ הַמִּשְׁכָּ֔ן יָקִ֥ימוּ אֹת֖וֹ הַלְוִיִּ֑ם וְהַזָּ֥ר הַקָּרֵ֖ב יוּמָֽת׃
+TOK: 0:וּבִנְסֹ֣עַ 1:הַמִּשְׁכָּ֗ן 2:יוֹרִ֤ידוּ 3:אֹתוֹ֙ 4:הַלְוִיִּ֔ם 5:וּבַחֲנֹת֙ 6:הַמִּשְׁכָּ֔ן 7:יָקִ֥ימוּ 8:אֹת֖וֹ 9:הַלְוִיִּ֑ם 10:וְהַזָּ֥ר 11:הַקָּרֵ֖ב 12:יוּמָֽת׃
+EN: Whenever the#0 tabernacle is#0 to#0 move, the#1 Levites#0 are#0 to#1 take it#0 down, and whenever it#1 is#1 to#2 be#0 pitched, the#2 Levites#1 are#1 to#3 set it#2 up. Any outsider who goes near it#3 must be#1 put to#4 death.
+g 0 = Whenever + is#0 to move
+g 1 = the#0 tabernacle
+g 2 = are#0 to take + down
+g 3 = it#0
+g 4 = the#1 Levites
+g 5 = and whenever + is#1 to be pitched
+g 6 = it#1
+g 7 = are#1 to set + up
+g 8 = it#2
+g 9 = the#2 Levites
+g 10 = Any outsider
+g 11 = who goes near
+g 12 = must be put to death
+t it#3 = Supplied object of “goes near”, referring to the tabernacle.
+
+@ 1:52
+HE: וְחָנ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל אִ֧ישׁ עַֽל־מַחֲנֵ֛הוּ וְאִ֥ישׁ עַל־דִּגְל֖וֹ לְצִבְאֹתָֽם׃
+TOK: 0:וְחָנ֖וּ 1:בְּנֵ֣י 2:יִשְׂרָאֵ֑ל 3:אִ֧ישׁ 4:עַֽל־ 5:מַחֲנֵ֛הוּ 6:וְאִ֥ישׁ 7:עַל־ 8:דִּגְל֖וֹ 9:לְצִבְאֹתָֽם׃
+EN: The Israelites are to camp#0 by their divisions, each man in his#0 own#0 camp#1 and under his#1 own#1 standard.
+g 0 = are to camp
+g 1 2 = The Israelites
+g 3 = each man
+g 4 = in
+g 5 = his#0 + camp#1
+g 6 = and
+g 7 = under
+g 8 = his#1 + standard
+g 9 = by their divisions
+t own#0 = Supplied emphasis on the camp assigned to each man.
+t own#1 = Supplied emphasis on the standard assigned to each man.
+
+@ 1:53
+HE: וְהַלְוִיִּ֞ם יַחֲנ֤וּ סָבִיב֙ לְמִשְׁכַּ֣ן הָעֵדֻ֔ת וְלֹֽא־יִהְיֶ֣ה קֶ֔צֶף עַל־עֲדַ֖ת בְּנֵ֣י יִשְׂרָאֵ֑ל וְשָׁמְרוּ֙ הַלְוִיִּ֔ם אֶת־מִשְׁמֶ֖רֶת מִשְׁכַּ֥ן הָעֵדֽוּת׃
+TOK: 0:וְהַלְוִיִּ֞ם 1:יַחֲנ֤וּ 2:סָבִיב֙ 3:לְמִשְׁכַּ֣ן 4:הָעֵדֻ֔ת 5:וְלֹֽא־ 6:יִהְיֶ֣ה 7:קֶ֔צֶף 8:עַל־ 9:עֲדַ֖ת 10:בְּנֵ֣י 11:יִשְׂרָאֵ֑ל 12:וְשָׁמְרוּ֙ 13:הַלְוִיִּ֔ם 14:אֶת־ 15:מִשְׁמֶ֖רֶת 16:מִשְׁכַּ֥ן 17:הָעֵדֽוּת׃
+EN: But the#0 Levites#0 are#0 to camp around the#1 tabernacle#0 of#0 the#2 Testimony#0 and watch over it, so that no wrath will fall on the#3 congregation of#1 Israel. So the#4 Levites#1 are#1 responsible for the#5 tabernacle#1 of#2 the#6 Testimony#1.”
+g 0 = But the Levites
+g 1 = are#0 to camp
+g 2 = around
+g 3 = the#1 tabernacle
+g 4 = of#0 the Testimony
+g 5 = so that no
+g 6 = will fall
+g 7 = wrath
+g 8 = on
+g 9 = the#3 congregation
+g 10 11 = of#1 Israel
+g 12 = and watch over it + So
+g 13 = the#4 Levites
+g 15 = responsible for
+g 16 = the#5 tabernacle
+g 17 = of#2 the Testimony
+s 14 = The object marker has no English counterpart.
+t are#1 = Supplied copula before “responsible”.
+
+@ 1:54
+HE: וַֽיַּעֲשׂ֖וּ בְּנֵ֣י יִשְׂרָאֵ֑ל כְּ֠כֹל אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֶת־מֹשֶׁ֖ה כֵּ֥ן עָשֽׂוּ׃
+TOK: 0:וַֽיַּעֲשׂ֖וּ 1:בְּנֵ֣י 2:יִשְׂרָאֵ֑ל 3:כְּ֠כֹל 4:אֲשֶׁ֨ר 5:צִוָּ֧ה 6:יְהוָ֛ה 7:אֶת־ 8:מֹשֶׁ֖ה 9:כֵּ֥ן 10:עָשֽׂוּ׃
+EN: Thus the#0 Israelites did everything just as the#1 LORD had commanded Moses.
+g 0 = Thus + did
+g 1 2 = the#0 Israelites
+g 3 = everything
+g 4 = just as
+g 5 = had commanded
+g 6 = the#1 LORD
+g 8 = Moses
+s 7 = The object marker has no English counterpart.
+s 9 10 = The final statement that they did so is expressed once.

@@ -1,0 +1,339 @@
+# Old Testament BSB review: Leviticus 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: וְאִם־זֶ֥בַח שְׁלָמִ֖ים קָרְבָּנ֑וֹ אִ֤ם מִן־הַבָּקָר֙ ה֣וּא מַקְרִ֔יב אִם־זָכָר֙ אִם־נְקֵבָ֔ה תָּמִ֥ים יַקְרִיבֶ֖נּוּ לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְאִם־ 1:זֶ֥בַח 2:שְׁלָמִ֖ים 3:קָרְבָּנ֑וֹ 4:אִ֤ם 5:מִן־ 6:הַבָּקָר֙ 7:ה֣וּא 8:מַקְרִ֔יב 9:אִם־ 10:זָכָר֙ 11:אִם־ 12:נְקֵבָ֔ה 13:תָּמִ֥ים 14:יַקְרִיבֶ֖נּוּ 15:לִפְנֵ֥י 16:יְהוָֽה׃
+EN: “If one’s offering#0 is a peace offering#1 and he#0 offers an animal from the#0 herd, whether male or female, he#1 must present it without blemish before the#1 LORD.
+g 0 = If
+g 1 2 = a peace offering
+g 3 = one’s offering
+g 4 = and
+g 5 = from
+g 6 = the#0 herd
+g 7 = he#0
+g 8 = offers
+g 9 = whether
+g 10 = male
+g 11 = or
+g 12 = female
+g 13 = without blemish
+g 14 = he#1 must present it
+g 15 = before
+g 16 = the#1 LORD
+t is = Supplied copula in the condition about the offering.
+t an animal = Supplied object of “offers”, referring to the animal from the herd.
+
+@ 3:2
+HE: וְסָמַ֤ךְ יָדוֹ֙ עַל־רֹ֣אשׁ קָרְבָּנ֔וֹ וּשְׁחָט֕וֹ פֶּ֖תַח אֹ֣הֶל מוֹעֵ֑ד וְזָרְק֡וּ בְּנֵי֩ אַהֲרֹ֨ן הַכֹּהֲנִ֧ים אֶת־הַדָּ֛ם עַל־הַמִּזְבֵּ֖חַ סָבִֽיב׃
+TOK: 0:וְסָמַ֤ךְ 1:יָדוֹ֙ 2:עַל־ 3:רֹ֣אשׁ 4:קָרְבָּנ֔וֹ 5:וּשְׁחָט֕וֹ 6:פֶּ֖תַח 7:אֹ֣הֶל 8:מוֹעֵ֑ד 9:וְזָרְק֡וּ 10:בְּנֵי֩ 11:אַהֲרֹ֨ן 12:הַכֹּהֲנִ֧ים 13:אֶת־ 14:הַדָּ֛ם 15:עַל־ 16:הַמִּזְבֵּ֖חַ 17:סָבִֽיב׃
+EN: He is to#0 lay his hand on#0 the#0 head of#0 the#1 offering and slaughter it at the#2 entrance to#1 the#3 Tent of#1 Meeting. Then Aaron’s sons the#4 priests shall sprinkle the#5 blood on#1 all sides of#2 the#6 altar.
+g 0 = He is to lay
+g 1 = his hand
+g 2 = on#0
+g 3 = the#0 head
+g 4 = of#0 the offering
+g 5 = and slaughter it
+g 6 = at the entrance
+g 7 8 = to#1 the Tent of Meeting
+g 9 = Then + shall sprinkle
+g 10 = sons
+g 11 = Aaron’s
+g 12 = the#4 priests
+g 14 = the#5 blood
+g 15 = on#1
+g 16 = the#6 altar
+g 17 = all sides of
+s 13 = The object marker has no English counterpart.
+
+@ 3:3
+HE: וְהִקְרִיב֙ מִזֶּ֣בַח הַשְּׁלָמִ֔ים אִשֶּׁ֖ה לַיהוָ֑ה אֶת־הַחֵ֙לֶב֙ הַֽמְכַסֶּ֣ה אֶת־הַקֶּ֔רֶב וְאֵת֙ כָּל־הַחֵ֔לֶב אֲשֶׁ֖ר עַל־הַקֶּֽרֶב׃
+TOK: 0:וְהִקְרִיב֙ 1:מִזֶּ֣בַח 2:הַשְּׁלָמִ֔ים 3:אִשֶּׁ֖ה 4:לַיהוָ֑ה 5:אֶת־ 6:הַחֵ֙לֶב֙ 7:הַֽמְכַסֶּ֣ה 8:אֶת־ 9:הַקֶּ֔רֶב 10:וְאֵת֙ 11:כָּל־ 12:הַחֵ֔לֶב 13:אֲשֶׁ֖ר 14:עַל־ 15:הַקֶּֽרֶב׃
+EN: From the#0 peace offering#0 he is#0 to#0 bring an offering#1 made by fire to#1 the#1 LORD: the#2 fat#0 that#0 covers the#3 entrails, all the#4 fat#1 that#1 is#1 on them,
+g 0 = he is to bring
+g 1 2 = From the peace offering
+g 3 = an offering made by fire
+g 4 = to#1 the LORD
+g 6 = the#2 fat
+g 7 = that#0 covers
+g 9 = the#3 entrails
+g 11 = all
+g 12 = the#4 fat
+g 13 = that#1
+g 14 = on
+g 15 = them
+s 5 8 10 = The object markers have no independent English counterpart.
+t is#1 = Supplied copula in the location of the fat.
+
+@ 3:4
+HE: וְאֵת֙ שְׁתֵּ֣י הַכְּלָיֹ֔ת וְאֶת־הַחֵ֙לֶב֙ אֲשֶׁ֣ר עֲלֵהֶ֔ן אֲשֶׁ֖ר עַל־הַכְּסָלִ֑ים וְאֶת־הַיֹּתֶ֙רֶת֙ עַל־הַכָּבֵ֔ד עַל־הַכְּלָי֖וֹת יְסִירֶֽנָּה׃
+TOK: 0:וְאֵת֙ 1:שְׁתֵּ֣י 2:הַכְּלָיֹ֔ת 3:וְאֶת־ 4:הַחֵ֙לֶב֙ 5:אֲשֶׁ֣ר 6:עֲלֵהֶ֔ן 7:אֲשֶׁ֖ר 8:עַל־ 9:הַכְּסָלִ֑ים 10:וְאֶת־ 11:הַיֹּתֶ֙רֶת֙ 12:עַל־ 13:הַכָּבֵ֔ד 14:עַל־ 15:הַכְּלָי֖וֹת 16:יְסִירֶֽנָּה׃
+EN: both kidneys#0 with#0 the#0 fat on them near the#1 loins, and the#2 lobe of the#3 liver, which he is to remove with#1 the#4 kidneys#1.
+g 1 = both
+g 2 = kidneys#0
+g 3 = with#0
+g 4 = the#0 fat
+g 6 = on them
+g 8 = near
+g 9 = the#1 loins
+g 10 = and
+g 11 = the#2 lobe
+g 12 = of
+g 13 = the#3 liver
+g 14 = with#1
+g 15 = the#4 kidneys
+g 16 = which he is to remove
+s 0 = The initial conjunction and object marker are implicit in the continuing list.
+s 5 7 = The relatives are implicit in the consecutive descriptions of the fat.
+
+@ 3:5
+HE: וְהִקְטִ֨ירוּ אֹת֤וֹ בְנֵֽי־אַהֲרֹן֙ הַמִּזְבֵּ֔חָה עַל־הָ֣עֹלָ֔ה אֲשֶׁ֥ר עַל־הָעֵצִ֖ים אֲשֶׁ֣ר עַל־הָאֵ֑שׁ אִשֵּׁ֛ה רֵ֥יחַ נִיחֹ֖חַ לַֽיהוָֽה׃
+TOK: 0:וְהִקְטִ֨ירוּ 1:אֹת֤וֹ 2:בְנֵֽי־ 3:אַהֲרֹן֙ 4:הַמִּזְבֵּ֔חָה 5:עַל־ 6:הָ֣עֹלָ֔ה 7:אֲשֶׁ֥ר 8:עַל־ 9:הָעֵצִ֖ים 10:אֲשֶׁ֣ר 11:עַל־ 12:הָאֵ֑שׁ 13:אִשֵּׁ֛ה 14:רֵ֥יחַ 15:נִיחֹ֖חַ 16:לַֽיהוָֽה׃
+EN: Then Aaron’s sons are to#0 burn it on#0 the#0 altar atop the#1 burnt offering#0 that is on#1 the#2 burning wood, as an offering#1 made by fire, a pleasing aroma to#1 the#3 LORD.
+g 0 = Then + are to burn
+g 1 = it
+g 2 = sons
+g 3 = Aaron’s
+g 4 = on#0 the altar
+g 5 = atop
+g 6 = the#1 burnt offering
+g 7 = that
+g 8 = on#1
+g 9 = the#2 + wood
+g 10 11 12 = burning
+g 13 = as an offering made by fire
+g 14 = a + aroma
+g 15 = pleasing
+g 16 = to#1 the LORD
+t is = Supplied copula in the location of the burnt offering.
+
+@ 3:6
+HE: וְאִם־מִן־הַצֹּ֧אן קָרְבָּנ֛וֹ לְזֶ֥בַח שְׁלָמִ֖ים לַיהוָ֑ה זָכָר֙ א֣וֹ נְקֵבָ֔ה תָּמִ֖ים יַקְרִיבֶֽנּוּ׃
+TOK: 0:וְאִם־ 1:מִן־ 2:הַצֹּ֧אן 3:קָרְבָּנ֛וֹ 4:לְזֶ֥בַח 5:שְׁלָמִ֖ים 6:לַיהוָ֑ה 7:זָכָר֙ 8:א֣וֹ 9:נְקֵבָ֔ה 10:תָּמִ֖ים 11:יַקְרִיבֶֽנּוּ׃
+EN: If, however, one’s peace offering to the#0 LORD is from the#1 flock, he must present a male or female without blemish.
+g 0 = If, however
+g 1 = from
+g 2 = the#1 flock
+g 3 = one’s
+g 4 5 = peace offering
+g 6 = to the LORD
+g 7 = a male
+g 8 = or
+g 9 = female
+g 10 = without blemish
+g 11 = he must present
+t is = Supplied copula in the condition about the offering.
+
+@ 3:7
+HE: אִם־כֶּ֥שֶׂב הֽוּא־מַקְרִ֖יב אֶת־קָרְבָּנ֑וֹ וְהִקְרִ֥יב אֹת֖וֹ לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:אִם־ 1:כֶּ֥שֶׂב 2:הֽוּא־ 3:מַקְרִ֖יב 4:אֶת־ 5:קָרְבָּנ֑וֹ 6:וְהִקְרִ֥יב 7:אֹת֖וֹ 8:לִפְנֵ֥י 9:יְהוָֽה׃
+EN: If he#0 is presenting a lamb for his offering, he#1 must present it before the LORD.
+g 0 = If
+g 1 = a lamb
+g 2 = he#0
+g 3 = is presenting
+g 5 = for his offering
+g 6 = he#1 must present
+g 7 = it
+g 8 = before
+g 9 = the LORD
+s 4 = The object marker has no English counterpart.
+
+@ 3:8
+HE: וְסָמַ֤ךְ אֶת־יָדוֹ֙ עַל־רֹ֣אשׁ קָרְבָּנ֔וֹ וְשָׁחַ֣ט אֹת֔וֹ לִפְנֵ֖י אֹ֣הֶל מוֹעֵ֑ד וְ֠זָרְקוּ בְּנֵ֨י אַהֲרֹ֧ן אֶת־דָּמ֛וֹ עַל־הַמִּזְבֵּ֖חַ סָבִֽיב׃
+TOK: 0:וְסָמַ֤ךְ 1:אֶת־ 2:יָדוֹ֙ 3:עַל־ 4:רֹ֣אשׁ 5:קָרְבָּנ֔וֹ 6:וְשָׁחַ֣ט 7:אֹת֔וֹ 8:לִפְנֵ֖י 9:אֹ֣הֶל 10:מוֹעֵ֑ד 11:וְ֠זָרְקוּ 12:בְּנֵ֨י 13:אַהֲרֹ֧ן 14:אֶת־ 15:דָּמ֛וֹ 16:עַל־ 17:הַמִּזְבֵּ֖חַ 18:סָבִֽיב׃
+EN: He is to lay his#0 hand on#0 the#0 head of#0 his#1 offering and slaughter it in front of#1 the#1 Tent of#2 Meeting. Then Aaron’s sons shall sprinkle its blood on#1 all sides of#3 the#2 altar.
+g 0 = He is to lay
+g 2 = his#0 hand
+g 3 = on#0
+g 4 = the#0 head
+g 5 = of#0 his offering
+g 6 = and slaughter
+g 7 = it
+g 8 = in front of
+g 9 10 = the#1 Tent of Meeting
+g 11 = Then + shall sprinkle
+g 12 = sons
+g 13 = Aaron’s
+g 15 = its blood
+g 16 = on#1
+g 17 = the#2 altar
+g 18 = all sides of
+s 1 14 = The object markers have no English counterpart.
+
+@ 3:9
+HE: וְהִקְרִ֨יב מִזֶּ֣בַח הַשְּׁלָמִים֮ אִשֶּׁ֣ה לַיהוָה֒ חֶלְבּוֹ֙ הָאַלְיָ֣ה תְמִימָ֔ה לְעֻמַּ֥ת הֶעָצֶ֖ה יְסִירֶ֑נָּה וְאֶת־הַחֵ֙לֶב֙ הַֽמְכַסֶּ֣ה אֶת־הַקֶּ֔רֶב וְאֵת֙ כָּל־הַחֵ֔לֶב אֲשֶׁ֖ר עַל־הַקֶּֽרֶב׃
+TOK: 0:וְהִקְרִ֨יב 1:מִזֶּ֣בַח 2:הַשְּׁלָמִים֮ 3:אִשֶּׁ֣ה 4:לַיהוָה֒ 5:חֶלְבּוֹ֙ 6:הָאַלְיָ֣ה 7:תְמִימָ֔ה 8:לְעֻמַּ֥ת 9:הֶעָצֶ֖ה 10:יְסִירֶ֑נָּה 11:וְאֶת־ 12:הַחֵ֙לֶב֙ 13:הַֽמְכַסֶּ֣ה 14:אֶת־ 15:הַקֶּ֔רֶב 16:וְאֵת֙ 17:כָּל־ 18:הַחֵ֔לֶב 19:אֲשֶׁ֖ר 20:עַל־ 21:הַקֶּֽרֶב׃
+EN: And from the#0 peace offering#0 he shall bring an offering#1 made by fire to#0 the#1 LORD consisting of its fat#0: the#2 entire fat#1 tail cut off close to#1 the#3 backbone, the#4 fat#2 that#0 covers the#5 entrails, all the#6 fat#3 that#1 is on them,
+g 0 = And + he shall bring
+g 1 2 = from the peace offering
+g 3 = an offering made by fire
+g 4 = to#0 the LORD
+g 5 = of its fat
+g 6 = the#2 + fat#1 tail
+g 7 = entire
+g 8 = close to
+g 9 = the#3 backbone
+g 10 = cut off
+g 12 = the#4 fat
+g 13 = that#0 covers
+g 15 = the#5 entrails
+g 17 = all
+g 18 = the#6 fat
+g 19 = that#1
+g 20 = on
+g 21 = them
+s 11 14 16 = The object markers have no independent English counterpart.
+t consisting = Supplied participle presenting the following portion of the offering.
+t is = Supplied copula in the location of the fat.
+
+@ 3:10
+HE: וְאֵת֙ שְׁתֵּ֣י הַכְּלָיֹ֔ת וְאֶת־הַחֵ֙לֶב֙ אֲשֶׁ֣ר עֲלֵהֶ֔ן אֲשֶׁ֖ר עַל־הַכְּסָלִ֑ים וְאֶת־הַיֹּתֶ֙רֶת֙ עַל־הַכָּבֵ֔ד עַל־הַכְּלָיֹ֖ת יְסִירֶֽנָּה׃
+TOK: 0:וְאֵת֙ 1:שְׁתֵּ֣י 2:הַכְּלָיֹ֔ת 3:וְאֶת־ 4:הַחֵ֙לֶב֙ 5:אֲשֶׁ֣ר 6:עֲלֵהֶ֔ן 7:אֲשֶׁ֖ר 8:עַל־ 9:הַכְּסָלִ֑ים 10:וְאֶת־ 11:הַיֹּתֶ֙רֶת֙ 12:עַל־ 13:הַכָּבֵ֔ד 14:עַל־ 15:הַכְּלָיֹ֖ת 16:יְסִירֶֽנָּה׃
+EN: both kidneys#0 with#0 the#0 fat on them near the#1 loins, and the#2 lobe of the#3 liver, which he is to remove with#1 the#4 kidneys#1.
+g 1 = both
+g 2 = kidneys#0
+g 3 = with#0
+g 4 = the#0 fat
+g 6 = on them
+g 8 = near
+g 9 = the#1 loins
+g 10 = and
+g 11 = the#2 lobe
+g 12 = of
+g 13 = the#3 liver
+g 14 = with#1
+g 15 = the#4 kidneys
+g 16 = which he is to remove
+s 0 = The initial conjunction and object marker are implicit in the continuing list.
+s 5 7 = The relatives are implicit in the consecutive descriptions of the fat.
+
+@ 3:11
+HE: וְהִקְטִיר֥וֹ הַכֹּהֵ֖ן הַמִּזְבֵּ֑חָה לֶ֥חֶם אִשֶּׁ֖ה לַיהוָֽה׃
+TOK: 0:וְהִקְטִיר֥וֹ 1:הַכֹּהֵ֖ן 2:הַמִּזְבֵּ֑חָה 3:לֶ֥חֶם 4:אִשֶּׁ֖ה 5:לַיהוָֽה׃
+EN: Then the#0 priest is to#0 burn them on the#1 altar as food, an offering made by fire to#1 the#2 LORD.
+g 0 = Then + is to burn them
+g 1 = the#0 priest
+g 2 = on the altar
+g 3 = as food
+g 4 = an offering made by fire
+g 5 = to#1 the LORD
+
+@ 3:12
+HE: וְאִ֥ם עֵ֖ז קָרְבָּנ֑וֹ וְהִקְרִיב֖וֹ לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְאִ֥ם 1:עֵ֖ז 2:קָרְבָּנ֑וֹ 3:וְהִקְרִיב֖וֹ 4:לִפְנֵ֥י 5:יְהוָֽה׃
+EN: If one’s offering is#0 a goat, he is#1 to present it before the LORD.
+g 0 = If
+g 1 = a goat
+g 2 = one’s offering
+g 3 = he is to present it
+g 4 = before
+g 5 = the LORD
+t is#0 = Supplied copula in the condition about the offering.
+
+@ 3:13
+HE: וְסָמַ֤ךְ אֶת־יָדוֹ֙ עַל־רֹאשׁ֔וֹ וְשָׁחַ֣ט אֹת֔וֹ לִפְנֵ֖י אֹ֣הֶל מוֹעֵ֑ד וְ֠זָרְקוּ בְּנֵ֨י אַהֲרֹ֧ן אֶת־דָּמ֛וֹ עַל־הַמִּזְבֵּ֖חַ סָבִֽיב׃
+TOK: 0:וְסָמַ֤ךְ 1:אֶת־ 2:יָדוֹ֙ 3:עַל־ 4:רֹאשׁ֔וֹ 5:וְשָׁחַ֣ט 6:אֹת֔וֹ 7:לִפְנֵ֖י 8:אֹ֣הֶל 9:מוֹעֵ֑ד 10:וְ֠זָרְקוּ 11:בְּנֵ֨י 12:אַהֲרֹ֧ן 13:אֶת־ 14:דָּמ֛וֹ 15:עַל־ 16:הַמִּזְבֵּ֖חַ 17:סָבִֽיב׃
+EN: He must lay his hand on#0 its#0 head and slaughter it in front of#0 the#0 Tent of#1 Meeting. Then Aaron’s sons shall sprinkle its#1 blood on#1 all sides of#2 the#1 altar.
+g 0 = He must lay
+g 2 = his hand
+g 3 = on#0
+g 4 = its#0 head
+g 5 = and slaughter
+g 6 = it
+g 7 = in front of
+g 8 9 = the#0 Tent of Meeting
+g 10 = Then + shall sprinkle
+g 11 = sons
+g 12 = Aaron’s
+g 14 = its#1 blood
+g 15 = on#1
+g 16 = the#1 altar
+g 17 = all sides of
+s 1 13 = The object markers have no English counterpart.
+
+@ 3:14
+HE: וְהִקְרִ֤יב מִמֶּ֙נּוּ֙ קָרְבָּנ֔וֹ אִשֶּׁ֖ה לַֽיהוָ֑ה אֶת־הַחֵ֙לֶב֙ הַֽמְכַסֶּ֣ה אֶת־הַקֶּ֔רֶב וְאֵת֙ כָּל־הַחֵ֔לֶב אֲשֶׁ֖ר עַל־הַקֶּֽרֶב׃
+TOK: 0:וְהִקְרִ֤יב 1:מִמֶּ֙נּוּ֙ 2:קָרְבָּנ֔וֹ 3:אִשֶּׁ֖ה 4:לַֽיהוָ֑ה 5:אֶת־ 6:הַחֵ֙לֶב֙ 7:הַֽמְכַסֶּ֣ה 8:אֶת־ 9:הַקֶּ֔רֶב 10:וְאֵת֙ 11:כָּל־ 12:הַחֵ֔לֶב 13:אֲשֶׁ֖ר 14:עַל־ 15:הַקֶּֽרֶב׃
+EN: And from his offering#0 he shall present an offering#1 made by fire to the#0 LORD: the#1 fat#0 that#0 covers the#2 entrails, all the#3 fat#1 that#1 is on them,
+g 0 = And + he shall present
+g 1 = from
+g 2 = his offering
+g 3 = an offering made by fire
+g 4 = to the LORD
+g 6 = the#1 fat
+g 7 = that#0 covers
+g 9 = the#2 entrails
+g 11 = all
+g 12 = the#3 fat
+g 13 = that#1
+g 14 = on
+g 15 = them
+s 5 8 10 = The object markers have no independent English counterpart.
+t is = Supplied copula in the location of the fat.
+
+@ 3:15
+HE: וְאֵת֙ שְׁתֵּ֣י הַכְּלָיֹ֔ת וְאֶת־הַחֵ֙לֶב֙ אֲשֶׁ֣ר עֲלֵהֶ֔ן אֲשֶׁ֖ר עַל־הַכְּסָלִ֑ים וְאֶת־הַיֹּתֶ֙רֶת֙ עַל־הַכָּבֵ֔ד עַל־הַכְּלָיֹ֖ת יְסִירֶֽנָּה׃
+TOK: 0:וְאֵת֙ 1:שְׁתֵּ֣י 2:הַכְּלָיֹ֔ת 3:וְאֶת־ 4:הַחֵ֙לֶב֙ 5:אֲשֶׁ֣ר 6:עֲלֵהֶ֔ן 7:אֲשֶׁ֖ר 8:עַל־ 9:הַכְּסָלִ֑ים 10:וְאֶת־ 11:הַיֹּתֶ֙רֶת֙ 12:עַל־ 13:הַכָּבֵ֔ד 14:עַל־ 15:הַכְּלָיֹ֖ת 16:יְסִירֶֽנָּה׃
+EN: both kidneys#0 with#0 the#0 fat on them near the#1 loins, and the#2 lobe of the#3 liver, which he is to remove with#1 the#4 kidneys#1.
+g 1 = both
+g 2 = kidneys#0
+g 3 = with#0
+g 4 = the#0 fat
+g 6 = on them
+g 8 = near
+g 9 = the#1 loins
+g 10 = and
+g 11 = the#2 lobe
+g 12 = of
+g 13 = the#3 liver
+g 14 = with#1
+g 15 = the#4 kidneys
+g 16 = which he is to remove
+s 0 = The initial conjunction and object marker are implicit in the continuing list.
+s 5 7 = The relatives are implicit in the consecutive descriptions of the fat.
+
+@ 3:16
+HE: וְהִקְטִירָ֥ם הַכֹּהֵ֖ן הַמִּזְבֵּ֑חָה לֶ֤חֶם אִשֶּׁה֙ לְרֵ֣יחַ נִיחֹ֔חַ כָּל־חֵ֖לֶב לַיהוָֽה׃
+TOK: 0:וְהִקְטִירָ֥ם 1:הַכֹּהֵ֖ן 2:הַמִּזְבֵּ֑חָה 3:לֶ֤חֶם 4:אִשֶּׁה֙ 5:לְרֵ֣יחַ 6:נִיחֹ֔חַ 7:כָּל־ 8:חֵ֖לֶב 9:לַיהוָֽה׃
+EN: Then the#0 priest is#0 to burn the#1 food on the#2 altar as an offering made by fire, a pleasing aroma. All the#3 fat is#1 the#4 LORD’s.
+g 0 = Then + is#0 to burn
+g 1 = the#0 priest
+g 2 = on the altar
+g 3 = the#1 food
+g 4 = as an offering made by fire
+g 5 = a + aroma
+g 6 = pleasing
+g 7 = All
+g 8 = the#3 fat
+g 9 = the#4 LORD’s
+t is#1 = Supplied copula expressing the LORD's possession.
+
+@ 3:17
+HE: חֻקַּ֤ת עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם בְּכֹ֖ל מֽוֹשְׁבֹתֵיכֶ֑ם כָּל־חֵ֥לֶב וְכָל־דָּ֖ם לֹ֥א תֹאכֵֽלוּ׃
+TOK: 0:חֻקַּ֤ת 1:עוֹלָם֙ 2:לְדֹרֹ֣תֵיכֶ֔ם 3:בְּכֹ֖ל 4:מֽוֹשְׁבֹתֵיכֶ֑ם 5:כָּל־ 6:חֵ֥לֶב 7:וְכָל־ 8:דָּ֖ם 9:לֹ֥א 10:תֹאכֵֽלוּ׃
+EN: This is a permanent statute for the generations to come, wherever you live: You must not eat any#0 fat or any#1 blood.”
+g 0 = statute
+g 1 = a permanent
+g 2 = for the generations to come
+g 3 = wherever
+g 4 = you live
+g 5 = any#0
+g 6 = fat
+g 7 = or any
+g 8 = blood
+g 9 = not
+g 10 = You must + eat
+t This is = Supplied subject and copula introducing the statute.

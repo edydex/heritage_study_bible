@@ -1,0 +1,252 @@
+# Old Testament BSB review: Isaiah 62
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 62:1
+HE: לְמַ֤עַן צִיּוֹן֙ לֹ֣א אֶחֱשֶׁ֔ה וּלְמַ֥עַן יְרוּשָׁלִַ֖ם לֹ֣א אֶשְׁק֑וֹט עַד־יֵצֵ֤א כַנֹּ֙גַהּ֙ צִדְקָ֔הּ וִישׁוּעָתָ֖הּ כְּלַפִּ֥יד יִבְעָֽר׃
+TOK: 0:לְמַ֤עַן 1:צִיּוֹן֙ 2:לֹ֣א 3:אֶחֱשֶׁ֔ה 4:וּלְמַ֥עַן 5:יְרוּשָׁלִַ֖ם 6:לֹ֣א 7:אֶשְׁק֑וֹט 8:עַד־ 9:יֵצֵ֤א 10:כַנֹּ֙גַהּ֙ 11:צִדְקָ֔הּ 12:וִישׁוּעָתָ֖הּ 13:כְּלַפִּ֥יד 14:יִבְעָֽר׃
+EN: For Zion’s sake#0 I#0 will#0 not#0 keep#0 silent, and for Jerusalem’s sake#1 I#1 will#1 not#1 keep#1 still, until her#0 righteousness shines like#0 a#0 bright light, her#1 salvation like#1 a#1 blazing torch.
+g 2 = I#0 will not
+g 3 = keep#0 silent
+g 6 = I#1 will not
+g 7 = keep#1 still
+g 8 = until
+g 9 = shines
+g 10 = like#0 a bright light
+g 11 = her#0 righteousness
+g 12 = her#1 salvation
+g 0 = For + sake#0
+g 1 = Zion’s
+g 4 = and for + sake#1
+g 5 = Jerusalem’s
+g 13 = like#1 a + torch
+g 14 = blazing
+
+@ 62:2
+HE: וְרָא֤וּ גוֹיִם֙ צִדְקֵ֔ךְ וְכָל־מְלָכִ֖ים כְּבוֹדֵ֑ךְ וְקֹ֤רָא לָךְ֙ שֵׁ֣ם חָדָ֔שׁ אֲשֶׁ֛ר פִּ֥י יְהוָ֖ה יִקֳּבֶֽנּוּ׃
+TOK: 0:וְרָא֤וּ 1:גוֹיִם֙ 2:צִדְקֵ֔ךְ 3:וְכָל־ 4:מְלָכִ֖ים 5:כְּבוֹדֵ֑ךְ 6:וְקֹ֤רָא 7:לָךְ֙ 8:שֵׁ֣ם 9:חָדָ֔שׁ 10:אֲשֶׁ֛ר 11:פִּ֥י 12:יְהוָ֖ה 13:יִקֳּבֶֽנּוּ׃
+EN: Nations will#0 see your#0 righteousness, and all kings your#1 glory. You will#1 be called by a new name that the#0 mouth of the#1 LORD will#2 bestow.
+g 0 = will#0 see
+g 1 = Nations
+g 2 = your#0 righteousness
+g 3 = and all
+g 4 = kings
+g 5 = your#1 glory
+g 9 = a new
+g 10 = that
+g 11 = the#0 mouth
+g 12 = of the LORD
+g 13 = will#2 bestow
+g 6 = will#1 be called
+g 7 = You
+g 8 = by + name
+
+@ 62:3
+HE: וְהָיִ֛יתְ עֲטֶ֥רֶת תִּפְאֶ֖רֶת בְּיַד־יְהוָ֑ה וצנוף מְלוּכָ֖ה בְּכַף־אֱלֹהָֽיִךְ׃
+TOK: 0:וְהָיִ֛יתְ 1:עֲטֶ֥רֶת 2:תִּפְאֶ֖רֶת 3:בְּיַד־ 4:יְהוָ֑ה 5:וצנוף 6:מְלוּכָ֖ה 7:בְּכַף־ 8:אֱלֹהָֽיִךְ׃
+EN: You will be a#0 crown of#0 glory in#0 the#0 hand of#1 the#1 LORD, a#1 royal diadem in#1 the#2 palm of#2 your God.
+g 0 = You will be
+g 1 = a#0 crown
+g 2 = of#0 glory
+g 3 = in#0 the hand
+g 4 = of#1 the LORD
+g 7 = in#1 the palm
+g 8 = of#2 your God
+g 5 = a#1 + diadem
+g 6 = royal
+
+@ 62:4
+HE: לֹֽא־יֵאָמֵר֩ לָ֨ךְ ע֜וֹד עֲזוּבָ֗ה וּלְאַרְצֵךְ֙ לֹא־יֵאָמֵ֥ר עוֹד֙ שְׁמָמָ֔ה כִּ֣י לָ֗ךְ יִקָּרֵא֙ חֶפְצִי־בָ֔הּ וּלְאַרְצֵ֖ךְ בְּעוּלָ֑ה כִּֽי־חָפֵ֤ץ יְהוָה֙ בָּ֔ךְ וְאַרְצֵ֖ךְ תִּבָּעֵֽל׃
+TOK: 0:לֹֽא־ 1:יֵאָמֵר֩ 2:לָ֨ךְ 3:ע֜וֹד 4:עֲזוּבָ֗ה 5:וּלְאַרְצֵךְ֙ 6:לֹא־ 7:יֵאָמֵ֥ר 8:עוֹד֙ 9:שְׁמָמָ֔ה 10:כִּ֣י 11:לָ֗ךְ 12:יִקָּרֵא֙ 13:חֶפְצִי־ 14:בָ֔הּ 15:וּלְאַרְצֵ֖ךְ 16:בְּעוּלָ֑ה 17:כִּֽי־ 18:חָפֵ֤ץ 19:יְהוָה֙ 20:בָּ֔ךְ 21:וְאַרְצֵ֖ךְ 22:תִּבָּעֵֽל׃
+EN: No longer will#0 you#0 be#0 called#0 Forsaken, nor your#0 land#0 named Desolate; but you#1 will#1 be#1 called#1 Hephzibah, and#0 your#1 land#1 Beulah; for the LORD will#2 take delight in you#2, and#1 your#2 land#2 will#3 be#2 His bride.
+g 0 = No
+g 3 = longer
+g 4 = Forsaken
+g 5 6 = nor your land
+g 7 = named
+g 9 = Desolate
+g 10 = but
+g 11 = you#1
+g 12 = will#1 be called
+g 13 14 = Hephzibah
+g 15 = and#0 your land
+g 16 = Beulah
+g 17 = for
+g 18 = will#2 take delight
+g 19 = the LORD
+g 20 = in you
+g 21 = and#1 your land
+g 1 = will#0 + be#0 called
+g 2 = you#0
+g 22 = will#3 be + bride
+s 8 = second occurrence of any longer implicit in English parallelism
+t His = BSB makes the implied husband explicit
+
+@ 62:5
+HE: כִּֽי־יִבְעַ֤ל בָּחוּר֙ בְּתוּלָ֔ה יִבְעָל֖וּךְ בָּנָ֑יִךְ וּמְשׂ֤וֹשׂ חָתָן֙ עַל־כַּלָּ֔ה יָשִׂ֥ישׂ עָלַ֖יִךְ אֱלֹהָֽיִךְ׃
+TOK: 0:כִּֽי־ 1:יִבְעַ֤ל 2:בָּחוּר֙ 3:בְּתוּלָ֔ה 4:יִבְעָל֖וּךְ 5:בָּנָ֑יִךְ 6:וּמְשׂ֤וֹשׂ 7:חָתָן֙ 8:עַל־ 9:כַּלָּ֔ה 10:יָשִׂ֥ישׂ 11:עָלַ֖יִךְ 12:אֱלֹהָֽיִךְ׃
+EN: For as#0 a#0 young#0 man marries a#1 young#1 woman, so#0 your#0 sons will#0 marry you#0; and as#1 a#2 bridegroom rejoices over#0 his bride, so#1 your#1 God will#1 rejoice over#1 you#1.
+g 0 = For
+g 1 = marries
+g 3 = a#1 young woman
+g 4 = will#0 marry you
+g 8 = over#0
+g 9 = his bride
+g 10 = will#1 rejoice
+g 11 = over#1 you
+g 2 = a#0 young man
+g 5 = your#0 sons
+g 6 = and as + rejoices
+g 7 = a#2 bridegroom
+g 12 = your#1 God
+t as#0 = English introduces the first comparison
+t so#0 = English introduces the result of the first comparison
+t so#1 = English introduces the result of the second comparison
+
+@ 62:6
+HE: עַל־חוֹמֹתַ֣יִךְ יְרוּשָׁלִַ֗ם הִפְקַ֙דְתִּי֙ שֹֽׁמְרִ֔ים כָּל־הַיּ֧וֹם וְכָל־הַלַּ֛יְלָה תָּמִ֖יד לֹ֣א יֶחֱשׁ֑וּ הַמַּזְכִּרִים֙ אֶת־יְהוָ֔ה אַל־דֳּמִ֖י לָכֶֽם׃
+TOK: 0:עַל־ 1:חוֹמֹתַ֣יִךְ 2:יְרוּשָׁלִַ֗ם 3:הִפְקַ֙דְתִּי֙ 4:שֹֽׁמְרִ֔ים 5:כָּל־ 6:הַיּ֧וֹם 7:וְכָל־ 8:הַלַּ֛יְלָה 9:תָּמִ֖יד 10:לֹ֣א 11:יֶחֱשׁ֑וּ 12:הַמַּזְכִּרִים֙ 13:אֶת־ 14:יְהוָ֔ה 15:אַל־ 16:דֳּמִ֖י 17:לָכֶֽם׃
+EN: On your walls, O Jerusalem, I have posted watchmen; they will never be silent day or night. You who call on the LORD shall take no rest for yourselves,
+g 0 = On
+g 1 = your walls
+g 2 = O Jerusalem
+g 3 = I have posted
+g 4 = watchmen
+g 9 10 = they will never
+g 11 = be silent
+g 15 = shall take no
+g 16 = rest
+g 17 = for yourselves
+g 5 6 = day
+g 7 8 = or night
+g 12 = You who call on
+g 14 = the LORD
+s 13 = object marker without separate English wording
+
+@ 62:7
+HE: וְאַֽל־תִּתְּנ֥וּ דֳמִ֖י ל֑וֹ עַד־יְכוֹנֵ֞ן וְעַד־יָשִׂ֧ים אֶת־יְרֽוּשָׁלִַ֛ם תְּהִלָּ֖ה בָּאָֽרֶץ׃
+TOK: 0:וְאַֽל־ 1:תִּתְּנ֥וּ 2:דֳמִ֖י 3:ל֑וֹ 4:עַד־ 5:יְכוֹנֵ֞ן 6:וְעַד־ 7:יָשִׂ֧ים 8:אֶת־ 9:יְרֽוּשָׁלִַ֛ם 10:תְּהִלָּ֖ה 11:בָּאָֽרֶץ׃
+EN: nor give Him any rest until He establishes Jerusalem and makes her the#0 praise of the#1 earth.
+g 0 = nor
+g 1 = give
+g 2 = any rest
+g 3 = Him
+g 4 = until
+g 5 = He establishes
+g 9 = Jerusalem
+g 10 = the#0 praise
+g 11 = of the earth
+g 6 = and
+g 7 = makes
+s 8 = object marker without separate English wording
+t her = English repeats Jerusalem as the object of making
+
+@ 62:8
+HE: נִשְׁבַּ֧ע יְהוָ֛ה בִּֽימִינ֖וֹ וּבִזְר֣וֹעַ עֻזּ֑וֹ אִם־אֶתֵּן֩ אֶת־דְּגָנֵ֨ךְ ע֤וֹד מַֽאֲכָל֙ לְאֹ֣יְבַ֔יִךְ וְאִם־יִשְׁתּ֤וּ בְנֵֽי־נֵכָר֙ תִּֽירוֹשֵׁ֔ךְ אֲשֶׁ֥ר יָגַ֖עַתְּ בּֽוֹ׃
+TOK: 0:נִשְׁבַּ֧ע 1:יְהוָ֛ה 2:בִּֽימִינ֖וֹ 3:וּבִזְר֣וֹעַ 4:עֻזּ֑וֹ 5:אִם־ 6:אֶתֵּן֩ 7:אֶת־ 8:דְּגָנֵ֨ךְ 9:ע֤וֹד 10:מַֽאֲכָל֙ 11:לְאֹ֣יְבַ֔יִךְ 12:וְאִם־ 13:יִשְׁתּ֤וּ 14:בְנֵֽי־ 15:נֵכָר֙ 16:תִּֽירוֹשֵׁ֔ךְ 17:אֲשֶׁ֥ר 18:יָגַ֖עַתְּ 19:בּֽוֹ׃
+EN: The LORD has sworn by#0 His#0 right hand and by#1 His#1 mighty arm: “Never again will#0 I give your#0 grain to your#1 enemies for#0 food, nor will#1 foreigners drink the new wine for#1 which you have toiled.
+g 0 = has sworn
+g 1 = The LORD
+g 2 = by#0 His right hand
+g 3 = and by + arm
+g 4 = His#1 mighty
+g 5 = Never
+g 6 = will#0 I give
+g 8 = your#0 grain
+g 9 = again
+g 10 = for#0 food
+g 11 = to your enemies
+g 16 = the new wine
+g 18 = you have toiled
+g 12 = nor
+g 13 = will#1 + drink
+g 14 15 = foreigners
+g 17 = which
+g 19 = for#1
+s 7 = object marker without separate English wording
+
+@ 62:9
+HE: כִּ֤י מְאַסְפָיו֙ יֹאכְלֻ֔הוּ וְהִֽלְל֖וּ אֶת־יְהוָ֑ה וּֽמְקַבְּצָ֥יו יִשְׁתֻּ֖הוּ בְּחַצְר֥וֹת קָדְשִֽׁי׃
+TOK: 0:כִּ֤י 1:מְאַסְפָיו֙ 2:יֹאכְלֻ֔הוּ 3:וְהִֽלְל֖וּ 4:אֶת־ 5:יְהוָ֑ה 6:וּֽמְקַבְּצָ֥יו 7:יִשְׁתֻּ֖הוּ 8:בְּחַצְר֥וֹת 9:קָדְשִֽׁי׃
+EN: For those#0 who#0 harvest grain will#0 eat it and#0 praise the#0 LORD, and#1 those#1 who#1 gather grapes will#1 drink the#1 wine in My holy courts.”
+g 0 = For
+g 2 = will#0 eat it
+g 3 = and#0 praise
+g 5 = the#0 LORD
+g 7 = will#1 drink the wine
+g 8 = in + courts
+g 9 = My holy
+g 1 = those#0 who harvest grain
+g 6 = and#1 those who gather grapes
+s 4 = object marker without separate English wording
+
+@ 62:10
+HE: עִבְר֤וּ עִבְרוּ֙ בַּשְּׁעָרִ֔ים פַּנּ֖וּ דֶּ֣רֶךְ הָעָ֑ם סֹ֣לּוּ סֹ֤לּוּ הַֽמְסִלָּה֙ סַקְּל֣וּ מֵאֶ֔בֶן הָרִ֥ימוּ נֵ֖ס עַל־הָעַמִּֽים׃
+TOK: 0:עִבְר֤וּ 1:עִבְרוּ֙ 2:בַּשְּׁעָרִ֔ים 3:פַּנּ֖וּ 4:דֶּ֣רֶךְ 5:הָעָ֑ם 6:סֹ֣לּוּ 7:סֹ֤לּוּ 8:הַֽמְסִלָּה֙ 9:סַקְּל֣וּ 10:מֵאֶ֔בֶן 11:הָרִ֥ימוּ 12:נֵ֖ס 13:עַל־ 14:הָעַמִּֽים׃
+EN: Go out#0, go out#1 through the#0 gates; prepare the#1 way for#0 the#2 people! Build it up#0, build up#1 the#3 highway; clear away the#4 stones; raise a banner for#1 the#5 nations!
+g 0 = Go out
+g 1 = go out
+g 2 = through the gates
+g 3 = prepare
+g 4 = the#1 way
+g 5 = for#0 the people
+g 6 = Build it up
+g 7 = build up
+g 8 = the#3 highway
+g 9 = clear away
+g 10 = the#4 stones
+g 11 = raise
+g 12 = a banner
+g 13 = for#1
+g 14 = the#5 nations
+
+@ 62:11
+HE: הִנֵּ֣ה יְהוָ֗ה הִשְׁמִ֙יעַ֙ אֶל־קְצֵ֣ה הָאָ֔רֶץ אִמְרוּ֙ לְבַת־צִיּ֔וֹן הִנֵּ֥ה יִשְׁעֵ֖ךְ בָּ֑א הִנֵּ֤ה שְׂכָרוֹ֙ אִתּ֔וֹ וּפְעֻלָּת֖וֹ לְפָנָֽיו׃
+TOK: 0:הִנֵּ֣ה 1:יְהוָ֗ה 2:הִשְׁמִ֙יעַ֙ 3:אֶל־ 4:קְצֵ֣ה 5:הָאָ֔רֶץ 6:אִמְרוּ֙ 7:לְבַת־ 8:צִיּ֔וֹן 9:הִנֵּ֥ה 10:יִשְׁעֵ֖ךְ 11:בָּ֑א 12:הִנֵּ֤ה 13:שְׂכָרוֹ֙ 14:אִתּ֔וֹ 15:וּפְעֻלָּת֖וֹ 16:לְפָנָֽיו׃
+EN: Behold, the#0 LORD has proclaimed to#0 the#1 ends of the#2 earth, “Say to#1 Daughter Zion: See, your Savior comes! Look, His#0 reward is with Him#0, and His#1 recompense goes before Him#1.”
+g 0 = Behold
+g 1 = the#0 LORD
+g 2 = has proclaimed
+g 3 = to#0
+g 4 = the#1 ends
+g 5 = of the earth
+g 6 = Say
+g 7 = to#1 Daughter
+g 8 = Zion
+g 9 = See
+g 10 = your Savior
+g 11 = comes
+g 12 = Look
+g 13 = His#0 reward
+g 15 = and His recompense
+g 14 = with Him
+g 16 = before Him
+t is = supplied copula in the first reward statement
+t goes = supplied motion verb in the second reward statement
+
+@ 62:12
+HE: וְקָרְא֥וּ לָהֶ֛ם עַם־הַקֹּ֖דֶשׁ גְּאוּלֵ֣י יְהוָ֑ה וְלָךְ֙ יִקָּרֵ֣א דְרוּשָׁ֔ה עִ֖יר לֹ֥א נֶעֱזָֽבָה׃
+TOK: 0:וְקָרְא֥וּ 1:לָהֶ֛ם 2:עַם־ 3:הַקֹּ֖דֶשׁ 4:גְּאוּלֵ֣י 5:יְהוָ֑ה 6:וְלָךְ֙ 7:יִקָּרֵ֣א 8:דְרוּשָׁ֔ה 9:עִ֖יר 10:לֹ֥א 11:נֶעֱזָֽבָה׃
+EN: And they will#0 be#0 called#0 the#0 Holy People, the#1 Redeemed of The LORD; and you will#1 be#1 called#1 Sought Out, A City Not Forsaken.
+g 2 = People
+g 3 = the#0 Holy
+g 4 = the#1 Redeemed
+g 5 = of The LORD
+g 6 = and you
+g 7 = will#1 be called
+g 8 = Sought Out
+g 9 = A City
+g 10 = Not
+g 11 = Forsaken
+g 0 1 = And they will be called

@@ -1,0 +1,413 @@
+# Old Testament BSB review: Deuteronomy 13
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 13:1
+HE: כִּֽי־יָק֤וּם בְּקִרְבְּךָ֙ נָבִ֔יא א֖וֹ חֹלֵ֣ם חֲל֑וֹם וְנָתַ֥ן אֵלֶ֛יךָ א֖וֹת א֥וֹ מוֹפֵֽת׃
+TOK: 0:כִּֽי־ 1:יָק֤וּם 2:בְּקִרְבְּךָ֙ 3:נָבִ֔יא 4:א֖וֹ 5:חֹלֵ֣ם 6:חֲל֑וֹם 7:וְנָתַ֥ן 8:אֵלֶ֛יךָ 9:א֖וֹת 10:א֥וֹ 11:מוֹפֵֽת׃
+EN: If a#0 prophet or#0 dreamer of dreams arises among you#0 and proclaims a#1 sign or#1 wonder to you#1,
+g 0 = If
+g 1 = arises
+g 2 = among you
+g 3 = a#0 prophet
+g 4 = or#0
+g 5 = dreamer
+g 6 = of dreams
+g 7 = and proclaims
+g 8 = to you
+g 9 = a#1 sign
+g 10 = or#1
+g 11 = wonder
+
+@ 13:2
+HE: וּבָ֤א הָאוֹת֙ וְהַמּוֹפֵ֔ת אֲשֶׁר־דִּבֶּ֥ר אֵלֶ֖יךָ לֵאמֹ֑ר נֵֽלְכָ֞ה אַחֲרֵ֨י אֱלֹהִ֧ים אֲחֵרִ֛ים אֲשֶׁ֥ר לֹֽא־יְדַעְתָּ֖ם וְנָֽעָבְדֵֽם׃
+TOK: 0:וּבָ֤א 1:הָאוֹת֙ 2:וְהַמּוֹפֵ֔ת 3:אֲשֶׁר־ 4:דִּבֶּ֥ר 5:אֵלֶ֖יךָ 6:לֵאמֹ֑ר 7:נֵֽלְכָ֞ה 8:אַחֲרֵ֨י 9:אֱלֹהִ֧ים 10:אֲחֵרִ֛ים 11:אֲשֶׁ֥ר 12:לֹֽא־ 13:יְדַעְתָּ֖ם 14:וְנָֽעָבְדֵֽם׃
+EN: and#0 if the sign or wonder he#0 has spoken to you#0 comes about, but he#1 says, “Let us#0 follow other gods (which you#1 have not known) and#1 let us#1 worship them,”
+g 0 = and#0 + comes about
+g 1 = the sign
+g 2 = or wonder
+g 4 = he#0 has spoken
+g 5 = to you
+g 6 = he#1 says
+g 7 8 = Let us follow
+g 9 = gods
+g 10 = other
+g 11 = which
+g 12 = not
+g 13 = you#1 have + known
+g 14 = and#1 let us worship them
+s 3 = English leaves the relative marker after wonder unspoken.
+t if = English restates the condition from the preceding verse.
+t but = English supplies a contrast before the speech.
+
+@ 13:3
+HE: לֹ֣א תִשְׁמַ֗ע אֶל־דִּבְרֵי֙ הַנָּבִ֣יא הַה֔וּא א֛וֹ אֶל־חוֹלֵ֥ם הַחֲל֖וֹם הַה֑וּא כִּ֣י מְנַסֶּ֞ה יְהוָ֤ה אֱלֹֽהֵיכֶם֙ אֶתְכֶ֔ם לָדַ֗עַת הֲיִשְׁכֶ֤ם אֹֽהֲבִים֙ אֶת־יְהוָ֣ה אֱלֹהֵיכֶ֔ם בְּכָל־לְבַבְכֶ֖ם וּבְכָל־נַפְשְׁכֶֽם׃
+TOK: 0:לֹ֣א 1:תִשְׁמַ֗ע 2:אֶל־ 3:דִּבְרֵי֙ 4:הַנָּבִ֣יא 5:הַה֔וּא 6:א֛וֹ 7:אֶל־ 8:חוֹלֵ֥ם 9:הַחֲל֖וֹם 10:הַה֑וּא 11:כִּ֣י 12:מְנַסֶּ֞ה 13:יְהוָ֤ה 14:אֱלֹֽהֵיכֶם֙ 15:אֶתְכֶ֔ם 16:לָדַ֗עַת 17:הֲיִשְׁכֶ֤ם 18:אֹֽהֲבִים֙ 19:אֶת־ 20:יְהוָ֣ה 21:אֱלֹהֵיכֶ֔ם 22:בְּכָל־ 23:לְבַבְכֶ֖ם 24:וּבְכָל־ 25:נַפְשְׁכֶֽם׃
+EN: you#0 must not listen to#0 the#0 words of that prophet or dreamer. For the#1 LORD your#0 God is testing you#1 to#1 find out whether you#2 love Him with#0 all#0 your#1 heart and with#1 all#1 your#2 soul.
+g 0 = not
+g 1 = you#0 must + listen
+g 2 = to#0
+g 3 = the#0 words
+g 4 = prophet
+g 5 = that
+g 6 = or
+g 8 = dreamer
+g 11 = For
+g 12 = is testing
+g 13 = the#1 LORD
+g 14 = your#0 God
+g 15 = you#1
+g 16 = to#1 find out
+g 17 = whether you
+g 18 = love
+g 20 = Him
+g 22 = with#0 all
+g 23 = your#1 heart
+g 24 = and with all
+g 25 = your#2 soul
+s 7 9 10 = English says dreamer without repeating to, of the dream or the demonstrative.
+s 19 = Direct object marker without separate wording.
+s 21 = The final divine title is implicit in Him, linked to token 20.
+t of = English uses of to introduce the possessor of words.
+
+@ 13:4
+HE: אַחֲרֵ֨י יְהוָ֧ה אֱלֹהֵיכֶ֛ם תֵּלֵ֖כוּ וְאֹת֣וֹ תִירָ֑אוּ וְאֶת־מִצְוֺתָ֤יו תִּשְׁמֹ֙רוּ֙ וּבְקֹל֣וֹ תִשְׁמָ֔עוּ וְאֹת֥וֹ תַעֲבֹ֖דוּ וּב֥וֹ תִדְבָּקֽוּן׃
+TOK: 0:אַחֲרֵ֨י 1:יְהוָ֧ה 2:אֱלֹהֵיכֶ֛ם 3:תֵּלֵ֖כוּ 4:וְאֹת֣וֹ 5:תִירָ֑אוּ 6:וְאֶת־ 7:מִצְוֺתָ֤יו 8:תִּשְׁמֹ֙רוּ֙ 9:וּבְקֹל֣וֹ 10:תִשְׁמָ֔עוּ 11:וְאֹת֥וֹ 12:תַעֲבֹ֖דוּ 13:וּב֥וֹ 14:תִדְבָּקֽוּן׃
+EN: You are to#0 follow the LORD your God and#0 fear Him#0. Keep His#0 commandments and#1 listen to#1 His#1 voice; serve Him#1 and#2 hold fast to#2 Him#2.
+g 0 3 = You are to follow
+g 1 = the LORD
+g 2 = your God
+g 4 = and#0 + Him#0
+g 5 = fear
+g 7 = His#0 commandments
+g 8 = Keep
+g 9 = and#1 + to#1 His voice
+g 10 = listen
+g 11 = Him#1
+g 12 = serve
+g 13 = and#2 + to#2 Him
+g 14 = hold fast
+s 6 = The prefixed conjunction and object marker are expressed by a sentence boundary.
+
+@ 13:5
+HE: וְהַנָּבִ֣יא הַה֡וּא א֣וֹ חֹלֵם֩ הַחֲל֨וֹם הַה֜וּא יוּמָ֗ת כִּ֣י דִבֶּר־סָ֠רָה עַל־יְהוָ֨ה אֱלֹֽהֵיכֶ֜ם הַמּוֹצִ֥יא אֶתְכֶ֣ם׀ מֵאֶ֣רֶץ מִצְרַ֗יִם וְהַפֹּֽדְךָ֙ מִבֵּ֣ית עֲבָדִ֔ים לְהַדִּֽיחֲךָ֙ מִן־הַדֶּ֔רֶךְ אֲשֶׁ֧ר צִוְּךָ֛ יְהוָ֥ה אֱלֹהֶ֖יךָ לָלֶ֣כֶת בָּ֑הּ וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּֽךָ׃
+TOK: 0:וְהַנָּבִ֣יא 1:הַה֡וּא 2:א֣וֹ 3:חֹלֵם֩ 4:הַחֲל֨וֹם 5:הַה֜וּא 6:יוּמָ֗ת 7:כִּ֣י 8:דִבֶּר־ 9:סָ֠רָה 10:עַל־ 11:יְהוָ֨ה 12:אֱלֹֽהֵיכֶ֜ם 13:הַמּוֹצִ֥יא 14:אֶתְכֶ֣ם׀ 15:מֵאֶ֣רֶץ 16:מִצְרַ֗יִם 17:וְהַפֹּֽדְךָ֙ 18:מִבֵּ֣ית 19:עֲבָדִ֔ים 20:לְהַדִּֽיחֲךָ֙ 21:מִן־ 22:הַדֶּ֔רֶךְ 23:אֲשֶׁ֧ר 24:צִוְּךָ֛ 25:יְהוָ֥ה 26:אֱלֹהֶ֖יךָ 27:לָלֶ֣כֶת 28:בָּ֑הּ 29:וּבִֽעַרְתָּ֥ 30:הָרָ֖ע 31:מִקִּרְבֶּֽךָ׃
+EN: Such a prophet or dreamer must#0 be put to#0 death, because he#0 has#0 advocated rebellion against the#0 LORD#0 your#0 God#0, who brought you#0 out of#0 the#1 land of#1 Egypt and redeemed you#1 from#0 the#2 house of#2 slavery; he#1 has#1 tried to#1 turn you#2 from#1 the#3 way in which the#4 LORD#1 your#1 God#1 has#2 commanded you#3 to#2 walk. So you#4 must#1 purge the#5 evil from#2 among you#5.
+g 0 = prophet
+g 1 = Such a
+g 2 = or
+g 3 = dreamer
+g 6 = must#0 be put to death
+g 7 = because
+g 8 = he#0 has advocated
+g 9 = rebellion
+g 10 = against
+g 11 = the#0 LORD
+g 12 = your#0 God
+g 13 = who brought + out
+g 14 = you#0
+g 15 = of#0 the land
+g 16 = of#1 Egypt
+g 17 = and redeemed you
+g 18 = from#0 the house
+g 19 = of#2 slavery
+g 20 = to#1 turn you
+g 21 = from#1
+g 22 = the#3 way
+g 23 = which
+g 24 = has#2 commanded you
+g 25 = the#4 LORD
+g 26 = your#1 God
+g 27 = to#2 walk
+g 28 = in
+g 29 = So you must purge
+g 30 = the#5 evil
+g 31 = from#2 among you
+s 4 5 = BSB shortens that dreamer of the dream to dreamer.
+t he#1 has tried = English adds a subject and finite predicate to express the purpose of the prophet's action.
+
+@ 13:6
+HE: כִּ֣י יְסִֽיתְךָ֡ אָחִ֣יךָ בֶן־אִ֠מֶּךָ אֽוֹ־בִנְךָ֨ אֽוֹ־בִתְּךָ֜ א֣וֹ׀ אֵ֣שֶׁת חֵיקֶ֗ךָ א֧וֹ רֵֽעֲךָ֛ אֲשֶׁ֥ר כְּנַפְשְׁךָ֖ בַּסֵּ֣תֶר לֵאמֹ֑ר נֵֽלְכָ֗ה וְנַֽעַבְדָה֙ אֱלֹהִ֣ים אֲחֵרִ֔ים אֲשֶׁר֙ לֹ֣א יָדַ֔עְתָּ אַתָּ֖ה וַאֲבֹתֶֽיךָ׃
+TOK: 0:כִּ֣י 1:יְסִֽיתְךָ֡ 2:אָחִ֣יךָ 3:בֶן־ 4:אִ֠מֶּךָ 5:אֽוֹ־ 6:בִנְךָ֨ 7:אֽוֹ־ 8:בִתְּךָ֜ 9:א֣וֹ׀ 10:אֵ֣שֶׁת 11:חֵיקֶ֗ךָ 12:א֧וֹ 13:רֵֽעֲךָ֛ 14:אֲשֶׁ֥ר 15:כְּנַפְשְׁךָ֖ 16:בַּסֵּ֣תֶר 17:לֵאמֹ֑ר 18:נֵֽלְכָ֗ה 19:וְנַֽעַבְדָה֙ 20:אֱלֹהִ֣ים 21:אֲחֵרִ֔ים 22:אֲשֶׁר֙ 23:לֹ֣א 24:יָדַ֔עְתָּ 25:אַתָּ֖ה 26:וַאֲבֹתֶֽיךָ׃
+EN: If your#0 very own brother, or#0 your#1 son or#1 daughter, or#2 the wife you#0 embrace, or#3 your#2 closest friend secretly entices you#1, saying, “Let us go and worship other gods” (which neither you#2 nor your#3 fathers have known,
+g 0 = If
+g 1 = entices you
+g 2 = your#0 + brother
+g 3 4 = very own
+g 5 = or#0
+g 6 = your#1 son
+g 7 = or#1
+g 8 = daughter
+g 9 = or#2
+g 10 = the wife
+g 11 = you#0 embrace
+g 12 = or#3
+g 13 = your#2 + friend
+g 15 = closest
+g 16 = secretly
+g 17 = saying
+g 18 = Let us go
+g 19 = and worship
+g 20 = gods
+g 21 = other
+g 22 = which
+g 23 = neither
+g 24 = have known
+g 25 = you#2
+g 26 = nor your fathers
+s 14 = The relative marker is unspoken in the English comparison using closest.
+
+@ 13:7
+HE: מֵאֱלֹהֵ֣י הָֽעַמִּ֗ים אֲשֶׁר֙ סְבִיבֹ֣תֵיכֶ֔ם הַקְּרֹבִ֣ים אֵלֶ֔יךָ א֖וֹ הָרְחֹקִ֣ים מִמֶּ֑ךָּ מִקְצֵ֥ה הָאָ֖רֶץ וְעַד־קְצֵ֥ה הָאָֽרֶץ׃
+TOK: 0:מֵאֱלֹהֵ֣י 1:הָֽעַמִּ֗ים 2:אֲשֶׁר֙ 3:סְבִיבֹ֣תֵיכֶ֔ם 4:הַקְּרֹבִ֣ים 5:אֵלֶ֔יךָ 6:א֖וֹ 7:הָרְחֹקִ֣ים 8:מִמֶּ֑ךָּ 9:מִקְצֵ֥ה 10:הָאָ֖רֶץ 11:וְעַד־ 12:קְצֵ֥ה 13:הָאָֽרֶץ׃
+EN: the#0 gods of#0 the#1 peoples around you, whether#0 near or#0 far, whether#1 from one end of#1 the#2 earth or#1 the#3 other),
+g 0 = the#0 gods
+g 1 = of#0 the peoples
+g 3 = around you
+g 4 = near
+g 6 = or#0
+g 7 = far
+g 9 = from one end
+g 10 = of#1 the earth
+g 11 = or#1
+g 12 13 = the#3 other
+s 2 = English does not print a relative marker after peoples.
+s 5 8 = Near and far imply the repeated reference point you without stating it.
+t whether#0 = English introduces the distance alternatives explicitly.
+t whether#1 = English introduces the two endpoints as alternatives.
+
+@ 13:8
+HE: לֹא־תֹאבֶ֣ה ל֔וֹ וְלֹ֥א תִשְׁמַ֖ע אֵלָ֑יו וְלֹא־תָח֤וֹס עֵֽינְךָ֙ עָלָ֔יו וְלֹֽא־תַחְמֹ֥ל וְלֹֽא־תְכַסֶּ֖ה עָלָֽיו׃
+TOK: 0:לֹא־ 1:תֹאבֶ֣ה 2:ל֔וֹ 3:וְלֹ֥א 4:תִשְׁמַ֖ע 5:אֵלָ֑יו 6:וְלֹא־ 7:תָח֤וֹס 8:עֵֽינְךָ֙ 9:עָלָ֔יו 10:וְלֹֽא־ 11:תַחְמֹ֥ל 12:וְלֹֽא־ 13:תְכַסֶּ֖ה 14:עָלָֽיו׃
+EN: you must not#0 yield to#0 him#0 or#0 listen to#1 him#1. Show him#2 no pity, and do not#1 spare him#3 or#1 shield him#4.
+g 0 = not#0
+g 1 = you must + yield
+g 2 = to#0 him
+g 3 = or#0
+g 4 = listen
+g 5 = to#1 him
+g 6 = no
+g 7 = Show + pity
+g 9 = him#2
+g 10 = and do not
+g 11 = spare
+g 12 = or#1
+g 13 = shield
+g 14 = him#4
+s 8 = The Hebrew eye is implicit in the English injunction to show pity.
+t him#3 = English states the shared object again for spare.
+
+@ 13:9
+HE: כִּ֤י הָרֹג֙ תַּֽהַרְגֶ֔נּוּ יָ֥דְךָ֛ תִּֽהְיֶה־בּ֥וֹ בָרִֽאשׁוֹנָ֖ה לַהֲמִית֑וֹ וְיַ֥ד כָּל־הָעָ֖ם בָּאַחֲרֹנָֽה׃
+TOK: 0:כִּ֤י 1:הָרֹג֙ 2:תַּֽהַרְגֶ֔נּוּ 3:יָ֥דְךָ֛ 4:תִּֽהְיֶה־ 5:בּ֥וֹ 6:בָרִֽאשׁוֹנָ֖ה 7:לַהֲמִית֑וֹ 8:וְיַ֥ד 9:כָּל־ 10:הָעָ֖ם 11:בָּאַחֲרֹנָֽה׃
+EN: Instead, you must#0 surely kill him#0. Your hand must#1 be the#0 first against him#1 to#0 put him#2 to#1 death, and then the#1 hands of all the#2 people.
+g 0 = Instead
+g 1 2 = you must surely kill him
+g 3 = Your hand
+g 4 = must#1 be
+g 5 = against him
+g 6 = the#0 first
+g 7 = to#0 put him to death
+g 8 = and + the#1 hands
+g 9 = of all
+g 10 = the#2 people
+g 11 = then
+
+@ 13:10
+HE: וּסְקַלְתּ֥וֹ בָאֲבָנִ֖ים וָמֵ֑ת כִּ֣י בִקֵּ֗שׁ לְהַדִּֽיחֲךָ֙ מֵעַל֙ יְהוָ֣ה אֱלֹהֶ֔יךָ הַמּוֹצִיאֲךָ֛ מֵאֶ֥רֶץ מִצְרַ֖יִם מִבֵּ֥ית עֲבָדִֽים׃
+TOK: 0:וּסְקַלְתּ֥וֹ 1:בָאֲבָנִ֖ים 2:וָמֵ֑ת 3:כִּ֣י 4:בִקֵּ֗שׁ 5:לְהַדִּֽיחֲךָ֙ 6:מֵעַל֙ 7:יְהוָ֣ה 8:אֱלֹהֶ֔יךָ 9:הַמּוֹצִיאֲךָ֛ 10:מֵאֶ֥רֶץ 11:מִצְרַ֖יִם 12:מִבֵּ֥ית 13:עֲבָדִֽים׃
+EN: Stone him to#0 death for trying to#1 turn you#0 away from the#0 LORD your God, who brought you#1 out#0 of#0 the#1 land of#1 Egypt, out#1 of#2 the#2 house of#3 slavery.
+g 0 = Stone him
+g 2 = to#0 death
+g 3 = for
+g 4 = trying
+g 5 = to#1 turn you
+g 6 = away from
+g 7 = the#0 LORD
+g 8 = your God
+g 9 = who brought you out
+g 10 = of#0 the land
+g 11 = of#1 Egypt
+g 12 = out#1 of the house
+g 13 = of#3 slavery
+s 1 = English stone as a verb already identifies the instrument.
+
+@ 13:11
+HE: וְכָל־יִשְׂרָאֵ֔ל יִשְׁמְע֖וּ וְיִֽרָא֑וּן וְלֹֽא־יוֹסִ֣פוּ לַעֲשׂ֗וֹת כַּדָּבָ֥ר הָרָ֛ע הַזֶּ֖ה בְּקִרְבֶּֽךָ׃
+TOK: 0:וְכָל־ 1:יִשְׂרָאֵ֔ל 2:יִשְׁמְע֖וּ 3:וְיִֽרָא֑וּן 4:וְלֹֽא־ 5:יוֹסִ֣פוּ 6:לַעֲשׂ֗וֹת 7:כַּדָּבָ֥ר 8:הָרָ֛ע 9:הַזֶּ֖ה 10:בְּקִרְבֶּֽךָ׃
+EN: Then all Israel will#0 hear and#0 be afraid, and#1 will#1 never again do such a wicked thing among you.
+g 0 = Then all
+g 1 = Israel
+g 2 = will#0 hear
+g 3 = and#0 be afraid
+g 4 = and#1 + never
+g 5 = will#1 + again
+g 6 = do
+g 7 = thing
+g 8 = a wicked
+g 9 = such
+g 10 = among you
+
+@ 13:12
+HE: כִּֽי־תִשְׁמַ֞ע בְּאַחַ֣ת עָרֶ֗יךָ אֲשֶׁר֩ יְהוָ֨ה אֱלֹהֶ֜יךָ נֹתֵ֥ן לְךָ֛ לָשֶׁ֥בֶת שָׁ֖ם לֵאמֹֽר׃
+TOK: 0:כִּֽי־ 1:תִשְׁמַ֞ע 2:בְּאַחַ֣ת 3:עָרֶ֗יךָ 4:אֲשֶׁר֩ 5:יְהוָ֨ה 6:אֱלֹהֶ֜יךָ 7:נֹתֵ֥ן 8:לְךָ֛ 9:לָשֶׁ֥בֶת 10:שָׁ֖ם 11:לֵאמֹֽר׃
+EN: If, regarding one of the#0 cities the#1 LORD your God is giving you#0 to inhabit, you#1 hear it said
+g 0 = If
+g 1 = you#1 hear
+g 2 = regarding one
+g 3 = of the cities
+g 5 = the#1 LORD
+g 6 = your God
+g 7 = is giving
+g 8 = you#0
+g 9 = to inhabit
+g 11 = it said
+s 4 = English leaves the relative marker after cities unspoken.
+s 10 = The location is implicit in the transitive inhabit.
+
+@ 13:13
+HE: יָצְא֞וּ אֲנָשִׁ֤ים בְּנֵֽי־בְלִיַּ֙עַל֙ מִקִּרְבֶּ֔ךָ וַיַּדִּ֛יחוּ אֶת־יֹשְׁבֵ֥י עִירָ֖ם לֵאמֹ֑ר נֵלְכָ֗ה וְנַעַבְדָ֛ה אֱלֹהִ֥ים אֲחֵרִ֖ים אֲשֶׁ֥ר לֹא־יְדַעְתֶּֽם׃
+TOK: 0:יָצְא֞וּ 1:אֲנָשִׁ֤ים 2:בְּנֵֽי־ 3:בְלִיַּ֙עַל֙ 4:מִקִּרְבֶּ֔ךָ 5:וַיַּדִּ֛יחוּ 6:אֶת־ 7:יֹשְׁבֵ֥י 8:עִירָ֖ם 9:לֵאמֹ֑ר 10:נֵלְכָ֗ה 11:וְנַעַבְדָ֛ה 12:אֱלֹהִ֥ים 13:אֲחֵרִ֖ים 14:אֲשֶׁ֥ר 15:לֹא־ 16:יְדַעְתֶּֽם׃
+EN: that wicked men have#0 arisen from among you#0 and#0 have#1 led the people of their city astray, saying, “Let us go and#1 serve other gods” (which you#1 have#2 not known),
+g 0 = have#0 arisen
+g 1 = men
+g 2 3 = wicked
+g 4 = from among you
+g 5 = and#0 have led + astray
+g 7 = the people
+g 8 = of their city
+g 9 = saying
+g 10 = Let us go
+g 11 = and#1 serve
+g 12 = gods
+g 13 = other
+g 14 = which
+g 15 = not
+g 16 = you#1 have + known
+s 6 = The object marker has no English counterpart.
+t that = English supplies a subordinating conjunction for the report.
+
+@ 13:14
+HE: וְדָרַשְׁתָּ֧ וְחָקַרְתָּ֧ וְשָׁאַלְתָּ֖ הֵיטֵ֑ב וְהִנֵּ֤ה אֱמֶת֙ נָכ֣וֹן הַדָּבָ֔ר נֶעֶשְׂתָ֛ה הַתּוֹעֵבָ֥ה הַזֹּ֖את בְּקִרְבֶּֽךָ׃
+TOK: 0:וְדָרַשְׁתָּ֧ 1:וְחָקַרְתָּ֧ 2:וְשָׁאַלְתָּ֖ 3:הֵיטֵ֑ב 4:וְהִנֵּ֤ה 5:אֱמֶת֙ 6:נָכ֣וֹן 7:הַדָּבָ֔ר 8:נֶעֶשְׂתָ֛ה 9:הַתּוֹעֵבָ֥ה 10:הַזֹּ֖את 11:בְּקִרְבֶּֽךָ׃
+EN: then you#0 must inquire, investigate, and interrogate thoroughly. And if it is established with certainty that this abomination has been committed among you#1,
+g 0 = then you must inquire
+g 1 = investigate
+g 2 = and interrogate
+g 3 = thoroughly
+g 4 = And if
+g 5 = with certainty
+g 6 = established
+g 7 = it
+g 8 = has been committed
+g 9 = abomination
+g 10 = this
+g 11 = among you
+t is = English supplies the finite auxiliary for established.
+t that = English supplies the conjunction introducing the confirmed report.
+
+@ 13:15
+HE: הַכֵּ֣ה תַכֶּ֗ה אֶת־יֹ֥שְׁבֵ֛י הָעִ֥יר ההוא לְפִי־חָ֑רֶב הַחֲרֵ֨ם אֹתָ֧הּ וְאֶת־כָּל־אֲשֶׁר־בָּ֛הּ וְאֶת־בְּהֶמְתָּ֖הּ לְפִי־חָֽרֶב׃
+TOK: 0:הַכֵּ֣ה 1:תַכֶּ֗ה 2:אֶת־ 3:יֹ֥שְׁבֵ֛י 4:הָעִ֥יר 5:ההוא 6:לְפִי־ 7:חָ֑רֶב 8:הַחֲרֵ֨ם 9:אֹתָ֧הּ 10:וְאֶת־ 11:כָּל־ 12:אֲשֶׁר־ 13:בָּ֛הּ 14:וְאֶת־ 15:בְּהֶמְתָּ֖הּ 16:לְפִי־ 17:חָֽרֶב׃
+EN: you must surely put the#0 inhabitants of that city to#0 the#1 sword. Devote to#1 destruction all its people and livestock.
+g 0 1 = you must surely put
+g 3 = the#0 inhabitants
+g 4 = of + city
+g 5 = that
+g 6 7 = to#0 the sword
+g 8 = Devote to destruction
+g 11 = all
+g 13 = its
+g 14 = and
+g 15 = livestock
+s 2 = Direct object marker without separate wording.
+s 9 = The explicit first object, the city, is implicit in the following list.
+s 10 12 = The conjunction, marker, and relative word within the list have no separate wording.
+s 16 17 = English prints the sword phrase only in the preceding clause.
+t people = English specifies people within the Hebrew phrase for all who are in the city.
+
+@ 13:16
+HE: וְאֶת־כָּל־שְׁלָלָ֗הּ תִּקְבֹּץ֮ אֶל־תּ֣וֹךְ רְחֹבָהּ֒ וְשָׂרַפְתָּ֨ בָאֵ֜שׁ אֶת־הָעִ֤יר וְאֶת־כָּל־שְׁלָלָהּ֙ כָּלִ֔יל לַיהוָ֖ה אֱלֹהֶ֑יךָ וְהָיְתָה֙ תֵּ֣ל עוֹלָ֔ם לֹ֥א תִבָּנֶ֖ה עֽוֹד׃
+TOK: 0:וְאֶת־ 1:כָּל־ 2:שְׁלָלָ֗הּ 3:תִּקְבֹּץ֮ 4:אֶל־ 5:תּ֣וֹךְ 6:רְחֹבָהּ֒ 7:וְשָׂרַפְתָּ֨ 8:בָאֵ֜שׁ 9:אֶת־ 10:הָעִ֤יר 11:וְאֶת־ 12:כָּל־ 13:שְׁלָלָהּ֙ 14:כָּלִ֔יל 15:לַיהוָ֖ה 16:אֱלֹהֶ֑יךָ 17:וְהָיְתָה֙ 18:תֵּ֣ל 19:עוֹלָ֔ם 20:לֹ֥א 21:תִבָּנֶ֖ה 22:עֽוֹד׃
+EN: And you are to#0 gather all#0 its#0 plunder#0 in the#0 middle of#0 the#1 public square, and#0 completely burn the#2 city#0 and#1 all#1 its#1 plunder#1 as a#0 whole burnt offering to#1 the#3 LORD your God. The city#1 must remain a#1 mound of#1 ruins forever, never to#2 be rebuilt.
+g 0 = And
+g 1 = all#0
+g 2 = its#0 plunder
+g 3 = you are to gather
+g 4 = in
+g 5 = the#0 middle
+g 6 = of#0 the public square
+g 7 = and#0 + burn
+g 10 = the#2 city
+g 11 = and#1
+g 12 = all#1
+g 13 = its#1 plunder
+g 14 = completely + as a whole burnt offering
+g 15 = to#1 the LORD
+g 16 = your God
+g 17 = must remain
+g 18 = a#1 mound of ruins
+g 19 = forever
+g 20 22 = never
+g 21 = to#2 be rebuilt
+s 8 = The fire is implicit in the English verb burn.
+s 9 = The object marker has no English counterpart.
+t The city = English states the subject of must remain, continuing the reference from the prior clause.
+
+@ 13:17
+HE: וְלֹֽא־יִדְבַּ֧ק בְּיָדְךָ֛ מְא֖וּמָה מִן־הַחֵ֑רֶם לְמַעַן֩ יָשׁ֨וּב יְהוָ֜ה מֵחֲר֣וֹן אַפּ֗וֹ וְנָֽתַן־לְךָ֤ רַחֲמִים֙ וְרִֽחַמְךָ֣ וְהִרְבֶּ֔ךָ כַּאֲשֶׁ֥ר נִשְׁבַּ֖ע לַאֲבֹתֶֽיךָ׃
+TOK: 0:וְלֹֽא־ 1:יִדְבַּ֧ק 2:בְּיָדְךָ֛ 3:מְא֖וּמָה 4:מִן־ 5:הַחֵ֑רֶם 6:לְמַעַן֩ 7:יָשׁ֨וּב 8:יְהוָ֜ה 9:מֵחֲר֣וֹן 10:אַפּ֗וֹ 11:וְנָֽתַן־ 12:לְךָ֤ 13:רַחֲמִים֙ 14:וְרִֽחַמְךָ֣ 15:וְהִרְבֶּ֔ךָ 16:כַּאֲשֶׁ֥ר 17:נִשְׁבַּ֖ע 18:לַאֲבֹתֶֽיךָ׃
+EN: Nothing devoted to#0 destruction shall cling to#1 your#0 hands, so that the LORD will turn from His fierce anger, grant you#0 mercy, show you#1 compassion, and multiply you#2 as He swore to#2 your#1 fathers,
+g 0 3 = Nothing
+g 1 = shall cling
+g 2 = to#1 your hands
+g 5 = devoted to destruction
+g 6 = so that
+g 7 = will turn
+g 8 = the LORD
+g 9 10 = from His fierce anger
+g 11 = grant
+g 12 = you#0
+g 13 = mercy
+g 14 = show you compassion
+g 15 = and multiply you
+g 16 = as
+g 17 = He swore
+g 18 = to#2 your fathers
+s 4 = English expresses the partitive relationship through nothing devoted without a separate from.
+
+@ 13:18
+HE: כִּ֣י תִשְׁמַ֗ע בְּקוֹל֙ יְהוָ֣ה אֱלֹהֶ֔יךָ לִשְׁמֹר֙ אֶת־כָּל־מִצְוֺתָ֔יו אֲשֶׁ֛ר אָנֹכִ֥י מְצַוְּךָ֖ הַיּ֑וֹם לַעֲשׂוֹת֙ הַיָּשָׁ֔ר בְּעֵינֵ֖י יְהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:כִּ֣י 1:תִשְׁמַ֗ע 2:בְּקוֹל֙ 3:יְהוָ֣ה 4:אֱלֹהֶ֔יךָ 5:לִשְׁמֹר֙ 6:אֶת־ 7:כָּל־ 8:מִצְוֺתָ֔יו 9:אֲשֶׁ֛ר 10:אָנֹכִ֥י 11:מְצַוְּךָ֖ 12:הַיּ֑וֹם 13:לַעֲשׂוֹת֙ 14:הַיָּשָׁ֔ר 15:בְּעֵינֵ֖י 16:יְהוָ֥ה 17:אֱלֹהֶֽיךָ׃
+EN: because you#0 obey the#0 LORD#0 your#0 God#0, keeping all His commandments I am giving you#1 today and doing what is right in the#1 eyes of the#2 LORD#1 your#1 God#1.
+g 0 = because
+g 1 = you#0 obey
+g 3 = the#0 LORD
+g 4 = your#0 God
+g 5 = keeping
+g 7 = all
+g 8 = His commandments
+g 10 = I
+g 11 = am giving you
+g 12 = today
+g 13 = doing
+g 14 = what + right
+g 15 = in the eyes
+g 16 = of the LORD
+g 17 = your#1 God
+s 2 = The voice is implicit when obey takes the person directly as its object.
+s 6 = Direct object marker without separate wording.
+s 9 = English leaves the relative marker after commandments unspoken.
+t and = English coordinates the two explanatory actions explicitly.
+t is = English supplies the copula in what is right.

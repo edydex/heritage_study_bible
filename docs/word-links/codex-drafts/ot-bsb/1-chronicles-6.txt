@@ -1,0 +1,1097 @@
+# Old Testament BSB review: 1 Chronicles 6
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 6:1
+HE: בְּנֵ֖י לֵוִ֑י גֵּרְשׁ֕וֹן קְהָ֖ת וּמְרָרִֽי׃
+TOK: 0:בְּנֵ֖י 1:לֵוִ֑י 2:גֵּרְשׁ֕וֹן 3:קְהָ֖ת 4:וּמְרָרִֽי׃
+EN: The sons of Levi:  Gershon, Kohath, and Merari.
+g 0 = The sons
+g 1 = of Levi
+g 2 = Gershon
+g 3 = Kohath
+g 4 = and Merari
+
+@ 6:2
+HE: וּבְנֵ֖י קְהָ֑ת עַמְרָ֣ם יִצְהָ֔ר וְחֶבְר֖וֹן וְעֻזִּיאֵֽל׃
+TOK: 0:וּבְנֵ֖י 1:קְהָ֑ת 2:עַמְרָ֣ם 3:יִצְהָ֔ר 4:וְחֶבְר֖וֹן 5:וְעֻזִּיאֵֽל׃
+EN: The sons of Kohath:   Amram, Izhar, Hebron, and Uzziel.
+g 0 = The sons
+g 1 = of Kohath
+g 2 = Amram
+g 3 = Izhar
+g 4 = Hebron
+g 5 = and Uzziel
+
+@ 6:3
+HE: וּבְנֵ֣י עַמְרָ֔ם אַהֲרֹ֥ן וּמֹשֶׁ֖ה וּמִרְיָ֑ם וּבְנֵ֣י אַהֲרֹ֔ן נָדָב֙ וַאֲבִיה֔וּא אֶלְעָזָ֖ר וְאִיתָמָֽר׃
+TOK: 0:וּבְנֵ֣י 1:עַמְרָ֔ם 2:אַהֲרֹ֥ן 3:וּמֹשֶׁ֖ה 4:וּמִרְיָ֑ם 5:וּבְנֵ֣י 6:אַהֲרֹ֔ן 7:נָדָב֙ 8:וַאֲבִיה֔וּא 9:אֶלְעָזָ֖ר 10:וְאִיתָמָֽר׃
+EN: The#0 children of#0 Amram:   Aaron#0, Moses, and#0 Miriam.   The#1 sons of#1 Aaron#1:   Nadab, Abihu, Eleazar, and#1 Ithamar.
+g 0 = The#0 children
+g 1 = of#0 Amram
+g 2 = Aaron#0
+g 3 = Moses
+g 4 = and#0 Miriam
+g 5 = The#1 sons
+g 6 = of#1 Aaron
+g 7 = Nadab
+g 8 = Abihu
+g 9 = Eleazar
+g 10 = and#1 Ithamar
+
+@ 6:4
+HE: אֶלְעָזָר֙ הוֹלִ֣יד אֶת־פִּֽינְחָ֔ס פִּֽינְחָ֖ס הֹלִ֥יד אֶת־אֲבִישֽׁוּעַ׃
+TOK: 0:אֶלְעָזָר֙ 1:הוֹלִ֣יד 2:אֶת־ 3:פִּֽינְחָ֔ס 4:פִּֽינְחָ֖ס 5:הֹלִ֥יד 6:אֶת־ 7:אֲבִישֽׁוּעַ׃
+EN: Eleazar was#0 the#0 father#0 of#0 Phinehas#0,   Phinehas#1 was#1 the#1 father#1 of#1 Abishua,
+g 0 = Eleazar
+g 1 = was#0 the father of
+g 3 = Phinehas#0
+g 4 = Phinehas#1
+g 5 = was#1 the father of
+g 7 = Abishua
+s 2 6 = These direct-object markers have no separate English words.
+
+@ 6:5
+HE: וַאֲבִישׁ֙וּעַ֙ הוֹלִ֣יד אֶת־בֻּקִּ֔י וּבֻקִּ֖י הוֹלִ֥יד אֶת־עֻזִּֽי׃
+TOK: 0:וַאֲבִישׁ֙וּעַ֙ 1:הוֹלִ֣יד 2:אֶת־ 3:בֻּקִּ֔י 4:וּבֻקִּ֖י 5:הוֹלִ֥יד 6:אֶת־ 7:עֻזִּֽי׃
+EN: Abishua was#0 the#0 father#0 of#0 Bukki#0,   Bukki#1 was#1 the#1 father#1 of#1 Uzzi,
+g 0 = Abishua
+g 1 = was#0 the father of
+g 3 = Bukki#0
+g 4 = Bukki#1
+g 5 = was#1 the father of
+g 7 = Uzzi
+s 2 6 = These direct-object markers have no separate English words.
+
+@ 6:6
+HE: וְעֻזִּי֙ הוֹלִ֣יד אֶת־זְרַֽחְיָ֔ה וּֽזְרַֽחְיָ֖ה הוֹלִ֥יד אֶת־מְרָיֽוֹת׃
+TOK: 0:וְעֻזִּי֙ 1:הוֹלִ֣יד 2:אֶת־ 3:זְרַֽחְיָ֔ה 4:וּֽזְרַֽחְיָ֖ה 5:הוֹלִ֥יד 6:אֶת־ 7:מְרָיֽוֹת׃
+EN: Uzzi was#0 the#0 father#0 of#0 Zerahiah#0,   Zerahiah#1 was#1 the#1 father#1 of#1 Meraioth,
+g 0 = Uzzi
+g 1 = was#0 the father of
+g 3 = Zerahiah#0
+g 4 = Zerahiah#1
+g 5 = was#1 the father of
+g 7 = Meraioth
+s 2 6 = These direct-object markers have no separate English words.
+
+@ 6:7
+HE: מְרָיוֹת֙ הוֹלִ֣יד אֶת־אֲמַרְיָ֔ה וַאֲמַרְיָ֖ה הוֹלִ֥יד אֶת־אֲחִיטֽוּב׃
+TOK: 0:מְרָיוֹת֙ 1:הוֹלִ֣יד 2:אֶת־ 3:אֲמַרְיָ֔ה 4:וַאֲמַרְיָ֖ה 5:הוֹלִ֥יד 6:אֶת־ 7:אֲחִיטֽוּב׃
+EN: Meraioth was#0 the#0 father#0 of#0 Amariah#0,   Amariah#1 was#1 the#1 father#1 of#1 Ahitub,
+g 0 = Meraioth
+g 1 = was#0 the father of
+g 3 = Amariah#0
+g 4 = Amariah#1
+g 5 = was#1 the father of
+g 7 = Ahitub
+s 2 6 = These direct-object markers have no separate English words.
+
+@ 6:8
+HE: וַאֲחִיטוּב֙ הוֹלִ֣יד אֶת־צָד֔וֹק וְצָד֖וֹק הוֹלִ֥יד אֶת־אֲחִימָֽעַץ׃
+TOK: 0:וַאֲחִיטוּב֙ 1:הוֹלִ֣יד 2:אֶת־ 3:צָד֔וֹק 4:וְצָד֖וֹק 5:הוֹלִ֥יד 6:אֶת־ 7:אֲחִימָֽעַץ׃
+EN: Ahitub was#0 the#0 father#0 of#0 Zadok#0,   Zadok#1 was#1 the#1 father#1 of#1 Ahimaaz,
+g 0 = Ahitub
+g 1 = was#0 the father of
+g 3 = Zadok#0
+g 4 = Zadok#1
+g 5 = was#1 the father of
+g 7 = Ahimaaz
+s 2 6 = These direct-object markers have no separate English words.
+
+@ 6:9
+HE: וַאֲחִימַ֙עַץ֙ הוֹלִ֣יד אֶת־עֲזַרְיָ֔ה וַעֲזַרְיָ֖ה הוֹלִ֥יד אֶת־יוֹחָנָֽן׃
+TOK: 0:וַאֲחִימַ֙עַץ֙ 1:הוֹלִ֣יד 2:אֶת־ 3:עֲזַרְיָ֔ה 4:וַעֲזַרְיָ֖ה 5:הוֹלִ֥יד 6:אֶת־ 7:יוֹחָנָֽן׃
+EN: Ahimaaz was#0 the#0 father#0 of#0 Azariah#0,   Azariah#1 was#1 the#1 father#1 of#1 Johanan,
+g 0 = Ahimaaz
+g 1 = was#0 the father of
+g 3 = Azariah#0
+g 4 = Azariah#1
+g 5 = was#1 the father of
+g 7 = Johanan
+s 2 6 = These direct-object markers have no separate English words.
+
+@ 6:10
+HE: וְיוֹחָנָ֖ן הוֹלִ֣יד אֶת־עֲזַרְיָ֑ה ה֚וּא אֲשֶׁ֣ר כִּהֵ֔ן בַּבַּ֕יִת אֲשֶׁר־בָּנָ֥ה שְׁלֹמֹ֖ה בִּירוּשָׁלִָֽם׃
+TOK: 0:וְיוֹחָנָ֖ן 1:הוֹלִ֣יד 2:אֶת־ 3:עֲזַרְיָ֑ה 4:ה֚וּא 5:אֲשֶׁ֣ר 6:כִּהֵ֔ן 7:בַּבַּ֕יִת 8:אֲשֶׁר־ 9:בָּנָ֥ה 10:שְׁלֹמֹ֖ה 11:בִּירוּשָׁלִָֽם׃
+EN: Johanan was the#0 father of Azariah, who served as priest in#0 the#1 temple that Solomon built in#1 Jerusalem,
+g 0 = Johanan
+g 1 = was the father of
+g 3 = Azariah
+g 5 = who
+g 6 = served as priest
+g 7 = in#0 the temple
+g 8 = that
+g 9 = built
+g 10 = Solomon
+g 11 = in#1 Jerusalem
+s 2 = The direct-object marker has no separate English word.
+s 4 = English expresses the relative clause without repeating the pronoun.
+
+@ 6:11
+HE: וַיּ֥וֹלֶד עֲזַרְיָ֖ה אֶת־אֲמַרְיָ֑ה וַאֲמַרְיָ֖ה הוֹלִ֥יד אֶת־אֲחִיטֽוּב׃
+TOK: 0:וַיּ֥וֹלֶד 1:עֲזַרְיָ֖ה 2:אֶת־ 3:אֲמַרְיָ֑ה 4:וַאֲמַרְיָ֖ה 5:הוֹלִ֥יד 6:אֶת־ 7:אֲחִיטֽוּב׃
+EN: Azariah was#0 the#0 father#0 of#0 Amariah#0,   Amariah#1 was#1 the#1 father#1 of#1 Ahitub,
+g 0 = was#0 the father of
+g 1 = Azariah
+g 3 = Amariah#0
+g 4 = Amariah#1
+g 5 = was#1 the father of
+g 7 = Ahitub
+s 2 6 = These direct-object markers have no separate English words.
+
+@ 6:12
+HE: וַאֲחִיטוּב֙ הוֹלִ֣יד אֶת־צָד֔וֹק וְצָד֖וֹק הוֹלִ֥יד אֶת־שַׁלּֽוּם׃
+TOK: 0:וַאֲחִיטוּב֙ 1:הוֹלִ֣יד 2:אֶת־ 3:צָד֔וֹק 4:וְצָד֖וֹק 5:הוֹלִ֥יד 6:אֶת־ 7:שַׁלּֽוּם׃
+EN: Ahitub was#0 the#0 father#0 of#0 Zadok#0,   Zadok#1 was#1 the#1 father#1 of#1 Shallum,
+g 0 = Ahitub
+g 1 = was#0 the father of
+g 3 = Zadok#0
+g 4 = Zadok#1
+g 5 = was#1 the father of
+g 7 = Shallum
+s 2 6 = These direct-object markers have no separate English words.
+
+@ 6:13
+HE: וְשַׁלּוּם֙ הוֹלִ֣יד אֶת־חִלְקִיָּ֔ה וְחִלְקִיָּ֖ה הוֹלִ֥יד אֶת־עֲזַרְיָֽה׃
+TOK: 0:וְשַׁלּוּם֙ 1:הוֹלִ֣יד 2:אֶת־ 3:חִלְקִיָּ֔ה 4:וְחִלְקִיָּ֖ה 5:הוֹלִ֥יד 6:אֶת־ 7:עֲזַרְיָֽה׃
+EN: Shallum was#0 the#0 father#0 of#0 Hilkiah#0,   Hilkiah#1 was#1 the#1 father#1 of#1 Azariah,
+g 0 = Shallum
+g 1 = was#0 the father of
+g 3 = Hilkiah#0
+g 4 = Hilkiah#1
+g 5 = was#1 the father of
+g 7 = Azariah
+s 2 6 = These direct-object markers have no separate English words.
+
+@ 6:14
+HE: וַעֲזַרְיָה֙ הוֹלִ֣יד אֶת־שְׂרָיָ֔ה וּשְׂרָיָ֖ה הוֹלִ֥יד אֶת־יְהוֹצָדָֽק׃
+TOK: 0:וַעֲזַרְיָה֙ 1:הוֹלִ֣יד 2:אֶת־ 3:שְׂרָיָ֔ה 4:וּשְׂרָיָ֖ה 5:הוֹלִ֥יד 6:אֶת־ 7:יְהוֹצָדָֽק׃
+EN: Azariah was#0 the#0 father#0 of#0 Seraiah#0,   and Seraiah#1 was#1 the#1 father#1 of#1 Jehozadak.
+g 0 = Azariah
+g 1 = was#0 the father of
+g 3 = Seraiah#0
+g 4 = and Seraiah
+g 5 = was#1 the father of
+g 7 = Jehozadak
+s 2 6 = These direct-object markers have no separate English words.
+
+@ 6:15
+HE: וִיהוֹצָדָ֣ק הָלַ֔ךְ בְּהַגְל֣וֹת יְהוָ֔ה אֶת־יְהוּדָ֖ה וִירוּשָׁלִָ֑ם בְּיַ֖ד נְבֻכַדְנֶאצַּֽר׃
+TOK: 0:וִיהוֹצָדָ֣ק 1:הָלַ֔ךְ 2:בְּהַגְל֣וֹת 3:יְהוָ֔ה 4:אֶת־ 5:יְהוּדָ֖ה 6:וִירוּשָׁלִָ֑ם 7:בְּיַ֖ד 8:נְבֻכַדְנֶאצַּֽר׃
+EN: Jehozadak went into#0 captivity when the#0 LORD sent Judah and Jerusalem into#1 exile by the#1 hand of Nebuchadnezzar.
+g 0 = Jehozadak
+g 6 = and Jerusalem
+g 7 = by the hand
+g 8 = of Nebuchadnezzar
+g 1 = went
+g 2 = into#0 captivity + when + sent + into#1 exile
+g 3 = the#0 LORD
+g 5 = Judah
+s 4 = The direct-object marker has no separate English word.
+
+@ 6:16
+HE: בְּנֵ֖י לֵוִ֑י גֵּרְשֹׁ֕ם קְהָ֖ת וּמְרָרִֽי׃
+TOK: 0:בְּנֵ֖י 1:לֵוִ֑י 2:גֵּרְשֹׁ֕ם 3:קְהָ֖ת 4:וּמְרָרִֽי׃
+EN: The sons of Levi:  Gershom, Kohath, and Merari.
+g 2 = Gershom
+g 3 = Kohath
+g 4 = and Merari
+g 0 = The sons
+g 1 = of Levi
+
+@ 6:17
+HE: וְאֵ֛לֶּה שְׁמ֥וֹת בְּֽנֵי־גֵרְשׁ֖וֹם לִבְנִ֥י וְשִׁמְעִֽי׃
+TOK: 0:וְאֵ֛לֶּה 1:שְׁמ֥וֹת 2:בְּֽנֵי־ 3:גֵרְשׁ֖וֹם 4:לִבְנִ֥י 5:וְשִׁמְעִֽי׃
+EN: These are the#0 names of#0 the#1 sons of#1 Gershom:   Libni and Shimei.
+g 0 = These
+g 3 = of#1 Gershom
+g 4 = Libni
+g 5 = and Shimei
+g 1 = the#0 names
+g 2 = of#0 the sons
+t are = English supplies the copula introducing the names.
+
+@ 6:18
+HE: וּבְנֵ֖י קְהָ֑ת עַמְרָ֣ם וְיִצְהָ֔ר וְחֶבְר֖וֹן וְעֻזִּיאֵֽל׃
+TOK: 0:וּבְנֵ֖י 1:קְהָ֑ת 2:עַמְרָ֣ם 3:וְיִצְהָ֔ר 4:וְחֶבְר֖וֹן 5:וְעֻזִּיאֵֽל׃
+EN: The sons of Kohath:   Amram, Izhar, Hebron, and Uzziel.
+g 0 = The sons
+g 1 = of Kohath
+g 2 = Amram
+g 3 = Izhar
+g 4 = Hebron
+g 5 = and Uzziel
+
+@ 6:19
+HE: בְּנֵ֥י מְרָרִ֖י מַחְלִ֣י וּמֻשִׁ֑י וְאֵ֛לֶּה מִשְׁפְּח֥וֹת הַלֵּוִ֖י לַאֲבוֹתֵיהֶֽם׃
+TOK: 0:בְּנֵ֥י 1:מְרָרִ֖י 2:מַחְלִ֣י 3:וּמֻשִׁ֑י 4:וְאֵ֛לֶּה 5:מִשְׁפְּח֥וֹת 6:הַלֵּוִ֖י 7:לַאֲבוֹתֵיהֶֽם׃
+EN: The sons of#0 Merari:   Mahli and Mushi.   These are the#0 clans of#1 the#1 Levites listed according to their fathers:
+g 0 = The sons
+g 1 = of#0 Merari
+g 2 = Mahli
+g 3 = and Mushi
+g 4 = These
+g 5 = the#0 clans
+g 6 = of#1 the Levites
+g 7 = according to their fathers
+t are = English supplies the copula introducing the clans.
+t listed = English supplies a verb describing the arrangement of the register.
+
+@ 6:20
+HE: לְֽגֵרְשׁ֑וֹם לִבְנִ֥י בְנ֛וֹ יַ֥חַת בְּנ֖וֹ זִמָּ֥ה בְנֽוֹ׃
+TOK: 0:לְֽגֵרְשׁ֑וֹם 1:לִבְנִ֥י 2:בְנ֛וֹ 3:יַ֥חַת 4:בְּנ֖וֹ 5:זִמָּ֥ה 6:בְנֽוֹ׃
+EN: Of Gershom:
+g 0 = Of Gershom
+s 1 2 3 4 5 6 = BSB places this first part of Gershom's line in the following verse.
+
+@ 6:21
+HE: יוֹאָ֤ח בְּנוֹ֙ עִדּ֣וֹ בְנ֔וֹ זֶ֥רַח בְּנ֖וֹ יְאָתְרַ֥י בְּנֽוֹ׃
+TOK: 0:יוֹאָ֤ח 1:בְּנוֹ֙ 2:עִדּ֣וֹ 3:בְנ֔וֹ 4:זֶ֥רַח 5:בְּנ֖וֹ 6:יְאָתְרַ֥י 7:בְּנֽוֹ׃
+EN: Libni his#0 son#0, Jahath his#1 son#1, Zimmah his#2 son#2, Joah his#3 son#3, Iddo his#4 son#4, Zerah his#5 son#5, and Jeatherai his#6 son#6.
+g 0 = Joah
+g 1 = his#3 son
+g 2 = Iddo
+g 3 = his#4 son
+g 4 = Zerah
+g 5 = his#5 son
+g 6 = Jeatherai
+g 7 = his#6 son
+t Libni his son, Jahath his son, Zimmah his son = These names and their descent markers are from Hebrew 6:5, one displayed verse earlier.
+t and = English supplies the final list conjunction.
+
+@ 6:22
+HE: בְּנֵ֖י קְהָ֑ת עַמִּינָדָ֣ב בְּנ֔וֹ קֹ֥רַח בְּנ֖וֹ אַסִּ֥יר בְּנֽוֹ׃
+TOK: 0:בְּנֵ֖י 1:קְהָ֑ת 2:עַמִּינָדָ֣ב 3:בְּנ֔וֹ 4:קֹ֥רַח 5:בְּנ֖וֹ 6:אַסִּ֥יר 7:בְּנֽוֹ׃
+EN: The descendants of Kohath:
+g 0 = The descendants
+g 1 = of Kohath
+s 2 3 4 5 6 7 = BSB places these names and descent markers in the following verse.
+
+@ 6:23
+HE: אֶלְקָנָ֥ה בְנ֛וֹ וְאֶבְיָסָ֥ף בְּנ֖וֹ וְאַסִּ֥יר בְּנֽוֹ׃
+TOK: 0:אֶלְקָנָ֥ה 1:בְנ֛וֹ 2:וְאֶבְיָסָ֥ף 3:בְּנ֖וֹ 4:וְאַסִּ֥יר 5:בְּנֽוֹ׃
+EN: Amminadab his#0 son#0, Korah his#1 son#1, Assir#0 his#2 son#2, Elkanah his#3 son#3, Ebiasaph his#4 son#4, Assir#1 his#5 son#5,
+g 0 = Elkanah
+g 1 = his#3 son
+g 2 = Ebiasaph
+g 3 = his#4 son
+g 4 = Assir#1
+g 5 = his#5 son
+t Amminadab his son, Korah his son, Assir his son = BSB renders Hebrew 6:7 here; that genealogy is one displayed verse earlier.
+
+@ 6:24
+HE: תַּ֤חַת בְּנוֹ֙ אוּרִיאֵ֣ל בְּנ֔וֹ עֻזִּיָּ֥ה בְנ֖וֹ וְשָׁא֥וּל בְּנֽוֹ׃
+TOK: 0:תַּ֤חַת 1:בְּנוֹ֙ 2:אוּרִיאֵ֣ל 3:בְּנ֔וֹ 4:עֻזִּיָּ֥ה 5:בְנ֖וֹ 6:וְשָׁא֥וּל 7:בְּנֽוֹ׃
+EN: Tahath his#0 son#0, Uriel his#1 son#1, Uzziah his#2 son#2, and Shaul his#3 son#3.
+g 0 = Tahath
+g 1 = his#0 son
+g 2 = Uriel
+g 3 = his#1 son
+g 4 = Uzziah
+g 5 = his#2 son
+g 6 = and Shaul
+g 7 = his#3 son
+
+@ 6:25
+HE: וּבְנֵי֙ אֶלְקָנָ֔ה עֲמָשַׂ֖י וַאֲחִימֽוֹת׃
+TOK: 0:וּבְנֵי֙ 1:אֶלְקָנָ֔ה 2:עֲמָשַׂ֖י 3:וַאֲחִימֽוֹת׃
+EN: The descendants of Elkanah:
+g 0 = The descendants
+g 1 = of Elkanah
+s 2 3 = BSB places Amasai and Ahimoth in the following verse.
+
+@ 6:26
+HE: אֶלְקָנָ֑ה בנו אֶלְקָנָ֔ה צוֹפַ֥י בְּנ֖וֹ וְנַ֥חַת בְּנֽוֹ׃
+TOK: 0:אֶלְקָנָ֑ה 1:בנו 2:אֶלְקָנָ֔ה 3:צוֹפַ֥י 4:בְּנ֖וֹ 5:וְנַ֥חַת 6:בְּנֽוֹ׃
+EN: Amasai, Ahimoth, Elkanah his#0 son#0, Zophai his#1 son#1, Nahath his#2 son#2,
+g 0 = Elkanah
+g 1 = his#0 son
+g 3 = Zophai
+g 4 = his#1 son
+g 5 = Nahath
+g 6 = his#2 son
+s 2 = BSB follows the shorter reading named in its footnote at 1chr-6-26.
+t Amasai, Ahimoth = BSB renders the final two names from Hebrew 6:10 here, one displayed verse earlier.
+
+@ 6:27
+HE: אֱלִיאָ֥ב בְּנ֛וֹ יְרֹחָ֥ם בְּנ֖וֹ אֶלְקָנָ֥ה בְנֽוֹ׃
+TOK: 0:אֱלִיאָ֥ב 1:בְּנ֛וֹ 2:יְרֹחָ֥ם 3:בְּנ֖וֹ 4:אֶלְקָנָ֥ה 5:בְנֽוֹ׃
+EN: Eliab his#0 son#0, Jeroham his#1 son#1, and Elkanah his#2 son#2.
+g 0 = Eliab
+g 1 = his#0 son
+g 2 = Jeroham
+g 3 = his#1 son
+g 4 = Elkanah
+g 5 = his#2 son
+t and = English supplies the final list conjunction.
+
+@ 6:28
+HE: וּבְנֵ֧י שְׁמוּאֵ֛ל הַבְּכֹ֥ר וַשְׁנִ֖י וַאֲבִיָּֽה׃
+TOK: 0:וּבְנֵ֧י 1:שְׁמוּאֵ֛ל 2:הַבְּכֹ֥ר 3:וַשְׁנִ֖י 4:וַאֲבִיָּֽה׃
+EN: The sons of Samuel:   Joel his#0 firstborn and Abijah his#1 second son.
+g 0 = The sons
+g 1 = of Samuel
+g 3 = his#1 second son
+g 4 = and Abijah
+s 2 = The firstborn title is the adjacent Hebrew anchor skipped at 1chr-6-28.
+t Joel = BSB follows the Syriac and partial Septuagint reading cited at 1chr-6-28.
+t his firstborn = English gives the title associated with the alternate name, and the added name and title stay out of the link under rule 12.
+
+@ 6:29
+HE: בְּנֵ֥י מְרָרִ֖י מַחְלִ֑י לִבְנִ֥י בְנ֛וֹ שִׁמְעִ֥י בְנ֖וֹ עֻזָּ֥ה בְנֽוֹ׃
+TOK: 0:בְּנֵ֥י 1:מְרָרִ֖י 2:מַחְלִ֑י 3:לִבְנִ֥י 4:בְנ֛וֹ 5:שִׁמְעִ֥י 6:בְנ֖וֹ 7:עֻזָּ֥ה 8:בְנֽוֹ׃
+EN: The descendants of Merari:
+g 0 = The descendants
+g 1 = of Merari
+s 2 3 4 5 6 7 8 = BSB places the first part of Merari's family in the following verse.
+
+@ 6:30
+HE: שִׁמְעָ֥א בְנ֛וֹ חַגִּיָּ֥ה בְנ֖וֹ עֲשָׂיָ֥ה בְנֽוֹ׃
+TOK: 0:שִׁמְעָ֥א 1:בְנ֛וֹ 2:חַגִּיָּ֥ה 3:בְנ֖וֹ 4:עֲשָׂיָ֥ה 5:בְנֽוֹ׃
+EN: Mahli, Libni his#0 son#0, Shimei his#1 son#1, Uzzah his#2 son#2, Shimea his#3 son#3, Haggiah his#4 son#4, and Asaiah his#5 son#5.
+g 0 = Shimea
+g 1 = his#3 son
+g 2 = Haggiah
+g 3 = his#4 son
+g 4 = Asaiah
+g 5 = his#5 son
+t Mahli, Libni his son, Shimei his son, Uzzah his son = BSB renders this genealogy from Hebrew 6:14 here, one displayed verse earlier.
+t and = English supplies the final list conjunction.
+
+@ 6:31
+HE: וְאֵ֗לֶּה אֲשֶׁ֨ר הֶעֱמִ֥יד דָּוִ֛יד עַל־יְדֵי־שִׁ֖יר בֵּ֣ית יְהוָ֑ה מִמְּנ֖וֹחַ הָאָרֽוֹן׃
+TOK: 0:וְאֵ֗לֶּה 1:אֲשֶׁ֨ר 2:הֶעֱמִ֥יד 3:דָּוִ֛יד 4:עַל־ 5:יְדֵי־ 6:שִׁ֖יר 7:בֵּ֣ית 8:יְהוָ֑ה 9:מִמְּנ֖וֹחַ 10:הָאָרֽוֹן׃
+EN: These are the#0 men David put in#0 charge of#0 the#1 music in#1 the#2 house of#1 the#3 LORD after the#4 ark rested there.
+g 0 = These
+g 2 = put
+g 3 = David
+g 4 = in#0
+g 5 = charge
+g 6 = of#0 the music
+g 7 = in#1 the house
+g 8 = of#1 the LORD
+g 9 = after + rested
+g 10 = the#4 ark
+s 1 = English uses a reduced relative clause before David's placement.
+t are = English supplies the copula introducing the account.
+t the#0 men = English identifies those installed.
+t there = English supplies the location of the ark's rest.
+
+@ 6:32
+HE: וַיִּהְי֨וּ מְשָׁרְתִ֜ים לִפְנֵ֨י מִשְׁכַּ֤ן אֹֽהֶל־מוֹעֵד֙ בַּשִּׁ֔יר עַד־בְּנ֧וֹת שְׁלֹמֹ֛ה אֶת־בֵּ֥ית יְהוָ֖ה בִּירוּשָׁלִָ֑ם וַיַּעַמְד֥וּ כְמִשְׁפָּטָ֖ם עַל־עֲבוֹדָתָֽם׃
+TOK: 0:וַיִּהְי֨וּ 1:מְשָׁרְתִ֜ים 2:לִפְנֵ֨י 3:מִשְׁכַּ֤ן 4:אֹֽהֶל־ 5:מוֹעֵד֙ 6:בַּשִּׁ֔יר 7:עַד־ 8:בְּנ֧וֹת 9:שְׁלֹמֹ֛ה 10:אֶת־ 11:בֵּ֥ית 12:יְהוָ֖ה 13:בִּירוּשָׁלִָ֑ם 14:וַיַּעַמְד֥וּ 15:כְמִשְׁפָּטָ֖ם 16:עַל־ 17:עֲבוֹדָתָֽם׃
+EN: They ministered with song before the#0 tabernacle, the#1 Tent of#0 Meeting, until Solomon built the#2 house of#1 the#3 LORD in Jerusalem. And they performed their duties according to the#4 regulations given them.
+g 2 = before
+g 3 = the#0 tabernacle
+g 4 = the#1 Tent
+g 5 = of#0 Meeting
+g 6 = with song
+g 7 = until
+g 8 = built
+g 9 = Solomon
+g 11 = the#2 house
+g 12 = of#1 the LORD
+g 13 = in Jerusalem
+g 14 = And they performed
+g 17 = their duties
+g 0 1 = They ministered
+g 15 = according to the regulations
+s 10 = The direct-object marker has no separate English word.
+s 16 = English takes their duties directly as the object of performed.
+t given them = English supplies the reduced relative clause describing the rules.
+
+@ 6:33
+HE: וְאֵ֥לֶּה הָעֹמְדִ֖ים וּבְנֵיהֶ֑ם מִבְּנֵי֙ הַקְּהָתִ֔י הֵימָן֙ הַמְשׁוֹרֵ֔ר בֶּן־יוֹאֵ֖ל בֶּן־שְׁמוּאֵֽל׃
+TOK: 0:וְאֵ֥לֶּה 1:הָעֹמְדִ֖ים 2:וּבְנֵיהֶ֑ם 3:מִבְּנֵי֙ 4:הַקְּהָתִ֔י 5:הֵימָן֙ 6:הַמְשׁוֹרֵ֔ר 7:בֶּן־ 8:יוֹאֵ֖ל 9:בֶּן־ 10:שְׁמוּאֵֽל׃
+EN: These are the#0 men who served, together with their sons.  From the#1 Kohathites:
+g 0 = These
+g 2 = together with their sons
+g 1 = who served
+g 3 4 = From the Kohathites
+s 5 6 7 8 9 10 = BSB places Heman, his title and the first two descent phrases in the following verse.
+t are the men = English supplies a copula and makes the serving group explicit.
+
+@ 6:34
+HE: בֶּן־אֶלְקָנָה֙ בֶּן־יְרֹחָ֔ם בֶּן־אֱלִיאֵ֖ל בֶּן־תּֽוֹחַ׃
+TOK: 0:בֶּן־ 1:אֶלְקָנָה֙ 2:בֶּן־ 3:יְרֹחָ֔ם 4:בֶּן־ 5:אֱלִיאֵ֖ל 6:בֶּן־ 7:תּֽוֹחַ׃
+EN: Heman the#0 singer, the#1 son#0 of#0 Joel, the#2 son#1 of#1 Samuel, the#3 son#2 of#2 Elkanah, the#4 son#3 of#3 Jeroham, the#5 son#4 of#4 Eliel, the#6 son#5 of#5 Toah,
+g 2 = the#4 son
+g 3 = of#3 Jeroham
+g 4 = the#5 son
+g 5 = of#4 Eliel
+g 6 = the#6 son
+g 7 = of#5 Toah
+g 0 = the#3 son
+g 1 = of#2 Elkanah
+t Heman the singer, the son of Joel, the son of Samuel = BSB renders this portion from Hebrew 6:18 here, one displayed verse earlier.
+
+@ 6:35
+HE: בֶּן־ציף בֶּן־אֶלְקָנָ֔ה בֶּן־מַ֖חַת בֶּן־עֲמָשָֽׂי׃
+TOK: 0:בֶּן־ 1:ציף 2:בֶּן־ 3:אֶלְקָנָ֔ה 4:בֶּן־ 5:מַ֖חַת 6:בֶּן־ 7:עֲמָשָֽׂי׃
+EN: the#0 son#0 of#0 Zuph, the#1 son#1 of#1 Elkanah, the#2 son#2 of#2 Mahath, the#3 son#3 of#3 Amasai,
+g 0 = the#0 son
+g 1 = of#0 Zuph
+g 2 = the#1 son
+g 3 = of#1 Elkanah
+g 4 = the#2 son
+g 5 = of#2 Mahath
+g 6 = the#3 son
+g 7 = of#3 Amasai
+
+@ 6:36
+HE: בֶּן־אֶלְקָנָה֙ בֶּן־יוֹאֵ֔ל בֶּן־עֲזַרְיָ֖ה בֶּן־צְפַנְיָֽה׃
+TOK: 0:בֶּן־ 1:אֶלְקָנָה֙ 2:בֶּן־ 3:יוֹאֵ֔ל 4:בֶּן־ 5:עֲזַרְיָ֖ה 6:בֶּן־ 7:צְפַנְיָֽה׃
+EN: the#0 son#0 of#0 Elkanah, the#1 son#1 of#1 Joel, the#2 son#2 of#2 Azariah, the#3 son#3 of#3 Zephaniah,
+g 0 = the#0 son
+g 1 = of#0 Elkanah
+g 2 = the#1 son
+g 3 = of#1 Joel
+g 4 = the#2 son
+g 5 = of#2 Azariah
+g 6 = the#3 son
+g 7 = of#3 Zephaniah
+
+@ 6:37
+HE: בֶּן־תַּ֙חַת֙ בֶּן־אַסִּ֔יר בֶּן־אֶבְיָסָ֖ף בֶּן־קֹֽרַח׃
+TOK: 0:בֶּן־ 1:תַּ֙חַת֙ 2:בֶּן־ 3:אַסִּ֔יר 4:בֶּן־ 5:אֶבְיָסָ֖ף 6:בֶּן־ 7:קֹֽרַח׃
+EN: the#0 son#0 of#0 Tahath, the#1 son#1 of#1 Assir, the#2 son#2 of#2 Ebiasaph, the#3 son#3 of#3 Korah,
+g 0 = the#0 son
+g 1 = of#0 Tahath
+g 2 = the#1 son
+g 3 = of#1 Assir
+g 4 = the#2 son
+g 5 = of#2 Ebiasaph
+g 6 = the#3 son
+g 7 = of#3 Korah
+
+@ 6:38
+HE: בֶּן־יִצְהָ֣ר בֶּן־קְהָ֔ת בֶּן־לֵוִ֖י בֶּן־יִשְׂרָאֵֽל׃
+TOK: 0:בֶּן־ 1:יִצְהָ֣ר 2:בֶּן־ 3:קְהָ֔ת 4:בֶּן־ 5:לֵוִ֖י 6:בֶּן־ 7:יִשְׂרָאֵֽל׃
+EN: the#0 son#0 of#0 Izhar, the#1 son#1 of#1 Kohath, the#2 son#2 of#2 Levi, the#3 son#3 of#3 Israel.
+g 0 = the#0 son
+g 1 = of#0 Izhar
+g 2 = the#1 son
+g 3 = of#1 Kohath
+g 4 = the#2 son
+g 5 = of#2 Levi
+g 6 = the#3 son
+g 7 = of#3 Israel
+
+@ 6:39
+HE: וְאָחִ֣יו אָסָ֔ף הָעֹמֵ֖ד עַל־יְמִינ֑וֹ אָסָ֥ף בֶּן־בֶּרֶכְיָ֖הוּ בֶּן־שִׁמְעָֽא׃
+TOK: 0:וְאָחִ֣יו 1:אָסָ֔ף 2:הָעֹמֵ֖ד 3:עַל־ 4:יְמִינ֑וֹ 5:אָסָ֥ף 6:בֶּן־ 7:בֶּרֶכְיָ֖הוּ 8:בֶּן־ 9:שִׁמְעָֽא׃
+EN: Heman’s kinsman was Asaph, who served at his right hand:
+g 2 = who served
+g 3 = at
+g 4 = his right hand
+g 0 = kinsman
+g 1 = Asaph
+s 5 6 7 8 9 = BSB places the repetition of Asaph and his first two ancestors in the following verse.
+t Heman’s = English names the referent of the possessive suffix.
+t was = English supplies the copula identifying Asaph.
+
+@ 6:40
+HE: בֶּן־מִיכָאֵ֥ל בֶּן־בַּעֲשֵׂיָ֖ה בֶּן־מַלְכִּיָּֽה׃
+TOK: 0:בֶּן־ 1:מִיכָאֵ֥ל 2:בֶּן־ 3:בַּעֲשֵׂיָ֖ה 4:בֶּן־ 5:מַלְכִּיָּֽה׃
+EN: Asaph the#0 son#0 of#0 Berechiah, the#1 son#1 of#1 Shimea, the#2 son#2 of#2 Michael, the#3 son#3 of#3 Baaseiah, the#4 son#4 of#4 Malchijah,
+g 2 = the#3 son
+g 3 = of#3 Baaseiah
+g 4 = the#4 son
+g 5 = of#4 Malchijah
+g 0 = the#2 son
+g 1 = of#2 Michael
+t Asaph the son of Berechiah, the son of Shimea = BSB renders the earlier genealogy from Hebrew 6:24 here.
+
+@ 6:41
+HE: בֶּן־אֶתְנִ֥י בֶן־זֶ֖רַח בֶּן־עֲדָיָֽה׃
+TOK: 0:בֶּן־ 1:אֶתְנִ֥י 2:בֶן־ 3:זֶ֖רַח 4:בֶּן־ 5:עֲדָיָֽה׃
+EN: the#0 son#0 of#0 Ethni, the#1 son#1 of#1 Zerah, the#2 son#2 of#2 Adaiah,
+g 0 = the#0 son
+g 1 = of#0 Ethni
+g 2 = the#1 son
+g 3 = of#1 Zerah
+g 4 = the#2 son
+g 5 = of#2 Adaiah
+
+@ 6:42
+HE: בֶּן־אֵיתָ֥ן בֶּן־זִמָּ֖ה בֶּן־שִׁמְעִֽי׃
+TOK: 0:בֶּן־ 1:אֵיתָ֥ן 2:בֶּן־ 3:זִמָּ֖ה 4:בֶּן־ 5:שִׁמְעִֽי׃
+EN: the#0 son#0 of#0 Ethan, the#1 son#1 of#1 Zimmah, the#2 son#2 of#2 Shimei,
+g 0 = the#0 son
+g 1 = of#0 Ethan
+g 2 = the#1 son
+g 3 = of#1 Zimmah
+g 4 = the#2 son
+g 5 = of#2 Shimei
+
+@ 6:43
+HE: בֶּן־יַ֥חַת בֶּן־גֵּרְשֹׁ֖ם בֶּן־לֵוִֽי׃
+TOK: 0:בֶּן־ 1:יַ֥חַת 2:בֶּן־ 3:גֵּרְשֹׁ֖ם 4:בֶּן־ 5:לֵוִֽי׃
+EN: the#0 son#0 of#0 Jahath, the#1 son#1 of#1 Gershom, the#2 son#2 of#2 Levi.
+g 0 = the#0 son
+g 1 = of#0 Jahath
+g 2 = the#1 son
+g 3 = of#1 Gershom
+g 4 = the#2 son
+g 5 = of#2 Levi
+
+@ 6:44
+HE: וּבְנֵ֧י מְרָרִ֛י אֲחֵיהֶ֖ם עַֽל־הַשְּׂמֹ֑אול אֵיתָן֙ בֶּן־קִישִׁ֔י בֶּן־עַבְדִּ֖י בֶּן־מַלּֽוּךְ׃
+TOK: 0:וּבְנֵ֧י 1:מְרָרִ֛י 2:אֲחֵיהֶ֖ם 3:עַֽל־ 4:הַשְּׂמֹ֑אול 5:אֵיתָן֙ 6:בֶּן־ 7:קִישִׁ֔י 8:בֶּן־ 9:עַבְדִּ֖י 10:בֶּן־ 11:מַלּֽוּךְ׃
+EN: On the#0 left were their kinsmen, the#1 sons of Merari:
+g 0 = the#1 sons
+g 1 = of Merari
+g 2 = their kinsmen
+g 3 = On
+g 4 = the#0 left
+s 5 6 7 8 9 10 11 = BSB places Ethan and his first three ancestors in the following verse.
+t were = English supplies the locative copula.
+
+@ 6:45
+HE: בֶּן־חֲשַׁבְיָ֥ה בֶן־אֲמַצְיָ֖ה בֶּן־חִלְקִיָּֽה׃
+TOK: 0:בֶּן־ 1:חֲשַׁבְיָ֥ה 2:בֶן־ 3:אֲמַצְיָ֖ה 4:בֶּן־ 5:חִלְקִיָּֽה׃
+EN: Ethan the#0 son#0 of#0 Kishi, the#1 son#1 of#1 Abdi, the#2 son#2 of#2 Malluch, the#3 son#3 of#3 Hashabiah, the#4 son#4 of#4 Amaziah, the#5 son#5 of#5 Hilkiah,
+g 2 = the#4 son
+g 3 = of#4 Amaziah
+g 4 = the#5 son
+g 5 = of#5 Hilkiah
+g 0 = the#3 son
+g 1 = of#3 Hashabiah
+t Ethan the son of Kishi, the son of Abdi, the son of Malluch = BSB renders the earlier genealogy from Hebrew 6:29 here.
+
+@ 6:46
+HE: בֶּן־אַמְצִ֥י בֶן־בָּנִ֖י בֶּן־שָֽׁמֶר׃
+TOK: 0:בֶּן־ 1:אַמְצִ֥י 2:בֶן־ 3:בָּנִ֖י 4:בֶּן־ 5:שָֽׁמֶר׃
+EN: the#0 son#0 of#0 Amzi, the#1 son#1 of#1 Bani, the#2 son#2 of#2 Shemer,
+g 0 = the#0 son
+g 1 = of#0 Amzi
+g 2 = the#1 son
+g 3 = of#1 Bani
+g 4 = the#2 son
+g 5 = of#2 Shemer
+
+@ 6:47
+HE: בֶּן־מַחְלִי֙ בֶּן־מוּשִׁ֔י בֶּן־מְרָרִ֖י בֶּן־לֵוִֽי׃
+TOK: 0:בֶּן־ 1:מַחְלִי֙ 2:בֶּן־ 3:מוּשִׁ֔י 4:בֶּן־ 5:מְרָרִ֖י 6:בֶּן־ 7:לֵוִֽי׃
+EN: the#0 son#0 of#0 Mahli, the#1 son#1 of#1 Mushi, the#2 son#2 of#2 Merari, the#3 son#3 of#3 Levi.
+g 0 = the#0 son
+g 1 = of#0 Mahli
+g 2 = the#1 son
+g 3 = of#1 Mushi
+g 4 = the#2 son
+g 5 = of#2 Merari
+g 6 = the#3 son
+g 7 = of#3 Levi
+
+@ 6:48
+HE: וַאֲחֵיהֶ֖ם הַלְוִיִּ֑ם נְתוּנִ֕ים לְכָ֨ל־עֲבוֹדַ֔ת מִשְׁכַּ֖ן בֵּ֥ית הָאֱלֹהִֽים׃
+TOK: 0:וַאֲחֵיהֶ֖ם 1:הַלְוִיִּ֑ם 2:נְתוּנִ֕ים 3:לְכָ֨ל־ 4:עֲבוֹדַ֔ת 5:מִשְׁכַּ֖ן 6:בֵּ֥ית 7:הָאֱלֹהִֽים׃
+EN: Their fellow Levites were assigned to every kind of#0 service of#1 the#0 tabernacle, the#1 house of#2 God.
+g 0 = Their fellow
+g 1 = Levites
+g 2 = were assigned
+g 3 = to every kind
+g 4 = of#0 service
+g 5 = of#1 the tabernacle
+g 6 = the#1 house
+g 7 = of#2 God
+
+@ 6:49
+HE: וְֽאַהֲרֹ֨ן וּבָנָ֜יו מַקְטִירִ֨ים עַל־מִזְבַּ֤ח הָֽעוֹלָה֙ וְעַל־מִזְבַּ֣ח הַקְּטֹ֔רֶת לְכֹ֕ל מְלֶ֖אכֶת קֹ֣דֶשׁ הַקֳּדָשִׁ֑ים וּלְכַפֵּר֙ עַל־יִשְׂרָאֵ֔ל כְּכֹל֙ אֲשֶׁ֣ר צִוָּ֔ה מֹשֶׁ֖ה עֶ֥בֶד הָאֱלֹהִֽים׃
+TOK: 0:וְֽאַהֲרֹ֨ן 1:וּבָנָ֜יו 2:מַקְטִירִ֨ים 3:עַל־ 4:מִזְבַּ֤ח 5:הָֽעוֹלָה֙ 6:וְעַל־ 7:מִזְבַּ֣ח 8:הַקְּטֹ֔רֶת 9:לְכֹ֕ל 10:מְלֶ֖אכֶת 11:קֹ֣דֶשׁ 12:הַקֳּדָשִׁ֑ים 13:וּלְכַפֵּר֙ 14:עַל־ 15:יִשְׂרָאֵ֔ל 16:כְּכֹל֙ 17:אֲשֶׁ֣ר 18:צִוָּ֔ה 19:מֹשֶׁ֖ה 20:עֶ֥בֶד 21:הָאֱלֹהִֽים׃
+EN: But Aaron and#0 his sons did all#0 the#0 work of#0 the#1 Most Holy Place. They presented the#2 offerings on#0 the#3 altar#0 of#1 burnt offering and#1 on#1 the#4 altar#1 of#2 incense to#0 make atonement for Israel, according to#1 all#1 that Moses the#5 servant of#3 God had commanded.
+g 0 = But Aaron
+g 1 = and#0 his sons
+g 3 = on#0
+g 4 = the#3 altar
+g 5 = of#1 burnt offering
+g 6 = and#1 on
+g 7 = the#4 altar
+g 8 = of#2 incense
+g 11 12 = of#0 the Most Holy Place
+g 13 = to#0 make atonement
+g 14 = for
+g 15 = Israel
+g 16 = according to all
+g 17 = that
+g 18 = had commanded
+g 19 = Moses
+g 20 = the#5 servant
+g 21 = of#3 God
+g 2 = presented the offerings
+g 9 = all#0
+g 10 = the#0 work
+t did = English supplies a finite verb for the description of their duties.
+t They = English repeats the subjects at the beginning of a second sentence.
+
+@ 6:50
+HE: וְאֵ֖לֶּה בְּנֵ֣י אַהֲרֹ֑ן אֶלְעָזָ֥ר בְּנ֛וֹ פִּֽינְחָ֥ס בְּנ֖וֹ אֲבִישׁ֥וּעַ בְּנֽוֹ׃
+TOK: 0:וְאֵ֖לֶּה 1:בְּנֵ֣י 2:אַהֲרֹ֑ן 3:אֶלְעָזָ֥ר 4:בְּנ֛וֹ 5:פִּֽינְחָ֥ס 6:בְּנ֖וֹ 7:אֲבִישׁ֥וּעַ 8:בְּנֽוֹ׃
+EN: These were the descendants of Aaron:
+g 0 = These
+g 1 = the descendants
+g 2 = of Aaron
+s 3 4 5 6 7 8 = BSB places the first three descendants and their descent markers in the following verse.
+t were = English supplies the copula introducing the register.
+
+@ 6:51
+HE: בֻּקִּ֥י בְנ֛וֹ עֻזִּ֥י בְנ֖וֹ זְרַֽחְיָ֥ה בְנֽוֹ׃
+TOK: 0:בֻּקִּ֥י 1:בְנ֛וֹ 2:עֻזִּ֥י 3:בְנ֖וֹ 4:זְרַֽחְיָ֥ה 5:בְנֽוֹ׃
+EN: Eleazar his#0 son#0, Phinehas his#1 son#1, Abishua his#2 son#2, Bukki his#3 son#3, Uzzi his#4 son#4, Zerahiah his#5 son#5,
+g 0 = Bukki
+g 1 = his#3 son
+g 2 = Uzzi
+g 3 = his#4 son
+g 4 = Zerahiah
+g 5 = his#5 son
+t Eleazar his son, Phinehas his son, Abishua his son = BSB renders this genealogy from Hebrew 6:35 here, one displayed verse earlier.
+
+@ 6:52
+HE: מְרָי֥וֹת בְּנ֛וֹ אֲמַרְיָ֥ה בְנ֖וֹ אֲחִיט֥וּב בְּנֽוֹ׃
+TOK: 0:מְרָי֥וֹת 1:בְּנ֛וֹ 2:אֲמַרְיָ֥ה 3:בְנ֖וֹ 4:אֲחִיט֥וּב 5:בְּנֽוֹ׃
+EN: Meraioth his#0 son#0, Amariah his#1 son#1, Ahitub his#2 son#2,
+g 0 = Meraioth
+g 1 = his#0 son
+g 2 = Amariah
+g 3 = his#1 son
+g 4 = Ahitub
+g 5 = his#2 son
+
+@ 6:53
+HE: צָד֥וֹק בְּנ֖וֹ אֲחִימַ֥עַץ בְּנֽוֹ׃
+TOK: 0:צָד֥וֹק 1:בְּנ֖וֹ 2:אֲחִימַ֥עַץ 3:בְּנֽוֹ׃
+EN: Zadok his#0 son#0, and Ahimaaz his#1 son#1.
+g 0 = Zadok
+g 1 = his#0 son
+g 2 = Ahimaaz
+g 3 = his#1 son
+t and = English supplies the final list conjunction.
+
+@ 6:54
+HE: וְאֵ֙לֶּה֙ מוֹשְׁבוֹתָ֔ם לְטִירוֹתָ֖ם בִּגְבוּלָ֑ם לִבְנֵ֤י אַהֲרֹן֙ לְמִשְׁפַּחַ֣ת הַקְּהָתִ֔י כִּ֥י לָהֶ֖ם הָיָ֥ה הַגּוֹרָֽל׃
+TOK: 0:וְאֵ֙לֶּה֙ 1:מוֹשְׁבוֹתָ֔ם 2:לְטִירוֹתָ֖ם 3:בִּגְבוּלָ֑ם 4:לִבְנֵ֤י 5:אַהֲרֹן֙ 6:לְמִשְׁפַּחַ֣ת 7:הַקְּהָתִ֔י 8:כִּ֥י 9:לָהֶ֖ם 10:הָיָ֥ה 11:הַגּוֹרָֽל׃
+EN: Now these were the#0 territories assigned to#0 the#1 descendants of Aaron from the#2 Kohathite clan for their settlements, because the#3 first lot fell to#1 them:
+g 0 = Now these
+g 1 = for their settlements
+g 3 = the#0 territories
+g 5 = of Aaron
+g 8 = because
+g 9 = to#1 them
+g 10 = fell
+g 4 = to#0 the descendants
+g 6 = from + clan
+g 7 = the#2 Kohathite
+g 11 = the#3 + lot
+s 2 = English describes the settlements once without a separate enclosure noun.
+t were = English supplies the copula introducing the territories.
+t assigned = English supplies the allocation verb.
+t first = English makes the order of the lots explicit.
+
+@ 6:55
+HE: וַֽיִּתְּנ֥וּ לָהֶ֛ם אֶת־חֶבְר֖וֹן בְּאֶ֣רֶץ יְהוּדָ֑ה וְאֶת־מִגְרָשֶׁ֖יהָ סְבִיבֹתֶֽיהָ׃
+TOK: 0:וַֽיִּתְּנ֥וּ 1:לָהֶ֛ם 2:אֶת־ 3:חֶבְר֖וֹן 4:בְּאֶ֣רֶץ 5:יְהוּדָ֑ה 6:וְאֶת־ 7:מִגְרָשֶׁ֖יהָ 8:סְבִיבֹתֶֽיהָ׃
+EN: They were given Hebron in the land of Judah and its surrounding pasturelands.
+g 3 = Hebron
+g 4 = in the land
+g 5 = of Judah
+g 7 = pasturelands
+g 0 1 = They were given
+g 6 = and
+g 8 = its surrounding
+s 2 = The direct-object marker has no separate English word.
+
+@ 6:56
+HE: וְאֶת־שְׂדֵ֥ה הָעִ֖יר וְאֶת־חֲצֵרֶ֑יהָ נָתְנ֖וּ לְכָלֵ֥ב בֶּן־יְפֻנֶּֽה׃
+TOK: 0:וְאֶת־ 1:שְׂדֵ֥ה 2:הָעִ֖יר 3:וְאֶת־ 4:חֲצֵרֶ֑יהָ 5:נָתְנ֖וּ 6:לְכָלֵ֥ב 7:בֶּן־ 8:יְפֻנֶּֽה׃
+EN: But the#0 fields and villages around the#1 city were given to Caleb son of Jephunneh.
+g 2 = around the city
+g 3 = and
+g 4 = villages
+g 5 = were given
+g 6 = to Caleb
+g 7 = son
+g 8 = of Jephunneh
+g 0 = But
+g 1 = the#0 fields
+
+@ 6:57
+HE: וְלִבְנֵ֣י אַהֲרֹ֗ן נָתְנוּ֙ אֶת־עָרֵ֣י הַמִּקְלָ֔ט אֶת־חֶבְר֥וֹן וְאֶת־לִבְנָ֖ה וְאֶת־מִגְרָשֶׁ֑יהָ וְאֶת־יַתִּ֥ר וְאֶֽת־אֶשְׁתְּמֹ֖עַ וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וְלִבְנֵ֣י 1:אַהֲרֹ֗ן 2:נָתְנוּ֙ 3:אֶת־ 4:עָרֵ֣י 5:הַמִּקְלָ֔ט 6:אֶת־ 7:חֶבְר֥וֹן 8:וְאֶת־ 9:לִבְנָ֖ה 10:וְאֶת־ 11:מִגְרָשֶׁ֑יהָ 12:וְאֶת־ 13:יַתִּ֥ר 14:וְאֶֽת־ 15:אֶשְׁתְּמֹ֖עַ 16:וְאֶת־ 17:מִגְרָשֶֽׁיהָ׃
+EN: So the descendants of#0 Aaron were given Hebron (a city of#1 refuge), Libnah, Jattir, Eshtemoa,
+g 0 = So the descendants
+g 1 = of#0 Aaron
+g 2 = were given
+g 5 = of#1 refuge
+g 7 = Hebron
+g 9 = Libnah
+g 13 = Jattir
+g 15 = Eshtemoa
+s 3 6 8 10 12 14 16 = These object and list markers have no separate English words.
+s 4 = BSB gives a singular refuge city from the Joshua parallel, where installed Hebrew here reads cities.
+s 11 17 = English uses a single pasturelands phrase at the close of the list.
+t a city = BSB prints a single city in the refuge phrase using Joshua 21:13.
+
+@ 6:58
+HE: וְאֶת־חִילֵז֙ וְאֶת־מִגְרָשֶׁ֔יהָ אֶת־דְּבִ֖יר וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וְאֶת־ 1:חִילֵז֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔יהָ 4:אֶת־ 5:דְּבִ֖יר 6:וְאֶת־ 7:מִגְרָשֶֽׁיהָ׃
+EN: Hilen, Debir,
+g 5 = Debir
+s 0 2 4 6 = These object and list markers have no separate English words.
+s 1 = Hilez is the installed Hebrew name, and BSB follows the Hilen spelling of its cited Hebrew witnesses.
+s 3 7 = English uses a single pasturelands phrase at the close of the list.
+t Hilen = BSB follows some Hebrew manuscripts as its footnote states.
+
+@ 6:59
+HE: וְאֶת־עָשָׁן֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־בֵּ֥ית שֶׁ֖מֶשׁ וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וְאֶת־ 1:עָשָׁן֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔יהָ 4:וְאֶת־ 5:בֵּ֥ית 6:שֶׁ֖מֶשׁ 7:וְאֶת־ 8:מִגְרָשֶֽׁיהָ׃
+EN: Ashan, Juttah, and Beth-shemesh, together with their pasturelands.
+g 1 = Ashan
+g 7 = together with
+g 8 = their pasturelands
+g 4 = and
+g 5 6 = Beth-shemesh
+s 0 2 = These object and list markers have no separate English words.
+s 3 = The neighboring pastureland phrase stays unlinked at 1chr-6-59.
+t Juttah = BSB follows the Syriac and Joshua parallel; the town also occurs in the Greek main text at 1chr-6-59.
+
+@ 6:60
+HE: וּמִמַּטֵּ֣ה בִנְיָמִ֗ן אֶת־גֶּ֤בַע וְאֶת־מִגְרָשֶׁ֙יהָ֙ וְאֶת־עָלֶ֣מֶת וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־עֲנָת֖וֹת וְאֶת־מִגְרָשֶׁ֑יהָ כָּל־עָרֵיהֶ֛ם שְׁלֹשׁ־עֶשְׂרֵ֥ה עִ֖יר בְּמִשְׁפְּחוֹתֵיהֶֽם׃
+TOK: 0:וּמִמַּטֵּ֣ה 1:בִנְיָמִ֗ן 2:אֶת־ 3:גֶּ֤בַע 4:וְאֶת־ 5:מִגְרָשֶׁ֙יהָ֙ 6:וְאֶת־ 7:עָלֶ֣מֶת 8:וְאֶת־ 9:מִגְרָשֶׁ֔יהָ 10:וְאֶת־ 11:עֲנָת֖וֹת 12:וְאֶת־ 13:מִגְרָשֶׁ֑יהָ 14:כָּל־ 15:עָרֵיהֶ֛ם 16:שְׁלֹשׁ־ 17:עֶשְׂרֵ֥ה 18:עִ֖יר 19:בְּמִשְׁפְּחוֹתֵיהֶֽם׃
+EN: And from the tribe of Benjamin they#0 were given Gibeon, Geba, Alemeth, and Anathoth, together with their#0 pasturelands. So they#1 had thirteen cities in all among their#1 families.
+g 0 = And from the tribe
+g 3 = Geba
+g 7 = Alemeth
+g 10 = and
+g 11 = Anathoth
+g 12 = together with
+g 13 = their#0 pasturelands
+g 14 = in all
+g 15 = cities
+g 19 = among their families
+g 16 17 = thirteen
+s 1 = The neighboring Benjamin anchor stays unlinked at 1chr-6-60.
+s 2 4 6 8 = These object and list markers have no separate English words.
+s 5 9 = English gives the pasturelands once at the end of the list.
+s 18 = English states the city unit once next to the count.
+t of Benjamin = The installed anchor is excluded at 1chr-6-60.
+t they#0 were given = English supplies the allocation verb for the list.
+t Gibeon = BSB follows the witnesses named in its footnote at 1chr-6-60.
+t So they had = English supplies the finite clause before the total.
+
+@ 6:61
+HE: וְלִבְנֵ֨י קְהָ֜ת הַנּוֹתָרִ֗ים מִמִּשְׁפַּ֣חַת הַמַּטֶּ֡ה מִֽ֠מַּחֲצִית מַטֵּ֨ה חֲצִ֧י מְנַשֶּׁ֛ה בַּגּוֹרָ֖ל עָרִ֥ים עָֽשֶׂר׃
+TOK: 0:וְלִבְנֵ֨י 1:קְהָ֜ת 2:הַנּוֹתָרִ֗ים 3:מִמִּשְׁפַּ֣חַת 4:הַמַּטֶּ֡ה 5:מִֽ֠מַּחֲצִית 6:מַטֵּ֨ה 7:חֲצִ֧י 8:מְנַשֶּׁ֛ה 9:בַּגּוֹרָ֖ל 10:עָרִ֥ים 11:עָֽשֶׂר׃
+EN: To the#0 rest of#0 the#1 Kohathites, ten cities were allotted from the#2 half-tribe of#1 Manasseh.
+g 2 = To the rest
+g 8 = of#1 Manasseh
+g 9 = allotted
+g 10 = cities
+g 11 = ten
+g 0 1 = of#0 the Kohathites
+g 5 6 7 = from the half-tribe
+s 3 4 = English conveys the population group through the named half-tribe.
+t were = English supplies the passive auxiliary.
+
+@ 6:62
+HE: וְלִבְנֵ֨י גֵרְשׁ֜וֹם לְמִשְׁפְּחוֹתָ֗ם מִמַּטֵּ֣ה יִ֠שָׂשכָר וּמִמַּטֵּ֨ה אָשֵׁ֜ר וּמִמַּטֵּ֣ה נַפְתָּלִ֗י וּמִמַּטֵּ֤ה מְנַשֶּׁה֙ בַּבָּשָׁ֔ן עָרִ֖ים שְׁלֹ֥שׁ עֶשְׂרֵֽה׃
+TOK: 0:וְלִבְנֵ֨י 1:גֵרְשׁ֜וֹם 2:לְמִשְׁפְּחוֹתָ֗ם 3:מִמַּטֵּ֣ה 4:יִ֠שָׂשכָר 5:וּמִמַּטֵּ֨ה 6:אָשֵׁ֜ר 7:וּמִמַּטֵּ֣ה 8:נַפְתָּלִ֗י 9:וּמִמַּטֵּ֤ה 10:מְנַשֶּׁה֙ 11:בַּבָּשָׁ֔ן 12:עָרִ֖ים 13:שְׁלֹ֥שׁ 14:עֶשְׂרֵֽה׃
+EN: The Gershomites, according to their clans, were allotted thirteen cities from the tribes of Issachar, Asher, Naphtali, and Manasseh in Bashan.
+g 2 = according to their clans
+g 3 = from the tribes
+g 4 = of Issachar
+g 6 = Asher
+g 8 = Naphtali
+g 9 = and
+g 10 = Manasseh
+g 11 = in Bashan
+g 12 = cities
+g 13 14 = thirteen
+g 0 1 = The Gershomites
+s 5 7 = English gives the shared tribe relation once before the list.
+t were allotted = English carries the allocation verb over from the surrounding list.
+
+@ 6:63
+HE: לִבְנֵ֨י מְרָרִ֜י לְמִשְׁפְּחוֹתָ֗ם מִמַּטֵּ֣ה רְ֠אוּבֵן וּֽמִמַּטֵּה־גָ֞ד וּמִמַּטֵּ֤ה זְבוּלֻן֙ בַּגּוֹרָ֔ל עָרִ֖ים שְׁתֵּ֥ים עֶשְׂרֵֽה׃
+TOK: 0:לִבְנֵ֨י 1:מְרָרִ֜י 2:לְמִשְׁפְּחוֹתָ֗ם 3:מִמַּטֵּ֣ה 4:רְ֠אוּבֵן 5:וּֽמִמַּטֵּה־ 6:גָ֞ד 7:וּמִמַּטֵּ֤ה 8:זְבוּלֻן֙ 9:בַּגּוֹרָ֔ל 10:עָרִ֖ים 11:שְׁתֵּ֥ים 12:עֶשְׂרֵֽה׃
+EN: The Merarites, according to their families, were allotted twelve cities from the tribes of Reuben, Gad, and Zebulun.
+g 3 = from the tribes
+g 4 = of Reuben
+g 6 = Gad
+g 7 = and
+g 8 = Zebulun
+g 9 = allotted
+g 10 = cities
+g 11 12 = twelve
+g 0 1 = The Merarites
+g 2 = according to their families
+s 5 = English gives the shared tribe relation once before the list.
+t were = English supplies the passive auxiliary.
+
+@ 6:64
+HE: וַיִּתְּנ֥וּ בְנֵי־יִשְׂרָאֵ֖ל לַלְוִיִּ֑ם אֶת־הֶעָרִ֖ים וְאֶת־מִגְרְשֵׁיהֶֽם׃
+TOK: 0:וַיִּתְּנ֥וּ 1:בְנֵי־ 2:יִשְׂרָאֵ֖ל 3:לַלְוִיִּ֑ם 4:אֶת־ 5:הֶעָרִ֖ים 6:וְאֶת־ 7:מִגְרְשֵׁיהֶֽם׃
+EN: So the#0 Israelites gave to the#1 Levites these cities and their pasturelands.
+g 0 = So + gave
+g 3 = to the Levites
+g 5 = cities
+g 6 = and
+g 7 = their pasturelands
+g 1 2 = the#0 Israelites
+s 4 = The direct-object marker has no separate English word.
+t these = English supplies the demonstrative before cities.
+
+@ 6:65
+HE: וַיִּתְּנ֣וּ בַגּוֹרָ֗ל מִמַּטֵּ֤ה בְנֵי־יְהוּדָה֙ וּמִמַּטֵּ֣ה בְנֵי־שִׁמְע֔וֹן וּמִמַּטֵּ֖ה בְּנֵ֣י בִנְיָמִ֑ן אֵ֚ת הֶעָרִ֣ים הָאֵ֔לֶּה אֲשֶׁר־יִקְרְא֥וּ אֶתְהֶ֖ם בְּשֵׁמֽוֹת׃
+TOK: 0:וַיִּתְּנ֣וּ 1:בַגּוֹרָ֗ל 2:מִמַּטֵּ֤ה 3:בְנֵי־ 4:יְהוּדָה֙ 5:וּמִמַּטֵּ֣ה 6:בְנֵי־ 7:שִׁמְע֔וֹן 8:וּמִמַּטֵּ֖ה 9:בְּנֵ֣י 10:בִנְיָמִ֑ן 11:אֵ֚ת 12:הֶעָרִ֣ים 13:הָאֵ֔לֶּה 14:אֲשֶׁר־ 15:יִקְרְא֥וּ 16:אֶתְהֶ֖ם 17:בְּשֵׁמֽוֹת׃
+EN: They assigned by lot the#0 cities named above from the#1 tribes of Judah, Simeon, and Benjamin.
+g 0 = They assigned
+g 1 = by lot
+g 2 = from the tribes
+g 8 = and
+g 12 = the#0 cities
+g 15 = named
+g 4 = of Judah
+g 7 = Simeon
+g 10 = Benjamin
+g 13 = above
+s 3 5 6 9 = English gives the shared tribal and descendant categories once before the names.
+s 11 14 16 = These markers have no separate English words.
+s 17 = English expresses the act of naming without repeating the means.
+
+@ 6:66
+HE: וּמִֽמִּשְׁפְּח֖וֹת בְּנֵ֣י קְהָ֑ת וַיְהִי֙ עָרֵ֣י גְבוּלָ֔ם מִמַּטֵּ֖ה אֶפְרָֽיִם׃
+TOK: 0:וּמִֽמִּשְׁפְּח֖וֹת 1:בְּנֵ֣י 2:קְהָ֑ת 3:וַיְהִי֙ 4:עָרֵ֣י 5:גְבוּלָ֔ם 6:מִמַּטֵּ֖ה 7:אֶפְרָֽיִם׃
+EN: And some of#0 the#0 clans of#1 the#1 Kohathites were given cities from the#2 tribe of#2 Ephraim for their territory:
+g 0 = And some of the clans
+g 5 = for their territory
+g 6 = from the tribe
+g 7 = of#2 Ephraim
+g 1 2 = of#1 the Kohathites
+g 3 = were given
+g 4 = cities
+
+@ 6:67
+HE: וַיִּתְּנ֨וּ לָהֶ֜ם אֶת־עָרֵ֧י הַמִּקְלָ֛ט אֶת־שְׁכֶ֥ם וְאֶת־מִגְרָשֶׁ֖יהָ בְּהַ֣ר אֶפְרָ֑יִם וְאֶת־גֶּ֖זֶר וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וַיִּתְּנ֨וּ 1:לָהֶ֜ם 2:אֶת־ 3:עָרֵ֧י 4:הַמִּקְלָ֛ט 5:אֶת־ 6:שְׁכֶ֥ם 7:וְאֶת־ 8:מִגְרָשֶׁ֖יהָ 9:בְּהַ֣ר 10:אֶפְרָ֑יִם 11:וְאֶת־ 12:גֶּ֖זֶר 13:וְאֶת־ 14:מִגְרָשֶֽׁיהָ׃
+EN: They were given Shechem (a city of#0 refuge) with its pasturelands in the hill country of#1 Ephraim, and Gezer,
+g 4 = of#0 refuge
+g 6 = Shechem
+g 8 = with its pasturelands
+g 9 = in the hill country
+g 10 = of#1 Ephraim
+g 11 = and
+g 12 = Gezer
+g 0 1 = They were given
+s 2 5 7 13 = These object and list markers have no separate English words.
+s 3 = BSB gives a single refuge city from the Joshua parallel, where installed Hebrew reads cities.
+s 14 = English uses a single closing pasturelands phrase for the later towns.
+t a city = BSB prints the singular of the refuge description using Joshua 21:21.
+
+@ 6:68
+HE: וְאֶֽת־יָקְמְעָם֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־בֵּ֥ית חוֹר֖וֹן וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וְאֶֽת־ 1:יָקְמְעָם֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔יהָ 4:וְאֶת־ 5:בֵּ֥ית 6:חוֹר֖וֹן 7:וְאֶת־ 8:מִגְרָשֶֽׁיהָ׃
+EN: Jokmeam, Beth-horon,
+g 1 = Jokmeam
+g 5 6 = Beth-horon
+s 0 2 4 7 = These object and list markers have no separate English words.
+s 3 8 = English gives the pasturelands once at the close of the list.
+
+@ 6:69
+HE: וְאֶת־אַיָּלוֹן֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־גַּת־רִמּ֖וֹן וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וְאֶת־ 1:אַיָּלוֹן֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔יהָ 4:וְאֶת־ 5:גַּת־ 6:רִמּ֖וֹן 7:וְאֶת־ 8:מִגְרָשֶֽׁיהָ׃
+EN: Aijalon, and Gath-rimmon, together with their pasturelands.
+g 1 = Aijalon
+g 7 = together with
+g 8 = their pasturelands
+g 4 = and
+g 5 6 = Gath-rimmon
+s 0 2 = These object and list markers have no separate English words.
+s 3 = English leaves the individual town's pasturelands to the closing phrase.
+
+@ 6:70
+HE: וּמִֽמַּחֲצִית֙ מַטֵּ֣ה מְנַשֶּׁ֔ה אֶת־עָנֵר֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־בִּלְעָ֖ם וְאֶת־מִגְרָשֶׁ֑יהָ לְמִשְׁפַּ֥חַת לִבְנֵי־קְהָ֖ת הַנּוֹתָרִֽים׃
+TOK: 0:וּמִֽמַּחֲצִית֙ 1:מַטֵּ֣ה 2:מְנַשֶּׁ֔ה 3:אֶת־ 4:עָנֵר֙ 5:וְאֶת־ 6:מִגְרָשֶׁ֔יהָ 7:וְאֶת־ 8:בִּלְעָ֖ם 9:וְאֶת־ 10:מִגְרָשֶׁ֑יהָ 11:לְמִשְׁפַּ֥חַת 12:לִבְנֵי־ 13:קְהָ֖ת 14:הַנּוֹתָרִֽים׃
+EN: And from the#0 half-tribe of#0 Manasseh the#1 remaining clans of#1 the#2 Kohathites were given Aner and Bileam, together with their pasturelands.
+g 0 = And from
+g 1 = the#0 half-tribe
+g 2 = of#0 Manasseh
+g 4 = Aner
+g 7 = and
+g 8 = Bileam
+g 9 = together with
+g 10 = their pasturelands
+g 11 = clans
+g 12 13 = of#1 the Kohathites
+g 14 = the#1 remaining
+s 3 5 = These object and list markers have no separate English words.
+s 6 = English gives the pasturelands once after both towns.
+t were given = English supplies the allocation verb from the surrounding list.
+
+@ 6:71
+HE: לִבְנֵי֮ גֵּרְשׁוֹם֒ מִמִּשְׁפַּ֗חַת חֲצִי֙ מַטֵּ֣ה מְנַשֶּׁ֔ה אֶת־גּוֹלָ֥ן בַּבָּשָׁ֖ן וְאֶת־מִגְרָשֶׁ֑יהָ וְאֶת־עַשְׁתָּר֖וֹת וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:לִבְנֵי֮ 1:גֵּרְשׁוֹם֒ 2:מִמִּשְׁפַּ֗חַת 3:חֲצִי֙ 4:מַטֵּ֣ה 5:מְנַשֶּׁ֔ה 6:אֶת־ 7:גּוֹלָ֥ן 8:בַּבָּשָׁ֖ן 9:וְאֶת־ 10:מִגְרָשֶׁ֑יהָ 11:וְאֶת־ 12:עַשְׁתָּר֖וֹת 13:וְאֶת־ 14:מִגְרָשֶֽׁיהָ׃
+EN: The Gershomites received the#0 following:  From the#1 clan of#0 the#2 half-tribe of#1 Manasseh they were given Golan in Bashan and also Ashtaroth, together with their pasturelands.
+g 2 = From the clan
+g 5 = of#1 Manasseh
+g 7 = Golan
+g 8 = in Bashan
+g 11 = and also
+g 12 = Ashtaroth
+g 13 = together with
+g 14 = their pasturelands
+g 0 1 = The Gershomites
+g 3 4 = of#0 the half-tribe
+s 6 9 = These object and list markers have no separate English words.
+s 10 = English gives the pasturelands once after both towns.
+t received the following = English supplies the heading's verb and object expression.
+t they were given = English supplies the allocation verb from the surrounding list.
+
+@ 6:72
+HE: וּמִמַּטֵּ֣ה יִשָׂשכָ֔ר אֶת־קֶ֖דֶשׁ וְאֶת־מִגְרָשֶׁ֑יהָ אֶת־דָּבְרַ֖ת וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וּמִמַּטֵּ֣ה 1:יִשָׂשכָ֔ר 2:אֶת־ 3:קֶ֖דֶשׁ 4:וְאֶת־ 5:מִגְרָשֶׁ֑יהָ 6:אֶת־ 7:דָּבְרַ֖ת 8:וְאֶת־ 9:מִגְרָשֶֽׁיהָ׃
+EN: From the tribe of Issachar they were given Kedesh, Daberath,
+g 0 = From the tribe
+g 1 = of Issachar
+g 3 = Kedesh
+g 7 = Daberath
+s 2 4 6 8 = These object and list markers have no separate English words.
+s 5 9 = English gives the pasturelands once at the close of the list.
+t they were given = English supplies the allocation verb from the surrounding list.
+
+@ 6:73
+HE: וְאֶת־רָאמוֹת֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־עָנֵ֖ם וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וְאֶת־ 1:רָאמוֹת֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔יהָ 4:וְאֶת־ 5:עָנֵ֖ם 6:וְאֶת־ 7:מִגְרָשֶֽׁיהָ׃
+EN: Ramoth, and Anem, together with their pasturelands.
+g 1 = Ramoth
+g 4 = and
+g 5 = Anem
+g 6 = together with
+g 7 = their pasturelands
+s 0 2 = These object and list markers have no separate English words.
+s 3 = English gives the pasturelands once after naming the towns.
+
+@ 6:74
+HE: וּמִמַּטֵּ֣ה אָשֵׁ֔ר אֶת־מָשָׁ֖ל וְאֶת־מִגְרָשֶׁ֑יהָ וְאֶת־עַבְדּ֖וֹן וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וּמִמַּטֵּ֣ה 1:אָשֵׁ֔ר 2:אֶת־ 3:מָשָׁ֖ל 4:וְאֶת־ 5:מִגְרָשֶׁ֑יהָ 6:וְאֶת־ 7:עַבְדּ֖וֹן 8:וְאֶת־ 9:מִגְרָשֶֽׁיהָ׃
+EN: From the tribe of Asher they were given Mashal, Abdon,
+g 0 = From the tribe
+g 1 = of Asher
+g 3 = Mashal
+g 7 = Abdon
+s 2 4 6 8 = These object and list markers have no separate English words.
+s 5 9 = English gives the pasturelands once at the close of the list.
+t they were given = English supplies the allocation verb from the surrounding list.
+
+@ 6:75
+HE: וְאֶת־חוּקֹק֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־רְחֹ֖ב וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וְאֶת־ 1:חוּקֹק֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔יהָ 4:וְאֶת־ 5:רְחֹ֖ב 6:וְאֶת־ 7:מִגְרָשֶֽׁיהָ׃
+EN: Hukok, and Rehob, together with their pasturelands.
+g 1 = Hukok
+g 4 = and
+g 5 = Rehob
+g 6 = together with
+g 7 = their pasturelands
+s 0 2 = These object and list markers have no separate English words.
+s 3 = English gives the pasturelands once after naming the towns.
+
+@ 6:76
+HE: וּמִמַּטֵּ֣ה נַפְתָּלִ֗י אֶת־קֶ֤דֶשׁ בַּגָּלִיל֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־חַמּ֖וֹן וְאֶת־מִגְרָשֶׁ֑יהָ וְאֶת־קִרְיָתַ֖יִם וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וּמִמַּטֵּ֣ה 1:נַפְתָּלִ֗י 2:אֶת־ 3:קֶ֤דֶשׁ 4:בַּגָּלִיל֙ 5:וְאֶת־ 6:מִגְרָשֶׁ֔יהָ 7:וְאֶת־ 8:חַמּ֖וֹן 9:וְאֶת־ 10:מִגְרָשֶׁ֑יהָ 11:וְאֶת־ 12:קִרְיָתַ֖יִם 13:וְאֶת־ 14:מִגְרָשֶֽׁיהָ׃
+EN: And from the tribe of Naphtali they were given Kedesh in Galilee, Hammon, and Kiriathaim, together with their pasturelands.
+g 0 = And from the tribe
+g 1 = of Naphtali
+g 3 = Kedesh
+g 4 = in Galilee
+g 8 = Hammon
+g 11 = and
+g 12 = Kiriathaim
+g 13 = together with
+g 14 = their pasturelands
+s 2 5 7 9 = These object and list markers have no separate English words.
+s 6 10 = English gives the pasturelands once after naming the towns.
+t they were given = English supplies the allocation verb from the surrounding list.
+
+@ 6:77
+HE: לִבְנֵ֣י מְרָרִי֮ הַנּוֹתָרִים֒ מִמַּטֵּ֣ה זְבוּלֻ֔ן אֶת־רִמּוֹנ֖וֹ וְאֶת־מִגְרָשֶׁ֑יהָ אֶת־תָּב֖וֹר וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:לִבְנֵ֣י 1:מְרָרִי֮ 2:הַנּוֹתָרִים֒ 3:מִמַּטֵּ֣ה 4:זְבוּלֻ֔ן 5:אֶת־ 6:רִמּוֹנ֖וֹ 7:וְאֶת־ 8:מִגְרָשֶׁ֑יהָ 9:אֶת־ 10:תָּב֖וֹר 11:וְאֶת־ 12:מִגְרָשֶֽׁיהָ׃
+EN: The Merarites (the#0 rest of#0 the#1 Levites) received the#2 following:  From the#3 tribe of#1 Zebulun they were given Rimmono and Tabor, together with their pasturelands.
+g 2 = the#0 rest
+g 3 = From the tribe
+g 4 = of#1 Zebulun
+g 6 = Rimmono
+g 11 = together with
+g 12 = their pasturelands
+g 0 1 = The Merarites
+g 10 = Tabor
+s 5 7 9 = These object and list markers have no separate English words.
+s 8 = English gives the pasturelands once for both towns.
+t of#0 the Levites = English supplies the group before identifying the remaining families.
+t received the following = English supplies the heading's verb and object expression.
+t they were given = English supplies the allocation verb from the surrounding list.
+t and = English supplies the final list conjunction.
+
+@ 6:78
+HE: וּמֵעֵ֜בֶר לְיַרְדֵּ֣ן יְרֵחוֹ֮ לְמִזְרַ֣ח הַיַּרְדֵּן֒ מִמַּטֵּ֣ה רְאוּבֵ֔ן אֶת־בֶּ֥צֶר בַּמִּדְבָּ֖ר וְאֶת־מִגְרָשֶׁ֑יהָ וְאֶת־יַ֖הְצָה וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וּמֵעֵ֜בֶר 1:לְיַרְדֵּ֣ן 2:יְרֵחוֹ֮ 3:לְמִזְרַ֣ח 4:הַיַּרְדֵּן֒ 5:מִמַּטֵּ֣ה 6:רְאוּבֵ֔ן 7:אֶת־ 8:בֶּ֥צֶר 9:בַּמִּדְבָּ֖ר 10:וְאֶת־ 11:מִגְרָשֶׁ֑יהָ 12:וְאֶת־ 13:יַ֖הְצָה 14:וְאֶת־ 15:מִגְרָשֶֽׁיהָ׃
+EN: From the#0 tribe of#0 Reuben east of#1 the#1 Jordan opposite Jericho they were given Bezer in the#2 wilderness, Jahzah,
+g 2 = opposite Jericho
+g 3 = east
+g 5 = From the tribe
+g 6 = of#0 Reuben
+g 8 = Bezer
+g 9 = in the wilderness
+g 13 = Jahzah
+g 0 1 = of#1 the Jordan
+s 4 = English gives the Jordan once for the shared geographic description.
+s 7 10 12 14 = These object and list markers have no separate English words.
+s 11 15 = English gives the pasturelands once at the close of the list.
+t they were given = English supplies the allocation verb from the surrounding list.
+
+@ 6:79
+HE: וְאֶת־קְדֵמוֹת֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־מֵיפַ֖עַת וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וְאֶת־ 1:קְדֵמוֹת֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔יהָ 4:וְאֶת־ 5:מֵיפַ֖עַת 6:וְאֶת־ 7:מִגְרָשֶֽׁיהָ׃
+EN: Kedemoth, and Mephaath, together with their pasturelands.
+g 1 = Kedemoth
+g 4 = and
+g 5 = Mephaath
+g 6 = together with
+g 7 = their pasturelands
+s 0 2 = These object and list markers have no separate English words.
+s 3 = English gives the pasturelands once after naming the towns.
+
+@ 6:80
+HE: וּמִ֨מַּטֵּה־גָ֔ד אֶת־רָאמ֥וֹת בַּגִּלְעָ֖ד וְאֶת־מִגְרָשֶׁ֑יהָ וְאֶֽת־מַחֲנַ֖יִם וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וּמִ֨מַּטֵּה־ 1:גָ֔ד 2:אֶת־ 3:רָאמ֥וֹת 4:בַּגִּלְעָ֖ד 5:וְאֶת־ 6:מִגְרָשֶׁ֑יהָ 7:וְאֶֽת־ 8:מַחֲנַ֖יִם 9:וְאֶת־ 10:מִגְרָשֶֽׁיהָ׃
+EN: And from the tribe of Gad they were given Ramoth in Gilead, Mahanaim,
+g 0 = And from the tribe
+g 1 = of Gad
+g 3 = Ramoth
+g 4 = in Gilead
+g 8 = Mahanaim
+s 2 5 7 9 = These object and list markers have no separate English words.
+s 6 10 = English gives the pasturelands once at the close of the list.
+t they were given = English supplies the allocation verb from the surrounding list.
+
+@ 6:81
+HE: וְאֶת־חֶשְׁבּוֹן֙ וְאֶת־מִגְרָשֶׁ֔יהָ וְאֶת־יַעְזֵ֖יר וְאֶת־מִגְרָשֶֽׁיהָ׃
+TOK: 0:וְאֶת־ 1:חֶשְׁבּוֹן֙ 2:וְאֶת־ 3:מִגְרָשֶׁ֔יהָ 4:וְאֶת־ 5:יַעְזֵ֖יר 6:וְאֶת־ 7:מִגְרָשֶֽׁיהָ׃
+EN: Heshbon, and Jazer, together with their pasturelands.
+g 1 = Heshbon
+g 4 = and
+g 5 = Jazer
+g 6 = together with
+g 7 = their pasturelands
+s 0 2 = These object and list markers have no separate English words.
+s 3 = English gives the pasturelands once after naming the towns.

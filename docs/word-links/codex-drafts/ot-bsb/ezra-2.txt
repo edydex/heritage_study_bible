@@ -1,0 +1,782 @@
+# Old Testament BSB review: Ezra 2
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 2:1
+HE: וְאֵ֣לֶּה׀ בְּנֵ֣י הַמְּדִינָ֗ה הָֽעֹלִים֙ מִשְּׁבִ֣י הַגּוֹלָ֔ה אֲשֶׁ֥ר הֶגְלָ֛ה נבוכדנצור מֶֽלֶךְ־בָּבֶ֖ל לְבָבֶ֑ל וַיָּשׁ֛וּבוּ לִירוּשָׁלִַ֥ם וִֽיהוּדָ֖ה אִ֥ישׁ לְעִירֽוֹ׃
+TOK: 0:וְאֵ֣לֶּה׀ 1:בְּנֵ֣י 2:הַמְּדִינָ֗ה 3:הָֽעֹלִים֙ 4:מִשְּׁבִ֣י 5:הַגּוֹלָ֔ה 6:אֲשֶׁ֥ר 7:הֶגְלָ֛ה 8:נבוכדנצור 9:מֶֽלֶךְ־ 10:בָּבֶ֖ל 11:לְבָבֶ֑ל 12:וַיָּשׁ֛וּבוּ 13:לִירוּשָׁלִַ֥ם 14:וִֽיהוּדָ֖ה 15:אִ֥ישׁ 16:לְעִירֽוֹ׃
+EN: Now these are the#0 people of#0 the#1 province who came up from the#2 captivity of#1 the#3 exiles carried away to#0 Babylon by Nebuchadnezzar its king. They returned to#1 Jerusalem and Judah, each to#2 his own town,
+g 0 = Now these
+g 1 = the#0 people
+g 2 = of#0 the province
+g 3 = who came up
+g 4 = from the captivity
+g 5 = of#1 the exiles
+g 7 = carried away
+g 9 = king
+g 11 = to#0 Babylon
+g 12 = They returned
+g 13 = to#1 Jerusalem
+g 14 = and Judah
+g 15 = each
+g 16 = to#2 his own town
+g 8 = by Nebuchadnezzar // Written נבוכדנצור; the BSB spelling matches qere נְבוּכַדְנֶצַּר.
+s 6 = English gives the modifying verb as a reduced relative clause.
+s 10 = The BSB identifies Babylon through the preceding reference and refers to it through its.
+t are = English supplies a finite copula.
+t its = English replaces the repeated geographical name with a possessive.
+
+@ 2:2
+HE: אֲשֶׁר־בָּ֣אוּ עִם־זְרֻבָּבֶ֗ל יֵשׁ֡וּעַ נְ֠חֶמְיָה שְׂרָיָ֨ה רְֽעֵלָיָ֜ה מָרְדֳּכַ֥י בִּלְשָׁ֛ן מִסְפָּ֥ר בִּגְוַ֖י רְח֣וּם בַּעֲנָ֑ה מִסְפַּ֕ר אַנְשֵׁ֖י עַ֥ם יִשְׂרָאֵֽל׃
+TOK: 0:אֲשֶׁר־ 1:בָּ֣אוּ 2:עִם־ 3:זְרֻבָּבֶ֗ל 4:יֵשׁ֡וּעַ 5:נְ֠חֶמְיָה 6:שְׂרָיָ֨ה 7:רְֽעֵלָיָ֜ה 8:מָרְדֳּכַ֥י 9:בִּלְשָׁ֛ן 10:מִסְפָּ֥ר 11:בִּגְוַ֖י 12:רְח֣וּם 13:בַּעֲנָ֑ה 14:מִסְפַּ֕ר 15:אַנְשֵׁ֖י 16:עַ֥ם 17:יִשְׂרָאֵֽל׃
+EN: accompanied by Zerubbabel, Jeshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mispar, Bigvai, Rehum, and Baanah.  This is the#0 count of#0 the#1 men of#1 Israel:
+g 1 = accompanied
+g 2 = by
+g 3 = Zerubbabel
+g 4 = Jeshua
+g 5 = Nehemiah
+g 6 = Seraiah
+g 7 = Reelaiah
+g 8 = Mordecai
+g 9 = Bilshan
+g 10 = Mispar
+g 11 = Bigvai
+g 12 = Rehum
+g 14 = the#0 count
+g 17 = of#1 Israel
+g 13 = Baanah
+g 15 16 = of#0 the men
+s 0 = English links this relative clause to the previous verse through accompanied.
+t and = English supplies a final coordinator in the list of names.
+t This is = English adds a finite introduction to the count.
+
+@ 2:3
+HE: בְּנֵ֣י פַרְעֹ֔שׁ אַלְפַּ֕יִם מֵאָ֖ה שִׁבְעִ֥ים וּשְׁנָֽיִם׃
+TOK: 0:בְּנֵ֣י 1:פַרְעֹ֔שׁ 2:אַלְפַּ֕יִם 3:מֵאָ֖ה 4:שִׁבְעִ֥ים 5:וּשְׁנָֽיִם׃
+EN: the descendants of Parosh, 2,172;
+g 0 = the descendants
+g 1 = of Parosh
+g 2 3 4 5 = 2,172
+
+@ 2:4
+HE: בְּנֵ֣י שְׁפַטְיָ֔ה שְׁלֹ֥שׁ מֵא֖וֹת שִׁבְעִ֥ים וּשְׁנָֽיִם׃
+TOK: 0:בְּנֵ֣י 1:שְׁפַטְיָ֔ה 2:שְׁלֹ֥שׁ 3:מֵא֖וֹת 4:שִׁבְעִ֥ים 5:וּשְׁנָֽיִם׃
+EN: the descendants of Shephatiah, 372;
+g 0 = the descendants
+g 1 = of Shephatiah
+g 2 3 4 5 = 372
+
+@ 2:5
+HE: בְּנֵ֣י אָרַ֔ח שְׁבַ֥ע מֵא֖וֹת חֲמִשָּׁ֥ה וְשִׁבְעִֽים׃
+TOK: 0:בְּנֵ֣י 1:אָרַ֔ח 2:שְׁבַ֥ע 3:מֵא֖וֹת 4:חֲמִשָּׁ֥ה 5:וְשִׁבְעִֽים׃
+EN: the descendants of Arah, 775;
+g 0 = the descendants
+g 1 = of Arah
+g 2 3 4 5 = 775
+
+@ 2:6
+HE: בְּנֵֽי־פַחַ֥ת מוֹאָ֛ב לִבְנֵ֥י יֵשׁ֖וּעַ יוֹאָ֑ב אַלְפַּ֕יִם שְׁמֹנֶ֥ה מֵא֖וֹת וּשְׁנֵ֥ים עָשָֽׂר׃
+TOK: 0:בְּנֵֽי־ 1:פַחַ֥ת 2:מוֹאָ֛ב 3:לִבְנֵ֥י 4:יֵשׁ֖וּעַ 5:יוֹאָ֑ב 6:אַלְפַּ֕יִם 7:שְׁמֹנֶ֥ה 8:מֵא֖וֹת 9:וּשְׁנֵ֥ים 10:עָשָֽׂר׃
+EN: the#0 descendants of#0 Pahath-moab (through the#1 line of#1 Jeshua and Joab), 2,812;
+g 0 = the#0 descendants
+g 1 2 = of#0 Pahath-moab
+g 3 = through the line
+g 4 = of#1 Jeshua
+g 5 = Joab
+g 6 7 8 9 10 = 2,812
+t and = English coordinates the two names without a separate Hebrew coordinator.
+
+@ 2:7
+HE: בְּנֵ֣י עֵילָ֔ם אֶ֕לֶף מָאתַ֖יִם חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃
+TOK: 0:בְּנֵ֣י 1:עֵילָ֔ם 2:אֶ֕לֶף 3:מָאתַ֖יִם 4:חֲמִשִּׁ֥ים 5:וְאַרְבָּעָֽה׃
+EN: the descendants of Elam, 1,254;
+g 0 = the descendants
+g 1 = of Elam
+g 2 3 4 5 = 1,254
+
+@ 2:8
+HE: בְּנֵ֣י זַתּ֔וּא תְּשַׁ֥ע מֵא֖וֹת וְאַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃
+TOK: 0:בְּנֵ֣י 1:זַתּ֔וּא 2:תְּשַׁ֥ע 3:מֵא֖וֹת 4:וְאַרְבָּעִ֥ים 5:וַחֲמִשָּֽׁה׃
+EN: the descendants of Zattu, 945;
+g 0 = the descendants
+g 1 = of Zattu
+g 2 3 4 5 = 945
+
+@ 2:9
+HE: בְּנֵ֣י זַכָּ֔י שְׁבַ֥ע מֵא֖וֹת וְשִׁשִּֽׁים׃
+TOK: 0:בְּנֵ֣י 1:זַכָּ֔י 2:שְׁבַ֥ע 3:מֵא֖וֹת 4:וְשִׁשִּֽׁים׃
+EN: the descendants of Zaccai, 760;
+g 0 = the descendants
+g 1 = of Zaccai
+g 2 3 4 = 760
+
+@ 2:10
+HE: בְּנֵ֣י בָנִ֔י שֵׁ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וּשְׁנָֽיִם׃
+TOK: 0:בְּנֵ֣י 1:בָנִ֔י 2:שֵׁ֥שׁ 3:מֵא֖וֹת 4:אַרְבָּעִ֥ים 5:וּשְׁנָֽיִם׃
+EN: the descendants of Bani, 642;
+g 0 = the descendants
+g 1 = of Bani
+g 2 3 4 5 = 642
+
+@ 2:11
+HE: בְּנֵ֣י בֵבָ֔י שֵׁ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃
+TOK: 0:בְּנֵ֣י 1:בֵבָ֔י 2:שֵׁ֥שׁ 3:מֵא֖וֹת 4:עֶשְׂרִ֥ים 5:וּשְׁלֹשָֽׁה׃
+EN: the descendants of Bebai, 623;
+g 0 = the descendants
+g 1 = of Bebai
+g 2 3 4 5 = 623
+
+@ 2:12
+HE: בְּנֵ֣י עַזְגָּ֔ד אֶ֕לֶף מָאתַ֖יִם עֶשְׂרִ֥ים וּשְׁנָֽיִם׃
+TOK: 0:בְּנֵ֣י 1:עַזְגָּ֔ד 2:אֶ֕לֶף 3:מָאתַ֖יִם 4:עֶשְׂרִ֥ים 5:וּשְׁנָֽיִם׃
+EN: the descendants of Azgad, 1,222;
+g 0 = the descendants
+g 1 = of Azgad
+g 2 3 4 5 = 1,222
+
+@ 2:13
+HE: בְּנֵי֙ אֲדֹ֣נִיקָ֔ם שֵׁ֥שׁ מֵא֖וֹת שִׁשִּׁ֥ים וְשִׁשָּֽׁה׃
+TOK: 0:בְּנֵי֙ 1:אֲדֹ֣נִיקָ֔ם 2:שֵׁ֥שׁ 3:מֵא֖וֹת 4:שִׁשִּׁ֥ים 5:וְשִׁשָּֽׁה׃
+EN: the descendants of Adonikam, 666;
+g 0 = the descendants
+g 1 = of Adonikam
+g 2 3 4 5 = 666
+
+@ 2:14
+HE: בְּנֵ֣י בִגְוָ֔י אַלְפַּ֖יִם חֲמִשִּׁ֥ים וְשִׁשָּֽׁה׃
+TOK: 0:בְּנֵ֣י 1:בִגְוָ֔י 2:אַלְפַּ֖יִם 3:חֲמִשִּׁ֥ים 4:וְשִׁשָּֽׁה׃
+EN: the descendants of Bigvai, 2,056;
+g 0 = the descendants
+g 1 = of Bigvai
+g 2 3 4 = 2,056
+
+@ 2:15
+HE: בְּנֵ֣י עָדִ֔ין אַרְבַּ֥ע מֵא֖וֹת חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃
+TOK: 0:בְּנֵ֣י 1:עָדִ֔ין 2:אַרְבַּ֥ע 3:מֵא֖וֹת 4:חֲמִשִּׁ֥ים 5:וְאַרְבָּעָֽה׃
+EN: the descendants of Adin, 454;
+g 0 = the descendants
+g 1 = of Adin
+g 2 3 4 5 = 454
+
+@ 2:16
+HE: בְּנֵֽי־אָטֵ֥ר לִֽיחִזְקִיָּ֖ה תִּשְׁעִ֥ים וּשְׁמֹנָֽה׃
+TOK: 0:בְּנֵֽי־ 1:אָטֵ֥ר 2:לִֽיחִזְקִיָּ֖ה 3:תִּשְׁעִ֥ים 4:וּשְׁמֹנָֽה׃
+EN: the descendants of Ater (through Hezekiah), 98;
+g 0 = the descendants
+g 1 = of Ater
+g 2 = through Hezekiah
+g 3 4 = 98
+
+@ 2:17
+HE: בְּנֵ֣י בֵצָ֔י שְׁלֹ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃
+TOK: 0:בְּנֵ֣י 1:בֵצָ֔י 2:שְׁלֹ֥שׁ 3:מֵא֖וֹת 4:עֶשְׂרִ֥ים 5:וּשְׁלֹשָֽׁה׃
+EN: the descendants of Bezai, 323;
+g 0 = the descendants
+g 1 = of Bezai
+g 2 3 4 5 = 323
+
+@ 2:18
+HE: בְּנֵ֣י יוֹרָ֔ה מֵאָ֖ה וּשְׁנֵ֥ים עָשָֽׂר׃
+TOK: 0:בְּנֵ֣י 1:יוֹרָ֔ה 2:מֵאָ֖ה 3:וּשְׁנֵ֥ים 4:עָשָֽׂר׃
+EN: the descendants of Jorah, 112;
+g 0 = the descendants
+g 1 = of Jorah
+g 2 3 4 = 112
+
+@ 2:19
+HE: בְּנֵ֣י חָשֻׁ֔ם מָאתַ֖יִם עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃
+TOK: 0:בְּנֵ֣י 1:חָשֻׁ֔ם 2:מָאתַ֖יִם 3:עֶשְׂרִ֥ים 4:וּשְׁלֹשָֽׁה׃
+EN: the descendants of Hashum, 223;
+g 0 = the descendants
+g 1 = of Hashum
+g 2 3 4 = 223
+
+@ 2:20
+HE: בְּנֵ֥י גִבָּ֖ר תִּשְׁעִ֥ים וַחֲמִשָּֽׁה׃
+TOK: 0:בְּנֵ֥י 1:גִבָּ֖ר 2:תִּשְׁעִ֥ים 3:וַחֲמִשָּֽׁה׃
+EN: the descendants of Gibbar, 95;
+g 0 = the descendants
+g 1 = of Gibbar
+g 2 3 = 95
+
+@ 2:21
+HE: בְּנֵ֣י בֵֽית־לָ֔חֶם מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃
+TOK: 0:בְּנֵ֣י 1:בֵֽית־ 2:לָ֔חֶם 3:מֵאָ֖ה 4:עֶשְׂרִ֥ים 5:וּשְׁלֹשָֽׁה׃
+EN: the men of Bethlehem, 123;
+g 0 = the men
+g 1 2 = of Bethlehem
+g 3 4 5 = 123
+
+@ 2:22
+HE: אַנְשֵׁ֥י נְטֹפָ֖ה חֲמִשִּׁ֥ים וְשִׁשָּֽׁה׃
+TOK: 0:אַנְשֵׁ֥י 1:נְטֹפָ֖ה 2:חֲמִשִּׁ֥ים 3:וְשִׁשָּֽׁה׃
+EN: the men of Netophah, 56;
+g 0 = the men
+g 1 = of Netophah
+g 2 3 = 56
+
+@ 2:23
+HE: אַנְשֵׁ֣י עֲנָת֔וֹת מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃
+TOK: 0:אַנְשֵׁ֣י 1:עֲנָת֔וֹת 2:מֵאָ֖ה 3:עֶשְׂרִ֥ים 4:וּשְׁמֹנָֽה׃
+EN: the men of Anathoth, 128;
+g 0 = the men
+g 1 = of Anathoth
+g 2 3 4 = 128
+
+@ 2:24
+HE: בְּנֵ֥י עַזְמָ֖וֶת אַרְבָּעִ֥ים וּשְׁנָֽיִם׃
+TOK: 0:בְּנֵ֥י 1:עַזְמָ֖וֶת 2:אַרְבָּעִ֥ים 3:וּשְׁנָֽיִם׃
+EN: the descendants of Azmaveth, 42;
+g 0 = the descendants
+g 1 = of Azmaveth
+g 2 3 = 42
+
+@ 2:25
+HE: בְּנֵ֨י קִרְיַ֤ת עָרִים֙ כְּפִירָ֣ה וּבְאֵר֔וֹת שְׁבַ֥ע מֵא֖וֹת וְאַרְבָּעִ֥ים וּשְׁלֹשָֽׁה׃
+TOK: 0:בְּנֵ֨י 1:קִרְיַ֤ת 2:עָרִים֙ 3:כְּפִירָ֣ה 4:וּבְאֵר֔וֹת 5:שְׁבַ֥ע 6:מֵא֖וֹת 7:וְאַרְבָּעִ֥ים 8:וּשְׁלֹשָֽׁה׃
+EN: the men of Kiriath-jearim, Chephirah, and Beeroth, 743;
+g 0 = the men
+g 3 = Chephirah
+g 4 = and Beeroth
+g 5 6 7 8 = 743
+s 1 2 = The BSB prints the Greek form of the town name instead of Hebrew Kiriath-arim.
+t of Kiriath-jearim = The BSB follows the Septuagint's town name, as noted in its footnote.
+
+@ 2:26
+HE: בְּנֵ֤י הָרָמָה֙ וָגָ֔בַע שֵׁ֥שׁ מֵא֖וֹת עֶשְׂרִ֥ים וְאֶחָֽד׃
+TOK: 0:בְּנֵ֤י 1:הָרָמָה֙ 2:וָגָ֔בַע 3:שֵׁ֥שׁ 4:מֵא֖וֹת 5:עֶשְׂרִ֥ים 6:וְאֶחָֽד׃
+EN: the men of Ramah and Geba, 621;
+g 0 = the men
+g 1 = of Ramah
+g 2 = and Geba
+g 3 4 5 6 = 621
+
+@ 2:27
+HE: אַנְשֵׁ֣י מִכְמָ֔ס מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁנָֽיִם׃
+TOK: 0:אַנְשֵׁ֣י 1:מִכְמָ֔ס 2:מֵאָ֖ה 3:עֶשְׂרִ֥ים 4:וּשְׁנָֽיִם׃
+EN: the men of Michmash, 122;
+g 0 = the men
+g 1 = of Michmash
+g 2 3 4 = 122
+
+@ 2:28
+HE: אַנְשֵׁ֤י בֵֽית־אֵל֙ וְהָעָ֔י מָאתַ֖יִם עֶשְׂרִ֥ים וּשְׁלֹשָֽׁה׃
+TOK: 0:אַנְשֵׁ֤י 1:בֵֽית־ 2:אֵל֙ 3:וְהָעָ֔י 4:מָאתַ֖יִם 5:עֶשְׂרִ֥ים 6:וּשְׁלֹשָֽׁה׃
+EN: the men of Bethel and Ai, 223;
+g 0 = the men
+g 1 2 = of Bethel
+g 3 = and Ai
+g 4 5 6 = 223
+
+@ 2:29
+HE: בְּנֵ֥י נְב֖וֹ חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃
+TOK: 0:בְּנֵ֥י 1:נְב֖וֹ 2:חֲמִשִּׁ֥ים 3:וּשְׁנָֽיִם׃
+EN: the descendants of Nebo, 52;
+g 0 = the descendants
+g 1 = of Nebo
+g 2 3 = 52
+
+@ 2:30
+HE: בְּנֵ֣י מַגְבִּ֔ישׁ מֵאָ֖ה חֲמִשִּׁ֥ים וְשִׁשָּֽׁה׃
+TOK: 0:בְּנֵ֣י 1:מַגְבִּ֔ישׁ 2:מֵאָ֖ה 3:חֲמִשִּׁ֥ים 4:וְשִׁשָּֽׁה׃
+EN: the descendants of Magbish, 156;
+g 0 = the descendants
+g 1 = of Magbish
+g 2 3 4 = 156
+
+@ 2:31
+HE: בְּנֵי֙ עֵילָ֣ם אַחֵ֔ר אֶ֕לֶף מָאתַ֖יִם חֲמִשִּׁ֥ים וְאַרְבָּעָֽה׃
+TOK: 0:בְּנֵי֙ 1:עֵילָ֣ם 2:אַחֵ֔ר 3:אֶ֕לֶף 4:מָאתַ֖יִם 5:חֲמִשִּׁ֥ים 6:וְאַרְבָּעָֽה׃
+EN: the#0 descendants of the#1 other Elam, 1,254;
+g 0 = the#0 descendants
+g 1 = of + Elam
+g 2 = the#1 other
+g 3 4 5 6 = 1,254
+
+@ 2:32
+HE: בְּנֵ֣י חָרִ֔ם שְׁלֹ֥שׁ מֵא֖וֹת וְעֶשְׂרִֽים׃
+TOK: 0:בְּנֵ֣י 1:חָרִ֔ם 2:שְׁלֹ֥שׁ 3:מֵא֖וֹת 4:וְעֶשְׂרִֽים׃
+EN: the descendants of Harim, 320;
+g 0 = the descendants
+g 1 = of Harim
+g 2 3 4 = 320
+
+@ 2:33
+HE: בְּנֵי־לֹד֙ חָדִ֣יד וְאוֹנ֔וֹ שְׁבַ֥ע מֵא֖וֹת עֶשְׂרִ֥ים וַחֲמִשָּֽׁה׃
+TOK: 0:בְּנֵי־ 1:לֹד֙ 2:חָדִ֣יד 3:וְאוֹנ֔וֹ 4:שְׁבַ֥ע 5:מֵא֖וֹת 6:עֶשְׂרִ֥ים 7:וַחֲמִשָּֽׁה׃
+EN: the men of Lod, Hadid, and Ono, 725;
+g 0 = the men
+g 1 = of Lod
+g 2 = Hadid
+g 3 = and Ono
+g 4 5 6 7 = 725
+
+@ 2:34
+HE: בְּנֵ֣י יְרֵח֔וֹ שְׁלֹ֥שׁ מֵא֖וֹת אַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃
+TOK: 0:בְּנֵ֣י 1:יְרֵח֔וֹ 2:שְׁלֹ֥שׁ 3:מֵא֖וֹת 4:אַרְבָּעִ֥ים 5:וַחֲמִשָּֽׁה׃
+EN: the men of Jericho, 345;
+g 0 = the men
+g 1 = of Jericho
+g 2 3 4 5 = 345
+
+@ 2:35
+HE: בְּנֵ֣י סְנָאָ֔ה שְׁלֹ֣שֶׁת אֲלָפִ֔ים וְשֵׁ֥שׁ מֵא֖וֹת וּשְׁלֹשִֽׁים׃
+TOK: 0:בְּנֵ֣י 1:סְנָאָ֔ה 2:שְׁלֹ֣שֶׁת 3:אֲלָפִ֔ים 4:וְשֵׁ֥שׁ 5:מֵא֖וֹת 6:וּשְׁלֹשִֽׁים׃
+EN: and the descendants of Senaah, 3,630.
+g 1 = of Senaah
+g 0 = the descendants
+g 2 3 4 5 6 = 3,630
+t and = English marks the final list entry with a coordinator.
+
+@ 2:36
+HE: הַֽכֹּהֲנִ֑ים בְּנֵ֤י יְדַֽעְיָה֙ לְבֵ֣ית יֵשׁ֔וּעַ תְּשַׁ֥ע מֵא֖וֹת שִׁבְעִ֥ים וּשְׁלֹשָֽׁה׃
+TOK: 0:הַֽכֹּהֲנִ֑ים 1:בְּנֵ֤י 2:יְדַֽעְיָה֙ 3:לְבֵ֣ית 4:יֵשׁ֔וּעַ 5:תְּשַׁ֥ע 6:מֵא֖וֹת 7:שִׁבְעִ֥ים 8:וּשְׁלֹשָֽׁה׃
+EN: The#0 priests:  The#1 descendants of#0 Jedaiah (through the house of#1 Jeshua), 973;
+g 0 = The#0 priests
+g 1 = The#1 descendants
+g 2 = of#0 Jedaiah
+g 3 = through the house
+g 4 = of#1 Jeshua
+g 5 6 7 8 = 973
+
+@ 2:37
+HE: בְּנֵ֣י אִמֵּ֔ר אֶ֖לֶף חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃
+TOK: 0:בְּנֵ֣י 1:אִמֵּ֔ר 2:אֶ֖לֶף 3:חֲמִשִּׁ֥ים 4:וּשְׁנָֽיִם׃
+EN: the descendants of Immer, 1,052;
+g 0 = the descendants
+g 1 = of Immer
+g 2 3 4 = 1,052
+
+@ 2:38
+HE: בְּנֵ֣י פַשְׁח֔וּר אֶ֕לֶף מָאתַ֖יִם אַרְבָּעִ֥ים וְשִׁבְעָֽה׃
+TOK: 0:בְּנֵ֣י 1:פַשְׁח֔וּר 2:אֶ֕לֶף 3:מָאתַ֖יִם 4:אַרְבָּעִ֥ים 5:וְשִׁבְעָֽה׃
+EN: the descendants of Pashhur, 1,247;
+g 0 = the descendants
+g 1 = of Pashhur
+g 2 3 4 5 = 1,247
+
+@ 2:39
+HE: בְּנֵ֣י חָרִ֔ם אֶ֖לֶף וְשִׁבְעָ֥ה עָשָֽׂר׃
+TOK: 0:בְּנֵ֣י 1:חָרִ֔ם 2:אֶ֖לֶף 3:וְשִׁבְעָ֥ה 4:עָשָֽׂר׃
+EN: and the descendants of Harim, 1,017.
+g 1 = of Harim
+g 0 = the descendants
+g 2 3 4 = 1,017
+t and = English marks the final list entry with a coordinator.
+
+@ 2:40
+HE: הַלְוִיִּ֑ם בְּנֵי־יֵשׁ֧וּעַ וְקַדְמִיאֵ֛ל לִבְנֵ֥י הוֹדַוְיָ֖ה שִׁבְעִ֥ים וְאַרְבָּעָֽה׃
+TOK: 0:הַלְוִיִּ֑ם 1:בְּנֵי־ 2:יֵשׁ֧וּעַ 3:וְקַדְמִיאֵ֛ל 4:לִבְנֵ֥י 5:הוֹדַוְיָ֖ה 6:שִׁבְעִ֥ים 7:וְאַרְבָּעָֽה׃
+EN: The Levites:  the#0 descendants of#0 Jeshua and Kadmiel (through the#1 line of#1 Hodaviah), 74.
+g 0 = The Levites
+g 1 = the#0 descendants
+g 2 = of#0 Jeshua
+g 3 = and Kadmiel
+g 4 = through the line
+g 5 = of#1 Hodaviah
+g 6 7 = 74
+
+@ 2:41
+HE: הַֽמְשֹׁרְרִ֑ים בְּנֵ֣י אָסָ֔ף מֵאָ֖ה עֶשְׂרִ֥ים וּשְׁמֹנָֽה׃
+TOK: 0:הַֽמְשֹׁרְרִ֑ים 1:בְּנֵ֣י 2:אָסָ֔ף 3:מֵאָ֖ה 4:עֶשְׂרִ֥ים 5:וּשְׁמֹנָֽה׃
+EN: The singers:  the descendants of Asaph, 128.
+g 0 = The singers
+g 1 = the descendants
+g 2 = of Asaph
+g 3 4 5 = 128
+
+@ 2:42
+HE: בְּנֵ֣י הַשֹּֽׁעֲרִ֗ים בְּנֵי־שַׁלּ֤וּם בְּנֵֽי־אָטֵר֙ בְּנֵי־טַלְמ֣וֹן בְּנֵי־עַקּ֔וּב בְּנֵ֥י חֲטִיטָ֖א בְּנֵ֣י שֹׁבָ֑י הַכֹּ֕ל מֵאָ֖ה שְׁלֹשִׁ֥ים וְתִשְׁעָֽה׃
+TOK: 0:בְּנֵ֣י 1:הַשֹּֽׁעֲרִ֗ים 2:בְּנֵי־ 3:שַׁלּ֤וּם 4:בְּנֵֽי־ 5:אָטֵר֙ 6:בְּנֵי־ 7:טַלְמ֣וֹן 8:בְּנֵי־ 9:עַקּ֔וּב 10:בְּנֵ֥י 11:חֲטִיטָ֖א 12:בְּנֵ֣י 13:שֹׁבָ֑י 14:הַכֹּ֕ל 15:מֵאָ֖ה 16:שְׁלֹשִׁ֥ים 17:וְתִשְׁעָֽה׃
+EN: The gatekeepers:  the#0 descendants#0 of#0 Shallum,   the#1 descendants#1 of#1 Ater,   the#2 descendants#2 of#2 Talmon,   the#3 descendants#3 of#3 Akkub,   the#4 descendants#4 of#4 Hatita,   and the#5 descendants#5 of#5 Shobai,   139 in all.
+g 0 1 = The gatekeepers
+g 2 = the#0 descendants
+g 3 = of#0 Shallum
+g 4 = the#1 descendants
+g 5 = of#1 Ater
+g 6 = the#2 descendants
+g 7 = of#2 Talmon
+g 8 = the#3 descendants
+g 9 = of#3 Akkub
+g 10 = the#4 descendants
+g 11 = of#4 Hatita
+g 13 = of#5 Shobai
+g 14 = in all
+g 12 = the#5 descendants
+g 15 16 17 = 139
+t and = English marks the final list entry with a coordinator.
+
+@ 2:43
+HE: הַנְּתִינִ֑ים בְּנֵי־צִיחָ֥א בְנֵי־חֲשׂוּפָ֖א בְּנֵ֥י טַבָּעֽוֹת׃
+TOK: 0:הַנְּתִינִ֑ים 1:בְּנֵי־ 2:צִיחָ֥א 3:בְנֵי־ 4:חֲשׂוּפָ֖א 5:בְּנֵ֥י 6:טַבָּעֽוֹת׃
+EN: The temple servants:  the#0 descendants#0 of#0 Ziha,   the#1 descendants#1 of#1 Hasupha,   the#2 descendants#2 of#2 Tabbaoth,
+g 0 = The temple servants
+g 1 = the#0 descendants
+g 2 = of#0 Ziha
+g 3 = the#1 descendants
+g 4 = of#1 Hasupha
+g 5 = the#2 descendants
+g 6 = of#2 Tabbaoth
+
+@ 2:44
+HE: בְּנֵי־קֵרֹ֥ס בְּֽנֵי־סִֽיעֲהָ֖א בְּנֵ֥י פָדֽוֹן׃
+TOK: 0:בְּנֵי־ 1:קֵרֹ֥ס 2:בְּֽנֵי־ 3:סִֽיעֲהָ֖א 4:בְּנֵ֥י 5:פָדֽוֹן׃
+EN: the#0 descendants#0 of#0 Keros,   the#1 descendants#1 of#1 Siaha,   the#2 descendants#2 of#2 Padon,
+g 0 = the#0 descendants
+g 1 = of#0 Keros
+g 2 = the#1 descendants
+g 3 = of#1 Siaha
+g 4 = the#2 descendants
+g 5 = of#2 Padon
+
+@ 2:45
+HE: בְּנֵי־לְבָנָ֥ה בְנֵי־חֲגָבָ֖ה בְּנֵ֥י עַקּֽוּב׃
+TOK: 0:בְּנֵי־ 1:לְבָנָ֥ה 2:בְנֵי־ 3:חֲגָבָ֖ה 4:בְּנֵ֥י 5:עַקּֽוּב׃
+EN: the#0 descendants#0 of#0 Lebanah,   the#1 descendants#1 of#1 Hagabah,   the#2 descendants#2 of#2 Akkub,
+g 0 = the#0 descendants
+g 1 = of#0 Lebanah
+g 2 = the#1 descendants
+g 3 = of#1 Hagabah
+g 4 = the#2 descendants
+g 5 = of#2 Akkub
+
+@ 2:46
+HE: בְּנֵי־חָגָ֥ב בְּנֵי־שמלי בְּנֵ֥י חָנָֽן׃
+TOK: 0:בְּנֵי־ 1:חָגָ֥ב 2:בְּנֵי־ 3:שמלי 4:בְּנֵ֥י 5:חָנָֽן׃
+EN: the#0 descendants#0 of#0 Hagab,   the#1 descendants#1 of#1 Shalmai,   the#2 descendants#2 of#2 Hanan,
+g 0 = the#0 descendants
+g 1 = of#0 Hagab
+g 2 = the#1 descendants
+g 4 = the#2 descendants
+g 5 = of#2 Hanan
+g 3 = of#1 Shalmai // Written שמלי; BSB follows qere שַׁלְמַי.
+
+@ 2:47
+HE: בְּנֵי־גִדֵּ֥ל בְּנֵי־גַ֖חַר בְּנֵ֥י רְאָיָֽה׃
+TOK: 0:בְּנֵי־ 1:גִדֵּ֥ל 2:בְּנֵי־ 3:גַ֖חַר 4:בְּנֵ֥י 5:רְאָיָֽה׃
+EN: the#0 descendants#0 of#0 Giddel,   the#1 descendants#1 of#1 Gahar,   the#2 descendants#2 of#2 Reaiah,
+g 0 = the#0 descendants
+g 1 = of#0 Giddel
+g 2 = the#1 descendants
+g 3 = of#1 Gahar
+g 4 = the#2 descendants
+g 5 = of#2 Reaiah
+
+@ 2:48
+HE: בְּנֵי־רְצִ֥ין בְּנֵי־נְקוֹדָ֖א בְּנֵ֥י גַזָּֽם׃
+TOK: 0:בְּנֵי־ 1:רְצִ֥ין 2:בְּנֵי־ 3:נְקוֹדָ֖א 4:בְּנֵ֥י 5:גַזָּֽם׃
+EN: the#0 descendants#0 of#0 Rezin,   the#1 descendants#1 of#1 Nekoda,   the#2 descendants#2 of#2 Gazzam,
+g 0 = the#0 descendants
+g 1 = of#0 Rezin
+g 2 = the#1 descendants
+g 3 = of#1 Nekoda
+g 4 = the#2 descendants
+g 5 = of#2 Gazzam
+
+@ 2:49
+HE: בְּנֵי־עֻזָּ֥א בְנֵי־פָסֵ֖חַ בְּנֵ֥י בֵסָֽי׃
+TOK: 0:בְּנֵי־ 1:עֻזָּ֥א 2:בְנֵי־ 3:פָסֵ֖חַ 4:בְּנֵ֥י 5:בֵסָֽי׃
+EN: the#0 descendants#0 of#0 Uzza,   the#1 descendants#1 of#1 Paseah,   the#2 descendants#2 of#2 Besai,
+g 0 = the#0 descendants
+g 1 = of#0 Uzza
+g 2 = the#1 descendants
+g 3 = of#1 Paseah
+g 4 = the#2 descendants
+g 5 = of#2 Besai
+
+@ 2:50
+HE: בְּנֵי־אַסְנָ֥ה בְנֵי־מעינים בְּנֵ֥י נפיסים׃
+TOK: 0:בְּנֵי־ 1:אַסְנָ֥ה 2:בְנֵי־ 3:מעינים 4:בְּנֵ֥י 5:נפיסים׃
+EN: the#0 descendants#0 of#0 Asnah,   the#1 descendants#1 of#1 Meunim,   the#2 descendants#2 of#2 Nephusim,
+g 0 = the#0 descendants
+g 1 = of#0 Asnah
+g 2 = the#1 descendants
+g 4 = the#2 descendants
+g 3 = of#1 Meunim // Written מעינים; BSB follows qere מְעוּנִים.
+g 5 = of#2 Nephusim // Written נפיסים; BSB follows qere נְפוּסִים.
+
+@ 2:51
+HE: בְּנֵי־בַקְבּ֥וּק בְּנֵי־חֲקוּפָ֖א בְּנֵ֥י חַרְחֽוּר׃
+TOK: 0:בְּנֵי־ 1:בַקְבּ֥וּק 2:בְּנֵי־ 3:חֲקוּפָ֖א 4:בְּנֵ֥י 5:חַרְחֽוּר׃
+EN: the#0 descendants#0 of#0 Bakbuk,   the#1 descendants#1 of#1 Hakupha,   the#2 descendants#2 of#2 Harhur,
+g 0 = the#0 descendants
+g 1 = of#0 Bakbuk
+g 2 = the#1 descendants
+g 3 = of#1 Hakupha
+g 4 = the#2 descendants
+g 5 = of#2 Harhur
+
+@ 2:52
+HE: בְּנֵי־בַצְל֥וּת בְּנֵי־מְחִידָ֖א בְּנֵ֥י חַרְשָֽׁא׃
+TOK: 0:בְּנֵי־ 1:בַצְל֥וּת 2:בְּנֵי־ 3:מְחִידָ֖א 4:בְּנֵ֥י 5:חַרְשָֽׁא׃
+EN: the#0 descendants#0 of#0 Bazluth,   the#1 descendants#1 of#1 Mehida,   the#2 descendants#2 of#2 Harsha,
+g 0 = the#0 descendants
+g 1 = of#0 Bazluth
+g 2 = the#1 descendants
+g 3 = of#1 Mehida
+g 4 = the#2 descendants
+g 5 = of#2 Harsha
+
+@ 2:53
+HE: בְּנֵי־בַרְק֥וֹס בְּֽנֵי־סִֽיסְרָ֖א בְּנֵי־תָֽמַח׃
+TOK: 0:בְּנֵי־ 1:בַרְק֥וֹס 2:בְּֽנֵי־ 3:סִֽיסְרָ֖א 4:בְּנֵי־ 5:תָֽמַח׃
+EN: the#0 descendants#0 of#0 Barkos,   the#1 descendants#1 of#1 Sisera,   the#2 descendants#2 of#2 Temah,
+g 0 = the#0 descendants
+g 1 = of#0 Barkos
+g 2 = the#1 descendants
+g 3 = of#1 Sisera
+g 4 = the#2 descendants
+g 5 = of#2 Temah
+
+@ 2:54
+HE: בְּנֵ֥י נְצִ֖יחַ בְּנֵ֥י חֲטִיפָֽא׃
+TOK: 0:בְּנֵ֥י 1:נְצִ֖יחַ 2:בְּנֵ֥י 3:חֲטִיפָֽא׃
+EN: the#0 descendants#0 of#0 Neziah,   and the#1 descendants#1 of#1 Hatipha.
+g 0 = the#0 descendants
+g 1 = of#0 Neziah
+g 3 = of#1 Hatipha
+g 2 = the#1 descendants
+t and = English marks the final list entry with a coordinator.
+
+@ 2:55
+HE: בְּנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה בְּנֵי־סֹטַ֥י בְּנֵי־הַסֹּפֶ֖רֶת בְּנֵ֥י פְרוּדָֽא׃
+TOK: 0:בְּנֵ֖י 1:עַבְדֵ֣י 2:שְׁלֹמֹ֑ה 3:בְּנֵי־ 4:סֹטַ֥י 5:בְּנֵי־ 6:הַסֹּפֶ֖רֶת 7:בְּנֵ֥י 8:פְרוּדָֽא׃
+EN: The descendants#0 of#0 the#0 servants of#1 Solomon:  the#1 descendants#1 of#2 Sotai,   the#2 descendants#2 of#3 Sophereth,   the#3 descendants#3 of#4 Peruda,
+g 0 = The descendants
+g 1 = of#0 the servants
+g 2 = of#1 Solomon
+g 3 = the#1 descendants
+g 4 = of#2 Sotai
+g 5 = the#2 descendants
+g 7 = the#3 descendants
+g 8 = of#4 Peruda
+g 6 = of#3 Sophereth // The BSB gives the name without the attached Hebrew article.
+
+@ 2:56
+HE: בְּנֵי־יַעְלָ֥ה בְנֵי־דַרְק֖וֹן בְּנֵ֥י גִדֵּֽל׃
+TOK: 0:בְּנֵי־ 1:יַעְלָ֥ה 2:בְנֵי־ 3:דַרְק֖וֹן 4:בְּנֵ֥י 5:גִדֵּֽל׃
+EN: the#0 descendants#0 of#0 Jaala,   the#1 descendants#1 of#1 Darkon,   the#2 descendants#2 of#2 Giddel,
+g 0 = the#0 descendants
+g 1 = of#0 Jaala
+g 2 = the#1 descendants
+g 3 = of#1 Darkon
+g 4 = the#2 descendants
+g 5 = of#2 Giddel
+
+@ 2:57
+HE: בְּנֵ֧י שְׁפַטְיָ֣ה בְנֵֽי־חַטִּ֗יל בְּנֵ֛י פֹּכֶ֥רֶת הַצְּבָיִ֖ים בְּנֵ֥י אָמִֽי׃
+TOK: 0:בְּנֵ֧י 1:שְׁפַטְיָ֣ה 2:בְנֵֽי־ 3:חַטִּ֗יל 4:בְּנֵ֛י 5:פֹּכֶ֥רֶת 6:הַצְּבָיִ֖ים 7:בְּנֵ֥י 8:אָמִֽי׃
+EN: the#0 descendants#0 of#0 Shephatiah,   the#1 descendants#1 of#1 Hattil,   the#2 descendants#2 of#2 Pochereth-hazzebaim,   and the#3 descendants#3 of#3 Ami.
+g 0 = the#0 descendants
+g 1 = of#0 Shephatiah
+g 2 = the#1 descendants
+g 3 = of#1 Hattil
+g 4 = the#2 descendants
+g 5 6 = of#2 Pochereth-hazzebaim
+g 8 = of#3 Ami
+g 7 = the#3 descendants
+t and = English marks the final list entry with a coordinator.
+
+@ 2:58
+HE: כָּ֨ל־הַנְּתִינִ֔ים וּבְנֵ֖י עַבְדֵ֣י שְׁלֹמֹ֑ה שְׁלֹ֥שׁ מֵא֖וֹת תִּשְׁעִ֥ים וּשְׁנָֽיִם׃
+TOK: 0:כָּ֨ל־ 1:הַנְּתִינִ֔ים 2:וּבְנֵ֖י 3:עַבְדֵ֣י 4:שְׁלֹמֹ֑ה 5:שְׁלֹ֥שׁ 6:מֵא֖וֹת 7:תִּשְׁעִ֥ים 8:וּשְׁנָֽיִם׃
+EN: The temple servants#0 and descendants of#0 the servants#1 of#1 Solomon numbered 392 in all.
+g 0 = in all
+g 1 = The temple servants
+g 2 = and descendants
+g 3 = of#0 the servants
+g 4 = of#1 Solomon
+g 5 6 7 8 = 392
+t numbered = English gives the list total a finite verb.
+
+@ 2:59
+HE: וְאֵ֗לֶּה הָֽעֹלִים֙ מִתֵּ֥ל מֶ֙לַח֙ תֵּ֣ל חַרְשָׁ֔א כְּר֥וּב אַדָּ֖ן אִמֵּ֑ר וְלֹ֣א יָֽכְל֗וּ לְהַגִּ֤יד בֵּית־אֲבוֹתָם֙ וְזַרְעָ֔ם אִ֥ם מִיִּשְׂרָאֵ֖ל הֵֽם׃
+TOK: 0:וְאֵ֗לֶּה 1:הָֽעֹלִים֙ 2:מִתֵּ֥ל 3:מֶ֙לַח֙ 4:תֵּ֣ל 5:חַרְשָׁ֔א 6:כְּר֥וּב 7:אַדָּ֖ן 8:אִמֵּ֑ר 9:וְלֹ֣א 10:יָֽכְל֗וּ 11:לְהַגִּ֤יד 12:בֵּית־ 13:אֲבוֹתָם֙ 14:וְזַרְעָ֔ם 15:אִ֥ם 16:מִיִּשְׂרָאֵ֖ל 17:הֵֽם׃
+EN: The following came up from#0 Tel#0-melah, Tel#1-harsha, Cherub, Addan, and Immer, but could not prove that their families were descended from#1 Israel:
+g 0 = The following
+g 1 = came up
+g 2 3 = from#0 Tel-melah
+g 4 5 = Tel#1-harsha
+g 6 = Cherub
+g 7 = Addan
+g 16 = from#1 Israel
+g 8 = Immer
+g 9 10 = but could not
+g 11 = prove
+g 12 13 = their families
+g 14 = descended
+g 15 = that
+g 17 = were
+t and = English coordinates the final named town.
+
+@ 2:60
+HE: בְּנֵי־דְלָיָ֥ה בְנֵי־טוֹבִיָּ֖ה בְּנֵ֣י נְקוֹדָ֑א שֵׁ֥שׁ מֵא֖וֹת חֲמִשִּׁ֥ים וּשְׁנָֽיִם׃
+TOK: 0:בְּנֵי־ 1:דְלָיָ֥ה 2:בְנֵי־ 3:טוֹבִיָּ֖ה 4:בְּנֵ֣י 5:נְקוֹדָ֑א 6:שֵׁ֥שׁ 7:מֵא֖וֹת 8:חֲמִשִּׁ֥ים 9:וּשְׁנָֽיִם׃
+EN: the#0 descendants#0 of#0 Delaiah,   the#1 descendants#1 of#1 Tobiah,   and the#2 descendants#2 of#2 Nekoda,   652 in all.
+g 0 = the#0 descendants
+g 1 = of#0 Delaiah
+g 2 = the#1 descendants
+g 3 = of#1 Tobiah
+g 5 = of#2 Nekoda
+g 4 = the#2 descendants
+g 6 7 8 9 = 652
+t and = English introduces the last family with a coordinator.
+t in all = English introduces the sum as a total.
+
+@ 2:61
+HE: וּמִבְּנֵי֙ הַכֹּ֣הֲנִ֔ים בְּנֵ֥י חֳבַיָּ֖ה בְּנֵ֣י הַקּ֑וֹץ בְּנֵ֣י בַרְזִלַּ֗י אֲשֶׁ֣ר לָ֠קַח מִבְּנ֞וֹת בַּרְזִלַּ֤י הַגִּלְעָדִי֙ אִשָּׁ֔ה וַיִּקָּרֵ֖א עַל־שְׁמָֽם׃
+TOK: 0:וּמִבְּנֵי֙ 1:הַכֹּ֣הֲנִ֔ים 2:בְּנֵ֥י 3:חֳבַיָּ֖ה 4:בְּנֵ֣י 5:הַקּ֑וֹץ 6:בְּנֵ֣י 7:בַרְזִלַּ֗י 8:אֲשֶׁ֣ר 9:לָ֠קַח 10:מִבְּנ֞וֹת 11:בַּרְזִלַּ֤י 12:הַגִּלְעָדִי֙ 13:אִשָּׁ֔ה 14:וַיִּקָּרֵ֖א 15:עַל־ 16:שְׁמָֽם׃
+EN: And from among the#0 priests: the#1 descendants#0 of#0 Hobaiah,   the#2 descendants#1 of#1 Hakkoz,   and#0 the#3 descendants#2 of#2 Barzillai#0 (who had married a daughter of#3 Barzillai#1 the#4 Gileadite and#1 was called by their name).
+g 2 = the#1 descendants
+g 3 = of#0 Hobaiah
+g 4 = the#2 descendants
+g 5 = of#1 Hakkoz
+g 7 = of#2 Barzillai
+g 8 = who
+g 10 = a daughter
+g 11 = of#3 Barzillai
+g 12 = the#4 Gileadite
+g 14 = and#1 was called
+g 15 = by
+g 16 = their name
+g 0 = And from among
+g 1 = the#0 priests
+g 6 = the#3 descendants
+g 9 13 = had married // He took a wife.
+t and#0 = English introduces the last family with a coordinator.
+
+@ 2:62
+HE: אֵ֗לֶּה בִּקְשׁ֧וּ כְתָבָ֛ם הַמִּתְיַחְשִׂ֖ים וְלֹ֣א נִמְצָ֑אוּ וַֽיְגֹאֲל֖וּ מִן־הַכְּהֻנָּֽה׃
+TOK: 0:אֵ֗לֶּה 1:בִּקְשׁ֧וּ 2:כְתָבָ֛ם 3:הַמִּתְיַחְשִׂ֖ים 4:וְלֹ֣א 5:נִמְצָ֑אוּ 6:וַֽיְגֹאֲל֖וּ 7:מִן־ 8:הַכְּהֻנָּֽה׃
+EN: These men searched for their family records, but they could not find them and so were excluded from the priesthood as unclean.
+g 0 = These men
+g 1 = searched for
+g 7 = from
+g 2 3 = their family records
+g 4 5 = but they could not find them
+g 6 = and so were excluded + as unclean
+g 8 = the priesthood
+
+@ 2:63
+HE: וַיֹּ֤אמֶר הַתִּרְשָׁ֙תָא֙ לָהֶ֔ם אֲשֶׁ֥ר לֹא־יֹאכְל֖וּ מִקֹּ֣דֶשׁ הַקֳּדָשִׁ֑ים עַ֛ד עֲמֹ֥ד כֹּהֵ֖ן לְאוּרִ֥ים וּלְתֻמִּֽים׃
+TOK: 0:וַיֹּ֤אמֶר 1:הַתִּרְשָׁ֙תָא֙ 2:לָהֶ֔ם 3:אֲשֶׁ֥ר 4:לֹא־ 5:יֹאכְל֖וּ 6:מִקֹּ֣דֶשׁ 7:הַקֳּדָשִׁ֑ים 8:עַ֛ד 9:עֲמֹ֥ד 10:כֹּהֵ֖ן 11:לְאוּרִ֥ים 12:וּלְתֻמִּֽים׃
+EN: The governor ordered them not to#0 eat the#0 most holy things until there was a priest to#1 consult the#1 Urim and Thummim.
+g 0 = ordered
+g 1 = The governor
+g 2 = them
+g 6 7 = the#0 most holy things
+g 8 = until
+g 12 = and Thummim
+g 4 5 = not to eat
+g 9 = there was
+g 10 = a priest
+g 11 = the#1 Urim
+s 3 = The complement of the order is expressed by the English infinitive.
+t to#1 consult = The BSB supplies the intended purpose of standing ready with the Urim and Thummim.
+
+@ 2:64
+HE: כָּל־הַקָּהָ֖ל כְּאֶחָ֑ד אַרְבַּ֣ע רִבּ֔וֹא אַלְפַּ֖יִם שְׁלֹשׁ־מֵא֥וֹת שִׁשִּֽׁים׃
+TOK: 0:כָּל־ 1:הַקָּהָ֖ל 2:כְּאֶחָ֑ד 3:אַרְבַּ֣ע 4:רִבּ֔וֹא 5:אַלְפַּ֖יִם 6:שְׁלֹשׁ־ 7:מֵא֥וֹת 8:שִׁשִּֽׁים׃
+EN: The whole assembly numbered 42,360,
+g 0 = The whole
+g 1 = assembly
+g 3 4 5 6 7 8 = 42,360
+s 2 = The BSB gives the assembly as a whole without an additional rendering of together.
+t numbered = English supplies a finite verb to introduce the total.
+
+@ 2:65
+HE: מִ֠לְּבַד עַבְדֵיהֶ֤ם וְאַמְהֹֽתֵיהֶם֙ אֵ֔לֶּה שִׁבְעַ֣ת אֲלָפִ֔ים שְׁלֹ֥שׁ מֵא֖וֹת שְׁלֹשִׁ֣ים וְשִׁבְעָ֑ה וְלָהֶ֛ם מְשֹׁרְרִ֥ים וּֽמְשֹׁרְר֖וֹת מָאתָֽיִם׃
+TOK: 0:מִ֠לְּבַד 1:עַבְדֵיהֶ֤ם 2:וְאַמְהֹֽתֵיהֶם֙ 3:אֵ֔לֶּה 4:שִׁבְעַ֣ת 5:אֲלָפִ֔ים 6:שְׁלֹ֥שׁ 7:מֵא֖וֹת 8:שְׁלֹשִׁ֣ים 9:וְשִׁבְעָ֑ה 10:וְלָהֶ֛ם 11:מְשֹׁרְרִ֥ים 12:וּֽמְשֹׁרְר֖וֹת 13:מָאתָֽיִם׃
+EN: in addition to their#0 7,337 menservants and#0 maidservants, as#0 well as#1 their#1 200 male and#1 female singers.
+g 0 = in addition to
+g 2 = and#0 maidservants
+g 11 = male
+g 12 = and#1 female singers
+g 1 = their#0 + menservants
+g 4 5 6 7 8 9 = 7,337
+g 10 = as#0 well as their
+g 13 = 200
+s 3 = The BSB omits the Hebrew demonstrative introducing the first total.
+
+@ 2:66
+HE: סוּסֵיהֶ֕ם שְׁבַ֥ע מֵא֖וֹת שְׁלֹשִׁ֣ים וְשִׁשָּׁ֑ה פִּרְדֵיהֶ֕ם מָאתַ֖יִם אַרְבָּעִ֥ים וַחֲמִשָּֽׁה׃
+TOK: 0:סוּסֵיהֶ֕ם 1:שְׁבַ֥ע 2:מֵא֖וֹת 3:שְׁלֹשִׁ֣ים 4:וְשִׁשָּׁ֑ה 5:פִּרְדֵיהֶ֕ם 6:מָאתַ֖יִם 7:אַרְבָּעִ֥ים 8:וַחֲמִשָּֽׁה׃
+EN: They had 736 horses, 245 mules,
+g 5 = mules
+g 0 = They had + horses
+g 1 2 3 4 = 736
+g 6 7 8 = 245
+
+@ 2:67
+HE: גְּמַ֨לֵּיהֶ֔ם אַרְבַּ֥ע מֵא֖וֹת שְׁלֹשִׁ֣ים וַחֲמִשָּׁ֑ה חֲמֹרִ֕ים שֵׁ֣שֶׁת אֲלָפִ֔ים שְׁבַ֥ע מֵא֖וֹת וְעֶשְׂרִֽים׃
+TOK: 0:גְּמַ֨לֵּיהֶ֔ם 1:אַרְבַּ֥ע 2:מֵא֖וֹת 3:שְׁלֹשִׁ֣ים 4:וַחֲמִשָּׁ֑ה 5:חֲמֹרִ֕ים 6:שֵׁ֣שֶׁת 7:אֲלָפִ֔ים 8:שְׁבַ֥ע 9:מֵא֖וֹת 10:וְעֶשְׂרִֽים׃
+EN: 435 camels, and 6,720 donkeys.
+g 0 = camels
+g 5 = donkeys
+g 1 2 3 4 = 435
+g 6 7 8 9 10 = 6,720
+t and = English introduces the last animal count with a coordinator.
+
+@ 2:68
+HE: וּמֵרָאשֵׁי֙ הָֽאָב֔וֹת בְּבוֹאָ֕ם לְבֵ֥ית יְהוָ֖ה אֲשֶׁ֣ר בִּירוּשָׁלִָ֑ם הִֽתְנַדְּבוּ֙ לְבֵ֣ית הָֽאֱלֹהִ֔ים לְהַעֲמִיד֖וֹ עַל־מְכוֹנֽוֹ׃
+TOK: 0:וּמֵרָאשֵׁי֙ 1:הָֽאָב֔וֹת 2:בְּבוֹאָ֕ם 3:לְבֵ֥ית 4:יְהוָ֖ה 5:אֲשֶׁ֣ר 6:בִּירוּשָׁלִָ֑ם 7:הִֽתְנַדְּבוּ֙ 8:לְבֵ֣ית 9:הָֽאֱלֹהִ֔ים 10:לְהַעֲמִיד֖וֹ 11:עַל־ 12:מְכוֹנֽוֹ׃
+EN: When they arrived at the#0 house#0 of#0 the#1 LORD in Jerusalem, some of#1 the#2 heads of#2 the#3 families gave freewill offerings to rebuild the#4 house#1 of#3 God on its original site.
+g 1 = of#2 the families
+g 2 = When they arrived
+g 3 = at the house
+g 4 = of#0 the LORD
+g 6 = in Jerusalem
+g 7 = gave freewill offerings
+g 8 = the#4 house
+g 9 = of#3 God
+g 10 = to rebuild
+g 11 = on
+g 12 = its original site
+g 0 = some of the heads
+s 5 = The BSB gives the temple's location without a separate relative particle.
+
+@ 2:69
+HE: כְּכֹחָ֗ם נָתְנוּ֮ לְאוֹצַ֣ר הַמְּלָאכָה֒ זָהָ֗ב דַּרְכְּמוֹנִים֙ שֵׁשׁ־רִבֹּ֣אות וָאֶ֔לֶף וְכֶ֕סֶף מָנִ֖ים חֲמֵ֣שֶׁת אֲלָפִ֑ים וְכָתְנֹ֥ת כֹּהֲנִ֖ים מֵאָֽה׃
+TOK: 0:כְּכֹחָ֗ם 1:נָתְנוּ֮ 2:לְאוֹצַ֣ר 3:הַמְּלָאכָה֒ 4:זָהָ֗ב 5:דַּרְכְּמוֹנִים֙ 6:שֵׁשׁ־ 7:רִבֹּ֣אות 8:וָאֶ֔לֶף 9:וְכֶ֕סֶף 10:מָנִ֖ים 11:חֲמֵ֣שֶׁת 12:אֲלָפִ֑ים 13:וְכָתְנֹ֥ת 14:כֹּהֲנִ֖ים 15:מֵאָֽה׃
+EN: According to#0 their ability, they gave to#1 the treasury for this work 61,000#0 darics of#0 gold, 5,000#1 minas of#1 silver, and 100 priestly garments.
+g 0 = According to their ability
+g 1 = they gave
+g 2 = to#1 the treasury
+g 3 = for this work
+g 4 = of#0 gold
+g 5 = darics
+g 9 = of#1 silver
+g 10 = minas
+g 11 12 = 5,000
+g 13 = and + garments
+g 14 = priestly
+g 15 = 100
+g 6 7 8 = 61,000
+
+@ 2:70
+HE: וַיֵּשְׁב֣וּ הַכֹּהֲנִ֣ים וְ֠הַלְוִיִּם וּֽמִן־הָעָ֞ם וְהַמְשֹׁרְרִ֧ים וְהַשּׁוֹעֲרִ֛ים וְהַנְּתִינִ֖ים בְּעָרֵיהֶ֑ם וְכָל־יִשְׂרָאֵ֖ל בְּעָרֵיהֶֽם׃
+TOK: 0:וַיֵּשְׁב֣וּ 1:הַכֹּהֲנִ֣ים 2:וְ֠הַלְוִיִּם 3:וּֽמִן־ 4:הָעָ֞ם 5:וְהַמְשֹׁרְרִ֧ים 6:וְהַשּׁוֹעֲרִ֛ים 7:וְהַנְּתִינִ֖ים 8:בְּעָרֵיהֶ֑ם 9:וְכָל־ 10:יִשְׂרָאֵ֖ל 11:בְּעָרֵיהֶֽם׃
+EN: So the#0 priests, the#1 Levites, the#2 singers, the#3 gatekeepers, and#0 the#4 temple servants, along with some of#0 the#5 people, settled#0 in#0 their#0 own towns#0; and#1 the#6 rest of#1 the#7 Israelites settled#1 in#1 their#1 towns#1.
+g 2 = the#1 Levites
+g 5 = the#2 singers
+g 6 = the#3 gatekeepers
+g 7 = and#0 the temple servants
+g 8 = in#0 their own towns
+g 9 = and#1 the rest
+g 10 = of#1 the Israelites
+g 0 = So + settled#0 + settled#1
+g 1 = the#0 priests
+g 3 = along with some of
+g 4 = the#5 people
+g 11 = in#1 their towns

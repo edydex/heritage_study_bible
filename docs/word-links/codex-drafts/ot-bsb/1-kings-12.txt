@@ -1,0 +1,757 @@
+# Old Testament BSB review: 1 Kings 12
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 12:1
+HE: וַיֵּ֥לֶךְ רְחַבְעָ֖ם שְׁכֶ֑ם כִּ֥י שְׁכֶ֛ם בָּ֥א כָל־יִשְׂרָאֵ֖ל לְהַמְלִ֥יךְ אֹתֽוֹ׃
+TOK: 0:וַיֵּ֥לֶךְ 1:רְחַבְעָ֖ם 2:שְׁכֶ֑ם 3:כִּ֥י 4:שְׁכֶ֛ם 5:בָּ֥א 6:כָל־ 7:יִשְׂרָאֵ֖ל 8:לְהַמְלִ֥יךְ 9:אֹתֽוֹ׃
+EN: Then Rehoboam went to#0 Shechem, for all Israel had gone there to#1 make him king.
+g 1 = Rehoboam
+g 3 = for
+g 4 = there
+g 5 = had gone
+g 6 = all
+g 7 = Israel
+g 0 = Then + went to
+g 2 = Shechem
+g 8 = to#1 make + king
+g 9 = him // The king-making object is the explicit suffixed marker.
+
+@ 12:2
+HE: וַיְהִ֞י כִּשְׁמֹ֣עַ׀ יָרָבְעָ֣ם בֶּן־נְבָ֗ט וְהוּא֙ עוֹדֶ֣נּוּ בְמִצְרַ֔יִם אֲשֶׁ֣ר בָּרַ֔ח מִפְּנֵ֖י הַמֶּ֣לֶךְ שְׁלֹמֹ֑ה וַיֵּ֥שֶׁב יָרָבְעָ֖ם בְּמִצְרָֽיִם׃
+TOK: 0:וַיְהִ֞י 1:כִּשְׁמֹ֣עַ׀ 2:יָרָבְעָ֣ם 3:בֶּן־ 4:נְבָ֗ט 5:וְהוּא֙ 6:עוֹדֶ֣נּוּ 7:בְמִצְרַ֔יִם 8:אֲשֶׁ֣ר 9:בָּרַ֔ח 10:מִפְּנֵ֖י 11:הַמֶּ֣לֶךְ 12:שְׁלֹמֹ֑ה 13:וַיֵּ֥שֶׁב 14:יָרָבְעָ֖ם 15:בְּמִצְרָֽיִם׃
+EN: When Jeroboam son of Nebat heard about this, he#0 was still in Egypt where he#1 had#0 fled from King Solomon and had#1 been living ever since.
+g 3 = son
+g 4 = of Nebat
+g 5 = he#0
+g 6 = still
+g 7 = in Egypt
+g 8 = where
+g 9 = he#1 had fled
+g 12 = Solomon
+g 1 = When + heard // The prefixed כ on the infinitive is temporal.
+s 0 = The introductory narrative verb is implicit in the temporal setup.
+g 2 = Jeroboam
+g 10 = from // The separation expression "from the presence of" supplies the direction.
+g 11 = King
+g 13 = and + had#1 been living ever since
+s 14 = Hebrew repeats Jeroboam as subject after the explanatory clause. BSB states the name once.
+s 15 = Egypt is repeated in Hebrew and implied by the first location in BSB.
+t about this = BSB supplies the object of hearing from context.
+t was = Copula supplied before "still in Egypt".
+
+@ 12:3
+HE: וַֽיִּשְׁלְחוּ֙ וַיִּקְרְאוּ־ל֔וֹ ויבאו יָרָבְעָ֖ם וְכָל־קְהַ֣ל יִשְׂרָאֵ֑ל וַֽיְדַבְּר֔וּ אֶל־רְחַבְעָ֖ם לֵאמֹֽר׃
+TOK: 0:וַֽיִּשְׁלְחוּ֙ 1:וַיִּקְרְאוּ־ 2:ל֔וֹ 3:ויבאו 4:יָרָבְעָ֖ם 5:וְכָל־ 6:קְהַ֣ל 7:יִשְׂרָאֵ֑ל 8:וַֽיְדַבְּר֔וּ 9:אֶל־ 10:רְחַבְעָ֖ם 11:לֵאמֹֽר׃
+EN: So they sent for Jeroboam, and#0 he and#1 the whole assembly of Israel came to Rehoboam and#2 said,
+g 5 = and#1 the whole
+g 6 = assembly
+g 7 = of Israel
+g 8 = and#2 said
+g 9 = to
+g 10 = Rehoboam
+g 0 1 = So they sent for // Sending and calling are compressed into one verb phrase.
+g 3 = and#0 + came // English past tense does not distinguish written plural ויבאו and read singular וַיָּבֹא with a compound subject.
+g 4 = he // The source prints Jeroboam, which BSB replaces with a pronoun after supplying the name earlier.
+s 2 = The source pronoun is made explicit as a proper name.
+s 11 = The separate "saying" is expressed by the introduction and punctuation.
+t Jeroboam = BSB supplies a proper name for "him".
+
+@ 12:4
+HE: אָבִ֖יךָ הִקְשָׁ֣ה אֶת־עֻלֵּ֑נוּ וְאַתָּ֡ה עַתָּ֣ה הָקֵל֩ מֵעֲבֹדַ֨ת אָבִ֜יךָ הַקָּשָׁ֗ה וּמֵעֻלּ֧וֹ הַכָּבֵ֛ד אֲשֶׁר־נָתַ֥ן עָלֵ֖ינוּ וְנַעַבְדֶֽךָּ׃
+TOK: 0:אָבִ֖יךָ 1:הִקְשָׁ֣ה 2:אֶת־ 3:עֻלֵּ֑נוּ 4:וְאַתָּ֡ה 5:עַתָּ֣ה 6:הָקֵל֩ 7:מֵעֲבֹדַ֨ת 8:אָבִ֜יךָ 9:הַקָּשָׁ֗ה 10:וּמֵעֻלּ֧וֹ 11:הַכָּבֵ֛ד 12:אֲשֶׁר־ 13:נָתַ֥ן 14:עָלֵ֖ינוּ 15:וְנַעַבְדֶֽךָּ׃
+EN: “Your father put#0 a heavy#0 yoke#0 on#0 us#0. But now you#0 should lighten the#0 burden of your father’s service and#0 the#1 heavy#1 yoke#1 he put#1 on#1 us#1, and#1 we will serve you#1.”
+g 0 = Your father
+g 1 = put#0 a heavy
+g 9 = the#0 burden
+g 10 = and#0 + yoke#1
+g 11 = the#1 heavy
+g 13 = he put
+g 14 = on#1 us
+g 15 = and#1 we will serve you
+g 3 = yoke#0 + on#0 us // The suffix of "our yoke" becomes "on us" in the BSB's verbal recast.
+g 4 = But + you#0
+g 5 = now
+g 6 = should lighten
+g 7 = of + service
+g 8 = your father’s
+s 2 = Direct-object marker with no English word.
+s 12 = BSB renders the relative with a zero relative in "he put on us".
+
+@ 12:5
+HE: וַיֹּ֣אמֶר אֲלֵיהֶ֗ם לְכ֖וּ עֹ֛ד שְׁלֹשָׁ֥ה יָמִ֖ים וְשׁ֣וּבוּ אֵלָ֑י וַיֵּלְכ֖וּ הָעָֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֲלֵיהֶ֗ם 2:לְכ֖וּ 3:עֹ֛ד 4:שְׁלֹשָׁ֥ה 5:יָמִ֖ים 6:וְשׁ֣וּבוּ 7:אֵלָ֑י 8:וַיֵּלְכ֖וּ 9:הָעָֽם׃
+EN: Rehoboam answered, “Go away for three days and then return to me.” So the people departed.
+g 2 = Go away
+g 4 = three
+g 6 = and then return
+g 7 = to me
+g 8 = So + departed
+g 9 = the people
+g 0 = answered
+g 5 = for + days
+s 1 = "To them" is implicit with the answering verb.
+s 3 = Hebrew "yet/still" has no individual English word in the time instruction.
+t Rehoboam = BSB supplies the subject's proper name from context.
+
+@ 12:6
+HE: וַיִּוָּעַ֞ץ הַמֶּ֣לֶךְ רְחַבְעָ֗ם אֶת־הַזְּקֵנִים֙ אֲשֶׁר־הָי֣וּ עֹמְדִ֗ים אֶת־פְּנֵי֙ שְׁלֹמֹ֣ה אָבִ֔יו בִּֽהְיֹת֥וֹ חַ֖י לֵאמֹ֑ר אֵ֚יךְ אַתֶּ֣ם נֽוֹעָצִ֔ים לְהָשִׁ֥יב אֶת־הָֽעָם־הַזֶּ֖ה דָּבָֽר׃
+TOK: 0:וַיִּוָּעַ֞ץ 1:הַמֶּ֣לֶךְ 2:רְחַבְעָ֗ם 3:אֶת־ 4:הַזְּקֵנִים֙ 5:אֲשֶׁר־ 6:הָי֣וּ 7:עֹמְדִ֗ים 8:אֶת־ 9:פְּנֵי֙ 10:שְׁלֹמֹ֣ה 11:אָבִ֔יו 12:בִּֽהְיֹת֥וֹ 13:חַ֖י 14:לֵאמֹ֑ר 15:אֵ֚יךְ 16:אַתֶּ֣ם 17:נֽוֹעָצִ֔ים 18:לְהָשִׁ֥יב 19:אֶת־ 20:הָֽעָם־ 21:הַזֶּ֖ה 22:דָּבָֽר׃
+EN: Then King Rehoboam consulted with the elders who had served his#0 father Solomon during his#1 lifetime. “How do you advise me to#0 respond to#1 these people?” he asked.
+g 0 = Then + consulted
+g 1 = King
+g 2 = Rehoboam
+g 3 = with
+g 4 = the elders
+g 5 = who
+g 10 = Solomon
+g 11 = his#0 father
+g 14 = he asked
+g 15 = How
+g 20 = people
+g 6 7 8 9 = had served // The position "had stood before" is the court service idiom, with H854 in "before the face of".
+g 12 = during + his#1 // The infinitive of being has the possessive participant as a suffix.
+g 13 = lifetime
+g 16 = you
+g 17 = do + advise
+g 18 = to#0 respond to
+g 21 = these
+s 19 = Direct-object marker. The answering expression recasts the people as an indirect object.
+s 22 = The "word" or reply is implicit in "respond".
+t me = BSB supplies an object for advising, with no object suffix or separate pronoun in Hebrew.
+
+@ 12:7
+HE: וידבר אֵלָ֜יו לֵאמֹ֗ר אִם־הַ֠יּוֹם תִּֽהְיֶה־עֶ֜בֶד לָעָ֤ם הַזֶּה֙ וַֽעֲבַדְתָּ֔ם וַעֲנִיתָ֕ם וְדִבַּרְתָּ֥ אֲלֵיהֶ֖ם דְּבָרִ֣ים טוֹבִ֑ים וְהָי֥וּ לְךָ֛ עֲבָדִ֖ים כָּל־הַיָּמִֽים׃
+TOK: 0:וידבר 1:אֵלָ֜יו 2:לֵאמֹ֗ר 3:אִם־ 4:הַ֠יּוֹם 5:תִּֽהְיֶה־ 6:עֶ֜בֶד 7:לָעָ֤ם 8:הַזֶּה֙ 9:וַֽעֲבַדְתָּ֔ם 10:וַעֲנִיתָ֕ם 11:וְדִבַּרְתָּ֥ 12:אֲלֵיהֶ֖ם 13:דְּבָרִ֣ים 14:טוֹבִ֑ים 15:וְהָי֥וּ 16:לְךָ֛ 17:עֲבָדִ֖ים 18:כָּל־ 19:הַיָּמִֽים׃
+EN: They replied, “If you#0 will#0 be#0 a servant to#0 these people and#0 serve them#0 this day, and#1 if you#1 will#1 respond by speaking kind words to#1 them#1, they will#2 be#1 your servants forever.”
+g 4 = this day
+g 5 = you#0 will be
+g 6 = a servant
+g 7 = to#0 + people
+g 8 = these
+g 9 = and#0 serve them
+g 11 = by speaking
+g 12 = to#1 them
+g 13 = words
+g 14 = kind
+g 15 = they will be
+g 16 = your
+g 17 = servants
+g 0 = They replied // BSB follows the plural qere וַיְדַבְּרוּ; ketiv וידבר is singular.
+g 3 = If + if // BSB repeats the shared condition in the second coordinated clause.
+g 10 = and#1 + you#1 will respond
+g 18 19 = forever // "All the days" gives the single adverb.
+s 1 = The direction "to him" is implicit in who receives the reply.
+s 2 = The second speech verb is absorbed into the one introduction.
+
+@ 12:8
+HE: וַֽיַּעֲזֹ֛ב אֶת־עֲצַ֥ת הַזְּקֵנִ֖ים אֲשֶׁ֣ר יְעָצֻ֑הוּ וַיִּוָּעַ֗ץ אֶת־הַיְלָדִים֙ אֲשֶׁ֣ר גָּדְל֣וּ אִתּ֔וֹ אֲשֶׁ֥ר הָעֹמְדִ֖ים לְפָנָֽיו׃
+TOK: 0:וַֽיַּעֲזֹ֛ב 1:אֶת־ 2:עֲצַ֥ת 3:הַזְּקֵנִ֖ים 4:אֲשֶׁ֣ר 5:יְעָצֻ֑הוּ 6:וַיִּוָּעַ֗ץ 7:אֶת־ 8:הַיְלָדִים֙ 9:אֲשֶׁ֣ר 10:גָּדְל֣וּ 11:אִתּ֔וֹ 12:אֲשֶׁ֥ר 13:הָעֹמְדִ֖ים 14:לְפָנָֽיו׃
+EN: But Rehoboam rejected the#0 advice of the#1 elders; instead, he consulted the#2 young men who had grown up with him#0 and served him#1.
+g 0 = But + rejected
+g 2 = the#0 advice
+g 3 = of the elders
+g 8 = the#2 young men
+g 9 = who
+g 10 = had grown up
+g 11 = with him
+g 14 = him#1
+g 6 = instead, he consulted
+g 13 = served
+s 1 = Direct-object marker with no English word.
+s 4 5 = The source adds "which they had advised him", folded into "advice of the elders" in BSB.
+s 7 = H854 "with" is implicit in the transitive English "consulted".
+s 12 = The BSB coordinates the two descriptions of the same young men. There is no second relative word in English.
+t Rehoboam = The source verb supplies an implicit subject, which BSB names.
+t and = English conjunction supplied before the second description of the young men.
+
+@ 12:9
+HE: וַיֹּ֣אמֶר אֲלֵיהֶ֗ם מָ֚ה אַתֶּ֣ם נֽוֹעָצִ֔ים וְנָשִׁ֥יב דָּבָ֖ר אֶת־הָעָ֣ם הַזֶּ֑ה אֲשֶׁ֨ר דִּבְּר֤וּ אֵלַי֙ לֵאמֹ֔ר הָקֵל֙ מִן־הָעֹ֔ל אֲשֶׁר־נָתַ֥ן אָבִ֖יךָ עָלֵֽינוּ׃
+TOK: 0:וַיֹּ֣אמֶר 1:אֲלֵיהֶ֗ם 2:מָ֚ה 3:אַתֶּ֣ם 4:נֽוֹעָצִ֔ים 5:וְנָשִׁ֥יב 6:דָּבָ֖ר 7:אֶת־ 8:הָעָ֣ם 9:הַזֶּ֑ה 10:אֲשֶׁ֨ר 11:דִּבְּר֤וּ 12:אֵלַי֙ 13:לֵאמֹ֔ר 14:הָקֵל֙ 15:מִן־ 16:הָעֹ֔ל 17:אֲשֶׁר־ 18:נָתַ֥ן 19:אָבִ֖יךָ 20:עָלֵֽינוּ׃
+EN: He asked them, “What message do you advise that we send back to#0 these people who have spoken to#1 me, saying, ‘Lighten the yoke your father put on us’?”
+g 0 = He asked
+g 1 = them
+g 2 = What
+g 6 = message
+g 8 = people
+g 10 = who
+g 11 = have spoken
+g 12 = to#1 me
+g 13 = saying
+g 14 = Lighten
+g 16 = the yoke
+g 18 = put
+g 19 = your father
+g 20 = on us
+g 3 = you
+g 4 = do + advise
+g 5 = that we send back to
+g 9 = these
+s 7 = Direct-object marker with no English word.
+s 15 = The source says "lighten from"; the BSB makes "the yoke" the direct object.
+s 17 = English uses a zero relative before "your father put on us".
+
+@ 12:10
+HE: וַיְדַבְּר֣וּ אֵלָ֗יו הַיְלָדִים֙ אֲשֶׁ֨ר גָּדְל֣וּ אִתּוֹ֮ לֵאמֹר֒ כֹּֽה־תֹאמַ֣ר לָעָ֣ם הַזֶּ֡ה אֲשֶׁר֩ דִּבְּר֨וּ אֵלֶ֜יךָ לֵאמֹ֗ר אָבִ֙יךָ֙ הִכְבִּ֣יד אֶת־עֻלֵּ֔נוּ וְאַתָּ֖ה הָקֵ֣ל מֵעָלֵ֑ינוּ כֹּ֚ה תְּדַבֵּ֣ר אֲלֵיהֶ֔ם קָֽטָנִּ֥י עָבָ֖ה מִמָּתְנֵ֥י אָבִֽי׃
+TOK: 0:וַיְדַבְּר֣וּ 1:אֵלָ֗יו 2:הַיְלָדִים֙ 3:אֲשֶׁ֨ר 4:גָּדְל֣וּ 5:אִתּוֹ֮ 6:לֵאמֹר֒ 7:כֹּֽה־ 8:תֹאמַ֣ר 9:לָעָ֣ם 10:הַזֶּ֡ה 11:אֲשֶׁר֩ 12:דִּבְּר֨וּ 13:אֵלֶ֜יךָ 14:לֵאמֹ֗ר 15:אָבִ֙יךָ֙ 16:הִכְבִּ֣יד 17:אֶת־ 18:עֻלֵּ֔נוּ 19:וְאַתָּ֖ה 20:הָקֵ֣ל 21:מֵעָלֵ֑ינוּ 22:כֹּ֚ה 23:תְּדַבֵּ֣ר 24:אֲלֵיהֶ֔ם 25:קָֽטָנִּ֥י 26:עָבָ֖ה 27:מִמָּתְנֵ֥י 28:אָבִֽי׃
+EN: The young men who#0 had grown up with him replied, “This#0 is#0 how you#0 should#0 answer these people who#1 said to you#1, ‘Your father made our yoke heavy, but you#2 should#1 make it lighter.’ This#1 is#1 what you#3 should#2 tell them: ‘My little finger is#2 thicker than my father’s waist!
+g 0 = replied
+g 2 = The young men
+g 3 = who#0
+g 4 = had grown up
+g 5 = with him
+g 7 = This#0 is how
+g 8 = you#0 should answer
+g 9 = people
+g 10 = these
+g 11 = who#1
+g 12 = said
+g 13 = to you
+g 15 = Your father
+g 19 = but you
+g 22 = This#1 is what
+g 23 = you#3 should tell
+g 24 = them
+g 25 = My little finger
+g 27 = than + waist
+g 28 = my father’s
+g 16 = made + heavy
+g 18 = our yoke
+g 20 = should#1 make + lighter
+g 26 = thicker
+s 1 = "To him" is implicit with the reply.
+s 6 14 = In both speech introductions the extra "saying" is expressed by punctuation alone.
+s 17 = Direct-object marker with no English word.
+s 21 = "From upon us" is implicit in the request to lighten the yoke.
+t it = The BSB adds a direct object standing for the yoke.
+t is#2 = Supplied copula before the comparative adjective.
+
+@ 12:11
+HE: וְעַתָּ֗ה אָבִי֙ הֶעְמִ֤יס עֲלֵיכֶם֙ עֹ֣ל כָּבֵ֔ד וַאֲנִ֖י אוֹסִ֣יף עַֽל־עֻלְּכֶ֑ם אָבִ֗י יִסַּ֤ר אֶתְכֶם֙ בַּשּׁוֹטִ֔ים וַאֲנִ֕י אֲיַסֵּ֥ר אֶתְכֶ֖ם בָּעַקְרַבִּֽים׃
+TOK: 0:וְעַתָּ֗ה 1:אָבִי֙ 2:הֶעְמִ֤יס 3:עֲלֵיכֶם֙ 4:עֹ֣ל 5:כָּבֵ֔ד 6:וַאֲנִ֖י 7:אוֹסִ֣יף 8:עַֽל־ 9:עֻלְּכֶ֑ם 10:אָבִ֗י 11:יִסַּ֤ר 12:אֶתְכֶם֙ 13:בַּשּׁוֹטִ֔ים 14:וַאֲנִ֕י 15:אֲיַסֵּ֥ר 16:אֶתְכֶ֖ם 17:בָּעַקְרַבִּֽים׃
+EN: Whereas#0 my#0 father#0 burdened you#0 with#0 a heavy yoke#0, I#0 will#0 add to your yoke#1. Whereas#1 my#1 father#1 scourged you#1 with#1 whips, I#1 will#1 scourge you#2 with#2 scorpions.’”
+g 0 = Whereas#0
+g 1 = my#0 father
+g 4 = yoke#0
+g 6 = I#0
+g 7 = will#0 add
+g 9 = your yoke
+g 11 = scourged
+g 12 = you#1
+g 13 = with#1 whips
+g 14 = I#1
+g 15 = will#1 scourge
+g 16 = you#2
+g 17 = with#2 scorpions
+g 2 = burdened + with#0 // English governs "burden with" for the load.
+g 3 = you#0 // The suffix of "upon you" is the recast direct object.
+g 5 = a heavy
+g 8 = to // The printed preposition marks what is being added to.
+g 10 = my#1 father
+t Whereas#1 = Supplied contrast marker before "my father", with no source connective there.
+
+@ 12:12
+HE: ויבו יָרָבְעָ֧ם וְכָל־הָעָ֛ם אֶל־רְחַבְעָ֖ם בַּיּ֣וֹם הַשְּׁלִישִׁ֑י כַּאֲשֶׁ֨ר דִּבֶּ֤ר הַמֶּ֙לֶךְ֙ לֵאמֹ֔ר שׁ֥וּבוּ אֵלַ֖י בַּיּ֥וֹם הַשְּׁלִישִֽׁי׃
+TOK: 0:ויבו 1:יָרָבְעָ֧ם 2:וְכָל־ 3:הָעָ֛ם 4:אֶל־ 5:רְחַבְעָ֖ם 6:בַּיּ֣וֹם 7:הַשְּׁלִישִׁ֑י 8:כַּאֲשֶׁ֨ר 9:דִּבֶּ֤ר 10:הַמֶּ֙לֶךְ֙ 11:לֵאמֹ֔ר 12:שׁ֥וּבוּ 13:אֵלַ֖י 14:בַּיּ֥וֹם 15:הַשְּׁלִישִֽׁי׃
+EN: After three days, Jeroboam and all the#0 people returned to#0 Rehoboam, since the#1 king had said, “Come back to#1 me on the#2 third day.”
+g 1 = Jeroboam
+g 2 = and all
+g 3 = the#0 people
+g 4 = to#0
+g 5 = Rehoboam
+g 8 = since
+g 9 = had said
+g 10 = the#1 king
+g 12 = Come back
+g 13 = to#1 me
+g 14 = on + day
+g 15 = the#2 third
+g 0 = returned // Written ויבו and read וַיָּבוֹא have the same singular speech context; BSB renders the returning group.
+g 6 = After + days // The temporal phrase "on the third day" is recast as a duration.
+g 7 = three
+s 11 = The second speech verb is expressed by the punctuation in the introduction.
+
+@ 12:13
+HE: וַיַּ֧עַן הַמֶּ֛לֶךְ אֶת־הָעָ֖ם קָשָׁ֑ה וַֽיַּעֲזֹ֛ב אֶת־עֲצַ֥ת הַזְּקֵנִ֖ים אֲשֶׁ֥ר יְעָצֻֽהוּ׃
+TOK: 0:וַיַּ֧עַן 1:הַמֶּ֛לֶךְ 2:אֶת־ 3:הָעָ֖ם 4:קָשָׁ֑ה 5:וַֽיַּעֲזֹ֛ב 6:אֶת־ 7:עֲצַ֥ת 8:הַזְּקֵנִ֖ים 9:אֲשֶׁ֥ר 10:יְעָצֻֽהוּ׃
+EN: And the#0 king answered the#1 people harshly. He rejected the#2 advice of the#3 elders
+g 0 = And + answered
+g 1 = the#0 king
+g 3 = the#1 people
+g 4 = harshly
+g 5 = He rejected
+g 7 = the#2 advice
+g 8 = of the elders
+s 2 6 = Direct-object markers without English words.
+s 9 10 = "Which they had advised him" is implicit in "advice of the elders", as in 12:8.
+
+@ 12:14
+HE: וַיְדַבֵּ֣ר אֲלֵיהֶ֗ם כַּעֲצַ֤ת הַיְלָדִים֙ לֵאמֹ֔ר אָבִי֙ הִכְבִּ֣יד אֶֽת־עֻלְּכֶ֔ם וַאֲנִ֖י אֹסִ֣יף עַֽל־עֻלְּכֶ֑ם אָבִ֗י יִסַּ֤ר אֶתְכֶם֙ בַּשּׁוֹטִ֔ים וַאֲנִ֕י אֲיַסֵּ֥ר אֶתְכֶ֖ם בָּעַקְרַבִּֽים׃
+TOK: 0:וַיְדַבֵּ֣ר 1:אֲלֵיהֶ֗ם 2:כַּעֲצַ֤ת 3:הַיְלָדִים֙ 4:לֵאמֹ֔ר 5:אָבִי֙ 6:הִכְבִּ֣יד 7:אֶֽת־ 8:עֻלְּכֶ֔ם 9:וַאֲנִ֖י 10:אֹסִ֣יף 11:עַֽל־ 12:עֻלְּכֶ֑ם 13:אָבִ֗י 14:יִסַּ֤ר 15:אֶתְכֶם֙ 16:בַּשּׁוֹטִ֔ים 17:וַאֲנִ֕י 18:אֲיַסֵּ֥ר 19:אֶתְכֶ֖ם 20:בָּעַקְרַבִּֽים׃
+EN: and spoke to#0 them as the young men had advised, saying, “Whereas#0 my#0 father#0 made your#0 yoke#0 heavy, I#0 will#0 add to#1 your#1 yoke#1. Whereas#1 my#1 father#1 scourged you#0 with#0 whips, I#1 will#1 scourge you#1 with#1 scorpions.”
+g 0 = and spoke
+g 1 = to#0 them
+g 2 = as + had advised
+g 3 = the young men
+g 4 = saying
+g 9 = I#0
+g 10 = will#0 add
+g 11 = to#1
+g 12 = your#1 yoke
+g 14 = scourged
+g 15 = you#0
+g 16 = with#0 whips
+g 17 = I#1
+g 18 = will#1 scourge
+g 19 = you#1
+g 20 = with#1 scorpions
+g 5 = my#0 father
+g 6 = made + heavy
+g 8 = your#0 yoke
+g 13 = my#1 father
+s 7 = Direct-object marker with no English word.
+t Whereas#0 = Supplied contrast marker. The first "my father" has no source conjunctive.
+t Whereas#1 = Supplied contrast marker. The second "my father" also lacks a source conjunctive.
+
+@ 12:15
+HE: וְלֹֽא־שָׁמַ֥ע הַמֶּ֖לֶךְ אֶל־הָעָ֑ם כִּֽי־הָיְתָ֤ה סִבָּה֙ מֵעִ֣ם יְהוָ֔ה לְמַ֜עַן הָקִ֣ים אֶת־דְּבָר֗וֹ אֲשֶׁ֨ר דִּבֶּ֤ר יְהוָה֙ בְּיַד֙ אֲחִיָּ֣ה הַשִּׁילֹנִ֔י אֶל־יָרָבְעָ֖ם בֶּן־נְבָֽט׃
+TOK: 0:וְלֹֽא־ 1:שָׁמַ֥ע 2:הַמֶּ֖לֶךְ 3:אֶל־ 4:הָעָ֑ם 5:כִּֽי־ 6:הָיְתָ֤ה 7:סִבָּה֙ 8:מֵעִ֣ם 9:יְהוָ֔ה 10:לְמַ֜עַן 11:הָקִ֣ים 12:אֶת־ 13:דְּבָר֗וֹ 14:אֲשֶׁ֨ר 15:דִּבֶּ֤ר 16:יְהוָה֙ 17:בְּיַד֙ 18:אֲחִיָּ֣ה 19:הַשִּׁילֹנִ֔י 20:אֶל־ 21:יָרָבְעָ֖ם 22:בֶּן־ 23:נְבָֽט׃
+EN: So the#0 king did not listen to#0 the#1 people, and indeed this turn of#0 events was from the#2 LORD, to#1 fulfill the#3 word He had spoken to#2 Jeroboam son of#1 Nebat through Ahijah the#4 Shilonite.
+g 2 = the#0 king
+g 3 = to#0
+g 4 = the#1 people
+g 5 = and indeed
+g 6 = was
+g 7 = this turn of events
+g 8 = from
+g 9 = the#2 LORD
+g 10 = to#1
+g 11 = fulfill
+g 13 = the#3 word
+g 15 = had spoken
+g 16 = He
+g 17 = through
+g 18 = Ahijah
+g 19 = the#4 Shilonite
+g 20 = to#2
+g 21 = Jeroboam
+g 22 = son
+g 23 = of#1 Nebat
+g 0 = So + not
+g 1 = did + listen
+s 12 = Direct-object marker with no English word.
+s 14 = BSB uses a zero relative before "He had spoken".
+
+@ 12:16
+HE: וַיַּ֣רְא כָּל־יִשְׂרָאֵ֗ל כִּ֠י לֹֽא־שָׁמַ֣ע הַמֶּלֶךְ֮ אֲלֵיהֶם֒ וַיָּשִׁ֣בוּ הָעָ֣ם אֶת־הַמֶּ֣לֶך דָּבָ֣ר׀ לֵאמֹ֡ר מַה־לָּנוּ֩ חֵ֨לֶק בְּדָוִ֜ד וְלֹֽא־נַחֲלָ֣ה בְּבֶן־יִשַׁ֗י לְאֹהָלֶ֙יךָ֙ יִשְׂרָאֵ֔ל עַתָּ֕ה רְאֵ֥ה בֵיתְךָ֖ דָּוִ֑ד וַיֵּ֥לֶךְ יִשְׂרָאֵ֖ל לְאֹהָלָֽיו׃
+TOK: 0:וַיַּ֣רְא 1:כָּל־ 2:יִשְׂרָאֵ֗ל 3:כִּ֠י 4:לֹֽא־ 5:שָׁמַ֣ע 6:הַמֶּלֶךְ֮ 7:אֲלֵיהֶם֒ 8:וַיָּשִׁ֣בוּ 9:הָעָ֣ם 10:אֶת־ 11:הַמֶּ֣לֶך 12:דָּבָ֣ר׀ 13:לֵאמֹ֡ר 14:מַה־ 15:לָּנוּ֩ 16:חֵ֨לֶק 17:בְּדָוִ֜ד 18:וְלֹֽא־ 19:נַחֲלָ֣ה 20:בְּבֶן־ 21:יִשַׁ֗י 22:לְאֹהָלֶ֙יךָ֙ 23:יִשְׂרָאֵ֔ל 24:עַתָּ֕ה 25:רְאֵ֥ה 26:בֵיתְךָ֖ 27:דָּוִ֑ד 28:וַיֵּ֥לֶךְ 29:יִשְׂרָאֵ֖ל 30:לְאֹהָלָֽיו׃
+EN: When all Israel#0 saw that the#0 king#0 had refused to#0 listen to#1 them, they answered the#1 king#1:  “What portion do we have in#0 David#0, and what inheritance in#1 the#2 son of Jesse? To your#0 tents, O#0 Israel#1! Look now to#2 your#1 own house, O#1 David#1!”   So the#3 Israelites went home,
+g 0 = When + saw
+g 1 = all
+g 2 = Israel#0
+g 3 = that
+g 6 = the#0 king
+g 7 = to#1 them
+g 9 = they
+g 11 = the#1 king
+g 14 = What
+g 15 = do we have
+g 16 = portion
+g 17 = in#0 David
+g 18 = and what
+g 19 = inheritance
+g 20 = in#1 the son
+g 21 = of Jesse
+g 22 = To your tents
+g 23 = O#0 Israel
+g 24 = now
+g 27 = O#1 David
+g 28 = So + went
+g 29 = the#3 Israelites
+g 30 = home
+g 4 = refused // The BSB makes the negative of listening into a verb of refusal.
+g 5 = had + to#0 listen
+g 8 = answered
+g 25 = Look + to#2 // English uses "look to" to express the separate directive.
+g 26 = your#1 own house
+s 10 = Direct-object marker with no English word.
+s 12 = Hebrew explicitly has "a word"; the object is implicit in "answered".
+s 13 = The redundant "saying" is expressed by the colon.
+
+@ 12:17
+HE: וּבְנֵ֣י יִשְׂרָאֵ֔ל הַיֹּשְׁבִ֖ים בְּעָרֵ֣י יְהוּדָ֑ה וַיִּמְלֹ֥ךְ עֲלֵיהֶ֖ם רְחַבְעָֽם׃
+TOK: 0:וּבְנֵ֣י 1:יִשְׂרָאֵ֔ל 2:הַיֹּשְׁבִ֖ים 3:בְּעָרֵ֣י 4:יְהוּדָ֑ה 5:וַיִּמְלֹ֥ךְ 6:עֲלֵיהֶ֖ם 7:רְחַבְעָֽם׃
+EN: but Rehoboam still reigned over the#0 Israelites living in the#1 cities of Judah.
+g 2 = living
+g 3 = in the cities
+g 4 = of Judah
+g 5 = but + still reigned
+g 6 = over
+g 7 = Rehoboam
+g 0 1 = the#0 Israelites // "Sons of Israel" is one gentilic.
+
+@ 12:18
+HE: וַיִּשְׁלַ֞ח הַמֶּ֣לֶךְ רְחַבְעָ֗ם אֶת־אֲדֹרָם֙ אֲשֶׁ֣ר עַל־הַמַּ֔ס וַיִּרְגְּמ֨וּ כָל־יִשְׂרָאֵ֥ל בּ֛וֹ אֶ֖בֶן וַיָּמֹ֑ת וְהַמֶּ֣לֶךְ רְחַבְעָ֗ם הִתְאַמֵּץ֙ לַעֲל֣וֹת בַּמֶּרְכָּבָ֔ה לָנ֖וּס יְרוּשָׁלִָֽם׃
+TOK: 0:וַיִּשְׁלַ֞ח 1:הַמֶּ֣לֶךְ 2:רְחַבְעָ֗ם 3:אֶת־ 4:אֲדֹרָם֙ 5:אֲשֶׁ֣ר 6:עַל־ 7:הַמַּ֔ס 8:וַיִּרְגְּמ֨וּ 9:כָל־ 10:יִשְׂרָאֵ֥ל 11:בּ֛וֹ 12:אֶ֖בֶן 13:וַיָּמֹ֑ת 14:וְהַמֶּ֣לֶךְ 15:רְחַבְעָ֗ם 16:הִתְאַמֵּץ֙ 17:לַעֲל֣וֹת 18:בַּמֶּרְכָּבָ֔ה 19:לָנ֖וּס 20:יְרוּשָׁלִָֽם׃
+EN: Then King#0 Rehoboam#0 sent out Adoram, who was in#0 charge of the forced labor, but all Israel stoned him to#0 death. And King#1 Rehoboam#1 mounted his chariot in#1 haste and escaped to#1 Jerusalem.
+g 0 = Then + sent out
+g 1 = King#0
+g 2 = Rehoboam#0
+g 4 = Adoram
+g 5 = who
+g 7 = of the forced labor
+g 8 = but + stoned
+g 9 = all
+g 10 = Israel
+g 11 = him
+g 13 = to#0 death
+g 14 = And King
+g 15 = Rehoboam#1
+g 16 = in#1 haste
+g 17 = mounted
+g 19 = and escaped
+g 20 = to#1 Jerusalem
+g 6 = in#0 charge // "Over" is rendered by the office expression.
+s 12 = "Stone" states the instrument already implicit in the verb "stoned"; BSB has no distinct noun.
+g 18 = chariot
+s 3 = Direct-object marker with no English word.
+t was = Supplied copula in "was in charge".
+t his = BSB supplies possession where Hebrew has the definite article on "chariot".
+
+@ 12:19
+HE: וַיִּפְשְׁע֤וּ יִשְׂרָאֵל֙ בְּבֵ֣ית דָּוִ֔ד עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיִּפְשְׁע֤וּ 1:יִשְׂרָאֵל֙ 2:בְּבֵ֣ית 3:דָּוִ֔ד 4:עַ֖ד 5:הַיּ֥וֹם 6:הַזֶּֽה׃
+EN: So to this day Israel has been in rebellion against the house of David.
+g 1 = Israel
+g 2 = against the house
+g 3 = of David
+g 5 = day
+g 6 = this
+g 0 = So + has been in rebellion
+g 4 = to
+
+@ 12:20
+HE: וַיְהִ֞י כִּשְׁמֹ֤עַ כָּל־יִשְׂרָאֵל֙ כִּֽי־שָׁ֣ב יָרָבְעָ֔ם וַֽיִּשְׁלְח֗וּ וַיִּקְרְא֤וּ אֹתוֹ֙ אֶל־הָ֣עֵדָ֔ה וַיַּמְלִ֥יכוּ אֹת֖וֹ עַל־כָּל־יִשְׂרָאֵ֑ל לֹ֤א הָיָה֙ אַחֲרֵ֣י בֵית־דָּוִ֔ד זוּלָתִ֥י שֵֽׁבֶט־יְהוּדָ֖ה לְבַדּֽוֹ׃
+TOK: 0:וַיְהִ֞י 1:כִּשְׁמֹ֤עַ 2:כָּל־ 3:יִשְׂרָאֵל֙ 4:כִּֽי־ 5:שָׁ֣ב 6:יָרָבְעָ֔ם 7:וַֽיִּשְׁלְח֗וּ 8:וַיִּקְרְא֤וּ 9:אֹתוֹ֙ 10:אֶל־ 11:הָ֣עֵדָ֔ה 12:וַיַּמְלִ֥יכוּ 13:אֹת֖וֹ 14:עַל־ 15:כָּל־ 16:יִשְׂרָאֵ֑ל 17:לֹ֤א 18:הָיָה֙ 19:אַחֲרֵ֣י 20:בֵית־ 21:דָּוִ֔ד 22:זוּלָתִ֥י 23:שֵֽׁבֶט־ 24:יְהוּדָ֖ה 25:לְבַדּֽוֹ׃
+EN: When all#0 Israel#0 heard that Jeroboam had returned, they summoned him#0 to the#0 assembly and made him#1 king over all#1 Israel#1. Only the#1 tribe of#0 Judah followed the#2 house of#1 David.
+g 0 1 = When + heard
+g 2 = all#0
+g 3 = Israel#0
+g 4 = that
+g 5 = had returned
+g 6 = Jeroboam
+g 9 = him#0
+g 10 = to
+g 11 = the#0 assembly
+g 14 = over
+g 15 = all#1
+g 16 = Israel#1
+g 20 = the#2 house
+g 21 = of#1 David
+g 23 = the#1 tribe
+g 24 = of#0 Judah
+g 7 8 = they summoned // Two predicates "sent and called" become one summoning verb.
+g 12 = and made + king
+g 13 = him#1 // The king-making object is written as a separate suffixed marker.
+g 18 19 = followed // "Was after" is one expression of allegiance.
+g 22 = Only // BSB makes the exception a positive statement about Judah.
+s 17 = The source's negative scope is expressed by the recast exception "Only".
+s 25 = Reiterates the exclusivity expressed once by "Only".
+
+@ 12:21
+HE: ויבאו רְחַבְעָם֮ יְרוּשָׁלִַם֒ וַיַּקְהֵל֩ אֶת־כָּל־בֵּ֨ית יְהוּדָ֜ה וְאֶת־שֵׁ֣בֶט בִּנְיָמִ֗ן מֵאָ֨ה וּשְׁמֹנִ֥ים אֶ֛לֶף בָּח֖וּר עֹשֵׂ֣ה מִלְחָמָ֑ה לְהִלָּחֵם֙ עִם־בֵּ֣ית יִשְׂרָאֵ֔ל לְהָשִׁיב֙ אֶת־הַמְּלוּכָ֔ה לִרְחַבְעָ֖ם בֶּן־שְׁלֹמֹֽה׃
+TOK: 0:ויבאו 1:רְחַבְעָם֮ 2:יְרוּשָׁלִַם֒ 3:וַיַּקְהֵל֩ 4:אֶת־ 5:כָּל־ 6:בֵּ֨ית 7:יְהוּדָ֜ה 8:וְאֶת־ 9:שֵׁ֣בֶט 10:בִּנְיָמִ֗ן 11:מֵאָ֨ה 12:וּשְׁמֹנִ֥ים 13:אֶ֛לֶף 14:בָּח֖וּר 15:עֹשֵׂ֣ה 16:מִלְחָמָ֑ה 17:לְהִלָּחֵם֙ 18:עִם־ 19:בֵּ֣ית 20:יִשְׂרָאֵ֔ל 21:לְהָשִׁיב֙ 22:אֶת־ 23:הַמְּלוּכָ֔ה 24:לִרְחַבְעָ֖ם 25:בֶּן־ 26:שְׁלֹמֹֽה׃
+EN: And when Rehoboam#0 arrived in Jerusalem, he mobilized the#0 whole house#0 of#0 Judah and#0 the#1 tribe of#1 Benjamin—180,000 chosen warriors—to#0 fight against the#2 house#1 of#2 Israel and#1 restore the#3 kingdom to#1 Rehoboam#1 son of#3 Solomon.
+g 2 = in Jerusalem
+g 3 = he mobilized
+g 5 = the#0 whole
+g 6 = house#0
+g 7 = of#0 Judah
+g 8 = and#0
+g 9 = the#1 tribe
+g 10 = of#1 Benjamin
+g 14 = chosen
+g 17 = to#0 fight
+g 18 = against
+g 19 = the#2 house
+g 20 = of#2 Israel
+g 21 = and#1 restore
+g 23 = the#3 kingdom
+g 24 = to#1 Rehoboam
+g 25 = son
+g 26 = of#3 Solomon
+g 0 = And when + arrived // BSB has a singular named subject, agreeing with qere וַיָּבֹא against written ויבאו.
+g 1 = Rehoboam#0
+g 11 12 13 = 180,000 // All three number words are present in the one English numeric token.
+g 15 16 = warriors // "Doers of battle" makes one English noun.
+s 4 22 = Direct-object markers without English words.
+
+@ 12:22
+HE: וַיְהִי֙ דְּבַ֣ר הָֽאֱלֹהִ֔ים אֶל־שְׁמַעְיָ֥ה אִישׁ־הָאֱלֹהִ֖ים לֵאמֹֽר׃
+TOK: 0:וַיְהִי֙ 1:דְּבַ֣ר 2:הָֽאֱלֹהִ֔ים 3:אֶל־ 4:שְׁמַעְיָ֥ה 5:אִישׁ־ 6:הָאֱלֹהִ֖ים 7:לֵאמֹֽר׃
+EN: But the#0 word of#0 God#0 came to Shemaiah the#1 man of#1 God#1:
+g 0 = But + came
+g 1 = the#0 word
+g 2 = of#0 God
+g 3 = to
+g 4 = Shemaiah
+g 5 = the#1 man
+g 6 = of#1 God
+s 7 = "Saying" is represented by the speech punctuation.
+
+@ 12:23
+HE: אֱמֹ֗ר אֶל־רְחַבְעָ֤ם בֶּן־שְׁלֹמֹה֙ מֶ֣לֶךְ יְהוּדָ֔ה וְאֶל־כָּל־בֵּ֥ית יְהוּדָ֖ה וּבִנְיָמִ֑ין וְיֶ֥תֶר הָעָ֖ם לֵאמֹֽר׃
+TOK: 0:אֱמֹ֗ר 1:אֶל־ 2:רְחַבְעָ֤ם 3:בֶּן־ 4:שְׁלֹמֹה֙ 5:מֶ֣לֶךְ 6:יְהוּדָ֔ה 7:וְאֶל־ 8:כָּל־ 9:בֵּ֥ית 10:יְהוּדָ֖ה 11:וּבִנְיָמִ֑ין 12:וְיֶ֥תֶר 13:הָעָ֖ם 14:לֵאמֹֽר׃
+EN: “Tell Rehoboam son of#0 Solomon king of#1 Judah#0, all the#0 house of#2 Judah#1 and#0 Benjamin, and#1 the#1 rest of#3 the#2 people
+g 0 = Tell
+g 2 = Rehoboam
+g 3 = son
+g 4 = of#0 Solomon
+g 5 = king
+g 6 = of#1 Judah
+g 8 = all
+g 9 = the#0 house
+g 10 = of#2 Judah
+g 11 = and#0 Benjamin
+g 12 = and#1 the rest
+g 13 = of#3 the people
+s 1 = "To" is implicit in the verb "Tell".
+s 7 = The preposition and conjunction before the second addressee are rendered by the parallel list structure.
+s 14 = The second speech introduction is implicit in the first.
+
+@ 12:24
+HE: כֹּ֣ה אָמַ֣ר יְהוָ֡ה לֹֽא־תַעֲלוּ֩ וְלֹא־תִלָּ֨חֲמ֜וּן עִם־אֲחֵיכֶ֣ם בְּנֵֽי־יִשְׂרָאֵ֗ל שׁ֚וּבוּ אִ֣ישׁ לְבֵית֔וֹ כִּ֧י מֵאִתִּ֛י נִהְיָ֖ה הַדָּבָ֣ר הַזֶּ֑ה וַיִּשְׁמְעוּ֙ אֶת־דְּבַ֣ר יְהוָ֔ה וַיָּשֻׁ֥בוּ לָלֶ֖כֶת כִּדְבַ֥ר יְהוָֽה׃
+TOK: 0:כֹּ֣ה 1:אָמַ֣ר 2:יְהוָ֡ה 3:לֹֽא־ 4:תַעֲלוּ֩ 5:וְלֹא־ 6:תִלָּ֨חֲמ֜וּן 7:עִם־ 8:אֲחֵיכֶ֣ם 9:בְּנֵֽי־ 10:יִשְׂרָאֵ֗ל 11:שׁ֚וּבוּ 12:אִ֣ישׁ 13:לְבֵית֔וֹ 14:כִּ֧י 15:מֵאִתִּ֛י 16:נִהְיָ֖ה 17:הַדָּבָ֣ר 18:הַזֶּ֑ה 19:וַיִּשְׁמְעוּ֙ 20:אֶת־ 21:דְּבַ֣ר 22:יְהוָ֔ה 23:וַיָּשֻׁ֥בוּ 24:לָלֶ֖כֶת 25:כִּדְבַ֥ר 26:יְהוָֽה׃
+EN: that this#0 is#0 what the#0 LORD#0 says: ‘You are not to#0 go up and#0 fight against your brothers, the#1 Israelites. Each of#0 you must return home, for this#1 word#0 is#1 from Me.’”  So they listened to#1 the#2 word#1 of#1 the#3 LORD#1 and#1 turned back according to#2 the#4 word#2 of#2 the#5 LORD#2.
+g 0 = that this is what
+g 1 = says
+g 2 = the#0 LORD
+g 7 = against
+g 8 = your brothers
+g 13 = home
+g 14 = for
+g 16 = is#1
+g 18 = this#1
+g 22 = of#1 the LORD
+g 23 = and#1 turned back
+g 25 = according to the word
+g 26 = of#2 the LORD
+g 3 = are not to // The negative directive owns the auxiliary expression.
+g 4 = You + go up
+g 5 = and#0 // The source repeats the negative with its conjunction; BSB coordinates both under the first "not".
+g 6 = fight
+g 9 10 = the#1 Israelites // A single gentilic for "sons of Israel".
+g 11 = must return
+g 12 = Each of you // The distributive singular supplies "each of you".
+g 15 = from Me // The source H854 form gives the first-person origin.
+g 17 = word#0
+g 19 = So they listened to // The preposition belongs to the verb's relation to the direct object.
+g 21 = the#2 word
+s 20 = Direct-object marker with no English word.
+s 24 = The second motion verb has no separate rendering after "turned back".
+
+@ 12:25
+HE: וַיִּ֨בֶן יָרָבְעָ֧ם אֶת־שְׁכֶ֛ם בְּהַ֥ר אֶפְרָיִם וַיֵּ֣שֶׁב בָּ֑הּ וַיֵּצֵ֣א מִשָּׁ֔ם וַיִּ֖בֶן אֶת־פְּנוּאֵֽל׃
+TOK: 0:וַיִּ֨בֶן 1:יָרָבְעָ֧ם 2:אֶת־ 3:שְׁכֶ֛ם 4:בְּהַ֥ר 5:אֶפְרָיִם 6:וַיֵּ֣שֶׁב 7:בָּ֑הּ 8:וַיֵּצֵ֣א 9:מִשָּׁ֔ם 10:וַיִּ֖בֶן 11:אֶת־ 12:פְּנוּאֵֽל׃
+EN: Then Jeroboam built#0 Shechem in the hill country of Ephraim and#0 lived there#0. And from there#1 he went out and#1 built#1 Penuel.
+g 0 = Then + built#0
+g 1 = Jeroboam
+g 3 = Shechem
+g 4 = in the hill country
+g 5 = of Ephraim
+g 10 = and#1 built
+g 12 = Penuel
+g 6 = and#0 lived
+g 7 = there#0 // The source preposition and suffix give the locative.
+g 8 = And + he went out
+g 9 = from there
+s 2 11 = Direct-object markers without English words.
+
+@ 12:26
+HE: וַיֹּ֥אמֶר יָרָבְעָ֖ם בְּלִבּ֑וֹ עַתָּ֛ה תָּשׁ֥וּב הַמַּמְלָכָ֖ה לְבֵ֥ית דָּוִֽד׃
+TOK: 0:וַיֹּ֥אמֶר 1:יָרָבְעָ֖ם 2:בְּלִבּ֑וֹ 3:עַתָּ֛ה 4:תָּשׁ֥וּב 5:הַמַּמְלָכָ֖ה 6:לְבֵ֥ית 7:דָּוִֽד׃
+EN: Jeroboam said in his heart, “Now the#0 kingdom might revert to the#1 house of David.
+g 0 = said
+g 1 = Jeroboam
+g 2 = in his heart
+g 3 = Now
+g 4 = might revert
+g 5 = the#0 kingdom
+g 6 = to the house
+g 7 = of David
+
+@ 12:27
+HE: אִֽם־יַעֲלֶ֣ה׀ הָעָ֣ם הַזֶּ֗ה לַעֲשׂ֨וֹת זְבָחִ֤ים בְּבֵית־יְהוָה֙ בִּיר֣וּשָׁלִַ֔ם וְ֠שָׁב לֵ֣ב הָעָ֤ם הַזֶּה֙ אֶל־אֲדֹ֣נֵיהֶ֔ם אֶל־רְחַבְעָ֖ם מֶ֣לֶךְ יְהוּדָ֑ה וַהֲרָגֻ֕נִי וְשָׁ֖בוּ אֶל־רְחַבְעָ֥ם מֶֽלֶךְ־יְהוּדָֽה׃
+TOK: 0:אִֽם־ 1:יַעֲלֶ֣ה׀ 2:הָעָ֣ם 3:הַזֶּ֗ה 4:לַעֲשׂ֨וֹת 5:זְבָחִ֤ים 6:בְּבֵית־ 7:יְהוָה֙ 8:בִּיר֣וּשָׁלִַ֔ם 9:וְ֠שָׁב 10:לֵ֣ב 11:הָעָ֤ם 12:הַזֶּה֙ 13:אֶל־ 14:אֲדֹ֣נֵיהֶ֔ם 15:אֶל־ 16:רְחַבְעָ֖ם 17:מֶ֣לֶךְ 18:יְהוּדָ֑ה 19:וַהֲרָגֻ֕נִי 20:וְשָׁ֖בוּ 21:אֶל־ 22:רְחַבְעָ֥ם 23:מֶֽלֶךְ־ 24:יְהוּדָֽה׃
+EN: If these people go up to#0 offer sacrifices in the#0 house of#0 the#1 LORD at Jerusalem, their#0 hearts will#0 return#0 to#1 their#1 lord, Rehoboam#0 king#0 of#1 Judah#0; then they will#1 kill me and return#1 to#2 Rehoboam#1 king#1 of#2 Judah#1.”
+g 0 = If
+g 1 = go up
+g 2 = people
+g 3 = these
+g 4 = to#0 offer
+g 5 = sacrifices
+g 6 = in the house
+g 7 = of#0 the LORD
+g 8 = at Jerusalem
+g 9 = will#0 return
+g 10 = hearts
+g 13 = to#1
+g 14 = their#1 lord
+g 16 = Rehoboam#0
+g 17 = king#0
+g 18 = of#1 Judah
+g 19 = then they will kill me
+g 20 = and return
+g 21 = to#2
+g 22 = Rehoboam#1
+g 23 = king#1
+g 24 = of#2 Judah
+g 11 12 = their#0 // "Of this people" is recast as a possessive pronoun.
+s 15 = The second preposition before the proper name is implicit in the apposition.
+
+@ 12:28
+HE: וַיִּוָּעַ֣ץ הַמֶּ֔לֶךְ וַיַּ֕עַשׂ שְׁנֵ֖י עֶגְלֵ֣י זָהָ֑ב וַיֹּ֣אמֶר אֲלֵהֶ֗ם רַב־לָכֶם֙ מֵעֲל֣וֹת יְרוּשָׁלִַ֔ם הִנֵּ֤ה אֱלֹהֶ֙יךָ֙ יִשְׂרָאֵ֔ל אֲשֶׁ֥ר הֶעֱל֖וּךָ מֵאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וַיִּוָּעַ֣ץ 1:הַמֶּ֔לֶךְ 2:וַיַּ֕עַשׂ 3:שְׁנֵ֖י 4:עֶגְלֵ֣י 5:זָהָ֑ב 6:וַיֹּ֣אמֶר 7:אֲלֵהֶ֗ם 8:רַב־ 9:לָכֶם֙ 10:מֵעֲל֣וֹת 11:יְרוּשָׁלִַ֔ם 12:הִנֵּ֤ה 13:אֱלֹהֶ֙יךָ֙ 14:יִשְׂרָאֵ֔ל 15:אֲשֶׁ֥ר 16:הֶעֱל֖וּךָ 17:מֵאֶ֥רֶץ 18:מִצְרָֽיִם׃
+EN: After seeking advice, the#0 king made two golden calves and said to#0 the#1 people, “Going up#0 to#1 Jerusalem is too much for you#0. Here, O Israel, are your gods, who brought you#1 up#1 out of#0 the#2 land of#1 Egypt.”
+g 0 = After seeking advice
+g 1 = the#0 king
+g 2 = made
+g 3 = two
+g 4 = calves
+g 5 = golden
+g 6 = and said
+g 7 = to#0 the people
+g 9 = for you
+g 12 = Here
+g 13 = your gods
+g 14 = O Israel
+g 15 = who
+g 16 = brought you up
+g 17 = out of the land
+g 18 = of#1 Egypt
+g 8 = too much
+g 10 = Going up to // The destination preposition belongs to the motion predicate.
+g 11 = Jerusalem
+t is = Supplied copula with the adjective of excess.
+t are = Supplied copula introducing the gods.
+
+@ 12:29
+HE: וַיָּ֥שֶׂם אֶת־הָאֶחָ֖ד בְּבֵֽית־אֵ֑ל וְאֶת־הָאֶחָ֖ד נָתַ֥ן בְּדָֽן׃
+TOK: 0:וַיָּ֥שֶׂם 1:אֶת־ 2:הָאֶחָ֖ד 3:בְּבֵֽית־ 4:אֵ֑ל 5:וְאֶת־ 6:הָאֶחָ֖ד 7:נָתַ֥ן 8:בְּדָֽן׃
+EN: One calf he set up in#0 Bethel, and the other in#1 Dan.
+g 0 = he set up
+g 2 = One
+g 3 4 = in#0 Bethel
+g 6 = the other
+g 8 = in#1 Dan
+g 5 = and // The object marker carries the clause's conjunction.
+s 1 = Direct-object marker with no English word.
+s 7 = The source repeats the placing action, implicit in the BSB's second location.
+t calf = BSB supplies the noun for the explicit cardinal "one".
+
+@ 12:30
+HE: וַיְהִ֛י הַדָּבָ֥ר הַזֶּ֖ה לְחַטָּ֑את וַיֵּלְכ֥וּ הָעָ֛ם לִפְנֵ֥י הָאֶחָ֖ד עַד־דָּֽן׃
+TOK: 0:וַיְהִ֛י 1:הַדָּבָ֥ר 2:הַזֶּ֖ה 3:לְחַטָּ֑את 4:וַיֵּלְכ֥וּ 5:הָעָ֛ם 6:לִפְנֵ֥י 7:הָאֶחָ֖ד 8:עַד־ 9:דָּֽן׃
+EN: And this thing became a sin; the#0 people walked as#0 far as#1 Dan to worship before one of the#1 calves.
+g 0 = And + became
+g 1 = thing
+g 2 = this
+g 3 = a sin
+g 4 = walked
+g 5 = the#0 people
+g 6 = before
+g 7 = one
+g 8 = as#0 far as
+g 9 = Dan
+t to worship = BSB makes the purpose of going before the calf explicit; the source has no worship verb.
+t of the calves = BSB supplies the referenced items after "one"; the source prints only the numeral.
+
+@ 12:31
+HE: וַיַּ֖עַשׂ אֶת־בֵּ֣ית בָּמ֑וֹת וַיַּ֤עַשׂ כֹּֽהֲנִים֙ מִקְצ֣וֹת הָעָ֔ם אֲשֶׁ֥ר לֹֽא־הָי֖וּ מִבְּנֵ֥י לֵוִֽי׃
+TOK: 0:וַיַּ֖עַשׂ 1:אֶת־ 2:בֵּ֣ית 3:בָּמ֑וֹת 4:וַיַּ֤עַשׂ 5:כֹּֽהֲנִים֙ 6:מִקְצ֣וֹת 7:הָעָ֔ם 8:אֲשֶׁ֥ר 9:לֹֽא־ 10:הָי֖וּ 11:מִבְּנֵ֥י 12:לֵוִֽי׃
+EN: Jeroboam also built shrines on the high places and appointed from every class of people priests who were not Levites.
+g 2 = shrines
+g 3 = on the high places
+g 4 = and appointed
+g 5 = priests
+g 6 = from every class
+g 7 = of people
+g 8 = who
+g 9 = not
+g 10 = were
+g 0 = also built
+g 11 12 = Levites // "Sons of Levi" is one gentilic.
+s 1 = Direct-object marker with no English word.
+t Jeroboam = BSB supplies the subject's proper name from context.
+
+@ 12:32
+HE: וַיַּ֣עַשׂ יָרָבְעָ֣ם׀ חָ֡ג בַּחֹ֣דֶשׁ הַשְּׁמִינִ֣י בַּחֲמִשָּֽׁה־עָשָׂר֩ י֨וֹם׀ לַחֹ֜דֶשׁ כֶּחָ֣ג׀ אֲשֶׁ֣ר בִּיהוּדָ֗ה וַיַּ֙עַל֙ עַל־הַמִּזְבֵּ֔חַ כֵּ֤ן עָשָׂה֙ בְּבֵֽית־אֵ֔ל לְזַבֵּ֖חַ לָעֲגָלִ֣ים אֲשֶׁר־עָשָׂ֑ה וְהֶעֱמִיד֙ בְּבֵ֣ית אֵ֔ל אֶת־כֹּהֲנֵ֥י הַבָּמ֖וֹת אֲשֶׁ֥ר עָשָֽׂה׃
+TOK: 0:וַיַּ֣עַשׂ 1:יָרָבְעָ֣ם׀ 2:חָ֡ג 3:בַּחֹ֣דֶשׁ 4:הַשְּׁמִינִ֣י 5:בַּחֲמִשָּֽׁה־ 6:עָשָׂר֩ 7:י֨וֹם׀ 8:לַחֹ֜דֶשׁ 9:כֶּחָ֣ג׀ 10:אֲשֶׁ֣ר 11:בִּיהוּדָ֗ה 12:וַיַּ֙עַל֙ 13:עַל־ 14:הַמִּזְבֵּ֔חַ 15:כֵּ֤ן 16:עָשָׂה֙ 17:בְּבֵֽית־ 18:אֵ֔ל 19:לְזַבֵּ֖חַ 20:לָעֲגָלִ֣ים 21:אֲשֶׁר־ 22:עָשָׂ֑ה 23:וְהֶעֱמִיד֙ 24:בְּבֵ֣ית 25:אֵ֔ל 26:אֶת־ 27:כֹּהֲנֵ֥י 28:הַבָּמ֖וֹת 29:אֲשֶׁ֥ר 30:עָשָֽׂה׃
+EN: And Jeroboam ordained a feast#0 on#0 the#0 fifteenth day of the#1 eighth month, like the#2 feast#1 that was in#0 Judah, and#0 he#0 offered sacrifices on#1 the#3 altar; he#1 made this offering in#1 Bethel#0 to#0 sacrifice to#1 the#4 calves he#2 had#0 set#0 up#0, and#1 he#3 installed priests in#2 Bethel#1 for the#5 high places he#4 had#1 set#1 up#1.
+g 0 = And + ordained
+g 1 = Jeroboam
+g 2 = a feast
+g 3 = month
+g 5 6 = on#0 the fifteenth
+g 7 = day
+g 9 = like the feast
+g 10 = that
+g 11 = in#0 Judah
+g 12 = and#0 he offered sacrifices
+g 13 = on#1
+g 14 = the#3 altar
+g 15 = this
+g 16 = he#1 made
+g 19 = to#0 sacrifice
+g 20 = to#1 the calves
+g 22 = he#2 had set up
+g 23 = and#1 he installed
+g 27 = priests
+g 28 = for the high places
+g 30 = he#4 had set up
+g 4 = the#1 eighth
+g 8 = of // This second month word carries the preposition in "day of the month", with the first source token supplying "month".
+g 17 18 = in#1 Bethel
+g 24 25 = in#2 Bethel
+s 21 29 = BSB uses zero relatives before "he had set up".
+s 26 = Direct-object marker with no English word.
+t was = Supplied copula in "that was in Judah".
+t offering = BSB supplies the noun to make the previous action explicit after "made this".
+
+@ 12:33
+HE: וַיַּ֜עַל עַֽל־הַמִּזְבֵּ֣חַ׀ אֲשֶׁר־עָשָׂ֣ה בְּבֵֽית־אֵ֗ל בַּחֲמִשָּׁ֨ה עָשָׂ֥ר יוֹם֙ בַּחֹ֣דֶשׁ הַשְּׁמִינִ֔י בַּחֹ֖דֶשׁ אֲשֶׁר־בָּדָ֣א מלבד וַיַּ֤עַשׂ חָג֙ לִבְנֵ֣י יִשְׂרָאֵ֔ל וַיַּ֥עַל עַל־הַמִּזְבֵּ֖חַ לְהַקְטִֽיר׃
+TOK: 0:וַיַּ֜עַל 1:עַֽל־ 2:הַמִּזְבֵּ֣חַ׀ 3:אֲשֶׁר־ 4:עָשָׂ֣ה 5:בְּבֵֽית־ 6:אֵ֗ל 7:בַּחֲמִשָּׁ֨ה 8:עָשָׂ֥ר 9:יוֹם֙ 10:בַּחֹ֣דֶשׁ 11:הַשְּׁמִינִ֔י 12:בַּחֹ֖דֶשׁ 13:אֲשֶׁר־ 14:בָּדָ֣א 15:מלבד 16:וַיַּ֤עַשׂ 17:חָג֙ 18:לִבְנֵ֣י 19:יִשְׂרָאֵ֔ל 20:וַיַּ֥עַל 21:עַל־ 22:הַמִּזְבֵּ֖חַ 23:לְהַקְטִֽיר׃
+EN: On the#0 fifteenth day of#0 the#1 eighth month#0, a#0 month#1 of#1 his own choosing, Jeroboam offered#0 sacrifices#0 on#0 the#2 altar#0 he#0 had set up in Bethel. So he#1 ordained a#1 feast for the#3 Israelites, offered#1 sacrifices#1 on#1 the#4 altar#1, and burned incense.
+g 0 = offered#0 sacrifices
+g 1 = on#0
+g 2 = the#2 altar
+g 4 = he#0 had set up
+g 5 6 = in Bethel
+g 7 8 = On the fifteenth
+g 9 = day
+g 10 = month#0
+g 11 = of#0 the eighth
+g 12 = a#0 month
+g 16 = So he ordained
+g 17 = a#1 feast
+g 20 = offered#1 sacrifices
+g 21 = on#1
+g 22 = the#4 altar
+g 14 = choosing
+g 15 = of#1 his own // BSB follows qere מִלִּבּוֹ "from his heart", with a written form מלבד.
+g 18 19 = for the Israelites // "Sons of Israel" forms a single gentilic.
+g 23 = burned incense
+s 3 13 = The source relative words are implicit in the recast English phrases.
+t and = BSB coordinates the final incense purpose with the offering. The infinitive has no ו.
+t Jeroboam = The BSB supplies a proper name for the offering verb's implicit subject.

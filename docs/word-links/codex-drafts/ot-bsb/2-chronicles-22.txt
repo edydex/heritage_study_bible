@@ -1,0 +1,333 @@
+# Old Testament BSB review: 2 Chronicles 22
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 22:1
+HE: וַיַּמְלִיכוּ֩ יוֹשְׁבֵ֨י יְרוּשָׁלִַ֜ם אֶת־אֲחַזְיָ֨הוּ בְנ֤וֹ הַקָּטֹן֙ תַּחְתָּ֔יו כִּ֤י כָל־הָרִאשֹׁנִים֙ הָרַ֣ג הַגְּד֔וּד הַבָּ֥א בָֽעַרְבִ֖ים לַֽמַּחֲנֶ֑ה וַיִּמְלֹ֛ךְ אֲחַזְיָ֥הוּ בֶן־יְהוֹרָ֖ם מֶ֥לֶךְ יְהוּדָֽה׃
+TOK: 0:וַיַּמְלִיכוּ֩ 1:יוֹשְׁבֵ֨י 2:יְרוּשָׁלִַ֜ם 3:אֶת־ 4:אֲחַזְיָ֨הוּ 5:בְנ֤וֹ 6:הַקָּטֹן֙ 7:תַּחְתָּ֔יו 8:כִּ֤י 9:כָל־ 10:הָרִאשֹׁנִים֙ 11:הָרַ֣ג 12:הַגְּד֔וּד 13:הַבָּ֥א 14:בָֽעַרְבִ֖ים 15:לַֽמַּחֲנֶ֑ה 16:וַיִּמְלֹ֛ךְ 17:אֲחַזְיָ֥הוּ 18:בֶן־ 19:יְהוֹרָ֖ם 20:מֶ֥לֶךְ 21:יְהוּדָֽה׃
+EN: Then the#0 people of#0 Jerusalem made Ahaziah#0, the#1 youngest son#0 of#1 Jehoram#0, king#0 in his place, since the#2 raiders who had#0 come into the#3 camp with the#4 Arabs had#1 killed all the#5 older sons. So Ahaziah#1 son#1 of#2 Jehoram#1 became king#1 of#3 Judah.
+g 2 = of#0 Jerusalem
+g 6 = the#1 youngest
+g 7 = in his place
+g 8 = since
+g 9 = all
+g 10 = the#5 older sons
+g 11 = had#1 killed
+g 12 = the#2 raiders
+g 13 = who had come
+g 14 = with the Arabs
+g 15 = into the camp
+g 17 = Ahaziah#1
+g 18 = son#1
+g 19 = of#2 Jehoram
+g 21 = of#3 Judah
+g 0 = Then + made + king#0
+g 1 = the#0 people
+g 4 = Ahaziah#0
+g 5 = son#0
+g 16 = So + became
+g 20 = king#1
+s 3 = object marker without a separate English word
+t of#1 Jehoram = BSB names the referent of the possessive suffix
+
+@ 22:2
+HE: בֶּן־אַרְבָּעִ֨ים וּשְׁתַּ֤יִם שָׁנָה֙ אֲחַזְיָ֣הוּ בְמָלְכ֔וֹ וְשָׁנָ֣ה אַחַ֔ת מָלַ֖ךְ בִּֽירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ עֲתַלְיָ֖הוּ בַּת־עָמְרִֽי׃
+TOK: 0:בֶּן־ 1:אַרְבָּעִ֨ים 2:וּשְׁתַּ֤יִם 3:שָׁנָה֙ 4:אֲחַזְיָ֣הוּ 5:בְמָלְכ֔וֹ 6:וְשָׁנָ֣ה 7:אַחַ֔ת 8:מָלַ֖ךְ 9:בִּֽירוּשָׁלִָ֑ם 10:וְשֵׁ֣ם 11:אִמּ֔וֹ 12:עֲתַלְיָ֖הוּ 13:בַּת־ 14:עָמְרִֽי׃
+EN: Ahaziah was#0 twenty-two years old when he#0 became king, and he#1 reigned in Jerusalem one year. His mother’s name was#1 Athaliah, the granddaughter of Omri.
+g 4 = Ahaziah
+g 5 = when he became king
+g 7 = one
+g 9 = in Jerusalem
+g 10 = name
+g 11 = His mother’s
+g 12 = Athaliah
+g 13 = the granddaughter
+g 14 = of Omri
+g 0 = old
+g 3 = years
+g 6 = and + year
+g 8 = he#1 reigned
+s 1 2 = variant place 2chr-22-2: the written Hebrew says forty-two
+t twenty-two = variant place 2chr-22-2: BSB follows some Greek manuscripts and Syriac
+t was#0 = supplied copula before the age
+t was#1 = supplied copula before the mother's name
+
+@ 22:3
+HE: גַּם־ה֣וּא הָלַ֔ךְ בְּדַרְכֵ֖י בֵּ֣ית אַחְאָ֑ב כִּ֥י אִמּ֛וֹ הָיְתָ֥ה יֽוֹעַצְתּ֖וֹ לְהַרְשִֽׁיעַ׃
+TOK: 0:גַּם־ 1:ה֣וּא 2:הָלַ֔ךְ 3:בְּדַרְכֵ֖י 4:בֵּ֣ית 5:אַחְאָ֑ב 6:כִּ֥י 7:אִמּ֛וֹ 8:הָיְתָ֥ה 9:יֽוֹעַצְתּ֖וֹ 10:לְהַרְשִֽׁיעַ׃
+EN: Ahaziah also walked in#0 the#0 ways of#0 the#1 house of#1 Ahab, for his#0 mother was his#1 counselor in#1 wickedness.
+g 0 = also
+g 2 = walked
+g 3 = in#0 the ways
+g 4 = of#0 the house
+g 5 = of#1 Ahab
+g 6 = for
+g 7 = his#0 mother
+g 10 = in#1 wickedness
+g 1 = Ahaziah // BSB uses the name for the independent pronoun
+g 8 = was
+g 9 = his#1 counselor
+
+@ 22:4
+HE: וַיַּ֧עַשׂ הָרַ֛ע בְּעֵינֵ֥י יְהוָ֖ה כְּבֵ֣ית אַחְאָ֑ב כִּי־הֵ֜מָּה הָֽיוּ־ל֣וֹ יֽוֹעֲצִ֗ים אַחֲרֵ֛י מ֥וֹת אָבִ֖יו לְמַשְׁחִ֥ית לֽוֹ׃
+TOK: 0:וַיַּ֧עַשׂ 1:הָרַ֛ע 2:בְּעֵינֵ֥י 3:יְהוָ֖ה 4:כְּבֵ֣ית 5:אַחְאָ֑ב 6:כִּי־ 7:הֵ֜מָּה 8:הָֽיוּ־ 9:ל֣וֹ 10:יֽוֹעֲצִ֗ים 11:אַחֲרֵ֛י 12:מ֥וֹת 13:אָבִ֖יו 14:לְמַשְׁחִ֥ית 15:לֽוֹ׃
+EN: And he did evil in the#0 sight of#0 the#1 LORD, as the#2 house of#1 Ahab had done, for to his#0 destruction they were his#1 counselors after the#3 death of#2 his#2 father.
+g 0 = And he did
+g 1 = evil
+g 2 = in the sight
+g 3 = of#0 the LORD
+g 4 = as the house
+g 5 = of#1 Ahab
+g 6 = for
+g 7 = they
+g 8 = were
+g 9 = his#1
+g 10 = counselors
+g 11 = after
+g 12 = the#3 death
+g 13 = of#2 his father
+g 14 = to + destruction
+g 15 = his#0
+t had done = BSB supplies the action in the comparison with Ahab's house
+
+@ 22:5
+HE: גַּ֣ם בַּעֲצָתָם֮ הָלַךְ֒ וַיֵּלֶךְ֩ אֶת־יְהוֹרָ֨ם בֶּן־אַחְאָ֜ב מֶ֣לֶךְ יִשְׂרָאֵ֗ל לַמִּלְחָמָ֛ה עַל־חֲזָאֵ֥ל מֶֽלֶךְ־אֲרָ֖ם בְּרָמ֣וֹת גִּלְעָ֑ד וַיַּכּ֥וּ הָֽרַמִּ֖ים אֶת־יוֹרָֽם׃
+TOK: 0:גַּ֣ם 1:בַּעֲצָתָם֮ 2:הָלַךְ֒ 3:וַיֵּלֶךְ֩ 4:אֶת־ 5:יְהוֹרָ֨ם 6:בֶּן־ 7:אַחְאָ֜ב 8:מֶ֣לֶךְ 9:יִשְׂרָאֵ֗ל 10:לַמִּלְחָמָ֛ה 11:עַל־ 12:חֲזָאֵ֥ל 13:מֶֽלֶךְ־ 14:אֲרָ֖ם 15:בְּרָמ֣וֹת 16:גִּלְעָ֑ד 17:וַיַּכּ֥וּ 18:הָֽרַמִּ֖ים 19:אֶת־ 20:יוֹרָֽם׃
+EN: Ahaziah also followed their counsel and went with Joram#0 son of#0 Ahab king#0 of#1 Israel to fight against Hazael king#1 of#2 Aram at Ramoth-gilead. But the Arameans wounded Joram#1;
+g 0 = also
+g 1 = their counsel
+g 2 = followed
+g 3 = and went
+g 4 = with
+g 5 = Joram#0
+g 6 = son
+g 7 = of#0 Ahab
+g 8 = king#0
+g 9 = of#1 Israel
+g 10 = to fight
+g 11 = against
+g 12 = Hazael
+g 13 = king#1
+g 14 = of#2 Aram
+g 17 = But + wounded
+g 18 = the Arameans
+g 20 = Joram#1
+g 15 16 = at Ramoth-gilead
+s 19 = object marker without a separate English word
+t Ahaziah = BSB names the subject of the first verb
+
+@ 22:6
+HE: וַיָּ֜שָׁב לְהִתְרַפֵּ֣א בְיִזְרְעֶ֗אל כִּ֤י הַמַּכִּים֙ אֲשֶׁ֣ר הִכֻּ֣הוּ בָֽרָמָ֔ה בְּהִלָּ֣חֲמ֔וֹ אֶת־חֲזָהאֵ֖ל מֶ֣לֶךְ אֲרָ֑ם וַעֲזַרְיָ֨הוּ בֶן־יְהוֹרָ֜ם מֶ֣לֶךְ יְהוּדָ֗ה יָרַ֡ד לִרְא֞וֹת אֶת־יְהוֹרָ֧ם בֶּן־אַחְאָ֛ב בְּיִזְרְעֶ֖אל כִּי־חֹלֶ֥ה הֽוּא׃
+TOK: 0:וַיָּ֜שָׁב 1:לְהִתְרַפֵּ֣א 2:בְיִזְרְעֶ֗אל 3:כִּ֤י 4:הַמַּכִּים֙ 5:אֲשֶׁ֣ר 6:הִכֻּ֣הוּ 7:בָֽרָמָ֔ה 8:בְּהִלָּ֣חֲמ֔וֹ 9:אֶת־ 10:חֲזָהאֵ֖ל 11:מֶ֣לֶךְ 12:אֲרָ֑ם 13:וַעֲזַרְיָ֨הוּ 14:בֶן־ 15:יְהוֹרָ֜ם 16:מֶ֣לֶךְ 17:יְהוּדָ֗ה 18:יָרַ֡ד 19:לִרְא֞וֹת 20:אֶת־ 21:יְהוֹרָ֧ם 22:בֶּן־ 23:אַחְאָ֛ב 24:בְּיִזְרְעֶ֖אל 25:כִּי־ 26:חֹלֶ֥ה 27:הֽוּא׃
+EN: so he#0 returned to#0 Jezreel#0 to#1 recover from the wounds they had#0 inflicted on him at Ramah when he#1 fought against Hazael king#0 of#0 Aram. Then Ahaziah son#0 of#1 Jehoram king#1 of#2 Judah went down to#2 Jezreel#1 to#3 visit Joram#0 son#1 of#3 Ahab, because Joram#1 had#1 been wounded.
+g 0 = so he returned
+g 1 = to#1 recover
+g 2 = to#0 Jezreel
+g 3 = from
+g 4 = the wounds
+g 6 = they had inflicted on him
+g 7 = at Ramah
+g 8 = when he fought
+g 10 = Hazael
+g 11 = king#0
+g 12 = of#0 Aram
+g 14 = son#0
+g 15 = of#1 Jehoram
+g 16 = king#1
+g 17 = of#2 Judah
+g 18 = went down
+g 19 = to#3 visit
+g 21 = Joram#0
+g 22 = son#1
+g 23 = of#3 Ahab
+g 24 = to#2 Jezreel
+g 25 = because
+g 9 = against // comitative with in the martial clause
+g 26 = had#1 been wounded
+g 27 = Joram#1 // BSB names the referent of the independent pronoun
+s 5 = the Hebrew relative marker is implicit in the English relative clause
+s 20 = object marker without a separate English word
+s 13 = variant place 2chr-22-6: BSB prints Ahaziah where Hebrew has Azariah
+t Then Ahaziah = variant place 2chr-22-6: BSB follows the Greek and other cited witnesses
+
+@ 22:7
+HE: וּמֵֽאֱלֹהִ֗ים הָיְתָה֙ תְּבוּסַ֣ת אֲחַזְיָ֔הוּ לָב֖וֹא אֶל־יוֹרָ֑ם וּבְבֹא֗וֹ יָצָ֤א עִם־יְהוֹרָם֙ אֶל־יֵה֣וּא בֶן־נִמְשִׁ֔י אֲשֶׁ֣ר מְשָׁח֣וֹ יְהוָ֔ה לְהַכְרִ֖ית אֶת־בֵּ֥ית אַחְאָֽב׃
+TOK: 0:וּמֵֽאֱלֹהִ֗ים 1:הָיְתָה֙ 2:תְּבוּסַ֣ת 3:אֲחַזְיָ֔הוּ 4:לָב֖וֹא 5:אֶל־ 6:יוֹרָ֑ם 7:וּבְבֹא֗וֹ 8:יָצָ֤א 9:עִם־ 10:יְהוֹרָם֙ 11:אֶל־ 12:יֵה֣וּא 13:בֶן־ 14:נִמְשִׁ֔י 15:אֲשֶׁ֣ר 16:מְשָׁח֣וֹ 17:יְהוָ֔ה 18:לְהַכְרִ֖ית 19:אֶת־ 20:בֵּ֥ית 21:אַחְאָֽב׃
+EN: Ahaziah’s downfall came from God when he#0 went#0 to#0 visit Joram#0. When Ahaziah arrived, he#1 went#1 out with Joram#1 to#1 meet Jehu son of#0 Nimshi, whom the#0 LORD had anointed to#2 destroy the#1 house of#1 Ahab.
+g 0 = from God
+g 1 = came
+g 2 = downfall
+g 3 = Ahaziah’s
+g 4 = when he went
+g 6 = Joram#0
+g 8 = he#1 went out
+g 9 = with
+g 10 = Joram#1
+g 11 = to#1
+g 13 = son
+g 14 = of#0 Nimshi
+g 15 = whom
+g 16 = had anointed
+g 17 = the#0 LORD
+g 18 = to#2 destroy
+g 20 = the#1 house
+g 21 = of#1 Ahab
+g 5 = to#0
+g 7 = When + arrived
+g 12 = Jehu
+s 19 = object marker without a separate English word
+t visit = BSB supplies the purpose of the arrival
+t Ahaziah = BSB names the subject of the second arrival
+t meet = BSB supplies the purpose of the going out
+
+@ 22:8
+HE: וַיְהִ֕י כְּהִשָּׁפֵ֥ט יֵה֖וּא עִם־בֵּ֣ית אַחְאָ֑ב וַיִּמְצָא֩ אֶת־שָׂרֵ֨י יְהוּדָ֜ה וּבְנֵ֨י אֲחֵ֧י אֲחַזְיָ֛הוּ מְשָׁרְתִ֥ים לַאֲחַזְיָ֖הוּ וַיַּהַרְגֵֽם׃
+TOK: 0:וַיְהִ֕י 1:כְּהִשָּׁפֵ֥ט 2:יֵה֖וּא 3:עִם־ 4:בֵּ֣ית 5:אַחְאָ֑ב 6:וַיִּמְצָא֩ 7:אֶת־ 8:שָׂרֵ֨י 9:יְהוּדָ֜ה 10:וּבְנֵ֨י 11:אֲחֵ֧י 12:אֲחַזְיָ֛הוּ 13:מְשָׁרְתִ֥ים 14:לַאֲחַזְיָ֖הוּ 15:וַיַּהַרְגֵֽם׃
+EN: So while Jehu was executing judgment on the#0 house of#0 Ahab, he#0 found the#1 rulers of#1 Judah and#0 the#2 sons of#2 Ahaziah’s brothers who were serving Ahaziah, and#1 he#1 killed them.
+g 3 = on
+g 4 = the#0 house
+g 5 = of#0 Ahab
+g 6 = he#0 found
+g 9 = of#1 Judah
+g 10 = and#0 the sons
+g 15 = and#1 he killed them
+g 0 = So
+g 1 = while + was executing judgment
+g 2 = Jehu
+g 8 = the#1 rulers
+g 11 = of#2 + brothers
+g 12 = Ahaziah’s
+g 13 = who were serving
+g 14 = Ahaziah
+s 7 = object marker without a separate English word
+
+@ 22:9
+HE: וַיְבַקֵּשׁ֩ אֶת־אֲחַזְיָ֨הוּ וַֽיִּלְכְּדֻ֜הוּ וְה֧וּא מִתְחַבֵּ֣א בְשֹֽׁמְר֗וֹן וַיְבִאֻ֣הוּ אֶל־יֵהוּא֮ וַיְמִתֻהוּ֒ וַֽיִּקְבְּרֻ֔הוּ כִּ֤י אָֽמְרוּ֙ בֶּן־יְהוֹשָׁפָ֣ט ה֔וּא אֲשֶׁר־דָּרַ֥שׁ אֶת־יְהוָ֖ה בְּכָל־לְבָב֑וֹ וְאֵין֙ לְבֵ֣ית אֲחַזְיָ֔הוּ לַעְצֹ֥ר כֹּ֖חַ לְמַמְלָכָֽה׃
+TOK: 0:וַיְבַקֵּשׁ֩ 1:אֶת־ 2:אֲחַזְיָ֨הוּ 3:וַֽיִּלְכְּדֻ֜הוּ 4:וְה֧וּא 5:מִתְחַבֵּ֣א 6:בְשֹֽׁמְר֗וֹן 7:וַיְבִאֻ֣הוּ 8:אֶל־ 9:יֵהוּא֮ 10:וַיְמִתֻהוּ֒ 11:וַֽיִּקְבְּרֻ֔הוּ 12:כִּ֤י 13:אָֽמְרוּ֙ 14:בֶּן־ 15:יְהוֹשָׁפָ֣ט 16:ה֔וּא 17:אֲשֶׁר־ 18:דָּרַ֥שׁ 19:אֶת־ 20:יְהוָ֖ה 21:בְּכָל־ 22:לְבָב֑וֹ 23:וְאֵין֙ 24:לְבֵ֣ית 25:אֲחַזְיָ֔הוּ 26:לַעְצֹ֥ר 27:כֹּ֖חַ 28:לְמַמְלָכָֽה׃
+EN: Then Jehu#0 looked for#0 Ahaziah#0, and#0 Jehu’s soldiers captured him#0 while he was#0 hiding in Samaria. So#0 Ahaziah#1 was#1 brought to#0 Jehu#1 and#1 put to#1 death. They buried him#1, for#1 they said, “He is the#0 grandson of#0 Jehoshaphat, who sought the#1 LORD with#0 all his heart.”  So#1 no one was#2 left from the#2 house of#1 Ahaziah#2 with#1 the#3 strength to#2 rule the#4 kingdom.
+g 2 = Ahaziah#0
+g 4 = while he
+g 5 = was#0 hiding
+g 6 = in Samaria
+g 8 = to#0
+g 9 = Jehu#1
+g 10 = and#1 put to death
+g 11 = They buried him
+g 12 = for#1
+g 13 = they said
+g 14 = the#0 grandson
+g 15 = of#0 Jehoshaphat
+g 16 = He
+g 17 = who
+g 18 = sought
+g 20 = the#1 LORD
+g 21 = with#0 all
+g 22 = his heart
+g 24 = from the house
+g 25 = of#1 Ahaziah
+g 27 = the#3 strength
+g 0 = Then + looked for
+g 3 = and#0 + captured him
+g 7 = So#0 + was#1 brought
+g 23 = So#1 no one was left
+g 26 = with#1 + to#2 rule
+g 28 = the#4 kingdom
+s 1 19 = object markers without separate English words
+t Jehu#0 = BSB names the subject of the search
+t Jehu’s soldiers = BSB names the unnamed agents of the capture
+t Ahaziah#1 = BSB names the referent of the object suffix in the recast passive
+t is = supplied copula before the relation to Jehoshaphat
+
+@ 22:10
+HE: וַעֲתַלְיָ֙הוּ֙ אֵ֣ם אֲחַזְיָ֔הוּ רָאֲתָ֖ה כִּ֣י מֵ֣ת בְּנָ֑הּ וַתָּ֗קָם וַתְּדַבֵּ֛ר אֶת־כָּל־זֶ֥רַע הַמַּמְלָכָ֖ה לְבֵ֥ית יְהוּדָֽה׃
+TOK: 0:וַעֲתַלְיָ֙הוּ֙ 1:אֵ֣ם 2:אֲחַזְיָ֔הוּ 3:רָאֲתָ֖ה 4:כִּ֣י 5:מֵ֣ת 6:בְּנָ֑הּ 7:וַתָּ֗קָם 8:וַתְּדַבֵּ֛ר 9:אֶת־ 10:כָּל־ 11:זֶ֥רַע 12:הַמַּמְלָכָ֖ה 13:לְבֵ֥ית 14:יְהוּדָֽה׃
+EN: When Athaliah the#0 mother of#0 Ahaziah saw that her son was dead, she proceeded to annihilate all the#1 royal heirs of#1 the#2 house of#2 Judah.
+g 1 = the#0 mother
+g 2 = of#0 Ahaziah
+g 4 = that
+g 5 = was dead
+g 6 = her son
+g 7 = she proceeded
+g 8 = to annihilate
+g 10 = all
+g 11 = heirs
+g 12 = the#1 royal
+g 13 = of#1 the house
+g 14 = of#2 Judah
+g 0 = Athaliah
+g 3 = When + saw
+s 9 = object marker without a separate English word
+
+@ 22:11
+HE: וַתִּקַּח֩ יְהוֹשַׁבְעַ֨ת בַּת־הַמֶּ֜לֶךְ אֶת־יוֹאָ֣שׁ בֶּן־אֲחַזְיָ֗הוּ וַתִּגְנֹ֤ב אֹתוֹ֙ מִתּ֤וֹךְ בְּנֵֽי־הַמֶּ֙לֶךְ֙ הַמּ֣וּמָתִ֔ים וַתִּתֵּ֥ן אֹת֛וֹ וְאֶת־מֵֽינִקְתּ֖וֹ בַּחֲדַ֣ר הַמִּטּ֑וֹת וַתַּסְתִּירֵ֡הוּ יְהוֹשַׁבְעַ֣ת בַּת־הַמֶּ֣לֶךְ יְהוֹרָ֡ם אֵשֶׁת֩ יְהוֹיָדָ֨ע הַכֹּהֵ֜ן כִּ֣י הִיא֩ הָיְתָ֨ה אֲח֧וֹת אֲחַזְיָ֛הוּ מִפְּנֵ֥י עֲתַלְיָ֖הוּ וְלֹ֥א הֱמִיתָֽתְהוּ׃
+TOK: 0:וַתִּקַּח֩ 1:יְהוֹשַׁבְעַ֨ת 2:בַּת־ 3:הַמֶּ֜לֶךְ 4:אֶת־ 5:יוֹאָ֣שׁ 6:בֶּן־ 7:אֲחַזְיָ֗הוּ 8:וַתִּגְנֹ֤ב 9:אֹתוֹ֙ 10:מִתּ֤וֹךְ 11:בְּנֵֽי־ 12:הַמֶּ֙לֶךְ֙ 13:הַמּ֣וּמָתִ֔ים 14:וַתִּתֵּ֥ן 15:אֹת֛וֹ 16:וְאֶת־ 17:מֵֽינִקְתּ֖וֹ 18:בַּחֲדַ֣ר 19:הַמִּטּ֑וֹת 20:וַתַּסְתִּירֵ֡הוּ 21:יְהוֹשַׁבְעַ֣ת 22:בַּת־ 23:הַמֶּ֣לֶךְ 24:יְהוֹרָ֡ם 25:אֵשֶׁת֩ 26:יְהוֹיָדָ֨ע 27:הַכֹּהֵ֜ן 28:כִּ֣י 29:הִיא֩ 30:הָיְתָ֨ה 31:אֲח֧וֹת 32:אֲחַזְיָ֛הוּ 33:מִפְּנֵ֥י 34:עֲתַלְיָ֖הוּ 35:וְלֹ֥א 36:הֱמִיתָֽתְהוּ׃
+EN: But Jehoshabeath#0 daughter#0 of#0 King#0 Jehoram#0 took Joash#0 son of#1 Ahaziah and#0 stole him#0 away from#0 among the#0 sons of#2 the#1 king who were being murdered, and#1 she#0 put him#1 and#2 his nurse in a bedroom. Because Jehoshabeath#1, the#2 daughter#1 of#3 King#1 Jehoram#1 and#3 the#3 wife of#4 Jehoiada the#4 priest, was Ahaziah’s sister, she#1 hid Joash#1 from#1 Athaliah so that she#2 could not kill him#2.
+g 2 = daughter#0
+g 3 = of#0 King
+g 5 = Joash#0
+g 6 = son
+g 7 = of#1 Ahaziah
+g 10 = from#0 among
+g 11 = the#0 sons
+g 12 = of#2 the king
+g 14 = and#1 she put
+g 15 = him#1
+g 22 = the#2 daughter
+g 23 = of#3 King
+g 24 = Jehoram#1
+g 25 = and#3 the wife
+g 26 = of#4 Jehoiada
+g 27 = the#4 priest
+g 30 = was
+g 31 = sister
+g 32 = Ahaziah’s
+g 33 = from#1
+g 34 = Athaliah
+g 0 = But + took
+g 1 = Jehoshabeath#0
+g 8 = and#0 stole + away
+g 9 = him#0
+g 13 = who were being murdered
+g 16 = and#2
+g 17 = his nurse
+g 18 19 = in a bedroom
+g 20 = she#1 hid
+g 21 = Jehoshabeath#1
+g 28 = Because
+g 35 = not
+g 36 = she#2 could + kill him
+s 4 = object marker without a separate English word
+s 29 = Hebrew repeats the pronoun; BSB has already named the subject of the identity clause
+t Jehoram#0 = BSB names the first king from the later description in the same verse
+t Joash#1 = BSB names the referent of the hiding verb's object suffix
+t so that = BSB makes the consequence of hiding explicit
+
+@ 22:12
+HE: וַיְהִ֤י אִתָּם֙ בְּבֵ֣ית הָֽאֱלֹהִ֔ים מִתְחַבֵּ֖א שֵׁ֣שׁ שָׁנִ֑ים וַעֲתַלְיָ֖ה מֹלֶ֥כֶת עַל־הָאָֽרֶץ׃
+TOK: 0:וַיְהִ֤י 1:אִתָּם֙ 2:בְּבֵ֣ית 3:הָֽאֱלֹהִ֔ים 4:מִתְחַבֵּ֖א 5:שֵׁ֣שׁ 6:שָׁנִ֑ים 7:וַעֲתַלְיָ֖ה 8:מֹלֶ֥כֶת 9:עַל־ 10:הָאָֽרֶץ׃
+EN: And Joash remained hidden with them in the#0 house of God for six years while Athaliah ruled the#1 land.
+g 0 = And + remained
+g 1 = with them
+g 2 = in the house
+g 3 = of God
+g 4 = hidden
+g 6 = years
+g 10 = the#1 land
+g 5 = six
+g 7 = Athaliah
+g 8 = ruled
+s 9 = preposition implicit in BSB's transitive verb
+t for = BSB introduces the duration with a preposition
+t while = BSB makes the time relation explicit
+t Joash = BSB names the subject of the hidden state

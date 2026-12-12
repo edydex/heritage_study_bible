@@ -1,0 +1,572 @@
+# Old Testament BSB review: Numbers 20
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 20:1
+HE: וַיָּבֹ֣אוּ בְנֵֽי־יִ֠שְׂרָאֵל כָּל־הָ֨עֵדָ֤ה מִדְבַּר־צִן֙ בַּחֹ֣דֶשׁ הָֽרִאשׁ֔וֹן וַיֵּ֥שֶׁב הָעָ֖ם בְּקָדֵ֑שׁ וַתָּ֤מָת שָׁם֙ מִרְיָ֔ם וַתִּקָּבֵ֖ר שָֽׁם׃
+TOK: 0:וַיָּבֹ֣אוּ 1:בְנֵֽי־ 2:יִ֠שְׂרָאֵל 3:כָּל־ 4:הָ֨עֵדָ֤ה 5:מִדְבַּר־ 6:צִן֙ 7:בַּחֹ֣דֶשׁ 8:הָֽרִאשׁ֔וֹן 9:וַיֵּ֥שֶׁב 10:הָעָ֖ם 11:בְּקָדֵ֑שׁ 12:וַתָּ֤מָת 13:שָׁם֙ 14:מִרְיָ֔ם 15:וַתִּקָּבֵ֖ר 16:שָֽׁם׃
+EN: In the#0 first month, the#1 whole congregation of#0 Israel entered the#2 Wilderness of#1 Zin and#0 stayed in Kadesh. There Miriam died and#1 was buried.
+g 0 = entered
+g 1 2 = of#0 Israel
+g 3 = the#1 whole
+g 4 = congregation
+g 5 = the#2 Wilderness
+g 6 = of#1 Zin
+g 7 = In + month
+g 8 = the#0 first
+g 9 = and#0 stayed
+g 11 = in Kadesh
+g 12 = died
+g 13 = There
+g 14 = Miriam
+g 15 = and#1 was buried
+s 10 = BSB carries the congregation forward as the subject of staying.
+s 16 = BSB states the shared location once for dying and burial.
+
+@ 20:2
+HE: וְלֹא־הָ֥יָה מַ֖יִם לָעֵדָ֑ה וַיִּקָּ֣הֲל֔וּ עַל־מֹשֶׁ֖ה וְעַֽל־אַהֲרֹֽן׃
+TOK: 0:וְלֹא־ 1:הָ֥יָה 2:מַ֖יִם 3:לָעֵדָ֑ה 4:וַיִּקָּ֣הֲל֔וּ 5:עַל־ 6:מֹשֶׁ֖ה 7:וְעַֽל־ 8:אַהֲרֹֽן׃
+EN: Now there was no water for the congregation, so they gathered against Moses and Aaron.
+g 0 = Now + no
+g 1 = there was
+g 2 = water
+g 3 = for the congregation
+g 4 = so they gathered
+g 5 = against
+g 6 = Moses
+g 7 = and
+g 8 = Aaron
+
+@ 20:3
+HE: וַיָּ֥רֶב הָעָ֖ם עִם־מֹשֶׁ֑ה וַיֹּאמְר֣וּ לֵאמֹ֔ר וְל֥וּ גָוַ֛עְנוּ בִּגְוַ֥ע אַחֵ֖ינוּ לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וַיָּ֥רֶב 1:הָעָ֖ם 2:עִם־ 3:מֹשֶׁ֑ה 4:וַיֹּאמְר֣וּ 5:לֵאמֹ֔ר 6:וְל֥וּ 7:גָוַ֛עְנוּ 8:בִּגְוַ֥ע 9:אַחֵ֖ינוּ 10:לִפְנֵ֥י 11:יְהוָֽה׃
+EN: The people quarreled with#0 Moses and said, “If only we had perished with#1 our brothers before the LORD!
+g 0 = quarreled
+g 1 = The people
+g 2 = with#0
+g 3 = Moses
+g 4 = and said
+g 6 = If only
+g 7 = we had perished
+g 8 = with#1 // BSB renders the time of the brothers' perishing as accompaniment.
+g 9 = our brothers
+g 10 = before
+g 11 = the LORD
+s 5 = The speech formula is implicit after said.
+
+@ 20:4
+HE: וְלָמָ֤ה הֲבֵאתֶם֙ אֶת־קְהַ֣ל יְהוָ֔ה אֶל־הַמִּדְבָּ֖ר הַזֶּ֑ה לָמ֣וּת שָׁ֔ם אֲנַ֖חְנוּ וּבְעִירֵֽנוּ׃
+TOK: 0:וְלָמָ֤ה 1:הֲבֵאתֶם֙ 2:אֶת־ 3:קְהַ֣ל 4:יְהוָ֔ה 5:אֶל־ 6:הַמִּדְבָּ֖ר 7:הַזֶּ֑ה 8:לָמ֣וּת 9:שָׁ֔ם 10:אֲנַ֖חְנוּ 11:וּבְעִירֵֽנוּ׃
+EN: Why have you brought the LORD’s assembly into this wilderness for us and our livestock to die here?
+g 0 = Why
+g 1 = have you brought
+g 3 = assembly
+g 4 = the LORD’s
+g 5 = into
+g 6 = wilderness
+g 7 = this
+g 8 = for + to die
+g 9 = here
+g 10 = us
+g 11 = and our livestock
+s 2 = The object marker has no English counterpart.
+
+@ 20:5
+HE: וְלָמָ֤ה הֶֽעֱלִיתֻ֙נוּ֙ מִמִּצְרַ֔יִם לְהָבִ֣יא אֹתָ֔נוּ אֶל־הַמָּק֥וֹם הָרָ֖ע הַזֶּ֑ה לֹ֣א׀ מְק֣וֹם זֶ֗רַע וּתְאֵנָ֤ה וְגֶ֙פֶן֙ וְרִמּ֔וֹן וּמַ֥יִם אַ֖יִן לִשְׁתּֽוֹת׃
+TOK: 0:וְלָמָ֤ה 1:הֶֽעֱלִיתֻ֙נוּ֙ 2:מִמִּצְרַ֔יִם 3:לְהָבִ֣יא 4:אֹתָ֔נוּ 5:אֶל־ 6:הַמָּק֥וֹם 7:הָרָ֖ע 8:הַזֶּ֑ה 9:לֹ֣א׀ 10:מְק֣וֹם 11:זֶ֗רַע 12:וּתְאֵנָ֤ה 13:וְגֶ֙פֶן֙ 14:וְרִמּ֔וֹן 15:וּמַ֥יִם 16:אַ֖יִן 17:לִשְׁתּֽוֹת׃
+EN: Why have you led us#0 up out of#0 Egypt to#0 bring us#1 to#1 this wretched place#0? It is#0 not a place#1 of#1 grain, figs, vines, or pomegranates—and there is#1 no water to#2 drink!”
+g 0 = Why
+g 1 = have you led us up
+g 2 = out of Egypt
+g 3 = to#0 bring
+g 4 = us#1
+g 5 = to#1
+g 6 = place#0
+g 7 = wretched
+g 8 = this
+g 9 = not
+g 10 = a place
+g 11 = of#1 grain
+g 12 = figs
+g 13 = vines
+g 14 = or pomegranates
+g 15 = and + water
+g 16 = there is no
+g 17 = to#2 drink
+t It is = Supplied subject and copula for the first nominal clause.
+
+@ 20:6
+HE: וַיָּבֹא֩ מֹשֶׁ֨ה וְאַהֲרֹ֜ן מִפְּנֵ֣י הַקָּהָ֗ל אֶל־פֶּ֙תַח֙ אֹ֣הֶל מוֹעֵ֔ד וַֽיִּפְּל֖וּ עַל־פְּנֵיהֶ֑ם וַיֵּרָ֥א כְבוֹד־יְהוָ֖ה אֲלֵיהֶֽם׃
+TOK: 0:וַיָּבֹא֩ 1:מֹשֶׁ֨ה 2:וְאַהֲרֹ֜ן 3:מִפְּנֵ֣י 4:הַקָּהָ֗ל 5:אֶל־ 6:פֶּ֙תַח֙ 7:אֹ֣הֶל 8:מוֹעֵ֔ד 9:וַֽיִּפְּל֖וּ 10:עַל־ 11:פְּנֵיהֶ֑ם 12:וַיֵּרָ֥א 13:כְבוֹד־ 14:יְהוָ֖ה 15:אֲלֵיהֶֽם׃
+EN: Then Moses and#0 Aaron went from the#0 presence of#0 the#1 assembly to#0 the#2 entrance to#1 the#3 Tent of#1 Meeting. They fell facedown, and#1 the#4 glory of#2 the#5 LORD appeared to#2 them.
+g 0 = Then + went
+g 1 = Moses
+g 2 = and#0 Aaron
+g 3 = from the presence
+g 4 = of#0 the assembly
+g 5 = to#0
+g 6 = the#2 entrance
+g 7 = to#1 the Tent
+g 8 = of#1 Meeting
+g 9 = They fell
+g 10 11 = facedown
+g 12 = and#1 + appeared
+g 13 = the#4 glory
+g 14 = of#2 the LORD
+g 15 = to#2 them
+
+@ 20:7
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: And the LORD said to Moses,
+g 0 = And + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit after said.
+
+@ 20:8
+HE: קַ֣ח אֶת־הַמַּטֶּ֗ה וְהַקְהֵ֤ל אֶת־הָעֵדָה֙ אַתָּה֙ וְאַהֲרֹ֣ן אָחִ֔יךָ וְדִבַּרְתֶּ֧ם אֶל־הַסֶּ֛לַע לְעֵינֵיהֶ֖ם וְנָתַ֣ן מֵימָ֑יו וְהוֹצֵאתָ֨ לָהֶ֥ם מַ֙יִם֙ מִן־הַסֶּ֔לַע וְהִשְׁקִיתָ֥ אֶת־הָעֵדָ֖ה וְאֶת־בְּעִירָֽם׃
+TOK: 0:קַ֣ח 1:אֶת־ 2:הַמַּטֶּ֗ה 3:וְהַקְהֵ֤ל 4:אֶת־ 5:הָעֵדָה֙ 6:אַתָּה֙ 7:וְאַהֲרֹ֣ן 8:אָחִ֔יךָ 9:וְדִבַּרְתֶּ֧ם 10:אֶל־ 11:הַסֶּ֛לַע 12:לְעֵינֵיהֶ֖ם 13:וְנָתַ֣ן 14:מֵימָ֑יו 15:וְהוֹצֵאתָ֨ 16:לָהֶ֥ם 17:מַ֙יִם֙ 18:מִן־ 19:הַסֶּ֔לַע 20:וְהִשְׁקִיתָ֥ 21:אֶת־ 22:הָעֵדָ֖ה 23:וְאֶת־ 24:בְּעִירָֽם׃
+EN: “Take the#0 staff and#0 assemble the#1 congregation#0. You#0 and#1 your brother Aaron are to#0 speak to#1 the#2 rock#0 while they watch, and#2 it will#0 pour out#0 its water#0. You#1 will#1 bring out#1 water#1 from the#3 rock#1 and#3 provide drink for the#4 congregation#1 and#4 their livestock.”
+g 0 = Take
+g 2 = the#0 staff
+g 3 = and#0 assemble
+g 5 = the#1 congregation
+g 6 = You#0
+g 7 = and#1 + Aaron
+g 8 = your brother
+g 9 = are to speak
+g 10 = to#1
+g 11 = the#2 rock
+g 12 = while they watch
+g 13 = and#2 it will pour out
+g 14 = its water
+g 15 = You#1 will bring out
+g 17 = water#1
+g 18 = from
+g 19 = the#3 rock
+g 20 = and#3 provide drink for
+g 22 = the#4 congregation
+g 23 = and#4
+g 24 = their livestock
+s 1 4 21 = The object marker has no English counterpart.
+s 16 = BSB gives the beneficiaries explicitly with the following drinking action.
+
+@ 20:9
+HE: וַיִּקַּ֥ח מֹשֶׁ֛ה אֶת־הַמַּטֶּ֖ה מִלִּפְנֵ֣י יְהוָ֑ה כַּאֲשֶׁ֖ר צִוָּֽהוּ׃
+TOK: 0:וַיִּקַּ֥ח 1:מֹשֶׁ֛ה 2:אֶת־ 3:הַמַּטֶּ֖ה 4:מִלִּפְנֵ֣י 5:יְהוָ֑ה 6:כַּאֲשֶׁ֖ר 7:צִוָּֽהוּ׃
+EN: So Moses took the#0 staff from the#1 LORD’s presence, just as he had been commanded.
+g 0 = So + took
+g 1 = Moses
+g 3 = the#0 staff
+g 4 = from + presence
+g 5 = the#1 LORD’s
+g 6 = just as
+g 7 = he had been commanded
+s 2 = The object marker has no English counterpart.
+
+@ 20:10
+HE: וַיַּקְהִ֜לוּ מֹשֶׁ֧ה וְאַהֲרֹ֛ן אֶת־הַקָּהָ֖ל אֶל־פְּנֵ֣י הַסָּ֑לַע וַיֹּ֣אמֶר לָהֶ֗ם שִׁמְעוּ־נָא֙ הַמֹּרִ֔ים הֲמִן־הַסֶּ֣לַע הַזֶּ֔ה נוֹצִ֥יא לָכֶ֖ם מָֽיִם׃
+TOK: 0:וַיַּקְהִ֜לוּ 1:מֹשֶׁ֧ה 2:וְאַהֲרֹ֛ן 3:אֶת־ 4:הַקָּהָ֖ל 5:אֶל־ 6:פְּנֵ֣י 7:הַסָּ֑לַע 8:וַיֹּ֣אמֶר 9:לָהֶ֗ם 10:שִׁמְעוּ־ 11:נָא֙ 12:הַמֹּרִ֔ים 13:הֲמִן־ 14:הַסֶּ֣לַע 15:הַזֶּ֔ה 16:נוֹצִ֥יא 17:לָכֶ֖ם 18:מָֽיִם׃
+EN: Then Moses#0 and#0 Aaron gathered the#0 assembly in front of#0 the#1 rock#0, and#1 Moses#1 said to them, “Listen now, you#0 rebels, must we bring you#1 water out of#1 this rock#1?”
+g 0 = Then + gathered
+g 1 = Moses#0
+g 2 = and#0 Aaron
+g 4 = the#0 assembly
+g 5 = in
+g 6 = front
+g 7 = of#0 the rock
+g 8 = and#1 + said
+g 9 = to them
+g 10 = Listen
+g 11 = now
+g 12 = you#0 rebels
+g 13 = of#1
+g 14 = rock#1
+g 15 = this
+g 16 = must we bring + out
+g 17 = you#1
+g 18 = water
+s 3 = The object marker has no English counterpart.
+t Moses#1 = English names the speaker represented by the finite verb ending.
+
+@ 20:11
+HE: וַיָּ֨רֶם מֹשֶׁ֜ה אֶת־יָד֗וֹ וַיַּ֧ךְ אֶת־הַסֶּ֛לַע בְּמַטֵּ֖הוּ פַּעֲמָ֑יִם וַיֵּצְאוּ֙ מַ֣יִם רַבִּ֔ים וַתֵּ֥שְׁתְּ הָעֵדָ֖ה וּבְעִירָֽם׃
+TOK: 0:וַיָּ֨רֶם 1:מֹשֶׁ֜ה 2:אֶת־ 3:יָד֗וֹ 4:וַיַּ֧ךְ 5:אֶת־ 6:הַסֶּ֛לַע 7:בְּמַטֵּ֖הוּ 8:פַּעֲמָ֑יִם 9:וַיֵּצְאוּ֙ 10:מַ֣יִם 11:רַבִּ֔ים 12:וַתֵּ֥שְׁתְּ 13:הָעֵדָ֖ה 14:וּבְעִירָֽם׃
+EN: Then Moses raised his#0 hand and#0 struck the#0 rock twice with his#1 staff, so that a great amount of water gushed out, and#1 the#1 congregation and#2 their livestock were able to drink.
+g 0 = Then + raised
+g 1 = Moses
+g 3 = his#0 hand
+g 4 = and#0 struck
+g 6 = the#0 rock
+g 7 = with his staff
+g 8 = twice
+g 9 = so that + gushed out
+g 10 = water
+g 11 = a great amount of
+g 12 = and#1 + were able to drink
+g 13 = the#1 congregation
+g 14 = and#2 their livestock
+s 2 5 = The object marker has no English counterpart.
+
+@ 20:12
+HE: וַיֹּ֣אמֶר יְהוָה֮ אֶל־מֹשֶׁ֣ה וְאֶֽל־אַהֲרֹן֒ יַ֚עַן לֹא־הֶאֱמַנְתֶּ֣ם בִּ֔י לְהַ֨קְדִּישֵׁ֔נִי לְעֵינֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל לָכֵ֗ן לֹ֤א תָבִ֙יאוּ֙ אֶת־הַקָּהָ֣ל הַזֶּ֔ה אֶל־הָאָ֖רֶץ אֲשֶׁר־נָתַ֥תִּי לָהֶֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:יְהוָה֮ 2:אֶל־ 3:מֹשֶׁ֣ה 4:וְאֶֽל־ 5:אַהֲרֹן֒ 6:יַ֚עַן 7:לֹא־ 8:הֶאֱמַנְתֶּ֣ם 9:בִּ֔י 10:לְהַ֨קְדִּישֵׁ֔נִי 11:לְעֵינֵ֖י 12:בְּנֵ֣י 13:יִשְׂרָאֵ֑ל 14:לָכֵ֗ן 15:לֹ֤א 16:תָבִ֙יאוּ֙ 17:אֶת־ 18:הַקָּהָ֣ל 19:הַזֶּ֔ה 20:אֶל־ 21:הָאָ֖רֶץ 22:אֲשֶׁר־ 23:נָתַ֥תִּי 24:לָהֶֽם׃
+EN: But the#0 LORD said to#0 Moses and Aaron, “Because you#0 did not#0 trust Me to#1 show My holiness in the#1 sight of the#2 Israelites, you#1 will not#1 bring this assembly into the#3 land that I have given them.”
+g 0 = But + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = and
+g 5 = Aaron
+g 6 = Because
+g 7 = not#0
+g 8 = you#0 did + trust
+g 9 = Me
+g 10 = to#1 show My holiness
+g 11 = in the sight
+g 12 13 = of the Israelites
+g 15 = not#1
+g 16 = you#1 will + bring
+g 18 = assembly
+g 19 = this
+g 20 = into
+g 21 = the#3 land
+g 22 = that
+g 23 = I have given
+g 24 = them
+s 14 = BSB expresses the consequence without repeating therefore.
+s 17 = The object marker has no English counterpart.
+
+@ 20:13
+HE: הֵ֚מָּה מֵ֣י מְרִיבָ֔ה אֲשֶׁר־רָב֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל אֶת־יְהוָ֑ה וַיִּקָּדֵ֖שׁ בָּֽם׃
+TOK: 0:הֵ֚מָּה 1:מֵ֣י 2:מְרִיבָ֔ה 3:אֲשֶׁר־ 4:רָב֥וּ 5:בְנֵֽי־ 6:יִשְׂרָאֵ֖ל 7:אֶת־ 8:יְהוָ֑ה 9:וַיִּקָּדֵ֖שׁ 10:בָּֽם׃
+EN: These were the#0 waters of Meribah, where the#1 Israelites quarreled with the#2 LORD, and He showed His holiness among them.
+g 0 = These
+g 1 = the#0 waters
+g 2 = of Meribah
+g 3 = where
+g 4 = quarreled
+g 5 6 = the#1 Israelites
+g 7 = with
+g 8 = the#2 LORD
+g 9 = and He showed His holiness
+g 10 = among them
+t were = Supplied copula where the independent pronoun renders These.
+
+@ 20:14
+HE: וַיִּשְׁלַ֨ח מֹשֶׁ֧ה מַלְאָכִ֛ים מִקָּדֵ֖שׁ אֶל־מֶ֣לֶךְ אֱד֑וֹם כֹּ֤ה אָמַר֙ אָחִ֣יךָ יִשְׂרָאֵ֔ל אַתָּ֣ה יָדַ֔עְתָּ אֵ֥ת כָּל־הַתְּלָאָ֖ה אֲשֶׁ֥ר מְצָאָֽתְנוּ׃
+TOK: 0:וַיִּשְׁלַ֨ח 1:מֹשֶׁ֧ה 2:מַלְאָכִ֛ים 3:מִקָּדֵ֖שׁ 4:אֶל־ 5:מֶ֣לֶךְ 6:אֱד֑וֹם 7:כֹּ֤ה 8:אָמַר֙ 9:אָחִ֣יךָ 10:יִשְׂרָאֵ֔ל 11:אַתָּ֣ה 12:יָדַ֔עְתָּ 13:אֵ֥ת 14:כָּל־ 15:הַתְּלָאָ֖ה 16:אֲשֶׁ֥ר 17:מְצָאָֽתְנוּ׃
+EN: From Kadesh, Moses sent messengers to tell the#0 king of Edom, “This is what your brother Israel says: You know all the#1 hardship that has befallen us,
+g 0 = sent
+g 1 = Moses
+g 2 = messengers
+g 3 = From Kadesh
+g 4 = to
+g 5 = the#0 king
+g 6 = of Edom
+g 7 = This is what
+g 8 = says
+g 9 = your brother
+g 10 = Israel
+g 11 = You
+g 12 = know
+g 14 = all
+g 15 = the#1 hardship
+g 16 = that
+g 17 = has befallen us
+s 13 = The object marker has no English counterpart.
+t tell = English states the purpose of sending the messengers.
+
+@ 20:15
+HE: וַיֵּרְד֤וּ אֲבֹתֵ֙ינוּ֙ מִצְרַ֔יְמָה וַנֵּ֥שֶׁב בְּמִצְרַ֖יִם יָמִ֣ים רַבִּ֑ים וַיָּרֵ֥עוּ לָ֛נוּ מִצְרַ֖יִם וְלַאֲבֹתֵֽינוּ׃
+TOK: 0:וַיֵּרְד֤וּ 1:אֲבֹתֵ֙ינוּ֙ 2:מִצְרַ֔יְמָה 3:וַנֵּ֥שֶׁב 4:בְּמִצְרַ֖יִם 5:יָמִ֣ים 6:רַבִּ֑ים 7:וַיָּרֵ֥עוּ 8:לָ֛נוּ 9:מִצְרַ֖יִם 10:וְלַאֲבֹתֵֽינוּ׃
+EN: how our#0 fathers#0 went down to Egypt, where we lived many years. The Egyptians mistreated us and our#1 fathers#1,
+g 0 = how + went down
+g 1 = our#0 fathers
+g 2 = to Egypt
+g 3 = we lived
+g 4 = where // BSB resumes Egypt using a locative relative.
+g 5 = years
+g 6 = many
+g 7 = mistreated
+g 8 = us
+g 9 = The Egyptians
+g 10 = and our fathers
+
+@ 20:16
+HE: וַנִּצְעַ֤ק אֶל־יְהוָה֙ וַיִּשְׁמַ֣ע קֹלֵ֔נוּ וַיִּשְׁלַ֣ח מַלְאָ֔ךְ וַיֹּצִאֵ֖נוּ מִמִּצְרָ֑יִם וְהִנֵּה֙ אֲנַ֣חְנוּ בְקָדֵ֔שׁ עִ֖יר קְצֵ֥ה גְבוּלֶֽךָ׃
+TOK: 0:וַנִּצְעַ֤ק 1:אֶל־ 2:יְהוָה֙ 3:וַיִּשְׁמַ֣ע 4:קֹלֵ֔נוּ 5:וַיִּשְׁלַ֣ח 6:מַלְאָ֔ךְ 7:וַיֹּצִאֵ֖נוּ 8:מִמִּצְרָ֑יִם 9:וְהִנֵּה֙ 10:אֲנַ֣חְנוּ 11:בְקָדֵ֔שׁ 12:עִ֖יר 13:קְצֵ֥ה 14:גְבוּלֶֽךָ׃
+EN: and#0 when we#0 cried out#0 to the#0 LORD, He heard our voice, sent an angel, and#1 brought us out#1 of#0 Egypt.  Now look, we#1 are in Kadesh, a city on the#1 edge of#1 your territory.
+g 0 = and#0 when we cried out
+g 1 = to
+g 2 = the#0 LORD
+g 3 = He heard
+g 4 = our voice
+g 5 = sent
+g 6 = an angel
+g 7 = and#1 brought us out
+g 8 = of#0 Egypt
+g 9 = Now look
+g 10 = we#1
+g 11 = in Kadesh
+g 12 = a city
+g 13 = on the edge
+g 14 = of#1 your territory
+t are = Supplied copula in the location clause.
+
+@ 20:17
+HE: נַעְבְּרָה־נָּ֣א בְאַרְצֶ֗ךָ לֹ֤א נַעֲבֹר֙ בְּשָׂדֶ֣ה וּבְכֶ֔רֶם וְלֹ֥א נִשְׁתֶּ֖ה מֵ֣י בְאֵ֑ר דֶּ֧רֶךְ הַמֶּ֣לֶךְ נֵלֵ֗ךְ לֹ֤א נִטֶּה֙ יָמִ֣ין וּשְׂמֹ֔אול עַ֥ד אֲשֶֽׁר־נַעֲבֹ֖ר גְּבוּלֶֽךָ׃
+TOK: 0:נַעְבְּרָה־ 1:נָּ֣א 2:בְאַרְצֶ֗ךָ 3:לֹ֤א 4:נַעֲבֹר֙ 5:בְּשָׂדֶ֣ה 6:וּבְכֶ֔רֶם 7:וְלֹ֥א 8:נִשְׁתֶּ֖ה 9:מֵ֣י 10:בְאֵ֑ר 11:דֶּ֧רֶךְ 12:הַמֶּ֣לֶךְ 13:נֵלֵ֗ךְ 14:לֹ֤א 15:נִטֶּה֙ 16:יָמִ֣ין 17:וּשְׂמֹ֔אול 18:עַ֥ד 19:אֲשֶֽׁר־ 20:נַעֲבֹ֖ר 21:גְּבוּלֶֽךָ׃
+EN: Please let us pass through#0 your#0 land. We#0 will#0 not#0 cut through#1 any#0 field or#0 vineyard, or#1 drink water from any#1 well. We#1 will#1 stay on the#0 King’s Highway; we#0 will#2 not#1 turn to#0 the#1 right or#2 to#1 the#2 left until we#1 have passed through#2 your#1 territory.”
+g 0 = let us pass
+g 1 = Please
+g 2 = through#0 your land
+g 3 = not#0
+g 4 = We#0 will + cut through
+g 5 = field
+g 6 = or#0 vineyard
+g 7 = or#1
+g 8 = drink
+g 9 = water
+g 10 = from + well
+g 11 = Highway
+g 12 = the#0 King’s
+g 13 = We#1 will stay on
+g 14 = not#1
+g 15 = we#0 will + turn
+g 16 = to#0 the right
+g 17 = or#2 to the left
+g 18 19 = until
+g 20 = we#1 have passed through
+g 21 = your#1 territory
+t any#0 = English supplies the indefinite quantifier before field.
+t any#1 = English supplies the indefinite quantifier before well.
+
+@ 20:18
+HE: וַיֹּ֤אמֶר אֵלָיו֙ אֱד֔וֹם לֹ֥א תַעֲבֹ֖ר בִּ֑י פֶּן־בַּחֶ֖רֶב אֵצֵ֥א לִקְרָאתֶֽךָ׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֵלָיו֙ 2:אֱד֔וֹם 3:לֹ֥א 4:תַעֲבֹ֖ר 5:בִּ֑י 6:פֶּן־ 7:בַּחֶ֖רֶב 8:אֵצֵ֥א 9:לִקְרָאתֶֽךָ׃
+EN: But Edom answered, “You may not travel through our land, or we will come out and confront you with the sword.”
+g 0 = But + answered
+g 2 = Edom
+g 3 = not
+g 4 = You may + travel
+g 5 = through our land
+g 6 = or
+g 7 = with the sword
+g 8 = we will come out
+g 9 = and confront you
+s 1 = English leaves the addressee implicit after answered.
+
+@ 20:19
+HE: וַיֹּאמְר֨וּ אֵלָ֥יו בְּנֵֽי־יִשְׂרָאֵל֘ בַּֽמְסִלָּ֣ה נַעֲלֶה֒ וְאִם־מֵימֶ֤יךָ נִשְׁתֶּה֙ אֲנִ֣י וּמִקְנַ֔י וְנָתַתִּ֖י מִכְרָ֑ם רַ֥ק אֵין־דָּבָ֖ר בְּרַגְלַ֥י אֶֽעֱבֹֽרָה׃
+TOK: 0:וַיֹּאמְר֨וּ 1:אֵלָ֥יו 2:בְּנֵֽי־ 3:יִשְׂרָאֵל֘ 4:בַּֽמְסִלָּ֣ה 5:נַעֲלֶה֒ 6:וְאִם־ 7:מֵימֶ֤יךָ 8:נִשְׁתֶּה֙ 9:אֲנִ֣י 10:וּמִקְנַ֔י 11:וְנָתַתִּ֖י 12:מִכְרָ֑ם 13:רַ֥ק 14:אֵין־ 15:דָּבָ֖ר 16:בְּרַגְלַ֥י 17:אֶֽעֱבֹֽרָה׃
+EN: “We will#0 stay on#0 the#0 main road,” the#1 Israelites replied, “and if we#0 or our herds drink your water, we#1 will#1 pay for it. There will#2 be no problem; only let us pass through on#1 foot.”
+g 0 = replied
+g 2 3 = the#1 Israelites
+g 4 = on#0 the main road
+g 5 = We will stay
+g 6 = and if
+g 7 = your water
+g 8 = drink
+g 9 = we#0
+g 10 = or our herds
+g 11 = we#1 will pay
+g 12 = for it
+g 13 = only
+g 14 = There will be no
+g 15 = problem
+g 16 = on#1 foot
+g 17 = let us pass through
+s 1 = English leaves the addressee implicit after replied.
+
+@ 20:20
+HE: וַיֹּ֖אמֶר לֹ֣א תַעֲבֹ֑ר וַיֵּצֵ֤א אֱדוֹם֙ לִקְרָאת֔וֹ בְּעַ֥ם כָּבֵ֖ד וּבְיָ֥ד חֲזָקָֽה׃
+TOK: 0:וַיֹּ֖אמֶר 1:לֹ֣א 2:תַעֲבֹ֑ר 3:וַיֵּצֵ֤א 4:אֱדוֹם֙ 5:לִקְרָאת֔וֹ 6:בְּעַ֥ם 7:כָּבֵ֖ד 8:וּבְיָ֥ד 9:חֲזָקָֽה׃
+EN: But Edom insisted, “You may not pass through.” And they came out to confront the Israelites with a#0 large army and a#1 strong hand.
+g 0 = But + insisted
+g 1 = not
+g 2 = You may + pass through
+g 3 = And they came out
+g 4 = Edom
+g 5 = to confront
+g 6 = with + army
+g 7 = a#0 large
+g 8 = and + hand
+g 9 = a#1 strong
+t the Israelites = English names the group represented by the singular collective suffix.
+
+@ 20:21
+HE: וַיְמָאֵ֣ן׀ אֱד֗וֹם נְתֹן֙ אֶת־יִשְׂרָאֵ֔ל עֲבֹ֖ר בִּגְבֻל֑וֹ וַיֵּ֥ט יִשְׂרָאֵ֖ל מֵעָלָֽיו׃
+TOK: 0:וַיְמָאֵ֣ן׀ 1:אֱד֗וֹם 2:נְתֹן֙ 3:אֶת־ 4:יִשְׂרָאֵ֔ל 5:עֲבֹ֖ר 6:בִּגְבֻל֑וֹ 7:וַיֵּ֥ט 8:יִשְׂרָאֵ֖ל 9:מֵעָלָֽיו׃
+EN: So Edom refused to#0 allow Israel#0 to#1 pass through their territory, and Israel#1 turned away from them.
+g 0 = So + refused
+g 1 = Edom
+g 2 = to#0 allow
+g 4 = Israel#0
+g 5 = to#1 pass
+g 6 = through their territory
+g 7 = and + turned away
+g 8 = Israel#1
+g 9 = from them
+s 3 = The object marker has no English counterpart.
+
+@ 20:22
+HE: וַיִּסְע֖וּ מִקָּדֵ֑שׁ וַיָּבֹ֧אוּ בְנֵֽי־יִשְׂרָאֵ֛ל כָּל־הָעֵדָ֖ה הֹ֥ר הָהָֽר׃
+TOK: 0:וַיִּסְע֖וּ 1:מִקָּדֵ֑שׁ 2:וַיָּבֹ֧אוּ 3:בְנֵֽי־ 4:יִשְׂרָאֵ֛ל 5:כָּל־ 6:הָעֵדָ֖ה 7:הֹ֥ר 8:הָהָֽר׃
+EN: After they had set out from Kadesh, the whole congregation of Israel came to Mount Hor.
+g 0 = After they had set out
+g 1 = from Kadesh
+g 2 = came to
+g 4 = of Israel
+g 5 = the whole
+g 6 = congregation
+g 7 = Hor
+g 8 = Mount
+s 3 = BSB renders the designation of the people simply as Israel.
+
+@ 20:23
+HE: וַיֹּ֧אמֶר יְהוָ֛ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן בְּהֹ֣ר הָהָ֑ר עַל־גְּב֥וּל אֶֽרֶץ־אֱד֖וֹם לֵאמֹֽר׃
+TOK: 0:וַיֹּ֧אמֶר 1:יְהוָ֛ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:וְאֶֽל־ 5:אַהֲרֹ֖ן 6:בְּהֹ֣ר 7:הָהָ֑ר 8:עַל־ 9:גְּב֥וּל 10:אֶֽרֶץ־ 11:אֱד֖וֹם 12:לֵאמֹֽר׃
+EN: And at Mount Hor, near the#0 border of#0 the#1 land of#1 Edom, the#2 LORD said to Moses and Aaron,
+g 0 = And + said
+g 1 = the#2 LORD
+g 2 = to
+g 3 = Moses
+g 4 = and
+g 5 = Aaron
+g 6 = at + Hor
+g 7 = Mount
+g 8 = near
+g 9 = the#0 border
+g 10 = of#0 the land
+g 11 = of#1 Edom
+s 12 = The speech formula is implicit after said.
+
+@ 20:24
+HE: יֵאָסֵ֤ף אַהֲרֹן֙ אֶל־עַמָּ֔יו כִּ֣י לֹ֤א יָבֹא֙ אֶל־הָאָ֔רֶץ אֲשֶׁ֥ר נָתַ֖תִּי לִבְנֵ֣י יִשְׂרָאֵ֑ל עַ֛ל אֲשֶׁר־מְרִיתֶ֥ם אֶת־פִּ֖י לְמֵ֥י מְרִיבָֽה׃
+TOK: 0:יֵאָסֵ֤ף 1:אַהֲרֹן֙ 2:אֶל־ 3:עַמָּ֔יו 4:כִּ֣י 5:לֹ֤א 6:יָבֹא֙ 7:אֶל־ 8:הָאָ֔רֶץ 9:אֲשֶׁ֥ר 10:נָתַ֖תִּי 11:לִבְנֵ֣י 12:יִשְׂרָאֵ֑ל 13:עַ֛ל 14:אֲשֶׁר־ 15:מְרִיתֶ֥ם 16:אֶת־ 17:פִּ֖י 18:לְמֵ֥י 19:מְרִיבָֽה׃
+EN: “Aaron will#0 be gathered to his people; he will#1 not enter the#0 land that I have given the#1 Israelites, because both of#0 you rebelled against My command at the#2 waters of#1 Meribah.
+g 0 = will#0 be gathered
+g 1 = Aaron
+g 2 = to
+g 3 = his people
+g 5 = not
+g 6 = he will + enter
+g 8 = the#0 land
+g 9 = that
+g 10 = I have given
+g 11 12 = the#1 Israelites
+g 13 14 = because
+g 15 = both of you rebelled
+g 17 = against My command
+g 18 = at the waters
+g 19 = of#1 Meribah
+s 4 = English leaves the explanatory connector implicit at the semicolon.
+s 7 = English enter takes the land directly as its object.
+s 16 = The object marker has no English counterpart.
+
+@ 20:25
+HE: קַ֚ח אֶֽת־אַהֲרֹ֔ן וְאֶת־אֶלְעָזָ֖ר בְּנ֑וֹ וְהַ֥עַל אֹתָ֖ם הֹ֥ר הָהָֽר׃
+TOK: 0:קַ֚ח 1:אֶֽת־ 2:אַהֲרֹ֔ן 3:וְאֶת־ 4:אֶלְעָזָ֖ר 5:בְּנ֑וֹ 6:וְהַ֥עַל 7:אֹתָ֖ם 8:הֹ֥ר 9:הָהָֽר׃
+EN: Take Aaron and#0 his son Eleazar and#1 bring them up Mount Hor.
+g 0 = Take
+g 2 = Aaron
+g 3 = and#0
+g 4 = Eleazar
+g 5 = his son
+g 6 = and#1 bring + up
+g 7 = them
+g 8 = Hor
+g 9 = Mount
+s 1 = The object marker has no English counterpart.
+
+@ 20:26
+HE: וְהַפְשֵׁ֤ט אֶֽת־אַהֲרֹן֙ אֶת־בְּגָדָ֔יו וְהִלְבַּשְׁתָּ֖ם אֶת־אֶלְעָזָ֣ר בְּנ֑וֹ וְאַהֲרֹ֥ן יֵאָסֵ֖ף וּמֵ֥ת שָֽׁם׃
+TOK: 0:וְהַפְשֵׁ֤ט 1:אֶֽת־ 2:אַהֲרֹן֙ 3:אֶת־ 4:בְּגָדָ֔יו 5:וְהִלְבַּשְׁתָּ֖ם 6:אֶת־ 7:אֶלְעָזָ֣ר 8:בְּנ֑וֹ 9:וְאַהֲרֹ֥ן 10:יֵאָסֵ֖ף 11:וּמֵ֥ת 12:שָֽׁם׃
+EN: Remove Aaron’s priestly garments and#0 put them on his#0 son Eleazar. Aaron will#0 be gathered to his#1 people and#1 will#1 die there.”
+g 0 = Remove
+g 2 = Aaron’s
+g 4 = garments
+g 5 = and#0 put them on
+g 7 = Eleazar
+g 8 = his#0 son
+g 9 = Aaron
+g 10 = will#0 be gathered
+g 11 = and#1 will die
+g 12 = there
+s 1 3 6 = The object marker has no English counterpart.
+t priestly = English specifies the known garments by their use.
+t to his people = English resumes the gathering phrase spoken in verse 24.
+
+@ 20:27
+HE: וַיַּ֣עַשׂ מֹשֶׁ֔ה כַּאֲשֶׁ֖ר צִוָּ֣ה יְהוָ֑ה וַֽיַּעֲלוּ֙ אֶל־הֹ֣ר הָהָ֔ר לְעֵינֵ֖י כָּל־הָעֵדָֽה׃
+TOK: 0:וַיַּ֣עַשׂ 1:מֹשֶׁ֔ה 2:כַּאֲשֶׁ֖ר 3:צִוָּ֣ה 4:יְהוָ֑ה 5:וַֽיַּעֲלוּ֙ 6:אֶל־ 7:הֹ֣ר 8:הָהָ֔ר 9:לְעֵינֵ֖י 10:כָּל־ 11:הָעֵדָֽה׃
+EN: So Moses did as the#0 LORD had commanded, and they climbed Mount Hor in the#1 sight of the#2 whole congregation.
+g 0 = So + did
+g 1 = Moses
+g 2 = as
+g 3 = had commanded
+g 4 = the#0 LORD
+g 5 = and they climbed
+g 7 = Hor
+g 8 = Mount
+g 9 = in the sight
+g 10 = the#2 whole
+g 11 = of + congregation
+s 6 = English climb takes the mountain directly as its object.
+
+@ 20:28
+HE: וַיַּפְשֵׁט֩ מֹשֶׁ֨ה אֶֽת־אַהֲרֹ֜ן אֶת־בְּגָדָ֗יו וַיַּלְבֵּ֤שׁ אֹתָם֙ אֶת־אֶלְעָזָ֣ר בְּנ֔וֹ וַיָּ֧מָת אַהֲרֹ֛ן שָׁ֖ם בְּרֹ֣אשׁ הָהָ֑ר וַיֵּ֧רֶד מֹשֶׁ֛ה וְאֶלְעָזָ֖ר מִן־הָהָֽר׃
+TOK: 0:וַיַּפְשֵׁט֩ 1:מֹשֶׁ֨ה 2:אֶֽת־ 3:אַהֲרֹ֜ן 4:אֶת־ 5:בְּגָדָ֗יו 6:וַיַּלְבֵּ֤שׁ 7:אֹתָם֙ 8:אֶת־ 9:אֶלְעָזָ֣ר 10:בְּנ֔וֹ 11:וַיָּ֧מָת 12:אַהֲרֹ֛ן 13:שָׁ֖ם 14:בְּרֹ֣אשׁ 15:הָהָ֑ר 16:וַיֵּ֧רֶד 17:מֹשֶׁ֛ה 18:וְאֶלְעָזָ֖ר 19:מִן־ 20:הָהָֽר׃
+EN: After Moses#0 had removed Aaron’s garments and#0 put them on#0 his son Eleazar#0, Aaron died there on#1 top of the#0 mountain#0. Then Moses#1 and#1 Eleazar#1 came down from the#1 mountain#1.
+g 0 = After + had removed
+g 1 = Moses#0
+g 3 = Aaron’s
+g 5 = garments
+g 6 = and#0 put + on#0
+g 7 = them
+g 9 = Eleazar#0
+g 10 = his son
+g 11 = died
+g 12 = Aaron
+g 13 = there
+g 14 = on#1 top
+g 15 = of the mountain
+g 16 = Then + came down
+g 17 = Moses#1
+g 18 = and#1 Eleazar
+g 19 = from
+g 20 = the#1 mountain
+s 2 4 8 = The object marker has no English counterpart.
+
+@ 20:29
+HE: וַיִּרְאוּ֙ כָּל־הָ֣עֵדָ֔ה כִּ֥י גָוַ֖ע אַהֲרֹ֑ן וַיִּבְכּ֤וּ אֶֽת־אַהֲרֹן֙ שְׁלֹשִׁ֣ים י֔וֹם כֹּ֖ל בֵּ֥ית יִשְׂרָאֵֽל׃
+TOK: 0:וַיִּרְאוּ֙ 1:כָּל־ 2:הָ֣עֵדָ֔ה 3:כִּ֥י 4:גָוַ֖ע 5:אַהֲרֹ֑ן 6:וַיִּבְכּ֤וּ 7:אֶֽת־ 8:אַהֲרֹן֙ 9:שְׁלֹשִׁ֣ים 10:י֔וֹם 11:כֹּ֖ל 12:בֵּ֥ית 13:יִשְׂרָאֵֽל׃
+EN: When the#0 whole congregation saw that Aaron had died, the#1 entire house of Israel mourned for him thirty days.
+g 0 = When + saw
+g 1 = the#0 whole
+g 2 = congregation
+g 3 = that
+g 4 = had died
+g 5 = Aaron
+g 6 = mourned for
+g 8 = him
+g 9 = thirty
+g 10 = days
+g 11 = the#1 entire
+g 12 = house
+g 13 = of Israel
+s 7 = The object marker has no English counterpart.

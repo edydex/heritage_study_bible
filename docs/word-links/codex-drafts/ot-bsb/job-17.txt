@@ -1,0 +1,214 @@
+# Old Testament BSB review: Job 17
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 17:1
+HE: רוּחִ֣י חֻ֭בָּלָה יָמַ֥י נִזְעָ֗כוּ קְבָרִ֥ים לִֽי׃
+TOK: 0:רוּחִ֣י 1:חֻ֭בָּלָה 2:יָמַ֥י 3:נִזְעָ֗כוּ 4:קְבָרִ֥ים 5:לִֽי׃
+EN: “My spirit is broken; my days are extinguished; the grave awaits me.
+g 0 = My spirit
+g 1 = is broken
+g 2 = my days
+g 3 = are extinguished
+g 4 = the grave
+g 5 = awaits me
+
+@ 17:2
+HE: אִם־לֹ֣א הֲ֭תֻלִים עִמָּדִ֑י וּ֝בְהַמְּרוֹתָ֗ם תָּלַ֥ן עֵינִֽי׃
+TOK: 0:אִם־ 1:לֹ֣א 2:הֲ֭תֻלִים 3:עִמָּדִ֑י 4:וּ֝בְהַמְּרוֹתָ֗ם 5:תָּלַ֥ן 6:עֵינִֽי׃
+EN: Surely mockers surround me, and my eyes must gaze at their rebellion.
+g 2 = mockers
+g 3 = surround me
+g 4 = and + at their rebellion
+g 5 = must gaze
+g 6 = my eyes
+g 0 1 = Surely // The Hebrew conveys emphasis with a conditional negative formula.
+
+@ 17:3
+HE: שִֽׂימָה־נָּ֭א עַרְבֵ֣נִי עִמָּ֑ךְ מִֽי ה֝֗וּא לְיָדִ֥י יִתָּקֵֽעַ׃
+TOK: 0:שִֽׂימָה־ 1:נָּ֭א 2:עַרְבֵ֣נִי 3:עִמָּ֑ךְ 4:מִֽי 5:ה֝֗וּא 6:לְיָדִ֥י 7:יִתָּקֵֽעַ׃
+EN: Give me, I pray, the pledge You demand. Who else will be my guarantor?
+g 0 = Give
+g 1 = I pray
+g 2 = the pledge
+g 3 = You
+g 4 5 = Who
+g 6 7 = will be my guarantor // The Hebrew describes striking one's hand in pledge.
+t me = English makes the recipient of the request explicit.
+t demand = English interprets the relation of the pledge as a requirement.
+t else = English specifies that the question asks for another possible guarantor.
+
+@ 17:4
+HE: כִּֽי־לִ֭בָּם צָפַ֣נְתָּ מִשָּׂ֑כֶל עַל־כֵּ֝֗ן לֹ֣א תְרֹמֵֽם׃
+TOK: 0:כִּֽי־ 1:לִ֭בָּם 2:צָפַ֣נְתָּ 3:מִשָּׂ֑כֶל 4:עַל־ 5:כֵּ֝֗ן 6:לֹ֣א 7:תְרֹמֵֽם׃
+EN: You#0 have closed their minds to understanding; therefore You#1 will not exalt them.
+g 1 = their minds
+g 2 = You#0 have closed
+g 3 = to understanding
+g 4 5 = therefore
+g 6 7 = You#1 will not exalt them
+s 0 = English states the premise directly without its Hebrew connective.
+
+@ 17:5
+HE: לְ֭חֵלֶק יַגִּ֣יד רֵעִ֑ים וְעֵינֵ֖י בָנָ֣יו תִּכְלֶֽנָה׃
+TOK: 0:לְ֭חֵלֶק 1:יַגִּ֣יד 2:רֵעִ֑ים 3:וְעֵינֵ֖י 4:בָנָ֣יו 5:תִּכְלֶֽנָה׃
+EN: If a#0 man denounces his#0 friends for a#1 price, the eyes of his#1 children will fail.
+g 0 = for a price
+g 2 = his#0 friends
+g 3 = the eyes
+g 4 = of his children
+g 5 = will fail
+g 1 = a#0 man denounces
+t If = English presents the general case through a conditional.
+
+@ 17:6
+HE: וְֽ֭הִצִּגַנִי לִמְשֹׁ֣ל עַמִּ֑ים וְתֹ֖פֶתּ לְפָנִ֣ים אֶֽהְיֶֽה׃
+TOK: 0:וְֽ֭הִצִּגַנִי 1:לִמְשֹׁ֣ל 2:עַמִּ֑ים 3:וְתֹ֖פֶתּ 4:לְפָנִ֣ים 5:אֶֽהְיֶֽה׃
+EN: He has made me a#0 byword among the people, a#1 man in whose face they spit.
+g 0 = He has made me
+g 1 = a#0 byword
+g 2 = among the people
+g 3 = they spit
+g 4 = in whose face
+s 5 = English gives the new state as an effect of made me in the previous clause.
+t a#1 man = English adds a noun for the subsequent description of Job.
+
+@ 17:7
+HE: וַתֵּ֣כַהּ מִכַּ֣עַשׂ עֵינִ֑י וִֽיצֻרַ֖י כַּצֵּ֣ל כֻּלָּֽם׃
+TOK: 0:וַתֵּ֣כַהּ 1:מִכַּ֣עַשׂ 2:עֵינִ֑י 3:וִֽיצֻרַ֖י 4:כַּצֵּ֣ל 5:כֻּלָּֽם׃
+EN: My eyes have grown dim with grief, and my whole body is but a shadow.
+g 0 = have grown dim
+g 1 = with grief
+g 2 = My eyes
+g 3 = and my + body
+g 4 = a shadow
+g 5 = whole
+t is = English supplies the finite copula for the comparison.
+t but = English explicitly limits his body to being a shadow.
+
+@ 17:8
+HE: יָשֹׁ֣מּוּ יְשָׁרִ֣ים עַל־זֹ֑את וְ֝נָקִ֗י עַל־חָנֵ֥ף יִתְעֹרָֽר׃
+TOK: 0:יָשֹׁ֣מּוּ 1:יְשָׁרִ֣ים 2:עַל־ 3:זֹ֑את 4:וְ֝נָקִ֗י 5:עַל־ 6:חָנֵ֥ף 7:יִתְעֹרָֽר׃
+EN: The upright are#0 appalled at this, and the#0 innocent are#1 stirred against the#1 godless.
+g 0 = are#0 appalled
+g 1 = The upright
+g 2 = at
+g 3 = this
+g 4 = and the innocent
+g 5 = against
+g 6 = the#1 godless
+g 7 = are#1 stirred
+
+@ 17:9
+HE: וְיֹאחֵ֣ז צַדִּ֣יק דַּרְכּ֑וֹ וּֽטֳהָר־יָ֝דַ֗יִם יֹסִ֥יף אֹֽמֶץ׃
+TOK: 0:וְיֹאחֵ֣ז 1:צַדִּ֣יק 2:דַּרְכּ֑וֹ 3:וּֽטֳהָר־ 4:יָ֝דַ֗יִם 5:יֹסִ֥יף 6:אֹֽמֶץ׃
+EN: Yet a righteous one#0 holds to his way, and the one#1 with clean hands grows stronger.
+g 2 = to his way
+g 5 = grows
+g 6 = stronger
+g 0 = Yet + holds
+g 1 = a righteous one
+g 3 = and + the one with clean
+g 4 = hands
+
+@ 17:10
+HE: וְֽאוּלָ֗ם כֻּלָּ֣ם תָּ֭שֻׁבוּ וּבֹ֣אוּ נָ֑א וְלֹֽא־אֶמְצָ֖א בָכֶ֣ם חָכָֽם׃
+TOK: 0:וְֽאוּלָ֗ם 1:כֻּלָּ֣ם 2:תָּ֭שֻׁבוּ 3:וּבֹ֣אוּ 4:נָ֑א 5:וְלֹֽא־ 6:אֶמְצָ֖א 7:בָכֶ֣ם 8:חָכָֽם׃
+EN: But come back and try again, all of you#0. For I will not find a wise man among you#1.
+g 0 = But
+g 1 = all of you
+g 7 = among you
+g 8 = a wise man
+g 2 3 = come back and try again
+g 5 6 = I will not find
+s 4 = English gives the force of the particle in the direct invitation.
+t For = English makes the relationship of the second sentence to the first explicit.
+
+@ 17:11
+HE: יָמַ֣י עָ֭בְרוּ זִמֹּתַ֣י נִתְּק֑וּ מ֖וֹרָשֵׁ֣י לְבָבִּֽי׃
+TOK: 0:יָמַ֣י 1:עָ֭בְרוּ 2:זִמֹּתַ֣י 3:נִתְּק֑וּ 4:מ֖וֹרָשֵׁ֣י 5:לְבָבִּֽי׃
+EN: My days have passed; my#0 plans are broken off— even the desires of my#1 heart.
+g 0 = My days
+g 1 = have passed
+g 2 = my#0 plans
+g 3 = are broken off
+g 5 = of my heart
+g 4 = the desires
+t even = English makes the second description of the plans emphatic.
+
+@ 17:12
+HE: לַ֭יְלָה לְי֣וֹם יָשִׂ֑ימוּ א֝֗וֹר קָר֥וֹב מִפְּנֵי־חֹֽשֶׁךְ׃
+TOK: 0:לַ֭יְלָה 1:לְי֣וֹם 2:יָשִׂ֑ימוּ 3:א֝֗וֹר 4:קָר֥וֹב 5:מִפְּנֵי־ 6:חֹֽשֶׁךְ׃
+EN: They have turned night into day, making light seem near in the face of darkness.
+g 0 = night
+g 1 = into day
+g 2 = They have turned
+g 3 = light
+g 4 = seem near
+g 5 = in the face
+g 6 = of darkness
+t making = English connects the apparent nearness of light to the reversal of night and day.
+
+@ 17:13
+HE: אִם־אֲ֭קַוֶּה שְׁא֣וֹל בֵּיתִ֑י בַּ֝חֹ֗שֶׁךְ רִפַּ֥דְתִּי יְצוּעָֽי׃
+TOK: 0:אִם־ 1:אֲ֭קַוֶּה 2:שְׁא֣וֹל 3:בֵּיתִ֑י 4:בַּ֝חֹ֗שֶׁךְ 5:רִפַּ֥דְתִּי 6:יְצוּעָֽי׃
+EN: If I#0 look for Sheol as my#0 home, if I#1 spread out my#1 bed in darkness,
+g 0 = If
+g 1 = I#0 look
+g 2 = for Sheol
+g 3 = as my home
+g 4 = in darkness
+g 6 = my#1 bed
+g 5 = I#1 spread out
+t if = English repeats the condition for the second action.
+
+@ 17:14
+HE: לַשַּׁ֣חַת קָ֭רָאתִי אָ֣בִי אָ֑תָּה אִמִּ֥י וַ֝אֲחֹתִ֗י לָֽרִמָּֽה׃
+TOK: 0:לַשַּׁ֣חַת 1:קָ֭רָאתִי 2:אָ֣בִי 3:אָ֑תָּה 4:אִמִּ֥י 5:וַ֝אֲחֹתִ֗י 6:לָֽרִמָּֽה׃
+EN: and#0 say to#0 corruption, ‘You are my father,’ and#1 to#1 the worm, ‘My#0 mother,’ or ‘My#1 sister,’
+g 0 = to#0 corruption
+g 2 = my father
+g 3 = You
+g 4 = My#0 mother
+g 5 = or ‘My sister
+g 1 = say
+g 6 = to#1 the worm
+t and#0 = English continues the conditional list explicitly.
+t and#1 = English coordinates the other quoted addresses.
+t are = English supplies a finite copula in the description of corruption.
+
+@ 17:15
+HE: וְ֭אַיֵּה אֵפ֣וֹ תִקְוָתִ֑י וְ֝תִקְוָתִ֗י מִ֣י יְשׁוּרֶֽנָּה׃
+TOK: 0:וְ֭אַיֵּה 1:אֵפ֣וֹ 2:תִקְוָתִ֑י 3:וְ֝תִקְוָתִ֗י 4:מִ֣י 5:יְשׁוּרֶֽנָּה׃
+EN: where then is my hope#0? Who can see any hope#1 for me?
+g 0 = where
+g 1 = then
+g 2 = my hope
+g 3 = any hope for me
+g 4 = Who
+g 5 = can see
+t is = English supplies a finite copula in the question about hope.
+
+@ 17:16
+HE: בַּדֵּ֣י שְׁאֹ֣ל תֵּרַ֑דְנָה אִם־יַ֖חַד עַל־עָפָ֣ר נָֽחַת׃
+TOK: 0:בַּדֵּ֣י 1:שְׁאֹ֣ל 2:תֵּרַ֑דְנָה 3:אִם־ 4:יַ֖חַד 5:עַל־ 6:עָפָ֣ר 7:נָֽחַת׃
+EN: Will#0 it go#0 down#0 to the#0 gates of Sheol? Will#1 we go#1 down#1 together into the#1 dust?”
+g 0 = to the gates
+g 1 = of Sheol
+g 2 = Will#0 it go down
+g 4 = together
+g 5 = into
+g 6 = the#1 dust
+g 7 = Will#1 we go down
+s 3 = The BSB gives the second alternative as a direct question without the explicit connective.

@@ -1,0 +1,303 @@
+# Old Testament BSB review: Job 40
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 40:1
+HE: וַיַּ֖עַן יְהוָ֥ה אֶת־אִיּ֗וֹב וַיֹּאמַֽר׃
+TOK: 0:וַיַּ֖עַן 1:יְהוָ֥ה 2:אֶת־ 3:אִיּ֗וֹב 4:וַיֹּאמַֽר׃
+EN: And the LORD said to Job:
+g 1 = the LORD
+g 3 = to Job
+g 0 4 = And + said
+s 2 = The direct-object marker has no separate English word.
+
+@ 40:2
+HE: הֲ֭רֹב עִם־שַׁדַּ֣י יִסּ֑וֹר מוֹכִ֖יחַ אֱל֣וֹהַּ יַעֲנֶֽנָּה׃
+TOK: 0:הֲ֭רֹב 1:עִם־ 2:שַׁדַּ֣י 3:יִסּ֑וֹר 4:מוֹכִ֖יחַ 5:אֱל֣וֹהַּ 6:יַעֲנֶֽנָּה׃
+EN: “Will the#0 faultfinder contend with#0 the#1 Almighty? Let him who argues with#1 God give an answer.”
+g 1 = with#0
+g 2 = the#1 Almighty
+g 4 = Let him who argues
+g 5 = with#1 God
+g 6 = give an answer
+g 0 = Will + contend
+g 3 = the faultfinder
+
+@ 40:3
+HE: וַיַּ֖עַן אִיּ֥וֹב אֶת־יְהוָ֗ה וַיֹּאמַֽר׃
+TOK: 0:וַיַּ֖עַן 1:אִיּ֥וֹב 2:אֶת־ 3:יְהוָ֗ה 4:וַיֹּאמַֽר׃
+EN: Then Job answered the LORD:
+g 1 = Job
+g 3 = the LORD
+g 0 4 = Then + answered
+s 2 = The direct-object marker has no separate English word.
+
+@ 40:4
+HE: הֵ֣ן קַ֭לֹּתִי מָ֣ה אֲשִׁיבֶ֑ךָּ יָ֝דִ֗י שַׂ֣מְתִּי לְמוֹ־פִֽי׃
+TOK: 0:הֵ֣ן 1:קַ֭לֹּתִי 2:מָ֣ה 3:אֲשִׁיבֶ֑ךָּ 4:יָ֝דִ֗י 5:שַׂ֣מְתִּי 6:לְמוֹ־ 7:פִֽי׃
+EN: “Behold, I#0 am insignificant. How can I#1 reply to You? I#2 place my#0 hand over my#1 mouth.
+g 0 = Behold
+g 1 = I#0 am insignificant
+g 2 = How
+g 3 = can I reply to You
+g 4 = my#0 hand
+g 5 = I#2 place
+g 6 = over
+g 7 = my#1 mouth
+
+@ 40:5
+HE: אַחַ֣ת דִּ֭בַּרְתִּי וְלֹ֣א אֶֽעֱנֶ֑ה וּ֝שְׁתַּ֗יִם וְלֹ֣א אוֹסִֽיף׃
+TOK: 0:אַחַ֣ת 1:דִּ֭בַּרְתִּי 2:וְלֹ֣א 3:אֶֽעֱנֶ֑ה 4:וּ֝שְׁתַּ֗יִם 5:וְלֹ֣א 6:אוֹסִֽיף׃
+EN: I#0 have#0 spoken once, but#0 I#1 have#1 no answer— twice, but#1 I#2 have#2 nothing to add.”
+g 0 = once
+g 1 = I#0 have spoken
+g 2 = but#0 I have no
+g 3 = answer
+g 4 = twice
+g 5 = but#1 I have nothing
+g 6 = to add
+
+@ 40:6
+HE: וַיַּֽעַן־יְהוָ֣ה אֶת־אִ֭יּוֹב מנ סערה וַיֹּאמַֽר׃
+TOK: 0:וַיַּֽעַן־ 1:יְהוָ֣ה 2:אֶת־ 3:אִ֭יּוֹב 4:מנ 5:סערה 6:וַיֹּאמַֽר׃
+EN: Then the#0 LORD answered Job out of the#1 whirlwind and said:
+g 0 = Then + answered
+g 1 = the#0 LORD
+g 3 = Job
+g 4 = out of
+g 5 = the#1 whirlwind
+g 6 = and said
+s 2 = The direct-object marker has no separate English word.
+
+@ 40:7
+HE: אֱזָר־נָ֣א כְגֶ֣בֶר חֲלָצֶ֑יךָ אֶ֝שְׁאָלְךָ֗ וְהוֹדִיעֵֽנִי׃
+TOK: 0:אֱזָר־ 1:נָ֣א 2:כְגֶ֣בֶר 3:חֲלָצֶ֑יךָ 4:אֶ֝שְׁאָלְךָ֗ 5:וְהוֹדִיעֵֽנִי׃
+EN: “Now brace yourself like a man; I will question you#0, and you#1 shall inform Me.
+g 1 = Now
+g 2 = like a man
+g 4 = I will question you
+g 5 = and you shall inform Me
+g 0 3 = brace yourself
+
+@ 40:8
+HE: הַ֭אַף תָּפֵ֣ר מִשְׁפָּטִ֑י תַּ֝רְשִׁיעֵ֗נִי לְמַ֣עַן תִּצְדָּֽק׃
+TOK: 0:הַ֭אַף 1:תָּפֵ֣ר 2:מִשְׁפָּטִ֑י 3:תַּ֝רְשִׁיעֵ֗נִי 4:לְמַ֣עַן 5:תִּצְדָּֽק׃
+EN: Would#0 you#0 really annul My justice? Would#1 you#1 condemn Me to justify yourself?
+g 0 = Would#0 you really
+g 1 = annul
+g 2 = My justice
+g 3 = Would#1 you condemn Me
+g 4 = to
+g 5 = justify yourself
+
+@ 40:9
+HE: וְאִם־זְר֖וֹעַ כָּאֵ֥ל׀ לָ֑ךְ וּ֝בְק֗וֹל כָּמֹ֥הוּ תַרְעֵֽם׃
+TOK: 0:וְאִם־ 1:זְר֖וֹעַ 2:כָּאֵ֥ל׀ 3:לָ֑ךְ 4:וּ֝בְק֗וֹל 5:כָּמֹ֥הוּ 6:תַרְעֵֽם׃
+EN: Do you#0 have an arm like#0 God’s? Can you#1 thunder with a voice like#1 His?
+g 2 = like#0 God’s
+g 4 = with a voice
+g 5 = like#1 His
+g 6 = Can you thunder
+g 0 = Do
+g 1 = an arm
+g 3 = you have
+
+@ 40:10
+HE: עֲדֵ֥ה נָ֣א גָֽא֣וֹן וָגֹ֑בַהּ וְה֖וֹד וְהָדָ֣ר תִּלְבָּֽשׁ׃
+TOK: 0:עֲדֵ֥ה 1:נָ֣א 2:גָֽא֣וֹן 3:וָגֹ֑בַהּ 4:וְה֖וֹד 5:וְהָדָ֣ר 6:תִּלְבָּֽשׁ׃
+EN: Then adorn yourself#0 with#0 majesty and#0 splendor, and#1 clothe yourself#1 with#1 honor and#2 glory.
+g 0 = adorn yourself
+g 1 = Then
+g 2 = majesty
+g 3 = and#0 splendor
+g 5 = and#2 glory
+g 4 = honor
+g 6 = and#1 clothe yourself with
+t with#0 = English supplies the complement preposition after adorn.
+
+@ 40:11
+HE: הָ֭פֵץ עֶבְר֣וֹת אַפֶּ֑ךָ וּרְאֵ֥ה כָל־גֵּ֝אֶ֗ה וְהַשְׁפִּילֵֽהוּ׃
+TOK: 0:הָ֭פֵץ 1:עֶבְר֣וֹת 2:אַפֶּ֑ךָ 3:וּרְאֵ֥ה 4:כָל־ 5:גֵּ֝אֶ֗ה 6:וְהַשְׁפִּילֵֽהוּ׃
+EN: Unleash the fury of your wrath; look on every proud man and bring him low.
+g 0 = Unleash
+g 1 = the fury
+g 2 = of your wrath
+g 3 = look on
+g 4 = every
+g 5 = proud man
+g 6 = and bring him low
+
+@ 40:12
+HE: רְאֵ֣ה כָל־גֵּ֭אֶה הַכְנִיעֵ֑הוּ וַהֲדֹ֖ךְ רְשָׁעִ֣ים תַּחְתָּֽם׃
+TOK: 0:רְאֵ֣ה 1:כָל־ 2:גֵּ֭אֶה 3:הַכְנִיעֵ֑הוּ 4:וַהֲדֹ֖ךְ 5:רְשָׁעִ֣ים 6:תַּחְתָּֽם׃
+EN: Look on every proud man and humble him; trample the wicked where they stand.
+g 0 = Look on
+g 1 = every
+g 2 = proud man
+g 3 = and humble him
+g 4 = trample
+g 5 = the wicked
+g 6 = where they stand
+
+@ 40:13
+HE: טָמְנֵ֣ם בֶּעָפָ֣ר יָ֑חַד פְּ֝נֵיהֶ֗ם חֲבֹ֣שׁ בַּטָּמֽוּן׃
+TOK: 0:טָמְנֵ֣ם 1:בֶּעָפָ֣ר 2:יָ֑חַד 3:פְּ֝נֵיהֶ֗ם 4:חֲבֹ֣שׁ 5:בַּטָּמֽוּן׃
+EN: Bury them#0 together in#0 the#0 dust; imprison them#1 in#1 the#1 grave.
+g 0 = Bury them
+g 1 = in#0 the dust
+g 2 = together
+g 5 = in#1 the grave
+g 3 4 = imprison them
+
+@ 40:14
+HE: וְגַם־אֲנִ֥י אוֹדֶ֑ךָּ כִּֽי־תוֹשִׁ֖עַ לְךָ֣ יְמִינֶֽךָ׃
+TOK: 0:וְגַם־ 1:אֲנִ֥י 2:אוֹדֶ֑ךָּ 3:כִּֽי־ 4:תוֹשִׁ֖עַ 5:לְךָ֣ 6:יְמִינֶֽךָ׃
+EN: Then I will confess to you#0 that your own right hand can save you#1.
+g 0 = Then
+g 1 = I
+g 2 = will confess to you
+g 3 = that
+g 4 = can save
+g 5 = you#1
+g 6 = your own right hand
+
+@ 40:15
+HE: הִנֵּה־נָ֣א בְ֭הֵמוֹת אֲשֶׁר־עָשִׂ֣יתִי עִמָּ֑ךְ חָ֝צִ֗יר כַּבָּקָ֥ר יֹאכֵֽל׃
+TOK: 0:הִנֵּה־ 1:נָ֣א 2:בְ֭הֵמוֹת 3:אֲשֶׁר־ 4:עָשִׂ֣יתִי 5:עִמָּ֑ךְ 6:חָ֝צִ֗יר 7:כַּבָּקָ֥ר 8:יֹאכֵֽל׃
+EN: Look at Behemoth, which I made along with you. He feeds on grass like an ox.
+g 0 = Look at
+g 2 = Behemoth
+g 3 = which
+g 4 = I made
+g 5 = along with you
+g 6 = grass
+g 7 = like an ox
+g 8 = He feeds on
+s 1 = English leaves the separate appeal particle unexpressed.
+
+@ 40:16
+HE: הִנֵּה־נָ֣א כֹח֣וֹ בְמָתְנָ֑יו וְ֝אֹנ֗וֹ בִּשְׁרִירֵ֥י בִטְנֽוֹ׃
+TOK: 0:הִנֵּה־ 1:נָ֣א 2:כֹח֣וֹ 3:בְמָתְנָ֑יו 4:וְ֝אֹנ֗וֹ 5:בִּשְׁרִירֵ֥י 6:בִטְנֽוֹ׃
+EN: See the#0 strength of#0 his#0 loins and the#1 power in the#2 muscles of#1 his#1 belly.
+g 0 = See
+g 2 = the#0 strength
+g 3 = of#0 his loins
+g 4 = and the power
+g 5 = in the muscles
+g 6 = of#1 his belly
+s 1 = English leaves the separate appeal particle unexpressed.
+
+@ 40:17
+HE: יַחְפֹּ֣ץ זְנָב֣וֹ כְמוֹ־אָ֑רֶז גִּידֵ֖י פחדו יְשֹׂרָֽגוּ׃
+TOK: 0:יַחְפֹּ֣ץ 1:זְנָב֣וֹ 2:כְמוֹ־ 3:אָ֑רֶז 4:גִּידֵ֖י 5:פחדו 6:יְשֹׂרָֽגוּ׃
+EN: His tail sways like a cedar; the sinews of his thighs are tightly knit.
+g 0 = sways
+g 1 = His tail
+g 2 = like
+g 3 = a cedar
+g 4 = the sinews
+g 5 = of his thighs
+g 6 = are tightly knit
+
+@ 40:18
+HE: עֲ֭צָמָיו אֲפִיקֵ֣י נְחוּשָׁ֑ה גְּ֝רָמָ֗יו כִּמְטִ֥יל בַּרְזֶֽל׃
+TOK: 0:עֲ֭צָמָיו 1:אֲפִיקֵ֣י 2:נְחוּשָׁ֑ה 3:גְּ֝רָמָ֗יו 4:כִּמְטִ֥יל 5:בַּרְזֶֽל׃
+EN: His bones are#0 tubes of#0 bronze; his limbs are#1 rods of#1 iron.
+g 0 = His bones
+g 1 = tubes
+g 2 = of#0 bronze
+g 3 = his limbs
+g 4 = rods
+g 5 = of#1 iron
+t are#0 = English supplies the copula before the bronze description.
+t are#1 = English supplies the copula before the iron description.
+
+@ 40:19
+HE: ה֭וּא רֵאשִׁ֣ית דַּרְכֵי־אֵ֑ל הָ֝עֹשׂוֹ יַגֵּ֥שׁ חַרְבּֽוֹ׃
+TOK: 0:ה֭וּא 1:רֵאשִׁ֣ית 2:דַּרְכֵי־ 3:אֵ֑ל 4:הָ֝עֹשׂוֹ 5:יַגֵּ֥שׁ 6:חַרְבּֽוֹ׃
+EN: He is the#0 foremost of God’s works; only his Maker can draw the#1 sword against him.
+g 0 = He
+g 1 = the#0 foremost
+g 2 = works
+g 3 = of God’s
+g 4 = his Maker
+g 5 = can + against him
+g 6 = the sword
+t is = English supplies the copula before the rank.
+t only = English supplies the contextual restriction.
+t draw = English supplies the action with the sword, understood from the approach.
+
+@ 40:20
+HE: כִּֽי־ב֭וּל הָרִ֣ים יִשְׂאוּ־ל֑וֹ וְֽכָל־חַיַּ֥ת הַ֝שָּׂדֶ֗ה יְשַֽׂחֲקוּ־שָֽׁם׃
+TOK: 0:כִּֽי־ 1:ב֭וּל 2:הָרִ֣ים 3:יִשְׂאוּ־ 4:ל֑וֹ 5:וְֽכָל־ 6:חַיַּ֥ת 7:הַ֝שָּׂדֶ֗ה 8:יְשַֽׂחֲקוּ־ 9:שָֽׁם׃
+EN: The hills yield him their produce, while all the#0 beasts of the#1 field play nearby.
+g 1 = their produce
+g 2 = The hills
+g 3 = yield
+g 4 = him
+g 5 = while all
+g 6 = the#0 beasts
+g 7 = of the field
+g 8 = play
+g 9 = nearby
+s 0 = English starts directly with the description of the hills.
+
+@ 40:21
+HE: תַּֽחַת־צֶאֱלִ֥ים יִשְׁכָּ֑ב בְּסֵ֖תֶר קָנֶ֣ה וּבִצָּֽה׃
+TOK: 0:תַּֽחַת־ 1:צֶאֱלִ֥ים 2:יִשְׁכָּ֑ב 3:בְּסֵ֖תֶר 4:קָנֶ֣ה 5:וּבִצָּֽה׃
+EN: He lies under the#0 lotus plants, hidden among the#1 reeds of the#2 marsh.
+g 0 = under
+g 1 = the#0 lotus plants
+g 2 = He lies
+g 3 = hidden
+g 4 = among the reeds
+g 5 = of the marsh
+
+@ 40:22
+HE: יְסֻכֻּ֣הוּ צֶאֱלִ֣ים צִֽלֲל֑וֹ יְ֝סֻבּ֗וּהוּ עַרְבֵי־נָֽחַל׃
+TOK: 0:יְסֻכֻּ֣הוּ 1:צֶאֱלִ֣ים 2:צִֽלֲל֑וֹ 3:יְ֝סֻבּ֗וּהוּ 4:עַרְבֵי־ 5:נָֽחַל׃
+EN: The lotus plants conceal him#0 in their shade; the#0 willows of the#1 brook surround him#1.
+g 0 = conceal him
+g 1 = The lotus plants
+g 2 = in their shade
+g 3 = surround him
+g 4 = the#0 willows
+g 5 = of the brook
+
+@ 40:23
+HE: הֵ֤ן יַעֲשֹׁ֣ק נָ֭הָר לֹ֣א יַחְפּ֑וֹז יִבְטַ֓ח׀ כִּֽי־יָגִ֖יחַ יַרְדֵּ֣ן אֶל־פִּֽיהוּ׃
+TOK: 0:הֵ֤ן 1:יַעֲשֹׁ֣ק 2:נָ֭הָר 3:לֹ֣א 4:יַחְפּ֑וֹז 5:יִבְטַ֓ח׀ 6:כִּֽי־ 7:יָגִ֖יחַ 8:יַרְדֵּ֣ן 9:אֶל־ 10:פִּֽיהוּ׃
+EN: Though the#0 river rages, Behemoth is unafraid; he remains secure, though the#1 Jordan surges to his mouth.
+g 0 = Though
+g 1 = rages
+g 2 = the#0 river
+g 5 = he remains secure
+g 6 = though
+g 7 = surges
+g 8 = the#1 Jordan
+g 9 = to
+g 10 = his mouth
+g 3 4 = is unafraid
+t Behemoth = English identifies the subject inferred from the previous verses.
+
+@ 40:24
+HE: בְּעֵינָ֥יו יִקָּחֶ֑נּוּ בְּ֝מֽוֹקְשִׁ֗ים יִנְקָב־אָֽף׃
+TOK: 0:בְּעֵינָ֥יו 1:יִקָּחֶ֑נּוּ 2:בְּ֝מֽוֹקְשִׁ֗ים 3:יִנְקָב־ 4:אָֽף׃
+EN: Can anyone capture him as he looks on, or pierce his nose with a snare?
+g 0 = as he looks on
+g 1 = Can anyone capture him
+g 2 = with a snare
+g 4 = his nose
+g 3 = pierce
+t or = English supplies the connector between the two challenges.

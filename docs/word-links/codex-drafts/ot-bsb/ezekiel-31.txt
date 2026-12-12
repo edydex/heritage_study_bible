@@ -1,0 +1,413 @@
+# Old Testament BSB review: Ezekiel 31
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 31:1
+HE: וַיְהִ֗י בְּאַחַ֤ת עֶשְׂרֵה֙ שָׁנָ֔ה בַּשְּׁלִישִׁ֖י בְּאֶחָ֣ד לַחֹ֑דֶשׁ הָיָ֥ה דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיְהִ֗י 1:בְּאַחַ֤ת 2:עֶשְׂרֵה֙ 3:שָׁנָ֔ה 4:בַּשְּׁלִישִׁ֖י 5:בְּאֶחָ֣ד 6:לַחֹ֑דֶשׁ 7:הָיָ֥ה 8:דְבַר־ 9:יְהוָ֖ה 10:אֵלַ֥י 11:לֵאמֹֽר׃
+EN: In the#0 eleventh year, on the#1 first day of#0 the#2 third month, the#3 word of#1 the#4 LORD came to me, saying,
+g 1 2 = In the eleventh
+g 3 = year
+g 5 = on the first
+g 7 = came
+g 8 = the#3 word
+g 9 = of#1 the LORD
+g 10 = to me
+g 11 = saying
+g 4 = of#0 the third
+g 6 = month
+s 0 = Hebrew narrative introduction implicit in the date
+t day = supplied unit of the ordinal
+
+@ 31:2
+HE: בֶּן־אָדָ֕ם אֱמֹ֛ר אֶל־פַּרְעֹ֥ה מֶֽלֶךְ־מִצְרַ֖יִם וְאֶל־הֲמוֹנ֑וֹ אֶל־מִ֖י דָּמִ֥יתָ בְגָדְלֶֽךָ׃
+TOK: 0:בֶּן־ 1:אָדָ֕ם 2:אֱמֹ֛ר 3:אֶל־ 4:פַּרְעֹ֥ה 5:מֶֽלֶךְ־ 6:מִצְרַ֖יִם 7:וְאֶל־ 8:הֲמוֹנ֑וֹ 9:אֶל־ 10:מִ֖י 11:דָּמִ֥יתָ 12:בְגָדְלֶֽךָ׃
+EN: “Son of#0 man, say to#0 Pharaoh king of#1 Egypt and to#1 his multitude:  ‘Who can be compared to#2 your greatness?
+g 0 = Son
+g 1 = of#0 man
+g 2 = say
+g 3 = to#0
+g 4 = Pharaoh
+g 5 = king
+g 6 = of#1 Egypt
+g 7 = and to
+g 8 = his multitude
+g 10 = Who
+g 11 = can be compared
+g 9 = to#2
+g 12 = your greatness
+
+@ 31:3
+HE: הִנֵּ֨ה אַשּׁ֜וּר אֶ֣רֶז בַּלְּבָנ֗וֹן יְפֵ֥ה עָנָ֛ף וְחֹ֥רֶשׁ מֵצַ֖ל וּגְבַ֣הּ קוֹמָ֑ה וּבֵ֣ין עֲבֹתִ֔ים הָיְתָ֖ה צַמַּרְתּֽוֹ׃
+TOK: 0:הִנֵּ֨ה 1:אַשּׁ֜וּר 2:אֶ֣רֶז 3:בַּלְּבָנ֗וֹן 4:יְפֵ֥ה 5:עָנָ֛ף 6:וְחֹ֥רֶשׁ 7:מֵצַ֖ל 8:וּגְבַ֣הּ 9:קוֹמָ֑ה 10:וּבֵ֣ין 11:עֲבֹתִ֔ים 12:הָיְתָ֖ה 13:צַמַּרְתּֽוֹ׃
+EN: Look at Assyria, a cedar in Lebanon, with beautiful branches that shaded the#0 forest. It towered on high; its top was among the#1 clouds.
+g 0 = Look at
+g 1 = Assyria
+g 2 = a cedar
+g 3 = in Lebanon
+g 4 = with beautiful
+g 5 = branches
+g 6 = the#0 forest
+g 7 = that shaded
+g 10 = among
+g 11 = the#1 clouds
+g 12 = was
+g 13 = its top
+g 8 9 = It towered on high
+
+@ 31:4
+HE: מַ֣יִם גִּדְּל֔וּהוּ תְּה֖וֹם רֹֽמְמָ֑תְהוּ אֶת־נַהֲרֹתֶ֗יהָ הֹלֵךְ֙ סְבִיב֣וֹת מַטָּעָ֔הּ וְאֶת־תְּעָלֹתֶ֣יהָ שִׁלְחָ֔ה אֶ֖ל כָּל־עֲצֵ֥י הַשָּׂדֶֽה׃
+TOK: 0:מַ֣יִם 1:גִּדְּל֔וּהוּ 2:תְּה֖וֹם 3:רֹֽמְמָ֑תְהוּ 4:אֶת־ 5:נַהֲרֹתֶ֗יהָ 6:הֹלֵךְ֙ 7:סְבִיב֣וֹת 8:מַטָּעָ֔הּ 9:וְאֶת־ 10:תְּעָלֹתֶ֣יהָ 11:שִׁלְחָ֔ה 12:אֶ֖ל 13:כָּל־ 14:עֲצֵ֥י 15:הַשָּׂדֶֽה׃
+EN: The waters made#0 it#0 grow; the#0 deep springs made#1 it#1 tall, directing their#0 streams all#0 around its base and sending their#1 channels to all#1 the#1 trees of the#2 field.
+g 0 = The waters
+g 1 = made#0 it grow
+g 2 = the#0 deep springs
+g 3 = made#1 it tall
+g 5 = their#0 streams
+g 7 = all#0 around
+g 8 = its base
+g 10 = their#1 channels
+g 12 = to
+g 13 = all#1
+g 14 = the#1 trees
+g 15 = of the field
+g 6 = directing
+g 9 = and
+g 11 = sending
+s 4 = comitative relation expressed in directing the streams
+
+@ 31:5
+HE: עַל־כֵּן֙ גָּבְהָ֣א קֹמָת֔וֹ מִכֹּ֖ל עֲצֵ֣י הַשָּׂדֶ֑ה וַתִּרְבֶּ֨ינָה סַֽרְעַפֹּתָ֜יו וַתֶּאֱרַ֧כְנָה פארתו מִמַּ֥יִם רַבִּ֖ים בְּשַׁלְּחֽוֹ׃
+TOK: 0:עַל־ 1:כֵּן֙ 2:גָּבְהָ֣א 3:קֹמָת֔וֹ 4:מִכֹּ֖ל 5:עֲצֵ֣י 6:הַשָּׂדֶ֑ה 7:וַתִּרְבֶּ֨ינָה 8:סַֽרְעַפֹּתָ֜יו 9:וַתֶּאֱרַ֧כְנָה 10:פארתו 11:מִמַּ֥יִם 12:רַבִּ֖ים 13:בְּשַׁלְּחֽוֹ׃
+EN: Therefore it#0 towered higher than all the#0 trees of#0 the#1 field. Its branches multiplied, and its boughs grew long as it#1 spread them out because of#1 the#2 abundant waters.
+g 2 = it#0 towered
+g 3 = higher
+g 4 = than all
+g 5 = the#0 trees
+g 6 = of#0 the field
+g 7 = multiplied
+g 8 = Its branches
+g 9 = and + grew long
+g 10 = its boughs
+g 13 = as it spread them out
+g 0 1 = Therefore
+g 11 = because of + waters
+g 12 = the#2 abundant
+
+@ 31:6
+HE: בִּסְעַפֹּתָ֤יו קִֽנְנוּ֙ כָּל־ע֣וֹף הַשָּׁמַ֔יִם וְתַ֤חַת פֹּֽארֹתָיו֙ יָֽלְד֔וּ כֹּ֖ל חַיַּ֣ת הַשָּׂדֶ֑ה וּבְצִלּוֹ֙ יֵֽשְׁב֔וּ כֹּ֖ל גּוֹיִ֥ם רַבִּֽים׃
+TOK: 0:בִּסְעַפֹּתָ֤יו 1:קִֽנְנוּ֙ 2:כָּל־ 3:ע֣וֹף 4:הַשָּׁמַ֔יִם 5:וְתַ֤חַת 6:פֹּֽארֹתָיו֙ 7:יָֽלְד֔וּ 8:כֹּ֖ל 9:חַיַּ֣ת 10:הַשָּׂדֶ֑ה 11:וּבְצִלּוֹ֙ 12:יֵֽשְׁב֔וּ 13:כֹּ֖ל 14:גּוֹיִ֥ם 15:רַבִּֽים׃
+EN: All the#0 birds of#0 the#1 air nested in#0 its#0 branches, and all#0 the#2 beasts of#1 the#3 field gave birth beneath its#1 boughs; all#1 the#4 great nations lived in#1 its#2 shade.
+g 0 = in#0 its branches
+g 1 = nested
+g 2 = All
+g 3 = the#0 birds
+g 4 = of#0 the air
+g 5 = and + beneath
+g 6 = its#1 boughs
+g 7 = gave birth
+g 8 = all#0
+g 9 = the#2 beasts
+g 10 = of#1 the field
+g 11 = in#1 its shade
+g 12 = lived
+g 13 = all#1
+g 14 = the#4 + nations
+g 15 = great
+
+@ 31:7
+HE: וַיְּיִ֣ף בְּגָדְל֔וֹ בְּאֹ֖רֶךְ דָּֽלִיּוֹתָ֑יו כִּֽי־הָיָ֥ה שָׁרְשׁ֖וֹ אֶל־מַ֥יִם רַבִּֽים׃
+TOK: 0:וַיְּיִ֣ף 1:בְּגָדְל֔וֹ 2:בְּאֹ֖רֶךְ 3:דָּֽלִיּוֹתָ֑יו 4:כִּֽי־ 5:הָיָ֥ה 6:שָׁרְשׁ֖וֹ 7:אֶל־ 8:מַ֥יִם 9:רַבִּֽים׃
+EN: It was beautiful in#0 its#0 greatness, in#1 the length of its#1 limbs, for its#2 roots extended to abundant waters.
+g 0 = It was beautiful
+g 1 = in#0 its greatness
+g 2 = in#1 the length
+g 3 = of its limbs
+g 4 = for
+g 5 = extended
+g 6 = its#2 roots
+g 7 = to
+g 8 = waters
+g 9 = abundant
+
+@ 31:8
+HE: אֲרָזִ֣ים לֹֽא־עֲמָמֻהוּ֮ בְּגַן־אֱלֹהִים֒ בְּרוֹשִׁ֗ים לֹ֤א דָמוּ֙ אֶל־סְעַפֹּתָ֔יו וְעַרְמֹנִ֥ים לֹֽא־הָי֖וּ כְּפֹֽארֹתָ֑יו כָּל־עֵץ֙ בְּגַן־אֱלֹהִ֔ים לֹא־דָמָ֥ה אֵלָ֖יו בְּיָפְיֽוֹ׃
+TOK: 0:אֲרָזִ֣ים 1:לֹֽא־ 2:עֲמָמֻהוּ֮ 3:בְּגַן־ 4:אֱלֹהִים֒ 5:בְּרוֹשִׁ֗ים 6:לֹ֤א 7:דָמוּ֙ 8:אֶל־ 9:סְעַפֹּתָ֔יו 10:וְעַרְמֹנִ֥ים 11:לֹֽא־ 12:הָי֖וּ 13:כְּפֹֽארֹתָ֑יו 14:כָּל־ 15:עֵץ֙ 16:בְּגַן־ 17:אֱלֹהִ֔ים 18:לֹא־ 19:דָמָ֥ה 20:אֵלָ֖יו 21:בְּיָפְיֽוֹ׃
+EN: The cedars in#0 the#0 garden#0 of#0 God#0 could#0 not#0 rival it; the#1 cypresses could#1 not#1 compare#0 with#0 its#0 branches, nor the#2 plane trees match its#1 boughs. No tree in#1 the#3 garden#1 of#1 God#1 could#2 compare#1 with#1 its#2 beauty.
+g 0 = The cedars
+g 3 = in#0 the garden
+g 4 = of#0 God
+g 5 = the#1 cypresses
+g 8 = with#0
+g 9 = its#0 branches
+g 10 = the#2 plane trees
+g 11 = nor
+g 12 = match
+g 13 = its#1 boughs
+g 15 = tree
+g 16 = in#1 the garden
+g 17 = of#1 God
+g 20 = with#1
+g 21 = its#2 beauty
+g 1 = not#0
+g 2 = could#0 + rival it
+g 6 = not#1
+g 7 = could#1 + compare#0
+s 14 = universal scope implicit in No tree
+g 18 = No
+g 19 = could#2 compare
+
+@ 31:9
+HE: יָפֶ֣ה עֲשִׂיתִ֔יו בְּרֹ֖ב דָּֽלִיּוֹתָ֑יו וַיְקַנְאֻ֙הוּ֙ כָּל־עֲצֵי־עֵ֔דֶן אֲשֶׁ֖ר בְּגַ֥ן הָאֱלֹהִֽים׃
+TOK: 0:יָפֶ֣ה 1:עֲשִׂיתִ֔יו 2:בְּרֹ֖ב 3:דָּֽלִיּוֹתָ֑יו 4:וַיְקַנְאֻ֙הוּ֙ 5:כָּל־ 6:עֲצֵי־ 7:עֵ֔דֶן 8:אֲשֶׁ֖ר 9:בְּגַ֥ן 10:הָאֱלֹהִֽים׃
+EN: I made it beautiful with its many branches, the#0 envy of#0 all the#1 trees of#1 Eden, which were in the#2 garden of#2 God.’
+g 4 = the#0 envy
+g 5 = of#0 all
+g 6 = the#1 trees
+g 7 = of#1 Eden
+g 8 = which
+g 9 = in the garden
+g 10 = of#2 God
+g 0 = beautiful
+g 1 = I made it
+g 2 = with + many
+g 3 = its + branches
+t were = supplied copula
+
+@ 31:10
+HE: לָכֵ֗ן כֹּ֤ה אָמַר֙ אֲדֹנָ֣י יְהוִ֔ה יַ֕עַן אֲשֶׁ֥ר גָּבַ֖הְתָּ בְּקוֹמָ֑ה וַיִּתֵּ֤ן צַמַּרְתּוֹ֙ אֶל־בֵּ֣ין עֲבוֹתִ֔ים וְרָ֥ם לְבָב֖וֹ בְּגָבְהֽוֹ׃
+TOK: 0:לָכֵ֗ן 1:כֹּ֤ה 2:אָמַר֙ 3:אֲדֹנָ֣י 4:יְהוִ֔ה 5:יַ֕עַן 6:אֲשֶׁ֥ר 7:גָּבַ֖הְתָּ 8:בְּקוֹמָ֑ה 9:וַיִּתֵּ֤ן 10:צַמַּרְתּוֹ֙ 11:אֶל־ 12:בֵּ֣ין 13:עֲבוֹתִ֔ים 14:וְרָ֥ם 15:לְבָב֖וֹ 16:בְּגָבְהֽוֹ׃
+EN: Therefore this is what the#0 Lord GOD says: ‘Since it#0 became great in height#0 and#0 set its#0 top among the#1 clouds, and#1 it#1 grew proud on account of its#1 height#1,
+g 0 = Therefore
+g 1 = this is what
+g 2 = says
+g 3 = the#0 Lord
+g 4 = GOD
+g 7 = it#0 became great
+g 8 = in height
+g 9 = and#0 set
+g 10 = its#0 top
+g 13 = the#1 clouds
+g 16 = on account of its height
+g 5 6 = Since
+g 11 12 = among
+g 14 15 = and#1 it grew proud
+
+@ 31:11
+HE: וְאֶ֨תְּנֵ֔הוּ בְּיַ֖ד אֵ֣יל גּוֹיִ֑ם עָשׂ֤וֹ יַֽעֲשֶׂה֙ ל֔וֹ כְּרִשְׁע֖וֹ גֵּרַשְׁתִּֽהוּ׃
+TOK: 0:וְאֶ֨תְּנֵ֔הוּ 1:בְּיַ֖ד 2:אֵ֣יל 3:גּוֹיִ֑ם 4:עָשׂ֤וֹ 5:יַֽעֲשֶׂה֙ 6:ל֔וֹ 7:כְּרִשְׁע֖וֹ 8:גֵּרַשְׁתִּֽהוּ׃
+EN: I#0 delivered it#0 into the#0 hand of#0 the#1 ruler of#1 the#2 nations, for him to#0 deal with it#1 according to#1 its wickedness. I#1 have banished it#2.
+g 0 = I#0 delivered it
+g 1 = into the hand
+g 2 = of#0 the ruler
+g 3 = of#1 the nations
+g 6 = with it
+g 7 = according to its wickedness
+g 8 = I#1 have banished it
+g 4 5 = for him to deal
+
+@ 31:12
+HE: וַיִּכְרְתֻ֧הוּ זָרִ֛ים עָרִיצֵ֥י גוֹיִ֖ם וַֽיִּטְּשֻׁ֑הוּ אֶל־הֶ֠הָרִים וּבְכָל־גֵּ֨אָי֜וֹת נָפְל֣וּ דָלִיּוֹתָ֗יו וַתִּשָּׁבַ֤רְנָה פֹֽארֹתָיו֙ בְּכֹל֙ אֲפִיקֵ֣י הָאָ֔רֶץ וַיֵּרְד֧וּ מִצִּלּ֛וֹ כָּל־עַמֵּ֥י הָאָ֖רֶץ וַֽיִּטְּשֻֽׁהוּ׃
+TOK: 0:וַיִּכְרְתֻ֧הוּ 1:זָרִ֛ים 2:עָרִיצֵ֥י 3:גוֹיִ֖ם 4:וַֽיִּטְּשֻׁ֑הוּ 5:אֶל־ 6:הֶ֠הָרִים 7:וּבְכָל־ 8:גֵּ֨אָי֜וֹת 9:נָפְל֣וּ 10:דָלִיּוֹתָ֗יו 11:וַתִּשָּׁבַ֤רְנָה 12:פֹֽארֹתָיו֙ 13:בְּכֹל֙ 14:אֲפִיקֵ֣י 15:הָאָ֔רֶץ 16:וַיֵּרְד֧וּ 17:מִצִּלּ֛וֹ 18:כָּל־ 19:עַמֵּ֥י 20:הָאָ֖רֶץ 21:וַֽיִּטְּשֻֽׁהוּ׃
+EN: Foreigners, the#0 most ruthless of#0 the#1 nations, cut it#0 down and#0 left#0 it#1. Its branches have fallen on the#2 mountains and#1 in#0 every valley; its#0 boughs lay broken in#1 all#0 the#3 earth’s ravines. And all#1 the#4 peoples of#1 the#5 earth left#1 its#1 shade and#2 abandoned it#2.
+g 0 = cut it down
+g 1 = Foreigners
+g 2 = the#0 most ruthless
+g 3 = of#0 the nations
+g 4 = and#0 left it
+g 5 = on
+g 6 = the#2 mountains
+g 7 = and#1 in every
+g 8 = valley
+g 9 = have fallen
+g 10 = Its branches
+g 12 = its#0 boughs
+g 13 = in#1 all
+g 14 = ravines
+g 15 = the#3 earth’s
+g 16 = And + left#1
+g 17 = its#1 shade
+g 18 = all#1
+g 19 = the#4 peoples
+g 20 = of#1 the earth
+g 21 = and#2 abandoned it
+g 11 = lay broken
+
+@ 31:13
+HE: עַל־מַפַּלְתּ֥וֹ יִשְׁכְּנ֖וּ כָּל־ע֣וֹף הַשָּׁמָ֑יִם וְאֶל־פֹּארֹתָ֣יו הָי֔וּ כֹּ֖ל חַיַּ֥ת הַשָּׂדֶֽה׃
+TOK: 0:עַל־ 1:מַפַּלְתּ֥וֹ 2:יִשְׁכְּנ֖וּ 3:כָּל־ 4:ע֣וֹף 5:הַשָּׁמָ֑יִם 6:וְאֶל־ 7:פֹּארֹתָ֣יו 8:הָי֔וּ 9:כֹּ֖ל 10:חַיַּ֥ת 11:הַשָּׂדֶֽה׃
+EN: All the#0 birds of#0 the#1 air nested on its#0 fallen trunk, and all the#2 beasts of#1 the#3 field lived among its#1 boughs.
+g 0 = on
+g 1 = its#0 fallen trunk
+g 2 = nested
+g 3 = All
+g 4 = the#0 birds
+g 5 = of#0 the air
+g 6 = and + among
+g 7 = its#1 boughs
+g 8 = lived
+g 9 = all
+g 10 = the#2 beasts
+g 11 = of#1 the field
+
+@ 31:14
+HE: לְמַ֡עַן אֲשֶׁר֩ לֹא־יִגְבְּה֨וּ בְקוֹמָתָ֜ם כָּל־עֲצֵי־מַ֗יִם וְלֹֽא־יִתְּנ֤וּ אֶת־צַמַּרְתָּם֙ אֶל־בֵּ֣ין עֲבֹתִ֔ים וְלֹֽא־יַעַמְד֧וּ אֵלֵיהֶ֛ם בְּגָבְהָ֖ם כָּל־שֹׁ֣תֵי מָ֑יִם כִּֽי־כֻלָּם֩ נִתְּנ֨וּ לַמָּ֜וֶת אֶל־אֶ֣רֶץ תַּחְתִּ֗ית בְּת֛וֹךְ בְּנֵ֥י אָדָ֖ם אֶל־י֥וֹרְדֵי בֽוֹר׃
+TOK: 0:לְמַ֡עַן 1:אֲשֶׁר֩ 2:לֹא־ 3:יִגְבְּה֨וּ 4:בְקוֹמָתָ֜ם 5:כָּל־ 6:עֲצֵי־ 7:מַ֗יִם 8:וְלֹֽא־ 9:יִתְּנ֤וּ 10:אֶת־ 11:צַמַּרְתָּם֙ 12:אֶל־ 13:בֵּ֣ין 14:עֲבֹתִ֔ים 15:וְלֹֽא־ 16:יַעַמְד֧וּ 17:אֵלֵיהֶ֛ם 18:בְּגָבְהָ֖ם 19:כָּל־ 20:שֹׁ֣תֵי 21:מָ֑יִם 22:כִּֽי־ 23:כֻלָּם֩ 24:נִתְּנ֨וּ 25:לַמָּ֜וֶת 26:אֶל־ 27:אֶ֣רֶץ 28:תַּחְתִּ֗ית 29:בְּת֛וֹךְ 30:בְּנֵ֥י 31:אָדָ֖ם 32:אֶל־ 33:י֥וֹרְדֵי 34:בֽוֹר׃
+EN: This happened so that no#0 other#0 trees#0 by the#0 waters would#0 become great in#0 height#0 and#0 set their tops among#0 the#1 clouds, and#1 no#1 other#1 well-watered trees#1 would#1 reach them in#1 height#1. For they have all been consigned to#0 death, to#1 the#2 depths of the#3 earth, among#1 the#4 mortals who descend to#2 the#5 Pit.’
+g 2 = no#0
+g 3 = would#0 become great
+g 4 = in#0 height
+g 6 = trees#0
+g 8 = and#0
+g 9 = set
+g 11 = their tops
+g 14 = the#1 clouds
+g 18 = in#1 height
+g 22 = For
+g 25 = to#0 death
+g 26 = to#1
+g 27 = of the earth
+g 28 = the#2 depths
+g 29 = among#1
+g 33 = who descend
+g 0 1 = so that
+g 7 = by the waters
+g 12 13 = among#0
+g 15 = and#1 no
+g 16 = would#1 reach
+g 17 = them
+s 19 = universal scope expressed by the all-inclusive negative
+t other#1 = supplied comparison with the fallen tree
+g 20 21 = well-watered
+g 23 = they + all
+g 24 = have + been consigned
+g 30 31 = the#4 mortals
+g 32 = to#2
+g 34 = the#5 Pit
+s 5 = universal scope expressed by the all-inclusive negative
+s 10 = unrendered direct-object marker
+t This happened = supplied statement of the action referred to
+t other#0 = supplied comparison with the fallen tree
+t trees#1 = supplied head noun for the water-drinkers
+
+@ 31:15
+HE: כֹּֽה־אָמַ֞ר אֲדֹנָ֣י יְהוִ֗ה בְּי֨וֹם רִדְתּ֤וֹ שְׁא֙וֹלָה֙ הֶאֱבַ֜לְתִּי כִּסֵּ֤תִי עָלָיו֙ אֶת־תְּה֔וֹם וָֽאֶמְנַע֙ נַהֲרוֹתֶ֔יהָ וַיִּכָּלְא֖וּ מַ֣יִם רַבִּ֑ים וָאַקְדִּ֤ר עָלָיו֙ לְבָנ֔וֹן וְכָל־עֲצֵ֥י הַשָּׂדֶ֖ה עָלָ֥יו עֻלְפֶּֽה׃
+TOK: 0:כֹּֽה־ 1:אָמַ֞ר 2:אֲדֹנָ֣י 3:יְהוִ֗ה 4:בְּי֨וֹם 5:רִדְתּ֤וֹ 6:שְׁא֙וֹלָה֙ 7:הֶאֱבַ֜לְתִּי 8:כִּסֵּ֤תִי 9:עָלָיו֙ 10:אֶת־ 11:תְּה֔וֹם 12:וָֽאֶמְנַע֙ 13:נַהֲרוֹתֶ֔יהָ 14:וַיִּכָּלְא֖וּ 15:מַ֣יִם 16:רַבִּ֑ים 17:וָאַקְדִּ֤ר 18:עָלָיו֙ 19:לְבָנ֔וֹן 20:וְכָל־ 21:עֲצֵ֥י 22:הַשָּׂדֶ֖ה 23:עָלָ֥יו 24:עֻלְפֶּֽה׃
+EN: This is what the#0 Lord GOD says: ‘On the#1 day it#0 was brought down to Sheol, I#0 caused mourning. I#1 covered the#2 deep because#0 of#0 it#1; I#2 held back its#0 rivers; its#1 abundant waters were restrained. I#3 made Lebanon mourn for it#2, and all the#3 trees of#1 the#4 field fainted because#1 of#2 it#3.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 Lord
+g 3 = GOD
+g 4 = On the day
+g 5 = it#0 was brought down
+g 6 = to Sheol
+g 7 = I#0 caused mourning
+g 8 = I#1 covered
+g 9 = because#0 of it
+g 11 = the#2 deep
+g 12 = I#2 held back
+g 13 = its#0 rivers
+g 14 = were restrained
+g 15 = waters
+g 18 = for it
+g 20 = and all
+g 21 = the#3 trees
+g 22 = of#1 the field
+g 23 = because#1 of it
+g 24 = fainted
+g 16 = abundant
+g 17 = I#3 made + mourn
+g 19 = Lebanon
+s 10 = unrendered direct-object marker
+t its#1 = supplied possessive for the immense waters
+
+@ 31:16
+HE: מִקּ֤וֹל מַפַּלְתּוֹ֙ הִרְעַ֣שְׁתִּי גוֹיִ֔ם בְּהוֹרִדִ֥י אֹת֛וֹ שְׁא֖וֹלָה אֶת־י֣וֹרְדֵי ב֑וֹר וַיִּנָּ֨חֲמ֜וּ בְּאֶ֤רֶץ תַּחְתִּית֙ כָּל־עֲצֵי־עֵ֔דֶן מִבְחַ֥ר וְטוֹב־לְבָנ֖וֹן כָּל־שֹׁ֥תֵי מָֽיִם׃
+TOK: 0:מִקּ֤וֹל 1:מַפַּלְתּוֹ֙ 2:הִרְעַ֣שְׁתִּי 3:גוֹיִ֔ם 4:בְּהוֹרִדִ֥י 5:אֹת֛וֹ 6:שְׁא֖וֹלָה 7:אֶת־ 8:י֣וֹרְדֵי 9:ב֑וֹר 10:וַיִּנָּ֨חֲמ֜וּ 11:בְּאֶ֤רֶץ 12:תַּחְתִּית֙ 13:כָּל־ 14:עֲצֵי־ 15:עֵ֔דֶן 16:מִבְחַ֥ר 17:וְטוֹב־ 18:לְבָנ֖וֹן 19:כָּל־ 20:שֹׁ֥תֵי 21:מָֽיִם׃
+EN: I#0 made the#0 nations quake at the#1 sound of#0 its downfall, when I#1 cast it down to#0 Sheol with those who descend to#1 the#2 Pit.  Then all#0 the#3 trees#0 of#1 Eden, the#4 choicest and best of#2 Lebanon, all#1 the#5 well-watered trees#1, were consoled in the#6 earth below.
+g 0 = at the sound
+g 1 = of#0 its downfall
+g 6 = to#0 Sheol
+g 7 = with
+g 8 = those who descend
+g 9 = to#1 the Pit
+g 11 = in the earth
+g 12 = below
+g 14 = the#3 trees
+g 15 = of#1 Eden
+g 16 = the#4 choicest
+g 17 = and best
+g 18 = of#2 Lebanon
+g 19 = all#1
+g 2 = I#0 made + quake
+g 3 = the#0 nations
+g 4 = when I cast + down
+g 5 = it
+g 10 = Then + were consoled
+g 13 = all#0
+g 20 21 = the#5 + well-watered
+t trees#1 = English identifies the group of water-drinkers
+
+@ 31:17
+HE: גַּם־הֵ֗ם אִתּ֛וֹ יָרְד֥וּ שְׁא֖וֹלָה אֶל־חַלְלֵי־חָ֑רֶב וּזְרֹע֛וֹ יָשְׁב֥וּ בְצִלּ֖וֹ בְּת֥וֹךְ גּוֹיִֽם׃
+TOK: 0:גַּם־ 1:הֵ֗ם 2:אִתּ֛וֹ 3:יָרְד֥וּ 4:שְׁא֖וֹלָה 5:אֶל־ 6:חַלְלֵי־ 7:חָ֑רֶב 8:וּזְרֹע֛וֹ 9:יָשְׁב֥וּ 10:בְצִלּ֖וֹ 11:בְּת֥וֹךְ 12:גּוֹיִֽם׃
+EN: They too descended with it to#0 Sheol, to#1 those slain by the#0 sword. As its#0 allies they had lived in its#1 shade among the#1 nations.
+g 0 = too
+g 1 = They
+g 2 = with it
+g 3 = descended
+g 4 = to#0 Sheol
+g 5 = to#1
+g 6 = those slain
+g 7 = by the sword
+g 8 = As its allies
+g 9 = they had lived
+g 10 = in its shade
+g 11 = among
+g 12 = the#1 nations
+
+@ 31:18
+HE: אֶל־מִ֨י דָמִ֥יתָ כָּ֛כָה בְּכָב֥וֹד וּבְגֹ֖דֶל בַּעֲצֵי־עֵ֑דֶן וְהוּרַדְתָּ֨ אֶת־עֲצֵי־עֵ֜דֶן אֶל־אֶ֣רֶץ תַּחְתִּ֗ית בְּת֨וֹךְ עֲרֵלִ֤ים תִּשְׁכַּב֙ אֶת־חַלְלֵי־חֶ֔רֶב ה֤וּא פַרְעֹה֙ וְכָל־הֲמוֹנֹ֔ה נְאֻ֖ם אֲדֹנָ֥י יְהוִֽה׃
+TOK: 0:אֶל־ 1:מִ֨י 2:דָמִ֥יתָ 3:כָּ֛כָה 4:בְּכָב֥וֹד 5:וּבְגֹ֖דֶל 6:בַּעֲצֵי־ 7:עֵ֑דֶן 8:וְהוּרַדְתָּ֨ 9:אֶת־ 10:עֲצֵי־ 11:עֵ֜דֶן 12:אֶל־ 13:אֶ֣רֶץ 14:תַּחְתִּ֗ית 15:בְּת֨וֹךְ 16:עֲרֵלִ֤ים 17:תִּשְׁכַּב֙ 18:אֶת־ 19:חַלְלֵי־ 20:חֶ֔רֶב 21:ה֤וּא 22:פַרְעֹה֙ 23:וְכָל־ 24:הֲמוֹנֹ֔ה 25:נְאֻ֖ם 26:אֲדֹנָ֥י 27:יְהוִֽה׃
+EN: Who then is#0 like you in glory and#0 greatness among#0 the#0 trees#0 of#0 Eden#0? You#0 also will#0 be#0 brought down to#0 the#1 depths of#1 the#2 earth to#1 be#1 with#0 the#3 trees#1 of#2 Eden#1. You#1 will#1 lie among#1 the#4 uncircumcised, with#1 those slain by the#5 sword. This is#1 Pharaoh and#1 all his multitude, declares the#6 Lord GOD.’”
+g 1 = Who
+g 3 = then
+g 4 = in glory
+g 5 = and#0 greatness
+g 6 = among#0 the trees
+g 7 = of#0 Eden
+g 8 = You#0 also will be brought down
+g 10 = the#3 trees
+g 11 = of#2 Eden
+g 13 = of#1 the earth
+g 15 = among#1
+g 16 = the#4 uncircumcised
+g 17 = You#1 will lie
+g 18 = with#1
+g 19 = those slain
+g 20 = by the sword
+g 21 = This
+g 22 = Pharaoh
+g 23 = and#1 all
+g 24 = his multitude
+g 25 = declares
+g 26 = the#6 Lord
+g 27 = GOD
+g 2 = is#0 like + you
+g 9 = with#0
+g 12 = to#0
+g 14 = the#1 depths
+s 0 = direction of comparison expressed by like
+t to#1 be = supplied restatement of the shared destination
+t is#1 = supplied copula

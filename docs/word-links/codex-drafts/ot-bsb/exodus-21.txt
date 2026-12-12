@@ -1,0 +1,626 @@
+# Old Testament BSB review: Exodus 21
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 21:1
+HE: וְאֵ֙לֶּה֙ הַמִּשְׁפָּטִ֔ים אֲשֶׁ֥ר תָּשִׂ֖ים לִפְנֵיהֶֽם׃
+TOK: 0:וְאֵ֙לֶּה֙ 1:הַמִּשְׁפָּטִ֔ים 2:אֲשֶׁ֥ר 3:תָּשִׂ֖ים 4:לִפְנֵיהֶֽם׃
+EN: “These are#0 the ordinances that you are#1 to set before them:
+g 0 = These
+g 1 = the ordinances
+g 2 = that
+g 3 = you are to set
+g 4 = before them
+t are#0 = The BSB supplies a copula before “the ordinances”.
+
+@ 21:2
+HE: כִּ֤י תִקְנֶה֙ עֶ֣בֶד עִבְרִ֔י שֵׁ֥שׁ שָׁנִ֖ים יַעֲבֹ֑ד וּבַ֨שְּׁבִעִ֔ת יֵצֵ֥א לַֽחָפְשִׁ֖י חִנָּֽם׃
+TOK: 0:כִּ֤י 1:תִקְנֶה֙ 2:עֶ֣בֶד 3:עִבְרִ֔י 4:שֵׁ֥שׁ 5:שָׁנִ֖ים 6:יַעֲבֹ֑ד 7:וּבַ֨שְּׁבִעִ֔ת 8:יֵצֵ֥א 9:לַֽחָפְשִׁ֖י 10:חִנָּֽם׃
+EN: If you#0 buy a Hebrew servant, he#0 is to serve you#1 for six years. But in the seventh year, he#1 shall go free without paying anything.
+g 0 = If
+g 1 = you#0 buy
+g 2 = servant
+g 3 = a Hebrew
+g 4 = six
+g 5 = for + years
+g 6 = he#0 is to serve
+g 7 = But in the seventh
+g 8 = he#1 shall go
+g 9 = free
+g 10 = without paying anything
+t you#1 = The verb “serve” has no object suffix.
+t year = The BSB supplies the unit after the ordinal “seventh”.
+
+@ 21:3
+HE: אִם־בְּגַפּ֥וֹ יָבֹ֖א בְּגַפּ֣וֹ יֵצֵ֑א אִם־בַּ֤עַל אִשָּׁה֙ ה֔וּא וְיָצְאָ֥ה אִשְׁתּ֖וֹ עִמּֽוֹ׃
+TOK: 0:אִם־ 1:בְּגַפּ֥וֹ 2:יָבֹ֖א 3:בְּגַפּ֣וֹ 4:יֵצֵ֑א 5:אִם־ 6:בַּ֤עַל 7:אִשָּׁה֙ 8:ה֔וּא 9:וְיָצְאָ֥ה 10:אִשְׁתּ֖וֹ 11:עִמּֽוֹ׃
+EN: If he#0 arrived#0 alone#0, he#1 is#0 to#0 leave#0 alone#1; if he#2 arrived#1 with#0 a wife, she is#1 to#1 leave#1 with#1 him.
+g 0 = If
+g 1 = alone#0
+g 2 = he#0 arrived + arrived#1 // The BSB repeats the arrival verb in the second condition.
+g 3 = alone#1
+g 4 = he#1 is to leave
+g 5 = if
+g 6 = with#0 // The BSB uses accompaniment for the relation “husband of”.
+g 7 = a wife
+g 8 = he#2
+g 9 = is#1 to leave
+g 10 = she // The BSB refers to the named wife by a pronoun.
+g 11 = with#1 him
+
+@ 21:4
+HE: אִם־אֲדֹנָיו֙ יִתֶּן־ל֣וֹ אִשָּׁ֔ה וְיָלְדָה־ל֥וֹ בָנִ֖ים א֣וֹ בָנ֑וֹת הָאִשָּׁ֣ה וִילָדֶ֗יהָ תִּהְיֶה֙ לַֽאדֹנֶ֔יהָ וְה֖וּא יֵצֵ֥א בְגַפּֽוֹ׃
+TOK: 0:אִם־ 1:אֲדֹנָיו֙ 2:יִתֶּן־ 3:ל֣וֹ 4:אִשָּׁ֔ה 5:וְיָלְדָה־ 6:ל֥וֹ 7:בָנִ֖ים 8:א֣וֹ 9:בָנ֑וֹת 10:הָאִשָּׁ֣ה 11:וִילָדֶ֗יהָ 12:תִּהְיֶה֙ 13:לַֽאדֹנֶ֔יהָ 14:וְה֖וּא 15:יֵצֵ֥א 16:בְגַפּֽוֹ׃
+EN: If his master#0 gives him#0 a wife and#0 she bears him#1 sons or daughters, the#0 woman and#1 her#0 children shall#0 belong to her#1 master#1, and#2 only the#1 man shall#1 go free.
+g 0 = If
+g 1 = his master
+g 2 = gives
+g 3 = him#0
+g 4 = a wife
+g 5 = and#0 she bears
+g 6 = him#1
+g 7 = sons
+g 8 = or
+g 9 = daughters
+g 10 = the#0 woman
+g 11 = and#1 her children
+g 12 = shall#0 belong
+g 13 = to her master
+g 14 = and#2 + the#1 man
+g 15 = shall#1 go free
+g 16 = only // The BSB renders the stipulation “by himself” as “only”.
+
+@ 21:5
+HE: וְאִם־אָמֹ֤ר יֹאמַר֙ הָעֶ֔בֶד אָהַ֙בְתִּי֙ אֶת־אֲדֹנִ֔י אֶת־אִשְׁתִּ֖י וְאֶת־בָּנָ֑י לֹ֥א אֵצֵ֖א חָפְשִֽׁי׃
+TOK: 0:וְאִם־ 1:אָמֹ֤ר 2:יֹאמַר֙ 3:הָעֶ֔בֶד 4:אָהַ֙בְתִּי֙ 5:אֶת־ 6:אֲדֹנִ֔י 7:אֶת־ 8:אִשְׁתִּ֖י 9:וְאֶת־ 10:בָּנָ֑י 11:לֹ֥א 12:אֵצֵ֖א 13:חָפְשִֽׁי׃
+EN: But if the servant declares, ‘I#0 love my#0 master and#0 my#1 wife and#1 children; I#1 do not want to go free,’
+g 0 = But if
+g 1 2 = declares
+g 3 = the servant
+g 4 = I#0 love
+g 6 = my#0 master
+g 8 = my#1 wife
+g 9 = and#1
+g 10 = children
+g 11 = not
+g 12 = I#1 do + want to go
+g 13 = free
+s 5 7 = The object marker has no English counterpart.
+t and#0 = The BSB supplies a conjunction before “my wife”.
+
+@ 21:6
+HE: וְהִגִּישׁ֤וֹ אֲדֹנָיו֙ אֶל־הָ֣אֱלֹהִ֔ים וְהִגִּישׁוֹ֙ אֶל־הַדֶּ֔לֶת א֖וֹ אֶל־הַמְּזוּזָ֑ה וְרָצַ֨ע אֲדֹנָ֤יו אֶת־אָזְנוֹ֙ בַּמַּרְצֵ֔עַ וַעֲבָד֖וֹ לְעֹלָֽם׃
+TOK: 0:וְהִגִּישׁ֤וֹ 1:אֲדֹנָיו֙ 2:אֶל־ 3:הָ֣אֱלֹהִ֔ים 4:וְהִגִּישׁוֹ֙ 5:אֶל־ 6:הַדֶּ֔לֶת 7:א֖וֹ 8:אֶל־ 9:הַמְּזוּזָ֑ה 10:וְרָצַ֨ע 11:אֲדֹנָ֤יו 12:אֶת־ 13:אָזְנוֹ֙ 14:בַּמַּרְצֵ֔עַ 15:וַעֲבָד֖וֹ 16:לְעֹלָֽם׃
+EN: then his#0 master#0 is to#0 bring him#0 before the#0 judges. And he#0 shall#0 take him#1 to#1 the#1 door or doorpost and pierce his#1 ear with an awl. Then he#1 shall#1 serve his#2 master#1 for life.
+g 0 = then + is to bring him
+g 1 = his#0 master
+g 2 = before
+g 3 = the#0 judges
+g 4 = And he shall take him
+g 5 = to#1
+g 6 = the#1 door
+g 7 = or
+g 9 = doorpost
+g 10 = and pierce
+g 13 = his#1 ear
+g 14 = with an awl
+g 15 = Then he shall serve his master // The BSB names the master for the pronominal suffix “him”.
+g 16 = for life
+s 8 = The BSB uses “to” only once for either location.
+s 11 = The BSB does not repeat the subject “his master” before “pierce”.
+s 12 = The object marker has no English counterpart.
+
+@ 21:7
+HE: וְכִֽי־יִמְכֹּ֥ר אִ֛ישׁ אֶת־בִּתּ֖וֹ לְאָמָ֑ה לֹ֥א תֵצֵ֖א כְּצֵ֥את הָעֲבָדִֽים׃
+TOK: 0:וְכִֽי־ 1:יִמְכֹּ֥ר 2:אִ֛ישׁ 3:אֶת־ 4:בִּתּ֖וֹ 5:לְאָמָ֑ה 6:לֹ֥א 7:תֵצֵ֖א 8:כְּצֵ֥את 9:הָעֲבָדִֽים׃
+EN: And if a#0 man sells his daughter as#0 a#1 servant, she is not to go free as#1 the menservants do.
+g 0 = And if
+g 1 = sells
+g 2 = a#0 man
+g 4 = his daughter
+g 5 = as#0 a servant
+g 6 = not
+g 7 = she is + to go free
+g 8 = as#1 + do
+g 9 = the menservants
+s 3 = The object marker has no English counterpart.
+
+@ 21:8
+HE: אִם־רָעָ֞ה בְּעֵינֵ֧י אֲדֹנֶ֛יהָ אֲשֶׁר־לא יְעָדָ֖הּ וְהֶפְדָּ֑הּ לְעַ֥ם נָכְרִ֛י לֹא־יִמְשֹׁ֥ל לְמָכְרָ֖הּ בְּבִגְדוֹ־בָֽהּ׃
+TOK: 0:אִם־ 1:רָעָ֞ה 2:בְּעֵינֵ֧י 3:אֲדֹנֶ֛יהָ 4:אֲשֶׁר־ 5:לא 6:יְעָדָ֖הּ 7:וְהֶפְדָּ֑הּ 8:לְעַ֥ם 9:נָכְרִ֛י 10:לֹא־ 11:יִמְשֹׁ֥ל 12:לְמָכְרָ֖הּ 13:בְּבִגְדוֹ־ 14:בָֽהּ׃
+EN: If she is displeasing in the eyes of her#0 master who had designated her#1 for himself, he#0 must allow her#2 to#0 be redeemed. He has#0 no right to#1 sell her#3 to#2 foreigners, since he#1 has#1 broken faith with her#4.
+g 0 = If
+g 1 = she + displeasing
+g 2 = in the eyes
+g 3 = of her master
+g 4 = who
+g 5 = for himself // The written לא means “not” and the BSB renders the qere לוֹ “for him” reflexively.
+g 6 = had designated her
+g 7 = he#0 must allow her to be redeemed
+g 8 = to#2
+g 9 = foreigners
+g 10 = no
+g 11 = He has + right
+g 12 = to#1 sell her
+g 13 = since he has broken faith
+g 14 = with her
+t is = The BSB supplies a copula before “displeasing”.
+
+@ 21:9
+HE: וְאִם־לִבְנ֖וֹ יִֽיעָדֶ֑נָּה כְּמִשְׁפַּ֥ט הַבָּנ֖וֹת יַעֲשֶׂה־לָּֽה׃
+TOK: 0:וְאִם־ 1:לִבְנ֖וֹ 2:יִֽיעָדֶ֑נָּה 3:כְּמִשְׁפַּ֥ט 4:הַבָּנ֖וֹת 5:יַעֲשֶׂה־ 6:לָּֽה׃
+EN: And if he#0 chooses her#0 for his son, he#1 must deal with#0 her#1 as with#1 a daughter.
+g 0 = And if
+g 1 = for his son
+g 2 = he#0 chooses her
+g 3 = as with
+g 4 = a daughter
+g 5 = he#1 must deal
+g 6 = with#0 her
+
+@ 21:10
+HE: אִם־אַחֶ֖רֶת יִֽקַּֽח־ל֑וֹ שְׁאֵרָ֛הּ כְּסוּתָ֥הּ וְעֹנָתָ֖הּ לֹ֥א יִגְרָֽע׃
+TOK: 0:אִם־ 1:אַחֶ֖רֶת 2:יִֽקַּֽח־ 3:ל֑וֹ 4:שְׁאֵרָ֛הּ 5:כְּסוּתָ֥הּ 6:וְעֹנָתָ֖הּ 7:לֹ֥א 8:יִגְרָֽע׃
+EN: If he#0 takes another wife#0, he#1 must not reduce the food, clothing, or marital rights of his first wife#1.
+g 0 = If
+g 1 = another wife
+g 2 = he#0 takes
+g 4 = the food
+g 5 = clothing
+g 6 = or marital rights + of + wife#1 // The noun “wife” identifies the referent of the Hebrew possessive suffix.
+g 7 = not
+g 8 = he#1 must + reduce
+s 3 = The BSB leaves לוֹ “for himself” implicit after “takes”.
+t his first = The BSB supplies this description of the wife.
+
+@ 21:11
+HE: וְאִם־שְׁלָ֨שׁ־אֵ֔לֶּה לֹ֥א יַעֲשֶׂ֖ה לָ֑הּ וְיָצְאָ֥ה חִנָּ֖ם אֵ֥ין כָּֽסֶף׃
+TOK: 0:וְאִם־ 1:שְׁלָ֨שׁ־ 2:אֵ֔לֶּה 3:לֹ֥א 4:יַעֲשֶׂ֖ה 5:לָ֑הּ 6:וְיָצְאָ֥ה 7:חִנָּ֖ם 8:אֵ֥ין 9:כָּֽסֶף׃
+EN: If, however, he does not provide her with these three things, she is free to go without monetary payment.
+g 0 = If, however
+g 1 = three things
+g 2 = these
+g 3 = not
+g 4 = he does + provide + with
+g 5 = her
+g 6 = she is + to go
+g 7 = free // The BSB renders חִנָּם in its description of the release.
+g 8 = without
+g 9 = monetary payment
+
+@ 21:12
+HE: מַכֵּ֥ה אִ֛ישׁ וָמֵ֖ת מ֥וֹת יוּמָֽת׃
+TOK: 0:מַכֵּ֥ה 1:אִ֛ישׁ 2:וָמֵ֖ת 3:מ֥וֹת 4:יוּמָֽת׃
+EN: Whoever strikes and kills a man must surely be put to death.
+g 0 = Whoever strikes
+g 1 = a man
+g 2 = and kills
+g 3 4 = must surely be put to death
+
+@ 21:13
+HE: וַאֲשֶׁר֙ לֹ֣א צָדָ֔ה וְהָאֱלֹהִ֖ים אִנָּ֣ה לְיָד֑וֹ וְשַׂמְתִּ֤י לְךָ֙ מָק֔וֹם אֲשֶׁ֥ר יָנ֖וּס שָֽׁמָּה׃
+TOK: 0:וַאֲשֶׁר֙ 1:לֹ֣א 2:צָדָ֔ה 3:וְהָאֱלֹהִ֖ים 4:אִנָּ֣ה 5:לְיָד֑וֹ 6:וְשַׂמְתִּ֤י 7:לְךָ֙ 8:מָק֔וֹם 9:אֲשֶׁ֥ר 10:יָנ֖וּס 11:שָֽׁמָּה׃
+EN: If, however, he#0 did not lie in wait, but God allowed it to happen, then I will appoint for you a place where he#1 may flee.
+g 0 = If, however
+g 1 = not
+g 2 = he#0 did + lie in wait
+g 3 = but God
+g 4 = allowed + to happen
+g 6 = then I will appoint
+g 7 = for you
+g 8 = a place
+g 9 11 = where
+g 10 = he#1 may flee
+s 5 = The BSB leaves the destination “to his hand” implicit.
+t it = The BSB supplies the object in “allowed it to happen”.
+
+@ 21:14
+HE: וְכִֽי־יָזִ֥ד אִ֛ישׁ עַל־רֵעֵ֖הוּ לְהָרְג֣וֹ בְעָרְמָ֑ה מֵעִ֣ם מִזְבְּחִ֔י תִּקָּחֶ֖נּוּ לָמֽוּת׃
+TOK: 0:וְכִֽי־ 1:יָזִ֥ד 2:אִ֛ישׁ 3:עַל־ 4:רֵעֵ֖הוּ 5:לְהָרְג֣וֹ 6:בְעָרְמָ֑ה 7:מֵעִ֣ם 8:מִזְבְּחִ֔י 9:תִּקָּחֶ֖נּוּ 10:לָמֽוּת׃
+EN: But if a man schemes and acts willfully against his neighbor to#0 kill him#0, you must take him#1 away from My altar to#1 be put to#2 death.
+g 0 = But if
+g 1 = acts willfully
+g 2 = a man
+g 3 = against
+g 4 = his neighbor
+g 5 = to#0 kill him
+g 6 = schemes
+g 7 = away from
+g 8 = My altar
+g 9 = you must take him
+g 10 = to#1 be put to death
+t and = The BSB coordinates “schemes” and “acts” without a conjunction on יָזִד.
+
+@ 21:15
+HE: וּמַכֵּ֥ה אָבִ֛יו וְאִמּ֖וֹ מ֥וֹת יוּמָֽת׃
+TOK: 0:וּמַכֵּ֥ה 1:אָבִ֛יו 2:וְאִמּ֖וֹ 3:מ֥וֹת 4:יוּמָֽת׃
+EN: Whoever strikes his father or mother must surely be put to death.
+g 0 = Whoever strikes
+g 1 = his father
+g 2 = or mother
+g 3 4 = must surely be put to death
+
+@ 21:16
+HE: וְגֹנֵ֨ב אִ֧ישׁ וּמְכָר֛וֹ וְנִמְצָ֥א בְיָד֖וֹ מ֥וֹת יוּמָֽת׃
+TOK: 0:וְגֹנֵ֨ב 1:אִ֧ישׁ 2:וּמְכָר֛וֹ 3:וְנִמְצָ֥א 4:בְיָד֖וֹ 5:מ֥וֹת 6:יוּמָֽת׃
+EN: Whoever kidnaps another man#0 must be put to death, whether he sells him or the man#1 is found in his possession.
+g 0 = Whoever kidnaps
+g 1 = another man + the man // The BSB repeats the Hebrew noun as the subject of the alternative.
+g 2 = whether he sells him
+g 3 = or + is found
+g 4 = in his possession
+g 5 6 = must be put to death
+
+@ 21:17
+HE: וּמְקַלֵּ֥ל אָבִ֛יו וְאִמּ֖וֹ מ֥וֹת יוּמָֽת׃
+TOK: 0:וּמְקַלֵּ֥ל 1:אָבִ֛יו 2:וְאִמּ֖וֹ 3:מ֥וֹת 4:יוּמָֽת׃
+EN: Anyone who curses his father or mother must surely be put to death.
+g 0 = Anyone who curses
+g 1 = his father
+g 2 = or mother
+g 3 4 = must surely be put to death
+
+@ 21:18
+HE: וְכִֽי־יְרִיבֻ֣ן אֲנָשִׁ֔ים וְהִכָּה־אִישׁ֙ אֶת־רֵעֵ֔הוּ בְּאֶ֖בֶן א֣וֹ בְאֶגְרֹ֑ף וְלֹ֥א יָמ֖וּת וְנָפַ֥ל לְמִשְׁכָּֽב׃
+TOK: 0:וְכִֽי־ 1:יְרִיבֻ֣ן 2:אֲנָשִׁ֔ים 3:וְהִכָּה־ 4:אִישׁ֙ 5:אֶת־ 6:רֵעֵ֔הוּ 7:בְּאֶ֖בֶן 8:א֣וֹ 9:בְאֶגְרֹ֑ף 10:וְלֹ֥א 11:יָמ֖וּת 12:וְנָפַ֥ל 13:לְמִשְׁכָּֽב׃
+EN: If men are quarreling and#0 one strikes the other with a#0 stone or a#1 fist, and#1 he does not die but is confined to bed,
+g 0 = If
+g 1 = are quarreling
+g 2 = men
+g 3 = and#0 + strikes
+g 4 = one
+g 6 = the other
+g 7 = with a stone
+g 8 = or
+g 9 = a#1 fist
+g 10 = and#1 + not
+g 11 = he does + die
+g 12 = but is confined
+g 13 = to bed
+s 5 = The object marker has no English counterpart.
+
+@ 21:19
+HE: אִם־יָק֞וּם וְהִתְהַלֵּ֥ךְ בַּח֛וּץ עַל־מִשְׁעַנְתּ֖וֹ וְנִקָּ֣ה הַמַּכֶּ֑ה רַ֥ק שִׁבְתּ֛וֹ יִתֵּ֖ן וְרַפֹּ֥א יְרַפֵּֽא׃
+TOK: 0:אִם־ 1:יָק֞וּם 2:וְהִתְהַלֵּ֥ךְ 3:בַּח֛וּץ 4:עַל־ 5:מִשְׁעַנְתּ֖וֹ 6:וְנִקָּ֣ה 7:הַמַּכֶּ֑ה 8:רַ֥ק 9:שִׁבְתּ֛וֹ 10:יִתֵּ֖ן 11:וְרַפֹּ֥א 12:יְרַפֵּֽא׃
+EN: then the#0 one who struck him shall go unpunished, as#0 long as#1 the#1 other can get up and#0 walk around outside with his#0 staff. Nevertheless, he#0 must compensate the#2 man for his#1 lost work and#1 see that he#1 is completely healed.
+g 0 = as#0 long as
+g 1 = can get up
+g 2 = and#0 walk around
+g 3 = outside
+g 4 = with
+g 5 = his#0 staff
+g 6 = then + shall go unpunished
+g 7 = the#0 one who struck
+g 8 = Nevertheless
+g 9 = his#1 lost work
+g 10 = he#0 must compensate + for
+g 11 12 = and#1 see that he is completely healed
+t the#1 other = The BSB supplies the subject of “gets up”.
+t him = No object suffix is attached to “struck”.
+t the#2 man = The BSB supplies the recipient of the compensation.
+
+@ 21:20
+HE: וְכִֽי־יַכֶּה֩ אִ֨ישׁ אֶת־עַבְדּ֜וֹ א֤וֹ אֶת־אֲמָתוֹ֙ בַּשֵּׁ֔בֶט וּמֵ֖ת תַּ֣חַת יָד֑וֹ נָקֹ֖ם יִנָּקֵֽם׃
+TOK: 0:וְכִֽי־ 1:יַכֶּה֩ 2:אִ֨ישׁ 3:אֶת־ 4:עַבְדּ֜וֹ 5:א֤וֹ 6:אֶת־ 7:אֲמָתוֹ֙ 8:בַּשֵּׁ֔בֶט 9:וּמֵ֖ת 10:תַּ֣חַת 11:יָד֑וֹ 12:נָקֹ֖ם 13:יִנָּקֵֽם׃
+EN: If a#0 man strikes his#0 manservant or maidservant with a#1 rod, and the servant dies by his#1 hand, he shall surely be punished.
+g 0 = If
+g 1 = strikes
+g 2 = a#0 man
+g 4 = his#0 manservant
+g 5 = or
+g 7 = maidservant
+g 8 = with a rod
+g 9 = and + dies
+g 10 = by
+g 11 = his#1 hand
+g 12 13 = he shall surely be punished
+s 3 6 = The object marker has no English counterpart.
+t the servant = The BSB supplies the subject where the Hebrew has a verb ending.
+
+@ 21:21
+HE: אַ֥ךְ אִם־י֛וֹם א֥וֹ יוֹמַ֖יִם יַעֲמֹ֑ד לֹ֣א יֻקַּ֔ם כִּ֥י כַסְפּ֖וֹ הֽוּא׃
+TOK: 0:אַ֥ךְ 1:אִם־ 2:י֛וֹם 3:א֥וֹ 4:יוֹמַ֖יִם 5:יַעֲמֹ֑ד 6:לֹ֣א 7:יֻקַּ֔ם 8:כִּ֥י 9:כַסְפּ֖וֹ 10:הֽוּא׃
+EN: However, if the#0 servant#0 gets up after a day or two, the#1 owner shall not be punished, since the#2 servant#1 is his property.
+g 0 = However
+g 1 = if
+g 2 = after a day
+g 3 = or
+g 4 = two
+g 5 = gets up
+g 6 = not
+g 7 = shall + be punished
+g 8 = since
+g 9 = his property
+g 10 = the#2 servant
+t the#0 servant = The BSB supplies the subject where the Hebrew has a verb ending.
+t the#1 owner = The BSB supplies the subject of the passive verb.
+t is = The BSB supplies a copula and הוּא is rendered “the servant”.
+
+@ 21:22
+HE: וְכִֽי־יִנָּצ֣וּ אֲנָשִׁ֗ים וְנָ֨גְפ֜וּ אִשָּׁ֤ה הָרָה֙ וְיָצְא֣וּ יְלָדֶ֔יהָ וְלֹ֥א יִהְיֶ֖ה אָס֑וֹן עָנ֣וֹשׁ יֵעָנֵ֗שׁ כַּֽאֲשֶׁ֨ר יָשִׁ֤ית עָלָיו֙ בַּ֣עַל הָֽאִשָּׁ֔ה וְנָתַ֖ן בִּפְלִלִֽים׃
+TOK: 0:וְכִֽי־ 1:יִנָּצ֣וּ 2:אֲנָשִׁ֗ים 3:וְנָ֨גְפ֜וּ 4:אִשָּׁ֤ה 5:הָרָה֙ 6:וְיָצְא֣וּ 7:יְלָדֶ֔יהָ 8:וְלֹ֥א 9:יִהְיֶ֖ה 10:אָס֑וֹן 11:עָנ֣וֹשׁ 12:יֵעָנֵ֗שׁ 13:כַּֽאֲשֶׁ֨ר 14:יָשִׁ֤ית 15:עָלָיו֙ 16:בַּ֣עַל 17:הָֽאִשָּׁ֔ה 18:וְנָתַ֖ן 19:בִּפְלִלִֽים׃
+EN: If men who are fighting strike a pregnant woman and#0 her child is#0 born prematurely, but there is#1 no further injury, he shall surely be fined as#0 the#0 woman’s husband demands and#1 as#1 the#1 court allows.
+g 0 = If
+g 1 = who are fighting
+g 2 = men
+g 3 = strike
+g 4 = woman
+g 5 = a pregnant
+g 6 = and#0 + is#0 born prematurely
+g 7 = her child
+g 8 = but + no
+g 9 = there is
+g 10 = injury
+g 11 12 = he shall surely be fined
+g 13 = as#0
+g 14 = demands
+g 16 = husband
+g 17 = the#0 woman’s
+g 18 19 = and#1 as the court allows // The BSB renders the requirement to pay according to the judges.
+s 15 = The BSB leaves “on him” implicit in “demands”.
+t further = The Hebrew gives no separate modifier of “injury”.
+
+@ 21:23
+HE: וְאִם־אָס֖וֹן יִהְיֶ֑ה וְנָתַתָּ֥ה נֶ֖פֶשׁ תַּ֥חַת נָֽפֶשׁ׃
+TOK: 0:וְאִם־ 1:אָס֖וֹן 2:יִהְיֶ֑ה 3:וְנָתַתָּ֥ה 4:נֶ֖פֶשׁ 5:תַּ֥חַת 6:נָֽפֶשׁ׃
+EN: But if a#0 serious injury results, then you must require a#1 life#0 for a#2 life#1—
+g 0 = But if
+g 1 = a#0 serious injury
+g 2 = results
+g 3 = then you must require
+g 4 = a#1 life
+g 5 = for
+g 6 = a#2 life
+
+@ 21:24
+HE: עַ֚יִן תַּ֣חַת עַ֔יִן שֵׁ֖ן תַּ֣חַת שֵׁ֑ן יָ֚ד תַּ֣חַת יָ֔ד רֶ֖גֶל תַּ֥חַת רָֽגֶל׃
+TOK: 0:עַ֚יִן 1:תַּ֣חַת 2:עַ֔יִן 3:שֵׁ֖ן 4:תַּ֣חַת 5:שֵׁ֑ן 6:יָ֚ד 7:תַּ֣חַת 8:יָ֔ד 9:רֶ֖גֶל 10:תַּ֥חַת 11:רָֽגֶל׃
+EN: eye#0 for#0 eye#1, tooth#0 for#1 tooth#1, hand#0 for#2 hand#1, foot#0 for#3 foot#1,
+g 0 = eye#0
+g 1 = for#0
+g 2 = eye#1
+g 3 = tooth#0
+g 4 = for#1
+g 5 = tooth#1
+g 6 = hand#0
+g 7 = for#2
+g 8 = hand#1
+g 9 = foot#0
+g 10 = for#3
+g 11 = foot#1
+
+@ 21:25
+HE: כְּוִיָּה֙ תַּ֣חַת כְּוִיָּ֔ה פֶּ֖צַע תַּ֣חַת פָּ֑צַע חַבּוּרָ֕ה תַּ֖חַת חַבּוּרָֽה׃
+TOK: 0:כְּוִיָּה֙ 1:תַּ֣חַת 2:כְּוִיָּ֔ה 3:פֶּ֖צַע 4:תַּ֣חַת 5:פָּ֑צַע 6:חַבּוּרָ֕ה 7:תַּ֖חַת 8:חַבּוּרָֽה׃
+EN: burn#0 for#0 burn#1, wound#0 for#1 wound#1, and stripe#0 for#2 stripe#1.
+g 0 = burn#0
+g 1 = for#0
+g 2 = burn#1
+g 3 = wound#0
+g 4 = for#1
+g 5 = wound#1
+g 6 = stripe#0
+g 7 = for#2
+g 8 = stripe#1
+t and = The BSB supplies a conjunction before the last pair.
+
+@ 21:26
+HE: וְכִֽי־יַכֶּ֨ה אִ֜ישׁ אֶת־עֵ֥ין עַבְדּ֛וֹ אֽוֹ־אֶת־עֵ֥ין אֲמָת֖וֹ וְשִֽׁחֲתָ֑הּ לַֽחָפְשִׁ֥י יְשַׁלְּחֶ֖נּוּ תַּ֥חַת עֵינֽוֹ׃
+TOK: 0:וְכִֽי־ 1:יַכֶּ֨ה 2:אִ֜ישׁ 3:אֶת־ 4:עֵ֥ין 5:עַבְדּ֛וֹ 6:אֽוֹ־ 7:אֶת־ 8:עֵ֥ין 9:אֲמָת֖וֹ 10:וְשִֽׁחֲתָ֑הּ 11:לַֽחָפְשִׁ֥י 12:יְשַׁלְּחֶ֖נּוּ 13:תַּ֥חַת 14:עֵינֽוֹ׃
+EN: If a man strikes and blinds the#0 eye#0 of his manservant or maidservant, he must let the#1 servant go free as compensation for the#2 eye#1.
+g 0 = If
+g 1 = strikes
+g 2 = a man
+g 4 = the#0 eye
+g 5 = of his manservant
+g 6 = or
+g 9 = maidservant
+g 10 = and blinds
+g 11 = free
+g 12 = he must let the servant go
+g 13 = as compensation for
+g 14 = the#2 eye
+s 3 7 = The object marker has no English counterpart.
+s 8 = The BSB states the eye once for either servant.
+
+@ 21:27
+HE: וְאִם־שֵׁ֥ן עַבְדּ֛וֹ אֽוֹ־שֵׁ֥ן אֲמָת֖וֹ יַפִּ֑יל לַֽחָפְשִׁ֥י יְשַׁלְּחֶ֖נּוּ תַּ֥חַת שִׁנּֽוֹ׃
+TOK: 0:וְאִם־ 1:שֵׁ֥ן 2:עַבְדּ֛וֹ 3:אֽוֹ־ 4:שֵׁ֥ן 5:אֲמָת֖וֹ 6:יַפִּ֑יל 7:לַֽחָפְשִׁ֥י 8:יְשַׁלְּחֶ֖נּוּ 9:תַּ֥חַת 10:שִׁנּֽוֹ׃
+EN: And if he#0 knocks out the#0 tooth#0 of his manservant or maidservant, he#1 must let the#1 servant go free as compensation for the#2 tooth#1.
+g 0 = And if
+g 1 = the#0 tooth
+g 2 = of his manservant
+g 3 = or
+g 5 = maidservant
+g 6 = he#0 knocks out
+g 7 = free
+g 8 = he#1 must let the servant go
+g 9 = as compensation for
+g 10 = the#2 tooth
+s 4 = The BSB states the tooth once for either servant.
+
+@ 21:28
+HE: וְכִֽי־יִגַּ֨ח שׁ֥וֹר אֶת־אִ֛ישׁ א֥וֹ אֶת־אִשָּׁ֖ה וָמֵ֑ת סָק֨וֹל יִסָּקֵ֜ל הַשּׁ֗וֹר וְלֹ֤א יֵאָכֵל֙ אֶת־בְּשָׂר֔וֹ וּבַ֥עַל הַשּׁ֖וֹר נָקִֽי׃
+TOK: 0:וְכִֽי־ 1:יִגַּ֨ח 2:שׁ֥וֹר 3:אֶת־ 4:אִ֛ישׁ 5:א֥וֹ 6:אֶת־ 7:אִשָּׁ֖ה 8:וָמֵ֑ת 9:סָק֨וֹל 10:יִסָּקֵ֜ל 11:הַשּׁ֗וֹר 12:וְלֹ֤א 13:יֵאָכֵל֙ 14:אֶת־ 15:בְּשָׂר֔וֹ 16:וּבַ֥עַל 17:הַשּׁ֖וֹר 18:נָקִֽי׃
+EN: If an ox#0 gores a man or woman to death, the#0 ox#1 must#0 surely be#0 stoned, and its meat must#1 not#0 be#1 eaten. But the#1 owner of the#2 ox#2 shall not#1 be#2 held responsible.
+g 0 = If
+g 1 = gores
+g 2 = an ox
+g 4 = a man
+g 5 = or
+g 7 = woman
+g 8 = to death
+g 9 10 = must#0 surely be stoned
+g 11 = the#0 ox
+g 12 = and + not#0
+g 13 = must#1 + be#1 eaten
+g 15 = its meat
+g 16 = But the owner
+g 17 = of the ox
+g 18 = shall not be held responsible
+s 3 6 14 = The object marker has no English counterpart.
+
+@ 21:29
+HE: וְאִ֡ם שׁוֹר֩ נַגָּ֨ח ה֜וּא מִתְּמֹ֣ל שִׁלְשֹׁ֗ם וְהוּעַ֤ד בִּבְעָלָיו֙ וְלֹ֣א יִשְׁמְרֶ֔נּוּ וְהֵמִ֥ית אִ֖ישׁ א֣וֹ אִשָּׁ֑ה הַשּׁוֹר֙ יִסָּקֵ֔ל וְגַם־בְּעָלָ֖יו יוּמָֽת׃
+TOK: 0:וְאִ֡ם 1:שׁוֹר֩ 2:נַגָּ֨ח 3:ה֜וּא 4:מִתְּמֹ֣ל 5:שִׁלְשֹׁ֗ם 6:וְהוּעַ֤ד 7:בִּבְעָלָיו֙ 8:וְלֹ֣א 9:יִשְׁמְרֶ֔נּוּ 10:וְהֵמִ֥ית 11:אִ֖ישׁ 12:א֣וֹ 13:אִשָּׁ֑ה 14:הַשּׁוֹר֙ 15:יִסָּקֵ֔ל 16:וְגַם־ 17:בְּעָלָ֖יו 18:יוּמָֽת׃
+EN: But if the#0 ox#0 has#0 a#0 habit of goring, and#0 its#0 owner#0 has#1 been warned yet does not restrain it#0, and#1 it#1 kills a#1 man or woman, then the#1 ox#1 must#0 be#0 stoned and#2 its#1 owner#1 must#1 also be#1 put to death.
+g 0 = But if
+g 1 = the#0 ox
+g 2 = of goring
+g 4 5 = has#0 a habit // The BSB renders “yesterday and the day before” as an established habit.
+g 6 = and#0 + has#1 been warned
+g 7 = its#0 owner
+g 8 = yet + not
+g 9 = does + restrain it
+g 10 = and#1 it kills
+g 11 = a#1 man
+g 12 = or
+g 13 = woman
+g 14 = the#1 ox
+g 15 = must#0 be stoned
+g 16 = and#2 + also
+g 17 = its#1 owner
+g 18 = must#1 + be put to death
+s 3 = The Hebrew pronoun is implicit in “the ox has a habit”.
+t then = The BSB adds a transition to the ruling.
+
+@ 21:30
+HE: אִם־כֹּ֖פֶר יוּשַׁ֣ת עָלָ֑יו וְנָתַן֙ פִּדְיֹ֣ן נַפְשׁ֔וֹ כְּכֹ֥ל אֲשֶׁר־יוּשַׁ֖ת עָלָֽיו׃
+TOK: 0:אִם־ 1:כֹּ֖פֶר 2:יוּשַׁ֣ת 3:עָלָ֑יו 4:וְנָתַן֙ 5:פִּדְיֹ֣ן 6:נַפְשׁ֔וֹ 7:כְּכֹ֥ל 8:אֲשֶׁר־ 9:יוּשַׁ֖ת 10:עָלָֽיו׃
+EN: If payment is demanded#0 of#0 him#0 instead, he may redeem his life by paying the full amount demanded#1 of#1 him#1.
+g 0 = If
+g 1 = payment
+g 2 = is demanded
+g 3 = of#0 him
+g 4 = he + by paying
+g 5 = may redeem
+g 6 = his life
+g 7 = the full amount
+g 9 = demanded#1
+g 10 = of#1 him
+s 8 = The BSB renders the relative as a modifier of “amount”.
+t instead = The BSB supplies an adverb to introduce the alternative payment.
+
+@ 21:31
+HE: אוֹ־בֵ֥ן יִגָּ֖ח אוֹ־בַ֣ת יִגָּ֑ח כַּמִּשְׁפָּ֥ט הַזֶּ֖ה יֵעָ֥שֶׂה לּֽוֹ׃
+TOK: 0:אוֹ־ 1:בֵ֥ן 2:יִגָּ֖ח 3:אוֹ־ 4:בַ֣ת 5:יִגָּ֑ח 6:כַּמִּשְׁפָּ֥ט 7:הַזֶּ֖ה 8:יֵעָ֥שֶׂה 9:לּֽוֹ׃
+EN: If the#0 ox gores a#0 son or a#1 daughter, it shall be done to#0 him according to#1 the#1 same rule.
+g 0 = If
+g 1 = a#0 son
+g 2 = gores
+g 3 = or
+g 4 = a#1 daughter
+g 6 = according to + rule
+g 7 = the#1 same
+g 8 = it shall be done
+g 9 = to#0 him
+s 5 = The BSB does not repeat the goring verb after “daughter”.
+t the#0 ox = The BSB supplies the subject where the Hebrew has a verb ending.
+
+@ 21:32
+HE: אִם־עֶ֛בֶד יִגַּ֥ח הַשּׁ֖וֹר א֣וֹ אָמָ֑ה כֶּ֣סֶף׀ שְׁלֹשִׁ֣ים שְׁקָלִ֗ים יִתֵּן֙ לַֽאדֹנָ֔יו וְהַשּׁ֖וֹר יִסָּקֵֽל׃
+TOK: 0:אִם־ 1:עֶ֛בֶד 2:יִגַּ֥ח 3:הַשּׁ֖וֹר 4:א֣וֹ 5:אָמָ֑ה 6:כֶּ֣סֶף׀ 7:שְׁלֹשִׁ֣ים 8:שְׁקָלִ֗ים 9:יִתֵּן֙ 10:לַֽאדֹנָ֔יו 11:וְהַשּׁ֖וֹר 12:יִסָּקֵֽל׃
+EN: If the#0 ox#0 gores a manservant or maidservant, the#1 owner must#0 pay thirty shekels of#0 silver to the#2 master of#1 that servant, and the#3 ox#1 must#1 be stoned.
+g 0 = If
+g 1 = a manservant
+g 2 = gores
+g 3 = the#0 ox
+g 4 = or
+g 5 = maidservant
+g 6 = of#0 silver
+g 7 = thirty
+g 8 = shekels
+g 9 = must#0 pay
+g 10 = to the master of that servant // The BSB identifies the servant from the possessive suffix in “to his master”.
+g 11 = and the ox
+g 12 = must#1 be stoned
+t the#1 owner = The BSB supplies the subject of the payment.
+
+@ 21:33
+HE: וְכִֽי־יִפְתַּ֨ח אִ֜ישׁ בּ֗וֹר א֠וֹ כִּֽי־יִכְרֶ֥ה אִ֛ישׁ בֹּ֖ר וְלֹ֣א יְכַסֶּ֑נּוּ וְנָֽפַל־שָׁ֥מָּה שּׁ֖וֹר א֥וֹ חֲמֽוֹר׃
+TOK: 0:וְכִֽי־ 1:יִפְתַּ֨ח 2:אִ֜ישׁ 3:בּ֗וֹר 4:א֠וֹ 5:כִּֽי־ 6:יִכְרֶ֥ה 7:אִ֛ישׁ 8:בֹּ֖ר 9:וְלֹ֣א 10:יְכַסֶּ֑נּוּ 11:וְנָֽפַל־ 12:שָׁ֥מָּה 13:שּׁ֖וֹר 14:א֥וֹ 15:חֲמֽוֹר׃
+EN: If a#0 man opens or#0 digs a#1 pit and#0 fails to cover it#0, and#1 an ox or#1 a#2 donkey falls into it#1,
+g 0 = If
+g 1 = opens
+g 2 = a#0 man
+g 3 = a#1 pit
+g 4 = or#0
+g 6 = digs
+g 9 = and#0 fails
+g 10 = to cover it
+g 11 = and#1 + falls
+g 12 = into it
+g 13 = an ox
+g 14 = or#1
+g 15 = a#2 donkey
+s 5 7 8 = The BSB states the condition, the man, and the pit once for the two verbs.
+
+@ 21:34
+HE: בַּ֤עַל הַבּוֹר֙ יְשַׁלֵּ֔ם כֶּ֖סֶף יָשִׁ֣יב לִבְעָלָ֑יו וְהַמֵּ֖ת יִֽהְיֶה־לּֽוֹ׃
+TOK: 0:בַּ֤עַל 1:הַבּוֹר֙ 2:יְשַׁלֵּ֔ם 3:כֶּ֖סֶף 4:יָשִׁ֣יב 5:לִבְעָלָ֑יו 6:וְהַמֵּ֖ת 7:יִֽהְיֶה־ 8:לּֽוֹ׃
+EN: the#0 owner#0 of the#1 pit shall make restitution; he must pay its owner#1, and the#2 dead animal will be his.
+g 0 = the#0 owner
+g 1 = of the pit
+g 2 = shall make restitution
+g 3 4 = he must pay // The BSB renders “return money” with one payment verb.
+g 5 = its owner
+g 6 = and the dead
+g 7 = will be
+g 8 = his
+t animal = The BSB supplies the noun after “dead”.
+
+@ 21:35
+HE: וְכִֽי־יִגֹּ֧ף שֽׁוֹר־אִ֛ישׁ אֶת־שׁ֥וֹר רֵעֵ֖הוּ וָמֵ֑ת וּמָ֨כְר֜וּ אֶת־הַשּׁ֤וֹר הַחַי֙ וְחָצ֣וּ אֶת־כַּסְפּ֔וֹ וְגַ֥ם אֶת־הַמֵּ֖ת יֶֽחֱצֽוּן׃
+TOK: 0:וְכִֽי־ 1:יִגֹּ֧ף 2:שֽׁוֹר־ 3:אִ֛ישׁ 4:אֶת־ 5:שׁ֥וֹר 6:רֵעֵ֖הוּ 7:וָמֵ֑ת 8:וּמָ֨כְר֜וּ 9:אֶת־ 10:הַשּׁ֤וֹר 11:הַחַי֙ 12:וְחָצ֣וּ 13:אֶת־ 14:כַּסְפּ֔וֹ 15:וְגַ֥ם 16:אֶת־ 17:הַמֵּ֖ת 18:יֶֽחֱצֽוּן׃
+EN: If a man’s ox#0 injures his neighbor’s ox#1 and#0 it dies, they#0 must#0 sell the#0 live one and#1 divide#0 the#1 proceeds; they#1 also must#1 divide#1 the#2 dead animal.
+g 0 = If
+g 1 = injures
+g 2 = ox#0
+g 3 = a man’s
+g 5 = ox#1
+g 6 = his neighbor’s
+g 7 = and#0 it dies
+g 8 = they#0 must sell
+g 10 = one
+g 11 = the#0 live
+g 12 = and#1 divide
+g 14 = the#1 proceeds
+g 15 = also
+g 17 = the#2 dead
+g 18 = they#1 + must#1 divide
+s 4 9 13 16 = The object marker has no English counterpart.
+t animal = The BSB supplies the noun after “dead”.
+
+@ 21:36
+HE: א֣וֹ נוֹדַ֗ע כִּ֠י שׁ֣וֹר נַגָּ֥ח הוּא֙ מִתְּמ֣וֹל שִׁלְשֹׁ֔ם וְלֹ֥א יִשְׁמְרֶ֖נּוּ בְּעָלָ֑יו שַׁלֵּ֨ם יְשַׁלֵּ֥ם שׁוֹר֙ תַּ֣חַת הַשּׁ֔וֹר וְהַמֵּ֖ת יִֽהְיֶה־לּֽוֹ׃
+TOK: 0:א֣וֹ 1:נוֹדַ֗ע 2:כִּ֠י 3:שׁ֣וֹר 4:נַגָּ֥ח 5:הוּא֙ 6:מִתְּמ֣וֹל 7:שִׁלְשֹׁ֔ם 8:וְלֹ֥א 9:יִשְׁמְרֶ֖נּוּ 10:בְּעָלָ֑יו 11:שַׁלֵּ֨ם 12:יְשַׁלֵּ֥ם 13:שׁוֹר֙ 14:תַּ֣חַת 15:הַשּׁ֔וֹר 16:וְהַמֵּ֖ת 17:יִֽהְיֶה־ 18:לּֽוֹ׃
+EN: But if it#0 was known that the#0 ox#0 had a habit of goring, yet its owner failed to restrain it#1, he shall pay full compensation, ox#1 for ox#2, and the#1 dead animal will be his.
+g 0 = But if
+g 1 = it#0 was known
+g 2 = that
+g 3 = the#0 ox
+g 4 = of goring
+g 6 7 = had a habit
+g 8 = yet + failed
+g 9 = to restrain it
+g 10 = its owner
+g 11 12 = he shall pay full compensation
+g 13 = ox#1
+g 14 = for
+g 15 = ox#2
+g 16 = and the dead
+g 17 = will be
+g 18 = his
+s 5 = The English “the ox” supplies the subject and leaves the pronoun implicit.
+t animal = The BSB supplies the noun after “dead”.

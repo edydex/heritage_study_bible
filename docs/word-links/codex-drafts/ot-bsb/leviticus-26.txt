@@ -1,0 +1,822 @@
+# Old Testament BSB review: Leviticus 26
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 26:1
+HE: לֹֽא־תַעֲשׂ֨וּ לָכֶ֜ם אֱלִילִ֗ם וּפֶ֤סֶל וּמַצֵּבָה֙ לֹֽא־תָקִ֣ימוּ לָכֶ֔ם וְאֶ֣בֶן מַשְׂכִּ֗ית לֹ֤א תִתְּנוּ֙ בְּאַרְצְכֶ֔ם לְהִֽשְׁתַּחֲוֺ֖ת עָלֶ֑יהָ כִּ֛י אֲנִ֥י יְהוָ֖ה אֱלֹהֵיכֶֽם׃
+TOK: 0:לֹֽא־ 1:תַעֲשׂ֨וּ 2:לָכֶ֜ם 3:אֱלִילִ֗ם 4:וּפֶ֤סֶל 5:וּמַצֵּבָה֙ 6:לֹֽא־ 7:תָקִ֣ימוּ 8:לָכֶ֔ם 9:וְאֶ֣בֶן 10:מַשְׂכִּ֗ית 11:לֹ֤א 12:תִתְּנוּ֙ 13:בְּאַרְצְכֶ֔ם 14:לְהִֽשְׁתַּחֲוֺ֖ת 15:עָלֶ֑יהָ 16:כִּ֛י 17:אֲנִ֥י 18:יְהוָ֖ה 19:אֱלֹהֵיכֶֽם׃
+EN: “You must#0 not#0 make idols for yourselves or#0 set up a#0 carved image or#1 sacred pillar; you must#1 not#1 place a#1 sculpted stone in your#0 land to#0 bow down to#1 it. For I am the LORD your#1 God.
+g 2 = for yourselves
+g 3 = idols
+g 4 = a#0 carved image
+g 5 = or#1 sacred pillar
+g 13 = in your land
+g 14 = to#0 bow down
+g 15 = to#1 it
+g 16 = For
+g 17 = I
+g 18 = the LORD
+g 19 = your#1 God
+g 0 = not#0
+g 1 = You + must#0 + make
+g 6 = or#0
+g 7 = set up
+g 9 = a#1 + stone
+g 10 = sculpted
+g 11 = not#1
+g 12 = you + must#1 + place
+s 8 = BSB expresses the first benefactive only.
+t am = BSB supplies the copula in the divine identification.
+
+@ 26:2
+HE: אֶת־שַׁבְּתֹתַ֣י תִּשְׁמֹ֔רוּ וּמִקְדָּשִׁ֖י תִּירָ֑אוּ אֲנִ֖י יְהוָֽה׃
+TOK: 0:אֶת־ 1:שַׁבְּתֹתַ֣י 2:תִּשְׁמֹ֔רוּ 3:וּמִקְדָּשִׁ֖י 4:תִּירָ֑אוּ 5:אֲנִ֖י 6:יְהוָֽה׃
+EN: You must keep My#0 Sabbaths and have reverence for My#1 sanctuary. I am the LORD.
+g 1 = My#0 Sabbaths
+g 2 = You must keep
+g 5 = I
+g 6 = the LORD
+g 3 = and + My#1 sanctuary
+g 4 = have reverence for
+s 0 = The object marker has no English counterpart.
+t am = BSB supplies the copula in the divine identification.
+
+@ 26:3
+HE: אִם־בְּחֻקֹּתַ֖י תֵּלֵ֑כוּ וְאֶת־מִצְוֺתַ֣י תִּשְׁמְר֔וּ וַעֲשִׂיתֶ֖ם אֹתָֽם׃
+TOK: 0:אִם־ 1:בְּחֻקֹּתַ֖י 2:תֵּלֵ֑כוּ 3:וְאֶת־ 4:מִצְוֺתַ֣י 5:תִּשְׁמְר֔וּ 6:וַעֲשִׂיתֶ֖ם 7:אֹתָֽם׃
+EN: If you follow My#0 statutes and carefully keep My#1 commandments,
+g 0 = If
+g 1 = My#0 statutes
+g 2 = you follow
+g 4 = My#1 commandments
+g 3 = and
+g 5 = keep
+g 6 = carefully
+s 7 = BSB names the object of the two actions once.
+
+@ 26:4
+HE: וְנָתַתִּ֥י גִשְׁמֵיכֶ֖ם בְּעִתָּ֑ם וְנָתְנָ֤ה הָאָ֙רֶץ֙ יְבוּלָ֔הּ וְעֵ֥ץ הַשָּׂדֶ֖ה יִתֵּ֥ן פִּרְיֽוֹ׃
+TOK: 0:וְנָתַתִּ֥י 1:גִשְׁמֵיכֶ֖ם 2:בְּעִתָּ֑ם 3:וְנָתְנָ֤ה 4:הָאָ֙רֶץ֙ 5:יְבוּלָ֔הּ 6:וְעֵ֥ץ 7:הַשָּׂדֶ֖ה 8:יִתֵּ֥ן 9:פִּרְיֽוֹ׃
+EN: I will#0 give you rains in their#0 season, and#0 the#0 land will#1 yield its produce, and#1 the#1 trees of the#2 field will#2 bear their#1 fruit.
+g 0 = I will give
+g 2 = in their season
+g 3 = and#0 + will#1 yield
+g 4 = the#0 land
+g 5 = its produce
+g 6 = and#1 the trees
+g 7 = of the field
+g 8 = will#2 bear
+g 9 = their#1 fruit
+g 1 = rains
+t you = BSB makes the recipient implicit in the possessive rains into a separate indirect object.
+
+@ 26:5
+HE: וְהִשִּׂ֨יג לָכֶ֥ם דַּ֙יִשׁ֙ אֶת־בָּצִ֔יר וּבָצִ֖יר יַשִּׂ֣יג אֶת־זָ֑רַע וַאֲכַלְתֶּ֤ם לַחְמְכֶם֙ לָשֹׂ֔בַע וִֽישַׁבְתֶּ֥ם לָבֶ֖טַח בְּאַרְצְכֶֽם׃
+TOK: 0:וְהִשִּׂ֨יג 1:לָכֶ֥ם 2:דַּ֙יִשׁ֙ 3:אֶת־ 4:בָּצִ֔יר 5:וּבָצִ֖יר 6:יַשִּׂ֣יג 7:אֶת־ 8:זָ֑רַע 9:וַאֲכַלְתֶּ֤ם 10:לַחְמְכֶם֙ 11:לָשֹׂ֔בַע 12:וִֽישַׁבְתֶּ֥ם 13:לָבֶ֖טַח 14:בְּאַרְצְכֶֽם׃
+EN: Your threshing will#0 continue#0 until#0 the#0 grape#0 harvest#0, and#0 the#1 grape#1 harvest#1 will#1 continue#1 until#1 sowing time; you will#2 have your#0 fill of food to eat and#1 will#3 dwell securely in your#1 land.
+g 1 = Your
+g 2 = threshing
+g 5 = and#0 the grape harvest
+g 12 = and#1 will dwell
+g 13 = securely
+g 14 = in your land
+g 0 = will#0 continue + until#0
+g 4 = the#0 grape harvest
+g 6 = will#1 continue + until#1
+g 8 = sowing time
+g 9 = you will + to eat
+g 10 = of food
+g 11 = have your fill
+s 3 7 = The object markers have no separate English in the two “continue until” clauses.
+
+@ 26:6
+HE: וְנָתַתִּ֤י שָׁלוֹם֙ בָּאָ֔רֶץ וּשְׁכַבְתֶּ֖ם וְאֵ֣ין מַחֲרִ֑יד וְהִשְׁבַּתִּ֞י חַיָּ֤ה רָעָה֙ מִן־הָאָ֔רֶץ וְחֶ֖רֶב לֹא־תַעֲבֹ֥ר בְּאַרְצְכֶֽם׃
+TOK: 0:וְנָתַתִּ֤י 1:שָׁלוֹם֙ 2:בָּאָ֔רֶץ 3:וּשְׁכַבְתֶּ֖ם 4:וְאֵ֣ין 5:מַחֲרִ֑יד 6:וְהִשְׁבַּתִּ֞י 7:חַיָּ֤ה 8:רָעָה֙ 9:מִן־ 10:הָאָ֔רֶץ 11:וְחֶ֖רֶב 12:לֹא־ 13:תַעֲבֹ֥ר 14:בְּאַרְצְכֶֽם׃
+EN: And I#0 will#0 give peace to#0 the#0 land#0, and#0 you will#1 lie down with nothing to#1 fear. I#1 will#2 rid the#1 land#1 of dangerous animals, and#1 no sword will#3 pass through your land#2.
+g 0 = And I will give
+g 1 = peace
+g 2 = to#0 the land
+g 3 = and#0 you will lie down
+g 4 = with nothing
+g 5 = to#1 fear
+g 10 = the#1 land
+g 13 = will#3 pass
+g 14 = through your land
+g 6 = I#1 will rid + of
+g 7 = animals
+g 8 = dangerous
+g 11 = and#1 + sword
+g 12 = no
+s 9 = BSB recasts the source location as the direct object of “rid.”
+
+@ 26:7
+HE: וּרְדַפְתֶּ֖ם אֶת־אֹיְבֵיכֶ֑ם וְנָפְל֥וּ לִפְנֵיכֶ֖ם לֶחָֽרֶב
+TOK: 0:וּרְדַפְתֶּ֖ם 1:אֶת־ 2:אֹיְבֵיכֶ֑ם 3:וְנָפְל֥וּ 4:לִפְנֵיכֶ֖ם 5:לֶחָֽרֶב
+EN: You will#0 pursue your enemies, and they will#1 fall by the sword before you.
+g 0 = You will pursue
+g 2 = your enemies
+g 3 = and they will fall
+g 4 = before you
+g 5 = by the sword
+s 1 = The object marker has no English counterpart.
+
+@ 26:8
+HE: וְרָדְפ֨וּ מִכֶּ֤ם חֲמִשָּׁה֙ מֵאָ֔ה וּמֵאָ֥ה מִכֶּ֖ם רְבָבָ֣ה יִרְדֹּ֑פוּ וְנָפְל֧וּ אֹיְבֵיכֶ֛ם לִפְנֵיכֶ֖ם לֶחָֽרֶב׃
+TOK: 0:וְרָדְפ֨וּ 1:מִכֶּ֤ם 2:חֲמִשָּׁה֙ 3:מֵאָ֔ה 4:וּמֵאָ֥ה 5:מִכֶּ֖ם 6:רְבָבָ֣ה 7:יִרְדֹּ֑פוּ 8:וְנָפְל֧וּ 9:אֹיְבֵיכֶ֛ם 10:לִפְנֵיכֶ֖ם 11:לֶחָֽרֶב׃
+EN: Five of#0 you#0 will#0 pursue#0 a#0 hundred#0, and#0 a#1 hundred#1 of#1 you#1 will#1 pursue#1 ten thousand, and#1 your enemies will#2 fall by the sword before you#2.
+g 0 = will#0 pursue
+g 1 = of#0 you
+g 2 = Five
+g 3 = a#0 hundred
+g 4 = and#0 a hundred
+g 5 = of#1 you
+g 6 = ten thousand
+g 7 = will#1 pursue
+g 10 = before you
+g 11 = by the sword
+g 8 = and#1 + will#2 fall
+g 9 = your enemies
+
+@ 26:9
+HE: וּפָנִ֣יתִי אֲלֵיכֶ֔ם וְהִפְרֵיתִ֣י אֶתְכֶ֔ם וְהִרְבֵּיתִ֖י אֶתְכֶ֑ם וַהֲקִימֹתִ֥י אֶת־בְּרִיתִ֖י אִתְּכֶֽם׃
+TOK: 0:וּפָנִ֣יתִי 1:אֲלֵיכֶ֔ם 2:וְהִפְרֵיתִ֣י 3:אֶתְכֶ֔ם 4:וְהִרְבֵּיתִ֖י 5:אֶתְכֶ֑ם 6:וַהֲקִימֹתִ֥י 7:אֶת־ 8:בְּרִיתִ֖י 9:אִתְּכֶֽם׃
+EN: I#0 will#0 turn toward you#0 and#0 make you#1 fruitful and#1 multiply you#2, and#2 I#1 will#1 establish My covenant with you#3.
+g 0 = I#0 will turn
+g 1 = toward you
+g 4 = and#1 multiply
+g 5 = you#2
+g 6 = and#2 I will establish
+g 8 = My covenant
+g 9 = with you
+g 2 = and#0 make + fruitful
+g 3 = you#1
+s 7 = The object marker has no English counterpart.
+
+@ 26:10
+HE: וַאֲכַלְתֶּ֥ם יָשָׁ֖ן נוֹשָׁ֑ן וְיָשָׁ֕ן מִפְּנֵ֥י חָדָ֖שׁ תּוֹצִֽיאוּ׃
+TOK: 0:וַאֲכַלְתֶּ֥ם 1:יָשָׁ֖ן 2:נוֹשָׁ֑ן 3:וְיָשָׁ֕ן 4:מִפְּנֵ֥י 5:חָדָ֖שׁ 6:תּוֹצִֽיאוּ׃
+EN: You will still be eating the#0 old supply of grain when you need to#0 clear it out to#1 make room for the#1 new.
+g 0 = You will still be eating
+g 4 = to#1 make room for
+g 5 = the#1 new
+g 1 2 = the#0 old
+g 3 = it
+g 6 = when you need to clear + out
+t supply of grain = BSB states what has grown old.
+
+@ 26:11
+HE: וְנָתַתִּ֥י מִשְׁכָּנִ֖י בְּתוֹכְכֶ֑ם וְלֹֽא־תִגְעַ֥ל נַפְשִׁ֖י אֶתְכֶֽם׃
+TOK: 0:וְנָתַתִּ֥י 1:מִשְׁכָּנִ֖י 2:בְּתוֹכְכֶ֑ם 3:וְלֹֽא־ 4:תִגְעַ֥ל 5:נַפְשִׁ֖י 6:אֶתְכֶֽם׃
+EN: And I will#0 make My#0 dwelling place among you#0, and My#1 soul will#1 not despise you#1.
+g 0 = And I will make
+g 1 = My#0 dwelling place
+g 2 = among you
+g 5 = My#1 soul
+g 6 = you#1
+g 3 = and + not
+g 4 = will#1 + despise
+
+@ 26:12
+HE: וְהִתְהַלַּכְתִּי֙ בְּת֣וֹכְכֶ֔ם וְהָיִ֥יתִי לָכֶ֖ם לֵֽאלֹהִ֑ים וְאַתֶּ֖ם תִּהְיוּ־לִ֥י לְעָֽם׃
+TOK: 0:וְהִתְהַלַּכְתִּי֙ 1:בְּת֣וֹכְכֶ֔ם 2:וְהָיִ֥יתִי 3:לָכֶ֖ם 4:לֵֽאלֹהִ֑ים 5:וְאַתֶּ֖ם 6:תִּהְיוּ־ 7:לִ֥י 8:לְעָֽם׃
+EN: I will#0 walk among you#0 and#0 be#0 your God, and#1 you#1 will#1 be#1 My people.
+g 0 = I will walk
+g 1 = among you
+g 2 = and#0 be
+g 3 = your
+g 4 = God
+g 5 = and#1 you
+g 6 = will#1 be
+g 7 = My
+g 8 = people
+
+@ 26:13
+HE: אֲנִ֞י יְהוָ֣ה אֱלֹֽהֵיכֶ֗ם אֲשֶׁ֨ר הוֹצֵ֤אתִי אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם מִֽהְיֹ֥ת לָהֶ֖ם עֲבָדִ֑ים וָאֶשְׁבֹּר֙ מֹטֹ֣ת עֻלְּכֶ֔ם וָאוֹלֵ֥ךְ אֶתְכֶ֖ם קֽוֹמְמִיּֽוּת׃
+TOK: 0:אֲנִ֞י 1:יְהוָ֣ה 2:אֱלֹֽהֵיכֶ֗ם 3:אֲשֶׁ֨ר 4:הוֹצֵ֤אתִי 5:אֶתְכֶם֙ 6:מֵאֶ֣רֶץ 7:מִצְרַ֔יִם 8:מִֽהְיֹ֥ת 9:לָהֶ֖ם 10:עֲבָדִ֑ים 11:וָאֶשְׁבֹּר֙ 12:מֹטֹ֣ת 13:עֻלְּכֶ֔ם 14:וָאוֹלֵ֥ךְ 15:אֶתְכֶ֖ם 16:קֽוֹמְמִיּֽוּת׃
+EN: I#0 am the#0 LORD your#0 God, who brought you#0 out of#0 the#1 land of#1 Egypt so that you#1 would no longer be slaves to#0 the#2 Egyptians. I#1 broke the#3 bars of#2 your#1 yoke and enabled you#2 to#1 walk in uprightness.
+g 0 = I#0
+g 1 = the#0 LORD
+g 2 = your#0 God
+g 3 = who
+g 5 = you#0
+g 7 = of#1 Egypt
+g 8 = so that you would no longer be
+g 10 = slaves
+g 11 = I#1 broke
+g 12 = the#3 bars
+g 13 = of#2 your yoke
+g 16 = in uprightness
+g 4 = brought + out
+g 6 = of#0 the land
+g 9 = to#0
+g 14 = and enabled + to#1 walk
+g 15 = you#2
+t the#2 Egyptians = BSB identifies the referent of the prepositional suffix.
+t am = BSB supplies the copula in the divine identification.
+
+@ 26:14
+HE: וְאִם־לֹ֥א תִשְׁמְע֖וּ לִ֑י וְלֹ֣א תַעֲשׂ֔וּ אֵ֥ת כָּל־הַמִּצְוֺ֖ת הָאֵֽלֶּה׃
+TOK: 0:וְאִם־ 1:לֹ֥א 2:תִשְׁמְע֖וּ 3:לִ֑י 4:וְלֹ֣א 5:תַעֲשׂ֔וּ 6:אֵ֥ת 7:כָּל־ 8:הַמִּצְוֺ֖ת 9:הָאֵֽלֶּה׃
+EN: If, however, you fail to#0 obey Me and to#1 carry out all these commandments,
+g 0 = If, however
+g 3 = Me
+g 7 = all
+g 8 = commandments
+g 9 = these
+g 1 = fail
+g 2 = you + to#0 obey
+g 4 = and
+g 5 = to#1 carry out
+s 6 = The object marker has no English counterpart.
+
+@ 26:15
+HE: וְאִם־בְּחֻקֹּתַ֣י תִּמְאָ֔סוּ וְאִ֥ם אֶת־מִשְׁפָּטַ֖י תִּגְעַ֣ל נַפְשְׁכֶ֑ם לְבִלְתִּ֤י עֲשׂוֹת֙ אֶת־כָּל־מִצְוֺתַ֔י לְהַפְרְכֶ֖ם אֶת־בְּרִיתִֽי׃
+TOK: 0:וְאִם־ 1:בְּחֻקֹּתַ֣י 2:תִּמְאָ֔סוּ 3:וְאִ֥ם 4:אֶת־ 5:מִשְׁפָּטַ֖י 6:תִּגְעַ֣ל 7:נַפְשְׁכֶ֑ם 8:לְבִלְתִּ֤י 9:עֲשׂוֹת֙ 10:אֶת־ 11:כָּל־ 12:מִצְוֺתַ֔י 13:לְהַפְרְכֶ֖ם 14:אֶת־ 15:בְּרִיתִֽי׃
+EN: and#0 if you reject My#0 statutes, despise My#1 ordinances, and#1 neglect to carry out all My#2 commandments, and#2 so break My#3 covenant,
+g 0 = and#0 if
+g 1 = My#0 statutes
+g 2 = you reject
+g 5 = My#1 ordinances
+g 6 = despise
+g 8 = and#1 neglect
+g 9 = to carry out
+g 11 = all
+g 12 = My#2 commandments
+g 13 = and#2 so break
+g 15 = My#3 covenant
+s 3 = BSB shares the first “if” across the two conditions.
+s 4 10 14 = The object markers have no English counterpart.
+s 7 = BSB gives the already implied “you” as subject, without repeating “your soul.”
+
+@ 26:16
+HE: אַף־אֲנִ֞י אֶֽעֱשֶׂה־זֹּ֣את לָכֶ֗ם וְהִפְקַדְתִּ֨י עֲלֵיכֶ֤ם בֶּֽהָלָה֙ אֶת־הַשַּׁחֶ֣פֶת וְאֶת־הַקַּדַּ֔חַת מְכַלּ֥וֹת עֵינַ֖יִם וּמְדִיבֹ֣ת נָ֑פֶשׁ וּזְרַעְתֶּ֤ם לָרִיק֙ זַרְעֲכֶ֔ם וַאֲכָלֻ֖הוּ אֹיְבֵיכֶֽם׃
+TOK: 0:אַף־ 1:אֲנִ֞י 2:אֶֽעֱשֶׂה־ 3:זֹּ֣את 4:לָכֶ֗ם 5:וְהִפְקַדְתִּ֨י 6:עֲלֵיכֶ֤ם 7:בֶּֽהָלָה֙ 8:אֶת־ 9:הַשַּׁחֶ֣פֶת 10:וְאֶת־ 11:הַקַּדַּ֔חַת 12:מְכַלּ֥וֹת 13:עֵינַ֖יִם 14:וּמְדִיבֹ֣ת 15:נָ֑פֶשׁ 16:וּזְרַעְתֶּ֤ם 17:לָרִיק֙ 18:זַרְעֲכֶ֔ם 19:וַאֲכָלֻ֖הוּ 20:אֹיְבֵיכֶֽם׃
+EN: then this is what I#0 will#0 do to you#0: I#1 will#1 bring upon you#1 sudden terror, wasting disease, and#0 fever that will#2 destroy your#0 sight and#1 drain your#1 life. You will#3 sow your#2 seed in vain, because your#3 enemies will#4 eat it.
+g 0 = then
+g 1 = I#0
+g 2 = will#0 do
+g 3 = this + what
+g 4 = to you
+g 5 = I#1 will bring
+g 6 = upon you
+g 7 = sudden terror
+g 9 = wasting disease
+g 10 = and#0
+g 11 = fever
+g 12 = that will destroy
+g 13 = your#0 sight
+g 14 = and#1 drain
+g 15 = your#1 life
+g 16 = You will sow
+g 17 = in vain
+g 18 = your#2 seed
+g 19 = because + will#4 eat it
+g 20 = your#3 enemies
+s 8 = The object marker has no English counterpart.
+t is = BSB supplies the copula for the demonstrative construction.
+
+@ 26:17
+HE: וְנָתַתִּ֤י פָנַי֙ בָּכֶ֔ם וְנִגַּפְתֶּ֖ם לִפְנֵ֣י אֹיְבֵיכֶ֑ם וְרָד֤וּ בָכֶם֙ שֹֽׂנְאֵיכֶ֔ם וְנַסְתֶּ֖ם וְאֵין־רֹדֵ֥ף אֶתְכֶֽם׃
+TOK: 0:וְנָתַתִּ֤י 1:פָנַי֙ 2:בָּכֶ֔ם 3:וְנִגַּפְתֶּ֖ם 4:לִפְנֵ֣י 5:אֹיְבֵיכֶ֑ם 6:וְרָד֤וּ 7:בָכֶם֙ 8:שֹֽׂנְאֵיכֶ֔ם 9:וְנַסְתֶּ֖ם 10:וְאֵין־ 11:רֹדֵ֥ף 12:אֶתְכֶֽם׃
+EN: And I will#0 set My face against you#0, so that you#1 will#1 be defeated by your enemies. Those who hate you#2 will#2 rule over you#3, and you#4 will#3 flee when no one pursues you#5.
+g 0 = And I will set
+g 1 = My face
+g 2 = against you
+g 3 = so that you will be defeated
+g 4 = by
+g 5 = your enemies
+g 6 = will#2 rule
+g 7 = over you
+g 8 = Those who hate you
+g 9 = and you will flee
+g 10 = when no one
+g 11 = pursues
+g 12 = you#5
+
+@ 26:18
+HE: וְאִ֨ם־עַד־אֵ֔לֶּה לֹ֥א תִשְׁמְע֖וּ לִ֑י וְיָסַפְתִּי֙ לְיַסְּרָ֣ה אֶתְכֶ֔ם שֶׁ֖בַע עַל־חַטֹּאתֵיכֶֽם׃
+TOK: 0:וְאִ֨ם־ 1:עַד־ 2:אֵ֔לֶּה 3:לֹ֥א 4:תִשְׁמְע֖וּ 5:לִ֑י 6:וְיָסַפְתִּי֙ 7:לְיַסְּרָ֣ה 8:אֶתְכֶ֔ם 9:שֶׁ֖בַע 10:עַל־ 11:חַטֹּאתֵיכֶֽם׃
+EN: And if after all this you#0 will#0 not obey Me, I will#1 proceed to punish you#1 sevenfold for your sins.
+g 0 = And if
+g 1 = after
+g 2 = all this
+g 5 = Me
+g 6 = I will proceed
+g 7 = to punish
+g 8 = you#1
+g 9 = sevenfold
+g 10 = for
+g 11 = your sins
+g 3 = not
+g 4 = you#0 will + obey
+
+@ 26:19
+HE: וְשָׁבַרְתִּ֖י אֶת־גְּא֣וֹן עֻזְּכֶ֑ם וְנָתַתִּ֤י אֶת־שְׁמֵיכֶם֙ כַּבַּרְזֶ֔ל וְאֶֽת־אַרְצְכֶ֖ם כַּנְּחֻשָֽׁה׃
+TOK: 0:וְשָׁבַרְתִּ֖י 1:אֶת־ 2:גְּא֣וֹן 3:עֻזְּכֶ֑ם 4:וְנָתַתִּ֤י 5:אֶת־ 6:שְׁמֵיכֶם֙ 7:כַּבַּרְזֶ֔ל 8:וְאֶֽת־ 9:אַרְצְכֶ֖ם 10:כַּנְּחֻשָֽׁה׃
+EN: I will break down your#0 stubborn pride and#0 make your#1 sky like#0 iron and#1 your#2 land like#1 bronze,
+g 0 = I will break down
+g 2 = pride
+g 3 = your#0 stubborn
+g 4 = and#0 make
+g 6 = your#1 sky
+g 7 = like#0 iron
+g 8 = and#1
+g 9 = your#2 land
+g 10 = like#1 bronze
+s 1 5 = The object markers have no English counterpart.
+
+@ 26:20
+HE: וְתַ֥ם לָרִ֖יק כֹּחֲכֶ֑ם וְלֹֽא־תִתֵּ֤ן אַרְצְכֶם֙ אֶת־יְבוּלָ֔הּ וְעֵ֣ץ הָאָ֔רֶץ לֹ֥א יִתֵּ֖ן פִּרְיֽוֹ׃
+TOK: 0:וְתַ֥ם 1:לָרִ֖יק 2:כֹּחֲכֶ֑ם 3:וְלֹֽא־ 4:תִתֵּ֤ן 5:אַרְצְכֶם֙ 6:אֶת־ 7:יְבוּלָ֔הּ 8:וְעֵ֣ץ 9:הָאָ֔רֶץ 10:לֹ֥א 11:יִתֵּ֖ן 12:פִּרְיֽוֹ׃
+EN: and#0 your#0 strength will#0 be spent in vain. For your#1 land#0 will#1 not#0 yield its produce, and#1 the#0 trees of the#1 land#1 will#2 not#1 bear their fruit.
+g 0 = and#0 + will#0 be spent
+g 1 = in vain
+g 2 = your#0 strength
+g 8 = and#1 the trees
+g 9 = of the land
+g 12 = their fruit
+g 3 = For + not#0
+g 4 = will#1 + yield
+g 5 = your#1 land
+g 7 = its produce
+g 10 = not#1
+g 11 = will#2 + bear
+s 6 = The object marker has no English counterpart.
+
+@ 26:21
+HE: וְאִם־תֵּֽלְכ֤וּ עִמִּי֙ קֶ֔רִי וְלֹ֥א תֹאב֖וּ לִשְׁמֹ֣עַֽ לִ֑י וְיָסַפְתִּ֤י עֲלֵיכֶם֙ מַכָּ֔ה שֶׁ֖בַע כְּחַטֹּאתֵיכֶֽם׃
+TOK: 0:וְאִם־ 1:תֵּֽלְכ֤וּ 2:עִמִּי֙ 3:קֶ֔רִי 4:וְלֹ֥א 5:תֹאב֖וּ 6:לִשְׁמֹ֣עַֽ 7:לִ֑י 8:וְיָסַפְתִּ֤י 9:עֲלֵיכֶם֙ 10:מַכָּ֔ה 11:שֶׁ֖בַע 12:כְּחַטֹּאתֵיכֶֽם׃
+EN: If you walk in hostility toward Me#0 and refuse to#0 obey Me#1, I will multiply your#0 plagues seven times, according to#1 your#1 sins.
+g 0 = If
+g 1 = you walk
+g 2 = toward Me
+g 3 = in hostility
+g 6 = to#0 obey
+g 7 = Me#1
+g 8 = I will multiply
+g 11 = seven times
+g 12 = according to your sins
+g 4 5 = and refuse
+g 9 = your#0
+g 10 = plagues
+
+@ 26:22
+HE: וְהִשְׁלַחְתִּ֨י בָכֶ֜ם אֶת־חַיַּ֤ת הַשָּׂדֶה֙ וְשִׁכְּלָ֣ה אֶתְכֶ֔ם וְהִכְרִ֙יתָה֙ אֶת־בְּהֶמְתְּכֶ֔ם וְהִמְעִ֖יטָה אֶתְכֶ֑ם וְנָשַׁ֖מּוּ דַּרְכֵיכֶֽם׃
+TOK: 0:וְהִשְׁלַחְתִּ֨י 1:בָכֶ֜ם 2:אֶת־ 3:חַיַּ֤ת 4:הַשָּׂדֶה֙ 5:וְשִׁכְּלָ֣ה 6:אֶתְכֶ֔ם 7:וְהִכְרִ֙יתָה֙ 8:אֶת־ 9:בְּהֶמְתְּכֶ֔ם 10:וְהִמְעִ֖יטָה 11:אֶתְכֶ֑ם 12:וְנָשַׁ֖מּוּ 13:דַּרְכֵיכֶֽם׃
+EN: I will send wild animals against you#0 to rob you#1 of your#0 children, destroy your#1 livestock, and reduce your#2 numbers, until your#3 roads lie desolate.
+g 0 = I will send
+g 1 = against you
+g 3 = animals
+g 4 = wild
+g 7 = destroy
+g 9 = your#1 livestock
+g 5 = to rob + of your children
+g 6 = you#1
+g 10 11 = and reduce your numbers
+g 12 = until + lie desolate
+g 13 = your#3 roads
+s 2 8 = The object markers have no English counterpart.
+
+@ 26:23
+HE: וְאִ֨ם־בְּאֵ֔לֶּה לֹ֥א תִוָּסְר֖וּ לִ֑י וַהֲלַכְתֶּ֥ם עִמִּ֖י קֶֽרִי׃
+TOK: 0:וְאִ֨ם־ 1:בְּאֵ֔לֶּה 2:לֹ֥א 3:תִוָּסְר֖וּ 4:לִ֑י 5:וַהֲלַכְתֶּ֥ם 6:עִמִּ֖י 7:קֶֽרִי׃
+EN: And if in#0 spite of these things you do not accept My discipline, but continue to walk in#1 hostility toward Me,
+g 0 = And if
+g 5 = but continue to walk
+g 6 = toward Me
+g 7 = in#1 hostility
+g 1 = in#0 spite of these things
+g 2 = not
+g 3 = you do + accept + discipline
+g 4 = My
+
+@ 26:24
+HE: וְהָלַכְתִּ֧י אַף־אֲנִ֛י עִמָּכֶ֖ם בְּקֶ֑רִי וְהִכֵּיתִ֤י אֶתְכֶם֙ גַּם־אָ֔נִי שֶׁ֖בַע עַל־חַטֹּאתֵיכֶֽם׃
+TOK: 0:וְהָלַכְתִּ֧י 1:אַף־ 2:אֲנִ֛י 3:עִמָּכֶ֖ם 4:בְּקֶ֑רִי 5:וְהִכֵּיתִ֤י 6:אֶתְכֶם֙ 7:גַּם־ 8:אָ֔נִי 9:שֶׁ֖בַע 10:עַל־ 11:חַטֹּאתֵיכֶֽם׃
+EN: then I#0 will#0 act with hostility toward you#0, and I#1 will#1 strike you#1 sevenfold for your sins.
+g 0 = will#0 act
+g 3 = toward you
+g 4 = with hostility
+g 5 = will#1 strike
+g 6 = you#1
+g 7 = and
+g 8 = I#1
+g 9 = sevenfold
+g 10 = for
+g 11 = your sins
+g 1 = then
+g 2 = I#0
+
+@ 26:25
+HE: וְהֵבֵאתִ֨י עֲלֵיכֶ֜ם חֶ֗רֶב נֹקֶ֙מֶת֙ נְקַם־בְּרִ֔ית וְנֶאֱסַפְתֶּ֖ם אֶל־עָרֵיכֶ֑ם וְשִׁלַּ֤חְתִּי דֶ֙בֶר֙ בְּת֣וֹכְכֶ֔ם וְנִתַּתֶּ֖ם בְּיַד־אוֹיֵֽב׃
+TOK: 0:וְהֵבֵאתִ֨י 1:עֲלֵיכֶ֜ם 2:חֶ֗רֶב 3:נֹקֶ֙מֶת֙ 4:נְקַם־ 5:בְּרִ֔ית 6:וְנֶאֱסַפְתֶּ֖ם 7:אֶל־ 8:עָרֵיכֶ֑ם 9:וְשִׁלַּ֤חְתִּי 10:דֶ֙בֶר֙ 11:בְּת֣וֹכְכֶ֔ם 12:וְנִתַּתֶּ֖ם 13:בְּיַד־ 14:אוֹיֵֽב׃
+EN: And I#0 will#0 bring a#0 sword against you#0 to execute the#0 vengeance of#0 the#1 covenant. Though you#1 withdraw into#0 your cities, I#1 will#1 send a#1 plague among you#2, and you#3 will#2 be delivered into#1 the#2 hand of#1 the#3 enemy.
+g 0 = And I will bring
+g 1 = against you
+g 2 = a#0 sword
+g 3 = to execute
+g 4 = the#0 vengeance
+g 5 = of#0 the covenant
+g 6 = Though you withdraw
+g 7 = into#0
+g 8 = your cities
+g 9 = I#1 will send
+g 10 = a#1 plague
+g 11 = among you
+g 12 = and you will be delivered
+g 13 = into#1 the hand
+g 14 = of#1 the enemy
+
+@ 26:26
+HE: בְּשִׁבְרִ֣י לָכֶם֮ מַטֵּה־לֶחֶם֒ וְ֠אָפוּ עֶ֣שֶׂר נָשִׁ֤ים לַחְמְכֶם֙ בְּתַנּ֣וּר אֶחָ֔ד וְהֵשִׁ֥יבוּ לַחְמְכֶ֖ם בַּמִּשְׁקָ֑ל וַאֲכַלְתֶּ֖ם וְלֹ֥א תִשְׂבָּֽעוּ׃
+TOK: 0:בְּשִׁבְרִ֣י 1:לָכֶם֮ 2:מַטֵּה־ 3:לֶחֶם֒ 4:וְ֠אָפוּ 5:עֶ֣שֶׂר 6:נָשִׁ֤ים 7:לַחְמְכֶם֙ 8:בְּתַנּ֣וּר 9:אֶחָ֔ד 10:וְהֵשִׁ֥יבוּ 11:לַחְמְכֶ֖ם 12:בַּמִּשְׁקָ֑ל 13:וַאֲכַלְתֶּ֖ם 14:וְלֹ֥א 15:תִשְׂבָּֽעוּ׃
+EN: When I cut off your#0 supply of bread#0, ten women will#0 bake your#1 bread#1 in a single oven and dole out your#2 bread#2 by weight, so that you will#1 eat but not be satisfied.
+g 0 = When I cut off
+g 2 = supply
+g 3 = of bread
+g 4 = will#0 bake
+g 5 = ten
+g 6 = women
+g 7 = your#1 bread
+g 8 = in + oven
+g 9 = a single
+g 10 = and dole out
+g 11 = your#2 bread
+g 12 = by weight
+g 13 = so that you will eat
+g 14 = but not
+g 1 = your#0
+g 15 = be satisfied
+
+@ 26:27
+HE: וְאִ֨ם־בְּזֹ֔את לֹ֥א תִשְׁמְע֖וּ לִ֑י וַהֲלַכְתֶּ֥ם עִמִּ֖י בְּקֶֽרִי׃
+TOK: 0:וְאִ֨ם־ 1:בְּזֹ֔את 2:לֹ֥א 3:תִשְׁמְע֖וּ 4:לִ֑י 5:וַהֲלַכְתֶּ֥ם 6:עִמִּ֖י 7:בְּקֶֽרִי׃
+EN: But if in#0 spite of all this you do not obey Me#0, but continue to walk in#1 hostility toward Me#1,
+g 0 = But if
+g 1 = in#0 spite of all this
+g 4 = Me#0
+g 5 = but continue to walk
+g 6 = toward Me
+g 7 = in#1 hostility
+g 2 = not
+g 3 = you do + obey
+
+@ 26:28
+HE: וְהָלַכְתִּ֥י עִמָּכֶ֖ם בַּחֲמַת־קֶ֑רִי וְיִסַּרְתִּ֤י אֶתְכֶם֙ אַף־אָ֔נִי שֶׁ֖בַע עַל־חַטֹּאתֵיכֶם׃
+TOK: 0:וְהָלַכְתִּ֥י 1:עִמָּכֶ֖ם 2:בַּחֲמַת־ 3:קֶ֑רִי 4:וְיִסַּרְתִּ֤י 5:אֶתְכֶם֙ 6:אַף־ 7:אָ֔נִי 8:שֶׁ֖בַע 9:עַל־ 10:חַטֹּאתֵיכֶם׃
+EN: then I#0 will#0 walk in fury against you#0, and I#1, even I#2, will#1 punish you#1 sevenfold for your sins.
+g 0 = then I will walk
+g 2 = in fury
+g 5 = you#1
+g 8 = sevenfold
+g 9 = for
+g 10 = your sins
+g 1 = against you
+g 4 = and I + will#1 punish
+g 6 = even
+g 7 = I#2
+s 3 = The hostility noun is condensed into “fury” and the adverse relation into the preposition.
+
+@ 26:29
+HE: וַאֲכַלְתֶּ֖ם בְּשַׂ֣ר בְּנֵיכֶ֑ם וּבְשַׂ֥ר בְּנֹתֵיכֶ֖ם תֹּאכֵֽלוּ׃
+TOK: 0:וַאֲכַלְתֶּ֖ם 1:בְּשַׂ֣ר 2:בְּנֵיכֶ֑ם 3:וּבְשַׂ֥ר 4:בְּנֹתֵיכֶ֖ם 5:תֹּאכֵֽלוּ׃
+EN: You will eat the flesh of your own sons and daughters.
+g 0 = You will eat
+g 1 = the flesh
+g 2 = of your own sons
+g 3 = and
+g 4 = daughters
+s 5 = The BSB uses the earlier “eat” for both clauses.
+
+@ 26:30
+HE: וְהִשְׁמַדְתִּ֞י אֶת־בָּמֹֽתֵיכֶ֗ם וְהִכְרַתִּי֙ אֶת־חַמָּ֣נֵיכֶ֔ם וְנָֽתַתִּי֙ אֶת־פִּגְרֵיכֶ֔ם עַל־פִּגְרֵ֖י גִּלּוּלֵיכֶ֑ם וְגָעֲלָ֥ה נַפְשִׁ֖י אֶתְכֶֽם׃
+TOK: 0:וְהִשְׁמַדְתִּ֞י 1:אֶת־ 2:בָּמֹֽתֵיכֶ֗ם 3:וְהִכְרַתִּי֙ 4:אֶת־ 5:חַמָּ֣נֵיכֶ֔ם 6:וְנָֽתַתִּי֙ 7:אֶת־ 8:פִּגְרֵיכֶ֔ם 9:עַל־ 10:פִּגְרֵ֖י 11:גִּלּוּלֵיכֶ֑ם 12:וְגָעֲלָ֥ה 13:נַפְשִׁ֖י 14:אֶתְכֶֽם׃
+EN: I will#0 destroy your#0 high places, cut down your#1 incense altars, and#0 heap your#2 lifeless#0 bodies on the lifeless#1 remains of your#3 idols; and#1 My soul will#1 despise you.
+g 0 = I will destroy
+g 2 = your#0 high places
+g 3 = cut down
+g 5 = your#1 incense altars
+g 6 = and#0 heap
+g 8 = your#2 lifeless bodies
+g 9 = on
+g 10 = the lifeless remains
+g 11 = of your idols
+g 12 = and#1 + will#1 despise
+g 13 = My soul
+g 14 = you
+s 1 4 7 = The object markers have no English counterpart.
+
+@ 26:31
+HE: וְנָתַתִּ֤י אֶת־עָֽרֵיכֶם֙ חָרְבָּ֔ה וַהֲשִׁמּוֹתִ֖י אֶת־מִקְדְּשֵׁיכֶ֑ם וְלֹ֣א אָרִ֔יחַ בְּרֵ֖יחַ נִיחֹֽחֲכֶֽם׃
+TOK: 0:וְנָתַתִּ֤י 1:אֶת־ 2:עָֽרֵיכֶם֙ 3:חָרְבָּ֔ה 4:וַהֲשִׁמּוֹתִ֖י 5:אֶת־ 6:מִקְדְּשֵׁיכֶ֑ם 7:וְלֹ֣א 8:אָרִ֔יחַ 9:בְּרֵ֖יחַ 10:נִיחֹֽחֲכֶֽם׃
+EN: I#0 will#0 reduce your#0 cities to#0 rubble and#0 lay waste your#1 sanctuaries, and#1 I#1 will#1 refuse to#1 smell the pleasing aroma of your#2 sacrifices.
+g 0 = I#0 will reduce
+g 2 = your#0 cities
+g 3 = to#0 rubble
+g 4 = and#0 lay waste
+g 6 = your#1 sanctuaries
+g 7 = and#1 + refuse
+g 8 = I#1 will + to#1 smell
+g 9 = the + aroma
+g 10 = pleasing + of your
+s 1 5 = The object markers have no English counterpart.
+t sacrifices = BSB names what gives the aroma.
+
+@ 26:32
+HE: וַהֲשִׁמֹּתִ֥י אֲנִ֖י אֶת־הָאָ֑רֶץ וְשָֽׁמְמ֤וּ עָלֶ֙יהָ֙ אֹֽיְבֵיכֶ֔ם הַיֹּשְׁבִ֖ים בָּֽהּ׃
+TOK: 0:וַהֲשִׁמֹּתִ֥י 1:אֲנִ֖י 2:אֶת־ 3:הָאָ֑רֶץ 4:וְשָֽׁמְמ֤וּ 5:עָלֶ֙יהָ֙ 6:אֹֽיְבֵיכֶ֔ם 7:הַיֹּשְׁבִ֖ים 8:בָּֽהּ׃
+EN: And I will#0 lay waste the land, so that your enemies who dwell in it will#1 be appalled.
+g 0 = And + will#0 lay waste
+g 1 = I
+g 3 = the land
+g 7 = who dwell
+g 8 = in it
+g 4 = so that + will#1 be appalled
+g 6 = your enemies
+s 2 = The object marker has no English counterpart.
+s 5 = BSB leaves what causes the dismay implicit.
+
+@ 26:33
+HE: וְאֶתְכֶם֙ אֱזָרֶ֣ה בַגּוֹיִ֔ם וַהֲרִיקֹתִ֥י אַחֲרֵיכֶ֖ם חָ֑רֶב וְהָיְתָ֤ה אַרְצְכֶם֙ שְׁמָמָ֔ה וְעָרֵיכֶ֖ם יִהְי֥וּ חָרְבָּֽה׃
+TOK: 0:וְאֶתְכֶם֙ 1:אֱזָרֶ֣ה 2:בַגּוֹיִ֔ם 3:וַהֲרִיקֹתִ֥י 4:אַחֲרֵיכֶ֖ם 5:חָ֑רֶב 6:וְהָיְתָ֤ה 7:אַרְצְכֶם֙ 8:שְׁמָמָ֔ה 9:וְעָרֵיכֶ֖ם 10:יִהְי֥וּ 11:חָרְבָּֽה׃
+EN: But I will#0 scatter you#0 among the nations and#0 will#1 draw out a sword after you#1 as your#0 land becomes desolate and#1 your#1 cities are laid waste.
+g 1 = I will scatter
+g 3 = and#0 will draw out
+g 4 = after you
+g 5 = a sword
+g 8 = desolate
+g 9 = and#1 your cities
+g 10 = are laid
+g 11 = waste
+g 0 = But + you#0
+g 2 = among the nations
+g 6 = as + becomes
+g 7 = your#0 land
+
+@ 26:34
+HE: אָז֩ תִּרְצֶ֨ה הָאָ֜רֶץ אֶת־שַׁבְּתֹתֶ֗יהָ כֹּ֚ל יְמֵ֣י הֳשַׁמָּ֔ה וְאַתֶּ֖ם בְּאֶ֣רֶץ אֹיְבֵיכֶ֑ם אָ֚ז תִּשְׁבַּ֣ת הָאָ֔רֶץ וְהִרְצָ֖ת אֶת־שַׁבְּתֹתֶֽיהָ׃
+TOK: 0:אָז֩ 1:תִּרְצֶ֨ה 2:הָאָ֜רֶץ 3:אֶת־ 4:שַׁבְּתֹתֶ֗יהָ 5:כֹּ֚ל 6:יְמֵ֣י 7:הֳשַׁמָּ֔ה 8:וְאַתֶּ֖ם 9:בְּאֶ֣רֶץ 10:אֹיְבֵיכֶ֑ם 11:אָ֚ז 12:תִּשְׁבַּ֣ת 13:הָאָ֔רֶץ 14:וְהִרְצָ֖ת 15:אֶת־ 16:שַׁבְּתֹתֶֽיהָ׃
+EN: Then the#0 land#0 shall enjoy#0 its#0 Sabbaths#0 all the#1 days it lies desolate, while you are in the#2 land#1 of your enemies. At that time the#3 land#2 will rest and enjoy#1 its#1 Sabbaths#1.
+g 0 = Then
+g 1 = shall enjoy
+g 2 = the#0 land
+g 5 = all
+g 6 = the#1 days
+g 7 = it lies desolate
+g 8 = while you
+g 10 = of your enemies
+g 11 = At that time
+g 12 = will rest
+g 13 = the#3 land
+g 14 = and enjoy
+g 4 = its#0 Sabbaths
+g 9 = in the land
+g 16 = its#1 Sabbaths
+s 3 15 = The object markers have no English counterpart.
+t are = BSB supplies the copula in the locative clause.
+
+@ 26:35
+HE: כָּל־יְמֵ֥י הָשַׁמָּ֖ה תִּשְׁבֹּ֑ת אֵ֣ת אֲשֶׁ֧ר לֹֽא־שָׁבְתָ֛ה בְּשַׁבְּתֹתֵיכֶ֖ם בְּשִׁבְתְּכֶ֥ם עָלֶֽיהָ׃
+TOK: 0:כָּל־ 1:יְמֵ֥י 2:הָשַׁמָּ֖ה 3:תִּשְׁבֹּ֑ת 4:אֵ֣ת 5:אֲשֶׁ֧ר 6:לֹֽא־ 7:שָׁבְתָ֛ה 8:בְּשַׁבְּתֹתֵיכֶ֖ם 9:בְּשִׁבְתְּכֶ֥ם 10:עָלֶֽיהָ׃
+EN: As long as it#0 lies desolate, the#0 land will have the#1 rest it#1 did not receive during the#2 Sabbaths when you lived in it#2.
+g 2 = it#0 lies desolate
+g 3 = will have the rest
+g 8 = during the Sabbaths
+g 9 = when you lived
+g 10 = in it
+g 0 1 = As long as
+g 6 = not
+g 7 = it#1 did + receive
+s 4 5 = The dependent clause leaves the object and relative markers implicit.
+t the#0 land = BSB names the implicit subject from the preceding verse.
+
+@ 26:36
+HE: וְהַנִּשְׁאָרִ֣ים בָּכֶ֔ם וְהֵבֵ֤אתִי מֹ֙רֶךְ֙ בִּלְבָבָ֔ם בְּאַרְצֹ֖ת אֹיְבֵיהֶ֑ם וְרָדַ֣ף אֹתָ֗ם ק֚וֹל עָלֶ֣ה נִדָּ֔ף וְנָס֧וּ מְנֻֽסַת־חֶ֛רֶב וְנָפְל֖וּ וְאֵ֥ין רֹדֵֽף׃
+TOK: 0:וְהַנִּשְׁאָרִ֣ים 1:בָּכֶ֔ם 2:וְהֵבֵ֤אתִי 3:מֹ֙רֶךְ֙ 4:בִּלְבָבָ֔ם 5:בְּאַרְצֹ֖ת 6:אֹיְבֵיהֶ֑ם 7:וְרָדַ֣ף 8:אֹתָ֗ם 9:ק֚וֹל 10:עָלֶ֣ה 11:נִדָּ֔ף 12:וְנָס֧וּ 13:מְנֻֽסַת־ 14:חֶ֛רֶב 15:וְנָפְל֖וּ 16:וְאֵ֥ין 17:רֹדֵֽף׃
+EN: As for those of#0 you who survive, I will#0 send a#0 faintness into their#0 hearts in the#0 lands of#1 their#1 enemies, so that even the#1 sound of#2 a#1 windblown leaf will#1 put them#0 to flight. And they will#2 flee as one#0 flees the#2 sword, and fall when no one#1 pursues them#1.
+g 2 = I will send
+g 3 = a#0 faintness
+g 4 = into their hearts
+g 5 = in the lands
+g 6 = of#1 their enemies
+g 12 = And they will flee
+g 13 = as one flees
+g 14 = the#2 sword
+g 15 = and fall
+g 16 = when no one
+g 0 = As for those + who survive
+g 1 = of#0 you
+g 7 = so that + will#1 put + to flight
+g 8 = them#0
+g 9 = the#1 sound
+g 10 = of#2 a + leaf
+g 11 = windblown
+g 17 = pursues
+t even = BSB emphasizes the small sound that gives chase.
+t them#1 = BSB supplies a direct object for the participle.
+
+@ 26:37
+HE: וְכָשְׁל֧וּ אִישׁ־בְּאָחִ֛יו כְּמִפְּנֵי־חֶ֖רֶב וְרֹדֵ֣ף אָ֑יִן וְלֹא־תִֽהְיֶ֤ה לָכֶם֙ תְּקוּמָ֔ה לִפְנֵ֖י אֹֽיְבֵיכֶֽם׃
+TOK: 0:וְכָשְׁל֧וּ 1:אִישׁ־ 2:בְּאָחִ֛יו 3:כְּמִפְּנֵי־ 4:חֶ֖רֶב 5:וְרֹדֵ֣ף 6:אָ֑יִן 7:וְלֹא־ 8:תִֽהְיֶ֤ה 9:לָכֶם֙ 10:תְּקוּמָ֔ה 11:לִפְנֵ֖י 12:אֹֽיְבֵיכֶֽם׃
+EN: They will#0 stumble over one#0 another as before the sword, though no one#1 is behind them. So you will#1 not be able to stand against your enemies.
+g 2 = another
+g 3 = as before
+g 4 = the sword
+g 5 = is behind them
+g 6 = though no one
+g 10 = able to stand
+g 11 = against
+g 12 = your enemies
+g 0 = They will stumble over
+g 1 = one#0
+g 7 = So + not
+g 8 = will#1 + be
+g 9 = you
+
+@ 26:38
+HE: וַאֲבַדְתֶּ֖ם בַּגּוֹיִ֑ם וְאָכְלָ֣ה אֶתְכֶ֔ם אֶ֖רֶץ אֹיְבֵיכֶֽם׃
+TOK: 0:וַאֲבַדְתֶּ֖ם 1:בַּגּוֹיִ֑ם 2:וְאָכְלָ֣ה 3:אֶתְכֶ֔ם 4:אֶ֖רֶץ 5:אֹיְבֵיכֶֽם׃
+EN: You will#0 perish among the#0 nations, and the#1 land of your enemies will#1 consume you.
+g 0 = You will perish
+g 1 = among the nations
+g 2 = and + will#1 consume
+g 3 = you
+g 4 = the#1 land
+g 5 = of your enemies
+
+@ 26:39
+HE: וְהַנִּשְׁאָרִ֣ים בָּכֶ֗ם יִמַּ֙קּוּ֙ בַּֽעֲוֺנָ֔ם בְּאַרְצֹ֖ת אֹיְבֵיכֶ֑ם וְאַ֛ף בַּעֲוֺנֹ֥ת אֲבֹתָ֖ם אִתָּ֥ם יִמָּֽקּוּ׃
+TOK: 0:וְהַנִּשְׁאָרִ֣ים 1:בָּכֶ֗ם 2:יִמַּ֙קּוּ֙ 3:בַּֽעֲוֺנָ֔ם 4:בְּאַרְצֹ֖ת 5:אֹיְבֵיכֶ֑ם 6:וְאַ֛ף 7:בַּעֲוֺנֹ֥ת 8:אֲבֹתָ֖ם 9:אִתָּ֥ם 10:יִמָּֽקּוּ׃
+EN: Those of#0 you who survive in#0 the#0 lands of#1 your enemies will#0 waste away in#1 their#0 iniquity and will#1 decay in#2 the#1 sins of#2 their#1 fathers.
+g 2 = will#0 waste away
+g 3 = in#1 their iniquity
+g 4 = in#0 the lands
+g 5 = of#1 your enemies
+g 6 = and
+g 7 = in#2 the sins
+g 8 = of#2 their fathers
+g 10 = will#1 decay
+g 0 = Those + who survive
+g 1 = of#0 you
+s 9 = BSB does not separately render that the fathers' guilt accompanies them.
+
+@ 26:40
+HE: וְהִתְוַדּ֤וּ אֶת־עֲוֺנָם֙ וְאֶת־עֲוֺ֣ן אֲבֹתָ֔ם בְּמַעֲלָ֖ם אֲשֶׁ֣ר מָֽעֲלוּ־בִ֑י וְאַ֕ף אֲשֶׁר־הָֽלְכ֥וּ עִמִּ֖י בְּקֶֽרִי׃
+TOK: 0:וְהִתְוַדּ֤וּ 1:אֶת־ 2:עֲוֺנָם֙ 3:וְאֶת־ 4:עֲוֺ֣ן 5:אֲבֹתָ֔ם 6:בְּמַעֲלָ֖ם 7:אֲשֶׁ֣ר 8:מָֽעֲלוּ־ 9:בִ֑י 10:וְאַ֕ף 11:אֲשֶׁר־ 12:הָֽלְכ֥וּ 13:עִמִּ֖י 14:בְּקֶֽרִי׃
+EN: But if they#0 will confess their#0 iniquity and that#0 of their#1 fathers in#0 the unfaithfulness that#1 they#1 practiced against Me#0, by which they#2 have also walked in#1 hostility toward Me#1—
+g 0 = But if they will confess
+g 2 = their#0 iniquity
+g 3 = and
+g 4 = that#0
+g 5 = of their fathers
+g 6 = in#0 the unfaithfulness
+g 7 = that#1
+g 8 = they#1 practiced
+g 9 = against Me
+g 11 = by which
+g 13 = toward Me
+g 14 = in#1 hostility
+g 10 = also
+g 12 = they#2 have + walked
+s 1 = The object marker has no English counterpart.
+
+@ 26:41
+HE: אַף־אֲנִ֗י אֵלֵ֤ךְ עִמָּם֙ בְּקֶ֔רִי וְהֵבֵאתִ֣י אֹתָ֔ם בְּאֶ֖רֶץ אֹיְבֵיהֶ֑ם אוֹ־אָ֣ז יִכָּנַ֗ע לְבָבָם֙ הֶֽעָרֵ֔ל וְאָ֖ז יִרְצ֥וּ אֶת־עֲוֺנָֽם׃
+TOK: 0:אַף־ 1:אֲנִ֗י 2:אֵלֵ֤ךְ 3:עִמָּם֙ 4:בְּקֶ֔רִי 5:וְהֵבֵאתִ֣י 6:אֹתָ֔ם 7:בְּאֶ֖רֶץ 8:אֹיְבֵיהֶ֑ם 9:אוֹ־ 10:אָ֣ז 11:יִכָּנַ֗ע 12:לְבָבָם֙ 13:הֶֽעָרֵ֔ל 14:וְאָ֖ז 15:יִרְצ֥וּ 16:אֶת־ 17:עֲוֺנָֽם׃
+EN: and#0 I acted with hostility toward them#0 and#1 brought them#1 into the land of their#0 enemies—and#2 if their#1 uncircumcised hearts will#0 be humbled and#3 they will#1 make amends for their#2 iniquity,
+g 0 = and#0
+g 1 = I
+g 2 = acted
+g 3 = toward them
+g 4 = with hostility
+g 5 = and#1 brought
+g 6 = them#1
+g 7 = into the land
+g 8 = of their enemies
+g 11 = will#0 be humbled
+g 17 = for their iniquity
+g 9 = and#2 if
+g 12 = their#1 + hearts
+g 13 = uncircumcised
+g 14 = and#3
+g 15 = they will make amends
+s 10 = BSB leaves the time particle implicit in the conditional construction.
+s 16 = The object marker has no English counterpart.
+
+@ 26:42
+HE: וְזָכַרְתִּ֖י אֶת־בְּרִיתִ֣י יַעֲק֑וֹב וְאַף֩ אֶת־בְּרִיתִ֨י יִצְחָ֜ק וְאַ֨ף אֶת־בְּרִיתִ֧י אַבְרָהָ֛ם אֶזְכֹּ֖ר וְהָאָ֥רֶץ אֶזְכֹּֽר׃
+TOK: 0:וְזָכַרְתִּ֖י 1:אֶת־ 2:בְּרִיתִ֣י 3:יַעֲק֑וֹב 4:וְאַף֩ 5:אֶת־ 6:בְּרִיתִ֨י 7:יִצְחָ֜ק 8:וְאַ֨ף 9:אֶת־ 10:בְּרִיתִ֧י 11:אַבְרָהָ֛ם 12:אֶזְכֹּ֖ר 13:וְהָאָ֥רֶץ 14:אֶזְכֹּֽר׃
+EN: then I#0 will#0 remember#0 My#0 covenant#0 with#0 Jacob and#0 My#1 covenant#1 with#1 Isaac and#1 My#2 covenant#2 with#2 Abraham, and#2 I#1 will#1 remember#1 the land.
+g 0 = then I will remember
+g 2 = My#0 covenant
+g 3 = with#0 Jacob
+g 4 = and#0
+g 6 = My#1 covenant
+g 7 = with#1 Isaac
+g 11 = with#2 Abraham
+g 8 = and#1
+g 10 = My#2 covenant
+g 13 = and#2 + the land
+g 14 = I#1 will remember
+s 1 5 9 = The object markers have no English counterpart.
+s 12 = BSB makes all three covenants objects of the first remembering verb.
+
+@ 26:43
+HE: וְהָאָרֶץ֩ תֵּעָזֵ֨ב מֵהֶ֜ם וְתִ֣רֶץ אֶת־שַׁבְּתֹתֶ֗יהָ בָּהְּשַׁמָּה֙ מֵהֶ֔ם וְהֵ֖ם יִרְצ֣וּ אֶת־עֲוֺנָ֑ם יַ֣עַן וּבְיַ֔עַן בְּמִשְׁפָּטַ֣י מָאָ֔סוּ וְאֶת־חֻקֹּתַ֖י גָּעֲלָ֥ה נַפְשָֽׁם׃
+TOK: 0:וְהָאָרֶץ֩ 1:תֵּעָזֵ֨ב 2:מֵהֶ֜ם 3:וְתִ֣רֶץ 4:אֶת־ 5:שַׁבְּתֹתֶ֗יהָ 6:בָּהְּשַׁמָּה֙ 7:מֵהֶ֔ם 8:וְהֵ֖ם 9:יִרְצ֣וּ 10:אֶת־ 11:עֲוֺנָ֑ם 12:יַ֣עַן 13:וּבְיַ֔עַן 14:בְּמִשְׁפָּטַ֣י 15:מָאָ֔סוּ 16:וְאֶת־ 17:חֻקֹּתַ֖י 18:גָּעֲלָ֥ה 19:נַפְשָֽׁם׃
+EN: For the#0 land will#0 be abandoned by#0 them#0, and#0 it will#1 enjoy its Sabbaths by#1 lying desolate without them#1. And they#0 will#2 pay the#1 penalty for their iniquity, because they#1 rejected My#0 ordinances and#1 abhorred My#1 statutes.
+g 0 = For the land
+g 1 = will#0 be abandoned
+g 2 = by#0 them
+g 3 = and#0 it will enjoy
+g 5 = its Sabbaths
+g 6 = by#1 lying desolate
+g 7 = without them
+g 8 = And they
+g 9 = will#2 pay the penalty
+g 12 13 = because
+g 14 = My#0 ordinances
+g 15 = they#1 rejected
+g 17 = My#1 statutes
+g 11 = for their iniquity
+g 16 = and#1
+g 18 = abhorred
+s 4 10 = The object markers have no English counterpart.
+s 19 = BSB leaves “their soul” implicit with the subject of the coordinated action.
+
+@ 26:44
+HE: וְאַף־גַּם־זֹ֠את בִּֽהְיוֹתָ֞ם בְּאֶ֣רֶץ אֹֽיְבֵיהֶ֗ם לֹֽא־מְאַסְתִּ֤ים וְלֹֽא־גְעַלְתִּים֙ לְכַלֹּתָ֔ם לְהָפֵ֥ר בְּרִיתִ֖י אִתָּ֑ם כִּ֛י אֲנִ֥י יְהוָ֖ה אֱלֹהֵיהֶֽם׃
+TOK: 0:וְאַף־ 1:גַּם־ 2:זֹ֠את 3:בִּֽהְיוֹתָ֞ם 4:בְּאֶ֣רֶץ 5:אֹֽיְבֵיהֶ֗ם 6:לֹֽא־ 7:מְאַסְתִּ֤ים 8:וְלֹֽא־ 9:גְעַלְתִּים֙ 10:לְכַלֹּתָ֔ם 11:לְהָפֵ֥ר 12:בְּרִיתִ֖י 13:אִתָּ֑ם 14:כִּ֛י 15:אֲנִ֥י 16:יְהוָ֖ה 17:אֱלֹהֵיהֶֽם׃
+EN: Yet in#0 spite of#0 this, when they are in#1 the#0 land of#1 their#0 enemies, I#0 will not reject or despise them#0 so as to destroy them#1 and break My covenant with them#2; for I#1 am the#1 LORD their#1 God.
+g 0 = Yet
+g 1 = in#0 spite of
+g 2 = this
+g 3 = when they are
+g 4 = in#1 the land
+g 5 = of#1 their enemies
+g 8 = or
+g 9 = despise them
+g 10 = so as to destroy them
+g 11 = and break
+g 12 = My covenant
+g 13 = with them
+g 14 = for
+g 15 = I#1
+g 16 = the#1 LORD
+g 17 = their#1 God
+g 6 = not
+g 7 = I#0 will + reject
+t am = BSB supplies the copula in the divine identification.
+
+@ 26:45
+HE: וְזָכַרְתִּ֥י לָהֶ֖ם בְּרִ֣ית רִאשֹׁנִ֑ים אֲשֶׁ֣ר הוֹצֵֽאתִי־אֹתָם֩ מֵאֶ֨רֶץ מִצְרַ֜יִם לְעֵינֵ֣י הַגּוֹיִ֗ם לִהְיֹ֥ת לָהֶ֛ם לֵאלֹהִ֖ים אֲנִ֥י יְהוָֽה׃
+TOK: 0:וְזָכַרְתִּ֥י 1:לָהֶ֖ם 2:בְּרִ֣ית 3:רִאשֹׁנִ֑ים 4:אֲשֶׁ֣ר 5:הוֹצֵֽאתִי־ 6:אֹתָם֩ 7:מֵאֶ֨רֶץ 8:מִצְרַ֜יִם 9:לְעֵינֵ֣י 10:הַגּוֹיִ֗ם 11:לִהְיֹ֥ת 12:לָהֶ֛ם 13:לֵאלֹהִ֖ים 14:אֲנִ֥י 15:יְהוָֽה׃
+EN: But for their#0 sake I#0 will remember the#0 covenant with their#1 fathers, whom I#1 brought out of#0 the#1 land of#1 Egypt in the#2 sight of#2 the#3 nations, that I#2 might be their#2 God. I#3 am the#4 LORD.”
+g 2 = the#0 covenant
+g 3 = with their fathers
+g 4 = whom
+g 5 = I#1 brought out
+g 7 = of#0 the land
+g 8 = of#1 Egypt
+g 9 = in the sight
+g 10 = of#2 the nations
+g 11 = that I might be
+g 12 = their#2
+g 13 = God
+g 14 = I#3
+g 15 = the#4 LORD
+g 0 = But + I#0 will remember
+g 1 = for their sake
+s 6 = BSB expresses the pronoun through “whom” at the head of the clause.
+t am = BSB supplies the copula in the divine identification.
+
+@ 26:46
+HE: אֵ֠לֶּה הַֽחֻקִּ֣ים וְהַמִּשְׁפָּטִים֮ וְהַתּוֹרֹת֒ אֲשֶׁר֙ נָתַ֣ן יְהוָ֔ה בֵּינ֕וֹ וּבֵ֖ין בְּנֵ֣י יִשְׂרָאֵ֑ל בְּהַ֥ר סִינַ֖י בְּיַד־מֹשֶֽׁה׃
+TOK: 0:אֵ֠לֶּה 1:הַֽחֻקִּ֣ים 2:וְהַמִּשְׁפָּטִים֮ 3:וְהַתּוֹרֹת֒ 4:אֲשֶׁר֙ 5:נָתַ֣ן 6:יְהוָ֔ה 7:בֵּינ֕וֹ 8:וּבֵ֖ין 9:בְּנֵ֣י 10:יִשְׂרָאֵ֑ל 11:בְּהַ֥ר 12:סִינַ֖י 13:בְּיַד־ 14:מֹשֶֽׁה׃
+EN: These are the#0 statutes, ordinances, and#0 laws that the#1 LORD established between Himself and#1 the#2 Israelites through Moses on Mount Sinai.
+g 0 = These
+g 1 = the#0 statutes
+g 2 = ordinances
+g 3 = and#0 laws
+g 4 = that
+g 5 = established
+g 6 = the#1 LORD
+g 11 = on Mount
+g 12 = Sinai
+g 13 = through
+g 14 = Moses
+g 7 = between Himself
+g 8 = and#1
+g 9 10 = the#2 Israelites
+t are = BSB supplies a copula in identifying the statutes.

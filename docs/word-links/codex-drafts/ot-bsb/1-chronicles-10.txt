@@ -1,0 +1,281 @@
+# Old Testament BSB review: 1 Chronicles 10
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 10:1
+HE: וּפְלִשְׁתִּ֖ים נִלְחֲמ֣וּ בְיִשְׂרָאֵ֑ל וַיָּ֤נָס אִֽישׁ־יִשְׂרָאֵל֙ מִפְּנֵ֣י פְלִשְׁתִּ֔ים וַיִּפְּל֥וּ חֲלָלִ֖ים בְּהַ֥ר גִּלְבֹּֽעַ׃
+TOK: 0:וּפְלִשְׁתִּ֖ים 1:נִלְחֲמ֣וּ 2:בְיִשְׂרָאֵ֑ל 3:וַיָּ֤נָס 4:אִֽישׁ־ 5:יִשְׂרָאֵל֙ 6:מִפְּנֵ֣י 7:פְלִשְׁתִּ֔ים 8:וַיִּפְּל֥וּ 9:חֲלָלִ֖ים 10:בְּהַ֥ר 11:גִּלְבֹּֽעַ׃
+EN: Now the#0 Philistines fought against Israel#0, and#0 the#1 men of Israel#1 fled before them, and#1 many fell slain on Mount Gilboa.
+g 0 = Now the Philistines
+g 1 = fought
+g 2 = against Israel
+g 3 = and#0 + fled
+g 4 = the#1 men
+g 5 = of Israel
+g 6 = before
+g 7 = them
+g 8 = and#1 + fell
+g 9 = slain
+g 10 = on Mount
+g 11 = Gilboa
+t many = English supplies the quantity for the plural casualties.
+
+@ 10:2
+HE: וַיַּדְבְּק֣וּ פְלִשְׁתִּ֔ים אַחֲרֵ֥י שָׁא֖וּל וְאַחֲרֵ֣י בָנָ֑יו וַיַּכּ֣וּ פְלִשְׁתִּ֗ים אֶת־יוֹנָתָ֧ן וְאֶת־אֲבִינָדָ֛ב וְאֶת־מַלְכִּי־שׁ֖וּעַ בְּנֵ֥י שָׁאֽוּל׃
+TOK: 0:וַיַּדְבְּק֣וּ 1:פְלִשְׁתִּ֔ים 2:אַחֲרֵ֥י 3:שָׁא֖וּל 4:וְאַחֲרֵ֣י 5:בָנָ֑יו 6:וַיַּכּ֣וּ 7:פְלִשְׁתִּ֗ים 8:אֶת־ 9:יוֹנָתָ֧ן 10:וְאֶת־ 11:אֲבִינָדָ֛ב 12:וְאֶת־ 13:מַלְכִּי־ 14:שׁ֖וּעַ 15:בְּנֵ֥י 16:שָׁאֽוּל׃
+EN: The Philistines followed hard after Saul and#0 his sons#0, and#1 they killed Saul’s sons#1 Jonathan, Abinadab, and#2 Malchishua.
+g 1 = The Philistines
+g 3 = Saul
+g 4 = and#0
+g 5 = his sons
+g 9 = Jonathan
+g 11 = Abinadab
+g 15 = sons#1
+g 16 = Saul’s
+g 0 2 = followed hard after
+g 6 = and#1 + killed
+g 7 = they
+g 12 = and#2
+g 13 14 = Malchishua
+s 8 10 = These direct-object markers have no separate English words.
+
+@ 10:3
+HE: וַתִּכְבַּ֤ד הַמִּלְחָמָה֙ עַל־שָׁא֔וּל וַיִּמְצָאֻ֖הוּ הַמּוֹרִ֣ים בַּקָּ֑שֶׁת וַיָּ֖חֶל מִן־הַיּוֹרִֽים׃
+TOK: 0:וַתִּכְבַּ֤ד 1:הַמִּלְחָמָה֙ 2:עַל־ 3:שָׁא֔וּל 4:וַיִּמְצָאֻ֖הוּ 5:הַמּוֹרִ֣ים 6:בַּקָּ֑שֶׁת 7:וַיָּ֖חֶל 8:מִן־ 9:הַיּוֹרִֽים׃
+EN: When the#0 battle intensified against Saul, the#1 archers overtook him#0 and wounded him#1.
+g 0 = When + intensified
+g 1 = the#0 battle
+g 2 = against
+g 3 = Saul
+g 4 = overtook him
+g 7 = and wounded him
+g 5 6 = the#1 archers
+s 8 9 = English makes the archers the subject of the wounding verb and does not repeat them as a separate agent.
+
+@ 10:4
+HE: וַיֹּ֣אמֶר שָׁאוּל֩ אֶל־נֹשֵׂ֨א כֵלָ֜יו שְׁלֹ֥ף חַרְבְּךָ֣׀ וְדָקְרֵ֣נִי בָ֗הּ פֶּן־יָבֹ֜אוּ הָעֲרֵלִ֤ים הָאֵ֙לֶּה֙ וְהִתְעַלְּלוּ־בִ֔י וְלֹ֤א אָבָה֙ נֹשֵׂ֣א כֵלָ֔יו כִּ֥י יָרֵ֖א מְאֹ֑ד וַיִּקַּ֤ח שָׁאוּל֙ אֶת־הַחֶ֔רֶב וַיִּפֹּ֖ל עָלֶֽיהָ׃
+TOK: 0:וַיֹּ֣אמֶר 1:שָׁאוּל֩ 2:אֶל־ 3:נֹשֵׂ֨א 4:כֵלָ֜יו 5:שְׁלֹ֥ף 6:חַרְבְּךָ֣׀ 7:וְדָקְרֵ֣נִי 8:בָ֗הּ 9:פֶּן־ 10:יָבֹ֜אוּ 11:הָעֲרֵלִ֤ים 12:הָאֵ֙לֶּה֙ 13:וְהִתְעַלְּלוּ־ 14:בִ֔י 15:וְלֹ֤א 16:אָבָה֙ 17:נֹשֵׂ֣א 18:כֵלָ֔יו 19:כִּ֥י 20:יָרֵ֖א 21:מְאֹ֑ד 22:וַיִּקַּ֤ח 23:שָׁאוּל֙ 24:אֶת־ 25:הַחֶ֔רֶב 26:וַיִּפֹּ֖ל 27:עָלֶֽיהָ׃
+EN: Then Saul#0 said to#0 his#0 armor#0-bearer#0, “Draw your sword#0 and#0 run it#0 through me#0, or these uncircumcised men will come and#1 torture me#1!”  But his#1 armor#1-bearer#1 was terrified and#2 refused to#1 do it#1. So Saul#1 took his#2 own sword#1 and#3 fell on it#2.
+g 0 = Then + said
+g 1 = Saul#0
+g 2 = to#0
+g 5 = Draw
+g 6 = your sword
+g 9 = or
+g 10 = will come
+g 11 = uncircumcised men
+g 12 = these
+g 13 = and#1 torture
+g 14 = me#1
+g 22 = So + took
+g 23 = Saul#1
+g 26 = and#3 fell
+g 27 = on it
+g 3 4 = his#0 armor-bearer
+g 7 = and#0 run + through me
+g 8 = it#0
+g 15 16 = and#2 refused
+g 17 18 = But his armor-bearer
+g 20 21 = was terrified
+g 25 = sword#1
+s 19 = English coordinates the terror and refusal and puts the reason first, without a separate causal conjunction.
+s 24 = The direct-object marker has no separate English word.
+t to#1 do it = English supplies the understood action that the armor-bearer refused.
+t his#2 own = English explicitly identifies whose sword Saul used.
+
+@ 10:5
+HE: וַיַּ֥רְא נֹשֵֽׂא־כֵלָ֖יו כִּ֣י מֵ֣ת שָׁא֑וּל וַיִּפֹּ֥ל גַּם־ה֛וּא עַל־הַחֶ֖רֶב וַיָּמֹֽת׃
+TOK: 0:וַיַּ֥רְא 1:נֹשֵֽׂא־ 2:כֵלָ֖יו 3:כִּ֣י 4:מֵ֣ת 5:שָׁא֑וּל 6:וַיִּפֹּ֥ל 7:גַּם־ 8:ה֛וּא 9:עַל־ 10:הַחֶ֖רֶב 11:וַיָּמֹֽת׃
+EN: When his#0 armor-bearer saw that Saul was dead, he too fell on his#1 own sword and died.
+g 3 = that
+g 4 = was dead
+g 5 = Saul
+g 6 = fell
+g 7 = too
+g 8 = he
+g 9 = on
+g 11 = and died
+g 0 = When + saw
+g 1 2 = his#0 armor-bearer
+g 10 = sword
+t his#1 own = English supplies the ownership of the armor-bearer’s sword.
+
+@ 10:6
+HE: וַיָּ֤מָת שָׁאוּל֙ וּשְׁלֹ֣שֶׁת בָּנָ֔יו וְכָל־בֵּית֖וֹ יַחְדָּ֥ו מֵֽתוּ׃
+TOK: 0:וַיָּ֤מָת 1:שָׁאוּל֙ 2:וּשְׁלֹ֣שֶׁת 3:בָּנָ֔יו 4:וְכָל־ 5:בֵּית֖וֹ 6:יַחְדָּ֥ו 7:מֵֽתוּ׃
+EN: So Saul died together with his#0 three sons and all his#1 house.
+g 2 = with + three
+g 3 = his#0 + sons
+g 4 = and all
+g 5 = his#1 house
+g 6 = together
+g 7 = died
+g 0 = So
+g 1 = Saul
+
+@ 10:7
+HE: וַ֠יִּרְאוּ כָּל־אִ֨ישׁ יִשְׂרָאֵ֤ל אֲשֶׁר־בָּעֵ֙מֶק֙ כִּ֣י נָ֔סוּ וְכִי־מֵ֖תוּ שָׁא֣וּל וּבָנָ֑יו וַיַּעַזְב֤וּ עָרֵיהֶם֙ וַיָּנֻ֔סוּ וַיָּבֹ֣אוּ פְלִשְׁתִּ֔ים וַיֵּשְׁב֖וּ בָּהֶֽם׃
+TOK: 0:וַ֠יִּרְאוּ 1:כָּל־ 2:אִ֨ישׁ 3:יִשְׂרָאֵ֤ל 4:אֲשֶׁר־ 5:בָּעֵ֙מֶק֙ 6:כִּ֣י 7:נָ֔סוּ 8:וְכִי־ 9:מֵ֖תוּ 10:שָׁא֣וּל 11:וּבָנָ֑יו 12:וַיַּעַזְב֤וּ 13:עָרֵיהֶם֙ 14:וַיָּנֻ֔סוּ 15:וַיָּבֹ֣אוּ 16:פְלִשְׁתִּ֔ים 17:וַיֵּשְׁב֖וּ 18:בָּהֶֽם׃
+EN: When all the#0 Israelites in the#1 valley saw that#0 the#2 army had#0 fled and#0 that#1 Saul and#1 his sons had#1 died, they abandoned their#0 cities#0 and#2 ran away. So the#3 Philistines came and#3 occupied their#1 cities#1.
+g 0 = When + saw
+g 1 = all
+g 5 = in the valley
+g 6 = that#0
+g 7 = had#0 fled
+g 8 = and#0 that
+g 9 = had#1 died
+g 10 = Saul
+g 11 = and#1 his sons
+g 12 = they abandoned
+g 13 = their#0 cities
+g 14 = and#2 ran away
+g 15 = So + came
+g 16 = the#3 Philistines
+g 17 = and#3 occupied
+g 18 = their#1 cities
+g 2 3 = the#0 Israelites
+s 4 = English locates the Israelites with a prepositional phrase without a relative marker.
+t the#2 army = English supplies the group referred to by the plural verb.
+
+@ 10:8
+HE: וַיְהִי֙ מִֽמָּחֳרָ֔ת וַיָּבֹ֣אוּ פְלִשְׁתִּ֔ים לְפַשֵּׁ֖ט אֶת־הַֽחֲלָלִ֑ים וַֽיִּמְצְא֤וּ אֶת־שָׁאוּל֙ וְאֶת־בָּנָ֔יו נֹפְלִ֖ים בְּהַ֥ר גִּלְבֹּֽעַ׃
+TOK: 0:וַיְהִי֙ 1:מִֽמָּחֳרָ֔ת 2:וַיָּבֹ֣אוּ 3:פְלִשְׁתִּ֔ים 4:לְפַשֵּׁ֖ט 5:אֶת־ 6:הַֽחֲלָלִ֑ים 7:וַֽיִּמְצְא֤וּ 8:אֶת־ 9:שָׁאוּל֙ 10:וְאֶת־ 11:בָּנָ֔יו 12:נֹפְלִ֖ים 13:בְּהַ֥ר 14:גִּלְבֹּֽעַ׃
+EN: The next day, when the#0 Philistines came to strip the#1 dead, they found Saul and his sons fallen on Mount Gilboa.
+g 1 = The next day
+g 2 = when + came
+g 3 = the#0 Philistines
+g 4 = to strip
+g 6 = the#1 dead
+g 7 = they found
+g 9 = Saul
+g 10 = and
+g 11 = his sons
+g 12 = fallen
+g 13 = on Mount
+g 14 = Gilboa
+s 0 = The Hebrew narrative introduction is conveyed by the new sentence and time phrase.
+s 5 8 = These direct-object markers have no separate English words.
+
+@ 10:9
+HE: וַיַּ֨פְשִׁיטֻ֔הוּ וַיִּשְׂא֥וּ אֶת־רֹאשׁ֖וֹ וְאֶת־כֵּלָ֑יו וַיְשַׁלְּח֨וּ בְאֶֽרֶץ־פְלִשְׁתִּ֜ים סָבִ֗יב לְבַשֵּׂ֛ר אֶת־עֲצַבֵּיהֶ֖ם וְאֶת־הָעָֽם׃
+TOK: 0:וַיַּ֨פְשִׁיטֻ֔הוּ 1:וַיִּשְׂא֥וּ 2:אֶת־ 3:רֹאשׁ֖וֹ 4:וְאֶת־ 5:כֵּלָ֑יו 6:וַיְשַׁלְּח֨וּ 7:בְאֶֽרֶץ־ 8:פְלִשְׁתִּ֜ים 9:סָבִ֗יב 10:לְבַשֵּׂ֛ר 11:אֶת־ 12:עֲצַבֵּיהֶ֖ם 13:וְאֶת־ 14:הָעָֽם׃
+EN: They stripped Saul, cut off his#0 head, took his#1 armor, and#0 sent messengers throughout the#0 land of#0 the#1 Philistines to proclaim the#2 news in the#3 temple of#1 their#0 idols and#1 among their#1 people.
+g 1 = took
+g 5 = his#1 armor
+g 6 = and#0 sent
+g 8 = of#0 the Philistines
+g 10 = to proclaim the news
+g 13 = and#1
+g 0 = They stripped
+g 3 = his#0 head
+g 7 = the#0 land
+g 9 = throughout
+g 12 = their#0 idols
+g 14 = their#1 people
+s 2 4 11 = These direct-object markers have no separate English words.
+t Saul = English identifies the person referred to by the object suffix.
+t cut off = English supplies the means by which the Philistines took the head.
+t messengers = English supplies the object of the sending verb.
+t in the temple of = English supplies the location for the announcement to the idols.
+t among = English supplies the relationship between the announcement and the people.
+
+@ 10:10
+HE: וַיָּשִׂ֙ימוּ֙ אֶת־כֵּלָ֔יו בֵּ֖ית אֱלֹהֵיהֶ֑ם וְאֶת־גֻּלְגָּלְתּ֥וֹ תָקְע֖וּ בֵּ֥ית דָּגֽוֹן׃
+TOK: 0:וַיָּשִׂ֙ימוּ֙ 1:אֶת־ 2:כֵּלָ֔יו 3:בֵּ֖ית 4:אֱלֹהֵיהֶ֑ם 5:וְאֶת־ 6:גֻּלְגָּלְתּ֥וֹ 7:תָקְע֖וּ 8:בֵּ֥ית 9:דָּגֽוֹן׃
+EN: They put his#0 armor in#0 the#0 temple#0 of#0 their gods and hung his#1 head in#1 the#1 temple#1 of#1 Dagon.
+g 0 = They put
+g 2 = his#0 armor
+g 3 = in#0 the temple
+g 4 = of#0 their gods
+g 6 = his#1 head
+g 8 = in#1 the temple
+g 9 = of#1 Dagon
+g 5 = and
+g 7 = hung
+s 1 = The direct-object marker has no separate English word.
+
+@ 10:11
+HE: וַֽיִּשְׁמְע֔וּ כֹּ֖ל יָבֵ֣ישׁ גִּלְעָ֑ד אֵ֛ת כָּל־אֲשֶׁר־עָשׂ֥וּ פְלִשְׁתִּ֖ים לְשָׁאֽוּל׃
+TOK: 0:וַֽיִּשְׁמְע֔וּ 1:כֹּ֖ל 2:יָבֵ֣ישׁ 3:גִּלְעָ֑ד 4:אֵ֛ת 5:כָּל־ 6:אֲשֶׁר־ 7:עָשׂ֥וּ 8:פְלִשְׁתִּ֖ים 9:לְשָׁאֽוּל׃
+EN: When the#0 people of Jabesh-gilead heard about everything the#1 Philistines had done to Saul,
+g 7 = had done
+g 8 = the#1 Philistines
+g 9 = to Saul
+g 0 = When + heard about
+g 2 3 = Jabesh-gilead
+g 5 6 = everything
+s 1 = BSB leaves the scope of everyone in Jabesh implicit in the collective phrase.
+s 4 = The direct-object marker has no separate English word.
+t the#0 people of = English explicitly names the inhabitants denoted by the place name.
+
+@ 10:12
+HE: וַיָּקוּמוּ֮ כָּל־אִ֣ישׁ חַיִל֒ וַיִּשְׂא֞וּ אֶת־גּוּפַ֣ת שָׁא֗וּל וְאֵת֙ גּוּפֹ֣ת בָּנָ֔יו וַיְבִיא֖וּם יָבֵ֑ישָׁה וַיִּקְבְּר֨וּ אֶת־עַצְמוֹתֵיהֶ֜ם תַּ֤חַת הָאֵלָה֙ בְּיָבֵ֔שׁ וַיָּצ֖וּמוּ שִׁבְעַ֥ת יָמִֽים׃
+TOK: 0:וַיָּקוּמוּ֮ 1:כָּל־ 2:אִ֣ישׁ 3:חַיִל֒ 4:וַיִּשְׂא֞וּ 5:אֶת־ 6:גּוּפַ֣ת 7:שָׁא֗וּל 8:וְאֵת֙ 9:גּוּפֹ֣ת 10:בָּנָ֔יו 11:וַיְבִיא֖וּם 12:יָבֵ֑ישָׁה 13:וַיִּקְבְּר֨וּ 14:אֶת־ 15:עַצְמוֹתֵיהֶ֜ם 16:תַּ֤חַת 17:הָאֵלָה֙ 18:בְּיָבֵ֔שׁ 19:וַיָּצ֖וּמוּ 20:שִׁבְעַ֥ת 21:יָמִֽים׃
+EN: all their#0 men of#0 valor set out and#0 retrieved the#0 bodies of#1 Saul and#1 his sons and#2 brought them to Jabesh#0. And they buried their#1 bones under the#1 oak in Jabesh#1 and#3 fasted seven days.
+g 0 = set out
+g 1 = all
+g 3 = of#0 valor
+g 4 = and#0 retrieved
+g 7 = of#1 Saul
+g 8 = and#1
+g 10 = his sons
+g 11 = and#2 brought them
+g 12 = to Jabesh
+g 13 = And they buried
+g 15 = their#1 bones
+g 16 = under
+g 17 = the#1 oak
+g 18 = in Jabesh
+g 19 = and#3 fasted
+g 20 = seven
+g 21 = days
+g 2 = men
+g 6 9 = the#0 bodies
+s 5 14 = These direct-object markers have no separate English words.
+t their#0 = English supplies the men's relation to Jabesh from the preceding verse.
+
+@ 10:13
+HE: וַיָּ֣מָת שָׁא֗וּל בְּמַֽעֲלוֹ֙ אֲשֶׁ֣ר מָעַ֣ל בַּֽיהוָ֔ה עַל־דְּבַ֥ר יְהוָ֖ה אֲשֶׁ֣ר לֹא־שָׁמָ֑ר וְגַם־לִשְׁא֥וֹל בָּא֖וֹב לִדְרֽוֹשׁ׃
+TOK: 0:וַיָּ֣מָת 1:שָׁא֗וּל 2:בְּמַֽעֲלוֹ֙ 3:אֲשֶׁ֣ר 4:מָעַ֣ל 5:בַּֽיהוָ֔ה 6:עַל־ 7:דְּבַ֥ר 8:יְהוָ֖ה 9:אֲשֶׁ֣ר 10:לֹא־ 11:שָׁמָ֑ר 12:וְגַם־ 13:לִשְׁא֥וֹל 14:בָּא֖וֹב 15:לִדְרֽוֹשׁ׃
+EN: So Saul died for#0 his unfaithfulness to the#0 LORD#0, because he did not keep the#1 word of the#2 LORD#1 and even consulted a medium for#1 guidance,
+g 0 = So + died
+g 1 = Saul
+g 2 = for#0 his unfaithfulness
+g 5 = to the LORD
+g 7 = the#1 word
+g 8 = of the LORD
+g 10 = he did not
+g 11 = keep
+g 12 = and even
+g 13 = consulted
+g 14 = a medium
+g 15 = for#1 guidance
+g 6 9 = because
+s 3 4 = English expresses the repeated unfaithfulness verb through the cognate noun only.
+
+@ 10:14
+HE: וְלֹֽא־דָרַ֥שׁ בַּֽיהוָ֖ה וַיְמִיתֵ֑הוּ וַיַּסֵּב֙ אֶת־הַמְּלוּכָ֔ה לְדָוִ֖יד בֶּן־יִשָֽׁי׃
+TOK: 0:וְלֹֽא־ 1:דָרַ֥שׁ 2:בַּֽיהוָ֖ה 3:וַיְמִיתֵ֑הוּ 4:וַיַּסֵּב֙ 5:אֶת־ 6:הַמְּלוּכָ֔ה 7:לְדָוִ֖יד 8:בֶּן־ 9:יִשָֽׁי׃
+EN: and#0 he failed to#0 inquire of#0 the#0 LORD#0. So the#1 LORD#1 put him to#1 death and#1 turned the#2 kingdom over to#2 David son of#1 Jesse.
+g 0 = and#0 he failed
+g 1 = to#0 inquire
+g 2 = of#0 the LORD
+g 7 = to#2 David
+g 8 = son
+g 9 = of#1 Jesse
+g 3 = So + put him to death
+g 4 = and#1 turned + over
+g 6 = the kingdom
+s 5 = The direct-object marker has no separate English word.
+t the#1 LORD = English explicitly names the subject inferred from the preceding clauses.

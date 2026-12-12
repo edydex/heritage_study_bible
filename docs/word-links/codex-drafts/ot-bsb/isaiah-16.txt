@@ -1,0 +1,281 @@
+# Old Testament BSB review: Isaiah 16
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 16:1
+HE: שִׁלְחוּ־כַ֥ר מֹשֵֽׁל־אֶ֖רֶץ מִסֶּ֣לַע מִדְבָּ֑רָה אֶל־הַ֖ר בַּת־צִיּֽוֹן׃
+TOK: 0:שִׁלְחוּ־ 1:כַ֥ר 2:מֹשֵֽׁל־ 3:אֶ֖רֶץ 4:מִסֶּ֣לַע 5:מִדְבָּ֑רָה 6:אֶל־ 7:הַ֖ר 8:בַּת־ 9:צִיּֽוֹן׃
+EN: Send the#0 tribute lambs to#0 the#1 ruler of#0 the#2 land, from Sela in the#3 desert to#1 the#4 mount of#1 Daughter Zion.
+g 1 = the#0 + lambs
+g 3 = of#0 the land
+g 4 = from Sela
+g 5 = in the desert
+g 6 = to#1
+g 7 = the#4 mount
+g 8 = of#1 Daughter
+g 9 = Zion
+g 0 = Send + to#0
+g 2 = the#1 ruler
+t tribute = specifies the purpose of the lambs without a separate source word
+
+@ 16:2
+HE: וְהָיָ֥ה כְעוֹף־נוֹדֵ֖ד קֵ֣ן מְשֻׁלָּ֑ח תִּֽהְיֶ֙ינָה֙ בְּנ֣וֹת מוֹאָ֔ב מַעְבָּרֹ֖ת לְאַרְנֽוֹן׃
+TOK: 0:וְהָיָ֥ה 1:כְעוֹף־ 2:נוֹדֵ֖ד 3:קֵ֣ן 4:מְשֻׁלָּ֑ח 5:תִּֽהְיֶ֙ינָה֙ 6:בְּנ֣וֹת 7:מוֹאָ֔ב 8:מַעְבָּרֹ֖ת 9:לְאַרְנֽוֹן׃
+EN: Like fluttering birds pushed out of#0 the#0 nest, so are the#1 daughters of#1 Moab at the#2 fords of#2 the#3 Arnon:
+g 5 = so are
+g 6 = the#1 daughters
+g 7 = of#1 Moab
+g 8 = at the fords
+g 9 = of#2 the Arnon
+g 1 = Like + birds
+g 2 = fluttering
+g 3 = the#0 nest
+g 4 = pushed out of
+s 0 = scene-opening and it will be, represented by the direct comparison
+
+@ 16:3
+HE: הביאו עֵצָה֙ עֲשׂ֣וּ פְלִילָ֔ה שִׁ֧יתִי כַלַּ֛יִל צִלֵּ֖ךְ בְּת֣וֹךְ צָהֳרָ֑יִם סַתְּרִי֙ נִדָּחִ֔ים נֹדֵ֖ד אַל־תְּגַלִּֽי׃
+TOK: 0:הביאו 1:עֵצָה֙ 2:עֲשׂ֣וּ 3:פְלִילָ֔ה 4:שִׁ֧יתִי 5:כַלַּ֛יִל 6:צִלֵּ֖ךְ 7:בְּת֣וֹךְ 8:צָהֳרָ֑יִם 9:סַתְּרִי֙ 10:נִדָּחִ֔ים 11:נֹדֵ֖ד 12:אַל־ 13:תְּגַלִּֽי׃
+EN: “Give us#0 counsel; render a decision. Shelter us#1 at noonday with shade as#0 dark as#1 night. Hide the#0 refugees; do not betray the#1 one who flees.
+g 1 = counsel
+g 2 = render
+g 3 = a decision
+g 5 = as#0 dark as night
+g 6 = with shade
+g 9 = Hide
+g 10 = the#0 refugees
+g 11 = the#1 one who flees
+g 12 = do not
+g 13 = betray
+g 0 = Give
+g 4 = Shelter
+g 7 = at
+g 8 = noonday
+t us#0 = English object supplied for the request for counsel
+t us#1 = English object supplied for the command to make shade
+
+@ 16:4
+HE: יָג֤וּרוּ בָךְ֙ נִדָּחַ֔י מוֹאָ֛ב הֱוִי־סֵ֥תֶר לָ֖מוֹ מִפְּנֵ֣י שׁוֹדֵ֑ד כִּֽי־אָפֵ֤ס הַמֵּץ֙ כָּ֣לָה שֹׁ֔ד תַּ֥מּוּ רֹמֵ֖ס מִן־הָאָֽרֶץ׃
+TOK: 0:יָג֤וּרוּ 1:בָךְ֙ 2:נִדָּחַ֔י 3:מוֹאָ֛ב 4:הֱוִי־ 5:סֵ֥תֶר 6:לָ֖מוֹ 7:מִפְּנֵ֣י 8:שׁוֹדֵ֑ד 9:כִּֽי־ 10:אָפֵ֤ס 11:הַמֵּץ֙ 12:כָּ֣לָה 13:שֹׁ֔ד 14:תַּ֥מּוּ 15:רֹמֵ֖ס 16:מִן־ 17:הָאָֽרֶץ׃
+EN: Let my fugitives stay with you; be a refuge for Moab from#0 the#0 destroyer.”   When the#1 oppressor has#0 gone, destruction has#1 ceased, and the#2 oppressors have vanished from#1 the#3 land,
+g 1 = with you
+g 4 = be
+g 5 = a refuge
+g 7 = from#0
+g 8 = the#0 destroyer
+g 9 = When
+g 10 = has#0 gone
+g 11 = the#1 oppressor
+g 12 = has#1 ceased
+g 13 = destruction
+g 14 = have vanished
+g 16 = from#1
+g 17 = the#3 land
+g 0 = Let + stay
+g 2 = my fugitives
+g 3 = Moab
+g 6 = for
+g 15 = the#2 oppressors
+t and = connective supplied before the last temporal clause
+
+@ 16:5
+HE: וְהוּכַ֤ן בַּחֶ֙סֶד֙ כִּסֵּ֔א וְיָשַׁ֥ב עָלָ֛יו בֶּאֱמֶ֖ת בְּאֹ֣הֶל דָּוִ֑ד שֹׁפֵ֛ט וְדֹרֵ֥שׁ מִשְׁפָּ֖ט וּמְהִ֥ר צֶֽדֶק׃
+TOK: 0:וְהוּכַ֤ן 1:בַּחֶ֙סֶד֙ 2:כִּסֵּ֔א 3:וְיָשַׁ֥ב 4:עָלָ֛יו 5:בֶּאֱמֶ֖ת 6:בְּאֹ֣הֶל 7:דָּוִ֑ד 8:שֹׁפֵ֛ט 9:וְדֹרֵ֥שׁ 10:מִשְׁפָּ֖ט 11:וּמְהִ֥ר 12:צֶֽדֶק׃
+EN: in#0 loving devotion a throne will#0 be established in#1 the tent of David. A judge seeking justice and hastening righteousness will#1 sit on it in#2 faithfulness.
+g 0 = will#0 be established
+g 1 = in#0 loving devotion
+g 2 = a throne
+g 3 = will#1 sit
+g 4 = on it
+g 5 = in#2 faithfulness
+g 6 = in#1 the tent
+g 7 = of David
+g 8 = A judge
+g 9 = seeking
+g 10 = justice
+g 11 = and hastening
+g 12 = righteousness
+
+@ 16:6
+HE: שָׁמַ֥עְנוּ גְאוֹן־מוֹאָ֖ב גֵּ֣א מְאֹ֑ד גַּאֲוָת֧וֹ וּגְאוֹנ֛וֹ וְעֶבְרָת֖וֹ לֹא־כֵ֥ן בַּדָּֽיו׃
+TOK: 0:שָׁמַ֥עְנוּ 1:גְאוֹן־ 2:מוֹאָ֖ב 3:גֵּ֣א 4:מְאֹ֑ד 5:גַּאֲוָת֧וֹ 6:וּגְאוֹנ֛וֹ 7:וְעֶבְרָת֖וֹ 8:לֹא־ 9:כֵ֥ן 10:בַּדָּֽיו׃
+EN: We have heard of Moab’s pomposity, his#0 exceeding pride and conceit, his#1 overflowing arrogance. But his#2 boasting is empty.
+g 0 = We have heard
+g 1 = pomposity
+g 2 = of Moab’s
+g 3 = pride
+g 4 = exceeding
+g 5 = his#0 + conceit
+g 6 7 = his#1 overflowing arrogance
+g 8 9 = empty
+g 10 = his#2 boasting
+t and = conjunction supplied between pride and conceit
+t But = adversative transition supplied before the boasting clause
+t is = copula supplied in the nominal clause
+
+@ 16:7
+HE: לָכֵ֗ן יְיֵלִ֥יל מוֹאָ֛ב לְמוֹאָ֖ב כֻּלֹּ֣ה יְיֵלִ֑יל לַאֲשִׁישֵׁ֧י קִיר־חֲרֶ֛שֶׂת תֶּהְגּ֖וּ אַךְ־נְכָאִֽים׃
+TOK: 0:לָכֵ֗ן 1:יְיֵלִ֥יל 2:מוֹאָ֛ב 3:לְמוֹאָ֖ב 4:כֻּלֹּ֣ה 5:יְיֵלִ֑יל 6:לַאֲשִׁישֵׁ֧י 7:קִיר־ 8:חֲרֶ֛שֶׂת 9:תֶּהְגּ֖וּ 10:אַךְ־ 11:נְכָאִֽים׃
+EN: Therefore let#0 Moab#0 wail#0; let#1 them wail#1 together for#0 Moab#1. Moan for#1 the raisin cakes of Kir-hareseth, you who are utterly stricken.
+g 0 = Therefore
+g 1 = let#0 + wail#0
+g 2 = Moab#0
+g 3 = for#0 Moab
+g 4 = together
+g 5 = let#1 them wail
+g 6 = for#1 the raisin cakes
+g 7 8 = of Kir-hareseth
+g 9 = Moan
+g 10 = utterly
+g 11 = you who are + stricken
+
+@ 16:8
+HE: כִּ֣י שַׁדְמוֹת֩ חֶשְׁבּ֨וֹן אֻמְלָ֜ל גֶּ֣פֶן שִׂבְמָ֗ה בַּעֲלֵ֤י גוֹיִם֙ הָלְמ֣וּ שְׂרוּקֶּ֔יהָ עַד־יַעְזֵ֥ר נָגָ֖עוּ תָּ֣עוּ מִדְבָּ֑ר שְׁלֻ֣חוֹתֶ֔יהָ נִטְּשׁ֖וּ עָ֥בְרוּ יָֽם׃
+TOK: 0:כִּ֣י 1:שַׁדְמוֹת֩ 2:חֶשְׁבּ֨וֹן 3:אֻמְלָ֜ל 4:גֶּ֣פֶן 5:שִׂבְמָ֗ה 6:בַּעֲלֵ֤י 7:גוֹיִם֙ 8:הָלְמ֣וּ 9:שְׂרוּקֶּ֔יהָ 10:עַד־ 11:יַעְזֵ֥ר 12:נָגָ֖עוּ 13:תָּ֣עוּ 14:מִדְבָּ֑ר 15:שְׁלֻ֣חוֹתֶ֔יהָ 16:נִטְּשׁ֖וּ 17:עָ֥בְרוּ 18:יָֽם׃
+EN: For the#0 fields of#0 Heshbon have#0 withered, along with the#1 grapevines of#1 Sibmah. The rulers of#2 the#2 nations have#1 trampled its choicest vines, which had#0 reached as#0 far as#1 Jazer and#0 spread#0 toward the#3 desert. Their shoots had#1 spread#1 out and#1 passed over the#4 sea.
+g 0 = For
+g 1 = the#0 fields
+g 2 = of#0 Heshbon
+g 3 = have#0 withered
+g 5 = of#1 Sibmah
+g 6 = The rulers
+g 7 = of#2 the nations
+g 8 = have#1 trampled
+g 9 = its choicest vines
+g 12 = which had reached
+g 13 = and#0 spread
+g 14 = toward the desert
+g 15 = Their shoots
+g 16 = had#1 spread out
+g 17 = and#1 passed over
+g 18 = the#4 sea
+g 4 = the#1 grapevines
+g 10 = as#0 far as
+g 11 = Jazer
+t along with = connective supplied before the second subject of withered
+
+@ 16:9
+HE: עַל־כֵּ֡ן אֶבְכֶּ֞ה בִּבְכִ֤י יַעְזֵר֙ גֶּ֣פֶן שִׂבְמָ֔ה אֲרַיָּ֙וֶךְ֙ דִּמְעָתִ֔י חֶשְׁבּ֖וֹן וְאֶלְעָלֵ֑ה כִּ֧י עַל־קֵיצֵ֛ךְ וְעַל־קְצִירֵ֖ךְ הֵידָ֥ד נָפָֽל׃
+TOK: 0:עַל־ 1:כֵּ֡ן 2:אֶבְכֶּ֞ה 3:בִּבְכִ֤י 4:יַעְזֵר֙ 5:גֶּ֣פֶן 6:שִׂבְמָ֔ה 7:אֲרַיָּ֙וֶךְ֙ 8:דִּמְעָתִ֔י 9:חֶשְׁבּ֖וֹן 10:וְאֶלְעָלֵ֑ה 11:כִּ֧י 12:עַל־ 13:קֵיצֵ֛ךְ 14:וְעַל־ 15:קְצִירֵ֖ךְ 16:הֵידָ֥ד 17:נָפָֽל׃
+EN: So I#0 weep with#0 Jazer for the vines of Sibmah; I#1 drench Heshbon and#0 Elealeh with#1 my tears. Triumphant shouts have fallen silent over your#0 summer fruit and#1 your#1 harvest.
+g 2 = I#0 weep
+g 5 = for the vines
+g 6 = of Sibmah
+g 7 = I#1 drench
+g 8 = with#1 my tears
+g 9 = Heshbon
+g 10 = and#0 Elealeh
+g 12 = over
+g 13 = your#0 summer fruit
+g 14 = and#1
+g 15 = your#1 harvest
+g 16 = Triumphant shouts
+g 17 = have fallen silent
+g 0 1 = So
+g 3 = with#0
+g 4 = Jazer
+s 11 = explanatory particle introducing the silenced shouts
+
+@ 16:10
+HE: וְנֶאֱסַ֨ף שִׂמְחָ֤ה וָגִיל֙ מִן־הַכַּרְמֶ֔ל וּבַכְּרָמִ֥ים לֹֽא־יְרֻנָּ֖ן לֹ֣א יְרֹעָ֑ע יַ֗יִן בַּיְקָבִ֛ים לֹֽא־יִדְרֹ֥ךְ הַדֹּרֵ֖ךְ הֵידָ֥ד הִשְׁבַּֽתִּי׃
+TOK: 0:וְנֶאֱסַ֨ף 1:שִׂמְחָ֤ה 2:וָגִיל֙ 3:מִן־ 4:הַכַּרְמֶ֔ל 5:וּבַכְּרָמִ֥ים 6:לֹֽא־ 7:יְרֻנָּ֖ן 8:לֹ֣א 9:יְרֹעָ֑ע 10:יַ֗יִן 11:בַּיְקָבִ֛ים 12:לֹֽא־ 13:יִדְרֹ֥ךְ 14:הַדֹּרֵ֖ךְ 15:הֵידָ֥ד 16:הִשְׁבַּֽתִּי׃
+EN: Joy and gladness are removed from the#0 orchard; no one#0 sings or shouts in#0 the#1 vineyards. No one#1 tramples the#2 grapes in#1 the#3 winepresses; I have put an end to the#4 cheering.
+g 0 = are removed
+g 1 = Joy
+g 2 = and gladness
+g 3 = from
+g 4 = the#0 orchard
+g 5 = in#0 the vineyards
+g 6 = no one
+g 7 = sings
+g 10 = the#2 grapes
+g 11 = in#1 the winepresses
+g 15 = to the cheering
+g 16 = I have put an end
+g 8 = or
+g 9 = shouts
+g 12 = No
+g 13 = tramples
+g 14 = one#1
+
+@ 16:11
+HE: עַל־כֵּן֙ מֵעַ֣י לְמוֹאָ֔ב כַּכִּנּ֖וֹר יֶֽהֱמ֑וּ וְקִרְבִּ֖י לְקִ֥יר חָֽרֶשׂ׃
+TOK: 0:עַל־ 1:כֵּן֙ 2:מֵעַ֣י 3:לְמוֹאָ֔ב 4:כַּכִּנּ֖וֹר 5:יֶֽהֱמ֑וּ 6:וְקִרְבִּ֖י 7:לְקִ֥יר 8:חָֽרֶשׂ׃
+EN: Therefore my#0 heart laments for#0 Moab like a harp, my#1 inmost being for#1 Kir-heres.
+g 2 = my#0 heart
+g 3 = for#0 Moab
+g 4 = like a harp
+g 5 = laments
+g 6 = my#1 inmost being
+g 7 8 = for#1 Kir-heres
+g 0 1 = Therefore
+
+@ 16:12
+HE: וְהָיָ֧ה כִֽי־נִרְאָ֛ה כִּֽי־נִלְאָ֥ה מוֹאָ֖ב עַל־הַבָּמָ֑ה וּבָ֧א אֶל־מִקְדָּשׁ֛וֹ לְהִתְפַּלֵּ֖ל וְלֹ֥א יוּכָֽל׃
+TOK: 0:וְהָיָ֧ה 1:כִֽי־ 2:נִרְאָ֛ה 3:כִּֽי־ 4:נִלְאָ֥ה 5:מוֹאָ֖ב 6:עַל־ 7:הַבָּמָ֑ה 8:וּבָ֧א 9:אֶל־ 10:מִקְדָּשׁ֛וֹ 11:לְהִתְפַּלֵּ֖ל 12:וְלֹ֥א 13:יוּכָֽל׃
+EN: When Moab appears on the high place, when he wearies himself and enters his sanctuary to pray, it will do him no good.
+g 1 = When
+g 2 = appears
+g 3 = when
+g 4 = he wearies himself
+g 5 = Moab
+g 6 = on
+g 7 = the high place
+g 8 = and enters
+g 10 = his sanctuary
+g 11 = to pray
+g 12 = no
+g 13 = it will do him + good
+s 0 = scene-opening it will be, represented by the English temporal clause
+s 9 = direction marker implicit when the English makes enter transitive
+
+@ 16:13
+HE: זֶ֣ה הַדָּבָ֗ר אֲשֶׁ֨ר דִּבֶּ֧ר יְהוָ֛ה אֶל־מוֹאָ֖ב מֵאָֽז׃
+TOK: 0:זֶ֣ה 1:הַדָּבָ֗ר 2:אֲשֶׁ֨ר 3:דִּבֶּ֧ר 4:יְהוָ֛ה 5:אֶל־ 6:מוֹאָ֖ב 7:מֵאָֽז׃
+EN: This is the#0 message that the#1 LORD spoke earlier concerning Moab.
+g 0 = This
+g 1 = the#0 message
+g 2 = that
+g 3 = spoke
+g 4 = the#1 LORD
+g 5 = concerning
+g 6 = Moab
+g 7 = earlier
+t is = copula supplied after the demonstrative
+
+@ 16:14
+HE: וְעַתָּ֗ה דִּבֶּ֣ר יְהוָה֮ לֵאמֹר֒ בְּשָׁלֹ֤שׁ שָׁנִים֙ כִּשְׁנֵ֣י שָׂכִ֔יר וְנִקְלָה֙ כְּב֣וֹד מוֹאָ֔ב בְּכֹ֖ל הֶהָמ֣וֹן הָרָ֑ב וּשְׁאָ֥ר מְעַ֛ט מִזְעָ֖ר ל֥וֹא כַבִּֽיר׃
+TOK: 0:וְעַתָּ֗ה 1:דִּבֶּ֣ר 2:יְהוָה֮ 3:לֵאמֹר֒ 4:בְּשָׁלֹ֤שׁ 5:שָׁנִים֙ 6:כִּשְׁנֵ֣י 7:שָׂכִ֔יר 8:וְנִקְלָה֙ 9:כְּב֣וֹד 10:מוֹאָ֔ב 11:בְּכֹ֖ל 12:הֶהָמ֣וֹן 13:הָרָ֑ב 14:וּשְׁאָ֥ר 15:מְעַ֛ט 16:מִזְעָ֖ר 17:ל֥וֹא 18:כַבִּֽיר׃
+EN: And#0 now the#0 LORD says, “In three years#0, as a hired worker counts the#1 years#1, Moab’s splendor will#0 become an object of contempt, with all her many people. And#1 those who are left will#1 be few and feeble.”
+g 0 = And#0 now
+g 1 = says
+g 2 = the#0 LORD
+g 4 = In three
+g 5 = years#0
+g 7 = a hired worker
+g 8 = will#0 become an object of contempt
+g 9 = splendor
+g 10 = Moab’s
+g 11 = with all
+g 6 = as + the#1 years
+g 12 = people
+g 13 = many
+g 14 = And#1 those who are left
+g 15 16 = few
+g 17 18 = feeble
+s 3 = speech marker represented by the start of the quotation
+t counts = finite verb supplied in the comparison with the years of a hired worker
+t her = possessive supplied with the multitude
+t will#1 be = copula supplied with the adjective few
+t and = supplied connective between few and feeble

@@ -1,0 +1,171 @@
+# Old Testament BSB review: Isaiah 18
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 18:1
+HE: ה֥וֹי אֶ֖רֶץ צִלְצַ֣ל כְּנָפָ֑יִם אֲשֶׁ֥ר מֵעֵ֖בֶר לְנַֽהֲרֵי־כֽוּשׁ׃
+TOK: 0:ה֥וֹי 1:אֶ֖רֶץ 2:צִלְצַ֣ל 3:כְּנָפָ֑יִם 4:אֲשֶׁ֥ר 5:מֵעֵ֖בֶר 6:לְנַֽהֲרֵי־ 7:כֽוּשׁ׃
+EN: Woe to the#0 land of#0 whirring wings, along the#1 rivers of#1 Cush,
+g 0 = Woe
+g 1 = to the land
+g 2 = of#0 whirring
+g 3 = wings
+g 5 = along
+g 6 = the#1 rivers
+g 7 = of#1 Cush
+s 4 = relative marker represented by the location phrase beginning along
+
+@ 18:2
+HE: הַשֹּׁלֵ֨חַ בַּיָּ֜ם צִירִ֗ים וּבִכְלֵי־גֹמֶא֮ עַל־פְּנֵי־מַיִם֒ לְכ֣וּ׀ מַלְאָכִ֣ים קַלִּ֗ים אֶל־גּוֹי֙ מְמֻשָּׁ֣ךְ וּמוֹרָ֔ט אֶל־עַ֥ם נוֹרָ֖א מִן־ה֣וּא וָהָ֑לְאָה גּ֚וֹי קַו־קָ֣ו וּמְבוּסָ֔ה אֲשֶׁר־בָּזְא֥וּ נְהָרִ֖ים אַרְצֽוֹ׃
+TOK: 0:הַשֹּׁלֵ֨חַ 1:בַּיָּ֜ם 2:צִירִ֗ים 3:וּבִכְלֵי־ 4:גֹמֶא֮ 5:עַל־ 6:פְּנֵי־ 7:מַיִם֒ 8:לְכ֣וּ׀ 9:מַלְאָכִ֣ים 10:קַלִּ֗ים 11:אֶל־ 12:גּוֹי֙ 13:מְמֻשָּׁ֣ךְ 14:וּמוֹרָ֔ט 15:אֶל־ 16:עַ֥ם 17:נוֹרָ֖א 18:מִן־ 19:ה֣וּא 20:וָהָ֑לְאָה 21:גּ֚וֹי 22:קַו־ 23:קָ֣ו 24:וּמְבוּסָ֔ה 25:אֲשֶׁר־ 26:בָּזְא֥וּ 27:נְהָרִ֖ים 28:אַרְצֽוֹ׃
+EN: which sends couriers by#0 sea, in papyrus vessels on the waters.   Go, swift messengers, to#0 a#0 people#0 tall and smooth-skinned, to#1 a#1 people#1 widely feared, to#2 a#2 powerful nation of strange speech, whose land is divided by#1 rivers.
+g 0 = which sends
+g 1 = by#0 sea
+g 2 = couriers
+g 3 = in + vessels
+g 4 = papyrus
+g 7 = the waters
+g 8 = Go
+g 9 = messengers
+g 10 = swift
+g 11 = to#0
+g 12 = a#0 people
+g 13 = tall
+g 14 = and smooth-skinned
+g 15 = to#1
+g 16 = a#1 people
+g 17 = feared
+g 25 = whose
+g 26 = is divided
+g 27 = by#1 rivers
+g 28 = land
+g 5 6 = on
+g 18 19 20 = widely
+g 21 = a#2 + nation
+g 22 23 = of strange speech
+g 24 = powerful
+t to#2 = English repeats the destination preposition before the appositional third noun
+
+@ 18:3
+HE: כָּל־יֹשְׁבֵ֥י תֵבֵ֖ל וְשֹׁ֣כְנֵי אָ֑רֶץ כִּנְשֹׂא־נֵ֤ס הָרִים֙ תִּרְא֔וּ וְכִתְקֹ֥עַ שׁוֹפָ֖ר תִּשְׁמָֽעוּ׃
+TOK: 0:כָּל־ 1:יֹשְׁבֵ֥י 2:תֵבֵ֖ל 3:וְשֹׁ֣כְנֵי 4:אָ֑רֶץ 5:כִּנְשֹׂא־ 6:נֵ֤ס 7:הָרִים֙ 8:תִּרְא֔וּ 9:וְכִתְקֹ֥עַ 10:שׁוֹפָ֖ר 11:תִּשְׁמָֽעוּ׃
+EN: All you#0 people of#0 the#0 world and dwellers of#1 the#1 earth, when#0 a#0 banner is raised on the#2 mountains, you#1 will#0 see it#0; when#1 a#1 ram’s horn sounds, you#2 will#1 hear it#1.
+g 0 = All
+g 1 = you#0 people
+g 2 = of#0 the world
+g 3 = and dwellers
+g 4 = of#1 the earth
+g 7 = on the mountains
+g 9 = when#1 + sounds
+g 10 = a#1 ram’s horn
+g 5 = when#0 + is raised
+g 6 = a#0 banner
+g 8 = you#1 will see
+g 11 = you#2 will hear
+t it#0 = object supplied with see, referring to the banner
+t it#1 = object supplied with hear, referring to the signal
+
+@ 18:4
+HE: כִּי֩ כֹ֨ה אָמַ֤ר יְהוָה֙ אֵלַ֔י אשקוטה וְאַבִּ֣יטָה בִמְכוֹנִ֑י כְּחֹ֥ם צַח֙ עֲלֵי־א֔וֹר כְּעָ֥ב טַ֖ל בְּחֹ֥ם קָצִֽיר׃
+TOK: 0:כִּי֩ 1:כֹ֨ה 2:אָמַ֤ר 3:יְהוָה֙ 4:אֵלַ֔י 5:אשקוטה 6:וְאַבִּ֣יטָה 7:בִמְכוֹנִ֑י 8:כְּחֹ֥ם 9:צַח֙ 10:עֲלֵי־ 11:א֔וֹר 12:כְּעָ֥ב 13:טַ֖ל 14:בְּחֹ֥ם 15:קָצִֽיר׃
+EN: For this is what the#0 LORD has told me:  “I will quietly look on from My dwelling place, like#0 shimmering heat#0 in#0 the#1 sunshine, like#1 a cloud of#0 dew in#1 the#2 heat#1 of#1 harvest.”
+g 0 = For
+g 1 = this is what
+g 2 = has told
+g 3 = the#0 LORD
+g 4 = me
+g 7 = from My dwelling place
+g 8 = like#0 + heat#0
+g 9 = shimmering
+g 10 = in#0
+g 11 = the#1 sunshine
+g 12 = like#1 a cloud
+g 13 = of#0 dew
+g 14 = in#1 the heat
+g 15 = of#1 harvest
+g 5 = quietly
+g 6 = I will + look on
+
+@ 18:5
+HE: כִּֽי־לִפְנֵ֤י קָצִיר֙ כְּתָם־פֶּ֔רַח וּבֹ֥סֶר גֹּמֵ֖ל יִֽהְיֶ֣ה נִצָּ֑ה וְכָרַ֤ת הַזַּלְזַלִּים֙ בַּמַּזְמֵר֔וֹת וְאֶת־הַנְּטִישׁ֖וֹת הֵסִ֥יר הֵתַֽז׃
+TOK: 0:כִּֽי־ 1:לִפְנֵ֤י 2:קָצִיר֙ 3:כְּתָם־ 4:פֶּ֔רַח 5:וּבֹ֥סֶר 6:גֹּמֵ֖ל 7:יִֽהְיֶ֣ה 8:נִצָּ֑ה 9:וְכָרַ֤ת 10:הַזַּלְזַלִּים֙ 11:בַּמַּזְמֵר֔וֹת 12:וְאֶת־ 13:הַנְּטִישׁ֖וֹת 14:הֵסִ֥יר 15:הֵתַֽז׃
+EN: For before the#0 harvest, when the#1 blossom is gone and#0 the#2 flower becomes a#0 ripening grape, He will cut off the#3 shoots with a#1 pruning knife and#1 remove and#2 discard the#4 branches.
+g 0 = For
+g 1 = before
+g 2 = the#0 harvest
+g 7 = becomes
+g 8 = the#2 flower
+g 9 = He will cut off
+g 10 = the#3 shoots
+g 11 = with a pruning knife
+g 12 = and#1
+g 13 = the#4 branches
+g 3 = when + is gone
+g 4 = the#1 blossom
+g 5 = and#0 + a#0 + grape
+g 6 = ripening
+g 14 = remove
+g 15 = discard
+t and#2 = English coordinating conjunction between the paired removal verbs
+
+@ 18:6
+HE: יֵעָזְב֤וּ יַחְדָּו֙ לְעֵ֣יט הָרִ֔ים וּֽלְבֶהֱמַ֖ת הָאָ֑רֶץ וְקָ֤ץ עָלָיו֙ הָעַ֔יִט וְכָל־בֶּהֱמַ֥ת הָאָ֖רֶץ עָלָ֥יו תֶּחֱרָֽף׃
+TOK: 0:יֵעָזְב֤וּ 1:יַחְדָּו֙ 2:לְעֵ֣יט 3:הָרִ֔ים 4:וּֽלְבֶהֱמַ֖ת 5:הָאָ֑רֶץ 6:וְקָ֤ץ 7:עָלָיו֙ 8:הָעַ֔יִט 9:וְכָל־ 10:בֶּהֱמַ֥ת 11:הָאָ֖רֶץ 12:עָלָ֥יו 13:תֶּחֱרָֽף׃
+EN: They will#0 all#0 be left to#0 the#0 mountain birds#0 of#0 prey, and#0 to#1 the#1 beasts of#1 the#2 land. The birds#1 will#1 feed on them in#0 summer, and#1 all#1 the#3 wild animals in#1 winter.
+g 2 = to#0 + birds#0 of prey
+g 3 = the#0 mountain
+g 4 = and#0 to the beasts
+g 5 = of#1 the land
+g 8 = The birds
+g 9 = and#1 all
+g 13 = in#1 winter
+g 0 = They will + be left
+g 1 = all#0
+g 6 = will#1 feed + in#0 summer
+g 7 = on them
+g 10 11 = the#3 wild animals
+s 12 = second on them is implicit in the seasonal parallel
+
+@ 18:7
+HE: בָּעֵת֩ הַהִ֨יא יֽוּבַל־שַׁ֜י לַיהוָ֣ה צְבָא֗וֹת עַ֚ם מְמֻשָּׁ֣ךְ וּמוֹרָ֔ט וּמֵעַ֥ם נוֹרָ֖א מִן־ה֣וּא וָהָ֑לְאָה גּ֣וֹי׀ קַו־קָ֣ו וּמְבוּסָ֗ה אֲשֶׁ֨ר בָּזְא֤וּ נְהָרִים֙ אַרְצ֔וֹ אֶל־מְק֛וֹם שֵׁם־יְהוָ֥ה צְבָא֖וֹת הַר־צִיּֽוֹן׃
+TOK: 0:בָּעֵת֩ 1:הַהִ֨יא 2:יֽוּבַל־ 3:שַׁ֜י 4:לַיהוָ֣ה 5:צְבָא֗וֹת 6:עַ֚ם 7:מְמֻשָּׁ֣ךְ 8:וּמוֹרָ֔ט 9:וּמֵעַ֥ם 10:נוֹרָ֖א 11:מִן־ 12:ה֣וּא 13:וָהָ֑לְאָה 14:גּ֣וֹי׀ 15:קַו־ 16:קָ֣ו 17:וּמְבוּסָ֗ה 18:אֲשֶׁ֨ר 19:בָּזְא֤וּ 20:נְהָרִים֙ 21:אַרְצ֔וֹ 22:אֶל־ 23:מְק֛וֹם 24:שֵׁם־ 25:יְהוָ֥ה 26:צְבָא֖וֹת 27:הַר־ 28:צִיּֽוֹן׃
+EN: At that time gifts will be brought to#0 the#0 LORD#0 of#0 Hosts#0—  from#0 a#0 people#0 tall and smooth-skinned, from#1 a#1 people#1 widely feared, from#2 a#2 powerful nation of#1 strange speech, whose land is divided by rivers—   to#1 Mount Zion, the#1 place of#2 the#2 Name of#3 the#3 LORD#1 of#4 Hosts#1.
+g 0 = At + time
+g 1 = that
+g 2 = will be brought
+g 3 = gifts
+g 4 = to#0 the LORD
+g 5 = of#0 Hosts
+g 7 = tall
+g 8 = and smooth-skinned
+g 9 = from#1 a people
+g 10 = feared
+g 18 = whose
+g 19 = is divided
+g 20 = by rivers
+g 21 = land
+g 22 = to#1
+g 23 = the#1 place
+g 24 = of#2 the Name
+g 25 = of#3 the LORD
+g 26 = of#4 Hosts
+g 27 = Mount
+g 28 = Zion
+g 6 = a#0 people
+g 11 12 13 = widely
+g 14 = a#2 + nation
+g 15 16 = of#1 strange speech
+g 17 = powerful
+t from#0 = preposition supplied for the first people by the following Hebrew parallel, also explicit in 1QIsaᵃ and the Greek
+t from#2 = repeated preposition supplied before the final appositional noun

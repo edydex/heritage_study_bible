@@ -1,0 +1,438 @@
+# Old Testament BSB review: Deuteronomy 18
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 18:1
+HE: לֹֽא־יִ֠הְיֶה לַכֹּהֲנִ֨ים הַלְוִיִּ֜ם כָּל־שֵׁ֧בֶט לֵוִ֛י חֵ֥לֶק וְנַחֲלָ֖ה עִם־יִשְׂרָאֵ֑ל אִשֵּׁ֧י יְהוָ֛ה וְנַחֲלָת֖וֹ יֹאכֵלֽוּן׃
+TOK: 0:לֹֽא־ 1:יִ֠הְיֶה 2:לַכֹּהֲנִ֨ים 3:הַלְוִיִּ֜ם 4:כָּל־ 5:שֵׁ֧בֶט 6:לֵוִ֛י 7:חֵ֥לֶק 8:וְנַחֲלָ֖ה 9:עִם־ 10:יִשְׂרָאֵ֑ל 11:אִשֵּׁ֧י 12:יְהוָ֛ה 13:וְנַחֲלָת֖וֹ 14:יֹאכֵלֽוּן׃
+EN: The Levitical priests—indeed the#0 whole tribe of Levi—shall have no portion or inheritance#0 with Israel. They are to#0 eat the#1 offerings made by fire to#1 the#2 LORD; that is their inheritance#1.
+g 0 = no
+g 1 = shall have
+g 2 = priests
+g 3 = The Levitical
+g 4 = the#0 whole
+g 5 = tribe
+g 6 = of Levi
+g 7 = portion
+g 8 = or inheritance
+g 9 = with
+g 10 = Israel
+g 11 = the#1 offerings made by fire
+g 12 = to#1 the LORD
+g 13 = their inheritance
+g 14 = They are to eat
+t indeed = English supplies an emphasis introducing the appositive.
+t that is = English adds a demonstrative and copula to state separately that these offerings are their inheritance.
+
+@ 18:2
+HE: וְנַחֲלָ֥ה לֹא־יִֽהְיֶה־לּ֖וֹ בְּקֶ֣רֶב אֶחָ֑יו יְהוָה֙ ה֣וּא נַחֲלָת֔וֹ כַּאֲשֶׁ֖ר דִּבֶּר־לֽוֹ׃
+TOK: 0:וְנַחֲלָ֥ה 1:לֹא־ 2:יִֽהְיֶה־ 3:לּ֖וֹ 4:בְּקֶ֣רֶב 5:אֶחָ֑יו 6:יְהוָה֙ 7:ה֣וּא 8:נַחֲלָת֔וֹ 9:כַּאֲשֶׁ֖ר 10:דִּבֶּר־ 11:לֽוֹ׃
+EN: Although they have no inheritance#0 among their#0 brothers, the LORD is their#1 inheritance#1, as He promised them.
+g 0 = Although + inheritance#0
+g 1 = no
+g 2 = have
+g 3 = they
+g 4 = among
+g 5 = their#0 brothers
+g 6 = the LORD
+g 7 = is
+g 8 = their#1 inheritance
+g 9 = as
+g 10 = He promised
+g 11 = them
+
+@ 18:3
+HE: וְזֶ֡ה יִהְיֶה֩ מִשְׁפַּ֨ט הַכֹּהֲנִ֜ים מֵאֵ֣ת הָעָ֗ם מֵאֵ֛ת זֹבְחֵ֥י הַזֶּ֖בַח אִם־שׁ֣וֹר אִם־שֶׂ֑ה וְנָתַן֙ לַכֹּהֵ֔ן הַזְּרֹ֥עַ וְהַלְּחָיַ֖יִם וְהַקֵּבָֽה׃
+TOK: 0:וְזֶ֡ה 1:יִהְיֶה֩ 2:מִשְׁפַּ֨ט 3:הַכֹּהֲנִ֜ים 4:מֵאֵ֣ת 5:הָעָ֗ם 6:מֵאֵ֛ת 7:זֹבְחֵ֥י 8:הַזֶּ֖בַח 9:אִם־ 10:שׁ֣וֹר 11:אִם־ 12:שֶׂ֑ה 13:וְנָתַן֙ 14:לַכֹּהֵ֔ן 15:הַזְּרֹ֥עַ 16:וְהַלְּחָיַ֖יִם 17:וְהַקֵּבָֽה׃
+EN: This shall be#0 the#0 priests#0’ share from the#1 people who offer a#0 sacrifice, whether a#1 bull or a#2 sheep: the#2 priests#1 are to be#1 given the#3 shoulder, the#4 jowls, and the#5 stomach.
+g 0 = This
+g 1 = shall be
+g 2 = share
+g 3 = the#0 priests
+g 4 = from
+g 5 = the#1 people
+g 7 = who offer
+g 8 = a#0 sacrifice
+g 9 = whether
+g 10 = a#1 bull
+g 11 = or
+g 12 = a#2 sheep
+g 13 = are to be given
+g 14 = the#2 priests
+g 15 = the#3 shoulder
+g 16 = the#4 jowls
+g 17 = and the stomach
+s 6 = English expresses the repeated source relation through the earlier from and the following relative clause.
+
+@ 18:4
+HE: רֵאשִׁ֨ית דְּגָֽנְךָ֜ תִּֽירֹשְׁךָ֣ וְיִצְהָרֶ֗ךָ וְרֵאשִׁ֛ית גֵּ֥ז צֹאנְךָ֖ תִּתֶּן־לּֽוֹ׃
+TOK: 0:רֵאשִׁ֨ית 1:דְּגָֽנְךָ֜ 2:תִּֽירֹשְׁךָ֣ 3:וְיִצְהָרֶ֗ךָ 4:וְרֵאשִׁ֛ית 5:גֵּ֥ז 6:צֹאנְךָ֖ 7:תִּתֶּן־ 8:לּֽוֹ׃
+EN: You are to give them the#0 firstfruits of your#0 grain, new wine, and#0 oil, and#1 the#1 first wool sheared from your#1 flock.
+g 0 = the#0 firstfruits
+g 1 = of your grain
+g 2 = new wine
+g 3 = and#0 oil
+g 4 = and#1 the first
+g 5 = wool sheared
+g 6 = from your flock
+g 7 = You are to give
+g 8 = them
+
+@ 18:5
+HE: כִּ֣י ב֗וֹ בָּחַ֛ר יְהוָ֥ה אֱלֹהֶ֖יךָ מִכָּל־שְׁבָטֶ֑יךָ לַעֲמֹ֨ד לְשָׁרֵ֧ת בְּשֵׁם־יְהוָ֛ה ה֥וּא וּבָנָ֖יו כָּל־הַיָּמִֽים׃
+TOK: 0:כִּ֣י 1:ב֗וֹ 2:בָּחַ֛ר 3:יְהוָ֥ה 4:אֱלֹהֶ֖יךָ 5:מִכָּל־ 6:שְׁבָטֶ֑יךָ 7:לַעֲמֹ֨ד 8:לְשָׁרֵ֧ת 9:בְּשֵׁם־ 10:יְהוָ֛ה 11:ה֥וּא 12:וּבָנָ֖יו 13:כָּל־ 14:הַיָּמִֽים׃
+EN: For the LORD your#0 God has chosen Levi and#0 his sons out of all#0 your#1 tribes to stand and#1 minister in His name for all#1 time.
+g 0 = For
+g 2 = has chosen
+g 3 = the LORD
+g 4 = your#0 God
+g 5 = out of all
+g 6 = your#1 tribes
+g 7 = to stand
+g 8 = minister
+g 9 = in + name
+g 10 = His
+g 12 = and#0 his sons
+g 13 = for all
+g 14 = time
+s 1 = The referent of the pronoun attached to the preposition is expressed by the supplied proper name Levi.
+s 11 = The second reference to Levi is implicit after the English restates the chosen persons earlier in the sentence.
+t Levi = English states the proper name for the Hebrew pronominal suffix.
+t and#1 = English coordinates the two service actions explicitly.
+
+@ 18:6
+HE: וְכִֽי־יָבֹ֨א הַלֵּוִ֜י מֵאַחַ֤ד שְׁעָרֶ֙יךָ֙ מִכָּל־יִשְׂרָאֵ֔ל אֲשֶׁר־ה֖וּא גָּ֣ר שָׁ֑ם וּבָא֙ בְּכָל־אַוַּ֣ת נַפְשׁ֔וֹ אֶל־הַמָּק֖וֹם אֲשֶׁר־יִבְחַ֥ר יְהוָֽה׃
+TOK: 0:וְכִֽי־ 1:יָבֹ֨א 2:הַלֵּוִ֜י 3:מֵאַחַ֤ד 4:שְׁעָרֶ֙יךָ֙ 5:מִכָּל־ 6:יִשְׂרָאֵ֔ל 7:אֲשֶׁר־ 8:ה֖וּא 9:גָּ֣ר 10:שָׁ֑ם 11:וּבָא֙ 12:בְּכָל־ 13:אַוַּ֣ת 14:נַפְשׁ֔וֹ 15:אֶל־ 16:הַמָּק֖וֹם 17:אֲשֶׁר־ 18:יִבְחַ֥ר 19:יְהוָֽה׃
+EN: Now if a Levite moves from any town of residence throughout Israel and comes in all earnestness to the#0 place the#1 LORD will choose,
+g 0 = Now if
+g 1 = moves
+g 2 = a Levite
+g 3 = from any
+g 4 = town
+g 5 = throughout
+g 6 = Israel
+g 9 = of residence
+g 11 = and comes
+g 12 = in all
+g 13 = earnestness
+g 15 = to
+g 16 = the#0 place
+g 18 = will choose
+g 19 = the#1 LORD
+s 7 8 10 = The nominal wording of residence leaves the Hebrew relative, subject and there unspoken.
+s 14 = English renders the intensity without naming the seat of his desire.
+s 17 = The relative marker after place is unspoken.
+
+@ 18:7
+HE: וְשֵׁרֵ֕ת בְּשֵׁ֖ם יְהוָ֣ה אֱלֹהָ֑יו כְּכָל־אֶחָיו֙ הַלְוִיִּ֔ם הָעֹמְדִ֥ים שָׁ֖ם לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְשֵׁרֵ֕ת 1:בְּשֵׁ֖ם 2:יְהוָ֣ה 3:אֱלֹהָ֑יו 4:כְּכָל־ 5:אֶחָיו֙ 6:הַלְוִיִּ֔ם 7:הָעֹמְדִ֥ים 8:שָׁ֖ם 9:לִפְנֵ֥י 10:יְהוָֽה׃
+EN: then he shall serve in the#0 name of the#1 LORD#0 his#0 God like all his#1 fellow Levites who stand there before the#2 LORD#1.
+g 0 = then he shall serve
+g 1 = in the name
+g 2 = of the LORD
+g 3 = his#0 God
+g 4 = like all
+g 5 = his#1 fellow
+g 6 = Levites
+g 7 = who stand
+g 8 = there
+g 9 = before
+g 10 = the#2 LORD
+
+@ 18:8
+HE: חֵ֥לֶק כְּחֵ֖לֶק יֹאכֵ֑לוּ לְבַ֥ד מִמְכָּרָ֖יו עַל־הָאָבֽוֹת׃
+TOK: 0:חֵ֥לֶק 1:כְּחֵ֖לֶק 2:יֹאכֵ֑לוּ 3:לְבַ֥ד 4:מִמְכָּרָ֖יו 5:עַל־ 6:הָאָבֽוֹת׃
+EN: They shall eat equal portions, even though he has received money from the sale of his father’s estate.
+g 0 1 = equal portions
+g 2 = They shall eat
+g 3 = even though
+g 4 = from the sale
+g 5 = of
+g 6 = his father’s
+t he has received = English supplies the finite predicate for the proceeds of the sale.
+t money = English identifies the implied proceeds.
+t estate = English names the father's property explicitly.
+
+@ 18:9
+HE: כִּ֤י אַתָּה֙ בָּ֣א אֶל־הָאָ֔רֶץ אֲשֶׁר־יְהוָ֥ה אֱלֹהֶ֖יךָ נֹתֵ֣ן לָ֑ךְ לֹֽא־תִלְמַ֣ד לַעֲשׂ֔וֹת כְּתוֹעֲבֹ֖ת הַגּוֹיִ֥ם הָהֵֽם׃
+TOK: 0:כִּ֤י 1:אַתָּה֙ 2:בָּ֣א 3:אֶל־ 4:הָאָ֔רֶץ 5:אֲשֶׁר־ 6:יְהוָ֥ה 7:אֱלֹהֶ֖יךָ 8:נֹתֵ֣ן 9:לָ֑ךְ 10:לֹֽא־ 11:תִלְמַ֣ד 12:לַעֲשׂ֔וֹת 13:כְּתוֹעֲבֹ֖ת 14:הַגּוֹיִ֥ם 15:הָהֵֽם׃
+EN: When you#0 enter the#0 land that the#1 LORD your God is giving you#1, do not imitate the#2 detestable ways of the#3 nations there.
+g 0 = When
+g 1 = you#0
+g 2 = enter
+g 4 = the#0 land
+g 5 = that
+g 6 = the#1 LORD
+g 7 = your God
+g 8 = is giving
+g 9 = you#1
+g 10 = do not
+g 11 12 = imitate
+g 13 = the#2 detestable ways
+g 14 = of the nations
+g 15 = there
+s 3 = English uses enter transitively without a separate direction word.
+
+@ 18:10
+HE: לֹֽא־יִמָּצֵ֣א בְךָ֔ מַעֲבִ֥יר בְּנֽוֹ־וּבִתּ֖וֹ בָּאֵ֑שׁ קֹסֵ֣ם קְסָמִ֔ים מְעוֹנֵ֥ן וּמְנַחֵ֖שׁ וּמְכַשֵּֽׁף׃
+TOK: 0:לֹֽא־ 1:יִמָּצֵ֣א 2:בְךָ֔ 3:מַעֲבִ֥יר 4:בְּנֽוֹ־ 5:וּבִתּ֖וֹ 6:בָּאֵ֑שׁ 7:קֹסֵ֣ם 8:קְסָמִ֔ים 9:מְעוֹנֵ֥ן 10:וּמְנַחֵ֖שׁ 11:וּמְכַשֵּֽׁף׃
+EN: Let no one be found among you who sacrifices his son or#0 daughter in the fire, practices#0 divination or#1 conjury, interprets omens, practices#1 sorcery,
+g 0 = Let no one
+g 1 = be found
+g 2 = among you
+g 3 = who sacrifices
+g 4 = his son
+g 5 = or#0 daughter
+g 6 = in the fire
+g 7 = practices#0
+g 8 = divination
+g 9 = conjury
+g 10 = interprets omens
+g 11 = practices#1 sorcery
+t or#1 = English supplies a conjunction between the adjacent practices.
+
+@ 18:11
+HE: וְחֹבֵ֖ר חָ֑בֶר וְשֹׁאֵ֥ל אוֹב֙ וְיִדְּעֹנִ֔י וְדֹרֵ֖שׁ אֶל־הַמֵּתִֽים׃
+TOK: 0:וְחֹבֵ֖ר 1:חָ֑בֶר 2:וְשֹׁאֵ֥ל 3:אוֹב֙ 4:וְיִדְּעֹנִ֔י 5:וְדֹרֵ֖שׁ 6:אֶל־ 7:הַמֵּתִֽים׃
+EN: casts spells, consults a medium or#0 spiritist, or#1 inquires of the dead.
+g 0 = casts
+g 1 = spells
+g 2 = consults
+g 3 = a medium
+g 4 = or#0 spiritist
+g 5 = or#1 inquires
+g 6 = of
+g 7 = the dead
+
+@ 18:12
+HE: כִּֽי־תוֹעֲבַ֥ת יְהוָ֖ה כָּל־עֹ֣שֵׂה אֵ֑לֶּה וּבִגְלַל֙ הַתּוֹעֵבֹ֣ת הָאֵ֔לֶּה יְהוָ֣ה אֱלֹהֶ֔יךָ מוֹרִ֥ישׁ אוֹתָ֖ם מִפָּנֶֽיךָ׃
+TOK: 0:כִּֽי־ 1:תוֹעֲבַ֥ת 2:יְהוָ֖ה 3:כָּל־ 4:עֹ֣שֵׂה 5:אֵ֑לֶּה 6:וּבִגְלַל֙ 7:הַתּוֹעֵבֹ֣ת 8:הָאֵ֔לֶּה 9:יְהוָ֣ה 10:אֱלֹהֶ֔יךָ 11:מוֹרִ֥ישׁ 12:אוֹתָ֖ם 13:מִפָּנֶֽיךָ׃
+EN: For whoever does these#0 things#0 is#0 detestable#0 to the#0 LORD#0. And because of these#1 detestable#1 things#1, the#1 LORD#1 your God is#1 driving out the#2 nations before you.
+g 0 = For
+g 1 = detestable#0
+g 2 = to the LORD
+g 3 = whoever
+g 4 = does
+g 5 = these#0 things
+g 6 = And because of
+g 7 = detestable#1 things
+g 8 = these#1
+g 9 = the#1 LORD
+g 10 = your God
+g 11 = is#1 driving out
+g 12 = the#2 nations
+g 13 = before you
+t is#0 = English supplies the copula before detestable.
+
+@ 18:13
+HE: תָּמִ֣ים תִּֽהְיֶ֔ה עִ֖ם יְהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:תָּמִ֣ים 1:תִּֽהְיֶ֔ה 2:עִ֖ם 3:יְהוָ֥ה 4:אֱלֹהֶֽיךָ׃
+EN: You must be blameless before the LORD your God.
+g 0 = blameless
+g 1 = You must be
+g 2 = before
+g 3 = the LORD
+g 4 = your God
+
+@ 18:14
+HE: כִּ֣י׀ הַגּוֹיִ֣ם הָאֵ֗לֶּה אֲשֶׁ֤ר אַתָּה֙ יוֹרֵ֣שׁ אוֹתָ֔ם אֶל־מְעֹנְנִ֥ים וְאֶל־קֹסְמִ֖ים יִשְׁמָ֑עוּ וְאַתָּ֕ה לֹ֣א כֵ֔ן נָ֥תַן לְךָ֖ יְהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:כִּ֣י׀ 1:הַגּוֹיִ֣ם 2:הָאֵ֗לֶּה 3:אֲשֶׁ֤ר 4:אַתָּה֙ 5:יוֹרֵ֣שׁ 6:אוֹתָ֔ם 7:אֶל־ 8:מְעֹנְנִ֥ים 9:וְאֶל־ 10:קֹסְמִ֖ים 11:יִשְׁמָ֑עוּ 12:וְאַתָּ֕ה 13:לֹ֣א 14:כֵ֔ן 15:נָ֥תַן 16:לְךָ֖ 17:יְהוָ֥ה 18:אֱלֹהֶֽיךָ׃
+EN: Though these nations, which you#0 will dispossess, listen to#0 conjurers and diviners, the LORD your God has not permitted you#1 to#1 do so.
+g 0 = Though
+g 1 = nations
+g 2 = these
+g 3 = which
+g 4 = you#0
+g 5 = will dispossess
+g 7 = to#0
+g 8 = conjurers
+g 9 = and
+g 10 = diviners
+g 11 = listen
+g 13 = not
+g 14 = so
+g 15 = has + permitted
+g 16 = you#1
+g 17 = the LORD
+g 18 = your God
+s 6 = The resumptive object after dispossess is implicit in the relative clause.
+s 12 = The emphatic independent addressee is implicit in the English reordering.
+t to#1 do = English supplies a verb for the permitted conduct.
+
+@ 18:15
+HE: נָבִ֨יא מִקִּרְבְּךָ֤ מֵאַחֶ֙יךָ֙ כָּמֹ֔נִי יָקִ֥ים לְךָ֖ יְהוָ֣ה אֱלֹהֶ֑יךָ אֵלָ֖יו תִּשְׁמָעֽוּן׃
+TOK: 0:נָבִ֨יא 1:מִקִּרְבְּךָ֤ 2:מֵאַחֶ֙יךָ֙ 3:כָּמֹ֔נִי 4:יָקִ֥ים 5:לְךָ֖ 6:יְהוָ֣ה 7:אֱלֹהֶ֑יךָ 8:אֵלָ֖יו 9:תִּשְׁמָעֽוּן׃
+EN: The LORD your#0 God will raise up for you a prophet like me from among your#1 brothers. You must listen to him.
+g 0 = a prophet
+g 1 = from among
+g 2 = your#1 brothers
+g 3 = like me
+g 4 = will raise up
+g 5 = for you
+g 6 = The LORD
+g 7 = your#0 God
+g 8 = to him
+g 9 = You must listen
+
+@ 18:16
+HE: כְּכֹ֨ל אֲשֶׁר־שָׁאַ֜לְתָּ מֵעִ֨ם יְהוָ֤ה אֱלֹהֶ֙יךָ֙ בְּחֹרֵ֔ב בְּי֥וֹם הַקָּהָ֖ל לֵאמֹ֑ר לֹ֣א אֹסֵ֗ף לִשְׁמֹ֙עַ֙ אֶת־קוֹל֙ יְהוָ֣ה אֱלֹהָ֔י וְאֶת־הָאֵ֨שׁ הַגְּדֹלָ֥ה הַזֹּ֛את לֹֽא־אֶרְאֶ֥ה ע֖וֹד וְלֹ֥א אָמֽוּת׃
+TOK: 0:כְּכֹ֨ל 1:אֲשֶׁר־ 2:שָׁאַ֜לְתָּ 3:מֵעִ֨ם 4:יְהוָ֤ה 5:אֱלֹהֶ֙יךָ֙ 6:בְּחֹרֵ֔ב 7:בְּי֥וֹם 8:הַקָּהָ֖ל 9:לֵאמֹ֑ר 10:לֹ֣א 11:אֹסֵ֗ף 12:לִשְׁמֹ֙עַ֙ 13:אֶת־ 14:קוֹל֙ 15:יְהוָ֣ה 16:אֱלֹהָ֔י 17:וְאֶת־ 18:הָאֵ֨שׁ 19:הַגְּדֹלָ֥ה 20:הַזֹּ֛את 21:לֹֽא־ 22:אֶרְאֶ֥ה 23:ע֖וֹד 24:וְלֹ֥א 25:אָמֽוּת׃
+EN: This is what you#0 asked of#0 the#0 LORD#0 your God#0 at Horeb on the#1 day of#1 the#2 assembly, when you#1 said, “Let us not#0 hear the#3 voice of#2 the#4 LORD#1 our God#1 or see this great fire anymore, so that we will not#1 die!”
+g 0 = This
+g 1 = what
+g 2 = you#0 asked
+g 3 = of#0
+g 4 = the#0 LORD
+g 5 = your God
+g 6 = at Horeb
+g 7 = on the day
+g 8 = of#1 the assembly
+g 9 = when you said
+g 10 = Let us not
+g 12 = hear
+g 14 = the#3 voice
+g 15 = of#2 the LORD
+g 16 = our God
+g 17 = or
+g 18 = fire
+g 19 = great
+g 20 = this
+g 22 = see
+g 23 = anymore
+g 24 = so that + not#1
+g 25 = we will + die
+s 11 = The prohibition against doing so again shares the printed anymore with the next clause.
+s 13 = Direct object marker without separate wording.
+s 21 = The second negative shares the first negative's scope with the coordinated verb.
+t is = English supplies the copula after This.
+
+@ 18:17
+HE: וַיֹּ֥אמֶר יְהוָ֖ה אֵלָ֑י הֵיטִ֖יבוּ אֲשֶׁ֥ר דִּבֵּֽרוּ׃
+TOK: 0:וַיֹּ֥אמֶר 1:יְהוָ֖ה 2:אֵלָ֑י 3:הֵיטִ֖יבוּ 4:אֲשֶׁ֥ר 5:דִּבֵּֽרוּ׃
+EN: Then the LORD said to me, “They have spoken well.
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to me
+g 3 = well
+g 5 = They have spoken
+s 4 = English gives the manner of speaking without a separate relative word.
+
+@ 18:18
+HE: נָבִ֨יא אָקִ֥ים לָהֶ֛ם מִקֶּ֥רֶב אֲחֵיהֶ֖ם כָּמ֑וֹךָ וְנָתַתִּ֤י דְבָרַי֙ בְּפִ֔יו וְדִבֶּ֣ר אֲלֵיהֶ֔ם אֵ֖ת כָּל־אֲשֶׁ֥ר אֲצַוֶּֽנּוּ׃
+TOK: 0:נָבִ֨יא 1:אָקִ֥ים 2:לָהֶ֛ם 3:מִקֶּ֥רֶב 4:אֲחֵיהֶ֖ם 5:כָּמ֑וֹךָ 6:וְנָתַתִּ֤י 7:דְבָרַי֙ 8:בְּפִ֔יו 9:וְדִבֶּ֣ר 10:אֲלֵיהֶ֔ם 11:אֵ֖ת 12:כָּל־ 13:אֲשֶׁ֥ר 14:אֲצַוֶּֽנּוּ׃
+EN: I#0 will#0 raise up for them#0 a prophet like you from among their brothers. I#1 will#1 put My words in his mouth, and he will#2 tell them#1 everything I#2 command him.
+g 0 = a prophet
+g 1 = I#0 will raise up
+g 2 = for them
+g 3 = from among
+g 4 = their brothers
+g 5 = like you
+g 6 = I#1 will put
+g 7 = My words
+g 8 = in his mouth
+g 9 = and he will tell
+g 10 = them#1
+g 12 = everything
+g 14 = I#2 command him
+s 11 = Direct object marker without separate wording.
+s 13 = English leaves the relative marker after everything unspoken.
+
+@ 18:19
+HE: וְהָיָ֗ה הָאִישׁ֙ אֲשֶׁ֤ר לֹֽא־יִשְׁמַע֙ אֶל־דְּבָרַ֔י אֲשֶׁ֥ר יְדַבֵּ֖ר בִּשְׁמִ֑י אָנֹכִ֖י אֶדְרֹ֥שׁ מֵעִמּֽוֹ׃
+TOK: 0:וְהָיָ֗ה 1:הָאִישׁ֙ 2:אֲשֶׁ֤ר 3:לֹֽא־ 4:יִשְׁמַע֙ 5:אֶל־ 6:דְּבָרַ֔י 7:אֲשֶׁ֥ר 8:יְדַבֵּ֖ר 9:בִּשְׁמִ֑י 10:אָנֹכִ֖י 11:אֶדְרֹ֥שׁ 12:מֵעִמּֽוֹ׃
+EN: And I will hold accountable anyone who does not listen to My#0 words that the prophet speaks in My#1 name.
+g 0 = And
+g 1 = anyone
+g 2 = who
+g 3 = not
+g 4 = does + listen
+g 5 = to
+g 6 = My#0 words
+g 7 = that
+g 8 = speaks
+g 9 = in My name
+g 10 = I
+g 11 = will hold accountable
+s 12 = The final pronoun is expressed earlier by anyone as the object of hold accountable.
+t the prophet = English explicitly names the subject of speaks.
+
+@ 18:20
+HE: אַ֣ךְ הַנָּבִ֡יא אֲשֶׁ֣ר יָזִיד֩ לְדַבֵּ֨ר דָּבָ֜ר בִּשְׁמִ֗י אֵ֣ת אֲשֶׁ֤ר לֹֽא־צִוִּיתִיו֙ לְדַבֵּ֔ר וַאֲשֶׁ֣ר יְדַבֵּ֔ר בְּשֵׁ֖ם אֱלֹהִ֣ים אֲחֵרִ֑ים וּמֵ֖ת הַנָּבִ֥יא הַהֽוּא׃
+TOK: 0:אַ֣ךְ 1:הַנָּבִ֡יא 2:אֲשֶׁ֣ר 3:יָזִיד֩ 4:לְדַבֵּ֨ר 5:דָּבָ֜ר 6:בִּשְׁמִ֗י 7:אֵ֣ת 8:אֲשֶׁ֤ר 9:לֹֽא־ 10:צִוִּיתִיו֙ 11:לְדַבֵּ֔ר 12:וַאֲשֶׁ֣ר 13:יְדַבֵּ֔ר 14:בְּשֵׁ֖ם 15:אֱלֹהִ֣ים 16:אֲחֵרִ֑ים 17:וּמֵ֖ת 18:הַנָּבִ֥יא 19:הַהֽוּא׃
+EN: But if any prophet#0 dares to#0 speak#0 a message in#0 My name#0 that#0 I have not commanded him to#1 speak#1, or to#2 speak#2 in#1 the name#1 of other gods, that#1 prophet#1 must be put to#3 death.”
+g 0 = But
+g 1 = prophet#0
+g 3 = dares
+g 4 = to#0 speak
+g 5 = a message
+g 6 = in#0 My name
+g 8 = that#0
+g 9 = not
+g 10 = I have + commanded him
+g 11 = to#1 speak
+g 12 = or
+g 13 = to#2 speak
+g 14 = in#1 the name
+g 15 = of + gods
+g 16 = other
+g 17 = must be put to death
+g 18 = prophet#1
+g 19 = that#1
+s 2 = English turns the relative construction into a condition.
+s 7 = Direct object marker without separate wording.
+t if any = English supplies the condition marker and indefinite qualifier.
+
+@ 18:21
+HE: וְכִ֥י תֹאמַ֖ר בִּלְבָבֶ֑ךָ אֵיכָה֙ נֵדַ֣ע אֶת־הַדָּבָ֔ר אֲשֶׁ֥ר לֹא־דִבְּר֖וֹ יְהוָֽה׃
+TOK: 0:וְכִ֥י 1:תֹאמַ֖ר 2:בִּלְבָבֶ֑ךָ 3:אֵיכָה֙ 4:נֵדַ֣ע 5:אֶת־ 6:הַדָּבָ֔ר 7:אֲשֶׁ֥ר 8:לֹא־ 9:דִבְּר֖וֹ 10:יְהוָֽה׃
+EN: You may ask in your heart, “How can we recognize a message that the LORD has not spoken?”
+g 1 = You may ask
+g 2 = in your heart
+g 3 = How
+g 4 = can we recognize
+g 6 = a message
+g 7 = that
+g 8 = not
+g 9 = has + spoken
+g 10 = the LORD
+s 0 = English uses a direct modal question without the Hebrew conditional introduction.
+s 5 = Direct object marker without separate wording.
+
+@ 18:22
+HE: אֲשֶׁר֩ יְדַבֵּ֨ר הַנָּבִ֜יא בְּשֵׁ֣ם יְהוָ֗ה וְלֹֽא־יִהְיֶ֤ה הַדָּבָר֙ וְלֹ֣א יָב֔וֹא ה֣וּא הַדָּבָ֔ר אֲשֶׁ֥ר לֹא־דִבְּר֖וֹ יְהוָ֑ה בְּזָדוֹן֙ דִּבְּר֣וֹ הַנָּבִ֔יא לֹ֥א תָג֖וּר מִמֶּֽנּוּ׃
+TOK: 0:אֲשֶׁר֩ 1:יְדַבֵּ֨ר 2:הַנָּבִ֜יא 3:בְּשֵׁ֣ם 4:יְהוָ֗ה 5:וְלֹֽא־ 6:יִהְיֶ֤ה 7:הַדָּבָר֙ 8:וְלֹ֣א 9:יָב֔וֹא 10:ה֣וּא 11:הַדָּבָ֔ר 12:אֲשֶׁ֥ר 13:לֹא־ 14:דִבְּר֖וֹ 15:יְהוָ֑ה 16:בְּזָדוֹן֙ 17:דִּבְּר֣וֹ 18:הַנָּבִ֔יא 19:לֹ֥א 20:תָג֖וּר 21:מִמֶּֽנּוּ׃
+EN: When a#0 prophet#0 speaks in the#0 name of#0 the#1 LORD#0 and the#2 message#0 does not#0 come#0 to pass or come#1 true, that is a#1 message#1 the#3 LORD#1 has#0 not#1 spoken#0. The prophet#1 has#1 spoken#1 presumptuously. Do not#2 be afraid of#1 him.
+g 0 = When
+g 1 = speaks
+g 2 = a#0 prophet
+g 3 = in the name
+g 4 = of#0 the LORD
+g 5 = and + not#0
+g 6 = does + come#0 to pass
+g 7 = the#2 message
+g 8 = or
+g 9 = come#1 true
+g 10 = that
+g 11 = a#1 message
+g 13 = not#1
+g 14 = has#0 + spoken#0
+g 15 = the#3 LORD
+g 16 = presumptuously
+g 17 = has#1 spoken
+g 18 = The prophet
+g 19 = Do not
+g 20 = be afraid
+g 21 = of#1 him
+s 12 = English leaves the relative after message unspoken.
+t is = English supplies the copula following that.

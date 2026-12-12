@@ -1,0 +1,766 @@
+# Old Testament BSB review: 1 Samuel 2
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 2:1
+HE: וַתִּתְפַּלֵּ֤ל חַנָּה֙ וַתֹּאמַ֔ר עָלַ֤ץ לִבִּי֙ בַּֽיהוָ֔ה רָ֥מָה קַרְנִ֖י בַּֽיהוָ֑ה רָ֤חַב פִּי֙ עַל־א֣וֹיְבַ֔י כִּ֥י שָׂמַ֖חְתִּי בִּישׁוּעָתֶֽךָ׃
+TOK: 0:וַתִּתְפַּלֵּ֤ל 1:חַנָּה֙ 2:וַתֹּאמַ֔ר 3:עָלַ֤ץ 4:לִבִּי֙ 5:בַּֽיהוָ֔ה 6:רָ֥מָה 7:קַרְנִ֖י 8:בַּֽיהוָ֑ה 9:רָ֤חַב 10:פִּי֙ 11:עַל־ 12:א֣וֹיְבַ֔י 13:כִּ֥י 14:שָׂמַ֖חְתִּי 15:בִּישׁוּעָתֶֽךָ׃
+EN: At that time Hannah prayed:  “My#0 heart rejoices in#0 the LORD in#1 whom my#0 horn is exalted. My#1 mouth speaks boldly against my#1 enemies, for I rejoice in#2 Your salvation.
+g 0 = prayed
+g 3 = rejoices
+g 4 = My#0 heart
+g 5 = in#0 the LORD
+g 6 = is exalted
+g 7 = my#0 horn
+g 9 = speaks boldly
+g 10 = My#1 mouth
+g 11 = against
+g 12 = my#1 enemies
+g 13 = for
+g 14 = I rejoice
+g 15 = in#2 Your salvation
+g 1 = Hannah
+g 8 = in#1 whom // BSB repeats the named LORD as a relative pronoun.
+s 2 = The speech verb is implicit after prayed.
+t At that time = BSB supplies the temporal frame.
+
+@ 2:2
+HE: אֵין־קָד֥וֹשׁ כַּיהוָ֖ה כִּ֣י אֵ֣ין בִּלְתֶּ֑ךָ וְאֵ֥ין צ֖וּר כֵּאלֹהֵֽינוּ׃
+TOK: 0:אֵין־ 1:קָד֥וֹשׁ 2:כַּיהוָ֖ה 3:כִּ֣י 4:אֵ֣ין 5:בִּלְתֶּ֑ךָ 6:וְאֵ֥ין 7:צ֖וּר 8:כֵּאלֹהֵֽינוּ׃
+EN: There is#0 no#0 one#0 holy like#0 the LORD. Indeed, there#0 is#1 no#1 one#1 besides You! And there#1 is#2 no#2 Rock like#1 our God.
+g 2 = like#0 the LORD
+g 3 = Indeed
+g 5 = besides You
+g 6 = And there is no
+g 7 = Rock
+g 8 = like#1 our God
+g 0 = There is no
+g 1 = one#0 holy
+g 4 = there#0 is no one
+
+@ 2:3
+HE: אַל־תַּרְבּ֤וּ תְדַבְּרוּ֙ גְּבֹהָ֣ה גְבֹהָ֔ה יֵצֵ֥א עָתָ֖ק מִפִּיכֶ֑ם כִּ֣י אֵ֤ל דֵּעוֹת֙ יְהוָ֔ה ולא נִתְכְּנ֖וּ עֲלִלֽוֹת׃
+TOK: 0:אַל־ 1:תַּרְבּ֤וּ 2:תְדַבְּרוּ֙ 3:גְּבֹהָ֣ה 4:גְבֹהָ֔ה 5:יֵצֵ֥א 6:עָתָ֖ק 7:מִפִּיכֶ֑ם 8:כִּ֣י 9:אֵ֤ל 10:דֵּעוֹת֙ 11:יְהוָ֔ה 12:ולא 13:נִתְכְּנ֖וּ 14:עֲלִלֽוֹת׃
+EN: Do not boast so proudly, or let arrogance come from your mouth, for the LORD is a God who knows, and by Him actions are weighed.
+g 0 = Do not
+g 3 4 = so proudly
+g 7 = from your mouth
+g 8 = for
+g 9 = a God
+g 10 = who knows
+g 11 = the LORD
+g 13 = are weighed
+g 14 = actions
+g 1 2 = boast
+g 5 = let + come
+g 6 = arrogance
+g 12 = and by Him // Written ולא; read וְלוֹ, the sense printed by BSB.
+t or = BSB marks the coordination of prohibitions.
+t is = BSB supplies the copula.
+
+@ 2:4
+HE: קֶ֥שֶׁת גִּבֹּרִ֖ים חַתִּ֑ים וְנִכְשָׁלִ֖ים אָ֥זְרוּ חָֽיִל׃
+TOK: 0:קֶ֥שֶׁת 1:גִּבֹּרִ֖ים 2:חַתִּ֑ים 3:וְנִכְשָׁלִ֖ים 4:אָ֥זְרוּ 5:חָֽיִל׃
+EN: The bows of the#0 mighty are#0 broken, but the#1 feeble are#1 equipped with strength.
+g 0 = The bows
+g 1 = of the mighty
+g 2 = are#0 broken
+g 3 = but the feeble
+g 4 = are#1 equipped
+g 5 = with strength
+
+@ 2:5
+HE: שְׂבֵעִ֤ים בַּלֶּ֙חֶם֙ נִשְׂכָּ֔רוּ וּרְעֵבִ֖ים חָדֵ֑לּוּ עַד־עֲקָרָה֙ יָלְדָ֣ה שִׁבְעָ֔ה וְרַבַּ֥ת בָּנִ֖ים אֻמְלָֽלָה׃
+TOK: 0:שְׂבֵעִ֤ים 1:בַּלֶּ֙חֶם֙ 2:נִשְׂכָּ֔רוּ 3:וּרְעֵבִ֖ים 4:חָדֵ֑לּוּ 5:עַד־ 6:עֲקָרָה֙ 7:יָלְדָ֣ה 8:שִׁבְעָ֔ה 9:וְרַבַּ֥ת 10:בָּנִ֖ים 11:אֻמְלָֽלָה׃
+EN: The#0 well-fed hire themselves out for food, but#0 the starving hunger no more. The#1 barren woman gives birth to seven, but#1 she who has many sons pines away.
+g 0 = The#0 well-fed
+g 1 = for food
+g 2 = hire themselves out
+g 3 = but#0 the starving
+g 4 = hunger no more
+g 6 = The#1 barren woman
+g 7 = gives birth to
+g 8 = seven
+g 9 = but#1 she who has many
+g 10 = sons
+g 11 = pines away
+s 5 = BSB leaves the transition into the barren woman's example implicit.
+
+@ 2:6
+HE: יְהוָ֖ה מֵמִ֣ית וּמְחַיֶּ֑ה מוֹרִ֥יד שְׁא֖וֹל וַיָּֽעַל׃
+TOK: 0:יְהוָ֖ה 1:מֵמִ֣ית 2:וּמְחַיֶּ֑ה 3:מוֹרִ֥יד 4:שְׁא֖וֹל 5:וַיָּֽעַל׃
+EN: The LORD brings#0 death and#0 gives life; He brings#1 down to Sheol and#1 raises up.
+g 0 = The LORD
+g 1 = brings#0 death
+g 2 = and#0 gives life
+g 5 = and#1 raises up
+g 3 = He brings down
+g 4 = to Sheol
+
+@ 2:7
+HE: יְהוָ֖ה מוֹרִ֣ישׁ וּמַעֲשִׁ֑יר מַשְׁפִּ֖יל אַף־מְרוֹמֵֽם׃
+TOK: 0:יְהוָ֖ה 1:מוֹרִ֣ישׁ 2:וּמַעֲשִׁ֑יר 3:מַשְׁפִּ֖יל 4:אַף־ 5:מְרוֹמֵֽם׃
+EN: The LORD sends poverty and#0 wealth; He#0 humbles and#1 He#1 exalts.
+g 0 = The LORD
+g 1 = sends poverty
+g 3 = He#0 humbles
+g 4 = and#1
+g 5 = He#1 exalts
+g 2 = and#0 wealth // The previous verb sends is understood with the causative contrast.
+
+@ 2:8
+HE: מֵקִ֨ים מֵעָפָ֜ר דָּ֗ל מֵֽאַשְׁפֹּת֙ יָרִ֣ים אֶבְי֔וֹן לְהוֹשִׁיב֙ עִם־נְדִיבִ֔ים וְכִסֵּ֥א כָב֖וֹד יַנְחִלֵ֑ם כִּ֤י לַֽיהוָה֙ מְצֻ֣קֵי אֶ֔רֶץ וַיָּ֥שֶׁת עֲלֵיהֶ֖ם תֵּבֵֽל׃
+TOK: 0:מֵקִ֨ים 1:מֵעָפָ֜ר 2:דָּ֗ל 3:מֵֽאַשְׁפֹּת֙ 4:יָרִ֣ים 5:אֶבְי֔וֹן 6:לְהוֹשִׁיב֙ 7:עִם־ 8:נְדִיבִ֔ים 9:וְכִסֵּ֥א 10:כָב֖וֹד 11:יַנְחִלֵ֑ם 12:כִּ֤י 13:לַֽיהוָה֙ 14:מְצֻ֣קֵי 15:אֶ֔רֶץ 16:וַיָּ֥שֶׁת 17:עֲלֵיהֶ֖ם 18:תֵּבֵֽל׃
+EN: He#0 raises the#0 poor from#0 the#1 dust and#0 lifts the#2 needy from#1 the#3 ash heap. He#1 seats them#0 among princes and#1 bestows on them#1 a throne of#0 honor.   For the#4 foundations of#1 the#5 earth are the#6 LORD’s, and#2 upon them#2 He#2 has set the#7 world.
+g 0 = He#0 raises
+g 1 = from#0 the dust
+g 2 = the#0 poor
+g 3 = from#1 the ash heap
+g 5 = the#2 needy
+g 6 = He#1 seats
+g 7 = among
+g 8 = princes
+g 10 = of#0 honor
+g 12 = For
+g 13 = the#6 LORD’s
+g 14 = the#4 foundations
+g 15 = of#1 the earth
+g 18 = the#7 world
+g 4 = lifts
+g 9 = and#1 + a throne
+g 11 = bestows on them
+g 16 = and#2 + He#2 has set
+g 17 = upon them
+t and#0 = The English coordinates the asyndetic first two actions.
+t them#0 = BSB supplies the object of seats from context.
+t are = BSB supplies the copula.
+
+@ 2:9
+HE: רַגְלֵ֤י חסידו יִשְׁמֹ֔ר וּרְשָׁעִ֖ים בַּחֹ֣שֶׁךְ יִדָּ֑מּוּ כִּֽי־לֹ֥א בְכֹ֖חַ יִגְבַּר־אִֽישׁ׃
+TOK: 0:רַגְלֵ֤י 1:חסידו 2:יִשְׁמֹ֔ר 3:וּרְשָׁעִ֖ים 4:בַּחֹ֣שֶׁךְ 5:יִדָּ֑מּוּ 6:כִּֽי־ 7:לֹ֥א 8:בְכֹ֖חַ 9:יִגְבַּר־ 10:אִֽישׁ׃
+EN: He guards the#0 steps of His faithful ones, but the#1 wicked perish in darkness; for by his own strength shall no man prevail.
+g 0 = the#0 steps
+g 2 = He guards
+g 3 = but the wicked
+g 4 = in darkness
+g 5 = perish
+g 6 = for
+g 10 = man
+g 1 = of His faithful ones // Written חסידו is singular; BSB renders the plural qere חֲסִידָיו.
+g 7 = no
+g 8 = by + strength
+g 9 = shall + prevail
+t his own = BSB supplies the possessive and its emphasis.
+
+@ 2:10
+HE: יְהוָ֞ה יֵחַ֣תּוּ מריבו עלו בַּשָּׁמַ֣יִם יַרְעֵ֔ם יְהוָ֖ה יָדִ֣ין אַפְסֵי־אָ֑רֶץ וְיִתֶּן־עֹ֣ז לְמַלְכּ֔וֹ וְיָרֵ֖ם קֶ֥רֶן מְשִׁיחֽוֹ׃
+TOK: 0:יְהוָ֞ה 1:יֵחַ֣תּוּ 2:מריבו 3:עלו 4:בַּשָּׁמַ֣יִם 5:יַרְעֵ֔ם 6:יְהוָ֖ה 7:יָדִ֣ין 8:אַפְסֵי־ 9:אָ֑רֶץ 10:וְיִתֶּן־ 11:עֹ֣ז 12:לְמַלְכּ֔וֹ 13:וְיָרֵ֖ם 14:קֶ֥רֶן 15:מְשִׁיחֽוֹ׃
+EN: Those who oppose the#0 LORD#0 will#0 be shattered. He#0 will#1 thunder from heaven against them. The LORD#1 will#2 judge the#1 ends of#0 the#2 earth and will#3 give power to His#0 king. He#1 will#4 exalt the#3 horn of#1 His#1 anointed.”
+g 0 = the#0 LORD
+g 1 = will#0 be shattered
+g 4 = from heaven
+g 5 = He#0 will thunder
+g 6 = The LORD
+g 7 = will#2 judge
+g 8 = the#1 ends
+g 9 = of#0 the earth
+g 10 = and will give
+g 11 = power
+g 12 = to His king
+g 13 = He#1 will exalt
+g 14 = the#3 horn
+g 15 = of#1 His anointed
+g 2 = Those who oppose // Written מריבו; BSB's plural agrees with qere מְרִיבָיו.
+g 3 = against them // Written עלו; read עָלָיו. BSB uses a plural for the opponents.
+
+@ 2:11
+HE: וַיֵּ֧לֶךְ אֶלְקָנָ֛ה הָרָמָ֖תָה עַל־בֵּית֑וֹ וְהַנַּ֗עַר הָיָ֤ה מְשָׁרֵת֙ אֶת־יְהוָ֔ה אֶת־פְּנֵ֖י עֵלִ֥י הַכֹּהֵֽן׃
+TOK: 0:וַיֵּ֧לֶךְ 1:אֶלְקָנָ֛ה 2:הָרָמָ֖תָה 3:עַל־ 4:בֵּית֑וֹ 5:וְהַנַּ֗עַר 6:הָיָ֤ה 7:מְשָׁרֵת֙ 8:אֶת־ 9:יְהוָ֔ה 10:אֶת־ 11:פְּנֵ֖י 12:עֵלִ֥י 13:הַכֹּהֵֽן׃
+EN: Then Elkanah went home to#0 Ramah, but the#0 boy began ministering to#1 the#1 LORD before Eli the#2 priest.
+g 0 = Then + went
+g 1 = Elkanah
+g 2 = to#0 Ramah
+g 4 = home
+g 5 = but the boy
+g 9 = the#1 LORD
+g 12 = Eli
+g 13 = the#2 priest
+g 6 = began
+g 7 = ministering to
+g 10 11 = before
+s 3 = BSB conveys the direction in went home.
+s 8 = Direct-object marker; English ministering takes to.
+
+@ 2:12
+HE: וּבְנֵ֥י עֵלִ֖י בְּנֵ֣י בְלִיָּ֑עַל לֹ֥א יָדְע֖וּ אֶת־יְהוָֽה׃
+TOK: 0:וּבְנֵ֥י 1:עֵלִ֖י 2:בְּנֵ֣י 3:בְלִיָּ֑עַל 4:לֹ֥א 5:יָדְע֖וּ 6:אֶת־ 7:יְהוָֽה׃
+EN: Now the#0 sons of Eli were wicked men; they had no regard for the#1 LORD
+g 0 = Now the sons
+g 1 = of Eli
+g 2 = men
+g 3 = wicked
+g 4 = no
+g 5 = they had + regard for
+g 7 = the#1 LORD
+s 6 = Direct-object marker.
+t were = BSB supplies the copula.
+
+@ 2:13
+HE: וּמִשְׁפַּ֥ט הַכֹּהֲנִ֖ים אֶת־הָעָ֑ם כָּל־אִ֞ישׁ זֹבֵ֣חַ זֶ֗בַח וּבָ֨א נַ֤עַר הַכֹּהֵן֙ כְּבַשֵּׁ֣ל הַבָּשָׂ֔ר וְהַמַּזְלֵ֛ג שְׁלֹ֥שׁ־הַשִּׁנַּ֖יִם בְּיָדֽוֹ׃
+TOK: 0:וּמִשְׁפַּ֥ט 1:הַכֹּהֲנִ֖ים 2:אֶת־ 3:הָעָ֑ם 4:כָּל־ 5:אִ֞ישׁ 6:זֹבֵ֣חַ 7:זֶ֗בַח 8:וּבָ֨א 9:נַ֤עַר 10:הַכֹּהֵן֙ 11:כְּבַשֵּׁ֣ל 12:הַבָּשָׂ֔ר 13:וְהַמַּזְלֵ֛ג 14:שְׁלֹ֥שׁ־ 15:הַשִּׁנַּ֖יִם 16:בְּיָדֽוֹ׃
+EN: or for the#0 custom of#0 the#1 priests with#0 the#2 people.  When any man offered a#0 sacrifice, the#3 servant of#1 the#4 priest would come with#1 a#1 three-pronged meat#0 fork while the#5 meat#1 was boiling
+g 0 = or for the custom
+g 1 = of#0 the priests
+g 2 = with#0
+g 3 = the#2 people
+g 5 = man
+g 6 = offered
+g 7 = a#0 sacrifice
+g 8 = would come
+g 9 = the#3 servant
+g 10 = of#1 the priest
+g 4 = any
+g 11 = while + was boiling
+g 12 = the#5 meat
+g 13 = meat#0 fork
+g 14 15 = a#1 three-pronged
+g 16 = with#1
+t When = BSB supplies the conditional connector for the participial clause.
+
+@ 2:14
+HE: וְהִכָּ֨ה בַכִּיּ֜וֹר א֣וֹ בַדּ֗וּד א֤וֹ בַקַּלַּ֙חַת֙ א֣וֹ בַפָּר֔וּר כֹּ֚ל אֲשֶׁ֣ר יַעֲלֶ֣ה הַמַּזְלֵ֔ג יִקַּ֥ח הַכֹּהֵ֖ן בּ֑וֹ כָּ֚כָה יַעֲשׂ֣וּ לְכָל־יִשְׂרָאֵ֔ל הַבָּאִ֥ים שָׁ֖ם בְּשִׁלֹֽה׃
+TOK: 0:וְהִכָּ֨ה 1:בַכִּיּ֜וֹר 2:א֣וֹ 3:בַדּ֗וּד 4:א֤וֹ 5:בַקַּלַּ֙חַת֙ 6:א֣וֹ 7:בַפָּר֔וּר 8:כֹּ֚ל 9:אֲשֶׁ֣ר 10:יַעֲלֶ֣ה 11:הַמַּזְלֵ֔ג 12:יִקַּ֥ח 13:הַכֹּהֵ֖ן 14:בּ֑וֹ 15:כָּ֚כָה 16:יַעֲשׂ֣וּ 17:לְכָל־ 18:יִשְׂרָאֵ֔ל 19:הַבָּאִ֥ים 20:שָׁ֖ם 21:בְּשִׁלֹֽה׃
+EN: and plunge it into the#0 pan or#0 kettle or#1 cauldron or#2 cooking pot. And the#1 priest would claim for himself whatever the#2 meat fork brought up. This is how they treated all the#3 Israelites who came to Shiloh.
+g 0 = and plunge
+g 1 = into the pan
+g 2 = or#0
+g 3 = kettle
+g 4 = or#1
+g 5 = cauldron
+g 6 = or#2
+g 7 = cooking pot
+g 10 = brought up
+g 11 = the#2 meat fork
+g 12 = would claim
+g 14 = for himself
+g 15 = This is how
+g 16 = they treated
+g 17 = all
+g 18 = the#3 Israelites
+g 19 = who came
+g 21 = to Shiloh
+g 8 9 = whatever
+g 13 = the#1 priest
+s 20 = BSB describes the place with to Shiloh and leaves there implicit.
+t And = BSB supplies the connective before a clause with no Hebrew waw.
+t it = BSB supplies the object of plunge from the preceding verse.
+
+@ 2:15
+HE: גַּם֮ בְּטֶרֶם֮ יַקְטִר֣וּן אֶת־הַחֵלֶב֒ וּבָ֣א׀ נַ֣עַר הַכֹּהֵ֗ן וְאָמַר֙ לָאִ֣ישׁ הַזֹּבֵ֔חַ תְּנָ֣ה בָשָׂ֔ר לִצְל֖וֹת לַכֹּהֵ֑ן וְלֹֽא־יִקַּ֧ח מִמְּךָ֛ בָּשָׂ֥ר מְבֻשָּׁ֖ל כִּ֥י אִם־חָֽי׃
+TOK: 0:גַּם֮ 1:בְּטֶרֶם֮ 2:יַקְטִר֣וּן 3:אֶת־ 4:הַחֵלֶב֒ 5:וּבָ֣א׀ 6:נַ֣עַר 7:הַכֹּהֵ֗ן 8:וְאָמַר֙ 9:לָאִ֣ישׁ 10:הַזֹּבֵ֔חַ 11:תְּנָ֣ה 12:בָשָׂ֔ר 13:לִצְל֖וֹת 14:לַכֹּהֵ֑ן 15:וְלֹֽא־ 16:יִקַּ֧ח 17:מִמְּךָ֛ 18:בָּשָׂ֥ר 19:מְבֻשָּׁ֖ל 20:כִּ֥י 21:אִם־ 22:חָֽי׃
+EN: Even before the#0 fat was#0 burned, the#1 servant of the#2 priest#0 would come and say to#0 the#3 man who was#1 sacrificing, “Give the#4 priest#1 some meat#0 to#1 roast, because he will not accept boiled meat#1 from you, but only raw.”
+g 0 = Even
+g 1 = before
+g 2 = was#0 burned
+g 4 = the#0 fat
+g 5 = would come
+g 6 = the#1 servant
+g 7 = of the priest
+g 8 = and say
+g 9 = to#0 the man
+g 10 = who was sacrificing
+g 11 = Give
+g 12 = some meat
+g 13 = to#1 roast
+g 14 = the#4 priest
+g 18 = meat#1
+g 19 = boiled
+g 22 = raw
+g 15 = not
+g 16 = he will + accept
+g 17 = from you
+g 20 21 = but only
+s 3 = Direct-object marker.
+t because = BSB marks the relation of the explanation to the command.
+
+@ 2:16
+HE: וַיֹּ֨אמֶר אֵלָ֜יו הָאִ֗ישׁ קַטֵּ֨ר יַקְטִיר֤וּן כַּיּוֹם֙ הַחֵ֔לֶב וְקַ֨ח־לְךָ֔ כַּאֲשֶׁ֥ר תְּאַוֶּ֖ה נַפְשֶׁ֑ךָ וְאָמַֽר׀ לו כִּ֚י עַתָּ֣ה תִתֵּ֔ן וְאִם־לֹ֖א לָקַ֥חְתִּי בְחָזְקָֽה׃
+TOK: 0:וַיֹּ֨אמֶר 1:אֵלָ֜יו 2:הָאִ֗ישׁ 3:קַטֵּ֨ר 4:יַקְטִיר֤וּן 5:כַּיּוֹם֙ 6:הַחֵ֔לֶב 7:וְקַ֨ח־ 8:לְךָ֔ 9:כַּאֲשֶׁ֥ר 10:תְּאַוֶּ֖ה 11:נַפְשֶׁ֑ךָ 12:וְאָמַֽר׀ 13:לו 14:כִּ֚י 15:עַתָּ֣ה 16:תִתֵּ֔ן 17:וְאִם־ 18:לֹ֖א 19:לָקַ֥חְתִּי 20:בְחָזְקָֽה׃
+EN: And if any man said to#0 him, “The fat must#0 be burned first; then you#0 may take#0 whatever you#1 want,” the servant would reply, “No, you#2 must#1 give it#0 to#1 me right now. If you#3 refuse, I will take#1 it#1 by force!”
+g 0 = And + said
+g 1 = to#0 him
+g 2 = any man
+g 3 4 = must#0 be burned
+g 5 = first
+g 6 = The fat
+g 7 = then you may take
+g 9 = whatever
+g 10 = want
+g 11 = you#1
+g 15 = right now
+g 16 = you#2 must give
+g 19 = I will take
+g 20 = by force
+g 12 = would reply
+g 13 = No // Written לו; BSB renders the negative qere לֹא.
+g 17 = If
+g 18 = refuse
+s 8 = The reflexive dative on take is implicit.
+s 14 = BSB introduces the insistence directly after No.
+t if = BSB supplies the conditional frame for the first speech.
+t the servant = BSB names the subject of the reply from context.
+t it#0 = BSB supplies the object of give.
+t to me = BSB supplies the recipient of give.
+t you#3 = BSB supplies the subject when recasting the negative as refuse.
+t it#1 = BSB supplies the object of take.
+
+@ 2:17
+HE: וַתְּהִ֨י חַטַּ֧את הַנְּעָרִ֛ים גְּדוֹלָ֥ה מְאֹ֖ד אֶת־פְּנֵ֣י יְהוָ֑ה כִּ֤י נִֽאֲצוּ֙ הָֽאֲנָשִׁ֔ים אֵ֖ת מִנְחַ֥ת יְהוָֽה׃
+TOK: 0:וַתְּהִ֨י 1:חַטַּ֧את 2:הַנְּעָרִ֛ים 3:גְּדוֹלָ֥ה 4:מְאֹ֖ד 5:אֶת־ 6:פְּנֵ֣י 7:יְהוָ֑ה 8:כִּ֤י 9:נִֽאֲצוּ֙ 10:הָֽאֲנָשִׁ֔ים 11:אֵ֖ת 12:מִנְחַ֥ת 13:יְהוָֽה׃
+EN: Thus the#0 sin of#0 these young men was severe in the#1 sight of#1 the#2 LORD, for they were treating the#3 LORD’s offering with contempt.
+g 2 = of#0 these young men
+g 7 = of#1 the LORD
+g 8 = for
+g 12 = offering
+g 0 = Thus + was
+g 1 = the#0 sin
+g 3 4 = severe
+g 5 6 = in the sight
+g 9 = they were treating + with contempt
+g 13 = the#3 LORD’s
+s 10 = BSB footnotes the Hebrew noun the men while following a shorter reading here (1sam-2-17).
+s 11 = Direct-object marker.
+
+@ 2:18
+HE: וּשְׁמוּאֵ֕ל מְשָׁרֵ֖ת אֶת־פְּנֵ֣י יְהוָ֑ה נַ֕עַר חָג֖וּר אֵפ֥וֹד בָּֽד׃
+TOK: 0:וּשְׁמוּאֵ֕ל 1:מְשָׁרֵ֖ת 2:אֶת־ 3:פְּנֵ֣י 4:יְהוָ֑ה 5:נַ֕עַר 6:חָג֖וּר 7:אֵפ֥וֹד 8:בָּֽד׃
+EN: Now Samuel was ministering before the LORD—a#0 boy wearing a#1 linen ephod.
+g 0 = Now Samuel
+g 1 = was ministering
+g 4 = the LORD
+g 5 = a#0 boy
+g 6 = wearing
+g 2 3 = before
+g 7 = a#1 + ephod
+g 8 = linen
+
+@ 2:19
+HE: וּמְעִ֤יל קָטֹן֙ תַּעֲשֶׂה־לּ֣וֹ אִמּ֔וֹ וְהַעַלְתָ֥ה ל֖וֹ מִיָּמִ֣ים׀ יָמִ֑ימָה בַּֽעֲלוֹתָהּ֙ אֶת־אִישָׁ֔הּ לִזְבֹּ֖חַ אֶת־זֶ֥בַח הַיָּמִֽים׃
+TOK: 0:וּמְעִ֤יל 1:קָטֹן֙ 2:תַּעֲשֶׂה־ 3:לּ֣וֹ 4:אִמּ֔וֹ 5:וְהַעַלְתָ֥ה 6:ל֖וֹ 7:מִיָּמִ֣ים׀ 8:יָמִ֑ימָה 9:בַּֽעֲלוֹתָהּ֙ 10:אֶת־ 11:אִישָׁ֔הּ 12:לִזְבֹּ֖חַ 13:אֶת־ 14:זֶ֥בַח 15:הַיָּמִֽים׃
+EN: Each year his mother would make him#0 a little robe and bring it to#0 him#1 when she went with her husband to#1 offer the annual sacrifice.
+g 1 = a little
+g 2 = would make
+g 3 = him#0
+g 4 = his mother
+g 6 = to#0 him
+g 7 8 = Each year
+g 9 = when she went
+g 10 = with
+g 11 = her husband
+g 12 = to#1 offer
+g 14 = sacrifice
+g 15 = the annual
+g 0 = robe
+g 5 = and bring
+s 13 = Direct-object marker.
+t it = BSB supplies the object from the preceding robe.
+
+@ 2:20
+HE: וּבֵרַ֨ךְ עֵלִ֜י אֶת־אֶלְקָנָ֣ה וְאֶת־אִשְׁתּ֗וֹ וְאָמַר֙ יָשֵׂם֩ יְהוָ֨ה לְךָ֥ זֶ֙רַע֙ מִן־הָאִשָּׁ֣ה הַזֹּ֔את תַּ֚חַת הַשְּׁאֵלָ֔ה אֲשֶׁ֥ר שָׁאַ֖ל לַֽיהוָ֑ה וְהָלְכ֖וּ לִמְקֹמֽוֹ׃
+TOK: 0:וּבֵרַ֨ךְ 1:עֵלִ֜י 2:אֶת־ 3:אֶלְקָנָ֣ה 4:וְאֶת־ 5:אִשְׁתּ֗וֹ 6:וְאָמַר֙ 7:יָשֵׂם֩ 8:יְהוָ֨ה 9:לְךָ֥ 10:זֶ֙רַע֙ 11:מִן־ 12:הָאִשָּׁ֣ה 13:הַזֹּ֔את 14:תַּ֚חַת 15:הַשְּׁאֵלָ֔ה 16:אֲשֶׁ֥ר 17:שָׁאַ֖ל 18:לַֽיהוָ֑ה 19:וְהָלְכ֖וּ 20:לִמְקֹמֽוֹ׃
+EN: And Eli would#0 bless Elkanah and his wife, saying, “May the#0 LORD#0 give you children by this woman in place of the#1 one she dedicated to the#2 LORD#1.” Then they would#1 go home.
+g 0 = And + would#0 bless
+g 1 = Eli
+g 3 = Elkanah
+g 4 = and
+g 5 = his wife
+g 6 = saying
+g 7 = May + give
+g 8 = the#0 LORD
+g 9 = you
+g 10 = children
+g 11 = by
+g 12 = woman
+g 13 = this
+g 14 = in place of
+g 15 = the#1 one
+g 19 = Then they would go
+g 20 = home
+g 18 = to + the#2 LORD
+s 2 = Direct-object marker.
+s 16 = The relative particle is implicit in the English syntax.
+s 17 = BSB follows the alternate reading at 1sam-2-20b.
+t she dedicated = BSB attributes the reading to the Dead Sea Scrolls (1sam-2-20b).
+
+@ 2:21
+HE: כִּֽי־פָקַ֤ד יְהוָה֙ אֶת־חַנָּ֔ה וַתַּ֛הַר וַתֵּ֥לֶד שְׁלֹשָֽׁה־בָנִ֖ים וּשְׁתֵּ֣י בָנ֑וֹת וַיִּגְדַּ֛ל הַנַּ֥עַר שְׁמוּאֵ֖ל עִם־יְהוָֽה׃
+TOK: 0:כִּֽי־ 1:פָקַ֤ד 2:יְהוָה֙ 3:אֶת־ 4:חַנָּ֔ה 5:וַתַּ֛הַר 6:וַתֵּ֥לֶד 7:שְׁלֹשָֽׁה־ 8:בָנִ֖ים 9:וּשְׁתֵּ֣י 10:בָנ֑וֹת 11:וַיִּגְדַּ֛ל 12:הַנַּ֥עַר 13:שְׁמוּאֵ֖ל 14:עִם־ 15:יְהוָֽה׃
+EN: So the#0 LORD#0 attended to#0 Hannah, and#0 she conceived and#1 gave birth to#1 three sons and#2 two daughters.  Meanwhile, the#1 boy Samuel grew up in the#2 presence of the#3 LORD#1.
+g 0 = So
+g 1 = attended to
+g 2 = the#0 LORD
+g 4 = Hannah
+g 5 = and#0 she conceived
+g 6 = and#1 gave birth to
+g 7 = three
+g 8 = sons
+g 9 = and#2 two
+g 10 = daughters
+g 13 = Samuel
+g 14 = in the presence of
+g 15 = the#3 LORD
+g 11 = Meanwhile + grew up
+g 12 = the#1 boy
+s 3 = Direct-object marker.
+
+@ 2:22
+HE: וְעֵלִ֖י זָקֵ֣ן מְאֹ֑ד וְשָׁמַ֗ע אֵת֩ כָּל־אֲשֶׁ֨ר יַעֲשׂ֤וּן בָּנָיו֙ לְכָל־יִשְׂרָאֵ֔ל וְאֵ֤ת אֲשֶֽׁר־יִשְׁכְּבוּן֙ אֶת־הַנָּשִׁ֔ים הַצֹּ֣בְא֔וֹת פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְעֵלִ֖י 1:זָקֵ֣ן 2:מְאֹ֑ד 3:וְשָׁמַ֗ע 4:אֵת֩ 5:כָּל־ 6:אֲשֶׁ֨ר 7:יַעֲשׂ֤וּן 8:בָּנָיו֙ 9:לְכָל־ 10:יִשְׂרָאֵ֔ל 11:וְאֵ֤ת 12:אֲשֶֽׁר־ 13:יִשְׁכְּבוּן֙ 14:אֶת־ 15:הַנָּשִׁ֔ים 16:הַצֹּ֣בְא֔וֹת 17:פֶּ֖תַח 18:אֹ֥הֶל 19:מוֹעֵֽד׃
+EN: Now Eli was very old, and#0 he heard about everything his sons were#0 doing to#0 all Israel and#1 how they were#1 sleeping with the#0 women who served at the#1 entrance to#1 the#2 Tent of Meeting.
+g 0 = Now Eli
+g 1 = old
+g 7 = were#0 doing
+g 8 = his sons
+g 9 = to#0 all
+g 10 = Israel
+g 11 = and#1
+g 12 = how
+g 13 = they were sleeping
+g 14 = with
+g 15 = the#0 women
+g 16 = who served
+g 17 = at the entrance
+g 18 = to#1 the Tent
+g 19 = of Meeting
+g 2 = very
+g 3 = and#0 he heard about
+g 5 = everything
+s 4 = Direct-object marker.
+s 6 = The relative particle is implicit after everything.
+t was = BSB supplies the copula.
+
+@ 2:23
+HE: וַיֹּ֣אמֶר לָהֶ֔ם לָ֥מָּה תַעֲשׂ֖וּן כַּדְּבָרִ֣ים הָאֵ֑לֶּה אֲשֶׁ֨ר אָנֹכִ֤י שֹׁמֵ֙עַ֙ אֶת־דִּבְרֵיכֶ֣ם רָעִ֔ים מֵאֵ֖ת כָּל־הָעָ֥ם אֵֽלֶּה׃
+TOK: 0:וַיֹּ֣אמֶר 1:לָהֶ֔ם 2:לָ֥מָּה 3:תַעֲשׂ֖וּן 4:כַּדְּבָרִ֣ים 5:הָאֵ֑לֶּה 6:אֲשֶׁ֨ר 7:אָנֹכִ֤י 8:שֹׁמֵ֙עַ֙ 9:אֶת־ 10:דִּבְרֵיכֶ֣ם 11:רָעִ֔ים 12:מֵאֵ֖ת 13:כָּל־ 14:הָעָ֥ם 15:אֵֽלֶּה׃
+EN: “Why are you doing these#0 things?” Eli said to his sons. “I hear about your wicked deeds from all these#1 people.
+g 0 = said
+g 2 = Why
+g 3 = are you doing
+g 4 = things
+g 5 = these#0
+g 7 = I
+g 10 = your + deeds
+g 11 = wicked
+g 12 = from
+g 13 = all
+g 14 = people
+g 15 = these#1
+g 1 = to
+g 8 = hear about
+s 6 = The relative link to the question is implicit between BSB's two sentences.
+s 9 = Direct-object marker.
+t his sons = BSB names the recipient suffix on to from context.
+t Eli = BSB names the subject of said from context.
+
+@ 2:24
+HE: אַ֖ל בָּנָ֑י כִּ֠י לֽוֹא־טוֹבָ֤ה הַשְּׁמֻעָה֙ אֲשֶׁ֣ר אָנֹכִ֣י שֹׁמֵ֔עַ מַעֲבִרִ֖ים עַם־יְהוָֽה׃
+TOK: 0:אַ֖ל 1:בָּנָ֑י 2:כִּ֠י 3:לֽוֹא־ 4:טוֹבָ֤ה 5:הַשְּׁמֻעָה֙ 6:אֲשֶׁ֣ר 7:אָנֹכִ֣י 8:שֹׁמֵ֔עַ 9:מַעֲבִרִ֖ים 10:עַם־ 11:יְהוָֽה׃
+EN: No, my sons; it is not a good report I hear circulating among the LORD’s people.
+g 0 = No
+g 1 = my sons
+g 4 = a good
+g 5 = report
+g 7 = I
+g 8 = hear
+g 9 = circulating among
+g 10 = people
+g 11 = the LORD’s
+g 3 = not
+s 2 = BSB leaves the explanatory connective implicit at the punctuation.
+s 6 = Relative particle implicit in the English clause.
+t it is = BSB supplies the subject and copula.
+
+@ 2:25
+HE: אִם־יֶחֱטָ֨א אִ֤ישׁ לְאִישׁ֙ וּפִֽלְל֣וֹ אֱלֹהִ֔ים וְאִ֤ם לַֽיהוָה֙ יֶֽחֱטָא־אִ֔ישׁ מִ֖י יִתְפַּלֶּל־ל֑וֹ וְלֹ֤א יִשְׁמְעוּ֙ לְק֣וֹל אֲבִיהֶ֔ם כִּֽי־חָפֵ֥ץ יְהוָ֖ה לַהֲמִיתָֽם׃
+TOK: 0:אִם־ 1:יֶחֱטָ֨א 2:אִ֤ישׁ 3:לְאִישׁ֙ 4:וּפִֽלְל֣וֹ 5:אֱלֹהִ֔ים 6:וְאִ֤ם 7:לַֽיהוָה֙ 8:יֶֽחֱטָא־ 9:אִ֔ישׁ 10:מִ֖י 11:יִתְפַּלֶּל־ 12:ל֑וֹ 13:וְלֹ֤א 14:יִשְׁמְעוּ֙ 15:לְק֣וֹל 16:אֲבִיהֶ֔ם 17:כִּֽי־ 18:חָפֵ֥ץ 19:יְהוָ֖ה 20:לַהֲמִיתָֽם׃
+EN: If a#0 man#0 sins#0 against#0 another man#1, God can#0 intercede#0 for#0 him#0; but if a#1 man#2 sins#1 against#1 the#0 LORD#0, who can#1 intercede#1 for#1 him#1?”  But they would not listen to#0 their father, since the#1 LORD#1 intended to#1 put them to#2 death.
+g 0 = If
+g 1 = sins#0
+g 2 = a#0 man
+g 3 = against#0 another man
+g 4 = can#0 intercede for him
+g 5 = God
+g 6 = but if
+g 7 = against#1 the LORD
+g 8 = sins#1
+g 9 = a#1 man
+g 10 = who
+g 11 = can#1 intercede
+g 12 = for#1 him
+g 17 = since
+g 18 = intended
+g 19 = the#1 LORD
+g 20 = to#1 put them to death
+g 13 = But + not
+g 14 = they would + listen to
+g 16 = their father
+s 15 = BSB conveys heeding the voice as listening to the speaker.
+
+@ 2:26
+HE: וְהַנַּ֣עַר שְׁמוּאֵ֔ל הֹלֵ֥ךְ וְגָדֵ֖ל וָט֑וֹב גַּ֚ם עִם־יְהוָ֔ה וְגַ֖ם עִם־אֲנָשִֽׁים׃
+TOK: 0:וְהַנַּ֣עַר 1:שְׁמוּאֵ֔ל 2:הֹלֵ֥ךְ 3:וְגָדֵ֖ל 4:וָט֑וֹב 5:גַּ֚ם 6:עִם־ 7:יְהוָ֔ה 8:וְגַ֖ם 9:עִם־ 10:אֲנָשִֽׁים׃
+EN: And the#0 boy Samuel continued to grow in#0 stature and#0 in#1 favor with#0 the#1 LORD and#1 with#1 man.
+g 0 = And the boy
+g 1 = Samuel
+g 4 = and#0 in favor
+g 6 = with#0
+g 7 = the#1 LORD
+g 10 = man
+g 2 = continued
+g 3 = to grow in stature
+g 8 = and#1
+g 9 = with#1
+s 5 = BSB leaves the first also implicit in the paired prepositional phrases.
+
+@ 2:27
+HE: וַיָּבֹ֥א אִישׁ־אֱלֹהִ֖ים אֶל־עֵלִ֑י וַיֹּ֣אמֶר אֵלָ֗יו כֹּ֚ה אָמַ֣ר יְהוָ֔ה הֲנִגְלֹ֤ה נִגְלֵ֙יתִי֙ אֶל־בֵּ֣ית אָבִ֔יךָ בִּֽהְיוֹתָ֥ם בְּמִצְרַ֖יִם לְבֵ֥ית פַּרְעֹֽה׃
+TOK: 0:וַיָּבֹ֥א 1:אִישׁ־ 2:אֱלֹהִ֖ים 3:אֶל־ 4:עֵלִ֑י 5:וַיֹּ֣אמֶר 6:אֵלָ֗יו 7:כֹּ֚ה 8:אָמַ֣ר 9:יְהוָ֔ה 10:הֲנִגְלֹ֤ה 11:נִגְלֵ֙יתִי֙ 12:אֶל־ 13:בֵּ֣ית 14:אָבִ֔יךָ 15:בִּֽהְיוֹתָ֥ם 16:בְּמִצְרַ֖יִם 17:לְבֵ֥ית 18:פַּרְעֹֽה׃
+EN: Then a man of God came to#0 Eli and told him, “This is what the LORD says: ‘Did I not clearly reveal Myself to#1 your father’s house#0 when they were in Egypt under Pharaoh’s house#1?
+g 0 = Then + came
+g 1 = a man
+g 2 = of God
+g 3 = to#0
+g 4 = Eli
+g 5 = and told
+g 6 = him
+g 7 = This is what
+g 8 = says
+g 9 = the LORD
+g 10 11 = Did I not clearly reveal Myself
+g 12 = to#1
+g 13 = house#0
+g 14 = your father’s
+g 15 = when they were
+g 16 = in Egypt
+g 17 = house#1
+g 18 = under Pharaoh’s
+
+@ 2:28
+HE: וּבָחֹ֣ר אֹ֠תוֹ מִכָּל־שִׁבְטֵ֨י יִשְׂרָאֵ֥ל לִי֙ לְכֹהֵ֔ן לַעֲל֣וֹת עַֽל־מִזְבְּחִ֗י לְהַקְטִ֥יר קְטֹ֛רֶת לָשֵׂ֥את אֵפ֖וֹד לְפָנָ֑י וָֽאֶתְּנָה֙ לְבֵ֣ית אָבִ֔יךָ אֶת־כָּל־אִשֵּׁ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וּבָחֹ֣ר 1:אֹ֠תוֹ 2:מִכָּל־ 3:שִׁבְטֵ֨י 4:יִשְׂרָאֵ֥ל 5:לִי֙ 6:לְכֹהֵ֔ן 7:לַעֲל֣וֹת 8:עַֽל־ 9:מִזְבְּחִ֗י 10:לְהַקְטִ֥יר 11:קְטֹ֛רֶת 12:לָשֵׂ֥את 13:אֵפ֖וֹד 14:לְפָנָ֑י 15:וָֽאֶתְּנָה֙ 16:לְבֵ֣ית 17:אָבִ֔יךָ 18:אֶת־ 19:כָּל־ 20:אִשֵּׁ֖י 21:בְּנֵ֥י 22:יִשְׂרָאֵֽל׃
+EN: And out of#0 all#0 the#0 tribes of#1 Israel I#0 selected your#0 father#0 to#0 be My#0 priest, to#1 offer sacrifices on My#1 altar, to#2 burn incense, and to#3 wear an ephod in My#2 presence. I#1 also gave to#4 the#1 house of#2 your#1 father#1 all#1 the#2 offerings of#3 the#3 Israelites made by fire.
+g 0 = And + I#0 selected
+g 1 = your#0 father
+g 2 = out of all
+g 3 = the#0 tribes
+g 4 = of#1 Israel
+g 7 = to#1 offer sacrifices
+g 8 = on
+g 9 = My#1 altar
+g 10 = to#2 burn
+g 11 = incense
+g 13 = an ephod
+g 14 = in My presence
+g 15 = I#1 also gave
+g 16 = to#4 the house
+g 17 = of#2 your father
+g 19 = all#1
+g 21 22 = of#3 the Israelites
+g 5 = My#0
+g 6 = to#0 + priest
+g 12 = to#3 wear
+g 20 = the#2 offerings + made by fire
+s 18 = Direct-object marker.
+t be = BSB supplies the copula in the appointment expression.
+t and = BSB supplies the last conjunction in the list.
+
+@ 2:29
+HE: לָ֣מָּה תִבְעֲט֗וּ בְּזִבְחִי֙ וּבְמִנְחָתִ֔י אֲשֶׁ֥ר צִוִּ֖יתִי מָע֑וֹן וַתְּכַבֵּ֤ד אֶת־בָּנֶ֙יךָ֙ מִמֶּ֔נִּי לְהַבְרִֽיאֲכֶ֗ם מֵרֵאשִׁ֛ית כָּל־מִנְחַ֥ת יִשְׂרָאֵ֖ל לְעַמִּֽי׃
+TOK: 0:לָ֣מָּה 1:תִבְעֲט֗וּ 2:בְּזִבְחִי֙ 3:וּבְמִנְחָתִ֔י 4:אֲשֶׁ֥ר 5:צִוִּ֖יתִי 6:מָע֑וֹן 7:וַתְּכַבֵּ֤ד 8:אֶת־ 9:בָּנֶ֙יךָ֙ 10:מִמֶּ֔נִּי 11:לְהַבְרִֽיאֲכֶ֗ם 12:מֵרֵאשִׁ֛ית 13:כָּל־ 14:מִנְחַ֥ת 15:יִשְׂרָאֵ֖ל 16:לְעַמִּֽי׃
+EN: Why then do you kick at My#0 sacrifice and offering that I have#0 prescribed for My#1 dwelling place? You have#1 honored your sons more than Me by fattening yourselves with the#0 best of#0 all the#1 offerings of#1 My#2 people Israel.’
+g 1 = do you kick at
+g 2 = My#0 sacrifice
+g 3 = and offering
+g 4 = that
+g 5 = I have prescribed
+g 6 = for + dwelling place
+g 7 = You have honored
+g 9 = your sons
+g 10 = more than Me
+g 11 = by fattening yourselves
+g 12 = with the best
+g 14 = the#1 offerings
+g 0 = Why
+g 13 = of#0 all
+g 15 = Israel
+g 16 = of#1 My people
+s 8 = Direct-object marker.
+t then = BSB adds a discourse particle to the question.
+t My#1 = BSB supplies the possessor of dwelling place.
+
+@ 2:30
+HE: לָכֵ֗ן נְאֻם־יְהוָה֮ אֱלֹהֵ֣י יִשְׂרָאֵל֒ אָמ֣וֹר אָמַ֔רְתִּי בֵּֽיתְךָ֙ וּבֵ֣ית אָבִ֔יךָ יִתְהַלְּכ֥וּ לְפָנַ֖י עַד־עוֹלָ֑ם וְעַתָּ֤ה נְאֻם־יְהוָה֙ חָלִ֣ילָה לִּ֔י כִּֽי־מְכַבְּדַ֥י אֲכַבֵּ֖ד וּבֹזַ֥י יֵקָֽלּוּ׃
+TOK: 0:לָכֵ֗ן 1:נְאֻם־ 2:יְהוָה֮ 3:אֱלֹהֵ֣י 4:יִשְׂרָאֵל֒ 5:אָמ֣וֹר 6:אָמַ֔רְתִּי 7:בֵּֽיתְךָ֙ 8:וּבֵ֣ית 9:אָבִ֔יךָ 10:יִתְהַלְּכ֥וּ 11:לְפָנַ֖י 12:עַד־ 13:עוֹלָ֑ם 14:וְעַתָּ֤ה 15:נְאֻם־ 16:יְהוָה֙ 17:חָלִ֣ילָה 18:לִּ֔י 19:כִּֽי־ 20:מְכַבְּדַ֥י 21:אֲכַבֵּ֖ד 22:וּבֹזַ֥י 23:יֵקָֽלּוּ׃
+EN: Therefore, the#0 LORD#0, the#1 God of#0 Israel, declares#0:  ‘I#0 did indeed say that your#0 house#0 and the#2 house#1 of#1 your#1 father would walk before Me#0 forever.   But now the#3 LORD#1 declares#1: Far be#0 it from Me#1! For I#1 will#0 honor#0 those#0 who#0 honor#1 Me#2, but those#1 who#1 despise Me#3 will#1 be#1 disdained.
+g 0 = Therefore
+g 1 = declares#0
+g 2 = the#0 LORD
+g 3 = the#1 God
+g 4 = of#0 Israel
+g 8 = and the house
+g 9 = of#1 your father
+g 10 = would walk
+g 11 = before Me
+g 12 13 = forever
+g 14 = But now
+g 15 = declares#1
+g 16 = the#3 LORD
+g 17 = Far be it
+g 18 = from Me
+g 19 = For
+g 20 = those#0 who honor Me
+g 21 = I#1 will honor
+g 22 = but those who despise Me
+g 23 = will#1 be disdained
+g 5 = indeed
+g 6 = I#0 did + say
+g 7 = your#0 house
+t that = BSB supplies the connector before indirect speech.
+
+@ 2:31
+HE: הִנֵּה֙ יָמִ֣ים בָּאִ֔ים וְגָֽדַעְתִּי֙ אֶת־זְרֹ֣עֲךָ֔ וְאֶת־זְרֹ֖עַ בֵּ֣ית אָבִ֑יךָ מִֽהְי֥וֹת זָקֵ֖ן בְּבֵיתֶֽךָ׃
+TOK: 0:הִנֵּה֙ 1:יָמִ֣ים 2:בָּאִ֔ים 3:וְגָֽדַעְתִּי֙ 4:אֶת־ 5:זְרֹ֣עֲךָ֔ 6:וְאֶת־ 7:זְרֹ֖עַ 8:בֵּ֣ית 9:אָבִ֑יךָ 10:מִֽהְי֥וֹת 11:זָקֵ֖ן 12:בְּבֵיתֶֽךָ׃
+EN: Behold, the#0 days are coming when I will#0 cut off your#0 strength#0 and the#1 strength#1 of your#1 father’s house#0, so that no older man will#1 be left in your#2 house#1.
+g 0 = Behold
+g 1 = the#0 days
+g 2 = are coming
+g 3 = when I will cut off
+g 5 = your#0 strength
+g 6 = and
+g 7 = the#1 strength
+g 8 = house#0
+g 9 = of your father’s
+g 10 = so that no + will#1 be left
+g 11 = older man
+g 12 = in your house
+s 4 = Direct-object marker.
+
+@ 2:32
+HE: וְהִבַּטְתָּ֙ צַ֣ר מָע֔וֹן בְּכֹ֥ל אֲשֶׁר־יֵיטִ֖יב אֶת־יִשְׂרָאֵ֑ל וְלֹֽא־יִהְיֶ֥ה זָקֵ֛ן בְּבֵיתְךָ֖ כָּל־הַיָּמִֽים׃
+TOK: 0:וְהִבַּטְתָּ֙ 1:צַ֣ר 2:מָע֔וֹן 3:בְּכֹ֥ל 4:אֲשֶׁר־ 5:יֵיטִ֖יב 6:אֶת־ 7:יִשְׂרָאֵ֑ל 8:וְלֹֽא־ 9:יִהְיֶ֥ה 10:זָקֵ֛ן 11:בְּבֵיתְךָ֖ 12:כָּל־ 13:הַיָּמִֽים׃
+EN: You will#0 see distress in#0 My dwelling place. Despite all that is good in#1 Israel, no one in#2 your house will#1 ever again reach old age.
+g 1 = distress
+g 3 = Despite all
+g 4 = that
+g 5 = is good
+g 7 = in#1 Israel
+g 10 = old age
+g 11 = in#2 your house
+g 0 = You will see
+g 2 = in#0 + dwelling place
+g 8 = no one
+g 9 = will#1 + reach
+g 12 13 = ever again
+s 6 = Direct-object marker.
+t My = BSB supplies the possessor of dwelling place.
+
+@ 2:33
+HE: וְאִ֗ישׁ לֹֽא־אַכְרִ֤ית לְךָ֙ מֵעִ֣ם מִזְבְּחִ֔י לְכַלּ֥וֹת אֶת־עֵינֶ֖יךָ וְלַאֲדִ֣יב אֶת־נַפְשֶׁ֑ךָ וְכָל־מַרְבִּ֥ית בֵּיתְךָ֖ יָמ֥וּתוּ אֲנָשִֽׁים׃
+TOK: 0:וְאִ֗ישׁ 1:לֹֽא־ 2:אַכְרִ֤ית 3:לְךָ֙ 4:מֵעִ֣ם 5:מִזְבְּחִ֔י 6:לְכַלּ֥וֹת 7:אֶת־ 8:עֵינֶ֖יךָ 9:וְלַאֲדִ֣יב 10:אֶת־ 11:נַפְשֶׁ֑ךָ 12:וְכָל־ 13:מַרְבִּ֥ית 14:בֵּיתְךָ֖ 15:יָמ֥וּתוּ 16:אֲנָשִֽׁים׃
+EN: And every one of#0 you that I do not cut off from My altar, your#0 eyes will#0 fail and your#1 heart will#1 grieve. All your#2 descendants will#2 die by the sword of#1 men.
+g 0 = And every one
+g 3 = of#0 you
+g 4 = from
+g 5 = My altar
+g 12 = All
+g 1 = not
+g 2 = I do + cut off
+g 6 = will#0 fail
+g 8 = your#0 eyes
+g 9 = and + will#1 grieve
+g 11 = your#1 heart
+g 13 = descendants
+g 14 = your#2
+s 7 10 = Direct-object markers.
+s 15 16 = BSB follows the alternate death clause at 1sam-2-33c.
+t that = BSB supplies the relative connector.
+t will#2 die by the sword of men = BSB cites the Dead Sea Scrolls and Septuagint for this reading (1sam-2-33c).
+
+@ 2:34
+HE: וְזֶה־לְּךָ֣ הָא֗וֹת אֲשֶׁ֤ר יָבֹא֙ אֶל־שְׁנֵ֣י בָנֶ֔יךָ אֶל־חָפְנִ֖י וּפִֽינְחָ֑ס בְּי֥וֹם אֶחָ֖ד יָמ֥וּתוּ שְׁנֵיהֶֽם׃
+TOK: 0:וְזֶה־ 1:לְּךָ֣ 2:הָא֗וֹת 3:אֲשֶׁ֤ר 4:יָבֹא֙ 5:אֶל־ 6:שְׁנֵ֣י 7:בָנֶ֔יךָ 8:אֶל־ 9:חָפְנִ֖י 10:וּפִֽינְחָ֑ס 11:בְּי֥וֹם 12:אֶחָ֖ד 13:יָמ֥וּתוּ 14:שְׁנֵיהֶֽם׃
+EN: And this sign shall come to you concerning your two sons Hophni and Phinehas: They will both die on the same day.
+g 0 = And this
+g 1 = to you
+g 2 = sign
+g 4 = shall come
+g 5 = concerning
+g 6 = two
+g 7 = your + sons
+g 9 = Hophni
+g 10 = and Phinehas
+g 11 = on + day
+g 12 = the same
+g 13 = will + die
+g 14 = They + both
+s 3 = Relative particle is implicit in the main-clause phrasing.
+s 8 = The second occurrence of concerning is implicit before the apposed names.
+
+@ 2:35
+HE: וַהֲקִימֹתִ֥י לִי֙ כֹּהֵ֣ן נֶאֱמָ֔ן כַּאֲשֶׁ֛ר בִּלְבָבִ֥י וּבְנַפְשִׁ֖י יַעֲשֶׂ֑ה וּבָנִ֤יתִי לוֹ֙ בַּ֣יִת נֶאֱמָ֔ן וְהִתְהַלֵּ֥ךְ לִפְנֵֽי־מְשִׁיחִ֖י כָּל־הַיָּמִֽים׃
+TOK: 0:וַהֲקִימֹתִ֥י 1:לִי֙ 2:כֹּהֵ֣ן 3:נֶאֱמָ֔ן 4:כַּאֲשֶׁ֛ר 5:בִּלְבָבִ֥י 6:וּבְנַפְשִׁ֖י 7:יַעֲשֶׂ֑ה 8:וּבָנִ֤יתִי 9:לוֹ֙ 10:בַּ֣יִת 11:נֶאֱמָ֔ן 12:וְהִתְהַלֵּ֥ךְ 13:לִפְנֵֽי־ 14:מְשִׁיחִ֖י 15:כָּל־ 16:הַיָּמִֽים׃
+EN: Then I#0 will#0 raise up for#0 Myself a faithful priest. He will#1 do whatever is in My#0 heart and#0 mind. And I#1 will#2 build for#1 him an enduring house, and#1 he will#3 walk before My#1 anointed one for#2 all time.
+g 0 = Then I will raise up
+g 1 = for#0 Myself
+g 2 = priest
+g 3 = a faithful
+g 4 = whatever
+g 5 = in My heart
+g 6 = and#0 mind
+g 7 = He will do
+g 8 = And I will build
+g 9 = for#1 him
+g 10 = house
+g 11 = an enduring
+g 12 = and#1 he will walk
+g 13 = before
+g 14 = My#1 anointed one
+g 15 = for#2 all
+g 16 = time
+t is = BSB supplies the copula.
+
+@ 2:36
+HE: וְהָיָ֗ה כָּל־הַנּוֹתָר֙ בְּבֵ֣יתְךָ֔ יָבוֹא֙ לְהִשְׁתַּחֲוֺ֣ת ל֔וֹ לַאֲג֥וֹרַת כֶּ֖סֶף וְכִכַּר־לָ֑חֶם וְאָמַ֗ר סְפָחֵ֥נִי נָ֛א אֶל־אַחַ֥ת הַכְּהֻנּ֖וֹת לֶאֱכֹ֥ל פַּת־לָֽחֶם׃
+TOK: 0:וְהָיָ֗ה 1:כָּל־ 2:הַנּוֹתָר֙ 3:בְּבֵ֣יתְךָ֔ 4:יָבוֹא֙ 5:לְהִשְׁתַּחֲוֺ֣ת 6:ל֔וֹ 7:לַאֲג֥וֹרַת 8:כֶּ֖סֶף 9:וְכִכַּר־ 10:לָ֑חֶם 11:וְאָמַ֗ר 12:סְפָחֵ֥נִי 13:נָ֛א 14:אֶל־ 15:אַחַ֥ת 16:הַכְּהֻנּ֖וֹת 17:לֶאֱכֹ֥ל 18:פַּת־ 19:לָֽחֶם׃
+EN: And everyone left in your house will come and bow down to#0 him for a#0 piece#0 of#0 silver or a#1 morsel of#1 bread#0, pleading, “Please appoint me to#1 some priestly office so that I can eat a#2 piece#1 of#2 bread#1.”’”
+g 0 = And
+g 1 = everyone
+g 2 = left
+g 3 = in your house
+g 4 = will come
+g 5 = and bow down
+g 6 = to#0 him
+g 7 = for a piece
+g 8 = of#0 silver
+g 9 = or a morsel
+g 10 = of#1 bread
+g 11 = pleading
+g 12 = appoint me
+g 13 = Please
+g 14 = to#1
+g 15 = some
+g 16 = priestly office
+g 17 = so that I can eat
+g 18 = a#2 piece
+g 19 = of#2 bread

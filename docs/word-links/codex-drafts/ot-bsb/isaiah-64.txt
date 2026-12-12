@@ -1,0 +1,224 @@
+# Old Testament BSB review: Isaiah 64
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 64:1
+HE: לוּא־קָרַ֤עְתָּ שָׁמַ֙יִם֙ יָרַ֔דְתָּ מִפָּנֶ֖יךָ הָרִ֥ים נָזֹֽלּוּ׃
+TOK: 0:לוּא־ 1:קָרַ֤עְתָּ 2:שָׁמַ֙יִם֙ 3:יָרַ֔דְתָּ 4:מִפָּנֶ֖יךָ 5:הָרִ֥ים 6:נָזֹֽלּוּ׃
+EN: If only You would#0 rend the heavens and come down, so that mountains would#1 quake at Your presence,
+g 0 = If only
+g 1 = You would rend
+g 2 = the heavens
+g 3 = and come down
+g 4 = at Your presence
+g 6 = would#1 quake
+g 5 = mountains
+t so that = supplied purpose frame for the mountain clause
+
+@ 64:2
+HE: כִּקְדֹ֧חַ אֵ֣שׁ הֲמָסִ֗ים מַ֚יִם תִּבְעֶה־אֵ֔שׁ לְהוֹדִ֥יעַ שִׁמְךָ֖ לְצָרֶ֑יךָ מִפָּנֶ֖יךָ גּוֹיִ֥ם יִרְגָּֽזוּ׃
+TOK: 0:כִּקְדֹ֧חַ 1:אֵ֣שׁ 2:הֲמָסִ֗ים 3:מַ֚יִם 4:תִּבְעֶה־ 5:אֵ֔שׁ 6:לְהוֹדִ֥יעַ 7:שִׁמְךָ֖ 8:לְצָרֶ֑יךָ 9:מִפָּנֶ֖יךָ 10:גּוֹיִ֥ם 11:יִרְגָּֽזוּ׃
+EN: as fire kindles the#0 brushwood and causes the#1 water to#0 boil, to#1 make Your#0 name known to#2 Your#1 enemies, so that the#2 nations will tremble at Your#2 presence!
+g 0 = as + kindles
+g 1 = fire
+g 2 = the#0 brushwood
+g 8 = to#2 Your enemies
+g 9 = at Your presence
+g 11 = will tremble
+g 3 = the#1 water
+g 4 = causes + to#0 boil
+g 6 = to#1 make + known
+g 7 = Your#0 name
+g 10 = the#2 nations
+s 5 = English leaves the second mention of fire implicit
+t and = English introduces the second result of the fire
+t so that = English introduces the clause about trembling
+
+@ 64:3
+HE: בַּעֲשׂוֹתְךָ֥ נוֹרָא֖וֹת לֹ֣א נְקַוֶּ֑ה יָרַ֕דְתָּ מִפָּנֶ֖יךָ הָרִ֥ים נָזֹֽלּוּ׃
+TOK: 0:בַּעֲשׂוֹתְךָ֥ 1:נוֹרָא֖וֹת 2:לֹ֣א 3:נְקַוֶּ֑ה 4:יָרַ֕דְתָּ 5:מִפָּנֶ֖יךָ 6:הָרִ֥ים 7:נָזֹֽלּוּ׃
+EN: When You#0 did#0 awesome works that we did#1 not expect, You#1 came down, and the mountains trembled at Your presence.
+g 0 = When You did
+g 1 = awesome works
+g 2 = that we did not
+g 3 = expect
+g 4 = You#1 came down
+g 5 = at Your presence
+g 7 = trembled
+g 6 = the mountains
+t and = English coordinates the mountain clause
+
+@ 64:4
+HE: וּמֵעוֹלָ֥ם לֹא־שָׁמְע֖וּ לֹ֣א הֶאֱזִ֑ינוּ עַ֣יִן לֹֽא־רָאָ֗תָה אֱלֹהִים֙ זוּלָ֣תְךָ֔ יַעֲשֶׂ֖ה לִמְחַכֵּה־לֽוֹ׃
+TOK: 0:וּמֵעוֹלָ֥ם 1:לֹא־ 2:שָׁמְע֖וּ 3:לֹ֣א 4:הֶאֱזִ֑ינוּ 5:עַ֣יִן 6:לֹֽא־ 7:רָאָ֗תָה 8:אֱלֹהִים֙ 9:זוּלָ֣תְךָ֔ 10:יַעֲשֶׂ֖ה 11:לִמְחַכֵּה־ 12:לֽוֹ׃
+EN: From ancient times no#0 one has#0 heard, no#1 ear has#1 perceived, no#2 eye has#2 seen any God besides You, who#0 acts on behalf of those who#1 wait for Him.
+g 0 = From ancient times
+g 1 = no#0
+g 2 = one has heard
+g 3 = no#1
+g 4 = ear has perceived
+g 5 = eye
+g 6 = no#2
+g 7 = has#2 seen
+g 8 = any God
+g 9 = besides You
+g 10 = who#0 acts
+g 11 = on behalf of those who wait
+g 12 = for Him
+
+@ 64:5
+HE: פָּגַ֤עְתָּ אֶת־שָׂשׂ֙ וְעֹ֣שֵׂה צֶ֔דֶק בִּדְרָכֶ֖יךָ יִזְכְּר֑וּךָ הֵן־אַתָּ֤ה קָצַ֙פְתָּ֙ וַֽנֶּחֱטָ֔א בָּהֶ֥ם עוֹלָ֖ם וְנִוָּשֵֽׁעַ׃
+TOK: 0:פָּגַ֤עְתָּ 1:אֶת־ 2:שָׂשׂ֙ 3:וְעֹ֣שֵׂה 4:צֶ֔דֶק 5:בִּדְרָכֶ֖יךָ 6:יִזְכְּר֑וּךָ 7:הֵן־ 8:אַתָּ֤ה 9:קָצַ֙פְתָּ֙ 10:וַֽנֶּחֱטָ֔א 11:בָּהֶ֥ם 12:עוֹלָ֖ם 13:וְנִוָּשֵֽׁעַ׃
+EN: You#0 welcome those who#0 gladly do right, who#1 remember Your ways. Surely You#1 were angry, for we#0 sinned. How can we#1 be saved if we#2 remain in our sins?
+g 0 = You#0 welcome
+g 2 = those who gladly
+g 4 = right
+g 5 = Your ways
+g 6 = who#1 remember
+g 7 = Surely
+g 8 = You#1
+g 9 = were angry
+g 10 = for we sinned
+g 13 = How can we be saved
+g 3 = do
+g 11 = in our sins
+g 12 = remain
+s 1 = object marker without separate English wording
+t if we = supplied conditional subject and frame
+
+@ 64:6
+HE: וַנְּהִ֤י כַטָּמֵא֙ כֻּלָּ֔נוּ וּכְבֶ֥גֶד עִדִּ֖ים כָּל־צִדְקֹתֵ֑ינוּ וַנָּ֤בֶל כֶּֽעָלֶה֙ כֻּלָּ֔נוּ וַעֲוֺנֵ֖נוּ כָּר֥וּחַ יִשָּׂאֻֽנוּ׃
+TOK: 0:וַנְּהִ֤י 1:כַטָּמֵא֙ 2:כֻּלָּ֔נוּ 3:וּכְבֶ֥גֶד 4:עִדִּ֖ים 5:כָּל־ 6:צִדְקֹתֵ֑ינוּ 7:וַנָּ֤בֶל 8:כֶּֽעָלֶה֙ 9:כֻּלָּ֔נוּ 10:וַעֲוֺנֵ֖נוּ 11:כָּר֥וּחַ 12:יִשָּׂאֻֽנוּ׃
+EN: Each of us#0 has become like#0 something unclean, and#0 all#0 our#0 righteous acts are like#1 filthy rags; we all#1 wither like#2 a leaf, and#1 our#1 iniquities carry us#1 away like#3 the wind.
+g 0 = has become
+g 1 = like#0 something unclean
+g 2 = Each of us
+g 3 = and#0 + like#1 + rags
+g 4 = filthy
+g 5 = all#0
+g 6 = our#0 righteous acts
+g 7 = wither
+g 8 = like#2 a leaf
+g 9 = we all
+g 10 = and#1 our iniquities
+g 11 = like#3 the wind
+g 12 = carry us away
+t are = supplied copula in the comparison about righteous acts
+
+@ 64:7
+HE: וְאֵין־קוֹרֵ֣א בְשִׁמְךָ֔ מִתְעוֹרֵ֖ר לְהַחֲזִ֣יק בָּ֑ךְ כִּֽי־הִסְתַּ֤רְתָּ פָנֶ֙יךָ֙ מִמֶּ֔נּוּ וַתְּמוּגֵ֖נוּ בְּיַד־עֲוֺנֵֽנוּ׃
+TOK: 0:וְאֵין־ 1:קוֹרֵ֣א 2:בְשִׁמְךָ֔ 3:מִתְעוֹרֵ֖ר 4:לְהַחֲזִ֣יק 5:בָּ֑ךְ 6:כִּֽי־ 7:הִסְתַּ֤רְתָּ 8:פָנֶ֙יךָ֙ 9:מִמֶּ֔נּוּ 10:וַתְּמוּגֵ֖נוּ 11:בְּיַד־ 12:עֲוֺנֵֽנוּ׃
+EN: No one calls on Your#0 name or strives to take hold of#0 You#0. For You#1 have hidden Your#1 face from us#0 and delivered us#1 into the hand of#1 our iniquity.
+g 0 = No
+g 1 = one calls
+g 2 = on Your name
+g 3 = strives
+g 4 = to take hold
+g 5 = of#0 You
+g 6 = For
+g 7 = You#1 have hidden
+g 8 = Your#1 face
+g 9 = from us
+g 11 = into the hand
+g 12 = of#1 our iniquity
+s 10 = isa-64-7: BSB prints the witnesses' delivered construction
+t or = supplied connective before the second predicate
+t and delivered us = isa-64-7: BSB prints the witnesses' delivered construction
+
+@ 64:8
+HE: וְעַתָּ֥ה יְהוָ֖ה אָבִ֣ינוּ אָ֑תָּה אֲנַ֤חְנוּ הַחֹ֙מֶר֙ וְאַתָּ֣ה יֹצְרֵ֔נוּ וּמַעֲשֵׂ֥ה יָדְךָ֖ כֻּלָּֽנוּ׃
+TOK: 0:וְעַתָּ֥ה 1:יְהוָ֖ה 2:אָבִ֣ינוּ 3:אָ֑תָּה 4:אֲנַ֤חְנוּ 5:הַחֹ֙מֶר֙ 6:וְאַתָּ֣ה 7:יֹצְרֵ֔נוּ 8:וּמַעֲשֵׂ֥ה 9:יָדְךָ֖ 10:כֻּלָּֽנוּ׃
+EN: But now, O LORD, You#0 are#0 our Father; we#0 are#1 the#0 clay, and You#1 are#2 the#1 potter; we#1 are#3 all the#2 work of Your hand.
+g 0 = But now
+g 1 = O LORD
+g 2 = our Father
+g 3 = You#0
+g 4 = we#0
+g 5 = the#0 clay
+g 6 = and You
+g 8 = the#2 work
+g 9 = of Your hand
+g 10 = we#1 + all
+g 7 = the#1 potter
+t are#0 = supplied copula in the father clause
+t are#1 = supplied copula in the clay clause
+t are#2 = supplied copula in the potter clause
+t are#3 = supplied copula in the workmanship clause
+
+@ 64:9
+HE: אַל־תִּקְצֹ֤ף יְהוָה֙ עַד־מְאֹ֔ד וְאַל־לָעַ֖ד תִּזְכֹּ֣ר עָוֺ֑ן הֵ֥ן הַבֶּט־נָ֖א עַמְּךָ֥ כֻלָּֽנוּ׃
+TOK: 0:אַל־ 1:תִּקְצֹ֤ף 2:יְהוָה֙ 3:עַד־ 4:מְאֹ֔ד 5:וְאַל־ 6:לָעַ֖ד 7:תִּזְכֹּ֣ר 8:עָוֺ֑ן 9:הֵ֥ן 10:הַבֶּט־ 11:נָ֖א 12:עַמְּךָ֥ 13:כֻלָּֽנוּ׃
+EN: Do not#0 be angry, O LORD, beyond measure; do not#1 remember our iniquity forever. Oh, look upon us, we#0 pray; we#1 are all Your people!
+g 0 = Do not
+g 1 = be angry
+g 2 = O LORD
+g 3 = beyond
+g 4 = measure
+g 5 = do not
+g 6 = forever
+g 7 = remember
+g 8 = our iniquity
+g 9 = Oh
+g 11 = we#0 pray
+g 12 = Your people
+g 13 = we#1 + all
+g 10 = look
+t upon us = supplied target of the petition
+t are = supplied copula describing the people
+
+@ 64:10
+HE: עָרֵ֥י קָדְשְׁךָ֖ הָי֣וּ מִדְבָּ֑ר צִיּוֹן֙ מִדְבָּ֣ר הָיָ֔תָה יְרוּשָׁלִַ֖ם שְׁמָמָֽה׃
+TOK: 0:עָרֵ֥י 1:קָדְשְׁךָ֖ 2:הָי֣וּ 3:מִדְבָּ֑ר 4:צִיּוֹן֙ 5:מִדְבָּ֣ר 6:הָיָ֔תָה 7:יְרוּשָׁלִַ֖ם 8:שְׁמָמָֽה׃
+EN: Your holy cities have become#0 a#0 wilderness. Zion has become#1 a#1 wasteland and Jerusalem a#2 desolation.
+g 0 = cities
+g 1 = Your holy
+g 2 = have become
+g 3 = a#0 wilderness
+g 4 = Zion
+g 5 = a#1 wasteland
+g 6 = has become
+g 7 = Jerusalem
+g 8 = a#2 desolation
+t and = English introduces the third city description
+
+@ 64:11
+HE: בֵּ֧ית קָדְשֵׁ֣נוּ וְתִפְאַרְתֵּ֗נוּ אֲשֶׁ֤ר הִֽלְל֙וּךָ֙ אֲבֹתֵ֔ינוּ הָיָ֖ה לִשְׂרֵ֣פַת אֵ֑שׁ וְכָל־מַחֲמַדֵּ֖ינוּ הָיָ֥ה לְחָרְבָּֽה׃
+TOK: 0:בֵּ֧ית 1:קָדְשֵׁ֣נוּ 2:וְתִפְאַרְתֵּ֗נוּ 3:אֲשֶׁ֤ר 4:הִֽלְל֙וּךָ֙ 5:אֲבֹתֵ֔ינוּ 6:הָיָ֖ה 7:לִשְׂרֵ֣פַת 8:אֵ֑שׁ 9:וְכָל־ 10:מַחֲמַדֵּ֖ינוּ 11:הָיָ֥ה 12:לְחָרְבָּֽה׃
+EN: Our holy and#0 beautiful temple, where our fathers praised You, has been burned with fire, and#1 all that was dear to us lies in ruins.
+g 0 = temple
+g 1 = Our holy
+g 2 = and#0 beautiful
+g 3 = where
+g 4 = praised You
+g 5 = our fathers
+g 6 = has been
+g 7 = burned
+g 8 = with fire
+g 9 = and#1 all
+g 10 = that was dear to us
+g 11 = lies
+g 12 = in ruins
+
+@ 64:12
+HE: הַעַל־אֵ֥לֶּה תִתְאַפַּ֖ק יְהוָ֑ה תֶּחֱשֶׁ֥ה וּתְעַנֵּ֖נוּ עַד־מְאֹֽד׃
+TOK: 0:הַעַל־ 1:אֵ֥לֶּה 2:תִתְאַפַּ֖ק 3:יְהוָ֑ה 4:תֶּחֱשֶׁ֥ה 5:וּתְעַנֵּ֖נוּ 6:עַד־ 7:מְאֹֽד׃
+EN: After all this, O LORD, will You#0 restrain Yourself? Will You#1 keep silent and afflict us beyond measure?
+g 0 = After
+g 1 = all this
+g 2 = will You restrain Yourself
+g 3 = O LORD
+g 4 = Will You keep silent
+g 5 = and afflict us
+g 6 = beyond
+g 7 = measure

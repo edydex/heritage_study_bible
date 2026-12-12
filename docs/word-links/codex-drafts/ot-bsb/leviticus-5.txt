@@ -1,0 +1,429 @@
+# Old Testament BSB review: Leviticus 5
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 5:1
+HE: וְנֶ֣פֶשׁ כִּֽי־תֶחֱטָ֗א וְשָֽׁמְעָה֙ ק֣וֹל אָלָ֔ה וְה֣וּא עֵ֔ד א֥וֹ רָאָ֖ה א֣וֹ יָדָ֑ע אִם־ל֥וֹא יַגִּ֖יד וְנָשָׂ֥א עֲוֺנֽוֹ׃
+TOK: 0:וְנֶ֣פֶשׁ 1:כִּֽי־ 2:תֶחֱטָ֗א 3:וְשָֽׁמְעָה֙ 4:ק֣וֹל 5:אָלָ֔ה 6:וְה֣וּא 7:עֵ֔ד 8:א֥וֹ 9:רָאָ֖ה 10:א֣וֹ 11:יָדָ֑ע 12:אִם־ 13:ל֥וֹא 14:יַגִּ֖יד 15:וְנָשָׂ֥א 16:עֲוֺנֽוֹ׃
+EN: “If someone sins by failing to testify when he#0 hears a public charge about something he#1 has#0 witnessed, whether he#2 has#1 seen it#0 or learned of it#1, he#3 shall bear the iniquity.
+g 0 = someone
+g 1 = If
+g 2 = sins
+g 3 = when he hears
+g 4 = a public
+g 5 = charge
+g 6 = he#1
+g 7 = has#0 witnessed
+g 8 = whether
+g 9 = he#2 has seen
+g 10 = or
+g 11 = learned of
+g 13 = by failing
+g 14 = to testify
+g 15 = he#3 shall bear
+g 16 = the iniquity
+s 12 = The inner condition is recast as the initial circumstance of failing to testify.
+t about something = Supplied connection between the charge and the witness's knowledge.
+t it#0 = Supplied object referring to what the witness saw.
+t it#1 = Supplied object referring to what the witness learned.
+
+@ 5:2
+HE: א֣וֹ נֶ֗פֶשׁ אֲשֶׁ֣ר תִּגַּע֮ בְּכָל־דָּבָ֣ר טָמֵא֒ אוֹ֩ בְנִבְלַ֨ת חַיָּ֜ה טְמֵאָ֗ה א֚וֹ בְּנִבְלַת֙ בְּהֵמָ֣ה טְמֵאָ֔ה א֕וֹ בְּנִבְלַ֖ת שֶׁ֣רֶץ טָמֵ֑א וְנֶעְלַ֣ם מִמֶּ֔נּוּ וְה֥וּא טָמֵ֖א וְאָשֵֽׁם׃
+TOK: 0:א֣וֹ 1:נֶ֗פֶשׁ 2:אֲשֶׁ֣ר 3:תִּגַּע֮ 4:בְּכָל־ 5:דָּבָ֣ר 6:טָמֵא֒ 7:אוֹ֩ 8:בְנִבְלַ֨ת 9:חַיָּ֜ה 10:טְמֵאָ֗ה 11:א֚וֹ 12:בְּנִבְלַת֙ 13:בְּהֵמָ֣ה 14:טְמֵאָ֔ה 15:א֕וֹ 16:בְּנִבְלַ֖ת 17:שֶׁ֣רֶץ 18:טָמֵ֑א 19:וְנֶעְלַ֣ם 20:מִמֶּ֔נּוּ 21:וְה֥וּא 22:טָמֵ֖א 23:וְאָשֵֽׁם׃
+EN: Or if#0 a person touches anything unclean#0—whether the carcass of#0 any unclean#1 wild animal or#0 livestock or#1 crawling creature—even if#1 he#0 is#0 unaware of#1 it, he#1 is#1 unclean#2 and guilty.
+g 0 = Or
+g 1 = a person
+g 2 = if#0
+g 3 = touches
+g 4 5 = anything
+g 6 = unclean#0
+g 7 = whether
+g 8 = the carcass
+g 9 = of#0 + wild animal
+g 10 = unclean#1
+g 11 = or#0
+g 13 = livestock
+g 15 = or#1
+g 17 = crawling creature
+g 19 = even if he is unaware
+g 20 = of#1 it
+g 21 = he#1
+g 22 = unclean#2
+g 23 = and guilty
+s 12 16 = BSB states “carcass” once for the three categories.
+s 14 18 = BSB states the uncleanness once for the three categories.
+t any = Supplied quantifier governing the categories of carcasses.
+t is#1 = Supplied copula describing the person as unclean.
+
+@ 5:3
+HE: א֣וֹ כִ֤י יִגַּע֙ בְּטֻמְאַ֣ת אָדָ֔ם לְכֹל֙ טֻמְאָת֔וֹ אֲשֶׁ֥ר יִטְמָ֖א בָּ֑הּ וְנֶעְלַ֣ם מִמֶּ֔נּוּ וְה֥וּא יָדַ֖ע וְאָשֵֽׁם׃
+TOK: 0:א֣וֹ 1:כִ֤י 2:יִגַּע֙ 3:בְּטֻמְאַ֣ת 4:אָדָ֔ם 5:לְכֹל֙ 6:טֻמְאָת֔וֹ 7:אֲשֶׁ֥ר 8:יִטְמָ֖א 9:בָּ֑הּ 10:וְנֶעְלַ֣ם 11:מִמֶּ֔נּוּ 12:וְה֥וּא 13:יָדַ֖ע 14:וְאָשֵֽׁם׃
+EN: Or if#0 he#0 touches human uncleanness—anything by which one becomes unclean—even if#1 he#1 is#0 unaware of it#0, when he#2 realizes it#1, he#3 is#1 guilty.
+g 0 = Or
+g 1 = if#0
+g 2 = he#0 touches
+g 3 = uncleanness
+g 4 = human
+g 5 = anything
+g 7 = which
+g 8 = one becomes unclean
+g 9 = by
+g 10 = even if he is unaware
+g 11 = of it
+g 12 = when he
+g 13 = realizes
+g 14 = he#3 is guilty
+s 6 = BSB states the general category of uncleanness before its distributive explanation.
+t it#1 = Supplied object of “realizes”.
+
+@ 5:4
+HE: א֣וֹ נֶ֡פֶשׁ כִּ֣י תִשָּׁבַע֩ לְבַטֵּ֨א בִשְׂפָתַ֜יִם לְהָרַ֣ע׀ א֣וֹ לְהֵיטִ֗יב לְ֠כֹל אֲשֶׁ֨ר יְבַטֵּ֧א הָאָדָ֛ם בִּשְׁבֻעָ֖ה וְנֶעְלַ֣ם מִמֶּ֑נּוּ וְהוּא־יָדַ֥ע וְאָשֵׁ֖ם לְאַחַ֥ת מֵאֵֽלֶּה׃
+TOK: 0:א֣וֹ 1:נֶ֡פֶשׁ 2:כִּ֣י 3:תִשָּׁבַע֩ 4:לְבַטֵּ֨א 5:בִשְׂפָתַ֜יִם 6:לְהָרַ֣ע׀ 7:א֣וֹ 8:לְהֵיטִ֗יב 9:לְ֠כֹל 10:אֲשֶׁ֨ר 11:יְבַטֵּ֧א 12:הָאָדָ֛ם 13:בִּשְׁבֻעָ֖ה 14:וְנֶעְלַ֣ם 15:מִמֶּ֑נּוּ 16:וְהוּא־ 17:יָדַ֥ע 18:וְאָשֵׁ֖ם 19:לְאַחַ֥ת 20:מֵאֵֽלֶּה׃
+EN: Or if#0 someone swears thoughtlessly with his lips to do anything good or evil—in#0 whatever matter#0 a man may rashly pronounce an oath—even if#1 he#0 is#0 unaware of it#0, when he#1 realizes it#1, he#2 is#1 guilty in#1 the matter#1.
+g 0 = Or
+g 1 = someone
+g 2 = if#0
+g 3 = swears
+g 4 = thoughtlessly
+g 5 = with + lips
+g 6 = evil
+g 7 = or
+g 8 = to do anything good
+g 9 10 = in#0 whatever matter
+g 11 = may rashly pronounce
+g 12 = a man
+g 13 = an oath
+g 14 = even if he is unaware
+g 15 = of it
+g 16 = when he
+g 17 = realizes
+g 18 = he#2 is guilty
+g 19 20 = in#1 the matter
+t his = Supplied possessive for the lips of the person swearing the oath.
+t it#1 = Supplied object of “realizes”.
+
+@ 5:5
+HE: וְהָיָ֥ה כִֽי־יֶאְשַׁ֖ם לְאַחַ֣ת מֵאֵ֑לֶּה וְהִ֨תְוַדָּ֔ה אֲשֶׁ֥ר חָטָ֖א עָלֶֽיהָ׃
+TOK: 0:וְהָיָ֥ה 1:כִֽי־ 2:יֶאְשַׁ֖ם 3:לְאַחַ֣ת 4:מֵאֵ֑לֶּה 5:וְהִ֨תְוַדָּ֔ה 6:אֲשֶׁ֥ר 7:חָטָ֖א 8:עָלֶֽיהָ׃
+EN: If someone incurs guilt in one of these ways, he#0 must confess the sin he#1 has committed,
+g 1 = If
+g 2 = someone incurs guilt
+g 3 = in one
+g 4 = of these ways
+g 5 = he#0 must confess
+g 7 = he#1 has committed
+s 0 = The opening verb of occurrence is implicit in the condition.
+s 6 = The relative is implicit in “the sin he has committed”.
+s 8 = “In it” is implicit in identifying the sin committed.
+t the sin = Supplied noun specifying what the person must confess.
+
+@ 5:6
+HE: וְהֵבִ֣יא אֶת־אֲשָׁמ֣וֹ לַיהוָ֡ה עַ֣ל חַטָּאתוֹ֩ אֲשֶׁ֨ר חָטָ֜א נְקֵבָ֨ה מִן־הַצֹּ֥אן כִּשְׂבָּ֛ה אֽוֹ־שְׂעִירַ֥ת עִזִּ֖ים לְחַטָּ֑את וְכִפֶּ֥ר עָלָ֛יו הַכֹּהֵ֖ן מֵחַטָּאתֽוֹ׃
+TOK: 0:וְהֵבִ֣יא 1:אֶת־ 2:אֲשָׁמ֣וֹ 3:לַיהוָ֡ה 4:עַ֣ל 5:חַטָּאתוֹ֩ 6:אֲשֶׁ֨ר 7:חָטָ֜א 8:נְקֵבָ֨ה 9:מִן־ 10:הַצֹּ֥אן 11:כִּשְׂבָּ֛ה 12:אֽוֹ־ 13:שְׂעִירַ֥ת 14:עִזִּ֖ים 15:לְחַטָּ֑את 16:וְכִפֶּ֥ר 17:עָלָ֛יו 18:הַכֹּהֵ֖ן 19:מֵחַטָּאתֽוֹ׃
+EN: and he#0 must bring his#0 guilt offering#0 to the#0 LORD for#0 the#1 sin#0 he#1 has committed: a#0 female lamb or goat from the#2 flock as a#1 sin#1 offering#1. And the#3 priest will make atonement for#1 him concerning his#1 sin#2.
+g 0 = and he must bring
+g 2 = his#0 guilt offering
+g 3 = to the LORD
+g 4 = for#0
+g 5 = the#1 sin
+g 7 = he#1 has committed
+g 8 = a#0 female
+g 9 = from
+g 10 = the#2 flock
+g 11 = lamb
+g 12 = or
+g 13 14 = goat
+g 15 = as a sin offering
+g 16 = And + will make atonement
+g 17 = for#1 him
+g 18 = the#3 priest
+g 19 = concerning his sin
+s 1 = The object marker has no English counterpart.
+s 6 = The relative is implicit in “the sin he has committed”.
+
+@ 5:7
+HE: וְאִם־לֹ֨א תַגִּ֣יע יָדוֹ֮ דֵּ֣י שֶׂה֒ וְהֵבִ֨יא אֶת־אֲשָׁמ֜וֹ אֲשֶׁ֣ר חָטָ֗א שְׁתֵּ֥י תֹרִ֛ים אֽוֹ־שְׁנֵ֥י בְנֵֽי־יוֹנָ֖ה לַֽיהוָ֑ה אֶחָ֥ד לְחַטָּ֖את וְאֶחָ֥ד לְעֹלָֽה׃
+TOK: 0:וְאִם־ 1:לֹ֨א 2:תַגִּ֣יע 3:יָדוֹ֮ 4:דֵּ֣י 5:שֶׂה֒ 6:וְהֵבִ֨יא 7:אֶת־ 8:אֲשָׁמ֜וֹ 9:אֲשֶׁ֣ר 10:חָטָ֗א 11:שְׁתֵּ֥י 12:תֹרִ֛ים 13:אֽוֹ־ 14:שְׁנֵ֥י 15:בְנֵֽי־ 16:יוֹנָ֖ה 17:לַֽיהוָ֑ה 18:אֶחָ֥ד 19:לְחַטָּ֖את 20:וְאֶחָ֥ד 21:לְעֹלָֽה׃
+EN: If, however, he#0 cannot afford a#0 lamb, he#1 may bring to the#0 LORD as#0 restitution for his sin#0 two#0 turtledoves or two#1 young pigeons—one as#1 a#1 sin#1 offering#0 and the#1 other as#2 a#2 burnt offering#1.
+g 0 = If, however
+g 1 = cannot
+g 2 3 4 = he#0 + afford
+g 5 = a#0 lamb
+g 6 = he#1 may bring
+g 8 = as#0 restitution
+g 10 = for his sin
+g 11 = two#0
+g 12 = turtledoves
+g 13 = or
+g 14 = two#1
+g 15 16 = young pigeons
+g 17 = to the LORD
+g 18 = one
+g 19 = as#1 a sin offering
+g 20 = and the other
+g 21 = as#2 a burnt offering
+s 7 = The object marker has no English counterpart.
+s 9 = The relative is implicit in “for his sin”.
+
+@ 5:8
+HE: וְהֵבִ֤יא אֹתָם֙ אֶל־הַכֹּהֵ֔ן וְהִקְרִ֛יב אֶת־אֲשֶׁ֥ר לַחַטָּ֖את רִאשׁוֹנָ֑ה וּמָלַ֧ק אֶת־רֹאשׁ֛וֹ מִמּ֥וּל עָרְפּ֖וֹ וְלֹ֥א יַבְדִּֽיל׃
+TOK: 0:וְהֵבִ֤יא 1:אֹתָם֙ 2:אֶל־ 3:הַכֹּהֵ֔ן 4:וְהִקְרִ֛יב 5:אֶת־ 6:אֲשֶׁ֥ר 7:לַחַטָּ֖את 8:רִאשׁוֹנָ֑ה 9:וּמָלַ֧ק 10:אֶת־ 11:רֹאשׁ֛וֹ 12:מִמּ֥וּל 13:עָרְפּ֖וֹ 14:וְלֹ֥א 15:יַבְדִּֽיל׃
+EN: He#0 is#0 to#0 bring them to#1 the#0 priest, who shall first present the#1 one for the#2 sin offering. He#1 is#1 to#2 twist its#0 head at the#3 front of its#1 neck without severing it;
+g 0 = He#0 is to bring
+g 1 = them
+g 2 = to#1
+g 3 = the#0 priest
+g 4 = who shall + present
+g 6 = the#1 one
+g 7 = for the sin offering
+g 8 = first
+g 9 = He#1 is to twist
+g 11 = its#0 head
+g 12 = at the front
+g 13 = of its neck
+g 14 = without
+g 15 = severing
+s 5 10 = The object markers have no English counterpart.
+t it = Supplied object of “severing”, referring to the bird.
+
+@ 5:9
+HE: וְהִזָּ֞ה מִדַּ֤ם הַחַטָּאת֙ עַל־קִ֣יר הַמִּזְבֵּ֔חַ וְהַנִּשְׁאָ֣ר בַּדָּ֔ם יִמָּצֵ֖ה אֶל־יְס֣וֹד הַמִּזְבֵּ֑חַ חַטָּ֖את הֽוּא׃
+TOK: 0:וְהִזָּ֞ה 1:מִדַּ֤ם 2:הַחַטָּאת֙ 3:עַל־ 4:קִ֣יר 5:הַמִּזְבֵּ֔חַ 6:וְהַנִּשְׁאָ֣ר 7:בַּדָּ֔ם 8:יִמָּצֵ֖ה 9:אֶל־ 10:יְס֣וֹד 11:הַמִּזְבֵּ֑חַ 12:חַטָּ֖את 13:הֽוּא׃
+EN: then he is#0 to sprinkle some of#0 the#0 blood#0 of#1 the#1 sin#0 offering#0 on the#2 side of#2 the#3 altar#0, while the#4 rest of#3 the#5 blood#1 is#1 drained out at the#6 base of#4 the#7 altar#1. It is#2 a sin#1 offering#1.
+g 0 = then he is to sprinkle
+g 1 = some of the blood
+g 2 = of#1 the sin offering
+g 3 = on
+g 4 = the#2 side
+g 5 = of#2 the altar
+g 6 = while the rest
+g 7 = of#3 the blood
+g 8 = is#1 drained out
+g 9 = at
+g 10 = the#6 base
+g 11 = of#4 the altar
+g 12 = a sin offering
+g 13 = It
+t is#2 = Supplied copula identifying the kind of offering.
+
+@ 5:10
+HE: וְאֶת־הַשֵּׁנִ֛י יַעֲשֶׂ֥ה עֹלָ֖ה כַּמִּשְׁפָּ֑ט וְכִפֶּ֨ר עָלָ֧יו הַכֹּהֵ֛ן מֵחַטָּאת֥וֹ אֲשֶׁר־חָטָ֖א וְנִסְלַ֥ח לֽוֹ׃
+TOK: 0:וְאֶת־ 1:הַשֵּׁנִ֛י 2:יַעֲשֶׂ֥ה 3:עֹלָ֖ה 4:כַּמִּשְׁפָּ֑ט 5:וְכִפֶּ֨ר 6:עָלָ֧יו 7:הַכֹּהֵ֛ן 8:מֵחַטָּאת֥וֹ 9:אֲשֶׁר־ 10:חָטָ֖א 11:וְנִסְלַ֥ח 12:לֽוֹ׃
+EN: And the#0 priest#0 must prepare the#1 second bird as a burnt offering according to the#2 ordinance. In this way the#3 priest#1 will#0 make atonement for#0 him for#1 the#4 sin he#0 has committed, and he#1 will#1 be forgiven.
+g 0 = And
+g 1 = the#1 second
+g 2 = must prepare
+g 3 = as a burnt offering
+g 4 = according to the ordinance
+g 5 = In this way + will#0 make atonement
+g 6 = for#0 him
+g 7 = the#3 priest
+g 8 = for#1 the sin
+g 10 = he#0 has committed
+g 11 = and he will be forgiven
+s 9 = The relative is implicit in “the sin he has committed”.
+s 12 = The beneficiary of the Hebrew passive is expressed as its English subject “he”.
+t the#0 priest = Supplied subject of “must prepare”.
+t bird = Supplied noun identifying the second animal.
+
+@ 5:11
+HE: וְאִם־לֹא֩ תַשִּׂ֨יג יָד֜וֹ לִשְׁתֵּ֣י תֹרִ֗ים אוֹ֮ לִשְׁנֵ֣י בְנֵי־יוֹנָה֒ וְהֵבִ֨יא אֶת־קָרְבָּנ֜וֹ אֲשֶׁ֣ר חָטָ֗א עֲשִׂירִ֧ת הָאֵפָ֛ה סֹ֖לֶת לְחַטָּ֑את לֹא־יָשִׂ֨ים עָלֶ֜יהָ שֶׁ֗מֶן וְלֹא־יִתֵּ֤ן עָלֶ֙יהָ֙ לְבֹנָ֔ה כִּ֥י חַטָּ֖את הִֽיא׃
+TOK: 0:וְאִם־ 1:לֹא֩ 2:תַשִּׂ֨יג 3:יָד֜וֹ 4:לִשְׁתֵּ֣י 5:תֹרִ֗ים 6:אוֹ֮ 7:לִשְׁנֵ֣י 8:בְנֵי־ 9:יוֹנָה֒ 10:וְהֵבִ֨יא 11:אֶת־ 12:קָרְבָּנ֜וֹ 13:אֲשֶׁ֣ר 14:חָטָ֗א 15:עֲשִׂירִ֧ת 16:הָאֵפָ֛ה 17:סֹ֖לֶת 18:לְחַטָּ֑את 19:לֹא־ 20:יָשִׂ֨ים 21:עָלֶ֜יהָ 22:שֶׁ֗מֶן 23:וְלֹא־ 24:יִתֵּ֤ן 25:עָלֶ֙יהָ֙ 26:לְבֹנָ֔ה 27:כִּ֥י 28:חַטָּ֖את 29:הִֽיא׃
+EN: But if he#0 cannot afford two#0 turtledoves or#0 two#1 young pigeons, he#1 may bring a#0 tenth of#0 an ephah of#1 fine flour as a#1 sin#0 offering#0. He must not put olive oil or#1 frankincense on it#0, because it#1 is a#2 sin#1 offering#1.
+g 0 = But if
+g 1 = cannot
+g 2 3 = he#0 + afford
+g 4 = two#0
+g 5 = turtledoves
+g 6 = or#0
+g 7 = two#1
+g 8 9 = young pigeons
+g 10 = he#1 may bring
+g 15 = a#0 tenth
+g 16 = of#0 an ephah
+g 17 = of#1 fine flour
+g 18 = as a sin offering
+g 19 = not
+g 20 = He must + put
+g 21 = on it
+g 22 = olive oil
+g 23 = or#1
+g 26 = frankincense
+g 27 = because
+g 28 = a#2 sin offering
+g 29 = it#1
+s 11 = The object marker has no English counterpart.
+s 12 13 14 = The Hebrew reference to the offering and its occasion is implicit in the BSB's specification of the sin offering.
+s 24 25 = Repeated “put on it” is expressed once for both prohibited ingredients.
+t is = Supplied copula identifying the kind of offering.
+
+@ 5:12
+HE: וֶהֱבִיאָהּ֮ אֶל־הַכֹּהֵן֒ וְקָמַ֣ץ הַכֹּהֵ֣ן׀ מִ֠מֶּנָּה מְל֨וֹא קֻמְצ֜וֹ אֶת־אַזְכָּרָתָה֙ וְהִקְטִ֣יר הַמִּזְבֵּ֔חָה עַ֖ל אִשֵּׁ֣י יְהוָ֑ה חַטָּ֖את הִֽוא׃
+TOK: 0:וֶהֱבִיאָהּ֮ 1:אֶל־ 2:הַכֹּהֵן֒ 3:וְקָמַ֣ץ 4:הַכֹּהֵ֣ן׀ 5:מִ֠מֶּנָּה 6:מְל֨וֹא 7:קֻמְצ֜וֹ 8:אֶת־ 9:אַזְכָּרָתָה֙ 10:וְהִקְטִ֣יר 11:הַמִּזְבֵּ֔חָה 12:עַ֖ל 13:אִשֵּׁ֣י 14:יְהוָ֑ה 15:חַטָּ֖את 16:הִֽוא׃
+EN: He is#0 to#0 bring it#0 to#1 the#0 priest, who shall take a#0 handful from it#1 as a#1 memorial portion and burn it#2 on the#1 altar atop the#2 offerings made by fire to#2 the#3 LORD; it#3 is#1 a#2 sin offering.
+g 0 = He is to bring it
+g 1 = to#1
+g 2 = the#0 priest
+g 3 = shall take
+g 4 = who
+g 5 = from it
+g 6 7 = a#0 handful
+g 9 = as a memorial portion
+g 10 = and burn
+g 11 = on the altar
+g 12 = atop
+g 13 = the#2 offerings made by fire
+g 14 = to#2 the LORD
+g 15 = a#2 sin offering
+g 16 = it#3
+s 8 = The object marker has no English counterpart.
+t it#2 = Supplied object of “burn”, referring to the memorial portion.
+t is#1 = Supplied copula identifying the kind of offering.
+
+@ 5:13
+HE: וְכִפֶּר֩ עָלָ֨יו הַכֹּהֵ֜ן עַל־חַטָּאת֧וֹ אֲשֶׁר־חָטָ֛א מֵֽאַחַ֥ת מֵאֵ֖לֶּה וְנִסְלַ֣ח ל֑וֹ וְהָיְתָ֥ה לַכֹּהֵ֖ן כַּמִּנְחָֽה׃
+TOK: 0:וְכִפֶּר֩ 1:עָלָ֨יו 2:הַכֹּהֵ֜ן 3:עַל־ 4:חַטָּאת֧וֹ 5:אֲשֶׁר־ 6:חָטָ֛א 7:מֵֽאַחַ֥ת 8:מֵאֵ֖לֶּה 9:וְנִסְלַ֣ח 10:ל֑וֹ 11:וְהָיְתָ֥ה 12:לַכֹּהֵ֖ן 13:כַּמִּנְחָֽה׃
+EN: In this way the#0 priest#0 will#0 make atonement for#0 him for#1 any of these sins he#0 has committed, and he#1 will#1 be forgiven. The remainder will#2 belong to the#1 priest#1, like the#2 grain offering.”
+g 0 = In this way + will#0 make atonement
+g 1 = for#0 him
+g 2 = the#0 priest
+g 3 = for#1
+g 4 = sins
+g 6 = he#0 has committed
+g 7 = any
+g 8 = of these
+g 9 = and he will be forgiven
+g 11 = will#2 belong
+g 12 = to the priest
+g 13 = like the grain offering
+s 5 = The relative is implicit in “these sins he has committed”.
+s 10 = The beneficiary of the Hebrew passive is expressed as its English subject “he”.
+t The remainder = Supplied subject specifying the portion after the memorial portion is burned.
+
+@ 5:14
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = The speech formula is implicit in the opening of the quotation.
+
+@ 5:15
+HE: נֶ֚פֶשׁ כִּֽי־תִמְעֹ֣ל מַ֔עַל וְחָֽטְאָה֙ בִּשְׁגָגָ֔ה מִקָּדְשֵׁ֖י יְהוָ֑ה וְהֵבִיא֩ אֶת־אֲשָׁמ֨וֹ לַֽיהוָ֜ה אַ֧יִל תָּמִ֣ים מִן־הַצֹּ֗אן בְּעֶרְכְּךָ֛ כֶּֽסֶף־שְׁקָלִ֥ים בְּשֶֽׁקֶל־הַקֹּ֖דֶשׁ לְאָשָֽׁם׃
+TOK: 0:נֶ֚פֶשׁ 1:כִּֽי־ 2:תִמְעֹ֣ל 3:מַ֔עַל 4:וְחָֽטְאָה֙ 5:בִּשְׁגָגָ֔ה 6:מִקָּדְשֵׁ֖י 7:יְהוָ֑ה 8:וְהֵבִיא֩ 9:אֶת־ 10:אֲשָׁמ֨וֹ 11:לַֽיהוָ֜ה 12:אַ֧יִל 13:תָּמִ֣ים 14:מִן־ 15:הַצֹּ֗אן 16:בְּעֶרְכְּךָ֛ 17:כֶּֽסֶף־ 18:שְׁקָלִ֥ים 19:בְּשֶֽׁקֶל־ 20:הַקֹּ֖דֶשׁ 21:לְאָשָֽׁם׃
+EN: “If someone acts unfaithfully and sins unintentionally against any of#0 the#0 LORD’s holy things, he must bring his guilt#0 offering#0 to#0 the#1 LORD: an unblemished ram from the#2 flock, of#1 proper value in silver shekels according to#1 the#3 sanctuary shekel; it is a guilt#1 offering#1.
+g 0 = someone
+g 1 = If
+g 2 = acts
+g 3 = unfaithfully
+g 4 = and sins
+g 5 = unintentionally
+g 6 = against + of#0 + holy things
+g 7 = the#0 LORD’s
+g 8 = he must bring
+g 10 = his guilt offering
+g 11 = to#0 the LORD
+g 12 = ram
+g 13 = an unblemished
+g 14 = from
+g 15 = the#2 flock
+g 16 = of#1 proper value
+g 17 = in silver
+g 18 = shekels
+g 19 = according to + shekel
+g 20 = the#3 sanctuary
+g 21 = a guilt offering
+s 9 = The object marker has no English counterpart.
+t any = Supplied distributive in the description of the holy things.
+t it is = Supplied pronoun and copula identifying the kind of offering.
+
+@ 5:16
+HE: וְאֵ֣ת אֲשֶׁר֩ חָטָ֨א מִן־הַקֹּ֜דֶשׁ יְשַׁלֵּ֗ם וְאֶת־חֲמִֽישִׁתוֹ֙ יוֹסֵ֣ף עָלָ֔יו וְנָתַ֥ן אֹת֖וֹ לַכֹּהֵ֑ן וְהַכֹּהֵ֗ן יְכַפֵּ֥ר עָלָ֛יו בְּאֵ֥יל הָאָשָׁ֖ם וְנִסְלַ֥ח לֽוֹ׃
+TOK: 0:וְאֵ֣ת 1:אֲשֶׁר֩ 2:חָטָ֨א 3:מִן־ 4:הַקֹּ֜דֶשׁ 5:יְשַׁלֵּ֗ם 6:וְאֶת־ 7:חֲמִֽישִׁתוֹ֙ 8:יוֹסֵ֣ף 9:עָלָ֔יו 10:וְנָתַ֥ן 11:אֹת֖וֹ 12:לַכֹּהֵ֑ן 13:וְהַכֹּהֵ֗ן 14:יְכַפֵּ֥ר 15:עָלָ֛יו 16:בְּאֵ֥יל 17:הָאָשָׁ֖ם 18:וְנִסְלַ֥ח 19:לֽוֹ׃
+EN: Regarding any holy thing he#0 has harmed, he#1 must make#0 restitution by adding a#0 fifth of its value to#0 it#0 and#0 giving it#1 to#1 the#0 priest, who will#0 make#1 atonement on his behalf with the#1 ram as a#1 guilt offering, and#1 he#2 will#1 be forgiven.
+g 2 = he#0 has harmed
+g 3 = Regarding
+g 4 = holy thing
+g 5 = he#1 must make restitution
+g 7 = a#0 fifth of its value
+g 8 = by adding
+g 9 = to#0 it
+g 10 = and#0 giving
+g 11 = it#1
+g 12 = to#1 the priest
+g 13 = who
+g 14 = will#0 make atonement
+g 15 = on his behalf
+g 16 = with the ram
+g 17 = as a guilt offering
+g 18 = and#1 he will be forgiven
+s 0 6 = The object markers have no independent English counterpart.
+s 1 = The relative is implicit in “any holy thing he has harmed”.
+s 19 = The beneficiary of the Hebrew passive is expressed as its English subject “he”.
+t any = Supplied distributive in the description of the holy thing.
+
+@ 5:17
+HE: וְאִם־נֶ֙פֶשׁ֙ כִּ֣י תֶֽחֱטָ֔א וְעָֽשְׂתָ֗ה אַחַת֙ מִכָּל־מִצְוֺ֣ת יְהוָ֔ה אֲשֶׁ֖ר לֹ֣א תֵעָשֶׂ֑ינָה וְלֹֽא־יָדַ֥ע וְאָשֵׁ֖ם וְנָשָׂ֥א עֲוֺנֽוֹ׃
+TOK: 0:וְאִם־ 1:נֶ֙פֶשׁ֙ 2:כִּ֣י 3:תֶֽחֱטָ֔א 4:וְעָֽשְׂתָ֗ה 5:אַחַת֙ 6:מִכָּל־ 7:מִצְוֺ֣ת 8:יְהוָ֔ה 9:אֲשֶׁ֖ר 10:לֹ֣א 11:תֵעָשֶׂ֑ינָה 12:וְלֹֽא־ 13:יָדַ֥ע 14:וְאָשֵׁ֖ם 15:וְנָשָׂ֥א 16:עֲוֺנֽוֹ׃
+EN: If someone sins and#0 violates any of the LORD’s commandments even though he#0 was unaware, he#1 is guilty and#1 shall bear his punishment.
+g 0 = If
+g 1 = someone
+g 3 = sins
+g 4 = and#0 violates
+g 5 = any
+g 6 = of
+g 7 = commandments
+g 8 = the LORD’s
+g 12 13 = even though he was unaware
+g 14 = he#1 is guilty
+g 15 = and#1 shall bear
+g 16 = his punishment
+s 2 = The additional conditional marker is implicit in the opening condition.
+s 9 10 11 = “That are not to be done” is implicit in the BSB's verb “violates”.
+
+@ 5:18
+HE: וְ֠הֵבִיא אַ֣יִל תָּמִ֧ים מִן־הַצֹּ֛אן בְּעֶרְכְּךָ֥ לְאָשָׁ֖ם אֶל־הַכֹּהֵ֑ן וְכִפֶּר֩ עָלָ֨יו הַכֹּהֵ֜ן עַ֣ל שִׁגְגָת֧וֹ אֲשֶׁר־שָׁגָ֛ג וְה֥וּא לֹֽא־יָדַ֖ע וְנִסְלַ֥ח לֽוֹ׃
+TOK: 0:וְ֠הֵבִיא 1:אַ֣יִל 2:תָּמִ֧ים 3:מִן־ 4:הַצֹּ֛אן 5:בְּעֶרְכְּךָ֥ 6:לְאָשָׁ֖ם 7:אֶל־ 8:הַכֹּהֵ֑ן 9:וְכִפֶּר֩ 10:עָלָ֨יו 11:הַכֹּהֵ֜ן 12:עַ֣ל 13:שִׁגְגָת֧וֹ 14:אֲשֶׁר־ 15:שָׁגָ֛ג 16:וְה֥וּא 17:לֹֽא־ 18:יָדַ֖ע 19:וְנִסְלַ֥ח 20:לֽוֹ׃
+EN: He is to#0 bring to#1 the#0 priest#0 an unblemished ram of proper value from the#1 flock as a guilt offering. Then the#2 priest#1 will#0 make atonement on his behalf for the#3 wrong he#0 has committed in ignorance, and he#1 will#1 be forgiven.
+g 0 = He is to bring
+g 1 = ram
+g 2 = an unblemished
+g 3 = from
+g 4 = the#1 flock
+g 5 = of proper value
+g 6 = as a guilt offering
+g 7 = to#1
+g 8 = the#0 priest
+g 9 = Then + will#0 make atonement
+g 10 = on his behalf
+g 11 = the#2 priest
+g 12 = for
+g 13 = the#3 wrong
+g 15 = he#0 has committed
+g 16 17 18 = in ignorance
+g 19 = and he will be forgiven
+s 14 = The relative is implicit in “the wrong he has committed”.
+s 20 = The beneficiary of the Hebrew passive is expressed as its English subject “he”.
+
+@ 5:19
+HE: אָשָׁ֖ם ה֑וּא אָשֹׁ֥ם אָשַׁ֖ם לַיהוָֽה׃
+TOK: 0:אָשָׁ֖ם 1:ה֑וּא 2:אָשֹׁ֥ם 3:אָשַׁ֖ם 4:לַיהוָֽה׃
+EN: It is a guilt offering; he was certainly guilty before the LORD.”
+g 0 = a guilt offering
+g 1 = It
+g 2 3 = he was certainly guilty
+g 4 = before the LORD
+t is = Supplied copula identifying the kind of offering.

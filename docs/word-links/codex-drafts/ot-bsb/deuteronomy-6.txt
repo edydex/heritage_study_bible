@@ -1,0 +1,473 @@
+# Old Testament BSB review: Deuteronomy 6
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 6:1
+HE: וְזֹ֣את הַמִּצְוָ֗ה הַֽחֻקִּים֙ וְהַמִּשְׁפָּטִ֔ים אֲשֶׁ֥ר צִוָּ֛ה יְהוָ֥ה אֱלֹהֵיכֶ֖ם לְלַמֵּ֣ד אֶתְכֶ֑ם לַעֲשׂ֣וֹת בָּאָ֔רֶץ אֲשֶׁ֥ר אַתֶּ֛ם עֹבְרִ֥ים שָׁ֖מָּה לְרִשְׁתָּֽהּ׃
+TOK: 0:וְזֹ֣את 1:הַמִּצְוָ֗ה 2:הַֽחֻקִּים֙ 3:וְהַמִּשְׁפָּטִ֔ים 4:אֲשֶׁ֥ר 5:צִוָּ֛ה 6:יְהוָ֥ה 7:אֱלֹהֵיכֶ֖ם 8:לְלַמֵּ֣ד 9:אֶתְכֶ֑ם 10:לַעֲשׂ֣וֹת 11:בָּאָ֔רֶץ 12:אֲשֶׁ֥ר 13:אַתֶּ֛ם 14:עֹבְרִ֥ים 15:שָׁ֖מָּה 16:לְרִשְׁתָּֽהּ׃
+EN: These are#0 the#0 commandments and#0 statutes and#1 ordinances that#0 the#1 LORD your God has instructed me to#0 teach you#0 to#1 follow in the#2 land that#1 you#1 are#1 about to#2 enter and#2 possess,
+g 0 = These
+g 1 = the#0 commandments
+g 2 = statutes
+g 3 = and#1 ordinances
+g 4 = that#0
+g 5 = has instructed
+g 6 = the#1 LORD
+g 7 = your God
+g 8 = to#0 teach
+g 9 = you#0
+g 10 = to#1 follow
+g 11 = in the land
+g 12 = that#1
+g 13 = you#1
+g 14 = are#1 about to enter
+s 15 = Direction “there” is implicit in the direct-object construction “enter.”
+g 16 = possess
+t are#0 = Copula supplied before the enumerated predicates.
+t and#0 = English supplies a conjunction between the first two nouns.
+t me = Moses is the implied recipient of the instruction to teach.
+t and#2 = English coordinates the act of entering with the possession infinitive.
+
+@ 6:2
+HE: לְמַ֨עַן תִּירָ֜א אֶת־יְהוָ֣ה אֱלֹהֶ֗יךָ לִ֠שְׁמֹר אֶת־כָּל־חֻקֹּתָ֣יו וּמִצְוֺתָיו֮ אֲשֶׁ֣ר אָנֹכִ֣י מְצַוֶּךָ֒ אַתָּה֙ וּבִנְךָ֣ וּבֶן־בִּנְךָ֔ כֹּ֖ל יְמֵ֣י חַיֶּ֑יךָ וּלְמַ֖עַן יַאֲרִכֻ֥ן יָמֶֽיךָ׃
+TOK: 0:לְמַ֨עַן 1:תִּירָ֜א 2:אֶת־ 3:יְהוָ֣ה 4:אֱלֹהֶ֗יךָ 5:לִ֠שְׁמֹר 6:אֶת־ 7:כָּל־ 8:חֻקֹּתָ֣יו 9:וּמִצְוֺתָיו֮ 10:אֲשֶׁ֣ר 11:אָנֹכִ֣י 12:מְצַוֶּךָ֒ 13:אַתָּה֙ 14:וּבִנְךָ֣ 15:וּבֶן־ 16:בִּנְךָ֔ 17:כֹּ֖ל 18:יְמֵ֣י 19:חַיֶּ֑יךָ 20:וּלְמַ֖עַן 21:יַאֲרִכֻ֥ן 22:יָמֶֽיךָ׃
+EN: so#0 that#0 you#0 and#0 your#0 children and#1 grandchildren may#0 fear the#0 LORD your#1 God all#0 the#1 days#0 of your#2 lives by keeping all#1 His statutes and#2 commandments that#1 I give you#1, and#3 so#1 that#2 your#3 days#1 may#1 be prolonged.
+g 0 = so#0 that
+g 1 = may#0 fear
+s 2 6 = Direct-object markers have no English word.
+g 3 = the#0 LORD
+g 4 = your#1 God
+g 5 = by keeping
+g 7 = all#1
+g 8 = His statutes
+g 9 = and#2 commandments
+g 10 = that#1
+g 11 = I
+g 12 = give you
+g 13 = you#0
+g 14 = and#0 your children
+g 15 16 = and#1 grandchildren
+g 17 = all#0
+g 18 = the#1 days
+g 19 = of your lives
+g 20 = and#3 so that
+g 21 = may#1 be prolonged
+g 22 = your#3 days
+
+@ 6:3
+HE: וְשָׁמַעְתָּ֤ יִשְׂרָאֵל֙ וְשָׁמַרְתָּ֣ לַעֲשׂ֔וֹת אֲשֶׁר֙ יִיטַ֣ב לְךָ֔ וַאֲשֶׁ֥ר תִּרְבּ֖וּן מְאֹ֑ד כַּאֲשֶׁר֩ דִּבֶּ֨ר יְהוָ֜ה אֱלֹהֵ֤י אֲבֹתֶיךָ֙ לָ֔ךְ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃
+TOK: 0:וְשָׁמַעְתָּ֤ 1:יִשְׂרָאֵל֙ 2:וְשָׁמַרְתָּ֣ 3:לַעֲשׂ֔וֹת 4:אֲשֶׁר֙ 5:יִיטַ֣ב 6:לְךָ֔ 7:וַאֲשֶׁ֥ר 8:תִּרְבּ֖וּן 9:מְאֹ֑ד 10:כַּאֲשֶׁר֩ 11:דִּבֶּ֨ר 12:יְהוָ֜ה 13:אֱלֹהֵ֤י 14:אֲבֹתֶיךָ֙ 15:לָ֔ךְ 16:אֶ֛רֶץ 17:זָבַ֥ת 18:חָלָ֖ב 19:וּדְבָֽשׁ׃
+EN: Hear, O Israel, and#0 be careful to observe them, so that you#0 may prosper and#1 multiply greatly in a land flowing with milk and#2 honey, just as the#0 LORD, the#1 God of your fathers, has promised you#1.
+g 0 = Hear
+g 1 = O Israel
+g 2 = and#0 be careful
+g 3 = to observe
+g 4 = so that
+g 5 = may prosper
+g 6 = you#0
+g 7 = and#1
+g 8 = multiply
+g 9 = greatly
+g 10 = just as
+g 11 = has promised
+g 12 = the#0 LORD
+g 13 = the#1 God
+g 14 = of your fathers
+g 15 = you#1
+g 16 = in a land
+g 17 = flowing
+g 18 = with milk
+g 19 = and#2 honey
+t them = The instructions are implied as the object of observing.
+
+@ 6:4
+HE: שְׁמַ֖ע יִשְׂרָאֵ֑ל יְהוָ֥ה אֱלֹהֵ֖ינוּ יְהוָ֥ה׀ אֶחָֽד׃
+TOK: 0:שְׁמַ֖ע 1:יִשְׂרָאֵ֑ל 2:יְהוָ֥ה 3:אֱלֹהֵ֖ינוּ 4:יְהוָ֥ה׀ 5:אֶחָֽד׃
+EN: Hear, O Israel: The LORD#0 our God, the LORD#1 is One.
+g 0 = Hear
+g 1 = O Israel
+g 2 = The LORD
+g 3 = our God
+g 4 = the LORD
+g 5 = One
+t is = Copula supplied in the BSB reading of the nominal declaration.
+
+@ 6:5
+HE: וְאָ֣הַבְתָּ֔ אֵ֖ת יְהוָ֣ה אֱלֹהֶ֑יךָ בְּכָל־לְבָבְךָ֥ וּבְכָל־נַפְשְׁךָ֖ וּבְכָל־מְאֹדֶֽךָ׃
+TOK: 0:וְאָ֣הַבְתָּ֔ 1:אֵ֖ת 2:יְהוָ֣ה 3:אֱלֹהֶ֑יךָ 4:בְּכָל־ 5:לְבָבְךָ֥ 6:וּבְכָל־ 7:נַפְשְׁךָ֖ 8:וּבְכָל־ 9:מְאֹדֶֽךָ׃
+EN: And you shall love the LORD your#0 God with#0 all#0 your#1 heart and#0 with#1 all#1 your#2 soul and#1 with#2 all#2 your#3 strength.
+g 0 = And you shall love
+s 1 = Direct-object marker has no English word.
+g 2 = the LORD
+g 3 = your#0 God
+g 4 = with#0 all
+g 5 = your#1 heart
+g 6 = and#0 with all
+g 7 = your#2 soul
+g 8 = and#1 with all
+g 9 = your#3 strength
+
+@ 6:6
+HE: וְהָי֞וּ הַדְּבָרִ֣ים הָאֵ֗לֶּה אֲשֶׁ֨ר אָנֹכִ֧י מְצַוְּךָ֛ הַיּ֖וֹם עַל־לְבָבֶֽךָ׃
+TOK: 0:וְהָי֞וּ 1:הַדְּבָרִ֣ים 2:הָאֵ֗לֶּה 3:אֲשֶׁ֨ר 4:אָנֹכִ֧י 5:מְצַוְּךָ֛ 6:הַיּ֖וֹם 7:עַל־ 8:לְבָבֶֽךָ׃
+EN: These words I am commanding you today are to be upon your hearts.
+g 0 = are to be
+g 1 = words
+g 2 = These
+s 3 = Relative is implicit after “these words.”
+g 4 = I
+g 5 = am commanding you
+g 6 = today
+g 7 = upon
+g 8 = your hearts
+
+@ 6:7
+HE: וְשִׁנַּנְתָּ֣ם לְבָנֶ֔יךָ וְדִבַּרְתָּ֖ בָּ֑ם בְּשִׁבְתְּךָ֤ בְּבֵיתֶ֙ךָ֙ וּבְלֶכְתְּךָ֣ בַדֶּ֔רֶךְ וּֽבְשָׁכְבְּךָ֖ וּבְקוּמֶֽךָ׃
+TOK: 0:וְשִׁנַּנְתָּ֣ם 1:לְבָנֶ֔יךָ 2:וְדִבַּרְתָּ֖ 3:בָּ֑ם 4:בְּשִׁבְתְּךָ֤ 5:בְּבֵיתֶ֙ךָ֙ 6:וּבְלֶכְתְּךָ֣ 7:בַדֶּ֔רֶךְ 8:וּֽבְשָׁכְבְּךָ֖ 9:וּבְקוּמֶֽךָ׃
+EN: And you#0 shall teach them#0 diligently to your children and#0 speak of them#1 when#0 you#1 sit at home and#1 when#1 you#2 walk along the road, when#2 you#3 lie down and#2 when#3 you#4 get up.
+g 0 = And you shall teach them diligently
+g 1 = to your children
+g 2 = and#0 speak
+g 3 = of them
+g 4 = when#0 you sit
+g 5 = at home
+g 6 = and#1 when you walk
+g 7 = along the road
+g 8 = when#2 you lie down
+g 9 = and#2 when you get up
+
+@ 6:8
+HE: וּקְשַׁרְתָּ֥ם לְא֖וֹת עַל־יָדֶ֑ךָ וְהָי֥וּ לְטֹטָפֹ֖ת בֵּ֥ין עֵינֶֽיךָ׃
+TOK: 0:וּקְשַׁרְתָּ֥ם 1:לְא֖וֹת 2:עַל־ 3:יָדֶ֑ךָ 4:וְהָי֥וּ 5:לְטֹטָפֹ֖ת 6:בֵּ֥ין 7:עֵינֶֽיךָ׃
+EN: Tie them#0 as reminders on#0 your#0 hands and bind them#1 on#1 your#1 foreheads.
+g 0 = Tie them
+g 1 = as reminders
+g 2 = on#0
+g 3 = your#0 hands
+g 4 5 = and bind them // Being frontlets is recast as binding the reminders.
+g 6 7 = on#1 your foreheads // Hebrew locates the frontlets “between your eyes.”
+
+@ 6:9
+HE: וּכְתַבְתָּ֛ם עַל־מְזוּזֹ֥ת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃
+TOK: 0:וּכְתַבְתָּ֛ם 1:עַל־ 2:מְזוּזֹ֥ת 3:בֵּיתֶ֖ךָ 4:וּבִשְׁעָרֶֽיךָ׃
+EN: Write them on#0 the doorposts of your#0 houses and on#1 your#1 gates.
+g 0 = Write them
+g 1 = on#0
+g 2 = the doorposts
+g 3 = of your houses
+g 4 = and on your gates
+
+@ 6:10
+HE: וְהָיָ֞ה כִּ֥י יְבִיאֲךָ֣׀ יְהוָ֣ה אֱלֹהֶ֗יךָ אֶל־הָאָ֜רֶץ אֲשֶׁ֨ר נִשְׁבַּ֧ע לַאֲבֹתֶ֛יךָ לְאַבְרָהָ֛ם לְיִצְחָ֥ק וּֽלְיַעֲקֹ֖ב לָ֣תֶת לָ֑ךְ עָרִ֛ים גְּדֹלֹ֥ת וְטֹבֹ֖ת אֲשֶׁ֥ר לֹא־בָנִֽיתָ׃
+TOK: 0:וְהָיָ֞ה 1:כִּ֥י 2:יְבִיאֲךָ֣׀ 3:יְהוָ֣ה 4:אֱלֹהֶ֗יךָ 5:אֶל־ 6:הָאָ֜רֶץ 7:אֲשֶׁ֨ר 8:נִשְׁבַּ֧ע 9:לַאֲבֹתֶ֛יךָ 10:לְאַבְרָהָ֛ם 11:לְיִצְחָ֥ק 12:וּֽלְיַעֲקֹ֖ב 13:לָ֣תֶת 14:לָ֑ךְ 15:עָרִ֛ים 16:גְּדֹלֹ֥ת 17:וְטֹבֹ֖ת 18:אֲשֶׁ֥ר 19:לֹא־ 20:בָנִֽיתָ׃
+EN: And when the#0 LORD your#0 God brings you#0 into the#1 land#0 He#0 swore to#0 your#1 fathers, to#1 Abraham, Isaac, and#0 Jacob, that#0 He#1 would give you#1—a land#1 with great and#1 splendid cities that#1 you#2 did not build,
+g 0 = And
+g 1 = when
+g 2 = brings you
+g 3 = the#0 LORD
+g 4 = your#0 God
+g 5 = into
+g 6 = the#1 land
+s 7 = The relative is implicit after “the land.”
+g 8 = He#0 swore
+g 9 = to#0 your fathers
+g 10 = to#1 Abraham
+g 11 = Isaac
+g 12 = and#0 Jacob
+g 13 = that#0 He would give
+g 14 = you#1
+g 15 = cities
+g 16 = great
+g 17 = and#1 splendid
+g 18 = that#1
+g 19 = not
+g 20 = you#2 did + build
+t a land with = Supplies a noun and preposition introducing the appositive city list.
+
+@ 6:11
+HE: וּבָ֨תִּ֜ים מְלֵאִ֣ים כָּל־טוּב֮ אֲשֶׁ֣ר לֹא־מִלֵּאתָ֒ וּבֹרֹ֤ת חֲצוּבִים֙ אֲשֶׁ֣ר לֹא־חָצַ֔בְתָּ כְּרָמִ֥ים וְזֵיתִ֖ים אֲשֶׁ֣ר לֹא־נָטָ֑עְתָּ וְאָכַלְתָּ֖ וְשָׂבָֽעְתָּ׃
+TOK: 0:וּבָ֨תִּ֜ים 1:מְלֵאִ֣ים 2:כָּל־ 3:טוּב֮ 4:אֲשֶׁ֣ר 5:לֹא־ 6:מִלֵּאתָ֒ 7:וּבֹרֹ֤ת 8:חֲצוּבִים֙ 9:אֲשֶׁ֣ר 10:לֹא־ 11:חָצַ֔בְתָּ 12:כְּרָמִ֥ים 13:וְזֵיתִ֖ים 14:אֲשֶׁ֣ר 15:לֹא־ 16:נָטָ֑עְתָּ 17:וְאָכַלְתָּ֖ 18:וְשָׂבָֽעְתָּ׃
+EN: with#0 houses full of every good thing with#1 which you#0 did#0 not#0 fill them, with#2 wells that#0 you#1 did#1 not#1 dig, and#0 with#3 vineyards and#1 olive groves that#1 you#2 did#2 not#2 plant—and#2 when you#3 eat and#3 are satisfied,
+g 0 = with#0 houses
+g 1 = full of
+g 2 = every
+g 3 = good thing
+g 4 = which
+g 5 = not#0
+g 6 = with#1 + you#0 did + fill
+g 7 = with#2 wells
+s 8 = “Hewn” is implicit in the named wells and the following “dig.”
+g 9 = that#0
+g 10 = not#1
+g 11 = you#1 did + dig
+g 12 = with#3 vineyards
+g 13 = and#1 olive groves
+g 14 = that#1
+g 15 = not#2
+g 16 = you#2 did + plant
+g 17 = and#2 when you eat
+g 18 = and#3 are satisfied
+t them = English supplies a separate object for “fill.”
+t and#0 = English adds a coordinator before the asyndetic vineyard item.
+
+@ 6:12
+HE: הִשָּׁ֣מֶר לְךָ֔ פֶּן־תִּשְׁכַּ֖ח אֶת־יְהוָ֑ה אֲשֶׁ֧ר הוֹצִֽיאֲךָ֛ מֵאֶ֥רֶץ מִצְרַ֖יִם מִבֵּ֥ית עֲבָדִֽים׃
+TOK: 0:הִשָּׁ֣מֶר 1:לְךָ֔ 2:פֶּן־ 3:תִּשְׁכַּ֖ח 4:אֶת־ 5:יְהוָ֑ה 6:אֲשֶׁ֧ר 7:הוֹצִֽיאֲךָ֛ 8:מֵאֶ֥רֶץ 9:מִצְרַ֖יִם 10:מִבֵּ֥ית 11:עֲבָדִֽים׃
+EN: be careful not to forget the#0 LORD who brought you out#0 of#0 the#1 land of#1 Egypt, out#1 of#2 the#2 house of#3 slavery.
+g 0 = be careful
+s 1 = “For yourself” is implicit in the caution.
+g 2 = not
+g 3 = to forget
+s 4 = Direct-object marker has no English word.
+g 5 = the#0 LORD
+g 6 = who
+g 7 = brought you out + out#1
+g 8 = of#0 the land
+g 9 = of#1 Egypt
+g 10 = of#2 the house
+g 11 = of#3 slavery
+
+@ 6:13
+HE: אֶת־יְהוָ֧ה אֱלֹהֶ֛יךָ תִּירָ֖א וְאֹת֣וֹ תַעֲבֹ֑ד וּבִשְׁמ֖וֹ תִּשָּׁבֵֽעַ׃
+TOK: 0:אֶת־ 1:יְהוָ֧ה 2:אֱלֹהֶ֛יךָ 3:תִּירָ֖א 4:וְאֹת֣וֹ 5:תַעֲבֹ֑ד 6:וּבִשְׁמ֖וֹ 7:תִּשָּׁבֵֽעַ׃
+EN: Fear the LORD your#0 God, serve Him only, and take your#1 oaths in His name.
+s 0 = Direct-object marker has no English word.
+g 1 = the LORD
+g 2 = your#0 God
+g 3 = Fear
+g 4 = Him
+g 5 = serve
+g 6 = and + in His name
+g 7 = take your oaths
+t only = English makes the focus of the fronted object explicit.
+
+@ 6:14
+HE: לֹ֣א תֵֽלְכ֔וּן אַחֲרֵ֖י אֱלֹהִ֣ים אֲחֵרִ֑ים מֵאֱלֹהֵי֙ הָֽעַמִּ֔ים אֲשֶׁ֖ר סְבִיבוֹתֵיכֶֽם׃
+TOK: 0:לֹ֣א 1:תֵֽלְכ֔וּן 2:אַחֲרֵ֖י 3:אֱלֹהִ֣ים 4:אֲחֵרִ֑ים 5:מֵאֱלֹהֵי֙ 6:הָֽעַמִּ֔ים 7:אֲשֶׁ֖ר 8:סְבִיבוֹתֵיכֶֽם׃
+EN: Do not follow other gods#0, the#0 gods#1 of the#1 peoples around you.
+g 0 = Do not
+g 1 = follow
+s 2 = “After” is lexical in “follow.”
+g 3 = gods#0
+g 4 = other
+g 5 = the#0 gods
+g 6 = of the peoples
+s 7 = Relative is implicit before “around you.”
+g 8 = around you
+
+@ 6:15
+HE: כִּ֣י אֵ֥ל קַנָּ֛א יְהוָ֥ה אֱלֹהֶ֖יךָ בְּקִרְבֶּ֑ךָ פֶּן־יֶ֠חֱרֶה אַף־יְהוָ֤ה אֱלֹהֶ֙יךָ֙ בָּ֔ךְ וְהִשְׁמִ֣ידְךָ֔ מֵעַ֖ל פְּנֵ֥י הָאֲדָמָֽה׃
+TOK: 0:כִּ֣י 1:אֵ֥ל 2:קַנָּ֛א 3:יְהוָ֥ה 4:אֱלֹהֶ֖יךָ 5:בְּקִרְבֶּ֑ךָ 6:פֶּן־ 7:יֶ֠חֱרֶה 8:אַף־ 9:יְהוָ֤ה 10:אֱלֹהֶ֙יךָ֙ 11:בָּ֔ךְ 12:וְהִשְׁמִ֣ידְךָ֔ 13:מֵעַ֖ל 14:פְּנֵ֥י 15:הָאֲדָמָֽה׃
+EN: For the#0 LORD#0 your#0 God#0, who is#0 among you#0, is#1 a jealous God#1. Otherwise the#1 anger of#0 the#2 LORD#1 your#1 God#2 will#0 be kindled against you#1, and He will#1 wipe you#2 off the#3 face of#1 the#4 earth.
+g 0 = For
+g 1 = God#1
+g 2 = a jealous
+g 3 = the#0 LORD
+g 4 = your#0 God
+g 5 = among you
+g 6 = Otherwise
+g 7 = will#0 be kindled
+g 8 = the#1 anger
+g 9 = of#0 the LORD
+g 10 = your#1 God
+g 11 = against you
+g 12 = and He will wipe you
+g 13 = off
+g 14 = the#3 face
+g 15 = of#1 the earth
+t is#1 = Copula supplied before “a jealous God.”
+t who is = English supplies a relative and copula before the prepositional phrase.
+
+@ 6:16
+HE: לֹ֣א תְנַסּ֔וּ אֶת־יְהוָ֖ה אֱלֹהֵיכֶ֑ם כַּאֲשֶׁ֥ר נִסִּיתֶ֖ם בַּמַּסָּֽה׃
+TOK: 0:לֹ֣א 1:תְנַסּ֔וּ 2:אֶת־ 3:יְהוָ֖ה 4:אֱלֹהֵיכֶ֑ם 5:כַּאֲשֶׁ֥ר 6:נִסִּיתֶ֖ם 7:בַּמַּסָּֽה׃
+EN: Do not test the LORD your God as you tested Him at Massah.
+g 0 = Do not
+g 1 = test
+s 2 = Direct-object marker has no English word.
+g 3 = the LORD
+g 4 = your God
+g 5 = as
+g 6 = you tested
+g 7 = at Massah
+t Him = Supplies an object for the repeated “tested.”
+
+@ 6:17
+HE: שָׁמ֣וֹר תִּשְׁמְר֔וּן אֶת־מִצְוֺ֖ת יְהוָ֣ה אֱלֹהֵיכֶ֑ם וְעֵדֹתָ֥יו וְחֻקָּ֖יו אֲשֶׁ֥ר צִוָּֽךְ׃
+TOK: 0:שָׁמ֣וֹר 1:תִּשְׁמְר֔וּן 2:אֶת־ 3:מִצְוֺ֖ת 4:יְהוָ֣ה 5:אֱלֹהֵיכֶ֑ם 6:וְעֵדֹתָ֥יו 7:וְחֻקָּ֖יו 8:אֲשֶׁ֥ר 9:צִוָּֽךְ׃
+EN: You are to diligently keep the#0 commandments of the#1 LORD your God and#0 the#2 testimonies and#1 statutes He has given you.
+g 0 1 = You are to diligently keep
+s 2 = Direct-object marker has no English word.
+g 3 = the#0 commandments
+g 4 = of the LORD
+g 5 = your God
+g 6 = and#0 the testimonies
+g 7 = and#1 statutes
+s 8 = Relative is implicit after the coordinated nouns.
+g 9 = He has given you
+
+@ 6:18
+HE: וְעָשִׂ֛יתָ הַיָּשָׁ֥ר וְהַטּ֖וֹב בְּעֵינֵ֣י יְהוָ֑ה לְמַ֙עַן֙ יִ֣יטַב לָ֔ךְ וּבָ֗אתָ וְיָֽרַשְׁתָּ֙ אֶת־הָאָ֣רֶץ הַטֹּבָ֔ה אֲשֶׁר־נִשְׁבַּ֥ע יְהוָ֖ה לַאֲבֹתֶֽיךָ׃
+TOK: 0:וְעָשִׂ֛יתָ 1:הַיָּשָׁ֥ר 2:וְהַטּ֖וֹב 3:בְּעֵינֵ֣י 4:יְהוָ֑ה 5:לְמַ֙עַן֙ 6:יִ֣יטַב 7:לָ֔ךְ 8:וּבָ֗אתָ 9:וְיָֽרַשְׁתָּ֙ 10:אֶת־ 11:הָאָ֣רֶץ 12:הַטֹּבָ֔ה 13:אֲשֶׁר־ 14:נִשְׁבַּ֥ע 15:יְהוָ֖ה 16:לַאֲבֹתֶֽיךָ׃
+EN: Do what is right and#0 good#0 in the#0 sight of the#1 LORD#0, so that#0 it may#0 be well with you#0 and#1 that#1 you#1 may#1 enter and#2 possess the#2 good#1 land that#2 the#3 LORD#1 your#0 God swore to give your#1 fathers,
+g 0 = Do
+g 1 = what + right
+g 2 = and#0 good
+g 3 = in the sight
+g 4 = of the LORD
+g 5 = so that
+g 6 = it may be well
+g 7 = with you
+g 8 = and#1 that you may enter
+g 9 = and#2 possess
+s 10 = Direct-object marker has no English word.
+g 11 = land
+g 12 = the#2 good
+g 13 = that#2
+g 14 = swore
+g 15 = the#3 LORD
+g 16 = your#1 fathers
+t is = Copula supplied in the expanded substantival construction.
+t your#0 God = Title supplied with the stated name “the LORD.”
+t to give = Gift implied by the oath and land context.
+
+@ 6:19
+HE: לַהֲדֹ֥ף אֶת־כָּל־אֹיְבֶ֖יךָ מִפָּנֶ֑יךָ כַּאֲשֶׁ֖ר דִּבֶּ֥ר יְהוָֽה׃
+TOK: 0:לַהֲדֹ֥ף 1:אֶת־ 2:כָּל־ 3:אֹיְבֶ֖יךָ 4:מִפָּנֶ֑יךָ 5:כַּאֲשֶׁ֖ר 6:דִּבֶּ֥ר 7:יְהוָֽה׃
+EN: driving out all your enemies before you, as the LORD has said.
+g 0 = driving out
+s 1 = Direct-object marker has no English word.
+g 2 = all
+g 3 = your enemies
+g 4 = before you
+g 5 = as
+g 6 = has said
+g 7 = the LORD
+
+@ 6:20
+HE: כִּֽי־יִשְׁאָלְךָ֥ בִנְךָ֛ מָחָ֖ר לֵאמֹ֑ר מָ֣ה הָעֵדֹ֗ת וְהַֽחֻקִּים֙ וְהַמִּשְׁפָּטִ֔ים אֲשֶׁ֥ר צִוָּ֛ה יְהוָ֥ה אֱלֹהֵ֖ינוּ אֶתְכֶֽם׃
+TOK: 0:כִּֽי־ 1:יִשְׁאָלְךָ֥ 2:בִנְךָ֛ 3:מָחָ֖ר 4:לֵאמֹ֑ר 5:מָ֣ה 6:הָעֵדֹ֗ת 7:וְהַֽחֻקִּים֙ 8:וְהַמִּשְׁפָּטִ֔ים 9:אֲשֶׁ֥ר 10:צִוָּ֛ה 11:יְהוָ֥ה 12:אֱלֹהֵ֖ינוּ 13:אֶתְכֶֽם׃
+EN: In the#0 future, when your son asks, “What is the#1 meaning of the#2 decrees and#0 statutes and#1 ordinances that the#3 LORD our God has commanded you?”
+g 0 = when
+g 1 = asks
+g 2 = your son
+g 3 = In the future
+s 4 = Quotation formula is implicit before the question.
+g 5 = What
+g 6 = the#2 decrees
+g 7 = and#0 statutes
+g 8 = and#1 ordinances
+g 9 = that
+g 10 = has commanded
+g 11 = the#3 LORD
+g 12 = our God
+g 13 = you
+t is = Copula supplied in the expanded question.
+t the#1 meaning of = English spells out the sense being asked about.
+
+@ 6:21
+HE: וְאָמַרְתָּ֣ לְבִנְךָ֔ עֲבָדִ֛ים הָיִ֥ינוּ לְפַרְעֹ֖ה בְּמִצְרָ֑יִם וַיּוֹצִיאֵ֧נוּ יְהוָ֛ה מִמִּצְרַ֖יִם בְּיָ֥ד חֲזָקָֽה׃
+TOK: 0:וְאָמַרְתָּ֣ 1:לְבִנְךָ֔ 2:עֲבָדִ֛ים 3:הָיִ֥ינוּ 4:לְפַרְעֹ֖ה 5:בְּמִצְרָ֑יִם 6:וַיּוֹצִיאֵ֧נוּ 7:יְהוָ֛ה 8:מִמִּצְרַ֖יִם 9:בְּיָ֥ד 10:חֲזָקָֽה׃
+EN: then you are to tell him, “We were slaves of#0 Pharaoh in Egypt#0, but the LORD brought us out of#1 Egypt#1 with a mighty hand.
+g 0 = then you are to tell
+g 1 = him
+g 2 = slaves
+g 3 = We were
+g 4 = of#0 Pharaoh
+g 5 = in Egypt
+g 6 = but + brought us out
+g 7 = the LORD
+g 8 = of#1 Egypt
+g 9 = with + hand
+g 10 = a mighty
+
+@ 6:22
+HE: וַיִּתֵּ֣ן יְהוָ֡ה אוֹתֹ֣ת וּ֠מֹפְתִים גְּדֹלִ֨ים וְרָעִ֧ים׀ בְּמִצְרַ֛יִם בְּפַרְעֹ֥ה וּבְכָל־בֵּית֖וֹ לְעֵינֵֽינוּ׃
+TOK: 0:וַיִּתֵּ֣ן 1:יְהוָ֡ה 2:אוֹתֹ֣ת 3:וּ֠מֹפְתִים 4:גְּדֹלִ֨ים 5:וְרָעִ֧ים׀ 6:בְּמִצְרַ֛יִם 7:בְּפַרְעֹ֥ה 8:וּבְכָל־ 9:בֵּית֖וֹ 10:לְעֵינֵֽינוּ׃
+EN: Before our eyes the LORD inflicted great and#0 devastating signs and#1 wonders on#0 Egypt, on#1 Pharaoh, and#2 on#2 all his household.
+g 0 = inflicted
+g 1 = the LORD
+g 2 = signs
+g 3 = and#1 wonders
+g 4 = great
+g 5 = and#0 devastating
+g 6 = on#0 Egypt
+g 7 = on#1 Pharaoh
+g 8 = and#2 on all
+g 9 = his household
+g 10 = Before our eyes
+
+@ 6:23
+HE: וְאוֹתָ֖נוּ הוֹצִ֣יא מִשָּׁ֑ם לְמַ֙עַן֙ הָבִ֣יא אֹתָ֔נוּ לָ֤תֶת לָ֙נוּ֙ אֶת־הָאָ֔רֶץ אֲשֶׁ֥ר נִשְׁבַּ֖ע לַאֲבֹתֵֽינוּ׃
+TOK: 0:וְאוֹתָ֖נוּ 1:הוֹצִ֣יא 2:מִשָּׁ֑ם 3:לְמַ֙עַן֙ 4:הָבִ֣יא 5:אֹתָ֔נוּ 6:לָ֤תֶת 7:לָ֙נוּ֙ 8:אֶת־ 9:הָאָ֔רֶץ 10:אֲשֶׁ֥ר 11:נִשְׁבַּ֖ע 12:לַאֲבֹתֵֽינוּ׃
+EN: But He#0 brought us#0 out from there to#0 lead us#1 in and give us#2 the land that He#1 had sworn to#1 our fathers.
+g 0 = But + us#0
+g 1 = He#0 brought + out
+g 2 = from there
+g 3 = to#0
+g 4 = lead + in
+g 5 = us#1
+g 6 = give
+g 7 = us#2
+s 8 = Direct-object marker has no English word.
+g 9 = the land
+g 10 = that
+g 11 = He#1 had sworn
+g 12 = to#1 our fathers
+t and = English coordinates the two purpose infinitives.
+
+@ 6:24
+HE: וַיְצַוֵּ֣נוּ יְהוָ֗ה לַעֲשׂוֹת֙ אֶת־כָּל־הַחֻקִּ֣ים הָאֵ֔לֶּה לְיִרְאָ֖ה אֶת־יְהוָ֣ה אֱלֹהֵ֑ינוּ לְט֥וֹב לָ֙נוּ֙ כָּל־הַיָּמִ֔ים לְחַיֹּתֵ֖נוּ כְּהַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:וַיְצַוֵּ֣נוּ 1:יְהוָ֗ה 2:לַעֲשׂוֹת֙ 3:אֶת־ 4:כָּל־ 5:הַחֻקִּ֣ים 6:הָאֵ֔לֶּה 7:לְיִרְאָ֖ה 8:אֶת־ 9:יְהוָ֣ה 10:אֱלֹהֵ֑ינוּ 11:לְט֥וֹב 12:לָ֙נוּ֙ 13:כָּל־ 14:הַיָּמִ֔ים 15:לְחַיֹּתֵ֖נוּ 16:כְּהַיּ֥וֹם 17:הַזֶּֽה׃
+EN: And the#0 LORD#0 commanded us to#0 observe all these statutes and#0 to#1 fear the#1 LORD#1 our God, that we#0 may always be prosperous and#1 preserved, as we#1 are to#2 this day.
+g 0 = And + commanded us
+g 1 = the#0 LORD
+g 2 = to#0 observe
+s 3 8 = Direct-object markers have no English word.
+g 4 = all
+g 5 = statutes
+g 6 = these
+g 7 = to#1 fear
+g 9 = the#1 LORD
+g 10 = our God
+g 11 = that + may + be prosperous
+g 12 = we#0
+g 13 14 = always // Literally “all the days.”
+g 15 = preserved
+g 16 = as + to#2 this day
+s 17 = The demonstrative “this” is implicit in the day expression.
+t we#1 are = Subject and copula supplied in the time comparison.
+t and#0 = English coordinates the adjacent purpose infinitives.
+t and#1 = English coordinates the two outcomes.
+
+@ 6:25
+HE: וּצְדָקָ֖ה תִּֽהְיֶה־לָּ֑נוּ כִּֽי־נִשְׁמֹ֨ר לַעֲשׂ֜וֹת אֶת־כָּל־הַמִּצְוָ֣ה הַזֹּ֗את לִפְנֵ֛י יְהוָ֥ה אֱלֹהֵ֖ינוּ כַּאֲשֶׁ֥ר צִוָּֽנוּ׃
+TOK: 0:וּצְדָקָ֖ה 1:תִּֽהְיֶה־ 2:לָּ֑נוּ 3:כִּֽי־ 4:נִשְׁמֹ֨ר 5:לַעֲשׂ֜וֹת 6:אֶת־ 7:כָּל־ 8:הַמִּצְוָ֣ה 9:הַזֹּ֗את 10:לִפְנֵ֛י 11:יְהוָ֥ה 12:אֱלֹהֵ֖ינוּ 13:כַּאֲשֶׁ֥ר 14:צִוָּֽנוּ׃
+EN: And if we are careful to observe every one of these commandments before the LORD our#0 God, as He has commanded us, then that will be our#1 righteousness.”
+g 0 = And + righteousness
+g 1 = will be
+g 2 = our#1
+g 3 = if
+g 4 = we are careful
+g 5 = to observe
+s 6 = Direct-object marker has no English word.
+g 7 = every one of
+g 8 = commandments
+g 9 = these
+g 10 = before
+g 11 = the LORD
+g 12 = our#0 God
+g 13 = as
+g 14 = He has commanded us
+t then that = English supplies a transition and subject for the result.

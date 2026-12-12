@@ -124,7 +124,7 @@ def draft_resource(book, chapter):
 def resource_shell(book, chapter, verses):
     return {'schemaVersion': 1, 'targetId': 'BSB', 'sourceId': 'WLC-OSHB', 'book': book, 'chapter': chapter,
             'review': {'source': 'Installed Hebrew (UXLC 2.6 on OSHB) and BSB, starting from Berean\'s translation tables; '
-                                 'reviewed by Claude (Anthropic), with an independent peer review recorded in the registry.'},
+                                 'the author review and the independent peer review are named in the registry.'},
             'verses': verses}
 
 

@@ -1,0 +1,466 @@
+# Old Testament BSB review: Jeremiah 8
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 8:1
+HE: בָּעֵ֣ת הַהִ֣יא נְאֻם־יְהוָ֡ה ויציאו אֶת־עַצְמ֣וֹת מַלְכֵֽי־יְהוּדָ֣ה וְאֶת־עַצְמוֹת־שָׂרָיו֩ וְאֶת־עַצְמ֨וֹת הַכֹּהֲנִ֜ים וְאֵ֣ת׀ עַצְמ֣וֹת הַנְּבִיאִ֗ים וְאֵ֛ת עַצְמ֥וֹת יוֹשְׁבֵֽי־יְרוּשָׁלִָ֖ם מִקִּבְרֵיהֶֽם׃
+TOK: 0:בָּעֵ֣ת 1:הַהִ֣יא 2:נְאֻם־ 3:יְהוָ֡ה 4:ויציאו 5:אֶת־ 6:עַצְמ֣וֹת 7:מַלְכֵֽי־ 8:יְהוּדָ֣ה 9:וְאֶת־ 10:עַצְמוֹת־ 11:שָׂרָיו֩ 12:וְאֶת־ 13:עַצְמ֨וֹת 14:הַכֹּהֲנִ֜ים 15:וְאֵ֣ת׀ 16:עַצְמ֣וֹת 17:הַנְּבִיאִ֗ים 18:וְאֵ֛ת 19:עַצְמ֥וֹת 20:יוֹשְׁבֵֽי־ 21:יְרוּשָׁלִָ֖ם 22:מִקִּבְרֵיהֶֽם׃
+EN: “At that time,” declares the#0 LORD, “the#1 bones#0 of#0 the#2 kings of#1 Judah, the#3 bones#1 of#2 the#4 officials, the#5 bones#2 of#3 the#6 priests, the#7 bones#3 of#4 the#8 prophets, and the#9 bones#4 of#5 the#10 people of#6 Jerusalem will be removed from their graves.
+g 0 = At + time
+g 1 = that
+g 2 = declares
+g 3 = the#0 LORD
+g 4 = will be removed
+g 6 = the#1 bones
+g 7 = of#0 the kings
+g 8 = of#1 Judah
+g 10 = the#3 bones
+g 11 = of#2 the officials
+g 13 = the#5 bones
+g 14 = of#3 the priests
+g 16 = the#7 bones
+g 17 = of#4 the prophets
+g 18 = and
+g 19 = the#9 bones
+g 20 = of#5 the people
+g 21 = of#6 Jerusalem
+g 22 = from their graves
+s 5 9 12 15 = unrendered direct-object markers; the English list retains its final conjunction
+
+@ 8:2
+HE: וּשְׁטָחוּם֩ לַשֶּׁ֨מֶשׁ וְלַיָּרֵ֜חַ וּלְכֹ֣ל׀ צְבָ֣א הַשָּׁמַ֗יִם אֲשֶׁ֨ר אֲהֵב֜וּם וַאֲשֶׁ֤ר עֲבָדוּם֙ וַֽאֲשֶׁר֙ הָלְכ֣וּ אַֽחֲרֵיהֶ֔ם וַאֲשֶׁ֣ר דְּרָשׁ֔וּם וַאֲשֶׁ֥ר הִֽשְׁתַּחֲו֖וּ לָהֶ֑ם לֹ֤א יֵאָֽסְפוּ֙ וְלֹ֣א יִקָּבֵ֔רוּ לְדֹ֛מֶן עַל־פְּנֵ֥י הָאֲדָמָ֖ה יִֽהְיֽוּ׃
+TOK: 0:וּשְׁטָחוּם֩ 1:לַשֶּׁ֨מֶשׁ 2:וְלַיָּרֵ֜חַ 3:וּלְכֹ֣ל׀ 4:צְבָ֣א 5:הַשָּׁמַ֗יִם 6:אֲשֶׁ֨ר 7:אֲהֵב֜וּם 8:וַאֲשֶׁ֤ר 9:עֲבָדוּם֙ 10:וַֽאֲשֶׁר֙ 11:הָלְכ֣וּ 12:אַֽחֲרֵיהֶ֔ם 13:וַאֲשֶׁ֣ר 14:דְּרָשׁ֔וּם 15:וַאֲשֶׁ֥ר 16:הִֽשְׁתַּחֲו֖וּ 17:לָהֶ֑ם 18:לֹ֤א 19:יֵאָֽסְפוּ֙ 20:וְלֹ֣א 21:יִקָּבֵ֔רוּ 22:לְדֹ֛מֶן 23:עַל־ 24:פְּנֵ֥י 25:הָאֲדָמָ֖ה 26:יִֽהְיֽוּ׃
+EN: They will#0 be#0 exposed to#0 the#0 sun and#0 moon, and#1 to#1 all the#1 host of heaven which they have loved, served, followed, consulted, and#2 worshiped. Their bones will#1 not be#1 gathered up or buried, but will#2 become like dung lying on the#2 ground.
+g 0 = They will be exposed
+g 1 = to#0 the sun
+g 2 = and#0 moon
+g 3 = and#1 to all
+g 4 = the#1 host
+g 5 = of heaven
+g 6 = which
+g 7 = they have loved
+g 9 = served
+g 14 = consulted
+g 20 = or
+g 21 = buried
+g 22 = like dung
+g 25 = the#2 ground
+g 26 = but will become
+g 11 12 = followed
+g 15 = and#2
+g 16 = worshiped
+g 18 = not
+g 19 = will#1 + be gathered up
+g 23 24 = on
+s 8 10 13 = repeated relative markers and conjunctions implicit in the English list
+s 17 = complement of worshiped carried over from the first relative clause
+t Their bones = BSB repeats the object named in the preceding verse
+t lying = English supplies posture or location
+
+@ 8:3
+HE: וְנִבְחַ֥ר מָ֙וֶת֙ מֵֽחַיִּ֔ים לְכֹ֗ל הַשְּׁאֵרִית֙ הַנִּשְׁאָרִ֔ים מִן־הַמִּשְׁפָּחָ֥ה הָֽרָעָ֖ה הַזֹּ֑את בְּכָל־הַמְּקֹמ֤וֹת הַנִּשְׁאָרִים֙ אֲשֶׁ֣ר הִדַּחְתִּ֣ים שָׁ֔ם נְאֻ֖ם יְהוָ֥ה צְבָאֽוֹת׃
+TOK: 0:וְנִבְחַ֥ר 1:מָ֙וֶת֙ 2:מֵֽחַיִּ֔ים 3:לְכֹ֗ל 4:הַשְּׁאֵרִית֙ 5:הַנִּשְׁאָרִ֔ים 6:מִן־ 7:הַמִּשְׁפָּחָ֥ה 8:הָֽרָעָ֖ה 9:הַזֹּ֑את 10:בְּכָל־ 11:הַמְּקֹמ֤וֹת 12:הַנִּשְׁאָרִים֙ 13:אֲשֶׁ֣ר 14:הִדַּחְתִּ֣ים 15:שָׁ֔ם 16:נְאֻ֖ם 17:יְהוָ֥ה 18:צְבָאֽוֹת׃
+EN: And wherever I have banished them, the#0 remnant of#0 this evil family will choose death over life,” declares the#1 LORD of#1 Hosts.
+g 1 = death
+g 4 = the#0 remnant
+g 7 = family
+g 8 = evil
+g 14 = I have banished them
+g 16 = declares
+g 17 = the#1 LORD
+g 18 = of#1 Hosts
+g 0 = And + will choose
+g 2 = over life
+g 6 = of#0
+g 9 = this
+g 10 11 12 13 15 = wherever
+s 3 = totalizing preposition implicit in the remnant as a group
+s 5 = repeated remnant description stated once in English
+
+@ 8:4
+HE: וְאָמַרְתָּ֣ אֲלֵיהֶ֗ם כֹּ֚ה אָמַ֣ר יְהוָ֔ה הֲיִפְּל֖וּ וְלֹ֣א יָק֑וּמוּ אִם־יָשׁ֖וּב וְלֹ֥א יָשֽׁוּב׃
+TOK: 0:וְאָמַרְתָּ֣ 1:אֲלֵיהֶ֗ם 2:כֹּ֚ה 3:אָמַ֣ר 4:יְהוָ֔ה 5:הֲיִפְּל֖וּ 6:וְלֹ֣א 7:יָק֑וּמוּ 8:אִם־ 9:יָשׁ֖וּב 10:וְלֹ֥א 11:יָשֽׁוּב׃
+EN: So you are to tell them this is what the LORD says:  “Do men fall and#0 not#0 get up again? Does one turn away and#1 not#1 return?
+g 0 = So you are to tell
+g 1 = them
+g 2 = this is what
+g 3 = says
+g 4 = the LORD
+g 5 = Do + fall
+g 6 = and#0 not
+g 10 = and#1 not
+g 11 = return
+g 7 = get up
+g 8 = Does
+g 9 = one turn away
+t men = English supplies the subject of falling
+t again = English highlights the return to standing
+
+@ 8:5
+HE: מַדּ֨וּעַ שׁוֹבְבָ֜ה הָעָ֥ם הַזֶּ֛ה יְרוּשָׁלִַ֖ם מְשֻׁבָ֣ה נִצַּ֑חַת הֶחֱזִ֙יקוּ֙ בַּתַּרְמִ֔ית מֵאֲנ֖וּ לָשֽׁוּב׃
+TOK: 0:מַדּ֨וּעַ 1:שׁוֹבְבָ֜ה 2:הָעָ֥ם 3:הַזֶּ֛ה 4:יְרוּשָׁלִַ֖ם 5:מְשֻׁבָ֣ה 6:נִצַּ֑חַת 7:הֶחֱזִ֙יקוּ֙ 8:בַּתַּרְמִ֔ית 9:מֵאֲנ֖וּ 10:לָשֽׁוּב׃
+EN: Why#0 then have these people turned away#0? Why#1 does Jerusalem always turn away#1? They cling to#0 deceit; they refuse to#1 return.
+g 2 = people
+g 7 = They cling
+g 8 = to#0 deceit
+g 9 = they refuse
+g 10 = to#1 return
+g 0 = Why#0 + Why#1
+g 1 = have + turned away
+g 3 = these
+g 4 = Jerusalem
+g 5 = does + turn away
+g 6 = always
+t then = supplied discourse marker
+
+@ 8:6
+HE: הִקְשַׁ֤בְתִּי וָֽאֶשְׁמָע֙ לוֹא־כֵ֣ן יְדַבֵּ֔רוּ אֵ֣ין אִ֗ישׁ נִחָם֙ עַל־רָ֣עָת֔וֹ לֵאמֹ֖ר מֶ֣ה עָשִׂ֑יתִי כֻּלֹּ֗ה שָׁ֚ב במרצותם כְּס֥וּס שׁוֹטֵ֖ף בַּמִּלְחָמָֽה׃
+TOK: 0:הִקְשַׁ֤בְתִּי 1:וָֽאֶשְׁמָע֙ 2:לוֹא־ 3:כֵ֣ן 4:יְדַבֵּ֔רוּ 5:אֵ֣ין 6:אִ֗ישׁ 7:נִחָם֙ 8:עַל־ 9:רָ֣עָת֔וֹ 10:לֵאמֹ֖ר 11:מֶ֣ה 12:עָשִׂ֑יתִי 13:כֻּלֹּ֗ה 14:שָׁ֚ב 15:במרצותם 16:כְּס֥וּס 17:שׁוֹטֵ֖ף 18:בַּמִּלְחָמָֽה׃
+EN: I#0 have#0 listened and heard; they do not speak what is right. No one repents of his#0 wickedness, asking, ‘What have#1 I#1 done?’ Everyone has pursued his#1 own course like a horse charging into battle.
+g 0 = I#0 have listened
+g 1 = and heard
+g 5 = No
+g 6 = one
+g 7 = repents
+g 8 = of
+g 9 = his#0 wickedness
+g 10 = asking
+g 11 = What
+g 12 = have#1 I done
+g 13 = Everyone
+g 14 = has pursued
+g 15 = his#1 own course
+g 16 = like a horse
+g 17 = charging
+g 18 = into battle
+g 2 = not
+g 3 = what + right
+g 4 = they do + speak
+t is = supplied copula
+
+@ 8:7
+HE: גַּם־חֲסִידָ֣ה בַשָּׁמַ֗יִם יָֽדְעָה֙ מֽוֹעֲדֶ֔יהָ וְתֹ֤ר וסוס וְעָג֔וּר שָׁמְר֖וּ אֶת־עֵ֣ת בֹּאָ֑נָה וְעַמִּ֕י לֹ֣א יָֽדְע֔וּ אֵ֖ת מִשְׁפַּ֥ט יְהוָֽה׃
+TOK: 0:גַּם־ 1:חֲסִידָ֣ה 2:בַשָּׁמַ֗יִם 3:יָֽדְעָה֙ 4:מֽוֹעֲדֶ֔יהָ 5:וְתֹ֤ר 6:וסוס 7:וְעָג֔וּר 8:שָׁמְר֖וּ 9:אֶת־ 10:עֵ֣ת 11:בֹּאָ֑נָה 12:וְעַמִּ֕י 13:לֹ֣א 14:יָֽדְע֔וּ 15:אֵ֖ת 16:מִשְׁפַּ֥ט 17:יְהוָֽה׃
+EN: Even the#0 stork in the#1 sky knows her appointed seasons. The turtledove, the#2 swift, and the#3 thrush keep their time of#0 migration, but My people do not know the#4 requirements of#1 the#5 LORD.
+g 0 = Even
+g 1 = the#0 stork
+g 2 = in the sky
+g 3 = knows
+g 4 = her appointed seasons
+g 5 = The turtledove
+g 6 = the#2 swift
+g 7 = and the thrush
+g 8 = keep
+g 11 = of#0 migration
+g 12 = but My people
+g 16 = the#4 requirements
+g 17 = of#1 the LORD
+g 10 = time
+g 13 = not
+g 14 = do + know
+s 9 15 = unrendered direct-object markers
+t their = English supplies the referent of the migration time
+
+@ 8:8
+HE: אֵיכָ֤ה תֹֽאמְרוּ֙ חֲכָמִ֣ים אֲנַ֔חְנוּ וְתוֹרַ֥ת יְהוָ֖ה אִתָּ֑נוּ אָכֵן֙ הִנֵּ֣ה לַשֶּׁ֣קֶר עָשָׂ֔ה עֵ֖ט שֶׁ֥קֶר סֹפְרִֽים׃
+TOK: 0:אֵיכָ֤ה 1:תֹֽאמְרוּ֙ 2:חֲכָמִ֣ים 3:אֲנַ֔חְנוּ 4:וְתוֹרַ֥ת 5:יְהוָ֖ה 6:אִתָּ֑נוּ 7:אָכֵן֙ 8:הִנֵּ֣ה 9:לַשֶּׁ֣קֶר 10:עָשָׂ֔ה 11:עֵ֖ט 12:שֶׁ֥קֶר 13:סֹפְרִֽים׃
+EN: How can you say, ‘We are wise, and the#0 Law of#0 the#1 LORD is with us,’ when in fact the#2 lying pen of#1 the#3 scribes has produced a deception?
+g 0 = How
+g 1 = can you say
+g 2 = wise
+g 3 = We
+g 4 = and the Law
+g 5 = of#0 the LORD
+g 7 = when in fact
+g 10 = has produced
+g 11 = pen
+g 13 = of#1 the scribes
+g 6 = with us
+g 9 = a deception
+g 12 = the#2 lying
+s 8 = presentative emphasis implicit after in fact
+t are = supplied copula
+t is = supplied copula
+
+@ 8:9
+HE: הֹבִ֣ישׁוּ חֲכָמִ֔ים חַ֖תּוּ וַיִּלָּכֵ֑דוּ הִנֵּ֤ה בִדְבַר־יְהוָה֙ מָאָ֔סוּ וְחָכְמַֽת מֶ֖ה לָהֶֽם׃
+TOK: 0:הֹבִ֣ישׁוּ 1:חֲכָמִ֔ים 2:חַ֖תּוּ 3:וַיִּלָּכֵ֑דוּ 4:הִנֵּ֤ה 5:בִדְבַר־ 6:יְהוָה֙ 7:מָאָ֔סוּ 8:וְחָכְמַֽת 9:מֶ֖ה 10:לָהֶֽם׃
+EN: The wise will#0 be#0 put to shame; they#0 will#1 be#1 dismayed and trapped. Since they#1 have#0 rejected the#0 word of the#1 LORD, what wisdom do they#2 really have#1?
+g 0 = will#0 be put to shame
+g 1 = The wise
+g 2 = they#0 will be dismayed
+g 3 = and trapped
+g 4 = Since
+g 5 = the#0 word
+g 6 = of the LORD
+g 7 = they#1 have rejected
+g 8 = wisdom
+g 9 = what
+g 10 = do they + have#1
+t really = supplied emphasis
+
+@ 8:10
+HE: לָכֵן֩ אֶתֵּ֨ן אֶת־נְשֵׁיהֶ֜ם לַאֲחֵרִ֗ים שְׂדֽוֹתֵיהֶם֙ לְי֣וֹרְשִׁ֔ים כִּ֤י מִקָּטֹן֙ וְעַד־גָּד֔וֹל כֻּלֹּ֖ה בֹּצֵ֣עַ בָּ֑צַע מִנָּבִיא֙ וְעַד־כֹּהֵ֔ן כֻּלֹּ֖ה עֹ֥שֶׂה שָּֽׁקֶר׃
+TOK: 0:לָכֵן֩ 1:אֶתֵּ֨ן 2:אֶת־ 3:נְשֵׁיהֶ֜ם 4:לַאֲחֵרִ֗ים 5:שְׂדֽוֹתֵיהֶם֙ 6:לְי֣וֹרְשִׁ֔ים 7:כִּ֤י 8:מִקָּטֹן֙ 9:וְעַד־ 10:גָּד֔וֹל 11:כֻּלֹּ֖ה 12:בֹּצֵ֣עַ 13:בָּ֑צַע 14:מִנָּבִיא֙ 15:וְעַד־ 16:כֹּהֵ֔ן 17:כֻּלֹּ֖ה 18:עֹ֥שֶׂה 19:שָּֽׁקֶר׃
+EN: Therefore I will give their#0 wives to#0 other men and their#1 fields to#1 new owners. For from#0 the#0 least of them to#2 the#1 greatest, all#0 are greedy for gain; from#1 prophet to#3 priest, all#1 practice deceit.
+g 0 = Therefore
+g 1 = I will give
+g 3 = their#0 wives
+g 4 = to#0 other men
+g 6 = to#1 new owners
+g 7 = For
+g 8 = from#0 the least
+g 9 = to#2
+g 10 = the#1 greatest
+g 11 = all#0
+g 12 = are greedy
+g 13 = for gain
+g 14 = from#1 prophet
+g 15 = to#3
+g 16 = priest
+g 17 = all#1
+g 18 = practice
+g 19 = deceit
+g 5 = their#1 fields
+s 2 = unrendered direct-object marker
+t and = English coordination of the two objects
+t of them = English adds the comparison group through the preceding all
+
+@ 8:11
+HE: וַיְרַפּ֞וּ אֶת־שֶׁ֤בֶר בַּת־עַמִּי֙ עַל־נְקַלָּ֔ה לֵאמֹ֖ר שָׁל֣וֹם׀ שָׁל֑וֹם וְאֵ֖ין שָׁלֽוֹם׃
+TOK: 0:וַיְרַפּ֞וּ 1:אֶת־ 2:שֶׁ֤בֶר 3:בַּת־ 4:עַמִּי֙ 5:עַל־ 6:נְקַלָּ֔ה 7:לֵאמֹ֖ר 8:שָׁל֣וֹם׀ 9:שָׁל֑וֹם 10:וְאֵ֖ין 11:שָׁלֽוֹם׃
+EN: They dress the#0 wound of#0 the#1 daughter of#1 My people with very little care, saying, ‘Peace, peace#0,’ when there is no peace#1 at all.
+g 0 = They dress
+g 2 = the#0 wound
+g 3 = of#0 the daughter
+g 4 = of#1 My people
+g 7 = saying
+g 8 = Peace
+g 9 = peace#0
+g 10 = when there is no
+g 11 = peace#1
+g 5 = with
+g 6 = very little care
+s 1 = unrendered direct-object marker
+t at all = supplied emphasis
+
+@ 8:12
+HE: הֹבִ֕שׁוּ כִּ֥י תוֹעֵבָ֖ה עָשׂ֑וּ גַּם־בּ֣וֹשׁ לֹֽא־יֵבֹ֗שׁוּ וְהִכָּלֵם֙ לֹ֣א יָדָ֔עוּ לָכֵ֞ן יִפְּל֣וּ בַנֹּפְלִ֗ים בְּעֵ֧ת פְּקֻדָּתָ֛ם יִכָּשְׁל֖וּ אָמַ֥ר יְהוָֽה׃
+TOK: 0:הֹבִ֕שׁוּ 1:כִּ֥י 2:תוֹעֵבָ֖ה 3:עָשׂ֑וּ 4:גַּם־ 5:בּ֣וֹשׁ 6:לֹֽא־ 7:יֵבֹ֗שׁוּ 8:וְהִכָּלֵם֙ 9:לֹ֣א 10:יָדָ֔עוּ 11:לָכֵ֞ן 12:יִפְּל֣וּ 13:בַנֹּפְלִ֗ים 14:בְּעֵ֧ת 15:פְּקֻדָּתָ֛ם 16:יִכָּשְׁל֖וּ 17:אָמַ֥ר 18:יְהוָֽה׃
+EN: Are they#0 ashamed of the#0 abomination they#1 have#0 committed? No, they#2 have#1 no shame at all; they#3 do not even know how to blush. So they#4 will#0 fall among the#1 fallen; when I punish them, they#5 will#1 collapse, says the#2 LORD.
+g 0 = Are they ashamed
+g 3 = they#1 have committed
+g 11 = So
+g 12 = they#4 will fall
+g 13 = among the fallen
+g 14 = when
+g 15 = I punish them
+g 16 = they#5 will collapse
+g 17 = says
+g 18 = the#2 LORD
+g 1 = of
+g 2 = the#0 abomination
+s 4 = emphatic force is represented in the English at-all phrase
+g 5 7 = they#2 have + shame
+g 6 = No + no
+g 8 = even + how to blush
+g 9 = not
+g 10 = they#3 do + know
+t at all = English makes the emphasis explicit
+
+@ 8:13
+HE: אָסֹ֥ף אֲסִיפֵ֖ם נְאֻם־יְהֹוָ֑ה אֵין֩ עֲנָבִ֨ים בַּגֶּ֜פֶן וְאֵ֧ין תְּאֵנִ֣ים בַּתְּאֵנָ֗ה וְהֶֽעָלֶה֙ נָבֵ֔ל וָאֶתֵּ֥ן לָהֶ֖ם יַעַבְרֽוּם׃
+TOK: 0:אָסֹ֥ף 1:אֲסִיפֵ֖ם 2:נְאֻם־ 3:יְהֹוָ֑ה 4:אֵין֩ 5:עֲנָבִ֨ים 6:בַּגֶּ֜פֶן 7:וְאֵ֧ין 8:תְּאֵנִ֣ים 9:בַּתְּאֵנָ֗ה 10:וְהֶֽעָלֶה֙ 11:נָבֵ֔ל 12:וָאֶתֵּ֥ן 13:לָהֶ֖ם 14:יַעַבְרֽוּם׃
+EN: I#0 will#0 take away their harvest, declares the#0 LORD. There will#1 be#0 no grapes on#0 the#1 vine, nor figs on#1 the#2 tree, and even the#3 leaf will#2 wither. Whatever I#1 have given them#0 will#3 be#1 lost to them#1.”
+g 2 = declares
+g 3 = the#0 LORD
+g 4 = There will be no
+g 5 = grapes
+g 6 = on#0 the vine
+g 7 = nor
+g 8 = figs
+g 9 = on#1 the tree
+g 11 = will#2 wither
+g 13 = them#0
+g 14 = will#3 be lost to them
+g 0 1 = I#0 will take away their harvest
+g 10 = and + the#3 leaf
+g 12 = I#1 have given
+t even = supplied emphasis
+t Whatever = English makes the implied thing given explicit
+
+@ 8:14
+HE: עַל־מָה֙ אֲנַ֣חְנוּ יֹֽשְׁבִ֔ים הֵֽאָסְפ֗וּ וְנָב֛וֹא אֶל־עָרֵ֥י הַמִּבְצָ֖ר וְנִדְּמָה־שָּׁ֑ם כִּי֩ יְהוָ֨ה אֱלֹהֵ֤ינוּ הֲדִמָּ֙נוּ֙ וַיַּשְׁקֵ֣נוּ מֵי־רֹ֔אשׁ כִּ֥י חָטָ֖אנוּ לַיהוָֽה׃
+TOK: 0:עַל־ 1:מָה֙ 2:אֲנַ֣חְנוּ 3:יֹֽשְׁבִ֔ים 4:הֵֽאָסְפ֗וּ 5:וְנָב֛וֹא 6:אֶל־ 7:עָרֵ֥י 8:הַמִּבְצָ֖ר 9:וְנִדְּמָה־ 10:שָּׁ֑ם 11:כִּי֩ 12:יְהוָ֨ה 13:אֱלֹהֵ֤ינוּ 14:הֲדִמָּ֙נוּ֙ 15:וַיַּשְׁקֵ֣נוּ 16:מֵי־ 17:רֹ֔אשׁ 18:כִּ֥י 19:חָטָ֖אנוּ 20:לַיהוָֽה׃
+EN: Why are we#0 just sitting here? Gather together, let us#0 flee to#0 the#0 fortified cities and perish there, for the#1 LORD#0 our God has#0 doomed us#1. He has#1 given us#2 poisoned water to#1 drink, because we#1 have sinned against the#2 LORD#1.
+g 4 = Gather together
+g 5 = let us flee
+g 6 = to#0
+g 7 = cities
+g 8 = the#0 fortified
+g 9 = and perish
+g 10 = there
+g 11 = for
+g 12 = the#1 LORD
+g 13 = our God
+g 14 = has#0 doomed us
+g 16 = water
+g 18 = because
+g 19 = we#1 have sinned
+g 20 = against the LORD
+g 0 1 = Why
+g 2 = we#0
+g 3 = are + sitting
+g 15 = He has given us + to#1 drink
+g 17 = poisoned
+t just = supplied emphasis
+t here = BSB supplies the location of sitting
+
+@ 8:15
+HE: קַוֵּ֥ה לְשָׁל֖וֹם וְאֵ֣ין ט֑וֹב לְעֵ֥ת מַרְפֵּ֖ה וְהִנֵּ֥ה בְעָתָֽה׃
+TOK: 0:קַוֵּ֥ה 1:לְשָׁל֖וֹם 2:וְאֵ֣ין 3:ט֑וֹב 4:לְעֵ֥ת 5:מַרְפֵּ֖ה 6:וְהִנֵּ֥ה 7:בְעָתָֽה׃
+EN: We hoped for#0 peace, but#0 no good has come, for#1 a time of healing, but#1 there was only terror.
+g 0 = We hoped
+g 1 = for#0 peace
+g 2 = but#0 no
+g 3 = good
+g 4 = for#1 a time
+g 5 = of healing
+g 6 = but#1
+g 7 = terror
+t has come = English supplies the outcome of the negative existential
+t there was only = English supplies the existential and restrictive emphasis
+
+@ 8:16
+HE: מִדָּ֤ן נִשְׁמַע֙ נַחְרַ֣ת סוּסָ֔יו מִקּוֹל֙ מִצְהֲל֣וֹת אַבִּירָ֔יו רָעֲשָׁ֖ה כָּל־הָאָ֑רֶץ וַיָּב֗וֹאוּ וַיֹּֽאכְלוּ֙ אֶ֣רֶץ וּמְלוֹאָ֔הּ עִ֖יר וְיֹ֥שְׁבֵי בָֽהּ׃
+TOK: 0:מִדָּ֤ן 1:נִשְׁמַע֙ 2:נַחְרַ֣ת 3:סוּסָ֔יו 4:מִקּוֹל֙ 5:מִצְהֲל֣וֹת 6:אַבִּירָ֔יו 7:רָעֲשָׁ֖ה 8:כָּל־ 9:הָאָ֑רֶץ 10:וַיָּב֗וֹאוּ 11:וַיֹּֽאכְלוּ֙ 12:אֶ֣רֶץ 13:וּמְלוֹאָ֔הּ 14:עִ֖יר 15:וְיֹ֥שְׁבֵי 16:בָֽהּ׃
+EN: The snorting of#0 enemy horses is heard from Dan. At the#0 sound of#1 the#1 neighing of#2 mighty steeds, the#2 whole land#0 quakes. They come to devour the#3 land#1 and#0 everything in#0 it#0, the#4 city and#1 all who dwell in#1 it#1.
+g 0 = from Dan
+g 1 = is heard
+g 2 = The snorting
+g 3 = of#0 enemy horses
+g 4 = At the sound
+g 5 = of#1 the neighing
+g 6 = of#2 mighty steeds
+g 7 = quakes
+g 8 = the#2 whole
+g 9 = land#0
+g 10 = They come
+g 11 = to devour
+g 12 = the#3 land
+g 13 = and#0 everything in it
+g 14 = the#4 city
+g 15 = and#1 all who dwell
+g 16 = in#1 it
+
+@ 8:17
+HE: כִּי֩ הִנְנִ֨י מְשַׁלֵּ֜חַ בָּכֶ֗ם נְחָשִׁים֙ צִפְעֹנִ֔ים אֲשֶׁ֥ר אֵין־לָהֶ֖ם לָ֑חַשׁ וְנִשְּׁכ֥וּ אֶתְכֶ֖ם נְאֻם־יְהוָֽה׃
+TOK: 0:כִּי֩ 1:הִנְנִ֨י 2:מְשַׁלֵּ֜חַ 3:בָּכֶ֗ם 4:נְחָשִׁים֙ 5:צִפְעֹנִ֔ים 6:אֲשֶׁ֥ר 7:אֵין־ 8:לָהֶ֖ם 9:לָ֑חַשׁ 10:וְנִשְּׁכ֥וּ 11:אֶתְכֶ֖ם 12:נְאֻם־ 13:יְהוָֽה׃
+EN: “For behold, I will#0 send snakes among you#0, vipers that cannot be charmed, and they will#1 bite you#1,” declares the LORD.
+g 0 = For
+g 3 = among you
+g 4 = snakes
+g 5 = vipers
+g 6 = that
+g 10 = and they will bite
+g 11 = you#1
+g 12 = declares
+g 13 = the LORD
+g 1 = behold + I
+g 2 = will#0 send
+g 7 8 = cannot
+g 9 = be charmed
+
+@ 8:18
+HE: מַבְלִ֥יגִיתִ֖י עֲלֵ֣י יָג֑וֹן עָלַ֖י לִבִּ֥י דַוָּֽי׃
+TOK: 0:מַבְלִ֥יגִיתִ֖י 1:עֲלֵ֣י 2:יָג֑וֹן 3:עָלַ֖י 4:לִבִּ֥י 5:דַוָּֽי׃
+EN: My sorrow is#0 beyond healing; my heart is#1 faint within me.
+g 3 = within me
+g 4 = my heart
+g 5 = faint
+s 0 = jer-8-18: the BSB prints the Greek incurable sense over the local comfort expression
+s 1 = local preposition belongs to the recast Hebrew expression
+g 2 = My sorrow
+t beyond healing = jer-8-18: the BSB expresses the Greek incurable sense
+t is#0 = supplied copula
+t is#1 = supplied copula
+
+@ 8:19
+HE: הִנֵּה־ק֞וֹל שַֽׁוְעַ֣ת בַּת־עַמִּ֗י מֵאֶ֙רֶץ֙ מַרְחַקִּ֔ים הַֽיהוָה֙ אֵ֣ין בְּצִיּ֔וֹן אִם־מַלְכָּ֖הּ אֵ֣ין בָּ֑הּ מַדּ֗וּעַ הִכְעִס֛וּנִי בִּפְסִלֵיהֶ֖ם בְּהַבְלֵ֥י נֵכָֽר׃
+TOK: 0:הִנֵּה־ 1:ק֞וֹל 2:שַֽׁוְעַ֣ת 3:בַּת־ 4:עַמִּ֗י 5:מֵאֶ֙רֶץ֙ 6:מַרְחַקִּ֔ים 7:הַֽיהוָה֙ 8:אֵ֣ין 9:בְּצִיּ֔וֹן 10:אִם־ 11:מַלְכָּ֖הּ 12:אֵ֣ין 13:בָּ֑הּ 14:מַדּ֗וּעַ 15:הִכְעִס֛וּנִי 16:בִּפְסִלֵיהֶ֖ם 17:בְּהַבְלֵ֥י 18:נֵכָֽר׃
+EN: Listen to#0 the#0 cry of#0 the#1 daughter of#1 my people from a land far away:   “Is#0 the#2 LORD no#0 longer#0 in Zion? Is#1 her King no#1 longer#1 there?”   “Why have they provoked Me to#1 anger with#0 their#0 carved images, with#1 their#1 worthless foreign idols?”
+g 3 = of#0 the daughter
+g 4 = of#1 my people
+g 7 = the#2 LORD
+g 12 = no#1 longer
+g 13 = there
+g 14 = Why
+g 15 = have they provoked Me to anger
+g 16 = with#0 their carved images
+g 0 1 = Listen
+g 2 = to#0 the cry
+g 5 = from a land
+g 6 = far away
+g 8 = no#0 longer
+g 9 = in Zion
+g 10 = Is#1
+g 11 = her King
+g 17 = with#1 + worthless + idols
+g 18 = foreign
+t their#1 = supplied possessive
+t Is#0 = supplied copula of the first question
+
+@ 8:20
+HE: עָבַ֥ר קָצִ֖יר כָּ֣לָה קָ֑יִץ וַאֲנַ֖חְנוּ ל֥וֹא נוֹשָֽׁעְנוּ׃
+TOK: 0:עָבַ֥ר 1:קָצִ֖יר 2:כָּ֣לָה 3:קָ֑יִץ 4:וַאֲנַ֖חְנוּ 5:ל֥וֹא 6:נוֹשָֽׁעְנוּ׃
+EN: “The harvest has#0 passed, the summer has#1 ended, but we have not been saved.”
+g 0 = has#0 passed
+g 1 = The harvest
+g 2 = has#1 ended
+g 3 = the summer
+g 4 = but we
+g 5 = not
+g 6 = have + been saved
+
+@ 8:21
+HE: עַל־שֶׁ֥בֶר בַּת־עַמִּ֖י הָשְׁבָּ֑רְתִּי קָדַ֕רְתִּי שַׁמָּ֖ה הֶחֱזִקָֽתְנִי׃
+TOK: 0:עַל־ 1:שֶׁ֥בֶר 2:בַּת־ 3:עַמִּ֖י 4:הָשְׁבָּ֑רְתִּי 5:קָדַ֕רְתִּי 6:שַׁמָּ֖ה 7:הֶחֱזִקָֽתְנִי׃
+EN: For the#0 brokenness of#0 the#1 daughter of#1 my people I#0 am crushed. I#1 mourn; horror has gripped me.
+g 0 = For
+g 1 = the#0 brokenness
+g 2 = of#0 the daughter
+g 3 = of#1 my people
+g 4 = I#0 am crushed
+g 5 = I#1 mourn
+g 6 = horror
+g 7 = has gripped me
+
+@ 8:22
+HE: הַצֳּרִי֙ אֵ֣ין בְּגִלְעָ֔ד אִם־רֹפֵ֖א אֵ֣ין שָׁ֑ם כִּ֗י מַדּ֙וּעַ֙ לֹ֣א עָֽלְתָ֔ה אֲרֻכַ֖ת בַּת־עַמִּֽי׃
+TOK: 0:הַצֳּרִי֙ 1:אֵ֣ין 2:בְּגִלְעָ֔ד 3:אִם־ 4:רֹפֵ֖א 5:אֵ֣ין 6:שָׁ֑ם 7:כִּ֗י 8:מַדּ֙וּעַ֙ 9:לֹ֣א 10:עָֽלְתָ֔ה 11:אֲרֻכַ֖ת 12:בַּת־ 13:עַמִּֽי׃
+EN: Is#0 there#0 no#0 balm in Gilead? Is#1 no#1 physician there#1? Why then has the#0 health of#0 the#1 daughter of#1 my people not been restored?
+g 0 = balm
+g 1 = Is#0 there no
+g 2 = in Gilead
+g 4 = physician
+g 6 = there#1
+g 7 = then
+g 8 = Why
+g 9 = not
+g 12 = of#0 the daughter
+g 13 = of#1 my people
+g 3 = Is#1
+g 5 = no#1
+g 10 = has + been restored
+g 11 = the#0 health

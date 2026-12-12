@@ -1,0 +1,949 @@
+# Old Testament BSB review: 2 Kings 23
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 23:1
+HE: וַיִּשְׁלַ֖ח הַמֶּ֑לֶךְ וַיַּאַסְפ֣וּ אֵלָ֔יו כָּל־זִקְנֵ֥י יְהוּדָ֖ה וִירוּשָׁלִָֽם׃
+TOK: 0:וַיִּשְׁלַ֖ח 1:הַמֶּ֑לֶךְ 2:וַיַּאַסְפ֣וּ 3:אֵלָ֔יו 4:כָּל־ 5:זִקְנֵ֥י 6:יְהוּדָ֖ה 7:וִירוּשָׁלִָֽם׃
+EN: Then the#0 king summoned all the#1 elders of Judah and Jerusalem.
+g 0 = Then + summoned
+g 1 = the#0 king
+g 4 = all
+g 5 = the#1 elders
+g 6 = of Judah
+g 7 = and Jerusalem
+s 2 3 = The BSB expresses their gathering to the king as the result implied by summoned.
+
+@ 23:2
+HE: וַיַּ֣עַל הַמֶּ֣לֶךְ בֵּית־יְהוָ֡ה וְכָל־אִ֣ישׁ יְהוּדָה֩ וְכָל־יֹשְׁבֵ֨י יְרוּשָׁלִַ֜ם אִתּ֗וֹ וְהַכֹּֽהֲנִים֙ וְהַנְּבִיאִ֔ים וְכָל־הָעָ֖ם לְמִקָּטֹ֣ן וְעַד־גָּד֑וֹל וַיִּקְרָ֣א בְאָזְנֵיהֶ֗ם אֶת־כָּל־דִּבְרֵי֙ סֵ֣פֶר הַבְּרִ֔ית הַנִּמְצָ֖א בְּבֵ֥ית יְהוָֽה׃
+TOK: 0:וַיַּ֣עַל 1:הַמֶּ֣לֶךְ 2:בֵּית־ 3:יְהוָ֡ה 4:וְכָל־ 5:אִ֣ישׁ 6:יְהוּדָה֩ 7:וְכָל־ 8:יֹשְׁבֵ֨י 9:יְרוּשָׁלִַ֜ם 10:אִתּ֗וֹ 11:וְהַכֹּֽהֲנִים֙ 12:וְהַנְּבִיאִ֔ים 13:וְכָל־ 14:הָעָ֖ם 15:לְמִקָּטֹ֣ן 16:וְעַד־ 17:גָּד֑וֹל 18:וַיִּקְרָ֣א 19:בְאָזְנֵיהֶ֗ם 20:אֶת־ 21:כָּל־ 22:דִּבְרֵי֙ 23:סֵ֣פֶר 24:הַבְּרִ֔ית 25:הַנִּמְצָ֖א 26:בְּבֵ֥ית 27:יְהוָֽה׃
+EN: And he#0 went up to the#0 house#0 of#0 the#1 LORD#0 with all#0 the#2 people#0 of#1 Judah and#0 Jerusalem, as#0 well as#1 the#3 priests and#1 the#4 prophets—all#1 the#5 people#1 small and#2 great—and#3 in#0 their hearing he#1 read all#2 the#6 words of#2 the#7 Book of#3 the#8 Covenant that had been found in#1 the#9 house#1 of#4 the#10 LORD#1.
+g 1 = he#0
+g 3 = of#0 the LORD
+g 6 = of#1 Judah
+g 7 = and#0
+g 9 = Jerusalem
+g 12 = and#1 the prophets
+g 13 = all#1
+g 14 = the#5 people
+g 15 = small
+g 16 = and#2
+g 17 = great
+g 18 = and#3 + he#1 read
+g 19 = in#0 their hearing
+g 21 = all#2
+g 22 = the#6 words
+g 23 = of#2 the Book
+g 24 = of#3 the Covenant
+g 25 = that had been found
+g 26 = in#1 the house
+g 27 = of#4 the LORD
+g 0 = And + went up to
+g 2 = the#0 house
+g 4 = all#0
+g 5 = the#2 people
+g 10 = with
+g 11 = as#0 well as + the#3 priests
+s 8 = The BSB states people once for the inhabitants of Judah and Jerusalem.
+s 20 = Direct-object marker without separate English wording.
+
+@ 23:3
+HE: וַיַּעֲמֹ֣ד הַ֠מֶּלֶךְ עַֽל־הָ֨עַמּ֜וּד וַיִּכְרֹ֥ת אֶֽת־הַבְּרִ֣ית׀ לִפְנֵ֣י יְהוָ֗ה לָלֶ֜כֶת אַחַ֤ר יְהוָה֙ וְלִשְׁמֹ֨ר מִצְוֺתָ֜יו וְאֶת־עֵדְוֺתָ֤יו וְאֶת־חֻקֹּתָיו֙ בְּכָל־לֵ֣ב וּבְכָל־נֶ֔פֶשׁ לְהָקִ֗ים אֶת־דִּבְרֵי֙ הַבְּרִ֣ית הַזֹּ֔את הַכְּתֻבִ֖ים עַל־הַסֵּ֣פֶר הַזֶּ֑ה וַיַּעֲמֹ֥ד כָּל־הָעָ֖ם בַּבְּרִֽית׃
+TOK: 0:וַיַּעֲמֹ֣ד 1:הַ֠מֶּלֶךְ 2:עַֽל־ 3:הָ֨עַמּ֜וּד 4:וַיִּכְרֹ֥ת 5:אֶֽת־ 6:הַבְּרִ֣ית׀ 7:לִפְנֵ֣י 8:יְהוָ֗ה 9:לָלֶ֜כֶת 10:אַחַ֤ר 11:יְהוָה֙ 12:וְלִשְׁמֹ֨ר 13:מִצְוֺתָ֜יו 14:וְאֶת־ 15:עֵדְוֺתָ֤יו 16:וְאֶת־ 17:חֻקֹּתָיו֙ 18:בְּכָל־ 19:לֵ֣ב 20:וּבְכָל־ 21:נֶ֔פֶשׁ 22:לְהָקִ֗ים 23:אֶת־ 24:דִּבְרֵי֙ 25:הַבְּרִ֣ית 26:הַזֹּ֔את 27:הַכְּתֻבִ֖ים 28:עַל־ 29:הַסֵּ֣פֶר 30:הַזֶּ֑ה 31:וַיַּעֲמֹ֥ד 32:כָּל־ 33:הָעָ֖ם 34:בַּבְּרִֽית׃
+EN: So the#0 king stood by the#1 pillar and#0 made a covenant#0 before the#2 LORD#0 to#0 follow the#3 LORD#1 and#1 to#1 keep His commandments, decrees, and#2 statutes with all#0 his#0 heart and#3 all#1 his#1 soul, and#4 to#2 carry out the#4 words of this#0 covenant#1 that were written in this#1 book. And all#2 the#5 people entered into the#6 covenant#2.
+g 0 = So + stood
+g 1 = the#0 king
+g 2 = by
+g 3 = the#1 pillar
+g 4 = and#0 made
+g 6 = a covenant
+g 7 = before
+g 8 = the#2 LORD
+g 11 = the#3 LORD
+g 12 = and#1 to keep
+g 13 = His commandments
+g 15 = decrees
+g 16 = and#2
+g 17 = statutes
+g 18 = with all
+g 19 = heart
+g 20 = and#3 all
+g 21 = soul
+g 24 = the#4 words
+g 27 = that were written
+g 28 = in
+g 29 = book
+g 30 = this#1
+g 31 = And + entered
+g 32 = all#2
+g 33 = the#5 people
+g 34 = into the covenant
+g 9 10 = to#0 follow
+g 22 = to#2 carry out
+g 25 = of + covenant#1
+g 26 = this#0
+s 5 14 23 = Direct-object markers without separate English wording.
+t his#0 = English explicitly identifies whose heart is in view.
+t his#1 = English explicitly identifies whose soul is in view.
+t and#4 = English joins the covenant commitments with a coordinating conjunction.
+
+@ 23:4
+HE: וַיְצַ֣ו הַמֶּ֡לֶךְ אֶת־חִלְקִיָּהוּ֩ הַכֹּהֵ֨ן הַגָּד֜וֹל וְאֶת־כֹּהֲנֵ֣י הַמִּשְׁנֶה֮ וְאֶת־שֹׁמְרֵ֣י הַסַּף֒ לְהוֹצִיא֙ מֵהֵיכַ֣ל יְהוָ֔ה אֵ֣ת כָּל־הַכֵּלִ֗ים הָֽעֲשׂוּיִם֙ לַבַּ֣עַל וְלָֽאֲשֵׁרָ֔ה וּלְכֹ֖ל צְבָ֣א הַשָּׁמָ֑יִם וַֽיִּשְׂרְפֵ֞ם מִח֤וּץ לִירוּשָׁלִַ֙ם֙ בְּשַׁדְמ֣וֹת קִדְר֔וֹן וְנָשָׂ֥א אֶת־עֲפָרָ֖ם בֵּֽית־אֵֽל׃
+TOK: 0:וַיְצַ֣ו 1:הַמֶּ֡לֶךְ 2:אֶת־ 3:חִלְקִיָּהוּ֩ 4:הַכֹּהֵ֨ן 5:הַגָּד֜וֹל 6:וְאֶת־ 7:כֹּהֲנֵ֣י 8:הַמִּשְׁנֶה֮ 9:וְאֶת־ 10:שֹׁמְרֵ֣י 11:הַסַּף֒ 12:לְהוֹצִיא֙ 13:מֵהֵיכַ֣ל 14:יְהוָ֔ה 15:אֵ֣ת 16:כָּל־ 17:הַכֵּלִ֗ים 18:הָֽעֲשׂוּיִם֙ 19:לַבַּ֣עַל 20:וְלָֽאֲשֵׁרָ֔ה 21:וּלְכֹ֖ל 22:צְבָ֣א 23:הַשָּׁמָ֑יִם 24:וַֽיִּשְׂרְפֵ֞ם 25:מִח֤וּץ 26:לִירוּשָׁלִַ֙ם֙ 27:בְּשַׁדְמ֣וֹת 28:קִדְר֔וֹן 29:וְנָשָׂ֥א 30:אֶת־ 31:עֲפָרָ֖ם 32:בֵּֽית־ 33:אֵֽל׃
+EN: Then the#0 king commanded Hilkiah the#1 high priest, the#2 priests second in#0 rank, and#0 the#3 doorkeepers to#0 remove from the#4 temple of#0 the#5 LORD all#0 the#6 articles made for Baal, Asherah, and#1 all#1 the#7 host of#1 heaven. And he burned them outside Jerusalem in#1 the#8 fields of#2 Kidron and#2 carried their ashes to#1 Bethel.
+g 0 = Then + commanded
+g 1 = the#0 king
+g 3 = Hilkiah
+g 7 = the#2 priests
+g 8 = second in rank
+g 12 = to#0 remove
+g 13 = from the temple
+g 14 = of#0 the LORD
+g 16 = all#0
+g 17 = the#6 articles
+g 18 = made
+g 19 = for Baal
+g 20 = Asherah
+g 21 = and#1 all
+g 22 = the#7 host
+g 23 = of#1 heaven
+g 24 = And he burned them
+g 25 = outside
+g 26 = Jerusalem
+g 27 = in#1 the fields
+g 28 = of#2 Kidron
+g 31 = their ashes
+g 4 = the#1 + priest
+g 5 = high
+g 9 = and#0
+g 10 11 = the#3 doorkeepers
+g 29 = and#2 carried + to#1
+g 32 33 = Bethel
+s 2 15 30 = Direct-object markers without separate English wording.
+s 6 = The English list gives only a comma before the second group.
+
+@ 23:5
+HE: וְהִשְׁבִּ֣ית אֶת־הַכְּמָרִ֗ים אֲשֶׁ֤ר נָֽתְנוּ֙ מַלְכֵ֣י יְהוּדָ֔ה וַיְקַטֵּ֤ר בַּבָּמוֹת֙ בְּעָרֵ֣י יְהוּדָ֔ה וּמְסִבֵּ֖י יְרוּשָׁלִָ֑ם וְאֶת־הַֽמְקַטְּרִ֣ים לַבַּ֗עַל לַשֶּׁ֤מֶשׁ וְלַיָּרֵ֙חַ֙ וְלַמַּזָּל֔וֹת וּלְכֹ֖ל צְבָ֥א הַשָּׁמָֽיִם׃
+TOK: 0:וְהִשְׁבִּ֣ית 1:אֶת־ 2:הַכְּמָרִ֗ים 3:אֲשֶׁ֤ר 4:נָֽתְנוּ֙ 5:מַלְכֵ֣י 6:יְהוּדָ֔ה 7:וַיְקַטֵּ֤ר 8:בַּבָּמוֹת֙ 9:בְּעָרֵ֣י 10:יְהוּדָ֔ה 11:וּמְסִבֵּ֖י 12:יְרוּשָׁלִָ֑ם 13:וְאֶת־ 14:הַֽמְקַטְּרִ֣ים 15:לַבַּ֗עַל 16:לַשֶּׁ֤מֶשׁ 17:וְלַיָּרֵ֙חַ֙ 18:וְלַמַּזָּל֔וֹת 19:וּלְכֹ֖ל 20:צְבָ֥א 21:הַשָּׁמָֽיִם׃
+EN: Josiah also did away with the#0 idolatrous priests ordained by the#1 kings of#0 Judah#0 to#0 burn incense#0 on the#2 high places#0 of#1 the#3 cities of#2 Judah#1 and#0 in the#4 places#1 all#0 around Jerusalem—those who had burned incense#1 to#1 Baal, to#2 the#5 sun and#1 moon, to#3 the#6 constellations, and#2 to#4 all#1 the#7 host of#3 heaven.
+g 0 = also did away with
+g 2 = the#0 idolatrous priests
+g 4 = ordained
+g 5 = by the kings
+g 6 = of#0 Judah
+g 7 = to#0 burn incense
+g 8 = on the high places
+g 9 = of#1 the cities
+g 10 = of#2 Judah
+g 11 = and#0 in the places all around
+g 12 = Jerusalem
+g 14 = those who had burned incense
+g 15 = to#1 Baal
+g 16 = to#2 the sun
+g 17 = and#1 moon
+g 18 = to#3 the constellations
+g 19 = and#2 to all
+g 20 = the#7 host
+g 21 = of#3 heaven
+s 1 = Direct-object marker without separate English wording.
+s 3 = The BSB gives ordained as an adjectival construction without a relative pronoun.
+s 13 = The next category is appositive in English and has no separate conjunction or object marker.
+t Josiah = English identifies the subject of the removal from context.
+
+@ 23:6
+HE: וַיֹּצֵ֣א אֶת־הָאֲשֵׁרָה֩ מִבֵּ֨ית יְהוָ֜ה מִח֤וּץ לִירוּשָׁלִַ֙ם֙ אֶל־נַ֣חַל קִדְר֔וֹן וַיִּשְׂרֹ֥ף אֹתָ֛הּ בְּנַ֥חַל קִדְר֖וֹן וַיָּ֣דֶק לְעָפָ֑ר וַיַּשְׁלֵךְ֙ אֶת־עֲפָרָ֔הּ עַל־קֶ֖בֶר בְּנֵ֥י הָעָֽם׃
+TOK: 0:וַיֹּצֵ֣א 1:אֶת־ 2:הָאֲשֵׁרָה֩ 3:מִבֵּ֨ית 4:יְהוָ֜ה 5:מִח֤וּץ 6:לִירוּשָׁלִַ֙ם֙ 7:אֶל־ 8:נַ֣חַל 9:קִדְר֔וֹן 10:וַיִּשְׂרֹ֥ף 11:אֹתָ֛הּ 12:בְּנַ֥חַל 13:קִדְר֖וֹן 14:וַיָּ֣דֶק 15:לְעָפָ֑ר 16:וַיַּשְׁלֵךְ֙ 17:אֶת־ 18:עֲפָרָ֔הּ 19:עַל־ 20:קֶ֖בֶר 21:בְּנֵ֥י 22:הָעָֽם׃
+EN: He brought the#0 Asherah pole from the#1 house of#0 the#2 LORD to#0 the#3 Kidron Valley outside Jerusalem, and#0 there he burned it#0, ground it#1 to#1 powder, and#1 threw its dust on the#4 graves of#1 the#5 common people.
+g 0 = He brought
+g 2 = the#0 Asherah pole
+g 3 = from the house
+g 4 = of#0 the LORD
+g 5 = outside
+g 6 = Jerusalem
+g 7 = to#0
+g 10 = and#0 + he burned
+g 11 = it#0
+g 14 = ground
+g 15 = to#1 powder
+g 16 = and#1 threw
+g 18 = its dust
+g 19 = on
+g 20 = the#4 graves
+g 8 = the#3 + Valley
+g 9 = Kidron
+g 12 13 = there
+g 21 22 = of#1 the common people
+s 1 17 = Direct-object markers without separate English wording.
+t it#1 = English supplies the object of grinding from the preceding burning.
+
+@ 23:7
+HE: וַיִּתֹּץ֙ אֶת־בָּתֵּ֣י הַקְּדֵשִׁ֔ים אֲשֶׁ֖ר בְּבֵ֣ית יְהוָ֑ה אֲשֶׁ֣ר הַנָּשִׁ֗ים אֹרְג֥וֹת שָׁ֛ם בָּתִּ֖ים לָאֲשֵׁרָֽה׃
+TOK: 0:וַיִּתֹּץ֙ 1:אֶת־ 2:בָּתֵּ֣י 3:הַקְּדֵשִׁ֔ים 4:אֲשֶׁ֖ר 5:בְּבֵ֣ית 6:יְהוָ֑ה 7:אֲשֶׁ֣ר 8:הַנָּשִׁ֗ים 9:אֹרְג֥וֹת 10:שָׁ֛ם 11:בָּתִּ֖ים 12:לָאֲשֵׁרָֽה׃
+EN: He also tore down the#0 quarters of#0 the#1 male shrine prostitutes that were in the#2 house of#1 the#3 LORD, where the#4 women had woven tapestries for Asherah.
+g 0 = He also tore down
+g 2 = the#0 quarters
+g 3 = of#0 the male shrine prostitutes
+g 4 = that
+g 5 = in the house
+g 6 = of#1 the LORD
+g 7 = where
+g 8 = the#4 women
+g 9 = had woven
+g 11 = tapestries
+g 12 = for Asherah
+s 1 = Direct-object marker without separate English wording.
+s 10 = The BSB leaves the place adverb implicit in where.
+t were = English supplies a copula in the identifying relative clause.
+
+@ 23:8
+HE: וַיָּבֵ֤א אֶת־כָּל־הַכֹּֽהֲנִים֙ מֵעָרֵ֣י יְהוּדָ֔ה וַיְטַמֵּ֣א אֶת־הַבָּמ֗וֹת אֲשֶׁ֤ר קִטְּרוּ־שָׁ֙מָּה֙ הַכֹּ֣הֲנִ֔ים מִגֶּ֖בַע עַד־בְּאֵ֣ר שָׁ֑בַע וְנָתַ֞ץ אֶת־בָּמ֣וֹת הַשְּׁעָרִ֗ים אֲשֶׁר־פֶּ֜תַח שַׁ֤עַר יְהוֹשֻׁ֙עַ֙ שַׂר־הָעִ֔יר אֲשֶֽׁר־עַל־שְׂמֹ֥אול אִ֖ישׁ בְּשַׁ֥עַר הָעִֽיר׃
+TOK: 0:וַיָּבֵ֤א 1:אֶת־ 2:כָּל־ 3:הַכֹּֽהֲנִים֙ 4:מֵעָרֵ֣י 5:יְהוּדָ֔ה 6:וַיְטַמֵּ֣א 7:אֶת־ 8:הַבָּמ֗וֹת 9:אֲשֶׁ֤ר 10:קִטְּרוּ־ 11:שָׁ֙מָּה֙ 12:הַכֹּ֣הֲנִ֔ים 13:מִגֶּ֖בַע 14:עַד־ 15:בְּאֵ֣ר 16:שָׁ֑בַע 17:וְנָתַ֞ץ 18:אֶת־ 19:בָּמ֣וֹת 20:הַשְּׁעָרִ֗ים 21:אֲשֶׁר־ 22:פֶּ֜תַח 23:שַׁ֤עַר 24:יְהוֹשֻׁ֙עַ֙ 25:שַׂר־ 26:הָעִ֔יר 27:אֲשֶֽׁר־ 28:עַל־ 29:שְׂמֹ֥אול 30:אִ֖ישׁ 31:בְּשַׁ֥עַר 32:הָעִֽיר׃
+EN: Then Josiah brought all the#0 priests#0 from#0 the#1 cities of#0 Judah and desecrated the#2 high#0 places#0, from#1 Geba to#0 Beersheba, where the#3 priests#1 had burned incense. He tore down the#4 high#1 places#1 of#1 the#5 gates at the#6 entrance of#2 the#7 gate#0 of#3 Joshua the#8 governor of#4 the#9 city#0, which was to#1 the#10 left of#5 the#11 city#1 gate#1.
+g 2 = all
+g 3 = the#0 priests
+g 4 = from#0 the cities
+g 5 = of#0 Judah
+g 6 = and desecrated
+g 8 = the#2 high places
+g 10 = had burned incense
+g 12 = the#3 priests
+g 14 = to#0
+g 15 16 = Beersheba
+g 17 = He tore down
+g 19 = the#4 high places
+g 20 = of#1 the gates
+g 22 = at the entrance
+g 23 = of#2 the gate
+g 24 = of#3 Joshua
+g 25 = the#8 governor
+g 26 = of#4 the city
+g 27 = which
+g 28 = to#1
+g 29 = the#10 left
+g 0 = Then + brought
+g 9 = where
+g 13 = from#1 Geba
+g 31 = of#5 + gate#1
+g 32 = the#11 city
+s 1 7 18 = Direct-object markers without separate English wording.
+s 11 = The English leaves there implicit with where.
+s 21 = The next relative particle is implicit before the phrase of location.
+s 30 = The person entering is implicit in the location to the left of the gate.
+t Josiah = English names the subject of brought from context.
+t was = English supplies a copula in the relative location.
+
+@ 23:9
+HE: אַ֗ךְ לֹ֤א יַֽעֲלוּ֙ כֹּהֲנֵ֣י הַבָּמ֔וֹת אֶל־מִזְבַּ֥ח יְהוָ֖ה בִּירוּשָׁלִָ֑ם כִּ֛י אִם־אָכְל֥וּ מַצּ֖וֹת בְּת֥וֹךְ אֲחֵיהֶֽם׃
+TOK: 0:אַ֗ךְ 1:לֹ֤א 2:יַֽעֲלוּ֙ 3:כֹּהֲנֵ֣י 4:הַבָּמ֔וֹת 5:אֶל־ 6:מִזְבַּ֥ח 7:יְהוָ֖ה 8:בִּירוּשָׁלִָ֑ם 9:כִּ֛י 10:אִם־ 11:אָכְל֥וּ 12:מַצּ֖וֹת 13:בְּת֥וֹךְ 14:אֲחֵיהֶֽם׃
+EN: Although the#0 priests#0 of#0 the#1 high places did not come up to the#2 altar of#1 the#3 LORD in Jerusalem, they ate unleavened bread with their fellow priests#1.
+g 0 = Although
+g 3 = the#0 priests
+g 4 = of#0 the high places
+g 5 = to
+g 6 = the#2 altar
+g 7 = of#1 the LORD
+g 8 = in Jerusalem
+g 11 = they ate
+g 12 = unleavened bread
+g 13 = with
+g 14 = their fellow priests
+g 1 = not
+g 2 = did + come up
+s 9 10 = The adversative relation is implicit after the opening although.
+
+@ 23:10
+HE: וְטִמֵּ֣א אֶת־הַתֹּ֔פֶת אֲשֶׁ֖ר בְּגֵ֣י בני־הִנֹּ֑ם לְבִלְתִּ֗י לְהַעֲבִ֨יר אִ֜ישׁ אֶת־בְּנ֧וֹ וְאֶת־בִּתּ֛וֹ בָּאֵ֖שׁ לַמֹּֽלֶךְ׃
+TOK: 0:וְטִמֵּ֣א 1:אֶת־ 2:הַתֹּ֔פֶת 3:אֲשֶׁ֖ר 4:בְּגֵ֣י 5:בני־ 6:הִנֹּ֑ם 7:לְבִלְתִּ֗י 8:לְהַעֲבִ֨יר 9:אִ֜ישׁ 10:אֶת־ 11:בְּנ֧וֹ 12:וְאֶת־ 13:בִּתּ֛וֹ 14:בָּאֵ֖שׁ 15:לַמֹּֽלֶךְ׃
+EN: He also desecrated Topheth in#0 the#0 Valley of Ben-hinnom so that no one could sacrifice his son or daughter in#1 the#1 fire to Molech.
+g 0 = He also desecrated
+g 2 = Topheth
+g 4 = in#0 the Valley
+g 7 = so that no
+g 8 = could sacrifice
+g 9 = one
+g 11 = his son
+g 14 = in#1 the fire
+g 15 = to Molech
+g 5 6 = of Ben-hinnom // Written בני; read בֶן, matching the singular place name used by the BSB.
+g 12 = or
+g 13 = daughter
+s 1 10 = Direct-object markers without separate English wording.
+s 3 = The location does not use a separate relative word in English.
+
+@ 23:11
+HE: וַיַּשְׁבֵּ֣ת אֶת־הַסּוּסִ֗ים אֲשֶׁ֣ר נָתְנוּ֩ מַלְכֵ֨י יְהוּדָ֤ה לַשֶּׁ֙מֶשׁ֙ מִבֹּ֣א בֵית־יְהוָ֔ה אֶל־לִשְׁכַּת֙ נְתַן־מֶ֣לֶךְ הַסָּרִ֔יס אֲשֶׁ֖ר בַּפַּרְוָרִ֑ים וְאֶת־מַרְכְּב֥וֹת הַשֶּׁ֖מֶשׁ שָׂרַ֥ף בָּאֵֽשׁ׃
+TOK: 0:וַיַּשְׁבֵּ֣ת 1:אֶת־ 2:הַסּוּסִ֗ים 3:אֲשֶׁ֣ר 4:נָתְנוּ֩ 5:מַלְכֵ֨י 6:יְהוּדָ֤ה 7:לַשֶּׁ֙מֶשׁ֙ 8:מִבֹּ֣א 9:בֵית־ 10:יְהוָ֔ה 11:אֶל־ 12:לִשְׁכַּת֙ 13:נְתַן־ 14:מֶ֣לֶךְ 15:הַסָּרִ֔יס 16:אֲשֶׁ֖ר 17:בַּפַּרְוָרִ֑ים 18:וְאֶת־ 19:מַרְכְּב֥וֹת 20:הַשֶּׁ֖מֶשׁ 21:שָׂרַ֥ף 22:בָּאֵֽשׁ׃
+EN: And#0 he removed from the#0 entrance to#0 the#1 house of#0 the#2 LORD the#3 horses that the#4 kings of#1 Judah had dedicated to#1 the#5 sun#0. They were in the#6 court near the#7 chamber of#2 an official named Nathan-melech. And#1 Josiah burned up the#8 chariots of#3 the#9 sun#1.
+g 0 = And#0 he removed
+g 2 = the#3 horses
+g 3 = that
+g 4 = had dedicated
+g 5 = the#4 kings
+g 6 = of#1 Judah
+g 7 = to#1 the sun
+g 8 = from the entrance
+g 9 = to#0 the house
+g 10 = of#0 the LORD
+g 11 = near
+g 12 = the#7 chamber
+g 15 = of#2 an official
+g 17 = in the court
+g 18 = And#1
+g 19 = the#8 chariots
+g 20 = of#3 the sun
+g 21 = burned up
+g 13 14 = Nathan-melech
+s 1 = Direct-object marker without separate English wording.
+s 16 = The relative location becomes a new sentence in the BSB.
+s 22 = The use of fire is implicit in burned up.
+t named = English introduces the official's proper name.
+t They were = English supplies a new subject and copula before in the court.
+t Josiah = English supplies the king's name before the burning.
+
+@ 23:12
+HE: וְאֶֽת־הַֽמִּזְבְּח֡וֹת אֲשֶׁ֣ר עַל־הַגָּג֩ עֲלִיַּ֨ת אָחָ֜ז אֲשֶׁר־עָשׂ֣וּ׀ מַלְכֵ֣י יְהוּדָ֗ה וְאֶת־הַֽמִּזְבְּחוֹת֙ אֲשֶׁר־עָשָׂ֣ה מְנַשֶּׁ֗ה בִּשְׁתֵּ֛י חַצְר֥וֹת בֵּית־יְהוָ֖ה נָתַ֣ץ הַמֶּ֑לֶךְ וַיָּ֣רָץ מִשָּׁ֔ם וְהִשְׁלִ֥יךְ אֶת־עֲפָרָ֖ם אֶל־נַ֥חַל קִדְרֽוֹן׃
+TOK: 0:וְאֶֽת־ 1:הַֽמִּזְבְּח֡וֹת 2:אֲשֶׁ֣ר 3:עַל־ 4:הַגָּג֩ 5:עֲלִיַּ֨ת 6:אָחָ֜ז 7:אֲשֶׁר־ 8:עָשׂ֣וּ׀ 9:מַלְכֵ֣י 10:יְהוּדָ֗ה 11:וְאֶת־ 12:הַֽמִּזְבְּחוֹת֙ 13:אֲשֶׁר־ 14:עָשָׂ֣ה 15:מְנַשֶּׁ֗ה 16:בִּשְׁתֵּ֛י 17:חַצְר֥וֹת 18:בֵּית־ 19:יְהוָ֖ה 20:נָתַ֣ץ 21:הַמֶּ֑לֶךְ 22:וַיָּ֣רָץ 23:מִשָּׁ֔ם 24:וְהִשְׁלִ֥יךְ 25:אֶת־ 26:עֲפָרָ֖ם 27:אֶל־ 28:נַ֥חַל 29:קִדְרֽוֹן׃
+EN: He pulled down the#0 altars#0 that#0 the#1 kings of#0 Judah had#0 set#0 up#0 on the#2 roof near the#3 upper chamber of#1 Ahaz, and#0 the#4 altars#1 that#1 Manasseh had#1 set#1 up#1 in the#5 two courtyards of#2 the#6 house of#3 the#7 LORD. The king pulverized them there and#1 threw their dust into the#8 Kidron Valley.
+g 1 = the#0 altars
+g 3 = on
+g 4 = the#2 roof
+g 5 = near the upper chamber
+g 6 = of#1 Ahaz
+g 7 = that#0
+g 8 = had#0 set up
+g 9 = the#1 kings
+g 10 = of#0 Judah
+g 11 = and#0
+g 12 = the#4 altars
+g 13 = that#1
+g 14 = had#1 set up
+g 15 = Manasseh
+g 16 = in the two
+g 17 = courtyards
+g 18 = of#2 the house
+g 19 = of#3 the LORD
+g 20 = He pulled down
+g 21 = The king
+g 23 = there
+g 24 = and#1 threw
+g 26 = their dust
+g 27 = into
+g 28 = Valley
+g 29 = the#8 Kidron
+g 22 = pulverized them // The BSB takes the consonants וירץ in the sense of crushing, while the tagged vocalization is of running.
+s 0 25 = Direct-object markers without separate English wording.
+s 2 = The BSB leaves the first relative particle implicit in the identification at the roof.
+
+@ 23:13
+HE: וְֽאֶת־הַבָּמ֞וֹת אֲשֶׁ֣ר׀ עַל־פְּנֵ֣י יְרוּשָׁלִַ֗ם אֲשֶׁר֮ מִימִ֣ין לְהַר־הַמַּשְׁחִית֒ אֲשֶׁ֣ר בָּ֠נָה שְׁלֹמֹ֨ה מֶֽלֶךְ־יִשְׂרָאֵ֜ל לְעַשְׁתֹּ֣רֶת׀ שִׁקֻּ֣ץ צִידֹנִ֗ים וְלִכְמוֹשׁ֙ שִׁקֻּ֣ץ מוֹאָ֔ב וּלְמִלְכֹּ֖ם תּוֹעֲבַ֣ת בְּנֵֽי־עַמּ֑וֹן טִמֵּ֖א הַמֶּֽלֶךְ׃
+TOK: 0:וְֽאֶת־ 1:הַבָּמ֞וֹת 2:אֲשֶׁ֣ר׀ 3:עַל־ 4:פְּנֵ֣י 5:יְרוּשָׁלִַ֗ם 6:אֲשֶׁר֮ 7:מִימִ֣ין 8:לְהַר־ 9:הַמַּשְׁחִית֒ 10:אֲשֶׁ֣ר 11:בָּ֠נָה 12:שְׁלֹמֹ֨ה 13:מֶֽלֶךְ־ 14:יִשְׂרָאֵ֜ל 15:לְעַשְׁתֹּ֣רֶת׀ 16:שִׁקֻּ֣ץ 17:צִידֹנִ֗ים 18:וְלִכְמוֹשׁ֙ 19:שִׁקֻּ֣ץ 20:מוֹאָ֔ב 21:וּלְמִלְכֹּ֖ם 22:תּוֹעֲבַ֣ת 23:בְּנֵֽי־ 24:עַמּ֑וֹן 25:טִמֵּ֖א 26:הַמֶּֽלֶךְ׃
+EN: The king also desecrated the#0 high places east of#0 Jerusalem, to the#1 south of#1 the#2 Mount of#2 Corruption, which King Solomon of#3 Israel had built for#0 Ashtoreth the#3 abomination#0 of#4 the#4 Sidonians, for#1 Chemosh the#5 abomination#1 of#5 the#6 Moabites, and for#2 Milcom the#7 abomination#2 of#6 the#8 Ammonites.
+g 1 = the#0 high places
+g 5 = Jerusalem
+g 7 = to the south
+g 8 = of#1 the Mount
+g 9 = of#2 Corruption
+g 10 = which
+g 11 = had built
+g 12 = Solomon
+g 13 = King
+g 14 = of#3 Israel
+g 15 = for#0 Ashtoreth
+g 16 = the#3 abomination
+g 17 = of#4 the Sidonians
+g 18 = for#1 Chemosh
+g 19 = the#5 abomination
+g 20 = of#5 the Moabites
+g 21 = and for Milcom
+g 22 = the#7 abomination
+g 26 = The king
+g 0 = also
+g 3 4 = east of
+g 23 24 = of#6 the Ammonites
+g 25 = desecrated
+s 2 6 = Relative particles implicit before the English location phrases.
+
+@ 23:14
+HE: וְשִׁבַּר֙ אֶת־הַמַּצֵּב֔וֹת וַיִּכְרֹ֖ת אֶת־הָאֲשֵׁרִ֑ים וַיְמַלֵּ֥א אֶת־מְקוֹמָ֖ם עַצְמ֥וֹת אָדָֽם׃
+TOK: 0:וְשִׁבַּר֙ 1:אֶת־ 2:הַמַּצֵּב֔וֹת 3:וַיִּכְרֹ֖ת 4:אֶת־ 5:הָאֲשֵׁרִ֑ים 6:וַיְמַלֵּ֥א 7:אֶת־ 8:מְקוֹמָ֖ם 9:עַצְמ֥וֹת 10:אָדָֽם׃
+EN: He smashed the#0 sacred pillars to pieces, cut down the#1 Asherah poles, and covered the#2 sites with human bones.
+g 3 = cut down
+g 5 = the#1 Asherah poles
+g 8 = the#2 sites
+g 9 = bones
+g 0 = He smashed + to pieces
+g 2 = the#0 sacred pillars
+g 6 = and covered + with
+g 10 = human
+s 1 4 7 = Direct-object markers without separate English wording.
+
+@ 23:15
+HE: וְגַ֨ם אֶת־הַמִּזְבֵּ֜חַ אֲשֶׁ֣ר בְּבֵֽית־אֵ֗ל הַבָּמָה֙ אֲשֶׁ֨ר עָשָׂ֜ה יָרָבְעָ֤ם בֶּן־נְבָט֙ אֲשֶׁ֣ר הֶחֱטִ֣יא אֶת־יִשְׂרָאֵ֔ל גַּ֣ם אֶת־הַמִּזְבֵּ֧חַ הַה֛וּא וְאֶת־הַבָּמָ֖ה נָתָ֑ץ וַיִּשְׂרֹ֧ף אֶת־הַבָּמָ֛ה הֵדַ֥ק לְעָפָ֖ר וְשָׂרַ֥ף אֲשֵׁרָֽה׃
+TOK: 0:וְגַ֨ם 1:אֶת־ 2:הַמִּזְבֵּ֜חַ 3:אֲשֶׁ֣ר 4:בְּבֵֽית־ 5:אֵ֗ל 6:הַבָּמָה֙ 7:אֲשֶׁ֨ר 8:עָשָׂ֜ה 9:יָרָבְעָ֤ם 10:בֶּן־ 11:נְבָט֙ 12:אֲשֶׁ֣ר 13:הֶחֱטִ֣יא 14:אֶת־ 15:יִשְׂרָאֵ֔ל 16:גַּ֣ם 17:אֶת־ 18:הַמִּזְבֵּ֧חַ 19:הַה֛וּא 20:וְאֶת־ 21:הַבָּמָ֖ה 22:נָתָ֑ץ 23:וַיִּשְׂרֹ֧ף 24:אֶת־ 25:הַבָּמָ֛ה 26:הֵדַ֥ק 27:לְעָפָ֖ר 28:וְשָׂרַ֥ף 29:אֲשֵׁרָֽה׃
+EN: He even pulled down the#0 altar at Bethel, the#1 high#0 place#0 set up by Jeroboam son of Nebat, who had caused Israel to#0 sin. Then he burned#0 the#2 high#1 place#1, ground it to#1 powder, and burned#1 the#3 Asherah pole.
+g 2 = the#0 altar
+g 6 = the#1 high place
+g 8 = set up
+g 9 = by Jeroboam
+g 10 = son
+g 11 = of Nebat
+g 12 = who
+g 23 = Then he burned
+g 26 = ground
+g 27 = to#1 powder
+g 28 = and burned
+g 29 = the#3 Asherah pole
+g 0 = even
+g 4 5 = at Bethel
+g 13 = had caused + to#0 sin
+g 15 = Israel
+g 22 = He + pulled down
+g 25 = the#2 high place
+s 1 14 17 24 = Direct-object markers without separate English wording.
+s 3 7 = The relative particles are implicit after altar and high place.
+s 16 18 19 20 21 = The resumed object list is implicit after the BSB has already named the altar and high place.
+t it = English supplies the object of grinding from the preceding clause.
+
+@ 23:16
+HE: וַיִּ֣פֶן יֹאשִׁיָּ֗הוּ וַיַּ֨רְא אֶת־הַקְּבָרִ֤ים אֲשֶׁר־שָׁם֙ בָּהָ֔ר וַיִּשְׁלַ֗ח וַיִּקַּ֤ח אֶת־הָֽעֲצָמוֹת֙ מִן־הַקְּבָרִ֔ים וַיִּשְׂרֹ֥ף עַל־הַמִּזְבֵּ֖חַ וַֽיְטַמְּאֵ֑הוּ כִּדְבַ֣ר יְהוָ֗ה אֲשֶׁ֤ר קָרָא֙ אִ֣ישׁ הָאֱלֹהִ֔ים אֲשֶׁ֣ר קָרָ֔א אֶת־הַדְּבָרִ֖ים הָאֵֽלֶּה׃
+TOK: 0:וַיִּ֣פֶן 1:יֹאשִׁיָּ֗הוּ 2:וַיַּ֨רְא 3:אֶת־ 4:הַקְּבָרִ֤ים 5:אֲשֶׁר־ 6:שָׁם֙ 7:בָּהָ֔ר 8:וַיִּשְׁלַ֗ח 9:וַיִּקַּ֤ח 10:אֶת־ 11:הָֽעֲצָמוֹת֙ 12:מִן־ 13:הַקְּבָרִ֔ים 14:וַיִּשְׂרֹ֥ף 15:עַל־ 16:הַמִּזְבֵּ֖חַ 17:וַֽיְטַמְּאֵ֑הוּ 18:כִּדְבַ֣ר 19:יְהוָ֗ה 20:אֲשֶׁ֤ר 21:קָרָא֙ 22:אִ֣ישׁ 23:הָאֱלֹהִ֔ים 24:אֲשֶׁ֣ר 25:קָרָ֔א 26:אֶת־ 27:הַדְּבָרִ֖ים 28:הָאֵֽלֶּה׃
+EN: And as Josiah turned, he#0 saw the#0 tombs#0 there on#0 the#1 hillside, and#0 he#1 sent someone to#0 take the#2 bones out of#0 the#3 tombs#1, and#1 he#2 burned them on#1 the#4 altar to#1 defile it, according to#2 the#5 word of#1 the#6 LORD proclaimed by the#7 man of#2 God who had foretold these things.
+g 2 = he#0 saw
+g 4 = the#0 tombs
+g 6 = there
+g 7 = on#0 the hillside
+g 8 = and#0 he sent
+g 11 = the#2 bones
+g 12 = out of
+g 13 = the#3 tombs
+g 15 = on#1
+g 16 = the#4 altar
+g 17 = to#1 defile it
+g 18 = according to the word
+g 19 = of#1 the LORD
+g 21 = proclaimed
+g 22 = by the man
+g 23 = of#2 God
+g 24 = who
+g 25 = had foretold
+g 27 = things
+g 28 = these
+g 0 = And as + turned
+g 1 = Josiah
+g 9 = to#0 take
+g 14 = and#1 he burned
+s 3 10 26 = Direct-object markers without separate English wording.
+s 5 = The relative particle is implicit in the expression there on the hillside.
+s 20 = English turns the relative clause into an adjectival description with proclaimed.
+t someone = English supplies the person sent to take the bones.
+t them = English supplies the bones as the object of burning.
+
+@ 23:17
+HE: וַיֹּ֕אמֶר מָ֚ה הַצִיּ֣וּן הַלָּ֔ז אֲשֶׁ֖ר אֲנִ֣י רֹאֶ֑ה וַיֹּאמְר֨וּ אֵלָ֜יו אַנְשֵׁ֣י הָעִ֗יר הַקֶּ֤בֶר אִישׁ־הָֽאֱלֹהִים֙ אֲשֶׁר־בָּ֣א מִֽיהוּדָ֔ה וַיִּקְרָ֗א אֶת־הַדְּבָרִ֤ים הָאֵ֙לֶּה֙ אֲשֶׁ֣ר עָשִׂ֔יתָ עַ֖ל הַמִּזְבַּ֥ח בֵּֽית־אֵֽל׃
+TOK: 0:וַיֹּ֕אמֶר 1:מָ֚ה 2:הַצִיּ֣וּן 3:הַלָּ֔ז 4:אֲשֶׁ֖ר 5:אֲנִ֣י 6:רֹאֶ֑ה 7:וַיֹּאמְר֨וּ 8:אֵלָ֜יו 9:אַנְשֵׁ֣י 10:הָעִ֗יר 11:הַקֶּ֤בֶר 12:אִישׁ־ 13:הָֽאֱלֹהִים֙ 14:אֲשֶׁר־ 15:בָּ֣א 16:מִֽיהוּדָ֔ה 17:וַיִּקְרָ֗א 18:אֶת־ 19:הַדְּבָרִ֤ים 20:הָאֵ֙לֶּה֙ 21:אֲשֶׁ֣ר 22:עָשִׂ֔יתָ 23:עַ֖ל 24:הַמִּזְבַּ֥ח 25:בֵּֽית־ 26:אֵֽל׃
+EN: Then the#0 king asked, “What is#0 this monument I see?”  And the#1 men of#0 the#2 city replied, “It is#1 the#3 tomb of#1 the#4 man of#2 God who came from Judah and pronounced these things that you have done to the#5 altar of#3 Bethel.”
+g 0 = Then + asked
+g 1 = What
+g 2 = monument
+g 3 = this
+g 5 = I
+g 6 = see
+g 7 = And + replied
+g 9 = the#1 men
+g 10 = of#0 the city
+g 11 = the#3 tomb
+g 12 = of#1 the man
+g 13 = of#2 God
+g 14 = who
+g 15 = came
+g 16 = from Judah
+g 19 = things
+g 20 = these
+g 21 = that
+g 22 = you have done
+g 23 = to
+g 24 = the#5 altar
+g 25 26 = of#3 Bethel
+g 17 = and pronounced
+s 4 = Relative particle implicit after monument.
+s 8 = The BSB leaves the recipient implicit after replied.
+s 18 = Direct-object marker without separate English wording.
+t the#0 king = English supplies the speaker's title from context.
+t is#0 = English supplies a copula in the identification question.
+t It is = English supplies an independent subject and copula in the answer.
+
+@ 23:18
+HE: וַיֹּ֙אמֶר֙ הַנִּ֣יחוּ ל֔וֹ אִ֖ישׁ אַל־יָנַ֣ע עַצְמֹתָ֑יו וַֽיְמַלְּטוּ֙ עַצְמֹתָ֔יו אֵ֚ת עַצְמ֣וֹת הַנָּבִ֔יא אֲשֶׁר־בָּ֖א מִשֹּׁמְרֽוֹן׃
+TOK: 0:וַיֹּ֙אמֶר֙ 1:הַנִּ֣יחוּ 2:ל֔וֹ 3:אִ֖ישׁ 4:אַל־ 5:יָנַ֣ע 6:עַצְמֹתָ֑יו 7:וַֽיְמַלְּטוּ֙ 8:עַצְמֹתָ֔יו 9:אֵ֚ת 10:עַצְמ֣וֹת 11:הַנָּבִ֔יא 12:אֲשֶׁר־ 13:בָּ֖א 14:מִשֹּׁמְרֽוֹן׃
+EN: “Let him rest,” said Josiah. “Do not let anyone disturb his#0 bones#0.”  So they left his#1 bones#1 undisturbed, along with those of the prophet who had come from Samaria.
+g 0 = said
+g 5 = disturb
+g 6 = his#0 bones
+g 11 = of the prophet
+g 12 = who
+g 13 = had come
+g 14 = from Samaria
+g 1 = Let + rest
+g 2 = him
+g 3 = anyone
+g 4 = Do not let
+g 7 = So they left + undisturbed
+g 8 = his#1 bones
+g 9 = along with
+g 10 = those
+t Josiah = English supplies the speaker's name from the narrative.
+
+@ 23:19
+HE: וְגַם֩ אֶת־כָּל־בָּתֵּ֨י הַבָּמ֜וֹת אֲשֶׁ֣ר׀ בְּעָרֵ֣י שֹׁמְר֗וֹן אֲשֶׁ֨ר עָשׂ֜וּ מַלְכֵ֤י יִשְׂרָאֵל֙ לְהַכְעִ֔יס הֵסִ֖יר יֹֽאשִׁיָּ֑הוּ וַיַּ֣עַשׂ לָהֶ֔ם כְּכָל־הַֽמַּעֲשִׂ֔ים אֲשֶׁ֥ר עָשָׂ֖ה בְּבֵֽית־אֵֽל׃
+TOK: 0:וְגַם֩ 1:אֶת־ 2:כָּל־ 3:בָּתֵּ֨י 4:הַבָּמ֜וֹת 5:אֲשֶׁ֣ר׀ 6:בְּעָרֵ֣י 7:שֹׁמְר֗וֹן 8:אֲשֶׁ֨ר 9:עָשׂ֜וּ 10:מַלְכֵ֤י 11:יִשְׂרָאֵל֙ 12:לְהַכְעִ֔יס 13:הֵסִ֖יר 14:יֹֽאשִׁיָּ֑הוּ 15:וַיַּ֣עַשׂ 16:לָהֶ֔ם 17:כְּכָל־ 18:הַֽמַּעֲשִׂ֔ים 19:אֲשֶׁ֥ר 20:עָשָׂ֖ה 21:בְּבֵֽית־ 22:אֵֽל׃
+EN: Just as Josiah had#0 done at Bethel, so also in the#0 cities of#0 Samaria he removed all the#1 shrines of#1 the#2 high places set up by the#3 kings of#2 Israel who had#1 provoked the#4 LORD to anger.
+g 0 = so also
+g 2 = all
+g 3 = the#1 shrines
+g 4 = of#1 the high places
+g 6 = in the cities
+g 7 = of#0 Samaria
+g 9 = set up
+g 10 = by the kings
+g 11 = of#2 Israel
+g 20 = had#0 done
+g 21 22 = at Bethel
+g 12 = who had provoked + to anger
+g 13 = he removed
+g 14 = Josiah
+g 17 = Just as
+s 1 = Direct-object marker without separate English wording.
+s 5 8 19 = The BSB reduces the relative clauses to phrases without a separate conjunction.
+s 15 16 18 = The English leaves the restatement of his deeds to the shrines implicit in the initial comparison.
+t the#4 LORD = English makes explicit whom the kings provoked.
+
+@ 23:20
+HE: וַ֠יִּזְבַּח אֶת־כָּל־כֹּהֲנֵ֨י הַבָּמ֤וֹת אֲשֶׁר־שָׁם֙ עַל־הַֽמִּזְבְּח֔וֹת וַיִּשְׂרֹ֛ף אֶת־עַצְמ֥וֹת אָדָ֖ם עֲלֵיהֶ֑ם וַיָּ֖שָׁב יְרוּשָׁלִָֽם׃
+TOK: 0:וַ֠יִּזְבַּח 1:אֶת־ 2:כָּל־ 3:כֹּהֲנֵ֨י 4:הַבָּמ֤וֹת 5:אֲשֶׁר־ 6:שָׁם֙ 7:עַל־ 8:הַֽמִּזְבְּח֔וֹת 9:וַיִּשְׂרֹ֛ף 10:אֶת־ 11:עַצְמ֥וֹת 12:אָדָ֖ם 13:עֲלֵיהֶ֑ם 14:וַיָּ֖שָׁב 15:יְרוּשָׁלִָֽם׃
+EN: On the#0 altars he#0 slaughtered all the#1 priests of the#2 high places, and he#1 burned human bones on them. Then he#2 returned to Jerusalem.
+g 0 = he#0 slaughtered
+g 2 = all
+g 3 = the#1 priests
+g 4 = of the high places
+g 7 = On
+g 8 = the#0 altars
+g 9 = and he burned
+g 11 = bones
+g 12 = human
+g 13 = on them
+g 14 = Then he returned to
+g 15 = Jerusalem
+s 1 10 = Direct-object markers without separate English wording.
+s 5 6 = The BSB does not separately state that the priests were there.
+
+@ 23:21
+HE: וַיְצַ֤ו הַמֶּ֙לֶךְ֙ אֶת־כָּל־הָעָ֣ם לֵאמֹ֔ר עֲשׂ֣וּ פֶ֔סַח לַֽיהוָ֖ה אֱלֹֽהֵיכֶ֑ם כַּכָּת֕וּב עַ֛ל סֵ֥פֶר הַבְּרִ֖ית הַזֶּֽה׃
+TOK: 0:וַיְצַ֤ו 1:הַמֶּ֙לֶךְ֙ 2:אֶת־ 3:כָּל־ 4:הָעָ֣ם 5:לֵאמֹ֔ר 6:עֲשׂ֣וּ 7:פֶ֔סַח 8:לַֽיהוָ֖ה 9:אֱלֹֽהֵיכֶ֑ם 10:כַּכָּת֕וּב 11:עַ֛ל 12:סֵ֥פֶר 13:הַבְּרִ֖ית 14:הַזֶּֽה׃
+EN: The king commanded all the#0 people, “Keep the#1 Passover of#0 the#2 LORD your God, as it is written in this Book of#1 the#3 Covenant.”
+g 0 = commanded
+g 1 = The king
+g 3 = all
+g 4 = the#0 people
+g 6 = Keep
+g 7 = the#1 Passover
+g 8 = of#0 the LORD
+g 9 = your God
+g 10 = as + written
+g 11 = in
+g 12 = Book
+g 13 = of#1 the Covenant
+g 14 = this
+s 2 = Direct-object marker without separate English wording.
+s 5 = The speech introduction is implicit in the opening quotation.
+t it is = English supplies a subject and auxiliary before written.
+
+@ 23:22
+HE: כִּ֣י לֹ֤א נַֽעֲשָׂה֙ כַּפֶּ֣סַח הַזֶּ֔ה מִימֵי֙ הַשֹּׁ֣פְטִ֔ים אֲשֶׁ֥ר שָׁפְט֖וּ אֶת־יִשְׂרָאֵ֑ל וְכֹ֗ל יְמֵ֛י מַלְכֵ֥י יִשְׂרָאֵ֖ל וּמַלְכֵ֥י יְהוּדָֽה׃
+TOK: 0:כִּ֣י 1:לֹ֤א 2:נַֽעֲשָׂה֙ 3:כַּפֶּ֣סַח 4:הַזֶּ֔ה 5:מִימֵי֙ 6:הַשֹּׁ֣פְטִ֔ים 7:אֲשֶׁ֥ר 8:שָׁפְט֖וּ 9:אֶת־ 10:יִשְׂרָאֵ֑ל 11:וְכֹ֗ל 12:יְמֵ֛י 13:מַלְכֵ֥י 14:יִשְׂרָאֵ֖ל 15:וּמַלְכֵ֥י 16:יְהוּדָֽה׃
+EN: No such Passover had#0 been observed from the#0 days#0 of#0 the#1 judges who had#1 governed Israel#0 through all the#2 days#1 of#1 the#3 kings of#2 Israel#1 and Judah.
+g 1 = No
+g 2 = had#0 been observed
+g 3 = Passover
+g 4 = such
+g 5 = from the days
+g 6 = of#0 the judges
+g 7 = who
+g 8 = had#1 governed
+g 10 = Israel#0
+g 11 = through all
+g 12 = the#2 days
+g 13 = of#1 the kings
+g 14 = of#2 Israel
+g 15 = and
+g 16 = Judah
+s 0 = The introductory causal particle is implicit in the BSB.
+s 9 = Direct-object marker without separate English wording.
+
+@ 23:23
+HE: כִּ֠י אִם־בִּשְׁמֹנֶ֤ה עֶשְׂרֵה֙ שָׁנָ֔ה לַמֶּ֖לֶךְ יֹֽאשִׁיָּ֑הוּ נַעֲשָׂ֞ה הַפֶּ֧סַח הַזֶּ֛ה לַיהוָ֖ה בִּירוּשָׁלִָֽם׃
+TOK: 0:כִּ֠י 1:אִם־ 2:בִּשְׁמֹנֶ֤ה 3:עֶשְׂרֵה֙ 4:שָׁנָ֔ה 5:לַמֶּ֖לֶךְ 6:יֹֽאשִׁיָּ֑הוּ 7:נַעֲשָׂ֞ה 8:הַפֶּ֧סַח 9:הַזֶּ֛ה 10:לַיהוָ֖ה 11:בִּירוּשָׁלִָֽם׃
+EN: But in#0 the#0 eighteenth year of Josiah’s reign, this Passover was observed to the#1 LORD in#1 Jerusalem.
+g 2 3 = in#0 the eighteenth
+g 4 = year
+g 5 = reign
+g 6 = of Josiah’s
+g 7 = was observed
+g 8 = Passover
+g 9 = this
+g 10 = to the LORD
+g 11 = in#1 Jerusalem
+g 0 1 = But
+
+@ 23:24
+HE: וְגַ֣ם אֶת־הָאֹב֣וֹת וְאֶת־הַ֠יִּדְּעֹנִים וְאֶת־הַתְּרָפִ֨ים וְאֶת־הַגִּלֻּלִ֜ים וְאֵ֣ת כָּל־הַשִּׁקֻּצִ֗ים אֲשֶׁ֤ר נִרְאוּ֙ בְּאֶ֤רֶץ יְהוּדָה֙ וּבִיר֣וּשָׁלִַ֔ם בִּעֵ֖ר יֹֽאשִׁיָּ֑הוּ לְ֠מַעַן הָקִ֞ים אֶת־דִּבְרֵ֤י הַתּוֹרָה֙ הַכְּתֻבִ֣ים עַל־הַסֵּ֔פֶר אֲשֶׁ֥ר מָצָ֛א חִלְקִיָּ֥הוּ הַכֹּהֵ֖ן בֵּ֥ית יְהוָֽה׃
+TOK: 0:וְגַ֣ם 1:אֶת־ 2:הָאֹב֣וֹת 3:וְאֶת־ 4:הַ֠יִּדְּעֹנִים 5:וְאֶת־ 6:הַתְּרָפִ֨ים 7:וְאֶת־ 8:הַגִּלֻּלִ֜ים 9:וְאֵ֣ת 10:כָּל־ 11:הַשִּׁקֻּצִ֗ים 12:אֲשֶׁ֤ר 13:נִרְאוּ֙ 14:בְּאֶ֤רֶץ 15:יְהוּדָה֙ 16:וּבִיר֣וּשָׁלִַ֔ם 17:בִּעֵ֖ר 18:יֹֽאשִׁיָּ֑הוּ 19:לְ֠מַעַן 20:הָקִ֞ים 21:אֶת־ 22:דִּבְרֵ֤י 23:הַתּוֹרָה֙ 24:הַכְּתֻבִ֣ים 25:עַל־ 26:הַסֵּ֔פֶר 27:אֲשֶׁ֥ר 28:מָצָ֛א 29:חִלְקִיָּ֥הוּ 30:הַכֹּהֵ֖ן 31:בֵּ֥ית 32:יְהוָֽה׃
+EN: Furthermore, Josiah removed the#0 mediums and#0 spiritists, the#1 household gods and#1 idols, and#2 all the#2 abominations that#0 were seen in#0 the#3 land of#0 Judah and#3 in#1 Jerusalem. He did this to carry out the#4 words of#1 the#5 law written in#2 the#6 book that#1 Hilkiah the#7 priest had found in#3 the#8 house of#2 the#9 LORD.
+g 0 = Furthermore
+g 2 = the#0 mediums
+g 3 = and#0
+g 4 = spiritists
+g 6 = the#1 household gods
+g 7 = and#1
+g 8 = idols
+g 9 = and#2
+g 10 = all
+g 11 = the#2 abominations
+g 12 = that#0
+g 13 = were seen
+g 14 = in#0 the land
+g 15 = of#0 Judah
+g 16 = and#3 in Jerusalem
+g 17 = removed
+g 18 = Josiah
+g 22 = the#4 words
+g 23 = of#1 the law
+g 24 = written
+g 25 = in#2
+g 26 = the#6 book
+g 27 = that#1
+g 29 = Hilkiah
+g 30 = the#7 priest
+g 32 = of#2 the LORD
+g 19 = to
+g 20 = carry out
+g 28 = had found + in#3
+g 31 = the#8 house
+s 1 21 = Direct-object markers without separate English wording.
+s 5 = The object marker and conjunction are expressed by the comma in the inventory.
+t He did this = English supplies a new main clause to introduce the purpose.
+
+@ 23:25
+HE: וְכָמֹהוּ֩ לֹֽא־הָיָ֨ה לְפָנָ֜יו מֶ֗לֶךְ אֲשֶׁר־שָׁ֤ב אֶל־יְהוָה֙ בְּכָל־לְבָב֤וֹ וּבְכָל־נַפְשׁוֹ֙ וּבְכָל־מְאֹד֔וֹ כְּכֹ֖ל תּוֹרַ֣ת מֹשֶׁ֑ה וְאַחֲרָ֖יו לֹֽא־קָ֥ם כָּמֹֽהוּ׃
+TOK: 0:וְכָמֹהוּ֩ 1:לֹֽא־ 2:הָיָ֨ה 3:לְפָנָ֜יו 4:מֶ֗לֶךְ 5:אֲשֶׁר־ 6:שָׁ֤ב 7:אֶל־ 8:יְהוָה֙ 9:בְּכָל־ 10:לְבָב֤וֹ 11:וּבְכָל־ 12:נַפְשׁוֹ֙ 13:וּבְכָל־ 14:מְאֹד֔וֹ 15:כְּכֹ֖ל 16:תּוֹרַ֣ת 17:מֹשֶׁ֑ה 18:וְאַחֲרָ֖יו 19:לֹֽא־ 20:קָ֥ם 21:כָּמֹֽהוּ׃
+EN: Neither before nor after Josiah was there any king like him, who turned to#0 the#0 LORD with#0 all#0 his#0 heart and#0 with#1 all#1 his#1 soul and#1 with#2 all#2 his#2 strength, according to#1 all#3 the#1 Law of Moses.
+g 0 = like him
+g 1 = Neither
+g 2 = was there
+g 3 = before
+g 4 = any king
+g 5 = who
+g 6 = turned
+g 7 = to#0
+g 8 = the#0 LORD
+g 9 = with#0 all
+g 10 = his#0 heart
+g 11 = and#0 with all
+g 12 = his#1 soul
+g 13 = and#1 with all
+g 14 = his#2 strength
+g 15 = according to all
+g 16 = the#1 Law
+g 17 = of Moses
+g 19 = nor
+g 18 = after
+s 20 21 = The BSB leaves the second occurrence of arising as a king like him implicit in neither before nor after.
+t Josiah = English supplies the monarch's name instead of the suffix on after.
+
+@ 23:26
+HE: אַ֣ךְ׀ לֹֽא־שָׁ֣ב יְהוָ֗ה מֵחֲר֤וֹן אַפּוֹ֙ הַגָּד֔וֹל אֲשֶׁר־חָרָ֥ה אַפּ֖וֹ בִּֽיהוּדָ֑ה עַ֚ל כָּל־הַכְּעָסִ֔ים אֲשֶׁ֥ר הִכְעִיס֖וֹ מְנַשֶּֽׁה׃
+TOK: 0:אַ֣ךְ׀ 1:לֹֽא־ 2:שָׁ֣ב 3:יְהוָ֗ה 4:מֵחֲר֤וֹן 5:אַפּוֹ֙ 6:הַגָּד֔וֹל 7:אֲשֶׁר־ 8:חָרָ֥ה 9:אַפּ֖וֹ 10:בִּֽיהוּדָ֑ה 11:עַ֚ל 12:כָּל־ 13:הַכְּעָסִ֔ים 14:אֲשֶׁ֥ר 15:הִכְעִיס֖וֹ 16:מְנַשֶּֽׁה׃
+EN: Nevertheless, the#0 LORD did not turn away from the#1 fury of#0 His burning anger#0, which was kindled against Judah because of#1 all that Manasseh had done to#0 provoke Him to#1 anger#1.
+g 0 = Nevertheless
+g 3 = the#0 LORD
+g 4 = from the fury
+g 7 = which
+g 8 = was kindled
+g 10 = against Judah
+g 11 = because of
+g 12 = all
+g 13 = had done
+g 14 = that
+g 15 = to#0 provoke Him to anger
+g 16 = Manasseh
+g 1 = not
+g 2 = did + turn away
+g 5 = of#0 His + anger#0
+g 6 = burning
+s 9 = The BSB does not repeat His anger as the subject of being kindled.
+
+@ 23:27
+HE: וַיֹּ֣אמֶר יְהוָ֗ה גַּ֤ם אֶת־יְהוּדָה֙ אָסִיר֙ מֵעַ֣ל פָּנַ֔י כַּאֲשֶׁ֥ר הֲסִרֹ֖תִי אֶת־יִשְׂרָאֵ֑ל וּ֠מָאַסְתִּי אֶת־הָעִ֨יר הַזֹּ֤את אֲשֶׁר־בָּחַ֙רְתִּי֙ אֶת־יְר֣וּשָׁלִַ֔ם וְאֶת־הַבַּ֔יִת אֲשֶׁ֣ר אָמַ֔רְתִּי יִהְיֶ֥ה שְׁמִ֖י שָֽׁם׃
+TOK: 0:וַיֹּ֣אמֶר 1:יְהוָ֗ה 2:גַּ֤ם 3:אֶת־ 4:יְהוּדָה֙ 5:אָסִיר֙ 6:מֵעַ֣ל 7:פָּנַ֔י 8:כַּאֲשֶׁ֥ר 9:הֲסִרֹ֖תִי 10:אֶת־ 11:יִשְׂרָאֵ֑ל 12:וּ֠מָאַסְתִּי 13:אֶת־ 14:הָעִ֨יר 15:הַזֹּ֤את 16:אֲשֶׁר־ 17:בָּחַ֙רְתִּי֙ 18:אֶת־ 19:יְר֣וּשָׁלִַ֔ם 20:וְאֶת־ 21:הַבַּ֔יִת 22:אֲשֶׁ֣ר 23:אָמַ֔רְתִּי 24:יִהְיֶ֥ה 25:שְׁמִ֖י 26:שָֽׁם׃
+EN: For the#0 LORD had said#0, “I#0 will#0 remove Judah from My#0 sight, just as I#1 removed Israel. I#2 will#1 reject this city Jerusalem, which#0 I#3 chose, and the#1 temple of which#1 I#4 said#1, ‘My#1 Name shall be there.’”
+g 4 = Judah
+g 6 = from
+g 7 = My#0 sight
+g 8 = just as
+g 9 = I#1 removed
+g 11 = Israel
+g 12 = I#2 will reject
+g 14 = city
+g 15 = this
+g 16 = which#0
+g 17 = I#3 chose
+g 19 = Jerusalem
+g 20 = and
+g 21 = the#1 temple
+g 22 = of which
+g 23 = I#4 said
+g 24 = shall be
+g 25 = My#1 Name
+g 26 = there
+g 0 = For + had said
+g 1 = the#0 LORD
+g 5 = I#0 will remove
+s 2 = The BSB leaves also implicit before Judah in the comparison with Israel.
+s 3 10 13 18 = Direct-object markers without separate English wording.
+
+@ 23:28
+HE: וְיֶ֛תֶר דִּבְרֵ֥י יֹאשִׁיָּ֖הוּ וְכָל־אֲשֶׁ֣ר עָשָׂ֑ה הֲלֹא־הֵ֣ם כְּתוּבִ֗ים עַל־סֵ֛פֶר דִּבְרֵ֥י הַיָּמִ֖ים לְמַלְכֵ֥י יְהוּדָֽה׃
+TOK: 0:וְיֶ֛תֶר 1:דִּבְרֵ֥י 2:יֹאשִׁיָּ֖הוּ 3:וְכָל־ 4:אֲשֶׁ֣ר 5:עָשָׂ֑ה 6:הֲלֹא־ 7:הֵ֣ם 8:כְּתוּבִ֗ים 9:עַל־ 10:סֵ֛פֶר 11:דִּבְרֵ֥י 12:הַיָּמִ֖ים 13:לְמַלְכֵ֥י 14:יְהוּדָֽה׃
+EN: As for the#0 rest of#0 the#1 acts of#1 Josiah, along with all his accomplishments, are they not written in the#2 Book of#2 the#3 Chronicles of#3 the#4 Kings of#4 Judah?
+g 0 = As for the rest
+g 1 = of#0 the acts
+g 2 = of#1 Josiah
+g 6 = not
+g 7 = they
+g 8 = written
+g 9 = in
+g 10 = the#2 Book
+g 13 = of#3 the Kings
+g 14 = of#4 Judah
+g 3 = along with all
+g 4 5 = his accomplishments
+g 11 12 = of#2 the Chronicles
+t are = English supplies an auxiliary before written.
+
+@ 23:29
+HE: בְּיָמָ֡יו עָלָה֩ פַרְעֹ֨ה נְכֹ֧ה מֶֽלֶךְ־מִצְרַ֛יִם עַל־מֶ֥לֶךְ אַשּׁ֖וּר עַל־נְהַר־פְּרָ֑ת וַיֵּ֨לֶךְ הַמֶּ֤לֶךְ יֹאשִׁיָּ֙הוּ֙ לִקְרָאת֔וֹ וַיְמִיתֵ֙הוּ֙ בִּמְגִדּ֔וֹ כִּרְאֹת֖וֹ אֹתֽוֹ׃
+TOK: 0:בְּיָמָ֡יו 1:עָלָה֩ 2:פַרְעֹ֨ה 3:נְכֹ֧ה 4:מֶֽלֶךְ־ 5:מִצְרַ֛יִם 6:עַל־ 7:מֶ֥לֶךְ 8:אַשּׁ֖וּר 9:עַל־ 10:נְהַר־ 11:פְּרָ֑ת 12:וַיֵּ֨לֶךְ 13:הַמֶּ֤לֶךְ 14:יֹאשִׁיָּ֙הוּ֙ 15:לִקְרָאת֔וֹ 16:וַיְמִיתֵ֙הוּ֙ 17:בִּמְגִדּ֔וֹ 18:כִּרְאֹת֖וֹ 19:אֹתֽוֹ׃
+EN: At the#0 end of#0 Josiah’s reign, Pharaoh Neco#0 king#0 of#1 Egypt marched up to#0 help the#1 king#1 of#2 Assyria at#0 the#2 Euphrates River. King Josiah went out to#1 confront him#0, but Neco#1 faced him#1 and killed him#2 at#1 Megiddo.
+g 1 = marched up
+g 2 = Pharaoh
+g 3 = Neco#0
+g 4 = king#0
+g 5 = of#1 Egypt
+g 6 = to#0
+g 8 = of#2 Assyria
+g 9 = at#0
+g 10 = River
+g 11 = the#2 Euphrates
+g 12 = went out
+g 13 = King
+g 14 = Josiah
+g 15 = to#1 confront him
+g 16 = and killed him
+g 17 = at#1 Megiddo
+g 19 = him#1
+g 0 = At + reign
+g 7 = the#1 king
+g 18 = faced
+t the end of Josiah’s = English specifies the end of the reign and supplies the name for the possessive.
+t help = English gives an interpretation of Neco's movement toward the king of Assyria.
+t but = English adds the contrast before their encounter.
+t Neco#1 = English names the actor in the encounter.
+
+@ 23:30
+HE: וַיַּרְכִּבֻ֨הוּ עֲבָדָ֥יו מֵת֙ מִמְּגִדּ֔וֹ וַיְבִאֻ֙הוּ֙ יְר֣וּשָׁלִַ֔ם וַֽיִּקְבְּרֻ֖הוּ בִּקְבֻֽרָת֑וֹ וַיִּקַּ֣ח עַם־הָאָ֗רֶץ אֶת־יְהֽוֹאָחָז֙ בֶּן־יֹ֣אשִׁיָּ֔הוּ וַיִּמְשְׁח֥וּ אֹת֛וֹ וַיַּמְלִ֥יכוּ אֹת֖וֹ תַּ֥חַת אָבִֽיו׃
+TOK: 0:וַיַּרְכִּבֻ֨הוּ 1:עֲבָדָ֥יו 2:מֵת֙ 3:מִמְּגִדּ֔וֹ 4:וַיְבִאֻ֙הוּ֙ 5:יְר֣וּשָׁלִַ֔ם 6:וַֽיִּקְבְּרֻ֖הוּ 7:בִּקְבֻֽרָת֑וֹ 8:וַיִּקַּ֣ח 9:עַם־ 10:הָאָ֗רֶץ 11:אֶת־ 12:יְהֽוֹאָחָז֙ 13:בֶּן־ 14:יֹ֣אשִׁיָּ֔הוּ 15:וַיִּמְשְׁח֥וּ 16:אֹת֛וֹ 17:וַיַּמְלִ֥יכוּ 18:אֹת֖וֹ 19:תַּ֥חַת 20:אָבִֽיו׃
+EN: From Megiddo his#0 servants carried his#1 body in#0 a chariot, brought him#0 to Jerusalem, and#0 buried him#1 in#1 his#2 own tomb. Then the#0 people of#0 the#1 land took Jehoahaz son of#1 Josiah, anointed him#2, and#1 made him#3 king in#2 place of#2 his#3 father.
+g 1 = his#0 servants
+g 3 = From Megiddo
+g 4 = brought him to
+g 5 = Jerusalem
+g 6 = and#0 buried him
+g 7 = in#1 his own tomb
+g 8 = Then + took
+g 9 = the#0 people
+g 10 = of#0 the land
+g 12 = Jehoahaz
+g 13 = son
+g 14 = of#1 Josiah
+g 19 = in#2 place of
+g 20 = his#3 father
+g 0 = carried his + in#0 a chariot
+g 2 = body
+g 15 = anointed
+g 16 = him#2
+g 17 = and#1 made + king
+g 18 = him#3
+s 11 = Direct-object marker without separate English wording.
+
+@ 23:31
+HE: בֶּן־עֶשְׂרִ֨ים וְשָׁלֹ֤שׁ שָׁנָה֙ יְהוֹאָחָ֣ז בְּמָלְכ֔וֹ וּשְׁלֹשָׁ֣ה חֳדָשִׁ֔ים מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ חֲמוּטַ֥ל בַּֽת־יִרְמְיָ֖הוּ מִלִּבְנָֽה׃
+TOK: 0:בֶּן־ 1:עֶשְׂרִ֨ים 2:וְשָׁלֹ֤שׁ 3:שָׁנָה֙ 4:יְהוֹאָחָ֣ז 5:בְּמָלְכ֔וֹ 6:וּשְׁלֹשָׁ֣ה 7:חֳדָשִׁ֔ים 8:מָלַ֖ךְ 9:בִּירוּשָׁלִָ֑ם 10:וְשֵׁ֣ם 11:אִמּ֔וֹ 12:חֲמוּטַ֥ל 13:בַּֽת־ 14:יִרְמְיָ֖הוּ 15:מִלִּבְנָֽה׃
+EN: Jehoahaz was#0 twenty-three#0 years old when he#0 became king, and he#1 reigned in Jerusalem three#1 months. His mother’s name was#1 Hamutal daughter of Jeremiah; she was#2 from Libnah.
+g 4 = Jehoahaz
+g 5 = when he became king
+g 7 = months
+g 9 = in Jerusalem
+g 10 = name
+g 11 = His mother’s
+g 12 = Hamutal
+g 13 = daughter
+g 14 = of Jeremiah
+g 1 2 = twenty-three
+g 3 = years
+g 6 = and + three#1
+g 8 = he#1 reigned
+g 15 = from Libnah
+s 0 = The Hebrew's age construction son of has no separate English wording.
+t old = English completes the age expression.
+t was#0 = English supplies a copula before the age.
+t was#1 = English supplies a copula identifying the mother.
+t was#2 = English supplies a copula in the place-of-origin clause.
+t she = English supplies a subject for the place-of-origin clause.
+
+@ 23:32
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה כְּכֹ֥ל אֲשֶׁר־עָשׂ֖וּ אֲבֹתָֽיו׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:כְּכֹ֥ל 5:אֲשֶׁר־ 6:עָשׂ֖וּ 7:אֲבֹתָֽיו׃
+EN: And he did evil in the#0 sight of the#1 LORD, just as his fathers had done.
+g 0 = And he did
+g 1 = evil
+g 2 = in the sight
+g 3 = of the LORD
+g 6 = had done
+g 7 = his fathers
+g 4 5 = just as
+
+@ 23:33
+HE: וַיַּאַסְרֵהוּ֩ פַרְעֹ֨ה נְכֹ֤ה בְרִבְלָה֙ בְּאֶ֣רֶץ חֲמָ֔ת במלך בִּירוּשָׁלִָ֑ם וַיִּתֶּן־עֹ֙נֶשׁ֙ עַל־הָאָ֔רֶץ מֵאָ֥ה כִכַּר־כֶּ֖סֶף וְכִכַּ֥ר זָהָֽב׃
+TOK: 0:וַיַּאַסְרֵהוּ֩ 1:פַרְעֹ֨ה 2:נְכֹ֤ה 3:בְרִבְלָה֙ 4:בְּאֶ֣רֶץ 5:חֲמָ֔ת 6:במלך 7:בִּירוּשָׁלִָ֑ם 8:וַיִּתֶּן־ 9:עֹ֙נֶשׁ֙ 10:עַל־ 11:הָאָ֔רֶץ 12:מֵאָ֥ה 13:כִכַּר־ 14:כֶּ֖סֶף 15:וְכִכַּ֥ר 16:זָהָֽב׃
+EN: And Pharaoh Neco imprisoned Jehoahaz at Riblah in#0 the land of#0 Hamath so that he#0 could not reign in#1 Jerusalem, and#0 he#1 imposed on Judah a#0 levy of#1 a#1 hundred talents of#2 silver and#1 a#2 talent of#3 gold.
+g 0 = And + imprisoned Jehoahaz
+g 1 = Pharaoh
+g 2 = Neco
+g 3 = at Riblah
+g 4 = in#0 the land
+g 5 = of#0 Hamath
+g 7 = in#1 Jerusalem
+g 8 = and#0 he imposed
+g 9 = a#0 levy
+g 10 = on
+g 12 = of#1 a hundred
+g 13 = talents
+g 14 = of#2 silver
+g 15 = and#1 a talent
+g 16 = of#3 gold
+g 6 = so that he could not reign // Written במלך; read מִמְּלֹךְ, preventing him from reigning.
+s 11 = The BSB identifies the land by name instead of using the general noun.
+t Judah = English supplies the name of the land from context.
+
+@ 23:34
+HE: וַיַּמְלֵךְ֩ פַּרְעֹ֨ה נְכֹ֜ה אֶת־אֶלְיָקִ֣ים בֶּן־יֹאשִׁיָּ֗הוּ תַּ֚חַת יֹאשִׁיָּ֣הוּ אָבִ֔יו וַיַּסֵּ֥ב אֶת־שְׁמ֖וֹ יְהוֹיָקִ֑ים וְאֶת־יְהוֹאָחָ֣ז לָקָ֔ח וַיָּבֹ֥א מִצְרַ֖יִם וַיָּ֥מָת שָֽׁם׃
+TOK: 0:וַיַּמְלֵךְ֩ 1:פַּרְעֹ֨ה 2:נְכֹ֜ה 3:אֶת־ 4:אֶלְיָקִ֣ים 5:בֶּן־ 6:יֹאשִׁיָּ֗הוּ 7:תַּ֚חַת 8:יֹאשִׁיָּ֣הוּ 9:אָבִ֔יו 10:וַיַּסֵּ֥ב 11:אֶת־ 12:שְׁמ֖וֹ 13:יְהוֹיָקִ֑ים 14:וְאֶת־ 15:יְהוֹאָחָ֣ז 16:לָקָ֔ח 17:וַיָּבֹ֥א 18:מִצְרַ֖יִם 19:וַיָּ֥מָת 20:שָֽׁם׃
+EN: Then Pharaoh Neco#0 made Eliakim son of#0 Josiah#0 king in place of#1 his father Josiah#1, and#0 he#0 changed Eliakim’s name to#0 Jehoiakim. But Neco#1 took Jehoahaz and#1 carried him off to#1 Egypt, where he#1 died.
+g 1 = Pharaoh
+g 2 = Neco#0
+g 5 = son
+g 6 = of#0 Josiah
+g 7 = in place of
+g 8 = Josiah#1
+g 9 = his father
+g 10 = and#0 he changed
+g 13 = to#0 Jehoiakim
+g 15 = Jehoahaz
+g 17 = and#1 carried him off
+g 18 = to#1 Egypt
+g 0 = Then + made + king
+g 4 = Eliakim
+g 12 = name
+g 14 = But
+g 16 = took
+g 19 = he#1 died
+g 20 = where
+s 3 11 = Direct-object markers without separate English wording.
+t Eliakim’s = English supplies the name for the possessive suffix on name.
+t Neco#1 = English makes the continuing subject of taking Jehoahaz explicit.
+
+@ 23:35
+HE: וְהַכֶּ֣סֶף וְהַזָּהָ֗ב נָתַ֤ן יְהוֹיָקִים֙ לְפַרְעֹ֔ה אַ֚ךְ הֶעֱרִ֣יךְ אֶת־הָאָ֔רֶץ לָתֵ֥ת אֶת־הַכֶּ֖סֶף עַל־פִּ֣י פַרְעֹ֑ה אִ֣ישׁ כְּעֶרְכּ֗וֹ נָגַ֞שׂ אֶת־הַכֶּ֤סֶף וְאֶת־הַזָּהָב֙ אֶת־עַ֣ם הָאָ֔רֶץ לָתֵ֖ת לְפַרְעֹ֥ה נְכֹֽה׃
+TOK: 0:וְהַכֶּ֣סֶף 1:וְהַזָּהָ֗ב 2:נָתַ֤ן 3:יְהוֹיָקִים֙ 4:לְפַרְעֹ֔ה 5:אַ֚ךְ 6:הֶעֱרִ֣יךְ 7:אֶת־ 8:הָאָ֔רֶץ 9:לָתֵ֥ת 10:אֶת־ 11:הַכֶּ֖סֶף 12:עַל־ 13:פִּ֣י 14:פַרְעֹ֑ה 15:אִ֣ישׁ 16:כְּעֶרְכּ֗וֹ 17:נָגַ֞שׂ 18:אֶת־ 19:הַכֶּ֤סֶף 20:וְאֶת־ 21:הַזָּהָב֙ 22:אֶת־ 23:עַ֣ם 24:הָאָ֔רֶץ 25:לָתֵ֖ת 26:לְפַרְעֹ֥ה 27:נְכֹֽה׃
+EN: So Jehoiakim paid the#0 silver#0 and#0 gold#0 to#0 Pharaoh Neco, but to#1 meet Pharaoh’s demand he taxed the#1 land and#1 exacted the#2 silver#1 and#2 the#3 gold#1 from the#4 people, each according to#2 his wealth.
+g 1 = and#0 gold
+g 2 = paid
+g 4 = to#0 Pharaoh
+g 5 = but
+g 6 = he taxed
+g 8 = the#1 land
+g 14 = Pharaoh’s
+g 15 = each
+g 16 = according to his wealth
+g 19 = the#2 silver
+g 20 = and#2
+g 21 = the#3 gold
+g 0 = So + the#0 silver
+g 3 = Jehoiakim
+g 9 = to#1 meet
+g 12 13 = demand
+g 17 = and#1 exacted + from
+g 23 = the#4 people
+g 27 = Neco
+s 7 10 18 22 = Direct-object markers without separate English wording.
+s 11 = The BSB does not repeat the silver in the purpose clause.
+s 24 = Of the land is implicit in the identity of the taxpayers.
+s 25 26 = The BSB states the purpose and recipient at the beginning of the verse.
+
+@ 23:36
+HE: בֶּן־עֶשְׂרִ֨ים וְחָמֵ֤שׁ שָׁנָה֙ יְהוֹיָקִ֣ים בְּמָלְכ֔וֹ וְאַחַ֤ת עֶשְׂרֵה֙ שָׁנָ֔ה מָלַ֖ךְ בִּירוּשָׁלִָ֑ם וְשֵׁ֣ם אִמּ֔וֹ זבידה בַת־פְּדָיָ֖ה מִן־רוּמָֽה׃
+TOK: 0:בֶּן־ 1:עֶשְׂרִ֨ים 2:וְחָמֵ֤שׁ 3:שָׁנָה֙ 4:יְהוֹיָקִ֣ים 5:בְּמָלְכ֔וֹ 6:וְאַחַ֤ת 7:עֶשְׂרֵה֙ 8:שָׁנָ֔ה 9:מָלַ֖ךְ 10:בִּירוּשָׁלִָ֑ם 11:וְשֵׁ֣ם 12:אִמּ֔וֹ 13:זבידה 14:בַת־ 15:פְּדָיָ֖ה 16:מִן־ 17:רוּמָֽה׃
+EN: Jehoiakim was#0 twenty-five years#0 old when he#0 became king, and he#1 reigned in Jerusalem eleven years#1. His mother’s name was#1 Zebidah daughter of Pedaiah; she was#2 from Rumah.
+g 4 = Jehoiakim
+g 5 = when he became king
+g 8 = years#1
+g 10 = in Jerusalem
+g 11 = name
+g 12 = His mother’s
+g 14 = daughter
+g 15 = of Pedaiah
+g 17 = Rumah
+g 1 2 = twenty-five
+g 3 = years#0
+g 6 7 = and + eleven
+g 9 = he#1 reigned
+g 13 = Zebidah // The BSB follows written זבידה; the qere reads זְבוּדָּה.
+g 16 = from
+s 0 = The Hebrew's age expression son of has no separate English wording.
+t old = English completes the age expression.
+t was#0 = English supplies a copula before the age.
+t was#1 = English supplies a copula identifying the mother.
+t was#2 = English supplies a copula in the place-of-origin clause.
+t she = English supplies a subject for the place-of-origin clause.
+
+@ 23:37
+HE: וַיַּ֥עַשׂ הָרַ֖ע בְּעֵינֵ֣י יְהוָ֑ה כְּכֹ֥ל אֲשֶׁר־עָשׂ֖וּ אֲבֹתָֽיו׃
+TOK: 0:וַיַּ֥עַשׂ 1:הָרַ֖ע 2:בְּעֵינֵ֣י 3:יְהוָ֑ה 4:כְּכֹ֥ל 5:אֲשֶׁר־ 6:עָשׂ֖וּ 7:אֲבֹתָֽיו׃
+EN: And he did evil in the#0 sight of the#1 LORD, just as his fathers had done.
+g 0 = And he did
+g 1 = evil
+g 2 = in the sight
+g 3 = of the LORD
+g 6 = had done
+g 7 = his fathers
+g 4 5 = just as

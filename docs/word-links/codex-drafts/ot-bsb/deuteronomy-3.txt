@@ -1,0 +1,617 @@
+# Old Testament BSB review: Deuteronomy 3
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 3:1
+HE: וַנֵּ֣פֶן וַנַּ֔עַל דֶּ֖רֶךְ הַבָּשָׁ֑ן וַיֵּצֵ֣א עוֹג֩ מֶֽלֶךְ־הַבָּשָׁ֨ן לִקְרָאתֵ֜נוּ ה֧וּא וְכָל־עַמּ֛וֹ לַמִּלְחָמָ֖ה אֶדְרֶֽעִי׃
+TOK: 0:וַנֵּ֣פֶן 1:וַנַּ֔עַל 2:דֶּ֖רֶךְ 3:הַבָּשָׁ֑ן 4:וַיֵּצֵ֣א 5:עוֹג֩ 6:מֶֽלֶךְ־ 7:הַבָּשָׁ֨ן 8:לִקְרָאתֵ֜נוּ 9:ה֧וּא 10:וְכָל־ 11:עַמּ֛וֹ 12:לַמִּלְחָמָ֖ה 13:אֶדְרֶֽעִי׃
+EN: Then we turned and#0 went up the road to#0 Bashan#0, and#1 Og king of Bashan#1 and#2 his whole army came out to#1 meet us in battle at Edrei.
+g 0 = Then we turned
+g 1 = and#0 went up
+g 2 = the road
+g 3 = to#0 Bashan
+g 4 = and#1 + came out
+g 5 = Og
+g 6 = king
+g 7 = of Bashan
+g 8 = to#1 meet us
+s 9 = Resumptive “he” is implicit after the stated subject Og.
+g 10 = and#2 + whole
+g 11 = his + army
+g 12 = in battle
+g 13 = at Edrei
+
+@ 3:2
+HE: וַיֹּ֨אמֶר יְהוָ֤ה אֵלַי֙ אַל־תִּירָ֣א אֹת֔וֹ כִּ֣י בְיָדְךָ֞ נָתַ֧תִּי אֹת֛וֹ וְאֶת־כָּל־עַמּ֖וֹ וְאֶת־אַרְצ֑וֹ וְעָשִׂ֣יתָ לּ֔וֹ כַּאֲשֶׁ֣ר עָשִׂ֗יתָ לְסִיחֹן֙ מֶ֣לֶךְ הָֽאֱמֹרִ֔י אֲשֶׁ֥ר יוֹשֵׁ֖ב בְּחֶשְׁבּֽוֹן׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֤ה 2:אֵלַי֙ 3:אַל־ 4:תִּירָ֣א 5:אֹת֔וֹ 6:כִּ֣י 7:בְיָדְךָ֞ 8:נָתַ֧תִּי 9:אֹת֛וֹ 10:וְאֶת־ 11:כָּל־ 12:עַמּ֖וֹ 13:וְאֶת־ 14:אַרְצ֑וֹ 15:וְעָשִׂ֣יתָ 16:לּ֔וֹ 17:כַּאֲשֶׁ֣ר 18:עָשִׂ֗יתָ 19:לְסִיחֹן֙ 20:מֶ֣לֶךְ 21:הָֽאֱמֹרִ֔י 22:אֲשֶׁ֥ר 23:יוֹשֵׁ֖ב 24:בְּחֶשְׁבּֽוֹן׃
+EN: But the#0 LORD said to#0 me, “Do#0 not fear him#0, for I have delivered him#1 into your hand, along with all his#0 people and his#1 land. Do#1 to#1 him#2 as you did to#2 Sihon king of the#1 Amorites, who lived in Heshbon.”
+g 0 = But + said
+g 1 = the#0 LORD
+g 2 = to#0 me
+g 3 = Do#0 not
+g 4 = fear
+g 5 = him#0
+g 6 = for
+g 7 = into your hand
+g 8 = I have delivered
+g 9 = him#1
+g 10 = along with
+g 11 = all
+g 12 = his#0 people
+g 13 = and
+g 14 = his#1 land
+g 15 = Do#1
+g 16 = to#1 him
+g 17 = as
+g 18 = you did
+g 19 = to#2 Sihon
+g 20 = king
+g 21 = of the Amorites
+g 22 = who
+g 23 = lived
+g 24 = in Heshbon
+
+@ 3:3
+HE: וַיִּתֵּן֩ יְהוָ֨ה אֱלֹהֵ֜ינוּ בְּיָדֵ֗נוּ גַּ֛ם אֶת־ע֥וֹג מֶֽלֶךְ־הַבָּשָׁ֖ן וְאֶת־כָּל־עַמּ֑וֹ וַנַּכֵּ֕הוּ עַד־בִּלְתִּ֥י הִשְׁאִֽיר־ל֖וֹ שָׂרִֽיד׃
+TOK: 0:וַיִּתֵּן֩ 1:יְהוָ֨ה 2:אֱלֹהֵ֜ינוּ 3:בְּיָדֵ֗נוּ 4:גַּ֛ם 5:אֶת־ 6:ע֥וֹג 7:מֶֽלֶךְ־ 8:הַבָּשָׁ֖ן 9:וְאֶת־ 10:כָּל־ 11:עַמּ֑וֹ 12:וַנַּכֵּ֕הוּ 13:עַד־ 14:בִּלְתִּ֥י 15:הִשְׁאִֽיר־ 16:ל֖וֹ 17:שָׂרִֽיד׃
+EN: So the LORD our#0 God also delivered Og king of Bashan and his whole army into our#1 hands. We struck them down until no survivor was left.
+g 0 = So + delivered
+g 1 = the LORD
+g 2 = our#0 God
+g 3 = into our hands
+g 4 = also
+s 5 = Direct-object marker has no English word.
+g 6 = Og
+g 7 = king
+g 8 = of Bashan
+g 9 = and
+g 10 = whole
+g 11 = his + army
+g 12 = We struck them down
+g 13 = until
+g 14 = no
+g 15 = was left
+s 16 = The source beneficiary “for him” is implicit in the survivor clause.
+g 17 = survivor
+
+@ 3:4
+HE: וַנִּלְכֹּ֤ד אֶת־כָּל־עָרָיו֙ בָּעֵ֣ת הַהִ֔וא לֹ֤א הָֽיְתָה֙ קִרְיָ֔ה אֲשֶׁ֥ר לֹא־לָקַ֖חְנוּ מֵֽאִתָּ֑ם שִׁשִּׁ֥ים עִיר֙ כָּל־חֶ֣בֶל אַרְגֹּ֔ב מַמְלֶ֥כֶת ע֖וֹג בַּבָּשָֽׁן׃
+TOK: 0:וַנִּלְכֹּ֤ד 1:אֶת־ 2:כָּל־ 3:עָרָיו֙ 4:בָּעֵ֣ת 5:הַהִ֔וא 6:לֹ֤א 7:הָֽיְתָה֙ 8:קִרְיָ֔ה 9:אֲשֶׁ֥ר 10:לֹא־ 11:לָקַ֖חְנוּ 12:מֵֽאִתָּ֑ם 13:שִׁשִּׁ֥ים 14:עִיר֙ 15:כָּל־ 16:חֶ֣בֶל 17:אַרְגֹּ֔ב 18:מַמְלֶ֥כֶת 19:ע֖וֹג 20:בַּבָּשָֽׁן׃
+EN: At that time we#0 captured all sixty of#0 his cities. There was not a single city we#1 failed to take—the#0 entire region of#1 Argob, the#1 kingdom of#2 Og in Bashan.
+g 0 = we#0 captured
+s 1 = Direct-object marker has no English word.
+g 2 = all
+g 3 = of#0 his cities
+g 4 = At + time
+g 5 = that
+g 6 = not
+g 7 = There was
+g 8 = a single city
+s 9 = The relative is implicit in “city we failed to take.”
+g 10 = failed to
+g 11 = we#1 + take
+s 12 = H854 with min gives “from them,” implicit in the description of capturing Og’s cities.
+g 13 = sixty
+s 14 = The second word for “city” is expressed by the first “cities,” with the number moved forward.
+g 15 = the#0 entire
+g 16 = region
+g 17 = of#1 Argob
+g 18 = the#1 kingdom
+g 19 = of#2 Og
+g 20 = in Bashan
+
+@ 3:5
+HE: כָּל־אֵ֜לֶּה עָרִ֧ים בְּצֻר֛וֹת חוֹמָ֥ה גְבֹהָ֖ה דְּלָתַ֣יִם וּבְרִ֑יחַ לְבַ֛ד מֵעָרֵ֥י הַפְּרָזִ֖י הַרְבֵּ֥ה מְאֹֽד׃
+TOK: 0:כָּל־ 1:אֵ֜לֶּה 2:עָרִ֧ים 3:בְּצֻר֛וֹת 4:חוֹמָ֥ה 5:גְבֹהָ֖ה 6:דְּלָתַ֣יִם 7:וּבְרִ֑יחַ 8:לְבַ֛ד 9:מֵעָרֵ֥י 10:הַפְּרָזִ֖י 11:הַרְבֵּ֥ה 12:מְאֹֽד׃
+EN: All these cities were#0 fortified with high walls and#0 gates and#1 bars, and#2 there were#1 many more unwalled villages.
+g 0 = All
+g 1 = these
+g 2 = cities
+g 3 = were#0 fortified
+g 4 = with + walls
+g 5 = high
+g 6 = gates
+g 7 = and#1 bars
+g 8 = and#2 + more
+g 9 = villages
+g 10 = unwalled
+g 11 = many
+s 12 = The intensifier “very” is absorbed in the quantity “many.”
+t and#0 = English introduces the juxtaposed item “gates” with a conjunction.
+t there were = The Hebrew additive phrase is recast as a separate existential clause.
+
+@ 3:6
+HE: וַנַּחֲרֵ֣ם אוֹתָ֔ם כַּאֲשֶׁ֣ר עָשִׂ֔ינוּ לְסִיחֹ֖ן מֶ֣לֶךְ חֶשְׁבּ֑וֹן הַחֲרֵם֙ כָּל־עִ֣יר מְתִ֔ם הַנָּשִׁ֖ים וְהַטָּֽף׃
+TOK: 0:וַנַּחֲרֵ֣ם 1:אוֹתָ֔ם 2:כַּאֲשֶׁ֣ר 3:עָשִׂ֔ינוּ 4:לְסִיחֹ֖ן 5:מֶ֣לֶךְ 6:חֶשְׁבּ֑וֹן 7:הַחֲרֵם֙ 8:כָּל־ 9:עִ֣יר 10:מְתִ֔ם 11:הַנָּשִׁ֖ים 12:וְהַטָּֽף׃
+EN: We devoted them to#0 destruction, as we had done to#1 Sihon king of#0 Heshbon, utterly destroying the men, women, and children of#1 every city.
+g 0 = We devoted + to#0 destruction
+g 1 = them
+g 2 = as
+g 3 = we had done
+g 4 = to#1 Sihon
+g 5 = king
+g 6 = of#0 Heshbon
+g 7 = utterly destroying
+g 8 = every
+g 9 = of#1 + city
+g 10 = the men
+g 11 = women
+g 12 = and children
+
+@ 3:7
+HE: וְכָל־הַבְּהֵמָ֛ה וּשְׁלַ֥ל הֶעָרִ֖ים בַּזּ֥וֹנוּ לָֽנוּ׃
+TOK: 0:וְכָל־ 1:הַבְּהֵמָ֛ה 2:וּשְׁלַ֥ל 3:הֶעָרִ֖ים 4:בַּזּ֥וֹנוּ 5:לָֽנוּ׃
+EN: But all the#0 livestock and plunder of the#1 cities we carried off for ourselves.
+g 0 = But all
+g 1 = the#0 livestock
+g 2 = and plunder
+g 3 = of the cities
+g 4 = we carried off
+g 5 = for ourselves
+
+@ 3:8
+HE: וַנִּקַּ֞ח בָּעֵ֤ת הַהִוא֙ אֶת־הָאָ֔רֶץ מִיַּ֗ד שְׁנֵי֙ מַלְכֵ֣י הָאֱמֹרִ֔י אֲשֶׁ֖ר בְּעֵ֣בֶר הַיַּרְדֵּ֑ן מִנַּ֥חַל אַרְנֹ֖ן עַד־הַ֥ר חֶרְמֽוֹן׃
+TOK: 0:וַנִּקַּ֞ח 1:בָּעֵ֤ת 2:הַהִוא֙ 3:אֶת־ 4:הָאָ֔רֶץ 5:מִיַּ֗ד 6:שְׁנֵי֙ 7:מַלְכֵ֣י 8:הָאֱמֹרִ֔י 9:אֲשֶׁ֖ר 10:בְּעֵ֣בֶר 11:הַיַּרְדֵּ֑ן 12:מִנַּ֥חַל 13:אַרְנֹ֖ן 14:עַד־ 15:הַ֥ר 16:חֶרְמֽוֹן׃
+EN: At that time we took from#0 the#0 two kings of the#1 Amorites the#2 land across the#3 Jordan, from#1 the#4 Arnon Valley as#0 far as#1 Mount Hermon—
+g 0 = we took
+g 1 = At + time
+g 2 = that
+s 3 = Direct-object marker has no English word.
+g 4 = the#2 land
+g 5 = from#0
+g 6 = the#0 two
+g 7 = kings
+g 8 = of the Amorites
+s 9 = Relative is implicit in the phrase “the land across the Jordan.”
+g 10 = across
+g 11 = the#3 Jordan
+g 12 = from#1 + Valley
+g 13 = the#4 Arnon
+g 14 = as far as
+g 15 = Mount
+g 16 = Hermon
+
+@ 3:9
+HE: צִידֹנִ֛ים יִקְרְא֥וּ לְחֶרְמ֖וֹן שִׂרְיֹ֑ן וְהָ֣אֱמֹרִ֔י יִקְרְאוּ־ל֖וֹ שְׂנִֽיר׃
+TOK: 0:צִידֹנִ֛ים 1:יִקְרְא֥וּ 2:לְחֶרְמ֖וֹן 3:שִׂרְיֹ֑ן 4:וְהָ֣אֱמֹרִ֔י 5:יִקְרְאוּ־ 6:ל֖וֹ 7:שְׂנִֽיר׃
+EN: which the#0 Sidonians call#0 Sirion but the#1 Amorites call#1 Senir—
+g 0 = the#0 Sidonians
+g 1 = call#0
+g 2 = which // The relative points back to the written name Hermon.
+g 3 = Sirion
+g 4 = but the Amorites
+g 5 = call#1
+s 6 = The second reference to Hermon is implicit in the name comparison.
+g 7 = Senir
+
+@ 3:10
+HE: כֹּ֣ל׀ עָרֵ֣י הַמִּישֹׁ֗ר וְכָל־הַגִּלְעָד֙ וְכָל־הַבָּשָׁ֔ן עַד־סַלְכָ֖ה וְאֶדְרֶ֑עִי עָרֵ֛י מַמְלֶ֥כֶת ע֖וֹג בַּבָּשָֽׁן׃
+TOK: 0:כֹּ֣ל׀ 1:עָרֵ֣י 2:הַמִּישֹׁ֗ר 3:וְכָל־ 4:הַגִּלְעָד֙ 5:וְכָל־ 6:הַבָּשָׁ֔ן 7:עַד־ 8:סַלְכָ֖ה 9:וְאֶדְרֶ֑עִי 10:עָרֵ֛י 11:מַמְלֶ֥כֶת 12:ע֖וֹג 13:בַּבָּשָֽׁן׃
+EN: all#0 the#0 cities#0 of#0 the#1 plateau, all#1 of#1 Gilead, and#0 all#2 of#2 Bashan as#0 far as#1 the#2 cities#1 of#3 Salecah and#1 Edrei in the#3 kingdom of#4 Og.
+g 0 = all#0
+g 1 = the#0 cities
+g 2 = of#0 the plateau
+g 3 = all#1
+g 4 = of#1 Gilead
+g 5 = and#0 all
+g 6 = of#2 Bashan
+g 7 = as#0 far as
+g 8 = of#3 Salecah
+g 9 = and#1 Edrei
+g 10 = the#2 cities
+g 11 = in the kingdom
+g 12 = of#4 Og
+s 13 = The second “in Bashan” is implicit in the listed region and Og’s kingdom.
+
+@ 3:11
+HE: כִּ֣י רַק־ע֞וֹג מֶ֣לֶךְ הַבָּשָׁ֗ן נִשְׁאַר֮ מִיֶּ֣תֶר הָרְפָאִים֒ הִנֵּ֤ה עַרְשׂוֹ֙ עֶ֣רֶשׂ בַּרְזֶ֔ל הֲלֹ֣ה הִ֔וא בְּרַבַּ֖ת בְּנֵ֣י עַמּ֑וֹן תֵּ֧שַׁע אַמּ֣וֹת אָרְכָּ֗הּ וְאַרְבַּ֥ע אַמּ֛וֹת רָחְבָּ֖הּ בְּאַמַּת־אִֽישׁ׃
+TOK: 0:כִּ֣י 1:רַק־ 2:ע֞וֹג 3:מֶ֣לֶךְ 4:הַבָּשָׁ֗ן 5:נִשְׁאַר֮ 6:מִיֶּ֣תֶר 7:הָרְפָאִים֒ 8:הִנֵּ֤ה 9:עַרְשׂוֹ֙ 10:עֶ֣רֶשׂ 11:בַּרְזֶ֔ל 12:הֲלֹ֣ה 13:הִ֔וא 14:בְּרַבַּ֖ת 15:בְּנֵ֣י 16:עַמּ֑וֹן 17:תֵּ֧שַׁע 18:אַמּ֣וֹת 19:אָרְכָּ֗הּ 20:וְאַרְבַּ֥ע 21:אַמּ֛וֹת 22:רָחְבָּ֖הּ 23:בְּאַמַּת־ 24:אִֽישׁ׃
+EN: (For only Og king of#0 Bashan had remained of#1 the#0 remnant of#2 the#1 Rephaim. His bed of#3 iron, nine cubits#0 long and four cubits#1 wide, is still in Rabbah of#4 the#2 Ammonites.)
+g 0 = For
+g 1 = only
+g 2 = Og
+g 3 = king
+g 4 = of#0 Bashan
+g 5 = had remained
+g 6 = of#1 the remnant
+g 7 = of#2 the Rephaim
+g 8 = still
+g 9 10 = His bed
+g 11 = of#3 iron
+s 12 = Rhetorical negative question is recast as an assertion by the BSB.
+g 13 = is
+g 14 = in Rabbah
+g 15 16 = of#4 the Ammonites
+g 17 = nine
+g 18 = cubits#0
+g 19 = long
+g 20 = and four
+g 21 = cubits#1
+g 22 = wide
+s 23 24 = The separate specification of the cubit standard is absent in the BSB text.
+
+@ 3:12
+HE: וְאֶת־הָאָ֧רֶץ הַזֹּ֛את יָרַ֖שְׁנוּ בָּעֵ֣ת הַהִ֑וא מֵעֲרֹעֵ֞ר אֲשֶׁר־עַל־נַ֣חַל אַרְנֹ֗ן וַחֲצִ֤י הַֽר־הַגִּלְעָד֙ וְעָרָ֔יו נָתַ֕תִּי לָרֻֽאוּבֵנִ֖י וְלַגָּדִֽי׃
+TOK: 0:וְאֶת־ 1:הָאָ֧רֶץ 2:הַזֹּ֛את 3:יָרַ֖שְׁנוּ 4:בָּעֵ֣ת 5:הַהִ֑וא 6:מֵעֲרֹעֵ֞ר 7:אֲשֶׁר־ 8:עַל־ 9:נַ֣חַל 10:אַרְנֹ֗ן 11:וַחֲצִ֤י 12:הַֽר־ 13:הַגִּלְעָד֙ 14:וְעָרָ֔יו 15:נָתַ֕תִּי 16:לָרֻֽאוּבֵנִ֖י 17:וְלַגָּדִֽי׃
+EN: So at that time we took possession of#0 this land#0. To the#0 Reubenites and#0 Gadites I gave the#1 land#1 beyond Aroer along#0 the#2 Arnon Valley, and#1 half the#3 hill country of#1 Gilead, along#1 with its cities.
+g 0 = So
+g 1 = land#0
+g 2 = this
+g 3 = we took possession of
+g 4 = at + time
+g 5 = that
+g 6 = beyond Aroer
+s 7 = Relative linking Aroer and the valley is implicit.
+g 8 = along#0
+g 9 = the#2 + Valley
+g 10 = Arnon
+g 11 = and#1 half
+g 12 = the#3 hill country
+g 13 = of#1 Gilead
+g 14 = along#1 with its cities
+g 15 = I gave
+g 16 = To the Reubenites
+g 17 = and#0 Gadites
+t the#1 land = English supplies the object described by the geographical boundaries.
+
+@ 3:13
+HE: וְיֶ֨תֶר הַגִּלְעָ֤ד וְכָל־הַבָּשָׁן֙ מַמְלֶ֣כֶת ע֔וֹג נָתַ֕תִּי לַחֲצִ֖י שֵׁ֣בֶט הַֽמְנַשֶּׁ֑ה כֹּ֣ל חֶ֤בֶל הָֽאַרְגֹּב֙ לְכָל־הַבָּשָׁ֔ן הַה֥וּא יִקָּרֵ֖א אֶ֥רֶץ רְפָאִֽים׃
+TOK: 0:וְיֶ֨תֶר 1:הַגִּלְעָ֤ד 2:וְכָל־ 3:הַבָּשָׁן֙ 4:מַמְלֶ֣כֶת 5:ע֔וֹג 6:נָתַ֕תִּי 7:לַחֲצִ֖י 8:שֵׁ֣בֶט 9:הַֽמְנַשֶּׁ֑ה 10:כֹּ֣ל 11:חֶ֤בֶל 12:הָֽאַרְגֹּב֙ 13:לְכָל־ 14:הַבָּשָׁ֔ן 15:הַה֥וּא 16:יִקָּרֵ֖א 17:אֶ֥רֶץ 18:רְפָאִֽים׃
+EN: To the#0 half-tribe of#0 Manasseh I gave the#1 rest of#1 Gilead and all of#2 Bashan#0, the#2 kingdom of#3 Og. (The entire region of#4 Argob, the#3 whole territory of#5 Bashan#1, used to be called the#4 land of#6 the#5 Rephaim.)
+g 0 = the#1 rest
+g 1 = of#1 Gilead
+g 2 = and all
+g 3 = of#2 Bashan
+g 4 = the#2 kingdom
+g 5 = of#3 Og
+g 6 = I gave
+g 7 8 = To the half-tribe
+g 9 = of#0 Manasseh
+g 10 = The entire
+g 11 = region
+g 12 = of#4 Argob
+g 13 = the#3 whole
+g 14 = of#5 Bashan
+s 15 = The demonstrative is implicit in the region already identified.
+g 16 = used to be called
+g 17 = the#4 land
+g 18 = of#6 the Rephaim
+t territory = English names the geographical scope implied in “the whole of Bashan.”
+
+@ 3:14
+HE: יָאִ֣יר בֶּן־מְנַשֶּׁ֗ה לָקַח֙ אֶת־כָּל־חֶ֣בֶל אַרְגֹּ֔ב עַד־גְּב֥וּל הַגְּשׁוּרִ֖י וְהַמַּֽעֲכָתִ֑י וַיִּקְרָא֩ אֹתָ֨ם עַל־שְׁמ֤וֹ אֶת־הַבָּשָׁן֙ חַוֺּ֣ת יָאִ֔יר עַ֖ד הַיּ֥וֹם הַזֶּֽה׃
+TOK: 0:יָאִ֣יר 1:בֶּן־ 2:מְנַשֶּׁ֗ה 3:לָקַח֙ 4:אֶת־ 5:כָּל־ 6:חֶ֣בֶל 7:אַרְגֹּ֔ב 8:עַד־ 9:גְּב֥וּל 10:הַגְּשׁוּרִ֖י 11:וְהַמַּֽעֲכָתִ֑י 12:וַיִּקְרָא֩ 13:אֹתָ֨ם 14:עַל־ 15:שְׁמ֤וֹ 16:אֶת־ 17:הַבָּשָׁן֙ 18:חַוֺּ֣ת 19:יָאִ֔יר 20:עַ֖ד 21:הַיּ֥וֹם 22:הַזֶּֽה׃
+EN: Jair, a descendant of#0 Manasseh, took the#0 whole region of#1 Argob as#0 far as#1 the#1 border of#2 the#2 Geshurites and Maacathites. He renamed Bashan after himself, Havvoth-jair, by which it is called to this day.
+g 0 = Jair
+g 1 = a descendant
+g 2 = of#0 Manasseh
+g 3 = took
+s 4 16 = Direct-object markers have no English word.
+g 5 = the#0 whole
+g 6 = region
+g 7 = of#1 Argob
+g 8 = as#0 far as
+g 9 = the#1 border
+g 10 = of#2 the Geshurites
+g 11 = and Maacathites
+g 12 = He renamed
+s 13 = Resumptive “them” is implicit in the named territory and settlements.
+g 14 = after
+g 15 = himself
+g 17 = Bashan
+g 18 19 = Havvoth-jair
+g 20 = to
+g 21 = day
+g 22 = this
+t by which it is called = The BSB supplies a description of the name’s continued use.
+
+@ 3:15
+HE: וּלְמָכִ֖יר נָתַ֥תִּי אֶת־הַגִּלְעָֽד׃
+TOK: 0:וּלְמָכִ֖יר 1:נָתַ֥תִּי 2:אֶת־ 3:הַגִּלְעָֽד׃
+EN: To Machir I gave Gilead,
+g 0 = To Machir
+g 1 = I gave
+s 2 = Direct-object marker has no English word.
+g 3 = Gilead
+
+@ 3:16
+HE: וְלָרֻאוּבֵנִ֨י וְלַגָּדִ֜י נָתַ֤תִּי מִן־הַגִּלְעָד֙ וְעַד־נַ֣חַל אַרְנֹ֔ן תּ֥וֹךְ הַנַּ֖חַל וּגְבֻ֑ל וְעַד֙ יַבֹּ֣ק הַנַּ֔חַל גְּב֖וּל בְּנֵ֥י עַמּֽוֹן׃
+TOK: 0:וְלָרֻאוּבֵנִ֨י 1:וְלַגָּדִ֜י 2:נָתַ֤תִּי 3:מִן־ 4:הַגִּלְעָד֙ 5:וְעַד־ 6:נַ֣חַל 7:אַרְנֹ֔ן 8:תּ֥וֹךְ 9:הַנַּ֖חַל 10:וּגְבֻ֑ל 11:וְעַד֙ 12:יַבֹּ֣ק 13:הַנַּ֔חַל 14:גְּב֖וּל 15:בְּנֵ֥י 16:עַמּֽוֹן׃
+EN: and#0 to#0 the#0 Reubenites and#1 Gadites I gave the#1 territory from Gilead to#1 the#2 Arnon Valley (the#3 middle of#0 the#4 valley was the#5 border#0) and#2 up to#2 the#6 Jabbok River, the#7 border#1 of#1 the#8 Ammonites.
+g 0 = and#0 to the Reubenites
+g 1 = and#1 Gadites
+g 2 = I gave
+g 3 = from
+g 4 = Gilead
+g 5 = to#1
+g 6 = the#2 + Valley
+g 7 = Arnon
+g 8 = the#3 middle
+g 9 = of#0 the valley
+g 10 = the#5 border
+g 11 = and#2 up to
+g 12 = the#6 Jabbok
+g 13 = River
+g 14 = the#7 border
+g 15 16 = of#1 the Ammonites
+t was = Copula supplied in the explanation of the boundary.
+t the#1 territory = The land is implied in the description of its limits.
+
+@ 3:17
+HE: וְהָֽעֲרָבָ֖ה וְהַיַּרְדֵּ֣ן וּגְבֻ֑ל מִכִּנֶּ֗רֶת וְעַ֨ד יָ֤ם הָֽעֲרָבָה֙ יָ֣ם הַמֶּ֔לַח תַּ֛חַת אַשְׁדֹּ֥ת הַפִּסְגָּ֖ה מִזְרָֽחָה׃
+TOK: 0:וְהָֽעֲרָבָ֖ה 1:וְהַיַּרְדֵּ֣ן 2:וּגְבֻ֑ל 3:מִכִּנֶּ֗רֶת 4:וְעַ֨ד 5:יָ֤ם 6:הָֽעֲרָבָה֙ 7:יָ֣ם 8:הַמֶּ֔לַח 9:תַּ֛חַת 10:אַשְׁדֹּ֥ת 11:הַפִּסְגָּ֖ה 12:מִזְרָֽחָה׃
+EN: The Jordan River in the#0 Arabah#0 bordered it from Chinnereth to#0 the#1 Sea#0 of#0 the#2 Arabah#1 (the#3 Salt Sea#1) with the#4 slopes of#1 Pisgah to#1 the#5 east.
+g 0 = in the Arabah
+g 1 = The Jordan River
+g 2 = bordered
+g 3 = from Chinnereth
+g 4 = to#0
+g 5 = the#1 Sea
+g 6 = of#0 the Arabah
+g 7 8 = the#3 Salt Sea
+g 9 = with
+g 10 = the#4 slopes
+g 11 = of#1 Pisgah
+g 12 = to#1 the east
+t it = The land is the implied object of the recast verb.
+
+@ 3:18
+HE: וָאֲצַ֣ו אֶתְכֶ֔ם בָּעֵ֥ת הַהִ֖וא לֵאמֹ֑ר יְהוָ֣ה אֱלֹהֵיכֶ֗ם נָתַ֨ן לָכֶ֜ם אֶת־הָאָ֤רֶץ הַזֹּאת֙ לְרִשְׁתָּ֔הּ חֲלוּצִ֣ים תַּֽעַבְר֗וּ לִפְנֵ֛י אֲחֵיכֶ֥ם בְּנֵֽי־יִשְׂרָאֵ֖ל כָּל־בְּנֵי־חָֽיִל׃
+TOK: 0:וָאֲצַ֣ו 1:אֶתְכֶ֔ם 2:בָּעֵ֥ת 3:הַהִ֖וא 4:לֵאמֹ֑ר 5:יְהוָ֣ה 6:אֱלֹהֵיכֶ֗ם 7:נָתַ֨ן 8:לָכֶ֜ם 9:אֶת־ 10:הָאָ֤רֶץ 11:הַזֹּאת֙ 12:לְרִשְׁתָּ֔הּ 13:חֲלוּצִ֣ים 14:תַּֽעַבְר֗וּ 15:לִפְנֵ֛י 16:אֲחֵיכֶ֥ם 17:בְּנֵֽי־ 18:יִשְׂרָאֵ֖ל 19:כָּל־ 20:בְּנֵי־ 21:חָֽיִל׃
+EN: At that time I commanded you#0: “The LORD your#0 God has given you#1 this land to#0 possess. All your#1 men of#0 valor are to#1 cross over, armed for battle, ahead of#1 your#2 brothers, the Israelites.
+g 0 = I commanded
+g 1 = you#0
+g 2 = At + time
+g 3 = that
+s 4 = Quotation formula is implicit after “commanded.”
+g 5 = The LORD
+g 6 = your#0 God
+g 7 = has given
+g 8 = you#1
+s 9 = Direct-object marker has no English word.
+g 10 = land
+g 11 = this
+g 12 = to#0 possess
+g 13 = armed for battle
+g 14 = are to cross over
+g 15 = ahead of
+g 16 = your#2 brothers
+g 17 18 = the Israelites
+g 19 = All
+g 20 = men
+g 21 = of#0 valor
+t your#1 = The men belong to the addressed group without a Hebrew possessive suffix here.
+
+@ 3:19
+HE: רַ֠ק נְשֵׁיכֶ֣ם וְטַפְּכֶם֮ וּמִקְנֵכֶם֒ יָדַ֕עְתִּי כִּֽי־מִקְנֶ֥ה רַ֖ב לָכֶ֑ם יֵֽשְׁבוּ֙ בְּעָ֣רֵיכֶ֔ם אֲשֶׁ֥ר נָתַ֖תִּי לָכֶֽם׃
+TOK: 0:רַ֠ק 1:נְשֵׁיכֶ֣ם 2:וְטַפְּכֶם֮ 3:וּמִקְנֵכֶם֒ 4:יָדַ֕עְתִּי 5:כִּֽי־ 6:מִקְנֶ֥ה 7:רַ֖ב 8:לָכֶ֑ם 9:יֵֽשְׁבוּ֙ 10:בְּעָ֣רֵיכֶ֔ם 11:אֲשֶׁ֥ר 12:נָתַ֖תִּי 13:לָכֶֽם׃
+EN: But your#0 wives, your#1 children, and your#2 livestock#0—I#0 know that you#0 have#0 much livestock#1—may remain in the cities I#1 have#1 given you#1,
+g 0 = But
+g 1 = your#0 wives
+g 2 = your#1 children
+g 3 = and your livestock
+g 4 = I#0 know
+g 5 = that
+g 6 = livestock#1
+g 7 = much
+g 8 = you#0 have
+g 9 = may remain
+g 10 = in the cities
+s 11 = The relative is implicit after “the cities.”
+g 12 = I#1 have given
+g 13 = you#1
+
+@ 3:20
+HE: עַ֠ד אֲשֶׁר־יָנִ֨יחַ יְהוָ֥ה׀ לַֽאֲחֵיכֶם֮ כָּכֶם֒ וְיָרְשׁ֣וּ גַם־הֵ֔ם אֶת־הָאָ֕רֶץ אֲשֶׁ֨ר יְהוָ֧ה אֱלֹהֵיכֶ֛ם נֹתֵ֥ן לָהֶ֖ם בְּעֵ֣בֶר הַיַּרְדֵּ֑ן וְשַׁבְתֶּ֗ם אִ֚ישׁ לִֽירֻשָּׁת֔וֹ אֲשֶׁ֥ר נָתַ֖תִּי לָכֶֽם׃
+TOK: 0:עַ֠ד 1:אֲשֶׁר־ 2:יָנִ֨יחַ 3:יְהוָ֥ה׀ 4:לַֽאֲחֵיכֶם֮ 5:כָּכֶם֒ 6:וְיָרְשׁ֣וּ 7:גַם־ 8:הֵ֔ם 9:אֶת־ 10:הָאָ֕רֶץ 11:אֲשֶׁ֨ר 12:יְהוָ֧ה 13:אֱלֹהֵיכֶ֛ם 14:נֹתֵ֥ן 15:לָהֶ֖ם 16:בְּעֵ֣בֶר 17:הַיַּרְדֵּ֑ן 18:וְשַׁבְתֶּ֗ם 19:אִ֚ישׁ 20:לִֽירֻשָּׁת֔וֹ 21:אֲשֶׁ֥ר 22:נָתַ֖תִּי 23:לָכֶֽם׃
+EN: until the#0 LORD#0 gives rest to#0 your#0 brothers as He has to#1 you#0, and they too have#0 taken possession#0 of#0 the#1 land that the#2 LORD#1 your#1 God is giving them across the#3 Jordan. Then each of#1 you#1 may return to#2 the#4 possession#1 I have#1 given you#2.”
+g 0 1 = until
+g 2 = gives rest + He has
+g 3 = the#0 LORD
+g 4 = to#0 your brothers
+g 5 = as + to#1 you
+g 6 = and + have#0 taken possession of
+g 7 = too
+g 8 = they
+s 9 = Direct-object marker has no English word.
+g 10 = the#1 land
+g 11 = that
+g 12 = the#2 LORD
+g 13 = your#1 God
+g 14 = is giving
+g 15 = them
+g 16 = across
+g 17 = the#3 Jordan
+g 18 = Then + you#1 may return
+g 19 = each of
+g 20 = to#2 the possession
+s 21 = The relative is implicit after “the possession.”
+g 22 = I have given
+g 23 = you#2
+
+@ 3:21
+HE: וְאֶת־יְהוֹשׁ֣וּעַ צִוֵּ֔יתִי בָּעֵ֥ת הַהִ֖וא לֵאמֹ֑ר עֵינֶ֣יךָ הָרֹאֹ֗ת אֵת֩ כָּל־אֲשֶׁ֨ר עָשָׂ֜ה יְהוָ֤ה אֱלֹהֵיכֶם֙ לִשְׁנֵי֙ הַמְּלָכִ֣ים הָאֵ֔לֶּה כֵּֽן־יַעֲשֶׂ֤ה יְהוָה֙ לְכָל־הַמַּמְלָכ֔וֹת אֲשֶׁ֥ר אַתָּ֖ה עֹבֵ֥ר שָֽׁמָּה׃
+TOK: 0:וְאֶת־ 1:יְהוֹשׁ֣וּעַ 2:צִוֵּ֔יתִי 3:בָּעֵ֥ת 4:הַהִ֖וא 5:לֵאמֹ֑ר 6:עֵינֶ֣יךָ 7:הָרֹאֹ֗ת 8:אֵת֩ 9:כָּל־ 10:אֲשֶׁ֨ר 11:עָשָׂ֜ה 12:יְהוָ֤ה 13:אֱלֹהֵיכֶם֙ 14:לִשְׁנֵי֙ 15:הַמְּלָכִ֣ים 16:הָאֵ֔לֶּה 17:כֵּֽן־ 18:יַעֲשֶׂ֤ה 19:יְהוָה֙ 20:לְכָל־ 21:הַמַּמְלָכ֔וֹת 22:אֲשֶׁ֥ר 23:אַתָּ֖ה 24:עֹבֵ֥ר 25:שָֽׁמָּה׃
+EN: And at that#0 time I commanded Joshua: “Your own eyes have seen all#0 that#1 the#0 LORD#0 your God has done to#0 these two kings. The LORD#1 will do the#1 same to#1 all#1 the#2 kingdoms you are about to#2 enter.
+g 0 = And
+g 1 = Joshua
+g 2 = I commanded
+g 3 = at + time
+g 4 = that#0
+s 5 = Quotation formula is implicit after “commanded.”
+g 6 = Your own eyes
+g 7 = have seen
+s 8 = Direct-object marker has no English word.
+g 9 = all#0
+g 10 = that#1
+g 11 = has done
+g 12 = the#0 LORD
+g 13 = your God
+g 14 = to#0 + two
+g 15 = kings
+g 16 = these
+g 17 = the#1 same
+g 18 = will do
+g 19 = The LORD
+g 20 = to#1 all
+g 21 = the#2 kingdoms
+s 22 = The relative is implicit after “kingdoms.”
+g 23 = you
+g 24 = are about to enter
+s 25 = Direction “there” is implicit in “enter.”
+
+@ 3:22
+HE: לֹ֖א תְִּירָא֑וּם כִּ֚י יְהוָ֣ה אֱלֹֽהֵיכֶ֔ם ה֖וּא הַנִּלְחָ֥ם לָכֶֽם׃
+TOK: 0:לֹ֖א 1:תְִּירָא֑וּם 2:כִּ֚י 3:יְהוָ֣ה 4:אֱלֹֽהֵיכֶ֔ם 5:ה֖וּא 6:הַנִּלְחָ֥ם 7:לָכֶֽם׃
+EN: Do not be afraid of them, for#0 the LORD your God Himself will fight for#1 you.”
+g 0 = Do not
+g 1 = be afraid of them
+g 2 = for#0
+g 3 = the LORD
+g 4 = your God
+g 5 = Himself
+g 6 = will fight
+g 7 = for#1 you
+
+@ 3:23
+HE: וָאֶתְחַנַּ֖ן אֶל־יְהוָ֑ה בָּעֵ֥ת הַהִ֖וא לֵאמֹֽר׃
+TOK: 0:וָאֶתְחַנַּ֖ן 1:אֶל־ 2:יְהוָ֑ה 3:בָּעֵ֥ת 4:הַהִ֖וא 5:לֵאמֹֽר׃
+EN: At that time I also pleaded with the LORD:
+g 0 = I also pleaded
+g 1 = with
+g 2 = the LORD
+g 3 = At + time
+g 4 = that
+s 5 = Quotation formula is implicit after “pleaded.”
+
+@ 3:24
+HE: אֲדֹנָ֣י יְהוִ֗ה אַתָּ֤ה הַֽחִלּ֙וֹתָ֙ לְהַרְא֣וֹת אֶֽת־עַבְדְּךָ֔ אֶ֨ת־גָּדְלְךָ֔ וְאֶת־יָדְךָ֖ הַחֲזָקָ֑ה אֲשֶׁ֤ר מִי־אֵל֙ בַּשָּׁמַ֣יִם וּבָאָ֔רֶץ אֲשֶׁר־יַעֲשֶׂ֥ה כְמַעֲשֶׂ֖יךָ וְכִגְבוּרֹתֶֽךָ׃
+TOK: 0:אֲדֹנָ֣י 1:יְהוִ֗ה 2:אַתָּ֤ה 3:הַֽחִלּ֙וֹתָ֙ 4:לְהַרְא֣וֹת 5:אֶֽת־ 6:עַבְדְּךָ֔ 7:אֶ֨ת־ 8:גָּדְלְךָ֔ 9:וְאֶת־ 10:יָדְךָ֖ 11:הַחֲזָקָ֑ה 12:אֲשֶׁ֤ר 13:מִי־ 14:אֵל֙ 15:בַּשָּׁמַ֣יִם 16:וּבָאָ֔רֶץ 17:אֲשֶׁר־ 18:יַעֲשֶׂ֥ה 19:כְמַעֲשֶׂ֖יךָ 20:וְכִגְבוּרֹתֶֽךָ׃
+EN: “O Lord GOD, You have begun to#0 show Your#0 greatness and#0 power to#1 Your#1 servant. For what god in heaven or on earth can perform such works and#1 mighty acts as Yours?
+g 0 = O Lord
+g 1 = GOD
+g 2 = You
+g 3 = have begun
+g 4 = to#0 show + to#1
+s 5 7 = Direct-object markers have no English word.
+g 6 = Your#1 servant
+g 8 = Your#0 greatness
+g 9 = and#0
+g 10 11 = power // The Hebrew strong hand becomes a single abstract noun.
+g 12 = For
+g 13 = what
+g 14 = god
+g 15 = in heaven
+g 16 = or on earth
+s 17 = The relative is implicit in “what god … can perform.”
+g 18 = can perform
+g 19 = such works
+g 20 = and#1 mighty acts as Yours
+
+@ 3:25
+HE: אֶעְבְּרָה־נָּ֗א וְאֶרְאֶה֙ אֶת־הָאָ֣רֶץ הַטּוֹבָ֔ה אֲשֶׁ֖ר בְּעֵ֣בֶר הַיַּרְדֵּ֑ן הָהָ֥ר הַטּ֛וֹב הַזֶּ֖ה וְהַלְּבָנֽוֹן׃
+TOK: 0:אֶעְבְּרָה־ 1:נָּ֗א 2:וְאֶרְאֶה֙ 3:אֶת־ 4:הָאָ֣רֶץ 5:הַטּוֹבָ֔ה 6:אֲשֶׁ֖ר 7:בְּעֵ֣בֶר 8:הַיַּרְדֵּ֑ן 9:הָהָ֥ר 10:הַטּ֛וֹב 11:הַזֶּ֖ה 12:וְהַלְּבָנֽוֹן׃
+EN: Please let me cross over and see the#0 good land beyond the#1 Jordan—that pleasant hill country as#0 well as#1 Lebanon!”
+g 0 = let me cross over
+g 1 = Please
+g 2 = and see
+s 3 = Direct-object marker has no English word.
+g 4 = the#0 + land
+g 5 = good
+s 6 = The relative is implicit before the prepositional description “beyond the Jordan.”
+g 7 = beyond
+g 8 = the#1 Jordan
+g 9 = hill country
+g 10 = pleasant
+g 11 = that
+g 12 = as#0 well as Lebanon
+
+@ 3:26
+HE: וַיִּתְעַבֵּ֨ר יְהוָ֥ה בִּי֙ לְמַ֣עַנְכֶ֔ם וְלֹ֥א שָׁמַ֖ע אֵלָ֑י וַיֹּ֨אמֶר יְהוָ֤ה אֵלַי֙ רַב־לָ֔ךְ אַל־תּ֗וֹסֶף דַּבֵּ֥ר אֵלַ֛י ע֖וֹד בַּדָּבָ֥ר הַזֶּֽה׃
+TOK: 0:וַיִּתְעַבֵּ֨ר 1:יְהוָ֥ה 2:בִּי֙ 3:לְמַ֣עַנְכֶ֔ם 4:וְלֹ֥א 5:שָׁמַ֖ע 6:אֵלָ֑י 7:וַיֹּ֨אמֶר 8:יְהוָ֤ה 9:אֵלַי֙ 10:רַב־ 11:לָ֔ךְ 12:אַל־ 13:תּ֗וֹסֶף 14:דַּבֵּ֥ר 15:אֵלַ֛י 16:ע֖וֹד 17:בַּדָּבָ֥ר 18:הַזֶּֽה׃
+EN: But the#0 LORD#0 was angry with me#0 on account of you, and He would not#0 listen to#0 me#1. “That is enough,” the#1 LORD#1 said to#1 me#2. “Do not#1 speak to#2 Me again about this matter.
+g 0 = But + was angry
+g 1 = the#0 LORD
+g 2 = with me
+g 3 = on account of you
+g 4 = and + not#0
+g 5 = He would + listen
+g 6 = to#0 me
+g 7 = said
+g 8 = the#1 LORD
+g 9 = to#1 me
+g 10 = enough
+s 11 = “For you” is implicit in the address.
+g 12 = Do not
+s 13 = Continuing the speech is expressed once by “again.”
+g 14 = speak
+g 15 = to#2 Me
+g 16 = again
+g 17 = about + matter
+g 18 = this
+t That is = Subject and copula supplied in the elliptical phrase.
+
+@ 3:27
+HE: עֲלֵ֣ה׀ רֹ֣אשׁ הַפִּסְגָּ֗ה וְשָׂ֥א עֵינֶ֛יךָ יָ֧מָּה וְצָפֹ֛נָה וְתֵימָ֥נָה וּמִזְרָ֖חָה וּרְאֵ֣ה בְעֵינֶ֑יךָ כִּי־לֹ֥א תַעֲבֹ֖ר אֶת־הַיַּרְדֵּ֥ן הַזֶּֽה׃
+TOK: 0:עֲלֵ֣ה׀ 1:רֹ֣אשׁ 2:הַפִּסְגָּ֗ה 3:וְשָׂ֥א 4:עֵינֶ֛יךָ 5:יָ֧מָּה 6:וְצָפֹ֛נָה 7:וְתֵימָ֥נָה 8:וּמִזְרָ֖חָה 9:וּרְאֵ֣ה 10:בְעֵינֶ֑יךָ 11:כִּי־ 12:לֹ֥א 13:תַעֲבֹ֖ר 14:אֶת־ 15:הַיַּרְדֵּ֥ן 16:הַזֶּֽה׃
+EN: Go to#0 the#0 top of Pisgah and#0 look to#1 the#1 west and#1 north and#2 south and#3 east. See the#2 land with your own eyes, for you will not cross this Jordan.
+g 0 = Go to
+g 1 = the#0 top
+g 2 = of Pisgah
+g 3 = and#0 look
+s 4 = “Lift your eyes” is rendered with one verb, “look.”
+g 5 = to#1 the west
+g 6 = and#1 north
+g 7 = and#2 south
+g 8 = and#3 east
+g 9 = See
+g 10 = with your own eyes
+g 11 = for
+g 12 = not
+g 13 = you will + cross
+s 14 = Direct-object marker has no English word.
+g 15 = Jordan
+g 16 = this
+t the#2 land = The place to be seen is an implied object.
+
+@ 3:28
+HE: וְצַ֥ו אֶת־יְהוֹשֻׁ֖עַ וְחַזְּקֵ֣הוּ וְאַמְּצֵ֑הוּ כִּי־ה֣וּא יַעֲבֹ֗ר לִפְנֵי֙ הָעָ֣ם הַזֶּ֔ה וְהוּא֙ יַנְחִ֣יל אוֹתָ֔ם אֶת־הָאָ֖רֶץ אֲשֶׁ֥ר תִּרְאֶֽה׃
+TOK: 0:וְצַ֥ו 1:אֶת־ 2:יְהוֹשֻׁ֖עַ 3:וְחַזְּקֵ֣הוּ 4:וְאַמְּצֵ֑הוּ 5:כִּי־ 6:ה֣וּא 7:יַעֲבֹ֗ר 8:לִפְנֵי֙ 9:הָעָ֣ם 10:הַזֶּ֔ה 11:וְהוּא֙ 12:יַנְחִ֣יל 13:אוֹתָ֔ם 14:אֶת־ 15:הָאָ֖רֶץ 16:אֲשֶׁ֥ר 17:תִּרְאֶֽה׃
+EN: But commission Joshua, encourage him#0, and#0 strengthen him#1, for he will#0 cross over ahead of the#0 people and#1 enable them to inherit the#1 land that you will#1 see.”
+g 0 = But commission
+s 1 14 = Direct-object markers have no English word.
+g 2 = Joshua
+g 3 = encourage him
+g 4 = and#0 strengthen him
+g 5 = for
+g 6 = he
+g 7 = will#0 cross over
+g 8 = ahead of
+g 9 = the#0 people
+s 10 = The demonstrative is implicit with the already identified people.
+g 11 = and#1
+g 12 = enable + to inherit
+g 13 = them
+g 15 = the#1 land
+g 16 = that
+g 17 = you will see
+
+@ 3:29
+HE: וַנֵּ֣שֶׁב בַּגָּ֔יְא מ֖וּל בֵּ֥ית פְּעֽוֹר׃
+TOK: 0:וַנֵּ֣שֶׁב 1:בַּגָּ֔יְא 2:מ֖וּל 3:בֵּ֥ית 4:פְּעֽוֹר׃
+EN: So we stayed in the valley opposite Beth-peor.
+g 0 = So we stayed
+g 1 = in the valley
+g 2 = opposite
+g 3 4 = Beth-peor

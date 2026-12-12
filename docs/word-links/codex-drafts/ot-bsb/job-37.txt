@@ -1,0 +1,333 @@
+# Old Testament BSB review: Job 37
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 37:1
+HE: אַף־לְ֭זֹאת יֶחֱרַ֣ד לִבִּ֑י וְ֝יִתַּ֗ר מִמְּקוֹמֽוֹ׃
+TOK: 0:אַף־ 1:לְ֭זֹאת 2:יֶחֱרַ֣ד 3:לִבִּ֑י 4:וְ֝יִתַּ֗ר 5:מִמְּקוֹמֽוֹ׃
+EN: “At this my heart also pounds and leaps from its place.
+g 0 = also
+g 1 = At this
+g 2 = pounds
+g 3 = my heart
+g 4 = and leaps
+g 5 = from its place
+
+@ 37:2
+HE: שִׁמְע֤וּ שָׁמ֣וֹעַ בְּרֹ֣גֶז קֹל֑וֹ וְ֝הֶ֗גֶה מִפִּ֥יו יֵצֵֽא׃
+TOK: 0:שִׁמְע֤וּ 1:שָׁמ֣וֹעַ 2:בְּרֹ֣גֶז 3:קֹל֑וֹ 4:וְ֝הֶ֗גֶה 5:מִפִּ֥יו 6:יֵצֵֽא׃
+EN: Listen closely to the#0 thunder of His#0 voice and the#1 rumbling that comes from His#1 mouth.
+g 0 1 = Listen closely
+g 2 = to the thunder
+g 3 = of His voice
+g 4 = and the rumbling
+g 5 = from His mouth
+g 6 = comes
+t that = English supplies the relative marker before the place of origin.
+
+@ 37:3
+HE: תַּֽחַת־כָּל־הַשָּׁמַ֥יִם יִשְׁרֵ֑הוּ וְ֝אוֹר֗וֹ עַל־כַּנְפ֥וֹת הָאָֽרֶץ׃
+TOK: 0:תַּֽחַת־ 1:כָּל־ 2:הַשָּׁמַ֥יִם 3:יִשְׁרֵ֑הוּ 4:וְ֝אוֹר֗וֹ 5:עַל־ 6:כַּנְפ֥וֹת 7:הָאָֽרֶץ׃
+EN: He unleashes His lightning beneath the#0 whole sky and sends it to the#1 ends of the#2 earth.
+g 0 = beneath
+g 1 = the#0 whole
+g 2 = sky
+g 3 = He unleashes
+g 7 = of the earth
+g 4 = and + His lightning
+g 5 = to
+g 6 = the#1 ends
+t sends it = English supplies a second verb and object for the movement to the ends.
+
+@ 37:4
+HE: אַחֲרָ֤יו׀ יִשְׁאַג־ק֗וֹל יַ֭רְעֵם בְּק֣וֹל גְּאוֹנ֑וֹ וְלֹ֥א יְ֝עַקְּבֵ֗ם כִּֽי־יִשָּׁמַ֥ע קוֹלֽוֹ׃
+TOK: 0:אַחֲרָ֤יו׀ 1:יִשְׁאַג־ 2:ק֗וֹל 3:יַ֭רְעֵם 4:בְּק֣וֹל 5:גְּאוֹנ֑וֹ 6:וְלֹ֥א 7:יְ֝עַקְּבֵ֗ם 8:כִּֽי־ 9:יִשָּׁמַ֥ע 10:קוֹלֽוֹ׃
+EN: Then there comes a roaring sound; He#0 thunders with His#0 majestic voice#0. He#1 does not restrain the lightning when His#1 voice#1 resounds.
+g 0 = Then
+g 1 = there comes a roaring
+g 2 = sound
+g 3 = He#0 thunders
+g 4 = with + voice#0
+g 5 = His#0 majestic
+g 6 = He#1 does not
+g 8 = when
+g 9 = resounds
+g 10 = His#1 voice
+g 7 = restrain the lightning
+
+@ 37:5
+HE: יַרְעֵ֤ם אֵ֣ל בְּ֭קוֹלוֹ נִפְלָא֑וֹת עֹשֶׂ֥ה גְ֝דֹל֗וֹת וְלֹ֣א נֵדָֽע׃
+TOK: 0:יַרְעֵ֤ם 1:אֵ֣ל 2:בְּ֭קוֹלוֹ 3:נִפְלָא֑וֹת 4:עֹשֶׂ֥ה 5:גְ֝דֹל֗וֹת 6:וְלֹ֣א 7:נֵדָֽע׃
+EN: God thunders wondrously with His voice; He does great things we cannot comprehend.
+g 0 = thunders
+g 1 = God
+g 2 = with His voice
+g 3 = wondrously
+g 4 = He does
+g 5 = great things
+g 6 = we cannot
+g 7 = comprehend
+
+@ 37:6
+HE: כִּ֤י לַשֶּׁ֨לַג׀ יֹאמַ֗ר הֱוֵ֫א אָ֥רֶץ וְגֶ֥שֶׁם מָטָ֑ר וְ֝גֶ֗שֶׁם מִטְר֥וֹת עֻזּֽוֹ׃
+TOK: 0:כִּ֤י 1:לַשֶּׁ֨לַג׀ 2:יֹאמַ֗ר 3:הֱוֵ֫א 4:אָ֥רֶץ 5:וְגֶ֥שֶׁם 6:מָטָ֑ר 7:וְ֝גֶ֗שֶׁם 8:מִטְר֥וֹת 9:עֻזּֽוֹ׃
+EN: For He says to#0 the#0 snow, ‘Fall on the#1 earth,’ and to#1 the#2 gentle rain, ‘Pour out a mighty downpour.’
+g 0 = For
+g 1 = to#0 the snow
+g 2 = He says
+g 3 = Fall
+g 4 = the#1 earth
+g 9 = a mighty
+g 5 6 = and to the gentle rain
+g 7 8 = downpour
+t on = English supplies the directional preposition.
+t Pour out = English supplies the second imperative using the speech context.
+
+@ 37:7
+HE: בְּיַד־כָּל־אָדָ֥ם יַחְתּ֑וֹם לָ֝דַ֗עַת כָּל־אַנְשֵׁ֥י מַעֲשֵֽׂהוּ׃
+TOK: 0:בְּיַד־ 1:כָּל־ 2:אָדָ֥ם 3:יַחְתּ֑וֹם 4:לָ֝דַ֗עַת 5:כָּל־ 6:אַנְשֵׁ֥י 7:מַעֲשֵֽׂהוּ׃
+EN: He seals up the hand of every man, so that all men may know His work.
+g 0 = the hand
+g 1 = of every
+g 2 = man
+g 3 = He seals up
+g 6 = men
+g 7 = His work
+g 4 = so that + may know
+g 5 = all
+
+@ 37:8
+HE: וַתָּבֹ֣א חַיָּ֣ה בְמוֹ־אָ֑רֶב וּבִמְע֖וֹנֹתֶ֣יהָ תִשְׁכֹּֽן׃
+TOK: 0:וַתָּבֹ֣א 1:חַיָּ֣ה 2:בְמוֹ־ 3:אָ֑רֶב 4:וּבִמְע֖וֹנֹתֶ֣יהָ 5:תִשְׁכֹּֽן׃
+EN: The wild animals enter their#0 lairs; they settle down in their#1 dens.
+g 0 = enter
+g 1 = The wild animals
+g 3 = their#0 lairs
+g 4 = in their dens
+g 5 = they settle down
+s 2 = English uses the verb enter transitively without a separate preposition.
+
+@ 37:9
+HE: מִן־הַ֭חֶדֶר תָּב֣וֹא סוּפָ֑ה וּֽמִמְּזָרִ֥ים קָרָֽה׃
+TOK: 0:מִן־ 1:הַ֭חֶדֶר 2:תָּב֣וֹא 3:סוּפָ֑ה 4:וּֽמִמְּזָרִ֥ים 5:קָרָֽה׃
+EN: The tempest comes from#0 its chamber, and the#0 cold from#1 the#1 driving north winds.
+g 0 = from#0
+g 1 = its chamber
+g 2 = comes
+g 3 = The tempest
+g 4 = and + from#1 the driving north winds
+g 5 = the#0 cold
+
+@ 37:10
+HE: מִנִּשְׁמַת־אֵ֥ל יִתֶּן־קָ֑רַח וְרֹ֖חַב מַ֣יִם בְּמוּצָֽק׃
+TOK: 0:מִנִּשְׁמַת־ 1:אֵ֥ל 2:יִתֶּן־ 3:קָ֑רַח 4:וְרֹ֖חַב 5:מַ֣יִם 6:בְּמוּצָֽק׃
+EN: By the#0 breath of God the#1 ice is formed and the#2 watery expanses are frozen.
+g 0 = By the breath
+g 1 = of God
+g 2 = is formed
+g 3 = the#1 ice
+g 4 = and + expanses
+g 5 = the#2 watery
+g 6 = frozen
+t are = English supplies the copula before the frozen condition.
+
+@ 37:11
+HE: אַף־בְּ֭רִי יַטְרִ֣יחַ עָ֑ב יָ֝פִ֗יץ עֲנַ֣ן אוֹרֽוֹ׃
+TOK: 0:אַף־ 1:בְּ֭רִי 2:יַטְרִ֣יחַ 3:עָ֑ב 4:יָ֝פִ֗יץ 5:עֲנַ֣ן 6:אוֹרֽוֹ׃
+EN: He#0 loads the clouds with moisture; He#1 scatters His lightning through them.
+g 1 = with moisture
+g 2 = He#0 loads
+g 3 = the clouds
+g 4 = He#1 scatters
+g 5 = through them
+g 6 = His lightning
+s 0 = English starts directly with the loading action without the emphatic particle.
+
+@ 37:12
+HE: וְה֤וּא מְסִבּ֨וֹת׀ מִתְהַפֵּ֣ךְ בתחבולתו לְפָעֳלָ֑ם כֹּ֖ל אֲשֶׁ֥ר יְצַוֵּ֓ם׀ עַל־פְּנֵ֖י תֵבֵ֣ל אָֽרְצָה׃
+TOK: 0:וְה֤וּא 1:מְסִבּ֨וֹת׀ 2:מִתְהַפֵּ֣ךְ 3:בתחבולתו 4:לְפָעֳלָ֑ם 5:כֹּ֖ל 6:אֲשֶׁ֥ר 7:יְצַוֵּ֓ם׀ 8:עַל־ 9:פְּנֵ֖י 10:תֵבֵ֣ל 11:אָֽרְצָה׃
+EN: They swirl about, whirling at His direction, accomplishing all#0 that He commands over the#0 face of all#1 the#1 earth.
+g 0 = They
+g 1 = swirl about
+g 2 = whirling
+g 3 = at His direction
+g 4 = accomplishing
+g 5 = all#0
+g 6 = that
+g 7 = He commands
+g 8 = over
+g 9 = the#0 face
+g 10 = of all
+g 11 = the#1 earth
+
+@ 37:13
+HE: אִם־לְשֵׁ֥בֶט אִם־לְאַרְצ֑וֹ אִם־לְ֝חֶ֗סֶד יַמְצִאֵֽהוּ׃
+TOK: 0:אִם־ 1:לְשֵׁ֥בֶט 2:אִם־ 3:לְאַרְצ֑וֹ 4:אִם־ 5:לְ֝חֶ֗סֶד 6:יַמְצִאֵֽהוּ׃
+EN: Whether for#0 punishment or for#1 His#0 land, He accomplishes this in His#1 loving devotion.
+g 0 = Whether
+g 1 = for#0 punishment
+g 2 = or
+g 3 = for#1 His land
+g 5 = in His loving devotion
+g 6 = He accomplishes this
+s 4 = English presents the devotion phrase without repeating the conditional connector.
+
+@ 37:14
+HE: הַאֲזִ֣ינָה זֹּ֣את אִיּ֑וֹב עֲ֝מֹ֗ד וְהִתְבּוֹנֵ֤ן׀ נִפְלְא֬וֹת אֵֽל׃
+TOK: 0:הַאֲזִ֣ינָה 1:זֹּ֣את 2:אִיּ֑וֹב 3:עֲ֝מֹ֗ד 4:וְהִתְבּוֹנֵ֤ן׀ 5:נִפְלְא֬וֹת 6:אֵֽל׃
+EN: Listen to this, O Job; stand still and consider the wonders of God.
+g 0 = Listen
+g 1 = to this
+g 2 = O Job
+g 3 = stand still
+g 4 = and consider
+g 5 = the wonders
+g 6 = of God
+
+@ 37:15
+HE: הֲ֭תֵדַע בְּשׂוּם־אֱל֣וֹהַּ עֲלֵיהֶ֑ם וְ֝הוֹפִ֗יעַ א֣וֹר עֲנָנֽוֹ׃
+TOK: 0:הֲ֭תֵדַע 1:בְּשׂוּם־ 2:אֱל֣וֹהַּ 3:עֲלֵיהֶ֑ם 4:וְ֝הוֹפִ֗יעַ 5:א֣וֹר 6:עֲנָנֽוֹ׃
+EN: Do you know how God dispatches the#0 clouds or makes the#1 lightning flash?
+g 0 = Do you know
+g 6 = the#0 clouds
+g 1 = how + dispatches
+g 2 = God
+g 4 = or makes + flash
+g 5 = the#1 lightning
+s 3 = English names the clouds as the first object instead of repeating the separate prepositional reference.
+
+@ 37:16
+HE: הֲ֭תֵדַע עַל־מִפְלְשֵׂי־עָ֑ב מִ֝פְלְא֗וֹת תְּמִ֣ים דֵּעִֽים׃
+TOK: 0:הֲ֭תֵדַע 1:עַל־ 2:מִפְלְשֵׂי־ 3:עָ֑ב 4:מִ֝פְלְא֗וֹת 5:תְּמִ֣ים 6:דֵּעִֽים׃
+EN: Do you understand how the clouds float, those wonders of Him who is perfect in knowledge?
+g 0 = Do you understand
+g 1 = how
+g 2 = float
+g 3 = the clouds
+g 4 = those wonders
+g 5 = of Him who + perfect
+g 6 = in knowledge
+t is = English supplies the copula at the start of the second relative phrase.
+
+@ 37:17
+HE: אֲשֶׁר־בְּגָדֶ֥יךָ חַמִּ֑ים בְּהַשְׁקִ֥ט אֶ֝֗רֶץ מִדָּרֽוֹם׃
+TOK: 0:אֲשֶׁר־ 1:בְּגָדֶ֥יךָ 2:חַמִּ֑ים 3:בְּהַשְׁקִ֥ט 4:אֶ֝֗רֶץ 5:מִדָּרֽוֹם׃
+EN: You whose clothes get hot when the#0 land lies hushed under the#1 south wind,
+g 0 = You whose
+g 1 = clothes
+g 2 = get hot
+g 5 = under the south wind
+g 3 = when + lies hushed
+g 4 = the#0 land
+
+@ 37:18
+HE: תַּרְקִ֣יעַ עִ֭מּוֹ לִשְׁחָקִ֑ים חֲ֝זָקִ֗ים כִּרְאִ֥י מוּצָֽק׃
+TOK: 0:תַּרְקִ֣יעַ 1:עִ֭מּוֹ 2:לִשְׁחָקִ֑ים 3:חֲ֝זָקִ֗ים 4:כִּרְאִ֥י 5:מוּצָֽק׃
+EN: can you, like#0 Him, spread out the#0 skies to reflect the#1 heat like#1 a mirror of bronze?
+g 2 = the#0 skies
+g 5 = of bronze
+g 0 = can you + spread out
+g 1 = like#0 Him
+g 4 = like#1 a mirror
+s 3 = BSB replaces the independent description of the skies as hard or strong with the heat-reflection expansion.
+t to reflect the heat = English supplies the stated effect of the mirror-like sky.
+
+@ 37:19
+HE: ה֭וֹדִיעֵנוּ מַה־נֹּ֣אמַר ל֑וֹ לֹֽא נַ֝עֲרֹ֗ךְ מִפְּנֵי־חֹֽשֶׁךְ׃
+TOK: 0:ה֭וֹדִיעֵנוּ 1:מַה־ 2:נֹּ֣אמַר 3:ל֑וֹ 4:לֹֽא 5:נַ֝עֲרֹ֗ךְ 6:מִפְּנֵי־ 7:חֹֽשֶׁךְ׃
+EN: Teach us what we#0 should say to Him; we#1 cannot draw up our#0 case when our#1 faces are in darkness.
+g 0 = Teach us
+g 1 = what
+g 2 = we#0 should say
+g 3 = to Him
+g 4 = we#1 cannot
+g 5 = draw up our case
+g 6 = when
+g 7 = in darkness
+t our#1 faces are = English supplies a subject and copula for the condition of darkness.
+
+@ 37:20
+HE: הַֽיְסֻפַּר־ל֖וֹ כִּ֣י אֲדַבֵּ֑ר אִֽם־אָ֥מַר אִ֝֗ישׁ כִּ֣י יְבֻלָּֽע׃
+TOK: 0:הַֽיְסֻפַּר־ 1:ל֖וֹ 2:כִּ֣י 3:אֲדַבֵּ֑ר 4:אִֽם־ 5:אָ֥מַר 6:אִ֝֗ישׁ 7:כִּ֣י 8:יְבֻלָּֽע׃
+EN: Should He be#0 told that I want to#0 speak? Would a man ask to#1 be#1 swallowed up?
+g 2 = that
+g 3 = I want to speak
+g 5 = ask
+g 0 = Should + be#0 told
+g 1 = He
+g 4 = Would
+g 6 = a man
+g 7 = to#1
+g 8 = be#1 swallowed up
+
+@ 37:21
+HE: וְעַתָּ֤ה׀ לֹ֘א רָ֤אוּ א֗וֹר בָּהִ֣יר ה֭וּא בַּשְּׁחָקִ֑ים וְר֥וּחַ עָ֝בְרָ֗ה וַֽתְּטַהֲרֵֽם׃
+TOK: 0:וְעַתָּ֤ה׀ 1:לֹ֘א 2:רָ֤אוּ 3:א֗וֹר 4:בָּהִ֣יר 5:ה֭וּא 6:בַּשְּׁחָקִ֑ים 7:וְר֥וּחַ 8:עָ֝בְרָ֗ה 9:וַֽתְּטַהֲרֵֽם׃
+EN: Now no one can gaze at the#0 sun when it is bright in the#1 skies after the#2 wind has swept them clean.
+g 0 = Now
+g 1 = no one
+g 2 = can gaze
+g 3 = at the sun
+g 4 = bright
+g 6 = in the skies
+g 7 = after the wind
+g 8 = has swept them
+g 9 = clean
+g 5 = it
+t when = English supplies the connector before the brightness condition.
+t is = English supplies the copula before the quality of brightness.
+
+@ 37:22
+HE: מִ֭צָּפוֹן זָהָ֣ב יֶֽאֱתֶ֑ה עַל־אֱ֝ל֗וֹהַּ נ֣וֹרָא הֽוֹד׃
+TOK: 0:מִ֭צָּפוֹן 1:זָהָ֣ב 2:יֶֽאֱתֶ֑ה 3:עַל־ 4:אֱ֝ל֗וֹהַּ 5:נ֣וֹרָא 6:הֽוֹד׃
+EN: Out of the north He comes in golden splendor; awesome majesty surrounds Him.
+g 0 = Out of the north
+g 1 = in golden
+g 2 = He comes
+g 3 = surrounds
+g 4 = Him
+g 5 = awesome
+g 6 = majesty
+t splendor = English spells out the image associated with gold.
+
+@ 37:23
+HE: שַׁדַּ֣י לֹֽא־מְ֭צָאנֻהוּ שַׂגִּיא־כֹ֑חַ וּמִשְׁפָּ֥ט וְרֹב־צְ֝דָקָ֗ה לֹ֣א יְעַנֶּֽה׃
+TOK: 0:שַׁדַּ֣י 1:לֹֽא־ 2:מְ֭צָאנֻהוּ 3:שַׂגִּיא־ 4:כֹ֑חַ 5:וּמִשְׁפָּ֥ט 6:וְרֹב־ 7:צְ֝דָקָ֗ה 8:לֹ֣א 9:יְעַנֶּֽה׃
+EN: The Almighty is#0 beyond our reach; He#0 is#1 exalted in power! In His justice and great righteousness He#1 does not oppress.
+g 0 = The Almighty
+g 2 = our reach
+g 4 = in power
+g 5 = In His justice
+g 6 = and great
+g 7 = righteousness
+g 8 = He#1 does not
+g 9 = oppress
+g 1 = beyond
+g 3 = exalted
+t is#0 = English supplies the first copula.
+t He is = English supplies the second subject and copula.
+
+@ 37:24
+HE: לָ֭כֵן יְרֵא֣וּהוּ אֲנָשִׁ֑ים לֹֽא־יִ֝רְאֶ֗ה כָּל־חַכְמֵי־לֵֽב׃
+TOK: 0:לָ֭כֵן 1:יְרֵא֣וּהוּ 2:אֲנָשִׁ֑ים 3:לֹֽא־ 4:יִ֝רְאֶ֗ה 5:כָּל־ 6:חַכְמֵי־ 7:לֵֽב׃
+EN: Therefore, men fear Him, for He is not partial to the wise in heart.”
+g 0 = Therefore
+g 1 = fear Him
+g 2 = men
+g 4 = partial
+g 5 = to the
+g 6 = wise
+g 7 = in heart
+g 3 = not
+t for He is = English supplies the introductory conjunction, subject and copula.

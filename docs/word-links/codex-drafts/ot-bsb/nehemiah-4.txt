@@ -1,0 +1,467 @@
+# Old Testament BSB review: Nehemiah 4
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 4:1
+HE: וַיְהִ֞י כַּאֲשֶׁ֧ר שָׁמַ֣ע סַנְבַלַּ֗ט כִּֽי־אֲנַ֤חְנוּ בוֹנִים֙ אֶת־הַ֣חוֹמָ֔ה וַיִּ֣חַר ל֔וֹ וַיִּכְעַ֖ס הַרְבֵּ֑ה וַיַּלְעֵ֖ג עַל־הַיְּהוּדִֽים׃
+TOK: 0:וַיְהִ֞י 1:כַּאֲשֶׁ֧ר 2:שָׁמַ֣ע 3:סַנְבַלַּ֗ט 4:כִּֽי־ 5:אֲנַ֤חְנוּ 6:בוֹנִים֙ 7:אֶת־ 8:הַ֣חוֹמָ֔ה 9:וַיִּ֣חַר 10:ל֔וֹ 11:וַיִּכְעַ֖ס 12:הַרְבֵּ֑ה 13:וַיַּלְעֵ֖ג 14:עַל־ 15:הַיְּהוּדִֽים׃
+EN: Now when Sanballat heard that we were rebuilding the#0 wall, he was furious and filled with indignation. He ridiculed the#1 Jews
+g 0 = Now
+g 1 = when
+g 2 = heard
+g 3 = Sanballat
+g 4 = that
+g 5 = we
+g 6 = were rebuilding
+g 8 = the#0 wall
+g 13 = He ridiculed
+g 15 = the#1 Jews
+g 9 10 = he was furious
+g 11 12 = and filled with indignation
+s 7 = Direct-object marker without independent English wording.
+s 14 = English ridiculed takes a direct object without a preposition.
+
+@ 4:2
+HE: וַיֹּ֣אמֶר׀ לִפְנֵ֣י אֶחָ֗יו וְחֵיל֙ שֹֽׁמְר֔וֹן וַיֹּ֕אמֶר מָ֛ה הַיְּהוּדִ֥ים הָאֲמֵלָלִ֖ים עֹשִׂ֑ים הֲיַעַזְב֨וּ לָהֶ֤ם הֲיִזְבָּ֙חוּ֙ הַיְכַלּ֣וּ בַיּ֔וֹם הַיְחַיּ֧וּ אֶת־הָאֲבָנִ֛ים מֵעֲרֵמ֥וֹת הֶעָפָ֖ר וְהֵ֥מָּה שְׂרוּפֽוֹת׃
+TOK: 0:וַיֹּ֣אמֶר׀ 1:לִפְנֵ֣י 2:אֶחָ֗יו 3:וְחֵיל֙ 4:שֹֽׁמְר֔וֹן 5:וַיֹּ֕אמֶר 6:מָ֛ה 7:הַיְּהוּדִ֥ים 8:הָאֲמֵלָלִ֖ים 9:עֹשִׂ֑ים 10:הֲיַעַזְב֨וּ 11:לָהֶ֤ם 12:הֲיִזְבָּ֙חוּ֙ 13:הַיְכַלּ֣וּ 14:בַיּ֔וֹם 15:הַיְחַיּ֧וּ 16:אֶת־ 17:הָאֲבָנִ֛ים 18:מֵעֲרֵמ֥וֹת 19:הֶעָפָ֖ר 20:וְהֵ֥מָּה 21:שְׂרוּפֽוֹת׃
+EN: before his associates and the#0 army of#0 Samaria, saying, “What are these#0 feeble Jews doing? Can#0 they#0 restore the#1 wall by themselves? Will#0 they#1 offer sacrifices? Will#1 they#2 complete it in a day? Can#1 they#3 bring these#1 burnt stones back to life from the#2 mounds of#1 rubble?”
+g 1 = before
+g 2 = his associates
+g 3 = and the army
+g 4 = of#0 Samaria
+g 6 = What
+g 7 = Jews
+g 8 = these#0 feeble
+g 9 = doing
+g 10 = Can#0 they restore
+g 11 = by themselves
+g 12 = Will#0 they offer sacrifices
+g 13 = Will#1 they complete it
+g 14 = in a day
+g 17 = stones
+g 18 = from the mounds
+g 19 = of#1 rubble
+g 21 = burnt
+g 5 = saying
+g 15 = Can#1 they bring + back to life
+g 20 = these#1
+s 0 = The first speech verb is absorbed by the preceding sentence and not repeated in English.
+s 16 = Direct-object marker without independent English wording.
+t are = English supplies a finite copula in the question.
+t the#1 wall = English names what is being restored from the preceding events.
+
+@ 4:3
+HE: וְטוֹבִיָּ֥ה הָעַמֹּנִ֖י אֶצְל֑וֹ וַיֹּ֗אמֶר גַּ֚ם אֲשֶׁר־הֵ֣ם בּוֹנִ֔ים אִם־יַעֲלֶ֣ה שׁוּעָ֔ל וּפָרַ֖ץ חוֹמַ֥ת אַבְנֵיהֶֽם׃
+TOK: 0:וְטוֹבִיָּ֥ה 1:הָעַמֹּנִ֖י 2:אֶצְל֑וֹ 3:וַיֹּ֗אמֶר 4:גַּ֚ם 5:אֲשֶׁר־ 6:הֵ֣ם 7:בּוֹנִ֔ים 8:אִם־ 9:יַעֲלֶ֣ה 10:שׁוּעָ֔ל 11:וּפָרַ֖ץ 12:חוֹמַ֥ת 13:אַבְנֵיהֶֽם׃
+EN: Then Tobiah the Ammonite, who was beside him, said, “If even a fox were to climb up on what they are building, it would break down their wall of stones!”
+g 0 = Then Tobiah
+g 1 = the Ammonite
+g 3 = said
+g 4 = even
+g 5 = what
+g 6 = they
+g 7 = are building
+g 8 = If
+g 9 = were to climb up on
+g 10 = a fox
+g 11 = it would break down
+g 2 = beside him
+g 12 = wall
+g 13 = their + of stones
+t who was = English introduces a relative clause to express Tobiah's position.
+
+@ 4:4
+HE: שְׁמַ֤ע אֱלֹהֵ֙ינוּ֙ כִּֽי־הָיִ֣ינוּ בוּזָ֔ה וְהָשֵׁ֥ב חֶרְפָּתָ֖ם אֶל־רֹאשָׁ֑ם וּתְנֵ֥ם לְבִזָּ֖ה בְּאֶ֥רֶץ שִׁבְיָֽה׃
+TOK: 0:שְׁמַ֤ע 1:אֱלֹהֵ֙ינוּ֙ 2:כִּֽי־ 3:הָיִ֣ינוּ 4:בוּזָ֔ה 5:וְהָשֵׁ֥ב 6:חֶרְפָּתָ֖ם 7:אֶל־ 8:רֹאשָׁ֑ם 9:וּתְנֵ֥ם 10:לְבִזָּ֖ה 11:בְּאֶ֥רֶץ 12:שִׁבְיָֽה׃
+EN: Hear us, O God, for we are despised. Turn their#0 scorn back upon their#1 own heads, and let them be taken as plunder to a land of captivity.
+g 1 = O God
+g 2 = for
+g 3 = we are
+g 4 = despised
+g 6 = their#0 scorn
+g 8 = their#1 own heads
+g 9 = and let them be taken
+g 10 = as plunder
+g 11 = to a land
+g 12 = of captivity
+g 0 = Hear
+g 5 = Turn + back
+g 7 = upon
+t us = English supplies the understood recipients of God's hearing.
+
+@ 4:5
+HE: וְאַל־תְּכַס֙ עַל־עֲוֺנָ֔ם וְחַטָּאתָ֖ם מִלְּפָנֶ֣יךָ אַל־תִּמָּחֶ֑ה כִּ֥י הִכְעִ֖יסוּ לְנֶ֥גֶד הַבּוֹנִֽים׃
+TOK: 0:וְאַל־ 1:תְּכַס֙ 2:עַל־ 3:עֲוֺנָ֔ם 4:וְחַטָּאתָ֖ם 5:מִלְּפָנֶ֣יךָ 6:אַל־ 7:תִּמָּחֶ֑ה 8:כִּ֥י 9:הִכְעִ֖יסוּ 10:לְנֶ֥גֶד 11:הַבּוֹנִֽים׃
+EN: Do not cover up their#0 iniquity or let their#1 sin be blotted out from Your sight, for they have provoked the builders.
+g 3 = their#0 iniquity
+g 5 = from Your sight
+g 8 = for
+g 9 = they have provoked
+g 11 = the builders
+g 0 1 = Do not cover up
+g 4 = or + their sin
+g 6 7 = let + be blotted out
+s 2 = English cover up takes a direct object without a preposition.
+s 10 = English presents the builders as a direct object where the Hebrew says before the builders.
+
+@ 4:6
+HE: וַנִּבְנֶה֙ אֶת־הַ֣חוֹמָ֔ה וַתִּקָּשֵׁ֥ר כָּל־הַחוֹמָ֖ה עַד־חֶצְיָ֑הּ וַיְהִ֧י לֵ֦ב לָעָ֖ם לַעֲשֽׂוֹת׃
+TOK: 0:וַנִּבְנֶה֙ 1:אֶת־ 2:הַ֣חוֹמָ֔ה 3:וַתִּקָּשֵׁ֥ר 4:כָּל־ 5:הַחוֹמָ֖ה 6:עַד־ 7:חֶצְיָ֑הּ 8:וַיְהִ֧י 9:לֵ֦ב 10:לָעָ֖ם 11:לַעֲשֽׂוֹת׃
+EN: So we rebuilt the#0 wall until all of it was joined together up to#0 half its height, for the#1 people had a mind to#1 work.
+g 0 = So we rebuilt
+g 2 = the#0 wall
+g 5 = of it
+g 6 = up to
+g 7 = half its height
+g 9 = a mind
+g 11 = to#1 work
+g 3 = until + was joined together
+g 4 = all
+g 8 = for + had
+g 10 = the#1 people
+s 1 = Direct-object marker without independent English wording.
+
+@ 4:7
+HE: וַיְהִ֣י כַאֲשֶׁ֣ר שָׁמַ֣ע סַנְבַלַּ֡ט וְ֠טוֹבִיָּה וְהָעַרְבִ֨ים וְהָעַמֹּנִ֜ים וְהָאַשְׁדּוֹדִ֗ים כִּֽי־עָלְתָ֤ה אֲרוּכָה֙ לְחֹמ֣וֹת יְרוּשָׁלִַ֔ם כִּי־הֵחֵ֥לּוּ הַפְּרֻצִ֖ים לְהִסָּתֵ֑ם וַיִּ֥חַר לָהֶ֖ם מְאֹֽד׃
+TOK: 0:וַיְהִ֣י 1:כַאֲשֶׁ֣ר 2:שָׁמַ֣ע 3:סַנְבַלַּ֡ט 4:וְ֠טוֹבִיָּה 5:וְהָעַרְבִ֨ים 6:וְהָעַמֹּנִ֜ים 7:וְהָאַשְׁדּוֹדִ֗ים 8:כִּֽי־ 9:עָלְתָ֤ה 10:אֲרוּכָה֙ 11:לְחֹמ֣וֹת 12:יְרוּשָׁלִַ֔ם 13:כִּי־ 14:הֵחֵ֥לּוּ 15:הַפְּרֻצִ֖ים 16:לְהִסָּתֵ֑ם 17:וַיִּ֥חַר 18:לָהֶ֖ם 19:מְאֹֽד׃
+EN: When Sanballat and#0 Tobiah, together with the#0 Arabs, Ammonites, and#1 Ashdodites, heard that#0 the#1 repair to the#2 walls of Jerusalem was progressing and#2 that#1 the#3 gaps were#0 being closed, they were#1 furious,
+g 1 = When
+g 2 = heard
+g 3 = Sanballat
+g 4 = and#0 Tobiah
+g 5 = together with the Arabs
+g 6 = Ammonites
+g 7 = and#1 Ashdodites
+g 8 = that#0
+g 9 = was progressing
+g 10 = the#1 repair
+g 11 = to the walls
+g 12 = of Jerusalem
+g 13 = and#2 that
+g 15 = the#3 gaps
+g 14 16 = were#0 being closed
+g 17 18 19 = they were furious
+s 0 = English expresses the narrative transition through the opening temporal clause.
+
+@ 4:8
+HE: וַיִּקְשְׁר֤וּ כֻלָּם֙ יַחְדָּ֔ו לָב֖וֹא לְהִלָּחֵ֣ם בִּירוּשָׁלִָ֑ם וְלַעֲשׂ֥וֹת ל֖וֹ תּוֹעָֽה׃
+TOK: 0:וַיִּקְשְׁר֤וּ 1:כֻלָּם֙ 2:יַחְדָּ֔ו 3:לָב֖וֹא 4:לְהִלָּחֵ֣ם 5:בִּירוּשָׁלִָ֑ם 6:וְלַעֲשׂ֥וֹת 7:ל֖וֹ 8:תּוֹעָֽה׃
+EN: and#0 all of them conspired to come and#1 fight against Jerusalem and#2 create a hindrance.
+g 0 = and#0 + conspired
+g 1 = all of them
+g 3 = to come
+g 5 = against Jerusalem
+g 6 = and#2 create
+g 8 = a hindrance
+g 4 = fight
+s 2 = The collaboration is implicit in the plural group conspiring.
+s 7 = English leaves the target of their interference implicit.
+t and#1 = English coordinates the two consecutive purposes explicitly.
+
+@ 4:9
+HE: וַנִּתְפַּלֵּ֖ל אֶל־אֱלֹהֵ֑ינוּ וַנַּעֲמִ֨יד מִשְׁמָ֧ר עֲלֵיהֶ֛ם יוֹמָ֥ם וָלַ֖יְלָה מִפְּנֵיהֶֽם׃
+TOK: 0:וַנִּתְפַּלֵּ֖ל 1:אֶל־ 2:אֱלֹהֵ֑ינוּ 3:וַנַּעֲמִ֨יד 4:מִשְׁמָ֧ר 5:עֲלֵיהֶ֛ם 6:יוֹמָ֥ם 7:וָלַ֖יְלָה 8:מִפְּנֵיהֶֽם׃
+EN: So we prayed to our God and#0 posted a guard against them day and#1 night.
+g 0 = So we prayed
+g 1 = to
+g 2 = our God
+g 3 = and#0 posted
+g 4 = a guard
+g 5 = against them
+g 6 = day
+g 7 = and#1 night
+s 8 = English states the threat once in the description of the guard.
+
+@ 4:10
+HE: וַיֹּ֣אמֶר יְהוּדָ֗ה כָּשַׁל֙ כֹּ֣חַ הַסַּבָּ֔ל וְהֶעָפָ֖ר הַרְבֵּ֑ה וַאֲנַ֙חְנוּ֙ לֹ֣א נוּכַ֔ל לִבְנ֖וֹת בַּחוֹמָֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:יְהוּדָ֗ה 2:כָּשַׁל֙ 3:כֹּ֣חַ 4:הַסַּבָּ֔ל 5:וְהֶעָפָ֖ר 6:הַרְבֵּ֑ה 7:וַאֲנַ֙חְנוּ֙ 8:לֹ֣א 9:נוּכַ֔ל 10:לִבְנ֖וֹת 11:בַּחוֹמָֽה׃
+EN: Meanwhile, the#0 people of#0 Judah said:  “The strength of#1 the#1 laborer fails, and there is so much rubble that we will never be able to rebuild the#2 wall.”
+g 2 = fails
+g 3 = The strength
+g 4 = of#1 the laborer
+g 7 = that we
+g 10 = to rebuild
+g 11 = the#2 wall
+g 0 = Meanwhile + said
+g 1 = the#0 people of Judah
+g 5 = and + rubble
+g 6 = there is so much
+g 8 9 = will never be able
+
+@ 4:11
+HE: וַיֹּאמְר֣וּ צָרֵ֗ינוּ לֹ֤א יֵדְעוּ֙ וְלֹ֣א יִרְא֔וּ עַ֛ד אֲשֶׁר־נָב֥וֹא אֶל־תּוֹכָ֖ם וַהֲרַגְנ֑וּם וְהִשְׁבַּ֖תְנוּ אֶת־הַמְּלָאכָֽה׃
+TOK: 0:וַיֹּאמְר֣וּ 1:צָרֵ֗ינוּ 2:לֹ֤א 3:יֵדְעוּ֙ 4:וְלֹ֣א 5:יִרְא֔וּ 6:עַ֛ד 7:אֲשֶׁר־ 8:נָב֥וֹא 9:אֶל־ 10:תּוֹכָ֖ם 11:וַהֲרַגְנ֑וּם 12:וְהִשְׁבַּ֖תְנוּ 13:אֶת־ 14:הַמְּלָאכָֽה׃
+EN: And our enemies said, “Before they know or see a thing, we will come into their midst, kill them, and put an end to the work.”
+g 0 = And + said
+g 1 = our enemies
+g 3 = they know
+g 4 = or
+g 5 = see
+g 8 = we will come
+g 9 = into
+g 10 = their midst
+g 11 = kill them
+g 12 = and put an end
+g 14 = to the work
+g 6 7 = Before
+s 2 = English expresses the first negation by subordinating the knowing to before.
+s 13 = Direct-object marker without independent English wording.
+t a thing = English supplies an object common to knowing and seeing.
+
+@ 4:12
+HE: וַֽיְהִי֙ כַּאֲשֶׁר־בָּ֣אוּ הַיְּהוּדִ֔ים הַיֹּשְׁבִ֖ים אֶצְלָ֑ם וַיֹּ֤אמְרוּ לָ֙נוּ֙ עֶ֣שֶׂר פְּעָמִ֔ים מִכָּל־הַמְּקֹמ֖וֹת אֲשֶׁר־תָּשׁ֥וּבוּ עָלֵֽינוּ׃
+TOK: 0:וַֽיְהִי֙ 1:כַּאֲשֶׁר־ 2:בָּ֣אוּ 3:הַיְּהוּדִ֔ים 4:הַיֹּשְׁבִ֖ים 5:אֶצְלָ֑ם 6:וַיֹּ֤אמְרוּ 7:לָ֙נוּ֙ 8:עֶ֣שֶׂר 9:פְּעָמִ֔ים 10:מִכָּל־ 11:הַמְּקֹמ֖וֹת 12:אֲשֶׁר־ 13:תָּשׁ֥וּבוּ 14:עָלֵֽינוּ׃
+EN: At that time the Jews who lived nearby came and told us#0 ten times over, “Wherever you turn, they will attack us#1.”
+g 2 = came
+g 3 = the Jews
+g 4 = who lived
+g 5 = nearby
+g 6 = and told
+g 7 = us#0
+g 8 = ten
+g 9 = times
+g 13 = you turn
+g 0 1 = At that time
+g 10 11 12 = Wherever
+g 14 = us#1
+t they will attack = English makes the action implied by the threat explicit.
+t over = English emphasizes the repeated warnings.
+
+@ 4:13
+HE: וָֽאַעֲמִ֞יד מִֽתַּחְתִּיּ֧וֹת לַמָּק֛וֹם מֵאַחֲרֵ֥י לַחוֹמָ֖ה בצחחיים וָֽאַעֲמִ֤יד אֶת־הָעָם֙ לְמִשְׁפָּח֔וֹת עִם־חַרְבֹתֵיהֶ֛ם רָמְחֵיהֶ֖ם וְקַשְּׁתֹתֵיהֶֽם׃
+TOK: 0:וָֽאַעֲמִ֞יד 1:מִֽתַּחְתִּיּ֧וֹת 2:לַמָּק֛וֹם 3:מֵאַחֲרֵ֥י 4:לַחוֹמָ֖ה 5:בצחחיים 6:וָֽאַעֲמִ֤יד 7:אֶת־ 8:הָעָם֙ 9:לְמִשְׁפָּח֔וֹת 10:עִם־ 11:חַרְבֹתֵיהֶ֛ם 12:רָמְחֵיהֶ֖ם 13:וְקַשְּׁתֹתֵיהֶֽם׃
+EN: So I#0 stationed#0 men behind the#0 lowest sections of the#1 wall, at the#2 vulnerable areas. I#1 stationed#1 them by families with their swords, spears, and bows.
+g 0 = So I stationed
+g 1 = the#0 lowest
+g 2 = sections
+g 3 = behind
+g 4 = of the wall
+g 6 = I#1 stationed
+g 8 = them
+g 9 = by families
+g 10 = with
+g 11 = their swords
+g 12 = spears
+g 13 = and bows
+g 5 = at the vulnerable areas // Written בצחחיים; read בַּצְּחִיחִים, at exposed places.
+s 7 = Direct-object marker without independent English wording.
+t men = English names the group understood as the object of the first stationing.
+
+@ 4:14
+HE: וָאֵ֣רֶא וָאָק֗וּם וָאֹמַ֞ר אֶל־הַחֹרִ֤ים וְאֶל־הַסְּגָנִים֙ וְאֶל־יֶ֣תֶר הָעָ֔ם אַל־תִּֽירְא֖וּ מִפְּנֵיהֶ֑ם אֶת־אֲדֹנָ֞י הַגָּד֤וֹל וְהַנּוֹרָא֙ זְכֹ֔רוּ וְהִֽלָּחֲמ֗וּ עַל־אֲחֵיכֶם֙ בְּנֵיכֶ֣ם וּבְנֹתֵיכֶ֔ם נְשֵׁיכֶ֖ם וּבָתֵּיכֶֽם׃
+TOK: 0:וָאֵ֣רֶא 1:וָאָק֗וּם 2:וָאֹמַ֞ר 3:אֶל־ 4:הַחֹרִ֤ים 5:וְאֶל־ 6:הַסְּגָנִים֙ 7:וְאֶל־ 8:יֶ֣תֶר 9:הָעָ֔ם 10:אַל־ 11:תִּֽירְא֖וּ 12:מִפְּנֵיהֶ֑ם 13:אֶת־ 14:אֲדֹנָ֞י 15:הַגָּד֤וֹל 16:וְהַנּוֹרָא֙ 17:זְכֹ֔רוּ 18:וְהִֽלָּחֲמ֗וּ 19:עַל־ 20:אֲחֵיכֶם֙ 21:בְּנֵיכֶ֣ם 22:וּבְנֹתֵיכֶ֔ם 23:נְשֵׁיכֶ֖ם 24:וּבָתֵּיכֶֽם׃
+EN: After I#0 had made an inspection, I#1 stood up and#0 said to the#0 nobles, the#1 officials, and#1 the#2 rest of#0 the#3 people, “Do not be afraid of#1 them. Remember the#4 Lord, who is great and#2 awesome, and#3 fight for your#0 brothers, your#1 sons and#4 your#2 daughters, your#3 wives and#5 your#4 homes.”
+g 0 = After I had made an inspection
+g 1 = I#1 stood up
+g 2 = and#0 said
+g 3 = to
+g 4 = the#0 nobles
+g 6 = the#1 officials
+g 7 = and#1
+g 8 = the#2 rest
+g 9 = of#0 the people
+g 12 = of#1 them
+g 14 = the#4 Lord
+g 16 = and#2 awesome
+g 17 = Remember
+g 18 = and#3 fight
+g 19 = for
+g 20 = your#0 brothers
+g 21 = your#1 sons
+g 22 = and#4 your daughters
+g 23 = your#3 wives
+g 24 = and#5 your homes
+g 10 11 = Do not be afraid
+g 15 = great
+s 5 = English continues the addressee list by comma without its Hebrew preposition and coordinator.
+s 13 = Direct-object marker without independent English wording.
+t who is = English converts the coordinated adjectives into a finite relative clause.
+
+@ 4:15
+HE: וַיְהִ֞י כַּֽאֲשֶׁר־שָׁמְע֤וּ אוֹיְבֵ֙ינוּ֙ כִּי־נ֣וֹדַֽע לָ֔נוּ וַיָּ֥פֶר הָאֱלֹהִ֖ים אֶת־עֲצָתָ֑ם ונשוב כֻּלָּ֙נוּ֙ אֶל־הַ֣חוֹמָ֔ה אִ֖ישׁ אֶל־מְלַאכְתּֽוֹ׃
+TOK: 0:וַיְהִ֞י 1:כַּֽאֲשֶׁר־ 2:שָׁמְע֤וּ 3:אוֹיְבֵ֙ינוּ֙ 4:כִּי־ 5:נ֣וֹדַֽע 6:לָ֔נוּ 7:וַיָּ֥פֶר 8:הָאֱלֹהִ֖ים 9:אֶת־ 10:עֲצָתָ֑ם 11:ונשוב 12:כֻּלָּ֙נוּ֙ 13:אֶל־ 14:הַ֣חוֹמָ֔ה 15:אִ֖ישׁ 16:אֶל־ 17:מְלַאכְתּֽוֹ׃
+EN: When our enemies heard that#0 we were aware of#0 their scheme and that#1 God had frustrated it, each of#1 us returned to his own work on the wall.
+g 1 = When
+g 2 = heard
+g 3 = our enemies
+g 4 = that#0
+g 10 = of#0 their scheme
+g 14 = the wall
+g 5 = were aware
+g 6 = we
+g 7 = and + had frustrated
+g 8 = God
+g 11 = returned // Written ונשוב; read וַנָּשָׁב.
+g 12 = of#1 us
+g 13 = on
+g 15 = each
+g 16 = to
+g 17 = his own work
+s 0 = English absorbs the narrative opening into the temporal clause.
+s 9 = Direct-object marker without independent English wording.
+t that#1 = English repeats the complementizer to coordinate the two things heard.
+t it = English refers back to the previously named scheme.
+
+@ 4:16
+HE: וַיְהִ֣י׀ מִן־הַיּ֣וֹם הַה֗וּא חֲצִ֣י נְעָרַי֮ עֹשִׂ֣ים בַּמְּלָאכָה֒ וְחֶצְיָ֗ם מַחֲזִיקִים֙ וְהָרְמָחִ֣ים הַמָּגִנִּ֔ים וְהַקְּשָׁת֖וֹת וְהַשִּׁרְיֹנִ֑ים וְהַ֨שָּׂרִ֔ים אַחֲרֵ֖י כָּל־בֵּ֥ית יְהוּדָֽה׃
+TOK: 0:וַיְהִ֣י׀ 1:מִן־ 2:הַיּ֣וֹם 3:הַה֗וּא 4:חֲצִ֣י 5:נְעָרַי֮ 6:עֹשִׂ֣ים 7:בַּמְּלָאכָה֒ 8:וְחֶצְיָ֗ם 9:מַחֲזִיקִים֙ 10:וְהָרְמָחִ֣ים 11:הַמָּגִנִּ֔ים 12:וְהַקְּשָׁת֖וֹת 13:וְהַשִּׁרְיֹנִ֑ים 14:וְהַ֨שָּׂרִ֔ים 15:אַחֲרֵ֖י 16:כָּל־ 17:בֵּ֥ית 18:יְהוּדָֽה׃
+EN: And from that day on, half#0 of#0 my servants did the#0 work while the#1 other half#1 held spears, shields, bows, and armor.  The officers stationed themselves behind all the#2 people of#1 Judah
+g 0 = And
+g 1 = from
+g 2 = day on
+g 3 = that
+g 4 = half#0
+g 5 = of#0 my servants
+g 6 = did
+g 7 = the#0 work
+g 8 = while the other half
+g 9 = held
+g 10 = spears
+g 11 = shields
+g 12 = bows
+g 13 = and armor
+g 14 = The officers
+g 15 = behind
+g 16 = all
+g 17 = the#2 people
+g 18 = of#1 Judah
+t stationed themselves = English gives a finite verb for the officers' presence behind the people.
+
+@ 4:17
+HE: הַבּוֹנִ֧ים בַּחוֹמָ֛ה וְהַנֹּשְׂאִ֥ים בַּסֶּ֖בֶל עֹמְשִׂ֑ים בְּאַחַ֤ת יָדוֹ֙ עֹשֶׂ֣ה בַמְּלָאכָ֔ה וְאַחַ֖ת מַחֲזֶ֥קֶת הַשָּֽׁלַח׃
+TOK: 0:הַבּוֹנִ֧ים 1:בַּחוֹמָ֛ה 2:וְהַנֹּשְׂאִ֥ים 3:בַּסֶּ֖בֶל 4:עֹמְשִׂ֑ים 5:בְּאַחַ֤ת 6:יָדוֹ֙ 7:עֹשֶׂ֣ה 8:בַמְּלָאכָ֔ה 9:וְאַחַ֖ת 10:מַחֲזֶ֥קֶת 11:הַשָּֽׁלַח׃
+EN: who#0 were rebuilding the#0 wall. The laborers who#1 carried materials worked with#0 one hand and held a weapon with#1 the#1 other.
+g 0 = who#0 were rebuilding
+g 1 = the#0 wall
+g 3 = materials
+g 5 = with#0 one
+g 6 = hand
+g 11 = a weapon
+g 2 = who#1 carried
+g 4 = The laborers
+g 7 8 = worked
+g 9 = and + with#1 the other
+g 10 = held
+
+@ 4:18
+HE: וְהַ֨בּוֹנִ֔ים אִ֥ישׁ חַרְבּ֛וֹ אֲסוּרִ֥ים עַל־מָתְנָ֖יו וּבוֹנִ֑ים וְהַתּוֹקֵ֥עַ בַּשּׁוֹפָ֖ר אֶצְלִֽי׃
+TOK: 0:וְהַ֨בּוֹנִ֔ים 1:אִ֥ישׁ 2:חַרְבּ֛וֹ 3:אֲסוּרִ֥ים 4:עַל־ 5:מָתְנָ֖יו 6:וּבוֹנִ֑ים 7:וְהַתּוֹקֵ֥עַ 8:בַּשּׁוֹפָ֖ר 9:אֶצְלִֽי׃
+EN: And each of the#0 builders worked with his#0 sword strapped at his#1 side. But the#1 trumpeter stayed beside me.
+g 0 = And + of the builders
+g 1 = each
+g 2 = with his sword
+g 3 = strapped
+g 4 = at
+g 5 = his#1 side
+g 6 = worked
+g 7 8 = But the trumpeter
+g 9 = beside me
+t stayed = English adds a finite verb to the description of the trumpeter's position.
+
+@ 4:19
+HE: וָאֹמַ֞ר אֶל־הַחֹרִ֤ים וְאֶל־הַסְּגָנִים֙ וְאֶל־יֶ֣תֶר הָעָ֔ם הַמְּלָאכָ֥ה הַרְבֵּ֖ה וּרְחָבָ֑ה וַאֲנַ֗חְנוּ נִפְרָדִים֙ עַל־הַ֣חוֹמָ֔ה רְחוֹקִ֖ים אִ֥ישׁ מֵאָחִֽיו׃
+TOK: 0:וָאֹמַ֞ר 1:אֶל־ 2:הַחֹרִ֤ים 3:וְאֶל־ 4:הַסְּגָנִים֙ 5:וְאֶל־ 6:יֶ֣תֶר 7:הָעָ֔ם 8:הַמְּלָאכָ֥ה 9:הַרְבֵּ֖ה 10:וּרְחָבָ֑ה 11:וַאֲנַ֗חְנוּ 12:נִפְרָדִים֙ 13:עַל־ 14:הַ֣חוֹמָ֔ה 15:רְחוֹקִ֖ים 16:אִ֥ישׁ 17:מֵאָחִֽיו׃
+EN: Then I said to the#0 nobles, the#1 officials, and#0 the#2 rest of the#3 people: “The work is great and#1 extensive, and#2 we are spread out far from one another along the#4 wall.
+g 0 = Then I said
+g 1 = to
+g 2 = the#0 nobles
+g 4 = the#1 officials
+g 5 = and#0
+g 6 = the#2 rest
+g 7 = of the people
+g 8 = The work
+g 9 = great
+g 10 = and#1 extensive
+g 11 = and#2 we
+g 12 = are spread out
+g 13 = along
+g 14 = the#4 wall
+g 15 = far
+g 16 = one
+g 17 = from + another
+s 3 = English continues the addressee list by comma without its Hebrew preposition and coordinator.
+t is = English supplies a finite copula for the description of the work.
+
+@ 4:20
+HE: בִּמְק֗וֹם אֲשֶׁ֤ר תִּשְׁמְעוּ֙ אֶת־ק֣וֹל הַשּׁוֹפָ֔ר שָׁ֖מָּה תִּקָּבְצ֣וּ אֵלֵ֑ינוּ אֱלֹהֵ֖ינוּ יִלָּ֥חֶם לָֽנוּ׃
+TOK: 0:בִּמְק֗וֹם 1:אֲשֶׁ֤ר 2:תִּשְׁמְעוּ֙ 3:אֶת־ 4:ק֣וֹל 5:הַשּׁוֹפָ֔ר 6:שָׁ֖מָּה 7:תִּקָּבְצ֣וּ 8:אֵלֵ֑ינוּ 9:אֱלֹהֵ֖ינוּ 10:יִלָּ֥חֶם 11:לָֽנוּ׃
+EN: Wherever you hear the#0 sound of the#1 horn, rally to us#0 there. Our God will fight for us#1!”
+g 2 = you hear
+g 4 = the#0 sound
+g 5 = of the horn
+g 6 = there
+g 7 = rally
+g 8 = to us
+g 9 = Our God
+g 10 = will fight
+g 11 = for us
+g 0 1 = Wherever
+s 3 = Direct-object marker without independent English wording.
+
+@ 4:21
+HE: וַאֲנַ֖חְנוּ עֹשִׂ֣ים בַּמְּלָאכָ֑ה וְחֶצְיָ֗ם מַחֲזִיקִים֙ בָּֽרְמָחִ֔ים מֵעֲל֣וֹת הַשַּׁ֔חַר עַ֖ד צֵ֥את הַכּוֹכָבִֽים׃
+TOK: 0:וַאֲנַ֖חְנוּ 1:עֹשִׂ֣ים 2:בַּמְּלָאכָ֑ה 3:וְחֶצְיָ֗ם 4:מַחֲזִיקִים֙ 5:בָּֽרְמָחִ֔ים 6:מֵעֲל֣וֹת 7:הַשַּׁ֔חַר 8:עַ֖ד 9:צֵ֥את 10:הַכּוֹכָבִֽים׃
+EN: So we continued the#0 work, while half of#0 the#1 men held spears from the#2 break of#1 dawn until the#3 stars came out.
+g 0 = So we
+g 1 = continued
+g 2 = the#0 work
+g 3 = while half of the men
+g 4 = held
+g 5 = spears
+g 6 = from the break
+g 7 = of#1 dawn
+g 8 = until
+g 9 = came out
+g 10 = the#3 stars
+
+@ 4:22
+HE: גַּ֣ם בָּעֵ֤ת הַהִיא֙ אָמַ֣רְתִּי לָעָ֔ם אִ֣ישׁ וְנַעֲר֔וֹ יָלִ֖ינוּ בְּת֣וֹךְ יְרוּשָׁלִָ֑ם וְהָֽיוּ־לָ֧נוּ הַלַּ֛יְלָה מִשְׁמָ֖ר וְהַיּ֥וֹם מְלָאכָֽה׃
+TOK: 0:גַּ֣ם 1:בָּעֵ֤ת 2:הַהִיא֙ 3:אָמַ֣רְתִּי 4:לָעָ֔ם 5:אִ֣ישׁ 6:וְנַעֲר֔וֹ 7:יָלִ֖ינוּ 8:בְּת֣וֹךְ 9:יְרוּשָׁלִָ֑ם 10:וְהָֽיוּ־ 11:לָ֧נוּ 12:הַלַּ֛יְלָה 13:מִשְׁמָ֖ר 14:וְהַיּ֥וֹם 15:מְלָאכָֽה׃
+EN: At that#0 time I also said to the#0 people, “Let every man and#0 his servant spend the#1 night#0 inside Jerusalem, so that#1 they can stand guard by#0 night#1 and#1 work by#1 day.”
+g 1 = At + time
+g 2 = that#0
+g 4 = to the people
+g 6 = and#0 his servant
+g 8 = inside
+g 9 = Jerusalem
+g 10 = so that they can stand
+g 12 = by#0 night
+g 13 = guard
+g 14 = and#1 + by#1 day
+g 15 = work
+g 0 = also
+g 3 = I + said
+g 5 = every man
+g 7 = Let + spend the night
+s 11 = The guards' beneficiaries are understood and not stated independently.
+
+@ 4:23
+HE: וְאֵ֨ין אֲנִ֜י וְאַחַ֣י וּנְעָרַ֗י וְאַנְשֵׁ֤י הַמִּשְׁמָר֙ אֲשֶׁ֣ר אַחֲרַ֔י אֵין־אֲנַ֥חְנוּ פֹשְׁטִ֖ים בְּגָדֵ֑ינוּ אִ֖ישׁ שִׁלְח֥וֹ הַמָּֽיִם׃
+TOK: 0:וְאֵ֨ין 1:אֲנִ֜י 2:וְאַחַ֣י 3:וּנְעָרַ֗י 4:וְאַנְשֵׁ֤י 5:הַמִּשְׁמָר֙ 6:אֲשֶׁ֣ר 7:אַחֲרַ֔י 8:אֵין־ 9:אֲנַ֥חְנוּ 10:פֹשְׁטִ֖ים 11:בְּגָדֵ֑ינוּ 12:אִ֖ישׁ 13:שִׁלְח֥וֹ 14:הַמָּֽיִם׃
+EN: So neither I nor#0 my#0 brothers nor#1 my#1 servants nor#2 the guards with me changed out of our clothes; each carried his weapon, even to go for water.
+g 2 = nor#0 my brothers
+g 3 = nor#1 my servants
+g 7 = with me
+g 10 = changed out of
+g 11 = our clothes
+g 12 = each
+g 14 = for water
+g 0 = So neither
+g 1 = I
+g 4 5 = nor#2 the guards
+g 13 = his weapon
+s 6 = English states the relation to the speaker directly without the relative particle.
+s 8 9 = English has one combined negative clause instead of resuming the subject and negation.
+t carried = English makes the possession of the weapon a finite action.
+t even to go = English supplies a purpose for the terse reference to water.

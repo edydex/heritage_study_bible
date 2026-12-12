@@ -1,0 +1,505 @@
+# Old Testament BSB review: Exodus 7
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 7:1
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה רְאֵ֛ה נְתַתִּ֥יךָ אֱלֹהִ֖ים לְפַרְעֹ֑ה וְאַהֲרֹ֥ן אָחִ֖יךָ יִהְיֶ֥ה נְבִיאֶֽךָ׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:רְאֵ֛ה 5:נְתַתִּ֥יךָ 6:אֱלֹהִ֖ים 7:לְפַרְעֹ֑ה 8:וְאַהֲרֹ֥ן 9:אָחִ֖יךָ 10:יִהְיֶ֥ה 11:נְבִיאֶֽךָ׃
+EN: The LORD answered Moses, “See, I have made you like God to Pharaoh, and your#0 brother Aaron will be your#1 prophet.
+g 0 = answered
+g 1 = The LORD
+g 3 = Moses
+g 4 = See
+g 5 = I have made you
+g 6 = God
+g 7 = to Pharaoh
+g 8 = and + Aaron
+g 9 = your#0 brother
+g 10 = will be
+g 11 = your#1 prophet
+s 2 = “Answered” expresses the direction of אֶל without a separate preposition.
+t like = The BSB supplies the comparison in the result clause.
+
+@ 7:2
+HE: אַתָּ֣ה תְדַבֵּ֔ר אֵ֖ת כָּל־אֲשֶׁ֣ר אֲצַוֶּ֑ךָּ וְאַהֲרֹ֤ן אָחִ֙יךָ֙ יְדַבֵּ֣ר אֶל־פַּרְעֹ֔ה וְשִׁלַּ֥ח אֶת־בְּנֵֽי־יִשְׂרָאֵ֖ל מֵאַרְצֽוֹ׃
+TOK: 0:אַתָּ֣ה 1:תְדַבֵּ֔ר 2:אֵ֖ת 3:כָּל־ 4:אֲשֶׁ֣ר 5:אֲצַוֶּ֑ךָּ 6:וְאַהֲרֹ֤ן 7:אָחִ֙יךָ֙ 8:יְדַבֵּ֣ר 9:אֶל־ 10:פַּרְעֹ֔ה 11:וְשִׁלַּ֥ח 12:אֶת־ 13:בְּנֵֽי־ 14:יִשְׂרָאֵ֖ל 15:מֵאַרְצֽוֹ׃
+EN: You are to#0 speak all that I command you, and your brother Aaron is to#1 tell Pharaoh to#2 let the Israelites go out of his land.
+g 0 = You
+g 1 = are to speak
+g 3 = all
+g 4 = that
+g 5 = I command you
+g 6 = and + Aaron
+g 7 = your brother
+g 8 9 = is to tell // “Tell” renders the verb with the preposition אֶל.
+g 10 = Pharaoh
+g 11 = to#2 let + go
+g 13 14 = the Israelites
+g 15 = out of his land
+s 2 12 = The object marker has no English counterpart.
+
+@ 7:3
+HE: וַאֲנִ֥י אַקְשֶׁ֖ה אֶת־לֵ֣ב פַּרְעֹ֑ה וְהִרְבֵּיתִ֧י אֶת־אֹתֹתַ֛י וְאֶת־מוֹפְתַ֖י בְּאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וַאֲנִ֥י 1:אַקְשֶׁ֖ה 2:אֶת־ 3:לֵ֣ב 4:פַּרְעֹ֑ה 5:וְהִרְבֵּיתִ֧י 6:אֶת־ 7:אֹתֹתַ֛י 8:וְאֶת־ 9:מוֹפְתַ֖י 10:בְּאֶ֥רֶץ 11:מִצְרָֽיִם׃
+EN: But I#0 will#0 harden Pharaoh’s heart, and#0 though I#1 will#1 multiply My signs and#1 wonders in the land of Egypt,
+g 0 = But I
+g 1 = will#0 harden
+g 3 = heart
+g 4 = Pharaoh’s
+g 5 = and#0 though I will multiply
+g 7 = My signs
+g 8 = and#1
+g 9 = wonders
+g 10 = in the land
+g 11 = of Egypt
+s 2 6 = The object marker has no English counterpart.
+
+@ 7:4
+HE: וְלֹֽא־יִשְׁמַ֤ע אֲלֵכֶם֙ פַּרְעֹ֔ה וְנָתַתִּ֥י אֶת־יָדִ֖י בְּמִצְרָ֑יִם וְהוֹצֵאתִ֨י אֶת־צִבְאֹתַ֜י אֶת־עַמִּ֤י בְנֵֽי־יִשְׂרָאֵל֙ מֵאֶ֣רֶץ מִצְרַ֔יִם בִּשְׁפָטִ֖ים גְּדֹלִֽים׃
+TOK: 0:וְלֹֽא־ 1:יִשְׁמַ֤ע 2:אֲלֵכֶם֙ 3:פַּרְעֹ֔ה 4:וְנָתַתִּ֥י 5:אֶת־ 6:יָדִ֖י 7:בְּמִצְרָ֑יִם 8:וְהוֹצֵאתִ֨י 9:אֶת־ 10:צִבְאֹתַ֜י 11:אֶת־ 12:עַמִּ֤י 13:בְנֵֽי־ 14:יִשְׂרָאֵל֙ 15:מֵאֶ֣רֶץ 16:מִצְרַ֔יִם 17:בִּשְׁפָטִ֖ים 18:גְּדֹלִֽים׃
+EN: Pharaoh will#0 not listen to you.  Then I#0 will#1 lay My#0 hand on Egypt#0, and by mighty acts of#0 judgment I#1 will#2 bring the#0 divisions of#1 My#1 people the#1 Israelites out of#2 the#2 land of#3 Egypt#1.
+g 0 = not
+g 1 = will#0 + listen
+g 2 = to you
+g 3 = Pharaoh
+g 4 = Then I will lay
+g 6 = My#0 hand
+g 7 = on Egypt
+g 8 = and + I#1 will bring + out
+g 10 = the#0 divisions
+g 12 = of#1 My people
+g 13 14 = the#1 Israelites
+g 15 = of#2 the land
+g 16 = of#3 Egypt
+g 17 = by + acts of judgment
+g 18 = mighty
+s 5 9 11 = The object marker has no English counterpart.
+
+@ 7:5
+HE: וְיָדְע֤וּ מִצְרַ֙יִם֙ כִּֽי־אֲנִ֣י יְהוָ֔ה בִּנְטֹתִ֥י אֶת־יָדִ֖י עַל־מִצְרָ֑יִם וְהוֹצֵאתִ֥י אֶת־בְּנֵֽי־יִשְׂרָאֵ֖ל מִתּוֹכָֽם׃
+TOK: 0:וְיָדְע֤וּ 1:מִצְרַ֙יִם֙ 2:כִּֽי־ 3:אֲנִ֣י 4:יְהוָ֔ה 5:בִּנְטֹתִ֥י 6:אֶת־ 7:יָדִ֖י 8:עַל־ 9:מִצְרָ֑יִם 10:וְהוֹצֵאתִ֥י 11:אֶת־ 12:בְּנֵֽי־ 13:יִשְׂרָאֵ֖ל 14:מִתּוֹכָֽם׃
+EN: And the#0 Egyptians will know that I#0 am the#1 LORD, when I#1 stretch out#0 My hand against Egypt and bring the#2 Israelites out#1 from among them.”
+g 0 = And + will know
+g 1 = the#0 Egyptians
+g 2 = that
+g 3 = I#0
+g 4 = the#1 LORD
+g 5 = when I stretch out
+g 7 = My hand
+g 8 = against
+g 9 = Egypt
+g 10 = and bring + out#1
+g 12 13 = the#2 Israelites
+g 14 = from among them
+s 6 11 = The object marker has no English counterpart.
+t am = The BSB supplies a copula in the verbless clause.
+
+@ 7:6
+HE: וַיַּ֥עַשׂ מֹשֶׁ֖ה וְאַהֲרֹ֑ן כַּאֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֹתָ֖ם כֵּ֥ן עָשֽׂוּ׃
+TOK: 0:וַיַּ֥עַשׂ 1:מֹשֶׁ֖ה 2:וְאַהֲרֹ֑ן 3:כַּאֲשֶׁ֨ר 4:צִוָּ֧ה 5:יְהוָ֛ה 6:אֹתָ֖ם 7:כֵּ֥ן 8:עָשֽׂוּ׃
+EN: So Moses and Aaron did just as the LORD had commanded them.
+g 0 = So + did
+g 1 = Moses
+g 2 = and Aaron
+g 3 = as
+g 4 = had commanded
+g 5 = the LORD
+g 6 = them
+g 7 = just // כֵּן contributes the correspondence in “just as”.
+s 8 = The BSB states the repeated verb עָשׂוּ only once.
+
+@ 7:7
+HE: וּמֹשֶׁה֙ בֶּן־שְׁמֹנִ֣ים שָׁנָ֔ה וְאַֽהֲרֹ֔ן בֶּן־שָׁלֹ֥שׁ וּשְׁמֹנִ֖ים שָׁנָ֑ה בְּדַבְּרָ֖ם אֶל־פַּרְעֹֽה׃
+TOK: 0:וּמֹשֶׁה֙ 1:בֶּן־ 2:שְׁמֹנִ֣ים 3:שָׁנָ֔ה 4:וְאַֽהֲרֹ֔ן 5:בֶּן־ 6:שָׁלֹ֥שׁ 7:וּשְׁמֹנִ֖ים 8:שָׁנָ֑ה 9:בְּדַבְּרָ֖ם 10:אֶל־ 11:פַּרְעֹֽה׃
+EN: Moses was#0 eighty#0 years old and Aaron was#1 eighty#1-three when they spoke to Pharaoh.
+g 0 = Moses
+g 1 = old
+g 2 = eighty#0
+g 3 = years
+g 4 = and Aaron
+g 6 7 = eighty-three
+g 9 = when they spoke
+g 10 = to
+g 11 = Pharaoh
+s 5 8 = Both the age construction and its unit are understood after Aaron’s age.
+t was#0 = The BSB supplies the copula before Moses’s age.
+t was#1 = The BSB supplies the copula before Aaron’s age.
+
+@ 7:8
+HE: וַיֹּ֣אמֶר יְהוָ֔ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן לֵאמֹֽר׃
+TOK: 0:וַיֹּ֣אמֶר 1:יְהוָ֔ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:וְאֶֽל־ 5:אַהֲרֹ֖ן 6:לֵאמֹֽר׃
+EN: The LORD said to Moses and Aaron,
+g 0 = said
+g 1 = The LORD
+g 2 = to
+g 3 = Moses
+g 4 = and
+g 5 = Aaron
+s 6 = The quotation boundary conveys לֵאמֹר “saying”.
+
+@ 7:9
+HE: כִּי֩ יְדַבֵּ֨ר אֲלֵכֶ֤ם פַּרְעֹה֙ לֵאמֹ֔ר תְּנ֥וּ לָכֶ֖ם מוֹפֵ֑ת וְאָמַרְתָּ֣ אֶֽל־אַהֲרֹ֗ן קַ֧ח אֶֽת־מַטְּךָ֛ וְהַשְׁלֵ֥ךְ לִפְנֵֽי־פַרְעֹ֖ה יְהִ֥י לְתַנִּֽין׃
+TOK: 0:כִּי֩ 1:יְדַבֵּ֨ר 2:אֲלֵכֶ֤ם 3:פַּרְעֹה֙ 4:לֵאמֹ֔ר 5:תְּנ֥וּ 6:לָכֶ֖ם 7:מוֹפֵ֑ת 8:וְאָמַרְתָּ֣ 9:אֶֽל־ 10:אַהֲרֹ֗ן 11:קַ֧ח 12:אֶֽת־ 13:מַטְּךָ֛ 14:וְהַשְׁלֵ֥ךְ 15:לִפְנֵֽי־ 16:פַרְעֹ֖ה 17:יְהִ֥י 18:לְתַנִּֽין׃
+EN: “When Pharaoh#0 tells you#0, ‘Perform a#0 miracle,’ you#1 are to#0 say to#1 Aaron, ‘Take your staff and#0 throw it#0 down before Pharaoh#1,’ and#1 it#1 will become a#1 serpent.”
+g 0 = When
+g 1 = tells
+g 2 = you#0
+g 3 = Pharaoh#0
+g 5 = Perform
+g 7 = a#0 miracle
+g 8 = you#1 are to say
+g 9 = to#1
+g 10 = Aaron
+g 11 = Take
+g 13 = your staff
+g 14 = and#0 throw + down
+g 15 = before
+g 16 = Pharaoh#1
+g 17 = it#1 will become
+g 18 = a#1 serpent
+s 4 = The quotation boundary conveys לֵאמֹר “saying”.
+s 6 = The address לָכֶם has no separate English in the BSB command.
+s 12 = The object marker has no English counterpart.
+t it#0 = The verb “throw” has no object suffix.
+t and#1 = The BSB joins the result clause without a corresponding Hebrew conjunction.
+
+@ 7:10
+HE: וַיָּבֹ֨א מֹשֶׁ֤ה וְאַהֲרֹן֙ אֶל־פַּרְעֹ֔ה וַיַּ֣עַשׂוּ כֵ֔ן כַּאֲשֶׁ֖ר צִוָּ֣ה יְהוָ֑ה וַיַּשְׁלֵ֨ךְ אַהֲרֹ֜ן אֶת־מַטֵּ֗הוּ לִפְנֵ֥י פַרְעֹ֛ה וְלִפְנֵ֥י עֲבָדָ֖יו וַיְהִ֥י לְתַנִּֽין׃
+TOK: 0:וַיָּבֹ֨א 1:מֹשֶׁ֤ה 2:וְאַהֲרֹן֙ 3:אֶל־ 4:פַּרְעֹ֔ה 5:וַיַּ֣עַשׂוּ 6:כֵ֔ן 7:כַּאֲשֶׁ֖ר 8:צִוָּ֣ה 9:יְהוָ֑ה 10:וַיַּשְׁלֵ֨ךְ 11:אַהֲרֹ֜ן 12:אֶת־ 13:מַטֵּ֗הוּ 14:לִפְנֵ֥י 15:פַרְעֹ֛ה 16:וְלִפְנֵ֥י 17:עֲבָדָ֖יו 18:וַיְהִ֥י 19:לְתַנִּֽין׃
+EN: So Moses and#0 Aaron#0 went to Pharaoh#0 and#1 did just as the LORD had commanded. Aaron#1 threw his#0 staff down before Pharaoh#1 and#2 his#1 officials, and#3 it became a serpent.
+g 0 = So + went
+g 1 = Moses
+g 2 = and#0 Aaron
+g 3 = to
+g 4 = Pharaoh#0
+g 5 = and#1 did
+g 6 = just
+g 7 = as
+g 8 = had commanded
+g 9 = the LORD
+g 10 = threw + down
+g 11 = Aaron#1
+g 13 = his#0 staff
+g 14 = before
+g 15 = Pharaoh#1
+g 16 = and#2
+g 17 = his#1 officials
+g 18 = and#3 it became
+g 19 = a serpent
+s 12 = The object marker has no English counterpart.
+
+@ 7:11
+HE: וַיִּקְרָא֙ גַּם־פַּרְעֹ֔ה לַֽחֲכָמִ֖ים וְלַֽמְכַשְּׁפִ֑ים וַיַּֽעֲשׂ֨וּ גַם־הֵ֜ם חַרְטֻמֵּ֥י מִצְרַ֛יִם בְּלַהֲטֵיהֶ֖ם כֵּֽן׃
+TOK: 0:וַיִּקְרָא֙ 1:גַּם־ 2:פַּרְעֹ֔ה 3:לַֽחֲכָמִ֖ים 4:וְלַֽמְכַשְּׁפִ֑ים 5:וַיַּֽעֲשׂ֨וּ 6:גַם־ 7:הֵ֜ם 8:חַרְטֻמֵּ֥י 9:מִצְרַ֛יִם 10:בְּלַהֲטֵיהֶ֖ם 11:כֵּֽן׃
+EN: But Pharaoh called the#0 wise men and#0 sorcerers and#1 magicians of Egypt, and#2 they also did the#1 same things by their magic arts.
+g 0 = But + called
+g 2 = Pharaoh
+g 3 = the#0 wise men
+g 4 = and#0 sorcerers
+g 5 = and#2 + did
+g 6 = also
+g 7 = they
+g 8 = magicians
+g 9 = of Egypt
+g 10 = by their magic arts
+g 11 = the#1 same things
+s 1 = The BSB omits the first גַּם and renders the second as “also”.
+t and#1 = The BSB supplies a conjunction when it adds the appositive “magicians” to its list.
+
+@ 7:12
+HE: וַיַּשְׁלִ֙יכוּ֙ אִ֣ישׁ מַטֵּ֔הוּ וַיִּהְי֖וּ לְתַנִּינִ֑ם וַיִּבְלַ֥ע מַטֵּֽה־אַהֲרֹ֖ן אֶת־מַטֹּתָֽם׃
+TOK: 0:וַיַּשְׁלִ֙יכוּ֙ 1:אִ֣ישׁ 2:מַטֵּ֔הוּ 3:וַיִּהְי֖וּ 4:לְתַנִּינִ֑ם 5:וַיִּבְלַ֥ע 6:מַטֵּֽה־ 7:אַהֲרֹ֖ן 8:אֶת־ 9:מַטֹּתָֽם׃
+EN: Each one threw down his staff#0, and it became a serpent. But Aaron’s staff#1 swallowed up the other staffs.
+g 0 = threw down
+g 1 = Each one
+g 2 = his staff
+g 3 = and it became
+g 4 = a serpent
+g 5 = But + swallowed up
+g 6 = staff#1
+g 7 = Aaron’s
+g 9 = the other staffs // “The other staffs” identifies the possessors of the suffix in “their staffs”.
+s 8 = The object marker has no English counterpart.
+
+@ 7:13
+HE: וַיֶּחֱזַק֙ לֵ֣ב פַּרְעֹ֔ה וְלֹ֥א שָׁמַ֖ע אֲלֵהֶ֑ם כַּאֲשֶׁ֖ר דִּבֶּ֥ר יְהוָֽה׃
+TOK: 0:וַיֶּחֱזַק֙ 1:לֵ֣ב 2:פַּרְעֹ֔ה 3:וְלֹ֥א 4:שָׁמַ֖ע 5:אֲלֵהֶ֑ם 6:כַּאֲשֶׁ֖ר 7:דִּבֶּ֥ר 8:יְהוָֽה׃
+EN: Still, Pharaoh’s heart was hardened, and he would not listen to them, just as the LORD had said.
+g 0 = Still + was hardened
+g 1 = heart
+g 2 = Pharaoh’s
+g 3 = and + not
+g 4 = he would + listen
+g 5 = to them
+g 6 = just as
+g 7 = had said
+g 8 = the LORD
+
+@ 7:14
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה כָּבֵ֖ד לֵ֣ב פַּרְעֹ֑ה מֵאֵ֖ן לְשַׁלַּ֥ח הָעָֽם׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:כָּבֵ֖ד 5:לֵ֣ב 6:פַּרְעֹ֑ה 7:מֵאֵ֖ן 8:לְשַׁלַּ֥ח 9:הָעָֽם׃
+EN: Then the#0 LORD said to#0 Moses, “Pharaoh’s heart is unyielding; he refuses to#1 let the#1 people go.
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = unyielding
+g 5 = heart
+g 6 = Pharaoh’s
+g 7 = he refuses
+g 8 = to#1 let + go
+g 9 = the#1 people
+t is = The BSB supplies a copula before the adjective כָּבֵד.
+
+@ 7:15
+HE: לֵ֣ךְ אֶל־פַּרְעֹ֞ה בַּבֹּ֗קֶר הִנֵּה֙ יֹצֵ֣א הַמַּ֔יְמָה וְנִצַּבְתָּ֥ לִקְרָאת֖וֹ עַל־שְׂפַ֣ת הַיְאֹ֑ר וְהַמַּטֶּ֛ה אֲשֶׁר־נֶהְפַּ֥ךְ לְנָחָ֖שׁ תִּקַּ֥ח בְּיָדֶֽךָ׃
+TOK: 0:לֵ֣ךְ 1:אֶל־ 2:פַּרְעֹ֞ה 3:בַּבֹּ֗קֶר 4:הִנֵּה֙ 5:יֹצֵ֣א 6:הַמַּ֔יְמָה 7:וְנִצַּבְתָּ֥ 8:לִקְרָאת֖וֹ 9:עַל־ 10:שְׂפַ֣ת 11:הַיְאֹ֑ר 12:וְהַמַּטֶּ֛ה 13:אֲשֶׁר־ 14:נֶהְפַּ֥ךְ 15:לְנָחָ֖שׁ 16:תִּקַּ֥ח 17:בְּיָדֶֽךָ׃
+EN: Go to#0 Pharaoh in#0 the#0 morning as you see him#0 walking out to#1 the#1 water. Wait on the#2 bank of the#3 Nile to#2 meet him#1, and take in#1 your hand the#4 staff that was changed into a snake.
+g 0 = Go
+g 1 = to#0
+g 2 = Pharaoh
+g 3 = in#0 the morning
+g 4 = as you see him
+g 5 = walking out
+g 6 = to#1 the water
+g 7 = Wait
+g 8 = to#2 meet him
+g 9 = on
+g 10 = the#2 bank
+g 11 = of the Nile
+g 12 = and + the#4 staff
+g 13 = that
+g 14 = was changed
+g 15 = into a snake
+g 16 = take
+g 17 = in#1 your hand
+
+@ 7:16
+HE: וְאָמַרְתָּ֣ אֵלָ֗יו יְהוָ֞ה אֱלֹהֵ֤י הָעִבְרִים֙ שְׁלָחַ֤נִי אֵלֶ֙יךָ֙ לֵאמֹ֔ר שַׁלַּח֙ אֶת־עַמִּ֔י וְיַֽעַבְדֻ֖נִי בַּמִּדְבָּ֑ר וְהִנֵּ֥ה לֹא־שָׁמַ֖עְתָּ עַד־כֹּֽה׃
+TOK: 0:וְאָמַרְתָּ֣ 1:אֵלָ֗יו 2:יְהוָ֞ה 3:אֱלֹהֵ֤י 4:הָעִבְרִים֙ 5:שְׁלָחַ֤נִי 6:אֵלֶ֙יךָ֙ 7:לֵאמֹ֔ר 8:שַׁלַּח֙ 9:אֶת־ 10:עַמִּ֔י 11:וְיַֽעַבְדֻ֖נִי 12:בַּמִּדְבָּ֑ר 13:וְהִנֵּ֥ה 14:לֹא־ 15:שָׁמַ֖עְתָּ 16:עַד־ 17:כֹּֽה׃
+EN: Then say to#0 him, ‘The LORD, the#0 God of the#1 Hebrews, has sent me to#1 tell you#0: Let My people go, so that they may worship Me in the#2 wilderness. But you#1 have not listened until now.
+g 0 = Then say
+g 1 = to#0 him
+g 2 = The LORD
+g 3 = the#0 God
+g 4 = of the Hebrews
+g 5 = has sent me
+g 6 = you#0
+g 7 = to#1 tell
+g 8 = Let + go
+g 10 = My people
+g 11 = so that they may worship Me
+g 12 = in the wilderness
+g 13 = But
+g 14 = not
+g 15 = you#1 have + listened
+g 16 = until
+g 17 = now
+s 9 = The object marker has no English counterpart.
+
+@ 7:17
+HE: כֹּ֚ה אָמַ֣ר יְהוָ֔ה בְּזֹ֣את תֵּדַ֔ע כִּ֖י אֲנִ֣י יְהוָ֑ה הִנֵּ֨ה אָנֹכִ֜י מַכֶּ֣ה׀ בַּמַּטֶּ֣ה אֲשֶׁר־בְּיָדִ֗י עַל־הַמַּ֛יִם אֲשֶׁ֥ר בַּיְאֹ֖ר וְנֶהֶפְכ֥וּ לְדָֽם׃
+TOK: 0:כֹּ֚ה 1:אָמַ֣ר 2:יְהוָ֔ה 3:בְּזֹ֣את 4:תֵּדַ֔ע 5:כִּ֖י 6:אֲנִ֣י 7:יְהוָ֑ה 8:הִנֵּ֨ה 9:אָנֹכִ֜י 10:מַכֶּ֣ה׀ 11:בַּמַּטֶּ֣ה 12:אֲשֶׁר־ 13:בְּיָדִ֗י 14:עַל־ 15:הַמַּ֛יִם 16:אֲשֶׁ֥ר 17:בַּיְאֹ֖ר 18:וְנֶהֶפְכ֥וּ 19:לְדָֽם׃
+EN: This is what the#0 LORD#0 says: By this you will#0 know that I#0 am the#1 LORD#1. Behold, with the#2 staff in my hand I#1 will#1 strike the#3 water of the#4 Nile, and it will#2 turn to blood.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = By this
+g 4 = you will know
+g 5 = that
+g 6 = I#0
+g 7 = the#1 LORD
+g 8 = Behold
+g 9 = I#1
+g 10 = will#1 strike
+g 11 = with the staff
+g 13 = in my hand
+g 15 = the#3 water
+g 17 = of the Nile
+g 18 = and it will turn
+g 19 = to blood
+s 12 16 = The BSB renders these relative clauses as prepositional modifiers.
+s 14 = The English “strike the water” leaves עַל unexpressed.
+t am = The BSB supplies a copula in the verbless clause.
+
+@ 7:18
+HE: וְהַדָּגָ֧ה אֲשֶׁר־בַּיְאֹ֛ר תָּמ֖וּת וּבָאַ֣שׁ הַיְאֹ֑ר וְנִלְא֣וּ מִצְרַ֔יִם לִשְׁתּ֥וֹת מַ֖יִם מִן־הַיְאֹֽר׃
+TOK: 0:וְהַדָּגָ֧ה 1:אֲשֶׁר־ 2:בַּיְאֹ֛ר 3:תָּמ֖וּת 4:וּבָאַ֣שׁ 5:הַיְאֹ֑ר 6:וְנִלְא֣וּ 7:מִצְרַ֔יִם 8:לִשְׁתּ֥וֹת 9:מַ֖יִם 10:מִן־ 11:הַיְאֹֽר׃
+EN: The fish in the#0 Nile will#0 die, the#1 river will#1 stink, and the#2 Egyptians will#2 be unable to drink its water.’”
+g 0 = The fish
+g 2 = in the Nile
+g 3 = will#0 die
+g 4 = will#1 stink
+g 5 = the#1 river
+g 6 = and + will#2 be unable
+g 7 = the#2 Egyptians
+g 8 = to drink
+g 9 = water
+g 10 11 = its
+s 1 = The BSB renders the relative clause as “in the Nile”.
+
+@ 7:19
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה אֱמֹ֣ר אֶֽל־אַהֲרֹ֡ן קַ֣ח מַטְּךָ֣ וּנְטֵֽה־יָדְךָ֩ עַל־מֵימֵ֨י מִצְרַ֜יִם עַֽל־נַהֲרֹתָ֣ם׀ עַל־יְאֹרֵיהֶ֣ם וְעַל־אַגְמֵיהֶ֗ם וְעַ֛ל כָּל־מִקְוֵ֥ה מֵימֵיהֶ֖ם וְיִֽהְיוּ־דָ֑ם וְהָ֤יָה דָם֙ בְּכָל־אֶ֣רֶץ מִצְרַ֔יִם וּבָעֵצִ֖ים וּבָאֲבָנִֽים׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:אֱמֹ֣ר 5:אֶֽל־ 6:אַהֲרֹ֡ן 7:קַ֣ח 8:מַטְּךָ֣ 9:וּנְטֵֽה־ 10:יָדְךָ֩ 11:עַל־ 12:מֵימֵ֨י 13:מִצְרַ֜יִם 14:עַֽל־ 15:נַהֲרֹתָ֣ם׀ 16:עַל־ 17:יְאֹרֵיהֶ֣ם 18:וְעַל־ 19:אַגְמֵיהֶ֗ם 20:וְעַ֛ל 21:כָּל־ 22:מִקְוֵ֥ה 23:מֵימֵיהֶ֖ם 24:וְיִֽהְיוּ־ 25:דָ֑ם 26:וְהָ֤יָה 27:דָם֙ 28:בְּכָל־ 29:אֶ֣רֶץ 30:מִצְרַ֔יִם 31:וּבָעֵצִ֖ים 32:וּבָאֲבָנִֽים׃
+EN: And the#0 LORD said to Moses, “Tell Aaron, ‘Take your#0 staff and#0 stretch out your#1 hand over#0 the#1 waters of#0 Egypt#0—over#1 their rivers and#1 canals and#2 ponds and#3 reservoirs—that they may become blood#0.’ There will be blood#1 throughout the#2 land of#1 Egypt#1, even in the#3 vessels of#2 wood and#4 stone.”
+g 0 = And + said
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Moses
+g 4 5 = Tell // “Tell” renders the verb with the preposition אֶל.
+g 6 = Aaron
+g 7 = Take
+g 8 = your#0 staff
+g 9 = and#0 stretch out
+g 10 = your#1 hand
+g 11 = over#0
+g 12 = the#1 waters
+g 13 = of#0 Egypt
+g 14 = over#1
+g 15 = their rivers
+g 17 = canals
+g 18 = and#2
+g 19 = ponds
+g 20 = and#3
+g 22 23 = reservoirs // מִקְוֵה מֵימֵיהֶם denotes the collections of water.
+g 24 = that they may become
+g 25 = blood#0
+g 26 = There will be
+g 27 = blood#1
+g 28 = throughout
+g 29 = the#2 land
+g 30 = of#1 Egypt
+g 31 = even in + of#2 wood
+g 32 = and#4 stone
+s 16 = The BSB states “over” once for the list.
+s 21 = The BSB leaves כָּל “all” implicit here.
+t and#1 = The Hebrew has no conjunction on this list item.
+t the#3 vessels = The BSB supplies the vessels, while Hebrew names wood and stone.
+
+@ 7:20
+HE: וַיַּֽעֲשׂוּ־כֵן֩ מֹשֶׁ֨ה וְאַהֲרֹ֜ן כַּאֲשֶׁ֣ר׀ צִוָּ֣ה יְהוָ֗ה וַיָּ֤רֶם בַּמַּטֶּה֙ וַיַּ֤ךְ אֶת־הַמַּ֙יִם֙ אֲשֶׁ֣ר בַּיְאֹ֔ר לְעֵינֵ֣י פַרְעֹ֔ה וּלְעֵינֵ֖י עֲבָדָ֑יו וַיֵּהָֽפְכ֛וּ כָּל־הַמַּ֥יִם אֲשֶׁר־בַּיְאֹ֖ר לְדָֽם׃
+TOK: 0:וַיַּֽעֲשׂוּ־ 1:כֵן֩ 2:מֹשֶׁ֨ה 3:וְאַהֲרֹ֜ן 4:כַּאֲשֶׁ֣ר׀ 5:צִוָּ֣ה 6:יְהוָ֗ה 7:וַיָּ֤רֶם 8:בַּמַּטֶּה֙ 9:וַיַּ֤ךְ 10:אֶת־ 11:הַמַּ֙יִם֙ 12:אֲשֶׁ֣ר 13:בַּיְאֹ֔ר 14:לְעֵינֵ֣י 15:פַרְעֹ֔ה 16:וּלְעֵינֵ֖י 17:עֲבָדָ֑יו 18:וַיֵּהָֽפְכ֛וּ 19:כָּל־ 20:הַמַּ֥יִם 21:אֲשֶׁר־ 22:בַּיְאֹ֖ר 23:לְדָֽם׃
+EN: Moses and#0 Aaron#0 did just as the#0 LORD had commanded; in the#1 presence of#0 Pharaoh and#1 his officials, Aaron#1 raised the#2 staff and#2 struck the#3 water#0 of#1 the#4 Nile, and#3 all the#5 water#1 was turned to blood.
+g 0 = did
+g 1 = just
+g 2 = Moses
+g 3 = and#0 Aaron
+g 4 = as
+g 5 = had commanded
+g 6 = the#0 LORD
+g 7 = raised
+g 8 = the#2 staff
+g 9 = and#2 struck
+g 11 = the#3 water
+g 13 = of#1 the Nile
+g 14 = in the presence
+g 15 = of#0 Pharaoh
+g 16 = and#1
+g 17 = his officials
+g 18 = and#3 + was turned
+g 19 = all
+g 20 = the#5 water
+g 23 = to blood
+s 10 = The object marker has no English counterpart.
+s 12 21 = The respective relative clauses are compressed in the English.
+s 22 = The BSB does not repeat “in the Nile” in the second clause.
+t Aaron#1 = The BSB names Aaron where the Hebrew gives only the verb ending.
+
+@ 7:21
+HE: וְהַדָּגָ֨ה אֲשֶׁר־בַּיְאֹ֥ר מֵ֙תָה֙ וַיִּבְאַ֣שׁ הַיְאֹ֔ר וְלֹא־יָכְל֣וּ מִצְרַ֔יִם לִשְׁתּ֥וֹת מַ֖יִם מִן־הַיְאֹ֑ר וַיְהִ֥י הַדָּ֖ם בְּכָל־אֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:וְהַדָּגָ֨ה 1:אֲשֶׁר־ 2:בַּיְאֹ֥ר 3:מֵ֙תָה֙ 4:וַיִּבְאַ֣שׁ 5:הַיְאֹ֔ר 6:וְלֹא־ 7:יָכְל֣וּ 8:מִצְרַ֔יִם 9:לִשְׁתּ֥וֹת 10:מַ֖יִם 11:מִן־ 12:הַיְאֹ֑ר 13:וַיְהִ֥י 14:הַדָּ֖ם 15:בְּכָל־ 16:אֶ֥רֶץ 17:מִצְרָֽיִם׃
+EN: The fish in the#0 Nile died, and the#1 river smelled so bad that the#2 Egyptians could not drink its water. And there was blood throughout the#3 land of Egypt.
+g 0 = The fish
+g 2 = in the Nile
+g 3 = died
+g 4 = and + smelled so bad
+g 5 = the#1 river
+g 6 = that + not // “That” renders the consequence introduced by the ו of וְלֹא.
+g 7 = could
+g 8 = the#2 Egyptians
+g 9 = drink
+g 10 = water
+g 11 12 = its
+g 13 = And there was
+g 14 = blood
+g 15 = throughout
+g 16 = the#3 land
+g 17 = of Egypt
+s 1 = The BSB renders the relative clause as “in the Nile”.
+
+@ 7:22
+HE: וַיַּֽעֲשׂוּ־כֵ֛ן חַרְטֻמֵּ֥י מִצְרַ֖יִם בְּלָטֵיהֶ֑ם וַיֶּחֱזַ֤ק לֵב־פַּרְעֹה֙ וְלֹא־שָׁמַ֣ע אֲלֵהֶ֔ם כַּאֲשֶׁ֖ר דִּבֶּ֥ר יְהוָֽה׃
+TOK: 0:וַיַּֽעֲשׂוּ־ 1:כֵ֛ן 2:חַרְטֻמֵּ֥י 3:מִצְרַ֖יִם 4:בְּלָטֵיהֶ֑ם 5:וַיֶּחֱזַ֤ק 6:לֵב־ 7:פַּרְעֹה֙ 8:וְלֹא־ 9:שָׁמַ֣ע 10:אֲלֵהֶ֔ם 11:כַּאֲשֶׁ֖ר 12:דִּבֶּ֥ר 13:יְהוָֽה׃
+EN: But the#0 magicians of Egypt did the#1 same things by their magic arts. So Pharaoh’s heart was hardened, and#0 he would not listen to Moses and#1 Aaron, just as the#2 LORD had said.
+g 0 = But + did
+g 1 = the#1 same things
+g 2 = the#0 magicians
+g 3 = of Egypt
+g 4 = by their magic arts
+g 5 = So + was hardened
+g 6 = heart
+g 7 = Pharaoh’s
+g 8 = and#0 + not
+g 9 = he would + listen
+g 10 = to
+g 11 = just as
+g 12 = had said
+g 13 = the#2 LORD
+t Moses and Aaron = The BSB supplies both names for the suffix “them” on the preposition.
+
+@ 7:23
+HE: וַיִּ֣פֶן פַּרְעֹ֔ה וַיָּבֹ֖א אֶל־בֵּית֑וֹ וְלֹא־שָׁ֥ת לִבּ֖וֹ גַּם־לָזֹֽאת׃
+TOK: 0:וַיִּ֣פֶן 1:פַּרְעֹ֔ה 2:וַיָּבֹ֖א 3:אֶל־ 4:בֵּית֑וֹ 5:וְלֹא־ 6:שָׁ֥ת 7:לִבּ֖וֹ 8:גַּם־ 9:לָזֹֽאת׃
+EN: Instead, Pharaoh turned around, went into his palace, and did not take any of this to heart.
+g 0 = Instead + turned around
+g 1 = Pharaoh
+g 2 = went
+g 3 = into
+g 4 = his palace
+g 5 = and + not
+g 6 = did + take
+g 7 = to heart
+g 8 = any
+g 9 = of this
+
+@ 7:24
+HE: וַיַּחְפְּר֧וּ כָל־מִצְרַ֛יִם סְבִיבֹ֥ת הַיְאֹ֖ר מַ֣יִם לִשְׁתּ֑וֹת כִּ֣י לֹ֤א יָֽכְלוּ֙ לִשְׁתֹּ֔ת מִמֵּימֵ֖י הַיְאֹֽר׃
+TOK: 0:וַיַּחְפְּר֧וּ 1:כָל־ 2:מִצְרַ֛יִם 3:סְבִיבֹ֥ת 4:הַיְאֹ֖ר 5:מַ֣יִם 6:לִשְׁתּ֑וֹת 7:כִּ֣י 8:לֹ֤א 9:יָֽכְלוּ֙ 10:לִשְׁתֹּ֔ת 11:מִמֵּימֵ֖י 12:הַיְאֹֽר׃
+EN: So all the#0 Egyptians dug around the#1 Nile for water#0 to drink#0, because they could not drink#1 the#2 water#1 from the#3 river.
+g 0 = So + dug + for
+g 1 = all
+g 2 = the#0 Egyptians
+g 3 = around
+g 4 = the#1 Nile
+g 5 = water#0
+g 6 = to drink
+g 7 = because
+g 8 = not
+g 9 = they could
+g 10 = drink#1
+g 11 = the#2 water + from
+g 12 = the#3 river
+
+@ 7:25
+HE: וַיִּמָּלֵ֖א שִׁבְעַ֣ת יָמִ֑ים אַחֲרֵ֥י הַכּוֹת־יְהוָ֖ה אֶת־הַיְאֹֽר׃
+TOK: 0:וַיִּמָּלֵ֖א 1:שִׁבְעַ֣ת 2:יָמִ֑ים 3:אַחֲרֵ֥י 4:הַכּוֹת־ 5:יְהוָ֖ה 6:אֶת־ 7:הַיְאֹֽר׃
+EN: And seven full days passed after the#0 LORD had struck the#1 Nile.
+g 0 = And + full + passed // The Hebrew verb describes the seven days as filled or completed.
+g 1 = seven
+g 2 = days
+g 3 = after
+g 4 = had struck
+g 5 = the#0 LORD
+g 7 = the#1 Nile
+s 6 = The object marker has no English counterpart.

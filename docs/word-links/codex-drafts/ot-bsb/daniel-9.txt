@@ -1,0 +1,635 @@
+# Old Testament BSB review: Daniel 9
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 9:1
+HE: בִּשְׁנַ֣ת אַחַ֗ת לְדָרְיָ֛וֶשׁ בֶּן־אֲחַשְׁוֵר֖וֹשׁ מִזֶּ֣רַע מָדָ֑י אֲשֶׁ֣ר הָמְלַ֔ךְ עַ֖ל מַלְכ֥וּת כַּשְׂדִּֽים׃
+TOK: 0:בִּשְׁנַ֣ת 1:אַחַ֗ת 2:לְדָרְיָ֛וֶשׁ 3:בֶּן־ 4:אֲחַשְׁוֵר֖וֹשׁ 5:מִזֶּ֣רַע 6:מָדָ֑י 7:אֲשֶׁ֣ר 8:הָמְלַ֔ךְ 9:עַ֖ל 10:מַלְכ֥וּת 11:כַּשְׂדִּֽים׃
+EN: In the#0 first year of#0 Darius son of#1 Xerxes, a Mede by descent, who was made ruler over the#1 kingdom of#2 the#2 Chaldeans—
+g 0 = In + year
+g 1 = the#0 first
+g 2 = of#0 Darius
+g 3 = son
+g 4 = of#1 Xerxes
+g 5 = by descent
+g 6 = a Mede
+g 7 = who
+g 8 = was made ruler
+g 9 = over
+g 10 = the#1 kingdom
+g 11 = of#2 the Chaldeans
+
+@ 9:2
+HE: בִּשְׁנַ֤ת אַחַת֙ לְמָלְכ֔וֹ אֲנִי֙ דָּֽנִיֵּ֔אל בִּינֹ֖תִי בַּסְּפָרִ֑ים מִסְפַּ֣ר הַשָּׁנִ֗ים אֲשֶׁ֨ר הָיָ֤ה דְבַר־יְהוָה֙ אֶל־יִרְמִיָ֣ה הַנָּבִ֔יא לְמַלֹּ֛אות לְחָרְב֥וֹת יְרוּשָׁלִַ֖ם שִׁבְעִ֥ים שָׁנָֽה׃
+TOK: 0:בִּשְׁנַ֤ת 1:אַחַת֙ 2:לְמָלְכ֔וֹ 3:אֲנִי֙ 4:דָּֽנִיֵּ֔אל 5:בִּינֹ֖תִי 6:בַּסְּפָרִ֑ים 7:מִסְפַּ֣ר 8:הַשָּׁנִ֗ים 9:אֲשֶׁ֨ר 10:הָיָ֤ה 11:דְבַר־ 12:יְהוָה֙ 13:אֶל־ 14:יִרְמִיָ֣ה 15:הַנָּבִ֔יא 16:לְמַלֹּ֛אות 17:לְחָרְב֥וֹת 18:יְרוּשָׁלִַ֖ם 19:שִׁבְעִ֥ים 20:שָׁנָֽה׃
+EN: in the#0 first year of#0 his reign, I, Daniel, understood from the#1 sacred books, according to#0 the#2 word of#1 the#3 LORD to#1 Jeremiah the#4 prophet, that the#5 desolation of#2 Jerusalem would last seventy years.
+g 0 = in + year
+g 1 = the#0 first
+g 2 = of#0 his reign
+g 3 = I
+g 4 = Daniel
+g 5 = understood
+g 12 = of#1 the LORD
+g 13 = to#1
+g 14 = Jeremiah
+g 15 = the#4 prophet
+g 16 = would last
+g 18 = of#2 Jerusalem
+g 19 = seventy
+g 20 = years
+g 6 = from the + books
+t sacred = BSB describes the writings as sacred. The Hebrew gives books without the adjective.
+s 7 = BSB expresses the duration as a following clause. The Hebrew says Daniel understood the number of the years.
+s 8 = Hebrew first states the years as the thing numbered. BSB mentions years once in the explicit seventy-year duration.
+s 9 = BSB expresses the connection between the books and the LORD's words with “according to,” where Hebrew introduces a relative.
+s 10 = BSB gives a prepositional expression of conformity. Hebrew states the coming or being of the word to Jeremiah.
+g 11 = the#2 word
+t according to = BSB introduces the relationship between the duration and the message with a prepositional phrase.
+g 17 = the#5 desolation
+t that = BSB makes the duration a subordinate English statement after understood.
+
+@ 9:3
+HE: וָאֶתְּנָ֣ה אֶת־פָּנַ֗י אֶל־אֲדֹנָי֙ הָֽאֱלֹהִ֔ים לְבַקֵּ֥שׁ תְּפִלָּ֖ה וְתַחֲנוּנִ֑ים בְּצ֖וֹם וְשַׂ֥ק וָאֵֽפֶר׃
+TOK: 0:וָאֶתְּנָ֣ה 1:אֶת־ 2:פָּנַ֗י 3:אֶל־ 4:אֲדֹנָי֙ 5:הָֽאֱלֹהִ֔ים 6:לְבַקֵּ֥שׁ 7:תְּפִלָּ֖ה 8:וְתַחֲנוּנִ֑ים 9:בְּצ֖וֹם 10:וְשַׂ֥ק 11:וָאֵֽפֶר׃
+EN: So I turned my attention to#0 the Lord God to#1 seek Him by prayer and#0 petition, with fasting, sackcloth, and#1 ashes.
+g 3 = to#0
+g 4 = the Lord
+g 5 = God
+g 7 = by prayer
+g 8 = and#0 petition
+g 9 = with fasting
+g 10 = sackcloth
+g 11 = and#1 ashes
+g 0 = So I turned
+s 1 = Hebrew marks the face as the direct object. BSB places “my attention” after turned.
+g 2 = my attention
+g 6 = to#1 seek
+t Him = English names the implied object of seeking. Hebrew proceeds directly to the means of prayer and petition.
+
+@ 9:4
+HE: וָֽאֶתְפַּֽלְלָ֛ה לַיהוָ֥ה אֱלֹהַ֖י וָאֶתְוַדֶּ֑ה וָאֹֽמְרָ֗ה אָנָּ֤א אֲדֹנָי֙ הָאֵ֤ל הַגָּדוֹל֙ וְהַנּוֹרָ֔א שֹׁמֵ֤ר הַבְּרִית֙ וְֽהַחֶ֔סֶד לְאֹהֲבָ֖יו וּלְשֹׁמְרֵ֥י מִצְוֺתָֽיו׃
+TOK: 0:וָֽאֶתְפַּֽלְלָ֛ה 1:לַיהוָ֥ה 2:אֱלֹהַ֖י 3:וָאֶתְוַדֶּ֑ה 4:וָאֹֽמְרָ֗ה 5:אָנָּ֤א 6:אֲדֹנָי֙ 7:הָאֵ֤ל 8:הַגָּדוֹל֙ 9:וְהַנּוֹרָ֔א 10:שֹׁמֵ֤ר 11:הַבְּרִית֙ 12:וְֽהַחֶ֔סֶד 13:לְאֹהֲבָ֖יו 14:וּלְשֹׁמְרֵ֥י 15:מִצְוֺתָֽיו׃
+EN: And I prayed to#0 the#0 LORD my God#0 and#0 confessed, “O, Lord, the#1 great and#1 awesome God#1, who#0 keeps His#0 covenant of loving devotion to#1 those who#1 love Him and#2 keep His#1 commandments,
+g 0 = And I prayed
+g 1 = to#0 the LORD
+g 2 = my God
+g 3 = and#0 confessed
+g 5 = O
+g 6 = Lord
+g 7 = God#1
+g 8 = the#1 great
+g 9 = and#1 awesome
+g 10 = who#0 keeps
+g 12 = of loving devotion
+g 13 = to#1 those who love Him
+g 14 = and#2 keep
+g 15 = His#1 commandments
+s 4 = BSB transitions from confession to the words confessed with punctuation rather than a separate speaking verb.
+g 11 = covenant
+t His#0 = BSB assigns the covenant to the LORD with a possessive. Hebrew has the definite covenant noun.
+
+@ 9:5
+HE: חָטָ֥אנוּ וְעָוִ֖ינוּ והרשענו וּמָרָ֑דְנוּ וְס֥וֹר מִמִּצְוֺתֶ֖ךָ וּמִמִּשְׁפָּטֶֽיךָ׃
+TOK: 0:חָטָ֥אנוּ 1:וְעָוִ֖ינוּ 2:והרשענו 3:וּמָרָ֑דְנוּ 4:וְס֥וֹר 5:מִמִּצְוֺתֶ֖ךָ 6:וּמִמִּשְׁפָּטֶֽיךָ׃
+EN: we have#0 sinned and#0 done wrong. We#0 have#1 acted wickedly and#1 rebelled. We#1 have#2 turned away from Your commandments and#2 ordinances.
+g 0 = we have sinned
+g 1 = and#0 done wrong
+g 2 = We#0 have acted wickedly
+g 3 = and#1 rebelled
+g 4 = We#1 have turned away
+g 5 = from Your commandments
+g 6 = and#2 ordinances
+
+@ 9:6
+HE: וְלֹ֤א שָׁמַ֙עְנוּ֙ אֶל־עֲבָדֶ֣יךָ הַנְּבִיאִ֔ים אֲשֶׁ֤ר דִּבְּרוּ֙ בְּשִׁמְךָ֔ אֶל־מְלָכֵ֥ינוּ שָׂרֵ֖ינוּ וַאֲבֹתֵ֑ינוּ וְאֶ֖ל כָּל־עַ֥ם הָאָֽרֶץ׃
+TOK: 0:וְלֹ֤א 1:שָׁמַ֙עְנוּ֙ 2:אֶל־ 3:עֲבָדֶ֣יךָ 4:הַנְּבִיאִ֔ים 5:אֲשֶׁ֤ר 6:דִּבְּרוּ֙ 7:בְּשִׁמְךָ֔ 8:אֶל־ 9:מְלָכֵ֥ינוּ 10:שָׂרֵ֖ינוּ 11:וַאֲבֹתֵ֑ינוּ 12:וְאֶ֖ל 13:כָּל־ 14:עַ֥ם 15:הָאָֽרֶץ׃
+EN: We have not listened to#0 Your#0 servants the#0 prophets, who spoke in Your#1 name to#1 our kings, leaders, and#0 fathers, and#1 to#2 all the#1 people of the#2 land.
+g 2 = to#0
+g 3 = Your#0 servants
+g 4 = the#0 prophets
+g 5 = who
+g 6 = spoke
+g 7 = in Your name
+g 8 = to#1
+g 9 = our kings
+g 10 = leaders
+g 13 = all
+g 14 = the#1 people
+g 15 = of the land
+g 0 = not
+g 1 = We have + listened
+g 11 = and#0 fathers
+g 12 = and#1 to
+
+@ 9:7
+HE: לְךָ֤ אֲדֹנָי֙ הַצְּדָקָ֔ה וְלָ֛נוּ בֹּ֥שֶׁת הַפָּנִ֖ים כַּיּ֣וֹם הַזֶּ֑ה לְאִ֤ישׁ יְהוּדָה֙ וּלְיוֹשְׁבֵ֣י יְרֽוּשָׁלִַ֔ם וּֽלְכָל־יִשְׂרָאֵ֞ל הַקְּרֹבִ֣ים וְהָרְחֹקִ֗ים בְּכָל־הָֽאֲרָצוֹת֙ אֲשֶׁ֣ר הִדַּחְתָּ֣ם שָׁ֔ם בְּמַעֲלָ֖ם אֲשֶׁ֥ר מָֽעֲלוּ־בָֽךְ׃
+TOK: 0:לְךָ֤ 1:אֲדֹנָי֙ 2:הַצְּדָקָ֔ה 3:וְלָ֛נוּ 4:בֹּ֥שֶׁת 5:הַפָּנִ֖ים 6:כַּיּ֣וֹם 7:הַזֶּ֑ה 8:לְאִ֤ישׁ 9:יְהוּדָה֙ 10:וּלְיוֹשְׁבֵ֣י 11:יְרֽוּשָׁלִַ֔ם 12:וּֽלְכָל־ 13:יִשְׂרָאֵ֞ל 14:הַקְּרֹבִ֣ים 15:וְהָרְחֹקִ֗ים 16:בְּכָל־ 17:הָֽאֲרָצוֹת֙ 18:אֲשֶׁ֣ר 19:הִדַּחְתָּ֣ם 20:שָׁ֔ם 21:בְּמַעֲלָ֖ם 22:אֲשֶׁ֥ר 23:מָֽעֲלוּ־ 24:בָֽךְ׃
+EN: To You#0, O Lord, belongs righteousness, but this day we are covered with shame—the#0 men of#0 Judah, the#1 people of#1 Jerusalem, and#0 all#0 Israel near and#1 far, in all#1 the#2 countries to#0 which You#1 have driven us because of#2 our unfaithfulness to#1 You#2.
+g 0 = To You
+g 1 = O Lord
+g 2 = righteousness
+g 4 = with shame
+g 6 = day
+g 8 = the#0 men
+g 9 = of#0 Judah
+g 10 = the#1 people
+g 11 = of#1 Jerusalem
+g 12 = and#0 all
+g 13 = Israel
+g 14 = near
+g 15 = and#1 far
+g 16 = in all
+g 17 = the#2 countries
+g 19 = You#1 have driven us
+g 21 = because of our unfaithfulness
+g 24 = to#1 You
+g 3 = but + we
+g 5 = covered
+g 7 = this
+g 18 = which
+g 20 = to#0
+s 22 = BSB gives an abstract description with “unfaithfulness.” Hebrew additionally introduces the act as a relative clause.
+s 23 = The Hebrew repeats the act of acting unfaithfully. BSB states it once by the earlier noun.
+t belongs = BSB makes the possession construction explicit with a verb. Hebrew states the person and the quality.
+t are = BSB supplies the copula in its description of the shame.
+
+@ 9:8
+HE: יְהוָ֗ה לָ֚נוּ בֹּ֣שֶׁת הַפָּנִ֔ים לִמְלָכֵ֥ינוּ לְשָׂרֵ֖ינוּ וְלַאֲבֹתֵ֑ינוּ אֲשֶׁ֥ר חָטָ֖אנוּ לָֽךְ׃
+TOK: 0:יְהוָ֗ה 1:לָ֚נוּ 2:בֹּ֣שֶׁת 3:הַפָּנִ֔ים 4:לִמְלָכֵ֥ינוּ 5:לְשָׂרֵ֖ינוּ 6:וְלַאֲבֹתֵ֑ינוּ 7:אֲשֶׁ֥ר 8:חָטָ֖אנוּ 9:לָֽךְ׃
+EN: O LORD, we#0 are covered with shame—our#0 kings, our#1 leaders, and our#2 fathers—because we#1 have sinned against You.
+g 0 = O LORD
+g 1 = we#0
+g 2 = with shame
+g 3 = covered
+g 4 = our#0 kings
+g 5 = our#1 leaders
+g 6 = and our fathers
+g 7 = because
+g 8 = we#1 have sinned
+g 9 = against You
+t are = BSB supplies a copula for the assertion of the people's shame.
+
+@ 9:9
+HE: לַֽאדֹנָ֣י אֱלֹהֵ֔ינוּ הָרַחֲמִ֖ים וְהַסְּלִח֑וֹת כִּ֥י מָרַ֖דְנוּ בּֽוֹ׃
+TOK: 0:לַֽאדֹנָ֣י 1:אֱלֹהֵ֔ינוּ 2:הָרַחֲמִ֖ים 3:וְהַסְּלִח֑וֹת 4:כִּ֥י 5:מָרַ֖דְנוּ 6:בּֽוֹ׃
+EN: To the Lord our God belong compassion and forgiveness, even though we have rebelled against Him
+g 0 = To the Lord
+g 1 = our God
+g 2 = compassion
+g 3 = and forgiveness
+g 4 = even though
+g 5 = we have rebelled
+g 6 = against Him
+t belong = BSB makes the Hebrew possession phrase explicit with a verb.
+
+@ 9:10
+HE: וְלֹ֣א שָׁמַ֔עְנוּ בְּק֖וֹל יְהוָ֣ה אֱלֹהֵ֑ינוּ לָלֶ֤כֶת בְּתֽוֹרֹתָיו֙ אֲשֶׁ֣ר נָתַ֣ן לְפָנֵ֔ינוּ בְּיַ֖ד עֲבָדָ֥יו הַנְּבִיאִֽים׃
+TOK: 0:וְלֹ֣א 1:שָׁמַ֔עְנוּ 2:בְּק֖וֹל 3:יְהוָ֣ה 4:אֱלֹהֵ֑ינוּ 5:לָלֶ֤כֶת 6:בְּתֽוֹרֹתָיו֙ 7:אֲשֶׁ֣ר 8:נָתַ֣ן 9:לְפָנֵ֔ינוּ 10:בְּיַ֖ד 11:עֲבָדָ֥יו 12:הַנְּבִיאִֽים׃
+EN: and have not obeyed the#0 voice of the#1 LORD our God to walk in His#0 laws, which He set before us through His#1 servants the#2 prophets.
+g 2 = the#0 voice
+g 3 = of the LORD
+g 4 = our God
+g 5 = to walk
+g 6 = in His laws
+g 7 = which
+g 8 = He set
+g 9 = before us
+g 10 = through
+g 11 = His#1 servants
+g 12 = the#2 prophets
+g 0 = and + not
+g 1 = have + obeyed
+
+@ 9:11
+HE: וְכָל־יִשְׂרָאֵ֗ל עָֽבְרוּ֙ אֶת־תּ֣וֹרָתֶ֔ךָ וְס֕וֹר לְבִלְתִּ֖י שְׁמ֣וֹעַ בְּקֹלֶ֑ךָ וַתִּתַּ֨ךְ עָלֵ֜ינוּ הָאָלָ֣ה וְהַשְּׁבֻעָ֗ה אֲשֶׁ֤ר כְּתוּבָה֙ בְּתוֹרַת֙ מֹשֶׁ֣ה עֶֽבֶד־הָֽאֱלֹהִ֔ים כִּ֥י חָטָ֖אנוּ לֽוֹ׃
+TOK: 0:וְכָל־ 1:יִשְׂרָאֵ֗ל 2:עָֽבְרוּ֙ 3:אֶת־ 4:תּ֣וֹרָתֶ֔ךָ 5:וְס֕וֹר 6:לְבִלְתִּ֖י 7:שְׁמ֣וֹעַ 8:בְּקֹלֶ֑ךָ 9:וַתִּתַּ֨ךְ 10:עָלֵ֜ינוּ 11:הָאָלָ֣ה 12:וְהַשְּׁבֻעָ֗ה 13:אֲשֶׁ֤ר 14:כְּתוּבָה֙ 15:בְּתוֹרַת֙ 16:מֹשֶׁ֣ה 17:עֶֽבֶד־ 18:הָֽאֱלֹהִ֔ים 19:כִּ֥י 20:חָטָ֖אנוּ 21:לֽוֹ׃
+EN: All Israel has#0 transgressed Your#0 law and#0 turned away, refusing to obey Your#1 voice; so the#0 oath and#1 the#1 curse written in the#2 Law of#0 Moses the#3 servant of#1 God has#1 been poured out on us, because we have sinned against You.
+g 0 = All
+g 1 = Israel
+g 2 = has#0 transgressed
+g 4 = Your#0 law
+g 5 = and#0 turned away
+g 6 = refusing
+g 7 = to obey
+g 8 = Your#1 voice
+g 10 = on us
+g 14 = written
+g 15 = in the Law
+g 16 = of#0 Moses
+g 17 = the#3 servant
+g 18 = of#1 God
+g 19 = because
+g 20 = we have sinned
+g 21 = against You
+s 3 = Hebrew marks the law as a definite object. BSB places it after transgressed.
+g 9 = so + has#1 been poured out
+g 11 = the#1 curse
+g 12 = the#0 oath + and#1
+s 13 = BSB modifies the oath and curse directly with the participle written.
+
+@ 9:12
+HE: וַיָּ֜קֶם אֶת־דבריו׀ אֲשֶׁר־דִּבֶּ֣ר עָלֵ֗ינוּ וְעַ֤ל שֹֽׁפְטֵ֙ינוּ֙ אֲשֶׁ֣ר שְׁפָט֔וּנוּ לְהָבִ֥יא עָלֵ֖ינוּ רָעָ֣ה גְדֹלָ֑ה אֲשֶׁ֣ר לֹֽא־נֶעֶשְׂתָ֗ה תַּ֚חַת כָּל־הַשָּׁמַ֔יִם כַּאֲשֶׁ֥ר נֶעֶשְׂתָ֖ה בִּירוּשָׁלִָֽם׃
+TOK: 0:וַיָּ֜קֶם 1:אֶת־ 2:דבריו׀ 3:אֲשֶׁר־ 4:דִּבֶּ֣ר 5:עָלֵ֗ינוּ 6:וְעַ֤ל 7:שֹֽׁפְטֵ֙ינוּ֙ 8:אֲשֶׁ֣ר 9:שְׁפָט֔וּנוּ 10:לְהָבִ֥יא 11:עָלֵ֖ינוּ 12:רָעָ֣ה 13:גְדֹלָ֑ה 14:אֲשֶׁ֣ר 15:לֹֽא־ 16:נֶעֶשְׂתָ֗ה 17:תַּ֚חַת 18:כָּל־ 19:הַשָּׁמַ֔יִם 20:כַּאֲשֶׁ֥ר 21:נֶעֶשְׂתָ֖ה 22:בִּירוּשָׁלִָֽם׃
+EN: You have carried out the words spoken against#0 us#0 and against#1 our rulers by bringing upon us#1 a great disaster. For under all of heaven, nothing has#0 ever been#0 done#0 like what has#1 been#1 done#1 to Jerusalem.
+g 0 = You have carried out
+g 2 = the words
+g 4 = spoken
+g 5 = against#0 us
+g 6 = and against
+g 7 = our rulers
+g 10 = by bringing
+g 11 = upon us
+g 12 = disaster
+g 13 = a great
+g 15 = nothing
+g 18 = all
+g 19 = of heaven
+g 20 = like what
+g 21 = has#1 been done
+g 22 = to Jerusalem
+s 1 = Hebrew marks the words as the definite direct object. BSB places them after carried out.
+s 3 = BSB modifies the words with the participle spoken. Hebrew uses a separate relative.
+s 8 = BSB names the rulers without the separate Hebrew relative attached to their governing.
+s 9 = BSB leaves the repeated action of ruling implicit in our rulers.
+s 14 = BSB puts the statement about the disaster's uniqueness in a separate sentence rather than a relative clause.
+g 16 = has#0 + been#0 done
+t ever = BSB extends the comparison to every past occasion. Hebrew gives the negative with the direct comparison.
+t For = BSB explicitly links the explanatory sentence to the previous statement. Hebrew uses the relative construction.
+g 17 = under
+
+@ 9:13
+HE: כַּאֲשֶׁ֤ר כָּתוּב֙ בְּתוֹרַ֣ת מֹשֶׁ֔ה אֵ֛ת כָּל־הָרָעָ֥ה הַזֹּ֖את בָּ֣אָה עָלֵ֑ינוּ וְלֹֽא־חִלִּ֜ינוּ אֶת־פְּנֵ֣י׀ יְהוָ֣ה אֱלֹהֵ֗ינוּ לָשׁוּב֙ מֵֽעֲוֺנֵ֔נוּ וּלְהַשְׂכִּ֖יל בַּאֲמִתֶּֽךָ׃
+TOK: 0:כַּאֲשֶׁ֤ר 1:כָּתוּב֙ 2:בְּתוֹרַ֣ת 3:מֹשֶׁ֔ה 4:אֵ֛ת 5:כָּל־ 6:הָרָעָ֥ה 7:הַזֹּ֖את 8:בָּ֣אָה 9:עָלֵ֑ינוּ 10:וְלֹֽא־ 11:חִלִּ֜ינוּ 12:אֶת־ 13:פְּנֵ֣י׀ 14:יְהוָ֣ה 15:אֱלֹהֵ֗ינוּ 16:לָשׁוּב֙ 17:מֵֽעֲוֺנֵ֔נוּ 18:וּלְהַשְׂכִּ֖יל 19:בַּאֲמִתֶּֽךָ׃
+EN: Just as it is written in the#0 Law of#0 Moses, all this disaster has come upon us, yet we have not sought the#1 favor of#1 the#2 LORD our#0 God by turning from our#1 iniquities and giving attention to Your truth.
+g 0 = Just as
+g 1 = it is written
+g 2 = in the Law
+g 3 = of#0 Moses
+g 5 = all
+g 6 = disaster
+g 7 = this
+g 8 = has come
+g 9 = upon us
+g 14 = of#1 the LORD
+g 15 = our#0 God
+g 16 = by turning
+g 17 = from our iniquities
+g 18 = and giving attention
+g 19 = to Your truth
+s 4 = The Hebrew uses its object marker in the construction introducing all this disaster. BSB gives the disaster directly as the subject of has come.
+g 10 = yet + not
+g 11 = we have + sought
+s 12 = Hebrew marks the following face expression as the definite direct object. BSB recasts it as seeking favor.
+g 13 = the#1 favor
+
+@ 9:14
+HE: וַיִּשְׁקֹ֤ד יְהוָה֙ עַל־הָ֣רָעָ֔ה וַיְבִיאֶ֖הָ עָלֵ֑ינוּ כִּֽי־צַדִּ֞יק יְהוָ֣ה אֱלֹהֵ֗ינוּ עַל־כָּל־מַֽעֲשָׂיו֙ אֲשֶׁ֣ר עָשָׂ֔ה וְלֹ֥א שָׁמַ֖עְנוּ בְּקֹלֽוֹ׃
+TOK: 0:וַיִּשְׁקֹ֤ד 1:יְהוָה֙ 2:עַל־ 3:הָ֣רָעָ֔ה 4:וַיְבִיאֶ֖הָ 5:עָלֵ֑ינוּ 6:כִּֽי־ 7:צַדִּ֞יק 8:יְהוָ֣ה 9:אֱלֹהֵ֗ינוּ 10:עַל־ 11:כָּל־ 12:מַֽעֲשָׂיו֙ 13:אֲשֶׁ֣ר 14:עָשָׂ֔ה 15:וְלֹ֥א 16:שָׁמַ֖עְנוּ 17:בְּקֹלֽוֹ׃
+EN: Therefore the#0 LORD#0 has kept the#1 calamity in#0 store and brought it upon us. For the#2 LORD#1 our God is righteous in#1 all He does; yet we have not obeyed His voice.
+g 4 = and brought it
+g 5 = upon us
+g 6 = For
+g 7 = righteous
+g 8 = the#2 LORD
+g 9 = our God
+g 10 = in#1
+g 11 = all
+g 14 = He does
+g 17 = His voice
+g 0 = Therefore + has kept + in#0 store
+g 1 = the#0 LORD
+s 2 = The preposition of what is watched over is implicit when the calamity becomes the object of storing.
+g 3 = the#1 calamity
+t is = BSB supplies the copula for the statement of righteousness.
+s 12 = BSB states God's activity once through He does. Hebrew names the deeds before the relative verb.
+s 13 = BSB uses a contact relative after all.
+g 15 = yet + not
+g 16 = we have + obeyed
+
+@ 9:15
+HE: וְעַתָּ֣ה׀ אֲדֹנָ֣י אֱלֹהֵ֗ינוּ אֲשֶׁר֩ הוֹצֵ֨אתָ אֶֽת־עַמְּךָ֜ מֵאֶ֤רֶץ מִצְרַ֙יִם֙ בְּיָ֣ד חֲזָקָ֔ה וַתַּֽעַשׂ־לְךָ֥ שֵׁ֖ם כַּיּ֣וֹם הַזֶּ֑ה חָטָ֖אנוּ רָשָֽׁעְנוּ׃
+TOK: 0:וְעַתָּ֣ה׀ 1:אֲדֹנָ֣י 2:אֱלֹהֵ֗ינוּ 3:אֲשֶׁר֩ 4:הוֹצֵ֨אתָ 5:אֶֽת־ 6:עַמְּךָ֜ 7:מֵאֶ֤רֶץ 8:מִצְרַ֙יִם֙ 9:בְּיָ֣ד 10:חֲזָקָ֔ה 11:וַתַּֽעַשׂ־ 12:לְךָ֥ 13:שֵׁ֖ם 14:כַּיּ֣וֹם 15:הַזֶּ֑ה 16:חָטָ֖אנוּ 17:רָשָֽׁעְנוּ׃
+EN: Now, O Lord our God, who#0 brought Your people out of#0 the land of#1 Egypt with a#0 mighty hand, and who#1 made for Yourself a#1 name renowned to this day, we#0 have#0 sinned; we#1 have#1 acted wickedly.
+g 0 = Now
+g 1 = O Lord
+g 2 = our God
+g 3 = who#0
+g 4 = brought
+g 6 = Your people
+g 7 = out of the land
+g 8 = of#1 Egypt
+g 9 = with + hand
+g 10 = a#0 mighty
+g 12 = for Yourself
+g 13 = a#1 name
+g 16 = we#0 have sinned
+g 17 = we#1 have acted wickedly
+s 5 = Hebrew marks the people as the direct object. English positions the noun after brought.
+g 11 = and + made
+t who#1 = BSB makes the second act a fully expressed English relative. The Hebrew coordinates the second verb with the first.
+g 14 = to + day
+g 15 = this
+t renowned = BSB describes the name explicitly as renowned. Hebrew says that the name was made and compares it to the present day.
+
+@ 9:16
+HE: אֲדֹנָ֗י כְּכָל־צִדְקֹתֶ֙ךָ֙ יָֽשָׁב־נָ֤א אַפְּךָ֙ וַחֲמָ֣תְךָ֔ מֵעִֽירְךָ֥ יְרוּשָׁלִַ֖ם הַר־קָדְשֶׁ֑ךָ כִּ֤י בַחֲטָאֵ֙ינוּ֙ וּבַעֲוֺנ֣וֹת אֲבֹתֵ֔ינוּ יְרוּשָׁלִַ֧ם וְעַמְּךָ֛ לְחֶרְפָּ֖ה לְכָל־סְבִיבֹתֵֽינוּ׃
+TOK: 0:אֲדֹנָ֗י 1:כְּכָל־ 2:צִדְקֹתֶ֙ךָ֙ 3:יָֽשָׁב־ 4:נָ֤א 5:אַפְּךָ֙ 6:וַחֲמָ֣תְךָ֔ 7:מֵעִֽירְךָ֥ 8:יְרוּשָׁלִַ֖ם 9:הַר־ 10:קָדְשֶׁ֑ךָ 11:כִּ֤י 12:בַחֲטָאֵ֙ינוּ֙ 13:וּבַעֲוֺנ֣וֹת 14:אֲבֹתֵ֔ינוּ 15:יְרוּשָׁלִַ֧ם 16:וְעַמְּךָ֛ 17:לְחֶרְפָּ֖ה 18:לְכָל־ 19:סְבִיבֹתֵֽינוּ׃
+EN: O Lord, in keeping with all#0 Your#0 righteous acts, I pray that Your#1 anger and#0 wrath may turn away from Your#2 city Jerusalem#0, Your#3 holy mountain; for because of#0 our#0 sins and#1 the iniquities of#1 our#1 fathers, Jerusalem#1 and#2 Your#4 people are a reproach to all#1 around us.
+g 0 = O Lord
+g 1 = in keeping with all
+g 2 = Your#0 righteous acts
+g 3 = may turn away
+g 4 = I pray
+g 6 = and#0 wrath
+g 7 = from Your city
+g 8 = Jerusalem#0
+g 9 = mountain
+g 10 = Your#3 holy
+g 11 = for
+g 12 = because of our sins
+g 13 = and#1 the iniquities
+g 14 = of#1 our fathers
+g 15 = Jerusalem#1
+g 16 = and#2 Your people
+g 17 = a reproach
+g 18 = to all
+g 19 = around us
+g 5 = Your#1 anger
+t that = BSB uses a complementizer after “I pray.” Hebrew states the requested act without that linker.
+t are = BSB supplies a copula in the statement about the reproach.
+
+@ 9:17
+HE: וְעַתָּ֣ה׀ שְׁמַ֣ע אֱלֹהֵ֗ינוּ אֶל־תְּפִלַּ֤ת עַבְדְּךָ֙ וְאֶל־תַּ֣חֲנוּנָ֔יו וְהָאֵ֣ר פָּנֶ֔יךָ עַל־מִקְדָּשְׁךָ֖ הַשָּׁמֵ֑ם לְמַ֖עַן אֲדֹנָֽי׃
+TOK: 0:וְעַתָּ֣ה׀ 1:שְׁמַ֣ע 2:אֱלֹהֵ֗ינוּ 3:אֶל־ 4:תְּפִלַּ֤ת 5:עַבְדְּךָ֙ 6:וְאֶל־ 7:תַּ֣חֲנוּנָ֔יו 8:וְהָאֵ֣ר 9:פָּנֶ֔יךָ 10:עַל־ 11:מִקְדָּשְׁךָ֖ 12:הַשָּׁמֵ֑ם 13:לְמַ֖עַן 14:אֲדֹנָֽי׃
+EN: So now, our God, hear the prayers and petitions of Your#0 servant. For Your#1 sake, O Lord, cause Your#2 face to shine upon Your#3 desolate sanctuary.
+g 0 = So now
+g 1 = hear
+g 2 = our God
+g 4 = the prayers
+g 5 = of Your servant
+g 6 = and
+g 7 = petitions
+g 10 = upon
+g 11 = Your#3 + sanctuary
+g 12 = desolate
+g 13 = For Your sake
+g 14 = O Lord
+s 3 = The direction before prayers is implicit when the BSB puts the prayers directly after hear.
+g 8 = cause + to shine
+g 9 = Your#2 face
+
+@ 9:18
+HE: הַטֵּ֨ה אֱלֹהַ֥י׀ אָזְנְךָ֮ וּֽשֲׁמָע֒ פקחה עֵינֶ֗יךָ וּרְאֵה֙ שֹֽׁמְמֹתֵ֔ינוּ וְהָעִ֕יר אֲשֶׁר־נִקְרָ֥א שִׁמְךָ֖ עָלֶ֑יהָ כִּ֣י׀ לֹ֣א עַל־צִדְקֹתֵ֗ינוּ אֲנַ֨חְנוּ מַפִּילִ֤ים תַּחֲנוּנֵ֙ינוּ֙ לְפָנֶ֔יךָ כִּ֖י עַל־רַחֲמֶ֥יךָ הָרַבִּֽים׃
+TOK: 0:הַטֵּ֨ה 1:אֱלֹהַ֥י׀ 2:אָזְנְךָ֮ 3:וּֽשֲׁמָע֒ 4:פקחה 5:עֵינֶ֗יךָ 6:וּרְאֵה֙ 7:שֹֽׁמְמֹתֵ֔ינוּ 8:וְהָעִ֕יר 9:אֲשֶׁר־ 10:נִקְרָ֥א 11:שִׁמְךָ֖ 12:עָלֶ֑יהָ 13:כִּ֣י׀ 14:לֹ֣א 15:עַל־ 16:צִדְקֹתֵ֗ינוּ 17:אֲנַ֨חְנוּ 18:מַפִּילִ֤ים 19:תַּחֲנוּנֵ֙ינוּ֙ 20:לְפָנֶ֔יךָ 21:כִּ֖י 22:עַל־ 23:רַחֲמֶ֥יךָ 24:הָרַבִּֽים׃
+EN: Incline Your#0 ear, O my God, and#0 hear; open Your#1 eyes and#1 see the#0 desolation of#0 the#1 city that bears Your#2 name. For we are not presenting our#0 petitions before You because#0 of#1 our#1 righteous acts, but because#1 of#2 Your#3 great compassion.
+g 0 = Incline
+g 1 = O my God
+g 2 = Your#0 ear
+g 3 = and#0 hear
+g 4 = open
+g 5 = Your#1 eyes
+g 6 = and#1 see
+g 7 = the#0 desolation
+g 8 = of#0 the city
+g 11 = Your#2 name
+g 13 = For
+g 15 = because#0 of
+g 16 = our#1 righteous acts
+g 17 = we
+g 19 = our#0 petitions
+g 20 = before You
+g 21 = but
+g 22 = because#1 of
+g 23 = Your#3 + compassion
+g 24 = great
+g 9 = that
+g 10 = bears
+s 12 = The Hebrew has an additional pronoun in the name-called-upon construction. English makes the city the subject of bears.
+g 14 = not
+g 18 = are + presenting
+
+@ 9:19
+HE: אֲדֹנָ֤י׀ שְׁמָ֙עָה֙ אֲדֹנָ֣י׀ סְלָ֔חָה אֲדֹנָ֛י הַֽקֲשִׁ֥יבָה וַעֲשֵׂ֖ה אַל־תְּאַחַ֑ר לְמַֽעֲנְךָ֣ אֱלֹהַ֔י כִּֽי־שִׁמְךָ֣ נִקְרָ֔א עַל־עִירְךָ֖ וְעַל־עַמֶּֽךָ׃
+TOK: 0:אֲדֹנָ֤י׀ 1:שְׁמָ֙עָה֙ 2:אֲדֹנָ֣י׀ 3:סְלָ֔חָה 4:אֲדֹנָ֛י 5:הַֽקֲשִׁ֥יבָה 6:וַעֲשֵׂ֖ה 7:אַל־ 8:תְּאַחַ֑ר 9:לְמַֽעֲנְךָ֣ 10:אֱלֹהַ֔י 11:כִּֽי־ 12:שִׁמְךָ֣ 13:נִקְרָ֔א 14:עַל־ 15:עִירְךָ֖ 16:וְעַל־ 17:עַמֶּֽךָ׃
+EN: O#0 Lord#0, listen! O#1 Lord#1, forgive! O#2 Lord#2, hear and#0 act! For Your#0 sake, O#3 my God, do not delay, because Your#1 city and#1 Your#2 people bear Your#3 name.”
+g 0 = O#0 Lord
+g 1 = listen
+g 2 = O#1 Lord
+g 3 = forgive
+g 4 = O#2 Lord
+g 5 = hear
+g 6 = and#0 act
+g 7 = do not
+g 8 = delay
+g 9 = For Your sake
+g 10 = O#3 my God
+g 11 = because
+g 12 = Your#3 name
+g 13 = bear
+g 15 = Your#1 city
+g 16 = and#1
+g 17 = Your#2 people
+s 14 = Hebrew marks what the divine name is called upon with a preposition. English uses the affected city and people as the subject of bear.
+
+@ 9:20
+HE: וְע֨וֹד אֲנִ֤י מְדַבֵּר֙ וּמִתְפַּלֵּ֔ל וּמִתְוַדֶּה֙ חַטָּאתִ֔י וְחַטַּ֖את עַמִּ֣י יִשְׂרָאֵ֑ל וּמַפִּ֣יל תְּחִנָּתִ֗י לִפְנֵי֙ יְהוָ֣ה אֱלֹהַ֔י עַ֖ל הַר־קֹ֥דֶשׁ אֱלֹהָֽי׃
+TOK: 0:וְע֨וֹד 1:אֲנִ֤י 2:מְדַבֵּר֙ 3:וּמִתְפַּלֵּ֔ל 4:וּמִתְוַדֶּה֙ 5:חַטָּאתִ֔י 6:וְחַטַּ֖את 7:עַמִּ֣י 8:יִשְׂרָאֵ֑ל 9:וּמַפִּ֣יל 10:תְּחִנָּתִ֗י 11:לִפְנֵי֙ 12:יְהוָ֣ה 13:אֱלֹהַ֔י 14:עַ֖ל 15:הַר־ 16:קֹ֥דֶשׁ 17:אֱלֹהָֽי׃
+EN: While I was speaking, praying, confessing my#0 sin and#0 that of my#1 people Israel, and#1 presenting my#2 petition before the LORD my#3 God concerning His holy mountain—
+g 0 = While
+g 1 = I
+g 2 = was speaking
+g 3 = praying
+g 4 = confessing
+g 5 = my#0 sin
+g 6 = and#0 that
+g 7 = of my people
+g 8 = Israel
+g 9 = and#1 presenting
+g 10 = my#2 petition
+g 11 = before
+g 12 = the LORD
+g 13 = my#3 God
+g 14 = concerning
+g 15 = mountain
+g 16 = holy
+g 17 = His
+
+@ 9:21
+HE: וְע֛וֹד אֲנִ֥י מְדַבֵּ֖ר בַּתְּפִלָּ֑ה וְהָאִ֣ישׁ גַּבְרִיאֵ֡ל אֲשֶׁר֩ רָאִ֨יתִי בֶחָז֤וֹן בַּתְּחִלָּה֙ מֻעָ֣ף בִּיעָ֔ף נֹגֵ֣עַ אֵלַ֔י כְּעֵ֖ת מִנְחַת־עָֽרֶב׃
+TOK: 0:וְע֛וֹד 1:אֲנִ֥י 2:מְדַבֵּ֖ר 3:בַּתְּפִלָּ֑ה 4:וְהָאִ֣ישׁ 5:גַּבְרִיאֵ֡ל 6:אֲשֶׁר֩ 7:רָאִ֨יתִי 8:בֶחָז֤וֹן 9:בַּתְּחִלָּה֙ 10:מֻעָ֣ף 11:בִּיעָ֔ף 12:נֹגֵ֣עַ 13:אֵלַ֔י 14:כְּעֵ֖ת 15:מִנְחַת־ 16:עָֽרֶב׃
+EN: while I#0 was still praying, Gabriel, the#0 man I#1 had seen in#0 the#1 earlier vision, came to me in#1 swift flight about the#2 time of the#3 evening sacrifice.
+g 1 = I#0
+g 4 = the#0 man
+g 5 = Gabriel
+g 7 = I#1 had seen
+g 12 = came
+g 13 = to me
+g 14 = about the time
+g 15 = sacrifice
+g 16 = of the evening
+g 0 = while + still
+g 2 = was
+g 3 = praying
+s 6 = English uses a contact relative after the man.
+g 8 = in#0 the + vision
+g 9 = earlier
+g 10 11 = in#1 swift flight
+
+@ 9:22
+HE: וַיָּ֖בֶן וַיְדַבֵּ֣ר עִמִּ֑י וַיֹּאמַ֕ר דָּנִיֵּ֕אל עַתָּ֥ה יָצָ֖אתִי לְהַשְׂכִּילְךָ֥ בִינָֽה׃
+TOK: 0:וַיָּ֖בֶן 1:וַיְדַבֵּ֣ר 2:עִמִּ֑י 3:וַיֹּאמַ֕ר 4:דָּנִיֵּ֕אל 5:עַתָּ֥ה 6:יָצָ֖אתִי 7:לְהַשְׂכִּילְךָ֥ 8:בִינָֽה׃
+EN: He instructed me#0 and#0 spoke with me#1, saying: “O Daniel, I have come now to give you insight and#1 understanding.
+g 0 = He instructed
+g 1 = and#0 spoke
+g 2 = with me
+g 3 = saying
+g 4 = O Daniel
+g 5 = now
+g 6 = I have come
+g 7 = to give you insight
+t me#0 = BSB supplies the recipient of instruction, implicit after the written verb.
+g 8 = understanding
+t and#1 = BSB coordinates the produced insight with understanding. Hebrew places the noun after the causative form.
+
+@ 9:23
+HE: בִּתְחִלַּ֨ת תַּחֲנוּנֶ֜יךָ יָצָ֣א דָבָ֗ר וַאֲנִי֙ בָּ֣אתִי לְהַגִּ֔יד כִּ֥י חֲמוּד֖וֹת אָ֑תָּה וּבִין֙ בַּדָּבָ֔ר וְהָבֵ֖ן בַּמַּרְאֶֽה׃
+TOK: 0:בִּתְחִלַּ֨ת 1:תַּחֲנוּנֶ֜יךָ 2:יָצָ֣א 3:דָבָ֗ר 4:וַאֲנִי֙ 5:בָּ֣אתִי 6:לְהַגִּ֔יד 7:כִּ֥י 8:חֲמוּד֖וֹת 9:אָ֑תָּה 10:וּבִין֙ 11:בַּדָּבָ֔ר 12:וְהָבֵ֖ן 13:בַּמַּרְאֶֽה׃
+EN: At the#0 beginning of your petitions, an answer went out, and#0 I have come to tell you#0, for you#1 are highly precious. So consider the#1 message and#1 understand the#2 vision:
+g 0 = At the beginning
+g 1 = of your petitions
+g 2 = went out
+g 3 = an answer
+g 4 = and#0 I
+g 5 = have come
+g 6 = to tell
+g 7 = for
+g 8 = highly precious
+g 9 = you#1
+g 10 = So consider
+g 11 = the#1 message
+g 12 = and#1 understand
+g 13 = the#2 vision
+t you#0 = BSB names Daniel as the indirect object of telling. The Hebrew verb has no separate recipient here.
+t are = BSB supplies the copula for the statement about Daniel's standing.
+
+@ 9:24
+HE: שָׁבֻעִ֨ים שִׁבְעִ֜ים נֶחְתַּ֥ךְ עַֽל־עַמְּךָ֣׀ וְעַל־עִ֣יר קָדְשֶׁ֗ךָ לְכַלֵּ֨א הַפֶּ֜שַׁע ולחתם חטאות וּלְכַפֵּ֣ר עָוֺ֔ן וּלְהָבִ֖יא צֶ֣דֶק עֹֽלָמִ֑ים וְלַחְתֹּם֙ חָז֣וֹן וְנָבִ֔יא וְלִמְשֹׁ֖חַ קֹ֥דֶשׁ קָֽדָשִֽׁים׃
+TOK: 0:שָׁבֻעִ֨ים 1:שִׁבְעִ֜ים 2:נֶחְתַּ֥ךְ 3:עַֽל־ 4:עַמְּךָ֣׀ 5:וְעַל־ 6:עִ֣יר 7:קָדְשֶׁ֗ךָ 8:לְכַלֵּ֨א 9:הַפֶּ֜שַׁע 10:ולחתם 11:חטאות 12:וּלְכַפֵּ֣ר 13:עָוֺ֔ן 14:וּלְהָבִ֖יא 15:צֶ֣דֶק 16:עֹֽלָמִ֑ים 17:וְלַחְתֹּם֙ 18:חָז֣וֹן 19:וְנָבִ֔יא 20:וְלִמְשֹׁ֖חַ 21:קֹ֥דֶשׁ 22:קָֽדָשִֽׁים׃
+EN: Seventy weeks are decreed for#0 your#0 people and#0 your#1 holy city to#0 stop their transgression, to#1 put an end to#2 sin, to#3 make atonement for#1 iniquity, to#4 bring in everlasting righteousness, to#5 seal up vision and#1 prophecy, and#2 to#6 anoint the Most Holy Place.
+g 0 = weeks
+g 1 = Seventy
+g 2 = are decreed
+g 3 = for#0
+g 4 = your#0 people
+g 6 = city
+g 8 = to#0 stop
+g 12 = to#3 make atonement
+g 13 = for#1 iniquity
+g 14 = to#4 bring in
+g 15 = righteousness
+g 16 = everlasting
+g 17 = to#5 seal up
+g 18 = vision
+g 19 = and#1 prophecy
+g 20 = and#2 to anoint
+g 21 22 = the Most Holy
+g 5 = and#0
+g 7 = your#1 holy
+g 9 = transgression
+t their = BSB specifies the people's transgression. Hebrew has a definite noun without a possessive suffix.
+g 10 = to#1 put an end to
+g 11 = sin
+t Place = BSB names the referent of the superlative holiness phrase. Hebrew says holy of holies, and the footnote gives possible readings.
+
+@ 9:25
+HE: וְתֵדַ֨ע וְתַשְׂכֵּ֜ל מִן־מֹצָ֣א דָבָ֗ר לְהָשִׁיב֙ וְלִבְנ֤וֹת יְרֽוּשָׁלִַ֙ם֙ עַד־מָשִׁ֣יחַ נָגִ֔יד שָׁבֻעִ֖ים שִׁבְעָ֑ה וְשָׁבֻעִ֞ים שִׁשִּׁ֣ים וּשְׁנַ֗יִם תָּשׁוּב֙ וְנִבְנְתָה֙ רְח֣וֹב וְחָר֔וּץ וּבְצ֖וֹק הָעִתִּֽים׃
+TOK: 0:וְתֵדַ֨ע 1:וְתַשְׂכֵּ֜ל 2:מִן־ 3:מֹצָ֣א 4:דָבָ֗ר 5:לְהָשִׁיב֙ 6:וְלִבְנ֤וֹת 7:יְרֽוּשָׁלִַ֙ם֙ 8:עַד־ 9:מָשִׁ֣יחַ 10:נָגִ֔יד 11:שָׁבֻעִ֖ים 12:שִׁבְעָ֑ה 13:וְשָׁבֻעִ֞ים 14:שִׁשִּׁ֣ים 15:וּשְׁנַ֗יִם 16:תָּשׁוּב֙ 17:וְנִבְנְתָה֙ 18:רְח֣וֹב 19:וְחָר֔וּץ 20:וּבְצ֖וֹק 21:הָעִתִּֽים׃
+EN: Know and#0 understand this: From the#0 issuance of#0 the#1 decree to restore and#1 rebuild Jerusalem, until the#2 Messiah, the#3 Prince, there will#0 be#0 seven weeks#0 and#2 sixty-two weeks#1. It will#1 be#1 rebuilt with streets and#3 a trench, but in times of#1 distress.
+g 0 = Know
+g 2 = From
+g 3 = the#0 issuance
+g 4 = of#0 the decree
+g 5 = to restore
+g 6 = and#1 rebuild
+g 7 = Jerusalem
+g 8 = until
+g 9 = the#2 Messiah
+g 10 = the#3 Prince
+g 11 = weeks#0
+g 13 = and#2 + weeks#1
+g 18 = with streets
+g 19 = and#3 a trench
+g 20 = but + of#1 distress
+g 21 = in times
+g 1 = and#0 understand
+t this = BSB makes the following statement the explicit object of understand. Hebrew leaves the object implicit.
+g 12 = seven
+t there will be = BSB supplies an existential frame for the number of weeks. Hebrew gives the number without one.
+g 14 15 = sixty-two
+g 16 17 = It will be rebuilt
+
+@ 9:26
+HE: וְאַחֲרֵ֤י הַשָּׁבֻעִים֙ שִׁשִּׁ֣ים וּשְׁנַ֔יִם יִכָּרֵ֥ת מָשִׁ֖יחַ וְאֵ֣ין ל֑וֹ וְהָעִ֨יר וְהַקֹּ֜דֶשׁ יַ֠שְׁחִית עַ֣ם נָגִ֤יד הַבָּא֙ וְקִצּ֣וֹ בַשֶּׁ֔טֶף וְעַד֙ קֵ֣ץ מִלְחָמָ֔ה נֶחֱרֶ֖צֶת שֹׁמֵמֽוֹת׃
+TOK: 0:וְאַחֲרֵ֤י 1:הַשָּׁבֻעִים֙ 2:שִׁשִּׁ֣ים 3:וּשְׁנַ֔יִם 4:יִכָּרֵ֥ת 5:מָשִׁ֖יחַ 6:וְאֵ֣ין 7:ל֑וֹ 8:וְהָעִ֨יר 9:וְהַקֹּ֜דֶשׁ 10:יַ֠שְׁחִית 11:עַ֣ם 12:נָגִ֤יד 13:הַבָּא֙ 14:וְקִצּ֣וֹ 15:בַשֶּׁ֔טֶף 16:וְעַד֙ 17:קֵ֣ץ 18:מִלְחָמָ֔ה 19:נֶחֱרֶ֖צֶת 20:שֹׁמֵמֽוֹת׃
+EN: Then#0 after the#0 sixty-two weeks the#1 Messiah will#0 be#0 cut off and#0 will#1 have#0 nothing.  Then#1 the#2 people of the#3 prince who is to come#0 will#2 destroy the#4 city and#1 the#5 sanctuary. The end#0 will#3 come#1 like a flood, and#2 until the#6 end#1 there will#4 be#1 war; desolations have#1 been decreed.
+g 0 = Then#0 after
+g 1 = the#0 + weeks
+g 4 = will#0 be cut off
+g 5 = the#1 Messiah
+g 8 = the#4 city
+g 9 = and#1 the sanctuary
+g 10 = will#2 destroy
+g 12 = of + prince
+g 13 = the#3 + who is to come
+g 14 = The end
+g 16 = and#2 until
+g 17 = the#6 end
+g 19 = have#1 been decreed
+g 20 = desolations
+g 2 3 = sixty-two
+g 6 = and#0 + nothing
+g 7 = will#1 have
+g 11 = the#2 people
+t Then#1 = BSB explicitly places the destruction after the preceding event. The Hebrew starts its next clause by coordinating the objects.
+g 15 = like a flood
+t will#3 come = BSB supplies a motion predicate for the coming end. Hebrew gives a noun for the end followed by the flood phrase.
+g 18 = war
+t there will be = BSB supplies an existential predicate in the statement of war. Hebrew gives the noun alone with its time phrase.
+
+@ 9:27
+HE: וְהִגְבִּ֥יר בְּרִ֛ית לָרַבִּ֖ים שָׁב֣וּעַ אֶחָ֑ד וַחֲצִ֨י הַשָּׁב֜וּעַ יַשְׁבִּ֣ית׀ זֶ֣בַח וּמִנְחָ֗ה וְעַ֨ל כְּנַ֤ף שִׁקּוּצִים֙ מְשֹׁמֵ֔ם וְעַד־כָּלָה֙ וְנֶ֣חֱרָצָ֔ה תִּתַּ֖ךְ עַל־שֹׁמֵֽם׃
+TOK: 0:וְהִגְבִּ֥יר 1:בְּרִ֛ית 2:לָרַבִּ֖ים 3:שָׁב֣וּעַ 4:אֶחָ֑ד 5:וַחֲצִ֨י 6:הַשָּׁב֜וּעַ 7:יַשְׁבִּ֣ית׀ 8:זֶ֣בַח 9:וּמִנְחָ֗ה 10:וְעַ֨ל 11:כְּנַ֤ף 12:שִׁקּוּצִים֙ 13:מְשֹׁמֵ֔ם 14:וְעַד־ 15:כָּלָה֙ 16:וְנֶ֣חֱרָצָ֔ה 17:תִּתַּ֖ךְ 18:עַל־ 19:שֹׁמֵֽם׃
+EN: And#0 he#0 will#0 confirm a covenant with many for one week#0, but in the#0 middle of#0 the#1 week#1 he#1 will#1 put an end to sacrifice and offering. And#1 on the#2 wing of#1 the#3 temple will#2 come the#4 abomination that causes desolation, until the#5 decreed destruction is poured out upon him.”
+g 0 = And#0 he will confirm
+g 1 = a covenant
+g 2 = with many
+g 3 = week#0
+g 4 = for one
+g 5 = but in the middle
+g 6 = of#0 the week
+g 7 = he#1 will put an end
+g 8 = to sacrifice
+g 9 = and offering
+g 10 = And#1 on
+g 11 = the#2 wing
+g 12 = the#4 abomination
+g 13 = that causes desolation
+g 14 = until
+g 15 = destruction
+g 16 = the#5 decreed
+g 17 = is poured out
+g 18 = upon
+g 19 = him
+t of#1 the temple = BSB identifies what the wing belongs to. The installed Hebrew has wing alongside abominations without an independent temple word. Both Greek versions give a temple without the wing.
+t will#2 come = BSB supplies the predicted arrival verb for the abomination. Hebrew gives the desolating description without an independent motion verb.

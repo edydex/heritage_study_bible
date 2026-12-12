@@ -1,0 +1,455 @@
+# Old Testament BSB review: Jeremiah 37
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 37:1
+HE: וַיִּ֨מְלָךְ־מֶ֔לֶךְ צִדְקִיָּ֖הוּ בֶּן־יֹֽאשִׁיָּ֑הוּ תַּ֗חַת כָּנְיָ֙הוּ֙ בֶּן־יְה֣וֹיָקִ֔ים אֲשֶׁ֥ר הִמְלִ֛יךְ נְבוּכַדְרֶאצַּ֥ר מֶֽלֶךְ־בָּבֶ֖ל בְּאֶ֥רֶץ יְהוּדָֽה׃
+TOK: 0:וַיִּ֨מְלָךְ־ 1:מֶ֔לֶךְ 2:צִדְקִיָּ֖הוּ 3:בֶּן־ 4:יֹֽאשִׁיָּ֑הוּ 5:תַּ֗חַת 6:כָּנְיָ֙הוּ֙ 7:בֶּן־ 8:יְה֣וֹיָקִ֔ים 9:אֲשֶׁ֥ר 10:הִמְלִ֛יךְ 11:נְבוּכַדְרֶאצַּ֥ר 12:מֶֽלֶךְ־ 13:בָּבֶ֖ל 14:בְּאֶ֥רֶץ 15:יְהוּדָֽה׃
+EN: Nebuchadnezzar king#0 of#0 Babylon made Zedekiah son#0 of#1 Josiah the king#1 of#2 Judah, and he reigned in place of#3 Coniah son#1 of#4 Jehoiakim.
+g 0 = and he reigned
+g 3 = son#0
+g 4 = of#1 Josiah
+g 5 = in place
+g 6 = of#3 Coniah
+g 7 = son#1
+g 8 = of#4 Jehoiakim
+g 11 = Nebuchadnezzar
+g 12 = king#0
+g 13 = of#0 Babylon
+g 1 = the#0 king
+g 2 = Zedekiah
+g 10 = made
+g 14 = of#2
+g 15 = Judah
+s 9 = subordinate relative recast as an opening main clause
+
+@ 37:2
+HE: וְלֹ֥א שָׁמַ֛ע ה֥וּא וַעֲבָדָ֖יו וְעַ֣ם הָאָ֑רֶץ אֶל־דִּבְרֵ֣י יְהוָ֔ה אֲשֶׁ֣ר דִּבֶּ֔ר בְּיַ֖ד יִרְמְיָ֥הוּ הַנָּבִֽיא׃
+TOK: 0:וְלֹ֥א 1:שָׁמַ֛ע 2:ה֥וּא 3:וַעֲבָדָ֖יו 4:וְעַ֣ם 5:הָאָ֑רֶץ 6:אֶל־ 7:דִּבְרֵ֣י 8:יְהוָ֔ה 9:אֲשֶׁ֣ר 10:דִּבֶּ֔ר 11:בְּיַ֖ד 12:יִרְמְיָ֥הוּ 13:הַנָּבִֽיא׃
+EN: But he and#0 his officers and#1 the#0 people of the#1 land refused to obey the#2 words that the#3 LORD had spoken through Jeremiah the#4 prophet.
+g 3 = and#0 his officers
+g 4 = and#1 the people
+g 5 = of the land
+g 7 = the#2 words
+g 10 = had spoken
+g 11 = through
+g 12 = Jeremiah
+g 13 = the#4 prophet
+g 0 = But + refused
+g 1 = to obey
+g 2 = he
+g 8 = the#3 LORD
+g 9 = that
+s 6 = direction implicit in obey the words
+
+@ 37:3
+HE: וַיִּשְׁלַח֩ הַמֶּ֨לֶךְ צִדְקִיָּ֜הוּ אֶת־יְהוּכַ֣ל בֶּן־שֶֽׁלֶמְיָ֗ה וְאֶת־צְפַנְיָ֤הוּ בֶן־מַֽעֲשֵׂיָה֙ הַכֹּהֵ֔ן אֶל־יִרְמְיָ֥הוּ הַנָּבִ֖יא לֵאמֹ֑ר הִתְפַּלֶּל־נָ֣א בַעֲדֵ֔נוּ אֶל־יְהוָ֖ה אֱלֹהֵֽינוּ׃
+TOK: 0:וַיִּשְׁלַח֩ 1:הַמֶּ֨לֶךְ 2:צִדְקִיָּ֜הוּ 3:אֶת־ 4:יְהוּכַ֣ל 5:בֶּן־ 6:שֶֽׁלֶמְיָ֗ה 7:וְאֶת־ 8:צְפַנְיָ֤הוּ 9:בֶן־ 10:מַֽעֲשֵׂיָה֙ 11:הַכֹּהֵ֔ן 12:אֶל־ 13:יִרְמְיָ֥הוּ 14:הַנָּבִ֖יא 15:לֵאמֹ֑ר 16:הִתְפַּלֶּל־ 17:נָ֣א 18:בַעֲדֵ֔נוּ 19:אֶל־ 20:יְהוָ֖ה 21:אֱלֹהֵֽינוּ׃
+EN: Yet King Zedekiah sent Jehucal son#0 of#0 Shelemiah and Zephaniah the#0 priest, the#1 son#1 of#1 Maaseiah, to#0 Jeremiah the#2 prophet with the#3 message, “Please pray to#1 the#4 LORD our God for us!”
+g 2 = Zedekiah
+g 4 = Jehucal
+g 5 = son#0
+g 6 = of#0 Shelemiah
+g 7 = and
+g 8 = Zephaniah
+g 9 = the#1 son
+g 10 = of#1 Maaseiah
+g 11 = the#0 priest
+g 12 = to#0
+g 13 = Jeremiah
+g 14 = the#2 prophet
+g 15 = with the message
+g 16 = pray
+g 17 = Please
+g 18 = for us
+g 19 = to#1
+g 20 = the#4 LORD
+g 21 = our God
+g 0 = Yet + sent
+g 1 = King
+s 3 = unrendered direct-object marker
+
+@ 37:4
+HE: וְיִרְמְיָ֕הוּ בָּ֥א וְיֹצֵ֖א בְּת֣וֹךְ הָעָ֑ם וְלֹֽא־נָתְנ֥וּ אֹת֖וֹ בֵּ֥ית הכליא׃
+TOK: 0:וְיִרְמְיָ֕הוּ 1:בָּ֥א 2:וְיֹצֵ֖א 3:בְּת֣וֹךְ 4:הָעָ֑ם 5:וְלֹֽא־ 6:נָתְנ֥וּ 7:אֹת֖וֹ 8:בֵּ֥ית 9:הכליא׃
+EN: Now Jeremiah was free to come and go among the people, for they had not yet put him in prison.
+g 0 = Now Jeremiah
+g 2 = and go
+g 3 = among
+g 4 = the people
+g 7 = him
+g 1 = come
+g 5 = for + not
+g 6 = they had + put
+g 8 9 = in prison
+t was free to = supplied description of the coming and going
+t yet = supplied temporal qualifier
+
+@ 37:5
+HE: וְחֵ֥יל פַּרְעֹ֖ה יָצָ֣א מִמִּצְרָ֑יִם וַיִּשְׁמְע֨וּ הַכַּשְׂדִּ֜ים הַצָּרִ֤ים עַל־יְרוּשָׁלִַ֙ם֙ אֶת־שִׁמְעָ֔ם וַיֵּ֣עָל֔וּ מֵעַ֖ל יְרוּשָׁלִָֽם׃
+TOK: 0:וְחֵ֥יל 1:פַּרְעֹ֖ה 2:יָצָ֣א 3:מִמִּצְרָ֑יִם 4:וַיִּשְׁמְע֨וּ 5:הַכַּשְׂדִּ֜ים 6:הַצָּרִ֤ים 7:עַל־ 8:יְרוּשָׁלִַ֙ם֙ 9:אֶת־ 10:שִׁמְעָ֔ם 11:וַיֵּ֣עָל֔וּ 12:מֵעַ֖ל 13:יְרוּשָׁלִָֽם׃
+EN: Pharaoh’s army had left Egypt, and when the#0 Chaldeans who were besieging Jerusalem#0 heard the#1 report, they withdrew from Jerusalem#1.
+g 0 = army
+g 1 = Pharaoh’s
+g 2 = had left
+g 3 = Egypt
+g 8 = Jerusalem#0
+g 10 = the#1 report
+g 11 = they withdrew
+g 13 = Jerusalem#1
+g 4 = and when + heard
+g 5 = the#0 Chaldeans
+g 6 = who were besieging
+g 12 = from
+s 7 = preposition implicit in besieging Jerusalem
+s 9 = unrendered direct-object marker
+
+@ 37:6
+HE: וַֽיְהִי֙ דְּבַר־יְהוָ֔ה אֶל־יִרְמְיָ֥הוּ הַנָּבִ֖יא לֵאמֹֽר׃
+TOK: 0:וַֽיְהִי֙ 1:דְּבַר־ 2:יְהוָ֔ה 3:אֶל־ 4:יִרְמְיָ֥הוּ 5:הַנָּבִ֖יא 6:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to Jeremiah the#2 prophet:
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to
+g 4 = Jeremiah
+g 5 = the#2 prophet
+s 6 = direct speech signaled by the colon
+
+@ 37:7
+HE: כֹּֽה־אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל כֹּ֤ה תֹֽאמְרוּ֙ אֶל־מֶ֣לֶךְ יְהוּדָ֔ה הַשֹּׁלֵ֧חַ אֶתְכֶ֛ם אֵלַ֖י לְדָרְשֵׁ֑נִי הִנֵּ֣ה׀ חֵ֣יל פַּרְעֹ֗ה הַיֹּצֵ֤א לָכֶם֙ לְעֶזְרָ֔ה שָׁ֥ב לְאַרְצ֖וֹ מִצְרָֽיִם׃
+TOK: 0:כֹּֽה־ 1:אָמַ֤ר 2:יְהוָה֙ 3:אֱלֹהֵ֣י 4:יִשְׂרָאֵ֔ל 5:כֹּ֤ה 6:תֹֽאמְרוּ֙ 7:אֶל־ 8:מֶ֣לֶךְ 9:יְהוּדָ֔ה 10:הַשֹּׁלֵ֧חַ 11:אֶתְכֶ֛ם 12:אֵלַ֖י 13:לְדָרְשֵׁ֑נִי 14:הִנֵּ֣ה׀ 15:חֵ֣יל 16:פַּרְעֹ֗ה 17:הַיֹּצֵ֤א 18:לָכֶם֙ 19:לְעֶזְרָ֔ה 20:שָׁ֥ב 21:לְאַרְצ֖וֹ 22:מִצְרָֽיִם׃
+EN: “This is what the#0 LORD, the#1 God of#0 Israel, says that you#0 are to#0 tell the#2 king of#1 Judah, who sent you#1 to#1 Me: Behold, Pharaoh’s army, which has marched out to#2 help you#2, will go back to#3 its own land of#2 Egypt.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = the#1 God
+g 4 = of#0 Israel
+g 6 = you#0 are to tell
+g 8 = the#2 king
+g 9 = of#1 Judah
+g 10 = who sent
+g 11 = you#1
+g 14 = Behold
+g 15 = army
+g 16 = Pharaoh’s
+g 17 = which has marched out
+g 18 = you#2
+g 20 = will go back
+g 22 = of#2 Egypt
+g 5 = that
+g 12 = to#1 Me
+g 19 = to#2 help
+g 21 = to#3 its + land
+s 7 = preposition implicit in tell the king
+s 13 = purpose of consulting the Lord implicit in the request
+t own = supplied possessive emphasis
+
+@ 37:8
+HE: וְשָׁ֙בוּ֙ הַכַּשְׂדִּ֔ים וְנִלְחֲמ֖וּ עַל־הָעִ֣יר הַזֹּ֑את וּלְכָדֻ֖הָ וּשְׂרָפֻ֥הָ בָאֵֽשׁ׃
+TOK: 0:וְשָׁ֙בוּ֙ 1:הַכַּשְׂדִּ֔ים 2:וְנִלְחֲמ֖וּ 3:עַל־ 4:הָעִ֣יר 5:הַזֹּ֑את 6:וּלְכָדֻ֖הָ 7:וּשְׂרָפֻ֥הָ 8:בָאֵֽשׁ׃
+EN: Then the Chaldeans will#0 return and#0 fight against this city. They will#1 capture it#0 and#1 burn it#1 down.
+g 0 = Then + will#0 return
+g 1 = the Chaldeans
+g 2 = and#0 fight
+g 3 = against
+g 4 = city
+g 5 = this
+g 6 = They will capture it
+g 7 = and#1 burn it down
+s 8 = fire specified by the English burning verb
+
+@ 37:9
+HE: כֹּ֣ה׀ אָמַ֣ר יְהוָ֗ה אַל־תַּשִּׁ֤אוּ נַפְשֹֽׁתֵיכֶם֙ לֵאמֹ֔ר הָלֹ֛ךְ יֵלְכ֥וּ מֵעָלֵ֖ינוּ הַכַּשְׂדִּ֑ים כִּי־לֹ֖א יֵלֵֽכוּ׃
+TOK: 0:כֹּ֣ה׀ 1:אָמַ֣ר 2:יְהוָ֗ה 3:אַל־ 4:תַּשִּׁ֤אוּ 5:נַפְשֹֽׁתֵיכֶם֙ 6:לֵאמֹ֔ר 7:הָלֹ֛ךְ 8:יֵלְכ֥וּ 9:מֵעָלֵ֖ינוּ 10:הַכַּשְׂדִּ֑ים 11:כִּי־ 12:לֹ֖א 13:יֵלֵֽכוּ׃
+EN: This is what the LORD says: Do not#0 deceive yourselves by saying, ‘The Chaldeans will#0 go away for#0 good,’ for#1 they will#1 not#1!
+g 0 = This is what
+g 1 = says
+g 2 = the LORD
+g 5 = yourselves
+g 6 = by saying
+g 10 = The Chaldeans
+g 11 = for#1
+g 3 = not#0
+g 4 = Do + deceive
+g 7 8 = will#0 go + for#0 good
+g 9 = away
+g 12 = not#1
+g 13 = they will
+
+@ 37:10
+HE: כִּ֣י אִם־הִכִּיתֶ֞ם כָּל־חֵ֤יל כַּשְׂדִּים֙ הַנִּלְחָמִ֣ים אִתְּכֶ֔ם וְנִ֨שְׁאֲרוּ בָ֔ם אֲנָשִׁ֖ים מְדֻקָּרִ֑ים אִ֤ישׁ בְּאָהֳלוֹ֙ יָק֔וּמוּ וְשָֽׂרְפ֛וּ אֶת־הָעִ֥יר הַזֹּ֖את בָּאֵֽשׁ׃
+TOK: 0:כִּ֣י 1:אִם־ 2:הִכִּיתֶ֞ם 3:כָּל־ 4:חֵ֤יל 5:כַּשְׂדִּים֙ 6:הַנִּלְחָמִ֣ים 7:אִתְּכֶ֔ם 8:וְנִ֨שְׁאֲרוּ 9:בָ֔ם 10:אֲנָשִׁ֖ים 11:מְדֻקָּרִ֑ים 12:אִ֤ישׁ 13:בְּאָהֳלוֹ֙ 14:יָק֔וּמוּ 15:וְשָֽׂרְפ֛וּ 16:אֶת־ 17:הָעִ֥יר 18:הַזֹּ֖את 19:בָּאֵֽשׁ׃
+EN: Indeed, if you#0 were to strike down#0 the#0 entire army of the#1 Chaldeans that is fighting against you#1, and#0 only wounded men remained in their tents, they would still get up and#1 burn this city down#1.”
+g 0 = Indeed
+g 1 = if
+g 2 = you#0 were to strike down
+g 3 = the#0 entire
+g 4 = army
+g 5 = of the Chaldeans
+g 6 = that is fighting
+g 7 = against you
+g 10 = men
+g 12 13 = in their tents
+g 17 = city
+g 8 = and#0 + remained
+g 11 = wounded
+g 14 = they would + get up
+g 15 = and#1 burn + down#1
+g 18 = this
+s 9 = reference to their company implicit in the remaining men
+s 16 = unrendered direct-object marker
+s 19 = fire specified by the English burning verb
+t only = supplied limit on the remaining people
+t still = supplied emphasis of the concessive condition
+
+@ 37:11
+HE: וְהָיָ֗ה בְּהֵֽעָלוֹת֙ חֵ֣יל הַכַּשְׂדִּ֔ים מֵעַ֖ל יְרֽוּשָׁלִָ֑ם מִפְּנֵ֖י חֵ֥יל פַּרְעֹֽה׃
+TOK: 0:וְהָיָ֗ה 1:בְּהֵֽעָלוֹת֙ 2:חֵ֣יל 3:הַכַּשְׂדִּ֔ים 4:מֵעַ֖ל 5:יְרֽוּשָׁלִָ֑ם 6:מִפְּנֵ֖י 7:חֵ֥יל 8:פַּרְעֹֽה׃
+EN: When the Chaldean army#0 withdrew from Jerusalem for fear of Pharaoh’s army#1,
+g 2 = army#0
+g 4 = from
+g 5 = Jerusalem
+g 6 = for fear
+g 7 = army#1
+g 8 = of Pharaoh’s
+g 1 = When + withdrew
+g 3 = the Chaldean
+s 0 = Hebrew narrative introduction implicit in the temporal clause
+
+@ 37:12
+HE: וַיֵּצֵ֤א יִרְמְיָ֙הוּ֙ מִיר֣וּשָׁלִַ֔ם לָלֶ֖כֶת אֶ֣רֶץ בִּנְיָמִ֑ן לַחֲלִ֥ק מִשָּׁ֖ם בְּת֥וֹךְ הָעָֽם׃
+TOK: 0:וַיֵּצֵ֤א 1:יִרְמְיָ֙הוּ֙ 2:מִיר֣וּשָׁלִַ֔ם 3:לָלֶ֖כֶת 4:אֶ֣רֶץ 5:בִּנְיָמִ֑ן 6:לַחֲלִ֥ק 7:מִשָּׁ֖ם 8:בְּת֥וֹךְ 9:הָעָֽם׃
+EN: Jeremiah started to#0 leave Jerusalem to#1 go to#2 the#0 land of Benjamin to#3 claim his portion there among the#1 people.
+g 0 = started to leave
+g 1 = Jeremiah
+g 2 = Jerusalem
+g 3 = to#1 go
+g 4 = to#2 the land
+g 5 = of Benjamin
+g 8 = among
+g 9 = the#1 people
+g 6 = to#3 claim + portion
+g 7 = there
+t his = supplied possessive of the portion
+
+@ 37:13
+HE: וַיְהִי־ה֞וּא בְּשַׁ֣עַר בִּנְיָמִ֗ן וְשָׁם֙ בַּ֣עַל פְּקִדֻ֔ת וּשְׁמוֹ֙ יִרְאִיָּ֔יה בֶּן־שֶֽׁלֶמְיָ֖ה בֶּן־חֲנַנְיָ֑ה וַיִּתְפֹּ֞שׂ אֶֽת־יִרְמְיָ֤הוּ הַנָּבִיא֙ לֵאמֹ֔ר אֶל־הַכַּשְׂדִּ֖ים אַתָּ֥ה נֹפֵֽל׃
+TOK: 0:וַיְהִי־ 1:ה֞וּא 2:בְּשַׁ֣עַר 3:בִּנְיָמִ֗ן 4:וְשָׁם֙ 5:בַּ֣עַל 6:פְּקִדֻ֔ת 7:וּשְׁמוֹ֙ 8:יִרְאִיָּ֔יה 9:בֶּן־ 10:שֶֽׁלֶמְיָ֖ה 11:בֶּן־ 12:חֲנַנְיָ֑ה 13:וַיִּתְפֹּ֞שׂ 14:אֶֽת־ 15:יִרְמְיָ֤הוּ 16:הַנָּבִיא֙ 17:לֵאמֹ֔ר 18:אֶל־ 19:הַכַּשְׂדִּ֖ים 20:אַתָּ֥ה 21:נֹפֵֽל׃
+EN: But when he reached the#0 Gate of#0 Benjamin, the#1 captain of#1 the#2 guard, whose name was Irijah son#0 of#2 Shelemiah, the#3 son#1 of#3 Hananiah, seized him and said, “You are deserting to the#4 Chaldeans!”
+g 2 = the#0 Gate
+g 3 = of#0 Benjamin
+g 5 = the#1 captain
+g 6 = of#1 the guard
+g 7 = whose name
+g 8 = Irijah
+g 9 = son#0
+g 10 = of#2 Shelemiah
+g 11 = the#3 son
+g 12 = of#3 Hananiah
+g 13 = seized
+g 17 = and said
+g 18 = to
+g 19 = the#4 Chaldeans
+g 20 = You
+g 21 = are deserting
+g 0 = But + reached
+g 1 = he
+g 15 = him
+s 4 = repeated location implicit at the gate
+s 14 = unrendered direct-object marker
+s 16 = title implicit in the BSB object pronoun
+t when = supplied temporal subordination
+t was = supplied copula
+
+@ 37:14
+HE: וַיֹּ֨אמֶר יִרְמְיָ֜הוּ שֶׁ֗קֶר אֵינֶ֤נִּי נֹפֵל֙ עַל־הַכַּשְׂדִּ֔ים וְלֹ֥א שָׁמַ֖ע אֵלָ֑יו וַיִּתְפֹּ֤שׂ יִרְאִיָּיה֙ בְּיִרְמְיָ֔הוּ וַיְבִאֵ֖הוּ אֶל־הַשָּׂרִֽים׃
+TOK: 0:וַיֹּ֨אמֶר 1:יִרְמְיָ֜הוּ 2:שֶׁ֗קֶר 3:אֵינֶ֤נִּי 4:נֹפֵל֙ 5:עַל־ 6:הַכַּשְׂדִּ֔ים 7:וְלֹ֥א 8:שָׁמַ֖ע 9:אֵלָ֑יו 10:וַיִּתְפֹּ֤שׂ 11:יִרְאִיָּיה֙ 12:בְּיִרְמְיָ֔הוּ 13:וַיְבִאֵ֖הוּ 14:אֶל־ 15:הַשָּׂרִֽים׃
+EN: “That is a lie,” Jeremiah#0 replied. “I am not#0 deserting to#0 the#0 Chaldeans!”  But Irijah would not#1 listen to#1 him#0; instead, he arrested Jeremiah#1 and took him#1 to#2 the#1 officials.
+g 0 = replied
+g 1 = Jeremiah#0
+g 2 = a lie
+g 3 = I am not
+g 4 = deserting
+g 5 = to#0
+g 6 = the#0 Chaldeans
+g 9 = to#1 him
+g 12 = Jeremiah#1
+g 13 = and took him
+g 14 = to#2
+g 15 = the#1 officials
+g 7 = But + not#1
+g 8 = would + listen
+g 10 = instead + he arrested
+g 11 = Irijah
+t That is = supplied subject and copula
+
+@ 37:15
+HE: וַיִּקְצְפ֧וּ הַשָּׂרִ֛ים עַֽל־יִרְמְיָ֖הוּ וְהִכּ֣וּ אֹת֑וֹ וְנָתְנ֨וּ אוֹת֜וֹ בֵּ֣ית הָאֵס֗וּר בֵּ֚ית יְהוֹנָתָ֣ן הַסֹּפֵ֔ר כִּֽי־אֹת֥וֹ עָשׂ֖וּ לְבֵ֥ית הַכֶּֽלֶא׃
+TOK: 0:וַיִּקְצְפ֧וּ 1:הַשָּׂרִ֛ים 2:עַֽל־ 3:יִרְמְיָ֖הוּ 4:וְהִכּ֣וּ 5:אֹת֑וֹ 6:וְנָתְנ֨וּ 7:אוֹת֜וֹ 8:בֵּ֣ית 9:הָאֵס֗וּר 10:בֵּ֚ית 11:יְהוֹנָתָ֣ן 12:הַסֹּפֵ֔ר 13:כִּֽי־ 14:אֹת֥וֹ 15:עָשׂ֖וּ 16:לְבֵ֥ית 17:הַכֶּֽלֶא׃
+EN: The officials were angry with Jeremiah, and#0 they beat him#0 and#1 placed him#1 in#0 jail in#1 the#0 house of Jonathan the#1 scribe, for it had been made into a prison.
+g 0 = were angry
+g 1 = The officials
+g 2 = with
+g 3 = Jeremiah
+g 4 = and#0 they beat
+g 5 = him#0
+g 6 = and#1 placed
+g 7 = him#1
+g 10 = in#1 the house
+g 11 = of Jonathan
+g 12 = the#1 scribe
+g 13 = for
+g 8 9 = in#0 jail
+g 14 = it
+g 15 = had been made
+g 16 17 = into a prison
+
+@ 37:16
+HE: כִּ֣י בָ֧א יִרְמְיָ֛הוּ אֶל־בֵּ֥ית הַבּ֖וֹר וְאֶל־הַֽחֲנֻ֑יוֹת וַיֵּֽשֶׁב־שָׁ֥ם יִרְמְיָ֖הוּ יָמִ֥ים רַבִּֽים׃
+TOK: 0:כִּ֣י 1:בָ֧א 2:יִרְמְיָ֛הוּ 3:אֶל־ 4:בֵּ֥ית 5:הַבּ֖וֹר 6:וְאֶל־ 7:הַֽחֲנֻ֑יוֹת 8:וַיֵּֽשֶׁב־ 9:שָׁ֥ם 10:יִרְמְיָ֖הוּ 11:יָמִ֥ים 12:רַבִּֽים׃
+EN: So Jeremiah went into a#0 cell in the dungeon and remained there a#1 long time.
+g 0 = So
+g 1 = went
+g 2 = Jeremiah
+g 3 = into
+g 8 = and remained
+g 9 = there
+g 4 5 = the dungeon
+g 6 = in
+g 7 = a#0 cell
+g 11 12 = a#1 long time
+s 10 = second naming of Jeremiah implicit in the first clause
+
+@ 37:17
+HE: וַיִּשְׁלַח֩ הַמֶּ֨לֶךְ צִדְקִיָּ֜הוּ וַיִּקָּחֵ֗הוּ וַיִּשְׁאָלֵ֨הוּ הַמֶּ֤לֶךְ בְּבֵיתוֹ֙ בַּסֵּ֔תֶר וַיֹּ֕אמֶר הֲיֵ֥שׁ דָּבָ֖ר מֵאֵ֣ת יְהוָ֑ה וַיֹּ֤אמֶר יִרְמְיָ֙הוּ֙ יֵ֔שׁ וַיֹּ֕אמֶר בְּיַ֥ד מֶֽלֶךְ־בָּבֶ֖ל תִּנָּתֵֽן׃
+TOK: 0:וַיִּשְׁלַח֩ 1:הַמֶּ֨לֶךְ 2:צִדְקִיָּ֜הוּ 3:וַיִּקָּחֵ֗הוּ 4:וַיִּשְׁאָלֵ֨הוּ 5:הַמֶּ֤לֶךְ 6:בְּבֵיתוֹ֙ 7:בַּסֵּ֔תֶר 8:וַיֹּ֕אמֶר 9:הֲיֵ֥שׁ 10:דָּבָ֖ר 11:מֵאֵ֣ת 12:יְהוָ֑ה 13:וַיֹּ֤אמֶר 14:יִרְמְיָ֙הוּ֙ 15:יֵ֔שׁ 16:וַיֹּ֕אמֶר 17:בְּיַ֥ד 18:מֶֽלֶךְ־ 19:בָּבֶ֖ל 20:תִּנָּתֵֽן׃
+EN: Later, King Zedekiah sent for Jeremiah#0 and received him#0 in his palace, where he asked him#1 privately, “Is there a word from the#0 LORD?”  “There is,” Jeremiah#1 replied. “You will be delivered into the#1 hand of#0 the#2 king of#1 Babylon.”
+g 2 = Zedekiah
+g 3 = and received him
+g 4 = where he asked him
+g 6 = in his palace
+g 7 = privately
+g 9 = Is there
+g 10 = a word
+g 14 = Jeremiah#1
+g 15 = There is
+g 17 = into the hand
+g 18 = of#0 the king
+g 19 = of#1 Babylon
+g 20 = You will be delivered
+g 0 = Later + sent for
+g 1 = King
+g 11 = from
+g 12 = the#0 LORD
+g 13 = replied
+s 5 = repeated title implicit in the pronoun
+s 8 = direct speech signaled by punctuation
+s 16 = second speech introduction implicit in the reply
+t Jeremiah#0 = supplied object of sending
+
+@ 37:18
+HE: וַיֹּ֣אמֶר יִרְמְיָ֔הוּ אֶל־הַמֶּ֖לֶךְ צִדְקִיָּ֑הוּ מֶה֩ חָטָ֨אתִֽי לְךָ֤ וְלַעֲבָדֶ֙יךָ֙ וְלָעָ֣ם הַזֶּ֔ה כִּֽי־נְתַתֶּ֥ם אוֹתִ֖י אֶל־בֵּ֥ית הַכֶּֽלֶא׃
+TOK: 0:וַיֹּ֣אמֶר 1:יִרְמְיָ֔הוּ 2:אֶל־ 3:הַמֶּ֖לֶךְ 4:צִדְקִיָּ֑הוּ 5:מֶה֩ 6:חָטָ֨אתִֽי 7:לְךָ֤ 8:וְלַעֲבָדֶ֙יךָ֙ 9:וְלָעָ֣ם 10:הַזֶּ֔ה 11:כִּֽי־ 12:נְתַתֶּ֥ם 13:אוֹתִ֖י 14:אֶל־ 15:בֵּ֥ית 16:הַכֶּֽלֶא׃
+EN: Then Jeremiah asked King Zedekiah, “How have#0 I sinned against you#0 or#0 your servants or#1 these people, that you#1 have#1 put me in prison?
+g 0 = Then + asked
+g 1 = Jeremiah
+g 3 = King
+g 4 = Zedekiah
+g 5 = How
+g 6 = have#0 I sinned
+g 7 = against you
+g 8 = or#0 your servants
+g 11 = that
+g 12 = you#1 have put
+g 13 = me
+g 14 = in
+g 9 = or#1 + people
+g 10 = these
+g 15 16 = prison
+s 2 = recipient preposition implicit in asked
+
+@ 37:19
+HE: ואיו נְבִ֣יאֵיכֶ֔ם אֲשֶׁר־נִבְּא֥וּ לָכֶ֖ם לֵּאמֹ֑ר לֹֽא־יָבֹ֤א מֶֽלֶךְ־בָּבֶל֙ עֲלֵיכֶ֔ם וְעַ֖ל הָאָ֥רֶץ הַזֹּֽאת׃
+TOK: 0:ואיו 1:נְבִ֣יאֵיכֶ֔ם 2:אֲשֶׁר־ 3:נִבְּא֥וּ 4:לָכֶ֖ם 5:לֵּאמֹ֑ר 6:לֹֽא־ 7:יָבֹ֤א 8:מֶֽלֶךְ־ 9:בָּבֶל֙ 10:עֲלֵיכֶ֔ם 11:וְעַ֖ל 12:הָאָ֥רֶץ 13:הַזֹּֽאת׃
+EN: Where are your prophets who prophesied to you#0, claiming, ‘The king of Babylon will not come against you#1 or this land’?
+g 0 = Where
+g 1 = your prophets
+g 2 = who
+g 3 = prophesied
+g 4 = to you
+g 5 = claiming
+g 8 = The king
+g 9 = of Babylon
+g 12 = land
+g 6 = not
+g 7 = will + come
+g 10 = against you
+g 11 = or
+g 13 = this
+t are = supplied copula
+
+@ 37:20
+HE: וְעַתָּ֕ה שְֽׁמַֽע־נָ֖א אֲדֹנִ֣י הַמֶּ֑לֶךְ תִּפָּל־נָ֤א תְחִנָּתִי֙ לְפָנֶ֔יךָ וְאַל־תְּשִׁבֵ֗נִי בֵּ֚ית יְהוֹנָתָ֣ן הַסֹּפֵ֔ר וְלֹ֥א אָמ֖וּת שָֽׁם׃
+TOK: 0:וְעַתָּ֕ה 1:שְֽׁמַֽע־ 2:נָ֖א 3:אֲדֹנִ֣י 4:הַמֶּ֑לֶךְ 5:תִּפָּל־ 6:נָ֤א 7:תְחִנָּתִי֙ 8:לְפָנֶ֔יךָ 9:וְאַל־ 10:תְּשִׁבֵ֗נִי 11:בֵּ֚ית 12:יְהוֹנָתָ֣ן 13:הַסֹּפֵ֔ר 14:וְלֹ֥א 15:אָמ֖וּת 16:שָֽׁם׃
+EN: But now please listen, O my#0 lord the#0 king. May my#1 petition come before you. Do not send me back to the#1 house of Jonathan the#2 scribe, or I will die there.”
+g 0 = But now
+g 1 = listen
+g 2 = please
+g 4 = the#0 king
+g 8 = before you
+g 11 = to the house
+g 12 = of Jonathan
+g 13 = the#2 scribe
+g 14 = or
+g 15 = I will die
+g 16 = there
+g 3 = my#0 lord
+g 5 = May + come
+g 7 = my#1 petition
+g 9 = not
+g 10 = Do + send me back
+s 6 = second request particle implicit in May
+t O = English vocative marker
+
+@ 37:21
+HE: וַיְצַוֶּ֞ה הַמֶּ֣לֶךְ צִדְקִיָּ֗הוּ וַיַּפְקִ֣דוּ אֶֽת־יִרְמְיָהוּ֮ בַּחֲצַ֣ר הַמַּטָּרָה֒ וְנָתֹן֩ ל֨וֹ כִכַּר־לֶ֤חֶם לַיּוֹם֙ מִח֣וּץ הָאֹפִ֔ים עַד־תֹּ֥ם כָּל־הַלֶּ֖חֶם מִן־הָעִ֑יר וַיֵּ֣שֶׁב יִרְמְיָ֔הוּ בַּחֲצַ֖ר הַמַּטָּרָֽה׃
+TOK: 0:וַיְצַוֶּ֞ה 1:הַמֶּ֣לֶךְ 2:צִדְקִיָּ֗הוּ 3:וַיַּפְקִ֣דוּ 4:אֶֽת־ 5:יִרְמְיָהוּ֮ 6:בַּחֲצַ֣ר 7:הַמַּטָּרָה֒ 8:וְנָתֹן֩ 9:ל֨וֹ 10:כִכַּר־ 11:לֶ֤חֶם 12:לַיּוֹם֙ 13:מִח֣וּץ 14:הָאֹפִ֔ים 15:עַד־ 16:תֹּ֥ם 17:כָּל־ 18:הַלֶּ֖חֶם 19:מִן־ 20:הָעִ֑יר 21:וַיֵּ֣שֶׁב 22:יִרְמְיָ֔הוּ 23:בַּחֲצַ֖ר 24:הַמַּטָּרָֽה׃
+EN: So#0 King Zedekiah gave orders for Jeremiah#0 to be placed in#0 the#0 courtyard#0 of#0 the#1 guard#0 and given a loaf of#1 bread#0 daily from the#2 street of#2 the#3 bakers, until all the#4 bread#1 in#1 the#5 city was gone. So#1 Jeremiah#1 remained in#2 the#6 courtyard#1 of#3 the#7 guard#1.
+g 0 = So#0 + gave orders
+g 1 = King
+g 2 = Zedekiah
+g 6 = in#0 the courtyard
+g 7 = of#0 the guard
+g 10 = a loaf
+g 11 = of#1 bread
+g 12 = daily
+g 14 = of#2 the bakers
+g 15 = until
+g 16 = was gone
+g 17 = all
+g 18 = the#4 bread
+g 21 = So#1 + remained
+g 22 = Jeremiah#1
+g 23 = in#2 the courtyard
+g 24 = of#3 the guard
+g 3 = to be placed
+g 5 = Jeremiah#0
+g 8 = and given
+g 13 = from + the#2 street
+g 19 = in#1
+g 20 = the#5 city
+s 4 = unrendered direct-object marker
+s 9 = recipient carried over from Jeremiah
+t for = supplied connective introducing the subject of the directive

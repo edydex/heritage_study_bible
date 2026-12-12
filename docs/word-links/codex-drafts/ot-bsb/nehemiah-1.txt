@@ -1,0 +1,274 @@
+# Old Testament BSB review: Nehemiah 1
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 1:1
+HE: דִּבְרֵ֥י נְחֶמְיָ֖ה בֶּן־חֲכַלְיָ֑ה וַיְהִ֤י בְחֹֽדֶשׁ־כסלו שְׁנַ֣ת עֶשְׂרִ֔ים וַאֲנִ֥י הָיִ֖יתִי בְּשׁוּשַׁ֥ן הַבִּירָֽה׃
+TOK: 0:דִּבְרֵ֥י 1:נְחֶמְיָ֖ה 2:בֶּן־ 3:חֲכַלְיָ֑ה 4:וַיְהִ֤י 5:בְחֹֽדֶשׁ־ 6:כסלו 7:שְׁנַ֣ת 8:עֶשְׂרִ֔ים 9:וַאֲנִ֥י 10:הָיִ֖יתִי 11:בְּשׁוּשַׁ֥ן 12:הַבִּירָֽה׃
+EN: These are the#0 words of#0 Nehemiah son of#1 Hacaliah:  In the#1 month of#2 Chislev, in#0 the#2 twentieth year, while I was in#1 the#3 citadel of#3 Susa,
+g 0 = the#0 words
+g 1 = of#0 Nehemiah
+g 2 = son
+g 3 = of#1 Hacaliah
+g 9 = while I
+g 10 = was
+g 5 = In the month
+g 6 = of#2 Chislev // Written כסלו; read כִּסְלֵיו.
+g 7 = in#0 + year
+g 8 = the#2 twentieth
+g 11 = in#1 + of#3 Susa
+g 12 = the#3 citadel
+s 4 = The BSB presents the temporal introduction without a separate narrative verb.
+t These are = English supplies a subject and copula to introduce the record.
+
+@ 1:2
+HE: וַיָּבֹ֨א חֲנָ֜נִי אֶחָ֧ד מֵאַחַ֛י ה֥וּא וַאֲנָשִׁ֖ים מִֽיהוּדָ֑ה וָאֶשְׁאָלֵ֞ם עַל־הַיְּהוּדִ֧ים הַפְּלֵיטָ֛ה אֲשֶֽׁר־נִשְׁאֲר֥וּ מִן־הַשֶּׁ֖בִי וְעַל־יְרוּשָׁלִָֽם׃
+TOK: 0:וַיָּבֹ֨א 1:חֲנָ֜נִי 2:אֶחָ֧ד 3:מֵאַחַ֛י 4:ה֥וּא 5:וַאֲנָשִׁ֖ים 6:מִֽיהוּדָ֑ה 7:וָאֶשְׁאָלֵ֞ם 8:עַל־ 9:הַיְּהוּדִ֧ים 10:הַפְּלֵיטָ֛ה 11:אֲשֶֽׁר־ 12:נִשְׁאֲר֥וּ 13:מִן־ 14:הַשֶּׁ֖בִי 15:וְעַל־ 16:יְרוּשָׁלִָֽם׃
+EN: Hanani, one of#0 my brothers, arrived with men from Judah. So I questioned them about#0 the#0 remnant of#1 the#1 Jews who had survived the#2 exile, and also about#1 Jerusalem.
+g 0 = arrived
+g 1 = Hanani
+g 2 = one
+g 3 = of#0 my brothers
+g 5 = with men
+g 6 = from Judah
+g 7 = So I questioned them
+g 8 = about#0
+g 9 = of#1 the Jews
+g 10 = the#0 remnant
+g 11 = who
+g 12 = had survived
+g 14 = the#2 exile
+g 15 = and also about
+g 16 = Jerusalem
+s 4 = English states Hanani by name and omits the resumptive independent pronoun.
+s 13 = The relation from the exile is expressed through survived taking a direct object in English.
+
+@ 1:3
+HE: וַיֹּאמְרוּ֮ לִי֒ הַֽנִּשְׁאָרִ֞ים אֲשֶֽׁר־נִשְׁאֲר֤וּ מִן־הַשְּׁבִי֙ שָׁ֣ם בַּמְּדִינָ֔ה בְּרָעָ֥ה גְדֹלָ֖ה וּבְחֶרְפָּ֑ה וְחוֹמַ֤ת יְרוּשָׁלִַ֙ם֙ מְפֹרָ֔צֶת וּשְׁעָרֶ֖יהָ נִצְּת֥וּ בָאֵֽשׁ׃
+TOK: 0:וַיֹּאמְרוּ֮ 1:לִי֒ 2:הַֽנִּשְׁאָרִ֞ים 3:אֲשֶֽׁר־ 4:נִשְׁאֲר֤וּ 5:מִן־ 6:הַשְּׁבִי֙ 7:שָׁ֣ם 8:בַּמְּדִינָ֔ה 9:בְּרָעָ֥ה 10:גְדֹלָ֖ה 11:וּבְחֶרְפָּ֑ה 12:וְחוֹמַ֤ת 13:יְרוּשָׁלִַ֙ם֙ 14:מְפֹרָ֔צֶת 15:וּשְׁעָרֶ֖יהָ 16:נִצְּת֥וּ 17:בָאֵֽשׁ׃
+EN: And they told me, “The#0 remnant who survived the#0 exile are#0 there in#0 the#1 province, in#1 great trouble and#0 disgrace. The#1 wall of Jerusalem is broken down, and#1 its gates are#1 burned with fire.”
+g 0 = And they told
+g 1 = me
+g 2 = The#0 remnant
+g 3 = who
+g 4 = survived
+g 6 = the#0 exile
+g 7 = there
+g 8 = in#0 the province
+g 9 = in#1 + trouble
+g 10 = great
+g 11 = and#0 disgrace
+g 12 = The#1 wall
+g 13 = of Jerusalem
+g 14 = broken down
+g 15 = and#1 its gates
+g 17 = with fire
+g 16 = are#1 burned
+s 5 = The BSB states survived with a direct object.
+t are#0 = English supplies a copula for the remnant's location.
+t is = English supplies a copula before the ruined condition of the wall.
+
+@ 1:4
+HE: וַיְהִ֞י כְּשָׁמְעִ֣י׀ אֶת־הַדְּבָרִ֣ים הָאֵ֗לֶּה יָשַׁ֙בְתִּי֙ וָֽאֶבְכֶּ֔ה וָאֶתְאַבְּלָ֖ה יָמִ֑ים וָֽאֱהִ֥י צָם֙ וּמִתְפַּלֵּ֔ל לִפְנֵ֖י אֱלֹהֵ֥י הַשָּׁמָֽיִם׃
+TOK: 0:וַיְהִ֞י 1:כְּשָׁמְעִ֣י׀ 2:אֶת־ 3:הַדְּבָרִ֣ים 4:הָאֵ֗לֶּה 5:יָשַׁ֙בְתִּי֙ 6:וָֽאֶבְכֶּ֔ה 7:וָאֶתְאַבְּלָ֖ה 8:יָמִ֑ים 9:וָֽאֱהִ֥י 10:צָם֙ 11:וּמִתְפַּלֵּ֔ל 12:לִפְנֵ֖י 13:אֱלֹהֵ֥י 14:הַשָּׁמָֽיִם׃
+EN: When I#0 heard these words, I#1 sat down and#0 wept. I#2 mourned for days, fasting and#1 praying before the God of heaven.
+g 1 = When I heard
+g 3 = words
+g 4 = these
+g 5 = I#1 sat down
+g 6 = and#0 wept
+g 7 = I#2 mourned
+g 8 = for days
+g 10 = fasting
+g 11 = and#1 praying
+g 12 = before
+g 13 = the God
+g 14 = of heaven
+s 0 = The Hebrew narrative opening is absorbed in the temporal clause.
+s 2 = Direct-object marker without independent English wording.
+s 9 = English continues the account without repeating the finite be.
+
+@ 1:5
+HE: וָאֹמַ֗ר אָֽנָּ֤א יְהוָה֙ אֱלֹהֵ֣י הַשָּׁמַ֔יִם הָאֵ֥ל הַגָּד֖וֹל וְהַנּוֹרָ֑א שֹׁמֵ֤ר הַבְּרִית֙ וָחֶ֔סֶד לְאֹהֲבָ֖יו וּלְשֹׁמְרֵ֥י מִצְוֺתָֽיו׃
+TOK: 0:וָאֹמַ֗ר 1:אָֽנָּ֤א 2:יְהוָה֙ 3:אֱלֹהֵ֣י 4:הַשָּׁמַ֔יִם 5:הָאֵ֥ל 6:הַגָּד֖וֹל 7:וְהַנּוֹרָ֑א 8:שֹׁמֵ֤ר 9:הַבְּרִית֙ 10:וָחֶ֔סֶד 11:לְאֹהֲבָ֖יו 12:וּלְשֹׁמְרֵ֥י 13:מִצְוֺתָֽיו׃
+EN: Then I said:  “O LORD, God#0 of#0 heaven, the great and#0 awesome God#1 who#0 keeps His#0 covenant of#1 loving devotion with those who#1 love Him and#1 keep His#1 commandments,
+g 0 = Then I said
+g 1 = O
+g 2 = LORD
+g 3 = God#0
+g 4 = of#0 heaven
+g 5 = God#1
+g 6 = the great
+g 7 = and#0 awesome
+g 8 = who#0 keeps
+g 9 = His#0 covenant
+g 10 = of#1 loving devotion
+g 11 = with those who love Him
+g 12 = and#1 keep
+g 13 = His#1 commandments
+
+@ 1:6
+HE: תְּהִ֣י נָ֣א אָזְנְךָֽ־קַשֶּׁ֣בֶת וְֽעֵינֶ֪יךָ פְתֻוּח֟וֹת לִשְׁמֹ֣עַ אֶל־תְּפִלַּ֣ת עַבְדְּךָ֡ אֲשֶׁ֣ר אָנֹכִי֩ מִתְפַּלֵּ֨ל לְפָנֶ֤יךָ הַיּוֹם֙ יוֹמָ֣ם וָלַ֔יְלָה עַל־בְּנֵ֥י יִשְׂרָאֵ֖ל עֲבָדֶ֑יךָ וּמִתְוַדֶּ֗ה עַל־חַטֹּ֤אות בְּנֵֽי־יִשְׂרָאֵל֙ אֲשֶׁ֣ר חָטָ֣אנוּ לָ֔ךְ וַאֲנִ֥י וּבֵית־אָבִ֖י חָטָֽאנוּ׃
+TOK: 0:תְּהִ֣י 1:נָ֣א 2:אָזְנְךָֽ־ 3:קַשֶּׁ֣בֶת 4:וְֽעֵינֶ֪יךָ 5:פְתֻוּח֟וֹת 6:לִשְׁמֹ֣עַ 7:אֶל־ 8:תְּפִלַּ֣ת 9:עַבְדְּךָ֡ 10:אֲשֶׁ֣ר 11:אָנֹכִי֩ 12:מִתְפַּלֵּ֨ל 13:לְפָנֶ֤יךָ 14:הַיּוֹם֙ 15:יוֹמָ֣ם 16:וָלַ֔יְלָה 17:עַל־ 18:בְּנֵ֥י 19:יִשְׂרָאֵ֖ל 20:עֲבָדֶ֑יךָ 21:וּמִתְוַדֶּ֗ה 22:עַל־ 23:חַטֹּ֤אות 24:בְּנֵֽי־ 25:יִשְׂרָאֵל֙ 26:אֲשֶׁ֣ר 27:חָטָ֣אנוּ 28:לָ֔ךְ 29:וַאֲנִ֥י 30:וּבֵית־ 31:אָבִ֖י 32:חָטָֽאנוּ׃
+EN: let Your#0 eyes be open and#0 Your#1 ears attentive to hear the#0 prayer that#0 I#0, Your#2 servant, now pray before You#0 day and#1 night for Your#3 servants, the#1 Israelites#0.  I#1 confess the#2 sins that#1 we Israelites#1 have#0 committed against You#1. Both I#2 and#2 my father’s house have#1 sinned.
+g 3 = attentive
+g 5 = open
+g 6 = to hear
+g 8 = the#0 prayer
+g 9 = Your#2 servant
+g 10 = that#0
+g 11 = I#0
+g 12 = pray
+g 13 = before You
+g 14 = now
+g 15 = day
+g 16 = and#1 night
+g 17 = for
+g 20 = Your#3 servants
+g 21 = I#1 confess
+g 23 = the#2 sins
+g 26 = that#1
+g 28 = against You
+g 30 = and#2 + house
+g 31 = my father’s
+g 32 = have#1 sinned
+g 0 = let + be
+g 2 = Your#1 ears
+g 4 = Your#0 eyes
+g 18 19 = the#1 Israelites
+g 24 25 = Israelites#1
+g 27 = we + have#0 committed
+g 29 = I#2
+s 1 = The force of the plea is expressed by the English let.
+s 7 = English hear takes a direct object without this preposition.
+s 22 = English confess takes a direct object without this preposition.
+t and#0 = English coordinates the ear after mentioning the eyes first.
+t Both = English emphasizes the inclusion of the speaker and his family.
+
+@ 1:7
+HE: חֲבֹ֖ל חָבַ֣לְנוּ לָ֑ךְ וְלֹא־שָׁמַ֣רְנוּ אֶת־הַמִּצְוֺ֗ת וְאֶת־הַֽחֻקִּים֙ וְאֶת־הַמִּשְׁפָּטִ֔ים אֲשֶׁ֥ר צִוִּ֖יתָ אֶת־מֹשֶׁ֥ה עַבְדֶּֽךָ׃
+TOK: 0:חֲבֹ֖ל 1:חָבַ֣לְנוּ 2:לָ֑ךְ 3:וְלֹא־ 4:שָׁמַ֣רְנוּ 5:אֶת־ 6:הַמִּצְוֺ֗ת 7:וְאֶת־ 8:הַֽחֻקִּים֙ 9:וְאֶת־ 10:הַמִּשְׁפָּטִ֔ים 11:אֲשֶׁ֥ר 12:צִוִּ֖יתָ 13:אֶת־ 14:מֹשֶׁ֥ה 15:עַבְדֶּֽךָ׃
+EN: We have#0 behaved corruptly against You#0 and#0 have#1 not kept the commandments, statutes, and#1 ordinances that You#1 gave Your servant Moses.
+g 0 1 = We have behaved corruptly
+g 2 = against You
+g 6 = the commandments
+g 8 = statutes
+g 9 = and#1
+g 10 = ordinances
+g 11 = that
+g 12 = You#1 gave
+g 14 = Moses
+g 15 = Your servant
+g 3 4 = and#0 have not kept
+s 5 13 = Direct-object markers without independent English wording.
+s 7 = The BSB lists the statutes by comma without repeating the Hebrew coordinator.
+
+@ 1:8
+HE: זְכָר־נָא֙ אֶת־הַדָּבָ֔ר אֲשֶׁ֥ר צִוִּ֛יתָ אֶת־מֹשֶׁ֥ה עַבְדְּךָ֖ לֵאמֹ֑ר אַתֶּ֣ם תִּמְעָ֔לוּ אֲנִ֕י אָפִ֥יץ אֶתְכֶ֖ם בָּעַמִּֽים׃
+TOK: 0:זְכָר־ 1:נָא֙ 2:אֶת־ 3:הַדָּבָ֔ר 4:אֲשֶׁ֥ר 5:צִוִּ֛יתָ 6:אֶת־ 7:מֹשֶׁ֥ה 8:עַבְדְּךָ֖ 9:לֵאמֹ֑ר 10:אַתֶּ֣ם 11:תִּמְעָ֔לוּ 12:אֲנִ֕י 13:אָפִ֥יץ 14:אֶתְכֶ֖ם 15:בָּעַמִּֽים׃
+EN: Remember, I#0 pray, the#0 word that You#0 commanded Your servant Moses when You#1 said, ‘If you#0 are unfaithful, I#1 will scatter you#1 among the#1 nations,
+g 0 = Remember
+g 1 = I#0 pray
+g 3 = the#0 word
+g 4 = that
+g 5 = You#0 commanded
+g 7 = Moses
+g 8 = Your servant
+g 9 = when You said
+g 11 = are unfaithful
+g 12 = I#1
+g 13 = will scatter
+g 14 = you#1
+g 15 = among the nations
+g 10 = you#0
+s 2 6 = Direct-object markers without independent English wording.
+t If = English explicitly introduces the condition.
+
+@ 1:9
+HE: וְשַׁבְתֶּ֣ם אֵלַ֔י וּשְׁמַרְתֶּם֙ מִצְוֺתַ֔י וַעֲשִׂיתֶ֖ם אֹתָ֑ם אִם־יִהְיֶ֨ה נִֽדַּחֲכֶ֜ם בִּקְצֵ֤ה הַשָּׁמַ֙יִם֙ מִשָּׁ֣ם אֲקַבְּצֵ֔ם והבואתים אֶל־הַמָּק֔וֹם אֲשֶׁ֣ר בָּחַ֔רְתִּי לְשַׁכֵּ֥ן אֶת־שְׁמִ֖י שָֽׁם׃
+TOK: 0:וְשַׁבְתֶּ֣ם 1:אֵלַ֔י 2:וּשְׁמַרְתֶּם֙ 3:מִצְוֺתַ֔י 4:וַעֲשִׂיתֶ֖ם 5:אֹתָ֑ם 6:אִם־ 7:יִהְיֶ֨ה 8:נִֽדַּחֲכֶ֜ם 9:בִּקְצֵ֤ה 10:הַשָּׁמַ֙יִם֙ 11:מִשָּׁ֣ם 12:אֲקַבְּצֵ֔ם 13:והבואתים 14:אֶל־ 15:הַמָּק֔וֹם 16:אֲשֶׁ֣ר 17:בָּחַ֔רְתִּי 18:לְשַׁכֵּ֥ן 19:אֶת־ 20:שְׁמִ֖י 21:שָֽׁם׃
+EN: but if#0 you return to#0 Me and#0 keep and#1 practice My#0 commandments, then even if#1 your exiles have#0 been banished to#1 the#0 farthest horizon, I#0 will gather them#0 from there and#2 bring them#1 to#2 the#1 place I#1 have#1 chosen as a dwelling for My#1 Name.’
+g 0 = but + you return
+g 1 = to#0 Me
+g 2 = and#0 keep
+g 3 = My#0 commandments
+g 4 = and#1 practice
+g 7 = have#0 been
+g 10 = horizon
+g 11 = from there
+g 12 = I#0 will gather them
+g 14 = to#2
+g 15 = the#1 place
+g 17 = I#1 have chosen
+g 20 = My#1 Name
+g 6 = even if
+g 8 = your exiles + banished
+g 9 = to#1 the farthest
+g 13 = and#2 bring them // Written והבואתים; read וַהֲבִיאוֹתִים.
+g 18 = as a dwelling for
+s 5 = English states the object of keeping and practicing once, after both verbs.
+s 16 = English omits the relative particle before I have chosen.
+s 19 = Direct-object marker without independent English wording.
+s 21 = The place of dwelling is already explicit in the English.
+t if#0 = English makes the initial condition explicit.
+t then = English states the relation between the foregoing condition and the promise.
+
+@ 1:10
+HE: וְהֵ֥ם עֲבָדֶ֖יךָ וְעַמֶּ֑ךָ אֲשֶׁ֤ר פָּדִ֙יתָ֙ בְּכֹחֲךָ֣ הַגָּד֔וֹל וּבְיָדְךָ֖ הַחֲזָקָֽה׃
+TOK: 0:וְהֵ֥ם 1:עֲבָדֶ֖יךָ 2:וְעַמֶּ֑ךָ 3:אֲשֶׁ֤ר 4:פָּדִ֙יתָ֙ 5:בְּכֹחֲךָ֣ 6:הַגָּד֔וֹל 7:וּבְיָדְךָ֖ 8:הַחֲזָקָֽה׃
+EN: They are Your#0 servants and#0 Your#1 people. You redeemed them by Your#2 great power and#1 mighty hand.
+g 0 = They
+g 1 = Your#0 servants
+g 2 = and#0 Your people
+g 3 = them
+g 4 = You redeemed
+g 5 = by Your + power
+g 6 = great
+g 7 = and#1 + hand
+g 8 = mighty
+t are = English supplies a copula in the statement of identity.
+
+@ 1:11
+HE: אָנָּ֣א אֲדֹנָ֗י תְּהִ֣י נָ֣א אָזְנְךָֽ־קַ֠שֶּׁבֶת אֶל־תְּפִלַּ֨ת עַבְדְּךָ֜ וְאֶל־תְּפִלַּ֣ת עֲבָדֶ֗יךָ הַֽחֲפֵצִים֙ לְיִרְאָ֣ה אֶת־שְׁמֶ֔ךָ וְהַצְלִֽיחָה־נָּ֤א לְעַבְדְּךָ֙ הַיּ֔וֹם וּתְנֵ֣הוּ לְרַחֲמִ֔ים לִפְנֵ֖י הָאִ֣ישׁ הַזֶּ֑ה וַאֲנִ֛י הָיִ֥יתִי מַשְׁקֶ֖ה לַמֶּֽלֶךְ׃
+TOK: 0:אָנָּ֣א 1:אֲדֹנָ֗י 2:תְּהִ֣י 3:נָ֣א 4:אָזְנְךָֽ־ 5:קַ֠שֶּׁבֶת 6:אֶל־ 7:תְּפִלַּ֨ת 8:עַבְדְּךָ֜ 9:וְאֶל־ 10:תְּפִלַּ֣ת 11:עֲבָדֶ֗יךָ 12:הַֽחֲפֵצִים֙ 13:לְיִרְאָ֣ה 14:אֶת־ 15:שְׁמֶ֔ךָ 16:וְהַצְלִֽיחָה־ 17:נָּ֤א 18:לְעַבְדְּךָ֙ 19:הַיּ֔וֹם 20:וּתְנֵ֣הוּ 21:לְרַחֲמִ֔ים 22:לִפְנֵ֖י 23:הָאִ֣ישׁ 24:הַזֶּ֑ה 25:וַאֲנִ֛י 26:הָיִ֥יתִי 27:מַשְׁקֶ֖ה 28:לַמֶּֽלֶךְ׃
+EN: O Lord, may Your#0 ear be attentive to#0 my prayer and#0 to#1 the#0 prayers of#0 Your#1 servants who delight to#2 revere Your#2 name. Give Your#3 servant success this#0 day, I#0 pray, and#1 grant him mercy in the#1 sight of#1 this#1 man.”  (At that time I#1 was the#2 cupbearer to#3 the#3 king.)
+g 1 = O Lord
+g 5 = attentive
+g 6 = to#0
+g 7 = prayer
+g 9 = and#0 to
+g 10 = the#0 prayers
+g 11 = of#0 Your servants
+g 12 = who delight
+g 13 = to#2 revere
+g 15 = Your#2 name
+g 17 = I#0 pray
+g 19 = this#0 day
+g 20 = and#1 grant him
+g 21 = mercy
+g 23 = man
+g 25 = At that time I
+g 26 = was
+g 27 = the#2 cupbearer
+g 28 = to#3 the king
+g 2 = may + be
+g 4 = Your#0 ear
+g 8 = my // The BSB uses the speaker's possessive for the prayer of Your servant.
+g 16 = Give + success
+g 18 = Your#3 servant
+g 22 = in the sight of
+g 24 = this#1
+s 0 = The plea is expressed through the form of address and its following wish.
+s 3 = English represents the entreaty with the optative phrase.
+s 14 = Direct-object marker without independent English wording.

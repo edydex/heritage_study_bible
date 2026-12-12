@@ -1,0 +1,726 @@
+# Old Testament BSB review: Numbers 15
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 15:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = Quotation formula is implicit after “said.”
+
+@ 15:2
+HE: דַּבֵּר֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל וְאָמַרְתָּ֖ אֲלֵהֶ֑ם כִּ֣י תָבֹ֗אוּ אֶל־אֶ֙רֶץ֙ מוֹשְׁבֹ֣תֵיכֶ֔ם אֲשֶׁ֥ר אֲנִ֖י נֹתֵ֥ן לָכֶֽם׃
+TOK: 0:דַּבֵּר֙ 1:אֶל־ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:וְאָמַרְתָּ֖ 5:אֲלֵהֶ֑ם 6:כִּ֣י 7:תָבֹ֗אוּ 8:אֶל־ 9:אֶ֙רֶץ֙ 10:מוֹשְׁבֹ֣תֵיכֶ֔ם 11:אֲשֶׁ֥ר 12:אֲנִ֖י 13:נֹתֵ֥ן 14:לָכֶֽם׃
+EN: “Speak to the#0 Israelites and tell them: After you#0 enter the#1 land that I am giving you#1 as a home
+g 0 = Speak
+g 1 = to
+g 2 3 = the#0 Israelites
+g 4 = and tell
+g 5 = them
+g 6 = After
+g 7 = you#0 enter
+s 8 = English “enter” treats the destination as a direct object.
+g 9 = the#1 land
+g 10 = as a home
+g 11 = that
+g 12 = I
+g 13 = am giving
+g 14 = you#1
+
+@ 15:3
+HE: וַעֲשִׂיתֶ֨ם אִשֶּׁ֤ה לַֽיהוָה֙ עֹלָ֣ה אוֹ־זֶ֔בַח לְפַלֵּא־נֶ֙דֶר֙ א֣וֹ בִנְדָבָ֔ה א֖וֹ בְּמֹעֲדֵיכֶ֑ם לַעֲשׂ֞וֹת רֵ֤יחַ נִיחֹ֙חַ֙ לַֽיהוָ֔ה מִן־הַבָּקָ֖ר א֥וֹ מִן־הַצֹּֽאן׃
+TOK: 0:וַעֲשִׂיתֶ֨ם 1:אִשֶּׁ֤ה 2:לַֽיהוָה֙ 3:עֹלָ֣ה 4:אוֹ־ 5:זֶ֔בַח 6:לְפַלֵּא־ 7:נֶ֙דֶר֙ 8:א֣וֹ 9:בִנְדָבָ֔ה 10:א֖וֹ 11:בְּמֹעֲדֵיכֶ֑ם 12:לַעֲשׂ֞וֹת 13:רֵ֤יחַ 14:נִיחֹ֙חַ֙ 15:לַֽיהוָ֔ה 16:מִן־ 17:הַבָּקָ֖ר 18:א֥וֹ 19:מִן־ 20:הַצֹּֽאן׃
+EN: and you present an offering#0 made by fire to#0 the#0 LORD#0 from the#1 herd or#0 flock to#1 produce a#0 pleasing aroma to#2 the#2 LORD#1—either a#1 burnt offering#1 or#1 a#2 sacrifice, for a#3 special vow or#2 freewill offering#2 or#3 appointed feast—
+g 0 = and you present
+g 1 = an offering made by fire
+g 2 = to#0 the LORD
+g 3 = a#1 burnt offering
+g 4 = or#1
+g 5 = a#2 sacrifice
+g 6 = for + special
+g 7 = a#3 + vow
+g 8 = or#2
+g 9 = freewill offering
+g 10 = or#3
+g 11 = appointed feast
+g 12 = to#1 produce
+g 13 = a#0 + aroma
+g 14 = pleasing
+g 15 = to#2 the LORD
+g 16 = from
+g 17 = the#1 herd
+g 18 = or#0
+s 19 = The first “from” covers the alternatives in the coordinated phrase.
+g 20 = flock
+t either = English makes the first member of the alternatives explicit.
+
+@ 15:4
+HE: וְהִקְרִ֛יב הַמַּקְרִ֥יב קָרְבָּנ֖וֹ לַֽיהוָ֑ה מִנְחָה֙ סֹ֣לֶת עִשָּׂר֔וֹן בָּל֕וּל בִּרְבִעִ֥ית הַהִ֖ין שָֽׁמֶן׃
+TOK: 0:וְהִקְרִ֛יב 1:הַמַּקְרִ֥יב 2:קָרְבָּנ֖וֹ 3:לַֽיהוָ֑ה 4:מִנְחָה֙ 5:סֹ֣לֶת 6:עִשָּׂר֔וֹן 7:בָּל֕וּל 8:בִּרְבִעִ֥ית 9:הַהִ֖ין 10:שָֽׁמֶן׃
+EN: then the#0 one presenting his offering#0 to the#1 LORD shall also present a#0 grain offering#1 of#0 a#1 tenth of#1 an ephah of#2 fine flour mixed with a#2 quarter hin of#3 olive oil.
+g 0 = then + shall also present
+g 1 = the#0 one presenting
+g 2 = his offering
+g 3 = to the LORD
+g 4 = a#0 grain offering
+g 5 = of#2 fine flour
+g 6 = of#0 a tenth of an ephah
+g 7 = mixed
+g 8 = with a quarter
+g 9 = hin
+g 10 = of#3 olive oil
+
+@ 15:5
+HE: וְיַ֤יִן לַנֶּ֙סֶךְ֙ רְבִיעִ֣ית הַהִ֔ין תַּעֲשֶׂ֥ה עַל־הָעֹלָ֖ה א֣וֹ לַזָּ֑בַח לַכֶּ֖בֶשׂ הָאֶחָֽד׃
+TOK: 0:וְיַ֤יִן 1:לַנֶּ֙סֶךְ֙ 2:רְבִיעִ֣ית 3:הַהִ֔ין 4:תַּעֲשֶׂ֥ה 5:עַל־ 6:הָעֹלָ֖ה 7:א֣וֹ 8:לַזָּ֑בַח 9:לַכֶּ֖בֶשׂ 10:הָאֶחָֽד׃
+EN: With the burnt offering#0 or sacrifice of#0 each lamb, you are to prepare a#0 quarter hin of#1 wine as a#1 drink offering#1.
+g 0 = of#1 wine
+g 1 = as a drink offering
+g 2 = a#0 quarter
+g 3 = hin
+g 4 = you are to prepare
+g 5 = With
+g 6 = the burnt offering
+g 7 = or
+g 8 = sacrifice
+g 9 = of#0 + lamb
+g 10 = each
+
+@ 15:6
+HE: א֤וֹ לָאַ֙יִל֙ תַּעֲשֶׂ֣ה מִנְחָ֔ה סֹ֖לֶת שְׁנֵ֣י עֶשְׂרֹנִ֑ים בְּלוּלָ֥ה בַשֶּׁ֖מֶן שְׁלִשִׁ֥ית הַהִֽין׃
+TOK: 0:א֤וֹ 1:לָאַ֙יִל֙ 2:תַּעֲשֶׂ֣ה 3:מִנְחָ֔ה 4:סֹ֖לֶת 5:שְׁנֵ֣י 6:עֶשְׂרֹנִ֑ים 7:בְּלוּלָ֥ה 8:בַשֶּׁ֖מֶן 9:שְׁלִשִׁ֥ית 10:הַהִֽין׃
+EN: With a#0 ram you are to prepare a#1 grain offering of#0 two-tenths of#1 an ephah of#2 fine flour mixed with a#2 third of#3 a#3 hin of#4 olive oil,
+s 0 = First “or” is implicit in the new sentence.
+g 1 = With a ram
+g 2 = you are to prepare
+g 3 = a#1 grain offering
+g 4 = of#2 fine flour
+g 5 = of#0 two
+g 6 = tenths of an ephah // The Hebrew measure word denotes tenths of an ephah.
+g 7 = mixed
+g 8 = with + of#4 olive oil
+g 9 = a#2 third
+g 10 = of#3 a hin
+
+@ 15:7
+HE: וְיַ֥יִן לַנֶּ֖סֶךְ שְׁלִשִׁ֣ית הַהִ֑ין תַּקְרִ֥יב רֵֽיחַ־נִיחֹ֖חַ לַיהוָֽה׃
+TOK: 0:וְיַ֥יִן 1:לַנֶּ֖סֶךְ 2:שְׁלִשִׁ֣ית 3:הַהִ֑ין 4:תַּקְרִ֥יב 5:רֵֽיחַ־ 6:נִיחֹ֖חַ 7:לַיהוָֽה׃
+EN: and a#0 third of#0 a#1 hin of#1 wine as a#2 drink offering, a#3 pleasing aroma to the LORD.
+g 0 = and + of#1 wine
+g 1 = as a drink offering
+g 2 = a#0 third
+g 3 = of#0 a hin
+s 4 = Presentation is implicit in the preceding shared offering instruction.
+g 5 = a#3 + aroma
+g 6 = pleasing
+g 7 = to the LORD
+
+@ 15:8
+HE: וְכִֽי־תַעֲשֶׂ֥ה בֶן־בָּקָ֖ר עֹלָ֣ה אוֹ־זָ֑בַח לְפַלֵּא־נֶ֥דֶר אֽוֹ־שְׁלָמִ֖ים לַֽיהוָֽה׃
+TOK: 0:וְכִֽי־ 1:תַעֲשֶׂ֥ה 2:בֶן־ 3:בָּקָ֖ר 4:עֹלָ֣ה 5:אוֹ־ 6:זָ֑בַח 7:לְפַלֵּא־ 8:נֶ֥דֶר 9:אֽוֹ־ 10:שְׁלָמִ֖ים 11:לַֽיהוָֽה׃
+EN: When you prepare a#0 young bull as#0 a#1 burnt offering#0 or#0 sacrifice to#0 fulfill a#2 vow or#1 as#1 a#3 peace offering#1 to#1 the LORD,
+g 0 = When
+g 1 = you prepare
+g 2 = a#0 young
+g 3 = bull
+g 4 = as#0 a burnt offering
+g 5 = or#0
+g 6 = sacrifice
+g 7 = to#0 fulfill
+g 8 = a#2 vow
+g 9 = or#1
+g 10 = as#1 a peace offering
+g 11 = to#1 the LORD
+
+@ 15:9
+HE: וְהִקְרִ֤יב עַל־בֶּן־הַבָּקָר֙ מִנְחָ֔ה סֹ֖לֶת שְׁלֹשָׁ֣ה עֶשְׂרֹנִ֑ים בָּל֥וּל בַּשֶּׁ֖מֶן חֲצִ֥י הַהִֽין׃
+TOK: 0:וְהִקְרִ֤יב 1:עַל־ 2:בֶּן־ 3:הַבָּקָר֙ 4:מִנְחָ֔ה 5:סֹ֖לֶת 6:שְׁלֹשָׁ֣ה 7:עֶשְׂרֹנִ֑ים 8:בָּל֥וּל 9:בַּשֶּׁ֖מֶן 10:חֲצִ֥י 11:הַהִֽין׃
+EN: present with#0 the bull a#0 grain offering of#0 three-tenths of#1 an ephah of#2 fine flour mixed with#1 half a#1 hin of#3 olive oil.
+g 0 = present
+g 1 = with#0
+g 2 3 = the bull
+g 4 = a#0 grain offering
+g 5 = of#2 fine flour
+g 6 = of#0 three
+g 7 = tenths of an ephah // The Hebrew measure word denotes tenths of an ephah.
+g 8 = mixed
+g 9 = with#1 + of#3 olive oil
+g 10 = half
+g 11 = a#1 hin
+
+@ 15:10
+HE: וְיַ֛יִן תַּקְרִ֥יב לַנֶּ֖סֶךְ חֲצִ֣י הַהִ֑ין אִשֵּׁ֥ה רֵֽיחַ־נִיחֹ֖חַ לַיהוָֽה׃
+TOK: 0:וְיַ֛יִן 1:תַּקְרִ֥יב 2:לַנֶּ֖סֶךְ 3:חֲצִ֣י 4:הַהִ֑ין 5:אִשֵּׁ֥ה 6:רֵֽיחַ־ 7:נִיחֹ֖חַ 8:לַיהוָֽה׃
+EN: Also present half a#0 hin of wine as a#1 drink offering#0. It is an offering#1 made by fire, a#2 pleasing aroma to the LORD.
+g 0 = Also + of wine
+g 1 = present
+g 2 = as a drink offering
+g 3 = half
+g 4 = a#0 hin
+g 5 = an offering made by fire
+g 6 = a#2 + aroma
+g 7 = pleasing
+g 8 = to the LORD
+t It is = Subject and copula supplied in the rephrased apposition.
+
+@ 15:11
+HE: כָּ֣כָה יֵעָשֶׂ֗ה לַשּׁוֹר֙ הָֽאֶחָ֔ד א֖וֹ לָאַ֣יִל הָאֶחָ֑ד אֽוֹ־לַשֶּׂ֥ה בַכְּבָשִׂ֖ים א֥וֹ בָעִזִּֽים׃
+TOK: 0:כָּ֣כָה 1:יֵעָשֶׂ֗ה 2:לַשּׁוֹר֙ 3:הָֽאֶחָ֔ד 4:א֖וֹ 5:לָאַ֣יִל 6:הָאֶחָ֑ד 7:אֽוֹ־ 8:לַשֶּׂ֥ה 9:בַכְּבָשִׂ֖ים 10:א֥וֹ 11:בָעִזִּֽים׃
+EN: This is to be done for each bull, ram, lamb, or goat.
+g 0 = This
+g 1 = is to be done
+g 2 = for + bull
+g 3 = each
+s 4 = First alternative is expressed by English list punctuation.
+g 5 = ram
+s 6 = The first “each” applies to the whole list.
+s 7 = Alternative is expressed by punctuation.
+g 8 9 = lamb // The more specific species is identified by the sheep qualifier.
+g 10 = or
+g 11 = goat
+
+@ 15:12
+HE: כַּמִּסְפָּ֖ר אֲשֶׁ֣ר תַּעֲשׂ֑וּ כָּ֛כָה תַּעֲשׂ֥וּ לָאֶחָ֖ד כְּמִסְפָּרָֽם׃
+TOK: 0:כַּמִּסְפָּ֖ר 1:אֲשֶׁ֣ר 2:תַּעֲשׂ֑וּ 3:כָּ֛כָה 4:תַּעֲשׂ֥וּ 5:לָאֶחָ֖ד 6:כְּמִסְפָּרָֽם׃
+EN: This is how#0 you must prepare each one, no matter how#1 many.
+g 0 1 2 = no matter how many
+g 3 = This is how
+g 4 = you must prepare
+g 5 = each one
+s 6 = The number relation is already expressed once in the English.
+
+@ 15:13
+HE: כָּל־הָאֶזְרָ֥ח יַעֲשֶׂה־כָּ֖כָה אֶת־אֵ֑לֶּה לְהַקְרִ֛יב אִשֵּׁ֥ה רֵֽיחַ־נִיחֹ֖חַ לַֽיהוָֽה׃
+TOK: 0:כָּל־ 1:הָאֶזְרָ֥ח 2:יַעֲשֶׂה־ 3:כָּ֖כָה 4:אֶת־ 5:אֵ֑לֶּה 6:לְהַקְרִ֛יב 7:אִשֵּׁ֥ה 8:רֵֽיחַ־ 9:נִיחֹ֖חַ 10:לַֽיהוָֽה׃
+EN: Everyone who is native-born shall prepare these things in this way when he presents an offering made by fire as a pleasing aroma to the LORD.
+g 0 = Everyone
+g 1 = native-born
+g 2 = shall prepare
+g 3 = in this way
+s 4 = Direct-object marker has no English word.
+g 5 = these things
+g 6 = when he presents
+g 7 = an offering made by fire
+g 8 = as a + aroma
+g 9 = pleasing
+g 10 = to the LORD
+t who is = English supplies the relative and copula with the native-born designation.
+
+@ 15:14
+HE: וְכִֽי־יָגוּר֩ אִתְּכֶ֨ם גֵּ֜ר א֤וֹ אֲשֶֽׁר־בְּתֽוֹכְכֶם֙ לְדֹרֹ֣תֵיכֶ֔ם וְעָשָׂ֛ה אִשֵּׁ֥ה רֵֽיחַ־נִיחֹ֖חַ לַיהוָ֑ה כַּאֲשֶׁ֥ר תַּעֲשׂ֖וּ כֵּ֥ן יַעֲשֶֽׂה׃
+TOK: 0:וְכִֽי־ 1:יָגוּר֩ 2:אִתְּכֶ֨ם 3:גֵּ֜ר 4:א֤וֹ 5:אֲשֶֽׁר־ 6:בְּתֽוֹכְכֶם֙ 7:לְדֹרֹ֣תֵיכֶ֔ם 8:וְעָשָׂ֛ה 9:אִשֵּׁ֥ה 10:רֵֽיחַ־ 11:נִיחֹ֖חַ 12:לַיהוָ֑ה 13:כַּאֲשֶׁ֥ר 14:תַּעֲשׂ֖וּ 15:כֵּ֥ן 16:יַעֲשֶֽׂה׃
+EN: And for the#0 generations to#0 come, if a#0 foreigner residing with you#0 or someone else among you#1 wants to#1 prepare an offering made by fire as#0 a#1 pleasing aroma to#2 the#1 LORD, he is to#3 do#0 exactly as#1 you#2 do#1.
+g 0 = And + if
+g 1 = residing
+g 2 = with you
+g 3 = a#0 foreigner
+g 4 = or
+g 5 = someone else
+g 6 = among you
+g 7 = for the generations to come
+g 8 = wants to prepare
+g 9 = an offering made by fire
+g 10 = as#0 a + aroma
+g 11 = pleasing
+g 12 = to#2 the LORD
+g 13 = as#1
+g 14 = you#2 do
+g 15 = exactly
+g 16 = he is to do
+
+@ 15:15
+HE: הַקָּהָ֕ל חֻקָּ֥ה אַחַ֛ת לָכֶ֖ם וְלַגֵּ֣ר הַגָּ֑ר חֻקַּ֤ת עוֹלָם֙ לְדֹרֹ֣תֵיכֶ֔ם כָּכֶ֛ם כַּגֵּ֥ר יִהְיֶ֖ה לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:הַקָּהָ֕ל 1:חֻקָּ֥ה 2:אַחַ֛ת 3:לָכֶ֖ם 4:וְלַגֵּ֣ר 5:הַגָּ֑ר 6:חֻקַּ֤ת 7:עוֹלָם֙ 8:לְדֹרֹ֣תֵיכֶ֔ם 9:כָּכֶ֛ם 10:כַּגֵּ֥ר 11:יִהְיֶ֖ה 12:לִפְנֵ֥י 13:יְהוָֽה׃
+EN: The assembly is#0 to#0 have the#0 same#0 statute#0 both for#0 you and#0 for#1 the#1 foreign resident; it is#1 a permanent statute#1 for#2 the#2 generations to#1 come. You and#1 the#3 foreigner shall be the#4 same#1 before the#5 LORD.
+g 0 = The assembly
+g 1 = statute#0
+g 2 = the#0 same
+g 3 = for#0 you
+g 4 = and#0 for the foreign
+g 5 = resident
+g 6 = a + statute#1
+g 7 = permanent
+g 8 = for#2 the generations to come
+g 9 = You + the#4 same
+g 10 = and#1 the foreigner
+g 11 = shall be
+g 12 = before
+g 13 = the#5 LORD
+t it is = Subject and copula supplied in the second statute clause.
+t is#0 to have = English supplies a predicate for the assembly.
+t both = English emphasizes the coordinated beneficiaries.
+
+@ 15:16
+HE: תּוֹרָ֥ה אַחַ֛ת וּמִשְׁפָּ֥ט אֶחָ֖ד יִהְיֶ֣ה לָכֶ֑ם וְלַגֵּ֖ר הַגָּ֥ר אִתְּכֶֽם׃
+TOK: 0:תּוֹרָ֥ה 1:אַחַ֛ת 2:וּמִשְׁפָּ֥ט 3:אֶחָ֖ד 4:יִהְיֶ֣ה 5:לָכֶ֑ם 6:וְלַגֵּ֖ר 7:הַגָּ֥ר 8:אִתְּכֶֽם׃
+EN: The same#0 law and#0 the#0 same#1 ordinance will apply both to#0 you#0 and#1 to#1 the#1 foreigner residing with you#1.”
+g 0 = law
+g 1 = The same
+g 2 = and#0 + ordinance
+g 3 = the#0 same
+g 4 = will apply
+g 5 = to#0 you
+g 6 = and#1 to the foreigner
+g 7 = residing
+g 8 = with you
+t both = English emphasizes the coordinated beneficiaries.
+
+@ 15:17
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = Quotation formula is implicit after “said.”
+
+@ 15:18
+HE: דַּבֵּר֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל וְאָמַרְתָּ֖ אֲלֵהֶ֑ם בְּבֹֽאֲכֶם֙ אֶל־הָאָ֔רֶץ אֲשֶׁ֥ר אֲנִ֛י מֵבִ֥יא אֶתְכֶ֖ם שָֽׁמָּה׃
+TOK: 0:דַּבֵּר֙ 1:אֶל־ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:וְאָמַרְתָּ֖ 5:אֲלֵהֶ֑ם 6:בְּבֹֽאֲכֶם֙ 7:אֶל־ 8:הָאָ֔רֶץ 9:אֲשֶׁ֥ר 10:אֲנִ֛י 11:מֵבִ֥יא 12:אֶתְכֶ֖ם 13:שָֽׁמָּה׃
+EN: “Speak to#0 the#0 Israelites and tell them: When you#0 enter the#1 land to#1 which I am bringing you#1
+g 0 = Speak
+g 1 = to#0
+g 2 3 = the#0 Israelites
+g 4 = and tell
+g 5 = them
+g 6 = When you enter
+s 7 = English “enter” treats its destination as a direct object.
+g 8 = the#1 land
+g 9 = which
+g 10 = I
+g 11 = am bringing
+g 12 = you#1
+g 13 = to#1 // The directional adverb is rendered by a preposition in the relative.
+
+@ 15:19
+HE: וְהָיָ֕ה בַּאֲכָלְכֶ֖ם מִלֶּ֣חֶם הָאָ֑רֶץ תָּרִ֥ימוּ תְרוּמָ֖ה לַיהוָֽה׃
+TOK: 0:וְהָיָ֕ה 1:בַּאֲכָלְכֶ֖ם 2:מִלֶּ֣חֶם 3:הָאָ֑רֶץ 4:תָּרִ֥ימוּ 5:תְרוּמָ֖ה 6:לַיהוָֽה׃
+EN: and you#0 eat the#0 food of the#1 land, you#1 shall lift up an offering to the#2 LORD.
+g 0 = and
+g 1 = you#0 eat
+g 2 = the#0 food
+g 3 = of the land
+g 4 = you#1 shall lift up
+g 5 = an offering
+g 6 = to the LORD
+
+@ 15:20
+HE: רֵאשִׁית֙ עֲרִסֹ֣תֵכֶ֔ם חַלָּ֖ה תָּרִ֣ימוּ תְרוּמָ֑ה כִּתְרוּמַ֣ת גֹּ֔רֶן כֵּ֖ן תָּרִ֥ימוּ אֹתָֽהּ׃
+TOK: 0:רֵאשִׁית֙ 1:עֲרִסֹ֣תֵכֶ֔ם 2:חַלָּ֖ה 3:תָּרִ֣ימוּ 4:תְרוּמָ֑ה 5:כִּתְרוּמַ֣ת 6:גֹּ֔רֶן 7:כֵּ֖ן 8:תָּרִ֥ימוּ 9:אֹתָֽהּ׃
+EN: From the#0 first of your dough, you are to lift up a#0 cake as a#1 contribution; offer it just like an offering from the#1 threshing floor.
+g 0 = From the first
+g 1 = of your dough
+g 2 = a#0 cake
+g 3 = you are to lift up
+g 4 = as a contribution
+g 5 = just like an offering
+g 6 = from the threshing floor
+s 7 = Correlative “thus” is implicit in the comparison.
+g 8 = offer
+g 9 = it
+
+@ 15:21
+HE: מֵרֵאשִׁית֙ עֲרִסֹ֣תֵיכֶ֔ם תִּתְּנ֥וּ לַיהוָ֖ה תְּרוּמָ֑ה לְדֹרֹ֖תֵיכֶֽם׃
+TOK: 0:מֵרֵאשִׁית֙ 1:עֲרִסֹ֣תֵיכֶ֔ם 2:תִּתְּנ֥וּ 3:לַיהוָ֖ה 4:תְּרוּמָ֑ה 5:לְדֹרֹ֖תֵיכֶֽם׃
+EN: Throughout your#0 generations, you are to give the#0 LORD an offering from the#1 first of your#1 dough.
+g 0 = from the first
+g 1 = of your dough
+g 2 = you are to give
+g 3 = the#0 LORD
+g 4 = an offering
+g 5 = Throughout your generations
+
+@ 15:22
+HE: וְכִ֣י תִשְׁגּ֔וּ וְלֹ֣א תַעֲשׂ֔וּ אֵ֥ת כָּל־הַמִּצְוֺ֖ת הָאֵ֑לֶּה אֲשֶׁר־דִּבֶּ֥ר יְהוָ֖ה אֶל־מֹשֶֽׁה׃
+TOK: 0:וְכִ֣י 1:תִשְׁגּ֔וּ 2:וְלֹ֣א 3:תַעֲשׂ֔וּ 4:אֵ֥ת 5:כָּל־ 6:הַמִּצְוֺ֖ת 7:הָאֵ֑לֶּה 8:אֲשֶׁר־ 9:דִּבֶּ֥ר 10:יְהוָ֖ה 11:אֶל־ 12:מֹשֶֽׁה׃
+EN: Now if you stray unintentionally and do not obey all these commandments that the LORD has spoken to Moses—
+g 0 = Now if
+g 1 = you stray unintentionally
+g 2 = and do not
+g 3 = obey
+s 4 = Direct-object marker has no English word.
+g 5 = all
+g 6 = commandments
+g 7 = these
+g 8 = that
+g 9 = has spoken
+g 10 = the LORD
+g 11 = to
+g 12 = Moses
+
+@ 15:23
+HE: אֵת֩ כָּל־אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה אֲלֵיכֶ֖ם בְּיַד־מֹשֶׁ֑ה מִן־הַיּ֞וֹם אֲשֶׁ֨ר צִוָּ֧ה יְהוָ֛ה וָהָ֖לְאָה לְדֹרֹתֵיכֶֽם׃
+TOK: 0:אֵת֩ 1:כָּל־ 2:אֲשֶׁ֨ר 3:צִוָּ֧ה 4:יְהוָ֛ה 5:אֲלֵיכֶ֖ם 6:בְּיַד־ 7:מֹשֶׁ֑ה 8:מִן־ 9:הַיּ֞וֹם 10:אֲשֶׁ֨ר 11:צִוָּ֧ה 12:יְהוָ֛ה 13:וָהָ֖לְאָה 14:לְדֹרֹתֵיכֶֽם׃
+EN: all that the#0 LORD#0 has commanded you through#0 Moses from the#1 day the#2 LORD#1 gave them and continuing through#1 the#3 generations to come—
+s 0 = Direct-object marker has no English word.
+g 1 = all
+g 2 = that
+g 3 = has commanded
+g 4 = the#0 LORD
+g 5 = you
+g 6 = through#0
+g 7 = Moses
+g 8 = from
+g 9 = the#1 day
+s 10 = The relative marker has no separate word in the English date phrase.
+g 11 = gave
+g 12 = the#2 LORD
+g 13 = and continuing
+g 14 = through#1 the generations to come
+t them = The commanded things are implied as the object of “gave.”
+
+@ 15:24
+HE: וְהָיָ֗ה אִ֣ם מֵעֵינֵ֣י הָעֵדָה֮ נֶעֶשְׂתָ֣ה לִשְׁגָגָה֒ וְעָשׂ֣וּ כָל־הָעֵדָ֡ה פַּ֣ר בֶּן־בָּקָר֩ אֶחָ֨ד לְעֹלָ֜ה לְרֵ֤יחַ נִיחֹ֙חַ֙ לַֽיהוָ֔ה וּמִנְחָת֥וֹ וְנִסְכּ֖וֹ כַּמִּשְׁפָּ֑ט וּשְׂעִיר־עִזִּ֥ים אֶחָ֖ד לְחַטָּֽת׃
+TOK: 0:וְהָיָ֗ה 1:אִ֣ם 2:מֵעֵינֵ֣י 3:הָעֵדָה֮ 4:נֶעֶשְׂתָ֣ה 5:לִשְׁגָגָה֒ 6:וְעָשׂ֣וּ 7:כָל־ 8:הָעֵדָ֡ה 9:פַּ֣ר 10:בֶּן־ 11:בָּקָר֩ 12:אֶחָ֨ד 13:לְעֹלָ֜ה 14:לְרֵ֤יחַ 15:נִיחֹ֙חַ֙ 16:לַֽיהוָ֔ה 17:וּמִנְחָת֥וֹ 18:וְנִסְכּ֖וֹ 19:כַּמִּשְׁפָּ֑ט 20:וּשְׂעִיר־ 21:עִזִּ֥ים 22:אֶחָ֖ד 23:לְחַטָּֽת׃
+EN: and#0 if it was done unintentionally without the#0 knowledge of the#1 congregation#0, then the#2 whole congregation#1 is to#0 prepare one#0 young bull as#0 a#0 burnt offering#0, a#1 pleasing aroma to#1 the#3 LORD, with its grain offering#1 and#1 drink offering#2 according to#2 the#4 regulation, and#2 one#1 male goat as#1 a#2 sin offering#3.
+g 0 = and#0
+g 1 = if
+g 2 = without the knowledge
+g 3 = of the congregation
+g 4 = it was done
+g 5 = unintentionally
+g 6 = then + is to prepare
+g 7 = the#2 whole
+g 8 = congregation#1
+g 9 10 11 = young bull
+g 12 = one#0
+g 13 = as#0 a burnt offering
+g 14 = a#1 + aroma
+g 15 = pleasing
+g 16 = to#1 the LORD
+g 17 = with its grain offering
+g 18 = and#1 drink offering
+g 19 = according to the regulation
+g 20 21 = and#2 + male goat
+g 22 = one#1
+g 23 = as#1 a sin offering
+
+@ 15:25
+HE: וְכִפֶּ֣ר הַכֹּהֵ֗ן עַֽל־כָּל־עֲדַ֛ת בְּנֵ֥י יִשְׂרָאֵ֖ל וְנִסְלַ֣ח לָהֶ֑ם כִּֽי־שְׁגָגָ֣ה הִ֔וא וְהֵם֩ הֵבִ֨יאוּ אֶת־קָרְבָּנָ֜ם אִשֶּׁ֣ה לַֽיהוָ֗ה וְחַטָּאתָ֛ם לִפְנֵ֥י יְהוָ֖ה עַל־שִׁגְגָתָֽם׃
+TOK: 0:וְכִפֶּ֣ר 1:הַכֹּהֵ֗ן 2:עַֽל־ 3:כָּל־ 4:עֲדַ֛ת 5:בְּנֵ֥י 6:יִשְׂרָאֵ֖ל 7:וְנִסְלַ֣ח 8:לָהֶ֑ם 9:כִּֽי־ 10:שְׁגָגָ֣ה 11:הִ֔וא 12:וְהֵם֩ 13:הֵבִ֨יאוּ 14:אֶת־ 15:קָרְבָּנָ֜ם 16:אִשֶּׁ֣ה 17:לַֽיהוָ֗ה 18:וְחַטָּאתָ֛ם 19:לִפְנֵ֥י 20:יְהוָ֖ה 21:עַל־ 22:שִׁגְגָתָֽם׃
+EN: The priest is to#0 make atonement for#0 the#0 whole congregation of Israel, so that they#0 may be forgiven; for#1 the#1 sin#0 was unintentional#0 and#0 they#1 have brought to#1 the#2 LORD#0 an offering#0 made by fire and#1 a sin#1 offering#1, presented before the#3 LORD#1 for#2 their unintentional#1 sin#2.
+g 0 = is to make atonement
+g 1 = The priest
+g 2 = for#0
+g 3 = the#0 whole
+g 4 = congregation
+g 5 6 = of Israel
+g 7 = so that + may be forgiven
+g 8 = they#0
+g 9 = for#1
+g 10 = the#1 sin + unintentional#0
+g 11 = was
+g 12 = and#0 they
+g 13 = have brought
+s 14 = Direct-object marker has no English word.
+g 15 16 = an offering made by fire // The offered gift and its fire-offering apposition are condensed.
+g 17 = to#1 the LORD
+g 18 = and#1 a sin offering
+g 19 = before
+g 20 = the#3 LORD
+g 21 = for#2
+g 22 = their unintentional sin
+t presented = English repeats the action of bringing in a participle.
+
+@ 15:26
+HE: וְנִסְלַ֗ח לְכָל־עֲדַת֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וְלַגֵּ֖ר הַגָּ֣ר בְּתוֹכָ֑ם כִּ֥י לְכָל־הָעָ֖ם בִּשְׁגָגָֽה׃
+TOK: 0:וְנִסְלַ֗ח 1:לְכָל־ 2:עֲדַת֙ 3:בְּנֵ֣י 4:יִשְׂרָאֵ֔ל 5:וְלַגֵּ֖ר 6:הַגָּ֣ר 7:בְּתוֹכָ֑ם 8:כִּ֥י 9:לְכָל־ 10:הָעָ֖ם 11:בִּשְׁגָגָֽה׃
+EN: Then the#0 whole congregation of Israel and the#1 foreigners residing among them will be forgiven, since it happened to all the#2 people unintentionally.
+g 0 = Then + will be forgiven
+g 1 = the#0 whole
+g 2 = congregation
+g 3 4 = of Israel
+g 5 = and the foreigners
+g 6 = residing
+g 7 = among them
+g 8 = since
+g 9 = to all
+g 10 = the#2 people
+g 11 = unintentionally
+t it happened = English supplies a subject and verb to state the circumstance.
+
+@ 15:27
+HE: וְאִם־נֶ֥פֶשׁ אַחַ֖ת תֶּחֱטָ֣א בִשְׁגָגָ֑ה וְהִקְרִ֛יבָה עֵ֥ז בַּת־שְׁנָתָ֖הּ לְחַטָּֽאת׃
+TOK: 0:וְאִם־ 1:נֶ֥פֶשׁ 2:אַחַ֖ת 3:תֶּחֱטָ֣א 4:בִשְׁגָגָ֑ה 5:וְהִקְרִ֛יבָה 6:עֵ֥ז 7:בַּת־ 8:שְׁנָתָ֖הּ 9:לְחַטָּֽאת׃
+EN: Also, if one person sins unintentionally, he is to present a#0 year-old female goat as a#1 sin offering.
+g 0 = Also, if
+g 1 = person
+g 2 = one
+g 3 = sins
+g 4 = unintentionally
+g 5 = he is to present
+g 6 = a#0 + female goat
+g 7 = old
+g 8 = year
+g 9 = as a sin offering
+
+@ 15:28
+HE: וְכִפֶּ֣ר הַכֹּהֵ֗ן עַל־הַנֶּ֧פֶשׁ הַשֹּׁגֶ֛גֶת בְּחֶטְאָ֥ה בִשְׁגָגָ֖ה לִפְנֵ֣י יְהוָ֑ה לְכַפֵּ֥ר עָלָ֖יו וְנִסְלַ֥ח לֽוֹ׃
+TOK: 0:וְכִפֶּ֣ר 1:הַכֹּהֵ֗ן 2:עַל־ 3:הַנֶּ֧פֶשׁ 4:הַשֹּׁגֶ֛גֶת 5:בְּחֶטְאָ֥ה 6:בִשְׁגָגָ֖ה 7:לִפְנֵ֣י 8:יְהוָ֑ה 9:לְכַפֵּ֥ר 10:עָלָ֖יו 11:וְנִסְלַ֥ח 12:לֽוֹ׃
+EN: And the#0 priest shall make atonement#0 before the#1 LORD on behalf of the#2 person who erred by sinning unintentionally; and when atonement#1 has been made for him, he will be forgiven.
+g 0 = And + shall make atonement
+g 1 = the#0 priest
+g 2 = on behalf of
+g 3 = the#2 person
+g 4 = who erred
+g 5 = by sinning
+g 6 = unintentionally
+g 7 = before
+g 8 = the#1 LORD
+g 9 = when atonement has been made
+g 10 = for him
+g 11 = and + will be forgiven
+g 12 = he
+
+@ 15:29
+HE: הָֽאֶזְרָח֙ בִּבְנֵ֣י יִשְׂרָאֵ֔ל וְלַגֵּ֖ר הַגָּ֣ר בְּתוֹכָ֑ם תּוֹרָ֤ה אַחַת֙ יִהְיֶ֣ה לָכֶ֔ם לָעֹשֶׂ֖ה בִּשְׁגָגָֽה׃
+TOK: 0:הָֽאֶזְרָח֙ 1:בִּבְנֵ֣י 2:יִשְׂרָאֵ֔ל 3:וְלַגֵּ֖ר 4:הַגָּ֣ר 5:בְּתוֹכָ֑ם 6:תּוֹרָ֤ה 7:אַחַת֙ 8:יִהְיֶ֣ה 9:לָכֶ֔ם 10:לָעֹשֶׂ֖ה 11:בִּשְׁגָגָֽה׃
+EN: You shall have the#0 same law for the#1 one who acts in error, whether he is a#0 native-born Israelite or a#1 foreigner residing among you.
+g 0 = a#0 native-born
+g 1 2 = Israelite
+g 3 = or a foreigner
+g 4 = residing
+g 5 = among you
+g 6 = law
+g 7 = the#0 same
+g 8 = shall have
+g 9 = You
+g 10 = for the one who acts
+g 11 = in error
+t whether he is = English introduces the alternatives with a subject and copula.
+
+@ 15:30
+HE: וְהַנֶּ֜פֶשׁ אֲשֶֽׁר־תַּעֲשֶׂ֣ה׀ בְּיָ֣ד רָמָ֗ה מִן־הָֽאֶזְרָח֙ וּמִן־הַגֵּ֔ר אֶת־יְהוָ֖ה ה֣וּא מְגַדֵּ֑ף וְנִכְרְתָ֛ה הַנֶּ֥פֶשׁ הַהִ֖וא מִקֶּ֥רֶב עַמָּֽהּ׃
+TOK: 0:וְהַנֶּ֜פֶשׁ 1:אֲשֶֽׁר־ 2:תַּעֲשֶׂ֣ה׀ 3:בְּיָ֣ד 4:רָמָ֗ה 5:מִן־ 6:הָֽאֶזְרָח֙ 7:וּמִן־ 8:הַגֵּ֔ר 9:אֶת־ 10:יְהוָ֖ה 11:ה֣וּא 12:מְגַדֵּ֑ף 13:וְנִכְרְתָ֛ה 14:הַנֶּ֥פֶשׁ 15:הַהִ֖וא 16:מִקֶּ֥רֶב 17:עַמָּֽהּ׃
+EN: But the#0 person#0 who sins defiantly, whether a native or foreigner, blasphemes the#1 LORD. That person#1 shall be cut off from among his people.
+g 0 = But the person
+g 1 = who
+g 2 = sins
+g 3 4 = defiantly // The idiom literally refers to a raised hand.
+g 5 = whether
+g 6 = a native
+g 7 = or
+g 8 = foreigner
+s 9 = Direct-object marker has no English word.
+g 10 = the#1 LORD
+s 11 = The resumptive pronoun is implicit with the earlier subject.
+g 12 = blasphemes
+g 13 = shall be cut off
+g 14 = person#1
+g 15 = That
+g 16 = from among
+g 17 = his people
+
+@ 15:31
+HE: כִּ֤י דְבַר־יְהוָה֙ בָּזָ֔ה וְאֶת־מִצְוָת֖וֹ הֵפַ֑ר הִכָּרֵ֧ת׀ תִּכָּרֵ֛ת הַנֶּ֥פֶשׁ הַהִ֖וא עֲוֺנָ֥ה בָֽהּ׃
+TOK: 0:כִּ֤י 1:דְבַר־ 2:יְהוָה֙ 3:בָּזָ֔ה 4:וְאֶת־ 5:מִצְוָת֖וֹ 6:הֵפַ֑ר 7:הִכָּרֵ֧ת׀ 8:תִּכָּרֵ֛ת 9:הַנֶּ֥פֶשׁ 10:הַהִ֖וא 11:עֲוֺנָ֥ה 12:בָֽהּ׃
+EN: He shall certainly be cut off, because he has despised the#0 word of the#1 LORD and broken His commandment; his guilt remains on him.”
+g 0 = because
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = he has despised
+g 4 = and
+g 5 = His commandment
+g 6 = broken
+g 7 8 = shall certainly be cut off
+g 9 = He
+s 10 = The demonstrative is implicit in the BSB's subject pronoun.
+g 11 = his guilt
+g 12 = on him
+t remains = English supplies a verb for the verbless clause.
+
+@ 15:32
+HE: וַיִּהְי֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל בַּמִּדְבָּ֑ר וַֽיִּמְצְא֗וּ אִ֛ישׁ מְקֹשֵׁ֥שׁ עֵצִ֖ים בְּי֥וֹם הַשַּׁבָּֽת׃
+TOK: 0:וַיִּהְי֥וּ 1:בְנֵֽי־ 2:יִשְׂרָאֵ֖ל 3:בַּמִּדְבָּ֑ר 4:וַֽיִּמְצְא֗וּ 5:אִ֛ישׁ 6:מְקֹשֵׁ֥שׁ 7:עֵצִ֖ים 8:בְּי֥וֹם 9:הַשַּׁבָּֽת׃
+EN: While the#0 Israelites were in the#1 wilderness, a man was found gathering wood on the#2 Sabbath day.
+g 0 = While + were
+g 1 2 = the#0 Israelites
+g 3 = in the wilderness
+g 4 = was found
+g 5 = a man
+g 6 = gathering
+g 7 = wood
+g 8 = on + day
+g 9 = the#2 Sabbath
+
+@ 15:33
+HE: וַיַּקְרִ֣יבוּ אֹת֔וֹ הַמֹּצְאִ֥ים אֹת֖וֹ מְקֹשֵׁ֣שׁ עֵצִ֑ים אֶל־מֹשֶׁה֙ וְאֶֽל־אַהֲרֹ֔ן וְאֶ֖ל כָּל־הָעֵדָֽה׃
+TOK: 0:וַיַּקְרִ֣יבוּ 1:אֹת֔וֹ 2:הַמֹּצְאִ֥ים 3:אֹת֖וֹ 4:מְקֹשֵׁ֣שׁ 5:עֵצִ֑ים 6:אֶל־ 7:מֹשֶׁה֙ 8:וְאֶֽל־ 9:אַהֲרֹ֔ן 10:וְאֶ֖ל 11:כָּל־ 12:הָעֵדָֽה׃
+EN: Those who found the#0 man gathering wood brought him to Moses, Aaron, and the#1 whole congregation,
+g 0 = brought
+g 1 = him
+g 2 = Those who found
+g 3 = the#0 man
+g 4 = gathering
+g 5 = wood
+g 6 = to
+g 7 = Moses
+s 8 = Repeated “to” and conjunction are condensed by the English list.
+g 9 = Aaron
+g 10 = and
+g 11 = the#1 whole
+g 12 = congregation
+
+@ 15:34
+HE: וַיַּנִּ֥יחוּ אֹת֖וֹ בַּמִּשְׁמָ֑ר כִּ֚י לֹ֣א פֹרַ֔שׁ מַה־יֵּעָשֶׂ֖ה לֽוֹ׃
+TOK: 0:וַיַּנִּ֥יחוּ 1:אֹת֖וֹ 2:בַּמִּשְׁמָ֑ר 3:כִּ֚י 4:לֹ֣א 5:פֹרַ֔שׁ 6:מַה־ 7:יֵּעָשֶׂ֖ה 8:לֽוֹ׃
+EN: and because it had not been declared what should be done to him#0, they placed him#1 in custody.
+g 0 = and + they placed
+g 1 = him#1
+g 2 = in custody
+g 3 = because
+g 4 = not
+g 5 = it had + been declared
+g 6 = what
+g 7 = should be done
+g 8 = to him
+
+@ 15:35
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה מ֥וֹת יוּמַ֖ת הָאִ֑ישׁ רָג֨וֹם אֹת֤וֹ בָֽאֲבָנִים֙ כָּל־הָ֣עֵדָ֔ה מִח֖וּץ לַֽמַּחֲנֶֽה׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:מ֥וֹת 5:יוּמַ֖ת 6:הָאִ֑ישׁ 7:רָג֨וֹם 8:אֹת֤וֹ 9:בָֽאֲבָנִים֙ 10:כָּל־ 11:הָ֣עֵדָ֔ה 12:מִח֖וּץ 13:לַֽמַּחֲנֶֽה׃
+EN: And the#0 LORD said to#0 Moses, “The#0 man must surely be put to#1 death. The#1 whole congregation is to#2 stone him outside the#1 camp.”
+g 0 = And + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 5 = must surely be put to death
+g 6 = The#0 man
+g 7 = is to stone
+g 8 = him
+s 9 = The instrument “with stones” is lexical in English “stone.”
+g 10 = The#1 whole
+g 11 = congregation
+g 12 = outside
+g 13 = the#1 camp
+
+@ 15:36
+HE: וַיֹּצִ֨יאוּ אֹת֜וֹ כָּל־הָעֵדָ֗ה אֶל־מִחוּץ֙ לַֽמַּחֲנֶ֔ה וַיִּרְגְּמ֥וּ אֹת֛וֹ בָּאֲבָנִ֖ים וַיָּמֹ֑ת כַּאֲשֶׁ֛ר צִוָּ֥ה יְהוָ֖ה אֶת־מֹשֶֽׁה׃
+TOK: 0:וַיֹּצִ֨יאוּ 1:אֹת֜וֹ 2:כָּל־ 3:הָעֵדָ֗ה 4:אֶל־ 5:מִחוּץ֙ 6:לַֽמַּחֲנֶ֔ה 7:וַיִּרְגְּמ֥וּ 8:אֹת֛וֹ 9:בָּאֲבָנִ֖ים 10:וַיָּמֹ֑ת 11:כַּאֲשֶׁ֛ר 12:צִוָּ֥ה 13:יְהוָ֖ה 14:אֶת־ 15:מֹשֶֽׁה׃
+EN: So the#0 whole congregation took the#1 man outside the#2 camp and stoned him to death, as the#3 LORD had commanded Moses.
+g 0 = So + took
+g 1 = the#1 man
+g 2 = the#0 whole
+g 3 = congregation
+s 4 = The motion direction is absorbed into “outside.”
+g 5 = outside
+g 6 = the#2 camp
+g 7 = and stoned
+g 8 = him
+s 9 = The instrument “with stones” is lexical in English “stoned.”
+g 10 = to death
+g 11 = as
+g 12 = had commanded
+g 13 = the#3 LORD
+s 14 = Direct-object marker has no English word.
+g 15 = Moses
+
+@ 15:37
+HE: וַיֹּ֥אמֶר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיֹּ֥אמֶר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Later, the LORD said to Moses,
+g 0 = Later + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = Quotation formula is implicit after “said.”
+
+@ 15:38
+HE: דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם וְעָשׂ֨וּ לָהֶ֥ם צִיצִ֛ת עַל־כַּנְפֵ֥י בִגְדֵיהֶ֖ם לְדֹרֹתָ֑ם וְנָֽתְנ֛וּ עַל־צִיצִ֥ת הַכָּנָ֖ף פְּתִ֥יל תְּכֵֽלֶת׃
+TOK: 0:דַּבֵּ֞ר 1:אֶל־ 2:בְּנֵ֤י 3:יִשְׂרָאֵל֙ 4:וְאָמַרְתָּ֣ 5:אֲלֵהֶ֔ם 6:וְעָשׂ֨וּ 7:לָהֶ֥ם 8:צִיצִ֛ת 9:עַל־ 10:כַּנְפֵ֥י 11:בִגְדֵיהֶ֖ם 12:לְדֹרֹתָ֑ם 13:וְנָֽתְנ֛וּ 14:עַל־ 15:צִיצִ֥ת 16:הַכָּנָ֖ף 17:פְּתִ֥יל 18:תְּכֵֽלֶת׃
+EN: “Speak to#0 the#0 Israelites and tell them that throughout the#1 generations to#1 come they are to#2 make for#0 themselves tassels for#1 the#2 corners of their garments, with a blue cord on each tassel.
+g 0 = Speak
+g 1 = to#0
+g 2 3 = the#0 Israelites
+g 4 = and tell
+g 5 = them
+g 6 = that + they are to make
+g 7 = for#0 themselves
+g 8 = tassels
+g 9 = for#1
+g 10 = the#2 corners
+g 11 = of their garments
+g 12 = throughout the generations to come
+g 13 = with
+g 14 = on
+g 15 = each tassel
+s 16 = The corner is implicit in the already established location of each tassel.
+g 17 = a + cord
+g 18 = blue
+
+@ 15:39
+HE: וְהָיָ֣ה לָכֶם֮ לְצִיצִת֒ וּרְאִיתֶ֣ם אֹת֗וֹ וּזְכַרְתֶּם֙ אֶת־כָּל־מִצְוֺ֣ת יְהוָ֔ה וַעֲשִׂיתֶ֖ם אֹתָ֑ם וְלֹֽא־תָתֻ֜רוּ אַחֲרֵ֤י לְבַבְכֶם֙ וְאַחֲרֵ֣י עֵֽינֵיכֶ֔ם אֲשֶׁר־אַתֶּ֥ם זֹנִ֖ים אַחֲרֵיהֶֽם׃
+TOK: 0:וְהָיָ֣ה 1:לָכֶם֮ 2:לְצִיצִת֒ 3:וּרְאִיתֶ֣ם 4:אֹת֗וֹ 5:וּזְכַרְתֶּם֙ 6:אֶת־ 7:כָּל־ 8:מִצְוֺ֣ת 9:יְהוָ֔ה 10:וַעֲשִׂיתֶ֖ם 11:אֹתָ֑ם 12:וְלֹֽא־ 13:תָתֻ֜רוּ 14:אַחֲרֵ֤י 15:לְבַבְכֶם֙ 16:וְאַחֲרֵ֣י 17:עֵֽינֵיכֶ֔ם 18:אֲשֶׁר־ 19:אַתֶּ֥ם 20:זֹנִ֖ים 21:אַחֲרֵיהֶֽם׃
+EN: These will serve as tassels for you#0 to look at, so that#0 you#1 may#0 remember all the#0 commandments of the#1 LORD, that#1 you#2 may#1 obey them and#0 not prostitute yourselves by following your#0 own#0 heart and#1 your#1 own#1 eyes.
+g 0 = These will serve
+g 1 = for you
+g 2 = as tassels
+g 3 = to look at
+s 4 = Pronominal object is implicit in the antecedent “tassels.”
+g 5 = so that you may remember
+s 6 = Direct-object marker has no English word.
+g 7 = all
+g 8 = the#0 commandments
+g 9 = of the LORD
+g 10 = that#1 you may obey
+g 11 = them
+g 12 = and#0 not
+g 13 = by following
+s 14 = “After” is lexical in “following”; the English verb governs the direct object.
+g 15 = your#0 own heart
+g 16 = and#1
+g 17 = your#1 own eyes
+s 18 = Relative marker is implicit in the English coordination.
+s 19 = The explicit subject is shared with the preceding purpose clause.
+g 20 = prostitute yourselves
+s 21 = “After them” is implicit after the stated heart and eyes.
+
+@ 15:40
+HE: לְמַ֣עַן תִּזְכְּר֔וּ וַעֲשִׂיתֶ֖ם אֶת־כָּל־מִצְוֺתָ֑י וִהְיִיתֶ֥ם קְדֹשִׁ֖ים לֵֽאלֹהֵיכֶֽם׃
+TOK: 0:לְמַ֣עַן 1:תִּזְכְּר֔וּ 2:וַעֲשִׂיתֶ֖ם 3:אֶת־ 4:כָּל־ 5:מִצְוֺתָ֑י 6:וִהְיִיתֶ֥ם 7:קְדֹשִׁ֖ים 8:לֵֽאלֹהֵיכֶֽם׃
+EN: Then you#0 will#0 remember and#0 obey all My commandments, and#1 you#1 will#1 be holy to your God.
+g 0 = Then
+g 1 = you#0 will remember
+g 2 = and#0 obey
+s 3 = Direct-object marker has no English word.
+g 4 = all
+g 5 = My commandments
+g 6 = and#1 you will be
+g 7 = holy
+g 8 = to your God
+
+@ 15:41
+HE: אֲנִ֞י יְהוָ֣ה אֱלֹֽהֵיכֶ֗ם אֲשֶׁ֨ר הוֹצֵ֤אתִי אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְי֥וֹת לָכֶ֖ם לֵאלֹהִ֑ים אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:אֲנִ֞י 1:יְהוָ֣ה 2:אֱלֹֽהֵיכֶ֗ם 3:אֲשֶׁ֨ר 4:הוֹצֵ֤אתִי 5:אֶתְכֶם֙ 6:מֵאֶ֣רֶץ 7:מִצְרַ֔יִם 8:לִהְי֥וֹת 9:לָכֶ֖ם 10:לֵאלֹהִ֑ים 11:אֲנִ֖י 12:יְהוָ֥ה 13:אֱלֹהֵיכֶֽם׃
+EN: I#0 am#0 the#0 LORD#0 your#0 God#0 who brought you out of#0 the#1 land of#1 Egypt to be your#1 God#1. I#1 am#1 the#2 LORD#1 your#2 God#2.”
+g 0 = I#0
+g 1 = the#0 LORD
+g 2 = your#0 God
+g 3 = who
+g 4 = brought + out
+g 5 = you
+g 6 = of#0 the land
+g 7 = of#1 Egypt
+g 8 = to be
+g 9 = your#1
+g 10 = God#1
+g 11 = I#1
+g 12 = the#2 LORD
+g 13 = your#2 God
+t am#0 = Copula supplied after the explicit pronoun.
+t am#1 = Copula supplied after the explicit pronoun.

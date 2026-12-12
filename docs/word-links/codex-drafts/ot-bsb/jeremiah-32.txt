@@ -1,0 +1,985 @@
+# Old Testament BSB review: Jeremiah 32
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 32:1
+HE: הַדָּבָ֞ר אֲשֶׁר־הָיָ֤ה אֶֽל־יִרְמְיָ֙הוּ֙ מֵאֵ֣ת יְהוָ֔ה בשנת הָעֲשִׂרִ֔ית לְצִדְקִיָּ֖הוּ מֶ֣לֶךְ יְהוּדָ֑ה הִ֧יא הַשָּׁנָ֛ה שְׁמֹנֶֽה־עֶשְׂרֵ֥ה שָׁנָ֖ה לִנְבֽוּכַדְרֶאצַּֽר׃
+TOK: 0:הַדָּבָ֞ר 1:אֲשֶׁר־ 2:הָיָ֤ה 3:אֶֽל־ 4:יִרְמְיָ֙הוּ֙ 5:מֵאֵ֣ת 6:יְהוָ֔ה 7:בשנת 8:הָעֲשִׂרִ֔ית 9:לְצִדְקִיָּ֖הוּ 10:מֶ֣לֶךְ 11:יְהוּדָ֑ה 12:הִ֧יא 13:הַשָּׁנָ֛ה 14:שְׁמֹנֶֽה־ 15:עֶשְׂרֵ֥ה 16:שָׁנָ֖ה 17:לִנְבֽוּכַדְרֶאצַּֽר׃
+EN: This is the#0 word that came to Jeremiah from the#1 LORD in the#2 tenth year#0 of#0 Zedekiah king of#1 Judah, which was the#3 eighteenth year#1 of#2 Nebuchadnezzar.
+g 1 = that
+g 2 = came
+g 3 = to
+g 4 = Jeremiah
+g 7 = in + year#0
+g 8 = the#2 tenth
+g 9 = of#0 Zedekiah
+g 10 = king
+g 11 = of#1 Judah
+g 12 = which
+g 13 = the#3 + year#1
+g 14 15 = eighteenth
+g 17 = of#2 Nebuchadnezzar
+g 0 = the#0 word
+t This is = BSB expands the source's opening definite noun into an introductory English clause.
+g 5 = from
+g 6 = the#1 LORD
+t was = BSB supplies a copula to identify the second king's regnal year.
+s 16 = BSB states year with the first occurrence of this noun and leaves the repetition after eighteen implicit.
+
+@ 32:2
+HE: וְאָ֗ז חֵ֚יל מֶ֣לֶךְ בָּבֶ֔ל צָרִ֖ים עַל־יְרוּשָׁלִָ֑ם וְיִרְמְיָ֣הוּ הַנָּבִ֗יא הָיָ֤ה כָלוּא֙ בַּחֲצַ֣ר הַמַּטָּרָ֔ה אֲשֶׁ֖ר בֵּֽית־מֶ֥לֶךְ יְהוּדָֽה׃
+TOK: 0:וְאָ֗ז 1:חֵ֚יל 2:מֶ֣לֶךְ 3:בָּבֶ֔ל 4:צָרִ֖ים 5:עַל־ 6:יְרוּשָׁלִָ֑ם 7:וְיִרְמְיָ֣הוּ 8:הַנָּבִ֗יא 9:הָיָ֤ה 10:כָלוּא֙ 11:בַּחֲצַ֣ר 12:הַמַּטָּרָ֔ה 13:אֲשֶׁ֖ר 14:בֵּֽית־ 15:מֶ֥לֶךְ 16:יְהוּדָֽה׃
+EN: At that time the#0 army of#0 the#1 king#0 of#1 Babylon was#0 besieging Jerusalem, and Jeremiah the#2 prophet was#1 imprisoned in#0 the#3 courtyard of#2 the#4 guard, which was#2 in#1 the#5 palace of#3 the#6 king#1 of#4 Judah.
+g 0 = At that time
+g 1 = the#0 army
+g 2 = of#0 the king
+g 3 = of#1 Babylon
+g 4 = was#0 besieging
+g 6 = Jerusalem
+g 7 = and Jeremiah
+g 8 = the#2 prophet
+g 9 = was#1
+g 10 = imprisoned
+g 11 = in#0 the courtyard
+g 12 = of#2 the guard
+g 13 = which
+g 14 = in#1 the palace
+g 15 = of#3 the king
+g 16 = of#4 Judah
+s 5 = BSB has the city directly as object of besieging. Hebrew uses the preposition before it.
+t was#2 = BSB supplies the copula in the relative that locates the guarded courtyard.
+
+@ 32:3
+HE: אֲשֶׁ֣ר כְּלָא֔וֹ צִדְקִיָּ֥הוּ מֶֽלֶךְ־יְהוּדָ֖ה לֵאמֹ֑ר מַדּוּעַ֩ אַתָּ֨ה נִבָּ֜א לֵאמֹ֗ר כֹּ֚ה אָמַ֣ר יְהוָ֔ה הִנְנִ֨י נֹתֵ֜ן אֶת־הָעִ֥יר הַזֹּ֛את בְּיַ֥ד מֶֽלֶךְ־בָּבֶ֖ל וּלְכָדָֽהּ׃
+TOK: 0:אֲשֶׁ֣ר 1:כְּלָא֔וֹ 2:צִדְקִיָּ֥הוּ 3:מֶֽלֶךְ־ 4:יְהוּדָ֖ה 5:לֵאמֹ֑ר 6:מַדּוּעַ֩ 7:אַתָּ֨ה 8:נִבָּ֜א 9:לֵאמֹ֗ר 10:כֹּ֚ה 11:אָמַ֣ר 12:יְהוָ֔ה 13:הִנְנִ֨י 14:נֹתֵ֜ן 15:אֶת־ 16:הָעִ֥יר 17:הַזֹּ֛את 18:בְּיַ֥ד 19:מֶֽלֶךְ־ 20:בָּבֶ֖ל 21:וּלְכָדָֽהּ׃
+EN: For Zedekiah king#0 of#0 Judah had imprisoned him, saying: “Why are you prophesying like this#0? You claim that the#0 LORD says, ‘Behold, I am about to deliver this#1 city into the#1 hand of#1 the#2 king#1 of#2 Babylon, and he will capture it.
+g 0 = For
+g 1 = had imprisoned him
+g 2 = Zedekiah
+g 3 = king#0
+g 4 = of#0 Judah
+g 5 = saying
+g 6 = Why
+g 9 = You claim that
+g 10 = like this
+g 11 = says
+g 12 = the#0 LORD
+g 13 = Behold
+g 14 = I am about to deliver
+g 16 = city
+g 17 = this#1
+g 18 = into the hand
+g 19 = of#1 the king
+g 20 = of#2 Babylon
+g 21 = and he will capture it
+g 7 = you
+g 8 = are + prophesying
+s 15 = The Hebrew marks the city as the definite direct object. BSB places it after deliver.
+
+@ 32:4
+HE: וְצִדְקִיָּ֙הוּ֙ מֶ֣לֶךְ יְהוּדָ֔ה לֹ֥א יִמָּלֵ֖ט מִיַּ֣ד הַכַּשְׂדִּ֑ים כִּ֣י הִנָּתֹ֤ן יִנָּתֵן֙ בְּיַ֣ד מֶֽלֶךְ־בָּבֶ֔ל וְדִבֶּר־פִּ֣יו עִם־פִּ֔יו וְעֵינָ֖יו אֶת־עינו תִּרְאֶֽינָה׃
+TOK: 0:וְצִדְקִיָּ֙הוּ֙ 1:מֶ֣לֶךְ 2:יְהוּדָ֔ה 3:לֹ֥א 4:יִמָּלֵ֖ט 5:מִיַּ֣ד 6:הַכַּשְׂדִּ֑ים 7:כִּ֣י 8:הִנָּתֹ֤ן 9:יִנָּתֵן֙ 10:בְּיַ֣ד 11:מֶֽלֶךְ־ 12:בָּבֶ֔ל 13:וְדִבֶּר־ 14:פִּ֣יו 15:עִם־ 16:פִּ֔יו 17:וְעֵינָ֖יו 18:אֶת־ 19:עינו 20:תִּרְאֶֽינָה׃
+EN: Zedekiah king#0 of#0 Judah will#0 not escape from the#0 hands of#1 the#1 Chaldeans, but he will#1 surely be delivered into the#2 hand of#2 the#3 king#1 of#3 Babylon, and#0 will#2 speak with him#0 face#0 to#0 face#1 and#1 see him#1 eye#0 to#1 eye#1.
+g 0 = Zedekiah
+g 1 = king#0
+g 2 = of#0 Judah
+g 5 = from the hands
+g 6 = of#1 the Chaldeans
+g 7 = but
+g 8 9 = he will surely be delivered
+g 10 = into the hand
+g 11 = of#2 the king
+g 12 = of#3 Babylon
+g 14 = face#0
+g 15 = to#0
+g 3 = not
+g 4 = will#0 + escape
+g 13 = and#0 will speak
+g 16 = with him + face#1
+g 17 = and#1 + eye#0
+g 18 = to#1
+g 19 = him#1 + eye#1
+g 20 = see
+
+@ 32:5
+HE: וּבָבֶ֞ל יוֹלִ֤ךְ אֶת־צִדְקִיָּ֙הוּ֙ וְשָׁ֣ם יִֽהְיֶ֔ה עַד־פָּקְדִ֥י אֹת֖וֹ נְאֻם־יְהוָ֑ה כִּ֧י תִֽלָּחֲמ֛וּ אֶת־הַכַּשְׂדִּ֖ים לֹ֥א תַצְלִֽיחוּ׃
+TOK: 0:וּבָבֶ֞ל 1:יוֹלִ֤ךְ 2:אֶת־ 3:צִדְקִיָּ֙הוּ֙ 4:וְשָׁ֣ם 5:יִֽהְיֶ֔ה 6:עַד־ 7:פָּקְדִ֥י 8:אֹת֖וֹ 9:נְאֻם־ 10:יְהוָ֑ה 11:כִּ֧י 12:תִֽלָּחֲמ֛וּ 13:אֶת־ 14:הַכַּשְׂדִּ֖ים 15:לֹ֥א 16:תַצְלִֽיחוּ׃
+EN: He will#0 take Zedekiah to#0 Babylon, where he will#1 stay until I attend to#1 him, declares the#0 LORD. If you#0 fight against the#1 Chaldeans, you#1 will#2 not succeed.’”
+g 3 = Zedekiah
+g 4 = where
+g 5 = he will stay
+g 6 = until
+g 7 = I attend to
+g 8 = him
+g 9 = declares
+g 10 = the#0 LORD
+g 11 = If
+g 12 = you#0 fight
+g 13 = against
+g 14 = the#1 Chaldeans
+g 0 = Babylon
+g 1 = He will take + to#0
+s 2 = Hebrew marks Zedekiah as the definite direct object. BSB places the name after take.
+g 15 = not
+g 16 = you#1 will + succeed
+
+@ 32:6
+HE: וַיֹּ֖אמֶר יִרְמְיָ֑הוּ הָיָ֥ה דְבַר־יְהוָ֖ה אֵלַ֥י לֵאמֹֽר׃
+TOK: 0:וַיֹּ֖אמֶר 1:יִרְמְיָ֑הוּ 2:הָיָ֥ה 3:דְבַר־ 4:יְהוָ֖ה 5:אֵלַ֥י 6:לֵאמֹֽר׃
+EN: Jeremiah replied, “The word of the LORD came to me, saying:
+g 0 = replied
+g 1 = Jeremiah
+g 2 = came
+g 3 = The word
+g 4 = of the LORD
+g 5 = to me
+g 6 = saying
+
+@ 32:7
+HE: הִנֵּ֣ה חֲנַמְאֵ֗ל בֶּן־שַׁלֻּם֙ דֹּֽדְךָ֔ בָּ֥א אֵלֶ֖יךָ לֵאמֹ֑ר קְנֵ֣ה לְךָ֗ אֶת־שָׂדִי֙ אֲשֶׁ֣ר בַּעֲנָת֔וֹת כִּ֥י לְךָ֛ מִשְׁפַּ֥ט הַגְּאֻלָּ֖ה לִקְנֽוֹת׃
+TOK: 0:הִנֵּ֣ה 1:חֲנַמְאֵ֗ל 2:בֶּן־ 3:שַׁלֻּם֙ 4:דֹּֽדְךָ֔ 5:בָּ֥א 6:אֵלֶ֖יךָ 7:לֵאמֹ֑ר 8:קְנֵ֣ה 9:לְךָ֗ 10:אֶת־ 11:שָׂדִי֙ 12:אֲשֶׁ֣ר 13:בַּעֲנָת֔וֹת 14:כִּ֥י 15:לְךָ֛ 16:מִשְׁפַּ֥ט 17:הַגְּאֻלָּ֖ה 18:לִקְנֽוֹת׃
+EN: Behold! Hanamel, the#0 son of#0 your uncle Shallum, is coming to#0 you#0 to#1 say, ‘Buy for#0 yourself my field in Anathoth, for#1 you#1 have the#1 right of#1 redemption to#2 buy it.’
+g 0 = Behold
+g 1 = Hanamel
+g 2 = the#0 son
+g 3 = Shallum
+g 4 = of#0 your uncle
+g 5 = is coming
+g 8 = Buy
+g 9 = for#0 yourself
+g 11 = my field
+g 13 = in Anathoth
+g 14 = for#1
+g 15 = you#1 have
+g 16 = the#1 right
+g 17 = of#1 redemption
+g 18 = to#2 buy it
+g 6 = to#0 you
+g 7 = to#1 say
+s 10 = Hebrew marks the field as the object of buying. The English places it after the intervening beneficiary phrase.
+s 12 = BSB attaches the Anathoth location directly to the field without an overt relative.
+
+@ 32:8
+HE: וַיָּבֹ֣א אֵ֠לַי חֲנַמְאֵ֨ל בֶּן־דֹּדִ֜י כִּדְבַ֣ר יְהוָה֮ אֶל־חֲצַ֣ר הַמַּטָּרָה֒ וַיֹּ֣אמֶר אֵלַ֡י קְנֵ֣ה נָ֠א אֶת־שָׂדִ֨י אֲשֶׁר־בַּעֲנָת֜וֹת אֲשֶׁ֣ר׀ בְּאֶ֣רֶץ בִּנְיָמִ֗ין כִּֽי־לְךָ֞ מִשְׁפַּ֧ט הַיְרֻשָּׁ֛ה וּלְךָ֥ הַגְּאֻלָּ֖ה קְנֵה־לָ֑ךְ וָאֵדַ֕ע כִּ֥י דְבַר־יְהוָ֖ה הֽוּא׃
+TOK: 0:וַיָּבֹ֣א 1:אֵ֠לַי 2:חֲנַמְאֵ֨ל 3:בֶּן־ 4:דֹּדִ֜י 5:כִּדְבַ֣ר 6:יְהוָה֮ 7:אֶל־ 8:חֲצַ֣ר 9:הַמַּטָּרָה֒ 10:וַיֹּ֣אמֶר 11:אֵלַ֡י 12:קְנֵ֣ה 13:נָ֠א 14:אֶת־ 15:שָׂדִ֨י 16:אֲשֶׁר־ 17:בַּעֲנָת֜וֹת 18:אֲשֶׁ֣ר׀ 19:בְּאֶ֣רֶץ 20:בִּנְיָמִ֗ין 21:כִּֽי־ 22:לְךָ֞ 23:מִשְׁפַּ֧ט 24:הַיְרֻשָּׁ֛ה 25:וּלְךָ֥ 26:הַגְּאֻלָּ֖ה 27:קְנֵה־ 28:לָ֑ךְ 29:וָאֵדַ֕ע 30:כִּ֥י 31:דְבַר־ 32:יְהוָ֖ה 33:הֽוּא׃
+EN: Then#0, as the#0 LORD#0 had said, my#0 cousin Hanamel came to me#0 in#0 the#1 courtyard of#0 the#2 guard and#0 urged me#1, ‘Please buy my#1 field in#1 Anathoth in#2 the#3 land of#1 Benjamin, for#0 you own the#4 right of#2 inheritance and#1 redemption. Buy it for#1 yourself.’”  Then#1 I knew that this was the#5 word of#3 the#6 LORD#1.
+g 1 = to me
+g 2 = Hanamel
+g 5 = as + had said
+g 8 = in#0 the courtyard
+g 9 = of#0 the guard
+g 12 = buy
+g 13 = Please
+g 15 = my#1 field
+g 17 = in#1 Anathoth
+g 19 = in#2 the land
+g 20 = of#1 Benjamin
+g 21 = for#0
+g 22 = you own
+g 23 = the#4 right
+g 24 = of#2 inheritance
+g 25 = and#1
+g 26 = redemption
+g 27 = Buy it
+g 28 = for#1 yourself
+g 29 = Then#1 I knew
+g 30 = that
+g 31 = the#5 word
+g 32 = of#3 the LORD
+g 33 = this
+g 0 = Then#0 + came
+g 3 4 = my#0 cousin
+g 6 = the#0 LORD
+s 7 = BSB expresses the movement into the courtyard with the following in phrase. The first direction marker is shared.
+g 10 = and#0 urged
+g 11 = me#1
+s 14 = Hebrew marks the field as a direct object and English puts it after buy.
+s 16 = BSB attaches the Anathoth location directly to the field without the first Hebrew relative.
+s 18 = BSB attaches the location in Benjamin directly to Anathoth without the second Hebrew relative.
+t was = BSB supplies the copula before identifying the visit as the word of the LORD.
+
+@ 32:9
+HE: וָֽאֶקְנֶה֙ אֶת־הַשָּׂדֶ֔ה מֵאֵ֛ת חֲנַמְאֵ֥ל בֶּן־דֹּדִ֖י אֲשֶׁ֣ר בַּעֲנָת֑וֹת וָֽאֶשְׁקֲלָה־לּוֹ֙ אֶת־הַכֶּ֔סֶף שִׁבְעָ֥ה שְׁקָלִ֖ים וַעֲשָׂרָ֥ה הַכָּֽסֶף׃
+TOK: 0:וָֽאֶקְנֶה֙ 1:אֶת־ 2:הַשָּׂדֶ֔ה 3:מֵאֵ֛ת 4:חֲנַמְאֵ֥ל 5:בֶּן־ 6:דֹּדִ֖י 7:אֲשֶׁ֣ר 8:בַּעֲנָת֑וֹת 9:וָֽאֶשְׁקֲלָה־ 10:לּוֹ֙ 11:אֶת־ 12:הַכֶּ֔סֶף 13:שִׁבְעָ֥ה 14:שְׁקָלִ֖ים 15:וַעֲשָׂרָ֥ה 16:הַכָּֽסֶף׃
+EN: So I#0 bought the field in Anathoth from my cousin Hanamel, and I#1 weighed out seventeen shekels of silver.
+g 0 = So I bought
+g 2 = the field
+g 4 = Hanamel
+g 8 = in Anathoth
+g 9 = and I weighed out
+g 14 = shekels
+s 1 = Hebrew marks the field as the definite object. BSB places the object after bought.
+g 3 = from
+g 5 6 = my cousin
+s 7 = BSB keeps the relative's location as direct modification by in Anathoth.
+s 10 = The recipient of the weighed silver is implicit in BSB. Hebrew states “for him.”
+s 11 = Hebrew marks silver as the direct object of weighing. English gives the amount immediately after weighed out.
+g 12 = of silver
+s 16 = Hebrew repeats silver after the amount. BSB gives only one occurrence and it is anchored to the first Hebrew occurrence.
+g 13 15 = seventeen
+
+@ 32:10
+HE: וָאֶכְתֹּ֤ב בַּסֵּ֙פֶר֙ וָֽאֶחְתֹּ֔ם וָאָעֵ֖ד עֵדִ֑ים וָאֶשְׁקֹ֥ל הַכֶּ֖סֶף בְּמֹאזְנָֽיִם׃
+TOK: 0:וָאֶכְתֹּ֤ב 1:בַּסֵּ֙פֶר֙ 2:וָֽאֶחְתֹּ֔ם 3:וָאָעֵ֖ד 4:עֵדִ֑ים 5:וָאֶשְׁקֹ֥ל 6:הַכֶּ֖סֶף 7:בְּמֹאזְנָֽיִם׃
+EN: I signed and#0 sealed the#0 deed, called in witnesses, and#1 weighed out the#1 silver on the#2 scales.
+g 0 = I signed
+g 1 = the#0 deed
+g 2 = and#0 sealed
+g 5 = and#1 weighed out
+g 6 = the#1 silver
+g 7 = on the scales
+g 3 = called in
+g 4 = witnesses
+
+@ 32:11
+HE: וָאֶקַּ֖ח אֶת־סֵ֣פֶר הַמִּקְנָ֑ה אֶת־הֶֽחָת֛וּם הַמִּצְוָ֥ה וְהַחֻקִּ֖ים וְאֶת־הַגָּלֽוּי׃
+TOK: 0:וָאֶקַּ֖ח 1:אֶת־ 2:סֵ֣פֶר 3:הַמִּקְנָ֑ה 4:אֶת־ 5:הֶֽחָת֛וּם 6:הַמִּצְוָ֥ה 7:וְהַחֻקִּ֖ים 8:וְאֶת־ 9:הַגָּלֽוּי׃
+EN: Then I took the#0 deed of purchase—the#1 sealed copy#0 with its terms and conditions, as#0 well as#1 the#2 open copy#1—
+g 0 = Then I took
+g 2 = the#0 deed
+g 3 = of purchase
+g 7 = and conditions
+g 8 = as#0 well as
+g 9 = the#2 open copy
+s 1 = Hebrew marks the deed as the definite direct object. English puts it after took.
+s 4 = Hebrew introduces the sealed document with its own direct-object marker. BSB gives a clause in apposition to the deed.
+g 5 = the#1 sealed copy
+g 6 = with its terms
+
+@ 32:12
+HE: וָאֶתֵּ֞ן אֶת־הַסֵּ֣פֶר הַמִּקְנָ֗ה אֶל־בָּר֣וּךְ בֶּן־נֵרִיָּה֮ בֶּן־מַחְסֵיָה֒ לְעֵינֵי֙ חֲנַמְאֵ֣ל דֹּדִ֔י וּלְעֵינֵי֙ הָֽעֵדִ֔ים הַכֹּתְבִ֖ים בְּסֵ֣פֶר הַמִּקְנָ֑ה לְעֵינֵי֙ כָּל־הַיְּהוּדִ֔ים הַיֹּשְׁבִ֖ים בַּחֲצַ֥ר הַמַּטָּרָֽה׃
+TOK: 0:וָאֶתֵּ֞ן 1:אֶת־ 2:הַסֵּ֣פֶר 3:הַמִּקְנָ֗ה 4:אֶל־ 5:בָּר֣וּךְ 6:בֶּן־ 7:נֵרִיָּה֮ 8:בֶּן־ 9:מַחְסֵיָה֒ 10:לְעֵינֵי֙ 11:חֲנַמְאֵ֣ל 12:דֹּדִ֔י 13:וּלְעֵינֵי֙ 14:הָֽעֵדִ֔ים 15:הַכֹּתְבִ֖ים 16:בְּסֵ֣פֶר 17:הַמִּקְנָ֑ה 18:לְעֵינֵי֙ 19:כָּל־ 20:הַיְּהוּדִ֔ים 21:הַיֹּשְׁבִ֖ים 22:בַּחֲצַ֥ר 23:הַמַּטָּרָֽה׃
+EN: and#0 I gave this deed to Baruch son#0 of#0 Neriah, the#0 son#1 of#1 Mahseiah, in#0 the#1 sight of#2 my cousin Hanamel and#1 the#2 witnesses who were signing the#3 purchase agreement and#2 all the#4 Jews sitting in#1 the#5 courtyard of#3 the#6 guard.
+g 0 = and#0 I gave
+g 4 = to
+g 5 = Baruch
+g 6 = son#0
+g 7 = of#0 Neriah
+g 8 = the#0 son
+g 9 = of#1 Mahseiah
+g 13 = and#1
+g 14 = the#2 witnesses
+g 15 = who were signing
+g 20 = the#4 Jews
+g 21 = sitting
+g 22 = in#1 the courtyard
+g 23 = of#3 the guard
+s 1 = Hebrew marks the deed as the definite direct object. BSB places the object after gave.
+g 2 = deed
+t this = BSB identifies the same deed with a demonstrative. Hebrew uses a definite article.
+s 3 = The first occurrence of the purchase term is implicit when BSB calls this the deed. The second occurrence retains its link in purchase agreement.
+g 11 = Hanamel
+s 12 = The written source has “my uncle” immediately after the name. BSB's cousin requires the added son relationship that Swete gives.
+g 10 = in#0 the sight of
+t my cousin = BSB represents the alternate relationship son of my uncle. The written Hebrew at this occurrence has my uncle, while Hanamel remains in both witnesses.
+g 16 = the#3 + agreement
+g 17 = purchase
+g 18 = and#2
+g 19 = all
+
+@ 32:13
+HE: וָֽאֲצַוֶּה֙ אֶת בָּר֔וּךְ לְעֵינֵיהֶ֖ם לֵאמֹֽר׃
+TOK: 0:וָֽאֲצַוֶּה֙ 1:אֶת 2:בָּר֔וּךְ 3:לְעֵינֵיהֶ֖ם 4:לֵאמֹֽר׃
+EN: In their sight I instructed Baruch,
+g 0 = I instructed
+g 2 = Baruch
+g 3 = In their sight
+s 1 = Hebrew marks Baruch as the definite object of instructed. BSB places his name after the verb.
+s 4 = English punctuation introduces the speech after instructed.
+
+@ 32:14
+HE: כֹּֽה־אָמַר֩ יְהוָ֨ה צְבָא֜וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֗ל לָק֣וֹחַ אֶת־הַסְּפָרִ֣ים הָאֵ֡לֶּה אֵ֣ת סֵפֶר֩ הַמִּקְנָ֨ה הַזֶּ֜ה וְאֵ֣ת הֶחָת֗וּם וְאֵ֨ת סֵ֤פֶר הַגָּלוּי֙ הַזֶּ֔ה וּנְתַתָּ֖ם בִּכְלִי־חָ֑רֶשׂ לְמַ֥עַן יַעַמְד֖וּ יָמִ֥ים רַבִּֽים׃
+TOK: 0:כֹּֽה־ 1:אָמַר֩ 2:יְהוָ֨ה 3:צְבָא֜וֹת 4:אֱלֹהֵ֣י 5:יִשְׂרָאֵ֗ל 6:לָק֣וֹחַ 7:אֶת־ 8:הַסְּפָרִ֣ים 9:הָאֵ֡לֶּה 10:אֵ֣ת 11:סֵפֶר֩ 12:הַמִּקְנָ֨ה 13:הַזֶּ֜ה 14:וְאֵ֣ת 15:הֶחָת֗וּם 16:וְאֵ֨ת 17:סֵ֤פֶר 18:הַגָּלוּי֙ 19:הַזֶּ֔ה 20:וּנְתַתָּ֖ם 21:בִּכְלִי־ 22:חָ֑רֶשׂ 23:לְמַ֥עַן 24:יַעַמְד֖וּ 25:יָמִ֥ים 26:רַבִּֽים׃
+EN: “This is what the#0 LORD of#0 Hosts, the#1 God of#1 Israel, says: Take these deeds—both the#2 sealed copy#0 and#0 the#3 open copy#1 of#2 the#4 deed of#3 purchase—and#1 put them#0 in a#0 clay jar to preserve them#1 for a#1 long time.
+g 0 = This is what
+g 1 = says
+g 2 = the#0 LORD
+g 3 = of#0 Hosts
+g 4 = the#1 God
+g 5 = of#1 Israel
+g 6 = Take
+g 8 = deeds
+g 9 = these
+g 12 = of#3 purchase
+g 17 = copy#1
+g 20 = and#1 put them
+g 21 = in + jar
+g 22 = a#0 clay
+g 23 = to
+g 24 = preserve them
+s 7 = Hebrew marks the documents as the definite direct object. BSB places them after take.
+s 10 = Hebrew repeats its direct-object marker before the first deed term. BSB gives the items in apposition to the documents.
+g 11 = of#2 the deed
+s 13 = The demonstrative after purchase is already represented in the first phrase “these deeds.”
+s 14 = The Hebrew puts a separate coordination marker before the sealed form. English introduces the sealed copy as the first item of the pair.
+t both = BSB signals that the two separately identified copies go together.
+g 15 = the#2 sealed copy
+g 16 = and#0
+g 18 = the#3 open
+s 19 = The demonstrative after the open document is encompassed by the opening “these deeds.”
+g 25 = for a + time
+g 26 = long
+
+@ 32:15
+HE: כִּ֣י כֹ֥ה אָמַ֛ר יְהוָ֥ה צְבָא֖וֹת אֱלֹהֵ֣י יִשְׂרָאֵ֑ל ע֣וֹד יִקָּנ֥וּ בָתִּ֛ים וְשָׂד֥וֹת וּכְרָמִ֖ים בָּאָ֥רֶץ הַזֹּֽאת׃
+TOK: 0:כִּ֣י 1:כֹ֥ה 2:אָמַ֛ר 3:יְהוָ֥ה 4:צְבָא֖וֹת 5:אֱלֹהֵ֣י 6:יִשְׂרָאֵ֑ל 7:ע֣וֹד 8:יִקָּנ֥וּ 9:בָתִּ֛ים 10:וְשָׂד֥וֹת 11:וּכְרָמִ֖ים 12:בָּאָ֥רֶץ 13:הַזֹּֽאת׃
+EN: For this#0 is what the#0 LORD of#0 Hosts, the#1 God of#1 Israel, says: Houses, fields, and vineyards will again be bought in this#1 land.”
+g 0 = For
+g 1 = this#0 is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = of#0 Hosts
+g 5 = the#1 God
+g 6 = of#1 Israel
+g 9 = Houses
+g 10 = fields
+g 11 = and vineyards
+g 12 = in + land
+g 13 = this#1
+g 7 = again
+g 8 = will + be bought
+
+@ 32:16
+HE: וָאֶתְפַּלֵּ֖ל אֶל־יְהוָ֑ה אַחֲרֵ֤י תִתִּי֙ אֶת־סֵ֣פֶר הַמִּקְנָ֔ה אֶל־בָּר֥וּךְ בֶּן־נֵרִיָּ֖ה לֵאמֹֽר׃
+TOK: 0:וָאֶתְפַּלֵּ֖ל 1:אֶל־ 2:יְהוָ֑ה 3:אַחֲרֵ֤י 4:תִתִּי֙ 5:אֶת־ 6:סֵ֣פֶר 7:הַמִּקְנָ֔ה 8:אֶל־ 9:בָּר֥וּךְ 10:בֶּן־ 11:נֵרִיָּ֖ה 12:לֵאמֹֽר׃
+EN: After I#0 had given the#0 deed of#0 purchase to#0 Baruch son of#1 Neriah, I#1 prayed to#1 the#1 LORD:
+g 0 = I#1 prayed
+g 1 = to#1
+g 2 = the#1 LORD
+g 3 = After
+g 4 = I#0 had given
+g 6 = the#0 deed
+g 7 = of#0 purchase
+g 8 = to#0
+g 9 = Baruch
+g 10 = son
+g 11 = of#1 Neriah
+s 5 = Hebrew marks the deed as a definite object. BSB places it after given.
+s 12 = The speech marker following the prayer frame corresponds to the English colon.
+
+@ 32:17
+HE: אֲהָהּ֮ אֲדֹנָ֣י יְהוִה֒ הִנֵּ֣ה׀ אַתָּ֣ה עָשִׂ֗יתָ אֶת־הַשָּׁמַ֙יִם֙ וְאֶת־הָאָ֔רֶץ בְּכֹֽחֲךָ֙ הַגָּד֔וֹל וּבִֽזְרֹעֲךָ֖ הַנְּטוּיָ֑ה לֹֽא־יִפָּלֵ֥א מִמְּךָ֖ כָּל־דָּבָֽר׃
+TOK: 0:אֲהָהּ֮ 1:אֲדֹנָ֣י 2:יְהוִה֒ 3:הִנֵּ֣ה׀ 4:אַתָּ֣ה 5:עָשִׂ֗יתָ 6:אֶת־ 7:הַשָּׁמַ֙יִם֙ 8:וְאֶת־ 9:הָאָ֔רֶץ 10:בְּכֹֽחֲךָ֙ 11:הַגָּד֔וֹל 12:וּבִֽזְרֹעֲךָ֖ 13:הַנְּטוּיָ֑ה 14:לֹֽא־ 15:יִפָּלֵ֥א 16:מִמְּךָ֖ 17:כָּל־ 18:דָּבָֽר׃
+EN: “Oh, Lord GOD! You#0 have made the#0 heavens and#0 the#1 earth by Your great power and#1 outstretched arm. Nothing is too difficult for You#1!
+g 0 = Oh
+g 1 = Lord
+g 2 = GOD
+g 4 = You#0
+g 5 = have made
+g 7 = the#0 heavens
+g 8 = and#0
+g 9 = the#1 earth
+g 10 = by Your + power
+g 11 = great
+g 15 = is too difficult
+g 16 = for You
+s 3 = The separate Hebrew attention particle is implicit in the declaration following the address.
+s 6 = Hebrew marks the heavens as the first definite object of making.
+g 12 = and#1 + arm
+g 13 = outstretched
+g 14 17 18 = Nothing
+
+@ 32:18
+HE: עֹ֤שֶׂה חֶ֙סֶד֙ לַֽאֲלָפִ֔ים וּמְשַׁלֵּם֙ עֲוֺ֣ן אָב֔וֹת אֶל־חֵ֥יק בְּנֵיהֶ֖ם אַחֲרֵיהֶ֑ם הָאֵ֤ל הַגָּדוֹל֙ הַגִּבּ֔וֹר יְהוָ֥ה צְבָא֖וֹת שְׁמֽוֹ׃
+TOK: 0:עֹ֤שֶׂה 1:חֶ֙סֶד֙ 2:לַֽאֲלָפִ֔ים 3:וּמְשַׁלֵּם֙ 4:עֲוֺ֣ן 5:אָב֔וֹת 6:אֶל־ 7:חֵ֥יק 8:בְּנֵיהֶ֖ם 9:אַחֲרֵיהֶ֑ם 10:הָאֵ֤ל 11:הַגָּדוֹל֙ 12:הַגִּבּ֔וֹר 13:יְהוָ֥ה 14:צְבָא֖וֹת 15:שְׁמֽוֹ׃
+EN: You show loving devotion to thousands but lay the#0 iniquity of#0 the#1 fathers into the#2 laps of#1 their children after them, O great and mighty God whose name is the#3 LORD of#2 Hosts,
+g 0 = You show
+g 1 = loving devotion
+g 2 = to thousands
+g 3 = but lay
+g 4 = the#0 iniquity
+g 5 = of#0 the fathers
+g 6 = into
+g 7 = the#2 laps
+g 8 = of#1 their children
+g 9 = after them
+g 10 = God
+g 11 = O great
+g 13 = the#3 LORD
+g 14 = of#2 Hosts
+g 15 = whose name
+g 12 = mighty
+t and = BSB coordinates the adjacent descriptions great and mighty with an explicit conjunction.
+t is = BSB supplies the copula for the declaration of the LORD's name.
+
+@ 32:19
+HE: גְּדֹל֙ הָֽעֵצָ֔ה וְרַ֖ב הָעֲלִֽילִיָּ֑ה אֲשֶׁר־עֵינֶ֣יךָ פְקֻח֗וֹת עַל־כָּל־דַּרְכֵי֙ בְּנֵ֣י אָדָ֔ם לָתֵ֤ת לְאִישׁ֙ כִּדְרָכָ֔יו וְכִפְרִ֖י מַעֲלָלָֽיו׃
+TOK: 0:גְּדֹל֙ 1:הָֽעֵצָ֔ה 2:וְרַ֖ב 3:הָעֲלִֽילִיָּ֑ה 4:אֲשֶׁר־ 5:עֵינֶ֣יךָ 6:פְקֻח֗וֹת 7:עַל־ 8:כָּל־ 9:דַּרְכֵי֙ 10:בְּנֵ֣י 11:אָדָ֔ם 12:לָתֵ֤ת 13:לְאִישׁ֙ 14:כִּדְרָכָ֔יו 15:וְכִפְרִ֖י 16:מַעֲלָלָֽיו׃
+EN: the#0 One great in#0 counsel and#0 mighty in#1 deed, whose eyes are on all the#1 ways#0 of#0 the#2 sons of#1 men, to#0 reward each one according#0 to#1 his#0 ways#1 and#1 according#1 to#2 the#3 fruit of#2 his#1 deeds.
+g 0 = the#0 One great
+g 1 = in#0 counsel
+g 2 = and#0 mighty
+g 3 = in#1 deed
+g 4 = whose
+g 8 = all
+g 9 = the#1 ways
+g 10 = of#0 the sons
+g 11 = of#1 men
+g 12 = to#0 reward
+g 13 = each one
+g 14 = according#0 to his ways
+g 15 = and#1 according to the fruit
+g 16 = of#2 his deeds
+g 5 = eyes
+s 6 = The Hebrew describes the eyes as open, which BSB recasts as simply being on the ways.
+t are = BSB supplies the copula for the relative phrase about the eyes.
+g 7 = on
+
+@ 32:20
+HE: אֲשֶׁר־שַׂ֠מְתָּ אֹת֨וֹת וּמֹפְתִ֤ים בְּאֶֽרֶץ־מִצְרַ֙יִם֙ עַד־הַיּ֣וֹם הַזֶּ֔ה וּבְיִשְׂרָאֵ֖ל וּבָֽאָדָ֑ם וַתַּעֲשֶׂה־לְּךָ֥ שֵׁ֖ם כַּיּ֥וֹם הַזֶּֽה׃
+TOK: 0:אֲשֶׁר־ 1:שַׂ֠מְתָּ 2:אֹת֨וֹת 3:וּמֹפְתִ֤ים 4:בְּאֶֽרֶץ־ 5:מִצְרַ֙יִם֙ 6:עַד־ 7:הַיּ֣וֹם 8:הַזֶּ֔ה 9:וּבְיִשְׂרָאֵ֖ל 10:וּבָֽאָדָ֑ם 11:וַתַּעֲשֶׂה־ 12:לְּךָ֥ 13:שֵׁ֖ם 14:כַּיּ֥וֹם 15:הַזֶּֽה׃
+EN: You#0 performed signs and#0 wonders in#0 the#0 land of Egypt, and#1 You#1 do so to#0 this#0 very day#0, both in#1 Israel and#2 among all mankind. And You#2 have made a name for Yourself, as is the#1 case to#1 this#1 day#1.
+g 2 = signs
+g 3 = and#0 wonders
+g 4 = in#0 the land
+g 5 = of Egypt
+g 10 = and#2 among all mankind
+g 11 = And You have made
+g 12 = for Yourself
+g 13 = a name
+s 0 = BSB begins an independent declaration of what the LORD did. Hebrew introduces it with a relative construction.
+g 1 = You#0 performed + You#1 do so
+t and#1 = BSB coordinates the continuing statement with the first occurrence of the performing verb.
+g 6 = to#0
+g 7 = day#0
+g 8 = this#0 very
+g 9 = in#1 Israel
+t both = BSB uses the English correlative to begin the list of places where the works occur.
+g 14 = as + to#1 + day#1
+g 15 = this#1
+t is the case = BSB makes the comparison explicit as a full English clause. The Hebrew compares the naming to this day.
+
+@ 32:21
+HE: וַתֹּצֵ֛א אֶת־עַמְּךָ֥ אֶת־יִשְׂרָאֵ֖ל מֵאֶ֣רֶץ מִצְרָ֑יִם בְּאֹת֣וֹת וּבְמוֹפְתִ֗ים וּבְיָ֤ד חֲזָקָה֙ וּבְאֶזְר֣וֹעַ נְטוּיָ֔ה וּבְמוֹרָ֖א גָּדֽוֹל׃
+TOK: 0:וַתֹּצֵ֛א 1:אֶת־ 2:עַמְּךָ֥ 3:אֶת־ 4:יִשְׂרָאֵ֖ל 5:מֵאֶ֣רֶץ 6:מִצְרָ֑יִם 7:בְּאֹת֣וֹת 8:וּבְמוֹפְתִ֗ים 9:וּבְיָ֤ד 10:חֲזָקָה֙ 11:וּבְאֶזְר֣וֹעַ 12:נְטוּיָ֔ה 13:וּבְמוֹרָ֖א 14:גָּדֽוֹל׃
+EN: You brought Your people Israel out of#0 the land of#1 Egypt with#0 signs and#0 wonders, with#1 a strong hand and#1 an outstretched arm, and#2 with#2 great terror.
+g 0 = You brought
+g 2 = Your people
+g 4 = Israel
+g 5 = out of the land
+g 6 = of#1 Egypt
+g 7 = with#0 signs
+g 8 = and#0 wonders
+g 9 = with#1 + hand
+g 10 = a strong
+g 13 = and#2 with + terror
+g 14 = great
+s 1 = Hebrew marks the people as the direct object of bringing out.
+s 3 = Hebrew repeats the object marker with Israel as the name of those people. BSB uses the two references together.
+g 11 = and#1 + arm
+g 12 = an outstretched
+
+@ 32:22
+HE: וַתִּתֵּ֤ן לָהֶם֙ אֶת־הָאָ֣רֶץ הַזֹּ֔את אֲשֶׁר־נִשְׁבַּ֥עְתָּ לַאֲבוֹתָ֖ם לָתֵ֣ת לָהֶ֑ם אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃
+TOK: 0:וַתִּתֵּ֤ן 1:לָהֶם֙ 2:אֶת־ 3:הָאָ֣רֶץ 4:הַזֹּ֔את 5:אֲשֶׁר־ 6:נִשְׁבַּ֥עְתָּ 7:לַאֲבוֹתָ֖ם 8:לָתֵ֣ת 9:לָהֶ֑ם 10:אֶ֛רֶץ 11:זָבַ֥ת 12:חָלָ֖ב 13:וּדְבָֽשׁ׃
+EN: You#0 gave them this land#0 that You#1 had sworn to give their fathers, a land#1 flowing with milk and honey.
+g 0 = You#0 gave
+g 1 = them
+g 3 = land#0
+g 4 = this
+g 5 = that
+g 6 = You#1 had sworn
+g 7 = their fathers
+g 8 = to give
+g 10 = a land
+g 11 = flowing
+g 12 = with milk
+g 13 = and honey
+s 2 = Hebrew marks the land as the direct object. BSB places it after the recipient them.
+s 9 = BSB names their fathers as recipients of the promised grant. The Hebrew pronoun for the fathers after give is implicit.
+
+@ 32:23
+HE: וַיָּבֹ֜אוּ וַיִּֽרְשׁ֣וּ אֹתָ֗הּ וְלֹֽא־שָׁמְע֤וּ בְקוֹלֶ֙ךָ֙ ובתרותך לֹא־הָלָ֔כוּ אֵת֩ כָּל־אֲשֶׁ֨ר צִוִּ֧יתָה לָהֶ֛ם לַעֲשׂ֖וֹת לֹ֣א עָשׂ֑וּ וַתַּקְרֵ֣א אֹתָ֔ם אֵ֥ת כָּל־הָרָעָ֖ה הַזֹּֽאת׃
+TOK: 0:וַיָּבֹ֜אוּ 1:וַיִּֽרְשׁ֣וּ 2:אֹתָ֗הּ 3:וְלֹֽא־ 4:שָׁמְע֤וּ 5:בְקוֹלֶ֙ךָ֙ 6:ובתרותך 7:לֹא־ 8:הָלָ֔כוּ 9:אֵת֩ 10:כָּל־ 11:אֲשֶׁ֨ר 12:צִוִּ֧יתָה 13:לָהֶ֛ם 14:לַעֲשׂ֖וֹת 15:לֹ֣א 16:עָשׂ֑וּ 17:וַתַּקְרֵ֣א 18:אֹתָ֔ם 19:אֵ֥ת 20:כָּל־ 21:הָרָעָ֖ה 22:הַזֹּֽאת׃
+EN: They#0 came in#0 and#0 possessed it, but they did not obey Your#0 voice or walk in#1 Your#1 law. They#1 failed to#0 perform all#0 that You#0 commanded them#0 to#1 do, and#1 so You#1 have brought upon them#1 all#1 this disaster.
+g 0 = They#0 came in
+g 5 = Your#0 voice
+g 6 = in#1 Your law
+g 10 = all#0
+g 11 = that
+g 12 = You#0 commanded
+g 13 = them#0
+g 17 = and#1 so You have brought
+g 18 = upon them
+g 20 = all#1
+g 21 = disaster
+g 22 = this
+g 1 = and#0 possessed
+g 2 = it
+g 3 = but + not
+g 4 = they did + obey
+g 7 = or
+g 8 = walk
+s 9 = Hebrew fronts the object after its marker. English places it after perform.
+g 14 = to#1 do
+g 15 = failed
+g 16 = They#1 + to#0 perform
+s 19 = Hebrew marks the disaster as the object of bringing. English puts the noun phrase after upon them.
+
+@ 32:24
+HE: הִנֵּ֣ה הַסֹּלְל֗וֹת בָּ֣אוּ הָעִיר֮ לְלָכְדָהּ֒ וְהָעִ֣יר נִתְּנָ֗ה בְּיַ֤ד הַכַּשְׂדִּים֙ הַנִּלְחָמִ֣ים עָלֶ֔יהָ מִפְּנֵ֛י הַחֶ֥רֶב וְהָרָעָ֖ב וְהַדָּ֑בֶר וַאֲשֶׁ֥ר דִּבַּ֛רְתָּ הָיָ֖ה וְהִנְּךָ֥ רֹאֶֽה׃
+TOK: 0:הִנֵּ֣ה 1:הַסֹּלְל֗וֹת 2:בָּ֣אוּ 3:הָעִיר֮ 4:לְלָכְדָהּ֒ 5:וְהָעִ֣יר 6:נִתְּנָ֗ה 7:בְּיַ֤ד 8:הַכַּשְׂדִּים֙ 9:הַנִּלְחָמִ֣ים 10:עָלֶ֔יהָ 11:מִפְּנֵ֛י 12:הַחֶ֥רֶב 13:וְהָרָעָ֖ב 14:וְהַדָּ֑בֶר 15:וַאֲשֶׁ֥ר 16:דִּבַּ֛רְתָּ 17:הָיָ֖ה 18:וְהִנְּךָ֥ 19:רֹאֶֽה׃
+EN: See how the#0 siege ramps are#0 mounted against#0 the#1 city#0 to capture it#0. And by sword and#0 famine and#1 plague, the#2 city#1 has#0 been given into the#3 hands of the#4 Chaldeans who are#1 fighting against#1 it#1. What You#0 have spoken has#1 happened, as You#1 now see!
+g 0 = See how
+g 1 = the#0 siege ramps
+g 4 = to capture it
+g 6 = has#0 been given
+g 7 = into the hands
+g 8 = of the Chaldeans
+g 9 = who are fighting
+g 10 = against#1 it
+g 12 = sword
+g 13 = and#0 famine
+g 14 = and#1 plague
+g 15 = What
+g 16 = You#0 have spoken
+g 17 = has#1 happened
+g 18 = as You
+g 19 = now see
+g 2 = are#0 mounted against
+g 3 = the#1 city
+g 5 = And + the#2 city
+g 11 = by
+
+@ 32:25
+HE: וְאַתָּ֞ה אָמַ֤רְתָּ אֵלַי֙ אֲדֹנָ֣י יְהוִ֔ה קְנֵֽה־לְךָ֧ הַשָּׂדֶ֛ה בַּכֶּ֖סֶף וְהָעֵ֣ד עֵדִ֑ים וְהָעִ֥יר נִתְּנָ֖ה בְּיַ֥ד הַכַּשְׂדִּֽים׃
+TOK: 0:וְאַתָּ֞ה 1:אָמַ֤רְתָּ 2:אֵלַי֙ 3:אֲדֹנָ֣י 4:יְהוִ֔ה 5:קְנֵֽה־ 6:לְךָ֧ 7:הַשָּׂדֶ֛ה 8:בַּכֶּ֖סֶף 9:וְהָעֵ֣ד 10:עֵדִ֑ים 11:וְהָעִ֥יר 12:נִתְּנָ֖ה 13:בְּיַ֥ד 14:הַכַּשְׂדִּֽים׃
+EN: Yet You, O Lord GOD, have said to me, ‘Buy for yourself the#0 field with silver and call in witnesses, even though the#1 city has been delivered into the#2 hands of the#3 Chaldeans!’”
+g 0 = Yet You
+g 1 = have said
+g 2 = to me
+g 3 = O Lord
+g 4 = GOD
+g 5 = Buy
+g 6 = for yourself
+g 7 = the#0 field
+g 8 = with silver
+g 9 = and call in
+g 10 = witnesses
+g 11 = even though the city
+g 12 = has been delivered
+g 13 = into the hands
+g 14 = of the Chaldeans
+
+@ 32:26
+HE: וַיְהִי֙ דְּבַר־יְהוָ֔ה אֶֽל־יִרְמְיָ֖הוּ לֵאמֹֽר׃
+TOK: 0:וַיְהִי֙ 1:דְּבַר־ 2:יְהוָ֔ה 3:אֶֽל־ 4:יִרְמְיָ֖הוּ 5:לֵאמֹֽר׃
+EN: Then the#0 word of the#1 LORD came to Jeremiah:
+g 0 = Then + came
+g 1 = the#0 word
+g 2 = of the LORD
+g 3 = to
+g 4 = Jeremiah
+s 5 = BSB transitions into the speech with punctuation without a separate saying word.
+
+@ 32:27
+HE: הִנֵּה֙ אֲנִ֣י יְהוָ֔ה אֱלֹהֵ֖י כָּל־בָּשָׂ֑ר הֲֽמִמֶּ֔נִּי יִפָּלֵ֖א כָּל־דָּבָֽר׃
+TOK: 0:הִנֵּה֙ 1:אֲנִ֣י 2:יְהוָ֔ה 3:אֱלֹהֵ֖י 4:כָּל־ 5:בָּשָׂ֑ר 6:הֲֽמִמֶּ֔נִּי 7:יִפָּלֵ֖א 8:כָּל־ 9:דָּבָֽר׃
+EN: “Behold, I am the#0 LORD, the#1 God of all flesh. Is anything too difficult for Me?
+g 0 = Behold
+g 1 = I
+g 2 = the#0 LORD
+g 3 = the#1 God
+g 4 = of all
+g 5 = flesh
+g 6 = for Me
+t am = BSB gives the identification as a copular clause with the expressed subject I.
+g 7 = Is + too difficult
+g 8 9 = anything
+
+@ 32:28
+HE: לָכֵ֕ן כֹּ֖ה אָמַ֣ר יְהוָ֑ה הִנְנִ֣י נֹתֵן֩ אֶת־הָעִ֨יר הַזֹּ֜את בְּיַ֣ד הַכַּשְׂדִּ֗ים וּבְיַ֛ד נְבֽוּכַדְרֶאצַּ֥ר מֶֽלֶךְ־בָּבֶ֖ל וּלְכָדָֽהּ׃
+TOK: 0:לָכֵ֕ן 1:כֹּ֖ה 2:אָמַ֣ר 3:יְהוָ֑ה 4:הִנְנִ֣י 5:נֹתֵן֩ 6:אֶת־ 7:הָעִ֨יר 8:הַזֹּ֜את 9:בְּיַ֣ד 10:הַכַּשְׂדִּ֗ים 11:וּבְיַ֛ד 12:נְבֽוּכַדְרֶאצַּ֥ר 13:מֶֽלֶךְ־ 14:בָּבֶ֖ל 15:וּלְכָדָֽהּ׃
+EN: Therefore this#0 is what the#0 LORD says: Behold, I am about to deliver this#1 city into the#1 hands of#0 the#2 Chaldeans and of#1 Nebuchadnezzar king of#2 Babylon, who will capture it.
+g 0 = Therefore
+g 1 = this#0 is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = Behold
+g 5 = I am about to deliver
+g 7 = city
+g 8 = this#1
+g 9 = into the hands
+g 10 = of#0 the Chaldeans
+g 11 = and
+g 12 = of#1 Nebuchadnezzar
+g 13 = king
+g 14 = of#2 Babylon
+g 15 = who will capture it
+s 6 = Hebrew marks the city as a definite object of delivery. BSB places it after deliver.
+
+@ 32:29
+HE: וּבָ֣אוּ הַכַּשְׂדִּ֗ים הַנִּלְחָמִים֙ עַל־הָעִ֣יר הַזֹּ֔את וְהִצִּ֜יתוּ אֶת־הָעִ֥יר הַזֹּ֛את בָּאֵ֖שׁ וּשְׂרָפ֑וּהָ וְאֵ֣ת הַבָּתִּ֡ים אֲשֶׁר֩ קִטְּר֨וּ עַל־גַּגּֽוֹתֵיהֶ֜ם לַבַּ֗עַל וְהִסִּ֤כוּ נְסָכִים֙ לֵאלֹהִ֣ים אֲחֵרִ֔ים לְמַ֖עַן הַכְעִסֵֽנִי׃
+TOK: 0:וּבָ֣אוּ 1:הַכַּשְׂדִּ֗ים 2:הַנִּלְחָמִים֙ 3:עַל־ 4:הָעִ֣יר 5:הַזֹּ֔את 6:וְהִצִּ֜יתוּ 7:אֶת־ 8:הָעִ֥יר 9:הַזֹּ֛את 10:בָּאֵ֖שׁ 11:וּשְׂרָפ֑וּהָ 12:וְאֵ֣ת 13:הַבָּתִּ֡ים 14:אֲשֶׁר֩ 15:קִטְּר֨וּ 16:עַל־ 17:גַּגּֽוֹתֵיהֶ֜ם 18:לַבַּ֗עַל 19:וְהִסִּ֤כוּ 20:נְסָכִים֙ 21:לֵאלֹהִ֣ים 22:אֲחֵרִ֔ים 23:לְמַ֖עַן 24:הַכְעִסֵֽנִי׃
+EN: And the#0 Chaldeans who#0 are fighting against this city will come in, set it#0 on#0 fire, and#0 burn it#1, along with the#1 houses of those who#1 provoked Me to#0 anger by#0 burning incense to#1 Baal on#1 their rooftops and#1 by#1 pouring out drink offerings to#2 other gods.
+g 0 = And + will come in
+g 1 = the#0 Chaldeans
+g 2 = who#0 are fighting
+g 3 = against
+g 4 = city
+g 5 = this
+g 11 = and#0 burn it
+g 12 = along with
+g 13 = the#1 houses
+g 14 = of those who
+g 15 = by#0 burning incense
+g 16 = on#1
+g 17 = their rooftops
+g 18 = to#1 Baal
+g 19 = and#1 by pouring out
+g 20 = drink offerings
+g 21 = to#2 + gods
+g 22 = other
+g 24 = provoked Me to anger
+g 6 = set
+s 7 = Hebrew marks the repeated this city as the object. The English represents the object by a pronoun.
+g 8 = it#0
+s 9 = The second demonstrative after city is implicit once the English picks up the city with it.
+g 10 = on#0 fire
+s 23 = The Hebrew purpose relation is implicit when BSB treats provoking as completed and gives the burning and pouring as its means.
+
+@ 32:30
+HE: כִּֽי־הָי֨וּ בְנֵֽי־יִשְׂרָאֵ֜ל וּבְנֵ֣י יְהוּדָ֗ה אַ֣ךְ עֹשִׂ֥ים הָרַ֛ע בְּעֵינַ֖י מִנְּעֻרֹֽתֵיהֶ֑ם כִּ֣י בְנֵֽי־יִשְׂרָאֵ֗ל אַ֣ךְ מַכְעִסִ֥ים אֹתִ֛י בְּמַעֲשֵׂ֥ה יְדֵיהֶ֖ם נְאֻם־יְהוָֽה׃
+TOK: 0:כִּֽי־ 1:הָי֨וּ 2:בְנֵֽי־ 3:יִשְׂרָאֵ֜ל 4:וּבְנֵ֣י 5:יְהוּדָ֗ה 6:אַ֣ךְ 7:עֹשִׂ֥ים 8:הָרַ֛ע 9:בְּעֵינַ֖י 10:מִנְּעֻרֹֽתֵיהֶ֑ם 11:כִּ֣י 12:בְנֵֽי־ 13:יִשְׂרָאֵ֗ל 14:אַ֣ךְ 15:מַכְעִסִ֥ים 16:אֹתִ֛י 17:בְּמַעֲשֵׂ֥ה 18:יְדֵיהֶ֖ם 19:נְאֻם־ 20:יְהוָֽה׃
+EN: For the#0 children of#0 Israel and of#1 Judah have#0 done#0 nothing#0 but#0 evil in My sight from their#0 youth; indeed, they have#1 done#1 nothing#1 but#1 provoke Me to anger by the#1 work of#2 their#1 hands, declares the#2 LORD.
+g 0 = For
+g 2 = the#0 children
+g 3 = of#0 Israel
+g 4 = and
+g 5 = of#1 Judah
+g 6 = nothing#0 but
+g 8 = evil
+g 9 = in My sight
+g 10 = from their youth
+g 11 = indeed
+g 17 = by the work
+g 18 = of#2 their hands
+g 19 = declares
+g 20 = the#2 LORD
+g 1 = have#0
+g 7 = done#0
+g 12 13 = they
+g 14 = nothing#1 but
+t have#1 done = BSB repeats the supporting words from the previous clause in the second “nothing but” construction. Hebrew puts only before the participle.
+g 15 = provoke + to anger
+g 16 = Me
+
+@ 32:31
+HE: כִּ֧י עַל־אַפִּ֣י וְעַל־חֲמָתִ֗י הָ֤יְתָה לִּי֙ הָעִ֣יר הַזֹּ֔את לְמִן־הַיּוֹם֙ אֲשֶׁ֣ר בָּנ֣וּ אוֹתָ֔הּ וְעַ֖ד הַיּ֣וֹם הַזֶּ֑ה לַהֲסִירָ֖הּ מֵעַ֥ל פָּנָֽי׃
+TOK: 0:כִּ֧י 1:עַל־ 2:אַפִּ֣י 3:וְעַל־ 4:חֲמָתִ֗י 5:הָ֤יְתָה 6:לִּי֙ 7:הָעִ֣יר 8:הַזֹּ֔את 9:לְמִן־ 10:הַיּוֹם֙ 11:אֲשֶׁ֣ר 12:בָּנ֣וּ 13:אוֹתָ֔הּ 14:וְעַ֖ד 15:הַיּ֣וֹם 16:הַזֶּ֑ה 17:לַהֲסִירָ֖הּ 18:מֵעַ֥ל 19:פָּנָֽי׃
+EN: For this city has aroused My#0 wrath and fury from#0 the day it#0 was built until now. Therefore I will remove it#1 from#1 My#1 presence
+g 0 = For
+g 2 = My#0 wrath
+g 4 = fury
+g 7 = city
+g 8 = this
+g 9 = from#0
+g 10 = the day
+g 17 = Therefore I will remove it
+g 18 = from#1
+g 19 = My#1 presence
+s 1 = BSB represents the first directional preposition with the verb aroused.
+g 3 = and
+g 5 = has aroused
+s 6 = BSB attaches the affected speaker directly to the emotions. Hebrew also has “to me.”
+s 11 = BSB uses a contact relative in the phrase about the day of building.
+g 12 = was built
+g 13 = it#0
+g 14 = until
+s 15 = The second occurrence of day is folded into the immediate time marker now.
+g 16 = now
+
+@ 32:32
+HE: עַל֩ כָּל־רָעַ֨ת בְּנֵֽי־יִשְׂרָאֵ֜ל וּבְנֵ֣י יְהוּדָ֗ה אֲשֶׁ֤ר עָשׂוּ֙ לְהַכְעִסֵ֔נִי הֵ֤מָּה מַלְכֵיהֶם֙ שָֽׂרֵיהֶ֔ם כֹּהֲנֵיהֶ֖ם וּנְבִֽיאֵיהֶ֑ם וְאִ֣ישׁ יְהוּדָ֔ה וְיֹשְׁבֵ֖י יְרוּשָׁלִָֽם׃
+TOK: 0:עַל֩ 1:כָּל־ 2:רָעַ֨ת 3:בְּנֵֽי־ 4:יִשְׂרָאֵ֜ל 5:וּבְנֵ֣י 6:יְהוּדָ֗ה 7:אֲשֶׁ֤ר 8:עָשׂוּ֙ 9:לְהַכְעִסֵ֔נִי 10:הֵ֤מָּה 11:מַלְכֵיהֶם֙ 12:שָֽׂרֵיהֶ֔ם 13:כֹּהֲנֵיהֶ֖ם 14:וּנְבִֽיאֵיהֶ֑ם 15:וְאִ֣ישׁ 16:יְהוּדָ֔ה 17:וְיֹשְׁבֵ֖י 18:יְרוּשָׁלִָֽם׃
+EN: because of#0 all the#0 evil the#1 children of#1 Israel and#0 of#2 Judah#0 have done to#0 provoke Me to#1 anger—they, their#0 kings, their#1 officials, their#2 priests and#1 prophets, the#2 men of#3 Judah#1, and#2 the#3 residents of#4 Jerusalem.
+g 0 = because of
+g 1 = all
+g 2 = the#0 evil
+g 3 = the#1 children
+g 4 = of#1 Israel
+g 5 = and#0
+g 6 = of#2 Judah
+g 8 = have done
+g 9 = to#0 provoke Me to anger
+g 10 = they
+g 11 = their#0 kings
+g 12 = their#1 officials
+g 13 = their#2 priests
+g 14 = and#1 prophets
+g 15 = the#2 men
+g 16 = of#3 Judah
+g 17 = and#2 the residents
+g 18 = of#4 Jerusalem
+s 7 = BSB uses a contact relative after “the evil.”
+
+@ 32:33
+HE: וַיִּפְנ֥וּ אֵלַ֛י עֹ֖רֶף וְלֹ֣א פָנִ֑ים וְלַמֵּ֤ד אֹתָם֙ הַשְׁכֵּ֣ם וְלַמֵּ֔ד וְאֵינָ֥ם שֹׁמְעִ֖ים לָקַ֥חַת מוּסָֽר׃
+TOK: 0:וַיִּפְנ֥וּ 1:אֵלַ֛י 2:עֹ֖רֶף 3:וְלֹ֣א 4:פָנִ֑ים 5:וְלַמֵּ֤ד 6:אֹתָם֙ 7:הַשְׁכֵּ֣ם 8:וְלַמֵּ֔ד 9:וְאֵינָ֥ם 10:שֹׁמְעִ֖ים 11:לָקַ֥חַת 12:מוּסָֽר׃
+EN: They have turned their#0 backs to#0 Me and#0 not#0 their#1 faces. Though I taught them again#0 and#1 again#1, they would not#1 listen or respond to#1 discipline.
+g 0 = They have turned
+g 1 = to#0 Me
+g 2 = their#0 backs
+g 3 = and#0 not
+g 4 = their#1 faces
+g 5 = Though I taught
+g 6 = them
+g 11 = or respond
+g 12 = to#1 discipline
+g 7 8 = again#0 and again
+g 9 = not#1
+g 10 = they would + listen
+
+@ 32:34
+HE: וַיָּשִׂ֣ימוּ שִׁקּֽוּצֵיהֶ֗ם בַּבַּ֛יִת אֲשֶׁר־נִקְרָֽא־שְׁמִ֥י עָלָ֖יו לְטַמְּאֽוֹ׃
+TOK: 0:וַיָּשִׂ֣ימוּ 1:שִׁקּֽוּצֵיהֶ֗ם 2:בַּבַּ֛יִת 3:אֲשֶׁר־ 4:נִקְרָֽא־ 5:שְׁמִ֥י 6:עָלָ֖יו 7:לְטַמְּאֽוֹ׃
+EN: They have#0 placed their abominations in the house that bears My Name, and so have#1 defiled it.
+g 0 = They have placed
+g 1 = their abominations
+g 2 = in the house
+g 3 = that
+g 5 = My Name
+g 4 6 = bears
+g 7 = and so have defiled it
+
+@ 32:35
+HE: וַיִּבְנוּ֩ אֶת־בָּמ֨וֹת הַבַּ֜עַל אֲשֶׁ֣ר׀ בְּגֵ֣יא בֶן־הִנֹּ֗ם לְ֠הַעֲבִיר אֶת־בְּנֵיהֶ֣ם וְאֶת־בְּנוֹתֵיהֶם֮ לַמֹּלֶךְ֒ אֲשֶׁ֣ר לֹֽא־צִוִּיתִ֗ים וְלֹ֤א עָֽלְתָה֙ עַל־לִבִּ֔י לַעֲשׂ֖וֹת הַתּוֹעֵבָ֣ה הַזֹּ֑את לְמַ֖עַן החטי אֶת־יְהוּדָֽה׃
+TOK: 0:וַיִּבְנוּ֩ 1:אֶת־ 2:בָּמ֨וֹת 3:הַבַּ֜עַל 4:אֲשֶׁ֣ר׀ 5:בְּגֵ֣יא 6:בֶן־ 7:הִנֹּ֗ם 8:לְ֠הַעֲבִיר 9:אֶת־ 10:בְּנֵיהֶ֣ם 11:וְאֶת־ 12:בְּנוֹתֵיהֶם֮ 13:לַמֹּלֶךְ֒ 14:אֲשֶׁ֣ר 15:לֹֽא־ 16:צִוִּיתִ֗ים 17:וְלֹ֤א 18:עָֽלְתָה֙ 19:עַל־ 20:לִבִּ֔י 21:לַעֲשׂ֖וֹת 22:הַתּוֹעֵבָ֣ה 23:הַזֹּ֑את 24:לְמַ֖עַן 25:החטי 26:אֶת־ 27:יְהוּדָֽה׃
+EN: They have built the#0 high places of#0 Baal in the#1 Valley of#1 Hinnom to#0 make their sons and#0 daughters pass through the#2 fire to#1 Molech—something I never commanded them, nor had it ever entered My mind, that they should commit such an abomination and#1 cause Judah to#2 sin.
+g 0 = They have built
+g 2 = the#0 high places
+g 3 = of#0 Baal
+g 11 = and#0
+g 12 = daughters
+g 14 = something
+g 17 = nor had it ever
+g 18 = entered
+g 20 = My mind
+g 21 = that they should commit
+g 22 = an abomination
+g 23 = such
+s 1 = Hebrew marks the high places as the direct object. BSB places them after built.
+s 4 = English uses a following location phrase rather than the separate Hebrew relative.
+g 5 = in the Valley
+s 6 = BSB shortens the place-name Valley of the son of Hinnom to Valley of Hinnom.
+g 7 = of#1 Hinnom
+g 8 = to#0 make + pass through
+s 9 = Hebrew marks sons as the direct object of the causative verb.
+g 10 = their sons
+t the#2 fire = The ritual medium is implicit in the Hebrew motion verb and the name Molech. BSB adds it for clarity. Swete 39:35 likewise has no independent word for it.
+g 13 = to#1 Molech
+g 15 = never
+g 16 = I + commanded them
+s 19 = The Hebrew verb takes a preposition before the heart. English portrays the thought entering the mind directly.
+s 24 = BSB gives the result of the practice by coordination. Hebrew uses a result or purpose expression.
+t and#1 = BSB coordinates Judah's resulting sin explicitly.
+g 25 = cause + to#2 sin
+s 26 = Hebrew marks Judah as the definite direct object. BSB has the name after cause.
+g 27 = Judah
+
+@ 32:36
+HE: וְעַתָּ֕ה לָכֵ֛ן כֹּֽה־אָמַ֥ר יְהוָ֖ה אֱלֹהֵ֣י יִשְׂרָאֵ֑ל אֶל־הָעִ֨יר הַזֹּ֜את אֲשֶׁ֣ר׀ אַתֶּ֣ם אֹמְרִ֗ים נִתְּנָה֙ בְּיַ֣ד מֶֽלֶךְ־בָּבֶ֔ל בַּחֶ֖רֶב וּבָרָעָ֥ב וּבַדָּֽבֶר׃
+TOK: 0:וְעַתָּ֕ה 1:לָכֵ֛ן 2:כֹּֽה־ 3:אָמַ֥ר 4:יְהוָ֖ה 5:אֱלֹהֵ֣י 6:יִשְׂרָאֵ֑ל 7:אֶל־ 8:הָעִ֨יר 9:הַזֹּ֜את 10:אֲשֶׁ֣ר׀ 11:אַתֶּ֣ם 12:אֹמְרִ֗ים 13:נִתְּנָה֙ 14:בְּיַ֣ד 15:מֶֽלֶךְ־ 16:בָּבֶ֔ל 17:בַּחֶ֖רֶב 18:וּבָרָעָ֥ב 19:וּבַדָּֽבֶר׃
+EN: Now therefore, about this#0 city of#0 which you say, ‘It will be delivered into the#0 hand of#1 the#1 king of#2 Babylon by sword and#0 famine and#1 plague,’ this#1 is what the#2 LORD, the#3 God of#3 Israel, says:
+g 0 = Now
+g 1 = therefore
+g 2 = this#1 is what
+g 3 = says
+g 4 = the#2 LORD
+g 5 = the#3 God
+g 6 = of#3 Israel
+g 7 = about
+g 8 = city
+g 9 = this#0
+g 10 = of#0 which
+g 11 = you
+g 12 = say
+g 13 = It will be delivered
+g 14 = into the hand
+g 15 = of#1 the king
+g 16 = of#2 Babylon
+g 17 = by sword
+g 18 = and#0 famine
+g 19 = and#1 plague
+
+@ 32:37
+HE: הִנְנִ֤י מְקַבְּצָם֙ מִכָּל־הָ֣אֲרָצ֔וֹת אֲשֶׁ֨ר הִדַּחְתִּ֥ים שָׁ֛ם בְּאַפִּ֥י וּבַחֲמָתִ֖י וּבְקֶ֣צֶף גָּד֑וֹל וַהֲשִֽׁבֹתִים֙ אֶל־הַמָּק֣וֹם הַזֶּ֔ה וְהֹשַׁבְתִּ֖ים לָבֶֽטַח׃
+TOK: 0:הִנְנִ֤י 1:מְקַבְּצָם֙ 2:מִכָּל־ 3:הָ֣אֲרָצ֔וֹת 4:אֲשֶׁ֨ר 5:הִדַּחְתִּ֥ים 6:שָׁ֛ם 7:בְּאַפִּ֥י 8:וּבַחֲמָתִ֖י 9:וּבְקֶ֣צֶף 10:גָּד֑וֹל 11:וַהֲשִֽׁבֹתִים֙ 12:אֶל־ 13:הַמָּק֣וֹם 14:הַזֶּ֔ה 15:וְהֹשַׁבְתִּ֖ים 16:לָבֶֽטַח׃
+EN: I#0 will#0 surely gather My#0 people from all the lands to#0 which I#1 have banished them#0 in#0 My#1 furious anger and#0 great wrath, and#1 I#2 will#1 return them#1 to#1 this place and#2 make them#2 dwell in#1 safety.
+g 0 1 = I#0 will surely gather
+g 2 = from all
+g 3 = the lands
+g 5 = I#1 have banished them
+g 7 = in#0 My furious anger
+g 9 = and#0 + wrath
+g 10 = great
+g 11 = and#1 I will return them
+g 12 = to#1
+g 13 = place
+g 14 = this
+g 15 = and#2 make them dwell
+g 16 = in#1 safety
+t My#0 people = BSB supplies a noun phrase for the people indicated by the Hebrew verb's plural object suffix.
+g 4 = which
+g 6 = to#0
+s 8 = BSB combines the adjacent words for anger and fury in its phrase furious anger. The written word for fury has no separate English noun.
+
+@ 32:38
+HE: וְהָ֥יוּ לִ֖י לְעָ֑ם וַאֲנִ֕י אֶהְיֶ֥ה לָהֶ֖ם לֵאלֹהִֽים׃
+TOK: 0:וְהָ֥יוּ 1:לִ֖י 2:לְעָ֑ם 3:וַאֲנִ֕י 4:אֶהְיֶ֥ה 5:לָהֶ֖ם 6:לֵאלֹהִֽים׃
+EN: They will#0 be#0 My people, and I will#1 be#1 their God.
+g 0 = They will be
+g 1 = My
+g 2 = people
+g 3 = and I
+g 4 = will#1 be
+g 5 = their
+g 6 = God
+
+@ 32:39
+HE: וְנָתַתִּ֨י לָהֶ֜ם לֵ֤ב אֶחָד֙ וְדֶ֣רֶךְ אֶחָ֔ד לְיִרְאָ֥ה אוֹתִ֖י כָּל־הַיָּמִ֑ים לְט֣וֹב לָהֶ֔ם וְלִבְנֵיהֶ֖ם אַחֲרֵיהֶֽם׃
+TOK: 0:וְנָתַתִּ֨י 1:לָהֶ֜ם 2:לֵ֤ב 3:אֶחָד֙ 4:וְדֶ֣רֶךְ 5:אֶחָ֔ד 6:לְיִרְאָ֥ה 7:אוֹתִ֖י 8:כָּל־ 9:הַיָּמִ֑ים 10:לְט֣וֹב 11:לָהֶ֔ם 12:וְלִבְנֵיהֶ֖ם 13:אַחֲרֵיהֶֽם׃
+EN: I will#0 give them#0 one#0 heart and#0 one#1 way, so that they will#1 always fear Me for#0 their#0 own good#0 and#1 for#1 the good#1 of their#1 children after them#1.
+g 0 = I will give
+g 1 = them#0
+g 2 = heart
+g 3 = one#0
+g 4 = and#0 + way
+g 5 = one#1
+g 13 = after them
+g 6 = so that they will + fear
+g 7 = Me
+g 8 9 = always
+g 10 = for#0 + good#0 + the good
+g 11 = their#0 own
+g 12 = and#1 for + of their children
+
+@ 32:40
+HE: וְכָרַתִּ֤י לָהֶם֙ בְּרִ֣ית עוֹלָ֔ם אֲשֶׁ֤ר לֹֽא־אָשׁוּב֙ מֵאַ֣חֲרֵיהֶ֔ם לְהֵיטִיבִ֖י אוֹתָ֑ם וְאֶת־יִרְאָתִי֙ אֶתֵּ֣ן בִּלְבָבָ֔ם לְבִלְתִּ֖י ס֥וּר מֵעָלָֽי׃
+TOK: 0:וְכָרַתִּ֤י 1:לָהֶם֙ 2:בְּרִ֣ית 3:עוֹלָ֔ם 4:אֲשֶׁ֤ר 5:לֹֽא־ 6:אָשׁוּב֙ 7:מֵאַ֣חֲרֵיהֶ֔ם 8:לְהֵיטִיבִ֖י 9:אוֹתָ֑ם 10:וְאֶת־ 11:יִרְאָתִי֙ 12:אֶתֵּ֣ן 13:בִּלְבָבָ֔ם 14:לְבִלְתִּ֖י 15:ס֥וּר 16:מֵעָלָֽי׃
+EN: I#0 will#0 make an everlasting covenant with them#0: I#1 will#1 never#0 turn#0 away#0 from#0 doing good to them#1, and I#2 will#2 put My fear in their hearts, so that they will#3 never#1 turn#1 away#1 from#1 Me.
+g 0 = I#0 will make
+g 1 = with them
+g 2 = covenant
+g 3 = an everlasting
+g 7 = from#0
+g 11 = My fear
+g 13 = in their hearts
+g 14 = so that they will never
+g 15 = turn#1 away
+g 16 = from#1 Me
+s 4 = English introduces the covenant's commitment with a colon where the Hebrew has a relative.
+g 5 = never#0
+g 6 = I#1 will + turn#0 away
+g 8 = doing good
+g 9 = to them
+g 10 = and
+g 12 = I#2 will put
+
+@ 32:41
+HE: וְשַׂשְׂתִּ֥י עֲלֵיהֶ֖ם לְהֵטִ֣יב אוֹתָ֑ם וּנְטַעְתִּ֞ים בָּאָ֤רֶץ הַזֹּאת֙ בֶּאֱמֶ֔ת בְּכָל־לִבִּ֖י וּבְכָל־נַפְשִֽׁי׃
+TOK: 0:וְשַׂשְׂתִּ֥י 1:עֲלֵיהֶ֖ם 2:לְהֵטִ֣יב 3:אוֹתָ֑ם 4:וּנְטַעְתִּ֞ים 5:בָּאָ֤רֶץ 6:הַזֹּאת֙ 7:בֶּאֱמֶ֔ת 8:בְּכָל־ 9:לִבִּ֖י 10:וּבְכָל־ 11:נַפְשִֽׁי׃
+EN: Yes, I#0 will#0 rejoice in#0 doing them#0 good, and#0 I#1 will#1 faithfully plant them#1 in#1 this land with#0 all#0 My#0 heart and#1 with#1 all#1 My#1 soul.
+g 0 = Yes, I will rejoice
+g 1 = in#0
+g 5 = in#1 + land
+g 6 = this
+g 8 = with#0 all
+g 9 = My#0 heart
+g 10 = and#1 with all
+g 11 = My#1 soul
+g 2 = doing + good
+g 3 = them#0
+g 4 = and#0 I will + plant them
+g 7 = faithfully
+
+@ 32:42
+HE: כִּֽי־כֹה֙ אָמַ֣ר יְהוָ֔ה כַּאֲשֶׁ֤ר הֵבֵ֙אתִי֙ אֶל־הָעָ֣ם הַזֶּ֔ה אֵ֛ת כָּל־הָרָעָ֥ה הַגְּדוֹלָ֖ה הַזֹּ֑את כֵּ֣ן אָנֹכִ֞י מֵבִ֤יא עֲלֵיהֶם֙ אֶת־כָּל־הַטּוֹבָ֔ה אֲשֶׁ֥ר אָנֹכִ֖י דֹּבֵ֥ר עֲלֵיהֶֽם׃
+TOK: 0:כִּֽי־ 1:כֹה֙ 2:אָמַ֣ר 3:יְהוָ֔ה 4:כַּאֲשֶׁ֤ר 5:הֵבֵ֙אתִי֙ 6:אֶל־ 7:הָעָ֣ם 8:הַזֶּ֔ה 9:אֵ֛ת 10:כָּל־ 11:הָרָעָ֥ה 12:הַגְּדוֹלָ֖ה 13:הַזֹּ֑את 14:כֵּ֣ן 15:אָנֹכִ֞י 16:מֵבִ֤יא 17:עֲלֵיהֶם֙ 18:אֶת־ 19:כָּל־ 20:הַטּוֹבָ֔ה 21:אֲשֶׁ֥ר 22:אָנֹכִ֖י 23:דֹּבֵ֥ר 24:עֲלֵיהֶֽם׃
+EN: For this#0 is what the#0 LORD says: Just as I#0 have#0 brought all#0 this#1 great disaster on#0 this#2 people, so I#1 will bring on#1 them#0 all#1 the#1 good I#2 have#1 promised them#1.
+g 0 = For
+g 1 = this#0 is what
+g 2 = says
+g 3 = the#0 LORD
+g 4 = Just as
+g 5 = I#0 have brought
+g 6 = on#0
+g 7 = people
+g 8 = this#2
+g 10 = all#0
+g 11 = disaster
+g 12 = great
+g 13 = this#1
+g 14 = so
+g 19 = all#1
+g 20 = the#1 good
+g 22 = I#2
+g 23 = have#1 promised
+g 24 = them#1
+s 9 = Hebrew marks the disaster as the definite direct object. BSB puts it after brought.
+g 15 = I#1
+g 16 = will bring
+g 17 = on#1 them
+s 18 = Hebrew marks the good as the definite direct object of bring. BSB places it after the prepositional phrase.
+s 21 = The translation gives a contact relative after “the good.”
+
+@ 32:43
+HE: וְנִקְנָ֥ה הַשָּׂדֶ֖ה בָּאָ֣רֶץ הַזֹּ֑את אֲשֶׁ֣ר׀ אַתֶּ֣ם אֹמְרִ֗ים שְׁמָמָ֥ה הִיא֙ מֵאֵ֤ין אָדָם֙ וּבְהֵמָ֔ה נִתְּנָ֖ה בְּיַ֥ד הַכַּשְׂדִּֽים׃
+TOK: 0:וְנִקְנָ֥ה 1:הַשָּׂדֶ֖ה 2:בָּאָ֣רֶץ 3:הַזֹּ֑את 4:אֲשֶׁ֣ר׀ 5:אַתֶּ֣ם 6:אֹמְרִ֗ים 7:שְׁמָמָ֥ה 8:הִיא֙ 9:מֵאֵ֤ין 10:אָדָם֙ 11:וּבְהֵמָ֔ה 12:נִתְּנָ֖ה 13:בְּיַ֥ד 14:הַכַּשְׂדִּֽים׃
+EN: And fields will be bought in this land about which you are saying, ‘It is a desolation, without man or beast; it has been delivered into the#0 hands of the#1 Chaldeans.’
+g 0 = And + will be bought
+g 1 = fields
+g 2 = in + land
+g 3 = this
+g 4 = about which
+g 5 = you
+g 6 = are saying
+g 7 = a desolation
+g 8 = It is
+g 9 = without
+g 10 = man
+g 11 = or beast
+g 12 = it has been delivered
+g 13 = into the hands
+g 14 = of the Chaldeans
+
+@ 32:44
+HE: שָׂד֞וֹת בַּכֶּ֣סֶף יִקְנ֗וּ וְכָת֨וֹב בַּסֵּ֥פֶר׀ וְחָתוֹם֮ וְהָעֵ֣ד עֵדִים֒ בְּאֶ֨רֶץ בִּנְיָמִ֜ן וּבִסְבִיבֵ֣י יְרוּשָׁלִַ֗ם וּבְעָרֵ֤י יְהוּדָה֙ וּבְעָרֵ֣י הָהָ֔ר וּבְעָרֵ֥י הַשְּׁפֵלָ֖ה וּבְעָרֵ֣י הַנֶּ֑גֶב כִּֽי־אָשִׁ֥יב אֶת־שְׁבוּתָ֖ם נְאֻם־יְהוָֽה׃
+TOK: 0:שָׂד֞וֹת 1:בַּכֶּ֣סֶף 2:יִקְנ֗וּ 3:וְכָת֨וֹב 4:בַּסֵּ֥פֶר׀ 5:וְחָתוֹם֮ 6:וְהָעֵ֣ד 7:עֵדִים֒ 8:בְּאֶ֨רֶץ 9:בִּנְיָמִ֜ן 10:וּבִסְבִיבֵ֣י 11:יְרוּשָׁלִַ֗ם 12:וּבְעָרֵ֤י 13:יְהוּדָה֙ 14:וּבְעָרֵ֣י 15:הָהָ֔ר 16:וּבְעָרֵ֥י 17:הַשְּׁפֵלָ֖ה 18:וּבְעָרֵ֣י 19:הַנֶּ֑גֶב 20:כִּֽי־ 21:אָשִׁ֥יב 22:אֶת־ 23:שְׁבוּתָ֖ם 24:נְאֻם־ 25:יְהוָֽה׃
+EN: Fields will#0 be#0 purchased with silver, and#0 deeds will#1 be#1 signed, sealed, and#1 witnessed in#0 the#0 land of#0 Benjamin, in#1 the#1 areas surrounding Jerusalem, and#2 in#2 the#2 cities#0 of#1 Judah—the#3 cities#1 of#2 the#4 hill country, the#5 foothills, and#3 the#6 Negev—because I will#2 restore them from captivity, declares the#7 LORD.”
+g 0 = Fields
+g 1 = with silver
+g 2 = will#0 be purchased
+g 3 = and#0 + will#1 be signed
+g 4 = deeds
+g 5 = sealed
+g 8 = in#0 the land
+g 9 = of#0 Benjamin
+g 10 = in#1 the areas surrounding
+g 11 = Jerusalem
+g 12 = and#2 in the cities
+g 13 = of#1 Judah
+g 14 = the#3 cities
+g 15 = of#2 the hill country
+g 17 = the#5 foothills
+g 18 = and#3
+g 19 = the#6 Negev
+g 20 = because
+g 21 = I will restore them
+g 23 = from captivity
+g 24 = declares
+g 25 = the#7 LORD
+g 6 7 = and#1 witnessed
+s 16 = The Hebrew repeats the city noun for the foothills. BSB uses the single occurrence before the hill country to govern the list.
+s 22 = Hebrew marks captivity as the object of restoring. BSB treats it as the state from which the people are restored.

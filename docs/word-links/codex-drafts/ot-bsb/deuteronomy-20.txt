@@ -1,0 +1,426 @@
+# Old Testament BSB review: Deuteronomy 20
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 20:1
+HE: כִּֽי־תֵצֵ֨א לַמִּלְחָמָ֜ה עַל־אֹיְבֶ֗יךָ וְֽרָאִ֜יתָ ס֤וּס וָרֶ֙כֶב֙ עַ֚ם רַ֣ב מִמְּךָ֔ לֹ֥א תִירָ֖א מֵהֶ֑ם כִּֽי־יְהוָ֤ה אֱלֹהֶ֙יךָ֙ עִמָּ֔ךְ הַמַּֽעַלְךָ֖ מֵאֶ֥רֶץ מִצְרָֽיִם׃
+TOK: 0:כִּֽי־ 1:תֵצֵ֨א 2:לַמִּלְחָמָ֜ה 3:עַל־ 4:אֹיְבֶ֗יךָ 5:וְֽרָאִ֜יתָ 6:ס֤וּס 7:וָרֶ֙כֶב֙ 8:עַ֚ם 9:רַ֣ב 10:מִמְּךָ֔ 11:לֹ֥א 12:תִירָ֖א 13:מֵהֶ֑ם 14:כִּֽי־ 15:יְהוָ֤ה 16:אֱלֹהֶ֙יךָ֙ 17:עִמָּ֔ךְ 18:הַמַּֽעַלְךָ֖ 19:מֵאֶ֥רֶץ 20:מִצְרָֽיִם׃
+EN: When you#0 go out#0 to war against your#0 enemies and#0 see horses, chariots, and#1 an army larger than yours, do not be afraid of#0 them; for the#0 LORD your#1 God, who brought you#1 out#1 of#1 the#1 land of#2 Egypt, is with you#2.
+g 0 = When
+g 1 = you#0 go out
+g 2 = to war
+g 3 = against
+g 4 = your#0 enemies
+g 5 = and#0 see
+g 6 = horses
+g 7 = chariots
+g 8 = an army
+g 9 = larger
+g 10 = than yours
+g 11 = do not
+g 12 = be afraid
+g 13 = of#0 them
+g 14 = for
+g 15 = the#0 LORD
+g 16 = your#1 God
+g 17 = with you
+g 18 = who brought you
+g 19 = out#1 of the land
+g 20 = of#2 Egypt
+t and#1 = Supplied list coordinator before the third sight.
+t is = Supplied copula in the statement of presence.
+
+@ 20:2
+HE: וְהָיָ֕ה כְּקָֽרָבְכֶ֖ם אֶל־הַמִּלְחָמָ֑ה וְנִגַּ֥שׁ הַכֹּהֵ֖ן וְדִבֶּ֥ר אֶל־הָעָֽם׃
+TOK: 0:וְהָיָ֕ה 1:כְּקָֽרָבְכֶ֖ם 2:אֶל־ 3:הַמִּלְחָמָ֑ה 4:וְנִגַּ֥שׁ 5:הַכֹּהֵ֖ן 6:וְדִבֶּ֥ר 7:אֶל־ 8:הָעָֽם׃
+EN: When you are about to#0 go into battle, the#0 priest is to#1 come forward and address the#1 army,
+g 1 = When you are about to go
+g 2 = into
+g 3 = battle
+g 4 = is to come forward
+g 5 = the#0 priest
+g 6 = and address
+g 8 = the#1 army
+s 0 = The introductory verb of happening is implicit in the temporal clause.
+s 7 = The direction to the army is expressed through the direct object of “address”.
+
+@ 20:3
+HE: וְאָמַ֤ר אֲלֵהֶם֙ שְׁמַ֣ע יִשְׂרָאֵ֔ל אַתֶּ֨ם קְרֵבִ֥ים הַיּ֛וֹם לַמִּלְחָמָ֖ה עַל־אֹיְבֵיכֶ֑ם אַל־יֵרַ֣ךְ לְבַבְכֶ֗ם אַל־תִּֽירְא֧וּ וְאַֽל־תַּחְפְּז֛וּ וְאַל־תַּֽעַרְצ֖וּ מִפְּנֵיהֶֽם׃
+TOK: 0:וְאָמַ֤ר 1:אֲלֵהֶם֙ 2:שְׁמַ֣ע 3:יִשְׂרָאֵ֔ל 4:אַתֶּ֨ם 5:קְרֵבִ֥ים 6:הַיּ֛וֹם 7:לַמִּלְחָמָ֖ה 8:עַל־ 9:אֹיְבֵיכֶ֑ם 10:אַל־ 11:יֵרַ֣ךְ 12:לְבַבְכֶ֗ם 13:אַל־ 14:תִּֽירְא֧וּ 15:וְאַֽל־ 16:תַּחְפְּז֛וּ 17:וְאַל־ 18:תַּֽעַרְצ֖וּ 19:מִפְּנֵיהֶֽם׃
+EN: saying to them#0, “Hear, O Israel, today you are going into battle with your enemies. Do not#0 be#0 fainthearted or#0 afraid; do not#1 be#1 alarmed or#1 terrified because of them#1.
+g 0 = saying
+g 1 = to them
+g 2 = Hear
+g 3 = Israel
+g 4 = you
+g 5 = are going
+g 6 = today
+g 7 = into battle
+g 8 = with
+g 9 = your enemies
+g 10 = Do not
+g 11 12 = be#0 fainthearted
+g 13 = or#0
+g 14 = afraid
+g 15 = do not
+g 16 = be#1 alarmed
+g 17 = or#1
+g 18 = terrified
+g 19 = because of them
+t O = Supplied vocative marker.
+
+@ 20:4
+HE: כִּ֚י יְהוָ֣ה אֱלֹֽהֵיכֶ֔ם הַהֹלֵ֖ךְ עִמָּכֶ֑ם לְהִלָּחֵ֥ם לָכֶ֛ם עִם־אֹיְבֵיכֶ֖ם לְהוֹשִׁ֥יעַ אֶתְכֶֽם׃
+TOK: 0:כִּ֚י 1:יְהוָ֣ה 2:אֱלֹֽהֵיכֶ֔ם 3:הַהֹלֵ֖ךְ 4:עִמָּכֶ֑ם 5:לְהִלָּחֵ֥ם 6:לָכֶ֛ם 7:עִם־ 8:אֹיְבֵיכֶ֖ם 9:לְהוֹשִׁ֥יעַ 10:אֶתְכֶֽם׃
+EN: For the#0 LORD your#0 God goes with you#0 to#0 fight for you#1 against your#1 enemies, to#1 give you#2 the#1 victory.”
+g 0 = For
+g 1 = the#0 LORD
+g 2 = your#0 God
+g 3 = goes
+g 4 = with you
+g 5 = to#0 fight
+g 6 = for you
+g 7 = against
+g 8 = your#1 enemies
+g 9 = to#1 give + the#1 victory
+g 10 = you#2
+
+@ 20:5
+HE: וְדִבְּר֣וּ הַשֹּֽׁטְרִים֮ אֶל־הָעָ֣ם לֵאמֹר֒ מִֽי־הָאִ֞ישׁ אֲשֶׁ֨ר בָּנָ֤ה בַֽיִת־חָדָשׁ֙ וְלֹ֣א חֲנָכ֔וֹ יֵלֵ֖ךְ וְיָשֹׁ֣ב לְבֵית֑וֹ פֶּן־יָמוּת֙ בַּמִּלְחָמָ֔ה וְאִ֥ישׁ אַחֵ֖ר יַחְנְכֶֽנּוּ׃
+TOK: 0:וְדִבְּר֣וּ 1:הַשֹּֽׁטְרִים֮ 2:אֶל־ 3:הָעָ֣ם 4:לֵאמֹר֒ 5:מִֽי־ 6:הָאִ֞ישׁ 7:אֲשֶׁ֨ר 8:בָּנָ֤ה 9:בַֽיִת־ 10:חָדָשׁ֙ 11:וְלֹ֣א 12:חֲנָכ֔וֹ 13:יֵלֵ֖ךְ 14:וְיָשֹׁ֣ב 15:לְבֵית֑וֹ 16:פֶּן־ 17:יָמוּת֙ 18:בַּמִּלְחָמָ֔ה 19:וְאִ֥ישׁ 20:אַחֵ֖ר 21:יַחְנְכֶֽנּוּ׃
+EN: Furthermore, the#0 officers are to address the#1 army, saying, “Has any man#0 built a new house and#0 not dedicated it#0? Let him return home, or he may die in battle and#1 another man#1 dedicate it#1.
+g 0 = Furthermore + are to address
+g 1 = the#0 officers
+g 3 = the#1 army
+g 4 = saying
+g 5 = any
+g 6 = man#0
+g 8 = Has + built
+g 9 = a + house
+g 10 = new
+g 11 = and#0 not
+g 12 = dedicated it
+g 13 14 = Let him return
+g 15 = home
+g 16 = or
+g 17 = he may die
+g 18 = in battle
+g 19 = and#1 + man#1
+g 20 = another
+g 21 = dedicate it
+s 2 = The direction to the army is expressed through the direct object of “address”.
+s 7 = The relative is implicit in the English question.
+
+@ 20:6
+HE: וּמִֽי־הָאִ֞ישׁ אֲשֶׁר־נָטַ֥ע כֶּ֙רֶם֙ וְלֹ֣א חִלְּל֔וֹ יֵלֵ֖ךְ וְיָשֹׁ֣ב לְבֵית֑וֹ פֶּן־יָמוּת֙ בַּמִּלְחָמָ֔ה וְאִ֥ישׁ אַחֵ֖ר יְחַלְּלֶֽנּוּ׃
+TOK: 0:וּמִֽי־ 1:הָאִ֞ישׁ 2:אֲשֶׁר־ 3:נָטַ֥ע 4:כֶּ֙רֶם֙ 5:וְלֹ֣א 6:חִלְּל֔וֹ 7:יֵלֵ֖ךְ 8:וְיָשֹׁ֣ב 9:לְבֵית֑וֹ 10:פֶּן־ 11:יָמוּת֙ 12:בַּמִּלְחָמָ֔ה 13:וְאִ֥ישׁ 14:אַחֵ֖ר 15:יְחַלְּלֶֽנּוּ׃
+EN: Has any man#0 planted a vineyard and#0 not begun to enjoy#0 its#0 fruit#0? Let him return home, or he may die in battle and#1 another man#1 enjoy#1 its#1 fruit#1.
+g 0 = any
+g 1 = man#0
+g 3 = Has + planted
+g 4 = a vineyard
+g 5 = and#0 not
+g 6 = begun to enjoy its fruit
+g 7 8 = Let him return
+g 9 = home
+g 10 = or
+g 11 = he may die
+g 12 = in battle
+g 13 = and#1 + man#1
+g 14 = another
+g 15 = enjoy#1 its fruit
+s 2 = The relative is implicit in the English question.
+
+@ 20:7
+HE: וּמִֽי־הָאִ֞ישׁ אֲשֶׁר־אֵרַ֤שׂ אִשָּׁה֙ וְלֹ֣א לְקָחָ֔הּ יֵלֵ֖ךְ וְיָשֹׁ֣ב לְבֵית֑וֹ פֶּן־יָמוּת֙ בַּמִּלְחָמָ֔ה וְאִ֥ישׁ אַחֵ֖ר יִקָּחֶֽנָּה׃
+TOK: 0:וּמִֽי־ 1:הָאִ֞ישׁ 2:אֲשֶׁר־ 3:אֵרַ֤שׂ 4:אִשָּׁה֙ 5:וְלֹ֣א 6:לְקָחָ֔הּ 7:יֵלֵ֖ךְ 8:וְיָשֹׁ֣ב 9:לְבֵית֑וֹ 10:פֶּן־ 11:יָמוּת֙ 12:בַּמִּלְחָמָ֔ה 13:וְאִ֥ישׁ 14:אַחֵ֖ר 15:יִקָּחֶֽנָּה׃
+EN: Has any man#0 become pledged to a woman and#0 not married her#0? Let him return home, or he may die in battle and#1 another man#1 marry her#1.”
+g 0 = any
+g 1 = man#0
+g 3 = Has + become pledged to
+g 4 = a woman
+g 5 = and#0 not
+g 6 = married her
+g 7 8 = Let him return
+g 9 = home
+g 10 = or
+g 11 = he may die
+g 12 = in battle
+g 13 = and#1 + man#1
+g 14 = another
+g 15 = marry her
+s 2 = The relative is implicit in the English question.
+
+@ 20:8
+HE: וְיָסְפ֣וּ הַשֹּׁטְרִים֮ לְדַבֵּ֣ר אֶל־הָעָם֒ וְאָמְר֗וּ מִי־הָאִ֤ישׁ הַיָּרֵא֙ וְרַ֣ךְ הַלֵּבָ֔ב יֵלֵ֖ךְ וְיָשֹׁ֣ב לְבֵית֑וֹ וְלֹ֥א יִמַּ֛ס אֶת־לְבַ֥ב אֶחָ֖יו כִּלְבָבֽוֹ׃
+TOK: 0:וְיָסְפ֣וּ 1:הַשֹּׁטְרִים֮ 2:לְדַבֵּ֣ר 3:אֶל־ 4:הָעָם֒ 5:וְאָמְר֗וּ 6:מִי־ 7:הָאִ֤ישׁ 8:הַיָּרֵא֙ 9:וְרַ֣ךְ 10:הַלֵּבָ֔ב 11:יֵלֵ֖ךְ 12:וְיָשֹׁ֣ב 13:לְבֵית֑וֹ 14:וְלֹ֥א 15:יִמַּ֛ס 16:אֶת־ 17:לְבַ֥ב 18:אֶחָ֖יו 19:כִּלְבָבֽוֹ׃
+EN: Then the#0 officers shall speak further to the#1 army, saying, “Is any man afraid or fainthearted? Let him return home, so that the#2 hearts of his#0 brothers will not melt like his#1 own.”
+g 0 = Then + further
+g 1 = the#0 officers
+g 2 = shall speak
+g 3 = to
+g 4 = the#1 army
+g 5 = saying
+g 6 = any
+g 7 = man
+g 8 = afraid
+g 9 10 = or fainthearted
+g 11 12 = Let him return
+g 13 = home
+g 14 = so that + not
+g 15 = will + melt
+g 17 = the#2 hearts
+g 18 = of his brothers
+g 19 = like his own
+s 16 = The object marker has no English counterpart.
+t Is = Supplied copula before the predicates describing the man.
+
+@ 20:9
+HE: וְהָיָ֛ה כְּכַלֹּ֥ת הַשֹּׁטְרִ֖ים לְדַבֵּ֣ר אֶל־הָעָ֑ם וּפָ֥קְד֛וּ שָׂרֵ֥י צְבָא֖וֹת בְּרֹ֥אשׁ הָעָֽם׃
+TOK: 0:וְהָיָ֛ה 1:כְּכַלֹּ֥ת 2:הַשֹּׁטְרִ֖ים 3:לְדַבֵּ֣ר 4:אֶל־ 5:הָעָ֑ם 6:וּפָ֥קְד֛וּ 7:שָׂרֵ֥י 8:צְבָא֖וֹת 9:בְּרֹ֥אשׁ 10:הָעָֽם׃
+EN: When the#0 officers have finished addressing the#1 army, they are to#0 appoint commanders to#1 lead it.
+g 1 = When + have finished
+g 2 = the#0 officers
+g 3 = addressing
+g 5 = the#1 army
+g 6 = they are to appoint
+g 7 8 = commanders
+g 9 10 = to#1 lead it
+s 0 = The introductory verb of happening is implicit in the temporal clause.
+s 4 = The direction to the army is expressed through the direct object of “addressing”.
+
+@ 20:10
+HE: כִּֽי־תִקְרַ֣ב אֶל־עִ֔יר לְהִלָּחֵ֖ם עָלֶ֑יהָ וְקָרָ֥אתָ אֵלֶ֖יהָ לְשָׁלֽוֹם׃
+TOK: 0:כִּֽי־ 1:תִקְרַ֣ב 2:אֶל־ 3:עִ֔יר 4:לְהִלָּחֵ֖ם 5:עָלֶ֑יהָ 6:וְקָרָ֥אתָ 7:אֵלֶ֖יהָ 8:לְשָׁלֽוֹם׃
+EN: When you#0 approach a city to#0 fight against it, you#1 are to#1 make an offer of peace.
+g 0 = When
+g 1 = you#0 approach
+g 3 = a city
+g 4 = to#0 fight
+g 5 = against it
+g 6 = you#1 are to make an offer
+g 8 = of peace
+s 2 = The directional preposition is implicit in the direct object of “approach”.
+s 7 = The recipient of the offer is implicit from the preceding reference to the city.
+
+@ 20:11
+HE: וְהָיָה֙ אִם־שָׁל֣וֹם תַּֽעַנְךָ֔ וּפָתְחָ֖ה לָ֑ךְ וְהָיָ֞ה כָּל־הָעָ֣ם הַנִּמְצָא־בָ֗הּ יִהְי֥וּ לְךָ֛ לָמַ֖ס וַעֲבָדֽוּךָ׃
+TOK: 0:וְהָיָה֙ 1:אִם־ 2:שָׁל֣וֹם 3:תַּֽעַנְךָ֔ 4:וּפָתְחָ֖ה 5:לָ֑ךְ 6:וְהָיָ֞ה 7:כָּל־ 8:הָעָ֣ם 9:הַנִּמְצָא־ 10:בָ֗הּ 11:יִהְי֥וּ 12:לְךָ֛ 13:לָמַ֖ס 14:וַעֲבָדֽוּךָ׃
+EN: If they accept your offer of peace and open their gates, all the people there will become forced laborers to serve you.
+g 1 = If
+g 2 = of peace
+g 3 = they accept + your
+g 4 = and open
+g 7 = all
+g 8 = the people
+g 9 10 = there
+g 11 = will become
+g 13 = forced laborers
+g 14 = to serve you
+s 0 6 = The introductory occurrence forms are implicit in the English conditional.
+s 5 = The recipient of the opening is implicit in the English condition.
+s 12 = The beneficiary of the labor is expressed by “you” in the following verb with its own suffix.
+t offer = Supplied noun expressing the earlier offer.
+t their gates = Supplied object of “open”.
+
+@ 20:12
+HE: וְאִם־לֹ֤א תַשְׁלִים֙ עִמָּ֔ךְ וְעָשְׂתָ֥ה עִמְּךָ֖ מִלְחָמָ֑ה וְצַרְתָּ֖ עָלֶֽיהָ׃
+TOK: 0:וְאִם־ 1:לֹ֤א 2:תַשְׁלִים֙ 3:עִמָּ֔ךְ 4:וְעָשְׂתָ֥ה 5:עִמְּךָ֖ 6:מִלְחָמָ֑ה 7:וְצַרְתָּ֖ 8:עָלֶֽיהָ׃
+EN: But if they refuse to#0 make peace with you#0 and wage war against you#1, lay siege to#1 that city.
+g 0 = But if
+g 1 = they refuse
+g 2 = to#0 make peace
+g 3 = with you
+g 4 = and wage
+g 5 = against you
+g 6 = war
+g 7 = lay siege
+g 8 = to#1 that city // Common noun restating the pronoun object of the preposition.
+
+@ 20:13
+HE: וּנְתָנָ֛הּ יְהוָ֥ה אֱלֹהֶ֖יךָ בְּיָדֶ֑ךָ וְהִכִּיתָ֥ אֶת־כָּל־זְכוּרָ֖הּ לְפִי־חָֽרֶב׃
+TOK: 0:וּנְתָנָ֛הּ 1:יְהוָ֥ה 2:אֱלֹהֶ֖יךָ 3:בְּיָדֶ֑ךָ 4:וְהִכִּיתָ֥ 5:אֶת־ 6:כָּל־ 7:זְכוּרָ֖הּ 8:לְפִי־ 9:חָֽרֶב׃
+EN: When the#0 LORD your#0 God has delivered it into your#1 hand, you must put every male to the#1 sword.
+g 0 = When + has delivered it
+g 1 = the#0 LORD
+g 2 = your#0 God
+g 3 = into your hand
+g 4 = you must put
+g 6 = every
+g 7 = male
+g 8 9 = to the sword
+s 5 = The object marker has no English counterpart.
+
+@ 20:14
+HE: רַ֣ק הַ֠נָּשִׁים וְהַטַּ֨ף וְהַבְּהֵמָ֜ה וְכֹל֩ אֲשֶׁ֨ר יִהְיֶ֥ה בָעִ֛יר כָּל־שְׁלָלָ֖הּ תָּבֹ֣ז לָ֑ךְ וְאָֽכַלְתָּ֙ אֶת־שְׁלַ֣ל אֹיְבֶ֔יךָ אֲשֶׁ֥ר נָתַ֛ן יְהוָ֥ה אֱלֹהֶ֖יךָ לָֽךְ׃
+TOK: 0:רַ֣ק 1:הַ֠נָּשִׁים 2:וְהַטַּ֨ף 3:וְהַבְּהֵמָ֜ה 4:וְכֹל֩ 5:אֲשֶׁ֨ר 6:יִהְיֶ֥ה 7:בָעִ֛יר 8:כָּל־ 9:שְׁלָלָ֖הּ 10:תָּבֹ֣ז 11:לָ֑ךְ 12:וְאָֽכַלְתָּ֙ 13:אֶת־ 14:שְׁלַ֣ל 15:אֹיְבֶ֔יךָ 16:אֲשֶׁ֥ר 17:נָתַ֛ן 18:יְהוָ֥ה 19:אֱלֹהֶ֖יךָ 20:לָֽךְ׃
+EN: But the#0 women, children, livestock, and#0 whatever else is in the#1 city—all its spoil#0—you#0 may take as plunder, and#1 you#1 shall use the#2 spoil#1 of your#0 enemies that the#3 LORD your#1 God gives you#2.
+g 0 = But
+g 1 = the#0 women
+g 2 = children
+g 3 = livestock
+g 4 5 = and#0 whatever
+g 6 = is
+g 7 = in the city
+g 8 = all
+g 9 = its spoil
+g 10 = you#0 may take as plunder
+g 12 = and#1 you shall use
+g 14 = the#2 spoil
+g 15 = of your enemies
+g 16 = that
+g 17 = gives
+g 18 = the#3 LORD
+g 19 = your#1 God
+g 20 = you#2
+s 11 = The beneficiary is implicit in taking spoils.
+s 13 = The object marker has no English counterpart.
+t else = Supplied indication that the list is being completed.
+
+@ 20:15
+HE: כֵּ֤ן תַּעֲשֶׂה֙ לְכָל־הֶ֣עָרִ֔ים הָרְחֹקֹ֥ת מִמְּךָ֖ מְאֹ֑ד אֲשֶׁ֛ר לֹא־מֵעָרֵ֥י הַגּֽוֹיִם־הָאֵ֖לֶּה הֵֽנָּה׃
+TOK: 0:כֵּ֤ן 1:תַּעֲשֶׂה֙ 2:לְכָל־ 3:הֶ֣עָרִ֔ים 4:הָרְחֹקֹ֥ת 5:מִמְּךָ֖ 6:מְאֹ֑ד 7:אֲשֶׁ֛ר 8:לֹא־ 9:מֵעָרֵ֥י 10:הַגּֽוֹיִם־ 11:הָאֵ֖לֶּה 12:הֵֽנָּה׃
+EN: This is how you#0 are#0 to#0 treat all the#0 cities that are#1 far away from you#1 and do not belong to#1 the#1 nations nearby.
+g 0 = This is how
+g 1 = you#0 are to treat
+g 2 = all
+g 3 = the#0 cities
+g 4 = that#0 + far away
+g 5 = from you
+g 8 = not
+g 9 = do + belong to
+g 10 = the#1 nations
+g 11 = nearby
+s 6 = The intensity of “very” is implicit in “far away”.
+s 7 = This relative is implicit in the coordinated English modifier.
+s 12 = The pronoun referring to the specified cities is implicit in the clause.
+t are#1 = Supplied copula before “far away”.
+t and = Supplied coordination of the two qualifiers.
+
+@ 20:16
+HE: רַ֗ק מֵעָרֵ֤י הָֽעַמִּים֙ הָאֵ֔לֶּה אֲשֶׁר֙ יְהוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ נַחֲלָ֑ה לֹ֥א תְחַיֶּ֖ה כָּל־נְשָׁמָֽה׃
+TOK: 0:רַ֗ק 1:מֵעָרֵ֤י 2:הָֽעַמִּים֙ 3:הָאֵ֔לֶּה 4:אֲשֶׁר֙ 5:יְהוָ֣ה 6:אֱלֹהֶ֔יךָ 7:נֹתֵ֥ן 8:לְךָ֖ 9:נַחֲלָ֑ה 10:לֹ֥א 11:תְחַיֶּ֖ה 12:כָּל־ 13:נְשָׁמָֽה׃
+EN: However, in the#0 cities of the#1 nations that#0 the#2 LORD your God is giving you#0 as an inheritance, you#1 must not leave alive anything that#1 breathes.
+g 0 = However
+g 1 = in the cities
+g 2 = of the nations
+g 4 = that#0
+g 5 = the#2 LORD
+g 6 = your God
+g 7 = is giving
+g 8 = you#0
+g 9 = an inheritance
+g 10 = not
+g 11 = you#1 must + leave alive
+g 12 = anything
+g 13 = that#1 breathes
+s 3 = The demonstrative specifying these nations is implicit.
+t as = Supplied description of the land’s function as an inheritance.
+
+@ 20:17
+HE: כִּֽי־הַחֲרֵ֣ם תַּחֲרִימֵ֗ם הַחִתִּ֤י וְהָאֱמֹרִי֙ הַכְּנַעֲנִ֣י וְהַפְּרִזִּ֔י הַחִוִּ֖י וְהַיְבוּסִ֑י כַּאֲשֶׁ֥ר צִוְּךָ֖ יְהוָ֥ה אֱלֹהֶֽיךָ׃
+TOK: 0:כִּֽי־ 1:הַחֲרֵ֣ם 2:תַּחֲרִימֵ֗ם 3:הַחִתִּ֤י 4:וְהָאֱמֹרִי֙ 5:הַכְּנַעֲנִ֣י 6:וְהַפְּרִזִּ֔י 7:הַחִוִּ֖י 8:וְהַיְבוּסִ֑י 9:כַּאֲשֶׁ֥ר 10:צִוְּךָ֖ 11:יְהוָ֥ה 12:אֱלֹהֶֽיךָ׃
+EN: For you#0 must devote them to complete destruction—the#0 Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites—as the#1 LORD your God has commanded you#1,
+g 0 = For
+g 1 2 = you#0 must devote them to complete destruction
+g 3 = the#0 Hittites
+g 4 = Amorites
+g 5 = Canaanites
+g 6 = Perizzites
+g 7 = Hivites
+g 8 = and Jebusites
+g 9 = as
+g 10 = has commanded you
+g 11 = the#1 LORD
+g 12 = your God
+
+@ 20:18
+HE: לְמַ֗עַן אֲשֶׁ֨ר לֹֽא־יְלַמְּד֤וּ אֶתְכֶם֙ לַעֲשׂ֔וֹת כְּכֹל֙ תּֽוֹעֲבֹתָ֔ם אֲשֶׁ֥ר עָשׂ֖וּ לֵֽאלֹהֵיהֶ֑ם וַחֲטָאתֶ֖ם לַיהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:לְמַ֗עַן 1:אֲשֶׁ֨ר 2:לֹֽא־ 3:יְלַמְּד֤וּ 4:אֶתְכֶם֙ 5:לַעֲשׂ֔וֹת 6:כְּכֹל֙ 7:תּֽוֹעֲבֹתָ֔ם 8:אֲשֶׁ֥ר 9:עָשׂ֖וּ 10:לֵֽאלֹהֵיהֶ֑ם 11:וַחֲטָאתֶ֖ם 12:לַיהוָ֥ה 13:אֱלֹהֵיכֶֽם׃
+EN: so#0 that they#0 cannot teach you#0 to#0 do#0 all the#0 detestable things they#1 do#1 for their gods, and so#1 cause you#1 to#1 sin against the#1 LORD your God.
+g 0 1 = so#0 that
+g 2 = cannot
+g 3 = they#0 + teach
+g 4 = you#0
+g 5 = to#0 do
+g 6 = all
+g 7 = the#0 detestable things
+g 9 = they#1 do
+g 10 = for their gods
+g 11 = and so cause you to sin
+g 12 = against the LORD
+g 13 = your God
+s 8 = The relative is implicit in “things they do”.
+
+@ 20:19
+HE: כִּֽי־תָצ֣וּר אֶל־עִיר֩ יָמִ֨ים רַבִּ֜ים לְֽהִלָּחֵ֧ם עָלֶ֣יהָ לְתָפְשָׂ֗הּ לֹֽא־תַשְׁחִ֤ית אֶת־עֵצָהּ֙ לִנְדֹּ֤חַ עָלָיו֙ גַּרְזֶ֔ן כִּ֚י מִמֶּ֣נּוּ תֹאכֵ֔ל וְאֹת֖וֹ לֹ֣א תִכְרֹ֑ת כִּ֤י הָֽאָדָם֙ עֵ֣ץ הַשָּׂדֶ֔ה לָבֹ֥א מִפָּנֶ֖יךָ בַּמָּצֽוֹר׃
+TOK: 0:כִּֽי־ 1:תָצ֣וּר 2:אֶל־ 3:עִיר֩ 4:יָמִ֨ים 5:רַבִּ֜ים 6:לְֽהִלָּחֵ֧ם 7:עָלֶ֣יהָ 8:לְתָפְשָׂ֗הּ 9:לֹֽא־ 10:תַשְׁחִ֤ית 11:אֶת־ 12:עֵצָהּ֙ 13:לִנְדֹּ֤חַ 14:עָלָיו֙ 15:גַּרְזֶ֔ן 16:כִּ֚י 17:מִמֶּ֣נּוּ 18:תֹאכֵ֔ל 19:וְאֹת֖וֹ 20:לֹ֣א 21:תִכְרֹ֑ת 22:כִּ֤י 23:הָֽאָדָם֙ 24:עֵ֣ץ 25:הַשָּׂדֶ֔ה 26:לָבֹ֥א 27:מִפָּנֶ֖יךָ 28:בַּמָּצֽוֹר׃
+EN: When you#0 lay siege to#0 a city for an#0 extended time while fighting against it#0 to#1 capture it#1, you#1 must#0 not#0 destroy its trees#0 by putting an#1 axe to#2 them#0, because you#2 can eat their fruit. You must#1 not#1 cut them#1 down. Are the#0 trees#1 of the#1 field human, that you#3 should besiege them#2?
+g 0 = When
+g 1 = you#0 lay siege
+g 2 = to#0
+g 3 = a city
+g 4 = time
+g 5 = an#0 extended
+g 6 = while fighting
+g 7 = against it
+g 8 = to#1 capture it
+g 9 = not#0
+g 10 = you#1 must + destroy
+g 12 = its trees
+g 13 = by putting
+g 14 = to#2 them
+g 15 = an#1 axe
+g 16 = because
+g 17 = their fruit // Common noun specifying the part of the trees eaten in the phrase “from it”.
+g 18 = you#2 can eat
+g 19 = them#1
+g 20 = not#1
+g 21 = You must + cut + down
+g 22 = that
+g 23 = human
+g 24 = the#0 trees
+g 25 = of the field
+g 26 27 28 = you#3 should besiege them
+s 11 = The object marker has no English counterpart.
+t Are = Supplied interrogative copula.
+t for = Supplied duration marker.
+
+@ 20:20
+HE: רַ֞ק עֵ֣ץ אֲשֶׁר־תֵּדַ֗ע כִּֽי־לֹא־עֵ֤ץ מַאֲכָל֙ ה֔וּא אֹת֥וֹ תַשְׁחִ֖ית וְכָרָ֑תָּ וּבָנִ֣יתָ מָצ֗וֹר עַל־הָעִיר֙ אֲשֶׁר־הִ֨וא עֹשָׂ֧ה עִמְּךָ֛ מִלְחָמָ֖ה עַ֥ד רִדְתָּֽהּ׃
+TOK: 0:רַ֞ק 1:עֵ֣ץ 2:אֲשֶׁר־ 3:תֵּדַ֗ע 4:כִּֽי־ 5:לֹא־ 6:עֵ֤ץ 7:מַאֲכָל֙ 8:ה֔וּא 9:אֹת֥וֹ 10:תַשְׁחִ֖ית 11:וְכָרָ֑תָּ 12:וּבָנִ֣יתָ 13:מָצ֗וֹר 14:עַל־ 15:הָעִיר֙ 16:אֲשֶׁר־ 17:הִ֨וא 18:עֹשָׂ֧ה 19:עִמְּךָ֛ 20:מִלְחָמָ֖ה 21:עַ֥ד 22:רִדְתָּֽהּ׃
+EN: But you#0 may destroy the#0 trees that#0 you#1 know do not produce fruit. Use them to build siege works against#0 the#1 city that#1 is waging war against#1 you#2, until it falls.
+g 0 = But
+g 1 = the#0 trees
+g 2 = that#0
+g 3 = you#1 know
+g 5 = not
+g 6 7 = produce fruit
+g 8 = do
+g 9 = them
+g 10 = you#0 may destroy
+g 12 = to build
+g 13 = siege works
+g 14 = against#0
+g 15 = the#1 city
+g 16 = that#1
+g 18 = is waging
+g 19 = against#1 you
+g 20 = war
+g 21 = until
+g 22 = it falls
+s 4 = The clause marker is implicit after “know”.
+s 11 = The cutting down is implicit between destroying the trees and building siege works.
+s 17 = The subject pronoun is implicit in the preceding relative “that”.
+t Use = Supplied verb connecting the trees with the construction of the siege works.

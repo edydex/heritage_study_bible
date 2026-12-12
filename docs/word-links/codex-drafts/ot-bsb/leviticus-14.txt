@@ -1,0 +1,1094 @@
+# Old Testament BSB review: Leviticus 14
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 14:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = “Saying” is implicit in the speech introduction.
+
+@ 14:2
+HE: זֹ֤את תִּֽהְיֶה֙ תּוֹרַ֣ת הַמְּצֹרָ֔ע בְּי֖וֹם טָהֳרָת֑וֹ וְהוּבָ֖א אֶל־הַכֹּהֵֽן׃
+TOK: 0:זֹ֤את 1:תִּֽהְיֶה֙ 2:תּוֹרַ֣ת 3:הַמְּצֹרָ֔ע 4:בְּי֖וֹם 5:טָהֳרָת֑וֹ 6:וְהוּבָ֖א 7:אֶל־ 8:הַכֹּהֵֽן׃
+EN: “This is#0 the#0 law for the#1 one afflicted with a skin disease on the#2 day of his cleansing, when he is#1 brought to the#3 priest.
+g 0 = This
+g 1 = is#0
+g 2 = the#0 law
+g 3 = for the one afflicted with a skin disease
+g 4 = on the day
+g 5 = of his cleansing
+g 6 = when he is brought
+g 7 = to
+g 8 = the#3 priest
+
+@ 14:3
+HE: וְיָצָא֙ הַכֹּהֵ֔ן אֶל־מִח֖וּץ לַֽמַּחֲנֶ֑ה וְרָאָה֙ הַכֹּהֵ֔ן וְהִנֵּ֛ה נִרְפָּ֥א נֶֽגַע־הַצָּרַ֖עַת מִן־הַצָּרֽוּעַ׃
+TOK: 0:וְיָצָא֙ 1:הַכֹּהֵ֔ן 2:אֶל־ 3:מִח֖וּץ 4:לַֽמַּחֲנֶ֑ה 5:וְרָאָה֙ 6:הַכֹּהֵ֔ן 7:וְהִנֵּ֛ה 8:נִרְפָּ֥א 9:נֶֽגַע־ 10:הַצָּרַ֖עַת 11:מִן־ 12:הַצָּרֽוּעַ׃
+EN: The priest is to#0 go outside the#0 camp to#1 examine him, and if the#1 skin disease of the#2 afflicted person has healed,
+g 0 = is to go
+g 1 = The priest
+s 2 = The preposition is implicit in the destination “outside the camp.”
+g 3 = outside
+g 4 = the#0 camp
+g 5 = to#1 examine
+s 6 = BSB leaves the second “priest” implicit in the repeated action.
+g 7 = and if
+g 8 = has healed
+g 9 10 = the#1 skin disease
+g 11 = of
+g 12 = the#2 afflicted person
+t him = BSB supplies the object of “examine.”
+
+@ 14:4
+HE: וְצִוָּה֙ הַכֹּהֵ֔ן וְלָקַ֧ח לַמִּטַּהֵ֛ר שְׁתֵּֽי־צִפֳּרִ֥ים חַיּ֖וֹת טְהֹר֑וֹת וְעֵ֣ץ אֶ֔רֶז וּשְׁנִ֥י תוֹלַ֖עַת וְאֵזֹֽב׃
+TOK: 0:וְצִוָּה֙ 1:הַכֹּהֵ֔ן 2:וְלָקַ֧ח 3:לַמִּטַּהֵ֛ר 4:שְׁתֵּֽי־ 5:צִפֳּרִ֥ים 6:חַיּ֖וֹת 7:טְהֹר֑וֹת 8:וְעֵ֣ץ 9:אֶ֔רֶז 10:וּשְׁנִ֥י 11:תוֹלַ֖עַת 12:וְאֵזֹֽב׃
+EN: the#0 priest shall order that two live clean birds, cedar wood, scarlet yarn, and hyssop be#0 brought for the#1 one to be#1 cleansed.
+g 0 = shall order that
+g 1 = the#0 priest
+g 2 = be#0 brought
+g 3 = for the one to be cleansed
+g 4 = two
+g 5 = birds
+g 6 = live
+g 7 = clean
+g 8 = wood
+g 9 = cedar
+g 10 11 = scarlet yarn
+g 12 = and hyssop
+
+@ 14:5
+HE: וְצִוָּה֙ הַכֹּהֵ֔ן וְשָׁחַ֖ט אֶת־הַצִּפּ֣וֹר הָאֶחָ֑ת אֶל־כְּלִי־חֶ֖רֶשׂ עַל־מַ֥יִם חַיִּֽים׃
+TOK: 0:וְצִוָּה֙ 1:הַכֹּהֵ֔ן 2:וְשָׁחַ֖ט 3:אֶת־ 4:הַצִּפּ֣וֹר 5:הָאֶחָ֑ת 6:אֶל־ 7:כְּלִי־ 8:חֶ֖רֶשׂ 9:עַל־ 10:מַ֥יִם 11:חַיִּֽים׃
+EN: Then the#0 priest shall command that one of the#1 birds be slaughtered over fresh water in a clay pot.
+g 0 = Then + shall command that
+g 1 = the#0 priest
+g 2 = be slaughtered
+s 3 = Untranslated direct-object marker.
+g 4 = of the birds
+g 5 = one
+g 6 = in
+g 7 = a + pot
+g 8 = clay
+g 9 = over
+g 10 = water
+g 11 = fresh
+
+@ 14:6
+HE: אֶת־הַצִּפֹּ֤ר הַֽחַיָּה֙ יִקַּ֣ח אֹתָ֔הּ וְאֶת־עֵ֥ץ הָאֶ֛רֶז וְאֶת־שְׁנִ֥י הַתּוֹלַ֖עַת וְאֶת־הָאֵזֹ֑ב וְטָבַ֨ל אוֹתָ֜ם וְאֵ֣ת׀ הַצִּפֹּ֣ר הַֽחַיָּ֗ה בְּדַם֙ הַצִּפֹּ֣ר הַשְּׁחֻטָ֔ה עַ֖ל הַמַּ֥יִם הַֽחַיִּֽים׃
+TOK: 0:אֶת־ 1:הַצִּפֹּ֤ר 2:הַֽחַיָּה֙ 3:יִקַּ֣ח 4:אֹתָ֔הּ 5:וְאֶת־ 6:עֵ֥ץ 7:הָאֶ֛רֶז 8:וְאֶת־ 9:שְׁנִ֥י 10:הַתּוֹלַ֖עַת 11:וְאֶת־ 12:הָאֵזֹ֑ב 13:וְטָבַ֨ל 14:אוֹתָ֜ם 15:וְאֵ֣ת׀ 16:הַצִּפֹּ֣ר 17:הַֽחַיָּ֗ה 18:בְּדַם֙ 19:הַצִּפֹּ֣ר 20:הַשְּׁחֻטָ֔ה 21:עַ֖ל 22:הַמַּ֥יִם 23:הַֽחַיִּֽים׃
+EN: And he is to take the#0 live bird#0 together with the#1 cedar wood, scarlet yarn, and#0 hyssop, and#1 dip them into the#2 blood of the#3 bird#1 that was slaughtered over the#4 fresh water.
+s 0 = Untranslated direct-object marker.
+g 1 = bird#0
+g 2 = the#0 live
+g 3 = he is to take
+s 4 = The first object pronoun refers to the bird already stated.
+g 5 = together with
+g 6 = wood
+g 7 = the#1 cedar
+s 8 = The conjunction has no separate English in the list.
+g 9 10 = scarlet yarn
+g 11 = and#0
+g 12 = hyssop
+g 13 = and#1 dip
+g 14 = them
+s 15 16 17 = The second mention of the live bird is implicit in “them.”
+g 18 = into the blood
+g 19 = of the bird
+g 20 = that was slaughtered
+g 21 = over
+g 22 = water
+g 23 = the#4 fresh
+t And = BSB supplies the opening conjunction to continue the instructions.
+
+@ 14:7
+HE: וְהִזָּ֗ה עַ֧ל הַמִּטַּהֵ֛ר מִן־הַצָּרַ֖עַת שֶׁ֣בַע פְּעָמִ֑ים וְטִ֣הֲר֔וֹ וְשִׁלַּ֛ח אֶת־הַצִּפֹּ֥ר הַֽחַיָּ֖ה עַל־פְּנֵ֥י הַשָּׂדֶֽה׃
+TOK: 0:וְהִזָּ֗ה 1:עַ֧ל 2:הַמִּטַּהֵ֛ר 3:מִן־ 4:הַצָּרַ֖עַת 5:שֶׁ֣בַע 6:פְּעָמִ֑ים 7:וְטִ֣הֲר֔וֹ 8:וְשִׁלַּ֛ח 9:אֶת־ 10:הַצִּפֹּ֥ר 11:הַֽחַיָּ֖ה 12:עַל־ 13:פְּנֵ֥י 14:הַשָּׂדֶֽה׃
+EN: Seven times he#0 shall#0 sprinkle the#0 one to be cleansed of the#1 skin disease. Then he#1 shall#1 pronounce him clean and release the#2 live bird into the#3 open field.
+g 0 = he#0 shall sprinkle
+s 1 = The Hebrew direction marker is implicit in transitive “sprinkle.”
+g 2 = the#0 one to be cleansed
+g 3 = of
+g 4 = the#1 skin disease
+g 5 = Seven
+g 6 = times
+g 7 = Then he shall pronounce him clean
+g 8 = and release
+s 9 = Untranslated direct-object marker.
+g 10 = bird
+g 11 = the#2 live
+g 12 13 = into the open
+g 14 = field
+
+@ 14:8
+HE: וְכִבֶּס֩ הַמִּטַּהֵ֨ר אֶת־בְּגָדָ֜יו וְגִלַּ֣ח אֶת־כָּל־שְׂעָר֗וֹ וְרָחַ֤ץ בַּמַּ֙יִם֙ וְטָהֵ֔ר וְאַחַ֖ר יָב֣וֹא אֶל־הַֽמַּחֲנֶ֑ה וְיָשַׁ֛ב מִח֥וּץ לְאָהֳל֖וֹ שִׁבְעַ֥ת יָמִֽים׃
+TOK: 0:וְכִבֶּס֩ 1:הַמִּטַּהֵ֨ר 2:אֶת־ 3:בְּגָדָ֜יו 4:וְגִלַּ֣ח 5:אֶת־ 6:כָּל־ 7:שְׂעָר֗וֹ 8:וְרָחַ֤ץ 9:בַּמַּ֙יִם֙ 10:וְטָהֵ֔ר 11:וְאַחַ֖ר 12:יָב֣וֹא 13:אֶל־ 14:הַֽמַּחֲנֶ֑ה 15:וְיָשַׁ֛ב 16:מִח֥וּץ 17:לְאָהֳל֖וֹ 18:שִׁבְעַ֥ת 19:יָמִֽים׃
+EN: The one being cleansed must#0 wash his#0 clothes, shave off all his#1 hair, and bathe with water; then he#0 will be ceremonially clean. Afterward, he#1 may enter the camp, but he#2 must#1 remain outside his#2 tent for seven days.
+g 0 = must#0 wash
+g 1 = The one being cleansed
+s 2 5 = Untranslated direct-object markers.
+g 3 = his#0 clothes
+g 4 = shave off
+g 6 = all
+g 7 = his#1 hair
+g 8 = and bathe
+g 9 = with water
+g 10 = then he will be ceremonially clean
+g 11 = Afterward
+g 12 = he#1 may enter
+s 13 = The direction marker is implicit in the transitive “enter.”
+g 14 = the camp
+g 15 = but he must remain
+g 16 = outside
+g 17 = his#2 tent
+g 18 = for seven
+g 19 = days
+
+@ 14:9
+HE: וְהָיָה֩ בַיּ֨וֹם הַשְּׁבִיעִ֜י יְגַלַּ֣ח אֶת־כָּל־שְׂעָר֗וֹ אֶת־רֹאשׁ֤וֹ וְאֶת־זְקָנוֹ֙ וְאֵת֙ גַּבֹּ֣ת עֵינָ֔יו וְאֶת־כָּל־שְׂעָר֖וֹ יְגַלֵּ֑חַ וְכִבֶּ֣ס אֶת־בְּגָדָ֗יו וְרָחַ֧ץ אֶת־בְּשָׂר֛וֹ בַּמַּ֖יִם וְטָהֵֽר׃
+TOK: 0:וְהָיָה֩ 1:בַיּ֨וֹם 2:הַשְּׁבִיעִ֜י 3:יְגַלַּ֣ח 4:אֶת־ 5:כָּל־ 6:שְׂעָר֗וֹ 7:אֶת־ 8:רֹאשׁ֤וֹ 9:וְאֶת־ 10:זְקָנוֹ֙ 11:וְאֵת֙ 12:גַּבֹּ֣ת 13:עֵינָ֔יו 14:וְאֶת־ 15:כָּל־ 16:שְׂעָר֖וֹ 17:יְגַלֵּ֑חַ 18:וְכִבֶּ֣ס 19:אֶת־ 20:בְּגָדָ֗יו 21:וְרָחַ֧ץ 22:אֶת־ 23:בְּשָׂר֛וֹ 24:בַּמַּ֖יִם 25:וְטָהֵֽר׃
+EN: On the#0 seventh day he#0 must#0 shave off all his#0 hair#0—his#1 head, his#2 beard, his#3 eyebrows, and#0 the#1 rest of his#4 hair#1. He must#1 wash his#5 clothes and#1 bathe himself with water, and#2 he#1 will be clean.
+s 0 = The scene-setting “and it shall be” is implicit in the English date phrase.
+g 1 = On + day
+g 2 = the#0 seventh
+g 3 = he#0 must shave off
+s 4 7 19 22 = Untranslated direct-object markers.
+g 5 = all
+g 6 = his#0 hair
+g 8 = his#1 head
+s 9 11 = These conjunctions are implicit in the English list.
+g 10 = his#2 beard
+g 12 13 = his#3 eyebrows
+g 14 = and#0
+g 15 = the#1 rest
+g 16 = of his hair
+s 17 = Hebrew repeats “shave,” expressed once in English.
+g 18 = He must wash
+g 20 = his#5 clothes
+g 21 = and#1 bathe
+g 23 = himself
+g 24 = with water
+g 25 = and#2 he will be clean
+
+@ 14:10
+HE: וּבַיּ֣וֹם הַשְּׁמִינִ֗י יִקַּ֤ח שְׁנֵֽי־כְבָשִׂים֙ תְּמִימִ֔ים וְכַבְשָׂ֥ה אַחַ֛ת בַּת־שְׁנָתָ֖הּ תְּמִימָ֑ה וּשְׁלֹשָׁ֣ה עֶשְׂרֹנִ֗ים סֹ֤לֶת מִנְחָה֙ בְּלוּלָ֣ה בַשֶּׁ֔מֶן וְלֹ֥ג אֶחָ֖ד שָֽׁמֶן׃
+TOK: 0:וּבַיּ֣וֹם 1:הַשְּׁמִינִ֗י 2:יִקַּ֤ח 3:שְׁנֵֽי־ 4:כְבָשִׂים֙ 5:תְּמִימִ֔ים 6:וְכַבְשָׂ֥ה 7:אַחַ֛ת 8:בַּת־ 9:שְׁנָתָ֖הּ 10:תְּמִימָ֑ה 11:וּשְׁלֹשָׁ֣ה 12:עֶשְׂרֹנִ֗ים 13:סֹ֤לֶת 14:מִנְחָה֙ 15:בְּלוּלָ֣ה 16:בַשֶּׁ֔מֶן 17:וְלֹ֥ג 18:אֶחָ֖ד 19:שָֽׁמֶן׃
+EN: On the eighth day he is to bring two unblemished#0 male lambs, an#0 unblemished#1 ewe lamb a#0 year old, a#1 grain offering of#0 three-tenths of#1 an#1 ephah of#2 fine flour mixed with olive#0 oil#0, and one log of#3 olive#1 oil#1.
+g 0 = On + day
+g 1 = the eighth
+g 2 = he is to bring
+g 3 = two
+g 4 = male lambs
+g 5 = unblemished#0
+g 6 = ewe lamb
+g 7 = an#0
+g 8 9 = a#0 year old
+g 10 = unblemished#1
+g 11 12 = of#0 three-tenths of an ephah // The second Hebrew word is the technical dry measure.
+g 13 = of#2 fine flour
+g 14 = a#1 grain offering
+g 15 = mixed
+g 16 = with + oil#0
+g 17 = and + log
+g 18 = one
+g 19 = of#3 + oil#1
+t olive#0 = The first Hebrew word for oil does not specify the source.
+t olive#1 = The second Hebrew word for oil does not specify the source.
+
+@ 14:11
+HE: וְהֶעֱמִ֞יד הַכֹּהֵ֣ן הַֽמְטַהֵ֗ר אֵ֛ת הָאִ֥ישׁ הַמִּטַּהֵ֖ר וְאֹתָ֑ם לִפְנֵ֣י יְהוָ֔ה פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְהֶעֱמִ֞יד 1:הַכֹּהֵ֣ן 2:הַֽמְטַהֵ֗ר 3:אֵ֛ת 4:הָאִ֥ישׁ 5:הַמִּטַּהֵ֖ר 6:וְאֹתָ֑ם 7:לִפְנֵ֣י 8:יְהוָ֔ה 9:פֶּ֖תַח 10:אֹ֥הֶל 11:מוֹעֵֽד׃
+EN: The priest who performs the#0 cleansing shall present the#1 one to#0 be cleansed, together with these offerings, before the#2 LORD at the#3 entrance to#1 the#4 Tent of Meeting.
+g 0 = shall present + at
+g 1 = The priest
+g 2 = who performs the cleansing
+s 3 = Untranslated direct-object marker.
+g 4 = the#1 one
+g 5 = to#0 be cleansed
+g 6 = together with these offerings
+g 7 = before
+g 8 = the#2 LORD
+g 9 = the#3 entrance
+g 10 = to#1 the Tent
+g 11 = of Meeting
+
+@ 14:12
+HE: וְלָקַ֨ח הַכֹּהֵ֜ן אֶת־הַכֶּ֣בֶשׂ הָאֶחָ֗ד וְהִקְרִ֥יב אֹת֛וֹ לְאָשָׁ֖ם וְאֶת־לֹ֣ג הַשָּׁ֑מֶן וְהֵנִ֥יף אֹתָ֛ם תְּנוּפָ֖ה לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְלָקַ֨ח 1:הַכֹּהֵ֜ן 2:אֶת־ 3:הַכֶּ֣בֶשׂ 4:הָאֶחָ֗ד 5:וְהִקְרִ֥יב 6:אֹת֛וֹ 7:לְאָשָׁ֖ם 8:וְאֶת־ 9:לֹ֣ג 10:הַשָּׁ֑מֶן 11:וְהֵנִ֥יף 12:אֹתָ֛ם 13:תְּנוּפָ֖ה 14:לִפְנֵ֥י 15:יְהוָֽה׃
+EN: Then the#0 priest is to take one of#0 the#1 male lambs and#0 present it as#0 a#0 guilt offering#0, along with the#2 log of#1 olive oil; and#1 he must wave#0 them as#1 a#1 wave#1 offering#1 before the#3 LORD.
+g 0 = Then + is to take
+g 1 = the#0 priest
+s 2 = Untranslated direct-object marker.
+g 3 = of#0 the male lambs
+g 4 = one
+g 5 = and#0 present
+g 6 = it
+g 7 = as#0 a guilt offering
+g 8 = along with
+g 9 = the#2 log
+g 10 = of#1 + oil
+g 11 = and#1 he must wave
+g 12 = them
+g 13 = as#1 a wave offering
+g 14 = before
+g 15 = the#3 LORD
+t olive = BSB names the source of the oil.
+
+@ 14:13
+HE: וְשָׁחַ֣ט אֶת־הַכֶּ֗בֶשׂ בִּ֠מְקוֹם אֲשֶׁ֨ר יִשְׁחַ֧ט אֶת־הַֽחַטָּ֛את וְאֶת־הָעֹלָ֖ה בִּמְק֣וֹם הַקֹּ֑דֶשׁ כִּ֡י כַּ֠חַטָּאת הָאָשָׁ֥ם הוּא֙ לַכֹּהֵ֔ן קֹ֥דֶשׁ קָֽדָשִׁ֖ים הֽוּא׃
+TOK: 0:וְשָׁחַ֣ט 1:אֶת־ 2:הַכֶּ֗בֶשׂ 3:בִּ֠מְקוֹם 4:אֲשֶׁ֨ר 5:יִשְׁחַ֧ט 6:אֶת־ 7:הַֽחַטָּ֛את 8:וְאֶת־ 9:הָעֹלָ֖ה 10:בִּמְק֣וֹם 11:הַקֹּ֑דֶשׁ 12:כִּ֡י 13:כַּ֠חַטָּאת 14:הָאָשָׁ֥ם 15:הוּא֙ 16:לַכֹּהֵ֔ן 17:קֹ֥דֶשׁ 18:קָֽדָשִׁ֖ים 19:הֽוּא׃
+EN: Then he is#0 to#0 slaughter the#0 lamb in the#1 sanctuary area where the#2 sin#0 offering#0 and burnt offering#1 are slaughtered. Like the#3 sin#1 offering#2, the#4 guilt offering#3 belongs to#1 the#5 priest; it is#1 most holy.
+g 0 = Then he is to slaughter
+s 1 6 = Untranslated direct-object markers.
+g 2 = the#0 lamb
+s 3 = The first “in the place” is implicit in the following exact location.
+g 4 = where
+g 5 = are slaughtered
+g 7 = the#2 sin offering
+g 8 = and
+g 9 = burnt offering
+g 10 = in + area
+g 11 = the#1 sanctuary
+s 12 = The causal connective is implicit in the transition to the priest's portion.
+g 13 = Like + the#3 sin offering
+g 14 = the#4 guilt offering
+g 15 = belongs
+g 16 = to#1 the priest
+g 17 18 = most holy
+g 19 = it
+t is#1 = Supplied copula after the independent pronoun.
+
+@ 14:14
+HE: וְלָקַ֣ח הַכֹּהֵן֮ מִדַּ֣ם הָאָשָׁם֒ וְנָתַן֙ הַכֹּהֵ֔ן עַל־תְּנ֛וּךְ אֹ֥זֶן הַמִּטַּהֵ֖ר הַיְמָנִ֑ית וְעַל־בֹּ֤הֶן יָדוֹ֙ הַיְמָנִ֔ית וְעַל־בֹּ֥הֶן רַגְל֖וֹ הַיְמָנִֽית׃
+TOK: 0:וְלָקַ֣ח 1:הַכֹּהֵן֮ 2:מִדַּ֣ם 3:הָאָשָׁם֒ 4:וְנָתַן֙ 5:הַכֹּהֵ֔ן 6:עַל־ 7:תְּנ֛וּךְ 8:אֹ֥זֶן 9:הַמִּטַּהֵ֖ר 10:הַיְמָנִ֑ית 11:וְעַל־ 12:בֹּ֤הֶן 13:יָדוֹ֙ 14:הַיְמָנִ֔ית 15:וְעַל־ 16:בֹּ֥הֶן 17:רַגְל֖וֹ 18:הַיְמָנִֽית׃
+EN: The priest is to#0 take some of#0 the#0 blood from the#1 guilt offering and#0 put it on#0 the#2 right#0 earlobe of#1 the#3 one to#1 be cleansed, on#1 the#4 thumb of#2 his#0 right#1 hand, and#1 on#2 the#5 big toe of#3 his#1 right#2 foot.
+g 0 = is to take
+g 1 = The priest
+g 2 = some of the blood
+g 3 = from the guilt offering
+g 4 = and#0 put
+s 5 = The repeated “priest” is implicit in the coordination.
+g 6 = on#0
+g 7 8 = earlobe
+g 9 = of#1 the one to be cleansed
+g 10 = the#2 right
+g 11 = on#1
+g 12 = the#4 thumb
+g 13 = of#2 his + hand
+g 14 = right#1
+g 15 = and#1 on
+g 16 = the#5 big toe
+g 17 = of#3 his + foot
+g 18 = right#2
+t it = BSB supplies the blood as the object of “put.”
+
+@ 14:15
+HE: וְלָקַ֥ח הַכֹּהֵ֖ן מִלֹּ֣ג הַשָּׁ֑מֶן וְיָצַ֛ק עַל־כַּ֥ף הַכֹּהֵ֖ן הַשְּׂמָאלִֽית׃
+TOK: 0:וְלָקַ֥ח 1:הַכֹּהֵ֖ן 2:מִלֹּ֣ג 3:הַשָּׁ֑מֶן 4:וְיָצַ֛ק 5:עַל־ 6:כַּ֥ף 7:הַכֹּהֵ֖ן 8:הַשְּׂמָאלִֽית׃
+EN: Then the#0 priest shall take some of#0 the#1 log of#1 olive oil, pour it into his left palm,
+g 0 = Then + shall take
+g 1 = the#0 priest
+g 2 = some of the log
+g 3 = of#1 + oil
+g 4 = pour
+g 5 = into
+g 6 = palm
+g 7 = his
+g 8 = left
+t it = BSB supplies the oil as the object of “pour.”
+t olive = BSB names the source of the oil.
+
+@ 14:16
+HE: וְטָבַ֤ל הַכֹּהֵן֙ אֶת־אֶצְבָּע֣וֹ הַיְמָנִ֔ית מִן־הַשֶּׁ֕מֶן אֲשֶׁ֥ר עַל־כַּפּ֖וֹ הַשְּׂמָאלִ֑ית וְהִזָּ֨ה מִן־הַשֶּׁ֧מֶן בְּאֶצְבָּע֛וֹ שֶׁ֥בַע פְּעָמִ֖ים לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְטָבַ֤ל 1:הַכֹּהֵן֙ 2:אֶת־ 3:אֶצְבָּע֣וֹ 4:הַיְמָנִ֔ית 5:מִן־ 6:הַשֶּׁ֕מֶן 7:אֲשֶׁ֥ר 8:עַל־ 9:כַּפּ֖וֹ 10:הַשְּׂמָאלִ֑ית 11:וְהִזָּ֨ה 12:מִן־ 13:הַשֶּׁ֧מֶן 14:בְּאֶצְבָּע֛וֹ 15:שֶׁ֥בַע 16:פְּעָמִ֖ים 17:לִפְנֵ֥י 18:יְהוָֽה׃
+EN: dip his#0 right forefinger into the#0 oil#0 in his#1 left palm, and sprinkle some of the#1 oil#1 with his#2 finger seven times before the#2 LORD.
+g 0 = dip
+s 1 = The repeated “priest” is implicit in the sequence of actions.
+s 2 = Untranslated direct-object marker.
+g 3 = his#0 + forefinger
+g 4 = right
+g 5 = into
+g 6 = the#0 oil
+s 7 = The relative pronoun is implicit in “oil in his left palm.”
+g 8 = in
+g 9 = his#1 + palm
+g 10 = left
+g 11 = and sprinkle
+g 12 = some of
+g 13 = the#1 oil
+g 14 = with his finger
+g 15 = seven
+g 16 = times
+g 17 = before
+g 18 = the#2 LORD
+
+@ 14:17
+HE: וּמִיֶּ֨תֶר הַשֶּׁ֜מֶן אֲשֶׁ֣ר עַל־כַּפּ֗וֹ יִתֵּ֤ן הַכֹּהֵן֙ עַל־תְּנ֞וּךְ אֹ֤זֶן הַמִּטַּהֵר֙ הַיְמָנִ֔ית וְעַל־בֹּ֤הֶן יָדוֹ֙ הַיְמָנִ֔ית וְעַל־בֹּ֥הֶן רַגְל֖וֹ הַיְמָנִ֑ית עַ֖ל דַּ֥ם הָאָשָֽׁם׃
+TOK: 0:וּמִיֶּ֨תֶר 1:הַשֶּׁ֜מֶן 2:אֲשֶׁ֣ר 3:עַל־ 4:כַּפּ֗וֹ 5:יִתֵּ֤ן 6:הַכֹּהֵן֙ 7:עַל־ 8:תְּנ֞וּךְ 9:אֹ֤זֶן 10:הַמִּטַּהֵר֙ 11:הַיְמָנִ֔ית 12:וְעַל־ 13:בֹּ֤הֶן 14:יָדוֹ֙ 15:הַיְמָנִ֔ית 16:וְעַל־ 17:בֹּ֥הֶן 18:רַגְל֖וֹ 19:הַיְמָנִ֑ית 20:עַ֖ל 21:דַּ֥ם 22:הָאָשָֽׁם׃
+EN: And the#0 priest is to#0 put some of#0 the#1 oil remaining in his#0 palm on#0 the#2 right#0 earlobe of#1 the#3 one to#1 be cleansed, on#1 the#4 thumb of#2 his#1 right#1 hand, and on#2 the#5 big toe of#3 his#2 right#2 foot, on#3 top of#4 the#6 blood of#5 the#7 guilt offering.
+g 0 = And + some of + remaining
+g 1 = the#1 oil
+s 2 = The relative pronoun is implicit in “oil remaining in his palm.”
+g 3 = in
+g 4 = his#0 palm
+g 5 = is to put
+g 6 = the#0 priest
+g 7 = on#0
+g 8 9 = earlobe
+g 10 = of#1 the one to be cleansed
+g 11 = the#2 right
+g 12 = on#1
+g 13 = the#4 thumb
+g 14 = of#2 his + hand
+g 15 = right#1
+g 16 = and on
+g 17 = the#5 big toe
+g 18 = of#3 his + foot
+g 19 = right#2
+g 20 = on#3 top of
+g 21 = the#6 blood
+g 22 = of#5 the guilt offering
+
+@ 14:18
+HE: וְהַנּוֹתָ֗ר בַּשֶּׁ֙מֶן֙ אֲשֶׁר֙ עַל־כַּ֣ף הַכֹּהֵ֔ן יִתֵּ֖ן עַל־רֹ֣אשׁ הַמִּטַּהֵ֑ר וְכִפֶּ֥ר עָלָ֛יו הַכֹּהֵ֖ן לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְהַנּוֹתָ֗ר 1:בַּשֶּׁ֙מֶן֙ 2:אֲשֶׁר֙ 3:עַל־ 4:כַּ֣ף 5:הַכֹּהֵ֔ן 6:יִתֵּ֖ן 7:עַל־ 8:רֹ֣אשׁ 9:הַמִּטַּהֵ֑ר 10:וְכִפֶּ֥ר 11:עָלָ֛יו 12:הַכֹּהֵ֖ן 13:לִפְנֵ֥י 14:יְהוָֽה׃
+EN: The rest of#0 the#0 oil in his palm, the#1 priest is to#0 put on the#2 head of#1 the#3 one to#1 be cleansed, to#2 make atonement for him before the#4 LORD.
+g 0 = The rest
+g 1 = of#0 the oil
+s 2 = The relative pronoun is implicit in “oil in his palm.”
+g 3 = in
+g 4 = palm
+g 5 = his // BSB uses a possessive pronoun for the first written “priest.”
+g 6 = is to put
+g 7 = on
+g 8 = the#2 head
+g 9 = of#1 the one to be cleansed
+g 10 = to#2 make atonement
+g 11 = for him
+g 12 = the#1 priest
+g 13 = before
+g 14 = the#4 LORD
+
+@ 14:19
+HE: וְעָשָׂ֤ה הַכֹּהֵן֙ אֶת־הַ֣חַטָּ֔את וְכִפֶּ֕ר עַל־הַמִּטַּהֵ֖ר מִטֻּמְאָת֑וֹ וְאַחַ֖ר יִשְׁחַ֥ט אֶת־הָעֹלָֽה׃
+TOK: 0:וְעָשָׂ֤ה 1:הַכֹּהֵן֙ 2:אֶת־ 3:הַ֣חַטָּ֔את 4:וְכִפֶּ֕ר 5:עַל־ 6:הַמִּטַּהֵ֖ר 7:מִטֻּמְאָת֑וֹ 8:וְאַחַ֖ר 9:יִשְׁחַ֥ט 10:אֶת־ 11:הָעֹלָֽה׃
+EN: Then the#0 priest#0 is to#0 sacrifice the#1 sin offering#0 and make atonement for the#2 one to#1 be cleansed from his uncleanness. After that, the#3 priest#1 shall slaughter the#4 burnt offering#1
+g 0 = Then + is to sacrifice
+g 1 = the#0 priest
+s 2 10 = Untranslated direct-object markers.
+g 3 = the#1 sin offering
+g 4 = and make atonement
+g 5 = for
+g 6 = the#2 one to be cleansed
+g 7 = from his uncleanness
+g 8 = After that
+g 9 = shall slaughter
+g 11 = the#4 burnt offering
+t the#3 priest = BSB supplies the role from the subject of “slaughter.”
+
+@ 14:20
+HE: וְהֶעֱלָ֧ה הַכֹּהֵ֛ן אֶת־הָעֹלָ֥ה וְאֶת־הַמִּנְחָ֖ה הַמִּזְבֵּ֑חָה וְכִפֶּ֥ר עָלָ֛יו הַכֹּהֵ֖ן וְטָהֵֽר׃
+TOK: 0:וְהֶעֱלָ֧ה 1:הַכֹּהֵ֛ן 2:אֶת־ 3:הָעֹלָ֥ה 4:וְאֶת־ 5:הַמִּנְחָ֖ה 6:הַמִּזְבֵּ֑חָה 7:וְכִפֶּ֥ר 8:עָלָ֛יו 9:הַכֹּהֵ֖ן 10:וְטָהֵֽר׃
+EN: and#0 offer it on the#0 altar, with the#1 grain offering, to make atonement for him, and#1 he will be clean.
+g 0 = and#0 offer
+s 1 9 = BSB leaves the repeated “priest” implicit.
+s 2 = Untranslated direct-object marker.
+g 3 = it
+g 4 = with
+g 5 = the#1 grain offering
+g 6 = on the altar
+g 7 = to make atonement
+g 8 = for him
+g 10 = and#1 he will be clean
+
+@ 14:21
+HE: וְאִם־דַּ֣ל ה֗וּא וְאֵ֣ין יָדוֹ֮ מַשֶּׂגֶת֒ וְ֠לָקַח כֶּ֣בֶשׂ אֶחָ֥ד אָשָׁ֛ם לִתְנוּפָ֖ה לְכַפֵּ֣ר עָלָ֑יו וְעִשָּׂר֨וֹן סֹ֜לֶת אֶחָ֨ד בָּ֥לוּל בַּשֶּׁ֛מֶן לְמִנְחָ֖ה וְלֹ֥ג שָֽׁמֶן׃
+TOK: 0:וְאִם־ 1:דַּ֣ל 2:ה֗וּא 3:וְאֵ֣ין 4:יָדוֹ֮ 5:מַשֶּׂגֶת֒ 6:וְ֠לָקַח 7:כֶּ֣בֶשׂ 8:אֶחָ֥ד 9:אָשָׁ֛ם 10:לִתְנוּפָ֖ה 11:לְכַפֵּ֣ר 12:עָלָ֑יו 13:וְעִשָּׂר֨וֹן 14:סֹ֜לֶת 15:אֶחָ֨ד 16:בָּ֥לוּל 17:בַּשֶּׁ֛מֶן 18:לְמִנְחָ֖ה 19:וְלֹ֥ג 20:שָֽׁמֶן׃
+EN: If, however, the person is#0 poor and cannot afford these offerings, he is#1 to#0 take one male lamb as a#0 guilt offering#0 to#1 be waved to#2 make atonement for#0 him, along with#0 a#1 tenth of#0 an ephah of#1 fine flour mixed with#1 olive#0 oil#0 for#1 a#2 grain offering#1, a#3 log of#2 olive#1 oil#1,
+g 0 = If, however
+g 1 = poor
+g 2 = the person
+g 3 4 5 = and cannot afford // Hebrew “his hand cannot reach” expresses inability to afford it.
+g 6 = he is to take
+g 7 = male lamb
+g 8 = one
+g 9 = as a guilt offering
+g 10 = to#1 be waved
+g 11 = to#2 make atonement
+g 12 = for#0 him
+g 13 = along with a tenth of an ephah
+g 14 = of#1 fine flour
+s 15 = BSB’s “a tenth” already expresses the Hebrew specification “one.”
+g 16 = mixed
+g 17 = with#1 + oil#0
+g 18 = for#1 a grain offering
+g 19 = a#3 log
+g 20 = of#2 + oil#1
+t is#0 = Supplied copula before the Hebrew adjective.
+t these offerings = BSB supplies the object of “afford.”
+t olive#0 = The first Hebrew word for oil does not specify the source.
+t olive#1 = The second Hebrew word for oil does not specify the source.
+
+@ 14:22
+HE: וּשְׁתֵּ֣י תֹרִ֗ים א֤וֹ שְׁנֵי֙ בְּנֵ֣י יוֹנָ֔ה אֲשֶׁ֥ר תַּשִּׂ֖יג יָד֑וֹ וְהָיָ֤ה אֶחָד֙ חַטָּ֔את וְהָאֶחָ֖ד עֹלָֽה׃
+TOK: 0:וּשְׁתֵּ֣י 1:תֹרִ֗ים 2:א֤וֹ 3:שְׁנֵי֙ 4:בְּנֵ֣י 5:יוֹנָ֔ה 6:אֲשֶׁ֥ר 7:תַּשִּׂ֖יג 8:יָד֑וֹ 9:וְהָיָ֤ה 10:אֶחָד֙ 11:חַטָּ֔את 12:וְהָאֶחָ֖ד 13:עֹלָֽה׃
+EN: and#0 two#0 turtledoves or two#1 young pigeons, whichever he can afford, one to be a#0 sin offering#0 and#1 the other a#1 burnt offering#1.
+g 0 = and#0 two
+g 1 = turtledoves
+g 2 = or
+g 3 = two#1
+g 4 = young
+g 5 = pigeons
+g 6 = whichever
+g 7 8 = he can afford // The Hebrew idiom says “his hand can reach.”
+g 9 = to be
+g 10 = one
+g 11 = a#0 sin offering
+g 12 = and#1 the other
+g 13 = a#1 burnt offering
+
+@ 14:23
+HE: וְהֵבִ֨יא אֹתָ֜ם בַּיּ֧וֹם הַשְּׁמִינִ֛י לְטָהֳרָת֖וֹ אֶל־הַכֹּהֵ֑ן אֶל־פֶּ֥תַח אֹֽהֶל־מוֹעֵ֖ד לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְהֵבִ֨יא 1:אֹתָ֜ם 2:בַּיּ֧וֹם 3:הַשְּׁמִינִ֛י 4:לְטָהֳרָת֖וֹ 5:אֶל־ 6:הַכֹּהֵ֑ן 7:אֶל־ 8:פֶּ֥תַח 9:אֹֽהֶל־ 10:מוֹעֵ֖ד 11:לִפְנֵ֥י 12:יְהוָֽה׃
+EN: On the#0 eighth day he is to#0 bring them for his cleansing to#1 the#1 priest at the#2 entrance to#2 the#3 Tent of Meeting before the#4 LORD.
+g 0 = he is to bring
+g 1 = them
+g 2 = On + day
+g 3 = the#0 eighth
+g 4 = for his cleansing
+g 5 = to#1
+g 6 = the#1 priest
+g 7 = at
+g 8 = the#2 entrance
+g 9 = to#2 the Tent
+g 10 = of Meeting
+g 11 = before
+g 12 = the#4 LORD
+
+@ 14:24
+HE: וְלָקַ֧ח הַכֹּהֵ֛ן אֶת־כֶּ֥בֶשׂ הָאָשָׁ֖ם וְאֶת־לֹ֣ג הַשָּׁ֑מֶן וְהֵנִ֨יף אֹתָ֧ם הַכֹּהֵ֛ן תְּנוּפָ֖ה לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְלָקַ֧ח 1:הַכֹּהֵ֛ן 2:אֶת־ 3:כֶּ֥בֶשׂ 4:הָאָשָׁ֖ם 5:וְאֶת־ 6:לֹ֣ג 7:הַשָּׁ֑מֶן 8:וְהֵנִ֨יף 9:אֹתָ֧ם 10:הַכֹּהֵ֛ן 11:תְּנוּפָ֖ה 12:לִפְנֵ֥י 13:יְהוָֽה׃
+EN: The priest shall take the#0 lamb for the#1 guilt offering#0, along with the#2 log of olive oil, and wave#0 them as a wave#1 offering#1 before the#3 LORD.
+g 0 = shall take
+g 1 = The priest
+s 2 = Untranslated direct-object marker.
+g 3 = the#0 lamb
+g 4 = for the guilt offering
+g 5 = along with
+g 6 = the#2 log
+g 7 = of + oil
+g 8 = and wave
+g 9 = them
+s 10 = BSB leaves the repeated “priest” implicit in the coordination.
+g 11 = as a wave offering
+g 12 = before
+g 13 = the#3 LORD
+t olive = BSB names the source of the oil.
+
+@ 14:25
+HE: וְשָׁחַט֮ אֶת־כֶּ֣בֶשׂ הָֽאָשָׁם֒ וְלָקַ֤ח הַכֹּהֵן֙ מִדַּ֣ם הָֽאָשָׁ֔ם וְנָתַ֛ן עַל־תְּנ֥וּךְ אֹֽזֶן־הַמִטַּהֵ֖ר הַיְמָנִ֑ית וְעַל־בֹּ֤הֶן יָדוֹ֙ הַיְמָנִ֔ית וְעַל־בֹּ֥הֶן רַגְל֖וֹ הַיְמָנִֽית׃
+TOK: 0:וְשָׁחַט֮ 1:אֶת־ 2:כֶּ֣בֶשׂ 3:הָֽאָשָׁם֒ 4:וְלָקַ֤ח 5:הַכֹּהֵן֙ 6:מִדַּ֣ם 7:הָֽאָשָׁ֔ם 8:וְנָתַ֛ן 9:עַל־ 10:תְּנ֥וּךְ 11:אֹֽזֶן־ 12:הַמִטַּהֵ֖ר 13:הַיְמָנִ֑ית 14:וְעַל־ 15:בֹּ֤הֶן 16:יָדוֹ֙ 17:הַיְמָנִ֔ית 18:וְעַל־ 19:בֹּ֥הֶן 20:רַגְל֖וֹ 21:הַיְמָנִֽית׃
+EN: And after he slaughters the#0 lamb for the#1 guilt#0 offering#0, the#2 priest is to#0 take some of#0 the#3 blood of#1 the#4 guilt#1 offering#1 and#0 put it on#0 the#5 right#0 earlobe of#2 the#6 one to#1 be cleansed, on#1 the#7 thumb of#3 his#0 right#1 hand, and#1 on#2 the#8 big toe of#4 his#1 right#2 foot.
+g 0 = And after he slaughters
+s 1 = Untranslated direct-object marker.
+g 2 = the#0 lamb
+g 3 = for the guilt offering
+g 4 = is to take
+g 5 = the#2 priest
+g 6 = some of the blood
+g 7 = of#1 the guilt offering
+g 8 = and#0 put
+g 9 = on#0
+g 10 11 = earlobe
+g 12 = of#2 the one to be cleansed
+g 13 = the#5 right
+g 14 = on#1
+g 15 = the#7 thumb
+g 16 = of#3 his + hand
+g 17 = right#1
+g 18 = and#1 on
+g 19 = the#8 big toe
+g 20 = of#4 his + foot
+g 21 = right#2
+t it = BSB supplies the blood as the object of “put.”
+
+@ 14:26
+HE: וּמִן־הַשֶּׁ֖מֶן יִצֹ֣ק הַכֹּהֵ֑ן עַל־כַּ֥ף הַכֹּהֵ֖ן הַשְּׂמָאלִֽית׃
+TOK: 0:וּמִן־ 1:הַשֶּׁ֖מֶן 2:יִצֹ֣ק 3:הַכֹּהֵ֑ן 4:עַל־ 5:כַּ֥ף 6:הַכֹּהֵ֖ן 7:הַשְּׂמָאלִֽית׃
+EN: Then the#0 priest is to pour some of the#1 oil into his left palm
+g 0 = Then + some of
+g 1 = the#1 oil
+g 2 = is to pour
+g 3 = the#0 priest
+g 4 = into
+g 5 = palm
+g 6 = his
+g 7 = left
+
+@ 14:27
+HE: וְהִזָּ֤ה הַכֹּהֵן֙ בְּאֶצְבָּע֣וֹ הַיְמָנִ֔ית מִן־הַשֶּׁ֕מֶן אֲשֶׁ֥ר עַל־כַּפּ֖וֹ הַשְּׂמָאלִ֑ית שֶׁ֥בַע פְּעָמִ֖ים לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְהִזָּ֤ה 1:הַכֹּהֵן֙ 2:בְּאֶצְבָּע֣וֹ 3:הַיְמָנִ֔ית 4:מִן־ 5:הַשֶּׁ֕מֶן 6:אֲשֶׁ֥ר 7:עַל־ 8:כַּפּ֖וֹ 9:הַשְּׂמָאלִ֑ית 10:שֶׁ֥בַע 11:פְּעָמִ֖ים 12:לִפְנֵ֥י 13:יְהוָֽה׃
+EN: and sprinkle with his#0 right forefinger some of the#0 oil in his#1 left palm seven times before the#1 LORD.
+g 0 = and sprinkle
+s 1 = The priest is already the subject of the preceding verb in BSB.
+g 2 = with his + forefinger
+g 3 = right
+g 4 = some of
+g 5 = the#0 oil
+s 6 = The Hebrew relative pronoun is implicit in “oil in his left palm.”
+g 7 = in
+g 8 = his#1 + palm
+g 9 = left
+g 10 = seven
+g 11 = times
+g 12 = before
+g 13 = the#1 LORD
+
+@ 14:28
+HE: וְנָתַ֨ן הַכֹּהֵ֜ן מִן־הַשֶּׁ֣מֶן׀ אֲשֶׁ֣ר עַל־כַּפּ֗וֹ עַל־תְּנ֞וּךְ אֹ֤זֶן הַמִּטַּהֵר֙ הַיְמָנִ֔ית וְעַל־בֹּ֤הֶן יָדוֹ֙ הַיְמָנִ֔ית וְעַל־בֹּ֥הֶן רַגְל֖וֹ הַיְמָנִ֑ית עַל־מְק֖וֹם דַּ֥ם הָאָשָֽׁם׃
+TOK: 0:וְנָתַ֨ן 1:הַכֹּהֵ֜ן 2:מִן־ 3:הַשֶּׁ֣מֶן׀ 4:אֲשֶׁ֣ר 5:עַל־ 6:כַּפּ֗וֹ 7:עַל־ 8:תְּנ֞וּךְ 9:אֹ֤זֶן 10:הַמִּטַּהֵר֙ 11:הַיְמָנִ֔ית 12:וְעַל־ 13:בֹּ֤הֶן 14:יָדוֹ֙ 15:הַיְמָנִ֔ית 16:וְעַל־ 17:בֹּ֥הֶן 18:רַגְל֖וֹ 19:הַיְמָנִ֑ית 20:עַל־ 21:מְק֖וֹם 22:דַּ֥ם 23:הָאָשָֽׁם׃
+EN: The priest shall also put some of#0 the#0 oil in his#0 palm on#0 the#1 right#0 earlobe of#1 the#2 one to be cleansed, on#1 the#3 thumb of#2 his#1 right#1 hand, and on#2 the#4 big toe of#3 his#2 right#2 foot—on#3 the#5 same places as the#6 blood of#4 the#7 guilt offering.
+g 0 = shall also put
+g 1 = The priest
+g 2 = some of
+g 3 = the#0 oil
+s 4 = The Hebrew relative pronoun is implicit in “oil in his palm.”
+g 5 = in
+g 6 = his#0 palm
+g 7 = on#0
+g 8 9 = earlobe
+g 10 = of#1 the one to be cleansed
+g 11 = the#1 right
+g 12 = on#1
+g 13 = the#3 thumb
+g 14 = of#2 his + hand
+g 15 = right#1
+g 16 = and on
+g 17 = the#4 big toe
+g 18 = of#3 his + foot
+g 19 = right#2
+g 20 = on#3
+g 21 = the#5 same places
+g 22 = as the blood
+g 23 = of#4 the guilt offering
+
+@ 14:29
+HE: וְהַנּוֹתָ֗ר מִן־הַשֶּׁ֙מֶן֙ אֲשֶׁר֙ עַל־כַּ֣ף הַכֹּהֵ֔ן יִתֵּ֖ן עַל־רֹ֣אשׁ הַמִּטַּהֵ֑ר לְכַפֵּ֥ר עָלָ֖יו לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:וְהַנּוֹתָ֗ר 1:מִן־ 2:הַשֶּׁ֙מֶן֙ 3:אֲשֶׁר֙ 4:עַל־ 5:כַּ֣ף 6:הַכֹּהֵ֔ן 7:יִתֵּ֖ן 8:עַל־ 9:רֹ֣אשׁ 10:הַמִּטַּהֵ֑ר 11:לְכַפֵּ֥ר 12:עָלָ֖יו 13:לִפְנֵ֥י 14:יְהוָֽה׃
+EN: The rest of#0 the#0 oil in his palm, the#1 priest is to#0 put on the#2 head of#1 the#3 one to#1 be cleansed, to#2 make atonement for him before the#4 LORD.
+g 0 = The rest
+g 1 = of#0
+g 2 = the#0 oil
+s 3 = The Hebrew relative pronoun is implicit in “oil in his palm.”
+g 4 = in
+g 5 = palm
+g 6 = his + the#1 priest // BSB refers to the same named role with the possessive “his.”
+g 7 = is to put
+g 8 = on
+g 9 = the#2 head
+g 10 = of#1 the one to be cleansed
+g 11 = to#2 make atonement
+g 12 = for him
+g 13 = before
+g 14 = the#4 LORD
+
+@ 14:30
+HE: וְעָשָׂ֤ה אֶת־הָֽאֶחָד֙ מִן־הַתֹּרִ֔ים א֖וֹ מִן־בְּנֵ֣י הַיּוֹנָ֑ה מֵאֲשֶׁ֥ר תַּשִּׂ֖יג יָדֽוֹ׃
+TOK: 0:וְעָשָׂ֤ה 1:אֶת־ 2:הָֽאֶחָד֙ 3:מִן־ 4:הַתֹּרִ֔ים 5:א֖וֹ 6:מִן־ 7:בְּנֵ֣י 8:הַיּוֹנָ֑ה 9:מֵאֲשֶׁ֥ר 10:תַּשִּׂ֖יג 11:יָדֽוֹ׃
+EN: Then he#0 must sacrifice the turtledoves or young pigeons, whichever he#1 can afford,
+g 0 = Then he must sacrifice
+s 1 = Untranslated direct-object marker.
+s 2 3 6 = BSB leaves the selection markers implicit before the two kinds of birds.
+g 4 = the turtledoves
+g 5 = or
+g 7 = young
+g 8 = pigeons
+g 9 = whichever
+g 10 11 = he#1 can afford // The Hebrew idiom says “his hand can reach.”
+
+@ 14:31
+HE: אֵ֣ת אֲשֶׁר־תַּשִּׂ֞יג יָד֗וֹ אֶת־הָאֶחָ֥ד חַטָּ֛את וְאֶת־הָאֶחָ֥ד עֹלָ֖ה עַל־הַמִּנְחָ֑ה וְכִפֶּ֧ר הַכֹּהֵ֛ן עַ֥ל הַמִּטַּהֵ֖ר לִפְנֵ֥י יְהוָֽה׃
+TOK: 0:אֵ֣ת 1:אֲשֶׁר־ 2:תַּשִּׂ֞יג 3:יָד֗וֹ 4:אֶת־ 5:הָאֶחָ֥ד 6:חַטָּ֛את 7:וְאֶת־ 8:הָאֶחָ֥ד 9:עֹלָ֖ה 10:עַל־ 11:הַמִּנְחָ֑ה 12:וְכִפֶּ֧ר 13:הַכֹּהֵ֛ן 14:עַ֥ל 15:הַמִּטַּהֵ֖ר 16:לִפְנֵ֥י 17:יְהוָֽה׃
+EN: one#0 as#0 a#0 sin offering#0 and the#0 other as#1 a#1 burnt offering#1, together with the#1 grain offering#2. In this way the#2 priest will make atonement before the#3 LORD for the#4 one#1 to be cleansed.
+s 0 1 2 3 = lev-14-31: BSB follows the Septuagint omission of the repeated affordability clause.
+s 4 = Untranslated direct-object marker.
+g 5 = one#0
+g 6 = as#0 a sin offering
+g 7 = and
+g 8 = the#0 other
+g 9 = as#1 a burnt offering
+g 10 = together with
+g 11 = the#1 grain offering
+g 12 = In this way + will make atonement
+g 13 = the#2 priest
+g 14 = for
+g 15 = the#4 one to be cleansed
+g 16 = before
+g 17 = the#3 LORD
+
+@ 14:32
+HE: זֹ֣את תּוֹרַ֔ת אֲשֶׁר־בּ֖וֹ נֶ֣גַע צָרָ֑עַת אֲשֶׁ֛ר לֹֽא־תַשִּׂ֥יג יָד֖וֹ בְּטָהֳרָתֽוֹ׃
+TOK: 0:זֹ֣את 1:תּוֹרַ֔ת 2:אֲשֶׁר־ 3:בּ֖וֹ 4:נֶ֣גַע 5:צָרָ֑עַת 6:אֲשֶׁ֛ר 7:לֹֽא־ 8:תַשִּׂ֥יג 9:יָד֖וֹ 10:בְּטָהֳרָתֽוֹ׃
+EN: This is the#0 law for someone who has a skin disease and cannot afford the#1 cost of his cleansing.”
+g 0 = This
+g 1 = the#0 law
+g 2 = for someone who
+g 3 = has
+g 4 5 = a skin disease
+s 6 = The Hebrew relative pronoun is implicit in the joined English description.
+g 7 8 9 = cannot afford // Hebrew “his hand cannot reach” expresses inability to afford it.
+g 10 = of his cleansing
+t is = Supplied copula in the Hebrew demonstrative clause.
+t and = BSB supplies a connective between the two descriptions.
+t the#1 cost = BSB makes the expense of cleansing explicit.
+
+@ 14:33
+HE: וַיְדַבֵּ֣ר יְהוָ֔ה אֶל־מֹשֶׁ֥ה וְאֶֽל־אַהֲרֹ֖ן לֵאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֣ר 1:יְהוָ֔ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:וְאֶֽל־ 5:אַהֲרֹ֖ן 6:לֵאמֹֽר׃
+EN: Then the LORD said to Moses and Aaron,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+g 4 = and
+g 5 = Aaron
+s 6 = “Saying” is implicit in the speech introduction.
+
+@ 14:34
+HE: כִּ֤י תָבֹ֙אוּ֙ אֶל־אֶ֣רֶץ כְּנַ֔עַן אֲשֶׁ֥ר אֲנִ֛י נֹתֵ֥ן לָכֶ֖ם לַאֲחֻזָּ֑ה וְנָתַתִּי֙ נֶ֣גַע צָרַ֔עַת בְּבֵ֖ית אֶ֥רֶץ אֲחֻזַּתְכֶֽם׃
+TOK: 0:כִּ֤י 1:תָבֹ֙אוּ֙ 2:אֶל־ 3:אֶ֣רֶץ 4:כְּנַ֔עַן 5:אֲשֶׁ֥ר 6:אֲנִ֛י 7:נֹתֵ֥ן 8:לָכֶ֖ם 9:לַאֲחֻזָּ֑ה 10:וְנָתַתִּי֙ 11:נֶ֣גַע 12:צָרַ֔עַת 13:בְּבֵ֖ית 14:אֶ֥רֶץ 15:אֲחֻזַּתְכֶֽם׃
+EN: “When you#0 enter the land#0 of#0 Canaan, which I#0 am giving you#1 as your possession, and I#1 put a#0 contamination of#1 mildew into a#1 house in that land#1,
+g 0 = When
+g 1 = you#0 enter
+s 2 = The direction preposition is implicit in the English transitive “enter.”
+g 3 = the land
+g 4 = of#0 Canaan
+g 5 = which
+g 6 = I#0
+g 7 = am giving
+g 8 = you#1
+g 9 = as + possession
+g 10 = and I put
+g 11 = a#0 contamination
+g 12 = of#1 mildew
+g 13 = into a house
+g 14 = in that land
+g 15 = your // BSB expresses the possessive of “your possession” earlier and refers back with “that land.”
+
+@ 14:35
+HE: וּבָא֙ אֲשֶׁר־ל֣וֹ הַבַּ֔יִת וְהִגִּ֥יד לַכֹּהֵ֖ן לֵאמֹ֑ר כְּנֶ֕גַע נִרְאָ֥ה לִ֖י בַּבָּֽיִת׃
+TOK: 0:וּבָא֙ 1:אֲשֶׁר־ 2:ל֣וֹ 3:הַבַּ֔יִת 4:וְהִגִּ֥יד 5:לַכֹּהֵ֖ן 6:לֵאמֹ֑ר 7:כְּנֶ֕גַע 8:נִרְאָ֥ה 9:לִ֖י 10:בַּבָּֽיִת׃
+EN: the#0 owner of the#1 house#0 shall come and tell the#2 priest, ‘Something like mildew has appeared in my house#1.’
+g 0 = shall come
+g 1 2 = the#0 owner // Hebrew “to whom the house belongs” designates the owner.
+g 3 = of the house
+g 4 = and tell
+g 5 = the#2 priest
+s 6 = “Saying” is implicit in the quotation introduction.
+g 7 = Something like mildew
+g 8 = has appeared
+g 9 = my
+g 10 = in + house#1
+
+@ 14:36
+HE: וְצִוָּ֨ה הַכֹּהֵ֜ן וּפִנּ֣וּ אֶת־הַבַּ֗יִת בְּטֶ֨רֶם יָבֹ֤א הַכֹּהֵן֙ לִרְא֣וֹת אֶת־הַנֶּ֔גַע וְלֹ֥א יִטְמָ֖א כָּל־אֲשֶׁ֣ר בַּבָּ֑יִת וְאַ֥חַר כֵּ֛ן יָבֹ֥א הַכֹּהֵ֖ן לִרְא֥וֹת אֶת־הַבָּֽיִת׃
+TOK: 0:וְצִוָּ֨ה 1:הַכֹּהֵ֜ן 2:וּפִנּ֣וּ 3:אֶת־ 4:הַבַּ֗יִת 5:בְּטֶ֨רֶם 6:יָבֹ֤א 7:הַכֹּהֵן֙ 8:לִרְא֣וֹת 9:אֶת־ 10:הַנֶּ֔גַע 11:וְלֹ֥א 12:יִטְמָ֖א 13:כָּל־ 14:אֲשֶׁ֣ר 15:בַּבָּ֑יִת 16:וְאַ֥חַר 17:כֵּ֛ן 18:יָבֹ֥א 19:הַכֹּהֵ֖ן 20:לִרְא֥וֹת 21:אֶת־ 22:הַבָּֽיִת׃
+EN: The priest#0 must order that#0 the#0 house#0 be cleared before he enters it to#0 examine the#1 mildew, so that#1 nothing in#0 the#2 house#1 will become unclean. After this, the#3 priest#1 shall go in#1 to#1 inspect the#4 house#2.
+g 0 = must order that
+g 1 = The priest
+g 2 = be cleared
+s 3 9 21 = Untranslated direct-object markers.
+g 4 = the#0 house
+g 5 = before
+g 6 = enters
+g 7 = he
+g 8 = to#0 examine
+g 10 = the#1 mildew
+g 11 = so that
+g 12 = will become unclean
+g 13 = nothing // BSB places the negative on the quantifier in “nothing … will become unclean.”
+s 14 = The relative pronoun is implicit in “nothing in the house.”
+g 15 = in#0 the house
+g 16 = After
+g 17 = this
+g 18 = shall go in
+g 19 = the#3 priest
+g 20 = to#1 inspect
+g 22 = the#4 house
+t it = BSB supplies the house as the object of “enters.”
+
+@ 14:37
+HE: וְרָאָ֣ה אֶת־הַנֶּ֗גַע וְהִנֵּ֤ה הַנֶּ֙גַע֙ בְּקִירֹ֣ת הַבַּ֔יִת שְׁקַֽעֲרוּרֹת֙ יְרַקְרַקֹּ֔ת א֖וֹ אֲדַמְדַּמֹּ֑ת וּמַרְאֵיהֶ֥ן שָׁפָ֖ל מִן־הַקִּֽיר׃
+TOK: 0:וְרָאָ֣ה 1:אֶת־ 2:הַנֶּ֗גַע 3:וְהִנֵּ֤ה 4:הַנֶּ֙גַע֙ 5:בְּקִירֹ֣ת 6:הַבַּ֔יִת 7:שְׁקַֽעֲרוּרֹת֙ 8:יְרַקְרַקֹּ֔ת 9:א֖וֹ 10:אֲדַמְדַּמֹּ֑ת 11:וּמַרְאֵיהֶ֥ן 12:שָׁפָ֖ל 13:מִן־ 14:הַקִּֽיר׃
+EN: He is to#0 examine the#0 house, and if the#1 mildew on the#2 walls consists of#0 green or red depressions that appear to#1 be beneath the#3 surface of#1 the#4 wall,
+g 0 = He is to examine
+s 1 = Untranslated direct-object marker.
+s 2 = The Hebrew has “the mildew” as the object of the examination, named in the English condition.
+g 3 = and if
+g 4 = the#1 mildew
+g 5 = on the walls
+s 6 = “Of the house” is implicit in the reference to the walls.
+g 7 = depressions
+g 8 = green
+g 9 = or
+g 10 = red
+g 11 = that appear
+g 12 13 = to#1 be beneath
+g 14 = of#1 the wall
+t the#0 house = BSB supplies the house as the object of “examine.”
+t consists of = BSB supplies a verb and its preposition for the Hebrew material description.
+t the#3 surface = BSB specifies the part of the wall implied by the comparison.
+
+@ 14:38
+HE: וְיָצָ֧א הַכֹּהֵ֛ן מִן־הַבַּ֖יִת אֶל־פֶּ֣תַח הַבָּ֑יִת וְהִסְגִּ֥יר אֶת־הַבַּ֖יִת שִׁבְעַ֥ת יָמִֽים׃
+TOK: 0:וְיָצָ֧א 1:הַכֹּהֵ֛ן 2:מִן־ 3:הַבַּ֖יִת 4:אֶל־ 5:פֶּ֣תַח 6:הַבָּ֑יִת 7:וְהִסְגִּ֥יר 8:אֶת־ 9:הַבַּ֖יִת 10:שִׁבְעַ֥ת 11:יָמִֽים׃
+EN: the#0 priest shall go outside the#1 doorway of the#2 house and close it up for seven days.
+g 0 = shall go outside
+g 1 = the#0 priest
+s 2 = The first Hebrew source preposition is implicit in “go outside.”
+s 3 4 = The first house and the direction preposition are implicit in the English location.
+g 5 = the#1 doorway
+g 6 = of the house
+g 7 = and close + up
+s 8 = Untranslated direct-object marker.
+g 9 = it
+g 10 = for seven
+g 11 = days
+
+@ 14:39
+HE: וְשָׁ֥ב הַכֹּהֵ֖ן בַּיּ֣וֹם הַשְּׁבִיעִ֑י וְרָאָ֕ה וְהִנֵּ֛ה פָּשָׂ֥ה הַנֶּ֖גַע בְּקִירֹ֥ת הַבָּֽיִת׃
+TOK: 0:וְשָׁ֥ב 1:הַכֹּהֵ֖ן 2:בַּיּ֣וֹם 3:הַשְּׁבִיעִ֑י 4:וְרָאָ֕ה 5:וְהִנֵּ֛ה 6:פָּשָׂ֥ה 7:הַנֶּ֖גַע 8:בְּקִירֹ֥ת 9:הַבָּֽיִת׃
+EN: On the#0 seventh day the#1 priest is to return and inspect the#2 house. If the#3 mildew has spread on the#4 walls,
+g 0 = is to return
+g 1 = the#1 priest
+g 2 = On + day
+g 3 = the#0 seventh
+g 4 = and inspect
+g 5 = If
+g 6 = has spread
+g 7 = the#3 mildew
+g 8 = on the walls
+s 9 = “Of the house” is implicit in the reference to the walls.
+t the#2 house = BSB supplies the object of the second action “inspect.”
+
+@ 14:40
+HE: וְצִוָּה֙ הַכֹּהֵ֔ן וְחִלְּצוּ֙ אֶת־הָ֣אֲבָנִ֔ים אֲשֶׁ֥ר בָּהֵ֖ן הַנָּ֑גַע וְהִשְׁלִ֤יכוּ אֶתְהֶן֙ אֶל־מִח֣וּץ לָעִ֔יר אֶל־מָק֖וֹם טָמֵֽא׃
+TOK: 0:וְצִוָּה֙ 1:הַכֹּהֵ֔ן 2:וְחִלְּצוּ֙ 3:אֶת־ 4:הָ֣אֲבָנִ֔ים 5:אֲשֶׁ֥ר 6:בָּהֵ֖ן 7:הַנָּ֑גַע 8:וְהִשְׁלִ֤יכוּ 9:אֶתְהֶן֙ 10:אֶל־ 11:מִח֣וּץ 12:לָעִ֔יר 13:אֶל־ 14:מָק֖וֹם 15:טָמֵֽא׃
+EN: he must order that the#0 contaminated stones be pulled out and thrown into an unclean place outside the#1 city.
+g 0 = must order that
+g 1 = he
+g 2 = be pulled out
+s 3 = Untranslated direct-object marker.
+g 4 = stones
+g 5 6 7 = the#0 contaminated
+g 8 = and thrown
+s 9 = The object pronoun is implicit in the shared passive subject.
+s 10 = The first direction marker is implicit in “outside the city.”
+g 11 = outside
+g 12 = the#1 city
+g 13 = into
+g 14 = place
+g 15 = an unclean
+
+@ 14:41
+HE: וְאֶת־הַבַּ֛יִת יַקְצִ֥עַ מִבַּ֖יִת סָבִ֑יב וְשָׁפְכ֗וּ אֶת־הֶֽעָפָר֙ אֲשֶׁ֣ר הִקְצ֔וּ אֶל־מִח֣וּץ לָעִ֔יר אֶל־מָק֖וֹם טָמֵֽא׃
+TOK: 0:וְאֶת־ 1:הַבַּ֛יִת 2:יַקְצִ֥עַ 3:מִבַּ֖יִת 4:סָבִ֑יב 5:וְשָׁפְכ֗וּ 6:אֶת־ 7:הֶֽעָפָר֙ 8:אֲשֶׁ֣ר 9:הִקְצ֔וּ 10:אֶל־ 11:מִח֣וּץ 12:לָעִ֔יר 13:אֶל־ 14:מָק֖וֹם 15:טָמֵֽא׃
+EN: And he shall have the#0 inside of the#1 house scraped#0 completely and the#2 plaster that is scraped#1 off dumped into an unclean place outside the#3 city.
+g 0 = And
+g 1 = of the house
+g 2 = he shall have + scraped#0
+g 3 = the#0 inside
+g 4 = completely
+g 5 = and + dumped
+s 6 = Untranslated direct-object marker.
+g 7 = the#2 plaster
+g 8 = that
+g 9 = is scraped off
+s 10 = The first direction marker is implicit in “outside the city.”
+g 11 = outside
+g 12 = the#3 city
+g 13 = into
+g 14 = place
+g 15 = an unclean
+
+@ 14:42
+HE: וְלָקְחוּ֙ אֲבָנִ֣ים אֲחֵר֔וֹת וְהֵבִ֖יאוּ אֶל־תַּ֣חַת הָאֲבָנִ֑ים וְעָפָ֥ר אַחֵ֛ר יִקַּ֖ח וְטָ֥ח אֶת־הַבָּֽיִת׃
+TOK: 0:וְלָקְחוּ֙ 1:אֲבָנִ֣ים 2:אֲחֵר֔וֹת 3:וְהֵבִ֖יאוּ 4:אֶל־ 5:תַּ֣חַת 6:הָאֲבָנִ֑ים 7:וְעָפָ֥ר 8:אַחֵ֛ר 9:יִקַּ֖ח 10:וְטָ֥ח 11:אֶת־ 12:הַבָּֽיִת׃
+EN: So different stones must be obtained to#0 replace the#0 contaminated ones, as#0 well as#1 additional mortar to#1 replaster the#1 house.
+g 0 = So + must be obtained
+g 1 = stones
+g 2 = different
+g 3 4 5 = to#0 replace
+g 6 = the#0 + ones
+g 7 = as#0 well as + mortar
+g 8 = additional
+s 9 = The repeated acquisition verb is implicit in the shared “must be obtained.”
+g 10 = to#1 replaster
+s 11 = Untranslated direct-object marker.
+g 12 = the#1 house
+t contaminated = BSB describes the first stones from context.
+
+@ 14:43
+HE: וְאִם־יָשׁ֤וּב הַנֶּ֙גַע֙ וּפָרַ֣ח בַּבַּ֔יִת אַחַ֖ר חִלֵּ֣ץ אֶת־הָאֲבָנִ֑ים וְאַחֲרֵ֛י הִקְצ֥וֹת אֶת־הַבַּ֖יִת וְאַחֲרֵ֥י הִטּֽוֹחַ׃
+TOK: 0:וְאִם־ 1:יָשׁ֤וּב 2:הַנֶּ֙גַע֙ 3:וּפָרַ֣ח 4:בַּבַּ֔יִת 5:אַחַ֖ר 6:חִלֵּ֣ץ 7:אֶת־ 8:הָאֲבָנִ֑ים 9:וְאַחֲרֵ֛י 10:הִקְצ֥וֹת 11:אֶת־ 12:הַבַּ֖יִת 13:וְאַחֲרֵ֥י 14:הִטּֽוֹחַ׃
+EN: If the#0 mildew reappears in the#1 house#0 after the#2 stones have been#0 torn out and#0 the#3 house#1 has been#1 scraped and#1 replastered,
+g 0 = If
+g 1 3 = reappears
+g 2 = the#0 mildew
+g 4 = in the house
+g 5 = after
+g 6 = have been torn out
+s 7 11 = Untranslated direct-object markers.
+g 8 = the#2 stones
+g 9 = and#0
+g 10 = has been scraped
+g 12 = the#3 house
+g 13 = and#1
+g 14 = replastered
+
+@ 14:44
+HE: וּבָא֙ הַכֹּהֵ֔ן וְרָאָ֕ה וְהִנֵּ֛ה פָּשָׂ֥ה הַנֶּ֖גַע בַּבָּ֑יִת צָרַ֨עַת מַמְאֶ֥רֶת הִ֛וא בַּבַּ֖יִת טָמֵ֥א הֽוּא׃
+TOK: 0:וּבָא֙ 1:הַכֹּהֵ֔ן 2:וְרָאָ֕ה 3:וְהִנֵּ֛ה 4:פָּשָׂ֥ה 5:הַנֶּ֖גַע 6:בַּבָּ֑יִת 7:צָרַ֨עַת 8:מַמְאֶ֥רֶת 9:הִ֛וא 10:בַּבַּ֖יִת 11:טָמֵ֥א 12:הֽוּא׃
+EN: the#0 priest must come and inspect it#0.  If the#1 mildew#0 has spread in the#2 house#0, it#1 is#0 a destructive mildew#1; the#3 house#1 is#1 unclean.
+g 0 = must come
+g 1 = the#0 priest
+g 2 = and inspect
+g 3 = If
+g 4 = has spread
+g 5 = the#1 mildew
+g 6 = in the house
+g 7 = mildew#1
+g 8 = a destructive
+g 9 = it#1
+g 10 = the#3 house
+g 11 = unclean
+g 12 = is#1
+t is#0 = Supplied copula after the Hebrew pronoun.
+t it#0 = BSB supplies the object of “inspect.”
+
+@ 14:45
+HE: וְנָתַ֣ץ אֶת־הַבַּ֗יִת אֶת־אֲבָנָיו֙ וְאֶת־עֵצָ֔יו וְאֵ֖ת כָּל־עֲפַ֣ר הַבָּ֑יִת וְהוֹצִיא֙ אֶל־מִח֣וּץ לָעִ֔יר אֶל־מָק֖וֹם טָמֵֽא׃
+TOK: 0:וְנָתַ֣ץ 1:אֶת־ 2:הַבַּ֗יִת 3:אֶת־ 4:אֲבָנָיו֙ 5:וְאֶת־ 6:עֵצָ֔יו 7:וְאֵ֖ת 8:כָּל־ 9:עֲפַ֣ר 10:הַבָּ֑יִת 11:וְהוֹצִיא֙ 12:אֶל־ 13:מִח֣וּץ 14:לָעִ֔יר 15:אֶל־ 16:מָק֖וֹם 17:טָמֵֽא׃
+EN: It must be torn down with its#0 stones, its#1 timbers, and#0 all its#2 plaster, and#1 taken outside the city to an unclean place.
+g 0 = must be torn down
+s 1 3 = Untranslated direct-object markers.
+g 2 = It
+g 4 = with its stones
+s 5 = Its conjunction is implicit in the English list.
+g 6 = its#1 timbers
+g 7 = and#0
+g 8 = all
+g 9 = plaster
+g 10 = its#2
+g 11 = and#1 taken
+s 12 = The first direction marker is implicit in “outside the city.”
+g 13 = outside
+g 14 = the city
+g 15 = to
+g 16 = place
+g 17 = an unclean
+
+@ 14:46
+HE: וְהַבָּא֙ אֶל־הַבַּ֔יִת כָּל־יְמֵ֖י הִסְגִּ֣יר אֹת֑וֹ יִטְמָ֖א עַד־הָעָֽרֶב׃
+TOK: 0:וְהַבָּא֙ 1:אֶל־ 2:הַבַּ֔יִת 3:כָּל־ 4:יְמֵ֖י 5:הִסְגִּ֣יר 6:אֹת֑וֹ 7:יִטְמָ֖א 8:עַד־ 9:הָעָֽרֶב׃
+EN: Anyone who enters the#0 house during any of the#1 days that it is closed up will be unclean until evening.
+g 0 = Anyone who enters
+s 1 = The direction marker is implicit in the transitive “enters.”
+g 2 = the#0 house
+g 3 = during any
+g 4 = of the days
+g 5 = that + is closed up
+g 6 = it
+g 7 = will be unclean
+g 8 = until
+g 9 = evening
+
+@ 14:47
+HE: וְהַשֹּׁכֵ֣ב בַּבַּ֔יִת יְכַבֵּ֖ס אֶת־בְּגָדָ֑יו וְהָאֹכֵ֣ל בַּבַּ֔יִת יְכַבֵּ֖ס אֶת־בְּגָדָֽיו׃
+TOK: 0:וְהַשֹּׁכֵ֣ב 1:בַּבַּ֔יִת 2:יְכַבֵּ֖ס 3:אֶת־ 4:בְּגָדָ֑יו 5:וְהָאֹכֵ֣ל 6:בַּבַּ֔יִת 7:יְכַבֵּ֖ס 8:אֶת־ 9:בְּגָדָֽיו׃
+EN: And anyone who sleeps in#0 the house or eats in#1 it must wash his clothes.
+g 0 = And anyone who sleeps
+g 1 = in#0 the house
+g 2 = must wash
+s 3 8 = Untranslated direct-object markers.
+g 4 = his clothes
+g 5 = or eats
+g 6 = in#1 it
+s 7 9 = The repeated command is implicit in the one English instruction.
+
+@ 14:48
+HE: וְאִם־בֹּ֨א יָבֹ֜א הַכֹּהֵ֗ן וְרָאָה֙ וְ֠הִנֵּה לֹא־פָשָׂ֤ה הַנֶּ֙גַע֙ בַּבַּ֔יִת אַחֲרֵ֖י הִטֹּ֣חַ אֶת־הַבָּ֑יִת וְטִהַ֤ר הַכֹּהֵן֙ אֶת־הַבַּ֔יִת כִּ֥י נִרְפָּ֖א הַנָּֽגַע׃
+TOK: 0:וְאִם־ 1:בֹּ֨א 2:יָבֹ֜א 3:הַכֹּהֵ֗ן 4:וְרָאָה֙ 5:וְ֠הִנֵּה 6:לֹא־ 7:פָשָׂ֤ה 8:הַנֶּ֙גַע֙ 9:בַּבַּ֔יִת 10:אַחֲרֵ֖י 11:הִטֹּ֣חַ 12:אֶת־ 13:הַבָּ֑יִת 14:וְטִהַ֤ר 15:הַכֹּהֵן֙ 16:אֶת־ 17:הַבַּ֔יִת 18:כִּ֥י 19:נִרְפָּ֖א 20:הַנָּֽגַע׃
+EN: If, however, the#0 priest comes and#0 inspects it, and#1 the#1 mildew#0 has#0 not spread after the#2 house#0 has#1 been replastered, he shall pronounce the#3 house#1 clean, because the#4 mildew#1 is gone.
+g 0 = If, however
+g 1 2 = comes
+g 3 = the#0 priest
+g 4 = and#0 inspects
+g 5 = and#1
+g 6 = not
+g 7 = has#0 + spread
+g 8 = the#1 mildew
+s 9 = “In the house” is implicit in the account of the mildew after replastering.
+g 10 = after
+g 11 = has#1 been replastered
+s 12 16 = Untranslated direct-object markers.
+g 13 = the#2 house
+g 14 = shall pronounce + clean
+g 15 = he
+g 17 = the#3 house
+g 18 = because
+g 19 = is gone
+g 20 = the#4 mildew
+t it = BSB supplies the object of “inspects.”
+
+@ 14:49
+HE: וְלָקַ֛ח לְחַטֵּ֥א אֶת־הַבַּ֖יִת שְׁתֵּ֣י צִפֳּרִ֑ים וְעֵ֣ץ אֶ֔רֶז וּשְׁנִ֥י תוֹלַ֖עַת וְאֵזֹֽב׃
+TOK: 0:וְלָקַ֛ח 1:לְחַטֵּ֥א 2:אֶת־ 3:הַבַּ֖יִת 4:שְׁתֵּ֣י 5:צִפֳּרִ֑ים 6:וְעֵ֣ץ 7:אֶ֔רֶז 8:וּשְׁנִ֥י 9:תוֹלַ֖עַת 10:וְאֵזֹֽב׃
+EN: He is to#0 take two birds, cedar wood, scarlet yarn, and hyssop to#1 purify the house;
+g 0 = He is to take
+g 1 = to#1 purify
+s 2 = Untranslated direct-object marker.
+g 3 = the house
+g 4 = two
+g 5 = birds
+g 6 = wood
+g 7 = cedar
+g 8 9 = scarlet yarn
+g 10 = and hyssop
+
+@ 14:50
+HE: וְשָׁחַ֖ט אֶת־הַצִּפֹּ֣ר הָאֶחָ֑ת אֶל־כְּלִי־חֶ֖רֶשׂ עַל־מַ֥יִם חַיִּֽים׃
+TOK: 0:וְשָׁחַ֖ט 1:אֶת־ 2:הַצִּפֹּ֣ר 3:הָאֶחָ֑ת 4:אֶל־ 5:כְּלִי־ 6:חֶ֖רֶשׂ 7:עַל־ 8:מַ֥יִם 9:חַיִּֽים׃
+EN: and he shall slaughter one of the birds over fresh water in a clay pot.
+g 0 = and he shall slaughter
+s 1 = Untranslated direct-object marker.
+g 2 = of the birds
+g 3 = one
+g 4 = in
+g 5 = a + pot
+g 6 = clay
+g 7 = over
+g 8 = water
+g 9 = fresh
+
+@ 14:51
+HE: וְלָקַ֣ח אֶת־עֵֽץ־הָ֠אֶרֶז וְאֶת־הָ֨אֵזֹ֜ב וְאֵ֣ת׀ שְׁנִ֣י הַתּוֹלַ֗עַת וְאֵת֮ הַצִּפֹּ֣ר הַֽחַיָּה֒ וְטָבַ֣ל אֹתָ֗ם בְּדַם֙ הַצִּפֹּ֣ר הַשְּׁחוּטָ֔ה וּבַמַּ֖יִם הַֽחַיִּ֑ים וְהִזָּ֥ה אֶל־הַבַּ֖יִת שֶׁ֥בַע פְּעָמִֽים׃
+TOK: 0:וְלָקַ֣ח 1:אֶת־ 2:עֵֽץ־ 3:הָ֠אֶרֶז 4:וְאֶת־ 5:הָ֨אֵזֹ֜ב 6:וְאֵ֣ת׀ 7:שְׁנִ֣י 8:הַתּוֹלַ֗עַת 9:וְאֵת֮ 10:הַצִּפֹּ֣ר 11:הַֽחַיָּה֒ 12:וְטָבַ֣ל 13:אֹתָ֗ם 14:בְּדַם֙ 15:הַצִּפֹּ֣ר 16:הַשְּׁחוּטָ֔ה 17:וּבַמַּ֖יִם 18:הַֽחַיִּ֑ים 19:וְהִזָּ֥ה 20:אֶל־ 21:הַבַּ֖יִת 22:שֶׁ֥בַע 23:פְּעָמִֽים׃
+EN: Then he shall take the#0 cedar wood, the#1 hyssop, the#2 scarlet yarn, and#0 the#3 live bird#0, dip them in the#4 blood of the#5 slaughtered bird#1 and#1 the#6 fresh water, and#2 sprinkle the#7 house seven times.
+g 0 = Then he shall take
+s 1 = Untranslated direct-object marker.
+g 2 = wood
+g 3 = the#0 cedar
+s 4 6 = The earlier conjunctions are implicit in the English list.
+g 5 = the#1 hyssop
+g 7 8 = the#2 scarlet yarn
+g 9 = and#0
+g 10 = bird#0
+g 11 = the#3 live
+g 12 = dip
+g 13 = them
+g 14 = in the blood
+g 15 = of + bird#1
+g 16 = the#5 slaughtered
+g 17 = and#1 + water
+g 18 = the#6 fresh
+g 19 = and#2 sprinkle
+s 20 = The direction marker is implicit in the transitive “sprinkle.”
+g 21 = the#7 house
+g 22 = seven
+g 23 = times
+
+@ 14:52
+HE: וְחִטֵּ֣א אֶת־הַבַּ֔יִת בְּדַם֙ הַצִּפּ֔וֹר וּבַמַּ֖יִם הַֽחַיִּ֑ים וּבַצִּפֹּ֣ר הַחַיָּ֗ה וּבְעֵ֥ץ הָאֶ֛רֶז וּבָאֵזֹ֖ב וּבִשְׁנִ֥י הַתּוֹלָֽעַת׃
+TOK: 0:וְחִטֵּ֣א 1:אֶת־ 2:הַבַּ֔יִת 3:בְּדַם֙ 4:הַצִּפּ֔וֹר 5:וּבַמַּ֖יִם 6:הַֽחַיִּ֑ים 7:וּבַצִּפֹּ֣ר 8:הַחַיָּ֗ה 9:וּבְעֵ֥ץ 10:הָאֶ֛רֶז 11:וּבָאֵזֹ֖ב 12:וּבִשְׁנִ֥י 13:הַתּוֹלָֽעַת׃
+EN: And he shall cleanse the#0 house with the#1 bird’s blood, the#2 fresh water, the#3 live bird, the#4 cedar wood, the#5 hyssop, and the#6 scarlet yarn.
+g 0 = And he shall cleanse
+s 1 = Untranslated direct-object marker.
+g 2 = the#0 house
+g 3 = with + blood
+g 4 = the#1 bird’s
+g 5 = water
+g 6 = the#2 fresh
+g 7 = bird
+g 8 = the#3 live
+g 9 = wood
+g 10 = the#4 cedar
+g 11 = the#5 hyssop
+g 12 13 = and the scarlet yarn
+
+@ 14:53
+HE: וְשִׁלַּ֞ח אֶת־הַצִפֹּ֧ר הַֽחַיָּ֛ה אֶל־מִח֥וּץ לָעִ֖יר אֶל־פְּנֵ֣י הַשָּׂדֶ֑ה וְכִפֶּ֥ר עַל־הַבַּ֖יִת וְטָהֵֽר׃
+TOK: 0:וְשִׁלַּ֞ח 1:אֶת־ 2:הַצִפֹּ֧ר 3:הַֽחַיָּ֛ה 4:אֶל־ 5:מִח֥וּץ 6:לָעִ֖יר 7:אֶל־ 8:פְּנֵ֣י 9:הַשָּׂדֶ֑ה 10:וְכִפֶּ֥ר 11:עַל־ 12:הַבַּ֖יִת 13:וְטָהֵֽר׃
+EN: Finally, he#0 is to release the#0 live bird into the#1 open fields outside the#2 city. In this way he#1 will#0 make atonement for the#3 house, and it will#1 be clean.
+g 0 = Finally, he is to release
+s 1 = Untranslated direct-object marker.
+g 2 = bird
+g 3 = the#0 live
+s 4 = The first direction marker is implicit in the English place phrase “outside the city.”
+g 5 = outside
+g 6 = the#2 city
+g 7 = into
+g 8 = the#1 open
+g 9 = fields
+g 10 = In this way he will make atonement
+g 11 = for
+g 12 = the#3 house
+g 13 = and it will be clean
+
+@ 14:54
+HE: זֹ֖את הַתּוֹרָ֑ה לְכָל־נֶ֥גַע הַצָּרַ֖עַת וְלַנָּֽתֶק׃
+TOK: 0:זֹ֖את 1:הַתּוֹרָ֑ה 2:לְכָל־ 3:נֶ֥גַע 4:הַצָּרַ֖עַת 5:וְלַנָּֽתֶק׃
+EN: This is the law for#0 any infectious skin disease, for#1 a scaly outbreak,
+g 0 = This
+g 1 = the law
+g 2 = for#0 any
+g 3 4 = infectious skin disease
+g 5 = for#1 a scaly outbreak
+t is = Supplied copula in the Hebrew demonstrative clause.
+
+@ 14:55
+HE: וּלְצָרַ֥עַת הַבֶּ֖גֶד וְלַבָּֽיִת׃
+TOK: 0:וּלְצָרַ֥עַת 1:הַבֶּ֖גֶד 2:וְלַבָּֽיִת׃
+EN: for mildew in#0 clothing or in#1 a house,
+g 0 = for mildew
+g 1 = in#0 clothing
+g 2 = or in a house
+
+@ 14:56
+HE: וְלַשְׂאֵ֥ת וְלַסַּפַּ֖חַת וְלַבֶּהָֽרֶת׃
+TOK: 0:וְלַשְׂאֵ֥ת 1:וְלַסַּפַּ֖חַת 2:וְלַבֶּהָֽרֶת׃
+EN: and for a swelling, rash, or spot,
+g 0 = and for a swelling
+g 1 = rash
+g 2 = or spot
+
+@ 14:57
+HE: לְהוֹרֹ֕ת בְּי֥וֹם הַטָּמֵ֖א וּבְי֣וֹם הַטָּהֹ֑ר זֹ֥את תּוֹרַ֖ת הַצָּרָֽעַת׃
+TOK: 0:לְהוֹרֹ֕ת 1:בְּי֥וֹם 2:הַטָּמֵ֖א 3:וּבְי֣וֹם 4:הַטָּהֹ֑ר 5:זֹ֥את 6:תּוֹרַ֖ת 7:הַצָּרָֽעַת׃
+EN: to determine when something is#0 clean or unclean. This is#1 the law regarding skin diseases and mildew.”
+g 0 = to determine
+g 1 = when
+g 2 = unclean
+g 3 = or
+g 4 = clean
+g 5 = This
+g 6 = the law
+g 7 = regarding skin diseases and mildew
+t is#0 = Supplied copula in the Hebrew classification phrase.
+t is#1 = Supplied copula in the Hebrew demonstrative clause.
+t something = BSB supplies a generic subject in the Hebrew classification phrase.

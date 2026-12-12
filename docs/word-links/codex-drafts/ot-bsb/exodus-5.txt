@@ -1,0 +1,449 @@
+# Old Testament BSB review: Exodus 5
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 5:1
+HE: וְאַחַ֗ר בָּ֚אוּ מֹשֶׁ֣ה וְאַהֲרֹ֔ן וַיֹּאמְר֖וּ אֶל־פַּרְעֹ֑ה כֹּֽה־אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל שַׁלַּח֙ אֶת־עַמִּ֔י וְיָחֹ֥גּוּ לִ֖י בַּמִּדְבָּֽר׃
+TOK: 0:וְאַחַ֗ר 1:בָּ֚אוּ 2:מֹשֶׁ֣ה 3:וְאַהֲרֹ֔ן 4:וַיֹּאמְר֖וּ 5:אֶל־ 6:פַּרְעֹ֑ה 7:כֹּֽה־ 8:אָמַ֤ר 9:יְהוָה֙ 10:אֱלֹהֵ֣י 11:יִשְׂרָאֵ֔ל 12:שַׁלַּח֙ 13:אֶת־ 14:עַמִּ֔י 15:וְיָחֹ֥גּוּ 16:לִ֖י 17:בַּמִּדְבָּֽר׃
+EN: After that#0, Moses and#0 Aaron went to#0 Pharaoh and#1 said, “This is what the#0 LORD, the#1 God of Israel, says: ‘Let My people go, so that#1 they may hold a feast to#1 Me in the#2 wilderness.’”
+g 0 = After that
+g 1 = went
+g 2 = Moses
+g 3 = and#0 Aaron
+g 4 = and#1 said
+g 5 = to#0
+g 6 = Pharaoh
+g 7 = This is what
+g 8 = says
+g 9 = the#0 LORD
+g 10 = the#1 God
+g 11 = of Israel
+g 12 = Let + go
+s 13 = The object marker has no English counterpart.
+g 14 = My people
+g 15 = so that they may hold a feast
+g 16 = to#1 Me
+g 17 = in the wilderness
+
+@ 5:2
+HE: וַיֹּ֣אמֶר פַּרְעֹ֔ה מִ֤י יְהוָה֙ אֲשֶׁ֣ר אֶשְׁמַ֣ע בְּקֹל֔וֹ לְשַׁלַּ֖ח אֶת־יִשְׂרָאֵ֑ל לֹ֤א יָדַ֙עְתִּי֙ אֶת־יְהוָ֔ה וְגַ֥ם אֶת־יִשְׂרָאֵ֖ל לֹ֥א אֲשַׁלֵּֽחַ׃
+TOK: 0:וַיֹּ֣אמֶר 1:פַּרְעֹ֔ה 2:מִ֤י 3:יְהוָה֙ 4:אֲשֶׁ֣ר 5:אֶשְׁמַ֣ע 6:בְּקֹל֔וֹ 7:לְשַׁלַּ֖ח 8:אֶת־ 9:יִשְׂרָאֵ֑ל 10:לֹ֤א 11:יָדַ֙עְתִּי֙ 12:אֶת־ 13:יְהוָ֔ה 14:וְגַ֥ם 15:אֶת־ 16:יִשְׂרָאֵ֖ל 17:לֹ֥א 18:אֲשַׁלֵּֽחַ׃
+EN: But Pharaoh replied, “Who is the#0 LORD#0 that I#0 should obey His voice and#0 let#0 Israel#0 go#0? I#1 do not#0 know the#1 LORD#1, and#1 I#2 will not#1 let#1 Israel#1 go#1.”
+g 0 = But + replied
+g 1 = Pharaoh
+g 2 = Who
+g 3 = the#0 LORD
+g 4 = that
+g 5 = I#0 should obey
+g 6 = His voice
+g 7 = let#0 + go#0
+s 8 12 15 = The object markers have no English counterpart.
+g 9 = Israel#0
+g 10 = not#0
+g 11 = I#1 do + know
+g 13 = the#1 LORD
+g 14 = and#1
+g 16 = Israel#1
+g 17 = not#1
+g 18 = I#2 will + let#1 + go#1
+t is = English supplies the copula of the question.
+t and#0 = English coordinates the infinitive with “obey”; the Hebrew infinitive has no conjunction.
+
+@ 5:3
+HE: וַיֹּ֣אמְר֔וּ אֱלֹהֵ֥י הָעִבְרִ֖ים נִקְרָ֣א עָלֵ֑ינוּ נֵ֣לֲכָה נָּ֡א דֶּרֶךְ֩ שְׁלֹ֨שֶׁת יָמִ֜ים בַּמִּדְבָּ֗ר וְנִזְבְּחָה֙ לַֽיהוָ֣ה אֱלֹהֵ֔ינוּ פֶּ֨ן־יִפְגָּעֵ֔נוּ בַּדֶּ֖בֶר א֥וֹ בֶחָֽרֶב׃
+TOK: 0:וַיֹּ֣אמְר֔וּ 1:אֱלֹהֵ֥י 2:הָעִבְרִ֖ים 3:נִקְרָ֣א 4:עָלֵ֑ינוּ 5:נֵ֣לֲכָה 6:נָּ֡א 7:דֶּרֶךְ֩ 8:שְׁלֹ֨שֶׁת 9:יָמִ֜ים 10:בַּמִּדְבָּ֗ר 11:וְנִזְבְּחָה֙ 12:לַֽיהוָ֣ה 13:אֱלֹהֵ֔ינוּ 14:פֶּ֨ן־ 15:יִפְגָּעֵ֔נוּ 16:בַּדֶּ֖בֶר 17:א֥וֹ 18:בֶחָֽרֶב׃
+EN: “The God#0 of the#0 Hebrews has met with#0 us#0,” they answered. “Please let us#1 go on a three-day journey into the#1 wilderness to#0 sacrifice to#1 the#2 LORD our God#1, or#0 He may strike us#2 with#1 plagues or#1 with#2 the#3 sword.”
+g 0 = they answered
+g 1 = The God
+g 2 = of the Hebrews
+g 3 = has met
+g 4 = with#0 us
+g 5 = let us go on
+g 6 = Please
+g 7 = a + journey
+g 8 9 = three-day // English expresses both the number and the unit in a single compound.
+g 10 = into the wilderness
+g 11 = to#0 sacrifice
+g 12 = to#1 the LORD
+g 13 = our God
+g 14 = or#0
+g 15 = He may strike us
+g 16 = with#1 plagues
+g 17 = or#1
+g 18 = with#2 the sword
+
+@ 5:4
+HE: וַיֹּ֤אמֶר אֲלֵהֶם֙ מֶ֣לֶךְ מִצְרַ֔יִם לָ֚מָּה מֹשֶׁ֣ה וְאַהֲרֹ֔ן תַּפְרִ֥יעוּ אֶת־הָעָ֖ם מִמַּֽעֲשָׂ֑יו לְכ֖וּ לְסִבְלֹתֵיכֶֽם׃
+TOK: 0:וַיֹּ֤אמֶר 1:אֲלֵהֶם֙ 2:מֶ֣לֶךְ 3:מִצְרַ֔יִם 4:לָ֚מָּה 5:מֹשֶׁ֣ה 6:וְאַהֲרֹ֔ן 7:תַּפְרִ֥יעוּ 8:אֶת־ 9:הָעָ֖ם 10:מִמַּֽעֲשָׂ֑יו 11:לְכ֖וּ 12:לְסִבְלֹתֵיכֶֽם׃
+EN: But the#0 king of Egypt said to#0 them, “Moses and Aaron, why do you draw the#1 people away from their work? Get back to#1 your labor!”
+g 0 = But + said
+g 1 = to#0 them
+g 2 = the#0 king
+g 3 = of Egypt
+g 4 = why
+g 5 = Moses
+g 6 = and Aaron
+g 7 = do you draw + away
+s 8 = The object marker has no English counterpart.
+g 9 = the#1 people
+g 10 = from their work
+g 11 = Get back
+g 12 = to#1 your labor
+
+@ 5:5
+HE: וַיֹּ֣אמֶר פַּרְעֹ֔ה הֵן־רַבִּ֥ים עַתָּ֖ה עַ֣ם הָאָ֑רֶץ וְהִשְׁבַּתֶּ֥ם אֹתָ֖ם מִסִּבְלֹתָֽם׃
+TOK: 0:וַיֹּ֣אמֶר 1:פַּרְעֹ֔ה 2:הֵן־ 3:רַבִּ֥ים 4:עַתָּ֖ה 5:עַ֣ם 6:הָאָ֑רֶץ 7:וְהִשְׁבַּתֶּ֥ם 8:אֹתָ֖ם 9:מִסִּבְלֹתָֽם׃
+EN: Pharaoh also said, “Look, the#0 people of the#1 land are now numerous, and you would be stopping them from their labor.”
+g 0 = also said
+g 1 = Pharaoh
+g 2 = Look
+g 3 = numerous
+g 4 = now
+g 5 = the#0 people
+g 6 = of the land
+g 7 = and you would be stopping
+g 8 = them
+g 9 = from their labor
+t are = English supplies a copula before “numerous.”
+
+@ 5:6
+HE: וַיְצַ֥ו פַּרְעֹ֖ה בַּיּ֣וֹם הַה֑וּא אֶת־הַנֹּגְשִׂ֣ים בָּעָ֔ם וְאֶת־שֹׁטְרָ֖יו לֵאמֹֽר׃
+TOK: 0:וַיְצַ֥ו 1:פַּרְעֹ֖ה 2:בַּיּ֣וֹם 3:הַה֑וּא 4:אֶת־ 5:הַנֹּגְשִׂ֣ים 6:בָּעָ֔ם 7:וְאֶת־ 8:שֹׁטְרָ֖יו 9:לֵאמֹֽר׃
+EN: That same day Pharaoh commanded the#0 taskmasters of the#1 people and their foremen:
+g 0 = commanded
+g 1 = Pharaoh
+g 2 = day
+g 3 = That same
+s 4 = The object marker has no English counterpart.
+g 5 = the#0 taskmasters
+g 6 = of the people
+g 7 = and
+g 8 = their foremen
+s 9 = English introduces the speech with a colon instead of “saying.”
+
+@ 5:7
+HE: לֹ֣א תֹאסִפ֞וּן לָתֵ֨ת תֶּ֧בֶן לָעָ֛ם לִלְבֹּ֥ן הַלְּבֵנִ֖ים כִּתְמ֣וֹל שִׁלְשֹׁ֑ם הֵ֚ם יֵֽלְכ֔וּ וְקֹשְׁשׁ֥וּ לָהֶ֖ם תֶּֽבֶן׃
+TOK: 0:לֹ֣א 1:תֹאסִפ֞וּן 2:לָתֵ֨ת 3:תֶּ֧בֶן 4:לָעָ֛ם 5:לִלְבֹּ֥ן 6:הַלְּבֵנִ֖ים 7:כִּתְמ֣וֹל 8:שִׁלְשֹׁ֑ם 9:הֵ֚ם 10:יֵֽלְכ֔וּ 11:וְקֹשְׁשׁ֥וּ 12:לָהֶ֖ם 13:תֶּֽבֶן׃
+EN: “You shall no longer supply the people with straw#0 for making bricks. They must go and gather their own straw#1.
+g 0 = no
+g 1 = You shall + longer
+g 2 = supply + with
+g 3 = straw#0
+g 4 = the people
+g 5 = for making
+g 6 = bricks
+s 7 8 = BSB leaves the comparison with previous days unexpressed.
+g 9 = They
+g 10 = must go
+g 11 = and gather
+g 12 = their own
+g 13 = straw#1
+
+@ 5:8
+HE: וְאֶת־מַתְכֹּ֨נֶת הַלְּבֵנִ֜ים אֲשֶׁ֣ר הֵם֩ עֹשִׂ֨ים תְּמ֤וֹל שִׁלְשֹׁם֙ תָּשִׂ֣ימוּ עֲלֵיהֶ֔ם לֹ֥א תִגְרְע֖וּ מִמֶּ֑נּוּ כִּֽי־נִרְפִּ֣ים הֵ֔ם עַל־כֵּ֗ן הֵ֤ם צֹֽעֲקִים֙ לֵאמֹ֔ר נֵלְכָ֖ה נִזְבְּחָ֥ה לֵאלֹהֵֽינוּ׃
+TOK: 0:וְאֶת־ 1:מַתְכֹּ֨נֶת 2:הַלְּבֵנִ֜ים 3:אֲשֶׁ֣ר 4:הֵם֩ 5:עֹשִׂ֨ים 6:תְּמ֤וֹל 7:שִׁלְשֹׁם֙ 8:תָּשִׂ֣ימוּ 9:עֲלֵיהֶ֔ם 10:לֹ֥א 11:תִגְרְע֖וּ 12:מִמֶּ֑נּוּ 13:כִּֽי־ 14:נִרְפִּ֣ים 15:הֵ֔ם 16:עַל־ 17:כֵּ֗ן 18:הֵ֤ם 19:צֹֽעֲקִים֙ 20:לֵאמֹ֔ר 21:נֵלְכָ֖ה 22:נִזְבְּחָ֥ה 23:לֵאלֹהֵֽינוּ׃
+EN: But require of#0 them the same quota of#1 bricks as before; do not reduce it. For they#0 are#0 lazy; that is why they#1 are#1 crying out, ‘Let us go and sacrifice to our God.’
+g 0 = But
+g 1 = the + quota
+g 2 = of#1 bricks
+s 3 4 5 = BSB leaves “that they were making” implicit in its comparison with earlier quotas.
+g 6 7 = same + as before // BSB uses “same … as before” for the temporal idiom “yesterday and the day before.”
+g 8 = require
+g 9 = of#0 them
+g 10 = do not
+g 11 = reduce
+g 12 = it // The suffix of מִמֶּנּוּ is rendered as the object of “reduce.”
+g 13 = For
+g 14 = lazy
+g 15 = they#0
+g 16 17 = that is why
+g 18 = they#1
+g 19 = are#1 crying out
+s 20 = English uses punctuation to introduce the quotation.
+g 21 = Let us go
+g 22 = sacrifice
+g 23 = to our God
+t are#0 = English supplies the copula before the adjective “lazy.”
+t and = BSB joins the successive cohortatives; נִזְבְּחָה has no conjunction.
+
+@ 5:9
+HE: תִּכְבַּ֧ד הָעֲבֹדָ֛ה עַל־הָאֲנָשִׁ֖ים וְיַעֲשׂוּ־בָ֑הּ וְאַל־יִשְׁע֖וּ בְּדִבְרֵי־שָֽׁקֶר׃
+TOK: 0:תִּכְבַּ֧ד 1:הָעֲבֹדָ֛ה 2:עַל־ 3:הָאֲנָשִׁ֖ים 4:וְיַעֲשׂוּ־ 5:בָ֑הּ 6:וְאַל־ 7:יִשְׁע֖וּ 8:בְּדִבְרֵי־ 9:שָֽׁקֶר׃
+EN: Make the#0 work harder on the#1 men so they will be occupied and pay no attention to these lies.”
+g 0 = Make + harder
+g 1 = the#0 work
+g 2 = on
+g 3 = the#1 men
+g 4 5 = so they will be occupied // The Hebrew has “and let them do it,” with the work as the referent.
+g 6 = and + no
+g 7 = pay + attention
+g 8 = to // The ב of בְּדִבְרֵי gives “to” here; “words” is implicit in “lies.”
+g 9 = lies
+t these = The Hebrew has no demonstrative in the phrase “words of falsehood.”
+
+@ 5:10
+HE: וַיֵּ֨צְא֜וּ נֹגְשֵׂ֤י הָעָם֙ וְשֹׁ֣טְרָ֔יו וַיֹּאמְר֥וּ אֶל־הָעָ֖ם לֵאמֹ֑ר כֹּ֚ה אָמַ֣ר פַּרְעֹ֔ה אֵינֶ֛נִּי נֹתֵ֥ן לָכֶ֖ם תֶּֽבֶן׃
+TOK: 0:וַיֵּ֨צְא֜וּ 1:נֹגְשֵׂ֤י 2:הָעָם֙ 3:וְשֹׁ֣טְרָ֔יו 4:וַיֹּאמְר֥וּ 5:אֶל־ 6:הָעָ֖ם 7:לֵאמֹ֑ר 8:כֹּ֚ה 9:אָמַ֣ר 10:פַּרְעֹ֔ה 11:אֵינֶ֛נִּי 12:נֹתֵ֥ן 13:לָכֶ֖ם 14:תֶּֽבֶן׃
+EN: So the#0 taskmasters and#0 foremen of the#1 people went out and#1 said to them, “This is what Pharaoh says: ‘I am no longer giving you straw.
+g 0 = So + went out
+g 1 = the#0 taskmasters
+g 2 = of the people
+g 3 = and#0 foremen
+g 4 = and#1 said
+g 5 = to
+g 6 = them
+s 7 = English introduces the speech with punctuation instead of “saying.”
+g 8 = This is what
+g 9 = says
+g 10 = Pharaoh
+g 11 = I + no
+g 12 = am + giving
+g 13 = you
+g 14 = straw
+t longer = English supplies the temporal contrast with the former practice.
+
+@ 5:11
+HE: אַתֶּ֗ם לְכ֨וּ קְח֤וּ לָכֶם֙ תֶּ֔בֶן מֵאֲשֶׁ֖ר תִּמְצָ֑אוּ כִּ֣י אֵ֥ין נִגְרָ֛ע מֵעֲבֹדַתְכֶ֖ם דָּבָֽר׃
+TOK: 0:אַתֶּ֗ם 1:לְכ֨וּ 2:קְח֤וּ 3:לָכֶם֙ 4:תֶּ֔בֶן 5:מֵאֲשֶׁ֖ר 6:תִּמְצָ֑אוּ 7:כִּ֣י 8:אֵ֥ין 9:נִגְרָ֛ע 10:מֵעֲבֹדַתְכֶ֖ם 11:דָּבָֽר׃
+EN: Go and get your#0 own straw wherever you can find it; but your#1 workload will in no way be reduced.’”
+s 0 = English leaves the emphatic second-person pronoun implicit in the imperative.
+g 1 = Go
+g 2 = get
+g 3 = your#0 own
+g 4 = straw
+g 5 = wherever
+g 6 = you can find
+g 7 = but
+g 8 11 = in no way // אֵין … דָּבָר “not a thing” is rendered as “in no way.”
+g 9 = will + be reduced
+g 10 = your#1 workload
+t and = English joins the two imperatives without a Hebrew conjunction.
+t it = English supplies the object of “find.”
+
+@ 5:12
+HE: וַיָּ֥פֶץ הָעָ֖ם בְּכָל־אֶ֣רֶץ מִצְרָ֑יִם לְקֹשֵׁ֥שׁ קַ֖שׁ לַתֶּֽבֶן׃
+TOK: 0:וַיָּ֥פֶץ 1:הָעָ֖ם 2:בְּכָל־ 3:אֶ֣רֶץ 4:מִצְרָ֑יִם 5:לְקֹשֵׁ֥שׁ 6:קַ֖שׁ 7:לַתֶּֽבֶן׃
+EN: So the#0 people scattered all over the#1 land of Egypt to gather stubble for straw.
+g 0 = So + scattered
+g 1 = the#0 people
+g 2 = all over
+g 3 = the#1 land
+g 4 = of Egypt
+g 5 = to gather
+g 6 = stubble
+g 7 = for straw
+
+@ 5:13
+HE: וְהַנֹּגְשִׂ֖ים אָצִ֣ים לֵאמֹ֑ר כַּלּ֤וּ מַעֲשֵׂיכֶם֙ דְּבַר־י֣וֹם בְּיוֹמ֔וֹ כַּאֲשֶׁ֖ר בִּהְי֥וֹת הַתֶּֽבֶן׃
+TOK: 0:וְהַנֹּגְשִׂ֖ים 1:אָצִ֣ים 2:לֵאמֹ֑ר 3:כַּלּ֤וּ 4:מַעֲשֵׂיכֶם֙ 5:דְּבַר־ 6:י֣וֹם 7:בְּיוֹמ֔וֹ 8:כַּאֲשֶׁ֖ר 9:בִּהְי֥וֹת 10:הַתֶּֽבֶן׃
+EN: The taskmasters kept pressing them, saying, “Fulfill your quota each day, just as you did when straw was provided.”
+g 0 = The taskmasters
+g 1 = kept pressing
+g 2 = saying
+g 3 = Fulfill
+g 4 = your quota // BSB renders “your work” as the daily task to be fulfilled.
+g 5 6 7 = each day // דְּבַר־יוֹם בְּיוֹמוֹ “the matter of a day in its day” expresses the daily requirement.
+g 8 = just as
+g 9 = when + was provided
+g 10 = straw
+t them = The participle has no object suffix.
+t you did = English supplies the action in the comparison with the earlier practice.
+
+@ 5:14
+HE: וַיֻּכּ֗וּ שֹֽׁטְרֵי֙ בְּנֵ֣י יִשְׂרָאֵ֔ל אֲשֶׁר־שָׂ֣מוּ עֲלֵהֶ֔ם נֹגְשֵׂ֥י פַרְעֹ֖ה לֵאמֹ֑ר מַדּ֡וּעַ לֹא֩ כִלִּיתֶ֨ם חָקְכֶ֤ם לִלְבֹּן֙ כִּתְמ֣וֹל שִׁלְשֹׁ֔ם גַּם־תְּמ֖וֹל גַּם־הַיּֽוֹם׃
+TOK: 0:וַיֻּכּ֗וּ 1:שֹֽׁטְרֵי֙ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:אֲשֶׁר־ 5:שָׂ֣מוּ 6:עֲלֵהֶ֔ם 7:נֹגְשֵׂ֥י 8:פַרְעֹ֖ה 9:לֵאמֹ֑ר 10:מַדּ֡וּעַ 11:לֹא֩ 12:כִלִּיתֶ֨ם 13:חָקְכֶ֤ם 14:לִלְבֹּן֙ 15:כִּתְמ֣וֹל 16:שִׁלְשֹׁ֔ם 17:גַּם־ 18:תְּמ֖וֹל 19:גַּם־ 20:הַיּֽוֹם׃
+EN: Then the#0 Israelite foremen, whom Pharaoh’s taskmasters had set over the#1 people, were beaten and asked, “Why have you#0 not fulfilled your quota of bricks yesterday or today, as you#1 did before?”
+g 0 = Then + were beaten
+g 1 = the#0 + foremen
+g 2 3 = Israelite
+g 4 = whom
+g 5 = had set
+g 6 = over the people
+g 7 = taskmasters
+g 8 = Pharaoh’s
+g 9 = asked
+g 10 = Why
+g 11 = not
+g 12 = have you + fulfilled
+g 13 = your quota
+g 14 = of bricks
+g 15 16 = as + before // The idiom כִּתְמוֹל שִׁלְשֹׁם places the comparison in the past.
+s 17 = BSB expresses the coordination of the paired dates once, before “today.”
+g 18 = yesterday
+g 19 = or
+g 20 = today
+t and = English supplies a conjunction before “asked”; the Hebrew has לֵאמֹר without a conjunction.
+t you#1 did = English supplies the action from context in its comparison with the earlier practice.
+
+@ 5:15
+HE: וַיָּבֹ֗אוּ שֹֽׁטְרֵי֙ בְּנֵ֣י יִשְׂרָאֵ֔ל וַיִּצְעֲק֥וּ אֶל־פַּרְעֹ֖ה לֵאמֹ֑ר לָ֧מָּה תַעֲשֶׂ֦ה כֹ֖ה לַעֲבָדֶֽיךָ׃
+TOK: 0:וַיָּבֹ֗אוּ 1:שֹֽׁטְרֵי֙ 2:בְּנֵ֣י 3:יִשְׂרָאֵ֔ל 4:וַיִּצְעֲק֥וּ 5:אֶל־ 6:פַּרְעֹ֖ה 7:לֵאמֹ֑ר 8:לָ֧מָּה 9:תַעֲשֶׂ֦ה 10:כֹ֖ה 11:לַעֲבָדֶֽיךָ׃
+EN: So the Israelite foremen went and appealed to Pharaoh: “Why are you treating your servants this way?
+g 0 = So + went
+g 1 = the + foremen
+g 2 3 = Israelite
+g 4 = and appealed
+g 5 = to
+g 6 = Pharaoh
+s 7 = English introduces the foremen’s words with punctuation.
+g 8 = Why
+g 9 = are you treating
+g 10 = this way
+g 11 = your servants
+
+@ 5:16
+HE: תֶּ֗בֶן אֵ֤ין נִתָּן֙ לַעֲבָדֶ֔יךָ וּלְבֵנִ֛ים אֹמְרִ֥ים לָ֖נוּ עֲשׂ֑וּ וְהִנֵּ֧ה עֲבָדֶ֛יךָ מֻכִּ֖ים וְחָטָ֥את עַמֶּֽךָ׃
+TOK: 0:תֶּ֗בֶן 1:אֵ֤ין 2:נִתָּן֙ 3:לַעֲבָדֶ֔יךָ 4:וּלְבֵנִ֛ים 5:אֹמְרִ֥ים 6:לָ֖נוּ 7:עֲשׂ֑וּ 8:וְהִנֵּ֧ה 9:עֲבָדֶ֛יךָ 10:מֻכִּ֖ים 11:וְחָטָ֥את 12:עַמֶּֽךָ׃
+EN: No straw has been given to your#0 servants#0, yet we are#0 told, ‘Make bricks!’ Look, your#1 servants#1 are#1 being beaten, but the fault is with your#2 own people.”
+g 0 = straw
+g 1 = No
+g 2 = has been given
+g 3 = to your servants
+g 4 = yet + bricks
+g 5 = are#0 told
+g 6 = we // BSB renders לָנוּ “to us” as the subject of a passive clause.
+g 7 = Make
+g 8 = Look
+g 9 = your#1 servants
+g 10 = are#1 being beaten
+g 11 = but the fault
+g 12 = with your own people
+t is = English supplies a copula before the description of whose fault it is.
+
+@ 5:17
+HE: וַיֹּ֛אמֶר נִרְפִּ֥ים אַתֶּ֖ם נִרְפִּ֑ים עַל־כֵּן֙ אַתֶּ֣ם אֹֽמְרִ֔ים נֵלְכָ֖ה נִזְבְּחָ֥ה לַֽיהוָֽה׃
+TOK: 0:וַיֹּ֛אמֶר 1:נִרְפִּ֥ים 2:אַתֶּ֖ם 3:נִרְפִּ֑ים 4:עַל־ 5:כֵּן֙ 6:אַתֶּ֣ם 7:אֹֽמְרִ֔ים 8:נֵלְכָ֖ה 9:נִזְבְּחָ֥ה 10:לַֽיהוָֽה׃
+EN: “You are slackers!” Pharaoh replied. “Slackers! That is why you keep saying, ‘Let us go and sacrifice to the LORD.’
+g 0 = replied
+g 1 = slackers
+g 2 = You
+g 3 = Slackers
+g 4 5 = That is why
+g 6 = you
+g 7 = keep saying
+g 8 = Let us go
+g 9 = sacrifice
+g 10 = to the LORD
+t Pharaoh = BSB names the speaker given only by the Hebrew verb ending.
+t are = English supplies a copula before the substantive “slackers.”
+t and = English joins two cohortatives that have no Hebrew conjunction.
+
+@ 5:18
+HE: וְעַתָּה֙ לְכ֣וּ עִבְד֔וּ וְתֶ֖בֶן לֹא־יִנָּתֵ֣ן לָכֶ֑ם וְתֹ֥כֶן לְבֵנִ֖ים תִּתֵּֽנּוּ׃
+TOK: 0:וְעַתָּה֙ 1:לְכ֣וּ 2:עִבְד֔וּ 3:וְתֶ֖בֶן 4:לֹא־ 5:יִנָּתֵ֣ן 6:לָכֶ֑ם 7:וְתֹ֥כֶן 8:לְבֵנִ֖ים 9:תִּתֵּֽנּוּ׃
+EN: Now get to work. You will be given no straw, yet you must deliver the full quota of bricks.”
+g 0 = Now
+g 1 = get to
+g 2 = work
+g 3 = straw
+g 4 = no
+g 5 = will be given
+g 6 = You
+g 7 = yet + the full quota
+g 8 = of bricks
+g 9 = you must deliver
+
+@ 5:19
+HE: וַיִּרְא֞וּ שֹֽׁטְרֵ֧י בְנֵֽי־יִשְׂרָאֵ֛ל אֹתָ֖ם בְּרָ֣ע לֵאמֹ֑ר לֹא־תִגְרְע֥וּ מִלִּבְנֵיכֶ֖ם דְּבַר־י֥וֹם בְּיוֹמֽוֹ׃
+TOK: 0:וַיִּרְא֞וּ 1:שֹֽׁטְרֵ֧י 2:בְנֵֽי־ 3:יִשְׂרָאֵ֛ל 4:אֹתָ֖ם 5:בְּרָ֣ע 6:לֵאמֹ֑ר 7:לֹא־ 8:תִגְרְע֥וּ 9:מִלִּבְנֵיכֶ֖ם 10:דְּבַר־ 11:י֥וֹם 12:בְּיוֹמֽוֹ׃
+EN: The Israelite foremen realized they#0 were#0 in trouble when they#1 were#1 told, “You must not reduce your daily quota of bricks.”
+g 0 = realized
+g 1 = The + foremen
+g 2 3 = Israelite
+g 4 = they#0 // BSB renders the independent object pronoun “them” as the subject of the embedded clause.
+g 5 = in trouble
+g 6 = when they were told
+g 7 = not
+g 8 = You must + reduce
+g 9 = your + of bricks
+g 10 = quota
+g 11 12 = daily
+t were#0 = English supplies a copula for the state of being in trouble.
+
+@ 5:20
+HE: וַֽיִּפְגְּעוּ֙ אֶת־מֹשֶׁ֣ה וְאֶֽת־אַהֲרֹ֔ן נִצָּבִ֖ים לִקְרָאתָ֑ם בְּצֵאתָ֖ם מֵאֵ֥ת פַּרְעֹֽה׃
+TOK: 0:וַֽיִּפְגְּעוּ֙ 1:אֶת־ 2:מֹשֶׁ֣ה 3:וְאֶֽת־ 4:אַהֲרֹ֔ן 5:נִצָּבִ֖ים 6:לִקְרָאתָ֑ם 7:בְּצֵאתָ֖ם 8:מֵאֵ֥ת 9:פַּרְעֹֽה׃
+EN: When they#0 left Pharaoh, they#1 confronted Moses and Aaron, who stood waiting to meet them.
+g 0 = they#1 confronted
+s 1 = The object marker has no English counterpart.
+g 2 = Moses
+g 3 = and
+g 4 = Aaron
+g 5 = who stood
+g 6 = waiting to meet them
+g 7 = When they left
+s 8 = מֵאֵת indicates departure from Pharaoh’s presence; BSB leaves the preposition implicit in “left.”
+g 9 = Pharaoh
+
+@ 5:21
+HE: וַיֹּאמְר֣וּ אֲלֵהֶ֔ם יֵ֧רֶא יְהוָ֛ה עֲלֵיכֶ֖ם וְיִשְׁפֹּ֑ט אֲשֶׁ֧ר הִבְאַשְׁתֶּ֣ם אֶת־רֵיחֵ֗נוּ בְּעֵינֵ֤י פַרְעֹה֙ וּבְעֵינֵ֣י עֲבָדָ֔יו לָֽתֶת־חֶ֥רֶב בְּיָדָ֖ם לְהָרְגֵֽנוּ׃
+TOK: 0:וַיֹּאמְר֣וּ 1:אֲלֵהֶ֔ם 2:יֵ֧רֶא 3:יְהוָ֛ה 4:עֲלֵיכֶ֖ם 5:וְיִשְׁפֹּ֑ט 6:אֲשֶׁ֧ר 7:הִבְאַשְׁתֶּ֣ם 8:אֶת־ 9:רֵיחֵ֗נוּ 10:בְּעֵינֵ֤י 11:פַרְעֹה֙ 12:וּבְעֵינֵ֣י 13:עֲבָדָ֔יו 14:לָֽתֶת־ 15:חֶ֥רֶב 16:בְּיָדָ֖ם 17:לְהָרְגֵֽנוּ׃
+EN: “May the#0 LORD look upon you#0 and#0 judge you#1,” the#1 foremen said, “for you#2 have#0 made us#0 a#0 stench before Pharaoh and#1 his officials; you#3 have#1 placed in their hand a#1 sword to kill us#1!”
+g 0 = said
+s 1 = BSB leaves the addressees implicit in its introduction to the quotation.
+g 2 = May + look
+g 3 = the#0 LORD
+g 4 = upon you + you#1 // BSB repeats the referent of עֲלֵיכֶם as the object of “judge.”
+g 5 = and#0 judge
+g 6 = for
+g 7 = you#2 have made
+s 8 = The object marker has no English counterpart.
+g 9 = us#0 a stench // BSB renders “our smell” as “us a stench” with the causative verb.
+g 10 = before
+g 11 = Pharaoh
+g 12 = and#1
+g 13 = his officials
+g 14 = you#3 have placed
+g 15 = a#1 sword
+g 16 = in their hand
+g 17 = to kill us
+t the#1 foremen = BSB supplies the speakers given by the Hebrew verb ending.
+
+@ 5:22
+HE: וַיָּ֧שָׁב מֹשֶׁ֛ה אֶל־יְהוָ֖ה וַיֹּאמַ֑ר אֲדֹנָ֗י לָמָ֤ה הֲרֵעֹ֙תָה֙ לָעָ֣ם הַזֶּ֔ה לָ֥מָּה זֶּ֖ה שְׁלַחְתָּֽנִי׃
+TOK: 0:וַיָּ֧שָׁב 1:מֹשֶׁ֛ה 2:אֶל־ 3:יְהוָ֖ה 4:וַיֹּאמַ֑ר 5:אֲדֹנָ֗י 6:לָמָ֤ה 7:הֲרֵעֹ֙תָה֙ 8:לָעָ֣ם 9:הַזֶּ֔ה 10:לָ֥מָּה 11:זֶּ֖ה 12:שְׁלַחְתָּֽנִי׃
+EN: So Moses returned to the LORD and asked, “Lord, why#0 have You#0 brought trouble upon this#0 people? Is this#1 why#1 You#1 sent me?
+g 0 = So + returned
+g 1 = Moses
+g 2 = to
+g 3 = the LORD
+g 4 = and asked
+g 5 = Lord
+g 6 = why#0
+g 7 = have You brought trouble
+g 8 = upon + people
+g 9 = this#0
+g 10 = why#1
+g 11 = this#1
+g 12 = You#1 sent me
+t Is = English supplies the copula of the question.
+
+@ 5:23
+HE: וּמֵאָ֞ז בָּ֤אתִי אֶל־פַּרְעֹה֙ לְדַבֵּ֣ר בִּשְׁמֶ֔ךָ הֵרַ֖ע לָעָ֣ם הַזֶּ֑ה וְהַצֵּ֥ל לֹא־הִצַּ֖לְתָּ אֶת־עַמֶּֽךָ׃
+TOK: 0:וּמֵאָ֞ז 1:בָּ֤אתִי 2:אֶל־ 3:פַּרְעֹה֙ 4:לְדַבֵּ֣ר 5:בִּשְׁמֶ֔ךָ 6:הֵרַ֖ע 7:לָעָ֣ם 8:הַזֶּ֑ה 9:וְהַצֵּ֥ל 10:לֹא־ 11:הִצַּ֖לְתָּ 12:אֶת־ 13:עַמֶּֽךָ׃
+EN: Ever since I went to#0 Pharaoh to#1 speak in#0 Your#0 name, he has brought trouble on this people#0, and You have not delivered Your#1 people#1 in#1 any way.”
+g 0 = Ever since
+g 1 = I went
+g 2 = to#0
+g 3 = Pharaoh
+g 4 = to#1 speak
+g 5 = in#0 Your name
+g 6 = he has brought trouble
+g 7 = on + people#0
+g 8 = this
+g 9 = and + in#1 any way // The infinitive absolute adds emphasis to the negative, and its conjunction gives “and.”
+g 10 = not
+g 11 = You have + delivered
+s 12 = The object marker has no English counterpart.
+g 13 = Your#1 people

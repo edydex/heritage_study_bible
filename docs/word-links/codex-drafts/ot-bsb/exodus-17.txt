@@ -1,0 +1,337 @@
+# Old Testament BSB review: Exodus 17
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 17:1
+HE: וַ֠יִּסְעוּ כָּל־עֲדַ֨ת בְּנֵֽי־יִשְׂרָאֵ֧ל מִמִּדְבַּר־סִ֛ין לְמַסְעֵיהֶ֖ם עַל־פִּ֣י יְהוָ֑ה וַֽיַּחֲנוּ֙ בִּרְפִידִ֔ים וְאֵ֥ין מַ֖יִם לִשְׁתֹּ֥ת הָעָֽם׃
+TOK: 0:וַ֠יִּסְעוּ 1:כָּל־ 2:עֲדַ֨ת 3:בְּנֵֽי־ 4:יִשְׂרָאֵ֧ל 5:מִמִּדְבַּר־ 6:סִ֛ין 7:לְמַסְעֵיהֶ֖ם 8:עַל־ 9:פִּ֣י 10:יְהוָ֑ה 11:וַֽיַּחֲנוּ֙ 12:בִּרְפִידִ֔ים 13:וְאֵ֥ין 14:מַ֖יִם 15:לִשְׁתֹּ֥ת 16:הָעָֽם׃
+EN: Then the#0 whole congregation of#0 Israel left the#1 Desert of#1 Sin, moving from place#0 to#0 place#1 as the#2 LORD commanded. They camped at Rephidim, but there was no water for the#3 people to#1 drink.
+g 0 = Then + left
+g 1 = the#0 whole
+g 2 = congregation
+g 3 4 = of#0 Israel
+g 5 = the#1 Desert
+g 6 = of#1 Sin
+g 7 = moving from place to place
+g 8 9 = as + commanded // Hebrew “according to the mouth of,” an expression for acting at someone’s command.
+g 10 = the#2 LORD
+g 11 = They camped
+g 12 = at Rephidim
+g 13 = but there was no
+g 14 = water
+g 15 = to#1 drink
+g 16 = for the people
+
+@ 17:2
+HE: וַיָּ֤רֶב הָעָם֙ עִם־מֹשֶׁ֔ה וַיֹּ֣אמְר֔וּ תְּנוּ־לָ֥נוּ מַ֖יִם וְנִשְׁתֶּ֑ה וַיֹּ֤אמֶר לָהֶם֙ מֹשֶׁ֔ה מַה־תְּרִיבוּן֙ עִמָּדִ֔י מַה־תְּנַסּ֖וּן אֶת־יְהוָֽה׃
+TOK: 0:וַיָּ֤רֶב 1:הָעָם֙ 2:עִם־ 3:מֹשֶׁ֔ה 4:וַיֹּ֣אמְר֔וּ 5:תְּנוּ־ 6:לָ֥נוּ 7:מַ֖יִם 8:וְנִשְׁתֶּ֑ה 9:וַיֹּ֤אמֶר 10:לָהֶם֙ 11:מֹשֶׁ֔ה 12:מַה־ 13:תְּרִיבוּן֙ 14:עִמָּדִ֔י 15:מַה־ 16:תְּנַסּ֖וּן 17:אֶת־ 18:יְהוָֽה׃
+EN: So the#0 people contended with#0 Moses#0, “Give us water to drink.”  “Why#0 do#0 you#0 contend with#1 me?” Moses#1 replied. “Why#1 do#1 you#1 test the#1 LORD?”
+g 0 = So + contended
+g 1 = the#0 people
+g 2 = with#0
+g 3 = Moses#0
+s 4 = BSB gives the people's speech directly, with no separate “and they said.”
+g 5 = Give
+g 6 = us
+g 7 = water
+g 8 = to drink
+g 9 = replied
+s 10 = BSB leaves “to them” implicit in Moses’ reply.
+g 11 = Moses#1
+g 12 = Why#0
+g 13 = do#0 you contend
+g 14 = with#1 me
+g 15 = Why#1
+g 16 = do#1 you test
+s 17 = Untranslated direct-object marker.
+g 18 = the#1 LORD
+
+@ 17:3
+HE: וַיִּצְמָ֨א שָׁ֤ם הָעָם֙ לַמַּ֔יִם וַיָּ֥לֶן הָעָ֖ם עַל־מֹשֶׁ֑ה וַיֹּ֗אמֶר לָ֤מָּה זֶּה֙ הֶעֱלִיתָ֣נוּ מִמִּצְרַ֔יִם לְהָמִ֥ית אֹתִ֛י וְאֶת־בָּנַ֥י וְאֶת־מִקְנַ֖י בַּצָּמָֽא׃
+TOK: 0:וַיִּצְמָ֨א 1:שָׁ֤ם 2:הָעָם֙ 3:לַמַּ֔יִם 4:וַיָּ֥לֶן 5:הָעָ֖ם 6:עַל־ 7:מֹשֶׁ֑ה 8:וַיֹּ֗אמֶר 9:לָ֤מָּה 10:זֶּה֙ 11:הֶעֱלִיתָ֣נוּ 12:מִמִּצְרַ֔יִם 13:לְהָמִ֥ית 14:אֹתִ֛י 15:וְאֶת־ 16:בָּנַ֥י 17:וְאֶת־ 18:מִקְנַ֖י 19:בַּצָּמָֽא׃
+EN: But the people thirsted for water there, and#0 they grumbled against Moses: “Why have you brought us#0 out of#0 Egypt—to make us#1 and#1 our children and#2 livestock die of#1 thirst?”
+g 0 = But + thirsted
+g 1 = there
+g 2 = the people
+g 3 = for water
+g 4 = and#0 + grumbled
+g 5 = they // BSB refers back to the people with a pronoun.
+g 6 = against
+g 7 = Moses
+s 8 = BSB gives the speech directly, with no separate “and he said.”
+g 9 = Why
+s 10 = The demonstrative intensifies the question and has no separate English.
+g 11 = have you brought us + out
+g 12 = of#0 Egypt
+g 13 = to make + die
+g 14 = us#1 // BSB expresses the collective speaker in the plural.
+g 15 = and#1
+g 16 = our children
+g 17 = and#2
+g 18 = livestock
+g 19 = of#1 thirst
+
+@ 17:4
+HE: וַיִּצְעַ֤ק מֹשֶׁה֙ אֶל־יְהוָ֣ה לֵאמֹ֔ר מָ֥ה אֶעֱשֶׂ֖ה לָעָ֣ם הַזֶּ֑ה ע֥וֹד מְעַ֖ט וּסְקָלֻֽנִי׃
+TOK: 0:וַיִּצְעַ֤ק 1:מֹשֶׁה֙ 2:אֶל־ 3:יְהוָ֣ה 4:לֵאמֹ֔ר 5:מָ֥ה 6:אֶעֱשֶׂ֖ה 7:לָעָ֣ם 8:הַזֶּ֑ה 9:ע֥וֹד 10:מְעַ֖ט 11:וּסְקָלֻֽנִי׃
+EN: Then Moses cried out to the LORD, “What should I do with these people? A little more and they will stone me!”
+g 0 = Then + cried out
+g 1 = Moses
+g 2 = to
+g 3 = the LORD
+s 4 = “Saying” is implicit in the English speech introduction.
+g 5 = What
+g 6 = should I do
+g 7 = with + people
+g 8 = these
+g 9 = more
+g 10 = A little
+g 11 = and they will stone me
+
+@ 17:5
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה עֲבֹר֙ לִפְנֵ֣י הָעָ֔ם וְקַ֥ח אִתְּךָ֖ מִזִּקְנֵ֣י יִשְׂרָאֵ֑ל וּמַטְּךָ֗ אֲשֶׁ֨ר הִכִּ֤יתָ בּוֹ֙ אֶת־הַיְאֹ֔ר קַ֥ח בְּיָדְךָ֖ וְהָלָֽכְתָּ׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:עֲבֹר֙ 5:לִפְנֵ֣י 6:הָעָ֔ם 7:וְקַ֥ח 8:אִתְּךָ֖ 9:מִזִּקְנֵ֣י 10:יִשְׂרָאֵ֑ל 11:וּמַטְּךָ֗ 12:אֲשֶׁ֨ר 13:הִכִּ֤יתָ 14:בּוֹ֙ 15:אֶת־ 16:הַיְאֹ֔ר 17:קַ֥ח 18:בְּיָדְךָ֖ 19:וְהָלָֽכְתָּ׃
+EN: And the#0 LORD said to Moses, “Walk on ahead of#0 the#1 people and#0 take some of#1 the#2 elders of#2 Israel with#0 you#0. Take along in your hand the#3 staff with#1 which you#1 struck the#4 Nile, and#1 go.
+g 0 = And + said
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Moses
+g 4 = Walk on
+g 5 = ahead of
+g 6 = the#1 people
+g 7 = and#0 take
+g 8 = with#0 you
+g 9 = some of the elders
+g 10 = of#2 Israel
+g 11 = the#3 staff
+g 12 = which
+g 13 = you#1 struck
+g 14 = with#1
+s 15 = Untranslated direct-object marker.
+g 16 = the#4 Nile
+g 17 = Take along
+g 18 = in your hand
+g 19 = and#1 go
+
+@ 17:6
+HE: הִנְנִ֣י עֹמֵד֩ לְפָנֶ֨יךָ שָּׁ֥ם׀ עַֽל־הַצּוּר֮ בְּחֹרֵב֒ וְהִכִּ֣יתָ בַצּ֗וּר וְיָצְא֥וּ מִמֶּ֛נּוּ מַ֖יִם וְשָׁתָ֣ה הָעָ֑ם וַיַּ֤עַשׂ כֵּן֙ מֹשֶׁ֔ה לְעֵינֵ֖י זִקְנֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:הִנְנִ֣י 1:עֹמֵד֩ 2:לְפָנֶ֨יךָ 3:שָּׁ֥ם׀ 4:עַֽל־ 5:הַצּוּר֮ 6:בְּחֹרֵב֒ 7:וְהִכִּ֣יתָ 8:בַצּ֗וּר 9:וְיָצְא֥וּ 10:מִמֶּ֛נּוּ 11:מַ֖יִם 12:וְשָׁתָ֣ה 13:הָעָ֑ם 14:וַיַּ֤עַשׂ 15:כֵּן֙ 16:מֹשֶׁ֔ה 17:לְעֵינֵ֖י 18:זִקְנֵ֥י 19:יִשְׂרָאֵֽל׃
+EN: Behold, I will#0 stand there before you#0 by the#0 rock#0 at Horeb. And when you#1 strike the#1 rock#1, water will#1 come out of#0 it for the#2 people to drink.”  So Moses did this in the#3 sight of#1 the#4 elders of#2 Israel.
+g 0 = Behold + I
+g 1 = will#0 stand
+g 2 = before you
+g 3 = there
+g 4 = by
+g 5 = the#0 rock
+g 6 = at Horeb
+g 7 = And when you strike
+g 8 = the#1 rock
+g 9 = will#1 come out
+g 10 = of#0 it
+g 11 = water
+g 12 = to drink
+g 13 = for the people
+g 14 = So + did
+g 15 = this
+g 16 = Moses
+g 17 = in the sight
+g 18 = of#1 the elders
+g 19 = of#2 Israel
+
+@ 17:7
+HE: וַיִּקְרָא֙ שֵׁ֣ם הַמָּק֔וֹם מַסָּ֖ה וּמְרִיבָ֑ה עַל־רִ֣יב׀ בְּנֵ֣י יִשְׂרָאֵ֗ל וְעַ֨ל נַסֹּתָ֤ם אֶת־יְהוָה֙ לֵאמֹ֔ר הֲיֵ֧שׁ יְהוָ֛ה בְּקִרְבֵּ֖נוּ אִם־אָֽיִן׃
+TOK: 0:וַיִּקְרָא֙ 1:שֵׁ֣ם 2:הַמָּק֔וֹם 3:מַסָּ֖ה 4:וּמְרִיבָ֑ה 5:עַל־ 6:רִ֣יב׀ 7:בְּנֵ֣י 8:יִשְׂרָאֵ֗ל 9:וְעַ֨ל 10:נַסֹּתָ֤ם 11:אֶת־ 12:יְהוָה֙ 13:לֵאמֹ֔ר 14:הֲיֵ֧שׁ 15:יְהוָ֛ה 16:בְּקִרְבֵּ֖נוּ 17:אִם־ 18:אָֽיִן׃
+EN: He named the#0 place Massah and#0 Meribah because#0 the#1 Israelites quarreled, and#1 because#1 they tested the#2 LORD#0, saying, “Is the#3 LORD#1 among us or not?”
+g 0 1 = He named
+g 2 = the#0 place
+g 3 = Massah
+g 4 = and#0 Meribah
+g 5 = because#0
+g 6 = quarreled
+g 7 8 = the#1 Israelites
+g 9 = and#1 because
+g 10 = they tested
+s 11 = Untranslated direct-object marker.
+g 12 = the#2 LORD
+g 13 = saying
+g 14 = Is
+g 15 = the#3 LORD
+g 16 = among us
+g 17 = or
+g 18 = not
+
+@ 17:8
+HE: וַיָּבֹ֖א עֲמָלֵ֑ק וַיִּלָּ֥חֶם עִם־יִשְׂרָאֵ֖ל בִּרְפִידִֽם׃
+TOK: 0:וַיָּבֹ֖א 1:עֲמָלֵ֑ק 2:וַיִּלָּ֥חֶם 3:עִם־ 4:יִשְׂרָאֵ֖ל 5:בִּרְפִידִֽם׃
+EN: After this, the#0 Amalekites came and attacked the#1 Israelites at Rephidim.
+g 0 = After this + came
+g 1 = the#0 Amalekites
+g 2 = and attacked
+s 3 = The Hebrew preposition “with” is implicit in BSB’s direct-object construction “attacked.”
+g 4 = the#1 Israelites
+g 5 = at Rephidim
+
+@ 17:9
+HE: וַיֹּ֨אמֶר מֹשֶׁ֤ה אֶל־יְהוֹשֻׁ֙עַ֙ בְּחַר־לָ֣נוּ אֲנָשִׁ֔ים וְצֵ֖א הִלָּחֵ֣ם בַּעֲמָלֵ֑ק מָחָ֗ר אָנֹכִ֤י נִצָּב֙ עַל־רֹ֣אשׁ הַגִּבְעָ֔ה וּמַטֵּ֥ה הָאֱלֹהִ֖ים בְּיָדִֽי׃
+TOK: 0:וַיֹּ֨אמֶר 1:מֹשֶׁ֤ה 2:אֶל־ 3:יְהוֹשֻׁ֙עַ֙ 4:בְּחַר־ 5:לָ֣נוּ 6:אֲנָשִׁ֔ים 7:וְצֵ֖א 8:הִלָּחֵ֣ם 9:בַּעֲמָלֵ֑ק 10:מָחָ֗ר 11:אָנֹכִ֤י 12:נִצָּב֙ 13:עַל־ 14:רֹ֣אשׁ 15:הַגִּבְעָ֔ה 16:וּמַטֵּ֥ה 17:הָאֱלֹהִ֖ים 18:בְּיָדִֽי׃
+EN: So Moses said to#0 Joshua, “Choose some of#0 our men and go out to#1 fight the#0 Amalekites. Tomorrow I will stand on the#1 hilltop with the#2 staff of#1 God in my hand.”
+g 0 = So + said
+g 1 = Moses
+g 2 = to#0
+g 3 = Joshua
+g 4 = Choose
+g 5 = our
+g 6 = men
+g 7 = and go out
+g 8 = to#1 fight
+g 9 = the#0 Amalekites
+g 10 = Tomorrow
+g 11 = I
+g 12 = will stand
+g 13 = on
+g 14 15 = the#1 hilltop
+g 16 = with the staff
+g 17 = of#1 God
+g 18 = in my hand
+t some of = BSB supplies a partitive expression, where Hebrew says “choose men for us.”
+
+@ 17:10
+HE: וַיַּ֣עַשׂ יְהוֹשֻׁ֗עַ כַּאֲשֶׁ֤ר אָֽמַר־לוֹ֙ מֹשֶׁ֔ה לְהִלָּחֵ֖ם בַּעֲמָלֵ֑ק וּמֹשֶׁה֙ אַהֲרֹ֣ן וְח֔וּר עָל֖וּ רֹ֥אשׁ הַגִּבְעָֽה׃
+TOK: 0:וַיַּ֣עַשׂ 1:יְהוֹשֻׁ֗עַ 2:כַּאֲשֶׁ֤ר 3:אָֽמַר־ 4:לוֹ֙ 5:מֹשֶׁ֔ה 6:לְהִלָּחֵ֖ם 7:בַּעֲמָלֵ֑ק 8:וּמֹשֶׁה֙ 9:אַהֲרֹ֣ן 10:וְח֔וּר 11:עָל֖וּ 12:רֹ֥אשׁ 13:הַגִּבְעָֽה׃
+EN: Joshua did as Moses#0 had instructed him and#0 fought against the#0 Amalekites, while Moses#1, Aaron, and#1 Hur went up to the#1 top of the#2 hill.
+g 0 = did
+g 1 = Joshua
+g 2 = as
+g 3 = had instructed
+g 4 = him
+g 5 = Moses#0
+g 6 = fought
+g 7 = against the Amalekites
+g 8 = while Moses
+g 9 = Aaron
+g 10 = and#1 Hur
+g 11 = went up to
+g 12 = the#1 top
+g 13 = of the hill
+t and#0 = BSB coordinates the action with the preceding action. The Hebrew has an infinitive with ל.
+
+@ 17:11
+HE: וְהָיָ֗ה כַּאֲשֶׁ֨ר יָרִ֥ים מֹשֶׁ֛ה יָד֖וֹ וְגָבַ֣ר יִשְׂרָאֵ֑ל וְכַאֲשֶׁ֥ר יָנִ֛יחַ יָד֖וֹ וְגָבַ֥ר עֲמָלֵֽק׃
+TOK: 0:וְהָיָ֗ה 1:כַּאֲשֶׁ֨ר 2:יָרִ֥ים 3:מֹשֶׁ֛ה 4:יָד֖וֹ 5:וְגָבַ֣ר 6:יִשְׂרָאֵ֑ל 7:וְכַאֲשֶׁ֥ר 8:יָנִ֛יחַ 9:יָד֖וֹ 10:וְגָבַ֥ר 11:עֲמָלֵֽק׃
+EN: As long as Moses held up his hands, Israel prevailed#0; but when he lowered them, Amalek prevailed#1.
+s 0 = The Hebrew opens with a scene-setting “and it happened,” left implicit in BSB.
+g 1 = As long as
+g 2 = held up
+g 3 = Moses
+g 4 = his hands // The Masoretic word is singular. BSB’s plural can reflect the context at 17:12.
+g 5 = prevailed#0
+g 6 = Israel
+g 7 = but when
+g 8 = he lowered
+g 9 = them // BSB’s plural pronoun resumes its “his hands”; the Masoretic word is singular.
+g 10 = prevailed#1
+g 11 = Amalek
+
+@ 17:12
+HE: וִידֵ֤י מֹשֶׁה֙ כְּבֵדִ֔ים וַיִּקְחוּ־אֶ֛בֶן וַיָּשִׂ֥ימוּ תַחְתָּ֖יו וַיֵּ֣שֶׁב עָלֶ֑יהָ וְאַהֲרֹ֨ן וְח֜וּר תָּֽמְכ֣וּ בְיָדָ֗יו מִזֶּ֤ה אֶחָד֙ וּמִזֶּ֣ה אֶחָ֔ד וַיְהִ֥י יָדָ֛יו אֱמוּנָ֖ה עַד־בֹּ֥א הַשָּֽׁמֶשׁ׃
+TOK: 0:וִידֵ֤י 1:מֹשֶׁה֙ 2:כְּבֵדִ֔ים 3:וַיִּקְחוּ־ 4:אֶ֛בֶן 5:וַיָּשִׂ֥ימוּ 6:תַחְתָּ֖יו 7:וַיֵּ֣שֶׁב 8:עָלֶ֑יהָ 9:וְאַהֲרֹ֨ן 10:וְח֜וּר 11:תָּֽמְכ֣וּ 12:בְיָדָ֗יו 13:מִזֶּ֤ה 14:אֶחָד֙ 15:וּמִזֶּ֣ה 16:אֶחָ֔ד 17:וַיְהִ֥י 18:יָדָ֛יו 19:אֱמוּנָ֖ה 20:עַד־ 21:בֹּ֥א 22:הַשָּֽׁמֶשׁ׃
+EN: When Moses’ hands#0 grew heavy, they took a stone and#0 put it#0 under him, and#1 he sat on#0 it#1. Then Aaron and#2 Hur held his#0 hands#1 up, one on#1 each side, so that his#1 hands#2 remained steady until the sun went down.
+g 0 = When + hands#0
+g 1 = Moses
+g 2 = heavy
+g 3 = they took
+g 4 = a stone
+g 5 = and#0 put
+g 6 = under him
+g 7 = and#1 he sat
+g 8 = on#0 it
+g 9 = Then Aaron
+g 10 = and#2 Hur
+g 11 = held + up
+g 12 = his#0 hands
+g 13 14 15 16 = one on each side // Hebrew “one from this side and one from that side.”
+g 17 = so that + remained
+g 18 = his#1 hands
+g 19 = steady
+g 20 = until
+g 21 = went down
+g 22 = the sun
+t grew = BSB supplies a change-of-state verb for a Hebrew noun and adjective clause.
+t it#0 = The stone is understood but is not repeated as the object of “put” in Hebrew.
+
+@ 17:13
+HE: וַיַּחֲלֹ֧שׁ יְהוֹשֻׁ֛עַ אֶת־עֲמָלֵ֥ק וְאֶת־עַמּ֖וֹ לְפִי־חָֽרֶב׃
+TOK: 0:וַיַּחֲלֹ֧שׁ 1:יְהוֹשֻׁ֛עַ 2:אֶת־ 3:עֲמָלֵ֥ק 4:וְאֶת־ 5:עַמּ֖וֹ 6:לְפִי־ 7:חָֽרֶב׃
+EN: So Joshua overwhelmed Amalek and his army with the sword.
+g 0 = So + overwhelmed
+g 1 = Joshua
+s 2 = Untranslated direct-object marker.
+g 3 = Amalek
+g 4 = and
+g 5 = his army
+g 6 = with // The Hebrew expression is literally “by the edge of.”
+g 7 = the sword
+
+@ 17:14
+HE: וַיֹּ֨אמֶר יְהוָ֜ה אֶל־מֹשֶׁ֗ה כְּתֹ֨ב זֹ֤את זִכָּרוֹן֙ בַּסֵּ֔פֶר וְשִׂ֖ים בְּאָזְנֵ֣י יְהוֹשֻׁ֑עַ כִּֽי־מָחֹ֤ה אֶמְחֶה֙ אֶת־זֵ֣כֶר עֲמָלֵ֔ק מִתַּ֖חַת הַשָּׁמָֽיִם׃
+TOK: 0:וַיֹּ֨אמֶר 1:יְהוָ֜ה 2:אֶל־ 3:מֹשֶׁ֗ה 4:כְּתֹ֨ב 5:זֹ֤את 6:זִכָּרוֹן֙ 7:בַּסֵּ֔פֶר 8:וְשִׂ֖ים 9:בְּאָזְנֵ֣י 10:יְהוֹשֻׁ֑עַ 11:כִּֽי־ 12:מָחֹ֤ה 13:אֶמְחֶה֙ 14:אֶת־ 15:זֵ֣כֶר 16:עֲמָלֵ֔ק 17:מִתַּ֖חַת 18:הַשָּׁמָֽיִם׃
+EN: Then the#0 LORD said to#0 Moses, “Write this on a#0 scroll as a#1 reminder and recite it to#1 Joshua, because I will utterly blot out the#1 memory of Amalek from under heaven.”
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = Write
+g 5 = this
+g 6 = as a reminder
+g 7 = on a scroll
+g 8 9 = and recite + to#1 // BSB renders “and put in the ears of” as “and recite to.”
+g 10 = Joshua
+g 11 = because
+g 12 13 = I will utterly blot out
+s 14 = Untranslated direct-object marker.
+g 15 = the#1 memory
+g 16 = of Amalek
+g 17 = from under
+g 18 = heaven
+t it = BSB supplies the repeated object of reciting, referring to “this” earlier.
+
+@ 17:15
+HE: וַיִּ֥בֶן מֹשֶׁ֖ה מִזְבֵּ֑חַ וַיִּקְרָ֥א שְׁמ֖וֹ יְהוָ֥ה׀ נִסִּֽי׃
+TOK: 0:וַיִּ֥בֶן 1:מֹשֶׁ֖ה 2:מִזְבֵּ֑חַ 3:וַיִּקְרָ֥א 4:שְׁמ֖וֹ 5:יְהוָ֥ה׀ 6:נִסִּֽי׃
+EN: And Moses built an altar and named it The LORD Is My Banner.
+g 0 = And + built
+g 1 = Moses
+g 2 = an altar
+g 3 = and named
+g 4 = it
+g 5 = The LORD
+g 6 = My Banner
+t Is = Supplied copula in the name translated “The LORD Is My Banner.”
+
+@ 17:16
+HE: וַיֹּ֗אמֶר כִּֽי־יָד֙ עַל־כֵּ֣ס יָ֔הּ מִלְחָמָ֥ה לַיהוָ֖ה בַּֽעֲמָלֵ֑ק מִדֹּ֖ר דֹּֽר׃
+TOK: 0:וַיֹּ֗אמֶר 1:כִּֽי־ 2:יָד֙ 3:עַל־ 4:כֵּ֣ס 5:יָ֔הּ 6:מִלְחָמָ֥ה 7:לַיהוָ֖ה 8:בַּֽעֲמָלֵ֑ק 9:מִדֹּ֖ר 10:דֹּֽר׃
+EN: “Indeed,” he said, “a hand was lifted up toward the#0 throne of the#1 LORD#0. The LORD#1 will war against Amalek from generation#0 to generation#1.”
+g 0 = he said
+g 1 = Indeed
+g 2 = a hand
+g 3 = toward
+g 4 = the#0 throne
+g 5 = of the LORD
+g 6 = will war
+g 7 = The LORD
+g 8 = against Amalek
+g 9 = from generation
+g 10 = to generation
+t was lifted up = The Hebrew has a noun phrase “a hand” with a prepositional phrase and no verb.

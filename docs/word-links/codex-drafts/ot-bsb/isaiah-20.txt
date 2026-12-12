@@ -1,0 +1,144 @@
+# Old Testament BSB review: Isaiah 20
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 20:1
+HE: בִּשְׁנַ֨ת בֹּ֤א תַרְתָּן֙ אַשְׁדּ֔וֹדָה בִּשְׁלֹ֣ח אֹת֔וֹ סַֽרְג֖וֹן מֶ֣לֶךְ אַשּׁ֑וּר וַיִּלָּ֥חֶם בְּאַשְׁדּ֖וֹד וַֽיִּלְכְּדָֽהּ׃
+TOK: 0:בִּשְׁנַ֨ת 1:בֹּ֤א 2:תַרְתָּן֙ 3:אַשְׁדּ֔וֹדָה 4:בִּשְׁלֹ֣ח 5:אֹת֔וֹ 6:סַֽרְג֖וֹן 7:מֶ֣לֶךְ 8:אַשּׁ֑וּר 9:וַיִּלָּ֥חֶם 10:בְּאַשְׁדּ֖וֹד 11:וַֽיִּלְכְּדָֽהּ׃
+EN: Before the#0 year that the#1 chief commander, sent by Sargon king of Assyria, came to Ashdod and#0 attacked and#1 captured it,
+g 3 = to Ashdod
+g 4 = sent
+g 6 = by Sargon
+g 7 = king
+g 8 = of Assyria
+g 9 = and#0 attacked
+g 0 = the#0 year
+g 1 = that + came
+g 2 = the#1 chief commander
+g 11 = and#1 captured it
+s 5 = direct object him is implicit when the sending clause is rendered passive
+s 10 = second mention of Ashdod is implicit as the common target of both actions
+t Before = supplied temporal setting for the prior speaking in the next verse
+
+@ 20:2
+HE: בָּעֵ֣ת הַהִ֗יא דִּבֶּ֣ר יְהוָה֮ בְּיַ֣ד יְשַׁעְיָ֣הוּ בֶן־אָמוֹץ֮ לֵאמֹר֒ לֵ֗ךְ וּפִתַּחְתָּ֤ הַשַּׂק֙ מֵעַ֣ל מָתְנֶ֔יךָ וְנַעַלְךָ֥ תַחֲלֹ֖ץ מֵעַ֣ל רַגְלֶ֑יךָ וַיַּ֣עַשׂ כֵּ֔ן הָלֹ֖ךְ עָר֥וֹם וְיָחֵֽף׃
+TOK: 0:בָּעֵ֣ת 1:הַהִ֗יא 2:דִּבֶּ֣ר 3:יְהוָה֮ 4:בְּיַ֣ד 5:יְשַׁעְיָ֣הוּ 6:בֶן־ 7:אָמוֹץ֮ 8:לֵאמֹר֒ 9:לֵ֗ךְ 10:וּפִתַּחְתָּ֤ 11:הַשַּׂק֙ 12:מֵעַ֣ל 13:מָתְנֶ֔יךָ 14:וְנַעַלְךָ֥ 15:תַחֲלֹ֖ץ 16:מֵעַ֣ל 17:רַגְלֶ֑יךָ 18:וַיַּ֣עַשׂ 19:כֵּ֔ן 20:הָלֹ֖ךְ 21:עָר֥וֹם 22:וְיָחֵֽף׃
+EN: the#0 LORD had already spoken through Isaiah#0 son of Amoz, saying, “Go, remove the#1 sackcloth from#0 your#0 waist and#0 the#2 sandals from#1 your#1 feet.”  And Isaiah#1 did so, walking around naked and#1 barefoot.
+g 3 = the#0 LORD
+g 4 = through
+g 5 = Isaiah#0
+g 6 = son
+g 7 = of Amoz
+g 8 = saying
+g 9 = Go
+g 10 = remove
+g 11 = the#1 sackcloth
+g 12 = from#0
+g 13 = your#0 waist
+g 18 = And + did
+g 19 = so
+g 20 = walking around
+g 21 = naked
+g 22 = and#1 barefoot
+g 2 = had + spoken
+g 14 = and#0 the sandals
+g 16 = from#1
+g 17 = your#1 feet
+s 0 1 = the Hebrew has at that time, and the English recasts the timing as a past-perfect description
+s 15 = second removal verb is carried by remove across both English objects
+t already = supplied when the chronology is expressed with a past perfect
+t Isaiah#1 = name supplied for the subject of the doing verb
+
+@ 20:3
+HE: וַיֹּ֣אמֶר יְהוָ֔ה כַּאֲשֶׁ֥ר הָלַ֛ךְ עַבְדִּ֥י יְשַׁעְיָ֖הוּ עָר֣וֹם וְיָחֵ֑ף שָׁלֹ֤שׁ שָׁנִים֙ א֣וֹת וּמוֹפֵ֔ת עַל־מִצְרַ֖יִם וְעַל־כּֽוּשׁ׃
+TOK: 0:וַיֹּ֣אמֶר 1:יְהוָ֔ה 2:כַּאֲשֶׁ֥ר 3:הָלַ֛ךְ 4:עַבְדִּ֥י 5:יְשַׁעְיָ֖הוּ 6:עָר֣וֹם 7:וְיָחֵ֑ף 8:שָׁלֹ֤שׁ 9:שָׁנִים֙ 10:א֣וֹת 11:וּמוֹפֵ֔ת 12:עַל־ 13:מִצְרַ֖יִם 14:וְעַל־ 15:כּֽוּשׁ׃
+EN: Then the LORD said, “Just as#0 My servant Isaiah has gone naked and#0 barefoot for three years as#1 a sign and#1 omen against Egypt and#2 Cush,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = Just as
+g 3 = has gone
+g 4 = My servant
+g 5 = Isaiah
+g 6 = naked
+g 7 = and#0 barefoot
+g 8 = for three
+g 9 = years
+g 10 = as#1 a sign
+g 11 = and#1 omen
+g 12 = against
+g 13 = Egypt
+g 14 = and#2
+g 15 = Cush
+
+@ 20:4
+HE: כֵּ֣ן יִנְהַ֣ג מֶֽלֶךְ־אַ֠שּׁוּר אֶת־שְׁבִ֨י מִצְרַ֜יִם וְאֶת־גָּל֥וּת כּ֛וּשׁ נְעָרִ֥ים וּזְקֵנִ֖ים עָר֣וֹם וְיָחֵ֑ף וַחֲשׂוּפַ֥י שֵׁ֖ת עֶרְוַ֥ת מִצְרָֽיִם׃
+TOK: 0:כֵּ֣ן 1:יִנְהַ֣ג 2:מֶֽלֶךְ־ 3:אַ֠שּׁוּר 4:אֶת־ 5:שְׁבִ֨י 6:מִצְרַ֜יִם 7:וְאֶת־ 8:גָּל֥וּת 9:כּ֛וּשׁ 10:נְעָרִ֥ים 11:וּזְקֵנִ֖ים 12:עָר֣וֹם 13:וְיָחֵ֑ף 14:וַחֲשׂוּפַ֥י 15:שֵׁ֖ת 16:עֶרְוַ֥ת 17:מִצְרָֽיִם׃
+EN: so the#0 king of#0 Assyria will lead away the#1 captives of#1 Egypt and#0 the#2 exiles of#2 Cush, young and#1 old alike, naked and#2 barefoot, with bared buttocks—to Egypt’s shame.
+g 0 = so
+g 1 = will lead away
+g 2 = the#0 king
+g 3 = of#0 Assyria
+g 5 = the#1 captives
+g 6 = of#1 Egypt
+g 7 = and#0
+g 8 = the#2 exiles
+g 9 = of#2 Cush
+g 10 = young
+g 12 = naked
+g 13 = and#2 barefoot
+g 14 = with bared
+g 15 = buttocks
+g 11 = and#1 old
+g 16 = to + shame
+g 17 = Egypt’s
+s 4 = direct-object marker before the first group of captives
+t alike = emphasis supplied after the two ages
+
+@ 20:5
+HE: וְחַתּ֖וּ וָבֹ֑שׁוּ מִכּוּשׁ֙ מַבָּטָ֔ם וּמִן־מִצְרַ֖יִם תִּפְאַרְתָּֽם׃
+TOK: 0:וְחַתּ֖וּ 1:וָבֹ֑שׁוּ 2:מִכּוּשׁ֙ 3:מַבָּטָ֔ם 4:וּמִן־ 5:מִצְרַ֖יִם 6:תִּפְאַרְתָּֽם׃
+EN: Those who made Cush their#0 hope and#0 Egypt their#1 boast will be dismayed and#1 ashamed.
+g 0 = will be dismayed
+g 1 = and#1 ashamed
+g 3 = their#0 hope
+g 4 = and#0
+g 5 = Egypt
+g 6 = their#1 boast
+g 2 = Cush
+t Those who made = expands the people represented by the verbs and the hope possessive into a relative clause
+
+@ 20:6
+HE: וְ֠אָמַר יֹשֵׁ֨ב הָאִ֣י הַזֶּה֮ בַּיּ֣וֹם הַהוּא֒ הִנֵּה־כֹ֣ה מַבָּטֵ֗נוּ אֲשֶׁר־נַ֤סְנוּ שָׁם֙ לְעֶזְרָ֔ה לְהִ֨נָּצֵ֔ל מִפְּנֵ֖י מֶ֣לֶךְ אַשּׁ֑וּר וְאֵ֖יךְ נִמָּלֵ֥ט אֲנָֽחְנוּ׃
+TOK: 0:וְ֠אָמַר 1:יֹשֵׁ֨ב 2:הָאִ֣י 3:הַזֶּה֮ 4:בַּיּ֣וֹם 5:הַהוּא֒ 6:הִנֵּה־ 7:כֹ֣ה 8:מַבָּטֵ֗נוּ 9:אֲשֶׁר־ 10:נַ֤סְנוּ 11:שָׁם֙ 12:לְעֶזְרָ֔ה 13:לְהִ֨נָּצֵ֔ל 14:מִפְּנֵ֖י 15:מֶ֣לֶךְ 16:אַשּׁ֑וּר 17:וְאֵ֖יךְ 18:נִמָּלֵ֥ט 19:אֲנָֽחְנוּ׃
+EN: And on that day the#0 dwellers of#0 this coastland will say, ‘See what has happened to#0 our source of#1 hope, those to#1 whom we#0 fled for help and deliverance from the#1 king of#2 Assyria! How then can we#1 escape?’”
+g 0 = And + will say
+g 1 = the#0 dwellers
+g 4 = on + day
+g 5 = that
+g 6 = See
+g 7 = what has happened
+g 8 = to#0 our source of hope
+g 10 = we#0 fled
+g 12 = for help
+g 14 = from
+g 15 = the#1 king
+g 16 = of#2 Assyria
+g 17 = How then
+g 2 = of#0 + coastland
+g 3 = this
+g 9 11 = those to whom
+g 13 = deliverance
+g 18 = can + escape
+g 19 = we#1
+t and = English coordinate connective between help and the purpose of deliverance

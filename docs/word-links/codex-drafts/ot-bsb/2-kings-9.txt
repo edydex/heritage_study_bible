@@ -1,0 +1,837 @@
+# Old Testament BSB review: 2 Kings 9
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 9:1
+HE: וֶאֱלִישָׁע֙ הַנָּבִ֔יא קָרָ֕א לְאַחַ֖ד מִבְּנֵ֣י הַנְּבִיאִ֑ים וַיֹּ֨אמֶר ל֜וֹ חֲגֹ֣ר מָתְנֶ֗יךָ וְ֠קַח פַּ֣ךְ הַשֶּׁ֤מֶן הַזֶּה֙ בְּיָדֶ֔ךָ וְלֵ֖ךְ רָמֹ֥ת גִּלְעָֽד׃
+TOK: 0:וֶאֱלִישָׁע֙ 1:הַנָּבִ֔יא 2:קָרָ֕א 3:לְאַחַ֖ד 4:מִבְּנֵ֣י 5:הַנְּבִיאִ֑ים 6:וַיֹּ֨אמֶר 7:ל֜וֹ 8:חֲגֹ֣ר 9:מָתְנֶ֗יךָ 10:וְ֠קַח 11:פַּ֣ךְ 12:הַשֶּׁ֤מֶן 13:הַזֶּה֙ 14:בְּיָדֶ֔ךָ 15:וְלֵ֖ךְ 16:רָמֹ֥ת 17:גִּלְעָֽד׃
+EN: Now Elisha the#0 prophet summoned one of#0 the#1 sons of#1 the#2 prophets and#0 said to#0 him, “Tuck your#0 cloak under your#1 belt, take this flask of#2 oil, and#1 go to#1 Ramoth-gilead.
+g 0 = Now Elisha
+g 1 = the#0 prophet
+g 2 = summoned
+g 3 = one
+g 4 = of#0 the sons
+g 5 = of#1 the prophets
+g 6 = and#0 said
+g 7 = to#0 him
+g 10 = take
+g 11 = flask
+g 12 = of#2 oil
+g 13 = this
+g 15 = and#1 go
+g 8 9 = Tuck your cloak under your belt
+g 16 17 = to#1 Ramoth-gilead
+s 14 = The hand phrase is implicit in the command to take the flask.
+
+@ 9:2
+HE: וּבָ֖אתָ שָׁ֑מָּה וּרְאֵֽה־שָׁ֠ם יֵה֨וּא בֶן־יְהוֹשָׁפָ֜ט בֶּן־נִמְשִׁ֗י וּבָ֙אתָ֙ וַהֲקֵֽמֹתוֹ֙ מִתּ֣וֹך אֶחָ֔יו וְהֵבֵיאתָ֥ אֹת֖וֹ חֶ֥דֶר בְּחָֽדֶר׃
+TOK: 0:וּבָ֖אתָ 1:שָׁ֑מָּה 2:וּרְאֵֽה־ 3:שָׁ֠ם 4:יֵה֨וּא 5:בֶן־ 6:יְהוֹשָׁפָ֜ט 7:בֶּן־ 8:נִמְשִׁ֗י 9:וּבָ֙אתָ֙ 10:וַהֲקֵֽמֹתוֹ֙ 11:מִתּ֣וֹך 12:אֶחָ֔יו 13:וְהֵבֵיאתָ֥ 14:אֹת֖וֹ 15:חֶ֥דֶר 16:בְּחָֽדֶר׃
+EN: When you arrive, look for Jehu son#0 of#0 Jehoshaphat, the son#1 of#1 Nimshi. Go in, get him#0 away from his companions, and take him#1 to an inner room.
+g 0 = When you arrive
+g 5 = son#0
+g 6 = of#0 Jehoshaphat
+g 7 = the son
+g 8 = of#1 Nimshi
+g 9 = Go in
+g 10 = get him away
+g 11 = from
+g 12 = his companions
+g 13 = and take
+g 14 = him#1
+g 15 16 = to an inner room
+g 2 = look for
+g 4 = Jehu
+s 1 3 = BSB leaves both place adverbs implicit.
+
+@ 9:3
+HE: וְלָקַחְתָּ֤ פַךְ־הַשֶּׁ֙מֶן֙ וְיָצַקְתָּ֣ עַל־רֹאשׁ֔וֹ וְאָֽמַרְתָּ֙ כֹּֽה־אָמַ֣ר יְהוָ֔ה מְשַׁחְתִּ֥יךָֽ לְמֶ֖לֶךְ אֶל־יִשְׂרָאֵ֑ל וּפָתַחְתָּ֥ הַדֶּ֛לֶת וְנַ֖סְתָּה וְלֹ֥א תְחַכֶּֽה׃
+TOK: 0:וְלָקַחְתָּ֤ 1:פַךְ־ 2:הַשֶּׁ֙מֶן֙ 3:וְיָצַקְתָּ֣ 4:עַל־ 5:רֹאשׁ֔וֹ 6:וְאָֽמַרְתָּ֙ 7:כֹּֽה־ 8:אָמַ֣ר 9:יְהוָ֔ה 10:מְשַׁחְתִּ֥יךָֽ 11:לְמֶ֖לֶךְ 12:אֶל־ 13:יִשְׂרָאֵ֑ל 14:וּפָתַחְתָּ֥ 15:הַדֶּ֛לֶת 16:וְנַ֖סְתָּה 17:וְלֹ֥א 18:תְחַכֶּֽה׃
+EN: Then#0 take the#0 flask of oil, pour it on his head, and#0 declare, ‘This is what the#1 LORD says: I anoint you king over Israel.’ Then#1 open the#2 door and#1 run. Do not delay!”
+g 0 = Then#0 take
+g 1 = the#0 flask
+g 2 = of oil
+g 3 = pour
+g 5 = his head
+g 6 = and#0 declare
+g 7 = This is what
+g 8 = says
+g 9 = the#1 LORD
+g 12 = over
+g 13 = Israel
+g 14 = Then#1 open
+g 15 = the#2 door
+g 16 = and#1 run
+g 17 = Do not
+g 18 = delay
+g 4 = on
+g 10 = I anoint you
+g 11 = king
+t it = BSB supplies the object of pour.
+
+@ 9:4
+HE: וַיֵּ֧לֶךְ הַנַּ֛עַר הַנַּ֥עַר הַנָּבִ֖יא רָמֹ֥ת גִּלְעָֽד׃
+TOK: 0:וַיֵּ֧לֶךְ 1:הַנַּ֛עַר 2:הַנַּ֥עַר 3:הַנָּבִ֖יא 4:רָמֹ֥ת 5:גִּלְעָֽד׃
+EN: So the young prophet went to Ramoth-gilead,
+g 0 = So + went
+g 3 = prophet
+g 1 = the young
+s 2 = BSB states the second youth noun once.
+g 4 5 = to Ramoth-gilead
+
+@ 9:5
+HE: וַיָּבֹ֗א וְהִנֵּ֨ה שָׂרֵ֤י הַחַ֙יִל֙ יֹֽשְׁבִ֔ים וַיֹּ֕אמֶר דָּבָ֥ר לִ֛י אֵלֶ֖יךָ הַשָּׂ֑ר וַיֹּ֤אמֶר יֵהוּא֙ אֶל־מִ֣י מִכֻּלָּ֔נוּ וַיֹּ֖אמֶר אֵלֶ֥יךָ הַשָּֽׂר׃
+TOK: 0:וַיָּבֹ֗א 1:וְהִנֵּ֨ה 2:שָׂרֵ֤י 3:הַחַ֙יִל֙ 4:יֹֽשְׁבִ֔ים 5:וַיֹּ֕אמֶר 6:דָּבָ֥ר 7:לִ֛י 8:אֵלֶ֖יךָ 9:הַשָּׂ֑ר 10:וַיֹּ֤אמֶר 11:יֵהוּא֙ 12:אֶל־ 13:מִ֣י 14:מִכֻּלָּ֔נוּ 15:וַיֹּ֖אמֶר 16:אֵלֶ֥יךָ 17:הַשָּֽׂר׃
+EN: and when he#0 arrived, the army commanders were sitting there. “I have a message for you#0, commander#0,” he#1 said.  “For#0 which of us?” asked Jehu.  “For#1 you#1, commander#1,” he#2 replied.
+g 0 = and when he arrived
+g 1 = there
+g 2 = commanders
+g 3 = the army
+g 4 = were sitting
+g 5 = he#1 said
+g 8 = for you
+g 9 = commander#0
+g 10 = asked
+g 11 = Jehu
+g 12 = For#0
+g 13 = which
+g 14 = of us
+g 15 = he#2 replied
+g 16 = For#1 you
+g 17 = commander#1
+g 6 = a message
+g 7 = I have
+
+@ 9:6
+HE: וַיָּ֙קָם֙ וַיָּבֹ֣א הַבַּ֔יְתָה וַיִּצֹ֥ק הַשֶּׁ֖מֶן אֶל־רֹאשׁ֑וֹ וַיֹּ֣אמֶר ל֗וֹ כֹּֽה־אָמַ֤ר יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל מְשַׁחְתִּ֧יךָֽ לְמֶ֛לֶךְ אֶל־עַ֥ם יְהוָ֖ה אֶל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיָּ֙קָם֙ 1:וַיָּבֹ֣א 2:הַבַּ֔יְתָה 3:וַיִּצֹ֥ק 4:הַשֶּׁ֖מֶן 5:אֶל־ 6:רֹאשׁ֑וֹ 7:וַיֹּ֣אמֶר 8:ל֗וֹ 9:כֹּֽה־ 10:אָמַ֤ר 11:יְהוָה֙ 12:אֱלֹהֵ֣י 13:יִשְׂרָאֵ֔ל 14:מְשַׁחְתִּ֧יךָֽ 15:לְמֶ֛לֶךְ 16:אֶל־ 17:עַ֥ם 18:יְהוָ֖ה 19:אֶל־ 20:יִשְׂרָאֵֽל׃
+EN: So Jehu got up and#0 went into the#0 house, where the#1 young prophet poured the#2 oil on his head and#1 declared, “This is what the#3 LORD, the#4 God of Israel#0, says: ‘I anoint you king over the#5 LORD’s people Israel#1.
+g 1 = and#0 went
+g 2 = into the house
+g 4 = the#2 oil
+g 5 = on
+g 6 = his head
+g 7 = and#1 declared
+g 9 = This is what
+g 10 = says
+g 11 = the#3 LORD
+g 12 = the#4 God
+g 13 = of Israel
+g 14 = I anoint you
+g 15 = king
+g 16 = over
+g 17 = people
+g 18 = the#5 LORD’s
+g 20 = Israel#1
+g 0 = So + got up
+g 3 = poured
+s 8 = The addressee is implicit in declared.
+s 19 = BSB treats Israel as an apposition.
+t Jehu = BSB names the subject of got up from context.
+t where = BSB recasts the oil scene as a relative clause.
+t the#1 young prophet = BSB names the subject of poured from context.
+
+@ 9:7
+HE: וְהִ֨כִּיתָ֔ה אֶת־בֵּ֥ית אַחְאָ֖ב אֲדֹנֶ֑יךָ וְנִקַּמְתִּ֞י דְּמֵ֣י׀ עֲבָדַ֣י הַנְּבִיאִ֗ים וּדְמֵ֛י כָּל־עַבְדֵ֥י יְהוָ֖ה מִיַּ֥ד אִיזָֽבֶל׃
+TOK: 0:וְהִ֨כִּיתָ֔ה 1:אֶת־ 2:בֵּ֥ית 3:אַחְאָ֖ב 4:אֲדֹנֶ֑יךָ 5:וְנִקַּמְתִּ֞י 6:דְּמֵ֣י׀ 7:עֲבָדַ֣י 8:הַנְּבִיאִ֗ים 9:וּדְמֵ֛י 10:כָּל־ 11:עַבְדֵ֥י 12:יְהוָ֖ה 13:מִיַּ֥ד 14:אִיזָֽבֶל׃
+EN: And you are to strike down the#0 house of#0 your master Ahab, so that I may avenge the#1 blood#0 of#1 My servants#0 the#2 prophets and the#3 blood#1 of#2 all the#4 servants#1 of#3 the#5 LORD shed by the#6 hand of#4 Jezebel.
+g 0 = And you are to strike down
+g 2 = the#0 house
+g 3 = Ahab
+g 4 = of#0 your master
+g 5 = so that I may avenge
+g 6 = the#1 blood
+g 7 = of#1 My servants
+g 8 = the#2 prophets
+g 9 = and the blood
+g 10 = of#2 all
+g 11 = the#4 servants
+g 12 = of#3 the LORD
+g 13 = by the hand
+g 14 = of#4 Jezebel
+s 1 = Direct-object marker.
+t shed = BSB supplies the predicate for the blood description.
+
+@ 9:8
+HE: וְאָבַ֖ד כָּל־בֵּ֣ית אַחְאָ֑ב וְהִכְרַתִּ֤י לְאַחְאָב֙ מַשְׁתִּ֣ין בְּקִ֔יר וְעָצ֥וּר וְעָז֖וּב בְּיִשְׂרָאֵֽל׃
+TOK: 0:וְאָבַ֖ד 1:כָּל־ 2:בֵּ֣ית 3:אַחְאָ֑ב 4:וְהִכְרַתִּ֤י 5:לְאַחְאָב֙ 6:מַשְׁתִּ֣ין 7:בְּקִ֔יר 8:וְעָצ֥וּר 9:וְעָז֖וּב 10:בְּיִשְׂרָאֵֽל׃
+EN: The whole house of Ahab#0 will#0 perish, and#0 I will#1 cut off from Ahab#1 every male, both slave and#1 free, in Israel.
+g 0 = will#0 perish
+g 1 = The whole
+g 2 = house
+g 3 = of Ahab
+g 4 = and#0 I will cut off
+g 5 = from Ahab
+g 9 = and#1 free
+g 10 = in Israel
+g 6 7 = every male
+g 8 = slave
+t both = BSB marks the two classes explicitly.
+
+@ 9:9
+HE: וְנָֽתַתִּי֙ אֶת־בֵּ֣ית אַחְאָ֔ב כְּבֵ֖ית יָרָבְעָ֣ם בֶּן־נְבָ֑ט וּכְבֵ֖ית בַּעְשָׁ֥א בֶן־אֲחִיָּֽה׃
+TOK: 0:וְנָֽתַתִּי֙ 1:אֶת־ 2:בֵּ֣ית 3:אַחְאָ֔ב 4:כְּבֵ֖ית 5:יָרָבְעָ֣ם 6:בֶּן־ 7:נְבָ֑ט 8:וּכְבֵ֖ית 9:בַּעְשָׁ֥א 10:בֶן־ 11:אֲחִיָּֽה׃
+EN: I will make the#0 house of#0 Ahab like the#1 houses of#1 Jeroboam son#0 of#2 Nebat and Baasha son#1 of#3 Ahijah.
+g 0 = I will make
+g 2 = the#0 house
+g 3 = of#0 Ahab
+g 5 = of#1 Jeroboam
+g 6 = son#0
+g 7 = of#2 Nebat
+g 9 = Baasha
+g 10 = son#1
+g 11 = of#3 Ahijah
+g 4 8 = like the houses + and
+s 1 = Direct-object marker.
+
+@ 9:10
+HE: וְאֶת־אִיזֶ֜בֶל יֹאכְל֧וּ הַכְּלָבִ֛ים בְּחֵ֥לֶק יִזְרְעֶ֖אל וְאֵ֣ין קֹבֵ֑ר וַיִּפְתַּ֥ח הַדֶּ֖לֶת וַיָּנֹֽס׃
+TOK: 0:וְאֶת־ 1:אִיזֶ֜בֶל 2:יֹאכְל֧וּ 3:הַכְּלָבִ֛ים 4:בְּחֵ֥לֶק 5:יִזְרְעֶ֖אל 6:וְאֵ֣ין 7:קֹבֵ֑ר 8:וַיִּפְתַּ֥ח 9:הַדֶּ֖לֶת 10:וַיָּנֹֽס׃
+EN: And on the#0 plot of ground at Jezreel the#1 dogs will#0 devour Jezebel, and#0 there will#1 be no one to bury her.’”  Then the#2 young prophet opened the#3 door and#1 ran.
+g 0 = And
+g 1 = Jezebel
+g 2 = will#0 devour
+g 3 = the#1 dogs
+g 5 = at Jezreel
+g 7 = to bury
+g 9 = the#3 door
+g 10 = and#1 ran
+g 4 = on the plot of ground
+g 6 = and#0 there will be no one
+g 8 = Then + opened
+t the#2 young prophet = BSB names the subject of opened from context.
+t her = BSB supplies the object of bury.
+
+@ 9:11
+HE: וְיֵה֗וּא יָצָא֙ אֶל־עַבְדֵ֣י אֲדֹנָ֔יו וַיֹּ֤אמֶר לוֹ֙ הֲשָׁל֔וֹם מַדּ֛וּעַ בָּֽא־הַמְשֻׁגָּ֥ע הַזֶּ֖ה אֵלֶ֑יךָ וַיֹּ֣אמֶר אֲלֵיהֶ֔ם אַתֶּ֛ם יְדַעְתֶּ֥ם אֶת־הָאִ֖ישׁ וְאֶת־שִׂיחֽוֹ׃
+TOK: 0:וְיֵה֗וּא 1:יָצָא֙ 2:אֶל־ 3:עַבְדֵ֣י 4:אֲדֹנָ֔יו 5:וַיֹּ֤אמֶר 6:לוֹ֙ 7:הֲשָׁל֔וֹם 8:מַדּ֛וּעַ 9:בָּֽא־ 10:הַמְשֻׁגָּ֥ע 11:הַזֶּ֖ה 12:אֵלֶ֑יךָ 13:וַיֹּ֣אמֶר 14:אֲלֵיהֶ֔ם 15:אַתֶּ֛ם 16:יְדַעְתֶּ֥ם 17:אֶת־ 18:הָאִ֖ישׁ 19:וְאֶת־ 20:שִׂיחֽוֹ׃
+EN: When Jehu went out to#0 the servants of his#0 master, they asked, “Is everything all right? Why did this madman come to#1 you?”  “You know his#1 kind and their babble,” he replied.
+g 0 = When Jehu
+g 1 = went out
+g 2 = to#0
+g 3 = the servants
+g 4 = of his master
+g 5 = they asked
+g 7 = everything all right
+g 8 = Why
+g 10 = madman
+g 12 = to#1 you
+g 13 = he replied
+g 15 = You
+g 16 = know
+g 18 = his#1 kind
+g 19 = and
+g 20 = their babble
+g 9 = did + come
+g 11 = this
+s 6 = The addressee of asked is implicit.
+s 14 = The addressees of replied are implicit.
+s 17 = Direct-object marker.
+t Is = BSB supplies the copula.
+
+@ 9:12
+HE: וַיֹּאמְר֣וּ שֶׁ֔קֶר הַגֶּד־נָ֖א לָ֑נוּ וַיֹּ֗אמֶר כָּזֹ֤את וְכָזֹאת֙ אָמַ֤ר אֵלַי֙ לֵאמֹ֔ר כֹּ֚ה אָמַ֣ר יְהוָ֔ה מְשַׁחְתִּ֥יךָֽ לְמֶ֖לֶךְ אֶל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּאמְר֣וּ 1:שֶׁ֔קֶר 2:הַגֶּד־ 3:נָ֖א 4:לָ֑נוּ 5:וַיֹּ֗אמֶר 6:כָּזֹ֤את 7:וְכָזֹאת֙ 8:אָמַ֤ר 9:אֵלַי֙ 10:לֵאמֹ֔ר 11:כֹּ֚ה 12:אָמַ֣ר 13:יְהוָ֔ה 14:מְשַׁחְתִּ֥יךָֽ 15:לְמֶ֖לֶךְ 16:אֶל־ 17:יִשְׂרָאֵֽל׃
+EN: “That is#0 a lie!” they said#0. “Tell us now!”  So Jehu answered, “He talked to me about this and#0 that, and#1 he said#1, ‘This is#1 what the LORD says: I anoint you king over Israel.’”
+g 0 = they said
+g 2 = Tell
+g 3 = now
+g 4 = us
+g 6 = about this
+g 7 = and#0 that
+g 8 = He talked
+g 9 = to me
+g 11 = This is what
+g 12 = says
+g 13 = the LORD
+g 16 = over
+g 17 = Israel
+g 1 = a lie
+g 5 = So + answered
+g 10 = and#1 he said
+g 14 = I anoint you
+g 15 = king
+t That is = BSB supplies the subject and copula.
+t Jehu = BSB names the subject of answered from context.
+
+@ 9:13
+HE: וַֽיְמַהֲר֗וּ וַיִּקְחוּ֙ אִ֣ישׁ בִּגְד֔וֹ וַיָּשִׂ֥ימוּ תַחְתָּ֖יו אֶל־גֶּ֣רֶם הַֽמַּעֲל֑וֹת וַֽיִּתְקְעוּ֙ בַּשּׁוֹפָ֔ר וַיֹּאמְר֖וּ מָלַ֥ךְ יֵהֽוּא׃
+TOK: 0:וַֽיְמַהֲר֗וּ 1:וַיִּקְחוּ֙ 2:אִ֣ישׁ 3:בִּגְד֔וֹ 4:וַיָּשִׂ֥ימוּ 5:תַחְתָּ֖יו 6:אֶל־ 7:גֶּ֣רֶם 8:הַֽמַּעֲל֑וֹת 9:וַֽיִּתְקְעוּ֙ 10:בַּשּׁוֹפָ֔ר 11:וַיֹּאמְר֖וּ 12:מָלַ֥ךְ 13:יֵהֽוּא׃
+EN: Quickly, each man took his garment and#0 put it under Jehu#0 on the#0 bare steps. Then they blew the#1 ram’s horn and#1 proclaimed, “Jehu#1 is king!”
+g 0 = Quickly
+g 1 = took
+g 2 = each man
+g 3 = his garment
+g 4 = and#0 put
+g 6 = on
+g 7 = the#0 bare
+g 8 = steps
+g 9 = Then they blew
+g 10 = the#1 ram’s horn
+g 11 = and#1 proclaimed
+g 13 = Jehu#1
+g 5 = under
+g 12 = is king
+t Jehu#0 = BSB names the referent of the prepositional suffix.
+t it = BSB supplies the object of put.
+
+@ 9:14
+HE: וַיִּתְקַשֵּׁ֗ר יֵה֛וּא בֶּן־יְהוֹשָׁפָ֥ט בֶּן־נִמְשִׁ֖י אֶל־יוֹרָ֑ם וְיוֹרָם֩ הָיָ֨ה שֹׁמֵ֜ר בְּרָמֹ֣ת גִּלְעָ֗ד ה֚וּא וְכָל־יִשְׂרָאֵ֔ל מִפְּנֵ֖י חֲזָאֵֽל מֶֽלֶךְ־אֲרָֽם׃
+TOK: 0:וַיִּתְקַשֵּׁ֗ר 1:יֵה֛וּא 2:בֶּן־ 3:יְהוֹשָׁפָ֥ט 4:בֶּן־ 5:נִמְשִׁ֖י 6:אֶל־ 7:יוֹרָ֑ם 8:וְיוֹרָם֩ 9:הָיָ֨ה 10:שֹׁמֵ֜ר 11:בְּרָמֹ֣ת 12:גִּלְעָ֗ד 13:ה֚וּא 14:וְכָל־ 15:יִשְׂרָאֵ֔ל 16:מִפְּנֵ֖י 17:חֲזָאֵֽל 18:מֶֽלֶךְ־ 19:אֲרָֽם׃
+EN: Thus Jehu son#0 of#0 Jehoshaphat, the son#1 of#1 Nimshi, conspired against#0 Joram#0.  (Now Joram#1 and all Israel had been defending Ramoth-gilead against#1 Hazael king of#2 Aram,
+g 2 = son#0
+g 3 = of#0 Jehoshaphat
+g 4 = the son
+g 5 = of#1 Nimshi
+g 6 = against#0
+g 7 = Joram#0
+g 8 = Now Joram
+g 9 = had been
+g 10 = defending
+g 14 = and all
+g 15 = Israel
+g 16 = against#1
+g 17 = Hazael
+g 18 = king
+g 19 = of#2 Aram
+g 0 = Thus + conspired
+g 1 = Jehu
+g 11 12 = Ramoth-gilead
+s 13 = The resumptive pronoun is implicit after Joram.
+
+@ 9:15
+HE: וַיָּשָׁב֩ יְהוֹרָ֨ם הַמֶּ֜לֶךְ לְהִתְרַפֵּ֣א בִיְזְרְעֶ֗אל מִן־הַמַּכִּים֙ אֲשֶׁ֣ר יַכֻּ֣הוּ אֲרַמִּ֔ים בְּהִלָּ֣חֲמ֔וֹ אֶת־חֲזָאֵ֖ל מֶ֣לֶךְ אֲרָ֑ם וַיֹּ֤אמֶר יֵהוּא֙ אִם־יֵ֣שׁ נַפְשְׁכֶ֔ם אַל־יֵצֵ֤א פָלִיט֙ מִן־הָעִ֔יר לָלֶ֖כֶת לגיד בְּיִזְרְעֶֽאל׃
+TOK: 0:וַיָּשָׁב֩ 1:יְהוֹרָ֨ם 2:הַמֶּ֜לֶךְ 3:לְהִתְרַפֵּ֣א 4:בִיְזְרְעֶ֗אל 5:מִן־ 6:הַמַּכִּים֙ 7:אֲשֶׁ֣ר 8:יַכֻּ֣הוּ 9:אֲרַמִּ֔ים 10:בְּהִלָּ֣חֲמ֔וֹ 11:אֶת־ 12:חֲזָאֵ֖ל 13:מֶ֣לֶךְ 14:אֲרָ֑ם 15:וַיֹּ֤אמֶר 16:יֵהוּא֙ 17:אִם־ 18:יֵ֣שׁ 19:נַפְשְׁכֶ֔ם 20:אַל־ 21:יֵצֵ֤א 22:פָלִיט֙ 23:מִן־ 24:הָעִ֔יר 25:לָלֶ֖כֶת 26:לגיד 27:בְּיִזְרְעֶֽאל׃
+EN: but King Joram had#0 returned to#0 Jezreel#0 to#1 recover from#0 the#0 wounds he had#1 suffered at the#1 hands of the#2 Arameans in#0 the#3 battle against Hazael their king#0.)  So Jehu said, “If you commanders wish to#2 make me king#1, then do not let anyone escape from#1 the#4 city to#3 go and tell it in#1 Jezreel#1.”
+g 0 = but + had#0 returned
+g 1 = Joram
+g 2 = King
+g 3 = to#1 recover
+g 4 = to#0 Jezreel
+g 5 = from#0
+g 6 = the#0 wounds
+g 8 = he had suffered
+g 9 = of the Arameans
+g 10 = in#0 the battle
+g 11 = against
+g 12 = Hazael
+g 13 = their king
+g 15 = So + said
+g 16 = Jehu
+g 17 = If
+g 23 = from#1
+g 24 = the#4 city
+g 25 = to#3 go
+g 26 = and tell
+g 27 = in#1 Jezreel
+g 18 19 = you + wish
+g 20 = then do not let
+g 21 = escape
+g 22 = anyone
+s 7 = The relative particle is implicit before the clause about suffering.
+s 14 = BSB gives the ruler with a possessive whose antecedent is the Arameans.
+t commanders = BSB identifies the addressees from context.
+t to#2 make me king = BSB supplies the object of their wish.
+t at the hands = BSB supplies the agency expression in the recast wound clause.
+t it = BSB supplies the object of tell.
+
+@ 9:16
+HE: וַיִּרְכַּ֤ב יֵהוּא֙ וַיֵּ֣לֶךְ יִזְרְעֶ֔אלָה כִּ֥י יוֹרָ֖ם שֹׁכֵ֣ב שָׁ֑מָּה וַֽאֲחַזְיָה֙ מֶ֣לֶךְ יְהוּדָ֔ה יָרַ֖ד לִרְא֥וֹת אֶת־יוֹרָֽם׃
+TOK: 0:וַיִּרְכַּ֤ב 1:יֵהוּא֙ 2:וַיֵּ֣לֶךְ 3:יִזְרְעֶ֔אלָה 4:כִּ֥י 5:יוֹרָ֖ם 6:שֹׁכֵ֣ב 7:שָׁ֑מָּה 8:וַֽאֲחַזְיָה֙ 9:מֶ֣לֶךְ 10:יְהוּדָ֔ה 11:יָרַ֖ד 12:לִרְא֥וֹת 13:אֶת־ 14:יוֹרָֽם׃
+EN: Then Jehu got into his chariot and#0 went to#0 Jezreel, because Joram was laid up there and#1 Ahaziah king of Judah had gone down to#1 see him.
+g 1 = Jehu
+g 2 = and#0 went
+g 3 = to#0 Jezreel
+g 4 = because
+g 5 = Joram
+g 6 = was laid up
+g 7 = there
+g 8 = and#1 Ahaziah
+g 9 = king
+g 10 = of Judah
+g 11 = had gone down
+g 12 = to#1 see
+g 14 = him
+g 0 = Then + got into
+s 13 = Direct-object marker.
+t his chariot = BSB specifies the vehicle and possessor.
+
+@ 9:17
+HE: וְהַצֹּפֶה֩ עֹמֵ֨ד עַֽל־הַמִּגְדָּ֜ל בְּיִזְרְעֶ֗אל וַיַּ֞רְא אֶת־שִׁפְעַ֤ת יֵהוּא֙ בְּבֹא֔וֹ וַיֹּ֕אמֶר שִׁפְעַ֖ת אֲנִ֣י רֹאֶ֑ה וַיֹּ֣אמֶר יְהוֹרָ֗ם קַ֥ח רַכָּ֛ב וּֽשַׁלַֽח לִקְרָאתָ֖ם וְיֹאמַ֥ר הֲשָׁלֽוֹם׃
+TOK: 0:וְהַצֹּפֶה֩ 1:עֹמֵ֨ד 2:עַֽל־ 3:הַמִּגְדָּ֜ל 4:בְּיִזְרְעֶ֗אל 5:וַיַּ֞רְא 6:אֶת־ 7:שִׁפְעַ֤ת 8:יֵהוּא֙ 9:בְּבֹא֔וֹ 10:וַיֹּ֕אמֶר 11:שִׁפְעַ֖ת 12:אֲנִ֣י 13:רֹאֶ֑ה 14:וַיֹּ֣אמֶר 15:יְהוֹרָ֗ם 16:קַ֥ח 17:רַכָּ֛ב 18:וּֽשַׁלַֽח 19:לִקְרָאתָ֖ם 20:וְיֹאמַ֥ר 21:הֲשָׁלֽוֹם׃
+EN: Now the#0 watchman standing on the#1 tower in#0 Jezreel saw Jehu’s troops#0 approaching, and#0 he called out#0, “I see a#0 company of troops#1!”  “Choose a#1 rider,” Joram commanded. “Send him out#1 to meet them and#1 ask, ‘Have you come in#1 peace?’”
+g 0 = Now the watchman
+g 1 = standing
+g 2 = on
+g 3 = the#1 tower
+g 4 = in#0 Jezreel
+g 5 = saw
+g 7 = troops#0
+g 8 = Jehu’s
+g 9 = approaching
+g 10 = and#0 he called out
+g 12 = I
+g 13 = see
+g 14 = commanded
+g 15 = Joram
+g 16 = Choose
+g 17 = a#1 rider
+g 19 = to meet them
+g 20 = and#1 ask
+g 11 = a#0 company of troops
+g 18 = Send + out#1
+g 21 = in peace
+s 6 = Direct-object marker.
+t him = BSB supplies the object of send.
+t Have you come = BSB supplies the interrogative clause before peace.
+
+@ 9:18
+HE: וַיֵּלֶךְ֩ רֹכֵ֨ב הַסּ֜וּס לִקְרָאת֗וֹ וַיֹּ֙אמֶר֙ כֹּֽה־אָמַ֤ר הַמֶּ֙לֶךְ֙ הֲשָׁל֔וֹם וַיֹּ֧אמֶר יֵה֛וּא מַה־לְּךָ֥ וּלְשָׁל֖וֹם סֹ֣ב אֶֽל־אַחֲרָ֑י וַיַּגֵּ֤ד הַצֹּפֶה֙ לֵאמֹ֔ר בָּֽא־הַמַּלְאָ֥ךְ עַד־הֵ֖ם וְלֹֽא־שָֽׁב׃
+TOK: 0:וַיֵּלֶךְ֩ 1:רֹכֵ֨ב 2:הַסּ֜וּס 3:לִקְרָאת֗וֹ 4:וַיֹּ֙אמֶר֙ 5:כֹּֽה־ 6:אָמַ֤ר 7:הַמֶּ֙לֶךְ֙ 8:הֲשָׁל֔וֹם 9:וַיֹּ֧אמֶר 10:יֵה֛וּא 11:מַה־ 12:לְּךָ֥ 13:וּלְשָׁל֖וֹם 14:סֹ֣ב 15:אֶֽל־ 16:אַחֲרָ֑י 17:וַיַּגֵּ֤ד 18:הַצֹּפֶה֙ 19:לֵאמֹ֔ר 20:בָּֽא־ 21:הַמַּלְאָ֥ךְ 22:עַד־ 23:הֵ֖ם 24:וְלֹֽא־ 25:שָֽׁב׃
+EN: So a horseman rode off to meet Jehu#0 and said, “This is#0 what the#0 king asks: ‘Have you#0 come in#0 peace#0?’”  “What do you#1 know about peace#1?” Jehu#1 replied. “Fall in#1 behind me.”  And the#1 watchman reported, “The messenger reached them, but he is#1 not coming back.”
+g 4 = and said
+g 5 = This is what
+g 6 = asks
+g 7 = the#0 king
+g 9 = replied
+g 10 = Jehu#1
+g 11 = What
+g 12 = do you
+g 14 = Fall in
+g 16 = behind me
+g 20 = reached
+g 21 = The messenger
+g 23 = them
+g 0 = So + rode off
+g 1 2 = a horseman
+g 3 = to meet
+g 8 = in#0 peace
+g 13 = about peace
+g 17 = And + reported
+g 18 = the#1 watchman
+g 24 = but + not
+g 25 = he is + coming back
+s 15 = The destination marker is implicit with behind.
+s 19 = The speech formula is implicit before the report.
+s 22 = The boundary marker is implicit in reached.
+t Jehu#0 = BSB names the referent of the suffix on meet.
+t Have you come = BSB supplies the interrogative clause before peace.
+t know = BSB supplies the verb in the relational question.
+
+@ 9:19
+HE: וַיִּשְׁלַ֗ח רֹכֵ֣ב סוּס֮ שֵׁנִי֒ וַיָּבֹ֣א אֲלֵהֶ֔ם וַיֹּ֛אמֶר כֹּֽה־אָמַ֥ר הַמֶּ֖לֶךְ שָׁל֑וֹם וַיֹּ֧אמֶר יֵה֛וּא מַה־לְּךָ֥ וּלְשָׁל֖וֹם סֹ֥ב אֶֽל־אַחֲרָֽי׃
+TOK: 0:וַיִּשְׁלַ֗ח 1:רֹכֵ֣ב 2:סוּס֮ 3:שֵׁנִי֒ 4:וַיָּבֹ֣א 5:אֲלֵהֶ֔ם 6:וַיֹּ֛אמֶר 7:כֹּֽה־ 8:אָמַ֥ר 9:הַמֶּ֖לֶךְ 10:שָׁל֑וֹם 11:וַיֹּ֧אמֶר 12:יֵה֛וּא 13:מַה־ 14:לְּךָ֥ 15:וּלְשָׁל֖וֹם 16:סֹ֥ב 17:אֶֽל־ 18:אַחֲרָֽי׃
+EN: So the#0 king#0 sent out a second horseman, who went to them and said, “This is what the#1 king#1 asks: ‘Have you#0 come in#0 peace#0?’”  “What do you#1 know about peace#1?” Jehu replied. “Fall in#1 behind me.”
+g 0 = So + sent out
+g 3 = a second
+g 5 = to them
+g 6 = and said
+g 7 = This is what
+g 8 = asks
+g 9 = the#1 king
+g 11 = replied
+g 12 = Jehu
+g 13 = What
+g 14 = do you
+g 16 = Fall in
+g 18 = behind me
+g 1 2 = horseman
+g 4 = went
+g 10 = in#0 peace
+g 15 = about peace
+s 17 = The destination marker is implicit with behind.
+t who = BSB supplies the relative subject.
+t the#0 king = BSB names the subject of sent from context.
+t Have you come = BSB supplies the interrogative clause before peace.
+t know = BSB supplies the verb in the relational question.
+
+@ 9:20
+HE: וַיַּגֵּ֤ד הַצֹּפֶה֙ לֵאמֹ֔ר בָּ֥א עַד־אֲלֵיהֶ֖ם וְלֹֽא־שָׁ֑ב וְהַמִּנְהָ֗ג כְּמִנְהַג֙ יֵה֣וּא בֶן־נִמְשִׁ֔י כִּ֥י בְשִׁגָּע֖וֹן יִנְהָֽג׃
+TOK: 0:וַיַּגֵּ֤ד 1:הַצֹּפֶה֙ 2:לֵאמֹ֔ר 3:בָּ֥א 4:עַד־ 5:אֲלֵיהֶ֖ם 6:וְלֹֽא־ 7:שָׁ֑ב 8:וְהַמִּנְהָ֗ג 9:כְּמִנְהַג֙ 10:יֵה֣וּא 11:בֶן־ 12:נִמְשִׁ֔י 13:כִּ֥י 14:בְשִׁגָּע֖וֹן 15:יִנְהָֽג׃
+EN: Again the#0 watchman reported, “He reached them, but he#0 is#0 not coming back. And the#1 charioteer is#1 driving#0 like#0 Jehu son of Nimshi—he#1 is#2 driving#1 like#1 a madman!”
+g 3 = He reached
+g 5 = them
+g 10 = Jehu
+g 11 = son
+g 12 = of Nimshi
+g 14 = like#1 a madman
+g 15 = he#1 is driving
+g 0 = Again + reported
+g 1 = the#0 watchman
+g 6 = but + not
+g 7 = he#0 is + coming back
+g 8 = And + driving#0
+g 9 = like#0
+s 2 = The speech formula is implicit before the report.
+s 4 = The boundary marker is implicit in reached.
+s 13 = The explanatory particle is implicit in the parallel clause.
+t the#1 charioteer = BSB identifies the driver in the recast.
+t is#1 = BSB supplies the auxiliary in the driving description.
+
+@ 9:21
+HE: וַיֹּ֤אמֶר יְהוֹרָם֙ אֱסֹ֔ר וַיֶּאְסֹ֖ר רִכְבּ֑וֹ וַיֵּצֵ֣א יְהוֹרָ֣ם מֶֽלֶךְ־יִ֠שְׂרָאֵל וַאֲחַזְיָ֨הוּ מֶֽלֶךְ־יְהוּדָ֜ה אִ֣ישׁ בְּרִכְבּ֗וֹ וַיֵּֽצְאוּ֙ לִקְרַ֣את יֵה֔וּא וַיִּמְצָאֻ֔הוּ בְּחֶלְקַ֖ת נָב֥וֹת הַיִּזְרְעֵאלִֽי׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוֹרָם֙ 2:אֱסֹ֔ר 3:וַיֶּאְסֹ֖ר 4:רִכְבּ֑וֹ 5:וַיֵּצֵ֣א 6:יְהוֹרָ֣ם 7:מֶֽלֶךְ־ 8:יִ֠שְׂרָאֵל 9:וַאֲחַזְיָ֨הוּ 10:מֶֽלֶךְ־ 11:יְהוּדָ֜ה 12:אִ֣ישׁ 13:בְּרִכְבּ֗וֹ 14:וַיֵּֽצְאוּ֙ 15:לִקְרַ֣את 16:יֵה֔וּא 17:וַיִּמְצָאֻ֔הוּ 18:בְּחֶלְקַ֖ת 19:נָב֥וֹת 20:הַיִּזְרְעֵאלִֽי׃
+EN: “Harness!” Joram#0 shouted, and#0 they harnessed his#0 chariot#0.  Then Joram#1 king#0 of#0 Israel and#1 Ahaziah king#1 of#1 Judah set out, each in his#1 own chariot#1, and#2 met Jehu on the#0 property of#2 Naboth the#1 Jezreelite.
+g 0 = shouted
+g 1 = Joram#0
+g 2 = Harness
+g 3 = and#0 they harnessed
+g 4 = his#0 chariot
+g 7 = king#0
+g 8 = of#0 Israel
+g 9 = and#1 Ahaziah
+g 10 = king#1
+g 11 = of#1 Judah
+g 12 = each
+g 16 = Jehu
+g 18 = on the property
+g 19 = of#2 Naboth
+g 20 = the#1 Jezreelite
+g 5 = Then + set out
+g 6 = Joram#1
+g 13 = in his + chariot#1
+g 14 = and#2
+g 15 17 = met
+t own = BSB adds emphasis to the possessive.
+
+@ 9:22
+HE: וַיְהִ֗י כִּרְא֤וֹת יְהוֹרָם֙ אֶת־יֵה֔וּא וַיֹּ֖אמֶר הֲשָׁל֣וֹם יֵה֑וּא וַיֹּ֙אמֶר֙ מָ֣ה הַשָּׁל֔וֹם עַד־זְנוּנֵ֞י אִיזֶ֧בֶל אִמְּךָ֛ וּכְשָׁפֶ֖יהָ הָרַבִּֽים׃
+TOK: 0:וַיְהִ֗י 1:כִּרְא֤וֹת 2:יְהוֹרָם֙ 3:אֶת־ 4:יֵה֔וּא 5:וַיֹּ֖אמֶר 6:הֲשָׁל֣וֹם 7:יֵה֑וּא 8:וַיֹּ֙אמֶר֙ 9:מָ֣ה 10:הַשָּׁל֔וֹם 11:עַד־ 12:זְנוּנֵ֞י 13:אִיזֶ֧בֶל 14:אִמְּךָ֛ 15:וּכְשָׁפֶ֖יהָ 16:הָרַבִּֽים׃
+EN: When Joram saw Jehu#0, he#0 asked, “Have you come in peace#0, Jehu#1?”  “How can there be peace#1,” he#1 replied, “as#0 long as#1 the idolatry and witchcraft of your mother Jezebel abound?”
+g 4 = Jehu#0
+g 5 = he#0 asked
+g 7 = Jehu#1
+g 8 = he#1 replied
+g 9 = How
+g 10 = peace#1
+g 12 = the idolatry
+g 14 = of your mother
+g 1 = When + saw
+g 2 = Joram
+g 6 = in peace
+g 11 = as#0 long as
+g 13 = Jezebel
+g 15 = and witchcraft
+g 16 = abound
+s 0 = The narrative framing is implicit in the time clause.
+s 3 = Direct-object marker.
+t Have you come = BSB supplies the interrogative clause before peace.
+t can there be = BSB supplies the existential construction.
+
+@ 9:23
+HE: וַיַּהֲפֹ֧ךְ יְהוֹרָ֛ם יָדָ֖יו וַיָּנֹ֑ס וַיֹּ֥אמֶר אֶל־אֲחַזְיָ֖הוּ מִרְמָ֥ה אֲחַזְיָֽה׃
+TOK: 0:וַיַּהֲפֹ֧ךְ 1:יְהוֹרָ֛ם 2:יָדָ֖יו 3:וַיָּנֹ֑ס 4:וַיֹּ֥אמֶר 5:אֶל־ 6:אֲחַזְיָ֖הוּ 7:מִרְמָ֥ה 8:אֲחַזְיָֽה׃
+EN: Joram turned around and fled, calling out to Ahaziah#0, “Treachery, Ahaziah#1!”
+g 1 = Joram
+g 3 = and fled
+g 4 = calling out
+g 5 = to
+g 6 = Ahaziah#0
+g 7 = Treachery
+g 8 = Ahaziah#1
+g 0 2 = turned around
+
+@ 9:24
+HE: וְיֵה֞וּא מִלֵּ֧א יָד֣וֹ בַקֶּ֗שֶׁת וַיַּ֤ךְ אֶת־יְהוֹרָם֙ בֵּ֣ין זְרֹעָ֔יו וַיֵּצֵ֥א הַחֵ֖צִי מִלִּבּ֑וֹ וַיִּכְרַ֖ע בְּרִכְבּֽוֹ׃
+TOK: 0:וְיֵה֞וּא 1:מִלֵּ֧א 2:יָד֣וֹ 3:בַקֶּ֗שֶׁת 4:וַיַּ֤ךְ 5:אֶת־ 6:יְהוֹרָם֙ 7:בֵּ֣ין 8:זְרֹעָ֔יו 9:וַיֵּצֵ֥א 10:הַחֵ֖צִי 11:מִלִּבּ֑וֹ 12:וַיִּכְרַ֖ע 13:בְּרִכְבּֽוֹ׃
+EN: Then Jehu drew his#0 bow and#0 shot Joram between the shoulders. The arrow pierced his#1 heart, and#1 he slumped down in his#2 chariot.
+g 0 = Then Jehu
+g 4 = and#0 shot
+g 6 = Joram
+g 7 = between
+g 8 = the shoulders
+g 9 = pierced
+g 10 = The arrow
+g 11 = his#1 heart
+g 12 = and#1 he slumped down
+g 13 = in his chariot
+g 1 2 = drew
+g 3 = bow
+s 5 = Direct-object marker.
+t his#0 = BSB supplies the possessor of the bow.
+
+@ 9:25
+HE: וַיֹּ֗אמֶר אֶל־בִּדְקַר֙ שלשה שָׂ֚א הַשְׁלִכֵ֔הוּ בְּחֶלְקַ֕ת שְׂדֵ֖ה נָב֣וֹת הַיִּזְרְעֵאלִ֑י כִּֽי־זְכֹ֞ר אֲנִ֣י וָאַ֗תָּה אֵ֣ת רֹכְבִ֤ים צְמָדִים֙ אַֽחֲרֵי֙ אַחְאָ֣ב אָבִ֔יו וַֽיהוָה֙ נָשָׂ֣א עָלָ֔יו אֶת־הַמַּשָּׂ֖א הַזֶּֽה׃
+TOK: 0:וַיֹּ֗אמֶר 1:אֶל־ 2:בִּדְקַר֙ 3:שלשה 4:שָׂ֚א 5:הַשְׁלִכֵ֔הוּ 6:בְּחֶלְקַ֕ת 7:שְׂדֵ֖ה 8:נָב֣וֹת 9:הַיִּזְרְעֵאלִ֑י 10:כִּֽי־ 11:זְכֹ֞ר 12:אֲנִ֣י 13:וָאַ֗תָּה 14:אֵ֣ת 15:רֹכְבִ֤ים 16:צְמָדִים֙ 17:אַֽחֲרֵי֙ 18:אַחְאָ֣ב 19:אָבִ֔יו 20:וַֽיהוָה֙ 21:נָשָׂ֣א 22:עָלָ֔יו 23:אֶת־ 24:הַמַּשָּׂ֖א 25:הַזֶּֽה׃
+EN: And Jehu said to Bidkar his#0 officer, “Pick him#0 up#0 and#0 throw him#1 into the#0 field of Naboth the#1 Jezreelite. For remember that when you and#1 I were riding together behind his#1 father Ahab, the#2 LORD lifted up#1 this burden against him#2:
+g 0 = And + said
+g 1 = to
+g 2 = Bidkar
+g 3 = his#0 officer
+g 4 = Pick him up
+g 5 = throw him
+g 6 7 = into the field
+g 8 = of Naboth
+g 9 = the#1 Jezreelite
+g 10 = For
+g 15 = were riding
+g 16 = together
+g 17 = behind
+g 18 = Ahab
+g 19 = his#1 father
+g 20 = the#2 LORD
+g 21 = lifted up
+g 22 = against him
+g 24 = burden
+g 25 = this
+g 11 = remember
+g 12 = I
+g 13 = you + and#1
+s 14 = The accompanying relation is implicit in the combined subject and together.
+s 23 = Direct-object marker.
+t that when = BSB supplies the complementizer and time conjunction.
+t Jehu = BSB names the speaker from context.
+t and#0 = BSB coordinates the unjoined commands.
+
+@ 9:26
+HE: אִם־לֹ֡א אֶת־דְּמֵ֣י נָבוֹת֩ וְאֶת־דְּמֵ֨י בָנָ֜יו רָאִ֤יתִי אֶ֙מֶשׁ֙ נְאֻם־יְהוָ֔ה וְשִׁלַּמְתִּ֥י לְךָ֛ בַּחֶלְקָ֥ה הַזֹּ֖את נְאֻם־יְהוָ֑ה וְעַתָּ֗ה שָׂ֧א הַשְׁלִכֵ֛הוּ בַּחֶלְקָ֖ה כִּדְבַ֥ר יְהוָֽה׃
+TOK: 0:אִם־ 1:לֹ֡א 2:אֶת־ 3:דְּמֵ֣י 4:נָבוֹת֩ 5:וְאֶת־ 6:דְּמֵ֨י 7:בָנָ֜יו 8:רָאִ֤יתִי 9:אֶ֙מֶשׁ֙ 10:נְאֻם־ 11:יְהוָ֔ה 12:וְשִׁלַּמְתִּ֥י 13:לְךָ֛ 14:בַּחֶלְקָ֥ה 15:הַזֹּ֖את 16:נְאֻם־ 17:יְהוָ֑ה 18:וְעַתָּ֗ה 19:שָׂ֧א 20:הַשְׁלִכֵ֛הוּ 21:בַּחֶלְקָ֖ה 22:כִּדְבַ֥ר 23:יְהוָֽה׃
+EN: ‘As surely as I#0 saw the#0 blood#0 of#0 Naboth and#0 the#1 blood#1 of#1 his sons yesterday, declares#0 the#2 LORD#0, so will I#1 repay you on#0 this plot#0 of#2 ground#0, declares#1 the#3 LORD#1.’ Now then, according to the#4 word of#3 the#5 LORD#2, pick him#0 up and#1 throw him#1 on#1 the#6 plot#1 of#4 ground#1.”
+g 3 = the#0 blood
+g 4 = of#0 Naboth
+g 5 = and#0
+g 6 = the#1 blood
+g 7 = of#1 his sons
+g 9 = yesterday
+g 10 = declares#0
+g 11 = the#2 LORD
+g 12 = so will I repay
+g 13 = you
+g 14 = on#0 + plot#0 of ground
+g 15 = this
+g 16 = declares#1
+g 17 = the#3 LORD
+g 18 = Now then
+g 19 = pick him up
+g 20 = throw him
+g 22 = according to the word
+g 23 = of#3 the LORD
+g 0 1 = As surely as
+g 8 = I#0 saw
+g 21 = on#1 the plot of ground
+s 2 = Direct-object marker.
+t and#1 = BSB coordinates the unjoined commands.
+
+@ 9:27
+HE: וַאֲחַזְיָ֤ה מֶֽלֶךְ־יְהוּדָה֙ רָאָ֔ה וַיָּ֕נָס דֶּ֖רֶךְ בֵּ֣ית הַגָּ֑ן וַיִּרְדֹּ֨ף אַחֲרָ֜יו יֵה֗וּא וַ֠יֹּאמֶר גַּם־אֹת֞וֹ הַכֻּ֣הוּ אֶל־הַמֶּרְכָּבָ֗ה בְּמַֽעֲלֵה־גוּר֙ אֲשֶׁ֣ר אֶֽת־יִבְלְעָ֔ם וַיָּ֥נָס מְגִדּ֖וֹ וַיָּ֥מָת שָֽׁם׃
+TOK: 0:וַאֲחַזְיָ֤ה 1:מֶֽלֶךְ־ 2:יְהוּדָה֙ 3:רָאָ֔ה 4:וַיָּ֕נָס 5:דֶּ֖רֶךְ 6:בֵּ֣ית 7:הַגָּ֑ן 8:וַיִּרְדֹּ֨ף 9:אַחֲרָ֜יו 10:יֵה֗וּא 11:וַ֠יֹּאמֶר 12:גַּם־ 13:אֹת֞וֹ 14:הַכֻּ֣הוּ 15:אֶל־ 16:הַמֶּרְכָּבָ֗ה 17:בְּמַֽעֲלֵה־ 18:גוּר֙ 19:אֲשֶׁ֣ר 20:אֶֽת־ 21:יִבְלְעָ֔ם 22:וַיָּ֥נָס 23:מְגִדּ֖וֹ 24:וַיָּ֥מָת 25:שָֽׁם׃
+EN: When King Ahaziah#0 of#0 Judah saw this, he#0 fled#0 up the#0 road toward Beth-haggan.  And Jehu pursued him#0, shouting, “Shoot him#1 too!”  So they shot Ahaziah#1 in his chariot on the#1 Ascent of#1 Gur, near Ibleam, and#0 he#1 fled#1 to Megiddo and#1 died there.
+g 1 = King
+g 2 = of#0 Judah
+g 4 = he#0 fled
+g 5 = up the road
+g 6 7 = toward Beth-haggan
+g 10 = Jehu
+g 11 = shouting
+g 12 = too
+g 13 = him#1
+g 14 = Shoot
+g 17 = on the Ascent
+g 18 = of#1 Gur
+g 22 = and#0 he fled
+g 23 = to Megiddo
+g 24 = and#1 died
+g 25 = there
+g 0 = Ahaziah#0
+g 3 = When + saw
+g 8 = And + pursued
+g 9 = him#0
+s 15 16 = BSB places the chariot phrase in the separate report of the shooting.
+g 20 = near
+g 21 = Ibleam
+s 19 = The relative is implicit in the locative apposition.
+t this = BSB supplies the object of saw.
+t So they shot Ahaziah in his chariot = BSB prints a separate shooting report; its note cites Greek, Syriac and Vulgate evidence.
+
+@ 9:28
+HE: וַיַּרְכִּ֧בוּ אֹת֛וֹ עֲבָדָ֖יו יְרוּשָׁלְָ֑מָה וַיִּקְבְּר֨וּ אֹת֧וֹ בִקְבֻרָת֛וֹ עִם־אֲבֹתָ֖יו בְּעִ֥יר דָּוִֽד׃
+TOK: 0:וַיַּרְכִּ֧בוּ 1:אֹת֛וֹ 2:עֲבָדָ֖יו 3:יְרוּשָׁלְָ֑מָה 4:וַיִּקְבְּר֨וּ 5:אֹת֧וֹ 6:בִקְבֻרָת֛וֹ 7:עִם־ 8:אֲבֹתָ֖יו 9:בְּעִ֥יר 10:דָּוִֽד׃
+EN: Then his#0 servants carried him#0 by chariot to Jerusalem and buried him#1 with his#1 fathers in#0 his#2 tomb in#1 the City of David.
+g 2 = his#0 servants
+g 3 = to Jerusalem
+g 4 = and buried
+g 5 = him#1
+g 6 = in#0 his tomb
+g 9 = in#1 the City
+g 10 = of David
+g 0 = Then + carried + by chariot
+g 1 = him#0
+g 7 = with
+g 8 = his#1 fathers
+
+@ 9:29
+HE: וּבִשְׁנַת֙ אַחַ֣ת עֶשְׂרֵ֣ה שָׁנָ֔ה לְיוֹרָ֖ם בֶּן־אַחְאָ֑ב מָלַ֥ךְ אֲחַזְיָ֖ה עַל־יְהוּדָֽה׃
+TOK: 0:וּבִשְׁנַת֙ 1:אַחַ֣ת 2:עֶשְׂרֵ֣ה 3:שָׁנָ֔ה 4:לְיוֹרָ֖ם 5:בֶּן־ 6:אַחְאָ֑ב 7:מָלַ֥ךְ 8:אֲחַזְיָ֖ה 9:עַל־ 10:יְהוּדָֽה׃
+EN: (In the eleventh year of#0 Joram son of#1 Ahab, Ahaziah had become king over Judah.)
+g 0 = In + year
+g 1 2 = the eleventh
+g 4 = of#0 Joram
+g 5 = son
+g 6 = of#1 Ahab
+g 7 = had become king
+g 8 = Ahaziah
+g 9 = over
+g 10 = Judah
+s 3 = BSB states the repeated year once.
+
+@ 9:30
+HE: וַיָּב֥וֹא יֵה֖וּא יִזְרְעֶ֑אלָה וְאִיזֶ֣בֶל שָׁמְעָ֗ה וַתָּ֨שֶׂם בַּפּ֤וּךְ עֵינֶ֙יהָ֙ וַתֵּ֣יטֶב אֶת־רֹאשָׁ֔הּ וַתַּשְׁקֵ֖ף בְּעַ֥ד הַחַלּֽוֹן׃
+TOK: 0:וַיָּב֥וֹא 1:יֵה֖וּא 2:יִזְרְעֶ֑אלָה 3:וְאִיזֶ֣בֶל 4:שָׁמְעָ֗ה 5:וַתָּ֨שֶׂם 6:בַּפּ֤וּךְ 7:עֵינֶ֙יהָ֙ 8:וַתֵּ֣יטֶב 9:אֶת־ 10:רֹאשָׁ֔הּ 11:וַתַּשְׁקֵ֖ף 12:בְּעַ֥ד 13:הַחַלּֽוֹן׃
+EN: Now when Jehu arrived in Jezreel, Jezebel heard of it. So she painted her#0 eyes, adorned her#1 head, and looked down from a window.
+g 2 = in Jezreel
+g 3 = Jezebel
+g 4 = heard
+g 7 = her#0 eyes
+g 8 = adorned
+g 10 = her#1 head
+g 11 = and looked down
+g 12 = from
+g 13 = a window
+g 0 = Now when + arrived
+g 1 = Jehu
+g 5 6 = So she painted
+s 9 = Direct-object marker.
+t of it = BSB supplies the object of hearing.
+
+@ 9:31
+HE: וְיֵה֖וּא בָּ֣א בַשָּׁ֑עַר וַתֹּ֣אמֶר הֲשָׁל֔וֹם זִמְרִ֖י הֹרֵ֥ג אֲדֹנָֽיו׃
+TOK: 0:וְיֵה֖וּא 1:בָּ֣א 2:בַשָּׁ֑עַר 3:וַתֹּ֣אמֶר 4:הֲשָׁל֔וֹם 5:זִמְרִ֖י 6:הֹרֵ֥ג 7:אֲדֹנָֽיו׃
+EN: And as Jehu entered the gate, she asked, “Have you come in peace, O Zimri, murderer of your master?”
+g 2 = the gate
+g 3 = she asked
+g 5 = O Zimri
+g 6 = murderer
+g 7 = of your master
+g 0 = And + Jehu
+g 1 = as + entered
+g 4 = in peace
+t Have you come = BSB supplies the interrogative clause before peace.
+
+@ 9:32
+HE: וַיִּשָּׂ֤א פָנָיו֙ אֶל־הַ֣חַלּ֔וֹן וַיֹּ֕אמֶר מִ֥י אִתִּ֖י מִ֑י וַיַּשְׁקִ֣יפוּ אֵלָ֔יו שְׁנַ֥יִם שְׁלֹשָׁ֖ה סָרִיסִֽים׃
+TOK: 0:וַיִּשָּׂ֤א 1:פָנָיו֙ 2:אֶל־ 3:הַ֣חַלּ֔וֹן 4:וַיֹּ֕אמֶר 5:מִ֥י 6:אִתִּ֖י 7:מִ֑י 8:וַיַּשְׁקִ֣יפוּ 9:אֵלָ֔יו 10:שְׁנַ֥יִם 11:שְׁלֹשָׁ֖ה 12:סָרִיסִֽים׃
+EN: He looked#0 up at#0 the window and called out, “Who#0 is on my side? Who#1?”  And two or three eunuchs looked#1 down at#1 him.
+g 2 = at#0
+g 3 = the window
+g 4 = and called out
+g 5 = Who#0
+g 7 = Who#1
+g 9 = at#1 him
+g 12 = eunuchs
+g 0 1 = He looked up
+g 6 = on my side
+g 8 = And + looked#1 down
+g 10 = two
+g 11 = three
+t is = BSB supplies the copula.
+t or = BSB supplies the disjunctive connective.
+
+@ 9:33
+HE: וַיֹּ֥אמֶר שמטהו וַֽיִּשְׁמְט֑וּהָ וַיִּ֨ז מִדָּמָ֧הּ אֶל־הַקִּ֛יר וְאֶל־הַסּוּסִ֖ים וַֽיִּרְמְסֶֽנָּה׃
+TOK: 0:וַיֹּ֥אמֶר 1:שמטהו 2:וַֽיִּשְׁמְט֑וּהָ 3:וַיִּ֨ז 4:מִדָּמָ֧הּ 5:אֶל־ 6:הַקִּ֛יר 7:וְאֶל־ 8:הַסּוּסִ֖ים 9:וַֽיִּרְמְסֶֽנָּה׃
+EN: “Throw her#0 down#0!” yelled Jehu.  So they#0 threw her#1 down#1, and#0 her#2 blood splattered on#0 the#0 wall and#1 on#1 the#1 horses as they#1 trampled her#3 underfoot.
+g 0 = yelled
+g 1 = Throw her down
+g 2 = So they threw her down
+g 3 = and#0 + splattered
+g 4 = her#2 blood
+g 5 = on#0
+g 6 = the#0 wall
+g 7 = and#1 on
+g 8 = the#1 horses
+g 9 = as they trampled her underfoot
+t Jehu = BSB names the speaker from context.
+
+@ 9:34
+HE: וַיָּבֹ֖א וַיֹּ֣אכַל וַיֵּ֑שְׁתְּ וַיֹּ֗אמֶר פִּקְדוּ־נָ֞א אֶת־הָאֲרוּרָ֤ה הַזֹּאת֙ וְקִבְר֔וּהָ כִּ֥י בַת־מֶ֖לֶךְ הִֽיא׃
+TOK: 0:וַיָּבֹ֖א 1:וַיֹּ֣אכַל 2:וַיֵּ֑שְׁתְּ 3:וַיֹּ֗אמֶר 4:פִּקְדוּ־ 5:נָ֞א 6:אֶת־ 7:הָאֲרוּרָ֤ה 8:הַזֹּאת֙ 9:וְקִבְר֔וּהָ 10:כִּ֥י 11:בַת־ 12:מֶ֖לֶךְ 13:הִֽיא׃
+EN: Then Jehu went in and#0 ate and#1 drank. “Take care of#0 this cursed woman,” he said, “and#2 bury her, for she was the daughter of#1 a king.”
+g 0 = Then + went in
+g 1 = and#0 ate
+g 2 = and#1 drank
+g 3 = he said
+g 4 = Take care of
+g 7 = cursed
+g 8 = this
+g 9 = and#2 bury her
+g 10 = for
+g 11 = the daughter
+g 12 = of#1 a king
+g 13 = she
+s 5 = The appeal particle is implicit in the instruction.
+s 6 = Direct-object marker.
+t Jehu = BSB names the subject from context.
+t woman = BSB supplies the noun after the adjective.
+t was = BSB supplies the copula.
+
+@ 9:35
+HE: וַיֵּלְכ֖וּ לְקָבְרָ֑הּ וְלֹא־מָ֣צְאוּ בָ֗הּ כִּ֧י אִם־הַגֻּלְגֹּ֛לֶת וְהָרַגְלַ֖יִם וְכַפּ֖וֹת הַיָּדָֽיִם׃
+TOK: 0:וַיֵּלְכ֖וּ 1:לְקָבְרָ֑הּ 2:וְלֹא־ 3:מָ֣צְאוּ 4:בָ֗הּ 5:כִּ֧י 6:אִם־ 7:הַגֻּלְגֹּ֛לֶת 8:וְהָרַגְלַ֖יִם 9:וְכַפּ֖וֹת 10:הַיָּדָֽיִם׃
+EN: But when they#0 went out to bury her#0, they#1 found nothing but her#1 skull, her#2 feet, and the palms of her#3 hands.
+g 0 = But when they went out
+g 1 = to bury her
+g 2 = nothing
+g 3 = they#1 found
+g 7 = skull
+g 9 = and the palms
+g 4 = her#1 + her#2 + her#3
+g 5 6 = but
+g 8 = feet
+g 10 = of + hands
+
+@ 9:36
+HE: וַיָּשֻׁבוּ֮ וַיַּגִּ֣ידוּ לוֹ֒ וַיֹּ֙אמֶר֙ דְּבַר־יְהוָ֣ה ה֔וּא אֲשֶׁ֣ר דִּבֶּ֗ר בְּיַד־עַבְדּ֛וֹ אֵלִיָּ֥הוּ הַתִּשְׁבִּ֖י לֵאמֹ֑ר בְּחֵ֣לֶק יִזְרְעֶ֔אל יֹאכְל֥וּ הַכְּלָבִ֖ים אֶת־בְּשַׂ֥ר אִיזָֽבֶל׃
+TOK: 0:וַיָּשֻׁבוּ֮ 1:וַיַּגִּ֣ידוּ 2:לוֹ֒ 3:וַיֹּ֙אמֶר֙ 4:דְּבַר־ 5:יְהוָ֣ה 6:ה֔וּא 7:אֲשֶׁ֣ר 8:דִּבֶּ֗ר 9:בְּיַד־ 10:עַבְדּ֛וֹ 11:אֵלִיָּ֥הוּ 12:הַתִּשְׁבִּ֖י 13:לֵאמֹ֑ר 14:בְּחֵ֣לֶק 15:יִזְרְעֶ֔אל 16:יֹאכְל֥וּ 17:הַכְּלָבִ֖ים 18:אֶת־ 19:בְּשַׂ֥ר 20:אִיזָֽבֶל׃
+EN: So they went back and told Jehu, who replied, “This is the#0 word of#0 the#1 LORD, which He spoke through His servant Elijah the#2 Tishbite: ‘On the#3 plot of#1 ground at Jezreel the#4 dogs will devour the#5 flesh of#2 Jezebel.
+g 0 = So they went back
+g 1 = and told
+g 4 = the#0 word
+g 5 = of#0 the LORD
+g 6 = This
+g 7 = which
+g 8 = He spoke
+g 9 = through
+g 10 = His servant
+g 11 = Elijah
+g 12 = the#2 Tishbite
+g 15 = at Jezreel
+g 16 = will devour
+g 17 = the#4 dogs
+g 19 = the#5 flesh
+g 20 = of#2 Jezebel
+s 2 = BSB resolves the addressee by name from the suffix's context.
+g 3 = replied
+g 14 = On the plot of ground
+s 13 = The speech formula is implicit before the quotation.
+s 18 = Direct-object marker.
+t Jehu = BSB names the addressee of told.
+t who = BSB supplies the relative connective.
+t is = BSB supplies the copula.
+
+@ 9:37
+HE: והית נִבְלַ֣ת אִיזֶ֗בֶל כְּדֹ֛מֶן עַל־פְּנֵ֥י הַשָּׂדֶ֖ה בְּחֵ֣לֶק יִזְרְעֶ֑אל אֲשֶׁ֥ר לֹֽא־יֹאמְר֖וּ זֹ֥את אִיזָֽבֶל׃
+TOK: 0:והית 1:נִבְלַ֣ת 2:אִיזֶ֗בֶל 3:כְּדֹ֛מֶן 4:עַל־ 5:פְּנֵ֥י 6:הַשָּׂדֶ֖ה 7:בְּחֵ֣לֶק 8:יִזְרְעֶ֑אל 9:אֲשֶׁ֥ר 10:לֹֽא־ 11:יֹאמְר֖וּ 12:זֹ֥את 13:אִיזָֽבֶל׃
+EN: And Jezebel’s body will lie like dung in the#0 field on the#1 plot of ground at Jezreel, so that no one can say: This is Jezebel.’”
+g 0 = And + will lie
+g 1 = body
+g 2 = Jezebel’s
+g 3 = like dung
+g 8 = at Jezreel
+g 9 = so that
+g 10 = no one
+g 11 = can say
+g 12 = This
+g 13 = Jezebel
+g 4 5 6 = in the field
+g 7 = on the plot of ground
+t is = BSB supplies the copula.

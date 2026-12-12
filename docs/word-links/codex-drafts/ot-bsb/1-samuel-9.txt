@@ -1,0 +1,657 @@
+# Old Testament BSB review: 1 Samuel 9
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 9:1
+HE: וַֽיְהִי־אִ֣ישׁ מבן־ימין וּ֠שְׁמוֹ קִ֣ישׁ בֶּן־אֲבִיאֵ֞ל בֶּן־צְר֧וֹר בֶּן־בְּכוֹרַ֛ת בֶּן־אֲפִ֖יחַ בֶּן־אִ֣ישׁ יְמִינִ֑י גִּבּ֖וֹר חָֽיִל׃
+TOK: 0:וַֽיְהִי־ 1:אִ֣ישׁ 2:מבן־ 3:ימין 4:וּ֠שְׁמוֹ 5:קִ֣ישׁ 6:בֶּן־ 7:אֲבִיאֵ֞ל 8:בֶּן־ 9:צְר֧וֹר 10:בֶּן־ 11:בְּכוֹרַ֛ת 12:בֶּן־ 13:אֲפִ֖יחַ 14:בֶּן־ 15:אִ֣ישׁ 16:יְמִינִ֑י 17:גִּבּ֖וֹר 18:חָֽיִל׃
+EN: Now there was#0 a#0 Benjamite, a#1 powerful man, whose name was#1 Kish son#0 of#0 Abiel, the#0 son#1 of#1 Zeror, the#1 son#2 of#2 Becorath, the#2 son#3 of#3 Aphiah of#4 Benjamin.
+g 0 = Now there was
+g 4 = whose name
+g 5 = Kish
+g 6 = son#0
+g 7 = of#0 Abiel
+g 8 = the#0 son
+g 9 = of#1 Zeror
+g 10 = the#1 son
+g 11 = of#2 Becorath
+g 12 = the#2 son
+g 13 = of#3 Aphiah
+g 16 = of#4 Benjamin
+g 1 2 3 = a#0 Benjamite // Written מבן־ימין, read מִבִּנְיָמִין; BSB states the origin as a gentilic.
+g 17 18 = a#1 powerful man
+s 14 15 = BSB conveys the ancestry of the last named man with the following Benjamin phrase.
+t was#1 = BSB supplies the copula before Kish.
+
+@ 9:2
+HE: וְלוֹ־הָיָ֨ה בֵ֜ן וּשְׁמ֤וֹ שָׁאוּל֙ בָּח֣וּר וָט֔וֹב וְאֵ֥ין אִ֛ישׁ מִבְּנֵ֥י יִשְׂרָאֵ֖ל ט֣וֹב מִמֶּ֑נּוּ מִשִּׁכְמ֣וֹ וָמַ֔עְלָה גָּבֹ֖הַּ מִכָּל־הָעָֽם׃
+TOK: 0:וְלוֹ־ 1:הָיָ֨ה 2:בֵ֜ן 3:וּשְׁמ֤וֹ 4:שָׁאוּל֙ 5:בָּח֣וּר 6:וָט֔וֹב 7:וְאֵ֥ין 8:אִ֛ישׁ 9:מִבְּנֵ֥י 10:יִשְׂרָאֵ֖ל 11:ט֣וֹב 12:מִמֶּ֑נּוּ 13:מִשִּׁכְמ֣וֹ 14:וָמַ֔עְלָה 15:גָּבֹ֖הַּ 16:מִכָּל־ 17:הָעָֽם׃
+EN: And he had a#0 son named Saul, choice and handsome, without equal among the#0 Israelites—a#1 head taller than any of the#1 people.
+g 2 = a#0 son
+g 3 = named
+g 4 = Saul
+g 5 = choice
+g 6 = and handsome
+g 15 = taller
+g 16 = than any
+g 17 = of the people
+g 0 = And he
+g 1 = had
+g 7 8 11 12 = without equal // BSB recasts no man better than him as one comparison.
+g 9 10 = among the Israelites
+g 13 14 = a#1 head // BSB expresses the difference by a head rather than from the shoulders upward.
+
+@ 9:3
+HE: וַתֹּאבַ֙דְנָה֙ הָאֲתֹנ֔וֹת לְקִ֖ישׁ אֲבִ֣י שָׁא֑וּל וַיֹּ֨אמֶר קִ֜ישׁ אֶל־שָׁא֣וּל בְּנ֗וֹ קַח־נָ֤א אִתְּךָ֙ אֶת־אַחַ֣ד מֵֽהַנְּעָרִ֔ים וְק֣וּם לֵ֔ךְ בַּקֵּ֖שׁ אֶת־הָאֲתֹנֹֽת׃
+TOK: 0:וַתֹּאבַ֙דְנָה֙ 1:הָאֲתֹנ֔וֹת 2:לְקִ֖ישׁ 3:אֲבִ֣י 4:שָׁא֑וּל 5:וַיֹּ֨אמֶר 6:קִ֜ישׁ 7:אֶל־ 8:שָׁא֣וּל 9:בְּנ֗וֹ 10:קַח־ 11:נָ֤א 12:אִתְּךָ֙ 13:אֶת־ 14:אַחַ֣ד 15:מֵֽהַנְּעָרִ֔ים 16:וְק֣וּם 17:לֵ֔ךְ 18:בַּקֵּ֖שׁ 19:אֶת־ 20:הָאֲתֹנֹֽת׃
+EN: One day the#0 donkeys#0 of#0 Saul’s father Kish#0 wandered off, and#0 Kish#1 said to his son Saul, “Take one of#1 the#1 servants and#1 go look for the#2 donkeys#1.”
+g 0 = One day + wandered off
+g 1 = the#0 donkeys
+g 3 = father
+g 5 = and#0 + said
+g 6 = Kish#1
+g 7 = to
+g 8 = Saul
+g 9 = his son
+g 10 = Take
+g 14 = one
+g 15 = of#1 the servants
+g 18 = look for
+g 20 = the#2 donkeys
+g 2 = of#0 + Kish#0
+g 4 = Saul’s
+g 16 = and#1
+g 17 = go
+s 11 = BSB omits the particle of entreaty in the command.
+s 12 = With you is implicit in the command to take a servant.
+s 13 19 = The direct-object markers have no separate English wording.
+
+@ 9:4
+HE: וַיַּעֲבֹ֧ר בְּהַר־אֶפְרַ֛יִם וַיַּעֲבֹ֥ר בְּאֶֽרֶץ־שָׁלִ֖שָׁה וְלֹ֣א מָצָ֑אוּ וַיַּעַבְר֤וּ בְאֶֽרֶץ־שַׁעֲלִים֙ וָאַ֔יִן וַיַּעֲבֹ֥ר בְּאֶֽרֶץ־יְמִינִ֖י וְלֹ֥א מָצָֽאוּ׃
+TOK: 0:וַיַּעֲבֹ֧ר 1:בְּהַר־ 2:אֶפְרַ֛יִם 3:וַיַּעֲבֹ֥ר 4:בְּאֶֽרֶץ־ 5:שָׁלִ֖שָׁה 6:וְלֹ֣א 7:מָצָ֑אוּ 8:וַיַּעַבְר֤וּ 9:בְאֶֽרֶץ־ 10:שַׁעֲלִים֙ 11:וָאַ֔יִן 12:וַיַּעֲבֹ֥ר 13:בְּאֶֽרֶץ־ 14:יְמִינִ֖י 15:וְלֹ֥א 16:מָצָֽאוּ׃
+EN: So Saul passed through#0 the#0 hill country of#0 Ephraim and#0 then through#1 the#1 land#0 of#1 Shalishah, but#0 did#0 not#0 find#0 the#2 donkeys. He and#1 the#3 servant went#0 through#2 the#4 region of#2 Shaalim, but#1 they#0 were not#1 there. Then they#1 went#1 through#3 the#5 land#1 of#3 Benjamin, and#2 still they#2 did#1 not#2 find#1 them.
+g 0 = So + passed
+g 1 = through#0 the hill country
+g 2 = of#0 Ephraim
+g 5 = of#1 Shalishah
+g 9 = through#2 the region
+g 10 = of#2 Shaalim
+g 11 = but#1 they were not there
+g 13 = through#3 the land
+g 14 = of#3 Benjamin
+g 3 = and#0 then
+g 4 = through#1 the land
+g 6 = but#0 + not#0
+g 7 = did#0 + find#0
+g 8 = He + went#0
+g 12 = Then they went
+g 15 = and#2 + not#2
+g 16 = they#2 did + find#1
+t Saul = BSB names the subject from context.
+t the#2 donkeys = BSB supplies the first object of find from verse 3.
+t and#1 the servant = BSB names the other participant of the plural motion verb.
+t still = BSB emphasizes the repeated failure to find them.
+t them = BSB supplies the last object of find from the prior clause.
+
+@ 9:5
+HE: הֵ֗מָּה בָּ֚אוּ בְּאֶ֣רֶץ צ֔וּף וְשָׁא֥וּל אָמַ֛ר לְנַעֲר֥וֹ אֲשֶׁר־עִמּ֖וֹ לְכָ֣ה וְנָשׁ֑וּבָה פֶּן־יֶחְדַּ֥ל אָבִ֛י מִן־הָאֲתֹנ֖וֹת וְדָ֥אַג לָֽנוּ׃
+TOK: 0:הֵ֗מָּה 1:בָּ֚אוּ 2:בְּאֶ֣רֶץ 3:צ֔וּף 4:וְשָׁא֥וּל 5:אָמַ֛ר 6:לְנַעֲר֥וֹ 7:אֲשֶׁר־ 8:עִמּ֖וֹ 9:לְכָ֣ה 10:וְנָשׁ֑וּבָה 11:פֶּן־ 12:יֶחְדַּ֥ל 13:אָבִ֛י 14:מִן־ 15:הָאֲתֹנ֖וֹת 16:וְדָ֥אַג 17:לָֽנוּ׃
+EN: When they reached the#0 land of Zuph, Saul said to his servant, “Come, let us#0 go back, or my father will stop worrying#0 about#0 the#1 donkeys and start worrying#1 about#1 us#1.”
+g 1 = reached
+g 2 = the#0 land
+g 3 = of Zuph
+g 4 = Saul
+g 5 = said
+g 6 = to his servant
+g 9 = Come
+g 10 = let us go back
+g 11 = or
+g 12 = will stop
+g 13 = my father
+g 14 = about#0
+g 15 = the#1 donkeys
+g 16 = and start worrying
+g 17 = about#1 us
+g 0 = they
+s 7 8 = The relative description who was with him is implicit in the BSB reference to his servant.
+t When = BSB subordinates the first clause to the following speech.
+t worrying#0 = BSB anticipates the verb in the subsequent worrying clause.
+
+@ 9:6
+HE: וַיֹּ֣אמֶר ל֗וֹ הִנֵּה־נָ֤א אִישׁ־אֱלֹהִים֙ בָּעִ֣יר הַזֹּ֔את וְהָאִ֣ישׁ נִכְבָּ֔ד כֹּ֥ל אֲשֶׁר־יְדַבֵּ֖ר בּ֣וֹא יָב֑וֹא עַתָּה֙ נֵ֣לֲכָה שָּׁ֔ם אוּלַי֙ יַגִּ֣יד לָ֔נוּ אֶת־דַּרְכֵּ֖נוּ אֲשֶׁר־הָלַ֥כְנוּ עָלֶֽיהָ׃
+TOK: 0:וַיֹּ֣אמֶר 1:ל֗וֹ 2:הִנֵּה־ 3:נָ֤א 4:אִישׁ־ 5:אֱלֹהִים֙ 6:בָּעִ֣יר 7:הַזֹּ֔את 8:וְהָאִ֣ישׁ 9:נִכְבָּ֔ד 10:כֹּ֥ל 11:אֲשֶׁר־ 12:יְדַבֵּ֖ר 13:בּ֣וֹא 14:יָב֑וֹא 15:עַתָּה֙ 16:נֵ֣לֲכָה 17:שָּׁ֔ם 18:אוּלַי֙ 19:יַגִּ֣יד 20:לָ֔נוּ 21:אֶת־ 22:דַּרְכֵּ֖נוּ 23:אֲשֶׁר־ 24:הָלַ֥כְנוּ 25:עָלֶֽיהָ׃
+EN: “Look,” said the servant, “in this city there#0 is#0 a man of God who is#1 highly respected; everything he#0 says surely comes to#0 pass. Let us#0 go#0 there#1 now. Perhaps he#1 will tell us#1 which way to#1 go#1.”
+g 5 = of God
+g 6 = in + city
+g 7 = this
+g 8 = who
+g 9 = is#1 highly respected
+g 10 = everything
+g 12 = he#0 says
+g 13 14 = surely comes to pass
+g 15 = now
+g 16 = Let us go
+g 17 = there#1
+g 18 = Perhaps
+g 19 = he#1 will tell
+g 20 = us#1
+g 22 = way
+g 23 = which
+g 24 = to#1 go
+g 0 = said
+g 2 = Look + there#0
+g 4 = a man
+s 1 = BSB leaves the addressee implicit in the dialogue.
+s 3 = BSB leaves the entreaty particle implicit.
+s 11 = The relative has no independent word in everything he says.
+s 21 = The direct-object marker has no separate English wording.
+s 25 = BSB leaves the repeated reference to the route implicit after which way.
+t the servant = BSB names the speaker from the preceding dialogue.
+t is#0 = BSB supplies the existential verb before the man is introduced.
+
+@ 9:7
+HE: וַיֹּ֨אמֶר שָׁא֜וּל לְנַעֲר֗וֹ וְהִנֵּ֣ה נֵלֵךְ֮ וּמַה־נָּבִ֣יא לָאִישׁ֒ כִּ֤י הַלֶּ֙חֶם֙ אָזַ֣ל מִכֵּלֵ֔ינוּ וּתְשׁוּרָ֥ה אֵין־לְהָבִ֖יא לְאִ֣ישׁ הָאֱלֹהִ֑ים מָ֖ה אִתָּֽנוּ׃
+TOK: 0:וַיֹּ֨אמֶר 1:שָׁא֜וּל 2:לְנַעֲר֗וֹ 3:וְהִנֵּ֣ה 4:נֵלֵךְ֮ 5:וּמַה־ 6:נָּבִ֣יא 7:לָאִישׁ֒ 8:כִּ֤י 9:הַלֶּ֙חֶם֙ 10:אָזַ֣ל 11:מִכֵּלֵ֔ינוּ 12:וּתְשׁוּרָ֥ה 13:אֵין־ 14:לְהָבִ֖יא 15:לְאִ֣ישׁ 16:הָאֱלֹהִ֑ים 17:מָ֖ה 18:אִתָּֽנוּ׃
+EN: “If we#0 do#0 go,” Saul replied, “what can we#1 give the#0 man#0? For the#1 bread in our packs is#0 gone, and there is#1 no gift to#0 take to#1 the#2 man#1 of God. What do#1 we#2 have?”
+g 0 = replied
+g 1 = Saul
+g 3 = If
+g 4 = we#0 do go
+g 5 = what
+g 6 = can we give
+g 7 = the#0 man
+g 8 = For
+g 9 = the#1 bread
+g 10 = is#0 gone
+g 11 = in our packs
+g 14 = to#0 take
+g 15 = to#1 the man
+g 16 = of God
+g 17 = What
+g 18 = do#1 we have
+g 12 = and + gift
+g 13 = there is no
+s 2 = BSB omits the addressee in the introductory dialogue phrase.
+
+@ 9:8
+HE: וַיֹּ֤סֶף הַנַּ֙עַר֙ לַעֲנ֣וֹת אֶת־שָׁא֔וּל וַיֹּ֕אמֶר הִנֵּה֙ נִמְצָ֣א בְיָדִ֔י רֶ֖בַע שֶׁ֣קֶל כָּ֑סֶף וְנָֽתַתִּי֙ לְאִ֣ישׁ הָאֱלֹהִ֔ים וְהִגִּ֥יד לָ֖נוּ אֶת־דַּרְכֵּֽנוּ׃
+TOK: 0:וַיֹּ֤סֶף 1:הַנַּ֙עַר֙ 2:לַעֲנ֣וֹת 3:אֶת־ 4:שָׁא֔וּל 5:וַיֹּ֕אמֶר 6:הִנֵּה֙ 7:נִמְצָ֣א 8:בְיָדִ֔י 9:רֶ֖בַע 10:שֶׁ֣קֶל 11:כָּ֑סֶף 12:וְנָֽתַתִּי֙ 13:לְאִ֣ישׁ 14:הָאֱלֹהִ֔ים 15:וְהִגִּ֥יד 16:לָ֖נוּ 17:אֶת־ 18:דַּרְכֵּֽנוּ׃
+EN: The servant answered him again. “Look,” he#0 said, “I#0 have here in my hand a quarter shekel of#0 silver. I#1 will#0 give it to the man of#1 God, and he#1 will#1 tell us our way.”
+g 0 = again
+g 1 = The servant
+g 2 = answered
+g 4 = him
+g 5 = he#0 said
+g 6 = Look
+g 8 = in my hand
+g 9 = a quarter
+g 10 = shekel
+g 11 = of#0 silver
+g 12 = I#1 will give
+g 14 = of#1 God
+g 15 = and he will tell
+g 16 = us
+g 18 = our way
+g 7 = I#0 have // BSB recasts the thing found in the servant's hand as his possession.
+g 13 = to the man
+s 3 17 = The direct-object markers have no separate English wording.
+t here = BSB supplies the present location of the object in the servant's hand.
+t it = BSB supplies the object of give from the silver already named.
+
+@ 9:9
+HE: לְפָנִ֣ים׀ בְּיִשְׂרָאֵ֗ל כֹּֽה־אָמַ֤ר הָאִישׁ֙ בְּלֶכְתּוֹ֙ לִדְר֣וֹשׁ אֱלֹהִ֔ים לְכ֥וּ וְנֵלְכָ֖ה עַד־הָרֹאֶ֑ה כִּ֤י לַנָּבִיא֙ הַיּ֔וֹם יִקָּרֵ֥א לְפָנִ֖ים הָרֹאֶֽה׃
+TOK: 0:לְפָנִ֣ים׀ 1:בְּיִשְׂרָאֵ֗ל 2:כֹּֽה־ 3:אָמַ֤ר 4:הָאִישׁ֙ 5:בְּלֶכְתּוֹ֙ 6:לִדְר֣וֹשׁ 7:אֱלֹהִ֔ים 8:לְכ֥וּ 9:וְנֵלְכָ֖ה 10:עַד־ 11:הָרֹאֶ֑ה 12:כִּ֤י 13:לַנָּבִיא֙ 14:הַיּ֔וֹם 15:יִקָּרֵ֥א 16:לְפָנִ֖ים 17:הָרֹאֶֽה׃
+EN: (Formerly in Israel, a man on his way to#0 inquire of#0 God would say, “Come, let us go to#1 the#0 seer#0.” For the#1 prophet of#1 today was formerly called the#2 seer#1.)
+g 0 = Formerly
+g 1 = in Israel
+g 3 = would say
+g 4 = a man
+g 5 = on his way
+g 6 = to#0 inquire
+g 7 = of#0 God
+g 8 = Come
+g 9 = let us go
+g 10 = to#1
+g 11 = the#0 seer
+g 12 = For
+g 13 = the#1 prophet
+g 14 = of#1 today
+g 17 = the#2 seer
+g 15 = was + called
+g 16 = formerly
+s 2 = BSB leaves the manner thus implicit in the introduction to speech.
+
+@ 9:10
+HE: וַיֹּ֨אמֶר שָׁא֧וּל לְנַעֲר֛וֹ ט֥וֹב דְּבָרְךָ֖ לְכָ֣ה׀ נֵלֵ֑כָה וַיֵּֽלְכוּ֙ אֶל־הָעִ֔יר אֲשֶׁר־שָׁ֖ם אִ֥ישׁ הָאֱלֹהִֽים׃
+TOK: 0:וַיֹּ֨אמֶר 1:שָׁא֧וּל 2:לְנַעֲר֛וֹ 3:ט֥וֹב 4:דְּבָרְךָ֖ 5:לְכָ֣ה׀ 6:נֵלֵ֑כָה 7:וַיֵּֽלְכוּ֙ 8:אֶל־ 9:הָעִ֔יר 10:אֲשֶׁר־ 11:שָׁ֖ם 12:אִ֥ישׁ 13:הָאֱלֹהִֽים׃
+EN: “Good,” said Saul to his servant. “Come, let us go.” So they set out for the#0 city where the#1 man of God was.
+g 0 = said
+g 1 = Saul
+g 2 = to his servant
+g 3 = Good
+g 5 = Come
+g 6 = let us go
+g 7 = So they set out
+g 8 = for
+g 9 = the#0 city
+g 12 = the#1 man
+g 13 = of God
+g 10 11 = where
+s 4 = BSB gives Good as a reply without restating your word.
+t was = BSB supplies the copula in the second clause.
+
+@ 9:11
+HE: הֵ֗מָּה עֹלִים֙ בְּמַעֲלֵ֣ה הָעִ֔יר וְהֵ֙מָּה֙ מָצְא֣וּ נְעָר֔וֹת יֹצְא֖וֹת לִשְׁאֹ֣ב מָ֑יִם וַיֹּאמְר֣וּ לָהֶ֔ן הֲיֵ֥שׁ בָּזֶ֖ה הָרֹאֶֽה׃
+TOK: 0:הֵ֗מָּה 1:עֹלִים֙ 2:בְּמַעֲלֵ֣ה 3:הָעִ֔יר 4:וְהֵ֙מָּה֙ 5:מָצְא֣וּ 6:נְעָר֔וֹת 7:יֹצְא֖וֹת 8:לִשְׁאֹ֣ב 9:מָ֑יִם 10:וַיֹּאמְר֣וּ 11:לָהֶ֔ן 12:הֲיֵ֥שׁ 13:בָּזֶ֖ה 14:הָרֹאֶֽה׃
+EN: And as they#0 were climbing the#0 hill to#0 the#1 city, they#1 met some young women coming out to#1 draw water and asked, “Is the#2 seer here?”
+g 1 = were climbing
+g 2 = the#0 hill
+g 3 = to#0 the city
+g 5 = met
+g 6 = some young women
+g 7 = coming out
+g 8 = to#1 draw
+g 9 = water
+g 10 = and asked
+g 12 = Is
+g 0 = they#0
+g 4 = And + they#1
+g 13 = here
+g 14 = the#2 seer
+s 11 = BSB leaves the recipients of the question implicit.
+t as = BSB supplies the subordinating connector for the climbing clause.
+
+@ 9:12
+HE: וַתַּעֲנֶ֧ינָה אוֹתָ֛ם וַתֹּאמַ֥רְנָה יֵּ֖שׁ הִנֵּ֣ה לְפָנֶ֑יךָ מַהֵ֣ר׀ עַתָּ֗ה כִּ֤י הַיּוֹם֙ בָּ֣א לָעִ֔יר כִּ֣י זֶ֧בַח הַיּ֛וֹם לָעָ֖ם בַּבָּמָֽה׃
+TOK: 0:וַתַּעֲנֶ֧ינָה 1:אוֹתָ֛ם 2:וַתֹּאמַ֥רְנָה 3:יֵּ֖שׁ 4:הִנֵּ֣ה 5:לְפָנֶ֑יךָ 6:מַהֵ֣ר׀ 7:עַתָּ֗ה 8:כִּ֤י 9:הַיּוֹם֙ 10:בָּ֣א 11:לָעִ֔יר 12:כִּ֣י 13:זֶ֧בַח 14:הַיּ֛וֹם 15:לָעָ֖ם 16:בַּבָּמָֽה׃
+EN: “Yes, he#0 is ahead of you,” they answered. “Hurry now, for today he#1 has come to the#0 city because the#1 people have a sacrifice on the#2 high place.
+g 0 = they answered
+g 3 = he#0 is
+g 4 = Yes
+g 5 = ahead of you
+g 6 = Hurry
+g 7 = now
+g 8 = for
+g 9 = today
+g 10 = he#1 has come
+g 11 = to the city
+g 12 = because
+g 13 = a sacrifice
+g 15 = the#1 people have
+g 16 = on the high place
+s 1 = BSB leaves the recipients implicit in the dialogue.
+s 2 = BSB states the two introductory speech verbs once as answered.
+s 14 = BSB states today at its first occurrence while leaving its repetition before the sacrifice implicit.
+
+@ 9:13
+HE: כְּבֹאֲכֶ֣ם הָעִ֣יר כֵּ֣ן תִּמְצְא֣וּן אֹת֡וֹ בְּטֶרֶם֩ יַעֲלֶ֨ה הַבָּמָ֜תָה לֶאֱכֹ֗ל כִּ֠י לֹֽא־יֹאכַ֤ל הָעָם֙ עַד־בֹּא֔וֹ כִּ֥י הוּא֙ יְבָרֵ֣ךְ הַזֶּ֔בַח אַחֲרֵי־כֵ֖ן יֹאכְל֣וּ הַקְּרֻאִ֑ים וְעַתָּ֣ה עֲל֔וּ כִּֽי־אֹת֥וֹ כְהַיּ֖וֹם תִּמְצְא֥וּן אֹתֽוֹ׃
+TOK: 0:כְּבֹאֲכֶ֣ם 1:הָעִ֣יר 2:כֵּ֣ן 3:תִּמְצְא֣וּן 4:אֹת֡וֹ 5:בְּטֶרֶם֩ 6:יַעֲלֶ֨ה 7:הַבָּמָ֜תָה 8:לֶאֱכֹ֗ל 9:כִּ֠י 10:לֹֽא־ 11:יֹאכַ֤ל 12:הָעָם֙ 13:עַד־ 14:בֹּא֔וֹ 15:כִּ֥י 16:הוּא֙ 17:יְבָרֵ֣ךְ 18:הַזֶּ֔בַח 19:אַחֲרֵי־ 20:כֵ֖ן 21:יֹאכְל֣וּ 22:הַקְּרֻאִ֑ים 23:וְעַתָּ֣ה 24:עֲל֔וּ 25:כִּֽי־ 26:אֹת֥וֹ 27:כְהַיּ֖וֹם 28:תִּמְצְא֥וּן 29:אֹתֽוֹ׃
+EN: As soon as you#0 enter the#0 city, you#1 will#0 find#0 him#0 before he#0 goes up#0 to#0 the#1 high place to#1 eat#0. The people will#1 not eat#1 until he#1 comes, because he#2 must bless the#2 sacrifice; after that, the#3 guests will#2 eat#2. Go up#1 at once; you#2 will#3 find#1 him#1.”
+g 0 = As soon as you enter
+g 1 = the#0 city
+g 2 3 = you#1 will find
+g 4 = him#0
+g 5 = before
+g 6 = he#0 goes up
+g 7 = to#0 the high place
+g 8 = to#1 eat
+g 12 = The people
+g 13 = until
+g 14 = he#1 comes
+g 15 = because
+g 16 = he#2
+g 17 = must bless
+g 18 = the#2 sacrifice
+g 21 = will#2 eat
+g 22 = the#3 guests
+g 24 = Go up
+g 28 = you#2 will find
+g 10 = not
+g 11 = will#1 + eat#1
+g 19 = after
+g 20 = that
+g 23 = at once
+g 26 = him#1
+s 9 25 = BSB uses punctuation to connect the clauses without separate renderings of the particles.
+s 27 = BSB leaves the second time expression implicit after the immediate command.
+s 29 = The second occurrence of the object marker with suffix repeats him.
+
+@ 9:14
+HE: וַֽיַּעֲל֖וּ הָעִ֑יר הֵ֗מָּה בָּאִים֙ בְּת֣וֹךְ הָעִ֔יר וְהִנֵּ֤ה שְׁמוּאֵל֙ יֹצֵ֣א לִקְרָאתָ֔ם לַעֲל֖וֹת הַבָּמָֽה׃
+TOK: 0:וַֽיַּעֲל֖וּ 1:הָעִ֑יר 2:הֵ֗מָּה 3:בָּאִים֙ 4:בְּת֣וֹךְ 5:הָעִ֔יר 6:וְהִנֵּ֤ה 7:שְׁמוּאֵל֙ 8:יֹצֵ֣א 9:לִקְרָאתָ֔ם 10:לַעֲל֖וֹת 11:הַבָּמָֽה׃
+EN: So Saul and#0 his#0 servant went up#0 toward#0 the#0 city, and#1 as they were entering it, there was Samuel coming toward#1 them on his#1 way up#1 to the#1 high place.
+g 5 = it
+g 7 = Samuel
+g 8 = coming
+g 9 = toward#1 them
+g 0 = So + went up + toward#0
+g 1 = the#0 city
+g 2 = they
+g 3 = as + were entering
+g 6 = and#1 + there
+g 10 = on his way up + to
+g 11 = the#1 high place
+s 4 = BSB expresses the city's interior through entering it.
+t Saul and his servant = BSB names the two people from context.
+t was = BSB supplies the existential verb introducing Samuel.
+
+@ 9:15
+HE: וַֽיהוָ֔ה גָּלָ֖ה אֶת־אֹ֣זֶן שְׁמוּאֵ֑ל י֣וֹם אֶחָ֔ד לִפְנֵ֥י בֽוֹא־שָׁא֖וּל לֵאמֹֽר׃
+TOK: 0:וַֽיהוָ֔ה 1:גָּלָ֖ה 2:אֶת־ 3:אֹ֣זֶן 4:שְׁמוּאֵ֑ל 5:י֣וֹם 6:אֶחָ֔ד 7:לִפְנֵ֥י 8:בֽוֹא־ 9:שָׁא֖וּל 10:לֵאמֹֽר׃
+EN: Now on the#0 day before Saul’s arrival, the#1 LORD had revealed to Samuel,
+g 7 = before
+g 8 = arrival
+g 9 = Saul’s
+g 0 = Now + the#1 LORD
+g 1 = had revealed to
+g 4 = Samuel
+g 5 = on the day
+s 2 = The direct-object marker has no separate English wording.
+s 3 = The ear is implicit in the Hebrew idiom for revealing something to a person.
+s 6 = BSB expresses the day before the event without a separate one.
+s 10 = BSB introduces the speech directly after had revealed.
+
+@ 9:16
+HE: כָּעֵ֣ת׀ מָחָ֡ר אֶשְׁלַח֩ אֵלֶ֨יךָ אִ֜ישׁ מֵאֶ֣רֶץ בִּנְיָמִ֗ן וּמְשַׁחְתּ֤וֹ לְנָגִיד֙ עַל־עַמִּ֣י יִשְׂרָאֵ֔ל וְהוֹשִׁ֥יעַ אֶת־עַמִּ֖י מִיַּ֣ד פְּלִשְׁתִּ֑ים כִּ֤י רָאִ֙יתִי֙ אֶת־עַמִּ֔י כִּ֛י בָּ֥אָה צַעֲקָת֖וֹ אֵלָֽי׃
+TOK: 0:כָּעֵ֣ת׀ 1:מָחָ֡ר 2:אֶשְׁלַח֩ 3:אֵלֶ֨יךָ 4:אִ֜ישׁ 5:מֵאֶ֣רֶץ 6:בִּנְיָמִ֗ן 7:וּמְשַׁחְתּ֤וֹ 8:לְנָגִיד֙ 9:עַל־ 10:עַמִּ֣י 11:יִשְׂרָאֵ֔ל 12:וְהוֹשִׁ֥יעַ 13:אֶת־ 14:עַמִּ֖י 15:מִיַּ֣ד 16:פְּלִשְׁתִּ֑ים 17:כִּ֤י 18:רָאִ֙יתִי֙ 19:אֶת־ 20:עַמִּ֔י 21:כִּ֛י 22:בָּ֥אָה 23:צַעֲקָת֖וֹ 24:אֵלָֽי׃
+EN: “At this time tomorrow I#0 will#0 send you#0 a man from#0 the#0 land of#0 Benjamin, and you#1 are to#0 anoint him leader over My#0 people#0 Israel; he will#1 save them from#1 the#1 hand of#1 the#2 Philistines. For I#1 have looked upon My#1 people#1, because their cry has come to#1 Me.”
+g 0 = At this time
+g 1 = tomorrow
+g 2 = I#0 will send
+g 3 = you#0
+g 4 = a man
+g 5 = from#0 the land
+g 6 = of#0 Benjamin
+g 7 = and you are to anoint him
+g 9 = over
+g 10 = My#0 people
+g 11 = Israel
+g 12 = he will save
+g 14 = them
+g 15 = from#1 the hand
+g 16 = of#1 the Philistines
+g 17 = For
+g 18 = I#1 have looked upon
+g 20 = My#1 people
+g 21 = because
+g 22 = has come
+g 23 = their cry
+g 24 = to#1 Me
+g 8 = leader
+s 13 19 = The direct-object markers have no separate English wording.
+
+@ 9:17
+HE: וּשְׁמוּאֵ֖ל רָאָ֣ה אֶת־שָׁא֑וּל וַיהוָ֣ה עָנָ֔הוּ הִנֵּ֤ה הָאִישׁ֙ אֲשֶׁ֣ר אָמַ֣רְתִּי אֵלֶ֔יךָ זֶ֖ה יַעְצֹ֥ר בְּעַמִּֽי׃
+TOK: 0:וּשְׁמוּאֵ֖ל 1:רָאָ֣ה 2:אֶת־ 3:שָׁא֑וּל 4:וַיהוָ֣ה 5:עָנָ֔הוּ 6:הִנֵּ֤ה 7:הָאִישׁ֙ 8:אֲשֶׁ֣ר 9:אָמַ֣רְתִּי 10:אֵלֶ֔יךָ 11:זֶ֖ה 12:יַעְצֹ֥ר 13:בְּעַמִּֽי׃
+EN: When Samuel saw Saul, the#0 LORD told him, “Here is the#1 man of whom I spoke; he shall rule over My people.”
+g 0 = When Samuel
+g 1 = saw
+g 3 = Saul
+g 4 = the#0 LORD
+g 5 = told him
+g 6 = Here
+g 7 = the#1 man
+g 11 = he
+g 12 = shall rule
+g 13 = over My people
+g 8 = whom
+g 9 = of + I spoke
+s 2 = The direct-object marker has no separate English wording.
+s 10 = BSB leaves the person spoken to implicit.
+t is = BSB supplies the copula of the presentation.
+
+@ 9:18
+HE: וַיִּגַּ֥שׁ שָׁא֛וּל אֶת־שְׁמוּאֵ֖ל בְּת֣וֹךְ הַשָּׁ֑עַר וַיֹּ֙אמֶר֙ הַגִּֽידָה־נָּ֣א לִ֔י אֵי־זֶ֖ה בֵּ֥ית הָרֹאֶֽה׃
+TOK: 0:וַיִּגַּ֥שׁ 1:שָׁא֛וּל 2:אֶת־ 3:שְׁמוּאֵ֖ל 4:בְּת֣וֹךְ 5:הַשָּׁ֑עַר 6:וַיֹּ֙אמֶר֙ 7:הַגִּֽידָה־ 8:נָּ֣א 9:לִ֔י 10:אֵי־ 11:זֶ֖ה 12:בֵּ֥ית 13:הָרֹאֶֽה׃
+EN: Saul approached Samuel in the#0 gateway and asked, “Would you please tell me where the#1 seer’s house is?”
+g 0 = approached
+g 1 = Saul
+g 3 = Samuel
+g 4 = in
+g 5 = the#0 gateway
+g 6 = and asked
+g 9 = me
+g 12 = house
+g 13 = the#1 seer’s
+g 7 = Would you + tell
+g 8 = please
+g 10 11 = where
+s 2 = The direct-object marker has no separate English wording.
+t is = BSB supplies the copula in the location question.
+
+@ 9:19
+HE: וַיַּ֨עַן שְׁמוּאֵ֜ל אֶת־שָׁא֗וּל וַיֹּ֙אמֶר֙ אָנֹכִ֣י הָרֹאֶ֔ה עֲלֵ֤ה לְפָנַי֙ הַבָּמָ֔ה וַאֲכַלְתֶּ֥ם עִמִּ֖י הַיּ֑וֹם וְשִׁלַּחְתִּ֣יךָ בַבֹּ֔קֶר וְכֹ֛ל אֲשֶׁ֥ר בִּֽלְבָבְךָ֖ אַגִּ֥יד לָֽךְ׃
+TOK: 0:וַיַּ֨עַן 1:שְׁמוּאֵ֜ל 2:אֶת־ 3:שָׁא֗וּל 4:וַיֹּ֙אמֶר֙ 5:אָנֹכִ֣י 6:הָרֹאֶ֔ה 7:עֲלֵ֤ה 8:לְפָנַי֙ 9:הַבָּמָ֔ה 10:וַאֲכַלְתֶּ֥ם 11:עִמִּ֖י 12:הַיּ֑וֹם 13:וְשִׁלַּחְתִּ֣יךָ 14:בַבֹּ֔קֶר 15:וְכֹ֛ל 16:אֲשֶׁ֥ר 17:בִּֽלְבָבְךָ֖ 18:אַגִּ֥יד 19:לָֽךְ׃
+EN: “I#0 am the#0 seer,” Samuel replied. “Go up before me#0 to the#1 high place, for you#0 shall eat with me#1 today. And when I#1 send you#1 off in#0 the#2 morning, I#2 will tell you#2 all that is in#1 your heart.
+g 0 = replied
+g 1 = Samuel
+g 5 = I#0
+g 6 = the#0 seer
+g 8 = before me
+g 10 = for you shall eat
+g 11 = with me
+g 12 = today
+g 13 = And when I send you off
+g 14 = in#0 the morning
+g 15 = all
+g 17 = in#1 your heart
+g 18 = I#2 will tell
+g 19 = you#2
+g 7 = Go up + to
+g 9 = the#1 high place
+g 16 = that
+s 2 = The direct-object marker has no separate English wording.
+s 3 = BSB leaves the addressee implicit in Samuel's reply.
+s 4 = BSB states the two speech verbs once as replied.
+t am = BSB supplies the copula before seer.
+t is = BSB supplies the copula in the final relative clause.
+
+@ 9:20
+HE: וְלָאֲתֹנ֞וֹת הָאֹבְד֣וֹת לְךָ֗ הַיּוֹם֙ שְׁלֹ֣שֶׁת הַיָּמִ֔ים אַל־תָּ֧שֶׂם אֶֽת־לִבְּךָ֛ לָהֶ֖ם כִּ֣י נִמְצָ֑אוּ וּלְמִי֙ כָּל־חֶמְדַּ֣ת יִשְׂרָאֵ֔ל הֲל֣וֹא לְךָ֔ וּלְכֹ֖ל בֵּ֥ית אָבִֽיךָ׃
+TOK: 0:וְלָאֲתֹנ֞וֹת 1:הָאֹבְד֣וֹת 2:לְךָ֗ 3:הַיּוֹם֙ 4:שְׁלֹ֣שֶׁת 5:הַיָּמִ֔ים 6:אַל־ 7:תָּ֧שֶׂם 8:אֶֽת־ 9:לִבְּךָ֛ 10:לָהֶ֖ם 11:כִּ֣י 12:נִמְצָ֑אוּ 13:וּלְמִי֙ 14:כָּל־ 15:חֶמְדַּ֣ת 16:יִשְׂרָאֵ֔ל 17:הֲל֣וֹא 18:לְךָ֔ 19:וּלְכֹ֖ל 20:בֵּ֥ית 21:אָבִֽיךָ׃
+EN: As for#0 the#0 donkeys you#0 lost three days ago, do not#0 worry about them, for#1 they have been found. And upon#0 whom is all#0 the#1 desire of Israel, if not#1 upon#1 you#1 and all#1 your father’s house?”
+g 0 = As for the donkeys
+g 4 = three
+g 6 = do not
+g 10 = about them
+g 11 = for#1
+g 12 = they have been found
+g 13 = And upon whom
+g 14 = all#0
+g 15 = the#1 desire
+g 16 = of Israel
+g 17 = if not
+g 18 = upon#1 you
+g 19 = and all
+g 20 = house
+g 21 = your father’s
+g 1 = lost
+g 2 = you#0 // BSB casts the affected person as the subject of lost.
+g 3 = ago
+g 5 = days
+g 7 9 = worry // The Hebrew idiom is to set one's heart on something.
+s 8 = The direct-object marker has no separate English wording.
+t is = BSB supplies the copula in the question about Israel.
+
+@ 9:21
+HE: וַיַּ֨עַן שָׁא֜וּל וַיֹּ֗אמֶר הֲל֨וֹא בֶן־יְמִינִ֤י אָנֹ֙כִי֙ מִקַּטַנֵּי֙ שִׁבְטֵ֣י יִשְׂרָאֵ֔ל וּמִשְׁפַּחְתִּי֙ הַצְּעִרָ֔ה מִכָּֽל־מִשְׁפְּח֖וֹת שִׁבְטֵ֣י בִנְיָמִ֑ן וְלָ֙מָּה֙ דִּבַּ֣רְתָּ אֵלַ֔י כַּדָּבָ֖ר הַזֶּֽה׃
+TOK: 0:וַיַּ֨עַן 1:שָׁא֜וּל 2:וַיֹּ֗אמֶר 3:הֲל֨וֹא 4:בֶן־ 5:יְמִינִ֤י 6:אָנֹ֙כִי֙ 7:מִקַּטַנֵּי֙ 8:שִׁבְטֵ֣י 9:יִשְׂרָאֵ֔ל 10:וּמִשְׁפַּחְתִּי֙ 11:הַצְּעִרָ֔ה 12:מִכָּֽל־ 13:מִשְׁפְּח֖וֹת 14:שִׁבְטֵ֣י 15:בִנְיָמִ֑ן 16:וְלָ֙מָּה֙ 17:דִּבַּ֣רְתָּ 18:אֵלַ֔י 19:כַּדָּבָ֖ר 20:הַזֶּֽה׃
+EN: Saul replied, “Am I not#0 a#0 Benjamite from the#0 smallest tribe of#0 Israel, and is not#1 my clan the#1 least of#1 all the#2 clans of#2 Benjamin? So why would you say such a#1 thing to me?”
+g 0 = replied
+g 1 = Saul
+g 4 5 = a#0 Benjamite
+g 6 = I
+g 7 = from the smallest
+g 8 = tribe
+g 9 = of#0 Israel
+g 11 = the#1 least
+g 12 = of#1 all
+g 13 = the#2 clans
+g 15 = of#2 Benjamin
+g 16 = So why
+g 17 = would you say
+g 18 = to me
+g 3 = not#0 + not#1
+g 10 = and + my clan
+g 19 = a#1 thing
+g 20 = such
+s 2 = BSB states the two speech verbs once in replied.
+s 14 = BSB leaves the repeated tribe designation implicit before Benjamin.
+t Am = BSB supplies the copula in the first question.
+t is = BSB supplies the copula in the second question.
+
+@ 9:22
+HE: וַיִּקַּ֤ח שְׁמוּאֵל֙ אֶת־שָׁא֣וּל וְאֶֽת־נַעֲר֔וֹ וַיְבִיאֵ֖ם לִשְׁכָּ֑תָה וַיִּתֵּ֨ן לָהֶ֤ם מָקוֹם֙ בְּרֹ֣אשׁ הַקְּרוּאִ֔ים וְהֵ֖מָּה כִּשְׁלֹשִׁ֥ים אִֽישׁ׃
+TOK: 0:וַיִּקַּ֤ח 1:שְׁמוּאֵל֙ 2:אֶת־ 3:שָׁא֣וּל 4:וְאֶֽת־ 5:נַעֲר֔וֹ 6:וַיְבִיאֵ֖ם 7:לִשְׁכָּ֑תָה 8:וַיִּתֵּ֨ן 9:לָהֶ֤ם 10:מָקוֹם֙ 11:בְּרֹ֣אשׁ 12:הַקְּרוּאִ֔ים 13:וְהֵ֖מָּה 14:כִּשְׁלֹשִׁ֥ים 15:אִֽישׁ׃
+EN: Then Samuel took Saul and#0 his servant, brought them#0 into the#0 hall, and#1 seated them#1 in#0 the#1 place of honor among those who were invited—about thirty in#1 all.
+g 0 = Then + took
+g 1 = Samuel
+g 3 = Saul
+g 4 = and#0
+g 5 = his servant
+g 6 = brought them
+g 7 = into the hall
+g 8 = and#1 seated
+g 9 = them#1
+g 10 = in#0 the place
+g 11 = of honor
+g 12 = among those who were invited
+g 14 = about thirty
+s 2 = The direct-object marker has no separate English wording.
+s 13 = BSB leaves the subject pronoun implicit in the final count.
+s 15 = BSB gives the number without repeating the people as a counting unit.
+t in#1 all = BSB supplies an expression of the total count.
+
+@ 9:23
+HE: וַיֹּ֤אמֶר שְׁמוּאֵל֙ לַטַּבָּ֔ח תְּנָה֙ אֶת־הַמָּנָ֔ה אֲשֶׁ֥ר נָתַ֖תִּי לָ֑ךְ אֲשֶׁר֙ אָמַ֣רְתִּי אֵלֶ֔יךָ שִׂ֥ים אֹתָ֖הּ עִמָּֽךְ׃
+TOK: 0:וַיֹּ֤אמֶר 1:שְׁמוּאֵל֙ 2:לַטַּבָּ֔ח 3:תְּנָה֙ 4:אֶת־ 5:הַמָּנָ֔ה 6:אֲשֶׁ֥ר 7:נָתַ֖תִּי 8:לָ֑ךְ 9:אֲשֶׁר֙ 10:אָמַ֣רְתִּי 11:אֵלֶ֔יךָ 12:שִׂ֥ים 13:אֹתָ֖הּ 14:עִמָּֽךְ׃
+EN: And Samuel said to#0 the#0 cook, “Bring the#1 portion I gave you#0 and told you#1 to#1 set aside.”
+g 0 = And + said
+g 1 = Samuel
+g 2 = to#0 the cook
+g 3 = Bring
+g 5 = the#1 portion
+g 7 = I gave
+g 8 = you#0
+g 14 = aside
+g 10 = told
+g 11 = you#1
+g 12 = to#1 set
+s 4 = The direct-object marker has no separate English wording.
+s 6 9 = BSB omits the relative words in the paired clauses.
+s 13 = BSB leaves the prior portion implicit as the object of set aside.
+t and = BSB supplies the connective joining the two relative clauses.
+
+@ 9:24
+HE: וַיָּ֣רֶם הַ֠טַּבָּח אֶת־הַשּׁ֨וֹק וְהֶעָלֶ֜יהָ וַיָּ֣שֶׂם׀ לִפְנֵ֣י שָׁא֗וּל וַיֹּ֙אמֶר֙ הִנֵּ֤ה הַנִּשְׁאָר֙ שִׂים־לְפָנֶ֣יךָ אֱכֹ֔ל כִּ֧י לַמּוֹעֵ֛ד שָֽׁמוּר־לְךָ֥ לֵאמֹ֖ר הָעָ֣ם׀ קָרָ֑אתִי וַיֹּ֧אכַל שָׁא֛וּל עִם־שְׁמוּאֵ֖ל בַּיּ֥וֹם הַהֽוּא׃
+TOK: 0:וַיָּ֣רֶם 1:הַ֠טַּבָּח 2:אֶת־ 3:הַשּׁ֨וֹק 4:וְהֶעָלֶ֜יהָ 5:וַיָּ֣שֶׂם׀ 6:לִפְנֵ֣י 7:שָׁא֗וּל 8:וַיֹּ֙אמֶר֙ 9:הִנֵּ֤ה 10:הַנִּשְׁאָר֙ 11:שִׂים־ 12:לְפָנֶ֣יךָ 13:אֱכֹ֔ל 14:כִּ֧י 15:לַמּוֹעֵ֛ד 16:שָֽׁמוּר־ 17:לְךָ֥ 18:לֵאמֹ֖ר 19:הָעָ֣ם׀ 20:קָרָ֑אתִי 21:וַיֹּ֧אכַל 22:שָׁא֛וּל 23:עִם־ 24:שְׁמוּאֵ֖ל 25:בַּיּ֥וֹם 26:הַהֽוּא׃
+EN: So#0 the#0 cook picked up the#1 leg and#0 what#0 was#0 attached to it#0 and#1 set#0 it#1 before Saul#0. Then Samuel#0 said#0, “Here is what#1 was#1 kept#0 back. It was#2 set#1 apart for#0 you#0. Eat, for#1 it#2 has been kept#1 for#2 you#1 for#3 this occasion, from the#2 time I#0 said#1, ‘I#1 have invited the#3 people.’” So#1 Saul#1 dined with Samuel#1 that day.
+g 0 = So#0 + picked up
+g 1 = the#0 cook
+g 3 = the#1 leg
+g 4 = and#0 what was attached to it
+g 5 = and#1 set
+g 6 = before
+g 7 = Saul#0
+g 10 = what#1 was kept back
+g 11 = was#2 set apart
+g 12 = for#0 you
+g 13 = Eat
+g 14 = for#1
+g 15 = for#3 this occasion
+g 16 = it#2 has been kept
+g 17 = for#2 you
+g 19 = the#3 people
+g 20 = I#1 have invited
+g 21 = So#1 + dined
+g 22 = Saul#1
+g 23 = with
+g 24 = Samuel#1
+g 25 = day
+g 26 = that
+g 8 = Then + said#0
+g 9 = Here
+g 18 = I#0 said
+s 2 = The direct-object marker has no separate English wording.
+t it#1 = BSB supplies the object of set from the preceding phrase.
+t Samuel#0 = BSB names the subject of said from context.
+t is = BSB supplies the presentational copula.
+t It = BSB supplies the subject of the recast passive clause.
+t from the time = BSB supplies a temporal frame for the quotation.
+
+@ 9:25
+HE: וַיֵּרְד֥וּ מֵהַבָּמָ֖ה הָעִ֑יר וַיְדַבֵּ֥ר עִם־שָׁא֖וּל עַל־הַגָּֽג׃
+TOK: 0:וַיֵּרְד֥וּ 1:מֵהַבָּמָ֖ה 2:הָעִ֑יר 3:וַיְדַבֵּ֥ר 4:עִם־ 5:שָׁא֖וּל 6:עַל־ 7:הַגָּֽג׃
+EN: And after they had come down from the#0 high place into the#1 city, Samuel spoke with Saul on the#2 roof of his house.
+g 1 = from the high place
+g 4 = with
+g 5 = Saul
+g 6 = on
+g 0 = And after they had come down + into
+g 2 = the#1 city
+g 3 = spoke
+g 7 = the#2 roof
+t Samuel = BSB names the subject of spoke from context.
+t of his house = BSB supplies the building to which the roof belongs.
+
+@ 9:26
+HE: וַיַּשְׁכִּ֗מוּ וַיְהִ֞י כַּעֲל֤וֹת הַשַּׁ֙חַר֙ וַיִּקְרָ֨א שְׁמוּאֵ֤ל אֶל־שָׁאוּל֙ הגג לֵאמֹ֔ר ק֖וּמָה וַאֲשַׁלְּחֶ֑ךָּ וַיָּ֣קָם שָׁא֗וּל וַיֵּצְא֧וּ שְׁנֵיהֶ֛ם ה֥וּא וּשְׁמוּאֵ֖ל הַחֽוּצָה׃
+TOK: 0:וַיַּשְׁכִּ֗מוּ 1:וַיְהִ֞י 2:כַּעֲל֤וֹת 3:הַשַּׁ֙חַר֙ 4:וַיִּקְרָ֨א 5:שְׁמוּאֵ֤ל 6:אֶל־ 7:שָׁאוּל֙ 8:הגג 9:לֵאמֹ֔ר 10:ק֖וּמָה 11:וַאֲשַׁלְּחֶ֑ךָּ 12:וַיָּ֣קָם 13:שָׁא֗וּל 14:וַיֵּצְא֧וּ 15:שְׁנֵיהֶ֛ם 16:ה֥וּא 17:וּשְׁמוּאֵ֖ל 18:הַחֽוּצָה׃
+EN: They got up early in the#0 morning, and#0 just before dawn Samuel#0 called to Saul#0 on#0 the#1 roof, “Get ready, and#1 I will send you on#1 your way!” So Saul#1 arose, and#2 both he and#3 Samuel#1 went outside together.
+g 0 = They got up early in the morning
+g 3 = dawn
+g 4 = called
+g 5 = Samuel#0
+g 6 = to
+g 7 = Saul#0
+g 10 = Get ready
+g 11 = and#1 I will send you on your way
+g 16 = he
+g 17 = and#3 Samuel
+g 1 = and#0
+g 2 = just before
+g 8 = on#0 the roof // Written הגג, read הַגָּגָה with the directional ending; BSB presents the roof as the location.
+g 12 = So + arose
+g 13 = Saul#1
+g 14 = and#2 + went
+g 15 = both + together
+g 18 = outside
+s 9 = BSB introduces the quoted command with called.
+
+@ 9:27
+HE: הֵ֗מָּה יֽוֹרְדִים֙ בִּקְצֵ֣ה הָעִ֔יר וּשְׁמוּאֵ֞ל אָמַ֣ר אֶל־שָׁא֗וּל אֱמֹ֥ר לַנַּ֛עַר וְיַעֲבֹ֥ר לְפָנֵ֖ינוּ וַֽיַּעֲבֹ֑ר וְאַתָּה֙ עֲמֹ֣ד כַּיּ֔וֹם וְאַשְׁמִיעֲךָ֖ אֶת־דְּבַ֥ר אֱלֹהִֽים׃
+TOK: 0:הֵ֗מָּה 1:יֽוֹרְדִים֙ 2:בִּקְצֵ֣ה 3:הָעִ֔יר 4:וּשְׁמוּאֵ֞ל 5:אָמַ֣ר 6:אֶל־ 7:שָׁא֗וּל 8:אֱמֹ֥ר 9:לַנַּ֛עַר 10:וְיַעֲבֹ֥ר 11:לְפָנֵ֖ינוּ 12:וַֽיַּעֲבֹ֑ר 13:וְאַתָּה֙ 14:עֲמֹ֣ד 15:כַּיּ֔וֹם 16:וְאַשְׁמִיעֲךָ֖ 17:אֶת־ 18:דְּבַ֥ר 19:אֱלֹהִֽים׃
+EN: As they were going down to#0 the#0 edge of#0 the#1 city, Samuel said to#1 Saul, “Tell the#2 servant#0 to#2 go on#0 ahead of#1 us, but you#0 stay for a while, and I will reveal to#3 you#1 the#3 word of#2 God.” So the#4 servant#1 went on#1.
+g 1 = were going down
+g 2 = to#0 the edge
+g 3 = of#0 the city
+g 4 = Samuel
+g 5 = said
+g 6 = to#1
+g 7 = Saul
+g 8 = Tell
+g 9 = the#2 servant
+g 10 = to#2 go on
+g 11 = ahead of us
+g 12 = So + went on
+g 13 = but you
+g 14 = stay
+g 15 = for a while
+g 16 = and I will reveal to you
+g 18 = the#3 word
+g 19 = of#2 God
+g 0 = they
+s 17 = The direct-object marker has no separate English wording.
+t As = BSB supplies a time connector before the progressive clause.
+t the#4 servant = BSB names the subject of went on from the previous command.

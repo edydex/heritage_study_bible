@@ -1,0 +1,493 @@
+# Old Testament BSB review: 1 Samuel 13
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 13:1
+HE: בֶּן־שָׁנָ֖ה שָׁא֣וּל בְּמָלְכ֑וֹ וּשְׁתֵּ֣י שָׁנִ֔ים מָלַ֖ךְ עַל־יִשְׂרָאֵֽל׃
+TOK: 0:בֶּן־ 1:שָׁנָ֖ה 2:שָׁא֣וּל 3:בְּמָלְכ֑וֹ 4:וּשְׁתֵּ֣י 5:שָׁנִ֔ים 6:מָלַ֖ךְ 7:עַל־ 8:יִשְׂרָאֵֽל׃
+EN: Saul was thirty years#0 old when he#0 became king, and he#1 reigned over Israel forty-two years#1.
+g 2 = Saul
+g 3 = when he became king
+g 5 = years#1
+g 7 = over
+g 8 = Israel
+g 4 = and + two
+g 6 = he#1 reigned
+s 0 1 = BSB prints a different age from late Greek manuscripts at 1sam-13-1.
+t was thirty years old = BSB's complete age phrase follows late Greek manuscripts at 1sam-13-1.
+t forty = BSB adds forty to the Hebrew two in the reign total, with a footnote giving the installed count of two.
+
+@ 13:2
+HE: וַיִּבְחַר־ל֨וֹ שָׁא֜וּל שְׁלֹ֣שֶׁת אֲלָפִים֮ מִיִּשְׂרָאֵל֒ וַיִּהְי֨וּ עִם־שָׁא֜וּל אַלְפַּ֗יִם בְּמִכְמָשׂ֙ וּבְהַ֣ר בֵּֽית־אֵ֔ל וְאֶ֗לֶף הָיוּ֙ עִם־י֣וֹנָתָ֔ן בְּגִבְעַ֖ת בִּנְיָמִ֑ין וְיֶ֣תֶר הָעָ֔ם שִׁלַּ֖ח אִ֥ישׁ לְאֹהָלָֽיו׃
+TOK: 0:וַיִּבְחַר־ 1:ל֨וֹ 2:שָׁא֜וּל 3:שְׁלֹ֣שֶׁת 4:אֲלָפִים֮ 5:מִיִּשְׂרָאֵל֒ 6:וַיִּהְי֨וּ 7:עִם־ 8:שָׁא֜וּל 9:אַלְפַּ֗יִם 10:בְּמִכְמָשׂ֙ 11:וּבְהַ֣ר 12:בֵּֽית־ 13:אֵ֔ל 14:וְאֶ֗לֶף 15:הָיוּ֙ 16:עִם־ 17:י֣וֹנָתָ֔ן 18:בְּגִבְעַ֖ת 19:בִּנְיָמִ֑ין 20:וְיֶ֣תֶר 21:הָעָ֔ם 22:שִׁלַּ֖ח 23:אִ֥ישׁ 24:לְאֹהָלָֽיו׃
+EN: He chose for himself three thousand#0 men of#0 Israel: Two thousand#1 were#0 with#0 Saul at Michmash and#0 in#0 the#0 hill country of#1 Bethel, and#1 a thousand#2 were#1 with#1 Jonathan in#1 Gibeah of#2 Benjamin. And the#1 rest of#3 the#2 troops he sent away, each to his own home.
+g 0 = chose
+g 1 = for himself
+g 2 = He
+g 5 = of#0 Israel
+g 6 = were#0
+g 7 = with#0
+g 8 = Saul
+g 9 = Two thousand
+g 10 = at Michmash
+g 11 = and#0 in the hill country
+g 12 13 = of#1 Bethel
+g 14 = and#1 a thousand
+g 15 = were#1
+g 16 = with#1
+g 17 = Jonathan
+g 18 = in#1 Gibeah
+g 19 = of#2 Benjamin
+g 20 = And the rest
+g 21 = of#3 the troops
+g 22 = he sent away
+g 23 = each
+g 3 4 = three thousand
+g 24 = to his + home
+t men = BSB supplies the counted unit of the initial group.
+t own = BSB adds emphasis to the possessive suffix on home.
+
+@ 13:3
+HE: וַיַּ֣ךְ יוֹנָתָ֗ן אֵ֣ת נְצִ֤יב פְּלִשְׁתִּים֙ אֲשֶׁ֣ר בְּגֶ֔בַע וַֽיִּשְׁמְע֖וּ פְּלִשְׁתִּ֑ים וְשָׁאוּל֩ תָּקַ֨ע בַּשּׁוֹפָ֤ר בְּכָל־הָאָ֙רֶץ֙ לֵאמֹ֔ר יִשְׁמְע֖וּ הָעִבְרִֽים׃
+TOK: 0:וַיַּ֣ךְ 1:יוֹנָתָ֗ן 2:אֵ֣ת 3:נְצִ֤יב 4:פְּלִשְׁתִּים֙ 5:אֲשֶׁ֣ר 6:בְּגֶ֔בַע 7:וַֽיִּשְׁמְע֖וּ 8:פְּלִשְׁתִּ֑ים 9:וְשָׁאוּל֩ 10:תָּקַ֨ע 11:בַּשּׁוֹפָ֤ר 12:בְּכָל־ 13:הָאָ֙רֶץ֙ 14:לֵאמֹ֔ר 15:יִשְׁמְע֖וּ 16:הָעִבְרִֽים׃
+EN: Then Jonathan attacked the#0 Philistine outpost at Geba, and the#1 Philistines heard about it. So Saul blew the#2 ram’s horn throughout the#3 land, saying, “Let the#4 Hebrews hear!”
+g 0 = Then + attacked
+g 1 = Jonathan
+g 6 = at Geba
+g 7 = and + heard
+g 8 = the#1 Philistines
+g 9 = So Saul
+g 10 = blew
+g 11 = the#2 ram’s horn
+g 12 = throughout
+g 13 = the#3 land
+g 14 = saying
+g 15 = Let + hear
+g 16 = the#4 Hebrews
+g 3 = the#0 + outpost
+g 4 = Philistine
+s 2 = Direct-object marker.
+s 5 = The locative modifier is direct in English rather than a relative clause.
+t about it = BSB supplies the topic of hearing from the preceding attack.
+
+@ 13:4
+HE: וְכָל־יִשְׂרָאֵ֞ל שָׁמְע֣וּ לֵאמֹ֗ר הִכָּ֤ה שָׁאוּל֙ אֶת־נְצִ֣יב פְּלִשְׁתִּ֔ים וְגַם־נִבְאַשׁ יִשְׂרָאֵ֖ל בַּפְּלִשְׁתִּ֑ים וַיִּצָּעֲק֥וּ הָעָ֛ם אַחֲרֵ֥י שָׁא֖וּל הַגִּלְגָּֽל׃
+TOK: 0:וְכָל־ 1:יִשְׂרָאֵ֞ל 2:שָׁמְע֣וּ 3:לֵאמֹ֗ר 4:הִכָּ֤ה 5:שָׁאוּל֙ 6:אֶת־ 7:נְצִ֣יב 8:פְּלִשְׁתִּ֔ים 9:וְגַם־ 10:נִבְאַשׁ 11:יִשְׂרָאֵ֖ל 12:בַּפְּלִשְׁתִּ֑ים 13:וַיִּצָּעֲק֥וּ 14:הָעָ֛ם 15:אַחֲרֵ֥י 16:שָׁא֖וּל 17:הַגִּלְגָּֽל׃
+EN: And all Israel#0 heard the#0 news: “Saul#0 has#0 attacked an outpost of the#1 Philistines#0, and now Israel#1 has#1 become a stench to#0 the#2 Philistines#1!” Then the#3 people were summoned to#1 join Saul#1 at Gilgal.
+g 0 = And all
+g 1 = Israel#0
+g 4 = has#0 attacked
+g 5 = Saul#0
+g 7 = an outpost
+g 8 = of the Philistines
+g 9 = and now
+g 10 = has#1 become a stench
+g 11 = Israel#1
+g 12 = to#0 the Philistines
+g 13 = Then + were summoned
+g 14 = the#3 people
+g 17 = at Gilgal
+g 2 = heard
+g 3 = the#0 news // The quote marker is expressed as the object introducing the report.
+g 15 = to#1 join
+g 16 = Saul#1
+s 6 = Direct-object marker.
+
+@ 13:5
+HE: וּפְלִשְׁתִּ֞ים נֶאֶסְפ֣וּ׀ לְהִלָּחֵ֣ם עִם־יִשְׂרָאֵ֗ל שְׁלֹשִׁ֨ים אֶ֤לֶף רֶ֙כֶב֙ וְשֵׁ֤שֶׁת אֲלָפִים֙ פָּרָשִׁ֔ים וְעָ֕ם כַּח֛וֹל אֲשֶׁ֥ר עַל־שְׂפַֽת־הַיָּ֖ם לָרֹ֑ב וַֽיַּעֲלוּ֙ וַיַּחֲנ֣וּ בְמִכְמָ֔שׂ קִדְמַ֖ת בֵּ֥ית אָֽוֶן׃
+TOK: 0:וּפְלִשְׁתִּ֞ים 1:נֶאֶסְפ֣וּ׀ 2:לְהִלָּחֵ֣ם 3:עִם־ 4:יִשְׂרָאֵ֗ל 5:שְׁלֹשִׁ֨ים 6:אֶ֤לֶף 7:רֶ֙כֶב֙ 8:וְשֵׁ֤שֶׁת 9:אֲלָפִים֙ 10:פָּרָשִׁ֔ים 11:וְעָ֕ם 12:כַּח֛וֹל 13:אֲשֶׁ֥ר 14:עַל־ 15:שְׂפַֽת־ 16:הַיָּ֖ם 17:לָרֹ֑ב 18:וַֽיַּעֲלוּ֙ 19:וַיַּחֲנ֣וּ 20:בְמִכְמָ֔שׂ 21:קִדְמַ֖ת 22:בֵּ֥ית 23:אָֽוֶן׃
+EN: Now the#0 Philistines assembled to fight against Israel with three thousand#0 chariots, six thousand#1 horsemen, and#0 troops as#0 numerous as#1 the#1 sand on the#2 seashore. They went up and#1 camped at Michmash, east of Beth-aven.
+g 0 = Now the Philistines
+g 2 = to fight
+g 3 = against
+g 4 = Israel
+g 6 = thousand#0
+g 10 = horsemen
+g 11 = and#0 troops
+g 12 = as#1 the sand
+g 14 = on
+g 17 = as#0 numerous
+g 18 = They went up
+g 19 = and#1 camped
+g 20 = at Michmash
+g 21 = east
+g 22 23 = of Beth-aven
+g 1 = assembled
+g 7 = with + chariots
+g 8 9 = six thousand
+g 15 16 = the#2 seashore
+s 5 = The installed Hebrew has thirty thousand at 1sam-13-5a.
+s 13 = BSB leaves the relative marker implicit after sand.
+t three = BSB follows some Greek manuscripts and the Syriac at 1sam-13-5a.
+
+@ 13:6
+HE: וְאִ֨ישׁ יִשְׂרָאֵ֤ל רָאוּ֙ כִּ֣י צַר־ל֔וֹ כִּ֥י נִגַּ֖שׂ הָעָ֑ם וַיִּֽתְחַבְּא֣וּ הָעָ֗ם בַּמְּעָר֤וֹת וּבַֽחֲוָחִים֙ וּבַסְּלָעִ֔ים וּבַצְּרִחִ֖ים וּבַבֹּרֽוֹת׃
+TOK: 0:וְאִ֨ישׁ 1:יִשְׂרָאֵ֤ל 2:רָאוּ֙ 3:כִּ֣י 4:צַר־ 5:ל֔וֹ 6:כִּ֥י 7:נִגַּ֖שׂ 8:הָעָ֑ם 9:וַיִּֽתְחַבְּא֣וּ 10:הָעָ֗ם 11:בַּמְּעָר֤וֹת 12:וּבַֽחֲוָחִים֙ 13:וּבַסְּלָעִ֔ים 14:וּבַצְּרִחִ֖ים 15:וּבַבֹּרֽוֹת׃
+EN: Seeing that they were#0 in#0 danger because their troops were#1 hard-pressed, the#0 men of Israel hid in#1 caves and#0 thickets, among the#1 rocks, and#1 in#2 cellars and#2 cisterns.
+g 0 = the#0 men
+g 1 = of Israel
+g 2 = Seeing
+g 3 = that
+g 4 = in#0 danger
+g 6 = because
+g 7 = were#1 hard-pressed
+g 9 = hid
+g 11 = in#1 caves
+g 12 = and#0 thickets
+g 13 = among the rocks
+g 14 = and#1 in cellars
+g 15 = and#2 cisterns
+g 5 = they // BSB expresses the prepositional suffix as the subject.
+g 8 = troops
+s 10 = BSB leaves the repeated subject of hid implicit.
+t were#0 = BSB supplies the copula in the distress expression.
+t their = BSB supplies the possessive in the causal clause.
+
+@ 13:7
+HE: וְעִבְרִ֗ים עָֽבְרוּ֙ אֶת־הַיַּרְדֵּ֔ן אֶ֥רֶץ גָּ֖ד וְגִלְעָ֑ד וְשָׁאוּל֙ עוֹדֶ֣נּוּ בַגִּלְגָּ֔ל וְכָל־הָעָ֖ם חָרְד֥וּ אַחֲרָֽיו׃
+TOK: 0:וְעִבְרִ֗ים 1:עָֽבְרוּ֙ 2:אֶת־ 3:הַיַּרְדֵּ֔ן 4:אֶ֥רֶץ 5:גָּ֖ד 6:וְגִלְעָ֑ד 7:וְשָׁאוּל֙ 8:עוֹדֶ֣נּוּ 9:בַגִּלְגָּ֔ל 10:וְכָל־ 11:הָעָ֖ם 12:חָרְד֥וּ 13:אַחֲרָֽיו׃
+EN: Some Hebrews even crossed the#0 Jordan into the#1 land of Gad and#0 Gilead. Saul, however, remained at Gilgal, and#1 all his troops were quaking in fear.
+g 3 = the#0 Jordan
+g 5 = of Gad
+g 6 = and#0 Gilead
+g 7 = Saul, however
+g 8 = remained
+g 9 = at Gilgal
+g 10 = and#1 all
+g 12 = were quaking in fear
+g 0 = Hebrews + even
+g 1 = crossed + into
+g 4 = the#1 land
+g 11 = troops
+s 2 = Direct-object marker.
+s 13 = The directional relation behind Saul is implicit in quaking.
+t Some = BSB specifies a subset in English.
+t his = BSB supplies the possessive of the troops.
+
+@ 13:8
+HE: וייחל׀ שִׁבְעַ֣ת יָמִ֗ים לַמּוֹעֵד֙ אֲשֶׁ֣ר שְׁמוּאֵ֔ל וְלֹא־בָ֥א שְׁמוּאֵ֖ל הַגִּלְגָּ֑ל וַיָּ֥פֶץ הָעָ֖ם מֵעָלָֽיו׃
+TOK: 0:וייחל׀ 1:שִׁבְעַ֣ת 2:יָמִ֗ים 3:לַמּוֹעֵד֙ 4:אֲשֶׁ֣ר 5:שְׁמוּאֵ֔ל 6:וְלֹא־ 7:בָ֥א 8:שְׁמוּאֵ֖ל 9:הַגִּלְגָּ֑ל 10:וַיָּ֥פֶץ 11:הָעָ֖ם 12:מֵעָלָֽיו׃
+EN: And Saul#0 waited seven days for the#0 time appointed by Samuel#0, but Samuel#1 did not come to#0 Gilgal, and the#1 troops began to#1 desert Saul#1.
+g 1 = seven
+g 2 = days
+g 3 = for the time appointed
+g 8 = Samuel#1
+g 11 = the#1 troops
+g 0 = And + waited // Written וייחל; read וַיּוֹחֶל; BSB gives the sense of waiting shared by the forms.
+g 5 = by Samuel
+g 6 = but + not
+g 7 = did + come to
+g 9 = Gilgal
+g 10 = and + began to desert
+s 4 = The relative marker is implicit in BSB's passive phrase.
+s 12 = The suffix gives the referent whom BSB names, while the sense of moving away is in desert.
+t Saul#0 = BSB names the subject of waited from the preceding verse.
+t Saul#1 = BSB names the referent of the suffix on “from upon him.”
+
+@ 13:9
+HE: וַיֹּ֣אמֶר שָׁא֔וּל הַגִּ֣שׁוּ אֵלַ֔י הָעֹלָ֖ה וְהַשְּׁלָמִ֑ים וַיַּ֖עַל הָעֹלָֽה׃
+TOK: 0:וַיֹּ֣אמֶר 1:שָׁא֔וּל 2:הַגִּ֣שׁוּ 3:אֵלַ֔י 4:הָעֹלָ֖ה 5:וְהַשְּׁלָמִ֑ים 6:וַיַּ֖עַל 7:הָעֹלָֽה׃
+EN: So he#0 said, “Bring me the#0 burnt#0 offering#0 and the#1 peace offerings.” And he#1 offered up the#2 burnt#1 offering#1.
+g 0 = So + said
+g 1 = he#0
+g 4 = the#0 burnt offering
+g 5 = and the peace offerings
+g 6 = And he offered up
+g 7 = the#2 burnt offering
+g 2 = Bring
+g 3 = me
+
+@ 13:10
+HE: וַיְהִ֗י כְּכַלֹּתוֹ֙ לְהַעֲל֣וֹת הָעֹלָ֔ה וְהִנֵּ֥ה שְׁמוּאֵ֖ל בָּ֑א וַיֵּצֵ֥א שָׁא֛וּל לִקְרָאת֖וֹ לְבָרֲכֽוֹ׃
+TOK: 0:וַיְהִ֗י 1:כְּכַלֹּתוֹ֙ 2:לְהַעֲל֣וֹת 3:הָעֹלָ֔ה 4:וְהִנֵּ֥ה 5:שְׁמוּאֵ֖ל 6:בָּ֑א 7:וַיֵּצֵ֥א 8:שָׁא֛וּל 9:לִקְרָאת֖וֹ 10:לְבָרֲכֽוֹ׃
+EN: Just as he finished offering#0 the burnt offering#1, Samuel arrived, and Saul went out to greet him.
+g 1 = Just as he finished
+g 2 = offering#0
+g 3 = the burnt offering
+g 5 = Samuel
+g 6 = arrived
+g 7 = and + went out
+g 8 = Saul
+g 10 = to greet him
+s 0 = BSB leaves the opening occurrence formula implicit.
+s 4 = BSB conveys the surprise at Samuel's arrival through the sequence and the initial temporal clause.
+s 9 = The first greeting action is implicit in the single English purpose phrase.
+
+@ 13:11
+HE: וַיֹּ֥אמֶר שְׁמוּאֵ֖ל מֶ֣ה עָשִׂ֑יתָ וַיֹּ֣אמֶר שָׁא֡וּל כִּֽי־רָאִיתִי֩ כִֽי־נָפַ֨ץ הָעָ֜ם מֵעָלַ֗י וְאַתָּה֙ לֹא־בָ֙אתָ֙ לְמוֹעֵ֣ד הַיָּמִ֔ים וּפְלִשְׁתִּ֖ים נֶאֱסָפִ֥ים מִכְמָֽשׂ׃
+TOK: 0:וַיֹּ֥אמֶר 1:שְׁמוּאֵ֖ל 2:מֶ֣ה 3:עָשִׂ֑יתָ 4:וַיֹּ֣אמֶר 5:שָׁא֡וּל 6:כִּֽי־ 7:רָאִיתִי֩ 8:כִֽי־ 9:נָפַ֨ץ 10:הָעָ֜ם 11:מֵעָלַ֗י 12:וְאַתָּה֙ 13:לֹא־ 14:בָ֙אתָ֙ 15:לְמוֹעֵ֣ד 16:הַיָּמִ֔ים 17:וּפְלִשְׁתִּ֖ים 18:נֶאֱסָפִ֥ים 19:מִכְמָֽשׂ׃
+EN: “What have you#0 done?” Samuel asked.  And Saul replied, “When I saw that#0 the#0 troops were#0 deserting me, and#0 that#1 you#1 did not come at#0 the#1 appointed time and#1 the#2 Philistines were#1 gathering at#1 Michmash,
+g 0 = asked
+g 1 = Samuel
+g 2 = What
+g 3 = have you done
+g 4 = And + replied
+g 5 = Saul
+g 6 = When
+g 7 = I saw
+g 8 = that#0
+g 10 = the#0 troops
+g 15 = at#0 the appointed
+g 16 = time
+g 17 = and#1 the Philistines
+g 9 = were#0 deserting
+g 11 = me
+g 12 = and#0 + you#1
+g 13 = not
+g 14 = did + come
+g 18 = were#1 gathering + at#1
+g 19 = Michmash
+t that#1 = BSB repeats the complementizer before the second statement of what Saul saw.
+
+@ 13:12
+HE: וָאֹמַ֗ר עַ֠תָּה יֵרְד֨וּ פְלִשְׁתִּ֤ים אֵלַי֙ הַגִּלְגָּ֔ל וּפְנֵ֥י יְהוָ֖ה לֹ֣א חִלִּ֑יתִי וָֽאֶתְאַפַּ֔ק וָאַעֲלֶ֖ה הָעֹלָֽה׃
+TOK: 0:וָאֹמַ֗ר 1:עַ֠תָּה 2:יֵרְד֨וּ 3:פְלִשְׁתִּ֤ים 4:אֵלַי֙ 5:הַגִּלְגָּ֔ל 6:וּפְנֵ֥י 7:יְהוָ֖ה 8:לֹ֣א 9:חִלִּ֑יתִי 10:וָֽאֶתְאַפַּ֔ק 11:וָאַעֲלֶ֖ה 12:הָעֹלָֽה׃
+EN: I#0 thought, ‘Now the#0 Philistines will descend upon me at Gilgal, and I#1 have not sought the#1 favor of the#2 LORD.’ So I#2 felt compelled to offer the#3 burnt offering.”
+g 0 = I#0 thought
+g 1 = Now
+g 3 = the#0 Philistines
+g 4 = upon me
+g 7 = of the LORD
+g 10 = So I felt compelled
+g 11 = to offer
+g 12 = the#3 burnt offering
+g 2 = will descend + at
+g 5 = Gilgal
+g 6 = and + the#1 favor
+g 8 = not
+g 9 = I#1 have + sought
+
+@ 13:13
+HE: וַיֹּ֧אמֶר שְׁמוּאֵ֛ל אֶל־שָׁא֖וּל נִסְכָּ֑לְתָּ לֹ֣א שָׁמַ֗רְתָּ אֶת־מִצְוַ֞ת יְהוָ֤ה אֱלֹהֶ֙יךָ֙ אֲשֶׁ֣ר צִוָּ֔ךְ כִּ֣י עַתָּ֗ה הֵכִ֨ין יְהוָ֧ה אֶת־מַֽמְלַכְתְּךָ֛ אֶל־יִשְׂרָאֵ֖ל עַד־עוֹלָֽם׃
+TOK: 0:וַיֹּ֧אמֶר 1:שְׁמוּאֵ֛ל 2:אֶל־ 3:שָׁא֖וּל 4:נִסְכָּ֑לְתָּ 5:לֹ֣א 6:שָׁמַ֗רְתָּ 7:אֶת־ 8:מִצְוַ֞ת 9:יְהוָ֤ה 10:אֱלֹהֶ֙יךָ֙ 11:אֲשֶׁ֣ר 12:צִוָּ֔ךְ 13:כִּ֣י 14:עַתָּ֗ה 15:הֵכִ֨ין 16:יְהוָ֧ה 17:אֶת־ 18:מַֽמְלַכְתְּךָ֛ 19:אֶל־ 20:יִשְׂרָאֵ֖ל 21:עַד־ 22:עוֹלָֽם׃
+EN: “You#0 have#0 acted foolishly,” Samuel declared. “You#1 have#1 not kept the#0 command that the#1 LORD#0 your#0 God gave you#0; if you#1 had, the#2 LORD#1 would have#2 established your#1 kingdom over Israel for all time.
+g 0 = declared
+g 1 = Samuel
+g 4 = You#0 have acted foolishly
+g 8 = the#0 command
+g 9 = the#1 LORD
+g 10 = your#0 God
+g 11 = that
+g 12 = gave you
+g 15 = would have established
+g 16 = the#2 LORD
+g 18 = your#1 kingdom
+g 19 = over
+g 20 = Israel
+g 21 = for
+g 22 = all time
+g 5 = not
+g 6 = You#1 have + kept
+s 2 3 = The recipient Saul is already addressed directly in the speech.
+s 7 17 = Direct-object markers.
+s 13 14 = BSB recasts the hypothetical timing through the added conditional and the English modal.
+t if you had = BSB makes the condition implied by the Hebrew clause explicit.
+
+@ 13:14
+HE: וְעַתָּ֖ה מַמְלַכְתְּךָ֣ לֹא־תָק֑וּם בִּקֵּשׁ֩ יְהוָ֨ה ל֜וֹ אִ֣ישׁ כִּלְבָב֗וֹ וַיְצַוֵּ֨הוּ יְהוָ֤ה לְנָגִיד֙ עַל־עַמּ֔וֹ כִּ֚י לֹ֣א שָׁמַ֔רְתָּ אֵ֥ת אֲשֶֽׁר־צִוְּךָ֖ יְהוָֽה׃
+TOK: 0:וְעַתָּ֖ה 1:מַמְלַכְתְּךָ֣ 2:לֹא־ 3:תָק֑וּם 4:בִּקֵּשׁ֩ 5:יְהוָ֨ה 6:ל֜וֹ 7:אִ֣ישׁ 8:כִּלְבָב֗וֹ 9:וַיְצַוֵּ֨הוּ 10:יְהוָ֤ה 11:לְנָגִיד֙ 12:עַל־ 13:עַמּ֔וֹ 14:כִּ֚י 15:לֹ֣א 16:שָׁמַ֔רְתָּ 17:אֵ֥ת 18:אֲשֶֽׁר־ 19:צִוְּךָ֖ 20:יְהוָֽה׃
+EN: But now your kingdom will not#0 endure; the#0 LORD#0 has sought a man after His#0 own heart and appointed him ruler over His#1 people, because you have not#1 kept the#1 command of the#2 LORD#1.”
+g 0 = But now
+g 1 = your kingdom
+g 4 = has sought
+g 5 = the#0 LORD
+g 7 = a man
+g 8 = after His own heart
+g 9 = and appointed him
+g 11 = ruler
+g 12 = over
+g 13 = His#1 people
+g 14 = because
+g 20 = of the LORD
+g 2 = not#0
+g 3 = will + endure
+g 15 = not#1
+g 16 = you have + kept
+g 18 19 = the#1 command
+s 6 = BSB leaves the reflexive beneficiary of sought implicit.
+s 10 = BSB gives the repeated subject the LORD once for both verbs.
+s 17 = Direct-object marker.
+
+@ 13:15
+HE: וַיָּ֣קָם שְׁמוּאֵ֗ל וַיַּ֛עַל מִן־הַגִּלְגָּ֖ל גִּבְעַ֣ת בִּנְיָמִ֑ן וַיִּפְקֹ֣ד שָׁא֗וּל אֶת־הָעָם֙ הַנִּמְצְאִ֣ים עִמּ֔וֹ כְּשֵׁ֥שׁ מֵא֖וֹת אִֽישׁ׃
+TOK: 0:וַיָּ֣קָם 1:שְׁמוּאֵ֗ל 2:וַיַּ֛עַל 3:מִן־ 4:הַגִּלְגָּ֖ל 5:גִּבְעַ֣ת 6:בִּנְיָמִ֑ן 7:וַיִּפְקֹ֣ד 8:שָׁא֗וּל 9:אֶת־ 10:הָעָם֙ 11:הַנִּמְצְאִ֣ים 12:עִמּ֔וֹ 13:כְּשֵׁ֥שׁ 14:מֵא֖וֹת 15:אִֽישׁ׃
+EN: Then Samuel set out from Gilgal and went up to Gibeah in Benjamin. And Saul numbered the troops who were with him, about six hundred men.
+g 0 = Then + set out
+g 1 = Samuel
+g 3 = from
+g 4 = Gilgal
+g 7 = And + numbered
+g 8 = Saul
+g 10 = the troops
+g 15 = men
+g 2 = and went up to
+g 5 = Gibeah
+g 6 = in Benjamin
+g 11 = who were
+g 12 = with him
+g 13 14 = about six hundred
+s 9 = Direct-object marker.
+
+@ 13:16
+HE: וְשָׁא֞וּל וְיוֹנָתָ֣ן בְּנ֗וֹ וְהָעָם֙ הַנִּמְצָ֣א עִמָּ֔ם יֹשְׁבִ֖ים בְּגֶ֣בַע בִּנְיָמִ֑ן וּפְלִשְׁתִּ֖ים חָנ֥וּ בְמִכְמָֽשׂ׃
+TOK: 0:וְשָׁא֞וּל 1:וְיוֹנָתָ֣ן 2:בְּנ֗וֹ 3:וְהָעָם֙ 4:הַנִּמְצָ֣א 5:עִמָּ֔ם 6:יֹשְׁבִ֖ים 7:בְּגֶ֣בַע 8:בִּנְיָמִ֑ן 9:וּפְלִשְׁתִּ֖ים 10:חָנ֥וּ 11:בְמִכְמָֽשׂ׃
+EN: Now Saul and#0 Jonathan his son and#1 the#0 troops with them were staying in Geba of Benjamin, while the#1 Philistines camped at Michmash.
+g 0 = Now Saul
+g 1 = and#0 Jonathan
+g 2 = his son
+g 3 = and#1 the troops
+g 5 = with them
+g 6 = were staying
+g 7 = in Geba
+g 8 = of Benjamin
+g 9 = while the Philistines
+g 10 = camped
+g 11 = at Michmash
+s 4 = BSB uses the bare phrase with them without an explicit participle.
+
+@ 13:17
+HE: וַיֵּצֵ֧א הַמַּשְׁחִ֛ית מִמַּחֲנֵ֥ה פְלִשְׁתִּ֖ים שְׁלֹשָׁ֣ה רָאשִׁ֑ים הָרֹ֨אשׁ אֶחָ֥ד יִפְנֶ֛ה אֶל־דֶּ֥רֶךְ עָפְרָ֖ה אֶל־אֶ֥רֶץ שׁוּעָֽל׃
+TOK: 0:וַיֵּצֵ֧א 1:הַמַּשְׁחִ֛ית 2:מִמַּחֲנֵ֥ה 3:פְלִשְׁתִּ֖ים 4:שְׁלֹשָׁ֣ה 5:רָאשִׁ֑ים 6:הָרֹ֨אשׁ 7:אֶחָ֥ד 8:יִפְנֶ֛ה 9:אֶל־ 10:דֶּ֥רֶךְ 11:עָפְרָ֖ה 12:אֶל־ 13:אֶ֥רֶץ 14:שׁוּעָֽל׃
+EN: And raiders went out of#0 the#0 Philistine camp in#0 three divisions. One headed toward Ophrah in#1 the#1 land of#1 Shual,
+g 5 = divisions
+g 7 = One
+g 8 = headed
+g 9 = toward
+g 11 = Ophrah
+g 14 = of#1 Shual
+g 0 = And + went out
+g 1 = raiders
+g 2 = of#0 + camp
+g 3 = the#0 Philistine
+g 4 = three
+g 13 = the#1 land
+s 6 = BSB uses a numeral to refer to the previous division without repeating the noun.
+s 10 = The bare route noun is implicit after toward.
+s 12 = The second directional term is implicit after BSB recasts the final phrase as a location.
+t in#0 = BSB supplies the preposition for the group count.
+t in#1 = BSB adds a locative relationship between Ophrah and the region.
+
+@ 13:18
+HE: וְהָרֹ֤אשׁ אֶחָד֙ יִפְנֶ֔ה דֶּ֖רֶךְ בֵּ֣ית חֹר֑וֹן וְהָרֹ֨אשׁ אֶחָ֤ד יִפְנֶה֙ דֶּ֣רֶךְ הַגְּב֔וּל הַנִּשְׁקָ֛ף עַל־גֵּ֥י הַצְּבֹעִ֖ים הַמִּדְבָּֽרָה׃
+TOK: 0:וְהָרֹ֤אשׁ 1:אֶחָד֙ 2:יִפְנֶ֔ה 3:דֶּ֖רֶךְ 4:בֵּ֣ית 5:חֹר֑וֹן 6:וְהָרֹ֨אשׁ 7:אֶחָ֤ד 8:יִפְנֶה֙ 9:דֶּ֣רֶךְ 10:הַגְּב֔וּל 11:הַנִּשְׁקָ֛ף 12:עַל־ 13:גֵּ֥י 14:הַצְּבֹעִ֖ים 15:הַמִּדְבָּֽרָה׃
+EN: another toward Beth-horon, and the#0 third down the#1 border road overlooking the#2 Valley of Zeboim facing the#3 wilderness.
+g 9 = road
+g 11 = overlooking
+g 13 = the#2 Valley
+g 14 = of Zeboim
+g 15 = facing the wilderness
+g 1 = another
+g 3 = toward
+g 4 5 = Beth-horon
+g 6 7 = and the third
+g 8 = down
+g 10 = the#1 border
+s 0 = BSB uses another without repeating the division noun and leaves the conjunction implicit.
+s 2 = BSB expresses the movement of the second group without restating the verb.
+s 12 = The directional particle is implicit after overlooking.
+
+@ 13:19
+HE: וְחָרָשׁ֙ לֹ֣א יִמָּצֵ֔א בְּכֹ֖ל אֶ֣רֶץ יִשְׂרָאֵ֑ל כִּֽי־אמר פְלִשְׁתִּ֔ים פֶּ֚ן יַעֲשׂ֣וּ הָעִבְרִ֔ים חֶ֖רֶב א֥וֹ חֲנִֽית׃
+TOK: 0:וְחָרָשׁ֙ 1:לֹ֣א 2:יִמָּצֵ֔א 3:בְּכֹ֖ל 4:אֶ֣רֶץ 5:יִשְׂרָאֵ֑ל 6:כִּֽי־ 7:אמר 8:פְלִשְׁתִּ֔ים 9:פֶּ֚ן 10:יַעֲשׂ֣וּ 11:הָעִבְרִ֔ים 12:חֶ֖רֶב 13:א֥וֹ 14:חֲנִֽית׃
+EN: And no blacksmith could be#0 found in all the#0 land of Israel, because the#1 Philistines had said, “The Hebrews must not be#1 allowed to make swords or spears.”
+g 2 = could be found
+g 3 = in all
+g 4 = the#0 land
+g 5 = of Israel
+g 6 = because
+g 8 = the#1 Philistines
+g 10 = to make
+g 11 = The Hebrews
+g 12 = swords
+g 13 = or
+g 14 = spears
+g 0 = And + blacksmith
+g 1 = no
+g 7 = had said // Written אמר; read אָמְרוּ; the plural BSB subject agrees with the read form.
+g 9 = must not
+t be#1 allowed = BSB makes the prohibition implicit in the Hebrew precautionary phrase explicit.
+
+@ 13:20
+HE: וַיֵּרְד֥וּ כָל־יִשְׂרָאֵ֖ל הַפְּלִשְׁתִּ֑ים לִ֠לְטוֹשׁ אִ֣ישׁ אֶת־מַחֲרַשְׁתּ֤וֹ וְאֶת־אֵתוֹ֙ וְאֶת־קַרְדֻּמּ֔וֹ וְאֵ֖ת מַחֲרֵשָׁתֽוֹ׃
+TOK: 0:וַיֵּרְד֥וּ 1:כָל־ 2:יִשְׂרָאֵ֖ל 3:הַפְּלִשְׁתִּ֑ים 4:לִ֠לְטוֹשׁ 5:אִ֣ישׁ 6:אֶת־ 7:מַחֲרַשְׁתּ֤וֹ 8:וְאֶת־ 9:אֵתוֹ֙ 10:וְאֶת־ 11:קַרְדֻּמּ֔וֹ 12:וְאֵ֖ת 13:מַחֲרֵשָׁתֽוֹ׃
+EN: Instead, all the#0 Israelites would go down to#0 the#1 Philistines to#1 sharpen their plowshares, mattocks, axes, and sickles.
+g 2 = the#0 Israelites
+g 4 = to#1 sharpen
+g 9 = mattocks
+g 11 = axes
+g 0 = Instead + would go down to
+g 1 = all
+g 3 = the#1 Philistines
+g 7 = their plowshares
+g 12 = and
+s 5 = BSB uses plural possessives without expressing the distributor separately.
+s 6 8 10 = Direct-object markers with the internal list conjunctions implicit.
+s 13 = BSB prints the Septuagint reading at 1sam-13-20 instead of the repeated Hebrew implement.
+t sickles = BSB follows the Septuagint at 1sam-13-20.
+
+@ 13:21
+HE: וְֽהָיְתָ֞ה הַפְּצִ֣ירָה פִ֗ים לַמַּֽחֲרֵשֹׁת֙ וְלָ֣אֵתִ֔ים וְלִשְׁלֹ֥שׁ קִלְּשׁ֖וֹן וּלְהַקַּרְדֻּמִּ֑ים וּלְהַצִּ֖יב הַדָּרְבָֽן׃
+TOK: 0:וְֽהָיְתָ֞ה 1:הַפְּצִ֣ירָה 2:פִ֗ים 3:לַמַּֽחֲרֵשֹׁת֙ 4:וְלָ֣אֵתִ֔ים 5:וְלִשְׁלֹ֥שׁ 6:קִלְּשׁ֖וֹן 7:וּלְהַקַּרְדֻּמִּ֑ים 8:וּלְהַצִּ֖יב 9:הַדָּרְבָֽן׃
+EN: The charge was a#0 pim for#0 sharpening#0 a#1 plowshare or#0 mattock, a#2 third#0 of#0 a#3 shekel#0 for#1 sharpening#1 a#4 pitchfork or#1 an#0 axe, and a#5 third#1 of#1 a#6 shekel#1 for#2 repointing an#1 oxgoad.
+g 0 = was
+g 1 = The charge
+g 2 = a#0 pim
+g 3 = for#0 + a#1 plowshare
+g 4 = or#0 mattock
+g 8 = and + for#2 repointing
+g 9 = an#1 oxgoad
+g 5 = a#2 third + a#5 third
+g 6 = a#4 pitchfork
+g 7 = for#1 + or#1 an axe
+t sharpening#0 = BSB carries forward the sharpening action from verse 20.
+t of#0 a shekel = BSB supplies a unit the Hebrew does not specify.
+t sharpening#1 = BSB carries forward the sharpening action from verse 20.
+t of#1 a shekel = BSB repeats the supplied currency unit in the last charge.
+
+@ 13:22
+HE: וְהָיָה֙ בְּי֣וֹם מִלְחֶ֔מֶת וְלֹ֨א נִמְצָ֜א חֶ֤רֶב וַחֲנִית֙ בְּיַ֣ד כָּל־הָעָ֔ם אֲשֶׁ֥ר אֶת־שָׁא֖וּל וְאֶת־יוֹנָתָ֑ן וַתִּמָּצֵ֣א לְשָׁא֔וּל וּלְיוֹנָתָ֖ן בְּנֽוֹ׃
+TOK: 0:וְהָיָה֙ 1:בְּי֣וֹם 2:מִלְחֶ֔מֶת 3:וְלֹ֨א 4:נִמְצָ֜א 5:חֶ֤רֶב 6:וַחֲנִית֙ 7:בְּיַ֣ד 8:כָּל־ 9:הָעָ֔ם 10:אֲשֶׁ֥ר 11:אֶת־ 12:שָׁא֖וּל 13:וְאֶת־ 14:יוֹנָתָ֑ן 15:וַתִּמָּצֵ֣א 16:לְשָׁא֔וּל 17:וּלְיוֹנָתָ֖ן 18:בְּנֽוֹ׃
+EN: So on the#0 day of#0 battle not a sword or spear could be found in the#1 hands of#1 the#2 troops with Saul#0 and#0 Jonathan#0; only Saul#1 and#1 his son Jonathan#1 had weapons.
+g 0 = So
+g 1 = on the day
+g 2 = of#0 battle
+g 3 = not
+g 4 = could be found
+g 5 = a sword
+g 6 = or spear
+g 7 = in the hands
+g 11 = with
+g 12 = Saul#0
+g 13 = and#0
+g 14 = Jonathan#0
+g 18 = his son
+g 9 = of#1 the troops
+g 15 = had
+g 16 = Saul#1
+g 17 = and#1 + Jonathan#1
+s 8 = BSB refers to the troops collectively without a separate totalizing word.
+s 10 = BSB presents the two named companions without a separate relative word.
+t only = BSB supplies the restrictive contrast from the preceding statement.
+t weapons = BSB supplies the collective noun from the preceding two items.
+
+@ 13:23
+HE: וַיֵּצֵא֙ מַצַּ֣ב פְּלִשְׁתִּ֔ים אֶֽל־מַעֲבַ֖ר מִכְמָֽשׂ׃
+TOK: 0:וַיֵּצֵא֙ 1:מַצַּ֣ב 2:פְּלִשְׁתִּ֔ים 3:אֶֽל־ 4:מַעֲבַ֖ר 5:מִכְמָֽשׂ׃
+EN: And a garrison of the#0 Philistines had gone out to the#1 pass at Michmash.
+g 0 = And + had gone out
+g 1 = a garrison
+g 2 = of the Philistines
+g 3 = to
+g 4 = the#1 pass
+g 5 = at Michmash

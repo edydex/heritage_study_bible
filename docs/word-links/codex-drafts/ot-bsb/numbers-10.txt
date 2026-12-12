@@ -1,0 +1,576 @@
+# Old Testament BSB review: Numbers 10
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 10:1
+HE: וַיְדַבֵּ֥ר יְהוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = Reporting infinitive “saying” absorbed by “said.”
+
+@ 10:2
+HE: עֲשֵׂ֣ה לְךָ֗ שְׁתֵּי֙ חֲצֽוֹצְרֹ֣ת כֶּ֔סֶף מִקְשָׁ֖ה תַּעֲשֶׂ֣ה אֹתָ֑ם וְהָי֤וּ לְךָ֙ לְמִקְרָ֣א הָֽעֵדָ֔ה וּלְמַסַּ֖ע אֶת־הַֽמַּחֲנֽוֹת׃
+TOK: 0:עֲשֵׂ֣ה 1:לְךָ֗ 2:שְׁתֵּי֙ 3:חֲצֽוֹצְרֹ֣ת 4:כֶּ֔סֶף 5:מִקְשָׁ֖ה 6:תַּעֲשֶׂ֣ה 7:אֹתָ֑ם 8:וְהָי֤וּ 9:לְךָ֙ 10:לְמִקְרָ֣א 11:הָֽעֵדָ֔ה 12:וּלְמַסַּ֖ע 13:אֶת־ 14:הַֽמַּחֲנֽוֹת׃
+EN: “Make two trumpets of hammered silver to be used for#0 calling the#0 congregation and for#1 having the#1 camps set out.
+g 0 = Make
+s 1 = First “for yourself” has no separate English rendering.
+g 2 = two
+g 3 = trumpets
+g 4 = of + silver
+g 5 = hammered
+s 6 = Repeated “make” is condensed to the first imperative.
+s 7 = Object “them” is implicit in the first command.
+g 8 = to be used
+s 9 = Second “for you” is omitted in the purpose construction.
+g 10 = for#0 calling
+g 11 = the#0 congregation
+g 12 = and + for#1 having + set out
+s 13 = Direct-object marker has no English word.
+g 14 = the#1 camps
+
+@ 10:3
+HE: וְתָקְע֖וּ בָּהֵ֑ן וְנֽוֹעֲד֤וּ אֵלֶ֙יךָ֙ כָּל־הָ֣עֵדָ֔ה אֶל־פֶּ֖תַח אֹ֥הֶל מוֹעֵֽד׃
+TOK: 0:וְתָקְע֖וּ 1:בָּהֵ֑ן 2:וְנֽוֹעֲד֤וּ 3:אֵלֶ֙יךָ֙ 4:כָּל־ 5:הָ֣עֵדָ֔ה 6:אֶל־ 7:פֶּ֖תַח 8:אֹ֥הֶל 9:מוֹעֵֽד׃
+EN: When both are sounded, the#0 whole congregation is to#0 assemble before you at the#1 entrance to#1 the#2 Tent of Meeting.
+g 0 = When + are sounded
+g 1 = both // The passive makes the two instruments the English subject.
+g 2 = is to assemble
+g 3 = before you
+g 4 = the#0 whole
+g 5 = congregation
+g 6 = at
+g 7 = the#1 entrance
+g 8 = to#1 the Tent
+g 9 = of Meeting
+
+@ 10:4
+HE: וְאִם־בְּאַחַ֖ת יִתְקָ֑עוּ וְנוֹעֲד֤וּ אֵלֶ֙יךָ֙ הַנְּשִׂיאִ֔ים רָאשֵׁ֖י אַלְפֵ֥י יִשְׂרָאֵֽל׃
+TOK: 0:וְאִם־ 1:בְּאַחַ֖ת 2:יִתְקָ֑עוּ 3:וְנוֹעֲד֤וּ 4:אֵלֶ֙יךָ֙ 5:הַנְּשִׂיאִ֔ים 6:רָאשֵׁ֖י 7:אַלְפֵ֥י 8:יִשְׂרָאֵֽל׃
+EN: But if only one is sounded, then the#0 leaders, the#1 heads of#0 the#2 clans of#1 Israel, are to gather before you.
+g 0 = But if
+g 1 = one
+g 2 = is sounded
+g 3 = then + are to gather
+g 4 = before you
+g 5 = the#0 leaders
+g 6 = the#1 heads
+g 7 = of#0 the clans
+g 8 = of#1 Israel
+t only = Restrictive emphasis supplied with “one.”
+
+@ 10:5
+HE: וּתְקַעְתֶּ֖ם תְּרוּעָ֑ה וְנָֽסְעוּ֙ הַֽמַּחֲנ֔וֹת הַחֹנִ֖ים קֵֽדְמָה׃
+TOK: 0:וּתְקַעְתֶּ֖ם 1:תְּרוּעָ֑ה 2:וְנָֽסְעוּ֙ 3:הַֽמַּחֲנ֔וֹת 4:הַחֹנִ֖ים 5:קֵֽדְמָה׃
+EN: When you sound short blasts, the#0 camps that lie on the#1 east side are to set out.
+g 0 = When you sound
+g 1 = short blasts
+g 2 = are to set out
+g 3 = the#0 camps
+g 4 = that lie
+g 5 = on the east side
+
+@ 10:6
+HE: וּתְקַעְתֶּ֤ם תְּרוּעָה֙ שֵׁנִ֔ית וְנָֽסְעוּ֙ הַֽמַּחֲנ֔וֹת הַחֹנִ֖ים תֵּימָ֑נָה תְּרוּעָ֥ה יִתְקְע֖וּ לְמַסְעֵיהֶֽם׃
+TOK: 0:וּתְקַעְתֶּ֤ם 1:תְּרוּעָה֙ 2:שֵׁנִ֔ית 3:וְנָֽסְעוּ֙ 4:הַֽמַּחֲנ֔וֹת 5:הַחֹנִ֖ים 6:תֵּימָ֑נָה 7:תְּרוּעָ֥ה 8:יִתְקְע֖וּ 9:לְמַסְעֵיהֶֽם׃
+EN: When you sound the#0 short blasts#0 a second time, the#1 camps that lie on the#2 south side are#0 to#0 set#0 out#0. The blasts#1 are#1 to#1 signal them to#2 set#1 out#1.
+g 0 = When you sound
+g 1 = the#0 short blasts
+g 2 = a second time
+g 3 = are#0 to set out
+g 4 = the#1 camps
+g 5 = that lie
+g 6 = on the south side
+g 7 = The blasts
+g 8 = are#1 to signal
+g 9 = them + to#2 set out // “For their departures” is recast as “them to set out.”
+
+@ 10:7
+HE: וּבְהַקְהִ֖יל אֶת־הַקָּהָ֑ל תִּתְקְע֖וּ וְלֹ֥א תָרִֽיעוּ׃
+TOK: 0:וּבְהַקְהִ֖יל 1:אֶת־ 2:הַקָּהָ֑ל 3:תִּתְקְע֖וּ 4:וְלֹ֥א 5:תָרִֽיעוּ׃
+EN: To convene the assembly, you are to sound long blasts, not short ones.
+g 0 = To convene
+s 1 = Direct-object marker has no English word.
+g 2 = the assembly
+g 3 = you are to sound long blasts
+g 4 = not
+g 5 = short ones
+
+@ 10:8
+HE: וּבְנֵ֤י אַהֲרֹן֙ הַכֹּ֣הֲנִ֔ים יִתְקְע֖וּ בַּֽחֲצֹצְר֑וֹת וְהָי֥וּ לָכֶ֛ם לְחֻקַּ֥ת עוֹלָ֖ם לְדֹרֹתֵיכֶֽם׃
+TOK: 0:וּבְנֵ֤י 1:אַהֲרֹן֙ 2:הַכֹּ֣הֲנִ֔ים 3:יִתְקְע֖וּ 4:בַּֽחֲצֹצְר֑וֹת 5:וְהָי֥וּ 6:לָכֶ֛ם 7:לְחֻקַּ֥ת 8:עוֹלָ֖ם 9:לְדֹרֹתֵיכֶֽם׃
+EN: The sons of Aaron, the#0 priests, are to#0 sound the#1 trumpets. This shall be a permanent statute for you and the#2 generations to#1 come.
+g 0 = The sons
+g 1 = of Aaron
+g 2 = the#0 priests
+g 3 = are to sound
+g 4 = the#1 trumpets
+g 5 = This shall be
+g 6 = for you
+g 7 = statute
+g 8 = a permanent
+g 9 = the#2 generations to come
+t and = English coordinates the two beneficiaries, while the Hebrew repeats a preposition without waw.
+
+@ 10:9
+HE: וְכִֽי־תָבֹ֨אוּ מִלְחָמָ֜ה בְּאַרְצְכֶ֗ם עַל־הַצַּר֙ הַצֹּרֵ֣ר אֶתְכֶ֔ם וַהֲרֵעֹתֶ֖ם בַּחֲצֹצְר֑וֹת וֲנִזְכַּרְתֶּ֗ם לִפְנֵי֙ יְהוָ֣ה אֱלֹֽהֵיכֶ֔ם וְנוֹשַׁעְתֶּ֖ם מֵאֹיְבֵיכֶֽם׃
+TOK: 0:וְכִֽי־ 1:תָבֹ֨אוּ 2:מִלְחָמָ֜ה 3:בְּאַרְצְכֶ֗ם 4:עַל־ 5:הַצַּר֙ 6:הַצֹּרֵ֣ר 7:אֶתְכֶ֔ם 8:וַהֲרֵעֹתֶ֖ם 9:בַּחֲצֹצְר֑וֹת 10:וֲנִזְכַּרְתֶּ֗ם 11:לִפְנֵי֙ 12:יְהוָ֣ה 13:אֱלֹֽהֵיכֶ֔ם 14:וְנוֹשַׁעְתֶּ֖ם 15:מֵאֹיְבֵיכֶֽם׃
+EN: When you#0 enter into battle in your#0 land against an adversary who attacks you#1, sound short blasts on the#0 trumpets, and#0 you#2 will be remembered before the#1 LORD your#1 God and#1 saved from your#2 enemies.
+g 0 = When
+g 1 = you#0 enter into
+g 2 = battle
+g 3 = in your land
+g 4 = against
+g 5 = an adversary
+g 6 = who attacks
+g 7 = you#1
+g 8 = sound short blasts
+g 9 = on the trumpets
+g 10 = and#0 you will be remembered
+g 11 = before
+g 12 = the#1 LORD
+g 13 = your#1 God
+g 14 = and#1 saved
+g 15 = from your enemies
+
+@ 10:10
+HE: וּבְי֨וֹם שִׂמְחַתְכֶ֥ם וּֽבְמוֹעֲדֵיכֶם֮ וּבְרָאשֵׁ֣י חָדְשֵׁיכֶם֒ וּתְקַעְתֶּ֣ם בַּחֲצֹֽצְרֹ֗ת עַ֚ל עֹלֹ֣תֵיכֶ֔ם וְעַ֖ל זִבְחֵ֣י שַׁלְמֵיכֶ֑ם וְהָי֨וּ לָכֶ֤ם לְזִכָּרוֹן֙ לִפְנֵ֣י אֱלֹֽהֵיכֶ֔ם אֲנִ֖י יְהוָ֥ה אֱלֹהֵיכֶֽם׃
+TOK: 0:וּבְי֨וֹם 1:שִׂמְחַתְכֶ֥ם 2:וּֽבְמוֹעֲדֵיכֶם֮ 3:וּבְרָאשֵׁ֣י 4:חָדְשֵׁיכֶם֒ 5:וּתְקַעְתֶּ֣ם 6:בַּחֲצֹֽצְרֹ֗ת 7:עַ֚ל 8:עֹלֹ֣תֵיכֶ֔ם 9:וְעַ֖ל 10:זִבְחֵ֣י 11:שַׁלְמֵיכֶ֑ם 12:וְהָי֨וּ 13:לָכֶ֤ם 14:לְזִכָּרוֹן֙ 15:לִפְנֵ֣י 16:אֱלֹֽהֵיכֶ֔ם 17:אֲנִ֖י 18:יְהוָ֥ה 19:אֱלֹהֵיכֶֽם׃
+EN: And on your#0 joyous occasions, your#1 appointed feasts, and#0 the#0 beginning of each month, you#0 are to#0 blow the#1 trumpets over your#2 burnt offerings#0 and#1 fellowship offerings#1 to#1 serve as a reminder for you#1 before your#3 God#0. I am the#2 LORD your#4 God#1.”
+g 0 = And on + occasions
+g 1 = your#0 joyous
+g 2 = your#1 appointed feasts
+g 3 = and#0 the beginning
+g 4 = of each month
+g 5 = you#0 are to blow
+g 6 = the#1 trumpets
+g 7 = over
+g 8 = your#2 burnt offerings
+g 9 = and#1
+g 10 11 = fellowship offerings
+g 12 = to#1 serve
+g 13 = for you
+g 14 = as a reminder
+g 15 = before
+g 16 = your#3 God
+g 17 = I
+g 18 = the#2 LORD
+g 19 = your#4 God
+t am = Copula supplied after the explicit pronoun “I.”
+
+@ 10:11
+HE: וַיְהִ֞י בַּשָּׁנָ֧ה הַשֵּׁנִ֛ית בַּחֹ֥דֶשׁ הַשֵּׁנִ֖י בְּעֶשְׂרִ֣ים בַּחֹ֑דֶשׁ נַעֲלָה֙ הֶֽעָנָ֔ן מֵעַ֖ל מִשְׁכַּ֥ן הָעֵדֻֽת׃
+TOK: 0:וַיְהִ֞י 1:בַּשָּׁנָ֧ה 2:הַשֵּׁנִ֛ית 3:בַּחֹ֥דֶשׁ 4:הַשֵּׁנִ֖י 5:בְּעֶשְׂרִ֣ים 6:בַּחֹ֑דֶשׁ 7:נַעֲלָה֙ 8:הֶֽעָנָ֔ן 9:מֵעַ֖ל 10:מִשְׁכַּ֥ן 11:הָעֵדֻֽת׃
+EN: On the#0 twentieth day of#0 the#1 second#0 month of#1 the#2 second#1 year, the#3 cloud was lifted from above the#4 tabernacle of#2 the#5 Testimony,
+s 0 = Introductory “and it happened” has no separate English phrase.
+g 1 = of#1 + year
+g 2 = the#2 second
+g 3 = month
+g 4 = the#1 second
+g 5 = On the twentieth
+g 6 = of#0
+g 7 = was lifted
+g 8 = the#3 cloud
+g 9 = from above
+g 10 = the#4 tabernacle
+g 11 = of#2 the Testimony
+t day = Date unit supplied with the ordinal.
+
+@ 10:12
+HE: וַיִּסְע֧וּ בְנֵֽי־יִשְׂרָאֵ֛ל לְמַסְעֵיהֶ֖ם מִמִּדְבַּ֣ר סִינָ֑י וַיִּשְׁכֹּ֥ן הֶעָנָ֖ן בְּמִדְבַּ֥ר פָּארָֽן׃
+TOK: 0:וַיִּסְע֧וּ 1:בְנֵֽי־ 2:יִשְׂרָאֵ֛ל 3:לְמַסְעֵיהֶ֖ם 4:מִמִּדְבַּ֣ר 5:סִינָ֑י 6:וַיִּשְׁכֹּ֥ן 7:הֶעָנָ֖ן 8:בְּמִדְבַּ֥ר 9:פָּארָֽן׃
+EN: and the#0 Israelites set out from#0 the#1 Wilderness#0 of#0 Sinai, traveling from#1 place#0 to place#1 until the#2 cloud settled in the#3 Wilderness#1 of#1 Paran.
+g 0 = and + set out
+g 1 2 = the#0 Israelites
+g 3 = traveling from place to place
+g 4 = from#0 the Wilderness
+g 5 = of#0 Sinai
+g 6 = until + settled
+g 7 = the#2 cloud
+g 8 = in the Wilderness
+g 9 = of#1 Paran
+
+@ 10:13
+HE: וַיִּסְע֖וּ בָּרִאשֹׁנָ֑ה עַל־פִּ֥י יְהוָ֖ה בְּיַד־מֹשֶֽׁה׃
+TOK: 0:וַיִּסְע֖וּ 1:בָּרִאשֹׁנָ֑ה 2:עַל־ 3:פִּ֥י 4:יְהוָ֖ה 5:בְּיַד־ 6:מֹשֶֽׁה׃
+EN: They set out this first time according to the LORD’s command through Moses.
+g 0 = They set out
+g 1 = this first time
+g 2 = according to
+g 3 = command
+g 4 = the LORD’s
+g 5 = through
+g 6 = Moses
+
+@ 10:14
+HE: וַיִּסַּ֞ע דֶּ֣גֶל מַחֲנֵ֧ה בְנֵֽי־יְהוּדָ֛ה בָּרִאשֹׁנָ֖ה לְצִבְאֹתָ֑ם וְעַל־צְבָא֔וֹ נַחְשׁ֖וֹן בֶּן־עַמִּינָדָֽב׃
+TOK: 0:וַיִּסַּ֞ע 1:דֶּ֣גֶל 2:מַחֲנֵ֧ה 3:בְנֵֽי־ 4:יְהוּדָ֛ה 5:בָּרִאשֹׁנָ֖ה 6:לְצִבְאֹתָ֑ם 7:וְעַל־ 8:צְבָא֔וֹ 9:נַחְשׁ֖וֹן 10:בֶּן־ 11:עַמִּינָדָֽב׃
+EN: First, the#0 divisions of#0 the#1 camp of#1 Judah set out under their standard, with Nahshon son of#2 Amminadab in command.
+g 0 = set out
+g 1 = under + standard
+g 2 = of#0 the camp
+g 3 4 = of#1 Judah
+g 5 = First
+g 6 = the#0 divisions
+g 7 = with + in command
+s 8 = “Its host” is implicit in the named division and command formula.
+g 9 = Nahshon
+g 10 = son
+g 11 = of#2 Amminadab
+t their = The Hebrew standard has no possessive suffix here.
+
+@ 10:15
+HE: וְעַ֨ל־צְבָ֔א מַטֵּ֖ה בְּנֵ֣י יִשָׂשכָ֑ר נְתַנְאֵ֖ל בֶּן־צוּעָֽר׃
+TOK: 0:וְעַ֨ל־ 1:צְבָ֔א 2:מַטֵּ֖ה 3:בְּנֵ֣י 4:יִשָׂשכָ֑ר 5:נְתַנְאֵ֖ל 6:בֶּן־ 7:צוּעָֽר׃
+EN: Nethanel son of#0 Zuar was over the#0 division of#1 the#1 tribe of#2 Issachar,
+g 0 = over
+g 1 = the#0 division
+g 2 = of#1 the tribe
+g 3 4 = of#2 Issachar
+g 5 = Nethanel
+g 6 = son
+g 7 = of#0 Zuar
+t was = Supplied copula in the verbless appointment formula.
+
+@ 10:16
+HE: וְעַ֨ל־צְבָ֔א מַטֵּ֖ה בְּנֵ֣י זְבוּלֻ֑ן אֱלִיאָ֖ב בֶּן־חֵלֽוֹן׃
+TOK: 0:וְעַ֨ל־ 1:צְבָ֔א 2:מַטֵּ֖ה 3:בְּנֵ֣י 4:זְבוּלֻ֑ן 5:אֱלִיאָ֖ב 6:בֶּן־ 7:חֵלֽוֹן׃
+EN: and Eliab son of#0 Helon was over the#0 division of#1 the#1 tribe of#2 Zebulun.
+g 0 = and + over
+g 1 = the#0 division
+g 2 = of#1 the tribe
+g 3 4 = of#2 Zebulun
+g 5 = Eliab
+g 6 = son
+g 7 = of#0 Helon
+t was = Supplied copula in the verbless appointment formula.
+
+@ 10:17
+HE: וְהוּרַ֖ד הַמִּשְׁכָּ֑ן וְנָסְע֤וּ בְנֵֽי־גֵרְשׁוֹן֙ וּבְנֵ֣י מְרָרִ֔י נֹשְׂאֵ֖י הַמִּשְׁכָּֽן׃
+TOK: 0:וְהוּרַ֖ד 1:הַמִּשְׁכָּ֑ן 2:וְנָסְע֤וּ 3:בְנֵֽי־ 4:גֵרְשׁוֹן֙ 5:וּבְנֵ֣י 6:מְרָרִ֔י 7:נֹשְׂאֵ֖י 8:הַמִּשְׁכָּֽן׃
+EN: Then the#0 tabernacle was taken down, and#0 the#1 Gershonites and#1 the#2 Merarites set out, transporting it.
+g 0 = Then + was taken down
+g 1 = the#0 tabernacle
+g 2 = and#0 + set out
+g 3 4 = the#1 Gershonites
+g 5 6 = and#1 the Merarites
+g 7 = transporting
+g 8 = it
+
+@ 10:18
+HE: וְנָסַ֗ע דֶּ֛גֶל מַחֲנֵ֥ה רְאוּבֵ֖ן לְצִבְאֹתָ֑ם וְעַל־צְבָא֔וֹ אֱלִיצ֖וּר בֶּן־שְׁדֵיאֽוּר׃
+TOK: 0:וְנָסַ֗ע 1:דֶּ֛גֶל 2:מַחֲנֵ֥ה 3:רְאוּבֵ֖ן 4:לְצִבְאֹתָ֑ם 5:וְעַל־ 6:צְבָא֔וֹ 7:אֱלִיצ֖וּר 8:בֶּן־ 9:שְׁדֵיאֽוּר׃
+EN: Then the#0 divisions of#0 the#1 camp of#1 Reuben set out under their standard, with Elizur son of#2 Shedeur in command.
+g 0 = Then + set out
+g 1 = under + standard
+g 2 = of#0 the camp
+g 3 = of#1 Reuben
+g 4 = the#0 divisions
+g 5 = with + in command
+s 6 = “Its host” is implicit in the named division and command formula.
+g 7 = Elizur
+g 8 = son
+g 9 = of#2 Shedeur
+t their = The Hebrew standard has no possessive suffix here.
+
+@ 10:19
+HE: וְעַ֨ל־צְבָ֔א מַטֵּ֖ה בְּנֵ֣י שִׁמְע֑וֹן שְׁלֻֽמִיאֵ֖ל בֶּן־צוּרִֽי שַׁדָּֽי׃
+TOK: 0:וְעַ֨ל־ 1:צְבָ֔א 2:מַטֵּ֖ה 3:בְּנֵ֣י 4:שִׁמְע֑וֹן 5:שְׁלֻֽמִיאֵ֖ל 6:בֶּן־ 7:צוּרִֽי 8:שַׁדָּֽי׃
+EN: Shelumiel son of#0 Zurishaddai was over the#0 division of#1 the#1 tribe of#2 Simeon,
+g 0 = over
+g 1 = the#0 division
+g 2 = of#1 the tribe
+g 3 4 = of#2 Simeon
+g 5 = Shelumiel
+g 6 = son
+g 7 8 = of#0 Zurishaddai
+t was = Supplied copula in the verbless appointment formula.
+
+@ 10:20
+HE: וְעַל־צְבָ֖א מַטֵּ֣ה בְנֵי־גָ֑ד אֶלְיָסָ֖ף בֶּן־דְּעוּאֵֽל׃
+TOK: 0:וְעַל־ 1:צְבָ֖א 2:מַטֵּ֣ה 3:בְנֵי־ 4:גָ֑ד 5:אֶלְיָסָ֖ף 6:בֶּן־ 7:דְּעוּאֵֽל׃
+EN: and Eliasaph son of#0 Deuel was over the#0 division of#1 the#1 tribe of#2 Gad.
+g 0 = and + over
+g 1 = the#0 division
+g 2 = of#1 the tribe
+g 3 4 = of#2 Gad
+g 5 = Eliasaph
+g 6 = son
+g 7 = of#0 Deuel
+t was = Supplied copula in the verbless appointment formula.
+
+@ 10:21
+HE: וְנָסְעוּ֙ הַקְּהָתִ֔ים נֹשְׂאֵ֖י הַמִּקְדָּ֑שׁ וְהֵקִ֥ימוּ אֶת־הַמִּשְׁכָּ֖ן עַד־בֹּאָֽם׃
+TOK: 0:וְנָסְעוּ֙ 1:הַקְּהָתִ֔ים 2:נֹשְׂאֵ֖י 3:הַמִּקְדָּ֑שׁ 4:וְהֵקִ֥ימוּ 5:אֶת־ 6:הַמִּשְׁכָּ֖ן 7:עַד־ 8:בֹּאָֽם׃
+EN: Then the#0 Kohathites set#0 out, transporting the#1 holy objects; the#2 tabernacle was to be set#1 up before their arrival.
+g 0 = Then + set#0 out
+g 1 = the#0 Kohathites
+g 2 = transporting
+g 3 = the#1 holy objects
+g 4 = was to be set up
+s 5 = Direct-object marker has no English word.
+g 6 = the#2 tabernacle
+g 7 = before
+g 8 = their arrival
+
+@ 10:22
+HE: וְנָסַ֗ע דֶּ֛גֶל מַחֲנֵ֥ה בְנֵֽי־אֶפְרַ֖יִם לְצִבְאֹתָ֑ם וְעַל־צְבָא֔וֹ אֱלִישָׁמָ֖ע בֶּן־עַמִּיהֽוּד׃
+TOK: 0:וְנָסַ֗ע 1:דֶּ֛גֶל 2:מַחֲנֵ֥ה 3:בְנֵֽי־ 4:אֶפְרַ֖יִם 5:לְצִבְאֹתָ֑ם 6:וְעַל־ 7:צְבָא֔וֹ 8:אֱלִישָׁמָ֖ע 9:בֶּן־ 10:עַמִּיהֽוּד׃
+EN: Next, the#0 divisions of#0 the#1 camp of#1 Ephraim set out under their standard, with Elishama son of#2 Ammihud in command.
+g 0 = Next + set out
+g 1 = under + standard
+g 2 = of#0 the camp
+g 3 4 = of#1 Ephraim
+g 5 = the#0 divisions
+g 6 = with + in command
+s 7 = “Its host” is implicit in the named division and command formula.
+g 8 = Elishama
+g 9 = son
+g 10 = of#2 Ammihud
+t their = The Hebrew standard has no possessive suffix here.
+
+@ 10:23
+HE: וְעַ֨ל־צְבָ֔א מַטֵּ֖ה בְּנֵ֣י מְנַשֶּׁ֑ה גַּמְלִיאֵ֖ל בֶּן־פְּדָה־צֽוּר׃
+TOK: 0:וְעַ֨ל־ 1:צְבָ֔א 2:מַטֵּ֖ה 3:בְּנֵ֣י 4:מְנַשֶּׁ֑ה 5:גַּמְלִיאֵ֖ל 6:בֶּן־ 7:פְּדָה־ 8:צֽוּר׃
+EN: Gamaliel son of#0 Pedahzur was over the#0 division of#1 the#1 tribe of#2 Manasseh,
+g 0 = over
+g 1 = the#0 division
+g 2 = of#1 the tribe
+g 3 4 = of#2 Manasseh
+g 5 = Gamaliel
+g 6 = son
+g 7 8 = of#0 Pedahzur
+t was = Supplied copula in the verbless appointment formula.
+
+@ 10:24
+HE: וְעַ֨ל־צְבָ֔א מַטֵּ֖ה בְּנֵ֣י בִנְיָמִ֑ן אֲבִידָ֖ן בֶּן־גִּדְעוֹנִֽי׃
+TOK: 0:וְעַ֨ל־ 1:צְבָ֔א 2:מַטֵּ֖ה 3:בְּנֵ֣י 4:בִנְיָמִ֑ן 5:אֲבִידָ֖ן 6:בֶּן־ 7:גִּדְעוֹנִֽי׃
+EN: and Abidan son of#0 Gideoni was over the#0 division of#1 the#1 tribe of#2 Benjamin.
+g 0 = and + over
+g 1 = the#0 division
+g 2 = of#1 the tribe
+g 3 4 = of#2 Benjamin
+g 5 = Abidan
+g 6 = son
+g 7 = of#0 Gideoni
+t was = Supplied copula in the verbless appointment formula.
+
+@ 10:25
+HE: וְנָסַ֗ע דֶּ֚גֶל מַחֲנֵ֣ה בְנֵי־דָ֔ן מְאַסֵּ֥ף לְכָל־הַֽמַּחֲנֹ֖ת לְצִבְאֹתָ֑ם וְעַל־צְבָא֔וֹ אֲחִיעֶ֖זֶר בֶּן־עַמִּישַׁדָּֽי׃
+TOK: 0:וְנָסַ֗ע 1:דֶּ֚גֶל 2:מַחֲנֵ֣ה 3:בְנֵי־ 4:דָ֔ן 5:מְאַסֵּ֥ף 6:לְכָל־ 7:הַֽמַּחֲנֹ֖ת 8:לְצִבְאֹתָ֑ם 9:וְעַל־ 10:צְבָא֔וֹ 11:אֲחִיעֶ֖זֶר 12:בֶּן־ 13:עַמִּישַׁדָּֽי׃
+EN: Finally, the#0 divisions of#0 the#1 camp of#1 Dan set out under their standard, serving as the#2 rear guard for all units, with Ahiezer son of#2 Ammishaddai in command.
+g 0 = Finally + set out
+g 1 = under + standard
+g 2 = of#0 the camp
+g 3 4 = of#1 Dan
+g 5 = serving as the rear guard
+g 6 = for all
+g 7 = units
+g 8 = the#0 divisions
+g 9 = with + in command
+s 10 = “Its host” is implicit in the named division and command formula.
+g 11 = Ahiezer
+g 12 = son
+g 13 = of#2 Ammishaddai
+t their = The Hebrew standard has no possessive suffix here.
+
+@ 10:26
+HE: וְעַל־צְבָ֔א מַטֵּ֖ה בְּנֵ֣י אָשֵׁ֑ר פַּגְעִיאֵ֖ל בֶּן־עָכְרָֽן׃
+TOK: 0:וְעַל־ 1:צְבָ֔א 2:מַטֵּ֖ה 3:בְּנֵ֣י 4:אָשֵׁ֑ר 5:פַּגְעִיאֵ֖ל 6:בֶּן־ 7:עָכְרָֽן׃
+EN: Pagiel son of#0 Ocran was over the#0 division of#1 the#1 tribe of#2 Asher,
+g 0 = over
+g 1 = the#0 division
+g 2 = of#1 the tribe
+g 3 4 = of#2 Asher
+g 5 = Pagiel
+g 6 = son
+g 7 = of#0 Ocran
+t was = Supplied copula in the verbless appointment formula.
+
+@ 10:27
+HE: וְעַ֨ל־צְבָ֔א מַטֵּ֖ה בְּנֵ֣י נַפְתָּלִ֑י אֲחִירַ֖ע בֶּן־עֵינָֽן׃
+TOK: 0:וְעַ֨ל־ 1:צְבָ֔א 2:מַטֵּ֖ה 3:בְּנֵ֣י 4:נַפְתָּלִ֑י 5:אֲחִירַ֖ע 6:בֶּן־ 7:עֵינָֽן׃
+EN: and Ahira son of#0 Enan was over the#0 division of#1 the#1 tribe of#2 Naphtali.
+g 0 = and + over
+g 1 = the#0 division
+g 2 = of#1 the tribe
+g 3 4 = of#2 Naphtali
+g 5 = Ahira
+g 6 = son
+g 7 = of#0 Enan
+t was = Supplied copula in the verbless appointment formula.
+
+@ 10:28
+HE: אֵ֛לֶּה מַסְעֵ֥י בְנֵֽי־יִשְׂרָאֵ֖ל לְצִבְאֹתָ֑ם וַיִּסָּֽעוּ׃
+TOK: 0:אֵ֛לֶּה 1:מַסְעֵ֥י 2:בְנֵֽי־ 3:יִשְׂרָאֵ֖ל 4:לְצִבְאֹתָ֑ם 5:וַיִּסָּֽעוּ׃
+EN: This was the#0 order of march for the#1 Israelite divisions as they set out.
+g 0 = This
+g 1 = the#0 order of march
+g 2 3 = the#1 Israelite
+g 4 = for + divisions
+g 5 = as they set out
+t was = Supplied copula in the summary.
+
+@ 10:29
+HE: וַיֹּ֣אמֶר מֹשֶׁ֗ה לְ֠חֹבָב בֶּן־רְעוּאֵ֣ל הַמִּדְיָנִי֮ חֹתֵ֣ן מֹשֶׁה֒ נֹסְעִ֣ים׀ אֲנַ֗חְנוּ אֶל־הַמָּקוֹם֙ אֲשֶׁ֣ר אָמַ֣ר יְהוָ֔ה אֹת֖וֹ אֶתֵּ֣ן לָכֶ֑ם לְכָ֤ה אִתָּ֙נוּ֙ וְהֵטַ֣בְנוּ לָ֔ךְ כִּֽי־יְהוָ֥ה דִּבֶּר־ט֖וֹב עַל־יִשְׂרָאֵֽל׃
+TOK: 0:וַיֹּ֣אמֶר 1:מֹשֶׁ֗ה 2:לְ֠חֹבָב 3:בֶּן־ 4:רְעוּאֵ֣ל 5:הַמִּדְיָנִי֮ 6:חֹתֵ֣ן 7:מֹשֶׁה֒ 8:נֹסְעִ֣ים׀ 9:אֲנַ֗חְנוּ 10:אֶל־ 11:הַמָּקוֹם֙ 12:אֲשֶׁ֣ר 13:אָמַ֣ר 14:יְהוָ֔ה 15:אֹת֖וֹ 16:אֶתֵּ֣ן 17:לָכֶ֑ם 18:לְכָ֤ה 19:אִתָּ֙נוּ֙ 20:וְהֵטַ֣בְנוּ 21:לָ֔ךְ 22:כִּֽי־ 23:יְהוָ֥ה 24:דִּבֶּר־ 25:ט֖וֹב 26:עַל־ 27:יִשְׂרָאֵֽל׃
+EN: Then Moses#0 said#0 to#0 Hobab, the#0 son of#0 Moses#1’ father-in-law Reuel the#1 Midianite, “We are setting out for#0 the#2 place of#1 which the#3 LORD#0 said#1: ‘I will#0 give it to#1 you#0.’ Come with us, and we will#1 treat you#1 well, for#1 the#4 LORD#1 has promised good things to#2 Israel.”
+g 0 = Then + said#0
+g 1 = Moses#0
+g 2 = to#0 Hobab
+g 3 = the#0 son
+g 4 = Reuel
+g 5 = the#1 Midianite
+g 6 = father-in-law
+g 7 = of#0 Moses
+g 8 = are setting out
+g 9 = We
+g 10 = for#0
+g 11 = the#2 place
+g 12 = of#1 which
+g 13 = said#1
+g 14 = the#3 LORD
+g 15 = it
+g 16 = I will give
+g 17 = to#1 you
+g 18 = Come
+g 19 = with us
+g 20 = and we will treat + well
+g 21 = you#1
+g 22 = for#1
+g 23 = the#4 LORD
+g 24 = has promised
+g 25 = good things
+g 26 = to#2
+g 27 = Israel
+
+@ 10:30
+HE: וַיֹּ֥אמֶר אֵלָ֖יו לֹ֣א אֵלֵ֑ךְ כִּ֧י אִם־אֶל־אַרְצִ֛י וְאֶל־מוֹלַדְתִּ֖י אֵלֵֽךְ׃
+TOK: 0:וַיֹּ֥אמֶר 1:אֵלָ֖יו 2:לֹ֣א 3:אֵלֵ֑ךְ 4:כִּ֧י 5:אִם־ 6:אֶל־ 7:אַרְצִ֛י 8:וְאֶל־ 9:מוֹלַדְתִּ֖י 10:אֵלֵֽךְ׃
+EN: “I#0 will not go,” Hobab replied. “Instead, I#1 am going back to my#0 own#0 land and my#1 own#1 people.”
+g 0 = replied
+s 1 = “To him” (Moses) is implicit in “replied.”
+g 2 = not
+g 3 = I#0 will + go
+g 4 5 = Instead
+g 6 = to
+g 7 = my#0 own land
+g 8 = and
+g 9 = my#1 own people
+g 10 = I#1 am going back
+t Hobab = Named from the preceding speech, with only the verb's subject inflection here.
+
+@ 10:31
+HE: וַיֹּ֕אמֶר אַל־נָ֖א תַּעֲזֹ֣ב אֹתָ֑נוּ כִּ֣י׀ עַל־כֵּ֣ן יָדַ֗עְתָּ חֲנֹתֵ֙נוּ֙ בַּמִּדְבָּ֔ר וְהָיִ֥יתָ לָּ֖נוּ לְעֵינָֽיִם׃
+TOK: 0:וַיֹּ֕אמֶר 1:אַל־ 2:נָ֖א 3:תַּעֲזֹ֣ב 4:אֹתָ֑נוּ 5:כִּ֣י׀ 6:עַל־ 7:כֵּ֣ן 8:יָדַ֗עְתָּ 9:חֲנֹתֵ֙נוּ֙ 10:בַּמִּדְבָּ֔ר 11:וְהָיִ֥יתָ 12:לָּ֖נוּ 13:לְעֵינָֽיִם׃
+EN: “Please do not leave us,” Moses said, “since you#0 know where we should camp in the wilderness, and you#1 can serve as our eyes.
+g 0 = said
+g 1 = do not
+g 2 = Please
+g 3 = leave
+g 4 = us
+g 5 6 7 = since
+g 8 = you#0 know
+g 9 = where we should camp
+g 10 = in the wilderness
+g 11 = and you can serve
+g 12 = our
+g 13 = as + eyes
+t Moses = Named from the exchange, with only the verb's subject inflection here.
+
+@ 10:32
+HE: וְהָיָ֖ה כִּי־תֵלֵ֣ךְ עִמָּ֑נוּ וְהָיָ֣ה׀ הַטּ֣וֹב הַה֗וּא אֲשֶׁ֨ר יֵיטִ֧יב יְהוָ֛ה עִמָּ֖נוּ וְהֵטַ֥בְנוּ לָֽךְ׃
+TOK: 0:וְהָיָ֖ה 1:כִּי־ 2:תֵלֵ֣ךְ 3:עִמָּ֑נוּ 4:וְהָיָ֣ה׀ 5:הַטּ֣וֹב 6:הַה֗וּא 7:אֲשֶׁ֨ר 8:יֵיטִ֧יב 9:יְהוָ֛ה 10:עִמָּ֖נוּ 11:וְהֵטַ֥בְנוּ 12:לָֽךְ׃
+EN: If you#0 come with#0 us#0, we will share with#1 you#1 whatever good things the LORD gives us#1.”
+s 0 = First “and it will happen” is implicit in the conditional.
+g 1 = If
+g 2 = you#0 come
+g 3 = with#0 us
+s 4 = Second “and it will happen” is implicit in the consequence.
+g 5 = good things
+s 6 = Demonstrative “that” is absorbed by the free relative.
+g 7 = whatever
+g 8 = gives
+g 9 = the LORD
+g 10 = us#1
+g 11 = we will share
+g 12 = with#1 you
+
+@ 10:33
+HE: וַיִּסְעוּ֙ מֵהַ֣ר יְהוָ֔ה דֶּ֖רֶךְ שְׁלֹ֣שֶׁת יָמִ֑ים וַאֲר֨וֹן בְּרִית־יְהוָ֜ה נֹסֵ֣עַ לִפְנֵיהֶ֗ם דֶּ֚רֶךְ שְׁלֹ֣שֶׁת יָמִ֔ים לָת֥וּר לָהֶ֖ם מְנוּחָֽה׃
+TOK: 0:וַיִּסְעוּ֙ 1:מֵהַ֣ר 2:יְהוָ֔ה 3:דֶּ֖רֶךְ 4:שְׁלֹ֣שֶׁת 5:יָמִ֑ים 6:וַאֲר֨וֹן 7:בְּרִית־ 8:יְהוָ֜ה 9:נֹסֵ֣עַ 10:לִפְנֵיהֶ֗ם 11:דֶּ֚רֶךְ 12:שְׁלֹ֣שֶׁת 13:יָמִ֔ים 14:לָת֥וּר 15:לָהֶ֖ם 16:מְנוּחָֽה׃
+EN: So they set out on a#0 three#0-day journey from the#0 mountain of#0 the#1 LORD#0, with the#2 ark of#1 the#3 covenant of#2 the#4 LORD#1 traveling ahead of#3 them#0 for#0 those three#1 days to seek a#1 resting place for#1 them#1.
+g 0 = So they set out
+g 1 = from the mountain
+g 2 = of#0 the LORD
+g 3 = on a + journey
+g 4 = three#0
+g 5 = day
+g 6 = with the ark
+g 7 = of#1 the covenant
+g 8 = of#2 the LORD
+g 9 = traveling
+g 10 = ahead of them
+g 11 = for#0
+g 12 = three#1
+g 13 = days
+g 14 = to seek
+g 15 = for#1 them
+g 16 = a#1 resting place
+t those = English supplies the demonstrative referring back to the first three days.
+
+@ 10:34
+HE: וַעֲנַ֧ן יְהוָ֛ה עֲלֵיהֶ֖ם יוֹמָ֑ם בְּנָסְעָ֖ם מִן־הַֽמַּחֲנֶֽה׃׆
+TOK: 0:וַעֲנַ֧ן 1:יְהוָ֛ה 2:עֲלֵיהֶ֖ם 3:יוֹמָ֑ם 4:בְּנָסְעָ֖ם 5:מִן־ 6:הַֽמַּחֲנֶֽה׃׆
+EN: And the#0 cloud of the#1 LORD was over them by day when they set out from the#2 camp.
+g 0 = And the cloud
+g 1 = of the LORD
+g 2 = over them
+g 3 = by day
+g 4 = when they set out
+g 5 = from
+g 6 = the#2 camp
+t was = Supplied copula in the prepositional predicate.
+
+@ 10:35
+HE: וַיְהִ֛י בִּנְסֹ֥עַ הָאָרֹ֖ן וַיֹּ֣אמֶר מֹשֶׁ֑ה קוּמָ֣ה׀ יְהוָ֗ה וְיָפֻ֙צוּ֙ אֹֽיְבֶ֔יךָ וְיָנֻ֥סוּ מְשַׂנְאֶ֖יךָ מִפָּנֶֽיךָ׃
+TOK: 0:וַיְהִ֛י 1:בִּנְסֹ֥עַ 2:הָאָרֹ֖ן 3:וַיֹּ֣אמֶר 4:מֹשֶׁ֑ה 5:קוּמָ֣ה׀ 6:יְהוָ֗ה 7:וְיָפֻ֙צוּ֙ 8:אֹֽיְבֶ֔יךָ 9:וְיָנֻ֥סוּ 10:מְשַׂנְאֶ֖יךָ 11:מִפָּנֶֽיךָ׃
+EN: Whenever the ark set out, Moses would say,  “Rise up, O LORD! May Your enemies be scattered; may those who hate You#0 flee before You#1.”
+s 0 = Introductory scene-setting “and it happened” has no separate English phrase.
+g 1 = Whenever + set out
+g 2 = the ark
+g 3 = would say
+g 4 = Moses
+g 5 = Rise up
+g 6 = O LORD
+g 7 = May + be scattered
+g 8 = Your enemies
+g 9 = may + flee
+g 10 = those who hate You
+g 11 = before You
+
+@ 10:36
+HE: וּבְנֻחֹ֖ה יֹאמַ֑ר שׁוּבָ֣ה יְהוָ֔ה רִֽבְב֖וֹת אַלְפֵ֥י יִשְׂרָאֵֽל׃׆
+TOK: 0:וּבְנֻחֹ֖ה 1:יֹאמַ֑ר 2:שׁוּבָ֣ה 3:יְהוָ֔ה 4:רִֽבְב֖וֹת 5:אַלְפֵ֥י 6:יִשְׂרָאֵֽל׃׆
+EN: And when it came to#0 rest, he would say:  “Return, O LORD, to#1 the countless thousands of Israel.”
+g 0 = And when it came to rest
+g 1 = he would say
+g 2 = Return + to#1
+g 3 = O LORD
+g 4 = the countless
+g 5 = thousands
+g 6 = of Israel

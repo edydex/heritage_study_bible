@@ -1,0 +1,623 @@
+# Old Testament BSB review: Exodus 14
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 14:1
+HE: וַיְדַבֵּ֥ר יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃
+TOK: 0:וַיְדַבֵּ֥ר 1:יְהֹוָ֖ה 2:אֶל־ 3:מֹשֶׁ֥ה 4:לֵּאמֹֽר׃
+EN: Then the LORD said to Moses,
+g 0 = Then + said
+g 1 = the LORD
+g 2 = to
+g 3 = Moses
+s 4 = לֵאמֹר (saying) introduces the following quotation without a separate English word.
+
+@ 14:2
+HE: דַּבֵּר֮ אֶל־בְּנֵ֣י יִשְׂרָאֵל֒ וְיָשֻׁ֗בוּ וְיַחֲנוּ֙ לִפְנֵי֙ פִּ֣י הַחִירֹ֔ת בֵּ֥ין מִגְדֹּ֖ל וּבֵ֣ין הַיָּ֑ם לִפְנֵי֙ בַּ֣עַל צְפֹ֔ן נִכְח֥וֹ תַחֲנ֖וּ עַל־הַיָּֽם׃
+TOK: 0:דַּבֵּר֮ 1:אֶל־ 2:בְּנֵ֣י 3:יִשְׂרָאֵל֒ 4:וְיָשֻׁ֗בוּ 5:וְיַחֲנוּ֙ 6:לִפְנֵי֙ 7:פִּ֣י 8:הַחִירֹ֔ת 9:בֵּ֥ין 10:מִגְדֹּ֖ל 11:וּבֵ֣ין 12:הַיָּ֑ם 13:לִפְנֵי֙ 14:בַּ֣עַל 15:צְפֹ֔ן 16:נִכְח֥וֹ 17:תַחֲנ֖וּ 18:עַל־ 19:הַיָּֽם׃
+EN: “Tell the#0 Israelites to#0 turn back and#0 encamp#0 before Pi-hahiroth, between Migdol and#1 the#1 sea#0. You are to#1 encamp#1 by the#2 sea#1, directly opposite Baal-zephon.
+g 0 1 = Tell
+g 2 3 = the#0 Israelites
+g 4 = to#0 turn back
+g 5 = and#0 encamp
+g 6 = before
+g 7 8 = Pi-hahiroth
+g 9 = between
+g 10 = Migdol
+g 11 = and#1
+g 12 = the#1 sea
+g 13 = opposite
+g 14 15 = Baal-zephon
+g 16 = directly
+g 17 = You are to encamp
+g 18 = by
+g 19 = the#2 sea
+
+@ 14:3
+HE: וְאָמַ֤ר פַּרְעֹה֙ לִבְנֵ֣י יִשְׂרָאֵ֔ל נְבֻכִ֥ים הֵ֖ם בָּאָ֑רֶץ סָגַ֥ר עֲלֵיהֶ֖ם הַמִּדְבָּֽר׃
+TOK: 0:וְאָמַ֤ר 1:פַּרְעֹה֙ 2:לִבְנֵ֣י 3:יִשְׂרָאֵ֔ל 4:נְבֻכִ֥ים 5:הֵ֖ם 6:בָּאָ֑רֶץ 7:סָגַ֥ר 8:עֲלֵיהֶ֖ם 9:הַמִּדְבָּֽר׃
+EN: For Pharaoh will say of the#0 Israelites, ‘They are wandering the#1 land in#0 confusion; the#2 wilderness has boxed them in#1.’
+g 0 = For + will say
+g 1 = Pharaoh
+g 2 3 = of the Israelites
+g 4 = are wandering + in#0 confusion // The BSB renders the predicate “are bewildered” as confused wandering.
+g 5 = They
+g 6 = the#1 land
+g 7 = has boxed + in#1
+g 8 = them
+g 9 = the#2 wilderness
+
+@ 14:4
+HE: וְחִזַּקְתִּ֣י אֶת־לֵב־פַּרְעֹה֮ וְרָדַ֣ף אַחֲרֵיהֶם֒ וְאִכָּבְדָ֤ה בְּפַרְעֹה֙ וּבְכָל־חֵיל֔וֹ וְיָדְע֥וּ מִצְרַ֖יִם כִּֽי־אֲנִ֣י יְהוָ֑ה וַיַּֽעֲשׂוּ־כֵֽן׃
+TOK: 0:וְחִזַּקְתִּ֣י 1:אֶת־ 2:לֵב־ 3:פַּרְעֹה֮ 4:וְרָדַ֣ף 5:אַחֲרֵיהֶם֒ 6:וְאִכָּבְדָ֤ה 7:בְּפַרְעֹה֙ 8:וּבְכָל־ 9:חֵיל֔וֹ 10:וְיָדְע֥וּ 11:מִצְרַ֖יִם 12:כִּֽי־ 13:אֲנִ֣י 14:יְהוָ֑ה 15:וַיַּֽעֲשׂוּ־ 16:כֵֽן׃
+EN: And I#0 will#0 harden Pharaoh’s heart so that#0 he will#1 pursue them. But I#1 will#2 gain honor by means of Pharaoh and#0 all his army, and#1 the#0 Egyptians will#3 know that#1 I#2 am the#1 LORD.”  So this is what the#2 Israelites did.
+g 0 = And I will harden
+g 2 = heart
+g 3 = Pharaoh’s
+g 4 = so that he will pursue
+g 5 = them
+g 6 = But I will gain honor
+g 7 = by means of Pharaoh
+g 8 = and#0 all
+g 9 = his army
+g 10 = and#1 + will#3 know
+g 11 = the#0 Egyptians
+g 12 = that#1
+g 13 = I#2
+g 14 = the#1 LORD
+g 15 = So + did
+g 16 = what // כֵּן (so) is rendered by “what” in the BSB's explanatory frame.
+s 1 = The object marker has no English counterpart.
+t this is = Supplied explanatory frame.
+t the#2 Israelites = Supplied name for the plural subject expressed only by the verb ending.
+t am = Supplied copula after the printed pronoun אֲנִי.
+
+@ 14:5
+HE: וַיֻּגַּד֙ לְמֶ֣לֶךְ מִצְרַ֔יִם כִּ֥י בָרַ֖ח הָעָ֑ם וַ֠יֵּהָפֵךְ לְבַ֨ב פַּרְעֹ֤ה וַעֲבָדָיו֙ אֶל־הָעָ֔ם וַיֹּֽאמרוּ֙ מַה־זֹּ֣את עָשִׂ֔ינוּ כִּֽי־שִׁלַּ֥חְנוּ אֶת־יִשְׂרָאֵ֖ל מֵעָבְדֵֽנוּ׃
+TOK: 0:וַיֻּגַּד֙ 1:לְמֶ֣לֶךְ 2:מִצְרַ֔יִם 3:כִּ֥י 4:בָרַ֖ח 5:הָעָ֑ם 6:וַ֠יֵּהָפֵךְ 7:לְבַ֨ב 8:פַּרְעֹ֤ה 9:וַעֲבָדָיו֙ 10:אֶל־ 11:הָעָ֔ם 12:וַיֹּֽאמרוּ֙ 13:מַה־ 14:זֹּ֣את 15:עָשִׂ֔ינוּ 16:כִּֽי־ 17:שִׁלַּ֥חְנוּ 18:אֶת־ 19:יִשְׂרָאֵ֖ל 20:מֵעָבְדֵֽנוּ׃
+EN: When the#0 king of Egypt was told that the#1 people had fled, Pharaoh and#0 his officials changed their minds about them and#1 said, “What have#0 we done? We have#1 released Israel from serving us.”
+g 0 = When + was told
+g 1 = the#0 king
+g 2 = of Egypt
+g 3 = that
+g 4 = had fled
+g 5 = the#1 people
+g 6 = changed
+g 7 = minds
+g 8 = Pharaoh
+g 9 = and#0 his officials
+g 10 = about
+g 11 = them
+g 12 = and#1 said
+g 13 = What
+g 15 = have#0 we done
+g 17 = We have released
+g 19 = Israel
+g 20 = from serving us
+s 14 = BSB leaves the demonstrative זֹאת (this) implicit in “What have we done?”.
+s 16 = BSB starts a new sentence without a separate conjunction for כִּי.
+s 18 = The object marker has no English counterpart.
+t their = Supplied possessive after the BSB makes the owners of the heart its English subject.
+
+@ 14:6
+HE: וַיֶּאְסֹ֖ר אֶת־רִכְבּ֑וֹ וְאֶת־עַמּ֖וֹ לָקַ֥ח עִמּֽוֹ׃
+TOK: 0:וַיֶּאְסֹ֖ר 1:אֶת־ 2:רִכְבּ֑וֹ 3:וְאֶת־ 4:עַמּ֖וֹ 5:לָקַ֥ח 6:עִמּֽוֹ׃
+EN: So Pharaoh prepared his#0 chariot and took his#1 army with him.
+g 0 = So + prepared
+g 2 = his#0 chariot
+g 3 = and
+g 4 = his#1 army
+g 5 = took
+g 6 = with him
+s 1 = The object marker has no English counterpart.
+t Pharaoh = Supplied name for the subject expressed only by the verb ending.
+
+@ 14:7
+HE: וַיִּקַּ֗ח שֵׁשׁ־מֵא֥וֹת רֶ֙כֶב֙ בָּח֔וּר וְכֹ֖ל רֶ֣כֶב מִצְרָ֑יִם וְשָׁלִשִׁ֖ם עַל־כֻּלּֽוֹ׃
+TOK: 0:וַיִּקַּ֗ח 1:שֵׁשׁ־ 2:מֵא֥וֹת 3:רֶ֙כֶב֙ 4:בָּח֔וּר 5:וְכֹ֖ל 6:רֶ֣כֶב 7:מִצְרָ֑יִם 8:וְשָׁלִשִׁ֖ם 9:עַל־ 10:כֻּלּֽוֹ׃
+EN: He took 600 of#0 the#0 best chariots#0, and all#0 the#1 other chariots#1 of#1 Egypt, with officers over all#1 of#2 them.
+g 0 = He took
+g 1 2 = 600
+g 3 = chariots#0
+g 4 = of#0 the best
+g 5 = and all
+g 6 = the#1 + chariots#1
+g 7 = of#1 Egypt
+g 8 = with officers
+g 9 = over
+g 10 = all#1 of them
+t other = Supplied distinction between the chosen chariots and the remaining ones.
+
+@ 14:8
+HE: וַיְחַזֵּ֣ק יְהֹוָ֗ה אֶת־לֵ֤ב פַּרְעֹה֙ מֶ֣לֶךְ מִצְרַ֔יִם וַיִּרְדֹּ֕ף אַחֲרֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל וּבְנֵ֣י יִשְׂרָאֵ֔ל יֹצְאִ֖ים בְּיָ֥ד רָמָֽה׃
+TOK: 0:וַיְחַזֵּ֣ק 1:יְהֹוָ֗ה 2:אֶת־ 3:לֵ֤ב 4:פַּרְעֹה֙ 5:מֶ֣לֶךְ 6:מִצְרַ֔יִם 7:וַיִּרְדֹּ֕ף 8:אַחֲרֵ֖י 9:בְּנֵ֣י 10:יִשְׂרָאֵ֑ל 11:וּבְנֵ֣י 12:יִשְׂרָאֵ֔ל 13:יֹצְאִ֖ים 14:בְּיָ֥ד 15:רָמָֽה׃
+EN: And the#0 LORD hardened the#1 heart of#0 Pharaoh king of#1 Egypt so that he pursued the#2 Israelites, who were marching out defiantly.
+g 0 = And + hardened
+g 1 = the#0 LORD
+g 3 = the#1 heart
+g 4 = of#0 Pharaoh
+g 5 = king
+g 6 = of#1 Egypt
+g 7 = so that he pursued
+g 9 10 = the#2 Israelites
+g 13 = who were marching out
+g 14 15 = defiantly // בְּיָד רָמָה (with a raised hand) describes their bold departure.
+s 2 = The object marker has no English counterpart.
+s 8 = BSB's direct object after “pursued” leaves אַחֲרֵי (after) implicit.
+s 11 12 = BSB turns the repeated Israelites into a relative clause.
+
+@ 14:9
+HE: וַיִּרְדְּפ֨וּ מִצְרַ֜יִם אַחֲרֵיהֶ֗ם וַיַּשִׂ֤יגוּ אוֹתָם֙ חֹנִ֣ים עַל־הַיָּ֔ם כָּל־סוּס֙ רֶ֣כֶב פַּרְעֹ֔ה וּפָרָשָׁ֖יו וְחֵיל֑וֹ עַל־פִּי֙ הַֽחִירֹ֔ת לִפְנֵ֖י בַּ֥עַל צְפֹֽן׃
+TOK: 0:וַיִּרְדְּפ֨וּ 1:מִצְרַ֜יִם 2:אַחֲרֵיהֶ֗ם 3:וַיַּשִׂ֤יגוּ 4:אוֹתָם֙ 5:חֹנִ֣ים 6:עַל־ 7:הַיָּ֔ם 8:כָּל־ 9:סוּס֙ 10:רֶ֣כֶב 11:פַּרְעֹ֔ה 12:וּפָרָשָׁ֖יו 13:וְחֵיל֑וֹ 14:עַל־ 15:פִּי֙ 16:הַֽחִירֹ֔ת 17:לִפְנֵ֖י 18:בַּ֥עַל 19:צְפֹֽן׃
+EN: The Egyptians—all Pharaoh’s horses and#0 chariots, horsemen and#1 troops—pursued the#0 Israelites and#2 overtook them as they camped by the#1 sea near Pi-hahiroth, opposite Baal-zephon.
+g 0 = pursued
+g 1 = The Egyptians
+g 3 = and#2 + overtook
+g 4 = them
+g 5 = as they camped
+g 6 = by
+g 7 = the#1 sea
+g 8 = all
+g 9 = horses
+g 10 = chariots
+g 11 = Pharaoh’s
+g 12 = horsemen
+g 13 = and#1 troops
+g 14 = near
+g 15 16 = Pi-hahiroth
+g 17 = opposite
+g 18 19 = Baal-zephon
+s 2 = אַחֲרֵיהֶם (after them) has no separate English word after “pursued”.
+t and#0 = Supplied connective in the English list; רֶכֶב lacks waw.
+t the#0 Israelites = Supplied name for the people indicated by the suffix of אַחֲרֵיהֶם.
+
+@ 14:10
+HE: וּפַרְעֹ֖ה הִקְרִ֑יב וַיִּשְׂאוּ֩ בְנֵֽי־יִשְׂרָאֵ֨ל אֶת־עֵינֵיהֶ֜ם וְהִנֵּ֥ה מִצְרַ֣יִם׀ נֹסֵ֣עַ אַחֲרֵיהֶ֗ם וַיִּֽירְאוּ֙ מְאֹ֔ד וַיִּצְעֲק֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל אֶל־יְהוָֽה׃
+TOK: 0:וּפַרְעֹ֖ה 1:הִקְרִ֑יב 2:וַיִּשְׂאוּ֩ 3:בְנֵֽי־ 4:יִשְׂרָאֵ֨ל 5:אֶת־ 6:עֵינֵיהֶ֜ם 7:וְהִנֵּ֥ה 8:מִצְרַ֣יִם׀ 9:נֹסֵ֣עַ 10:אַחֲרֵיהֶ֗ם 11:וַיִּֽירְאוּ֙ 12:מְאֹ֔ד 13:וַיִּצְעֲק֥וּ 14:בְנֵֽי־ 15:יִשְׂרָאֵ֖ל 16:אֶל־ 17:יְהוָֽה׃
+EN: As Pharaoh approached, the#0 Israelites looked up and#0 saw the#1 Egyptians marching after them, and#1 they were terrified and#2 cried out to the#2 LORD.
+g 0 = As Pharaoh
+g 1 = approached
+g 2 = looked up
+g 3 4 = the#0 Israelites
+g 7 = and#0 saw
+g 8 = the#1 Egyptians
+g 9 = marching
+g 10 = after them
+g 11 = and#1 they were terrified
+g 13 = and#2 cried out
+g 16 = to
+g 17 = the#2 LORD
+s 5 = The object marker has no English counterpart.
+s 6 = עֵינֵיהֶם (their eyes) is implicit in “looked up” and separated from its verb.
+s 12 = BSB conveys the intensity of מְאֹד in “terrified”.
+s 14 15 = The second “Israelites” is implicit in the English coordination.
+
+@ 14:11
+HE: וַיֹּאמְרוּ֮ אֶל־מֹשֶׁה֒ הַֽמִבְּלִ֤י אֵין־קְבָרִים֙ בְּמִצְרַ֔יִם לְקַחְתָּ֖נוּ לָמ֣וּת בַּמִּדְבָּ֑ר מַה־זֹּאת֙ עָשִׂ֣יתָ לָּ֔נוּ לְהוֹצִיאָ֖נוּ מִמִּצְרָֽיִם׃
+TOK: 0:וַיֹּאמְרוּ֮ 1:אֶל־ 2:מֹשֶׁה֒ 3:הַֽמִבְּלִ֤י 4:אֵין־ 5:קְבָרִים֙ 6:בְּמִצְרַ֔יִם 7:לְקַחְתָּ֖נוּ 8:לָמ֣וּת 9:בַּמִּדְבָּ֑ר 10:מַה־ 11:זֹּאת֙ 12:עָשִׂ֣יתָ 13:לָּ֔נוּ 14:לְהוֹצִיאָ֖נוּ 15:מִמִּצְרָֽיִם׃
+EN: They said to#0 Moses, “Was it because there were no graves in Egypt#0 that you#0 brought us#0 into the wilderness to#1 die? What have you#1 done to#2 us#1 by bringing us#2 out of Egypt#1?
+g 0 = They said
+g 1 = to#0
+g 2 = Moses
+g 3 = Was it because
+g 4 = there were no
+g 5 = graves
+g 6 = in Egypt
+g 7 = that you brought us
+g 8 = to#1 die
+g 9 = into the wilderness
+g 10 = What
+g 12 = have you done
+g 13 = to#2 us
+g 14 = by bringing us out
+g 15 = of Egypt
+s 11 = The demonstrative זֹאת is implicit in “What have you done?”.
+
+@ 14:12
+HE: הֲלֹא־זֶ֣ה הַדָּבָ֗ר אֲשֶׁר֩ דִּבַּ֨רְנוּ אֵלֶ֤יךָ בְמִצְרַ֙יִם֙ לֵאמֹ֔ר חֲדַ֥ל מִמֶּ֖נּוּ וְנַֽעַבְדָ֣ה אֶת־מִצְרָ֑יִם כִּ֣י ט֥וֹב לָ֙נוּ֙ עֲבֹ֣ד אֶת־מִצְרַ֔יִם מִמֻּתֵ֖נוּ בַּמִּדְבָּֽר׃
+TOK: 0:הֲלֹא־ 1:זֶ֣ה 2:הַדָּבָ֗ר 3:אֲשֶׁר֩ 4:דִּבַּ֨רְנוּ 5:אֵלֶ֤יךָ 6:בְמִצְרַ֙יִם֙ 7:לֵאמֹ֔ר 8:חֲדַ֥ל 9:מִמֶּ֖נּוּ 10:וְנַֽעַבְדָ֣ה 11:אֶת־ 12:מִצְרָ֑יִם 13:כִּ֣י 14:ט֥וֹב 15:לָ֙נוּ֙ 16:עֲבֹ֣ד 17:אֶת־ 18:מִצְרַ֔יִם 19:מִמֻּתֵ֖נוּ 20:בַּמִּדְבָּֽר׃
+EN: Did we#0 not say to#0 you in#0 Egypt, ‘Leave us#0 alone so that we#1 may serve#0 the#0 Egyptians#0’? For it would have been better for us#1 to#1 serve#1 the#1 Egyptians#1 than to#2 die in#1 the#2 wilderness.”
+g 0 = Did + not
+g 4 = we#0 + say
+g 5 = to#0 you
+g 6 = in#0 Egypt
+g 8 = Leave + alone
+g 9 = us#0
+g 10 = so that we may serve
+g 12 = the#0 Egyptians
+g 13 = For
+g 14 = better
+g 15 = for us
+g 16 = to#1 serve
+g 18 = the#1 Egyptians
+g 19 = than to die
+g 20 = in#1 the wilderness
+s 1 2 3 = BSB omits the wording “this is the thing which” in the rephrased question.
+s 7 = לֵאמֹר (saying) introduces the quoted request without a separate word.
+s 11 17 = The object markers have no English counterpart.
+t it would have been = Supplied subject, modal and copula before the comparative adjective.
+
+@ 14:13
+HE: וַיֹּ֨אמֶר מֹשֶׁ֣ה אֶל־הָעָם֮ אַל־תִּירָאוּ֒ הִֽתְיַצְב֗וּ וּרְאוּ֙ אֶת־יְשׁוּעַ֣ת יְהוָ֔ה אֲשֶׁר־יַעֲשֶׂ֥ה לָכֶ֖ם הַיּ֑וֹם כִּ֗י אֲשֶׁ֨ר רְאִיתֶ֤ם אֶת־מִצְרַ֙יִם֙ הַיּ֔וֹם לֹ֥א תֹסִ֛יפוּ לִרְאֹתָ֥ם ע֖וֹד עַד־עוֹלָֽם׃
+TOK: 0:וַיֹּ֨אמֶר 1:מֹשֶׁ֣ה 2:אֶל־ 3:הָעָם֮ 4:אַל־ 5:תִּירָאוּ֒ 6:הִֽתְיַצְב֗וּ 7:וּרְאוּ֙ 8:אֶת־ 9:יְשׁוּעַ֣ת 10:יְהוָ֔ה 11:אֲשֶׁר־ 12:יַעֲשֶׂ֥ה 13:לָכֶ֖ם 14:הַיּ֑וֹם 15:כִּ֗י 16:אֲשֶׁ֨ר 17:רְאִיתֶ֤ם 18:אֶת־ 19:מִצְרַ֙יִם֙ 20:הַיּ֔וֹם 21:לֹ֥א 22:תֹסִ֛יפוּ 23:לִרְאֹתָ֥ם 24:ע֖וֹד 25:עַד־ 26:עוֹלָֽם׃
+EN: But Moses told the#0 people, “Do not be afraid. Stand firm and you#0 will#0 see#0 the#1 LORD’s salvation, which He will#1 accomplish for#0 you#1 today#0; for#1 the#2 Egyptians you#2 see#1 today#1, you#3 will#2 never see#2 again.
+g 0 = But + told
+g 1 = Moses
+g 3 = the#0 people
+g 4 = Do not
+g 5 = be afraid
+g 6 = Stand firm
+g 7 = and you will see
+g 9 = salvation
+g 10 = the#1 LORD’s
+g 11 = which
+g 12 = He will accomplish
+g 13 = for#0 you
+g 14 = today#0
+g 15 = for#1
+g 17 = you#2 see
+g 19 = the#2 Egyptians
+g 20 = today#1
+g 21 25 26 = never // The negative with עַד־עוֹלָם (forever) gives “never”.
+g 22 = you#3 will
+g 23 = see#2
+g 24 = again
+s 2 = BSB uses the people directly as the object of “told”.
+s 8 18 = The object markers have no English counterpart.
+s 16 = The relative marker is implicit in “the Egyptians you see”.
+
+@ 14:14
+HE: יְהוָ֖ה יִלָּחֵ֣ם לָכֶ֑ם וְאַתֶּ֖ם תַּחֲרִישֽׁוּן׃
+TOK: 0:יְהוָ֖ה 1:יִלָּחֵ֣ם 2:לָכֶ֑ם 3:וְאַתֶּ֖ם 4:תַּחֲרִישֽׁוּן׃
+EN: The LORD will fight for you#0; you#1 need only to be still.”
+g 0 = The LORD
+g 1 = will fight
+g 2 = for you
+g 3 = you#1
+g 4 = need only to be still
+
+@ 14:15
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה מַה־תִּצְעַ֖ק אֵלָ֑י דַּבֵּ֥ר אֶל־בְּנֵי־יִשְׂרָאֵ֖ל וְיִסָּֽעוּ׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:מַה־ 5:תִּצְעַ֖ק 6:אֵלָ֑י 7:דַּבֵּ֥ר 8:אֶל־ 9:בְּנֵי־ 10:יִשְׂרָאֵ֖ל 11:וְיִסָּֽעוּ׃
+EN: Then the#0 LORD said to#0 Moses, “Why are you crying out to#1 Me? Tell the#1 Israelites to#2 go forward.
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to#0
+g 3 = Moses
+g 4 = Why
+g 5 = are you crying out
+g 6 = to#1 Me
+g 7 8 = Tell
+g 9 10 = the#1 Israelites
+g 11 = to#2 go forward
+
+@ 14:16
+HE: וְאַתָּ֞ה הָרֵ֣ם אֶֽת־מַטְּךָ֗ וּנְטֵ֧ה אֶת־יָדְךָ֛ עַל־הַיָּ֖ם וּבְקָעֵ֑הוּ וְיָבֹ֧אוּ בְנֵֽי־יִשְׂרָאֵ֛ל בְּת֥וֹךְ הַיָּ֖ם בַּיַּבָּשָֽׁה׃
+TOK: 0:וְאַתָּ֞ה 1:הָרֵ֣ם 2:אֶֽת־ 3:מַטְּךָ֗ 4:וּנְטֵ֧ה 5:אֶת־ 6:יָדְךָ֛ 7:עַל־ 8:הַיָּ֖ם 9:וּבְקָעֵ֑הוּ 10:וְיָבֹ֧אוּ 11:בְנֵֽי־ 12:יִשְׂרָאֵ֛ל 13:בְּת֥וֹךְ 14:הַיָּ֖ם 15:בַּיַּבָּשָֽׁה׃
+EN: And as for you, lift up your#0 staff and#0 stretch out your#1 hand over the#0 sea#0 and#1 divide it, so that the#1 Israelites can go through the#2 sea#1 on dry ground.
+g 0 = And as for you
+g 1 = lift up
+g 3 = your#0 staff
+g 4 = and#0 stretch out
+g 6 = your#1 hand
+g 7 = over
+g 8 = the#0 sea
+g 9 = and#1 divide it
+g 10 = so that + can go
+g 11 12 = the#1 Israelites
+g 13 = through
+g 14 = the#2 sea
+g 15 = on dry ground
+s 2 5 = The object markers have no English counterpart.
+
+@ 14:17
+HE: וַאֲנִ֗י הִנְנִ֤י מְחַזֵּק֙ אֶת־לֵ֣ב מִצְרַ֔יִם וְיָבֹ֖אוּ אַחֲרֵיהֶ֑ם וְאִכָּבְדָ֤ה בְּפַרְעֹה֙ וּבְכָל־חֵיל֔וֹ בְּרִכְבּ֖וֹ וּבְפָרָשָֽׁיו׃
+TOK: 0:וַאֲנִ֗י 1:הִנְנִ֤י 2:מְחַזֵּק֙ 3:אֶת־ 4:לֵ֣ב 5:מִצְרַ֔יִם 6:וְיָבֹ֖אוּ 7:אַחֲרֵיהֶ֑ם 8:וְאִכָּבְדָ֤ה 9:בְּפַרְעֹה֙ 10:וּבְכָל־ 11:חֵיל֔וֹ 12:בְּרִכְבּ֖וֹ 13:וּבְפָרָשָֽׁיו׃
+EN: And I#0 will#0 harden the#0 hearts of#0 the#1 Egyptians so that they will#1 go in after them. Then I#1 will#2 gain honor by means of#1 Pharaoh and#0 all his army and#1 chariots and#2 horsemen.
+g 0 = And I
+g 2 = will#0 harden
+g 4 = the#0 hearts
+g 5 = of#0 the Egyptians
+g 6 = so that they will go in
+g 7 = after them
+g 8 = Then I will gain honor
+g 9 = by means of Pharaoh
+g 10 = and#0 all
+g 11 = his army
+g 12 = chariots
+g 13 = and#2 horsemen
+s 1 = הִנְנִי (behold me) has no separate English expression after “And I”.
+s 3 = The object marker has no English counterpart.
+t and#1 = Supplied connective before the chariots, where בְּרִכְבּוֹ lacks waw.
+
+@ 14:18
+HE: וְיָדְע֥וּ מִצְרַ֖יִם כִּי־אֲנִ֣י יְהוָ֑ה בְּהִכָּבְדִ֣י בְּפַרְעֹ֔ה בְּרִכְבּ֖וֹ וּבְפָרָשָֽׁיו׃
+TOK: 0:וְיָדְע֥וּ 1:מִצְרַ֖יִם 2:כִּי־ 3:אֲנִ֣י 4:יְהוָ֑ה 5:בְּהִכָּבְדִ֣י 6:בְּפַרְעֹ֔ה 7:בְּרִכְבּ֖וֹ 8:וּבְפָרָשָֽׁיו׃
+EN: The Egyptians will know that I#0 am#0 the LORD when I#1 am#1 honored through Pharaoh, his#0 chariots, and his#1 horsemen.”
+g 0 = will know
+g 1 = The Egyptians
+g 2 = that
+g 3 = I#0
+g 4 = the LORD
+g 5 = when I am honored
+g 6 = through Pharaoh
+g 7 = his#0 chariots
+g 8 = and his horsemen
+t am#0 = Supplied copula after the printed pronoun אֲנִי.
+
+@ 14:19
+HE: וַיִּסַּ֞ע מַלְאַ֣ךְ הָאֱלֹהִ֗ים הַהֹלֵךְ֙ לִפְנֵי֙ מַחֲנֵ֣ה יִשְׂרָאֵ֔ל וַיֵּ֖לֶךְ מֵאַחֲרֵיהֶ֑ם וַיִּסַּ֞ע עַמּ֤וּד הֶֽעָנָן֙ מִפְּנֵיהֶ֔ם וַיַּֽעֲמֹ֖ד מֵאַחֲרֵיהֶֽם׃
+TOK: 0:וַיִּסַּ֞ע 1:מַלְאַ֣ךְ 2:הָאֱלֹהִ֗ים 3:הַהֹלֵךְ֙ 4:לִפְנֵי֙ 5:מַחֲנֵ֣ה 6:יִשְׂרָאֵ֔ל 7:וַיֵּ֖לֶךְ 8:מֵאַחֲרֵיהֶ֑ם 9:וַיִּסַּ֞ע 10:עַמּ֤וּד 11:הֶֽעָנָן֙ 12:מִפְּנֵיהֶ֔ם 13:וַיַּֽעֲמֹ֖ד 14:מֵאַחֲרֵיהֶֽם׃
+EN: And the#0 angel of#0 God, who had gone before#0 the#1 camp of#1 Israel, withdrew and#0 went behind#0 them#0. The pillar of#2 cloud also moved from before#1 them#1 and#1 stood behind#1 them#2,
+g 0 = And + withdrew
+g 1 = the#0 angel
+g 2 = of#0 God
+g 3 = who had gone
+g 4 = before#0
+g 5 = the#1 camp
+g 6 = of#1 Israel
+g 7 = and#0 went
+g 8 = behind#0 them
+g 9 = also moved
+g 10 = The pillar
+g 11 = of#2 cloud
+g 12 = from before them
+g 13 = and#1 stood
+g 14 = behind#1 them
+
+@ 14:20
+HE: וַיָּבֹ֞א בֵּ֣ין׀ מַחֲנֵ֣ה מִצְרַ֗יִם וּבֵין֙ מַחֲנֵ֣ה יִשְׂרָאֵ֔ל וַיְהִ֤י הֶֽעָנָן֙ וְהַחֹ֔שֶׁךְ וַיָּ֖אֶר אֶת־הַלָּ֑יְלָה וְלֹא־קָרַ֥ב זֶ֛ה אֶל־זֶ֖ה כָּל־הַלָּֽיְלָה׃
+TOK: 0:וַיָּבֹ֞א 1:בֵּ֣ין׀ 2:מַחֲנֵ֣ה 3:מִצְרַ֗יִם 4:וּבֵין֙ 5:מַחֲנֵ֣ה 6:יִשְׂרָאֵ֔ל 7:וַיְהִ֤י 8:הֶֽעָנָן֙ 9:וְהַחֹ֔שֶׁךְ 10:וַיָּ֖אֶר 11:אֶת־ 12:הַלָּ֑יְלָה 13:וְלֹא־ 14:קָרַ֥ב 15:זֶ֛ה 16:אֶל־ 17:זֶ֖ה 18:כָּל־ 19:הַלָּֽיְלָה׃
+EN: so that it#0 came between the#0 camps of Egypt and Israel. The cloud was there in the#1 darkness, but it#1 lit up the#2 night#0. So all night#1 long neither camp went near the#3 other.
+g 0 = so that it came
+g 1 = between
+g 2 = the#0 camps
+g 3 = of Egypt
+g 4 = and
+g 6 = Israel
+g 7 = was + in
+g 8 = The cloud
+g 9 = the#1 darkness
+g 10 = but it lit up
+g 12 = the#2 night
+g 13 = So + neither
+g 14 = went near
+g 15 = camp // BSB names the camp for the first demonstrative זֶה.
+g 17 = the#3 other
+g 18 = all
+g 19 = night#1 long
+s 5 = BSB states “camps” once for both camps.
+s 11 = The object marker has no English counterpart.
+s 16 = The preposition אֶל (to) has no separate word after “went near”.
+t there = Supplied locative in the English sentence about the cloud.
+
+@ 14:21
+HE: וַיֵּ֨ט מֹשֶׁ֣ה אֶת־יָדוֹ֮ עַל־הַיָּם֒ וַיּ֣וֹלֶךְ יְהוָ֣ה׀ אֶת־הַ֠יָּם בְּר֨וּחַ קָדִ֤ים עַזָּה֙ כָּל־הַלַּ֔יְלָה וַיָּ֥שֶׂם אֶת־הַיָּ֖ם לֶחָרָבָ֑ה וַיִּבָּקְע֖וּ הַמָּֽיִם׃
+TOK: 0:וַיֵּ֨ט 1:מֹשֶׁ֣ה 2:אֶת־ 3:יָדוֹ֮ 4:עַל־ 5:הַיָּם֒ 6:וַיּ֣וֹלֶךְ 7:יְהוָ֣ה׀ 8:אֶת־ 9:הַ֠יָּם 10:בְּר֨וּחַ 11:קָדִ֤ים 12:עַזָּה֙ 13:כָּל־ 14:הַלַּ֔יְלָה 15:וַיָּ֥שֶׂם 16:אֶת־ 17:הַיָּ֖ם 18:לֶחָרָבָ֑ה 19:וַיִּבָּקְע֖וּ 20:הַמָּֽיִם׃
+EN: Then Moses stretched out his hand over the#0 sea#0, and all that#0 night the#1 LORD drove back the#2 sea#1 with a strong east wind that#1 turned it into dry land. So the#3 waters were divided,
+g 0 = Then + stretched out
+g 1 = Moses
+g 3 = his hand
+g 4 = over
+g 5 = the#0 sea
+g 6 = and + drove back
+g 7 = the#1 LORD
+g 9 = the#2 sea
+g 10 = with + wind
+g 11 = east
+g 12 = a strong
+g 13 = all
+g 14 = that#0 night
+g 15 = that#1 turned
+g 17 = it
+g 18 = into dry land
+g 19 = So + were divided
+g 20 = the#3 waters
+s 2 8 16 = The object markers have no English counterpart.
+
+@ 14:22
+HE: וַיָּבֹ֧אוּ בְנֵֽי־יִשְׂרָאֵ֛ל בְּת֥וֹךְ הַיָּ֖ם בַּיַּבָּשָׁ֑ה וְהַמַּ֤יִם לָהֶם֙ חֹמָ֔ה מִֽימִינָ֖ם וּמִשְּׂמֹאלָֽם׃
+TOK: 0:וַיָּבֹ֧אוּ 1:בְנֵֽי־ 2:יִשְׂרָאֵ֛ל 3:בְּת֥וֹךְ 4:הַיָּ֖ם 5:בַּיַּבָּשָׁ֑ה 6:וְהַמַּ֤יִם 7:לָהֶם֙ 8:חֹמָ֔ה 9:מִֽימִינָ֖ם 10:וּמִשְּׂמֹאלָֽם׃
+EN: and#0 the#0 Israelites went through the#1 sea on#0 dry ground, with walls of water on#1 their#0 right and#1 on#2 their#1 left.
+g 0 = and#0 + went
+g 1 2 = the#0 Israelites
+g 3 = through
+g 4 = the#1 sea
+g 5 = on#0 dry ground
+g 6 = with + of water
+g 8 = walls
+g 9 = on#1 their right
+g 10 = and#1 on their left
+s 7 = לָהֶם (for them) is implicit in the walls surrounding the people.
+
+@ 14:23
+HE: וַיִּרְדְּפ֤וּ מִצְרַ֙יִם֙ וַיָּבֹ֣אוּ אַחֲרֵיהֶ֔ם כֹּ֚ל ס֣וּס פַּרְעֹ֔ה רִכְבּ֖וֹ וּפָרָשָׁ֑יו אֶל־תּ֖וֹךְ הַיָּֽם׃
+TOK: 0:וַיִּרְדְּפ֤וּ 1:מִצְרַ֙יִם֙ 2:וַיָּבֹ֣אוּ 3:אַחֲרֵיהֶ֔ם 4:כֹּ֚ל 5:ס֣וּס 6:פַּרְעֹ֔ה 7:רִכְבּ֖וֹ 8:וּפָרָשָׁ֑יו 9:אֶל־ 10:תּ֖וֹךְ 11:הַיָּֽם׃
+EN: And the#0 Egyptians chased after them#0—all Pharaoh’s horses, chariots, and#0 horsemen—and#1 followed them#1 into the#1 sea.
+g 0 = And + chased after them
+g 1 = the#0 Egyptians
+g 2 = and#1 followed
+g 3 = them#1
+g 4 = all
+g 5 = horses
+g 6 = Pharaoh’s
+g 7 = chariots
+g 8 = and#0 horsemen
+g 9 10 = into
+g 11 = the#1 sea
+
+@ 14:24
+HE: וַֽיְהִי֙ בְּאַשְׁמֹ֣רֶת הַבֹּ֔קֶר וַיַּשְׁקֵ֤ף יְהוָה֙ אֶל־מַחֲנֵ֣ה מִצְרַ֔יִם בְּעַמּ֥וּד אֵ֖שׁ וְעָנָ֑ן וַיָּ֕הָם אֵ֖ת מַחֲנֵ֥ה מִצְרָֽיִם׃
+TOK: 0:וַֽיְהִי֙ 1:בְּאַשְׁמֹ֣רֶת 2:הַבֹּ֔קֶר 3:וַיַּשְׁקֵ֤ף 4:יְהוָה֙ 5:אֶל־ 6:מַחֲנֵ֣ה 7:מִצְרַ֔יִם 8:בְּעַמּ֥וּד 9:אֵ֖שׁ 10:וְעָנָ֑ן 11:וַיָּ֕הָם 12:אֵ֖ת 13:מַחֲנֵ֥ה 14:מִצְרָֽיִם׃
+EN: At morning watch, however, the#0 LORD looked down on the#1 army of#0 the#2 Egyptians from the#3 pillar of#1 fire and#0 cloud, and#1 He threw their camp into confusion.
+g 0 = however
+g 1 = At + watch
+g 2 = morning
+g 3 = looked down
+g 4 = the#0 LORD
+g 5 = on
+g 6 = the#1 army
+g 7 = of#0 the Egyptians
+g 8 = from the pillar
+g 9 = of#1 fire
+g 10 = and#0 cloud
+g 11 = and#1 He threw + into confusion
+g 13 = camp
+g 14 = their // BSB uses a possessive pronoun for the second occurrence of Egypt.
+s 12 = The object marker has no English counterpart.
+
+@ 14:25
+HE: וַיָּ֗סַר אֵ֚ת אֹפַ֣ן מַרְכְּבֹתָ֔יו וַֽיְנַהֲגֵ֖הוּ בִּכְבֵדֻ֑ת וַיֹּ֣אמֶר מִצְרַ֗יִם אָנ֙וּסָה֙ מִפְּנֵ֣י יִשְׂרָאֵ֔ל כִּ֣י יְהוָ֔ה נִלְחָ֥ם לָהֶ֖ם בְּמִצְרָֽיִם
+TOK: 0:וַיָּ֗סַר 1:אֵ֚ת 2:אֹפַ֣ן 3:מַרְכְּבֹתָ֔יו 4:וַֽיְנַהֲגֵ֖הוּ 5:בִּכְבֵדֻ֑ת 6:וַיֹּ֣אמֶר 7:מִצְרַ֗יִם 8:אָנ֙וּסָה֙ 9:מִפְּנֵ֣י 10:יִשְׂרָאֵ֔ל 11:כִּ֣י 12:יְהוָ֔ה 13:נִלְחָ֥ם 14:לָהֶ֖ם 15:בְּמִצְרָֽיִם
+EN: He caused their chariot wheels to wobble, so that they had difficulty driving. “Let us flee from the#0 Israelites,” said the#1 Egyptians, “for#0 the#2 LORD is fighting for#1 them against Egypt!”
+g 0 = He caused + to wobble // The BSB renders the installed causative of סוּר as making the wheels swerve.
+g 2 = wheels
+g 3 = their chariot
+g 4 = so that + they + driving
+g 5 = had difficulty
+g 6 = said
+g 7 = the#1 Egyptians
+g 8 = Let us flee
+g 9 = from
+g 10 = the#0 Israelites
+g 11 = for#0
+g 12 = the#2 LORD
+g 13 = is fighting
+g 14 = for#1 them
+g 15 = against Egypt
+s 1 = The object marker has no English counterpart.
+
+@ 14:26
+HE: וַיֹּ֤אמֶר יְהוָה֙ אֶל־מֹשֶׁ֔ה נְטֵ֥ה אֶת־יָדְךָ֖ עַל־הַיָּ֑ם וְיָשֻׁ֤בוּ הַמַּ֙יִם֙ עַל־מִצְרַ֔יִם עַל־רִכְבּ֖וֹ וְעַל־פָּרָשָֽׁיו׃
+TOK: 0:וַיֹּ֤אמֶר 1:יְהוָה֙ 2:אֶל־ 3:מֹשֶׁ֔ה 4:נְטֵ֥ה 5:אֶת־ 6:יָדְךָ֖ 7:עַל־ 8:הַיָּ֑ם 9:וְיָשֻׁ֤בוּ 10:הַמַּ֙יִם֙ 11:עַל־ 12:מִצְרַ֔יִם 13:עַל־ 14:רִכְבּ֖וֹ 15:וְעַל־ 16:פָּרָשָֽׁיו׃
+EN: Then the#0 LORD said to Moses, “Stretch out your hand over#0 the#1 sea, so that the#2 waters may flow back over#1 the#3 Egyptians and#0 their chariots and#1 horsemen.”
+g 0 = Then + said
+g 1 = the#0 LORD
+g 2 = to
+g 3 = Moses
+g 4 = Stretch out
+g 6 = your hand
+g 7 = over#0
+g 8 = the#1 sea
+g 9 = so that + may flow back
+g 10 = the#2 waters
+g 11 = over#1
+g 12 = the#3 Egyptians
+g 14 = their chariots
+g 15 = and#1
+g 16 = horsemen
+s 5 = The object marker has no English counterpart.
+s 13 = BSB states “over” once before the whole list.
+t and#0 = Supplied connective before the chariots; their עַל lacks waw.
+
+@ 14:27
+HE: וַיֵּט֩ מֹשֶׁ֨ה אֶת־יָד֜וֹ עַל־הַיָּ֗ם וַיָּ֨שָׁב הַיָּ֜ם לִפְנ֥וֹת בֹּ֙קֶר֙ לְאֵ֣יתָנ֔וֹ וּמִצְרַ֖יִם נָסִ֣ים לִקְרָאת֑וֹ וַיְנַעֵ֧ר יְהוָ֛ה אֶת־מִצְרַ֖יִם בְּת֥וֹךְ הַיָּֽם׃
+TOK: 0:וַיֵּט֩ 1:מֹשֶׁ֨ה 2:אֶת־ 3:יָד֜וֹ 4:עַל־ 5:הַיָּ֗ם 6:וַיָּ֨שָׁב 7:הַיָּ֜ם 8:לִפְנ֥וֹת 9:בֹּ֙קֶר֙ 10:לְאֵ֣יתָנ֔וֹ 11:וּמִצְרַ֖יִם 12:נָסִ֣ים 13:לִקְרָאת֑וֹ 14:וַיְנַעֵ֧ר 15:יְהוָ֛ה 16:אֶת־ 17:מִצְרַ֖יִם 18:בְּת֥וֹךְ 19:הַיָּֽם׃
+EN: So Moses stretched out his hand over the#0 sea#0, and at daybreak the#1 sea#1 returned to its normal state. As the#2 Egyptians were retreating, the#3 LORD swept them into the#4 sea#2.
+g 0 = So + stretched out
+g 1 = Moses
+g 3 = his hand
+g 4 = over
+g 5 = the#0 sea
+g 6 = and + returned
+g 7 = the#1 sea
+g 8 9 = at daybreak
+g 10 = to its normal state
+g 11 = As the Egyptians
+g 12 = were retreating
+g 14 = swept
+g 15 = the#3 LORD
+g 17 = them // BSB renders the second “Egyptians” with a pronoun.
+g 18 = into
+g 19 = the#4 sea
+s 2 16 = The object markers have no English counterpart.
+s 13 = The BSB leaves the direction in לִקְרָאתוֹ (toward it) implicit.
+
+@ 14:28
+HE: וַיָּשֻׁ֣בוּ הַמַּ֗יִם וַיְכַסּ֤וּ אֶת־הָרֶ֙כֶב֙ וְאֶת־הַפָּ֣רָשִׁ֔ים לְכֹל֙ חֵ֣יל פַּרְעֹ֔ה הַבָּאִ֥ים אַחֲרֵיהֶ֖ם בַּיָּ֑ם לֹֽא־נִשְׁאַ֥ר בָּהֶ֖ם עַד־אֶחָֽד׃
+TOK: 0:וַיָּשֻׁ֣בוּ 1:הַמַּ֗יִם 2:וַיְכַסּ֤וּ 3:אֶת־ 4:הָרֶ֙כֶב֙ 5:וְאֶת־ 6:הַפָּ֣רָשִׁ֔ים 7:לְכֹל֙ 8:חֵ֣יל 9:פַּרְעֹ֔ה 10:הַבָּאִ֥ים 11:אַחֲרֵיהֶ֖ם 12:בַּיָּ֑ם 13:לֹֽא־ 14:נִשְׁאַ֥ר 15:בָּהֶ֖ם 16:עַד־ 17:אֶחָֽד׃
+EN: The waters flowed back and#0 covered the#0 chariots and#1 horsemen—the#1 entire army of#0 Pharaoh that had chased the#2 Israelites into the#3 sea. Not one of#1 them survived.
+g 0 = flowed back
+g 1 = The waters
+g 2 = and#0 covered
+g 4 = the#0 chariots
+g 5 = and#1
+g 6 = horsemen
+g 7 = the#1 entire
+g 8 = army
+g 9 = of#0 Pharaoh
+g 10 11 = that had chased // The BSB renders “who went in pursuit of them” with the single verb “chased”.
+g 12 = into the sea
+g 13 = Not
+g 14 = survived
+g 15 = of#1 them
+g 17 = one
+s 3 = The object marker has no English counterpart.
+s 16 = עַד in the idiom “as far as one” has no separate word in “not one”.
+t the#2 Israelites = Supplied name for the group indicated by the suffix of אַחֲרֵיהֶם.
+
+@ 14:29
+HE: וּבְנֵ֧י יִשְׂרָאֵ֛ל הָלְכ֥וּ בַיַּבָּשָׁ֖ה בְּת֣וֹךְ הַיָּ֑ם וְהַמַּ֤יִם לָהֶם֙ חֹמָ֔ה מִֽימִינָ֖ם וּמִשְּׂמֹאלָֽם
+TOK: 0:וּבְנֵ֧י 1:יִשְׂרָאֵ֛ל 2:הָלְכ֥וּ 3:בַיַּבָּשָׁ֖ה 4:בְּת֣וֹךְ 5:הַיָּ֑ם 6:וְהַמַּ֤יִם 7:לָהֶם֙ 8:חֹמָ֔ה 9:מִֽימִינָ֖ם 10:וּמִשְּׂמֹאלָֽם
+EN: But the#0 Israelites had walked through the#1 sea on#0 dry ground, with walls of water on#1 their#0 right and on#2 their#1 left.
+g 0 1 = But the Israelites
+g 2 = had walked
+g 3 = on#0 dry ground
+g 4 = through
+g 5 = the#1 sea
+g 6 = with + of water
+g 8 = walls
+g 9 = on#1 their right
+g 10 = and on their left
+s 7 = לָהֶם (for them) is implicit in the walls surrounding the people.
+
+@ 14:30
+HE: וַיּ֨וֹשַׁע יְהוָ֜ה בַּיּ֥וֹם הַה֛וּא אֶת־יִשְׂרָאֵ֖ל מִיַּ֣ד מִצְרָ֑יִם וַיַּ֤רְא יִשְׂרָאֵל֙ אֶת־מִצְרַ֔יִם מֵ֖ת עַל־שְׂפַ֥ת הַיָּֽם׃
+TOK: 0:וַיּ֨וֹשַׁע 1:יְהוָ֜ה 2:בַּיּ֥וֹם 3:הַה֛וּא 4:אֶת־ 5:יִשְׂרָאֵ֖ל 6:מִיַּ֣ד 7:מִצְרָ֑יִם 8:וַיַּ֤רְא 9:יִשְׂרָאֵל֙ 10:אֶת־ 11:מִצְרַ֔יִם 12:מֵ֖ת 13:עַל־ 14:שְׂפַ֥ת 15:הַיָּֽם׃
+EN: That day the#0 LORD saved Israel#0 from the#1 hand of the#2 Egyptians#0, and Israel#1 saw the#3 Egyptians#1 dead on the#4 shore.
+g 0 = saved
+g 1 = the#0 LORD
+g 2 = day
+g 3 = That
+g 5 = Israel#0
+g 6 = from the hand
+g 7 = of the Egyptians
+g 8 = and + saw
+g 9 = Israel#1
+g 11 = the#3 Egyptians
+g 12 = dead
+g 13 = on
+g 14 15 = the#4 shore // שְׂפַת הַיָּם (edge of the sea) identifies the shore.
+s 4 10 = The object markers have no English counterpart.
+
+@ 14:31
+HE: וַיַּ֨רְא יִשְׂרָאֵ֜ל אֶת־הַיָּ֣ד הַגְּדֹלָ֗ה אֲשֶׁ֨ר עָשָׂ֤ה יְהוָה֙ בְּמִצְרַ֔יִם וַיִּֽירְא֥וּ הָעָ֖ם אֶת־יְהוָ֑ה וַיַּֽאֲמִ֙ינוּ֙ בַּֽיהוָ֔ה וּבְמֹשֶׁ֖ה עַבְדּֽוֹ׃
+TOK: 0:וַיַּ֨רְא 1:יִשְׂרָאֵ֜ל 2:אֶת־ 3:הַיָּ֣ד 4:הַגְּדֹלָ֗ה 5:אֲשֶׁ֨ר 6:עָשָׂ֤ה 7:יְהוָה֙ 8:בְּמִצְרַ֔יִם 9:וַיִּֽירְא֥וּ 10:הָעָ֖ם 11:אֶת־ 12:יְהוָ֑ה 13:וַיַּֽאֲמִ֙ינוּ֙ 14:בַּֽיהוָ֔ה 15:וּבְמֹשֶׁ֖ה 16:עַבְדּֽוֹ׃
+EN: When Israel saw the#0 great power that the#1 LORD#0 had exercised over the#2 Egyptians, the#3 people feared the#4 LORD#1 and#0 believed in#0 Him and#1 in#1 His servant Moses.
+g 0 = When + saw
+g 1 = Israel
+g 3 = power
+g 4 = the#0 great
+g 5 = that
+g 6 = had exercised
+g 7 = the#1 LORD
+g 8 = over the Egyptians
+g 9 = feared
+g 10 = the#3 people
+g 12 = the#4 LORD
+g 13 = and#0 believed
+g 14 = in#0 Him
+g 15 = and#1 in + Moses
+g 16 = His servant
+s 2 11 = The object markers have no English counterpart.

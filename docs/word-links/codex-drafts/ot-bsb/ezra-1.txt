@@ -1,0 +1,257 @@
+# Old Testament BSB review: Ezra 1
+# Format: one block per verse, starting "@ chapter:verse". Information lines:
+#   HE: the Hebrew verse; TOK: its numbered words (split at spaces and after maqqef);
+#   EN: the BSB verse, a repeated word numbered (and#0, and#1).
+# Decision lines (every Hebrew word and every EN word exactly once):
+#   g 3 4 = phrase + other phrase // optional note   link Hebrew words 3 and 4 to the phrase(s)
+#   s 5 = reason                                     Hebrew word(s) left unlinked, with the reason
+#   t phrase = reason                                English words left unlinked, with the reason
+# A phrase is exact text of the verse; write #n after its first word when that word
+# repeats ("the#1 word" starts at the second "the"). Case matters.
+# "// draft" ends a link taken from the publisher table and "draft:" starts a reason
+# taken from it. Review each one: remove "// draft" (or write your own note), rewrite
+# the reason. A chapter registers only when no draft line is left.
+# Rules: docs/word-links/claude-review-notes/README-ot.md
+
+@ 1:1
+HE: וּבִשְׁנַ֣ת אַחַ֗ת לְכ֙וֹרֶשׁ֙ מֶ֣לֶךְ פָּרַ֔ס לִכְל֥וֹת דְּבַר־יְהוָ֖ה מִפִּ֣י יִרְמְיָ֑ה הֵעִ֣יר יְהוָ֗ה אֶת־ר֙וּחַ֙ כֹּ֣רֶשׁ מֶֽלֶךְ־פָּרַ֔ס וַיַּֽעֲבֶר־קוֹל֙ בְּכָל־מַלְכוּת֔וֹ וְגַם־בְּמִכְתָּ֖ב לֵאמֹֽר׃
+TOK: 0:וּבִשְׁנַ֣ת 1:אַחַ֗ת 2:לְכ֙וֹרֶשׁ֙ 3:מֶ֣לֶךְ 4:פָּרַ֔ס 5:לִכְל֥וֹת 6:דְּבַר־ 7:יְהוָ֖ה 8:מִפִּ֣י 9:יִרְמְיָ֑ה 10:הֵעִ֣יר 11:יְהוָ֗ה 12:אֶת־ 13:ר֙וּחַ֙ 14:כֹּ֣רֶשׁ 15:מֶֽלֶךְ־ 16:פָּרַ֔ס 17:וַיַּֽעֲבֶר־ 18:קוֹל֙ 19:בְּכָל־ 20:מַלְכוּת֔וֹ 21:וְגַם־ 22:בְּמִכְתָּ֖ב 23:לֵאמֹֽר׃
+EN: In the#0 first year of#0 Cyrus#0 king#0 of#1 Persia#0, to#0 fulfill the#1 word of#2 the#2 LORD#0 spoken through Jeremiah, the#3 LORD#1 stirred the#4 spirit of#3 Cyrus#1 king#1 of#4 Persia#1 to#1 send a proclamation throughout his kingdom and to#2 put it in writing as follows:
+g 0 = In + year
+g 1 = the#0 first
+g 2 = of#0 Cyrus
+g 3 = king#0
+g 4 = of#1 Persia
+g 5 = to#0 fulfill
+g 6 = the#1 word
+g 7 = of#2 the LORD
+g 10 = stirred
+g 11 = the#3 LORD
+g 13 = the#4 spirit
+g 14 = of#3 Cyrus
+g 15 = king#1
+g 16 = of#4 Persia
+g 17 = to#1 send
+g 18 = a proclamation
+g 19 = throughout
+g 20 = his kingdom
+g 21 = and
+g 23 = as follows
+g 8 = spoken through
+g 9 = Jeremiah
+g 22 = in writing
+s 12 = Direct-object marker without independent English wording.
+t to#2 put it = English makes publication in writing into a second verbal clause.
+
+@ 1:2
+HE: כֹּ֣ה אָמַ֗ר כֹּ֚רֶשׁ מֶ֣לֶךְ פָּרַ֔ס כֹּ֚ל מַמְלְכ֣וֹת הָאָ֔רֶץ נָ֣תַן לִ֔י יְהוָ֖ה אֱלֹהֵ֣י הַשָּׁמָ֑יִם וְהֽוּא־פָקַ֤ד עָלַי֙ לִבְנֽוֹת־ל֣וֹ בַ֔יִת בִּירוּשָׁלִַ֖ם אֲשֶׁ֥ר בִּֽיהוּדָֽה׃
+TOK: 0:כֹּ֣ה 1:אָמַ֗ר 2:כֹּ֚רֶשׁ 3:מֶ֣לֶךְ 4:פָּרַ֔ס 5:כֹּ֚ל 6:מַמְלְכ֣וֹת 7:הָאָ֔רֶץ 8:נָ֣תַן 9:לִ֔י 10:יְהוָ֖ה 11:אֱלֹהֵ֣י 12:הַשָּׁמָ֑יִם 13:וְהֽוּא־ 14:פָקַ֤ד 15:עָלַי֙ 16:לִבְנֽוֹת־ 17:ל֣וֹ 18:בַ֔יִת 19:בִּירוּשָׁלִַ֖ם 20:אֲשֶׁ֥ר 21:בִּֽיהוּדָֽה׃
+EN: “This is what Cyrus king of#0 Persia says:  ‘The LORD, the#0 God of#1 heaven, who has#0 given me#0 all the#1 kingdoms of#2 the#2 earth, has#1 appointed me#1 to build a house for Him at Jerusalem in Judah.
+g 0 = This is what
+g 1 = says
+g 2 = Cyrus
+g 3 = king
+g 4 = of#0 Persia
+g 5 = all
+g 6 = the#1 kingdoms
+g 7 = of#2 the earth
+g 8 = has#0 given
+g 9 = me#0
+g 10 = The LORD
+g 11 = the#0 God
+g 12 = of#1 heaven
+g 14 = has#1 appointed
+g 15 = me#1
+g 16 = to build
+g 17 = for Him
+g 18 = a house
+g 19 = at Jerusalem
+g 21 = in Judah
+s 13 = The BSB puts the giving in a relative clause and leaves the resumptive pronoun of the appointing clause implicit.
+s 20 = The BSB gives the location of Jerusalem without an expressed relative particle.
+t who = English introduces the description of the LORD as a relative clause.
+
+@ 1:3
+HE: מִֽי־בָכֶ֣ם מִכָּל־עַמּ֗וֹ יְהִ֤י אֱלֹהָיו֙ עִמּ֔וֹ וְיַ֕עַל לִירוּשָׁלִַ֖ם אֲשֶׁ֣ר בִּיהוּדָ֑ה וְיִ֗בֶן אֶת־בֵּ֤ית יְהוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל ה֥וּא הָאֱלֹהִ֖ים אֲשֶׁ֥ר בִּירוּשָׁלִָֽם׃
+TOK: 0:מִֽי־ 1:בָכֶ֣ם 2:מִכָּל־ 3:עַמּ֗וֹ 4:יְהִ֤י 5:אֱלֹהָיו֙ 6:עִמּ֔וֹ 7:וְיַ֕עַל 8:לִירוּשָׁלִַ֖ם 9:אֲשֶׁ֣ר 10:בִּיהוּדָ֑ה 11:וְיִ֗בֶן 12:אֶת־ 13:בֵּ֤ית 14:יְהוָה֙ 15:אֱלֹהֵ֣י 16:יִשְׂרָאֵ֔ל 17:ה֥וּא 18:הָאֱלֹהִ֖ים 19:אֲשֶׁ֥ר 20:בִּירוּשָׁלִָֽם׃
+EN: Whoever among you belongs to#0 His people, may#0 his God#0 be with him, and#0 may#1 he go to#1 Jerusalem#0 in#0 Judah and#1 build the#0 house of#0 the#1 LORD, the#2 God#1 of#1 Israel; He is#0 the#3 God#2 who is#1 in#1 Jerusalem#1.
+g 0 = Whoever
+g 1 = among you
+g 2 = belongs to
+g 3 = His people
+g 4 = may#0 + be
+g 5 = his God
+g 6 = with him
+g 7 = and#0 may he go
+g 8 = to#1 Jerusalem
+g 10 = in#0 Judah
+g 11 = and#1 build
+g 13 = the#0 house
+g 14 = of#0 the LORD
+g 15 = the#2 God
+g 16 = of#1 Israel
+g 17 = He
+g 18 = the#3 God
+g 19 = who
+g 20 = in#1 Jerusalem
+s 9 = English gives the location of Jerusalem without an expressed relative particle.
+s 12 = Direct-object marker without independent English wording.
+t is#0 = English supplies a finite copula in the identification of God.
+t is#1 = English supplies a finite copula in the relative clause.
+
+@ 1:4
+HE: וְכָל־הַנִּשְׁאָ֗ר מִֽכָּל־הַמְּקֹמוֹת֮ אֲשֶׁ֣ר ה֣וּא גָֽר־שָׁם֒ יְנַשְּׂא֙וּהוּ֙ אַנְשֵׁ֣י מְקֹמ֔וֹ בְּכֶ֥סֶף וּבְזָהָ֖ב וּבִרְכ֣וּשׁ וּבִבְהֵמָ֑ה עִם־הַ֨נְּדָבָ֔ה לְבֵ֥ית הָאֱלֹהִ֖ים אֲשֶׁ֥ר בִּירוּשָׁלִָֽם׃
+TOK: 0:וְכָל־ 1:הַנִּשְׁאָ֗ר 2:מִֽכָּל־ 3:הַמְּקֹמוֹת֮ 4:אֲשֶׁ֣ר 5:ה֣וּא 6:גָֽר־ 7:שָׁם֒ 8:יְנַשְּׂא֙וּהוּ֙ 9:אַנְשֵׁ֣י 10:מְקֹמ֔וֹ 11:בְּכֶ֥סֶף 12:וּבְזָהָ֖ב 13:וּבִרְכ֣וּשׁ 14:וּבִבְהֵמָ֑ה 15:עִם־ 16:הַ֨נְּדָבָ֔ה 17:לְבֵ֥ית 18:הָאֱלֹהִ֖ים 19:אֲשֶׁ֥ר 20:בִּירוּשָׁלִָֽם׃
+EN: And let every survivor, wherever he lives, be assisted by the#0 men of#0 that region with#0 silver, gold, goods, and livestock, along with#1 a freewill offering for the#1 house of#1 God in Jerusalem.’”
+g 1 = survivor
+g 5 = he
+g 6 = lives
+g 9 = by the men
+g 10 = of#0 that region
+g 11 = with#0 silver
+g 12 = gold
+g 13 = goods
+g 14 = and livestock
+g 15 = along with
+g 16 = a freewill offering
+g 17 = for the house
+g 18 = of#1 God
+g 20 = in Jerusalem
+g 0 = And + every
+g 2 3 4 = wherever
+g 8 = let + be assisted
+s 7 = English suppresses the resumptive there after wherever.
+s 19 = The house's location is given without a relative particle.
+
+@ 1:5
+HE: וַיָּק֜וּמוּ רָאשֵׁ֣י הָאָב֗וֹת לִֽיהוּדָה֙ וּבִנְיָמִ֔ן וְהַכֹּהֲנִ֖ים וְהַלְוִיִּ֑ם לְכֹ֨ל הֵעִ֤יר הָאֱלֹהִים֙ אֶת־רוּח֔וֹ לַעֲל֣וֹת לִבְנ֔וֹת אֶת־בֵּ֥ית יְהוָ֖ה אֲשֶׁ֥ר בִּירוּשָׁלִָֽם׃
+TOK: 0:וַיָּק֜וּמוּ 1:רָאשֵׁ֣י 2:הָאָב֗וֹת 3:לִֽיהוּדָה֙ 4:וּבִנְיָמִ֔ן 5:וְהַכֹּהֲנִ֖ים 6:וְהַלְוִיִּ֑ם 7:לְכֹ֨ל 8:הֵעִ֤יר 9:הָאֱלֹהִים֙ 10:אֶת־ 11:רוּח֔וֹ 12:לַעֲל֣וֹת 13:לִבְנ֔וֹת 14:אֶת־ 15:בֵּ֥ית 16:יְהוָ֖ה 17:אֲשֶׁ֥ר 18:בִּירוּשָׁלִָֽם׃
+EN: So the#0 family heads of#0 Judah and#0 Benjamin, along with the#1 priests and#1 Levites—everyone whose spirit God had stirred—prepared to go up and#2 rebuild the#2 house of#1 the#3 LORD in Jerusalem.
+g 1 = heads
+g 3 = of#0 Judah
+g 4 = and#0 Benjamin
+g 5 = along with the priests
+g 6 = and#1 Levites
+g 7 = everyone
+g 8 = had stirred
+g 9 = God
+g 11 = whose spirit
+g 12 = to go up
+g 15 = the#2 house
+g 16 = of#1 the LORD
+g 18 = in Jerusalem
+g 0 = So + prepared
+g 2 = the#0 family
+g 13 = rebuild
+s 10 14 = Direct-object markers without independent English wording.
+s 17 = The temple's location follows directly without a relative particle.
+t and#2 = English coordinates the rebuilding with the going up.
+
+@ 1:6
+HE: וְכָל־סְבִיבֹֽתֵיהֶם֙ חִזְּק֣וּ בִֽידֵיהֶ֔ם בִּכְלֵי־כֶ֧סֶף בַּזָּהָ֛ב בָּרְכ֥וּשׁ וּבַבְּהֵמָ֖ה וּבַמִּגְדָּנ֑וֹת לְבַ֖ד עַל־כָּל־הִתְנַדֵּֽב׃
+TOK: 0:וְכָל־ 1:סְבִיבֹֽתֵיהֶם֙ 2:חִזְּק֣וּ 3:בִֽידֵיהֶ֔ם 4:בִּכְלֵי־ 5:כֶ֧סֶף 6:בַּזָּהָ֛ב 7:בָּרְכ֥וּשׁ 8:וּבַבְּהֵמָ֖ה 9:וּבַמִּגְדָּנ֑וֹת 10:לְבַ֖ד 11:עַל־ 12:כָּל־ 13:הִתְנַדֵּֽב׃
+EN: And all#0 their#0 neighbors supported them with#0 articles of silver and#0 gold, with#1 goods and#1 livestock, and#2 with#2 valuables, in addition to all#1 their#1 freewill offerings.
+g 0 = And all
+g 1 = their#0 neighbors
+g 2 = supported
+g 3 = them
+g 4 = with#0 articles
+g 5 = of silver
+g 7 = with#1 goods
+g 8 = and#1 livestock
+g 9 = and#2 with valuables
+g 10 = in addition
+g 11 = to
+g 12 = all#1
+g 13 = their#1 freewill offerings
+g 6 = gold
+t and#0 = English coordinates silver and gold without a Hebrew waw on gold.
+
+@ 1:7
+HE: וְהַמֶּ֣לֶךְ כּ֔וֹרֶשׁ הוֹצִ֖יא אֶת־כְּלֵ֣י בֵית־יְהוָ֑ה אֲשֶׁ֨ר הוֹצִ֤יא נְבֽוּכַדְנֶצַּר֙ מִיר֣וּשָׁלִַ֔ם וַֽיִּתְּנֵ֖ם בְּבֵ֥ית אֱלֹהָֽיו׃
+TOK: 0:וְהַמֶּ֣לֶךְ 1:כּ֔וֹרֶשׁ 2:הוֹצִ֖יא 3:אֶת־ 4:כְּלֵ֣י 5:בֵית־ 6:יְהוָ֑ה 7:אֲשֶׁ֨ר 8:הוֹצִ֤יא 9:נְבֽוּכַדְנֶצַּר֙ 10:מִיר֣וּשָׁלִַ֔ם 11:וַֽיִּתְּנֵ֖ם 12:בְּבֵ֥ית 13:אֱלֹהָֽיו׃
+EN: King Cyrus also brought out the#0 articles belonging to the#1 house of#0 the#2 LORD that Nebuchadnezzar had carried away from Jerusalem and placed in the#3 temple of#1 his gods.
+g 1 = Cyrus
+g 4 = the#0 articles
+g 5 = belonging to the house
+g 6 = of#0 the LORD
+g 7 = that
+g 8 = had carried away
+g 9 = Nebuchadnezzar
+g 10 = from Jerusalem
+g 11 = and placed
+g 12 = in the temple
+g 13 = of#1 his gods
+g 0 = King + also
+g 2 = brought out
+s 3 = Direct-object marker without independent English wording.
+
+@ 1:8
+HE: וַיּֽוֹצִיאֵ֗ם כּ֚וֹרֶשׁ מֶ֣לֶךְ פָּרַ֔ס עַל־יַ֖ד מִתְרְדָ֣ת הַגִּזְבָּ֑ר וַֽיִּסְפְּרֵם֙ לְשֵׁשְׁבַּצַּ֔ר הַנָּשִׂ֖יא לִיהוּדָֽה׃
+TOK: 0:וַיּֽוֹצִיאֵ֗ם 1:כּ֚וֹרֶשׁ 2:מֶ֣לֶךְ 3:פָּרַ֔ס 4:עַל־ 5:יַ֖ד 6:מִתְרְדָ֣ת 7:הַגִּזְבָּ֑ר 8:וַֽיִּסְפְּרֵם֙ 9:לְשֵׁשְׁבַּצַּ֔ר 10:הַנָּשִׂ֖יא 11:לִיהוּדָֽה׃
+EN: Cyrus king of#0 Persia had them#0 brought out#0 by the#0 hand of#1 Mithredath the#1 treasurer, who counted them#1 out#1 to Sheshbazzar the#2 prince of#2 Judah.
+g 0 = had them brought out
+g 1 = Cyrus
+g 2 = king
+g 3 = of#0 Persia
+g 4 = by
+g 5 = the#0 hand
+g 6 = of#1 Mithredath
+g 7 = the#1 treasurer
+g 8 = who counted them out
+g 9 = to Sheshbazzar
+g 10 = the#2 prince
+g 11 = of#2 Judah
+
+@ 1:9
+HE: וְאֵ֖לֶּה מִסְפָּרָ֑ם אֲגַרְטְלֵ֨י זָהָ֜ב שְׁלֹשִׁ֗ים אֲגַרְטְלֵי־כֶ֙סֶף֙ אָ֔לֶף מַחֲלָפִ֖ים תִּשְׁעָ֥ה וְעֶשְׂרִֽים׃
+TOK: 0:וְאֵ֖לֶּה 1:מִסְפָּרָ֑ם 2:אֲגַרְטְלֵ֨י 3:זָהָ֜ב 4:שְׁלֹשִׁ֗ים 5:אֲגַרְטְלֵי־ 6:כֶ֙סֶף֙ 7:אָ֔לֶף 8:מַחֲלָפִ֖ים 9:תִּשְׁעָ֥ה 10:וְעֶשְׂרִֽים׃
+EN: This was the inventory:  30 gold dishes#0,   1,000 silver#0 dishes#1,   29 silver#1 utensils,
+g 0 = This
+g 1 = the inventory
+g 2 = dishes#0
+g 3 = gold
+g 4 = 30
+g 5 = dishes#1
+g 6 = silver#0
+g 7 = 1,000
+g 8 = utensils
+g 9 10 = 29
+t was = English supplies a copula in the introduction to the inventory.
+t silver#1 = The BSB gives a material that the Hebrew utensil name does not state.
+
+@ 1:10
+HE: כְּפוֹרֵ֤י זָהָב֙ שְׁלֹשִׁ֔ים כְּפ֤וֹרֵי כֶ֙סֶף֙ מִשְׁנִ֔ים אַרְבַּ֥ע מֵא֖וֹת וַעֲשָׂרָ֑ה כֵּלִ֥ים אֲחֵרִ֖ים אָֽלֶף׃
+TOK: 0:כְּפוֹרֵ֤י 1:זָהָב֙ 2:שְׁלֹשִׁ֔ים 3:כְּפ֤וֹרֵי 4:כֶ֙סֶף֙ 5:מִשְׁנִ֔ים 6:אַרְבַּ֥ע 7:מֵא֖וֹת 8:וַעֲשָׂרָ֑ה 9:כֵּלִ֥ים 10:אֲחֵרִ֖ים 11:אָֽלֶף׃
+EN: 30 gold bowls#0,   410 matching silver bowls#1,   and 1,000 other articles.
+g 0 = bowls#0
+g 1 = gold
+g 2 = 30
+g 3 = bowls#1
+g 4 = silver
+g 5 = matching
+g 9 = articles
+g 10 = other
+g 6 7 8 = 410
+g 11 = 1,000
+t and = English introduces the last entry in the list with a coordinator.
+
+@ 1:11
+HE: כָּל־כֵּלִים֙ לַזָּהָ֣ב וְלַכֶּ֔סֶף חֲמֵ֥שֶׁת אֲלָפִ֖ים וְאַרְבַּ֣ע מֵא֑וֹת הַכֹּ֞ל הֶעֱלָ֣ה שֵׁשְׁבַּצַּ֗ר עִ֚ם הֵעָל֣וֹת הַגּוֹלָ֔ה מִבָּבֶ֖ל לִירוּשָׁלִָֽם׃
+TOK: 0:כָּל־ 1:כֵּלִים֙ 2:לַזָּהָ֣ב 3:וְלַכֶּ֔סֶף 4:חֲמֵ֥שֶׁת 5:אֲלָפִ֖ים 6:וְאַרְבַּ֣ע 7:מֵא֑וֹת 8:הַכֹּ֞ל 9:הֶעֱלָ֣ה 10:שֵׁשְׁבַּצַּ֗ר 11:עִ֚ם 12:הֵעָל֣וֹת 13:הַגּוֹלָ֔ה 14:מִבָּבֶ֖ל 15:לִירוּשָׁלִָֽם׃
+EN: In all#0, there were 5,400 gold and silver articles. Sheshbazzar brought all#1 these along when the exiles went up from Babylon to Jerusalem.
+g 1 = articles
+g 2 = gold
+g 3 = and silver
+g 8 = all#1
+g 9 = brought
+g 10 = Sheshbazzar
+g 12 = went up
+g 14 = from Babylon
+g 15 = to Jerusalem
+g 0 = In all
+g 4 5 6 7 = 5,400
+g 11 = along when
+g 13 = the exiles
+t there were = English supplies the existential clause introducing the total.
+t these = English adds a demonstrative to refer back to the listed articles.
