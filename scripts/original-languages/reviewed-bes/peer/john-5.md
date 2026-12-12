@@ -1,0 +1,3 @@
+# John 5 · BES independent review
+
+Independently checked 47 verses against the exact installed N1904 text and BES. Rechecked Scrivener in the pool and mat passages. N1904 has the waiting phrase and angel verse as parenthesized text, so 5:3–4 have real anchors. Scrivener has the Bethesda name and additional quantity in 5:2–3, the mat phrase in 5:12, explicit Jesus in 5:17 and Father in 5:30. The possessive in 5:10 is supplied in BES and remains distinct from the actual mat possessive at 5:11. BES leaves out Scrivener’s additional murder attempt clause in 5:16. Retained all separate recurrences of speech, witness, judgment and life, and kept the overt subject of thinking at 5:39 distinct from the word Spanish uses before studying.

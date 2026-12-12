@@ -1,0 +1,3 @@
+# BES Revelation 18 independent peer review
+
+Checked all 24 verses against the installed BES and N1904, comparing Scrivener at the apparent wording changes. At 18:16 marked the opening conjunction as a TR addition, distinct from the conjunction linking the two grief verbs in 18:15. The Scrivener pronoun attached to the second imperative in 18:6 contributes the fused Spanish indirect object. Kept the shared doubling verb as the anchor for that inseparable token. Checked the different possessor in 18:14 and the connected or comma-separated list in 18:20. The extra finite Spanish predicate in 18:20 expresses the one Greek act of judgment and receives no additional Greek verb.

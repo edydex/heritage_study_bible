@@ -1,0 +1,3 @@
+# John 1, first review
+
+Read all 51 verse pairs. Kept the three occurrences of Word and both God nouns distinct in 1:1 and the three creation verbs in their own positions in 1:3. The specified Word in 1:2 and 1:10 has no second Greek noun there. The adjective at 1:14 stands alone in Greek. At 1:18 the first God is shared, the second is replaced in BES by the Son reading found in Scrivener. No equivalence assigned to those nouns. At 1:27 Spanish has the opening pronoun and copula but not the additional clause in Scrivener. At 1:28 Bethany matches Nestle. At 1:42 Jonah agrees with Scrivener against Nestle's John. The two declarations of seeing, two fig tree statements, and double affirmation in 1:51 all use their own occurrences.

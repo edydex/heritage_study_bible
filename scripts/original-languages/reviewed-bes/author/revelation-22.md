@@ -1,0 +1,3 @@
+# First author · Revelation 22
+
+Checked all 21 BES verse pairs against the physical Nestle text and inspected the respective TR readings. Verified the added purity term in 22:1, the location alongside the Nestle time marker in 22:5, the copula in 22:13, the connectors in 22:17 and 22:19, and the closing pronoun and Amen in 22:21. The BES follows Nestle's spirits in 22:6, acts of justice in 22:11, washing of robes in 22:14, and tree of life in 22:19. At 22:2–3 the named city is Spanish clarification and has no separate Greek noun anchor. At 22:6 the explicitly supplied first speaker is kept distinct from the actual angel within the subsequent message.

@@ -1,0 +1,3 @@
+# First author · Revelation 21
+
+Checked all 27 BES verses independently against the physical Nestle text and inspected the installed TR where they differ. At 21:3 heaven substitutes for the throne, while the distinct apposition at the end of the verse is an addition rendered as a full Spanish clause. Verified separately the added observer at 21:2, God at 21:4, recipient at 21:5, copula at 21:6, adjective at 21:10, copula at 21:18, and honor at 21:24. The different object at 21:7 is a substitution. The city measurement in 21:16 expresses the same measurement in approximately 2,200 kilometers, but the metric units and numbers have no lexical Ancient Greek equivalents in this verse. Both sides record explicit gaps for the unit conversion.

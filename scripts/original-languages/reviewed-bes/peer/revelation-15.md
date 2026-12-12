@@ -1,0 +1,1 @@
+Compared every word in the eight verse pairs. In 15:2 the sea is named twice, but the mark has no Nestle anchor. The explicit hands also have none in Scrivener. Confirmed the nations in 15:3 with Nestle and the explicit object in 15:4 and conjunction in 15:6 with Scrivener. The two age nouns and the two source phrases for the smoke have distinct anchors.

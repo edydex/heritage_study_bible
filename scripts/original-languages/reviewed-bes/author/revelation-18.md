@@ -1,0 +1,3 @@
+# First author · Revelation 18
+
+Checked all 24 BES verses against Nestle 1904 and compared relevant TR forms. The two editions differ in 18:2, where the TR prints a loud-voice adjective separately from strength, but the Spanish single expression also renders Nestle's strong voice. The fused reimburse verb in 18:6 links the shared verb, with the recipient clitic also matching Scrivener. Verse 18:13 shares Nestle's aromatic ingredient omitted in the TR. Verse 18:14 follows the TR possessor of the soul, without borrowing the differently placed Nestle possessor of the fruit. Passengers in 18:17 render the Nestle sailing phrase. The last clause of 18:20 recasts a single Greek judgment into judgment and its consequence, so the extra predicate remains explicit.

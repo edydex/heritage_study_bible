@@ -1,0 +1,3 @@
+# First author · Revelation 19
+
+Compared all 21 BES verse pairs with Nestle 1904 and inspected the corresponding TR readings. Scrivener supplies honor at 19:1, the matching joining conjunction at 19:5, the conjunction and adjective order at 19:8, the eyes-as-flame comparison at 19:12, and the conjunction between white and clean at 19:14. The BES shares Nestle's possessive our in 19:6 and uses the TR's imperatival force at 19:7 while the predicate lexeme is shared. At 19:2 the Greek hand expression is condensed and the Spanish supplies the shedding verb. Verse 19:17 puts great with the meal as in Nestle rather than with God as in Scrivener.
