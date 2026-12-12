@@ -1,0 +1,7 @@
+# Deuteronomy 17 first semantic pass
+
+Read all 20 installed Hebrew and Russian rows. Canonical SYNO-W, native Synodal and Hebrew physical references coincide. Compared the [canonical-numbered Swete text](https://biblehub.com/sepd/deuteronomy/17.htm) for differences in the judicial and royal instructions.
+
+- 17:5 and 8–9. Russian omits the repeated specification of the man or woman in verse 5. It adds the divine-name purpose formula in verse 8, supported by Greek recensions in the registry under deut-17-8. The clause stays unlinked. Russian retains the Hebrew priests and Levites in verse 9, where Swete's printed text proceeds directly to the judge.
+- 17:10 and 12. Swete's printed text supports the full divine title in 17:10. His apparatus gives the additional name clause in A and F. In verse 12 Swete's printed text supports the clause specifying the judge in office in those days. [Swete apparatus at Deuteronomy 17:10](https://openlxx.org/review/deuteronomy/17/10/) · [Swete apparatus at Deuteronomy 17:12](https://openlxx.org/review/deuteronomy/17/12/)
+- 17:16 and 18–19. Swete and Russian add an explicit beneficiary to the second multiplication of horses, though the Greek clause also contains a negative. Russian describes the exemplar for the copy as the book held by the Levitical priests. The Hebrew gives a writing surface followed by the source phrase before the priests. Russian retains the Hebrew law and statutes as the two categories in 17:19.

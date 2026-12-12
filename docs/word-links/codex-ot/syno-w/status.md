@@ -8,9 +8,10 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | Exodus | 1,213 | 1,213 | 1,213 | 15,128 | 779 | 1,253 |
 | Leviticus | 859 | 859 | 859 | 10,804 | 621 | 737 |
 | Numbers | 1,288 | 1,288 | 1,288 | 14,905 | 662 | 909 |
+| Deuteronomy | 959 | 959 | 959 | 13,209 | 659 | 1,172 |
 | Installed OT total | 23,145 | | | | | |
 
-Genesis through Numbers have complete registered drafts and independent review receipts for every chapter. The four books cover 4,893 installed body verses, or 21.14% of the Old Testament. Deuteronomy drafting and review are in progress.
+Genesis through Deuteronomy have complete registered drafts and independent review receipts for every chapter. The five books cover 5,852 installed body verses. Joshua drafting and review are in progress.
 
 Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
 
@@ -33,6 +34,8 @@ Two Numbers builds reproduced the same files and preserved the three preceding b
 The Numbers follow-up records the repeated Russian adjective in 5:27 as a target gap and limits the Hebrew effect phrase to ко вреду ее. The ownership check found a double-counted Hebrew object marker at 21:14–15. The source gap now belongs to 21:14 alone and is referenced from 21:15. At 25:15 separate Hebrew and Russian gaps distinguish the common Hebrew kinship noun and the Greek-supported Russian name Оммофа. Three registered readings remain uncertain at 14:10, 16:1 and 32:17. The chapter files and witness notes record the exact words.
 
 The Psalm title inventory contains 63 detached target titles using 67 installed native rows. Four titles occupy two native rows. At Psalm 90 the Russian title is native 89:1 and the Hebrew title is part of physical Ps.90.1. At Psalm 142 the title is inside canonical Russian 142:1, paired with separate Hebrew 142:0 and the opening body. The compiler’s native title projection was verified against both installed reference maps and the exact title spans in Psalms 51 and 90. These projection checks are preliminary to the book’s semantic reviews.
+
+Two Deuteronomy builds produced identical files and preserved the preceding four books. SHA-256 `257238f4357cd96150ff5027ffea47cca1e5cb4ad1c5acc3cf0efae93858d507` identifies the Deuteronomy resource. A separate offset check covered 959 verses, 14294 Hebrew offsets, 21540 Russian tokens. All canonical Russian references match their native Russian coordinates. Hebrew physical numbering moves across the boundaries at Deuteronomy 12:32, 22:30 and 29:1. Exact qere and textual witness decisions are in the chapter reviews.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 
