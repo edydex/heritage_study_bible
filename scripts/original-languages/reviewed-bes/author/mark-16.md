@@ -1,0 +1,3 @@
+# First author · Mark 16
+
+Checked all 20 BES verse pairs against Nestle 1904. The installed source explicitly includes the bracketed longer ending in 16:9–20, with actual local anchors for those BES words. The separate 33-word shorter ending is also printed in the installed source under source-only row 16:99, so it has an explicit gap for the entire row. At 16:19 the name Jesus is printed in Nestle and absent in Scrivener. At 16:20 Amen is added in the Spanish and attested in Scrivener. At 16:1 and 16:9–12 the Spanish occasionally names a body or person that the source only implies, and those words are accounted for separately.

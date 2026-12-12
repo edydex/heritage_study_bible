@@ -1,0 +1,3 @@
+# First author · Mark 13
+
+Checked all 37 BES verses against the actual Nestle text. Verified distinct Scrivener additions at 13:8, 13:16, 13:18, 13:21–23, 13:27, 13:32, and 13:33. The verb at 13:9 and the opening causal particle at 13:22 substitute for the Nestle wording. The latter is kept separate from the added even in the same verse. At 13:15 both editions name the house as the place to take belongings from. The BES puts the location with entering instead, so the house retains its lexical anchor and the directional preposition is accounted for separately. The Spanish excludes the additional Daniel reference in the TR at 13:14.

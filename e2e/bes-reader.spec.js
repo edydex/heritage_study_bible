@@ -317,3 +317,25 @@ test('Mark 9:44 and 46 cannot borrow the repeated clause at 9:48', async ({ page
   await verse(page, 'BES', 48).locator('[data-word-paired="true"]').filter({ hasText: 'gusano' }).click()
   await expect(verse(page, 'ORIGINAL', 48).locator('.bible-word-link-active')).toHaveText(/σκ[ώώ]ληξ/)
 })
+
+test('the question about paying in Mark 12:15 selects only the first Greek verb in 12:14', async ({ page }) => {
+  await page.goto('/#/mark/12/15?t=BES,ORIGINAL')
+  const gr = verse(page, 'ORIGINAL', 14)
+  const verbs = gr.locator('[data-word-link]').filter({ hasText: /δῶμεν/ })
+  await expect(verbs).toHaveCount(2)
+  await verse(page, 'BES', 15).locator('[data-word-paired="true"]').filter({ hasText: /^pagarlo$/ }).click()
+  await expect(verbs.first()).toHaveAttribute('aria-pressed', 'true')
+  await expect(verbs.last()).toHaveAttribute('data-word-paired', 'false')
+  await expect(gr.locator('.bible-word-link-active')).toHaveCount(1)
+})
+
+test('the second mention of hands in Mark 16:18 alone has a source word', async ({ page }) => {
+  await page.goto('/#/mark/16/18?t=BES,ORIGINAL')
+  const hands = verse(page, 'BES', 18).locator('[data-word-link]').filter({ hasText: /^manos$/ })
+  await expect(hands).toHaveCount(2)
+  await expect(hands.first()).toHaveAttribute('data-word-paired', 'false')
+  await hands.last().click()
+  await expect(verse(page, 'ORIGINAL', 18).locator('.bible-word-link-active')).toHaveText(/χεῖρας/)
+  await expect(verse(page, 'BES', 20).locator('[data-word-paired="true"]').first()).toBeVisible()
+  await expect(verse(page, 'BES', 99).locator('[data-word-paired="true"]')).toHaveCount(0)
+})
