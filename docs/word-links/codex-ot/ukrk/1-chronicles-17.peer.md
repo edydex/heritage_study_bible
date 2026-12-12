@@ -1,0 +1,3 @@
+### 1 Chronicles 17 independent peer pass
+
+Compared all 27 rows. In 17:25 attached the Hebrew uncovering-of-the-ear idiom to Ukrainian reveal as one phrase, preserving the separate servant and offered courage. In 17:5 the Ukrainian location of the ark remains uncertain relative to both the Hebrew tent-to-tent movement and Swete's tent-and-covering wording. In 17:8 kept leading them separate from Hebrew going. In 17:16 Ukrainian stood and raised me high remain separate from Hebrew sat and brought me as far as here. Verified the paired references to house, kingdom and throne across 17:11–14 and the blessings in 17:27. Strict chapter validation passed.

@@ -1,0 +1,3 @@
+### 1 Chronicles 16 independent peer pass
+
+Compared all 43 rows, including the repeated sentences in the psalm and each term for the service and instruments. In 16:41 attached the naming verb and names together to the Ukrainian adverbial designation. Confirmed 16:6 preserves exact Swete Oziel as a distinct untranslated-H name. In 16:15 the imperative matches the Hebrew, as main Swete Chronicles uses the first-person plural and main Swete Psalm 104:8 has the parallel remembered wording. In 16:38 main Swete names his brothers at the exact locus. Ukrainian shares the singular possessor and the two distinct Obed-Edom groups retain their Hebrew anchors. Strict chapter validation passed.

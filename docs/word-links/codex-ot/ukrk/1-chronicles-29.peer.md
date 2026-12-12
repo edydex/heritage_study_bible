@@ -1,0 +1,7 @@
+# 1 Chronicles 29 · UKRK-R independent peer review
+
+I compared all 30 Ukrainian verses with matching physical OSHB rows. Strict compilation and checking passed with 451 groups, 20 source-gap words and 45 target-gap words.
+
+- 29:2 Ukrainian expressly names rubies, while Hebrew and pinned Swete give colored or costly stones without specifically naming rubies. The separate setting element and the shared colors and stones remain accounted for. At 29:7 Ukrainian drachmas and Hebrew darics differ. Swete has χρυσοῦς, a general gold coin term, and both translated quantities remain distinct. 29:8 retains Hebrew Jehiel and the narrower Ukrainian diamonds rendering of the ordinary stones, while Swete prints Βεσιὴλ.
+- At 29:11 I distinguished the Hebrew causal particle from the Ukrainian coordinator. In 29:15 Ukrainian says there is nothing enduring, compared with Hebrew hope and pinned Swete ὑπομονή. The Ukrainian negative concord links to the Hebrew negation, and lasting stays separate from hope. At 29:16 the native masculine qere and written feminine share the same referent, suitable for Ukrainian воно.
+- At 29:20 the exact pinned Greek possessive is ἡμῶν, agreeing with Ukrainian our, where Hebrew uses a second-person suffix. The common God noun stays linked and the Ukrainian possessive is explicitly unlinked. At 29:21–30 the sacrificial quantities, both longer and shorter reign periods, and three named written records retain distinct anchors. No registered witness decision applies.

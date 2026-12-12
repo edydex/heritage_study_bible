@@ -1,0 +1,3 @@
+### 1 Chronicles 7 independent peer pass
+
+Read all 40 rows, including the three distinct troops and kinship counts, the repeated generations, and each name in the tribal sequences. In 7:1 Tosa and Job remain separately supplied forms. Main Swete lists four names without Tosa or Job. In 7:16 Keresh remains distinct from Peresh and Swete Souros at the exact locus. In 7:21 Ukrainian attacking and Hebrew and Swete descent differ, while the taking of the animals stays aligned. In 7:28 Ukrainian Gaza does not match the Hebrew Ayyah or Swete Gaian, and the dependent towns retain their own repeated anchors. In 7:19 the apparent printed буди is unchanged and retains its copula role. No semantic group needed changing. Strict chapter validation passed.

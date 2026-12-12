@@ -1,0 +1,3 @@
+### 1 Chronicles 21 independent peer pass
+
+Read all 30 paired rows. In 21:22 joined the full payment wording to the Ukrainian offer to pay the price the property is worth. In 21:12 confirmed the separate endpoints of the three punishments and kept the pursuit clause uncertain after checking the exact Swete flight wording. In 21:20 the text says angel with the Hebrew against king in main Swete, and only the looking action anchors rather than the added upward direction. In 21:29 Ukrainian ark remains separate from the Hebrew and Swete tabernacle. Verified the repeated altar, threshing floor, divine title and sword anchors near the end. Strict chapter validation passed.
