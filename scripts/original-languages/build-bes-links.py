@@ -85,18 +85,25 @@ def addition_ranges(approved, additions):
             text = entry['targetText']
             spans = [compiler.phrase_range(text, note) for note in entry.get('unmappedTarget', [])
                      if note['reason'].startswith('variant:')]
-            ranges = compiler.merge(spans)
-            # A single approved phrase can cross a comma, but never absorb
-            # intervening words. Preserve separate marks when requested.
-            if ranges and len(additions[key]) == 1:
-                if entry.get('sourceAbsent') and not entry['groups'] and additions[key] == [text]:
-                    # No source here or elsewhere. Include normal Spanish
-                    # grammar and punctuation within one whole-verse mark.
-                    ranges = [[0, len(text)]]
-                elif all(not re.search(r'\w', text[left[1]:right[0]])
-                         for left, right in zip(ranges, ranges[1:])):
-                    ranges = [[ranges[0][0], ranges[-1][1]]]
-            require(ranges and [text[a:b] for a, b in ranges] == additions[key], f'Check addition in {key}')
+            expected = additions[key]
+            if spans and entry.get('sourceAbsent') and not entry['groups'] and expected == [text]:
+                # The complete verse, including punctuation, has no source.
+                ranges = [[0, len(text)]]
+            else:
+                # Match each approved phrase from the reviewed word positions.
+                # Punctuation is fine inside a phrase, intervening words are not.
+                ranges = []
+                pending = sorted(spans, reverse=True)
+                for phrase in expected:
+                    require(pending, f'Check addition in {key}')
+                    start, end = pending.pop()
+                    while pending and end < start + len(phrase):
+                        left, right = pending.pop()
+                        require(not re.search(r'\w', text[end:left]), f'Check addition in {key}')
+                        end = right
+                    ranges.append([start, end])
+                require(not pending, f'Check addition in {key}')
+            require(ranges and [text[a:b] for a, b in ranges] == expected, f'Check addition in {key}')
             marks[key] = {'text': text, 'ranges': ranges}
     require(marks.keys() == additions.keys(), 'Unreviewed BES addition')
     return marks

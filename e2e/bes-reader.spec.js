@@ -381,3 +381,26 @@ test('Luke 6:17 and 18 each use a different healing verb within Greek 6:18', asy
   await expect(source.locator('.bible-word-link-active')).toHaveText(/ἐθεραπε[ύύ]οντο/)
   await expect(healed(17)).toHaveAttribute('aria-pressed', 'false')
 })
+
+test('Luke 11:2 preserves the wording between two distinct additions', async ({ page }) => {
+  await page.goto('/#/luke/11/2?t=BES,ORIGINAL')
+  const prayer = verse(page, 'BES', 2)
+  await expect(prayer.locator('[data-textual-addition]')).toHaveCount(4)
+  for (const word of ['nuestro', 'voluntad', 'tierra']) {
+    await expect(prayer.locator('[data-word-link]').filter({ hasText: word })).toHaveAttribute('data-word-paired', 'false')
+  }
+  await prayer.locator('[data-word-paired="true"]').filter({ hasText: 'reino' }).click()
+  await expect(verse(page, 'ORIGINAL', 2).locator('.bible-word-link-active')).toHaveText(/βασιλε[ίί]α/)
+})
+
+test('Acts 3:1 juntos reaches the end of Greek 2:47 without borrowing the church noun', async ({ page }) => {
+  await page.goto('/#/acts/3/1?t=BES,ORIGINAL')
+  await verse(page, 'BES', 1).locator('[data-word-paired="true"]').filter({ hasText: 'juntos' }).click()
+  await page.getByRole('button', { name: 'Show Original 2:47' }).click()
+  const gr = verse(page, 'ORIGINAL', 47)
+  await expect(gr).toBeInViewport()
+  await expect(verse(page, 'BES', 47).locator('[data-word-link]').filter({ hasText: 'iglesia' })).toHaveAttribute('data-word-paired', 'false')
+  await gr.locator('[data-word-paired="true"]').filter({ hasText: /αὐτ[όό]/ }).last().click()
+  await page.getByRole('button', { name: 'Show BES 3:1' }).click()
+  await expect(verse(page, 'BES', 1)).toBeInViewport()
+})

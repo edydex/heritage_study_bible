@@ -75,3 +75,14 @@ class SpanishLinks(unittest.TestCase):
         self.assertEqual([clause['text'][a:b] for a, b in clause['ranges']],
                          ['los que no andan conforme a la carne, sino conforme al Espíritu'])
         self.assertNotIn('Romans 8:4', marks)
+
+    def test_separate_phrases_keep_internal_punctuation_only(self):
+        row = parse_verse('1 - - 0 - - | t0-1,3-4=variant: two phrases',
+                          'καί', 'uno, dos y tres, cuatro.')
+        batch = [(None, None, {'book': 'Test', 'verses': {'1:1': row}})]
+        expected = ['uno, dos', 'tres, cuatro']
+        mark = builder.addition_ranges(batch, {'Test 1:1': expected})['Test 1:1']
+        self.assertEqual([mark['text'][a:b] for a, b in mark['ranges']], expected)
+        for invalid in [expected[:1], expected[::-1], ['uno, dos y tres', 'cuatro']]:
+            with self.subTest(invalid=invalid), self.assertRaisesRegex(ValueError, 'Check addition'):
+                builder.addition_ranges(batch, {'Test 1:1': invalid})
