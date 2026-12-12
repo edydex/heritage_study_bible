@@ -66,6 +66,17 @@ export const translations = [
     license: 'Public Domain',
     attribution: 'Based on eBible.org’s ukr1871 edition, credited to Kulish, Nechui-Levytsky and Pulyui. Heritage modernizes selected uses of ї in the reader.',
   },
+  {
+    id: 'BES',
+    abbr: 'BES',
+    name: 'La Biblia en Español Sencillo',
+    description: 'Español latinoamericano · 2.ª edición (2026)',
+    language: 'Spanish',
+    versification: 'western',
+    greekSource: 'Exact edition unconfirmed',
+    license: 'Public Domain',
+    attribution: 'La Biblia en Español Sencillo 2026. Traducción y edición de Irma Flores, AudioBiblia.org. Dominio público. Fuente: eBible.org/spabes/.',
+  },
 ]
 
 export const parallelTranslations = [...translations, originalLanguages]

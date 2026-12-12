@@ -1,3 +1,4 @@
+import { readerBookName } from '../utils/localizedBookNames.js'
 import { useState, useEffect, useCallback, useMemo } from 'react'
 import { translations, loadTranslation } from '../data/translations'
 import { bracketTextualAdditions } from '../data/textualAdditions'
@@ -101,7 +102,7 @@ function CompareModal({ bookName, chapter, verse, verseText, verses = [], transl
             verseNumber,
             tId
           )
-          return `${bookName} ${item.chapter}:${verseNumber} ${bracketTextualAdditions(tId, bookName, item.chapter, verseNumber, text) || '(verse not found)'}`
+          return `${readerBookName(bookName, tId)} ${item.chapter}:${verseNumber} ${bracketTextualAdditions(tId, bookName, item.chapter, verseNumber, text) || '(verse not found)'}`
         })
         .join('\n\n')
       setLoadedTexts(prev => ({ ...prev, [tId]: combinedText }))
@@ -158,7 +159,7 @@ function CompareModal({ bookName, chapter, verse, verseText, verses = [], transl
     return text.replace(/ \|\| /g, ' ')
   }
   const readingText = selectedPassages
-    .map(item => `${bookName} ${item.chapter}:${item.verse} ${bracketTextualAdditions(translationId, bookName, item.chapter, item.verse, item.text) || '(verse not found)'}`)
+    .map(item => `${readerBookName(bookName, translationId)} ${item.chapter}:${item.verse} ${bracketTextualAdditions(translationId, bookName, item.chapter, item.verse, item.text) || '(verse not found)'}`)
     .join('\n\n')
 
   return (

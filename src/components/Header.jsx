@@ -208,7 +208,10 @@ function Header({
         setShowTranslations(false)
       }
     }
-    if (showTranslations) document.addEventListener('mousedown', handleClickOutside)
+    if (showTranslations) {
+      translationsRef.current?.querySelector('[aria-pressed="true"]')?.scrollIntoView({ block: 'nearest' })
+      document.addEventListener('mousedown', handleClickOutside)
+    }
     return () => document.removeEventListener('mousedown', handleClickOutside)
   }, [showTranslations])
 
@@ -287,7 +290,7 @@ function Header({
           </form>
 
           {/* Translation Selector */}
-          <div className="relative flex-shrink-0" ref={translationsRef}>
+          <div className="sm:relative flex-shrink-0" ref={translationsRef}>
             <button
               onClick={() => setShowTranslations(!showTranslations)}
               className={`flex items-center px-2 sm:px-3 py-1.5 sm:py-2 rounded-lg transition-colors flex-shrink-0 ${
@@ -302,11 +305,12 @@ function Header({
 
             {/* Translations Dropdown */}
             {showTranslations && (
-              <div className="absolute right-0 sm:left-0 top-full mt-2 bg-white dark:bg-gray-800 rounded-xl shadow-2xl border border-gray-200 dark:border-gray-700 py-2 w-64 z-50">
+              <div className="absolute inset-x-0 mx-auto sm:left-auto sm:mx-0 top-full mt-2 bg-white dark:bg-gray-800 rounded-xl shadow-2xl border border-gray-200 dark:border-gray-700 py-2 w-[22rem] max-w-[calc(100vw-1.5rem)] max-h-[calc(100dvh-8rem)] overflow-y-auto overscroll-contain z-50">
                 <h4 className="text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1 px-4">Translation</h4>
                 {translations.map((t) => (
                   <button
                     key={t.id}
+                    aria-pressed={translationId === t.id}
                     onClick={() => {
                       onTranslationChange(t.id)
                       setShowTranslations(false)
@@ -317,9 +321,9 @@ function Header({
                         : 'text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700'
                     }`}
                   >
-                    <span className={`font-bold text-sm shrink-0 w-14 ${translationId === t.id ? 'text-primary dark:text-blue-400' : 'text-gray-900 dark:text-gray-100'}`}>{t.abbr}</span>
+                    <span className={`font-bold text-sm shrink-0 whitespace-nowrap w-16 ${translationId === t.id ? 'text-primary dark:text-blue-400' : 'text-gray-900 dark:text-gray-100'}`}>{t.abbr}</span>
                     <div className="flex-1 min-w-0">
-                      <div className={`text-sm font-medium truncate ${translationId === t.id ? 'text-primary dark:text-blue-400' : 'dark:text-gray-200'}`}>{t.name}</div>
+                      <div className={`text-sm font-medium ${translationId === t.id ? 'text-primary dark:text-blue-400' : 'dark:text-gray-200'}`}>{t.name}</div>
                       <div className="text-xs text-gray-400 dark:text-gray-500">{t.description}</div>
                       {t.greekSource && <div className="text-xs text-gray-500 dark:text-gray-400">NT Greek: {t.greekSource}</div>}
                     </div>
@@ -464,7 +468,7 @@ function Header({
                               {isPrimary && <span className="text-[11px] px-2 py-0.5 rounded-full bg-gray-200 dark:bg-gray-600 text-gray-600 dark:text-gray-200">Primary</span>}
                               {!isPrimary && isSelected && <span className="text-[11px] px-2 py-0.5 rounded-full bg-emerald-200/80 text-emerald-900">Selected</span>}
                             </div>
-                            <div className="text-sm text-gray-700 dark:text-gray-300 truncate">{translationOption.name}</div>
+                            <div className="text-sm text-gray-700 dark:text-gray-300">{translationOption.name}</div>
                             <div className="text-xs text-gray-500 dark:text-gray-400">{translationOption.description}</div>
                             {translationOption.greekSource && <div className="text-xs text-gray-500 dark:text-gray-400">NT Greek: {translationOption.greekSource}</div>}
                           </div>

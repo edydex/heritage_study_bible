@@ -27,7 +27,7 @@ function WordLink({ link, activeWordLink, onWordLink, onWordTap, children }) {
       '--word-link-edge': link.color.edge, '--word-link-dark-edge': link.color.darkEdge,
     } : undefined}
     data-word-paired={link.paired !== false}
-    title={onWordTap ? 'Tap to highlight the match; hold (or Shift+Enter) for word study' : link.label} role="button" tabIndex={0} aria-label={link.label}
+    title={onWordTap && link.paired !== false ? 'Tap to highlight the match; hold (or Shift+Enter) for word study' : link.label} role="button" tabIndex={0} aria-label={link.label}
     aria-pressed={activeWordLink === link.id}
     onPointerDown={event => {
       if (!onWordTap || event.button !== 0) return
@@ -179,18 +179,27 @@ export default function VerseText({ text, translationId, layout = null, highligh
     const offset = getSelectableVerseText(prefix).length
     addInsert(offset, `footnote-${note.chapter}-${note.verse}-${note.text}-${index}`, <BsbFootnote note={note} />)
   })
+  // Keep speaker names and acrostic headings out of Scripture selection offsets.
+  const sourceLabel = label => <span data-selection-ignore className="mr-2 select-none text-sm font-semibold text-gray-500 dark:text-gray-400">{label}</span>
+  for (const { offset, label } of layout?.lines || []) {
+    addInsert(offset, `line-${offset}`, <><br />{label ? sourceLabel(label) : <span className="inline-block w-4" />}</>)
+  }
   const showLeadingMarker = startsParagraph || Boolean(layout?.breakBefore)
   let currentOffset = 0
 
   return (
     <>
       {showLeadingMarker && <ParagraphMarker editorial={!startsParagraph && layout?.editorialBreak === true} />}
+      {layout?.label && sourceLabel(layout.label)}
+      {translationId === 'BES' && text === '***' && (
+        <span data-selection-ignore lang="es" className="mr-2 select-none text-sm italic text-gray-500 dark:text-gray-400">Sin texto en esta edición.</span>
+      )}
       {inserts.get(0)}
       {segments.map((segment, segmentIndex) => {
         const lines = segment.replace(/\s*\|\|\s*/g, '\n').split('\n')
         if (segmentIndex > 0) currentOffset += 1
         return (
-          <span key={`paragraph-${segmentIndex}`}>
+          <span lang={translationId === 'BES' ? 'es' : undefined} key={`paragraph-${segmentIndex}`}>
             {segmentIndex > 0 && (
               <>
                 <br />
