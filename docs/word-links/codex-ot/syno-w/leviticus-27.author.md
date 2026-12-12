@@ -1,7 +1,12 @@
 # Leviticus 27 first semantic pass
 
-Read all 34 installed Russian and Hebrew rows. The canonical and native Russian text and numbering agree. No registered variant or qere occurs in this chapter. Checked each upper and lower age limit against the corresponding sex and valuation, each occurrence of the field or animal being exchanged, and the amount of the added fifth in each redemption clause. At 27:8 the initial valuation and the final assessment of the person’s ability to pay keep their own Hebrew anchors.
+Compared all 34 installed canonical SYNO-W rows with their Hebrew physical rows and confirmed that their native coordinates are identical in the installed maps. BSB supplied sense hints for vow assessments and redemption. The compiler verified all exact offsets and word accounting.
 
-Swete, like Russian, specifies silver for the first valuation at 27:7. The Russian word has an exact gap because the installed Hebrew gives only the unit there. At 27:31 Russian explicates the tithe’s price as the amount to which the fifth is added. Swete also instructs the person to add the fifth to the tithe and adds a separate clause about ownership. [Swete Leviticus 27:7](https://openlxx.org/review/leviticus/27/7/) · [Swete Leviticus 27:31](https://openlxx.org/review/leviticus/27/31/)
+| Reference | Decision |
+| --- | --- |
+| 27:2–8 | Russian explains the vow as dedicating a person and explicitly explains the inability to afford the prescribed valuation in verse 8. The age-range and silver units retain their own anchors. The added серебра with the senior male rate in verse 7 has Greek support. |
+| 27:9–13 | Distinct offerings and exchange verbs have their own links. The Russian condition wants to redeem expresses the Hebrew emphatic redeems with a cognate verb. |
+| 27:14–25 | Kept the house valuation, inherited land and purchased land cases distinct and linked each jubilee limit to its specific occurrence. Hebrew adds a fifth of assessed silver in 27:15 and 27:19. Russian expresses that relationship with the assessment genitive. |
+| 27:26–33 | The Hebrew root for proscribed or devoted property remains linked at its occurrences in verses 28–29. Russian makes the price explicit in the fifth-increment expression at verse 31. Swete has the equivalent general expression appending the fifth onto it. |
 
-All 34 verses passed the compiler check. Independent review is pending.
+- [Swete Leviticus 27:2–8](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg003/tlg0527.tlg003.1st1K-grc1.xml#L5063-L5094)
