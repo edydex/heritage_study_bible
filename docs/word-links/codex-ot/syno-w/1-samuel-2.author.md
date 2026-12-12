@@ -1,0 +1,9 @@
+# 1 Samuel 2 first semantic pass
+
+Read all 36 installed Hebrew and Russian rows. Both Russian versification maps give direct coordinates, with physical Hebrew rows 1Sam.2.1–36.
+
+At 2:1 the second phrase “in my God” follows Greek, while the first still links to the Hebrew divine name. At 2:3 and 2:9 Russian reflects the read forms וְל֥וֹ and חֲסִידָיו֙. At 2:10 the two written anchors מריבו and עלו retain their exact positions with the read forms noted. Russian includes the registered Greek exhortation concerning wisdom, strength, and wealth, ending with knowing the Lord. Swete continues with doing justice and righteousness. Russian retains the Hebrew lines around the Greek material and puts the thunder before the exhortation. In 2:11 Russian likewise includes an opening clause on leaving Samuel before the Lord and retains the Hebrew clause about Elkanah’s departure. [Swete 1 Samuel 2](https://biblehub.com/sepd/1_samuel/2.htm)
+
+At 2:16 Russian «нет» follows read לֹא֙ at written לו. At 2:20 «ты отдал» agrees with the Greek loan interpretation of giving the child to the Lord. The Russian keeps the Hebrew wording of the blessing and plural departure around it. At 2:25 Russian treats God as the recipient of the prayer as do the Greek and Qumran readings, while the Hebrew has God adjudicate. At 2:27 Russian keeps the rhetorical question. At 2:29 Russian also keeps the change from plural criticism to singular address. At 2:31–33 the warning about the old man, the dwelling contrasts, and the Hebrew second-person references to Eli's eyes and soul retain their installed anchors. Russian interprets dying as men as dying in their prime. [Swete 1 Samuel 2](https://biblehub.com/sepd/1_samuel/2.htm)
+
+All 36 verses passed complete accounting and source ownership checks. Independent semantic review is pending.

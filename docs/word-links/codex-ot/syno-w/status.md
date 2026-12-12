@@ -12,9 +12,10 @@ Branch `codex/syno-w-ot-drafts` begins at verified `origin/main` commit `0e8559a
 | Joshua | 658 | 658 | 658 | 9,270 | 467 | 1,120 |
 | Judges | 618 | 618 | 618 | 8,966 | 524 | 697 |
 | Ruth | 85 | 85 | 85 | 1,195 | 60 | 83 |
+| 1 Samuel | 810 | 810 | 810 | 12,014 | 678 | 1,108 |
 | Installed OT total | 23,145 | | | | | |
 
-Genesis through Ruth have complete registered drafts and independent review receipts for every chapter. The eight books cover 7,213 installed body verses. 1 Samuel drafting and review are in progress.
+Genesis through 1 Samuel have complete registered drafts and independent review receipts for every chapter. The nine books cover 8,023 installed body verses. 2 Samuel drafting and review are in progress.
 
 Genesis has 47 decisions against the pinned registry. Russian follows installed Hebrew in 31, attested Greek in 12 and attested Samaritan in two. Two decisions remain uncertain at Genesis 11:13 (`gen-11-13c`) and 49:10 (`gen-49-10`). Gaps are counted per token. A token can have a documented gap in a fully reviewed verse.
 
@@ -45,6 +46,8 @@ Two Joshua builds produced identical files and preserved the preceding five book
 Two Judges builds produced identical files and preserved the preceding six books. SHA-256 `82f3a60e3fd1612529dbba9924657b70268b543f3700be0aeaa4275e1d23cd41` identifies the Judges resource. A separate offset check covered 618 verses, 9885 Hebrew offsets, 13761 Russian tokens. Judges 10:11–12, 17:10–11 and 19:3–4 retain the precise physical offsets when the Russian places a clause in a neighboring row. The chapter 20 review distinguishes the physical refusal verb from the added qere word for sons.
 
 Two Ruth builds produced identical files and preserved the preceding seven books. SHA-256 `cd3a58feffd18e008f76e4ef33e9dd4805b1846ed66169d840c5b0c116bf50e3` identifies the Ruth resource. A separate offset check covered 85 verses, 1294 Hebrew offsets, 1922 Russian tokens. Native Russian coordinates and wording agree throughout the book. The chapter receipts record the installed qere notes and the precise Russian wording of the registered witnesses.
+
+Two 1 Samuel builds produced identical files and preserved the preceding eight books. SHA-256 `e4f8078a4f9b2afed95d1a637cb9a5bf66279359f258435c697ce3533691f4a5` identifies the 1 Samuel resource. A separate offset check covered 810 verses, 13264 Hebrew offsets, 19174 Russian tokens. Native Russian coordinates and wording include merged rows at 20:22 and 23:29, and the duplicate at 23:16. The [1 Samuel witness notes](1-samuel-variants.md) document those mappings and the manuscript evidence.
 
 The Old Testament inventory found nonidentical Russian canonical-to-native references in 14 books. Psalms has 2,414 such references and 63 separate Hebrew superscription rows. Nehemiah 7:68 is the sole Russian canonical body row without a matching Hebrew display number. Its horse and mule list is absent from the installed Hebrew rows, while Hebrew physical `Neh.7.68` is the camel and donkey list displayed as 7:69. Verify the witness and the Hebrew boundary before drafting the Russian-only row.
 
