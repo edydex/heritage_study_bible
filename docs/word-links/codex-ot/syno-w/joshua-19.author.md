@@ -1,0 +1,7 @@
+# Joshua 19 first semantic pass
+
+Read all 51 installed Russian and Hebrew rows. Canonical and native Russian wording and numbering agree. Checked each tribe's lot, city list and count, each boundary direction, and the two mentions of Dan in the naming of Lasem. Russian uses the installed source forms for Sheba at 19:2, the district expression at 19:29, and Judah at 19:34. The three registered readings are `source-text`. The written and read forms at 19:22 and 19:29 remain documented at their physical anchors. [Swete Joshua 19:2](https://openlxx.org/review/joshua/19/2/) · [Swete Joshua 19:29](https://openlxx.org/review/joshua/19/29/) · [Swete Joshua 19:34](https://openlxx.org/review/joshua/19/34/)
+
+The Danite-boundary clause beginning physical Hebrew 19:47 occurs at the end of Russian 19:46. All five tokens anchor there with explicit moved-source records. The rest of Hebrew 19:47, about Dan and Lasem, remains in Russian 19:47. The additional Russian descriptions of the Amorites at 19:47–48 correspond to material in Greek 19:48a and 19:47a respectively in Rahlfs–Hanhart. They have exact Russian gaps. At 19:27 the Russian wording about entering Asaphah’s boundary also resembles Swete's text. [Swete Joshua 19:27](https://openlxx.org/review/joshua/19/27/) · [Rahlfs–Hanhart Joshua 19](https://www.die-bibel.de/bibel/LXX/JOS.19)
+
+All 51 verses passed the compiler check. Independent review is pending.

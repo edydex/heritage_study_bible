@@ -1,0 +1,9 @@
+# Joshua 15 author review
+
+All 63 installed verses have complete accounting. Canonical and native Russian numbers coincide. At 15:11 the Russian carries the western boundary clause from physical Hebrew 15:12:0–4, using its own target words 25–29 and preserving the earlier reference to reaching the sea. The remaining physical Hebrew 15:12 words keep their 15:12 links. The west-of-Kadesh clause at 15:3 is a separate Greek-supported addition. [Rahlfs–Hanhart Joshua 15](https://www.die-bibel.de/en/bible/LXX/JOS.15)
+
+At 15:4 Russian uses second-person “your” with the southern border, as the installed Hebrew does. Swete and Rahlfs–Hanhart have “their.” Russian uses a singular predication in the preceding clause, comparable to the written והיה. The qere reads וְהָי֛וּ. The 15:47 written הגבול, 15:53 written וינים, and 15:63 written יוכלו are physical anchors for Russian wording corresponding to the qere הַגָּד֖וֹל, וְיָנ֥וּם, and יָכְל֥וּ respectively.
+
+At 15:18 Hebrew makes Achsah the one who urges him, and Russian makes her the one instructed by an unnamed group. The pinned alternative specifies a male agent, and the Swete and Rahlfs–Hanhart lines have Achsah consult with him and voice the request herself. The variant decision is uncertain, with exact gaps for the opposing roles. At 15:59 the Hebrew and Russian both give the total of six towns before the addition. The Russian then follows the Greek district of eleven towns, including Ephrathah identified as Bethlehem, which is explicit in Rahlfs–Hanhart. The spellings differ, including Russian Сорес versus Greek Εωβης in the corresponding list position. The complete additional Russian list and its count have a distinct target gap. [Rahlfs–Hanhart Joshua 15](https://www.die-bibel.de/en/bible/LXX/JOS.15)
+
+Independent review is pending.

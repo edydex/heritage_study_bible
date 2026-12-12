@@ -1,0 +1,7 @@
+# Joshua 22 first semantic pass
+
+Read the 34 installed Russian and Hebrew rows. Russian canonical and native verse references agree throughout the chapter. In the installed wording, canonical and native 22:1 end with «и сказал им». Those words correspond to the first two Hebrew anchors of physical Joshua 22:2, so they are owned by target 22:1. All remaining words of physical Joshua 22:2 are owned by target 22:2. The exact moves and links passed the ownership check. Recorded the written מעבר and read בְּעֵבֶר at Joshua 22:7.
+
+Swete adds the longer witness formula at 22:28 and explicitly includes the half-tribe of Manasseh at 22:32–34. Russian omits the explicit origin from Gilead at 22:32, which the Hebrew and Swete both retain. Russian also preserves the Hebrew speakers as the tribes at 22:34. Swete identifies Joshua as the speaker. The Russian proper name «Ед» repeats the Hebrew predicate עֵד, already linked exactly to «свидетель». At 22:16 the Swete Alexandrinus apparatus supports the expanded title at the first accusation. At 22:23 Swete supports the title «Бога нашего», while Russian retains the grain offering that Swete lacks at that point. [Swete, Joshua 22](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg006/tlg0527.tlg006.1st1K-grc1.xml#L3840-L4075)
+
+All 34 rows passed complete token accounting and source ownership checks. Independent semantic review is pending.

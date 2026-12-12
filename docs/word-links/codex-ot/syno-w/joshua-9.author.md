@@ -1,0 +1,10 @@
+# Joshua 9 author review
+
+Author Codex gen30_34.
+
+Read the 27 installed pointed Hebrew and Russian pairs. Canonical SYNO-W 9:1–27 and native SYNO-W 9:1–27 have identical text and coordinates. The installed Hebrew points to `Josh.9.1` through `Josh.9.27`. Swete numbers the Gibeonite account six verses later from canonical 9:3 onward because its 9:3–8 contains the Ebal altar account.
+
+- At 9:1 the extra title for the Amorite kings and the Girgashites agree with Swete. At 9:4 Russian provisions the travelers, consistent with Greek `ἐπεσιτίσαντο`. At 9:5 Russian has both mold and crumbling descriptions and Greek also gives two descriptions. At 9:10 Swete 9:16 supplies Edrei beside Ashtaroth.
+- At 9:7 the installed written form `ויאמרו` and read form `וַיֹּ֥אמֶר` have plural and singular speech verbs respectively. Russian `сказали` uses the plural. The written form `אכרות` and read form `אֶֽכְרָת` both preserve a first-person singular verb. Russian uses a plural dative with its infinitive. The links retain the contextually equivalent phrases.
+- At 9:14 the installed Hebrew refers to the men and Russian identifies them as the Israelites. Swete 9:20 calls them the leaders, a distinction the Russian wording supplies separately at 9:15. The `josh-9-14` decision is `source-text`. At 9:21 Russian makes their service a future instruction within the leaders' speech, as in Swete 9:27. The `follow-G` decision for `josh-9-21` has exact displaced source and added target words. Russian also adds a compliance report. Swete's apparatus attests the congregation phrase in F.
+- At 9:18 Russian names Joshua alongside the Israelites who spared the Gibeonites. The name is an explicit target gap. At 9:23 Russian combines personal service to Joshua with service to the house of his God. Swete has the personal beneficiary and the Hebrew has the house. At 9:27 Russian repeats the appointment for the altar, as in Swete 9:33. [Swete Greek text and apparatus](https://github.com/OpenGreekAndLatin/First1KGreek/blob/ed91552c52530c8f5a3ddf2dd767e899372a804c/data/tlg0527/tlg006/tlg0527.tlg006.1st1K-grc1.xml)
