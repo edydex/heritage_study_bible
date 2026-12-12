@@ -1,0 +1,7 @@
+# SYNO-W Lamentations versification and witness notes
+
+All 154 Russian verses preserve their displayed reference in both native maps and use the corresponding physical Hebrew coordinates. The introductory Greek narrative has no corresponding installed Russian verse. Swete prints it as a preface, and Rahlfs–Hanhart includes it in the display of 1:1.
+
+The meaning of Russian «субботами» at 1:7 remains uncertain at the registered locus. Hebrew describes cessation or downfall. Swete has dwelling and Rahlfs–Hanhart reads exile. At 3:17 the uncertain decision records the reversed grammatical relation of peace and the soul. Russian retains the Hebrew imperative at 3:19 and the first-person plural at 3:22. The main text of both consulted Greek editions omits 3:22–24. At 3:66 Russian follows the Greek vocative and noun without a possessive. [Rahlfs–Hanhart Lamentations 1](https://www.die-bibel.de/en/bible/LXX/LAM.1) · [Rahlfs–Hanhart Lamentations 3](https://www.die-bibel.de/en/bible/LXX/LAM.3)
+
+At 4:3 the Russian monsters have separate accounting from the written Hebrew position and its jackals qere. At 4:16 Russian retains both plural verbs. Swete's main text refers to prophets, while Rahlfs–Hanhart has elders, as do the installed Hebrew and Russian. At 5:10 the Russian skin discoloration parallels the Greek description and has a gap beside the different physical Hebrew heat expression. [Rahlfs–Hanhart Lamentations 4](https://www.die-bibel.de/en/bible/LXX/LAM.4) · [Rahlfs–Hanhart Lamentations 5](https://www.die-bibel.de/en/bible/LXX/LAM.5)
