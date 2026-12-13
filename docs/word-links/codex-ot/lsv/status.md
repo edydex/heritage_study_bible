@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Leviticus 1–3, 50 installed verses. Both passes complete. 667 link groups. The peer revised decisions in 0 verses. Registered readings by decision: source-text (2).
 - Exodus 35–40, 214 installed verses. Both passes complete. 2,542 link groups. The peer revised decisions in 6 verses. Registered readings by decision: source-text (2).
 - Exodus 28–34, 238 installed verses. Both passes complete. 3,238 link groups. The peer revised decisions in 7 verses. Registered readings by decision: source-text (3).
 - Number wording follow-up. Split the components of directly matching hundreds in 15 Genesis verses and Exodus 12:37. This adds 15 and 2 groups respectively to the original batch counts. Reordered expressions and counts spanning repeated units are still grouped (rules 20, 45).
