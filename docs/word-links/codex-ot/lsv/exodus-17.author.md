@@ -1,0 +1,3 @@
+### Exodus 17 LSV first semantic review
+
+Reviewed all 16 pairs. In 3 LSV speaks in the plural where the Hebrew people speak collectively in the singular. In 5 the displaced conjunction accompanies the rod and the preposition stays with the resumptive expression. At 11 the first hand is singular, then LSV prints the plural anticipated by the next verse. The notes for both registered variants treat such ordinary plural readings as compatible with the source. In 12 and 14 the object after “set” is supplied. In 15 the divine name has its own anchor, and in 16 the shorter YAH is distinguished from YHWH.

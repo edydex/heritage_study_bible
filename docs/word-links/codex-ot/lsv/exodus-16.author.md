@@ -1,0 +1,3 @@
+### Exodus 16 LSV first semantic review
+
+Read every verse in both texts. In 2 and 7 both forms of murmuring have a note at their written positions. In 8 the two YHWH possessives interrupt different infinitives. In 14 the two thin descriptions have individual links, and in 15 each pronoun is kept apart from the added verbal forms. Verse 16 has no conjunction before “the number.” In 17–18 the much and little participles carry the LSV verbal descriptions. Verse 23 keeps both pairs of repeated actions distinct. The same מְלֹא form is rendered as a command in 32 and a noun in 33. The closing “is” in 36 reflects the pronoun.

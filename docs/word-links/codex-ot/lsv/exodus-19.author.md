@@ -1,0 +1,3 @@
+### Exodus 19 LSV first semantic review
+
+Read all 25 verses in LSV and UXLC. Distinguish bare מדבר after a motion verb in v1 from the actual preposition of בהר in vv12–13. In v4 “how” is supplied. In vv5,12–13 the intensifying infinitives have their own “really” or “certainly” where printed, but ירה יירה shares “shot through.” The two “make a border [for]” clauses take the preposition with the verb, not with the object marker (vv12,23). In v18 עָשַׁן is a verb, so “[is] … [in] smoke” stays together and “wholly” is separate. In v19 the first “is” reflects ויהי, the second is supplied before an adjective. In v23 “[are] unable” renders לא יוכל together. In v24 the second “you” reflects the separate emphatic pronoun.
