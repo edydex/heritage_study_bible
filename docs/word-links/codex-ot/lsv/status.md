@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Number wording follow-up. Split the components of directly matching hundreds in 15 Genesis verses and Exodus 12:37. This adds 15 and 2 groups respectively to the original batch counts. Reordered expressions and counts spanning repeated units are still grouped (rules 20, 45).
 - Exodus 21–27, 216 installed verses. Both passes complete. 2,542 link groups. The peer revised decisions in 3 verses. Registered readings by decision: source-text (2).
 - Exodus 13–20, 210 installed verses. Both passes complete. 2,903 link groups. The peer revised decisions in 4 verses. Registered readings by decision: source-text (8).
 - Exodus 1–12, 335 installed verses. Both passes complete. 4,698 link groups. The peer revised decisions in 11 verses. Registered readings by decision: follow-G (1), source-text (11). Verified 21 cross-row source references.
@@ -19,7 +20,7 @@ The first drafts used the installed Hebrew and LSV text with registered BSB link
 
 ### Genesis ready for spot-check
 
-Both passes cover all 50 chapters and 1,533 installed rows. The peer checks revised 26 verses in the original batches and one more in a consistency check. In 11:9 the bracketed subject of “has called” now matches the same construction in 25:30, 29:34 and 50:11. The final 19,643 link groups and explicit gaps account for 20,612 Hebrew and 38,693 English words, including the shared rows in chapters 8, 10 and 35. Of 47 registered decisions, 43 retain the installed source, 4:8 and 37:36 agree with the Samaritan reading with additional Greek support, and 31:53a and 49:10 remain uncertain. Agreement describes the wording and does not establish which witness the translators consulted.
+Both passes cover all 50 chapters and 1,533 installed rows. The peer checks revised 26 verses in the original batches and one more in a consistency check. In 11:9 the bracketed subject of “has called” now matches the same construction in 25:30, 29:34 and 50:11. A subsequent number check separated directly corresponding number words in fifteen verses. The resulting 19,658 link groups and explicit gaps account for 20,612 Hebrew and 38,693 English words, including the shared rows in chapters 8, 10 and 35. Of 47 registered decisions, 43 retain the installed source, 4:8 and 37:36 agree with the Samaritan reading with additional Greek support, and 31:53a and 49:10 remain uncertain. Agreement describes the wording and does not establish which witness the translators consulted.
 
 Two high-priority wording checks for the edition owner are recorded in the links.
 
