@@ -1,0 +1,3 @@
+### Exodus 33 LSV first semantic review
+
+Read all 23 verses in LSV and UXLC. In vv1,15 “[place]” names the referent of מזה. The list in v2 has no additional Girgashite as in G and S. V3 supplies an opening “Go up.” In v4 “none” combines the negative and איש. In v7 the first לו is a beneficiary while LSV repeats the tent as the object. The second לו is the object of naming. In vv8–10 locative “at” goes with the governing verb, unlike the directional ending of האהלה. V16 הלוא is followed by a prepositional expression without an independent subject or copula. V20 joins the negative and ability in “unable.” In both vv22–23 the pointed form כפי is singular while LSV has the plural “hands.”
