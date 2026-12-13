@@ -19,7 +19,7 @@ The first drafts used the installed Hebrew and LSV text with registered BSB link
 
 ### Genesis ready for spot-check
 
-Both passes cover all 50 chapters and 1,533 installed rows. The peer checks revised 26 verses across the four batches. The final 19,643 link groups and explicit gaps account for 20,612 Hebrew and 38,693 English words, including the shared rows in chapters 8, 10 and 35. Of 47 registered decisions, 43 retain the installed source, 4:8 and 37:36 agree with the Samaritan reading with additional Greek support, and 31:53a and 49:10 remain uncertain. Agreement describes the wording and does not establish which witness the translators consulted.
+Both passes cover all 50 chapters and 1,533 installed rows. The peer checks revised 26 verses in the original batches and one more in a consistency check. In 11:9 the bracketed subject of “has called” now matches the same construction in 25:30, 29:34 and 50:11. The final 19,643 link groups and explicit gaps account for 20,612 Hebrew and 38,693 English words, including the shared rows in chapters 8, 10 and 35. Of 47 registered decisions, 43 retain the installed source, 4:8 and 37:36 agree with the Samaritan reading with additional Greek support, and 31:53a and 49:10 remain uncertain. Agreement describes the wording and does not establish which witness the translators consulted.
 
 Two high-priority wording checks for the edition owner are recorded in the links.
 
