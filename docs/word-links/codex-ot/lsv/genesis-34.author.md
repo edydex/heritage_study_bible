@@ -1,0 +1,3 @@
+### Genesis 34 LSV first pass
+
+Checked all 31 verses. At 34:2 two occurrences refer to her as object and the third gives with her. In 34:5 and 7 the accompaniment word את is rendered with. I kept the repeated daughters and pronouns on the corresponding side of the exchange at 34:9 and 16. At 34:10 the trading verb includes its object suffix, while 34:21 prints the object separately. In 34:21 the pronoun הם carries are, unlike 34:23 where it is they. The repeated gate clauses at 34:24 keep separate links. At 34:30 the two-word number expression means few in number. No registered witness decisions.

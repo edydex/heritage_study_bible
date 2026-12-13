@@ -1,0 +1,3 @@
+### Genesis 27 LSV first semantic review
+
+Read all 46 pairs. The written words at 3 and 29 retain their anchors, with the qere identified. In 5 LSV lacks the additional Greek phrase. Unlike the earlier request in 4, verse 10 has no נפש behind “his soul.” In 15 the garments are supplied again as “them.” The two bowing clauses in 29 and each of the repeated pronouns in 34 and 38 have separate matches. Review 40 closely. Hebrew marks the brother as object and addresses the one serving. The installed LSV reverses their roles, so the lexical links have explanatory notes and the English object has no matching Hebrew object. I did not change the verse.
