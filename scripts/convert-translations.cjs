@@ -72,6 +72,8 @@ const VPL_BOOK_MAP = {
 
 // JSword Synodal.properties shorthand -> canonical name
 const JSWORD_BOOK_MAP = {
+  Lev: 'Leviticus',
+  Prov: 'Proverbs',
   Num: 'Numbers',
   Josh: 'Joshua',
   '1Sam': '1 Samuel',
@@ -401,6 +403,14 @@ function parseSynodalMappingRules(filePath, nativeVerseCountMap, canonicalVerseC
   return rules
 }
 
+// CrossWire's rules, then Heritage's corrections: a later rule for the same
+// Russian verse replaces an earlier one.
+function synodalMappingRules(nativeData, canonicalTemplateData) {
+  return ['Synodal.properties', 'SYNO-W-ot-corrections.properties'].flatMap(file => parseSynodalMappingRules(
+    path.join(SOURCES_DIR, file), buildVerseCountMap(nativeData), buildVerseCountMap(canonicalTemplateData)
+  ))
+}
+
 function allocateTargetsToSources(sourceRefs, targetRefs) {
   if (sourceRefs.length === 0) return []
   if (targetRefs.length === 0) return sourceRefs.map(sourceRef => ({ sourceRef, targetRefs: [] }))
@@ -472,20 +482,27 @@ function buildSynodalWesternRemap({
   }
 
   const nativeToCanonical = new Map()
-  // Default chapter-level alignment (handles chapter verse-count drift).
+  // Default: the same verse number, as Synodal.properties assumes for every
+  // verse its rules leave out. Native verses past the chapter's last western
+  // verse (the Septuagint lines that end Proverbs 4, for example) join that
+  // last verse. Spreading an unequal chapter proportionally moved whole runs
+  // of verses beside the wrong English and Hebrew verses.
   for (const [chapterKey, sourceRefs] of nativeChapterRefs.entries()) {
     const targetRefs = canonicalChapterRefs.get(chapterKey) || []
-    const allocation = allocateTargetsToSources(sourceRefs, targetRefs)
-    for (const pair of allocation) {
-      nativeToCanonical.set(
-        refKey(pair.sourceRef),
-        new Set(pair.targetRefs.map(targetRef => refKey(targetRef)).filter(targetKey => canonicalRefSet.has(targetKey)))
-      )
+    const last = targetRefs.at(-1)
+    for (const sourceRef of sourceRefs) {
+      const same = targetRefs.find(targetRef => targetRef.verse === sourceRef.verse)
+      const target = same || (last && sourceRef.verse > last.verse ? last : null)
+      nativeToCanonical.set(refKey(sourceRef), new Set(target ? [refKey(target)] : []))
     }
   }
 
   const rulesApplied = []
   const ruleMissingSourceRefs = []
+
+  // A western verse whose words the Synodal prints inside an earlier western
+  // verse's Russian verse. It has no Russian row of its own.
+  const joinedCanonicalRefs = new Set()
 
   for (const rule of mappingRules) {
     const allocation = allocateTargetsToSources(rule.sourceRefs, rule.targetRefs)
@@ -503,7 +520,10 @@ function buildSynodalWesternRemap({
         .map(targetRef => refKey(targetRef))
         .filter(targetKey => canonicalRefSet.has(targetKey))
 
-      nativeToCanonical.set(sourceKey, new Set(filteredCanonicalTargets))
+      // One Russian verse covering several western verses is shown once, in
+      // the first; repeating it in each would show the same words twice.
+      for (const joined of filteredCanonicalTargets.slice(1)) joinedCanonicalRefs.add(joined)
+      nativeToCanonical.set(sourceKey, new Set(filteredCanonicalTargets.slice(0, 1)))
       appliedForRule = true
     }
 
@@ -541,6 +561,7 @@ function buildSynodalWesternRemap({
 
   const missingCanonicalRefs = []
   const fallbackIdentityRefs = []
+  const joinedOutputRefs = []
 
   const synoWestern = {
     translation: 'SYNO-W',
@@ -549,12 +570,23 @@ function buildSynodalWesternRemap({
       name: book.name,
       chapters: book.chapters.map(chapter => ({
         number: chapter.number,
-        verses: chapter.verses.map(verse => {
+        verses: chapter.verses.flatMap(verse => {
           const key = refKey({ book: book.name, chapter: chapter.number, verse: verse.number })
           const bucket = canonicalTextBuckets.get(key) || []
 
+          if (bucket.length === 0 && joinedCanonicalRefs.has(key)) {
+            joinedOutputRefs.push(key)
+            return []
+          }
+
           if (bucket.length === 0) {
             const identityFallbackText = nativeVerseMap.get(key)
+            // A same-numbered Russian verse already shown in another western
+            // verse would repeat (Song 1:1 has no Russian title verse).
+            if (identityFallbackText && nativeToCanonical.get(key)?.size) {
+              joinedOutputRefs.push(key)
+              return []
+            }
             if (identityFallbackText) {
               fallbackIdentityRefs.push(key)
               return { number: verse.number, text: identityFallbackText }
@@ -612,6 +644,7 @@ function buildSynodalWesternRemap({
     missingCanonicalRefsCount: missingCanonicalRefs.length,
     emptyOutputVersesCount: emptyVersesInOutput.length,
     fallbackIdentityRefsCount: fallbackIdentityRefs.length,
+    joinedIntoEarlierVerseCount: joinedOutputRefs.length,
     samples: {
       ruleMissingSourceRefs: ruleMissingSourceRefs.slice(0, 30),
       unresolvedNativeRefs: unresolvedNativeRefs.slice(0, 60),
@@ -619,6 +652,7 @@ function buildSynodalWesternRemap({
       missingCanonicalRefs: missingCanonicalRefs.slice(0, 60),
       emptyOutputVerses: emptyVersesInOutput.slice(0, 60),
       fallbackIdentityRefs: fallbackIdentityRefs.slice(0, 30),
+      joinedIntoEarlierVerse: joinedOutputRefs,
     },
   }
 
@@ -700,10 +734,23 @@ function assertSynodalRepairPreservesOt({ nativeData, retainedNativeData, repair
   }
 }
 
+function assertSynodalRepairPreservesNt({ nativeData, retainedNativeData, repairedData, installedData, maps, installedMaps }) {
+  const nt = new Set(NT_BOOKS)
+  const ntBooks = data => data.books.filter(book => nt.has(book.name))
+  const ntMap = map => Object.fromEntries(Object.entries(map).filter(([ref]) => nt.has(ref.split('|')[0])))
+  if (!isDeepStrictEqual(nativeData, retainedNativeData)) throw new Error('SYNO-W: parsed native source changed; review before replacing retained native data.')
+  if (!isDeepStrictEqual(ntBooks(repairedData), ntBooks(installedData))) throw new Error('SYNO-W: this OT repair would change NT text.')
+  for (const direction of ['nativeToCanonical', 'canonicalToNative']) {
+    if (!isDeepStrictEqual(ntMap(maps[direction]), ntMap(installedMaps[direction]))) throw new Error(`SYNO-W: this OT repair would change the NT ${direction} map.`)
+  }
+}
+
 // --- Main ---
 function main(argv = process.argv.slice(2)) {
-  if (argv.some(arg => arg !== '--synodal-only')) throw new Error('Unknown conversion option.')
-  const synodalOnly = argv.includes('--synodal-only')
+  if (argv.some(arg => !['--synodal-only', '--synodal-ot-repair'].includes(arg))) throw new Error('Unknown conversion option.')
+  // --synodal-ot-repair rebuilds only SYNO-W and checks that its NT is unchanged.
+  const otRepair = argv.includes('--synodal-ot-repair')
+  const synodalOnly = otRepair || argv.includes('--synodal-only')
   const readJson = file => JSON.parse(fs.readFileSync(file, 'utf8'))
   let lsv
   if (!synodalOnly) {
@@ -750,19 +797,17 @@ function main(argv = process.argv.slice(2)) {
     strictCanonicalOnly: true,
   })
   ensureCanonical66Books(synoNative, 'SYNO-NATIVE')
-  const mappingRules = parseSynodalMappingRules(
-    path.join(SOURCES_DIR, 'Synodal.properties'), buildVerseCountMap(synoNative), buildVerseCountMap(lsv)
-  )
+  const mappingRules = synodalMappingRules(synoNative, lsv)
   const remapResult = buildReviewedSynodalRemap({
     nativeData: synoNative, canonicalTemplateData: lsv, mappingRules,
     policy: readJson(path.join(SOURCES_DIR, 'SYNO-W-nt-versification.json')),
   })
   const synoWestern = remapResult.synoWestern
   ensureCanonical66Books(synoWestern, 'SYNO-W')
-  if (remapResult.hasBlockingErrors) throw new Error('SYNO-W remap validation failed before writing output.')
+  if (remapResult.hasBlockingErrors) { console.error(JSON.stringify({ missing: remapResult.report.missingCanonicalRefsCount, empty: remapResult.report.emptyOutputVersesCount, samples: remapResult.report.samples.missingCanonicalRefs, dropped: remapResult.report.samples.droppedNativeRefs })); throw new Error('SYNO-W remap validation failed before writing output.') }
 
   if (synodalOnly) {
-    assertSynodalRepairPreservesOt({
+    ;(otRepair ? assertSynodalRepairPreservesNt : assertSynodalRepairPreservesOt)({
       nativeData: synoNative,
       retainedNativeData: readJson(path.join(OUTPUT_DIR, 'SYNO-W-native.json')),
       repairedData: synoWestern, installedData: readJson(path.join(OUTPUT_DIR, 'SYNO-W.json')),
@@ -803,6 +848,6 @@ function main(argv = process.argv.slice(2)) {
 
 if (require.main === module) main()
 module.exports = {
-  buildReviewedSynodalRemap, assertSynodalRepairPreservesOt,
-  convertVPLText, buildVerseCountMap, parseSynodalMappingRules,
+  buildReviewedSynodalRemap, assertSynodalRepairPreservesOt, assertSynodalRepairPreservesNt,
+  convertVPLText, buildVerseCountMap, parseSynodalMappingRules, synodalMappingRules,
 }
