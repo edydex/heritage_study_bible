@@ -4,15 +4,21 @@ import { translationDisplayAbbr, translationDisplayText } from '../utils/transla
 
 const referenceKey = ({ chapter, verse }) => `${chapter}:${verse}`
 const parseReference = key => { const [chapter, verse] = key.split(':').map(Number); return { chapter, verse } }
-const validReference = ref => Number.isInteger(ref?.chapter) && ref.chapter > 0 && Number.isInteger(ref?.verse) && ref.verse > 0
+// Verse 0 is a Psalm title: a row of its own in the Hebrew and in the reader.
+const validReference = ref => Number.isInteger(ref?.chapter) && ref.chapter > 0 && Number.isInteger(ref?.verse) && ref.verse >= 0
 const validRange = (range, length) => Array.isArray(range) && range.length === 2 && range.every(Number.isInteger)
   && range[0] >= 0 && range[1] > range[0] && range[1] <= length
 const overlaps = (a, b) => a[0] < b[1] && a[1] > b[0]
 // Source words are split at spaces and, in Hebrew, after maqqef: each joined
 // word keeps its own link (Greek has no maqqef, so it splits at spaces only).
 const SOURCE_WORD = /[^\s\u05be]+\u05be?/g
-const mapBook = book => new Map((book?.chapters || []).flatMap(chapter => chapter.verses.map(verse =>
-  [`${chapter.number}:${verse.number}`, visibleVerseText(verse.text)])))
+// The Hebrew keeps a Psalm title as the chapter's superscription; it is
+// verse 0 here, as the reader shows it.
+const mapBook = book => new Map((book?.chapters || []).flatMap(chapter => [
+  ...(chapter.superscription?.text && !chapter.verses.some(verse => verse.number === 0)
+    ? [[`${chapter.number}:0`, visibleVerseText(chapter.superscription.text)]] : []),
+  ...chapter.verses.map(verse => [`${chapter.number}:${verse.number}`, visibleVerseText(verse.text)]),
+]))
 
 // A reference belongs to the named original witness, not to a translated verse
 // number. This distinction matters for shifted clauses and transposed verses.
