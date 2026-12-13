@@ -1,0 +1,3 @@
+### Genesis 37 LSV first semantic review
+
+Checked every LSV and Hebrew word. In 2 LSV reads the participle as “enjoying himself,” and the three prepositions meaning “with” are distinct from the final direct-object marker. In 8 and 10 each “certainly” corresponds to the emphatic infinitive. In 23 “of” accompanies stripping. In 28 the single word “merchantmen” combines the nouns around “Midianite,” and the count includes a supplied unit. In 36 the opening group is unlinked on both sides at gen-37-36. The single-value decision uses S, with G independently agreeing on Midianites. This records agreement without assuming which edition the translators consulted.

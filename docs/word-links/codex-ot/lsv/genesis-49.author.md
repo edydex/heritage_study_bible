@@ -1,0 +1,5 @@
+### Genesis 49 LSV first pass
+
+Checked all 33 verses. At gen-49-4 the final verb is third person and at gen-49-20 Asher retains the prefix, both following the installed Hebrew. Flag for peer review the uncommon espousals at 49:5 and prince at 49:6. The latter is where LSV represents שור, unlike the BSB oxen. In 49:7 the curse formula and the final stative verb both carry their auxiliaries, while the adjective fierce has a supplied subject and copula.
+
+At gen-49-10 LSV renders the position of written שילה, read שילו, as his Seed. I recorded the correspondence but marked the witness uncertain, since the LSV does not identify a reading matching either registered alternative. Both qere possessives in 49:11 retain written offsets. In 49:21 young ones fits the alternate reading of the consonants אמרי. In 49:24 I left אבן and a son unlinked pending review, since the printed word is stone and there is no independent בן. The three blessings at 49:25 and three burial clauses at 49:31 are distinct. The progenitors at 49:26 correspond directly to הורי.

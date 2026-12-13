@@ -441,7 +441,7 @@ def compile_editor(corpus, text):
     return resource
 
 
-def check_source_ownership(book, verses):
+def check_source_ownership(book, verses, complete_sources=None):
     """Reject duplicate decisions and verify every transfer at its actual destination."""
     owners = {}
     transfers = []
@@ -471,6 +471,16 @@ def check_source_ownership(book, verses):
     for ref, key, destination in transfers:
         require(owners.get(key) == destination,
                 f'{book} {ref}: source word {key} has no matching decision at {destination}')
+
+    # Complete LSV coverage alone cannot catch a skipped Hebrew verse.
+    # Compare physical spans, so split verses and title rows still work.
+    if complete_sources is not None:
+        for ref, row in complete_sources.items():
+            text = visible(row['text'])
+            for token in source_words(text):
+                if HEBREW_LETTER.search(token.group()):
+                    key = (ref, *span(text, token))
+                    require(key in owners, f'{book} {ref}: missing Hebrew decision at {key[1:]}')
 
 
 def build(corpus, registry, output):
@@ -508,9 +518,9 @@ def build(corpus, registry, output):
               'provenance': provenance}
     manifest = {**common, 'books': {}, 'reviewedResources': resources}
     for name, verses in books.items():
-        check_source_ownership(name, verses)
+        sources, targets = corpus.book(name)
+        check_source_ownership(name, verses, sources if verses.keys() == targets.keys() else None)
         filename = f'{slug(name)}.json'
-        _, targets = corpus.book(name)
         ordered = dict(sorted(verses.items(), key=lambda i: ref_key(i[0])))
         variants = sorted({record_id for entry in verses.values()
                            for record_id, decision in entry['review'].get('variantReadings', {}).items()

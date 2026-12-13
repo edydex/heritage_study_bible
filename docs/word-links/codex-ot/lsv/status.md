@@ -2,6 +2,7 @@
 
 ## Ready for spot-check
 
+- Genesis 36–50, 492 installed verses. Both passes complete. 6,467 link groups. The peer revised decisions in 7 verses. Registered readings by decision: follow-S (1), source-text (18), uncertain (1).
 - Genesis 21–35, 527 installed verses. Both passes complete. 6,809 link groups. The peer revised decisions in 9 verses. Registered readings by decision: source-text (8), uncertain (1). Verified 19 cross-row source references.
 - Genesis 4–20, 434 installed verses. Both passes complete. 5,299 link groups. The peer revised decisions in 7 verses. Registered readings by decision: follow-S (1), source-text (16). Verified 30 cross-row source references.
 - Genesis 1–3, 80 installed verses. Both passes complete for these chapters. 1068 link groups. 1 registered witness decision. The peer revised decisions in 3 verses.
@@ -12,3 +13,18 @@
 Psalm 23:1 is keyed to the raw installed text. The displayed title projection changes the offsets for both the title and the body. Reader support and admission require a separate integration check.
 
 The first drafts used the installed Hebrew and LSV text with registered BSB links as hints at baseline `0e8559ac19f70b6694facaeea9399205834ea8ce`. A separate semantic review verified every verse.
+
+### Genesis ready for spot-check
+
+Both passes cover all 50 chapters and 1,533 installed rows. The peer checks revised 26 verses across the four batches. The final 19,643 link groups and explicit gaps account for 20,612 Hebrew and 38,693 English words, including the shared rows in chapters 8, 10 and 35. Of 47 registered decisions, 43 retain the installed source, 4:8 and 37:36 agree with the Samaritan reading with additional Greek support, and 31:53a and 49:10 remain uncertain. Agreement describes the wording and does not establish which witness the translators consulted.
+
+Two high-priority wording checks for the edition owner are recorded in the links.
+
+- Genesis 27:40 in the [LSV](https://www.biblehub.com/lsv/genesis/27.htm) reverses the roles in the service clause. The [Hebrew](https://biblehub.com/interlinear/genesis/27-40.htm) marks the brother as object and uses a second-person verb. The two lexical anchors carry notes. The English object has no independent Hebrew match.
+- Genesis 41:36 in the [LSV](https://biblehub.com/lsv/genesis/41.htm) omits the [Hebrew negative](https://biblehub.com/interlinear/genesis/41-36.htm). Only the conjunction in ולא has an English match. Both the conjunction and the verb carry notes.
+
+Both readings are already in the checked-in eBible source and remain unchanged. In 49:24 the English son and written stone remain unlinked.
+
+### Reader handoff
+
+The reader at #130 does not enable LSV OT links. In a local test, enabling LSV alone lost Psalm 23:1. The generic English heading differs from the actual LSV prefix. Using the LSV title from `stripPrefixes.LSV` as the localized title and removing that exact prefix plus the following space from verse 1 resolved it. All 116 currently installed titles and remaining bodies joined back to their raw verse without any wording change. The six groups from Psalm 23:1 then appeared as two title groups and four body groups. Checked tapping and holding in the component with this temporary projection. No reader files are included here.

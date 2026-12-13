@@ -103,6 +103,27 @@ class LsvOldTestamentLinksTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'duplicate source word'):
             BUILDER.check_source_ownership('Test', {'1:2': owner, '1:3': other})
 
+    def test_completed_book_cannot_skip_a_hebrew_row(self):
+        sources, _ = self.corpus.book('Jonah')
+        verses = {}
+        for chapter in range(1, 5):
+            review = BUILDER.read(self.corpus.root / BUILDER.REVIEWS / f'jonah-{chapter}.json')
+            verses.update(BUILDER.check(self.corpus, review))
+        BUILDER.check_source_ownership('Jonah', verses, sources)
+        del verses['1:17']
+        with self.assertRaisesRegex(ValueError, 'Jonah 1:17: missing Hebrew decision'):
+            BUILDER.check_source_ownership('Jonah', verses, sources)
+
+    def test_split_and_join_around_jacobs_sons_keeps_the_two_lists_separate(self):
+        review = BUILDER.read(self.corpus.root / BUILDER.REVIEWS / 'genesis-35.json')
+        verses = BUILDER.check(self.corpus, review)
+        BUILDER.check_source_ownership('Genesis', verses)
+        row = verses['35:23']
+        previous = [a for group in row['groups'] for a in group.get('sourceAnchors', [])]
+        self.assertEqual(len(previous), 5)
+        self.assertEqual({(a['chapter'], a['verse']) for a in previous}, {(35, 22)})
+        self.assertEqual(len(verses['35:22']['review']['movedSource']), 5)
+
     def test_build_requires_independent_review_registration(self):
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
